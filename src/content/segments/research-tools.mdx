@@ -1,0 +1,235 @@
+---
+title: 研究工具、試劑與基因定序
+titleEn: Research Tools, Reagents & Sequencing
+order: 1
+layer: explore
+tagline: 賣儀器、試劑和耗材給每一間實驗室，是整條鏈的起點
+description: 新藥還沒出現之前，實驗室要先有儀器、試劑和耗材。這一頁說明研究工具公司靠什麼賺錢、客戶為什麼很少換牌子，以及研究經費與中美限制在 2025 到 2026 年帶來的壓力。
+upstream: []
+downstream: [drug-discovery, biotech, cdmo, diagnostics-imaging]
+scope:
+  includes:
+    - 分析儀器、顯微鏡、細胞培養與純化設備
+    - 抗體、酵素、培養基等試劑與拋棄式耗材
+    - 基因定序儀、定序試劑與大型生物資料庫
+  excludes:
+    - 醫院直接用來判斷病情的檢驗，放在「檢驗診斷與影像」
+    - 做進藥品裡的原料與包材，放在「原料藥與關鍵原料」
+whoPays: 大學與研究機構用研究經費買，藥廠、生技公司、代工廠和檢驗所用自己的研發或生產預算買。
+keyFacts:
+  - label: Danaher 2025 年營收中，會重複購買的部分
+    value: 約 82%
+    asOf: '2025-12-31'
+    src: danaher-ar
+    note: 年報列出經常性營收 201.27 億美元，全公司營收 245.68 億美元。公司把耗材、服務和部分租賃算進經常性營收。
+    basis: company
+  - label: 賽默飛 2025 年營收
+    value: 445.56 億美元
+    asOf: '2025-12-31'
+    src: thermo-sec
+    basis: company
+  - label: Illumina 2025 會計年度營收
+    value: 43.43 億美元
+    asOf: '2025-12-28'
+    src: illumina-sec
+    note: 同年研發費用 9.67 億美元，約占營收 22%。
+    basis: company
+  - label: 2025 年標題或摘要提到「定序」的論文
+    value: 70,167 篇
+    asOf: '2025'
+    src: pubmed-seq
+    note: 本站在 2026-12-24 用 PubMed API 計算，條件是 sequencing[tiab] 且出版年為 2025。同樣條件的 2015 年是 22,639 篇。
+    basis: official
+  - label: 美國國家衛生研究院（NIH）2026 會計年度經費
+    value: 474.88 億美元
+    asOf: '2026-12-03'
+    src: crs-nih
+    note: 總計畫額度。白宮替 2027 會計年度提出 414.71 億美元，眾議院委員會版本約 474 億美元。到 2026 年 12 月，國會還沒有通過正式預算。
+    basis: official
+featuredCompanies: [thermo-fisher, danaher, illumina, sartorius]
+taiwanRole: 台灣在這一環主要是買家，也用自己的人群資料參與研究。中央研究院主導的台灣精準醫療計畫招募超過 50 萬人；本地也有亞諾法這類做抗體與檢測試劑的上市公司，規模比國際大廠小很多。
+glossary: [sequencing, protein, target, monoclonal-antibody, gmp, preclinical, gene]
+sources:
+  - key: danaher-ar
+    title: Danaher 2025 Annual Report
+    publisher: Danaher
+    url: https://filecache.investorroom.com/mr5ir_danaher/974/Danaher%202025%20Annual%20Report.pdf
+    type: annual-report
+    lang: en
+    published: '2026'
+    accessed: '2026-12-24'
+  - key: thermo-sec
+    title: THERMO FISHER SCIENTIFIC INC.：年報 XBRL 數據（companyfacts）
+    publisher: 美國證券交易委員會（SEC）
+    url: https://data.sec.gov/api/xbrl/companyfacts/CIK0000097745.json
+    type: filing
+    lang: en
+    accessed: '2026-12-24'
+  - key: illumina-sec
+    title: Illumina, Inc.：年報 XBRL 數據（companyfacts）
+    publisher: 美國證券交易委員會（SEC）
+    url: https://data.sec.gov/api/xbrl/companyfacts/CIK0001110803.json
+    type: filing
+    lang: en
+    accessed: '2026-12-24'
+  - key: illumina-q3
+    title: 'Illumina Reports Financial Results for Third Quarter of Fiscal Year 2026'
+    publisher: 'Illumina'
+    url: https://www.illumina.com/company/news-center/press-releases/press-release-details.html?newsid=29326
+    type: press-release
+    lang: en
+    published: '2026-10-29'
+    accessed: '2026-12-24'
+  - key: sartorius-9m
+    title: 2026 nine-month results, Sartorius Group
+    publisher: Sartorius
+    url: https://www.sartorius.com/en/company/newsroom/corporate-news/2026-nine-month-results-sartorius-group-1886514
+    type: press-release
+    lang: en
+    published: '2026-10-22'
+    accessed: '2026-12-24'
+  - key: pubmed-seq
+    title: PubMed 查詢：sequencing[tiab]，2025 年
+    publisher: 美國國家醫學圖書館（NCBI E-utilities）
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&rettype=count&term=sequencing%5Btiab%5D&datetype=pdat&mindate=2025&maxdate=2025
+    type: dataset
+    lang: en
+    accessed: '2026-12-24'
+  - key: crs-nih
+    title: 'Federal Research and Development (R&D) Funding: FY2027 Appropriations'
+    publisher: 美國國會研究處（EveryCRSReport 收錄）
+    url: https://www.everycrsreport.com/files/2026-12-03_R49530_38dcdc40413fa85f7feaf3e3594dba5c02e6e8d4.pdf
+    type: government
+    lang: en
+    published: '2026-12-03'
+    accessed: '2026-12-24'
+  - key: thermo-q3
+    title: 'Form 10-Q：2026 年第三季季報'
+    publisher: 'Thermo Fisher Scientific'
+    url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0000097745/e13de7d3-2e90-4c92-bd64-629c9f980e8d.pdf
+    type: filing
+    lang: en
+    published: '2026-10-30'
+    accessed: '2026-12-24'
+  - key: fda-animal
+    title: FDA Achieves Year 1 Goals in Reducing Animal Testing in Drug Development
+    publisher: 美國 FDA
+    url: https://www.fda.gov/news-events/press-announcements/fda-achieves-year-1-goals-reducing-animal-testing-drug-development
+    type: regulator
+    lang: en
+    published: '2026-04-20'
+    accessed: '2026-12-24'
+  - key: cna-tpmi
+    title: 台灣精準醫療計畫　2 研究成果登 Nature 期刊
+    publisher: 中央社
+    url: https://www.cna.com.tw/news/ahel/202510220351.aspx
+    type: news
+    lang: zh-TW
+    published: '2025-10-22'
+    accessed: '2026-12-24'
+  - key: abnova
+    title: Abnova 產品目錄首頁
+    publisher: 亞諾法
+    url: https://www.abnova.com/en-global
+    type: company-site
+    lang: en
+    accessed: '2026-12-24'
+  - key: twse-rev
+    title: 上市公司每月營業收入彙總表（2026 年 11 月）
+    publisher: 證券交易所開放資料
+    url: https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+    type: monthly-revenue
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-24'
+  - key: astho-cr
+    title: 'Federal Funding Update for Public Health: Dec 2026'
+    publisher: '美國州與領地衛生官員協會（ASTHO）'
+    url: https://www.astho.org/advocacy/federal-government-affairs/leg-alerts/2026/federal-funding-update-dec-2026/
+    type: association
+    lang: en
+    published: '2026-12-14'
+    accessed: '2026-12-24'
+  - key: uflpa-bgi
+    title: 'Notice Regarding the Uyghur Forced Labor Prevention Act Entity List（91 FR 68159）'
+    publisher: '美國國土安全部，《聯邦公報》（govinfo）'
+    url: https://www.govinfo.gov/content/pkg/FR-2026-10-29/html/2026-22094.htm
+    type: government
+    lang: en
+    published: '2026-10-29'
+    accessed: '2026-12-24'
+  - key: biosecure-law
+    title: 'Public Law 119-60，第 851 條：Prohibition on Contracting With Certain Biotechnology Providers'
+    publisher: '美國國會（congress.gov）'
+    url: https://www.congress.gov/119/plaws/publ60/PLAW-119publ60.htm
+    type: law
+    lang: en
+    published: '2025-12-18'
+    accessed: '2026-12-24'
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-seg-a
+  checkedBy: checker-seg-a
+  checkedOn: '2026-12-24'
+---
+
+<LevelSection level={1} title="這一環在做什麼">
+
+這一環賣的是做研究要用的東西。實驗室想知道一個 <Term id="protein">蛋白質</Term> 長什麼樣子、一段 <Term id="gene">基因</Term> 寫了什麼，或一個分子能不能碰到 <Term id="target">靶點</Term>，都得先有機器和材料。
+
+<Callout type="analogy" title="像餐廳的廚房設備行兼食材行">
+
+烤箱買一次可以用很多年，麵粉和奶油卻每天都要補。研究工具公司兩種都賣：儀器是烤箱，試劑和耗材是麵粉。菜單由別人決定，但不管哪家餐廳爆紅，廚房都要向它進貨。
+
+</Callout>
+
+最常聽到的一種機器是 <Term id="sequencing">基因定序</Term> 儀，它把 DNA 上的字母一個一個讀出來。其他常見的還有分析成分的質譜儀、養細胞的設備，以及能認出特定蛋白質的抗體。
+
+這些東西不會直接送到病人手上，所以一般人很少聽過這些公司。不過 <SegmentChip id="drug-discovery" />、<SegmentChip id="cdmo" /> 和 <SegmentChip id="diagnostics-imaging" /> 每天都在用。
+
+</LevelSection>
+
+<LevelSection level={2} title="怎麼賺錢，客戶為什麼很少換">
+
+賺錢的重點在後面的補貨。<CompanyChip id="danaher" /> 2025 年的營收裡，約 82% 來自耗材、服務這類會重複購買的項目，賣設備這類一次性的項目約 18%<Cite k="danaher-ar" />。<CompanyChip id="sartorius" /> 也說，2026 年前九個月的成長主要來自耗材<Cite k="sartorius-9m" />。
+
+客戶留下來，通常有兩個原因。
+
+- **實驗要能重做。** 換一種抗體或試劑，結果可能跟著變，之前的結果就很難互相比較。
+- **生產流程已經寫進文件。** 藥品工廠要遵守 <Term id="gmp">GMP</Term>，用哪一種濾膜、哪一種培養袋都有紀錄。換供應商要重新測試，還可能要向主管機關說明。
+
+客戶會離開，多半是因為研究計畫結束、經費被砍，或是新技術讓舊機器顯得太慢。大學實驗室對價格敏感，藥廠比較在意穩定供貨。
+
+各家的位置不太一樣。<CompanyChip id="thermo-fisher" /> 品項很廣，從試管賣到大型儀器，也做臨床試驗和代工服務。<CompanyChip id="illumina" /> 集中在定序，機器賣出去之後，靠每次定序都要用的試劑持續收費。
+
+</LevelSection>
+
+<LevelSection level={3} title="2025 到 2026 年的拉扯">
+
+### 研究經費不確定
+
+美國國家衛生研究院（NIH）的經費，會變成大學實驗室買儀器和試劑的錢。2026 會計年度的額度是 474.88 億美元，白宮替 2027 會計年度提出的數字少了 13%。眾議院委員會沒有照做，版本和前一年差不多<Cite k="crs-nih" />。正式預算還沒通過，國會在 12 月先用臨時撥款，讓多數機關照前一年的額度運作到 2027 年 3 月 19 日<Cite k="astho-cr" />。
+
+影響已經反映在廠商的報告裡。Danaher 在年報寫到，2025 年學術、政府單位和新創生技公司的經費偏低，讓生命科學部門的需求減少<Cite k="danaher-ar" />。賽默飛 2026 年第三季的季報則說，學術與政府客戶的營收持平，藥廠與生技客戶成長很強<Cite k="thermo-q3" />。
+
+### 中美互相設限
+
+中國把 Illumina 列入「不可靠實體清單」，公司現在公布成長率時，會另外算一個不含大中華區的數字<Cite k="illumina-q3" />。美國也有兩道限制。《BIOSECURE Act》生效後，政府機關和用政府補助款的單位，不能向受關注的生技公司買設備或服務<Cite k="biosecure-law" />，時程放在 <SegmentChip id="cdmo" />。2026 年 10 月 29 日，美國又以涉及新疆強迫勞動為由，把華大基因、華大集團和做定序儀器的華大智造（MGI）列入另一份實體清單，除非進口商能舉證，它們的產品不能進口美國<Cite k="uflpa-bgi" />。
+
+對實驗室來說，選儀器時除了規格，還要想以後能不能續買試劑。
+
+### 減少動物試驗
+
+美國 FDA 在 2025 年 4 月提出路線圖，要逐步減少 <Term id="preclinical">臨床前</Term> 的動物試驗，並在 2026 年 4 月公布第一年的進度，包括減少 <Term id="monoclonal-antibody">單株抗體</Term> 開發時使用猴子的指引草案<Cite k="fda-animal" />。替代方法要靠人類細胞、器官晶片和電腦模型。這些都需要新的工具，可能替這一環帶來新的生意。
+
+</LevelSection>
+
+## 台灣的角色
+
+台灣在這一環主要是買家。大學、醫院和藥廠用的高階儀器，多半來自前面提到的國際公司。
+
+台灣比較特別的是資料。中央研究院主導的台灣精準醫療計畫，和 16 個醫療體系、33 家醫院合作，招募超過 50 萬人，建立以漢人為主的基因與臨床資料庫，2025 年 10 月有兩篇論文登上《自然》期刊。研究團隊表示，用這批資料做出的疾病風險模型，在漢人族群的預測效果比歐洲團隊的模型好<Cite k="cna-tpmi" />。
+
+本地也有做試劑的公司。亞諾法的產品以抗體、蛋白質和檢測套組為主<Cite k="abnova" />，2026 年 11 月營收約新台幣 2,995 萬元<Cite k="twse-rev" />。賽默飛一年的營收約 446 億美元，兩者規模差很多。

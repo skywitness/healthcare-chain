@@ -1,0 +1,234 @@
+---
+title: 臨床試驗與 CRO
+titleEn: Clinical Trials & CROs
+order: 4
+layer: develop
+tagline: 替藥廠找醫院、收病人、管資料，把答案交給審查單位
+description: 臨床試驗要跨很多國家、醫院和病人，藥廠常交給 CRO 執行。這一頁說明 CRO 怎麼計費、什麼是在手訂單，並用試驗登錄資料看台灣在全球三期試驗裡的位置。
+upstream: [biotech, pharma, drug-discovery, cdmo]
+downstream: [pharma, generics-biosimilars, providers]
+scope:
+  includes:
+    - 替藥廠執行一到四期臨床試驗的受託研究機構（CRO）
+    - 中央實驗室、受試者招募與試驗資料管理
+    - 試驗用的軟體與真實世界資料服務
+  excludes:
+    - 替藥廠生產試驗用藥，放在「委託開發製造（CDMO）」
+    - 醫院一般的看病服務，放在「醫院與照護服務」
+whoPays: 藥廠和生技公司依合約付費給 CRO，再由 CRO 或藥廠付費給醫院；學術試驗則多由政府研究經費支持。
+keyFacts:
+  - label: ClinicalTrials.gov 登錄的研究總數
+    value: 617,293 件
+    asOf: '2026-12-22'
+    src: ct-size
+    note: 2026-12-24 查詢，資料版本為 2026-12-22。包含已結束的研究與觀察性研究。
+    basis: official
+  - label: 進行中的三期試驗
+    value: 8,118 件
+    asOf: '2026-12-22'
+    src: ct-p3
+    note: 本站在 2026-12-24 用 API 計算。狀態為招募中、尚未招募、進行中不再招募、邀請加入；階段含二／三期合併試驗。
+    basis: official
+  - label: 其中在台灣有試驗點
+    value: 840 件
+    asOf: '2026-12-22'
+    src: ct-p3-tw
+    note: 同一條件再加上試驗地點為台灣，約占 10%。
+    basis: official
+  - label: 企業主導、進行中、在台灣有試驗點的三期試驗
+    value: 810 件
+    asOf: '2026-12-22'
+    src: ct-p3-ind-tw
+    note: 主要贊助者為企業。全球同條件為 3,813 件，約每五件有一件在台灣設點。
+    basis: official
+  - label: IQVIA 研發服務的在手訂單
+    value: 326 億美元
+    asOf: '2026-09-30'
+    src: iqvia-q3
+    note: 第三季檢查停滯的試驗後，調降約 21 億美元。
+    basis: company
+  - label: ICON 的在手訂單
+    value: 245 億美元
+    asOf: '2026-09-30'
+    src: icon-q3
+    basis: company
+featuredCompanies: [iqvia, icon]
+taiwanRole: 全球進行中的三期試驗約有 10% 在台灣設點，企業主導的試驗則約有 21%。台灣的強項是醫院品質與執行經驗，弱點是各家醫院分開審查；2025 年底成立的臺灣臨床試驗中心聯盟正在處理這個問題。
+glossary: [cro, clinical-trial, phase-1, phase-3, control-group, randomization]
+sources:
+  - key: ct-size
+    title: ClinicalTrials.gov API：研究總數
+    publisher: 美國國家醫學圖書館
+    url: https://clinicaltrials.gov/api/v2/stats/size
+    type: registry
+    lang: en
+    accessed: '2026-12-24'
+  - key: ct-p3
+    title: ClinicalTrials.gov API：進行中的三期試驗
+    publisher: 美國國家醫學圖書館
+    url: https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CACTIVE_NOT_RECRUITING%7CENROLLING_BY_INVITATION&filter.advanced=AREA%5BPhase%5DPHASE3
+    type: registry
+    lang: en
+    accessed: '2026-12-24'
+  - key: ct-p3-tw
+    title: ClinicalTrials.gov API：進行中、在台灣有試驗點的三期試驗
+    publisher: 美國國家醫學圖書館
+    url: https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CACTIVE_NOT_RECRUITING%7CENROLLING_BY_INVITATION&filter.advanced=AREA%5BPhase%5DPHASE3%20AND%20AREA%5BLocationCountry%5DTaiwan
+    type: registry
+    lang: en
+    accessed: '2026-12-24'
+  - key: ct-p3-ind
+    title: ClinicalTrials.gov API：企業主導、進行中的三期試驗
+    publisher: 美國國家醫學圖書館
+    url: https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CACTIVE_NOT_RECRUITING%7CENROLLING_BY_INVITATION&filter.advanced=AREA%5BPhase%5DPHASE3%20AND%20AREA%5BLeadSponsorClass%5DINDUSTRY
+    type: registry
+    lang: en
+    accessed: '2026-12-24'
+  - key: ct-p3-ind-tw
+    title: ClinicalTrials.gov API：企業主導、進行中、在台灣有試驗點的三期試驗
+    publisher: 美國國家醫學圖書館
+    url: https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CACTIVE_NOT_RECRUITING%7CENROLLING_BY_INVITATION&filter.advanced=AREA%5BPhase%5DPHASE3%20AND%20AREA%5BLeadSponsorClass%5DINDUSTRY%20AND%20AREA%5BLocationCountry%5DTaiwan
+    type: registry
+    lang: en
+    accessed: '2026-12-24'
+  - key: iqvia-q3
+    title: 'IQVIA Reports Third-Quarter 2026 Results'
+    publisher: 'IQVIA'
+    url: https://ir.iqvia.com/press-releases/press-release-details/2026/IQVIA-Reports-Third-Quarter-2026-Results/default.aspx
+    type: press-release
+    lang: en
+    published: '2026-10-27'
+    accessed: '2026-12-24'
+  - key: icon-q3
+    title: ICON reports third quarter 2026 results
+    publisher: ICON
+    url: https://www.iconplc.com/news-events/press-releases/icon-reports-third-quarter-2026-results
+    type: press-release
+    lang: en
+    published: '2026-10-27'
+    accessed: '2026-12-24'
+  - key: icon-fy25
+    title: 'ICON Reports Fourth Quarter and Full Year 2025 Results and Provides Outcome of Audit Committee Investigation'
+    publisher: 'ICON'
+    url: https://investor.iconplc.com/node/18301/pdf
+    type: press-release
+    lang: en
+    published: '2026-05-27'
+    accessed: '2026-12-24'
+  - key: hk-nov
+    title: 'The Double Helix Bind: WuXi AppTec Walks Off Pentagon List as Washington Tightens China Biotech Grip'
+    publisher: Holland & Knight
+    url: https://www.hklaw.com/en/insights/publications/2026/11/the-double-helix-bind-wuxi-walks-off-pentagon-list
+    type: analyst
+    lang: en
+    published: '2026-11-19'
+    accessed: '2026-12-24'
+  - key: fda-se
+    title: 'Demonstrating Substantial Evidence of Effectiveness for Human Drug and Biological Products（指引草案）'
+    publisher: '美國 FDA'
+    url: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/demonstrating-substantial-evidence-effectiveness-human-drug-and-biological-products
+    type: regulator
+    lang: en
+    published: '2026-06'
+    accessed: '2026-12-24'
+  - key: fda-e6
+    title: E6(R3) Good Clinical Practice (GCP)
+    publisher: 美國 FDA
+    url: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-gcp
+    type: regulator
+    lang: en
+    published: '2025-09'
+    accessed: '2026-12-24'
+  - key: udn-irpma
+    title: 我國臨床試驗件數逐年降　衛福部長憂影響用藥可近性
+    publisher: 聯合新聞網
+    url: https://udn.com/news/story/7266/9404568
+    type: news
+    lang: zh-TW
+    published: '2026-03-26'
+    accessed: '2026-12-24'
+  - key: ithome
+    title: 要串起臨床前驗證到人體試驗，T.CROSS 聯手 TACTC 整合新藥研發服務
+    publisher: iThome
+    url: https://www.ithome.com.tw/news/180906
+    type: news
+    lang: zh-TW
+    published: '2026-11-30'
+    accessed: '2026-12-24'
+  - key: tactc-tvbs
+    title: '台灣臨床試驗「國家隊」成軍！32 家醫院加速新藥研發　病患有望提早受益'
+    publisher: '健康 2.0（TVBS）'
+    url: https://health.tvbs.com.tw/nutrition/359520
+    type: news
+    lang: zh-TW
+    published: '2025-12-08'
+    accessed: '2026-12-24'
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-seg-a
+  checkedBy: checker-seg-a
+  checkedOn: '2026-12-24'
+---
+
+<LevelSection level={1} title="這一環在做什麼">
+
+一種藥有沒有用、安不安全，最後要靠 <Term id="clinical-trial">臨床試驗</Term> 回答。試驗要找醫院、找病人、收集資料，還要讓審查單位相信過程沒有造假。替藥廠做這些事的公司叫 <Term id="cro">CRO</Term>。
+
+<Callout type="analogy" title="像辦一場跨國巡迴考試">
+
+題目由藥廠出，考生是願意參加的病人，考場是各國的醫院。CRO 負責租場地、找考生、印考卷、派監考老師，最後把成績整理好。題目不能洩漏，成績也不能改，否則整場考試作廢。
+
+</Callout>
+
+規模比多數人想的大。美國的登錄網站 ClinicalTrials.gov 上有 61 萬多件研究<Cite k="ct-size" />，其中正在進行的 <Term id="phase-3">三期試驗</Term> 有 8,118 件<Cite k="ct-p3" />。三期通常要把病人 <Term id="randomization">隨機分組</Term>，和 <Term id="control-group">對照組</Term> 比較，需要的人最多，也最花錢。
+
+想看每一期在問什麼問題，可以讀 <LearnLink id="trial-phases">臨床試驗的四個階段</LearnLink>。
+
+</LevelSection>
+
+<LevelSection level={2} title="怎麼收錢，藥廠為什麼不自己做">
+
+藥廠不一定天天都有大型試驗。養一批跑遍各國醫院的人，沒有試驗時就閒著，所以很多公司選擇外包。
+
+CRO 的收入跟著進度走：開了幾家醫院、收了幾位病人、整理完多少資料，就認列多少。看這一行有兩個常用的數字。
+
+- **在手訂單**：已經簽約、還沒做完的工作。<CompanyChip id="iqvia" /> 在 2026 年 9 月底有 326 億美元，其中約 94 億預計在一年內變成營收<Cite k="iqvia-q3" />。
+- **訂單出貨比**：這一季新簽的金額除以營收。大於 1，表示接到的工作比做掉的多。
+
+藥廠很少在試驗中途換 CRO。換手可能讓計畫延誤，資料前後也可能接不起來<Cite k="hk-nov" />。真正的競爭發生在簽約之前：誰找病人快、誰在特定疾病有經驗、誰開價低。
+
+比較大的風險是取消。藥沒效、公司沒錢，或藥廠改變方向，合約就會中止。<CompanyChip id="icon" /> 2026 年第三季簽下 37.89 億美元的新工作，同一季也被取消了 6.39 億<Cite k="icon-q3" />。
+
+</LevelSection>
+
+<LevelSection level={3} title="2025 到 2026 年的拉扯">
+
+### 訂單回來了，營收還沒跟上
+
+ICON 2026 年第三季的訂單出貨比是 1.56，營收卻比前一年少 2.9%<Cite k="icon-q3" />。新訂單要好幾年才會慢慢變成營收，所以這兩個數字常常不同步。IQVIA 的研發服務營收同一季成長 8.7%<Cite k="iqvia-q3" />。
+
+### 帳要怎麼認列
+
+工作做到哪裡，常要靠估計，這也是容易出錯的地方。ICON 的審計委員會調查後認定，2023 年營收高估 0.8%，2024 年高估 1.1%。公司在 2026 年 5 月公布重編後的財報，承認內部控制有重大缺失，並說客戶、營運與現金流沒有受影響<Cite k="icon-fy25" />。IQVIA 也清查停滯的試驗，把在手訂單調降約 21 億美元<Cite k="iqvia-q3" />。看 CRO 的數字時，在手訂單只能當參考，不等於一定收得到的錢。
+
+### AI 能省多少人力
+
+IQVIA 說已經部署超過 400 個 AI 代理程式<Cite k="iqvia-q3" />。CRO 的工作很靠人力，如果同樣的試驗用更少人就能做完，成本會下降，藥廠也可能要求降價。
+
+### 規則放寬
+
+國際通用的試驗準則 E6 更新到第三版，美國 FDA 在 2025 年 9 月公布定稿。新版容納更多種試驗設計，也要求依風險決定監督力道<Cite k="fda-e6" />。FDA 另外在 2026 年 6 月的草案中說明，什麼情況下一個關鍵試驗加上佐證就夠<Cite k="fda-se" />。如果以後大型試驗的數量變少，CRO 的生意會受影響；如果門檻降低讓更多公司敢開始，又會多出新客戶。
+
+</LevelSection>
+
+## 台灣的角色
+
+台灣在全球大型試驗裡出現的次數不低。全球進行中的三期試驗有 840 件在台灣設點，約占 10%<Cite k="ct-p3-tw" />。只看企業主導的試驗，全球 3,813 件<Cite k="ct-p3-ind" />裡有 810 件，大約每五件就有一件<Cite k="ct-p3-ind-tw" />。這些多半是跨國藥廠的試驗，台灣是其中一站。
+
+這對病人和醫師都有意義。醫師能較早接觸新藥，藥廠申請台灣許可證時，也有本地病人的資料可以參考。
+
+隱憂是件數在減少。開發性製藥協會委託的調查發現，台灣 2024 年的藥品臨床試驗是 372 件，低於日本的 392 件和南韓的 510 件，衛福部長石崇良說 <Term id="phase-1">一期試驗</Term> 確實有下滑趨勢<Cite k="udn-irpma" />。這是產業團體的調查，計算方式和上面的登錄資料不同，不能直接相比。
+
+常被提到的原因是流程。各家醫院的倫理審查文件不一樣，合約也要一家一家談。臺灣臨床試驗中心聯盟（TACTC）在 2025 年 12 月 8 日成立，集合 32 家醫療與研究機構<Cite k="tactc-tvbs" />，想用單一窗口解決。到 2026 年 11 月 17 日，聯盟受理了 17 件可行性評估，平均約 13.5 天給出初步回覆，促成 3 件媒合<Cite k="ithome" />。數字還小，能不能讓跨國藥廠多選台灣，要再看幾年。

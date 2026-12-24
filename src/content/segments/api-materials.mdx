@@ -1,0 +1,233 @@
+---
+title: 原料藥與關鍵原料
+titleEn: APIs & Key Materials
+order: 5
+layer: develop
+tagline: 藥裡真正有作用的成分，加上培養基、瓶塞和針筒這些配角
+description: 原料藥是藥裡真正起作用的成分，做好才能壓成錠或裝進針筒。這一頁說明原料藥廠怎麼報價、客戶換廠為什麼慢，並用許可證資料看台灣對印度與中國原料的依賴。
+upstream: [research-tools, biotech]
+downstream: [cdmo, pharma, generics-biosimilars]
+scope:
+  includes:
+    - 小分子與胜肽原料藥，以及它們的中間體
+    - 賦形劑、培養基等做進藥品或製程的原料
+    - 注射劑用的瓶塞、針筒與包材
+  excludes:
+    - 把原料藥加工成藥品的代工服務，放在「委託開發製造（CDMO）」
+    - 只用在研究的試劑，放在「研究工具、試劑與基因定序」
+whoPays: 學名藥廠、原廠藥廠和代工廠向原料藥廠下單，成本最後反映在藥價裡；病人和健保不會直接付錢給這一環。
+keyFacts:
+  - label: 台灣未註銷的原料藥許可證中，由印度製造的
+    value: 1,102 張
+    asOf: '2026-12-22'
+    src: tfda-licence
+    note: 本站用食藥署許可證資料計算：許可證種類為「原料藥」且沒有註銷或廢止紀錄，以許可證字號計，共 2,892 張。中國製造 804 張，台灣製造 305 張。這是張數，不是用量；有 19 張列了一個以上的製造國，另有 218 張已過有效日期，但資料沒有標示註銷。
+    basis: official
+  - label: 美國專利藥的原料藥，在美國本土生產的比例
+    value: 15%
+    asOf: '2025'
+    src: us-232
+    note: 以數量計算，美國總統公告引用 FDA 資料。
+    basis: official
+  - label: Bachem 2025 年營收
+    value: 6.95 億瑞士法郎
+    asOf: '2025-12-31'
+    src: bachem-fy
+    note: 以當地貨幣計算成長 19.2%。
+    basis: company
+  - label: West 2025 年營收與毛利率
+    value: 30.74 億美元、35.9%
+    asOf: '2025-12-31'
+    src: west-sec
+    basis: company
+  - label: 台灣三家原料藥廠 2026 年前三季毛利率
+    value: 台耀 41.2%、神隆 24.8%、旭富 23.1%
+    asOf: '2026-09-30'
+    src: twse-q3
+    note: 同期營收分別為新台幣 35.13 億、20.32 億與 11.52 億元。
+    basis: company
+  - label: 台灣原料藥輸美金額
+    value: 新台幣 5.44 億元
+    asOf: '2024'
+    src: mohw-232
+    note: 占台灣原料藥外銷產值 9.9%。
+    basis: official
+featuredCompanies: [scinopharm, sci-pharmtech, formosa-labs, bachem, west-pharma]
+taiwanRole: 台灣有神隆、旭富、台耀等上市原料藥廠，其中神隆以外銷為主。從許可證張數看，台灣用的原料藥以進口居多，印度製與中國製都遠多於台灣製。
+glossary: [api, peptide, small-molecule, glp-1, generic-drug, gmp, formulation, active-ingredient, biologic]
+sources:
+  - key: tfda-licence
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.fda.gov.tw/data/opendata/export/36/csv
+    type: dataset
+    lang: zh-TW
+    published: '2026-12-22'
+    accessed: '2026-12-24'
+  - key: us-232
+    title: Adjusting Imports of Pharmaceuticals and Pharmaceutical Ingredients Into the United States（Proclamation 11020）
+    publisher: 美國政府出版局（govinfo）
+    url: https://www.govinfo.gov/content/pkg/DCPD-202600223/html/DCPD-202600223.htm
+    type: government
+    lang: en
+    published: '2026-04-02'
+    accessed: '2026-12-24'
+  - key: mohw-232
+    title: 美國課徵專利藥關稅對我國製藥產業之影響說明
+    publisher: 衛生福利部
+    url: https://mohw.gov.tw/cp-2704-86033-1.html
+    type: government
+    lang: zh-TW
+    published: '2026-04-04'
+    accessed: '2026-12-24'
+  - key: bachem-fy
+    title: 'Bachem Reports Strong Sales Growth and Sustained High Profitability（2025 年度新聞稿）'
+    publisher: 'Bachem'
+    url: https://www.bachem.com/wp-content/uploads/2026/03/Media-Release-Financial-Year-2025_final.pdf
+    type: press-release
+    lang: en
+    published: '2026-03-12'
+    accessed: '2026-12-24'
+  - key: bachem-h1
+    title: Bachem confirms growth and expects a strong second half 2026
+    publisher: Bachem
+    url: https://www.bachem.com/articles/news/ad-hoc/bachem-confirms-growth-and-expects-a-strong-second-half-2026/
+    type: press-release
+    lang: en
+    published: '2026-07-30'
+    accessed: '2026-12-24'
+  - key: bachem-site
+    title: Bachem plans to build a large-scale production facility in Sisslerfeld
+    publisher: Bachem
+    url: https://www.bachem.com/articles/news/ad-hoc/bachem-plans-to-build-a-large-scale-production-facility-in-sisslerfeld/
+    type: press-release
+    lang: en
+    published: '2026-07-21'
+    accessed: '2026-12-24'
+  - key: samsung-pp
+    title: Samsung Biologics announces all-cash offer to acquire PolyPeptide
+    publisher: 三星生物製劑
+    url: https://samsungbiologics.com/media/company-news/samsung-biologics-announces-all-cash-offer-to-acquire-polypeptide
+    type: press-release
+    lang: en
+    published: '2026-07-20'
+    accessed: '2026-12-24'
+  - key: west-sec
+    title: WEST PHARMACEUTICAL SERVICES, INC.：年報 XBRL 數據（companyfacts）
+    publisher: 美國證券交易委員會（SEC）
+    url: https://data.sec.gov/api/xbrl/companyfacts/CIK0000105770.json
+    type: filing
+    lang: en
+    accessed: '2026-12-24'
+  - key: west-site
+    title: Drug Packaging and Delivery Solutions（公司首頁）
+    publisher: West Pharmaceutical Services
+    url: https://www.westpharma.com/
+    type: company-site
+    lang: en
+    accessed: '2026-12-24'
+  - key: ozempic-label
+    title: openFDA：Ozempic 美國仿單（第 11 節）
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.generic_name:semaglutide&limit=1
+    type: regulator
+    lang: en
+    accessed: '2026-12-24'
+  - key: twse-q3
+    title: 115 年第 3 季綜合損益表（一般業）
+    publisher: 證券交易所開放資料
+    url: https://openapi.twse.com.tw/v1/opendata/t187ap06_L_ci
+    type: filing
+    lang: zh-TW
+    accessed: '2026-12-24'
+  - key: scino-talk
+    title: 台灣神隆法說：響應政府藥物政策，強化在地供應鏈韌性
+    publisher: GeneOnline News
+    url: https://geneonline.news/scinopharm-taiwan-earning-call-2025fy-034/
+    type: news
+    lang: zh-TW
+    published: '2026-03-20'
+    accessed: '2026-12-24'
+  - key: samsung-pp-end
+    title: 'Samsung Biologics Publishes Provisional End Result for PolyPeptide Tender Offer with 97.99% Participation Rate'
+    publisher: '三星生物製劑'
+    url: https://samsungbiologics.com/media/company-news/samsung-biologics-publishes-provisional-end-result-for-polypeptide-tender-offer-with-97dot99
+    type: press-release
+    lang: en
+    published: '2026-11-02'
+    accessed: '2026-12-24'
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-seg-a
+  checkedBy: checker-seg-a
+  checkedOn: '2026-12-24'
+---
+
+<LevelSection level={1} title="這一環在做什麼">
+
+一顆藥錠裡，真正有作用的 <Term id="active-ingredient">有效成分</Term> 常常只占一小部分。還沒加工成藥的有效成分，叫做 <Term id="api">原料藥</Term>。其餘是幫助成形、溶解或保存的材料。
+
+<Callout type="analogy" title="像做麵包的麵粉和烤模">
+
+原料藥是麵粉，沒有它就沒有麵包。賦形劑像糖和油，讓麵包成形又好入口。瓶塞、針筒像烤模和包裝袋，不會被吃下去，但髒了或漏了，整批都要丟掉。
+
+</Callout>
+
+原料藥的做法依藥物種類而不同。<Term id="small-molecule">小分子</Term> 靠化學反應，一步一步接起來。<Term id="peptide">胜肽</Term> 是一串胺基酸，可以逐個接上，也可以用微生物發酵。<DrugChip id="semaglutide" /> 的骨架就是用酵母菌做出來，再接上脂肪酸<Cite k="ozempic-label" />。<Term id="biologic">生物藥</Term> 則靠養細胞，培養基就成了關鍵原料。
+
+注射劑還多一層要求：容器。<CompanyChip id="west-pharma" /> 專做注射藥物的包材與給藥零件<Cite k="west-site" />。瓶塞看起來不起眼，但它要能擋住細菌，又不能和藥起反應。
+
+</LevelSection>
+
+<LevelSection level={2} title="怎麼賺錢，客戶為什麼換得慢">
+
+原料藥按重量賣，價格差很多。做的人多、專利過期已久的成分，價格靠比便宜；步驟多、有毒性、需要特殊設備的成分，賣得貴，對手也少。
+
+客戶分成兩類。
+
+- **原廠藥廠。** 看重品質、保密和準時，願意簽長約。
+- **學名藥廠。** 做 <Term id="generic-drug">學名藥</Term> 要比價格，所以比較在意成本，常會準備兩家以上的來源。
+
+原料藥廠一旦被寫進藥品的申請文件，就不容易換掉。新廠要符合 <Term id="gmp">GMP</Term>，要做比對和安定性測試，還要讓主管機關同意變更。這段時間保護了原來的供應商。
+
+不過這層保護有期限。藥的專利到期後，藥價下跌，藥廠就有理由花時間找更便宜的來源。工廠被查出品質問題，客戶也會走。
+
+最近的大型合約有新的付款方式。<CompanyChip id="bachem" /> 在 2026 年 7 月簽下大量供應胜肽的合約，對方先付一部分錢並承諾長期採購，Bachem 再投入超過 5 億瑞士法郎蓋新廠，預計 2030 年開始量產<Cite k="bachem-site" />。先收錢再蓋廠，等於客戶一起分擔風險。
+
+</LevelSection>
+
+<LevelSection level={3} title="2025 到 2026 年的拉扯">
+
+### 胜肽很熱，但產能不是直線成長
+
+<Term id="glp-1">GLP-1</Term> 類藥物讓胜肽原料變得搶手。<SegmentChip id="cdmo" /> 裡的三星生物製劑，2026 年 7 月出價約 14.6 億瑞士法郎，要買下胜肽廠 PolyPeptide<Cite k="samsung-pp" />。到 10 月底，約 97.7% 的股份已同意出售，交易還要等各國主管機關核准<Cite k="samsung-pp-end" />。
+
+熱潮底下，單季數字仍會跳動。Bachem 2026 年上半年營收以當地貨幣計算成長 7.3%，其中已上市藥品用的原料藥卻少了 19.3%，成長來自還在開發中的藥。公司在 3 月預估全年成長 35% 到 45%<Cite k="bachem-fy" />，7 月把上緣降到 40%<Cite k="bachem-h1" />。
+
+另一個變數是技術。<CompanyChip id="eli-lilly" /> 的 <DrugChip id="orforglipron" /> 也作用在 GLP-1 受體，但它是小分子，用化學合成就能做，不需要胜肽產線。它在台灣還沒有許可證<Cite k="tfda-licence" />。這類藥如果用的人多，需要擴產的就不只是胜肽廠。
+
+### 關稅先放過學名藥
+
+美國在 2026 年 4 月公告，對進口的專利藥和它們的原料藥課 100% 關稅，9 月底起全面適用，但有不少例外：和政府簽協議的公司、日本與歐盟等地的產品，稅率較低或免稅。學名藥和它們的原料暫時不課，美國商務部要在一年內重新評估<Cite k="us-232" />。
+
+同一份公告也點出美國的焦慮：美國使用的專利藥原料藥，以數量計算只有 15% 在本土生產<Cite k="us-232" />。
+
+### 來源太集中
+
+看台灣的資料就知道這不是美國獨有的問題。食藥署未註銷的原料藥許可證有 2,892 張，印度製造的占 1,102 張，中國製造的占 804 張，加起來約三分之二<Cite k="tfda-licence" />。來源集中在少數國家，遇到工廠停工或出口受阻時，比較容易一起缺貨。
+
+</LevelSection>
+
+## 台灣的角色
+
+台灣在原料藥上有兩個身分。
+
+第一個是供應者。上市的原料藥廠有 <CompanyChip id="scinopharm" />、<CompanyChip id="formosa-labs" /> 和 <CompanyChip id="sci-pharmtech" />，其中神隆以外銷為主<Cite k="scino-talk" />。三家的毛利率差很多，2026 年前三季台耀是 41.2%，神隆 24.8%，旭富 23.1%<Cite k="twse-q3" />，可見同樣叫原料藥廠，產品組合和價格競爭的程度可以差很遠。
+
+它們也在往下游走。神隆除了賣原料藥，還替客戶研製，2025 年這部分約有 10 億元，2026 年的重點放在胜肽、類固醇與細胞毒性藥物；自己做的製劑也拿到了美國藥證<Cite k="scino-talk" />。原料藥再加工成 <Term id="formulation">製劑</Term>，可以賺到後面加工的那一段。
+
+第二個身分是進口者。台灣未註銷的原料藥許可證中，台灣製造的有 305 張，約占一成<Cite k="tfda-licence" />。
+
+至於美國關稅，衛福部的評估是影響有限。台灣輸美的原料藥一年約 5.44 億元，占原料藥外銷產值 9.9%，都在暫時豁免的範圍<Cite k="mohw-232" />。要留意的是美國之後的重新評估，結果可能改變這個判斷。

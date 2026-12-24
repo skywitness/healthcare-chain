@@ -9,14 +9,14 @@ interface Props {
 type Node = { on: string; who: string; does: string; hue: string; via?: string };
 const tw: Node[] = [
   { on: '1', who: '民眾、雇主、政府', does: '分攤保險費；民眾就醫時另付部分負擔', hue: 'providers', via: '保險費' },
-  { on: '1', who: '健保署', does: '唯一的健保保險人；和專家、醫界、雇主等代表擬訂給付規定與支付價，衛福部核定', hue: 'payers', via: '依支付標準付款' },
-  { on: '1', who: '醫院、診所、藥局', does: '看診、開藥、調劑，再向健保署申報費用', hue: 'digital-health', via: '進貨價，由雙方議定' },
+  { on: '1', who: '健保署', does: '唯一的健保保險人；和專家、被保險人、雇主、醫界等代表擬訂給付規定與支付價，衛福部核定', hue: 'payers', via: '依支付標準付款' },
+  { on: '1', who: '醫院、診所、藥局', does: '看診、開藥、調劑，再向健保署申報費用', hue: 'digital-health', via: '進貨價（市場交易價）' },
   { on: '1', who: '藥廠與代理商', does: '供貨給醫院和藥局，並申報實際售價', hue: 'pharma' },
 ];
 const us: Node[] = [
   { on: '2 3', who: '雇主與員工', does: '一起繳保費；看病時另付部分負擔', hue: 'providers', via: '保險費' },
-  { on: '2 3', who: '保險公司，或自己承擔費用的雇主', does: '設計保單，決定保障範圍', hue: 'payers', via: '委託管理藥費' },
-  { on: '2 3', who: '藥品福利管理公司（PBM）', does: '擬訂藥品名單，和藥廠談回扣', hue: 'distribution-pharmacy', via: '付藥費' },
+  { on: '2 3', who: '保險公司，或自己承擔費用的雇主', does: '承擔醫療費和藥費，把藥品給付交給 PBM 管理', hue: 'payers', via: '付藥費給 PBM' },
+  { on: '2 3', who: '藥品福利管理公司（PBM）', does: '擬訂藥品名單，和藥廠談回扣', hue: 'distribution-pharmacy', via: '付藥費給藥局' },
   { on: '2', who: '藥局與批發商', does: '藥局向批發商進貨、調劑給病人；批發商向藥廠進貨', hue: 'digital-health', via: '進貨價' },
   { on: '2 3', who: '藥廠', does: '自己訂牌價，再付回扣給 PBM', hue: 'pharma' },
 ];

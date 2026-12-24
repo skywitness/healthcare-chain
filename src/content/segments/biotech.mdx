@@ -1,0 +1,267 @@
+---
+title: 生技新藥公司
+titleEn: Biotech
+order: 3
+layer: explore
+tagline: 把一個科學想法變成一種藥，多數公司在成功前沒有藥可賣
+description: 生技新藥公司靠募資和授權撐過漫長的試驗，成功的少數才有產品營收。這一頁說明它們的錢從哪裡來，中國授權與美國政策帶來哪些變化，以及台灣公司走到哪裡。
+upstream: [research-tools, drug-discovery]
+downstream: [clinical-cro, api-materials, cdmo, pharma]
+scope:
+  includes:
+    - 以自有新藥為主的公司，不論有沒有產品上市
+    - 新藥授權、合作開發與被收購
+    - 抗體、RNA、細胞與基因治療等新型藥物的開發者
+  excludes:
+    - 產品線遍布全球的大藥廠，放在「大型藥廠與疫苗」
+    - 只提供軟體或早期研究服務的公司，放在「藥物探索與 AI 製藥」
+whoPays: 產品上市前由投資人和授權夥伴出錢；上市後才由保險、政府健保和病人付藥費。
+keyFacts:
+  - label: 進入一期試驗的藥，最後獲美國核准的比例
+    value: 7.9%
+    asOf: '2020'
+    src: bio-success
+    note: BIO 與合作研究單位統計 2011 到 2020 年的試驗計畫。從一期到核准平均 10.5 年。
+    basis: study
+  - label: FDA 藥品評估中心 2025 年核准的新成分藥
+    value: 46 個
+    asOf: '2025-12-31'
+    src: fda-2025
+    note: 不含疫苗、細胞與基因治療等由另一個中心審查的產品。
+    basis: official
+  - label: 同一統計，2026 年到 12 月 18 日為止
+    value: 61 個
+    asOf: '2026-12-21'
+    src: fda-2026
+    note: 名單編號到 61，頁面更新日期為 2026-12-21。
+    basis: official
+  - label: Alnylam 2025 年營收與淨利
+    value: 37.14 億、3.14 億美元
+    asOf: '2025-12-31'
+    src: alnylam-sec
+    note: 同年研發費用 13.20 億美元。
+    basis: company
+  - label: 百濟神州 2025 年營收與研發費用
+    value: 53.43 億、21.46 億美元
+    asOf: '2025-12-31'
+    src: beone-sec
+    basis: company
+  - label: 藥華藥 2026 年前三季營收
+    value: 新台幣 197.37 億元
+    asOf: '2026-09-30'
+    src: twse-q3
+    basis: company
+featuredCompanies: [pharmaessentia, oneness-biotech, alnylam, beone]
+taiwanRole: 台灣有不少上市櫃新藥公司，但營收差距很大。藥華藥 2026 年前三季營收 197.37 億元，已在美國自己賣藥；多數公司營收仍小，靠募資和授權維持研發。
+glossary: [phase-1, phase-3, licensing, upfront-payment, milestone-payment, rna-drug, indication, fda]
+sources:
+  - key: bio-success
+    title: Clinical Development Success Rates and Contributing Factors 2011–2020
+    publisher: BIO、Informa Pharma Intelligence 與 QLS Advisors
+    url: https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf
+    type: association
+    lang: en
+    published: '2021-02'
+    accessed: '2026-12-24'
+  - key: fda-2025
+    title: Novel Drug Approvals for 2025
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+    type: regulator
+    lang: en
+    accessed: '2026-12-24'
+  - key: fda-2026
+    title: Novel Drug Approvals for 2026
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+    type: regulator
+    lang: en
+    published: '2026-12-21'
+    accessed: '2026-12-24'
+  - key: alnylam-sec
+    title: ALNYLAM PHARMACEUTICALS, INC.：年報 XBRL 數據（companyfacts）
+    publisher: 美國證券交易委員會（SEC）
+    url: https://data.sec.gov/api/xbrl/companyfacts/CIK0001178670.json
+    type: filing
+    lang: en
+    accessed: '2026-12-24'
+  - key: alnylam-pipe
+    title: Alnylam RNAi Pipeline
+    publisher: Alnylam
+    url: https://www.alnylam.com/alnylam-rnai-pipeline
+    type: company-site
+    lang: en
+    accessed: '2026-12-24'
+  - key: beone-sec
+    title: BEONE MEDICINES LTD.：年報 XBRL 數據（companyfacts）
+    publisher: 美國證券交易委員會（SEC）
+    url: https://data.sec.gov/api/xbrl/companyfacts/CIK0001651308.json
+    type: filing
+    lang: en
+    accessed: '2026-12-24'
+  - key: twse-q3
+    title: 115 年第 3 季綜合損益表（一般業）
+    publisher: 證券交易所開放資料
+    url: https://openapi.twse.com.tw/v1/opendata/t187ap06_L_ci
+    type: filing
+    lang: zh-TW
+    accessed: '2026-12-24'
+  - key: twse-rev
+    title: 上市公司每月營業收入彙總表（2026 年 11 月）
+    publisher: 證券交易所開放資料
+    url: https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+    type: monthly-revenue
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-24'
+  - key: tpex-q3
+    title: 115 年第 3 季綜合損益表（一般業）
+    publisher: 櫃買中心開放資料
+    url: https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_ci
+    type: filing
+    lang: zh-TW
+    accessed: '2026-12-24'
+  - key: hk-nov
+    title: 'The Double Helix Bind: WuXi AppTec Walks Off Pentagon List as Washington Tightens China Biotech Grip'
+    publisher: Holland & Knight
+    url: https://www.hklaw.com/en/insights/publications/2026/11/the-double-helix-bind-wuxi-walks-off-pentagon-list
+    type: analyst
+    lang: en
+    published: '2026-11-19'
+    accessed: '2026-12-24'
+  - key: biospace-ipo
+    title: Biotech IPOs raise $7.5B as sector’s performance rally flattens
+    publisher: BioSpace
+    url: https://www.biospace.com/business/biotech-ipos-raise-7-5b-as-sectors-performance-rally-flattens
+    type: news
+    lang: en
+    published: '2026-10-26'
+    accessed: '2026-12-24'
+  - key: wh-mfn
+    title: 'Fact Sheet: President Donald J. Trump Announces Deal with Nine Additional Pharmaceutical Manufacturers'
+    publisher: 美國白宮
+    url: https://www.whitehouse.gov/fact-sheets/2026/08/fact-sheet-president-donald-j-trump-announces-deal-with-nine-additional-pharmaceutical-manufacturers-to-lower-drug-prices-for-americans/
+    type: government
+    lang: en
+    published: '2026-08-31'
+    accessed: '2026-12-24'
+  - key: tfda-licence
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.fda.gov.tw/data/opendata/export/36/csv
+    type: dataset
+    lang: zh-TW
+    published: '2026-12-22'
+    accessed: '2026-12-24'
+  - key: besremi-fda
+    title: openFDA：Besremi 核准紀錄（BLA761166）
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:BESREMI&limit=1
+    type: regulator
+    lang: en
+    accessed: '2026-12-24'
+  - key: udn-cn
+    title: '陸創新藥海外授權躍增　去年批准 76 個全球最多'
+    publisher: '聯合新聞網（引述醫藥魔方資料庫）'
+    url: https://udn.com/news/story/7333/9273572
+    type: news
+    lang: zh-TW
+    published: '2026-01-19'
+    accessed: '2026-12-24'
+  - key: fr-outbound
+    title: 'Outbound Investment Security Program Regulations（規則草案，文件 2026-21786）'
+    publisher: '美國財政部，《聯邦公報》（govinfo）'
+    url: https://www.govinfo.gov/content/pkg/FR-2026-10-26/html/2026-21786.htm
+    type: government
+    lang: en
+    published: '2026-10-26'
+    accessed: '2026-12-24'
+  - key: fda-se
+    title: 'Demonstrating Substantial Evidence of Effectiveness for Human Drug and Biological Products（指引草案）'
+    publisher: '美國 FDA'
+    url: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/demonstrating-substantial-evidence-effectiveness-human-drug-and-biological-products
+    type: regulator
+    lang: en
+    published: '2026-06'
+    accessed: '2026-12-24'
+  - key: besremi-label
+    title: 'Besremi 美國仿單（2026 年 8 月版）'
+    publisher: '美國 FDA'
+    url: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761166s013lbl.pdf
+    type: regulator
+    lang: en
+    published: '2026-08'
+    accessed: '2026-12-24'
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-seg-a
+  checkedBy: checker-seg-a
+  checkedOn: '2026-12-24'
+---
+
+<LevelSection level={1} title="這一環在做什麼">
+
+生技新藥公司的工作，是把一個還不確定的科學發現，一路推到能不能當藥的答案出來。
+
+<Callout type="analogy" title="像獨立製片拍電影">
+
+導演手上只有劇本，要先找人出錢，拍好幾年，最後才知道觀眾買不買單。多數片子回不了本，少數會大賣。中途也可能有大片商看上，直接把版權買走。
+
+</Callout>
+
+這個比喻裡的「大片商」就是 <SegmentChip id="pharma" />。生技公司通常很小，常常只有一兩個產品，而且花錢多年都沒有收入。
+
+失敗是常態。美國產業協會 BIO 統計 2011 到 2020 年的資料，進入 <Term id="phase-1">一期試驗</Term> 的藥，最後獲得核准的只有 7.9%，平均要走 10.5 年<Cite k="bio-success" />。所以看到一家公司說「進入臨床試驗」，它離成功還很遠。
+
+</LevelSection>
+
+<LevelSection level={2} title="沒有產品時，錢從哪裡來">
+
+大致有四個來源。
+
+1. **投資人。** 創投、上市募資和增資。這是最早也最主要的來源。
+2. **授權。** 把某個地區或用途的權利賣給藥廠，叫 <Term id="licensing">授權</Term>。簽約時收到 <Term id="upfront-payment">頭期款</Term>，試驗每過一關再收 <Term id="milestone-payment">里程碑金</Term>，賣藥後還能抽成。
+3. **被買下。** 藥廠直接收購整家公司。
+4. **自己賣藥。** 核准後建立業務團隊，賺得最多，花費也最大。
+
+看授權新聞時要小心。標題常寫「總額數十億美元」，但其中多半是里程碑金，藥失敗就拿不到。真正入袋的是頭期款。
+
+合作的藥廠會不會留下來，主要看試驗資料。試驗結果好，對方會繼續投入；結果差，或藥廠調整策略，就會把權利還回來。這對小公司打擊很大，因為下一個買家會問：為什麼上一家不要了？
+
+少數公司走到了自己賣藥這一步。做 <Term id="rna-drug">RNA 藥物</Term> 的 <CompanyChip id="alnylam" />，2025 年營收 37.14 億美元，淨利 3.14 億美元<Cite k="alnylam-sec" />。它也把部分藥物授權給別人，由對方賣藥、自己抽成，<DrugChip id="inclisiran" /> 就是一個例子<Cite k="alnylam-pipe" />。<CompanyChip id="beone" /> 同年營收 53.43 億美元，其中約四成投入研發<Cite k="beone-sec" />。
+
+</LevelSection>
+
+<LevelSection level={3} title="2025 到 2026 年的拉扯">
+
+### 募資回溫，但挑人
+
+依摩根大通的統計，2026 年前三季有 22 家生技製藥公司首次公開募股，共募得 75 億美元。媒體 BioSpace 的紀錄是，2025 年全年只有 8 家<Cite k="biospace-ipo" />。窗口打開了，但不代表每家公司都募得到錢。
+
+### 中國成為新藥來源，美國想踩煞車
+
+跨國藥廠越來越常向中國公司買新藥。據媒體引述的醫藥魔方資料庫，2025 年中國新藥對外授權有 157 筆，總額約 1,357 億美元，其中頭期款只有 70 億<Cite k="udn-cn" />，約占 5%。其餘要看試驗和銷售結果，所以總額只能看趨勢，不能當成實際收入。
+
+美國政府的態度比較防備。財政部在 2026 年 10 月 22 日宣布規則草案，要禁止特定的美國資金投資中國生技；國會另有一項法案，想把審查擴大到授權交易<Cite k="hk-nov" />。草案的意見徵求到 12 月 7 日截止<Cite k="fr-outbound" />，本站查到的資料中，兩者都還沒有定案。對台灣和其他地區的公司，這可能多出合作機會，也可能讓跨國合作的審查變多。
+
+### 核准標準與價格都在變
+
+FDA 在 2026 年 6 月提出修訂草案，說明什麼情況下可以靠一個關鍵試驗加上佐證資料來證明療效<Cite k="fda-se" />。少做一個大型 <Term id="phase-3">三期試驗</Term>，對資金有限的公司是一大筆錢。到 2026 年 12 月，這份文件仍是草案。
+
+價格的壓力則不再只落在大藥廠。白宮在 2026 年 8 月再公布九家公司同意比照他國低價，名單裡就有百濟神州和 BridgeBio<Cite k="wh-mfn" />。
+
+</LevelSection>
+
+## 台灣的角色
+
+台灣的新藥公司數量不少，彼此差距很大。
+
+走得最遠的是 <CompanyChip id="pharmaessentia" />。它自己開發的 <DrugChip id="ropeginterferon-alfa-2b" /> 在 2021 年 11 月獲美國 <Term id="fda">FDA</Term> 核准，用於真性紅血球增多症；2026 年 8 月 28 日又核准<Cite k="besremi-fda" />原發性血小板過多症這項 <Term id="indication">適應症</Term><Cite k="besremi-label" />。兩種都是血球過多的疾病。台灣的許可證也包含這兩種病，但後者限用於先前藥物無效或無法耐受的病人<Cite k="tfda-licence" />。公司 2026 年前三季營收 197.37 億元<Cite k="twse-q3" />，11 月單月 31.37 億元，比前一年同月多了約一倍<Cite k="twse-rev" />。
+
+另一端是產品營收還很小的公司。<CompanyChip id="oneness-biotech" /> 2026 年前三季營收約 9,677 萬元<Cite k="tpex-q3" />。這樣的規模很難單靠賣藥支付大型試驗，所以募資和海外授權對它們很重要。
+
+台灣市場小，新藥公司幾乎一開始就得瞄準國外。這也帶來一個選擇：早早授權出去，拿到現金但分到的比較少；或是像藥華藥一樣留著自己賣，承擔更久的虧損，成功時也留下更多。
+
+想知道試驗怎麼一關一關過，可以看 <SegmentChip id="clinical-cro" />；藥由誰生產，看 <SegmentChip id="cdmo" />。

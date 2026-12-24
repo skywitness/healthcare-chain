@@ -1,0 +1,226 @@
+---
+title: 藥物探索與 AI 製藥
+titleEn: Drug Discovery & AI
+order: 2
+layer: explore
+tagline: 從大量分子裡找出值得做成藥的那幾個，AI 正在改變找法
+description: 藥物探索負責找到靶點、設計分子並挑出候選藥物。這一頁說明 AI 製藥公司的三種收入來源，也說明為什麼到 2026 年底，用電腦設計出來的藥還在等三期試驗與審查結果。
+upstream: [research-tools]
+downstream: [biotech, pharma, clinical-cro]
+scope:
+  includes:
+    - 找靶點、篩選分子與預測蛋白質結構
+    - AI 製藥平台與分子設計軟體
+    - 替藥廠做早期研究的委外服務
+  excludes:
+    - 以自有新藥為主的公司，放在「生技新藥公司」
+    - 人體試驗的執行，放在「臨床試驗與 CRO」
+whoPays: 藥廠和生技公司付軟體授權費、合作研究費與里程碑金；自己開發新藥的平台公司則靠投資人的資金。
+keyFacts:
+  - label: AlphaFold 資料庫公開的蛋白質結構預測
+    value: 超過 2.6 億個
+    asOf: '2026-12-24'
+    src: alphafold
+    note: 首頁文字。這些是電腦預測，不是實驗量到的結構。
+    basis: official
+  - label: 2025 年同時提到 AI 與藥物探索的論文
+    value: 697 篇
+    asOf: '2025'
+    src: pubmed-ai
+    note: 本站在 2026-12-24 用 PubMed API 計算，標題或摘要同時出現 artificial intelligence 與 drug discovery。同樣條件的 2020 年是 79 篇。
+    basis: official
+  - label: Schrödinger 2025 年營收
+    value: 2.56 億美元
+    asOf: '2025-12-31'
+    src: sdgr-sec
+    note: 同年研發費用 1.73 億美元。
+    basis: company
+  - label: rentosertib 三期試驗預計收案人數
+    value: 320 人
+    asOf: '2026-12-24'
+    src: ct-rento
+    note: 登錄資料顯示試驗點都在中國，主要資料收集預計 2029 年 10 月完成。
+    basis: official
+featuredCompanies: [schrodinger, insilico]
+taiwanRole: 台灣以學研機構和中小型公司為主。國科會推動 2026 到 2029 年的「人工智慧驅動藥物開發計畫」，並成立臺灣臨床前試驗聯盟（T.CROSS）提供驗證服務；太景則從英矽智能取得一項藥物的大中華區權利。
+glossary: [target, screening, candidate, preclinical, ai-drug-discovery, small-molecule, protein, upfront-payment, milestone-payment, phase-3, placebo, endpoint, control-group]
+sources:
+  - key: alphafold
+    title: AlphaFold Protein Structure Database
+    publisher: EMBL-EBI 與 Google DeepMind
+    url: https://alphafold.ebi.ac.uk/
+    type: dataset
+    lang: en
+    accessed: '2026-12-24'
+  - key: pubmed-ai
+    title: PubMed 查詢：artificial intelligence 與 drug discovery，2025 年
+    publisher: 美國國家醫學圖書館（NCBI E-utilities）
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&rettype=count&term=%22artificial+intelligence%22%5Btiab%5D+AND+%22drug+discovery%22%5Btiab%5D&datetype=pdat&mindate=2025&maxdate=2025
+    type: dataset
+    lang: en
+    accessed: '2026-12-24'
+  - key: sdgr-sec
+    title: Schrodinger, Inc.：年報 XBRL 數據（companyfacts）
+    publisher: 美國證券交易委員會（SEC）
+    url: https://data.sec.gov/api/xbrl/companyfacts/CIK0001490978.json
+    type: filing
+    lang: en
+    accessed: '2026-12-24'
+  - key: sdgr-q3
+    title: 'Schrödinger Reports Third Quarter 2026 Financial Results'
+    publisher: 'Schrödinger'
+    url: https://ir.schrodinger.com/press-releases/news-details/2026/Schrdinger-Reports-Third-Quarter-2026-Financial-Results/default.aspx
+    type: press-release
+    lang: en
+    published: '2026-11-04'
+    accessed: '2026-12-24'
+  - key: takeda
+    title: U.S. FDA Accepts New Drug Application Under Priority Review for Takeda’s Zasocitinib
+    publisher: 武田藥品（Takeda）
+    url: https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/
+    type: press-release
+    lang: en
+    published: '2026-09-14'
+    accessed: '2026-12-24'
+  - key: rento-2a
+    title: 'A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial（摘要）'
+    publisher: Nature Medicine（PubMed 摘要）
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40461817&rettype=abstract&retmode=text
+    type: paper
+    lang: en
+    published: '2025-06-03'
+    accessed: '2026-12-24'
+  - key: ct-rento
+    title: NCT07687459：rentosertib 用於特發性肺纖維化的三期試驗
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/api/v2/studies/NCT07687459
+    type: registry
+    lang: en
+    accessed: '2026-12-24'
+  - key: insilico-p3
+    title: Insilico Medicine doses first patient in GENESIS-IPF-3
+    publisher: 英矽智能（EurekAlert! 新聞稿）
+    url: https://www.eurekalert.org/news-releases/1143340
+    type: press-release
+    lang: en
+    published: '2026-09-09'
+    accessed: '2026-12-24'
+  - key: insilico-pipeline
+    title: Pipeline | Insilico Medicine
+    publisher: 英矽智能
+    url: https://insilico.com/pipeline
+    type: company-site
+    lang: en
+    accessed: '2026-12-24'
+  - key: fda-ai
+    title: Considerations for the Use of Artificial Intelligence To Support Regulatory Decision-Making for Drug and Biological Products（指引草案）
+    publisher: 美國 FDA
+    url: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considerations-use-artificial-intelligence-support-regulatory-decision-making-drug-and-biological
+    type: regulator
+    lang: en
+    published: '2025-01'
+    accessed: '2026-12-24'
+  - key: fda-animal
+    title: FDA Achieves Year 1 Goals in Reducing Animal Testing in Drug Development
+    publisher: 美國 FDA
+    url: https://www.fda.gov/news-events/press-announcements/fda-achieves-year-1-goals-reducing-animal-testing-drug-development
+    type: regulator
+    lang: en
+    published: '2026-04-20'
+    accessed: '2026-12-24'
+  - key: ithome
+    title: 要串起臨床前驗證到人體試驗，T.CROSS 聯手 TACTC 整合新藥研發服務
+    publisher: iThome
+    url: https://www.ithome.com.tw/news/180906
+    type: news
+    lang: zh-TW
+    published: '2026-11-30'
+    accessed: '2026-12-24'
+  - key: sdgr-tyk2
+    title: 'Case study: Design of a highly selective, allosteric, picomolar TYK2 inhibitor using novel FEP+ strategies'
+    publisher: 'Schrödinger'
+    url: https://www.schrodinger.com/wp-content/uploads/2024/07/23_530_TYK2-Case-Study_Mkt_R7-4_Digital.pdf
+    type: company-site
+    lang: en
+    published: '2024-07'
+    accessed: '2026-12-24'
+  - key: tfda-licence
+    title: '全部藥品許可證資料集（資料集 9122）'
+    publisher: '衛生福利部食品藥物管理署'
+    url: https://data.fda.gov.tw/data/opendata/export/36/csv
+    type: dataset
+    lang: zh-TW
+    published: '2026-12-22'
+    accessed: '2026-12-24'
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-seg-a
+  checkedBy: checker-seg-a
+  checkedOn: '2026-12-24'
+---
+
+<LevelSection level={1} title="這一環在做什麼">
+
+藥物探索的工作，是替一個疾病找到能下手的地方，再找到能碰到它的分子。
+
+<Callout type="analogy" title="像替一把看不清楚的鎖配鑰匙">
+
+身體裡和疾病有關的蛋白質是鎖，藥是鑰匙。過去的做法是拿幾十萬把現成的鑰匙一把一把試。現在可以先用電腦描出鎖孔的形狀，再設計幾把比較可能的鑰匙，最後仍然要動手插進去轉轉看。
+
+</Callout>
+
+<FlowSteps title="從想法到候選藥物" steps={[{ title: "找靶點", detail: "哪個蛋白質和疾病有關" }, { title: "篩選", detail: "哪些分子碰得到它" }, { title: "改良", detail: "更準、更穩定、毒性更低" }, { title: "臨床前", detail: "先用細胞和動物測試" }]} />
+
+第一步找的是 <Term id="target">靶點</Term>，第二步叫 <Term id="screening">篩選</Term>。撐過前面三關的分子稱為 <Term id="candidate">候選藥物</Term>，做完 <Term id="preclinical">臨床前</Term> 測試，才能申請在人身上試。
+
+<Term id="ai-drug-discovery">AI 製藥</Term> 主要幫前三步。最有名的例子是 AlphaFold，它預測 <Term id="protein">蛋白質</Term> 的立體形狀，公開資料庫裡有超過 2.6 億個預測結構<Cite k="alphafold" />。知道形狀，設計分子就不必完全用猜的。
+
+</LevelSection>
+
+<LevelSection level={2} title="三種賺錢方式">
+
+**賣軟體。** 藥廠每年付授權費，自己的化學家用軟體設計分子。<CompanyChip id="schrodinger" /> 屬於這一型，2026 年第三季軟體營收 3,820 萬美元<Cite k="sdgr-q3" />。
+
+**合作開發。** 平台公司幫藥廠找分子，先收一筆 <Term id="upfront-payment">頭期款</Term>，之後每過一關再收 <Term id="milestone-payment">里程碑金</Term>。這種收入忽高忽低。Schrödinger 同一季的藥物探索營收是 2,420 萬美元，前一年同期只有 1,300 萬，公司說主要是認列了一筆合作夥伴付的里程碑金<Cite k="sdgr-q3" />。
+
+**自己做藥。** 把最好的分子留下來自己試驗，賺得多，也賠得多。<CompanyChip id="insilico" /> 走這條路，同時把部分分子授權給別人<Cite k="insilico-pipeline" />。
+
+軟體客戶不太會走，因為化學家的工作流程、過去的計算結果都在裡面。合作客戶就不一定：計畫做完或分子失敗，合約就結束。大藥廠也可能自己組 AI 團隊。所以判斷這類公司時，要把每年續約的軟體費和一次性的里程碑金分開看。
+
+</LevelSection>
+
+<LevelSection level={3} title="AI 找到的藥，走到哪裡了">
+
+### 兩個走得比較遠的例子
+
+**rentosertib**（英矽智能）用生成式 AI 找靶點，也用 AI 設計分子，想治療特發性肺纖維化，這是一種肺部逐漸變硬的病。2a 期試驗有 71 人，用藥 12 週，<Term id="control-group">對照組</Term> 吃 <Term id="placebo">安慰劑</Term>。
+
+- 主要 <Term id="endpoint">試驗終點</Term> 是安全性。至少出現一次不良事件的比例，用藥各組是 72% 到 83%，安慰劑組是 71%。
+- 因副作用停藥的人，常見原因是肝毒性或腹瀉。
+- 肺活量屬於次要指標。最高劑量組（18 人）平均增加 98.4 毫升，安慰劑組（17 人）減少 20.3 毫升<Cite k="rento-2a" />。
+
+人數少、時間短，這只能算是值得繼續做的訊號。<Term id="phase-3">三期試驗</Term> 在 2026 年 9 月給了第一位病人用藥<Cite k="insilico-p3" />，預計收 320 人，同樣和安慰劑比較，主要資料預計 2029 年 10 月才收齊<Cite k="ct-rento" />。這個藥在台灣未核准，食藥署的許可證資料裡沒有它<Cite k="tfda-licence" />，目前仍在試驗中。
+
+**zasocitinib** 是治療乾癬的口服 <Term id="small-molecule">小分子</Term> 藥，由 Schrödinger 和 Nimbus 共同發明，後來賣給武田<Cite k="sdgr-q3" />。依 Schrödinger 的說明，團隊主要靠物理模擬計算哪些分子貼得住靶點<Cite k="sdgr-tyk2" />，和 rentosertib 用的生成式 AI 不一樣。武田在 2026 年 9 月宣布 FDA 受理申請，審查期限落在 2027 年第一季<Cite k="takeda" />。它在台灣同樣未核准<Cite k="tfda-licence" />。
+
+### 「AI 製藥」到底算多少
+
+這個詞沒有統一標準。有的藥從靶點到分子都靠 AI，有的只在改良階段用了電腦計算。看到新聞說「AI 藥物」時，可以問一句：AI 做的是哪一步？
+
+另一個要記得的事是，AI 省的是前面找分子的時間。人體試驗要等病人收齊、等時間過去，電腦幫不上太多忙。
+
+### 主管機關怎麼看
+
+FDA 在 2025 年 1 月公布指引草案，建議廠商依照用途和風險，說明 AI 模型的結果為什麼可信。到 2026 年 12 月，這份文件在 FDA 網站上仍標示為草案<Cite k="fda-ai" />。2026 年 4 月，FDA 又說已經認可第一個以 AI 為基礎的藥物開發工具<Cite k="fda-animal" />。方向是可以用 AI 產生證據，但要講得出根據。
+
+</LevelSection>
+
+## 台灣的角色
+
+台灣在這一環以學研機構和中小型公司為主。
+
+政府正在補基礎設施。國科會有一項 2026 到 2029 年的「人工智慧驅動藥物開發計畫」，一邊發展 AI 軟體，一邊建立驗證平台。國科會推動的臺灣臨床前試驗聯盟（T.CROSS），成員包括中央研究院、國家衛生研究院、工研院和生物技術開發中心，第一階段先做早期藥物驗證與毒性評估<Cite k="ithome" />。電腦算出來的分子要有人做實驗確認，這正是許多小團隊缺的一段。
+
+台灣公司也用授權的方式加入。英矽智能的產品線頁面寫到，一項治療慢性腎臟病貧血的藥，大中華區權利授權給台灣的太景<Cite k="insilico-pipeline" />。這種分工讓台灣公司不必從零開始找分子，把力氣放在臨床試驗和上市。之後的路，就接到 <SegmentChip id="biotech" />。

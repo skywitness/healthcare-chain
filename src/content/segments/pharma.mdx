@@ -1,0 +1,250 @@
+---
+title: 大型藥廠與疫苗
+titleEn: Big Pharma & Vaccines
+order: 7
+layer: medicines
+tagline: 有錢做大型試驗、有能力賣到全世界，也背著專利到期的倒數
+description: 大型藥廠把新藥送過最後的試驗、取得核准並賣到各國。這一頁說明專利怎麼決定營收，以及美國砍價、關稅與疫苗政策在 2025 到 2026 年帶來的壓力。
+upstream: [biotech, clinical-cro, api-materials, cdmo]
+downstream: [distribution-pharmacy, providers, payers]
+scope:
+  includes:
+    - 研發、生產並在多國銷售原廠藥的公司
+    - 疫苗與血漿製品
+    - 向生技公司取得新藥授權，或直接收購整家公司
+  excludes:
+    - 以學名藥、生物相似藥為主的公司，放在「學名藥與生物相似藥」
+    - 只有少數產品的新藥公司，放在「生技新藥公司」
+whoPays: 政府健保、商業保險和病人共同負擔藥費，藥廠先賣給經銷商、醫院或藥局；疫苗常由政府統一採購。
+keyFacts:
+  - label: 禮來 2025 年營收
+    value: 651.79 億美元
+    asOf: '2025-12-31'
+    src: lilly-sec
+    note: 比 2024 年成長約 45%。研發費用 133.37 億美元。
+    basis: company
+  - label: 默沙東 2025 年營收中，單靠 Keytruda 的部分
+    value: 49%
+    asOf: '2025-12-31'
+    src: merck-10k
+    note: Keytruda 與皮下劑型合計 316.80 億美元，全公司 650.11 億美元。
+    basis: company
+  - label: 和美國政府簽下比照他國低價協議的藥廠
+    value: 26 家
+    asOf: '2026-08-31'
+    src: wh-mfn
+    note: 白宮表示這些公司涵蓋 89% 的原廠藥市場。
+    basis: official
+  - label: 美國聯邦醫療保險第三輪議價的節省幅度
+    value: 約 45%
+    asOf: '2026-11-23'
+    src: cms-2028
+    note: 13 種藥，2028 年 1 月 1 日生效。官方以 2025 年淨支出估算，不含廠商折扣計畫的支出；若計入，降幅約 33%。
+    basis: official
+  - label: Moderna 2025 年營收
+    value: 19.44 億美元
+    asOf: '2025-12-31'
+    src: moderna-sec
+    note: 2023 年是 68.48 億美元。
+    basis: company
+featuredCompanies: [eli-lilly, merck-msd, novo-nordisk, roche, pfizer, johnson-johnson, moderna, medigen-vaccine]
+taiwanRole: 台灣沒有全球規模的大藥廠，跨國藥廠在這裡主要是賣藥和做臨床試驗。疫苗則有高端與國光等本地公司生產流感、腸病毒等疫苗，重點是供應穩定。
+glossary: [patent, patent-cliff, vaccine, generic-drug, biosimilar, indication, list-net-price, nhi-taiwan]
+sources:
+  - key: lilly-sec
+    title: ELI LILLY AND COMPANY：年報 XBRL 數據（companyfacts）
+    publisher: 美國證券交易委員會（SEC）
+    url: https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json
+    type: filing
+    lang: en
+    accessed: '2026-12-24'
+  - key: novo-sec
+    title: NOVO NORDISK A/S：年報 XBRL 數據（companyfacts）
+    publisher: 美國證券交易委員會（SEC）
+    url: https://data.sec.gov/api/xbrl/companyfacts/CIK0000353278.json
+    type: filing
+    lang: en
+    accessed: '2026-12-24'
+  - key: moderna-sec
+    title: Moderna, Inc.：年報 XBRL 數據（companyfacts）
+    publisher: 美國證券交易委員會（SEC）
+    url: https://data.sec.gov/api/xbrl/companyfacts/CIK0001682852.json
+    type: filing
+    lang: en
+    accessed: '2026-12-24'
+  - key: merck-10k
+    title: Merck & Co., Inc. 2025 Form 10-K
+    publisher: 默沙東
+    url: https://www.merck.com/wp-content/uploads/sites/124/2026/02/MRK-12.31.2025-10K-FINAL.pdf
+    type: annual-report
+    lang: en
+    published: '2026-02'
+    accessed: '2026-12-24'
+  - key: wh-mfn
+    title: 'Fact Sheet: President Donald J. Trump Announces Deal with Nine Additional Pharmaceutical Manufacturers'
+    publisher: 美國白宮
+    url: https://www.whitehouse.gov/fact-sheets/2026/08/fact-sheet-president-donald-j-trump-announces-deal-with-nine-additional-pharmaceutical-manufacturers-to-lower-drug-prices-for-americans/
+    type: government
+    lang: en
+    published: '2026-08-31'
+    accessed: '2026-12-24'
+  - key: cms-2027
+    title: 'Medicare Drug Price Negotiation Program: Negotiated Prices for Initial Price Applicability Year 2027'
+    publisher: 美國聯邦醫療保險與補助服務中心（CMS）
+    url: https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2027.pdf
+    type: government
+    lang: en
+    published: '2025-11'
+    accessed: '2026-12-24'
+  - key: cms-2028
+    title: 'Medicare Drug Price Negotiation Program: Negotiated Prices for Initial Price Applicability Year 2028'
+    publisher: 美國聯邦醫療保險與補助服務中心（CMS）
+    url: https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2028.pdf
+    type: government
+    lang: en
+    published: '2026-11-23'
+    accessed: '2026-12-24'
+  - key: us-232
+    title: Adjusting Imports of Pharmaceuticals and Pharmaceutical Ingredients Into the United States（Proclamation 11020）
+    publisher: 美國政府出版局（govinfo）
+    url: https://www.govinfo.gov/content/pkg/DCPD-202600223/html/DCPD-202600223.htm
+    type: government
+    lang: en
+    published: '2026-04-02'
+    accessed: '2026-12-24'
+  - key: crs-vaccine
+    title: The 2026 Childhood Immunization Schedule（R48982）
+    publisher: 美國國會研究處（EveryCRSReport 收錄）
+    url: https://www.everycrsreport.com/files/2026-06-11_R48982_52fd7a3e65a96d965c83179625145f009fa1417c.html
+    type: government
+    lang: en
+    published: '2026-06-11'
+    accessed: '2026-12-24'
+  - key: ustr-tw
+    title: Fact Sheet on U.S.-Taiwan Agreement on Reciprocal Trade
+    publisher: 美國貿易代表署（USTR）
+    url: https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/february/fact-sheet-us-taiwan-agreement-reciprocal-trade
+    type: government
+    lang: en
+    published: '2026-02'
+    accessed: '2026-12-24'
+  - key: mohw-232
+    title: 美國課徵專利藥關稅對我國製藥產業之影響說明
+    publisher: 衛生福利部
+    url: https://mohw.gov.tw/cp-2704-86033-1.html
+    type: government
+    lang: zh-TW
+    published: '2026-04-04'
+    accessed: '2026-12-24'
+  - key: tfda-licence
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.fda.gov.tw/data/opendata/export/36/csv
+    type: dataset
+    lang: zh-TW
+    published: '2026-12-22'
+    accessed: '2026-12-24'
+  - key: tpex-q3
+    title: 115 年第 3 季綜合損益表（一般業）
+    publisher: 櫃買中心開放資料
+    url: https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_ci
+    type: filing
+    lang: zh-TW
+    accessed: '2026-12-24'
+  - key: ct-p3-ind-tw
+    title: ClinicalTrials.gov API：企業主導、進行中、在台灣有試驗點的三期試驗
+    publisher: 美國國家醫學圖書館
+    url: https://clinicaltrials.gov/api/v2/studies?countTotal=true&pageSize=1&fields=NCTId&filter.overallStatus=RECRUITING%7CNOT_YET_RECRUITING%7CACTIVE_NOT_RECRUITING%7CENROLLING_BY_INVITATION&filter.advanced=AREA%5BPhase%5DPHASE3%20AND%20AREA%5BLeadSponsorClass%5DINDUSTRY%20AND%20AREA%5BLocationCountry%5DTaiwan
+    type: registry
+    lang: en
+    accessed: '2026-12-24'
+  - key: aap-brief
+    title: 'American Academy of Pediatrics v. Kennedy（No. 26-1503）：政府上訴理由書'
+    publisher: '美國第一巡迴上訴法院（喬治城大學訴訟追蹤網站收錄）'
+    url: https://litigationtracker.law.georgetown.edu/wp-content/uploads/2026/05/American-Academy-of-Pediatrics_2026.06.17_DEFENDANTS-OPENING-BRIEF.pdf
+    type: law
+    lang: en
+    published: '2026-06-17'
+    accessed: '2026-12-24'
+  - key: cn-argument
+    title: 'First Circuit urged to unblock RFK Jr. MAHA vaccine policy makeover'
+    publisher: 'Courthouse News Service'
+    url: https://www.courthousenews.com/first-circuit-urged-to-unblock-rjk-jr-maha-vaccine-policy-makeover/
+    type: news
+    lang: en
+    published: '2026-10-06'
+    accessed: '2026-12-24'
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-seg-a
+  checkedBy: checker-seg-a
+  checkedOn: '2026-12-24'
+---
+
+<LevelSection level={1} title="這一環在做什麼">
+
+大型藥廠負責最貴的最後一段路：做完大型試驗、向各國申請核准、大量生產，再賣到世界各地。
+
+<Callout type="analogy" title="像大型電影公司">
+
+電影公司自己拍片，也買獨立製片的作品。它真正的本事是把片子排進全球的戲院，還付得起宣傳費。一部大片的收入，要養活好幾部賠錢的片。而且版權有期限，過了那一天，誰都可以播。
+
+</Callout>
+
+藥也一樣。它們有的自己研發，有的從 <SegmentChip id="biotech" /> 買來。<CompanyChip id="roche" />、<CompanyChip id="pfizer" />、<CompanyChip id="johnson-johnson" />、<CompanyChip id="novartis" /> 和 <CompanyChip id="astrazeneca" /> 都屬於這一類。
+
+<Term id="vaccine">疫苗</Term> 也在這一環，但生意不太一樣。疫苗打在健康的人身上，買家常常是政府，需求會隨著疫情和政策大起大落。
+
+</LevelSection>
+
+<LevelSection level={2} title="專利決定能賺多久">
+
+新藥受 <Term id="patent">專利</Term> 保護時，只有原廠能賣，價格高，毛利也高。藥廠用這段時間回收研發費用，並拿來養下一批藥。
+
+專利到期後，<Term id="generic-drug">學名藥</Term> 或 <Term id="biosimilar">生物相似藥</Term> 進場，營收會快速下滑，這叫 <Term id="patent-cliff">專利懸崖</Term>。<CompanyChip id="merck-msd" /> 的年報寫到，糖尿病藥 Januvia 在 2026 年 5 月失去美國的獨賣期，之後預期會失去幾乎所有的美國銷售<Cite k="merck-10k" />。
+
+所以大藥廠都在做同一件事：趁舊藥還賣得好，趕快補上新藥。方法有自己研發、增加既有藥的 <Term id="indication">適應症</Term>、改劑型，以及花錢買別人的藥。
+
+客戶是誰，要看國家。在美國，保險公司和它們委託的管理公司決定哪些藥給付，藥廠要給折扣才能排進清單，所以 <Term id="list-net-price">牌價和實際收到的錢</Term> 差很多。在台灣，則是 <Term id="nhi-taiwan">健保</Term> 統一談價。醫師習慣用、試驗證據多，是藥能留在清單上的理由；出現更便宜或效果更好的對手，付錢的人就會換。
+
+</LevelSection>
+
+<LevelSection level={3} title="2025 到 2026 年的拉扯">
+
+### 太依賴一種藥
+
+默沙東 2025 年有 49% 的營收來自癌症藥 <DrugChip id="pembrolizumab" />（商品名 Keytruda）。它在美國的主要專利 2028 年 12 月到期，公司預期 2028 到 2029 年營收會受到明顯影響，歐洲則是 2031 年<Cite k="merck-10k" />。這家公司接下來幾年的每一個收購和新藥，都可以放在這個背景下看。
+
+### 同樣做 GLP-1，走勢不同
+
+禮來和諾和諾德都做糖尿病與減重藥，成長速度卻差很多。<CompanyChip id="eli-lilly" /> 2025 年營收 651.79 億美元，成長約 45%<Cite k="lilly-sec" />。<CompanyChip id="novo-nordisk" /> 是 3,090.64 億丹麥克朗，成長約 6%<Cite k="novo-sec" />。先進入市場，不代表能一直領先。更多背景在 <DiseaseLink id="obesity-diabetes" />。
+
+### 美國開始壓價
+
+美國過去很少由政府直接談藥價，現在有兩條線同時進行。
+
+第一條是聯邦醫療保險的議價。第二輪的價格將在 2027 年 1 月 1 日生效，<DrugChip id="semaglutide" /> 的三個品牌，30 天用量談定 274 美元，2024 年的牌價是 959 美元<Cite k="cms-2027" />。第三輪也已談完，13 種藥從 2028 年開始適用<Cite k="cms-2028" />。
+
+第二條是比照其他先進國家低價的協議。到 2026 年 8 月底，已有 26 家藥廠簽約<Cite k="wh-mfn" />。美國同時對進口專利藥課 100% 關稅，簽了協議的公司可以免稅或享有較低稅率<Cite k="us-232" />，等於用關稅換降價。長遠的問題是，藥廠會不會為了保住美國的價格，延後在其他國家上市，或要求其他國家付更多。
+
+### 疫苗遇上政策風向
+
+<CompanyChip id="moderna" /> 的營收從 2023 年的 68.48 億美元，降到 2025 年的 19.44 億<Cite k="moderna-sec" />。
+
+美國的兒童疫苗建議也在打官司。衛生部門在 2026 年 1 月修改接種時程。輪狀病毒和流感疫苗從「建議所有兒童接種」改成由醫師和家長討論決定，A 型肝炎等三種改成建議高風險兒童接種，其他兒童由醫師和家長討論。3 月 16 日，聯邦地方法院暫停這次修改，時程回到原來的版本，也暫停了 13 位疫苗諮詢委員的任命<Cite k="crs-vaccine" />。
+
+政府在 4 月 29 日上訴，但只爭執委員的任命，沒有要求恢復修改後的時程<Cite k="aap-brief" />。上訴法院在 10 月 6 日開庭<Cite k="cn-argument" />，本站到 12 月 24 日還沒有查到判決。對疫苗公司來說，需求取決於政府的建議，這是很難自己控制的風險。
+
+</LevelSection>
+
+## 台灣的角色
+
+台灣沒有全球規模的大藥廠。跨國藥廠在台灣主要做兩件事：賣藥，以及做臨床試驗。企業主導、正在進行的三期試驗裡，有 810 件在台灣設點<Cite k="ct-p3-ind-tw" />。
+
+新藥能不能在台灣用得到，除了食藥署核准，還要看健保願意付多少錢。台灣市場小，如果跨國藥廠越來越在意各國價格互相比較，台灣談價可能更難。美國的政策就是這樣影響到台灣病人的。
+
+貿易談判是另一條線。依美國公布的內容，台灣承諾接受在美國製造、已獲 FDA 核准的藥品，不再加上額外要求<Cite k="ustr-tw" />。衛福部在 2026 年 4 月說明，這份協定還沒有正式生效<Cite k="mohw-232" />。
+
+疫苗則有本地生產的能力。<CompanyChip id="medigen-vaccine" /> 有腸病毒 71 型和流感疫苗的許可證，國光生技也有流感和破傷風疫苗。不過高端流感疫苗的原液由韓國 GC Biopharma 製造，不是每一段都在台灣完成<Cite k="tfda-licence" />。高端 2026 年前三季營收是新台幣 7.12 億元<Cite k="tpex-q3" />，規模不大。本地有疫苗廠，國際缺貨時會多一個來源，這一點從營收看不出來。
