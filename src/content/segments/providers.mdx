@@ -1,0 +1,219 @@
+---
+title: 醫院與照護服務
+titleEn: Hospitals & Care
+order: 12
+layer: care
+tagline: 藥、器材和檢查，都要在這裡才變成治療
+description: 醫院、診所和長照機構把藥品、器材與檢查組合成治療。這一頁說明醫院怎麼收費、為什麼人力是最大的限制，以及美國和台灣各自的壓力。
+upstream:
+- distribution-pharmacy
+- medical-devices
+- diagnostics-imaging
+downstream:
+- payers
+scope:
+  includes:
+  - 醫院與醫院集團
+  - 診所與門診手術中心
+  - 長期照護與居家照護
+  - 醫院管理與後勤服務
+  excludes:
+  - 獨立的藥局（歸藥品通路與藥局）
+  - 醫院使用的資訊系統（歸數位醫療）
+whoPays: 主要由健保或保險公司依項目付費，病人付部分負擔；健檢、醫美和病房差額多由民眾自費。
+keyFacts:
+- label: 美國 2025 年醫院支出
+  value: 1.8177 兆美元
+  asOf: '2025-12-31'
+  src: cms-nhe
+  basis: official
+  note: 比前一年增加 9.7%，約占全國醫療支出的三分之一。
+- label: HCA Healthcare 2025 年營收
+  value: 756.00 億美元
+  asOf: '2025-12-31'
+  src: sec-hca
+  basis: company
+  note: 2024 年是 706.03 億美元。
+- label: 台灣的醫院家數
+  value: 468 家
+  asOf: '2024-12-31'
+  src: mohw-inst
+  basis: official
+  note: 同時有 23,800 家診所。10 年間醫院減少 5.8%。
+- label: 台灣的醫院病床
+  value: 136,083 床
+  asOf: '2025-12-31'
+  src: mohw-beds
+  basis: official
+  note: 2022 年是 139,441 床，之後連續三年減少。
+- label: 盛弘 2026 年前三季營收
+  value: 新台幣 34.89 億元
+  asOf: '2026-09-30'
+  src: q3-tpex
+  basis: company
+  note: 毛利率 16.5%。
+featuredCompanies:
+- hca-healthcare
+- share-hope
+taiwanRole: 台灣的醫院由政府、醫療法人和學校等設立，收入以健保為主。上市櫃公司多半提供醫院管理、藥品流通和專科服務，盛弘是代表。
+glossary:
+- clinical-trial
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-seg-b
+  checkedBy: checker-seg-b
+  checkedOn: '2026-12-24'
+sources:
+- key: cms-nhe
+  title: NHE Fact Sheet
+  publisher: 美國 CMS
+  url: https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet
+  type: government
+  lang: en
+  published: '2026-12-16'
+  accessed: '2026-12-24'
+- key: sec-hca
+  title: HCA Healthcare, Inc.：年報 XBRL 數據（companyfacts）
+  publisher: 美國證券交易委員會（SEC）
+  url: https://data.sec.gov/api/xbrl/companyfacts/CIK0000860730.json
+  type: filing
+  lang: en
+  accessed: '2026-12-24'
+- key: mohw-inst
+  title: 中華民國 113 年醫事機構服務量統計年報
+  publisher: 衛生福利部統計處
+  url: https://www.mohw.gov.tw/dl-97890-29ae7106-ef97-442e-b3ff-9a8eb164f7a6.html
+  type: government
+  lang: zh-TW
+  accessed: '2026-12-24'
+- key: mohw-beds
+  title: '表 4-2 醫療設施－病床數（89 年至 114 年）'
+  publisher: '衛生福利部統計處'
+  url: https://www.mohw.gov.tw/dl-63137-7d7b4ed9-2100-4127-8021-ba0c2a220cd0.html
+  type: government
+  lang: zh-TW
+  accessed: '2026-12-24'
+- key: q3-tpex
+  title: 115 年第 3 季綜合損益表（一般業）
+  publisher: 櫃買中心開放資料
+  url: https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_ci
+  type: filing
+  lang: zh-TW
+  accessed: '2026-12-24'
+- key: stat-hca
+  title: Hospital chain HCA warns of lower profits as more patients go uninsured
+  publisher: STAT
+  url: https://www.statnews.com/2026/07/14/hca-predicts-treating-uninsured-patients-will-trim-1-billion-in-profits/
+  type: news
+  lang: en
+  published: '2026-07-14'
+  accessed: '2026-12-24'
+- key: mohw-budget
+  title: 116年度健保總額協商達共識 首度正式突破1兆元
+  publisher: 衛生福利部
+  url: https://www.mohw.gov.tw/cp-16-88068-1.html
+  type: government
+  lang: zh-TW
+  published: '2026-09-24'
+  accessed: '2026-12-24'
+- key: medical-care-act
+  title: 醫療法
+  publisher: 全國法規資料庫
+  url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020021
+  type: law
+  lang: zh-TW
+  accessed: '2026-12-24'
+- key: sharehope-site
+  title: 盛弘醫藥公司網站
+  publisher: 盛弘醫藥
+  url: https://www.share-hope.com/
+  type: company-site
+  lang: zh-TW
+  accessed: '2026-12-24'
+- key: hca-q3
+  title: 'HCA Healthcare Reports Third Quarter 2026 Results'
+  publisher: 'HCA Healthcare（刊於 Finviz）'
+  url: https://finviz.com/news/408582/hca-healthcare-reports-third-quarter-2026-results
+  type: press-release
+  lang: en
+  published: '2026-10-27'
+  accessed: '2026-12-24'
+- key: fierce-hca
+  title: 'HCA tops Q3 expectations, warns of persistent payer mix issues'
+  publisher: 'Fierce Healthcare'
+  url: https://www.fiercehealthcare.com/providers/hca-healthcare-tops-q3-expectations-strong-demand-warns-persistent-payer-mix-issues
+  type: news
+  lang: en
+  published: '2026-10-27'
+  accessed: '2026-12-24'
+- key: cms-ipps
+  title: 'Acute Inpatient PPS'
+  publisher: '美國 CMS'
+  url: https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps
+  type: government
+  lang: en
+  accessed: '2026-12-24'
+- key: nhi-act
+  title: '全民健康保險法'
+  publisher: '全國法規資料庫'
+  url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060001
+  type: law
+  lang: zh-TW
+  published: '2023-06-28'
+  accessed: '2026-12-24'
+- key: sharehope-ar2025
+  title: '114 年度年報'
+  publisher: '盛弘醫藥'
+  url: https://www.share-hope.com/uploadfile/files/a6434037cb9082cf352a600a960e5a48.pdf
+  type: annual-report
+  lang: zh-TW
+  accessed: '2026-12-24'
+---
+
+<LevelSection level={1} title="所有產品在這裡變成治療">
+
+前面的環節像食材、鍋具和食譜，醫院是廚房。同樣的藥和器材，要有醫師判斷、護理師照顧、藥師核對，才會變成一次治療。廚房有再好的設備，廚師不夠，一樣出不了菜。
+
+照護分成不同層級：診所處理常見病，醫院處理急重症和手術，長照機構照顧失能的人。台灣在 2024 年底有 468 家醫院和 23,800 家診所。<Cite k="mohw-inst" />
+
+對上游公司來說，醫院既是客戶，也是<Term id="clinical-trial">臨床試驗</Term>的場地。一項新產品能不能普及，常看醫院願不願意改變原本的流程。藥品進了院內的用藥清單，醫師就能開；新設備則要排空間、訓練人員、改排班，導入時間長得多。
+
+</LevelSection>
+
+<LevelSection level={2} title="固定成本高，病人組合決定盈虧">
+
+醫院不管病床有沒有人住，都要付人事、設備和水電。所以它關心兩件事：病床使用率，以及每位病人由誰付錢。同一種手術，商業保險付的錢通常比政府保險高，沒有保險的病人則可能付不出來。
+
+美國 2025 年的醫院支出是 1.8177 兆美元，比前一年增加 9.7%。<Cite k="cms-nhe" /><CompanyChip id="hca-healthcare" /> 是營利的連鎖醫院集團，同年營收 756 億美元，<Cite k="sec-hca" />2026 年 9 月底在美國 19 州和英國有 189 家醫院。<Cite k="hca-q3" />連鎖的好處是可以集中採購、共用後勤，在同一個城市也有更多籌碼和保險公司談價格。
+
+付款方式也會改變醫院的行為。按項目付費時，做越多收越多；按病例付一筆固定金額時，醫院會想辦法縮短住院天數、減少不必要的檢查。美國 Medicare 付住院費就是後一種：每個病例先歸進一個診斷關聯群（DRG），每一群有固定的權重，乘上基本費率就是付款金額，特別昂貴的個案另外加錢。<Cite k="cms-ipps" />台灣的健保法則允許按項目、按病例、按人數或按日等多種方式付費，<Cite k="nhi-act" />再加上審查，避免做太多或做太少。
+
+<FlowSteps title="一次住院的錢怎麼走" steps={[{ title: "看診", detail: "醫師判斷需要住院" }, { title: "治療", detail: "用藥、手術、檢查、照護" }, { title: "申報", detail: "醫院把項目送給付款人" }, { title: "審查", detail: "付款人核對是否必要" }, { title: "付款", detail: "付款人付大部分，病人付部分負擔" }]} />
+
+從治療到收到錢有時間差，還可能被刪減，所以申報和審查本身就養出一整個行業，也讓 <SegmentChip id="digital-health" /> 有了客戶。
+
+</LevelSection>
+
+<LevelSection level={3} title="有保險的人變少，照顧的人不夠">
+
+### 美國：沒有保險的病人回來了
+
+美國提高過的保費補助在 2026 年初到期，一部分人放棄投保。HCA 在 7 月表示，這會讓 2026 年的獲利減少 10 億到 12 億美元，高於原先估計的 6 億到 9 億美元。<Cite k="stat-hca" />到了第三季，沒有保險的病人占住院與門診折算量的 10.5%，前一年同期是 8.5%；公司說，全年受到的影響會落在估計範圍的上緣，或再高一點。<Cite k="fierce-hca" />醫院還是得收治急診病人，只是收不到錢的比例提高。
+
+### 台灣：病床變少，人力更缺
+
+台灣的醫院病床從 2022 年的 139,441 床，降到 2025 年的 136,083 床。<Cite k="mohw-beds" />病床數減少的原因不只一個，但人力是衛福部自己點名的問題：2027 年的健保總額，在醫院和西醫基層診所兩個部門新增 57.963 億元提升護理人員待遇，理由就是改善人力流失。<Cite k="mohw-budget" />
+
+這也改變了醫院買東西的標準。能省下護理時間、縮短住院天數的產品，比只有規格更好的產品容易說服醫院。反過來，需要更多人力操作的新設備，就算效果好，也可能排不進流程。
+
+</LevelSection>
+
+## 台灣的角色
+
+台灣的醫院不是一般公司。依《醫療法》，達到一定規模的私立醫療機構要改成醫療法人。<Cite k="medical-care-act" />所以上市櫃的多半不是醫院本身，而是提供服務的公司。
+
+<CompanyChip id="share-hope" /> 是代表，旗下有醫院事業、醫藥流通、專科服務和健康管理等部門。<Cite k="sharehope-site" />它替多家醫院和藥局集中採購，再負責倉儲和配送；2025 年有 81% 的營收來自供應藥品、醫材等。<Cite k="sharehope-ar2025" />2026 年前三季營收 34.89 億元，毛利率 16.5%。<Cite k="q3-tpex" />毛利率不高，因為轉手的藥品會同時墊高營收和成本。
+
+醫院的收入主要來自 <SegmentChip id="payers" />。2027 年協商出的健保總額中，醫院分到 7,235.29 億元，成長 5.5%。<Cite k="mohw-budget" />這筆錢怎麼分配，會影響醫院要不要買新設備、能不能加薪留人。

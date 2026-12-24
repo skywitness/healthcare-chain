@@ -1,0 +1,228 @@
+---
+title: 檢驗診斷與影像
+titleEn: Diagnostics & Imaging
+order: 10
+layer: devices
+tagline: 先看清楚病在哪裡，後面的治療才有方向
+description: 抽血檢驗、基因檢測、X 光、CT 和 MRI 都在幫醫師找出問題。這一頁說明檢驗與影像怎麼賺錢、為什麼兩種生意正在分家，以及台灣公司的位置。
+upstream:
+- research-tools
+downstream:
+- providers
+- digital-health
+scope:
+  includes:
+  - 體外診斷試劑與儀器
+  - 基因檢測與癌症早期篩檢
+  - X 光、CT、MRI 與超音波
+  - 造影劑與診斷用放射性藥物
+  excludes:
+  - 治療用的放射性藥物（歸生技新藥或大型藥廠）
+  - 只賣判讀軟體的公司（歸數位醫療）
+whoPays: 醫院買設備和試劑，再依檢查項目向健保或保險申請費用；部分基因檢測與健檢由民眾自費。
+keyFacts:
+- label: GE HealthCare 2025 年營收
+  value: 206.25 億美元
+  asOf: '2025-12-31'
+  src: sec-gehc
+  basis: company
+  note: 毛利率 40.0%，研發費用 12.60 億美元。
+- label: FDA 的 AI 醫材清單中屬於放射科的件數
+  value: 1,295 件
+  asOf: '2026-09-30'
+  src: fda-ai-list
+  basis: official
+  note: 清單共 1,709 件，放射科約占 76%。依 CSV 的主審科別欄位計數，下載日 2026-12-24，最新一筆決定日為 2026-09-30。
+- label: Siemens Healthineers 診斷部門 2026 會計年度第四季可比營收
+  value: 減少 4.2%
+  asOf: '2026-09-30'
+  src: shl-q4
+  basis: company
+  note: 同一季影像部門可比營收成長 10.0%。
+- label: 慧智基因 2026 年前三季營收
+  value: 新台幣 2.85 億元
+  asOf: '2026-09-30'
+  src: q3-tpex
+  basis: company
+  note: 毛利率 26.2%。
+- label: 台灣有效的 MRI 設備許可證
+  value: 49 張，全部是輸入
+  asOf: '2026-12-24'
+  src: tfda-devices
+  basis: official
+  note: 分類為「磁振診斷裝置」（P.1000）、未註銷且未過期的許可證。電腦斷層掃描 X 光系統（P.1750）有 86 張，也全部是輸入。
+featuredCompanies:
+- siemens-healthineers
+- ge-healthcare
+- sofiva-genomics
+taiwanRole: 台灣的醫院是檢驗與影像設備的使用者，CT 和 MRI 的有效許可證全是輸入產品。本地公司多做基因檢測服務、檢驗試劑和影像資訊系統。
+glossary:
+- ct-mri
+- ivd
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-seg-b
+  checkedBy: checker-seg-b
+  checkedOn: '2026-12-24'
+sources:
+- key: sec-gehc
+  title: GE HEALTHCARE TECHNOLOGIES INC.：年報 XBRL 數據（companyfacts）
+  publisher: 美國證券交易委員會（SEC）
+  url: https://data.sec.gov/api/xbrl/companyfacts/CIK0001932393.json
+  type: filing
+  lang: en
+  accessed: '2026-12-24'
+- key: fda-510k-panel
+  title: openFDA：2025 年通過的 510(k)，依審查科別
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/device/510k.json?search=decision_date:%5B2025-01-01+TO+2025-12-31%5D+AND+decision_code:(SESE+OR+SESK+OR+SESU+OR+SESD)&count=advisory_committee_description.exact
+  type: dataset
+  lang: en
+  accessed: '2026-12-24'
+- key: fda-ai-list
+  title: 'List of Super Intelligence-Enabled Medical Devices（CSV 清單）'
+  publisher: '美國 FDA'
+  url: https://www.fda.gov/medical-devices/super-intelligence-enabled-medical-devices/list-super-intelligence-enabled-medical-devices
+  type: regulator
+  lang: en
+  published: '2026-12-09'
+  accessed: '2026-12-24'
+  note: '也就是 FDA 原本的 AI 醫材清單'
+- key: shl-q4
+  title: Siemens Healthineers ends 2026 fiscal year with strong fourth quarter
+  publisher: Siemens Healthineers
+  url: https://www.siemens-healthineers.com/press/releases/2026q4
+  type: press-release
+  lang: en
+  published: '2026-11-05'
+  accessed: '2026-12-24'
+- key: q3-tpex
+  title: 115 年第 3 季綜合損益表（一般業）
+  publisher: 櫃買中心開放資料
+  url: https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_ci
+  type: filing
+  lang: zh-TW
+  accessed: '2026-12-24'
+- key: olyrian
+  title: Siemens Healthineers to Rebrand In Vitro Diagnostics Business as Olyrian Diagnostics
+  publisher: Siemens Healthineers
+  url: https://www.siemens-healthineers.com/en-us/press-room/press-releases/olyrian-diagnostics
+  type: press-release
+  lang: en
+  published: '2026-11-05'
+  accessed: '2026-12-24'
+- key: aha-ldt
+  title: FDA vacates final rule regulating lab-developed tests as medical devices
+  publisher: 美國醫院協會（AHA）
+  url: https://www.aha.org/news/headline/2025-09-18-fda-vacates-final-rule-regulating-lab-developed-tests-medical-devices
+  type: association
+  lang: en
+  published: '2025-09-18'
+  accessed: '2026-12-24'
+- key: sofiva-ar2025
+  title: '一一四年度年報'
+  publisher: '慧智基因'
+  url: https://www.sofiva.com.tw/Download/DownloadFile?no=DW2026060001&lang=zh-TW
+  type: annual-report
+  lang: zh-TW
+  published: '2026-06'
+  accessed: '2026-12-24'
+- key: mohw-roche
+  title: 衛生福利部攜手羅氏醫療診斷公司簽署合作備忘錄 首波瞄準慢性腎臟病照護，AI預警延緩惡化
+  publisher: 衛生福利部
+  url: https://www.mohw.gov.tw/cp-16-87504-1.html
+  type: government
+  lang: zh-TW
+  published: '2026-08-21'
+  accessed: '2026-12-24'
+- key: shl-ar2025
+  title: 'Siemens Healthineers Annual Report 2025'
+  publisher: 'Siemens Healthineers'
+  url: https://corporate.webassets.siemens-healthineers.com/a364b935102e7df5/d7fdacda458e/siemens-healthineers-ir-annual-report-2025.pdf
+  type: annual-report
+  lang: en
+  accessed: '2026-12-24'
+- key: fda-cdx
+  title: 'Companion Diagnostics'
+  publisher: '美國 FDA'
+  url: https://www.fda.gov/medical-devices/in-vitro-diagnostics/companion-diagnostics
+  type: regulator
+  lang: en
+  published: '2023-06-20'
+  accessed: '2026-12-24'
+- key: gehc-contrast
+  title: 'Contrast Media'
+  publisher: 'GE HealthCare'
+  url: https://www.gehealthcare.com/en-us/products/contrast-media
+  type: company-site
+  lang: en
+  accessed: '2026-12-24'
+- key: ebm-site
+  title: 'EBM 商之器科技公司網站'
+  publisher: '商之器科技'
+  url: https://www.ebmtech.com/tw
+  type: company-site
+  lang: zh-TW
+  accessed: '2026-12-24'
+- key: tfda-devices
+  title: '醫療器材許可證資料集（資料集 9576）'
+  publisher: '衛生福利部食品藥物管理署'
+  url: https://data.gov.tw/dataset/9576
+  type: dataset
+  lang: zh-TW
+  published: '2026-12'
+  accessed: '2026-12-24'
+  note: '下載檔為 https://data.fda.gov.tw/data/opendata/export/68/csv；篩選未註銷、有效日期在 2026-12-24 以後，同一字號只算一次。'
+---
+
+<LevelSection level={1} title="治療之前，先看清楚">
+
+車子發出怪聲，技師會先接電腦讀故障碼，再把車升起來看底盤。看病也一樣：抽血像讀故障碼，影像像看底盤。這個環節就是提供這兩種工具。
+
+第一種是<Term id="ivd">體外診斷</Term>，拿血液、尿液或組織在體外檢驗，例如血糖、病毒和癌症基因。第二種是影像，用 X 光、<Term id="ct-mri">CT、MRI</Term> 或超音波直接看身體內部。它們不治病，但決定了後面用什麼藥、要不要開刀。檢查做得太多，也可能找出不需要處理的小問題，所以醫師和付款人都會問：做了這項檢查，治療會不會因此改變？
+
+有些新藥只對帶有特定基因變化的病人有用，所以要先驗基因。這種替特定藥物把關的檢測叫伴隨式診斷，FDA 鼓勵藥廠和檢驗公司從早期就一起開發。<Cite k="fda-cdx" />
+
+</LevelSection>
+
+<LevelSection level={2} title="一台機器，賺十年的服務費">
+
+影像設備單價高、汰換慢，廠商除了賣機器，還靠後續服務賺錢。<CompanyChip id="siemens-healthineers" /> 的年報就說，影像部門有很大一部分經常性收入來自服務和零件，因為裝在醫院裡的機器多，服務關係也長。<Cite k="shl-ar2025" /><CompanyChip id="ge-healthcare" /> 還賣造影劑，<Cite k="gehc-contrast" />每做一次需要顯影的檢查就用掉一份。它 2025 年營收 206.25 億美元，毛利率 40.0%。<Cite k="sec-gehc" />
+
+檢驗的賺法不同。廠商先把儀器放進醫院，再靠長期合約賣試劑。西門子醫療在年報裡說明了計價方式：簽約前先估計醫院會用掉多少試劑，再把儀器的錢攤進試劑單價，合約大致涵蓋儀器的使用年限。<Cite k="shl-ar2025" />所以檢驗公司最在意醫院一天跑多少管血：用量不如預期，儀器的錢就收不回來。
+
+<Compare left={{ title: "影像", items: ["單價高，一台用很多年", "收入來自設備、服務與造影劑", "醫院有資本預算時才買"] }} right={{ title: "體外診斷", items: ["儀器先放進醫院，錢攤進試劑單價", "收入來自每天消耗的試劑", "檢驗單價被調降時，衝擊直接"] }} />
+
+美國 2025 年通過的 510(k) 以放射科最多，有 478 件。<Cite k="fda-510k-panel" />影像設備和軟體常有小幅改版，有些改動要重新送件。能持續推出新版本、又有服務團隊顧好舊機器的公司，才留得住醫院。
+
+設備採購看醫院的投資預算，檢驗收入看支付價格。兩種生意放在同一家公司，好處是客戶相同，壞處是景氣和利潤走勢不同步。
+
+</LevelSection>
+
+<LevelSection level={3} title="影像和檢驗正在分家">
+
+### 同一家公司，兩種景氣
+
+<CompanyChip id="siemens-healthineers" /> 2026 會計年度第四季，影像部門可比營收成長 10.0%，診斷部門減少 4.2%。<Cite k="shl-q4" />公司已經開始把體外診斷切出去，準備以 Olyrian Diagnostics 的名稱獨立營運，預計 2028 年年中完成；母公司則改名為 Healthineers。<Cite k="olyrian" />
+
+### AI 先在影像科落地
+
+FDA 的 AI 醫材清單有 1,709 件，其中 1,295 件屬於放射科。<Cite k="fda-ai-list" />影像本來就是數位檔案，結果也比較容易核對，軟體因此先從這裡切入。常見的用途是替影像排序、標記可疑處和量測大小，供醫師判讀時參考。軟體怎麼收費，見 <SegmentChip id="digital-health" />。
+
+### 實驗室自己開發的檢測，誰來管
+
+美國許多基因檢測由實驗室自己開發、自己使用。FDA 在 2024 年想把它們當成醫材管理，2025 年 3 月被法院推翻，9 月正式撤銷規定。<Cite k="aha-ldt" />實驗室少了一道審查成本，但不同實驗室的檢測品質要怎麼比較，問題還在。
+
+</LevelSection>
+
+## 台灣的角色
+
+台灣在這一環主要是使用者。食藥署的資料裡，有效的 MRI 設備許可證有 49 張，CT 有 86 張，全部是輸入產品。<Cite k="tfda-devices" />醫院採購設備，再向健保申報檢查費用。本地公司做的是檢測服務、試劑和影像資訊系統，規模比設備商小很多。
+
+<CompanyChip id="sofiva-genomics" /> 的檢測涵蓋試管嬰兒胚胎、產前與孕前、新生兒、癌症和罕見疾病。<Cite k="sofiva-ar2025" />2026 年前三季營收 2.85 億元，毛利率 26.2%。<Cite k="q3-tpex" />和生育有關的檢測，需求會跟著出生人數變動。影像檔案的儲存與傳輸則有 <CompanyChip id="ebm-technologies" />，它從 1988 年開始做醫療影像系統。<Cite k="ebm-site" />
+
+誰付錢，會決定檢測怎麼賣。自費項目由市場決定價格；要申請健保給付，條件就嚴格得多。以癌症的次世代定序為例，醫院要先替檢測向衛福部申請施行計畫，結果才符合健保給付的條件。慧智的年報說，它已協助近 300 家院所通過申請。<Cite k="sofiva-ar2025" />
+
+國際公司也把台灣當成驗證場地。衛福部在 2026 年 8 月和 <CompanyChip id="roche" /> 的診斷公司簽合作備忘錄，用日常檢驗資料建立腎功能惡化的預警，第一個示範場域是慢性腎臟病照護。<Cite k="mohw-roche" />衛福部的目標，是讓台灣成為智慧醫療的實證基地。

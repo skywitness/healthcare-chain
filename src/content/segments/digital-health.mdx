@@ -1,0 +1,219 @@
+---
+title: 數位醫療與醫療 AI
+titleEn: Digital Health & Medical AI
+order: 14
+layer: care
+tagline: 用軟體和資料，讓醫療更早發現問題、少做重工
+description: 醫療 AI、病歷系統、遠距醫療和穿戴式監測都在這個環節。這一頁說明軟體怎麼通過審查、向誰收費，以及為什麼核准之後還不一定有人付錢。
+upstream:
+- diagnostics-imaging
+- medical-devices
+downstream:
+- providers
+- payers
+scope:
+  includes:
+  - 醫療 AI 判讀與決策輔助軟體
+  - 病歷、影像與藥廠用的雲端系統
+  - 遠距醫療與居家監測
+  - 連續血糖監測等穿戴裝置
+  excludes:
+  - 用 AI 找新藥的公司（歸藥物探索）
+  - 影像設備本身（歸檢驗診斷與影像）
+whoPays: 軟體多由醫院或藥廠付訂閱費；監測裝置由保險或民眾付費；AI 判讀能不能單獨收費，各國還在摸索。
+keyFacts:
+- label: FDA 清單上的 AI 醫材
+  value: 1,709 件
+  asOf: '2026-09-30'
+  src: fda-ai-list
+  basis: official
+  note: 依 CSV 筆數計算，下載日 2026-12-24，最新一筆決定日為 2026-09-30。FDA 說明清單並不完整。
+- label: 其中 2025 年核准或許可的件數
+  value: 335 件
+  asOf: '2025-12-31'
+  src: fda-ai-list
+  basis: official
+  note: 同一份 CSV 依決定日的年份計數；2024 年是 235 件。
+- label: Veeva 2026 會計年度營收
+  value: 31.95 億美元
+  asOf: '2026-01-31'
+  src: sec-veeva
+  basis: company
+  note: 毛利率 75.5%。會計年度結束於 2026-01-31。
+- label: Dexcom 2025 年營收
+  value: 46.62 億美元
+  asOf: '2025-12-31'
+  src: sec-dexcom
+  basis: company
+  note: 毛利率 60.1%。
+- label: Tempus AI 2025 年營收
+  value: 12.72 億美元
+  asOf: '2025-12-31'
+  src: sec-tempus
+  basis: company
+  note: 2024 年是 6.93 億美元。
+featuredCompanies:
+- veeva
+- dexcom
+- tempus
+- ebm-technologies
+taiwanRole: 台灣的健保由單一機構辦理，就醫資料集中，也有做影像系統的本土公司。目前的重點是統一病歷交換格式，並讓 AI 產品累積能說服健保的證據。
+glossary: []
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-seg-b
+  checkedBy: checker-seg-b
+  checkedOn: '2026-12-24'
+sources:
+- key: fda-ai-list
+  title: 'List of Super Intelligence-Enabled Medical Devices（CSV 清單）'
+  publisher: '美國 FDA'
+  url: https://www.fda.gov/medical-devices/super-intelligence-enabled-medical-devices/list-super-intelligence-enabled-medical-devices
+  type: regulator
+  lang: en
+  published: '2026-12-09'
+  accessed: '2026-12-24'
+- key: sec-veeva
+  title: Veeva Systems Inc.：年報 XBRL 數據（companyfacts）
+  publisher: 美國證券交易委員會（SEC）
+  url: https://data.sec.gov/api/xbrl/companyfacts/CIK0001393052.json
+  type: filing
+  lang: en
+  accessed: '2026-12-24'
+- key: sec-dexcom
+  title: DEXCOM, INC.：年報 XBRL 數據（companyfacts）
+  publisher: 美國證券交易委員會（SEC）
+  url: https://data.sec.gov/api/xbrl/companyfacts/CIK0001093557.json
+  type: filing
+  lang: en
+  accessed: '2026-12-24'
+- key: sec-tempus
+  title: Tempus AI, Inc.：年報 XBRL 數據（companyfacts）
+  publisher: 美國證券交易委員會（SEC）
+  url: https://data.sec.gov/api/xbrl/companyfacts/CIK0001717115.json
+  type: filing
+  lang: en
+  accessed: '2026-12-24'
+- key: cms-access
+  title: ACCESS (Advancing Chronic Care with Effective, Scalable Solutions) Model
+  publisher: 美國 CMS
+  url: https://www.cms.gov/priorities/innovation/innovation-models/access
+  type: government
+  lang: en
+  accessed: '2026-12-24'
+- key: eu-ai-omnibus
+  title: Digital Omnibus on AI（Legislative Train Schedule）
+  publisher: 歐洲議會
+  url: https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai
+  type: government
+  lang: en
+  accessed: '2026-12-24'
+- key: mohw-roche
+  title: 衛生福利部攜手羅氏醫療診斷公司簽署合作備忘錄 首波瞄準慢性腎臟病照護，AI預警延緩惡化
+  publisher: 衛生福利部
+  url: https://www.mohw.gov.tw/cp-16-87504-1.html
+  type: government
+  lang: zh-TW
+  published: '2026-08-21'
+  accessed: '2026-12-24'
+- key: ebm-site
+  title: EBM 商之器科技公司網站
+  publisher: 商之器科技
+  url: https://www.ebmtech.com/tw
+  type: company-site
+  lang: zh-TW
+  accessed: '2026-12-24'
+- key: q3-tpex
+  title: 115 年第 3 季綜合損益表（一般業）
+  publisher: 櫃買中心開放資料
+  url: https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_ci
+  type: filing
+  lang: zh-TW
+  accessed: '2026-12-24'
+- key: fda-si
+  title: 'FDA’s Use of “Super Intelligence” and “SI” Under Executive Order 14434'
+  publisher: '美國 FDA'
+  url: https://www.fda.gov/science-research/fda-and-super-intelligence/fdas-use-super-intelligence-and-si-under-executive-order-14434
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: fda-510k-page
+  title: 'Premarket Notification 510(k)'
+  publisher: '美國 FDA'
+  url: https://www.fda.gov/medical-devices/premarket-submissions-selecting-and-preparing-correct-submission/premarket-notification-510k
+  type: regulator
+  lang: en
+  published: '2026-11-19'
+  accessed: '2026-12-24'
+- key: veeva-fy2026
+  title: 'Veeva Announces Fourth Quarter and Fiscal Year 2026 Results'
+  publisher: 'Veeva'
+  url: https://ir.veeva.com/news/news-details/2026/Veeva-Announces-Fourth-Quarter-and-Fiscal-Year-2026-Results/default.aspx
+  type: press-release
+  lang: en
+  accessed: '2026-12-24'
+- key: dexcom-g7-15
+  title: 'Dexcom G7 15 Day Receives FDA Clearance'
+  publisher: 'Dexcom'
+  url: https://investors.dexcom.com/news/news-details/2025/Dexcom-G7-15-Day-Receives-FDA-Clearance-the-Longest-Lasting-Wearable-and-Most-Accurate-CGM-System/default.aspx
+  type: press-release
+  lang: en
+  published: '2025-04-10'
+  accessed: '2026-12-24'
+- key: tempus-fy2025
+  title: 'Tempus Reports Fourth Quarter and Full Year 2025 Results'
+  publisher: 'Tempus AI'
+  url: https://investors.tempus.com/news/news-details/2026/Tempus-Reports-Fourth-Quarter-and-Full-Year-2025-Results-02-24-2026/default.aspx
+  type: press-release
+  lang: en
+  published: '2026-02-24'
+  accessed: '2026-12-24'
+---
+
+<LevelSection level={1} title="醫療的導航和行車記錄器">
+
+導航不會替你開車，但會提醒前面塞車；行車記錄器平常沒感覺，出事時才知道重要。數位醫療大多是這兩種角色：軟體在旁邊提醒，裝置持續記錄，最後做決定的還是醫護人員和病人。
+
+常見的產品有四類。AI 軟體在影像上標出可疑的地方。資訊系統保存病歷和檢查影像。遠距醫療讓病人在家看診。穿戴裝置持續量測身體數值，例如貼在皮膚上的血糖感測器。
+
+會影響診斷或治療的軟體，也算醫療器材，要經過主管機關審查。FDA 列出的 AI 醫材在 2026 年 9 月底有 1,709 件。<Cite k="fda-ai-list" />依行政命令，FDA 從 2026 年 11 月 16 日起把 AI 改稱「super intelligence（SI）」，清單名稱也跟著改。<Cite k="fda-si" />
+
+</LevelSection>
+
+<LevelSection level={2} title="同樣叫數位醫療，賺錢方式差很多">
+
+做給企業用的軟體最像一般雲端公司。<CompanyChip id="veeva" /> 賣系統給藥廠管理試驗、文件和業務，2026 會計年度營收 31.95 億美元，毛利率 75.5%，<Cite k="sec-veeva" />其中 26.84 億是訂閱費。<Cite k="veeva-fy2026" />藥廠把送審文件放進去以後，要搬走很麻煩，收入因此比較穩定。醫院用的影像和病歷系統也有類似特性：換系統要搬資料、重新訓練人員，成本不低。
+
+做裝置的公司靠耗材。<CompanyChip id="dexcom" /> 的感測器貼在皮膚上量血糖，最新一代最長用 15 天就要換新，<Cite k="dexcom-g7-15" />用的人越多，每個月賣出的耗材就越多。2025 年營收 46.62 億美元，毛利率 60.1%。<Cite k="sec-dexcom" />它同時是器材公司，也是資料公司，因為病人和醫師看的是手機上的曲線。
+
+做資料的公司則一份資料賣兩次。<CompanyChip id="tempus" /> 一邊替病人做癌症和遺傳病的基因檢測，一邊把累積的資料授權給藥廠等客戶做研究。2025 年營收 12.72 億美元，前一年是 6.93 億美元，<Cite k="sec-tempus" />其中檢測占 9.55 億，資料與應用占 3.16 億。成長有一部分來自併購基因檢測公司 Ambry。<Cite k="tempus-fy2025" />
+
+<Compare left={{ title: "軟體訂閱", items: ["客戶是醫院或藥廠", "導入慢，但客戶不容易離開", "毛利率高"] }} right={{ title: "裝置與檢測", items: ["客戶是病人和保險公司", "每次使用都有收入", "要負擔製造或實驗室成本"] }} />
+
+</LevelSection>
+
+<LevelSection level={3} title="通過審查，才走到一半">
+
+### 核准不等於有人付錢
+
+FDA 清單上的 AI 醫材在 2025 年增加 335 件，比前一年的 235 件多。<Cite k="fda-ai-list" />整份清單有 1,647 件的案號屬於 510(k)，也就是和既有產品比較的途徑。<Cite k="fda-ai-list" />這條路證明的是和已上市的產品實質相等，<Cite k="fda-510k-page" />不一定證明病人會因此活得更久或少住院。付款人想知道的正是後者。
+
+美國的 Medicare 從 2026 年 7 月開始一個 10 年的實驗，叫 ACCESS。參加的機構可以用科技協助管理高血壓、糖尿病等慢性病，定期領一筆管理費，但要有足夠比例的病人達到目標，例如血壓降下來，才能領到全額。<Cite k="cms-access" />從「做了就付」改成「有效才付」，對能拿出結果的公司有利。
+
+### 歐洲把 AI 規定延後
+
+歐盟在 2026 年修正人工智慧法，內建在產品裡的高風險 AI 系統，延到 2028 年 8 月 2 日才適用相關規定。<Cite k="eu-ai-omnibus" />醫療器材廠商多了準備時間，但原有的醫材法規照樣要遵守。
+
+### 模型會變舊
+
+病人組成、儀器和拍攝方式都會改變，今天準確的模型，過幾年可能走樣。醫院買 AI 時，除了看上市時的數字，也要問誰負責持續監測、出錯時怎麼處理。
+
+</LevelSection>
+
+## 台灣的角色
+
+台灣的優勢是健保資料集中，難處是各醫院的系統和資料格式不同，同一個 AI 工具換一家醫院就可能接不上。衛福部導入國際通用的病歷交換標準 FHIR，在不更動醫院原有系統的情況下轉換資料，已有長庚、馬偕和中山附醫三家醫學中心完成跨院病歷即時交換。衛福部也在建置三大 AI 中心，協助產品取得認證並銜接健保給付。<Cite k="mohw-roche" />
+
+<CompanyChip id="ebm-technologies" /> 從 1988 年開始做醫療影像系統，公司說協助過 3,500 多家醫療院所。<Cite k="ebm-site" />2026 年前三季營收 1.55 億元，毛利率 78.5%。<Cite k="q3-tpex" />毛利率像軟體公司，規模卻不大。台灣公司要長大，得把產品賣到海外，也就要重新面對每個國家的審查和付款規則。

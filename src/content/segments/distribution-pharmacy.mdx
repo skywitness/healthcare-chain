@@ -1,0 +1,222 @@
+---
+title: 藥品通路與藥局
+titleEn: Distribution & Pharmacy
+order: 11
+layer: care
+tagline: 把對的藥，在對的時間，送到對的人手上
+description: 藥做好以後，要靠批發商、藥局和管理藥費的中間人送到病人手上。這一頁說明通路為什麼營收很大、利潤很薄，以及美國 PBM 改革和台灣連鎖藥局的現況。
+upstream:
+- pharma
+- generics-biosimilars
+- medical-devices
+downstream:
+- providers
+- payers
+scope:
+  includes:
+  - 藥品批發與物流
+  - 連鎖藥局與社區藥局
+  - 藥品福利管理（PBM）
+  - 醫療用品零售
+  excludes:
+  - 藥廠自己的業務團隊（歸藥廠）
+  - 醫院內部的藥局（歸醫院與照護）
+whoPays: 藥局向批發商進貨，病人付部分負擔，其餘由健保或保險公司支付。台灣藥局也靠保健品、嬰幼兒用品等自費商品賺錢。
+keyFacts:
+- label: McKesson 2026 會計年度營收
+  value: 4,034.30 億美元
+  asOf: '2026-03-31'
+  src: sec-mckesson
+  basis: company
+  note: 毛利率只有 3.6%。會計年度結束於 2026-03-31。
+- label: CVS Health 2025 年營收
+  value: 4,020.67 億美元
+  asOf: '2025-12-31'
+  src: sec-cvs
+  basis: company
+  note: 包含保險（Aetna）、藥品福利管理和藥局，不只是門市。
+- label: 台灣健保特約藥局
+  value: 7,729 家
+  asOf: '2025-12-31'
+  src: mohw-pharmacy
+  basis: official
+  note: 2016 年是 6,107 家，10 年成長 27%。
+- label: 大樹 2026 年前三季營收
+  value: 新台幣 144.64 億元
+  asOf: '2026-09-30'
+  src: q3-tpex
+  basis: company
+  note: 毛利率 27.9%。
+- label: 杏一 2026 年前三季營收
+  value: 新台幣 59.78 億元
+  asOf: '2026-09-30'
+  src: q3-tpex
+  basis: company
+  note: 毛利率 33.7%。
+featuredCompanies:
+- mckesson
+- cvs-health
+- great-tree
+- medfirst
+taiwanRole: 台灣由健保統一支付藥費，沒有美國式的 PBM。連鎖藥局靠調劑處方和自費商品賺錢，上櫃公司以大樹和杏一為代表，前者是連鎖藥局，後者從醫院周邊的醫療用品店起家。
+glossary:
+- list-net-price
+- pbm
+- prescription-drug
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-seg-b
+  checkedBy: checker-seg-b
+  checkedOn: '2026-12-24'
+sources:
+- key: sec-mckesson
+  title: McKESSON CORPORATION：年報 XBRL 數據（companyfacts）
+  publisher: 美國證券交易委員會（SEC）
+  url: https://data.sec.gov/api/xbrl/companyfacts/CIK0000927653.json
+  type: filing
+  lang: en
+  accessed: '2026-12-24'
+- key: sec-cvs
+  title: CVS HEALTH Corp：年報 XBRL 數據（companyfacts）
+  publisher: 美國證券交易委員會（SEC）
+  url: https://data.sec.gov/api/xbrl/companyfacts/CIK0000064803.json
+  type: filing
+  lang: en
+  accessed: '2026-12-24'
+- key: mohw-pharmacy
+  title: 針對近日新聞報導健保藥局倒閉潮影響民眾領藥權益 健保署說明:健保特約藥局10年成長27%
+  publisher: 衛生福利部
+  url: https://www.mohw.gov.tw/cp-16-88516-1.html
+  type: government
+  lang: zh-TW
+  published: '2026-11-17'
+  accessed: '2026-12-24'
+- key: q3-tpex
+  title: 115 年第 3 季綜合損益表（一般業）
+  publisher: 櫃買中心開放資料
+  url: https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_ci
+  type: filing
+  lang: zh-TW
+  accessed: '2026-12-24'
+- key: kff-pbm
+  title: 'What to Know About Pharmacy Benefit Managers (PBMs) and Federal Efforts at Regulation'
+  publisher: 'KFF'
+  url: https://www.kff.org/other-health/what-to-know-about-pharmacy-benefit-managers-pbms-and-federal-efforts-at-regulation/
+  type: analyst
+  lang: en
+  published: '2026-02-09'
+  accessed: '2026-12-24'
+- key: us-pl119-75
+  title: 'Consolidated Appropriations Act, 2026（Public Law 119-75，第 6224、6702 條）'
+  publisher: '美國國會／GovInfo'
+  url: https://www.govinfo.gov/content/pkg/PLAW-119publ75/html/PLAW-119publ75.htm
+  type: law
+  lang: en
+  published: '2026-02-03'
+  accessed: '2026-12-24'
+- key: cvs-split
+  title: 'CVS Health Announces Intent to Create Two Distinct Leaders in Healthcare'
+  publisher: 'CVS Health'
+  url: https://investors.cvshealth.com/news/news-details/2026/CVS-Health-Announces-Intent-to-Create-Two-Distinct-Leaders-in-Healthcare/default.aspx
+  type: press-release
+  lang: en
+  published: '2026-11-04'
+  accessed: '2026-12-24'
+- key: paa
+  title: '藥事法（第 6-1、53-1 條）'
+  publisher: '全國法規資料庫'
+  url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030001
+  type: law
+  lang: zh-TW
+  accessed: '2026-12-24'
+- key: tfda-gdp
+  title: 'GDP 相關 Q&A（Q18：各實施階段）'
+  publisher: '衛生福利部食品藥物管理署'
+  url: https://www.fda.gov.tw/TC/faqContent.aspx?cid=132&id=1110
+  type: regulator
+  lang: zh-TW
+  published: '2026-10-28'
+  accessed: '2026-12-24'
+- key: nhi-medical
+  title: '全民健康保險醫療辦法（第 22 條）'
+  publisher: '全國法規資料庫'
+  url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060009
+  type: law
+  lang: zh-TW
+  published: '2024-06-20'
+  accessed: '2026-12-24'
+- key: udn-greattree
+  title: '大樹法說會／2027年台灣店數目標將拚520店、大陸擬開放加盟衝千店'
+  publisher: '聯合新聞網'
+  url: https://udn.com/news/story/7254/9405054
+  type: news
+  lang: zh-TW
+  published: '2026-03-26'
+  accessed: '2026-12-24'
+- key: udn-medfirst
+  title: '杏一法說會／兩岸展店轉趨審慎 強攻長照3.0商機'
+  publisher: '聯合新聞網'
+  url: https://udn.com/news/story/7254/9474527
+  type: news
+  lang: zh-TW
+  published: '2026-04-30'
+  accessed: '2026-12-24'
+- key: greattree-ar
+  title: '114 年度股東會年報（檔名 2025_6469_20260529F04.pdf）'
+  publisher: '大樹醫藥／公開資訊觀測站'
+  url: https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6469&year=115&mtype=F
+  type: annual-report
+  lang: zh-TW
+  published: '2026'
+  accessed: '2026-12-24'
+---
+
+<LevelSection level={1} title="藥品的物流中心和最後一站">
+
+網路購物的商品要先進倉庫，再分到各地門市，最後交到你手上。藥也是這樣，只是規定更嚴：有些藥全程要冷藏，政府公告的類別還要能追溯來源和流向，<Cite k="paa" />缺一種藥就可能有人沒藥可用。
+
+這個環節有三種角色。批發商從藥廠大量進貨，每天配送到醫院和藥局。藥局的藥師核對<Term id="prescription-drug">處方</Term>、交藥並提醒注意事項。兩者都要處理退貨、過期和庫存不足：進太多會報廢，進太少病人拿不到藥。
+
+美國還有第三種，叫<Term id="pbm">藥品福利管理公司（PBM）</Term>，替保險公司決定哪些藥有給付，並向藥廠談回扣。
+
+不是有倉庫就能批發藥品。在台灣，經營西藥批發要先通過食藥署檢查，取得運銷許可，檢查項目包括儲存、運輸、退回與回收。<Cite k="paa" />這項規定分階段實施，最後一批業者的期限是 2026 年 12 月 31 日。<Cite k="tfda-gdp" />
+
+</LevelSection>
+
+<LevelSection level={2} title="營收很大，利潤很薄">
+
+批發商賺的是搬運費。<CompanyChip id="mckesson" /> 2026 會計年度營收 4,034.30 億美元，毛利率只有 3.6%。<Cite k="sec-mckesson" />賣 100 元的藥，扣掉進貨成本大約剩 3.6 元，還要付倉庫、車隊和人事費用。這種生意要靠巨大的量和很低的錯誤率才撐得住，新進者很難搶。藥價上漲時批發商的營收會跟著變大，但賺到的錢不會等比例增加，所以看這類公司，毛利率和現金比營收更有參考價值。
+
+藥局的毛利比較高。台灣的 <CompanyChip id="great-tree" /> 前三季毛利率 27.9%，<CompanyChip id="medfirst" /> 是 33.7%，<Cite k="q3-tpex" />因為門市除了調劑，也賣自費商品：大樹 2025 年的營收裡，婦嬰用品占 33.9%、保健藥品占 27.9%，<Cite k="greattree-ar" />杏一賣醫療用品和輔具。<Cite k="udn-medfirst" />
+
+PBM 賺的是談判的錢。它代表大量保戶，可以對藥廠說：不給折扣，你的藥就不進給付名單。藥廠因此把<Term id="list-net-price">牌價</Term>訂高，再退回一部分。外界看到的價格，和藥廠真正收到的錢，常常差很遠。
+
+<Compare left={{ title: "批發商", items: ["先進貨，再轉賣給藥局和醫院", "營收包含整筆藥價，所以數字很大", "靠規模和物流效率賺薄利"] }} right={{ title: "PBM", items: ["不一定經手藥品", "靠管理費、回扣和自家郵購藥局賺錢", "影響哪些藥容易拿到給付"] }} />
+
+</LevelSection>
+
+<LevelSection level={3} title="中間人要改變收費方式">
+
+### 美國立法拆開 PBM 的收入和藥價
+
+美國三家最大的 PBM 處理近八成的處方申報，而且分別屬於 <CompanyChip id="unitedhealth" />、Cigna 和 <CompanyChip id="cvs-health" /> 這三個保險集團。<Cite k="kff-pbm" />批評者認為，藥價越高、回扣越多，PBM 反而越有利。
+
+國會在 2026 年 2 月通過改革，但兩項主要規定都還沒開始適用。聯邦醫療保險處方藥計畫（Medicare Part D）從 2028 年 1 月 1 日以後的計畫年度起，PBM 只能收固定金額的服務費，不能再跟藥價或回扣掛鉤。民間雇主的健康計畫晚一點，從 2028 年 8 月 3 日以後開始的計畫年度起，PBM 要把拿到的回扣全數交給計畫或承保的保險公司。<Cite k="us-pl119-75" />病人會不會因此少付錢還不確定，因為 PBM 和保險公司可能改從其他費用補回來。
+
+集團也在重新分工。CVS Health 在 2026 年 11 月宣布，要把藥局分拆成獨立公司，保險和 PBM 留在原公司，預計 2028 年上半年完成。<Cite k="cvs-split" />
+
+### 藥局關門，還是藥局變多？
+
+台灣在 2026 年 11 月出現「藥局倒閉潮」的報導，說一年少了 247 家。健保署回應，那是財政部統計的西藥零售店家數；和健保簽約的特約藥局在 2025 年有 7,729 家，10 年來成長 27%。<Cite k="mohw-pharmacy" />兩個數字的計算範圍不同，可以同時成立。讀這類新聞，先看它數的是哪一種店。
+
+</LevelSection>
+
+## 台灣的角色
+
+台灣的藥費由健保統一支付，藥價也由健保決定，所以沒有美國式的 PBM。藥局的處方收入受支付標準限制，要成長就得多開店、多接慢性病處方，或多賣自費商品。慢性病處方為什麼重要？一張慢性病連續處方箋可以分次領藥，每次最多領 30 天份，總量最多 90 天份。<Cite k="nhi-medical" />病人每個月都要回來一次，也可能順手買別的東西。
+
+<CompanyChip id="great-tree" /> 走連鎖展店，2025 年底有 428 家門市。它說過去三年同業加價搶人、搶店又削價，壓縮了整個行業的獲利。<Cite k="udn-greattree" /><CompanyChip id="medfirst" /> 從醫院周邊的醫療用品店起家，台灣有 226 家醫院型門市和 88 家社區型門市。<Cite k="udn-medfirst" />兩家公司 2026 年前三季營收分別是 144.64 億元和 59.78 億元。<Cite k="q3-tpex" />
+
+政策也在重新看待藥品供應的安全。行政院核定的藥物韌性計畫從 2026 年執行到 2029 年，總經費 240 億元，內容包含自主製造、安全儲備和供應調度。<Cite k="mohw-pharmacy" />通路商掌握庫存和配送，通常最早知道哪一種藥快要不夠。

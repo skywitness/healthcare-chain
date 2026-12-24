@@ -1,0 +1,318 @@
+---
+title: 學名藥與生物相似藥
+titleEn: Generics & Biosimilars
+order: 8
+layer: medicines
+tagline: 專利到期後，讓同一種藥有第二家、第三家廠商可選
+description: 原廠藥的保護到期後，其他藥廠用同樣的有效成分做出學名藥，或做出高度相似的生物相似藥。這一頁說明它們怎麼核准、為什麼便宜，以及廠商靠什麼賺錢。
+upstream:
+- api-materials
+- cdmo
+downstream:
+- distribution-pharmacy
+- providers
+- payers
+scope:
+  includes:
+  - 學名藥（小分子藥的同成分產品）
+  - 生物相似藥（生物藥的高度相似產品）
+  - 改良劑型與專科製劑
+  excludes:
+  - 原廠專利藥（歸大型藥廠）
+  - 只賣原料、不賣成品藥的公司（歸原料藥）
+whoPays: 健保、保險公司和醫院買單，付款人通常要求比原廠便宜；沒有給付的品項由病人自費。
+keyFacts:
+- label: 美國 2025 會計年度核准的學名藥申請
+  value: 689 件
+  asOf: '2025-09-30'
+  src: fda-gdufa
+  basis: official
+  note: FDA 給國會的年度報告。會計年度是 2024 年 10 月到 2025 年 9 月。另有 250 件是暫時核准，也就是審查已過，但原廠的專利或獨占期還沒結束。
+- label: FDA 核准的生物相似藥
+  value: 95 項
+  asOf: '2026-12-16'
+  src: fda-biosimilar-list
+  basis: official
+  note: 依 FDA 清單逐列計算，查詢日 2026-12-24；一列可能包含兩個商品名。
+- label: 歐盟目前有效的生物相似藥許可
+  value: 155 項
+  asOf: '2026-12-24'
+  src: ema-list
+  basis: official
+  note: EMA 藥品清單中人用藥、biosimilar 為 Yes、狀態為 Authorised 的筆數，涵蓋 27 種有效成分。
+- label: Teva 2025 年營收
+  value: 172.58 億美元
+  asOf: '2025-12-31'
+  src: sec-teva
+  basis: company
+  note: 毛利率 51.8%。Teva 同時賣學名藥和自有品牌新藥。
+- label: 美時 2026 年前三季營收
+  value: 新台幣 248.18 億元
+  asOf: '2026-09-30'
+  src: q3-twse
+  basis: company
+  note: 已超過 2025 年全年的 205.01 億元，公司說明成長來自併入美國 Alvogen 與 B2B 業務。
+featuredCompanies:
+- teva
+- sandoz
+- lotus
+- tty-biopharm
+- yungshin
+taiwanRole: 台灣的藥價由健保決定，過了專利期會逐年調降，所以有些公司往海外找成長。美時靠併購進入美國市場，永信賣品項很多的學名藥，東洋的產品集中在癌症與感染用藥。
+glossary:
+- biologic
+- biosimilar
+- generic-drug
+- patent
+- patent-cliff
+- peptide
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-seg-b
+  checkedBy: checker-seg-b
+  checkedOn: '2026-12-24'
+sources:
+- key: fda-gdufa
+  title: 'Generic Drug User Fee Amendments, FY 2025 Performance Report to Congress'
+  publisher: '美國 FDA'
+  url: https://www.fda.gov/media/191187/download
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: fda-biosimilar-list
+  title: Biosimilar Product Information
+  publisher: 美國 FDA
+  url: https://www.fda.gov/drugs/biosimilars/biosimilar-product-information
+  type: regulator
+  lang: en
+  published: '2026-12-16'
+  accessed: '2026-12-24'
+- key: ema-list
+  title: EMA 藥品清單（medicines output, JSON）
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json
+  type: dataset
+  lang: en
+  published: '2026-12-24'
+  accessed: '2026-12-24'
+- key: sec-teva
+  title: TEVA PHARMACEUTICAL INDUSTRIES LIMITED：年報 XBRL 數據（companyfacts）
+  publisher: 美國證券交易委員會（SEC）
+  url: https://data.sec.gov/api/xbrl/companyfacts/CIK0000818686.json
+  type: filing
+  lang: en
+  accessed: '2026-12-24'
+- key: q3-twse
+  title: 115 年第 3 季綜合損益表（一般業）
+  publisher: 證券交易所開放資料
+  url: https://openapi.twse.com.tw/v1/opendata/t187ap06_L_ci
+  type: filing
+  lang: zh-TW
+  accessed: '2026-12-24'
+- key: mops-2025
+  title: 114 年 12 月上市公司營業收入彙總表（含全年累計）
+  publisher: 公開資訊觀測站
+  url: https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_114_12_0.html
+  type: monthly-revenue
+  lang: zh-TW
+  accessed: '2026-12-24'
+  note: 未經會計師查核的自結合併營收
+- key: fda-generic-facts
+  title: Generic Drug Facts
+  publisher: 美國 FDA
+  url: https://www.fda.gov/drugs/generic-drugs/generic-drug-facts
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: fda-biosimilar-draft
+  title: FDA Moves to Accelerate Biosimilar Development and Lower Drug Costs
+  publisher: 美國 FDA
+  url: https://www.fda.gov/news-events/press-announcements/fda-moves-accelerate-biosimilar-development-and-lower-drug-costs
+  type: regulator
+  lang: en
+  published: '2025-10-29'
+  accessed: '2026-12-24'
+- key: globalnews-sema
+  title: 'Health Canada approves country''s 1st generic version of Ozempic'
+  publisher: 'Global News'
+  url: https://globalnews.ca/news/11821381/health-canada-generic-ozempic-semaglutide-approval/
+  type: news
+  lang: en
+  published: '2026-04-29'
+  accessed: '2026-12-24'
+- key: ctv-svemia
+  title: 'First generic weight-loss injection approved in Canada'
+  publisher: 'CTV News'
+  url: https://www.ctvnews.ca/health/article/health-canada-approves-first-generic-semaglutide-for-weight-loss/
+  type: news
+  lang: en
+  published: '2026-06-29'
+  accessed: '2026-12-24'
+- key: sandoz-canada
+  title: Sandoz receives regulatory approval for generic semaglutide in Canada
+  publisher: Sandoz
+  url: https://www.sandoz.com/sandoz-receives-regulatory-approval-generic-semaglutide-canada-paving-way-expand-patient-access-key/
+  type: press-release
+  lang: en
+  published: '2026-09-18'
+  accessed: '2026-12-24'
+- key: novo-9m
+  title: Financial report for the period 1 January 2026 to 30 September 2026
+  publisher: Novo Nordisk
+  url: https://ml-eu.globenewswire.com/Resource/Download/8d56aec0-b469-4180-81ee-3c3c000beca2
+  type: press-release
+  lang: en
+  published: '2026-11-04'
+  accessed: '2026-12-24'
+- key: nhi-act
+  title: 全民健康保險法
+  publisher: 全國法規資料庫
+  url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060001
+  type: law
+  lang: zh-TW
+  published: '2023-06-28'
+  accessed: '2026-12-24'
+- key: lotus-alvogen
+  title: Alvogen US Acquisition Completed; Lotus Strengthens Global Specialty Pharma Platform
+  publisher: 美時化學製藥（Lotus）
+  url: https://www.lotuspharm.com/en/newsroom/news-page/11
+  type: press-release
+  lang: en
+  published: '2025-12-03'
+  accessed: '2026-12-24'
+- key: lotus-9m
+  title: Lotus Pharmaceutical Reports Results for the First Nine Months of 2026
+  publisher: 美時化學製藥（Lotus）
+  url: https://www.lotuspharm.com/en/newsroom/news-page/345
+  type: press-release
+  lang: en
+  published: '2026-11-12'
+  accessed: '2026-12-24'
+- key: lotus-galenicum
+  title: Lotus and Galenicum Enter Exclusive License and Supply Agreement for Oral Semaglutide in the US and South Korea
+  publisher: 美時化學製藥（Lotus）
+  url: https://www.lotuspharm.com/en/newsroom/news-page/348
+  type: press-release
+  lang: en
+  published: '2026-11-26'
+  accessed: '2026-12-24'
+- key: rev-twse
+  title: 上市公司每月營業收入彙總表（2026 年 11 月）
+  publisher: 證券交易所開放資料
+  url: https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+  type: monthly-revenue
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-24'
+- key: rev-tpex
+  title: 上櫃公司每月營業收入彙總表（2026 年 11 月）
+  publisher: 櫃買中心開放資料
+  url: https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O
+  type: monthly-revenue
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-24'
+- key: fda-180
+  title: 'Patent Certifications and Suitability Petitions'
+  publisher: '美國 FDA'
+  url: https://www.fda.gov/drugs/abbreviated-new-drug-application-anda/patent-certifications-and-suitability-petitions
+  type: regulator
+  lang: en
+  published: '2026-12-16'
+  accessed: '2026-12-24'
+- key: fda-ces
+  title: 'Scientific Considerations in Demonstrating Biosimilarity to a Reference Product: Updated Recommendations for Assessing the Need for Comparative Efficacy Studies（指引草案頁）'
+  publisher: '美國 FDA'
+  url: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/scientific-considerations-demonstrating-biosimilarity-reference-product-updated-recommendations
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: six-sandoz
+  title: 'Sandoz Lists at SIX Swiss Exchange'
+  publisher: 'SIX Group'
+  url: https://www.six-group.com/en/newsroom/media-releases/2023/20231004-sandoz-spin-off.html
+  type: press-release
+  lang: en
+  published: '2023-10-04'
+  accessed: '2026-12-24'
+- key: sandoz-fy2025
+  title: 'Sandoz FY 2025 results announcement'
+  publisher: 'Sandoz'
+  url: https://sandoz-com.cms.sandoz.com/sites/default/files/2026-02/FY%202025%20results%20announcement.pdf
+  type: press-release
+  lang: en
+  published: '2026-02-25'
+  accessed: '2026-12-24'
+- key: nhi-2025-reform
+  title: '推動健保藥政改革，提升藥品供應韌性'
+  publisher: '衛生福利部'
+  url: https://www.mohw.gov.tw/cp-16-82330-1.html
+  type: government
+  lang: zh-TW
+  published: '2025-04-29'
+  accessed: '2026-12-24'
+- key: tty-site
+  title: '台灣東洋公司網站'
+  publisher: '台灣東洋藥品'
+  url: https://www.tty.com.tw/
+  type: company-site
+  lang: zh-TW
+  accessed: '2026-12-24'
+- key: yungshin-site
+  title: '永信國際投資控股：業務範圍'
+  publisher: '永信國際投資控股'
+  url: https://www.yungshingroup.com/tw/business
+  type: company-site
+  lang: zh-TW
+  accessed: '2026-12-24'
+---
+
+<LevelSection level={1} title="專利到期後的第二家廠商">
+
+一道招牌菜賣了二十年，食譜的保護到期，別家餐廳就能照著做。客人吃到的味道要一樣，價格通常會低一些。藥也是這樣：原廠的<Term id="patent">專利</Term>到期後，其他藥廠可以用同樣的有效成分推出<Term id="generic-drug">學名藥</Term>。
+
+學名藥便宜，是因為省掉了最貴的一段。原廠已經用大型試驗證明藥有效，學名藥廠只要證明自己的產品進入血液的速度和量與原廠相當，不必重做動物實驗和大型療效試驗。FDA 的說法是：只有一家學名藥競爭時，價格大約降 30%；有五家時，降幅接近 85%。<Cite k="fda-generic-facts" />
+
+抗體這類<Term id="biologic">生物藥</Term>由活細胞製造，別家工廠做不出完全一樣的分子，只能做到高度相似，所以另外叫<Term id="biosimilar">生物相似藥</Term>。它要做的比對和試驗比較多，花的錢也比較多。
+
+</LevelSection>
+
+<LevelSection level={2} title="先到的人賺得多，後到的人拚成本">
+
+學名藥的利潤取決於同一個藥有幾家競爭。第一家上市時還能賣好價錢，家數一多，價格就快速往下走。廠商因此有三種做法：搶先送件、把產量做大壓低成本，或挑別人做不來的品項，例如長效針劑和吸入劑。
+
+搶先為什麼值得？美國的規定是，最早送件並主張原廠專利無效或自己沒有侵權的申請人，通常可以獨家賣 180 天的學名藥。原廠若在 45 天內提告，FDA 的核准一般要先停 30 個月，等法院處理。<Cite k="fda-180" />
+
+美國 2025 會計年度核准了 689 件學名藥申請，<Cite k="fda-gdufa" />平均每個工作天超過兩件。生物相似藥少得多：FDA 從 2015 年開始核准，到 2026 年 12 月中累計 95 項。<Cite k="fda-biosimilar-list" />歐盟起步較早，目前有效的許可有 155 項，其中光是用於骨質疏鬆和癌症骨骼病變的 denosumab 就占 30 項。<Cite k="ema-list" />同一個成分擠進這麼多產品，價格競爭恐怕不會比學名藥溫和。
+
+<Compare left={{ title: "學名藥", items: ["對象是小分子藥，可以做出相同的有效成分", "證明人體吸收程度與原廠相當", "競爭家數多，價格掉得快"] }} right={{ title: "生物相似藥", items: ["對象是抗體等生物藥，只能做到高度相似", "要做大量分析比對，過去常要加做療效比較試驗", "投入較高，能做的廠商較少"] }} />
+
+<CompanyChip id="teva" /> 是全球規模很大的學名藥廠，2025 年營收 172.58 億美元。<Cite k="sec-teva" />它也賣自己的品牌新藥，這是學名藥廠常走的路：用穩定但薄利的產品，養利潤較高的產品。<CompanyChip id="sandoz" /> 在 2023 年 10 月從諾華分拆上市，<Cite k="six-sandoz" />專做學名藥與生物相似藥。它 2025 年營收 110.86 億美元，生物相似藥占三成。<Cite k="sandoz-fy2025" />
+
+</LevelSection>
+
+<LevelSection level={3} title="2025–2026 年的三個拉扯">
+
+### 門檻要不要降低
+
+FDA 在 2025 年 10 月提出指引草案，打算減少生物相似藥的療效比較試驗。FDA 說這種試驗要花 1 到 3 年、平均 2,400 萬美元，辨識差異的能力卻不如實驗室分析。<Cite k="fda-biosimilar-draft" />到 2026 年 12 月，這份文件在 FDA 網站上仍標示為草案。<Cite k="fda-ces" />如果門檻真的降低，會有更多廠商進場；原本靠「做得起試驗」取得優勢的公司，領先也會縮小。
+
+### 專利到期，不等於馬上有便宜的藥
+
+FDA 在同一份公告裡提到，未來十年專利到期的生物藥，目前只有約一成有人在開發相似藥。<Cite k="fda-biosimilar-draft" />市場太小、製程太難，或原廠還有其他專利，都可能讓廠商不願投入。原廠面對的營收下滑叫<Term id="patent-cliff">專利懸崖</Term>，但並不是每個藥都會掉下去。
+
+### GLP-1 的第一批學名藥
+
+<DrugChip id="semaglutide" /> 在部分國家的保護已經到期。加拿大在 2026 年 4 月核准第一個學名藥，由印度的 Dr. Reddy’s 生產，用於第二型糖尿病。<Cite k="globalnews-sema" />6 月底又核准第一個用於體重控制的學名藥，由當地的 Apotex 生產。<Cite k="ctv-svemia" />Sandoz 的糖尿病用產品則在 9 月取得加拿大核准。<Cite k="sandoz-canada" />諾和諾德（Novo Nordisk）在財報裡，也把部分市場失去獨占列為 2026 年營收的不利因素。<Cite k="novo-9m" />這類藥是<Term id="peptide">胜肽</Term>，又裝在注射筆裡，比一般藥錠難做，會是學名藥廠製造能力的考驗。背景見 <DiseaseLink id="obesity-diabetes" />。
+
+</LevelSection>
+
+## 台灣的角色
+
+台灣的藥價由健保決定。《全民健康保險法》第 46 條規定，藥品過了專利期，從第一年起開始調降價格，五年內逐步調到合理價格。<Cite k="nhi-act" />2025 年 4 月公布的新規定也給了誘因：原廠藥過專利期五年內，前兩張國內製造的學名藥或生物相似藥許可證，健保最高可以給到和原廠藥相同的價格。<Cite k="nhi-2025-reform" />
+
+國內市場有限，有些公司往外走。<CompanyChip id="lotus" /> 是最明顯的例子。它在 2025 年 12 月完成收購美國的 Alvogen，取得當地的研發、生產與銷售據點。<Cite k="lotus-alvogen" />2026 年前三季營收 248.18 億元，<Cite k="q3-twse" />已經超過 2025 年全年的 205.01 億元，<Cite k="mops-2025" />公司說主要來自併入 Alvogen 和 B2B 業務。<Cite k="lotus-9m" />11 月它又和西班牙的 Galenicum 簽約，取得口服司美格魯肽學名藥在美國與南韓的獨家銷售權，在台灣等亞洲市場也有銷售權。<Cite k="lotus-galenicum" />這項產品還要通過審查，什麼時候能賣也要看各地的專利。
+
+<CompanyChip id="tty-biopharm" /> 的產品集中在癌症和抗感染用藥，<Cite k="tty-site" />2026 年 11 月營收 5.44 億元。<Cite k="rev-tpex" /><CompanyChip id="yungshin" /> 做學名藥約 60 年，也賣指示藥、動物用藥和保健品，<Cite k="yungshin-site" />同月營收 7.42 億元。<Cite k="rev-twse" />學名藥的上游見 <SegmentChip id="api-materials" />。

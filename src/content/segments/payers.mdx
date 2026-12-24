@@ -1,0 +1,182 @@
+---
+title: 健保與保險
+titleEn: Payers
+order: 13
+layer: care
+tagline: 決定誰付錢、付多少，也決定哪些產品有市場
+description: 健保和保險公司先收保費，再替病人付醫療費。這一頁說明付款人怎麼決定給付和價格，以及美國與台灣在 2025–2026 年面對的支出壓力。
+upstream:
+- providers
+- distribution-pharmacy
+downstream: []
+scope:
+  includes:
+  - 公共健康保險，例如台灣健保和美國 Medicare
+  - 商業健康保險公司
+  - 給付審查與價格談判
+  excludes:
+  - 藥品福利管理業務（歸藥品通路與藥局）
+  - 負責核准上市的主管機關（見審查與定價）
+whoPays: 錢來自民眾、雇主和政府。台灣由三方分擔健保費；美國由雇主保險、政府保險和個人分別負擔。
+keyFacts:
+- label: 美國 2025 年全國醫療支出
+  value: 5.7 兆美元
+  asOf: '2025-12-31'
+  src: cms-nhe
+  basis: official
+  note: 比前一年增加 7.6%，平均每人 16,667 美元，占 GDP 的 18.5%。
+- label: 台灣 2027 年健保總額（協商結果）
+  value: 新台幣 10,434.47 億元
+  asOf: '2026-10-28'
+  src: nhic-2026-11
+  basis: official
+  note: 成長 5.5%，首次超過 1 兆元。健保會 9 月 23 日協商、10 月 28 日確認，之後報請衛福部核定；到 2026-12-24 本站沒有查到核定公告。金額是預估值。
+- label: UnitedHealth 2025 年營收
+  value: 4,475.67 億美元
+  asOf: '2025-12-31'
+  src: sec-unh
+  basis: company
+  note: 包含保險和旗下的醫療服務、藥品福利管理業務。
+- label: Elevance Health 2025 年營收
+  value: 1,991.25 億美元
+  asOf: '2025-12-31'
+  src: sec-elevance
+  basis: company
+  note: 2024 年是 1,770.11 億美元。
+- label: 美國 Medicare 2027 年適用議定價格的藥
+  value: 15 種
+  asOf: '2027-01-01'
+  src: cms-mfp-2027
+  basis: official
+  note: 第二批談判結果，2027-01-01 生效。
+featuredCompanies:
+- nhia
+- unitedhealth
+- elevance
+taiwanRole: 健保署是台灣最主要的付款人，價格由健保訂定，總支出有上限。新藥和新醫材能不能普及，多半取決於有沒有健保給付。
+glossary:
+- nhi-taiwan
+- tfda
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-seg-b
+  checkedBy: checker-seg-b
+  checkedOn: '2026-12-24'
+sources:
+- key: cms-nhe
+  title: NHE Fact Sheet
+  publisher: 美國 CMS
+  url: https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet
+  type: government
+  lang: en
+  published: '2026-12-16'
+  accessed: '2026-12-24'
+- key: mohw-budget
+  title: '116年度健保總額協商達共識 首度正式突破1兆元'
+  publisher: '衛生福利部'
+  url: https://www.mohw.gov.tw/cp-16-88068-1.html
+  type: government
+  lang: zh-TW
+  published: '2026-09-24'
+  accessed: '2026-12-24'
+- key: nhic-2026-11
+  title: '全民健康保險會第 7 屆 115 年第 10 次委員會議資料（含第 9 次會議紀錄）'
+  publisher: '衛生福利部全民健康保險會'
+  url: https://www.mohw.gov.tw/dl-103922-d44248dc-4b85-4029-b36b-205f239202dd.html
+  type: government
+  lang: zh-TW
+  published: '2026-11-25'
+  accessed: '2026-12-24'
+- key: nhic-2026-11-min
+  title: '全民健康保險會第 7 屆 115 年第 10 次委員會議紀錄'
+  publisher: '衛生福利部全民健康保險會'
+  url: https://www.mohw.gov.tw/dl-103924-c6f6647a-0ee9-4b45-b9bd-d54f39ba814b.html
+  type: government
+  lang: zh-TW
+  accessed: '2026-12-24'
+- key: sec-unh
+  title: UnitedHealth Group Incorporated：年報 XBRL 數據（companyfacts）
+  publisher: 美國證券交易委員會（SEC）
+  url: https://data.sec.gov/api/xbrl/companyfacts/CIK0000731766.json
+  type: filing
+  lang: en
+  accessed: '2026-12-24'
+- key: sec-elevance
+  title: Elevance Health, Inc.：年報 XBRL 數據（companyfacts）
+  publisher: 美國證券交易委員會（SEC）
+  url: https://data.sec.gov/api/xbrl/companyfacts/CIK0001156039.json
+  type: filing
+  lang: en
+  accessed: '2026-12-24'
+- key: cms-mfp-2027
+  title: 'Medicare Drug Price Negotiation Program: Negotiated Prices for Initial Price Applicability Year 2027'
+  publisher: 美國 CMS
+  url: https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2027.pdf
+  type: government
+  lang: en
+  accessed: '2026-12-24'
+- key: nhi-act
+  title: 全民健康保險法
+  publisher: 全國法規資料庫
+  url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060001
+  type: law
+  lang: zh-TW
+  published: '2023-06-28'
+  accessed: '2026-12-24'
+- key: cms-bridge
+  title: Medicare GLP-1 Bridge
+  publisher: 美國 CMS
+  url: https://www.cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge
+  type: government
+  lang: en
+  published: '2026-07-13'
+  accessed: '2026-12-24'
+---
+
+<LevelSection level={1} title="大家先湊錢，生病的人先用">
+
+住同一棟大樓的人每個月繳管理費，電梯壞了就從公積金付，不必由剛好搭電梯的人全額負擔。健康保險也是這個道理：健康的時候繳保費，生病時由大家的錢來付。
+
+管這筆錢的人叫付款人。它要回答三個問題：哪些治療付錢、付多少、付給哪些病人。上游公司的產品就算核准了，沒有人付錢，用的人還是很少。<Term id="tfda">食藥署</Term>這類主管機關只判斷產品是否安全有效，付款人還要多問一句：多花這筆錢值不值得？
+
+台灣由<Term id="nhi-taiwan">全民健保</Term>一家負責，法律規定是強制性的社會保險。<Cite k="nhi-act" />美國則有很多付款人：老人用聯邦的 Medicare，低收入者用 Medicaid，上班族多半用雇主買的商業保險。
+
+</LevelSection>
+
+<LevelSection level={2} title="付款人手上的三個工具">
+
+第一個是價格。<CompanyChip id="nhia" /> 和專家、醫界、雇主、民眾代表共同擬訂藥品的給付項目與支付標準，再報主管機關核定。<Cite k="nhi-act" />美國的保險公司則各自和藥廠、醫院議價。
+
+第二個是總量。台灣每年先談好一整年的醫療總額，各部門在額度內分配。醫院和診所申報時用的是「點數」，不是金額；健保署拿總額除以審查後的總點數，才算出一點值多少錢。<Cite k="nhi-act" />大家做得越多，每一點就越不值錢。
+
+第三個是部分負擔。法律規定門診自付 20%，沒有轉診就直接去醫學中心，比例可以到 50%，用意是讓小病先看診所；實務上多用固定金額收取。<Cite k="nhi-act" />
+
+<Compare left={{ title: "台灣健保", items: ["單一付款人，全民強制加入", "價格公開，由健保統一訂定", "總額先談好，超出時由醫界分攤"] }} right={{ title: "美國商業保險", items: ["多家競爭，雇主每年可以換", "價格各自協商，外界不容易看到", "支出超過預期時，隔年調高保費"] }} />
+
+商業保險公司的賺法是收進保費、付出醫療費，賺中間的差額。<CompanyChip id="unitedhealth" /> 2025 年營收 4,475.67 億美元，<Cite k="sec-unh" /><CompanyChip id="elevance" /> 是 1,991.25 億美元。<Cite k="sec-elevance" />營收大不等於好賺，只要病人用的醫療比預估多一點，利潤就會被吃掉。所以保險公司會要求部分治療先申請再使用，這能控制支出，也常引起病人和醫師不滿。
+
+</LevelSection>
+
+<LevelSection level={3} title="支出長得比經濟快">
+
+### 美國：每一種保險都在漲
+
+2025 年美國醫療支出成長 7.6%，達到 5.7 兆美元，占 GDP 的比重從前一年的 18.0% 升到 18.5%。Medicaid 增加 9.6%，Medicare 增加 8.3%，商業保險增加 8.2%，沒有哪一塊是例外。以項目來看，處方藥增加 10.2%，比醫院的 9.7% 和醫師服務的 7.2% 都快。<Cite k="cms-nhe" />
+
+### 政府開始直接談藥價
+
+Medicare 過去不能和藥廠談價格。第二批談判有 15 種藥，議定價格從 2027 年 1 月 1 日生效；司美格魯肽（semaglutide）30 天的價格是 274 美元，比 2024 年牌價 959 美元低 71%。<Cite k="cms-mfp-2027" />對藥廠來說，美國不再是可以完全自由訂價的市場，新藥上市時就要把日後被議價的可能算進去。
+
+### 減重藥要不要付？
+
+這類藥有效果的證據，使用人數又多，全部給付會是一大筆錢。Medicare 用一個短期示範計畫試行，時間是 2026 年 7 月到 2027 年底，病人每次付 50 美元。<Cite k="cms-bridge" />詳情見 <DiseaseLink id="obesity-diabetes" />。
+
+</LevelSection>
+
+## 台灣的角色
+
+健保署是台灣最重要的付款人。2027 年的健保總額協商結果是 10,434.47 億元，第一次超過 1 兆元，<Cite k="mohw-budget" />還要衛福部核定才算定案。<Cite k="nhic-2026-11" />健保會也在 11 月建議，2027 年的費率維持 5.17%，之後送行政院核定。<Cite k="nhic-2026-11-min" />健保署估計，加上政府額外撥補的 600 億元，2027 年底的安全準備約當 2.93 個月的支出，還在法定 1 到 3 個月的範圍內。如果之後沒有撥補，2030 年的費率要調到 5.70% 才撐得住。<Cite k="nhic-2026-11" />法律把費率上限訂在 6%，政府每年負擔的經費，不得低於保險經費扣掉法定收入後的 36%。<Cite k="nhi-act" />
+
+這些數字說明健保為什麼對新藥價格很謹慎：總額有上限，新藥要進來，就得從別的地方省。藥品過了專利期，價格要在五年內逐步調降，<Cite k="nhi-act" />省下的錢可以拿來付新藥。廠商常抱怨台灣上市晚、價格低，健保署則要守住全民都用得起的底線。兩邊的說法都有道理，也是每年協商的主題。

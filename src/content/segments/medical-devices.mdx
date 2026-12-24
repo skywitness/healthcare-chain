@@ -1,0 +1,247 @@
+---
+title: 醫療器材
+titleEn: Medical Devices
+order: 9
+layer: devices
+tagline: 從隱形眼鏡到手術機器人，靠器材本身而不是藥效幫助病人
+description: 醫療器材包含隱形眼鏡、血糖機、心臟支架和手術機器人。這一頁說明器材怎麼依風險分級審查、公司怎麼靠耗材賺錢，以及台灣公司擅長的位置。
+upstream:
+- clinical-cro
+downstream:
+- distribution-pharmacy
+- providers
+scope:
+  includes:
+  - 植入物、心血管與骨科器材
+  - 手術機器人與手術器械
+  - 血糖機、隱形眼鏡等民眾自己使用的器材
+  - 器材代工與精密零件
+  excludes:
+  - 檢驗試劑與影像設備（歸檢驗診斷與影像）
+  - 以軟體為主的醫療 AI（歸數位醫療）
+whoPays: 醫院採購設備與耗材，再由健保或保險給付；隱形眼鏡、血糖試紙等多由民眾自費。
+keyFacts:
+- label: 美國 2025 年通過的 510(k)
+  value: 3,198 件
+  asOf: '2025-12-31'
+  src: fda-510k
+  basis: official
+  note: openFDA device/510k，決定日在 2025 年，資料更新至 2026-12-14。只計「實質相等」的決定（代碼 SESE 3,186 件、SESK 6 件、SESU 5 件、SESD 1 件），不含同一資料庫裡 27 件 De Novo 核准（代碼 DENG）。
+- label: 其中申請人在台灣的件數
+  value: 66 件
+  asOf: '2025-12-31'
+  src: fda-510k-country
+  basis: official
+  note: 同樣只計實質相等的決定，依申請人國別分；美國 1,526 件、中國 535 件、南韓 156 件。
+- label: 達文西手術系統全球裝機量
+  value: 12,094 台
+  asOf: '2026-09-30'
+  src: intuitive-q3
+  basis: company
+  note: 一年前是 10,763 台，增加 12%。
+- label: Medtronic 2026 會計年度營收
+  value: 363.64 億美元
+  asOf: '2026-04-24'
+  src: sec-medtronic
+  basis: company
+  note: 毛利率 65.0%。會計年度結束於 2026-04-24。
+- label: 晶碩 2026 年前三季毛利率
+  value: 52.8%
+  asOf: '2026-09-30'
+  src: q3-twse
+  basis: company
+  note: 同期營收新台幣 62.47 億元。
+featuredCompanies:
+- medtronic
+- abbott
+- intuitive
+- st-shine
+- pegavision
+- intai
+- taidoc
+taiwanRole: 代表性的台灣公司做隱形眼鏡、血糖監測和手術器械代工，靠精密製造與大量生產供應國際客戶。
+glossary:
+- device-class
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-seg-b
+  checkedBy: checker-seg-b
+  checkedOn: '2026-12-24'
+sources:
+- key: fda-510k
+  title: openFDA：2025 年 510(k) 決定
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/device/510k.json?search=decision_date:%5B2025-01-01+TO+2025-12-31%5D&count=decision_code.exact
+  type: dataset
+  lang: en
+  accessed: '2026-12-24'
+- key: fda-510k-country
+  title: openFDA：2025 年通過的 510(k)，依申請人國別
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/device/510k.json?search=decision_date:%5B2025-01-01+TO+2025-12-31%5D+AND+decision_code:(SESE+OR+SESK+OR+SESU+OR+SESD)&count=country_code
+  type: dataset
+  lang: en
+  accessed: '2026-12-24'
+- key: intuitive-q3
+  title: Intuitive Announces Third Quarter Earnings
+  publisher: Intuitive（GlobeNewswire，刊於 Morningstar）
+  url: https://www.morningstar.com/news/globe-newswire/9849716/intuitive-announces-third-quarter-earnings
+  type: press-release
+  lang: en
+  published: '2026-10-20'
+  accessed: '2026-12-24'
+- key: sec-medtronic
+  title: Medtronic plc：年報 XBRL 數據（companyfacts）
+  publisher: 美國證券交易委員會（SEC）
+  url: https://data.sec.gov/api/xbrl/companyfacts/CIK0001613103.json
+  type: filing
+  lang: en
+  accessed: '2026-12-24'
+- key: q3-twse
+  title: 115 年第 3 季綜合損益表（一般業）
+  publisher: 證券交易所開放資料
+  url: https://openapi.twse.com.tw/v1/opendata/t187ap06_L_ci
+  type: filing
+  lang: zh-TW
+  accessed: '2026-12-24'
+- key: q3-tpex
+  title: 115 年第 3 季綜合損益表（一般業）
+  publisher: 櫃買中心開放資料
+  url: https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_ci
+  type: filing
+  lang: zh-TW
+  accessed: '2026-12-24'
+- key: tw-device-class
+  title: 醫療器材分類分級管理辦法
+  publisher: 全國法規資料庫
+  url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030120
+  type: law
+  lang: zh-TW
+  published: '2023-08-22'
+  accessed: '2026-12-24'
+- key: fda-classify
+  title: Classify Your Medical Device
+  publisher: 美國 FDA
+  url: https://www.fda.gov/medical-devices/overview-device-regulation/classify-your-medical-device
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: fda-qmsr
+  title: Quality Management System Regulation (QMSR)
+  publisher: 美國 FDA
+  url: https://www.fda.gov/medical-devices/postmarket-requirements-devices/quality-management-system-regulation-qmsr
+  type: regulator
+  lang: en
+  published: '2026-02-02'
+  accessed: '2026-12-24'
+- key: shl-q3
+  title: Siemens Healthineers shows strong order momentum; full-year growth expectations lowered and earnings forecast raised
+  publisher: Siemens Healthineers
+  url: https://www.siemens-healthineers.com/press/releases/2026q3
+  type: press-release
+  lang: en
+  published: '2026-07-31'
+  accessed: '2026-12-24'
+- key: stshine-site
+  title: 精華光學公司網站
+  publisher: 精華光學
+  url: https://www.stshine.com.tw/
+  type: company-site
+  lang: zh-TW
+  accessed: '2026-12-24'
+- key: intai-site
+  title: INTAI Technology corporation
+  publisher: 鐿鈦科技
+  url: https://www.intai.com.tw/en
+  type: company-site
+  lang: en
+  accessed: '2026-12-24'
+- key: fda-510k-page
+  title: 'Premarket Notification 510(k)'
+  publisher: '美國 FDA'
+  url: https://www.fda.gov/medical-devices/premarket-submissions-selecting-and-preparing-correct-submission/premarket-notification-510k
+  type: regulator
+  lang: en
+  published: '2026-11-19'
+  accessed: '2026-12-24'
+- key: minimed-split
+  title: 'Medtronic Completes Separation of MiniMed Group, Inc.'
+  publisher: 'Medtronic（PR Newswire，刊於 Morningstar）'
+  url: https://www.morningstar.com/news/pr-newswire/20261015cg73308/medtronic-completes-separation-of-minimed-group-inc
+  type: press-release
+  lang: en
+  published: '2026-10-15'
+  accessed: '2026-12-24'
+- key: abbott-fy2025
+  title: 'Abbott Reports Fourth-Quarter and Full-Year 2025 Results'
+  publisher: 'Abbott（PR Newswire）'
+  url: https://www.prnewswire.com/news-releases/abbott-reports-fourth-quarter-and-full-year-2025-results-issues-2026-financial-outlook-302668032.html
+  type: press-release
+  lang: en
+  published: '2026-01-22'
+  accessed: '2026-12-24'
+- key: pegavision-site
+  title: '晶碩光學：自有品牌簡介'
+  publisher: '晶碩光學'
+  url: https://www.pegavision.com/tw/brand1.php
+  type: company-site
+  lang: zh-TW
+  accessed: '2026-12-24'
+- key: taidoc-site
+  title: 'TaiDoc Technology - Medical Device Manufacturer in Taiwan'
+  publisher: '泰博科技'
+  url: https://taidoc.com/
+  type: company-site
+  lang: en
+  accessed: '2026-12-24'
+---
+
+<LevelSection level={1} title="不靠藥效的治療工具">
+
+藥像調味料，吃進去以後在體內起化學反應。醫療器材像廚具：撐開血管的支架、切除腫瘤的器械、量血糖的機器，靠的是形狀、力量或電子訊號。隱形眼鏡和體溫計也算醫療器材，所以這個環節的產品差異很大，有的在藥妝店就買得到，有的要放進心臟。
+
+主管機關依風險<Term id="device-class">分級</Term>，風險越高，審查越嚴。台灣分成三個等級，第一等級是低風險，第三等級是高風險；同一產品符合兩種分級時，用較高的那一級。<Cite k="tw-device-class" />美國也分三級，最高的第三級要送完整的上市前審查。<Cite k="fda-classify" />
+
+中等風險的產品在美國多半走 510(k)：廠商要拿新產品和已經合法上市的產品比較，證明兩者「實質相等」，<Cite k="fda-510k-page" />不一定要做大型人體試驗。2025 年美國有 3,198 件這樣通過。<Cite k="fda-510k" />這是器材和新藥的一大差別。器材常是一代一代小幅改良，新藥則多半從頭證明。
+
+</LevelSection>
+
+<LevelSection level={2} title="賣機器，更要賣耗材">
+
+手術機器人的生意像印表機：機器賣一次，墨水匣一直要買。<CompanyChip id="intuitive" /> 2026 年第三季營收 30.5 億美元，其中賣系統只占 7.69 億，手術用的器械與配件占 18 億。<Cite k="intuitive-q3" />手術做得越多，器械和配件就換得越多，所以裝機量和手術量比單季賣出幾台更重要。
+
+機器也不一定用賣的。同一季新裝的 546 台達文西裡，有 291 台是用租的，其中 160 台按使用次數計費。<Cite k="intuitive-q3" />醫院不必一次拿出一大筆錢，廠商則換到長期的收入。
+
+<FlowSteps title="一件器材怎麼走到病人身上" steps={[{ title: "設計", detail: "依臨床需求做出原型" }, { title: "驗證", detail: "測試安全與性能，高風險要做人體試驗" }, { title: "審查", detail: "依風險等級送件" }, { title: "量產", detail: "工廠要通過品質系統檢查" }, { title: "採購與訓練", detail: "醫院議價，醫師學會使用" }]} />
+
+大公司另一個優勢是品項多。<CompanyChip id="medtronic" /> 的產品橫跨心血管、神經科學和手術設備，2026 會計年度營收 363.64 億美元。<Cite k="sec-medtronic" />這個數字還包含糖尿病業務 MiniMed，它在 2026 年 10 月 15 日已經完全分拆出去。<Cite k="minimed-split" /><CompanyChip id="abbott" /> 同時做血糖監測、心血管器材與檢驗診斷。<Cite k="abbott-fy2025" />品項多，和醫院談價格時籌碼就多；品項少的公司比較難單獨打進去，所以小公司常走另一條路：先把一項產品做到通過審查，再賣給大公司，或替大公司代工。
+
+也因為這樣，器材公司的護城河常在使用習慣。外科醫師花時間學會一套系統後，換另一套要重新訓練，醫院也要重買配件。
+
+</LevelSection>
+
+<LevelSection level={3} title="規定趨同，競爭和關稅升溫">
+
+### 品質規定向國際標準靠攏
+
+美國新的品質管理規定在 2026 年 2 月 2 日生效，直接引用國際標準 ISO 13485。FDA 同時換了一套查廠方式。<Cite k="fda-qmsr" />對出口廠商來說，同一套品質系統可以應付更多市場，但要補上美國額外的要求。
+
+### 中低風險產品的對手很多
+
+2025 年通過的 510(k) 中，美國申請人有 1,526 件，中國有 535 件排第二，南韓 156 件，台灣 66 件。<Cite k="fda-510k-country" />件數不代表銷售額，但可以看出中低風險器材的供應商遍布各國，買方很容易找到替代品。廠商要守住價格，得靠專利、臨床資料，或讓醫護人員用慣自己的系統。
+
+### 關稅讓供應鏈成本變得難估
+
+<CompanyChip id="siemens-healthineers" /> 在 2026 會計年度第三季提到，美國退還先前依《國際緊急經濟權力法》課徵的關稅，讓各部門利潤受惠，公司也因此調高每股盈餘預測。<Cite k="shl-q3" />稅可以課，也可以退，器材公司要決定工廠放在哪裡時，變數比以前多。
+
+</LevelSection>
+
+## 台灣的角色
+
+台灣的強項是精密製造和大量生產。隱形眼鏡是代表：<CompanyChip id="st-shine" /> 專門製造隱形眼鏡，<Cite k="stshine-site" /><CompanyChip id="pegavision" /> 也以軟式隱形眼鏡為主。<Cite k="pegavision-site" />兩家近況差很多，2026 年前三季毛利率分別是 19.3%<Cite k="q3-tpex" />和 52.8%。<Cite k="q3-twse" />產品看起來相近，客戶、產品組合和產能利用率不同，獲利就可能差很多。
+
+<CompanyChip id="intai" /> 做代工製造，產品除了醫療，也供應航太、通訊與工業市場。<Cite k="intai-site" /><CompanyChip id="taidoc" /> 設計並製造血糖機、血壓計和耳溫槍，<Cite k="taidoc-site" />前三季營收 32.94 億元。<Cite k="q3-twse" />
+
+這些產品多屬中低風險，審查較快，但也容易遇到價格競爭。高風險植入物與手術機器人整機需要長期臨床證據和全球銷售網，進入的門檻高得多。
