@@ -9,11 +9,11 @@ import EventList from '../components/updates/EventList.astro';
 import { articles, safeCollection, TRACKS, type SegmentId } from '../lib/collections';
 import { diseaseHref, learnHref, sectionHref } from '../lib/paths';
 import { SITE_DESCRIPTION, SITE_NAME, websiteJsonLd } from '../lib/seo';
-import { getRecentEvents } from '../lib/updates';
+import { getRecentEvents, MAJOR_KINDS } from '../lib/updates';
 
 const [learn, companies, drugs, diseases, glossary] = await Promise.all([articles(), safeCollection('companies'), safeCollection('drugs'), safeCollection('diseases'), safeCollection('glossary')]);
 const starters = learn.filter((a) => a.data.level === 1).slice(0, 6);
-const events = await getRecentEvents(120, 8);
+const events = await getRecentEvents(120, 9, MAJOR_KINDS);
 const tw = companies.filter((c) => c.data.region === 'TW').length;
 const topic = diseases[0];
 ---

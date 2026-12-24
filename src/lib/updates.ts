@@ -7,6 +7,7 @@ import { isSegmentId, safeCollection, type SegmentId } from './collections';
 import { UpdatesFile, type SiteUpdateT } from '../schemas/updates';
 
 export const UPDATE_KIND_LABELS: Record<SiteUpdateT['kind'], string> = { data: '資料更新', feature: '新功能' };
+export const MAJOR_KINDS: ReadonlySet<string> = new Set(['approval', 'trial', 'deal', 'acquisition', 'policy', 'product', 'funding']);
 export const RSS_PATH = '/rss.xml';
 
 let updates: SiteUpdateT[] | undefined;
@@ -68,10 +69,11 @@ export function getIndustryEvents(): Promise<IndustryEvent[]> {
 
 /**
  * Events of the last `days` days, counted back from the newest event (not from the build date).
+ * `kinds` keeps only those kinds of events (MAJOR_KINDS leaves out results announcements and company milestones).
  * With a `limit`, whole days are kept: a day that does not fit completely is left out.
  */
-export async function getRecentEvents(days: number, limit = Infinity): Promise<IndustryEvent[]> {
-  const all = await getIndustryEvents();
+export async function getRecentEvents(days: number, limit = Infinity, kinds?: ReadonlySet<string>): Promise<IndustryEvent[]> {
+  const all = (await getIndustryEvents()).filter((e) => !kinds || kinds.has(e.kind));
   const newest = all[0]?.date;
   if (!newest) return [];
   const from = isoDaysBefore(newest, days);
