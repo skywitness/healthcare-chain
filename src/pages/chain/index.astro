@@ -1,0 +1,102 @@
+---
+/** 產業鏈總覽：全景圖，加上每一層與每個環節的一句話。 */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/ui/PageHero.astro';
+import Plate from '../../components/plates/Plate.astro';
+import SegmentArt from '../../components/plates/SegmentArt.astro';
+import { LAYERS, safeCollection, segmentMeta } from '../../lib/collections';
+import { segmentHref } from '../../lib/paths';
+
+const entries = new Map((await safeCollection('segments')).map((e) => [e.id, e.data]));
+const companies = await safeCollection('companies');
+const count = (id: string) => companies.filter((c) => c.data.primarySegment.id === id).length;
+---
+
+<BaseLayout title="產業鏈總覽：14 個環節" description="把生技醫療產業分成 5 層 14 個環節：從研究工具、藥物探索，到臨床試驗、代工製造、藥廠、醫材，再到藥局、醫院與健保。" breadcrumbs={[{ label: '產業鏈' }]}>
+  <PageHero title="產業鏈總覽" lede="從想法到病人，分成 5 層、14 個環節。先看全圖，再挑一個環節走進去。" accent="var(--hue-pharma)" />
+  <div class="container">
+    <Plate id="chain-panorama" />
+    {
+      LAYERS.map((l) => (
+        <section class="layer" aria-labelledby={`l-${l.id}`}>
+          <h2 id={`l-${l.id}`}>{l.title}</h2>
+          <ul role="list">
+            {l.segments.map((id) => {
+              const s = segmentMeta(id)!;
+              const d = entries.get(id);
+              return (
+                <li style={`--k: var(--hue-${id})`}>
+                  <a href={segmentHref(id)}>
+                    <SegmentArt id={id} />
+                    <span>
+                      <b>{s.title}</b>
+                      <span>{d?.tagline}</span>
+                      <small>收錄 {count(id)} 家公司</small>
+                    </span>
+                  </a>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      ))
+    }
+  </div>
+</BaseLayout>
+
+<style>
+  .layer {
+    padding-block-start: var(--space-7);
+  }
+  .layer h2 {
+    margin-block-end: var(--space-4);
+  }
+  .layer ul {
+    display: grid;
+    gap: var(--space-3);
+    margin: 0;
+    padding: 0;
+  }
+  @media (min-width: 900px) {
+    .layer ul {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  .layer a {
+    display: grid;
+    grid-template-columns: 8.5rem minmax(0, 1fr);
+    align-items: end;
+    gap: var(--space-5);
+    block-size: 100%;
+    padding: var(--space-4) var(--space-5) 0;
+    border-radius: var(--radius-l);
+    background: color-mix(in oklab, var(--k) 13%, var(--room-base));
+    color: var(--c-fg);
+    text-decoration: none;
+  }
+  .layer a:hover {
+    background: color-mix(in oklab, var(--k) 25%, var(--room-base));
+  }
+  .layer a > span {
+    display: grid;
+    align-self: center;
+    gap: var(--space-1);
+    padding-block-end: var(--space-4);
+    line-height: 1.6;
+  }
+  .layer b {
+    font-size: var(--fs-l);
+    line-height: 1.45;
+  }
+  .layer span span,
+  .layer small {
+    color: var(--c-fg-muted);
+  }
+  @media (max-width: 559px) {
+    .layer a {
+      grid-template-columns: 5.5rem minmax(0, 1fr);
+      gap: var(--space-4);
+      padding-inline: var(--space-4);
+    }
+  }
+</style>

@@ -1,0 +1,72 @@
+---
+/**
+ * Pill-shaped tag; a link when `href` is given. For segment/track/category labels and filters.
+ *
+ *   <Tag>先進封裝</Tag>
+ *   <Tag href={segmentHref('memory-storage')} segment="memory-storage">記憶體</Tag>
+ *   <Tag active>全部</Tag>
+ */
+import type { SegmentId } from '../../lib/collections';
+
+interface Props {
+  href?: string | undefined;
+  segment?: SegmentId | string | undefined;
+  active?: boolean | undefined;
+  class?: string | undefined;
+  title?: string | undefined;
+}
+const { href, segment, active = false, class: className, title } = Astro.props;
+const Tag = href ? 'a' : 'span';
+const style = segment ? `--tag-k: var(--hue-${segment})` : undefined;
+---
+
+<Tag
+  class:list={['tag', { 'tag--seg': !!segment, 'tag--link': !!href, 'tag--active': active }, className]}
+  href={href}
+  style={style}
+  title={title}
+  aria-current={href && active ? 'true' : undefined}
+>
+  <slot />
+</Tag>
+
+<style>
+  @layer components {
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      min-height: 1.9rem;
+      padding: 0.15em 0.9em;
+      border-radius: var(--radius-pill);
+      background: var(--tag-bg, var(--c-chip));
+      color: var(--c-fg);
+      font-size: var(--fs-s);
+      line-height: 1.4;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    /* the paint of the segment's room */
+    .tag--seg {
+      --tag-bg: color-mix(in oklab, var(--tag-k) calc(var(--room-tint) + 6%), var(--room-base));
+    }
+    .tag--link {
+      transition: background-color var(--dur-1) ease;
+    }
+    .tag--link:hover {
+      background: var(--c-chip-hover);
+      color: var(--c-fg);
+      text-decoration: underline;
+      text-underline-offset: 0.25em;
+    }
+    .tag--active {
+      background: var(--c-accent);
+      color: var(--c-accent-fg);
+      font-weight: var(--fw-semibold);
+    }
+    @media (forced-colors: active) {
+      .tag {
+        border: 1px solid CanvasText;
+      }
+    }
+  }
+</style>

@@ -1,0 +1,111 @@
+---
+/** 環節頁：在做什麼、誰付錢、關鍵數字、上下游、公司、台灣的角色。 */
+import { render } from 'astro:content';
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import CompanyRows from '../../components/company/CompanyRows.astro';
+import FactList from '../../components/shared/FactList.astro';
+import NextSteps from '../../components/content/NextSteps.astro';
+import SegmentChip from '../../components/content/SegmentChip.astro';
+import { mdxComponents } from '../../components/content/mdx-components';
+import { registerSources } from '../../components/content/page-state';
+import { layerMeta, safeCollection, SEGMENTS, segmentMeta } from '../../lib/collections';
+import { sectionHref, segmentHref } from '../../lib/paths';
+
+export async function getStaticPaths() {
+  return (await safeCollection('segments')).map((entry) => ({ params: { segment: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const d = entry.data;
+const meta = segmentMeta(entry.id)!;
+registerSources(Astro, d.sources);
+const { Content, headings } = await render(entry);
+// <LevelSection> headings are not Markdown headings, so the table of contents gets them from the source
+const levels = [...(entry.body ?? '').matchAll(/<LevelSection level=\{(\d)\} title="([^"]+)"/g)].map((m) => ({ depth: 2, slug: `level-${m[1]}`, text: m[2]! }));
+const order = new Map(d.featuredCompanies.map((c, i) => [c.id, i]));
+const all = await safeCollection('companies');
+const companies = all
+  .filter((c) => c.data.primarySegment.id === entry.id)
+  .sort((a, b) => (order.get(a.id) ?? 99) - (order.get(b.id) ?? 99) || a.data.nameZh.localeCompare(b.data.nameZh, 'zh-TW'));
+const also = all.filter((c) => c.data.primarySegment.id !== entry.id && c.data.segments.some((s) => s.id === entry.id));
+const learn = (await safeCollection('learn')).filter((a) => a.data.segments.some((s) => s.id === entry.id)).slice(0, 3);
+const at = SEGMENTS.findIndex((s) => s.id === entry.id);
+const nb = (i: number) => (SEGMENTS[i] ? { href: segmentHref(SEGMENTS[i]!.id), title: SEGMENTS[i]!.title } : undefined);
+---
+
+<ArticleLayout
+  title={d.title}
+  subtitle={d.tagline}
+  description={d.description}
+  kicker={`第 ${meta.order} 環・${layerMeta(meta.layer)!.title}`}
+  headings={[...levels, ...headings.filter((h) => h.depth === 2), { depth: 2, slug: 'companies', text: '公司' }]}
+  sources={d.sources}
+  lastVerified={d.lastVerified}
+  updated={d.asOf}
+  breadcrumbs={[{ label: '產業鏈', href: sectionHref('chain') }, { label: meta.short }]}
+  section="chain"
+  searchType="環節"
+  searchFilters={{ 環節: meta.title }}
+>
+  <div slot="hero" class="seg-top">
+    <FactList facts={d.keyFacts} />
+    <dl class="seg-io">
+      <div><dt>從哪裡來</dt><dd>{d.upstream.length ? d.upstream.map((s) => <SegmentChip id={s.id} short />) : '這是鏈的起點'}</dd></div>
+      <div><dt>交給誰</dt><dd>{d.downstream.length ? d.downstream.map((s) => <SegmentChip id={s.id} short />) : '直接面對病人'}</dd></div>
+      <div><dt>誰付錢</dt><dd>{d.whoPays}</dd></div>
+      <div><dt>包含</dt><dd>{d.scope.includes.join('、')}</dd></div>
+      {d.scope.excludes.length > 0 && <div><dt>不包含</dt><dd>{d.scope.excludes.join('、')}</dd></div>}
+    </dl>
+  </div>
+  <Content components={mdxComponents} />
+  <Fragment slot="after">
+    <section class="seg-co" aria-labelledby="companies">
+      <h2 id="companies">公司</h2>
+      <CompanyRows companies={companies} />
+      {also.length > 0 && (
+        <>
+          <h3>也參與這個環節</h3>
+          <CompanyRows companies={also} showSegment />
+        </>
+      )}
+    </section>
+  </Fragment>
+  <NextSteps slot="next" items={learn.map((a) => ({ learn: a.id }))} title="延伸閱讀" prev={nb(at - 1)} next={nb(at + 1)} />
+</ArticleLayout>
+
+<style>
+  .seg-top {
+    display: grid;
+    gap: var(--space-6);
+  }
+  .seg-io {
+    margin: 0;
+  }
+  .seg-io > div {
+    display: grid;
+    grid-template-columns: 5.5em minmax(0, 1fr);
+    gap: var(--space-4);
+    padding-block: 0.7rem;
+    border-block-start: 1px solid var(--c-border);
+    line-height: 1.75;
+  }
+  .seg-io dt {
+    font-weight: var(--fw-bold);
+  }
+  .seg-io dd {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin: 0;
+  }
+  .seg-co {
+    margin-block-start: var(--space-8);
+  }
+  .seg-co h2,
+  .seg-co h3 {
+    margin-block-end: var(--space-4);
+  }
+  .seg-co h3 {
+    margin-block-start: var(--space-6);
+    font-size: var(--fs-l);
+  }
+</style>

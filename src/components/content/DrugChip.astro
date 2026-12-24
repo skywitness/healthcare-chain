@@ -1,0 +1,16 @@
+---
+/** Drug link chip. <DrugChip id="semaglutide" /> → 司美格魯肽 */
+import { safeEntry } from '../../lib/collections';
+import { drugHref } from '../../lib/paths';
+import Chip from './Chip.astro';
+
+interface Props {
+  id: string;
+}
+const { id } = Astro.props;
+const d = (await safeEntry('drugs', id))?.data;
+if (!d && import.meta.env.DEV) console.warn(`[DrugChip] unknown drug id "${id}" on ${Astro.url.pathname}`);
+const hasSlot = Astro.slots.has('default');
+---
+
+<Chip kind="drug" href={d ? drugHref(id) : undefined} color="var(--seg-pharma)" title={d ? `${d.nameZh}（${d.inn}）` : undefined}>{hasSlot ? <slot /> : (d?.nameZh ?? id)}</Chip>

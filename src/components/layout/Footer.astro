@@ -1,0 +1,167 @@
+---
+/**
+ * Site footer: the 14 segment drawings in a row, standing on dark ground with the section links,
+ * 資料基準日 and the disclaimer. The ground is a dark theme island in both themes.
+ */
+import { NAV_ITEMS, withBase } from '../../lib/paths';
+import { DATA_DATE, DISCLAIMER, SITE_NAME, SITE_NAME_EN } from '../../lib/seo';
+import LogoMark from './LogoMark.astro';
+import { SEGMENT_ART } from '../plates/segment-art';
+import '../plates/plates.css';
+
+const year = DATA_DATE.slice(0, 4);
+// one drawing per layer transition, wide enough for large screens
+const street = ['research-tools', 'biotech', 'cdmo', 'pharma', 'medical-devices', 'distribution-pharmacy', 'providers', 'digital-health'] as const;
+const row = street.map((id, i) => `<g transform="translate(${i * 218 + 9} 0)" style="--k: var(--hue-${id})">${SEGMENT_ART[id]}</g>`).join('');
+---
+
+<footer class="site-footer" data-pagefind-ignore>
+  <svg
+    class="art site-footer__street"
+    viewBox="0 0 1744 121"
+    preserveAspectRatio="xMidYMax slice"
+    aria-hidden="true"
+    focusable="false"
+    set:html={row}
+  />
+  <div class="site-footer__ground" data-theme="dark">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <a class="site-footer__logo" href={withBase('/')}>
+          <LogoMark size="24px" />
+          <span>{SITE_NAME}</span>
+        </a>
+        <p>一顆藥、一台醫材，從想法走到病人身上：中間經過誰、花多久、誰付錢。</p>
+      </div>
+
+      <nav class="site-footer__nav site-footer__nav--main" aria-label="網站地圖">
+        <h2 class="site-footer__heading">探索</h2>
+        <ul role="list">
+          {NAV_ITEMS.map((item) => <li><a href={withBase(item.path)}>{item.label}</a></li>)}
+        </ul>
+      </nav>
+
+      <nav class="site-footer__nav" aria-label="關於與來源">
+        <h2 class="site-footer__heading">關於</h2>
+        <ul role="list">
+          <li><a href={withBase('/updates/')}>最近更新</a></li>
+          <li><a href={withBase('/about/')}>關於本站</a></li>
+          <li><a href={withBase('/methodology/')}>資料來源與查核方式</a></li>
+          <li><a href={withBase('/rss.xml')}>RSS 訂閱</a></li>
+          <li><a href="https://skywitness.github.io/ai-chain/">AI 產業鏈全景</a></li>
+          <li><a href="https://skywitness.github.io/pharmacogenomics/">藥物基因體學導覽</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__meta">
+        <p class="site-footer__date">
+          資料基準日 <time datetime={DATA_DATE}>{DATA_DATE}</time>
+        </p>
+        <p class="site-footer__disclaimer">{DISCLAIMER}。</p>
+        <p class="site-footer__fine">
+          數字皆附來源與日期。© {year} {SITE_NAME}（{SITE_NAME_EN}）
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<style>
+  @layer components {
+    .site-footer {
+      --ground: var(--art-ink);
+      margin-block-start: auto;
+      font-size: var(--fs-s);
+      line-height: 1.7;
+    }
+    .site-footer__street {
+      /* the ink is lighter at night, so masts and frames stay visible against the sky */
+      --art-ink: color-mix(in oklab, var(--art-metal) calc(var(--lamp-on) * 2), var(--art-night));
+      display: block;
+      inline-size: 100%;
+      block-size: clamp(8rem, 9.4vw, 15rem);
+      background: linear-gradient(var(--c-bg), var(--plate-bg));
+    }
+    .site-footer__ground {
+      --logo-gap: var(--ground);
+      background: var(--ground);
+      color: var(--c-fg-muted);
+    }
+    .site-footer__grid {
+      display: grid;
+      gap: var(--space-6);
+      padding-block: var(--space-7);
+    }
+    @media (min-width: 640px) {
+      .site-footer__grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .site-footer__brand,
+      .site-footer__meta {
+        grid-column: 1 / -1;
+      }
+    }
+    @media (min-width: 1000px) {
+      .site-footer__grid {
+        grid-template-columns: 1.2fr 1.25fr 1.1fr 1.2fr;
+      }
+      .site-footer__brand,
+      .site-footer__meta {
+        grid-column: auto;
+      }
+    }
+    .site-footer__logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55em;
+      margin-block-start: -0.7rem;
+      min-height: var(--tap);
+      color: var(--c-fg);
+      font-size: var(--fs-l);
+      font-weight: var(--fw-bold);
+      text-decoration: none;
+    }
+    .site-footer__logo:hover {
+      color: var(--c-fg);
+    }
+    .site-footer__brand p {
+      max-width: 24em;
+    }
+    .site-footer__heading {
+      margin-block-end: var(--space-1);
+      font-size: var(--fs-s);
+      color: var(--c-fg);
+    }
+    .site-footer__nav ul {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, max-content));
+      gap: 0 var(--space-5);
+      margin: 0;
+    }
+    .site-footer__nav--main ul {
+      grid-template-columns: repeat(3, minmax(0, max-content));
+    }
+    .site-footer__nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 2.5rem;
+      color: var(--c-fg-muted);
+      text-decoration: none;
+    }
+    .site-footer__nav a:hover {
+      color: var(--c-fg);
+      text-decoration: underline;
+    }
+    .site-footer__meta {
+      display: grid;
+      gap: var(--space-2);
+      align-content: start;
+    }
+    .site-footer__date,
+    .site-footer__disclaimer {
+      color: var(--c-fg);
+      font-weight: var(--fw-semibold);
+      font-variant-numeric: tabular-nums;
+    }
+  }
+</style>

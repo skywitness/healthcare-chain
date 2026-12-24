@@ -1,0 +1,22 @@
+---
+/** One segment illustration (segment-art.ts), decorative. <SegmentArt id="cdmo" /> */
+import type { SegmentId } from '../../schemas/common';
+import { SEGMENT_ART } from './segment-art';
+import './plates.css';
+
+interface Props {
+  id: SegmentId;
+  class?: string | undefined;
+}
+const { id, class: className } = Astro.props;
+---
+
+<svg
+  class:list={['art room-art', className]}
+  viewBox="0 0 200 122"
+  preserveAspectRatio="xMidYMax meet"
+  style={`--k: var(--hue-${id})`}
+  aria-hidden="true"
+  focusable="false"
+  set:html={SEGMENT_ART[id]}
+/>

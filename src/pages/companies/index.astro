@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/ui/PageHero.astro';
+import CompanyRows from '../../components/company/CompanyRows.astro';
+import FilterBar from '../../components/shared/FilterBar.astro';
+import SegmentArt from '../../components/plates/SegmentArt.astro';
+import { LAYERS, REGION_LABELS, safeCollection, SEGMENTS } from '../../lib/collections';
+import { segmentHref } from '../../lib/paths';
+
+const all = await safeCollection('companies');
+const groups = SEGMENTS.map((s) => ({ s, list: all.filter((c) => c.data.primarySegment.id === s.id).sort((a, b) => Number(b.data.region === 'TW') - Number(a.data.region === 'TW') || a.data.name.localeCompare(b.data.name)) })).filter((g) => g.list.length);
+const n = (r: string) => all.filter((c) => c.data.region === r).length;
+const regions = Object.keys(REGION_LABELS).filter(n).sort((a, b) => n(b) - n(a)).map((r) => ({ value: r, label: `${REGION_LABELS[r]} ${n(r)}` }));
+---
+
+<BaseLayout title="公司資料庫" description="生技醫療產業鏈上的代表公司：在鏈上的角色、主要產品、公司公布的營收與研發費用、大事記。不放股價與投資評等。" breadcrumbs={[{ label: '公司' }]}>
+  <PageHero title="公司資料庫" lede="看每家公司站在鏈上的哪裡、賣什麼、靠誰付錢。只放公司公布的財務數字，不放股價。" accent="var(--hue-biotech)">
+    <SegmentArt slot="art" id="pharma" />
+  </PageHero>
+  <div class="container">
+    <FilterBar unit="家" total={all.length} placeholder="搜尋公司名稱、代號或產品類型" groups={[{ key: 'layer', label: '層', options: LAYERS.map((l) => ({ value: l.id, label: l.title })) }, { key: 'region', label: '地區', options: regions }]}>
+      {
+        groups.map(({ s, list }) => (
+          <section class="cg" data-group aria-labelledby={`g-${s.id}`}>
+            <h2 id={`g-${s.id}`}><a href={segmentHref(s.id)}>{s.title}</a></h2>
+            <CompanyRows companies={list} />
+          </section>
+        ))
+      }
+    </FilterBar>
+  </div>
+</BaseLayout>
+
+<style>
+  .cg {
+    padding-block-end: var(--space-7);
+  }
+  .cg h2 {
+    margin-block-end: var(--space-4);
+    font-size: var(--fs-xl);
+  }
+  .cg h2 a {
+    color: var(--c-fg);
+    text-decoration-color: transparent;
+  }
+  .cg h2 a:hover {
+    text-decoration-color: currentColor;
+  }
+</style>

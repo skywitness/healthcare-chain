@@ -1,0 +1,256 @@
+---
+/** 公司頁：角色、產品、公司公布的財務數字、大事記、上下游關係。 */
+import ProfileLayout from '../../layouts/ProfileLayout.astro';
+import Cite from '../../components/content/Cite.astro';
+import CompanyChip from '../../components/content/CompanyChip.astro';
+import DrugChip from '../../components/content/DrugChip.astro';
+import SegmentChip from '../../components/content/SegmentChip.astro';
+import FactList from '../../components/shared/FactList.astro';
+import { registerSources } from '../../components/content/page-state';
+import { REGION_LABELS, safeCollection, segmentMeta } from '../../lib/collections';
+import { amountZh, COUNTRY_LABELS, CURRENCY_LABELS, EXCHANGE_LABELS, hostOf, OWNERSHIP_LABELS, partialDateZh, RELATION_LABELS, TIMELINE_KIND } from '../../lib/labels';
+import { sectionHref } from '../../lib/paths';
+import { organizationJsonLd } from '../../lib/seo';
+
+export async function getStaticPaths() {
+  return (await safeCollection('companies')).map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const d = entry.data;
+registerSources(Astro, d.sources);
+const seg = segmentMeta(d.primarySegment)!;
+const facts = [
+  { label: '總部', value: `${COUNTRY_LABELS[d.hq.country] ?? REGION_LABELS[d.region]}${d.hq.cityZh}` },
+  ...(d.founded ? [{ label: '成立', value: `${d.founded} 年` }] : []),
+  { label: '型態', value: OWNERSHIP_LABELS[d.ownership]! },
+  ...d.listings.map((l) => ({ label: '代號', value: l.ticker, note: EXCHANGE_LABELS[l.exchange] })),
+  { label: '網站', value: hostOf(d.website), href: d.website },
+];
+const fin = d.financials;
+const years = fin ? [...fin.years].sort((a, b) => a.end.localeCompare(b.end)) : [];
+const max = Math.max(1, ...years.map((y) => Math.max(y.revenue, y.rnd ?? 0)));
+const timeline = [...d.timeline].sort((a, b) => b.date.localeCompare(a.date));
+// companies that name this one, so links work in both directions
+const back = (await safeCollection('companies')).flatMap((c) => c.data.relationships.filter((r) => r.company.id === entry.id && !d.relationships.some((x) => x.company.id === c.id)).map((r) => ({ id: c.id, type: { supplier: 'customer', customer: 'supplier', parent: 'subsidiary' }[r.type as string] ?? r.type })));
+const rel = [...d.relationships.map((r) => ({ id: r.company.id, type: r.type as string, note: r.note, src: r.src })), ...back.map((b) => ({ ...b, note: undefined, src: undefined }))];
+const relTypes = [...new Set(rel.map((r) => r.type))];
+---
+
+<ProfileLayout
+  title={`${d.nameZh}${d.name !== d.nameZh ? `（${d.name}）` : ''}：在產業鏈上的角色與產品`}
+  description={d.summary}
+  name={d.nameZh}
+  nameAlt={d.name}
+  kicker={seg.title}
+  summary={d.summary}
+  segment={seg.id}
+  aliases={d.aliases}
+  facts={facts}
+  lastVerified={d.lastVerified}
+  sources={d.sources}
+  jsonLd={organizationJsonLd({ name: d.name, nameZh: d.nameZh, url: d.website, path: Astro.url, site: Astro.site, description: d.summary, foundingDate: d.founded, tickers: d.listings.map((l) => `${l.exchange}:${l.ticker}`) })}
+  breadcrumbs={[{ label: '公司', href: sectionHref('companies') }, { label: d.nameZh }]}
+  section="companies"
+>
+  <Fragment slot="header">{d.segments.map((s) => <SegmentChip id={s.id} short />)}</Fragment>
+
+  {d.facts.length > 0 && <section class="co"><h2 class="sr-only">關鍵數字</h2><FactList facts={d.facts} /></section>}
+
+  {d.story.map((s, i) => (
+    <section class="co">
+      <h2 id={`story-${i + 1}`}>{s.heading}</h2>
+      <p>{s.text}{s.src.map((k) => <Cite k={k} />)}</p>
+    </section>
+  ))}
+
+  <section class="co">
+    <h2 id="products">主要產品與服務</h2>
+    <dl class="prod">
+      {d.products.map((p) => (
+        <div>
+          <dt>{p.nameZh ?? p.name}{p.nameZh && p.nameZh !== p.name && <span lang="en">{p.name}</span>}<small>{p.category}</small></dt>
+          <dd>{p.description}{p.src && <Cite k={p.src} />}{p.drug && <span class="prod__drug">藥物頁：<DrugChip id={p.drug.id} /></span>}</dd>
+        </div>
+      ))}
+    </dl>
+  </section>
+
+  <section class="co">
+    <h2 id="financials">公司公布的財務數字</h2>
+    {fin ? (
+      <>
+        <div class="scroll-x">
+          <table>
+            <thead><tr><th>會計年度</th><th>營收</th><th>毛利率</th><th>研發費用</th></tr></thead>
+            <tbody>
+              {years.map((y) => (
+                <tr>
+                  <th scope="row">{y.fy.slice(2)}<small>截至 {y.end}</small></th>
+                  <td><b>{amountZh(y.revenue)}{CURRENCY_LABELS[fin.currency]}</b><Cite k={y.src} /><i style={`inline-size: ${((y.revenue / max) * 100).toFixed(1)}%`} aria-hidden="true" />{y.note && <small>{y.note}</small>}</td>
+                  <td class="num">{y.grossMargin === undefined ? '未揭露' : `${y.grossMargin}%`}</td>
+                  <td>{y.rnd === undefined ? '未揭露' : <>{amountZh(y.rnd)}{CURRENCY_LABELS[fin.currency]}<i class="rnd" style={`inline-size: ${((y.rnd / max) * 100).toFixed(1)}%`} aria-hidden="true" /></>}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="co__note">{[fin.fiscalYearNote, '長條以同一比例表示。本站不提供股價、評等或投資建議。'].filter(Boolean).join(' ')}</p>
+      </>
+    ) : <p>{d.financialsNote}</p>}
+  </section>
+
+  {rel.length > 0 && (
+    <section class="co">
+      <h2 id="relations">和誰往來</h2>
+      <dl class="rel">
+        {relTypes.map((t) => (
+          <div>
+            <dt>{t === 'subsidiary' ? '子公司' : RELATION_LABELS[t]}</dt>
+            <dd>{rel.filter((r) => r.type === t).map((r) => <p><CompanyChip id={r.id} />{r.note && `：${r.note}`}{r.src && <Cite k={r.src} />}</p>)}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+  )}
+
+  <section class="co">
+    <h2 id="timeline">大事記</h2>
+    <ol class="tl" role="list">
+      {timeline.map((t) => (
+        <li>
+          <p class="tl__date">{partialDateZh(t.date)}<span>{TIMELINE_KIND[t.kind]}</span></p>
+          <div>
+            <p class="tl__title">{t.title}<Cite k={t.src} /></p>
+            {t.detail && <p class="tl__detail">{t.detail}</p>}
+            {(t.upfront || t.milestones) && <p class="tl__detail">{t.upfront && <>頭期款：{t.upfront}</>}{t.upfront && t.milestones && '；'}{t.milestones && <>里程碑金上限：{t.milestones}</>}</p>}
+          </div>
+        </li>
+      ))}
+    </ol>
+  </section>
+</ProfileLayout>
+
+<style>
+  .co {
+    padding-block-end: var(--space-7);
+  }
+  .co h2 {
+    margin-block-end: var(--space-3);
+    font-size: var(--fs-xl);
+  }
+  .co > p {
+    max-width: 42em;
+    line-height: 1.9;
+  }
+  .co__note {
+    margin-block-start: var(--space-3);
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+  .prod,
+  .rel {
+    margin: 0;
+  }
+  .prod > div,
+  .rel > div {
+    display: grid;
+    gap: var(--space-1) var(--space-5);
+    padding-block: var(--space-3);
+    border-block-start: 1px solid var(--c-border);
+  }
+  .prod dt,
+  .rel dt {
+    font-weight: var(--fw-bold);
+    line-height: 1.6;
+  }
+  .prod dt span,
+  .prod small,
+  th small,
+  td small {
+    display: block;
+    font-size: var(--fs-s);
+    font-weight: var(--fw-regular);
+    color: var(--c-fg-muted);
+  }
+  .prod dd,
+  .rel dd {
+    margin: 0;
+    max-width: 40em;
+  }
+  .prod__drug {
+    display: block;
+    font-size: var(--fs-s);
+  }
+  @media (min-width: 640px) {
+    .prod > div {
+      grid-template-columns: 13em minmax(0, 1fr);
+    }
+    .rel > div {
+      grid-template-columns: 7em minmax(0, 1fr);
+    }
+  }
+  table {
+    inline-size: 100%;
+    min-inline-size: 34rem;
+    line-height: 1.6;
+  }
+  tbody th {
+    white-space: nowrap;
+  }
+  th,
+  td {
+    padding: 0.8rem 1.2rem 0.8rem 0;
+    border-block-end: 1px solid var(--c-border);
+    text-align: start;
+    vertical-align: top;
+  }
+  thead th {
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+  td:nth-child(2),
+  td:nth-child(4) {
+    inline-size: 34%;
+  }
+  td i {
+    display: block;
+    block-size: 0.5rem;
+    margin-block-start: 0.35rem;
+    border-radius: 2px;
+    background: var(--hue-clinical-cro);
+  }
+  td i.rnd {
+    background: var(--hue-payers);
+  }
+  .tl {
+    margin: 0;
+    padding: 0;
+  }
+  .tl li {
+    display: grid;
+    gap: 0 var(--space-5);
+    padding-block: var(--space-3);
+    border-block-start: 1px solid var(--c-border);
+  }
+  .tl__date {
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .tl__date span::before {
+    content: '・';
+  }
+  .tl__title {
+    max-width: 40em;
+    font-weight: var(--fw-semibold);
+  }
+  .tl__detail {
+    max-width: 40em;
+    color: var(--c-fg-muted);
+  }
+  @media (min-width: 640px) {
+    .tl li {
+      grid-template-columns: 13em minmax(0, 1fr);
+    }
+  }
+</style>

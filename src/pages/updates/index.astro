@@ -1,0 +1,50 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/ui/PageHero.astro';
+import EventList from '../../components/updates/EventList.astro';
+import { withBase } from '../../lib/paths';
+import { getRecentEvents, getSiteUpdates, UPDATE_KIND_LABELS } from '../../lib/updates';
+
+const updates = getSiteUpdates();
+const events = await getRecentEvents(365, 60);
+---
+
+<BaseLayout title="最近更新" description="本站的更新紀錄，以及取自各公司頁大事記的近期產業動態。" breadcrumbs={[{ label: '最近更新' }]} pagefind={false}>
+  <PageHero title="最近更新" lede="上半部是本站改了什麼，下半部是公司頁大事記裡的近期動態。" accent="var(--hue-clinical-cro)">
+    <p><a href={withBase('/rss.xml')}>用 RSS 訂閱</a></p>
+  </PageHero>
+  <div class="container">
+    <section class="up" aria-labelledby="site"><h2 id="site">本站更新</h2>
+      {updates.map((u) => (
+        <article id={u.id}><p><time datetime={u.date}>{u.date}</time>・{UPDATE_KIND_LABELS[u.kind]}</p><h3>{u.title}</h3><p>{u.summary}</p>
+          {u.links.length > 0 && <p class="up__links">{u.links.map((l) => <a href={withBase(l.path)}>{l.label}</a>)}</p>}</article>
+      ))}
+    </section>
+    {events.length > 0 && <section class="up" aria-labelledby="industry"><h2 id="industry">產業動態</h2><EventList events={events} anchors /></section>}
+  </div>
+</BaseLayout>
+
+<style>
+  .up {
+    padding-block-end: var(--space-7);
+  }
+  .up h2 {
+    margin-block-end: var(--space-4);
+  }
+  .up article {
+    display: grid;
+    gap: var(--space-1);
+    max-width: 44em;
+    padding-block: var(--space-4);
+    border-block-start: 1px solid var(--c-border);
+  }
+  .up article > p:first-child {
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+  .up__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+  }
+</style>

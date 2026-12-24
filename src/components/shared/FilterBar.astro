@@ -1,0 +1,115 @@
+---
+/**
+ * Search box and pill filters for a server-rendered list (script: src/client/filter-list.ts).
+ * The list lives in the default slot; every item is [data-item] with data-q (search text) and data-<group> values.
+ *   <FilterBar unit="家" placeholder="…" groups={[{ key: 'layer', label: '層', options: [{ value, label }] }]}>…</FilterBar>
+ */
+interface Props {
+  unit: string;
+  placeholder: string;
+  groups: ReadonlyArray<{ key: string; label: string; options: ReadonlyArray<{ value: string; label: string }> }>;
+  total: number;
+}
+const { unit, placeholder, groups, total } = Astro.props;
+---
+
+<div data-filter data-unit={unit}>
+  <form class="fb js-only" role="search" aria-label="篩選清單">
+    <input type="search" name="q" placeholder={placeholder} aria-label={placeholder} autocomplete="off" />
+    {
+      groups.map((g) => (
+        <fieldset>
+          <legend>{g.label}</legend>
+          <label>
+            <input type="radio" name={g.key} value="" checked />
+            <span>全部</span>
+          </label>
+          {g.options.map((o) => (
+            <label>
+              <input type="radio" name={g.key} value={o.value} />
+              <span>{o.label}</span>
+            </label>
+          ))}
+        </fieldset>
+      ))
+    }
+    <p class="fb__count" aria-live="polite" data-count>共 {total} {unit}</p>
+  </form>
+  <slot />
+  <p class="fb__empty" data-empty hidden>沒有符合的項目，換個關鍵字或放寬條件試試。</p>
+</div>
+
+<script>
+  import '../../client/filter-list';
+</script>
+
+<style>
+  .fb {
+    display: grid;
+    gap: var(--space-3);
+    margin-block-end: var(--space-6);
+  }
+  .fb > input {
+    inline-size: min(100%, 30rem);
+    min-block-size: 3rem;
+    padding: 0 1.1rem;
+    border: 1.5px solid var(--c-border-strong);
+    border-radius: var(--radius-pill);
+    background: var(--c-bg);
+    color: var(--c-fg);
+  }
+  .fb fieldset {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2);
+    min-inline-size: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  .fb legend {
+    float: left;
+    min-inline-size: 3em;
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+  .fb label {
+    position: relative;
+    cursor: pointer;
+  }
+  .fb label input {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+  .fb label span {
+    display: block;
+    padding: 0.4rem 0.95rem;
+    border-radius: var(--radius-pill);
+    background: var(--c-chip);
+    font-size: var(--fs-s);
+    line-height: 1.6;
+  }
+  .fb label:hover span {
+    background: var(--c-chip-hover);
+  }
+  .fb input:checked + span {
+    background: var(--c-accent);
+    color: var(--c-accent-fg);
+  }
+  .fb input:focus-visible + span {
+    outline: 2px solid var(--c-focus);
+    outline-offset: 2px;
+  }
+  .fb__count {
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .fb__empty {
+    padding: var(--space-6) 0;
+    color: var(--c-fg-muted);
+  }
+</style>

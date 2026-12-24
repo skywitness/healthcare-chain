@@ -1,0 +1,42 @@
+{
+  "name": "healthcare-chain",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "生技醫療產業鏈全景：一顆藥、一台醫材，從想法走到病人身上",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && pagefind --site dist",
+    "preview": "astro preview",
+    "check": "astro check",
+    "validate": "tsx scripts/validate-data.ts",
+    "lint:zh": "tsx scripts/check-zh.ts",
+    "lint:content": "tsx scripts/check-content-rules.ts",
+    "links": "tsx scripts/check-links.ts",
+    "budgets": "tsx scripts/check-budgets.ts",
+    "shots": "node scripts/capture-screenshots.mjs",
+    "a11y": "node scripts/check-a11y.mjs",
+    "harvest": "tsx scripts/harvest/index.ts",
+    "verify": "npm run check && npm run validate && npm run lint:zh && npm run lint:content",
+    "verify:dist": "npm run links && npm run budgets"
+  },
+  "engines": { "node": ">=22.12.0" },
+  "dependencies": {
+    "@astrojs/mdx": "^8.0.3",
+    "@astrojs/sitemap": "^3.7.4",
+    "astro": "^7.3.6"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.10",
+    "@types/node": "^24.0.0",
+    "axe-core": "^4.10.0",
+    "linkinator": "^8.1.0",
+    "opencc-js": "^1.4.2",
+    "pagefind": "^1.5.2",
+    "sharp": "^0.35.5",
+    "tinyglobby": "^0.2.17",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0.3",
+    "yaml": "^2.9.1"
+  }
+}

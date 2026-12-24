@@ -1,0 +1,112 @@
+---
+/** Drug list: name, what it is, target, and where it is approved (five markets as labelled boxes). */
+import type { CollectionEntry } from 'astro:content';
+import { APPROVAL_LABELS, MARKET_LABELS, MODALITY_LABELS } from '../../lib/collections';
+import { drugHref } from '../../lib/paths';
+
+interface Props {
+  drugs: ReadonlyArray<CollectionEntry<'drugs'>>;
+}
+const { drugs } = Astro.props;
+---
+
+<ul class="drow" role="list">
+  {
+    drugs.map(({ id, data: d }) => (
+      <li data-item data-modality={d.modality} data-tw={d.approvals.find((a) => a.market === 'TW')?.status} data-q={[d.nameZh, d.inn, ...d.brands.flatMap((b) => [b.name, b.nameZh]), d.target, d.tagline, ...d.diseases, ...d.developers.map((x) => x.name)].join(' ')}>
+        <a href={drugHref(id)}>
+          <span class="drow__kind">{MODALITY_LABELS[d.modality]}</span>
+          <span class="drow__name">
+            <b>{d.nameZh}</b>
+            <span lang="en">{d.inn}</span>
+          </span>
+          <span class="drow__tag">{d.tagline}</span>
+          <span class="drow__markets">
+            {d.approvals.map((a) => (
+              <span data-ok={a.status === 'approved' || a.status === 'conditional' ? '' : undefined} title={`${MARKET_LABELS[a.market]}：${APPROVAL_LABELS[a.status]!.label}`}>
+                {MARKET_LABELS[a.market]}
+                <span class="sr-only">{APPROVAL_LABELS[a.status]!.label}</span>
+              </span>
+            ))}
+          </span>
+        </a>
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .drow {
+    display: grid;
+    margin: 0;
+    padding: 0;
+  }
+  .drow a {
+    display: grid;
+    grid-template-columns: 6.5rem minmax(11rem, 1fr) minmax(0, 2fr) auto;
+    align-items: center;
+    gap: var(--space-2) var(--space-5);
+    padding: var(--space-4) var(--space-3);
+    border-block-end: 1px solid var(--c-border);
+    color: var(--c-fg);
+    text-decoration: none;
+  }
+  .drow a:hover {
+    background: var(--c-hover);
+  }
+  .drow__kind {
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+  .drow__name {
+    display: grid;
+    line-height: 1.45;
+  }
+  .drow__name b {
+    font-size: var(--fs-l);
+  }
+  .drow__name span {
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+  .drow__tag {
+    line-height: 1.65;
+  }
+  .drow__markets {
+    display: flex;
+    gap: 3px;
+  }
+  .drow__markets > span {
+    padding: 0.15rem 0.5rem;
+    border-radius: var(--radius-s);
+    background: var(--c-bg-sunken);
+    color: var(--c-fg-subtle);
+    font-size: var(--fs-xs);
+    line-height: 1.6;
+    text-decoration: line-through;
+  }
+  .drow__markets > span[data-ok] {
+    background: color-mix(in oklab, var(--c-pos) 20%, var(--c-bg));
+    color: var(--c-fg);
+    font-weight: var(--fw-semibold);
+    text-decoration: none;
+  }
+  @media (max-width: 899px) {
+    .drow a {
+      grid-template-columns: minmax(0, 1fr) auto;
+      padding-inline: 0;
+    }
+    .drow__name {
+      grid-column: 1;
+      grid-row: 1;
+    }
+    .drow__kind {
+      grid-column: 2;
+      grid-row: 1;
+    }
+    .drow__tag,
+    .drow__markets {
+      grid-column: 1 / -1;
+    }
+  }
+</style>

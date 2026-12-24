@@ -1,0 +1,52 @@
+---
+import { render } from 'astro:content';
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import NextSteps from '../../components/content/NextSteps.astro';
+import SegmentArt from '../../components/plates/SegmentArt.astro';
+import { mdxComponents } from '../../components/content/mdx-components';
+import { registerSources } from '../../components/content/page-state';
+import { articles, levelMeta, segmentMeta, TRACKS, type SegmentId } from '../../lib/collections';
+import { learnHref, sectionHref } from '../../lib/paths';
+
+export async function getStaticPaths() {
+  return (await articles()).map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const d = entry.data;
+registerSources(Astro, d.sources);
+const { Content, headings } = await render(entry);
+const all = await articles();
+const at = all.findIndex((a) => a.id === entry.id);
+const link = (i: number) => (all[i] ? { href: learnHref(all[i]!.id), title: all[i]!.data.title } : undefined);
+const hue = (d.segments[0]?.id as SegmentId | undefined) ?? TRACKS[d.track].hue;
+const segTitles = d.segments.map((s) => segmentMeta(s)!.title);
+---
+
+<ArticleLayout
+  title={d.title}
+  subtitle={d.subtitle}
+  description={d.description}
+  kicker={TRACKS[d.track].title}
+  accent={`var(--hue-${hue})`}
+  level={d.level}
+  minutes={d.minutes}
+  headings={headings}
+  prereqs={d.prerequisites}
+  keyTakeaways={d.keyTakeaways}
+  sources={d.sources}
+  lastVerified={d.lastVerified}
+  updated={d.asOf}
+  breadcrumbs={[{ label: '學習路徑', href: sectionHref('learn') }, { label: d.title }]}
+  section="learn"
+  articleSection={`學習路徑・${levelMeta(d.level).label}`}
+  searchFilters={segTitles.length ? { 環節: segTitles } : {}}
+>
+  <SegmentArt slot="art" id={hue} />
+  <Content components={mdxComponents} />
+  <NextSteps
+    slot="next"
+    items={[...d.next.map((n) => ({ learn: n.id })), ...d.segments.slice(0, 2).map((s) => ({ segment: s.id }))]}
+    prev={link(at - 1)}
+    next={link(at + 1)}
+  />
+</ArticleLayout>

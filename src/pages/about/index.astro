@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/ui/PageHero.astro';
+import SegmentArt from '../../components/plates/SegmentArt.astro';
+import { MEDICAL_NOTICE } from '../../lib/collections';
+import { withBase } from '../../lib/paths';
+---
+
+<BaseLayout title="關於本站" description="這個網站在做什麼、不做什麼，以及醫療與投資的免責聲明。" breadcrumbs={[{ label: '關於本站' }]}>
+  <PageHero title="關於本站" lede="把生技醫療產業講給沒有醫藥背景的人聽。" accent="var(--hue-providers)"><SegmentArt slot="art" id="biotech" /></PageHero>
+  <div class="container container--narrow prose">
+    <h2>想回答的問題</h2>
+    <p>一顆藥、一台醫材，從想法走到病人身上，中間經過誰、花多久、誰付錢。新聞常講新藥「解盲」、公司「授權金」多少，卻很少說明這些事在整條鏈上的位置。這個網站把它們放回原來的位置。</p>
+    <h2>這個網站不做的事</h2>
+    <ul>
+      <li><strong>不提供醫療建議。</strong>{MEDICAL_NOTICE}網站不寫劑量，也不建議換藥或停藥。</li>
+      <li><strong>不提供投資建議。</strong>公司頁只放公司公布的營收、毛利率與研發費用，沒有股價、目標價、評等或買賣訊號。</li>
+      <li><strong>不宣傳療效，也不接廣告。</strong>網站沒有藥品或醫材的購買、掛號連結，也沒有贊助內容。</li>
+    </ul>
+    <h2>療效怎麼寫</h2>
+    <p>提到試驗結果時，會一併寫出對照組是誰、多少人參加、追蹤多久、主要副作用，以及這個用途在台灣是否核准。少了這些資訊，「有效」兩個字沒有意義。</p>
+    <h2>內容怎麼來</h2>
+    <p>網站由 AI 協助調查、撰寫與繪圖，撰寫與查核分開進行。查核方式與每個資料來源的限制，寫在<a href={withBase('/methodology/')}>資料來源與查核方式</a>。內容仍可能有錯或過時，請以各頁列出的原始來源為準。</p>
+    <h2>姊妹站</h2>
+    <ul>
+      <li><a href="https://skywitness.github.io/ai-chain/">AI 產業鏈全景</a>：同樣的架構，主題是 AI。</li>
+      <li><a href="https://skywitness.github.io/pharmacogenomics/">藥物基因體學互動導覽</a>：基因怎麼影響用藥反應。</li>
+    </ul>
+  </div>
+</BaseLayout>

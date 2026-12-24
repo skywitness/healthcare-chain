@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/ui/PageHero.astro';
+import Button from '../components/ui/Button.astro';
+import SegmentArt from '../components/plates/SegmentArt.astro';
+import { NAV_ITEMS, withBase } from '../lib/paths';
+---
+
+<BaseLayout title="找不到頁面" description="這個網址沒有對應的頁面。" noindex pagefind={false} section={null}>
+  <PageHero title="找不到頁面" lede="這個網址沒有內容，可能已經移動或打錯了。" accent="var(--hue-distribution-pharmacy)">
+    <Button href={withBase('/')} variant="primary">回到首頁</Button>
+    <SegmentArt slot="art" id="distribution-pharmacy" />
+  </PageHero>
+  <nav class="container" aria-label="主要單元"><ul>{NAV_ITEMS.map((n) => <li><a href={withBase(n.path)}>{n.label}</a></li>)}</ul></nav>
+</BaseLayout>

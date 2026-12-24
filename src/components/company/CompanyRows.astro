@@ -1,0 +1,90 @@
+---
+/** Company cards: name, role, segment, ticker. Items carry the data attributes of <FilterBar>. */
+import type { CollectionEntry } from 'astro:content';
+import { REGION_LABELS, segmentMeta } from '../../lib/collections';
+import { companyHref } from '../../lib/paths';
+
+interface Props {
+  companies: ReadonlyArray<CollectionEntry<'companies'>>;
+  showSegment?: boolean | undefined;
+}
+const { companies, showSegment = false } = Astro.props;
+---
+
+<ul class="crow" role="list">
+  {
+    companies.map(({ id, data: d }) => {
+      const s = segmentMeta(d.primarySegment)!;
+      return (
+        <li
+          data-item
+          data-layer={s.layer}
+          data-region={d.region}
+          data-q={[d.nameZh, d.name, ...d.aliases, d.role, s.title, ...d.listings.map((l) => l.ticker)].join(' ')}
+          style={`--k: var(--hue-${s.id})`}
+        >
+          <a href={companyHref(id)}>
+            <span class="crow__name">
+              <b>{d.nameZh}</b>
+              {d.name !== d.nameZh && <span lang="en">{d.name}</span>}
+            </span>
+            <span class="crow__role">{d.role}</span>
+            <span class="crow__meta">
+              {[showSegment && s.short, REGION_LABELS[d.region], d.listings[0]?.ticker ?? '未上市'].filter(Boolean).join('・')}
+            </span>
+          </a>
+        </li>
+      );
+    })
+  }
+</ul>
+
+<style>
+  .crow {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+    gap: var(--space-3);
+    margin: 0;
+    padding: 0;
+  }
+  .crow li {
+    min-width: 0;
+  }
+  .crow a {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+    block-size: 100%;
+    padding: var(--space-4) var(--space-5);
+    border-radius: var(--radius-m);
+    background: color-mix(in oklab, var(--k) 12%, var(--room-base));
+    color: var(--c-fg);
+    text-decoration: none;
+  }
+  .crow a:hover {
+    background: color-mix(in oklab, var(--k) 24%, var(--room-base));
+  }
+  .crow__name {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 0.6em;
+    line-height: 1.5;
+  }
+  .crow__name b {
+    font-size: var(--fs-l);
+  }
+  .crow__name span,
+  .crow__meta {
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+  .crow__role {
+    font-size: 0.95rem;
+    line-height: 1.65;
+  }
+  .crow__meta {
+    margin-block-start: auto;
+    padding-block-start: var(--space-1);
+  }
+</style>

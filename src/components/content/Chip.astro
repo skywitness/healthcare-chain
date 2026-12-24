@@ -1,0 +1,63 @@
+---
+/**
+ * Shared visual for inline entity chips (CompanyChip, DrugChip, SegmentChip). A link when `href`
+ * is set, plain text otherwise. The colour of the fill is passed as a CSS colour expression.
+ */
+interface Props {
+  href?: string | undefined;
+  color?: string | undefined;
+  kind?: 'company' | 'drug' | 'segment' | undefined;
+  title?: string | undefined;
+  class?: string | undefined;
+}
+const { href, color, kind = 'company', title, class: className } = Astro.props;
+const Tag = href ? 'a' : 'span';
+---
+
+<Tag
+  class:list={['chip', `chip--${kind}`, { 'chip--static': !href }, className]}
+  href={href}
+  title={title}
+  style={color ? `--chip-c: ${color}` : undefined}
+  data-kind={kind}><span class="chip__text"><slot /></span></Tag>
+
+<style>
+  @layer components {
+    .chip {
+      --chip-c: var(--c-accent);
+      display: inline-flex;
+      align-items: baseline;
+      max-width: 100%;
+      padding: 0 0.45em;
+      margin-inline: 0.05em;
+      border-radius: var(--radius-s);
+      background: color-mix(in oklab, var(--chip-c) 13%, var(--room-base));
+      color: var(--c-fg);
+      font-size: 0.96em;
+      font-weight: var(--fw-semibold);
+      line-height: 1.55;
+      text-decoration: none;
+      white-space: nowrap;
+      vertical-align: baseline;
+      transition: background-color var(--dur-1) ease;
+    }
+    a.chip:hover {
+      background: color-mix(in oklab, var(--chip-c) 26%, var(--room-base));
+      color: var(--c-fg);
+    }
+    .chip__text {
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .chip--static {
+      padding: 0;
+      background: none;
+      font-weight: inherit;
+    }
+    @media (forced-colors: active) {
+      a.chip {
+        border: 1px solid;
+      }
+    }
+  }
+</style>

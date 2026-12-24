@@ -1,0 +1,360 @@
+/*
+ * 生技醫療產業鏈全景 — design tokens (single source of truth for colour, type and space).
+ * Light theme = a stained tissue slide on a white stage (hematoxylin violet, eosin pink).
+ * Dark theme  = the same slide under a fluorescence microscope (near-black field, luminous labels).
+ * html[data-theme] forces a theme; without it the page follows prefers-color-scheme.
+ * Any element with data-theme re-themes its subtree. Raw hex values belong only in this file.
+ */
+@layer reset, tokens, base, layout, prose, components, utilities;
+
+@layer tokens {
+  /* ───────────── Theme-independent tokens ───────────── */
+  :root {
+    /* Type: system CJK stack only (no web fonts) */
+    --font-sans: system-ui, -apple-system, 'PingFang TC', 'Noto Sans TC', 'Noto Sans CJK TC',
+      'Microsoft JhengHei', 'Heiti TC', sans-serif;
+    --font-mono: ui-monospace, 'SF Mono', 'Cascadia Mono', 'Segoe UI Mono', 'Roboto Mono', Menlo,
+      Consolas, 'Noto Sans Mono CJK TC', monospace;
+    --font-math: 'Cambria Math', 'STIX Two Math', 'Latin Modern Math', 'Noto Sans Math', math;
+
+    /* Fluid type scale (320px → 1440px). Body copy is 17px. */
+    --fs-xs: clamp(0.75rem, 0.73rem + 0.08vw, 0.8125rem); /* 12 → 13 */
+    --fs-s: clamp(0.84rem, 0.82rem + 0.1vw, 0.9rem); /* 13.5 → 14.4 */
+    --fs-m: 1.0625rem; /* 17 */
+    --fs-l: clamp(1.15rem, 1.1rem + 0.25vw, 1.3rem); /* 18.4 → 20.8 */
+    --fs-xl: clamp(1.3rem, 1.18rem + 0.55vw, 1.65rem); /* 20.8 → 26.4 */
+    --fs-2xl: clamp(1.55rem, 1.3rem + 1.1vw, 2.25rem); /* 24.8 → 36 */
+    --fs-3xl: clamp(1.9rem, 1.45rem + 2.1vw, 3.25rem); /* 30.4 → 52 */
+
+    --lh-tight: 1.3;
+    --lh-snug: 1.5;
+    --lh-body: 1.8;
+    --fw-regular: 400;
+    --fw-medium: 500;
+    --fw-semibold: 600;
+    --fw-bold: 700;
+    --tracking-wide: 0.06em;
+
+    /* Space (4px base) */
+    --space-1: 0.25rem; /* 4 */
+    --space-2: 0.5rem; /* 8 */
+    --space-3: 0.75rem; /* 12 */
+    --space-4: 1rem; /* 16 */
+    --space-5: 1.5rem; /* 24 */
+    --space-6: 2rem; /* 32 */
+    --space-7: 3rem; /* 48 */
+    --space-8: 4rem; /* 64 */
+    --space-9: 6rem; /* 96 */
+    --gutter: clamp(1rem, 0.6rem + 2vw, 2.25rem);
+
+    --radius-s: 4px;
+    --radius-m: 8px;
+    --radius-l: 14px;
+    --radius-pill: 999px;
+
+    --measure: 38em;
+    --container: 76rem;
+    --crumbs-h: 3.25rem;
+    --container-narrow: 52rem;
+    --header-h: 3.75rem;
+    --tap: 44px; /* minimum touch target */
+
+    /* Illustration hues: one vivid colour per segment, for fills only (text uses --seg-*) */
+    --hue-research-tools: #8763e0;
+    --hue-drug-discovery: #5f6ce8;
+    --hue-biotech: #b152cf;
+    --hue-clinical-cro: #3d86e6;
+    --hue-api-materials: #1f9ccf;
+    --hue-cdmo: #1fb0b4;
+    --hue-pharma: #dc3f7d;
+    --hue-generics-biosimilars: #ef6a5c;
+    --hue-medical-devices: #14a47c;
+    --hue-diagnostics-imaging: #56ad48;
+    --hue-distribution-pharmacy: #9bb22a;
+    --hue-providers: #dfae1d;
+    --hue-payers: #f0912d;
+    --hue-digital-health: #e56d3c;
+    --hue-explore: #8763e0;
+    --hue-develop: #1f9ccf;
+    --hue-medicines: #dc3f7d;
+    --hue-devices: #14a47c;
+    --hue-care: #eb9a27;
+    --board: #2a1842; /* the 重點整理 board, dark in both themes */
+    --art-glow: #ffc53d;
+    --art-cold: #38a3f5;
+    --art-hot: #f26b4a;
+    --art-leaf: #3fa66a;
+    --art-beam: #b79bff;
+    --art-lamp: #fff0c2;
+
+    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+    --dur-1: 120ms;
+    --dur-2: 200ms;
+    --dur-3: 320ms;
+
+    --z-sticky: 20;
+    --z-header: 40;
+    --z-popover: 60;
+    --z-skip: 100;
+  }
+
+  /* ───────────── Light theme (default): white page, pale drafting-blue surfaces, ink text ───────────── */
+  :root,
+  [data-theme='light'] {
+    color-scheme: light;
+
+    --c-bg: #ffffff;
+    --c-bg-elev: #faf5f8;
+    --c-bg-sunken: #f4eaf1;
+    --c-fg: #241530;
+    --c-fg-muted: #574661;
+    --c-fg-subtle: #6d5c77;
+    --c-border: #ecdfe8;
+    --c-border-strong: #97829f;
+    --c-accent: #6a2a83;
+    --c-accent-fg: #ffffff;
+    --c-accent-soft: #f0dff2;
+    --c-link: #86246b;
+    --c-link-hover: #561245;
+    --c-focus: #0b63ce;
+    --c-pos: #17703f;
+    --c-neg: #b3261e;
+    --c-warn: #8a5300;
+    --c-estimate: #5f6373;
+    --c-hover: rgb(106 42 131 / 0.07);
+    /* quiet buttons, filters and chips */
+    --c-chip: #f4eaf1;
+    --c-chip-hover: #ecd9ec;
+    --c-selection: #f3cfe0;
+    --c-mark: #fbe3ae;
+    --c-overlay: rgb(16 18 28 / 0.4);
+
+    /* Level badges (入門／進階／深入) */
+    --level-1: #0d6b57;
+    --level-2: #1d5ea8;
+    --level-3: #6232b0;
+
+    /* 5 layers (bottom → top) */
+    --layer-explore: #6f51b7;
+    --layer-develop: #1e6992;
+    --layer-medicines: #ae3368;
+    --layer-devices: #176e5d;
+    --layer-care: #885727;
+
+    --seg-research-tools: #6f51b7;
+    --seg-drug-discovery: #5259c1;
+    --seg-biotech: #8d42a6;
+    --seg-clinical-cro: #3362ac;
+    --seg-api-materials: #1e6992;
+    --seg-cdmo: #1e6c78;
+    --seg-pharma: #ae3368;
+    --seg-generics-biosimilars: #9f4747;
+    --seg-medical-devices: #176e5d;
+    --seg-diagnostics-imaging: #3f6e3a;
+    --seg-distribution-pharmacy: #616728;
+    --seg-providers: #7d5e22;
+    --seg-payers: #8e552a;
+    --seg-digital-health: #9d4b34;
+
+    /* Charts: categorical order is fixed (validated for CVD on this surface); never cycle */
+    --chart-1: #2a78d6;
+    --chart-2: #eb6834;
+    --chart-3: #1baf7a;
+    --chart-4: #eda100;
+    --chart-5: #e87ba4;
+    --chart-6: #008300;
+    --chart-7: #4a3aa7;
+    --chart-8: #e34948;
+    --chart-grid: #ecdfe8;
+    --chart-axis: #97829f;
+    --chart-label: #574661;
+
+
+    /* Illustration surfaces */
+    --plate-bg: #f8edf3;
+    --map-land: #e3cfe0;
+    --art-paper: #ffffff;
+    --art-ink: #2f1a45;
+    --art-night: #2a1842;
+    --art-metal: #b3a5c0;
+    --room-base: #ffffff;
+    --room-tint: 17%;
+    --lamp-on: 0%;
+
+    --shadow-1: none;
+    --shadow-2: 0 14px 34px -14px rgb(74 22 84 / 0.26);
+  }
+
+  /* ───────────── Dark theme: deep ink-navy, luminous segment colours ───────────── */
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme='light']) {
+      color-scheme: dark;
+
+      --c-bg: #0d0f18;
+      --c-bg-elev: #171a26;
+      --c-bg-sunken: #08090f;
+      --c-fg: #ece8f1;
+      --c-fg-muted: #b9b2c6;
+      --c-fg-subtle: #978fa8;
+      --c-border: #282b3b;
+      --c-border-strong: #6c6883;
+      --c-accent: #ff9ac4;
+      --c-accent-fg: #2a0a1a;
+      --c-accent-soft: #3a1c33;
+      --c-link: #ffa6cb;
+      --c-link-hover: #ffd0e3;
+      --c-focus: #7ab8ff;
+      --c-pos: #5cd08a;
+      --c-neg: #ff8577;
+      --c-warn: #f2b544;
+      --c-estimate: #a99d88;
+      --c-hover: rgb(231 235 243 / 0.06);
+      --c-chip: #232637;
+      --c-chip-hover: #33324a;
+      --c-selection: #5a2647;
+      --c-mark: #4a3d12;
+      --c-overlay: rgb(2 5 12 / 0.6);
+
+      --level-1: #4fd6b4;
+      --level-2: #7cb6ff;
+      --level-3: #bf9bff;
+
+      --layer-explore: #9f82e6;
+      --layer-develop: #1f9ccf;
+      --layer-medicines: #e4699a;
+      --layer-devices: #19a67f;
+      --layer-care: #eb9a27;
+
+      --seg-research-tools: #9f82e6;
+      --seg-drug-discovery: #7f89ed;
+      --seg-biotech: #c175d9;
+      --seg-clinical-cro: #5495e9;
+      --seg-api-materials: #1f9ccf;
+      --seg-cdmo: #1fb0b4;
+      --seg-pharma: #e4699a;
+      --seg-generics-biosimilars: #ef6a5c;
+      --seg-medical-devices: #19a67f;
+      --seg-diagnostics-imaging: #56ad48;
+      --seg-distribution-pharmacy: #9bb22a;
+      --seg-providers: #dfae1d;
+      --seg-payers: #f0912d;
+      --seg-digital-health: #e67040;
+
+      --chart-1: #3987e5;
+      --chart-2: #d95926;
+      --chart-3: #199e70;
+      --chart-4: #c98500;
+      --chart-5: #d55181;
+      --chart-6: #008300;
+      --chart-7: #9085e9;
+      --chart-8: #e66767;
+      --chart-grid: #282b3b;
+      --chart-axis: #6c6883;
+      --chart-label: #b9b2c6;
+
+
+      --plate-bg: #12131f;
+      --map-land: #2c2a44;
+      --art-paper: #ece4f4;
+      --art-ink: #0a0713;
+      --art-night: #07060f;
+      --art-metal: #7f7694;
+      --room-base: #181a2a;
+      --room-tint: 24%;
+      --lamp-on: 26%;
+
+      --shadow-1: 0 1px 2px rgb(0 0 0 / 0.35), 0 0 0 1px rgb(255 255 255 / 0.02);
+      --shadow-2: 0 14px 36px -12px rgb(0 0 0 / 0.65), 0 2px 8px rgb(0 0 0 / 0.35);
+    }
+  }
+
+  [data-theme='dark'] {
+    color-scheme: dark;
+
+    --c-bg: #0d0f18;
+    --c-bg-elev: #171a26;
+    --c-bg-sunken: #08090f;
+    --c-fg: #ece8f1;
+    --c-fg-muted: #b9b2c6;
+    --c-fg-subtle: #978fa8;
+    --c-border: #282b3b;
+    --c-border-strong: #6c6883;
+    --c-accent: #ff9ac4;
+    --c-accent-fg: #2a0a1a;
+    --c-accent-soft: #3a1c33;
+    --c-link: #ffa6cb;
+    --c-link-hover: #ffd0e3;
+    --c-focus: #7ab8ff;
+    --c-pos: #5cd08a;
+    --c-neg: #ff8577;
+    --c-warn: #f2b544;
+    --c-estimate: #a99d88;
+    --c-hover: rgb(231 235 243 / 0.06);
+    --c-chip: #232637;
+    --c-chip-hover: #33324a;
+    --c-selection: #5a2647;
+    --c-mark: #4a3d12;
+    --c-overlay: rgb(2 5 12 / 0.6);
+
+    --level-1: #4fd6b4;
+    --level-2: #7cb6ff;
+    --level-3: #bf9bff;
+
+    --layer-explore: #9f82e6;
+    --layer-develop: #1f9ccf;
+    --layer-medicines: #e4699a;
+    --layer-devices: #19a67f;
+    --layer-care: #eb9a27;
+
+    --seg-research-tools: #9f82e6;
+    --seg-drug-discovery: #7f89ed;
+    --seg-biotech: #c175d9;
+    --seg-clinical-cro: #5495e9;
+    --seg-api-materials: #1f9ccf;
+    --seg-cdmo: #1fb0b4;
+    --seg-pharma: #e4699a;
+    --seg-generics-biosimilars: #ef6a5c;
+    --seg-medical-devices: #19a67f;
+    --seg-diagnostics-imaging: #56ad48;
+    --seg-distribution-pharmacy: #9bb22a;
+    --seg-providers: #dfae1d;
+    --seg-payers: #f0912d;
+    --seg-digital-health: #e67040;
+
+    --chart-1: #3987e5;
+    --chart-2: #d95926;
+    --chart-3: #199e70;
+    --chart-4: #c98500;
+    --chart-5: #d55181;
+    --chart-6: #008300;
+    --chart-7: #9085e9;
+    --chart-8: #e66767;
+    --chart-grid: #282b3b;
+    --chart-axis: #6c6883;
+    --chart-label: #b9b2c6;
+
+
+    --plate-bg: #12131f;
+    --map-land: #2c2a44;
+    --art-paper: #ece4f4;
+    --art-ink: #0a0713;
+    --art-night: #07060f;
+    --art-metal: #7f7694;
+    --room-base: #181a2a;
+    --room-tint: 24%;
+    --lamp-on: 26%;
+
+    --shadow-1: 0 1px 2px rgb(0 0 0 / 0.35), 0 0 0 1px rgb(255 255 255 / 0.02);
+    --shadow-2: 0 14px 36px -12px rgb(0 0 0 / 0.65), 0 2px 8px rgb(0 0 0 / 0.35);
+  }
+
+  /* Windows high-contrast / forced colours: let the system palette win */
+  @media (forced-colors: active) {
+    :root {
+      --c-border: CanvasText;
+      --c-border-strong: CanvasText;
+      --c-focus: Highlight;
+    }
+  }
+}

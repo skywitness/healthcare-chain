@@ -1,0 +1,56 @@
+---
+/** 資料來源與查核方式。 */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/ui/PageHero.astro';
+import SegmentArt from '../../components/plates/SegmentArt.astro';
+import { readData, safeCollection } from '../../lib/collections';
+
+interface SourceRow { name: string; use: string; licence: string; note?: string }
+const m = readData<{ sources: SourceRow[]; limits: string[] }>('methodology.yaml');
+const cols = ['companies', 'segments', 'drugs', 'diseases', 'learn', 'policy'] as const;
+let total = 0;
+const hosts = new Map<string, number>();
+for (const c of cols)
+  for (const e of await safeCollection(c))
+    for (const s of e.data.sources) {
+      total++;
+      const h = new URL(s.url).hostname.replace(/^www\./, '');
+      hosts.set(h, (hosts.get(h) ?? 0) + 1);
+    }
+const top = [...hosts].sort((a, b) => b[1] - a[1]).slice(0, 12);
+---
+
+<BaseLayout title="資料來源與查核方式" description="本站使用的資料來源、授權條件、撰寫與查核分開的做法，以及已知限制。" breadcrumbs={[{ label: '資料來源與查核方式' }]}>
+  <PageHero title="資料來源與查核方式" lede="每個數字從哪裡來、怎麼查、哪些地方還不夠好。" accent="var(--hue-diagnostics-imaging)"><SegmentArt slot="art" id="diagnostics-imaging" /></PageHero>
+  <div class="container container--narrow prose">
+    <h2>怎麼查核</h2>
+    <ol>
+      <li><strong>撰寫與查核分開。</strong>內容由一個 AI 代理撰寫，再由另一個代理打開來源，逐項比對數字、日期與說法。對不上就改掉或刪除。</li>
+      <li><strong>優先用原始來源。</strong>順序是主管機關與試驗登錄、公司財報與公告、期刊論文，最後才是媒體。</li>
+      <li><strong>每個數字都標明是誰說的。</strong>公司公布、官方資料、研究論文、第三方估計與媒體報導分開標示。</li>
+      <li><strong>查不到就不寫。</strong>不用推測補空格。</li>
+      <li><strong>程式檢查。</strong>每次更新都會檢查來源是否齊全、連結是否失效、有沒有宣傳療效或投資用語，以及每個藥物頁與疾病頁是否都有提示文字。</li>
+    </ol>
+    <h2>閱讀時請注意</h2>
+    <ul>
+      <li>試驗登錄上的完成日是試驗單位的估計，不是公布結果的日期。</li>
+      <li>授權案的金額分成頭期款與里程碑金上限。里程碑金要達成條件才會付，不一定拿得到。</li>
+      <li>各國核准的用途可能不同。頁面會標明台灣是否核准。</li>
+      <li>各公司的會計年度與幣別不同，不能直接相加或比大小。</li>
+    </ul>
+    {m && (
+      <>
+        <h2>主要資料來源</h2>
+        <table>
+          <thead><tr><th>來源</th><th>用在哪裡</th><th>使用條件</th></tr></thead>
+          <tbody>{m.sources.map((s) => <tr><td>{s.name}</td><td>{s.use}</td><td>{s.licence}{s.note && <><br />{s.note}</>}</td></tr>)}</tbody>
+        </table>
+        <h2>已知限制</h2>
+        <ul>{m.limits.map((l) => <li>{l}</li>)}</ul>
+      </>
+    )}
+    <h2>目前引用的來源</h2>
+    <p>全站共引用 {total.toLocaleString('zh-TW')} 筆來源，最常引用的網站是：</p>
+    <ul>{top.map(([h, n]) => <li>{h}（{n} 筆）</li>)}</ul>
+  </div>
+</BaseLayout>

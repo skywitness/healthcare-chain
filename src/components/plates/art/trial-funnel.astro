@@ -1,0 +1,79 @@
+---
+/**
+ * 臨床試驗漏斗: 100 candidates enter phase 1. Each row = a stage: who takes part (left) and how many of the 100 dots are
+ * still in play when it starts (right). 100 → 52 → 15 → 8.7 → 7.9 follow from the success rates in meta/trial-funnel.json.
+ */
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+const rows = [
+  { on: '1', name: '一期', ask: '安全嗎？', who: '20–100 人', time: '數個月', left: 100, hue: 'research-tools' },
+  { on: '2', name: '二期', ask: '有沒有用？', who: '最多數百人', time: '數個月到 2 年', left: 52, hue: 'clinical-cro' },
+  { on: '3', name: '三期', ask: '比現有做法好嗎？', who: '300–3,000 人', time: '1 到 4 年', left: 15, hue: 'cdmo' },
+  { on: '4', name: '送審', ask: '利大於弊嗎？', who: '主管機關審查', time: '', left: 8.7, hue: 'payers' },
+  { on: '4', name: '核准', ask: '', who: '可以上市', time: '', left: 7.9, hue: 'pharma' },
+];
+const dots = Array.from({ length: 100 }, (_, i) => i);
+/** share of dot i that is filled when `left` of 100 remain */
+const fill = (i: number, left: number) => Math.max(0, Math.min(1, left - i));
+---
+
+<div class="tf">
+  <ol class="tf__rows">
+    {
+      rows.map((r) => (
+        <li class="tf__row" data-on={r.on} style={`--k: var(--hue-${r.hue})`}>
+          <p class="tf__name">
+            <b>{r.name}</b>
+            {r.ask && <span>{r.ask}</span>}
+          </p>
+          <p class="tf__who">
+            {r.who}
+            {r.time && <span>{r.time}</span>}
+          </p>
+          <svg class="tf__dots" viewBox="0 0 500 44" aria-hidden="true" focusable="false">
+            {dots.map((i) => {
+              const x = 6 + Math.floor(i / 4) * 20;
+              const y = 6 + (i % 4) * 10.6;
+              const f = fill(i, r.left);
+              return (
+                <>
+                  <circle cx={x} cy={y} r="4.2" class="tf__off" />
+                  {f > 0 && <circle cx={x} cy={y} r={(4.2 * Math.sqrt(f)).toFixed(2)} class="tf__in" />}
+                </>
+              );
+            })}
+          </svg>
+          <p class="tf__left">
+            <b>{r.left}</b>
+          </p>
+        </li>
+      ))
+    }
+  </ol>
+  <p class="tf__note">圓點代表 100 個進入一期的候選藥，實心的是走到這一站時還留下的。</p>
+</div>
+
+<style is:inline>
+  .tf { padding: clamp(0.9rem, 2.6cqi, 2rem); }
+  .tf__rows { display: grid; gap: 0.5rem; margin: 0; padding: 0; list-style: none; }
+  .tf__row { display: grid; grid-template-columns: 9.5rem 8rem minmax(0, 1fr) 5rem; align-items: center; gap: 1rem; padding: 0.8rem 1.1rem; border-radius: var(--radius-m); background: color-mix(in oklab, var(--k) 13%, var(--room-base)); }
+  .tf__row p { margin: 0; line-height: 1.45; }
+  .tf__name { display: grid; }
+  .tf__name b { font-size: var(--fs-l); }
+  .tf__name span, .tf__who span { font-size: var(--fs-s); color: var(--c-fg-muted); }
+  .tf__who { display: grid; font-weight: var(--fw-semibold); font-size: var(--fs-s); }
+  .tf__who span { font-weight: var(--fw-regular); }
+  .tf__dots { inline-size: 100%; block-size: auto; }
+  .tf__off { fill: color-mix(in oklab, var(--k) 24%, var(--room-base)); }
+  .tf__in { fill: var(--k); }
+  .tf__left { text-align: end; white-space: nowrap; }
+  .tf__left b { font-size: var(--fs-2xl); font-variant-numeric: tabular-nums; line-height: 1; }
+  .tf__note { margin: 0.8rem 0 0; font-size: var(--fs-s); color: var(--c-fg-muted); }
+  @container plate (max-width: 44rem) {
+    .tf__row { grid-template-columns: minmax(0, 1fr) auto; gap: 0.4rem 0.8rem; padding: 0.7rem 0.8rem; }
+    .tf__dots { grid-column: 1 / -1; }
+    .tf__left { grid-column: 2; grid-row: 1; }
+    .tf__who { grid-column: 1 / -1; display: flex; gap: 0.7em; }
+  }
+</style>

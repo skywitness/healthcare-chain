@@ -1,0 +1,81 @@
+---
+/**
+ * 「重點整理」 board from frontmatter `keyTakeaways`: the one dark block of an article (data-theme="dark" makes it a
+ * theme island). ArticleLayout renders it automatically after the body.
+ *   <KeyTakeaways items={entry.data.keyTakeaways} />
+ */
+interface Props {
+  items: readonly string[];
+  title?: string | undefined;
+  headingLevel?: 2 | 3 | undefined;
+  id?: string | undefined;
+  class?: string | undefined;
+}
+const { items, title = '重點整理', headingLevel = 2, id = 'key-takeaways', class: className } = Astro.props;
+const H = `h${headingLevel}` as 'h2' | 'h3';
+---
+
+{
+  items.length > 0 && (
+    <section class:list={['takeaways', className]} aria-labelledby={id} data-theme="dark">
+      <H class="takeaways__title" id={id}>
+        {title}
+      </H>
+      <ol class="takeaways__list" role="list">
+        {items.map((t, i) => (
+          <li>
+            <span class="takeaways__n" aria-hidden="true">
+              {i + 1}
+            </span>
+            <span>{t}</span>
+          </li>
+        ))}
+      </ol>
+    </section>
+  )
+}
+
+<style>
+  @layer components {
+    .takeaways {
+      margin-block: var(--space-8) 0;
+      padding: var(--space-6) var(--space-5);
+      border-radius: var(--radius-m);
+      background: var(--board);
+      color: var(--c-fg);
+    }
+    .takeaways__title {
+      font-size: var(--fs-xl);
+      margin: 0 0 var(--space-5);
+    }
+    .takeaways__list {
+      display: grid;
+      gap: var(--space-4);
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .takeaways__list li {
+      display: grid;
+      grid-template-columns: 2.25rem minmax(0, 1fr);
+      align-items: baseline;
+      line-height: 1.75;
+      margin: 0;
+    }
+    .takeaways__n {
+      color: var(--art-glow);
+      font-size: var(--fs-xl);
+      font-weight: var(--fw-bold);
+      font-variant-numeric: tabular-nums;
+      line-height: 1;
+    }
+    @media (min-width: 640px) {
+      .takeaways {
+        padding-inline: var(--space-6);
+      }
+      .takeaways__list li {
+        grid-template-columns: 3rem minmax(0, 1fr);
+      }
+    }
+  }
+</style>

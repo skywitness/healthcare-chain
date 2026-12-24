@@ -1,0 +1,14 @@
+---
+/** Link to a disease topic. <DiseaseLink id="obesity-diabetes" /> */
+import { safeEntry } from '../../lib/collections';
+import { diseaseHref } from '../../lib/paths';
+
+interface Props {
+  id: string;
+}
+const { id } = Astro.props;
+const d = (await safeEntry('diseases', id))?.data;
+const hasSlot = Astro.slots.has('default');
+---
+
+{d ? <a href={diseaseHref(id)}>{hasSlot ? <slot /> : d.title}</a> : hasSlot ? <slot /> : <span>{id}</span>}

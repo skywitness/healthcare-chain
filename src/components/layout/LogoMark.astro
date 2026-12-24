@@ -1,0 +1,26 @@
+---
+/** The site mark: a two-colour capsule in the round field of view of a microscope. Decorative (aria-hidden). */
+interface Props {
+  size?: string | undefined;
+  class?: string | undefined;
+}
+const { size = '28px', class: className } = Astro.props;
+---
+
+<svg class:list={['logo-mark', className]} width={size} height={size} viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <circle cx="16" cy="16" r="15" style="fill: var(--art-night)" />
+  <g transform="rotate(-40 16 16)">
+    <path d="M16 11h5.5a5 5 0 0 1 0 10H16z" style="fill: var(--hue-pharma)" />
+    <path d="M16 11h-5.500a5 5 0 0 0 0 10H16z" style="fill: #fff" />
+  </g>
+  <circle cx="9" cy="8.500" r="1.700" style="fill: var(--hue-research-tools)" />
+  <circle cx="24" cy="23" r="2.200" style="fill: var(--art-glow)" />
+</svg>
+
+<style>
+  @layer components {
+    .logo-mark {
+      flex: none;
+    }
+  }
+</style>

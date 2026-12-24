@@ -1,0 +1,236 @@
+---
+/**
+ * 「下一步」 cards: explicit links or shorthands resolved from the collections.
+ *   <NextSteps items={[{ learn: 'how-trials-work' }, { segment: 'cdmo' }, { href, title, art: 'pharma' }]} prev={…} next={…} />
+ */
+import { levelMeta, safeEntry, segmentMeta, TRACKS, type SegmentId } from '../../lib/collections';
+import { learnHref, segmentHref } from '../../lib/paths';
+import Icon from '../ui/Icon.astro';
+import SegmentArt from '../plates/SegmentArt.astro';
+
+type Common = { art?: SegmentId | undefined; kicker?: string | undefined; description?: string | undefined };
+export type NextItem = (Common & { href: string; title: string }) | (Common & { learn: string }) | (Common & { segment: string });
+type PageLink = { href: string; title: string };
+
+interface Props {
+  items?: readonly NextItem[] | undefined;
+  title?: string | undefined;
+  prev?: PageLink | undefined;
+  next?: PageLink | undefined;
+  id?: string | undefined;
+  class?: string | undefined;
+}
+const { items = [], title = '下一步', prev, next, id = 'next-steps', class: className } = Astro.props;
+
+type Resolved = { href: string; title: string; kicker: string; description?: string | undefined; art?: SegmentId | undefined };
+const resolved: Resolved[] = [];
+for (const it of items) {
+  const { description, art } = it;
+  if ('learn' in it) {
+    const e = await safeEntry('learn', it.learn);
+    if (!e) continue;
+    const own = (e.data.segments[0]?.id as SegmentId | undefined) ?? TRACKS[e.data.track].hue;
+    resolved.push({ href: learnHref(e.id), title: e.data.title, kicker: it.kicker ?? `學習路徑 · ${levelMeta(e.data.level).label}`, description, art: art ?? own });
+  } else if ('segment' in it) {
+    const s = segmentMeta(it.segment);
+    if (!s) continue;
+    resolved.push({ href: segmentHref(s.id), title: s.title, kicker: it.kicker ?? `產業鏈 · 第 ${s.order} 環`, description, art: art ?? s.id });
+  } else {
+    resolved.push({ href: it.href, title: it.title, kicker: it.kicker ?? '', description, art });
+  }
+}
+const hasSlot = Astro.slots.has('default');
+const show = resolved.length > 0 || hasSlot || prev || next;
+---
+
+{
+  show && (
+    <section class:list={['next', className]} aria-labelledby={id} data-pagefind-ignore>
+      <h2 class="next__title" id={id}>
+        {title}
+      </h2>
+      {resolved.length > 0 && (
+        <ul class="next__grid" role="list" data-n={resolved.length}>
+          {resolved.map((r) => (
+            <li class="next__card">
+              <a href={r.href}>
+                {r.art && <span class="next__art" style={`--k: var(--hue-${r.art})`}><SegmentArt id={r.art} /></span>}
+                <span class="next__text">
+                  {r.kicker && <span class="next__kicker">{r.kicker}</span>}
+                  <span class="next__name">{r.title}</span>
+                  {r.description && <span class="next__desc">{r.description}</span>}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
+      <slot />
+      {(prev || next) && (
+        <nav class="next__pager" aria-label="上一篇與下一篇">
+          {prev ? (
+            <a class="next__pg next__pg--prev" href={prev.href} rel="prev">
+              <span class="next__pg-label">
+                <Icon name="arrow-left" /> 上一篇
+              </span>
+              <span class="next__pg-title">{prev.title}</span>
+            </a>
+          ) : (
+            <span />
+          )}
+          {next && (
+            <a class="next__pg next__pg--next" href={next.href} rel="next">
+              <span class="next__pg-label">
+                下一篇 <Icon name="arrow-right" />
+              </span>
+              <span class="next__pg-title">{next.title}</span>
+            </a>
+          )}
+        </nav>
+      )}
+    </section>
+  )
+}
+
+<style>
+  @layer components {
+    .next {
+      margin-block-start: var(--space-8);
+    }
+    .next__title {
+      font-size: var(--fs-xl);
+      margin: 0 0 var(--space-4);
+    }
+    .next__grid {
+      display: grid;
+      gap: var(--space-4);
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .next__card {
+      margin: 0;
+    }
+    .next__card a {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      border-radius: var(--radius-m);
+      background: var(--c-bg-elev);
+      color: var(--c-fg);
+      text-decoration: none;
+      overflow: hidden;
+      transition: background-color var(--dur-2) ease;
+    }
+    .next__card a:hover {
+      background: var(--c-bg-sunken);
+    }
+    .next__art {
+      flex: none;
+      padding: var(--space-4) var(--space-5) 0;
+      background: color-mix(in oklab, var(--k) 14%, var(--room-base));
+    }
+    .next__text {
+      display: grid;
+      align-content: start;
+      gap: var(--space-1);
+      padding: var(--space-4) var(--space-5) var(--space-5);
+    }
+    .next__kicker,
+    .next__desc,
+    .next__pg-label {
+      font-size: var(--fs-s);
+      line-height: 1.6;
+      color: var(--c-fg-muted);
+    }
+    .next__name {
+      font-weight: var(--fw-bold);
+      line-height: 1.5;
+    }
+    .next__card a:hover .next__name,
+    .next__pg:hover .next__pg-title {
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 0.25em;
+    }
+    /* full rows for every number of cards: 5 = two large and three small ones */
+    @media (min-width: 560px) {
+      .next__grid {
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+      }
+      .next__card {
+        grid-column: span 4;
+      }
+      .next__grid:is([data-n='2'], [data-n='4']) .next__card,
+      .next__grid[data-n='5'] .next__card:nth-child(-n + 2) {
+        grid-column: span 6;
+      }
+      .next__grid[data-n='1'] .next__card {
+        grid-column: 1 / -1;
+      }
+      .next__grid[data-n='1'] .next__card a {
+        flex-direction: row;
+        align-items: center;
+      }
+      .next__grid[data-n='1'] .next__art {
+        inline-size: 14rem;
+      }
+    }
+    @media (min-width: 900px) {
+      .next__grid[data-n='4'] .next__card {
+        grid-column: span 3;
+      }
+    }
+    /* phones: two in a row; an odd number starts with a wide one */
+    @media (max-width: 559px) {
+      .next__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-3);
+      }
+      .next__card:first-child:nth-last-child(odd) {
+        grid-column: 1 / -1;
+      }
+      .next__text {
+        padding: var(--space-3);
+      }
+    }
+    .next__pager {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-4);
+      margin-block-start: var(--space-6);
+    }
+    @media (min-width: 640px) {
+      .next__pager {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    .next__pg {
+      display: grid;
+      align-content: start;
+      gap: 0.2em;
+      min-height: var(--tap);
+      color: var(--c-fg);
+      text-decoration: none;
+    }
+    .next__pg:hover {
+      color: var(--c-fg);
+    }
+    .next__pg--next {
+      text-align: end;
+      grid-column: -2;
+    }
+    .next__pg-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35em;
+    }
+    .next__pg--next .next__pg-label {
+      justify-content: flex-end;
+    }
+    .next__pg-title {
+      font-weight: var(--fw-bold);
+      line-height: 1.5;
+    }
+  }
+</style>

@@ -1,0 +1,214 @@
+---
+/** 藥物頁：一個藥連到疾病、公司、試驗與各地核准狀態。寫療效時一定同時列出對照組、人數、時間與副作用。 */
+import ProfileLayout from '../../layouts/ProfileLayout.astro';
+import Badge from '../../components/ui/Badge.astro';
+import Cite from '../../components/content/Cite.astro';
+import CompanyChip from '../../components/content/CompanyChip.astro';
+import DiseaseLink from '../../components/content/DiseaseLink.astro';
+import Term from '../../components/content/Term.astro';
+import MedicalNotice from '../../components/shared/MedicalNotice.astro';
+import { registerSources } from '../../components/content/page-state';
+import { APPROVAL_LABELS, MARKET_AGENCY, MARKET_LABELS, MODALITY_LABELS, safeCollection } from '../../lib/collections';
+import { sectionHref } from '../../lib/paths';
+
+export async function getStaticPaths() {
+  return (await safeCollection('drugs')).map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const d = entry.data;
+registerSources(Astro, d.sources);
+const tw = d.approvals.find((a) => a.market === 'TW')!;
+const facts = [
+  { label: '種類', value: MODALITY_LABELS[d.modality] },
+  { label: '靶點', value: d.target },
+  { label: '用於', value: d.diseases.join('、') },
+  { label: '台灣', value: APPROVAL_LABELS[tw.status]!.label, note: tw.status === 'approved' || tw.status === 'conditional' ? tw.date : undefined },
+];
+---
+
+<ProfileLayout
+  title={`${d.nameZh}（${d.inn}）：作用方式、試驗與核准狀態`}
+  description={`${d.tagline}。整理作用方式、關鍵試驗、副作用與五個地區的核准狀態，附來源。`}
+  name={d.nameZh}
+  nameAlt={d.inn}
+  kicker={MODALITY_LABELS[d.modality]}
+  summary={d.tagline}
+  segment="pharma"
+  aliasLabel="商品名"
+  aliases={d.brands.map((b) => (b.nameZh ? `${b.nameZh}（${b.name}）` : b.name))}
+  facts={facts}
+  lastVerified={d.lastVerified}
+  sources={d.sources}
+  breadcrumbs={[{ label: '藥物', href: sectionHref('drugs') }, { label: d.nameZh }]}
+  section="drugs"
+  searchType="藥物"
+>
+  <MedicalNotice />
+
+  <section class="dg">
+    <h2 id="mechanism">怎麼作用</h2>
+    <p class="dg__lead">{d.mechanism}</p>
+    {d.glossary.length > 0 && <p class="dg__terms">相關名詞：{d.glossary.map((g, i) => <>{i > 0 && '、'}<Term id={g.id} /></>)}</p>}
+  </section>
+
+  <section class="dg">
+    <h2 id="approvals">各地核准狀態</h2>
+    <div class="scroll-x">
+      <table>
+        <thead><tr><th>地區</th><th>狀態</th><th>首次核准</th><th>用途</th></tr></thead>
+        <tbody>
+          {d.approvals.map((a) => (
+            <tr>
+              <th scope="row">{MARKET_LABELS[a.market]}<small>{MARKET_AGENCY[a.market]}</small></th>
+              <td><Badge tone={APPROVAL_LABELS[a.status]!.tone} size="m">{APPROVAL_LABELS[a.status]!.label}</Badge></td>
+              <td class="num">{a.date ?? '—'}</td>
+              <td>{a.indication}{a.src && <Cite k={a.src} />}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="dg">
+    <h2 id="trials">關鍵試驗</h2>
+    {d.trials.map((t) => (
+      <article class="trial">
+        <h3>{t.name}</h3>
+        <dl>
+          <div><dt>期別</dt><dd>{t.phase}</dd></div>
+          <div><dt>人數</dt><dd class="num">{t.enrolled.toLocaleString('zh-TW')} 人</dd></div>
+          <div><dt>多久</dt><dd>{t.duration}</dd></div>
+          <div><dt>對象</dt><dd>{t.population}</dd></div>
+          <div><dt>對照組</dt><dd>{t.comparator}</dd></div>
+        </dl>
+        <p>{t.result}<Cite k={t.src} /></p>
+        {t.nct && <p class="trial__nct">登錄編號 <a href={`https://clinicaltrials.gov/study/${t.nct}`} rel="noopener noreferrer">{t.nct}</a></p>}
+      </article>
+    ))}
+  </section>
+
+  <section class="dg">
+    <h2 id="safety">副作用與風險</h2>
+    <dl class="dg__pair">
+      <div><dt>常見</dt><dd>{d.sideEffects.common}<Cite k={d.sideEffects.src} /></dd></div>
+      <div><dt>較嚴重，需要注意</dt><dd>{d.sideEffects.serious}<Cite k={d.sideEffects.src} /></dd></div>
+    </dl>
+  </section>
+
+  <section class="dg">
+    <h2 id="chain">在產業鏈上</h2>
+    <ul class="dg__notes">{d.chainNotes.map((n) => <li>{n}</li>)}</ul>
+    <dl class="dg__pair">
+      <div>
+        <dt>開發與銷售</dt>
+        <dd>{d.developers.map((x) => <p>{x.company ? <CompanyChip id={x.company.id} /> : x.name}：{x.role}</p>)}</dd>
+      </div>
+      <div><dt>台灣健保給付</dt><dd>{d.reimbursement.taiwan}{d.reimbursement.src && <Cite k={d.reimbursement.src} />}</dd></div>
+      {d.patent && <div><dt>專利</dt><dd>{d.patent.text}{d.patent.src && <Cite k={d.patent.src} />}</dd></div>}
+      {d.diseasePages.length > 0 && <div><dt>疾病專題</dt><dd>{d.diseasePages.map((x) => <DiseaseLink id={x.id} />)}</dd></div>}
+    </dl>
+  </section>
+</ProfileLayout>
+
+<style>
+  .dg {
+    padding-block-end: var(--space-7);
+  }
+  .dg h2 {
+    margin-block-end: var(--space-4);
+    font-size: var(--fs-xl);
+  }
+  .dg__lead {
+    max-width: 42em;
+    font-size: 1.125rem;
+    line-height: 1.9;
+  }
+  .dg__terms {
+    margin-block-start: var(--space-3);
+    color: var(--c-fg-muted);
+  }
+  table {
+    inline-size: 100%;
+    min-inline-size: 36rem;
+    line-height: 1.7;
+  }
+  th,
+  td {
+    padding: 0.8rem 1rem 0.8rem 0;
+    border-block-end: 1px solid var(--c-border);
+    text-align: start;
+    vertical-align: top;
+  }
+  thead th {
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+  th small {
+    display: block;
+    font-weight: var(--fw-regular);
+    color: var(--c-fg-muted);
+  }
+  th,
+  .num {
+    white-space: nowrap;
+  }
+  .trial {
+    display: grid;
+    gap: var(--space-3);
+    margin-block-end: var(--space-4);
+    padding: var(--space-5);
+    border-radius: var(--radius-l);
+    background: var(--c-bg-elev);
+  }
+  .trial h3 {
+    font-size: var(--fs-l);
+  }
+  .trial dl {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+    gap: var(--space-3) var(--space-5);
+    margin: 0;
+  }
+  .trial dt,
+  .trial__nct {
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+  .trial dd {
+    margin: 0;
+    font-weight: var(--fw-semibold);
+    line-height: 1.6;
+  }
+  .trial > p {
+    max-width: 42em;
+  }
+  .dg__pair {
+    margin: 0;
+  }
+  .dg__pair > div {
+    display: grid;
+    gap: var(--space-1) var(--space-5);
+    padding-block: var(--space-3);
+    border-block-start: 1px solid var(--c-border);
+  }
+  .dg__pair dt {
+    font-weight: var(--fw-bold);
+  }
+  .dg__pair dd {
+    margin: 0;
+    max-width: 42em;
+  }
+  @media (min-width: 640px) {
+    .dg__pair > div {
+      grid-template-columns: 9em minmax(0, 1fr);
+    }
+  }
+  .dg__notes {
+    display: grid;
+    gap: var(--space-2);
+    max-width: 42em;
+    margin: 0 0 var(--space-5);
+    padding-inline-start: 1.3em;
+  }
+</style>

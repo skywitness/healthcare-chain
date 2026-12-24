@@ -1,0 +1,60 @@
+---
+/** Dated, sourced figures. <FactList facts={d.keyFacts} />  Each value cites its source and says who published it. */
+import Cite from '../content/Cite.astro';
+import { BASIS_LABELS } from '../../lib/collections';
+import type { FactT } from '../../schemas/common';
+
+interface Props {
+  facts: readonly FactT[];
+  accent?: string | undefined;
+}
+const { facts, accent } = Astro.props;
+---
+
+<dl class="factl" style={accent ? `--k: ${accent}` : undefined}>
+  {
+    facts.map((f) => (
+      <div>
+        <dt>{f.label}</dt>
+        <dd>
+          <b>{f.value}</b>
+          <Cite k={f.src} />
+        </dd>
+        <dd class="factl__meta">
+          {f.asOf}・{BASIS_LABELS[f.basis]}
+          {f.note && <span>{f.note}</span>}
+        </dd>
+      </div>
+    ))
+  }
+</dl>
+
+<style>
+  .factl {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr));
+    gap: var(--space-5) var(--space-6);
+    margin: 0;
+  }
+  .factl dt {
+    font-size: var(--fs-s);
+    line-height: 1.5;
+    color: var(--c-fg-muted);
+  }
+  .factl dd {
+    margin: 0;
+  }
+  .factl b {
+    font-size: var(--fs-xl);
+    line-height: 1.4;
+    font-variant-numeric: tabular-nums;
+  }
+  .factl__meta {
+    font-size: var(--fs-xs);
+    line-height: 1.6;
+    color: var(--c-fg-subtle);
+  }
+  .factl__meta span {
+    display: block;
+  }
+</style>

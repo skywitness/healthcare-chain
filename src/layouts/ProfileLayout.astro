@@ -1,0 +1,301 @@
+---
+/**
+ * Profile layout for companies and drugs: a header band in the hue of a segment with that segment's drawing, a main
+ * column and a calm sidebar. Slots: default · `badges` · `header` · `lead` (full width, above the columns) ·
+ * `sidebar-top` · `sidebar` (sticky) · `after`. DOM order: header → main column → sidebar → sources.
+ */
+import BaseLayout from './BaseLayout.astro';
+import DataAsOf from '../components/ui/DataAsOf.astro';
+import PageHero from '../components/ui/PageHero.astro';
+import SegmentArt from '../components/plates/SegmentArt.astro';
+import SourcesList from '../components/content/SourcesList.astro';
+import { isSegmentId, segmentMeta } from '../lib/collections';
+import type { BreadcrumbItem, JsonLd } from '../lib/seo';
+import type { RouteKey } from '../lib/paths';
+import type { SourceT } from '../schemas/common';
+
+export interface Fact {
+  label: string;
+  value: string | number;
+  href?: string | undefined;
+  /** small grey note after the value */
+  note?: string | undefined;
+}
+
+export interface Props {
+  /** <title> text (without the site suffix) */
+  title: string;
+  description: string;
+  /** H1 (e.g. Chinese name) */
+  name: string;
+  /** Secondary name line (e.g. English name) */
+  nameAlt?: string | undefined;
+  kicker?: string | undefined;
+  /** One-paragraph summary under the name */
+  summary?: string | undefined;
+  /** Segment: sets the hue and the drawing of the header, and the text accent */
+  segment?: string | undefined;
+  /** CSS colour override for the text accent (--profile-accent) */
+  accent?: string | undefined;
+  /** Visible 「別名／代號」 line (helps search: TSMC, 2330, 台積) */
+  aliases?: readonly string[] | undefined;
+  /** label of the aliases line (default 別名／代號) */
+  aliasLabel?: string | undefined;
+  facts?: readonly Fact[] | undefined;
+  factsTitle?: string | undefined;
+  lastVerified?: string | undefined;
+  sources?: readonly SourceT[] | undefined;
+  breadcrumbs?: BreadcrumbItem[] | undefined;
+  image?: string | undefined;
+  imageAlt?: string | undefined;
+  jsonLd?: JsonLd | JsonLd[] | undefined;
+  section?: RouteKey | null | undefined;
+  /** Pagefind 類型 filter (default 公司) */
+  searchType?: string | undefined;
+  searchFilters?: Record<string, string | readonly string[]> | undefined;
+  noindex?: boolean | undefined;
+}
+
+const {
+  title,
+  description,
+  name,
+  nameAlt,
+  kicker,
+  summary,
+  segment,
+  accent,
+  aliases = [],
+  aliasLabel = '別名／代號',
+  facts = [],
+  factsTitle = '基本資料',
+  lastVerified,
+  sources = [],
+  breadcrumbs,
+  image,
+  imageAlt,
+  jsonLd,
+  section,
+  searchType = '公司',
+  searchFilters = {},
+  noindex,
+} = Astro.props;
+
+const seg = segment ? segmentMeta(segment) : undefined;
+const segId = segment && isSegmentId(segment) ? segment : undefined;
+const accentColor = accent ?? seg?.color ?? 'var(--c-accent)';
+const filters: Array<[string, string]> = [['類型', searchType]];
+if (seg) filters.push(['環節', seg.title]);
+for (const [k, v] of Object.entries(searchFilters)) {
+  for (const val of typeof v === 'string' ? [v] : v) filters.push([k, val]);
+}
+const hasSidebar = facts.length > 0 || Astro.slots.has('sidebar') || Astro.slots.has('sidebar-top');
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  image={image}
+  imageAlt={imageAlt}
+  type="profile"
+  jsonLd={jsonLd}
+  breadcrumbs={breadcrumbs}
+  section={section}
+  sources={sources}
+  modifiedTime={lastVerified}
+  noindex={noindex}
+>
+  <div class="profile" style={`--profile-accent: ${accentColor}`}>
+    <PageHero title={name} kicker={kicker} accent={segId ? `var(--hue-${segId})` : undefined} class="profile__head">
+      {/* The space between the names keeps the text "台積電 TSMC" (not "台積電TSMC") for Pagefind's title meta,
+          search tokens and the accessible name; the flex layout ignores it visually. */}
+      <span slot="title" class="profile__name">
+        <span>{name}</span>
+        {nameAlt && nameAlt !== name && <>{' '}<span class="profile__alt" lang="en">{nameAlt}</span></>}
+      </span>
+      {Astro.slots.has('badges') && <div class="profile__badges"><slot name="badges" /></div>}
+      {summary && <p class="profile__summary">{summary}</p>}
+      {Astro.slots.has('header') && <div class="profile__header-extra"><slot name="header" /></div>}
+      {
+        (aliases.length > 0 || lastVerified) && (
+          <div class="profile__small">
+            {aliases.length > 0 && (
+              <p data-pagefind-weight="8">
+                <span class="profile__aliases-label">{aliasLabel}</span>
+                {aliases.join('、')}
+              </p>
+            )}
+            {lastVerified && <DataAsOf date={lastVerified} />}
+          </div>
+        )
+      }
+      {filters.map(([k, v]) => <span hidden data-pagefind-filter={`${k}:${v}`} />)}
+      {segId && <SegmentArt slot="art" id={segId} class="profile__art" />}
+    </PageHero>
+
+    <div class="container">
+      <slot name="lead" />
+      <div class:list={['profile__grid', { 'profile__grid--sidebar': hasSidebar }]}>
+        {/* DOM / focus order: main column → facts sidebar → sources. On wide screens the grid puts the
+            sidebar in the right-hand column next to both; on phones the facts follow the content. */}
+        <div class="profile__main">
+          <slot />
+          <slot name="after" />
+        </div>
+        {
+          hasSidebar && (
+            <aside class="profile__side" aria-label={factsTitle}>
+              <slot name="sidebar-top" />
+              {facts.length > 0 && (
+                <section class="facts" aria-labelledby="profile-facts-title">
+                  <h2 class="facts__title" id="profile-facts-title">
+                    {factsTitle}
+                  </h2>
+                  <dl class="facts__list">
+                    {facts.map((f) => (
+                      <div class="facts__row">
+                        <dt>{f.label}</dt>
+                        <dd>
+                          {f.href ? <a href={f.href}>{f.value}</a> : f.value}
+                          {f.note && <span class="facts__note">{f.note}</span>}
+                        </dd>
+                      </div>
+                    ))}
+                  </dl>
+                </section>
+              )}
+              {Astro.slots.has('sidebar') && <div class="profile__side-toc"><slot name="sidebar" /></div>}
+            </aside>
+          )
+        }
+        {
+          sources.length > 0 && (
+            <div class="profile__sources">
+              <SourcesList sources={sources} />
+            </div>
+          )
+        }
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  @layer layout {
+    .profile {
+      padding-block-end: var(--space-8);
+    }
+    .profile__name {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0 0.5em;
+      line-height: 1.2;
+    }
+    .profile__alt {
+      font-size: 0.5em;
+      font-weight: var(--fw-semibold);
+      color: var(--c-fg-muted);
+      letter-spacing: 0.01em;
+    }
+    .profile__badges,
+    .profile__header-extra {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2);
+      align-items: center;
+    }
+    .profile__summary {
+      max-width: 40em;
+      line-height: 1.8;
+    }
+    .profile__small {
+      display: grid;
+      gap: var(--space-1);
+      max-width: 46em;
+      font-size: var(--fs-s);
+      line-height: 1.7;
+      color: var(--c-fg-muted);
+    }
+    .profile__aliases-label {
+      margin-inline-end: 0.6em;
+      font-weight: var(--fw-semibold);
+    }
+    /* Rows carry no gap: SourcesList brings its own top margin (--space-8), and on phones only the
+       sidebar, which follows the main column, needs a gap above it. */
+    .profile__grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      column-gap: var(--space-6);
+    }
+    .profile__main,
+    .profile__sources {
+      min-width: 0;
+    }
+    .profile__side {
+      margin-block-start: var(--space-7);
+    }
+    @media (min-width: 1000px) {
+      /* Two columns: content (row 1) and sources (row 2) on the left, the sidebar spanning both rows
+         on the right, so its sticky part can travel the full height of the page. The flexible
+         second row absorbs any extra height of a tall sidebar, keeping sources right under the content. */
+      .profile__grid--sidebar {
+        grid-template-columns: minmax(0, 1fr) minmax(14rem, 17rem);
+        grid-template-rows: auto 1fr;
+        column-gap: var(--space-8);
+      }
+      .profile__grid--sidebar .profile__main,
+      .profile__grid--sidebar .profile__sources {
+        grid-column: 1;
+      }
+      .profile__grid--sidebar .profile__sources {
+        grid-row: 2;
+        align-self: start;
+      }
+      .profile__side {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+        margin-block-start: 0;
+      }
+      .profile__side-toc {
+        position: sticky;
+        inset-block-start: calc(var(--header-h) + var(--space-5));
+        max-block-size: calc(100dvh - var(--header-h) - var(--space-7));
+        margin-block-start: var(--space-6);
+        overflow-y: auto;
+        scrollbar-width: thin;
+      }
+    }
+
+    .facts__title {
+      margin-block-end: var(--space-2);
+      font-size: var(--fs-m);
+    }
+    .facts__list {
+      margin: 0;
+    }
+    .facts__row {
+      display: grid;
+      grid-template-columns: 5em minmax(0, 1fr);
+      gap: var(--space-3);
+      padding-block: 0.6rem;
+      border-block-start: 1px solid var(--c-border);
+      font-size: var(--fs-s);
+      line-height: 1.6;
+    }
+    .facts__row dt {
+      color: var(--c-fg-muted);
+    }
+    .facts__row dd {
+      margin: 0;
+      font-weight: var(--fw-semibold);
+      font-variant-numeric: tabular-nums;
+      overflow-wrap: anywhere;
+    }
+    .facts__note {
+      display: block;
+      font-weight: var(--fw-regular);
+      color: var(--c-fg-muted);
+    }
+  }
+</style>

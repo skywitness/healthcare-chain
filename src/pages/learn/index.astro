@@ -1,0 +1,123 @@
+---
+/** 學習路徑：四條路線，由淺入深。 */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/ui/PageHero.astro';
+import SegmentArt from '../../components/plates/SegmentArt.astro';
+import { articles, levelMeta, TRACKS, type TrackId } from '../../lib/collections';
+import { learnHref, sectionHref } from '../../lib/paths';
+
+const all = await articles();
+const tracks = (Object.keys(TRACKS) as TrackId[]).map((id) => ({ id, ...TRACKS[id], list: all.filter((a) => a.data.track === id) })).filter((t) => t.list.length);
+---
+
+<BaseLayout title="學習路徑：由淺入深看懂生技醫療" description="四條學習路線：新藥線、醫材線、制度線、台灣線。從「一顆藥怎麼來」開始，不需要醫藥背景。" breadcrumbs={[{ label: '學習路徑' }]}>
+  <PageHero title="學習路徑" lede="不需要醫藥背景。第一次來，從新藥線的第一篇開始讀就好。" accent="var(--hue-drug-discovery)">
+    <SegmentArt slot="art" id="drug-discovery" />
+  </PageHero>
+  <div class="container">
+    {
+      tracks.map((t) => (
+        <section class="track" style={`--k: var(--hue-${t.hue})`} aria-labelledby={`t-${t.id}`}>
+          <header>
+            <SegmentArt id={t.hue} />
+            <h2 id={`t-${t.id}`}>{t.title}</h2>
+            <p>{t.question}</p>
+          </header>
+          <ol role="list">
+            {t.list.map((a) => (
+              <li>
+                <a href={learnHref(a.id)}>
+                  <b>{a.data.title}</b>
+                  <span>{a.data.subtitle ?? a.data.description}</span>
+                  <small>
+                    {levelMeta(a.data.level).label}・約 {a.data.minutes} 分鐘
+                  </small>
+                </a>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))
+    }
+    {!all.some((a) => a.data.track === 'taiwan') && (
+      <section class="track" style={`--k: var(--hue-${TRACKS.taiwan.hue})`} aria-labelledby="t-taiwan">
+        <header>
+          <SegmentArt id={TRACKS.taiwan.hue} />
+          <h2 id="t-taiwan">{TRACKS.taiwan.title}</h2>
+          <p>{TRACKS.taiwan.question}</p>
+        </header>
+        <ol role="list">
+          <li>
+            <a href={sectionHref('taiwan')}>
+              <b>台灣站在鏈上的哪裡</b>
+              <span>強項、公司分布、再生醫療雙法與上市櫃公司月營收，整理成一頁。</span>
+            </a>
+          </li>
+        </ol>
+      </section>
+    )}
+  </div>
+</BaseLayout>
+
+<style>
+  .track {
+    display: grid;
+    gap: var(--space-5) var(--space-7);
+    padding-block: var(--space-6);
+  }
+  .track header {
+    align-self: start;
+    display: grid;
+    gap: var(--space-1);
+    padding: var(--space-5) var(--space-5) var(--space-4);
+    border-radius: var(--radius-l);
+    background: color-mix(in oklab, var(--k) 14%, var(--room-base));
+  }
+  .track header :global(svg) {
+    max-inline-size: 12rem;
+    margin-block-end: var(--space-3);
+  }
+  .track header p {
+    color: var(--c-fg-muted);
+  }
+  @media (min-width: 860px) {
+    .track {
+      grid-template-columns: 17rem minmax(0, 1fr);
+    }
+    .track header {
+      position: sticky;
+      inset-block-start: calc(var(--header-h) + var(--space-4));
+    }
+  }
+  .track ol {
+    margin: 0;
+    padding: 0;
+  }
+  .track a {
+    display: grid;
+    gap: var(--space-1);
+    padding-block: var(--space-4);
+    border-block-end: 1px solid var(--c-border);
+    color: var(--c-fg);
+    text-decoration: none;
+  }
+  .track li:first-child a {
+    padding-block-start: var(--space-2);
+  }
+  .track b {
+    font-size: var(--fs-l);
+    line-height: 1.5;
+  }
+  .track a:hover b {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  .track a span {
+    max-width: 44em;
+    line-height: 1.7;
+    color: var(--c-fg-muted);
+  }
+  .track small {
+    color: var(--c-fg-subtle);
+  }
+</style>

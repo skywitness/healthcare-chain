@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/ui/PageHero.astro';
+import DrugRows from '../../components/drug/DrugRows.astro';
+import FilterBar from '../../components/shared/FilterBar.astro';
+import MedicalNotice from '../../components/shared/MedicalNotice.astro';
+import SegmentArt from '../../components/plates/SegmentArt.astro';
+import { MODALITY_LABELS, safeCollection } from '../../lib/collections';
+import { MODALITIES } from '../../schemas/common';
+
+const drugs = (await safeCollection('drugs')).sort((a, b) => MODALITIES.indexOf(a.data.modality) - MODALITIES.indexOf(b.data.modality) || a.data.inn.localeCompare(b.data.inn));
+const kinds = MODALITIES.filter((m) => drugs.some((d) => d.data.modality === m)).map((m) => ({ value: m, label: MODALITY_LABELS[m] }));
+---
+
+<BaseLayout title="藥物資料庫" description="挑選具代表性的藥物，整理作用方式、關鍵試驗、副作用，以及美國、歐盟、日本、中國、台灣的核准狀態，每一項都附來源。" breadcrumbs={[{ label: '藥物' }]}>
+  <PageHero title="藥物資料庫" lede="每個藥都連到疾病、公司、試驗與各地核准狀態。挑選標準是「能說明產業怎麼運作」，不是推薦。" accent="var(--hue-pharma)">
+    <SegmentArt slot="art" id="generics-biosimilars" />
+  </PageHero>
+  <div class="container">
+    <MedicalNotice />
+    <FilterBar unit="種" total={drugs.length} placeholder="搜尋學名、商品名、靶點或疾病" groups={[{ key: 'modality', label: '種類', options: kinds }]}>
+      <DrugRows drugs={drugs} />
+    </FilterBar>
+  </div>
+</BaseLayout>

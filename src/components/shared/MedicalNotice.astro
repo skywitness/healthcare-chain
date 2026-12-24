@@ -1,0 +1,28 @@
+---
+/** 固定提示：每個藥物頁與疾病頁都要放。 */
+import Icon from '../ui/Icon.astro';
+import { MEDICAL_NOTICE } from '../../lib/collections';
+---
+
+<p class="mnotice" role="note" data-medical-notice data-pagefind-ignore>
+  <Icon name="info" />
+  <span>{MEDICAL_NOTICE}</span>
+</p>
+
+<style>
+  .mnotice {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6em;
+    margin-block: 0 var(--space-6);
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-m);
+    background: var(--c-accent-soft);
+    font-weight: var(--fw-semibold);
+    line-height: 1.6;
+  }
+  .mnotice :global(.icon) {
+    flex: none;
+    translate: 0 0.15em;
+  }
+</style>

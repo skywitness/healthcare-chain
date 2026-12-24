@@ -1,0 +1,113 @@
+---
+/**
+ * <Plate id="trial-funnel" /> — a 2D interactive illustration.
+ *
+ * Everything is server-rendered: the drawing, the 導覽 steps and the text description work without JavaScript.
+ * <bm-plate> (plate-element.ts, ~1 KB) adds step switching and the pause button.
+ *
+ * Art components (art/<id>.astro) mark parts with (docs/ILLUSTRATIONS.md)
+ *   data-on="1 3"      highlighted in steps 1 and 3, dimmed in the other steps (step 0 shows everything)
+ *   data-show="0 2"    only visible in steps 0 and 2
+ */
+import type { AstroComponentFactory } from 'astro/runtime/server/index.js';
+import { withBase } from '../../lib/paths';
+import type { PlateId } from '../../schemas/common';
+import type { PlateMeta } from '../../schemas/plate';
+import { uid as pageUid } from '../content/page-state';
+import './plates.css';
+
+interface Props {
+  id: PlateId;
+  caption?: string | undefined;
+  height?: 'normal' | 'hero' | undefined;
+  step?: number | undefined;
+  class?: string | undefined;
+}
+const { id, caption, height = 'normal', step = 0, class: className } = Astro.props;
+
+const metas = import.meta.glob<{ default: PlateMeta }>('./meta/*.json', { eager: true });
+const arts = import.meta.glob<{ default: AstroComponentFactory }>('./art/*.astro');
+const meta = metas[`./meta/${id}.json`]!.default;
+const Art = (await arts[`./art/${id}.astro`]!()).default;
+const steps = meta.steps ?? [];
+const start = Math.max(0, Math.min(step, Math.max(0, steps.length - 1)));
+const hotspots = meta.hotspots ?? [];
+const sources = meta.sources ?? [];
+const uid = pageUid(Astro, `plate-${id}`);
+const hero = height === 'hero';
+---
+
+<figure class:list={['plate', `plate--${height}`, `plate--${id}`, className]} data-plate={id}>
+  <bm-plate id={uid} data-id={id} data-step={String(start)} data-state="ready" data-pagefind-ignore>
+    <div class="plate__stage">
+      <Art height={height} />
+    </div>
+    {
+      !hero && steps.length > 1 && (
+        <div class="plate__guide">
+          <ol class="plate__steps" aria-label="導覽步驟">
+            {steps.map((s, i) => (
+              <li>
+                <button
+                  type="button"
+                  class="plate__step"
+                  data-index={String(i)}
+                  data-caption={s.caption}
+                  aria-current={i === start ? 'step' : undefined}
+                >
+                  {s.title}
+                </button>
+              </li>
+            ))}
+          </ol>
+          <button type="button" class="plate__motion" data-cmd="motion" aria-pressed="false">
+            暫停動畫
+          </button>
+          <p class="plate__caption" aria-live="polite">
+            {steps[start]?.caption}
+          </p>
+        </div>
+      )
+    }
+  </bm-plate>
+  {(caption || sources.length > 0) && (
+    <figcaption class="plate__figcaption">
+      {caption}
+      {sources.length > 0 && (
+        <span class="plate__sources">
+          資料來源：
+          {sources.map((s, i) => (
+            <>
+              {i > 0 && '、'}
+              <a href={s.url} rel="noopener noreferrer">{s.label}</a>
+            </>
+          ))}
+        </span>
+      )}
+    </figcaption>
+  )}
+  {
+    !hero && (
+      <details class="plate__desc">
+        <summary>圖解文字說明</summary>
+        <p>{meta.description}</p>
+        {hotspots.some((h) => h.detail) && (
+          <dl>
+            {hotspots
+              .filter((h) => h.detail)
+              .map((h) => (
+                <div>
+                  <dt>{h.href ? <a href={withBase(h.href)}>{h.label}</a> : h.label}</dt>
+                  <dd>{h.detail}</dd>
+                </div>
+              ))}
+          </dl>
+        )}
+      </details>
+    )
+  }
+</figure>
+
+<script>
+  import './plate-element';
+</script>

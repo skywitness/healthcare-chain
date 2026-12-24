@@ -1,0 +1,145 @@
+---
+/**
+ * Callout box.  <Callout type="analogy" title="把臨床試驗想成闖關">…</Callout>
+ * type: info (說明) · tip (小提醒) · warn (注意) · analogy (生活化比喻) · data (數據)
+ * An analogy gets a small drawing instead of the icon and keeps its label for assistive technology only: the
+ * articles put it under a heading that already says 「生活化比喻」.
+ */
+import Icon from '../ui/Icon.astro';
+import type { IconName } from '../ui/icons';
+import { person } from '../plates/draw';
+import '../plates/plates.css';
+
+type CalloutType = 'info' | 'tip' | 'warn' | 'analogy' | 'data';
+interface Props {
+  type?: CalloutType | undefined;
+  title?: string | undefined;
+  class?: string | undefined;
+}
+const { type = 'info', title, class: className } = Astro.props;
+const META: Record<CalloutType, { label: string; icon: IconName }> = {
+  info: { label: '說明', icon: 'info' },
+  tip: { label: '小提醒', icon: 'tip' },
+  warn: { label: '注意', icon: 'warn' },
+  analogy: { label: '生活化比喻', icon: 'analogy' },
+  data: { label: '數據', icon: 'data' },
+};
+/** two people talking it over */
+const TALK = person(24, 60, { arm: 'out', skin: 2, hair: 1 }) + person(62, 60, { arm: 'up', flip: true, top: 'n' }) + '<path d="M30 4h30a5 5 0 0 1 5 5v9a5 5 0 0 1 -5 5h-14l-7 6v-6h-9a5 5 0 0 1 -5 -5v-9a5 5 0 0 1 5 -5z" class="g"/><path d="M33 11h22M33 16h14" class="sn"/>';
+const m = META[type] ?? META.info;
+---
+
+<div class:list={['callout', `callout--${type}`, className]} role="note" aria-label={title ? `${m.label}：${title}` : m.label}>
+  {
+    type === 'analogy' && (
+      <svg class="art callout__art" viewBox="0 0 86 62" style="--k: var(--hue-payers)" aria-hidden="true" focusable="false" set:html={TALK} />
+    )
+  }
+  <div class="callout__panel">
+    <p class="callout__head">
+      {type !== 'analogy' && <span class="callout__icon"><Icon name={m.icon} size="1.15em" /></span>}
+      {(type !== 'analogy' || !title) && <span class="callout__kind">{m.label}</span>}
+      {title && <span class="callout__title">{title}</span>}
+    </p>
+    <div class="callout__body">
+      <slot />
+    </div>
+  </div>
+</div>
+
+<style>
+  @layer components {
+    .callout {
+      --co: var(--hue-clinical-cro);
+      margin-block: 1.8em;
+      max-width: var(--measure);
+    }
+    .callout__panel {
+      padding: var(--space-5);
+      border-radius: var(--radius-m);
+      /* on the page colour, not the navy room colour, which turns yellow and orange grey in the dark theme */
+      background: color-mix(in oklab, var(--co) var(--room-tint), var(--c-bg));
+    }
+    .callout--tip {
+      --co: var(--hue-medical-devices);
+    }
+    .callout--warn {
+      --co: var(--hue-generics-biosimilars);
+    }
+    .callout--analogy {
+      --co: var(--hue-payers);
+    }
+    .callout--data {
+      --co: var(--hue-cdmo);
+    }
+    .callout__head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.3em 0.65em;
+      margin: 0 0 0.6em;
+      line-height: 1.5;
+    }
+    .callout__icon {
+      display: grid;
+      place-items: center;
+      inline-size: 1.9rem;
+      block-size: 1.9rem;
+      border-radius: var(--radius-s);
+      background: var(--co);
+      color: var(--art-ink);
+    }
+    .callout__kind {
+      font-size: var(--fs-s);
+      font-weight: var(--fw-bold);
+      color: var(--c-fg-muted);
+    }
+    .callout__title {
+      font-weight: var(--fw-bold);
+      font-size: var(--fs-l);
+      line-height: 1.45;
+      color: var(--c-fg);
+    }
+    .callout__body {
+      line-height: 1.8;
+    }
+    .callout__body > :global(* + *) {
+      margin-block-start: 0.75em;
+    }
+    .callout__body :global(:where(ul, ol)) {
+      padding-inline-start: 1.3em;
+    }
+    /* The two figures stand on the panel. They are in the flow, so they never cover the text above, whatever margins the
+       parent sets; under a short h2 (「生活化比喻」) they move up beside it. */
+    .callout__art {
+      --art-w: 9.5rem;
+      display: block;
+      inline-size: var(--art-w);
+      block-size: calc(var(--art-w) * 68 / 124);
+      margin: 0 var(--space-5) -1px auto;
+      overflow: visible;
+      pointer-events: none;
+    }
+    /* the figures stand on the page colour, where white (light theme) and near-black (dark theme) would vanish */
+    .callout__art :global(.p) {
+      fill: light-dark(color-mix(in oklab, var(--art-ink) 16%, var(--art-paper)), var(--art-paper));
+    }
+    .callout__art :global(.n) {
+      fill: light-dark(var(--art-ink), color-mix(in oklab, var(--art-ink) 58%, var(--art-paper)));
+    }
+    :global(h2) + .callout.callout--analogy {
+      margin-block-start: -2.9rem;
+    }
+    @media (max-width: 479px) {
+      .callout__panel {
+        padding: var(--space-4) var(--space-4) var(--space-5);
+      }
+      .callout__art {
+        --art-w: 8rem;
+      }
+      :global(h2) + .callout.callout--analogy {
+        margin-block-start: -2.4rem;
+      }
+    }
+  }
+</style>

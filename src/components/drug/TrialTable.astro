@@ -1,0 +1,67 @@
+---
+/** Trials from the generated ClinicalTrials.gov snapshot. Completion dates are the sponsor's estimates. */
+import type { TrialSnapshot } from '../../schemas/trials';
+
+interface Props {
+  snapshot: TrialSnapshot;
+}
+const { snapshot: s } = Astro.props;
+---
+
+<p class="tt-note">
+  ClinicalTrials.gov 上符合條件的三期試驗共 {s.total.toLocaleString('zh-TW')} 筆，其中 {s.totalTaiwan} 筆在台灣有試驗點。下表列出人數最多的 {s.trials.length} 筆。<strong>預計完成日是試驗單位登錄的估計，不是公布結果的日期。</strong>
+</p>
+<div class="scroll-x">
+  <table>
+    <thead><tr><th>試驗</th><th>贊助者</th><th>人數</th><th>預計完成（估計）</th><th>台灣</th></tr></thead>
+    <tbody>
+      {
+        s.trials.map((t) => (
+          <tr>
+            <td>
+              <a href={`https://clinicaltrials.gov/study/${t.nct}`} rel="noopener noreferrer" lang="en">{t.title}</a>
+              <small>{t.nct}・{t.status}</small>
+            </td>
+            <td lang="en">{t.sponsor}</td>
+            <td class="num">{t.enrollment?.toLocaleString('zh-TW') ?? '—'}</td>
+            <td class="num">{t.primaryCompletion ?? '—'}</td>
+            <td>{t.taiwan ? '有' : '—'}</td>
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+</div>
+<p class="tt-note">資料抓取日 {s.fetched}，由程式自 ClinicalTrials.gov 產生。</p>
+
+<style>
+  .tt-note {
+    max-width: 46em;
+    margin-block-end: var(--space-3);
+    line-height: 1.8;
+  }
+  table {
+    inline-size: 100%;
+    min-inline-size: 44rem;
+    margin-block-end: var(--space-3);
+    font-size: var(--fs-s);
+    line-height: 1.6;
+  }
+  th,
+  td {
+    padding: 0.7rem 1rem 0.7rem 0;
+    border-block-end: 1px solid var(--c-border);
+    text-align: start;
+    vertical-align: top;
+  }
+  td:first-child {
+    inline-size: 46%;
+  }
+  small {
+    display: block;
+    color: var(--c-fg-muted);
+  }
+  .num {
+    white-space: nowrap;
+  }
+</style>

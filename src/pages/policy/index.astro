@@ -1,0 +1,131 @@
+---
+/** 審查與定價：同一個問題，五個地區並列。 */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/ui/PageHero.astro';
+import Plate from '../../components/plates/Plate.astro';
+import SourcesList from '../../components/content/SourcesList.astro';
+import Cite from '../../components/content/Cite.astro';
+import SegmentArt from '../../components/plates/SegmentArt.astro';
+import DataAsOf from '../../components/ui/DataAsOf.astro';
+import { registerSources } from '../../components/content/page-state';
+import { MARKET_AGENCY, MARKET_LABELS, safeCollection } from '../../lib/collections';
+import type { SourceT } from '../../schemas/common';
+
+const topics = (await safeCollection('policy')).sort((a, b) => a.data.order - b.data.order);
+// keys are prefixed with the topic id, so the same key in two files never collides
+const sources: SourceT[] = topics.flatMap((t) => t.data.sources.map((s) => ({ ...s, key: `${t.id}-${s.key}` })));
+registerSources(Astro, sources);
+const STATUS: Record<string, string> = { 'in-force': '', finalised: '已定案，尚未生效', proposed: '提案中', litigation: '訴訟中' };
+const asOf = topics.map((t) => t.data.lastVerified).sort()[0];
+---
+
+<BaseLayout title="審查與定價：五個地區並列比較" description="藥品和醫材怎麼審、專利保護多久、藥價誰決定、健保付不付：美國、歐盟、日本、中國、台灣放在一起比較。" breadcrumbs={[{ label: '審查與定價' }]} sources={sources}>
+  <PageHero title="審查與定價" lede="同一顆藥，在不同地方要過不同的關、拿到不同的價格。把五個地區放在一起，差別就很清楚。" accent="var(--hue-payers)">
+    {asOf && <DataAsOf date={asOf} />}
+    <SegmentArt slot="art" id="payers" />
+  </PageHero>
+  <div class="container">
+    <nav class="pol-nav" aria-label="主題"><ul role="list">{topics.map((t) => <li><a href={`#${t.id}`}>{t.data.title}</a></li>)}</ul></nav>
+    {
+      topics.map((t) => (
+        <section class="pol" aria-labelledby={t.id}>
+          <h2 id={t.id}>{t.data.question}</h2>
+          <p class="pol__intro">{t.data.intro}</p>
+          <div class="pol__grid" style={`--n: ${t.data.regions.length}`}>
+            {t.data.regions.map((r) => (
+              <article data-market={r.market}>
+                <h3>{MARKET_LABELS[r.market]}<span>{MARKET_AGENCY[r.market]}</span></h3>
+                <p class="pol__head">{r.headline}</p>
+                {STATUS[r.status] && <p class="pol__status">{STATUS[r.status]}{r.effective && `，${r.effective}`}</p>}
+                <p>{r.detail}{r.src.map((k) => <Cite k={`${t.id}-${k}`} />)}</p>
+              </article>
+            ))}
+          </div>
+          {t.id === 'pricing' && <Plate id="money-flow" />}
+        </section>
+      ))
+    }
+    <SourcesList sources={sources} />
+  </div>
+</BaseLayout>
+
+<style>
+  .pol-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin: 0;
+    padding: 0;
+  }
+  .pol-nav a {
+    display: block;
+    padding: 0.5rem 1.1rem;
+    border-radius: var(--radius-pill);
+    background: var(--c-chip);
+    color: var(--c-fg);
+    text-decoration: none;
+  }
+  .pol-nav a:hover {
+    background: var(--c-chip-hover);
+  }
+  .pol {
+    padding-block-start: var(--space-7);
+  }
+  .pol__intro {
+    max-width: 44em;
+    margin-block: var(--space-3) var(--space-5);
+  }
+  .pol__grid {
+    display: grid;
+    gap: var(--space-5);
+  }
+  @media (min-width: 640px) {
+    .pol__grid {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+    }
+    .pol__grid > article {
+      grid-column: span 2;
+    }
+    .pol__grid > article:nth-child(n + 4) {
+      grid-column: span 3;
+    }
+  }
+  @media (min-width: 1140px) {
+    .pol__grid {
+      grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+    }
+    .pol__grid > article:nth-child(n) {
+      grid-column: auto;
+    }
+  }
+  .pol article {
+    display: grid;
+    align-content: start;
+    gap: var(--space-2);
+    padding-block-start: var(--space-3);
+    border-block-start: 4px solid var(--c-border-strong);
+    font-size: 0.95rem;
+    line-height: 1.75;
+  }
+  .pol article[data-market='TW'] {
+    border-color: var(--c-accent);
+  }
+  .pol h3 {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    font-size: var(--fs-l);
+  }
+  .pol h3 span {
+    font-size: var(--fs-s);
+    font-weight: var(--fw-regular);
+    color: var(--c-fg-muted);
+  }
+  .pol__head {
+    font-weight: var(--fw-bold);
+  }
+  .pol__status {
+    font-size: var(--fs-s);
+    color: var(--c-warn);
+  }
+</style>

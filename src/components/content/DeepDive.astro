@@ -1,0 +1,126 @@
+---
+/**
+ * Expandable advanced section (native <details>, works without JS).
+ *   <DeepDive title="深入一點：為什麼 EUV 要用反射鏡？">…</DeepDive>
+ */
+interface Props {
+  title?: string | undefined;
+  /** Start expanded */
+  open?: boolean | undefined;
+  /** Level hint shown as a small label (default 「深入一點」) */
+  label?: string | undefined;
+  class?: string | undefined;
+}
+const { title = '深入一點', open = false, label = '深入一點', class: className } = Astro.props;
+const showLabel = !title.startsWith(label);
+---
+
+<details class:list={['deepdive', className]} open={open}>
+  <summary class="deepdive__summary">
+    <span class="deepdive__marker" aria-hidden="true"></span>
+    <span class="deepdive__heading">
+      {showLabel && <span class="deepdive__label">{label}</span>}
+      <span class="deepdive__title">{title}</span>
+    </span>
+    <span class="deepdive__hint" aria-hidden="true"><span class="deepdive__hint-open">展開</span><span class="deepdive__hint-close">收合</span></span>
+  </summary>
+  <div class="deepdive__body">
+    <slot />
+  </div>
+</details>
+
+<style>
+  @layer components {
+    .deepdive {
+      --tint: color-mix(in oklab, var(--hue-research-tools) var(--room-tint), var(--room-base));
+      /* blocks inside (formula, chart …) sit on paper */
+      --inset: color-mix(in srgb, var(--room-base) 72%, transparent);
+      margin-block: 1.8em;
+      border-radius: var(--radius-m);
+      background: var(--tint);
+      max-width: var(--measure);
+    }
+    .deepdive__summary {
+      display: flex;
+      align-items: center;
+      gap: var(--space-4);
+      min-height: 4rem;
+      padding: var(--space-3) var(--space-5) var(--space-3) var(--space-4);
+      cursor: pointer;
+      list-style: none;
+      border-radius: inherit;
+    }
+    .deepdive__summary::-webkit-details-marker {
+      display: none;
+    }
+    .deepdive__marker {
+      flex: none;
+      inline-size: 2.25rem;
+      block-size: 2.25rem;
+      border-radius: var(--radius-s);
+      background: var(--level-3);
+      position: relative;
+      transition: scale var(--dur-2) var(--ease-out);
+    }
+    .deepdive__summary:hover .deepdive__marker {
+      scale: 1.08;
+    }
+    .deepdive__marker::before,
+    .deepdive__marker::after {
+      content: '';
+      position: absolute;
+      inset: 50% auto auto 50%;
+      inline-size: 1rem;
+      block-size: 3px;
+      background: var(--c-bg);
+      translate: -50% -50%;
+      transition: rotate var(--dur-2) var(--ease-out);
+    }
+    .deepdive__marker::after {
+      rotate: 90deg;
+    }
+    .deepdive[open] .deepdive__marker::after {
+      rotate: 0deg;
+    }
+    .deepdive__heading {
+      display: grid;
+      flex: 1;
+      min-width: 0;
+    }
+    .deepdive__label {
+      font-size: var(--fs-s);
+      line-height: 1.5;
+      color: var(--c-fg-muted);
+    }
+    .deepdive__title {
+      font-weight: var(--fw-bold);
+      line-height: 1.5;
+    }
+    .deepdive__hint {
+      flex: none;
+      font-size: var(--fs-s);
+      color: var(--c-fg-muted);
+    }
+    .deepdive__hint-close,
+    .deepdive[open] .deepdive__hint-open {
+      display: none;
+    }
+    .deepdive[open] .deepdive__hint-close {
+      display: inline;
+    }
+    .deepdive__body {
+      padding: var(--space-2) var(--space-5) var(--space-5);
+    }
+    .deepdive__body > :global(* + *) {
+      margin-block-start: 1em;
+    }
+    .deepdive__body :global(:where(ul, ol)) {
+      padding-inline-start: 1.4em;
+    }
+    @media (forced-colors: active) {
+      .deepdive {
+        border: 1px solid;
+      }
+    }
+  }
+</style>

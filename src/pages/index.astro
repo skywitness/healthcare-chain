@@ -1,0 +1,252 @@
+---
+/** 首頁：新藥的一生、環節總覽、入門文章、疾病專題與近期大事。 */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Button from '../components/ui/Button.astro';
+import DrugLife from '../components/home/DrugLife.astro';
+import Plate from '../components/plates/Plate.astro';
+import SegmentArt from '../components/plates/SegmentArt.astro';
+import EventList from '../components/updates/EventList.astro';
+import { articles, safeCollection, TRACKS, type SegmentId } from '../lib/collections';
+import { diseaseHref, learnHref, sectionHref } from '../lib/paths';
+import { SITE_DESCRIPTION, SITE_NAME, websiteJsonLd } from '../lib/seo';
+import { getRecentEvents } from '../lib/updates';
+
+const [learn, companies, drugs, diseases, glossary] = await Promise.all([articles(), safeCollection('companies'), safeCollection('drugs'), safeCollection('diseases'), safeCollection('glossary')]);
+const starters = learn.filter((a) => a.data.level === 1).slice(0, 6);
+const events = await getRecentEvents(120, 8);
+const tw = companies.filter((c) => c.data.region === 'TW').length;
+const topic = diseases[0];
+---
+
+<BaseLayout title={SITE_NAME} description={SITE_DESCRIPTION} jsonLd={websiteJsonLd(Astro.site)} section="home">
+  <section class="hero container">
+    <h1>一顆藥、一台醫材，<br class="hero__br" />從想法走到病人身上</h1>
+    <p>中間經過誰、花多久、誰付錢。寫給沒有醫藥背景的人，從最基本的問題開始。</p>
+  </section>
+
+  <section class="container" aria-labelledby="life">
+    <h2 id="life" class="sr-only">新藥的一生</h2>
+    <DrugLife />
+  </section>
+
+  <section class="container home-sec" aria-labelledby="start">
+    <div class="home-sec__head">
+      <h2 id="start">先讀這幾篇</h2>
+      <a href={sectionHref('learn')}>全部 {learn.length} 篇文章</a>
+    </div>
+    <ol class="starters" role="list">
+      {
+        starters.map((a, i) => {
+          const hue = (a.data.segments[0]?.id as SegmentId | undefined) ?? TRACKS[a.data.track].hue;
+          return (
+            <li style={`--k: var(--hue-${hue})`}>
+              <a href={learnHref(a.id)}>
+                <SegmentArt id={hue} />
+                <span class="starters__n">{i + 1}</span>
+                <b>{a.data.title}</b>
+                <span class="starters__min">約 {a.data.minutes} 分鐘</span>
+              </a>
+            </li>
+          );
+        })
+      }
+    </ol>
+  </section>
+
+  <section class="container home-sec" aria-labelledby="chain">
+    <div class="home-sec__head">
+      <h2 id="chain">14 個環節，五層分工</h2>
+      <a href={sectionHref('chain')}>逐一介紹</a>
+    </div>
+    <Plate id="chain-panorama" />
+  </section>
+
+  {
+    topic && (
+      <section class="topic" aria-labelledby="topic">
+        <div class="container topic__in">
+          <div>
+            <h2 id="topic">從一種疾病看整條鏈：{topic.data.title}</h2>
+            <p>{topic.data.description}</p>
+            <Button href={diseaseHref(topic.id)} variant="primary">
+              看這個專題
+            </Button>
+          </div>
+          <dl>
+            {topic.data.keyFacts.slice(0, 3).map((f) => (
+              <div>
+                <dt>{f.label}</dt>
+                <dd>{f.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
+    )
+  }
+
+  <section class="container home-sec" aria-labelledby="db">
+    <h2 id="db">查資料</h2>
+    <ul class="db" role="list">
+      <li><a href={sectionHref('companies')}><b>{companies.length} 家公司</b><span>其中 {tw} 家在台灣。看它們在鏈上的哪裡、靠什麼賺錢。</span></a></li>
+      <li><a href={sectionHref('drugs')}><b>{drugs.length} 種藥</b><span>作用方式、關鍵試驗、五個地區的核准狀態。</span></a></li>
+      <li><a href={sectionHref('policy')}><b>審查與定價</b><span>美國、歐盟、日本、中國、台灣放在一起比。</span></a></li>
+      <li><a href={sectionHref('glossary')}><b>{glossary.length} 個名詞</b><span>讀新聞卡住時來查，每個都用白話解釋。</span></a></li>
+    </ul>
+  </section>
+
+  {
+    events.length > 0 && (
+      <section class="container home-sec" aria-labelledby="events">
+        <div class="home-sec__head">
+          <h2 id="events">近期大事</h2>
+          <a href={sectionHref('updates')}>更多動態</a>
+        </div>
+        <EventList events={events} />
+      </section>
+    )
+  }
+</BaseLayout>
+
+<style>
+  .hero {
+    display: grid;
+    gap: var(--space-4);
+    padding-block: var(--space-7) var(--space-6);
+  }
+  .hero h1 {
+    font-size: clamp(2.1rem, 1.3rem + 3.6vw, 4rem);
+    line-height: 1.22;
+    letter-spacing: 0;
+  }
+  .hero p {
+    max-width: 34em;
+    font-size: var(--fs-l);
+    line-height: 1.75;
+    color: var(--c-fg-muted);
+  }
+  .home-sec {
+    padding-block-start: var(--space-8);
+  }
+  .home-sec__head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--space-2) var(--space-5);
+  }
+  .home-sec > h2,
+  .home-sec__head {
+    margin-block-end: var(--space-5);
+  }
+  .home-sec :global(.plate) {
+    margin-block: 0;
+  }
+  .starters {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+    gap: var(--space-4);
+    margin: 0;
+    padding: 0;
+  }
+  .starters a {
+    position: relative;
+    display: grid;
+    align-content: start;
+    gap: var(--space-1);
+    block-size: 100%;
+    padding: 0 var(--space-5) var(--space-5);
+    border-radius: var(--radius-l);
+    background: color-mix(in oklab, var(--k) 13%, var(--room-base));
+    color: var(--c-fg);
+    text-decoration: none;
+    overflow: hidden;
+  }
+  .starters a:hover {
+    background: color-mix(in oklab, var(--k) 25%, var(--room-base));
+  }
+  .starters :global(svg) {
+    max-inline-size: 13rem;
+    margin: var(--space-5) auto var(--space-3) 0;
+  }
+  .starters__n {
+    position: absolute;
+    inset-block-start: var(--space-4);
+    inset-inline-end: var(--space-5);
+    font-size: var(--fs-2xl);
+    font-weight: var(--fw-bold);
+    line-height: 1;
+    color: color-mix(in oklab, var(--k) 70%, var(--c-fg));
+  }
+  .starters b {
+    font-size: var(--fs-l);
+    line-height: 1.5;
+  }
+  .starters__min {
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+  .topic {
+    margin-block-start: var(--space-8);
+    padding-block: var(--space-7);
+    background: color-mix(in oklab, var(--hue-api-materials) var(--room-tint), var(--room-base));
+  }
+  .topic__in {
+    display: grid;
+    gap: var(--space-6);
+  }
+  .topic__in > div:first-child {
+    display: grid;
+    justify-items: start;
+    gap: var(--space-4);
+    max-width: 38rem;
+  }
+  .topic dl {
+    display: grid;
+    align-content: center;
+    gap: var(--space-4);
+    margin: 0;
+  }
+  .topic dt {
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+  .topic dd {
+    margin: 0;
+    font-size: var(--fs-xl);
+    font-weight: var(--fw-bold);
+    line-height: 1.4;
+  }
+  @media (min-width: 860px) {
+    .topic__in {
+      grid-template-columns: 1.4fr 1fr;
+    }
+  }
+  .db {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    gap: var(--space-5) var(--space-6);
+    margin: 0;
+    padding: 0;
+  }
+  .db a {
+    display: grid;
+    gap: var(--space-1);
+    padding-block: var(--space-4);
+    border-block-start: 4px solid var(--c-accent);
+    color: var(--c-fg);
+    text-decoration: none;
+  }
+  .db b {
+    font-size: var(--fs-xl);
+    line-height: 1.4;
+  }
+  .db a:hover b {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  .db span {
+    line-height: 1.7;
+    color: var(--c-fg-muted);
+  }
+</style>

@@ -1,0 +1,79 @@
+---
+/**
+ * 產業鏈全景: 14 segments as specimens in culture dishes, from idea to patient. Medicines and devices share a row, because
+ * both go straight to care. The product moves down
+ * (what each layer hands over), the money moves back up (amber rail on the right). Dishes link to their pages.
+ */
+import SegmentArt from '../SegmentArt.astro';
+import { LAYERS, segmentMeta } from '../../../lib/collections';
+import { segmentHref } from '../../../lib/paths';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+const STEP: Record<string, string> = { explore: '1', develop: '2', medicines: '3', devices: '3', care: '4' };
+---
+
+<div class="pano">
+  <ol class="pano__rows">
+    {
+      LAYERS.map((l) => (
+        <li class:list={['pano__row', { 'pano__row--half': l.id === 'medicines' || l.id === 'devices' }]} data-on={STEP[l.id]} style={`--lc: var(--hue-${l.id})`}>
+          <p class="pano__name">
+            <b>{l.title}</b>
+            <span>交出{l.hands}</span>
+          </p>
+          <ul class="pano__dishes" role="list">
+            {l.segments.map((id) => {
+              const s = segmentMeta(id)!;
+              return (
+                <li>
+                  <a class="pano__dish" href={segmentHref(id)} style={`--k: var(--hue-${id})`} title={s.title} data-hotspot={id}>
+                    <span class="pano__glass">
+                      <SegmentArt id={id} />
+                    </span>
+                    <span class="pano__label">{s.short}</span>
+                  </a>
+                </li>
+              );
+            })}
+          </ul>
+        </li>
+      ))
+    }
+  </ol>
+  <div class="pano__money" aria-hidden="true" data-on="4"><span>錢往回流</span></div>
+</div>
+
+<style is:inline>
+  .pano { display: grid; grid-template-columns: minmax(0, 1fr) 3.25rem; gap: 0.75rem; padding: clamp(0.75rem, 2.4cqi, 1.75rem); }
+  .pano__rows { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; margin: 0; padding: 0; list-style: none; }
+  .pano__row { display: grid; grid-column: 1 / -1; grid-template-columns: 8.5rem minmax(0, 1fr); align-items: center; gap: 1rem; padding: 0.9rem 1.1rem; border-radius: var(--radius-l); background: color-mix(in oklab, var(--lc) 11%, var(--room-base)); }
+  .pano__row--half { grid-column: span 1; grid-template-columns: 7rem minmax(0, 1fr); }
+  .pano__name { display: grid; line-height: 1.4; }
+  .pano__name b { font-size: var(--fs-l); }
+  .pano__name span { font-size: var(--fs-s); color: var(--c-fg-muted); }
+  .pano__dishes { display: flex; justify-content: space-evenly; gap: clamp(0.5rem, 1.6cqi, 1.25rem); margin: 0; padding: 0; list-style: none; }
+  .pano__dishes > li { flex: 0 1 9.25rem; min-width: 0; }
+  .pano__dish { display: grid; justify-items: center; gap: 0.3rem; color: var(--c-fg); text-decoration: none; }
+  .pano__glass { display: grid; align-items: center; inline-size: 100%; aspect-ratio: 1; padding: 13%; border-radius: 50%; background: color-mix(in oklab, var(--k) var(--room-tint), var(--room-base)); box-shadow: 0 0 0 3px var(--room-base), 0 0 0 5px color-mix(in oklab, var(--k) 55%, var(--room-base)); transition: background-color var(--dur-2) ease; }
+  .pano__label { font-size: clamp(0.8rem, 0.7rem + 0.4cqi, 0.95rem); font-weight: var(--fw-bold); line-height: 1.4; text-align: center; }
+  .pano__dish:is(:hover, :focus-visible) .pano__glass { background: color-mix(in oklab, var(--k) 38%, var(--room-base)); }
+  .pano__dish:is(:hover, :focus-visible) .pano__label { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.25em; }
+  .pano__money { position: relative; display: grid; place-items: center; border-radius: var(--radius-l); background: var(--art-night); }
+  .pano__money::before { content: ''; position: absolute; inset-block: 1rem; inset-inline-start: calc(50% - 0.2rem); inline-size: 0.4rem; background: repeating-linear-gradient(0deg, var(--art-glow) 0 9px, transparent 9px 16px); }
+  .pano__money span { position: relative; inline-size: 1.9em; padding: 0.7rem 0; border-radius: var(--radius-pill); background: var(--art-glow); color: #201600; font-size: 0.85rem; font-weight: var(--fw-bold); line-height: 1.35; text-align: center; word-break: break-all; }
+  @media (prefers-reduced-motion: no-preference) {
+    .pano__money::before { animation: pano-up 1.4s linear infinite; }
+  }
+  @keyframes pano-up { to { background-position: 0 -32px; } }
+  @container plate (max-width: 44rem) {
+    .pano { grid-template-columns: minmax(0, 1fr) 1.9rem; gap: 0.4rem; padding: 0.5rem; }
+    .pano__row, .pano__row--half { grid-column: 1 / -1; grid-template-columns: minmax(0, 1fr); gap: 0.5rem; padding: 0.6rem; }
+    .pano__name { display: flex; align-items: baseline; gap: 0.6rem; }
+    .pano__name b { font-size: var(--fs-m); }
+    .pano__dishes { gap: 0.5rem; justify-content: flex-start; }
+    .pano__dishes > li { flex: 0 1 5.6rem; }
+    .pano__money span { font-size: 0.75rem; }
+  }
+</style>

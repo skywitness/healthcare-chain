@@ -1,0 +1,213 @@
+---
+/** 台灣：強項、公司、再生醫療雙法、上市櫃月營收。 */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/ui/PageHero.astro';
+import SegmentArt from '../../components/plates/SegmentArt.astro';
+import CompanyRows from '../../components/company/CompanyRows.astro';
+import FactList from '../../components/shared/FactList.astro';
+import SourcesList from '../../components/content/SourcesList.astro';
+import Cite from '../../components/content/Cite.astro';
+import DataAsOf from '../../components/ui/DataAsOf.astro';
+import { registerSources } from '../../components/content/page-state';
+import { LAYERS, readData, safeCollection, SEGMENTS, segmentMeta } from '../../lib/collections';
+import { companyHref, segmentHref } from '../../lib/paths';
+import { TaiwanFile, type TwRevenue } from '../../schemas/taiwan';
+
+const tw = TaiwanFile.parse(readData('taiwan.yaml'));
+registerSources(Astro, tw.sources);
+const list = (await safeCollection('companies')).filter((c) => c.data.region === 'TW');
+const by = (id: string) => list.filter((c) => c.data.primarySegment.id === id);
+const rev = readData<TwRevenue>('tw-revenue.json');
+const byCode = new Map(list.flatMap((c) => c.data.listings.map((l) => [l.ticker, c.id] as const)));
+const top = rev ? [...rev.rows].sort((a, b) => b.revenue - a.revenue).slice(0, 25) : [];
+const max = top[0]?.revenue ?? 1;
+---
+
+<BaseLayout title="台灣在生技醫療產業鏈上的位置" description="台灣的強項在哪裡：隱形眼鏡與醫材代工、原料藥、生物藥代工、新藥授權。整理上市櫃公司、月營收與再生醫療雙法。" breadcrumbs={[{ label: '台灣' }]} sources={tw.sources}>
+  <PageHero title="台灣站在鏈上的哪裡" lede={tw.intro} accent="var(--hue-cdmo)">
+    <DataAsOf date={tw.asOf} />
+    <SegmentArt slot="art" id="cdmo" />
+  </PageHero>
+  <div class="container">
+    <FactList facts={tw.facts} />
+
+    <section class="tws" aria-labelledby="strengths">
+      <h2 id="strengths">台灣做得好的事</h2>
+      <div class="tws__cols">{tw.strengths.map((s) => <article><h3>{s.title}</h3><p>{s.text}{s.src.map((k) => <Cite k={k} />)}</p></article>)}</div>
+    </section>
+
+    <section class="tws" aria-labelledby="map">
+      <h2 id="map">公司分布</h2>
+      <p class="tws__p">每一格是一個環節，數字是本站收錄的台灣公司家數。空白不代表台灣沒有公司，只代表本站還沒收錄。</p>
+      <div class="twm">
+        {LAYERS.map((l) => (
+          <div class="twm__layer"><h3>{l.title}</h3>
+            <ul role="list">{l.segments.map((id) => (
+              <li style={`--k: var(--hue-${id})`} data-empty={by(id).length ? undefined : ''}>
+                <a class="twm__seg" href={segmentHref(id)}>{segmentMeta(id)!.short}<b>{by(id).length || ''}</b></a>
+                {by(id).map((c) => <a href={companyHref(c.id)}>{c.data.nameZh}</a>)}
+              </li>
+            ))}</ul>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="tws" aria-labelledby="laws">
+      <h2 id="laws">影響產業的法規</h2>
+      <dl class="tws__laws">{tw.laws.map((l) => <div><dt>{l.name}<small>{l.date}</small></dt><dd>{l.what}{l.src.map((k) => <Cite k={k} />)}</dd></div>)}</dl>
+    </section>
+
+    {rev && (
+      <section class="tws" aria-labelledby="revenue">
+        <h2 id="revenue">上市櫃生技醫療公司月營收</h2>
+        <p class="tws__p">{rev.month.replace('-', ' 年 ')} 月。證交所與櫃買中心的生技醫療業共 {rev.listed + rev.otc} 家（上市 {rev.listed}、上櫃 {rev.otc}），下表列出營收最高的 {top.length} 家。單月營收受出貨時間影響，不代表全年表現。</p>
+        <div class="scroll-x"><table>
+          <thead><tr><th>公司</th><th>代號</th><th>月營收（億元新台幣）</th><th>和去年同月比</th></tr></thead>
+          <tbody>{top.map((r) => { const id = byCode.get(r.code); return (
+            <tr><th scope="row">{id ? <a href={companyHref(id)}>{r.name}</a> : r.name}</th><td class="num">{r.code}<small>{r.market === 'TWSE' ? '上市' : '上櫃'}</small></td>
+            <td class="num"><span class="bar"><i style={`inline-size: ${((r.revenue / max) * 100).toFixed(1)}%`} aria-hidden="true" /><span>{(r.revenue / 100).toFixed(1)}</span></span></td>
+            <td class="num">{r.yoy === null ? '—' : `${r.yoy > 0 ? '+' : ''}${r.yoy.toFixed(1)}%`}</td></tr>); })}</tbody>
+        </table></div>
+        <p class="tws__p">資料由程式自證交所與櫃買中心開放資料產生，抓取日 {rev.fetched}。</p>
+      </section>
+    )}
+
+    <section class="tws" aria-labelledby="companies"><h2 id="companies">收錄的台灣公司</h2><CompanyRows companies={SEGMENTS.flatMap((s) => by(s.id))} showSegment /></section>
+    <SourcesList sources={tw.sources} />
+  </div>
+</BaseLayout>
+
+<style>
+  .tws {
+    padding-block-start: var(--space-8);
+  }
+  .tws h2 {
+    margin-block-end: var(--space-4);
+  }
+  .tws__p {
+    max-width: 44em;
+    margin-block-end: var(--space-4);
+  }
+  .tws__cols {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+    gap: var(--space-6);
+  }
+  .tws__cols h3 {
+    margin-block-end: var(--space-2);
+    font-size: var(--fs-l);
+  }
+  .twm {
+    display: grid;
+    gap: var(--space-4);
+  }
+  .twm__layer {
+    display: grid;
+    gap: var(--space-3);
+  }
+  .twm__layer h3 {
+    font-size: var(--fs-m);
+  }
+  .twm ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+    gap: var(--space-2);
+    margin: 0;
+    padding: 0;
+  }
+  @media (min-width: 860px) {
+    .twm__layer {
+      grid-template-columns: 7rem minmax(0, 1fr);
+    }
+  }
+  .twm li {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-m);
+    background: color-mix(in oklab, var(--k) 18%, var(--room-base));
+    line-height: 1.8;
+  }
+  .twm li[data-empty] {
+    background: var(--c-bg-elev);
+  }
+  .twm li a {
+    color: var(--c-fg);
+    text-decoration-color: transparent;
+  }
+  .twm li a:hover {
+    text-decoration-color: currentColor;
+  }
+  .twm__seg {
+    display: flex;
+    justify-content: space-between;
+    align-self: stretch;
+    font-weight: var(--fw-bold);
+  }
+  .tws__laws {
+    margin: 0;
+  }
+  .tws__laws > div {
+    display: grid;
+    gap: var(--space-1) var(--space-6);
+    padding-block: var(--space-4);
+    border-block-start: 1px solid var(--c-border);
+  }
+  @media (min-width: 760px) {
+    .tws__laws > div {
+      grid-template-columns: 15rem minmax(0, 1fr);
+    }
+  }
+  .tws__laws dt {
+    font-weight: var(--fw-bold);
+  }
+  .tws__laws dd {
+    margin: 0;
+    max-width: 42em;
+  }
+  small {
+    display: block;
+    font-size: var(--fs-s);
+    font-weight: var(--fw-regular);
+    color: var(--c-fg-muted);
+  }
+  table {
+    inline-size: 100%;
+    min-inline-size: 38rem;
+    margin-block-end: var(--space-4);
+    line-height: 1.6;
+  }
+  table th,
+  table td {
+    padding: 0.55rem 1rem 0.55rem 0;
+    border-block-end: 1px solid var(--c-border);
+    text-align: start;
+  }
+  thead th {
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+  td small {
+    display: inline;
+    margin-inline-start: 0.5em;
+  }
+  td:nth-child(3) {
+    inline-size: 45%;
+  }
+  .bar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 3.5em;
+    align-items: center;
+    gap: 0.6em;
+  }
+  .bar i {
+    block-size: 0.8rem;
+    border-radius: 2px;
+    background: var(--hue-cdmo);
+  }
+  .bar > span {
+    grid-column: 2;
+  }
+</style>

@@ -1,0 +1,98 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/ui/PageHero.astro';
+import FilterBar from '../../components/shared/FilterBar.astro';
+import LearnLink from '../../components/content/LearnLink.astro';
+import { GLOSSARY_LABELS, safeCollection } from '../../lib/collections';
+import { definedTermSetJsonLd } from '../../lib/seo';
+
+const terms = await safeCollection('glossary');
+const names = new Map(terms.map((t) => [t.id, t.data.term]));
+const cats = Object.keys(GLOSSARY_LABELS).filter((c) => terms.some((t) => t.data.category === c));
+---
+
+<BaseLayout title="名詞解釋" description="生技醫療新聞裡常見的名詞，用白話解釋：臨床試驗、學名藥、生物相似藥、CDMO、里程碑金、健保給付等。" breadcrumbs={[{ label: '名詞' }]} jsonLd={definedTermSetJsonLd(terms.map((t) => ({ id: t.id, name: t.data.term, alternateName: [t.data.zh, t.data.en], description: t.data.short, site: Astro.site })), Astro.site)}>
+  <PageHero title="名詞解釋" lede="讀新聞卡住時來這裡查。每個名詞先給一句話，再多講一點。" accent="var(--hue-research-tools)" />
+  <div class="container">
+    <FilterBar unit="個" total={terms.length} placeholder="搜尋中文、英文或縮寫" groups={[{ key: 'cat', label: '分類', options: cats.map((c) => ({ value: c, label: GLOSSARY_LABELS[c]! })) }]}>
+      {cats.map((c) => (
+        <section class="gl" data-group aria-labelledby={`c-${c}`}>
+          <h2 id={`c-${c}`}>{GLOSSARY_LABELS[c]}</h2>
+          <dl>
+            {terms.filter((t) => t.data.category === c).sort((a, b) => a.data.level - b.data.level).map((t) => (
+              <div id={t.id} data-item data-cat={c} data-q={[t.data.term, t.data.zh, t.data.en, ...t.data.aliases, t.data.short].join(' ')}>
+                <dt>{t.data.term}<span>{[t.data.zh, t.data.en].filter((x) => x !== t.data.term).join('・')}</span></dt>
+                <dd>
+                  <p><strong>{t.data.short}</strong></p>
+                  <p>{t.data.definition}</p>
+                  {t.data.example && <p class="gl__ex">例如：{t.data.example}</p>}
+                  {(t.data.related.length > 0 || t.data.learnMore.length > 0) && (
+                    <p class="gl__more">
+                      {t.data.related.filter((r) => names.has(r.id)).map((r) => <a href={`#${r.id}`}>{names.get(r.id)}</a>)}
+                      {t.data.learnMore.map((l) => <LearnLink id={l.id} />)}
+                    </p>
+                  )}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      ))}
+    </FilterBar>
+  </div>
+</BaseLayout>
+
+<style>
+  .gl {
+    padding-block-end: var(--space-7);
+  }
+  .gl h2 {
+    margin-block-end: var(--space-3);
+    font-size: var(--fs-xl);
+  }
+  .gl dl {
+    margin: 0;
+  }
+  .gl dl > div {
+    display: grid;
+    gap: var(--space-2) var(--space-6);
+    padding-block: var(--space-4);
+    border-block-start: 1px solid var(--c-border);
+    scroll-margin-block-start: calc(var(--header-h) + var(--space-4));
+  }
+  .gl dl > div:target {
+    background: var(--c-accent-soft);
+    outline: var(--space-3) solid var(--c-accent-soft);
+  }
+  @media (min-width: 760px) {
+    .gl dl > div {
+      grid-template-columns: 15rem minmax(0, 1fr);
+    }
+  }
+  .gl dt {
+    font-size: var(--fs-l);
+    font-weight: var(--fw-bold);
+    line-height: 1.5;
+  }
+  .gl dt span {
+    display: block;
+    font-size: var(--fs-s);
+    font-weight: var(--fw-regular);
+    color: var(--c-fg-muted);
+  }
+  .gl dd {
+    display: grid;
+    gap: var(--space-1);
+    margin: 0;
+    max-width: 44em;
+  }
+  .gl__ex {
+    color: var(--c-fg-muted);
+  }
+  .gl__more {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 var(--space-4);
+    font-size: var(--fs-s);
+  }
+</style>

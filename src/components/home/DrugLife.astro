@@ -1,0 +1,297 @@
+---
+/**
+ * 「新藥的一生」: eight stations on a ribbon. The ribbon is as wide as the number of candidates still in play (for every
+ * 100 that enter phase 1). Choosing a station shows time, cost, odds and who works there. Tabs follow the ARIA tabs
+ * pattern; without JavaScript every panel is shown in order.
+ */
+import SegmentChip from '../content/SegmentChip.astro';
+import { readData } from '../../lib/collections';
+import { DrugLifeFile } from '../../schemas/drug-life';
+import { LIFE_ICONS } from './life-icons';
+import '../plates/plates.css';
+
+const life = DrugLifeFile.parse(readData('drug-life.yaml'));
+const hues = ['research-tools', 'drug-discovery', 'clinical-cro', 'api-materials', 'cdmo', 'payers', 'pharma', 'generics-biosimilars'];
+const src = (k?: string) => (k ? life.sources.find((s) => s.key === k) : undefined);
+
+// ribbon: 800 × 120, one column of 100 per station, half-width in px
+const H = 60;
+const half = (i: number) => {
+  const st = life.stations[i]!;
+  if (st.remaining) return Math.max(3.2, (st.remaining / 100) * 40);
+  return i < 2 ? 54 - i * 7 : 3.2;
+};
+const xs = life.stations.map((_, i) => 50 + i * 100);
+const edge = (sign: 1 | -1, order: number[]) =>
+  order
+    .map((i, k) => {
+      const x = xs[i]!, y = H + sign * half(i);
+      if (k === 0) return `${sign === -1 ? 'M' : 'L'}${x} ${y}`;
+      const px = xs[order[k - 1]!]!, py = H + sign * half(order[k - 1]!);
+      const m = (px + x) / 2;
+      return `C${m} ${py} ${m} ${y} ${x} ${y}`;
+    })
+    .join('');
+const idx = xs.map((_, i) => i);
+const first = half(0), last = half(7);
+const ribbon = `M0 ${H - first}L50 ${H - first}${edge(-1, idx).replace(/^M[^C]+/, '')}L800 ${H - last}V${H + last}L750 ${H + last}${edge(1, [...idx].reverse()).replace(/^L[^C]+/, '')}L0 ${H + first}Z`;
+const stops = hues.map((h, i) => ({ h, o: ((i + 0.5) / 8) * 100 }));
+---
+
+<div class="life" data-life>
+  <div class="life__scroll">
+    <div class="life__strip">
+      <svg class="life__ribbon" viewBox="0 0 800 120" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="life-g">
+            {stops.map((s) => <stop offset={`${s.o}%`} style={`stop-color: var(--hue-${s.h})`} />)}
+          </linearGradient>
+        </defs>
+        <path d={ribbon} fill="url(#life-g)" />
+      </svg>
+      <div class="life__tabs" role="tablist" aria-label="新藥的一生，八個階段">
+        {
+          life.stations.map((s, i) => (
+            <button
+              type="button"
+              role="tab"
+              id={`life-t-${s.id}`}
+              aria-controls={`life-p-${s.id}`}
+              aria-selected={i === 0 ? 'true' : 'false'}
+              tabindex={i === 0 ? undefined : -1}
+              class="life__tab"
+              style={`--k: var(--hue-${hues[i]})`}
+            >
+              <span class="life__dish">
+                <svg class="art" viewBox="0 0 64 64" style={`--k: var(--hue-${hues[i]})`} aria-hidden="true" focusable="false" set:html={LIFE_ICONS[s.icon]} />
+              </span>
+              <span class="life__name">{s.name}</span>
+              {s.remaining && <span class="life__left">剩 {s.remaining} 個</span>}
+            </button>
+          ))
+        }
+      </div>
+    </div>
+  </div>
+  <p class="life__hint">色帶的寬度代表還留著的候選藥。以 100 個進入一期的候選藥計算。</p>
+  {
+    life.stations.map((s, i) => (
+      <section class="life__panel" role="tabpanel" id={`life-p-${s.id}`} aria-labelledby={`life-t-${s.id}`} style={`--k: var(--hue-${hues[i]})`} data-first={i === 0 ? '' : undefined}>
+        <div class="life__lead">
+          <h3>
+            {s.name}
+            <span>{s.question}</span>
+          </h3>
+          <p>{s.what}</p>
+          <p class="life__who">
+            <span>誰在做</span>
+            {s.who.map((w) => <SegmentChip id={w} short />)}
+          </p>
+        </div>
+        <dl class="life__facts">
+          {(
+            [
+              ['要多久', s.time],
+              ['花多少錢', s.cost],
+              ['過關機會', s.odds],
+            ] as const
+          ).map(([label, v]) => {
+            const from = src(v.src);
+            return (
+              <div>
+                <dt>{label}</dt>
+                <dd>
+                  {v.text}
+                  {from && (
+                    <a class="life__src" href={from.url} rel="noopener noreferrer" title={from.title}>
+                      {from.publisher}
+                    </a>
+                  )}
+                </dd>
+              </div>
+            );
+          })}
+        </dl>
+      </section>
+    ))
+  }
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-life]').forEach((root) => {
+    const tabs = [...root.querySelectorAll<HTMLButtonElement>('[role=tab]')];
+    const select = (i: number, focus = false) => {
+      tabs.forEach((t, j) => {
+        t.setAttribute('aria-selected', String(i === j));
+        t.tabIndex = i === j ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')!)!.hidden = i !== j;
+      });
+      const t = tabs[i]!;
+      if (focus) t.focus({ preventScroll: true });
+      const box = root.querySelector<HTMLElement>('.life__scroll')!;
+      box.scrollTo({ left: t.offsetLeft - (box.clientWidth - t.offsetWidth) / 2, behavior: 'smooth' });
+    };
+    tabs.forEach((t, i) => t.addEventListener('click', () => select(i)));
+    root.querySelector('[role=tablist]')!.addEventListener('keydown', (e) => {
+      const k = (e as KeyboardEvent).key;
+      const i = tabs.indexOf(document.activeElement as HTMLButtonElement);
+      const n = tabs.length;
+      const to = k === 'ArrowRight' ? (i + 1) % n : k === 'ArrowLeft' ? (i + n - 1) % n : k === 'Home' ? 0 : k === 'End' ? n - 1 : -1;
+      if (i < 0 || to < 0) return;
+      e.preventDefault();
+      select(to, true);
+    });
+    tabs.forEach((t, j) => (document.getElementById(t.getAttribute('aria-controls')!)!.hidden = j !== 0));
+    root.dataset['ready'] = '';
+  });
+</script>
+
+<style>
+  .life__scroll {
+    overflow-x: auto;
+    scrollbar-width: thin;
+  }
+  .life__strip {
+    position: relative;
+    min-inline-size: 48rem;
+  }
+  .life__ribbon {
+    position: absolute;
+    inset-inline: 0;
+    inset-block-start: 0;
+    inline-size: 100%;
+    block-size: 11rem;
+    max-inline-size: none;
+    opacity: 0.42;
+  }
+  .life__tabs {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+  .life__tab {
+    display: grid;
+    justify-items: center;
+    align-content: start;
+    gap: 0.2rem;
+    padding: 2.75rem 0.25rem 0.75rem;
+    border: 0;
+    background: none;
+    line-height: 1.4;
+  }
+  .life__dish {
+    display: grid;
+    place-items: center;
+    inline-size: 5.5rem;
+    block-size: 5.5rem;
+    margin-block-end: 2.6rem;
+    border-radius: 50%;
+    background: var(--room-base);
+    box-shadow: 0 0 0 3px color-mix(in oklab, var(--k) 60%, var(--room-base));
+    transition:
+      box-shadow var(--dur-2) ease,
+      background-color var(--dur-2) ease;
+  }
+  .life__dish svg {
+    inline-size: 3.6rem;
+    block-size: 3.6rem;
+  }
+  .life__name {
+    padding: 0.15rem 0.7rem;
+    border-radius: var(--radius-pill);
+    font-weight: var(--fw-bold);
+  }
+  .life__left {
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .life__tab:hover .life__dish {
+    background: color-mix(in oklab, var(--k) 22%, var(--room-base));
+  }
+  .life__tab[aria-selected='true'] .life__dish {
+    background: color-mix(in oklab, var(--k) 26%, var(--room-base));
+    box-shadow: 0 0 0 6px var(--k);
+  }
+  .life__tab[aria-selected='true'] .life__name {
+    background: var(--c-accent);
+    color: var(--c-accent-fg);
+  }
+  .life__hint {
+    margin-block: var(--space-2) var(--space-4);
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+  .life__panel {
+    display: grid;
+    gap: var(--space-5) var(--space-7);
+    margin-block-end: var(--space-4);
+    padding: var(--space-5);
+    border-radius: var(--radius-l);
+    background: color-mix(in oklab, var(--k) 12%, var(--room-base));
+  }
+  @media (min-width: 860px) {
+    .life__panel {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      padding: var(--space-6);
+      min-block-size: 21rem;
+    }
+  }
+  .life__lead {
+    display: grid;
+    align-content: start;
+    gap: var(--space-3);
+  }
+  .life__lead h3 span {
+    display: block;
+    margin-block-start: 0.15em;
+    font-size: var(--fs-l);
+    font-weight: var(--fw-regular);
+    color: var(--c-fg-muted);
+  }
+  .life__who {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2);
+  }
+  .life__who > span:first-child {
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+  .life__facts {
+    display: grid;
+    align-content: start;
+    margin: 0;
+  }
+  .life__facts > div {
+    display: grid;
+    grid-template-columns: 5.5em minmax(0, 1fr);
+    gap: var(--space-3);
+    padding-block: 0.85rem;
+    border-block-start: 1px solid color-mix(in oklab, var(--k) 30%, var(--room-base));
+    line-height: 1.7;
+  }
+  .life__facts > div:first-child {
+    border: 0;
+    padding-block-start: 0;
+  }
+  .life__facts dt {
+    font-weight: var(--fw-bold);
+  }
+  .life__facts dd {
+    margin: 0;
+  }
+  .life__src {
+    display: block;
+    inline-size: fit-content;
+    font-size: var(--fs-s);
+  }
+  :global(html:not(.js)) :is(.life__scroll, .life__hint) {
+    display: none;
+  }
+  /* until the script has run, only the first panel shows, so nothing jumps */
+  :global(html.js) [data-life]:not([data-ready]) .life__panel:not([data-first]) {
+    display: none;
+  }
+</style>
