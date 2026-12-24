@@ -24,6 +24,7 @@ interface Study {
     contactsLocationsModule?: { locations?: { country?: string }[] };
   };
 }
+const { dataTimestamp } = await getJson<{ dataTimestamp: string }>('https://clinicaltrials.gov/api/v2/version');
 async function run(id: string) {
   const q = DISEASES[id]!;
   const base = new URLSearchParams({ 'query.intr': q.intr, 'query.cond': q.cond, 'filter.overallStatus': ACTIVE, 'filter.advanced': 'AREA[Phase]PHASE3', pageSize: '200', countTotal: 'true' });
@@ -49,7 +50,7 @@ async function run(id: string) {
   }));
   if (total && total !== rows.length) throw new Error(`${id}: API says ${total} studies, got ${rows.length}`);
   rows.sort((a, b) => (b.enrollment ?? 0) - (a.enrollment ?? 0));
-  save(`src/data/trials/${id}.json`, TrialSnapshotFile.parse({ disease: id, query: `${q.cond} | ${q.intr} | phase 3, active`, fetched: today(), source: API, total: rows.length, totalTaiwan: rows.filter((r) => r.taiwan).length, trials: rows.slice(0, SHOW) }));
+  save(`src/data/trials/${id}.json`, TrialSnapshotFile.parse({ disease: id, query: `${q.cond} | ${q.intr} | phase 3, active`, fetched: today(), dataTimestamp, source: API, total: rows.length, totalTaiwan: rows.filter((r) => r.taiwan).length, trials: rows.slice(0, SHOW) }));
 }
 const ids = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(DISEASES);
 await Promise.all(ids.map(run));

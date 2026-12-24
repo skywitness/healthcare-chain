@@ -6,6 +6,8 @@ export const TrialSnapshotFile = z.strictObject({
   disease: z.string(),
   query: z.string(),
   fetched: IsoDate,
+  /** ClinicalTrials.gov 自己標示的資料處理時間（API /version 的 dataTimestamp） */
+  dataTimestamp: z.string(),
   source: z.literal('https://clinicaltrials.gov/api/v2/studies'),
   /** 符合條件的總筆數，與其中列出的筆數 */
   total: z.number().int(),

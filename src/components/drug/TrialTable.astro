@@ -32,7 +32,7 @@ const { snapshot: s } = Astro.props;
     </tbody>
   </table>
 </div>
-<p class="tt-note">資料抓取日 {s.fetched}，由程式自 ClinicalTrials.gov 產生。</p>
+<p class="tt-note">資料來源：ClinicalTrials.gov，該站資料處理日 {s.dataTimestamp.slice(0, 10)}，本站抓取日 {s.fetched}。由程式挑選與排序。</p>
 
 <style>
   .tt-note {

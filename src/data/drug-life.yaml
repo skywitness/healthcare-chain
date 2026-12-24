@@ -1,0 +1,165 @@
+# 新藥的一生（首頁互動）。remaining：每 100 個進入一期的開發案（一個藥配一種疾病），走到這一站還剩幾個。
+# 100 × 52.0% = 52.0；× 28.9% = 15.0；× 57.8% = 8.7；× 90.6% = 7.9（BIO／QLS／Informa 2011–2020）
+asOf: "2026-12-24"
+stations:
+  - id: target-finding
+    name: 找靶點
+    question: 要打身體的哪裡？
+    what: 研究人員先找出和疾病有關的蛋白質或基因，把它當成目標，這叫「靶點」。接著拿大量化合物一個一個試，看哪些會黏上去、改變它的動作。像在黑暗裡拿一大串鑰匙試同一個鎖：多數插不進去，插得進去的也不一定轉得動。留下來的還要修改結構，讓它更準、更穩定。
+    time: { text: "光是累積證據、決定要打哪個靶點，就可能花上很多年", src: early-discovery }
+    cost: { text: "引用的成本研究把臨床前當起點，沒有單獨算這一站", src: sertkaya }
+    odds: { text: "一開始可能有幾千個化合物，早期測試後只有少數值得往下做", src: fda-step1 }
+    who: [research-tools, drug-discovery, biotech]
+    icon: target
+  - id: preclinical
+    name: 臨床前
+    question: 可以給人用了嗎？
+    what: 先在細胞和動物身上做實驗，回答一個問題：它會不會造成嚴重傷害？研究人員看藥怎麼被吸收、跑到哪些器官、多久排掉，也要找出多少量會開始有毒。實驗要照「優良實驗室操作規範」做，步驟和結果都要留紀錄。同時要把藥穩定地做出來，之後才有東西給人試。
+    time: { text: "平均約 31 個月", src: sertkaya }
+    cost: { text: "平均約 1,180 萬美元（2018 年幣值）", src: sertkaya }
+    odds: { text: "約 68% 能進到人體試驗（這份研究採用的估計值）", src: sertkaya }
+    who: [drug-discovery, biotech, clinical-cro, research-tools]
+    icon: mouse
+  - id: phase-1
+    name: 一期
+    question: 安全嗎？
+    what: 第一次用在人身上。通常找幾十位健康的志願者，從低的量開始，沒問題再慢慢往上加，醫護人員在旁邊看身體的反應和抽血結果。這一關主要看安全，以及身體受得了多少，還不是看有沒有效。抗癌藥例外，通常直接找癌症病人參加。
+    time: { text: "平均 2.3 年，包含準備和決定要不要往下走的時間", src: bio-report }
+    cost: { text: "平均約 710 萬美元（2018 年幣值）", src: sertkaya }
+    odds: { text: "52.0% 能進到二期", src: bio-report }
+    remaining: 100
+    who: [biotech, clinical-cro, cdmo, providers]
+    icon: people
+  - id: phase-2
+    name: 二期
+    question: 看得到效果嗎？
+    what: 第一次正式在病人身上看效果。人數最多到幾百位，常分成幾組，用不同的量或安慰劑互相比較，找出效果和副作用最平衡的用法。這是最容易失敗的一站：在動物身上有用的藥，到了病人身上常常沒用，或效果太小。公司也要在這裡決定，值不值得投下最貴的三期。
+    time: { text: "平均 3.6 年", src: bio-report }
+    cost: { text: "平均約 2,100 萬美元（2018 年幣值）", src: sertkaya }
+    odds: { text: "28.9% 能進到三期，是四關裡最低的", src: bio-report }
+    remaining: 52
+    who: [biotech, clinical-cro, cdmo, providers]
+    icon: dose
+  - id: phase-3
+    name: 三期
+    question: 真的比較好嗎？
+    what: 把病人隨機分組，一組用新藥，一組用安慰劑或現有的藥，很多試驗連醫師也不知道誰拿到哪一種。人數從幾百到幾千位，分散在許多醫院和國家。人夠多、時間夠長，才看得出真正的差別，也才抓得到少見的副作用。參加的人多、追蹤的時間長，所以這是試驗裡最花錢的一站。
+    time: { text: "平均 3.3 年", src: bio-report }
+    cost: { text: "平均約 8,930 萬美元（2018 年幣值）", src: sertkaya }
+    odds: { text: "57.8% 能走到送件審查", src: bio-report }
+    remaining: 15
+    who: [pharma, clinical-cro, cdmo, providers]
+    icon: crowd
+  - id: review
+    name: 審查
+    question: 證據夠不夠？
+    what: 公司把多年的資料整理成一份申請：動物實驗、每一期試驗、藥怎麼做、說明書怎麼寫。主管機關的醫師、統計和藥理專家分頭檢查，也會到試驗的醫院查核。他們要判斷好處有沒有大過風險。資料不夠，可以拒絕收件，也可以不核准。
+    time: { text: "FDA 的目標是受理後 10 個月內決定，優先審查 6 個月", src: fda-pdufa }
+    cost: { text: "FDA 2027 會計年度的申請費約 460 萬美元", src: fda-fee }
+    odds: { text: "90.6% 最後會核准，包含補件後再送的", src: bio-report }
+    remaining: 8.7
+    who: [pharma, biotech, clinical-cro]
+    icon: stamp
+  - id: launch
+    name: 上市
+    question: 誰來買單？
+    what: 核准不等於病人用得到。政府或保險要先決定付不付錢、付多少、給哪些病人用。藥廠要準備原料、排產線，再把藥送到醫院和藥局。用的人一多，試驗裡沒看到的少見副作用才會浮現，所以主管機關會繼續追蹤，必要時在說明書加上警語。
+    time: { text: "從進入一期到核准，平均 10.5 年", src: bio-report }
+    cost: { text: "平均每個新藥約 8.79 億美元，已算進失敗的藥和資金成本（2018 年幣值）", src: sertkaya }
+    odds: { text: "100 個進入一期的開發案，約 7.9 個走到這裡", src: bio-report }
+    remaining: 7.9
+    who: [pharma, api-materials, cdmo, distribution-pharmacy, payers, providers]
+    icon: pharmacy
+  - id: patent-expiry
+    name: 專利到期
+    question: 別家可以做了嗎？
+    what: 專利和資料保護都到期後，別的藥廠就能做成分相同的藥。化學藥的版本叫學名藥，要證明藥進到血液裡的量和速度，跟原廠藥相當。生物藥是活細胞做出來的，沒辦法一模一樣，所以叫生物相似藥，要證明高度相似。它們不用把前面的試驗全部重做，價格就有空間降下來。
+    time: { text: "美國可以延長專利最多 5 年，但核准後的專利期合計不超過 14 年", src: fda-term }
+    cost: { text: "FDA 舉例：有 1 家學名藥競爭，價格可降約 30%；有 5 家，降近 85%", src: fda-generic }
+    odds: { text: "學名藥不用重走前面每一關，但要證明和原廠藥「生體相等」", src: fda-generic }
+    who: [generics-biosimilars, api-materials, distribution-pharmacy, payers]
+    icon: copies
+sources:
+  - key: bio-report
+    title: "Clinical Development Success Rates and Contributing Factors 2011–2020"
+    publisher: BIO、Informa、QLS Advisors
+    url: "https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf"
+    type: association
+    lang: en
+    published: "2021-02"
+    accessed: "2026-12-24"
+    note: 各期成功率、平均時間都取自這份報告。統計 2011 到 2020 年的開發案，一個藥配一種疾病算一案，也包含生物相似藥和既有成分的改良藥
+  - key: sertkaya
+    title: "Costs of Drug Development and Research and Development Intensity in the US, 2000-2018"
+    publisher: JAMA Network Open（PMC 全文）
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11214120/"
+    type: paper
+    lang: en
+    published: "2024-06-28"
+    accessed: "2026-12-24"
+    note: 各期金額取自表 1「Out-of-pocket estimates」全部領域欄，是一個藥在那一期的平均支出，還沒把失敗的藥攤進來；8.79 億美元取自表 2，含失敗與資金成本
+  - key: early-discovery
+    title: "Principles of early drug discovery"
+    publisher: British Journal of Pharmacology（PubMed 摘要）
+    url: "https://pubmed.ncbi.nlm.nih.gov/21091654/"
+    type: paper
+    lang: en
+    published: "2011-03"
+    accessed: "2026-12-24"
+  - key: fda-step1
+    title: "Step 1: Discovery and Development"
+    publisher: 美國 FDA
+    url: "https://www.fda.gov/patients/drug-development-process/step-1-discovery-and-development"
+    type: regulator
+    lang: en
+    published: "2018-01-04"
+    accessed: "2026-12-24"
+  - key: fda-step2
+    title: "Step 2: Preclinical Research"
+    publisher: 美國 FDA
+    url: "https://www.fda.gov/patients/drug-development-process/step-2-preclinical-research"
+    type: regulator
+    lang: en
+    published: "2018-01-04"
+    accessed: "2026-12-24"
+    note: 「臨床前」說明文字的依據
+  - key: fda-step3
+    title: "Step 3: Clinical Research"
+    publisher: 美國 FDA
+    url: "https://www.fda.gov/patients/drug-development-process/step-3-clinical-research"
+    type: regulator
+    lang: en
+    published: "2018-01-04"
+    accessed: "2026-12-24"
+    note: 一期、二期、三期說明文字與參加人數的依據
+  - key: fda-pdufa
+    title: "PDUFA Reauthorization Performance Goals and Procedures, Fiscal Years 2023 Through 2027"
+    publisher: 美國 FDA
+    url: "https://www.fda.gov/media/151712/download"
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+    note: 新成分藥從送件後第 60 天的受理日起算，目標是 90% 的案件達成
+  - key: fda-fee
+    title: "Prescription Drug User Fee Rates for Fiscal Year 2027"
+    publisher: 美國聯邦公報
+    url: "https://www.govinfo.gov/content/pkg/FR-2026-07-30/pdf/2026-15334.pdf"
+    type: regulator
+    lang: en
+    published: "2026-07-30"
+    accessed: "2026-12-24"
+    note: 需要臨床資料的申請案 4,600,753 美元
+  - key: fda-term
+    title: "Small Business Assistance: Frequently Asked Questions on the Patent Term Restoration Program"
+    publisher: 美國 FDA
+    url: "https://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/small-business-assistance-frequently-asked-questions-patent-term-restoration-program"
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: fda-generic
+    title: "Generic Drug Facts"
+    publisher: 美國 FDA
+    url: "https://www.fda.gov/drugs/generic-drugs/generic-drug-facts"
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"

@@ -115,6 +115,12 @@ const stops = hues.map((h, i) => ({ h, o: ((i + 0.5) / 8) * 100 }));
       </section>
     ))
   }
+  <details class="life__sources">
+    <summary>資料來源（{life.sources.length} 筆）</summary>
+    <ul>
+      {life.sources.map((s) => <li>{s.publisher}：<a href={s.url} rel="noopener noreferrer">{s.title}</a>{s.published && `，${s.published}`}{s.note && <span>{s.note}</span>}</li>)}
+    </ul>
+  </details>
 </div>
 
 <script>
@@ -281,6 +287,24 @@ const stops = hues.map((h, i) => ({ h, o: ((i + 0.5) / 8) * 100 }));
   }
   .life__facts dd {
     margin: 0;
+  }
+  .life__sources {
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+  .life__sources summary {
+    inline-size: fit-content;
+    padding-block: var(--space-1);
+    cursor: pointer;
+  }
+  .life__sources ul {
+    display: grid;
+    gap: var(--space-1);
+    margin: var(--space-2) 0 0;
+    padding-inline-start: 1.3em;
+  }
+  .life__sources span {
+    display: block;
   }
   .life__src {
     display: block;

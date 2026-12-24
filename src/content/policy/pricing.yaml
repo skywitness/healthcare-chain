@@ -1,0 +1,170 @@
+title: 藥價
+question: 藥價誰決定？
+order: 3
+intro: 藥通過審查之後，還要決定價格，以及由誰付錢。日本、中國、台灣由政府或公共保險訂價、談價，再隨市場情況調整；歐盟由各會員國自己決定。美國聯邦醫療保險直接談出來的第一批價格，到 2026 年才上路，現在又加上和外國價格比較的新制。這一題變動很快，下面寫的是 2026 年 12 月 24 日查到的狀況。
+regions:
+  - market: US
+    headline: 聯邦醫療保險直接談價，另外開始對照外國價格
+    detail: 聯邦醫療保險分批談價：第一批 10 種藥的價格在 2026-01-01 生效，第二批 15 種在 2027-01-01，第三批 13 種（含 1 種重談）在 2028-01-01，首次納入在診間施打的藥（B 部分）。對照外國價格的 GLOBE 模型已經定案，2027-01-01 開始，只套用在約四分之一的 B 部分受保人；選定藥品的價格高於 19 個參考國家的基準，藥廠要退款。藥廠公會 PhRMA 在 2026-10-07 提告，法院還在審理。針對領藥（D 部分）的 GUARD 模型在 2025 年 12 月提案，聯邦公報還查不到最終規則。
+    status: in-force
+    effective: "2026-01-01"
+    src: [cms-third-cycle, cms-globe, fr-globe, globe-lawsuit, cms-guard]
+  - market: EU
+    headline: 各國自己談價，歐盟只做共同的臨床評估
+    detail: EMA 不參與價格。藥在歐盟核准後，要不要給付、付多少，由各國依自己的健保制度決定。歐盟層級能共用的是評估：醫療科技評估法規從 2025-01-12 起適用，抗癌新藥與先進治療藥由會員國合做一次臨床評估；2028-01-13 加入罕見疾病藥，2030-01-13 再擴大到其他適用的新藥。
+    status: in-force
+    effective: "2025-01-12"
+    src: [ema-authorisation, eu-htar]
+  - market: JP
+    headline: 政府訂全國統一藥價，再依市場成交價調整
+    detail: 新藥核准後，原則上 60 天內、最晚 90 天內列入公共醫療保險的藥價表，全國同一個價格。之後政府調查市場的實際成交價，再調整官方藥價。專利期內符合條件的革新新藥可以維持價格，這項制度在 2026 年度改革時改名，讓外界更容易看懂。2026-12-18，三位大臣同意 2027 年度再調整一次；最新調查中，成交價平均比官方價低 4.4%。
+    status: in-force
+    src: [pmda-updates, mhlw-fy2026, mhlw-fy2027]
+  - market: CN
+    headline: 國家談判決定醫保價，新版目錄 2027-01-01 執行
+    detail: 國家醫保局每年調整醫保藥品目錄，新藥要經過專家評審，再談判或競價。談成的藥在協議期內，全國用同一個支付標準。2026 年版新增 107 種藥，其中 51 種是第 1 類創新藥，另有 34 種調出，2027-01-01 起執行。商業健康保險另有一份創新藥目錄，共 28 種。新列入目錄的國家集中採購藥，則以各省的中選價格當支付標準。
+    status: in-force
+    effective: "2027-01-01"
+    src: [nhsa-list-news, nhsa-list-notice]
+  - market: TW
+    headline: 健保署訂支付價，新藥參考十個國家的價格
+    detail: 給付項目和支付標準由健保署和專家、被保險人、雇主、醫療院所等代表共同擬訂，再由衛福部核定。突破創新的新藥，以十國藥價的中位數核價；其他新藥以中位數為上限。專利過期後第一年開始調降，五年內逐步調到合理價格。媒體報導，2026 年的例行調整有 2,343 項，減少健保支出 36.15 億元，4 月 1 日生效，項數和調幅是 13 年來最少。
+    status: in-force
+    src: [tw-nhi-act, tw-fee-schedule, tw-price-adjust, tw-2026-news]
+sources:
+  - key: cms-third-cycle
+    title: "CMS Announces Lower Negotiated Prices for 13 High-Cost Drugs"
+    publisher: 美國聯邦醫療保險與醫療補助服務中心（CMS）
+    url: "https://www.cms.gov/newsroom/press-releases/cms-announces-lower-negotiated-prices-13-high-cost-drugs"
+    type: government
+    lang: en
+    published: "2026-11-23"
+    accessed: "2026-12-24"
+  - key: cms-globe
+    title: "GLOBE (Global Benchmark for Efficient Drug Pricing) Model"
+    publisher: 美國聯邦醫療保險與醫療補助服務中心（CMS）
+    url: "https://www.cms.gov/priorities/innovation/innovation-models/globe"
+    type: government
+    lang: en
+    published: "2026-12-22"
+    accessed: "2026-12-24"
+  - key: fr-globe
+    title: "Global Benchmark for Efficient Drug Pricing (GLOBE) Model, Final rule"
+    publisher: 美國聯邦公報（govinfo）
+    url: "https://www.govinfo.gov/content/pkg/FR-2026-10-02/pdf/2026-20281.pdf"
+    type: law
+    lang: en
+    published: "2026-10-02"
+    accessed: "2026-12-24"
+    note: 法規生效日為 2026-11-30；第 II.C、II.F 節說明以郵遞區號區隨機抽出約 25% 的受保人
+  - key: globe-lawsuit
+    title: "Pharmaceutical Research and Manufacturers of America v. Kennedy et al."
+    publisher: Georgetown Law Health Care Litigation Tracker
+    url: "https://litigationtracker.law.georgetown.edu/litigation/pharmaceutical-research-and-manufacturers-of-america-v-kennedy-et-al/"
+    type: other
+    lang: en
+    published: "2026-12-14"
+    accessed: "2026-12-24"
+  - key: cms-guard
+    title: "GUARD (Guarding U.S. Medicare Against Rising Drug Costs) Model"
+    publisher: 美國聯邦醫療保險與醫療補助服務中心（CMS）
+    url: "https://www.cms.gov/priorities/innovation/innovation-models/guard"
+    type: government
+    lang: en
+    published: "2025-12-29"
+    accessed: "2026-12-24"
+    note: 頁面自 2025-12-29 後沒有更新；2026-12-24 另查聯邦公報，只有 2025-12-23 的提案
+  - key: ema-authorisation
+    title: "Authorisation of medicines"
+    publisher: 歐洲藥品管理局（EMA）
+    url: "https://www.ema.europa.eu/en/about-us/what-we-do/authorisation-medicines"
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: eu-htar
+    title: "Regulation (EU) 2021/2282 on health technology assessment"
+    publisher: EUR-Lex
+    url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R2282"
+    type: law
+    lang: en
+    published: "2021"
+    accessed: "2026-12-24"
+    note: 第 7 條
+  - key: pmda-updates
+    title: "PMDA Updates, 2025 Summer"
+    publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+    url: "https://www.pmda.go.jp/files/000276746.pdf"
+    type: regulator
+    lang: en
+    published: "2025"
+    accessed: "2026-12-24"
+  - key: mhlw-fy2026
+    title: "令和８年度薬価制度改革の骨子"
+    publisher: 日本中央社會保險醫療協議會（厚生勞動省）
+    url: "https://www.mhlw.go.jp/content/10808000/001633463.pdf"
+    type: government
+    lang: ja
+    published: "2025-12-26"
+    accessed: "2026-12-24"
+  - key: mhlw-fy2027
+    title: "令和９年度薬価改定について"
+    publisher: 日本內閣官房長官、財務大臣、厚生勞動大臣
+    url: "https://www.mhlw.go.jp/content/12401000/001782114.pdf"
+    type: government
+    lang: ja
+    published: "2026-12-18"
+    accessed: "2026-12-24"
+  - key: nhsa-list-news
+    title: "国家医保局 人力资源社会保障部印发2026年版国家基本医疗保险、生育保险和工伤保险药品目录和商业健康保险创新药品目录"
+    publisher: 中國國家醫療保障局
+    url: "https://www.nhsa.gov.cn/art/2026/11/14/art_14_23385.html"
+    type: government
+    lang: zh-CN
+    published: "2026-11-14"
+    accessed: "2026-12-24"
+  - key: nhsa-list-notice
+    title: "关于印发《国家基本医疗保险、生育保险和工伤保险药品目录》以及《商业健康保险创新药品目录》（2026年）的通知"
+    publisher: 中國國家醫療保障局
+    url: "https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html"
+    type: government
+    lang: zh-CN
+    published: "2026-11-14"
+    accessed: "2026-12-24"
+  - key: tw-nhi-act
+    title: "全民健康保險法"
+    publisher: 全國法規資料庫
+    url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060001"
+    type: law
+    lang: zh-TW
+    published: "2023-06-28"
+    accessed: "2026-12-24"
+    note: 第 41、46 條
+  - key: tw-fee-schedule
+    title: "全民健康保險藥物給付項目及支付標準"
+    publisher: 全國法規資料庫
+    url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060035"
+    type: law
+    lang: zh-TW
+    published: "2026-08-24"
+    accessed: "2026-12-24"
+    note: 第 14、17 條
+  - key: tw-price-adjust
+    title: "全民健康保險藥品價格調整作業辦法"
+    publisher: 全國法規資料庫
+    url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060038"
+    type: law
+    lang: zh-TW
+    published: "2025-04-26"
+    accessed: "2026-12-24"
+    note: 第 16 至 18 條
+  - key: tw-2026-news
+    title: "今年健保「砍藥價」達36.15億 健保署：調整項目及金額為13年來最少"
+    publisher: 聯合新聞網
+    url: "https://udn.com/news/story/7266/9344720"
+    type: news
+    lang: zh-TW
+    published: "2026-02-25"
+    accessed: "2026-12-24"
+asOf: "2026-12-24"
+lastVerified: "2026-12-24"
+editorial: { status: fact-checked, author: writer-policy, checkedBy: checker-policy, checkedOn: "2026-12-24" }
