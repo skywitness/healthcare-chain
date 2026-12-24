@@ -1,0 +1,90 @@
+name: Illumina
+nameZh: 因美納
+aliases: [Illumina]
+website: https://www.illumina.com
+hq: { cityZh: 加州聖地牙哥, country: US }
+region: US
+founded: 1998
+ownership: listed
+listings:
+  - { exchange: NASDAQ, ticker: ILMN }
+primarySegment: research-tools
+segments: [research-tools, diagnostics-imaging]
+role: 製造基因定序儀和配套試劑，讓實驗室讀出 DNA 的序列
+summary: 因美納製造基因定序儀，也就是讀出 DNA 字母順序的機器，全球裝機約 2.1 萬台。儀器賣出去之後，實驗室要持續購買專用的試劑和耗材。2025 年營收 43.4 億美元，和前一年差不多。它一邊擴大到蛋白質檢測和 AI 資料庫，一邊處理在中國被限制銷售的問題。
+products:
+  - name: NovaSeq X
+    category: 基因定序儀
+    description: 高通量定序儀，用在大型研究計畫與臨床檢測。2026 年第三季營收成長，公司說主要來自臨床需求與這款機器的裝機。
+    src: q3-2026
+  - name: 定序試劑與流動槽
+    category: 耗材
+    description: 儀器要搭配對應的試劑套組與流動槽，做一批樣本就用掉一批。
+    src: kits
+  - name: TruSight Oncology Comprehensive
+    category: 體外診斷
+    description: 一次檢查數百個癌症相關基因的檢測套組，協助醫師判斷能不能用特定標靶藥，已獲美國 FDA 核准。
+    src: cms
+  - name: SomaScan、Illumina Protein Prep
+    category: 蛋白質檢測
+    description: 大量測量血液等樣本中的蛋白質。2026 年 1 月收購 SomaLogic 後納入產品線。
+    src: somalogic
+  - name: Billion Cell Atlas
+    category: 研究資料庫
+    description: 逐一改動細胞的基因並記錄反應，做成可以訓練 AI 的大型資料集，目標三年內累積 50 億個細胞的資料。
+    src: atlas
+facts:
+  - { label: 全球裝機量, value: 約 2.1 萬台, asOf: "2025", src: about, basis: company }
+  - { label: 員工人數, value: "約 8,600 人", asOf: "2025", src: about, basis: company }
+  - { label: 2025 年大中華區以外的營收, value: 41.0 億美元, asOf: "2025-12-28", src: fy2025, note: "比 2024 年增加 2%", basis: company }
+  - { label: 2026 年第三季營收, value: 11.29 億美元, asOf: "2026-09-27", src: q3-2026, note: "比前一年同季增加 4.2%", basis: company }
+financials:
+  currency: USD
+  fiscalYearNote: 2023 年與 2024 年 6 月 24 日以前的數字包含已分拆的癌症早篩公司 GRAIL。
+  years:
+    - { fy: FY2023, end: "2023-12-31", revenue: 4504.0, grossMargin: 60.9, rnd: 1354.0, src: sec-facts }
+    - { fy: FY2024, end: "2024-12-29", revenue: 4372.0, grossMargin: 65.4, rnd: 1169.0, src: sec-facts }
+    - { fy: FY2025, end: "2025-12-28", revenue: 4343.0, grossMargin: 66.1, rnd: 967.0, src: sec-facts }
+relationships:
+  - { company: eli-lilly, type: partner, note: 參與 Billion Cell Atlas，癌症檢測也用來搭配禮來的 Retevmo, src: atlas }
+  - { company: astrazeneca, type: partner, note: Billion Cell Atlas 的創始參與者, src: atlas }
+  - { company: merck-msd, type: partner, note: Billion Cell Atlas 的創始參與者, src: atlas }
+  - { company: thermo-fisher, type: competitor, note: 旗下 Ion Torrent 也是定序儀品牌 }
+story:
+  - heading: 定序儀怎麼讀出 DNA？
+    text: 它的做法叫「邊合成邊定序」。機器照著樣本的 DNA 重新拼一條新的，每加上一個字母就發出螢光，相機拍下來，就知道剛剛加的是哪一個。這個動作會同時在數量龐大的 DNA 片段上進行，再由軟體把片段接回完整的序列。基因資料是找藥物標靶、診斷遺傳病和挑選癌症用藥的起點。
+    src: [sbs]
+  - heading: 錢從哪裡來？
+    text: 定序儀是入口，後面跟著一連串會用完的東西。儀器要搭配對應的試劑套組與流動槽，所以已經裝在客戶端的約 2.1 萬台機器，就是它往後的生意基礎。2025 年營收 43.4 億美元，與前一年持平；扣掉大中華區後是 41.0 億美元，成長 2%。
+    src: [kits, about, fy2025]
+  - heading: 在中國發生了什麼事？
+    text: 中國商務部從 2025 年 3 月 4 日起禁止它把定序儀賣進中國，同年 11 月 10 日才解除。不過公司仍在中國的「不可靠實體清單」上，客戶要買儀器得先經政府同意。2025 年總營收 43.43 億美元，大中華區以外占 41.0 億，相減可知大中華區約 2.4 億美元，不到 6%。公司現在說明成長率時，會另外列出排除大中華區的數字。
+    src: [china, fy2025, q3-2026]
+  - heading: 最近在忙什麼？
+    text: 2026 年 1 月以 3.5 億美元現金買下蛋白質檢測公司 SomaLogic，另有最高 7,500 萬美元的績效款，想讓客戶在同一套系統裡同時看基因和蛋白質。11 月它獲選為新加坡國家級研究的定序服務商，預計涵蓋約 45 萬人，相當於每十位居民就有一位。12 月，它的癌症基因檢測又獲美國 FDA 擴大核准，用來找出適合禮來藥物 Retevmo 的病人。
+    src: [somalogic, singapore, retevmo]
+timeline:
+  - { date: "2024-06-24", title: 分拆癌症早篩公司 GRAIL, kind: deal, src: fy2025 }
+  - { date: "2025-03-04", title: 中國禁止其基因定序儀輸入, kind: policy, src: china }
+  - { date: "2025-11-10", title: 中國解除定序儀輸入禁令, detail: 公司仍在不可靠實體清單上，購買儀器需政府同意。, kind: policy, src: china }
+  - { date: "2026-01-13", title: 推出 Billion Cell Atlas，阿斯特捷利康、默沙東與禮來率先加入, kind: product, src: atlas }
+  - { date: "2026-01-30", title: 完成收購蛋白質檢測公司 SomaLogic, detail: "向 Standard BioTools 買下，3.5 億美元現金，另有最高 7,500 萬美元績效款與權利金。", kind: acquisition, src: somalogic }
+  - { date: "2026-10-29", title: "公布 2026 年第三季營收 11.29 億美元，年增 4.2%", kind: milestone, src: q3-2026 }
+  - { date: "2026-11-02", title: 獲選為新加坡 SG-INSIGHT 研究提供全基因體定序, detail: 預計約 45 萬人參與。, kind: deal, src: singapore }
+  - { date: "2026-12-02", title: 美國 FDA 核准癌症基因檢測作為 Retevmo 的伴隨診斷, detail: 用來找出帶有 RET 基因異常的甲狀腺癌病人。, kind: approval, src: retevmo }
+sources:
+  - { key: sec-facts, title: "Illumina, Inc.：年報 XBRL 數據（companyfacts）", publisher: 美國證券交易委員會（SEC）, url: "https://data.sec.gov/api/xbrl/companyfacts/CIK0001110803.json", type: filing, lang: en, accessed: "2026-12-24" }
+  - { key: about, title: "About Us", publisher: Illumina, url: "https://www.illumina.com/company/about-us.html", type: company-site, lang: en, accessed: "2026-12-24" }
+  - { key: sbs, title: "Sequencing by synthesis technology", publisher: Illumina, url: "https://www.illumina.com/science/technology/next-generation-sequencing/sequencing-technology.html", type: company-site, lang: en, accessed: "2026-12-24" }
+  - { key: kits, title: "Sequencing Reagents & Flow Cells", publisher: Illumina, url: "https://www.illumina.com/products/by-type/sequencing-kits/cluster-gen-sequencing-reagents.html", type: company-site, lang: en, accessed: "2026-12-24" }
+  - { key: fy2025, title: "Illumina Reports Financial Results for Fourth Quarter and Fiscal Year 2025", publisher: Illumina（PR Newswire）, url: "https://www.prnewswire.com/news-releases/illumina-reports-financial-results-for-fourth-quarter-and-fiscal-year-2025-302680728.html", type: press-release, lang: en, published: "2026-02-05", accessed: "2026-12-24" }
+  - { key: q3-2026, title: "Illumina Reports Financial Results for Third Quarter of Fiscal Year 2026", publisher: Illumina（PR Newswire）, url: "https://www.prnewswire.com/news-releases/illumina-reports-financial-results-for-third-quarter-of-fiscal-year-2026-302923969.html", type: press-release, lang: en, published: "2026-10-29", accessed: "2026-12-24" }
+  - { key: china, title: "Illumina responds to positive updates from Chinese Ministry of Commerce", publisher: Illumina, url: "https://www.illumina.com/company/news-center/press-releases/2025/97cd0e7b-b018-4ab8-beb0-0f538b164ae6.html", type: press-release, lang: en, published: "2025-11-05", accessed: "2026-12-24" }
+  - { key: somalogic, title: "Illumina Completes Acquisition of SomaLogic", publisher: Illumina（PR Newswire）, url: "https://www.prnewswire.com/news-releases/illumina-completes-acquisition-of-somalogic-302674789.html", type: press-release, lang: en, published: "2026-01-30", accessed: "2026-12-24" }
+  - { key: atlas, title: "Illumina Introduces Billion Cell Atlas to Accelerate AI and Drug Discovery", publisher: Illumina（PR Newswire）, url: "https://www.prnewswire.com/news-releases/illumina-introduces-billion-cell-atlas-to-accelerate-ai-and-drug-discovery-302659376.html", type: press-release, lang: en, published: "2026-01-13", accessed: "2026-12-24" }
+  - { key: cms, title: "Illumina Secures CMS Reimbursement for TruSight Oncology Comprehensive", publisher: Illumina（PR Newswire）, url: "https://www.prnewswire.com/news-releases/illumina-secures-cms-reimbursement-for-trusight-oncology-comprehensive-expanding-access-to-precision-oncology-302665065.html", type: press-release, lang: en, published: "2026-01-20", accessed: "2026-12-24" }
+  - { key: singapore, title: "Illumina Selected to Help Bring Precision Medicine into Everyday Healthcare in Singapore", publisher: Illumina（PR Newswire）, url: "https://www.prnewswire.com/news-releases/illumina-selected-to-help-bring-precision-medicine-into-everyday-healthcare-in-singapore-302927093.html", type: press-release, lang: en, published: "2026-11-02", accessed: "2026-12-24" }
+  - { key: retevmo, title: "Illumina Secures Expanded FDA Approval for TruSight Oncology Comprehensive as a Companion Diagnostic for Eli Lilly's Retevmo", publisher: Illumina（PR Newswire）, url: "https://www.prnewswire.com/news-releases/illumina-secures-expanded-fda-approval-for-trusight-oncology-comprehensive-as-a-companion-diagnostic-for-eli-lillys-retevmo-302954952.html", type: press-release, lang: en, published: "2026-12-02", accessed: "2026-12-24" }
+asOf: "2026-12-24"
+lastVerified: "2026-12-24"
+editorial: { status: fact-checked, author: writer-co-1, checkedBy: checker-co-1, checkedOn: "2026-12-24" }

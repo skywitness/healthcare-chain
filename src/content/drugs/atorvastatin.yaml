@@ -1,0 +1,143 @@
+inn: atorvastatin
+nameZh: atorvastatin
+brands:
+- name: Lipitor
+  nameZh: 立普妥
+modality: small-molecule
+target: HMG-CoA 還原酶
+tagline: 很常見的降膽固醇藥，也是看懂專利到期與學名藥的經典例子
+mechanism: 肝臟製造膽固醇時，需要一種叫 HMG-CoA 還原酶的酵素。atorvastatin 會擋住這個酵素，肝臟自己做的膽固醇變少，就會從血液裡多回收一些壞膽固醇（LDL），血液中的 LDL 因此下降。這一類藥統稱 statin。
+developers:
+- company: pfizer
+  name: 輝瑞
+  role: 過去的原廠；旗下的 Upjohn 在 2020 年和 Mylan 合併成 Viatris
+- name: Viatris
+  role: 目前美國 Lipitor 仿單標示的廠商
+- company: teva
+  name: 梯瓦
+  role: 2012 年取得美國學名藥核准的廠商之一
+diseases:
+- 高膽固醇血症
+- 預防心血管疾病
+approvals:
+- market: US
+  status: approved
+  date: '1996-12-17'
+  indication: 用於降低膽固醇，以及降低有風險的成人發生心肌梗塞與中風的機會。
+  src: fda-approval
+- market: EU
+  status: approved
+  date: '1996'
+  dateNote: 由會員國各自或相互承認核准，沒有單一的歐盟核准日
+  indication: 降低膽固醇；EMA 的委員會在 2006 年建議增加預防心血管事件
+  src: ema
+- market: JP
+  status: approved
+  date: '2000-03-10'
+  indication: 高膽固醇血症與家族性高膽固醇血症
+  src: pmda-lipitor
+- market: CN
+  status: approved
+  dateNote: 首次核准日查不到；現行說明書的核准日期是 2007-04-27
+  indication: 高膽固醇血症，以及降低冠心病等高風險者的心血管事件
+  src: viatris-cn
+- market: TW
+  status: approved
+  dateNote: 現有 81 張有效許可證（含複方），多數是學名藥；立普妥現行許可證的發證日 2025-04-01 不是首次核准日
+  indication: 高膽固醇血症等；降低特定高風險者的心血管事件
+  src: tfda
+trials:
+- name: ASCOT-LLA
+  phase: 隨機分組的大型預防試驗
+  enrolled: 10305
+  duration: 中位數 3.3 年
+  population: 有高血壓和多項風險因子、沒有心肌梗塞病史的人
+  comparator: 安慰劑，雙盲
+  result: 冠心病死亡或非致命心肌梗塞：用藥組 1.9%，安慰劑組 3.0%。相對風險少 36%，換成絕對差距約 1.1 個百分點。
+  src: label
+sideEffects:
+  common: 鼻咽炎、關節痛、腹瀉、四肢疼痛和泌尿道感染。
+  serious: 肌肉病變與橫紋肌溶解、免疫引起的肌肉壞死、肝功能異常，以及血糖上升。
+  src: label
+patent:
+  text: 美國第一個 atorvastatin 學名藥在 2011-11-30 核准，隔年 5 月又有多家同時核准。
+  src: fda-generics
+reimbursement:
+  taiwan: 健保給付 statin 類降血脂藥，條件看壞膽固醇數值和心血管風險。2026-09-01 起，健保放寬了 statin 類的給付條件。
+  src: mohw
+chainNotes:
+- 美國核准過 33 筆只含 atorvastatin 的學名藥申請，目前還在市面上的有 24 筆；另有 6 筆是複方。供應的廠商多，價格競爭就激烈。
+- 美國仿單現在標示的廠商是 Viatris，不再是當初的輝瑞。藥過了專利期，換到專做成熟產品的公司手上並不少見。
+glossary:
+- generic-drug
+- patent
+- patent-cliff
+- small-molecule
+sources:
+- key: label
+  title: openFDA：Lipitor 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LIPITOR%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+  note: Upjohn 與 Mylan 合併成 Viatris 的經過，見 Viatris 官網公司簡介
+- key: fda-approval
+  title: openFDA：Lipitor 核准紀錄（NDA020702）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA020702%22
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: fda-generics
+  title: openFDA：atorvastatin calcium 學名藥核准紀錄
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22ATORVASTATIN+CALCIUM%22+AND+application_number:ANDA*&limit=100
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: ema
+  title: Sortis (atorvastatin) - referral
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/referrals/sortis
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: pmda-lipitor
+  title: '再審査報告書：リピトール錠'
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/drugs_reexam/2010/P201000163/800126000_21200AMZ00158_A100_1.pdf
+  type: regulator
+  lang: ja
+  published: '2010-01-13'
+  accessed: '2026-12-24'
+- key: viatris-cn
+  title: '阿托伐他汀钙片说明书（立普妥）'
+  publisher: 暉致中國（Viatris）
+  url: https://viatris.cn/-/media/project/viatris-sites/product-document/01atorvastatincalciumtablets.pdf
+  type: company-site
+  lang: zh-CN
+  accessed: '2026-12-24'
+- key: mohw
+  title: '健保精進藥品給付 提升慢性病及罕見疾病治療照護'
+  publisher: 衛生福利部
+  url: https://www.mohw.gov.tw/cp-16-87716-1.html
+  type: government
+  lang: zh-TW
+  published: '2026-08-31'
+  accessed: '2026-12-24'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-24'
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-drugs
+  checkedBy: checker-drugs-a
+  checkedOn: '2026-12-24'

@@ -1,0 +1,199 @@
+---
+title: 原廠藥、學名藥與生物相似藥差在哪
+subtitle: 一種可以做得一樣，另一種只能做到很像
+description: 原廠藥、學名藥和生物相似藥的差別，在於能不能做出相同的分子、要拿什麼證據給主管機關看。用 atorvastatin 和 adalimumab 兩個例子，看專利到期後市場怎麼變。
+level: 1
+order: 5
+track: drug
+minutes: 7
+prerequisites:
+  - drug-types
+next:
+  - who-pays
+  - how-drugs-are-made
+segments:
+  - generics-biosimilars
+  - pharma
+glossary:
+  - generic-drug
+  - biosimilar
+  - active-ingredient
+  - patent
+  - data-exclusivity
+  - patent-cliff
+  - biologic
+keyTakeaways:
+  - 學名藥的有效成分和原廠藥相同，要證明進到血液的量和速度相當。
+  - 生物相似藥來自活細胞，只能做到高度相似，要交的比對資料也更多。
+  - 兩種都不必從頭重做大型試驗，所以開發成本比較低。
+  - 核准不等於馬上開賣，專利與保護期會影響上市時間。
+sources:
+  - key: fda-generic
+    title: "Generic Drug Facts"
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/generic-drugs/generic-drug-facts
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: fda-anda
+    title: "What Is the Approval Process for Generic Drugs?"
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/generic-drugs/what-approval-process-generic-drugs
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: fda-biosimilar
+    title: "Biosimilars Basics for Patients"
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/biosimilars/biosimilars-basics-patients
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: ema-generic
+    title: "Generic and hybrid medicines"
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/human-regulatory-overview/marketing-authorisation/generic-hybrid-medicines
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: eu-2649
+    title: "Directive (EU) 2026/2649 on the Union code relating to medicinal products for human use（第 83、84、221、222 條）"
+    publisher: 歐盟官方公報（EUR-Lex）
+    url: https://eur-lex.europa.eu/eli/dir/2026/2649/oj/eng
+    type: law
+    lang: en
+    published: "2026-12-03"
+    accessed: "2026-12-24"
+  - key: ema-biosimilar
+    title: "Biosimilar medicines: Overview"
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/human-regulatory-overview/biosimilar-medicines-overview
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: ema-reflection
+    title: "Reflection paper on a tailored clinical approach in biosimilar development"
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/scientific-guidelines/reflection-paper-tailored-clinical-approach-biosimilar-development
+    type: regulator
+    lang: en
+    published: "2026-03-27"
+    accessed: "2026-12-24"
+  - key: tw-registration
+    title: 藥品查驗登記審查準則
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030057
+    type: law
+    lang: zh-TW
+    accessed: "2026-12-24"
+  - key: tw-paa
+    title: 藥事法
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030001
+    type: law
+    lang: zh-TW
+    accessed: "2026-12-24"
+  - key: tw-nhi
+    title: 全民健康保險法
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060001
+    type: law
+    lang: zh-TW
+    accessed: "2026-12-24"
+  - key: openfda-lipitor
+    title: "openFDA：Lipitor 核准紀錄（NDA020702）"
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA020702%22
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: openfda-atorvastatin
+    title: "openFDA：atorvastatin calcium 學名藥核准紀錄"
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22ATORVASTATIN+CALCIUM%22+AND+application_number:ANDA*&limit=100
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: openfda-adalimumab
+    title: "openFDA：adalimumab 所有核准紀錄"
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22ADALIMUMAB%22&limit=50
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: openfda-amjevita
+    title: "openFDA：Amjevita 藥品目錄（NDC）登記的上市日期"
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/ndc.json?search=brand_name:Amjevita&limit=20
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: tfda-licences
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    accessed: "2026-12-24"
+asOf: "2026-12-24"
+lastVerified: "2026-12-24"
+editorial:
+  status: fact-checked
+  author: writer-learn-a
+  checkedBy: checker-learn-a
+  checkedOn: "2026-12-24"
+---
+
+## 一句話解釋
+
+原廠藥是第一個證明有效並上市的版本。學名藥用相同的有效成分，做出作用相同的藥；生物相似藥模仿的是活細胞做出來的藥，只能做到高度相似，不能說一模一樣。
+
+<Callout type="analogy" title="照食譜做餅乾，和用同一種葡萄釀酒">
+餅乾的食譜公開以後，另一家店用同樣的麵粉、糖和奶油，可以烤出同樣的餅乾，這像學名藥。釀酒就不同了。就算用同一種葡萄、同一套方法，每一桶還是有一點點差異，連原本的酒莊自己每年做出來的也不完全一樣，這像生物藥。所以第二家酒莊要拿出更多證據，證明喝起來沒有實質差別。
+</Callout>
+
+## 原廠藥：第一個把證據做齊的
+
+原廠要自己做完動物研究和三期臨床試驗，證明藥安全有效，過程請看<LearnLink id="idea-to-patient" />。為了讓公司願意投入，法律給它一段時間的保護，主要有兩種。
+
+第一種是<Term id="patent">專利</Term>，擋住別人賣同樣的藥。第二種是<Term id="data-exclusivity">資料專屬保護</Term>，限制別人引用原廠的試驗資料來申請。台灣《藥事法》規定，新成分新藥拿到許可證後三年內，別家公司沒有得到同意，不能引用它的資料申請；要滿五年之後，主管機關才能發許可證給後來的人。如果這個藥已經在國外上市，原廠要在三年內來台灣申請，才有這項保護。<Cite k="tw-paa" />歐盟的保護更長，學名藥通常要等原廠藥首次核准滿 10 或 11 年，才能上市。<Cite k="ema-generic" />歐盟在 2026 年 12 月公布了新法：2028 年 12 月 24 日起送件的新藥，基本保護改成 9 年，符合條件可以延長。<Cite k="eu-2649" />
+
+## 學名藥：同一個分子
+
+<Term id="generic-drug">學名藥</Term>在台灣法規的定義是：和國內已核准的藥品同成分、同劑型、同劑量、同療效的製劑。<Cite k="tw-registration" /><Term id="active-ingredient">有效成分</Term>必須相同；顏色、形狀、名稱和不具療效的成分可以不一樣。<Cite k="ema-generic" />
+
+它不用重做大型療效試驗，因為有效成分的安全和效果已經有人證明過。廠商要證明的是，藥進到血液裡的量相同，時間也差不多。<Cite k="fda-anda" />少了這筆研究費用，又有好幾家一起競爭，價格通常會下降。FDA 的說法是，在美國有一家學名藥加入時，價格可能降 30%；有五家競爭時，降幅接近 85%。<Cite k="fda-generic" />
+
+## 生物相似藥：很像，但不能說相同
+
+<Term id="biologic">生物藥</Term>來自活細胞或微生物，天生就有細微差異，連原廠自己的不同批次也是。<Cite k="fda-biosimilar" />所以別家公司做的版本叫<Term id="biosimilar">生物相似藥</Term>，EMA 明白表示它不算學名藥。<Cite k="ema-biosimilar" />
+
+廠商要拿自己的產品和原廠藥做完整比對，證明兩者高度相似，就算有細微差異，也不會影響安全、品質和療效。<Cite k="ema-biosimilar" />需要的資料比學名藥多得多。<Cite k="fda-biosimilar" />歐盟在 2006 年核准第一個生物相似藥，是最早建立這套制度的地區之一。<Cite k="ema-biosimilar" />
+
+<Compare left={{ title: "學名藥", items: ["對象：多半是化學合成的藥", "和原廠藥的關係：有效成分相同", "主要證據：進到血液的量和時間相當", "例子：atorvastatin"] }} right={{ title: "生物相似藥", items: ["對象：活細胞或微生物做的藥", "和原廠藥的關係：高度相似", "主要證據：完整比對，包括在人體內的濃度變化", "例子：adalimumab"] }} />
+
+## 兩個例子看時間差
+
+<DrugChip id="atorvastatin" />是降膽固醇的小分子藥，原廠品牌是立普妥。美國在 1996 年 12 月核准原廠藥，<Cite k="openfda-lipitor" />2011 年 11 月 30 日核准第一個學名藥，隔年 5 月 29 日同一天又核准了 4 件。到 2026 年 12 月，FDA 資料庫列出 33 件單獨含這個成分的學名藥核准案，另有 6 件是和其他成分合在一起的複方；其中有些已經停售。<Cite k="openfda-atorvastatin" />
+
+<DrugChip id="adalimumab" />是治療類風濕性關節炎等疾病的抗體，原廠品牌是 Humira。美國在 2002 年 12 月 31 日核准原廠藥，2016 年 9 月 23 日核准第一個生物相似藥。到 2026 年 12 月，資料庫裡一共有 10 個，最近一個在 2024 年 2 月核准。<Cite k="openfda-adalimumab" />核准的件數明顯比較少，一個可能的原因是生物藥的純化和製造比較複雜。<Cite k="fda-biosimilar" />
+
+台灣的情況也類似。在沒有註銷的許可證裡，含 atorvastatin 的錠劑有 64 張，來自 20 家公司，包含原廠和複方；adalimumab 除了原廠的 Humira，還有 5 個生物相似藥品牌。<Cite k="tfda-licences" />同一個藥的每種含量常常各有一張許可證，所以張數會比品牌數多。
+
+看這些日期時要記得，核准和開賣是兩件事。專利和保護期都會影響後來的產品什麼時候可以賣。<Cite k="fda-generic" />美國第一個核准的 adalimumab 生物相似藥 Amjevita 就是例子：它在 2016 年核准，美國藥品目錄登記的開賣日卻是 2023 年 1 月 31 日，中間隔了六年多。<Cite k="openfda-amjevita" />
+
+<DeepDive title="生物相似藥要做的試驗，正在變少">
+
+過去生物相似藥常要再做一個比較試驗，直接和原廠藥比療效。EMA 在 2026 年 3 月公布一份文件，說明隨著分析技術進步、審查經驗累積，這類比較療效的試驗在某些情況下可能不再需要。<Cite k="ema-reflection" />目標是減少所需的臨床資料，安全標準不變。
+
+如果這條路走得通，開發成本可能下降，願意加入的公司也可能變多。
+
+另一個常見的問題是能不能互換。EMA 認為，在歐盟核准的生物相似藥，從科學角度看可以和原廠藥互換；但藥局能不能自動替換，由各會員國自己決定。<Cite k="ema-biosimilar" />實際用藥要不要換，由醫師和病人討論。
+
+</DeepDive>
+
+## 和產業鏈的關係
+
+原廠藥專利到期後，營收可能快速下滑，產業裡叫<Term id="patent-cliff">專利懸崖</Term>。這對<SegmentChip id="pharma" />是壓力，對<SegmentChip id="generics-biosimilars" />是機會。<CompanyChip id="teva" />、<CompanyChip id="sandoz" />和台灣的<CompanyChip id="yungshin" />都在這個環節。往上游看，學名藥需要價格有競爭力的<SegmentChip id="api-materials" />，生物相似藥則需要會養細胞的<SegmentChip id="cdmo" />。
+
+付錢的人也很在意這件事。台灣《全民健康保險法》規定，藥品過了專利期的第一年起就要開始調降價格，並在五年內依市場交易情形調整到合理價格。<Cite k="tw-nhi" />所以一個藥的專利什麼時候到期，也會影響健保的藥費支出。誰付錢、怎麼決定價格，請接著看<LearnLink id="who-pays" />。

@@ -1,0 +1,144 @@
+---
+title: 臨床試驗一、二、三期在做什麼
+subtitle: 每一期問的問題不同，看新聞要先看是第幾期
+description: 一期看安全，二期看有沒有用，三期和現有做法比較。說明每一期找多少人、花多久、為什麼要隨機分組，以及為什麼一百個進入一期的開發案最後只有大約八個獲准。
+level: 1
+order: 4
+track: drug
+minutes: 7
+prerequisites:
+  - idea-to-patient
+next:
+  - read-trial-data
+  - read-drug-news
+  - generics-and-biosimilars
+segments:
+  - clinical-cro
+glossary:
+  - clinical-trial
+  - phase-1
+  - phase-2
+  - phase-3
+  - placebo
+  - control-group
+  - randomization
+  - double-blind
+  - endpoint
+  - cro
+plates:
+  - trial-funnel
+keyTakeaways:
+  - 一期看安全，二期看有沒有用，三期和安慰劑或現有治療比較。
+  - 進入一期的開發案約 8% 最後在美國獲准，二期是最難的一關。
+  - 沒有對照組，就很難分辨是藥的效果，還是病情自己變好。
+  - 看到「試驗成功」，先問是第幾期、多少人、跟誰比。
+sources:
+  - key: fda-step3
+    title: "Step 3: Clinical Research"
+    publisher: 美國 FDA
+    url: https://www.fda.gov/patients/drug-development-process/step-3-clinical-research
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: nci-phases
+    title: "How Do Clinical Trials Work?"
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/research/participate/clinical-trials/how-trials-work
+    type: government
+    lang: en
+    accessed: "2026-12-24"
+  - key: bio-2021
+    title: "Clinical Development Success Rates and Contributing Factors 2011–2020"
+    publisher: BIO、QLS Advisors、Informa
+    url: https://www.bio.org/files/0x0/f62156bc85/clinicaldevelopmentsuccessrates2011_2020.pdf
+    type: association
+    lang: en
+    published: "2021-02"
+    accessed: "2026-12-24"
+  - key: tw-gcp
+    title: 藥品優良臨床試驗作業準則
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030056
+    type: law
+    lang: zh-TW
+    accessed: "2026-12-24"
+  - key: ctgov-obesity
+    title: "ClinicalTrials.gov API：肥胖與第二型糖尿病 GLP-1 類三期試驗查詢"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/api/v2/studies
+    type: registry
+    lang: en
+    accessed: "2026-12-24"
+    note: 查詢條件與結果存於本站 src/data/trials/obesity-diabetes.json。
+asOf: "2026-12-24"
+lastVerified: "2026-12-24"
+editorial:
+  status: fact-checked
+  author: writer-learn-a
+  checkedBy: checker-learn-a
+  checkedOn: "2026-12-24"
+---
+
+## 一句話解釋
+
+臨床試驗分三期，是因為要回答三個不同的問題：一期問「安全嗎」，二期問「有沒有用」，三期問「比現在的做法好嗎」。每過一期，參加的人變多，留下來的藥變少；進入一期的開發案（一個藥用在一種疾病算一案），最後大約只有 8% 在美國獲准。<Cite k="bio-2021" />
+
+<Plate id="trial-funnel" />
+
+<Callout type="analogy" title="像測試一座新的吊橋">
+橋蓋好了，不會第一天就開放給所有人。先請幾個人走上去，慢慢加重量，看橋撐不撐得住，這是一期。接著讓真正要過河的人試走，看橋是不是真的通到對岸，這是二期。最後請更多人，一半走橋、一半搭原本的渡船，比較哪一種比較快、比較少人受傷，這是三期。橋沒垮，不代表它比渡船好，所以三個問題都要問。
+</Callout>
+
+## 一期：身體受得了嗎
+
+<Term id="phase-1">一期試驗</Term>通常找 20 到 100 人，為期數個月。參加的多半是健康的自願者；如果是抗癌藥，就直接找得了那種癌症的病人。研究人員會調整用量，觀察身體能承受多少、短期內有什麼副作用，以及藥在體內怎麼變化。<Cite k="fda-step3" />
+
+這一期的重點是安全。就算新聞說「一期看到初步療效」，那也只是線索，因為人太少，多半也沒有可以比較的對象。
+
+## 二期：真的有用嗎
+
+<Term id="phase-2">二期試驗</Term>找的是真正有這個病的人，最多數百位，時間從數個月到 2 年。FDA 說得很清楚：這樣的人數還不足以證明藥有好處，主要是用來收集更多安全資料，並且把三期的問題和方法設計好。<Cite k="fda-step3" />
+
+這也是最難的一關。2011 到 2020 年的統計裡，只有 28.9% 的開發案從二期走到三期，是所有關卡裡最低的。<Cite k="bio-2021" />在動物或少數人身上看起來有用的東西，換成更多病人後，常常站不住腳。
+
+## 三期：比現在的做法好嗎
+
+<Term id="phase-3">三期試驗</Term>找 300 到 3,000 位病人，進行 1 到 4 年。人多、時間長，比較容易看到少見或很久以後才出現的副作用，大部分的安全資料也來自這一期。<Cite k="fda-step3" />
+
+三期最重要的是「比較」。只看用藥的人有沒有變好並不夠，因為有些病本來就會自己好轉。所以要有<Term id="control-group">對照組</Term>，用的是<Term id="placebo">安慰劑</Term>或現有的標準治療。誰進哪一組通常由電腦隨機決定，叫<Term id="randomization">隨機分組</Term>，這樣看到的差別才比較可能來自藥，而不是兩組人本來就不同。<Cite k="nci-phases" />如果受試者和試驗人員都不知道誰拿到什麼，就叫<Term id="double-blind">雙盲</Term>。<Cite k="tw-gcp" />
+
+試驗開始前，還要先講好用什麼結果判斷成敗，這叫<Term id="endpoint">試驗終點</Term>。事後才挑好看的數字，說服力就弱得多。
+
+抗癌藥試驗很少只給安慰劑，多半是拿新藥和已核准的標準治療比；要用安慰劑，也會事先告訴參加的人。<Cite k="nci-phases" />
+
+## 為什麼最後只剩 8%
+
+<StatGrid title="走到下一關的比例" items={[{ label: "一期到二期", value: "52.0%" }, { label: "二期到三期", value: "28.9%" }, { label: "三期到送審", value: "57.8%" }, { label: "送審到核准", value: "90.6%" }]} caption="BIO、QLS、Informa，2011–2020 年，以美國核准計算" />
+
+把四個比例乘起來，就是 7.9%。<Cite k="bio-2021" />每一關看起來都有機會，連過四關就很難。
+
+停下來的原因也不全是藥沒用。報告說明，公司可能因為市場考量、法規不確定或內部資源調整而提早結束。<Cite k="bio-2021" />所以「試驗中止」四個字，還要再看公司給的理由。
+
+核准之後也沒有結束。藥上市後還可能做第四期試驗，在數千人身上繼續看安全和效果，<Cite k="fda-step3" />因為有些副作用要等很多人用過才會出現。
+
+<DeepDive title="同一關，為什麼查到的成功率不一樣？">
+
+FDA 的說明頁寫，一期約 70%、二期約 33%、三期約 25–30% 的藥會進到下一階段，<Cite k="fda-step3" />和上面的 52%、28.9%、57.8% 差很多。
+
+兩邊的算法不同。FDA 頁面沒有說明統計的年份和方法。BIO 的報告寫得比較清楚：它算的是「開發案」，同一個藥用在兩種疾病就算兩案；它也把生物相似藥和舊成分的新產品算進去。如果只看全新成分的藥（多半是小分子），從一期走到核准只有 5.7%。<Cite k="bio-2021" />
+
+所以引用成功率時，要一起寫出年份、資料範圍和計算單位。少了這些，兩個數字不能放在一起比。
+
+</DeepDive>
+
+## 誰在保護參加的人
+
+試驗是在活人身上做的，所以有規矩。台灣的規定是：沒有人體試驗委員會核准，不得進行藥品臨床試驗；試驗主持人要先取得受試者自願簽署的同意書；受試者可以不說理由，隨時退出。受試者的權利、安全和福祉，要放在科學和社會的利益之前。<Cite k="tw-gcp" />
+
+## 和產業鏈的關係
+
+試驗是新藥開發裡時間很長的一段，也養出一整個環節：<SegmentChip id="clinical-cro" />。藥廠可以把部分或全部試驗工作委託出去，接案的公司叫 <Term id="cro">CRO</Term>，台灣法規的正式名稱是「受託研究機構」。<Cite k="tw-gcp" />本站介紹的<CompanyChip id="iqvia" />和<CompanyChip id="icon" />就屬於這一類。
+
+試驗也需要醫院。以肥胖和第二型糖尿病為例，本站在 2026 年 12 月 24 日用 GLP-1 類藥物當關鍵字，查到 135 個進行中或準備開始的三期試驗，其中 13 個在台灣有試驗點。<Cite k="ctgov-obesity" />每一個試驗點都要有<SegmentChip id="providers" />的醫師和護理人員，試驗用的藥也要有人生產，有些會委託<SegmentChip id="cdmo" />。
+
+學會看期別之後，下一步是看懂結果，請讀<LearnLink id="read-trial-data" />。

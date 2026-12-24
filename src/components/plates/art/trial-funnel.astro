@@ -1,6 +1,6 @@
 ---
 /**
- * 臨床試驗漏斗: 100 candidates enter phase 1. Each row = a stage: who takes part (left) and how many of the 100 dots are
+ * 臨床試驗漏斗: 100 programs (one drug for one disease) enter phase 1. Each row = a stage: who takes part (left) and how many of the 100 dots are
  * still in play when it starts (right). 100 → 52 → 15 → 8.7 → 7.9 follow from the success rates in meta/trial-funnel.json.
  */
 interface Props {
@@ -51,7 +51,7 @@ const fill = (i: number, left: number) => Math.max(0, Math.min(1, left - i));
       ))
     }
   </ol>
-  <p class="tf__note">圓點代表 100 個進入一期的候選藥，實心的是走到這一站時還留下的。</p>
+  <p class="tf__note">圓點代表 100 個進入一期的開發案，實心的是走到這一站時還留下的。</p>
 </div>
 
 <style is:inline>

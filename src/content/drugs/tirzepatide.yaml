@@ -1,0 +1,156 @@
+inn: tirzepatide
+nameZh: tirzepatide
+brands:
+- name: Mounjaro
+  nameZh: 猛健樂
+- name: Zepbound
+  note: 美國與日本用於體重控制的商品名
+modality: peptide
+target: GIP 受體與 GLP-1 受體
+tagline: 同時啟動 GIP 和 GLP-1 兩種荷爾蒙受體的胜肽藥，用於糖尿病與體重控制
+mechanism: 身體在進食後會分泌 GIP 和 GLP-1 兩種荷爾蒙，參與調節血糖和食慾。tirzepatide 是一條胜肽，能同時啟動這兩種受體。它也接了一段脂肪酸，可以搭在血液的白蛋白上，停留時間因此變長。動物實驗顯示，它會作用在腦中和食慾有關的區域。
+developers:
+- company: eli-lilly
+  name: 禮來
+  role: 開發、生產與銷售
+diseases:
+- 第二型糖尿病
+- 體重控制
+- 肥胖者的睡眠呼吸中止症
+diseasePages:
+- obesity-diabetes
+approvals:
+- market: US
+  status: approved
+  date: '2022-05-13'
+  indication: 首次核准為第二型糖尿病（Mounjaro）。體重控制用的 Zepbound 在 2023-11-08 核准，之後增加肥胖成人的中重度睡眠呼吸中止症。Mounjaro 在 2026-08-27 又核准用於降低高風險糖尿病人的心血管事件。
+  src: fda-approval
+- market: EU
+  status: approved
+  date: '2022-09-15'
+  indication: 首次核准為第二型糖尿病（Mounjaro），目前同一商品名也可用於體重控制。
+  src: ema
+- market: JP
+  status: approved
+  date: '2022-09-26'
+  indication: 首次核准為第二型糖尿病（Mounjaro）。Zepbound 在 2024-12-27 核准用於肥胖症，2026-05-18 增加中重度睡眠呼吸中止症。
+  src: pmda-list
+- market: CN
+  status: approved
+  date: '2024-05'
+  indication: 成人第二型糖尿病的血糖控制。2025 年的說明書還包括體重控制，以及肥胖成人的中重度睡眠呼吸中止症。
+  src: nhsa
+- market: TW
+  status: approved
+  date: '2023-07-19'
+  indication: 第二型糖尿病的血糖控制；肥胖或過重且有相關共病者的體重控制。筆型製劑另可用於降低糖尿病合併心血管疾病者的心血管事件，以及肥胖者的睡眠呼吸中止症
+  src: tfda
+trials:
+- name: SURMOUNT-1
+  nct: NCT04184622
+  phase: 三期
+  enrolled: 2539
+  duration: 72 週
+  population: 體重過重或肥胖、沒有糖尿病的成人
+  comparator: 安慰劑，雙盲
+  result: 體重平均變化：低劑量組減少 16.0%，高劑量組減少 22.5%，安慰劑組減少 2.4%。
+  src: nct04184622
+- name: SURMOUNT-5
+  nct: NCT05822830
+  phase: 三期
+  enrolled: 751
+  duration: 72 週
+  population: 體重過重或肥胖、有相關健康問題但沒有糖尿病的成人
+  comparator: 司美格魯肽，沒有遮盲，雙方都知道用哪種藥
+  result: 體重平均變化：tirzepatide 組減少 20.2%，司美格魯肽組減少 13.7%。這是兩個藥直接比較的試驗，由 tirzepatide 的藥廠贊助。
+  src: nct05822830
+sideEffects:
+  common: 噁心、腹瀉、嘔吐、便秘、腹痛、消化不良、注射部位反應、疲倦、過敏反應和掉髮。
+  serious: 嚴重腸胃反應、急性胰臟炎、膽囊疾病、脫水引起的急性腎損傷和嚴重過敏。美國仿單在 2026 年 12 月加上少見視神經病變（NAION）的警語，這種病會讓一隻眼睛突然看不清楚，目前還沒有確定是不是藥物造成的。仿單另有加框警語：大鼠實驗中看到甲狀腺 C 細胞腫瘤，對人的影響還不清楚。
+  src: label
+reimbursement:
+  taiwan: 2026 年 1 月的健保品項表沒有猛健樂，本站也沒有查到之後納入給付的公告。
+  src: nhi
+chainNotes:
+- 同一個成分在美國用兩個商品名分開賣：糖尿病叫 Mounjaro，體重控制叫 Zepbound。歐盟則共用 Mounjaro 一個名字。看新聞或營收時，要先分清楚講的是哪一個。
+- SURMOUNT-5 的對照組是對手的藥，不是安慰劑。這種試驗能直接比較兩個藥，但出錢的是其中一家藥廠，讀結果時要把這點算進去。
+glossary:
+- glp-1
+- peptide
+- control-group
+- double-blind
+sources:
+- key: label
+  title: openFDA：Zepbound 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ZEPBOUND%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: fda-approval
+  title: openFDA：tirzepatide 所有核准紀錄
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22TIRZEPATIDE%22&limit=50
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: ema
+  title: Mounjaro | European Medicines Agency
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: nct04184622
+  title: SURMOUNT-1（NCT04184622）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT04184622
+  type: registry
+  lang: en
+  accessed: '2026-12-24'
+- key: nct05822830
+  title: SURMOUNT-5（NCT05822830）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT05822830
+  type: registry
+  lang: en
+  accessed: '2026-12-24'
+- key: pmda-list
+  title: 'List of Approved Drugs, April 2004 to June 2026'
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/files/000283995.pdf
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: nhsa
+  title: '2025年国家医保药品目录调整申报材料（公示版）：替尔泊肽注射液'
+  publisher: 中國國家醫療保障局
+  url: https://www.nhsa.gov.cn/attach/Ypsn2025/YPSW202500036/YPSW202500036.pdf
+  type: government
+  lang: zh-CN
+  published: '2025'
+  accessed: '2026-12-24'
+- key: nhi
+  title: '全民健康保險藥物給付項目及支付標準（附件二品項表、附件六給付規定）'
+  publisher: 全國法規資料庫
+  url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060035
+  type: law
+  lang: zh-TW
+  published: '2026-08-24'
+  accessed: '2026-12-24'
+  note: '附件二與附件六是 2026 年 1 月的公告內容'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-24'
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-drugs
+  checkedBy: checker-drugs-a
+  checkedOn: '2026-12-24'

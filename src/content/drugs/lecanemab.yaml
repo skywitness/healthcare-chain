@@ -1,0 +1,132 @@
+inn: lecanemab
+nameZh: lecanemab
+brands:
+- name: Leqembi
+  nameZh: 樂意保
+- name: Leqembi Iqlik
+  note: 皮下注射劑型
+modality: antibody
+target: 類澱粉蛋白 β
+tagline: 清除腦中類澱粉蛋白的抗體，用於早期阿茲海默症，效果與風險都要看清楚
+mechanism: 阿茲海默症病人的腦中會堆積一種叫類澱粉蛋白 β 的蛋白質，形成斑塊。lecanemab 會抓住聚集的類澱粉蛋白，幫助身體清除。它不能讓已經受損的腦細胞恢復，試驗看到的是退化速度變慢。
+developers:
+- name: 衛采（Eisai）
+  role: 開發與銷售
+- name: 百健
+  role: 共同開發
+diseases:
+- 早期阿茲海默症
+approvals:
+- market: US
+  status: approved
+  date: '2023-01-06'
+  dateNote: 加速核准；2023-07-06 轉為完全核准
+  indication: 用於阿茲海默症，限輕度認知障礙或輕度失智階段開始使用。皮下注射劑型在 2025-08-29 核准，先用於後續的維持治療，2026-07-13 起也可以從治療一開始就用。
+  src: fda-approval
+- market: EU
+  status: approved
+  date: '2025-04-15'
+  indication: 用於早期阿茲海默症，限沒有或只有一個 ApoE4 基因的人，因為有兩個 ApoE4 的人副作用風險較高。
+  src: ema
+- market: JP
+  status: approved
+  date: '2023-09-25'
+  indication: 延緩阿茲海默症引起的輕度認知障礙與輕度失智的惡化
+  src: pmda-list
+- market: CN
+  status: approved
+  date: '2024-01-09'
+  dateNote: 公司公布日
+  indication: 阿茲海默症引起的輕度認知障礙與輕度失智
+  src: eisai-cn
+- market: TW
+  status: approved
+  date: '2025-02-17'
+  indication: 早期阿茲海默症；限沒有或只有一個 ApoE ε4 基因的病人
+  src: tfda
+trials:
+- name: Clarity AD
+  nct: NCT03887455
+  phase: 三期
+  enrolled: 1795
+  duration: 18 個月
+  population: 腦中有類澱粉蛋白的輕度認知障礙或輕度失智病人
+  comparator: 安慰劑，雙盲
+  result: 兩組的症狀都變差。用 0 到 18 分的量表評估，用藥組比安慰劑組少惡化 0.45 分，約少 27%。量表分數的差距，不等於病人或家屬感受得到的差別。有兩個 ApoE4 基因的人約占 15%，探索性分析中，他們在這項主要指標上看不到效果。
+  src: label
+sideEffects:
+  common: 輸注反應、腦部微小出血或水腫的影像變化（ARIA），以及頭痛。皮下注射也會有注射相關反應。
+  serious: 美國仿單有加框警語：ARIA 可能嚴重甚至致命。試驗中用藥組有 21% 出現影像變化，安慰劑組為 9%；直徑超過 1 公分的腦出血分別為 0.7% 與 0.1%。
+  src: label
+reimbursement:
+  taiwan: 2026 年 1 月的健保品項表沒有樂意保，本站也沒有查到之後納入給付的公告。
+  src: nhi
+chainNotes:
+- 用藥前要確認腦中有類澱粉蛋白，治療期間還要多次做 MRI。這個藥要用得起來，影像設備、判讀人力和醫院流程都要跟上。
+- 美國和歐盟核准的對象不同：歐盟和台灣都排除有兩個 ApoE4 基因的人；美國沒有排除，但在加框警語中提醒他們的風險較高。同一份試驗資料，各國主管機關的判斷可以不一樣。
+glossary:
+- monoclonal-antibody
+- ct-mri
+- endpoint
+- side-effect
+sources:
+- key: label
+  title: openFDA：Leqembi 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LEQEMBI%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: fda-approval
+  title: openFDA：lecanemab 所有核准紀錄
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22LECANEMAB-IRMB%22&limit=50
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: ema
+  title: Leqembi | European Medicines Agency
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/leqembi
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: pmda-list
+  title: 'List of Approved Drugs, April 2004 to June 2026'
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/files/000283995.pdf
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: eisai-cn
+  title: '“LEQEMBI” (Lecanemab) Approved for the Treatment of Alzheimer’s Disease in China'
+  publisher: 衛采（Eisai）
+  url: https://www.eisai.com/news/2024/news202403.html
+  type: press-release
+  lang: en
+  published: '2024-01-09'
+  accessed: '2026-12-24'
+- key: nhi
+  title: '全民健康保險藥物給付項目及支付標準（附件二品項表、附件六給付規定）'
+  publisher: 全國法規資料庫
+  url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060035
+  type: law
+  lang: zh-TW
+  published: '2026-08-24'
+  accessed: '2026-12-24'
+  note: '附件二與附件六是 2026 年 1 月的公告內容'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-24'
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-drugs
+  checkedBy: checker-drugs-a
+  checkedOn: '2026-12-24'

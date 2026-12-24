@@ -1,0 +1,154 @@
+inn: insulin glargine
+nameZh: 甘精胰島素
+brands:
+- name: Lantus
+  nameZh: 蘭德仕
+- name: Toujeo
+  nameZh: 糖德仕
+- name: Semglee
+  note: 生物相似藥
+  nameZh: 喜穩胰
+- name: Rezvoglar
+  note: 生物相似藥
+modality: protein
+target: 胰島素受體
+tagline: 作用時間長的胰島素類似物，也是生物相似藥競爭的代表例子
+mechanism: 胰島素讓肌肉和脂肪吸收血糖，並讓肝臟少製造葡萄糖。甘精胰島素改動了人類胰島素的幾個胺基酸，讓它注射後慢慢釋放，提供比較平穩的基礎胰島素。它用大腸桿菌生產，屬於蛋白質藥物，吃下去會被消化掉，所以要用注射。
+developers:
+- name: 賽諾菲
+  role: 原廠，開發與銷售 Lantus、Toujeo
+- company: eli-lilly
+  name: 禮來
+  role: 銷售生物相似藥 Rezvoglar 與 Abasaglar
+- name: Mylan
+  role: 美國生物相似藥 Semglee 的申請人；台灣的喜穩胰由 Biocon 製造
+- company: sandoz
+  name: 山德士
+  role: 歐盟生物相似藥 Ondibta
+diseases:
+- 第一型糖尿病
+- 第二型糖尿病
+diseasePages:
+- obesity-diabetes
+approvals:
+- market: US
+  status: approved
+  date: '2000-04-20'
+  indication: 用於改善成人與兒童糖尿病患者的血糖控制。
+  src: fda-approval
+- market: EU
+  status: approved
+  date: '2000-06-09'
+  indication: 用於成人、青少年與兒童糖尿病。
+  src: ema-list
+- market: JP
+  status: approved
+  date: '2003-10-16'
+  indication: 需要用胰島素治療的糖尿病
+  src: pmda-lantus
+- market: CN
+  status: approved
+  dateNote: 賽諾菲的健保申報資料寫 2004 年上市，沒有寫核准日
+  indication: 糖尿病
+  src: nhsa
+- market: TW
+  status: approved
+  date: '2002-09-20'
+  indication: 糖尿病
+  src: tfda
+trials:
+- name: ORIGIN
+  nct: NCT00069784
+  phase: 三期
+  enrolled: 12537
+  duration: 中位數 6.2 年
+  population: 血糖偏高或糖尿病早期、心血管風險較高的人
+  comparator: 一般照護，沒有遮盲
+  result: 心血管死亡、心肌梗塞或中風：甘精胰島素組 6,264 人中有 1,041 人，一般照護組 6,273 人中有 1,013 人，兩組沒有顯著差別（風險比 1.02）。試驗想知道早點使用基礎胰島素能不能減少心血管事件，結果沒有減少，也沒有增加。
+  src: nct00069784
+sideEffects:
+  common: 低血糖、注射部位反應、皮下脂肪變化、皮疹、水腫和體重增加。
+  serious: 嚴重低血糖和低血鉀可能危及生命，也可能發生嚴重過敏。拿錯不同種類的胰島素，也曾造成低血糖。
+  src: label
+patent:
+  text: 美國在 2021-07-28 核准 Semglee 為甘精胰島素的生物相似藥，之後又核准了 Rezvoglar（2021-12-17）和 Langlara（2026-04-29）。
+  src: fda-approval
+reimbursement:
+  taiwan: 健保給付蘭德仕和糖德仕，用於糖尿病。2026 年 1 月的健保品項表沒有生物相似藥喜穩胰。
+  src: nhi
+chainNotes:
+- 同一個成分有原廠藥和多個生物相似藥並存，可以看到生物藥在保護到期後怎麼被競爭。
+- 歐盟比美國早，2014-09-09 就核准了禮來的 Abasaglar；到 2026 年仍有新的加入，山德士的 Ondibta 在 2026-01-09 取得許可。
+glossary:
+- biosimilar
+- biologic
+- protein
+sources:
+- key: label
+  title: openFDA：Lantus 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LANTUS%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: fda-approval
+  title: openFDA：insulin glargine 所有核准紀錄
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22INSULIN+GLARGINE%22&limit=50
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: ema-list
+  title: 'Medicines output: all human medicines (JSON)'
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: nct00069784
+  title: ORIGIN（NCT00069784）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT00069784
+  type: registry
+  lang: en
+  accessed: '2026-12-24'
+- key: pmda-lantus
+  title: '再審査報告書：ランタス注'
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/drugs_reexam/2014/P201400105/78006900_22000AMX00029_A100_1.pdf
+  type: regulator
+  lang: ja
+  published: '2014-05-19'
+  accessed: '2026-12-24'
+- key: nhsa
+  title: '2023年国家医保药品目录调整申报材料（公示版）：甘精胰岛素利司那肽注射液（Ⅰ）'
+  publisher: 中國國家醫療保障局
+  url: https://www.nhsa.gov.cn/attach/Ypsn2023/YPSW202300413/YPSW202300413-W1.pdf
+  type: government
+  lang: zh-CN
+  published: '2023'
+  accessed: '2026-12-24'
+- key: nhi
+  title: '全民健康保險藥物給付項目及支付標準（附件二品項表、附件六給付規定）'
+  publisher: 全國法規資料庫
+  url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060035
+  type: law
+  lang: zh-TW
+  published: '2026-08-24'
+  accessed: '2026-12-24'
+  note: '附件二與附件六是 2026 年 1 月的公告內容'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-24'
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-drugs
+  checkedBy: checker-drugs-a
+  checkedOn: '2026-12-24'

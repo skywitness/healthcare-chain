@@ -1,0 +1,271 @@
+---
+title: 小分子、抗體、胜肽、細胞與基因治療：藥有哪些種類
+subtitle: 藥的大小，決定怎麼做、怎麼用、誰來做
+description: 用大小和做法把常見的藥分成小分子、胜肽、抗體、RNA 與基因治療、細胞治療，說明各類怎麼生產、為什麼有的能吃有的只能打針，以及它們對應到產業鏈的哪些環節。
+level: 1
+order: 3
+track: drug
+minutes: 7
+prerequisites:
+  - idea-to-patient
+next:
+  - trial-phases
+  - generics-and-biosimilars
+  - how-drugs-are-made
+segments:
+  - drug-discovery
+  - cdmo
+glossary:
+  - small-molecule
+  - peptide
+  - glp-1
+  - monoclonal-antibody
+  - biologic
+  - adc
+  - rna-drug
+  - gene-therapy
+  - cell-therapy
+  - api
+plates:
+  - drug-sizes
+keyTakeaways:
+  - 藥的種類主要看大小和做法：小的用化學合成，大的靠活細胞生產。
+  - 一個抗體分子的重量，大約是阿斯匹靈的 800 倍。
+  - 胜肽和蛋白質在胃腸裡容易被分解，所以多半用注射，但也有例外。
+  - 細胞治療常用病人自己的細胞做，一批只給一個人。
+sources:
+  - key: label-aspirin
+    title: "openFDA：Carisoprodol, Aspirin and Codeine Phosphate Tablets 美國仿單（成分描述）"
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=id:%2265b0015f-fac6-4e6a-99f2-d5a326a9e81c%22
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: label-wegovy
+    title: "openFDA：Wegovy（semaglutide）美國仿單"
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22WEGOVY%22&limit=1
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: label-keytruda
+    title: "openFDA：Keytruda（pembrolizumab）美國仿單"
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.application_number:%22BLA125514%22&limit=2
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: label-leqvio
+    title: "openFDA：Leqvio（inclisiran）美國仿單"
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LEQVIO%22&limit=1
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: fda-biologics
+    title: "What Are \"Biologics\" Questions and Answers"
+    publisher: 美國 FDA
+    url: https://www.fda.gov/about-fda/center-biologics-evaluation-and-research-cber/what-are-biologics-questions-and-answers
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: oral-glp1
+    title: "Oral Treatment of Obesity by GLP-1 and Its Analogs"
+    publisher: Pharmaceutics
+    url: https://www.mdpi.com/1999-4923/17/12/1596
+    type: paper
+    lang: en
+    published: "2025"
+    accessed: "2026-12-24"
+  - key: openfda-foundayo
+    title: "openFDA：Foundayo（orforglipron）核准紀錄（NDA220934）"
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA220934%22
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: tfda-licences
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    accessed: "2026-12-24"
+  - key: label-foundayo
+    title: "openFDA：Foundayo（orforglipron）美國仿單"
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22FOUNDAYO%22&limit=1
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: label-zolgensma
+    title: "openFDA：Zolgensma（onasemnogene abeparvovec）美國仿單"
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ZOLGENSMA%22&limit=1
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: pdb-aspirin
+    title: "AIN（阿斯匹靈）分子理想座標檔"
+    publisher: RCSB Protein Data Bank
+    url: https://files.rcsb.org/ligands/download/AIN_ideal.sdf
+    type: dataset
+    lang: en
+    accessed: "2026-12-24"
+    note: 依座標計算，相距最遠的兩個原子約 0.8 奈米。
+  - key: pdb-semaglutide
+    title: "7KI0：司美格魯肽與 GLP-1 受體的立體結構"
+    publisher: RCSB Protein Data Bank
+    url: https://files.rcsb.org/download/7KI0.pdb
+    type: dataset
+    lang: en
+    accessed: "2026-12-24"
+    note: 依座標計算，結構中的胜肽鏈最長約 4.6 奈米。
+  - key: igg-size
+    title: "Nanoparticle Targeting with Antibodies in the Central Nervous System"
+    publisher: BME Frontiers
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10085254/
+    type: paper
+    lang: en
+    published: "2023"
+    accessed: "2026-12-24"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文。
+  - key: aav-size
+    title: "Trends in the Engineering of Adeno-Associated Virus (AAV) for Precision Gene Delivery to the Central Nervous System (CNS)"
+    publisher: International Journal of Molecular Sciences
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13362290/
+    type: paper
+    lang: en
+    published: "2026"
+    accessed: "2026-12-24"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文。
+  - key: lnp-size
+    title: "From Bench to the Clinic: The Path to Translation of Nanotechnology-Enabled mRNA SARS-CoV-2 Vaccines"
+    publisher: Nano-Micro Letters
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8722410/
+    type: paper
+    lang: en
+    published: "2022"
+    accessed: "2026-12-24"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文。
+  - key: tcell-size
+    title: "Activation effects on the physical characteristics of T lymphocytes"
+    publisher: Frontiers in Bioengineering and Biotechnology
+    url: https://www.frontiersin.org/articles/10.3389/fbioe.2023.1175570/full
+    type: paper
+    lang: en
+    published: "2023"
+    accessed: "2026-12-24"
+  - key: medline-mrna
+    title: "What are mRNA vaccines and how do they work?"
+    publisher: MedlinePlus（美國國家醫學圖書館）
+    url: https://medlineplus.gov/genetics/understanding/therapy/mrnavaccines/
+    type: government
+    lang: en
+    accessed: "2026-12-24"
+  - key: fda-gene
+    title: "What is Gene Therapy?"
+    publisher: 美國 FDA
+    url: https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/what-gene-therapy
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: nci-cart
+    title: "CAR T Cells: Engineering Patients’ Immune Cells to Treat Their Cancers"
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/about-cancer/treatment/research/car-t-cells
+    type: government
+    lang: en
+    accessed: "2026-12-24"
+  - key: bio-2021
+    title: "Clinical Development Success Rates and Contributing Factors 2011–2020"
+    publisher: BIO、QLS Advisors、Informa
+    url: https://www.bio.org/files/0x0/f62156bc85/clinicaldevelopmentsuccessrates2011_2020.pdf
+    type: association
+    lang: en
+    published: "2021-02"
+    accessed: "2026-12-24"
+  - key: bachem
+    title: "Peptide & Oligo Manufacturer & CDMO | Bachem"
+    publisher: Bachem
+    url: https://www.bachem.com/
+    type: company-site
+    lang: en
+    accessed: "2026-12-24"
+  - key: samsung-bio
+    title: "Samsung Biologics | Global CDMO for End-to-End Biopharma Services"
+    publisher: Samsung Biologics
+    url: https://samsungbiologics.com/
+    type: company-site
+    lang: en
+    accessed: "2026-12-24"
+asOf: "2026-12-24"
+lastVerified: "2026-12-24"
+editorial:
+  status: fact-checked
+  author: writer-learn-a
+  checkedBy: checker-learn-a
+  checkedOn: "2026-12-24"
+---
+
+## 一句話解釋
+
+藥可以依大小和做法分成幾類：小分子用化學合成，胜肽和抗體是較大的分子，RNA 與基因治療送的是「指令」，細胞治療則直接把活細胞當成藥。愈大的藥通常愈難做，也愈難做成吃的。
+
+<Plate id="drug-sizes" />
+
+<Callout type="analogy" title="如果阿斯匹靈是一顆 1 公克的豆子">
+把每個分子都放大同樣的倍數，讓一個阿斯匹靈分子變成 1 公克的豆子。這時候，一個司美格魯肽分子大約重 23 公克，像幾枚硬幣；一個抗體分子大約重 830 公克，像一顆柚子。豆子可以照食譜大量做，柚子只能等樹長出來，每一顆還會有一點點不同。藥的製造也是這樣。
+</Callout>
+
+這個比喻是用分子量換算的：阿斯匹靈約 180，<Cite k="label-aspirin" />司美格魯肽約 4,114，<Cite k="label-wegovy" />抗體藥帕博利珠單抗約 149,000。<Cite k="label-keytruda" />
+
+## 小分子：照著化學步驟做出來
+
+<Term id="small-molecule">小分子藥</Term>是最傳統的一類，例如降膽固醇的<DrugChip id="atorvastatin" />。它們多半用化學合成，結構也清楚。<Cite k="fda-biologics" />體積小，比較容易穿過腸壁，所以常能做成藥錠。專利到期後，別家公司也比較容易做出同一個分子。
+
+## 胜肽與抗體：從小串珠到大蛋白質
+
+<Term id="peptide">胜肽</Term>是一小串胺基酸，可以看成很短的蛋白質。近年最有名的是 <Term id="glp-1">GLP-1</Term> 類藥物，例如<DrugChip id="semaglutide" />。胜肽進到胃腸後，會碰到胃酸和消化酵素而被分解，也不容易穿過腸壁，所以大多數胜肽藥還是用注射。<Cite k="oral-glp1" />
+
+例外也有。司美格魯肽有藥錠版本，配方裡加了幫助吸收的成分。<Cite k="oral-glp1" />另一條路是改用小分子去作用在同一個標靶：美國在 2026 年 4 月核准了<DrugChip id="orforglipron" />藥錠，<Cite k="openfda-foundayo" />它同樣作用在 GLP-1 受體，也就是細胞上接收 GLP-1 訊號的開關，<Cite k="label-foundayo" />但它是小分子，不是胜肽。<Cite k="oral-glp1" />台灣目前還沒有它的許可證。<Cite k="tfda-licences" />
+
+<Term id="monoclonal-antibody">單株抗體</Term>大得多，名字常以 -mab 結尾。以<DrugChip id="pembrolizumab" />為例，它是在中國倉鼠卵巢細胞（簡稱 CHO 細胞）裡生產的。<Cite k="label-keytruda" />這類由生物來源製造的藥統稱<Term id="biologic">生物藥</Term>，成分複雜，怕熱，也容易被微生物汙染，所以從最前面的步驟就要維持無菌。<Cite k="fda-biologics" />如果在抗體上再接一段會殺死細胞的藥，就成了 <Term id="adc">ADC</Term>，例如<DrugChip id="trastuzumab-deruxtecan" />。
+
+## RNA 與基因治療：送指令進細胞
+
+前面幾類藥，是把做好的分子送進身體。這一類送的是指令，讓細胞自己去做，或叫它別做。
+
+<Term id="rna-drug">RNA 藥物</Term>裡，mRNA 疫苗送進一段製造蛋白質的說明書，細胞用完很快就會把它分解，不會改變人的 DNA。<Cite k="medline-mrna" />它通常包在油脂做成的小球裡送進去，這種小球叫脂質奈米粒。<Cite k="lnp-size" />siRNA 則相反，會讓特定的蛋白質變少，例如<DrugChip id="inclisiran" />。<Cite k="label-leqvio" />
+
+<Term id="gene-therapy">基因治療</Term>常借用病毒當運送工具。病毒本來就會把遺傳物質送進細胞，科學家先拿掉它致病的能力，再裝進要送的基因。<Cite k="fda-gene" /><DrugChip id="onasemnogene-abeparvovec" />就是用一種叫 AAV 的病毒外殼來送。<Cite k="label-zolgensma" />
+
+## 細胞治療：把活細胞當成藥
+
+<Term id="cell-therapy">細胞治療</Term>最有名的是 CAR-T，例如<DrugChip id="tisagenlecleucel" />。做法是先抽病人的血，分出 T 細胞，送到工廠改造，讓它認得癌細胞，再養到幾億個，最後輸回同一位病人身上。整個過程目前大約要 3 到 5 週，也可能帶來嚴重的副作用。<Cite k="nci-cart" />因為每一批只給一個人，很難像藥錠那樣靠大量生產壓低成本。
+
+## 五類放在一起看
+
+| 種類 | 大概多大 | 怎麼做 | 怎麼進到身體 |
+|---|---|---|---|
+| 小分子 | 阿斯匹靈不到 1 奈米<Cite k="pdb-aspirin" /> | 化學合成 | 口服 |
+| 胜肽 | 司美格魯肽接上受體時約 4–5 奈米長<Cite k="pdb-semaglutide" /> | 化學合成，或用酵母菌生產<Cite k="label-wegovy" /> | 多半注射 |
+| 抗體 | 最長約 14.5 奈米<Cite k="igg-size" /> | 活細胞生產 | 注射 |
+| 基因與 RNA 的載體 | AAV 約 25 奈米<Cite k="aav-size" />，脂質奈米粒約 80–100 奈米<Cite k="lnp-size" /> | 先做出基因或 RNA，再裝進載體 | 注射 |
+| T 細胞 | 直徑約 7 微米，活化後約 10 微米（依體積換算）<Cite k="tcell-size" /> | 取自病人，改造後培養 | 靜脈輸注 |
+
+1 奈米是十億分之一公尺，1 微米等於 1,000 奈米。所以一個 T 細胞的直徑，大約是阿斯匹靈分子的一萬倍。
+
+<DeepDive title="愈複雜的藥，愈容易失敗嗎？">
+
+直覺會說是，但過去的統計不支持。一份涵蓋 2011 到 2020 年的報告，計算各類藥的開發案從一期走到美國核准的機率（一個藥用在一種疾病算一案）：小分子是 7.5%，單株抗體是 12.1%，CAR-T 是 17.3%。<Cite k="bio-2021" />
+
+讀這組數字要小心。開發案每進到下一期，或在某一期停下來，就記成一筆紀錄；CAR-T 只有 67 筆，小分子則有 7,171 筆，樣本差很多。<Cite k="bio-2021" />各類藥瞄準的疾病也不一樣，所以高一點或低一點，不能直接說是哪一類技術比較好。
+
+</DeepDive>
+
+## 和產業鏈的關係
+
+藥的種類，決定了哪些公司有生意。小分子需要化學工廠，對應<SegmentChip id="api-materials" />，這一環做的有效成分叫<Term id="api">原料藥</Term>。胜肽需要專門的合成與純化能力，例如<CompanyChip id="bachem" />就以胜肽和寡核苷酸（很短的 RNA 或 DNA 片段）的原料藥為主。<Cite k="bachem" />抗體需要養細胞的大型生物反應器，許多公司會交給<SegmentChip id="cdmo" />，例如<CompanyChip id="samsung-biologics" />。<Cite k="samsung-bio" />細胞治療則把醫院也拉進製造流程，因為起點和終點都是病人。
+
+種類也影響最前面的<SegmentChip id="drug-discovery" />：同一個標靶，可以選擇用小分子、胜肽或抗體去攻。工廠裡實際怎麼做，請看<LearnLink id="how-drugs-are-made" />。

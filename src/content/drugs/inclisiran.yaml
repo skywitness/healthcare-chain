@@ -1,0 +1,156 @@
+inn: inclisiran
+nameZh: inclisiran
+brands:
+- name: Leqvio
+  nameZh: 樂脂益
+modality: rna
+target: PCSK9 的 mRNA
+tagline: 用 siRNA 讓肝臟少做一種蛋白質，藉此降低壞膽固醇
+mechanism: 肝細胞表面有回收壞膽固醇（LDL）的受體，PCSK9 這種蛋白質會讓受體變少。inclisiran 是一小段 RNA，進入肝細胞後會讓細胞把製造 PCSK9 的指令（mRNA）分解掉。PCSK9 變少，受體留得久，血液中的 LDL 就會下降。分子上接了一種糖，讓它主要被肝細胞吸收。
+developers:
+- company: novartis
+  name: 諾華
+  role: 開發與銷售，擁有全球權利
+- company: alnylam
+  name: Alnylam
+  role: 把這個藥授權給諾華的 RNA 藥物公司
+diseases:
+- 高膽固醇血症
+approvals:
+- market: US
+  status: approved
+  date: '2021-12-22'
+  indication: 搭配飲食與運動，用於降低成人高膽固醇血症，以及 12 歲以上家族性高膽固醇血症患者的 LDL。
+  src: fda-approval
+- market: EU
+  status: approved
+  date: '2020-12-09'
+  indication: 用於成人原發性高膽固醇血症或混合型血脂異常。
+  src: ema
+- market: JP
+  status: approved
+  date: '2023-09-25'
+  indication: 家族性高膽固醇血症與高膽固醇血症，限心血管風險高，而且 statin 效果不夠或不適合用 statin 的人
+  src: pmda-list
+- market: CN
+  status: approved
+  date: '2023-08-22'
+  indication: 成人原發性高膽固醇血症或混合型血脂異常，作為飲食之外的輔助治療
+  src: nhsa
+- market: TW
+  status: approved
+  date: '2024-10-04'
+  indication: 12 歲以上原發性高血脂症，作為飲食與其他降血脂藥之外的輔助治療
+  src: tfda
+trials:
+- name: ORION-10
+  nct: NCT03399370
+  phase: 三期
+  enrolled: 1561
+  duration: 約 17 個月（第 510 天）
+  population: 已有動脈硬化性心血管疾病、已用可承受最高量 statin 仍需再降 LDL 的成人
+  comparator: 安慰劑，雙盲，兩組都繼續原本的降血脂藥
+  result: LDL 膽固醇平均變化，用藥組比安慰劑組多降約 52 個百分點。
+  src: label
+- name: ORION-11
+  nct: NCT03400800
+  phase: 三期
+  enrolled: 1617
+  duration: 約 17 個月（第 510 天）
+  population: 有動脈硬化性心血管疾病或風險相當的成人
+  comparator: 安慰劑，雙盲，兩組都繼續原本的降血脂藥
+  result: LDL 膽固醇平均變化，用藥組比安慰劑組多降約 50 個百分點。這兩項試驗看的是膽固醇數值，不是心臟病發作的次數。
+  src: label
+- name: ORION-4
+  nct: NCT03705234
+  phase: 三期
+  enrolled: 16124
+  duration: 預計追蹤中位數約 5 年
+  population: 已有動脈硬化性心血管疾病的人
+  comparator: 安慰劑，雙盲
+  result: 諾華在 2026-11-23 公布，用藥組的心血管事件比安慰劑組少，達到主要目標，但沒有公布減少多少，也沒有公布詳細的副作用數字。完整結果預計 2027 年上半年發表。
+  src: orion4
+sideEffects:
+  common: 注射部位反應、關節痛和支氣管炎。
+  serious: 曾有過敏反應的報告，包括全身性過敏和血管性水腫。曾對這個藥嚴重過敏的人不能使用。
+  src: label
+reimbursement:
+  taiwan: 2026 年 1 月的健保品項表沒有樂脂益，本站也沒有查到之後納入給付的公告。同樣針對 PCSK9 的抗體藥 evolocumab 和 alirocumab 則有條件給付。
+  src: nhi
+chainNotes:
+- 它先用膽固醇數值取得核准，能不能減少心臟病與中風，要靠 ORION-4 這種長期試驗回答。看新聞時要分清楚這兩件事。
+- RNA 藥物的原料是合成的核酸，和傳統小分子、抗體都是不同的供應鏈。
+glossary:
+- rna-drug
+- endpoint
+- placebo
+sources:
+- key: label
+  title: openFDA：Leqvio 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LEQVIO%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+  note: Alnylam 的授權關係見諾華 2023 年第三季財報
+- key: fda-approval
+  title: openFDA：Leqvio 核准紀錄（NDA214012）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA214012%22
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: ema
+  title: Leqvio | European Medicines Agency
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/leqvio
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: pmda-list
+  title: 'List of Approved Drugs, April 2004 to June 2026'
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/files/000283995.pdf
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: nhsa
+  title: '英克司兰钠注射液（乐可为）2025年国家医保药品目录调整申报幻灯片'
+  publisher: 中國國家醫療保障局
+  url: https://www.nhsa.gov.cn/attach/Ypsn2025/YPSW202500492/YPSW202500492%28ppt%29.pdf
+  type: government
+  lang: zh-CN
+  published: '2025'
+  accessed: '2026-12-24'
+- key: orion4
+  title: 'Inclisiran Reduces Cardiovascular Events in ORION-4 Outcomes Trial'
+  publisher: HCPLive
+  url: https://www.hcplive.com/view/inclisiran-reduces-cardiovascular-events-orion-4-outcomes-trial
+  type: news
+  lang: en
+  published: '2026-11-23'
+  accessed: '2026-12-24'
+- key: nhi
+  title: '全民健康保險藥物給付項目及支付標準（附件二品項表、附件六給付規定）'
+  publisher: 全國法規資料庫
+  url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060035
+  type: law
+  lang: zh-TW
+  published: '2026-08-24'
+  accessed: '2026-12-24'
+  note: '附件二與附件六是 2026 年 1 月的公告內容'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-24'
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-drugs
+  checkedBy: checker-drugs-a
+  checkedOn: '2026-12-24'

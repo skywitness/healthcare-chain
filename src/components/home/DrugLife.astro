@@ -73,7 +73,7 @@ const stops = hues.map((h, i) => ({ h, o: ((i + 0.5) / 8) * 100 }));
       </div>
     </div>
   </div>
-  <p class="life__hint">色帶的寬度代表還留著的候選藥。以 100 個進入一期的候選藥計算。</p>
+  <p class="life__hint">色帶的寬度代表還留著的開發案，以 100 個進入一期的開發案計算。一個藥配一種疾病，算一個開發案。</p>
   {
     life.stations.map((s, i) => (
       <section class="life__panel" role="tabpanel" id={`life-p-${s.id}`} aria-labelledby={`life-t-${s.id}`} style={`--k: var(--hue-${hues[i]})`} data-first={i === 0 ? '' : undefined}>

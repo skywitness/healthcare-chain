@@ -1,0 +1,152 @@
+---
+title: 一張圖看懂生技醫療產業鏈
+subtitle: 5 層、14 個環節，產品往下走，錢往上流
+description: 把生技醫療產業分成 5 層 14 個環節：探索、試驗與製造、藥品、醫材與診斷、照護與支付。看懂產品怎麼往下走、錢怎麼往上流，以及台灣公司站在哪裡。
+level: 1
+order: 2
+track: drug
+minutes: 6
+prerequisites:
+  - idea-to-patient
+next:
+  - drug-types
+  - who-pays
+  - device-classes
+segments:
+  - research-tools
+  - cdmo
+  - payers
+glossary:
+  - cro
+  - cdmo
+  - generic-drug
+  - pbm
+  - nhi-taiwan
+plates:
+  - chain-panorama
+keyTakeaways:
+  - 產業鏈分 5 層 14 個環節，產品由上往下走，錢由下往上流。
+  - 用藥的人、開藥的人和付錢的人常常不是同一個，這是醫療和一般買賣最大的不同。
+  - 批發商營收大、毛利率低，新藥藥廠的毛利率高得多，營收大小不能直接拿來比。
+  - 台灣有 160 家上市櫃生技醫療公司每月公布營收，分布在很多環節。
+sources:
+  - key: ema-journey
+    title: "From laboratory to patient: the journey of a centrally authorised medicine"
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/documents/other/laboratory-patient-journey-centrally-authorised-medicine_en.pdf
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: fda-generic
+    title: "Generic Drug Facts"
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/generic-drugs/generic-drug-facts
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: tw-nhi
+    title: 全民健康保險法
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060001
+    type: law
+    lang: zh-TW
+    accessed: "2026-12-24"
+  - key: sec-lilly
+    title: "ELI LILLY AND COMPANY：年報 XBRL 數據（companyfacts）"
+    publisher: 美國證券交易委員會（SEC）
+    url: https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json
+    type: filing
+    lang: en
+    accessed: "2026-12-24"
+  - key: sec-mckesson
+    title: "McKESSON CORPORATION：年報 XBRL 數據（companyfacts）"
+    publisher: 美國證券交易委員會（SEC）
+    url: https://data.sec.gov/api/xbrl/companyfacts/CIK0000927653.json
+    type: filing
+    lang: en
+    accessed: "2026-12-24"
+  - key: uhg-about
+    title: "About UnitedHealth Group"
+    publisher: UnitedHealth Group
+    url: https://www.unitedhealthgroup.com/about.html
+    type: company-site
+    lang: en
+    accessed: "2026-12-24"
+  - key: twse-revenue
+    title: 上市公司每月營業收入彙總表
+    publisher: 臺灣證券交易所 OpenAPI
+    url: https://openapi.twse.com.tw/v1/opendata/t187ap05_L
+    type: monthly-revenue
+    lang: zh-TW
+    accessed: "2026-12-24"
+  - key: tpex-revenue
+    title: 上櫃公司每月營業收入彙總表
+    publisher: 證券櫃檯買賣中心 OpenAPI
+    url: https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O
+    type: monthly-revenue
+    lang: zh-TW
+    accessed: "2026-12-24"
+asOf: "2026-12-24"
+lastVerified: "2026-12-24"
+editorial:
+  status: fact-checked
+  author: writer-learn-a
+  checkedBy: checker-learn-a
+  checkedOn: "2026-12-24"
+---
+
+## 一句話解釋
+
+生技醫療產業鏈就是把「一個想法」變成「病人用得到、而且有人付錢的產品」所需要的全部分工。本站把它分成 5 層、14 個環節：產品由上往下走，錢由下往上流。
+
+<Plate id="chain-panorama" />
+
+<Callout type="analogy" title="像公司幫員工訂便當">
+吃便當的是員工，決定訂哪一家的是總務，付錢的是公司。便當好不好吃，員工最清楚；但便當店能不能做下去，要看總務選不選、公司付多少。醫療也是這樣：用藥的是病人，開藥的是醫師，付大部分錢的常是健保或保險。先分清楚這三個角色，很多新聞就好懂了。
+</Callout>
+
+## 上面三層：從想法到產品
+
+**探索**：這一層的工作是找到可能有用的東西。<SegmentChip id="research-tools" />提供儀器和試劑，<SegmentChip id="drug-discovery" />用實驗和電腦挑分子，<SegmentChip id="biotech" />則把點子變成自己的新藥。歐洲藥品管理局說，早期研究通常由藥廠和生技公司來做，有些大公司同時開發很多藥，有些小公司手上只有一兩個；大學和醫師也會參與。<Cite k="ema-journey" />
+
+**試驗與製造**：有了候選藥，要證明它安全有效，還要能大量做出來。<SegmentChip id="clinical-cro" />幫忙執行試驗，<SegmentChip id="api-materials" />提供有效成分和關鍵材料，<SegmentChip id="cdmo" />接受委託開發製程並生產。名稱很像的 <Term id="cro">CRO</Term> 和 <Term id="cdmo">CDMO</Term>，差別就在一個做試驗、一個做產品。
+
+**藥品**：<SegmentChip id="pharma" />負責把新藥推到各國市場。專利到期後，<SegmentChip id="generics-biosimilars" />加入競爭。美國 FDA 指出，同一個藥常有好幾家<Term id="generic-drug">學名藥</Term>獲准，彼此競爭，價格通常會下降。<Cite k="fda-generic" />
+
+## 下面兩層：從產品到病人
+
+**醫材與診斷**：不是所有醫療產品都是藥。<SegmentChip id="medical-devices" />從隱形眼鏡到手術機器人都算，<SegmentChip id="diagnostics-imaging" />則幫醫師看清楚病人得了什麼病。它們有自己的審查規則，可以看<LearnLink id="device-classes" />。
+
+**照護與支付**：<SegmentChip id="distribution-pharmacy" />把產品送到藥局和醫院，<SegmentChip id="providers" />把產品用在病人身上，<SegmentChip id="payers" />出錢，<SegmentChip id="digital-health" />提供軟體和資料服務。這一層離病人最近，也是錢開始往上流的地方。
+
+## 為什麼錢的方向很重要
+
+一般商品是買的人自己決定、自己付錢。醫療不一樣。以台灣為例，<Term id="nhi-taiwan">全民健保</Term>由健保署辦理，藥品的給付項目和支付標準要由健保署和專家、被保險人、雇主、醫院等代表一起擬訂，再報主管機關核定。<Cite k="tw-nhi" />也就是說，一個藥通過審查之後，還要過付錢這一關。
+
+這會影響上面每一層。付錢的人願意為某一類產品付多少，會改變藥廠想開發什麼，也會改變代工廠接到什麼訂單。台灣和美國怎麼付錢，差別很大，細節在<LearnLink id="who-pays" />。
+
+## 營收大，不等於賺得多
+
+看產業鏈時，很容易被營收數字誤導。拿兩家美國公司來比：
+
+<Compare left={{ title: "藥廠：禮來", items: ["2025 年營收 651.8 億美元", "毛利率約 83%", "賣自家的藥"] }} right={{ title: "批發商：麥卡遜", items: ["截至 2026 年 3 月的年度營收 4,034.3 億美元", "毛利率約 3.6%", "向藥廠進貨，再送到藥局和醫院"] }} caption="依兩家公司向 SEC 申報的年報數據計算；毛利率是營收減去營業成本後的比例" />
+
+<CompanyChip id="mckesson" />的營收是<CompanyChip id="eli-lilly" />的 6 倍多，但每 100 元營收，扣掉進貨等成本只留下約 3.6 元；禮來留下約 83 元。<Cite k="sec-mckesson" /><Cite k="sec-lilly" />原因是批發商的營收包含了整顆藥的價錢，大部分又付回給藥廠。禮來的毛利也不是全部進口袋，它在 2025 年花了 133.4 億美元做研發。<Cite k="sec-lilly" />所以比較公司時，先看它站在哪個環節，再看數字。
+
+## 台灣站在哪裡
+
+在證交所和櫃買中心 2026 年 11 月的營收資料裡，歸在生技醫療的上市公司有 62 家、上櫃公司有 98 家，一共 160 家，都要每月公布營收。<Cite k="twse-revenue" /><Cite k="tpex-revenue" />它們散在很多環節：<CompanyChip id="scinopharm" />在原料藥，<CompanyChip id="bora" />在代工，<CompanyChip id="pharmaessentia" />做新藥，<CompanyChip id="pegavision" />做隱形眼鏡，<CompanyChip id="great-tree" />開藥局。
+
+<DeepDive title="一家公司可以站在好幾個環節">
+
+本站替每家公司選一個主要環節，但現實常常更複雜。美國的<CompanyChip id="unitedhealth" />就是例子：旗下的 UnitedHealthcare 做保險，另一塊事業 Optum 又分成藥品服務、資料與科技、醫療照護三個部門。<Cite k="uhg-about" />同一個集團既付錢，也管藥品，還自己提供照護，等於站在這張圖最下面一層的好幾個位置。
+
+管理藥品福利的公司叫 <Term id="pbm">PBM</Term>，在美國的藥價新聞裡常常出現。遇到這種身兼數職的集團，要分開看每個部門在做什麼，不能只看總營收。
+
+</DeepDive>
+
+## 和產業鏈的關係
+
+這篇就是整個網站的地圖。讀到一則新聞時，可以用三個問題定位：這家公司在哪一個環節？它的產品賣給誰？最後是誰付錢？
+
+三個入口最適合新手。想知道研究從哪裡開始，看<SegmentChip id="research-tools" />；想知道藥是誰做出來的，看<SegmentChip id="cdmo" />；想知道錢從哪裡來，看<SegmentChip id="payers" />。如果想先認識藥有哪些種類，請接著讀<LearnLink id="drug-types" />。

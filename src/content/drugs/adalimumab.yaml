@@ -1,0 +1,155 @@
+inn: adalimumab
+nameZh: adalimumab
+brands:
+- name: Humira
+  nameZh: 復邁
+- name: Amjevita
+  note: 生物相似藥
+  nameZh: 安捷達
+- name: Hyrimoz
+  nameZh: 艾瑞姆
+  note: 生物相似藥
+- name: Hadlima
+  note: 生物相似藥
+modality: antibody
+target: TNF-α
+tagline: 擋住發炎訊號 TNF-α 的抗體，光是美國就核准了 10 個生物相似藥
+mechanism: TNF-α 是身體用來啟動發炎反應的訊號分子。類風濕性關節炎、乾癬和腸道發炎等疾病裡，這個訊號太強，會傷到自己的組織。adalimumab 會抓住 TNF-α，讓它接不上細胞的受體，發炎反應因此減弱。代價是身體對抗感染的能力也會下降。
+developers:
+- name: 艾伯維
+  role: 原廠，開發與銷售 Humira
+- company: pfizer
+  name: 輝瑞
+  role: 銷售生物相似藥 Abrilada
+- company: sandoz
+  name: 山德士
+  role: 銷售生物相似藥 Hyrimoz
+diseases:
+- 類風濕性關節炎
+- 乾癬
+- 克隆氏症
+- 潰瘍性結腸炎
+approvals:
+- market: US
+  status: approved
+  date: '2002-12-31'
+  indication: 首次核准為類風濕性關節炎，之後擴大到乾癬性關節炎、僵直性脊椎炎、克隆氏症、潰瘍性結腸炎與乾癬等。
+  src: fda-approval
+- market: EU
+  status: approved
+  date: '2003-09-08'
+  dateNote: Humira 的日期；同成分的 Trudexa 早一週取得許可，後來撤回
+  indication: 用於類風濕性關節炎等多種自體免疫疾病。
+  src: ema-list
+- market: JP
+  status: approved
+  date: '2008-04-16'
+  indication: 首次核准為傳統治療效果不夠的類風濕性關節炎，之後陸續增加其他適應症。
+  src: pmda-list
+- market: CN
+  status: approved
+  date: '2010'
+  dateNote: 藥監局文件只寫 2010 年首次獲准進口
+  indication: 類風濕性關節炎、僵直性脊椎炎和乾癬，後來增加克隆氏症等。
+  src: nmpa
+- market: TW
+  status: approved
+  dateNote: 復邁現行許可證最早在 2017-03-09 發證，首次核准可能更早；另有 5 種生物相似藥
+  indication: 類風濕性關節炎、乾癬性關節炎、僵直性脊椎炎、克隆氏症等
+  src: tfda
+trials:
+- name: RA-III（NCT00195702）
+  nct: NCT00195702
+  phase: 三期
+  enrolled: 619
+  duration: 52 週
+  population: 已用 methotrexate、病情仍活躍的類風濕性關節炎病人
+  comparator: 安慰劑，雙盲，兩組都繼續用 methotrexate
+  result: 第 24 週時症狀改善達標準（ACR20）的人：後來上市所用的劑量組 207 人中有 131 人，約 63%；安慰劑組 200 人中有 59 人，約 30%。
+  src: nct00195702
+sideEffects:
+  common: 上呼吸道感染等感染、注射部位反應、頭痛和皮疹。
+  serious: 美國仿單有加框警語：可能發生嚴重感染，包括結核病和侵襲性黴菌感染，也曾有淋巴瘤等惡性腫瘤的報告。使用前要檢查潛伏性結核。
+  src: label
+patent:
+  text: 美國第一個 adalimumab 生物相似藥 Amjevita 在 2016-09-23 核准，到 2024 年 2 月累計 10 個，之後到 2026 年 12 月沒有再增加。核准不等於馬上開賣，實際上市時間還可能受專利影響。
+  src: fda-approval
+reimbursement:
+  taiwan: 健保給付復邁和多種生物相似藥，用於類風濕性關節炎、乾癬性關節炎、僵直性脊椎炎、乾癬、克隆氏症和潰瘍性結腸炎等。每種病都有各自的條件，而且要先通過事前審查。
+  src: nhi
+chainNotes:
+- 同一個藥可以治很多種病，想做生物相似藥的公司就多。美國核准了 10 個，歐盟清單上目前有效的也有 10 個商品名。
+- 生物相似藥由不同公司生產，三星 Bioepis、Celltrion、輝瑞和山德士都在其中，可以看到誰有能力做抗體。
+glossary:
+- biosimilar
+- monoclonal-antibody
+- patent-cliff
+- indication
+sources:
+- key: label
+  title: openFDA：Humira 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22HUMIRA%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: fda-approval
+  title: openFDA：adalimumab 所有核准紀錄
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22ADALIMUMAB%22&limit=50
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: ema-list
+  title: 'Medicines output: all human medicines (JSON)'
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: nct00195702
+  title: 類風濕性關節炎試驗（NCT00195702）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT00195702
+  type: registry
+  lang: en
+  accessed: '2026-12-24'
+- key: pmda-list
+  title: 'List of Approved Drugs, April 2004 to June 2026'
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/files/000283995.pdf
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: nmpa
+  title: '阿达木单抗注射液生物类似药临床试验指导原则'
+  publisher: 中國國家藥品監督管理局
+  url: https://www.nmpa.gov.cn/directory/web/nmpa/images/1596531455261017949.pdf
+  type: regulator
+  lang: zh-CN
+  published: '2020-08'
+  accessed: '2026-12-24'
+- key: nhi
+  title: '全民健康保險藥物給付項目及支付標準（附件二品項表、附件六給付規定）'
+  publisher: 全國法規資料庫
+  url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060035
+  type: law
+  lang: zh-TW
+  published: '2026-08-24'
+  accessed: '2026-12-24'
+  note: '附件二與附件六是 2026 年 1 月的公告內容'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-24'
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-drugs
+  checkedBy: checker-drugs-a
+  checkedOn: '2026-12-24'

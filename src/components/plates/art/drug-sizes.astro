@@ -8,10 +8,10 @@ interface Props {
 }
 const items = [
   { on: '1', name: '小分子', eg: '阿斯匹靈', size: '不到 1 奈米', nm: 0.7, hue: 'clinical-cro' },
-  { on: '1', name: '胜肽', eg: '司美格魯肽', size: '約 2–3 奈米', nm: 2.5, hue: 'api-materials' },
+  { on: '1', name: '胜肽', eg: '司美格魯肽', size: '約 4–5 奈米', nm: 4.5, hue: 'api-materials' },
   { on: '2', name: '抗體', eg: 'pembrolizumab', size: '約 10–15 奈米', nm: 12, hue: 'biotech' },
   { on: '3', name: '病毒載體', eg: 'AAV 基因治療', size: '約 25 奈米', nm: 25, hue: 'medical-devices' },
-  { on: '3', name: '脂質奈米粒', eg: 'mRNA 疫苗', size: '約 100 奈米', nm: 100, hue: 'payers' },
+  { on: '3', name: '脂質奈米粒', eg: 'mRNA 疫苗', size: '約 80–100 奈米', nm: 90, hue: 'payers' },
   { on: '4', name: '細胞', eg: 'CAR-T', size: '約 10 微米', nm: 10000, hue: 'pharma' },
 ];
 const LO = -1, HI = 5; // 0.1 nm … 100 µm
@@ -48,7 +48,7 @@ const ICON: Record<string, string> = {
   <ol class="ds__scale" aria-hidden="true">
     {ticks.map(([nm, label]) => <li style={`--x: ${pos(nm).toFixed(2)}`}>{label}</li>)}
   </ol>
-  <p class="ds__note">尺標每一格放大 10 倍。圖示只表示種類，沒有按比例畫。</p>
+  <p class="ds__note">尺標每一格放大 10 倍。胜肽量的是接上受體時的長度，其他是直徑或寬度。圖示只表示種類，沒有按比例畫。</p>
 </div>
 
 <style is:inline>
@@ -56,9 +56,10 @@ const ICON: Record<string, string> = {
   .ds__items, .ds__scale { margin: 0; padding: 0; list-style: none; }
   .ds .ab { stroke: var(--ka); stroke-width: 8; fill: none; stroke-linecap: round; }
   .ds .ab2 { stroke: var(--kd); stroke-width: 6; }
-  .ds__items { position: relative; block-size: 23rem; margin-inline: 2.5rem 4rem; }
+  .ds__items { position: relative; block-size: 31rem; margin-inline: 2.5rem 4rem; }
   .ds__items > li { position: absolute; inset-inline-start: calc(var(--x) * 1%); inset-block: 0; display: flex; flex-direction: column; align-items: center; inline-size: 8.4rem; margin-inline-start: -4.2rem; text-align: center; }
-  .ds__items > li:nth-child(even) { padding-block-start: 10.2rem; }
+  .ds__items > li:nth-child(3n + 2) { padding-block-start: 9.2rem; }
+  .ds__items > li:nth-child(3n) { padding-block-start: 18.4rem; }
   .ds__items svg { inline-size: 4.4rem; block-size: 4.4rem; flex: none; }
   .ds__items p { position: relative; z-index: 1; display: grid; margin: 0.35rem 0; padding-inline: 0.3rem; background: var(--plate-bg); line-height: 1.4; font-size: var(--fs-s); }
   .ds__items b { font-size: var(--fs-m); }
@@ -71,7 +72,7 @@ const ICON: Record<string, string> = {
   .ds__note { margin: 0.6rem 0 0; font-size: var(--fs-s); color: var(--c-fg-muted); }
   @container plate (max-width: 52rem) {
     .ds__items { block-size: auto; margin: 0; display: grid; gap: 0.4rem; }
-    .ds__items > li, .ds__items > li:nth-child(even) { position: relative; inset: auto; inline-size: auto; margin: 0; padding: 0.4rem 0.5rem 0.9rem; flex-direction: row; gap: 0.8rem; text-align: start; border-radius: var(--radius-m); background: color-mix(in oklab, var(--k) 11%, var(--room-base)); }
+    .ds__items > li:nth-child(n) { position: relative; inset: auto; inline-size: auto; margin: 0; padding: 0.4rem 0.5rem 0.9rem; flex-direction: row; gap: 0.8rem; text-align: start; border-radius: var(--radius-m); background: color-mix(in oklab, var(--k) 11%, var(--room-base)); }
     .ds__items svg { inline-size: 3rem; block-size: 3rem; }
     .ds__items p { flex: 1; background: none; grid-template-columns: 1fr auto; margin: 0; }
     .ds__items p span:nth-child(2) { grid-row: 2; }
