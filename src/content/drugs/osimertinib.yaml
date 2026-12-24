@@ -1,0 +1,151 @@
+inn: osimertinib
+nameZh: osimertinib
+brands:
+- name: Tagrisso
+  nameZh: 泰格莎
+modality: small-molecule
+target: 突變的 EGFR
+tagline: 針對 EGFR 突變肺癌的口服標靶藥，要先做基因檢測才知道能不能用
+mechanism: 有些肺癌細胞的 EGFR 基因發生突變，讓「生長」的訊號一直開著。osimertinib 是小分子，會牢牢接在突變的 EGFR 上，把訊號關掉；對正常 EGFR 的作用比較弱，需要約 9 倍的濃度。它只對帶有特定突變的腫瘤有意義，所以用藥前要先檢測。
+developers:
+- company: astrazeneca
+  name: 阿斯特捷利康
+  role: 開發與銷售
+diseases:
+- 帶有 EGFR 突變的非小細胞肺癌
+approvals:
+- market: US
+  status: approved
+  date: '2015-11-13'
+  indication: 首次核准為帶有 T790M 突變的轉移性肺癌，之後擴大到第一線治療與手術後的輔助治療。
+  src: fda-approval
+- market: EU
+  status: approved
+  date: '2016-02-01'
+  indication: 先獲有條件許可，2017-04-24 轉為正式許可。用於帶有 EGFR 突變的非小細胞肺癌，包括手術後的輔助治療與第一線治療。
+  src: ema
+- market: JP
+  status: approved
+  date: '2016-03-28'
+  indication: 首次核准用於對 EGFR 標靶藥產生抗藥性、帶有 T790M 突變的非小細胞肺癌。
+  src: pmda
+- market: CN
+  status: approved
+  date: '2017-03'
+  dateNote: 阿斯特捷利康於 2017-03-27 公告
+  indication: 首次核准用於 EGFR 標靶藥治療後惡化、帶有 T790M 突變的非小細胞肺癌。
+  src: az-cn
+- market: TW
+  status: approved
+  date: '2016-11-10'
+  indication: 帶有特定 EGFR 突變的非小細胞肺癌，包括手術後的輔助治療與第一線治療
+  src: tfda
+trials:
+- name: FLAURA
+  nct: NCT02296125
+  phase: 三期
+  enrolled: 674
+  duration: 持續到病情惡化，主要分析於 2017 年
+  population: 帶有 EGFR 突變、第一次接受治療的晚期非小細胞肺癌病人
+  comparator: 較早的 EGFR 標靶藥（gefitinib 或 erlotinib），雙盲
+  result: 全球組 556 人中，病情沒有惡化的時間中位數：osimertinib 組 18.9 個月，對照組 10.2 個月，風險比 0.46。總人數 674 人還包含另外分析的中國病人。
+  src: nct02296125
+- name: ADAURA
+  nct: NCT02511106
+  phase: 三期
+  enrolled: 682
+  duration: 追蹤最長 70 個月
+  population: 腫瘤已手術切除、帶有 EGFR 突變的肺癌病人
+  comparator: 安慰劑，雙盲
+  result: 第二到三 A 期的 470 位病人中，沒有復發的時間中位數：用藥組 65.8 個月，安慰劑組 21.9 個月，復發或死亡的風險比為 0.23。
+  src: nct02511106
+sideEffects:
+  common: 白血球和血小板減少、腹瀉、皮疹、指甲問題、皮膚乾燥、口腔發炎、肌肉骨骼疼痛和疲倦。
+  serious: 間質性肺病或肺炎、心律變化（QTc 延長）、心肌病變、角膜炎，以及少見的嚴重皮膚反應和再生不良性貧血。
+  src: label
+reimbursement:
+  taiwan: 有條件給付。2024 年 10 月起，帶有特定 EGFR 突變的第 3B、3C 與第 4 期肺腺癌可用於第一線治療；2026 年 12 月起，增加早期肺癌手術後的輔助治療。詳細條件以健保署公告為準。
+  src: mohw-2026
+chainNotes:
+- 標靶藥和基因檢測綁在一起：美國仿單要求用核准的檢測確認突變。藥賣得好，檢測也跟著有需求。
+- FLAURA 在台灣設有試驗點。衛福部 2024 年的資料指出，台灣的肺腺癌約 50～60% 帶有 EGFR 突變，這個藥擴大給付時，健保署估計一年藥費最高 91 億元，是健保單一藥品年度費用最高的。
+glossary:
+- small-molecule
+- target
+- ivd
+- sequencing
+sources:
+- key: label
+  title: openFDA：Tagrisso 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22TAGRISSO%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: fda-approval
+  title: openFDA：Tagrisso 核准紀錄（NDA208065）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA208065%22
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: ema
+  title: Tagrisso | European Medicines Agency
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/tagrisso
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: nct02296125
+  title: FLAURA（NCT02296125）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT02296125
+  type: registry
+  lang: en
+  accessed: '2026-12-24'
+- key: nct02511106
+  title: ADAURA（NCT02511106）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT02511106
+  type: registry
+  lang: en
+  accessed: '2026-12-24'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-24'
+- key: pmda
+  title: List of Approved Drugs（2004 年 4 月至 2026 年 6 月）
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/files/000283995.pdf
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: az-cn
+  title: Tagrisso approved in China as first-in-class treatment for EGFR T790M mutation-positive metastatic non-small cell lung cancer
+  publisher: 阿斯特捷利康（AstraZeneca）
+  url: https://www.astrazeneca.com/media-centre/press-releases/2017/tagrisso-approved-in-china-as-first-in-class-treatment-for-egfr-t790m-mutation-positive-metastatic-non-small-cell-lung-cancer-27032017.html
+  type: press-release
+  lang: en
+  published: '2017-03-27'
+  accessed: '2026-12-24'
+- key: mohw-2026
+  title: 健保癌藥給付擴大乳癌肺癌接軌國際 落實健康台灣
+  publisher: 衛生福利部
+  url: https://www.mohw.gov.tw/cp-16-88683-1.html
+  type: government
+  lang: zh-TW
+  published: '2026-12-03'
+  accessed: '2026-12-24'
+  note: 第一線治療的擴大給付、EGFR 突變比例與藥費，見衛福部 2024-10-17 新聞稿：https://www.mohw.gov.tw/cp-16-80274-1.html
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-drugs
+  checkedBy: checker-drugs-b
+  checkedOn: '2026-12-24'

@@ -1,0 +1,150 @@
+inn: ropeginterferon alfa-2b
+nameZh: 長效型干擾素 alfa-2b
+brands:
+- name: Besremi
+  nameZh: 百斯瑞明
+modality: protein
+target: 干擾素受體（IFNAR）
+tagline: 台灣公司藥華醫藥開發的長效干擾素，用於兩種血球過多的疾病
+mechanism: 干擾素是身體用來調節免疫和細胞生長的蛋白質。這個藥把干擾素接上一段聚乙二醇（PEG），延長它在體內的時間。它作用在骨髓細胞的干擾素受體，影響血球的製造。確切怎麼改善這些疾病，目前還沒有完全弄清楚。
+developers:
+- company: pharmaessentia
+  name: 藥華醫藥
+  role: 開發、生產，並在美國自行銷售
+- name: AOP Orphan Pharmaceuticals
+  role: 歐洲的試驗贊助者與許可持有人
+diseases:
+- 真性紅血球增多症
+- 原發性血小板過多症
+approvals:
+- market: US
+  status: approved
+  date: '2021-11-12'
+  indication: 首次核准用於成人真性紅血球增多症。2026-08-28 再核准用於成人原發性血小板過多症。
+  src: fda-approval
+- market: EU
+  status: approved
+  date: '2019-02-15'
+  indication: 用於沒有脾臟腫大症狀的真性紅血球增多症，許可持有人是 AOP。原發性血小板過多症還沒有核准。
+  src: ema
+- market: JP
+  status: approved
+  date: '2023-03-27'
+  indication: 既有治療效果不足或不適合的真性紅血球增多症。2026-08-24 增加原發性血小板過多症。
+  src: pmda
+- market: CN
+  status: approved
+  date: '2024-06'
+  indication: hydroxyurea 效果不佳的成人真性紅血球增多症。2026-10-13 增加 hydroxyurea 效果不佳的成人原發性血小板過多症。
+  src: pec-cn
+- market: TW
+  status: approved
+  date: '2020-05-27'
+  dateNote: 原發性血小板過多症為 2026 年增加
+  indication: 沒有脾臟腫大症狀的成人真性紅血球增多症，以及對 hydroxyurea 有抗藥性或無法耐受的成人原發性血小板過多症
+  src: tfda
+trials:
+- name: SURPASS ET
+  nct: NCT04285086
+  phase: 三期
+  enrolled: 174
+  duration: 12 個月
+  population: 對 hydroxyurea 無效或無法耐受的原發性血小板過多症病人
+  comparator: anagrelide，沒有遮盲
+  result: 第 9 和第 12 個月都達到治療反應標準的比例：試驗組 91 人中 37.4%，對照組 83 人中 3.6%。參加者有 96% 是亞洲人。
+  src: label
+- name: PROUD-PV
+  nct: NCT01949805
+  phase: 三期
+  enrolled: 257
+  duration: 12 個月
+  population: 真性紅血球增多症病人
+  comparator: hydroxyurea（常用藥物），沒有遮盲
+  result: 一年後血球數正常的比例：試驗組 43%，對照組 46%，兩組相近。EMA 指出，延長治療後達標的人增加，但前幾個月的效果可能不如 hydroxyurea。
+  src: ema
+- name: PEGINVERA
+  nct: NCT01193699
+  phase: 一／二期
+  enrolled: 51
+  duration: 最長 7.5 年
+  population: 真性紅血球增多症病人
+  comparator: 沒有對照組
+  result: 51 人中有 31 人（61%）達到完整的血液學反應。沒有對照組，無法知道不用藥會怎樣。美國仿單用來支持真性紅血球增多症的，就是這個試驗。
+  src: label
+sideEffects:
+  common: 類流感症狀、關節痛、疲倦、搔癢、鼻咽炎、肌肉骨骼疼痛、貧血、發燒和肝指數上升。
+  serious: 美國仿單有加框警語：干擾素類藥物可能引發或加重嚴重的精神、自體免疫、缺血和感染問題，有些會致命。也可能影響肝臟、內分泌、肺和眼睛。
+  src: label
+reimbursement:
+  taiwan: 有條件給付，2022 年 9 月起納入健保。藥品給付規定（收錄到 2026 年 1 月）的對象是高風險的成人真性紅血球增多症，也就是 60 歲以上或曾有血栓，而且放血和其他藥物控制不佳、或副作用嚴重的病人，用藥前要先通過審查。原發性血小板過多症沒有列在這份規定裡。
+  src: nhi-rules
+chainNotes:
+- 這是台灣公司從研發做到取得美國藥證的例子。美國仿單記載的製造者是藥華醫藥，地址在台北南港；台灣許可證登載的製造廠是台中分公司。
+- 歐洲由 AOP 主持試驗並持有許可，美國則由藥華醫藥自己持有、由子公司銷售。同一個藥，兩個市場用了兩種做法。
+glossary:
+- biologic
+- protein
+- licensing
+- nda-bla
+sources:
+- key: label
+  title: openFDA：Besremi 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22BESREMI%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: fda-approval
+  title: openFDA：Besremi 核准紀錄（BLA761166）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22BLA761166%22
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: ema
+  title: Besremi | European Medicines Agency
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/besremi
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-24'
+  note: 原發性血小板過多症在 2026 年核准，見藥華醫藥 2026-06-11 新聞稿：https://hq.pharmaessentia.com/en/press_releasesdetail/PharmaEssentia-Announces-Taiwan-Approval-of-BESREMi-for-Essential-Thrombocythemia-Marking-First-Global-Approval-in-ET
+- key: pmda
+  title: List of Approved Drugs（2004 年 4 月至 2026 年 6 月）
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/files/000283995.pdf
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+  note: 清單只到 2026 年 6 月。原發性血小板過多症的核准日期，見藥華醫藥日本子公司公告：https://jp.pharmaessentia.com/wordpress/wp-content/uploads/2026/08/FINAL_20260824_BESREMi_ET_Approval.pdf
+- key: pec-cn
+  title: China NMPA has Approved BESREMi for Adults with Essential Thrombocythemia（重大訊息）
+  publisher: 藥華醫藥（PharmaEssentia）
+  url: https://hq.pharmaessentia.com/uploads/images/news/latest%20news/2026/202610/20261015%20%20%E6%9C%AC%E5%85%AC%E5%8F%B8%E6%96%B0%E8%97%A5BESREMi%20%E7%8D%B2%E4%B8%AD%E5%9C%8B%E5%9C%8B%E5%AE%B6%E8%97%A5%E5%93%81%E7%9B%A3%E7%9D%A3%E7%AE%A1%E7%90%86%E5%B1%80%EF%BC%88NMPA%EF%BC%89%E6%A0%B8%E5%87%86%E4%BD%BF%E7%94%A8%E6%96%BC%E6%B2%BB%E7%99%82%E6%88%90%E4%BA%BAET%20%28EN%29.pdf
+  type: press-release
+  lang: en
+  published: '2026-10-15'
+  accessed: '2026-12-24'
+- key: nhi-rules
+  title: 全民健康保險藥物給付項目及支付標準附件六：藥品給付規定（收錄 2026 年 1 月公告內容）
+  publisher: 衛生福利部（全國法規資料庫）
+  url: https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000423552&lan=C
+  type: law
+  lang: zh-TW
+  published: '2026-08-24'
+  accessed: '2026-12-24'
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-drugs
+  checkedBy: checker-drugs-b
+  checkedOn: '2026-12-24'

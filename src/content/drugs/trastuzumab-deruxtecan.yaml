@@ -1,0 +1,140 @@
+inn: trastuzumab deruxtecan
+nameZh: trastuzumab deruxtecan
+brands:
+- name: Enhertu
+  nameZh: 優赫得
+modality: adc
+target: HER2
+tagline: 把抗體和化療藥接在一起的 ADC，用於 HER2 相關的乳癌等癌症
+mechanism: 這個藥由三部分組成：認得 HER2 的抗體、會破壞 DNA 的化療藥，以及把兩者接起來的連接子。每個抗體大約帶著 8 個藥物分子。抗體找到帶有 HER2 的癌細胞後被吞進去，連接子在細胞裡被切開，放出藥物。藥物還能穿過細胞膜，影響旁邊的細胞。
+developers:
+- name: 第一三共（Daiichi Sankyo）
+  role: 原始開發公司，負責生產，並保有日本的獨家權利
+- company: astrazeneca
+  name: 阿斯特捷利康
+  role: 2019 年起與第一三共在日本以外共同開發、共同銷售
+diseases:
+- HER2 陽性乳癌
+- HER2 低表現乳癌
+- 其他帶有 HER2 的癌症
+approvals:
+- market: US
+  status: approved
+  date: '2019-12-20'
+  indication: 首次核准為 HER2 陽性轉移性乳癌，之後擴大到早期乳癌、HER2 低表現乳癌與其他癌症。
+  src: fda-approval
+- market: EU
+  status: conditional
+  date: '2021-01-18'
+  indication: 首次取得許可為 HER2 陽性轉移性乳癌，之後增加 HER2 低表現乳癌等用途。目前仍是有條件許可，公司要補交肺癌與其他實體腫瘤的試驗資料。
+  src: ema
+- market: JP
+  status: approved
+  date: '2020-03-25'
+  indication: 首次核准用於接受過化療、無法切除或復發的 HER2 陽性乳癌，限標準治療無效或無法耐受時使用。
+  src: pmda
+- market: CN
+  status: approved
+  date: '2023-02'
+  dateNote: 阿斯特捷利康於 2023-02-24 公告
+  indication: 首次核准用於接受過抗 HER2 治療、無法切除或轉移性的 HER2 陽性乳癌。
+  src: az-cn
+- market: TW
+  status: approved
+  dateNote: 許可證曾換發，現行發證日為 2026-04-23
+  indication: HER2 陽性、弱陽性與微陽性乳癌，以及非小細胞肺癌、胃癌和其他 HER2 陽性實體腫瘤，各有條件
+  src: tfda
+trials:
+- name: DESTINY-Breast03
+  nct: NCT03529110
+  phase: 三期
+  enrolled: 524
+  duration: 資料截止時追蹤最長約 33 個月
+  population: 接受過治療的 HER2 陽性轉移性乳癌病人
+  comparator: 另一種 ADC（T-DM1），沒有遮盲
+  result: 病情惡化或死亡的風險比為 0.28，代表相對風險低約七成。對照組病情沒有惡化的時間中位數為 6.8 個月，試驗組在分析時還沒達到中位數。
+  src: label
+- name: DESTINY-Breast04
+  nct: NCT03734029
+  phase: 三期
+  enrolled: 557
+  duration: 追蹤最長約 3 年
+  population: 接受過化療的 HER2 低表現轉移性乳癌病人
+  comparator: 醫師選擇的化學治療，沒有遮盲
+  result: 整體存活時間中位數：試驗組 23.4 個月，化療組 16.8 個月，死亡風險比為 0.64。
+  src: label
+sideEffects:
+  common: 白血球、血紅素和血小板減少，噁心、嘔吐、疲倦、掉髮、便秘、食慾下降，以及肝指數上升。
+  serious: 美國仿單有加框警語：可能引起間質性肺病，曾有死亡案例；懷孕時使用可能傷害胎兒。也可能影響心臟功能。
+  src: label
+reimbursement:
+  taiwan: 有條件給付。藥品給付規定（收錄到 2026 年 1 月）列出兩種情況：HER2 過度表現的轉移性乳癌二線治療，以及荷爾蒙受體陰性、HER2 弱陽性的晚期乳癌。兩者都另有條件，用藥前要先通過審查。之後的異動以健保署公告為準。
+  src: nhi-rules
+chainNotes:
+- 抗體用細胞生產，連接子和藥物用化學合成，最後再接在一起。一個產品要用到兩種完全不同的製程。台灣許可證登載的製造廠是瑞士的 Lonza，它是代工廠，也就是說這個產品有一部分靠委外生產。
+- 日本公司先開發，再和跨國藥廠共同開發、共同銷售，是授權合作的一種型態。
+glossary:
+- adc
+- monoclonal-antibody
+- cdmo
+sources:
+- key: label
+  title: openFDA：Enhertu 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ENHERTU%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: fda-approval
+  title: openFDA：Enhertu 核准紀錄（BLA761139）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22BLA761139%22
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: ema
+  title: Enhertu | European Medicines Agency
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/enhertu
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-24'
+- key: pmda
+  title: List of Approved Drugs（2004 年 4 月至 2026 年 6 月）
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/files/000283995.pdf
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: az-cn
+  title: Enhertu approved in China for patients with HER2-positive metastatic breast cancer treated with one or more prior anti-HER2-based regimens
+  publisher: 阿斯特捷利康（AstraZeneca）
+  url: https://www.astrazeneca.com/media-centre/press-releases/2023/enhertu-approved-in-china-for-patients-with-her2-positive-metastatic-breast-cancer.html
+  type: press-release
+  lang: en
+  published: '2023-02-24'
+  accessed: '2026-12-24'
+  note: 這份新聞稿也說明兩家公司的合作範圍：2019 年 3 月起全球共同開發與銷售，日本除外；第一三共負責生產與供應。
+- key: nhi-rules
+  title: 全民健康保險藥物給付項目及支付標準附件六：藥品給付規定（收錄 2026 年 1 月公告內容）
+  publisher: 衛生福利部（全國法規資料庫）
+  url: https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000423552&lan=C
+  type: law
+  lang: zh-TW
+  published: '2026-08-24'
+  accessed: '2026-12-24'
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-drugs
+  checkedBy: checker-drugs-b
+  checkedOn: '2026-12-24'

@@ -1,0 +1,136 @@
+inn: onasemnogene abeparvovec
+nameZh: onasemnogene abeparvovec
+brands:
+- name: Zolgensma
+  nameZh: 諾健生
+- name: Itvisma
+  note: 同一成分的脊椎腔注射劑型，台灣許可證資料中沒有這個品項
+modality: gene
+target: SMN1 基因
+tagline: 用病毒載體送進一份正常基因的基因治療，用於脊髓性肌肉萎縮症
+mechanism: 脊髓性肌肉萎縮症（SMA）是因為 SMN1 基因壞掉，身體做不出足夠的 SMN 蛋白，控制肌肉的神經細胞逐漸死亡。這個藥用改造過的 AAV9 病毒當運輸工具，把一份可用的基因送進細胞，讓細胞自己做出 SMN 蛋白。
+developers:
+- company: novartis
+  name: 諾華
+  role: 開發、生產與銷售
+diseases:
+- 脊髓性肌肉萎縮症（SMA）
+approvals:
+- market: US
+  status: approved
+  date: '2019-05-24'
+  indication: 用於未滿 2 歲、SMN1 基因兩份都有突變的 SMA 病童。脊椎腔注射劑型 Itvisma 在 2025-11-24 核准，用於 2 歲以上的病人。
+  src: fda-safety
+- market: EU
+  status: approved
+  date: '2020-05-18'
+  indication: 先獲有條件許可，2022-05-17 轉為正式許可。
+  src: ema
+- market: JP
+  status: approved
+  date: '2020-03-19'
+  indication: 用於脊髓性肌肉萎縮症。
+  src: pmda-regen
+- market: CN
+  status: unknown
+  indication: 靜脈注射的 Zolgensma 尚未查到可核對的官方資料。脊椎腔注射劑型在中國的申請，諾華已在 2026 年第三季撤回。
+  src: novartis-q3
+- market: TW
+  status: approved
+  date: '2020-12-22'
+  dateNote: 罕見疾病用藥許可證
+  indication: 2 歲以下、經基因確診且符合條件的脊髓性肌肉萎縮症
+  src: tfda
+trials:
+- name: STR1VE
+  nct: NCT03306277
+  phase: 三期
+  enrolled: 22
+  duration: 追蹤到 18 個月大
+  population: 6 個月大以前發病的第一型 SMA 嬰兒
+  comparator: 沒有對照組，和過去未治療病童的病程比較
+  result: 22 個嬰兒中，20 個在 14 個月大時存活，且不需要長期使用呼吸器。18 個月大訪視時，13 個能自己坐穩 30 秒以上；整個試驗期間曾經做到的有 14 個。過去未治療的這類嬰兒，只有約四分之一能不靠呼吸器活過 14 個月大，而且不會自己坐。
+  src: ema-pi
+sideEffects:
+  common: 最常見的是肝指數上升和嘔吐。
+  serious: 美國仿單有加框警語：可能造成嚴重肝損傷和急性肝衰竭，曾有死亡案例。也可能出現血小板減少、血栓性微血管病變和心肌指標上升。FDA 在 2026-11-06 公告，正在調查腫瘤風險：上市後有病人長出腫瘤，其中兩例證實病毒載體的 DNA 插進了和癌症有關的 GLI1 基因。FDA 當時仍認為，核准用途的好處大於風險。
+  src: label
+reimbursement:
+  taiwan: 有條件給付，2023 年 8 月起納入健保。衛福部資料列出的藥費是每人約 4,900 萬元，終身一次。2024 年的媒體報導指出，對象是 6 個月內的嬰兒。最新條件以健保署公告為準。
+  src: mohw-new-drugs
+chainNotes:
+- 一次性治療讓「怎麼付錢」變成難題：費用集中在一次，效果卻要很多年才看得完整。
+- AAV 載體要用細胞生產，製程和一般抗體藥不同，需要專門的產線。
+glossary:
+- gene-therapy
+- orphan-drug
+- gene
+sources:
+- key: label
+  title: openFDA：Zolgensma 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ZOLGENSMA%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: ema
+  title: Zolgensma | European Medicines Agency
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/zolgensma
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-24'
+- key: fda-safety
+  title: FDA Investigating Serious Risk of Malignancy Linked to Zolgensma Gene Therapy
+  publisher: 美國 FDA
+  url: https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-investigating-serious-risk-malignancy-linked-zolgensma-gene-therapy
+  type: regulator
+  lang: en
+  published: '2026-11-06'
+  accessed: '2026-12-24'
+  note: 公告同時列出 Zolgensma 與 Itvisma 的首次核准日期。核准函見 https://www.fda.gov/vaccines-blood-biologics/zolgensma
+- key: ema-pi
+  title: Zolgensma 歐盟產品資訊（SmPC）
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/documents/product-information/zolgensma-epar-product-information_en.pdf
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: pmda-regen
+  title: 日本已核准的再生醫療與基因治療產品一覽（PMDA 簡報）
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/files/000241236.pdf
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: novartis-q3
+  title: Novartis Q3 2026 Results（投資人簡報）
+  publisher: 諾華（Novartis）
+  url: https://www.novartis.com/sites/novartis_com/files/q3-2026-investor-presentation.pdf
+  type: ir-presentation
+  lang: en
+  published: '2026-10-27'
+  accessed: '2026-12-24'
+- key: mohw-new-drugs
+  title: 112 年迄今公告生效之新成分癌藥、罕藥與新藥
+  publisher: 衛生福利部
+  url: https://www.mohw.gov.tw/dl-86348-4e861e44-891d-4ae6-bf96-8358e2ca08cb.html
+  type: government
+  lang: zh-TW
+  accessed: '2026-12-24'
+  note: 6 個月內嬰兒的給付對象，見工商時報 2024-08-15 報導：https://www.ctee.com.tw/news/20240815700001-430905
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-drugs
+  checkedBy: checker-drugs-b
+  checkedOn: '2026-12-24'

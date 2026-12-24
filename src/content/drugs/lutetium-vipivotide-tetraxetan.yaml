@@ -1,0 +1,135 @@
+inn: lutetium Lu 177 vipivotide tetraxetan
+nameZh: 鎦-177 PSMA 放射性藥物
+brands:
+- name: Pluvicto
+  nameZh: 鎦必妥
+modality: radio
+target: PSMA
+tagline: 會找到攝護腺癌細胞並在旁邊放出輻射的放射性藥物
+mechanism: 多數攝護腺癌細胞表面有很多 PSMA 這種蛋白質。這個藥的一端會抓住 PSMA，另一端帶著放射性元素鎦-177。它附著在癌細胞上，放出射程很短的輻射，破壞細胞的 DNA。附近的細胞也會受到一些影響。
+developers:
+- company: novartis
+  name: 諾華
+  role: 開發、生產與銷售
+diseases:
+- 帶有 PSMA 的轉移性攝護腺癌
+approvals:
+- market: US
+  status: approved
+  date: '2022-03-23'
+  indication: 首次核准用於 PSMA 陽性的轉移性攝護腺癌。2025-03-28 提前到化療之前，2026-07-31 再擴大到還沒接受荷爾蒙治療、或對荷爾蒙治療仍有反應的病人。
+  src: fda-approval
+- market: EU
+  status: approved
+  date: '2022-12-09'
+  indication: 用於 PSMA 陽性、已接受過荷爾蒙類藥物與化療的轉移性攝護腺癌。諾華曾申請把用途提前到化療之前，後來撤回。
+  src: ema
+- market: JP
+  status: approved
+  date: '2025-09-19'
+  indication: 用於 PSMA 陽性的轉移性去勢抗性攝護腺癌。
+  src: pmda
+- market: CN
+  status: approved
+  date: '2025'
+  dateNote: 諾華年報只寫 2025 年，沒有列出日期
+  indication: 用於 PSMA 陽性的轉移性去勢抗性攝護腺癌，可在化療之前使用。
+  src: novartis-ar
+- market: TW
+  status: approved
+  date: '2025-01-23'
+  indication: PSMA 陽性的轉移性去勢抗性攝護腺癌，且符合先前治療條件
+  src: tfda
+trials:
+- name: VISION
+  nct: NCT03511664
+  phase: 三期
+  enrolled: 831
+  duration: 主要分析到 2021 年 1 月，最終分析到 2023 年 12 月
+  population: 接受過多種治療的 PSMA 陽性轉移性攝護腺癌病人
+  comparator: 最佳支持與標準照護，沒有遮盲
+  result: 主要分析的整體存活時間中位數：加上這個藥的組 15.3 個月，對照組 11.3 個月，死亡風險比為 0.62。最終分析是 15.3 個月與 11.5 個月，風險比 0.68。另有 30 人參加不分組的子試驗，不算在內。
+  src: nct03511664
+sideEffects:
+  common: 淋巴球、血紅素和血小板減少，疲倦、口乾、噁心，以及腎功能指標下降。
+  serious: 骨髓抑制和腎毒性。長期累積的輻射暴露會增加罹癌風險，也可能影響生育能力。
+  src: label
+reimbursement:
+  taiwan: 台灣泌尿科醫學會在 2026 年 5 月表示，PSMA 放射標靶治療還沒有健保給付，要自費。之後是否改變，以健保署公告為準。
+  src: udn-2026
+chainNotes:
+- 鎦-177 的半衰期約 6.6 天，產品從標定時間起只能保存 5 天。不能囤貨，工廠、運輸和醫院排程要一起對準。
+- 病人要先做 PSMA 影像檢查，確認腫瘤有這個標記，診斷和治療是一組。
+- 同樣要提前到化療之前使用，美國、日本和中國核准了，歐盟的審查意見則是資料不足，諾華在 2026 年 3 月撤回申請。各地主管機關對同一份資料的判斷可以不同。
+glossary:
+- radiopharmaceutical
+- target
+- ct-mri
+sources:
+- key: label
+  title: openFDA：Pluvicto 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22PLUVICTO%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: fda-approval
+  title: openFDA：Pluvicto 核准紀錄（NDA215833）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA215833%22
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: ema
+  title: Pluvicto | European Medicines Agency
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/pluvicto
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: nct03511664
+  title: VISION（NCT03511664）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT03511664
+  type: registry
+  lang: en
+  accessed: '2026-12-24'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-24'
+- key: pmda
+  title: List of Approved Drugs（2004 年 4 月至 2026 年 6 月）
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/files/000283995.pdf
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: novartis-ar
+  title: Novartis Annual Report 2025
+  publisher: 諾華（Novartis）
+  url: https://www.novartis.com/sites/novartis_com/files/novartis-annual-report-2025.pdf
+  type: annual-report
+  lang: en
+  published: '2026'
+  accessed: '2026-12-24'
+  note: 歐盟撤回申請的經過，見 EMA 說明：https://www.ema.europa.eu/en/medicines/human/variation/pluvicto
+- key: udn-2026
+  title: 台灣泌尿科醫學會呼籲攝護腺癌精準放射標靶納入健保給付
+  publisher: 聯合新聞網
+  url: https://udn.com/news/story/6649/9526416
+  type: news
+  lang: zh-TW
+  published: '2026-05-26'
+  accessed: '2026-12-24'
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-drugs
+  checkedBy: checker-drugs-b
+  checkedOn: '2026-12-24'

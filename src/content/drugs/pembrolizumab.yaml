@@ -1,0 +1,155 @@
+inn: pembrolizumab
+nameZh: pembrolizumab
+brands:
+- name: Keytruda
+  nameZh: 吉舒達
+- name: Keytruda Qlex
+  note: 皮下注射劑型
+modality: antibody
+target: PD-1
+tagline: 放開免疫系統煞車的抗體，用於多種癌症
+mechanism: 免疫細胞表面有一個叫 PD-1 的開關，作用像煞車，避免免疫反應過頭。有些癌細胞會踩住這個煞車，躲過攻擊。pembrolizumab 會蓋住 PD-1，讓煞車踩不下去，免疫細胞就比較能攻擊癌細胞。也因為煞車放開了，免疫系統可能誤傷正常器官。
+developers:
+- company: merck-msd
+  name: 默沙東
+  role: 開發與銷售
+diseases:
+- 黑色素瘤
+- 非小細胞肺癌
+- 其他多種癌症
+approvals:
+- market: US
+  status: approved
+  date: '2014-09-04'
+  indication: 首次核准為黑色素瘤，之後陸續增加肺癌等多種癌症。皮下注射劑型在 2025-09-19 核准。
+  src: fda-approval
+- market: EU
+  status: approved
+  date: '2015-07-17'
+  indication: 首次取得許可後，用途擴大到肺癌等多種癌症。
+  src: ema
+- market: JP
+  status: approved
+  date: '2016-09-28'
+  indication: 首次核准用於無法切除的黑色素瘤，之後陸續增加肺癌等多種癌症。
+  src: pmda
+- market: CN
+  status: approved
+  date: '2018-07'
+  dateNote: 默沙東於 2018-07-26 公告
+  indication: 首次核准用於先前治療失敗、無法切除或轉移性的黑色素瘤。
+  src: merck-cn
+- market: TW
+  status: approved
+  dateNote: 許可證曾換發，現行發證日為 2024-10-28；皮下注射劑為 2026-09-24
+  indication: 黑色素細胞瘤、非小細胞肺癌等多種癌症，各有條件
+  src: tfda
+trials:
+- name: KEYNOTE-024
+  nct: NCT02142738
+  phase: 三期
+  enrolled: 305
+  duration: 主要分析看第 6 個月
+  population: 第一次接受治療、PD-L1 表現量高、沒有特定基因突變的轉移性非小細胞肺癌病人
+  comparator: 含鉑化學治療，沒有遮盲
+  result: 第 6 個月時病情沒有惡化的比例：pembrolizumab 組 62.1%，化療組 50.3%。惡化或死亡的風險比為 0.50。
+  src: nct02142738
+- name: KEYNOTE-189
+  nct: NCT02578680
+  phase: 三期
+  enrolled: 616
+  duration: 追蹤最長約 21 個月
+  population: 第一次接受治療的轉移性非鱗狀非小細胞肺癌病人
+  comparator: 安慰劑加化學治療，雙盲
+  result: 病情沒有惡化的時間中位數：合併治療組 8.8 個月，只用化療組 4.9 個月。第一次分析時，死亡風險比為 0.49。
+  src: nct02578680
+sideEffects:
+  common: 疲倦、肌肉骨骼疼痛、皮疹、腹瀉、發燒、咳嗽、食慾下降、搔癢，以及甲狀腺功能低下。
+  serious: 免疫系統可能攻擊任何器官，造成肺炎、腸炎、肝炎、腎炎或內分泌問題，嚴重時會致命。也可能發生輸注反應。
+  src: label
+reimbursement:
+  taiwan: 有條件給付。藥品給付規定（收錄到 2026 年 1 月）列出的癌症，包括符合條件的黑色素瘤、非小細胞肺癌、霍奇金淋巴瘤、泌尿道上皮癌、頭頸部鱗狀細胞癌、大腸直腸癌和早期三陰性乳癌。有些癌症還要看 PD-L1 表現量，用藥前要先通過審查。之後的異動以健保署公告為準。
+  src: nhi-rules
+chainNotes:
+- 同一個藥可以一路增加用途。每增加一種癌症，都要另外做試驗、另外申請，這是大藥廠投入大量三期試驗的原因之一。
+- 抗體用中國倉鼠卵巢細胞（CHO）生產，這是生物藥工廠最常見的細胞。
+- 2025 年加入皮下注射劑型，製劑改變也能成為新產品。
+glossary:
+- monoclonal-antibody
+- target
+- endpoint
+- control-group
+sources:
+- key: label
+  title: openFDA：Keytruda 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=set_id:%229333c79b-d487-4538-a9f0-71b91a02b287%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: fda-approval
+  title: openFDA：pembrolizumab 所有核准紀錄
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22PEMBROLIZUMAB%22&limit=50
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: ema
+  title: Keytruda | European Medicines Agency
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/keytruda
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: nct02142738
+  title: KEYNOTE-024（NCT02142738）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT02142738
+  type: registry
+  lang: en
+  accessed: '2026-12-24'
+- key: nct02578680
+  title: KEYNOTE-189（NCT02578680）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT02578680
+  type: registry
+  lang: en
+  accessed: '2026-12-24'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-24'
+- key: pmda
+  title: List of Approved Drugs（2004 年 4 月至 2026 年 6 月）
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/files/000283995.pdf
+  type: regulator
+  lang: en
+  accessed: '2026-12-24'
+- key: merck-cn
+  title: KEYTRUDA (pembrolizumab) is the First Anti-PD-1 Therapy Approved in China for Advanced Melanoma
+  publisher: 默沙東（Merck）
+  url: https://www.merck.com/news/keytruda-pembrolizumab-is-the-first-anti-pd-1-therapy-approved-in-china-for-advanced-melanoma/
+  type: press-release
+  lang: en
+  published: '2018-07-26'
+  accessed: '2026-12-24'
+- key: nhi-rules
+  title: 全民健康保險藥物給付項目及支付標準附件六：藥品給付規定（收錄 2026 年 1 月公告內容）
+  publisher: 衛生福利部（全國法規資料庫）
+  url: https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000423552&lan=C
+  type: law
+  lang: zh-TW
+  published: '2026-08-24'
+  accessed: '2026-12-24'
+asOf: '2026-12-24'
+lastVerified: '2026-12-24'
+editorial:
+  status: fact-checked
+  author: writer-drugs
+  checkedBy: checker-drugs-b
+  checkedOn: '2026-12-24'
