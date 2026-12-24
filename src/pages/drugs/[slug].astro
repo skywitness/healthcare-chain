@@ -27,7 +27,7 @@ const facts = [
 ---
 
 <ProfileLayout
-  title={`${d.nameZh}（${d.inn}）：作用方式、試驗與核准狀態`}
+  title={`${d.nameZh === d.inn ? `${d.inn}${d.brands[0]!.nameZh ? `（${d.brands[0]!.nameZh}）` : ''}` : `${d.nameZh}（${d.inn}）`}：作用方式、試驗與核准狀態`}
   description={`${d.tagline}。整理作用方式、關鍵試驗、副作用與五個地區的核准狀態，附來源。`}
   name={d.nameZh}
   nameAlt={d.inn}
@@ -61,7 +61,7 @@ const facts = [
             <tr>
               <th scope="row">{MARKET_LABELS[a.market]}<small>{MARKET_AGENCY[a.market]}</small></th>
               <td><Badge tone={APPROVAL_LABELS[a.status]!.tone} size="m">{APPROVAL_LABELS[a.status]!.label}</Badge></td>
-              <td class="num">{a.date ?? '—'}</td>
+              <td class="num">{a.date ?? '—'}{a.dateNote && <small>{a.dateNote}</small>}</td>
               <td>{a.indication}{a.src && <Cite k={a.src} />}</td>
             </tr>
           ))}
@@ -144,7 +144,8 @@ const facts = [
     font-size: var(--fs-s);
     color: var(--c-fg-muted);
   }
-  th small {
+  th small,
+  td small {
     display: block;
     font-weight: var(--fw-regular);
     color: var(--c-fg-muted);
@@ -152,6 +153,10 @@ const facts = [
   th,
   .num {
     white-space: nowrap;
+  }
+  td small {
+    max-inline-size: 14em;
+    white-space: normal;
   }
   .trial {
     display: grid;

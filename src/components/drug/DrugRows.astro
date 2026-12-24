@@ -18,7 +18,7 @@ const { drugs } = Astro.props;
           <span class="drow__kind">{MODALITY_LABELS[d.modality]}</span>
           <span class="drow__name">
             <b>{d.nameZh}</b>
-            <span lang="en">{d.inn}</span>
+            <span>{[d.nameZh !== d.inn && d.inn, d.brands.find((b) => b.nameZh)?.nameZh ?? d.brands[0]!.name].filter(Boolean).join('・')}</span>
           </span>
           <span class="drow__tag">{d.tagline}</span>
           <span class="drow__markets">

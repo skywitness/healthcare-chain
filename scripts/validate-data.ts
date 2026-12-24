@@ -86,7 +86,7 @@ for (const f of files) {
   if (c === 'drugs') {
     const m = d.approvals.map((a: any) => a.market).join();
     if (m !== 'US,EU,JP,CN,TW') err(f, `approvals must list US, EU, JP, CN, TW in this order (got ${m})`);
-    for (const a of d.approvals) if (['approved', 'conditional'].includes(a.status) && (!a.date || !a.src)) err(f, `approval ${a.market}: needs date and src`);
+    for (const a of d.approvals) if (['approved', 'conditional'].includes(a.status) && (!(a.date || a.dateNote) || !a.src)) err(f, `approval ${a.market}: needs date (or dateNote) and src`);
   }
   if (c === 'companies' && d.financials) for (const y of d.financials.years) if (y.rnd > y.revenue * 50 && y.revenue > 100) warn(f, `${y.fy}: R&D ${y.rnd} looks out of scale with revenue ${y.revenue}`);
 }

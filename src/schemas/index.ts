@@ -67,10 +67,11 @@ export function makeSchemas(ref: Ref) {
     years: z
       .array(
         z.strictObject({
-          fy: z.string().regex(/^FY\d{4}$/),
+          /** FY2025 = 完整會計年度；2026-9M = 2026 年前三季累計 */
+          fy: z.string().regex(/^(FY\d{4}|\d{4}-9M)$/),
           end: IsoDate,
           revenue: z.number().nonnegative(),
-          /** 毛利率（%） */
+          /** 毛利率（%）：營收減營業成本，或公司列出的毛利 */
           grossMargin: z.number().min(-1000).max(100).optional(),
           /** 研發費用（百萬） */
           rnd: z.number().nonnegative().optional(),
@@ -175,6 +176,8 @@ export function makeSchemas(ref: Ref) {
           market: z.enum(MARKETS),
           status: z.enum(['approved', 'conditional', 'withdrawn', 'under-review', 'not-approved', 'unknown']),
           date: PartialDate.optional(),
+          /** 日期的補充，例如許可證曾換發 */
+          dateNote: z.string().optional(),
           indication: z.string(),
           src: z.string().optional(),
         }),

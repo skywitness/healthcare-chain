@@ -16,7 +16,8 @@
     "budgets": "tsx scripts/check-budgets.ts",
     "shots": "node scripts/capture-screenshots.mjs",
     "a11y": "node scripts/check-a11y.mjs",
-    "harvest": "tsx scripts/harvest/index.ts",
+    "og": "tsx scripts/make-og.mjs",
+    "harvest": "NODE_USE_ENV_PROXY=1 tsx scripts/harvest/index.ts",
     "verify": "npm run check && npm run validate && npm run lint:zh && npm run lint:content",
     "verify:dist": "npm run links && npm run budgets"
   },

@@ -85,16 +85,16 @@ const relTypes = [...new Set(rel.map((r) => r.type))];
             <tbody>
               {years.map((y) => (
                 <tr>
-                  <th scope="row">{y.fy.slice(2)}<small>截至 {y.end}</small></th>
+                  <th scope="row">{y.fy.startsWith('FY') ? y.fy.slice(2) : `${y.fy.slice(0, 4)} 前三季`}<small>截至 {y.end}</small></th>
                   <td><b>{amountZh(y.revenue)}{CURRENCY_LABELS[fin.currency]}</b><Cite k={y.src} /><i style={`inline-size: ${((y.revenue / max) * 100).toFixed(1)}%`} aria-hidden="true" />{y.note && <small>{y.note}</small>}</td>
-                  <td class="num">{y.grossMargin === undefined ? '未揭露' : `${y.grossMargin}%`}</td>
-                  <td>{y.rnd === undefined ? '未揭露' : <>{amountZh(y.rnd)}{CURRENCY_LABELS[fin.currency]}<i class="rnd" style={`inline-size: ${((y.rnd / max) * 100).toFixed(1)}%`} aria-hidden="true" /></>}</td>
+                  <td class="num">{y.grossMargin === undefined ? '—' : `${y.grossMargin.toFixed(1)}%`}</td>
+                  <td>{y.rnd === undefined ? '—' : <>{amountZh(y.rnd)}{CURRENCY_LABELS[fin.currency]}<i class="rnd" style={`inline-size: ${((y.rnd / max) * 100).toFixed(1)}%`} aria-hidden="true" /></>}</td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
-        <p class="co__note">{[fin.fiscalYearNote, '長條以同一比例表示。本站不提供股價、評等或投資建議。'].filter(Boolean).join(' ')}</p>
+        <p class="co__note">{[fin.fiscalYearNote, '「—」表示公司未單獨列出，或本站的資料來源沒有這一項。長條以同一比例表示。本站不提供股價、評等或投資建議。'].filter(Boolean).join(' ')}</p>
       </>
     ) : <p>{d.financialsNote}</p>}
   </section>

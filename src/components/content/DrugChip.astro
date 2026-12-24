@@ -13,4 +13,4 @@ if (!d && import.meta.env.DEV) console.warn(`[DrugChip] unknown drug id "${id}" 
 const hasSlot = Astro.slots.has('default');
 ---
 
-<Chip kind="drug" href={d ? drugHref(id) : undefined} color="var(--seg-pharma)" title={d ? `${d.nameZh}（${d.inn}）` : undefined}>{hasSlot ? <slot /> : (d?.nameZh ?? id)}</Chip>
+<Chip kind="drug" href={d ? drugHref(id) : undefined} color="var(--seg-pharma)" title={d ? `${d.nameZh}${d.nameZh === d.inn ? '' : `（${d.inn}）`}` : undefined}>{hasSlot ? <slot /> : (d?.nameZh ?? id)}</Chip>
