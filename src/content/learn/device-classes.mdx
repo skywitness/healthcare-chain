@@ -1,0 +1,220 @@
+---
+title: 醫療器材分幾級、怎麼上市
+subtitle: 分級看的是出事時有多嚴重，不是價錢
+description: 台灣和美國都把醫療器材依風險分成三級。看懂查驗登記、登錄、510(k)、De Novo 和 PMA 的差別，以及「FDA 核准」和「FDA 認證」為什麼不是同一件事。
+level: 1
+order: 6
+track: device
+minutes: 7
+prerequisites:
+  - chain-in-one-picture
+next:
+  - who-pays
+  - read-drug-news
+segments:
+  - medical-devices
+  - diagnostics-imaging
+glossary:
+  - device-class
+  - ivd
+  - ct-mri
+  - fda
+  - tfda
+keyTakeaways:
+  - 台灣和美國都把醫材分成三級，第三級風險最高，上市前要交的證據也最多。
+  - 分級看風險和用途，不看價錢。電腦斷層是第二等級，小小的人工水晶體是第三等級。
+  - 510(k) 證明的是「和已上市的產品實質相等」，PMA 才是第三級產品自己拿出科學證據。
+  - FDA 不發醫材的登記證書，看到「FDA 認證」要先存疑。
+sources:
+  - key: tw-mda
+    title: 醫療器材管理法
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030106
+    type: law
+    lang: zh-TW
+    published: "2020-01-15"
+    accessed: "2026-12-24"
+  - key: tw-class
+    title: 醫療器材分類分級管理辦法（含附表品項）
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030120
+    type: law
+    lang: zh-TW
+    published: "2023-08-22"
+    accessed: "2026-12-24"
+  - key: tw-listing
+    title: 醫療器材許可證核發與登錄及年度申報準則
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030128
+    type: law
+    lang: zh-TW
+    published: "2023-11-27"
+    accessed: "2026-12-24"
+  - key: tfda-devices
+    title: 醫療器材許可證資料集（資料集 9576）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9576
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-24"
+    note: 下載檔為 https://data.fda.gov.tw/data/opendata/export/68/csv；篩選未註銷、有效日期在 2026-12-24 以後，同一字號只算一次。
+  - key: fda-classify
+    title: Classify Your Medical Device
+    publisher: 美國 FDA
+    url: https://www.fda.gov/medical-devices/overview-device-regulation/classify-your-medical-device
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: fda-reclass
+    title: Overview of Medical Device Classification and Reclassification
+    publisher: 美國 FDA
+    url: https://www.fda.gov/about-fda/cdrh-transparency/overview-medical-device-classification-and-reclassification
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: fda-510k
+    title: Premarket Notification 510(k)
+    publisher: 美國 FDA
+    url: https://www.fda.gov/medical-devices/premarket-submissions-selecting-and-preparing-correct-submission/premarket-notification-510k
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: fda-denovo
+    title: De Novo Classification Request
+    publisher: 美國 FDA
+    url: https://www.fda.gov/medical-devices/premarket-submissions-selecting-and-preparing-correct-submission/de-novo-classification-request
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: fda-pma
+    title: Premarket Approval (PMA)
+    publisher: 美國 FDA
+    url: https://www.fda.gov/medical-devices/premarket-submissions-selecting-and-preparing-correct-submission/premarket-approval-pma
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: fda-market
+    title: How to Study and Market Your Device
+    publisher: 美國 FDA
+    url: https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/how-study-and-market-your-device
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: openfda-510k
+    title: openFDA：2025 年作成決定的 510(k) 資料庫紀錄
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/device/510k.json?search=decision_date:%5B2025-01-01+TO+2025-12-31%5D&count=decision_code.exact
+    type: dataset
+    lang: en
+    published: "2026-12-14"
+    accessed: "2026-12-24"
+    note: 決定碼 SESE、SESK、SESU、SESD（實質相等）加總為 510(k) 的件數；DENG 是 De Novo 准許的件數。
+  - key: openfda-pma
+    title: openFDA：2025 年作成決定的 PMA 資料庫紀錄
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/device/pma.json?search=decision_date:%5B2025-01-01+TO+2025-12-31%5D&count=supplement_type.exact
+    type: dataset
+    lang: en
+    published: "2026-12-14"
+    accessed: "2026-12-24"
+    note: 沒有補充申請類別的紀錄視為原始 PMA。
+  - key: openfda-p240036
+    title: openFDA：OmniaSecure MRI SureScan Lead 核准紀錄（PMA P240036）
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/device/pma.json?search=pma_number:P240036+AND+decision_date:2025-04-22
+    type: regulator
+    lang: en
+    published: "2025-04-22"
+    accessed: "2026-12-24"
+  - key: fda-certified
+    title: Are There "FDA Registered" or "FDA Certified" Medical Devices?
+    publisher: 美國 FDA
+    url: https://www.fda.gov/medical-devices/consumers-medical-devices/are-there-fda-registered-or-fda-certified-medical-devices-how-do-i-know-what-fda-approved
+    type: regulator
+    lang: en
+    published: "2021-03-03"
+    accessed: "2026-12-24"
+asOf: "2026-12-24"
+lastVerified: "2026-12-24"
+editorial:
+  status: fact-checked
+  author: writer-learn-b
+  checkedBy: checker-learn-b
+  checkedOn: "2026-12-24"
+---
+
+## 一句話解釋
+
+醫療器材依風險分級，風險越高，上市前要交的證據越多。台灣和美國都分三級：手術用的鑷子在最低一級，植入心臟的人工瓣膜在最高一級，兩者要過的關差很多。
+
+<Callout type="analogy" title="像考駕照，看的是撞到人會多嚴重">
+騎腳踏車不用考照，開小客車要考筆試和路考，開大客車的要求又更高。規定變嚴，是因為出事時傷到的人更多，和車子貴不貴沒有關係。醫療器材也是這樣分的：先問「壞掉或用錯會怎樣」，再決定要檢查到多細。
+</Callout>
+
+## 先分清楚：什麼算醫療器材
+
+台灣的《醫療器材管理法》把儀器、用具、軟體和體外診斷試劑都算進去。關鍵在作用方式：醫療器材主要不是靠藥理、免疫、代謝或化學的方法作用在人體上。<Cite k="tw-mda" />
+
+所以抽血檢查用的試劑（<Term id="ivd">體外診斷</Term>）是醫療器材，判讀影像的軟體也可能是。主要靠藥理或化學作用治病的產品，則歸藥品管。
+
+## 台灣：三個等級，兩條路
+
+台灣依風險把醫材分成三個<Term id="device-class">等級</Term>，每一種品項屬於哪一級，寫在法規的附表裡。<Cite k="tw-class" />
+
+| 等級 | 風險 | 附表裡的例子 |
+|---|---|---|
+| 第一等級 | 低 | 一般手術用手動式器械 |
+| 第二等級 | 中 | 臨床電子體溫計、輸液幫浦、電腦斷層掃描 X 光系統 |
+| 第三等級 | 高 | 植入式心律器的脈搏產生器、心臟瓣膜置換物（人工瓣膜）、人工水晶體 |
+
+從這張表看得出來，分級和價錢無關。<Term id="ct-mri">電腦斷層</Term>一台很貴，卻是第二等級；人工水晶體很小，因為要留在眼睛裡，列在第三等級。同一種東西也會因為用途不同而分級不同：外科手術時戴的口罩是第二等級，其他醫用口罩是第一等級。<Cite k="tw-class" />如果產品的功能或原理不在附表的範圍內，原則上先當第三等級看待。<Cite k="tw-class" />
+
+知道等級以後，有兩條路可以走。<Cite k="tw-mda" />
+
+- **查驗登記**：把資料送給衛福部審查，核准後拿到許可證。許可證最長五年，到期要申請展延。
+- **登錄**：政府公告的品項改在系統上登錄，之後每年十月要再申報一次。<Cite k="tw-listing" />
+
+另外，製造商還要建立品質管理系統，檢查合格、拿到製造許可才能生產（公告免除的品項例外）。沒有核准就製造或輸入來賣，最重可以關三年。<Cite k="tw-mda" />
+
+<Callout type="data" title="台灣現在有多少張有效的證">
+我們用<Term id="tfda">食藥署</Term>的公開資料計算，到 2026 年 12 月 24 日，有效的許可證與登錄字號共 36,067 個：第二等級 20,470 個，第一等級 13,610 個，第三等級 1,987 個。<Cite k="tfda-devices" />最高風險的產品只占大約 5.5%。
+</Callout>
+
+## 美國：三條常見的路
+
+美國 <Term id="fda">FDA</Term> 也分三級。第一級裡大約 74% 的品項，不用先送 510(k) 就能賣。<Cite k="fda-classify" />其他產品常走下面三條路。
+
+- **510(k)**：證明新產品和一個已經合法上市的產品「實質相等」，也就是用途相同，而且一樣安全、有效。<Cite k="fda-510k" />多數第二級產品走這條。<Cite k="fda-market" />
+- **De Novo**：產品是全新的，找不到可以比的對象，但風險不高。通過後會列入第一級或第二級，以後別人可以拿它來比。<Cite k="fda-denovo" />
+- **PMA**：給第三級產品，是 FDA 要求最嚴的一種。公司要拿出足夠的科學證據，證明這個產品本身安全而且有效。<Cite k="fda-pma" />
+
+<StatGrid title="2025 年 FDA 作成的決定" items={[{ label: "510(k)", value: "3,198 件" }, { label: "De Novo", value: "27 件" }, { label: "PMA（不含變更申請）", value: "40 件" }]} caption="本站以 openFDA 資料庫計算，資料更新到 2026-12-14" />
+
+510(k) 的件數是 PMA 的 80 倍左右。<Cite k="openfda-510k" /><Cite k="openfda-pma" />所以從件數看，新聞裡「取得 FDA 上市許可」的醫材，多半走的是 510(k)。這 3,198 件裡，有 66 件的申請人地址在台灣。
+
+## 「FDA 認證」為什麼要存疑
+
+FDA 對這幾條路用的字不一樣。走 510(k) 叫「cleared」（准許上市），走 PMA 叫「approved」（核准）。<Cite k="fda-510k" /><Cite k="fda-pma" />兩個都是合法上市，但背後的證據不同。
+
+還有一種是「registered」（已登記），只代表工廠向 FDA 登記過，不代表產品被審查過。FDA 說得很明白：它不發醫材的登記證書，拿這種證書暗示產品通過審查，是違法的標示。<Cite k="fda-certified" />
+
+<DeepDive title="510(k) 的比較對象，可以一路往前推">
+
+510(k) 拿來比的那個產品，英文叫 predicate。它可以是 1976 年 5 月 28 日以前就在賣的產品，也可以是另一個靠 510(k) 上市的產品。<Cite k="fda-510k" />所以甲和乙比、乙和更早的丙比，一條線可以拉很長。
+
+這種設計讓小幅改良不用每次都從頭證明。讀的時候也要記得它的限制：通過 510(k) 的意思是「和比較對象一樣安全有效」，不等於這個產品自己做過大型臨床試驗。FDA 說，PMA 需要臨床證據，510(k) 只有一部分需要。<Cite k="fda-market" />
+
+那全新的產品怎麼辦？1976 年以後才出現的新種類，不管風險高低，一開始都自動算第三級。<Cite k="fda-reclass" />De Novo 就是給低到中風險的新產品一個出口，不必硬走 PMA。
+
+</DeepDive>
+
+## 和產業鏈的關係
+
+分級決定一個產品要花多少時間和力氣才能上市，所以同樣在<SegmentChip id="medical-devices" />這一環，各家公司面對的門檻很不一樣。<CompanyChip id="pegavision" />和<CompanyChip id="st-shine" />所在的軟式隱形眼鏡，每天取下的是第二等級，可以連續配戴多天的是第三等級。<Cite k="tw-class" /><CompanyChip id="medtronic" />在 2025 年 4 月取得核准的一款植入式去顫器導線，則是第三級產品，走的是 PMA。<Cite k="openfda-p240036" />
+
+<SegmentChip id="diagnostics-imaging" />的產品橫跨影像設備和檢驗試劑，<SegmentChip id="digital-health" />的軟體也可能要照醫材的規定走。
+
+上市之後，事情還沒結束。台灣規定廠商和醫院發現嚴重不良事件要通報，產品可能傷人時，許可證所有人或登錄者要主動通報，並採取回收等措施。<Cite k="tw-mda" />
+
+下次看到醫材上市的新聞，先問兩件事：它是第幾級？走的是哪一條路？接下來可以讀<LearnLink id="who-pays">誰在付錢</LearnLink>，看產品上市後由誰買單。

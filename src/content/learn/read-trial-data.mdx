@@ -1,0 +1,174 @@
+---
+title: 看懂試驗數據：對照組、終點與統計顯著
+subtitle: 拿一個 17,604 人的真實試驗，一格一格看
+description: 用公開登錄的 SELECT 試驗結果，示範怎麼看對照組、主要終點、相對和絕對差距、信賴區間、p 值、副作用，以及哪些人沒有被收進試驗。
+level: 2
+order: 9
+track: system
+minutes: 11
+prerequisites:
+  - trial-phases
+  - read-drug-news
+next:
+  - how-drugs-are-made
+segments:
+  - clinical-cro
+glossary:
+  - control-group
+  - placebo
+  - randomization
+  - double-blind
+  - endpoint
+  - p-value
+  - side-effect
+keyTakeaways:
+  - 「風險降低 20%」和「追蹤 3 年多，每 100 人少 1.5 人」可以是同一個結果，兩個都要看。
+  - 信賴區間告訴你差距可能落在哪個範圍，比單看 p 值有用。
+  - p 值小只代表差距不太像巧合，不代表差距很大。
+  - 看完好處要看代價：這個試驗的用藥組有 16.6% 因不良事件永久停藥，安慰劑組是 8.2%。
+  - 沒有被收進試驗的人，不能直接套用試驗的結果。
+sources:
+  - key: nct03574597
+    title: SELECT（NCT03574597）：Semaglutide Effects on Cardiovascular Outcomes in People With Overweight or Obesity
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT03574597
+    type: registry
+    lang: en
+    published: "2024-08-30"
+    accessed: "2026-12-24"
+  - key: select-paper
+    title: Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes
+    publisher: New England Journal of Medicine／PubMed
+    url: https://pubmed.ncbi.nlm.nih.gov/37952131/
+    type: paper
+    lang: en
+    published: "2023-11-11"
+    accessed: "2026-12-24"
+    note: 摘要以 NCBI 官方 API（E-utilities）讀取。
+  - key: fda-wegovy
+    title: WEGOVY（semaglutide）美國仿單，2024 年 3 月版，表 5
+    publisher: 美國 FDA
+    url: https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/215256s011lbl.pdf
+    type: regulator
+    lang: en
+    published: "2024-03"
+    accessed: "2026-12-24"
+  - key: asa-pvalue
+    title: American Statistical Association Releases Statement on Statistical Significance and P-Values
+    publisher: American Statistical Association
+    url: https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf
+    type: association
+    lang: en
+    published: "2016-03-07"
+    accessed: "2026-12-24"
+  - key: tfda-licences
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-24"
+asOf: "2026-12-24"
+lastVerified: "2026-12-24"
+editorial:
+  status: fact-checked
+  author: writer-learn-b
+  checkedBy: checker-learn-b
+  checkedOn: "2026-12-24"
+---
+
+## 一句話解釋
+
+看試驗數據要依序問：和誰比、比什麼、差多少、這個差距有多確定、付出什麼代價、適用在誰身上。只記得「風險降低 20%」，等於只看了其中一格。
+
+這篇用一個真的試驗來練習。SELECT 是諾和諾德（Novo Nordisk）主辦的三期試驗，測試 <DrugChip id="semaglutide" /> 能不能讓有心血管疾病、體重過重或肥胖、但沒有糖尿病的人，少發生心肌梗塞、中風或心血管死亡。<Cite k="nct03574597" />結果都公開在登錄網站上，任何人都能查。
+
+<StatGrid title="SELECT 試驗的基本資料" items={[{ label: "受試者", value: "17,604 人" }, { label: "地點", value: "41 國" }, { label: "平均追蹤", value: "39.8 個月" }, { label: "對照組", value: "安慰劑" }]} caption="ClinicalTrials.gov 與論文摘要，波多黎各併入美國計；台灣也有 5 個試驗點" />
+
+<Callout type="analogy" title="像比較兩條上學路線">
+想知道新路線有沒有比較快，不能只走一次就下結論。你會找兩群條件差不多的同學，抽籤決定誰走哪一條，走一整個學期再比平均時間。還要問：快了幾分鐘？是每天都快，還是剛好那幾天沒塞車？新路線有沒有比較危險？看試驗數據，就是在問同樣的問題。
+</Callout>
+
+## 先看設計：和誰比、怎麼分組
+
+這個試驗用抽籤把人分成兩組，8,803 人用藥，8,801 人用<Term id="placebo">安慰劑</Term>，兩組都照常接受原本的標準治療。這叫<Term id="randomization">隨機分派</Term>。抽籤的好處是兩組一開始就很像：平均年齡都是 61.6 歲。<Cite k="nct03574597" />最後兩組出現差別，才比較能歸因於藥。
+
+受試者、照顧的人、研究人員和評估結果的人都不知道誰用了藥，也就是<Term id="double-blind">雙盲</Term>。<Cite k="nct03574597" />這能避免期待影響判斷。如果一則新聞沒有提到<Term id="control-group">對照組</Term>，後面的數字就要保守看待。
+
+## 終點：事先說好要比什麼
+
+<Term id="endpoint">主要終點</Term>是「第一次發生心血管死亡、非致命心肌梗塞或非致命中風」，三件事合在一起算。<Cite k="nct03574597" />這叫複合終點，好處是事件比較多，容易看出差別。
+
+讀複合終點時，要拆開來看是哪一項在變。登錄資料列出的人數如下。<Cite k="nct03574597" />
+
+| 事件 | 用藥組（8,803 人） | 安慰劑組（8,801 人） |
+|---|---|---|
+| 主要終點（三項合計，只算第一次） | 569 | 701 |
+| 非致命心肌梗塞 | 234 | 322 |
+| 心血管死亡 | 223 | 262 |
+| 非致命中風 | 154 | 165 |
+
+同一個人可能發生不只一項，所以三項加起來會超過合計。三項都是用藥組比較少，但差最多的是心肌梗塞，中風只差 11 人。美國仿單也註明，單看心血管死亡，這個試驗沒有確認用藥比安慰劑好。<Cite k="fda-wegovy" />所以合計達標，不代表三件事都各自證明有效。
+
+## 相對差距和絕對差距，兩個都要看
+
+用藥組有 6.5% 發生主要終點，安慰劑組是 8.0%。<Cite k="select-paper" />同一組數字，有兩種說法。
+
+<Compare title="同一個結果，兩種說法" left={{ title: "相對差距", items: ["風險比 0.80", "常說成「風險降低 20%」", "只說少了幾成，沒說原本有多少"] }} right={{ title: "絕對差距", items: ["8.0% 減 6.5%，差 1.5 個百分點", "追蹤 3 年多，每 100 人大約少 1.5 人發生", "換算約 67 人用藥 3 年多，少 1 人發生"] }} caption="絕對差距由本站依登錄的人數計算，期間是平均追蹤 39.8 個月" />
+
+兩種都是真的，但「降低 20%」不是「100 個用藥的人裡有 20 個受惠」。換個方向看就清楚：這 3 年多裡，安慰劑組每 100 人有 92 人沒有發生這些事件，用藥組大約是 93.5 人。
+
+同樣是相對降低 20%，影響多少人要看原本的風險。原本風險是 1%，會降到 0.8%，1,000 人裡少 2 人；原本是 30%，會降到 24%，1,000 人裡少 60 人。SELECT 收的是已經有心血管疾病的人，風險本來就比一般人高。所以新聞只給其中一個數字時，要去找另一個。
+
+## 信賴區間和 p 值：這個差距有多確定
+
+登錄資料寫的風險比是 0.80，95% 信賴區間是 0.72 到 0.89。<Cite k="nct03574597" />（論文和美國仿單寫 0.72 到 0.90；仿單註明，那是配合期中分析的設計調整過的結果。<Cite k="select-paper" /><Cite k="fda-wegovy" />）可以這樣理解：0.80 是最好的估計，但真正的數字可能落在這個範圍裡，也就是降低 11% 到 28% 左右。絕對差距也有範圍：本站用同一組人數試算，大約是 0.7 到 2.3 個百分點，所以「67 人」也只是估計值，可能是 44 人，也可能是 136 人。
+
+看風險比時，1 是關鍵。1 代表兩組一樣。整個區間都在 1 以下，才能說用藥組比較少發生；如果區間跨過 1，就不能排除沒有差別。上面說的心血管死亡就是這樣，區間是 0.71 到 1.01。<Cite k="fda-wegovy" />
+
+<Term id="p-value">p 值</Term>回答另一個問題：假如藥其實沒有用，光靠運氣看到這麼大、或更大差距的機會有多高？這裡的 p 值小於 0.0001，<Cite k="nct03574597" />很難用巧合解釋。習慣上小於 0.05 就叫「統計顯著」。
+
+但是 p 值有兩件事不能說。美國統計學會提醒，p 值不是「假設為真的機率」，也不能衡量效果有多大、有多重要。<Cite k="asa-pvalue" />
+
+## 代價：副作用和中途停藥
+
+好處要和代價放在一起看。因為不良事件而永久停藥的，用藥組有 16.6%，安慰劑組有 8.2%，前者大約是後者的兩倍。<Cite k="select-paper" />常見的<Term id="side-effect">副作用</Term>多半在腸胃。<Cite k="nct03574597" />
+
+| 不良事件 | 用藥組 | 安慰劑組 |
+|---|---|---|
+| 噁心 | 18.1% | 3.8% |
+| 腹瀉 | 10.6% | 4.0% |
+| 便秘 | 8.1% | 2.6% |
+| 嘔吐 | 6.5% | 1.0% |
+
+看副作用一定要和對照組比。這個試驗裡，兩組各有大約 1,790 人得過 COVID-19，<Cite k="nct03574597" />用藥組的人數看起來很多，但兩組差不多，就不能怪到藥身上。嚴重不良事件（包括心臟病發作等住院事件）的比例，用藥組是 33.4%，安慰劑組是 36.4%。<Cite k="nct03574597" />
+
+## 誰沒有被收進來
+
+這個試驗只收 45 歲以上、BMI 27 以上，而且已經得過心肌梗塞、中風或有周邊動脈疾病的人。有糖尿病、過去 60 天內剛發生心肌梗塞或中風、末期腎病、慢性胰臟炎，或近五年得過癌症（部分皮膚癌等例外）的人，都不能參加。<Cite k="nct03574597" />受試者有 72% 是男性。<Cite k="nct03574597" />
+
+所以結果不能直接套用到沒有心臟病的年輕人，也不能套用到糖尿病人；這些族群要看別的試驗。在台灣，這個成分的週纖達許可證適應症，包含讓有心血管疾病、BMI 27 以上的成人降低這類事件的風險，和試驗收的人相近。<Cite k="tfda-licences" />
+
+最後看誰出錢。SELECT 由賣這個藥的公司主辦。<Cite k="nct03574597" />這很常見，也不代表結果不可信，但讀的時候要知道。
+
+<DeepDive title="為什麼要收一萬七千人？">
+
+因為差距小，人數要夠多才看得出來。我們做個簡單的試算：假設每組只收 1,000 人，結果一樣是 6.5% 對 8.0%，也就是 65 人對 80 人。用常見的比例檢定計算，p 值大約是 0.2，會被判定為「不顯著」。
+
+藥的效果沒有變，變的只是人數。反過來也成立：人數非常多時，很小、對病人沒什麼意義的差距也可能變成「統計顯著」。
+
+這帶來兩個提醒。
+
+- 小型試驗「沒有顯著差異」，不等於證明藥沒有用，可能只是人數不夠。
+- 大型試驗「有顯著差異」，要回頭看絕對差距，判斷它夠不夠重要。
+
+</DeepDive>
+
+## 和產業鏈的關係
+
+要在 41 個國家收 17,604 人，再追蹤三年多，藥廠常把一部分工作委託出去。<SegmentChip id="clinical-cro" />這一環的公司，例如<CompanyChip id="iqvia" />和<CompanyChip id="icon" />，就是幫忙找醫院、管理資料、監督品質。這類大型試驗也很花錢，所以多半由<SegmentChip id="pharma" />出手，例如<CompanyChip id="novo-nordisk" />。
+
+試驗數據還會影響後面的環節。主管機關用它決定准不准，<SegmentChip id="payers" />用它判斷值不值得付。下次看到「降低 20%」，記得問一句：從多少降到多少？
+
+這篇只教怎麼讀數字，不是用藥建議。想知道這些藥怎麼做出來，請看<LearnLink id="how-drugs-are-made">藥怎麼做出來</LearnLink>。

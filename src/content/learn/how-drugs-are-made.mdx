@@ -1,0 +1,197 @@
+---
+title: 藥怎麼做出來：原料藥、製劑與 CDMO
+subtitle: 化學合成、養細胞、一人一批，三種完全不同的工廠
+description: 從原料藥到製劑，比較小分子、生物藥和細胞治療的生產方式，說明 GMP 為什麼重要、CDMO 在做什麼，以及原料藥工廠分布近五年的變化。
+level: 2
+order: 10
+track: drug
+minutes: 10
+prerequisites:
+  - drug-types
+next:
+  - generics-and-biosimilars
+  - chain-in-one-picture
+segments:
+  - api-materials
+  - cdmo
+  - generics-biosimilars
+glossary:
+  - api
+  - formulation
+  - small-molecule
+  - biologic
+  - monoclonal-antibody
+  - cell-therapy
+  - bioreactor
+  - gmp
+  - cdmo
+keyTakeaways:
+  - 藥分兩段做：先做出有效成分（原料藥），再加工成能用的樣子（製劑）。
+  - 小分子靠化學合成，生物藥靠活細胞生產，自體細胞治療則是一位病人做一批。
+  - GMP 管的是整個生產過程，因為成品抽驗只看得到一小部分。
+  - 交給 CDMO 生產，委託的藥廠仍然要為品質負最終責任。
+  - 換原料來源或改製法，通常要先經主管機關核准。
+sources:
+  - key: tw-paa
+    title: 藥事法
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030001
+    type: law
+    lang: zh-TW
+    published: "2026-03-04"
+    accessed: "2026-12-24"
+  - key: label-lipitor
+    title: openFDA：Lipitor 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LIPITOR%22&limit=1
+    type: regulator
+    lang: en
+    published: "2024-04-15"
+    accessed: "2026-12-24"
+  - key: label-humira
+    title: openFDA：Humira 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22HUMIRA%22&limit=1
+    type: regulator
+    lang: en
+    published: "2025-12-23"
+    accessed: "2026-12-24"
+  - key: label-kymriah
+    title: openFDA：Kymriah 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=tisagenlecleucel&limit=1
+    type: regulator
+    lang: en
+    published: "2025-12-16"
+    accessed: "2026-12-24"
+  - key: fda-biologics
+    title: What Are "Biologics" Questions and Answers
+    publisher: 美國 FDA
+    url: https://www.fda.gov/about-fda/center-biologics-evaluation-and-research-cber/what-are-biologics-questions-and-answers
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: fda-biosimilars
+    title: Biosimilars Basics for Patients
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/biosimilars/biosimilars-basics-patients
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: fda-cgmp
+    title: Facts About the Current Good Manufacturing Practice (CGMP)
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/pharmaceutical-quality-resources/facts-about-current-good-manufacturing-practice-cgmp
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: ema-gmp
+    title: Good manufacturing practice
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/human-regulatory-overview/research-development/compliance-research-development/good-manufacturing-practice
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: fda-quality-agreements
+    title: "Contract Manufacturing Arrangements for Drugs: Quality Agreements（Guidance for Industry）"
+    publisher: 美國 FDA
+    url: https://www.fda.gov/media/86193/download
+    type: regulator
+    lang: en
+    published: "2016-11"
+    accessed: "2026-12-24"
+  - key: fda-quality-2025
+    title: FY2025 Report on the State of Pharmaceutical Quality
+    publisher: 美國 FDA
+    url: https://www.fda.gov/media/188153/download
+    type: regulator
+    lang: en
+    published: "2026"
+    accessed: "2026-12-24"
+asOf: "2026-12-24"
+lastVerified: "2026-12-24"
+editorial:
+  status: fact-checked
+  author: writer-learn-b
+  checkedBy: checker-learn-b
+  checkedOn: "2026-12-24"
+---
+
+## 一句話解釋
+
+做藥分兩段：先做出真正有作用的成分，叫原料藥；再把它加工成藥錠、針劑等能用的樣子，叫製劑。成分不同，做法就完全不同，有的靠化學反應，有的靠活細胞，有的要替每位病人單獨做一批。
+
+<Callout type="analogy" title="餅乾、啤酒和訂做的西裝">
+小分子藥像烤餅乾，照食譜混合、加熱，每一批幾乎一樣。生物藥像釀啤酒，真正在工作的是活的酵母，溫度差一點，味道就會變。細胞治療像訂做西裝，要先拿到你的布料，做好的那一套也只適合你。三種都需要工廠，但設備、時間和成本很不一樣。
+</Callout>
+
+## 從原料藥到製劑
+
+台灣的《藥事法》把藥品分成原料藥和製劑：製劑是用<Term id="api">原料藥</Term>加工調製，做成一定劑型和劑量的藥品。<Cite k="tw-paa" />
+
+病人拿到的一顆藥錠，有效成分以外還有很多東西。以降血脂藥<DrugChip id="atorvastatin" />為例，藥錠裡另外有碳酸鈣、乳糖和硬脂酸鎂等成分。<Cite k="label-lipitor" />這些叫賦形劑，用來讓藥錠成形、好壓製、能在體內散開。把原料藥變成<Term id="formulation">製劑</Term>，是另一門專業。
+
+## 三種做法，三種工廠
+
+| | 小分子藥 | 生物藥 | 自體細胞治療 |
+|---|---|---|---|
+| 例子 | atorvastatin | adalimumab | tisagenlecleucel |
+| 怎麼來 | 化學合成 | 活細胞生產 | 病人自己的細胞 |
+| 一批給誰 | 很多人 | 很多人 | 一個人 |
+
+**小分子藥。** <Term id="small-molecule">小分子</Term>用化學反應一步步組成，結構清楚。FDA 說，大多數藥都是化學合成、結構已知。<Cite k="fda-biologics" />
+
+**生物藥。** <DrugChip id="adalimumab" />是一種<Term id="monoclonal-antibody">單株抗體</Term>，由倉鼠卵巢細胞（CHO 細胞）生產，再經過純化，步驟裡包括去除病毒。<Cite k="label-humira" />它的分子量大約 148,000 道耳頓，<Cite k="label-humira" />atorvastatin 藥錠用的鈣鹽大約 1,209，<Cite k="label-lipitor" />兩者差了 120 倍左右。生產用的細胞養在<Term id="bioreactor">生物反應器</Term>裡，也就是能控制溫度和養分的大槽。
+
+<Term id="biologic">生物藥</Term>多半怕熱，也容易被微生物汙染，所以從最早的步驟就要無菌操作。<Cite k="fda-biologics" />而且因為來源是活的，同一種藥的不同批次之間，有小差異是正常的。<Cite k="fda-biosimilars" />這也是為什麼後來推出的版本叫生物相似藥，而不是學名藥。
+
+**細胞治療。** <DrugChip id="tisagenlecleucel" />是一種 CAR-T <Term id="cell-therapy">細胞治療</Term>，從病人自己的血液開始做。流程大致如下。<Cite k="label-kymriah" />
+
+<FlowSteps title="一份 CAR-T 怎麼做" steps={[{ title: "抽血分離", detail: "從病人血液取出免疫細胞" }, { title: "改造", detail: "用病毒載體放進新的基因" }, { title: "培養", detail: "讓改造後的細胞增加" }, { title: "冷凍", detail: "做成懸浮液後冷凍保存" }, { title: "檢驗出貨", detail: "通過無菌檢測，裝進這位病人專用的袋子" }]} caption="依 Kymriah 美國仿單整理" />
+
+用藥前還要核對身分，因為每一袋只能給原本那位病人。<Cite k="label-kymriah" />前兩種藥可以靠放大產量攤低成本，一人一批的做法就很難。
+
+## GMP：品質是做出來的，不是驗出來的
+
+你可能會想，成品抽幾顆檢驗就好。FDA 舉過一個例子：一批 200 萬顆的藥錠，可能只抽 100 顆檢驗。抽驗太少，單靠它看不出整批的品質；病人自己用看的、聞的也分辨不出來。<Cite k="fda-cgmp" />
+
+所以品質要在生產過程裡就做好。這套規範叫<Term id="gmp">優良製造規範（GMP）</Term>，管廠房、設備、原料、人員訓練、操作程序和異常調查。<Cite k="fda-cgmp" />FDA 說它是最低要求。<Cite k="fda-cgmp" />
+
+GMP 跟著市場走，不看工廠在哪裡。藥要賣到歐盟，不管工廠在哪個國家，都要符合歐盟的 GMP。<Cite k="ema-gmp" />台灣的製藥廠要符合優良製造準則、檢查合格，才能取得製造許可；把藥輸入台灣的國外工廠，也適用同樣的規定。<Cite k="tw-paa" />
+
+## 為什麼找別人做：CDMO
+
+很多公司擅長找藥，不想自己蓋工廠，就委託<Term id="cdmo">委託開發製造公司（CDMO）</Term>。CDMO 除了代工，也常幫忙把實驗室的做法放大成工廠能穩定生產的製程。
+
+委外不代表責任也一起轉出去。FDA 的指引說，委託的藥廠（文件裡稱為 owner）要負最終責任，管好委外的工作和買來的原料，成品能不能放行也由它決定。合約可以把某項工作分給其中一方，但雙方都不會因此免除 GMP 的責任；代工廠自己也要遵守。<Cite k="fda-quality-agreements" />
+
+原料藥工廠的分布也在變。FDA 分析美國公司申請的藥品，看原料藥在哪些地方生產。<Cite k="fda-quality-2025" />
+
+| 原料藥工廠所在地 | 2020 年 | 2025 年 |
+|---|---|---|
+| 歐洲 | 34% | 30.8% |
+| 印度 | 17.9% | 21.2% |
+| 美國 | 22.9% | 21.1% |
+| 中國 | 12.2% | 14.7% |
+
+讀這張表要小心：它算的是工廠數的比例，不是產量，而且只包含美國公司申請的藥。比例下降也不代表工廠搬走了：FDA 說，主因是中國和印度的工廠增加，美國和歐洲的工廠數大致持平。<Cite k="fda-quality-2025" />
+
+<DeepDive title="為什麼不能說換工廠就換？">
+
+一顆藥核准時，主管機關審的不只是成分。台灣申請藥品許可證，要交出成分、原料藥來源、規格、製法的要點和檢驗方法。<Cite k="tw-paa" />
+
+核准以後，沒有衛福部同意，就不能變更原來登記的事項。<Cite k="tw-paa" />所以想換一家便宜的原料藥供應商，或把生產移到另一家 CDMO，可能要重新送資料、等審查。
+
+這會讓合作關係比較穩定：換供應商要花時間和錢，藥廠不會輕易更換。反過來說，如果某家工廠被查出嚴重的 GMP 問題，短時間內也可能找不到替代。
+
+</DeepDive>
+
+## 和產業鏈的關係
+
+<SegmentChip id="api-materials" />負責第一段。台灣的<CompanyChip id="scinopharm" />、<CompanyChip id="sci-pharmtech" />和<CompanyChip id="formosa-labs" />都在這一環，國外則有瑞士的<CompanyChip id="bachem" />。
+
+<SegmentChip id="cdmo" />替別人生產。國際上有<CompanyChip id="lonza" />、<CompanyChip id="samsung-biologics" />和<CompanyChip id="wuxi-apptec" />，台灣有<CompanyChip id="bora" />和<CompanyChip id="eirgenix" />。
+
+專利到期之後，<SegmentChip id="generics-biosimilars" />會接手。小分子的學名藥可以照同樣的成分合成；生物藥來自活的來源，沒辦法完全照抄，所以生物相似藥要交的資料通常多得多。<Cite k="fda-biosimilars" />差別在哪裡，可以看<LearnLink id="generics-and-biosimilars">學名藥和生物相似藥</LearnLink>。
+
+下次看到「某某藥廠缺貨」或「和 CDMO 簽約」的新聞，先想它是哪一種藥。這會決定需要哪一種工廠，也決定找替代有多難。
