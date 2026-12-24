@@ -13,7 +13,7 @@
 - 用 Bash 的 `curl -sL --compressed -m 40 -A "Mozilla/5.0 (compatible; healthcare-chain-research)" <url>` 讀網頁，用 `python3 -I` 去掉 HTML 標籤後再看需要的段落，不要把整頁印出來。Node 的 fetch 要設 `NODE_USE_ENV_PROXY=1`。
 - 使用者已開放所有公開網站，可以直接讀公司投資人頁面、新聞稿平台、主管機關與期刊。網站自己回 403、要求登入或驗證時就放棄，不要用快取、轉址、代理服務或假冒瀏覽器繞過，換別的來源。（www.sec.gov 與 www.lonza.com 會拒絕自動讀取；data.sec.gov 可以。）
 - 好用的官方 API：clinicaltrials.gov/api/v2、api.fda.gov（drug/label、drug/drugsfda、device/510k、device/pma）、data.sec.gov/api/xbrl、openapi.twse.com.tw、www.tpex.org.tw/openapi。
-- 不要在任何請求裡放使用者的姓名或信箱。
+- 不要在任何請求裡放使用者的姓名或信箱，也不要編造聯絡資訊（例如假信箱）。User-Agent 只寫 `healthcare-chain-research`；對方要求聯絡信箱才給讀的，就放棄那個來源。
 - WebSearch 可用來找線索，一般用 standard。
 
 ## 已查好的證據（直接用，仍要註明原始網址）
