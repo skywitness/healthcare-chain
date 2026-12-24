@@ -1,0 +1,85 @@
+name: Schrödinger
+nameZh: 薛丁格
+aliases: [Schrodinger, Schrödinger Inc.]
+website: https://www.schrodinger.com
+hq: { cityZh: 紐約, country: US }
+region: US
+founded: 1990
+ownership: listed
+listings:
+  - { exchange: NASDAQ, ticker: SDGR }
+primarySegment: drug-discovery
+segments: [drug-discovery]
+role: 賣分子模擬軟體給藥廠，也用同一套軟體和藥廠合作找新藥
+summary: 薛丁格成立於 1990 年，做的是用電腦預測分子行為的軟體，讓化學家在動手合成之前先淘汰不合適的候選藥。2025 年營收 2.56 億美元，將近八成來自軟體。它也和藥廠合作開發新藥、參與創辦新藥公司，藉由頭期款、里程碑金和持股分到成果。
+products:
+  - name: Maestro、FEP+
+    category: 分子模擬軟體
+    description: 用物理計算預測候選藥和標靶結合得多緊，藥廠據此決定先合成哪些分子。
+    src: about
+  - name: LiveDesign
+    category: 研發協作平台
+    description: 讓化學家、生物學家在同一個網頁平台上看資料、提出設計。禮來的 TuneLab 模型也接在上面。
+    src: lilly
+  - name: Bunsen
+    category: AI 研究助理
+    description: 2026 年 7 月推出搶先體驗版，能替研究人員規劃並執行分子模擬流程。
+    src: bunsen
+  - name: SGR-1505
+    category: 試驗中的候選藥
+    description: 自行開發的 MALT1 抑制劑，用於復發或難治的 B 細胞血液癌症。公司正在完成一期試驗，並尋找合作夥伴接手開發。台灣未核准。
+    src: fy2025
+facts:
+  - { label: 2025 年軟體年度合約金額, value: 1.985 億美元, asOf: "2025-12-31", src: fy2025, note: "年增 4%，包含非商業客戶", basis: company }
+  - { label: 每年合約超過 100 萬美元的商業客戶, value: 27 家, asOf: "2025-12-31", src: fy2025, note: 2024 年為 29 家, basis: company }
+  - { label: 前 20 大藥廠的年度合約金額, value: "8,080 萬美元", asOf: "2025-12-31", src: fy2025, note: "比 2024 年增加 15.3%", basis: company }
+  - { label: 2026 年第三季營收, value: "6,450 萬美元", asOf: "2026-09-30", src: q3-2026, note: "比前一年同季增加 19%", basis: company }
+financials:
+  currency: USD
+  years:
+    - { fy: FY2023, end: "2023-12-31", revenue: 216.7, grossMargin: 64.9, rnd: 181.8, src: sec-facts }
+    - { fy: FY2024, end: "2024-12-31", revenue: 207.5, grossMargin: 63.6, rnd: 201.8, src: sec-facts }
+    - { fy: FY2025, end: "2025-12-31", revenue: 255.9, grossMargin: 55.7, rnd: 173.1, src: sec-facts }
+relationships:
+  - { company: novartis, type: customer, note: 2024 年簽下多標靶合作與三年期軟體授權, src: novartis }
+  - { company: eli-lilly, type: partner, note: 把禮來的 TuneLab 模型接進 LiveDesign, src: lilly }
+  - { company: insilico, type: competitor, note: 同樣替藥廠做電腦輔助的藥物探索 }
+story:
+  - heading: 它的軟體在做什麼？
+    text: 找新藥像在幾十億把鑰匙裡找一把能開鎖的。傳統做法是一把一把做出來試，薛丁格的軟體則先用物理定律計算每個分子和標靶貼合的程度，再用機器學習加快篩選，讓實驗室只合成最有希望的那些。藥廠按年付費使用，2025 年有 27 家商業客戶每年付超過 100 萬美元。
+    src: [about, fy2025]
+  - heading: 錢從哪裡來？
+    text: 2025 年軟體營收 1.995 億美元，藥物探索營收 5,640 萬美元。後者來自合作案的頭期款與里程碑金，時間點不固定。例如 2024 年和諾華的合作：頭期款 1.5 億美元，研發與審查里程碑金最高 8.92 億美元，銷售里程碑金最高 13.8 億美元。它也參與創辦新藥公司，例如 Nimbus 與 Structure Therapeutics，這類合作累計帶進超過 7.5 億美元。
+    src: [fy2025, novartis, tectora]
+  - heading: 有沒有藥真的做出來？
+    text: 有，但都由合作夥伴完成。早年和 Agios 合作的 Idhifa 與 Tibsovo 都已在美國核准。目前進度最前面的是 zasocitinib，由薛丁格和 Nimbus 共同發明，後來被武田買下，用於中重度乾癬。美國 FDA 在 2026 年 9 月受理並列為優先審查，目前還沒有核准，台灣也未核准。自己主導的藥還沒有一個上市：血癌候選藥 SGR-2921 在一期試驗中有兩名病人死亡，公司認為與藥物有關，2025 年 8 月停止開發。
+    src: [pipeline, q3-2026, sgr-2921]
+  - heading: 要注意什麼？
+    text: 它正把軟體從裝在客戶電腦改成雲端租用。舊制在簽約時就認列大部分營收，新制要分期認列，所以轉換期間的軟體營收會比實際簽約情況難看，公司改用年度合約金額來說明。2025 年既有客戶的淨留存率是 100%，低於 2024 年的 113%，代表既有客戶的合約總額大致持平，不像前一年還在加買。
+    src: [fy2025]
+timeline:
+  - { date: "1990", title: 薛丁格公司成立, kind: founding, src: about }
+  - { date: "2024-11-12", title: 與諾華簽下多標靶新藥合作與軟體授權, kind: deal, upfront: 1.5 億美元, milestones: 研發與審查最高 8.92 億美元，銷售最高 13.8 億美元，另有權利金, src: novartis }
+  - { date: "2025-08-14", title: 停止開發血癌候選藥 SGR-2921, detail: 一期試驗中有兩名病人的死亡被認為與藥物有關。, kind: trial, src: sgr-2921 }
+  - { date: "2026-01-09", title: 與禮來合作，把 TuneLab 模型接進 LiveDesign, kind: deal, src: lilly }
+  - { date: "2026-07-27", title: 推出 AI 研究助理 Bunsen 搶先體驗版, kind: product, src: bunsen }
+  - { date: "2026-08-05", title: 必治妥施貴寶將在研發部門導入 Bunsen, kind: deal, src: bms }
+  - { date: "2026-09-09", title: 共同創辦免疫疾病新藥公司 Tectora, detail: "投入兩個早期計畫換取股權，Tectora 同時募得 5,500 萬美元。", kind: deal, src: tectora }
+  - { date: "2026-11-04", title: "公布 2026 年第三季營收 6,450 萬美元，年增 19%", kind: milestone, src: q3-2026 }
+  - { date: "2026-11-25", title: "以約 2,200 萬歐元買下抗體資料軟體公司 ENPICOM", kind: acquisition, src: enpicom }
+sources:
+  - { key: sec-facts, title: "Schrodinger, Inc.：年報 XBRL 數據（companyfacts）", publisher: 美國證券交易委員會（SEC）, url: "https://data.sec.gov/api/xbrl/companyfacts/CIK0001490978.json", type: filing, lang: en, accessed: "2026-12-24" }
+  - { key: about, title: "About Schrödinger", publisher: Schrödinger, url: "https://www.schrodinger.com/company/about/", type: company-site, lang: en, accessed: "2026-12-24" }
+  - { key: fy2025, title: "Schrödinger Reports Fourth Quarter and Full-Year 2025 Financial Results", publisher: Schrödinger, url: "https://ir.schrodinger.com/press-releases/news-details/2026/Schrdinger-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results/default.aspx", type: press-release, lang: en, published: "2026-02-25", accessed: "2026-12-24" }
+  - { key: q3-2026, title: "Schrödinger Reports Third Quarter 2026 Financial Results", publisher: Schrödinger, url: "https://ir.schrodinger.com/press-releases/news-details/2026/Schrdinger-Reports-Third-Quarter-2026-Financial-Results/default.aspx", type: press-release, lang: en, published: "2026-11-04", accessed: "2026-12-24" }
+  - { key: novartis, title: "Schrödinger Announces Multi-Target Collaboration and Expanded Software Licensing Agreement with Novartis", publisher: Schrödinger, url: "https://ir.schrodinger.com/press-releases/news-details/2024/Schrdinger-Announces-Multi-Target-Collaboration-and-Expanded-Software-Licensing-Agreement-with-Novartis/default.aspx", type: press-release, lang: en, published: "2024-11-12", accessed: "2026-12-24" }
+  - { key: sgr-2921, title: "Schrödinger Announces Discontinuation of SGR-2921 Program", publisher: Schrödinger, url: "https://ir.schrodinger.com/press-releases/news-details/2025/Schrdinger-Announces-Discontinuation-of-SGR-2921-Program/default.aspx", type: press-release, lang: en, published: "2025-08-14", accessed: "2026-12-24" }
+  - { key: pipeline, title: "Pipeline", publisher: Schrödinger, url: "https://www.schrodinger.com/pipeline/", type: company-site, lang: en, accessed: "2026-12-24" }
+  - { key: lilly, title: "Schrödinger Partners with Lilly to Make TuneLab Platform Available in LiveDesign", publisher: Schrödinger, url: "https://ir.schrodinger.com/press-releases/news-details/2026/Schrdinger-Partners-with-Lilly-to-Make-TuneLab-Platform-Available-in-LiveDesign/default.aspx", type: press-release, lang: en, published: "2026-01-09", accessed: "2026-12-24" }
+  - { key: bunsen, title: "Schrödinger Introduces Bunsen, an AI Co-Scientist for Molecular Discovery", publisher: Schrödinger, url: "https://ir.schrodinger.com/press-releases/news-details/2026/Schrdinger-Introduces-Bunsen-an-AI-Co-Scientist-for-Molecular-Discovery/default.aspx", type: press-release, lang: en, published: "2026-07-27", accessed: "2026-12-24" }
+  - { key: bms, title: "Schrödinger Announces Strategic Collaboration and Software Agreement with Bristol Myers Squibb to Deploy AI Co-Scientist Bunsen", publisher: Schrödinger, url: "https://ir.schrodinger.com/press-releases/news-details/2026/Schrdinger-Announces-Strategic-Collaboration-and-Software-Agreement-with-Bristol-Myers-Squibb-to-Deploy-AI-Co-Scientist-Bunsen-for-Agentic-Drug-Discovery/default.aspx", type: press-release, lang: en, published: "2026-08-05", accessed: "2026-12-24" }
+  - { key: tectora, title: "Schrödinger Announces Licensing and Collaboration Agreement with Tectora Therapeutics", publisher: Schrödinger, url: "https://ir.schrodinger.com/press-releases/news-details/2026/Schrdinger-Announces-Licensing-and-Collaboration-Agreement-with-Tectora-Therapeutics-a-New-Biotechnology-Company-It-Co-founded-to-Advance-Immunology-and-Inflammation-Programs/default.aspx", type: press-release, lang: en, published: "2026-09-09", accessed: "2026-12-24" }
+  - { key: enpicom, title: "Schrödinger Acquires ENPICOM to Establish End-to-End Computational Platform for Biologics Discovery", publisher: Schrödinger, url: "https://ir.schrodinger.com/press-releases/news-details/2026/Schrdinger-Acquires-ENPICOM-to-Establish-End-to-End-Computational-Platform-for-Biologics-Discovery/default.aspx", type: press-release, lang: en, published: "2026-11-25", accessed: "2026-12-24" }
+asOf: "2026-12-24"
+lastVerified: "2026-12-24"
+editorial: { status: fact-checked, author: writer-co-1, checkedBy: checker-co-1, checkedOn: "2026-12-24" }
