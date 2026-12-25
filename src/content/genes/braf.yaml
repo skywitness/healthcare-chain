@@ -1,0 +1,162 @@
+symbol: BRAF
+nameEn: "B-Raf proto-oncogene, serine/threonine kinase"
+nameZh: "BRAF 原致癌基因"
+aliases: ["BRAF1", "B-Raf"]
+hgnc: "HGNC:1097"
+location: 7q34
+product: "B-Raf，接力傳遞生長訊號的激酶"
+aminoAcids: 766
+group: cancer
+oneLiner: "接力傳遞生長訊號的一棒，突變後會自己一直喊"
+does:
+  text: "生長訊號進到細胞以後，像接力賽一樣一棒交一棒，最後送到細胞核。RAS 蛋白質是前一棒，BRAF 接手，再交給 MEK 和 ERK。這條路線管細胞什麼時候分裂、往哪裡移動、成熟以後做什麼工作，也管細胞該不該自毀。胎兒的正常發育也需要它。"
+  src: [ml-braf, davies-2002]
+changes:
+  text: "最有名的突變是 V600E：第 600 個胺基酸從纈胺酸換成麩胺酸。只差這一個，BRAF 就不等前一棒，自己一直往下喊。但有突變不等於有癌症：很多普通的痣也帶著 V600E，還要再加上別的變化才會變成黑色素瘤。另一種是 BRAF 和別的基因接錯，兒童的低惡性度腦瘤就有這一型。這些都是後天的；天生的變化會造成罕見的發育疾病。"
+  src: [ml-braf, fda-tovo]
+conditions:
+  - condition: melanoma
+    name: 黑色素瘤
+    text: "美國一項分析 331 位病人的研究中，52% 的皮膚黑色素瘤屬於 BRAF 突變型，這群人有專門的標靶藥。"
+    src: [pdq-melanoma]
+  - condition: colorectal-cancer
+    name: 大腸直腸癌
+    text: "台灣 2023 年有驗的結腸癌，10.5% 有突變，直腸癌 3.5%，多數是 V600E。帶有它的大腸癌預後較差，單用 BRAF 抑制劑幾乎沒反應。"
+    src: [tw-ssf, prahallad-2012]
+  - condition: thyroid-cancer
+    name: 甲狀腺癌
+    text: "V600E 常出現在甲狀腺癌，也會出現在卵巢癌。"
+    src: [ml-braf]
+  - condition: low-grade-glioma
+    name: 低惡性度神經膠質瘤
+    text: "兒童的這類腦瘤，有些帶有 BRAF 融合，有些是 V600 突變。美國核准的 tovorafenib 兩種都能用。"
+    src: [fda-tovo]
+  - condition: langerhans-cell-histiocytosis
+    name: 蘭格罕細胞組織球增生症
+    text: "有些病人的異常免疫細胞帶有後天的 V600E，另一種組織球疾病 Erdheim-Chester 病也有。"
+    src: [ml-braf]
+  - name: "心臟－臉－皮膚症候群"
+    text: "天生的 BRAF 變化是這種罕見病最常見的原因，影響心臟、臉部特徵、皮膚和毛髮。"
+    src: [ml-braf]
+medicines:
+  - name: "dabrafenib 加 trametinib"
+    text: "同時擋住 BRAF 和下一棒 MEK，比只擋一棒好，但幾乎每個晚期黑色素瘤病人最後都會產生抗藥性。台灣核准用於黑色素瘤、肺癌，以及沒有其他選擇的 V600E 實體腫瘤，明文排除大腸癌。健保給付黑色素瘤，以及化療後惡化的第四期肺癌。"
+    src: [pdq-melanoma, tfda, nhi-dabra]
+  - name: "encorafenib 加 cetuximab"
+    text: "給大腸癌的組合。BREAKWATER 試驗再加上化療，第一線病人存活中位數 30.3 個月，標準治療 15.1 個月；要留意新的皮膚癌、出血和心律問題。美國 2026 年 2 月正式核准。大腸癌方面，台灣核准的是不加化療、用於治療過的人，健保 2026 年 5 月起給付第二線。"
+    src: [fda-enco, tfda, nhi-enco]
+  - name: tovorafenib
+    text: "給兒童低惡性度神經膠質瘤，BRAF 融合型也能用。美國 2024 年加速核准，依據是 76 人、沒有對照組的試驗，51% 腫瘤縮小；常見皮疹、頭髮變色和疲倦。台灣沒有許可證。"
+    src: [fda-tovo, tfda]
+testing:
+  text: "用腫瘤檢體驗，黑色素瘤、大腸癌要選標靶藥時會做；健保從 2024 年 12 月起新增 BRAF 單基因檢測。在大腸癌它還有第二個用途：腫瘤缺少 MLH1 蛋白、同時又有 V600E 的人，幾乎都不是遺傳性的林奇症候群。報告要看清楚是哪一種突變，因為台灣核准的 BRAF 標靶藥都限定在 V600 這個位置，有些還只限 V600E。"
+  src: [mohw-single, nhi-enco, pdq-crc-gen, tfda]
+taiwan:
+  text: "2023 年癌症登記中，有驗 BRAF 的 2,960 位結腸癌病人，310 位有突變；1,622 位直腸癌病人中只有 56 位，可見它偏好出現在結腸。這些是有驗的人，不能當成全部病人的比例。健保給付的 BRAF 標靶藥涵蓋黑色素瘤、大腸癌和肺癌，條件各不相同，都要先附突變檢測報告、通過審查。"
+  src: [tw-ssf, nhi-dabra, nhi-enco]
+story:
+  text: "2002 年，英國桑格研究所有系統地翻找癌症基因，在 66% 的黑色素瘤檢體裡看到 BRAF 突變。後來做出擋住它的藥，對黑色素瘤很有效，用在同樣突變的大腸癌卻幾乎沒反應。2012 年，荷蘭團隊找到原因：大腸癌細胞一被擋住，就立刻打開上游的 EGFR 繞路。所以現在核准給大腸癌的做法，是 BRAF 藥和擋 EGFR 的抗體一起用。"
+  src: [davies-2002, prahallad-2012, tfda]
+sources:
+  - key: ml-braf
+    title: "BRAF gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/braf/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: davies-2002
+    title: "Mutations of the BRAF gene in human cancer"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/12068308/"
+    type: paper
+    lang: en
+    published: "2002-06-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: fda-tovo
+    title: "FDA grants accelerated approval to tovorafenib for patients with relapsed or refractory BRAF-altered pediatric low-grade glioma"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tovorafenib-patients-relapsed-or-refractory-braf-altered-pediatric"
+    type: regulator
+    lang: en
+    published: "2024-04-23"
+    accessed: "2026-12-25"
+  - key: pdq-melanoma
+    title: "Melanoma Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/skin/hp/melanoma-treatment-pdq"
+    type: government
+    lang: en
+    published: "2025-05-02"
+    accessed: "2026-12-25"
+  - key: tw-ssf
+    title: "112 年癌症登記長表特定因子（SSF）分布統計"
+    publisher: "台灣癌症登記中心"
+    url: "https://twcr.tw/wp-content/uploads/2025/12/Y112_SSF.pdf"
+    type: government
+    lang: zh-TW
+    published: "2025-12"
+    accessed: "2026-12-25"
+  - key: prahallad-2012
+    title: "Unresponsiveness of colon cancer to BRAF(V600E) inhibition through feedback activation of EGFR"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/22281684/"
+    type: paper
+    lang: en
+    published: "2012-01-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: nhi-dabra
+    title: "藥品給付規定 9.91 Dabrafenib、Trametinib（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.91"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: fda-enco
+    title: "FDA grants traditional approval to encorafenib for metastatic colorectal cancer with a BRAF V600E mutation"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-encorafenib-metastatic-colorectal-cancer-braf-v600e-mutation"
+    type: regulator
+    lang: en
+    published: "2026-02-24"
+    accessed: "2026-12-25"
+  - key: nhi-enco
+    title: "藥品給付規定 9.134 Encorafenib（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.134"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: mohw-single
+    title: "健保 113 年 12 月起再通過多項醫療服務納入給付：新增 7 類癌症單基因檢測"
+    publisher: "衛生福利部中央健康保險署"
+    url: "https://www.mohw.gov.tw/cp-16-80901-1.html"
+    type: government
+    lang: zh-TW
+    published: "2024-12-19"
+    accessed: "2026-12-25"
+    note: "檢測項目列在新聞稿附件的診療項目表。"
+  - key: pdq-crc-gen
+    title: "Genetics of Colorectal Cancer (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/colorectal/hp/colorectal-genetics-pdq"
+    type: government
+    lang: en
+    published: "2025-03-21"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-11, checkedBy: gene-checker-a, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔、健保條文與癌症登記表，並打開健保附件確認有 BRAF 檢測項目；寫清楚台灣核准限定 V600 位置。" }

@@ -1,0 +1,157 @@
+symbol: JAK2
+nameEn: "Janus kinase 2"
+nameZh: "Janus 激酶 2 基因"
+aliases: ["JTK10"]
+hgnc: "HGNC:6192"
+location: 9p24.1
+product: "JAK2，接在受體內側的酪胺酸激酶"
+aminoAcids: 1132
+group: cancer
+oneLiner: "把造血荷爾蒙的訊號接進細胞的轉接頭"
+does:
+  text: "紅血球生成素這類荷爾蒙進不了細胞，只能碰到表面的受體。JAK2 就守在受體的內側，外面一有訊號，它便往細胞核傳，叫骨髓多做紅血球、白血球或血小板。生長激素和控制食慾的瘦體素，也要靠它傳話。"
+  src: [ml-jak2, uniprot-jak2]
+changes:
+  text: "最有名的是 V617F，第 617 個胺基酸換了一個。這樣一來，沒有荷爾蒙，JAK2 也一直催骨髓造血，血液變稠，容易長血栓。這是造血幹細胞後天的變化。帶有它不等於生病：丹麥用很靈敏的方法驗了將近兩萬名民眾，3.1% 的人驗得到，其中絕大多數當時沒有診斷出血液疾病。"
+  src: [ml-jak2, jak2-danish]
+conditions:
+  - condition: myeloproliferative-neoplasm
+    name: 真性紅血球增多症
+    text: "約 96% 的病人有 V617F，另外約 3% 是第 12 外顯子的變化。紅血球太多，血流變慢，容易形成血栓。"
+    src: [ml-jak2]
+  - condition: myeloproliferative-neoplasm
+    name: 原發性血小板過多症與骨髓纖維化
+    text: "兩種病各約一半到六成的人帶有 V617F。沒有的人，多半是 CALR 或 MPL 基因出錯。"
+    src: [ml-jak2, pdq-mpn]
+  - name: 布加症候群（Budd-Chiari syndrome）
+    text: "肝臟的靜脈被血栓塞住。由骨髓疾病引起的病人，有些帶有 V617F。"
+    src: [ml-jak2]
+medicines:
+  - drug: ropeginterferon-alfa-2b
+    name: ropeginterferon alfa-2b
+    text: "台灣藥華醫藥研發的長效干擾素。PROUD-PV 試驗收了 257 人，延續追蹤到第 5 年，血球完全恢復正常的比例是 72.6%，對照組（主要用 hydroxyurea）52.6%；帶突變的比例降到 8%，對照組 44%。PROUD-PV 裡有 40% 的人因副作用減量，hydroxyurea 組 58%。台灣核准用於真性紅血球增多症，以及 hydroxyurea 無效或無法耐受的原發性血小板過多症。"
+    src: [pdq-mpn, tfda]
+  - name: ruxolitinib
+    text: "擋住 JAK1 和 JAK2，縮小脾臟、減輕症狀。台灣核准用於中高風險的骨髓纖維化，以及 hydroxyurea 無效或無法耐受的真性紅血球增多症。這類藥主要控制症狀，只有一部分病人的突變細胞會明顯減少。"
+    src: [tfda, mpn-nejm, majic-pv]
+  - name: fedratinib、momelotinib
+    text: "另外兩種 JAK 抑制劑，台灣都核准用於中高風險的骨髓纖維化，其中 momelotinib 給有貧血的人。"
+    src: [tfda]
+  - name: 只認 V617F 的新藥（試驗中）
+    text: "研究者希望做出只壓制突變型 JAK2、放過正常 JAK2 的藥。例如 INCB160058 的第一期試驗，只收帶 V617F 的病人，共 37 人，還在評估安全性。這類藥都還沒有核准。"
+    src: [mpn-nejm, ct-incb]
+testing:
+  text: "血球長期偏高，或肝臟靜脈這類少見的地方長血栓時，醫師常會抽血驗它，也是真性紅血球增多症的診斷條件之一。結果要合起來看：驗到很少量的突變，不一定有病；血小板過多或骨髓纖維化的人驗不到，也不能排除，還要驗 CALR 和 MPL。"
+  src: [pdq-mpn, jak2-danish, ml-jak2]
+taiwan:
+  text: "台灣 2008 年發表的研究裡，33 位真性紅血球增多症病人有 28 位（85%）驗到 V617F，49 位血小板過多症病人有 29 位（59%）。健保給付 ruxolitinib 用於不適合移植、中高風險的骨髓纖維化，沒有列入真性紅血球增多症本身；三種 JAK 抑制劑只能擇一使用。"
+  src: [tw-jak2, nhi-ruxo]
+story:
+  text: "2005 年，法國團隊發現八成以上的真性紅血球增多症病人，都錯在 JAK2 的同一個位置。2022 年，英國的研究者替 12 位病人的血球畫「家譜」，往回推算突變發生的時間。其中 5 人的第一個突變就是 V617F，最早的在出生前就有了，最晚的在 10 歲左右；從突變到診斷，平均隔了 30 年。"
+  src: [james-2005, mpn-phylogeny]
+sources:
+  - key: ml-jak2
+    title: "JAK2 gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/jak2/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: uniprot-jak2
+    title: "UniProt O60674：JAK2_HUMAN"
+    publisher: "UniProt"
+    url: "https://www.uniprot.org/uniprotkb/O60674/entry"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+    note: "以 UniProt 官方 API（rest.uniprot.org）讀取。"
+  - key: jak2-danish
+    title: "Prevalence and phenotypes of JAK2 V617F and calreticulin mutations in a Danish general population"
+    publisher: "Blood"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31217187/"
+    type: paper
+    lang: en
+    published: "2019-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: pdq-mpn
+    title: "Myeloproliferative Neoplasms Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/myeloproliferative/hp/myeloproliferative-neoplasms-treatment"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: mpn-nejm
+    title: "Myeloproliferative Neoplasms"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42617115/"
+    type: paper
+    lang: en
+    published: "2026-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: majic-pv
+    title: "Ruxolitinib Versus Best Available Therapy for Polycythemia Vera Intolerant or Resistant to Hydroxycarbamide in a Randomized Trial"
+    publisher: "Journal of Clinical Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37126762/"
+    type: paper
+    lang: en
+    published: "2023-07"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ct-incb
+    title: "A Study to Evaluate the Safety, Tolerability of INCB160058 in Participants With Myeloproliferative Neoplasms（NCT06313593）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06313593"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+    note: "以 ClinicalTrials.gov 官方 API 讀取。"
+  - key: tw-jak2
+    title: "Prevalence of the JAK2-V617F mutation in Taiwanese patients with chronic myeloproliferative disorders"
+    publisher: "Internal Medicine Journal"
+    url: "https://pubmed.ncbi.nlm.nih.gov/18336541/"
+    type: paper
+    lang: en
+    published: "2008-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhi-ruxo
+    title: "藥品給付規定 9.55 Ruxolitinib（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.55"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: james-2005
+    title: "A unique clonal JAK2 mutation leading to constitutive signalling causes polycythaemia vera"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/15793561/"
+    type: paper
+    lang: en
+    published: "2005-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: mpn-phylogeny
+    title: "Life histories of myeloproliferative neoplasms inferred from phylogenies"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35058638/"
+    type: paper
+    lang: en
+    published: "2022-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-12, checkedBy: gene-checker-b, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔、健保條文與試驗登記；補上 ropeginterferon 的台灣適應症，並分清楚兩段試驗各自的數字。" }

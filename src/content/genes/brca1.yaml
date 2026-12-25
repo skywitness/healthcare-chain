@@ -1,0 +1,153 @@
+symbol: BRCA1
+nameEn: "BRCA1 DNA repair associated"
+nameZh: "乳癌易感基因 1"
+aliases: ["BRCC1", "FANCS", "RNF53"]
+hgnc: "HGNC:1100"
+location: 17q21.31
+product: "BRCA1，召集夥伴修補 DNA 斷裂的蛋白質"
+aminoAcids: 1863
+group: cancer
+oneLiner: "修補斷掉的 DNA，天生壞一份，癌症風險就升高"
+does:
+  text: "DNA 會斷。自然界的輻射、醫療用的放射線會弄斷它，細胞準備分裂、染色體交換片段時，也會出現斷口。BRCA1 蛋白質在細胞核裡和一群夥伴合作，把斷口接回去，讓遺傳資訊不走樣。它還會調整其他基因的活動，胚胎發育少不了它。男生女生都有這個基因，一人兩份。"
+  src: [ml-brca1, nci-brca]
+changes:
+  text: "多數有害的變化會讓蛋白質做到一半就停，或根本做不出來。天生壞一份時，另一份還夠用；等某個細胞連好的那份也失去，DNA 修不好，錯誤越積越多，才可能變成癌。所以驗出變化代表風險高，不代表一定會得。美國的數字是：女性一生得乳癌的機會超過 60%，一般女性約 13%。"
+  src: [ml-brca1, nci-brca]
+conditions:
+  - condition: breast-cancer
+    name: 乳癌
+    text: "帶有 BRCA1 變化的人，長出來的乳癌比較常是三陰性，也就是沒有荷爾蒙受體、HER2 也很少，能對準的目標比較少。得過一側的人，20 年內約 30% 到 40% 另一側也會得。"
+    src: [nci-brca]
+  - condition: ovarian-cancer
+    name: 卵巢癌
+    text: "一生風險約 39% 到 58%，一般女性約 1.1%。目前沒有證實有效的篩檢方法，所以有些人會和醫師討論要不要預防性切除卵巢和輸卵管。"
+    src: [nci-brca]
+  - condition: pancreatic-cancer
+    name: 胰臟癌
+    text: "一生風險最高約 5%，一般人約 1.7%。"
+    src: [nci-brca]
+  - condition: prostate-cancer
+    name: 攝護腺癌
+    text: "到 80 歲的風險約 7% 到 26%，一般男性約 10.6%，增加的幅度沒有 BRCA2 明顯。"
+    src: [nci-brca]
+  - name: "范可尼貧血（Fanconi anemia）"
+    text: "從父母各拿到一份壞掉的 BRCA1 時，會得這種罕見病的其中一型，常在兒童期就出現白血病或實體腫瘤。"
+    src: [nci-brca]
+medicines:
+  - drug: olaparib
+    name: olaparib
+    text: "PARP 抑制劑，把癌細胞僅剩的修復路線堵住。SOLO-1 試驗收 391 位帶有 BRCA 突變的晚期卵巢癌病人，7 年後 67.0% 的人還活著，安慰劑組 46.5%，差距沒有達到預設的統計門檻。少數人之後得到骨髓的惡性疾病。台灣已核准用於卵巢癌、乳癌等。"
+    src: [solo1, parp-farmer, tfda]
+  - name: "niraparib、talazoparib"
+    text: "同一類藥。台灣核准 niraparib 用於卵巢癌化療有效後的維持治療；talazoparib 用於帶有遺傳性 BRCA 突變、HER2 陰性的晚期乳癌，也能和 enzalutamide 併用治療攝護腺癌。"
+    src: [tfda]
+  - name: "cisplatin 等傷害 DNA 的化療"
+    text: "BRCA1 壞掉的癌細胞修不回藥物造成的損傷，比較容易被這類化療殺死。"
+    src: [nci-brca]
+testing:
+  text: "抽血或用唾液，看的是天生的變化，NCI 建議先做遺傳諮詢。它列出較可能帶有變化的情況：自己或家人在 50 歲以前得乳癌、得過卵巢癌、有男性乳癌或胰臟癌，或家裡已經有人驗出變化。有些人會拿到「意義不明」的結果，多數日後改列為無害。沒驗到，也不等於不會得癌。"
+  src: [nci-brca]
+taiwan:
+  text: "一項 2021 年的研究整理公開資料，1,517 位一般台灣民眾中有 8 位帶有 BRCA 致病變化，約每 189 人 1 位，其中 BRCA1 占 2 位；作者說樣本還小，需要再確認。在同一份研究的台灣乳癌病人中是 3.8%。另一項 272 人的研究發現，BRCA1 的 c.3607C>T 重複出現。健保給付 PARP 抑制劑，要先附 BRCA 或 HRD（修復功能缺損）的檢測報告。"
+  src: [tw-brca-pop, tw-hboc, nhi-parp]
+story:
+  text: "1990 年，加州大學柏克萊分校的金恩（Mary-Claire King）團隊比對年輕就得乳癌的家族，把禍首鎖定在第 17 號染色體。1994 年，猶他大學等團隊找到基因，Myriad 公司隨後取得專利，主張只有自己能分離它。2013 年 6 月，美國最高法院判決：人體裡本來就有的 DNA 是自然產物，分離出來也不能申請專利；人工做的 cDNA 則可以。"
+  src: [king-1990, miki-1994, scotus]
+sources:
+  - key: ml-brca1
+    title: "BRCA1 gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/brca1/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nci-brca
+    title: "BRCA Gene Changes: Cancer Risk and Genetic Testing Fact Sheet"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/about-cancer/causes-prevention/genetics/brca-fact-sheet"
+    type: government
+    lang: en
+    published: "2024-07-19"
+    accessed: "2026-12-25"
+  - key: solo1
+    title: "Overall Survival With Maintenance Olaparib at a 7-Year Follow-Up in Patients With Newly Diagnosed Advanced Ovarian Cancer and a BRCA Mutation: The SOLO1/GOG 3004 Trial"
+    publisher: "Journal of Clinical Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36082969/"
+    type: paper
+    lang: en
+    published: "2022-09-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: parp-farmer
+    title: "Targeting the DNA repair defect in BRCA mutant cells as a therapeutic strategy"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/15829967/"
+    type: paper
+    lang: en
+    published: "2005-04-14"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: tw-brca-pop
+    title: "BRCA1 and BRCA2 Variation in Taiwanese General Population and the Cancer Cohort"
+    publisher: "Frontiers in Molecular Biosciences"
+    url: "https://www.frontiersin.org/journals/molecular-biosciences/articles/10.3389/fmolb.2021.685174/full"
+    type: paper
+    lang: en
+    published: "2021"
+    accessed: "2026-12-25"
+  - key: tw-hboc
+    title: "The frequency of cancer predisposition gene mutations in hereditary breast and ovarian cancer patients in Taiwan: From BRCA1/2 to multi-gene panels"
+    publisher: "PLoS One"
+    url: "https://pubmed.ncbi.nlm.nih.gov/28961279/"
+    type: paper
+    lang: en
+    published: "2017-09-29"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhi-parp
+    title: "藥品給付規定 9.85 PARP 抑制劑（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.85"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: king-1990
+    title: "Linkage of early-onset familial breast cancer to chromosome 17q21"
+    publisher: "Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/2270482/"
+    type: paper
+    lang: en
+    published: "1990-12-21"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: miki-1994
+    title: "A strong candidate for the breast and ovarian cancer susceptibility gene BRCA1"
+    publisher: "Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/7545954/"
+    type: paper
+    lang: en
+    published: "1994-10-07"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: scotus
+    title: "Association for Molecular Pathology v. Myriad Genetics, Inc., 569 U.S. 576 (2013)"
+    publisher: "美國聯邦最高法院判決，康乃爾大學法律資訊中心轉載"
+    url: "https://www.law.cornell.edu/supremecourt/text/12-398"
+    type: law
+    lang: en
+    published: "2013-06-13"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-11, checkedBy: gene-checker-a, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔與健保條文；DNA 斷裂的時機與 3.8% 的對象改成來源的說法，卵巢癌篩檢改寫成沒有證實有效的方法。" }

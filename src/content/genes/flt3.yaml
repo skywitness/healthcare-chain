@@ -1,0 +1,160 @@
+symbol: FLT3
+nameEn: "fms related receptor tyrosine kinase 3"
+nameZh: "FMS 相關受體酪胺酸激酶 3 基因"
+aliases: ["CD135", "FLK2", "STK1"]
+hgnc: "HGNC:3765"
+location: 13q12.2
+product: "FLT3，造血細胞表面的受體酪胺酸激酶"
+aminoAcids: 993
+group: cancer
+oneLiner: "造血細胞表面的生長開關，急性白血病常卡在開"
+does:
+  text: "FLT3 立在造血細胞的表面，等一種叫 FLT3 配體的蛋白質來接。接上以後，它把「分裂」和「活下去」的指令一路往細胞裡傳。早期的造血細胞靠它增加和成熟，免疫系統裡負責通報敵情的樹突細胞也需要它。"
+  src: [ml-flt3, uniprot-flt3]
+changes:
+  text: "急性白血病裡有兩種常見的毛病。ITD 是一小段 DNA 在原地多抄了一次，長度從 3 個到 300 多個字母不等；TKD 是激酶區換掉一個胺基酸，多半在第 835 位。結果一樣：沒有配體來，開關也一直開著。帶有 ITD 的人比較容易復發，存活時間較短。這些變化只在癌細胞裡，不會傳給孩子。"
+  src: [ml-flt3, tw-flt3-clonal]
+conditions:
+  - condition: acute-myeloid-leukemia
+    name: 急性骨髓性白血病
+    text: "新診斷的病人約三成有 FLT3 突變。成人病人裡，ITD 占 20% 到 25%，TKD 占 7% 到 8%。"
+    src: [onclive-hovon156]
+  - condition: acute-lymphoblastic-leukemia
+    name: 急性淋巴性白血病
+    text: "少見，約 5% 的病人有後天的 FLT3 突變。"
+    src: [ml-flt3]
+medicines:
+  - name: midostaurin
+    text: "ITD 和 TKD 兩種突變都能用。台灣核准和化療併用，給新診斷、帶 FLT3 突變的成人，健保有條件給付。"
+    src: [ascopost-pre0905, tfda, nhi-mido]
+  - name: quizartinib
+    text: "只用在 ITD。QuANTUM-First 試驗 539 位新診斷的病人，追蹤中位數 39.2 個月，化療加它的存活中位數 31.9 個月，加安慰劑 15.1 個月；兩組九成都有嚴重副作用，常見發燒伴隨白血球低下、低血鉀和肺炎。台灣 2025 年 6 月核准。"
+    src: [quantum-first, tfda]
+  - name: gilteritinib
+    text: "台灣核准給復發或難治的成人。371 位這類病人的試驗中，追蹤中位數 37.1 個月，存活中位數是 9.3 個月，化療組 5.6 個月。最需要留意的副作用是肝指數上升。"
+    src: [pdq-aml, tfda]
+  - name: gilteritinib 提前到第一線（研究中）
+    text: "和 midostaurin 比，兩項試驗的答案不一樣。HOVON156 有 768 人，四年存活率 59% 對 60%，沒有差別，嚴重不良事件還較多。PrE0905 有 180 人，沒有達成原訂的主要目標，但後續分析的四年無事件存活率是 54.4% 對 37.9%。美國和台灣都沒有核准這個用法。"
+    src: [onclive-hovon156, ascopost-pre0905, tfda]
+testing:
+  text: "確診急性骨髓性白血病時就會驗，因為第一輪化療就要決定加不加 FLT3 藥。健保的血癌次世代基因定序涵蓋這個病。驗一次還不夠：台大醫院追蹤 319 位復發的病人，27 位原有的 ITD 在復發時不見，31 位則是新長出來，合起來將近兩成，所以復發時會再驗一次。"
+  src: [pdq-aml, mohw-ngs, tw-flt3-clonal]
+taiwan:
+  text: "三種 FLT3 藥健保都有給付，條件不同。新診斷的人，midostaurin 和 quizartinib 擇一，後者限 ITD，移植後就停。gilteritinib 限準備做造血幹細胞移植的復發或難治病人，2026 年 8 月起，也給付移植後的維持治療，並用微量殘存病灶的檢驗結果決定能不能續用。"
+  src: [nhi-mido, nhi-quiz, nhi-gilt]
+story:
+  text: "ITD 是意外撞見的。1996 年，日本京都府立醫科大學的團隊原本只想看白血病細胞有沒有表現 FLT3，卻發現 30 位急性骨髓性白血病病人裡，有 5 位的片段比正常長。讀出序列才知道，有一小段在原地重複了。他們再驗其中 3 位緩解後的檢體，重複已經消失，證明這是癌細胞自己長出來的變化。"
+  src: [nakao-1996]
+sources:
+  - key: ml-flt3
+    title: "FLT3 gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/flt3/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: uniprot-flt3
+    title: "UniProt P36888：FLT3_HUMAN"
+    publisher: "UniProt"
+    url: "https://www.uniprot.org/uniprotkb/P36888/entry"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+    note: "以 UniProt 官方 API（rest.uniprot.org）讀取。"
+  - key: tw-flt3-clonal
+    title: "Divergent Clonal Trajectories of FLT3-ITD in Acute Myeloid Leukemia and Their Clinical and Transcriptomic Associations"
+    publisher: "Hematological Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42770524/"
+    type: paper
+    lang: en
+    published: "2026-09"
+    accessed: "2026-12-25"
+    note: "台大醫院的研究；以 Europe PMC 官方 API 讀取全文。"
+  - key: onclive-hovon156
+    title: "Gilteritinib Yields Comparable Efficacy vs Midostaurin in Newly Diagnosed FLT3-Mutated AML but Fails to Meet Phase 3 Primary End Point"
+    publisher: "OncLive"
+    url: "https://www.onclive.com/view/gilteritinib-yields-comparable-efficacy-vs-midostaurin-in-newly-diagnosed-flt3-mutated-aml-but-fails-to-meet-phase-3-primary-end-point"
+    type: news
+    lang: en
+    published: "2026"
+    accessed: "2026-12-25"
+  - key: ascopost-pre0905
+    title: "ASH 2026: Gilteritinib Improves Event-Free Survival in Patients With FLT3-Mutated AML"
+    publisher: "The ASCO Post"
+    url: "https://ascopost.com/articles/2026/12-december/gilteritinib-improves-event-free-survival-in-patients-with-flt3-mutated-aml/"
+    type: news
+    lang: en
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: nhi-mido
+    title: "藥品給付規定 9.76 Midostaurin（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.76"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: quantum-first
+    title: "Quizartinib plus chemotherapy in newly diagnosed patients with FLT3-internal-tandem-duplication-positive acute myeloid leukaemia (QuANTUM-First)"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37116523/"
+    type: paper
+    lang: en
+    published: "2023-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: pdq-aml
+    title: "Acute Myeloid Leukemia Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/leukemia/hp/adult-aml-treatment-pdq"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mohw-ngs
+    title: "健保 5 月 1 日起給付癌症精準醫療「實體癌/血癌次世代基因定序檢測（NGS）」2 萬多名癌友受惠"
+    publisher: "衛生福利部"
+    url: "https://www.mohw.gov.tw/cp-16-78416-1.html"
+    type: government
+    lang: zh-TW
+    published: "2024"
+    accessed: "2026-12-25"
+  - key: nhi-quiz
+    title: "藥品給付規定 9.125 Quizartinib（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.125"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: nhi-gilt
+    title: "藥品給付規定 9.99 Gilteritinib（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.99"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: nakao-1996
+    title: "Internal tandem duplication of the flt3 gene found in acute myeloid leukemia"
+    publisher: "Leukemia"
+    url: "https://pubmed.ncbi.nlm.nih.gov/8946930/"
+    type: paper
+    lang: en
+    published: "1996-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-12, checkedBy: gene-checker-b, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔與健保條文；補上 PrE0905 試驗沒有達成主要目標。台大研究的人數以公開全文核對。" }

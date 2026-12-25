@@ -1,0 +1,164 @@
+symbol: MSH2
+nameEn: "mutS homolog 2"
+nameZh: "錯配修復基因 MSH2"
+aliases: ["COCA1", "HNPCC1", "MSH-2"]
+hgnc: "HGNC:7325"
+location: 2p21-p16.3
+product: "MSH2，DNA 錯配修復蛋白質"
+aminoAcids: 934
+group: cancer
+oneLiner: "巡查剛抄好的 DNA，找出抄錯的字"
+does:
+  text: "細胞分裂前要把 DNA 整份抄一次，難免抄錯。MSH2 和另一個蛋白質配成一對，沿著新抄好的 DNA 巡查，遇到配不起來的字母就停住，再叫別的蛋白質把那一段換掉。搭檔不同，抓的錯也不同：配 MSH6，主要抓單一字母的錯；配 MSH3，抓多出來或漏掉的一小段。"
+  src: [ml-msh2, uniprot-msh2]
+changes:
+  text: "天生一份壞掉，就是林奇症候群。剩下那一份平常還撐得住，等腸道或子宮內膜的某個細胞連它也壞了，抄寫錯誤就越積越多，容易變成癌。各項研究估計，帶有 MSH2 致病變異的人到 70 歲，得到相關癌症的機率是 57% 到將近 80%。有的家族 MSH2 本身沒事，是隔壁的 EPCAM 基因少了一段，連帶把它關掉。"
+  src: [ml-msh2, pdq-crcgen]
+conditions:
+  - condition: colorectal-cancer
+    name: 大腸直腸癌
+    text: "台灣 75 個林奇症候群家族的研究估計，帶有 MSH2 變異的人到 70 歲，男性約 77%、女性約 49% 得過大腸直腸癌。這些是癌症特別多的家族，誤差範圍也大，不能直接套到每個帶有者。"
+    src: [tw-lynch-risk]
+  - condition: endometrial-cancer
+    name: 子宮內膜癌
+    text: "和大腸直腸癌並列林奇症候群最主要的兩種癌症。"
+    src: [ml-msh2]
+  - condition: upper-tract-urothelial-cancer
+    name: 上泌尿道癌與其他癌症
+    text: "腎盂和輸尿管的癌、卵巢癌、胃癌、小腸癌、膽道癌和腦瘤，風險也比一般人高。"
+    src: [ml-msh2]
+  - name: 穆爾–托瑞症候群（Muir-Torre syndrome）
+    text: "林奇症候群的一種表現，除了大腸直腸癌，皮膚還會長出少見的皮脂腺腫瘤。"
+    src: [ml-msh2]
+  - name: 先天性錯配修復缺失症候群（CMMRD）
+    text: "從父母各得到一份壞掉的 MSH2，全身細胞都不會校對。這種病約一半的人在 10 歲前得癌症，常見血癌、腦瘤和大腸直腸癌。"
+    src: [ml-msh2]
+medicines:
+  - drug: pembrolizumab
+    name: pembrolizumab
+    text: "校對失靈的腫瘤會做出很多身體沒看過的蛋白質片段，免疫系統比較容易認出來。這種免疫藥在台灣核准用於不能切除或已轉移、檢驗為 dMMR 或 MSI-H（都是校對失靈的指標）的癌症，各有條件；大腸直腸癌可用在第一線。"
+    src: [nous-209, tfda]
+  - name: dostarlimab
+    text: "台灣核准用於子宮內膜癌。美國 2026 年 10 月加速核准它治療第二、三期直腸癌：154 位校對失靈的病人中，71% 只用這個藥，沒有再做其他治療，也沒有惡化。試驗沒有對照組，台灣沒有核准這項用途。"
+    src: [fda-dost, tfda]
+  - name: 阿斯匹靈（預防，研究中）
+    text: "較早的 CAPP2 試驗發現，高劑量阿斯匹靈能減少林奇症候群的大腸直腸癌。2026 年發表的 CaPP3 試驗有 1,866 人，比較三種劑量：最低的一組癌症數和最高的相近，五年內沒有人嚴重出血，最高的一組是 1.5%，不過統計上還不能認定效果相等。台灣沒有核准這項用途。"
+    src: [capp3, tfda]
+  - name: 預防用的疫苗 Nous-209（試驗中）
+    text: "教免疫系統提早認出 209 種校對失靈常見的錯誤片段。45 位林奇症候群帶有者打過後，可評估的 37 人都有免疫反應，最常見的副作用是注射部位反應和疲倦。這是沒有對照組的早期試驗，還不知道能不能減少癌症。"
+    src: [nous-209]
+testing:
+  text: "得了大腸直腸癌或子宮內膜癌，醫院可以先把腫瘤染色，看 MSH2 蛋白質還在不在。它不見時，要靠它穩定的 MSH6 通常也一起消失，多半指向天生的變異，要再抽血確認。常見的麻煩是結果「意義不明」：在林奇症候群，只換掉一個胺基酸的變化將近九成被歸在這一類。2021 年的實驗逐一測試 MSH2 的這類變化，發現 89% 其實不影響功能。"
+  src: [pdq-crcgen, msh2-dms]
+taiwan:
+  text: "台中榮總團隊分析 42,828 人的基因資料，每 481 人有 1 人帶有錯配修復基因的致病變異，89 位帶有者中有 47 位是 MSH2，比 MLH1 和 MSH6 都多。健保目前給付 pembrolizumab、ipilimumab 加 nivolumab 用於校對失靈的轉移性大腸直腸癌第一線治療，2026 年 8 月起也給付 dostarlimab 加化療用於同類型的晚期子宮內膜癌，都有條件。"
+  src: [tw-tpmi-mmr, nhi-io]
+story:
+  text: "1895 年，美國病理學家沃辛（Aldred Warthin）開始記錄一個腸癌、胃癌和子宮內膜癌特別多的家族，代號 G。後來的醫師一代接一代追下去，包括林奇（Henry Lynch）。一百年後謎底揭曉：這家人的 MSH2 有一個字母從 T 變成 G，讓基因剪接出錯。2005 年整理時，已知的後代有 929 人，其中 97 位在世的成員因此確定沒有遺傳到這個變異。"
+  src: [family-g]
+sources:
+  - key: ml-msh2
+    title: "MSH2 gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/msh2/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: uniprot-msh2
+    title: "UniProt P43246：MSH2_HUMAN"
+    publisher: "UniProt"
+    url: "https://www.uniprot.org/uniprotkb/P43246/entry"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+    note: "以 UniProt 官方 API（rest.uniprot.org）讀取。"
+  - key: pdq-crcgen
+    title: "Genetics of Colorectal Cancer (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/colorectal/hp/colorectal-genetics-pdq"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: tw-lynch-risk
+    title: "Cumulative risks of colorectal cancer in Han Chinese patients with Lynch syndrome in Taiwan"
+    publisher: "Scientific Reports"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33903664/"
+    type: paper
+    lang: en
+    published: "2021-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nous-209
+    title: "Nous-209 neoantigen vaccine for cancer prevention in Lynch syndrome carriers: a phase 1b/2 trial"
+    publisher: "Nature Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41545594/"
+    type: paper
+    lang: en
+    published: "2026-03"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: fda-dost
+    title: "FDA grants accelerated approval to dostarlimab for locally advanced rectal cancer"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-dostarlimab-locally-advanced-rectal-cancer"
+    type: regulator
+    lang: en
+    published: "2026-10-19"
+    accessed: "2026-12-25"
+  - key: capp3
+    title: "Aspirin for cancer prevention in individuals with Lynch syndrome: first results from the CaPP3 multicentre, randomised, double-blind, non-inferiority trial"
+    publisher: "The Lancet Gastroenterology & Hepatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42425127/"
+    type: paper
+    lang: en
+    published: "2026-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: msh2-dms
+    title: "Massively parallel functional testing of MSH2 missense variants conferring Lynch syndrome risk"
+    publisher: "American Journal of Human Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33357406/"
+    type: paper
+    lang: en
+    published: "2021-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-tpmi-mmr
+    title: "Characteristics of Cancer in Subjects Carrying Lynch Syndrome-Associated Gene Variants in Taiwanese Population: A Hospital-Based Study in Taiwan"
+    publisher: "Cancers"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39518119/"
+    type: paper
+    lang: en
+    published: "2024-10"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhi-io
+    title: "藥品給付規定 9.69 免疫檢查點抑制劑（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.69"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: family-g
+    title: "History and molecular genetics of Lynch syndrome in family G: a century later"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/16264161/"
+    type: paper
+    lang: en
+    published: "2005-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-12, checkedBy: gene-checker-b, checkedOn: "2026-12-25", notes: "逐句比對來源與健保條文；統一基因與症候群譯名，寫明較早的阿斯匹靈試驗是 CAPP2、減少的是大腸直腸癌。" }

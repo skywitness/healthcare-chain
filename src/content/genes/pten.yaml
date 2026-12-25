@@ -1,0 +1,159 @@
+symbol: PTEN
+nameEn: "phosphatase and tensin homolog"
+nameZh: "PTEN 抑癌基因"
+aliases: ["MMAC1", "TEP1"]
+hgnc: "HGNC:9588"
+location: 10q23.31
+product: "PTEN，拆掉生長記號 PIP3 的磷酸酶"
+aminoAcids: 403
+group: cancer
+oneLiner: "把生長記號拆掉的煞車，專門和 PI3K 唱反調"
+does:
+  text: "收到生長訊號時，PI3K 會在細胞膜的一種脂質上多加一個磷酸基，做成叫細胞生長的記號 PIP3。PTEN 做的事正好相反，它把那個磷酸基拆掉，訊號就停。一個踩油門、一個踩煞車，細胞長多快看兩邊的平衡。幾乎全身的組織都有 PTEN，它也可能管細胞移動和新血管的生成。"
+  src: [maehama-1998, ml-pten]
+changes:
+  text: "後天失去 PTEN 在癌症裡很常見，有時是突變，有時是整段基因不見。天生壞一份的情形罕見，考登症候群估計約每 20 萬人 1 人；這些人的皮膚、黏膜和腸道會長出良性小腫塊，頭圍常偏大，某些癌症的風險也升高。有些帶有變化的孩子發展較慢或有自閉症。為什麼同一個基因會有這麼不同的表現，還沒有答案。"
+  src: [ml-pten, mlc-cowden, gr-pten]
+conditions:
+  - name: "PTEN 過誤瘤症候群（含考登症候群）"
+    text: "天生帶有變化的一群疾病。乳癌、甲狀腺癌和子宮內膜癌的風險最明顯，腎癌、大腸癌和黑色素瘤也會增加。一項約 100 人的研究估計，到 70 歲累積約 85% 會得到某種癌症。"
+    src: [gr-pten, pdq-breast-gen]
+  - condition: endometrial-cancer
+    name: 子宮內膜癌
+    text: "可能是這種癌症裡最常突變的基因，在第一型（多半和雌激素有關）比較多。"
+    src: [ml-pten, pdq-endo]
+  - condition: prostate-cancer
+    name: 攝護腺癌
+    text: "腫瘤失去 PTEN 有時和病情較晚期有關。美國 2026 年起，有專門給這群人的合併用藥。"
+    src: [ml-pten, fda-capi]
+  - condition: breast-cancer
+    name: 乳癌
+    text: "少數乳癌是天生變化造成，更多是後天失去。失去 PTEN 的乳癌，對 trastuzumab 的反應可能比較差。"
+    src: [ml-pten]
+  - condition: glioblastoma
+    name: 膠質母細胞瘤
+    text: "研究者就是追查腦瘤裡常缺的那段染色體，才找到這個基因。1997 年的論文檢查 18 個病人的腫瘤，3 個有突變。"
+    src: [li-1997]
+  - condition: autism
+    name: 自閉症
+    text: "有些自閉症、而且頭圍特別大的人，驗得出 PTEN 變化，兩者怎麼連在一起還在研究。"
+    src: [ml-pten]
+medicines:
+  - name: "capivasertib（攝護腺癌）"
+    text: "PTEN 不見了，下游的 AKT 就太活躍，這個口服藥擋的就是 AKT。CAPItello-281 試驗收了 1,012 位 PTEN 缺失的轉移性病人，大家都用 abiraterone：再加上它的人，影像沒有惡化的時間中位數 33.2 個月，加安慰劑的 25.7 個月；是否活得更久還不知道。要留意高血糖、腹瀉和皮膚反應。台灣未核准這項用途。"
+    src: [label-truqap, fda-capi, tfda]
+  - name: "capivasertib（乳癌）"
+    text: "台灣 2024 年 11 月核准，和 fulvestrant 併用於荷爾蒙受體陽性、HER2 陰性的晚期乳癌，腫瘤要有 PIK3CA、AKT1 或 PTEN 其中一種變化，而且荷爾蒙治療後復發或惡化。健保 2026 年 6 月起有條件給付。"
+    src: [tfda, nhi-capi]
+testing:
+  text: "同樣叫「PTEN 缺失」，驗法並不一樣。美國核准的攝護腺癌檢測是免疫染色，九成以上的癌細胞都染不到 PTEN 蛋白才算。乳癌用的是基因檢測，和 PIK3CA、AKT1 一起看。懷疑是考登症候群時，要驗的是天生的變化；驗不到也不能完全排除，因為有些病人的原因在別的基因，或還不清楚。三種結果不能互相代替。"
+  src: [fda-capi, nhi-capi, mlc-cowden]
+taiwan:
+  text: "在台灣，和 PTEN 有關的健保用藥目前只有乳癌的 capivasertib。給付條件是：停經後、荷爾蒙受體比例超過 30%、用過 CDK4/6 抑制劑仍然惡化的轉移性乳癌，並附上基因變異的檢測報告。攝護腺癌雖然在美國已有核准，台灣的許可證還沒有列入。"
+  src: [nhi-capi, tfda]
+story:
+  text: "1997 年春天，兩個美國團隊追著第 10 號染色體上一段在腦瘤裡常常不見的區域，挖出同一個基因，一組叫它 PTEN，一組叫它 MMAC1。從外型看，它像是拆蛋白質磷酸基的酵素，大家也這樣猜。隔年，兩位生化學家發現它真正對付的是一種脂質，而且拆的正好是 PI3K 加上去的那一個。油門和煞車，從此湊成一對。"
+  src: [li-1997, steck-1997, maehama-1998]
+sources:
+  - key: maehama-1998
+    title: "The tumor suppressor, PTEN/MMAC1, dephosphorylates the lipid second messenger, phosphatidylinositol 3,4,5-trisphosphate"
+    publisher: "Journal of Biological Chemistry"
+    url: "https://pubmed.ncbi.nlm.nih.gov/9593664/"
+    type: paper
+    lang: en
+    published: "1998-05-29"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ml-pten
+    title: "PTEN gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/pten/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlc-cowden
+    title: "Cowden syndrome"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/condition/cowden-syndrome/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: gr-pten
+    title: "PTEN Hamartoma Tumor Syndrome（GeneReviews）"
+    publisher: "華盛頓大學 GeneReviews，美國國家醫學圖書館收錄"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20301661/"
+    type: paper
+    lang: en
+    published: "2026-07-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 上的章節摘要；日期是章節最近的更新日。"
+  - key: pdq-breast-gen
+    title: "Genetics of Breast and Gynecologic Cancers (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/breast/hp/breast-ovarian-genetics-pdq"
+    type: government
+    lang: en
+    published: "2025-03-06"
+    accessed: "2026-12-25"
+  - key: pdq-endo
+    title: "Endometrial Cancer Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/uterine/hp/endometrial-treatment-pdq"
+    type: government
+    lang: en
+    published: "2025-05-14"
+    accessed: "2026-12-25"
+  - key: fda-capi
+    title: "FDA approves capivasertib with abiraterone and prednisone for PTEN-deficient androgen pathway modulation-naïve or -sensitive prostate cancer"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-approves-capivasertib-abiraterone-and-prednisone-pten-deficient-androgen-pathway-modulation"
+    type: regulator
+    lang: en
+    published: "2026-06-12"
+    accessed: "2026-12-25"
+  - key: li-1997
+    title: "PTEN, a putative protein tyrosine phosphatase gene mutated in human brain, breast, and prostate cancer"
+    publisher: "Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/9072974/"
+    type: paper
+    lang: en
+    published: "1997-03-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: label-truqap
+    title: "openFDA：Truqap 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22TRUQAP%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-09-16"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: nhi-capi
+    title: "藥品給付規定 9.135 Capivasertib（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.135"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: steck-1997
+    title: "Identification of a candidate tumour suppressor gene, MMAC1, at chromosome 10q23.3 that is mutated in multiple advanced cancers"
+    publisher: "Nature Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/9090379/"
+    type: paper
+    lang: en
+    published: "1997-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-11, checkedBy: gene-checker-a, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔與健保條文；CAPItello-281 補上兩組都用 abiraterone 這個背景。" }

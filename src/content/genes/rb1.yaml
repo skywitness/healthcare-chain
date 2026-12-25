@@ -1,0 +1,156 @@
+symbol: RB1
+nameEn: "RB transcriptional corepressor 1"
+nameZh: "視網膜母細胞瘤基因"
+aliases: ["RB", "pRb", "OSRC"]
+hgnc: "HGNC:9884"
+location: 13q14.2
+product: "pRB，擋住細胞抄寫 DNA 的抑癌蛋白"
+aminoAcids: 928
+group: cancer
+oneLiner: "細胞分裂前的守門人，人類第一個找到的抑癌基因"
+does:
+  text: "細胞分裂以前，要先把 DNA 抄一份。平常 pRB 抓著負責開工的 E2F 蛋白質，不讓抄寫開始。等到細胞真的收到分裂的指令，CDK4 和 CDK6 這兩種酵素在 pRB 上貼滿磷酸基，它才放手，讓細胞通過關卡。守門的人只要還在，細胞就不能想分裂就分裂。"
+  src: [ml-rb1, ncbi-rb1, label-kisqali]
+changes:
+  text: "一個細胞有兩份 RB1，壞一份還守得住，兩份都壞才失守。得到視網膜母細胞瘤的孩子裡，約 25% 到 30% 天生就壞了一份，全身的細胞都帶著，其中只有四分之一是父母傳的，其他是新發生的。剩下的孩子，兩份都是在眼睛的細胞裡後天壞掉，不會傳給下一代。兩種情況的後續追蹤很不一樣。"
+  src: [pdq-rb, ml-rb1]
+conditions:
+  - condition: retinoblastoma
+    name: 視網膜母細胞瘤
+    text: "幼兒的眼睛癌症，最常見的徵兆是瞳孔發白，有時是拍照用閃光燈才發現。兩眼都有腫瘤的孩子一律視為遺傳型；只有一眼的，約 15% 也是。"
+    src: [pdq-rb]
+  - condition: osteosarcoma
+    name: 骨肉瘤
+    text: "天生帶有變化的人，往後得骨肉瘤、軟組織肉瘤和黑色素瘤的機會比一般人高，所以眼睛治好以後還要繼續追蹤。"
+    src: [ml-rb1, pdq-rb]
+  - condition: small-cell-lung-cancer
+    name: 小細胞肺癌
+    text: "110 個腫瘤的全基因體定序發現，幾乎每一個都同時失去 RB1 和 TP53，作者認為這是形成這種癌的必要條件。"
+    src: [sclc-genome]
+  - condition: bladder-cancer
+    name: 膀胱癌
+    text: "部分腫瘤有後天的 RB1 突變，細胞分裂少了一道煞車。"
+    src: [ml-rb1]
+medicines:
+  - drug: ribociclib
+    name: ribociclib
+    text: "它沒有修好 RB1，而是擋住叫 pRB 放手的 CDK4 和 CDK6，讓守門人繼續守門。實驗室裡，它減少 pRB 上的磷酸基，細胞就停在分裂以前。常見白血球減少和肝指數上升。台灣核准用於荷爾蒙受體陽性、HER2 陰性的乳癌，包括復發風險高的早期病人和轉移病人。"
+    src: [label-kisqali, tfda]
+  - name: "VCN-01（研究中）"
+    text: "改造過的腺病毒，打進眼睛裡，只在 RB1 路線失靈的細胞中大量繁殖。第一期試驗的初步資料看得到腫瘤縮小的跡象，但玻璃體會發炎。這只是最早期的試驗，還不能下結論，台灣也沒有許可證。"
+    src: [vcn, tfda]
+testing:
+  text: "孩子確診以後會驗血，也會驗腫瘤，用來分辨是不是遺傳型，九成以上的遺傳型找得到變化。知道確切位置後，兄弟姊妹和之後出生的孩子可以只驗那一點，沒有遺傳到的孩子就不必反覆麻醉檢查眼睛。漏網之魚是「鑲嵌型」：只有部分細胞帶有變化，血液裡的量太低，可能驗不到。"
+  src: [pdq-rb]
+taiwan:
+  text: "1980 到 2019 年的全國資料顯示，台灣約每 16,489 名活產嬰兒有 1 人得視網膜母細胞瘤，平均診斷年齡從 1980 年代初的 2.2 歲提早到之後的 1.2 歲。這個基因的研究也有台灣人參與：1987 年在《科學》發表基因序列的第一作者李文華，後來當選中央研究院院士，也當過中國醫藥大學校長。"
+  src: [tw-rb40, lee-1987, wiki-lee]
+story:
+  text: "1971 年，美國醫師努德森（Alfred Knudson）靠 48 個病例、過去的文獻和統計，就推論這個病需要「兩次打擊」。天生壞一份的孩子只差一次，所以常常長出好幾個腫瘤、兩眼都有；其他孩子要在同一個細胞連壞兩次，多半只長一眼。那時還沒有人見過這個基因。1986 年，它真的被找到，支持了「少了煞車也會致癌」的想法。"
+  src: [knudson-1971, friend-1986]
+sources:
+  - key: ml-rb1
+    title: "RB1 gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/rb1/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ncbi-rb1
+    title: "RB1 gene summary（NCBI Gene，RefSeq 摘要）"
+    publisher: "美國國家生物技術資訊中心（NCBI）"
+    url: "https://www.ncbi.nlm.nih.gov/gene/5925"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+    note: "透過 NCBI 官方 E-utilities 讀取。"
+  - key: label-kisqali
+    title: "openFDA：Kisqali 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22KISQALI%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-07-01"
+    accessed: "2026-12-25"
+  - key: pdq-rb
+    title: "Retinoblastoma Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/retinoblastoma/hp/retinoblastoma-treatment-pdq"
+    type: government
+    lang: en
+    published: "2025-04-03"
+    accessed: "2026-12-25"
+  - key: sclc-genome
+    title: "Comprehensive genomic profiles of small cell lung cancer"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26168399/"
+    type: paper
+    lang: en
+    published: "2015-07-13"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: vcn
+    title: "Therapeutic targeting of the RB1 pathway in retinoblastoma with the oncolytic adenovirus VCN-01"
+    publisher: "Science Translational Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30674657/"
+    type: paper
+    lang: en
+    published: "2019-01-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-rb40
+    title: "Updated retinoblastoma incidence and outcome in children in Taiwan from 1980 to 2019: a 40-year nationwide study"
+    publisher: "Eye"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38307989/"
+    type: paper
+    lang: en
+    published: "2024-02-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: lee-1987
+    title: "Human retinoblastoma susceptibility gene: cloning, identification, and sequence"
+    publisher: "Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/3823889/"
+    type: paper
+    lang: en
+    published: "1987-03-13"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: wiki-lee
+    title: "李文華（生物學家）"
+    publisher: "維基百科（中文版）"
+    url: "https://zh.wikipedia.org/wiki/%E6%9D%8E%E6%96%87%E8%8F%AF_(%E7%94%9F%E7%89%A9%E5%AD%B8%E5%AE%B6)"
+    type: other
+    lang: zh-TW
+    accessed: "2026-12-25"
+    note: "次級來源，只用來核對人物身分與經歷。"
+  - key: knudson-1971
+    title: "Mutation and cancer: statistical study of retinoblastoma"
+    publisher: "PNAS"
+    url: "https://pubmed.ncbi.nlm.nih.gov/5279523/"
+    type: paper
+    lang: en
+    published: "1971-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: friend-1986
+    title: "A human DNA segment with properties of the gene that predisposes to retinoblastoma and osteosarcoma"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/2877398/"
+    type: paper
+    lang: en
+    published: "1986-10-16"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-11, checkedBy: gene-checker-b, checkedOn: "2026-12-25", notes: "逐句比對來源；VCN-01 的早期結果與努德森的推論依據改成摘要實際寫的內容。" }

@@ -1,0 +1,160 @@
+symbol: BRCA2
+nameEn: "BRCA2 DNA repair associated"
+nameZh: "乳癌易感基因 2"
+aliases: ["FANCD1", "FACD", "BRCC2"]
+hgnc: "HGNC:1101"
+location: 13q13.1
+product: "BRCA2，把修補工具 RAD51 送到 DNA 斷口的蛋白質"
+aminoAcids: 3418
+group: cancer
+oneLiner: "把修補工具送到 DNA 斷口的大型蛋白質"
+does:
+  text: "BRCA2 是個大塊頭，由 3,418 個胺基酸串成，將近 BRCA1 的兩倍。DNA 兩股都斷掉時，細胞可以拿另一份完整的 DNA 當樣本來補，真正動手的是 RAD51 蛋白質。BRCA2 像送工具的人，把 RAD51 帶到斷口、排好、固定住。它也可能參與細胞分裂的最後一步，把一個細胞切成兩個。"
+  src: [uniprot-brca2, ml-brca2]
+changes:
+  text: "多數變化讓蛋白質太短而沒有作用。天生壞一份的人，細胞還能靠另一份撐著，等它也壞掉，斷裂才補不回來。它和 BRCA1 的風險不一樣：女性的卵巢癌風險比較低；男性受到的影響比較大，乳癌和攝護腺癌都明顯增加。孩子有一半的機會遺傳到，男女相同。帶有變化的人，有些一輩子都沒有得癌。"
+  src: [ml-brca2, nci-brca, gr-brca]
+conditions:
+  - condition: breast-cancer
+    name: 乳癌（男女都會）
+    text: "女性一生的風險超過 60%。男性到 70 歲約 1.8% 到 7.1%，一般男性只有約 0.1%。"
+    src: [nci-brca]
+  - condition: prostate-cancer
+    name: 攝護腺癌
+    text: "到 80 歲約 19% 到 61%，一般男性約 10.6%。常在比較年輕時發生，也比較可能是來勢洶洶的類型。"
+    src: [nci-brca, ml-brca2]
+  - condition: ovarian-cancer
+    name: 卵巢癌
+    text: "一生風險約 13% 到 29%，比 BRCA1 的 39% 到 58% 低，但仍是一般女性（約 1.1%）的十倍以上。"
+    src: [nci-brca]
+  - condition: pancreatic-cancer
+    name: 胰臟癌
+    text: "一生風險約 5% 到 10%，一般人約 1.7%。"
+    src: [nci-brca]
+  - name: "范可尼貧血 D1 型"
+    text: "兩份 BRCA2 都壞掉的罕見兒童疾病，容易得急性骨髓性白血病和實體腫瘤。"
+    src: [nci-brca, ml-brca2]
+medicines:
+  - name: "niraparib 加 abiraterone"
+    text: "AMPLITUDE 試驗裡，323 位帶有 BRCA2 突變的轉移性攝護腺癌病人，影像惡化或死亡的風險比只用 abiraterone 的人低了一半以上；突變不在 BRCA2 的人，看不出明確的好處。這是探索性的分組分析。要留意骨髓抑制、肝毒性和心血管問題。美國 2025 年 12 月核准，限 BRCA2 突變；台灣核准的範圍是 BRCA1 或 BRCA2 突變。"
+    src: [fda-akeega, tfda]
+  - drug: olaparib
+    name: olaparib
+    text: "台灣核准的範圍包括卵巢癌、乳癌、攝護腺癌和胰臟癌，多數要先驗出 BRCA 突變。健保給付卵巢癌、乳癌和去勢抗性攝護腺癌的特定情況，沒有列入胰臟癌。"
+    src: [tfda, nhi-parp]
+  - name: talazoparib
+    text: "台灣有兩種核准用途：單獨用於帶有遺傳性 BRCA 突變、HER2 陰性的晚期乳癌；和 enzalutamide 併用於荷爾蒙治療已經失效的轉移性攝護腺癌。健保只給付三陰性的那一群乳癌病人。"
+    src: [tfda, nhi-parp]
+testing:
+  text: "通常和 BRCA1 一起驗。血液或唾液看得出天生的變化；如果是先在腫瘤裡驗到，還要再驗一次血，才知道會不會傳給家人。專業團體不建議替未滿 18 歲的人驗，因為兒童期很少發病，也沒有專門的預防方法。民眾自己買的基因檢測，有些沒有涵蓋全部的有害變化，沒驗到不能算排除。"
+  src: [nci-brca]
+taiwan:
+  text: "台灣一般民眾帶有 BRCA2 致病變化的比例約 0.40%，是 BRCA1（0.13%）的三倍，不過這只來自 1,517 人的公開資料。c.5164_5165delAG 這個變化，在 10 位台灣癌症病人身上重複看到，可能來自共同的祖先，還沒有證實。健保從 2024 年 5 月起定額給付 BRCA 檢測，實體腫瘤的給付對象包括卵巢癌、三陰性乳癌、攝護腺癌和胰臟癌。"
+  src: [tw-brca-pop, mohw-ngs]
+story:
+  text: "1995 年底，英國團隊在第 13 號染色體找到 BRCA2。十年後，它帶來一個新的抗癌點子。PARP 酵素負責修補 DNA 的小裂口，擋住它，一般細胞還能靠 BRCA2 善後，少了 BRCA2 的癌細胞卻會死。2005 年 4 月 14 日，兩個英國團隊在同一期《自然》發表這個結果。不必用會傷 DNA 的藥，也能專挑腫瘤下手，這個發現替 PARP 抑制劑打開了路。"
+  src: [wooster-1995, parp-bryant, parp-farmer]
+sources:
+  - key: uniprot-brca2
+    title: "UniProt P51587：BRCA2_HUMAN"
+    publisher: "UniProt"
+    url: "https://www.uniprot.org/uniprotkb/P51587/entry"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+    note: "透過 UniProt 官方 REST API 讀取。"
+  - key: ml-brca2
+    title: "BRCA2 gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/brca2/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nci-brca
+    title: "BRCA Gene Changes: Cancer Risk and Genetic Testing Fact Sheet"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/about-cancer/causes-prevention/genetics/brca-fact-sheet"
+    type: government
+    lang: en
+    published: "2024-07-19"
+    accessed: "2026-12-25"
+  - key: gr-brca
+    title: "BRCA1- and BRCA2-Associated Hereditary Breast and Ovarian Cancer（GeneReviews）"
+    publisher: "華盛頓大學 GeneReviews，美國國家醫學圖書館收錄"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20301425/"
+    type: paper
+    lang: en
+    published: "2026-03-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 上的章節摘要；日期是章節最近的更新日。"
+  - key: fda-akeega
+    title: "FDA approves niraparib and abiraterone acetate plus prednisone for BRCA2-mutated metastatic castration-sensitive prostate cancer"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-approves-niraparib-and-abiraterone-acetate-plus-prednisone-brca2-mutated-metastatic-castration"
+    type: regulator
+    lang: en
+    published: "2025-12-12"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: nhi-parp
+    title: "藥品給付規定 9.85 PARP 抑制劑（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.85"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: tw-brca-pop
+    title: "BRCA1 and BRCA2 Variation in Taiwanese General Population and the Cancer Cohort"
+    publisher: "Frontiers in Molecular Biosciences"
+    url: "https://www.frontiersin.org/journals/molecular-biosciences/articles/10.3389/fmolb.2021.685174/full"
+    type: paper
+    lang: en
+    published: "2021"
+    accessed: "2026-12-25"
+  - key: mohw-ngs
+    title: "健保 5 月 1 日起給付癌症精準醫療「實體癌/血癌次世代基因定序檢測（NGS）」"
+    publisher: "衛生福利部中央健康保險署"
+    url: "https://www.mohw.gov.tw/cp-16-78416-1.html"
+    type: government
+    lang: zh-TW
+    published: "2024-04-19"
+    accessed: "2026-12-25"
+  - key: wooster-1995
+    title: "Identification of the breast cancer susceptibility gene BRCA2"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/8524414/"
+    type: paper
+    lang: en
+    published: "1995-12-21"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: parp-bryant
+    title: "Specific killing of BRCA2-deficient tumours with inhibitors of poly(ADP-ribose) polymerase"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/15829966/"
+    type: paper
+    lang: en
+    published: "2005-04-14"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: parp-farmer
+    title: "Targeting the DNA repair defect in BRCA mutant cells as a therapeutic strategy"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/15829967/"
+    type: paper
+    lang: en
+    published: "2005-04-14"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-11, checkedBy: gene-checker-a, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔與健保條文，UniProt 另以資料服務核對；AMPLITUDE 註明是探索性分組分析，並分清美國與台灣核准的突變範圍。" }

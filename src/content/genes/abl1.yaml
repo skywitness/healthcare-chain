@@ -1,0 +1,157 @@
+symbol: ABL1
+nameEn: "ABL proto-oncogene 1, non-receptor tyrosine kinase"
+nameZh: "ABL1 原致癌基因"
+aliases: ["ABL", "c-ABL", "JTK7"]
+hgnc: "HGNC:76"
+location: 9q34.12
+product: "ABL1，細胞內的酪胺酸激酶"
+aminoAcids: 1130
+group: cancer
+oneLiner: "平常鎖著的訊號酵素，接錯位置就停不下來"
+does:
+  text: "ABL1 是激酶，工作是替別的蛋白質加上磷酸，像幫它們撥開關。細胞要長大、成熟、移動、黏住旁邊的細胞，都用得到它；DNA 受傷時，它也可能讓細胞自行死亡。它平常是鎖住的，蛋白質前端一條油脂般的小尾巴幫忙把鎖扣好，收到指令才打開。"
+  src: [ml-abl1, uniprot-abl1]
+changes:
+  text: "和 BCR 接在一起之後，ABL1 不用等指令就一直工作，血球停不下來地分裂。吃了標靶藥，癌細胞還可能再換掉 ABL1 的一個胺基酸，讓藥抓不住。最有名的是 T315I，imatinib、dasatinib、nilotinib、bosutinib 全部失效。也有少數白血病是 ABL1 接到 ETV6 等其他基因。這些都是後天的變化。"
+  src: [ml-abl1, pdq-cml]
+conditions:
+  - condition: chronic-myeloid-leukemia
+    name: 慢性骨髓性白血病
+    text: "第 9 號染色體上的 ABL1 搬到第 22 號，接在 BCR 後面。長得慢，常見疲倦、發燒、體重下降和脾臟腫大。"
+    src: [ml-abl1]
+  - condition: acute-lymphoblastic-leukemia
+    name: 急性淋巴性白血病
+    text: "除了 BCR::ABL1，少數 B 細胞型病人帶的是 ETV6::ABL1 等較罕見的融合基因。"
+    src: [ml-abl1]
+  - name: 先天性心臟與骨骼發育異常症候群
+    text: "天生的 ABL1 變化很罕見，影響的是發育而不是血液：心房或心室中隔缺損、胸骨凹陷、脊椎側彎和手指攣縮。"
+    src: [uniprot-abl1]
+medicines:
+  - drug: imatinib
+    name: imatinib
+    text: "占住 ABL1 的工作位置，讓它加不了磷酸。本頁的分子圖就是它卡在 ABL 裡的樣子。台灣已核准。"
+    src: [asc-dms, tfda]
+  - name: asciminib
+    text: "不搶工作位置，改塞進原本給油脂尾巴用的口袋，把鎖重新扣上。ASC4FIRST 試驗 405 位新診斷病人，第 96 週達到主要分子反應的比例是 74%，其他標靶藥 52%。常見肌肉骨骼痛、疹子和疲倦。台灣核准用於慢性期，含 T315I。"
+    src: [asc96, fda-asc, asc-dms, tfda]
+  - name: ponatinib
+    text: "台灣核准用於帶有 T315I，或其他藥都不適合的病人，也能和化療併用於新診斷、帶費城染色體的急性淋巴性白血病。心血管的副作用比較多，試驗沒有收嚴重心血管疾病的人。"
+    src: [tfda, pdq-cml]
+  - name: olverembatinib
+    text: "中國核准的藥，台灣沒有許可證。在一項早期試驗，80 位對兩種以上標靶藥無效或受不了的病人使用後，可評估的 51 位慢性期病人中，61% 驗不到費城染色體。試驗沒有和其他藥比較，40% 的人有較嚴重的副作用。"
+    src: [olver-jama, tfda]
+testing:
+  text: "治療反應不如預期時，會抽血驗 ABL1 的激酶區有沒有突變，結果直接決定下一個藥。它的限制正在浮現：2026 年的實驗室研究把 BCR::ABL1 整段掃過一遍，找到 279 種會讓 asciminib 失效的變化，分散在激酶區和它前面的兩段。常規檢測只看激酶區，可能漏掉一些。"
+  src: [pdq-cml, asc-dms]
+taiwan:
+  text: "驗出哪一種突變，會決定健保能申請什麼。asciminib 雖然核准用在第一線和 T315I，健保只給付用過兩種以上標靶藥、而且沒有 T315I 或 V299L 突變的慢性期成人。帶有 T315I 的人，給付的是 ponatinib。兩種藥都要符合健保的基因檢測報告規定。"
+  src: [nhi-asc, nhi-pona, tfda]
+story:
+  text: "2001 年 5 月，imatinib 在美國核准。同年 8 月，加州大學洛杉磯分校團隊就在《科學》說明它為什麼會失效。他們檢查復發的病人，9 位中有 6 位的 ABL1 換掉同一個胺基酸，就是後來說的 T315I；另外 3 位則是多做了好幾份融合基因。癌細胞繞了一圈還是靠 ABL1 活著，這給了研究者方向：換一種抓法，再擋一次。"
+  src: [gorre-2001, lasker-cml]
+molecule: abl-imatinib
+sources:
+  - key: ml-abl1
+    title: "ABL1 gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/abl1/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: uniprot-abl1
+    title: "UniProt P00519：ABL1_HUMAN"
+    publisher: "UniProt"
+    url: "https://www.uniprot.org/uniprotkb/P00519/entry"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+    note: "以 UniProt 官方 API（rest.uniprot.org）讀取。"
+  - key: pdq-cml
+    title: "Chronic Myeloid Leukemia Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/leukemia/hp/cml-treatment-pdq"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: asc-dms
+    title: "Dual functional genomics reveals a broad and convergent landscape of asciminib resistance in BCR::ABL1"
+    publisher: "Genome Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42365381/"
+    type: paper
+    lang: en
+    published: "2026-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: asc96
+    title: "Asciminib demonstrates superior efficacy and safety in newly diagnosed chronic myeloid leukemia in the ASC4FIRST trial"
+    publisher: "Blood"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41397287/"
+    type: paper
+    lang: en
+    published: "2026-03"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: fda-asc
+    title: "FDA grants accelerated approval to asciminib for newly diagnosed chronic myeloid leukemia"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-asciminib-newly-diagnosed-chronic-myeloid-leukemia"
+    type: regulator
+    lang: en
+    published: "2024-10-29"
+    accessed: "2026-12-25"
+  - key: olver-jama
+    title: "Olverembatinib After Failure of Tyrosine Kinase Inhibitors, Including Ponatinib or Asciminib: A Phase 1b Randomized Clinical Trial"
+    publisher: "JAMA Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39570620/"
+    type: paper
+    lang: en
+    published: "2025-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhi-asc
+    title: "藥品給付規定 9.122 Asciminib（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.122"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: nhi-pona
+    title: "藥品給付規定 9.67 Ponatinib（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.67"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: gorre-2001
+    title: "Clinical resistance to STI-571 cancer therapy caused by BCR-ABL gene mutation or amplification"
+    publisher: "Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/11423618/"
+    type: paper
+    lang: en
+    published: "2001-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: lasker-cml
+    title: "Molecularly targeted treatments for chronic myeloid leukemia"
+    publisher: "Lasker Foundation"
+    url: "https://laskerfoundation.org/winners/molecularly-targeted-treatments-for-chronic-myeloid-leukemia/"
+    type: association
+    lang: en
+    published: "2009"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-12, checkedBy: gene-checker-b, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔與健保條文；內文與來源相符，只把「上市」改成來源寫的「核准」。" }

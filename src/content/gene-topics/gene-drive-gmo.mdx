@@ -1,0 +1,253 @@
+---
+title: 基因改造生物與基因驅動
+titleEn: GMOs and gene drives
+part: tech
+order: 41
+tagline: 基改作物要靠人一季一季地種；基因驅動放出去之後，會自己擴散
+description: 基因改造作物 2025 年種了 2.16 億公頃，基因驅動蚊子還關在實驗室裡。這頁說明基因轉殖、基因編輯和基因驅動的差別，安全性的證據與問題，用蚊子對付瘧疾走到哪一步，以及歐盟 2026 年新法和台灣的管理方式。
+keyFacts:
+  - { label: 全球基改作物種植面積, value: 2.16 億公頃, asOf: "2025", src: agbio, basis: estimate, note: "30 個國家；AgbioInvestor 統計" }
+  - { label: 台灣核准的基改食品原料, value: 181 項, asOf: "2026-12-25", src: tfda-gmo, basis: official, note: "玉米 99、黃豆 33、棉花 32、油菜 15、甜菜 2；本站依食藥署資料計算" }
+  - { label: 基因驅動占滿籠中蚊群, value: 7–11 代, asOf: "2018", src: kyrou, basis: study, note: "實驗室的籠子裡，之後整群消失" }
+  - { label: 2025 年全球瘧疾死亡, value: 約 63.4 萬人, asOf: "2025", src: who-malaria, basis: estimate, note: "世界衛生組織估計，95% 在非洲區域" }
+milestones:
+  - { year: "1996", text: 基改作物開始大規模種植。, src: [agbio] }
+  - { year: "2015", text: 美國核准基改的大西洋鮭魚 AquAdvantage。, src: [fda-salmon] }
+  - { year: "2018", text: 倫敦帝國學院發表：帶有基因驅動的瘧蚊在籠子裡 7 到 11 代內占滿整群，蚊群接著崩潰。, src: [kyrou] }
+  - { year: "2019", text: Target Malaria 第一次在野外釋放基改瘧蚊，地點在布吉納法索。放的是不孕的雄蚊。, src: [yao-2022] }
+  - { year: "2025-04", text: 美國核准能抵抗藍耳病的基因編輯豬，可供食用。, src: [fda-cd163] }
+  - { year: "2025-10", text: 國際自然保護聯盟通過合成生物學政策，同一場大會否決了暫緩釋放基改野生生物的提案。, src: [iucn-087, iucn-133] }
+  - { year: "2026-01", text: 坦尚尼亞的實驗室改造當地瘧蚊，擋下取自受感染孩童的瘧原蟲。, src: [tanzania] }
+  - { year: "2026-06", text: 歐盟通過新基因體技術植物的專法，2028 年 7 月開始適用。, src: [eu-ngt] }
+players:
+  - { name: Target Malaria（倫敦帝國學院等）, text: 研究用基因驅動減少瘧蚊。帶有基因驅動的蚊子養在英國、義大利和美國的實驗室。, src: [tm-drive] }
+  - { name: 坦尚尼亞伊法卡拉衛生研究所, text: 在兩個貨櫃改裝的高防護實驗室裡，直接改造當地的瘧蚊。, src: [tanzania] }
+  - { name: Genus plc, text: 開發抗藍耳病基因編輯豬的公司，2025 年 4 月取得美國核准。, src: [fda-cd163] }
+  - { company: bayer, name: 拜耳, text: 台灣核准名單上最早的基改黃豆 40-3-2，許可持有人是台灣拜耳。, src: [tfda-gmo] }
+conditions: [malaria]
+related: [agricultural-genomics, crispr-cas, synthetic-biology, xenotransplantation, gene-ethics]
+glossary: [gene, dna, protein, gene-editing]
+sources:
+  - key: agbio
+    title: AgbioInvestor GM Monitor
+    publisher: AgbioInvestor
+    url: https://gm.agbioinvestor.com/
+    type: analyst
+    lang: en
+    published: "2026"
+    accessed: "2026-12-25"
+  - key: tfda-gmo
+    title: 基因改造食品原料資料集（資料集 8450）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/8450
+    type: dataset
+    lang: zh-TW
+    published: "2026-11"
+    accessed: "2026-12-25"
+    note: 下載網址 https://data.fda.gov.tw/data/opendata/export/1/csv ；181 筆都在有效期限內
+  - key: who-gm
+    title: Food, genetically modified
+    publisher: 世界衛生組織（WHO）
+    url: https://www.who.int/news-room/questions-and-answers/item/food-genetically-modified
+    type: government
+    lang: en
+    published: "2014-05-01"
+    accessed: "2026-12-25"
+  - key: who-malaria
+    title: Malaria
+    publisher: 世界衛生組織（WHO）
+    url: https://www.who.int/news-room/fact-sheets/detail/malaria
+    type: government
+    lang: en
+    published: "2026-12-09"
+    accessed: "2026-12-25"
+  - key: bt-2023
+    title: "Global Patterns of Insect Resistance to Transgenic Bt Crops: The First 25 Years"
+    publisher: Journal of Economic Entomology（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/36610076/
+    type: paper
+    lang: en
+    published: "2023-04-24"
+    accessed: "2026-12-25"
+    note: 只讀到摘要
+  - key: fda-salmon
+    title: AquAdvantage Salmon
+    publisher: 美國 FDA
+    url: https://www.fda.gov/animal-veterinary/intentional-genomic-alterations-igas-animals/aquadvantage-salmon
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: fda-cd163
+    title: Freedom of Information Summary, NADA 141-609, Deletion of Exon 7 of CD163 Gene in Domestic Pigs
+    publisher: 美國 FDA
+    url: https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887
+    type: regulator
+    lang: en
+    published: "2025-04-29"
+    accessed: "2026-12-25"
+  - key: kyrou
+    title: A CRISPR-Cas9 gene drive targeting doublesex causes complete population suppression in caged Anopheles gambiae mosquitoes
+    publisher: Nature Biotechnology（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/30247490/
+    type: paper
+    lang: en
+    published: "2018"
+    accessed: "2026-12-25"
+    note: 只讀到摘要
+  - key: tanzania
+    title: Gene-drive-capable mosquitoes suppress patient-derived malaria in Tanzania
+    publisher: Nature
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12779567/
+    type: paper
+    lang: en
+    published: "2026-01"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文；2025-12-10 線上發表
+  - key: gd-monitor
+    title: Considerations for Postrelease Environmental Safety Monitoring of Gene Drive-Modified Mosquitoes as a Tool for Malaria Control in Sub-Saharan Africa
+    publisher: American Journal of Tropical Medicine and Hygiene
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13444447/
+    type: paper
+    lang: en
+    published: "2026-10-07"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文
+  - key: tm-drive
+    title: Female fertility and male bias
+    publisher: Target Malaria
+    url: https://targetmalaria.org/what-we-do/our-development-pathway/male-bias-and-female-fertility/
+    type: association
+    lang: en
+    accessed: "2026-12-25"
+    note: 研究計畫自己的說明
+  - key: yao-2022
+    title: Mark-release-recapture experiment in Burkina Faso demonstrates reduced fitness and dispersal of genetically-modified sterile malaria mosquitoes
+    publisher: Nature Communications（摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/35145082/
+    type: paper
+    lang: en
+    published: "2022-02-10"
+    accessed: "2026-12-25"
+  - key: iucn-087
+    title: Motion 087, IUCN policy on synthetic biology in relation to nature conservation
+    publisher: 國際自然保護聯盟（IUCN）2025 年世界自然保育大會
+    url: https://iucncongress2025.org/assembly/motions/motion/087
+    type: association
+    lang: en
+    published: "2025-11-03"
+    accessed: "2026-12-25"
+  - key: iucn-133
+    title: Motion 133, Moratorium on genetically engineering wild species in natural ecosystems
+    publisher: 國際自然保護聯盟（IUCN）2025 年世界自然保育大會
+    url: https://iucncongress2025.org/assembly/motions/motion/133
+    type: association
+    lang: en
+    published: "2025-10-15"
+    accessed: "2026-12-25"
+  - key: cbd-1621
+    title: Decision 16/21, Synthetic biology
+    publisher: 生物多樣性公約締約方大會
+    url: https://www.cbd.int/doc/decisions/cop-16/cop-16-dec-21-en.pdf
+    type: government
+    lang: en
+    published: "2024-11-01"
+    accessed: "2026-12-25"
+  - key: eu-ngt
+    title: Regulation (EU) 2026/1388 on plants obtained by certain new genomic techniques and their products
+    publisher: 歐洲聯盟公報
+    url: https://eur-lex.europa.eu/eli/reg/2026/1388/oj/eng
+    type: law
+    lang: en
+    published: "2026-06-26"
+    accessed: "2026-12-25"
+  - key: tw-food
+    title: 食品安全衛生管理法
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001
+    type: law
+    lang: zh-TW
+    published: "2019-06-12"
+    accessed: "2026-12-25"
+    note: 第 3、21、22 條
+  - key: tw-seed
+    title: 植物品種及種苗法
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0030024
+    type: law
+    lang: zh-TW
+    published: "2023-05-17"
+    accessed: "2026-12-25"
+    note: 第 3、52 條
+  - key: tw-school
+    title: 學校衛生法
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0020050
+    type: law
+    lang: zh-TW
+    published: "2026-09-23"
+    accessed: "2026-12-25"
+    note: 第 23 條
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: gene-writer-9
+  checkedBy: gene-topic-checker-5
+  checkedOn: "2026-12-25"
+  notes: 逐條核對來源與食藥署 181 筆許可；三個打不開的 Target Malaria 頁面改用 2022 年論文與監測專家報告，並改寫跨國擴散段落。
+---
+
+## 先說結論
+
+「基改」常被當成一件事，其實至少有三種。基因改造作物已經種了三十年，2025 年有 30 個國家、2.16 億公頃。<Cite k="agbio" />基因驅動是另一回事：它讓改過的<Term id="gene">基因</Term>自己在野外散開，目前只存在實驗室裡。<Cite k="tm-drive" />兩者最大的差別是「收不收得回來」。基改玉米要靠人播種才會繼續存在，會自己擴散的蚊子不必。
+
+## 三種做法，別混在一起
+
+| | 基因轉殖 | <Term id="gene-editing">基因編輯</Term> | 基因驅動 |
+|---|---|---|---|
+| 怎麼做 | 放進別的生物的基因 | 在原本的 <Term id="dna">DNA</Term> 上刪改，不一定留下外來基因 | 把「複製自己」的工具也放進 DNA |
+| 傳給下一代的機會 | 約一半<Cite k="tm-drive" /> | 約一半 | 可以提高到 99% 以上<Cite k="tm-drive" /> |
+| 例子 | 抗蟲玉米、耐除草劑黃豆<Cite k="who-gm" /> | 刪掉一小段基因、能抵抗藍耳病的豬<Cite k="fda-cd163" /> | 對付瘧疾的瘧蚊 |
+| 現況 | 大量種植 | 少數核准 | 只在實驗室 |
+
+改寫 DNA 的工具怎麼運作，見 <TopicLink id="crispr-cas">CRISPR</TopicLink>。
+
+## 田裡的基改作物：三十年後怎麼看
+
+**種什麼。** 主要是黃豆、玉米、棉花和油菜。改的多半是兩件事：耐除草劑，或自己做出殺蟲<Term id="protein">蛋白質</Term>。2025 年面積比前一年多 2.5%，成長最快的是中國，一年增加 79%。<Cite k="agbio" />
+
+**吃了安全嗎？** 世界衛生組織的說法是要逐項評估，不能一句話概括所有基改食品。目前國際市場上的都通過安全評估，在核准的國家裡，也沒有看到一般人吃了以後影響健康。<Cite k="who-gm" />
+
+**真正遇到的麻煩在田裡。** 蟲會適應。研究者整理前 25 年的資料，害蟲對抗蟲作物產生實際抗性的案例，從 2005 年的 3 件增加到 2020 年的 26 件。在旁邊保留足夠的非基改作物，可以延緩抗性出現。<Cite k="bt-2023" />耐除草劑作物如果用得不當，也會養出不怕除草劑的雜草。<Cite k="eu-ngt" />世界衛生組織也列出環境上的疑慮：基因流到野生近親，以及傷到不是害蟲的昆蟲。<Cite k="who-gm" />
+
+**動物也有。** 美國在 2015 年核准基改鮭魚，<Cite k="fda-salmon" />2025 年 4 月核准基因編輯豬。這種豬少了病毒抓住細胞要用的一小段蛋白質，所以能抵抗豬隻生殖與呼吸道的病毒病，俗稱藍耳病，肉可以食用。<Cite k="fda-cd163" />另一種改造豬是為了提供器官，見<TopicLink id="xenotransplantation" />。
+
+## 基因驅動：讓改變自己傳開
+
+一般基因從父母傳給孩子的機會是一半。放幾隻改過的蚊子到野外，帶有改變的比例不會自己升高；如果改變對蚊子不利，還會慢慢消失。基因驅動改了這個規則，讓改變很快變成多數。<Cite k="gd-monitor" />
+
+<FlowSteps title="基因驅動怎麼傳開" steps={[{ title: "裝上工具", detail: "把 CRISPR 剪刀和想要的改變一起放進蚊子的 DNA" }, { title: "交配", detail: "後代從爸媽各拿到一條染色體" }, { title: "剪開", detail: "剪刀認出另一條上的同一個位置，剪斷它" }, { title: "照抄", detail: "改變被複製過去，兩條都有了" }, { title: "擴散", detail: "幾乎每個後代都帶著，一代傳一代" }]} caption="依 Target Malaria 的說明簡化" />
+
+為什麼要對蚊子這麼做？2025 年全球約有 2.87 億人次感染瘧疾，63.4 萬人死亡。<Cite k="who-malaria" />蚊帳和殺蟲劑救了很多人，但愈來愈多蚊子不怕殺蟲劑。<Cite k="tanzania" />
+
+研究有兩個方向。一個是**讓蚊子變少**：拿到兩份改變的母蚊不能生育。2018 年的籠內實驗裡，這個改變用 7 到 11 代占滿整群，蚊群接著崩潰。<Cite k="kyrou" />另一個是**讓蚊子傳不了病**。坦尚尼亞的團隊改造當地的瘧蚊，讓牠們做出兩種抗菌胜肽，也就是很短的蛋白質，瘧原蟲就長不好。拿受感染孩童血液裡的瘧原蟲來測試，確實擋得住。他們故意把「擋病」和「擴散」拆成兩種蚊子，分開時不會自己散開，方便先測安全。<Cite k="tanzania" />
+
+這些都還在實驗室。Target Malaria 說，帶有基因驅動的蚊子養在英國、義大利和美國，非洲目前沒有。<Cite k="tm-drive" />2026 年 10 月，一群專家估計第一次野外釋放「可能只剩幾年」，並提醒：大家花很多力氣規劃怎麼量效果，環境安全的監測卻想得少很多。<Cite k="gd-monitor" />
+
+## 放出去之後，誰說了算
+
+- **蚊子不看國界。** 目前進展最快的一類，設計上就是要一直散開、一直留著，所以跨國移動得靠鄰國一起管。基因也可能傳給血緣很近、會互相交配的其他瘧蚊。<Cite k="gd-monitor" />
+- **保育界沒有共識。** 2025 年 10 月，國際自然保護聯盟通過合成生物學政策，並註明這不代表支持或反對。<Cite k="iucn-087" />同一場大會也表決要不要暫緩釋放基改野生生物，結果沒有通過。提案方認為，這種改變放進大自然後無法收回。<Cite k="iucn-133" />
+- **國際規則偏向謹慎。** 《生物多樣性公約》的締約方在 2024 年重申，合成生物學的產物要放到環境裡，應採取預防的做法。<Cite k="cbd-1621" />世界衛生組織建議分階段來：先在實驗室和籠子裡，再到小範圍，每往前一步都要重新評估風險。<Cite k="gd-monitor" />
+
+## 歐盟剛改法，台灣怎麼管
+
+**歐盟。** 2026 年 6 月通過專法，把用新技術做的植物分兩類。每套基因體改動不超過 20 處，而且程度和自然變化或傳統育種相當的，算第一類，大致比照一般作物。有兩種不能算：耐除草劑，和自己產生殺蟲物質。第一類的種子仍要標示，有機農業不能用。其他的大致照原本的基改規定審查。這部法從 2028 年 7 月 17 日起適用。<Cite k="eu-ngt" />
+
+**台灣。** 分成三層。
+
+- **能不能吃：** 基改食品原料要先通過健康風險評估，拿到許可才能用。包裝上要標示。<Cite k="tw-food" />到 2026 年 12 月有 181 項在有效期內，都屬於玉米、黃豆、棉花、油菜和甜菜。<Cite k="tfda-gmo" />
+- **能不能種：** 基因轉殖植物要先通過田間試驗，再取得主管機關同意，才能在國內推廣或銷售。<Cite k="tw-seed" />
+- **學校午餐：** 禁止使用含基改的生鮮食材和初級加工品。<Cite k="tw-school" />
+
+有一個地方還不清楚。《食品安全衛生管理法》的「基因改造」，包含讓生物自身的基因無法表現；<Cite k="tw-food" />《植物品種及種苗法》的「基因轉殖」，講的是轉入外源基因。<Cite k="tw-seed" />從條文看，一種只刪掉自身基因、沒有外來基因的作物，兩部法律可能有不同的答案。更多農業上的應用見<TopicLink id="agricultural-genomics" />。

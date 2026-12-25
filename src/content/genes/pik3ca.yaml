@@ -1,0 +1,156 @@
+symbol: PIK3CA
+nameEn: "phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha"
+nameZh: "PI3K 催化次單元 α 基因"
+aliases: ["PI3K", "p110-alpha"]
+hgnc: "HGNC:8975"
+location: 3q26.32
+product: "p110α，PI3K 酵素裡動手的那一塊"
+aminoAcids: 1068
+group: cancer
+oneLiner: "生長酵素 PI3K 的馬達，突變後踩著油門不放"
+does:
+  text: "PI3K 這個酵素由兩塊零件組成。PIK3CA 做的 p110α 是真正動手的那塊，另一個基因做的零件負責管住它。需要的時候，p110α 替特定分子加上磷酸基，像貼上「開工」的貼紙，後面一連串反應就會推動細胞分裂、移動、製造蛋白質和活下去。它也可能參與荷爾蒙調節和脂肪細胞成熟。"
+  src: [ml-pik3ca]
+changes:
+  text: "突變集中在第 542、545 和 1047 個胺基酸這幾個熱點，換掉以後，管它的零件就管不住了。同樣的突變，發生的時間不同，結果差很多：長大以後出現在乳房或大腸的細胞，可能參與癌症；還在胚胎時出現在某個細胞，身體的一部分就會長得過大。兩種都不是父母遺傳的。單靠這個突變，通常也不足以致癌。"
+  src: [ml-pik3ca]
+conditions:
+  - condition: breast-cancer
+    name: 乳癌
+    text: "荷爾蒙受體陽性、HER2 陰性的晚期乳癌，驗出突變就有對應的標靶藥。"
+    src: [tfda]
+  - condition: colorectal-cancer
+    name: 大腸直腸癌
+    text: "ALASCCA 試驗替 2,980 位病人的腫瘤定序，515 位有 PIK3CA 熱點突變，約 17%。"
+    src: [alascca]
+  - condition: bladder-cancer
+    name: 膀胱癌
+    text: "還沒侵犯肌肉層的膀胱癌，約一半驗得到突變。"
+    src: [ml-pik3ca]
+  - name: "PIK3CA 相關過度生長症候群（PROS）"
+    text: "一群罕見病的總稱，包括 CLOVES 和 Klippel-Trenaunay 症候群。突變只在身體的一部分細胞，那個部位的脂肪、血管或骨頭會長過頭。其中幾型目前看不出癌症風險增加。"
+    src: [ml-pik3ca]
+medicines:
+  - name: "alpelisib（乳癌）"
+    text: "口服，主要擋 p110α，和 fulvestrant 併用。SOLAR-1 試驗中 341 位有突變的病人，病情沒有惡化的時間中位數 11.0 個月，安慰劑組 5.7 個月；要留意高血糖、腹瀉和嚴重皮膚反應。台灣 2020 年核准，健保 2026 年 1 月起給付。"
+    src: [label-piqray, tfda, nhi-alpe]
+  - name: inavolisib
+    text: "較新的同類藥，和 palbociclib、fulvestrant 三種一起用。325 人的試驗中，病情沒有惡化的時間中位數 15.0 個月，安慰劑組 7.3 個月；常見血球下降、血糖升高和口腔炎。台灣 2025 年 6 月核准，健保的給付規定還沒有列入。"
+    src: [fda-inavo, tfda, nhi-list]
+  - name: "alpelisib（過度生長症候群）"
+    text: "美國 2022 年加速核准給 2 歲以上、症狀嚴重的病人。依據是 37 人、沒有對照組的資料，10 人的病灶縮小兩成以上；常見腹瀉、口腔炎和高血糖。同一個成分在台灣只核准用於乳癌。"
+    src: [label-vijoice, fda-vijoice, tfda]
+  - name: 低劑量阿斯匹靈（研究中）
+    text: "ALASCCA 試驗中，手術後的大腸癌病人若有熱點突變（314 人參加分組），吃阿斯匹靈的 3 年復發率 7.7%，安慰劑組 14.1%。代價是嚴重不良事件較多，16.8% 對 11.6%。這項用途還在研究，不是核准的適應症。"
+    src: [alascca]
+testing:
+  text: "晚期乳癌在荷爾蒙治療失效、準備換藥時會驗，腫瘤組織或血液都可以。血液比較方便，但容易漏掉：SOLAR-1 試驗中，組織驗出突變的 312 人，血液只驗到 56%，所以美國仿單寫明，血液沒驗到要再驗組織。過度生長症候群的突變只在部分細胞，檢查時也要考慮取樣的位置。"
+  src: [label-piqray, ml-pik3ca]
+taiwan:
+  text: "2026 年是台灣健保開始給付的一年：1 月起給付 alpelisib，6 月起給付擋住下一棒 AKT 的 capivasertib。兩種藥都和 fulvestrant 併用，限停經後、用過 CDK4/6 抑制劑仍然惡化的轉移性乳癌，要先附突變檢測報告，而且只能擇一。"
+  src: [nhi-alpe, nhi-capi]
+story:
+  text: "2004 年，科學家發現 PIK3CA 在多種癌症裡經常突變，它成了抗癌藥瞄準的對象。2018 年，巴黎內克爾研究所（Institut Necker Enfants Malades）的團隊把為癌症開發的 alpelisib，用在 19 位過度生長的病人身上，每個人的症狀都有改善，原本難以處理的血管腫塊也縮小了。四年後，美國加速核准這個用途。癌症研究的成果，就這樣幫到了一群罕見病的病人。"
+  src: [samuels-2004, venot-2018, fda-vijoice]
+sources:
+  - key: ml-pik3ca
+    title: "PIK3CA gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/pik3ca/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: alascca
+    title: "Low-Dose Aspirin for PI3K-Altered Localized Colorectal Cancer"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40961426/"
+    type: paper
+    lang: en
+    published: "2025-09-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: label-piqray
+    title: "openFDA：Piqray 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22PIQRAY%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-10-28"
+    accessed: "2026-12-25"
+  - key: nhi-alpe
+    title: "藥品給付規定 9.129 Alpelisib（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.129"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: fda-inavo
+    title: "FDA approves inavolisib with palbociclib and fulvestrant for endocrine-resistant, PIK3CA-mutated, HR-positive, HER2-negative, advanced breast cancer"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-approves-inavolisib-palbociclib-and-fulvestrant-endocrine-resistant-pik3ca-mutated-hr-positive"
+    type: regulator
+    lang: en
+    published: "2024-10-10"
+    accessed: "2026-12-25"
+  - key: nhi-list
+    title: "藥品給付規定第 9 節抗癌瘤藥物：條文目錄（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/ch/9"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: label-vijoice
+    title: "openFDA：Vijoice 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=VIJOICE&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-10-27"
+    accessed: "2026-12-25"
+  - key: fda-vijoice
+    title: "openFDA：Vijoice 核准紀錄（NDA215039）"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA215039%22"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhi-capi
+    title: "藥品給付規定 9.135 Capivasertib（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.135"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: samuels-2004
+    title: "High frequency of mutations of the PIK3CA gene in human cancers"
+    publisher: "Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/15016963/"
+    type: paper
+    lang: en
+    published: "2004-03-11"
+    accessed: "2026-12-25"
+    note: "PubMed 只有書目資料，沒有摘要。"
+  - key: venot-2018
+    title: "Targeted therapy in patients with PIK3CA-related overgrowth syndrome"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29899452/"
+    type: paper
+    lang: en
+    published: "2018-06-13"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-11, checkedBy: gene-checker-a, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔與健保條文；2004 年論文只有標題可讀，故事改成標題撐得住的說法。" }

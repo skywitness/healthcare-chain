@@ -1,0 +1,143 @@
+symbol: APC
+nameEn: "APC regulator of Wnt signaling pathway"
+nameZh: "腺瘤性瘜肉症基因"
+aliases: ["DP2.5", "DP2", "PPP1R46"]
+hgnc: "HGNC:583"
+location: 5q22.2
+product: "APC，清掉 β-catenin、壓住生長訊號的蛋白質"
+aminoAcids: 2843
+group: cancer
+oneLiner: "不讓大腸細胞亂長的煞車，壞了會長滿瘜肉"
+does:
+  text: "細胞裡有個叫 β-catenin 的蛋白質，累積多了就催細胞分裂。APC 會和幾個夥伴抓住用不到的 β-catenin，送去分解，這條叫 Wnt 的生長訊號就不會一直響。細胞分裂時，APC 還幫忙撐好細胞的骨架，讓兩個新細胞分到數目正確的染色體。它是個很長的蛋白質，有 2,843 個胺基酸。"
+  src: [ml-apc]
+changes:
+  text: "多數有害的變化讓蛋白質斷掉一大截，抓不住 β-catenin。天生壞一份會得家族性腺瘤性瘜肉症（FAP），約每 8,500 人 1 人；其中 25% 到 30% 是本人身上才新發生的，父母都沒有，所以沒有家族史也可能得。至於一般的大腸癌，腫瘤細胞自己失去 APC，是最早也最常見的變化之一。"
+  src: [ml-apc, mlc-familial, pdq-crc-gen]
+conditions:
+  - condition: colon-polyps
+    name: "家族性腺瘤性瘜肉症（FAP）"
+    text: "典型的人平均 16 歲開始長瘜肉，數量成百上千；不切除大腸，幾乎都會變成癌，平均 39 歲確診。輕型平均約 30 顆，一生得大腸癌的機會約 70%。"
+    src: [gr-apc]
+  - condition: colorectal-cancer
+    name: 大腸直腸癌
+    text: "FAP 只占全部大腸癌約 0.5%。不過一般的大腸癌多半也是從腺瘤一步步變來，失去 APC 是這條路上很早就發生的一步。"
+    src: [mlc-familial, pdq-crc-gen]
+  - name: "硬纖維瘤（desmoid tumor）"
+    text: "10% 到 30% 的 FAP 病人會長，多在腹部。它是良性，不過會往周圍長，切掉以後也容易再長。"
+    src: [ml-apc, mlc-familial]
+  - condition: gastric-cancer
+    name: 胃癌
+    text: "控制 APC 產量的開關區出現變化，會讓胃裡長滿瘜肉、胃癌風險升高，大腸通常沒事。這種少見的情況叫 GAPPS。"
+    src: [ml-apc, gr-apc]
+medicines:
+  - name: "eRapa（包覆型 rapamycin）"
+    text: "還沒有藥核准用來控制 FAP 的瘜肉，這是走得較前面的一個。30 人的二期試驗沒有安慰劑組，其中一種服藥方式讓十二指腸瘜肉中位數減少 33%，大腸瘜肉的變化沒有達到統計意義。168 人的三期試驗收案中，台灣沒有試驗點。"
+    src: [erapa, ct-erapa, rec4881]
+  - name: REC-4881
+    text: "口服的 MEK 抑制劑，由 AI 篩選找出。公司 2026 年 11 月公布，切除大腸後的病人用藥 12 週，瘜肉總量中位數減少 47%；這是公司自己發布、沒有安慰劑組的早期資料，15% 的人出現第 3 級副作用。三期預計 2027 年下半年開始。"
+    src: [rec4881]
+  - name: "nirogacestat（硬纖維瘤）"
+    text: "142 位腫瘤正在長大、不適合開刀的病人隨機分組，安慰劑組病情沒有惡化的時間中位數 15.1 個月，用藥組惡化的人還不到一半，算不出中位數；腫瘤明顯縮小的比例 41% 對 8%。常見腹瀉，也可能影響卵巢功能。美國 2023 年核准，台灣沒有許可證。"
+    src: [fda-niro, tfda]
+testing:
+  text: "大腸鏡看到很多腺瘤，或家人已經驗出變化時會驗，看的是天生的變化。只做一般定序不夠，8% 到 12% 的 FAP 病人缺的是一整段基因或開關區，要用另外的方法才找得到。常被驗出的 I1307K 不一樣，它幾乎只出現在阿什肯納茲猶太裔，大腸癌風險約加倍，但不會造成 FAP。"
+  src: [pdq-crc-gen, gr-apc]
+story:
+  text: "1991 年 8 月 9 日，兩個美國團隊同一天在《細胞》和《科學》發表，都在第 5 號染色體上找到這個基因。關鍵線索來自兩位特別的病人，他們的染色體剛好少了同一小段，把範圍縮到三個候選基因。研究者逐一檢查 61 位病人，其中一位身上的變化，父母都沒有，卻傳給了兩個孩子，致病的基因就此確定。"
+  src: [groden-1991, kinzler-1991]
+sources:
+  - key: ml-apc
+    title: "APC gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/apc/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlc-familial
+    title: "Familial adenomatous polyposis"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/condition/familial-adenomatous-polyposis/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: pdq-crc-gen
+    title: "Genetics of Colorectal Cancer (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/colorectal/hp/colorectal-genetics-pdq"
+    type: government
+    lang: en
+    published: "2025-03-21"
+    accessed: "2026-12-25"
+  - key: gr-apc
+    title: "APC-Associated Polyposis Conditions（GeneReviews）"
+    publisher: "華盛頓大學 GeneReviews，美國國家醫學圖書館收錄"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20301519/"
+    type: paper
+    lang: en
+    published: "2022-05-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 上的章節摘要；日期是章節最近的更新日。"
+  - key: erapa
+    title: "Phase II Trial of Encapsulated Rapamycin to Reduce Polyp Burden Associated with Familial Adenomatous Polyposis"
+    publisher: "Clinical Cancer Research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42048421/"
+    type: paper
+    lang: en
+    published: "2026-08-03"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ct-erapa
+    title: "SERENTA：eRapa 三期試驗（NCT06950385）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06950385"
+    type: registry
+    lang: en
+    published: "2026-06-02"
+    accessed: "2026-12-25"
+  - key: rec4881
+    title: "Recursion Announces Alignment with FDA on Registrational Phase 3 Trial Design for REC-4881 in Familial Adenomatous Polyposis"
+    publisher: "Recursion Pharmaceuticals 新聞稿，Finviz 轉載"
+    url: "https://finviz.com/news/424428/recursion-announces-alignment-with-fda-on-registrational-phase-3-trial-design-for-rec-4881-in-familial-adenomatous-polyposis"
+    type: press-release
+    lang: en
+    published: "2026-11-18"
+    accessed: "2026-12-25"
+  - key: fda-niro
+    title: "FDA approves nirogacestat for desmoid tumors"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-approves-nirogacestat-desmoid-tumors"
+    type: regulator
+    lang: en
+    published: "2023-11-27"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: groden-1991
+    title: "Identification and characterization of the familial adenomatous polyposis coli gene"
+    publisher: "Cell"
+    url: "https://pubmed.ncbi.nlm.nih.gov/1651174/"
+    type: paper
+    lang: en
+    published: "1991-08-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: kinzler-1991
+    title: "Identification of FAP locus genes from chromosome 5q21"
+    publisher: "Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/1651562/"
+    type: paper
+    lang: en
+    published: "1991-08-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-11, checkedBy: gene-checker-a, checkedOn: "2026-12-25", notes: "逐句比對來源與許可證檔；「腺瘤絕大多數有 APC 突變」在來源找不到，改成 PDQ 的說法，REC-4881 註明是公司公布並補上副作用。" }

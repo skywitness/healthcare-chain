@@ -1,0 +1,164 @@
+symbol: MLH1
+nameEn: "mutL homolog 1"
+nameZh: "錯配修復基因 MLH1"
+aliases: ["HNPCC2", "COCA2", "hMLH1"]
+hgnc: "HGNC:7127"
+location: 3p22.2
+product: "MLH1，和 PMS2 配對修正抄寫錯誤的蛋白質"
+aminoAcids: 756
+group: cancer
+oneLiner: "抄 DNA 時的校對員，抓出抄錯的字再改正"
+does:
+  text: "細胞每分裂一次，就要把 DNA 從頭抄一遍，難免抄錯字。MLH1 和 PMS2 組成一對，指揮其他蛋白質把抄錯的那一段剪掉，再補上正確的，這項工作叫錯配修復。同組的隊員還有 MSH2 和 MSH6。少了校對員，錯字就一路留在後代的細胞裡。"
+  src: [ml-mlh1, gr-lynch]
+changes:
+  text: "失去 MLH1 有兩條路。一條是天生壞一份，叫林奇症候群；另一份日後在某個細胞裡也壞掉，錯字就快速累積。另一條和遺傳無關：基因的字沒有錯，只是開關被甲基化，也就是貼上化學標記、關了起來，10% 到 15% 的非遺傳性大腸癌是這樣來的。兩條路走到最後，腫瘤都會有很多錯字，稱為 MSI-H（微衛星高度不穩定）。"
+  src: [ml-mlh1, pdq-crc-gen]
+conditions:
+  - name: 林奇症候群（Lynch syndrome）
+    text: "約每 300 人就有 1 人帶有相關基因的變化。由 MLH1 造成的人，到 70 歲得到某種癌症的機會約 65% 到 80%，多半是大腸癌和子宮內膜癌，胃、卵巢和泌尿道的癌症也會增加。"
+    src: [nous209, ml-mlh1]
+  - condition: colorectal-cancer
+    name: 大腸直腸癌
+    text: "台灣 2023 年有驗的結腸癌，9.7% 是 MSI-H 或錯配修復異常，直腸癌只有 1.9%。原因包括遺傳，也包括 MLH1 被甲基化關掉。"
+    src: [tw-ssf, pdq-crc-gen]
+  - condition: endometrial-cancer
+    name: 子宮內膜癌
+    text: "林奇症候群的女性常得的癌症之一。新確診的腫瘤常會一起檢查錯配修復蛋白，順便找出可能有遺傳的人。"
+    src: [ml-mlh1, pdq-crc-gen]
+  - name: 先天性錯配修復缺失症候群（CMMRD）
+    text: "兩份 MLH1 都天生壞掉時發生，約一半的人 10 歲以前就得癌，以血癌、腦瘤和大腸癌為主。"
+    src: [ml-mlh1]
+medicines:
+  - drug: pembrolizumab
+    name: pembrolizumab
+    text: "錯字多的腫瘤會做出不正常的蛋白質片段，免疫系統比較認得出來，放開免疫煞車的藥就有機會見效。台灣核准用於 MSI-H 或 dMMR（錯配修復功能不足）的大腸癌第一線，以及其他治療過的實體腫瘤，健保給付大腸癌的部分。"
+    src: [nous209, tfda, nhi-io]
+  - drug: nivolumab
+    name: "nivolumab 加 ipilimumab"
+    text: "健保從 2026 年 12 月起，給付這個組合用於無法切除或轉移的 MSI-H 或 dMMR 大腸癌第一線。"
+    src: [nhi-io, tfda]
+  - name: dostarlimab
+    text: "台灣核准用於子宮內膜癌，健保 2026 年 8 月起有條件給付。美國 2026 年 10 月又加速核准治療第二、三期直腸癌：154 位病人中 71% 只用這個藥，沒有再做其他治療也沒有惡化。試驗沒有對照組，免疫系統也可能攻擊正常器官。這項用途台灣未核准。"
+    src: [fda-dosta, tfda, nhi-io]
+  - name: "阿斯匹靈（預防，研究證據）"
+    text: "CAPP2 試驗 861 位林奇症候群的人，平均追蹤 10 年，阿斯匹靈組 9% 得大腸癌，安慰劑組 13%；其他癌症沒有減少，兩組的不良事件相近。"
+    src: [capp2]
+  - name: "Nous-209（預防性疫苗，試驗中）"
+    text: "教免疫系統認識 209 種錯誤片段。45 位林奇症候群的人接種，可評估的 37 人都有免疫反應，常見注射處反應和疲倦；能不能減少癌症還不知道。"
+    src: [nous209]
+testing:
+  text: "多半先驗腫瘤。大腸癌切下來後，用染色看 MLH1、PMS2、MSH2、MSH6 還在不在。MLH1 和 PMS2 一起不見時，再查 BRAF V600E 或 MLH1 甲基化：有，就很可能是後天的；沒有，才進一步抽血驗遺傳。只看染色分不出這兩種。確定遺傳以後，家人可以直接驗同一個變化，有的人再定期做大腸鏡。"
+  src: [pdq-crc-gen, gr-lynch]
+taiwan:
+  text: "台灣的林奇症候群有自己的特徵。一項多家醫院的研究檢查 93 個符合診斷條件的家族，61 個找到 MLH1 或 MSH2 的致病變化，其中 13 個互不相識的家族帶有同一個 MLH1 變化 c.793C>T，往上追可能來自共同的祖先。研究者因此建議，台灣的家族先查大片段缺失，再查 MLH1 幾個常見的位置。"
+  src: [tw-lynch]
+story:
+  text: "1994 年 3 月，兩個團隊的論文只差一天刊出，都指出 MLH1 是遺傳性大腸癌的第二個禍首。其中一個團隊去翻一個很大的人類基因片段資料庫，找長得像細菌修復基因 mutL 的東西，一口氣找到三個，其中一個就在家族遺傳的那段染色體上。細菌和人差這麼遠，校對 DNA 的零件卻還認得出是親戚。"
+  src: [bronner-1994, papa-1994]
+sources:
+  - key: ml-mlh1
+    title: "MLH1 gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/mlh1/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: gr-lynch
+    title: "Lynch Syndrome（GeneReviews）"
+    publisher: "華盛頓大學 GeneReviews，美國國家醫學圖書館收錄"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20301390/"
+    type: paper
+    lang: en
+    published: "2026-09-17"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 上的章節摘要；日期是章節最近的更新日。"
+  - key: pdq-crc-gen
+    title: "Genetics of Colorectal Cancer (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/colorectal/hp/colorectal-genetics-pdq"
+    type: government
+    lang: en
+    published: "2025-03-21"
+    accessed: "2026-12-25"
+  - key: nous209
+    title: "Nous-209 neoantigen vaccine for cancer prevention in Lynch syndrome carriers: a phase 1b/2 trial"
+    publisher: "Nature Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41545594/"
+    type: paper
+    lang: en
+    published: "2026-01-16"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-ssf
+    title: "112 年癌症登記長表特定因子（SSF）分布統計"
+    publisher: "台灣癌症登記中心"
+    url: "https://twcr.tw/wp-content/uploads/2025/12/Y112_SSF.pdf"
+    type: government
+    lang: zh-TW
+    published: "2025-12"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: nhi-io
+    title: "藥品給付規定 9.69 免疫檢查點抑制劑（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.69"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: fda-dosta
+    title: "FDA grants accelerated approval to dostarlimab for locally advanced rectal cancer"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-dostarlimab-locally-advanced-rectal-cancer"
+    type: regulator
+    lang: en
+    published: "2026-10-19"
+    accessed: "2026-12-25"
+  - key: capp2
+    title: "Cancer prevention with aspirin in hereditary colorectal cancer (Lynch syndrome), 10-year follow-up and registry-based 20-year data in the CAPP2 study"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32534647/"
+    type: paper
+    lang: en
+    published: "2020-06-13"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-lynch
+    title: "Germ line MLH1 and MSH2 mutations in Taiwanese Lynch syndrome families: characterization of a founder genomic mutation in the MLH1 gene"
+    publisher: "Clinical Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/19419416/"
+    type: paper
+    lang: en
+    published: "2009-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: bronner-1994
+    title: "Mutation in the DNA mismatch repair gene homologue hMLH1 is associated with hereditary non-polyposis colon cancer"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/8145827/"
+    type: paper
+    lang: en
+    published: "1994-03-17"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: papa-1994
+    title: "Mutation of a mutL homolog in hereditary colon cancer"
+    publisher: "Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/8128251/"
+    type: paper
+    lang: en
+    published: "1994-03-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-11, checkedBy: gene-checker-b, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔與健保條文；發現故事只留摘要裡寫到的內容。" }

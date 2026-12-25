@@ -1,0 +1,144 @@
+symbol: BCR
+nameEn: "BCR activator of RhoGEF and GTPase"
+nameZh: "斷點叢集區基因"
+aliases: ["BCR1", "D22S11", "PHL"]
+hgnc: "HGNC:1014"
+location: 22q11.23
+product: "BCR，調節 Rac1 等分子開關的蛋白質"
+aminoAcids: 1271
+group: cancer
+oneLiner: "平常管細胞移動，斷裂後和別人接成白血病基因"
+does:
+  text: "BCR 的完整工作還沒有弄清楚。比較確定的是，它能把一種叫 Rac1 的分子開關關掉，藉此調節細胞怎麼移動、怎麼運作。同一個蛋白質的另一段卻有相反的本事，能幫這類開關打開。它也可能替別的蛋白質加上磷酸，這項功能在細胞裡做什麼，目前還說不準。"
+  src: [ml-bcr, uniprot-bcr]
+changes:
+  text: "麻煩不在 BCR 失效，而在它斷掉後接錯人。第 9 和第 22 號染色體互換片段，BCR 的前段接上 ABL1，變成 BCR::ABL1 融合基因，做出一直開著的激酶。斷在哪裡，會決定蛋白質的大小：慢性骨髓性白血病典型的是 p210；急性淋巴性白血病裡，多數兒童和一半以上的成人是較小的 p190。這是後天發生在血球裡的變化，不會遺傳。"
+  src: [ml-bcr, pdq-all]
+conditions:
+  - condition: chronic-myeloid-leukemia
+    name: 慢性骨髓性白血病
+    text: "起因就是 BCR::ABL1。用最靈敏的方法也驗不到它的人，病程比較像另一種血癌，不算這個病。"
+    src: [ml-bcr, pdq-cml]
+  - condition: acute-lymphoblastic-leukemia
+    name: 急性淋巴性白血病
+    text: "B 細胞型的病人裡，兒童約 5%、成人最多 30% 帶有這個融合基因。過去只靠化療很難治好，加上標靶藥之後，長期存活已經常見。"
+    src: [ml-bcr, pdq-all]
+  - condition: acute-myeloid-leukemia
+    name: 急性骨髓性白血病
+    text: "很少見，約 1% 到 2% 的病人驗得到。"
+    src: [pdq-all]
+medicines:
+  - drug: imatinib
+    name: imatinib
+    text: "第一個針對 BCR::ABL1 設計的口服藥，2001 年 5 月在美國核准。台灣核准用於慢性骨髓性白血病，以及帶費城染色體的急性淋巴性白血病。"
+    src: [lasker-cml, tfda]
+  - name: dasatinib、nilotinib、bosutinib
+    text: "第二代的同類藥，台灣都核准用於新診斷的慢性期慢性骨髓性白血病，也給用過 imatinib 沒效或受不了副作用的成人。"
+    src: [tfda]
+  - name: ponatinib 加 blinatumomab
+    text: "不用化療的組合。ALL2820 三期試驗有 236 位新診斷、帶費城染色體的急性淋巴性白血病成人，兩年無事件存活率 86%，imatinib 加化療組 67%；第 3 級以上不良事件 34% 對 47%，以感染最多。台灣還沒有核准這個組合，ponatinib 核准的是和化療併用。"
+    src: [ascopost-all2820, tfda]
+testing:
+  text: "抽血驗 RT-PCR，數血液裡的 BCR::ABL1 還剩多少，是診斷的依據，也是治療後的儀表板。數字長期壓在極低的人，有一部分能在醫師監測下試著停藥：歐洲 EURO-SKI 試驗中，三年後還維持良好反應的有 46%。融合基因的型別會影響這個機率。停藥後數字又上升的人，重新吃原來的藥，幾乎都能再壓下去，但能維持多久還不清楚。"
+  src: [pdq-cml, euroski]
+taiwan:
+  text: "健保把這個融合基因當成用藥的門檻。例如 ponatinib，要費城染色體或 BCR::ABL1 陽性，再加上帶有 T315I 突變，或用過指定的兩種標靶藥都失敗（另有病情階段的條件），才給付；每三個月重新申請一次，要附上 BCR::ABL1 的定量報告。健保署已公告，2027 年 1 月起也給付新診斷的急性淋巴性白血病成人併用化療。imatinib 給付初診斷的慢性骨髓性白血病，急性淋巴性白血病則限成人併用化療，或復發後第一次使用。"
+  src: [nhi-pona, nhi-ima]
+story:
+  text: "BCR 的名字其實是地名。1960 年，費城的研究者在慢性骨髓性白血病病人的血球裡看到一條特別短的染色體；1973 年珍妮特·羅利（Janet Rowley）證明它是和第 9 號染色體互換了片段。1984 年，另一組人比對 19 位病人，17 位都斷在同一段最長 5,800 個字母的小區域，便取名「斷點叢集區」，縮寫 BCR。後來才知道，那個地方是一個基因。"
+  src: [lasker-cml, groffen-1984]
+sources:
+  - key: ml-bcr
+    title: "BCR gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/bcr/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: uniprot-bcr
+    title: "UniProt P11274：BCR_HUMAN"
+    publisher: "UniProt"
+    url: "https://www.uniprot.org/uniprotkb/P11274/entry"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+    note: "以 UniProt 官方 API（rest.uniprot.org）讀取。"
+  - key: pdq-all
+    title: "Acute Lymphoblastic Leukemia Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/leukemia/hp/adult-all-treatment-pdq"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: pdq-cml
+    title: "Chronic Myeloid Leukemia Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/leukemia/hp/cml-treatment-pdq"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: lasker-cml
+    title: "Molecularly targeted treatments for chronic myeloid leukemia"
+    publisher: "Lasker Foundation"
+    url: "https://laskerfoundation.org/winners/molecularly-targeted-treatments-for-chronic-myeloid-leukemia/"
+    type: association
+    lang: en
+    published: "2009"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: ascopost-all2820
+    title: "Ponatinib/Blinatumomab Improves Event-Free Survival in Ph-Positive ALL"
+    publisher: "The ASCO Post"
+    url: "https://www.ascopost.com/articles/2026/11-november/ponatinibblinatumomab-improves-event-free-survival-in-ph-positive-all/"
+    type: news
+    lang: en
+    published: "2026-11"
+    accessed: "2026-12-25"
+    note: "介紹刊登在 New England Journal of Medicine 的 GIMEMA ALL2820 試驗。"
+  - key: euroski
+    title: "European Stop Tyrosine Kinase Inhibitor Trial (EURO-SKI) in Chronic Myeloid Leukemia: Final Analysis and Novel Prognostic Factors for Treatment-Free Remission"
+    publisher: "Journal of Clinical Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38471049/"
+    type: paper
+    lang: en
+    published: "2024-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhi-pona
+    title: "藥品給付規定 9.67 Ponatinib（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.67"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文，以及同頁轉載、2026-12-11 公告並預計 2027-01-01 生效的修訂條文。"
+  - key: nhi-ima
+    title: "藥品給付規定 9.22 Imatinib（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.22"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: groffen-1984
+    title: "Philadelphia chromosomal breakpoints are clustered within a limited region, bcr, on chromosome 22"
+    publisher: "Cell"
+    url: "https://pubmed.ncbi.nlm.nih.gov/6319012/"
+    type: paper
+    lang: en
+    published: "1984-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-12, checkedBy: gene-checker-b, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔與健保條文；補上 ponatinib 2027 年 1 月的給付修訂，並寫明停藥後再用藥的效果能維持多久仍不清楚。" }

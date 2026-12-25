@@ -1,0 +1,173 @@
+symbol: IDH1
+nameEn: "isocitrate dehydrogenase (NADP(+)) 1"
+nameZh: "異檸檬酸去氫酶 1 基因"
+aliases: ["IDPc"]
+hgnc: "HGNC:5382"
+location: 2q34
+product: "異檸檬酸去氫酶 1（在細胞質工作的代謝酵素）"
+aminoAcids: 414
+group: cancer
+oneLiner: "處理養分的酵素，順便做出保護細胞的分子"
+does:
+  text: "IDH1 把一種叫異檸檬酸的小分子，換成 2-酮戊二酸，後者會參與細胞裡很多調控。同一個反應還會產生 NADPH，幫細胞抵擋有破壞力的活性氧。它主要在細胞質工作，細胞裡處理多種分子的小囊袋「過氧化體」也有它。"
+  src: [ml-idh1]
+changes:
+  text: "癌症裡的突變幾乎都換掉第 132 個胺基酸。奇怪的是，酵素沒有停工，反而多學會一件事：把 2-酮戊二酸變成 2-HG。這種分子大量堆積，會擋住細胞成熟，留下一群長不大又一直分裂的細胞。突變是後天出現的，通常只有一份基因改變就夠了。"
+  src: [ml-idh1, dang-2009]
+conditions:
+  - condition: low-grade-glioma
+    name: 低惡性度神經膠質瘤
+    text: "IDH1 突變是某些膠質瘤的標記，和第 1、19 號染色體的變化一起，幫醫師分型和判斷預後。帶有 IDH 突變的人，預後比沒有的人好。"
+    src: [pdq-brain]
+  - condition: acute-myeloid-leukemia
+    name: 急性骨髓性白血病
+    text: "台大醫院 493 位成人病人中，27 位（5.5%）有突變，染色體正常的人比例較高（8.4%），也常同時有 NPM1 突變。"
+    src: [tw-idh1]
+  - condition: bile-duct-cancer
+    name: 膽管癌
+    text: "長在肝臟裡的膽管癌，最多約 20% 帶有 IDH1 突變。"
+    src: [claridhy]
+  - condition: chondrosarcoma
+    name: 軟骨肉瘤
+    text: "帶有 IDH1 突變的傳統型軟骨肉瘤，正在測試 ivosidenib。這項三期試驗對照安慰劑，預計收 156 人，台灣有試驗點。"
+    src: [ct-chonquer]
+  - name: 奧利爾病與馬富奇症候群
+    text: "身體裡只有一部分細胞帶著 IDH1 突變，骨頭裡長出多顆良性的軟骨瘤；馬富奇症候群還會有血管異常。"
+    src: [ml-idh1]
+medicines:
+  - name: vorasidenib
+    text: "能進到腦部的 IDH1／IDH2 抑制劑。INDIGO 試驗有 331 位開過刀的第 2 級膠質瘤病人，追蹤中位數 20.1 個月，安慰劑組 11.4 個月就有一半惡化，用藥組還沒到一半，癲癇也較少；10% 的人肝指數明顯上升。台灣 2025 年 12 月核准，給 12 歲以上、不必馬上做放療或化療的人。"
+    src: [indigo, tfda]
+  - name: ivosidenib
+    text: "台灣核准的對象都要有 IDH1 突變：新診斷但不適合高強度化療的急性骨髓性白血病、復發或難治的急性骨髓性白血病、復發或難治的骨髓增生不良症候群，以及治療過的晚期膽管癌。"
+    src: [tfda]
+  - name: ivosidenib 加高強度化療（台灣未核准這種用法）
+    text: "2026 年 12 月發表的 HOVON150 試驗，487 位新診斷、能承受高強度化療的急性骨髓性白血病或高風險骨髓增生不良症候群病人，三年存活率 76.8%，安慰劑組 56.8%；兩組最常見的嚴重副作用都和血球有關。台灣的許可證裡，新診斷的部分目前只限不適合高強度化療的人。"
+    src: [hovon150, tfda]
+  - name: olutasidenib
+    text: "美國核准、台灣沒有許可證。147 位復發或難治的白血病病人，35% 達到完全緩解或接近，效果中位數 25.3 個月。試驗沒有對照組。"
+    src: [olutasidenib-5y, tfda]
+testing:
+  text: "膠質瘤、急性骨髓性白血病和肝內膽管癌會驗，結果影響分型和用藥。健保的次世代基因定序涵蓋後兩種。有突變不等於藥一定有效，換成哪一種胺基酸也有差別：在 olutasidenib 的試驗裡，R132C 型有 42% 反應，R132H 型只有 17%。"
+  src: [pdq-brain, mohw-ngs, olutasidenib-5y]
+taiwan:
+  text: "台大醫院追蹤 18 位帶有 IDH1 突變的白血病病人，緩解時突變都消失，11 份復發檢體裡又全部驗到同一個突變，可見它很穩定。ivosidenib 和 vorasidenib 在台灣都有許可證，但健保署 2026-11-23 版的抗癌藥給付規定還沒有列出這兩種藥。"
+  src: [tw-idh1, tfda, nhi-list]
+story:
+  text: "2008 年，約翰霍普金斯大學的團隊從 22 個膠質母細胞瘤讀起，一口氣檢查 20,661 個基因，最後發現約 12% 的病人錯在同一個代謝基因，而且往往較年輕、活得較久。照理說酵素壞了就是少做事。隔年，美國 Agios 公司的研究者發現正好相反：它多做了一種分子。「致癌代謝物」這個想法，後來帶出一整類新藥。"
+  src: [parsons-2008, dang-2009]
+sources:
+  - key: ml-idh1
+    title: "IDH1 gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/idh1/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: dang-2009
+    title: "Cancer-associated IDH1 mutations produce 2-hydroxyglutarate"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/19935646/"
+    type: paper
+    lang: en
+    published: "2009-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: pdq-brain
+    title: "Central Nervous System Tumors Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/brain/hp/adult-brain-treatment-pdq"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: tw-idh1
+    title: "Distinct clinical and biologic characteristics in adult acute myeloid leukemia bearing the isocitrate dehydrogenase 1 mutation"
+    publisher: "Blood"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20097881/"
+    type: paper
+    lang: en
+    published: "2010-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: claridhy
+    title: "Final Overall Survival Efficacy Results of Ivosidenib for Patients With Advanced Cholangiocarcinoma With IDH1 Mutation: The Phase 3 Randomized Clinical ClarIDHy Trial"
+    publisher: "JAMA Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34554208/"
+    type: paper
+    lang: en
+    published: "2021-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ct-chonquer
+    title: "Ivosidenib in Participants With Locally Advanced or Metastatic Conventional Chondrosarcoma（NCT06127407）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06127407"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+    note: "以 ClinicalTrials.gov 官方 API 讀取。"
+  - key: indigo
+    title: "Vorasidenib in IDH1-mutant or IDH2-mutant low-grade glioma (INDIGO): secondary and exploratory endpoints from a randomised, double-blind, placebo-controlled, phase 3 trial"
+    publisher: "The Lancet Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41175888/"
+    type: paper
+    lang: en
+    published: "2025-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: hovon150
+    title: "Ivosidenib and Intensive Chemotherapy in IDH1-Mutant Acute Myeloid Leukemia"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43183190/"
+    type: paper
+    lang: en
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: olutasidenib-5y
+    title: "Olutasidenib for mutated IDH1 acute myeloid leukemia: final five-year results from the phase 2 pivotal cohort"
+    publisher: "Journal of Hematology & Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41239466/"
+    type: paper
+    lang: en
+    published: "2025-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: mohw-ngs
+    title: "健保 5 月 1 日起給付癌症精準醫療「實體癌/血癌次世代基因定序檢測（NGS）」2 萬多名癌友受惠"
+    publisher: "衛生福利部"
+    url: "https://www.mohw.gov.tw/cp-16-78416-1.html"
+    type: government
+    lang: zh-TW
+    published: "2024"
+    accessed: "2026-12-25"
+  - key: nhi-list
+    title: "藥品給付規定第 9 節抗癌瘤藥物：條文目錄（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/ch/9"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只用來確認條文目錄有沒有列出某個成分。"
+  - key: parsons-2008
+    title: "An integrated genomic analysis of human glioblastoma multiforme"
+    publisher: "Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/18772396/"
+    type: paper
+    lang: en
+    published: "2008-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-12, checkedBy: gene-checker-b, checkedOn: "2026-12-25", notes: "逐句比對來源與許可證檔；把 ivosidenib 的台灣適應症寫清楚，新診斷與復發分開，並限定強化療試驗的對象是新診斷病人。" }

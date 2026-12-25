@@ -1,0 +1,161 @@
+symbol: KRAS
+nameEn: "KRas proto-oncogene, GTPase"
+nameZh: "KRAS 原致癌基因"
+aliases: ["KRAS1", "KRAS2", "K-Ras4B"]
+hgnc: "HGNC:6407"
+location: 12p12.1
+product: "K-Ras，會把 GTP 切成 GDP 的開關蛋白"
+aminoAcids: 189
+group: cancer
+oneLiner: "把細胞外面的生長訊號往裡面傳的開關"
+does:
+  text: "K-Ras 只有開和關兩種狀態。抓著 GTP（細胞裡的一種小分子）時是開的，把「分裂」或「成熟」的指令往細胞核送；它自己會把 GTP 切成 GDP，切完就關掉。細胞平常只在收到外面的訊號時開一下。這條往細胞核傳話的路線叫 RAS/MAPK。"
+  src: [ml-kras]
+changes:
+  text: "癌症裡的突變幾乎都集中在第 12、13 和 61 個胺基酸。換掉其中一個，開關就切不掉，細胞一直收到生長指令。突變的名字寫的是怎麼換，例如 G12C 是第 12 位的甘胺酸換成半胱胺酸。換法不同，能用的藥也不同。這些變化是後天的，只在腫瘤裡；天生帶有的變化很少見，活化程度比較弱，影響的是發育。"
+  src: [ml-kras, shokat-2013]
+conditions:
+  - condition: pancreatic-cancer
+    name: 胰臟癌
+    text: "超過 90% 的胰臟癌有 KRAS 突變，是胰臟癌新藥研究的重點。"
+    src: [nci-pancreas]
+  - condition: colorectal-cancer
+    name: 大腸直腸癌
+    text: "台灣 2023 年有驗的結腸癌，約 45% 有突變。EGFR 抗體要用在 RAS 沒有突變的腫瘤，因為開關如果卡在開的位置，光擋住上游沒有用。G12C 突變是例外，台灣核准把 panitumumab 和 sotorasib 併用於化療過的病人。"
+    src: [tw-ssf, tfda, ml-kras]
+  - condition: non-small-cell-lung-cancer
+    name: 非小細胞肺癌
+    text: "長期吸菸的病人比較常見，白人病人的比例也高於亞洲病人。台大醫院 5,278 位非鱗狀肺癌病人中，4.7% 有突變，其中約三分之一是 G12C。"
+    src: [ml-kras, tw-kras]
+  - condition: ovarian-cancer
+    name: 卵巢癌（低惡性度漿液性）
+    text: "這種卵巢癌裡，有一部分帶有 KRAS 突變。美國 2025 年 5 月加速核准 avutometinib 加 defactinib，用於治療過又復發的這群病人。"
+    src: [fda-list]
+  - name: "心臟－臉－皮膚症候群、努南症候群等發育疾病"
+    text: "天生的 KRAS 變化會影響心臟、臉部特徵、身高和學習。不過在心臟－臉－皮膚症候群裡，由 KRAS 造成的不到 5%。"
+    src: [ml-kras]
+medicines:
+  - drug: sotorasib
+    name: sotorasib
+    text: "第一個能用在病人身上的 KRAS 藥，只對 G12C 有效。和化療藥 docetaxel 比較的 345 人試驗中，病情沒有惡化的時間中位數是 5.6 對 4.5 個月，存活時間幾乎相同，嚴重副作用 33% 對 40%。台灣核准用於治療過的肺癌，以及和 panitumumab 併用於化療後的大腸直腸癌。"
+    src: [ascopost-kras, tfda]
+  - name: adagrasib
+    text: "同樣只針對 G12C，台灣核准用於治療過的非小細胞肺癌。美國曾加速核准它加 cetuximab 治療大腸直腸癌，這項用途在 2026 年 9 月已經撤銷。"
+    src: [tfda, fda-withdrawn]
+  - name: daraxonrasib
+    text: "能同時擋住多種 RAS 突變的口服藥。500 位治療過的轉移性胰臟癌病人中，用藥組存活中位數 13.2 個月，化療組 6.7 個月；要留意皮膚反應、口腔炎、腹瀉和肺部發炎。美國 2026 年 8 月核准用於轉移性胰臟腺癌，台灣沒有許可證。"
+    src: [fda-darax, tfda]
+  - name: divarasib
+    text: "較新的 G12C 藥。338 位治療過的肺癌病人的三期試驗，對照組用 sotorasib 或 adagrasib，存活中位數 17.7 對 12.0 個月，因副作用停藥的比例 4.8% 對 11.7%。台灣還沒有許可證。"
+    src: [ascopost-kras, tfda]
+testing:
+  text: "大腸直腸癌要用 EGFR 抗體，健保規定先附 RAS 基因檢測報告，沒有突變才給付。肺癌驗 KRAS，則是看有沒有 G12C 這個可以用藥的突變，檢體可以是腫瘤組織或血液。報告要看清楚是哪一種突變，因為上面幾種藥多半只認 G12C。驗到突變說的是腫瘤的狀況，不代表會遺傳給孩子。"
+  src: [nhi-pani, ascopost-kras, ml-kras]
+taiwan:
+  text: "同一個基因，在兩種癌症裡差很多。肺癌較少，台大醫院 2005 到 2018 年的非鱗狀肺癌病人只有 4.7%。大腸癌很常見，2023 年登記有驗的 2,478 位結腸癌病人中 44.6% 有突變，1,351 位直腸癌病人中是 42.9%；沒驗的人不在內，所以不能當成全部病人的比例。sotorasib 和 adagrasib 有許可證，健保署 2026-11-23 版給付規定沒有列入。"
+  src: [tw-kras, tw-ssf, tfda, nhi-list]
+story:
+  text: "KRAS 被說「沒有藥可以作用」說了幾十年。它抓 GTP 抓得太緊，藥擠不進去，表面也找不到能卡住的凹洞。2013 年，加州大學舊金山分校的團隊改去勾 G12C 突變才有的半胱胺酸，藥一接上，蛋白質表面竟露出一個從沒看過的口袋。2021 年 5 月，依這個原理做的 sotorasib 在美國加速核准。"
+  src: [shokat-2013, ascopost-kras]
+molecule: kras-sotorasib
+sources:
+  - key: ml-kras
+    title: "KRAS gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/kras/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: shokat-2013
+    title: "K-Ras(G12C) inhibitors allosterically control GTP affinity and effector interactions"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/24256730/"
+    type: paper
+    lang: en
+    published: "2013-11-20"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nci-pancreas
+    title: "Advances in Pancreatic Cancer Research"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/pancreatic/research"
+    type: government
+    lang: en
+    published: "2026-09-23"
+    accessed: "2026-12-25"
+  - key: tw-ssf
+    title: "112 年癌症登記長表特定因子（SSF）分布統計"
+    publisher: "台灣癌症登記中心"
+    url: "https://twcr.tw/wp-content/uploads/2025/12/Y112_SSF.pdf"
+    type: government
+    lang: zh-TW
+    published: "2025-12"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: tw-kras
+    title: "Prognostic Characteristics and Immunotherapy Response of Patients With Nonsquamous NSCLC With Kras Mutation in East Asian Populations: A Single-Center Cohort Study in Taiwan"
+    publisher: "JTO Clinical and Research Reports"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34589991/"
+    type: paper
+    lang: en
+    published: "2020-12-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: fda-list
+    title: "Oncology (Cancer) / Hematologic Malignancies Approval Notifications"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications"
+    type: regulator
+    lang: en
+    published: "2026-12-22"
+    accessed: "2026-12-25"
+  - key: ascopost-kras
+    title: "Targeting RAS in Lung Cancer: Where KRAS G12C Stands in 2026"
+    publisher: "The ASCO Post"
+    url: "https://ascopost.com/articles/2026/12-december/targeting-ras-in-lung-cancer-where-kras-g12c-stands-in-2026/"
+    type: news
+    lang: en
+    published: "2026-12-10"
+    accessed: "2026-12-25"
+  - key: fda-withdrawn
+    title: "Withdrawn | Cancer Accelerated Approvals"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/resources-information-approved-drugs/withdrawn-cancer-accelerated-approvals"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: fda-darax
+    title: "FDA approves daraxonrasib for metastatic pancreatic adenocarcinoma"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma"
+    type: regulator
+    lang: en
+    published: "2026-08-26"
+    accessed: "2026-12-25"
+  - key: nhi-pani
+    title: "藥品給付規定 9.53 Panitumumab（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.53"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: nhi-list
+    title: "藥品給付規定第 9 節抗癌瘤藥物：條文目錄（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/ch/9"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-11, checkedBy: gene-checker-a, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔與癌症登記表；寫清楚 G12C 大腸癌的核准用法是 panitumumab 加 sotorasib，並補上 daraxonrasib 的核准癌別。" }

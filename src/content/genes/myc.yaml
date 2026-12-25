@@ -1,0 +1,163 @@
+symbol: MYC
+nameEn: "MYC proto-oncogene, bHLH transcription factor"
+nameZh: "MYC 原致癌基因"
+aliases: ["c-Myc", "MYCC", "bHLHe39"]
+hgnc: "HGNC:7553"
+location: 8q24.21
+product: "c-Myc，和 MAX 配對後開啟基因的轉錄因子"
+aminoAcids: 454
+group: cancer
+oneLiner: "一次叫醒一大批基因，催細胞生長和分裂"
+does:
+  text: "MYC 做的是轉錄因子，也就是決定哪些基因要開工的蛋白質。它要先和夥伴 MAX 配成一對，認出 DNA 上一小段固定的字母，才能打開後面的基因。細胞週期要不要往前走、細胞要不要自毀，都受它影響。它管的基因很多，所以用量一亂，影響的不是一件事，而是一整片。"
+  src: [ncbi-myc, omo103]
+changes:
+  text: "很多致癌基因是「變形」惹禍，MYC 多半是「太多」。一種情形是基因被複製成很多份；另一種是染色體斷掉重接，MYC 被搬到抗體基因旁邊，被那裡的開關帶著，一直停不下來。整理 33 種癌症的資料，28% 的腫瘤有 MYC 家族的基因放大，可見它不是某一種癌症專屬的問題。"
+  src: [myc-tcga, pdq-child-nhl, ncbi-myc]
+conditions:
+  - condition: burkitt-lymphoma
+    name: 伯基特氏淋巴瘤
+    text: "每一個病人都有 MYC 搬家，最常見是 8 號和 14 號染色體互換片段。高所得國家靠密集化療加抗體藥，治好的機會很高；撒哈拉以南非洲的存活率很少超過 50%，差別在診斷和醫療資源。"
+    src: [pdq-child-nhl, bl-review]
+  - condition: diffuse-large-b-cell-lymphoma
+    name: "瀰漫性大 B 細胞淋巴瘤"
+    text: "MYC 和 BCL2 都重排的病人，俗稱雙重打擊型，預後特別差，能不能靠更強的治療改善還在研究。"
+    src: [pdq-aggr]
+  - condition: medulloblastoma
+    name: 髓母細胞瘤
+    text: "兒童腦瘤。分子分型的第 3 群約 15% 有 MYC 放大，NCI 整理的研究裡，MYC 放大或過多的孩子，確診後活過 5 年的不到一半。"
+    src: [pdq-medullo]
+  - condition: multiple-myeloma
+    name: 多發性骨髓瘤
+    text: "有些病人的 MYC 也因為染色體易位而換了位置。"
+    src: [ncbi-myc]
+medicines:
+  - name: OMO-103
+    text: "91 個胺基酸組成的迷你蛋白質，設計來擋住 MYC。一期試驗收 22 位晚期實體腫瘤病人，沒有對照組，在做完影像評估的 12 人中，8 人病情暫時穩定；最常見的副作用是輕微的輸注反應。另一項 26 人的早期試驗用在胰臟癌。還沒有核准。"
+    src: [omo103, ct-omo]
+  - drug: rituximab
+    name: "rituximab（不是針對 MYC）"
+    text: "MYC 本身還沒有核准的藥，所以伯基特氏淋巴瘤從別的地方下手：抓 B 細胞表面的 CD20，再加密集化療。328 位高風險兒童與青少年的三期試驗裡，3 年內沒有復發、惡化或死亡的比例，化療加上它是 93.9%，只用化療是 82.3%；要留意感染和抗體偏低。台灣核准這個用法，對象是 6 個月以上、未滿 18 歲的晚期病人。"
+    src: [ritux-child, pdq-child-nhl, omo103, tfda]
+testing:
+  text: "淋巴瘤要看的不是 MYC 有沒有突變，而是它有沒有被搬家。病理科用螢光標記的探針貼在染色體上觀察，確定搬家是診斷伯基特氏淋巴瘤的黃金標準；瀰漫性大 B 細胞淋巴瘤也會看它，用來判斷風險。健保從 2024 年 12 月起，新增侵襲性 B 細胞淋巴癌的原位雜合檢驗。這類檢查用的是腫瘤，不是用來看遺傳。"
+  src: [pdq-child-nhl, pdq-aggr, mohw-single]
+story:
+  text: "MYC 最早是在一種禽類的致癌病毒裡找到的，人類也有對應的版本。1982 年，研究者把它定位到第 8 號染色體，正好落在伯基特氏淋巴瘤斷裂重接的那一段。2006 年，它以另一種身分出名：山中伸彌團隊把 c-Myc 等四個因子放進老鼠的纖維母細胞，讓細胞退回像胚胎幹細胞的狀態，就是 iPS 細胞。同一個基因，在實驗室能幫忙重設細胞，在身體裡失控就會推動癌症。"
+  src: [dalla-1982, ips-2006]
+sources:
+  - key: ncbi-myc
+    title: "MYC gene summary（NCBI Gene，RefSeq 摘要）"
+    publisher: "美國國家生物技術資訊中心（NCBI）"
+    url: "https://www.ncbi.nlm.nih.gov/gene/4609"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+    note: "透過 NCBI 官方 E-utilities 讀取。"
+  - key: omo103
+    title: "MYC targeting by OMO-103 in solid tumors: a phase 1 trial"
+    publisher: "Nature Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38321218/"
+    type: paper
+    lang: en
+    published: "2024-02-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: myc-tcga
+    title: "Pan-cancer Alterations of the MYC Oncogene and Its Proximal Network across the Cancer Genome Atlas"
+    publisher: "Cell Systems"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29596783/"
+    type: paper
+    lang: en
+    published: "2018-03-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: pdq-child-nhl
+    title: "Childhood Non-Hodgkin Lymphoma Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/lymphoma/hp/child-nhl-treatment-pdq"
+    type: government
+    lang: en
+    published: "2025-04-17"
+    accessed: "2026-12-25"
+  - key: ritux-child
+    title: "Rituximab for High-Risk, Mature B-Cell Non-Hodgkin's Lymphoma in Children"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32492302/"
+    type: paper
+    lang: en
+    published: "2020-06"
+    accessed: "2026-12-25"
+    note: "讀取的是論文摘要，經 Europe PMC 取得。"
+  - key: bl-review
+    title: "Burkitt lymphoma: current understanding, unmet needs, and research directions"
+    publisher: "Blood Advances"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42448305/"
+    type: paper
+    lang: en
+    published: "2026-07-17"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: pdq-aggr
+    title: "Aggressive B-Cell Non-Hodgkin Lymphoma Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/lymphoma/hp/aggressive-b-cell-lymphoma-treatment-pdq"
+    type: government
+    lang: en
+    published: "2025-05-12"
+    accessed: "2026-12-25"
+  - key: pdq-medullo
+    title: "Childhood Medulloblastoma and Other Central Nervous System Embryonal Tumors Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/brain/hp/child-cns-embryonal-treatment-pdq"
+    type: government
+    lang: en
+    published: "2025-04-11"
+    accessed: "2026-12-25"
+  - key: ct-omo
+    title: "OMO-103 用於胰臟癌（NCT06059001）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06059001"
+    type: registry
+    lang: en
+    published: "2026-01-14"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: mohw-single
+    title: "健保 113 年 12 月起再通過多項醫療服務納入給付：新增 7 類癌症單基因檢測"
+    publisher: "衛生福利部中央健康保險署"
+    url: "https://www.mohw.gov.tw/cp-16-80901-1.html"
+    type: government
+    lang: zh-TW
+    published: "2024-12-19"
+    accessed: "2026-12-25"
+    note: "檢測項目列在新聞稿附件的診療項目表。"
+  - key: dalla-1982
+    title: "Human c-myc onc gene is located on the region of chromosome 8 that is translocated in Burkitt lymphoma cells"
+    publisher: "PNAS"
+    url: "https://pubmed.ncbi.nlm.nih.gov/6961453/"
+    type: paper
+    lang: en
+    published: "1982-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ips-2006
+    title: "Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors"
+    publisher: "Cell"
+    url: "https://pubmed.ncbi.nlm.nih.gov/16904174/"
+    type: paper
+    lang: en
+    published: "2006-08-10"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-11, checkedBy: gene-checker-a, checkedOn: "2026-12-25", notes: "逐句比對來源與許可證檔，NCBI 摘要以資料服務核對，並打開健保附件確認檢驗項目；rituximab 試驗補上人數、時間與副作用。" }

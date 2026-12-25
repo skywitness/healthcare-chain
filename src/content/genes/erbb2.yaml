@@ -1,0 +1,160 @@
+symbol: ERBB2
+nameEn: "erb-b2 receptor tyrosine kinase 2"
+nameZh: "HER2 基因"
+aliases: ["HER2", "HER-2", "NEU", "CD340"]
+hgnc: "HGNC:3430"
+location: 17q12
+product: "HER2，細胞表面放大生長訊號的受體"
+aminoAcids: 1255
+group: cancer
+oneLiner: "做出 HER2 的基因，份數太多時細胞停不下來"
+does:
+  text: "ERBB2 做出來的 HER2，和 EGFR 是同一個家族，都站在細胞表面傳遞生長訊號。它有個特別的地方：自己接不到任何生長因子，要和家族裡已經接到訊號的成員配成一對。配對以後，訊號會更穩、更強，一路送進細胞裡。"
+  src: [ncbi-erbb2]
+changes:
+  text: "HER2 出問題有兩種方式。第一種是太多：基因被複製成好幾份，細胞表面擠滿 HER2，乳癌和胃癌看的是這一種。第二種是變形：份數正常，但基因突變，讓它一直開著，肺癌看的是這一種。兩種情況能用的藥有重疊，檢查的方法卻不同，所以光說「HER2 陽性」還不夠清楚。"
+  src: [slamon-1987, nhi-tras, fda-list]
+conditions:
+  - condition: breast-cancer
+    name: 乳癌
+    text: "HER2 過多的乳癌，在還沒有專門藥物的年代復發較快、存活較短。現在它有抗體、口服小分子和抗體藥物複合體可用。"
+    src: [slamon-1987, tfda]
+  - condition: gastric-cancer
+    name: 胃癌
+    text: "HER2 過度表現的轉移性胃腺癌，健保給付 trastuzumab 加化療，限還沒接受過化療的人。美國 2026 年 8 月又核准雙特異抗體 zanidatamab 加化療用在第一線，台灣沒有許可證。"
+    src: [nhi-tras, fda-list, tfda]
+  - condition: non-small-cell-lung-cancer
+    name: 非小細胞肺癌
+    text: "1% 到 4% 的非鱗狀肺癌有 HER2 突變，以女性、亞洲人和從不吸菸的人較多，也比較容易轉移到腦。"
+    src: [pdq-nsclc]
+  - condition: bile-duct-cancer
+    name: 膽道癌
+    text: "少數腫瘤的 HER2 過多。美國 2024 年加速核准 zanidatamab 給治療過、HER2 強陽性的人，台灣還沒有。"
+    src: [fda-list, tfda]
+medicines:
+  - drug: trastuzumab
+    name: trastuzumab
+    text: "黏住 HER2 的抗體。兩項早期乳癌試驗合計 4,063 人，追蹤中位數 8.3 年，化療加上它的估計存活率是 86.9%，只用化療是 79.4%。最要注意的是心臟衰竭。台灣已核准，健保給付 HER2 過度表現的乳癌和轉移性胃癌，各有條件。"
+    src: [label-herceptin, tfda, nhi-tras]
+  - drug: trastuzumab-deruxtecan
+    name: trastuzumab deruxtecan
+    text: "抗體上掛著化療藥。DESTINY-Breast04 試驗收 557 位 HER2 只有一點點的晚期乳癌病人，存活中位數 23.4 個月，化療組 16.8 個月；12.1% 的人出現肺部發炎，有人因此死亡。台灣核准用途很多，健保目前只給付兩種晚期乳癌的情況。"
+    src: [db04, tfda, nhi-tdxd]
+  - name: tucatinib
+    text: "口服小分子，2026 年 3 月拿到台灣許可證，和 trastuzumab、capecitabine 併用於治療過的晚期 HER2 陽性乳癌，包括已經轉移到腦的人。"
+    src: [tfda]
+  - name: "sevabertinib、zongertinib"
+    text: "專治 HER2 突變肺癌的口服藥。美國 2025 年加速核准給治療過的人，2026 年放寬到不限治療過。sevabertinib 在 2026 年 6 月取得台灣許可證，限曾接受過全身性治療的人；zongertinib 還沒有。"
+    src: [fda-list, tfda]
+testing:
+  text: "乳癌先用免疫染色看細胞表面有多少 HER2，分數從 0 到 3+；2+ 的再用原位雜合技術數基因份數。以前只分陽性和陰性，現在 1+，以及 2+ 但基因沒有變多的人，叫「弱陽性」，轉移後也可能有藥可用。肺癌找的是突變，要靠基因檢測，和染色的分數是兩回事。"
+  src: [pdq-breast, db04, fda-list]
+taiwan:
+  text: "2023 年登記的 20,420 位女性乳癌（含原位癌）中，約 20% 是 HER2 陽性，其中一半以上同時有荷爾蒙受體。台灣也自己做這類藥：台康生技的 trastuzumab 生物相似藥「益康平」在 2023 年取得許可證。2026 年 7 月起，健保有幾種早期乳癌用途，只給付益康平等三個指定的生物相似藥。"
+  src: [tw-ssf, tfda, nhi-tras]
+story:
+  text: "1987 年，美國的斯拉蒙（Dennis Slamon）團隊檢查 189 個乳癌，發現 30% 的腫瘤裡 HER2 基因增加到 2 倍、甚至 20 倍以上，這些病人復發較快、活得較短。壞消息裡也藏著下手的目標：1998 年，黏住 HER2 的 trastuzumab 在美國核准。2022 年，掛著化療藥的新一代抗體在試驗裡證明，HER2 只有一點點的乳癌也能受益，從此不能只分「陽性」和「陰性」。"
+  src: [slamon-1987, fda-herceptin, db04]
+molecule: her2-trastuzumab
+sources:
+  - key: ncbi-erbb2
+    title: "ERBB2 gene summary（NCBI Gene，RefSeq 摘要）"
+    publisher: "美國國家生物技術資訊中心（NCBI）"
+    url: "https://www.ncbi.nlm.nih.gov/gene/2064"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+    note: "透過 NCBI 官方 E-utilities 讀取。"
+  - key: slamon-1987
+    title: "Human breast cancer: correlation of relapse and survival with amplification of the HER-2/neu oncogene"
+    publisher: "Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/3798106/"
+    type: paper
+    lang: en
+    published: "1987-01-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhi-tras
+    title: "藥品給付規定 9.18 Trastuzumab（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.18"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: fda-list
+    title: "Oncology (Cancer) / Hematologic Malignancies Approval Notifications"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications"
+    type: regulator
+    lang: en
+    published: "2026-12-22"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: pdq-nsclc
+    title: "Non-Small Cell Lung Cancer Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq"
+    type: government
+    lang: en
+    published: "2026-10-27"
+    accessed: "2026-12-25"
+  - key: label-herceptin
+    title: "openFDA：Herceptin 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=set_id:%22492dbdb2-077e-4064-bff3-372d6af0a7a2%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-11-13"
+    accessed: "2026-12-25"
+  - key: db04
+    title: "Trastuzumab Deruxtecan in Previously Treated HER2-Low Advanced Breast Cancer"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35665782/"
+    type: paper
+    lang: en
+    published: "2022-06-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhi-tdxd
+    title: "藥品給付規定 9.115 Trastuzumab deruxtecan（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.115"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: pdq-breast
+    title: "Breast Cancer Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/breast/hp/breast-treatment-pdq"
+    type: government
+    lang: en
+    published: "2025-04-25"
+    accessed: "2026-12-25"
+  - key: tw-ssf
+    title: "112 年癌症登記長表特定因子（SSF）分布統計"
+    publisher: "台灣癌症登記中心"
+    url: "https://twcr.tw/wp-content/uploads/2025/12/Y112_SSF.pdf"
+    type: government
+    lang: zh-TW
+    published: "2025-12"
+    accessed: "2026-12-25"
+  - key: fda-herceptin
+    title: "openFDA：Herceptin 核准紀錄（BLA103792）"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22BLA103792%22"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-11, checkedBy: gene-checker-a, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔、健保條文與癌症登記表；NCBI 摘要以資料服務核對，肺癌比例回 PDQ 原頁確認；改順故事結尾。" }

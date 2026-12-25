@@ -1,0 +1,160 @@
+symbol: TP53
+nameEn: "tumor protein p53"
+nameZh: "腫瘤蛋白 p53 基因"
+aliases: ["p53", "LFS1"]
+hgnc: "HGNC:11998"
+location: 17p13.1
+product: "p53，抓住 DNA、開關其他基因的蛋白質"
+aminoAcids: 393
+group: cancer
+oneLiner: "DNA 受損時叫細胞先停下來修，修不好就讓它自毀"
+does:
+  text: "p53 待在細胞核裡，直接抓住 DNA。紫外線、放射線或有毒化學物質傷到 DNA 時，它先看損傷修不修得好：修得好，就打開負責修理的基因；修不好，就不准細胞分裂，並讓細胞自毀。帶著錯誤的細胞因此沒機會越長越多，p53 也被叫做「基因體的守護者」。"
+  src: [ml-tp53]
+changes:
+  text: "人類癌症約有一半出現這個基因的後天變化，是最常見的一種。多數只換掉蛋白質裡的一個胺基酸，p53 就管不住細胞分裂，也沒辦法叫受損的細胞自毀。這些變化是出生以後才發生，只在腫瘤裡。天生就帶有變化的人很少，估計每 5,000 到 20,000 人有 1 人，他們一生得癌的風險很高，但也不是每個人都會得。"
+  src: [ml-tp53, mlc-li, gr-lfs]
+conditions:
+  - name: "李－佛美尼症候群（Li-Fraumeni syndrome）"
+    text: "天生帶有 TP53 變化的家族性疾病。典型的病人一生得癌的機率，女性約 90%、男性約 70%，而且一半的癌症在 40 歲以前就出現。以乳癌、骨肉瘤、軟組織肉瘤、腦瘤和腎上腺皮質癌為主。"
+    src: [gr-lfs]
+  - condition: ovarian-cancer
+    name: 卵巢癌
+    text: "卵巢癌其實是好幾種病。占七成的高惡性度漿液性癌，96% 有 TP53 突變，而且很早就出現。"
+    src: [prat-ovary]
+  - condition: small-cell-lung-cancer
+    name: 小細胞肺癌
+    text: "這種肺癌幾乎都有 TP53 突變；非小細胞肺癌也會有，只是沒那麼一致。吸菸仍是肺癌最大的風險因素。"
+    src: [ml-tp53]
+  - condition: breast-cancer
+    name: 乳癌
+    text: "20% 到 40% 的乳癌有後天突變。這類腫瘤比較容易復發，對某些藥物和放射線也比較不敏感。"
+    src: [ml-tp53]
+  - condition: upper-tract-urothelial-cancer
+    name: 上泌尿道泌尿上皮癌
+    text: "馬兜鈴酸造成的腫瘤，TP53 上會留下平常很少見的突變型態，可以當作接觸過這種毒物的證據。"
+    src: [tw-aa]
+medicines:
+  - name: rezatapopt
+    text: "口服小分子藥，只扶正 Y220C 這一種變形的 p53，讓它恢復原來的形狀。一期試驗收了 77 位先前治療過很多次的病人，沒有對照組，20% 的人腫瘤明顯縮小；常見噁心、嘔吐，較嚴重的副作用以貧血最多。它還在試驗中，二期仍在招募，台灣沒有許可證。"
+    src: [pynnacle, ct-pynnacle, tfda]
+  - name: "Gendicine（帶有正常 p53 基因的腺病毒）"
+    text: "把正常的 p53 基因裝進病毒，打進腫瘤裡。中國在 2003 年核准用於頭頸癌，是第一個核准的癌症基因療法。上市 12 年的回顧提到，病人的 p53 有沒有突變，對療效沒有明顯影響。台灣沒有許可證。"
+    src: [gendicine, tfda]
+testing:
+  text: "分成兩種目的。驗腫瘤，是看後天突變，用來判斷病情或找藥；健保從 2024 年 12 月起新增 TP53 突變檢測項目。驗血，是確認有沒有天生的變化，對象是符合李－佛美尼症候群診斷條件的人，以及他們的親屬。腫瘤裡驗到突變，多半是後天的，不等於會遺傳。"
+  src: [mohw-single, gr-lfs, ml-tp53]
+taiwan:
+  text: "台灣的上泌尿道泌尿上皮癌，發生率是文獻裡全世界最高的。2012 年一項 151 位病人的研究發現，腫瘤的 TP53 裡最突出的，是平常很少見的 A 變 T 突變，這正是馬兜鈴酸留下的痕跡；含這種成分的草藥曾在台灣廣泛使用多年。研究者靠基因裡的「指紋」，把致癌物和病人連了起來。"
+  src: [tw-aa]
+story:
+  text: "1979 年，研究者在被 SV40 病毒感染的老鼠細胞裡，撈到一個陌生的蛋白質，就是後來的 p53。它一度被歸在「原致癌基因」，因為突變的版本會幫忙把細胞推向癌化。1989 年，普林斯頓大學的團隊把正常的版本放進老鼠細胞，結果相反：它會擋住癌化，壞掉的才幫倒忙。隔了十年，p53 才從油門變成煞車。"
+  src: [sv40-1979, finlay-1989]
+molecule: p53-dna
+sources:
+  - key: ml-tp53
+    title: "TP53 gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/tp53/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlc-li
+    title: "Li-Fraumeni syndrome"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/condition/li-fraumeni-syndrome/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: gr-lfs
+    title: "Li-Fraumeni Syndrome（GeneReviews）"
+    publisher: "華盛頓大學 GeneReviews，美國國家醫學圖書館收錄"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20301488/"
+    type: paper
+    lang: en
+    published: "2025-05-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 上的章節摘要；日期是章節最近的更新日。"
+  - key: prat-ovary
+    title: "Ovarian carcinomas: at least five different diseases with distinct histological features and molecular genetics"
+    publisher: "Human Pathology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29944973/"
+    type: paper
+    lang: en
+    published: "2018-06-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-aa
+    title: "Aristolochic acid-associated urothelial cancer in Taiwan"
+    publisher: "PNAS"
+    url: "https://pubmed.ncbi.nlm.nih.gov/22493262/"
+    type: paper
+    lang: en
+    published: "2012-04-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: pynnacle
+    title: "Phase 1 Study of Rezatapopt, a p53 Reactivator, in TP53 Y220C-Mutated Tumors"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41740031/"
+    type: paper
+    lang: en
+    published: "2026-02-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ct-pynnacle
+    title: "PYNNACLE（NCT04585750）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT04585750"
+    type: registry
+    lang: en
+    published: "2026-12-10"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: gendicine
+    title: "The First Approved Gene Therapy Product for Cancer Ad-p53 (Gendicine): 12 Years in the Clinic"
+    publisher: "Human Gene Therapy"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29338444/"
+    type: paper
+    lang: en
+    published: "2018-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: mohw-single
+    title: "健保 113 年 12 月起再通過多項醫療服務納入給付：新增 7 類癌症單基因檢測"
+    publisher: "衛生福利部中央健康保險署"
+    url: "https://www.mohw.gov.tw/cp-16-80901-1.html"
+    type: government
+    lang: zh-TW
+    published: "2024-12-19"
+    accessed: "2026-12-25"
+    note: "檢測項目列在新聞稿附件的診療項目表。"
+  - key: sv40-1979
+    title: "Characterization of a 54K dalton cellular SV40 tumor antigen present in SV40-transformed cells and uninfected embryonal carcinoma cells"
+    publisher: "Cell"
+    url: "https://pubmed.ncbi.nlm.nih.gov/222475/"
+    type: paper
+    lang: en
+    published: "1979-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: finlay-1989
+    title: "The p53 proto-oncogene can act as a suppressor of transformation"
+    publisher: "Cell"
+    url: "https://pubmed.ncbi.nlm.nih.gov/2525423/"
+    type: paper
+    lang: en
+    published: "1989-06-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-11, checkedBy: gene-checker-a, checkedOn: "2026-12-25", notes: "逐句比對來源並打開健保附件確認有 TP53 檢測項目；p53 早期被當成原致癌基因的說法改成摘要寫得到的內容，rezatapopt 的副作用補清楚。" }

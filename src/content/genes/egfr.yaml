@@ -1,0 +1,156 @@
+symbol: EGFR
+nameEn: "epidermal growth factor receptor"
+nameZh: "表皮生長因子受體基因"
+aliases: ["ERBB1", "HER1"]
+hgnc: "HGNC:3236"
+location: 7p11.2
+product: "表皮生長因子受體，細胞表面接收生長訊號的蛋白質"
+aminoAcids: 1210
+group: cancer
+oneLiner: "細胞表面的接收器，收到訊號就叫細胞生長"
+does:
+  text: "EGFR 穿過細胞膜，一端在外面、一端在裡面。外面的生長因子像鑰匙插進鎖孔，至少有七種鑰匙能打開它。鑰匙插進來以後，兩個接收器靠在一起互相啟動，把「分裂、活下去」的訊號送進細胞。這是細胞和周圍環境溝通的方法之一。"
+  src: [ml-egfr]
+changes:
+  text: "肺癌裡的突變讓接收器卡在開啟狀態，沒有鑰匙也一直送訊號。最常見的兩種是 exon 19 少掉一小段，以及 exon 21 的 L858R（exon 中文叫外顯子，是基因裡的一段）。它們幾乎都是後天發生，只在癌細胞裡。突變還會再變：用過早期的標靶藥以後，腫瘤可能多出 T790M，讓藥失效。"
+  src: [ml-egfr, pdq-nsclc]
+conditions:
+  - condition: non-small-cell-lung-cancer
+    name: 非小細胞肺癌
+    text: "以肺腺癌、從不吸菸的人最常見。美國國家醫學圖書館整理的數字是，亞洲病人約 30% 到 40% 有突變，白人病人 10% 到 15%。有突變的腫瘤通常對 EGFR 標靶藥有反應。"
+    src: [ml-egfr]
+  - condition: colorectal-cancer
+    name: 大腸直腸癌
+    text: "這裡 EGFR 是抗體藥的靶點。cetuximab 和 panitumumab 從外面擋住它，台灣核准用於 RAS 沒有突變的轉移性大腸癌。下游的 KRAS 如果是 G12C 突變，核准的用法是 panitumumab 加 sotorasib。"
+    src: [tfda]
+  - condition: oropharyngeal-cancer
+    name: 頭頸部鱗狀細胞癌
+    text: "台灣核准 cetuximab 搭配放射線治療局部晚期的口咽癌、下咽癌和喉癌，復發或轉移時則搭配含鉑化療。"
+    src: [tfda]
+medicines:
+  - drug: osimertinib
+    name: osimertinib
+    text: "口服標靶藥，常見突變和 T790M 都壓得住。FLAURA 試驗 556 人，和較早的標靶藥比，病情沒有惡化的時間中位數多 8.7 個月，存活中位數多 6.8 個月。常見腹瀉和皮疹，少數人出現間質性肺病。台灣已核准，健保給付晚期第一線與部分早期病人手術後的治療。"
+    src: [mohw-osi, pdq-nsclc, label-tagrisso, tfda, nhi-osi]
+  - drug: amivantamab
+    name: amivantamab
+    text: "從細胞外面抓住 EGFR 的抗體，用注射的。MARIPOSA 試驗每組 429 人，加上 lazertinib 的三年存活率 60%，單用 osimertinib 51%；第 3 級以上（較嚴重）的副作用 80% 對 52%，以皮膚反應和靜脈血栓較明顯。台灣已核准，健保只給付 exon 20 插入突變的第一線治療。"
+    src: [mariposa, tfda, nhi-ami]
+  - name: "gefitinib、erlotinib、afatinib、dacomitinib"
+    text: "較早的幾種口服標靶藥，擋住接收器在細胞內的那一端。台灣都有許可證，健保也有給付規定。用久了，腫瘤可能出現 T790M 而失效。"
+    src: [tfda, nhi-osi, pdq-nsclc]
+  - name: sunvozertinib
+    text: "針對 exon 20 插入突變的口服藥。美國 2025 年 7 月加速核准給含鉑化療後惡化的病人，依據是 85 人的試驗，46% 腫瘤明顯縮小，沒有對照組；要注意肺部發炎、腸胃和皮膚反應。台灣沒有許可證。"
+    src: [fda-sunvo, tfda]
+testing:
+  text: "晚期肺腺癌在選藥以前會驗，因為哪一種突變決定能用哪一種藥。標靶藥失效後，常會再驗一次，看有沒有 T790M 這類新變化；健保給付 osimertinib 當第二線，條件就是驗到它。健保定額給付一次驗很多基因的次世代定序（NGS），非小細胞肺癌在內，每人每癌別終生一次。它回答的是「這個腫瘤適合什麼藥」，不能用來預測健康的人會不會得肺癌。"
+  src: [pdq-nsclc, nhi-osi, mohw-ngs, ml-egfr]
+taiwan:
+  text: "台灣肺癌帶有 EGFR 突變的比例，比歐美高出許多。2023 年癌症登記中，有驗 EGFR 的 8,802 位肺癌病人，55.7% 有突變：L858R 占其中 47.6%，exon 19 缺失占 39.9%，exon 20 插入占 3.8%。健保 2024 年 10 月擴大給付 osimertinib，估計一年藥費最高 91 億元，當時是健保單一藥品年度費用最高的。"
+  src: [tw-ssf, ml-egfr, mohw-osi]
+story:
+  text: "2000 年代初，肺癌藥 gefitinib 讓醫師很困惑：多數病人沒反應，約一成的人腫瘤卻縮得又快又明顯。2004 年，波士頓麻州總醫院的團隊把腫瘤拿來定序，有反應的 9 人中 8 人帶有 EGFR 突變，沒反應的 7 人一個也沒有。藥其實有用，只是要用在對的人身上。後來肺癌先驗基因、再選藥，這項發現是重要的起點。"
+  src: [lynch-2004]
+molecule: egfr-osimertinib
+sources:
+  - key: ml-egfr
+    title: "EGFR gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/egfr/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: pdq-nsclc
+    title: "Non-Small Cell Lung Cancer Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq"
+    type: government
+    lang: en
+    published: "2026-10-27"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: mohw-osi
+    title: "接軌國際治療指引 健保 10 月起擴大給付第三代標靶藥 osimertinib 成分藥品"
+    publisher: "衛生福利部中央健康保險署"
+    url: "https://www.mohw.gov.tw/cp-16-80274-1.html"
+    type: government
+    lang: zh-TW
+    published: "2024-10-17"
+    accessed: "2026-12-25"
+  - key: label-tagrisso
+    title: "openFDA：Tagrisso 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22TAGRISSO%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-09-14"
+    accessed: "2026-12-25"
+  - key: nhi-osi
+    title: "藥品給付規定 9.80 Osimertinib（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.80"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: mariposa
+    title: "Overall Survival with Amivantamab-Lazertinib in EGFR-Mutated Advanced NSCLC"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40923797/"
+    type: paper
+    lang: en
+    published: "2025-09-07"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhi-ami
+    title: "藥品給付規定 9.126 Amivantamab（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.126"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: fda-sunvo
+    title: "FDA grants accelerated approval to sunvozertinib for metastatic non-small cell lung cancer with EGFR exon 20 insertion mutations"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-sunvozertinib-metastatic-non-small-cell-lung-cancer-egfr-exon-20"
+    type: regulator
+    lang: en
+    published: "2025-07-02"
+    accessed: "2026-12-25"
+  - key: mohw-ngs
+    title: "健保 5 月 1 日起給付癌症精準醫療「實體癌/血癌次世代基因定序檢測（NGS）」"
+    publisher: "衛生福利部中央健康保險署"
+    url: "https://www.mohw.gov.tw/cp-16-78416-1.html"
+    type: government
+    lang: zh-TW
+    published: "2024-04-19"
+    accessed: "2026-12-25"
+  - key: tw-ssf
+    title: "112 年癌症登記長表特定因子（SSF）分布統計"
+    publisher: "台灣癌症登記中心"
+    url: "https://twcr.tw/wp-content/uploads/2025/12/Y112_SSF.pdf"
+    type: government
+    lang: zh-TW
+    published: "2025-12"
+    accessed: "2026-12-25"
+  - key: lynch-2004
+    title: "Activating mutations in the epidermal growth factor receptor underlying responsiveness of non-small-cell lung cancer to gefitinib"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/15118073/"
+    type: paper
+    lang: en
+    published: "2004-04-29"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-11, checkedBy: gene-checker-a, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔與健保條文；「嚴重不良事件」改成第 3 級以上副作用，KRAS G12C 的併用藥寫清楚是 panitumumab。" }

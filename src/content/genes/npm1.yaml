@@ -1,0 +1,137 @@
+symbol: NPM1
+nameEn: "nucleophosmin 1"
+nameZh: "核仁磷酸蛋白 1 基因"
+aliases: ["B23", "NPM"]
+hgnc: "HGNC:7910"
+location: 5q35.1
+product: "核仁磷酸蛋白（nucleophosmin）"
+aminoAcids: 294
+group: cancer
+oneLiner: "在細胞核裡外來回搬運、幫忙組裝的多工幫手"
+does:
+  text: "細胞核裡有一個專門組裝核糖體的地方，叫核仁，NPM1 是那裡數量最多的蛋白質。它不停在細胞核和外面的細胞質之間來回，幫忙組裝核糖體、修理 DNA、控制細胞分裂的步調。核仁出狀況時，它也參與細胞的應變。"
+  src: [ml-npm1, uniprot-npm1]
+changes:
+  text: "白血病裡的突變多半落在基因的尾端，正好改掉「回細胞核」的地址標籤，蛋白質於是滯留在細胞質。這件事怎麼一步步變成白血病，還沒有完全弄懂。它常和別的突變一起出現，例如 FLT3、IDH1。只有 NPM1 突變、沒有 FLT3-ITD 的病人，治療結果通常較好。變化是後天的，不會遺傳。"
+  src: [ml-npm1, pdq-aml]
+conditions:
+  - condition: acute-myeloid-leukemia
+    name: 急性骨髓性白血病
+    text: "染色體外觀正常的病人，大約一半帶有 NPM1 突變。驗到它會影響分型、預後判斷和用藥。"
+    src: [ml-npm1]
+  - condition: t-cell-nk-cell-lymphoma
+    name: 退行分化型大細胞淋巴瘤
+    text: "這種 T 細胞淋巴瘤裡，NPM1 的一段和 ALK 接在一起，拼成 NPM1::ALK，讓 T 細胞不受控制地分裂。"
+    src: [ml-npm1]
+medicines:
+  - name: revumenib
+    text: "擋住 menin 這個蛋白質，白血病細胞就少了維持自己的一組指令。美國 2025 年 10 月核准給復發或難治、沒有其他合適選擇的 1 歲以上病人。AUGMENT-101 試驗沒有對照組，23% 的人達到完全緩解或接近，效果中位數 4.5 個月；要留意分化症候群和心律。"
+    src: [fda-revu, oncodaily-blex]
+  - name: ziftomenib
+    text: "另一個 menin 抑制劑，美國 2025 年 11 月核准給復發或難治的成人。112 人的試驗沒有對照組，21% 達到完全緩解或接近，效果中位數 5 個月。同樣可能發生分化症候群（白血病細胞急著成熟引起的發炎反應）和心律異常。"
+    src: [fda-zifto]
+  - name: bleximenib（試驗中）
+    text: "2026 年 12 月公布的二期資料，57 位帶 NPM1 突變的復發或難治病人有 40% 達到完全緩解或接近，沒有對照組。美國和台灣都還沒有核准，台灣有醫院參加它的第一線三期試驗。"
+    src: [oncodaily-blex, ct-blex]
+testing:
+  text: "確診時驗，用來分型、估計預後和選藥。它也適合當追蹤的標記：台大醫院的研究看到，病人緩解時突變消失，復發時同一個突變又回來。但不能只靠它，有一位病人第二次復發時，NPM1 突變不見了，換成新的染色體異常。"
+  src: [ml-npm1, tw-npm1]
+taiwan:
+  text: "台大醫院分析 173 位新發的急性骨髓性白血病病人，19.1% 有 NPM1 突變。成人是 25.4%，兒童只有 2.1%；染色體正常的人則有 40.3%。美國核准的兩種 menin 抑制劑，台灣都沒有許可證，不過 ziftomenib 和 bleximenib 的三期試驗在台灣設有試驗點。"
+  src: [tw-npm1, tfda, ct-zifto, ct-blex]
+story:
+  text: "它是先被顯微鏡看到，才被定序找到的。2005 年，義大利佩魯賈大學的團隊替 591 位急性骨髓性白血病病人的骨髓切片染色，發現 208 份的 NPM1 跑錯地方，留在細胞質；其他 980 份腫瘤卻一份都沒有。他們回頭讀基因，才發現這些病人的 NPM1 尾端都有突變。找錯位置，成了一種白血病的記號。"
+  src: [falini-2005]
+sources:
+  - key: ml-npm1
+    title: "NPM1 gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/npm1/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: uniprot-npm1
+    title: "UniProt P06748：NPM_HUMAN"
+    publisher: "UniProt"
+    url: "https://www.uniprot.org/uniprotkb/P06748/entry"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+    note: "以 UniProt 官方 API（rest.uniprot.org）讀取。"
+  - key: pdq-aml
+    title: "Acute Myeloid Leukemia Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/leukemia/hp/adult-aml-treatment-pdq"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: fda-revu
+    title: "FDA approves revumenib for relapsed or refractory acute myeloid leukemia with a susceptible NPM1 mutation"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-approves-revumenib-relapsed-or-refractory-acute-myeloid-leukemia-susceptible-npm1-mutation"
+    type: regulator
+    lang: en
+    published: "2025-10-24"
+    accessed: "2026-12-25"
+  - key: oncodaily-blex
+    title: "cAMeLot-1 Meets Primary Endpoint With Bleximenib in KMT2A-Rearranged and NPM1-Mutated AML"
+    publisher: "OncoDaily"
+    url: "https://oncodaily.com/hematology/bleximenib-camelot-1-ash26-654133"
+    type: news
+    lang: en
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: fda-zifto
+    title: "FDA approves ziftomenib for relapsed or refractory acute myeloid leukemia with a NPM1 mutation"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-approves-ziftomenib-relapsed-or-refractory-acute-myeloid-leukemia-npm1-mutation"
+    type: regulator
+    lang: en
+    published: "2025-11-13"
+    accessed: "2026-12-25"
+  - key: ct-blex
+    title: "A Study of Bleximenib, Venetoclax and Azacitidine For Treatment of Participants With Newly Diagnosed Acute Myeloid Leukemia（NCT06852222）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06852222"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+    note: "以 ClinicalTrials.gov 官方 API 讀取。"
+  - key: tw-npm1
+    title: "Nucleophosmin mutations in de novo acute myeloid leukemia: the age-dependent incidences and the stability during disease evolution"
+    publisher: "Cancer Research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/16540685/"
+    type: paper
+    lang: en
+    published: "2006-03"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: ct-zifto
+    title: "Studies to Assess Ziftomenib in Combination With Ven+Aza or 7+3 in Patients With Untreated NPM1-m or KMT2A-r AML（NCT07007312）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07007312"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+    note: "以 ClinicalTrials.gov 官方 API 讀取。"
+  - key: falini-2005
+    title: "Cytoplasmic nucleophosmin in acute myelogenous leukemia with a normal karyotype"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/15659725/"
+    type: paper
+    lang: en
+    published: "2005-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-12, checkedBy: gene-checker-b, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔與試驗登記（台灣試驗點以 ClinicalTrials.gov 確認）；bleximenib 的療效補上人數。" }
