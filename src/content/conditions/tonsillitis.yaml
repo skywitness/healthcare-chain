@@ -1,0 +1,182 @@
+kind: disease
+nameZh: 扁桃腺炎與咽喉炎
+nameEn: Tonsillitis and pharyngitis
+aliases: [扁桃體炎, 喉嚨發炎, 鏈球菌咽喉炎, 喉嚨痛]
+group: ear-nose-throat
+depth: short
+codes:
+  icd10: [J02, J03, J35.0]
+spot: m-head-throat
+picture: mouth-throat
+oneLiner: "喉嚨或扁桃腺紅腫疼痛，多半是病毒引起，會自己好"
+summary: "扁桃腺在喉嚨兩側，負責攔截從口鼻進來的病菌，自己也會發炎。多數是病毒感染，三四天就慢慢好，不用抗生素。少數是 A 群鏈球菌，需要抗生素，因為沒有治療的話，極少數人之後會得風濕熱，傷到心臟。一直反覆發炎，或扁桃腺大到影響呼吸，才考慮手術切除。"
+mechanism:
+  text: "扁桃腺是淋巴組織，像守門員一樣抓住嘴巴和鼻子進來的細菌、病毒。感染嚴重時會紅腫變大，有時表面出現白點或膿。旁邊的咽部黏膜也常一起發炎。"
+  src: [mlp, nhs]
+types:
+- name: "病毒性"
+  text: "最常見，和感冒、流感的病毒有關，沒有專門的藥，會自己好。年紀小的孩子多半是這種。"
+  src: [mlp, nhs]
+- name: "細菌性"
+  text: "主要是 A 群鏈球菌，5 到 15 歲較多，要用抗生素。有些孩子會同時起紅疹，叫猩紅熱。"
+  src: [mlp, mlp-strep]
+causes:
+- text: "病菌經由咳嗽、噴嚏和手傳染。勤洗手、咳嗽時遮口鼻，可以減少傳播。"
+  src: [nhs, mlp]
+signs:
+- text: "喉嚨痛、吞東西痛、發燒、頭痛、脖子淋巴結腫，扁桃腺紅腫，有時有白點。"
+  src: [nhs, mlp]
+- text: "喉嚨痛很快變嚴重、嘴巴或喉嚨腫起來、呼吸或說話困難、張不開嘴，要馬上去急診，可能是扁桃腺旁邊化膿。"
+  src: [nhs]
+detection:
+- text: "光看喉嚨分不出病毒還是細菌。醫師會先依年齡、發燒、有沒有咳嗽等估計機會，機會高的才用棉棒做鏈球菌快篩或培養。美國 2025 年更新的指引也這樣建議；但南台灣的研究發現，這種評分用在當地孩子身上不太準。"
+  src: [idsa-2025, mlp, tw-gas]
+numbers:
+- label: "南台灣喉嚨痛又發燒的孩子中，驗出 A 群鏈球菌的比例"
+  value: "4.1%"
+  asOf: "2012"
+  src: tw-gas
+  basis: study
+  note: "論文發表年份；342 份喉嚨培養"
+- label: "台灣兒童扁桃腺炎門診開抗生素的比例"
+  value: "10.9%"
+  asOf: "2009"
+  src: tw-abx
+  basis: study
+  note: "健保資料抽樣，2000 年是 28.4%"
+care:
+- when: "大多數情況"
+  text: "休息、多喝水、吃軟的食物，用一般止痛退燒藥。兒童和青少年不要用阿斯匹靈。一週還沒好，或一直反覆，就去看醫師。"
+  src: [nhs, mlp]
+- when: "確定是鏈球菌"
+  text: "用抗生素，好了也要照醫師開的吃完，免得細菌又長回來。"
+  src: [mlp]
+treatments:
+- kind: drug
+  title: "抗生素"
+  text: "考科藍整理 29 項試驗，第三天喉嚨還痛的人少了約三成；但沒有用藥的人，一週後也有 82% 已經沒有症狀。它也能減少中耳炎、化膿和風濕熱，不過這些併發症現在在多數國家已經很少。"
+  src: [coch-abx]
+- kind: surgery
+  title: "扁桃腺切除"
+  text: "英國 453 名反覆發作的成人隨機分組，兩年內喉嚨痛的天數，手術組中位數 23 天，先觀察的 30 天，校正後少了近一半；手術組有 19% 的人出現出血。手術後要一到兩週恢復。台灣健保資料裡，1 萬 7 千多名住院開刀的孩子，出院後要再住院的有 1.8%，再手術的 0.3%。"
+  src: [nattina, mlp, tw-tons]
+research:
+- title: "A 群鏈球菌疫苗"
+  stage: phase1
+  text: "目前沒有疫苗能預防鏈球菌喉嚨痛。2026 年 6 月，候選疫苗 VAX-A1 開始第一次人體試驗，預計收 80 名健康成人，先看安不安全、有沒有產生抗體，還沒有結果。葛蘭素史克的四成分疫苗也在做一期試驗。"
+  src: [ct-vaxa1, ct-gsk]
+- title: "故意感染，找出保護力從哪裡來"
+  stage: phase1
+  text: "澳洲團隊在醫院裡讓健康志願者的喉嚨接觸鏈球菌，觀察誰會發病。2026 年 12 月開始的試驗預計收 60 人，先隨機打抗體製劑或生理食鹽水，看抗體能不能擋住感染。結果可以幫忙設計疫苗。"
+  src: [ct-chivas]
+trials:
+  cond: "Tonsillitis"
+companies: [gsk]
+related: [infectious-mononucleosis, rheumatic-heart-disease, sleep-apnea, otitis-media, influenza]
+glossary: [vaccine, phase-1, randomization]
+sources:
+- key: mlp
+  title: "Tonsillitis"
+  publisher: "美國國家醫學圖書館（MedlinePlus）"
+  url: "https://medlineplus.gov/tonsillitis.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nhs
+  title: "Tonsillitis"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/tonsillitis/"
+  type: government
+  lang: en
+  published: "2024-03-08"
+  accessed: "2026-12-25"
+- key: mlp-strep
+  title: "Streptococcal Infections"
+  publisher: "美國國家醫學圖書館（MedlinePlus）"
+  url: "https://medlineplus.gov/streptococcalinfections.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: idsa-2025
+  title: "2025 Clinical Practice Guideline Update by the Infectious Diseases Society of America on Group A Streptococcal Pharyngitis: Risk Assessment Using Clinical Scoring Systems"
+  publisher: "Clinical Infectious Diseases"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41343363/"
+  type: paper
+  lang: en
+  published: "2026-08-24"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-gas
+  title: "Evaluation of a streptococcal pharyngitis score in southern Taiwan"
+  publisher: "Pediatrics & Neonatology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/22348495/"
+  type: paper
+  lang: en
+  published: "2012-01-17"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-abx
+  title: "Recent trends in prescribing antibiotics for acute tonsillitis in pediatric ambulatory care in Taiwan, 2000-2009: A nationwide population-based study"
+  publisher: "Journal of Microbiology, Immunology and Infection"
+  url: "https://pubmed.ncbi.nlm.nih.gov/26455488/"
+  type: paper
+  lang: en
+  published: "2015-09-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: coch-abx
+  title: "Antibiotics for treatment of sore throat in children and adults"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/34881426/"
+  type: paper
+  lang: en
+  published: "2021-12-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nattina
+  title: "Conservative management versus tonsillectomy in adults with recurrent acute tonsillitis in the UK (NATTINA): a multicentre, open-label, randomised controlled trial"
+  publisher: "The Lancet"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37209706/"
+  type: paper
+  lang: en
+  published: "2023-05-17"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-tons
+  title: "Population-based survey of inpatient pediatric tonsillectomy and postoperative hemorrhage in Taiwan, 1997-2012"
+  publisher: "International Journal of Pediatric Otorhinolaryngology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/29605366/"
+  type: paper
+  lang: en
+  published: "2018-02-15"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ct-vaxa1
+  title: "A Clinical Study to Evaluate the Safety, Tolerability, and Immunogenicity of VAX-A1 in Healthy Young Adults（NCT07616934）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT07616934"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: ct-gsk
+  title: "A Study to Evaluate Safety, Reactogenicity, and Immunogenicity of the GSK 4-component Strep A Vaccine（NCT07085702）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT07085702"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: ct-chivas
+  title: "Stopping Strep Throat With Antibodies in Healthy Adults（NCT07864350）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT07864350"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-25
+  checkedBy: disease-checker-z
+  checkedOn: "2026-12-25"
+  notes: "逐句核對來源與試驗登錄；補扁桃腺切除的出血比例與台灣再住院數字，並寫明喉嚨痛評分在南台灣不太準"

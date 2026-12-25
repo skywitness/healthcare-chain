@@ -1,0 +1,167 @@
+kind: disease
+nameZh: 良性陣發性姿勢性眩暈（耳石脫落）
+nameEn: Benign paroxysmal positional vertigo
+aliases: [耳石脫落, 耳石症, 姿勢性眩暈, BPPV]
+group: ear-nose-throat
+depth: short
+codes:
+  icd10: [H81.1]
+oneLiner: "內耳的小石頭跑錯位置，一翻身、一抬頭就天旋地轉"
+summary: "耳石脫落是眩暈最常見的原因之一。內耳裡微小的碳酸鈣結晶掉進負責感覺轉動的半規管，頭換個位置就突然天旋地轉，通常很短就停。它不危險，但會讓人跌倒。醫師帶著病人依序轉動頭和身體，讓耳石滾回原位，很多人做一次就好，不過之後可能再發作。"
+mechanism:
+  text: "內耳有感覺重力的器官，上面鋪著細小的耳石。耳石鬆脫後掉進旁邊的半規管，讓裡面感覺轉動的構造沒辦法正常擺動，把錯誤的訊號送到大腦，人就覺得自己在轉。"
+  src: [nidcd]
+causes:
+- text: "年紀變大或頭部受傷後都可能發生。女性、骨質疏鬆、偏頭痛和血中維生素 D 偏低的人，風險比較高。"
+  src: [nidcd, jser]
+signs:
+- text: "躺下、翻身、低頭或抬頭看高處時，突然覺得天旋地轉，發作很短但很強烈。梅尼爾氏症的暈眩則會合併耳鳴、耳悶和聽力變差。"
+  src: [nidcd]
+- text: "暈眩合併看不清楚或看到兩個影像、突然聽不見、說話困難、手腳無力或發麻，要馬上去急診。這可能是其他較嚴重的問題。"
+  src: [nhs]
+detection:
+- text: "醫師讓病人從坐姿很快躺下、頭轉向一側（Dix-Hallpike 測試），看暈眩和眼球跳動有沒有出現，就能知道耳石在哪一側。典型的病人通常不用照影像。"
+  src: [aao, nhs]
+numbers:
+- label: "一生中得過的人"
+  value: "約 2.4%"
+  asOf: "2006"
+  src: de-epi
+  basis: study
+  note: "德國的全國抽樣調查，不是台灣數字；一次發作期的中位數是兩週"
+- label: "台灣病人做一次復位就成功的比例"
+  value: "80.7%"
+  asOf: "2009"
+  src: tw-bppv
+  basis: study
+  note: "回溯分析 218 名病人，沒有對照組"
+care:
+- when: "確診後"
+  text: "以耳石復位術為主。日本 2023 年的指引（2026 年發表英文說明）強烈建議復位，也說它會自己好，發病後先觀察一週是可以接受的。做完復位不需要限制姿勢。"
+  src: [jser]
+- when: "反覆發作"
+  text: "再做復位，並檢查有沒有其他問題。暈的期間慢慢起身、夜裡開燈，減少跌倒。台灣 5 萬多名病人的資料顯示，他們之後受傷的風險是一般人的 2.6 倍。"
+  src: [nhs, aao, tw-injury]
+treatments:
+- kind: other
+  title: "耳石復位術"
+  text: "由醫師或聽力師依步驟轉動病人的頭和身體，最常用的是 Epley 法。考科藍整理 5 項試驗、273 人，暈眩完全消失的比例，復位組 56%，假動作或沒治療的 21%。過程中約有兩三成的人會噁心，頸椎有問題的人可能做不來。"
+  src: [coch-epley]
+- kind: drug
+  title: "止暈藥"
+  text: "只能減輕不舒服，不會把耳石移回去。美國指引不建議例行使用抗組織胺等止暈藥來治療。"
+  src: [aao]
+- kind: surgery
+  title: "半規管填塞手術"
+  text: "怎麼復位都沒用的難治病人，才考慮把出問題的半規管塞住。"
+  src: [jser]
+research:
+- title: "補維生素 D，能不能少發作"
+  stage: clinical
+  text: "伊拉克 2026 年發表的雙盲試驗收 160 名缺維生素 D 的病人，一年內復發的比例，補充組 22.5%，安慰劑組 48.8%。日本指引也認為，血中濃度偏低的人補充可以減少復發；濃度正常的人是否有用，還不清楚。"
+  src: [vitd-2026, jser]
+- title: "用機器椅幫忙轉"
+  stage: clinical
+  text: "這種椅子帶著人轉到需要的角度。2026 年的隨機試驗追蹤 89 名單純的病人，需要的次數和徒手復位差不多，沒有比較快。它可能比較適合行動不便、沒辦法快速躺下的人。"
+  src: [chair]
+trials:
+  cond: "Benign Paroxysmal Positional Vertigo"
+related: [menieres-disease, migraine, osteoporosis, traumatic-brain-injury, stroke]
+glossary: [placebo, double-blind, randomization]
+sources:
+- key: nidcd
+  title: "Balance Disorders"
+  publisher: "美國國家耳聾與溝通障礙研究所（NIDCD）"
+  url: "https://www.nidcd.nih.gov/health/balance-disorders"
+  type: government
+  lang: en
+  published: "2018-03-06"
+  accessed: "2026-12-25"
+- key: nhs
+  title: "Vertigo"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/vertigo/"
+  type: government
+  lang: en
+  published: "2023-05-02"
+  accessed: "2026-12-25"
+- key: aao
+  title: "Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update)"
+  publisher: "Otolaryngology–Head and Neck Surgery"
+  url: "https://pubmed.ncbi.nlm.nih.gov/28248609/"
+  type: paper
+  lang: en
+  published: "2017-03-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: jser
+  title: "Therapeutic strategies for benign paroxysmal positional vertigo of the Japan Society for Equilibrium Research"
+  publisher: "Auris Nasus Larynx"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42259062/"
+  type: paper
+  lang: en
+  published: "2026-06-08"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: de-epi
+  title: "Epidemiology of benign paroxysmal positional vertigo: a population based study"
+  publisher: "Journal of Neurology, Neurosurgery & Psychiatry"
+  url: "https://pubmed.ncbi.nlm.nih.gov/17135456/"
+  type: paper
+  lang: en
+  published: "2006-11-29"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-bppv
+  title: "Clinical features of benign paroxysmal positional vertigo (BPPV) in Taiwan: differences between young and senior age groups"
+  publisher: "Archives of Gerontology and Geriatrics"
+  url: "https://pubmed.ncbi.nlm.nih.gov/20005428/"
+  type: paper
+  lang: en
+  published: "2009-12-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-injury
+  title: "Incidence of Subsequent Injuries Associated with a New Diagnosis of Benign Paroxysmal Positional Vertigo and Effects of Treatment: A Nationwide Cohort Study"
+  publisher: "Journal of Clinical Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39124827/"
+  type: paper
+  lang: en
+  published: "2024-08-05"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: coch-epley
+  title: "The Epley (canalith repositioning) manoeuvre for benign paroxysmal positional vertigo"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/25485940/"
+  type: paper
+  lang: en
+  published: "2014-12-08"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: vitd-2026
+  title: "Vitamin D Supplementation for Preventing Recurrent Benign Paroxysmal Positional Vertigo: A Randomized Clinical Study"
+  publisher: "The Annals of Otology, Rhinology & Laryngology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42098930/"
+  type: paper
+  lang: en
+  published: "2026-05-07"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: chair
+  title: "Rotational Chair vs. Manual Maneuvers for Non-Complex BPPV: A Prospective Randomized Study"
+  publisher: "The Laryngoscope"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42267460/"
+  type: paper
+  lang: en
+  published: "2026-06-10"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-25
+  checkedBy: disease-checker-z
+  checkedOn: "2026-12-25"
+  notes: "逐句核對來源；改正日本指引的年份、原因的寫法與復位術的副作用"

@@ -1,0 +1,164 @@
+kind: disease
+nameZh: 突發性耳聾
+nameEn: Sudden sensorineural hearing loss
+aliases: [突發性聽力損失, 突聾, 耳中風, SSNHL]
+group: ear-nose-throat
+depth: short
+codes:
+  icd10: [H91.2]
+oneLiner: "聽力在三天內突然掉下去，通常只有一耳，要馬上就醫"
+summary: "突發性耳聾是內耳出問題，聽力一下子或在幾天內變差，多半只有一耳，常在早上醒來時發現。它是急症：美國國家衛生研究院提醒，出現症狀就要立刻看醫師，拖延會讓治療效果變差。大約九成的人找不到原因。最常用的治療是類固醇，也有不少人會自己恢復一部分聽力。"
+mechanism:
+  text: "問題出在內耳的感覺細胞或聽神經，不是耳道塞住。診斷的參考標準是 72 小時內，三個相鄰的音頻至少下降 30 分貝，正常說話聽起來會像耳語。血流不足和發炎都是可能的原因，還在研究。"
+  src: [nidcd]
+causes:
+- text: "只有約 10% 的人找得到明確原因，例如感染、頭部外傷、自體免疫疾病、傷耳的藥物、梅尼爾氏症或聽神經的腫瘤。"
+  src: [nidcd]
+signs:
+- text: "一耳突然聽不清楚，常在早上醒來或講電話時發現，有些人先聽到「啵」一聲。可能同時耳朵悶、耳鳴或頭暈。"
+  src: [nidcd]
+- text: "很多人以為是耳垢、過敏或鼻竇炎而晚就醫。突然聽不見是急症，要馬上就醫；及早治療，有機會恢復一部分或全部的聽力。"
+  src: [nidcd, mlp-hd]
+detection:
+- text: "醫師先看耳朵，排除耳垢和積水，再做聽力檢查。確診後可能再抽血、做磁振造影和平衡檢查來找原因；只有一耳聽不見時，要排除聽神經的腫瘤。"
+  src: [nidcd]
+numbers:
+- label: "台灣每年因突發性耳聾住院的人"
+  value: "每 10 萬人約 14 人"
+  asOf: "2013"
+  src: tw-inc
+  basis: study
+  note: "健保資料，2013 年 13.97 人，2000 年是 5.15 人；只算住院，平均年齡 50 歲"
+- label: "沒有治療也自己恢復的比例"
+  value: "約 60%"
+  asOf: "2023"
+  src: spont
+  basis: study
+  note: "合併 5 項研究、180 隻耳朵，誤差範圍很大（39% 到 80%）；各研究結果差很多。美國 NIDCD 的說法是約一半的人會自己恢復一部分或全部"
+care:
+- when: "剛發作"
+  text: "類固醇越早用越好，有時檢查結果還沒全部出來就會先開始。超過兩到四週才治療，挽回聽力的機會比較小。"
+  src: [nidcd]
+- when: "治療後聽力仍沒有恢復"
+  text: "可以再試從耳膜打類固醇。留下的聽損用助聽器改善，很嚴重時評估人工電子耳，並持續追蹤聽力。"
+  src: [nidcd, br-2026]
+treatments:
+- kind: drug
+  title: "全身性類固醇"
+  text: "吃藥或打針，降低發炎，是最常用的治療。德國 325 人的試驗發現，加高劑量沒有比一般劑量恢復得更好，副作用反而比較多。"
+  src: [nidcd, hodokort]
+- kind: drug
+  title: "耳膜內注射類固醇"
+  text: "把藥打過耳膜，讓它流進內耳，適合不能吃類固醇的人。考科藍整理 16 項研究、1,108 人，當成第一線治療時，聽力改善的比例和全身用藥差不多，但比較容易頭暈和耳朵痛。"
+  src: [nidcd, cochrane-it]
+- kind: other
+  title: "高壓氧"
+  text: "在加壓艙裡吸氧氣，搭配類固醇使用。2025 年一份整理認為有中等強度的證據支持；巴西 2026 年的指引只建議在部分病人考慮使用。各研究的做法不一，最適合的次數和時機還沒有定論。"
+  src: [hbo-2025, br-2026]
+research:
+- title: "抗病毒藥、血管擴張劑不建議例行使用"
+  stage: practice
+  text: "2026 年 11 月的巴西指引整理各國證據，建議以全身或耳膜內類固醇當起始治療，也可以兩者並用，並用磁振造影檢查聽神經。抗病毒藥、溶血栓藥、血管擴張劑和幹細胞都不建議例行使用。"
+  src: [br-2026]
+- title: "台灣試驗：類固醇加羥氯奎寧"
+  stage: phase2
+  text: "高雄長庚醫院的二期試驗想知道，在類固醇之外加上調節免疫的羥氯奎寧（hydroxychloroquine），聽力會不會恢復得更好。預計收 80 名發作 14 天內、18 到 70 歲的人，2024 年 9 月開始，還沒有結果。台灣沒有核准這個用途。"
+  src: [ct-hcq, tfda]
+trials:
+  cond: "Sudden Sensorineural Hearing Loss"
+related: [hearing-loss, tinnitus, menieres-disease, bppv, stroke]
+glossary: [randomization, control-group, side-effect]
+sources:
+- key: nidcd
+  title: "Sudden Deafness"
+  publisher: "美國國家耳聾與溝通障礙研究所（NIDCD）"
+  url: "https://www.nidcd.nih.gov/health/sudden-deafness"
+  type: government
+  lang: en
+  published: "2018-09-14"
+  accessed: "2026-12-25"
+- key: mlp-hd
+  title: "Hearing Disorders and Deafness"
+  publisher: "美國國家醫學圖書館（MedlinePlus）"
+  url: "https://medlineplus.gov/hearingdisordersanddeafness.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: tw-inc
+  title: "Increased incidence in hospitalised patients with sudden sensorineural hearing loss: a 14-year nationwide population-based study"
+  publisher: "International Journal of Audiology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/31195853/"
+  type: paper
+  lang: en
+  published: "2019-06-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: spont
+  title: "Spontaneous recovery rate of idiopathic sudden sensorineural hearing loss: A systematic review and meta-analysis"
+  publisher: "Clinical Otolaryngology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/36640119/"
+  type: paper
+  lang: en
+  published: "2023-01-22"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: br-2026
+  title: "Clinical practice guideline: sudden hearing loss – The Brazilian taskforce (ABORL/SBO) 2026"
+  publisher: "Brazilian Journal of Otorhinolaryngology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42981831/"
+  type: paper
+  lang: en
+  published: "2026-11-04"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: hodokort
+  title: "High-Dose Glucocorticoids for the Treatment of Sudden Hearing Loss"
+  publisher: "NEJM Evidence"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38320514/"
+  type: paper
+  lang: en
+  published: "2023-12-26"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: cochrane-it
+  title: "Intratympanic corticosteroids for sudden sensorineural hearing loss"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/35867413/"
+  type: paper
+  lang: en
+  published: "2022-07-22"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: hbo-2025
+  title: "Hyperbaric oxygen therapy for acute idiopathic sudden sensorineural hearing loss; a systematic review with meta-analysis"
+  publisher: "Diving and Hyperbaric Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41364864/"
+  type: paper
+  lang: en
+  published: "2025-12-20"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ct-hcq
+  title: "Efficacy and Safety of Hydroxychloroquine in the Treatment of Sudden Sensorineural Hearing Loss（NCT06467526）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT06467526"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "查 hydroxychloroquine 的適應症，沒有突發性耳聾。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-25
+  checkedBy: disease-checker-z
+  checkedOn: "2026-12-25"
+  notes: "逐句核對來源；補自然恢復率的另一個官方說法、耳膜內注射會耳朵痛，並改正巴西指引的寫法"

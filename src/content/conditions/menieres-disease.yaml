@@ -1,0 +1,184 @@
+kind: disease
+nameZh: 梅尼爾氏症
+nameEn: Ménière's disease
+aliases: [梅尼艾氏症, 美尼爾氏症, 內耳積水]
+group: ear-nose-throat
+depth: short
+codes:
+  icd10: [H81.0]
+oneLiner: "內耳積水，反覆天旋地轉，還會耳鳴、耳悶和聽力變差"
+summary: "梅尼爾氏症是內耳的毛病，會一陣一陣發作：天旋地轉二十分鐘到數小時，同時耳朵悶、耳鳴、聽不清楚，過後又好轉。原因還不清楚，和內耳液體太多有關。目前無法治癒，但藥物、復健和少數情況下的手術可以幫忙控制症狀。發作多年後，聽力可能慢慢變差，所以要定期檢查。"
+mechanism:
+  text: "內耳有一套充滿液體的管道，負責聽覺和平衡。液體積太多時（內淋巴水腫），送往大腦的訊號就亂了，造成暈眩和聽力起伏。為什麼會積水，有血管收縮、病毒、過敏、自體免疫和遺傳等說法，還沒有定論。"
+  src: [nidcd]
+causes:
+- text: "真正的原因不明，可能是好幾個因素加在一起。有些家族裡不只一人得病，所以遺傳也可能有關。"
+  src: [nidcd, br-2026]
+signs:
+- text: "突然覺得自己或四周在旋轉，噁心想吐，同時一耳悶塞、耳鳴、聽不清楚。發作的時間和次數每個人差很多。"
+  src: [nhs, nidcd]
+- text: "如果暈眩合併臉歪、手舉不起來、說話不清楚或一眼突然看不清，可能是中風，要馬上叫救護車。"
+  src: [nhs]
+detection:
+- text: "沒有單一檢查可以確診。醫師要看到至少兩次、每次 20 分鐘到 12 小時的暈眩，加上聽力檢查證實低到中音頻變差，並排除其他原因。必要時做磁振造影。"
+  src: [nidcd]
+numbers:
+- label: "台灣一項研究中，老年病人占的比例"
+  value: "18.2%"
+  asOf: "2020"
+  src: tw-old
+  basis: study
+  note: "2011–2020 年一家門診的 2,550 名病人，65 歲以上占 18.2%；前十年是 12.4%。這是就醫病人的比例，不是發生率"
+care:
+- when: "發作時"
+  text: "用止暈、止吐的藥縮短不舒服，頭暈剛開始時吃比較有效。暈的時候不要開車；游泳、爬梯子、操作危險機器都要小心。"
+  src: [nidcd, nhs]
+- when: "減少發作"
+  text: "常見的建議是少吃鹽、少喝咖啡、戒菸，有時加利尿劑。考科藍 2023 年的整理指出，這些做法都缺少好的試驗，效果還不確定。平衡一直不好的人，可以做前庭復健。"
+  src: [nidcd, nhs, coch-diet, coch-sys]
+treatments:
+- kind: drug
+  title: "止暈藥與 betahistine"
+  text: "台灣核准 betahistine 用於梅尼爾氏症的暈眩和聽力障礙，diphenidol 用於內耳引起的暈眩。考科藍整理 betahistine 的 7 項試驗、548 人，做法各不相同，無法判斷有沒有效。"
+  src: [tfda, coch-sys]
+- kind: drug
+  title: "耳膜內注射"
+  text: "類固醇較不傷聽力，但和安慰劑比差別不大，證據等級低。gentamicin 是會傷內耳的抗生素，能減少暈眩，也明顯增加聽力受損的風險。"
+  src: [nidcd, coch-ster]
+- kind: surgery
+  title: "手術"
+  text: "其他方法都控制不住暈眩時才考慮，例如替內淋巴囊減壓，或更少用的切斷平衡神經。"
+  src: [nidcd]
+research:
+- title: "ebselen：想救聽力的口服藥"
+  stage: phase3
+  text: "它模仿身體的抗氧化酵素。三期試驗收 220 人，12 週後，至少一個低音頻進步 10 分貝以上的，用藥組 112 人中有 59 人，安慰劑組 108 人中有 40 人；耳鳴和頭暈的差別很小，出現不良事件的分別有 59 人和 45 人。長期安全試驗還在進行，美國和台灣都還沒有核准。"
+  src: [ct-ebselen, ebselen-p2, ct-ebselen-ol, fda-ebselen, tfda]
+- title: "慢慢釋放的類固醇：三次試驗只成功一次"
+  stage: phase3
+  text: "OTO-104 是打一次、在中耳慢慢釋放的類固醇凝膠。三項安慰劑對照試驗中，只有一項（174 人）的暈眩天數明顯減少。安慰劑組也常大幅好轉，這讓梅尼爾氏症的新藥特別難證明有效。"
+  src: [oto104]
+trials:
+  cond: "Meniere Disease"
+related: [bppv, tinnitus, hearing-loss, sudden-deafness, migraine, stroke]
+glossary: [placebo, phase-3, tfda]
+sources:
+- key: nidcd
+  title: "Ménière's Disease"
+  publisher: "美國國家耳聾與溝通障礙研究所（NIDCD）"
+  url: "https://www.nidcd.nih.gov/health/menieres-disease"
+  type: government
+  lang: en
+  published: "2024-08-15"
+  accessed: "2026-12-25"
+- key: nhs
+  title: "Ménière's disease"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/menieres-disease/"
+  type: government
+  lang: en
+  published: "2026-09-11"
+  accessed: "2026-12-25"
+- key: br-2026
+  title: "Task force of the Brazilian Society of Otology and the Brazilian Academy of Neurotology: Menière's Disease"
+  publisher: "Brazilian Journal of Otorhinolaryngology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42874295/"
+  type: paper
+  lang: en
+  published: "2026-10-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-old
+  title: "Evolution of geriatric Meniere's disease during the past two decades"
+  publisher: "Journal of the Formosan Medical Association"
+  url: "https://pubmed.ncbi.nlm.nih.gov/36031489/"
+  type: paper
+  lang: en
+  published: "2022-08-26"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: coch-diet
+  title: "Lifestyle and dietary interventions for Ménière's disease"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/36848645/"
+  type: paper
+  lang: en
+  published: "2023-02-27"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: coch-sys
+  title: "Systemic pharmacological interventions for Ménière's disease"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/36827524/"
+  type: paper
+  lang: en
+  published: "2023-02-23"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: coch-ster
+  title: "Intratympanic corticosteroids for Ménière's disease"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/36847608/"
+  type: paper
+  lang: en
+  published: "2023-02-27"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分查 betahistine、diphenidol 未註銷且未過期的許可證；查 ebselen 沒有結果。"
+- key: ct-ebselen
+  title: "SPI-1005 for the Treatment of Meniere's Disease（NCT04677972，含試驗結果）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT04677972"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: ebselen-p2
+  title: "Safety and efficacy of ebselen for the prevention of noise-induced hearing loss: a randomised, double-blind, placebo-controlled, phase 2 trial"
+  publisher: "The Lancet"
+  url: "https://pubmed.ncbi.nlm.nih.gov/28716314/"
+  type: paper
+  lang: en
+  published: "2017-07-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ct-ebselen-ol
+  title: "SPI-1005 for the Treatment of Meniere's Disease, Open Label（NCT06859788）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT06859788"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: oto104
+  title: "Efficacy of Intratympanic OTO-104 for the Treatment of Ménière's Disease: The Outcome of Three Randomized, Double-Blind, Placebo-Controlled Studies"
+  publisher: "Otology & Neurotology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37185596/"
+  type: paper
+  lang: en
+  published: "2023-04-22"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: fda-ebselen
+  title: "Drugs@FDA 查詢：成分 ebselen（沒有結果）"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:ebselen&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-12-22"
+  accessed: "2026-12-25"
+  note: "資料庫沒有任何含 ebselen 的核准藥品。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-25
+  checkedBy: disease-checker-z
+  checkedOn: "2026-12-25"
+  notes: "逐句核對來源與試驗登錄結果；補 ebselen 對頭暈幾乎沒有差別、美國也未核准，改正「減少發作」的說法"

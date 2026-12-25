@@ -1,0 +1,232 @@
+kind: disease
+nameZh: 鼻竇炎與鼻息肉
+nameEn: Sinusitis and nasal polyps
+aliases: [鼻竇炎, 鼻竇發炎, 鼻息肉, 慢性鼻竇炎合併鼻息肉, 蓄膿症, CRSwNP]
+group: ear-nose-throat
+depth: short
+codes:
+  icd10: [J01, J32, J33]
+spot: m-head-nose
+picture: skull
+oneLiner: "鼻子旁的空腔發炎塞住，久了可能長出軟軟的息肉"
+summary: "鼻竇是臉頰和額頭骨頭裡的空腔，發炎腫起來後，鼻涕排不出去，就會鼻塞、臉脹痛。感冒後的急性鼻竇炎多半是病毒引起，通常四週內會好，很少需要抗生素。超過 12 週算慢性，有些人還會長鼻息肉，聞不到味道，手術後也容易再長。近年有生物製劑可以用在嚴重的鼻息肉，台灣已核准，但健保條文還沒有單獨給付鼻息肉。"
+mechanism:
+  text: "鼻竇的黏膜腫起來，把通往鼻子的出口塞住，黏液積在裡面。慢性又長息肉的人，很多是第二型發炎（和過敏、氣喘同一類的免疫反應），嗜伊紅性白血球聚在黏膜裡，黏膜泡腫成息肉。"
+  src: [mlp-sin, nhs-sin, sinus24, tw-crs]
+types:
+- name: "急性鼻竇炎"
+  text: "四週以內，常從感冒開始。"
+  src: [mlp-sin]
+- name: "慢性鼻竇炎"
+  text: "超過 12 週，可能拖好幾個月到幾年。分成有鼻息肉和沒有鼻息肉兩類。"
+  src: [mlp-sin, macro]
+causes:
+- text: "急性多半是病毒，少數是細菌。過敏、鼻腔構造問題和部分疾病，也會讓鼻竇反覆發炎。鼻息肉的原因還不清楚，有氣喘或對阿斯匹靈敏感的人比較容易長。"
+  src: [nhs-sin, mlp-sin, nhs-pol]
+signs:
+- text: "鼻塞、黃綠色鼻涕、鼻涕倒流、臉頰或額頭脹痛、嗅覺變差。鼻息肉不會痛，但鼻塞和聞不到味道不會像感冒一樣幾天就好。"
+  src: [nhs-sin, nhs-pol]
+detection:
+- text: "醫師問症狀多久、看鼻腔裡面。慢性或準備手術的人，會用鼻內視鏡和電腦斷層看清楚範圍。"
+  src: [mlp-sin, tw-crs]
+numbers:
+- label: "台灣手術病人中，屬於嗜伊紅性慢性鼻竇炎的比例"
+  value: "33.4%"
+  asOf: "2023"
+  src: tw-crs
+  basis: study
+  note: "一家醫學中心 335 名手術病人；有鼻息肉的人裡占 56.2%。這型的嗅覺較差、影像上較嚴重"
+care:
+- when: "急性"
+  text: "休息、止痛、沖洗鼻腔，多數會自己好。考科藍整理 15 項試驗，不用抗生素，14 天也有 64% 的人痊癒；用了只讓每 100 人多 5 到 11 人好得快一點，卻也多出 13 人有副作用。"
+  src: [nhs-sin, coch-abx]
+- when: "慢性或有鼻息肉"
+  text: "先用類固醇鼻噴劑加沖洗鼻腔，沒有改善再考慮手術。手術後要繼續噴藥，延緩息肉再長。2026 年歐洲專家共識不再接受長期吃類固醇，也不建議手術和生物製劑同時開始。"
+  src: [nhs-pol, macro, epos-2026]
+treatments:
+- kind: drug
+  title: "類固醇鼻噴劑或滴劑"
+  text: "減輕黏膜腫脹，讓息肉縮小，是慢性鼻竇炎的基本治療，可能要用好幾個月。"
+  src: [nhs-sin, nhs-pol]
+- kind: surgery
+  title: "功能性內視鏡鼻竇手術"
+  text: "從鼻孔進去，打開塞住的出口、清除息肉。英國 514 人的試驗裡，6 個月後手術組的生活品質明顯比吃三個月抗生素的人好；抗生素和安慰劑則沒有差別。多數人手術後會改善，但息肉常在幾年內再長。"
+  src: [nhs-sin, macro, nhs-pol]
+- kind: immuno
+  title: "生物製劑"
+  text: "擋住第二型發炎的訊號，用在鼻噴劑控制不好的成人。dupilumab 的兩項三期試驗共 724 人，24 週後息肉分數（滿分 8 分）比安慰劑多降約 2 分，常見副作用是打針處紅腫、失眠、關節痛。台灣核准 dupilumab、omalizumab、mepolizumab 和 tezepelumab 用於成人鼻息肉。"
+  drugs: [dupilumab, omalizumab]
+  src: [sinus24, fda-dup, tfda]
+taiwan:
+- text: "健保對 dupilumab、omalizumab、mepolizumab 和 tezepelumab 的呼吸道給付條文（2026 年 11 月 23 日版），寫的都是嚴重氣喘，沒有把鼻息肉列為單獨的給付條件。"
+  src: [nhi-dup, nhi-oma, nhi-mepo, nhi-tez]
+research:
+- title: "作用特別久的 depemokimab"
+  stage: new
+  text: "它擋住 IL-5，藥效特別久，打針次數比較少。兩項三期試驗共 528 名成人，一年後的息肉分數都比安慰劑降得多，其中一項多 0.7 分，沒有和其他生物製劑直接比較。台灣 2026 年 11 月 27 日核准「穩克炎」，用於氣喘和鼻息肉；美國的仿單目前只寫氣喘。"
+  src: [anchor, tfda, fda-exd]
+- title: "tezepelumab：少開刀、少吃類固醇"
+  stage: new
+  text: "三期試驗收 408 名嚴重鼻息肉的成人，一年後，用藥組的息肉分數比安慰劑多降 2.07 分，需要手術或吃類固醇的人也比較少；常見副作用有鼻咽炎和流鼻血。美國 2025 年 10 月的仿單已列入 12 歲以上的鼻息肉，台灣核准用於成人。"
+  src: [waypoint, fda-tez, tfda]
+trials:
+  cond: "Chronic Rhinosinusitis With Nasal Polyps"
+companies: [regeneron, sanofi, astrazeneca, gsk]
+related: [allergic-rhinitis, asthma, nasal-sinus-cancer, otitis-media]
+glossary: [biologic, placebo, phase-3, nhi-taiwan, tfda]
+sources:
+- key: mlp-sin
+  title: "Sinusitis"
+  publisher: "美國國家醫學圖書館（MedlinePlus）"
+  url: "https://medlineplus.gov/sinusitis.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nhs-sin
+  title: "Sinusitis (sinus infection)"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/sinusitis-sinus-infection/"
+  type: government
+  lang: en
+  published: "2024-01-31"
+  accessed: "2026-12-25"
+- key: nhs-pol
+  title: "Nasal polyps"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/nasal-polyps/"
+  type: government
+  lang: en
+  published: "2023-06-29"
+  accessed: "2026-12-25"
+- key: tw-crs
+  title: "Classification of chronic rhinosinusitis in Taiwan: A comprehensive analysis based on European Position Paper on rhinosinusitis and nasal polyps (EPOS) 2020"
+  publisher: "Journal of the Formosan Medical Association"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40335424/"
+  type: paper
+  lang: en
+  published: "2025-05-06"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: coch-abx
+  title: "Antibiotics for acute rhinosinusitis in adults"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/30198548/"
+  type: paper
+  lang: en
+  published: "2018-09-10"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: macro
+  title: "The clinical effectiveness of clarithromycin versus endoscopic sinus surgery for adults with chronic rhinosinusitis with and without nasal polyps (MACRO)"
+  publisher: "The Lancet"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40885584/"
+  type: paper
+  lang: en
+  published: "2025-08-30"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: epos-2026
+  title: "Surgery and/or biologics in chronic rhinosinusitis with nasal polyps: EUFOREA/EPOS consensus paper"
+  publisher: "Rhinology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42858259/"
+  type: paper
+  lang: en
+  published: "2026-10-10"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: sinus24
+  title: "Efficacy and safety of dupilumab in patients with severe chronic rhinosinusitis with nasal polyps (LIBERTY NP SINUS-24 and LIBERTY NP SINUS-52)"
+  publisher: "The Lancet"
+  url: "https://pubmed.ncbi.nlm.nih.gov/31543428/"
+  type: paper
+  lang: en
+  published: "2019-09-19"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: fda-dup
+  title: "DUPIXENT（dupilumab）仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:DUPIXENT&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-04-22"
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查未註銷且未過期的許可證，比對適應症是否列出「慢性鼻竇炎合併鼻息肉」。"
+- key: nhi-dup
+  title: "藥品給付規定 6.2.9 Dupilumab（健保署 2026-11-23 版）"
+  publisher: "中央健康保險署條文（成大醫院血液科網站逐字轉載）"
+  url: "https://nhi.hematology.tw/d/6.2.9"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: nhi-mepo
+  title: "藥品給付規定 6.2.8 Mepolizumab（健保署 2026-11-23 版）"
+  publisher: "中央健康保險署條文（成大醫院血液科網站逐字轉載）"
+  url: "https://nhi.hematology.tw/d/6.2.8"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: anchor
+  title: "Efficacy and safety of twice per year depemokimab in chronic rhinosinusitis with nasal polyps (ANCHOR-1 and ANCHOR-2): phase 3, randomised, double-blind, parallel trials"
+  publisher: "The Lancet"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40037388/"
+  type: paper
+  lang: en
+  published: "2025-03-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: fda-exd
+  title: "EXDENSUR（depemokimab）仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:EXDENSUR&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-06-10"
+  accessed: "2026-12-25"
+- key: waypoint
+  title: "Tezepelumab in Adults with Severe Chronic Rhinosinusitis with Nasal Polyps"
+  publisher: "The New England Journal of Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40106374/"
+  type: paper
+  lang: en
+  published: "2025-03-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: fda-tez
+  title: "TEZSPIRE（tezepelumab-ekko）仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:TEZSPIRE&limit=1"
+  type: regulator
+  lang: en
+  published: "2025-10-17"
+  accessed: "2026-12-25"
+- key: nhi-oma
+  title: "藥品給付規定 6.2.6 Omalizumab（健保署 2026-11-23 版）"
+  publisher: "中央健康保險署條文（成大醫院血液科網站逐字轉載）"
+  url: "https://nhi.hematology.tw/d/6.2.6"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: nhi-tez
+  title: "藥品給付規定 6.2.10 Tezepelumab（健保署 2026-11-23 版）"
+  publisher: "中央健康保險署條文（成大醫院血液科網站逐字轉載）"
+  url: "https://nhi.hematology.tw/d/6.2.10"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-25
+  checkedBy: disease-checker-z
+  checkedOn: "2026-12-25"
+  notes: "逐句核對來源；三篇有勘誤的論文另用 FDA 仿單、試驗登錄與同團隊 2026 年論文比對，引用數字不受影響；補健保條文來源與抗生素副作用"

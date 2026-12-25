@@ -1,0 +1,178 @@
+kind: disease
+nameZh: 聲帶結節與息肉
+nameEn: Vocal fold nodules and polyps
+aliases: [聲帶長繭, 喉結節, 聲音沙啞, 嗓音障礙]
+group: ear-nose-throat
+depth: short
+codes:
+  icd10: [J38.1, J38.2]
+spot: m-head-throat
+picture: mouth-throat
+oneLiner: "用嗓過度，聲帶長出良性的小繭或小肉，聲音變沙啞"
+summary: "聲帶結節像長在聲帶上的繭，息肉則像一顆小肉球，兩種都不是癌症。常見的原因是說話太多、太大聲，老師、歌手和常大叫的人比較容易得。結節通常先靠聲音訓練，不急著開刀；息肉比較常需要手術或打針。沙啞超過三週還沒好，要請耳鼻喉科看聲帶，因為喉癌也會讓聲音沙啞。"
+mechanism:
+  text: "聲帶是喉嚨裡兩片會震動的組織，說話時快速互相碰撞。用力過度時，碰撞的地方反覆摩擦，就像鞋子太緊磨出繭。聲帶多了一塊東西，閉不緊、震動不順，聲音就變得沙啞或漏氣。"
+  src: [nidcd]
+types:
+- name: "聲帶結節"
+  nameEn: Vocal nodules
+  text: "兩邊聲帶對稱各長一顆，像繭，又叫「歌手結節」。"
+  src: [nidcd]
+- name: "聲帶息肉"
+  nameEn: Vocal polyp
+  text: "通常只長在一邊，有些裡面有出血。"
+  src: [nidcd, blue]
+causes:
+- text: "說話太多、大叫、一直清喉嚨和抽菸，都會傷聲帶。胃酸逆流到喉嚨也會刺激聲帶，讓聲音沙啞。"
+  src: [mlp, nidcd]
+- text: "職業有影響。台灣健保資料顯示，35 歲以下新進的私立學校老師，得到嗓音疾病的風險是對照者的 1.58 倍，教中小學的比教大學的更高。"
+  src: [tw-teacher]
+signs:
+- text: "聲音沙啞、粗糙、有氣音，高音上不去，說話變得費力，喉嚨常覺得刺、痠或緊繃。"
+  src: [nidcd, mlp]
+- text: "沙啞超過三週，或合併咳血、吞嚥困難、脖子有腫塊、呼吸困難，要去看醫師，確認不是喉癌等其他病。"
+  src: [nidcd]
+detection:
+- text: "耳鼻喉科醫師用細細的內視鏡看聲帶，有時加做發聲氣流等檢查。美國指引建議，沙啞四週沒好就要看聲帶；如果懷疑有嚴重原因，不必等。"
+  src: [nidcd, aao]
+numbers:
+- label: "台灣成人有嗓音疾病的比例"
+  value: "約 3.6%"
+  asOf: "2014"
+  src: tw-epi
+  basis: study
+  note: "健保就醫資料，包含感染引起的沙啞，不只結節和息肉；沒去看病的人沒有算到"
+care:
+- when: "聲帶結節"
+  text: "先做聲音訓練，調整用嗓習慣。2025 年一項回溯研究裡，48 名先做訓練的成人有 41 人改善；沒有改善的再考慮手術。"
+  src: [nodule-vt]
+- when: "聲帶息肉"
+  text: "小的息肉可以先讓聲帶休息和訓練，較大或沒改善的用手術處理。開刀後繼續做聲音訓練，恢復得比較好，但各研究的品質不一。"
+  src: [polyp-vha, postop-vt]
+treatments:
+- kind: supportive
+  title: "聲音訓練"
+  text: "語言治療師教病人用比較不費力的方式發聲，並減少大叫、清喉嚨等習慣。美國指引強烈建議用在適合的病人，但開始前要先看過聲帶。"
+  src: [aao, nidcd]
+- kind: surgery
+  title: "喉部顯微手術"
+  text: "把息肉或結節切掉，用在保守治療沒有效的人。手術後仍要改變用嗓習慣，否則可能復發。考科藍 2012 年想比較手術和不開刀對結節的效果，找不到任何合格的隨機試驗。"
+  src: [nidcd, aao, coch-nod, nodule-vt]
+- kind: drug
+  title: "聲帶類固醇注射"
+  text: "把類固醇打進聲帶病灶消炎，第一線治療不適合時可以考慮。台北一家醫學中心有 189 人接受注射，約 75% 一開始有改善；算上復發和再治療，兩年後仍有效的約一半。這項研究沒有對照組。"
+  src: [tw-vfsi]
+research:
+- title: "門診藍光雷射加類固醇"
+  stage: clinical
+  text: "在門診就能做：用藍光雷射照息肉，再打類固醇。2026 年發表的小型研究有 29 名病人：出血型息肉 21 人，95% 完全消失；沒有出血的 8 人，62.5% 完全消失。人數少，也沒有和手術比較，還不能說哪一種好。"
+  src: [blue]
+trials:
+  cond: "Vocal Fold Polyp OR Vocal Fold Nodules"
+related: [laryngeal-cancer, gerd, thyroid-nodule, allergic-rhinitis]
+glossary: [control-group, randomization]
+sources:
+- key: nidcd
+  title: "Hoarseness"
+  publisher: "美國國家耳聾與溝通障礙研究所（NIDCD）"
+  url: "https://www.nidcd.nih.gov/health/hoarseness"
+  type: government
+  lang: en
+  published: "2017-03-06"
+  accessed: "2026-12-25"
+- key: mlp
+  title: "Voice Disorders"
+  publisher: "美國國家醫學圖書館（MedlinePlus）"
+  url: "https://medlineplus.gov/voicedisorders.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: aao
+  title: "Clinical Practice Guideline: Hoarseness (Dysphonia) (Update) Executive Summary"
+  publisher: "Otolaryngology–Head and Neck Surgery"
+  url: "https://pubmed.ncbi.nlm.nih.gov/29494316/"
+  type: paper
+  lang: en
+  published: "2018-03-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-teacher
+  title: "Incidence of Voice Disorders among Private School Teachers in Taiwan: A Nationwide Longitudinal Study"
+  publisher: "International Journal of Environmental Research and Public Health"
+  url: "https://pubmed.ncbi.nlm.nih.gov/35162161/"
+  type: paper
+  lang: en
+  published: "2022-01-20"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-epi
+  title: "The Epidemiology of Benign Voice Disorders in Taiwan: A Nationwide Population-Based Study"
+  publisher: "Annals of Otology, Rhinology & Laryngology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/30734582/"
+  type: paper
+  lang: en
+  published: "2019-02-08"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nodule-vt
+  title: "Predictors of poor response to voice therapy in adult vocal fold nodules: a retrospective cohort study"
+  publisher: "European Archives of Oto-Rhino-Laryngology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41430451/"
+  type: paper
+  lang: en
+  published: "2025-12-22"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: polyp-vha
+  title: "Effectiveness of Vocal Hygiene Advice in Managing Hemorrhagic Vocal Fold Polyps of Varying Sizes"
+  publisher: "Journal of Voice"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40883143/"
+  type: paper
+  lang: en
+  published: "2025-08-28"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: postop-vt
+  title: "Results of postoperative voice therapy for vocal cord polyps: systematic review and meta-analysis"
+  publisher: "European Archives of Oto-Rhino-Laryngology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41680504/"
+  type: paper
+  lang: en
+  published: "2026-02-12"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: coch-nod
+  title: "Surgical versus non-surgical interventions for vocal cord nodules"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/22696326/"
+  type: paper
+  lang: en
+  published: "2012-06-13"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-vfsi
+  title: "Long-term Surveillance Following Intralesional Steroid Injection for Benign Vocal Fold Lesions"
+  publisher: "JAMA Otolaryngology–Head & Neck Surgery"
+  url: "https://pubmed.ncbi.nlm.nih.gov/28334309/"
+  type: paper
+  lang: en
+  published: "2017-06-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: blue
+  title: "Office-Based Blue Laser Therapy and Steroid Injection of Hemorrhagic and Nonhemorrhagic Vocal Fold Polyp"
+  publisher: "The Laryngoscope"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42265571/"
+  type: paper
+  lang: en
+  published: "2026-06-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-25
+  checkedBy: disease-checker-z
+  checkedOn: "2026-12-25"
+  notes: "逐句核對來源；喉嚨症狀照原文改寫，補老師研究的對象與藍光雷射各組人數；指引的勘誤只改作者單位，不影響內容"

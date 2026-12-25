@@ -1,0 +1,196 @@
+kind: disease
+nameZh: 中耳炎
+nameEn: Otitis media
+aliases: [急性中耳炎, 中耳積水, 積液性中耳炎, 慢性化膿性中耳炎]
+group: ear-nose-throat
+depth: short
+codes:
+  icd10: [H65, H66]
+oneLiner: "耳膜後面發炎或積水，幼兒感冒後特別容易得到"
+summary: "中耳炎是耳膜後面的空間發炎，常跟在感冒之後。幼兒的耳咽管又細又平，積水不容易排出去，所以特別常見。多數急性中耳炎幾天內會好，不一定要馬上用抗生素。比較要留意的是積水一直不退，孩子聽不清楚，影響說話和學習。"
+mechanism:
+  text: "耳咽管連接喉嚨後方和中耳，負責通氣、排水。感冒讓它腫起來或塞住，液體就積在耳膜後面，細菌或病毒在裡面繁殖。"
+  src: [nidcd]
+types:
+- name: "急性中耳炎"
+  nameEn: Acute otitis media
+  text: "中耳感染、紅腫又有積水，會耳朵痛，常合併發燒。最常見。"
+  src: [nidcd]
+- name: "中耳積水（積液性中耳炎）"
+  nameEn: Otitis media with effusion
+  text: "感染過了，水還留在耳膜後面。可能沒有明顯症狀，或只是聽不清楚、有點耳朵痛，通常 3 個月內會自己消失。"
+  src: [nidcd, nhs-glue]
+- name: "慢性化膿性中耳炎"
+  nameEn: Chronic suppurative otitis media
+  text: "耳膜破了洞，長期流出分泌物，聽力變差。"
+  src: [coch-csom]
+causes:
+- text: "多半由感冒、流感等病毒感染開始，細菌再跟著跑進中耳。吸到二手菸、躺著喝奶瓶、常接觸生病的孩子，都會增加機會。"
+  src: [nhs-om, nidcd]
+signs:
+- text: "耳朵痛、發燒、聽不清楚，有時流出分泌物。還不會說話的孩子可能一直拉耳朵、哭鬧、睡不好。"
+  src: [nidcd, nhs-om]
+- text: "中耳積水的孩子可能常要人再說一次、電視開很大聲、容易分心。拖太久會影響說話和學校的學習。"
+  src: [nhs-glue]
+detection:
+- text: "醫師用耳鏡看耳膜：又紅又鼓，代表感染；吹一點空氣進去，耳膜動得不靈活，代表後面有積水。積水超過 3 個月，要檢查聽力。"
+  src: [nidcd, nhs-glue]
+numbers:
+- label: "3 歲前至少得過一次中耳炎的孩子"
+  value: "每 6 人有 5 人"
+  asOf: "2022-03"
+  src: nidcd
+  basis: official
+  note: "美國的數字，日期是網頁更新日，不是台灣資料"
+care:
+- when: "急性，症狀不嚴重"
+  text: "先止痛，觀察兩三天，沒有好轉再開始用抗生素。痛得厲害或發燒的孩子，醫師可能不等就先用。發燒的孩子用阿斯匹靈有雷氏症候群的風險，除非醫師指示，不該使用。"
+  src: [nidcd]
+- when: "積水不退"
+  text: "先觀察 3 個月，多數會自己好。仍影響聽力時，考慮通氣管或暫時戴助聽器。成人的中耳炎、聽力變差，也是鼻咽癌可能的表現之一。"
+  src: [nhs-glue, pdq-npc]
+treatments:
+- kind: drug
+  title: "抗生素"
+  text: "考科藍整理 13 項試驗、3,401 名兒童：和安慰劑比，第一天的疼痛沒有差別，第二、三天每 20 個孩子有 1 個因此不痛；但每 14 個就有 1 個多出嘔吐、腹瀉或疹子。"
+  src: [coch-abx]
+- kind: surgery
+  title: "通氣管"
+  text: "在耳膜上放一支小管子，讓積水排出、空氣進去，通常 6 到 12 個月自己掉出來。短期內聽力和積水可能稍有改善，更久以後還有沒有差別並不清楚。"
+  src: [nhs-glue, coch-tube]
+- kind: drug
+  title: "抗生素耳滴劑"
+  text: "慢性化膿性中耳炎最常用的治療，直接在耳朵裡殺菌，有時會搭配清潔耳道。比起安慰劑看來有幫助，但證據等級很低。"
+  src: [coch-csom]
+- kind: vaccine
+  title: "肺炎鏈球菌與流感疫苗"
+  text: "肺炎鏈球菌是常見的病菌之一。早期的 7 價疫苗讓一般嬰兒的中耳炎少約 6%，幫助不大。台灣幼兒公費接種的是 13 價疫苗，主要目的是預防重症。"
+  src: [coch-pcv, cdc-ipd]
+taiwan:
+- text: "台灣從 2004 年起提供幼兒公費流感疫苗。健保資料顯示，之後 2 歲以下的孩子因中耳炎看診的次數明顯減少；沒有公費疫苗的較大孩子則沒有減少。"
+  src: [tw-flu]
+research:
+- title: "先觀察，還是馬上用抗生素"
+  stage: practice
+  text: "澳洲 2026 年的試驗把 263 名原住民兒童隨機分成兩組。第 7 天好轉的，觀察組 53.8%，馬上用藥組 60.2%，差距還不能證明觀察一樣好。觀察組較少腹瀉，但比較多人仍要吃止痛藥。"
+  src: [watch]
+- title: "鼻噴類固醇能不能消積水"
+  stage: clinical
+  text: "2026 年 12 月發表的單一醫院試驗，分析 110 名積水兒童，3 個月後噴藥組的聽力比只觀察的好 5.6 分貝。但試驗沒有安慰劑，作者也說，要更嚴謹的研究才能改變做法。"
+  src: [ins-2026]
+trials:
+  cond: "Otitis Media"
+related: [hearing-loss, pneumococcal-disease, influenza, allergic-rhinitis, tonsillitis, nasopharyngeal-cancer]
+glossary: [placebo, vaccine, randomization]
+sources:
+- key: nidcd
+  title: "Ear Infections in Children"
+  publisher: "美國國家耳聾與溝通障礙研究所（NIDCD）"
+  url: "https://www.nidcd.nih.gov/health/ear-infections-children"
+  type: government
+  lang: en
+  published: "2022-03-16"
+  accessed: "2026-12-25"
+- key: nhs-om
+  title: "Ear infections"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/ear-infections/"
+  type: government
+  lang: en
+  published: "2025-01-16"
+  accessed: "2026-12-25"
+- key: nhs-glue
+  title: "Glue ear"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/glue-ear/"
+  type: government
+  lang: en
+  published: "2023-06-05"
+  accessed: "2026-12-25"
+- key: coch-abx
+  title: "Antibiotics for acute otitis media in children"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37965923/"
+  type: paper
+  lang: en
+  published: "2023-11-15"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: coch-tube
+  title: "Ventilation tubes (grommets) for otitis media with effusion (OME) in children"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37965944/"
+  type: paper
+  lang: en
+  published: "2023-11-15"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: coch-csom
+  title: "Topical antibiotics for chronic suppurative otitis media"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40484407/"
+  type: paper
+  lang: en
+  published: "2025-06-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: coch-pcv
+  title: "Pneumococcal conjugate vaccines for preventing acute otitis media in children"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/33231293/"
+  type: paper
+  lang: en
+  published: "2020-11-24"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: pdq-npc
+  title: "Nasopharyngeal Carcinoma Treatment (PDQ) – Health Professional Version"
+  publisher: "美國國家癌症研究所（NCI）"
+  url: "https://www.cancer.gov/types/head-and-neck/hp/adult/nasopharyngeal-treatment-pdq"
+  type: government
+  lang: en
+  published: "2025-05-14"
+  accessed: "2026-12-25"
+- key: cdc-ipd
+  title: "長者公費肺炎鏈球菌疫苗政策奏效 今年個案數和死亡雙創新低 「世界肺炎日」籲6成未接種長者儘速接種"
+  publisher: "衛生福利部疾病管制署"
+  url: "https://www.cdc.gov.tw/Bulletin/Detail/WbcJELHHghLEXDcmoH9ixQ?typeid=9"
+  type: government
+  lang: zh-TW
+  published: "2026-11-10"
+  accessed: "2026-12-25"
+- key: tw-flu
+  title: "Impact of influenza vaccine on childhood otitis media in Taiwan: A population-based study"
+  publisher: "PLoS One"
+  url: "https://pubmed.ncbi.nlm.nih.gov/29304178/"
+  type: paper
+  lang: en
+  published: "2018-01-05"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: watch
+  title: "Watchful Waiting Compared With Immediate Antibiotics for Urban Aboriginal and Torres Strait Islander Children With Uncomplicated Acute Otitis Media (WATCH): A Non-Inferiority Randomised Controlled Trial"
+  publisher: "Medical Journal of Australia"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42592875/"
+  type: paper
+  lang: en
+  published: "2026-08-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ins-2026
+  title: "Topical intranasal steroids versus watchful waiting for otitis media with effusion in children: A randomized controlled trial assessing hearing outcomes"
+  publisher: "International Journal of Pediatric Otorhinolaryngology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/43160128/"
+  type: paper
+  lang: en
+  published: "2026-12-08"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-25
+  checkedBy: disease-checker-z
+  checkedOn: "2026-12-25"
+  notes: "逐句核對來源；改正抗生素使用時機、中耳積水的症狀、通氣管與耳滴劑的證據強度"
