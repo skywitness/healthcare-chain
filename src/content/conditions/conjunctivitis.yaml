@@ -1,0 +1,166 @@
+kind: disease
+nameZh: 結膜炎
+nameEn: Conjunctivitis
+aliases: [紅眼症, 紅眼睛]
+group: eye
+depth: short
+codes:
+  icd10: [H10, B30]
+spot: m-head-eyes
+picture: eye-socket
+oneLiner: "眼白和眼皮內側的薄膜發炎，眼睛紅、癢、有分泌物"
+summary: "結膜是蓋在眼白和眼皮內側的透明薄膜，發炎時眼睛就會變紅。最常見的原因是病毒，其次是細菌，兩種都很容易傳給別人；過敏引起的則不會傳染。大多數 7 到 10 天會自己好，多數病毒型不需要抗生素。但很痛、視力變差、怕光，或是新生兒眼睛有分泌物，就要看醫師。"
+mechanism:
+  text: "病毒、細菌或過敏原碰到結膜，免疫反應讓血管擴張，眼白看起來就變紅，也會流淚、腫脹、產生分泌物。手碰到分泌物再揉眼睛，或共用毛巾、枕頭套，就可能傳給別人。"
+  src: [nei-pink, nei-pinkcause]
+types:
+- name: "病毒性"
+  text: "最常見，多半是腺病毒，常和感冒、喉嚨痛一起出現，傳染力強。"
+  src: [nei-pinkcause]
+- name: "細菌性"
+  text: "分泌物較濃，早上起來眼皮可能黏住。單純的感染多半 1 到 2 週會好。"
+  src: [jama-conj, nei-pinkcause]
+- name: "過敏性"
+  text: "由花粉、塵蟎、黴菌或動物皮屑引起，常常很癢，不會傳染。"
+  src: [nei-pinkcause, jama-conj]
+causes:
+- text: "接觸過紅眼症的病人、最近感冒、戴隱形眼鏡，都比較容易得。泳池的氯、化妝品和灰塵也會刺激結膜。"
+  src: [nei-pink, nei-pinkcause]
+- text: "新生兒可能在出生時感染媽媽產道裡的細菌，包括淋病和披衣菌，可能造成嚴重的健康問題。"
+  src: [nei-pinkbaby]
+signs:
+- text: "眼睛紅、癢或灼熱、流淚，有白色、黃色或綠色的分泌物，睡醒時眼皮結痂。"
+  src: [nei-pink]
+detection:
+- text: "醫師多半看症狀和眼睛的樣子就能判斷，必要時採分泌物檢驗。不同原因的症狀很像，單看外表有時分不出是病毒還是細菌。"
+  src: [nei-pink]
+numbers:
+- label: "細菌性結膜炎，不用抗生素也在 4 到 9 天內好的比例"
+  value: "55.5%"
+  asOf: "2023"
+  src: coch-abx
+  basis: study
+  note: "考科藍回顧中安慰劑組 735 人；用抗生素的是 68.2%。年份是發表年"
+care:
+- when: "輕微的病毒性或刺激性"
+  text: "冷敷、把分泌物擦乾淨，等它自己好。勤洗手，不共用毛巾和枕頭套；生病期間用過的眼妝和隱形眼鏡藥水要丟掉。"
+  src: [nei-pink]
+- when: "需要看醫師"
+  text: "眼睛很痛、很紅、怕光、視力模糊，幾天沒改善，或免疫力差的人，要給醫師看。新生兒要立刻就醫。"
+  src: [nei-pink, nei-pinkbaby]
+treatments:
+- kind: drug
+  title: "抗生素眼藥水"
+  text: "只對細菌有效，能好得快一點。考科藍的回顧收了 21 項試驗，其中 5 項、1,474 人可以比較症狀，好轉的機會比安慰劑多約 26%。淋病或披衣菌引起的，還需要全身性的抗生素。"
+  src: [coch-abx, jama-conj]
+- kind: drug
+  title: "抗過敏眼藥水"
+  text: "抗組織胺和肥大細胞穩定劑能止癢。台灣核准的成分有 olopatadine、ketotifen 和 cromoglicate。"
+  src: [jama-conj, tfda]
+taiwan:
+- text: "1971 年起，台灣發生過好幾次「急性出血性結膜炎」流行，由腸病毒 70 型和幾種腺病毒引起；1986 年夏天的大流行則是克沙奇病毒 A24 變異株。當時台北一家眼科診所的調查發現，最常把病帶回家的是學童。"
+  src: [tw-ahc]
+- text: "健保把 quinolone 類抗生素眼藥水限用在角膜潰瘍或嚴重角膜炎，其他眼病列為第二線，要附細菌敏感試驗。"
+  src: [nhi-quin]
+research:
+- title: "腺病毒結膜炎還沒有專用的藥"
+  stage: clinical
+  text: "2026 年一項試驗把 65 人分成四組，其中 15 人合併使用 1% 的眼用優碘、抗病毒藥 ganciclovir 和類固醇，第 7 天的異物感、疼痛和充血都比其他組輕；只點潤滑凝膠的對照組，角膜出現較多混濁點。人數很少，這也是醫師監督下的試驗，不是可以自己做的處理。另一項 132 人的優碘加類固醇試驗，因為確定是腺病毒的人太少，沒辦法評估主要結果。"
+  src: [pvp-26, pvp-19]
+trials:
+  cond: "Conjunctivitis"
+related: [allergic-rhinitis, keratitis, dry-eye, uveitis, gonorrhea-chlamydia, enterovirus, measles]
+glossary: [placebo, control-group]
+sources:
+- key: nei-pink
+  title: "Pink Eye"
+  publisher: "美國國家眼科研究所（NEI）"
+  url: "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/pink-eye"
+  type: government
+  lang: en
+  published: "2025-11-05"
+  accessed: "2026-12-25"
+- key: nei-pinkcause
+  title: "Causes of Pink Eye"
+  publisher: "美國國家眼科研究所（NEI）"
+  url: "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/pink-eye/causes-pink-eye"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: jama-conj
+  title: "Conjunctivitis: a systematic review of diagnosis and treatment"
+  publisher: "JAMA"
+  url: "https://pubmed.ncbi.nlm.nih.gov/24150468/"
+  type: paper
+  lang: en
+  published: "2013-10-23"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nei-pinkbaby
+  title: "Pink Eye in Newborns"
+  publisher: "美國國家眼科研究所（NEI）"
+  url: "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/pink-eye/pink-eye-newborns"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: coch-abx
+  title: "Antibiotics versus placebo for acute bacterial conjunctivitis"
+  publisher: "The Cochrane database of systematic reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/36912752/"
+  type: paper
+  lang: en
+  published: "2023-03-13"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+- key: tw-ahc
+  title: "Outbreak of acute hemorrhagic conjunctivitis due to coxsackie A24 variant--Taiwan"
+  publisher: "American journal of epidemiology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/2833097/"
+  type: paper
+  lang: en
+  published: "1988-04"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-quin
+  title: "藥品給付規定 14.4.1 Quinolone 類眼用製劑（健保署 2026-11-23 版）"
+  publisher: "中央健康保險署條文（事審救星逐字轉載）"
+  url: "https://nhi.hematology.tw/d/14.4.1"
+  type: law
+  lang: zh-TW
+  published: "2007-05-01"
+  accessed: "2026-12-25"
+- key: pvp-26
+  title: "A prospective, randomized study comparing different therapeutic modalities for acute adenoviral conjunctivitis"
+  publisher: "Indian journal of ophthalmology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42635492/"
+  type: paper
+  lang: en
+  published: "2026-08-24"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: pvp-19
+  title: "A randomized controlled trial of povidone-iodine/dexamethasone ophthalmic suspension for acute viral conjunctivitis"
+  publisher: "Clinical ophthalmology (Auckland, N.Z.)"
+  url: "https://pubmed.ncbi.nlm.nih.gov/30962674/"
+  type: paper
+  lang: en
+  published: "2019-03-21"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-21
+  checkedBy: disease-checker-u
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、健保條文與食藥署許可證；更正抗生素試驗的人數、1986 年流行的調查範圍，以及腺病毒試驗合併用藥組只有 15 人"

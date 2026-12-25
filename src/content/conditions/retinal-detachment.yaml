@@ -1,0 +1,181 @@
+kind: disease
+nameZh: 視網膜剝離
+nameEn: Retinal detachment
+aliases: [視網膜脫落]
+group: eye
+depth: short
+codes:
+  icd10: [H33]
+spot: m-head-eyes
+picture: eye-socket
+oneLiner: "視網膜從眼底掀起來，是要馬上處理的眼科急症"
+summary: "視網膜貼在眼球後壁，負責接收影像。它一旦掀起來，看到的畫面就會缺一塊；拖得越久，掀開的範圍越大，越可能永久失去視力。前兆是突然多了很多飛蚊、閃光，或視野被一片黑影遮住，這時要馬上去眼科或急診。早點處理效果很好，大約 9 成最後都能貼回去。台灣病人的平均年齡是 48 歲，每十人大約有一人是高度近視。"
+mechanism:
+  text: "眼球裡填滿果凍狀的玻璃體。年紀大了它會縮小，縮的時候可能把視網膜拉出一個破洞，液體從破洞鑽到後面，就把視網膜一片一片推開。"
+  src: [nei-rdtype]
+types:
+- name: "裂孔性"
+  text: "最常見，因為視網膜破了洞。原因有老化、眼睛受傷、開過眼睛的刀，以及近視。"
+  src: [nei-rdtype]
+- name: "牽引性"
+  text: "疤痕組織把視網膜拉開，最常見的原因是糖尿病視網膜病變。"
+  src: [nei-rdtype]
+- name: "滲出性"
+  text: "沒有破洞，是血管滲漏或眼底發炎腫脹，讓視網膜後面積了液體。黃斑部病變、眼內腫瘤或外傷都可能引起。"
+  src: [nei-rdtype]
+causes:
+- text: "近視越深風險越高。整理多項研究的分析顯示，600 度以上的人，發生的勝算約是沒有近視的人的 12.6 倍。"
+  src: [compl]
+- text: "自己或家人得過、眼睛受過重傷、開過白內障等手術，風險也比較高。台灣 50 歲以上的病人，約 18% 之前拿過水晶體。"
+  src: [nei-rd, tw-rrd]
+signs:
+- text: "突然出現很多飛蚊、一隻或兩隻眼睛看到閃光，或視野邊緣、中央出現像布幕的黑影。平常就有幾隻飛蚊是正常的，突然變多才要警覺。"
+  src: [nei-rd]
+detection:
+- text: "點散瞳藥水後檢查眼底，必要時加做超音波或光學同調斷層掃描（OCT），看視網膜的位置。"
+  src: [nei-rd]
+numbers:
+- label: "台灣每年新發生裂孔性視網膜剝離的比率"
+  value: "每 10 萬人約 16.4 人"
+  asOf: "2012"
+  src: tw-rrd
+  basis: study
+  note: "2000–2012 年健保資料，2,359 名病人；男性 18.9，女性 13.9。50 到 69 歲最多，女性在 20 多歲還有一個小高峰"
+care:
+- when: "只有破洞，還沒剝離"
+  text: "在診間用雷射或冷凍把破洞周圍封住，避免液體鑽進去。"
+  src: [nei-rd]
+- when: "已經剝離"
+  text: "通常需要在幾天內動手術貼回去。視力可能要幾週才開始改善，有些人需要再做一次手術。"
+  src: [nei-rd, nei-rdsx]
+treatments:
+- kind: surgery
+  title: "打氣泡固定"
+  text: "在眼睛裡打一個小氣泡，把視網膜頂回去，再用雷射或冷凍封住破洞。在診間就能做，但之後幾天要維持特定的頭部姿勢，氣泡消失前不能搭飛機。"
+  src: [nei-rdsx, nei-vitrectomy]
+- kind: surgery
+  title: "鞏膜扣壓術"
+  text: "在眼白外面綁一條有彈性的帶子，讓眼球壁往內靠近視網膜。帶子會一直留在裡面。"
+  src: [nei-rdsx]
+- kind: surgery
+  title: "玻璃體切除手術"
+  text: "拿掉大部分的玻璃體，修補破洞，再灌入氣體或矽油撐住視網膜。通常在醫院做。台灣從 1997 到 2005 年，第一次手術就選這種（包括合併鞏膜扣壓術）的比例從 47% 升到 61%。"
+  src: [nei-vitrectomy, tw-trend]
+research:
+- title: "打氣泡和玻璃體切除，哪個好"
+  stage: clinical
+  text: "PIVOT 試驗收 176 名條件合適的病人。1 年後，打氣泡的人平均多看 4.9 個字母，看東西也比較不變形；但一次就成功的比例較低（80.8% 對 93.2%），補做手術後兩組都接近 99%。後續追蹤了 123 名第一年內沒有再動手術的人，平均 5 年多，兩組都很少再剝離。"
+  src: [pivot, pivot-lt]
+- title: "要不要順便換掉水晶體"
+  stage: phase3
+  text: "玻璃體切除後常常還得再開白內障：前面的 PIVOT 試驗裡，還保有自己水晶體的人，一年內有 65% 開了。英國的 COMBAT 試驗預計收 276 人，比較一次做完和分開做，看 1 年後的視力，預計 2028 年 5 月完成。"
+  src: [ct-combat, pivot]
+genes:
+- symbol: COL2A1
+  text: "變化時會造成 Stickler 症候群，這種遺傳病的病人可能發生視網膜剝離。約八成病人是這個基因出問題。"
+  src: [mg-stickler]
+trials:
+  cond: "Retinal Detachment"
+related: [myopia, cataract, diabetic-retinopathy, floaters, macular-degeneration, uveitis]
+glossary: [control-group]
+sources:
+- key: nei-rdtype
+  title: "Types and Causes of Retinal Detachment"
+  publisher: "美國國家眼科研究所（NEI）"
+  url: "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/retinal-detachment/types-and-causes-retinal-detachment"
+  type: government
+  lang: en
+  published: "2024-12-06"
+  accessed: "2026-12-25"
+- key: compl
+  title: "The Complications of Myopia: A Review and Meta-Analysis"
+  publisher: "Investigative ophthalmology & visual science"
+  url: "https://pubmed.ncbi.nlm.nih.gov/32347918/"
+  type: paper
+  lang: en
+  published: "2020-04-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nei-rd
+  title: "Retinal Detachment"
+  publisher: "美國國家眼科研究所（NEI）"
+  url: "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/retinal-detachment"
+  type: government
+  lang: en
+  published: "2025-11-05"
+  accessed: "2026-12-25"
+- key: tw-rrd
+  title: "Epidemiology and clinical characteristics of rhegmatogenous retinal detachment in Taiwan"
+  publisher: "The British journal of ophthalmology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/26659711/"
+  type: paper
+  lang: en
+  published: "2015-12-11"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nei-rdsx
+  title: "Surgery for Retinal Detachment"
+  publisher: "美國國家眼科研究所（NEI）"
+  url: "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/retinal-detachment/surgery-retinal-detachment"
+  type: government
+  lang: en
+  published: "2024-12-06"
+  accessed: "2026-12-25"
+- key: nei-vitrectomy
+  title: "Vitrectomy"
+  publisher: "美國國家眼科研究所（NEI）"
+  url: "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/retinal-detachment/vitrectomy"
+  type: government
+  lang: en
+  published: "2024-12-06"
+  accessed: "2026-12-25"
+- key: tw-trend
+  title: "Trends and outcomes of treatment for primary rhegmatogenous retinal detachment: a 9-year nationwide population-based study"
+  publisher: "Eye (London, England)"
+  url: "https://pubmed.ncbi.nlm.nih.gov/18239675/"
+  type: paper
+  lang: en
+  published: "2008-02-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: pivot
+  title: "The Pneumatic Retinopexy versus Vitrectomy for the Management of Primary Rhegmatogenous Retinal Detachment Outcomes Randomized Trial (PIVOT)"
+  publisher: "Ophthalmology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/30468761/"
+  type: paper
+  lang: en
+  published: "2018-11-22"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: pivot-lt
+  title: "Long-Term Redetachment Rates of Pneumatic Retinopexy versus Pars Plana Vitrectomy in Retinal Detachment: A PIVOT Post Hoc Analysis"
+  publisher: "Ophthalmology. Retina"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39182651/"
+  type: paper
+  lang: en
+  published: "2024-08-23"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ct-combat
+  title: "視網膜剝離：單做玻璃體切除或同時換水晶體的試驗 COMBAT（NCT06997874）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT06997874"
+  type: registry
+  lang: en
+  published: "2026-10-27"
+  accessed: "2026-12-25"
+- key: mg-stickler
+  title: "Stickler syndrome"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/condition/stickler-syndrome/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-21
+  checkedBy: disease-checker-u
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源；補上長期追蹤的人數與條件、手術比例包含合併術式，以及玻璃體切除後常需再開白內障的數字"

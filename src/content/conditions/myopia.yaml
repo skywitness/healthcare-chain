@@ -1,0 +1,411 @@
+kind: disease
+nameZh: 近視
+nameEn: Myopia
+aliases: [高度近視, 屈光不正]
+group: eye
+depth: full
+codes:
+  icd10: [H52.1, H44.2]
+spot: m-head-eyes
+picture: eye-socket
+oneLiner: "眼球長得太長，遠處看不清楚，度數深了會傷眼底"
+summary: "近視不只是要戴眼鏡。近視多半是眼球前後長得太長，度數越深，將來視網膜剝離、黃斑部病變和青光眼的風險越高。台灣 2017 年的調查裡，小六已有七成近視，國三有 28% 超過 500 度。多到戶外能減少近視發生，已經近視的孩子則有藥水、特殊鏡片和隱形眼鏡可以讓度數加深得慢一點。"
+mechanism:
+  text: "看遠處時，光線要剛好落在視網膜上才清楚。近視的人眼球前後太長，焦點落在視網膜前面，遠的東西就模糊，近的還看得到。眼球在發育期一直在長，通常從 6 到 14 歲開始近視，一路加深到二十出頭。眼鏡只是把焦點移回視網膜上，眼球的長度沒有改變。"
+  src: [nei-myopia]
+types:
+- name: "近視前期"
+  nameEn: Pre-myopia
+  text: "還看得清楚，但遠視的存量已經比同年齡的孩子少，很可能快要近視。要點散瞳藥水驗光才看得出來。"
+  src: [hpa-13, hpa-3010]
+- name: "近視"
+  nameEn: Myopia
+  text: "台灣的調查以散瞳後 50 度以上算近視，通常在學齡期開始，一路加深到二十出頭。"
+  src: [hpa-106, nei-myopia]
+- name: "高度近視"
+  nameEn: High myopia
+  text: "台灣的調查以 500 度以上計算，國際上也有人用 600 度。一份國際回顧發現，600 度以上的人視網膜剝離的勝算約是沒有近視的人的 12.6 倍；度數較淺的人風險也會增加。"
+  src: [hpa-106, compl]
+causes:
+- text: "遺傳和環境都有影響。父母近視，孩子比較容易近視；一項 54 萬名歐洲血統者的研究找到數百個和屈光不正有關的基因位置，合起來也只解釋了大約兩成的遺傳影響。"
+  src: [nei-myopia, gwas]
+- text: "戶外時間少也有關。戶外活動多的孩子比較不容易近視，可能和光線有關，確切原因還在研究。"
+  src: [nei-myopia, wu18]
+- text: "長時間近距離用眼也是危險因子。國健署建議用眼 30 分鐘休息 10 分鐘，每天戶外活動 120 分鐘以上。"
+  src: [hpa-3010]
+- text: "越早近視，有越多年的時間加深，以後變成高度近視的機會就越高。"
+  src: [hpa-13]
+signs:
+- text: "看遠處模糊，要瞇眼才看得清楚，眼睛容易痠，有些人會頭痛。度數淺的時候，可能完全沒有感覺。"
+  src: [nei-myopia]
+detection:
+- text: "孩子的眼睛調節力很強，要先點散瞳藥水再驗光，度數才準。視力表看得清楚，不代表沒有近視或近視前期。"
+  src: [hpa-13]
+- text: "國健署建議從 3、4 歲開始，每年由眼科醫師檢查 1 到 2 次視力並散瞳驗光。"
+  src: [hpa-3010]
+- text: "國健署正在擴大幼兒園大班的公費試辦篩檢，115 學年度有 13 個縣市參加，預計服務 3 萬 5 千多名孩子。"
+  src: [hpa-13]
+numbers:
+- label: "台灣小六學生近視的比例"
+  value: "70.6%"
+  asOf: "2017"
+  src: hpa-106
+  basis: official
+  note: "106 年調查，散瞳後 50 度以上；小一 19.8%，國三 89.3%"
+- label: "台灣國三學生高度近視的比例"
+  value: "28.0%"
+  asOf: "2017"
+  src: hpa-106
+  basis: official
+  note: "500 度以上；高三 35.7%"
+- label: "大班幼兒近視的比例"
+  value: "9.5%"
+  asOf: "2026-06"
+  src: hpa-screen
+  basis: official
+  note: "7 縣市試辦篩檢 14,570 人；另有 48.5% 處於近視前期。不是全國抽樣"
+- label: "全球近視人口的預測"
+  value: "2050 年約 47.6 億人"
+  asOf: "2016"
+  src: world2050
+  basis: estimate
+  note: "占全球人口約一半，其中 9.4 億人高度近視；依 145 項研究推估"
+care:
+- when: "還沒近視"
+  text: "增加戶外時間。台灣 16 所小學、693 名小一學生的試驗中，鼓勵多到戶外的學校，孩子一年後度數平均變化 35 度，對照學校是 47 度，快速加深的風險也少了約一半。"
+  src: [wu18]
+- when: "兒童近視，度數還在增加"
+  text: "配合適的眼鏡看清楚，同時和醫師討論要不要加上控制度數的方法，例如低濃度阿托品、離焦鏡片、特殊的隱形眼鏡或角膜塑型片，並定期追蹤。"
+  src: [nei-myopia, cochrane-myopia]
+- when: "成人，度數已經穩定"
+  text: "戴眼鏡或隱形眼鏡就可以。想擺脫眼鏡的人，可以評估雷射或植入鏡片，但手術只改變焦點，沒有改變眼球的長度。"
+  src: [nei-myopia, nei-refsx]
+- when: "高度近視"
+  text: "視網膜剝離、黃斑部病變和青光眼的風險較高，要定期檢查眼底。眼前突然多了很多黑點或閃光，要馬上檢查。"
+  src: [compl, nei-rd]
+treatments:
+- kind: drug
+  title: "低濃度阿托品眼藥水"
+  text: "LAMP 試驗 438 名 4 到 12 歲兒童，1 年後濃度最高的一組加深 27 度，安慰劑組 81 度；副作用是怕光、看近比較吃力。美國另一項 187 人的試驗用 0.01%，兩年下來和安慰劑沒有差別。台灣的許可證只寫散瞳和睫狀肌麻痺，沒有寫近視控制。"
+  src: [lamp1, us001, ema-ryjunea, tfda-licences]
+- kind: device
+  title: "周邊離焦鏡片"
+  text: "鏡片周圍有許多小凸起，讓周邊的光線稍微失焦，減少眼球拉長的刺激。美國的試驗收 159 名兒童，兩年後加深 25 度，戴一般鏡片的加深 90 度，沒有嚴重的眼睛不良事件。台灣已核准好幾款。"
+  src: [hal-us, tfda-devices]
+- kind: device
+  title: "控制近視的隱形眼鏡"
+  text: "MiSight 日拋的試驗收 144 名 8 到 12 歲兒童，109 人完成 3 年，加深 51 度，一般日拋組 124 度。所有隱形眼鏡都有眼睛感染的風險。台灣有 16 張這類產品的有效許可證。"
+  src: [misight-3y, fda-stellest, tfda-devices]
+- kind: device
+  title: "角膜塑型片"
+  text: "晚上睡覺時戴的硬式透氣鏡片，暫時改變角膜的形狀，白天就能看清楚。考科藍回顧認為，戴一年眼軸比沒戴的少長 0.18 公釐，證據算中等。停戴以後，角膜和度數會回到原來的樣子。"
+  src: [cochrane-myopia, fda-orthok]
+- kind: surgery
+  title: "成人雷射手術"
+  text: "用雷射改變角膜的形狀，讓焦點落回視網膜，度數穩定的成人才適合。多數人不用再戴眼鏡。常見副作用是乾眼、光暈和眩光，通常幾個月內改善，少數人會長期存在。"
+  src: [nei-refsx]
+- kind: surgery
+  title: "植入式鏡片"
+  text: "在眼睛裡加放一片鏡片，不削角膜，多用在度數深的人。考科藍整理 3 項試驗、228 隻眼睛，600 度以上的人一年後和雷射相比，戴鏡視力變差的情形較少，但樣本小，也可能提早出現白內障。"
+  src: [coch-icl]
+taiwan:
+- text: "台灣 2010 年起推動「天天 120」，鼓勵學校下課到戶外。國小學生視力不良的比例，從 2012 年的 49.4% 降到 2015 年的 46.1%，扭轉了長年上升的趨勢。"
+  src: [t120]
+- text: "宜蘭從幼兒園開始推廣戶外活動，近視比例兩年內從 15.5% 降到 8.4%，疫情期間也維持在 8.5% 到 10.3%。"
+  src: [yilan]
+- text: "健保給付低濃度阿托品，限 18 歲以下。眼鏡依法不在健保給付範圍，要自己付錢。"
+  src: [nhi-atropine, nhi-act-51]
+research:
+- title: "停藥以後會不會反彈"
+  stage: phase3
+  text: "LAMP 試驗追蹤到第 8 年。第 6 年起，一組先降低濃度再停藥，一組用原本的濃度一年後直接停，3 年間度數分別加深 54 度和 78 度。年紀越小、度數越深的孩子，兩種停法差得越多。完成追蹤的只有 180 人，研究者也說，約 25 度的差距對孩子有多大意義還不清楚。"
+  src: [lamp8]
+- title: "歐盟核准，美國還在猶豫"
+  stage: review
+  text: "0.01% 阿托品 Ryjunea 在 2025 年 6 月獲歐盟核准，用來減緩兒童近視加深。美國 FDA 同年 10 月決定不核准，認為臨床好處有限，也沒看到對眼軸長度有效果。公司提出異議，2026 年 10 月 30 日開了專家會議；截至 12 月 25 日，本站沒有查到最後決定。"
+  src: [ema-ryjunea, healio-syd]
+- title: "還沒近視就先點藥"
+  stage: phase3
+  text: "LAMP2 試驗收 474 名 4 到 9 歲、還沒近視的香港兒童。兩年後變成近視的，點 0.05% 的有 28.4%，點 0.01% 的 45.9%，安慰劑組 53.0%，只有較高的濃度有差別。這是真的預防，還是只把近視往後延，以及長期是否安全，都還要再研究。"
+  src: [lamp2]
+- title: "紅光照射：視網膜可能受影響"
+  stage: clinical
+  text: "反覆用低強度紅光照眼睛，可能減慢度數加深，但證據的可信度很低。2025 年的研究用高解析影像比較 99 名兒童，照過紅光的孩子，視網膜中央的感光細胞密度比較低，異常訊號也比較多，其中一人的眼底異常在停用後恢復。長期安全還不清楚。"
+  src: [cochrane-myopia, red-cone]
+- title: "阿托品用很久，安全嗎"
+  stage: clinical
+  text: "台灣 121 萬名兒童的健保資料裡，約一半有近視。近視的孩子不論有沒有用阿托品，白內障、青光眼和黃斑部病變的發生率都是每萬人年 1.54 件。累積用藥超過 3 年的人風險看起來較高，但只看高度近視的孩子時就沒有這個差別。這是觀察資料，不能證明因果。"
+  src: [tw-atro]
+trials:
+  cond: "Myopia"
+companies: [hoya, visco-vision, st-shine, pegavision, vizionfocus, johnson-johnson, universal-vision]
+related: [retinal-detachment, glaucoma, macular-degeneration, cataract, floaters, strabismus-amblyopia, dry-eye, keratitis]
+glossary: [placebo, control-group, randomization, complete-response-letter, advisory-committee, tfda, nhi-taiwan]
+sources:
+- key: nei-myopia
+  title: "Nearsightedness (Myopia)"
+  publisher: "美國國家眼科研究所（NEI）"
+  url: "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/nearsightedness-myopia"
+  type: government
+  lang: en
+  published: "2024-12-04"
+  accessed: "2026-12-25"
+- key: hpa-13
+  title: "國民健康署擴大學齡前視力篩檢至13縣市 預計提供3.5萬名大班學童篩檢服務"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.mohw.gov.tw/cp-2704-88628-1.html"
+  type: government
+  lang: zh-TW
+  published: "2026-11-30"
+  accessed: "2026-12-25"
+- key: hpa-3010
+  title: "兒童護眼運動 國健署推動3010120 幫助孩子從小存好視力"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4576&pid=15851"
+  type: government
+  lang: zh-TW
+  published: "2022-07-08"
+  accessed: "2026-12-25"
+- key: hpa-106
+  title: "視力保健（106 年兒童青少年視力監測調查）"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=45"
+  type: government
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: compl
+  title: "The Complications of Myopia: A Review and Meta-Analysis"
+  publisher: "Investigative ophthalmology & visual science"
+  url: "https://pubmed.ncbi.nlm.nih.gov/32347918/"
+  type: paper
+  lang: en
+  published: "2020-04-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: gwas
+  title: "Meta-analysis of 542,934 subjects of European ancestry identifies new genes and mechanisms predisposing to refractive error and myopia"
+  publisher: "Nature genetics"
+  url: "https://pubmed.ncbi.nlm.nih.gov/32231278/"
+  type: paper
+  lang: en
+  published: "2020-03-30"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: wu18
+  title: "Myopia Prevention and Outdoor Light Intensity in a School-Based Cluster Randomized Trial"
+  publisher: "Ophthalmology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/29371008/"
+  type: paper
+  lang: en
+  published: "2018-01-19"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: hpa-screen
+  title: "近視防治向下扎根　醫師入園守護幼兒視力"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.mohw.gov.tw/cp-16-86998-1.html"
+  type: government
+  lang: zh-TW
+  published: "2026-06-25"
+  accessed: "2026-12-25"
+- key: world2050
+  title: "Global Prevalence of Myopia and High Myopia and Temporal Trends from 2000 through 2050"
+  publisher: "Ophthalmology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/26875007/"
+  type: paper
+  lang: en
+  published: "2016-02-11"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: cochrane-myopia
+  title: "Interventions for myopia control in children: a living systematic review and network meta-analysis"
+  publisher: "Cochrane Database of Systematic Reviews（Europe PMC 摘要）"
+  url: "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39945354&format=json&resultType=core"
+  type: paper
+  lang: en
+  published: "2025-02-13"
+  accessed: "2026-12-25"
+- key: nei-refsx
+  title: "Surgery for Refractive Errors"
+  publisher: "美國國家眼科研究所（NEI）"
+  url: "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/refractive-errors/surgery-refractive-errors"
+  type: government
+  lang: en
+  published: "2024-12-06"
+  accessed: "2026-12-25"
+- key: nei-rd
+  title: "Retinal Detachment"
+  publisher: "美國國家眼科研究所（NEI）"
+  url: "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/retinal-detachment"
+  type: government
+  lang: en
+  published: "2025-11-05"
+  accessed: "2026-12-25"
+- key: lamp1
+  title: "Low-Concentration Atropine for Myopia Progression (LAMP) Study: A Randomized, Double-Blinded, Placebo-Controlled Trial"
+  publisher: "Ophthalmology（Europe PMC 摘要）"
+  url: "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30514630&format=json&resultType=core"
+  type: paper
+  lang: en
+  published: "2018-07-06"
+  accessed: "2026-12-25"
+- key: us001
+  title: "Low-Dose 0.01% Atropine Eye Drops vs Placebo for Myopia Control: A Randomized Clinical Trial"
+  publisher: "JAMA ophthalmology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37440213/"
+  type: paper
+  lang: en
+  published: "2023-08-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ema-ryjunea
+  title: "Ryjunea（atropine sulfate）：EPAR"
+  publisher: "歐洲藥品管理局（EMA）"
+  url: "https://www.ema.europa.eu/en/medicines/human/EPAR/ryjunea"
+  type: regulator
+  lang: en
+  published: "2025-06-02"
+  accessed: "2026-12-25"
+- key: tfda-licences
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+- key: hal-us
+  title: "Spectacle Lenses With Highly Aspherical Lenslets for Myopia Control: A Randomized Clinical Trial"
+  publisher: "JAMA ophthalmology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42623028/"
+  type: paper
+  lang: en
+  published: "2026-10-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda-devices
+  title: "醫療器材許可證資料集"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.fda.gov.tw/data/opendata/export/68/csv"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12-17"
+  accessed: "2026-12-25"
+  note: "依品名查未註銷且未過期的許可證。"
+- key: misight-3y
+  title: "A 3-year Randomized Clinical Trial of MiSight Lenses for Myopia Control"
+  publisher: "Optometry and Vision Science（Europe PMC 摘要）"
+  url: "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31343513&format=json&resultType=core"
+  type: paper
+  lang: en
+  published: "2019-08-01"
+  accessed: "2026-12-25"
+- key: fda-stellest
+  title: "FDA Authorizes Marketing of First Eyeglass Lenses to Slow Progression of Pediatric Myopia"
+  publisher: "美國 FDA"
+  url: "https://www.fda.gov/news-events/press-announcements/fda-authorizes-marketing-first-eyeglass-lenses-slow-progression-pediatric-myopia"
+  type: regulator
+  lang: en
+  published: "2025-09-25"
+  accessed: "2026-12-25"
+- key: fda-orthok
+  title: "Types of Contact Lenses"
+  publisher: "美國 FDA"
+  url: "https://www.fda.gov/medical-devices/contact-lenses/types-contact-lenses"
+  type: regulator
+  lang: en
+  accessed: "2026-12-25"
+- key: coch-icl
+  title: "Excimer laser refractive surgery versus phakic intraocular lenses for the correction of moderate to high myopia"
+  publisher: "The Cochrane database of systematic reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/24937100/"
+  type: paper
+  lang: en
+  published: "2014-06-17"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: t120
+  title: "Increased Time Outdoors Is Followed by Reversal of the Long-Term Trend to Reduced Visual Acuity in Taiwan Primary School Students"
+  publisher: "Ophthalmology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/32197911/"
+  type: paper
+  lang: en
+  published: "2020-02-08"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: yilan
+  title: "Prevalence Trend of Myopia after Promoting Eye Care in Preschoolers: A Serial Survey in Taiwan before and during the Coronavirus Disease 2019 Pandemic"
+  publisher: "Ophthalmology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/34425129/"
+  type: paper
+  lang: en
+  published: "2021-08-21"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-atropine
+  title: "藥品給付規定 14.9.6 Atropine sulfate 眼用製劑"
+  publisher: "中央健康保險署條文（事審救星逐字轉載）"
+  url: "https://nhi.hematology.tw/d/14.9.6"
+  type: law
+  lang: zh-TW
+  published: "2026-08-01"
+  accessed: "2026-12-25"
+- key: nhi-act-51
+  title: "全民健康保險法第 51 條"
+  publisher: "全國法規資料庫"
+  url: "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0060001&flno=51"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: lamp8
+  title: "Discontinuation Approach and Follow-Up of Low-Concentration Atropine for Myopia Progression: Eight-Year Results of the LAMP Randomized Clinical Trial"
+  publisher: "JAMA ophthalmology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41885837/"
+  type: paper
+  lang: en
+  published: "2026-05-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: healio-syd
+  title: "FDA committee considers SYD-101 for pediatric myopia"
+  publisher: "Healio"
+  url: "https://www.healio.com/news/optometry/20261030/fda-committee-considers-syd101-for-pediatric-myopia"
+  type: news
+  lang: en
+  published: "2026-10-30"
+  accessed: "2026-12-25"
+- key: lamp2
+  title: "Effect of Low-Concentration Atropine Eyedrops vs Placebo on Myopia Incidence in Children: The LAMP2 Randomized Clinical Trial"
+  publisher: "JAMA"
+  url: "https://pubmed.ncbi.nlm.nih.gov/36786791/"
+  type: paper
+  lang: en
+  published: "2023-02-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: red-cone
+  title: "Cone Density Changes After Repeated Low-Level Red Light Treatment in Children With Myopia"
+  publisher: "JAMA ophthalmology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40272813/"
+  type: paper
+  lang: en
+  published: "2025-06-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-atro
+  title: "Ocular Risks of Topical Atropine Prescriptions Among Taiwanese Children"
+  publisher: "JAMA ophthalmology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40932733/"
+  type: paper
+  lang: en
+  published: "2025-10-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-21
+  checkedBy: disease-checker-u
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、國健署調查、健保條文與許可證；更正高度近視的度數定義、LAMP 停藥設計與紅光的證據強度，並補上戶外試驗的實際數字"

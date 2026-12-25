@@ -1,0 +1,396 @@
+kind: disease
+nameZh: 白內障
+nameEn: Cataract
+aliases: [老年性白內障, 後發性白內障]
+group: eye
+depth: full
+codes:
+  icd10: [H25, H26, H28, Q12.0]
+spot: m-head-eyes
+picture: eye-socket
+oneLiner: "眼睛裡的水晶體變混濁，看東西像隔著一片霧玻璃"
+summary: "水晶體是眼睛的鏡頭，年紀大了會慢慢變混濁，這就是白內障。台灣 2025 年有 136 萬多人因此就醫。它目前沒有藥水可以治，要去掉只能開刀，把混濁的水晶體換成人工的，大約 9 成的人術後看得更清楚。多數人不必趕著開，等它影響到閱讀、開車這些日常活動，再和醫師討論就可以。"
+mechanism:
+  text: "年輕時水晶體是透明的，光線可以順利穿過去。大約 40 歲起，裡面的蛋白質開始分解、結成小塊，擋住光線。混濁的範圍一年一年變大，看到的影像就越來越霧，顏色也變淡。"
+  src: [nei-cataract]
+types:
+- name: "老年性白內障"
+  nameEn: Age-related cataract
+  text: "最常見，是水晶體隨年紀自然變化的結果。抽菸、喝太多酒、糖尿病、家族史和使用類固醇會提高機會。"
+  src: [nei-cattype]
+- name: "外傷性白內障"
+  nameEn: Traumatic cataract
+  text: "眼睛受重傷後出現，可能很快發生，也可能隔了很多年才形成。"
+  src: [nei-cattype]
+- name: "放射線造成的白內障"
+  nameEn: Radiation cataract
+  text: "陽光裡的紫外線，或治療癌症的放射線，都可能傷到水晶體。"
+  src: [nei-cattype]
+- name: "先天性與兒童白內障"
+  nameEn: Congenital and pediatric cataract
+  text: "少見。有些和遺傳、先天性德國麻疹或唐氏症有關，很多找不到原因。混濁大到影響視力時要盡早處理，不然可能變成弱視。"
+  src: [nei-cattype, mlp-concat]
+- name: "後發性白內障"
+  nameEn: Posterior capsule opacification
+  text: "開完刀以後，包住人工水晶體的薄膜長出疤痕組織，視力又變霧。它不是白內障復發，用雷射就能處理。"
+  src: [nei-cattype, nei-catsx]
+causes:
+- text: "年紀是最大的原因。美國的統計是，80 歲以上的人約三分之二有白內障。"
+  src: [jama]
+- text: "糖尿病、抽菸、喝太多酒、使用類固醇，都會提高風險。台北石牌的長者追蹤 7 年，抽菸的人出現核心混濁的機會約是不抽菸的 2 倍。"
+  src: [nei-cataract, shihpai]
+- text: "眼睛受過傷、開過刀，上半身接受過放射線治療，或長年曬太陽，也比較容易發生。"
+  src: [nei-cataract]
+- text: "有家族史的人風險較高。一項跨族群的基因體研究找到 54 個和白內障有關的基因位置，其中 37 個以前不知道，可見遺傳的影響來自很多基因。"
+  src: [nei-cataract, gwas]
+signs:
+- text: "一開始通常沒有感覺。後來看東西變模糊、顏色變淡，晚上看不清楚，或覺得燈光刺眼、周圍有光圈。"
+  src: [nei-cataract]
+- text: "有些人是眼鏡度數一直在變，或一隻眼睛看出去有兩個影子。這些也可能是別的眼病，要靠檢查分辨。"
+  src: [nei-cataract]
+detection:
+- text: "眼科醫師點散瞳眼藥水，把瞳孔放大，再用裂隙燈（一種帶強光的顯微鏡）看水晶體。檢查不痛。"
+  src: [nei-cataract, mlp-cat]
+- text: "散瞳檢查也能順便看視網膜和視神經，找出其他讓視力變差的原因。美國國家眼科研究所建議，60 歲以上每 1 到 2 年做一次。"
+  src: [nei-cataract, mlp-cat]
+- text: "決定開刀後，要先量眼睛的大小和形狀，才能算出該放幾度的人工水晶體。"
+  src: [nei-catsx]
+numbers:
+- label: "台灣一年因白內障就醫的人數"
+  value: "136 萬 5,257 人"
+  asOf: "2025"
+  src: nhi-yearbook
+  basis: official
+  note: "診斷碼 H25、H26、H28，門診、急診與住院合計；看過診就算，不等於開刀人數。女性 80 萬 1,103 人。"
+- label: "台灣五年內植入的人工水晶體"
+  value: "119 萬 4,805 片"
+  asOf: "2020"
+  src: tw-iol
+  basis: study
+  note: "2016–2020 年健保資料"
+- label: "術後兩年內做後發性白內障雷射的比例"
+  value: "12.9%"
+  asOf: "2010"
+  src: tw-trend
+  basis: study
+  note: "台灣健保資料；2000 年是 23.3%。人工水晶體的邊緣設計是影響因素之一"
+- label: "全球需要開刀的人中，開完刀而且視力良好的比例"
+  value: "約 48%"
+  asOf: "2025"
+  src: ecsc
+  basis: estimate
+  note: "50 歲以上，模型估計；68 國調查中，最低的蒲隆地 2.1%，最高的卡達 77.7%"
+care:
+- when: "早期，還不影響生活"
+  text: "換新的眼鏡度數、把燈光調亮、戴防眩光的太陽眼鏡或用放大鏡，就能先應付。晚一點再開刀，通常不會傷害眼睛，也不會讓手術變難。"
+  src: [nei-cataract]
+- when: "影響閱讀、開車或看電視"
+  text: "這時就會考慮手術。有些人視力還可以，但混濁擋住視線，醫師看不到眼底，沒辦法追蹤糖尿病視網膜病變或黃斑部病變，也會建議先拿掉。"
+  src: [nei-catsx]
+- when: "兩隻眼睛都有"
+  text: "傳統上分兩次開，中間隔大約一個月。荷蘭的大型試驗顯示，條件合適的人同一天開兩眼，結果沒有比較差。"
+  src: [nei-catsx, bicat]
+- when: "嬰幼兒"
+  text: "混濁小、不影響視力的可以先追蹤。大到影響視力就要盡早治療，之後還要做視力復健，讓眼睛學會看。"
+  src: [nei-cattype, mlp-concat]
+treatments:
+- kind: surgery
+  title: "超音波乳化手術"
+  text: "目前的標準手術。點麻醉藥水後，從小切口把混濁的水晶體打碎吸出，再放進人工水晶體。人是醒著的，幾乎不痛，當天可以回家。可能的併發症有感染、出血、眼壓變化和視網膜剝離。"
+  src: [nei-catsx, flacs]
+- kind: device
+  title: "人工水晶體的選擇"
+  text: "單焦點只看清楚一個距離，看近通常還要戴眼鏡。多焦點比較可能不必戴眼鏡，但 20 項試驗的回顧發現，看到光暈的機會約是單焦點的 3.6 倍。介於中間的是加強型單焦點，中距離看得比較好，看遠和單焦點差不多。"
+  src: [mfiol, enhanced]
+- kind: surgery
+  title: "飛秒雷射輔助手術"
+  text: "用雷射代替部分手工步驟。考科藍整理 42 項試驗、5,831 人，發現和傳統超音波手術相比，視力只差視力表上 1 個字母，臨床上不重要，病人自己的感受也差不多。"
+  src: [flacs]
+- kind: surgery
+  title: "後發性白內障的雷射"
+  text: "用 YAG 雷射在變霧的薄膜上打開一個小洞，讓光線通過。過程很快也不痛，多數人幾天內視力就恢復。"
+  src: [nei-cattype]
+- kind: drug
+  title: "手術中的抗生素"
+  text: "眼內炎是眼球內部感染，會威脅視力。手術時直接在眼內給抗生素，發生率從 0.07% 降到 0.02%。"
+  src: [jama]
+- kind: drug
+  title: "術後消炎眼藥水"
+  text: "手術後眼睛會發炎，要用眼藥水控制。台灣 2026 年 6 月核准台新藥的倍可洛舒（clobetasol）。兩項試驗共 748 人，術後第 15 天完全不痛的有 88.5%，安慰劑組是 45.8%；副作用和安慰劑差不多，眼壓沒有明顯上升。"
+  src: [clob, tfda]
+taiwan:
+- text: "健保給付白內障手術的人工水晶體。2026 年 1 月的品項表上，一般款和多焦點、散光等特殊款，健保付的多半都是 2,744 點，特殊款超過的部分由病人自付。"
+  src: [nhi-device-list, nhi-act-45]
+- text: "自費加價的人越來越多。健保資料顯示，選特殊款的比例從 2016 年的 35.2% 升到 2020 年的 42.6%，年紀較輕、收入較高的人比較常選。"
+  src: [tw-iol]
+research:
+- title: "兩隻眼睛能不能同一天開"
+  stage: clinical
+  text: "荷蘭 10 家醫院把 865 人分成兩組，一組同一天開兩眼，一組分兩次。4 週後第二眼度數達標的是 97% 和 98%，沒有比較差，兩組都沒有人發生眼內炎，同一天開的整體花費還比較低。試驗只收預期手術順利、感染風險不高的人，結論不能套用在每個人身上。"
+  src: [bicat]
+- title: "開白內障和失智有沒有關係"
+  stage: clinical
+  text: "英國 30 萬人追蹤約 8 年，有白內障但沒開刀的人，失智風險比沒有白內障的人高約 21%；開過刀的人和沒有白內障的人沒有差別。2025 年的回顧也提到類似的關聯。這些是觀察資料，還分不出是不是開刀造成的，不能說開刀可以預防失智。"
+  src: [dementia, jama, mlp-cat]
+- title: "用眼藥水溶掉白內障，還做不到"
+  stage: lab
+  text: "羊毛固醇（lanosterol）曾被報導能讓水晶體變回透明。2019 年另一組人用大鼠和人的水晶體重做，沒有成功。中國一家公司的眼藥水 ZOC2017217 正在美國做小型二期試驗，原本打算收 40 人，實際收了 8 人，預計 2027 年 2 月完成，還沒有結果。"
+  src: [lanosterol, ct-zoc]
+- title: "術後還要不要點抗生素"
+  stage: clinical
+  text: "2025 年的分析整理了 123 萬隻眼睛。手術時已經在眼內給過抗生素的人，術後再加點抗生素眼藥水，眼內炎的比例都是 0.04%，沒有差別。作者認為術後的抗生素眼藥水也許不必例行使用，還能減少細菌抗藥性。"
+  src: [dropab]
+- title: "世界各國的手術缺口"
+  stage: practice
+  text: "白內障是全球失明的第一大原因，手術又很符合成本效益，世界衛生組織的會員國因此訂下目標，2020 到 2030 年要把「開完刀而且看得清楚」的比例提高 30 個百分點。2026 年的估計是只會增加 8.4 個百分點，遠遠落後。"
+  src: [ecsc]
+genes:
+- symbol: CRYAA
+  text: "做出水晶體裡的 α 晶體蛋白，幫忙穩住其他蛋白質。這個基因出問題會造成先天性白內障。"
+  src: [g-cryaa]
+- symbol: GJA8
+  text: "做出水晶體細胞之間的通道。變化時可能造成好幾種型態的先天性白內障。"
+  src: [g-gja8]
+- symbol: PAX6
+  text: "指揮眼睛發育。變化時會造成先天性無虹膜症，多數病人也有白內障。"
+  src: [mg-aniridia]
+trials:
+  cond: "Cataract"
+companies: [formosa-pharma, universal-vision]
+related: [glaucoma, diabetic-retinopathy, macular-degeneration, myopia, retinal-detachment, strabismus-amblyopia, uveitis]
+glossary: [placebo, control-group, non-inferiority, nhi-taiwan, side-effect]
+sources:
+- key: nei-cataract
+  title: "Cataracts"
+  publisher: "美國國家眼科研究所（NEI）"
+  url: "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/cataracts"
+  type: government
+  lang: en
+  published: "2026-08-19"
+  accessed: "2026-12-25"
+- key: nei-cattype
+  title: "Types of Cataract"
+  publisher: "美國國家眼科研究所（NEI）"
+  url: "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/cataracts/types-cataract"
+  type: government
+  lang: en
+  published: "2025-08-06"
+  accessed: "2026-12-25"
+- key: mlp-concat
+  title: "Congenital cataract（Medical Encyclopedia）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/ency/article/001615.htm"
+  type: government
+  lang: en
+  published: "2025-07-24"
+  accessed: "2026-12-25"
+- key: nei-catsx
+  title: "Cataract Surgery"
+  publisher: "美國國家眼科研究所（NEI）"
+  url: "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/cataracts/cataract-surgery"
+  type: government
+  lang: en
+  published: "2024-12-05"
+  accessed: "2026-12-25"
+- key: jama
+  title: "Cataracts: A Review"
+  publisher: "JAMA"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40227658/"
+  type: paper
+  lang: en
+  published: "2025-06-17"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: shihpai
+  title: "Seven-year incidence of age-related cataracts among an elderly Chinese population in Shihpai, Taiwan: The Shihpai Eye Study"
+  publisher: "Investigative ophthalmology & visual science"
+  url: "https://pubmed.ncbi.nlm.nih.gov/23982837/"
+  type: paper
+  lang: en
+  published: "2013-09-27"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: gwas
+  title: "A large multiethnic GWAS meta-analysis of cataract identifies new risk loci and sex-specific effects"
+  publisher: "Nature communications"
+  url: "https://pubmed.ncbi.nlm.nih.gov/34127677/"
+  type: paper
+  lang: en
+  published: "2021-06-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mlp-cat
+  title: "Cataract（Medical Encyclopedia）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/ency/article/001001.htm"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nhi-yearbook
+  title: "114 年度全民健康保險醫療統計年報（門、住診合計人數與醫療費用統計，表 4、表 13）"
+  publisher: "衛生福利部統計處"
+  url: "https://www.mohw.gov.tw/dl-104065-aac9899b-82c8-4867-aa00-b61e749c302f.html"
+  type: government
+  lang: zh-TW
+  published: "2026-12-18"
+  accessed: "2026-12-25"
+  note: "ZIP 檔。診斷碼 H00–H59（眼與附器疾病）、H25–H26 與 H28（白內障）、H40–H42（青光眼）"
+- key: tw-iol
+  title: "Premium intraocular lens adoption: Insights from a national health insurance analysis"
+  publisher: "Journal of the Formosan Medical Association = Taiwan yi zhi"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39117548/"
+  type: paper
+  lang: en
+  published: "2024-08-07"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-trend
+  title: "Time trends in cataract surgery and after-cataract laser capsulotomy in Taiwan: A population-based retrospective cohort study"
+  publisher: "International journal of surgery (London, England)"
+  url: "https://pubmed.ncbi.nlm.nih.gov/27826052/"
+  type: paper
+  lang: en
+  published: "2016-11-05"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ecsc
+  title: "Effective cataract surgical coverage in adults aged 50 years and older: empirical estimates from population-based surveys in 68 countries and modelled estimates for 2000-30"
+  publisher: "The Lancet. Global health"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41687671/"
+  type: paper
+  lang: en
+  published: "2026-02-10"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: bicat
+  title: "Safety, effectiveness, and cost-effectiveness of immediate versus delayed sequential bilateral cataract surgery in the Netherlands (BICAT-NL study): a multicentre, non-inferiority, randomised controlled trial"
+  publisher: "Lancet (London, England)"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37201546/"
+  type: paper
+  lang: en
+  published: "2023-05-15"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: flacs
+  title: "Laser-assisted cataract surgery versus standard ultrasound phacoemulsification cataract surgery"
+  publisher: "The Cochrane database of systematic reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37369549/"
+  type: paper
+  lang: en
+  published: "2023-06-23"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mfiol
+  title: "Multifocal versus monofocal intraocular lenses after cataract extraction"
+  publisher: "The Cochrane database of systematic reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/27943250/"
+  type: paper
+  lang: en
+  published: "2016-12-12"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: enhanced
+  title: "Visual and patient-reported outcomes of an enhanced versus monofocal intraocular lenses in cataract surgery: a systematic review and meta-analysis"
+  publisher: "Eye (London, England)"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39893265/"
+  type: paper
+  lang: en
+  published: "2025-02-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: clob
+  title: "Clobetasol Propionate Ophthalmic Suspension to Treat Ocular Inflammation and Pain after Uncomplicated Cataract Surgery"
+  publisher: "Ophthalmology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42097332/"
+  type: paper
+  lang: en
+  published: "2026-05-05"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+- key: nhi-device-list
+  title: "全民健康保險特殊材料給付項目暨支付標準表（附件三，2026 年 1 月內容）"
+  publisher: "全國法規資料庫"
+  url: "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000423549&lan=C"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: nhi-act-45
+  title: "全民健康保險法第 45 條"
+  publisher: "全國法規資料庫"
+  url: "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0060001&flno=45"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: dementia
+  title: "Cataract, Cataract Surgery, and Risk of Incident Dementia: A Prospective Cohort Study of 300,823 Participants"
+  publisher: "Biological psychiatry"
+  url: "https://pubmed.ncbi.nlm.nih.gov/35940935/"
+  type: paper
+  lang: en
+  published: "2022-06-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: lanosterol
+  title: "Failure of Oxysterols Such as Lanosterol to Restore Lens Clarity from Cataracts"
+  publisher: "Scientific reports"
+  url: "https://pubmed.ncbi.nlm.nih.gov/31186457/"
+  type: paper
+  lang: en
+  published: "2019-06-11"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ct-zoc
+  title: "ZOC2017217 眼藥水用於老年性白內障的先導試驗（NCT07395986）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT07395986"
+  type: registry
+  lang: en
+  published: "2026-08-11"
+  accessed: "2026-12-25"
+- key: dropab
+  title: "Evaluating the efficacy of postoperative topical antibiotics in cataract surgery: A systematic review and meta-analysis"
+  publisher: "Acta ophthalmologica"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40018950/"
+  type: paper
+  lang: en
+  published: "2025-02-28"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: g-cryaa
+  title: "CRYAA crystallin alpha A"
+  publisher: "NCBI Gene，美國國家醫學圖書館（NLM）"
+  url: "https://www.ncbi.nlm.nih.gov/gene/1409"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: g-gja8
+  title: "GJA8 gap junction protein alpha 8"
+  publisher: "NCBI Gene，美國國家醫學圖書館（NLM）"
+  url: "https://www.ncbi.nlm.nih.gov/gene/2703"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mg-aniridia
+  title: "Aniridia"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/condition/aniridia/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-21
+  checkedBy: disease-checker-u
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、健保年報與品項表、食藥署許可證及 NCBI 基因資料；改掉來源沒有的基因預測、開刀者較健康等說法，並補上多焦點鏡片的證據限制"

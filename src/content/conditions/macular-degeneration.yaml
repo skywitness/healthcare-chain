@@ -1,0 +1,394 @@
+kind: disease
+nameZh: 老年性黃斑部病變
+nameEn: Age-related macular degeneration
+aliases: [AMD, 年齡相關性黃斑部退化病變, 黃斑部退化, 老年性黃斑部退化]
+group: eye
+depth: full
+codes:
+  icd10: [H35.3]
+spot: m-head-eyes
+picture: eye-socket
+oneLiner: "視網膜正中央退化，看不清楚正前方的字和人臉"
+summary: "黃斑部是視網膜的正中央，負責看字、認人、看直線。它隨年紀退化時，視野中央會變模糊，周圍還看得到，所以不會全盲，生活卻很不方便。大多數人是慢慢變薄的乾性；少數變成濕性，長出會滲漏的血管，視力掉得快，但可以打針控制。乾性晚期目前沒有藥能把視力救回來，美國核准的藥只能讓萎縮慢一點，台灣還沒核准。"
+mechanism:
+  text: "黃斑部的細胞隨年紀受損，眼底開始堆積黃色的沉積物，組織慢慢變薄。到了晚期有兩條路：一條是細胞一片一片萎縮，形成像地圖的缺塊；另一條是一種叫 VEGF 的蛋白質讓不正常的血管長進來，這些血管很脆弱，會漏水、出血，很快傷到中央視力。"
+  src: [nei-amd, nei-wet, mg-cfh]
+types:
+- name: "乾性（早期與中期）"
+  nameEn: Dry AMD
+  text: "最常見，黃斑部逐漸變薄，常拖上好幾年。早期沒有感覺；中期有些人覺得中央有點模糊，或暗的地方看不清楚。"
+  src: [nei-amd]
+- name: "地圖狀萎縮（乾性晚期）"
+  nameEn: Geographic atrophy
+  text: "視網膜細胞一塊一塊消失，中央出現看不到的區域，而且會慢慢擴大。全球估計有 500 多萬人。"
+  src: [prima, nei-amd]
+- name: "濕性"
+  nameEn: Neovascular (wet) AMD
+  text: "眼底長出不正常的血管，視力掉得比較快。任何階段的乾性都可能變成濕性。"
+  src: [nei-amd]
+- name: "多足型脈絡膜血管病變（PCV）"
+  nameEn: Polypoidal choroidal vasculopathy
+  text: "濕性的一種特殊型態，在許多亞洲國家比較常見，要靠打顯影劑的血管攝影才能判斷。健保把它單獨列出來審查。"
+  src: [pcv-tw, nhi-vegf]
+causes:
+- text: "年紀是最主要的原因，55 歲以上比較容易得。石牌的調查裡，65 到 69 歲早期病變占 5%，80 歲以上升到 24.4%。"
+  src: [nei-amd, shihpai-amd]
+- text: "抽菸是可以改變的因素。2025 年一份整理 18 項研究的分析估計，抽菸的人得病的勝算約是不抽菸的 1.9 倍；高血壓、心血管疾病和糖尿病也有關。"
+  src: [nei-amd, risk]
+- text: "基因的影響很大，家人得過，風險就較高。2025 年一項比較 3 萬多人的研究找到 28 個相關位置，包括 CFH 和 ARMS2／HTRA1 附近。遺傳背景在各族群大致共通，但 CFH 在某些族群的影響比較小。"
+  src: [nei-amd, gwas]
+signs:
+- text: "早期沒有症狀。之後視野中央變模糊，在昏暗的地方看東西吃力，顏色也變淡。"
+  src: [nei-amd]
+- text: "直線看起來彎彎曲曲，是晚期的警訊，要盡快給眼科醫師看。"
+  src: [nei-amd]
+detection:
+- text: "散瞳眼底檢查可以在還沒有感覺時就看到變化。再用光學同調斷層掃描（OCT）拍下視網膜的剖面，看有沒有積水或變薄。"
+  src: [nei-amd]
+- text: "懷疑濕性時，會打顯影劑拍螢光血管攝影，看不正常的血管在哪裡。健保第一次申請針劑，也要附上這項檢查、眼底照片和 OCT。"
+  src: [nhi-vegf]
+- text: "台灣在 2022 年核准了判讀眼底照片的軟體「智視康－年齡相關性黃斑部病變」，由宏碁智醫製造。"
+  src: [tfda-devices]
+numbers:
+- label: "台灣 65 歲以上有早期病變的比例"
+  value: "9.2%"
+  asOf: "2008"
+  src: shihpai-amd
+  basis: study
+  note: "台北石牌長者 1,058 人的眼底照片；晚期是 1.9%。年份是論文發表年"
+- label: "台灣 80 歲以上有晚期病變的比例"
+  value: "9.0%"
+  asOf: "2008"
+  src: shihpai-amd
+  basis: study
+  note: "同一項調查；65 到 69 歲是 1.0%"
+- label: "健保給付每隻眼睛的針劑上限"
+  value: "14 支"
+  asOf: "2026-12"
+  src: nhi-vegf
+  basis: official
+  note: "濕性黃斑部病變，分三次申請，要在第一次核准後 5 年內用完"
+care:
+- when: "早期乾性"
+  text: "沒有藥可以治，定期檢查就好。戒菸、運動、控制血壓和膽固醇、多吃深綠色蔬菜和魚，可能降低惡化的機會。"
+  src: [nei-amd]
+- when: "中期，或一隻眼已經晚期"
+  text: "可以和醫師討論特定配方的維生素與礦物質（AREDS2），目的是降低變成晚期的機會，不會讓視力變好。"
+  src: [nei-amd, areds2]
+- when: "濕性"
+  text: "主要是在眼睛裡打抗 VEGF 針劑，讓血管不再滲漏。藥效短，多數人要打很多次，之後由醫師看反應決定間隔。PCV 有時會加上光動力治療。"
+  src: [nei-wet, pcv-tw]
+- when: "地圖狀萎縮"
+  text: "台灣沒有核准的藥。可以做視力復健，學習用周圍的視力，搭配放大輔具，並定期追蹤有沒有變成濕性。"
+  src: [nei-amd, tfda]
+treatments:
+- kind: targeted
+  title: "抗 VEGF 眼內注射"
+  text: "擋住讓血管亂長的 VEGF。台灣核准的有 ranibizumab（樂舒晴）、aflibercept（采視明）、brolucizumab（倍優視）和 faricimab（羅視萌）。TENAYA、LUCERNE 兩項試驗共 1,329 人，約 1 年後 faricimab 多看 5.8 和 6.6 個字母，aflibercept 是 5.1 和 6.6 個，不劣於對照；眼內發炎 2% 比 1%。"
+  src: [nei-wet, tfda, label-vabysmo]
+- kind: device
+  title: "可以補藥的眼內植入物"
+  text: "舒適眸（Susvimo）在眼球壁放一個小容器，慢慢釋放 ranibizumab，減少打針次數。台灣 2023 年核准，限打過至少兩劑抗 VEGF 針劑而且有反應的人。美國仿單用加框警語提醒，眼內感染的比率最高是一般打針的 3 倍。"
+  src: [tfda, label-susvimo]
+- kind: device
+  title: "光動力治療"
+  text: "先從手臂注射遇光才會作用的 verteporfin，再用雷射照在病灶上，封住不正常的血管。現在比較少單獨用。台灣一項真實世界研究看到，PCV 病人合併針劑時，視力進步可能比只打針多。"
+  src: [nei-wet, pcv-tw]
+- kind: supportive
+  title: "AREDS2 維生素配方"
+  text: "成分是維生素 C、E、葉黃素、玉米黃素、鋅和銅。美國的大型試驗中，中期病人惡化成晚期的風險約少 25%；對早期幫助很小，也不能預防發病。舊配方含 β-胡蘿蔔素，會提高抽菸者的肺癌風險，抽過菸的人要避開。"
+  src: [areds2, coch-vit]
+- kind: drug
+  title: "延緩萎縮的補體抑制劑"
+  text: "Izervay 和 Syfovre 抑制免疫系統裡的補體，美國 2023 年核准，台灣未核准。GATHER2 試驗 447 人，1 年後萎縮每年擴大 1.75 平方公釐，假注射組 2.12；兩項試驗合計，轉成濕性的有 7%，對照組 4%。試驗量的是萎縮的面積，不是視力。"
+  src: [label-izervay, fda-ga, tfda]
+- kind: device
+  title: "近紅外光照射（Valeda）"
+  text: "用特定波長的光照眼睛，不必打針，試驗用在乾性中期。美國 FDA 2024 年 11 月以新類型醫材放行，本站在食藥署的醫材許可證資料裡沒有查到。"
+  src: [fda-valeda, tfda-devices]
+taiwan:
+- text: "健保給付濕性的針劑，條件是滿 50 歲、第一次申請時矯正視力在 0.05 到 0.5 之間，而且要事前審查。ranibizumab、aflibercept、faricimab 只能選一種。"
+  src: [nhi-vegf]
+- text: "要繼續使用，得附上視力進步、影像改善的資料，而且病灶還在活動。已經在中央結痂的眼睛不給付。"
+  src: [nhi-vegf]
+- text: "台灣在 2026 年 5 月核准第一個 aflibercept 生物相似藥「愛登適」，由賽特瑞恩（Celltrion）申請。"
+  src: [tfda]
+research:
+- title: "晶片讓失明的中央重新看到字"
+  stage: clinical
+  text: "PRIMA 是一片光電晶片，手術放到萎縮的視網膜下面，再由特製眼鏡把影像用近紅外光投射過去。歐洲試驗收 38 人，完成 1 年追蹤的 32 人中，26 人（81%）的視力有明顯進步。沒有對照組，19 人出現嚴重不良事件，多半在術後兩個月內發生，之後大多恢復。本站在食藥署的醫材許可證資料裡沒有查到這項產品。"
+  src: [prima, tfda-devices]
+- title: "讓藥效撐更久"
+  stage: review
+  text: "Axpaxli 是放進眼睛慢慢釋放的藥。公司公布，SOL-1 試驗 344 人，第 36 週有 74.1% 守住視力，比 aflibercept 組多 17.5 個百分點，不過比的是前導治療後一劑對一劑，看誰撐得久。2026 年 12 月開始向美國分批送審。另一種長效藥 Duravyu 的兩項試驗共 907 人，公司說都沒有達到主要指標。兩種藥都還沒核准。"
+  src: [sol1, ocul-nda, lucia]
+- title: "基因治療：讓眼睛自己做藥"
+  stage: phase3
+  text: "用病毒把製造抗 VEGF 的基因送進視網膜，希望打一次就好。sura-vec 的兩項大型試驗登錄 671 人和 735 人，公司預計 2026 年底前公布結果，截至 12 月 25 日還沒有查到。2026 年一份回顧整理 8 項早期研究、203 人，積水有減少，視力沒有明顯進步，而且約 44% 的眼睛仍要補打針劑。"
+  src: [ct-atmosphere, ct-ascent, rgx-q3, gt-meta]
+- title: "能不能保住視力，而不只是縮小面積"
+  stage: phase3
+  text: "vonaprument 擋住補體的第一個開關 C1q，三期試驗 659 人直接看病人有沒有少掉 15 個字母。2026 年 12 月公司公布，第 15 個月沒有達到預先訂的標準，但也沒有被判定無效，會繼續做到第 24 個月，結果預計 2027 年第三季出來。"
+  src: [annx]
+- title: "近紅外光能不能延緩乾性惡化"
+  stage: clinical
+  text: "LIGHTSITE III 試驗收 100 人、148 隻眼睛，和假照射比較。2 年後新出現地圖狀萎縮的有 6.8%，對照組 24.0%，視力也有進步，沒有看到光傷害。人數不多，還需要更大的試驗確認。"
+  src: [pbm2]
+genes:
+- symbol: CFH
+  text: "幫免疫系統的補體踩煞車。國外資料顯示，帶一份常見變化的人風險約 2.5 倍，兩份約 6 倍，但多數帶有的人不會發病。"
+  src: [mg-cfh]
+- symbol: ARMS2
+  text: "位在 10 號染色體上和這個病最有關的區域。它的蛋白質在眼睛裡做什麼，目前還不清楚。"
+  src: [mg-arms2]
+- symbol: HTRA1
+  text: "緊鄰 ARMS2。兩個基因靠太近，到底是哪一個造成風險，研究還分不出來。"
+  src: [mg-htra1]
+trials:
+  cond: "Age-Related Macular Degeneration"
+companies: [roche, bayer, regeneron, novartis, celltrion, astellas, abbvie, regenxbio]
+related: [diabetic-retinopathy, cataract, glaucoma, myopia, retinal-detachment, retinitis-pigmentosa]
+glossary: [monoclonal-antibody, biosimilar, gene-therapy, aav-vector, non-inferiority, control-group, boxed-warning, nhi-taiwan]
+sources:
+- key: nei-amd
+  title: "Age-Related Macular Degeneration (AMD)"
+  publisher: "美國國家眼科研究所（NEI）"
+  url: "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nei-wet
+  title: "Treatments for Wet AMD (Advanced Neovascular AMD)"
+  publisher: "美國國家眼科研究所（NEI）"
+  url: "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration/treatments-wet-amd-advanced-neovascular-amd"
+  type: government
+  lang: en
+  published: "2024-12-05"
+  accessed: "2026-12-25"
+- key: mg-cfh
+  title: "CFH gene: MedlinePlus Genetics"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/gene/cfh/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: prima
+  title: "Subretinal Photovoltaic Implant to Restore Vision in Geographic Atrophy Due to AMD"
+  publisher: "The New England journal of medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41124203/"
+  type: paper
+  lang: en
+  published: "2025-10-20"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: pcv-tw
+  title: "Comparison of visual outcomes between therapy choices and subtypes of polypoidal choroidal vasculopathy (PCV) in Taiwan: a real-world study"
+  publisher: "Scientific reports"
+  url: "https://pubmed.ncbi.nlm.nih.gov/33432090/"
+  type: paper
+  lang: en
+  published: "2021-01-11"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-vegf
+  title: "藥品給付規定 14.9.2 新生血管抑制劑"
+  publisher: "中央健康保險署條文（事審救星逐字轉載）"
+  url: "https://nhi.hematology.tw/d/14.9.2"
+  type: law
+  lang: zh-TW
+  published: "2026-12-01"
+  accessed: "2026-12-25"
+- key: shihpai-amd
+  title: "Prevalence and associated risk factors of age-related macular degeneration in an elderly Chinese population in Taiwan: the Shihpai Eye Study"
+  publisher: "Investigative ophthalmology & visual science"
+  url: "https://pubmed.ncbi.nlm.nih.gov/18390643/"
+  type: paper
+  lang: en
+  published: "2008-04-04"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: risk
+  title: "Risk factors for age-related macular degeneration: Updated systematic review and meta-analysis"
+  publisher: "Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39993131/"
+  type: paper
+  lang: en
+  published: "2025-02-21"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: gwas
+  title: "Diverse-Ancestry GWAS of Age-Related Macular Degeneration on 16,108 Examined Cases and 18,038 Controls"
+  publisher: "Investigative ophthalmology & visual science"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41159651/"
+  type: paper
+  lang: en
+  published: "2025-10-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda-devices
+  title: "醫療器材許可證資料集"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.fda.gov.tw/data/opendata/export/68/csv"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12-17"
+  accessed: "2026-12-25"
+  note: "依品名查未註銷且未過期的許可證。"
+- key: areds2
+  title: "About AREDS and AREDS2"
+  publisher: "美國國家眼科研究所（NEI）"
+  url: "https://www.nei.nih.gov/research/clinical-trials/age-related-eye-disease-studies-aredsareds2/about-areds-and-areds2"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+- key: label-vabysmo
+  title: "openFDA：Vabysmo 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22VABYSMO%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-11-13"
+  accessed: "2026-12-25"
+- key: label-susvimo
+  title: "openFDA：Susvimo 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22SUSVIMO%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2025-11-21"
+  accessed: "2026-12-25"
+- key: coch-vit
+  title: "Antioxidant vitamin and mineral supplements for slowing the progression of age-related macular degeneration"
+  publisher: "The Cochrane database of systematic reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37702300/"
+  type: paper
+  lang: en
+  published: "2023-09-13"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: label-izervay
+  title: "openFDA：Izervay 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22IZERVAY%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-09-03"
+  accessed: "2026-12-25"
+- key: fda-ga
+  title: "openFDA：Syfovre 與 Izervay 核准紀錄（NDA217171、NDA217225）"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:(%22SYFOVRE%22+%22IZERVAY%22)&limit=5"
+  type: regulator
+  lang: en
+  accessed: "2026-12-25"
+- key: fda-valeda
+  title: "openFDA：Valeda Light Delivery System（DEN230083）"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/device/510k.json?search=k_number:DEN230083&limit=1"
+  type: regulator
+  lang: en
+  published: "2024-11-04"
+  accessed: "2026-12-25"
+- key: sol1
+  title: "Ocular Therapeutix Reports Positive Results from Landmark SOL-1 Phase 3 Superiority Trial in Wet AMD"
+  publisher: "Ocular Therapeutix（GlobeNewswire，刊於 Finviz）"
+  url: "https://finviz.com/news/312380/ocular-therapeutix-reports-positive-results-from-landmark-sol-1-phase-3-superiority-trial-in-wet-amd"
+  type: press-release
+  lang: en
+  published: "2026-02-17"
+  accessed: "2026-12-25"
+- key: ocul-nda
+  title: "Ocular Therapeutix Announces FDA Fast Track Designation and Initiation of NDA Submission Process for AXPAXLI in Wet AMD"
+  publisher: "Ocular Therapeutix（GlobeNewswire，刊於 Finviz）"
+  url: "https://finviz.com/news/431013/ocular-therapeutix-announces-fda-fast-track-designation-and-initiation-of-nda-submission-process-for-axpaxli-in-wet-amd"
+  type: press-release
+  lang: en
+  published: "2026-12-08"
+  accessed: "2026-12-25"
+- key: lucia
+  title: "EyePoint Announces Topline Results from LUCIA, the Second Pivotal Phase 3 Clinical Trial of DURAVYU in Wet AMD"
+  publisher: "EyePoint（GlobeNewswire，刊於 Finviz）"
+  url: "https://finviz.com/news/403813/eyepoint-announces-topline-results-from-lucia-the-second-pivotal-phase-3-clinical-trial-of-duravyu-in-wet-amd"
+  type: press-release
+  lang: en
+  published: "2026-10-19"
+  accessed: "2026-12-25"
+- key: ct-atmosphere
+  title: "ABBV-RGX-314 視網膜下注射樞紐試驗（NCT04704921）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT04704921"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: ct-ascent
+  title: "ABBV-RGX-314 第二項樞紐試驗（NCT05407636）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT05407636"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: rgx-q3
+  title: "REGENXBIO Reports Third Quarter 2026 Financial Results and Operational Highlights"
+  publisher: "REGENXBIO（PR Newswire，刊於 Finviz）"
+  url: "https://finviz.com/news/416751/regenxbio-reports-third-quarter-2026-financial-results-and-operational-highlights"
+  type: press-release
+  lang: en
+  published: "2026-11-05"
+  accessed: "2026-12-25"
+- key: gt-meta
+  title: "Efficacy and Safety of Gene Therapy for Neovascular Age-Related Macular Degeneration: A Systematic Review and Meta-Analysis"
+  publisher: "American journal of ophthalmology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41941952/"
+  type: paper
+  lang: en
+  published: "2026-04-04"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: annx
+  title: "Annexon Announces Vonaprument Phase 3 ARCHER II Trial in Geographic Atrophy Continues to Month 24 Primary Endpoint"
+  publisher: "Annexon（GlobeNewswire，刊於 Finviz）"
+  url: "https://finviz.com/news/433867/annexon-announces-vonaprument-phase-3-archer-ii-trial-in-geographic-atrophy-continues-to-month-24-primary-endpoint"
+  type: press-release
+  lang: en
+  published: "2026-12-15"
+  accessed: "2026-12-25"
+- key: pbm2
+  title: "LONG-TERM EFFICACY AND SAFETY OF PHOTOBIOMODULATION IN DRY AGE-RELATED MACULAR DEGENERATION (LIGHTSITE III: 24-MONTH ANALYSIS)"
+  publisher: "Retina (Philadelphia, Pa.)"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41791029/"
+  type: paper
+  lang: en
+  published: "2026-05-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mg-arms2
+  title: "ARMS2 gene: MedlinePlus Genetics"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/gene/arms2/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mg-htra1
+  title: "HTRA1 gene: MedlinePlus Genetics"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/gene/htra1/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-21
+  checkedBy: disease-checker-u
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、健保條文與食藥署許可證；公司新聞稿的試驗結果都標明是公司公布，並更正補體抑制劑量的是面積、基因影響因族群而異"

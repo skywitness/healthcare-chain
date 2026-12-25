@@ -1,0 +1,219 @@
+kind: disease
+nameZh: 乾眼症
+nameEn: Dry eye disease
+aliases: [乾眼, 乾性角結膜炎]
+group: eye
+depth: short
+codes:
+  icd10: [H04.12]
+spot: m-head-eyes
+picture: eye-socket
+oneLiner: "眼淚不夠或蒸發太快，眼睛刺痛、乾澀又模糊"
+summary: "眼淚不只是水，它是一層保護眼睛表面的薄膜。眼淚做得太少、乾得太快或成分不對，眼睛就會刺痛、有異物感，看東西時好時壞。它很常見，台北石牌的長者調查裡，每三人就有一人常常覺得眼睛乾澀不適。輕度的人通常先用人工淚液、改善環境，比較嚴重的才需要處方眼藥水。"
+mechanism:
+  text: "健康的眼睛表面有一層淚膜。淚腺做的水分不夠，或眼皮邊緣的瞼板腺出問題，讓淚膜很快破掉，眼睛表面就會乾澀不適。嚴重時會傷到角膜。"
+  src: [nei-dryeye, mlp-dryeye]
+types:
+- name: "淚液不足型"
+  text: "淚腺做的眼淚太少。修格蘭氏症會破壞淚腺，是比較少見但嚴重的原因。"
+  src: [nei-dryeye, mlp-dryeye]
+- name: "蒸發過快型"
+  text: "眼淚乾得太快。瞼板腺發炎會改變淚膜，讓症狀出現或加重。石牌有症狀的長者，六成有瞼板腺異常。"
+  src: [nei-dryeye, mlp-dryeye, shihpai-de]
+causes:
+- text: "50 歲以上、女性和戴隱形眼鏡的人比較容易得。長時間看螢幕、冷氣、吹風和二手菸會讓症狀加重。"
+  src: [nei-dryeye, mlp-dryeye]
+- text: "感冒藥、過敏藥和部分眼藥水，還有眼睛手術、紅斑性狼瘡等自體免疫疾病，也可能引起。"
+  src: [nei-dryeye, mlp-dryeye]
+signs:
+- text: "刺痛、灼熱、像有沙子的感覺，眼睛紅、怕光，看東西一下清楚一下模糊。"
+  src: [nei-dryeye]
+detection:
+- text: "醫師會用試紙量淚液分泌多少，看淚膜幾秒破掉，並檢查眼皮的構造和角膜有沒有破皮。"
+  src: [nei-dryeye, nhi-tears, nhi-cyclo]
+numbers:
+- label: "台灣長者常有乾眼症狀的比例"
+  value: "33.7%"
+  asOf: "2003"
+  src: shihpai-de
+  basis: study
+  note: "台北石牌 1,361 名 65 歲以上長者；女性較多。年份是論文發表年"
+- label: "台灣每年新診斷乾眼症的比率"
+  value: "女性千分之 4.91、男性千分之 2.52"
+  asOf: "2015"
+  src: tw-inc
+  basis: study
+  note: "健保資料，年齡調整後；2001 年是 2.06 和 0.97。只算有就醫診斷的人"
+care:
+- when: "輕度"
+  text: "以人工淚液為主，同時減少吹風、少看螢幕、多休息，處理環境和藥物因素。"
+  src: [nei-dryeye]
+- when: "較嚴重"
+  text: "醫師會開抗發炎的眼藥水，或用淚點塞把排淚的小孔堵住，讓眼淚留久一點。有潛在疾病的要一起治療。"
+  src: [nei-dryeye]
+treatments:
+- kind: drug
+  title: "人工淚液"
+  text: "補充水分和潤滑，是輕度病人最常用的方法，也有凝膠和眼藥膏。"
+  src: [nei-dryeye]
+- kind: drug
+  title: "抗發炎眼藥水"
+  text: "環孢素（cyclosporine）和 lifitegrast 減少眼睛表面的發炎。台灣 2019 年核准過 lifitegrast（璨睛），2024 年註銷；2026 年 1 月又核准了國內藥廠申請的舒淚。2026 年發表的一項三期試驗收 615 人，用藥 84 天，角膜受損和乾澀的分數都比賦形劑（不含藥的眼藥水）好，沒有嚴重的眼部不良事件。"
+  src: [nei-dryeye, tfda, lifi]
+- kind: drug
+  title: "其他處方藥"
+  text: "滴舒適（diquafosol）是眼藥水，台灣核准用於乾性角結膜炎造成的角膜和結膜損傷。星特潤（varenicline）則是噴鼻子，經由神經讓淚腺分泌，台灣 2024 年 11 月核准；82% 的人會打噴嚏。"
+  src: [tfda, l-tyrvaya]
+- kind: lifestyle
+  title: "魚油有沒有用"
+  text: "美國 DREAM 試驗讓 535 名中度到重度的病人吃 omega-3 或安慰劑 1 年，乾眼的症狀和檢查結果都沒有差別。"
+  src: [dream]
+taiwan:
+- text: "健保給付人工淚液，第一次要由眼科醫師診斷，淚液分泌少於 5 毫米、淚膜 5 秒內破掉，或已有角膜病變才符合。環孢素眼藥水限嚴重、用過其他治療沒改善的病人，要事前審查。"
+  src: [nhi-tears, nhi-cyclo]
+research:
+- title: "用「涼感」讓眼睛自己流淚"
+  stage: new
+  text: "acoltremon（Tryptyr）活化角膜上感覺涼的神經，促進淚液分泌，美國 2025 年 5 月核准，台灣未核准。兩項試驗共 931 人，兩週後淚液明顯增加的有 42.6% 和 53.2%，賦形劑組是 8.2% 和 14.4%；整體症狀分數只有一項試驗明顯改善。大約一半的人點藥時會刺痛。"
+  src: [comet, l-tryptyr, fda-tryptyr, tfda]
+- title: "台灣的胜肽眼藥水 BRM421"
+  stage: phase2
+  text: "全福生技的 BRM421 的美國三期試驗，在 2023 年底公布沒有達到主要指標。公司改做新的二期試驗，預計在台灣收 99 人，和人工淚液比較 6 週後角膜受損的程度；登錄資料最後更新時還沒開始收案。"
+  src: [brm421-fail, ct-brm421]
+trials:
+  cond: "Dry Eye Disease"
+companies: [brim-biotech]
+related: [sjogrens-disease, conjunctivitis, keratitis, lupus, rheumatoid-arthritis, myopia]
+glossary: [placebo, control-group, side-effect, nhi-taiwan]
+sources:
+- key: nei-dryeye
+  title: "Dry Eye"
+  publisher: "美國國家眼科研究所（NEI）"
+  url: "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/dry-eye"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp-dryeye
+  title: "Dry eye syndrome（Medical Encyclopedia）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/ency/article/000426.htm"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: shihpai-de
+  title: "Prevalence of dry eye among an elderly Chinese population in Taiwan: the Shihpai Eye Study"
+  publisher: "Ophthalmology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/12799232/"
+  type: paper
+  lang: en
+  published: "2003-06"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-tears
+  title: "藥品給付規定 14.5 人工淚液（健保署 2026-11-23 版）"
+  publisher: "中央健康保險署條文（事審救星逐字轉載）"
+  url: "https://nhi.hematology.tw/d/14.5"
+  type: law
+  lang: zh-TW
+  published: "2024-07-01"
+  accessed: "2026-12-25"
+- key: nhi-cyclo
+  title: "藥品給付規定 14.9.3 Cyclosporine 眼用製劑（健保署 2026-11-23 版）"
+  publisher: "中央健康保險署條文（事審救星逐字轉載）"
+  url: "https://nhi.hematology.tw/d/14.9.3"
+  type: law
+  lang: zh-TW
+  published: "2016-05-01"
+  accessed: "2026-12-25"
+- key: tw-inc
+  title: "Trends in Diagnosed Dry Eye Disease Incidence, 2001 to 2015: A Nationwide Population-Based Study in Taiwan"
+  publisher: "Cornea"
+  url: "https://pubmed.ncbi.nlm.nih.gov/36219211/"
+  type: paper
+  lang: en
+  published: "2022-01-25"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+- key: lifi
+  title: "Lifitegrast ophthalmic solution 5.0% (KH732) for dry eye disease: A randomized, multicenter, double-masked, vehicle-controlled phase 3 trial"
+  publisher: "The ocular surface"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42069335/"
+  type: paper
+  lang: en
+  published: "2026-04-30"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: l-tyrvaya
+  title: "Tyrvaya（varenicline 噴鼻液） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22TYRVAYA%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-11-10"
+  accessed: "2026-12-25"
+- key: dream
+  title: "n-3 Fatty Acid Supplementation for the Treatment of Dry Eye Disease"
+  publisher: "The New England journal of medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/29652551/"
+  type: paper
+  lang: en
+  published: "2018-04-13"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: comet
+  title: "Acoltremon Ophthalmic Solution 0.003% for Signs and Symptoms of Dry Eye Disease: Results of Phase 3 Pivotal COMET-2 and COMET-3 Studies"
+  publisher: "Ophthalmology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41038456/"
+  type: paper
+  lang: en
+  published: "2025-09-30"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: l-tryptyr
+  title: "Tryptyr（acoltremon） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22TRYPTYR%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2025-12-18"
+  accessed: "2026-12-25"
+- key: fda-tryptyr
+  title: "openFDA：Tryptyr 核准紀錄（NDA217370）"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:%22TRYPTYR%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2025-05-28"
+  accessed: "2026-12-25"
+- key: brm421-fail
+  title: "乾眼症新藥解盲失敗，這檔生技股開盤4分鐘熔斷、股價崩跌6成"
+  publisher: "今周刊"
+  url: "https://www.businesstoday.com.tw/article/category/183016/post/202312220013/"
+  type: news
+  lang: zh-TW
+  published: "2023-12-22"
+  accessed: "2026-12-25"
+- key: ct-brm421
+  title: "BRM421 乾眼症二期劑量試驗（NCT07078955）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT07078955"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-21
+  checkedBy: disease-checker-u
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、健保條文與食藥署許可證；更正舒淚不是台灣第一款 lifitegrast，並補上 acoltremon 症狀改善不一致的結果"

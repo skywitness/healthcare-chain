@@ -1,0 +1,396 @@
+kind: disease
+nameZh: 青光眼
+nameEn: Glaucoma
+aliases: [綠內障]
+group: eye
+depth: full
+codes:
+  icd10: [H40, H42, Q15.0]
+spot: m-head-eyes
+picture: eye-socket
+oneLiner: "視神經慢慢受損，視野從旁邊開始缺，自己很難發現"
+summary: "青光眼是一群會傷害視神經的疾病。最常見的那一型沒有感覺，視野從旁邊一點一點變窄，很多人一開始沒有察覺，而缺掉的部分補不回來。台灣 2025 年有 55 萬多人因此就醫，但石牌的長者調查發現，得病的人只有三分之一知道自己有病。治療的方法是把眼壓降下來，用眼藥水、雷射或手術，目標是守住剩下的視力。"
+mechanism:
+  text: "眼睛前段一直在製造一種透明的液體（房水），也一直在排掉。排得不順，壓力就升高，往後壓到視神經。視神經是把影像送進大腦的線路，已經造成的損傷沒辦法恢復。也有人眼壓正常卻照樣受損，原因還不清楚，不過把眼壓再降低一點，一樣能減慢惡化。"
+  src: [nei-gltype, nei-glaucoma]
+types:
+- name: "隅角開放性青光眼"
+  nameEn: Open-angle glaucoma
+  text: "排水的出口是開的，但水流不順，眼壓慢慢升高。很多人到視力受影響才發現。在美國，10 個青光眼病人有 9 個是這一型。"
+  src: [nei-gltype]
+- name: "正常眼壓性青光眼"
+  nameEn: Normal-tension glaucoma
+  text: "屬於開放性的一種，眼壓在正常範圍，視神經還是受損。有日本血統、家族史、低血壓或心律不整的人風險較高。"
+  src: [nei-gltype]
+- name: "隅角閉鎖性青光眼"
+  nameEn: Angle-closure glaucoma
+  text: "虹膜的邊緣擋住出口。急性發作是急症，幾天內就可能失明；也有慢慢進行、沒有症狀的。石牌的調查裡，這一型的人不比開放性少。"
+  src: [nei-gltype, shihpai-gl]
+- name: "先天性青光眼"
+  nameEn: Congenital glaucoma
+  text: "嬰兒的排水構造沒長好，眼睛混濁、怕光、流淚、眼球偏大。很少見，早點手術通常能保住視力。"
+  src: [nei-gltype]
+- name: "續發性青光眼"
+  nameEn: Secondary glaucoma
+  text: "由別的問題引起，例如糖尿病讓眼睛長出不正常的血管、葡萄膜炎、眼睛外傷，或用了類固醇。"
+  src: [nei-gltype]
+causes:
+- text: "年紀大、家裡有人得過，風險就比較高。許多病人的眼壓偏高，把眼壓降下來能減慢惡化。"
+  src: [nei-glaucoma, nei-iop]
+- text: "台灣的全國健保資料顯示，父母、手足或子女有開放性青光眼的人，自己得到的風險是一般人的 6.7 倍；閉鎖性是 2.4 倍，受環境的影響比較大。"
+  src: [tw-fam]
+- text: "一項跨族群的研究比較 3 萬 4 千多名病人和 35 萬名一般人，找到 127 個和開放性青光眼有關的基因位置，在歐洲、亞洲和非洲人身上大多一致。"
+  src: [gwas]
+- text: "高血壓、糖尿病和開放性青光眼有關。類固醇會讓一些人的眼壓升高。"
+  src: [nei-gltype]
+signs:
+- text: "一開始通常沒有症狀。後來旁邊的視野慢慢變少，尤其是靠鼻子的那一側。因為變化很慢，很多人不會察覺。"
+  src: [nei-glaucoma]
+- text: "眼睛突然劇痛、噁心、發紅、看不清楚，可能是急性隅角閉鎖，要馬上去急診。"
+  src: [nei-glaucoma, nei-gltype]
+detection:
+- text: "檢查包括量眼壓、散瞳看視神經，再做視野檢查，看旁邊有沒有缺。必要時用特殊的鏡片看隅角，用雷射掃描視神經。"
+  src: [nei-glaucoma, mlp-gl]
+- text: "只量眼壓不夠。石牌的調查裡，七成以上的病人眼壓低於 19 毫米汞柱，要看視神經才找得到。95% 的人看過眼科，卻只有 32.5% 知道自己有青光眼。"
+  src: [shihpai-gl]
+- text: "美國國家眼科研究所建議，60 歲以上或有家族史等風險較高的人，每 1 到 2 年做一次散瞳檢查。"
+  src: [nei-glaucoma]
+numbers:
+- label: "台灣一年因青光眼就醫的人數"
+  value: "55 萬 2,896 人"
+  asOf: "2025"
+  src: nhi-yearbook
+  basis: official
+  note: "診斷碼 H40–H42，門診、急診與住院合計；看過診就算"
+- label: "台灣長者有青光眼的比例"
+  value: "8.7%"
+  asOf: "2020"
+  src: shihpai-gl
+  basis: study
+  note: "台北石牌 460 名 72 歲以上長者；開放性 3.7%，閉鎖性 4.8%。年份是論文發表年"
+- label: "先做雷射的眼睛，6 年後不用藥也不用開刀的比例"
+  value: "69.8%"
+  asOf: "2023"
+  src: light6
+  basis: study
+  note: "英國 LiGHT 試驗，眼壓維持在目標以下；年份是論文發表年"
+care:
+- when: "剛診斷的開放性青光眼"
+  text: "眼藥水是最常用的起點，也可以先做選擇性雷射。目標是把眼壓降到醫師替這隻眼睛設定的數字，然後定期追蹤視野和視神經。"
+  src: [nei-glaucoma, light6]
+- when: "眼藥水和雷射還不夠"
+  text: "可以合併幾種不同作用的藥，再不行就考慮手術。輕度的人可以選傷口較小的微創手術，風險比較少，恢復也快。"
+  src: [nei-glaucoma, nei-glmed, nei-glsx]
+- when: "急性隅角閉鎖"
+  text: "這是急症，先用藥降眼壓，再用雷射幫助房水排出。另一隻眼睛通常也有同樣的構造，醫師可能一起處理。"
+  src: [nei-gltype]
+- when: "嬰幼兒"
+  text: "以手術為主，早做的效果很好，通常不會留下永久的視力損失。"
+  src: [nei-gltype]
+treatments:
+- kind: drug
+  title: "降眼壓眼藥水"
+  text: "一類幫房水排得快，例如前列腺素類的 latanoprost；一類讓房水做得少，例如乙型阻斷劑 timolol。藥水不會讓視力變好，只能防止變差，所以很多人點一陣子就忘了。副作用有刺痛、眼睛紅、眼周顏色改變，少數影響心跳或呼吸。"
+  src: [nei-glmed]
+- kind: drug
+  title: "netarsudil 複方眼藥水"
+  text: "netarsudil 屬於另一類藥（Rho 激酶抑制劑），加上 latanoprost 做成一瓶，叫絡可坦（Rocklatan）。它降眼壓的效果，是在兩項試驗裡和兩種成分單獨使用相比。最常見的副作用是眼睛紅，有 59%，5% 的人因此停藥。台灣在 2026 年 6 月 8 日核准。"
+  src: [l-rocklatan, tfda]
+- kind: device
+  title: "選擇性雷射小梁成形術（SLT）"
+  text: "用低能量雷射照射排水的組織，讓水流得順一點，在診間就能做。英國的 LiGHT 試驗有 524 人追滿 6 年：先做雷射的眼睛有 19.6% 惡化，先點眼藥水的有 26.8%，沒有出現嚴重的雷射不良事件。"
+  src: [nei-glaucoma, light6]
+- kind: surgery
+  title: "小梁切除術與引流管"
+  text: "在眼白上開一個小出口，或放一條細管，讓房水流到眼睛外層。小梁切除術大約 10 個人有 7 個能降下眼壓，有些人的出口會慢慢封起來，要再開一次。風險有白內障、眼壓太低和視力下降。"
+  src: [nei-glsx]
+- kind: device
+  title: "微創青光眼手術（MIGS）"
+  text: "在排水的地方放很小的支架或軟管，風險和副作用比傳統手術少，恢復也比較快，通常用在輕度的人。台灣有效的醫材許可證包括 iStent、XEN 和 PRESERFLO。"
+  src: [nei-glsx, tfda-devices]
+- kind: surgery
+  title: "閉鎖性：雷射打洞或換掉水晶體"
+  text: "可以用雷射在虹膜打一個小洞，讓水流通。EAGLE 試驗收了 419 名 50 歲以上的人，追蹤 3 年，發現直接拿掉還透明的水晶體，眼壓比雷射加眼藥水低約 1 毫米汞柱，生活品質也稍好，研究團隊認為可以列入第一線選擇。"
+  src: [eagle]
+taiwan:
+- text: "健保的藥有順序：單方先用乙型阻斷劑，不適合或效果不好，才用前列腺素類等其他藥；複方要單一藥物控制不好才能用。"
+  src: [nhi-glaucoma]
+- text: "2025 年 6 月起，這類藥的慢性病連續處方箋限眼科醫師開立，而且要附上當次的眼壓；醫療資源缺乏地區用視訊會診，另有規定。"
+  src: [nhi-glaucoma]
+- text: "宏碁智醫的「智視康－青光眼」軟體在 2025 年 11 月取得醫療器材許可證。同公司先前也有糖尿病視網膜病變和黃斑部病變的版本。"
+  src: [tfda-devices]
+research:
+- title: "雷射該不該排在眼藥水前面"
+  stage: practice
+  text: "LiGHT 試驗 2026 年發表新的分析，比的是視野而不只是眼壓。6 年下來，先點眼藥水的眼睛每年平均退步 0.37 分貝，先做雷射的是 0.26 分貝，兩組眼壓差不多，差別主要出現在輕度的病人。研究團隊主張第一線優先用雷射。這項試驗只收開放性青光眼和眼壓偏高的人，沒有收隅角閉鎖的人，而台灣這類病人不少。"
+  src: [light-vf, shihpai-gl]
+- title: "維生素 B3 能不能保護視神經"
+  stage: phase3
+  text: "動物實驗看到，菸鹼醯胺（維生素 B3 的一種）能保護視網膜的神經細胞。一項 53 人的正常眼壓性青光眼試驗，12 週後視網膜的電訊號比用安慰劑時強，視野卻沒有差別。美國 250 人的試驗合併丙酮酸，用藥 20 個月，預計 2027 年 8 月完成。目前還不能算是已證實的治療。"
+  src: [nam-ntg, ct-nam]
+- title: "把藥放進眼睛裡，不用天天點"
+  stage: phase3
+  text: "iDose TR 是釋放 travoprost 的小植入物，美國 2023 年 12 月核准，台灣未核准。前 3 個月降眼壓的效果不輸一天點兩次的 timolol，後面 9 個月就沒有達到不劣於的標準；常見副作用有眼壓上升和虹膜發炎。第二代產品的三期試驗預計收 510 人，2028 年中完成。"
+  src: [l-idose, ct-idose2, fda-idose, tfda]
+- title: "隅角窄的人，要不要先打雷射預防"
+  stage: clinical
+  text: "中國的 ZAP 試驗替 889 個隅角窄、還沒發病的人，隨機選一隻眼睛打雷射。14 年間，打過的眼睛有 33 隻出現隅角閉鎖或眼壓過高，沒打的有 105 隻；但變成青光眼的只有 2 隻和 4 隻，而且將近一半的眼睛中途失去追蹤。風險雖然少了約三分之二，發生率本來就低，團隊先前的結論是不建議普遍預防性施打。"
+  src: [zap14, zap]
+- title: "用基因分數找出高風險的人"
+  stage: clinical
+  text: "把許多基因位置加總成一個分數，得分最高的五分之一，得開放性青光眼的風險約是中間族群的 4 到 5 倍。把分數加進年齡、性別、眼壓和家族史一起算，判斷會更準。這項研究只有歐洲血統的人，能不能用在台灣人身上，還要另外驗證。"
+  src: [prs]
+genes:
+- symbol: MYOC
+  text: "40 歲前發病的青少年開放性青光眼，約 10% 到 33% 有這個基因的變化。成人型只有 3% 到 5%。"
+  src: [mg-myoc]
+- symbol: CYP1B1
+  text: "3 歲前就發病的先天性青光眼，有 20% 到 40% 帶有這個基因的變化。"
+  src: [mg-cyp1b1]
+- symbol: PAX6
+  text: "變化時會造成先天性無虹膜症，同時也容易有青光眼。"
+  src: [mg-aniridia]
+trials:
+  cond: "Glaucoma"
+companies: [bayer]
+related: [cataract, myopia, uveitis, diabetic-retinopathy, macular-degeneration, retinal-detachment]
+glossary: [non-inferiority, placebo, control-group, samd, nhi-taiwan]
+sources:
+- key: nei-gltype
+  title: "Types of Glaucoma"
+  publisher: "美國國家眼科研究所（NEI）"
+  url: "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma/types-glaucoma"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nei-glaucoma
+  title: "Glaucoma"
+  publisher: "美國國家眼科研究所（NEI）"
+  url: "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma"
+  type: government
+  lang: en
+  published: "2026-08-19"
+  accessed: "2026-12-25"
+- key: shihpai-gl
+  title: "Prevalence of glaucoma in the elderly population in Taiwan: The Shihpai Eye Study"
+  publisher: "Journal of the Chinese Medical Association : JCMA"
+  url: "https://pubmed.ncbi.nlm.nih.gov/32898085/"
+  type: paper
+  lang: en
+  published: "2020-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nei-iop
+  title: "Glaucoma and Eye Pressure"
+  publisher: "美國國家眼科研究所（NEI）"
+  url: "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma/glaucoma-and-eye-pressure"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: tw-fam
+  title: "Genetic and Environmental Contributions of Primary Angle-Closure Glaucoma and Primary Open-Angle Glaucoma: A Nationwide Study in Taiwan"
+  publisher: "American journal of ophthalmology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37453473/"
+  type: paper
+  lang: en
+  published: "2023-07-13"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: gwas
+  title: "Genome-wide meta-analysis identifies 127 open-angle glaucoma loci with consistent effect across ancestries"
+  publisher: "Nature communications"
+  url: "https://pubmed.ncbi.nlm.nih.gov/33627673/"
+  type: paper
+  lang: en
+  published: "2021-02-24"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mlp-gl
+  title: "Glaucoma（Medical Encyclopedia）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/ency/article/001620.htm"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nhi-yearbook
+  title: "114 年度全民健康保險醫療統計年報（門、住診合計人數與醫療費用統計，表 4、表 13）"
+  publisher: "衛生福利部統計處"
+  url: "https://www.mohw.gov.tw/dl-104065-aac9899b-82c8-4867-aa00-b61e749c302f.html"
+  type: government
+  lang: zh-TW
+  published: "2026-12-18"
+  accessed: "2026-12-25"
+  note: "ZIP 檔。診斷碼 H00–H59（眼與附器疾病）、H25–H26 與 H28（白內障）、H40–H42（青光眼）"
+- key: light6
+  title: "Laser in Glaucoma and Ocular Hypertension (LiGHT) Trial: Six-Year Results of Primary Selective Laser Trabeculoplasty versus Eye Drops for the Treatment of Glaucoma and Ocular Hypertension"
+  publisher: "Ophthalmology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/36122660/"
+  type: paper
+  lang: en
+  published: "2022-09-17"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nei-glmed
+  title: "Glaucoma Medicines"
+  publisher: "美國國家眼科研究所（NEI）"
+  url: "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma/glaucoma-medicines"
+  type: government
+  lang: en
+  published: "2024-12-05"
+  accessed: "2026-12-25"
+- key: nei-glsx
+  title: "Glaucoma Surgery"
+  publisher: "美國國家眼科研究所（NEI）"
+  url: "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma/glaucoma-surgery"
+  type: government
+  lang: en
+  published: "2026-08-20"
+  accessed: "2026-12-25"
+- key: l-rocklatan
+  title: "Rocklatan（netarsudil／latanoprost） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ROCKLATAN%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-08-27"
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+- key: tfda-devices
+  title: "醫療器材許可證資料集"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.fda.gov.tw/data/opendata/export/68/csv"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12-17"
+  accessed: "2026-12-25"
+  note: "依品名查未註銷且未過期的許可證。"
+- key: eagle
+  title: "Effectiveness of early lens extraction for the treatment of primary angle-closure glaucoma (EAGLE): a randomised controlled trial"
+  publisher: "Lancet (London, England)"
+  url: "https://pubmed.ncbi.nlm.nih.gov/27707497/"
+  type: paper
+  lang: en
+  published: "2016-10-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-glaucoma
+  title: "藥品給付規定 14.1 高眼壓及青光眼眼用製劑"
+  publisher: "中央健康保險署條文（事審救星逐字轉載）"
+  url: "https://nhi.hematology.tw/d/14.1"
+  type: law
+  lang: zh-TW
+  published: "2025-06-01"
+  accessed: "2026-12-25"
+- key: light-vf
+  title: "Six-Year Rate of Visual Field Progression in the Laser in Glaucoma and Ocular Hypertension Trial"
+  publisher: "Ophthalmology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41043781/"
+  type: paper
+  lang: en
+  published: "2025-10-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nam-ntg
+  title: "Effects of nicotinamide supplementation in normal-tension glaucoma: a crossover placebo-controlled randomised clinical trial"
+  publisher: "The British journal of ophthalmology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41167798/"
+  type: paper
+  lang: en
+  published: "2026-03-20"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ct-nam
+  title: "Nicotinamide and Pyruvate for Open Angle Glaucoma: A Randomized Clinical Study（NCT05695027）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT05695027"
+  type: registry
+  lang: en
+  published: "2026-07-15"
+  accessed: "2026-12-25"
+- key: l-idose
+  title: "iDose TR（travoprost 眼內植入劑） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22IDOSE%20TR%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-03-18"
+  accessed: "2026-12-25"
+- key: ct-idose2
+  title: "第二代 travoprost 眼內植入劑三期試驗（NCT07495852）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT07495852"
+  type: registry
+  lang: en
+  published: "2026-03-30"
+  accessed: "2026-12-25"
+- key: fda-idose
+  title: "openFDA：iDose TR 核准紀錄（NDA218010）"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:%22IDOSE%20TR%22&limit=1"
+  type: regulator
+  lang: en
+  accessed: "2026-12-25"
+- key: zap14
+  title: "Fourteen-Year Outcome of Angle-Closure Prevention with Laser Iridotomy in the Zhongshan Angle-Closure Prevention Study: Extended Follow-up of a Randomized Controlled Trial"
+  publisher: "Ophthalmology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37030454/"
+  type: paper
+  lang: en
+  published: "2023-04-06"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: zap
+  title: "Laser peripheral iridotomy for the prevention of angle closure: a single-centre, randomised controlled trial"
+  publisher: "Lancet (London, England)"
+  url: "https://pubmed.ncbi.nlm.nih.gov/30878226/"
+  type: paper
+  lang: en
+  published: "2019-03-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: prs
+  title: "The Clinical Usefulness of a Glaucoma Polygenic Risk Score in 4 Population-Based European Ancestry Cohorts"
+  publisher: "Ophthalmology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39128550/"
+  type: paper
+  lang: en
+  published: "2024-08-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mg-myoc
+  title: "MYOC gene: MedlinePlus Genetics"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/gene/myoc/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mg-cyp1b1
+  title: "CYP1B1 gene: MedlinePlus Genetics"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/gene/cyp1b1/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mg-aniridia
+  title: "Aniridia"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/condition/aniridia/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-21
+  checkedBy: disease-checker-u
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、健保年報與給付規定、食藥署藥品與醫材許可證；更正絡可坦的作用說明，補上 LiGHT、EAGLE、ZAP 與菸鹼醯胺試驗的人數和限制"
