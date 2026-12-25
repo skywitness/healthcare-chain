@@ -1,0 +1,212 @@
+kind: disease
+nameZh: 貝西氏症
+nameEn: Behçet's disease (Behçet's syndrome)
+aliases: [貝西氏症候群, 貝塞特氏症, 貝賽特氏病]
+group: immune-joint
+depth: short
+codes:
+  icd10: [M35.2]
+  orpha: [117]
+spot: m-full-vessels
+picture: vessels
+oneLiner: 血管反覆發炎，常見口腔潰瘍，也可能傷到眼睛和大血管
+summary: 貝西氏症是全身血管反覆發炎的病。最常見的是一再復發的口腔潰瘍，加上生殖器潰瘍、皮膚紅疹、眼睛發炎和關節痛，時好時壞。它沒有單一檢查可以確診，常要好幾年才湊齊線索。只有皮膚黏膜症狀時，用藥多半能控制；一旦影響眼睛、腦或大血管，就要及早積極治療，避免失明或中風。
+mechanism:
+  text: 免疫系統反覆無故發動，動脈和靜脈都可能發炎，所以很多器官都會受影響，也可能形成血栓。研究認為，是有遺傳體質的人碰到感染或口腔、腸道菌叢失衡後引發。
+  src: [patho, mlp, nhs]
+causes:
+  - text: 確切原因不明。帶有 HLA-B51 這種免疫基因型的人風險較高。
+    src: [patho, nhs]
+  - text: 東亞、中東和地中海沿岸較常見，多在二、三十歲發病。
+    src: [nhs, mlp]
+signs:
+  - text: 主要表現是反覆的口腔潰瘍和生殖器潰瘍、類似青春痘的皮疹、眼睛紅痛或視力模糊，以及關節腫痛。發作一陣子後會消退，之後又再來。
+    src: [nhs, mlp]
+  - text: 嚴重時可能有腦膜炎、血栓、腸胃道發炎、中風和失明。
+    src: [mlp, nhs]
+detection:
+  - text: 沒有一項檢查能直接確診。醫師主要看病史：一年內至少三次口腔潰瘍，加上生殖器潰瘍、眼睛發炎、皮膚病灶、針刺反應（針扎過的皮膚一兩天內起紅點）當中的兩項，並排除其他病。
+    src: [nhs]
+numbers:
+  - label: 台灣每年新發生率
+    value: 每 10 萬人 2.40 人
+    asOf: "2011"
+    src: tw-epi
+    basis: study
+    note: 100 萬名健保對象的抽樣，2001 到 2011 年；女性和 40 到 65 歲較多，只有 18.2% 合併葡萄膜炎
+  - label: 在台灣葡萄膜炎新病人中的占比
+    value: 1.2%
+    asOf: 2023-06
+    src: tw-uveitis
+    basis: study
+    note: 15 家醫院、1,654 名新診斷病人，顯示在台灣並不多見
+care:
+  - when: 只有皮膚、黏膜或關節
+    text: 歐洲風濕病聯盟 2025 年版建議先用秋水仙素。效果不夠時，再考慮 apremilast 或腫瘤壞死因子（TNF）抑制劑等免疫藥物。
+    src: [eular]
+  - when: 影響眼睛、腦、血管或腸胃
+    text: 用類固醇加免疫抑制劑，快速壓下發炎。可能失去器官功能或危及生命時，指引鼓勵早一點用 TNF 單株抗體。通常需要眼科、神經科等一起照顧。
+    src: [eular]
+treatments:
+  - kind: drug
+    title: 秋水仙素
+    text: 用了很久的老藥，皮膚黏膜和關節症狀的第一線選擇。
+    src: [eular]
+  - kind: targeted
+    title: apremilast
+    text: 口服藥，擋住發炎細胞裡的 PDE4 酵素。207 人的三期試驗中，12 週內口腔潰瘍的累積數量約比安慰劑組少四成；常見副作用是腹瀉、噁心和頭痛。台灣核准用於貝西氏症的口腔潰瘍，但 2026 年 8 月版的健保規定只給付乾癬。
+    src: [apre-trial, tfda, nhi-apre]
+  - kind: targeted
+    title: TNF 單株抗體
+    text: infliximab、adalimumab 等藥擋住發炎訊號 TNF，用在眼睛、腦或大血管受影響的人。英國 79 名難治病人的試驗中，infliximab 和干擾素 12 週的效果相當。用這類藥較容易嚴重感染，要先檢查有沒有結核病。台灣核准 adalimumab 用於傳統治療無效的腸道貝西氏症，以及非感染性葡萄膜炎。
+    drugs: [infliximab, adalimumab]
+    src: [eular, bio-behcet, humira-label, tfda]
+taiwan:
+  - text: 依 2026 年 1 月修訂的清單，貝西氏症（清單寫作「貝賽特氏病」）列在健保重大傷病項目，證明永久有效。
+    src: [cat]
+  - text: 2026 年 12 月 1 日起，健保對 18 歲以上的非感染性葡萄膜炎，在傳統治療失敗後給付 adalimumab，但只限一個生物相似藥廠牌，且要事前審查。貝西氏症的眼睛發炎屬於這一類。
+    src: [nhi-uve]
+research:
+  - title: 下一個口服 PDE4 抑制劑
+    stage: phase3
+    text: mufemilast 和 apremilast 作用類似。中國的二期試驗有 90 人，12 週內口腔潰瘍比安慰劑組明顯少，也比較不痛，因副作用停藥的約 7%。三期試驗預計收 162 人，還沒有結果。台灣沒有核准。
+    src: [mufe-p2, mufe-p3, tfda]
+genes:
+  - symbol: HLA-B
+    text: 免疫細胞用來展示異物的蛋白質。其中 B51 型和貝西氏症關係最密切。
+    src: [patho]
+trials:
+  cond: Behcet Syndrome
+companies: [amgen, abbvie]
+related: [vasculitis, uveitis, oral-ulcer, venous-thromboembolism, crohns-disease]
+glossary: [inflammation, immune-system, monoclonal-antibody, placebo, biosimilar]
+plates: [immune-response]
+sources:
+  - key: cat
+    title: 全民健保重大傷病檔資料庫使用手冊（附重大傷病項目與診斷碼）
+    publisher: 衛生福利部
+    url: https://www.mohw.gov.tw/dl-95542-993dc24c-545f-4c24-96c9-e61c9a7c3c17.html
+    type: government
+    lang: zh-TW
+    published: "2026-01-27"
+    accessed: "2026-12-25"
+  - key: mlp
+    title: "Behcet's Syndrome"
+    publisher: "美國國家醫學圖書館 MedlinePlus"
+    url: "https://medlineplus.gov/behcetssyndrome.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhs
+    title: "Behçet's disease"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/behcets-disease/"
+    type: government
+    lang: en
+    published: "2023-04-06"
+    accessed: "2026-12-25"
+  - key: patho
+    title: "Etiopathogenesis of Behçet's disease: A systematic literature review"
+    publisher: "Clinical Immunology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40571238/"
+    type: paper
+    lang: en
+    published: "2025-06-24"
+    accessed: "2026-12-25"
+  - key: tw-epi
+    title: "Epidemiology of Behcet's Disease in Taiwan: A Population-Based Study"
+    publisher: "Ophthalmic Epidemiology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29726724/"
+    type: paper
+    lang: en
+    published: "2018-05-04"
+    accessed: "2026-12-25"
+  - key: tw-uveitis
+    title: "Epidemiology and disease patterns of uveitis in Taiwan: A nationwide multicenter analysis"
+    publisher: "Journal of the Formosan Medical Association（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42218084/"
+    type: paper
+    lang: en
+    published: "2026-05-30"
+    accessed: "2026-12-25"
+  - key: eular
+    title: "EULAR recommendations for the management of Behçet's syndrome: 2025 update"
+    publisher: "Annals of the Rheumatic Diseases（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41876291/"
+    type: paper
+    lang: en
+    published: "2026-03-23"
+    accessed: "2026-12-25"
+  - key: apre-trial
+    title: "Trial of Apremilast for Oral Ulcers in Behçet's Syndrome"
+    publisher: "New England Journal of Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31722152/"
+    type: paper
+    lang: en
+    published: "2019-11-14"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: nhi-apre
+    title: "藥品給付規定 8.2.16 Apremilast（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/8.2.16"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: bio-behcet
+    title: "Infliximab vs interferon-α in the treatment of Behçet's syndrome: clinical data from the BIO-BEHÇET'S randomized controlled trial"
+    publisher: "Rheumatology (Oxford)（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39432564/"
+    type: paper
+    lang: en
+    published: "2025-05"
+    accessed: "2026-12-25"
+  - key: humira-label
+    title: "openFDA：Humira（adalimumab）美國仿單"
+    publisher: "美國食品藥物管理局（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22HUMIRA%22&limit=1"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhi-uve
+    title: "藥品給付規定 8.2.4.10 Adalimumab：葡萄膜炎（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/8.2.4.10"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: mufe-p2
+    title: "Efficacy and safety of mufemilast in patients with Behçet's syndrome: a phase 2 randomised clinical trial"
+    publisher: "Annals of the Rheumatic Diseases（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41748391/"
+    type: paper
+    lang: en
+    published: "2026-02-25"
+    accessed: "2026-12-25"
+  - key: mufe-p3
+    title: "A Study of Efficacy and Safety of Hemay005 Tablets in Patients With Behçet's Disease"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06145893"
+    type: registry
+    lang: en
+    published: "2025-04-08"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-15
+  checkedBy: disease-checker-q
+  checkedOn: "2026-12-25"
+  notes: "補上漏寫的重大傷病資格並附官方來源；infliximab 試驗註明是難治病人；健保條件補年份；補別名。"

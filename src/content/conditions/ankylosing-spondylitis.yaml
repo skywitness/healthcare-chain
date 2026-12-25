@@ -1,0 +1,299 @@
+kind: disease
+nameZh: 僵直性脊椎炎
+nameEn: Ankylosing spondylitis (AS)
+aliases: [AS, 強直性脊椎炎, 中軸型脊椎關節炎, axSpA]
+group: immune-joint
+depth: full
+codes:
+  icd10: [M45]
+spot: m-torso-spine
+picture: spine
+oneLiner: "骨盆和脊椎的關節長期發炎，背痛僵硬，動一動反而好"
+summary: "僵直性脊椎炎是骨盆和脊椎關節長期發炎的病，多半在 40 歲以前開始，男性較多。它的背痛和一般腰痛相反，休息時更痛，活動後減輕，所以常拖好幾年才診斷出來。發炎久了，脊椎骨可能慢慢黏在一起。規律運動和消炎藥是基礎，控制不好時有生物製劑和口服標靶藥，多數人能維持正常生活。"
+mechanism:
+  text: "發炎從骨盆和脊椎相連的薦腸關節開始，再往上蔓延到一節一節的脊椎骨之間。時間久了，脊椎骨會慢慢連成一整條，背就彎不下去。這種連起來的脊椎反而容易骨折。發炎為什麼開始還不清楚，但和一種叫 HLA-B27 的免疫蛋白關係很密切。"
+  src: [mlg]
+types:
+- name: 僵直性脊椎炎（放射線中軸型）
+  nameEn: Radiographic axial spondyloarthritis
+  text: "X 光已經看得到薦腸關節受損。台灣健保的生物製劑給付以這一型為對象。"
+  src: [nct-tuli, nhi-as]
+- name: 無放射影像確認之中軸性脊椎關節炎
+  nameEn: Non-radiographic axial spondyloarthritis
+  text: "有一樣的背痛，X 光還看不出明確變化，磁振造影或抽血可能看得到發炎。這一型同樣可能影響眼睛、皮膚和腸道。"
+  src: [tfda, tra]
+causes:
+- text: "HLA-B27 是最重要的遺傳因子。病人中超過九成帶有它，但帶有它的人只有 1% 到 2% 會發病，所以驗出陽性不等於得病。"
+  src: [tw-gwas]
+- text: "其他基因也有影響，例如 ERAP1 和 IL23R。父母有病又把 HLA-B27 傳下來時，約四分之三的孩子也不會發病。"
+  src: [mlg]
+- text: "環境因素還沒有找到明確的答案。約 6% 到 10% 的病人同時有乾癬或發炎性腸道疾病，顯示這些病可能有相通的免疫問題。"
+  src: [mlg]
+signs:
+- text: "下背和臀部的痛慢慢出現，晚上、清晨和久坐久躺時最明顯，可能痛醒，活動後減輕。"
+  src: [mlp, mlg]
+- text: "時間久了，腰彎不下去，胸部擴張變小。肩、髖、膝等關節也可能腫痛，很多人覺得疲倦。"
+  src: [mlp, mlg]
+- text: "三成以上的人眼睛會發炎（虹彩炎），通常一次一隻眼睛，又紅又痛、怕光。這種情況要快點看眼科。"
+  src: [mlg, tra]
+detection:
+- text: "醫師先問背痛的特性：是否超過三個月、休息沒有比較好、運動後改善。再檢查腰椎和胸廓的活動範圍。"
+  src: [nhi-as]
+- text: "X 光看薦腸關節有沒有受損，磁振造影能更早看到發炎。"
+  src: [mlp, tfda]
+- text: "抽血驗發炎指數和 HLA-B27。這些檢查都只能輔助，沒有一項能單獨確診。"
+  src: [mlp, tw-gwas]
+numbers:
+- label: "台灣的盛行率"
+  value: "每 1 萬人約 33.7 人"
+  asOf: "2022"
+  src: tw-gwas
+  basis: study
+  note: "台灣基因研究論文引用的數字，同一篇列出亞洲平均為 18.0 人。"
+- label: "台灣病人從症狀到診斷的平均時間"
+  value: "3 年"
+  asOf: "2018"
+  src: tw-map
+  basis: study
+  note: "2017 到 2018 年網路問卷，112 名中軸型脊椎關節炎病人，平均 38.6 歲，75% 是男性。人數不多，且由病友會招募。"
+- label: "亞洲病人曾有葡萄膜炎的比例"
+  value: "21.4%"
+  asOf: "2020"
+  src: tra
+  basis: study
+  note: "台灣風濕病醫學會共識引用的統合分析。"
+care:
+- when: 所有病人
+  text: "規律運動、維持姿勢和戒菸是一輩子的功課。國際指引把非藥物治療和消炎止痛藥列為第一步。"
+  src: [asas, tra]
+- when: 用過兩種消炎藥仍活躍
+  text: "而且抽血或影像看得到發炎時，加上生物製劑或 JAK 抑制劑，通常先選 TNF 抑制劑或 IL-17 抑制劑。常發葡萄膜炎或有腸道發炎的人，優先用 TNF 單株抗體；乾癬嚴重的人，優先用 IL-17 抑制劑。"
+  src: [asas]
+- when: 藥效不好
+  text: "先重新確認診斷，也看有沒有其他疾病造成疼痛。確定是發炎還在活動，再換另一種生物製劑或標靶藥。"
+  src: [asas]
+- when: 長期緩解
+  text: "可以考慮慢慢減少生物製劑，不建議突然停掉。"
+  src: [asas]
+treatments:
+- kind: lifestyle
+  title: 運動與復健
+  text: "伸展、姿勢和呼吸運動能維持脊椎和胸廓的活動度。台灣申請生物製劑時，也要附上運動衛教證明和在家運動的聲明。"
+  src: [mlp, nhi-as]
+- kind: drug
+  title: 非類固醇消炎藥（NSAID）
+  text: "減輕疼痛和僵硬的第一線藥。長期用要注意胃、腎臟和心血管的副作用，有發炎性腸道疾病的人用了可能讓腸道惡化。"
+  src: [mlp, asas, tra]
+- kind: targeted
+  title: TNF 抑制劑
+  text: "adalimumab、etanercept、infliximab、golimumab、certolizumab 擋住 TNF 這個發炎訊號。用藥前要篩檢潛伏結核和 B 型肝炎，這在台灣特別重要。etanercept 對葡萄膜炎的保護可能較差。"
+  drugs: [adalimumab, etanercept, infliximab]
+  src: [asas, tra, tfda]
+- kind: targeted
+  title: IL-17 抑制劑
+  text: "secukinumab、ixekizumab、bimekizumab、brodalumab 擋住 IL-17，在台灣都有僵直性脊椎炎的適應症。secukinumab 用在克隆氏症的試驗沒有效果，所以有腸道發炎的人通常選 TNF 單株抗體。"
+  drugs: [secukinumab]
+  src: [asas, tfda, tra]
+- kind: drug
+  title: JAK 抑制劑
+  text: "口服藥，台灣核准 upadacitinib 和 tofacitinib 用於消炎藥無效或無法耐受的成人。整理 40 項試驗、9,671 人的分析顯示，TNF、IL-17 和 JAK 三類藥都比安慰劑有效，還分不出哪一類最好。"
+  drugs: [upadacitinib, tofacitinib]
+  src: [tfda, nma]
+- kind: surgery
+  title: 手術
+  text: "髖關節嚴重損壞時可以置換人工關節。脊椎嚴重變形的矯正手術，只用在少數人。"
+  src: [mlp, asas]
+taiwan:
+- text: "依健保 2026 年 12 月版的規定，生物製劑和 JAK 抑制劑要事前審查。條件包括年滿 18 歲、 HLA-B27 陽性、X 光有薦腸關節炎、用過至少兩種消炎藥仍無效，而且發炎指數偏高。HLA-B27 陰性的人不符合。"
+  src: [nhi-as]
+- text: "2026 年 12 月 1 日起，改用國際通用的 ASDAS 分數評估活動度，發炎指數門檻也對 Remsima 靜脈注射劑、Yuflyma 和 Erelzi 三種藥放寬。"
+  src: [nhi-as, cna]
+- text: "依 2026 年 1 月修訂的清單，僵直性脊椎炎沒有列在重大傷病項目，這點和類風濕性關節炎不同。"
+  src: [cat]
+research:
+- title: 只清掉惹事的那群 T 細胞
+  stage: phase3
+  text: "seniprutug 是一種抗體，只瞄準帶有 TRBV9 標記的 T 細胞。Biocad 公司的二期試驗收 260 人，24 週時症狀改善四成以上的比例，兩種劑量是 51.4% 和 40.8%，安慰劑 24%；常見副作用是輸注反應。三期試驗預計 421 人，也和 adalimumab 比較，登錄網站上還沒有結果。"
+  src: [elefta, leventa]
+- title: 從 HLA-B27 的上游下手
+  stage: phase1
+  text: "ERAP1 是替 HLA-B27 修剪蛋白片段的酵素。口服抑制劑 GRWD0715 在 2025 年 7 月開始人體試驗，預計收 140 人，先看安全性，再和安慰劑比較症狀與磁振造影。目前還沒有療效資料。"
+  src: [erap1, east]
+- title: 擋住 TL1A
+  stage: phase2
+  text: "TL1A 是另一個推動發炎的訊號，tulisokibart 想擋住它。二期試驗登記 315 人，比較三種劑量和安慰劑在 16 週時的改善比例，台灣有試驗點，預計 2027 年完成主要評估。"
+  src: [nct-tuli]
+- title: 用基因分數提早診斷
+  stage: clinical
+  text: "把很多基因變化加總成一個分數，區分病人和一般人的能力比單驗 HLA-B27 好。東亞人的模型表現和歐洲人接近，不過這項研究比的是分辨能力，能不能讓病人更早確診還要再證明。"
+  src: [prs]
+genes:
+- symbol: HLA-B
+  text: "幫免疫系統分辨敵我。其中的 B27 型大幅提高風險，但多數帶有它的人一生不會發病。"
+  src: [mlg]
+- symbol: ERAP1
+  text: "修剪蛋白片段，讓 HLA 蛋白展示給免疫細胞看。某些變化會影響風險，也是新藥的靶點。"
+  src: [erap1, east]
+- symbol: IL23R
+  text: "免疫細胞接收 IL-23 發炎訊號的受體。有的變化會提高風險，也有一種會降低風險。"
+  src: [il23r]
+trials: { cond: "Axial Spondyloarthritis" }
+companies: [abbvie, novartis, eli-lilly, pfizer, amgen, merck-msd]
+related: [low-back-pain, psoriatic-arthritis, uveitis, crohns-disease, ulcerative-colitis, psoriasis, herniated-disc]
+glossary: [immune-system, inflammation, biologic, biosimilar, monoclonal-antibody, kinase-inhibitor, placebo, prior-authorization, nhi-taiwan]
+sources:
+- key: mlg
+  title: "Ankylosing spondylitis: MedlinePlus Genetics"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/condition/ankylosing-spondylitis/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp
+  title: "Ankylosing spondylitis: MedlinePlus Medical Encyclopedia"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/ency/article/000420.htm"
+  type: government
+  lang: en
+  published: "2025-04-01"
+  accessed: "2026-12-25"
+- key: asas
+  title: "ASAS-EULAR recommendations for the management of axial spondyloarthritis: 2022 update"
+  publisher: "Annals of the rheumatic diseases"
+  url: "https://pubmed.ncbi.nlm.nih.gov/36270658/"
+  type: paper
+  lang: en
+  published: "2022-10-21"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tra
+  title: "Taiwan Rheumatology Association consensus recommendations for the management of axial spondyloarthritis"
+  publisher: "International Journal of Rheumatic Diseases"
+  url: "https://europepmc.org/article/PMC/PMC7004149"
+  type: paper
+  lang: en
+  published: "2020"
+  accessed: "2026-12-25"
+  note: "讀取的是 Europe PMC 全文。"
+- key: tw-gwas
+  title: "Genome-wide association study reveals ethnicity-specific SNPs associated with ankylosing spondylitis in the Taiwanese population"
+  publisher: "Journal of Translational Medicine"
+  url: "https://europepmc.org/article/PMC/PMC9746141"
+  type: paper
+  lang: en
+  published: "2022"
+  accessed: "2026-12-25"
+  note: "讀取的是 Europe PMC 全文。盛行率為該文引用的數字。"
+- key: erap1
+  title: "ERAP1 gene: MedlinePlus Genetics"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/gene/erap1/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: il23r
+  title: "IL23R gene: MedlinePlus Genetics"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/gene/il23r/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: tw-map
+  title: "The Taiwanese Map of Axial Spondyloarthritis: Living with the Condition"
+  publisher: "Medicina (Kaunas, Lithuania)"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38004011/"
+  type: paper
+  lang: en
+  published: "2023-11-07"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nma
+  title: "Early comparative effects of targeted therapies on clinical response and low-disease-activity attainment in radiographic axial spondyloarthritis: a systematic review and network meta-analysis"
+  publisher: "Frontiers in immunology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/43105063/"
+  type: paper
+  lang: en
+  published: "2026-11-13"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: elefta
+  title: "The Efficacy and Safety of BCD-180, an Anti-TRBV9+ T cell Monoclonal Antibody, in Patients with Active Radiographic Axial Spondyloarthritis: 36-week Results from the Randomized, Double-Blind, Placebo-Controlled Phase 2 Clinical Study ELEFTA"
+  publisher: "Doklady. Biochemistry and biophysics"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40353961/"
+  type: paper
+  lang: en
+  published: "2025-05-11"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: leventa
+  title: "Study of BCD-180 in Patients With Axial Spondyloarthritis (LEVENTA)（NCT06333210）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT06333210"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: east
+  title: "EAST-1 (ERAP-inhibition in Axial Spondyloarthritis Trial - 1)（NCT07047703）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT07047703"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: nct-tuli
+  title: "A Clinical Study of Tulisokibart (MK-7240) to Treat Radiographic Axial Spondyloarthritis（NCT07133633）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT07133633"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: prs
+  title: "Polygenic Risk Scores have high diagnostic capacity in ankylosing spondylitis"
+  publisher: "Annals of the rheumatic diseases"
+  url: "https://pubmed.ncbi.nlm.nih.gov/34161253/"
+  type: paper
+  lang: en
+  published: "2021-04-20"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-as
+  title: "藥品給付規定 8.2.4.3 僵直性脊椎炎生物製劑與 JAK 抑制劑（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/8.2.4.3"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: cna
+  title: "健保放寬7項自體免疫疾病藥物給付 克隆氏症、乾癬在列"
+  publisher: "中央社"
+  url: "https://www.cna.com.tw/news/ahel/202611300241.aspx"
+  type: news
+  lang: zh-TW
+  published: "2026-11-30"
+  accessed: "2026-12-25"
+- key: cat
+  title: "全民健保重大傷病檔資料庫使用手冊（附重大傷病項目與診斷碼）"
+  publisher: "衛生福利部"
+  url: "https://www.mohw.gov.tw/dl-95542-993dc24c-545f-4c24-96c9-e61c9a7c3c17.html"
+  type: government
+  lang: zh-TW
+  published: "2026-01-27"
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證與適應症；查不到有效許可證的藥視為台灣未核准。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-16
+  checkedBy: disease-checker-q
+  checkedOn: "2026-12-25"
+  notes: "無放射影像型的磁振造影說法改得較保守；開始用生物製劑的條件補上發炎證據；seniprutug 刪去來源沒有的說法；基因分數改列檢驗研究；健保規定補年份。"

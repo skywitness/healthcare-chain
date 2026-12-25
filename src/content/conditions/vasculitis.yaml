@@ -1,0 +1,284 @@
+kind: disease
+nameZh: 血管炎
+nameEn: Vasculitis
+aliases:
+  - 巨細胞動脈炎
+  - 高安氏動脈炎
+  - ANCA 相關血管炎
+  - 肉芽腫性血管炎
+  - IgA 血管炎
+group: immune-joint
+depth: short
+codes:
+  icd10:
+    - I77.6
+    - M30
+    - M31
+    - D69.0
+  orpha:
+    - 52759
+spot: m-full-vessels
+picture: vessels
+oneLiner: 免疫系統攻擊血管壁，血管發炎變窄或破裂，影響供血的器官。
+summary: 血管炎不是單一疾病，而是許多種「血管發炎」的總稱。發炎的血管可能變窄、塞住，也可能鼓起來破掉，所以症狀從紅疹、發燒，到失明、咳血、腎衰竭都有。治療多從類固醇開始，再搭配免疫抑制劑或生物製劑。2026 年這個領域有一個重大轉折：美國 FDA 指出 avacopan 的關鍵試驗結果遭到更動，歐盟在 8 月撤銷了這個藥的許可。
+mechanism:
+  text: 免疫細胞跑進血管壁，引起發炎。血管內壁腫起來，血流就變少或完全塞住；血管壁被破壞變薄，則可能鼓成動脈瘤。侵犯的血管大小不同，受害的器官也不同：大血管炎影響主動脈和頭部動脈，小血管炎多半傷皮膚、肺和腎。
+  src:
+    - nhlbi
+    - medline
+types:
+  - name: 大血管：巨細胞動脈炎與高安氏動脈炎
+    nameEn: Giant cell and Takayasu arteritis
+    text: 巨細胞動脈炎多見於年長者，會頭痛、咀嚼時下巴痛，嚴重時突然失明。高安氏動脈炎侵犯主動脈，多見於年輕女性，亞洲較多。
+    src:
+      - nhlbi
+      - nhlbi-sx
+      - gca-2026
+  - name: 小血管：ANCA 相關血管炎
+    nameEn: ANCA-associated vasculitis
+    text: 包括肉芽腫性血管炎、顯微多發性血管炎和嗜伊紅性肉芽腫併多發性血管炎。前兩種常傷鼻子、肺和腎，可能咳血，或腎功能很快變差；第三種還會影響腸胃、心臟和神經。
+    src:
+      - nhlbi
+      - eular-aav
+  - name: IgA 血管炎
+    nameEn: IgA vasculitis
+    text: 兒童最常見的類型之一，以前叫過敏性紫斑。影響皮膚、關節、腸道和腎臟。
+    src:
+      - nhlbi
+causes:
+  - text: 常常找不到原因。已知的誘因有感染、某些藥物，以及紅斑狼瘡、類風濕性關節炎等疾病。C 型肝炎也和其中一型有關。
+    src:
+      - nhlbi
+      - medline
+signs:
+  - text: 發燒、疲倦、體重減輕、關節痛和皮疹很常見，但不專屬於血管炎。突然看不見、咳血或呼吸困難時，要立刻就醫。
+    src:
+      - nhlbi
+      - nhlbi-sx
+detection:
+  - text: 沒有一種檢查能涵蓋所有類型。醫師會看症狀、驗發炎指數和 ANCA 抗體，用影像看大血管，並常常需要切一小塊組織確認。
+    src:
+      - nhlbi-dx
+      - eular-aav
+      - medline
+numbers:
+  - label: 台灣血管炎盛行率
+    value: 每十萬人 5.7 人
+    asOf: '2000'
+    src: tw-ard
+    note: 健保資料庫 100 萬人的抽樣；2001 到 2008 年每年每十萬人新增 1.2 人。當時的定義和現在的分類不完全相同
+    basis: study
+care:
+  - when: 巨細胞動脈炎
+    text: 先用類固醇，避免失明；再視情況加上 tocilizumab 或 upadacitinib，減少類固醇用量。
+    src:
+      - gca-2026
+      - select-gca
+      - nhlbi-sx
+  - when: 嚴重的 ANCA 相關血管炎
+    text: 用高劑量類固醇，加上 rituximab 或 cyclophosphamide 把病情壓下來，類固醇再逐步減量。穩定後以 rituximab 維持，防止復發。
+    src:
+      - eular-aav
+treatments:
+  - kind: drug
+    title: 類固醇
+    text: 作用快，是多數血管炎的第一線。長期使用會讓骨質流失、血糖和血壓升高，所以新藥的目標常是幫病人少用類固醇。
+    src:
+      - nhlbi-tx
+      - eular-aav
+  - kind: immuno
+    title: rituximab
+    text: 清除 B 細胞，用來控制和維持 ANCA 相關血管炎。台灣核准用於肉芽腫性血管炎和顯微多發性血管炎。
+    drugs:
+      - rituximab
+    src:
+      - eular-aav
+      - tfda
+  - kind: targeted
+    title: upadacitinib（巨細胞動脈炎）
+    text: 口服的 JAK 抑制劑。428 人的三期試驗中，用較高劑量並較快減少類固醇的組，一年內持續緩解的比例是 46.4%，只用類固醇的是 29.0%，安全性相近。台灣已核准。
+    drugs:
+      - upadacitinib
+    src:
+      - select-gca
+      - tfda
+  - kind: targeted
+    title: mepolizumab 與 benralizumab
+    text: 降低嗜伊紅性白血球，用於嗜伊紅性肉芽腫併多發性血管炎。140 人的直接比較中，緩解比例相近（56% 對 59%）。台灣兩種都已核准這個用途。
+    src:
+      - mandara
+      - tfda
+taiwan:
+  - text: 結節狀多動脈炎、巨細胞動脈炎、高安氏動脈炎等多種血管炎，依 2026 年 1 月修訂的清單列在健保重大傷病項目，證明永久有效。rituximab 用於 ANCA 血管炎，2026 年 9 月版的健保規定要求先用過 cyclophosphamide 無效、復發或不能用，並事前審查。
+    src:
+      - nhi-cat
+      - nhi-ritux
+research:
+  - title: avacopan 的關鍵試驗結果遭更動
+    stage: practice
+    text: 這個口服藥原本和類固醇等藥一起用在嚴重的 ANCA 相關血管炎，希望少用類固醇。美國 FDA 指出，已知道分組的試驗人員更動了關鍵試驗的結果，讓藥看起來有效；另外也有嚴重肝損傷的通報。FDA 在 2026 年 4 月提議撤回核准，到 12 月還沒有定案。論文已在 6 月撤回，歐盟在 8 月撤銷許可。台灣的許可證資料裡沒有這個藥。
+    src:
+      - fda-tavneos
+      - retraction
+      - ema-tavneos
+      - tfda
+  - title: 巨細胞動脈炎的新標靶
+    stage: phase3
+    text: IL-17 抑制劑 secukinumab 二期看起來有希望，三期卻失敗。目前較看好的是作用在另一種發炎訊號 GM-CSF 的抗體 mavrilimumab，初步結果不錯，還在研究。
+    src:
+      - gca-2026
+trials:
+  cond: Vasculitis
+companies:
+  - abbvie
+  - astrazeneca
+  - gsk
+  - amgen
+related:
+  - kawasaki-disease
+  - behcets-disease
+  - lupus
+  - acute-kidney-injury
+  - aortic-aneurysm-dissection
+  - stroke
+glossary:
+  - immune-system
+  - inflammation
+  - antibody
+  - fda
+  - ema
+  - tfda
+  - nhi-taiwan
+sources:
+  - key: nhlbi
+    title: What Is Vasculitis?
+    publisher: 美國國家心肺血液研究所（NHLBI）
+    url: https://www.nhlbi.nih.gov/health/vasculitis
+    type: government
+    lang: en
+    published: '2023-05-22'
+    accessed: '2026-12-25'
+  - key: nhlbi-sx
+    title: 'Vasculitis: Symptoms'
+    publisher: 美國國家心肺血液研究所（NHLBI）
+    url: https://www.nhlbi.nih.gov/health/vasculitis/symptoms
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nhlbi-dx
+    title: 'Vasculitis: Diagnosis'
+    publisher: 美國國家心肺血液研究所（NHLBI）
+    url: https://www.nhlbi.nih.gov/health/vasculitis/diagnosis
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nhlbi-tx
+    title: 'Vasculitis: Treatment'
+    publisher: 美國國家心肺血液研究所（NHLBI）
+    url: https://www.nhlbi.nih.gov/health/vasculitis/treatment
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: medline
+    title: Vasculitis
+    publisher: MedlinePlus（美國國家醫學圖書館）
+    url: https://medlineplus.gov/vasculitis.html
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: eular-aav
+    title: 'EULAR recommendations for the management of ANCA-associated vasculitis: 2022 update'
+    publisher: Annals of the rheumatic diseases
+    url: https://pubmed.ncbi.nlm.nih.gov/36927642/
+    type: paper
+    lang: en
+    published: '2024-01-02'
+    accessed: '2026-12-25'
+  - key: gca-2026
+    title: 'Unraveling giant cell arteritis: From immunopathology to emerging targeted therapies (2026 update)'
+    publisher: Autoimmunity reviews
+    url: https://pubmed.ncbi.nlm.nih.gov/42288301/
+    type: paper
+    lang: en
+    published: 2026-09
+    accessed: '2026-12-25'
+  - key: select-gca
+    title: A Phase 3 Trial of Upadacitinib for Giant-Cell Arteritis
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/40174237/
+    type: paper
+    lang: en
+    published: '2025-05-29'
+    accessed: '2026-12-25'
+  - key: mandara
+    title: Benralizumab versus Mepolizumab for Eosinophilic Granulomatosis with Polyangiitis
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/38393328/
+    type: paper
+    lang: en
+    published: '2024-03-07'
+    accessed: '2026-12-25'
+  - key: tw-ard
+    title: 'Prevalence and incidence in patients with autoimmune rheumatic diseases: a nationwide population-based study in Taiwan'
+    publisher: Arthritis care & research
+    url: https://pubmed.ncbi.nlm.nih.gov/22899470/
+    type: paper
+    lang: en
+    published: 2013-02
+    accessed: '2026-12-25'
+  - key: fda-tavneos
+    title: CDER proposes to withdraw approval of TAVNEOS
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/drug-alerts-and-statements/cder-proposes-withdraw-approval-tavneos
+    type: regulator
+    lang: en
+    published: '2026-12-14'
+    accessed: '2026-12-25'
+  - key: ema-tavneos
+    title: Tavneos
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/medicines/human/EPAR/tavneos
+    type: regulator
+    lang: en
+    published: '2026-10-30'
+    accessed: '2026-12-25'
+  - key: retraction
+    title: 'Retraction: Jayne DRW et al. Avacopan for the Treatment of ANCA-Associated Vasculitis, N Engl J Med 2021;384:599-609'
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/42377355/
+    type: paper
+    lang: en
+    published: '2026-06-29'
+    accessed: '2026-12-25'
+  - key: nhi-cat
+    title: 全民健保重大傷病檔資料庫使用手冊（附重大傷病項目與診斷碼）
+    publisher: 衛生福利部
+    url: https://www.mohw.gov.tw/dl-95542-993dc24c-545f-4c24-96c9-e61c9a7c3c17.html
+    type: government
+    lang: zh-TW
+    published: '2026-01-27'
+    accessed: '2026-12-25'
+  - key: nhi-ritux
+    title: 藥品給付規定 9.20 Rituximab（健保署條文逐字轉載）
+    publisher: 事審救星（轉載衛生福利部中央健康保險署公告）
+    url: https://nhi.hematology.tw/d/9.20
+    type: other
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-14
+  checkedBy: disease-checker-q
+  checkedOn: "2026-12-25"
+  notes: "台灣盛行率年份由 2008 改為 2000；avacopan 改寫為美國提議撤回、歐盟撤銷，不再寫「被推翻」；重大傷病來源換成有清單的健保手冊並補年份；原因的說法放緩。"

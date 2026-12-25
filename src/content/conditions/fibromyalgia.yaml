@@ -1,0 +1,148 @@
+kind: disease
+nameZh: 纖維肌痛症
+nameEn: Fibromyalgia
+aliases: [纖維肌痛, 肌纖維疼痛症, 纖維肌痛症候群]
+group: immune-joint
+depth: short
+codes:
+  icd10: [M79.7]
+spot: m-full-muscles
+picture: muscles
+oneLiner: 全身長期疼痛又疲倦，和神經系統處理疼痛的方式有關
+summary: 纖維肌痛症是全身性的長期疼痛，常伴隨疲倦、睡不好和腦袋不清楚。沒有專屬的檢查可以證明，但疼痛是真的：研究顯示，病人的大腦處理疼痛的方式和別人不同。目前無法治癒，規律活動、睡眠和心理治療是基礎，藥物幫得上一部分人，效果通常不大。
+mechanism:
+  text: 病人的大腦處理疼痛的方式和別人不同，別人不覺得痛的刺激也會痛，本來會痛的則更痛。原因還不清楚。近年有研究把病人的抗體打進小鼠，小鼠也變得怕痛，所以有人懷疑一部分病人和自體免疫有關。
+  src: [mlp, igg-mice]
+causes:
+  - text: 可能有家族傾向。女性約是男性的兩倍，年紀愈大愈常見；類風濕性關節炎、紅斑性狼瘡、僵直性脊椎炎病人也比較容易合併。
+    src: [mlp]
+signs:
+  - text: 全身痠痛、灼熱或抽痛，加上疲倦和睡眠問題。也可能注意力和記憶變差、手腳發麻，對光線、聲音和溫度敏感。
+    src: [mlp]
+  - text: 常和焦慮、憂鬱、頭痛或大腸激躁症一起出現，但這不代表疼痛是心理作用。
+    src: [mlp]
+detection:
+  - text: 沒有專屬的檢查。醫師依疼痛範圍和症狀嚴重度評分，確認持續超過三個月，並用抽血、X 光排除其他病。
+    src: [mlp, nhi-preg]
+care:
+  - when: 確診後
+    text: 通常合併幾種方法：慢慢增加活動量、改善睡眠、學會調配體力，並用認知行為治療學習和疼痛相處。一下子做太多，症狀反而加重。
+    src: [mlp, nhs]
+  - when: 仍影響生活
+    text: 加上一種藥物，過一陣子評估有沒有幫助。健保規定要定期評估：用藥三個月後疼痛分數沒有降低兩分以上，就不再續用。
+    src: [mlp, nhi-preg, nhi-dulo]
+treatments:
+  - kind: lifestyle
+    title: 運動與認知行為治療
+    text: 運動可以減輕疼痛、幫助睡眠。沒有運動習慣的人要從少量開始，可以請物理治療師協助。
+    src: [nhs, mlp]
+  - kind: drug
+    title: 調節神經訊號的藥
+    text: 台灣核准 pregabalin 和 duloxetine 用於纖維肌痛，它們也用於癲癇、神經痛或憂鬱。2026 年整理 151 項試驗、32,592 人的分析認為，這幾類藥可能讓部分人改善，但好處通常很小，證據等級低。
+    src: [tfda, nma]
+  - kind: drug
+    title: 睡前含服的 cyclobenzaprine
+    text: 舊的肌肉鬆弛劑改成舌下錠，美國 2025 年 8 月核准。三項試驗共 1,474 人，兩項比安慰劑有效，14 週後疼痛分別多降 0.4 和 0.7 分（滿分 10 分），另一項沒有差別；常見口腔發麻和不適。台灣的 cyclobenzaprine 只核准用於急性肌肉痙攣。
+    src: [tonmya-label, tonmya, tfda]
+taiwan:
+  - text: 依 2026 年 11 月的健保規定，給付 pregabalin 和 duloxetine 的條件是符合診斷標準、症狀超過三個月、疼痛達 6 分以上，由風濕免疫、神經內科、復健、疼痛專科或精神科醫師開立，兩者不能併用。
+    src: [nhi-preg, nhi-dulo]
+research:
+  - title: 清掉抗體能不能止痛
+    stage: phase2
+    text: 如果抗體真的是元凶，把它清掉應該有效。英國 63 名嚴重病人試用能降低抗體的 rozanolixizumab，12 週後對生活的影響只比安慰劑組多改善 0.5 分，整體沒有明確效果。研究者想知道，是不是只有某一群病人適合。
+    src: [rozano, igg-mice]
+trials:
+  cond: Fibromyalgia
+companies: [pfizer, eli-lilly]
+related: [depression, insomnia, irritable-bowel-syndrome, rheumatoid-arthritis, lupus, low-back-pain, tension-headache]
+glossary: [placebo, antibody, side-effect]
+sources:
+  - key: mlp
+    title: "Fibromyalgia"
+    publisher: "美國國家醫學圖書館 MedlinePlus"
+    url: "https://medlineplus.gov/fibromyalgia.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhs
+    title: "Fibromyalgia"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/fibromyalgia/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: igg-mice
+    title: "Passive transfer of fibromyalgia symptoms from patients to mice"
+    publisher: "Journal of Clinical Investigation（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34196305/"
+    type: paper
+    lang: en
+    published: "2021-07-01"
+    accessed: "2026-12-25"
+  - key: nhi-preg
+    title: "藥品給付規定 1.1.7 Pregabalin（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/1.1.7"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: nhi-dulo
+    title: "藥品給付規定 1.1.8 Duloxetine（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/1.1.8"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: nma
+    title: "Drug treatments for fibromyalgia: systematic review and network meta-analysis of randomised trials"
+    publisher: "BMJ Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42851751/"
+    type: paper
+    lang: en
+    published: "2026-10-05"
+    accessed: "2026-12-25"
+  - key: tonmya
+    title: "openFDA：Tonmya（cyclobenzaprine 舌下錠）核准紀錄"
+    publisher: "美國食品藥物管理局（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:%22TONMYA%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2025-08-15"
+    accessed: "2026-12-25"
+  - key: tonmya-label
+    title: "openFDA：Tonmya 美國仿單"
+    publisher: "美國食品藥物管理局（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22TONMYA%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-08-14"
+    accessed: "2026-12-25"
+  - key: rozano
+    title: "Efficacy and safety of rozanolixizumab in severe fibromyalgia: a phase 2A randomised, double-blind, placebo-controlled, multicentre trial"
+    publisher: "The Lancet Rheumatology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42748952/"
+    type: paper
+    lang: en
+    published: "2026-09-16"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-15
+  checkedBy: disease-checker-q
+  checkedOn: "2026-12-25"
+  notes: "舌下錠的止痛差距由 0.4 分改為兩項試驗的 0.4 和 0.7 分；健保規定補年份與診斷門檻；痛覺機轉的說法放緩。"

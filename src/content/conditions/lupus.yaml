@@ -1,0 +1,402 @@
+kind: disease
+nameZh: 全身性紅斑狼瘡
+nameEn: Systemic lupus erythematosus (SLE)
+aliases: [SLE, 紅斑性狼瘡, 蝴蝶病]
+group: immune-joint
+depth: full
+codes:
+  icd10: [M32]
+  orpha: [536]
+spot: m-head-skin
+picture: kidneys
+oneLiner: "免疫系統攻擊自己的皮膚、關節、腎臟和血液"
+summary: "全身性紅斑狼瘡是免疫系統攻擊自己多個器官的慢性病，多半在育齡女性身上發生。每個人表現不同，有人只有皮膚和關節症狀，有人腎臟、腦部或血液受影響，病情會時好時壞。目前沒有辦法斷根，治療以 hydroxychloroquine 打底，再依受影響的器官加藥。美國在 2025 和 2026 年先後核准清除 B 細胞的抗體 obinutuzumab，用於狼瘡腎炎和狼瘡本身；台灣目前只核准前者。"
+mechanism:
+  text: "身體每天都有細胞自然死亡，正常時會被清乾淨。狼瘡病人的清理出了問題，研究認為殘骸放出的物質讓免疫系統反應錯誤，做出攻擊自己的抗體。抗體沉積在腎臟等器官就會引起發炎。活動性狼瘡的成人中，有六到八成的人干擾素訊號過強，這種訊號原本是用來對付病毒的。"
+  src: [mlg, mlp, label-saph]
+types:
+- name: 全身性紅斑狼瘡
+  nameEn: Systemic lupus erythematosus
+  text: "最常說的狼瘡，可能影響皮膚、關節、腎臟、心肺、血液和神經。"
+  src: [mlp]
+- name: 狼瘡腎炎
+  nameEn: Lupus nephritis
+  text: "狼瘡影響到腎臟。要做腎臟切片看損傷的程度，沒有控制好可能走到洗腎或換腎。"
+  src: [mlp]
+- name: 皮膚型狼瘡
+  nameEn: Cutaneous (discoid) lupus
+  text: "只有皮膚症狀，沒有侵犯內臟，例如圓盤狀狼瘡。"
+  src: [mlp]
+- name: 藥物引起的狼瘡
+  nameEn: Drug-induced lupus
+  text: "估計約一成的狼瘡由藥物引發，已知可能有關的藥超過 80 種。"
+  src: [mlg]
+causes:
+- text: "多半是很多基因的小變化加在一起，影響免疫反應的方向和強度。帶有這些變化的人不一定會發病。只有極少數是單一基因造成的。"
+  src: [mlg]
+- text: "女性病人約是男性的 9 到 10 倍，高峰在 15 到 44 歲之間，所以推測和性荷爾蒙有關。"
+  src: [mlg, mlp]
+- text: "陽光、病毒感染、壓力、化學物質和某些藥物，都可能誘發或加重狼瘡。"
+  src: [mlg]
+signs:
+- text: "幾乎每個病人都有過關節痛或腫。約一半的人臉頰和鼻梁會長出像蝴蝶的紅疹，曬太陽後更明顯。"
+  src: [mlp]
+- text: "常見的還有疲倦、不明原因發燒、掉髮、嘴巴破、深呼吸時胸痛，以及手指遇冷變色。"
+  src: [mlp]
+- text: "約三分之一的人腎臟會發炎，可能出現腿腫。影響腦部時可能有頭痛、癲癇、記憶或性格改變。"
+  src: [mlg, mlp]
+detection:
+- text: "抽血驗抗核抗體（ANA）。幾乎所有狼瘡病人都是陽性，但陽性不等於狼瘡，還要合併症狀和其他檢查判斷。"
+  src: [mlp]
+- text: "抗雙股 DNA 抗體、補體 C3 和 C4 能幫助診斷，也常用來追蹤病情。血球檢查可以看出貧血或血小板減少。"
+  src: [mlp, nhi-beli]
+- text: "驗尿和腎功能是必要的檢查。懷疑腎炎時要做腎臟切片，決定治療方式。"
+  src: [mlp, eular-ln]
+numbers:
+- label: "台灣的盛行率"
+  value: "每 10 萬人 81.1 人"
+  asOf: "2011"
+  src: tw-prev
+  basis: study
+  note: "健保資料庫 100 萬人的抽樣，女性 143 人、男性 16.2 人，女性 40 到 49 歲最高。"
+- label: "台灣每年新診斷"
+  value: "每 10 萬人 8.1 人"
+  asOf: "2007"
+  src: tw-inc
+  basis: study
+  note: "2000 到 2007 年平均，共 22,182 人。期間發生率逐年下降，病人總數則增加。"
+- label: "因全身性結締組織疾病就醫的人數"
+  value: "235,043 人"
+  asOf: "2025"
+  src: yearbook
+  basis: official
+  note: "健保診斷碼 M30 到 M36，除了紅斑性狼瘡，還包含乾燥症、硬皮症等，不是狼瘡單獨的人數。"
+care:
+- when: 所有病人
+  text: "歐洲風濕病聯盟建議每位病人都用 hydroxychloroquine。防曬、打疫苗、保護心血管和骨頭也是治療的一部分。"
+  src: [eular-sle, mlp]
+- when: 病情活躍時
+  text: "類固醇用來快速壓下發炎，之後盡量減到最低，能停就停。及早加上免疫抑制劑或生物製劑，可以減少對類固醇的依賴。"
+  src: [eular-sle]
+- when: 狼瘡腎炎
+  text: "類固醇加上 mycophenolate 或低劑量 cyclophosphamide 是基礎，再視情況加上 belimumab、obinutuzumab 或鈣調磷酸酶抑制劑。美國風濕病學會建議一開始就合併用藥，完全緩解的人也要持續治療數年。"
+  src: [eular-sle, eular-ln, acr-ln]
+- when: 威脅器官或難治時
+  text: "嚴重侵犯器官時用 cyclophosphamide，反應不佳的人可以考慮 rituximab。"
+  src: [eular-sle]
+- when: 想懷孕時
+  text: "很多病人能順利懷孕生產，但狼瘡本身和部分藥物可能傷害胎兒，所以要先和醫師計畫。有嚴重心臟或腎臟問題，或帶有某些抗體的人，風險較高。"
+  src: [mlp]
+treatments:
+- kind: drug
+  title: Hydroxychloroquine
+  text: "原本是治瘧疾的藥，現在是狼瘡治療的基礎，幾乎所有病人都要長期使用。醫師會衡量復發的風險和對視網膜的毒性來決定用量。"
+  src: [mlp, eular-sle, tfda]
+- kind: drug
+  title: 類固醇與免疫抑制劑
+  text: "類固醇效果快，但長期用副作用多。mycophenolate、azathioprine、methotrexate 和 cyclophosphamide 壓低免疫反應，幫忙減少類固醇，但感染風險會增加，部分藥物會傷害胎兒。"
+  src: [mlp, eular-sle, tfda]
+- kind: targeted
+  title: Belimumab
+  text: "擋住讓 B 細胞存活的訊號（BLyS）。台灣核准用於 5 歲以上、有自體抗體，而且標準治療下病情仍然活躍的狼瘡病人，以及成人的活動性狼瘡腎炎。"
+  src: [label-ben, tfda]
+- kind: targeted
+  title: Anifrolumab
+  text: "擋住第一型干擾素的受體。台灣核准用於有自體抗體，而且標準治療下仍為中重度的成人。嚴重狼瘡腎炎和嚴重的腦部狼瘡還沒有足夠的證據。"
+  src: [label-saph, tfda]
+- kind: targeted
+  title: Obinutuzumab
+  text: "清除 B 細胞的抗體。狼瘡腎炎的三期試驗收 271 人，76 週時腎臟完全緩解的比例，加上這個藥為 46.4%，安慰劑組 33.1%；嚴重不良事件較多，主要是感染。台灣已核准用於成人活動性狼瘡腎炎。"
+  src: [regency, tfda]
+- kind: drug
+  title: 鈣調磷酸酶抑制劑
+  text: "tacrolimus 和 voclosporin 是另一類壓低免疫反應的藥，可以加在狼瘡腎炎的基礎治療上。voclosporin 在美國核准用於狼瘡腎炎，台灣沒有許可證。"
+  src: [eular-sle, label-lup, tfda]
+taiwan:
+- text: "全身性紅斑狼瘡列在重大傷病項目，依 2026 年 1 月修訂的清單，證明永久有效。領有證明的人，治療這個病免部分負擔。"
+  src: [cat, act]
+- text: "依 2026 年 11 月的規定，健保給付 belimumab 和 anifrolumab，都要事前審查。成人要先用類固醇、奎寧類藥物和免疫抑制劑合併治療滿六個月仍控制不好；belimumab 還要抗雙股 DNA 抗體陽性，而且補體偏低。狼瘡腎炎和兒童另有條件。"
+  src: [nhi-beli, nhi-anif]
+research:
+- title: 清除 B 細胞，用在狼瘡本身
+  stage: new
+  text: "ALLEGORY 試驗收了 303 名沒有增生型或膜性腎炎的活動性病人，都繼續原本的治療。一年後達到改善標準的比例，obinutuzumab 組 76.7%，安慰劑組 53.5%；嚴重不良事件為 15.9% 和 11.9%。美國在 2026 年 12 月核准這個用途，台灣目前只核准狼瘡腎炎。"
+  src: [allegory, label-gaz, fda-gaz, tfda]
+- title: CAR-T 與雙特異性抗體
+  stage: phase1
+  text: "兩種方法都想把 B 細胞徹底清空，讓免疫系統重新開始。到 2026 年 3 月，全球文獻累計 114 名難治病人接受 CAR 細胞治療，有些人之後不用再吃藥，但都沒有對照組，追蹤也短。另一種 CD3×CD19 抗體在 12 人的試驗中，可評估的 10 人裡有 6 人一年後達到緩解。"
+  src: [car-rev, tce]
+- title: 擋住 CD40 配體
+  stage: phase3
+  text: "dapirolizumab pegol 打斷 T 細胞和 B 細胞的對話。321 名中重度病人中，48 週後達到改善標準的比例，用藥組 50%，安慰劑組 35%，嚴重不良事件沒有比較多。第二項三期試驗還在收案，台灣也有試驗點，預計 2028 年完成主要評估。"
+  src: [dapi, dapi2]
+- title: TLR7/8 抑制劑，主要目標沒有達成
+  stage: phase2
+  text: "enpatoran 是口服藥，想擋住免疫系統辨認自己核酸的感應器。354 人的二期試驗沒有看到劑量越高效果越好的關係，主要目標失敗，不過各劑量的改善比例都比安慰劑高。藥廠接著針對皮膚症狀做三期試驗。"
+  src: [enpa, enpa3]
+genes:
+- symbol: STAT4
+  text: "免疫細胞收到發炎訊號後，靠它打開相關的基因。有一種常見的變化和較高的風險有關，原因還不清楚。"
+  src: [stat4]
+- symbol: IRF5
+  text: "控制干擾素等發炎訊號的產生。某些常見的變化和較高的風險有關。"
+  src: [irf5]
+- symbol: TREX1
+  text: "清除細胞裡多餘 DNA 的酵素。它無法正常工作時，可能引起一種以皮膚為主的罕見狼瘡。"
+  src: [trex1]
+trials: { cond: "Lupus Erythematosus, Systemic" }
+companies: [gsk, astrazeneca, roche, biogen, merck-kgaa, novartis]
+related: [antiphospholipid-syndrome, sjogrens-disease, rheumatoid-arthritis, systemic-sclerosis, nephrotic-syndrome, immune-thrombocytopenia, hemolytic-anemia]
+glossary: [immune-system, antibody, inflammation, biologic, monoclonal-antibody, bispecific-antibody, car-t, placebo, prior-authorization, nhi-taiwan]
+plates: [immune-response]
+sources:
+- key: stat4
+  title: "STAT4 gene: MedlinePlus Genetics"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/gene/stat4/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: irf5
+  title: "IRF5 gene: MedlinePlus Genetics"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/gene/irf5/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: trex1
+  title: "TREX1 gene: MedlinePlus Genetics"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/gene/trex1/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlg
+  title: "Systemic lupus erythematosus: MedlinePlus Genetics"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/condition/systemic-lupus-erythematosus/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp
+  title: "Systemic lupus erythematosus: MedlinePlus Medical Encyclopedia"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/ency/article/000435.htm"
+  type: government
+  lang: en
+  published: "2025-01-28"
+  accessed: "2026-12-25"
+- key: eular-sle
+  title: "EULAR recommendations for the management of systemic lupus erythematosus: 2023 update"
+  publisher: "Annals of the rheumatic diseases"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37827694/"
+  type: paper
+  lang: en
+  published: "2024-01-02"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: eular-ln
+  title: "EULAR recommendations for the management of systemic lupus erythematosus with kidney involvement: 2025 update"
+  publisher: "Annals of the rheumatic diseases"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41107121/"
+  type: paper
+  lang: en
+  published: "2025-10-16"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: acr-ln
+  title: "2024 American College of Rheumatology (ACR) Guideline for the Screening, Treatment, and Management of Lupus Nephritis"
+  publisher: "Arthritis & rheumatology (Hoboken, N.J.)"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40331662/"
+  type: paper
+  lang: en
+  published: "2025-05-07"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-prev
+  title: "The prevalence and incidence of systemic lupus erythematosus in Taiwan: a nationwide population-based study"
+  publisher: "Scientific reports"
+  url: "https://pubmed.ncbi.nlm.nih.gov/33707552/"
+  type: paper
+  lang: en
+  published: "2021-03-11"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-inc
+  title: "Nationwide population-based epidemiologic study of systemic lupus erythematosus in Taiwan"
+  publisher: "Lupus"
+  url: "https://pubmed.ncbi.nlm.nih.gov/20647248/"
+  type: paper
+  lang: en
+  published: "2010-07-20"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: yearbook
+  title: "114 年度全民健康保險醫療統計年報（表 4，門、住診合計人數統計）"
+  publisher: "衛生福利部統計處"
+  url: "https://www.mohw.gov.tw/dl-104065-aac9899b-82c8-4867-aa00-b61e749c302f.html"
+  type: government
+  lang: zh-TW
+  published: "2026-12-18"
+  accessed: "2026-12-25"
+  note: "ZIP 檔，內含門、住診合計就診統計。"
+- key: regency
+  title: "Efficacy and Safety of Obinutuzumab in Active Lupus Nephritis"
+  publisher: "The New England journal of medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39927615/"
+  type: paper
+  lang: en
+  published: "2025-02-07"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: allegory
+  title: "Efficacy and Safety of Obinutuzumab in Active Systemic Lupus Erythematosus"
+  publisher: "The New England journal of medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41789864/"
+  type: paper
+  lang: en
+  published: "2026-03-06"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: dapi
+  title: "Efficacy and safety of the CD40 ligand inhibitor dapirolizumab pegol in systemic lupus erythematosus (PHOENYCS GO): a randomised, double-blind, placebo-controlled, phase 3 trial"
+  publisher: "Lancet (London, England)"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42214397/"
+  type: paper
+  lang: en
+  published: "2026-05-29"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: dapi2
+  title: "A Study to Evaluate the Efficacy and Safety of Dapirolizumab Pegol in Systemic Lupus Erythematosus（NCT06617325）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT06617325"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: enpa
+  title: "Enpatoran, a Toll-like receptor 7/8 inhibitor, in moderate-to-severe systemic lupus erythematosus: findings from Cohort B of a multicentre, international, double-blind, placebo-controlled dose-finding phase 2 trial"
+  publisher: "Lancet (London, England)"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42107374/"
+  type: paper
+  lang: en
+  published: "2026"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: enpa3
+  title: "A Study of Enpatoran in Participants With Cutaneous Manifestations of Lupus（NCT07355218）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT07355218"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: car-rev
+  title: "CAR-based cellular therapy for refractory systemic lupus erythematosus: an overlap-controlled systematic review"
+  publisher: "Frontiers in immunology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42459686/"
+  type: paper
+  lang: en
+  published: "2026-07-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tce
+  title: "A bispecific CD3×CD19 antibody for systemic lupus erythematosus: a phase 1 trial"
+  publisher: "Nature medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42722888/"
+  type: paper
+  lang: en
+  published: "2026-09-10"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: label-saph
+  title: "openFDA：Saphnelo（anifrolumab） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22SAPHNELO%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-09-25"
+  accessed: "2026-12-25"
+- key: label-ben
+  title: "openFDA：Benlysta（belimumab） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22BENLYSTA%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-10-30"
+  accessed: "2026-12-25"
+- key: label-lup
+  title: "openFDA：Lupkynis（voclosporin） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LUPKYNIS%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-11-11"
+  accessed: "2026-12-25"
+- key: label-gaz
+  title: "openFDA：Gazyva（obinutuzumab） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22GAZYVA%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-12-11"
+  accessed: "2026-12-25"
+  note: "狼瘡的用途在 2026 年 12 月加入仿單。"
+- key: fda-gaz
+  title: "openFDA：Gazyva 核准紀錄（BLA125486）"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22BLA125486%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-12-04"
+  accessed: "2026-12-25"
+  note: "狼瘡腎炎 2025-10-17、狼瘡 2026-12-04。"
+- key: nhi-beli
+  title: "藥品給付規定 8.2.13 Belimumab（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/8.2.13"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: nhi-anif
+  title: "藥品給付規定 8.2.18 Anifrolumab（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/8.2.18"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: cat
+  title: "全民健保重大傷病檔資料庫使用手冊（附重大傷病項目與診斷碼）"
+  publisher: "衛生福利部"
+  url: "https://www.mohw.gov.tw/dl-95542-993dc24c-545f-4c24-96c9-e61c9a7c3c17.html"
+  type: government
+  lang: zh-TW
+  published: "2026-01-27"
+  accessed: "2026-12-25"
+- key: act
+  title: "全民健康保險法（第 48 條）"
+  publisher: "全國法規資料庫"
+  url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060001"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證與適應症；查不到有效許可證的藥視為台灣未核准。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-16
+  checkedBy: disease-checker-q
+  checkedOn: "2026-12-25"
+  notes: "健保規定補年份並限定為成人；台灣許可證補抗體陽性條件；「帶有變化的人大多不發病」改為不一定發病；盛行率註明抽樣來源。"

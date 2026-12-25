@@ -1,0 +1,245 @@
+kind: disease
+nameZh: 乾癬性關節炎
+nameEn: Psoriatic arthritis
+aliases:
+  - PsA
+  - 乾癬關節炎
+group: immune-joint
+depth: short
+codes:
+  icd10:
+    - L40.5
+  orpha: []
+spot: m-full-bones
+oneLiner: 和乾癬同源的免疫性關節炎，手指腳趾腫痛，拖久會變形。
+summary: 乾癬性關節炎是免疫系統攻擊關節和肌腱接點造成的發炎，常見於有乾癬的人，最多約三分之一的乾癬病人會得。它可能讓整根手指或腳趾腫得像香腸，也可能侵犯脊椎。診斷常常延誤兩年以上，而關節一旦受損就回不來。現在的生物製劑和口服標靶藥選擇很多，治療重點是早一點控制住，不讓關節壞掉。
+mechanism:
+  text: 免疫細胞放出太多發炎訊號，例如 TNF、IL-17 和 IL-23，讓皮膚、關節和肌腱連到骨頭的地方一起發炎。活動時的拉扯可能加重這種過度反應。發炎一直不停，骨頭會被侵蝕，手指甚至會變短變形。乾癬的皮膚症狀多半先出現，之後才輪到關節。
+  src:
+    - medline-gen
+    - eular
+    - psa-review
+causes:
+  - text: 和基因、環境都有關。最多約三分之一的乾癬病人會得，其中乾癬較嚴重、指甲有凹點、常關節痛、體重過重，或家人有乾癬性關節炎的人，風險比較高。
+    src:
+      - interception
+      - risk-meta
+      - medline-gen
+signs:
+  - text: 關節僵硬、腫痛，手指或腳趾整根腫起來，指甲出現凹點或剝離。侵犯脊椎時，會有背痛和頸部僵硬。
+    src:
+      - medline-gen
+detection:
+  - text: 靠醫師檢查和影像判斷。沒有皮疹或皮疹很輕時，容易和其他關節炎混淆，指甲變化和整根手指腫大是重要線索。
+    src:
+      - medline
+      - medline-gen
+numbers:
+  - label: 台灣乾癬性關節炎盛行率
+    value: 0.08%
+    asOf: '2017'
+    src: tw-psa
+    note: 健保資料；2006 年是 0.01%，每年新發生的比例則大致持平
+    basis: study
+care:
+  - when: 輕微
+    text: 短期用非類固醇消炎止痛藥。歐洲風濕病學會不建議吃口服類固醇。
+    src:
+      - eular
+  - when: 多處關節發炎
+    text: 儘快使用傳統免疫調節藥，首選是 methotrexate。控制不住就換生物製劑；皮膚也很嚴重的人，優先考慮 IL-17 或 IL-23 這一類。JAK 抑制劑多半留到生物製劑無效之後，而且要先評估病人的風險因子。
+    src:
+      - eular
+treatments:
+  - kind: drug
+    title: 傳統免疫調節藥
+    text: methotrexate、sulfasalazine、leflunomide 等，用來壓低整體的免疫反應，是手腳關節發炎時的第一步。
+    src:
+      - eular
+      - nhi-psa
+  - kind: targeted
+    title: 生物製劑
+    text: 抗體類藥物分別擋住 TNF、IL-17、IL-23 等發炎訊號，皮膚和關節可以一起改善。健保規定用藥前要篩檢結核病，並檢查 B 型肝炎。台灣核准的種類很多，包括 2025 年核准、同時擋住 IL-17A 與 IL-17F 的 bimekizumab。
+    drugs:
+      - adalimumab
+      - etanercept
+      - secukinumab
+      - guselkumab
+      - risankizumab
+      - ustekinumab
+    src:
+      - eular
+      - nhi-psa
+      - tfda
+  - kind: targeted
+    title: 口服標靶藥
+    text: upadacitinib 和 tofacitinib 抑制細胞裡的 JAK 訊號，有嚴重感染、血栓與心血管事件的警語。另一種口服藥 apremilast 在台灣也核准用於乾癬性關節炎。
+    drugs:
+      - upadacitinib
+      - tofacitinib
+    src:
+      - tfda
+      - eular
+      - upa-label
+taiwan:
+  - text: 依健保 2026 年 8 月版的規定，手腳關節發炎的病人要用生物製劑，得先符合這些條件：相隔 4 週以上的兩次評估都至少有 3 個關節腫、3 個關節痛，而且用過至少兩種傳統藥仍控制不住。用藥要事前審查。guselkumab、risankizumab 和 ustekinumab 還要先試過其他生物製劑或標靶藥。
+    src:
+      - nhi-psa
+research:
+  - title: 減重藥加生物製劑
+    stage: phase3
+    text: 乾癬性關節炎病人大多體重過重。TOGETHER-PsA 試驗收了 271 位過重或肥胖的病人，ixekizumab 加上 tirzepatide 的人，36 週時有 31.7% 同時做到關節症狀改善一半、體重減少一成，只用 ixekizumab 的只有 0.8%。只看關節症狀改善一半，則是 33.5% 和 20.4%。安全性和兩種藥原本已知的情況一致。tirzepatide 在台灣沒有核准用於關節炎。
+    src:
+      - together
+  - title: 新的口服藥 TYK2 抑制劑
+    stage: new
+    text: deucravacitinib 只擋一種叫 TYK2 的酵素。兩項三期試驗共約 1,400 人，16 週時症狀改善兩成以上的比例都是 54.2%，安慰劑組是 34.1% 和 39.4%，嚴重不良事件不到 2%。美國已核准用於乾癬性關節炎，台灣目前只核准用於乾癬。
+    src:
+      - poetyk1
+      - poetyk2
+      - sotyktu-label
+      - tfda
+genes:
+  - symbol: HLA-B
+    text: 幫免疫系統分辨敵我的基因。它的不同版本會影響得病機會、類型和嚴重程度。
+    src:
+      - medline-gen
+trials:
+  cond: Psoriatic Arthritis
+companies:
+  - novartis
+  - eli-lilly
+  - abbvie
+  - johnson-johnson
+  - bristol-myers-squibb
+related:
+  - psoriasis
+  - ankylosing-spondylitis
+  - rheumatoid-arthritis
+  - uveitis
+  - crohns-disease
+  - obesity
+glossary:
+  - immune-system
+  - inflammation
+  - monoclonal-antibody
+  - targeted-therapy
+  - nhi-taiwan
+sources:
+  - key: medline
+    title: Psoriatic Arthritis
+    publisher: MedlinePlus（美國國家醫學圖書館）
+    url: https://medlineplus.gov/psoriaticarthritis.html
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: medline-gen
+    title: Psoriatic arthritis
+    publisher: MedlinePlus Genetics（美國國家醫學圖書館）
+    url: https://medlineplus.gov/genetics/condition/psoriatic-arthritis/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: eular
+    title: 'EULAR recommendations for the management of psoriatic arthritis with pharmacological therapies: 2023 update'
+    publisher: Annals of the rheumatic diseases
+    url: https://pubmed.ncbi.nlm.nih.gov/38499325/
+    type: paper
+    lang: en
+    published: '2024-05-15'
+    accessed: '2026-12-25'
+  - key: psa-review
+    title: 'Psoriatic Arthritis: From Diagnosis to Treatment'
+    publisher: Journal of clinical medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/41303186/
+    type: paper
+    lang: en
+    published: '2025-11-17'
+    accessed: '2026-12-25'
+  - key: upa-label
+    title: openFDA：Rinvoq 美國仿單
+    publisher: 美國食品藥物管理局（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22RINVOQ%22&limit=1
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: risk-meta
+    title: 'Predictors, Risk Factors, and Incidence Rates of Psoriatic Arthritis Development in Psoriasis Patients: A Systematic Literature Review and Meta-Analysis'
+    publisher: Rheumatology and therapy
+    url: https://pubmed.ncbi.nlm.nih.gov/34596875/
+    type: paper
+    lang: en
+    published: 2021-12
+    accessed: '2026-12-25'
+  - key: interception
+    title: 'The path to interception in psoriatic disease: from conceptual clarity to clinical translation'
+    publisher: The Lancet Rheumatology
+    url: https://pubmed.ncbi.nlm.nih.gov/41587560/
+    type: paper
+    lang: en
+    published: 2026-03
+    accessed: '2026-12-25'
+  - key: tw-psa
+    title: 'Incidence, Prevalence, and Mortality of People with Psoriasis and Psoriatic Arthritis in Taiwan: A Nationwide Cohort Study'
+    publisher: Acta dermato-venereologica
+    url: https://pubmed.ncbi.nlm.nih.gov/36065746/
+    type: paper
+    lang: en
+    published: '2022-11-01'
+    accessed: '2026-12-25'
+  - key: nhi-psa
+    title: 藥品給付規定 8.2.4.4 活動性乾癬性關節炎－乾癬性周邊關節炎（健保署條文逐字轉載）
+    publisher: 事審救星（轉載衛生福利部中央健康保險署公告）
+    url: https://nhi.hematology.tw/d/8.2.4.4
+    type: other
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: together
+    title: 'Ixekizumab With Tirzepatide Achieved Greater Disease Control Than Ixekizumab Alone in Adults With Psoriatic Arthritis and Overweight or Obesity: Results From a Randomized Clinical Trial'
+    publisher: Arthritis & rheumatology (Hoboken, N.J.)
+    url: https://pubmed.ncbi.nlm.nih.gov/41903163/
+    type: paper
+    lang: en
+    published: 2026-10
+    accessed: '2026-12-25'
+  - key: poetyk1
+    title: 'Efficacy and safety of deucravacitinib, an oral, selective tyrosine kinase 2 inhibitor, in patients with active psoriatic arthritis: 52-week results from the randomised, double-blind, placebo-controlled phase 3 POETYK PsA-1 trial'
+    publisher: Annals of the rheumatic diseases
+    url: https://pubmed.ncbi.nlm.nih.gov/42562758/
+    type: paper
+    lang: en
+    published: 2026-09
+    accessed: '2026-12-25'
+  - key: poetyk2
+    title: 'Deucravacitinib in Active Psoriatic Arthritis: Efficacy and Safety Up to 52 Weeks From the Randomized, Double-Blind, Phase 3 POETYK PsA-2 Trial'
+    publisher: Arthritis & rheumatology (Hoboken, N.J.)
+    url: https://pubmed.ncbi.nlm.nih.gov/42473780/
+    type: paper
+    lang: en
+    published: '2026-07-20'
+    accessed: '2026-12-25'
+  - key: sotyktu-label
+    title: openFDA：Sotyktu 美國仿單（2026 年 6 月版）
+    publisher: 美國食品藥物管理局（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22SOTYKTU%22&limit=1
+    type: regulator
+    lang: en
+    published: '2026-06-30'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-14
+  checkedBy: disease-checker-q
+  checkedOn: "2026-12-25"
+  notes: "健保條件補年份與連續兩次評估；減重藥試驗補上主要目標與台灣核准狀態；TYK2 試驗補人數依據；用藥第一步限定為周邊關節炎。"

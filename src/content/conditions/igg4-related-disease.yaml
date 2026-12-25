@@ -1,0 +1,198 @@
+kind: disease
+nameZh: IgG4 相關疾病
+nameEn: IgG4-related disease (IgG4-RD)
+aliases: [免疫球蛋白 G4 相關疾病, IgG4-RD, 自體免疫性胰臟炎（第一型）, 米庫利茲氏病]
+group: immune-joint
+depth: short
+codes:
+  icd10: [D89.84]
+  orpha: [284264]
+spot: m-torso-pancreas
+picture: pancreas
+oneLiner: 免疫細胞讓器官腫大變硬，常被誤認成癌症，類固醇多半有效
+summary: IgG4 相關疾病是慢性發炎病，胰臟、膽管、淚腺、唾液腺、腎臟等器官會腫起來並慢慢纖維化。影像上像腫瘤，有人因此被當成胰臟癌。多發生在中老年人，男性較多。類固醇反應通常很好，但減藥後常復發。近年有藥物能大幅減少復發，美國已核准一種，台灣的許可證還沒有這個用途。
+mechanism:
+  text: 帶有 IgG4 抗體的漿細胞聚集在器官裡，周圍組織結成漩渦狀的疤。病變裡的 B 細胞和 T 細胞都參與，讓發炎和纖維化停不下來。IgG4 抗體本身扮演什麼角色，還在研究。
+  src: [patho2025, gi2026]
+causes:
+  - text: 原因不明，屬於免疫異常。日本的全基因體研究發現，某些免疫相關基因（HLA 和 FCGR2B）會影響風險。
+    src: [japan-wgs]
+signs:
+  - text: 看影響哪個器官。胰臟和膽管受影響時，最常見的是黃疸，也可能腹痛、體重下降或新發生糖尿病；淚腺和唾液腺則會腫大。有些人完全沒有感覺。
+    src: [gi2026, tx2025]
+detection:
+  - text: 靠影像、抽血和組織切片一起判斷，切片最關鍵。血中 IgG4 偏高只是線索：台北榮總回顧 845 名 IgG4 偏高的人，只有 267 人真的符合這個病。
+    src: [patho2025, vgh]
+  - text: 一定要先排除癌症、感染和其他免疫疾病，免得白白開刀，或漏掉真正的腫瘤。
+    src: [criteria, patho2025]
+numbers:
+  - label: 台北榮總確診病人的主要類型
+    value: 淚腺唾液腺合併全身型 33.3%、胰膽型 31.4%
+    asOf: 2020-05
+    src: vgh
+    basis: study
+    note: 2002 到 2020 年共 267 人，單一醫院資料
+  - label: 美國盛行率
+    value: 每 10 萬人 5.3 人
+    asOf: "2019"
+    src: us-epi
+    basis: study
+    note: 商業保險資料，女性占 57.6%，和亞洲以男性居多不同；台灣沒有查到全國性的數字
+care:
+  - when: 剛確診
+    text: 先用類固醇，多數人很快改善。膽管、腎臟或後腹腔受影響時要盡快治療，避免留下永久損傷；少數情況可以先觀察。
+    src: [tx2025, gi2026]
+  - when: 復發或不能長期用類固醇
+    text: 三到六成的人停藥或減藥後復發。醫師會加免疫抑制劑，或用清除 B 細胞的藥。
+    src: [gi2026, tx2025]
+treatments:
+  - kind: drug
+    title: 類固醇
+    text: 第一線用藥，效果快。這個病好發在中老年人，長期使用容易引起糖尿病、感染和骨頭壞死。
+    src: [gi2026]
+  - kind: targeted
+    title: 清除 B 細胞的 inebilizumab
+    text: 三期試驗讓 135 人用藥或打安慰劑，同時逐步停掉類固醇。一年內復發的比例是 10%，安慰劑組 60%；嚴重不良事件較多（18% 對 9%）。美國已核准這個用途，台灣只核准它治療泛視神經脊髓炎。
+    src: [mitigate, uplizna, tfda]
+taiwan:
+  - text: 到 2026 年 12 月，台灣沒有任何藥品的許可證列出 IgG4 相關疾病，用類固醇以外的藥多屬適應症外使用。obexelimab 和 rilzabrutinib 的三期試驗在台灣都有試驗點。
+    src: [tfda, obex-ct, rilza-ct]
+research:
+  - title: 讓 B 細胞安靜，而不是清除它
+    stage: phase3
+    text: obexelimab 讓 B 細胞安靜下來，但不清除它們。194 人的三期試驗中，一年內復發的比例是 27%，安慰劑組 55%，嚴重不良事件沒有增加（10% 對 19%），但關節痛和過敏反應較多。結果在 2026 年發表，美國還查不到核准紀錄。
+    src: [indigo]
+  - title: 口服藥 rilzabrutinib
+    stage: phase3
+    text: 擋住 B 細胞裡的 BTK 訊號。27 人的二期試驗中，七成在一年後沒有復發，也不必用類固醇，最常見的副作用是腹瀉；因為沒有對照組，正在做 170 人的三期試驗。
+    src: [rilza-p2, rilza-ct]
+trials:
+  cond: '"IgG4-Related Disease"'
+companies: [amgen, sanofi]
+related: [pancreatitis, pancreatic-cancer, sjogrens-disease, nmosd, autoimmune-liver-disease]
+glossary: [antibody, immune-system, placebo, control-group, kinase-inhibitor]
+plates: [immune-response]
+sources:
+  - key: patho2025
+    title: "IgG4-Related Disease: Current and Future Insights into Pathological Diagnosis"
+    publisher: "International Journal of Molecular Sciences"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40508133/"
+    type: paper
+    lang: en
+    published: "2025-06-01"
+    accessed: "2026-12-25"
+    note: "全文以 Europe PMC 讀取（PMC12155269）"
+  - key: gi2026
+    title: "IgG4-related disease in gastroenterology: from pathogenesis to clinical management and long-term outcomes"
+    publisher: "Journal of Gastroenterology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42070180/"
+    type: paper
+    lang: en
+    published: "2026-05-03"
+    accessed: "2026-12-25"
+    note: "全文以 Europe PMC 讀取（PMC13615997）"
+  - key: tx2025
+    title: "New Developments in the Treatment of IgG4-Related Disease: A Comprehensive Clinical Approach"
+    publisher: "Journal of Clinical Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41095851/"
+    type: paper
+    lang: en
+    published: "2025-09-25"
+    accessed: "2026-12-25"
+    note: "全文以 Europe PMC 讀取（PMC12525221）"
+  - key: japan-wgs
+    title: "IgG4-related disease in the Japanese population: a whole-genome sequencing study"
+    publisher: "The Lancet Rheumatology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41197642/"
+    type: paper
+    lang: en
+    published: "2025-11-03"
+    accessed: "2026-12-25"
+  - key: vgh
+    title: "Significance of high serum IgG4 in complete or non-full-fledged IgG4-related disease: a retrospective investigation of 845 patients（台北榮總）"
+    publisher: "Clinical Rheumatology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34455508/"
+    type: paper
+    lang: en
+    published: "2021-08-29"
+    accessed: "2026-12-25"
+  - key: criteria
+    title: "The 2019 ACR/EULAR classification criteria for IgG4-related disease"
+    publisher: "Annals of the Rheumatic Diseases（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31796497/"
+    type: paper
+    lang: en
+    published: "2019-12-03"
+    accessed: "2026-12-25"
+  - key: us-epi
+    title: "Incidence, prevalence and mortality of IgG4-related disease in the USA: a claims-based analysis of commercially insured adults"
+    publisher: "Annals of the Rheumatic Diseases（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37137671/"
+    type: paper
+    lang: en
+    published: "2023-05-03"
+    accessed: "2026-12-25"
+  - key: mitigate
+    title: "Inebilizumab for Treatment of IgG4-Related Disease（MITIGATE）"
+    publisher: "New England Journal of Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39541094/"
+    type: paper
+    lang: en
+    published: "2024-11-14"
+    accessed: "2026-12-25"
+  - key: uplizna
+    title: "openFDA：Uplizna（inebilizumab）美國仿單"
+    publisher: "美國食品藥物管理局（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22UPLIZNA%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-09-21"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: obex-ct
+    title: "A Phase 3 Study of Obexelimab in Patients With IgG4-Related Disease"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05662241"
+    type: registry
+    lang: en
+    published: "2026-12-08"
+    accessed: "2026-12-25"
+  - key: rilza-ct
+    title: "A 52-week Study of Rilzabrutinib Efficacy and Safety Compared to Placebo in Adults Diagnosed With IgG4-related Disease"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07190196"
+    type: registry
+    lang: en
+    published: "2026-12-22"
+    accessed: "2026-12-25"
+  - key: indigo
+    title: "Obexelimab for the Treatment of IgG4-Related Disease（INDIGO）"
+    publisher: "New England Journal of Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42233621/"
+    type: paper
+    lang: en
+    published: "2026-06-02"
+    accessed: "2026-12-25"
+  - key: rilza-p2
+    title: "A phase 2 trial of rilzabrutinib in IgG4-related disease"
+    publisher: "Annals of the Rheumatic Diseases（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42481271/"
+    type: paper
+    lang: en
+    published: "2026-07-21"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-15
+  checkedBy: disease-checker-q
+  checkedOn: "2026-12-25"
+  notes: "復發率、觀察與盡快治療的說法已對綜論全文；美國盛行率註明女性略多；obexelimab 補副作用、更正發表說法；適應症外使用的說法補時間。"

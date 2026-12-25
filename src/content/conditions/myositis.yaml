@@ -1,0 +1,250 @@
+kind: disease
+nameZh: 皮肌炎與多發性肌炎
+nameEn: Dermatomyositis and polymyositis
+aliases: [皮肌炎, 多發性肌炎, 發炎性肌肉病變, 特發性發炎性肌病]
+group: immune-joint
+depth: short
+codes:
+  icd10: [M33]
+spot: m-full-muscles
+picture: muscles
+oneLiner: 免疫系統攻擊肌肉，手舉不高、蹲下站不起來，有些人還起紫紅疹
+summary: 這是免疫系統攻擊自己肌肉的少見疾病。大腿、上臂慢慢無力；皮肌炎還會在眼皮、指節和胸前起紫紅色疹子。它可能影響肺和吞嚥，成人得皮肌炎時也要檢查有沒有癌症。先用類固醇，再加免疫抑制劑，多數人要長期追蹤。2026 年 8 月美國核准新的口服藥 brepocitinib 治療成人皮肌炎，台灣還沒有。
+mechanism:
+  text: 免疫細胞和抗體誤傷肌肉與小血管，肌肉長期發炎、無力。皮肌炎病人體內的第一型干擾素訊號失調，好幾種新藥就從這裡下手。
+  src: [ninds, dazu-p2]
+types:
+  - name: 皮肌炎
+    nameEn: Dermatomyositis
+    text: 肌肉無力加上特別的皮疹，小孩和成人都可能發生。成人和癌症的關係較明顯。
+    src: [mlp-dm, tw-epi]
+  - name: 多發性肌炎
+    nameEn: Polymyositis
+    text: 身體兩側的肌肉無力，沒有皮疹。
+    src: [ninds, mlp-pm]
+causes:
+  - text: 確切原因不明，多半屬於自體免疫疾病。有一部分成人是癌症引發的，切除腫瘤後症狀可能改善。
+    src: [ninds, mlp-dm]
+signs:
+  - text: 舉手梳頭、從椅子站起來、爬樓梯變得吃力，可能在幾週到幾個月內加重。皮肌炎的疹子常在臉、指節、頸部、肩膀和上胸。
+    src: [mlp-dm]
+  - text: 吞嚥困難或呼吸喘，表示可能影響到吞嚥的肌肉或肺，要儘快請醫師檢查。
+    src: [mlp-dm]
+detection:
+  - text: 抽血看肌肉酵素和自體抗體，搭配肌電圖、磁振造影，必要時取一小塊肌肉或皮膚化驗，也會檢查肺功能。
+    src: [mlp-dm]
+  - text: 確診前後三年內癌症風險較高。國際指引依類型、抗體和症狀把病人分成三級風險，再決定檢查範圍。
+    src: [imacs]
+numbers:
+  - label: 台灣每年新發生率
+    value: 皮肌炎每百萬人 7.1 人，多發性肌炎 4.4 人
+    asOf: "2007"
+    src: tw-epi
+    basis: study
+    note: 2003 到 2007 年健保重大傷病與死亡登記，50 到 59 歲最多
+  - label: 台灣皮肌炎病人合併癌症的比例
+    value: 13.8%
+    asOf: "2007"
+    src: tw-epi
+    basis: study
+    note: 同一研究；多發性肌炎為 6.2%。男性以鼻咽癌、女性以乳癌最多
+care:
+  - when: 剛確診
+    text: 先用類固醇壓下發炎，再加 methotrexate、azathioprine 等免疫抑制劑，讓類固醇能慢慢減量。同時檢查肺部、吞嚥和癌症，並由物理治療師協助維持肌力。
+    src: [mlp-dm, nhs]
+  - when: 效果不夠
+    text: 加上靜脈注射免疫球蛋白或生物製劑。
+    src: [mlp-dm]
+treatments:
+  - kind: drug
+    title: 類固醇與免疫抑制劑
+    text: 目前的主要治療。免疫抑制劑的用意，是讓類固醇能減量，甚至取代它。
+    src: [mlp-dm]
+  - kind: immuno
+    title: 靜脈注射免疫球蛋白
+    text: 取自捐血者的抗體，能調節免疫。95 名皮肌炎成人的試驗中，16 週後有改善的占 79%，安慰劑組 44%；常見頭痛、發燒和噁心，少數人發生血栓。美國已核准用於成人皮肌炎，台灣健保 2026 年 10 月版的給付項目沒有這個病。
+    src: [proderm, octagam, nhi-ivig]
+  - kind: targeted
+    title: 口服藥 brepocitinib
+    text: 擋住 JAK1 和 TYK2 兩個發炎開關。241 名先前治療無效的成人參加三期試驗，較高劑量組一年後的改善分數是 46.5，安慰劑組 31.2；嚴重感染也較多（10% 對 1%）。美國 2026 年 8 月核准，附嚴重感染、癌症和血栓等警語。台灣沒有核准。
+    src: [brepo, lisraya, lisraya-label, tfda]
+taiwan:
+  - text: 依 2026 年 1 月修訂的清單，多發性肌炎和皮肌炎都列在健保重大傷病項目，證明永久有效。
+    src: [cat]
+  - text: 台灣有試驗點參與 anifrolumab（擋干擾素訊號）和 dazukibart（擋干擾素 β）的三期試驗，都還在收案。
+    src: [jasmine, dazu-p3]
+research:
+  - title: 擋住干擾素
+    stage: phase3
+    text: dazukibart 的二期試驗有 75 人，皮膚症狀比安慰劑組改善更多，但有一名用過藥的人在追蹤期間因免疫反應失控死亡。三期試驗正在收皮肌炎和多發性肌炎病人，看肌力是否也進步，預計 2030 年才會有主要結果。
+    src: [dazu-p2, dazu-p3]
+  - title: CAR-T 清除做自體抗體的 B 細胞
+    stage: phase2
+    text: 改造病人自己的 T 細胞，用來清除 B 細胞。目前只有個案和小型試驗。一份 2025 年的個案報告中，病人緩解 9 個月後復發，再打同樣的細胞無效，改用另一種標的才又緩解。
+    src: [cart, reset]
+trials:
+  cond: '"Dermatomyositis" OR "Polymyositis" OR "Idiopathic Inflammatory Myopathies"'
+companies: [pfizer, astrazeneca]
+related: [pulmonary-fibrosis, nasopharyngeal-cancer, systemic-sclerosis, lupus, sjogrens-disease]
+glossary: [immune-system, antibody, kinase-inhibitor, car-t, boxed-warning, placebo]
+plates: [immune-response]
+sources:
+  - key: cat
+    title: 全民健保重大傷病檔資料庫使用手冊（附重大傷病項目與診斷碼）
+    publisher: 衛生福利部
+    url: https://www.mohw.gov.tw/dl-95542-993dc24c-545f-4c24-96c9-e61c9a7c3c17.html
+    type: government
+    lang: zh-TW
+    published: "2026-01-27"
+    accessed: "2026-12-25"
+  - key: ninds
+    title: "Inflammatory Myopathies"
+    publisher: "美國國家神經疾病與中風研究院（NINDS）"
+    url: "https://www.ninds.nih.gov/health-information/disorders/inflammatory-myopathies"
+    type: government
+    lang: en
+    published: "2026-03-13"
+    accessed: "2026-12-25"
+  - key: mlp-dm
+    title: "Dermatomyositis"
+    publisher: "美國國家醫學圖書館 MedlinePlus"
+    url: "https://medlineplus.gov/ency/article/000839.htm"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlp-pm
+    title: "Polymyositis - adult"
+    publisher: "美國國家醫學圖書館 MedlinePlus"
+    url: "https://medlineplus.gov/ency/article/000428.htm"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhs
+    title: "Myositis"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/myositis/"
+    type: government
+    lang: en
+    published: "2023-05-26"
+    accessed: "2026-12-25"
+  - key: tw-epi
+    title: "Incidence, cancer risk and mortality of dermatomyositis and polymyositis in Taiwan: a nationwide population study"
+    publisher: "British Journal of Dermatology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/21895620/"
+    type: paper
+    lang: en
+    published: "2011-11-03"
+    accessed: "2026-12-25"
+  - key: imacs
+    title: "International Guideline for Idiopathic Inflammatory Myopathy-Associated Cancer Screening (IMACS)"
+    publisher: "Nature Reviews Rheumatology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37945774/"
+    type: paper
+    lang: en
+    published: "2023-11-09"
+    accessed: "2026-12-25"
+  - key: proderm
+    title: "Trial of Intravenous Immune Globulin in Dermatomyositis"
+    publisher: "New England Journal of Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36198179/"
+    type: paper
+    lang: en
+    published: "2022-10-06"
+    accessed: "2026-12-25"
+  - key: octagam
+    title: "openFDA：Octagam 10% 美國仿單"
+    publisher: "美國食品藥物管理局（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22OCTAGAM%22&limit=2"
+    type: regulator
+    lang: en
+    published: "2022-04-08"
+    accessed: "2026-12-25"
+  - key: nhi-ivig
+    title: "藥品給付規定 8.1.3 高單位免疫球蛋白（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/8.1.3"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: brepo
+    title: "A Phase 3 Trial of Brepocitinib in Dermatomyositis"
+    publisher: "New England Journal of Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41910335/"
+    type: paper
+    lang: en
+    published: "2026-03-28"
+    accessed: "2026-12-25"
+  - key: lisraya
+    title: "openFDA：brepocitinib（Lisraya）核准紀錄"
+    publisher: "美國食品藥物管理局（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22BREPOCITINIB%22&limit=2"
+    type: regulator
+    lang: en
+    published: "2026-08-27"
+    accessed: "2026-12-25"
+  - key: lisraya-label
+    title: "openFDA：Lisraya（brepocitinib）美國仿單"
+    publisher: "美國食品藥物管理局（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LISRAYA%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-11-05"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: jasmine
+    title: "A Study to Investigate the Efficacy and Safety of Anifrolumab in Adult Participants With Idiopathic Inflammatory Myopathies（JASMINE）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06455449"
+    type: registry
+    lang: en
+    published: "2026-11-20"
+    accessed: "2026-12-25"
+  - key: dazu-p2
+    title: "Efficacy, safety, and target engagement of dazukibart, an IFNβ specific monoclonal antibody, in adults with dermatomyositis: phase 2 trial"
+    publisher: "The Lancet（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39798982/"
+    type: paper
+    lang: en
+    published: "2025-01-11"
+    accessed: "2026-12-25"
+  - key: dazu-p3
+    title: "A Study to Understand How the Study Medicine Dazukibart Works in People With Active Idiopathic Inflammatory Myopathies"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05895786"
+    type: registry
+    lang: en
+    published: "2026-11-25"
+    accessed: "2026-12-25"
+  - key: cart
+    title: "BCMA CAR T cells in a patient with relapsing idiopathic inflammatory myositis after initial and repeat therapy with CD19 CAR T cells"
+    publisher: "Nature Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40245922/"
+    type: paper
+    lang: en
+    published: "2025-04-17"
+    accessed: "2026-12-25"
+  - key: reset
+    title: "RESET-Myositis: Safety and Efficacy of CABA-201 in Idiopathic Inflammatory Myopathy"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06154252"
+    type: registry
+    lang: en
+    published: "2026-11-13"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-15
+  checkedBy: disease-checker-q
+  checkedOn: "2026-12-25"
+  notes: "補上漏寫的重大傷病資格並附官方來源；dazukibart 試驗補死亡個案；brepocitinib 補上試驗對象；健保免疫球蛋白規定補年份；標題改順。"

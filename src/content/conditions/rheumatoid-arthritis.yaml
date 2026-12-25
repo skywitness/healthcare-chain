@@ -1,0 +1,365 @@
+kind: disease
+nameZh: 類風濕性關節炎
+nameEn: Rheumatoid arthritis (RA)
+aliases: [RA, 類風濕關節炎, 類風溼性關節炎]
+group: immune-joint
+depth: full
+codes:
+  icd10: [M05, M06]
+spot: m-full-knee
+picture: knee
+oneLiner: "免疫系統攻擊關節內襯，手指和手腕對稱地腫痛僵硬"
+summary: "類風濕性關節炎是免疫系統誤攻關節內襯的慢性病，常從手指、手腕開始，而且左右對稱。它和關節磨損造成的退化性關節炎不同，發炎久了會破壞骨頭，也可能傷到肺和心臟。現在的做法是確診就用能改變病程的藥，把發炎壓到緩解。目前沒有辦法斷根，停藥常會復發，但早點治療有助於避免關節變形。"
+mechanism:
+  text: "關節裡有一層薄薄的內襯，叫滑膜。免疫系統不正常地攻擊它，滑膜就腫脹發炎，嚴重時侵犯旁邊的軟骨和骨頭。免疫系統出錯可能在症狀出現前好幾年就開始了，有些人還沒發病，血液裡就已經驗得到相關的抗體。"
+  src: [mlg, prev]
+types:
+- name: 血清陽性
+  nameEn: Seropositive RA
+  text: "血液裡驗得到類風濕因子或抗 CCP 抗體，多數病人屬於這一型。抗 CCP 抗體比較專一，診斷上的價值較高。"
+  src: [mlp]
+- name: 血清陰性
+  nameEn: Seronegative RA
+  text: "少數人這兩種抗體都驗不到。關節表現若很典型，而且已經排除其他關節炎，仍可能診斷為類風濕性關節炎。"
+  src: [mlp]
+- name: 反覆型風濕症
+  nameEn: Palindromic rheumatism
+  text: "嚴格說還不算類風濕性關節炎。關節一陣一陣地腫痛，發作完又恢復。其中不少人後來會變成類風濕性關節炎，所以研究常找這群人來試預防的方法。"
+  src: [palin]
+causes:
+- text: "遺傳約占風險的五到六成，影響最大的是 HLA-DRB1 基因。但它是很多基因加上環境一起造成的，不是單一基因的遺傳病。"
+  src: [mlg]
+- text: "長期抽菸是確定的危險因子，抽菸的病人症狀也比較嚴重。"
+  src: [mlg]
+- text: "女性得病的機會是男性的 2 到 3 倍，可能和荷爾蒙有關。體重過重、牙周發炎、工作上長期吸入粉塵和空氣汙染，也和較高的風險有關。"
+  src: [mlg, who]
+signs:
+- text: "手指、手腕、腳等處的關節腫、熱、痛，左右兩邊常常一起發作。早上起床時關節僵硬，常超過一小時。下背部通常不受影響。"
+  src: [mlp]
+- text: "很多人覺得疲倦，也可能低燒、變瘦或貧血。有些人皮膚下長出硬塊，或同時有眼乾、口乾。"
+  src: [mlg, mlp]
+- text: "關節以外也會發炎。肺部可能出現間質性肺病，血管硬化的風險也比較高。"
+  src: [mlg, mlp]
+detection:
+- text: "沒有單一檢查能確診。醫師看哪些關節腫痛、是否持續超過六週，再抽血驗類風濕因子、抗 CCP 抗體和發炎指數，並排除其他關節炎。"
+  src: [mlp]
+- text: "X 光、超音波或磁振造影可以看關節受損的情形。"
+  src: [mlp]
+- text: "追蹤病情常用一種叫 DAS28 的分數，把 28 個關節的腫痛數目、紅血球沉降速率和病人自評合在一起算。健保一般以大於 5.1 當作申請生物製劑的門檻，低於 2.6 算緩解。"
+  src: [nhi-ra]
+numbers:
+- label: "台灣的盛行率"
+  value: "每 10 萬人 97.5 人"
+  asOf: "2007"
+  src: tw-epi
+  basis: study
+  note: "2002 到 2007 年的重大傷病登記，女性 159.5 人、男性 37.4 人。只計入領有重大傷病證明的人。"
+- label: "台灣病人減少的平均餘命"
+  value: "4.97 年"
+  asOf: "2016"
+  src: tw-life
+  basis: study
+  note: "2003 到 2016 年新診斷的 29,352 人，和同年齡、同性別的人相比；診斷後平均再活 26.3 年。"
+- label: "全球病人數"
+  value: "1,800 萬人"
+  asOf: "2019"
+  src: who
+  basis: official
+  note: "約 70% 是女性。"
+care:
+- when: 剛確診
+  text: "先用 methotrexate，最好短期搭配類固醇，快點把發炎壓下來。目標是緩解，醫師會定期評分，沒有達標就調整。"
+  src: [eular]
+- when: 三到六個月後仍控制不好
+  text: "加上一種生物製劑。口服的 JAK 抑制劑也能考慮，但要先評估心血管疾病、癌症和血栓的風險。"
+  src: [eular]
+- when: 第一種生物製劑失效
+  text: "可以換成同類或不同類的藥。一項試驗收了 492 名用過一種 TNF 抑制劑，但效果不好或無法耐受的人，12 週後達到低疾病活動度的比例，換成 upadacitinib 的為 43.3%，換成另一種 TNF 抑制劑 adalimumab 的為 22.4%，兩組安全性相近。"
+  src: [eular, switch]
+- when: 已經穩定緩解
+  text: "可以考慮慢慢減藥，但停藥常會復發，要小心進行。"
+  src: [eular]
+treatments:
+- kind: drug
+  title: 傳統抗風濕藥
+  text: "methotrexate 最常用，另有 leflunomide、sulfasalazine 和 hydroxychloroquine。這些藥壓低免疫反應，減慢關節破壞，但要幾週到幾個月才看得出效果，用藥期間需要定期抽血監測副作用。"
+  src: [mlp, eular]
+- kind: targeted
+  title: 擋住 TNF 的生物製劑
+  text: "TNF 是推動發炎的訊號。adalimumab、etanercept、infliximab、golimumab 和 certolizumab 都是擋住它的注射藥，通常和 methotrexate 一起用。主要的風險是感染，包括結核病。台灣已有多種生物相似藥。"
+  drugs: [adalimumab, etanercept, infliximab]
+  src: [eular, safety, tfda]
+- kind: targeted
+  title: 其他機轉的生物製劑
+  text: "abatacept 壓住 T 細胞的活化，tocilizumab 擋住 IL-6，rituximab 清除 B 細胞。健保規定，要先用過 TNF 抑制劑無效或無法耐受，才能使用 rituximab（2026 年 12 月版）。"
+  drugs: [rituximab]
+  src: [prev, label-actemra, label-rituxan, nhi-rtx]
+- kind: drug
+  title: JAK 抑制劑
+  text: "口服藥，在細胞裡擋住發炎訊號。upadacitinib、tofacitinib、baricitinib 等在台灣都有許可證，用於傳統藥物反應不佳的成人。美國仿單有加框警語，提到嚴重感染、死亡、癌症、重大心血管事件和血栓。"
+  drugs: [upadacitinib, tofacitinib]
+  src: [tfda, label-rinvoq]
+- kind: drug
+  title: 止痛消炎藥與類固醇
+  text: "很快就能減輕腫痛，但單獨使用擋不住關節破壞，長期用又有副作用，所以只適合短期使用。"
+  src: [mlp]
+- kind: surgery
+  title: 復健與手術
+  text: "物理治療、運動和護具可以維持關節活動和肌力。關節嚴重損壞時，可能需要切除滑膜或置換人工關節。"
+  src: [mlp, who]
+taiwan:
+- text: "類風濕性關節炎列在重大傷病項目，依 2026 年 1 月修訂的清單，證明永久有效。領有證明的人，治療這個病免部分負擔。"
+  src: [cat, act]
+- text: "依健保 2026 年 12 月版的規定，生物製劑和 JAK 抑制劑要事前審查。一般要先用過至少兩種傳統藥物仍無效，而且 DAS28 連續兩次大於 5.1。"
+  src: [nhi-ra]
+- text: "2026 年 12 月 1 日起放寬：DAS28 大於 3.2 到 5.1，但抗體濃度和發炎指數都高、又已有骨頭侵蝕或多處關節腫脹的人，也能申請。這一項只限 Remsima 靜脈注射劑、Erelzi 和 Yuflyma 三種。"
+  src: [nhi-ra, cna]
+research:
+- title: 植入式的迷走神經刺激器
+  stage: new
+  text: "迷走神經能調節發炎。這種裝置植入體內，用電刺激這條神經。242 名對生物製劑等藥物反應不佳或無法耐受的病人中，三個月後症狀改善兩成以上的，刺激組 35.2%，假刺激組 24.2%。相關的嚴重不良事件占 1.6%，都和手術有關。美國在 2025 年 7 月核准，台灣查不到許可證。"
+  src: [reset, pma, tfda-dev]
+- title: 發病前就用藥，能不能擋住
+  stage: phase2
+  text: "213 名有抗體、關節會痛但還沒腫的人，用一年 abatacept 或安慰劑。一年內發病的分別是 6% 和 29%，兩年時為 25% 和 37%。追蹤到第四年仍晚一點發病，但差距越來越小。目前看來是延後發病，還不能說是避免。"
+  src: [prev, alto]
+- title: CAR-T：讓免疫系統重新開機
+  stage: phase1
+  text: "把病人的 T 細胞改造成專門清除 B 細胞。一項試驗替 6 名難治病人打一次，並停掉所有抗風濕藥，追蹤 36 到 52 週，6 人都改善，其中 3 人達到緩解。所有人都出現輕到中度的細胞激素釋放症候群，還要更大的試驗才能確認。"
+  src: [cart]
+- title: 用基因型挑藥，沒有比較好
+  stage: phase3
+  text: "帶有特定 HLA-DRB1 型別的人，理論上用 abatacept 會更好。AMPLIFIED 試驗讓 338 名這樣的早期病人直接比較，24 週時症狀改善五成以上的比例，abatacept 為 59%，adalimumab 為 60%。兩組副作用也相近。也就是說，這項試驗不支持靠這個型別來選藥。"
+  src: [amplified]
+genes:
+- symbol: HLA-DRB1
+  text: "幫免疫系統分辨敵我的蛋白。某些型別比較容易抓住身體自己的蛋白，是最重要的遺傳風險，但帶有它不等於會發病。"
+  src: [mlg]
+trials: { cond: "Rheumatoid Arthritis" }
+companies: [abbvie, pfizer, bristol-myers-squibb, amgen, roche, celltrion]
+related: [osteoarthritis, psoriatic-arthritis, juvenile-arthritis, sjogrens-disease, lupus, pulmonary-fibrosis]
+glossary: [immune-system, inflammation, antibody, biologic, biosimilar, kinase-inhibitor, boxed-warning, placebo, car-t, prior-authorization, nhi-taiwan]
+plates: [immune-response]
+sources:
+- key: mlg
+  title: "Rheumatoid arthritis: MedlinePlus Genetics"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/condition/rheumatoid-arthritis/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp
+  title: "Rheumatoid arthritis: MedlinePlus Medical Encyclopedia"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/ency/article/000431.htm"
+  type: government
+  lang: en
+  published: "2025-01-28"
+  accessed: "2026-12-25"
+- key: who
+  title: "Rheumatoid arthritis"
+  publisher: "世界衛生組織（WHO）"
+  url: "https://www.who.int/news-room/fact-sheets/detail/rheumatoid-arthritis"
+  type: government
+  lang: en
+  published: "2023-06-28"
+  accessed: "2026-12-25"
+- key: eular
+  title: "EULAR recommendations for the management of rheumatoid arthritis with synthetic and biologic disease-modifying antirheumatic drugs: 2025 update"
+  publisher: "Annals of the rheumatic diseases"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41826212/"
+  type: paper
+  lang: en
+  published: "2026-03-13"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: safety
+  title: "Safety of synthetic and biological DMARDs: a systematic literature review informing the 2025 update of the EULAR recommendations for the management of rheumatoid arthritis"
+  publisher: "Annals of the rheumatic diseases"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41951459/"
+  type: paper
+  lang: en
+  published: "2026-04-08"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: switch
+  title: "Upadacitinib vs adalimumab in patients with rheumatoid arthritis and a prior inadequate response or intolerance to a tumour necrosis factor inhibitor: 12-week results from the randomised, double-blind, SELECT-SWITCH study"
+  publisher: "Annals of the rheumatic diseases"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41991443/"
+  type: paper
+  lang: en
+  published: "2026-04-15"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: prev
+  title: "Abatacept in individuals at high risk of rheumatoid arthritis (APIPPRA): a randomised, double-blind, multicentre, parallel, placebo-controlled, phase 2b clinical trial"
+  publisher: "Lancet (London, England)"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38364839/"
+  type: paper
+  lang: en
+  published: "2024-02-13"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: alto
+  title: "Long-term outcomes of abatacept in individuals at risk of developing rheumatoid arthritis (ALTO): a randomised, double-blind, placebo-controlled trial"
+  publisher: "The Lancet. Rheumatology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41576971/"
+  type: paper
+  lang: en
+  published: "2026-01-20"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: palin
+  title: "Abatacept versus hydroxychloroquine for prevention of rheumatoid arthritis in individuals with palindromic rheumatism: a randomized open-label trial"
+  publisher: "Nature medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42135532/"
+  type: paper
+  lang: en
+  published: "2026-05-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: reset
+  title: "Vagus nerve-mediated neuroimmune modulation for rheumatoid arthritis: a pivotal randomized controlled trial"
+  publisher: "Nature medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41429981/"
+  type: paper
+  lang: en
+  published: "2025-12-22"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: pma
+  title: "openFDA：SetPoint System 上市前核准紀錄（P240039）"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/device/pma.json?search=pma_number:%22P240039%22"
+  type: regulator
+  lang: en
+  published: "2025-07-30"
+  accessed: "2026-12-25"
+  note: "核准日 2025-07-30。"
+- key: cart
+  title: "CD19 CAR T cell therapy for treatment-refractory seropositive rheumatoid arthritis: a phase 1 trial"
+  publisher: "Nature medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42661098/"
+  type: paper
+  lang: en
+  published: "2026-08-27"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: amplified
+  title: "A head-to-head comparison of abatacept and adalimumab in adults with early and dual seropositive rheumatoid arthritis plus HLA-DRB1 shared epitope: results from the randomised phase 3 AMPLIFIED trial"
+  publisher: "Annals of the rheumatic diseases"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42425800/"
+  type: paper
+  lang: en
+  published: "2026-07-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-epi
+  title: "Rheumatoid arthritis prevalence, incidence, and mortality rates: a nationwide population study in Taiwan"
+  publisher: "Rheumatology international"
+  url: "https://pubmed.ncbi.nlm.nih.gov/22451027/"
+  type: paper
+  lang: en
+  published: "2012-03-27"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-life
+  title: "Lifetime Risks, Life Expectancy, and Health Care Expenditures for Rheumatoid Arthritis: A Nationwide Cohort Followed Up From 2003 to 2016"
+  publisher: "Arthritis & rheumatology (Hoboken, N.J.)"
+  url: "https://pubmed.ncbi.nlm.nih.gov/33295139/"
+  type: paper
+  lang: en
+  published: "2021-03-02"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: label-rinvoq
+  title: "openFDA：Rinvoq（upadacitinib） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22RINVOQ%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-11-19"
+  accessed: "2026-12-25"
+- key: label-actemra
+  title: "openFDA：Actemra（tocilizumab） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ACTEMRA%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-11-09"
+  accessed: "2026-12-25"
+- key: label-rituxan
+  title: "openFDA：Rituxan Hycela（rituximab） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22RITUXAN%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-09-23"
+  accessed: "2026-12-25"
+- key: nhi-ra
+  title: "藥品給付規定 8.2.4.2 類風濕關節炎生物製劑與 JAK 抑制劑（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/8.2.4.2"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: nhi-rtx
+  title: "藥品給付規定 8.2.7 Rituximab 注射劑（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/8.2.7"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: cna
+  title: "健保放寬7項自體免疫疾病藥物給付 克隆氏症、乾癬在列"
+  publisher: "中央社"
+  url: "https://www.cna.com.tw/news/ahel/202611300241.aspx"
+  type: news
+  lang: zh-TW
+  published: "2026-11-30"
+  accessed: "2026-12-25"
+- key: cat
+  title: "全民健保重大傷病檔資料庫使用手冊（附重大傷病項目與診斷碼）"
+  publisher: "衛生福利部"
+  url: "https://www.mohw.gov.tw/dl-95542-993dc24c-545f-4c24-96c9-e61c9a7c3c17.html"
+  type: government
+  lang: zh-TW
+  published: "2026-01-27"
+  accessed: "2026-12-25"
+- key: act
+  title: "全民健康保險法（第 48 條）"
+  publisher: "全國法規資料庫"
+  url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060001"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證與適應症；查不到有效許可證的藥視為台灣未核准。"
+- key: tfda-dev
+  title: "醫療器材許可證資料集"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9576"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依產品英文名查有效許可證。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-16
+  checkedBy: disease-checker-q
+  checkedOn: "2026-12-25"
+  notes: "健保規定補上年份與版本，DAS28 改成給付門檻的說法；反覆型風濕症註明還不算類風濕性關節炎；AMPLIFIED 結論改成不超過摘要；用藥補上對象與限制。"

@@ -1,0 +1,244 @@
+kind: disease
+nameZh: 全身性硬化症（硬皮症）
+nameEn: Systemic sclerosis (scleroderma)
+aliases:
+  - 硬皮症
+  - SSc
+  - 全身性硬皮症
+  - CREST 症候群
+group: immune-joint
+depth: short
+codes:
+  icd10:
+    - M34
+  orpha:
+    - 90291
+spot: m-head-skin
+oneLiner: 免疫失調讓皮膚和內臟長出過多膠原蛋白，變硬、變厚。
+summary: 全身性硬化症是少見的自體免疫疾病，皮膚會變緊變硬，肺、腸胃、心臟和腎臟也可能跟著纖維化。最早的訊號常是手指遇冷變白、變紫。女性比男性多，好發在 30 到 50 歲。它目前無法治癒，但許多器官的問題有藥可以控制。肺部纖維化是主要的死因之一，也是近年新藥研究的重點。
+mechanism:
+  text: 免疫系統誤攻自己的組織，小血管受損，手指和內臟的血流變差；同時細胞被刺激，不停製造膠原蛋白，也就是疤痕的原料。皮膚因此變厚繃緊，肺和腸胃則慢慢失去彈性。每個人受影響的器官和速度差很多。
+  src:
+    - medline-gen
+    - medline
+    - veranda
+types:
+  - name: 局限型
+    nameEn: Limited cutaneous
+    text: 硬化多在手、前臂和臉。過去叫 CREST 症候群，常見手指遇冷變色、鈣化結節和食道蠕動變差。
+    src:
+      - medline-gen
+  - name: 瀰漫型
+    nameEn: Diffuse cutaneous
+    text: 軀幹、上臂和大腿也變硬，惡化較快，內臟受損也較早。
+    src:
+      - medline-gen
+causes:
+  - text: 真正原因不明。基因會影響風險，但不會直接由父母傳給孩子；某些化學物質、病毒或藥物可能是導火線。和只影響皮膚的「局部型硬皮症」是不同的病。
+    src:
+      - medline
+signs:
+  - text: 手指遇冷或緊張時發白、變紫（雷諾氏現象），手指腫脹、皮膚變緊，指尖潰瘍。也常有胃食道逆流、吞嚥困難，或活動時喘。
+    src:
+      - medline-gen
+detection:
+  - text: 醫師看皮膚變化、驗血中的自體抗體，再用肺功能、高解析度電腦斷層和心臟超音波檢查內臟。肺部問題早期可能沒感覺，所以要主動檢查。
+    src:
+      - medline-enc
+      - sensc
+      - eular
+numbers:
+  - label: 台灣全身性硬化症盛行率
+    value: 每百萬人 56.3 人
+    asOf: '2007'
+    src: tw-ssc
+    note: 2002 到 2007 年健保重大傷病資料；每年每百萬人新增 10.9 人
+    basis: study
+  - label: 台灣病人的 5 年存活率
+    value: 83.2%
+    asOf: '2007'
+    src: tw-ssc
+    note: 2002 到 2007 年新確診的 1,479 人；早於 nintedanib 等新藥，現在可能不同
+    basis: study
+care:
+  - when: 皮膚或肺部纖維化
+    text: 歐洲 2023 年更新的治療建議，把免疫抑制劑 mycophenolate、rituximab、tocilizumab 和抗纖維化藥 nintedanib 都列入選項，由醫師依皮膚、肺部的狀況組合。
+    src:
+      - eular
+  - when: 腎危象與肺動脈高壓
+    text: 血壓突然飆高、腎功能變差時要立刻就醫，常用 ACE 抑制劑這類降壓藥。肺動脈高壓則建議一確診就合併用藥。
+    src:
+      - eular
+      - medline-enc
+treatments:
+  - kind: drug
+    title: nintedanib（肺部纖維化）
+    text: 減緩肺部結疤。576 人的試驗中，一年後肺活量平均減少 52 毫升，安慰劑組減少 93 毫升，但皮膚沒有改善；76% 的人腹瀉，安慰劑組是 32%。台灣已核准用於這種肺病。
+    src:
+      - sensc
+      - tfda
+  - kind: immuno
+    title: rituximab（皮膚硬化）
+    text: 清除 B 細胞。日本 56 人的隨機試驗，24 週後皮膚硬度分數下降 6.3 分，安慰劑組反而上升 2.1 分。最常見的副作用是上呼吸道感染，兩組比例相近。這個用途台灣未核准。
+    drugs:
+      - rituximab
+    src:
+      - desires
+      - tfda
+  - kind: transplant
+    title: 自體造血幹細胞移植
+    text: 用高強度治療清除失控的免疫細胞，再輸回自己的幹細胞。75 位重症病人的試驗中，6 年存活率估計是 86%，傳統化療組是 51%；但移植組有 6% 的人死於治療本身，所以只適合少數人。
+    src:
+      - scot
+taiwan:
+  - text: 依 2026 年 1 月修訂的清單，全身性硬化症列在健保重大傷病項目，證明永久有效。依 2026 年 11 月的健保規定，nintedanib 用於相關的肺病要先用過免疫抑制劑 6 個月仍無效，由風濕免疫科和胸腔科醫師確診，並經事前審查。
+    src:
+      - nhi-cat
+      - nhi-ofev
+research:
+  - title: CD19 CAR-T 細胞治療
+    stage: phase1
+    text: 把病人自己的 T 細胞改造後，用來清掉製造自體抗體的 B 細胞。2026 年發表的 CASTLE 一／二期試驗，收了 9 位藥物無效的全身性硬化症病人，24 週時肺部疾病都沒有惡化，也沒有出現嚴重的細胞激素釋放症候群。人數很少，也沒有對照組，還不知道能維持多久。
+    src:
+      - castle
+  - title: 新口服藥 nerandomilast
+    stage: phase3
+    text: 同時針對發炎、血管和纖維化三個問題。VERANDA-SSc 試驗預計在 45 個國家收約 450 人，和安慰劑比較病情惡化的時間。
+    src:
+      - veranda
+genes:
+  - symbol: IRF5
+    text: 啟動免疫反應的基因。它的某些版本和瀰漫型有關。
+    src:
+      - medline-gen
+  - symbol: STAT4
+    text: 傳遞免疫訊號的基因。它的某個版本和局限型有關。
+    src:
+      - medline-gen
+trials:
+  cond: Systemic Sclerosis
+companies:
+  - boehringer-ingelheim
+related:
+  - pulmonary-fibrosis
+  - pulmonary-hypertension
+  - lupus
+  - myositis
+  - sjogrens-disease
+  - gerd
+glossary:
+  - immune-system
+  - car-t
+  - inflammation
+  - tfda
+  - nhi-taiwan
+sources:
+  - key: medline
+    title: Scleroderma
+    publisher: MedlinePlus（美國國家醫學圖書館）
+    url: https://medlineplus.gov/scleroderma.html
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: medline-gen
+    title: Systemic scleroderma
+    publisher: MedlinePlus Genetics（美國國家醫學圖書館）
+    url: https://medlineplus.gov/genetics/condition/systemic-scleroderma/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: medline-enc
+    title: Scleroderma
+    publisher: MedlinePlus（美國國家醫學圖書館醫學百科）
+    url: https://medlineplus.gov/ency/article/000429.htm
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: eular
+    title: 'EULAR recommendations for the treatment of systemic sclerosis: 2023 update'
+    publisher: Annals of the rheumatic diseases
+    url: https://pubmed.ncbi.nlm.nih.gov/39874231/
+    type: paper
+    lang: en
+    published: 2025-01
+    accessed: '2026-12-25'
+  - key: tw-ssc
+    title: 'Epidemiology and mortality of systemic sclerosis: a nationwide population study in Taiwan'
+    publisher: Scandinavian journal of rheumatology
+    url: https://pubmed.ncbi.nlm.nih.gov/21388247/
+    type: paper
+    lang: en
+    published: '2011'
+    accessed: '2026-12-25'
+  - key: sensc
+    title: Nintedanib for Systemic Sclerosis-Associated Interstitial Lung Disease
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/31112379/
+    type: paper
+    lang: en
+    published: '2019-06-27'
+    accessed: '2026-12-25'
+  - key: desires
+    title: 'Safety and efficacy of rituximab in systemic sclerosis (DESIRES): a double-blind, investigator-initiated, randomised, placebo-controlled trial'
+    publisher: The Lancet Rheumatology
+    url: https://pubmed.ncbi.nlm.nih.gov/38279402/
+    type: paper
+    lang: en
+    published: 2021-07
+    accessed: '2026-12-25'
+  - key: scot
+    title: Myeloablative Autologous Stem-Cell Transplantation for Severe Scleroderma
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/29298160/
+    type: paper
+    lang: en
+    published: '2018-01-04'
+    accessed: '2026-12-25'
+  - key: castle
+    title: 'CD19 CAR-T cells for treatment-refractory autoimmune diseases: the phase 1/2 CASTLE basket trial'
+    publisher: Nature Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/41501497/
+    type: paper
+    lang: en
+    published: 2026-03
+    accessed: '2026-12-25'
+  - key: veranda
+    title: 'VERANDA-SSc: study design of a phase III, randomised, placebo-controlled trial evaluating the efficacy and safety of oral nerandomilast treatment in systemic sclerosis'
+    publisher: Journal of scleroderma and related disorders
+    url: https://pubmed.ncbi.nlm.nih.gov/42991098/
+    type: paper
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: nhi-cat
+    title: 全民健保重大傷病檔資料庫使用手冊（附重大傷病項目與診斷碼）
+    publisher: 衛生福利部
+    url: https://www.mohw.gov.tw/dl-95542-993dc24c-545f-4c24-96c9-e61c9a7c3c17.html
+    type: government
+    lang: zh-TW
+    published: '2026-01-27'
+    accessed: '2026-12-25'
+  - key: nhi-ofev
+    title: 藥品給付規定 6.2.7 Nintedanib、pirfenidone（健保署條文逐字轉載）
+    publisher: 事審救星（轉載衛生福利部中央健康保險署公告）
+    url: https://nhi.hematology.tw/d/6.2.7
+    type: other
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-14
+  checkedBy: disease-checker-q
+  checkedOn: "2026-12-25"
+  notes: "重大傷病來源換成有清單內容的健保手冊；「研究最集中」等無來源說法刪改；健保給付條件補齊並註明版本；CAR-T 改列 1/2 期。"

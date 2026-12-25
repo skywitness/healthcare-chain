@@ -1,0 +1,205 @@
+kind: disease
+nameZh: 幼年型特發性關節炎
+nameEn: Juvenile idiopathic arthritis (JIA)
+aliases: [JIA, 幼年型慢性關節炎, 幼年型類風濕性關節炎, 兒童關節炎]
+group: immune-joint
+depth: short
+codes:
+  icd10: [M08]
+  orpha: [92]
+spot: m-full-knee
+picture: knee
+oneLiner: 16 歲以前發生的慢性關節炎，孩子可能不喊痛，只是跛行
+summary: 幼年型特發性關節炎是兒童最常見的慢性關節炎，在 16 歲以前發病，分成七種類型。多半是免疫系統誤攻關節。台灣和歐美不同，以男孩較多的「接骨點發炎相關型」最常見。早點用藥可以保住關節；眼睛可能悄悄發炎，要另外檢查。
+mechanism:
+  text: 平常發炎會在組織修好後停止。這種病的發炎停不下來，久了傷到關節，也影響發育；有些類型還會波及眼睛、皮膚或內臟。
+  src: [mlg, mlp]
+types:
+  - name: 接骨點發炎相關型
+    nameEn: Enthesitis-related arthritis (ERA)
+    text: 肌腱連到骨頭的地方疼痛，常在髖、膝和腳。台灣約占四成，男孩為主。
+    src: [mlg, ntuh]
+  - name: 少關節型與多關節型
+    nameEn: Oligoarticular and polyarticular JIA
+    text: 以前六個月影響的關節數區分，四個以下是少關節型，歐美最常見，眼睛較容易發炎；五個以上是多關節型。
+    src: [mlg]
+  - name: 全身型
+    nameEn: Systemic JIA (Still's disease)
+    text: 每天高燒至少兩週，可能合併紅疹、淋巴結和肝脾腫大。
+    src: [mlg]
+causes:
+  - text: 遺傳體質加上感染等環境因素，確切原因不明。
+    src: [mlg]
+signs:
+  - text: 關節腫、痛、熱、僵硬。孩子不一定會說痛，早期可能只是早上或久坐後走路跛、動作笨拙。
+    src: [mlp]
+  - text: 有些類型會發高燒、起疹子、淋巴結腫大、長得慢，或眼睛發炎。
+    src: [mlp]
+detection:
+  - text: 沒有單一檢查能確診。醫師靠病史、身體檢查、抽血和影像判斷。台灣的專家共識強調，眼科和兒童風濕科要互相轉介，免得眼睛發炎傷到視力。
+    src: [mlp, tw-uveitis-rec]
+numbers:
+  - label: 台灣 16 歲以下盛行率
+    value: 每 10 萬人 18.0 到 24.2 人
+    asOf: "2020"
+    src: tw-nhird
+    basis: study
+    note: 健保資料，2011 到 2020 年共 2,033 名病人；每年新發生約 5 到 7 人，男孩略多
+care:
+  - when: 關節發炎
+    text: 輕的從短期消炎藥和關節內注射類固醇開始；影響較大或預後較差時用 methotrexate，不夠再換生物製劑或口服 JAK 抑制劑。搭配物理治療維持活動。
+    src: [panlar, mlp, nhi-jia]
+  - when: 全身型
+    text: 國際建議早一點用擋住 IL-1 或 IL-6 的生物製劑，類固醇只短期使用。
+    src: [still]
+treatments:
+  - kind: drug
+    title: methotrexate
+    text: 傳統的免疫調節藥，壓低過度活躍的免疫反應。健保規定多半要先用它充分治療三個月以上，效果不好才給付生物製劑。
+    src: [nhi-jia]
+  - kind: targeted
+    title: 生物製劑
+    text: 擋住特定的發炎訊號，例如 TNF（etanercept、adalimumab）、IL-6（tocilizumab）、IL-1（canakinumab，用於全身型）、IL-17（secukinumab，用於接骨點型）。台灣都有兒童關節炎的核准用途。
+    drugs: [etanercept, adalimumab, secukinumab]
+    src: [tfda]
+  - kind: targeted
+    title: 口服 JAK 抑制劑
+    text: tofacitinib 和 baricitinib 不必打針，台灣核准 2 歲以上、其他藥反應不佳或無法耐受的孩子使用；2026 年 12 月版的健保規定，兒童部分只列 tofacitinib。
+    drugs: [tofacitinib]
+    src: [tfda, nhi-jia]
+taiwan:
+  - text: 依 2026 年 1 月修訂的清單，幼年型特發性關節炎併在「類風濕關節炎」項下（診斷碼 M08），列為健保重大傷病，證明永久有效。
+    src: [cat]
+  - text: 台灣兒童過敏氣喘免疫及風濕病醫學會（TAPAAI）已針對本地常見的類型發表診療指引。依 2026 年 12 月版的健保規定，生物製劑和 tofacitinib 要事前審查，並限小兒過敏免疫或風濕病專科醫師開立。
+    src: [tw-guide, nhi-jia]
+research:
+  - title: 病情穩定後停藥會怎樣
+    stage: practice
+    text: 87 名眼睛和關節都已穩定一年以上的孩子，繼續打 adalimumab 的有 14% 復發，改打安慰劑的有 68%，試驗因此提早結束。復發的人重新用藥後都再度控制住。四件嚴重不良事件都發生在繼續用藥的一組。
+    src: [adjust]
+  - title: 給接骨點型的新選擇
+    stage: phase3
+    text: ixekizumab 也是擋 IL-17 的抗體。101 名接骨點型或乾癬型孩子的三期試驗中，沒用過生物製劑的人 16 週後有 90% 症狀改善至少三成，沒有重度副作用。但這是開放標示試驗，adalimumab 對照組只有 20 人，不能說哪個比較好。台灣還沒有核准這個用途。
+    src: [cospirit, tfda]
+genes:
+  - symbol: HLA-B
+    text: 台大醫院的接骨點型病人，97% 帶有 HLA-B27 型。
+    src: [ntuh]
+trials:
+  cond: '"Juvenile Idiopathic Arthritis" OR "Arthritis, Juvenile"'
+companies: [abbvie, novartis, eli-lilly, pfizer]
+related: [ankylosing-spondylitis, rheumatoid-arthritis, psoriatic-arthritis, uveitis, kawasaki-disease]
+glossary: [immune-system, inflammation, biologic, kinase-inhibitor, placebo, control-group]
+plates: [immune-response]
+sources:
+  - key: cat
+    title: 全民健保重大傷病檔資料庫使用手冊（附重大傷病項目與診斷碼）
+    publisher: 衛生福利部
+    url: https://www.mohw.gov.tw/dl-95542-993dc24c-545f-4c24-96c9-e61c9a7c3c17.html
+    type: government
+    lang: zh-TW
+    published: "2026-01-27"
+    accessed: "2026-12-25"
+  - key: mlp
+    title: "Juvenile Arthritis"
+    publisher: "美國國家醫學圖書館 MedlinePlus"
+    url: "https://medlineplus.gov/juvenilearthritis.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlg
+    title: "Juvenile idiopathic arthritis"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/condition/juvenile-idiopathic-arthritis/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ntuh
+    title: "Enthesitis-related arthritis is the most common category of juvenile idiopathic arthritis in Taiwan and presents persistent active disease"
+    publisher: "Pediatric Rheumatology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31443722/"
+    type: paper
+    lang: en
+    published: "2019-08-23"
+    accessed: "2026-12-25"
+  - key: still
+    title: "EULAR/PReS recommendations for the diagnosis and management of Still's disease, comprising systemic juvenile idiopathic arthritis and adult-onset Still's disease"
+    publisher: "Annals of the Rheumatic Diseases（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39317417/"
+    type: paper
+    lang: en
+    published: "2024-11-14"
+    accessed: "2026-12-25"
+  - key: tw-uveitis-rec
+    title: "Taiwan ocular inflammation society consensus recommendations for the management of juvenile idiopathic arthritis-associated uveitis"
+    publisher: "Journal of the Formosan Medical Association（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38423923/"
+    type: paper
+    lang: en
+    published: "2024-02-28"
+    accessed: "2026-12-25"
+  - key: tw-nhird
+    title: "The epidemiology and biologics treatment patterns of juvenile idiopathic arthritis in Taiwan: an 8-year follow-up"
+    publisher: "Frontiers in Immunology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41476969/"
+    type: paper
+    lang: en
+    published: "2025-12-16"
+    accessed: "2026-12-25"
+  - key: tw-guide
+    title: "Taiwan guideline for the diagnosis and management of juvenile idiopathic arthritis: Consensus statement of the Taiwan Academy of Pediatric Allergy, Asthma and Immunology"
+    publisher: "Journal of Microbiology, Immunology and Infection（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40514341/"
+    type: paper
+    lang: en
+    published: "2025-06-09"
+    accessed: "2026-12-25"
+  - key: nhi-jia
+    title: "藥品給付規定 8.2.4.1 兒童治療部分（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/8.2.4"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: adjust
+    title: "Stopping of adalimumab in juvenile idiopathic arthritis-associated uveitis (ADJUST): a multicentre, double-masked, randomised controlled trial"
+    publisher: "The Lancet（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39863370/"
+    type: paper
+    lang: en
+    published: "2025-01-25"
+    accessed: "2026-12-25"
+  - key: cospirit
+    title: "Ixekizumab in children with active psoriatic and enthesitis-related juvenile idiopathic arthritis (COSPIRIT-JIA)"
+    publisher: "The Lancet Rheumatology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41785908/"
+    type: paper
+    lang: en
+    published: "2026-03-02"
+    accessed: "2026-12-25"
+  - key: panlar
+    title: "Pan American League of Associations for Rheumatology: Recommendations for the Treatment of Oligoarticular Juvenile Idiopathic Arthritis"
+    publisher: "Journal of Clinical Rheumatology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41728909/"
+    type: paper
+    lang: en
+    published: "2026-02-23"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-15
+  checkedBy: disease-checker-q
+  checkedOn: "2026-12-25"
+  notes: "補上漏寫的重大傷病資格並附官方來源；學會名稱與指引年份更正；停藥試驗補上嚴重不良事件、改列既有做法；健保條文補年份與適用類型。"

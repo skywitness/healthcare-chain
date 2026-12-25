@@ -1,0 +1,146 @@
+kind: disease
+nameZh: 抗磷脂症候群
+nameEn: Antiphospholipid syndrome (APS)
+aliases: [抗磷脂抗體症候群, APS, APLS]
+group: immune-joint
+depth: short
+codes:
+  icd10: [D68.61]
+  orpha: [80]
+spot: m-full-vessels
+picture: vessels
+oneLiner: 免疫系統做錯抗體，讓血液太容易凝固，也可能造成反覆流產
+summary: 抗磷脂症候群是自體免疫疾病：身體製造的抗體讓血液容易形成血栓，可能塞住腿、肺或腦的血管，也可能造成反覆流產和子癲前症。女性和紅斑性狼瘡病人較多。目前無法治癒，但抗凝血藥能減少血栓。有一點很重要：新型口服抗凝血藥用在這個病，中風風險比 warfarin 高。
+mechanism:
+  text: 這類抗體攻擊細胞膜上的磷脂和相關蛋白質，動脈和靜脈都更容易長血栓。有些人只有抗體，一輩子都沒有發作；感染、手術、某些藥物或吸菸可能成為導火線。
+  src: [nhlbi, nhs]
+causes:
+  - text: 確切原因不明。兩到三成的紅斑性狼瘡病人帶有這類抗體，其中約三分之一會長血栓。C 型肝炎、愛滋病毒等感染也可能引發。
+    src: [nhlbi]
+signs:
+  - text: 看血栓塞在哪裡：腿部腫痛發熱、胸痛和喘，或突然說話不清楚。這些可能是肺栓塞、心肌梗塞或中風，要立即就醫。
+    src: [nhlbi, nhs]
+  - text: 懷孕時可能反覆流產、子癲前症或早產。少數人皮膚有網狀紅紋，或長期頭痛。
+    src: [nhs, nhlbi]
+detection:
+  - text: 抽血驗三種抗體：狼瘡抗凝血因子、抗心磷脂抗體和抗 β2 醣蛋白 I 抗體。要相隔約三個月驗到兩次，而且有過血栓或懷孕問題，才能確診。
+    src: [nhlbi, nhs]
+numbers:
+  - label: 台灣與南韓的每年新發生率
+    value: 每 10 萬人 0.50 到 0.82 人
+    asOf: "2026"
+    src: asia
+    basis: study
+    note: 2026 年系統性回顧彙整兩地的人口研究；病人總數約每 10 萬人 5 到 7 人，女性較多
+care:
+  - when: 已經長過血栓
+    text: 通常長期服用抗凝血藥 warfarin，並定期抽血調整。停藥後再發的機會高，多數人要一直用下去。
+    src: [nhs]
+  - when: 懷孕
+    text: 標準做法是低劑量阿斯匹靈加上肝素注射，研究中活產率較高。warfarin 可能傷害胎兒，所以懷孕前要先和醫師討論。
+    src: [impact, asia, warfarin-label]
+treatments:
+  - kind: drug
+    title: warfarin 與肝素
+    text: 防止新血栓、避免舊血栓變大。容易和其他藥物、食物互相影響，也有出血風險。
+    src: [nhlbi, warfarin-label]
+  - kind: drug
+    title: 新型口服抗凝血藥要小心
+    text: 整理四項試驗、472 人的分析發現，用 rivaroxaban 這類新藥的人，動脈血栓（主要是中風）的機會明顯比 warfarin 高，出血則差不多。在三種抗體都陽性或曾有動脈血栓的人身上，效果特別不足。
+    src: [doac, review2026]
+taiwan:
+  - text: 台灣核准 warfarin、肝素等抗凝血藥。用來調整免疫的藥，目前都沒有抗磷脂症候群的適應症。
+    src: [tfda]
+research:
+  - title: 從源頭減少抗體
+    stage: phase2
+    text: 就算好好服用抗凝血藥，約四分之一的人仍會復發。研究者正在試用清除 B 細胞或漿細胞的藥、擋干擾素的 anifrolumab，以及 CAR-T。多數還是小型二期試驗或個案，證據不足。
+    src: [review2026, anif]
+  - title: 高風險懷孕加一種抗發炎藥
+    stage: phase2
+    text: 51 名高風險孕婦在標準治療外加上幾乎不會通過胎盤的 certolizumab，嚴重併發症的比例是 17.6%，過去類似病人約 40%。這個試驗沒有同時的對照組，還要再證實。
+    src: [impact]
+trials:
+  cond: '"Antiphospholipid Syndrome"'
+related: [lupus, venous-thromboembolism, stroke, miscarriage, preeclampsia, immune-thrombocytopenia]
+glossary: [antibody, immune-system, control-group, side-effect]
+plates: [immune-response]
+sources:
+  - key: nhlbi
+    title: "Antiphospholipid Syndrome"
+    publisher: "美國國家心肺血液研究院（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/antiphospholipid-syndrome"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhs
+    title: "Antiphospholipid syndrome (APS)"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/antiphospholipid-syndrome/"
+    type: government
+    lang: en
+    published: "2026-03-06"
+    accessed: "2026-12-25"
+  - key: asia
+    title: "Recurrent miscarriage and thrombosis in Asian antiphospholipid syndrome: a systematic review"
+    publisher: "Journal of Reproductive Immunology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42497671/"
+    type: paper
+    lang: en
+    published: "2026-07-16"
+    accessed: "2026-12-25"
+  - key: impact
+    title: "Certolizumab pegol to prevent adverse pregnancy outcomes in patients with antiphospholipid syndrome and lupus anticoagulant (IMPACT)"
+    publisher: "Annals of the Rheumatic Diseases（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40483169/"
+    type: paper
+    lang: en
+    published: "2025-04-10"
+    accessed: "2026-12-25"
+  - key: warfarin-label
+    title: "openFDA：warfarin 美國仿單"
+    publisher: "美國食品藥物管理局（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22JANTOVEN%22&limit=1"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: doac
+    title: "Direct Oral Anticoagulants vs Vitamin K Antagonists in Patients With Antiphospholipid Syndromes: Meta-Analysis of Randomized Trials"
+    publisher: "Journal of the American College of Cardiology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36328154/"
+    type: paper
+    lang: en
+    published: "2022-10-31"
+    accessed: "2026-12-25"
+  - key: review2026
+    title: "From Anticoagulation to Precision Therapy: Emerging Targeted Treatments for Antiphospholipid Syndrome"
+    publisher: "Antibodies (Basel)（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43238129/"
+    type: paper
+    lang: en
+    published: "2026-12-02"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: anif
+    title: "Anifrolumab in Adults With Primary Antiphospholipid Syndrome (AnifAPS Trial)"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07584083"
+    type: registry
+    lang: en
+    published: "2026-06-02"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-15
+  checkedBy: disease-checker-q
+  checkedOn: "2026-12-25"
+  notes: "刪去來源沒有的「健保診斷碼研究數字高很多」，改列盛行率；懷孕用藥的效果改成相關而非因果；新型抗凝血藥的說法改成符合來源；中風風險補上依據。"

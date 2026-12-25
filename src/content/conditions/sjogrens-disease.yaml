@@ -1,0 +1,345 @@
+kind: disease
+nameZh: 乾燥症
+nameEn: Sjögren's disease (SjD)
+aliases: [修格蘭氏症候群, 修格連氏症候群, 乾燥症候群, SjD]
+group: immune-joint
+depth: full
+codes:
+  icd10: [M35.0]
+spot: m-head-salivary
+picture: mouth-throat
+oneLiner: "免疫系統攻擊淚腺和唾液腺，眼睛和嘴巴乾到影響生活"
+summary: "乾燥症是免疫系統攻擊淚腺和唾液腺的慢性病，主要表現是眼乾、口乾，也常有疲倦和關節痛。病人九成以上是女性，多在中年後發病。大部分人壽命不受影響，但少數人的肺、腎、神經也會受累，淋巴瘤的風險也比一般人高。過去只能減輕症狀，2026 年 12 月美國才核准第一種標靶藥，而且只限重度病人。"
+mechanism:
+  text: "免疫細胞跑進淚腺和唾液腺，慢慢破壞它們，眼淚和口水就越來越少。B 細胞也會做出攻擊自己的抗體，例如抗 Ro（SSA）抗體。有些人的發炎不只在腺體，還會影響關節、皮膚、肺、腎臟和神經。"
+  src: [mlg, daph, mlp]
+types:
+- name: 原發性乾燥症
+  nameEn: Primary Sjögren's
+  text: "只有乾燥症，沒有合併其他自體免疫疾病。"
+  src: [mlp, rome]
+- name: 合併其他自體免疫疾病
+  nameEn: Associated Sjögren's
+  text: "約一半的人同時有另一種自體免疫疾病，例如類風濕性關節炎或紅斑狼瘡。以前叫「續發性」，2023 年國際共識建議改稱「合併性」。"
+  src: [mlg, rome]
+- name: 腺體外侵犯
+  nameEn: Extraglandular involvement
+  text: "發炎擴及關節、皮膚、肺、腎、血液或神經。這群人可能需要全身性的藥物治療。"
+  src: [mlg, bsr]
+causes:
+- text: "多種基因的影響加上環境，讓人比較容易得病，但沒有找到哪一個基因可以單獨引起它。病毒或細菌感染可能是點燃免疫反應的引信。"
+  src: [mlg]
+- text: "女性病人約是男性的 10 倍，推測和性荷爾蒙有關，詳細原因還不清楚。"
+  src: [mlg]
+- text: "台灣研究比較 673 名病人和 371 名對照者，發現帶有 HLA-DR8 的人風險較高；帶有 DR15 的病人較常出現間質性肺病。"
+  src: [tw-hla]
+signs:
+- text: "眼睛乾、癢、灼熱，好像有沙子。嘴巴乾到難以吞下乾的食物、說話不順、嚐不出味道，蛀牙也變多。"
+  src: [mlp, mlg]
+- text: "疲倦、關節痛、腺體腫脹、皮膚和陰道乾燥也會出現。有些人手腳麻，或手指遇冷會變色。"
+  src: [mlp, mlg]
+- text: "久咳、喘可能是肺部受影響。淋巴瘤少見，但是要長期留意的併發症。"
+  src: [mlp, nhl]
+detection:
+- text: "眼乾口乾很常見，也可能由很多其他狀況引起，所以要靠多項檢查一起判斷。C 型肝炎和 IgG4 相關疾病的表現很像，要先排除。"
+  src: [mlg, mlp]
+- text: "抽血驗抗 Ro（SSA）、抗 La（SSB）、抗核抗體和類風濕因子。"
+  src: [mlp]
+- text: "眼科用濾紙測淚液分泌，超音波或磁振造影看唾液腺。必要時取一小塊唾液腺做切片。"
+  src: [mlp, nhi-pilo]
+numbers:
+- label: "台灣每年新診斷"
+  value: "每 10 萬人 6.0 人"
+  asOf: "2007"
+  src: tw-inc
+  basis: study
+  note: "2005 到 2007 年領到重大傷病證明的 3,352 人。女性 11.0 人、男性 1.1 人，女性高峰在 55 到 64 歲。"
+- label: "台灣病人有青光眼的比例"
+  value: "17.13%"
+  asOf: "2026"
+  src: tw-eye
+  basis: study
+  note: "健保資料，34,802 名病人；條件相近的對照組為 8.94%。葡萄膜炎為 7.41% 和 3.92%。年份為論文發表年。"
+- label: "非何杰金氏淋巴瘤的風險"
+  value: "一般人的 8.78 倍"
+  asOf: "2024"
+  src: nhl
+  basis: study
+  note: "整理 15 項世代研究、50,308 人，95% 信賴區間 5.51 到 13.99。倍數高，但實際發生的仍是少數人。"
+- label: "因全身性結締組織疾病就醫的人數"
+  value: "235,043 人"
+  asOf: "2025"
+  src: yearbook
+  basis: official
+  note: "健保診斷碼 M30 到 M36，包含乾燥症、紅斑性狼瘡等，不是乾燥症單獨的人數。"
+care:
+- when: 只有眼乾口乾
+  text: "目標是補充、保留和刺激分泌。人工淚液、常喝水和無糖口香糖是基本，不夠時再用促進唾液分泌的口服藥。定期看牙醫和眼科，預防蛀牙和角膜受傷。"
+  src: [bsr, eular, mlp]
+- when: 關節痛與疲倦
+  text: "歐洲指引把乾燥、疲倦和疼痛列為要先處理的三個症狀。關節痛可以試 hydroxychloroquine，但傳統抗風濕藥用在乾燥症，多半沒有效果或效果很小。"
+  src: [eular, pol]
+- when: 侵犯肺、腎、神經或血管
+  text: "依受影響的器官，使用類固醇、免疫抑制劑或 rituximab，多半沿用其他風濕病的藥，證據還不充足。"
+  src: [eular, pol]
+- when: 想懷孕時
+  text: "抗 Ro 抗體會通過胎盤，少數寶寶會出現新生兒狼瘡，最嚴重的是心臟傳導阻滯，多半在懷孕 24 週以前發現，之後常需要裝節律器。所以帶有這種抗體的人，懷孕前要先告訴醫師，再討論怎麼追蹤。"
+  src: [nl]
+treatments:
+- kind: supportive
+  title: 補充水分與保護牙齒
+  text: "人工淚液和潤滑眼膏減輕眼乾，淚管塞能把眼淚留久一點。口水少容易蛀牙，要勤刷牙、用牙線、定期看牙醫。抗組織胺等藥會讓嘴巴更乾。"
+  src: [mlp]
+- kind: drug
+  title: 促進唾液分泌的藥
+  text: "pilocarpine 和 cevimeline 刺激還有功能的唾液腺。台灣都有許可證，健保給付有口乾症狀且符合診斷標準的人。"
+  src: [mlp, tfda, nhi-pilo, nhi-cevi]
+- kind: drug
+  title: 抗發炎眼藥水
+  text: "眼睛發炎較重時，可以用含環孢素（cyclosporine）的眼藥水減少淚腺和眼表的發炎。"
+  src: [mlp, eular]
+- kind: drug
+  title: Hydroxychloroquine 與免疫抑制劑
+  text: "這些藥壓低過度活躍的免疫反應，用在關節、皮膚和內臟的發炎。它們在乾燥症的證據有限，要看侵犯哪個器官再決定用哪一種。"
+  src: [eular, pol]
+- kind: targeted
+  title: 清除 B 細胞的藥
+  text: "rituximab 用在嚴重的全身性發炎，但台灣的 rituximab 許可證沒有列出這個用途。ianalumab 是第一種針對乾燥症核准的標靶藥，2026 年 12 月在美國獲准用於重度成人病人，台灣還沒有。"
+  drugs: [rituximab]
+  src: [eular, neptunus, label-ian, tfda]
+taiwan:
+- text: "乾燥症列在重大傷病項目，依 2026 年 1 月修訂的清單，證明永久有效。領有證明的人，治療這個病免部分負擔。"
+  src: [cat, act]
+- text: "依 2026 年 11 月的規定，健保給付兩種促進唾液分泌的口服藥，每半年要評估症狀有沒有改善，有效才能繼續用。"
+  src: [nhi-pilo, nhi-cevi]
+research:
+- title: 第一種核准的標靶藥 ianalumab
+  stage: new
+  text: "它一邊清除 B 細胞，一邊擋住 B 細胞的生存訊號。兩項三期試驗共 779 人，48 週時疾病活動分數（0 到 123 分）只比安慰劑多降 1.0 到 1.3 分，病人自評的症狀沒有明顯差別。效果主要來自重度病人，美國因此只核准這群人。常見副作用是注射反應和嗜中性球減少。"
+  src: [neptunus, label-ian]
+- title: 降低自體抗體的 nipocalimab
+  stage: phase3
+  text: "這種藥讓血液裡的 IgG 抗體加速分解。163 人的二期試驗中，高劑量組 24 週時的活動分數比安慰劑組多降 2.65 分，低劑量組沒有差別。台灣參加了這項試驗，三期試驗已收滿 655 人，預計 2027 年 2 月完成主要評估。"
+  src: [daph, nipo3]
+- title: 兩種老藥合起來用
+  stage: phase2
+  text: "leflunomide 和 hydroxychloroquine 都是用了很多年的藥。荷蘭 46 人的試驗中，24 週時活動分數比安慰劑組多降 4.1 分，腸胃不適較多（29% 對 16%）。人數少，還需要更大的試驗確認。"
+  src: [repurp]
+- title: 口服的 TYK2 抑制劑
+  stage: phase3
+  text: "deucravacitinib 已用於乾癬，現在測試能不能壓下乾燥症的發炎。三期試驗收了 774 人，台灣也有試驗點，主要評估在 2026 年 10 月完成，結果還沒有公布。"
+  src: [deucra, tfda]
+genes:
+- symbol: HLA-DRB1
+  text: "決定 HLA-DR 型別的基因之一。台灣病人中 DR8 和較高的風險有關，不同型別也和抗體、肺部侵犯有關。"
+  src: [tw-hla]
+trials: { cond: "Sjogren's Syndrome" }
+companies: [novartis, johnson-johnson, bristol-myers-squibb, argenx, roche]
+related: [dry-eye, rheumatoid-arthritis, lupus, igg4-related-disease, pulmonary-fibrosis, systemic-sclerosis, marginal-zone-lymphoma]
+glossary: [immune-system, antibody, inflammation, monoclonal-antibody, targeted-therapy, placebo, confidence-interval, nhi-taiwan]
+sources:
+- key: mlg
+  title: "Sjögren's disease: MedlinePlus Genetics"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/condition/sjogren-syndrome/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp
+  title: "Sjögren syndrome: MedlinePlus Medical Encyclopedia"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/ency/article/000456.htm"
+  type: government
+  lang: en
+  published: "2025-04-01"
+  accessed: "2026-12-25"
+- key: rome
+  title: "2023 International Rome consensus for the nomenclature of Sjögren disease"
+  publisher: "Nature reviews. Rheumatology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40494962/"
+  type: paper
+  lang: en
+  published: "2025-06-10"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: bsr
+  title: "British Society for Rheumatology guideline on management of adult and juvenile onset Sjögren disease"
+  publisher: "Rheumatology (Oxford, England)"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38621708/"
+  type: paper
+  lang: en
+  published: "2025"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: eular
+  title: "EULAR recommendations for the management of Sjögren's syndrome with topical and systemic therapies"
+  publisher: "Annals of the rheumatic diseases"
+  url: "https://pubmed.ncbi.nlm.nih.gov/31672775/"
+  type: paper
+  lang: en
+  published: "2019-10-31"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: pol
+  title: "Management of Sjögren disease: recent advances in systemic treatment"
+  publisher: "Polish archives of internal medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/43059561/"
+  type: paper
+  lang: en
+  published: "2026-11-17"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhl
+  title: "The association between primary Sjogren's syndrome and non-Hodgkin's lymphoma: a systematic review and meta-analysis of cohort studies"
+  publisher: "Clinical rheumatology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38722505/"
+  type: paper
+  lang: en
+  published: "2024-05-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-inc
+  title: "Incidence and mortality of treated primary Sjogren's syndrome in Taiwan: a population-based study"
+  publisher: "The Journal of rheumatology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/21239759/"
+  type: paper
+  lang: en
+  published: "2011-01-15"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-hla
+  title: "HLA-DR genotypes in patients with primary Sjögren's syndrome in Taiwan"
+  publisher: "The Kaohsiung journal of medical sciences"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39115243/"
+  type: paper
+  lang: en
+  published: "2024-08-08"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-eye
+  title: "Increased prevalence of ocular comorbidities among patients with Sjögren's disease"
+  publisher: "RMD open"
+  url: "https://pubmed.ncbi.nlm.nih.gov/43020516/"
+  type: paper
+  lang: en
+  published: "2026-11-12"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nl
+  title: "[Neonatal lupus and congenital heart block]"
+  publisher: "La Revue de medecine interne"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42680608/"
+  type: paper
+  lang: en
+  published: "2026-09-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: yearbook
+  title: "114 年度全民健康保險醫療統計年報（表 4，門、住診合計人數統計）"
+  publisher: "衛生福利部統計處"
+  url: "https://www.mohw.gov.tw/dl-104065-aac9899b-82c8-4867-aa00-b61e749c302f.html"
+  type: government
+  lang: zh-TW
+  published: "2026-12-18"
+  accessed: "2026-12-25"
+  note: "ZIP 檔，內含門、住診合計就診統計。"
+- key: neptunus
+  title: "Ianalumab for the Treatment of Patients with Sjögren's Disease"
+  publisher: "The New England journal of medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42906087/"
+  type: paper
+  lang: en
+  published: "2026"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: label-ian
+  title: "openFDA：Khondaya（ianalumab） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22KHONDAYA%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-12-14"
+  accessed: "2026-12-25"
+  note: "美國核准日 2026-12-14。"
+- key: daph
+  title: "Efficacy and safety of nipocalimab in patients with moderate-to-severe Sjögren's disease (DAHLIAS): a randomised, phase 2, placebo-controlled, double-blind trial"
+  publisher: "Lancet (London, England)"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41284548/"
+  type: paper
+  lang: en
+  published: "2025-10-24"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nipo3
+  title: "Nipocalimab in Moderate to Severe Sjogren's Disease（NCT06741969）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT06741969"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: repurp
+  title: "Repurposing leflunomide and hydroxychloroquine to treat Sjögren's disease (RepurpSS-II): a randomised, double-blind, placebo-controlled, phase 2b trial"
+  publisher: "The Lancet. Rheumatology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42161318/"
+  type: paper
+  lang: en
+  published: "2026-05-20"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: deucra
+  title: "A Study to Evaluate the Efficacy and Safety of Deucravacitinib in Adults With Active Sjögren's Syndrome（NCT05946941）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT05946941"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: nhi-pilo
+  title: "藥品給付規定 1.5.1 Pilocarpine hydrochloride 口服劑型（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/1.5.1"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: nhi-cevi
+  title: "藥品給付規定 1.5.2 Cevimeline hydrochloride（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/1.5.2"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: cat
+  title: "全民健保重大傷病檔資料庫使用手冊（附重大傷病項目與診斷碼）"
+  publisher: "衛生福利部"
+  url: "https://www.mohw.gov.tw/dl-95542-993dc24c-545f-4c24-96c9-e61c9a7c3c17.html"
+  type: government
+  lang: zh-TW
+  published: "2026-01-27"
+  accessed: "2026-12-25"
+- key: act
+  title: "全民健康保險法（第 48 條）"
+  publisher: "全國法規資料庫"
+  url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060001"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證與適應症；查不到有效許可證的藥視為台灣未核准。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-16
+  checkedBy: disease-checker-q
+  checkedOn: "2026-12-25"
+  notes: "傳統抗風濕藥的效果改成多半沒有或很小；懷孕追蹤改成來源的說法；腺體外侵犯的治療語氣放緩；健保與重大傷病補年份。"
