@@ -14,7 +14,7 @@ def get(url, data=None, tries=8):
         except (urllib.error.URLError, TimeoutError, ConnectionError): pass
         time.sleep(10)
     raise SystemExit('the service does not answer: nothing was concluded, run this again later')
-files = [f for p in ('src/content/**/*.*', 'research/staging/content/**/*.*', 'src/components/plates/meta/*.json') for f in glob.glob(str(R / p), recursive=True) if os.path.isfile(f)]
+files = [f for p in ('src/content/**/*.*', 'research/staging/content/**/*.*', 'src/components/plates/meta/*.json', 'src/three/scenes/*/meta.json') for f in glob.glob(str(R / p), recursive=True) if os.path.isfile(f)]
 pmid, pmc, doi = (collections.defaultdict(set) for _ in range(3))
 for f in files:
     s, n = open(f, encoding='utf-8').read(), str(Path(f).relative_to(R))
