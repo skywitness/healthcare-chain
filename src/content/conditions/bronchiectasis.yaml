@@ -1,0 +1,196 @@
+kind: disease
+nameZh: 支氣管擴張症
+nameEn: Bronchiectasis
+aliases: ["支氣管擴張", "非囊狀纖維化支氣管擴張症"]
+group: lung-airway
+depth: short
+codes: { icd10: ["J47"] }
+spot: m-torso-lungs
+picture: lungs-airways
+oneLiner: "支氣管變寬變形，痰排不掉，反覆感染"
+summary: "支氣管壁受傷後失去彈性，黏液積在裡面，細菌容易生長，感染又使傷害加重，形成惡性循環。目前無法治癒，但排痰、控制感染能減少惡化。2025 年美國核准第一個針對這個病的標靶藥，台灣還沒有。"
+mechanism:
+  text: "健康的氣管靠黏液和纖毛把灰塵、細菌送出去。支氣管擴大變形後，這條輸送帶失靈，痰留在肺裡養菌。白血球趕來殺菌，放出的酵素也會傷到氣管壁。"
+  src: [nhlbi-bx, aspen]
+causes:
+  - text: "常見原因是嚴重或反覆的肺部感染。慢性阻塞性肺病、氣喘、免疫不足、類風濕性關節炎和非結核分枝桿菌感染，也常一起出現。許多人找不到原因。"
+    src: [nhlbi-bx-c, nhlbi-bx, bx-etio]
+  - text: "台灣還要考慮結核病的後遺症。台灣登錄資料的 1,444 位病人中，15% 是肺結核留下的，他們的肺功能較差，也較常惡化。"
+    src: [tb-bx]
+signs:
+  - text: "持續數週以上的咳嗽、每天有大量的痰，有時咳血、喘和疲倦。感染加重時會更喘，也可能發燒。"
+    src: [nhlbi-bx-s]
+detection:
+  - text: "胸部電腦斷層是關鍵，一般 X 光多半看不出來。確診後還要驗痰裡的細菌、抽血看免疫功能、測肺功能，找出可以處理的原因。"
+    src: [nhlbi-bx-d]
+numbers:
+  - label: 台灣登錄病人中由結核病引起的比例
+    value: "15%"
+    asOf: "2026"
+    src: tb-bx
+    basis: study
+    note: "1,444 位中的 222 位；其中 24% 在研究期間至少惡化一次。"
+treatments:
+  - kind: supportive
+    title: 排痰與肺部復健
+    text: "用呼吸技巧或輔助器材把痰清出來，運動耐力差的人再加上肺部復健。這是 2025 年歐洲指引強烈建議的基礎治療。"
+    src: [ers-bx]
+  - kind: drug
+    title: 長期抗生素
+    text: "容易惡化的人，可能長期使用巨環類抗生素；其中肺裡長期有綠膿桿菌的人，可能用吸入型抗生素。指引不建議例行使用其他長期口服抗生素或吸入型類固醇。"
+    src: [ers-bx]
+  - kind: drug
+    title: brensocatib
+    text: "擋住活化白血球酵素的 DPP-1。ASPEN 試驗收 1,721 人，追蹤一年，平均惡化次數約 1.0 次，安慰劑 1.29 次。副作用包括皮疹、皮膚乾燥和角質變厚。美國 2025 年 8 月核准用於 12 歲以上，台灣還沒有核准。"
+    src: [aspen, fda-brenso, brenso-first, tfda]
+research:
+  - title: 更多 DPP-1 藥物
+    stage: phase3
+    text: "verducatib 在二期試驗減少了惡化。三期試驗 AIRTIVITY 預計收約 1,680 位成人和 75 位青少年，也納入以往被排除的囊狀纖維化症病人，和安慰劑比較惡化次數。"
+    src: [airtivity]
+  - title: 化痰藥效果不如預期
+    stage: phase3
+    text: "英國 CLEAR 試驗收 288 位常惡化、每天有痰的病人，吸入高張食鹽水或吃 carbocisteine，一年內的惡化次數都沒有明顯減少。過去各國指引對這兩種做法意見不一。"
+    src: [clear]
+genes:
+  - symbol: DNAH5
+    text: "纖毛擺動需要的零件。它的變化是原發性纖毛運動不良症的常見原因，患者從小容易支氣管擴張。"
+    src: [mlg-pcd, nhlbi-bx-c]
+  - symbol: CFTR
+    text: "雙份變化會造成囊狀纖維化症，黏液特別黏稠，在美國是支氣管擴張的重要原因。"
+    src: [nhlbi-bx-c, mlg-cf]
+trials: { cond: "Bronchiectasis" }
+companies: [insmed, boehringer-ingelheim]
+related: [copd, tuberculosis, pneumonia, asthma, cystic-fibrosis, primary-immunodeficiency]
+glossary: [enzyme, placebo, inflammation]
+sources:
+  - key: nhlbi-bx
+    title: "Bronchiectasis: What Is Bronchiectasis?"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/bronchiectasis"
+    type: government
+    lang: en
+    published: "2023-10-27"
+    accessed: "2026-12-25"
+  - key: aspen
+    title: "Phase 3 Trial of the DPP-1 Inhibitor Brensocatib in Bronchiectasis"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40267423/"
+    type: paper
+    lang: en
+    published: "2025-04-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhlbi-bx-c
+    title: "Bronchiectasis: Causes"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/bronchiectasis/causes"
+    type: government
+    lang: en
+    published: "2023-10-29"
+    accessed: "2026-12-25"
+  - key: bx-etio
+    title: "The Worldwide Puzzle of Bronchiectasis Etiology in Adults"
+    publisher: "Archivos de Bronconeumología"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41421865/"
+    type: paper
+    lang: en
+    published: "2025-12-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tb-bx
+    title: "Lower FEV1 and gram-negative bacilli isolation as independent risk factors for exacerbations in post-TB bronchiectasis"
+    publisher: "The International Journal of Tuberculosis and Lung Disease"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41618107/"
+    type: paper
+    lang: en
+    published: "2026-01-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhlbi-bx-s
+    title: "Bronchiectasis: Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/bronchiectasis/symptoms"
+    type: government
+    lang: en
+    published: "2023-10-27"
+    accessed: "2026-12-25"
+  - key: nhlbi-bx-d
+    title: "Bronchiectasis: Diagnosis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/bronchiectasis/diagnosis"
+    type: government
+    lang: en
+    published: "2023-10-27"
+    accessed: "2026-12-25"
+  - key: ers-bx
+    title: "European Respiratory Society clinical practice guideline for the management of adult bronchiectasis"
+    publisher: "European Respiratory Journal"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41016738/"
+    type: paper
+    lang: en
+    published: "2025-12-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: fda-brenso
+    title: "openFDA：Brinsupri（brensocatib）核准紀錄與仿單（NDA217673）"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?limit=1&search=openfda.brand_name:BRINSUPRI"
+    type: regulator
+    lang: en
+    published: "2026-03-16"
+    accessed: "2026-12-25"
+    note: "核准日期（2025-08-12）見 https://api.fda.gov/drug/drugsfda.json?search=application_number:NDA217673 。"
+  - key: brenso-first
+    title: "Brensocatib (Brinsupri) first FDA-approved targeted therapy for non-cystic fibrosis bronchiectasis"
+    publisher: "Annals of Medicine and Surgery"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41675736/"
+    type: paper
+    lang: en
+    published: "2026-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要頁。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症。"
+  - key: airtivity
+    title: "Phase III AIRTIVITY study design: verducatib (BI 1291583) in people with bronchiectasis"
+    publisher: "ERJ Open Research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42820152/"
+    type: paper
+    lang: en
+    published: "2026-09-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: clear
+    title: "Hypertonic Saline or Carbocisteine in Bronchiectasis"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41020514/"
+    type: paper
+    lang: en
+    published: "2025-09-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: mlg-pcd
+    title: "Primary ciliary dyskinesia: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/primary-ciliary-dyskinesia/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlg-cf
+    title: "Cystic fibrosis: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/cystic-fibrosis/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: disease-writer-2, checkedBy: disease-checker-n, checkedOn: "2026-12-25", notes: "結核後遺症比例與長期抗生素適用對象寫得更準" }

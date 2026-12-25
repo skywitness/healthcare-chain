@@ -1,0 +1,216 @@
+kind: disease
+nameZh: 急性呼吸窘迫症候群
+nameEn: Acute respiratory distress syndrome (ARDS)
+aliases: ["ARDS", "急性肺損傷"]
+group: lung-airway
+depth: short
+codes: { icd10: ["J80"] }
+spot: m-torso-lungs
+picture: lungs
+oneLiner: "重病或重傷引發肺部大發炎，肺泡進水，血氧急降"
+summary: "急性呼吸窘迫症候群是肺炎、敗血症、嚴重外傷等問題引發的肺部急性大發炎。肺泡滲進液體，氧氣進不了血液，病人通常需要加護病房和呼吸器。治療的重點是處理原因，用溫和的呼吸器設定和俯臥，替肺爭取修復的時間。"
+mechanism:
+  text: "發炎傷到肺泡和旁邊的微血管，血管裡的液體漏進肺泡，讓肺泡張開的表面活性物質也被破壞。肺變得又濕又硬，撐不開，血氧快速下降。"
+  src: [nhlbi, nhlbi-causes]
+causes:
+  - text: "感染是最常見的引發原因，包括流感、新冠等病毒引起的肺炎和敗血症。其他還有吸入嘔吐物或濃煙、溺水、嚴重外傷和胰臟炎。抽菸和大量喝酒會提高風險。"
+    src: [nhlbi-causes]
+signs:
+  - text: "多半在原本的病或傷之後幾天內發生，也可能更快：突然很喘、呼吸又快又淺、極度疲倦、血氧過低。這是需要立即送醫的急症。"
+    src: [nhlbi, nhlbi-symptoms]
+detection:
+  - text: "沒有單一檢驗可以確診。醫師看血氧高低、兩側肺部影像有沒有出現白色陰影，再排除心臟衰竭造成的肺水腫。2024 年的新版國際定義也接受指尖血氧和肺部超音波。"
+    src: [nhlbi-diagnosis, global-def]
+numbers:
+  - label: 住院死亡率（重度病人）
+    value: "46.1%"
+    asOf: "2016"
+    src: lung-safe
+    basis: study
+    note: "50 國、2,377 位使用呼吸器的病人；輕度是 34.9%，中度 40.3%。加護病房病人約一成符合 ARDS。"
+treatments:
+  - kind: device
+    title: 呼吸器與氧氣
+    text: "先治療感染等根本原因，同時用氧氣或呼吸器撐住。每次送氣量太大會把受傷的肺撐壞：861 人的試驗中，送氣量較小的一組死亡率 31.0%，傳統送氣量是 39.8%。"
+    src: [nhlbi-treatment, arma]
+  - kind: supportive
+    title: 俯臥
+    text: "讓病人趴著，背側塌陷的肺比較容易張開。PROSEVA 試驗（466 位重度病人）中，趴著治療的人 28 天死亡率 16.0%，平躺組 32.8%。2026 年發表的兒童試驗（424 人）則沒有看到好處，管路阻塞反而較多。"
+    src: [proseva, prospect]
+  - kind: drug
+    title: 類固醇
+    text: "用來壓住過度的發炎。美國胸腔學會和重症醫學會 2024 年的指引都建議可以使用，但屬於「有條件的建議」，用哪一種、用多久還沒有定論。"
+    src: [ats-2024, sccm-2024]
+  - kind: device
+    title: 葉克膜（ECMO）
+    text: "把血液引出體外加氧再送回，只給極重度的病人。EOLIA 試驗（249 人）60 天死亡率是 35%，對照組 46%，差距未達統計顯著，需要輸血的出血也比較多。"
+    src: [eolia, ats-2024]
+taiwan:
+  - text: "台灣八家醫學中心回顧 2016 年初流感重症引起的 ARDS，65 人接受俯臥、53 人使用葉克膜，60 天死亡率分別是 28% 和 60%，條件配對後仍是 36% 對 59%。這不是隨機分組，不能證明是俯臥造成的，研究者建議先試俯臥，再考慮葉克膜。"
+    src: [tw-prone]
+research:
+  - title: 先分型，再選藥
+    stage: phase2
+    text: "同樣是 ARDS，約三成的人屬於發炎特別強的一型，死亡率較高。美國 17 家醫院的研究中，約四分之三的人分型成功，抽血後約 2 小時就有結果。新的平台試驗 2026 年 11 月開始收案，預計 300 人，依這個想法測試 simvastatin 和 baricitinib。"
+    src: [sparc, nct-panther]
+  - title: 幹細胞與細胞囊泡
+    stage: phase3
+    text: "間質幹細胞在 222 位新冠重症病人的試驗中，30 天死亡率 37.5%，對照組 42.7%，差距不顯著而提前停止。改用細胞釋放的微小囊泡，三期試驗正在進行，預計收 970 人。"
+    src: [msc, nct-ev]
+trials: { cond: "Acute Respiratory Distress Syndrome" }
+related: [pneumonia, sepsis, covid-19, influenza, pancreatitis, burns]
+glossary: [inflammation, control-group, randomization, cell-therapy]
+sources:
+  - key: nhlbi
+    title: "Acute Respiratory Distress Syndrome - What Is Acute Respiratory Distress Syndrome?"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/ards"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-causes
+    title: "Acute Respiratory Distress Syndrome - Causes and Risk Factors"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/ards/causes"
+    type: government
+    lang: en
+    published: "2022-03-24"
+    accessed: "2026-12-25"
+  - key: nhlbi-symptoms
+    title: "Acute Respiratory Distress Syndrome - Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/ards/symptoms"
+    type: government
+    lang: en
+    published: "2022-03-24"
+    accessed: "2026-12-25"
+  - key: nhlbi-diagnosis
+    title: "Acute Respiratory Distress Syndrome - Diagnosis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/ards/diagnosis"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-treatment
+    title: "Acute Respiratory Distress Syndrome - Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/ards/treatment"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: global-def
+    title: "A New Global Definition of Acute Respiratory Distress Syndrome"
+    publisher: "American Journal of Respiratory and Critical Care Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37487152/"
+    type: paper
+    lang: en
+    published: "2024-01-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: lung-safe
+    title: "Epidemiology, Patterns of Care, and Mortality for Patients With Acute Respiratory Distress Syndrome in Intensive Care Units in 50 Countries"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26903337/"
+    type: paper
+    lang: en
+    published: "2016-02-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: proseva
+    title: "Prone positioning in severe acute respiratory distress syndrome"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/23688302/"
+    type: paper
+    lang: en
+    published: "2013-05-20"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: prospect
+    title: "Prone positioning and high-frequency oscillatory ventilation in early paediatric acute respiratory distress syndrome (PROSpect): an international, two-by-two factorial, response-adaptive, phase 3, randomised controlled trial"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42956771/"
+    type: paper
+    lang: en
+    published: "2026-10-31"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ats-2024
+    title: "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline"
+    publisher: "American Journal of Respiratory and Critical Care Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38032683/"
+    type: paper
+    lang: en
+    published: "2024-01-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: sccm-2024
+    title: "2024 Focused Update: Guidelines on Use of Corticosteroids in Sepsis, Acute Respiratory Distress Syndrome, and Community-Acquired Pneumonia"
+    publisher: "Critical Care Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38240492/"
+    type: paper
+    lang: en
+    published: "2024-01-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: eolia
+    title: "Extracorporeal Membrane Oxygenation for Severe Acute Respiratory Distress Syndrome"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29791822/"
+    type: paper
+    lang: en
+    published: "2018-05-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-prone
+    title: "Comparison of prone positioning and extracorporeal membrane oxygenation in acute respiratory distress syndrome: A multicenter cohort study and propensity-matched analysis"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34740489/"
+    type: paper
+    lang: en
+    published: "2021-10-16"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: sparc
+    title: "Biological subphenotypes in severe acute hypoxaemic respiratory failure and acute respiratory distress syndrome using rapid prospective classification (SPARC) in the USA: a multicentre, observational, study"
+    publisher: "The Lancet Respiratory Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42140220/"
+    type: paper
+    lang: en
+    published: "2026-05-15"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-panther
+    title: "Precision Medicine Adaptive Network Platform Trial in Hypoxemic Acute Respiratory Failure（NCT07779642）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07779642"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: msc
+    title: "A Randomized Trial of Mesenchymal Stromal Cells for Moderate to Severe Acute Respiratory Distress Syndrome from COVID-19"
+    publisher: "American Journal of Respiratory and Critical Care Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36099435/"
+    type: paper
+    lang: en
+    published: "2023-02-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-ev
+    title: "Extracellular Vesicle Treatment for Acute Respiratory Distress Syndrome (ARDS) (EXTINGUISH ARDS)（NCT05354141）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05354141"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: arma
+    title: "Ventilation with lower tidal volumes as compared with traditional tidal volumes for acute lung injury and the acute respiratory distress syndrome"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/10793162/"
+    type: paper
+    lang: en
+    published: "2000-05-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: disease-writer-3, checkedBy: disease-checker-n, checkedOn: "2026-12-25", notes: "分型研究補成功比例；台灣研究補年份" }

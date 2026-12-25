@@ -1,0 +1,164 @@
+kind: disease
+nameZh: 氣胸
+nameEn: Pneumothorax
+aliases: ["自發性氣胸", "肺塌陷"]
+group: lung-airway
+depth: short
+codes: { icd10: ["J93", "S27.0"] }
+spot: m-torso-pleura
+picture: chest
+oneLiner: "空氣漏進肺和胸壁之間，把肺壓扁"
+summary: "肺的表面破了，空氣跑進胸膜腔，肺就無法完全張開。瘦高的年輕男性可能無緣無故發生，也可能因為肺病或外傷引起。小的氣胸會自己吸收，大的要把空氣抽出來。復發很常見，戒菸能降低風險。"
+mechanism:
+  text: "肺和胸壁之間的空隙叫胸膜腔，平常只有少量液體潤滑。肺表面的小氣泡破掉後，空氣進到這裡壓住肺，肺就部分或全部塌下來。"
+  src: [nhlbi-ptx, nhlbi-ptx-y, mlg-ptx]
+types:
+  - name: 自發性氣胸
+    nameEn: Spontaneous pneumothorax
+    text: "沒有外傷。沒有肺病的稱原發性，多見於瘦高的年輕男性；有肺病的稱次發性，常和慢性阻塞性肺病有關，肺的儲備力較差，常需要放引流管。"
+    src: [nhlbi-ptx-y, mlg-ptx, mlp-ptx, ptx-review]
+  - name: 張力性氣胸
+    nameEn: Tension pneumothorax
+    text: "胸膜腔裡的空氣非常多，影響心臟和血液流動，血壓下降。這是會致命的急症。"
+    src: [nhlbi-ptx-y, nhlbi-ptx-t]
+causes:
+  - text: "長期吸菸會大幅提高風險，抽大麻也有影響。肺病、胸部外傷和某些醫療處置也可能引起。"
+    src: [mlg-ptx, nhlbi-ptx-c, mlp-ptx]
+  - text: "家族裡有人也發生過，要考慮遺傳疾病，例如 Birt-Hogg-Dubé 症候群、馬凡氏症候群和血管型 Ehlers-Danlos 症候群。有時氣胸就是第一個線索。"
+    src: [ptx-gene, ptx-review]
+signs:
+  - text: "突然一側胸痛或肩痛，深呼吸和咳嗽時更痛，並且會喘。嚴重胸痛、呼吸困難、嘴唇發青或快要昏倒時，要立刻撥 119。"
+    src: [mlp-ptx, nhlbi-ptx-t]
+detection:
+  - text: "胸部 X 光多半就能確認。情況複雜或懷疑有肺病時，加做電腦斷層。"
+    src: [ptx-review]
+numbers:
+  - label: 台灣胸腔鏡手術後一年內復發的比例
+    value: "13.7%"
+    asOf: "2017"
+    src: ptx-tw
+    basis: study
+    note: "2007～2014 年手術的 6,654 位原發性病人，平均 23.2 歲，89.1% 是男性；平均追蹤 6.7 年時累計 24.8%。"
+treatments:
+  - kind: watch
+    title: 觀察
+    text: "症狀輕、情況穩定的原發性氣胸，可以先不插管。一項 316 人的試驗比較觀察和立即處理，八週內肺部重新張開的比例是 94.4% 對 98.5%，觀察組嚴重不良事件和復發較少；但有些人失去追蹤，這些人都算失敗時，結果就沒有達到標準。"
+    src: [ptx-nejm, ptx-gl]
+  - kind: device
+    title: 抽氣或引流
+    text: "空氣多或明顯會喘時，用針把空氣抽出來，或放細管引流。歐洲指引建議原發性氣胸先抽氣，不必一開始就放胸管。有些人可以帶著單向活閥回家。"
+    src: [ptx-gl, nhlbi-ptx-t]
+  - kind: surgery
+    title: 胸腔鏡手術
+    text: "切除肺表面的小氣泡，並讓肺和胸壁黏在一起，降低復發。多用在反覆發作或持續漏氣的人，手術後仍可能復發。"
+    src: [ptx-review, ptx-tw]
+research:
+  - title: 不住院的處理方式
+    stage: clinical
+    text: "法國雷恩大學醫院收了 148 位單側、範圍大的原發性氣胸病人，隨機分成帶著細管和單向活閥回家，或直接抽氣。主要資料在 2026 年 9 月收集完，結果還沒公布。"
+    src: [nct-ptx]
+genes:
+  - symbol: FLCN
+    text: "它的變化會讓肺部長出小氣泡，但只占氣胸的極少數。帶有變化的人約四成會發生氣胸。"
+    src: [mlg-ptx]
+trials: { cond: "Pneumothorax" }
+related: [copd, marfan-syndrome, ehlers-danlos-syndrome, pleural-effusion]
+glossary: [non-inferiority, randomization, ct-mri]
+sources:
+  - key: nhlbi-ptx
+    title: "Pleural Disorders: What Are Pleural Disorders?"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/pleural-disorders"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-ptx-y
+    title: "Pleural Disorders: Types"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/pleural-disorders/types"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlg-ptx
+    title: "Primary spontaneous pneumothorax: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/primary-spontaneous-pneumothorax/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-ptx-c
+    title: "Pleural Disorders: Causes"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/pleural-disorders/causes"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ptx-review
+    title: "Pneumothorax: An update on clinical spectrum, diagnosis and management"
+    publisher: "Clinical Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40374117/"
+    type: paper
+    lang: en
+    published: "2025-05-13"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhlbi-ptx-t
+    title: "Pleural Disorders: Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/pleural-disorders/treatment"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlp-ptx
+    title: "Collapsed lung (pneumothorax): MedlinePlus Medical Encyclopedia"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/ency/article/000087.htm"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ptx-gene
+    title: "Spontaneous pneumothorax-associated with genetic disorders"
+    publisher: "Therapeutic Advances in Respiratory Disease"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41905781/"
+    type: paper
+    lang: en
+    published: "2026-03-29"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ptx-tw
+    title: "Recurrence rate and risk factors for recurrence after thoracoscopic surgery for primary spontaneous pneumothorax: A nationwide population-based study"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33384212/"
+    type: paper
+    lang: en
+    published: "2020-12-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ptx-nejm
+    title: "Conservative versus Interventional Treatment for Spontaneous Pneumothorax"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31995686/"
+    type: paper
+    lang: en
+    published: "2020-01-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ptx-gl
+    title: "Joint ERS/EACTS/ESTS clinical practice guidelines on adults with spontaneous pneumothorax"
+    publisher: "European Respiratory Journal"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38806203/"
+    type: paper
+    lang: en
+    published: "2024-05-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-ptx
+    title: "Outpatient Management of Primary Spontaneous Pneumothorax: Pigtail Catheter With Unidirectional Valve vs. Exsufflation（NCT03691480）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT03691480"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: disease-writer-2, checkedBy: disease-checker-n, checkedOn: "2026-12-25", notes: "改正研究階段；補瘦高體型來源；試驗限制寫清楚" }

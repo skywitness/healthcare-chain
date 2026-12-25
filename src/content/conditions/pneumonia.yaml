@@ -1,0 +1,367 @@
+kind: disease
+nameZh: 肺炎
+nameEn: Pneumonia
+aliases: ["社區型肺炎", "細菌性肺炎", "病毒性肺炎", "吸入性肺炎"]
+group: lung-airway
+depth: full
+codes: { icd10: ["J12-J18"] }
+spot: m-torso-lungs
+picture: lungs
+oneLiner: "細菌、病毒或黴菌感染肺部，讓肺泡積滿水和膿"
+summary: "肺炎是肺部深處的感染，肺泡裡積了水和膿，氧氣不容易進到血液。年紀很小、65 歲以上，或有慢性病、免疫力差的人比較容易變嚴重。它是台灣第三大死因，2025 年有 17,468 人因此過世。治療要看病原和嚴重程度：細菌感染用抗生素，重症需要氧氣或呼吸器。疫苗能預防其中一部分，2026 年起公費的成人肺炎鏈球菌疫苗改成只要打一劑。"
+mechanism:
+  text: "鼻腔和氣管平常會攔下大部分病菌。漏網的病菌跑進肺裡時，免疫細胞會趕來對抗，過程中引起發炎，讓肺泡積滿液體和膿。肺泡裝了水，就沒有空間交換氧氣，人會發燒、咳嗽、喘，血氧也會下降。"
+  src: [nhlbi-causes, who]
+types:
+  - name: 細菌性肺炎
+    nameEn: Bacterial pneumonia
+    text: "肺炎鏈球菌是常見的元凶，可以自己發生，也可能接在感冒或流感之後出現。"
+    src: [nhlbi-causes]
+  - name: 非典型肺炎
+    nameEn: Atypical pneumonia
+    text: "黴漿菌引起的通常比較輕，英文俗稱「走路肺炎」；退伍軍人菌引起的則常常很嚴重。"
+    src: [nhlbi-causes]
+  - name: 病毒性肺炎
+    nameEn: Viral pneumonia
+    text: "成人常見的是流感和感冒病毒，幼兒最常見的是呼吸道融合病毒（RSV）。新冠病毒也會引起肺炎。"
+    src: [nhlbi-causes]
+  - name: 吸入性肺炎
+    nameEn: Aspiration pneumonia
+    text: "中風、失智或巴金森氏症會影響咳嗽和吞嚥，食物、口水或嘔吐物跑進氣管，把細菌帶進肺裡。"
+    src: [nhlbi-causes]
+  - name: 院內感染型肺炎
+    nameEn: Hospital-acquired and ventilator-associated pneumonia
+    text: "住院期間得到的肺炎，在加護病房、臥床或使用鎮靜藥的人身上風險較高；使用呼吸器的人又更高。"
+    src: [nhlbi-causes]
+causes:
+  - text: "很多種細菌、病毒和黴菌都能引起肺炎。病菌多半經由咳嗽、打噴嚏的飛沫傳播，也可能是原本就在鼻子或喉嚨裡的細菌，被吸進肺部。"
+    src: [nhlbi-causes, who]
+  - text: "2 歲以下和 65 歲以上的人風險最高。氣喘、肺阻塞、糖尿病、心臟衰竭、肝腎疾病，以及化療、器官移植、長期使用類固醇造成的免疫力下降，也會提高風險。"
+    src: [nhlbi-causes]
+  - text: "抽菸會讓氣管清不掉痰；髒空氣、擁擠的居住環境、飲酒過量，也會增加感染的機會。"
+    src: [nhlbi-causes]
+signs:
+  - text: "常見表現是咳嗽（可能有痰）、發燒、發冷、呼吸急促，深呼吸或咳嗽時胸口痛。有些人還會頭痛、肌肉痛、非常疲倦、噁心或拉肚子。"
+    src: [nhlbi-symptoms]
+  - text: "老人和免疫力差的人不一定會發燒，體溫甚至可能偏低，只表現成全身無力或突然意識混亂。嬰兒可能只是嘔吐、躁動、沒有精神。"
+    src: [nhlbi-symptoms]
+detection:
+  - text: "醫師會聽肺音、量體溫和血氧，再用胸部 X 光看有沒有發炎的陰影。抽血可以看免疫系統是不是正在對抗感染。早期的肺炎和感冒、流感很像，有時不容易分辨。"
+    src: [nhlbi-diagnosis]
+  - text: "住院或病情較重的人，會進一步找出是哪一種病菌，例如檢查痰、血液培養，或用 PCR 快速找病菌的基因。治療效果不好時，可能要做電腦斷層或支氣管鏡。"
+    src: [nhlbi-diagnosis]
+numbers:
+  - label: 台灣一年死於肺炎
+    value: "17,468 人"
+    asOf: "2025"
+    src: death-2025
+    basis: official
+    note: "第三大死因，比前一年多 209 人，增加的主要是 85 歲以上的人；調整年齡後的死亡率其實下降了 2.6%。"
+  - label: 台灣侵襲性肺炎鏈球菌感染症確定病例
+    value: "349 例"
+    asOf: "2025"
+    src: ipd-2025
+    basis: official
+    note: "其中 37 人死亡。這是細菌跑進血液、腦膜等處的重症，不包含一般的肺炎。2024 年是 315 例。"
+  - label: 全球一年死於下呼吸道感染
+    value: "250 萬人"
+    asOf: "2023"
+    src: gbd-lri
+    basis: study
+    note: "全球疾病負擔研究估計，包含肺炎和細支氣管炎；5 歲以下和 70 歲以上的負擔最重。"
+care:
+  - when: 病情較輕，可以在家休養
+    text: "很多人拿藥回家就能治療。細菌性肺炎用抗生素，多數人在一到三天內開始好轉，但完全恢復可能要好幾週。療程由醫師決定；太早停藥，感染可能復發。"
+    src: [nhlbi, nhlbi-treatment]
+  - when: 需要住院
+    text: "改用靜脈注射的抗生素和點滴，血氧不足時給氧氣。醫師會依嚴重程度、年齡和慢性病決定要不要住院。"
+    src: [nhlbi-treatment]
+  - when: 重症，住進加護病房
+    text: "可能需要呼吸器。美國重症醫學會 2024 年強烈建議重症社區型肺炎使用類固醇，但 2025 年發表的 REMAP-CAP 試驗沒有看到好處，2026 年的專家回顧認為只適合少數病人。"
+    src: [nhlbi-treatment, sccm-2024, remap-cap, cap-review]
+  - when: 驗出病毒，還要不要用抗生素
+    text: "專家意見不同。美國胸腔學會 2025 年指引建議，住院病人和有慢性病的門診病人即使驗出病毒，仍可先用抗生素；美國感染症醫學會因此沒有背書這份指引，認為多數人沒有合併細菌感染，病情不重時可以先觀察。"
+    src: [ats-2025, idsa-2026]
+treatments:
+  - kind: drug
+    title: 抗生素
+    text: "用在細菌引起的肺炎。輕症多半吃口服藥，重症住院改用靜脈注射。世界衛生組織建議，兒童的細菌性肺炎第一線用口服的 amoxicillin。"
+    src: [nhlbi-treatment, who]
+  - kind: drug
+    title: 抗病毒藥
+    text: "有些病毒性肺炎會用抗病毒藥，但不是每一種引起肺炎的病毒都有藥可用。退燒藥和止痛藥則用來減輕不舒服。"
+    src: [nhlbi-treatment]
+  - kind: supportive
+    title: 氧氣與呼吸器
+    text: "肺泡積水時，氧氣可以提高血液裡的含氧量。非常嚴重時由呼吸器幫忙呼吸，讓藥物有時間發揮作用。"
+    src: [nhlbi-treatment]
+  - kind: drug
+    title: 類固醇（重症）
+    text: "用來壓住過度的發炎。CAPE COD 試驗（795 位加護病房病人）中，28 天死亡率是 6.2%，安慰劑組 11.9%，用藥組需要較多胰島素。但 REMAP-CAP 試驗（658 人）90 天死亡率是 15%，對照組 9.8%，因看不到好處而停止。兩個結果不一致，還在爭論。"
+    src: [cape-cod, remap-cap]
+  - kind: vaccine
+    title: 肺炎鏈球菌疫苗
+    text: "針對最常見的細菌。CAPITA 試驗讓 84,496 位 65 歲以上的人接種 13 價疫苗或安慰劑，追蹤約 4 年，疫苗涵蓋菌型引起的肺炎是 49 人對 90 人；各種原因的肺炎合計則沒有顯著減少（747 人對 787 人）。疫苗組打針處的不適比較多。"
+    src: [capita]
+  - kind: vaccine
+    title: 流感與 RSV 疫苗
+    text: "流感疫苗能預防流感引起的肺炎。一項試驗隨機分配 131,379 位 60 歲以上的人，追蹤期間因 RSV 呼吸道疾病住院的，接種組 3 人、未接種組 18 人。台灣已核准三種成人用的 RSV 疫苗。"
+    src: [nhlbi-prevention, dan-rsv, tfda]
+taiwan:
+  - text: "公費成人肺炎鏈球菌疫苗：2026 年 1 月 15 日起，從原本打兩種疫苗改成只打 1 劑 20 價疫苗；8 月 10 日起 20 價或 21 價擇一。對象是 65 歲以上、55～64 歲原住民，以及 19～64 歲的高風險者，例如脾臟功能缺損、免疫功能不全、裝了人工耳，或一年內接受免疫抑制劑、放射治療的癌症病人。"
+    src: [pcv-plan]
+  - text: "侵襲性肺炎鏈球菌感染症是第四類法定傳染病。2026 年 1 到 9 月有 213 例、26 人死亡，比 2025 年同期的 260 例少。65 歲以上病人最常見的菌型是 23A，它不在 20 價疫苗的範圍內，21 價疫苗有涵蓋。"
+    src: [ipd-page, ipd-2026q3, tfda]
+  - text: "黴漿菌的抗藥性變動很大。台灣兒童的監測顯示，對常用的巨環類抗生素有抗藥性的比例，2020 年達到 85.7%，2022～2023 年降到 0%。研究者建議持續監測。"
+    src: [myco-tw]
+research:
+  - title: 涵蓋 31 種菌型的疫苗
+    stage: phase3
+    text: "肺炎鏈球菌有很多菌型，疫苗擋住一批，其他的會慢慢補上來。31 價的 VAX-31 在一、二期試驗（1,015 人）中，較高的兩種劑量對 20 種共同菌型引起的抗體反應不輸 20 價疫苗，另外 11 種也達到標準，副作用相近。比較對象包含 20 價和 21 價疫苗的三期試驗（4,049 人）在 2026 年 9 月完成，登錄網站還沒有結果。"
+    src: [vax31, nct-vax31]
+  - title: 類固醇到底該給誰
+    stage: practice
+    text: "肯亞 18 家公立醫院的 SONIA 試驗（2,180 人）中，一般治療加上低劑量類固醇，30 天死亡率 22.6%，只用一般治療是 26.0%，嚴重副作用相近。這是醫療資源有限的環境，結果不能直接套用到台灣。目前的方向是找出哪些人發炎過度、真正需要它。"
+    src: [sonia, cap-review]
+  - title: 對付抗藥性鮑氏不動桿菌
+    stage: phase3
+    text: "這種細菌會引起院內和呼吸器相關肺炎，有些對後線的碳青黴烯類抗生素也有抗藥性。BV100 把 rifabutin 做成靜脈注射劑，三期試驗 2026 年 3 月開始，預計收 248 人，和現有的組合療法比較 28 天死亡率，預計 2027 年底有主要結果。"
+    src: [nct-bv100]
+  - title: 補充抗體的 trimodulin
+    stage: phase3
+    text: "這種靜脈注射劑含有 IgM、IgA 和 IgG 三類人類抗體，構想是在重症時補充病人的免疫力。三期試驗預計收 590 位重症社區型肺炎病人，和安慰劑比較 28 天死亡率，預計 2028 年完成。"
+    src: [nct-trimodulin]
+trials: { cond: "\"Community-acquired Pneumonia\" OR \"Hospital-acquired Pneumonia\" OR \"Ventilator-associated Pneumonia\" OR \"Bacterial Pneumonia\"" }
+companies: [pfizer, merck-msd, gsk]
+related: [pneumococcal-disease, influenza, covid-19, rsv, copd, ards, pleural-effusion, legionnaires-disease]
+glossary: [vaccine, inflammation, placebo, control-group, pcr, antibody, immune-system]
+sources:
+  - key: nhlbi
+    title: "Pneumonia - What Is Pneumonia?"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/pneumonia"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-causes
+    title: "Pneumonia - Causes and Risk Factors"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/pneumonia/causes"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-symptoms
+    title: "Pneumonia - Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/pneumonia/symptoms"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-diagnosis
+    title: "Pneumonia - Diagnosis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/pneumonia/diagnosis"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-treatment
+    title: "Pneumonia - Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/pneumonia/treatment"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-prevention
+    title: "Pneumonia - Prevention"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/pneumonia/prevention"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: who
+    title: "Pneumonia in children (Fact sheet)"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/pneumonia"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: death-2025
+    title: "114 年國人死因統計結果（簡報）"
+    publisher: "衛生福利部統計處"
+    url: "https://www.mohw.gov.tw/dl-100916-73f4ce53-0d62-4d3e-86bf-0f0af23e9349.html"
+    type: government
+    lang: zh-TW
+    published: "2026-06"
+    accessed: "2026-12-25"
+  - key: ipd-2025
+    title: "侵襲性肺炎鏈球菌感染症（IPD）疫情季報 2025 年第 4 季"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/File/Get/MIway7fVGZRlbUlNyDhMsA"
+    type: government
+    lang: zh-TW
+    published: "2026"
+    accessed: "2026-12-25"
+  - key: ipd-2026q3
+    title: "侵襲性肺炎鏈球菌感染症（IPD）疫情季報 2026 年第 3 季"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/File/Get/WxkkFYM7LrUjUyWHlthF_g"
+    type: government
+    lang: zh-TW
+    published: "2026"
+    accessed: "2026-12-25"
+  - key: ipd-page
+    title: "侵襲性肺炎鏈球菌感染症"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Disease/SubIndex/oAznsrFTsYK-p12_juf0kw"
+    type: government
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: pcv-plan
+    title: "成人公費肺炎鏈球菌疫苗自 2026 年 8 月 10 日起全面升級為 20 價或 21 價新型疫苗"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/vwMq9VkXIaV7FHyJgpk-5w?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2026-07-28"
+    accessed: "2026-12-25"
+  - key: gbd-lri
+    title: "Global burden of lower respiratory infections and aetiologies, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023"
+    publisher: "The Lancet Infectious Diseases"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41412141/"
+    type: paper
+    lang: en
+    published: "2025-12-15"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: sccm-2024
+    title: "2024 Focused Update: Guidelines on Use of Corticosteroids in Sepsis, Acute Respiratory Distress Syndrome, and Community-Acquired Pneumonia"
+    publisher: "Critical Care Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38240492/"
+    type: paper
+    lang: en
+    published: "2024-01-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: remap-cap
+    title: "Effect of hydrocortisone on mortality in patients with severe community-acquired pneumonia : The REMAP-CAP Corticosteroid Domain Randomized Clinical Trial"
+    publisher: "Intensive Care Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40261382/"
+    type: paper
+    lang: en
+    published: "2025-04-22"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: cape-cod
+    title: "Hydrocortisone in Severe Community-Acquired Pneumonia"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36942789/"
+    type: paper
+    lang: en
+    published: "2023-03-21"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: cap-review
+    title: "Recent advances in the diagnosis and management of community-acquired pneumonia"
+    publisher: "Current Opinion in Pulmonary Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41603097/"
+    type: paper
+    lang: en
+    published: "2026-01-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ats-2025
+    title: "Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline"
+    publisher: "American Journal of Respiratory and Critical Care Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40679934/"
+    type: paper
+    lang: en
+    published: "2026-01-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要；病毒檢驗陽性時的建議內容見感染症醫學會的立場聲明。"
+  - key: idsa-2026
+    title: "Infectious Diseases Society of America (IDSA) Position Statement: Why IDSA Did Not Endorse the Community-Acquired Pneumonia Guidelines 2025 Update"
+    publisher: "Clinical Infectious Diseases"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41340493/"
+    type: paper
+    lang: en
+    published: "2026-04-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: capita
+    title: "Polysaccharide conjugate vaccine against pneumococcal pneumonia in adults"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/25785969/"
+    type: paper
+    lang: en
+    published: "2015-03-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: dan-rsv
+    title: "RSV Prefusion F Vaccine for Prevention of Hospitalization in Older Adults"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40888695/"
+    type: paper
+    lang: en
+    published: "2025-08-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "查肺炎鏈球菌疫苗（20 價、21 價涵蓋的菌型）與 RSV 疫苗的適應症。"
+  - key: myco-tw
+    title: "Macrolide-Resistant Mycoplasma pneumoniae Infections among Children before and during COVID-19 Pandemic, Taiwan, 2017-2023"
+    publisher: "Emerging Infectious Diseases"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39043456/"
+    type: paper
+    lang: en
+    published: "2024-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: vax31
+    title: "Safety, tolerability, and immunogenicity of a 31-valent pneumococcal conjugate vaccine (VAX-31) in healthy adults aged 50 years and older from the USA: a phase 1/2, double-blinded, active-controlled, parallel-group, dose-finding randomised clinical trial"
+    publisher: "The Lancet Infectious Diseases"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41864214/"
+    type: paper
+    lang: en
+    published: "2026-03-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-vax31
+    title: "Safety, Tolerability, and Immunogenicity of VAX-31 in Adults ≥50 Years With Immunobridging to Adults 18-49（NCT07284654）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07284654"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: sonia
+    title: "A Pragmatic Trial of Glucocorticoids for Community-Acquired Pneumonia"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41159889/"
+    type: paper
+    lang: en
+    published: "2025-10-29"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-bv100
+    title: "Efficacy and Safety of BV100 Plus Low Dose Polymyxin B Versus Colistin Plus High-dose Ampicillin/Sulbactam in Patients With Hospital-acquired or Ventilator-associated Bacterial Pneumonia Due to Carbapenem-resistant Acinetobacter Baumannii-calcoaceticus Complex（NCT07326540）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07326540"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: nct-trimodulin
+    title: "Efficacy and Safety of Trimodulin (BT588) in Subjects With Severe Community-acquired Pneumonia (sCAP)（NCT05722938）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05722938"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: disease-writer-3, checkedBy: disease-checker-n, checkedOn: "2026-12-25", notes: "RSV 成人疫苗改為三種；疫苗來源改引疾管署新聞稿；停藥說明改為中性" }

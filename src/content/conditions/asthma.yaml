@@ -1,0 +1,297 @@
+kind: disease
+nameZh: 氣喘
+nameEn: Asthma
+aliases: ["支氣管哮喘", "過敏性氣喘"]
+group: lung-airway
+depth: full
+codes: { icd10: ["J45", "J46"] }
+spot: m-torso-lungs
+picture: lungs-airways
+oneLiner: "氣管長期發炎又敏感，遇到刺激就收縮，讓人喘"
+summary: "氣喘是呼吸道的慢性發炎。平常可能沒事，遇到感冒、過敏原或冷空氣時，氣管突然變窄，就會咳、喘、胸悶。它目前無法斷根，但每天的發炎控制好，多數人能正常生活和運動。近年最大的改變，是不再只靠「喘了才噴」的擴張劑。"
+mechanism:
+  text: "免疫系統對吸進來的東西反應過度，使氣管內壁腫脹、分泌較多黏液，外圍的肌肉也跟著收緊，空氣通道就變窄。時間久了，氣管壁可能變厚，有些病人的肺功能就難以完全恢復。"
+  src: [nhlbi-asthma-c, gina]
+types:
+  - name: 過敏性氣喘
+    nameEn: Allergic asthma
+    text: "最容易辨認的一型，多半從小開始，常合併異位性皮膚炎、過敏性鼻炎。對吸入型類固醇的反應通常不錯。"
+    src: [gina]
+  - name: 非過敏性氣喘
+    nameEn: Non-allergic asthma
+    text: "和過敏原無關，對吸入型類固醇的短期效果可能較差。"
+    src: [gina]
+  - name: 成年才發病的氣喘
+    nameEn: Adult-onset asthma
+    text: "女性較多，常和過敏無關。要先排除職場上的化學物質或粉塵造成的職業性氣喘。"
+    src: [gina]
+  - name: 嗜伊紅性白血球偏高的嚴重氣喘
+    nameEn: Severe eosinophilic asthma
+    text: "一種叫嗜伊紅性白血球的發炎細胞特別多。用了高劑量吸入藥仍然常發作的人，會驗這個指標來選生物製劑。"
+    src: [gina, nhi-il5]
+causes:
+  - text: "真正的原因還不清楚，多半是體質和環境一起造成。父母有氣喘，孩子的機會比較高，其中以媽媽的影響較明顯。"
+    src: [nhlbi-asthma-c]
+  - text: "嬰幼兒時期接觸菸害、影響呼吸的病毒感染，都和後來得氣喘有關。"
+    src: [nhlbi-asthma-c]
+  - text: "肥胖、空氣汙染，以及工作中吸入的化學物質或粉塵，也會提高風險。GINA 估計，成年才出現的新病例中，5%～20% 和職業有關。"
+    src: [nhlbi-asthma-c, gina]
+  - text: "常見的誘發因素有塵蟎、黴菌、寵物皮屑、感冒、冷空氣、菸味和劇烈運動。誘發因素會引起發作，但不等於病因。"
+    src: [nhlbi-asthma-c, hpa-asthma]
+signs:
+  - text: "主要表現是呼氣時有咻咻的喘鳴聲、咳嗽、喘和胸悶。特色是時好時壞，常在夜間或清晨較明顯。這些表現也可能來自其他疾病。"
+    src: [nhlbi-asthma-s]
+  - text: "嚴重發作可能致命。用了緩解藥仍然不見好轉，或呼吸仍然非常困難，要立即撥 119 或送急診。"
+    src: [nhlbi-asthma-a]
+detection:
+  - text: "確診要看症狀的模式，再加上肺功能檢查。最常用的是吹氣測試，比較吸入支氣管擴張劑前後的差別，看氣管能不能打開。"
+    src: [nhlbi-asthma-d, gina]
+  - text: "吹氣結果不明確時，可驗呼氣一氧化氮或血液裡的嗜伊紅性白血球，看有沒有第二型發炎。數值低並不能排除氣喘。"
+    src: [gina]
+  - text: "太小的孩子不容易配合肺功能檢查，醫師會依症狀和用藥後的反應判斷。"
+    src: [nhlbi-asthma-d, gina]
+numbers:
+  - label: 台灣健保資料的一年新診斷人數
+    value: "6,487 人"
+    asOf: "2018"
+    src: asthma-tw
+    basis: study
+    note: "從約 200 萬人的抽樣資料算出，不是全國總數；2009 年是 10,140 人，逐年下降。"
+  - label: 台灣新診斷病人的平均年齡
+    value: "53.4 歲"
+    asOf: "2018"
+    src: asthma-tw
+    basis: study
+    note: "同一份研究；2009 年是 47.6 歲，女性超過 55%。"
+  - label: 全球氣喘人口
+    value: "約 3.63 億人"
+    asOf: "2023"
+    src: who-asthma
+    basis: official
+    note: "同年約 44.2 萬人因氣喘死亡，多數在低收入和中低收入國家。"
+care:
+  - when: 偶爾發作的輕症
+    text: "GINA 指引不建議只用短效擴張劑。它讓人立刻舒服，卻沒有處理發炎，仍可能突然嚴重發作。現在優先使用同時含類固醇和 formoterol 的吸入劑，不舒服時才吸。"
+    src: [gina]
+  - when: 經常有症狀
+    text: "每天規律使用含吸入型類固醇的藥，發作時也可用同一支吸入劑緩解。醫師會依控制情況往上加或往下減。"
+    src: [gina]
+  - when: 高劑量吸入藥仍控制不好
+    text: "先確認吸藥方法、有沒有按時用藥和共病，再依發炎類型考慮生物製劑。長期吃類固醇副作用多，指引把它列為最後手段。"
+    src: [gina]
+  - when: 急性發作
+    text: "事先和醫師寫好行動計畫，載明症狀變化時怎麼做、何時就醫。急診會給快速擴張氣管的藥、全身性類固醇和氧氣。"
+    src: [nhlbi-asthma-a, gina]
+treatments:
+  - kind: drug
+    title: 吸入型類固醇
+    text: "直接在氣管裡抗發炎，是控制氣喘的基礎，能減少症狀、發作和死亡。常見的局部副作用是聲音沙啞和口腔念珠菌感染，吸完漱口可減少。"
+    src: [gina]
+  - kind: drug
+    title: 支氣管擴張劑
+    text: "放鬆氣管外的肌肉。長效型要和類固醇合用。台灣 2026 年 9 月核准一支三合一吸入劑，給用了中劑量兩種藥還控制不好的 12 歲以上病人。"
+    src: [gina, tfda]
+  - kind: drug
+    title: 抗 IgE 抗體 omalizumab
+    text: "擋住引起過敏的 IgE，用於重度過敏性氣喘。台灣核准 6 歲以上使用，2026 年 3 月也核准了賽特瑞恩（Celltrion）的生物相似藥。"
+    drugs: [omalizumab]
+    src: [tfda, gina]
+  - kind: drug
+    title: 抗 IL-5 類抗體
+    text: "mepolizumab 和 benralizumab 減少嗜伊紅性白血球，用於這種細胞偏高的嚴重氣喘，台灣都已核准。"
+    src: [tfda, nhi-il5]
+  - kind: drug
+    title: dupilumab 與 tezepelumab
+    text: "dupilumab 擋住 IL-4 和 IL-13 的訊號，也治療異位性皮膚炎。tezepelumab 擋住更上游的 TSLP，健保條件不要求嗜伊紅性白血球偏高。兩者台灣都已核准用於控制不良的氣喘，但不能拿來緩解急性發作。"
+    drugs: [dupilumab]
+    src: [tfda, gina, nhi-teze]
+  - kind: lifestyle
+    title: 避開誘發因素、戒菸、運動
+    text: "國健署建議常打掃居家環境、清洗寢具來減少塵蟎，遠離菸害，並規律做不太激烈的運動。"
+    src: [hpa-asthma]
+taiwan:
+  - text: "依 2026 年 11 月版的給付規定，健保給付五種氣喘生物製劑，都要事前審查。多數條件是過去一年至少兩次惡化、需要全身性類固醇，而且至少一次急診或住院。dupilumab 和抗 IL-5 藥還要求血中嗜伊紅性白血球達到每微升 300 顆。"
+    src: [nhi-il5, nhi-dupi, nhi-teze, nhi-xolair]
+  - text: "健保資料研究顯示，2009 到 2018 年間，氣喘的發生率和病人的死亡率（不限死因）都下降。約九成的病人用過口服類固醇，使用吸入型類固醇的比例在 86% 到 92% 之間。"
+    src: [asthma-tw]
+research:
+  - title: 作用更久的抗 IL-5 抗體
+    stage: new
+    text: "depemokimab 效果可維持約半年，美國 2025 年 12 月核准用於 12 歲以上的嗜伊紅性嚴重氣喘。兩項試驗共 762 人，一年的惡化次數約 0.5 次，安慰劑約 1.1 次，副作用比例相近，但生活品質分數沒有明顯差別。2026 年發表的兩年追蹤，效果維持，沒有和藥物有關的嚴重不良事件。台灣在 2026 年 11 月核准。"
+    src: [depemo, depemo-2y, fda-depemo, tfda]
+  - title: 輕症也用含類固醇的急救吸入劑
+    stage: phase3
+    text: "BATURA 試驗收 2,516 位用輕症藥物仍控制不好的人，不舒服時吸 albuterol 加 budesonide，一年內嚴重發作 5.1%，只吸 albuterol 是 9.1%，副作用相近。試驗因為效果明顯而提前結束，2026 年版 GINA 指引據此新增這個選項。"
+    src: [batura, gina]
+  - title: 靠生物製劑停掉口服類固醇
+    stage: phase3
+    text: "WAYFINDER 試驗讓 298 位長期吃類固醇的嚴重病人改用 tezepelumab，一年後約 90% 降到很低的劑量，50% 完全停用，9.4% 發生嚴重不良事件。這項研究沒有對照組，所以還不能確定全是藥的功勞。"
+    src: [wayfinder]
+genes:
+  - symbol: IL4R
+    text: "位在細胞表面，負責接收 IL-4 和 IL-13 的發炎訊號，是 dupilumab 的靶點。"
+    src: [gina]
+  - symbol: TSLP
+    text: "氣管表層細胞放出的警報蛋白，帶動後面的發炎，是 tezepelumab 的靶點。"
+    src: [gina]
+trials: { cond: "Asthma" }
+companies: [gsk, astrazeneca, sanofi, regeneron, novartis, amgen, celltrion]
+related: [copd, allergic-rhinitis, atopic-dermatitis, sinusitis-nasal-polyps, bronchiectasis, food-allergy]
+glossary: [biologic, monoclonal-antibody, biosimilar, inflammation, placebo, control-group]
+plates: [immune-response]
+sources:
+  - key: nhlbi-asthma-c
+    title: "Asthma: Causes and Triggers"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/asthma/causes"
+    type: government
+    lang: en
+    published: "2024-04-17"
+    accessed: "2026-12-25"
+  - key: gina
+    title: "Global Strategy for Asthma Management and Prevention, 2026"
+    publisher: "全球氣喘創議組織（GINA）"
+    url: "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"
+    type: association
+    lang: en
+    published: "2026-05"
+    accessed: "2026-12-25"
+  - key: nhi-il5
+    title: "藥品給付規定 6.2.8 Mepolizumab、Benralizumab（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/6.2.8"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: hpa-asthma
+    title: "慢性呼吸道疾病（氣喘、慢性阻塞肺疾病）"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=215"
+    type: government
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: nhlbi-asthma-s
+    title: "Asthma: Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/asthma/symptoms"
+    type: government
+    lang: en
+    published: "2024-04-17"
+    accessed: "2026-12-25"
+  - key: nhlbi-asthma-a
+    title: "Asthma: Attacks"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/asthma/attacks"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-asthma-d
+    title: "Asthma: Diagnosis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/asthma/diagnosis"
+    type: government
+    lang: en
+    published: "2024-04-17"
+    accessed: "2026-12-25"
+  - key: asthma-tw
+    title: "The Incidence, Mortality and Medical Expenditure in Patients with Asthma in Taiwan: Ten-year Nationwide Study"
+    publisher: "Journal of Epidemiology and Global Health"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38656730/"
+    type: paper
+    lang: en
+    published: "2024-04-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: who-asthma
+    title: "Asthma (Fact sheet)"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/asthma"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症。"
+  - key: nhi-teze
+    title: "藥品給付規定 6.2.10 Tezepelumab（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/6.2.10"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: nhi-dupi
+    title: "藥品給付規定 6.2.9 Dupilumab（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/6.2.9"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: nhi-xolair
+    title: "藥品給付規定 6.2.6 Omalizumab（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/6.2.6"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: depemo
+    title: "Twice-Yearly Depemokimab in Severe Asthma with an Eosinophilic Phenotype"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39248309/"
+    type: paper
+    lang: en
+    published: "2024-09-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: depemo-2y
+    title: "Long-term safety and efficacy of twice-yearly depemokimab in type 2 asthma with an eosinophilic phenotype"
+    publisher: "The Lancet Respiratory Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42956801/"
+    type: paper
+    lang: en
+    published: "2026-10-29"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: fda-depemo
+    title: "openFDA：Exdensur（depemokimab）核准紀錄與仿單（BLA761458）"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?limit=1&search=openfda.brand_name:EXDENSUR"
+    type: regulator
+    lang: en
+    published: "2026-06-10"
+    accessed: "2026-12-25"
+    note: "核准日期見 https://api.fda.gov/drug/drugsfda.json?search=application_number:BLA761458 。"
+  - key: batura
+    title: "As-Needed Albuterol-Budesonide in Mild Asthma"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40388330/"
+    type: paper
+    lang: en
+    published: "2025-05-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: wayfinder
+    title: "Oral corticosteroid reduction and discontinuation in adults with corticosteroid-dependent, severe, uncontrolled asthma treated with tezepelumab (WAYFINDER)"
+    publisher: "The Lancet Respiratory Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41317738/"
+    type: paper
+    lang: en
+    published: "2025-11-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: disease-writer-2, checkedBy: disease-checker-n, checkedOn: "2026-12-25", notes: "更正 depemokimab 台灣已於 2026-11 核准；補健保條文版本與死亡率定義" }

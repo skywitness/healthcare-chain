@@ -1,0 +1,170 @@
+kind: disease
+nameZh: 塵肺症
+nameEn: Pneumoconiosis
+aliases: ["矽肺症", "煤礦工人肺", "石綿肺", "黑肺症"]
+group: lung-airway
+depth: short
+codes: { icd10: ["J60-J64"] }
+spot: m-torso-lungs
+picture: lungs
+oneLiner: "長年吸進礦石粉塵，肺裡結滿疤痕的職業病"
+summary: "塵肺症是工作中長期吸入礦物粉塵造成的肺病，包括二氧化矽引起的矽肺症，以及煤塵和石綿引起的類型。粉塵留在肺裡，引起發炎和疤痕。疤痕無法消除，所以重點在預防和早期發現。近年切割人造石檯面的工人，出現病程特別快的新一波病例。"
+mechanism:
+  text: "很細的粉塵會一路進到肺的深處。身體想清掉它卻清不掉，持續發炎，慢慢形成疤痕，氧氣就越來越難進入血液。"
+  src: [medline-silica, medline-coal, osha]
+types:
+  - name: 矽肺症
+    nameEn: Silicosis
+    text: "二氧化矽粉塵引起，見於採礦、採石、隧道、噴砂、玻璃製造和石材切割。通常接觸十年以上才有症狀，暴露量很高時一年內就可能發病。"
+    src: [medline-silica]
+  - name: 煤礦工人塵肺症
+    nameEn: Coal worker's pneumoconiosis
+    text: "長年吸入煤塵引起，俗稱黑肺症。單純型很少造成失能，複雜型會越來越喘。"
+    src: [medline-coal]
+  - name: 石綿肺
+    nameEn: Asbestosis
+    text: "石綿纖維引起的肺纖維化，症狀常在接觸 20 年以後才出現。石綿也會引起肺癌和間皮瘤。"
+    src: [medline-asbestos]
+causes:
+  - text: "原因就是吸入粉塵，濃度越高、時間越長，風險越大。抽菸本身不會引起塵肺症，但會加重肺的損傷。"
+    src: [medline-coal, medline-silica, osha]
+signs:
+  - text: "早期常常沒有症狀，只在胸部 X 光看到異常。之後會咳嗽、活動時喘，嚴重時極度疲倦和呼吸困難。接觸過二氧化矽的人，也比較容易得結核病、肺癌和自體免疫疾病。"
+    src: [osha, medline-silica, tb-meta]
+detection:
+  - text: "醫師會仔細問過去做過哪些工作，再看胸部 X 光、電腦斷層和肺功能檢查，並排除結核病。"
+    src: [medline-silica]
+numbers:
+  - label: 台灣矽肺症病例
+    value: "1,466 例"
+    asOf: "2020"
+    src: tw-silicosis
+    basis: study
+    note: "串連勞保與健保資料，2004～2020 年合計。採石、營造之外，建材批發、藝術創作、園藝造景和資源回收也有較高的發生率。"
+treatments:
+  - kind: other
+    title: 停止接觸粉塵
+    text: "治療的第一步是離開粉塵環境，並且戒菸，避免繼續惡化。濕式切割、抽風和呼吸防護具可以減少暴露，但切割人造石時，即使用了這些方法，粉塵仍常常超標。"
+    src: [medline-silica, ats-stone]
+  - kind: supportive
+    title: 減輕症狀與防感染
+    text: "以支氣管擴張劑、氧氣和肺復原改善喘。醫師會追蹤結核病，並建議接種流感和肺炎鏈球菌疫苗。極少數嚴重的病人會評估肺臟移植。"
+    src: [medline-silica, medline-coal]
+taiwan:
+  - text: "勞工健康保護規則要求雇主讓從事粉塵作業的勞工每年做特殊健康檢查，並依結果分四級管理，第四級代表檢查異常而且和工作有關。"
+    src: [law-health]
+research:
+  - title: 人造石工人的快速型矽肺症
+    stage: clinical
+    text: "人造石檯面含有八成以上的二氧化矽。各地病人的年齡中位數只有 33～55 歲，接觸 7～19 年就診斷，惡化快，需要肺臟移植和死亡的比例都高。澳洲在 2023 年 12 月宣布禁用，是第一個這樣做的國家。美國胸腔學會最新的工作小組報告指出，篩檢和監測還有很大的缺口，治療選擇也有限。"
+    src: [aus-ban, stone-review, ats-stone]
+  - title: 借用肺纖維化的藥
+    stage: phase3
+    text: "目前沒有證實能逆轉塵肺症的藥。中國正在用 pirfenidone 做三期試驗，預計收 272 人，和安慰劑比較一年後的肺功能，還沒有結果。台灣的 pirfenidone 只核准用於特發性肺纖維化。"
+    src: [nct-pirf, tfda]
+trials: { cond: "AREA[Condition](Pneumoconiosis OR Silicosis)" }
+related: [pulmonary-fibrosis, tuberculosis, copd, mesothelioma, non-small-cell-lung-cancer, sarcoidosis]
+glossary: [inflammation, placebo, phase-3]
+sources:
+  - key: medline-silica
+    title: "Silicosis"
+    publisher: "美國國家醫學圖書館（MedlinePlus）"
+    url: "https://medlineplus.gov/ency/article/000134.htm"
+    type: government
+    lang: en
+    published: "2025-04-10"
+    accessed: "2026-12-25"
+  - key: medline-coal
+    title: "Coal worker's pneumoconiosis"
+    publisher: "美國國家醫學圖書館（MedlinePlus）"
+    url: "https://medlineplus.gov/ency/article/000130.htm"
+    type: government
+    lang: en
+    published: "2025-04-10"
+    accessed: "2026-12-25"
+  - key: medline-asbestos
+    title: "Asbestosis"
+    publisher: "美國國家醫學圖書館（MedlinePlus）"
+    url: "https://medlineplus.gov/ency/article/000118.htm"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: osha
+    title: "Silica, Crystalline - Health Effects"
+    publisher: "美國職業安全衛生署（OSHA）"
+    url: "https://www.osha.gov/silica-crystalline/health-effects"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: tb-meta
+    title: "Silicosis and tuberculosis: A systematic review and meta-analysis"
+    publisher: "Pulmonology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37349198/"
+    type: paper
+    lang: en
+    published: "2024-10-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-silicosis
+    title: "Analyzing the incidence of silicosis across various industries in Taiwan: a study of occupational disease surveillance by linking national-based workers' and medicoadministrative databases"
+    publisher: "Public Health"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37924635/"
+    type: paper
+    lang: en
+    published: "2023-11-03"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: law-health
+    title: "勞工健康保護規則"
+    publisher: "全國法規資料庫（勞動部）"
+    url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022"
+    type: law
+    lang: zh-TW
+    published: "2026-06-26"
+    accessed: "2026-12-25"
+    note: "附表一第七項列有粉塵作業；部分條文於 2027～2028 年施行。"
+  - key: ats-stone
+    title: "Silicosis in the artificial stone countertop industry: an official American Thoracic Society workshop report"
+    publisher: "Annals of the American Thoracic Society"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42363709/"
+    type: paper
+    lang: en
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。期刊期別為 2027 年 1 月，網路版已先刊出。"
+  - key: aus-ban
+    title: "The Banning of Engineered Stone in Australia: An Evidence-Based and Precautionary Policy"
+    publisher: "International Journal of Social Determinants of Health and Health Services"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39881609/"
+    type: paper
+    lang: en
+    published: "2025-01-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: stone-review
+    title: "A review of silicosis and other silica-related diseases in the engineered stone countertop processing industry"
+    publisher: "Journal of Occupational Medicine and Toxicology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40098042/"
+    type: paper
+    lang: en
+    published: "2025-03-17"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-pirf
+    title: "Efficacy and Safety of Pirfenidone Capsules in the Treatment of Pneumoconiosis（NCT05288179）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05288179"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "查 pirfenidone 的適應症，只有特發性肺纖維化。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: disease-writer-3, checkedBy: disease-checker-n, checkedOn: "2026-12-25", notes: "研究階段更正；法規、病例數與臨床說法核對無誤" }

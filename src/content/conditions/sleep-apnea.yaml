@@ -1,0 +1,302 @@
+kind: disease
+nameZh: 睡眠呼吸中止症
+nameEn: Sleep apnea
+aliases: ["阻塞型睡眠呼吸中止症", "OSA", "打呼"]
+group: lung-airway
+depth: full
+codes: { icd10: ["G47.3"] }
+spot: m-head-throat
+picture: mouth-throat
+oneLiner: "睡著後呼吸一再停住，身體缺氧，睡再久也沒精神"
+summary: "睡眠呼吸中止症是睡著時呼吸反覆停止又恢復，身體一再缺氧，整晚都睡不沉。最常見的是阻塞型：喉嚨的肌肉放鬆，氣道被舌頭或軟組織堵住，常伴隨大聲打呼。主要的治療是睡覺時戴正壓呼吸器，把氣道撐開。2024 年美國核准第一種藥物 tirzepatide，給同時有肥胖的中重度病人，台灣也已核准這項用途，健保沒有給付。"
+mechanism:
+  text: "清醒時，喉嚨的肌肉會撐住氣道。睡著後肌肉放鬆，舌頭往後掉，加上脖子的脂肪或過大的扁桃腺，氣道就可能被堵住。氣流變小，血氧跟著下降，睡眠一再被打斷，一個晚上可以重複很多次。另一種中樞型則是大腦沒有送出呼吸的訊號。"
+  src: [nhlbi, nhlbi-causes, ad109-pooled]
+types:
+  - name: 阻塞型
+    nameEn: Obstructive sleep apnea (OSA)
+    text: "最常見。上呼吸道在睡眠中反覆變窄或堵住，空氣進不來，常伴隨大聲打呼。"
+    src: [nhlbi]
+  - name: 中樞型
+    nameEn: Central sleep apnea
+    text: "大腦沒有送出呼吸的訊號，和心臟衰竭、中風、漸凍症、長期使用鴉片類止痛藥等有關。"
+    src: [nhlbi, nhlbi-causes]
+causes:
+  - text: "肥胖時，脂肪堆在脖子和舌頭，會讓氣道變窄。年紀增加、男性、家人有這個病，風險也比較高。"
+    src: [nhlbi-causes]
+  - text: "天生的構造也有影響，例如扁桃腺大、舌頭大、脖子粗，或臉部骨骼的形狀。兒童最常見的原因是扁桃腺或腺樣體肥大。"
+    src: [nhlbi-causes, nhlbi-children]
+  - text: "喝酒會讓喉嚨肌肉更鬆，抽菸會讓氣道發炎。甲狀腺功能低下、多囊性卵巢症候群等荷爾蒙問題，以及心臟或腎臟衰竭造成的頸部積水，也會提高風險。"
+    src: [nhlbi-causes]
+signs:
+  - text: "晚上：常常大聲打呼、呼吸停住又突然喘一大口氣、反覆醒來或起床上廁所。這些多半是枕邊人先發現的。白天：很睏、疲倦、難以專心、頭痛、口乾。"
+    src: [nhlbi-symptoms]
+  - text: "女性比較常以失眠、疲倦表現，打呼沒有男性那麼明顯。兒童則可能是好動、尿床、上課不專心，氣喘變嚴重。"
+    src: [nhlbi-symptoms]
+detection:
+  - text: "確診要做睡眠檢查，記錄腦波、心跳、呼吸和血氧一整晚。通常在睡眠中心過夜，有些人可以帶簡化的儀器回家做。"
+    src: [nhlbi-sleep-study, tw-hst]
+  - text: "嚴重度看「呼吸中止指數」（AHI），也就是平均每小時呼吸停止或變淺幾次。國際研究以每小時 5 次以上算有睡眠呼吸中止，15 次以上算中重度。醫師也會檢查甲狀腺、用藥等其他原因。"
+    src: [osa-global, nhlbi-diagnosis]
+numbers:
+  - label: 台北一項居家睡眠檢查中的中重度比例
+    value: "40.5%"
+    asOf: "2021"
+    src: tw-hst
+    basis: study
+    note: "台北市立聯合醫院 2020～2021 年替 1,372 位 30～70 歲的人檢查，555 人達到中重度。由醫院的耳鼻喉科收案，不能直接當成全台灣的比例。"
+  - label: 全球 30～69 歲的中重度病人
+    value: "約 4.25 億人"
+    asOf: "2019"
+    src: osa-global
+    basis: estimate
+    note: "用 16 個國家的資料推估；把輕度算進去是 9.36 億人。"
+  - label: 有心血管疾病的病人平均每天使用正壓呼吸器
+    value: "3.1 小時"
+    asOf: "2023"
+    src: cpap-ipd
+    basis: study
+    note: "三項試驗合計 4,186 人的分析，說明「戴得住」是最大的難題。"
+care:
+  - when: 所有人
+    text: "官方衛教列出的生活調整有：體重過重的人減重、少喝酒、戒菸、規律運動、側睡。這些常和其他治療一起進行。"
+    src: [nhlbi-treatment]
+  - when: 中重度的成人
+    text: "正壓呼吸器是標準治療。機器有不同的送氣模式，適應不良時可以和醫師討論更換；真的戴不住，再考慮口腔裝置、舌下神經刺激器或手術。合併肥胖的人，多了 tirzepatide 這個選擇。"
+    src: [nhlbi-treatment, drug-review]
+  - when: 兒童
+    text: "扁桃腺或腺樣體太大時，常見的做法是手術切除。瑞典一項小型試驗（60 位輕中度兒童，追蹤 3 年）發現，先觀察的孩子最後 42% 仍改做手術，兩組的呼吸指數改善沒有差別。"
+    src: [nhlbi-children, kate]
+treatments:
+  - kind: device
+    title: 正壓呼吸器（CPAP）
+    text: "機器透過面罩送出穩定的氣流，像用空氣把喉嚨撐開。可能的不適有鼻塞、口眼乾、流鼻血。它能不能預防心臟病仍有爭論：三項試驗合計 4,186 人，使用者的心血管事件沒有比較少；只看每晚用滿 4 小時的人，風險較低，但這不是隨機比較的結果。"
+    src: [nhlbi-treatment, cpap-ipd]
+  - kind: device
+    title: 口腔裝置
+    text: "由牙科醫師訂做，睡覺時戴在嘴裡，把下巴或舌頭固定在前面，讓氣道保持暢通。適合戴不住正壓呼吸器，或不想用機器的人。"
+    src: [nhlbi-treatment]
+  - kind: drug
+    title: Tirzepatide
+    text: "靠減重改善，2024 年 12 月成為美國第一個核准用於這個病的藥。兩項 SURMOUNT-OSA 試驗收中重度且肥胖的成人，52 週後，呼吸中止指數平均每小時減少 25.3 和 29.3 次，安慰劑組減少 5.3 和 5.5 次。副作用多半是輕到中度的腸胃不適。台灣核准的對象也限於肥胖的成人。"
+    drugs: [tirzepatide]
+    src: [surmount-osa, fda-zepbound, drug-review, tfda]
+  - kind: device
+    title: 舌下神經刺激器
+    text: "把小型裝置植入胸口皮下，睡覺時輕輕刺激控制舌頭的神經，讓舌頭往前。STAR 研究（126 位戴不住正壓呼吸器的人）一年後，呼吸中止指數的中位數從 29.3 降到 9.0。研究主體沒有對照組；關掉裝置的那一組，指數又升了回去。"
+    src: [star, nhlbi-treatment]
+  - kind: surgery
+    title: 手術
+    text: "切除過大的扁桃腺或部分軟顎組織，或把上下顎往前移，擴大氣道空間。肥胖嚴重、其他方法無效的人，也可能考慮減重手術。通常在其他治療不理想時才做。"
+    src: [nhlbi-treatment, nhlbi]
+taiwan:
+  - text: "tirzepatide 在台灣已核准用於肥胖成人的中重度阻塞型睡眠呼吸中止症。健保署 2026-11-23 版的 GLP-1 類藥物規定只給付第二型糖尿病，而且沒有列入 tirzepatide；2027 年 1 月 1 日生效的修訂也沒有加入，所以這項用途要自費。"
+    src: [tfda, nhi-glp1]
+research:
+  - title: 睡前吃的藥 AD109
+    stage: phase3
+    text: "結合 aroxybutynin 和 atomoxetine，讓喉嚨肌肉在睡眠中保持張力。兩項三期試驗（共 1,299 位戴不住呼吸器的人）在第 26 週，呼吸中止指數降低 39%，安慰劑降低 13%，換算每小時只多減少約 4 次。25% 的人因口乾、失眠、排尿不順等副作用停藥，安慰劑組 6.7%。美國和台灣都還沒核准。"
+    src: [ad109-pooled, ad109-synairgy, tfda]
+  - title: 減重藥能不能取代呼吸器
+    stage: phase3
+    text: "澳洲 2026 年 10 月開始一項試驗，預計讓 256 位合併肥胖的病人隨機使用 tirzepatide 或正壓呼吸器，比較約一年後的夜間呼吸狀況。中國和輝瑞的其他 GLP-1 類藥物，也在做睡眠呼吸中止症的三期試驗。"
+    src: [nct-tirz-cpap, nct-pfizer, nct-ibi]
+  - title: 誰最需要治療
+    stage: clinical
+    text: "同樣的呼吸中止指數，對心臟的傷害可能不同。重新分析三項試驗（3,549 人）發現，缺氧嚴重或心跳反應大的人，用正壓呼吸器後心血管事件較少；低風險的人反而可能沒有好處，甚至有壞處。這是事後分析，還需要新的試驗證實。"
+    src: [ehj-highrisk]
+trials: { cond: "Obstructive Sleep Apnea" }
+companies: [eli-lilly, philips, pfizer]
+related: [obesity, hypertension, atrial-fibrillation, heart-failure, insomnia, hypothyroidism, narcolepsy]
+glossary: [glp-1, placebo, control-group, randomization]
+sources:
+  - key: nhlbi
+    title: "Sleep Apnea - What Is Sleep Apnea?"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/sleep-apnea"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-causes
+    title: "Sleep Apnea - Causes and Risk Factors"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/sleep-apnea/causes"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-symptoms
+    title: "Sleep Apnea - Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms"
+    type: government
+    lang: en
+    published: "2025-01-09"
+    accessed: "2026-12-25"
+  - key: nhlbi-diagnosis
+    title: "Sleep Apnea - Diagnosis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/sleep-apnea/diagnosis"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-treatment
+    title: "Sleep Apnea - Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/sleep-apnea/treatment"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-children
+    title: "Sleep Apnea in Children"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/sleep-apnea/children"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-sleep-study
+    title: "Sleep Studies"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/sleep-studies"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: osa-global
+    title: "Estimation of the global prevalence and burden of obstructive sleep apnoea: a literature-based analysis"
+    publisher: "The Lancet Respiratory Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31300334/"
+    type: paper
+    lang: en
+    published: "2019-07-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-hst
+    title: "Prevalence of Obstructive Sleep Apnea Using Home Sleep Test in Taiwan During the Coronavirus Disease Pandemic"
+    publisher: "Nature and Science of Sleep"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38149042/"
+    type: paper
+    lang: en
+    published: "2023-12-22"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: cpap-ipd
+    title: "Adherence to CPAP Treatment and the Risk of Recurrent Cardiovascular Events: A Meta-Analysis"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37787793/"
+    type: paper
+    lang: en
+    published: "2023-10-03"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: kate
+    title: "Adenotonsillectomy vs Watchful Waiting in Pediatric Mild to Moderate Obstructive Sleep Apnea: The KATE Randomized Clinical Trial"
+    publisher: "JAMA Otolaryngology–Head & Neck Surgery"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40965870/"
+    type: paper
+    lang: en
+    published: "2025-11-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: surmount-osa
+    title: "Tirzepatide for the Treatment of Obstructive Sleep Apnea and Obesity"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38912654/"
+    type: paper
+    lang: en
+    published: "2024-06-21"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: star
+    title: "Upper-airway stimulation for obstructive sleep apnea"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/24401051/"
+    type: paper
+    lang: en
+    published: "2014-01-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: drug-review
+    title: "Pharmacotherapy for obstructive sleep apnea: a critical review of randomized placebo-controlled trials"
+    publisher: "Sleep Medicine Reviews"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40974973/"
+    type: paper
+    lang: en
+    published: "2025-09-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "查 tirzepatide（猛健樂）的適應症；資料集裡沒有 aroxybutynin 的許可證。"
+  - key: nhi-glp1
+    title: "藥品給付規定 5.1.3.2 GLP-1 受體促效劑（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/5.1.3.2"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: ad109-pooled
+    title: "Aroxybutynin/atomoxetine (AD109) for obstructive sleep apnea: pooled analysis of the phase 3 SynAIRgy and LunAIRo trials"
+    publisher: "American Journal of Respiratory and Critical Care Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43207291/"
+    type: paper
+    lang: en
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ad109-synairgy
+    title: "Aroxybutynin and atomoxetine (AD109) for obstructive sleep apnea: a randomized phase 3 trial (SynAIRgy)"
+    publisher: "American Journal of Respiratory and Critical Care Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42148495/"
+    type: paper
+    lang: en
+    published: "2026-07-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-tirz-cpap
+    title: "Tirzepatide Versus Positive Airway Pressure for the Treatment of Obstructive Sleep Apnoea（NCT07846865）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07846865"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: nct-pfizer
+    title: "A Study to Learn About the Monthly Dosing Study Medicine Called Berobenatide in Adults With Breathing Problems During Sleep and Overweight or Obesity Who Do Not Use a Breathing Machine (PAP) (VESPER-OSA 2)（NCT07881757）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07881757"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: nct-ibi
+    title: "A Study of IBI362 in Chinese Subjects With Obstructive Sleep Apnea and BMI≥28 kg/m2（NCT06931028）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06931028"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: ehj-highrisk
+    title: "Cardiovascular benefit of continuous positive airway pressure according to high-risk obstructive sleep apnoea: a multi-trial analysis"
+    publisher: "European Heart Journal"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40794640/"
+    type: paper
+    lang: en
+    published: "2026-05-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: fda-zepbound
+    title: "openFDA：tirzepatide 所有核准紀錄"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22TIRZEPATIDE%22&limit=50"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+    note: "Zepbound 2024-12-20 的療效補充申請；用途見現行仿單。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: disease-writer-3, checkedBy: disease-checker-n, checkedOn: "2026-12-25", notes: "試驗數字改用原文一位小數；研究階段更正；補 2027-01-01 健保修訂" }

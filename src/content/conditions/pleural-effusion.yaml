@@ -1,0 +1,137 @@
+kind: disease
+nameZh: 肋膜積水
+nameEn: Pleural effusion
+aliases: ["胸腔積水", "胸水", "膿胸"]
+group: lung-airway
+depth: short
+codes: { icd10: ["J90", "J91", "J86"] }
+spot: m-torso-pleura
+picture: chest
+oneLiner: "肺外面的兩層薄膜之間積了太多水，壓得人喘"
+summary: "肋膜是包住肺和貼在胸壁內側的兩層薄膜，中間本來就有一點點液體幫忙潤滑。液體進來太快或排不掉，就變成肋膜積水。它是其他疾病的警訊，常見原因有心臟衰竭、肺炎和癌症。治療分兩部分：找出並處理原因，以及把水引流出來減輕喘。"
+mechanism:
+  text: "兩層肋膜之間的液體會不斷產生，也不斷被吸收。心臟、腎臟或肝臟功能衰竭時，水分從血管滲出來；感染、癌症或受傷則讓肋膜發炎，滲出更多液體。積水佔住空間，肺就撐不開。"
+  src: [nhlbi, nhlbi-causes]
+causes:
+  - text: "成人最常見的原因是心臟衰竭、感染、癌症和肺栓塞。肺炎旁邊的積水如果被細菌感染，會變成膿胸。有些藥物和自體免疫疾病也會引起。"
+    src: [afp, nhlbi-causes]
+signs:
+  - text: "量少時可能沒有感覺，拍 X 光才發現。量多時會喘、咳嗽，深呼吸、咳嗽或打噴嚏時胸口刺痛；如果是感染引起，可能會發燒。"
+    src: [nhlbi, nhlbi-symptoms, nhlbi-diagnosis]
+detection:
+  - text: "先用胸部 X 光和超音波找出積水。原因不明時，會用細針抽一點水化驗，看蛋白質、細胞、細菌和酸鹼值，分辨是心臟衰竭這類的「漏出」，還是感染、癌症造成的「滲出」。超音波引導可以減少抽水的併發症。"
+    src: [afp]
+numbers:
+  - label: 美國一年的新病人
+    value: "約 150 萬人"
+    asOf: "2023"
+    src: afp
+    basis: estimate
+    note: "台灣沒有找到對應的全國統計。"
+treatments:
+  - kind: other
+    title: 處理原因
+    text: "心臟衰竭、肝硬化或腎衰竭造成的少量雙側積水，治療原本的疾病就好，不一定要抽水。感染用抗生素，癌症則回到癌症治療。"
+    src: [afp, nhlbi-treatment]
+  - kind: surgery
+    title: 引流
+    text: "用細針或胸管把水放掉。肺炎旁的積水太酸（pH 低於 7.2）代表感染比較嚴重，通常要放管引流。引流不順時，會從管子注入溶解膿塊的藥，或用胸腔鏡手術清除。MIST2 試驗（210 人）中，兩種藥合用讓 3 個月內需要手術的人從 16% 降到 4%。"
+    src: [afp, mist2]
+  - kind: supportive
+    title: 反覆積水的癌症病人
+    text: "可以在胸腔留一條細軟管，在家自己放水；也可以灌入滑石粉，讓兩層肋膜黏在一起，不留空間積水。兩種併用時，35 天後成功黏合的比例是 43%，只留管子加安慰劑是 23%。"
+    src: [nhlbi-treatment, ipc-plus]
+research:
+  - title: 一次完成診斷和治療
+    stage: phase3
+    text: "2026 年發表的 TACTIC 試驗（124 位癌症積水的病人），比較胸腔鏡檢查時只灑滑石粉，或同時再留置管子。合併組的住院天數和喘的程度沒有更好，但 12 週內需要再做其他胸腔處置的人從 34% 降到 3%。3 件相關的嚴重副作用都發生在合併組。"
+    src: [tactic]
+  - title: 膿胸該先開刀還是先用藥
+    stage: phase3
+    text: "荷蘭 2026 年 11 月開始一項隨機試驗，預計收 164 人，直接比較早期胸腔鏡手術和從胸管注入溶解藥，看哪一種住院天數較短。"
+    src: [nct-vats]
+trials: { cond: "Pleural Effusion OR Pleural Infection" }
+related: [pneumonia, heart-failure, mesothelioma, non-small-cell-lung-cancer, tuberculosis, cirrhosis, venous-thromboembolism, pneumothorax]
+glossary: [inflammation, placebo, control-group]
+sources:
+  - key: nhlbi
+    title: "Pleural Disorders - What Are Pleural Disorders?"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/pleural-disorders"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-causes
+    title: "Pleural Disorders - Causes and Risk Factors"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/pleural-disorders/causes"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-symptoms
+    title: "Pleural Disorders - Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/pleural-disorders/symptoms"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-diagnosis
+    title: "Pleural Disorders - Diagnosis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/pleural-disorders/diagnosis"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-treatment
+    title: "Pleural Disorders - Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/pleural-disorders/treatment"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: afp
+    title: "Pleural Effusion: Diagnostic Approach in Adults"
+    publisher: "American Family Physician"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37983698/"
+    type: paper
+    lang: en
+    published: "2023-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: mist2
+    title: "Intrapleural use of tissue plasminogen activator and DNase in pleural infection"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/21830966/"
+    type: paper
+    lang: en
+    published: "2011-08-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ipc-plus
+    title: "Outpatient Talc Administration by Indwelling Pleural Catheter for Malignant Effusion"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29617585/"
+    type: paper
+    lang: en
+    published: "2018-04-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tactic
+    title: "Medical thoracoscopy with talc poudrage and indwelling pleural catheter insertion versus medical thoracoscopy with talc poudrage alone for patients with symptomatic malignant pleural effusion (TACTIC): a randomised, controlled phase 3 trial"
+    publisher: "The Lancet Respiratory Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41763237/"
+    type: paper
+    lang: en
+    published: "2026-02-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-vats
+    title: "VATS or Intrapleural Enzymatic Therapy for Patients With Empyema.（NCT07886541）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07886541"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: disease-writer-3, checkedBy: disease-checker-n, checkedOn: "2026-12-25", notes: "TACTIC 試驗的對象與比較方式更正" }

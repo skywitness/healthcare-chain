@@ -1,0 +1,477 @@
+kind: disease
+nameZh: 慢性阻塞性肺病
+nameEn: Chronic obstructive pulmonary disease (COPD)
+aliases: ["肺阻塞", "慢性阻塞性肺疾", "COPD", "肺氣腫"]
+group: lung-airway
+depth: full
+codes: { icd10: ["J43", "J44"] }
+spot: m-torso-lungs
+picture: lungs-airways
+oneLiner: "氣管和肺泡長期受損，空氣進出不順，一活動就喘"
+summary: "慢性阻塞性肺病在台灣常叫「肺阻塞」。氣管發炎變窄、肺泡的薄壁被破壞，空氣進出不順，人就容易喘和咳。最主要的原因是抽菸，髒空氣、職場粉塵和體質也有影響。受損的肺無法復原，但戒菸、吸入藥、運動復健和疫苗可以減輕喘，也減少突然惡化。近兩年有兩種抗體藥核准給反覆惡化的部分病人，台灣也已核准，健保還沒有給付。"
+mechanism:
+  text: "健康的肺泡像有彈性的小氣球，吸氣時脹開，吐氣時縮回去。菸和髒空氣長期刺激，會讓氣管內壁發炎、腫脹，分泌很多黏稠的痰；肺泡之間的薄壁也會壞掉，失去彈性。結果是氣道變窄、空氣不容易送出去，呼吸變得費力。"
+  src: [nhlbi, who]
+types:
+  - name: 肺氣腫
+    nameEn: Emphysema
+    text: "肺泡之間的薄壁受損，原本有彈性的小氣囊變得鬆垮，空氣不容易吐出來。"
+    src: [nhlbi]
+  - name: 慢性支氣管炎
+    nameEn: Chronic bronchitis
+    text: "氣管內壁反覆受刺激而發炎，產生大量濃痰。多數病人同時有肺氣腫和慢性支氣管炎，只是比例不同。"
+    src: [nhlbi]
+  - name: 嗜伊紅性白血球偏高的類型
+    nameEn: Eosinophilic phenotype
+    text: "約 20～40% 的病人有嗜伊紅性白血球（一種和過敏、發炎有關的白血球）參與的發炎。血液裡這種細胞越多，加上吸入型類固醇的好處通常越大，也比較可能適合抗體藥。"
+    src: [matinee, bio-review]
+causes:
+  - text: "抽菸是頭號原因。世界衛生組織估計，高所得國家七成以上的病例和菸有關；中低所得國家約三到四成，燒柴、燒煤造成的室內髒空氣是另一個大原因。國健署引用國外研究指出，抽菸者得病的機率是不抽菸者的 6.3 倍。"
+    src: [who, hpa-2026]
+  - text: "不抽菸也會得。二手菸、工作中的粉塵、煙霧和化學品、早產、小時候反覆的嚴重呼吸道感染，以及兒童期氣喘，都會提高風險。"
+    src: [who]
+  - text: "少數人天生缺少一種保護肺的蛋白質（α-1 抗胰蛋白酶）。嚴重缺乏的人三、四十歲就可能出現肺氣腫，抽菸會讓它更早發生。這種遺傳變化以北歐血統的人最常見。"
+    src: [aatd]
+signs:
+  - text: "常見表現是活動時喘、長期咳嗽、痰多、呼吸有咻咻聲、胸悶和疲倦，多半在中年以後慢慢出現。病情重的人可能食慾變差、體重和肌肉減少。"
+    src: [nhlbi-symptoms, who]
+  - text: "急性惡化：感冒、流感、肺部感染、冷空氣或空氣品質差，會讓喘和咳突然變嚴重，痰可能變黃或變綠。喘到說不出話、嘴唇或指甲發紫、意識不清，都是需要立刻送醫的情況。"
+    src: [nhlbi-symptoms]
+detection:
+  - text: "確診靠肺功能檢查（肺量計）：深吸一口氣，再用力吹進管子，量出能吹多少、吹多快。通常會吸入支氣管擴張劑後再吹一次比較。這項檢查在症狀明顯以前就可能發現問題。"
+    src: [nhlbi-diagnosis]
+  - text: "胸部 X 光不能確診，主要用來找其他疾病。國際指引 GOLD 2027 年版建議，在有設備的地方，每位病人至少做一次電腦斷層，看肺氣腫的範圍，也找出塞住氣管的痰栓和其他共病。"
+    src: [nhlbi-diagnosis, gold2027-healio]
+  - text: "國健署提供 PUMA 自我評估問卷，希望讓病人早一點被發現。很年輕就發病、幾乎沒抽菸，或家裡有人缺乏 α-1 抗胰蛋白酶的人，醫師會考慮驗這種蛋白質或基因。"
+    src: [hpa-2025, nhlbi-diagnosis, nice]
+numbers:
+  - label: 台灣一年死於慢性下呼吸道疾病
+    value: "5,796 人"
+    asOf: "2025"
+    src: death-2025
+    basis: official
+    note: "這個類別包含肺阻塞和氣喘，是第 9 大死因；標準化死亡率比前一年下降 9.5%。"
+  - label: 台灣 40 歲以上符合肺阻塞問卷定義
+    value: "6.1%"
+    asOf: "2015"
+    src: tw-survey
+    basis: study
+    note: "全國抽樣訪問 6,600 人，依症狀、抽菸史和過去診斷推估；其中已經診斷的只有 137 人，約 2.1%。"
+  - label: 全球一年死亡
+    value: "340 萬人"
+    asOf: "2023"
+    src: who
+    basis: official
+    note: "約占全球死亡的 6%，是第三大死因。"
+care:
+  - when: 症狀輕、很少惡化
+    text: "先戒菸、接種疫苗、保持活動。GOLD 2027 年版把這群人的起始用藥改成長效抗膽鹼吸入劑（LAMA），依據包括一項約 800 位輕中度病人的試驗；也承認有些國家負擔不起。"
+    src: [gold2027-ajmc]
+  - when: 平常就喘，或曾經惡化
+    text: "通常先用兩種長效支氣管擴張劑。血中嗜伊紅性白血球偏高、仍有症狀或惡化的人，再加上吸入型類固醇，變成三合一。GOLD 2027 年版建議這些人在診斷時就評估肺復原訓練，並指出實際做到的人很少。"
+    src: [gold2026-review, gold2027-ajmc]
+  - when: 用了三合一仍反覆惡化
+    text: "嗜伊紅性白血球偏高的人，可以考慮加上抗體藥。同時要回頭檢查吸入方式對不對，也要處理其他疾病：台灣胸腔暨重症加護醫學會普查約一千位病人，61% 合併心血管疾病。"
+    src: [gold2026-review, nhlbi-treatment, hpa-2025]
+  - when: 急性惡化
+    text: "加強吸入或霧化的支氣管擴張劑，常會短期使用口服類固醇；由感染引起時可能加上抗生素，嚴重時住院治療。GOLD 2027 年版建議住院的人一出院就開始復健。"
+    src: [who, nhlbi-symptoms, gold2027-healio]
+  - when: 血氧長期偏低或重度肺氣腫
+    text: "血氧過低、而且沒有抽菸的人，可以評估長期氧氣治療；繼續抽菸的人使用氧氣，有燒燙傷和火災的危險。少數重度肺氣腫病人可以考慮肺減容，或評估肺臟移植。"
+    src: [nice, nhlbi-treatment]
+treatments:
+  - kind: lifestyle
+    title: 戒菸
+    text: "世界衛生組織把戒菸列為病人最重要的一件事，抽了很多年再戒也有幫助。台灣有免費戒菸專線 0800-636363 和約 3,000 家合約醫療院所與藥局；2026 年起，使用加熱菸的人也可以接受戒菸服務。"
+    src: [who, hpa-2025, death-2025]
+  - kind: drug
+    title: 長效吸入劑與三合一
+    text: "支氣管擴張劑讓氣管旁的肌肉放鬆，氣道打開。短效的用來應付突然的喘，長效的每天固定使用，可以再加上吸入型類固醇減少發炎。三種成分放在同一支吸入器的「三合一」，台灣已核准多種，健保給付給符合嚴重程度或惡化條件的人。"
+    src: [who, tfda, nhi-inhaler]
+  - kind: drug
+    title: 抗體藥
+    text: "給嗜伊紅性白血球偏高、吸入藥控制不住的人。BOREAS 試驗（939 人、52 週）中，dupilumab 組平均每人每年惡化 0.78 次，安慰劑組 1.10 次，頭痛和背痛稍多。MATINEE 試驗（804 人、52～104 週）中，mepolizumab 組 0.80 次，安慰劑組 1.01 次，生活品質沒有明顯差別，副作用發生率相近。"
+    drugs: [dupilumab]
+    src: [dupixent-label, matinee]
+  - kind: drug
+    title: Ensifentrine（霧化新藥）
+    text: "同時讓氣管放鬆、減少發炎。兩項 ENHANCE 試驗（760 人與 789 人、24 週）中，中重度惡化比安慰劑少約四成，但只有一項看到症狀和生活品質改善。美國仿單列出的副作用有背痛、高血壓、泌尿道感染和腹瀉，也提醒精神方面的變化。美國 2024 年核准，台灣沒有許可證。"
+    src: [enhance, ensi-label, tfda]
+  - kind: supportive
+    title: 肺復原
+    text: "由專業人員帶領的運動訓練，加上呼吸技巧和疾病教育。考科藍回顧整理 65 項試驗、3,822 人，和一般照護相比，肺復原能減輕喘和疲倦，生活品質與運動能力也比較好。"
+    src: [cochrane-rehab]
+  - kind: vaccine
+    title: 疫苗
+    text: "呼吸道感染常引發惡化，所以會建議病人接種流感、肺炎鏈球菌和新冠疫苗。台灣從 2026 年 8 月 10 日起，還沒完整接種過的 65 歲以上長者，可以公費接種 1 劑 20 價或 21 價肺炎鏈球菌疫苗。"
+    src: [who, pcv-plan]
+  - kind: device
+    title: 支氣管內活門
+    text: "用支氣管鏡把單向活門放進壞得最嚴重的一葉肺，讓它縮小，把空間讓給比較好的肺。LIBERATE 試驗（190 人、12 個月）中，47.7% 的人肺功能明顯進步，只接受一般治療的是 16.8%。最常見的嚴重副作用是氣胸，約四分之一的人會發生，所以只適合經過挑選的病人。"
+    src: [liberate, nhlbi-treatment]
+taiwan:
+  - text: "健保有「慢性阻塞性肺病醫療給付改善方案」，用獎勵鼓勵醫療團隊照指引長期追蹤病人。一項用 2016 到 2018 年健保資料比較 14,288 人的研究發現，參加的人因肺阻塞急診和住院減少得比較多，加護病房住院則沒有差別。健保署宣布 2026 年起再增加 2,500 萬元，並納入惡化追蹤和共病評估。"
+    src: [p4p, tvbs-2025]
+  - text: "dupilumab 和 mepolizumab 在台灣都已核准，用於控制不佳、嗜伊紅性白血球偏高的肺阻塞。健保署 2026-11-23 版的呼吸道用藥規定只給付嚴重氣喘，肺阻塞病人要自費。"
+    src: [tfda, nhi-dupi, nhi-mepo, mirror-2026]
+research:
+  - title: 擋住警報分子的 tozorakimab
+    stage: review
+    text: "氣管表面受傷時會放出 IL-33 這種警報分子。OBERON 與 TITANIA 兩項試驗（共 1,750 人、52 週）不限嗜伊紅性白血球多少，已戒菸的人每年惡化 1.34 和 1.37 次，安慰劑組是 1.90 和 2.07 次。注射部位反應較多；重大心血管事件和死亡很少見，但數字略高於安慰劑。美國 FDA 正在優先審查，預計 2027 年第一季決定。台灣有醫院參加試驗，尚未核准。"
+    src: [tozorakimab, tozo-ajmc, nct-titania, tfda]
+  - title: 同一條路線，結果不一
+    stage: phase3
+    text: "另外兩種擋 IL-33 訊號的抗體成績較差。itepekimab 在 AERIFY-1 達到主要目標，在 AERIFY-2 沒有。astegolimab 的三期試驗 ARNASA（1,375 人、52 週）中，惡化比安慰劑少 15～18%，沒有達到事先設定的標準。誰適合用、為什麼同一個目標結果不同，還沒有答案。"
+    src: [bio-pipeline, astegolimab]
+  - title: 清掉塞住氣管的痰栓
+    stage: phase3
+    text: "電腦斷層可以看到黏稠的痰把小氣管整個塞住。整理 7 項研究、15,702 人的結果，痰栓越多，惡化風險越高。tozorakimab 的試驗在約 700 位病人身上看到痰栓減少，但這能不能讓病人活得更久或更少惡化，專家說現在還不知道。"
+    src: [mucus-meta, gold2027-ajmc]
+  - title: 作用時間更長的抗體
+    stage: phase3
+    text: "depemokimab 是設計成作用時間較長的抗體，希望減少打針次數。針對肺阻塞的三期試驗正在進行，其中一項預計收 981 人、另一項收 1,196 人，兩項都有台灣的試驗點，預計 2028 年底到 2029 年得到主要結果。"
+    src: [nct-depe, nct-vigilant]
+  - title: 修正 α-1 抗胰蛋白酶基因
+    stage: phase1
+    text: "用基因編輯在肝臟裡直接改正 SERPINA1 的錯字。2026 年發表的一位病人報告顯示，治療 10 週後約 54～57% 的基因已經改正，血中持續測得有功能的蛋白質，肝指數短暫上升後恢復。這只是一個人的早期結果，能不能保護肺還不知道。"
+    src: [aatd-edit]
+genes:
+  - symbol: SERPINA1
+    text: "做出保護肺的 α-1 抗胰蛋白酶。基因改變使這種蛋白質不足時，肺組織容易被破壞，肝臟也可能受損。"
+    src: [serpina1]
+trials: { cond: "COPD" }
+companies: [astrazeneca, gsk, sanofi, regeneron, merck-msd, roche]
+related: [asthma, pneumonia, bronchiectasis, non-small-cell-lung-cancer, influenza, pulmonary-hypertension]
+glossary: [inflammation, monoclonal-antibody, placebo, control-group, vaccine, gene-editing]
+sources:
+  - key: nhlbi
+    title: "COPD - What Is COPD?"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/copd"
+    type: government
+    lang: en
+    published: "2024-11-08"
+    accessed: "2026-12-25"
+  - key: nhlbi-symptoms
+    title: "COPD - Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/copd/symptoms"
+    type: government
+    lang: en
+    published: "2024-10-04"
+    accessed: "2026-12-25"
+  - key: nhlbi-diagnosis
+    title: "COPD - Diagnosis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/copd/diagnosis"
+    type: government
+    lang: en
+    published: "2024-10-04"
+    accessed: "2026-12-25"
+  - key: nhlbi-treatment
+    title: "COPD - Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/copd/treatment"
+    type: government
+    lang: en
+    published: "2024-10-06"
+    accessed: "2026-12-25"
+  - key: who
+    title: "Chronic obstructive pulmonary disease (COPD) (Fact sheet)"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-(copd)"
+    type: government
+    lang: en
+    published: "2026-06-10"
+    accessed: "2026-12-25"
+  - key: hpa-2025
+    title: "遠離肺阻塞從戒菸開始 五大行動助您保肺護心"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.mohw.gov.tw/cp-16-84385-1.html"
+    type: government
+    lang: zh-TW
+    published: "2025-11-04"
+    accessed: "2026-12-25"
+  - key: hpa-2026
+    title: "忍喘咳不回診！6旬肺阻塞男併發心肌梗塞險喪命"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.mohw.gov.tw/cp-16-88453-1.html"
+    type: government
+    lang: zh-TW
+    published: "2026-11-11"
+    accessed: "2026-12-25"
+  - key: aatd
+    title: "Alpha-1 antitrypsin deficiency"
+    publisher: "美國國家醫學圖書館（MedlinePlus）"
+    url: "https://medlineplus.gov/ency/article/000120.htm"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: death-2025
+    title: "114 年國人死因統計結果（簡報）"
+    publisher: "衛生福利部統計處"
+    url: "https://www.mohw.gov.tw/dl-100916-73f4ce53-0d62-4d3e-86bf-0f0af23e9349.html"
+    type: government
+    lang: zh-TW
+    published: "2026-06"
+    accessed: "2026-12-25"
+  - key: tw-survey
+    title: "COPD in Taiwan: a National Epidemiology Survey"
+    publisher: "International Journal of Chronic Obstructive Pulmonary Disease"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26648708/"
+    type: paper
+    lang: en
+    published: "2015-11-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: gold2026-review
+    title: "GOLD 2026: Transforming COPD Management with Early Intervention, Multi-dimensional Assessment, and Personalized Care"
+    publisher: "Drugs"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41806208/"
+    type: paper
+    lang: en
+    published: "2026-03-10"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: gold2027-healio
+    title: "2027 GOLD report discusses CT use, nonpharmacological treatments, CVD in COPD"
+    publisher: "Healio"
+    url: "https://www.healio.com/news/pulmonology/20261109/2027-gold-report-discusses-ct-use-nonpharmacological-treatments-cvd-in-copd"
+    type: news
+    lang: en
+    published: "2026-11-09"
+    accessed: "2026-12-25"
+  - key: gold2027-ajmc
+    title: "COPD's Old Narrative Is Outdated, GOLD Leaders Say in 2027 Update"
+    publisher: "The American Journal of Managed Care（AJMC）"
+    url: "https://www.ajmc.com/view/copd-s-old-narrative-is-outdated-gold-leaders-say-in-2027-update"
+    type: news
+    lang: en
+    published: "2026-11"
+    accessed: "2026-12-25"
+  - key: nice
+    title: "Chronic obstructive pulmonary disease in over 16s: diagnosis and management (NG115)"
+    publisher: "英國國家健康與照護卓越研究院（NICE）"
+    url: "https://www.nice.org.uk/guidance/ng115/chapter/Recommendations"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: matinee
+    title: "Mepolizumab to Prevent Exacerbations of COPD with an Eosinophilic Phenotype"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40305712/"
+    type: paper
+    lang: en
+    published: "2025-05-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: bio-review
+    title: "Biologics in Chronic Obstructive Pulmonary Disease: Current Status and Future Prospects"
+    publisher: "Tuberculosis and Respiratory Diseases"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41655993/"
+    type: paper
+    lang: en
+    published: "2026-02-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PMC 全文。"
+  - key: dupixent-label
+    title: "openFDA：Dupixent 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22DUPIXENT%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-04-22"
+    accessed: "2026-12-25"
+    note: "BOREAS 與 NOTUS 結果見臨床試驗段落，副作用見肺阻塞合併安全性表。"
+  - key: enhance
+    title: "Ensifentrine, a Novel Phosphodiesterase 3 and 4 Inhibitor for the Treatment of Chronic Obstructive Pulmonary Disease: Randomized, Double-Blind, Placebo-controlled, Multicenter Phase III Trials (the ENHANCE Trials)"
+    publisher: "American Journal of Respiratory and Critical Care Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37364283/"
+    type: paper
+    lang: en
+    published: "2023-08-15"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ensi-label
+    title: "openFDA：Ohtuvayre 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22OHTUVAYRE%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-10-13"
+    accessed: "2026-12-25"
+    note: "核准日 2024-06-26 見 openFDA drugsfda NDA217389。"
+  - key: cochrane-rehab
+    title: "Pulmonary rehabilitation for chronic obstructive pulmonary disease"
+    publisher: "The Cochrane Database of Systematic Reviews"
+    url: "https://pubmed.ncbi.nlm.nih.gov/25705944/"
+    type: paper
+    lang: en
+    published: "2015-02-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: liberate
+    title: "A Multicenter Randomized Controlled Trial of Zephyr Endobronchial Valve Treatment in Heterogeneous Emphysema (LIBERATE)"
+    publisher: "American Journal of Respiratory and Critical Care Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29787288/"
+    type: paper
+    lang: en
+    published: "2018-11-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: pcv-plan
+    title: "成人公費肺炎鏈球菌疫苗自 2026 年 8 月 10 日起全面升級為 20 價或 21 價新型疫苗"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/vwMq9VkXIaV7FHyJgpk-5w?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2026-07-28"
+    accessed: "2026-12-25"
+  - key: nhi-inhaler
+    title: "藥品給付規定 6.1 吸入劑（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/6.1"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: nhi-dupi
+    title: "藥品給付規定 6.2.9 Dupilumab（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/6.2.9"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: nhi-mepo
+    title: "藥品給付規定 6.2.8 Mepolizumab、Benralizumab（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/6.2.8"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: mirror-2026
+    title: "慢性阻塞性肺病專題／COPD患者近百萬、威脅長期被低估！"
+    publisher: "鏡週刊"
+    url: "https://www.mirrormedia.mg/story/20260415mkt004"
+    type: news
+    lang: zh-TW
+    published: "2026-04-15"
+    accessed: "2026-12-25"
+    note: "只引用「生物製劑目前仍需病人自費」。"
+  - key: p4p
+    title: "Effectiveness of Nationwide COPD Pay-for-Performance Program on COPD Exacerbations in Taiwan"
+    publisher: "International Journal of Chronic Obstructive Pulmonary Disease"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34703221/"
+    type: paper
+    lang: en
+    published: "2021-10-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tvbs-2025
+    title: "這疾病惡化「5人死1人」餘命損失10年！健保加碼2500萬升級治療方案"
+    publisher: "TVBS 健康"
+    url: "https://health.tvbs.com.tw/medical/359356"
+    type: news
+    lang: zh-TW
+    published: "2025-12-02"
+    accessed: "2026-12-25"
+    note: "引用健保署署長說明的 2026 年方案經費。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "查 dupilumab、mepolizumab、三合一吸入劑的適應症；資料集裡沒有 ensifentrine 與 tozorakimab 的許可證。"
+  - key: tozorakimab
+    title: "Tozorakimab to Prevent COPD Exacerbations"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42708515/"
+    type: paper
+    lang: en
+    published: "2026-09-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tozo-ajmc
+    title: "Tozorakimab Cuts COPD Exacerbations Up to 34% in Phase 3 Trials"
+    publisher: "The American Journal of Managed Care（AJMC）"
+    url: "https://www.ajmc.com/view/tozorakimab-cuts-copd-exacerbations-up-to-34-in-phase-3-trials"
+    type: news
+    lang: en
+    published: "2026-09-08"
+    accessed: "2026-12-25"
+    note: "引用安全性、FDA 優先審查與預計決定時間。"
+  - key: nct-titania
+    title: "Efficacy and Safety of Tozorakimab in Symptomatic Chronic Obstructive Pulmonary Disease With a History of Exacerbations.（NCT05158387）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05158387"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: bio-pipeline
+    title: "Biologic Therapies in COPD: The Development Pipeline and the Unresolved Problem of Patient Selection"
+    publisher: "Biomedicines"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43087716/"
+    type: paper
+    lang: en
+    published: "2026-10-27"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: astegolimab
+    title: "Safety and efficacy of astegolimab for COPD with frequent exacerbations regardless of baseline blood eosinophil counts (ALIENTO and ARNASA): randomised, double-blind, placebo-controlled, phase 2b and 3 trials"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42150581/"
+    type: paper
+    lang: en
+    published: "2026-05-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: mucus-meta
+    title: "Associations of Mucus Plug With Prognosis in COPD: A Systematic Review and Meta-Analysis"
+    publisher: "Chest"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42097456/"
+    type: paper
+    lang: en
+    published: "2026-05-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-depe
+    title: "Depemokimab as an Extended Treatment Duration Biologic in Adults With Chronic Obstructive Pulmonary Disease (COPD) and Type 2 Inflammation（NCT06959095）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06959095"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: nct-vigilant
+    title: "eValuating the Efficacy and Safety of InitiatinG depemokImab earLy therApy iN Chronic Obstructive Pulmonary Disorder (COPD) With Type 2 Inflammation（NCT07177339）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07177339"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: aatd-edit
+    title: "Liver biopsy confirms precise and efficient correction of SERPINA1 after in vivo base editing in a patient with alpha-1 antitrypsin deficiency"
+    publisher: "Journal of Hepatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42971508/"
+    type: paper
+    lang: en
+    published: "2026-11-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: serpina1
+    title: "SERPINA1 gene: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/gene/serpina1/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: disease-writer-3, checkedBy: disease-checker-n, checkedOn: "2026-12-25", notes: "疫苗改引疾管署新聞稿並補資格與日期；補健保研究年份；普查人數改準" }

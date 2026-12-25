@@ -1,0 +1,415 @@
+kind: disease
+nameZh: 肺纖維化與間質性肺病
+nameEn: Pulmonary fibrosis and interstitial lung disease
+aliases: ["菜瓜布肺", "特發性肺纖維化", "IPF", "ILD"]
+group: lung-airway
+depth: full
+codes: { icd10: ["J84"], orpha: [2032] }
+spot: m-torso-lungs
+picture: lungs
+oneLiner: "肺泡周圍的組織結疤變硬，肺撐不開，氧氣進不去"
+summary: "間質性肺病是一大群疾病的總稱，共同點是肺泡周圍的組織發炎或結疤。疤越來越多、肺越來越硬，就是肺纖維化，台灣俗稱「菜瓜布肺」。有些和風濕免疫疾病或吸入鳥類、黴菌的蛋白質有關；找不到原因的叫特發性肺纖維化。疤不會消失，現有的藥只能讓肺功能變差得慢一點。新藥 nerandomilast 2026 年在台灣拿到許可證，還有好幾種藥在做後期試驗。"
+mechanism:
+  text: "肺受到小傷害時會自我修復。在這類疾病裡，修復停不下來，疤痕組織一直堆在肺泡壁上。原本薄薄一層的肺泡壁變厚變硬，氧氣很難穿過去進入血液，肺也變得不容易撐開，所以一動就喘。"
+  src: [nhlbi-causes, medline-ipf]
+types:
+  - name: 特發性肺纖維化
+    nameEn: Idiopathic pulmonary fibrosis (IPF)
+    text: "「特發性」就是找不到原因。約占間質性肺病的三分之一，多半在六、七十歲時診斷。"
+    src: [jama-ild, nhlbi-causes]
+  - name: 風濕免疫疾病相關
+    nameEn: Connective tissue disease-associated ILD
+    text: "類風濕性關節炎、硬皮症等自體免疫疾病也會傷到肺，約占間質性肺病的四分之一。"
+    src: [jama-ild]
+  - name: 過敏性肺炎
+    nameEn: Hypersensitivity pneumonitis
+    text: "體質敏感的人反覆吸入特定物質引起，多半是鳥類的蛋白質或黴菌。約占間質性肺病的 15%。"
+    src: [jama-ild, hp-primer]
+  - name: 漸進性肺纖維化
+    nameEn: Progressive pulmonary fibrosis (PPF)
+    text: "不論原本是哪一種間質性肺病，只要疤痕持續增加、肺功能一直變差，就歸在這一類，抗纖維化藥物也用得上。"
+    src: [ppf-review, inbuild]
+causes:
+  - text: "特發性肺纖維化的確切原因不明。研究認為是體質加上環境因素，讓肺受傷後的修復出了錯。年紀越大風險越高，抽菸的人和男性也比較多。"
+    src: [medline-ipf, nhlbi, tw-ipf]
+  - text: "家人得過，風險會提高。MUC5B 這個和痰液有關的基因，有一種常見的變化會讓風險明顯上升；維持染色體末端長度的 TERT、TERC 基因出錯，也和家族性的病例有關。"
+    src: [muc5b, nhlbi-causes, medline-ipf]
+  - text: "其他類型常常找得到原因：例如自體免疫疾病，或在家裡長期接觸鳥類、黴菌。找出原因很重要，因為控制原本的疾病或避開來源，就是治療的一部分。"
+    src: [jama-ild, hp-primer]
+signs:
+  - text: "最常見的是越來越喘，一開始只在運動時，後來休息也喘；還有持續的乾咳。有些人會疲倦、食慾變差、體重下降，手指末端變得圓而寬（杵狀指）。這些表現在其他肺病也會出現。"
+    src: [nhlbi-symptoms, medline-ipf]
+  - text: "變化的速度因人而異，有人幾年都很穩定，有人惡化得很快。有時會突然在幾天到幾週內急遽變差，叫做急性惡化。"
+    src: [nhlbi, nhlbi-treatment]
+detection:
+  - text: "高解析度電腦斷層是關鍵，醫師會看疤痕的分布，特發性肺纖維化常出現像蜂窩的圖樣。肺功能檢查則量出肺還能吸進多少空氣（用力肺活量），也用來追蹤惡化的速度。"
+    src: [nhlbi-diagnosis]
+  - text: "接著要排除其他原因：抽血找自體免疫的抗體，詢問生活和工作中接觸過什麼。影像看不清楚時，可能需要沖洗肺泡採樣或切片。家裡有人得病的人，可能會做基因檢查。"
+    src: [nhlbi-diagnosis, hp-primer]
+numbers:
+  - label: 台灣特發性肺纖維化一年新增
+    value: "每 10 萬人 11.35 人"
+    asOf: "2019"
+    src: tw-ipf
+    basis: study
+    note: "健保資料，標準化發生率；2011 年是 1.66 人。研究者認為和診斷指引更新有關，不一定是真的變多。"
+  - label: 台灣特發性肺纖維化盛行率
+    value: "每 10 萬人 27.25 人"
+    asOf: "2019"
+    src: tw-ipf
+    basis: study
+    note: "標準化盛行率，2011 年是 1.98 人。"
+  - label: 特發性肺纖維化診斷後的存活時間
+    value: "多數 3～5 年"
+    asOf: "2026"
+    src: medline-ipf
+    basis: official
+    note: "美國國家醫學圖書館的說明，差異很大，有人幾個月就惡化，也有人活過十年。"
+care:
+  - when: 特發性肺纖維化
+    text: "以抗纖維化藥物減慢肺功能下降，搭配肺復原，必要時使用氧氣。藥物的目標是「慢一點」，不能讓疤痕消失。病情嚴重時，評估能不能做肺臟移植。"
+    src: [nhlbi-treatment, jama-ild]
+  - when: 風濕免疫疾病相關
+    text: "先控制免疫系統，常用 mycophenolate、rituximab、tocilizumab 等調節免疫的藥，有些人的肺功能會持平甚至進步。纖維化持續惡化時，再考慮抗纖維化藥物。"
+    src: [jama-ild, inbuild]
+  - when: 過敏性肺炎
+    text: "治療的主軸是找出並完全避開致病的來源，常見的是家中的鳥類或黴菌；慢性病人再視情況使用類固醇等藥物。有些人即使完全避開，纖維化仍會繼續。"
+    src: [hp-primer]
+  - when: 後期或血氧下降
+    text: "走路時血氧過低的人使用氧氣，可以減輕症狀、改善生活品質。少數嚴重病人可以評估肺臟移植，術後要終身服用抗排斥藥。"
+    src: [jama-ild, nhlbi-treatment]
+treatments:
+  - kind: drug
+    title: Nintedanib
+    text: "擋住促使疤痕細胞生長的幾種訊號。兩項 INPULSIS 試驗（1,066 人、52 週）中，用力肺活量一年少掉約 114 毫升，安慰劑組少掉 207～240 毫升。六成以上的人會腹瀉。用在其他漸進性纖維化的 INBUILD 試驗（663 人）也有類似效果。"
+    src: [inpulsis, inbuild]
+  - kind: drug
+    title: Pirfenidone
+    text: "口服的抗纖維化藥。ASCEND 試驗（555 人、52 週）中，肺功能大幅下降或死亡的人，比安慰劑組少 47.9%。單看這項試驗，死亡率沒有顯著差別；常見副作用是腸胃不適和皮膚反應。"
+    src: [ascend]
+  - kind: drug
+    title: Nerandomilast（新藥）
+    text: "抑制 PDE4B 這種酵素，同時減少纖維化和發炎。FIBRONEER-IPF 試驗（1,177 人、52 週）中，較高劑量組用力肺活量少 115 毫升，安慰劑組少 184 毫升，腹瀉 41% 對 16%。追蹤完整期間後，急性惡化、住院或死亡的合併風險沒有差別。"
+    src: [fibroneer, fibroneer-full]
+  - kind: immuno
+    title: 調節免疫的藥
+    text: "mycophenolate、rituximab、tocilizumab 等藥用在風濕免疫疾病造成的肺病，減緩肺功能下降，有些人在 12 個月時進步。特發性肺纖維化的治療趨勢則相反，台灣健保資料顯示免疫抑制劑用得越來越少。"
+    drugs: [rituximab]
+    src: [jama-ild, tw-ipf]
+  - kind: supportive
+    title: 肺復原與氧氣
+    text: "有計畫的運動訓練可以減輕症狀，讓病人走得更遠。胃酸逆流的藥物有時也會用到，避免胃酸嗆進肺裡。"
+    src: [jama-ild, nhlbi-treatment]
+  - kind: transplant
+    title: 肺臟移植
+    text: "適合病情嚴重、其他健康條件允許的少數人。主要的危險是感染和身體排斥新的肺。"
+    src: [nhlbi-treatment]
+taiwan:
+  - text: "健保給付 nintedanib 和 pirfenidone 治療特發性肺纖維化，要附電腦斷層並事先審查；用力肺活量在預測值 50～80%，或高於 80% 但有明顯症狀才符合，兩種藥不能同時用。nintedanib 另給付硬皮症相關的肺病，以及符合條件的漸進性纖維化（2023 年 12 月起）。"
+    src: [nhi-627]
+  - text: "nerandomilast 在 2026 年 7 月 28 日取得台灣許可證，用於特發性與漸進性肺纖維化的成人。健保署 2026-11-23 版的規定還沒有列入。nintedanib 和 pirfenidone 都已經有台灣廠商的學名藥。"
+    src: [tfda, nhi-627]
+research:
+  - title: 吸入式 treprostinil
+    stage: phase3
+    text: "原本是治療肺高壓的藥。兩項 TETON 試驗（共 1,191 人、52 週）中，用力肺活量少約 45 毫升，安慰劑組少約 162 毫升，病情惡化也延後。代價是咳嗽：兩項試驗各有 48% 和 55% 的人出現，安慰劑組 24% 和 33%，也有不少人中途停用。美國 2026 年 11 月的仿單只列肺動脈高壓和間質性肺病造成的肺高壓，還沒有列入肺纖維化本身；台灣也未核准這項用途。"
+    src: [teton, teton1, teton2, tyvaso-label]
+  - title: AI 設計的 rentosertib
+    stage: phase3
+    text: "Insilico 用生成式 AI 找出 TNIK 這個目標，再設計出藥。二期試驗只有 71 人、12 週，最高劑量組的用力肺活量增加 98 毫升，安慰劑組減少 20 毫升，部分病人因肝功能異常或腹瀉停藥。人數少、時間短，要靠 2026 年 9 月開始的三期試驗（預計 320 人、52 週）確認。"
+    src: [rentosertib, nct-rento]
+  - title: 改良舊藥 deupirfenidone
+    stage: phase3
+    text: "把 pirfenidone 的部分氫原子換成較重的氘，讓它在體內停留的方式改變。二期試驗（257 人、26 週）中，較高劑量組的用力肺活量減少 22 毫升，安慰劑組減少 113 毫升，副作用以腸胃不適最多。三期試驗 2026 年開始，預計 1,100 人，直接和 pirfenidone 比較。"
+    src: [deupi, nct-deupi]
+  - title: Admilparant 等待三期結果
+    stage: phase3
+    text: "這個口服藥擋住 LPA1 受體，減少引起纖維化的訊號。二期試驗中，漸進性肺纖維化病人的肺功能下降較慢，特發性肺纖維化的差距較小；開始用藥那天血壓會短暫下降。1,255 人的三期試驗已收滿，還沒有公布結果。"
+    src: [admil, nct-admil]
+  - title: 止咳，以及失敗的例子
+    stage: phase3
+    text: "乾咳很折磨人。CORAL 試驗（165 人、6 週）中，nalbuphine 緩釋劑讓咳嗽次數減少 48～60%，安慰劑組減少 17%，三期試驗進行中。也有藥失敗：抗體藥 pamrevlumab 在二期看起來有希望，三期（356 人、48 週）和安慰劑沒有差別。"
+    src: [coral, nct-nal, pamrevlumab]
+genes:
+  - symbol: MUC5B
+    text: "做出痰液裡的黏蛋白。有一種常見變化在病人中的頻率是 38%，沒有病的人是 9%，帶有變化會提高風險，但不等於一定發病。"
+    src: [muc5b]
+  - symbol: TERT
+    text: "維持染色體末端（端粒）長度的酵素。出錯時端粒變短，和 TERC 一起約占家族性病例的 15%。"
+    src: [medline-ipf, tert]
+  - symbol: TERC
+    text: "端粒酵素的 RNA 零件，出錯時細胞提早老化，是家族性肺纖維化的原因之一。"
+    src: [medline-ipf, nhlbi-causes]
+trials: { cond: "Idiopathic Pulmonary Fibrosis OR Interstitial Lung Disease" }
+companies: [boehringer-ingelheim, bristol-myers-squibb, insilico]
+related: [systemic-sclerosis, rheumatoid-arthritis, sarcoidosis, pneumoconiosis, pulmonary-hypertension, non-small-cell-lung-cancer, myositis]
+glossary: [enzyme, placebo, phase-3, inflammation, ai-drug-discovery, generic-drug, prior-authorization, gene]
+sources:
+  - key: nhlbi
+    title: "Idiopathic Pulmonary Fibrosis - What Is Idiopathic Pulmonary Fibrosis?"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/idiopathic-pulmonary-fibrosis"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-causes
+    title: "Idiopathic Pulmonary Fibrosis - Causes and Risk Factors"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/idiopathic-pulmonary-fibrosis/causes"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-symptoms
+    title: "Idiopathic Pulmonary Fibrosis - Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/idiopathic-pulmonary-fibrosis/symptoms"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-diagnosis
+    title: "Idiopathic Pulmonary Fibrosis - Diagnosis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/idiopathic-pulmonary-fibrosis/diagnosis"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-treatment
+    title: "Idiopathic Pulmonary Fibrosis - Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/idiopathic-pulmonary-fibrosis/treatment"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: medline-ipf
+    title: "Idiopathic pulmonary fibrosis: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/idiopathic-pulmonary-fibrosis/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: jama-ild
+    title: "Interstitial Lung Disease: A Review"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38648021/"
+    type: paper
+    lang: en
+    published: "2024-05-21"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: hp-primer
+    title: "Hypersensitivity pneumonitis"
+    publisher: "Nature Reviews Disease Primers"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32764620/"
+    type: paper
+    lang: en
+    published: "2020-08-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ppf-review
+    title: "Progressive pulmonary fibrosis: a state-of-the-art review"
+    publisher: "The European Respiratory Journal"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42276742/"
+    type: paper
+    lang: en
+    published: "2026-09-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: muc5b
+    title: "A common MUC5B promoter polymorphism and pulmonary fibrosis"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/21506741/"
+    type: paper
+    lang: en
+    published: "2011-04-21"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tert
+    title: "TERT gene: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/gene/tert/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: tw-ipf
+    title: "Shifting Trends in the Epidemiology and Management of Idiopathic Pulmonary Fibrosis in the Era of Evidence-Based Guidelines: a Nationwide Population Study"
+    publisher: "Journal of Epidemiology and Global Health"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40095261/"
+    type: paper
+    lang: en
+    published: "2025-03-17"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: inpulsis
+    title: "Efficacy and safety of nintedanib in idiopathic pulmonary fibrosis"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/24836310/"
+    type: paper
+    lang: en
+    published: "2014-05-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: inbuild
+    title: "Nintedanib in Progressive Fibrosing Interstitial Lung Diseases"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31566307/"
+    type: paper
+    lang: en
+    published: "2019-09-29"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ascend
+    title: "A phase 3 trial of pirfenidone in patients with idiopathic pulmonary fibrosis"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/24836312/"
+    type: paper
+    lang: en
+    published: "2014-05-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: fibroneer
+    title: "Nerandomilast in Patients with Idiopathic Pulmonary Fibrosis"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40387033/"
+    type: paper
+    lang: en
+    published: "2025-05-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: fibroneer-full
+    title: "Nerandomilast in idiopathic pulmonary fibrosis: data from the whole follow-up period of the FIBRONEER-IPF trial"
+    publisher: "American Journal of Respiratory and Critical Care Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41738262/"
+    type: paper
+    lang: en
+    published: "2026-05-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhi-627
+    title: "藥品給付規定 6.2.7 Nintedanib、Pirfenidone（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/6.2.7"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "查 nintedanib、pirfenidone、nerandomilast 的許可證與發證日期。"
+  - key: teton
+    title: "Combined results of the TETON-1 and TETON-2 trials of inhaled treprostinil for idiopathic pulmonary fibrosis"
+    publisher: "American Journal of Respiratory and Critical Care Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42776606/"
+    type: paper
+    lang: en
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。期刊期別為 2027 年 1 月，網路版已先刊出。"
+  - key: teton1
+    title: "Phase 3 Trials of Inhaled Treprostinil for Idiopathic Pulmonary Fibrosis"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42149993/"
+    type: paper
+    lang: en
+    published: "2026-05-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: teton2
+    title: "Inhaled Treprostinil for Idiopathic Pulmonary Fibrosis"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41812190/"
+    type: paper
+    lang: en
+    published: "2026-03-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tyvaso-label
+    title: "openFDA：Tyvaso DPI 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22TYVASO%22&limit=2"
+    type: regulator
+    lang: en
+    published: "2026-11-25"
+    accessed: "2026-12-25"
+    note: "適應症只有肺動脈高壓與間質性肺病合併肺高壓。"
+  - key: rentosertib
+    title: "A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial"
+    publisher: "Nature Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40461817/"
+    type: paper
+    lang: en
+    published: "2025-06-03"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-rento
+    title: "Study Evaluation Rentosertib (INS018_055) Administered Orally in Patients With Idiopathic Pulmonary Fibrosis (IPF)（NCT07687459）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07687459"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: deupi
+    title: "Deupirfenidone compared with pirfenidone and placebo in idiopathic pulmonary fibrosis (ELEVATE-IPF): a phase 2b randomized placebo-controlled trial"
+    publisher: "American Journal of Respiratory and Critical Care Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42085224/"
+    type: paper
+    lang: en
+    published: "2026-08-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-deupi
+    title: "Trial to Evaluate the Efficacy and Safety of LYT-100 (Deupirfenidone) Compared to Pirfenidone in Adults With Idiopathic Pulmonary Fibrosis (IPF)（NCT07284602）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07284602"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: admil
+    title: "Efficacy and Safety of Admilparant, an LPA(1) Antagonist, in Pulmonary Fibrosis: A Phase 2 Randomized Clinical Trial"
+    publisher: "American Journal of Respiratory and Critical Care Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39393084/"
+    type: paper
+    lang: en
+    published: "2025-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-admil
+    title: "A Study to Evaluate the Efficacy, Safety, and Tolerability of BMS-986278 in Participants With Idiopathic Pulmonary Fibrosis（NCT06003426）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06003426"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: coral
+    title: "Oral Nalbuphine in Idiopathic Pulmonary Fibrosis-Associated Cough: The CORAL Randomized Clinical Trial"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41569557/"
+    type: paper
+    lang: en
+    published: "2026-03-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-nal
+    title: "Idiopathic Pulmonary Fibrosis (IPF)-Related Chronic Cough Reduction With Nalbuphine (NAL) Extended-Release (ER) Tablets（NCT07868419）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07868419"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: pamrevlumab
+    title: "Pamrevlumab for Idiopathic Pulmonary Fibrosis: The ZEPHYRUS-1 Randomized Clinical Trial"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38762797/"
+    type: paper
+    lang: en
+    published: "2024-08-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: disease-writer-3, checkedBy: disease-checker-n, checkedOn: "2026-12-25", notes: "更正各類占比不限美國；仿單適應症寫清楚；過敏性肺炎改為中性敘述" }

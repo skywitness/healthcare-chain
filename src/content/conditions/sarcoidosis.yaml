@@ -1,0 +1,202 @@
+kind: disease
+nameZh: 類肉瘤病
+nameEn: Sarcoidosis
+aliases: ["類肉瘤", "肉樣瘤病"]
+group: lung-airway
+depth: short
+codes: { icd10: ["D86"], orpha: [797] }
+spot: m-torso-lungs
+picture: chest
+oneLiner: "免疫細胞聚成一團團小腫塊，常長在肺和淋巴結"
+summary: "類肉瘤病雖然有個「瘤」字，卻不是癌症。它是免疫細胞不明原因地聚成小團塊（肉芽腫），多半長在肺和胸腔的淋巴結，也可能影響皮膚、眼睛、心臟和神經。很多人沒有症狀，有些不用治療就會自己消退；少數人的肺會留下疤痕，或因心臟受影響而有危險。台灣很少見，盛行率約每 10 萬人 2 人。"
+mechanism:
+  text: "身體遇到外來物時，免疫細胞會圍上去。在這個病裡，發炎走偏了，細胞聚成一顆顆肉芽腫。有些會自己消失；持續太久的，會在器官裡留下疤痕，影響功能。"
+  src: [nhlbi, nhlbi-causes]
+causes:
+  - text: "確切原因不明。目前認為是體質敏感的人，遇到感染或環境中的某些物質後引發。近親得過、非洲裔或北歐裔的人風險較高，女性也比較多；接觸殺蟲劑、黴菌，或工作中吸入二氧化矽粉塵，也和它有關。"
+    src: [nhlbi-causes, silico]
+signs:
+  - text: "常見的是疲倦、咳嗽、喘、淋巴結腫大、關節痛和體重減輕。皮膚出現疼痛的小腫塊、伴隨發燒、關節痛和淋巴結腫大的急性型，通常兩年內會完全消退。眼睛發炎可能沒有感覺，所以診斷後會檢查眼睛。"
+    src: [nhlbi-symptoms, nhlbi-diagnosis]
+detection:
+  - text: "常在因為其他原因拍胸部 X 光時意外發現。確診通常要取一小塊組織，看到典型的肉芽腫，並排除其他也會長肉芽腫的疾病。心電圖、肺功能和血鈣用來檢查有沒有其他器官受影響。"
+    src: [nhlbi-diagnosis, ats-dx]
+numbers:
+  - label: 台灣盛行率
+    value: "每 10 萬人 2.17 人"
+    asOf: "2010"
+    src: tw-nhi
+    basis: study
+    note: "健保資料庫 1997～2010 年共找到 1,237 位病人。全球各地估計從 2 到 160 人不等。"
+  - label: 五年內死亡率
+    value: "約 7%"
+    asOf: "2022"
+    src: jama-sarc
+    basis: study
+    note: "國際文獻回顧。六成以上的死亡和肺部有關，日本則以心臟為主。"
+treatments:
+  - kind: watch
+    title: 先觀察
+    text: "沒有症狀、器官功能正常的人不一定要用藥，定期追蹤就好。肺部類肉瘤病自己消退的比例，各研究從 10% 到 82% 都有。"
+    src: [nhlbi-treatment, jama-sarc]
+  - kind: drug
+    title: 類固醇或 methotrexate
+    text: "需要治療時，目前的建議是先用類固醇。PREDMETH 試驗（138 人、24 週）直接比較兩種藥當第一線，肺功能都進步約 6～7 個百分點，methotrexate 不輸類固醇，只是起效較慢。類固醇常見體重增加和失眠，methotrexate 常見噁心、疲倦和肝指數異常。"
+    src: [predmeth]
+  - kind: immuno
+    title: 其他調節免疫的藥
+    text: "效果不好或影響心臟、神經、皮膚時，可能用 azathioprine、hydroxychloroquine，或 infliximab、adalimumab 這類抗體藥。這些藥會增加感染的風險。infliximab 和 adalimumab 在台灣沒有核准這個用途。"
+    drugs: [infliximab, adalimumab]
+    src: [nhlbi-treatment, ers, tfda]
+research:
+  - title: 想少用類固醇，兩個藥都沒成功
+    stage: phase3
+    text: "2026 年發表的 EFZO-FIT 三期試驗（264 人、48 週）測試 efzofitimod，能不能讓病人減少類固醇。結果用藥組和安慰劑組減的量差不多。另一個抗體藥 namilumab 的二期試驗（107 人）也沒有好處，安慰劑組反而有 77% 的人成功減藥。"
+    src: [efzo, namilumab]
+  - title: 皮膚型的口服新藥
+    stage: phase2
+    text: "brepocitinib 擋住 TYK2 和 JAK1 兩種傳遞發炎訊號的酵素。二期試驗只有 31 人，16 週後，較高劑量組 69% 的人皮膚幾乎清除，安慰劑組是 0%，沒有嚴重副作用。人數很少，同一項試驗的三期部分還在進行。"
+    src: [brepo, nct-brepo]
+trials: { cond: "Sarcoidosis" }
+companies: [pfizer]
+related: [pulmonary-fibrosis, tuberculosis, uveitis, pneumoconiosis, pulmonary-hypertension, sjogrens-disease]
+glossary: [immune-system, inflammation, placebo, non-inferiority, monoclonal-antibody, enzyme]
+sources:
+  - key: nhlbi
+    title: "Sarcoidosis - What Is Sarcoidosis?"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/sarcoidosis"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-causes
+    title: "Sarcoidosis - Causes and Risk Factors"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/sarcoidosis/causes"
+    type: government
+    lang: en
+    published: "2022-03-24"
+    accessed: "2026-12-25"
+  - key: nhlbi-symptoms
+    title: "Sarcoidosis - Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/sarcoidosis/symptoms"
+    type: government
+    lang: en
+    published: "2022-03-24"
+    accessed: "2026-12-25"
+  - key: nhlbi-diagnosis
+    title: "Sarcoidosis - Diagnosis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/sarcoidosis/diagnosis"
+    type: government
+    lang: en
+    published: "2022-03-24"
+    accessed: "2026-12-25"
+  - key: nhlbi-treatment
+    title: "Sarcoidosis - Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/sarcoidosis/treatment"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: silico
+    title: "Silicosarcoidosis: Histologic and Clinical Features of an Occupational Granulomatous Disease"
+    publisher: "American Journal of Industrial Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40280597/"
+    type: paper
+    lang: en
+    published: "2025-04-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ats-dx
+    title: "Diagnosis and Detection of Sarcoidosis. An Official American Thoracic Society Clinical Practice Guideline"
+    publisher: "American Journal of Respiratory and Critical Care Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32293205/"
+    type: paper
+    lang: en
+    published: "2020-04-15"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ers
+    title: "ERS clinical practice guidelines on treatment of sarcoidosis"
+    publisher: "The European Respiratory Journal"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34140301/"
+    type: paper
+    lang: en
+    published: "2021-12-16"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-nhi
+    title: "Comorbid autoimmune diseases in patients with sarcoidosis: A nationwide case-control study in Taiwan"
+    publisher: "The Journal of Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27786368/"
+    type: paper
+    lang: en
+    published: "2016-10-27"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: jama-sarc
+    title: "Diagnosis and Treatment of Pulmonary Sarcoidosis: A Review"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35230389/"
+    type: paper
+    lang: en
+    published: "2022-03-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: predmeth
+    title: "First-Line Treatment of Pulmonary Sarcoidosis with Prednisone or Methotrexate"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40387020/"
+    type: paper
+    lang: en
+    published: "2025-05-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "查 infliximab、adalimumab 的適應症，沒有類肉瘤病。"
+  - key: efzo
+    title: "Efzofitimod versus placebo in patients with pulmonary sarcoidosis (EFZO-FIT): a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial"
+    publisher: "The Lancet Respiratory Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42933455/"
+    type: paper
+    lang: en
+    published: "2026-10-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: namilumab
+    title: "Safety and efficacy of namilumab for the treatment of chronic pulmonary sarcoidosis (RESOLVE-Lung): a randomised, double-blinded, multicentre, phase 2 study"
+    publisher: "The European Respiratory Journal"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41819539/"
+    type: paper
+    lang: en
+    published: "2026-07-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: brepo
+    title: "Efficacy and Safety of Brepocitinib in Cutaneous Sarcoidosis: A Phase 2 Randomized Clinical Trial"
+    publisher: "JAMA Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43008126/"
+    type: paper
+    lang: en
+    published: "2026-11-10"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-brepo
+    title: "A Study of Brepocitinib in Adults With Cutaneous Sarcoidosis（NCT06978725）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06978725"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: disease-writer-3, checkedBy: disease-checker-n, checkedOn: "2026-12-25", notes: "補試驗階段現況，移除不相關的甲狀腺結節連結；其餘數字核對無誤" }

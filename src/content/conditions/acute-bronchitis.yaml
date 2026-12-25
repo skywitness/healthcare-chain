@@ -1,0 +1,124 @@
+kind: disease
+nameZh: 急性支氣管炎
+nameEn: Acute bronchitis
+aliases: ["支氣管炎"]
+group: lung-airway
+depth: short
+codes: { icd10: ["J20"] }
+spot: m-torso-lungs
+picture: lungs-airways
+oneLiner: "感冒後咳不停，多半是病毒讓氣管發炎，會自己好"
+summary: "急性支氣管炎是通往肺部的氣管內壁發炎腫脹，常在感冒或流感之後出現，以咳嗽、有痰為主。它大多由病毒引起，會自己好，抗生素幫不上什麼忙，但咳嗽可能拖上三到四週。如果發高燒、喘不過氣，或過了這段時間還不好，就要考慮肺炎、氣喘等其他問題。"
+mechanism:
+  text: "病毒感染氣管內壁，引起發炎和腫脹，也讓黏液分泌變多。身體靠咳嗽把痰和病毒排出去。感染過去以後，咳嗽常常還會再拖好幾週。"
+  src: [nhlbi, medline]
+causes:
+  - text: "多數是引起感冒和流感的病毒，RSV 和新冠病毒也會；細菌引起的是少數。病毒經由咳嗽的飛沫和沒洗乾淨的手傳播。菸、髒空氣、粉塵和刺激性氣體也可能引起或加重。"
+    src: [nhlbi, medline]
+signs:
+  - text: "以咳嗽為主，常有痰，也可能有輕微發燒、胸悶、喘或呼吸有咻咻聲。高燒、呼吸急促、心跳加快比較像肺炎。"
+    src: [medline, nhlbi]
+detection:
+  - text: "醫師多半問診、聽診就能判斷。胸部 X 光或抽血是用來排除肺炎等疾病。超過 3～4 週沒有改善、突然變嚴重或呼吸困難，需要重新檢查。"
+    src: [nhlbi, nice]
+numbers:
+  - label: 使用抗生素平均縮短的咳嗽時間
+    value: "約半天"
+    asOf: "2017"
+    src: cochrane
+    basis: study
+    note: "考科藍回顧中 7 項試驗、2,776 人的合併結果，和安慰劑或不用藥相比。"
+treatments:
+  - kind: supportive
+    title: 休息與減輕症狀
+    text: "以休息、補充水分、退燒藥為主，喘鳴明顯時可能用吸入藥打開氣管。英國指引不建議用化痰藥治療急性支氣管炎的咳嗽。"
+    src: [medline, nice]
+  - kind: drug
+    title: 抗生素：多數人不需要
+    text: "考科藍整理了 17 項試驗，其中 11 項（3,841 人）比較追蹤時「有改善」的比例，用抗生素和安慰劑沒有差別。美國 718 人的追蹤也沒有看到咳嗽變短或變輕。病情很重，或年長、有慢性病的高風險病人，醫師才會考慮。"
+    src: [cochrane, us-lrti, nice]
+taiwan:
+  - text: "健保署 2026 年 11 月版的抗微生物劑規定寫明，一般感冒或病毒性的上呼吸道感染不應使用抗生素，要用必須有細菌感染的臨床佐證；門診開抗生素原則上不超過三天份，必要時以七天為限。"
+    src: [nhi-abx]
+research:
+  - title: 快篩能不能少開抗生素
+    stage: clinical
+    text: "診所如果能當場驗出是哪種病毒，會不會少開抗生素？2026 年發表的隨機試驗（552 人）結果是不會：有做快篩和沒做的兩組，當天都有 45% 拿到抗生素，症狀也沒差。只有真的驗出病毒的人，抗生素用得比較少。"
+    src: [rapid-test]
+  - title: 植物萃取藥的檢驗
+    stage: practice
+    text: "天竺葵根萃取物 EPs 7630 是用在支氣管炎的植物藥。瑞士 2026 年發表的試驗（332 人）發現，它沒有讓症狀好得更快，抗生素使用也沒有明顯減少，輕微副作用反而較多。"
+    src: [phytobronch]
+trials: { cond: "AREA[Condition]COVERAGE[FullMatch]\"Acute Bronchitis\"" }
+related: [pneumonia, copd, asthma, influenza, rsv, covid-19, pertussis]
+glossary: [inflammation, placebo, control-group]
+sources:
+  - key: nhlbi
+    title: "Bronchitis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/bronchitis"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: medline
+    title: "Acute Bronchitis"
+    publisher: "美國國家醫學圖書館（MedlinePlus）"
+    url: "https://medlineplus.gov/acutebronchitis.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nice
+    title: "Cough (acute): antimicrobial prescribing (NG120)"
+    publisher: "英國國家健康與照護卓越研究院（NICE）"
+    url: "https://www.nice.org.uk/guidance/ng120/chapter/Recommendations"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: cochrane
+    title: "Antibiotics for acute bronchitis"
+    publisher: "The Cochrane Database of Systematic Reviews"
+    url: "https://pubmed.ncbi.nlm.nih.gov/28626858/"
+    type: paper
+    lang: en
+    published: "2017-06-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: us-lrti
+    title: "Antibiotics Not Associated with Shorter Duration or Reduced Severity of Acute Lower Respiratory Tract Infection"
+    publisher: "Journal of General Internal Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38619737/"
+    type: paper
+    lang: en
+    published: "2024-04-15"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhi-abx
+    title: "藥品給付規定 第十節 抗微生物劑通則（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/10.1"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: rapid-test
+    title: "Rapid Respiratory Microbiological Point-of-Care Testing and Antibiotic Use in Primary Care: A Randomized Clinical Trial"
+    publisher: "JAMA Internal Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42149561/"
+    type: paper
+    lang: en
+    published: "2026-07-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: phytobronch
+    title: "Pelargonium sidoides extract (EPs® 7630) versus usual care for acute bronchitis in Swiss primary care (PHYTOBRONCH): a pragmatic, open-label, randomised controlled trial"
+    publisher: "NPJ Primary Care Respiratory Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42014704/"
+    type: paper
+    lang: en
+    published: "2026-04-21"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: disease-writer-3, checkedBy: disease-checker-n, checkedOn: "2026-12-25", notes: "考科藍人數改用該項比較的 3,841 人；健保規定補版本與例外；研究階段更正" }

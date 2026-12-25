@@ -1,0 +1,129 @@
+kind: disease
+nameZh: 肺結節
+nameEn: Pulmonary nodule
+aliases: ["肺部結節", "毛玻璃結節", "GGO"]
+group: lung-airway
+depth: short
+codes: { icd10: ["R91"] }
+spot: m-torso-lungs
+picture: lungs
+oneLiner: "電腦斷層照到肺裡的小圓點，九成以上不是癌"
+summary: "肺結節是影像上看到的小圓點或小片陰影。約三成的胸部電腦斷層會看到。至少 95% 是良性的，像是以前感染留下的肉芽腫或肺裡的小淋巴結。重點是分辨哪些需要處理：醫師會看大小、樣子和有沒有長大，多數人只要定期追蹤。"
+mechanism:
+  text: "結節是影像上的發現，不是病名。它可能是以前感染留下的肉芽腫、肺內的小淋巴結，少數是早期的肺癌。越小越可能是良性。"
+  src: [jama-nodule]
+types:
+  - name: 實心結節
+    nameEn: Solid nodule
+    text: "看起來是一整顆白點。連續 2 年沒有變化，通常視為良性。"
+    src: [nejm-2026]
+  - name: 毛玻璃與半實心結節
+    nameEn: Subsolid nodule
+    text: "像蒙上一層霧，或霧裡包著一塊實心。長得慢，但惡性的機會比實心結節高，尤其是實心的部分變大時，所以要追蹤更久。"
+    src: [nejm-2026, jama-nodule]
+causes:
+  - text: "良性的以感染後的肉芽腫和肺內淋巴結最多。會讓醫師比較警覺的條件，是結節較大、會長大、出現實心的部分，或本人有肺癌的危險因子，例如抽菸和家族史。"
+    src: [jama-nodule, nejm-2026, hpa-ldct]
+signs:
+  - text: "結節本身通常沒有症狀，多半是健康檢查或因為其他原因做電腦斷層時意外發現。"
+    src: [veritas, jama-nodule]
+detection:
+  - text: "第一步是找出以前的影像比較。小於 6 毫米的結節，惡性機率不到 1%；6～8 毫米約 1～2%，可能在 6～12 個月後再照一次。8 毫米以上會依風險考慮正子攝影、切片或手術。"
+    src: [jama-nodule, nejm-2026]
+numbers:
+  - label: 台灣不抽菸者篩檢時的陽性比例
+    value: "17.4%"
+    asOf: "2019"
+    src: talent
+    basis: study
+    note: "12,011 位有其他危險因子的不抽菸者，2,094 人的電腦斷層有需要追蹤的發現，最後 318 人（2.6%）診斷為肺癌。"
+treatments:
+  - kind: watch
+    title: 定期追蹤
+    text: "低風險的結節用低劑量電腦斷層追蹤，看有沒有長大。目的是及早抓到癌症，又不替良性的結節開刀。"
+    src: [nejm-2026]
+  - kind: other
+    title: 切片
+    text: "可以從胸壁用細針，或用導航支氣管鏡從氣管裡面採樣。VERITAS 試驗（234 人，10～30 毫米的結節）中，兩種方法一年後證實判斷正確的比例是 73.6% 和 79.0%；造成氣胸的比例是 28.3% 和 3.3%。"
+    src: [veritas]
+  - kind: surgery
+    title: 手術
+    text: "惡性機會高的結節會考慮用胸腔鏡切除，同時確診和治療。台灣一項回顧研究看了 509 顆切下來的毛玻璃結節，先觀察再開刀和早開刀的病理結果差不多；追蹤中長大的有 92% 是惡性，沒長大的是 65%。"
+    src: [nejm-2026, tw-ggn]
+taiwan:
+  - text: "依國健署 2026 年公布的資格，公費低劑量電腦斷層每 2 年 1 次，對象是父母、子女或兄弟姊妹得過肺癌的 40～74 歲女性、45～74 歲男性，以及 50～74 歲、抽菸量達 20 包年且沒戒或戒菸未滿 15 年的人。到 2025 年底做了 27 萬 7,306 人次，找到 3,139 位肺癌病人，約八成是早期。"
+    src: [hpa-ldct]
+research:
+  - title: 從氣管裡面採樣的機器人
+    stage: practice
+    text: "機器手臂輔助的支氣管鏡想搆到更深、更小的結節，氣胸的機會約 2%。2026 年的回顧指出，用嚴格標準計算，它找出答案的比例約 62～70%，比常被引用的 84～87% 低；在隨機試驗 RELIANT 中，也只是和電磁導航支氣管鏡一樣好，沒有勝出。"
+    src: [robotic]
+trials: { cond: "Pulmonary Nodule" }
+related: [non-small-cell-lung-cancer, small-cell-lung-cancer, tuberculosis, sarcoidosis]
+glossary: [ct-mri, false-positive, screening, non-inferiority, surgical-robot]
+sources:
+  - key: jama-nodule
+    title: "Evaluating the Patient With a Pulmonary Nodule: A Review"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35040882/"
+    type: paper
+    lang: en
+    published: "2022-01-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nejm-2026
+    title: "Pulmonary Nodules"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42685318/"
+    type: paper
+    lang: en
+    published: "2026-09-03"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: veritas
+    title: "Navigational Bronchoscopy or Transthoracic Needle Biopsy for Lung Nodules"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40387025/"
+    type: paper
+    lang: en
+    published: "2025-05-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: talent
+    title: "Low-dose CT screening among never-smokers with or without a family history of lung cancer in Taiwan: a prospective cohort study"
+    publisher: "The Lancet Respiratory Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38042167/"
+    type: paper
+    lang: en
+    published: "2023-11-29"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-ggn
+    title: "Active surveillance or early resection for ground-glass nodules that need preoperative localization"
+    publisher: "Journal of Surgical Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32989763/"
+    type: paper
+    lang: en
+    published: "2020-09-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: robotic
+    title: "Robotic-Assisted Bronchoscopy for Peripheral Pulmonary Lesions: Current Evidence, Clinical Applications, and Future Directions"
+    publisher: "Diagnostics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42882306/"
+    type: paper
+    lang: en
+    published: "2026-09-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: hpa-ldct
+    title: "新春不忘排肺篩 掌握先機不「肺」力"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.mohw.gov.tw/cp-7395-85289-1.html"
+    type: government
+    lang: zh-TW
+    published: "2026"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: disease-writer-3, checkedBy: disease-checker-n, checkedOn: "2026-12-25", notes: "篩檢資格補年份與完整條件，其餘數字核對無誤" }
