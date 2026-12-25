@@ -12,6 +12,8 @@ class BmPlate extends HTMLElement {
       else if (t.dataset['cmd'] === 'motion') this.setPaused(!this.hasAttribute('data-paused'));
       else this.emit('scene:hotspot', { id: t.dataset['hotspot'], action: 'select', source: 'plate' });
     });
+    const stage = this.querySelector('.stage');
+    if (stage) new ResizeObserver(() => this.fitLabels()).observe(stage);
     const hover = (e: Event, action: 'hover' | 'leave') => {
       const t = (e.target as Element).closest?.<HTMLElement>('[data-hotspot]');
       if (t && this.contains(t)) this.emit('scene:hotspot', { id: t.dataset['hotspot'], action, source: 'plate' });
@@ -27,6 +29,40 @@ class BmPlate extends HTMLElement {
       else if (c.type === 'play' || c.type === 'pause') this.setPaused(c.type === 'pause');
       else if ((c.type === 'focus' || c.type === 'select') && c.id) this.focusHotspot(c.id);
     });
+  }
+
+  /** Moves labels that the camera would cut off back inside the frame. Works from the target camera of the step, not from the moving picture. */
+  private fitLabels() {
+    for (const stage of this.querySelectorAll<HTMLElement>('.stage')) this.fitStage(stage);
+  }
+
+  private fitStage(stage: HTMLElement) {
+    const labels = [...stage.querySelectorAll<HTMLElement>('.stage__lab')];
+    const cam = stage.querySelector<HTMLElement>('.stage__cam');
+    if (!labels.length || !cam || !stage.clientWidth) return;
+    const v = getComputedStyle(stage);
+    const n = (name: string) => Number(v.getPropertyValue(name));
+    const k = stage.clientWidth / n('--vw');
+    const W = stage.clientWidth;
+    const H = stage.clientHeight;
+    const c = getComputedStyle(cam);
+    const cw = parseFloat(c.width);
+    const ch = parseFloat(c.height);
+    const gap = 5;
+    const into = (start: number, size: number, frame: number) =>
+      start < gap ? gap - start : start + size > frame - gap ? frame - gap - start - size : 0;
+    const moves = labels.map((l) => {
+      const s = getComputedStyle(l);
+      const [tx = '0', ty = '0'] = s.translate.split(' ');
+      const own = (t: string, size: number) => (t.endsWith('%') ? (parseFloat(t) / 100) * size : parseFloat(t) || 0);
+      const w = l.offsetWidth;
+      const h = l.offsetHeight;
+      const x = ((parseFloat(s.left) / cw) * n('--W') - n('--vx')) * k + own(tx, w);
+      const y = ((parseFloat(s.top) / ch) * n('--H') - n('--vy')) * k + own(ty, h);
+      const seen = w > 0 && x < W && x + w > 0 && y < H && y + h > 0;
+      return [l, seen ? into(x, w, W) : 0, seen ? into(y, h, H) : 0] as const;
+    });
+    for (const [l, dx, dy] of moves) l.style.transform = dx || dy ? `translate(${dx.toFixed(1)}px, ${dy.toFixed(1)}px)` : '';
   }
 
   private emit(type: string, detail: unknown) {
@@ -53,6 +89,7 @@ class BmPlate extends HTMLElement {
     const b = buttons[index];
     if (!b) return;
     this.dataset['step'] = String(index);
+    this.fitLabels();
     for (const x of buttons) x === b ? x.setAttribute('aria-current', 'step') : x.removeAttribute('aria-current');
     const cap = this.querySelector('.plate__caption');
     if (cap) cap.textContent = b.dataset['caption'] ?? '';

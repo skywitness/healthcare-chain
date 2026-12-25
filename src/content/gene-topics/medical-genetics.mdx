@@ -1,0 +1,282 @@
+---
+title: 醫學遺傳學與遺傳諮詢
+titleEn: Medical genetics and genetic counselling
+part: field
+order: 8
+tagline: 找出病因、算出家人的機會、陪著做決定
+description: 醫學遺傳學替病人找出基因上的病因，遺傳諮詢則幫家庭看懂結果。這一頁說明遺傳的機率怎麼算、檢測為什麼常常沒有答案、個人化療法走到哪裡，以及台灣的罕病法、新生兒篩檢和諮詢師制度。
+keyFacts:
+  - { label: "全球罕見疾病人口比例（估計）", value: "3.5–5.9%", asOf: "2019-09-16", src: orphanet, note: "約 2.6 億到 4.5 億人；資料庫中 71.9% 的罕病和遺傳有關", basis: study }
+  - { label: "嚴重發育障礙兒童找到基因病因的比例", value: "約 41%", asOf: "2023-04-12", src: ddd, note: "英國與愛爾蘭 13,449 名孩子，外顯子體定序", basis: study }
+  - { label: "ClinVar 中「意義不明」的紀錄", value: "約 244 萬筆", asOf: "2026-12-25", src: clinvar, note: "全部約 472 萬筆", basis: official }
+  - { label: "台灣新生兒公費篩檢", value: "22 項", asOf: "2026-07-01", src: hpa-2026, note: "新增脊髓性肌肉萎縮症；檢驗費全額補助，仍須負擔採檢與運送等費用", basis: official }
+  - { label: "台灣的遺傳諮詢師", value: "86 人", asOf: "2026-05-16", src: udn-counsel, note: "另有約 70 位遺傳醫師", basis: media }
+milestones:
+  - { year: "1902", text: "英國醫師加羅德（Archibald Garrod）發現黑尿症照孟德爾的規則遺傳。", src: [nhgri-timeline] }
+  - { year: "1959", text: "勒瓊（Jérôme Lejeune）等人發現唐氏症是多了一條第 21 號染色體。", src: [nhgri-timeline] }
+  - { year: "1961", text: "格思里（Robert Guthrie）發明苯酮尿症的新生兒篩檢方法。", src: [nhgri-timeline] }
+  - { year: "1983", text: "亨丁頓舞蹈症的基因標記定位在第 4 號染色體，是第一個被定位的疾病基因。", src: [nhgri-timeline] }
+  - { year: "2015", text: "美國兩個學會訂出基因變異的五級分類。", src: [acmg-2015] }
+  - { year: "2025", text: "一名罕見代謝病嬰兒接受專為他設計的基因編輯療法，結果發表在新英格蘭醫學期刊。", src: [kj] }
+  - { year: "2026", text: "美國 FDA 提出個人化療法的審查指引草案；台灣把脊髓性肌肉萎縮症納入新生兒公費篩檢。", src: [fda-pm, hpa-2026] }
+players:
+  - { name: "國民健康署審查通過的 14 家遺傳諮詢中心", text: "設在各地醫院，產前或新生兒檢查異常時可以轉介。", src: [hpa-2026] }
+  - { name: "台灣遺傳諮詢學會、罕見疾病基金會", text: "推動遺傳諮詢師的認證與立法。", src: [udn-counsel] }
+  - { name: "ClinVar（美國 NCBI）", text: "全球實驗室回報基因變異判讀結果的公開資料庫。", src: [clinvar] }
+  - { name: "Genomics England", text: "和英國國民保健署（NHS）合作 Generation Study，替 10 萬名新生兒做全基因體定序。", src: [gen-study] }
+  - { name: "費城兒童醫院（CHOP）", text: "和賓州大學醫學院合作，做出專為一名病童設計的基因編輯療法，院方稱是全球第一例。", src: [chop] }
+genes: [smn1, htt, pah]
+drugs: [nusinersen, risdiplam, onasemnogene-abeparvovec]
+conditions: [spinal-muscular-atrophy, huntingtons-disease, phenylketonuria, down-syndrome]
+related: [classical-genetics, panel-exome-genome, prenatal-newborn-screening, base-prime-editing, genetic-privacy, consumer-genetic-tests]
+plates: [inheritance]
+glossary: [clinical-trial, fda, gene-editing, rna]
+sources:
+  - key: mlp-consult
+    title: "What is a genetic consultation?"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/understanding/consult/consultation/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlp-visit
+    title: "What happens during a genetic consultation?"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/understanding/consult/expectations/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: orphanet
+    title: "Estimating cumulative point prevalence of rare diseases: analysis of the Orphanet database"
+    publisher: "European Journal of Human Genetics（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/31527858"
+    type: paper
+    lang: en
+    published: "2019-09-16"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: mlp-risk
+    title: "If a genetic disorder runs in my family, what are the chances that my children will have the condition?"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/understanding/inheritance/riskassessment/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlp-pattern
+    title: "What are the different ways a genetic condition can be inherited?"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ddd
+    title: "Genomic Diagnosis of Rare Pediatric Disease in the United Kingdom and Ireland"
+    publisher: "The New England Journal of Medicine（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/37043637"
+    type: paper
+    lang: en
+    published: "2023-04-12"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: acmg-2015
+    title: "Standards and guidelines for the interpretation of sequence variants"
+    publisher: "Genetics in Medicine（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/25741868"
+    type: paper
+    lang: en
+    published: "2015-03-05"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: clinvar
+    title: "ClinVar（以 \"clinsig vus\"[Properties] 查詢）"
+    publisher: "美國國家生物技術資訊中心（NCBI）"
+    url: "https://www.ncbi.nlm.nih.gov/clinvar/?term=%22clinsig+vus%22%5BProperties%5D"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+    note: "以官方 E-utilities 查詢筆數，2026-12-25：意義不明 2,435,973 筆，全部 4,721,551 筆"
+  - key: genomes-pilot
+    title: "100,000 Genomes Pilot on Rare-Disease Diagnosis in Health Care — Preliminary Report"
+    publisher: "The New England Journal of Medicine（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/34758253"
+    type: paper
+    lang: en
+    published: "2021-11"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: solve-rd
+    title: "Genomic reanalysis of a pan-European rare-disease resource yields new diagnoses"
+    publisher: "Nature Medicine（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/39825153"
+    type: paper
+    lang: en
+    published: "2025-01-17"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: hpa-2026
+    title: "從懷孕到出生升級守護! 新生兒SMA篩檢納公費 產前遺傳診斷補助調升"
+    publisher: "衛生福利部國民健康署"
+    url: "https://mohw.gov.tw/cp-2704-87007-1.html"
+    type: government
+    lang: zh-TW
+    published: "2026-06-26"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: kj
+    title: "Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease"
+    publisher: "The New England Journal of Medicine（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/40373211"
+    type: paper
+    lang: en
+    published: "2025-05-15"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: chop
+    title: "One-Year Anniversary of World's First Personalized CRISPR Gene Therapy for Child with Rare Genetic Disease"
+    publisher: "費城兒童醫院（CHOP）"
+    url: "https://www.chop.edu/news/one-year-anniversary-worlds-first-personalized-crispr-gene-therapy-child-rare-genetic-disease"
+    type: press-release
+    lang: en
+    published: "2026-02"
+    accessed: "2026-12-25"
+  - key: fda-pm
+    title: "FDA Launches Framework for Accelerating Development of Individualized Therapies for Ultra-Rare Diseases"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/news-events/press-announcements/fda-launches-framework-accelerating-development-individualized-therapies-ultra-rare-diseases"
+    type: regulator
+    lang: en
+    published: "2026-02-23"
+    accessed: "2026-12-25"
+  - key: rare-law
+    title: "罕見疾病防治及藥物法"
+    publisher: "全國法規資料庫"
+    url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030003"
+    type: law
+    lang: zh-TW
+    published: "2015-01-14"
+    accessed: "2026-12-25"
+  - key: hpa-rare
+    title: "政府相挺 打造罕病家庭安心的依靠"
+    publisher: "衛生福利部國民健康署"
+    url: "https://mohw.gov.tw/cp-2704-85658-1.html"
+    type: government
+    lang: zh-TW
+    published: "2026-02-26"
+    accessed: "2026-12-25"
+  - key: udn-counsel
+    title: "全台僅86人…遺傳諮詢師盼身分制度化 衛福部憂：恐因此排不到諮詢師"
+    publisher: "聯合新聞網"
+    url: "https://udn.com/news/story/7266/9507075"
+    type: news
+    lang: zh-TW
+    published: "2026-05-16"
+    accessed: "2026-12-25"
+  - key: gen-study
+    title: "The Generation Study"
+    publisher: "英國 NHS England 基因體教育計畫"
+    url: "https://www.genomicseducation.hee.nhs.uk/genotes/knowledge-hub/the-generation-study/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: gen-result
+    title: "Generation Study: Returning Results"
+    publisher: "Genomics England"
+    url: "https://www.genomicsengland.co.uk/initiatives/newborns/results"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: gen-cost
+    title: "The costs of genomic newborn screening in England: A micro-costing analysis from the Generation Study"
+    publisher: "Genetics in Medicine（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/42153368"
+    type: paper
+    lang: en
+    published: "2026-05-19"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: mlp-secondary
+    title: "What are secondary findings from genetic testing?"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/understanding/testing/secondaryfindings/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: acmg-sf
+    title: "ACMG Releases 2025 Update to Secondary Findings Gene List (SF v3.3)"
+    publisher: "美國醫學遺傳學暨基因體學會（ACMG），EurekAlert!"
+    url: "https://www.eurekalert.org/news-releases/1090415"
+    type: press-release
+    lang: en
+    published: "2025-07-09"
+    accessed: "2026-12-25"
+  - key: nhgri-timeline
+    title: "Genetic Timeline"
+    publisher: "美國國家人類基因體研究所（NHGRI）"
+    url: "https://www.genome.gov/Pages/Education/GeneticTimeline.pdf"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: gene-writer-2
+  checkedBy: gene-topic-checker-2
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源；修正顯性遺傳與定序範圍的說法，補上個人化療法一年後的現況與相關病症連結"
+---
+
+## 這一科在回答什麼問題
+
+「孩子為什麼會這樣？下一胎會不會也這樣？家裡其他人要不要檢查？」醫學遺傳學就是回答這些問題的專科。負責的人主要有兩種：專攻遺傳的醫師，和受過訓練的遺傳諮詢師。<Cite k="mlp-consult" />
+
+諮詢時，他們會問病史，畫出家族的健康紀錄，必要時做身體檢查、安排檢驗，再說明這個病怎麼遺傳、下一代的機會有多大、有哪些檢查和治療可以選。有一件事他們不會做：替你決定。要不要檢測、要不要生，都由本人選擇。<Cite k="mlp-visit" />
+
+每一種罕見疾病的病人都很少，加起來卻不少。歐洲的 Orphanet 資料庫收錄 6,172 種罕病，71.9% 和遺傳有關。保守估計，任何時候全球都有 3.5% 到 5.9% 的人患有罕病。<Cite k="orphanet" />
+
+## 機率怎麼算
+
+人的基因多半成對，一份來自爸爸，一份來自媽媽。最常見的兩種遺傳方式是：<Cite k="mlp-risk" />
+
+- **顯性遺傳**：一份有問題就可能發病。病人的每個孩子有 50% 的機會拿到。<GeneLink id="htt">亨丁頓舞蹈症</GeneLink>屬於這一類。<Cite k="mlp-pattern" />
+- **隱性遺傳**：兩份都有問題才會發病。父母各帶一份、自己都健康時，每一胎有 25% 的機會生病，50% 的機會和父母一樣只是帶因，25% 的機會兩份都正常。
+
+<Callout type="analogy" title="每一胎都重新抽一次籤">
+25% 不是「生四個，一定有一個生病」，而是每次懷孕都從頭抽一次籤。前一胎生病，下一胎的機會還是 25%；前面三胎都健康，第四胎也還是 25%。
+</Callout>
+
+家族裡沒有人生病，也可能是遺傳上的原因。英國和愛爾蘭的研究裡，親子三人一起檢測而確診的孩子，約 76% 的變異是新發生的，父母身上都沒有。<Cite k="ddd" />更完整的說明見<TopicLink id="classical-genetics">古典遺傳學</TopicLink>。
+
+## 為什麼檢測常常沒有答案
+
+基因檢測的報告不是只有「有」和「沒有」。2015 年訂出的標準分成五級：致病、可能致病、意義不明、可能無害、無害。<Cite k="acmg-2015" />意義不明的很多。公開資料庫 ClinVar 在 2026 年 12 月有約 472 萬筆紀錄，其中約 244 萬筆是這一類。<Cite k="clinvar" />
+
+就算一次讀完所有製造蛋白質的基因，也有很多人找不到原因。上面那項研究收了 13,449 名嚴重發育障礙的孩子，約 41% 找到答案，22% 只得到意義不明的變異。<Cite k="ddd" />英國十萬基因體計畫的先導研究讀的是整套基因體，對象涵蓋各種罕病，找到病因的比例是 25%。<Cite k="genomes-pilot" />
+
+今天沒有答案，不代表以後沒有。歐洲 37 個中心在 2025 年發表的研究，把 6,004 個先前沒有答案的家庭重新分析一次，8.4% 因此確診。主要的原因是後來發現了新的致病基因，或舊的變異有了新的解讀。<Cite k="solve-rd" />
+
+## 從照顧到修正基因
+
+很多遺傳病能靠及早發現、及早處理來減輕傷害，所以新生兒篩檢很重要。台灣的公費篩檢在 2026 年 7 月 1 日增加到 22 項，新加入<GeneLink id="smn1">脊髓性肌肉萎縮症（SMA）</GeneLink>。<Cite k="hpa-2026" />SMA 現在有三種針對病因的藥在台灣取得許可證：<DrugChip id="nusinersen" />、<DrugChip id="risdiplam" />、<DrugChip id="onasemnogene-abeparvovec" />，適用的條件各不相同。<Cite k="tfda" />
+
+走得更前面的嘗試，是替一個人做一種藥。2025 年 5 月的論文報告，一名患有 CPS1 缺乏症的嬰兒，在約 7 個月和 8 個月大時接受專為他設計的<TopicLink id="base-prime-editing">鹼基編輯</TopicLink>療法。之後七週，他能吃進比較多的蛋白質，排氨藥物減到原來的一半，沒有嚴重不良事件。作者說還要追蹤更久。<Cite k="kj" />醫院在 2026 年 2 月說，他一共輸注三次，已經會走路和說話，但這還不算治癒。<Cite k="chop" />
+
+這種藥一次只給一個人，沒辦法做傳統的大型<Term id="clinical-trial">臨床試驗</Term>。美國 <Term id="fda">FDA</Term> 在 2026 年 2 月提出指引草案，說明病人太少、不能做隨機試驗時，可以拿哪些證據申請<Term id="gene-editing">基因編輯</Term>和 <Term id="rna">RNA</Term> 類的個人化療法。<Cite k="fda-pm" />
+
+## 台灣怎麼做
+
+《罕見疾病防治及藥物法》規定，醫事人員發現罕病病人要通報；政府在本人或法定代理人同意後，要派專業人員訪視，提供心理支持、生育關懷和照護諮詢；健保沒有給付的罕病診斷、治療、藥物和維持生命所需的特殊營養食品，也要編預算補助。<Cite k="rare-law" />到 2026 年 2 月，已公告 247 種罕病，累計病人超過 2 萬 3 千人。<Cite k="hpa-rare" />篩檢或產檢結果異常的家庭，可以轉介到國民健康署審查通過的 14 家遺傳諮詢中心。<Cite k="hpa-2026" />
+
+人手是最大的缺口。全台約有 86 位遺傳諮詢師和 70 位遺傳醫師，每年的新生兒約 10 萬人。諮詢師目前由學會認證，還不是法定的醫事人員。2026 年 5 月，學會與病友團體呼籲立法；衛生福利部次長則擔心，一旦規定只有諮詢師能做，孕婦可能排不到人。<Cite k="udn-counsel" />
+
+## 還在爭論的問題
+
+**要不要替每個新生兒讀全部的基因？** 英國的 Generation Study 計畫招募 10 萬名新生兒，檢查 200 多種罕病，預定進行到 2027 年 3 月。<Cite k="gen-study" />約 1% 的嬰兒會收到「疑似」的結果，還要再確認。<Cite k="gen-result" />研究估計每名新生兒的成本是 1,208 英鎊。<Cite k="gen-cost" />
+
+**意外發現的事要不要說？** 為了查一種病而讀了整套基因，可能順便看到癌症或心臟病的風險，這叫次要發現。<Cite k="mlp-secondary" />美國的學會列了一份建議主動告知的基因名單，2025 年的版本又加了 3 個。<Cite k="acmg-sf" />這類結果也會牽動兄弟姊妹和孩子，相關的保護見<TopicLink id="genetic-privacy">基因隱私</TopicLink>。

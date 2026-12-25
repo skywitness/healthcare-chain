@@ -1,0 +1,282 @@
+---
+title: 癌症基因體學
+titleEn: Cancer genomics
+part: field
+order: 9
+tagline: 把腫瘤的 DNA 讀完，找出是哪幾個改變在推它長大
+description: 癌症是基因改變累積出來的病，但多數不是遺傳來的。這一頁說明科學家怎麼從腫瘤裡找出關鍵突變、從突變追出致癌原因、怎麼變成標靶藥和個人化疫苗，以及台灣健保給付定序的範圍。
+keyFacts:
+  - { label: "每個腫瘤平均的關鍵突變", value: "4–5 個", asOf: "2020-02-05", src: pcawg, note: "2,658 個癌症全基因體；約 5% 找不到任何一個", basis: study }
+  - { label: "和遺傳有關的癌症", value: "約 5–10%", asOf: "2026-12-25", src: nci-testing, note: "美國國家癌症研究所的估計", basis: official }
+  - { label: "台灣肝癌樣本帶有馬兜鈴酸痕跡", value: "78%", asOf: "2017-10", src: aa-liver, note: "兩家醫院 98 個肝細胞癌", basis: study }
+  - { label: "健保癌症定序受惠人數", value: "5,700 人", asOf: "2026-02", src: nhi-ngs-2026, note: "從 2024 年 5 月起累計，62 家醫院申報", basis: official }
+  - { label: "腫瘤明顯縮小的病人：依基因選藥比標準治療", value: "17.5% 比 10%", asOf: "2025-09-29", src: rome, note: "ROME 試驗，400 名晚期實體癌病人；整體存活沒有明顯差別", basis: study }
+milestones:
+  - { year: "2006", text: "美國啟動癌症基因體圖譜計畫（TCGA），後來分析了 33 種癌症、超過 2 萬個樣本。", src: [tcga] }
+  - { year: "2017", text: "台灣參與的研究在肝癌裡找到馬兜鈴酸留下的突變痕跡。", src: [aa-liver] }
+  - { year: "2020", text: "2,658 個癌症全基因體的分析發表；同年台灣發表不吸菸肺癌的基因與蛋白質圖譜。", src: [pcawg, tw-lung] }
+  - { year: "2021", text: "美國以加速核准通過第一個 KRAS 抑制劑 sotorasib，用於肺癌。", src: [nci-kras] }
+  - { year: "2024", text: "台灣健保從 5 月 1 日起給付癌症次世代定序。", src: [nhi-ngs-2024] }
+  - { year: "2026", text: "美國在 8 月核准 daraxonrasib，用於轉移性胰臟癌。", src: [daraxonrasib] }
+  - { year: "2026", text: "依個人腫瘤突變訂做的 mRNA 療法 intismeran，三期試驗結果在 11 月發表。", src: [intismeran] }
+players:
+  - { name: "美國國家癌症研究所（NCI）", text: "主持 TCGA 計畫，產生超過 2.5 PB 的公開腫瘤資料。", src: [tcga] }
+  - { company: tempus, name: "Tempus", text: "xT CDx 一次檢查腫瘤組織的 648 個基因，2026 年 5 月美國核准它在沒有正常組織可比對時也能使用。", src: [tempus-xt] }
+  - { company: moderna, name: "Moderna 與默沙東（MSD）", text: "共同開發依個人腫瘤突變訂做的 mRNA 療法。", src: [intismeran] }
+  - { name: "台灣的不吸菸肺癌研究團隊", text: "用早期肺腺癌的基因體與蛋白質體資料，替不吸菸的肺癌分型。", src: [tw-lung] }
+  - { company: nhia, name: "中央健康保險署", text: "給付癌症次世代定序，並要求檢測報告改用標準格式，方便跨院使用。", src: [nhi-ngs-2026] }
+genes: [tp53, kras, egfr, brca1, brca2, ntrk1, pik3ca, pten]
+drugs: [osimertinib, sotorasib, olaparib, pembrolizumab]
+conditions: [non-small-cell-lung-cancer, pancreatic-cancer, liver-cancer, melanoma, breast-cancer, ovarian-cancer]
+related: [liquid-biopsy, sanger-short-read, epigenetics, car-t-engineering, mrna-technology, taiwan-genomics]
+plates: [cancer-origin]
+glossary: [dna, ngs, mrna, immune-system, overall-survival, protein]
+sources:
+  - key: nci-genetics
+    title: "The Genetics of Cancer"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/about-cancer/causes-prevention/genetics"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nci-testing
+    title: "Genetic Testing Fact Sheet"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/about-cancer/causes-prevention/genetics/genetic-testing-fact-sheet"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nci-cancer
+    title: "What Is Cancer?"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/about-cancer/understanding/what-is-cancer"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: pcawg
+    title: "Pan-cancer analysis of whole genomes"
+    publisher: "Nature（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/32025007"
+    type: paper
+    lang: en
+    published: "2020-02-05"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: tcga
+    title: "The Cancer Genome Atlas Program (TCGA)"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/about-nci/organization/dcb/research-programs/past-programs/tcga"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: tempus-xt
+    title: "Tempus Receives FDA Approval for Tumor Only xT CDx"
+    publisher: "Tempus"
+    url: "https://investors.tempus.com/news/news-details/2026/Tempus-Receives-FDA-Approval-for-Tumor-Only-xT-CDx-Enabling-Migration-of-its-Entire-DNA-Solid-Tumor-Portfolio-05-29-2026/default.aspx"
+    type: press-release
+    lang: en
+    published: "2026-05-29"
+    accessed: "2026-12-25"
+  - key: signatures
+    title: "The repertoire of mutational signatures in human cancer"
+    publisher: "Nature（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/32025018"
+    type: paper
+    lang: en
+    published: "2020-02-05"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: aa-liver
+    title: "Aristolochic acids and their derivatives are widely implicated in liver cancers in Taiwan and throughout Asia"
+    publisher: "Science Translational Medicine（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/29046434"
+    type: paper
+    lang: en
+    published: "2017-10"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: tw-lung
+    title: "Proteogenomics of Non-smoking Lung Cancer in East Asia Delineates Molecular Signatures of Pathogenesis and Progression"
+    publisher: "Cell（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/32649875"
+    type: paper
+    lang: en
+    published: "2020-07"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: tracerx
+    title: "The evolution of lung cancer and impact of subclonal selection in TRACERx"
+    publisher: "Nature（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/37046096"
+    type: paper
+    lang: en
+    published: "2023-04-12"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: nci-biomarker
+    title: "Biomarker Testing for Cancer Treatment"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/about-cancer/treatment/types/biomarker-testing-cancer-treatment"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nci-targeted
+    title: "Targeted Therapy to Treat Cancer"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: esophagus
+    title: "Somatic mutant clones colonize the human esophagus with age"
+    publisher: "Science（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/30337457"
+    type: paper
+    lang: en
+    published: "2018-10-18"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: pioneer
+    title: "A prospective, molecular epidemiology study of EGFR mutations in Asian patients with advanced non-small-cell lung cancer of adenocarcinoma histology (PIONEER)"
+    publisher: "Journal of Thoracic Oncology（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/24419411"
+    type: paper
+    lang: en
+    published: "2014-02"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: nci-kras
+    title: "Sotorasib is First KRAS Inhibitor Approved by FDA"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/news-events/cancer-currents-blog/2021/fda-sotorasib-lung-cancer-kras"
+    type: government
+    lang: en
+    published: "2021"
+    accessed: "2026-12-25"
+  - key: daraxonrasib
+    title: "FDA approves daraxonrasib for metastatic pancreatic adenocarcinoma"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma"
+    type: regulator
+    lang: en
+    published: "2026-08-26"
+    accessed: "2026-12-25"
+  - key: intismeran
+    title: "Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma"
+    publisher: "The New England Journal of Medicine（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/43013837"
+    type: paper
+    lang: en
+    published: "2026-11-11"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: intismeran-esmo
+    title: "Adjuvant Intismeran Autogene Plus Pembrolizumab Improves RFS and DMFS in Melanoma"
+    publisher: "OncLive"
+    url: "https://www.onclive.com/view/adjuvant-intismeran-autogene-plus-pembrolizumab-improves-rfs-and-dmfs-in-melanoma"
+    type: news
+    lang: en
+    published: "2026-10-24"
+    accessed: "2026-12-25"
+  - key: rome
+    title: "Genomically matched therapy in advanced solid tumors: the randomized phase 2 ROME trial"
+    publisher: "Nature Medicine（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/41023484"
+    type: paper
+    lang: en
+    published: "2025-09-29"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: pcawg-noncoding
+    title: "Analyses of non-coding somatic drivers in 2,658 cancer whole genomes"
+    publisher: "Nature（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/32025015"
+    type: paper
+    lang: en
+    published: "2020-02-05"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: nhi-ngs-2024
+    title: "健保5月1日起給付癌症精準醫療「實體癌/血癌次世代基因定序檢測(NGS)」2萬多名癌友受惠"
+    publisher: "衛生福利部"
+    url: "https://www.mohw.gov.tw/cp-6652-78416-1.html"
+    type: government
+    lang: zh-TW
+    published: "2024-04-19"
+    accessed: "2026-12-25"
+  - key: nhi-ngs-2026
+    title: "健保NGS資料收載機制銜接FHIR國際標準 精準醫療邁向數位新里程"
+    publisher: "衛生福利部中央健康保險署"
+    url: "https://mohw.gov.tw/cp-2704-86349-1.html"
+    type: government
+    lang: zh-TW
+    published: "2026-05-14"
+    accessed: "2026-12-25"
+  - key: cna-ngs
+    title: "健保NGS擴大適用癌別9月上路 擬再增液態切片"
+    publisher: "中央社"
+    url: "https://www.cna.com.tw/news/ahel/202609130190.aspx"
+    type: news
+    lang: zh-TW
+    published: "2026-09-13"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: gene-writer-2
+  checkedBy: gene-topic-checker-2
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源；補上試驗的病人條件、副作用與整體存活，標明 sotorasib 適用的突變和健保定額給付"
+---
+
+## 癌症是基因的病，但多半不是遺傳的
+
+癌症來自控制細胞生長的基因出了問題。這些改變可能是細胞分裂時抄錯字，可能是菸或紫外線造成的，也可能從父母遺傳而來。<Cite k="nci-genetics" />遺傳的只占少數，約 5% 到 10%。<Cite k="nci-testing" />
+
+會推動癌症的基因大致分三類：<Cite k="nci-cancer" />
+
+- **油門卡住**：原本負責讓細胞生長的基因變得太活躍，叫致癌基因。
+- **煞車失靈**：抑制細胞分裂的抑癌基因壞掉。
+- **維修站關門**：修補 <Term id="dna">DNA</Term> 的基因壞掉，後面的錯誤越積越多。
+
+一個腫瘤裡的突變很多，大部分沒有作用。真正推動癌症的叫「駕駛突變」，其他只是搭便車的乘客。2020 年一項國際研究讀完 2,658 個腫瘤的全部基因體，平均每個腫瘤有 4 到 5 個駕駛突變。約 5% 一個也找不到，表示清單還不完整。<Cite k="pcawg" />
+
+## 怎麼讀一個腫瘤
+
+<FlowSteps title="從檢體到報告" steps={[{ title: "取樣", detail: "同一個人的腫瘤和正常組織" }, { title: "定序", detail: "兩份 DNA 都讀出來" }, { title: "相減", detail: "留下腫瘤才有的改變" }, { title: "判讀", detail: "分辨駕駛和乘客" }, { title: "對照", detail: "有沒有對應的藥或試驗" }]} />
+
+美國的 TCGA 計畫從 2006 年開始，把 33 種癌症的腫瘤和正常樣本放在一起比，資料開放全世界使用。<Cite k="tcga" />現在醫院用的<Term id="ngs">次世代定序</Term>套組是它的縮小版，只讀和用藥有關的基因。台灣健保把 100 個基因以下的叫小套組，超過的叫大套組；<Cite k="nhi-ngs-2024" />美國 Tempus 的一種檢測讀 648 個。<Cite k="tempus-xt" />
+
+突變還能當偵探的線索。菸、紫外線和某些毒物，會在 DNA 上留下不同花樣的錯誤，叫突變特徵。2020 年的分析整理了 8,400 多萬個突變，光是單一字母的改變就分出 49 種花樣。<Cite k="signatures" />台灣有一個重要的例子：研究者讀了兩家醫院 98 個<ConditionLink id="liver-cancer">肝癌</ConditionLink>，78% 帶有馬兜鈴酸的痕跡。這是某些中草藥裡的成分，會傷腎，也會致癌。<Cite k="aa-liver" />
+
+台灣也研究過不吸菸的人為什麼得肺癌。2020 年發表的早期肺腺癌資料顯示，年輕女性的突變常像是細胞裡一種酵素（APOBEC）造成的，年長女性則比較像受到環境致癌物影響。<Cite k="tw-lung" />
+
+## 腫瘤會一直變
+
+腫瘤不是一團一樣的細胞。TRACERx 計畫從 421 名<ConditionLink id="non-small-cell-lung-cancer">肺癌</ConditionLink>病人身上取了 1,644 塊檢體，發現同一個腫瘤的不同角落，突變會不一樣，有些分支長得特別快。這種情況和較早復發有關。<Cite k="tracerx" />所以一次切片只是某個時間、某個角落的快照。<Cite k="nci-biomarker" />標靶藥用一段時間後失效，也常是因為靶點自己變了，或細胞改走別條路。<Cite k="nci-targeted" />
+
+更讓人意外的是，正常組織也有這些突變。研究者檢查 9 名捐贈者的健康食道，中年以後，帶有癌症相關突變的細胞已經占了很大一片，其中帶有 <GeneLink id="tp53">TP53</GeneLink> 突變的細胞占 2% 到 37%。<Cite k="esophagus" />有突變，不等於有癌症。
+
+## 從突變到治療
+
+**標靶藥。** 亞洲的晚期肺腺癌病人，約一半（51.4%）有 <GeneLink id="egfr">EGFR</GeneLink> 突變，<Cite k="pioneer" />可以對應到 <DrugChip id="osimertinib" /> 這類藥。<GeneLink id="brca1">BRCA1</GeneLink>、<GeneLink id="brca2">BRCA2</GeneLink> 突變的<ConditionLink id="ovarian-cancer">卵巢癌</ConditionLink>，則有 <DrugChip id="olaparib" />。也有藥只看突變、不看長在哪裡，例如用於 <GeneLink id="ntrk1">NTRK</GeneLink> 基因融合實體腫瘤的 larotrectinib。這三種在台灣都有許可證。<Cite k="tfda" />
+
+**很難下手的靶點。** <GeneLink id="kras">KRAS</GeneLink> 突變幾十年前就知道了，直到 2021 年，美國才以加速核准通過第一個藥 <DrugChip id="sotorasib" />，用在帶有 G12C 這一種變化的肺癌。<Cite k="nci-kras" />它在台灣也有許可證。<Cite k="tfda" />2026 年 8 月，美國核准抑制整個 RAS 家族的 daraxonrasib，用在已經治療過，或不適合多種化療藥合併使用的轉移性<ConditionLink id="pancreatic-cancer">胰臟癌</ConditionLink>。試驗收了 500 名用過一種全身治療後惡化的病人，隨機分成兩組，用藥組的存活中位數是 13.2 個月，化療組 6.7 個月；仿單警告的副作用有皮膚和口腔的傷害、腹瀉、腸胃穿孔和肺部發炎。<Cite k="daraxonrasib" />daraxonrasib 在台灣還沒有核准。<Cite k="tfda" />
+
+**訂做的疫苗。** intismeran 先讀出病人腫瘤的突變，再用 <Term id="mrna">mRNA</Term> 教<Term id="immune-system">免疫系統</Term>認出它們。1,137 名手術後的高風險<ConditionLink id="melanoma">黑色素瘤</ConditionLink>病人，全部使用 <DrugChip id="pembrolizumab" />，再隨機加上 intismeran 或安慰劑。兩年後還活著而且沒有復發的比例是 82.2% 比 70.0%。<Cite k="intismeran" />發生嚴重副作用（第三級以上）的病人是 23.6% 比 20.3%；多出來的主要是發燒、打針處疼痛和類似流感的不適，大多輕微。整體存活還看不出差別，要繼續追蹤。<Cite k="intismeran-esmo" />它仍是試驗中的治療，台灣沒有核准。<Cite k="tfda" />
+
+## 不要把定序報告當成藥單
+
+讀得出突變，不代表一定有藥。NCI 提醒，檢測可能找不到能對應的標記；有對應的藥，也可能沒有效。<Cite k="nci-biomarker" />ROME 是二期試驗，把 400 名治療過一到兩次後惡化的晚期病人，隨機分成依基因選藥和標準治療。依基因選藥的一組，有 17.5% 的人腫瘤明顯縮小，另一組是 10%；病情沒有惡化的時間中位數是 3.5 個月，另一組 2.8 個月；嚴重副作用是 40% 比 52%。<Term id="overall-survival">整體存活</Term>差不多，不過中途換到另一種治療的比例高達 52%。<Cite k="rome" />好處是真的，但幅度有限。
+
+還有一大片看不清楚的地方。不製造<Term id="protein">蛋白質</Term>的 DNA 裡也有駕駛突變，只是比較少，研究者認為讀完更多腫瘤後還會找到新的。<Cite k="pcawg-noncoding" />
+
+台灣健保從 2024 年 5 月起給付癌症次世代定序，付固定金額，差價由病人負擔。<Cite k="nhi-ngs-2024" />到 2026 年 2 月有 5,700 人受惠，對應 27 種藥、10 種癌症。<Cite k="nhi-ngs-2026" />2026 年 9 月起，增加早期<ConditionLink id="breast-cancer">乳癌</ConditionLink>（荷爾蒙受體陽性、HER2 陰性）的 BRCA 檢測，晚期乳癌的 <GeneLink id="pik3ca">PIK3CA</GeneLink>、AKT1、<GeneLink id="pten">PTEN</GeneLink>，以及卵巢癌的 DNA 修補缺陷（HRD）檢測，預計約 5,100 人受惠。用抽血代替切片的<TopicLink id="liquid-biopsy">液態切片</TopicLink>還在研擬。<Cite k="cna-ngs" />

@@ -1,0 +1,378 @@
+---
+title: 分子遺傳學：從 DNA 到蛋白質
+titleEn: Molecular genetics
+part: field
+order: 2
+tagline: 基因怎麼被讀出來、什麼時候讀、讀錯會怎樣
+description: 細胞先把基因抄成 RNA，再照著 RNA 做蛋白質。這頁說明這三步怎麼進行、同一套基因為什麼能長出不同細胞、變異會在哪裡出錯，以及這些機制怎麼變成 2026 年在用的藥。
+keyFacts:
+  - label: 遺傳密碼的「三字詞」
+    value: 64 種
+    asOf: 2026-12
+    src: nhgri-codon
+    basis: official
+    note: 61 種代表胺基酸，3 種代表停止
+  - label: 會用不同剪法做出多種產物的人類基因
+    value: 92%–94%
+    asOf: 2008-11
+    src: splicing-2008
+    basis: study
+    note: 分析 15 種組織與細胞株
+  - label: 一個孩子新出現、父母都沒有的 DNA 變化
+    value: 98 到 206 處
+    asOf: 2025-04
+    src: dnm-2025
+    basis: study
+    note: 一個四代家族 28 人的估計
+  - label: Alnylam 研發、已獲美國核准的 RNA 干擾藥
+    value: 7 種
+    asOf: '2026-11-19'
+    src: alnylam-7
+    basis: company
+    note: 美國的核准；各藥在台灣的狀態不同
+milestones:
+  - year: '1957'
+    text: 克里克在演講中提出「中心法則」：資料一旦進了蛋白質，就出不來。
+    src:
+      - crick
+  - year: '1968'
+    text: 霍利、科拉納與尼倫伯格三人因解讀遺傳密碼，獲得諾貝爾獎。
+    src:
+      - nobel-1968
+  - year: '1970'
+    text: 發現反轉錄酶，證實資料也能從 RNA 回到 DNA。
+    src:
+      - crick
+  - year: '1977'
+    text: 羅伯茲（Richard Roberts）與夏普（Phillip Sharp）各自發現基因是斷開的，中間夾著不用的段落。
+    src:
+      - nobel-1993
+  - year: '1993'
+    text: 安布羅斯（Victor Ambros）與魯夫昆（Gary Ruvkun）在線蟲身上發現微型 RNA，2024 年獲得諾貝爾獎。
+    src:
+      - nobel-2024
+  - year: '1998'
+    text: 法厄（Andrew Fire）與梅洛（Craig Mello）發表 RNA 干擾：雙股 RNA 能讓特定基因安靜下來。
+    src:
+      - nobel-2006
+  - year: '2024'
+    text: 發現只做 RNA 的基因 RNU4-2 出錯，會造成一種神經發育疾病。
+    src:
+      - rnu4-2024
+  - year: 2026-01
+    text: AlphaGenome 發表，用 AI 預測一個字母的改變會怎麼影響基因開關。
+    src:
+      - alphagenome
+players:
+  - company: alnylam
+    name: 艾拉倫（Alnylam）
+    text: 專做 RNA 干擾藥，到 2026 年 11 月已有 7 種自家研發的藥獲美國核准。
+    src:
+      - alnylam-7
+  - name: Google DeepMind
+    text: 開發 AlphaGenome，預測 DNA 變異對基因調控的影響，開放非商業研究使用。
+    src:
+      - ag-blog
+  - name: GENCODE
+    text: 整理人類基因和各種轉錄版本，第 50 版收錄 278,455 種做蛋白質的 RNA。
+    src:
+      - gencode
+  - name: 英國 MRC 分子生物學實驗室
+    text: 2009 年諾貝爾化學獎三位得主之一拉馬克里希南（Venkatraman Ramakrishnan）得獎時任職於此，他研究核糖體的立體結構。
+    src:
+      - nobel-2009
+genes:
+  - smn1
+  - pcsk9
+  - cftr
+  - htt
+drugs:
+  - nusinersen
+  - inclisiran
+conditions:
+  - spinal-muscular-atrophy
+  - hyperlipidemia
+  - huntingtons-disease
+related:
+  - genetics-basics
+  - epigenetics
+  - mrna-technology
+  - sirna-aso
+  - functional-genomics
+  - ai-genomics
+plates:
+  - central-dogma
+  - mutation-types
+glossary:
+  - gene
+  - protein
+  - dna
+  - rna
+  - mrna
+  - mutation
+  - antisense-oligonucleotide
+sources:
+  - key: mlp-protein
+    title: How do genes direct the production of proteins?
+    publisher: MedlinePlus Genetics（美國國家醫學圖書館）
+    url: https://medlineplus.gov/genetics/understanding/howgeneswork/makingprotein/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: crick
+    title: 60 years ago, Francis Crick changed the logic of biology
+    publisher: PLoS Biology
+    url: https://europepmc.org/article/MED/28922352
+    type: paper
+    lang: en
+    published: '2017-09-18'
+    accessed: '2026-12-25'
+    note: 以 Europe PMC 官方 API 讀取全文。
+  - key: nhgri-intron
+    title: Intron（Talking Glossary）
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/genetics-glossary/Intron
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: splicing-2008
+    title: Alternative isoform regulation in human tissue transcriptomes
+    publisher: Nature
+    url: https://europepmc.org/article/MED/18978772
+    type: paper
+    lang: en
+    published: 2008-11
+    accessed: '2026-12-25'
+    note: 以 Europe PMC 官方 API 讀取摘要。
+  - key: gencode
+    title: Human Release Statistics（GENCODE 第 50 版）
+    publisher: GENCODE
+    url: https://www.gencodegenes.org/human/stats.html
+    type: dataset
+    lang: en
+    accessed: '2026-12-25'
+  - key: nhgri-codon
+    title: Codon（Talking Glossary）
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/genetics-glossary/Codon
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: ostax-code
+    title: Biology 2e：15.1 The Genetic Code
+    publisher: OpenStax
+    url: https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code
+    type: other
+    lang: en
+    accessed: '2026-12-25'
+  - key: nobel-2024
+    title: The Nobel Prize in Physiology or Medicine 2024：Press release
+    publisher: 諾貝爾獎官網
+    url: https://www.nobelprize.org/prizes/medicine/2024/press-release/
+    type: press-release
+    lang: en
+    published: '2024'
+    accessed: '2026-12-25'
+  - key: mlp-regulation
+    title: Can genes be turned on and off in cells?
+    publisher: MedlinePlus Genetics（美國國家醫學圖書館）
+    url: https://medlineplus.gov/genetics/understanding/howgeneswork/geneonoff/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nobel-2006
+    title: The Nobel Prize in Physiology or Medicine 2006：Press release
+    publisher: 諾貝爾獎官網
+    url: https://www.nobelprize.org/prizes/medicine/2006/press-release/
+    type: press-release
+    lang: en
+    published: '2006'
+    accessed: '2026-12-25'
+  - key: mlp-variants
+    title: What kinds of gene variants are possible?
+    publisher: MedlinePlus Genetics（美國國家醫學圖書館）
+    url: https://medlineplus.gov/genetics/understanding/mutationsanddisorders/possiblemutations/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: hd-1993
+    title: A novel gene containing a trinucleotide repeat that is expanded and unstable on Huntington’s disease chromosomes
+    publisher: Cell
+    url: https://europepmc.org/article/MED/8458085
+    type: paper
+    lang: en
+    published: 1993-03
+    accessed: '2026-12-25'
+    note: 以 Europe PMC 官方 API 讀取摘要。
+  - key: dnm-2025
+    title: Human de novo mutation rates from a four-generation pedigree reference
+    publisher: Nature
+    url: https://europepmc.org/article/MED/40269156
+    type: paper
+    lang: en
+    published: '2025-04-23'
+    accessed: '2026-12-25'
+    note: 以 Europe PMC 官方 API 讀取全文。
+  - key: mlp-neutral
+    title: Do all gene variants affect health and development?
+    publisher: MedlinePlus Genetics（美國國家醫學圖書館）
+    url: https://medlineplus.gov/genetics/understanding/mutationsanddisorders/neutralmutations/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: rnu4-2024
+    title: De novo variants in the RNU4-2 snRNA cause a frequent neurodevelopmental syndrome
+    publisher: Nature
+    url: https://europepmc.org/article/MED/38991538
+    type: paper
+    lang: en
+    published: '2024-07-11'
+    accessed: '2026-12-25'
+    note: 以 Europe PMC 官方 API 讀取摘要。
+  - key: rnu4-2026
+    title: Biallelic variants in the noncoding RNA gene RNU4-2 cause a recessive neurodevelopmental syndrome with distinct white matter changes
+    publisher: Nature Genetics
+    url: https://europepmc.org/article/MED/41951959
+    type: paper
+    lang: en
+    published: '2026-04-08'
+    accessed: '2026-12-25'
+    note: 以 Europe PMC 官方 API 讀取摘要。
+  - key: label-spinraza
+    title: openFDA：Spinraza 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22SPINRAZA%22&limit=1
+    type: regulator
+    lang: en
+    published: '2026-03-31'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+    note: 用成分英文名查詢；日期為「發證日期」。
+  - key: label-leqvio
+    title: openFDA：Leqvio 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LEQVIO%22&limit=1
+    type: regulator
+    lang: en
+    published: '2026-08-19'
+    accessed: '2026-12-25'
+  - key: nobel-2009
+    title: The Nobel Prize in Chemistry 2009：Press release
+    publisher: 諾貝爾獎官網
+    url: https://www.nobelprize.org/prizes/chemistry/2009/press-release/
+    type: press-release
+    lang: en
+    published: '2009-10-07'
+    accessed: '2026-12-25'
+  - key: alphagenome
+    title: Advancing regulatory variant effect prediction with AlphaGenome
+    publisher: Nature
+    url: https://europepmc.org/article/MED/41606153
+    type: paper
+    lang: en
+    published: '2026-01-28'
+    accessed: '2026-12-25'
+    note: 以 Europe PMC 官方 API 讀取摘要。
+  - key: ag-atlas
+    title: 'AlphaGenome Atlas: in silico mutagenesis of the entire human genome（預印本，未經同儕審查）'
+    publisher: medRxiv／bioRxiv 預印本（Europe PMC）
+    url: https://europepmc.org/article/PPR/PPR1323306
+    type: paper
+    lang: en
+    published: '2026-09-20'
+    accessed: '2026-12-25'
+    note: 以 Europe PMC 官方 API 讀取摘要。
+  - key: ag-blog
+    title: 'AlphaGenome: AI for better understanding the genome'
+    publisher: Google DeepMind
+    url: https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/
+    type: company-site
+    lang: en
+    accessed: '2026-12-25'
+  - key: alnylam-7
+    title: Alnylam Collaborator Regeneron Secures FDA Approval of Livsayis (cemdisiran), the Seventh FDA-Approved Therapeutic from Alnylam’s RNAi Platform
+    publisher: Alnylam
+    url: https://investors.alnylam.com/press-release/2026/alnylam-collaborator-regeneron-secures-fda-approval-of-livsayistm-cemdisiran-the-seventh-fda-approved-therapeutic-from-alnylam-s-rnai-platform-in-less-than-nine-years
+    type: press-release
+    lang: en
+    published: '2026-11-19'
+    accessed: '2026-12-25'
+  - key: nobel-1968
+    title: The Nobel Prize in Physiology or Medicine 1968
+    publisher: 諾貝爾獎官網
+    url: https://www.nobelprize.org/prizes/medicine/1968/summary/
+    type: other
+    lang: en
+    accessed: '2026-12-25'
+  - key: nobel-1993
+    title: The Nobel Prize in Physiology or Medicine 1993：Press release
+    publisher: 諾貝爾獎官網
+    url: https://www.nobelprize.org/prizes/medicine/1993/press-release/
+    type: press-release
+    lang: en
+    published: '1993'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: gene-writer-1
+  checkedBy: gene-topic-checker-1
+  checkedOn: '2026-12-25'
+  notes: 逐條核對 26 個來源與食藥署許可證檔；改正抗生素、拉馬克里希南與變異影響健康的說法，補上 inclisiran 在台灣的核准條件。
+---
+
+## 這門學問在問什麼
+
+DNA 只是存放資料的分子，真正在身體裡做事的，大多是蛋白質。分子遺傳學研究兩者中間的過程：細胞怎麼把<Term id="gene">基因</Term>讀出來，做成<Term id="protein">蛋白質</Term>；什麼時候讀、讀多少；讀錯了會怎樣。資料從 <Term id="dna">DNA</Term> 到 <Term id="rna">RNA</Term> 再到蛋白質，這個方向叫「中心法則」。<Cite k="mlp-protein" />
+
+這個詞是克里克（Francis Crick）在 1957 年的一場演講裡提出的，意思常被誤會。他說的是：資料一旦進了蛋白質，就不能再出來。他沒有說資料不能從 RNA 回到 DNA。1970 年，科學家發現反轉錄酶，它能照著 RNA 做出 DNA，這並不違反他的說法。<Cite k="crick" />
+
+## 三步做出一個蛋白質
+
+<FlowSteps title="從基因到蛋白質" steps={[{ title: "轉錄", detail: "在細胞核裡，把基因抄成 RNA" }, { title: "剪接", detail: "剪掉不用的段落，把其餘接起來" }, { title: "轉譯", detail: "核糖體三個字三個字讀，串起胺基酸" }]} caption="依 MedlinePlus Genetics 與 NHGRI 名詞解釋整理" />
+
+第一步是轉錄。細胞把基因的內容抄成<Term id="mrna">信使 RNA（mRNA）</Term>，再送出細胞核。抄一份帶走，DNA 原稿就能留在核裡。<Cite k="mlp-protein" />
+
+第二步是剪接。人類的基因大多斷成好幾段，要用的叫外顯子，中間夾著不用的內含子。剛抄好的 RNA 兩種都有，要先剪掉內含子，再把外顯子接起來。<Cite k="nhgri-intron" />同一份初稿可以有不同剪法，做出不同的蛋白質。2008 年一項研究分析 15 種人體組織與細胞株，發現 92% 到 94% 的基因會這樣做。<Cite k="splicing-2008" />所以人類雖然只有約 1.9 萬個做蛋白質的基因，目錄上做蛋白質的 RNA 卻有 27 萬多種。<Cite k="gencode" />
+
+第三步是轉譯。核糖體是細胞裡的組裝機，它沿著 mRNA 一次讀三個字母，每三個字母對應一個胺基酸，也就是蛋白質的零件。<Cite k="mlp-protein" />四種字母排成三個一組，共有 64 種，其中 61 種代表胺基酸，3 種代表停止。<Cite k="nhgri-codon" />
+
+這套密碼幾乎所有生物都通用。舉例來說，球蛋白是血紅素的一部分；把馬的球蛋白 mRNA 放進鬱金香的細胞，鬱金香也會做出馬的球蛋白。<Cite k="ostax-code" />把人的基因放進細菌或細胞裡做藥，靠的就是這一點，見<TopicLink id="recombinant-protein">重組蛋白與基因工程藥</TopicLink>。
+
+## 同一套基因，為什麼有不同的細胞
+
+肌肉細胞和神經細胞的基因一樣，差別在哪些基因被打開。<Cite k="nobel-2024" />每個細胞在任何時候都只打開一部分基因。打開或關上，最常發生在轉錄這一步：一類叫轉錄因子的蛋白質黏到基因附近的 DNA，讓抄寫變多或變少。<Cite k="mlp-regulation" />
+
+抄好的 RNA 還可以再管一次。1993 年，兩個團隊在線蟲身上發現一種很短的 RNA，它不做蛋白質，而是黏在別的 mRNA 上，擋住蛋白質的製造。這種「微型 RNA」起初被當成線蟲的怪癖，後來才知道多細胞生物都有，人類有超過一千種。<Cite k="nobel-2024" />1998 年發表的 RNA 干擾是另一條路：細胞遇到雙股 RNA，會把字母相符的 mRNA 切碎，那個基因就等於安靜下來。<Cite k="nobel-2006" />
+
+## 變異會在哪裡出錯
+
+- **換一個字母**：可能讓蛋白質換掉一個零件，也可能變成「停止」，讓蛋白質提早結束。<Cite k="mlp-variants" />因為好幾組字母代表同一個胺基酸，有時候換了也沒差。<Cite k="ostax-code" />
+- **多或少幾個字母**：如果不是三的倍數，後面的讀法會整串錯開，做出的蛋白質通常沒有用。<Cite k="mlp-variants" />
+- **重複太多次**：有些短句子本來就會連續重複，次數變多可能讓蛋白質不正常。<Cite k="mlp-variants" /><ConditionLink id="huntingtons-disease">亨丁頓舞蹈症</ConditionLink>就是 <GeneLink id="htt">HTT</GeneLink> 基因裡的 CAG 重複太長。<Cite k="hd-1993" />
+
+這些<Term id="mutation">變異</Term>不一定來自父母。2025 年一項研究用五種定序技術讀完一個四代家族，估計每個孩子身上有 98 到 206 處全新的變化，其中 75% 到 81% 來自父親那一邊。<Cite k="dnm-2025" />有新變化不等於會生病：會造成遺傳疾病的變異只占一小部分，大多數對健康沒有影響。<Cite k="mlp-neutral" />
+
+出錯的也可能是只做 RNA 的基因。2024 年發現，RNU4-2 基因裡一段 18 個字母的區域一旦改變，會打亂剪接，造成一種神經發育疾病，估計約占這類病人的 0.4%。<Cite k="rnu4-2024" />2026 年又發現，同一個基因的其他位置出錯，會造成另一種隱性遺傳的疾病。<Cite k="rnu4-2026" />過去的檢測多半只看做蛋白質的基因，所以容易漏掉它。<Cite k="rnu4-2024" />
+
+## 從機制變成藥
+
+知道每一步怎麼進行，就知道能在哪裡介入：
+
+- **改變剪接**：<DrugChip id="nusinersen" /> 是一小段<Term id="antisense-oligonucleotide">反義寡核苷酸</Term>，黏在 <GeneLink id="smn1">SMN1</GeneLink> 的孿生基因 SMN2 的 RNA 上，讓細胞留下原本常被剪掉的一段，做出完整的蛋白質。<Cite k="label-spinraza" />它用於<ConditionLink id="spinal-muscular-atrophy">脊髓性肌肉萎縮症</ConditionLink>，台灣在 2019 年 1 月核發許可證。<Cite k="tfda" />
+- **切碎 mRNA**：<DrugChip id="inclisiran" /> 利用 RNA 干擾，在肝細胞裡切碎 <GeneLink id="pcsk9">PCSK9</GeneLink> 的 mRNA，讓細胞從血液清掉更多低密度膽固醇。<Cite k="label-leqvio" />台灣在 2024 年 10 月核准，搭配飲食控制和其他降血脂藥，用於 12 歲以上的原發性高血脂症。<Cite k="tfda" />
+- **擋住細菌的核糖體**：細菌沒有核糖體就活不下去，今天很多抗生素就是靠擋住它來治療感染。2009 年的諾貝爾化學獎，頒給解出核糖體立體結構的三位科學家。<Cite k="nobel-2009" />
+
+## 還做不到的事
+
+最難的是看懂不做蛋白質的 DNA。很多基因的開關就藏在這裡，而且可能離基因很遠。<Cite k="ag-blog" />2026 年 1 月發表的 AI 模型 AlphaGenome，一次讀 100 萬個字母，預測改掉其中一個會有什麼影響。在 26 項評比裡，它有 25 項和現有最好的模型一樣好或更好。<Cite k="alphagenome" />同一團隊 9 月又放出預印本，把人類基因體每一個可能的單字母改變都算過一遍，這份結果還沒經過同儕審查。<Cite k="ag-atlas" />
+
+開發者自己列出的限制也很清楚：距離超過 10 萬個字母的開關仍然難以掌握；它不是設計來預測一個人的整套基因體，也沒有為此驗證過；預測結果只供研究，不能直接用在看診。<Cite k="ag-blog" />電腦的預測要拿到細胞或病人身上驗證，才算數。這部分的做法見<TopicLink id="functional-genomics">功能基因體學</TopicLink>。

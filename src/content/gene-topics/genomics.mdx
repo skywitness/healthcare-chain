@@ -1,0 +1,348 @@
+---
+title: 基因體學
+titleEn: Genomics
+part: field
+order: 4
+tagline: 不是一次看一個基因，而是一次讀完全部
+description: 基因體學研究一個生物的整套 DNA。這頁說明人類基因體怎麼從一份參考版本變成幾百份、定序一個人現在多少錢、台灣的大型計畫在做什麼，以及為什麼讀得出來不代表讀得懂。
+keyFacts:
+  - label: 人類基因體計畫
+    value: 1990 到 2003 年
+    asOf: 2003-04
+    src: nhgri-hgp
+    basis: official
+    note: 花費約 30 億美元，讀完 92%
+  - label: 定序一個人基因體的成本
+    value: 525 美元
+    asOf: 2022-05
+    src: nhgri-cost
+    basis: official
+    note: 2001 年 9 月約 9,526 萬美元；美國政府資助的中心，不含後續分析
+  - label: 廠商最新公布的定序耗材價格
+    value: 每人 60 美元
+    asOf: 2026-10
+    src: ultima
+    basis: media
+    note: Ultima Genomics，平均每個位置讀 30 次
+  - label: 英國生物資料庫完成全基因體定序的人數
+    value: 490,640 人
+    asOf: 2025-08
+    src: ukb-wgs
+    basis: study
+  - label: ClinVar 裡分類為「意義不明」的變異
+    value: 約 52%
+    asOf: '2026-12-25'
+    src: clinvar
+    basis: official
+    note: 4,721,551 筆中的 2,435,973 筆，本站計算比例
+milestones:
+  - year: '2003'
+    text: 人類基因體計畫完成，比原定的 2005 年早兩年。
+    src:
+      - nhgri-hgp
+  - year: '2022'
+    text: 端粒到端粒聯盟補齊缺口，發表 30.55 億對鹼基的完整序列。
+    src:
+      - t2t
+  - year: '2023'
+    text: 第一份「泛基因體」草稿，由 47 人的基因體組成。
+    src:
+      - pangenome-1
+  - year: 2025-05
+    text: 泛基因體第二版釋出，擴大到 232 人。
+    src:
+      - hprc2-release
+  - year: 2025-08
+    text: 英國生物資料庫發表 490,640 人的全基因體定序。
+    src:
+      - ukb-wgs
+  - year: 2025-10
+    text: 台灣精準醫療計畫發表 565,390 人的世代研究。
+    src:
+      - tpmi
+  - year: 2026-03
+    text: 用 9 兆個 DNA 字母訓練的 AI 模型 Evo 2 發表。
+    src:
+      - evo2
+  - year: 2026-06
+    text: 羅氏推出新型定序儀 AXELIOS 1，限研究使用。
+    src:
+      - roche-axelios
+players:
+  - company: illumina
+    name: 因美納（Illumina）
+    text: 做定序儀與基因晶片，公司說全球約有 21,000 台儀器在使用。
+    src:
+      - illumina
+  - company: roche
+    name: 羅氏
+    text: 2026 年 6 月以 AXELIOS 1 進入定序儀市場，目前不能用於診斷。
+    src:
+      - roche-axelios
+  - name: Ultima Genomics
+    text: 美國定序儀公司，2026 年 10 月公布每人 60 美元的耗材價格。
+    src:
+      - ultima
+  - name: PacBio 與 Oxford Nanopore
+    text: 兩家都做長片段定序，是人類泛基因體計畫的主要資料來源。
+    src:
+      - hprc2-release
+  - name: 中央研究院
+    text: 和 16 家醫學中心合作台灣精準醫療計畫（TPMI），已收 565,390 人。
+    src:
+      - tpmi
+  - name: 臺灣人體生物資料庫
+    text: 到 2026 年 9 月底有 203,147 人參與，並持續追蹤健康狀況。
+    src:
+      - twb
+  - company: genomics-bio
+    name: 基龍米克斯
+    text: 台灣的定序服務公司，有一代、二代和三代定序平台。
+    src:
+      - gbio
+genes:
+  - brca1
+conditions: []
+related:
+  - sanger-short-read
+  - long-read
+  - panel-exome-genome
+  - ai-genomics
+  - bioinformatics
+  - taiwan-genomics
+plates:
+  - chromosome-map
+glossary:
+  - gene
+  - dna
+  - sequencing
+sources:
+  - key: nhgri-hgp
+    title: Human Genome Project Fact Sheet
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: t2t
+    title: The complete sequence of a human genome
+    publisher: Science
+    url: https://europepmc.org/article/MED/35357919
+    type: paper
+    lang: en
+    published: '2022-03-31'
+    accessed: '2026-12-25'
+    note: 以 Europe PMC 官方 API 讀取摘要。
+  - key: nhgri-how
+    title: The Cost of Sequencing a Human Genome
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/about-genomics/fact-sheets/Sequencing-Human-Genome-cost
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: hprc2-paper
+    title: 'HPRC2: A human pangenome reference with near-complete coverage of common genetic variation（預印本，未經同儕審查）'
+    publisher: bioRxiv 預印本（Sciety）
+    url: https://sciety.org/articles/activity/10.64898/2026.07.21.739710
+    type: paper
+    lang: en
+    published: 2026-07
+    accessed: '2026-12-25'
+  - key: pangenome-1
+    title: A draft human pangenome reference
+    publisher: Nature
+    url: https://europepmc.org/article/MED/37165242
+    type: paper
+    lang: en
+    published: '2023-05-10'
+    accessed: '2026-12-25'
+    note: 以 Europe PMC 官方 API 讀取摘要。
+  - key: hprc2-release
+    title: Announcing the Human Pangenome Reference Consortium Data Release 2
+    publisher: Human Pangenome Reference Consortium
+    url: https://www.humanpangenome.org/hprc-data-release-2
+    type: association
+    lang: en
+    published: '2025-05-12'
+    accessed: '2026-12-25'
+  - key: nhgri-cost
+    title: 'DNA Sequencing Costs: Data（成本資料表，2022 年 5 月）'
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Costs-Data
+    type: government
+    lang: en
+    published: 2023-05
+    accessed: '2026-12-25'
+    note: 數字取自頁面上的試算表 Sequencing_Cost_Data_Table_May2022.xls。
+  - key: ultima
+    title: 'Whole Genome Sequencing Cost 2026: Ultima’s $60 Genome'
+    publisher: Lab Manager
+    url: https://www.labmanager.com/whole-genome-sequencing-cost-falls-with-solaris-2-0-max-36162
+    type: news
+    lang: en
+    published: '2026-10-22'
+    accessed: '2026-12-25'
+  - key: ukb-wgs
+    title: Whole-genome sequencing of 490,640 UK Biobank participants
+    publisher: Nature
+    url: https://europepmc.org/article/MED/40770095
+    type: paper
+    lang: en
+    published: '2025-08-06'
+    accessed: '2026-12-25'
+    note: 以 Europe PMC 官方 API 讀取摘要。
+  - key: allofus
+    title: Genomic data in the All of Us Research Program
+    publisher: Nature
+    url: https://europepmc.org/article/MED/38374255
+    type: paper
+    lang: en
+    published: '2024-02-19'
+    accessed: '2026-12-25'
+    note: 以 Europe PMC 官方 API 讀取摘要。
+  - key: tpmi
+    title: The Taiwan Precision Medicine Initiative provides a cohort for large-scale studies
+    publisher: Nature
+    url: https://europepmc.org/article/MED/41092961
+    type: paper
+    lang: en
+    published: '2025-10-15'
+    accessed: '2026-12-25'
+    note: 以 Europe PMC 官方 API 讀取全文。
+  - key: twb
+    title: 臺灣人體生物資料庫首頁（收案數統計至 2026 年 9 月 30 日）
+    publisher: 臺灣人體生物資料庫
+    url: https://www.twbiobank.org.tw/
+    type: dataset
+    lang: zh-TW
+    published: '2026-09-30'
+    accessed: '2026-12-25'
+  - key: tpmi-prs
+    title: Population-specific polygenic risk scores for people of Han Chinese ancestry
+    publisher: Nature
+    url: https://europepmc.org/article/MED/41094136
+    type: paper
+    lang: en
+    published: '2025-10-15'
+    accessed: '2026-12-25'
+    note: 以 Europe PMC 官方 API 讀取摘要。
+  - key: gel-pilot
+    title: '100,000 Genomes Pilot on Rare-Disease Diagnosis in Health Care: Preliminary Report'
+    publisher: New England Journal of Medicine
+    url: https://europepmc.org/article/MED/34758253
+    type: paper
+    lang: en
+    published: 2021-11
+    accessed: '2026-12-25'
+    note: 以 Europe PMC 官方 API 讀取摘要。
+  - key: mlp-results
+    title: What do the results of genetic tests mean?
+    publisher: MedlinePlus Genetics（美國國家醫學圖書館）
+    url: https://medlineplus.gov/genetics/understanding/testing/interpretingresults/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: clinvar
+    title: ClinVar 查詢：所有變異，以及分類為「意義不明」的變異
+    publisher: 美國國家生物技術資訊中心（NCBI）
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=clinvar&retmax=0&term=%22clinsig_vus%22%5BProperties%5D+AND+all%5Bsb%5D
+    type: dataset
+    lang: en
+    published: '2026-12-25'
+    accessed: '2026-12-25'
+    note: NCBI 官方 API（E-utilities）查詢筆數。總數把 term 換成 all[sb]，為 4,721,551 筆；分類為意義不明的為 2,435,973 筆。
+  - key: evo2
+    title: Genome modelling and design across all domains of life with Evo 2
+    publisher: Nature
+    url: https://europepmc.org/article/MED/41781614
+    type: paper
+    lang: en
+    published: '2026-03-04'
+    accessed: '2026-12-25'
+    note: 以 Europe PMC 官方 API 讀取摘要。
+  - key: ebp
+    title: 'The Earth BioGenome Project Phase II: illuminating the eukaryotic tree of life'
+    publisher: Frontiers in Science
+    url: https://europepmc.org/article/MED/41625519
+    type: paper
+    lang: en
+    published: 2025-09
+    accessed: '2026-12-25'
+    note: 以 Europe PMC 官方 API 讀取摘要。
+  - key: roche-axelios
+    title: Roche announces the launch of AXELIOS 1, a transformative next-generation sequencing platform
+    publisher: Roche
+    url: https://www.roche.com/media/releases/med-cor-2026-06-29
+    type: press-release
+    lang: en
+    published: '2026-06-29'
+    accessed: '2026-12-25'
+  - key: illumina
+    title: About Us
+    publisher: Illumina
+    url: https://www.illumina.com/company/about-us.html
+    type: company-site
+    lang: en
+    accessed: '2026-12-25'
+  - key: gbio
+    title: 首頁：定序服務
+    publisher: 基龍米克斯
+    url: https://www.genomics.com.tw/tw
+    type: company-site
+    lang: zh-TW
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: gene-writer-1
+  checkedBy: gene-topic-checker-1
+  checkedOn: '2026-12-25'
+  notes: 逐條核對 21 個來源，並用成本試算表與 ClinVar API 重算數字；改正英國先導計畫的人數說法（含家屬）與定序成本的範圍。
+---
+
+## 從一個基因到整套基因體
+
+傳統的遺傳學一次研究一個<Term id="gene">基因</Term>。基因體學換一個問法：把一個生物的整套 <Term id="dna">DNA</Term> 全部讀出來，再看哪些地方和疾病、藥效或演化有關。好處是不用先猜答案在哪裡，壞處是會讀到一大堆看不懂的東西。
+
+起點是人類基因體計畫，從 1990 年做到 2003 年，花費大約 30 億美元。2003 年公布的版本占整套基因體的 92%，還留下不到 400 個缺口。<Cite k="nhgri-hgp" />2022 年，另一個國際團隊把剩下的 8% 補齊，只差 Y 染色體。<Cite k="t2t" />
+
+## 一份參考版本不夠用
+
+讀新的基因體時，通常會拿一份「參考序列」來對照。<Cite k="nhgri-how" />問題是，單一份參考序列代表不了所有人。<Cite k="hprc2-paper" />別人有、它沒有的段落，對照時就會漏掉。
+
+解法是「泛基因體」：把很多人的基因體疊成一張有岔路的地圖。2023 年的第一版收 47 人，比舊的參考序列多出 1.19 億對鹼基。用它來分析，能找到的大段差異多了一倍。<Cite k="pangenome-1" />第二版在 2025 年 5 月釋出，收 232 人。<Cite k="hprc2-release" />2026 年的預印本說，這一版已涵蓋美國一個大型世代研究裡 99% 以上的常見變異，但論文還沒經過同儕審查。<Cite k="hprc2-paper" />
+
+## 讀一個人的基因體，要幾步、多少錢
+
+<FlowSteps title="全基因體定序" steps={[{ title: "取出 DNA", detail: "例如抽血" }, { title: "打碎", detail: "切成很多小段" }, { title: "讀取", detail: "儀器讀出每一段的字母順序" }, { title: "拼回去", detail: "用電腦和參考序列對照" }, { title: "找差異", detail: "列出和參考序列不同的地方" }, { title: "解讀", detail: "判斷哪些和健康有關" }]} caption="依 NHGRI 與 MedlinePlus Genetics 的說明整理" />
+
+DNA 沒辦法從頭到尾一次讀完，所以要先打碎。讀出來的小段常有幾十億個，再用電腦拼回去。<Cite k="nhgri-how" /><Term id="sequencing">定序</Term>的技術細節，見<TopicLink id="sanger-short-read">桑格與短片段定序</TopicLink>和<TopicLink id="long-read">長片段定序</TopicLink>。
+
+價格掉得很快。美國國家人類基因體研究所統計自己資助的中心，2001 年 9 月讀一個人要 9,526 萬美元，2022 年 5 月是 525 美元，這也是這份統計目前最後一筆。<Cite k="nhgri-cost" />2026 年 10 月，Ultima Genomics 說它的耗材價格已降到每人 60 美元。<Cite k="ultima" />
+
+這兩個數字都不是病人會付的價格。美國那份統計算的是把序列讀出來，不包括後面的拼接、找差異和解讀。<Cite k="nhgri-cost" />廠商說的則只是耗材。所以變便宜的是讀取，整份檢測還要加上分析和解讀的費用。
+
+## 幾十萬人的資料能看出什麼
+
+一個人的基因體很難單獨解讀，要和很多人比。所以各國都在建大型資料庫，把基因資料和健康紀錄連在一起。
+
+- **英國**：英國生物資料庫在 2025 年發表 490,640 人的全基因體定序，開放研究者使用。<Cite k="ukb-wgs" />
+- **美國**：「All of Us」計畫的目標是至少 100 萬人。2024 年公布其中 245,388 人的全基因體，找到超過 10 億個變異，其中超過 2.75 億個從來沒有人報告過。<Cite k="allofus" />
+- **台灣**：中央研究院和 16 家醫學中心合作的 TPMI，到 2023 年底收了 565,390 人，參加者同意研究者使用他們的電子病歷。它用的是基因晶片，只檢查事先選好的位置，不是讀完整套。<Cite k="tpmi" />另一個計畫「臺灣人體生物資料庫」到 2026 年 9 月底有 203,147 人參與。<Cite k="twb" />
+
+台灣自己做有實際理由。過去這類研究多半以歐洲血統的人為主，算出來的風險不一定適合別人。TPMI 用台灣的資料做出多種疾病的風險分數，再拿臺灣人體生物資料庫和英美資料庫裡的東亞裔驗證，結果一致。不過這些風險分數能解釋的有限：找到的基因風險，最多占整體健康差異的 10.3%。<Cite k="tpmi-prs" />
+
+## 讀得出來，不代表讀得懂
+
+全基因體定序最明確的用途，是替查不出原因的罕見疾病找答案。英國的先導計畫收了 2,183 個家庭、4,660 人，其中的病人都先做過一般檢查，仍找不到原因。定序後替 25% 的病人找到了；如果只看很可能由單一基因造成的疾病，比例是 35%。<Cite k="gel-pilot" />反過來說，多數病人還是沒有答案。
+
+原因之一是很多差異沒人知道有沒有害。這叫「意義不明的變異」：可能只是天生的不同，也可能致病，證據還不夠。這種結果不能確認、也不能排除疾病。<Cite k="mlp-results" />2026 年 12 月 25 日查詢公開資料庫 ClinVar，約 472 萬筆變異裡，約 244 萬筆屬於這一類，超過一半。<Cite k="clinvar" />
+
+新的工具是 AI。2026 年 3 月發表的 Evo 2，用各種生物的 9 兆個 DNA 字母訓練，能預測一個改變會不會造成影響，包括 <GeneLink id="brca1">BRCA1</GeneLink> 的變異。<Cite k="evo2" />這類預測目前是線索，還不能當診斷，見 <TopicLink id="ai-genomics">AI 與基因體</TopicLink>。
+
+## 下一步
+
+人類只是其中一種生物。「地球生物基因體計畫」想替所有已知的真核生物，也就是動物、植物、真菌等，各做一份高品質的基因體。到 2024 年底已公開 2,000 份；下一階段的目標是 4 年內完成 15 萬個物種，每個月要產出超過 3,000 份，成果可以用在保育、糧食和醫藥。<Cite k="ebp" />
+
+回到人身上，還沒解決的問題有三個：不做蛋白質的 DNA 怎麼解讀；各族群的資料怎麼補齊；這麼多人的基因資料，誰能用、怎麼保護。最後一題見<TopicLink id="genetic-privacy">基因隱私、保險與歧視</TopicLink>，台灣的情況見<TopicLink id="taiwan-genomics">台灣的基因研究與精準醫療</TopicLink>。

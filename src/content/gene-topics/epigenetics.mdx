@@ -1,0 +1,337 @@
+---
+title: 表觀遺傳學
+titleEn: Epigenetics
+part: field
+order: 7
+tagline: 不改 DNA 的字，只改哪些基因打開、哪些關上
+description: 同一套 DNA 為什麼能長出神經和肝臟？表觀遺傳學研究細胞怎麼替基因做記號。這一頁說明記號有哪些、怎麼讀出來、環境能不能留下痕跡，以及它在癌症檢測和用藥上的成果與失敗。
+keyFacts:
+  - { label: "人類基因體裡的調控區候選", value: "926,535 個", asOf: "2020-07-29", src: encode, note: "約占基因體的 7.9%", basis: study }
+  - { label: "同一種細胞的甲基化圖譜相似度", value: "超過 99.5%", asOf: "2023-01-04", src: atlas, note: "205 個健康組織樣本、39 種細胞", basis: study }
+  - { label: "吸菸者血液中改變的甲基化位置", value: "2,623 處", asOf: "2016-09-20", src: smoking, note: "15,907 人的彙整分析，和從不吸菸者相比", basis: study }
+  - { label: "NHS-Galleri 試驗的晚期癌症發生率比", value: "1.03", asOf: "2026-09-22", src: galleri, note: "142,250 人；1 代表兩組一樣，差異不顯著", basis: study }
+  - { label: "tazemetostat 組出現的新血癌", value: "5.7%", asOf: "2026-03-06", src: tazverik, note: "318 人中有 18 人，對照組 0 人；藥品因此下市", basis: official }
+milestones:
+  - { year: "1942", text: "生物學家沃丁頓（C. H. Waddington）提出「表觀基因型」一詞，指從基因到外表之間的整個發育過程。", src: [waddington] }
+  - { year: "1992", text: "亞硫酸氫鹽定序發表，能在單一 DNA 鏈上標出甲基化的位置。", src: [bisulfite] }
+  - { year: "2004", text: "美國核准 azacitidine，用於骨髓增生不良症候群（MDS）。它抑制替 DNA 加上甲基的酵素。", src: [aza-fda, pdq-mds] }
+  - { year: "2013", text: "用 353 個甲基化位置推估年齡的「表觀遺傳時鐘」發表。", src: [clock-2013] }
+  - { year: "2024", text: "美國核准抽血篩檢大腸癌的 Shield，它同時看突變和甲基化。", src: [shield] }
+  - { year: "2025", text: "美國核准 revumenib 與 ziftomenib，用於帶 NPM1 突變、復發或難治的急性骨髓性白血病。", src: [revumenib, ziftomenib] }
+  - { year: "2026", text: "tazemetostat 因為增加新的血癌而下市；抽血驗多種癌症的 NHS-Galleri 試驗沒有達到主要目標。", src: [tazverik, galleri] }
+players:
+  - { company: guardant-health, name: "Guardant Health", text: "做出 Shield，抽血看大腸癌的突變與甲基化訊號，2024 年取得美國核准。", src: [shield] }
+  - { name: "GRAIL", text: "Galleri 檢測的開發者，出資進行英國的 NHS-Galleri 試驗。", src: [galleri-asco] }
+  - { name: "Tune Therapeutics", text: "用表觀基因體編輯關掉 B 型肝炎病毒的基因，2026 年公布早期人體資料。", src: [tune401] }
+  - { name: "Epicrispr Biotechnologies", text: "在一種罕見肌肉失養症測試加上甲基化、關掉致病基因的療法，還在早期試驗。", src: [epi321] }
+  - { name: "日祥生命科學、酷氏基因", text: "台灣公司，各有一項基因甲基化檢測試劑取得食藥署醫療器材許可證。", src: [tfda-device] }
+genes: [ube3a, npm1, kmt2a]
+conditions: [glioblastoma, myelodysplastic-syndrome, acute-myeloid-leukemia, colorectal-cancer, cervical-cancer, breast-cancer]
+related: [epigenome-editing, molecular-genetics, functional-genomics, liquid-biopsy, developmental-genetics, cancer-genomics]
+plates: [epigenetics]
+glossary: [dna, protein, false-positive, enzyme, placebo, accelerated-approval, surrogate-endpoint]
+sources:
+  - key: nhgri-epi
+    title: "Epigenomics Fact Sheet"
+    publisher: "美國國家人類基因體研究所（NHGRI）"
+    url: "https://www.genome.gov/about-genomics/fact-sheets/Epigenomics-Fact-Sheet"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlp-epi
+    title: "What is epigenetics?"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/understanding/howgeneswork/epigenome/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlp-x
+    title: "X chromosome"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/chromosome/x/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlp-angelman
+    title: "Angelman syndrome"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/condition/angelman-syndrome/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: bisulfite
+    title: "A genomic sequencing protocol that yields a positive display of 5-methylcytosine residues in individual DNA strands"
+    publisher: "PNAS（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/1542678"
+    type: paper
+    lang: en
+    published: "1992-03"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: encode
+    title: "Expanded encyclopaedias of DNA elements in the human and mouse genomes"
+    publisher: "Nature（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/32728249"
+    type: paper
+    lang: en
+    published: "2020-07-29"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: atlas
+    title: "A DNA methylation atlas of normal human cell types"
+    publisher: "Nature（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/36599988"
+    type: paper
+    lang: en
+    published: "2023-01-04"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: smoking
+    title: "Epigenetic Signatures of Cigarette Smoking"
+    publisher: "Circulation: Cardiovascular Genetics（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/27651444"
+    type: paper
+    lang: en
+    published: "2016-09-20"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: hunger
+    title: "Persistent epigenetic differences associated with prenatal exposure to famine in humans"
+    publisher: "PNAS（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/18955703"
+    type: paper
+    lang: en
+    published: "2008-10-27"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: transgen
+    title: "A critical view on transgenerational epigenetic inheritance in humans"
+    publisher: "Nature Communications（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/30061690"
+    type: paper
+    lang: en
+    published: "2018-07-30"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: mgmt
+    title: "MGMT gene silencing and benefit from temozolomide in glioblastoma"
+    publisher: "The New England Journal of Medicine（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/15758010"
+    type: paper
+    lang: en
+    published: "2005-03"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: shield
+    title: "Shield – P230009"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/medical-devices/recently-approved-devices/shield-p230009"
+    type: regulator
+    lang: en
+    published: "2024-07-26"
+    accessed: "2026-12-25"
+  - key: tfda-device
+    title: "醫療器材許可證資料集（衛部醫器製字第 005348 號、第 006843 號）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.fda.gov.tw/data/opendata/export/68/csv"
+    type: dataset
+    lang: zh-TW
+    accessed: "2026-12-25"
+    note: "用許可證字號、品名與申請商查詢；沒有 Shield 或 Guardant 的許可證"
+  - key: pdq-mds
+    title: "Myelodysplastic Neoplasms Treatment (PDQ) – Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/myeloproliferative/hp/myelodysplastic-treatment-pdq"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: ace-2019
+    title: "Tucidinostat plus exemestane for postmenopausal patients with advanced, hormone receptor-positive breast cancer (ACE)"
+    publisher: "The Lancet Oncology（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/31036468"
+    type: paper
+    lang: en
+    published: "2019-04-27"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: ace-os
+    title: "Tucidinostat plus exemestane for postmenopausal patients with advanced, hormone receptor-positive breast cancer: a long-term safety and overall survival update"
+    publisher: "Translational Breast Cancer Research（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/38751475"
+    type: paper
+    lang: en
+    published: "2023-07-30"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: uniprot-kmt2a
+    title: "Q03164 · KMT2A_HUMAN（Histone-lysine N-methyltransferase 2A）"
+    publisher: "UniProt"
+    url: "https://www.uniprot.org/uniprotkb/Q03164/entry"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+    note: "透過官方 API rest.uniprot.org 讀取 Function 欄位"
+  - key: menin
+    title: "Post-Marketing Safety of the Menin Inhibitor Revumenib: A Bayesian Disproportionality Analysis of a National Database"
+    publisher: "Acta Haematologica（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/42814654"
+    type: paper
+    lang: en
+    published: "2026-09-30"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: revumenib
+    title: "FDA approves revumenib for relapsed or refractory acute myeloid leukemia with a susceptible NPM1 mutation"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-revumenib-relapsed-or-refractory-acute-myeloid-leukemia-susceptible-npm1-mutation"
+    type: regulator
+    lang: en
+    published: "2025-10-24"
+    accessed: "2026-12-25"
+  - key: ziftomenib
+    title: "FDA approves ziftomenib for relapsed or refractory acute myeloid leukemia with a NPM1 mutation"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-ziftomenib-relapsed-or-refractory-acute-myeloid-leukemia-npm1-mutation"
+    type: regulator
+    lang: en
+    published: "2025-11-13"
+    accessed: "2026-12-25"
+  - key: tazverik
+    title: "FDA Alerts Health Care Providers and Patients About Increased Risk of New Blood Cancers with Tazverik"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-alerts-health-care-providers-and-patients-about-increased-risk-new-blood-cancers-tazverik"
+    type: regulator
+    lang: en
+    published: "2026-03"
+    accessed: "2026-12-25"
+  - key: galleri-asco
+    title: "Multicancer Early Detection Screening Does Not Reduce Overall Late-Stage Cancer Diagnosis"
+    publisher: "The ASCO Post"
+    url: "https://ascopost.com/articles/2026/10-october/multicancer-early-detection-screening-does-not-reduce-overall-late-stage-cancer-diagnosis/"
+    type: news
+    lang: en
+    published: "2026-10"
+    accessed: "2026-12-25"
+  - key: galleri
+    title: "Effect of Screening with Multicancer Early-Detection Test on Late-Stage Cancer Diagnosis"
+    publisher: "The New England Journal of Medicine（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/42776074"
+    type: paper
+    lang: en
+    published: "2026-09-22"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: clock-2013
+    title: "DNA methylation age of human tissues and cell types"
+    publisher: "Genome Biology（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/24138928"
+    type: paper
+    lang: en
+    published: "2013"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: clock-review
+    title: "Concordance between changes in epigenetic clocks and changes in clinical outcomes in geroscience intervention trials: A systematic review"
+    publisher: "Experimental Gerontology（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/42926120"
+    type: paper
+    lang: en
+    published: "2026-10-24"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: tune401
+    title: "First Clinical Evidence of Gene Editing, Epigenetic Silencing of HBV cccDNA"
+    publisher: "AJMC"
+    url: "https://www.ajmc.com/view/first-clinical-evidence-of-gene-editing-epigenetic-silencing-of-hbv-cccdna"
+    type: news
+    lang: en
+    published: "2026-06-05"
+    accessed: "2026-12-25"
+  - key: waddington
+    title: "The epigenotype. 1942（重刊）"
+    publisher: "International Journal of Epidemiology（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/22186258"
+    type: paper
+    lang: en
+    published: "2011-12-20"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: aza-fda
+    title: "FDA drug approval summary: azacitidine (5-azacytidine, Vidaza) for injectable suspension"
+    publisher: "The Oncologist（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/15793220"
+    type: paper
+    lang: en
+    published: "2005-03"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: epi321
+    title: "Early trial results reported for epigenome editing therapy in rare muscular dystrophy"
+    publisher: "Progress Educational Trust（BioNews）"
+    url: "https://www.progress.org.uk/early-trial-results-reported-for-epigenome-editing-therapy-in-rare-muscular-dystrophy/"
+    type: news
+    lang: en
+    published: "2026-07-20"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: gene-writer-2
+  checkedBy: gene-topic-checker-1
+  checkedOn: "2026-12-25"
+  notes: "逐條核對 30 個來源與食藥署藥品、醫材許可證檔；補上 tucidinostat、menin 抑制劑與 Galleri 的條件，寫明 Shield 台灣未核准，統一 MDS 譯名，刪去無關的許可證字號。"
+---
+
+## 同一套 DNA，長出不同的細胞
+
+神經細胞和肝細胞長得完全不同，裡面的 <Term id="dna">DNA</Term> 卻幾乎是同一套。<Cite k="nhgri-epi" />差別在哪些基因打開、哪些關上。表觀遺傳學研究的就是這件事：細胞怎麼在不改變 DNA 序列的情況下，控制基因的活動。<Cite k="mlp-epi" />
+
+<Callout type="analogy" title="一本貼了便利貼的食譜">
+每個細胞都拿到同一本食譜。有些頁被夾子夾住，翻不開；有些頁貼了便利貼，一翻就到。食譜的字一個都沒有改，每個廚房做出來的菜卻不一樣。這些夾子和便利貼，就是表觀遺傳的記號。
+</Callout>
+
+## 細胞用什麼做記號
+
+最常見的記號有兩種。第一種是 DNA 甲基化，在 DNA 上接一個很小的化學基團（甲基）。基因被接上甲基，通常就會關掉，做不出<Term id="protein">蛋白質</Term>。<Cite k="mlp-epi" />第二種是組蛋白修飾。DNA 太長，要纏在組蛋白上才收得進細胞核，像線纏在線軸上。細胞在線軸上加各種標籤，別的蛋白質讀到標籤，就知道這一段要打開還是關上。<Cite k="nhgri-epi" />
+
+人體裡有兩個天生的例子。有兩條 X 染色體的人，胚胎早期就會在細胞裡隨機關掉其中一條（卵細胞除外），讓每個細胞只有一條能用。<Cite k="mlp-x" />另一個叫基因體印記：有些基因會記得自己來自爸爸還是媽媽。<GeneLink id="ube3a">UBE3A</GeneLink> 在腦和脊髓的神經細胞裡只用媽媽給的那一份，如果剛好是那一份壞了，爸爸給的又一直關著，孩子就會得到安格曼症候群。<Cite k="mlp-angelman" />
+
+## 怎麼把記號讀出來
+
+一般定序看不到甲基。1992 年發表的方法，先用亞硫酸氫鹽處理 DNA：沒有甲基的字母 C 會變掉，有甲基的 C 不變。處理完再定序，和原本的序列一比，就知道甲基在哪裡。<Cite k="bisulfite" />
+
+國際合作計畫 ENCODE 把這些記號整理成地圖，2020 年列出人類基因體裡 926,535 個可能的調控區。<Cite k="encode" />2023 年的另一份圖譜分析了 39 種健康細胞，發現同一種細胞在不同人身上的甲基化有 99.5% 以上相同。<Cite k="atlas" />這表示甲基化像細胞的身分證。血液裡飄著 DNA 碎片，研究者想靠甲基化推測碎片來自哪種細胞，用在<TopicLink id="liquid-biopsy">液態切片</TopicLink>。<Cite k="atlas" />
+
+## 環境會留下痕跡，但不一定傳給下一代
+
+吸菸、飲食和感染都可能改變這些記號。<Cite k="nhgri-epi" />一項彙整 15,907 人血液的研究，發現目前吸菸的人有 2,623 個位置的甲基化和從不吸菸的人不同，其中很多在戒菸多年後仍看得到。<Cite k="smoking" />1944 到 1945 年荷蘭發生飢荒，母親在受孕前後挨餓的人，六十年後 IGF2 基因的甲基化仍比沒有遇到飢荒的同性別手足低。<Cite k="hunger" />
+
+常聽到「阿公挨過的餓會寫進孫子的基因」，但證據還不夠。跨代傳遞在植物、線蟲和果蠅身上看得到，在人類身上還有爭議，因為家人也共用基因、環境和生活習慣，很難分開。<Cite k="transgen" />
+
+## 已經用在醫療上的
+
+**幫忙選藥。** <ConditionLink id="glioblastoma">膠質母細胞瘤</ConditionLink>有一個修補 DNA 的基因叫 MGMT。2005 年的研究在 206 個可判讀的腫瘤裡，發現 45% 的 MGMT 被甲基化關掉；這些病人在放射治療之外加上化療藥 temozolomide，活得比只做放射治療的人久；沒有關掉的病人，加不加差別很小，統計上不顯著。<Cite k="mgmt" />
+
+**幫忙找癌症。** 美國 2024 年核准的 Shield 抽血檢查大腸癌，同時看突變和甲基化。在 7,861 人的研究裡，它能找出 83% 的<ConditionLink id="colorectal-cancer">大腸癌</ConditionLink>；沒有嚴重病變的人，十個有一個會得到<Term id="false-positive">偽陽性</Term>，也就是驗出陽性但其實沒有。它不能取代診斷用的大腸鏡。<Cite k="shield" />台灣的醫療器材許可證資料裡沒有 Shield。台灣自己有一種 PAX1 甲基化試劑，2016 年取得許可證，用來輔助<ConditionLink id="cervical-cancer">子宮頸癌</ConditionLink>的抹片檢查，註明不能當第一線篩檢。這張許可證登載的有效期到 2026 年 10 月 24 日，查詢時還沒有看到展延。<Cite k="tfda-device" />
+
+**直接改記號的藥。** azacitidine 和 decitabine 會抑制替 DNA 加甲基的<Term id="enzyme">酵素</Term>，用在<ConditionLink id="myelodysplastic-syndrome">骨髓增生不良症候群</ConditionLink>。<Cite k="pdq-mds" />兩種在台灣都有許可證。<Cite k="tfda" />台灣 2023 年也核准了 tucidinostat，它作用在組蛋白的標籤。它和荷爾蒙藥 exemestane 一起，用在停經後、荷爾蒙受體陽性、HER2 陰性，而且荷爾蒙治療後又惡化的晚期<ConditionLink id="breast-cancer">乳癌</ConditionLink>。<Cite k="tfda" />365 人的三期試驗中，兩組都用 exemestane。病情沒有惡化的時間，用藥組的中位數是 7.4 個月，<Term id="placebo">安慰劑</Term>組 3.8 個月；但用藥組有 51% 的人出現嚴重的嗜中性白血球低下，安慰劑組是 2%。<Cite k="ace-2019" />後續追蹤，兩組的存活時間中位數都是 30.3 個月，沒有活得更久。<Cite k="ace-os" />
+
+**新的方向。** <GeneLink id="kmt2a">KMT2A</GeneLink> 是替組蛋白加標籤的酵素，<Cite k="uniprot-kmt2a" />新藥擋住它和另一個蛋白質 menin 結合。<Cite k="menin" />美國在 2025 年 10 月和 11 月先後核准 revumenib 和 ziftomenib，用在帶有 <GeneLink id="npm1">NPM1</GeneLink> 突變、復發或難治，而且沒有其他合適選擇的<ConditionLink id="acute-myeloid-leukemia">急性骨髓性白血病</ConditionLink>。<Cite k="revumenib" /><Cite k="ziftomenib" />台灣的許可證資料裡還沒有這兩種藥。<Cite k="tfda" />
+
+## 三個要小心的地方
+
+**改記號可能有代價。** tazemetostat 曾以<Term id="accelerated-approval">加速核准</Term>用在兩種癌症：上皮樣肉瘤和濾泡性淋巴瘤。到 2026 年 3 月，後續試驗的 318 名用藥者有 18 人得了新的血液腫瘤，多半是骨髓增生不良症候群和急性骨髓性白血病，對照組沒有人。藥廠決定把它從美國市場撤下。<Cite k="tazverik" />
+
+**看得到訊號，不等於救得了命。** 看甲基化的多癌檢測 Galleri，<Cite k="galleri-asco" />在英國做了 142,250 人的隨機試驗。它的目標是減少 12 種指定癌症拖到第三、四期才發現。三輪篩檢後，第三、四期沒有比較少。單看第四期少了約 14%，但統計上剛好在邊緣，還要繼續追蹤。<Cite k="galleri" />
+
+**「表觀遺傳年齡」還不能當成績單。** 甲基化能推估年齡，<Cite k="clock-2013" />有些抗老化研究就用它當成績單。2026 年一篇回顧看了 26 項研究，時鐘的變化和身體狀況的變化常常對不上，還不能當成驗證過的<Term id="surrogate-endpoint">替代指標</Term>。<Cite k="clock-review" />
+
+下一步是<TopicLink id="epigenome-editing">表觀基因體編輯</TopicLink>：不剪 DNA，只把一個基因的記號改掉。用在 B 型肝炎的 Tune-401，2026 年 6 月在會議上公布 21 名病人的資料：病毒指標下降，主要副作用是輸注反應，也有人肝指數暫時升高。<Cite k="tune401" />人數還很少，效果能維持多久、會不會改到別的基因，都要更大的試驗來回答。
