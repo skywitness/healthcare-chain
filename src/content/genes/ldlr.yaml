@@ -1,0 +1,157 @@
+symbol: LDLR
+nameEn: "low density lipoprotein receptor"
+nameZh: "低密度脂蛋白受體基因"
+aliases: ["LDLCQ2"]
+hgnc: "HGNC:6547"
+location: 19p13.2
+product: "LDL 受體，把壞膽固醇從血液撈進細胞"
+aminoAcids: 860
+group: metabolism
+oneLiner: "肝臟表面的撈網，把壞膽固醇從血液裡收回來"
+does:
+  text: "LDL 受體站在細胞表面，肝臟特別多。它抓住血液裡載著膽固醇的 LDL，整顆帶進細胞，卸下貨物，再回到表面撈下一趟。細胞缺膽固醇時會多做受體，夠了就少做。受體有多少，決定了膽固醇多快被清掉。"
+  src: [ml-ldlr, nobel1985]
+changes:
+  text: "已知超過 2,000 種變化：有的讓受體做不出來，有的抓不住 LDL，有的抓住了卻帶不進細胞。只要一份基因有問題，受體就少掉一半，膽固醇從小偏高，四、五十歲就可能有心臟病。兩份都有問題的人少見得多，膽固醇可達一般人的五倍，青少年時期就可能心肌梗塞。"
+  src: [ml-ldlr, nobel1985]
+conditions:
+  - condition: familial-hypercholesterolemia
+    name: 家族性高膽固醇血症（異合子型）
+    text: "估計每 200 到 250 人就有 1 人，LDLR 的變化是最常見的原因。父母一方有這個病，每個孩子都有一半的機會遺傳到。它在多數國家都診斷不足，很多人不知道自己有。"
+    src: [mlc-fh, gr-fh, tw-fh750]
+  - condition: familial-hypercholesterolemia
+    name: 同合子型家族性高膽固醇血症
+    text: "爸爸和媽媽都給了有問題的那一份。台灣的登錄系統確認了 63 位，平均 32.8 歲，將近三成已有動脈硬化性心血管疾病。整段外顯子缺失或重複、而且兩份都一樣的人，LDL 最高。"
+    src: [tw-hofh]
+  - condition: coronary-artery-disease
+    name: 冠狀動脈心臟病
+    text: "清不掉的膽固醇堆在心臟的血管壁上，年紀很輕就開始累積。及早找出有同樣變化的家人並治療，可以減少發病和死亡。"
+    src: [ml-ldlr, gr-fh]
+medicines:
+  - drug: atorvastatin
+    name: "statin 類藥物（如 atorvastatin）"
+    text: "讓肝臟少做膽固醇，肝細胞就會多放一些 LDL 受體出來撈，是家族性高膽固醇血症的基本用藥。常見關節痛和腹瀉，少數人肌肉受損。台灣已核准多種 statin。"
+    src: [label-lipitor, gr-fh, tfda]
+  - drug: evolocumab
+    name: "evolocumab（瑞百安，Repatha）"
+    text: "擋住會拆受體的 PCSK9，讓剩下的受體多撈幾趟。台灣核准用於 10 歲以上的異合子型，也核准用於同合子型，但受體完全沒有功能的人除外，因為沒有受體可以保護。"
+    src: [tfda, fh-genotype]
+  - name: "evinacumab（Evkeeza）"
+    text: "擋住另一個蛋白質 ANGPTL3，不靠 LDL 受體也能降膽固醇，專門給同合子型。歐盟可用於 6 個月大以上的孩子。台灣沒有許可證。"
+    src: [ema-evkeeza, fh-genotype, tfda]
+  - name: lomitapide（Juxtapid）
+    text: "讓肝臟和腸道少組裝載膽固醇的顆粒，同樣不需要受體。台灣一家醫院有 4 位同合子型病人用了十年以上，LDL 平均降 55.8%，這是回顧病歷的結果，沒有對照組；另有 1 人因肝指數上升提早停用。台灣目前沒有有效許可證。"
+    src: [tw-lomitapide, fh-genotype, tfda]
+testing:
+  text: "LDL 高得不尋常、肌腱長出黃色瘤，或家人很早就有心臟病時會考慮驗，通常一次看 LDLR、APOB、PCSK9。台灣的經驗裡，約四成臨床上很像的人找不到變化，所以驗不到不能排除。結果主要用來確認診斷和找出家人；只有同合子型，受體還剩多少功能會影響選藥。"
+  src: [gr-fh, tw-fh750, fh-genotype]
+taiwan:
+  text: "台灣登錄的 750 位臨床診斷病人中，445 位找到變化，其中 395 位在 LDLR，最常見的是 C329Y 和 H583Y。這個登錄系統到 2025 年累計篩檢了 1,479 人。健保給付 evolocumab 治療同合子型，要先用過 statin 加 ezetimibe 仍不夠，並經過事前審查。"
+  src: [tw-fh750, tw-hofh, nhi-pcsk9]
+story:
+  text: "1973 年，布朗（Michael Brown）和戈爾茨坦（Joseph Goldstein）培養了兩組纖維母細胞（結締組織裡的細胞），一組來自健康的人，一組來自膽固醇極高的病人。加入 LDL 以後，健康的細胞會停止自己做膽固醇，病人的細胞卻毫無反應。原來最重的病人，細胞表面根本沒有東西接住 LDL。他們因此發現 LDL 受體，1985 年得到諾貝爾獎。"
+  src: [nobel1985]
+sources:
+  - key: ml-ldlr
+    title: "LDLR gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/ldlr/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nobel1985
+    title: "The Nobel Prize in Physiology or Medicine 1985: Press release"
+    publisher: "諾貝爾獎官網"
+    url: "https://www.nobelprize.org/prizes/medicine/1985/press-release/"
+    type: other
+    lang: en
+    published: "1985-10"
+    accessed: "2026-12-25"
+  - key: mlc-fh
+    title: "Familial hypercholesterolemia"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/condition/familial-hypercholesterolemia/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: gr-fh
+    title: "Familial Hypercholesterolemia（GeneReviews）"
+    publisher: "華盛頓大學 GeneReviews，美國國家醫學圖書館收錄"
+    url: "https://pubmed.ncbi.nlm.nih.gov/24404629/"
+    type: paper
+    lang: en
+    published: "2025-01-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 上的章節摘要；日期是章節最近的更新日。"
+  - key: tw-fh750
+    title: "Genetic Analysis in a Taiwanese Cohort of 750 Index Patients with Clinically Diagnosed Familial Hypercholesterolemia"
+    publisher: "Journal of Atherosclerosis and Thrombosis"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33994402/"
+    type: paper
+    lang: en
+    published: "2021-05-16"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-hofh
+    title: "A nationwide genetic and phenotypic spectrum of 63 probands of homozygous familial hypercholesterolemia in Taiwan"
+    publisher: "Journal of Clinical Lipidology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41688326/"
+    type: paper
+    lang: en
+    published: "2026-01-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: label-lipitor
+    title: "openFDA：Lipitor（atorvastatin） 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?limit=1&search=openfda.brand_name:%22LIPITOR%22"
+    type: regulator
+    lang: en
+    published: "2024-04-15"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到有效的一筆。"
+  - key: fh-genotype
+    title: "One-size-fits-all vs. genotype-guided LDL lowering in familial hypercholesterolaemia"
+    publisher: "Current Opinion in Lipidology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43170197/"
+    type: paper
+    lang: en
+    published: "2026-12-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ema-evkeeza
+    title: "Evkeeza | European Medicines Agency"
+    publisher: "歐洲藥品管理局（EMA）"
+    url: "https://www.ema.europa.eu/en/medicines/human/EPAR/evkeeza"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: tw-lomitapide
+    title: "Durable lipid-lowering beyond 10 years with lomitapide in homozygous familial hypercholesterolemia: A real-world experience in Taiwan"
+    publisher: "Journal of Clinical Lipidology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42716851/"
+    type: paper
+    lang: en
+    published: "2026-08-22"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhi-pcsk9
+    title: "藥品給付規定 2.6.4 PCSK9 血脂調節劑（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/2.6.4"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用逐字轉載的條文。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-15, checkedBy: gene-checker-f, checkedOn: "2026-12-25", notes: "逐句比對 MedlinePlus、諾貝爾獎官網、摘要、仿單、健保條文與許可證檔；「皮膚細胞」改成來源寫的纖維母細胞，lomitapide 補上沒有對照組。" }

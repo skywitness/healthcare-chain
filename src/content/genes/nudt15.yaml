@@ -1,0 +1,159 @@
+symbol: NUDT15
+nameEn: "nudix hydrolase 15"
+nameZh: "Nudix 水解酶 15 基因"
+aliases: ["MTH2", "FLJ10956"]
+hgnc: "HGNC:23063"
+location: 13q14.2
+product: "NUDT15，拆掉硫嘌呤活性成分的酵素"
+aminoAcids: 164
+group: drug-response
+oneLiner: "亞洲人用硫嘌呤類藥會不會傷骨髓，多半要看它"
+does:
+  text: "DNA 的原料受損或混進冒牌貨，抄寫時就會出錯。NUDT15 所屬的酵素家族，負責把這類分子拆掉。它最受注意的工作和藥有關：硫嘌呤類藥物在細胞裡會變成毒性最強的 TGTP，冒充原料鑽進 DNA；NUDT15 把 TGTP 拆成沒有毒性的形式。身體大多數組織都有這種酵素。"
+  src: [gene-nudt15, cpic-thiopurine]
+changes:
+  text: "研究最多的變異叫 R139C，又稱 *3：第 139 個胺基酸由精胺酸換成半胱胺酸，蛋白質變得不穩定，幾乎失去功能。藥的毒性成分越積越多，白血球就掉下來。帶一份的人風險升高，帶兩份的人最危險：一項白血病兒童的研究裡，他們只受得了標準量的 8%。不用這類藥時，目前沒有發現它和任何疾病有關。"
+  src: [cpic-thiopurine]
+conditions:
+  - condition: acute-lymphoblastic-leukemia
+    name: 急性淋巴性白血病
+    text: "馬偕、長庚等醫院 404 位病童的研究發現，受不了 mercaptopurine 主要和 NUDT15 有關。不同基因型的孩子按耐受度用藥，治療結果沒有明顯差別。"
+    src: [tw-all-2016]
+  - condition: crohns-disease
+    name: 克隆氏症
+    text: "NUDT15 就是在韓國 978 位克隆氏症病人裡找到的。帶有 R139C 的人，早期白血球過低的勝算是沒有帶的人的 35.6 倍。"
+    src: [yang-2014]
+  - condition: ulcerative-colitis
+    name: 潰瘍性結腸炎
+    text: "整理 20 項發炎性腸道疾病研究、共 5,232 人的分析估計，13% 的病人帶一份 R139C，2% 帶兩份；帶一份的人約五分之一在八週內白血球過低。"
+    src: [nudt15-ibd-meta]
+  - name: 其他自體免疫疾病
+    text: "台灣與中國多家醫院替 1,013 位病人先驗 R139C，帶有的人改用別的藥，azathioprine 造成的白血球過低從過去的 7.6% 降到 0.4%。對照的是歷史資料，不是隨機分組。"
+    src: [aza-screen-2022]
+medicines:
+  - name: "azathioprine、mercaptopurine"
+    text: "兩種藥在台灣都有核准，用於自體免疫疾病、腎臟移植或白血病。代謝很差的人，如果治的不是癌症，國際指引請醫師考慮換成別類的免疫抑制劑。"
+    src: [tfda, cpic-thiopurine]
+  - name: "NUDT15 抑制劑（TH1760、TH7755）"
+    text: "反過來利用它：故意擋住 NUDT15，讓硫嘌呤更容易留在細胞的 DNA 裡，加強殺傷力。目前還是實驗室裡的工具。"
+    src: [nudt15-inhibitor]
+testing:
+  text: "通常在開始用硫嘌呤前驗。中國兩家醫院的隨機試驗（NCT02929706）讓克隆氏症病人依基因決定用量，追蹤 36 週，白血球過低的比例是 23.7%，沒先驗的一組 32.4%，差距剛好達到統計門檻，療效相近。驗過不等於安全：台灣精準醫療計畫裡，基因正常的人用 azathioprine 也有 9.4% 白血球過低，用藥期間都要由醫師追蹤血球。"
+  src: [nudt15-rct-2021, tpmi-2025, cpic-thiopurine]
+taiwan:
+  text: "2026 年發表的台大醫院資料裡，3,562 人有 18.6% 是代謝中間型，0.9% 是代謝很差的一型，合計約五人就有一人；歐洲人約 0.8%。先驗能不能減少感染還沒有定論：台大 243 位白血病童的回顧研究，發燒合併白血球過低的次數有減少的趨勢，但先驗的只有 30 人，差距沒有達到統計意義。"
+  src: [wes-tw, tw-febrile-2026]
+story:
+  text: "醫師早就覺得奇怪：亞洲人很少帶有 TPMT 的弱版本，用硫嘌呤後白血球掉太低的卻比歐洲人多。2014 年，首爾峨山醫院等團隊用基因晶片比對 978 位韓國病人，不先猜是哪個基因，訊號最後落在 NUDT15。單看 R139C，就能認出 89.4% 的早期白血球過低病人，TPMT 的變異只能認出 12.1%。"
+  src: [yang-2014, cpic-thiopurine]
+sources:
+  - key: gene-nudt15
+    title: "NUDT15 nudix hydrolase 15（Gene ID 55270）"
+    publisher: "美國國家生物技術資訊中心（NCBI Gene）"
+    url: "https://www.ncbi.nlm.nih.gov/gene/55270"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+    note: "透過 NCBI 官方 API 讀取摘要。"
+  - key: cpic-thiopurine
+    title: "Clinical Pharmacogenetics Implementation Consortium (CPIC) Guideline for Thiopurine Dosing Based on TPMT and NUDT15 Genotypes: 2025 Update"
+    publisher: "Clinical Pharmacology and Therapeutics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41618934/"
+    type: paper
+    lang: en
+    published: "2026-01-31"
+    accessed: "2026-12-25"
+    note: "摘要讀自 PubMed，全文讀自 Europe PMC 官方 API。"
+  - key: tw-all-2016
+    title: "NUDT15 gene polymorphism related to mercaptopurine intolerance in Taiwan Chinese children with acute lymphoblastic leukemia"
+    publisher: "The Pharmacogenomics Journal"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26503813/"
+    type: paper
+    lang: en
+    published: "2015-10-27"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: yang-2014
+    title: "A common missense variant in NUDT15 confers susceptibility to thiopurine-induced leukopenia"
+    publisher: "Nature Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/25108385/"
+    type: paper
+    lang: en
+    published: "2014-08-10"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nudt15-ibd-meta
+    title: "Prevalence of NUDT15 Genetic Variants and Incidence of Thiopurine-induced Leukopenia in Inflammatory Bowel Disease: A Systematic Review and Meta-analysis"
+    publisher: "Journal of Crohn's and Colitis"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37346013/"
+    type: paper
+    lang: en
+    published: "2023-12-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: aza-screen-2022
+    title: "Implementation of NUDT15 Genotyping to Prevent Azathioprine-Induced Leukopenia for Patients With Autoimmune Disorders in Chinese Population"
+    publisher: "Clinical Pharmacology and Therapeutics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35869597/"
+    type: paper
+    lang: en
+    published: "2022-08-22"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到有效的許可證。"
+  - key: wes-tw
+    title: "Pharmacogenomic Calling From Whole-Exome Sequencing in the Taiwanese Population-A Real-World Experience"
+    publisher: "Molecular Genetics & Genomic Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41559003/"
+    type: paper
+    lang: en
+    published: "2026-01"
+    accessed: "2026-12-25"
+    note: "台大醫院 3,562 人的資料；摘要讀自 PubMed，全文讀自 Europe PMC 官方 API。"
+  - key: nudt15-inhibitor
+    title: "Crystal structures of NUDT15 variants enabled by a potent inhibitor reveal the structural basis for thiopurine sensitivity"
+    publisher: "Journal of Biological Chemistry"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33753169/"
+    type: paper
+    lang: en
+    published: "2021-03-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nudt15-rct-2021
+    title: "Randomised clinical trial: dose optimising strategy by NUDT15 genotyping reduces leucopenia during thiopurine treatment of Crohn's disease"
+    publisher: "Alimentary Pharmacology & Therapeutics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34563096/"
+    type: paper
+    lang: en
+    published: "2021-09-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tpmi-2025
+    title: "Clinical impact of pharmacogenetic risk variants in a large chinese cohort"
+    publisher: "Nature Communications"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40634300/"
+    type: paper
+    lang: en
+    published: "2025-07-09"
+    accessed: "2026-12-25"
+    note: "台灣精準醫療計畫的資料；摘要讀自 PubMed，全文讀自 Europe PMC 官方 API。"
+  - key: tw-febrile-2026
+    title: "Preemptive NUDT15 Genotyping and Its Impact on Febrile Neutropenia in Pediatric Patients With Acute Lymphoblastic Leukemia in Taiwan"
+    publisher: "Journal of Pediatric Hematology/Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41363841/"
+    type: paper
+    lang: en
+    published: "2025-12-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-18, checkedBy: gene-checker-h, checkedOn: "2026-12-25", notes: "逐句比對來源、指引與台灣研究全文；換藥建議改引指引並寫明由醫師考慮，隨機試驗補上差距僅剛達統計門檻，歐洲頻率改用原文數字。" }

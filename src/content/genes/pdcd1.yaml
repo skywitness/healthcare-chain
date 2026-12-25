@@ -1,0 +1,180 @@
+symbol: PDCD1
+nameEn: "programmed cell death 1"
+nameZh: "程式性死亡受體 1（PD-1）基因"
+aliases: ["PD-1", "PD1", "CD279"]
+hgnc: "HGNC:8760"
+location: 2q37.3
+product: "PD-1，T 細胞表面讓免疫反應減速的受體"
+aminoAcids: 288
+group: immune
+oneLiner: "免疫細胞上的煞車，防止攻擊過頭，癌細胞會來踩"
+does:
+  text: "T 細胞開始攻擊以後，表面會長出 PD-1。周圍的細胞如果拿出搭檔分子 PD-L1 碰它，T 細胞就會慢下來，少分裂、少放出發炎訊號。這個煞車讓免疫反應收得了尾，也保護正常組織不被誤傷。"
+  src: [ncbi-pdcd1, freeman-2000]
+changes:
+  text: "天生兩份 PD-1 都失去功能的人極少。文獻記載一對手足，先後出現第一型糖尿病等多種自體免疫問題，分別在 3 歲和 11 歲死於自體免疫造成的肺炎，其中一人還得過結核病，可見 PD-1 對抵抗結核菌也很重要。癌症則是另一回事：許多腫瘤細胞拿出 PD-L1，去踩 T 細胞上正常的煞車。"
+  src: [ogishi-2021, pdl1-def, davis-2019]
+conditions:
+  - condition: melanoma
+    name: "黑色素瘤"
+    text: "三期試驗 CheckMate 067 把沒治療過的晚期病人分成三組，追蹤至少 10 年。單用 PD-1 抗體 nivolumab 的存活中位數 36.9 個月，單用較早的 CTLA-4 抗體 19.9 個月，兩種合用 71.9 個月。"
+    src: [cm067-10y]
+  - condition: colorectal-cancer
+    name: "直腸癌（DNA 修復有缺陷的類型）"
+    text: "這類腫瘤對 PD-1 抗體特別敏感。2026 年公布的試驗裡，144 位局部晚期病人只用 dostarlimab，沒有對照組，68% 的人檢查不到腫瘤，而且維持至少一年；3% 出現較嚴重的免疫副作用。這是期中結果，台灣還沒有核准這個用途。"
+    src: [azur1, tfda]
+  - condition: non-small-cell-lung-cancer
+    name: "非小細胞肺癌"
+    text: "沒有 EGFR、ALK 等特定基因變化的晚期病人，PD-1 抗體是主要的第一線選擇之一，常和化療併用，台灣健保也有給付。"
+    src: [nhi-969]
+medicines:
+  - drug: pembrolizumab
+    name: "pembrolizumab"
+    text: "蓋住 PD-1 的抗體。305 位 PD-L1 高表現的晚期肺癌病人，第 6 個月沒有惡化的比例 62.1%，化療組 50.3%。放開煞車的代價是免疫系統可能回頭攻擊自己的器官，嚴重時會致命。台灣已核准，健保給付多種癌症。"
+    src: [kn024, nobel-2018, tfda, nhi-969]
+  - drug: nivolumab
+    name: "nivolumab"
+    text: "作用相同的另一種抗體，可以單獨用，也常和擋 CTLA-4 的 ipilimumab 合用。台灣已核准，健保 2026 年 12 月起把兩者合用擴大到肝癌、肺癌和部分大腸癌。"
+    src: [cm067-10y, tfda, nhi-969]
+  - name: "cemiplimab、tislelizumab、dostarlimab"
+    text: "台灣較晚核准的三種 PD-1 抗體，許可證上的用途包括皮膚鱗狀細胞癌、食道癌、肺癌和子宮內膜癌。三種都已列入健保給付規定。"
+    src: [tfda, nhi-969]
+  - drug: ivonescimab
+    name: "ivonescimab"
+    text: "同時抓住 PD-1 和血管生長因子 VEGF 的抗體，中國 2024 年起核准用於帶有 EGFR 突變的肺癌。美國 FDA 在 2026 年 11 月退回同類申請，因為整體存活沒有顯著改善，療效證據不足。台灣沒有許可證。"
+    src: [smmt-crl, tfda]
+testing:
+  text: "要不要用 PD-1 抗體，看的不是 PDCD1 基因，而是腫瘤：切片染色量 PD-L1，或查 DNA 修復有沒有缺陷。健保依癌別規定要達到的數值。這個指標不夠準：2019 年的分析回顧美國 45 次核准，只有 28.9% 的情況 PD-L1 能預測療效。"
+  src: [nhi-969, davis-2019]
+taiwan:
+  text: "健保 2019 年 4 月開始給付免疫檢查點抑制劑，並要求登錄療效。第一年 1,644 位用藥的晚期癌症病人，29.1% 腫瘤明顯縮小，沒有惡化的時間中位數 2.8 個月，效果因癌別差很多。到 2026 年 12 月，給付規定已涵蓋 16 種癌症，每 12 週至少評估一次，確認惡化就停止給付；2027 年 1 月還會有新版。"
+  src: [tw-ici, nhi-969]
+story:
+  text: "1992 年，京都大學本庶佑的團隊在找讓細胞自殺的基因，撈到一個細胞快死時才大量出現的新基因，取名 PD-1，意思是「程式性死亡」。名字留了下來，功能卻不是那回事：後來的實驗顯示，它是 T 細胞的煞車。2012 年的關鍵試驗證明，擋住它能讓幾種癌症縮小。2018 年，本庶佑和研究 CTLA-4 的 James Allison 一起得到諾貝爾獎。"
+  src: [honjo-1992, nobel-2018]
+molecule: pd1-pdl1
+sources:
+  - key: ncbi-pdcd1
+    title: "PDCD1 gene（NCBI Gene 摘要）"
+    publisher: "美國國家生物技術資訊中心（NCBI）"
+    url: "https://www.ncbi.nlm.nih.gov/gene/5133"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+    note: "用 NCBI 的 API 讀取這個基因的摘要。"
+  - key: freeman-2000
+    title: "Engagement of the PD-1 immunoinhibitory receptor by a novel B7 family member leads to negative regulation of lymphocyte activation"
+    publisher: "Journal of Experimental Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/11015443/"
+    type: paper
+    lang: en
+    published: "2000-10-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ogishi-2021
+    title: "Inherited PD-1 deficiency underlies tuberculosis and autoimmunity in a child"
+    publisher: "Nature Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34183838/"
+    type: paper
+    lang: en
+    published: "2021-06-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: pdl1-def
+    title: "Human inherited PD-L1 deficiency is clinically and immunologically less severe than PD-1 deficiency"
+    publisher: "Journal of Experimental Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38634869/"
+    type: paper
+    lang: en
+    published: "2024-04-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: davis-2019
+    title: "The role of PD-L1 expression as a predictive biomarker: an analysis of all US FDA approvals of immune checkpoint inhibitors"
+    publisher: "Journal for ImmunoTherapy of Cancer"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31655605/"
+    type: paper
+    lang: en
+    published: "2019-10-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: cm067-10y
+    title: "Final, 10-Year Outcomes with Nivolumab plus Ipilimumab in Advanced Melanoma"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39282897/"
+    type: paper
+    lang: en
+    published: "2024-09-15"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: azur1
+    title: "Clinical complete response with dostarlimab monotherapy in dMMR/MSI-H locally advanced rectal cancer: first results from the global AZUR-1 trial"
+    publisher: "Annals of Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42927858/"
+    type: paper
+    lang: en
+    published: "2026-10-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhi-969
+    title: "藥品給付規定 9.69 免疫檢查點抑制劑"
+    publisher: "衛生福利部中央健康保險署（成大醫院血液科網站逐字轉載）"
+    url: "https://nhi.hematology.tw/d/9.69"
+    type: regulator
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "健保署 2026-11-23 版；轉載網站逐字收錄健保署條文。"
+  - key: kn024
+    title: "KEYNOTE-024：pembrolizumab 三期試驗（NCT02142738）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT02142738"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: nobel-2018
+    title: "The Nobel Prize in Physiology or Medicine 2018：Press release"
+    publisher: "諾貝爾獎官網"
+    url: "https://www.nobelprize.org/prizes/medicine/2018/press-release/"
+    type: other
+    lang: en
+    published: "2018-10-01"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: smmt-crl
+    title: "Summit’s PD-1xVEGF rejected by FDA in lung cancer"
+    publisher: "BioSpace"
+    url: "https://www.biospace.com/drug-development/summits-pd-1xvegf-rejected-by-fda-in-lung-cancer"
+    type: news
+    lang: en
+    published: "2026-11-15"
+    accessed: "2026-12-25"
+  - key: tw-ici
+    title: "Real-world results of immune checkpoint inhibitors from the Taiwan National Health Insurance Registration System"
+    publisher: "European Review for Medical and Pharmacological Sciences"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34787857/"
+    type: paper
+    lang: en
+    published: "2021-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: honjo-1992
+    title: "Induced expression of PD-1, a novel member of the immunoglobulin gene superfamily, upon programmed cell death"
+    publisher: "The EMBO Journal"
+    url: "https://pubmed.ncbi.nlm.nih.gov/1396582/"
+    type: paper
+    lang: en
+    published: "1992-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-17, checkedBy: gene-checker-g, checkedOn: "2026-12-25", notes: "逐句比對來源、健保條文與許可證檔；直腸癌試驗標明期中結果且台灣未核准，ivonescimab 補上 EGFR 突變條件，健保評估方式照條文改寫。" }

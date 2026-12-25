@@ -1,0 +1,181 @@
+symbol: CD19
+nameEn: "CD19 molecule"
+nameZh: "B 細胞表面抗原 CD19 基因"
+aliases: ["CVID3"]
+hgnc: "HGNC:1633"
+location: 16p11.2
+product: "CD19，B 細胞表面幫忙放大訊號的蛋白質"
+aminoAcids: 556
+group: immune
+oneLiner: "B 細胞表面的訊號放大器，也是 CAR-T 瞄準的記號"
+does:
+  text: "B 細胞負責做抗體。它表面有感應器，碰到外來物就啟動。CD19 和幾個夥伴蛋白質站在感應器旁邊放大訊號，讓 B 細胞不必等到敵人很多才有反應。這個蛋白質只出現在 B 細胞上，從很早期就有，等 B 細胞變成專門分泌抗體的漿細胞才逐漸減少。"
+  src: [ncbi-cd19, cd19-2006]
+changes:
+  text: "兩份 CD19 都壞掉的人極少。他們血中的 B 細胞總數正常，卻很難啟動，抗體不足，容易反覆感染。醫師更常面對的是癌細胞的變化：白血病人接受瞄準 CD19 的 CAR-T（改造過的免疫細胞）以後復發，有些癌細胞的 CD19 基因已經突變，表面不再有這個記號，治療就找不到目標。"
+  src: [cd19-2006, orlando-2018]
+conditions:
+  - condition: acute-lymphoblastic-leukemia
+    name: "急性淋巴性白血病"
+    text: "從早期 B 細胞長出來的類型，癌細胞上也有 CD19，所以能用瞄準它的藥。藥物也會清掉正常的 B 細胞，病人的抗體因此變少。"
+    src: [ncbi-cd19, yescarta-label]
+  - condition: lupus
+    name: "紅斑性狼瘡"
+    text: "把病人的 B 細胞清空，可能讓免疫系統重新開始。2024 年發表的 15 位嚴重自體免疫病人裡，8 位是狼瘡，追蹤中位數 15 個月，狼瘡病人全部緩解，15 人都停掉免疫抑制藥。沒有對照組；多數人有輕度細胞激素釋放症候群。"
+    src: [muller-2024]
+  - condition: primary-immunodeficiency
+    name: "常見變異型免疫缺乏症第三型"
+    text: "2006 年首次在兩個家族的四個人身上找到原因，他們連打狂犬病疫苗後的抗體反應都很差。到 2018 年，CD19 和夥伴基因出問題的病人，文獻上總共只有 15 位。"
+    src: [cd19-2006, cd19-complex]
+medicines:
+  - drug: tisagenlecleucel
+    name: "tisagenlecleucel"
+    text: "抽出病人自己的 T 細胞，裝上能認 CD19 的受體再輸回。79 位兒童與年輕白血病人的試驗沒有對照組，82% 緩解，三年存活率 63%；一年後仍有 29% 的人出現較嚴重的不良事件。台灣 2021 年核准，健保從 2023 年 11 月起有條件給付。"
+    src: [eliana-3y, tfda, nhi-tisa]
+  - drug: axicabtagene-ciloleucel
+    name: "axicabtagene ciloleucel"
+    text: "用於大 B 細胞淋巴瘤。359 人的三期試驗，沒有惡化、換藥或死亡的時間，中位數是 8.3 個月，標準治療組是 2.0 個月；加框警語包括細胞激素釋放症候群和神經毒性，都可能致命。台灣 2026 年 4 月核准，健保 2026 年 10 月起有條件給付。"
+    src: [yescarta-label, tfda, nhi-axi]
+  - name: "blinatumomab"
+    text: "一頭抓 CD19、一頭抓 T 細胞的抗體。224 位化療後已驗不到殘留癌細胞的成人白血病人，加用它的三年存活率 85%，只用化療 68%；神經精神方面的副作用較多。台灣已核准。"
+    src: [e1910, tfda]
+  - name: "tafasitamab、loncastuximab tesirine、inebilizumab"
+    text: "三種抓住 CD19 的抗體類藥物。前兩種用於復發或難治的瀰漫性大 B 細胞淋巴瘤，第三種用於 AQP4 抗體陽性的泛視神經脊髓炎。台灣都有許可證。"
+    src: [tfda]
+  - name: "mivocabtagene autoleucel（miv-cel）"
+    text: "用於僵硬人症候群的 CD19 CAR-T。二期試驗 26 人，沒有對照組；美國預計 2027 年 6 月 15 日前決定是否核准。2026 年下半年，諾華、必治妥施貴寶和 Cabaletta 的同類自體免疫試驗都傳出病人死亡並暫停。台灣沒有許可證。"
+    src: [kyverna, cabaletta, tfda]
+testing:
+  text: "驗的是細胞表面的蛋白質，通常不是基因。健保規定，用這類 CAR-T 之前，得先證實癌細胞仍帶有 CD19。治療後復發時，這個記號還在不在，也會決定下一步能不能再用同一類藥。"
+  src: [nhi-tisa, nhi-axi, orlando-2018]
+taiwan:
+  text: "健保給付兩種 CD19 CAR-T，每人終身只能選一種、用一次。tisagenlecleucel 給付 25 歲以下、復發或難治的急性淋巴性白血病，以及兩線治療後的瀰漫性大 B 細胞淋巴瘤。axicabtagene ciloleucel 從 2026 年 10 月起給付第一線治療無效或一年內復發、而且能做自體幹細胞移植的大 B 細胞淋巴瘤。都要先通過專案審查。"
+  src: [nhi-tisa, nhi-axi]
+story:
+  text: "CAR-T 要先抽出病人的血，把一段新基因放進 T 細胞。2018 年的論文記錄了一次罕見的意外：製造過程混進一顆白血病細胞，新基因也跑了進去。這顆癌細胞表面長出能抓 CD19 的受體，剛好蓋住自己的 CD19，等於戴上隱形斗篷。輸注九個月後，病人復發，癌細胞正是這種樣子。這件事讓人看到，製程裡只要混進一顆癌細胞，結果就可能不同。"
+  src: [ruella-2018]
+sources:
+  - key: ncbi-cd19
+    title: "CD19 gene（NCBI Gene 摘要）"
+    publisher: "美國國家生物技術資訊中心（NCBI）"
+    url: "https://www.ncbi.nlm.nih.gov/gene/930"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+    note: "用 NCBI 的 API 讀取這個基因的摘要。"
+  - key: cd19-2006
+    title: "An antibody-deficiency syndrome due to mutations in the CD19 gene"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/16672701/"
+    type: paper
+    lang: en
+    published: "2006-05-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: orlando-2018
+    title: "Genetic mechanisms of target antigen loss in CAR19 therapy of acute lymphoblastic leukemia"
+    publisher: "Nature Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30275569/"
+    type: paper
+    lang: en
+    published: "2018-10-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: yescarta-label
+    title: "openFDA：YESCARTA（axicabtagene ciloleucel）美國仿單"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://api.fda.gov/drug/label.json?search=set_id:%229b70606e-b99c-4272-a0f1-b5523cce0c59%22&limit=1"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: muller-2024
+    title: "CD19 CAR T-Cell Therapy in Autoimmune Disease — A Case Series with Follow-up"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38381673/"
+    type: paper
+    lang: en
+    published: "2024-02-22"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: cd19-complex
+    title: "Deficiencies in the CD19 complex"
+    publisher: "Clinical Immunology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30075290/"
+    type: paper
+    lang: en
+    published: "2018-07-31"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: eliana-3y
+    title: "Three-Year Update of Tisagenlecleucel in Pediatric and Young Adult Patients With Relapsed/Refractory Acute Lymphoblastic Leukemia in the ELIANA Trial"
+    publisher: "Journal of Clinical Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36399695/"
+    type: paper
+    lang: en
+    published: "2022-11-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: nhi-tisa
+    title: "藥品給付規定 9.103 Tisagenlecleucel"
+    publisher: "衛生福利部中央健康保險署（成大醫院血液科網站逐字轉載）"
+    url: "https://nhi.hematology.tw/d/9.103"
+    type: regulator
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "健保署 2026-11-23 版；轉載網站逐字收錄健保署條文。"
+  - key: e1910
+    title: "Blinatumomab for MRD-Negative Acute Lymphoblastic Leukemia in Adults"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39047240/"
+    type: paper
+    lang: en
+    published: "2024-07-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: kyverna
+    title: "Kyverna Therapeutics Announces FDA Acceptance and Priority Review of BLA for Miv-cel in Stiff Person Syndrome"
+    publisher: "Kyverna Therapeutics（BioSpace 刊登）"
+    url: "https://www.biospace.com/press-releases/kyverna-therapeutics-announces-fda-acceptance-and-priority-review-of-bla-for-miv-cel-in-stiff-person-syndrome"
+    type: press-release
+    lang: en
+    published: "2026-12-15"
+    accessed: "2026-12-25"
+  - key: cabaletta
+    title: "Cabaletta crashes on report of patient death in CAR T cell autoimmune trial"
+    publisher: "BioSpace"
+    url: "https://www.biospace.com/drug-development/cabaletta-crashes-on-report-of-patient-death-in-car-t-cell-autoimmune-trial"
+    type: news
+    lang: en
+    published: "2026-12-14"
+    accessed: "2026-12-25"
+  - key: nhi-axi
+    title: "藥品給付規定 9.140 Axicabtagene ciloleucel"
+    publisher: "衛生福利部中央健康保險署（成大醫院血液科網站逐字轉載）"
+    url: "https://nhi.hematology.tw/d/9.140"
+    type: regulator
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "健保署 2026-11-23 版；轉載網站逐字收錄健保署條文。"
+  - key: ruella-2018
+    title: "Induction of resistance to chimeric antigen receptor T cell therapy by transduction of a single leukemic B cell"
+    publisher: "Nature Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30275568/"
+    type: paper
+    lang: en
+    published: "2018-10-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-17, checkedBy: gene-checker-g, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔與健保條文；健保給付補上移植條件與生效時間，抗體藥補上適應症條件。" }

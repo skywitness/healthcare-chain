@@ -1,0 +1,169 @@
+symbol: ADA
+nameEn: "adenosine deaminase"
+nameZh: "腺苷去胺酶基因"
+aliases: ["ADA1"]
+hgnc: "HGNC:186"
+location: 20q13.12
+product: "腺苷去胺酶，分解 DNA 廢料的酵素"
+aminoAcids: 363
+group: immune
+oneLiner: "替細胞清掉有毒的 DNA 廢料，免疫細胞最需要它"
+does:
+  text: "舊的 DNA 拆解時，會留下一種叫去氧腺苷的廢料，堆多了會毒死細胞。ADA 做出的酵素負責把它變成無害的物質。全身細胞都有這種酵素，但淋巴球最多，因為淋巴球對這種廢料特別敏感。"
+  src: [ml-ada]
+changes:
+  text: "兩份基因都壞掉，廢料就在體內堆積，淋巴球首先死光。病情看酵素剩多少：完全沒有活性的，出生不久就嚴重免疫不全；剩一點的，可能到童年甚至成年才發病；只是稍微偏低的人通常健康。這不只是免疫病，骨骼、肺和神經也可能受影響。"
+  src: [ml-ada, gr-ada]
+conditions:
+  - condition: primary-immunodeficiency
+    name: "ADA 缺乏症（ADA-SCID）"
+    text: "全球估計每 50 萬名新生兒 1 人，約占嚴重複合型免疫缺乏症的 15%。八成病人在嬰兒期發病，屬於嚴重型；沒有治療，很少活過一到兩歲。父母各帶一份時，每一胎有四分之一機率發病。"
+    src: [ml-ada-def, gr-ada]
+  - condition: tuberculosis
+    name: "結核性肋膜炎（檢驗指標）"
+    text: "這裡 ADA 不是病因，而是線索。結核菌侵犯肋膜時，積水裡的 ADA 酵素會升高。整理 174 篇研究，敏感度（有病的人驗得出來的比例）約 92%，特異度（沒病的人不會誤報的比例）約 90%，但這些研究都有很高的偏差風險。"
+    src: [ada-meta]
+medicines:
+  - name: "elapegademase（Revcovi）"
+    text: "直接補充酵素的針劑，常在確診後先用，替移植或基因治療爭取時間。上市後的登錄研究追蹤 32 人，沒有對照組；7 名新用藥的孩子最長 30 個月都沒有人死亡。不做移植或基因治療，就得一直補充。台灣沒有許可證。"
+    src: [revcovi, gr-ada, tfda]
+  - name: "慢病毒基因治療"
+    text: "把正常的 ADA 放進病人自己的造血幹細胞。美英兩國 62 人用過，沒有對照組，追蹤中位數 7.5 年全部存活，59 人不必再補充酵素、移植或重做基因治療，也沒有人得白血病。但它還沒有上市：2025 年 10 月，加州一家小公司募到資金準備申請核准；2026 年 12 月的美國核准清單上仍沒有它。"
+    src: [booth-2025, rarity, fda-cgt]
+  - name: "Strimvelis"
+    text: "歐盟核准的 ADA 基因治療，使用較早期的反轉錄病毒載體。2024 年的論文報告，一名用這類載體治療的病人在 4.7 年後得白血病，原因是載體剛好打開致癌基因；經化療和移植後緩解。台灣沒有許可證。"
+    src: [ema-strim, tall-2024, tfda]
+  - name: "造血幹細胞移植"
+    text: "用捐贈者的幹細胞重建免疫系統，和基因治療同樣有機會治好。新生兒篩檢及早發現，可以在感染以前就治療。"
+    src: [gr-ada]
+testing:
+  text: "確診看兩件事之一：紅血球裡的 ADA 酵素活性低於 1%，或兩份基因都有致病變化。新生兒的 TREC 篩檢抓得到嚴重型，但晚發型的 T 細胞還不夠少，常會漏掉；用質譜儀量廢料的篩檢可以補上。"
+  src: [gr-ada]
+taiwan:
+  text: "在台灣，ADA 比較常出現在另一種檢驗單上：肋膜積水。2011 年一項台灣研究比較 24 位結核和 42 位癌症病人，ADA 分辨兩者的敏感度 70.8%、特異度 95.2%，優點是便宜、很快有結果，但不如干擾素檢驗準。先天缺乏症則隨新生兒的嚴重複合型免疫缺乏症篩檢一起找。"
+  src: [tw-pleural, asia-scid]
+story:
+  text: "1990 年，美國研究者抽出兩名 ADA 缺乏症兒童的 T 細胞，用病毒放進正常基因，再輸回體內。治療兩年後停止，到第四年，血液裡仍找得到改造過的細胞。作者的結論很保守：基因治療可以當作其他治療以外的幫手，還有很多地方要改進。後來的團隊改從造血幹細胞下手，三十五年後，同一種病才交出 62 人全部存活的成績。"
+  src: [blaese-1995, booth-2025]
+sources:
+  - key: fda-cgt
+    title: "Approved Cellular and Gene Therapy Products"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products"
+    type: regulator
+    lang: en
+    published: "2026-12-22"
+    accessed: "2026-12-25"
+  - key: ml-ada
+    title: "ADA gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/ada/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: gr-ada
+    title: "Adenosine Deaminase Deficiency（GeneReviews）"
+    publisher: "華盛頓大學 GeneReviews，美國國家醫學圖書館收錄"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20301656/"
+    type: paper
+    lang: en
+    published: "2025-12-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 上的章節摘要；日期是章節最近的更新日。"
+  - key: ml-ada-def
+    title: "Adenosine deaminase deficiency"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/condition/adenosine-deaminase-deficiency/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ada-meta
+    title: "Adenosine deaminase for diagnosis of tuberculous pleural effusion: A systematic review and meta-analysis"
+    publisher: "PLoS One"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30913213/"
+    type: paper
+    lang: en
+    published: "2019-03-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: revcovi
+    title: "Multi-Year Registry Study of Elapegademase Treatment in Patients With ADA-SCID Requiring Enzyme Replacement Therapy"
+    publisher: "Journal of Clinical Immunology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40140214/"
+    type: paper
+    lang: en
+    published: "2025-03-27"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: booth-2025
+    title: "Long-Term Safety and Efficacy of Gene Therapy for Adenosine Deaminase Deficiency"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41092330/"
+    type: paper
+    lang: en
+    published: "2025-10-16"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: rarity
+    title: "Rarity PBC Raises $4.6 Million Seed Financing to Advance Gene Therapy for ADA-SCID"
+    publisher: "Rarity PBC（BioSpace 刊登）"
+    url: "https://www.biospace.com/press-releases/rarity-pbc-raises-4-6-million-seed-financing-to-advance-gene-therapy-for-ada-scid"
+    type: press-release
+    lang: en
+    published: "2025-10-30"
+    accessed: "2026-12-25"
+  - key: ema-strim
+    title: "Strimvelis（EPAR）"
+    publisher: "歐洲藥品管理局（EMA）"
+    url: "https://www.ema.europa.eu/en/medicines/human/EPAR/strimvelis"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: tall-2024
+    title: "A case of T-cell acute lymphoblastic leukemia in retroviral gene therapy for ADA-SCID"
+    publisher: "Nature Communications"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38688902/"
+    type: paper
+    lang: en
+    published: "2024-04-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-pleural
+    title: "Differential diagnosis of tuberculous and malignant pleurisy using pleural fluid adenosine deaminase and interferon gamma in Taiwan"
+    publisher: "Journal of Microbiology, Immunology and Infection"
+    url: "https://pubmed.ncbi.nlm.nih.gov/21439509/"
+    type: paper
+    lang: en
+    published: "2011-01-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: asia-scid
+    title: "The clinical and socioeconomic aspects of T-cell receptor excision circle based newborn screening for severe combined immunodeficiency in Southeast and East Asia"
+    publisher: "Frontiers in Immunology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40458401/"
+    type: paper
+    lang: en
+    published: "2025-05-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要與 Europe PMC 全文。"
+  - key: blaese-1995
+    title: "T lymphocyte-directed gene therapy for ADA- SCID: initial trial results after 4 years"
+    publisher: "Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/7570001/"
+    type: paper
+    lang: en
+    published: "1995-10-20"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-17, checkedBy: gene-checker-h, checkedOn: "2026-12-25", notes: "逐句比對來源與許可證檔；確診條件由「兩項都要」改為「任一項」，基因治療未上市改用 2026 年 12 月 FDA 清單確認，偏差風險與登錄研究的說法依摘要改正。" }

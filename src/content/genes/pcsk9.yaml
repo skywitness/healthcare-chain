@@ -1,0 +1,157 @@
+symbol: PCSK9
+nameEn: "proprotein convertase subtilisin/kexin type 9"
+nameZh: "前蛋白轉化酶枯草桿菌蛋白酶 9 型基因"
+aliases: ["NARC-1", "FH3", "HCHOLA3"]
+hgnc: "HGNC:20001"
+location: 1p32.3
+product: "PCSK9，讓 LDL 受體提早被分解的蛋白質"
+aminoAcids: 692
+group: metabolism
+oneLiner: "決定肝臟留下多少回收壞膽固醇的受體"
+does:
+  text: "肝細胞表面有一種受體，專門把 LDL（俗稱壞膽固醇）從血液裡撈走。PCSK9 會讓這些受體還沒回到表面就被分解。PCSK9 越多，受體越少，血液裡的 LDL 就越高，所以它像是調整膽固醇高低的一個旋鈕。"
+  src: [ml-pcsk9]
+changes:
+  text: "這個基因往兩個方向都會變。作用過強的變化少見，受體被拆得太快，造成家族性高膽固醇血症。作用變弱的變化比較常見，受體變多，LDL 從小就低。一項追蹤 15 年的研究裡，3,363 位黑人受試者有 2.6% 帶有這類變化，LDL 平均低 28%，冠心病風險少了 88%。"
+  src: [ml-pcsk9, cohen2006]
+conditions:
+  - condition: familial-hypercholesterolemia
+    name: 家族性高膽固醇血症
+    text: "PCSK9 作用過強是病因之一，但比 LDLR 和 APOB 少見得多。台灣登錄的 750 位臨床診斷病人做過檢測，沒有一位的原因是 PCSK9。"
+    src: [ml-pcsk9, tw-fh750]
+  - condition: coronary-artery-disease
+    name: 冠狀動脈心臟病
+    text: "天生 PCSK9 較弱的人，一輩子的 LDL 都偏低，冠心病也明顯較少。就算在膽固醇以外的心血管風險也很常見的族群，還是看得到這個差別。"
+    src: [cohen2006]
+medicines:
+  - drug: evolocumab
+    name: "evolocumab（瑞百安，Repatha）"
+    text: "抓住 PCSK9 的抗體針劑。27,564 位已有心血管疾病的人，追蹤中位數 26 個月，心血管事件 9.8%，安慰劑組 11.3%，死亡率沒有明顯差別；常見上呼吸道感染和注射部位反應。台灣已核准，健保有條件給付。"
+    src: [label-repatha, tfda, nhi-pcsk9]
+  - drug: inclisiran
+    name: "inclisiran（樂脂益，Leqvio）"
+    text: "用小片段 RNA 讓肝臟少做 PCSK9。藥廠 2026 年 11 月宣布，16,124 位有心血管疾病的人參加的試驗證明它能減少心血管事件，但減少多少、有哪些副作用都還沒公布，預計 2027 年發表。台灣已核准，2026 年 12 月起健保有條件給付。"
+    src: [orion4, tfda, nhi-pcsk9]
+  - name: "enlicitide（Lipfendra）"
+    text: "第一個吃的 PCSK9 藥。2,909 人的試驗，24 週時 LDL 比安慰劑多降 55.8 個百分點，副作用比例相近。美國 2026 年 7 月核准；它只證明能降 LDL，能不能減少心肌梗塞，要等另一項大型試驗。台灣尚未核准。"
+    src: [coralreef, enlicitide-review, tfda]
+  - name: VERVE-102（鹼基編輯）
+    text: "把編輯工具包在脂質奈米粒裡送進肝臟，希望一次就永久關掉 PCSK9。35 人的一期試驗沒有對照組，最高劑量組 LDL 平均降 62%，有輸注反應和短暫的肝指數上升。追蹤滿一年的只有 15 人，長期安全還不清楚。台灣未核准。"
+    src: [verve102, tfda]
+testing:
+  text: "懷疑是家族性高膽固醇血症時，PCSK9 會和 LDLR、APOB 一起驗，不過在台灣很少是它造成的。要不要用 PCSK9 藥物，看的是 LDL 數值、心血管病史和其他藥的效果，不是看這個基因有沒有變化。健保的條件也以發生過心血管事件、LDL 仍降不下來為主；只有很罕見的同合子型家族性高膽固醇血症，才會參考基因檢測結果。"
+  src: [tw-fh750, nhi-pcsk9]
+taiwan:
+  text: "台灣人也有天生作用較弱的版本。2025 年發表的研究，在台灣人體生物資料庫的 5,901 人裡找到 7 位帶有少見的 C378W，約 0.12%。排除一位有高血脂病史的人，其餘 6 位的 PCSK9 比別人低 56%，LDL 低 30%。人數很少，他們的心臟病是不是也比較少，還不能下結論。"
+  src: [tw-c378w]
+story:
+  text: "2003 年，研究者在膽固醇特別高的家族裡找到 PCSK9 的變化，這個剛被發現的蛋白質才和膽固醇連上關係。三年後，另一組人反過來問：如果它壞掉會怎樣？答案是 LDL 很低，冠心病很少。從「壞掉反而有好處」的人身上找靶點，後來成了開發新藥的一條路。抗體針、小片段 RNA、藥片和基因編輯，瞄準的都是同一個 PCSK9。"
+  src: [abifadel2003, cohen2006, enlicitide-review, verve102]
+sources:
+  - key: ml-pcsk9
+    title: "PCSK9 gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/pcsk9/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: cohen2006
+    title: "Sequence variations in PCSK9, low LDL, and protection against coronary heart disease"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/16554528/"
+    type: paper
+    lang: en
+    published: "2006-03-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-fh750
+    title: "Genetic Analysis in a Taiwanese Cohort of 750 Index Patients with Clinically Diagnosed Familial Hypercholesterolemia"
+    publisher: "Journal of Atherosclerosis and Thrombosis"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33994402/"
+    type: paper
+    lang: en
+    published: "2021-05-16"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: label-repatha
+    title: "Repatha 美國仿單（2026 年 10 月版）"
+    publisher: "美國 FDA"
+    url: "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/125522s047lbl.pdf"
+    type: regulator
+    lang: en
+    published: "2026-10-13"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到有效的一筆。"
+  - key: nhi-pcsk9
+    title: "藥品給付規定 2.6.4 PCSK9 血脂調節劑（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/2.6.4"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用逐字轉載的條文。"
+  - key: orion4
+    title: "Inclisiran Reduces Cardiovascular Events in ORION-4 Outcomes Trial"
+    publisher: "HCPLive"
+    url: "https://www.hcplive.com/view/inclisiran-reduces-cardiovascular-events-orion-4-outcomes-trial"
+    type: news
+    lang: en
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: coralreef
+    title: "A Placebo-Controlled Trial of the Oral PCSK9 Inhibitor Enlicitide（CORALreef Lipids）"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41879224/"
+    type: paper
+    lang: en
+    published: "2026-02-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: enlicitide-review
+    title: "Enlicitide: The first oral PCSK9 inhibitor approved for treatment of hypercholesterolemia"
+    publisher: "Drug Discoveries & Therapeutics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42604807/"
+    type: paper
+    lang: en
+    published: "2026-08-14"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: verve102
+    title: "In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42187087/"
+    type: paper
+    lang: en
+    published: "2026-05-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-c378w
+    title: "Effects of the PCSK9 C378W Mutation on PCSK9 Levels and Lipid Profiles in Taiwanese Individuals"
+    publisher: "Genes"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41010058/"
+    type: paper
+    lang: en
+    published: "2025-09-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: abifadel2003
+    title: "Mutations in PCSK9 cause autosomal dominant hypercholesterolemia"
+    publisher: "Nature Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/12730697/"
+    type: paper
+    lang: en
+    published: "2003-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-15, checkedBy: gene-checker-f, checkedOn: "2026-12-25", notes: "逐句比對摘要、美國仿單、健保條文與許可證檔；更正健保條件（同合子型要看基因檢測結果），刪掉摘要沒寫的高血壓與抽菸。" }

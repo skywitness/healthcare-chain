@@ -1,0 +1,161 @@
+symbol: CCR5
+nameEn: "C-C motif chemokine receptor 5"
+nameZh: "趨化因子受體 CCR5 基因"
+aliases: ["CKR5", "CD195"]
+hgnc: "HGNC:1606"
+location: 3p21.31
+product: "CCR5，免疫細胞感應召集訊號的受體"
+aminoAcids: 352
+group: immune
+oneLiner: "免疫細胞的導航天線，也是愛滋病毒最常走的門"
+does:
+  text: "身體某處發炎時，會放出稱為趨化因子的訊號，像沿路撒麵包屑。T 細胞和巨噬細胞靠 CCR5 這類天線感應訊號，走到需要它們的地方。愛滋病毒利用了它：病毒要同時抓住 CD4 和 CCR5，才能打開細胞的門。"
+  src: [ncbi-ccr5, berlin-2009]
+changes:
+  text: "最有名的變化叫 Δ32，基因少了 32 個字母，做出來的蛋白質殘缺，到不了細胞表面。兩份都是 Δ32 的人，幾乎不會從性行為感染最常見的愛滋病毒株，平常也看不出異狀。但它不是全無代價：這些人感染西尼羅病毒後，比較容易出現症狀。"
+  src: [liu-1996, wnv-2006]
+conditions:
+  - condition: hiv
+    name: "愛滋病毒感染"
+    text: "多次接觸病毒卻沒有感染的人裡，有些正是帶著兩份 Δ32。在部分族群，約 20% 的人帶有一份，他們仍可能感染。它也不是完全防護，有些病毒株改走另一扇叫 CXCR4 的門。"
+    src: [liu-1996, selzentry, gaebler-2026]
+  - name: "西尼羅病毒感染"
+    text: "一種可能造成致命腦炎的病毒。美國兩個州有症狀的白人病人裡，帶有兩份 Δ32 的占 4.2% 和 8.3%，白人捐血者只有 1.0%，表示 CCR5 平常在幫忙對抗它。"
+    src: [wnv-2006]
+medicines:
+  - name: "maraviroc（Celsentri）"
+    text: "塞進 CCR5、讓病毒抓不住的口服藥。1,049 位用過或已對三類藥物產生抗藥性的病人，48 週後血中病毒壓到測不到的比例 42% 到 47%，安慰劑組 16% 到 18%，各組不良事件的比例相近；美國仿單加框警告肝毒性。台灣核准給第一線藥物失敗或無法耐受、病毒又只走 CCR5 的成人。瑞士有團隊規劃了中風復健的二期試驗。"
+    src: [motivate, selzentry, master-2026, tfda]
+  - name: "改造過 CCR5 的 T 細胞"
+    text: "用基因剪刀破壞病人自己 T 細胞的 CCR5，再輸回體內。2014 年的試驗 12 人，沒有對照組，改造的細胞撐得比沒改造的久；一人發生嚴重的輸注反應。這種做法仍在早期研究。"
+    src: [zfn-2014]
+  - name: "編輯胚胎的 CCR5（不被接受）"
+    text: "2018 年，中國研究者賀建奎宣布他編輯過的嬰兒已經出生，目標就是 CCR5。這件事受到全球科學界譴責，2019 年底他被判三年徒刑，並罰款 300 萬人民幣。"
+    src: [bbc-2019]
+testing:
+  text: "用 maraviroc 以前，要先驗病人體內的病毒走哪一扇門；只要混有走 CXCR4 的病毒，就不建議用。這是驗病毒，不是驗人的基因。Δ32 的檢測則會用在替同時有血癌和愛滋病毒的病人，挑選造血幹細胞捐贈者。"
+  src: [selzentry, gaebler-2026]
+taiwan:
+  text: "1997 年發表的研究檢查台灣 342 人，包括感染者、性工作者和健康民眾，沒有找到任何一個 Δ32。同年另一項研究檢查全球 3,342 人，Δ32 主要出現在歐洲，中東和印度次大陸也有一些，其他地方只有零星發現。所以台灣人幾乎沒有這層天然的保護，防範感染要靠別的方法。"
+  src: [tw-ccr5, martinson-1997]
+story:
+  text: "2009 年，柏林的醫師報告一位同時有白血病和愛滋病毒的病人。他接受造血幹細胞移植，捐贈者剛好帶有兩份 Δ32，停藥 20 個月後病毒沒有回來。大家因此以為關鍵是 Δ32。2026 年《自然》的一篇論文改寫了這個想法：另一位病人的捐贈者只有一份 Δ32，CCR5 仍有功能，他停藥六年多，體內依然測不到病毒。"
+  src: [berlin-2009, gaebler-2026]
+sources:
+  - key: ncbi-ccr5
+    title: "CCR5 gene（NCBI Gene 摘要）"
+    publisher: "美國國家生物技術資訊中心（NCBI）"
+    url: "https://www.ncbi.nlm.nih.gov/gene/1234"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+    note: "用 NCBI 的 API 讀取這個基因的摘要。"
+  - key: berlin-2009
+    title: "Long-term control of HIV by CCR5 Delta32/Delta32 stem-cell transplantation"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/19213682/"
+    type: paper
+    lang: en
+    published: "2009-02-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: liu-1996
+    title: "Homozygous defect in HIV-1 coreceptor accounts for resistance of some multiply-exposed individuals to HIV-1 infection"
+    publisher: "Cell"
+    url: "https://pubmed.ncbi.nlm.nih.gov/8756719/"
+    type: paper
+    lang: en
+    published: "1996-08-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: wnv-2006
+    title: "CCR5 deficiency increases risk of symptomatic West Nile virus infection"
+    publisher: "Journal of Experimental Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/16418398/"
+    type: paper
+    lang: en
+    published: "2006-01-17"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: selzentry
+    title: "openFDA：SELZENTRY（maraviroc）美國仿單"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22SELZENTRY%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2023-11-10"
+    accessed: "2026-12-25"
+  - key: motivate
+    title: "Maraviroc for previously treated patients with R5 HIV-1 infection"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/18832244/"
+    type: paper
+    lang: en
+    published: "2008-10-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: master-2026
+    title: "Maraviroc for Stroke Recovery (MASTER): protocol for a phase 2 double-blind placebo-controlled randomised clinical trial"
+    publisher: "BMJ Open"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42082248/"
+    type: paper
+    lang: en
+    published: "2026-05-03"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: zfn-2014
+    title: "Gene editing of CCR5 in autologous CD4 T cells of persons infected with HIV"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/24597865/"
+    type: paper
+    lang: en
+    published: "2014-03-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: bbc-2019
+    title: "China jails 'gene-edited babies' scientist for three years"
+    publisher: "BBC News"
+    url: "https://www.bbc.com/news/world-asia-china-50944461"
+    type: news
+    lang: en
+    published: "2019-12-30"
+    accessed: "2026-12-25"
+  - key: gaebler-2026
+    title: "Sustained HIV-1 remission after heterozygous CCR5Δ32 stem cell transplantation"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41326734/"
+    type: paper
+    lang: en
+    published: "2025-12-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-ccr5
+    title: "Frequency of the CCR5 delta 32 mutant allele in HIV-1-positive patients, female sex workers, and a normal population in Taiwan"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/9444918/"
+    type: paper
+    lang: en
+    published: "1997-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: martinson-1997
+    title: "Global distribution of the CCR5 gene 32-basepair deletion"
+    publisher: "Nature Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/9140404/"
+    type: paper
+    lang: en
+    published: "1997-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-17, checkedBy: gene-checker-h, checkedOn: "2026-12-25", notes: "逐句比對來源與許可證檔；maraviroc 補上肝毒性警語與台灣適應症條件，中風試驗改成已公布計畫書，西尼羅病毒數字註明是有症狀的病人。" }

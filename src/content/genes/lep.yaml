@@ -1,0 +1,151 @@
+symbol: LEP
+nameEn: "leptin"
+nameZh: "瘦素基因"
+aliases: ["OB", "OBS"]
+hgnc: "HGNC:6553"
+location: 7q32.1
+product: "瘦素，脂肪細胞向大腦回報存量的荷爾蒙"
+aminoAcids: 167
+group: metabolism
+oneLiner: "脂肪細胞發給大腦的庫存報告"
+does:
+  text: "脂肪細胞存得越滿，放出的瘦素越多。瘦素隨著血液到大腦的下視丘，接上自己的受體，讓人比較有飽足感，也影響青春期和甲狀腺等荷爾蒙。近年的看法是，它更重要的作用在「變少」的時候：庫存見底，等於告訴身體正在挨餓。"
+  src: [ml-lep, farooqi2002, leptin30]
+changes:
+  text: "兩份基因都壞掉，身體做不出瘦素，大腦收不到「夠了」的訊號，孩子從很小就吃不飽、體重急速上升，青春期也不會正常來。更少見的情形是瘦素做得出來，抽血數值也高，卻沒有作用，甚至會擋住正常的瘦素。一般的肥胖剛好相反：瘦素很多，是身體對它反應變差。"
+  src: [ml-lep, lep-class, leptin30]
+conditions:
+  - name: 先天性瘦素缺乏症
+    text: "非常罕見。2024 年的整理收集到 148 位病人、28 種變化：128 人是缺少瘦素，12 人的瘦素沒有作用，7 人的瘦素會幫倒忙，還有 1 人無法歸類。"
+    src: [lep-class]
+  - condition: obesity
+    name: 一般肥胖
+    text: "絕大多數和 LEP 壞掉無關，血液裡的瘦素反而偏高，再補也沒有明顯效果，這叫瘦素阻抗。研究了三十年，確切的原因還沒弄清楚。"
+    src: [leptin30]
+  - name: 全身性脂肪失養症
+    text: "身體幾乎沒有脂肪組織，瘦素也跟著缺乏，血糖和三酸甘油酯會嚴重失控。病因不在 LEP，有天生的也有後天的，但補充瘦素有幫助。"
+    src: [cgl-20y, label-myalept]
+medicines:
+  - name: "metreleptin（Myalept）"
+    text: "人工瘦素。美國核准用於全身性脂肪失養症，先天性瘦素缺乏不在核准的用途裡，不過研究中三位先天缺乏的孩子用了最多四年，食慾和脂肪都明顯下降。美國仿單的加框警語是產生抗體和淋巴瘤風險。台灣沒有許可證。"
+    src: [label-myalept, farooqi2002, tfda]
+  - name: mibavademab
+    text: "試驗中的抗體，想幫 LEP 有變化的人控制體重。三期試驗 2026 年 2 月開始，在德國、西班牙和土耳其收人，兒童和成人都可以參加，但預計只有 4 人，可見這個病多罕見。台灣沒有核准。"
+    src: [ct-miba, tfda]
+testing:
+  text: "從很小就極度飢餓、體重急速上升的孩子，血液裡的瘦素通常測不到或很低，驗 LEP 可以確認。但數值正常或偏高，也不能完全排除，因為有些變化做出的瘦素測得到卻沒有作用。分清楚是哪一種很重要，瘦素會幫倒忙的孩子，治療方式要另外調整。"
+  src: [lep-class]
+taiwan:
+  text: "台灣的罕見疾病通報統計裡，沒有單獨列出先天性瘦素缺乏症。和瘦素關係最近的是先天性全身脂質營養不良症，截至 2026 年 10 月累計通報 34 人，其中 18 人已經過世。這群人也缺瘦素，但人工瘦素在台灣沒有許可證。"
+  src: [hpa-rare, tfda, cgl-20y]
+story:
+  text: "有一種實驗鼠天生胖得離譜，還會得糖尿病。1994 年研究者找到牠壞掉的基因，發現做出的蛋白質可能來自脂肪組織，負責調節身體要存多少脂肪。1997 年，兩位有血緣關係、極度肥胖的孩子也被找到同樣的缺陷。1999 年，127 名胖瘦不同的成人參加試驗，分別施打瘦素或安慰劑，看它能不能當減重藥；劑量越高，平均減得越多，但每個人差很多。後來確定，它對天生缺瘦素的人很有用，對一般肥胖則沒有。"
+  src: [zhang1994, montague1997, heymsfield1999, leptin30]
+sources:
+  - key: ml-lep
+    title: "LEP gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/lep/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: farooqi2002
+    title: "Beneficial effects of leptin on obesity, T cell hyporesponsiveness, and neuroendocrine/metabolic dysfunction of human congenital leptin deficiency"
+    publisher: "Journal of Clinical Investigation"
+    url: "https://pubmed.ncbi.nlm.nih.gov/12393845/"
+    type: paper
+    lang: en
+    published: "2002-10"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: leptin30
+    title: "Leptin: 30 Years Later"
+    publisher: "Annual Review of Physiology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41043250/"
+    type: paper
+    lang: en
+    published: "2025-10-03"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: lep-class
+    title: "Classification of Congenital Leptin Deficiency"
+    publisher: "The Journal of Clinical Endocrinology & Metabolism"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38470203/"
+    type: paper
+    lang: en
+    published: "2024-09-16"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: cgl-20y
+    title: "Case Report: Twenty years of metreleptin therapy in congenital generalized lipodystrophy type 1: the longest reported follow-up to date"
+    publisher: "Frontiers in Endocrinology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42222073/"
+    type: paper
+    lang: en
+    published: "2026-05-13"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: label-myalept
+    title: "openFDA：Myalept（metreleptin） 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?limit=1&search=openfda.brand_name:%22MYALEPT%22"
+    type: regulator
+    lang: en
+    published: "2024-03-25"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到有效的一筆。"
+  - key: ct-miba
+    title: "Mibavademab Treatment of Obesity Due to Leptin (LEP) Gene Mutations（NCT07220772）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07220772"
+    type: registry
+    lang: en
+    published: "2026-11-12"
+    accessed: "2026-12-25"
+  - key: hpa-rare
+    title: "115 年 10 月罕見疾病通報個案統計表"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531"
+    type: government
+    lang: zh-TW
+    published: "2026-11-26"
+    accessed: "2026-12-25"
+    note: "個案數累計到 2026 年 10 月 31 日，死亡數累計到 2026 年 6 月 30 日。"
+  - key: zhang1994
+    title: "Positional cloning of the mouse obese gene and its human homologue"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/7984236/"
+    type: paper
+    lang: en
+    published: "1994-12-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: montague1997
+    title: "Congenital leptin deficiency is associated with severe early-onset obesity in humans"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/9202122/"
+    type: paper
+    lang: en
+    published: "1997-06-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: heymsfield1999
+    title: "Recombinant leptin for weight loss in obese and lean adults: a randomized, controlled, dose-escalation trial"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/10546697/"
+    type: paper
+    lang: en
+    published: "1999-10-27"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-15, checkedBy: gene-checker-f, checkedOn: "2026-12-25", notes: "逐句比對摘要、美國仿單、試驗登記、國健署統計表 PDF 與許可證檔；1999 年試驗改寫為有安慰劑組且劑量越高減得越多，刪掉沒有來源的歐盟商品名。" }

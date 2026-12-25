@@ -1,0 +1,152 @@
+symbol: APOB
+nameEn: "apolipoprotein B"
+nameZh: "載脂蛋白 B 基因"
+aliases: ["ApoB-100"]
+hgnc: "HGNC:603"
+location: 2p24.1
+product: "載脂蛋白 B，載脂肪和膽固醇的顆粒骨架"
+aminoAcids: 4563
+group: metabolism
+oneLiner: "壞膽固醇顆粒的骨架，也是讓受體認得的把手"
+does:
+  text: "脂肪和膽固醇要包成顆粒，才能跟著血液走，APOB 就是顆粒的骨架。它有長短兩種：腸道做短的 B-48，把吃進來的脂肪送出去；肝臟做長的 B-100，組成 VLDL 和 LDL。長版多了一段把手，讓 LDL 受體抓得住。一顆 LDL 外面只有一個 B-100。"
+  src: [ml-apob, nobel1985]
+changes:
+  text: "變化會造成兩種相反的結果。B-100 的把手換掉一個胺基酸，受體抓不住，LDL 就留在血液裡，造成家族性高膽固醇血症。如果蛋白質做到一半就斷掉，顆粒組不起來，膽固醇反而很低，但脂肪和維生素 A、E 也吸收不好。斷得越早越嚴重，只短一點的人可能完全沒有感覺。"
+  src: [ml-apob, mlc-fhbl]
+conditions:
+  - condition: familial-hypercholesterolemia
+    name: 家族性高膽固醇血症
+    text: "台灣第二常見的致病基因，只輸給 LDLR。有些人同時帶有 LDLR 和 APOB 各一份變化，算是較重的類型，不過 LDL 仍比兩份 LDLR 都有變化的人低，黃色瘤也比較少。"
+    src: [tw-fh750, tw-hofh]
+  - name: 家族性低 β 脂蛋白血症
+    text: "約每 1,000 到 3,000 人有 1 人，膽固醇天生偏低。輕的沒有症狀，不過很多人會有脂肪肝；重的大便會帶油，缺維生素 A 和 E，孩子長不好。"
+    src: [mlc-fhbl]
+  - condition: fatty-liver-disease
+    name: 脂肪肝
+    text: "APOB 太短時，肝臟沒辦法把脂肪包好送出去，油就積在肝裡。這也解釋了為什麼擋住 APOB 製造的藥能降膽固醇，卻要小心肝臟。"
+    src: [mlc-fhbl, label-kynamro]
+medicines:
+  - name: "mipomersen（Kynamro）"
+    text: "直接讓肝臟少做 B-100 的反義核酸藥，美國 2013 年核准用於同合子型家族性高膽固醇血症。它會讓肝指數上升、肝臟積油，只能在管制計畫下使用，現在已經停止販售。台灣沒有許可證。"
+    src: [label-kynamro, fda-kynamro, tfda]
+  - name: "lomitapide（Juxtapid）"
+    text: "擋住負責組裝的 MTP 蛋白質，讓腸道和肝臟都少做帶 APOB 的顆粒。美國核准用於 2 歲以上的同合子型。29 位成人的試驗中，34% 肝指數升到正常上限三倍以上，所以有加框警語。台灣沒有有效許可證。"
+    src: [label-juxtapid, tfda]
+  - drug: evolocumab
+    name: "PCSK9 抗體（如 evolocumab）"
+    text: "它不改變 APOB，而是讓肝臟留下更多受體去撈。台灣核准用於 10 歲以上的異合子型家族性高膽固醇血症，沒有限定是 LDLR 還是 APOB 的變化。"
+    src: [tfda]
+testing:
+  text: "驗血中的 APOB 蛋白質，和驗 APOB 基因是兩件事。前者估算帶膽固醇的顆粒有多少，2026 年美國血脂指引比歐洲更看重它，和 LDL 數值搭配著看。後者用來找家族性高膽固醇血症的原因，通常和 LDLR、PCSK9 一起做。台灣 750 位病人先篩常見變化，沒找到的再做定序和大段缺失檢查，最後約六成找得到原因。"
+  src: [guideline-compare, tw-fh750]
+taiwan:
+  text: "台灣家族性高膽固醇血症最常見的單一變化就在這裡，叫 R3527W，在找得到變化的病人裡占 12.6%，超過 LDLR 上的任何一種。另一種 R3527Q，到 2021 年發表的研究才第一次在台灣測到。2006 到 2025 年的全國資料裡，還有人兩份 APOB 都有變化，屬於真正的同合子型。"
+  src: [tw-fh750, tw-hofh]
+story:
+  text: "1987 年，兩個團隊同時碰到一件怪事：腸道和肝臟讀同一個 APOB 基因，做出來的蛋白質卻一短一長。DNA 沒有差別，差在 RNA。腸道的細胞會把 RNA 上的一個字母從 C 改成 U，剛好變成「停止」的指令，蛋白質做到一半就收工。這是第一次看到細胞在特定組織裡改寫單一個 RNA 字母，讓一個基因做出兩種產品。"
+  src: [powell1987, chen1987]
+sources:
+  - key: ml-apob
+    title: "APOB gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/apob/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nobel1985
+    title: "The Nobel Prize in Physiology or Medicine 1985: Press release"
+    publisher: "諾貝爾獎官網"
+    url: "https://www.nobelprize.org/prizes/medicine/1985/press-release/"
+    type: other
+    lang: en
+    published: "1985-10"
+    accessed: "2026-12-25"
+  - key: mlc-fhbl
+    title: "Familial hypobetalipoproteinemia"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/condition/familial-hypobetalipoproteinemia/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: tw-fh750
+    title: "Genetic Analysis in a Taiwanese Cohort of 750 Index Patients with Clinically Diagnosed Familial Hypercholesterolemia"
+    publisher: "Journal of Atherosclerosis and Thrombosis"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33994402/"
+    type: paper
+    lang: en
+    published: "2021-05-16"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-hofh
+    title: "A nationwide genetic and phenotypic spectrum of 63 probands of homozygous familial hypercholesterolemia in Taiwan"
+    publisher: "Journal of Clinical Lipidology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41688326/"
+    type: paper
+    lang: en
+    published: "2026-01-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: label-kynamro
+    title: "Kynamro（mipomersen）美國仿單（2019 年 3 月版）"
+    publisher: "美國 FDA"
+    url: "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/203568s011lbl.pdf"
+    type: regulator
+    lang: en
+    published: "2019-03"
+    accessed: "2026-12-25"
+  - key: fda-kynamro
+    title: "openFDA：Kynamro 核准紀錄（NDA203568）"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA203568%22"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+    note: "2013-01-29 核准；販售狀態標示為 Discontinued。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到有效的一筆。"
+  - key: label-juxtapid
+    title: "openFDA：Juxtapid（lomitapide） 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?limit=1&search=openfda.brand_name:%22JUXTAPID%22"
+    type: regulator
+    lang: en
+    published: "2026-03-30"
+    accessed: "2026-12-25"
+  - key: guideline-compare
+    title: "Comparison of the 2025 ESC/EAS and 2026 ACC/AHA Guidelines for Dyslipidemia Management"
+    publisher: "European Journal of Preventive Cardiology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42579320/"
+    type: paper
+    lang: en
+    published: "2026-08-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: powell1987
+    title: "A novel form of tissue-specific RNA processing produces apolipoprotein-B48 in intestine"
+    publisher: "Cell"
+    url: "https://pubmed.ncbi.nlm.nih.gov/3621347/"
+    type: paper
+    lang: en
+    published: "1987-09-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: chen1987
+    title: "Apolipoprotein B-48 is the product of a messenger RNA with an organ-specific in-frame stop codon"
+    publisher: "Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/3659919/"
+    type: paper
+    lang: en
+    published: "1987-10-16"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-15, checkedBy: gene-checker-f, checkedOn: "2026-12-25", notes: "逐句比對 MedlinePlus、摘要、美國仿單、核准紀錄與許可證檔；補上 R3527W 比例的分母，其餘與來源相符。" }

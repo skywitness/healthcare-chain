@@ -1,0 +1,155 @@
+symbol: GLP1R
+nameEn: "glucagon like peptide 1 receptor"
+nameZh: "類升糖素胜肽-1 受體基因"
+aliases: ["GLP-1R"]
+hgnc: "HGNC:4324"
+location: 6p21.2
+product: "GLP-1 受體，接收腸道「有東西吃了」的訊號"
+aminoAcids: 463
+group: metabolism
+oneLiner: "接收腸道荷爾蒙 GLP-1，管血糖也管食慾"
+does:
+  text: "GLP-1 是人體自己做的荷爾蒙，GLP1R 做出的受體就是它的接收器。受體來回穿過細胞膜七次，在表面接住 GLP-1，整個縮進細胞裡，把訊號傳下去：血糖高的時候多放胰島素，食慾下降，胃排空變慢，也參與能量平衡。血糖不高時，它就不太催胰島素。"
+  src: [ncbi-glp1r, exendin-review]
+changes:
+  text: "這個基因很少出大問題。丹麥的研究定序 8,642 人，再看英國三十多萬人的資料，找不到兩份都壞掉的人；只壞一份的人，體重和第 2 型糖尿病風險跟別人差不多，血糖只略高一點。研究者推測，兩份都壞掉可能對人體傷害很大，所以才看不到。真正常見的是影響很小的變化，現在的興趣在於它們會不會改變藥效。"
+  src: [glp1r-lof, glp1r-nature]
+conditions:
+  - condition: type-2-diabetes
+    name: 第 2 型糖尿病
+    text: "GLP1R 的常見變化和發病風險有關。2026 年分析中國和日本最多 24.2 萬人，找到一個和較低血糖、較低糖尿病風險有關的變化，它和體重沒有關係。"
+    src: [glp1r-eastasia]
+  - condition: obesity
+    name: 肥胖
+    text: "罕見的失能變化，看不出和肥胖有明顯關聯，所以肥胖通常不是這個基因壞掉。它會出名，是因為減重針和減重藥正好都作用在這個受體上。"
+    src: [glp1r-lof, glp1r-nature]
+medicines:
+  - drug: semaglutide
+    name: "司美格魯肽（胰妥讚、週纖達、瑞倍適）"
+    text: "只接這一個受體。1,961 位肥胖或過重的成人用了 68 週，體重平均減少 15.6%，安慰劑組 2.8%；約 44% 的人噁心，安慰劑組 17%。台灣核准用於第 2 型糖尿病和體重控制，健保只給付第 2 型糖尿病。"
+    src: [ct-step1, tfda, nhi-glp1]
+  - drug: tirzepatide
+    name: tirzepatide（猛健樂）
+    text: "同時接 GLP-1 和 GIP 兩種受體。和司美格魯肽直接比較的 751 人試驗，72 週體重平均減少 20.2% 對 13.7%；兩組都約 44% 噁心，試驗由藥廠贊助，雙方都知道用哪種藥。台灣已核准，健保的給付規定沒有列入。"
+    src: [ct-surmount5, tfda, nhi-glp1]
+  - drug: orforglipron
+    name: "orforglipron（Foundayo）"
+    text: "口服藥，同樣啟動 GLP-1 受體。美國 2026 年核准用於肥胖或過重成人的體重控制，後來又加上第 2 型糖尿病；常見噁心、便秘、腹瀉和嘔吐。台灣沒有許可證。"
+    src: [label-foundayo, tfda]
+testing:
+  text: "目前還沒有「先驗 GLP1R 再決定用藥」這回事，研究倒是進展很快。2026 年 4 月，27,885 位使用者的分析發現，受體上的一種變化每多一份，平均多減 0.76 公斤，另有變化和噁心嘔吐有關。同年 11 月又發現，帶有罕見失能變化的人用司美格魯肽減得較少，用 tirzepatide 則接近一般人。"
+  src: [glp1r-nature, glp1r-rare]
+taiwan:
+  text: "作用在這個受體的藥，台灣核准了司美格魯肽、liraglutide、dulaglutide、lixisenatide 複方和 tirzepatide。健保只給付第 2 型糖尿病，原則上要先用過其他藥，糖化血色素仍高於 8.5%，發生過重大心血管事件的人另有條件；2027 年 1 月起，胰妥讚的門檻降到 8.0%。用來減重不給付。"
+  src: [tfda, nhi-glp1]
+story:
+  text: "1992 年，研究者從美國毒蜥（Gila monster）的毒液裡，分離出 39 個胺基酸的 exendin-4。隔年，另一組人找出人類的 GLP-1 受體，發現毒蜥的胜肽居然可以啟動它。人體自己的 GLP-1 很容易被一種叫 DPP-4 的酵素剪掉，毒蜥版在關鍵位置換了一個胺基酸，比較不怕剪。2005 年，它的人工合成版 exenatide 核准用於第 2 型糖尿病，證明這個受體可以當成藥物的靶點。"
+  src: [exendin-review, thorens1993]
+molecule: glp1-receptor
+sources:
+  - key: ncbi-glp1r
+    title: "GLP1R（Gene ID 2740）基因摘要"
+    publisher: "美國國家生物技術資訊中心（NCBI Gene）"
+    url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=2740&retmode=json"
+    type: government
+    lang: en
+    published: "2026-03"
+    accessed: "2026-12-25"
+    note: "從 NCBI 官方 API 讀取 RefSeq 摘要。"
+  - key: glp1r-lof
+    title: "Rare Heterozygous Loss-of-Function Variants in the Human GLP-1 Receptor Are Not Associated With Cardiometabolic Phenotypes"
+    publisher: "The Journal of Clinical Endocrinology & Metabolism"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37235780/"
+    type: paper
+    lang: en
+    published: "2023-10-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: glp1r-nature
+    title: "Genetic predictors of GLP1 receptor agonist weight loss and side effects"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41951734/"
+    type: paper
+    lang: en
+    published: "2026-04-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: glp1r-eastasia
+    title: "Genetically-proxied GLP1R agonism and cardiometabolic outcomes in East Asian Biobank populations"
+    publisher: "Frontiers in Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43069990/"
+    type: paper
+    lang: en
+    published: "2026-11-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ct-step1
+    title: "STEP 1（NCT03548935）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT03548935"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到有效的一筆。"
+  - key: nhi-glp1
+    title: "藥品給付規定 5.1.3.2 GLP-1 受體促效劑，附 2027-01-01 生效的修訂（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/5.1.3.2"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用逐字轉載的條文。"
+  - key: ct-surmount5
+    title: "SURMOUNT-5（NCT05822830）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05822830"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: label-foundayo
+    title: "Foundayo 美國仿單（2026 年 12 月版）"
+    publisher: "美國 FDA"
+    url: "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220934s002lbl.pdf"
+    type: regulator
+    lang: en
+    published: "2026-12-11"
+    accessed: "2026-12-25"
+  - key: glp1r-rare
+    title: "Rare GLP1R variants attenuate weight loss with semaglutide but not tirzepatide"
+    publisher: "Nature Metabolism"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43015368/"
+    type: paper
+    lang: en
+    published: "2026-11-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: exendin-review
+    title: "Helodermatid Venom Exendins: Evolutionary Diversification, Receptor Pharmacology, and Biomedical Translation"
+    publisher: "International Journal of Molecular Sciences"
+    url: "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13804744/fullTextXML"
+    type: paper
+    lang: en
+    published: "2026-11-20"
+    accessed: "2026-12-25"
+    note: "從 Europe PMC 讀取全文。"
+  - key: thorens1993
+    title: "Cloning and functional expression of the human islet GLP-1 receptor. Demonstration that exendin-4 is an agonist and exendin-(9-39) an antagonist of the receptor"
+    publisher: "Diabetes"
+    url: "https://pubmed.ncbi.nlm.nih.gov/8405712/"
+    type: paper
+    lang: en
+    published: "1993-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-15, checkedBy: gene-checker-f, checkedOn: "2026-12-25", notes: "逐句比對摘要、全文、試驗登記結果、美國仿單、健保條文與許可證檔；刪掉來源沒寫的影響大小，健保條件補上心血管事件的例外。" }

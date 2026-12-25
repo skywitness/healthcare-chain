@@ -1,0 +1,145 @@
+kind: disease
+nameZh: 靜脈曲張
+nameEn: Varicose veins
+aliases: [下肢靜脈曲張, 浮腳筋]
+group: heart-vessel
+depth: short
+codes:
+  icd10: [I83]
+spot: m-full-vessels
+picture: vessels
+oneLiner: 腿部靜脈的瓣膜關不緊，血液回堵讓血管鼓起
+summary: 靜脈裡有單向的小瓣膜，讓血液往心臟流。瓣膜或血管壁變弱時，血液往下回堵，皮膚下的靜脈就鼓起、扭曲。很多人只有外觀困擾，有些人會腿痠、水腫，拖久了皮膚變色、破皮成潰瘍。現在的治療多半不必開大刀，從血管裡面把壞掉的靜脈封起來就好，但之後可能再長。
+mechanism:
+  text: 腿部的血液要靠小腿肌肉擠壓和瓣膜，才能對抗重力往上流。瓣膜關不緊，血液就倒流、積在下面，靜脈壓力升高，把血管撐大，瓣膜就更關不起來。
+  src: [nhlbi-vv]
+causes:
+  - text: 年紀大、女性、懷孕、肥胖、少活動和家族史都會提高風險，久站或久坐也有關係。
+    src: [nhlbi-vv, mlp-vv]
+signs:
+  - text: 腿上有藍紫色、彎曲鼓起的血管，腿沉重、痠痛、發癢、水腫，也可能在夜裡抽筋。血管周圍的皮膚可能變色。
+    src: [nhlbi-vv]
+  - text: 比較嚴重時，皮膚會出現不容易癒合的潰瘍，也可能流血。曲張的血管流血是急症，要立刻撥 119。
+    src: [nhlbi-vv]
+detection:
+  - text: 醫師先看腿部外觀、問症狀，也可能用雙功能超音波看血管和血流，找出哪裡倒流。
+    src: [nhlbi-vv]
+numbers:
+  - label: 台灣靜脈曲張病人發生深部靜脈栓塞的比率
+    value: 每年每千人 6.55 人，對照組 1.23 人
+    asOf: '2014'
+    src: vv-tw-vte
+    note: 健保資料，兩組各 212,984 人，追蹤中位數約 7.5 年。這是相關，不代表一定由靜脈曲張造成
+    basis: study
+care:
+  - when: 症狀輕
+    text: 控制體重、多走路、避免久站久坐、休息時抬高腿，有些人會穿壓力襪。這些能緩解不適、避免惡化。
+    src: [nhlbi-vv, mlp-vv]
+  - when: 症狀明顯或有潰瘍
+    text: 治療血液倒流的靜脈，把它封閉。英國 EVRA 試驗有 450 名腿部潰瘍病人，兩組都接受壓力治療；兩週內就封閉靜脈的人，24 週時有 85.6% 癒合，延後做的為 76.3%。常見併發症是疼痛和深部靜脈栓塞。
+    src: [evra, nhlbi-vv]
+treatments:
+  - kind: device
+    title: 靜脈內雷射或射頻
+    text: 在超音波導引下把細管放進靜脈，用熱把它封起來，局部麻醉就能做。常見瘀青、疼痛和膚色改變，麻木、血栓和皮膚灼傷比較少見。
+    src: [nhlbi-vv]
+  - kind: other
+    title: 硬化劑注射與醫用膠
+    text: 注射泡沫或液體硬化劑，讓血管閉合；也可以用醫用膠黏住。21 項研究的分析顯示，醫用膠封住血管的效果和射頻差不多，瘀青與麻木較少。
+    src: [nhlbi-vv, ca-meta]
+  - kind: surgery
+    title: 抽除手術
+    text: 把靜脈綁住並抽掉，比較痛、恢復期較長，通常留給不適合上面做法的人。英國 CLASS 試驗有 798 人，追蹤 5 年，做雷射或手術的人，和靜脈曲張有關的生活品質都比打泡沫硬化劑的人好一些。
+    src: [nhlbi-vv, class5]
+research:
+  - title: 從皮膚外用超音波封血管
+    stage: phase2
+    text: 高強度聚焦超音波不必插管，從體外把能量集中在靜脈上。一項 2025 年發表的研究回顧 183 名病人，2 年時血液倒流點的封閉率約九成，沒有重大併發症。研究沒有對照組，長期效果和安全性還要再確認。
+    src: [hifu]
+  - title: 換一種加熱方式
+    stage: phase3
+    text: 微波消融是另一種熱源。2026 年發表的 MOST 隨機試驗有 180 人，6 個月後血管維持封閉的比例，微波為 94.3%，雷射為 90.0%，符合不劣於的標準，症狀改善也相近。
+    src: [most-mw]
+trials:
+  cond: varicose veins
+companies: []
+related: [venous-thromboembolism, lymphedema, hemorrhoids, peripheral-artery-disease]
+glossary: [non-inferiority]
+sources:
+  - key: nhlbi-vv
+    title: "Varicose Veins"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/varicose-veins"
+    type: government
+    lang: en
+    published: '2023-09-26'
+    accessed: '2026-12-25'
+  - key: mlp-vv
+    title: "Varicose Veins"
+    publisher: "MedlinePlus"
+    url: "https://medlineplus.gov/varicoseveins.html"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: vv-tw-vte
+    title: "Association of Varicose Veins With Incident Venous Thromboembolism and Peripheral Artery Disease"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29486040/"
+    type: paper
+    lang: en
+    published: '2018-02-27'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: evra
+    title: "A Randomized Trial of Early Endovenous Ablation in Venous Ulceration"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29688123/"
+    type: paper
+    lang: en
+    published: '2018-04-24'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: ca-meta
+    title: "Efficacy and safety of cyanoacrylate ablation vs endovenous radiofrequency ablation for varicose veins in chronic great saphenous vein insufficiency: A systematic review and meta-analysis"
+    publisher: "Journal of vascular surgery. Venous and lymphatic disorders"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41866115/"
+    type: paper
+    lang: en
+    published: '2026-03-20'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: class5
+    title: "Five-Year Outcomes of a Randomized Trial of Treatments for Varicose Veins"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31483962/"
+    type: paper
+    lang: en
+    published: '2019-09-05'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: hifu
+    title: "High-intensity-focused ultrasound treatment for the chronic venous disease based on the Cure Conservatrice et Hémodynamique de l'Insuffisance Veineuse en Ambulatoire (CHIVA) strategy"
+    publisher: "Journal of vascular surgery. Venous and lymphatic disorders"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40118271/"
+    type: paper
+    lang: en
+    published: '2025-03-19'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: most-mw
+    title: "Safety and efficacy of microwave versus laser ablation in the treatment of varicose veins of lower extremities (MOST Trial): a multicenter, open-label, non-inferiority, randomized controlled trial"
+    publisher: "International journal of surgery (London, England)"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41231650/"
+    type: paper
+    lang: en
+    published: '2025-11-11'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-1
+  checkedBy: disease-checker-b
+  checkedOn: '2026-12-25'
+  notes: 逐句核對來源；刪掉原文沒有的久站與抬腿說法，EVRA 與 CLASS 補上人數、對照條件與併發症，流血改寫為撥 119

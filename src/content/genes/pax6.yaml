@@ -1,0 +1,153 @@
+symbol: PAX6
+nameEn: "paired box 6"
+nameZh: "配對盒 6 基因"
+aliases: ["AN", "AN2", "D11S812E"]
+hgnc: "HGNC:8620"
+location: 11p13
+product: "PAX6，指揮眼睛發育的開關蛋白"
+aminoAcids: 422
+group: development
+oneLiner: "指揮眼睛怎麼長出來的總管，少一份虹膜就長不全"
+does:
+  text: "PAX6 蛋白質會抓住 DNA，決定一批基因什麼時候開工。胚胎時期，它指揮眼睛、大腦、脊髓和胰臟的形成，也管腦裡處理氣味的部位。出生以後它沒有退休，仍然留在眼睛的許多構造裡，繼續調整基因的活動。"
+  src: [ml-pax6]
+changes:
+  text: "眼睛需要兩份 PAX6 一起工作。多數致病變化讓蛋白質做到一半就停，等於少了一份，虹膜就長不完整。另一類只換掉一個胺基酸，還留下部分功能，問題可能是瞳孔位置偏掉、眼睛的構造缺一角，或視網膜中央沒有發育好。為什麼影響會差這麼多，還不清楚；同一家人的嚴重程度也會不同。"
+  src: [ml-pax6, gr-pax6]
+conditions:
+  - name: "先天性無虹膜症（aniridia）"
+    text: "每 4 萬到 10 萬名新生兒有 1 人。虹膜部分或完全缺少，怕光、眼球不自主顫動。視網膜中央沒長好，視力通常只有 0.1 到 0.2。"
+    src: [mlc-aniridia, gr-pax6]
+  - condition: cataract
+    name: 白內障
+    text: "大多數無虹膜症的人會有白內障，有的天生就有，有的後來才出現。"
+    src: [mlc-aniridia]
+  - condition: glaucoma
+    name: 青光眼
+    text: "眼壓升高多半從兒童後期到成年早期開始，所以要長期追蹤。"
+    src: [mlc-aniridia]
+  - condition: keratitis
+    name: 角膜炎
+    text: "PAX6 變化也會讓角膜發炎。無虹膜症的人，角膜常會慢慢混濁，視力越來越差。"
+    src: [ml-pax6, mlc-aniridia]
+  - condition: wilms-tumor
+    name: 威爾姆氏腫瘤
+    text: "如果第 11 號染色體掉了一段，把 PAX6 和旁邊的 WT1 一起帶走，除了無虹膜症，還可能長這種兒童腎臟癌，稱為 WAGR 症候群。"
+    src: [ml-pax6, wilms-dk-2001]
+medicines:
+  - name: ataluren
+    text: "想讓細胞略過提早出現的停止訊號，做出完整的蛋白質。39 位無虹膜症病人參加的二期試驗，48 週後閱讀速度和安慰劑沒有明顯差別，不過能拿來比較的只有 16 人。台灣沒有許可證。"
+    src: [ct-ataluren, tfda]
+  - name: PAX6 基因治療
+    text: "用病毒補進一份正常的 PAX6。2026 年發表的兩個老鼠研究，一個打進血管，視網膜的一層細胞變厚；一個打進角膜，角膜表層有改善。樣本都很小，還在動物階段。"
+    src: [aav-iv-2026, aav-cornea-2026]
+  - name: 現有的照護
+    text: "目前沒有藥能讓虹膜長回來。做法是配眼鏡、戴有色或變色鏡片，及早處理弱視；動眼睛手術要特別謹慎。"
+    src: [gr-pax6, aav-iv-2026]
+testing:
+  text: "天生沒有虹膜的寶寶會驗，重點不只是確認 PAX6，也要看第 11 號染色體缺了多大一段。丹麥的研究裡，連 WT1 一起缺掉的 5 人中有 2 人長了威爾姆氏腫瘤，缺得比較少或只有 PAX6 內部變化的，沒有人發病。約八到九成是基因內的變化，一到兩成是整段缺失，要用不同方法才看得到。家裡沒有人得病，也不能排除。"
+  src: [gr-pax6, wilms-dk-2001, pax6-tw-2009]
+taiwan:
+  text: "2009 年的研究收了 17 位天生眼睛異常的台灣病人，5 位找到 PAX6 變化，全都有無虹膜症，其中 4 位發展遲緩，只有 1 位有家人也患病。也有人懷疑它和近視有關：中國醫藥大學附設醫院比對 188 位高度近視的人，只在超過 1,000 度的人裡看到某個常見版本較多。人數不多，還不能拿來預測誰會近視。"
+  src: [pax6-tw-2009, myopia-tw-2008]
+story:
+  text: "果蠅有一個基因叫 eyeless，壞了眼睛就會變小或不見。它和人類的無虹膜症基因 PAX6 序列非常像，是從同一個祖先傳下來的。1995 年，瑞士巴塞爾大學的 Walter Gehring 團隊故意在果蠅的翅膀、腳和觸角上打開 eyeless，那些地方真的長出了眼睛，感光細胞一應俱全。他們因此推測，很多動物的眼睛都由同一個總開關啟動。"
+  src: [halder-1995]
+sources:
+  - key: ml-pax6
+    title: "PAX6 gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/pax6/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: gr-pax6
+    title: "PAX6 Aniridia Syndrome（GeneReviews）"
+    publisher: "華盛頓大學 GeneReviews，美國國家醫學圖書館收錄"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20301534/"
+    type: paper
+    lang: en
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 上的章節摘要。"
+  - key: mlc-aniridia
+    title: "Aniridia"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/condition/aniridia/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: wilms-dk-2001
+    title: "Population-based risk estimates of Wilms tumor in sporadic aniridia. A comprehensive mutation screening procedure of PAX6 identifies 80% of mutations in aniridia"
+    publisher: "Human Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/11479730/"
+    type: paper
+    lang: en
+    published: "2001-07"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ct-ataluren
+    title: "Ataluren in Participants With Nonsense Mutation Aniridia（NCT02647359）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT02647359"
+    type: registry
+    lang: en
+    published: "2022-05-27"
+    accessed: "2026-12-25"
+    note: "讀取的是登錄資料裡的結果欄位。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到有效的許可證。"
+  - key: aav-iv-2026
+    title: "First pilot study of intravenous rAAV-PAX6 gene therapy increases retinal-ganglion-cell-layer thickness and Notch1 transcription in a mouse model of aniridia"
+    publisher: "Gene Therapy"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41796252/"
+    type: paper
+    lang: en
+    published: "2026-03-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: aav-cornea-2026
+    title: "First pilot study of intrastromal rAAV-PAX6 gene therapy suggests improved corneal thickness and transcription correction in aniridic mouse"
+    publisher: "Molecular Therapy Advances"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42422763/"
+    type: paper
+    lang: en
+    published: "2026-06-17"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: pax6-tw-2009
+    title: "Eye anomalies and neurological manifestations in patients with PAX6 mutations"
+    publisher: "Molecular Vision"
+    url: "https://pubmed.ncbi.nlm.nih.gov/19898691/"
+    type: paper
+    lang: en
+    published: "2009-10-22"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: myopia-tw-2008
+    title: "A PAX6 gene polymorphism is associated with genetic predisposition to extreme myopia"
+    publisher: "Eye"
+    url: "https://pubmed.ncbi.nlm.nih.gov/17948041/"
+    type: paper
+    lang: en
+    published: "2007-10-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: halder-1995
+    title: "Induction of ectopic eyes by targeted expression of the eyeless gene in Drosophila"
+    publisher: "Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/7892602/"
+    type: paper
+    lang: en
+    published: "1995-03-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-18, checkedBy: gene-checker-i, checkedOn: "2026-12-25", notes: "數字與來源相符；ataluren 試驗補上實際可比較人數，威爾姆氏腫瘤風險補上人數。" }

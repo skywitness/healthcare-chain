@@ -1,0 +1,166 @@
+symbol: HLA-A
+nameEn: "major histocompatibility complex, class I, A"
+nameZh: "人類白血球抗原 A 基因"
+aliases: ["HLA class I, A"]
+hgnc: "HGNC:4931"
+location: 6p22.1
+product: "HLA-A，把蛋白質碎片端到細胞表面的蛋白質"
+aminoAcids: 365
+group: immune
+oneLiner: "把細胞裡的蛋白質碎片送上表面，給免疫細胞檢查"
+does:
+  text: "細胞內部發生什麼事，免疫細胞從外面看不到。HLA-A 解決這個問題：它夾住細胞裡蛋白質的小碎片，送到表面展示，像把樣品放上檢查台。殺手 T 細胞巡邏時逐一檢查，看到病毒或腫瘤的碎片，就會清除這個細胞。幾乎每一種細胞都有這套設備。"
+  src: [uni-hlaa]
+changes:
+  text: "HLA-A 天生就有很多版本，2026 年 10 月登記的有 9,457 種，做出 5,503 種蛋白質。差別多半在夾住碎片的凹槽，所以每個人能展示的碎片不同。這是正常的多樣性，不是故障。真正的麻煩出在腫瘤：約四成的非小細胞肺癌會丟掉一份 HLA 基因，少展示一些碎片，躲開免疫細胞。"
+  src: [imgt-stats, uni-hlaa, lohhla]
+conditions:
+  - condition: nasopharyngeal-cancer
+    name: "鼻咽癌"
+    text: "台灣 591 位病人的研究發現，兩份基因都是 A*02:07、附近又帶有另一個風險變化的人，風險最高。2026 年針對中國南方流行區的研究指出，關鍵是 HLA-A 版本和某種 EB 病毒株湊在一起：兩者都有的人占人口 20.5%，病例卻占約 47%。"
+    src: [tw-npc, npc-2026]
+  - condition: drug-allergy
+    name: "carbamazepine 過敏"
+    text: "歐洲血統的人帶有 A*31:01，用這種癲癇藥發生過敏反應的機率從 5% 升到 26%。漢人最嚴重的皮膚反應則和另一個基因 HLA-B 有關。"
+    src: [a3101]
+medicines:
+  - name: "tebentafusp（Kimmtrak）"
+    text: "一頭認 A*02:01 端出的黑色素瘤碎片，一頭召集 T 細胞。378 位眼球黑色素瘤轉移病人的三期試驗，五年存活率 16%，對照組（醫師從三種舊藥選一種）8%；免疫反應過強可能危及生命，用藥初期要在醫療院所觀察。美國核准，只給帶有 A*02:01 的人。台灣沒有許可證。"
+    src: [teb-5y, kimmtrak, tfda]
+  - name: "afamitresgene autoleucel（Tecelra）"
+    text: "改造病人自己的 T 細胞，去認 A*02 端出的 MAGE-A4 碎片。試驗中 44 位滑膜肉瘤病人用藥，沒有對照組，43% 腫瘤明顯縮小，效果持續的中位數是 6 個月；可能引起危險的細胞激素釋放症候群。美國 2024 年 8 月加速核准，只給化療過、帶有特定 A*02 版本、腫瘤又有 MAGE-A4 的人。台灣沒有許可證。"
+    src: [fda-tecelra, tfda]
+testing:
+  text: "兩種場合會驗。一是造血幹細胞移植前，比對病人和捐贈者的 HLA 像不像。配不合的移植過去存活較差，近年在移植後加一種化療藥，145 位捐贈者配不完全的病人，一年存活率約八成（沒有對照組）。二是選藥，上面幾種治療都只對特定版本有用。前者看兩人是否相近，後者看有沒有某個版本。"
+  src: [access, kimmtrak, fda-tecelra]
+taiwan:
+  text: "慈濟骨髓資料庫分析 46,915 位志願者：原住民以外的族群有 51 種 HLA-A 版本，原住民有 17 種，兩邊常見的 HLA 組合比例也差很多，尋找相合的捐贈者時要一起考慮。新藥常鎖定的 A*02:01，在一項美國研究裡，歐洲血統的人手上的 HLA-A 有 27.1% 是它，亞洲和太平洋島民只有 6.5%，因此較少符合這類治療的條件。"
+  src: [tctmdr, hla-equity]
+story:
+  text: "Jean Dausset 原本在研究自體免疫疾病。他檢查多次輸血的病人，發現血液裡有些抗體和自體免疫無關，卻能認出不同人白血球表面的差異。後來他研究生過好幾胎的婦女身上的抗體，證明這些差異由一條染色體上的一組基因決定，就是 HLA。腎臟移植從此有了配對的依據，他也在 1980 年和另外兩位科學家一起得到諾貝爾獎。"
+  src: [nobel-1980]
+sources:
+  - key: uni-hlaa
+    title: "P04439：HLA class I histocompatibility antigen, A alpha chain"
+    publisher: "UniProt"
+    url: "https://www.uniprot.org/uniprotkb/P04439/entry"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+    note: "用 UniProt 的 API 讀取蛋白質長度與功能說明。"
+  - key: imgt-stats
+    title: "IPD-IMGT/HLA Database：Numbers of HLA Alleles（3.66 版）"
+    publisher: "IPD-IMGT/HLA Database（EMBL-EBI）"
+    url: "https://www.ebi.ac.uk/ipd/imgt/hla/about/statistics/"
+    type: dataset
+    lang: en
+    published: "2026-10"
+    accessed: "2026-12-25"
+  - key: lohhla
+    title: "Allele-Specific HLA Loss and Immune Escape in Lung Cancer Evolution"
+    publisher: "Cell"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29107330/"
+    type: paper
+    lang: en
+    published: "2017-10-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-npc
+    title: "Evaluation of human leukocyte antigen-A (HLA-A), other non-HLA markers on chromosome 6p21 and risk of nasopharyngeal carcinoma"
+    publisher: "PLoS One"
+    url: "https://pubmed.ncbi.nlm.nih.gov/22880099/"
+    type: paper
+    lang: en
+    published: "2012-08-07"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: npc-2026
+    title: "EBV strain interacts with host HLA to drive nasopharyngeal carcinoma risk"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41986726/"
+    type: paper
+    lang: en
+    published: "2026-04-15"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: a3101
+    title: "HLA-A*3101 and carbamazepine-induced hypersensitivity reactions in Europeans"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/21428769/"
+    type: paper
+    lang: en
+    published: "2011-03-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: teb-5y
+    title: "Five-year survival with tebentafusp in metastatic uveal melanoma"
+    publisher: "Annals of Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42162665/"
+    type: paper
+    lang: en
+    published: "2026-05-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: kimmtrak
+    title: "openFDA：KIMMTRAK（tebentafusp）美國仿單"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22KIMMTRAK%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-08-20"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: fda-tecelra
+    title: "FDA Approves First Gene Therapy to Treat Adults with Metastatic Synovial Sarcoma"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapy-treat-adults-metastatic-synovial-sarcoma"
+    type: regulator
+    lang: en
+    published: "2024-08-02"
+    accessed: "2026-12-25"
+  - key: access
+    title: "Post-Transplant Cyclophosphamide-Based Graft-Versus-Host Disease Prophylaxis After Mismatched Unrelated Donor Peripheral Blood Stem Cell Transplantation"
+    publisher: "Journal of Clinical Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40523209/"
+    type: paper
+    lang: en
+    published: "2025-06-16"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tctmdr
+    title: "Distributions of human leukocyte antigen-A, -B, and -DRB1 alleles and haplotypes based on 46,915 Taiwanese donors"
+    publisher: "Human Immunology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20493227/"
+    type: paper
+    lang: en
+    published: "2010-05-20"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: hla-equity
+    title: "Eligibility for Human Leukocyte Antigen-Based Therapeutics by Race and Ethnicity"
+    publisher: "JAMA Network Open"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37883087/"
+    type: paper
+    lang: en
+    published: "2023-10-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要與 Europe PMC 全文。"
+  - key: nobel-1980
+    title: "The Nobel Prize in Physiology or Medicine 1980：Press release"
+    publisher: "諾貝爾獎官網"
+    url: "https://www.nobelprize.org/prizes/medicine/1980/press-release/"
+    type: other
+    lang: en
+    published: "1980-10-10"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-17, checkedBy: gene-checker-g, checkedOn: "2026-12-25", notes: "逐句比對來源與許可證檔，A*02:01 頻率另查論文全文確認；鼻咽癌兩項研究補上完整的風險條件與地區，移植試驗標明沒有對照組。" }

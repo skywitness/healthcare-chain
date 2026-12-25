@@ -1,0 +1,152 @@
+symbol: SNCA
+nameEn: "synuclein alpha"
+nameZh: "α-突觸核蛋白基因"
+aliases: ["PARK1", "PARK4", "NACP"]
+hgnc: "HGNC:11138"
+location: 4q22.1
+product: "α-突觸核蛋白，幫神經末梢管理要送出的訊號小泡"
+aminoAcids: 140
+group: brain
+oneLiner: "神經末梢的小蛋白質，聚成團就會傷細胞"
+does:
+  text: "神經細胞之間靠化學物質傳話，這些物質先裝在小泡裡，等著從末梢送出去。α-突觸核蛋白很小，集中在末梢，幫忙維持小泡的庫存，也可能調節多巴胺的釋放；多巴胺負責讓動作順利開始和停止。它確切怎麼工作，到現在還沒有完全弄懂。"
+  src: [ml-snca]
+changes:
+  text: "直接致病的變化有兩種。一種是換掉一個胺基酸，例如 A53T，蛋白質摺錯形狀；另一種是整個基因多了一份或兩份，蛋白質沒有錯，只是做太多。兩種都讓它在細胞裡聚成團，叫路易氏體。另外還有一些常見的小差異，只稍微提高風險，本身不會致病。"
+  src: [ml-snca, triplication]
+conditions:
+  - condition: parkinsons-disease
+    name: 巴金森氏症
+    text: "SNCA 變化造成的多半在 50 歲前發病。沒有這種變化的病人，受損的腦細胞裡多半也有 α-突觸核蛋白聚成的路易氏體，所以研究這個基因，對所有病人都有意義。"
+    src: [ml-snca, ninds]
+  - condition: lewy-body-dementia
+    name: 路易氏體失智症
+    text: "至少六種 SNCA 變化會造成這種病。團塊散布得比巴金森氏症更廣，病人會有思考退化、看到不存在的東西，以及動作僵硬。"
+    src: [ml-snca]
+  - name: "多發性系統退化症（MSA）"
+    text: "動作、平衡和血壓調節一起出問題的腦部疾病，也和 α-突觸核蛋白堆積有關。SNCA 的常見差異在歐洲裔和風險有關，在中國與韓國的研究裡卻沒有看到。"
+    src: [ml-snca, amulet]
+medicines:
+  - name: "prasinezumab"
+    text: "抓住聚集的 α-突觸核蛋白的抗體。二期試驗 586 人、至少 76 週，沒有達到主要目標：用藥組動作惡化得比安慰劑組稍晚，但差距可能是偶然；嚴重不良事件兩組都是 12%。三期試驗預計收 900 人，台灣有 6 個試驗點。還沒有核准。"
+    src: [padova, ct-paraiso]
+  - name: "amlenetug"
+    text: "另一種抗體，用在多發性系統退化症。二期試驗 61 人、48 到 72 週，和安慰劑相比沒有達到主要目標；用藥組較常見的是感染新冠、背痛和頭痛。研究團隊認為有減慢惡化的跡象，支持再做三期試驗。還沒有核准。"
+    src: [amulet]
+  - name: "ION464（反義寡核苷酸）"
+    text: "不抓已經做好的蛋白質，而是打進脊髓腔，讓神經細胞少做一些。一期試驗預計收 95 名多發性系統退化症病人，先看安全性，還沒有療效結果。"
+    src: [ct-ion464]
+testing:
+  text: "多數巴金森病人不需要驗。很早發病、家族裡有多人得病時，醫師才會考慮。因為 SNCA 也可能是整個基因多了幾份，驗的時候不能只看錯字。另一種新檢查不驗基因，看的是腦脊髓液裡有沒有會帶頭聚集的 α-突觸核蛋白，1,123 人的研究中，約 88% 的巴金森病人驗出陽性，健康的人約 96% 是陰性。"
+  src: [tw-genetics, triplication, saa]
+taiwan:
+  text: "2026 年發表的台灣全基因體研究，比對 2,245 名巴金森病人和 2,147 名對照者，SNCA 是最強的兩個訊號之一，還找到東亞人較多的風險組合。用歐洲資料算的風險分數，在台灣人身上分辨力只有 0.59（0.5 等於亂猜，1 是完全分對），加入東亞的變異後升到 0.62，還是很有限。"
+  src: [tw-gwas]
+story:
+  text: "1997 年 6 月，研究者在一個義大利大家族和三個希臘家族找到 SNCA 的錯字，它是第一個和巴金森氏症連起來的基因。兩個月後，另一組人發現路易氏體裡就有 α-突觸核蛋白；後來知道，多數病人受損的腦細胞裡都有這種團塊。2003 年又發現，有的家族只是多了幾份正常的 SNCA，照樣發病。"
+  src: [poly, lewy, triplication, ninds]
+sources:
+  - key: ml-snca
+    title: "SNCA gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/snca/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: triplication
+    title: "alpha-Synuclein locus triplication causes Parkinson's disease"
+    publisher: "Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/14593171/"
+    type: paper
+    lang: en
+    published: "2003-10-31"
+    accessed: "2026-12-25"
+    note: "PubMed 頁面沒有摘要，內容以題名為準。"
+  - key: ninds
+    title: "Parkinson's Disease"
+    publisher: "美國國家神經疾病與中風研究所（NINDS）"
+    url: "https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: amulet
+    title: "Safety and efficacy of the anti-α-synuclein monoclonal antibody amlenetug for the treatment of patients with multiple system atrophy (AMULET): a phase 2, randomised, double-blind, multicentre trial"
+    publisher: "The Lancet Neurology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42044642/"
+    type: paper
+    lang: en
+    published: "2026-04-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: padova
+    title: "Efficacy and safety of intravenous prasinezumab in individuals with early-stage Parkinson's disease on stable symptomatic monotherapy (PADOVA): a phase 2b, multicentre, randomised, double-blind, placebo-controlled study"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42208564/"
+    type: paper
+    lang: en
+    published: "2026-05-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ct-paraiso
+    title: "PARAISO：prasinezumab 用於早期巴金森氏症（NCT07174310）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07174310"
+    type: registry
+    lang: en
+    published: "2026-12-04"
+    accessed: "2026-12-25"
+  - key: ct-ion464
+    title: "ION464 用於多發性系統退化症（NCT04165486）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT04165486"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: tw-genetics
+    title: "Updates on the Genetics of Parkinson's Disease: Clinical Implications and Future Treatment"
+    publisher: "Acta Neurologica Taiwanica"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34841503/"
+    type: paper
+    lang: en
+    published: "2021-09-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: saa
+    title: "Assessment of heterogeneity among participants in the Parkinson's Progression Markers Initiative cohort using α-synuclein seed amplification: a cross-sectional study"
+    publisher: "The Lancet Neurology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37059509/"
+    type: paper
+    lang: en
+    published: "2023-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-gwas
+    title: "Genome-wide association and population-tailored polygenic risk for Parkinson's disease in Taiwan"
+    publisher: "npj Parkinson's Disease"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42168222/"
+    type: paper
+    lang: en
+    published: "2026-05-22"
+    accessed: "2026-12-25"
+    note: "讀取的是 Europe PMC 的全文。"
+  - key: poly
+    title: "Mutation in the alpha-synuclein gene identified in families with Parkinson's disease"
+    publisher: "Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/9197268/"
+    type: paper
+    lang: en
+    published: "1997-06-27"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: lewy
+    title: "Alpha-synuclein in Lewy bodies"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/9278044/"
+    type: paper
+    lang: en
+    published: "1997-08-28"
+    accessed: "2026-12-25"
+    note: "PubMed 頁面沒有摘要，內容以題名為準。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-16, checkedBy: gene-checker-g, checkedOn: "2026-12-25", notes: "逐句比對來源；兩種抗體寫明二期都沒有達到主要目標，靈敏度與風險分數改成看得懂的說法，刪掉來源沒寫的國別。" }

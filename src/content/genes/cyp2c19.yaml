@@ -1,0 +1,160 @@
+symbol: CYP2C19
+nameEn: "cytochrome P450 family 2 subfamily C member 19"
+nameZh: "細胞色素 P450 2C19 基因"
+aliases: ["CYP2C", "P450IIC19"]
+hgnc: "HGNC:2621"
+location: 10q23.33
+product: "CYP2C19，肝臟裡處理藥物的酵素"
+aminoAcids: 490
+group: drug-response
+oneLiner: "肝臟的藥物加工機，有些藥要經過它才會生效"
+does:
+  text: "吃進去的藥大多要經過肝臟加工。CYP2C19 是其中一台機器，常用藥裡至少有一成由它處理。對多數藥來說，加工就是分解、讓藥效結束；但有些藥剛好相反，例如抗血小板藥 clopidogrel 吃下去時還沒有作用，要靠這個酵素活化。"
+  src: [ml-2c19]
+changes:
+  text: "正常版本叫 *1。最常見的失效版本是 *2 和 *3，做不出能用的酵素。帶一份的人加工較慢，帶兩份的幾乎不能加工，稱為代謝不良者。也有加工特別快的 *17，在台灣很少見。這不是病，吃到相關的藥才看得出差別。"
+  src: [ml-2c19, tw-wes]
+conditions:
+  - condition: stroke
+    name: "缺血性中風"
+    text: "中風後常用 clopidogrel 預防復發。彙整 15 項試驗、35,189 人，帶有失效版本的人用它，發生心血管事件的機會是沒帶的人 1.29 倍，在輕微中風的病人裡差距更大。"
+    src: [meta-2026]
+  - condition: coronary-artery-disease
+    name: "冠狀動脈心臟病"
+    text: "台灣 28,055 位 clopidogrel 使用者的資料顯示，帶有失效版本的人較常發生心肌梗塞、心臟衰竭等心血管事件，但心血管死亡沒有差別；而且 85.9% 的帶有者用藥期間沒有發生這類事件。"
+    src: [tpmi-pgx]
+  - condition: gerd
+    name: "胃食道逆流與胃潰瘍"
+    text: "胃藥裡的氫離子幫浦抑制劑，多數由這個酵素分解。加工快的人，藥太早被清掉，效果可能不夠；加工慢的人，長期用藥時血中濃度偏高。"
+    src: [cpic-ppi]
+  - condition: depression
+    name: "憂鬱症"
+    text: "部分抗憂鬱藥也走這條路，基因型會影響血中濃度和副作用。國際指引有對應的建議，但基因只是選藥考量之一。"
+    src: [cpic-ssri]
+medicines:
+  - name: "clopidogrel（保栓通等）"
+    text: "預防血栓的常用藥。美國仿單的加框警語寫明，兩份基因都失效的人藥效會減弱，可以考慮其他同類藥。台灣有許可證，學名藥很多。"
+    src: [plavix, tfda]
+  - name: "ticagrelor"
+    text: "不靠 CYP2C19 活化的另一種選擇。中國 6,412 位帶有失效版本的輕微中風病人，90 天內再中風的比例 6.0%，clopidogrel 組 7.6%；中重度出血都是 0.3%，但各種出血合計較多，5.3% 對 2.5%。台灣已核准 ticagrelor。"
+    src: [chance2, tfda]
+  - name: "mavacamten（Camzyos）"
+    text: "治療阻塞型肥厚性心肌病變的藥，由 CYP2C19 分解。代謝不良者體內藥量偏高，心臟收縮可能被壓得太弱，歐洲藥品管理局因此建議用藥前先驗基因型。台灣 2025 年 6 月核准。"
+    src: [mava, tfda]
+testing:
+  text: "可以送檢驗室，也有在病房就能做的快速檢測，但快速檢測只抓最常見的幾種版本。英國 NICE 在 2024 年建議，剛發生缺血性中風或短暫性腦缺血的人，先驗再決定 clopidogrel 合不合適。限制是影響藥效的還有年齡、體重和其他藥物，帶有失效版本的人多半仍然平安，全面檢測的成本值不值得還要研究。基因型只是參考，用什麼藥由醫師綜合判斷。"
+  src: [nice, ml-2c19, tpmi-pgx, meta-2026]
+taiwan:
+  text: "台灣和東亞其他地方一樣，帶有失效版本的人很多。台大醫院分析 3,562 人，47% 是加工較慢的中間型，13.9% 是代謝不良者，合計約六成，比例是歐洲人的兩倍以上。不過台灣精準醫療計畫的資料顯示，多出來的風險不大，多數帶有者沒有出事。"
+  src: [tw-wes, tpmi-pgx]
+story:
+  text: "有些人服用癲癇藥 mephenytoin 後代謝得特別慢，亞洲人這種情況約是白人的五倍，而且會遺傳。研究者找了十年都找不到原因，直到 1994 年才查出：基因裡只換了一個字母，細胞卻在錯誤的地方剪接，做出半途而廢的蛋白質。後來才知道，同一個酵素也決定抗血栓藥 clopidogrel 能不能生效。"
+  src: [demorais, ml-2c19]
+sources:
+  - key: ml-2c19
+    title: "CYP2C19 gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/cyp2c19/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: tw-wes
+    title: "Pharmacogenomic Calling From Whole-Exome Sequencing in the Taiwanese Population"
+    publisher: "Molecular Genetics & Genomic Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41559003/"
+    type: paper
+    lang: en
+    published: "2026-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要與 Europe PMC 全文。"
+  - key: meta-2026
+    title: "Interaction of CYP2C19 with the effect of clopidogrel in secondary prevention of major ischemic events: Systematic review and meta-analysis"
+    publisher: "International Journal of Stroke"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40844153/"
+    type: paper
+    lang: en
+    published: "2025-08-22"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tpmi-pgx
+    title: "Clinical impact of pharmacogenetic risk variants in a large chinese cohort"
+    publisher: "Nature Communications"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40634300/"
+    type: paper
+    lang: en
+    published: "2025-07-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要與 Europe PMC 全文。"
+  - key: cpic-ppi
+    title: "CPIC Guideline for CYP2C19 and Proton Pump Inhibitor Dosing"
+    publisher: "Clinical Pharmacology & Therapeutics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32770672/"
+    type: paper
+    lang: en
+    published: "2020-09-20"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: cpic-ssri
+    title: "CPIC Guideline for CYP2D6, CYP2C19, CYP2B6, SLC6A4, and HTR2A Genotypes and Serotonin Reuptake Inhibitor Antidepressants"
+    publisher: "Clinical Pharmacology & Therapeutics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37032427/"
+    type: paper
+    lang: en
+    published: "2023-05-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: plavix
+    title: "openFDA：PLAVIX（clopidogrel）美國仿單"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22PLAVIX%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2025-05-30"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: chance2
+    title: "Ticagrelor versus Clopidogrel in CYP2C19 Loss-of-Function Carriers with Stroke or TIA"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34708996/"
+    type: paper
+    lang: en
+    published: "2021-10-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: mava
+    title: "French-Speaking Network of Pharmacogenetics (RNPGx) Recommendations for Clinical Use of Mavacamten"
+    publisher: "Clinical Pharmacology & Therapeutics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39584620/"
+    type: paper
+    lang: en
+    published: "2024-11-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nice
+    title: "CYP2C19 genotype testing to guide clopidogrel use after ischaemic stroke or transient ischaemic attack（HTG724）"
+    publisher: "英國國家健康與照顧卓越研究院（NICE）"
+    url: "https://www.nice.org.uk/guidance/htg724/chapter/1-Recommendations"
+    type: government
+    lang: en
+    published: "2024-07-31"
+    accessed: "2026-12-25"
+  - key: demorais
+    title: "The major genetic defect responsible for the polymorphism of S-mephenytoin metabolism in humans"
+    publisher: "Journal of Biological Chemistry"
+    url: "https://pubmed.ncbi.nlm.nih.gov/8195181/"
+    type: paper
+    lang: en
+    published: "1994-06-03"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-17, checkedBy: gene-checker-h, checkedOn: "2026-12-25", notes: "逐句比對來源、論文全文與許可證檔；刪去來源沒有的口腔黏膜檢測與「終身不變」，歐盟要求改為建議，補 ticagrelor 台灣核准狀態，並註明基因型只是參考。" }

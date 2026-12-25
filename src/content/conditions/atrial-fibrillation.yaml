@@ -1,0 +1,396 @@
+kind: disease
+nameZh: 心房顫動
+nameEn: Atrial fibrillation
+aliases: [心房纖維顫動, 房顫, AF, A-fib]
+group: heart-vessel
+depth: full
+codes:
+  icd10: [I48]
+spot: m-torso-heart
+picture: heart
+oneLiner: 心房亂跳、不整齊地抖動，容易長血塊引發中風
+summary: 心房顫動是最常見的心律不整之一。心房的電訊號亂掉，只是抖動而不是整齊收縮，血液留在裡面容易結塊，流到腦部就會中風。台灣研究估計，20 歲以上的人一生中約有七分之一會遇到。很多人沒有症狀，量脈搏或做心電圖才發現。治療有兩件事要分開想：預防中風，以及把心跳控制好。2026 年有好幾項大型試驗，重新檢視電燒、左心耳封堵和抗凝血藥該怎麼用。
+mechanism:
+  text: 正常心跳由右心房的節律點發出訊號，心房先收縮，再輪到心室。心房顫動時，心房裡出現許多混亂的電訊號，心房收縮不起來，心室也跟著跳得又快又不規則，有時每分鐘超過 180 下。心臟裝不滿血，人就容易累、頭暈。血液滯留在心房裡結成血塊，被打出去後可能堵住腦血管。
+  src: [nhlbi-af, nhlbi-af-causes]
+types:
+  - name: 陣發性
+    nameEn: Paroxysmal
+    text: 發作後自己停止，通常不到 24 小時，最長一週，之後可能再來。
+    src: [nhlbi-af-types]
+  - name: 持續性
+    nameEn: Persistent
+    text: 一次持續超過一週，有時會自己恢復，但常需要用藥物、電擊或電燒處理。超過一年就叫長期持續性。
+    src: [nhlbi-af-types]
+  - name: 永久性
+    nameEn: Permanent
+    text: 試過各種方法仍恢復不了正常節律，之後以控制心跳速度和預防中風為主。
+    src: [nhlbi-af-types, nhlbi-af-treat]
+causes:
+  - text: 年紀越大風險越高。高血壓、冠心病、心臟衰竭和瓣膜疾病會讓心房撐大、長出疤痕，電訊號就容易亂。
+    src: [nhlbi-af, nhlbi-af-causes]
+  - text: 肥胖、糖尿病、睡眠呼吸中止、甲狀腺功能亢進、慢性腎臟病和肺病也會提高風險。
+    src: [nhlbi-af-causes]
+  - text: 大量喝酒，尤其是短時間喝很多，會引發心房顫動；有些人喝一點就會發作。
+    src: [nhlbi-af-causes]
+  - text: 沒有明顯原因的病人裡，最多約三成有家族史。只有少數是單一基因造成的，多半是許多影響很小的基因變化加上環境因素。
+    src: [ghr-af]
+signs:
+  - text: 最常見的是疲倦，其次有心悸、喘、胸痛、頭暈，嚴重時會昏倒。症狀可能偶爾才出現。
+    src: [nhlbi-af-sym]
+  - text: 不少人完全沒感覺。沒有診斷或治療，仍可能造成中風和心臟衰竭。
+    src: [nhlbi-af-sym, nhlbi-af]
+detection:
+  - text: 心電圖是確診的方法。發作時斷時續的人，可以戴隨身記錄器回家過日常生活；植入皮下的小型記錄器能記錄好幾個月。
+    src: [nhlbi-af-dx]
+  - text: 台灣在嘉義縣、基隆市和宜蘭縣把 30 秒單導程心電圖加進既有的成人健檢，2020 年檢查 23,572 人，找到 278 人（1.19%）；75 歲以上是 3.73%。篩檢後，嘉義縣用抗凝血藥的比例從 11.4% 升到 60.6%。
+    src: [af-tw-screen]
+  - text: 確診後醫師會找原因（例如甲狀腺、瓣膜、睡眠呼吸中止），並估算長血塊和中風的風險。常用的 CHA₂DS₂-VASc 分數從 0 到 9 分，分數越高風險越大。
+    src: [nhlbi-af-dx, nhlbi-af-treat, single-af]
+numbers:
+  - label: 台灣人一生得到心房顫動的機率
+    value: 約七分之一
+    asOf: '2011'
+    src: af-tw-lifetime
+    note: 20 歲以上，健保資料庫 2000 到 2011 年的 289,559 名新病人。研究推估 2050 年盛行率約 4%
+    basis: study
+  - label: 台灣一年新診斷的人數
+    value: 32,817 人
+    asOf: '2021'
+    src: af-tw-trend
+    note: 2000 年是 24,450 人。扣除人口老化後的發生率是下降的，但 20 到 49 歲男性和 20 到 34 歲女性沒有跟著下降
+    basis: study
+  - label: 台灣病人缺血性中風的風險
+    value: 約為沒有這個病的人的 3.3 倍
+    asOf: '2011'
+    src: af-tw-lifetime
+    note: 和年齡、性別相同的人比較。剛診斷的前六個月風險特別高
+    basis: study
+care:
+  - when: 預防中風
+    text: 先評估中風風險，有風險的人通常要用抗凝血藥，同時衡量出血風險。有嚴重瓣膜疾病或裝了機械瓣膜的人，適用的藥不同。
+    src: [nhlbi-af-treat, nhi-apixaban, warfarin-mlp]
+  - when: 控制心跳速度
+    text: 用乙型阻斷劑或部分鈣離子阻斷劑，讓心室不要跳太快。心房仍在顫動，但人比較舒服，心臟也有時間裝滿血。
+    src: [nhlbi-af-treat]
+  - when: 恢復正常節律
+    text: 用抗心律不整藥、電擊或導管電燒。EAST-AFNET 4 試驗有 2,789 名診斷不到一年的病人，早點恢復節律的人，心血管死亡、中風或住院的發生率較低（每百人年 3.9 對 5.0 件），但治療引起的嚴重副作用也較多（4.9% 對 1.4%）。
+    src: [nhlbi-af-treat, east-afnet]
+  - when: 不能長期用抗凝血藥
+    text: 可以評估左心耳封堵，把容易長血塊的小袋子封起來。這個做法適合誰，2026 年的兩項試驗結論不同，見下方研究段落。
+    src: [nhlbi-af-treat, closure-af, champion-af]
+treatments:
+  - kind: drug
+    title: 新型口服抗凝血藥（DOAC）
+    text: 讓血液不容易結塊，包括 apixaban、rivaroxaban、edoxaban 和 dabigatran。ARISTOTLE 試驗有 18,201 人，每年中風或全身性栓塞的比例，apixaban 為 1.27%，老藥 warfarin 為 1.60%，嚴重出血也較少（2.13% 對 3.09%）。主要風險仍是出血。
+    drugs: [apixaban]
+    src: [aristotle, nhlbi-af-treat, tfda]
+  - kind: drug
+    title: warfarin
+    text: 用了很久的抗凝血藥，要定期抽血調整用量，也容易受食物和其他藥物影響。機械瓣膜等情況仍然需要它。
+    src: [warfarin-mlp]
+  - kind: drug
+    title: 抗心律不整藥
+    text: 讓心臟回到並維持正常節律，例如 amiodarone、flecainide、dronedarone。有些藥本身會讓心律不整惡化，也可能影響肝、肺等器官，要由醫師評估後使用。
+    src: [nhlbi-af-treat, tfda]
+  - kind: device
+    title: 導管電燒與脈衝場消融
+    text: 把導管伸進心臟，破壞發出亂訊號的組織。傳統用高熱或冷凍；新的脈衝場消融用電場破壞心肌細胞，比較不傷旁邊的神經、血管和食道，隨機試驗裡效果和傳統做法相近。電燒不是每次都成功，有時要再做一次，少數人會出血、感染或中風。
+    src: [nhlbi-af-treat, pfa-statement]
+  - kind: device
+    title: 電擊整流
+    text: 用低能量的電擊讓心臟回到正常節律，可以單獨做，也常搭配抗心律不整藥。
+    src: [nhlbi-af-treat]
+  - kind: device
+    title: 左心耳封堵
+    text: 左心耳是左心房旁的小袋子，容易長血塊。用裝置把它的入口塞住，或在心臟手術時一起處理。封不緊會漏血，仍可能長血塊。
+    src: [nhlbi-af-treat, champion-af]
+  - kind: lifestyle
+    title: 減重、少喝酒、治療睡眠呼吸中止
+    text: 控制體重、血壓和睡眠呼吸中止，可以減少發作。咖啡不一定要戒：DECAF 試驗有 200 名電擊後恢復節律的人，6 個月內復發的比例，繼續喝咖啡的為 47%，完全不喝的為 64%。
+    src: [nhlbi-af-treat, decaf]
+taiwan:
+  - text: 健保給付 apixaban 等藥，限非瓣膜性心房顫動而且有中風風險的人，例如曾中風、有症狀的心臟衰竭、75 歲以上，或 65 歲以上又有糖尿病、高血壓或冠心病。
+    src: [nhi-apixaban]
+  - text: 台灣兩家醫院測試用人工智慧看心電圖，發現心房顫動就通知非心臟科醫師。17,817 名病人的隨機試驗裡，AI 找出 520 名心房顫動病人；醫師收到通知的，23.3% 開立抗凝血藥，沒收到的為 12.0%。中風和死亡沒有明顯差別。
+    src: [af-tw-ai]
+research:
+  - title: 一開始就電燒，不必先試藥
+    stage: phase3
+    text: AVANT GUARD 試驗收了 310 名沒治療過的持續性病人。用脈衝場消融的人，一年後治療成功的估計比例為 56%，用抗心律不整藥的為 30%；和裝置或手術有關的嚴重不良事件為 5.1%。另一項有假手術對照的小試驗（60 人）也顯示，效果不是心理作用：6 個月內復發的，真的做的人有 2 人，假手術組 25 人。
+    src: [avant-guard, pfa-sham]
+  - title: 左心耳封堵能不能取代吃藥
+    stage: phase3
+    text: 2026 年兩項試驗結果不同。CHAMPION-AF 有 3,000 名適合吃藥的人，3 年內心血管死亡、中風或栓塞的比例，封堵組 5.7%、吃藥組 4.8%，符合不劣於的標準，與手術無關的出血較少。CLOSURE-AF 有 912 名年紀更大、風險更高的病人，封堵組的事件反而較多，沒有達到標準。
+    src: [champion-af, closure-af]
+  - title: 比較不會出血的抗凝血藥
+    stage: phase3
+    text: 現有的抗凝血藥都會增加出血，藥廠因此改試只擋第十一凝血因子，希望防血塊又少出血。口服的 asundexian 在 14,810 人的試驗提前停止，因為中風比 apixaban 多（1.3% 對 0.4%）。注射用的 abelacimab 在二期試驗中出血明顯較少，三期試驗還在收案；口服的 milvexian 有 20,284 人的三期試驗，登錄的主要完成日是 2026 年 12 月。這兩種藥能不能防中風，都還沒有答案。
+    src: [oceanic-af, azalea, nct-abelacimab, nct-milvexian]
+  - title: 電燒成功後，抗凝血藥要用多久
+    stage: phase3
+    text: OCEAN 試驗收了 1,284 名電燒成功滿一年、仍有中風風險因素的人，分成繼續用 rivaroxaban 或改用 aspirin。3 年內中風或腦部新梗塞都很少（每百人年 0.31 對 0.66 件），差別沒有達到統計顯著；嚴重出血是 1.6% 對 0.6%。能不能停藥，還要看每個人的風險。
+    src: [ocean-abl]
+  - title: 風險中等的人要不要用藥
+    stage: phase3
+    text: 中風風險屬於中等的人（男性 1 分、女性 2 分），一直不確定該不該用抗凝血藥。南韓 SINGLE-AF 試驗有 1,803 人，24 個月內中風、栓塞、嚴重出血或心血管死亡的比例，用藥的人為 0.5%，不用藥的為 1.5%，嚴重出血沒有明顯增加。
+    src: [single-af]
+genes:
+  - symbol: KCNQ1
+    text: 第一個和家族性心房顫動連上的單一基因，做出讓鉀離子離開心肌細胞的通道，會影響心跳節律。
+    src: [ghr-af]
+  - symbol: F11
+    text: 做出第十一凝血因子，是 abelacimab 等新抗凝血藥的目標。
+    src: [azalea]
+trials:
+  cond: AREA[Condition]("atrial fibrillation")
+companies: [bristol-myers-squibb, bayer, johnson-johnson, novartis, boston-scientific, medtronic, abbott]
+related: [stroke, heart-failure, hypertension, mitral-regurgitation, sleep-apnea, hyperthyroidism, supraventricular-tachycardia]
+glossary: [non-inferiority, placebo, control-group, monoclonal-antibody, phase-3]
+sources:
+  - key: nhlbi-af
+    title: "What Is Atrial Fibrillation?"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/atrial-fibrillation"
+    type: government
+    lang: en
+    published: '2022-11-30'
+    accessed: '2026-12-25'
+  - key: nhlbi-af-causes
+    title: "Atrial Fibrillation - Causes and Risk Factors"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/atrial-fibrillation/causes"
+    type: government
+    lang: en
+    published: '2022-11-30'
+    accessed: '2026-12-25'
+  - key: nhlbi-af-types
+    title: "Atrial Fibrillation - Types"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/atrial-fibrillation/types"
+    type: government
+    lang: en
+    published: '2022-11-30'
+    accessed: '2026-12-25'
+  - key: nhlbi-af-treat
+    title: "Atrial Fibrillation - Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/atrial-fibrillation/treatment"
+    type: government
+    lang: en
+    published: '2022-11-30'
+    accessed: '2026-12-25'
+  - key: ghr-af
+    title: "Familial atrial fibrillation"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/condition/familial-atrial-fibrillation/"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nhlbi-af-sym
+    title: "Atrial Fibrillation - Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/atrial-fibrillation/symptoms"
+    type: government
+    lang: en
+    published: '2022-11-30'
+    accessed: '2026-12-25'
+  - key: nhlbi-af-dx
+    title: "Atrial Fibrillation - Diagnosis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/atrial-fibrillation/diagnosis"
+    type: government
+    lang: en
+    published: '2022-11-30'
+    accessed: '2026-12-25'
+  - key: af-tw-screen
+    title: "The Report of Community-Based and Government-Endorsed Screening Program of Atrial Fibrillation in Taiwan"
+    publisher: "Thrombosis and haemostasis"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37434320/"
+    type: paper
+    lang: en
+    published: '2023-07-11'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: single-af
+    title: "Anticoagulation for Atrial Fibrillation with Intermediate Stroke Risk"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42663303/"
+    type: paper
+    lang: en
+    published: '2026-08-28'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: af-tw-lifetime
+    title: "Lifetime Risks, Projected Numbers, and Adverse Outcomes in Asian Patients With Atrial Fibrillation: A Report From the Taiwan Nationwide AF Cohort Study"
+    publisher: "Chest"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29017957/"
+    type: paper
+    lang: en
+    published: '2017-10-07'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: af-tw-trend
+    title: "Secular trends in the incidence of atrial fibrillation across different ages and sexes in Taiwan from 2001 to 2021"
+    publisher: "Heart rhythm"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40189001/"
+    type: paper
+    lang: en
+    published: '2025-04-04'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: nhi-apixaban
+    title: "藥品給付規定 2.1.4.3 Apixaban（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/2.1.4.3"
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用逐字轉載的健保條文"
+  - key: warfarin-mlp
+    title: "Warfarin"
+    publisher: "MedlinePlus（美國醫療體系藥師學會）"
+    url: "https://medlineplus.gov/druginfo/meds/a682277.html"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: east-afnet
+    title: "Early Rhythm-Control Therapy in Patients with Atrial Fibrillation"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32865375/"
+    type: paper
+    lang: en
+    published: '2020-08-29'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: closure-af
+    title: "Left Atrial Appendage Closure or Medical Therapy in Atrial Fibrillation"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41849741/"
+    type: paper
+    lang: en
+    published: '2026-03-18'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: champion-af
+    title: "Left Atrial Appendage Closure or Anticoagulation for Atrial Fibrillation"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41910347/"
+    type: paper
+    lang: en
+    published: '2026-03-28'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: aristotle
+    title: "Apixaban versus warfarin in patients with atrial fibrillation"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/21870978/"
+    type: paper
+    lang: en
+    published: '2011-08-27'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: "用成分英文名查詢有效許可證"
+  - key: pfa-statement
+    title: "Pulsed field ablation for the interventional treatment of atrial fibrillation: a scientific statement of the European Heart Rhythm Association of the European Society of Cardiology, the Heart Rhythm Society, the Asia Pacific Heart Rhythm Society, the Latin American Heart Rhythm Society, and the Canadian Heart Rhythm Society"
+    publisher: "Europace"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41968953/"
+    type: paper
+    lang: en
+    published: '2026-06-02'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: decaf
+    title: "Caffeinated Coffee Consumption or Abstinence to Reduce Atrial Fibrillation: The DECAF Randomized Clinical Trial"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41206802/"
+    type: paper
+    lang: en
+    published: '2026-01-27'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: af-tw-ai
+    title: "Artificial Intelligence-Enabled ECGs for Atrial Fibrillation Identification and Enhanced Oral Anticoagulant Adoption: A Pragmatic Randomized Clinical Trial"
+    publisher: "Journal of the American Heart Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40611485/"
+    type: paper
+    lang: en
+    published: '2025-07-03'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: avant-guard
+    title: "Pulsed Field Ablation as Initial Therapy for Persistent Atrial Fibrillation"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42041224/"
+    type: paper
+    lang: en
+    published: '2026-04-25'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: pfa-sham
+    title: "Pulsed Field Ablation Versus Sham to Treat Atrial Fibrillation: The PFA-SHAM Randomized Clinical Trial"
+    publisher: "Circulation"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42186803/"
+    type: paper
+    lang: en
+    published: '2026-05-26'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: oceanic-af
+    title: "Asundexian versus Apixaban in Patients with Atrial Fibrillation"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39225267/"
+    type: paper
+    lang: en
+    published: '2024-09-01'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: azalea
+    title: "Abelacimab versus Rivaroxaban in Patients with Atrial Fibrillation"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39842011/"
+    type: paper
+    lang: en
+    published: '2025-01-23'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: nct-abelacimab
+    title: "LILAC：Abelacimab in High-risk Patients With Atrial Fibrillation（NCT05712200）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05712200"
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nct-milvexian
+    title: "LIBREXIA-AF：Milvexian Versus Apixaban（NCT05757869）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05757869"
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: ocean-abl
+    title: "Antithrombotic Therapy after Successful Catheter Ablation for Atrial Fibrillation"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41211931/"
+    type: paper
+    lang: en
+    published: '2025-11-08'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-1
+  checkedBy: gene-checker-i
+  checkedOn: '2026-12-25'
+  notes: '逐句比對 NHLBI、健保條文與各試驗摘要；修正持續性的定義、中等風險的分數、台灣 AI 試驗的分母，補上 OCEAN 試驗的出血比例。'

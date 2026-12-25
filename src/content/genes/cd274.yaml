@@ -1,0 +1,162 @@
+symbol: CD274
+nameEn: "CD274 molecule"
+nameZh: "程式性死亡配體 1（PD-L1）基因"
+aliases: ["PD-L1", "PDL1", "B7-H1"]
+hgnc: "HGNC:17635"
+location: 9p24.1
+product: "PD-L1，伸出去踩 T 細胞煞車的細胞表面蛋白質"
+aminoAcids: 290
+group: immune
+oneLiner: "按下 T 細胞煞車的那隻手，腫瘤常拿來保護自己"
+does:
+  text: "PD-L1 長在免疫細胞和心臟、肺這類正常組織的表面。T 細胞靠過來時，它去碰對方的 PD-1，叫 T 細胞別打了。發炎的時候，細胞會多做一些 PD-L1，等於舉起「這裡是自己人」的牌子，避免組織被波及。"
+  src: [ncbi-cd274, freeman-2000]
+changes:
+  text: "有些腫瘤靠改基因來多做 PD-L1。結節硬化型何杰金氏淋巴瘤會把第 9 號染色體這一段複製很多份；另一些癌症是基因尾端被切斷，訊息不容易分解，蛋白質越積越多。反過來，天生缺少 PD-L1 的人極少，2024 年報告的一對手足，出生後兩個月內就得了第一型糖尿病，但病情比缺少 PD-1 的人輕。"
+  src: [green-2010, kataoka-2016, pdl1-def]
+conditions:
+  - condition: hodgkin-lymphoma
+    name: "何杰金氏淋巴瘤"
+    text: "結節硬化型的癌細胞會多複製 PD-L1 所在的那一段染色體，份數越多，表面的 PD-L1 也越多。旁邊的 JAK2 基因一起增加，又再推高產量。"
+    src: [green-2010]
+  - condition: t-cell-nk-cell-lymphoma
+    name: "成人 T 細胞白血病／淋巴瘤"
+    text: "27% 的病人腫瘤裡，PD-L1 基因的尾端被打斷；瀰漫性大 B 細胞淋巴瘤是 8%，胃癌 2%。老鼠實驗中，這種變化讓腫瘤躲過免疫攻擊，擋住 PD-1／PD-L1 後又被壓制。"
+    src: [kataoka-2016]
+  - condition: non-small-cell-lung-cancer
+    name: "非小細胞肺癌"
+    text: "切片上有多少癌細胞帶 PD-L1，會影響治療選擇。台灣健保給付第三期病人放化療後用 durvalumab，條件之一就是 PD-L1 至少 1%。"
+    src: [nhi-969]
+medicines:
+  - name: "durvalumab"
+    text: "抓住 PD-L1 的抗體。三期試驗收了 713 位無法開刀的第三期肺癌病人，同步放化療後病情沒有惡化才接著用它。估計五年存活率 42.9%，安慰劑組 33.4%，論文認為副作用可以控制。台灣已核准，健保給付肺癌、膽道癌和肝癌的部分病人。"
+    src: [pacific-5y, tfda, nhi-969]
+  - name: "atezolizumab"
+    text: "同類抗體，台灣核准用於非小細胞肺癌等癌症，2024 年 5 月再核准皮下注射劑。健保給付它和化療併用治療擴散期小細胞肺癌，以及和 bevacizumab 併用治療晚期肝癌。"
+    src: [tfda, nhi-969]
+  - name: "avelumab"
+    text: "用於泌尿道上皮癌化療後的維持治療。700 人的三期試驗，一年存活率 71.3%，只有支持療法的對照組 58.4%；較嚴重的不良事件 47.4% 對 25.2%。台灣已核准，也可用於默克細胞癌和晚期腎細胞癌。"
+    src: [javelin, tfda]
+  - name: "pumitamig（BNT327）"
+    text: "同時抓 PD-L1 和血管生長因子 VEGF 的抗體。三期試驗預計收 750 位 PD-L1 達 50% 的晚期肺癌病人，直接和 pembrolizumab 比，台灣也有醫院參加，預計 2031 年才有主要結果。台灣沒有許可證。"
+    src: [ct-rosetta, tfda]
+testing:
+  text: "用抗體替腫瘤切片染色，數有多少比例的細胞帶 PD-L1，不是驗血，也不是驗基因。麻煩在於各癌症用的門檻不同，1%、5%、50% 都有；有的數癌細胞，有的連免疫細胞一起算，檢測試劑也不一樣。健保也規定，原則上每種藥要用它對應的檢測試劑。"
+  src: [davis-2019, nhi-969]
+taiwan:
+  text: "台灣核准的 PD-L1 抗體有 atezolizumab、durvalumab 和 avelumab。健保 2026 年 12 月版的規定裡，默克細胞癌只給付 avelumab，膽道癌第一線只給付 durvalumab 併用化療。這類藥都要事先審查，每次申請以 12 週為限。PD-L1 的要求依癌別不同：有的要達到 50%，有的只要 1%，也有的不必附報告。"
+  src: [tfda, nhi-969]
+story:
+  text: "這個基因被發現了兩次。1999 年，一個團隊找到它，因為屬於 B7 家族，叫它 B7-H1；當時的實驗看起來，它是在幫 T 細胞加油。隔年，另一個團隊發現它就是 PD-1 的搭檔，取名 PD-L1，而且作用相反，是讓 T 細胞停下來。同一個分子兩個名字、兩種結論，後來證明踩煞車才是它的主要工作。"
+  src: [dong-1999, freeman-2000]
+molecule: pd1-pdl1
+sources:
+  - key: ncbi-cd274
+    title: "CD274 gene（NCBI Gene 摘要）"
+    publisher: "美國國家生物技術資訊中心（NCBI）"
+    url: "https://www.ncbi.nlm.nih.gov/gene/29126"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+    note: "用 NCBI 的 API 讀取這個基因的摘要。"
+  - key: freeman-2000
+    title: "Engagement of the PD-1 immunoinhibitory receptor by a novel B7 family member leads to negative regulation of lymphocyte activation"
+    publisher: "Journal of Experimental Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/11015443/"
+    type: paper
+    lang: en
+    published: "2000-10-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: green-2010
+    title: "Integrative analysis reveals selective 9p24.1 amplification, increased PD-1 ligand expression, and further induction via JAK2 in nodular sclerosing Hodgkin lymphoma"
+    publisher: "Blood"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20628145/"
+    type: paper
+    lang: en
+    published: "2010-07-13"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: kataoka-2016
+    title: "Aberrant PD-L1 expression through 3'-UTR disruption in multiple cancers"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27281199/"
+    type: paper
+    lang: en
+    published: "2016-05-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: pdl1-def
+    title: "Human inherited PD-L1 deficiency is clinically and immunologically less severe than PD-1 deficiency"
+    publisher: "Journal of Experimental Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38634869/"
+    type: paper
+    lang: en
+    published: "2024-04-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhi-969
+    title: "藥品給付規定 9.69 免疫檢查點抑制劑"
+    publisher: "衛生福利部中央健康保險署（成大醫院血液科網站逐字轉載）"
+    url: "https://nhi.hematology.tw/d/9.69"
+    type: regulator
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "健保署 2026-11-23 版；轉載網站逐字收錄健保署條文。"
+  - key: pacific-5y
+    title: "Five-Year Survival Outcomes From the PACIFIC Trial: Durvalumab After Chemoradiotherapy in Stage III Non-Small-Cell Lung Cancer"
+    publisher: "Journal of Clinical Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35108059/"
+    type: paper
+    lang: en
+    published: "2022-02-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: javelin
+    title: "Avelumab Maintenance Therapy for Advanced or Metastatic Urothelial Carcinoma"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32945632/"
+    type: paper
+    lang: en
+    published: "2020-09-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ct-rosetta
+    title: "ROSETTA Lung-202：pumitamig 三期試驗（NCT07361510）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07361510"
+    type: registry
+    lang: en
+    published: "2026-12-16"
+    accessed: "2026-12-25"
+  - key: davis-2019
+    title: "The role of PD-L1 expression as a predictive biomarker: an analysis of all US FDA approvals of immune checkpoint inhibitors"
+    publisher: "Journal for ImmunoTherapy of Cancer"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31655605/"
+    type: paper
+    lang: en
+    published: "2019-10-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: dong-1999
+    title: "B7-H1, a third member of the B7 family, co-stimulates T-cell proliferation and interleukin-10 secretion"
+    publisher: "Nature Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/10581077/"
+    type: paper
+    lang: en
+    published: "1999-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-17, checkedBy: gene-checker-h, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔與健保條文；補上 PACIFIC 的收案條件與 avelumab 的腎細胞癌適應症，手足發病時間改成摘要寫的兩個月內。" }

@@ -1,0 +1,172 @@
+kind: disease
+nameZh: 感染性心內膜炎
+nameEn: Infective endocarditis
+aliases: [細菌性心內膜炎, IE]
+group: heart-vessel
+depth: short
+codes:
+  icd10: [I33, I38]
+spot: m-torso-heart
+picture: heart
+oneLiner: 細菌或黴菌跑進血液，在心臟瓣膜上長成菌團
+summary: 細菌或黴菌從皮膚、牙齦或傷口進入血液，黏在心臟瓣膜上長成菌團，就是感染性心內膜炎。它不常見，但很危險，會破壞瓣膜，碎片還會隨血流堵住其他器官的血管。瓣膜有病或裝過人工瓣膜的人比較容易得。治療要長時間用抗生素，部分人需要開刀。
+mechanism:
+  text: 心臟內膜或瓣膜有異常時，血液裡的細菌比較容易停在上面，和血球結成團塊。團塊會破壞瓣膜，讓血液倒流；掉下來的碎片隨血流跑到身體其他部位，造成堵塞或新的感染。
+  src: [nhlbi-endo, nhlbi-hi-causes]
+causes:
+  - text: 最常見的是金黃色葡萄球菌和鏈球菌。細菌可能從皮膚傷口、牙周病、泌尿道感染、手術或注射毒品進入血液。
+    src: [nhlbi-hi-causes, nhlbi-endo]
+  - text: 風險較高的人包括有瓣膜疾病、先天性心臟病、人工瓣膜，或以前得過這個病的人；裝心律調節器等手術也有感染風險。男性是女性的兩倍，年紀越大越多。
+    src: [nhlbi-endo, nhlbi-hi-causes]
+signs:
+  - text: 發燒、畏寒、夜間盜汗、疲倦、食慾差、體重下降，也可能喘、關節或背痛。皮膚、手掌或腳底可能出現小紅點。症狀可能慢慢出現，也可能突然發作。
+    src: [nhlbi-endo, nhlbi-hi-symptoms]
+detection:
+  - text: 靠血液培養找出是哪一種菌，加上心臟超音波看瓣膜上有沒有團塊。超音波看不清楚時，可以加做其他影像檢查。
+    src: [nhlbi-endo, ie-aha]
+numbers:
+  - label: 台灣的發生率與住院死亡率
+    value: 每年每十萬人 7.6 人；住院死亡率 18%
+    asOf: '2002'
+    src: ie-tw
+    note: 健保資料，1997 到 2002 年，成人、自己原本的瓣膜。資料較舊，80 歲以上每十萬人達 33 人
+    basis: study
+  - label: 台灣換過瓣膜的人之後得病的比例
+    value: 生物瓣膜 3.4%，機械瓣膜 1.9%
+    asOf: '2017'
+    src: ie-tw-valve
+    note: 健保資料，2000 到 2017 年，配對後每組 5,441 人
+    basis: study
+treatments:
+  - kind: drug
+    title: 抗生素
+    text: 依培養結果選藥，以靜脈注射為主，往往要好幾週。POET 試驗有 400 名病情已穩定的人，先打針至少 10 天，之後改成口服的人，死亡、非計畫的手術、栓塞或細菌復發的比例為 9.0%，繼續打針的為 12.1%，達到「不比打針差」的統計標準。
+    src: [poet, nhlbi-endo]
+  - kind: surgery
+    title: 瓣膜手術
+    text: 清掉感染的組織，修補或更換被破壞的瓣膜。右側心臟的感染用藥仍壓不住時，部分病人能靠導管把菌團吸出來。美國心臟協會 2026 年的聲明強調，要由多個專科組成的團隊一起處理。
+    src: [nhlbi-hi-treat, ie-aha]
+taiwan:
+  - text: 看牙前先用抗生素的做法，現在比以前少，是否需要由醫師判斷。台灣健保資料分析約九千名病人，侵入性牙科治療後短期內，沒有看到有臨床意義的風險增加。皮膚傷口則不同：另一項 3,241 人的健保研究發現，傷口治療後兩週內，得病風險約為平時的 1.6 到 2.2 倍。
+    src: [mlp-as, ie-tw-dental, ie-tw-wound]
+research:
+  - title: 好轉的人可以縮短抗生素嗎
+    stage: phase3
+    text: 現行療程最長約 6 週，主要依據專家共識。2026 年發表的 POET II 試驗有 508 名用藥 2 到 4 週後病情穩定的人，提早停藥的一組，6 個月內死亡、非計畫的手術或栓塞的比例為 8.2%，照原定時間的為 10.7%，達到「不比標準療程差」的統計標準；但復發比較多（5.1% 對 1.6%）。
+    src: [poet2]
+trials:
+  cond: infective endocarditis
+companies: []
+related: [aortic-stenosis, mitral-regurgitation, congenital-heart-disease, rheumatic-heart-disease, sepsis]
+glossary: [non-inferiority]
+sources:
+  - key: nhlbi-endo
+    title: "Heart Inflammation - Endocarditis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/heart-inflammation/endocarditis"
+    type: government
+    lang: en
+    published: '2023-10-10'
+    accessed: '2026-12-25'
+  - key: nhlbi-hi-causes
+    title: "Heart Inflammation - Causes and Risk Factors"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/heart-inflammation/causes"
+    type: government
+    lang: en
+    published: '2023-10-10'
+    accessed: '2026-12-25'
+  - key: nhlbi-hi-symptoms
+    title: "Heart Inflammation - Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/heart-inflammation/symptoms"
+    type: government
+    lang: en
+    published: '2023-10-10'
+    accessed: '2026-12-25'
+  - key: ie-aha
+    title: "Infective Endocarditis: Diagnosis, Antibiotic Therapy, and Management: A Scientific Statement From the American Heart Association"
+    publisher: "Circulation"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42708190/"
+    type: paper
+    lang: en
+    published: '2026-09-08'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: ie-tw
+    title: "Epidemiologic features of infective endocarditis in Taiwanese adults involving native valves"
+    publisher: "The American journal of cardiology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/17920371/"
+    type: paper
+    lang: en
+    published: '2007-08-09'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: ie-tw-valve
+    title: "Infective endocarditis after surgical aortic or mitral valve replacement: A nationwide population-based study"
+    publisher: "The Journal of thoracic and cardiovascular surgery"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35086668/"
+    type: paper
+    lang: en
+    published: '2021-12-24'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: poet
+    title: "Partial Oral versus Intravenous Antibiotic Treatment of Endocarditis"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30152252/"
+    type: paper
+    lang: en
+    published: '2018-08-28'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: nhlbi-hi-treat
+    title: "Heart Inflammation - Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/heart-inflammation/treatment"
+    type: government
+    lang: en
+    published: '2023-10-10'
+    accessed: '2026-12-25'
+  - key: mlp-as
+    title: "Aortic stenosis"
+    publisher: "MedlinePlus 醫學百科"
+    url: "https://medlineplus.gov/ency/article/000178.htm"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: ie-tw-dental
+    title: "Risk of Infective Endocarditis After Invasive Dental Treatments: Case-Only Study"
+    publisher: "Circulation"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29674326/"
+    type: paper
+    lang: en
+    published: '2018-07-24'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: ie-tw-wound
+    title: "The Association Between Cutaneous Wounds and Infective Endocarditis: A Nationwide Self-Controlled Case Series Study in Taiwan"
+    publisher: "Korean circulation journal"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40206002/"
+    type: paper
+    lang: en
+    published: '2025-03-25'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: poet2
+    title: "Response-Tailored or Standard-Duration Antibiotic Treatment for Infective Endocarditis"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42663314/"
+    type: paper
+    lang: en
+    published: '2026-08-28'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-1
+  checkedBy: disease-checker-a
+  checkedOn: "2026-12-25"
+  notes: "逐條對過來源；補上兩項抗生素試驗的收案條件與療程，改寫牙科與傷口研究的說法"

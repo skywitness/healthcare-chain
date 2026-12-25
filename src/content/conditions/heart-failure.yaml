@@ -1,0 +1,419 @@
+kind: disease
+nameZh: 心臟衰竭
+nameEn: Heart failure
+aliases: [心衰竭, 鬱血性心臟衰竭, HF]
+group: heart-vessel
+depth: full
+codes:
+  icd10: [I50]
+spot: m-torso-heart
+picture: heart
+oneLiner: 心臟打出的血不夠身體用，水分積在肺和腿
+summary: 心臟衰竭不是心臟停了，而是心臟太弱或太硬，打不出身體需要的血。血液回堵，水就積在肺、腿和肚子，人會喘、會累、會腫。它常是高血壓、冠心病、瓣膜病拖久了的結果。治療靠幾類藥一起用，台灣的醫院登錄顯示，用齊藥物的病人變多以後，一年死亡率也下降了。心臟收縮正常的那一型過去幾乎沒有藥，近幾年才有幾種藥證明能減少住院。
+mechanism:
+  text: 心臟左邊把充氧的血送到全身，右邊把用過的血送去肺部。左心無力時，血液回堵到肺，人就喘、躺平時更明顯；壓力再往回傳到右心，水便積在腳踝、腿和腹部。腎臟和肝臟得到的血變少，也會跟著受損。醫師用射出分率描述左心每次收縮打出多少比例的血，這個數字決定用哪些藥。
+  src: [nhlbi-hf-causes, nhlbi-hf-sym, nhlbi-hf-dx]
+types:
+  - name: 射出分率降低（HFrEF）
+    nameEn: Heart failure with reduced ejection fraction
+    text: 左心收縮無力，每次打出的血在 40% 以下。常見原因是心肌梗塞、冠心病和擴張型心肌病變。
+    src: [nhlbi-hf-dx, nhlbi-hf-causes, ghr-dcm]
+  - name: 射出分率正常（HFpEF）
+    nameEn: Heart failure with preserved ejection fraction
+    text: 收縮正常（50% 以上），但心肌變硬、放鬆不開，裝不滿血。和高血壓、肥胖、糖尿病關係密切，女性較多。
+    src: [nhlbi-hf-dx, nhlbi-hf-causes]
+  - name: 射出分率輕度降低（HFmrEF）
+    nameEn: Heart failure with mildly reduced ejection fraction
+    text: 介於兩者之間，41% 到 49%。健保從 2025 年 3 月起，把 SGLT2 抑制劑的給付放寬到這一群。
+    src: [nhlbi-hf-dx, nhi-sglt2]
+  - name: 右心衰竭
+    nameEn: Right-sided heart failure
+    text: 右心沒力氣把血送進肺部，腿、腹部和頸部的靜脈會腫。最常見的原因是左心先衰竭，其次是肺部疾病和瓣膜問題。
+    src: [nhlbi-hf-causes, nhlbi-hf-sym]
+  - name: 急性心臟衰竭
+    nameEn: Acute heart failure
+    text: 突然發生或突然惡化，可能來自心肌梗塞、傷到心臟的感染或肺栓塞。
+    src: [nhlbi-hf-causes]
+causes:
+  - text: 最常見的來源是其他心臟病：冠心病與心肌梗塞、長期高血壓、瓣膜壞掉、心律不整，以及心肌本身的疾病。
+    src: [nhlbi-hf, nhlbi-hf-causes]
+  - text: 糖尿病、肥胖、慢性腎臟病、睡眠呼吸中止、貧血和甲狀腺疾病會提高風險。65 歲以上的人風險比較高，因為心臟會隨年紀變硬變弱。
+    src: [nhlbi-hf-causes]
+  - text: 抽菸、大量喝酒和使用毒品會傷心臟。部分化學治療和胸部放射線也可能造成心臟衰竭。
+    src: [nhlbi-hf-causes]
+  - text: 有些和遺傳或老化有關，例如 TTR 蛋白質變形後沉積在心臟，讓心臟衰竭越來越嚴重。
+    src: [ghr-ttr, nhlbi-hf-causes]
+signs:
+  - text: 最早常是爬樓梯時喘，之後連穿衣服、在房間走動也喘。有些人平躺就喘不過氣，要墊高枕頭才能睡。
+    src: [nhlbi-hf-sym]
+  - text: 其他表現有疲倦、咳嗽、腳踝和小腿水腫、腹部脹、食慾差、體重在短時間內增加。高齡、少活動的人可能不喘，只覺得累或意識變差。
+    src: [nhlbi-hf-sym]
+detection:
+  - text: 抽血驗利鈉胜肽（BNP 或 NT-proBNP）。心臟吃力時它會升高，可以幫忙分辨喘是不是心臟造成的。
+    src: [nhlbi-hf-dx, hfpef-tw]
+  - text: 心臟超音波是關鍵檢查，直接看心臟收縮、放鬆和瓣膜，算出射出分率，決定屬於哪一型。
+    src: [nhlbi-hf-dx]
+  - text: 接著要找原因：心電圖看心律，冠狀動脈攝影看血管有沒有堵塞，電腦斷層、磁振造影或核子醫學掃描看心臟的構造和功能。
+    src: [nhlbi-hf-dx]
+  - text: 收縮正常的那一型不容易診斷。台灣心臟學會 2024 年指引分兩步：先看症狀、利鈉胜肽和超音波的變化，還不確定時再做運動或心導管的壓力測試。
+    src: [hfpef-tw]
+numbers:
+  - label: 台灣心臟衰竭盛行率的推估
+    value: 2030 年約 2.44%
+    asOf: '2026'
+    src: jcma-hf
+    note: 研究者引用先前的推估，隨人口老化而上升
+    basis: estimate
+  - label: 台灣首次因心臟衰竭住院者的死亡率
+    value: 出院後 1 年 22.5%，3 年 42.8%
+    asOf: '2015'
+    src: hf-tw-trend
+    note: 健保資料庫，2010 到 2012 年首次住院的 124,816 人；住院期間另有 8.5% 死亡。近六成的死亡不是心血管疾病造成的
+    basis: study
+  - label: 台灣用齊三類藥物的病人比例
+    value: 從 20.6% 升到 51.6%
+    asOf: '2022'
+    src: hf-tw-gdmt
+    note: 比較 2013 到 2014 年與 2019 到 2022 年兩次全國登錄，都是射出分率降低的病人
+    basis: study
+care:
+  - when: 射出分率降低
+    text: 目前的標準是幾類藥一起用：擋血管收縮素的藥（或 sacubitril-valsartan）、乙型阻斷劑、醛固酮拮抗劑，再加上 SGLT2 抑制劑。各自從不同方向減輕心臟負擔。台灣前後兩次全國登錄相比，後一批病人用藥比較齊，一年內死亡的風險也低了 25%。
+    src: [jcma-hf, hf-tw-gdmt]
+  - when: 射出分率正常
+    text: 用利尿劑消水腫，用 SGLT2 抑制劑減少惡化，並控制血壓、體重和血糖。台灣指引建議肥胖的病人減重，並在專人指導下運動。
+    src: [hfpef-tw]
+  - when: 用藥後仍不穩定
+    text: 可以裝心臟再同步節律器，讓兩邊心室同時收縮；有致命心律不整風險的人裝植入式去顫器。有些人還需要手術修補心臟的損傷。
+    src: [nhlbi-hf-treat, pacing]
+  - when: 末期
+    text: 藥物和裝置都不夠時，選項是心室輔助器或心臟移植。輔助器可以撐到移植，也可以長期使用。
+    src: [nhlbi-hf-treat]
+treatments:
+  - kind: drug
+    title: SGLT2 抑制劑
+    text: 原本是降血糖藥，後來發現沒有糖尿病的人也能受益。EMPEROR-Reduced 試驗有 3,730 人，追蹤中位數 16 個月，心血管死亡或因心臟衰竭住院的比例，empagliflozin 為 19.4%，安慰劑為 24.7%。生殖道感染比較常見。
+    drugs: [empagliflozin]
+    src: [emperor]
+  - kind: drug
+    title: sacubitril-valsartan
+    text: 一邊擋住血管收縮素，一邊留住身體自己做的利鈉胜肽。PARADIGM-HF 試驗有 8,442 人，心血管死亡或心臟衰竭住院的比例為 21.8%，用 enalapril 的為 26.5%。要注意低血壓、血鉀升高和血管性水腫。
+    drugs: [sacubitril-valsartan]
+    src: [paradigm]
+  - kind: drug
+    title: 乙型阻斷劑與醛固酮拮抗劑
+    text: 乙型阻斷劑讓心跳慢下來；spironolactone 這類藥排掉多餘的水和鹽，但可能讓血鉀太高、影響腎功能。finerenone 是新一代的醛固酮拮抗劑，在 6,001 名射出分率 40% 以上的病人裡，減少了心臟衰竭惡化，但沒有明顯減少心血管死亡。
+    drugs: [finerenone]
+    src: [nhlbi-hf-treat, finearts]
+  - kind: drug
+    title: 利尿劑
+    text: 把多餘的水和鹽排掉，減少心臟要推動的血量，用來消水腫。用太多會讓血壓過低、傷到腎臟。
+    src: [nhlbi-hf-treat]
+  - kind: drug
+    title: 腸泌素類減重藥（肥胖的 HFpEF）
+    text: 兩項試驗合計 1,145 名肥胖病人，semaglutide 用 52 週後，症狀與活動能力的分數比安慰劑多進步 7.5 分（滿分 100），體重多降 8.4%。台灣的週纖達已列入這項用途，限 BMI 30 以上、射出分率正常的成人。
+    drugs: [semaglutide]
+    src: [step-hfpef, tfda]
+  - kind: device
+    title: 節律器與去顫器
+    text: 再同步節律器用在左右心室收縮不同步的人，隨機試驗累計超過一萬人，能改善症狀和心臟功能。去顫器會在致命的心律不整發生時電擊救命。
+    src: [pacing, nhlbi-hf-treat]
+  - kind: transplant
+    title: 心室輔助器與心臟移植
+    text: 輔助器是裝在體內的幫浦，代替心臟打血。末期病人如果其他治療都沒有用，可以評估移植。
+    src: [nhlbi-hf-treat]
+taiwan:
+  - text: 健保給付 dapagliflozin 和 empagliflozin 用於射出分率 40% 以下、已用其他藥物仍有症狀的病人。2025 年 3 月起放寬到 41% 至 49%。射出分率 50% 以上的還沒有納入。
+    src: [nhi-sglt2]
+  - text: sacubitril-valsartan 多半要射出分率 35% 以下，而且加上 SGLT2 抑制劑治療 12 週仍沒改善，才給付。finerenone 台灣已核准用於射出分率 40% 以上的心臟衰竭，但給付規定裡還沒有它。
+    src: [nhi-entresto, nhi-ch2, tfda]
+  - text: TTR 類澱粉心肌病變的 tafamidis 有條件給付，最長 45 個月。vutrisiran 的心肌病變用途 2026 年 8 月才拿到許可證，給付規定還沒列入。
+    src: [nhi-tafamidis, tfda, nhi-ch2]
+research:
+  - title: 補上一片實驗室養出來的心肌
+    stage: phase1
+    text: 德國資助的團隊把誘導型多能幹細胞養成心肌組織，植入衰弱的心臟。2026 年發表的期中結果有 20 人，用最高劑量並完成 3 個月追蹤的 12 人，射出分率平均增加 3.9 個百分點。病人要長期用抗排斥藥，每個人都有不良事件，三人在研究期間過世。試驗沒有對照組，只能說做得到，還不能說有效。
+    src: [biovat]
+  - title: 減重藥能不能減少住院
+    stage: phase3
+    text: SUMMIT 試驗有 731 名肥胖的 HFpEF 病人，用 tirzepatide 的人心血管死亡或心臟衰竭惡化的比例為 9.9%，安慰劑組 15.3%，差別來自惡化變少。心血管死亡是 8 人對 5 人，人數太少，看不出高低。因腸胃副作用停藥的人比較多。台灣的 tirzepatide 許可證沒有心臟衰竭這項用途。
+    src: [summit, tfda]
+  - title: 標準用藥之外，再加一種藥
+    stage: phase3
+    text: 兩項試驗都看死亡或住院，收的是射出分率降低的病人。老藥 digitoxin 在 1,240 人的 DIGIT-HF 試驗成功：追蹤 36 個月，39.5% 對安慰劑的 44.1%，但嚴重不良事件較多（4.7% 對 2.8%）。vericiguat 已核准給最近才惡化過的人，在 6,105 名近期穩定的人身上做的 VICTOR 試驗則沒有達到統計顯著（18.0% 對 19.1%）。兩種藥台灣都有許可證，digitoxin 是 1974 年發的錠劑。
+    src: [digit-hf, victor, tfda]
+  - title: 剪掉 TTR 基因，一次治療
+    stage: phase3
+    text: nex-z 用 CRISPR 關掉肝臟的 TTR 基因，讓身體少做會沉積在心臟的蛋白質。一期試驗的 36 人，血中 TTR 一年後平均少了 90%；14 人有嚴重不良事件，多半和疾病本身有關。三期 MAGNITUDE 試驗預計收 1,200 人，台灣也有試驗點，看能不能減少死亡和住院，預計 2027 年底有主要結果。
+    src: [nexz, magnitude]
+  - title: 限水有沒有必要
+    stage: phase3
+    text: 很多病人被要求少喝水。2026 年的回顧找到四項隨機試驗、682 人，限水沒有減少死亡或住院，反而讓人更口渴。這些試驗人數少、品質多半不佳，作者認為證據不支持把限水當成例行做法。
+    src: [fluid]
+genes:
+  - symbol: TTN
+    text: 做出心肌裡最大的彈簧蛋白。約 15% 到 20% 的擴張型心肌病變和它的變化有關。
+    src: [ghr-ttn]
+  - symbol: TTR
+    text: 做出運送甲狀腺素的蛋白質。變形後會沉積在心肌，80 歲以上的人有一成到兩成五有這種沉積。
+    src: [ghr-ttr]
+trials:
+  cond: AREA[Condition]("heart failure")
+companies: [novartis, astrazeneca, boehringer-ingelheim, bayer, alnylam, eli-lilly, novo-nordisk, medtronic, abbott]
+related: [hypertension, coronary-artery-disease, atrial-fibrillation, dilated-cardiomyopathy, mitral-regurgitation, aortic-stenosis, chronic-kidney-disease, type-2-diabetes]
+glossary: [placebo, biomarker, gene-editing, hormone, cell-therapy]
+sources:
+  - key: nhlbi-hf-causes
+    title: "Heart Failure - Causes and Risk Factors"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/heart-failure/causes"
+    type: government
+    lang: en
+    published: '2022-03-24'
+    accessed: '2026-12-25'
+  - key: nhlbi-hf-sym
+    title: "Heart Failure - Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/heart-failure/symptoms"
+    type: government
+    lang: en
+    published: '2022-03-24'
+    accessed: '2026-12-25'
+  - key: nhlbi-hf-dx
+    title: "Heart Failure - Diagnosis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/heart-failure/diagnosis"
+    type: government
+    lang: en
+    published: '2022-03-24'
+    accessed: '2026-12-25'
+  - key: ghr-dcm
+    title: "Nonsyndromic dilated cardiomyopathy"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/condition/nonsyndromic-dilated-cardiomyopathy/"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nhi-sglt2
+    title: "藥品給付規定 2.16 Dapagliflozin、empagliflozin（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/2.16"
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用逐字轉載的健保條文"
+  - key: nhlbi-hf
+    title: "What Is Heart Failure?"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/heart-failure"
+    type: government
+    lang: en
+    published: '2022-03-24'
+    accessed: '2026-12-25'
+  - key: ghr-ttr
+    title: "TTR gene"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/gene/ttr/"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: hfpef-tw
+    title: "2024 Guidelines of the Taiwan Society of Cardiology for the Diagnosis and Treatment of Heart Failure with Preserved Ejection Fraction"
+    publisher: "Acta Cardiologica Sinica"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38532817/"
+    type: paper
+    lang: en
+    published: '2024-03'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: jcma-hf
+    title: "Temporal and institutional differences in heart failure guideline adherence in Taiwan（全文）"
+    publisher: "Journal of the Chinese Medical Association"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13792611/"
+    type: paper
+    lang: en
+    published: '2026-10-08'
+    accessed: '2026-12-25'
+  - key: hf-tw-trend
+    title: "Nationwide trends in incidence, healthcare utilization, and mortality in hospitalized heart failure patients in Taiwan"
+    publisher: "ESC heart failure"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32924330/"
+    type: paper
+    lang: en
+    published: '2020-09-13'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: hf-tw-gdmt
+    title: "Temporal and institutional differences in heart failure guideline adherence in Taiwan"
+    publisher: "Journal of the Chinese Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42844660/"
+    type: paper
+    lang: en
+    published: '2026-10-08'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: nhlbi-hf-treat
+    title: "Heart Failure - Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/heart-failure/treatment"
+    type: government
+    lang: en
+    published: '2022-03-24'
+    accessed: '2026-12-25'
+  - key: pacing
+    title: "Physiologic Pacing in Heart Failure"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41564398/"
+    type: paper
+    lang: en
+    published: '2026-01-22'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: emperor
+    title: "Cardiovascular and Renal Outcomes with Empagliflozin in Heart Failure"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32865377/"
+    type: paper
+    lang: en
+    published: '2020-08-28'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: paradigm
+    title: "Entresto 美國仿單（2026 年 11 月版）"
+    publisher: "美國 FDA"
+    url: "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/207620s033;218591s003lbl.pdf"
+    type: regulator
+    lang: en
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: finearts
+    title: "Finerenone in Heart Failure with Mildly Reduced or Preserved Ejection Fraction"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39225278/"
+    type: paper
+    lang: en
+    published: '2024-09-01'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: step-hfpef
+    title: "Semaglutide versus placebo in people with obesity-related heart failure with preserved ejection fraction: a pooled analysis of the STEP-HFpEF and STEP-HFpEF DM randomised trials"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38599221/"
+    type: paper
+    lang: en
+    published: '2024-04-07'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: "用成分英文名查詢有效許可證"
+  - key: nhi-entresto
+    title: "藥品給付規定 2.14 Sacubitril+Valsartan（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/2.14"
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用逐字轉載的健保條文"
+  - key: nhi-ch2
+    title: "藥品給付規定第 2 節 心臟血管及腎臟藥物：條文目錄（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/ch/2"
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只用來確認有沒有列出這個藥"
+  - key: nhi-tafamidis
+    title: "藥品給付規定 2.17 Tafamidis（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/2.17"
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用逐字轉載的健保條文"
+  - key: biovat
+    title: "Stem-Cell-Derived Biologic Ventricular Assist Tissue in Heart Failure"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42202318/"
+    type: paper
+    lang: en
+    published: '2026-05-28'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: summit
+    title: "Tirzepatide for Heart Failure with Preserved Ejection Fraction and Obesity"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39555826/"
+    type: paper
+    lang: en
+    published: '2024-11-16'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: digit-hf
+    title: "Digitoxin in Patients with Heart Failure and Reduced Ejection Fraction"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40879434/"
+    type: paper
+    lang: en
+    published: '2025-08-29'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: victor
+    title: "Vericiguat in patients with chronic heart failure and reduced ejection fraction (VICTOR): a double-blind, placebo-controlled, randomised, phase 3 trial"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40897189/"
+    type: paper
+    lang: en
+    published: '2025-08-30'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: nexz
+    title: "CRISPR-Cas9 Gene Editing with Nexiguran Ziclumeran for ATTR Cardiomyopathy"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39555828/"
+    type: paper
+    lang: en
+    published: '2024-11-16'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: magnitude
+    title: "MAGNITUDE：NTLA-2001（nex-z）用於轉甲狀腺素蛋白類澱粉心肌病變的三期試驗（NCT06128629）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06128629"
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: fluid
+    title: "Fluid restriction in patients with heart failure: a systematic review"
+    publisher: "Heart (British Cardiac Society)"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41529956/"
+    type: paper
+    lang: en
+    published: '2026-08-12'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: ghr-ttn
+    title: "TTN gene"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/gene/ttn/"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-1
+  checkedBy: gene-checker-i
+  checkedOn: '2026-12-25'
+  notes: '逐句比對 NHLBI、健保條文、許可證檔與各試驗摘要；釐清兩次登錄的比較方式與 sacubitril-valsartan 給付條件，補上 nex-z 的不良事件。'

@@ -1,0 +1,161 @@
+symbol: CYP2C9
+nameEn: "cytochrome P450 family 2 subfamily C member 9"
+nameZh: "細胞色素 P450 2C9 基因"
+aliases: ["P450IIC9", "CYP2C10"]
+hgnc: "HGNC:2623"
+location: 10q23.33
+product: "CYP2C9，分解藥物的酵素"
+aminoAcids: 490
+group: drug-response
+oneLiner: "分解抗凝血藥、止痛藥等藥物的酵素，快慢因人而異"
+does:
+  text: "CYP2C9 是一種酵素，待在細胞裡叫內質網的膜上，分解類固醇荷爾蒙、脂肪酸，也分解吃進來的藥。抗凝血藥 warfarin、止痛藥 ibuprofen、抗癲癇藥 phenytoin，還有一部分降血糖藥和降血壓藥都會經過它。人類常用的藥，九成以上會經過五種主要的 P450 酵素處理，它是其中一種。"
+  src: [ml-cyp2c9, pharmvar-2c9, crystal-2003]
+changes:
+  text: "研究者用星號替不同版本編號。最常提到的 *2 和 *3，各換掉一個胺基酸，酵素動作就變慢，藥在身體裡待得比較久，出現副作用的機會也升高。兩份都是慢的版本時，差別最大。這是用藥體質，不是一種會自己發作的病：已知和它最有關的狀況，就是對 warfarin 特別敏感。"
+  src: [ml-cyp2c9, pharmvar-2c9]
+conditions:
+  - condition: venous-thromboembolism
+    name: 深部靜脈栓塞與肺栓塞
+    text: "warfarin 用來防止血塊。酵素慢的人用一般的量，藥效可能過頭，造成腦部或腸胃出血，所以用藥期間要由醫師抽血追蹤。"
+    src: [ml-cyp2c9, tfda, han-warfarin]
+  - condition: epilepsy
+    name: 癲癇
+    text: "phenytoin 也由它分解。帶有 *3 的人清除得慢，血液裡的藥會比較多。"
+    src: [phenytoin-2014, pharmvar-2c9]
+  - condition: drug-allergy
+    name: 藥物過敏與史蒂芬斯－強生症候群
+    text: "少數人吃 phenytoin 會發生嚴重的皮膚過敏。台灣、日本和馬來西亞的資料合起來看，帶有 *3 的人，發生的勝算約是沒有帶的人的 11 倍。"
+    src: [phenytoin-2014]
+  - condition: multiple-sclerosis
+    name: 多發性硬化症
+    text: "治療用的 siponimod 靠它分解。兩份都是 *3 的人，血中濃度會高很多，美國仿單列為禁用；亞洲人約 1% 屬於這種。"
+    src: [mayzent]
+medicines:
+  - name: warfarin
+    text: "老牌口服抗凝血藥。台灣核准用於預防和治療靜脈血栓、肺栓塞，以及心房顫動或換心臟瓣膜後的血塊。每個人需要的量差很多，除了 CYP2C9，還要看藥物作用的對象 VKORC1。"
+    src: [tfda, ml-cyp2c9, eu-pact]
+  - name: siponimod
+    text: "治療次發進展型多發性硬化症，台灣有罕見疾病藥物許可證。美國仿單要求用藥前先驗 CYP2C9，因為不同基因型的用法不一樣。"
+    src: [mayzent, tfda]
+  - name: "celecoxib、ibuprofen 等止痛藥"
+    text: "台灣精準醫療計畫的資料裡，酵素功能很差的人，吃這類藥比較容易上消化道出血，但人數很少。高血壓、糖尿病和同時吃的藥，影響比基因大得多。"
+    src: [tpmi-2025]
+testing:
+  text: "美國仿單要求用 siponimod 前先驗。為了 warfarin 先驗，證據不一：歐洲 455 人的試驗裡，依基因調整的一組在頭 12 週有 67.4% 的時間凝血程度剛好，一般做法是 60.3%；320 位漢人的試驗看不到好處，勤抽血追蹤也能控制好。台灣有兩張檢測套組的許可證，分別看 *2 和 *3，少見的版本驗不出來。基因型只是參考，藥量由醫師決定。"
+  src: [mayzent, eu-pact, han-warfarin, tfda-device]
+taiwan:
+  text: "2026 年發表的台大醫院資料裡，3,562 人中有 6.1% 屬於代謝偏慢的一型，不比歐洲人多。長庚醫院團隊的貢獻在 phenytoin：只驗 *3，抓不到大部分會過敏的人；再加上三種 HLA-B 型別，台灣病人裡能抓到 71.9%，代價是沒有過敏的人也有兩成多被判為高風險。"
+  src: [wes-tw, phenytoin-2019]
+story:
+  text: "人類的 P450 酵素怎麼抓住藥，長年沒有人看過。2003 年，英國劍橋的 Astex 公司把 CYP2C9 抓著 warfarin 的樣子解了出來，結果和預想的不同：藥卡在一個過去不知道的口袋。作者推測，酵素可能同時容得下不只一種分子，這或許能解釋為什麼有些藥一起吃會互相干擾。這一頁的分子圖，畫的就是它們兩個。"
+  src: [crystal-2003]
+molecule: cyp2c9-warfarin
+sources:
+  - key: ml-cyp2c9
+    title: "CYP2C9 gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/cyp2c9/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: pharmvar-2c9
+    title: "PharmVar GeneFocus: CYP2C9"
+    publisher: "Clinical Pharmacology and Therapeutics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34109627/"
+    type: paper
+    lang: en
+    published: "2021-07-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: crystal-2003
+    title: "Crystal structure of human cytochrome P450 2C9 with bound warfarin"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/12861225/"
+    type: paper
+    lang: en
+    published: "2003-07-13"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到有效的許可證。"
+  - key: phenytoin-2014
+    title: "Genetic variants associated with phenytoin-related severe cutaneous adverse reactions"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/25096692/"
+    type: paper
+    lang: en
+    published: "2014-08-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: mayzent
+    title: "Mayzent（siponimod）美國仿單，2026 年 6 月版"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22MAYZENT%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-06-30"
+    accessed: "2026-12-25"
+  - key: eu-pact
+    title: "A randomized trial of genotype-guided dosing of warfarin（EU-PACT）"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/24251363/"
+    type: paper
+    lang: en
+    published: "2013-11-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tpmi-2025
+    title: "Clinical impact of pharmacogenetic risk variants in a large chinese cohort"
+    publisher: "Nature Communications"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40634300/"
+    type: paper
+    lang: en
+    published: "2025-07-09"
+    accessed: "2026-12-25"
+    note: "台灣精準醫療計畫的資料；摘要讀自 PubMed，全文讀自 Europe PMC 官方 API。"
+  - key: han-warfarin
+    title: "Pharmacogenetic dosing of warfarin in the Han-Chinese population: a randomized trial"
+    publisher: "Pharmacogenomics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/28112575/"
+    type: paper
+    lang: en
+    published: "2017-01-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda-device
+    title: "全部醫療器材許可證資料集（衛署醫器製字第 003028、003029、003044 號）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.fda.gov.tw/data/opendata/export/68/csv"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: wes-tw
+    title: "Pharmacogenomic Calling From Whole-Exome Sequencing in the Taiwanese Population-A Real-World Experience"
+    publisher: "Molecular Genetics & Genomic Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41559003/"
+    type: paper
+    lang: en
+    published: "2026-01"
+    accessed: "2026-12-25"
+    note: "台大醫院 3,562 人的資料；摘要讀自 PubMed，全文讀自 Europe PMC 官方 API。"
+  - key: phenytoin-2019
+    title: "HLA Alleles and CYP2C9*3 as Predictors of Phenytoin Hypersensitivity in East Asians"
+    publisher: "Clinical Pharmacology and Therapeutics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30270535/"
+    type: paper
+    lang: en
+    published: "2018-09-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-18, checkedBy: gene-checker-h, checkedOn: "2026-12-25", notes: "逐句比對來源、論文全文、許可證檔與醫材許可證；siponimod 用藥前檢測註明是美國仿單要求，補試驗觀察時間，並註明基因型只是參考。" }

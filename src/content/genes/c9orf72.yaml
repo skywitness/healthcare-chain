@@ -1,0 +1,149 @@
+symbol: C9orf72
+nameEn: "C9orf72-SMCR8 complex subunit"
+nameZh: "9 號染色體開放讀框 72 基因"
+aliases: ["chromosome 9 open reading frame 72", "DENND9", "DENNL72"]
+hgnc: "HGNC:28337"
+location: 9p21.2
+product: "C9orf72 蛋白，參與細胞內的運送與回收"
+aminoAcids: 481
+group: brain
+oneLiner: "一段六個字母重複太多次，會傷害神經細胞"
+does:
+  text: "這個基因做出的蛋白質在神經細胞裡很多。它和 SMCR8、WDR41 兩個夥伴湊成一組，養分不足時會移到溶酶體上；溶酶體是細胞的回收站。這組蛋白質能調節細胞內負責運送的小開關。這些工作是近年才慢慢看清楚的，還有很多細節不明。"
+  src: [ml-c9, structure]
+changes:
+  text: "基因裡有一段六個字母 GGGGCC，重複 30 次以內看來沒有影響，病人則長得多；到底超過幾次會致病還沒有定論，英國的研究以超過 100 次當標準。太長的重複會同時惹出三種麻煩：正常蛋白質變少、抄出來的 RNA 黏成團、還做出一串串本來不該有的小蛋白質。它的影響因人而異，英國資料估計，帶有長重複的人到 80 歲約 66% 得到漸凍症或失智症，沒有的人約 5.8%。"
+  src: [ml-c9, lancet-c9, ukb]
+conditions:
+  - condition: als
+    name: 肌萎縮性脊髓側索硬化症（漸凍症）
+    text: "歐洲家族性漸凍症裡，33.7% 有這種長重複，亞洲只有 2.3%；沒有家族史的病人裡也找得到。發病多在 50 到 64 歲，但從 20 歲到九十幾歲都有人發病。"
+    src: [epi, gr-c9]
+  - condition: frontotemporal-dementia
+    name: 額顳葉失智症
+    text: "影響的是個性、行為和語言。同一個家族裡，有人得失智症、有人得漸凍症，也有人兩種都有，醫師無法事先判斷會是哪一種。"
+    src: [ml-c9, gr-c9]
+medicines:
+  - name: "BIIB078（已停止開發）"
+    text: "反義寡核苷酸，目標是清掉重複抄出來的 RNA。一期試驗 106 人，沒有降低神經損傷指標，病人也沒有比安慰劑組好；常見跌倒、頭痛和穿刺造成的疼痛。2025 年的回顧認為，這類藥失敗，可能是因為只處理了三種麻煩中的一種。"
+    src: [biib078, lancet-c9]
+  - name: "用 CRISPR 剪掉重複"
+    text: "直接把長重複從 DNA 剪掉。2026 年的研究替導引 RNA 加上化學保護，讓它更耐用，在培養的細胞裡成功剪掉重複，有毒的 RNA 團也變少。目前還在實驗室，要送進人腦仍是大難題。"
+    src: [cas12a]
+testing:
+  text: "重複次數要用專門的方法數，和一般的定序分開做。2023 年的共識把它列為漸凍症病人基因檢測的基本項目。但數字只說明有沒有長重複，不能預測何時發病、會得哪一種，也有人一輩子沒有症狀。健康的家屬決定驗不驗之前，適合先做遺傳諮詢。"
+  src: [guideline, gr-c9]
+taiwan:
+  text: "長重複最早在歐洲裔病人身上發現，台灣團隊 2012 年證實台灣也有：22 名家族性漸凍症病人中有 4 人，102 名沒有家族史的病人中有 2 人。300 名健康人的重複次數都在 3 到 15 次之間。人數不多，但可見台灣病人也有這種變化。"
+  src: [tw-c9]
+story:
+  text: "早先的研究已經把一批同時有漸凍症和額顳葉失智症的家族，追到 9 號染色體的短臂。2011 年答案揭曉：錯不在寫蛋白質的段落，而是旁邊六個字母重複太多次。這個基因當時還沒有正式名字，只有流水號，意思是「9 號染色體第 72 號開放讀框」，一直用到今天。"
+  src: [c9-a, hgnc-c9]
+sources:
+  - key: ml-c9
+    title: "C9orf72 gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/c9orf72/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: structure
+    title: "Structure of the C9orf72 ARF GAP complex that is haploinsufficient in ALS and FTD"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32848248/"
+    type: paper
+    lang: en
+    published: "2020-08-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: lancet-c9
+    title: "Amyotrophic lateral sclerosis caused by hexanucleotide repeat expansions in C9orf72: from genetics to therapeutics"
+    publisher: "The Lancet Neurology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39986312/"
+    type: paper
+    lang: en
+    published: "2025-03"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ukb
+    title: "Neurodegenerative disease in C9orf72 repeat expansion carriers: population risk and effect of UNC13A"
+    publisher: "Brain"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40682810/"
+    type: paper
+    lang: en
+    published: "2025-11-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: epi
+    title: "Genetic epidemiology of amyotrophic lateral sclerosis: a systematic review and meta-analysis"
+    publisher: "Journal of Neurology, Neurosurgery, and Psychiatry"
+    url: "https://pubmed.ncbi.nlm.nih.gov/28057713/"
+    type: paper
+    lang: en
+    published: "2017-01-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: gr-c9
+    title: "C9orf72 Frontotemporal Dementia and/or Amyotrophic Lateral Sclerosis（GeneReviews）"
+    publisher: "華盛頓大學 GeneReviews，美國國家醫學圖書館收錄"
+    url: "https://pubmed.ncbi.nlm.nih.gov/25577942/"
+    type: paper
+    lang: en
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 上的章節摘要。"
+  - key: biib078
+    title: "Safety, tolerability, and pharmacokinetics of antisense oligonucleotide BIIB078 in adults with C9orf72-associated amyotrophic lateral sclerosis: a phase 1, randomised, double blinded, placebo-controlled, multiple ascending dose study"
+    publisher: "The Lancet Neurology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39059407/"
+    type: paper
+    lang: en
+    published: "2024-07-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: cas12a
+    title: "Excision of the disease-causing C9ORF72 repeat expansion with fully chemically protected Cas12a CRISPR RNAs"
+    publisher: "Nucleic Acids Research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43190383/"
+    type: paper
+    lang: en
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: guideline
+    title: "Evidence-based consensus guidelines for ALS genetic testing and counseling"
+    publisher: "Annals of Clinical and Translational Neurology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37691292/"
+    type: paper
+    lang: en
+    published: "2023-09-10"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-c9
+    title: "A hexanucleotide repeat expansion in C9ORF72 causes familial and sporadic ALS in Taiwan"
+    publisher: "Neurobiology of Aging"
+    url: "https://pubmed.ncbi.nlm.nih.gov/22673113/"
+    type: paper
+    lang: en
+    published: "2012-06-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: c9-a
+    title: "Expanded GGGGCC hexanucleotide repeat in noncoding region of C9ORF72 causes chromosome 9p-linked FTD and ALS"
+    publisher: "Neuron"
+    url: "https://pubmed.ncbi.nlm.nih.gov/21944778/"
+    type: paper
+    lang: en
+    published: "2011-09-21"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: hgnc-c9
+    title: "C9orf72 基因登錄資料"
+    publisher: "HUGO 基因命名委員會（HGNC）"
+    url: "https://rest.genenames.org/fetch/symbol/C9orf72"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+    note: "舊名與別名見 prev_symbol、prev_name 欄位。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-16, checkedBy: gene-checker-g, checkedOn: "2026-12-25", notes: "逐句比對來源；重複次數的界線寫明還沒有定論，補上沒有長重複的人作比較，刪掉摘要沒寫的醫院名稱。" }

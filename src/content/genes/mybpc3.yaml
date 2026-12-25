@@ -1,0 +1,157 @@
+symbol: MYBPC3
+nameEn: "myosin binding protein C3"
+nameZh: "心肌肌凝蛋白結合蛋白 C 基因"
+aliases: ["cMyBP-C", "FHC", "CMH4"]
+hgnc: "HGNC:7551"
+location: 11p11.2
+product: "心肌肌凝蛋白結合蛋白 C，調整心肌收縮的蛋白質"
+aminoAcids: 1274
+group: heart
+oneLiner: "替心肌收縮調速，壞掉一份，心肌可能越長越厚"
+does:
+  text: "心肌細胞裡排滿一節一節的肌節，每一節都有粗絲和細絲。心臟跳一下，就是細絲沿著粗絲滑過去，肌節變短，然後放開。MYBPC3 做出的蛋白質附在粗絲上，像調速器，控制滑動的快慢。研究者認為它也是支架，讓收縮用的蛋白質排得整齊。"
+  src: [ml-mybpc3]
+changes:
+  text: "致病變化有的讓蛋白質變少，有的讓它短了一截、裝不進肌節，有的只換掉一個胺基酸，但功能不對。結果都差不多：心肌收縮過度、放鬆太慢。為什麼會因此變厚，還沒有完全弄清楚。帶有變化不一定發病，發病也有早晚：冰島有一種常見的致病變化，帶有它的親屬在 40 歲以前，男性 39%、女性 9% 心肌變厚；過了 60 歲，兩者都超過八成。"
+  src: [ml-mybpc3, hcm-jama, iceland-2020]
+conditions:
+  - condition: hypertrophic-cardiomyopathy
+    name: 肥厚型心肌病變
+    text: "這種病最常見的遺傳原因。全球約每 500 人有 1 人得病，多數人壽命正常，每年約 0.8% 發生心因性猝死。"
+    src: [ml-mybpc3, hcm-jama]
+  - condition: heart-failure
+    name: 心臟衰竭
+    text: "南亞人特有一種少了 25 個鹼基的 MYBPC3，和心肌病變、心臟衰竭有關。帶有它的人會不會發病，還要看別的基因變化、其他風險因素和生活習慣。"
+    src: [south-asia-mybpc3]
+medicines:
+  - name: "TN-201（基因治療）"
+    text: "用 AAV9 病毒把正常的 MYBPC3 送進心肌，靜脈注射一次。到 2026 年 11 月有 9 人用過，追蹤一年以上的 6 人，心肌重量指數下降 10% 到 37%；沒有對照組。最常見的副作用是肝指數上升，沒有症狀；有一人出現血栓性微血管病變，用藥後恢復。公司 2026 年 12 月表示，要找合作夥伴出資，再做後期試驗。台灣沒有核准。"
+    src: [tenaya-2026, nct-tn201, tfda]
+  - name: mavacamten
+    text: "不看是哪個基因出錯，直接讓用力過頭的心肌放鬆，用在有症狀的阻塞型病人。台灣 2025 年核准，健保 2026 年 4 月起有條件給付。它可能讓心臟收縮太弱，續用時要看心臟超音波。"
+    src: [hcm-jama, tfda, nhi-camzyos]
+testing:
+  text: "多半先驗已經確診的病人。找到致病變化，家人就能只查同一個位置，及早知道誰要追蹤。限制有兩個：依現在較嚴格的標準，成人病人只有約三分之一找得到；許多變化證據不夠，還不能認定會致病。台灣心臟學會 2026 年的專家共識，把基因檢測和家族篩檢都列為診斷的一環。"
+  src: [hcm-test-2022, hcm-jama, hcm-tsoc]
+taiwan:
+  text: "研究者讀了臺灣人體生物資料庫 1,514 位健康民眾的全基因體，檢查和心因性猝死有關的主要基因。多達 45% 的人至少帶有一個少見變異；MYBPC3 等基因的變異比歐美人多，偶然帶有致病變化的比例也以它最高。這些人都是健康的志願者，可見「少見」不等於有害，帶有致病變化也不等於已經生病。"
+  src: [sads-tw-2020]
+story:
+  text: "2017 年，美國奧勒岡的團隊宣布用 CRISPR 修好人類胚胎裡來自父親的 MYBPC3 變化。奇怪的是，胚胎沒有用研究者給的範本，而是照著母親那份正常的基因修。作者當時就說，用在人身上之前還有很多問題要弄清楚。2020 年，另一個團隊拿別的基因在胚胎做實驗，發現約一半的斷口沒有接回去，有些還掉了一大段染色體，父親那份基因因此測不到。作者認為，要在胚胎裡修正基因，困難比想像中大。"
+  src: [embryo-2017, zuccaro-2020]
+sources:
+  - key: ml-mybpc3
+    title: "MYBPC3 gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/mybpc3/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: hcm-jama
+    title: "Hypertrophic Cardiomyopathy: A Review"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43071397/"
+    type: paper
+    lang: en
+    published: "2026-12-22"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: iceland-2020
+    title: "Hypertrophic cardiomyopathy in myosin-binding protein C (MYBPC3) Icelandic founder mutation carriers"
+    publisher: "Open Heart"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32341788/"
+    type: paper
+    lang: en
+    published: "2020-04-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: south-asia-mybpc3
+    title: "Genetic, clinical, molecular, and pathogenic aspects of the South Asian-specific polymorphic MYBPC3Δ25bp variant"
+    publisher: "Biophysical Reviews"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32656747/"
+    type: paper
+    lang: en
+    published: "2020-07-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tenaya-2026
+    title: "Tenaya Announces Clinical-Stage Portfolio Prioritization; Positive Data and Regulatory Feedback Inform Late-Stage Development of Gene Therapy Programs"
+    publisher: "Tenaya Therapeutics（新聞稿，Finviz 轉載）"
+    url: "https://finviz.com/news/434658/tenaya-announces-clinical-stage-portfolio-prioritization-positive-data-and-regulatory-feedback-inform-late-stage-development-of-gene-therapy-programs-focused-on-advancing-tn-301-small-molecule-into-phase-2"
+    type: press-release
+    lang: en
+    published: "2026-12-17"
+    accessed: "2026-12-25"
+    note: "公司官網與 GlobeNewswire 不開放自動讀取，讀的是 Finviz 刊登的同一篇新聞稿。"
+  - key: nct-tn201
+    title: "Multi-center, Open-label, Single-ascending Dose Study of Safety and Tolerability of TN-201 in Adults With Symptomatic MYBPC3 Mutation-associated HCM（NCT05836259）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05836259"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到有效的許可證。"
+  - key: nhi-camzyos
+    title: "藥品給付規定 2.19 Mavacamten（健保署 2026-11-23 版）"
+    publisher: "成大醫院血液科「事審救星」，逐字轉載健保署條文"
+    url: "https://nhi.hematology.tw/d/2.19"
+    type: government
+    lang: zh-TW
+    published: "2026-04-01"
+    accessed: "2026-12-25"
+  - key: hcm-test-2022
+    title: "Diagnostic validity and clinical utility of genetic testing for hypertrophic cardiomyopathy: a systematic review and meta-analysis"
+    publisher: "Open Heart"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35387861/"
+    type: paper
+    lang: en
+    published: "2022-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: hcm-tsoc
+    title: "2026 Expert Consensus Recommendations on Hypertrophic Cardiomyopathy: A Report of the Task Force of the Taiwan Society of Cardiology"
+    publisher: "Acta Cardiologica Sinica"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42205123/"
+    type: paper
+    lang: en
+    published: "2026-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: sads-tw-2020
+    title: "Prevalence of sudden arrhythmic death syndrome-related genetic mutations in an Asian cohort of whole genome sequence"
+    publisher: "Europace"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32594176/"
+    type: paper
+    lang: en
+    published: "2020-08-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: embryo-2017
+    title: "Correction of a pathogenic gene mutation in human embryos"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/28783728/"
+    type: paper
+    lang: en
+    published: "2017-08-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: zuccaro-2020
+    title: "Allele-Specific Chromosome Removal after Cas9 Cleavage in Human Embryos"
+    publisher: "Cell"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33125898/"
+    type: paper
+    lang: en
+    published: "2020-10-29"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-18, checkedBy: gene-checker-i, checkedOn: "2026-12-25", notes: "TN-201 補上試驗登記來源與最常見副作用；冰島數字改為親屬；刪去來源沒寫的家族風險判斷。" }

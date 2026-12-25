@@ -1,0 +1,158 @@
+symbol: UGT1A1
+nameEn: "UDP glucuronosyltransferase family 1 member A1"
+nameZh: "UDP-葡萄糖醛酸轉移酶 1A1 基因"
+aliases: ["UGT1A", "UGT1", "GNT1"]
+hgnc: "HGNC:12530"
+location: 2q37.1
+product: "UGT1A1，讓膽紅素能排出體外的酵素"
+aminoAcids: 533
+group: drug-response
+oneLiner: "把膽紅素變成排得掉的樣子，也替一種化療藥解毒"
+does:
+  text: "紅血球老了會被拆掉，留下橘黃色的膽紅素。剛產生的膽紅素不溶於水，有毒，太多會傷到大腦。UGT1A1 在肝細胞裡替它接上葡萄糖醛酸，讓它能溶解、沒有毒性，再跟著膽汁排出去。人體只有這種酵素做得到。化療藥 irinotecan 的活性成分 SN-38，也靠它接上同樣的東西才失去作用。"
+  src: [ml-ugt1a1, mlc-gilbert, camptosar]
+changes:
+  text: "剩下多少功能，決定病情輕重。剩約三成是吉伯特症候群，通常沒事；不到兩成是第二型克里格勒－納賈爾症候群；完全沒有是第一型，膽紅素會毒害大腦。最常見的變化有兩種：*28 在調控區，一段 TA 多重複一次，酵素做得少，歐美和非洲裔較多；*6 是第 71 個胺基酸由甘胺酸換成精胺酸，東亞人較多。"
+  src: [ml-ugt1a1, mlc-gilbert, camptosar]
+conditions:
+  - name: "吉伯特症候群（Gilbert syndrome）"
+    text: "美國估計有 3% 到 7% 的人是這種體質。空腹、脫水、生病或劇烈運動時，膽紅素會稍微升高，很少明顯發黃；約三成的人是抽血才知道。"
+    src: [mlc-gilbert]
+  - condition: neonatal-jaundice
+    name: 新生兒黃疸
+    text: "國泰醫院比較 123 名黃疸嬰兒和 218 名健康嬰兒，帶兩份 *6 的寶寶，膽紅素更容易超過 20 mg/dL，黃疸也拖得比較久。"
+    src: [tw-jaundice-2002]
+  - name: "克里格勒－納賈爾症候群（Crigler-Najjar syndrome）"
+    text: "非常罕見，兩份基因都壞了才會得。最嚴重的第一型要每天長時間照光壓住黃疸；照光只能控制一部分，目前要換肝才能解決。"
+    src: [ml-ugt1a1, cn-gt-2023]
+  - condition: colorectal-cancer
+    name: 大腸直腸癌
+    text: "用 irinotecan 時，帶兩份 *28、兩份 *6 或各一份的人，嚴重白血球過低的風險較高。"
+    src: [camptosar]
+medicines:
+  - name: irinotecan
+    text: "台灣核准用於晚期大腸直腸癌，微脂體劑型用於轉移性胰臟癌。美國仿單請醫師考慮先驗 *28 和 *6，並把結果納入起始用量的考量。"
+    src: [tfda, camptosar]
+  - drug: sacituzumab-govitecan
+    name: sacituzumab govitecan
+    text: "抗體藥物複合體，把 SN-38 送進乳癌細胞，台灣已核准用於三陰性等類型的乳癌。四項試驗 999 人合起來看，帶兩份 *28 的人出現嚴重副作用的勝算，約是沒有這種變異的人的 7 倍。"
+    src: [sg-meta-2026, tfda]
+  - name: "GNT0003（基因治療）"
+    text: "用病毒把正常的基因送進肝臟，對象是克里格勒－納賈爾症候群。五人的早期試驗沒有對照組，用較高劑量的三人在一年半後的追蹤時仍不必照光，膽紅素也在試驗設定的安全線下；較低劑量的兩人沒有達標。常見頭痛和肝指數上升。2026 年 11 月，同一團隊又發表持久性的追蹤。台灣沒有核准。"
+    src: [cn-gt-2023, cn-gt-2026]
+testing:
+  text: "吉伯特症候群常是例行抽血時發現膽紅素偏高。驗基因的主要用途在化療前：先知道代謝快慢，醫師可以預估 irinotecan 讓白血球掉太低的風險。要注意驗的是哪幾種變異，東亞人只看 *28 會漏掉 *6。基因也不是唯一的因素，帶有吉伯特變異的人，不是每個都會膽紅素偏高。"
+  src: [mlc-gilbert, camptosar, ugt1a1-asia-2022]
+taiwan:
+  text: "2026 年發表的台大醫院資料裡，3,562 人有 7.0% 屬於代謝很差的一型。東亞新生兒黃疸的主要遺傳原因是兩份 *6。高雄醫學大學附設醫院等做過一項隨機試驗，213 位轉移性大腸直腸癌病人裡，一半先驗 UGT1A1、再依結果逐步加量 irinotecan，病情沒有惡化的時間和存活都比沒驗的一組長，嚴重副作用沒有明顯增加。"
+  src: [wes-tw, ugt1a1-asia-2022, pure-fist]
+story:
+  text: "吉伯特症候群的人，酵素只剩三成，但十位病人的蛋白質配方從頭讀到尾，竟然全部正常。1995 年，荷蘭阿姆斯特丹的團隊往前找，在決定「做多少」的調控區找到答案：正常人的 TA 重複六次，病人兩份都是七次，多兩個字母，酵素就做得少。一般人的基因裡，這個版本也占四成，所以光有它，還不一定會出現症狀。"
+  src: [bosma-1995]
+sources:
+  - key: ml-ugt1a1
+    title: "UGT1A1 gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/ugt1a1/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlc-gilbert
+    title: "Gilbert syndrome"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/condition/gilbert-syndrome/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: camptosar
+    title: "Camptosar（irinotecan）美國仿單，2026 年 5 月版"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22CAMPTOSAR%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-05-12"
+    accessed: "2026-12-25"
+  - key: tw-jaundice-2002
+    title: "Relationship between bilirubin UDP-glucuronosyl transferase 1A1 gene and neonatal hyperbilirubinemia"
+    publisher: "Pediatric Research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/12357057/"
+    type: paper
+    lang: en
+    published: "2002-10"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: cn-gt-2023
+    title: "Gene Therapy in Patients with the Crigler-Najjar Syndrome"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37585628/"
+    type: paper
+    lang: en
+    published: "2023-08-17"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到有效的許可證。"
+  - key: sg-meta-2026
+    title: "UGT1A1 and Sacituzumab Govitecan Toxicity: A Systematic Review and Meta-Analysis"
+    publisher: "Clinical Pharmacology and Therapeutics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40936312/"
+    type: paper
+    lang: en
+    published: "2025-09-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: cn-gt-2026
+    title: "Durability of Gene Therapy in Patients with Crigler-Najjar Syndrome"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42981578/"
+    type: paper
+    lang: en
+    published: "2026-11-05"
+    accessed: "2026-12-25"
+    note: "這是一篇沒有摘要的投書，只讀到 PubMed 上的題目、作者與日期；期刊全文不開放自動讀取。"
+  - key: ugt1a1-asia-2022
+    title: "Bilirubin metabolism and UDP-glucuronosyltransferase 1A1 variants in Asians: Pathogenic implications and therapeutic response"
+    publisher: "The Kaohsiung Journal of Medical Sciences"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35942604/"
+    type: paper
+    lang: en
+    published: "2022-08-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: wes-tw
+    title: "Pharmacogenomic Calling From Whole-Exome Sequencing in the Taiwanese Population-A Real-World Experience"
+    publisher: "Molecular Genetics & Genomic Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41559003/"
+    type: paper
+    lang: en
+    published: "2026-01"
+    accessed: "2026-12-25"
+    note: "台大醫院 3,562 人的資料；摘要讀自 PubMed，全文讀自 Europe PMC 官方 API。"
+  - key: pure-fist
+    title: "Determination of the UGT1A1 polymorphism as guidance for irinotecan dose escalation in metastatic colorectal cancer treated with first-line bevacizumab and FOLFIRI (PURE FIST)"
+    publisher: "European Journal of Cancer"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32829105/"
+    type: paper
+    lang: en
+    published: "2020-08-20"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: bosma-1995
+    title: "The genetic basis of the reduced expression of bilirubin UDP-glucuronosyltransferase 1 in Gilbert's syndrome"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/7565971/"
+    type: paper
+    lang: en
+    published: "1995-11-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-18, checkedBy: gene-checker-h, checkedOn: "2026-12-25", notes: "逐句比對來源、美國仿單、許可證檔與台灣研究全文；刪去起始用量的指示口氣，基因治療補上無對照組與低劑量組未達標，大腸直腸癌用字依許可證。" }

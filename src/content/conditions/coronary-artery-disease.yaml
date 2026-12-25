@@ -1,0 +1,472 @@
+kind: disease
+nameZh: 冠狀動脈疾病與心肌梗塞
+nameEn: Coronary artery disease and myocardial infarction
+aliases: [冠心病, 缺血性心臟病, 狹心症, 心肌梗塞, CAD]
+group: heart-vessel
+depth: full
+codes:
+  icd10: [I20-I25]
+spot: m-torso-heart
+picture: heart
+oneLiner: 供血給心臟的動脈變窄或堵住，心肌缺氧甚至壞死
+summary: 冠狀動脈是專門供血給心臟肌肉的血管。脂肪和膽固醇在血管壁堆成斑塊，血管變窄，活動時就可能胸悶；斑塊破裂、長出血塊把血管堵死，就是心肌梗塞，心肌幾分鐘內就開始壞死。治療分兩部分：急性期盡快打通血管，平時用藥物壓低膽固醇、防止血塊。近兩年的大型試驗讓一些老習慣改變，例如心臟功能正常的人，心肌梗塞後不一定需要乙型阻斷劑。
+mechanism:
+  text: 斑塊由脂肪、膽固醇、鈣和其他物質組成，會在動脈壁上慢慢堆積，讓血管變硬變窄，這個過程叫動脈粥狀硬化。心臟用力時需要更多血，血管卻供應不上，就會心絞痛。斑塊也讓血塊容易形成；血塊完全堵住血流，下游的心肌缺氧死亡，就是心肌梗塞。少數人的大血管沒有堵塞，問題出在血管痙攣或心臟裡的小血管。
+  src: [nhlbi-cad-causes, who-mi]
+types:
+  - name: 穩定型心絞痛（慢性冠心症）
+    nameEn: Chronic coronary disease
+    text: 走路、爬樓梯或有壓力時胸悶，休息後緩解。症狀可能隨斑塊變大而加重。
+    src: [nhlbi-cad-sym]
+  - name: ST 段上升型心肌梗塞（STEMI）
+    nameEn: ST-segment elevation myocardial infarction
+    text: 心電圖上有特定變化，通常代表血管完全堵住，要盡快打通。台灣 2015 年的住院死亡率是 7.6%。
+    src: [who-mi, ami-tw-2015]
+  - name: 非 ST 段上升型心肌梗塞（NSTEMI）
+    nameEn: Non-ST-segment elevation myocardial infarction
+    text: 通常是血管部分堵住，一樣要緊急處理。2015 年台灣的 NSTEMI 是 STEMI 的 2.47 倍，住院死亡率 13.5%，和 2013 年的 13.3% 差不多，沒有像 STEMI 一樣下降。
+    src: [who-mi, ami-tw-2015]
+  - name: 微血管冠心病與血管痙攣
+    nameEn: Coronary microvascular disease and vasospasm
+    text: 大血管看起來沒有嚴重阻塞，但小血管堆了斑塊、該擴張時不擴張，或血管突然收緊，一樣會讓心肌缺血。
+    src: [nhlbi-cad-causes]
+causes:
+  - text: 最主要的三個風險因素是高血壓、膽固醇過高和抽菸。糖尿病、體重過重和不活動也會加快斑塊堆積。
+    src: [nhlbi-cad-risk]
+  - text: 年紀越大風險越高。男性約從 45 歲起明顯上升，女性在停經前風險較低，55 歲左右上升得比較快。
+    src: [nhlbi-cad-risk]
+  - text: 父親或兄弟在 55 歲前、母親或姊妹在 65 歲前得病，就算早發的家族史，風險比較高。遺傳性的高膽固醇會讓人四、五十歲就發病。
+    src: [nhlbi-cad-risk, ghr-ldlr]
+  - text: 空氣汙染、二手菸、長工時和睡不好也有影響。天氣變冷時血壓容易升高，可能誘發心絞痛或心肌梗塞。
+    src: [nhlbi-cad-risk, hpa-119]
+signs:
+  - text: 典型的心絞痛是胸口有壓迫、緊縮或灼熱感，用力時出現、休息後消失，也可能傳到肩膀、手臂、脖子、下巴或背部。有些人一直沒有症狀，直到心肌梗塞才發現。
+    src: [nhlbi-cad-sym]
+  - text: 心肌梗塞的胸痛通常不會因為休息就好，常伴隨冒冷汗、喘、噁心、頭暈。女性比較常表現為極度疲倦、噁心、胃痛或頭暈。糖尿病人和高齡者的症狀也常不典型。
+    src: [nhlbi-cad-sym, who-mi]
+  - text: 國健署提醒，出現疑似心肌梗塞的症狀時，要立刻撥打 119，爭取治療時間。
+    src: [hpa-119]
+detection:
+  - text: 懷疑心肌梗塞時，先做心電圖，再抽血驗心肌旋轉蛋白（troponin）。心肌細胞死亡後它會跑進血液，常要隔一段時間再驗，看有沒有變化。
+    src: [nhlbi-mi-dx]
+  - text: 平時胸悶的人，可以做運動心電圖、心肌灌注等壓力檢查，看心臟忙碌時有沒有缺血；也可以打顯影劑做冠狀動脈電腦斷層，直接看血管。
+    src: [nhlbi-cad-dx]
+  - text: 心導管攝影是把細管伸進冠狀動脈，注射顯影劑看堵在哪裡。通常在其他檢查顯示很可能有病時才做，做的當下可以接著放支架。
+    src: [nhlbi-cad-dx, nhlbi-mi-treat]
+  - text: 沒有症狀的人不是先做心導管，而是先量血壓、抽血驗膽固醇和血糖，用計算工具估計未來十年的風險。冠狀動脈鈣化分數可以幫忙判斷。
+    src: [nhlbi-cad-dx]
+numbers:
+  - label: 台灣一年死於心臟疾病的人數
+    value: 22,907 人
+    asOf: '2025'
+    src: deaths-2025
+    note: 十大死因第 2 名。包含冠心病以外的心臟病，不含高血壓性疾病
+    basis: official
+  - label: 台灣急性心肌梗塞的發生率
+    value: 每十萬人 50.7 人
+    asOf: '2015'
+    src: ami-tw-2015
+    note: 健保資料庫研究，2009 年是 49.8 人，整體持平；但 55 歲以下的男性增加了 30.3%
+    basis: study
+  - label: 台灣心肌梗塞病人做心導管治療後的住院死亡率
+    value: 6.0%
+    asOf: '2016'
+    src: ami-pci-asia
+    note: 104 家醫院、10,863 名病人。同一研究裡韓國是 6.3%，日本是 7.3%，各國病人的條件不完全相同
+    basis: study
+  - label: 台灣病人出院一年後膽固醇達標的比例
+    value: 34.1%
+    asOf: '2023'
+    src: ascvd-tw
+    note: 健保資料，2017 到 2023 年首次因動脈硬化心血管疾病住院的 687,212 人，包含冠心病、中風等；標準是 LDL 低於 70 mg/dL
+    basis: study
+care:
+  - when: 急性心肌梗塞
+    text: 重點是盡快恢復血流。先用抗血小板藥防止血塊變大，再做心導管把堵住的血管撐開、放支架；來不及送到能做心導管的醫院時，改用溶解血塊的藥。九項試驗合計 9,658 名多條血管狹窄的病人，把其他狹窄處也處理完的人，5 年內死亡和再次梗塞都比較少。
+    src: [nhlbi-mi-treat, complete-revasc]
+  - when: 出院後
+    text: 長期用藥包含抗血小板藥和降膽固醇藥。放支架後通常要同時用兩種抗血小板藥一段時間。心臟收縮功能變差的人，還要用保護心臟的藥。
+    src: [nhlbi-cad-treat, nhlbi-mi-treat, target-first]
+  - when: 穩定型冠心症
+    text: 先用藥並控制風險因素，症狀壓不住再做支架或繞道手術。ISCHEMIA 試驗收了 5,179 名中重度缺血的穩定病人，追蹤中位數 9 年，一開始就做心導管的人和先用藥的人，死亡率沒有明顯差別（11 年估計 25.8% 對 26.9%）。
+    src: [ischemia-ext]
+  - when: 多條血管嚴重阻塞
+    text: 外科醫師用胸壁的動脈或腿上的靜脈接一條新路，繞過堵住的地方，叫冠狀動脈繞道手術。多條血管都嚴重狹窄時常會選這個方法。
+    src: [nhlbi-cad-treat]
+treatments:
+  - kind: device
+    title: 氣球擴張與支架
+    text: 從血管伸進導管，用氣球把狹窄處撐開，再放一個小網管撐住。急性心肌梗塞時可以救命；病情穩定的人一開始就做，並沒有比先用藥活得更久。常見的問題是穿刺處瘀血或出血。
+    src: [nhlbi-mi-treat, nhlbi-cad-treat, ischemia-ext]
+  - kind: drug
+    title: 抗血小板藥
+    text: 讓血小板不容易黏成血塊，例如 aspirin、clopidogrel、ticagrelor、prasugrel，主要風險是出血。TARGET-FIRST 試驗有 1,942 名心肌梗塞後低風險的病人，先順利用兩種藥滿一個月，再停掉 aspirin、只留一種藥；和繼續用兩種藥的人相比，死亡與心血管事件沒有比較多，出血從 5.6% 降到 2.6%。
+    src: [nhlbi-cad-treat, target-first, tfda]
+  - kind: drug
+    title: 降膽固醇藥
+    text: statin 是基礎，可以減慢斑塊堆積。效果不夠再加 ezetimibe，或打抑制 PCSK9 的針劑。VESALIUS-CV 試驗有 12,257 名有動脈硬化或糖尿病、但沒有得過心肌梗塞或中風的人，5 年內發生重大心血管事件的估計比例，evolocumab 為 6.2%，安慰劑為 8.0%。
+    drugs: [atorvastatin, evolocumab, inclisiran]
+    src: [nhlbi-cad-treat, vesalius]
+  - kind: drug
+    title: 緩解心絞痛的藥
+    text: 硝酸甘油讓血管擴張，可以緩解或預防胸痛。乙型阻斷劑和鈣離子阻斷劑讓心臟少用一點氧氣。
+    src: [nhlbi-cad-treat]
+  - kind: drug
+    title: 減重藥 semaglutide
+    text: SELECT 試驗收了 17,604 名有心血管疾病、過重但沒有糖尿病的人，平均追蹤約 40 個月，心血管死亡、心肌梗塞或中風的比例為 6.5%，安慰劑組 8.0%。因副作用停藥的人較多（16.6% 對 8.2%）。台灣已核准週纖達用於這類病人。
+    drugs: [semaglutide]
+    src: [select, tfda]
+  - kind: surgery
+    title: 冠狀動脈繞道手術
+    text: 取自己的血管接在堵塞處的前後，讓血液繞過去。多半用在多條血管嚴重狹窄的人。
+    src: [nhlbi-cad-treat]
+  - kind: lifestyle
+    title: 戒菸、運動與飲食
+    text: 抽菸會傷害血管、讓血管收緊。戒菸、少吃飽和脂肪和鹽、規律運動、睡夠，能延後或減少大多數人的冠心病。
+    src: [nhlbi-cad-causes, nhlbi-cad-treat]
+taiwan:
+  - text: 健保有條件給付 PCSK9 針劑，限發生重大心血管事件一年內、用了 statin 和 ezetimibe 後 LDL 仍高於 100 mg/dL 的人，要事前審查。evolocumab 和 alirocumab 的條件在 2025 年 9 月修訂過，inclisiran 從 2026 年 12 月起給付。
+    src: [nhi-pcsk9]
+  - text: 2026 年 10 月起，健保放寬低劑量 rivaroxaban 併用 aspirin 的條件，兩年內有過心肌梗塞、多條冠狀動脈病變、動脈硬化性中風等情況的人可能符合。
+    src: [nhi-riva]
+research:
+  - title: 口服與長效的 PCSK9 藥
+    stage: new
+    text: 過去的 PCSK9 抗體要定期打針。口服的 enlicitide 在 2,909 人的試驗裡，24 週時 LDL 膽固醇比安慰劑多降約 56 個百分點，副作用相近，美國 2026 年 7 月核准用來降 LDL，台灣還沒有許可證；能不能減少心肌梗塞，要等 14,550 人的試驗，預計 2029 年底有結果。長效的 inclisiran 則由諾華在 2026 年 11 月公布，16,124 人的 ORION-4 試驗達到主要目標，心血管事件比安慰劑組少，但還沒公布減少多少和詳細副作用。
+    src: [enlicitide-nejm, fda-lipfendra, nct-enlicitide, orion4, tfda]
+  - title: 降低脂蛋白（a）：第一個大試驗沒有成功
+    stage: phase3
+    text: 脂蛋白（a）高的人比較容易得冠心病，而且數值主要由遺傳決定。pelacarsen 把它降了約七成，但在 8,350 人、追蹤中位數 4.7 年的 Lp(a)HORIZON 試驗裡，心血管事件是 12.3%，安慰劑組 12.1%，沒有差別。同類的 olpasiran 和 lepodisiran 還在做三期試驗，台灣也有試驗點，預計 2028 到 2029 年有結果。
+    src: [lpa-horizon, nct-olpasiran, nct-lepodisiran]
+  - title: 心肌梗塞後還要不要用乙型阻斷劑
+    stage: phase3
+    text: 這是沿用多年的做法。2025 年的分析合併五項隨機試驗、17,801 名心臟收縮功能正常的病人，追蹤 3.6 年，用藥的人有 8.1% 死亡、再梗塞或心臟衰竭，不用藥的人是 8.3%，沒有差別。收縮功能變差的人不在這個結論裡。
+    src: [bb-ipd]
+  - title: 改寫 PCSK9 基因，只治療一次
+    stage: phase1
+    text: VERVE-102 用鹼基編輯把肝臟裡的 PCSK9 基因關掉。一期試驗 35 人，最高劑量組的 LDL 膽固醇平均降 62%，部分人已維持一年以上；有輕到中度的輸注反應和肝指數短暫上升。人數少，也沒有對照組，長期安全性還不清楚。
+    src: [verve102]
+  - title: 用老藥壓低發炎
+    stage: phase3
+    text: 秋水仙素原本治療痛風。九項試驗合計 30,659 人的分析顯示，加上它可以讓心血管死亡、心肌梗塞或中風減少約 12%，但因腸胃問題住院的人比較多，單看心血管死亡沒有明顯差別。台灣的許可證沒有這個用途。
+    src: [colchicine-meta, tfda]
+genes:
+  - symbol: LDLR
+    text: 做出肝臟回收 LDL 膽固醇的受體。遺傳到一份壞掉的基因，常在四、五十歲就發生心臟病。
+    src: [ghr-ldlr]
+  - symbol: PCSK9
+    text: 控制 LDL 受體的數量。太活躍時膽固醇升高；天生功能較弱的人，LDL 較低，心血管疾病也較少。
+    src: [ghr-pcsk9, verve102]
+  - symbol: APOB
+    text: 做出 LDL 顆粒的外殼蛋白。某些突變讓 LDL 接不上受體，留在血液裡。
+    src: [ghr-apob]
+  - symbol: LPA
+    text: 決定血中脂蛋白（a）的高低，也就是 pelacarsen 等藥物的目標。
+    src: [lpa-review]
+trials:
+  cond: AREA[Condition]("coronary artery disease" OR "coronary heart disease" OR "myocardial infarction" OR "acute coronary syndrome")
+companies: [novartis, amgen, merck-msd, novo-nordisk, eli-lilly, abbott, boston-scientific, medtronic]
+related: [hyperlipidemia, familial-hypercholesterolemia, hypertension, heart-failure, peripheral-artery-disease, stroke, type-2-diabetes]
+glossary: [placebo, sirna, gene-editing, biomarker, ct-mri, relative-absolute-risk]
+plates: [artery-plaque]
+sources:
+  - key: nhlbi-cad-causes
+    title: "Coronary Heart Disease - Causes and Prevention"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/coronary-heart-disease/causes"
+    type: government
+    lang: en
+    published: '2024-12-27'
+    accessed: '2026-12-25'
+  - key: who-mi
+    title: "Heart attack（世界衛生組織事實清單）"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/heart-attack"
+    type: government
+    lang: en
+    published: '2026-09-10'
+    accessed: '2026-12-25'
+  - key: nhlbi-cad-sym
+    title: "Coronary Heart Disease - Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/coronary-heart-disease/symptoms"
+    type: government
+    lang: en
+    published: '2024-12-27'
+    accessed: '2026-12-25'
+  - key: ami-tw-2015
+    title: "Patterns of Acute Myocardial Infarction in Taiwan from 2009 to 2015"
+    publisher: "The American journal of cardiology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30301543/"
+    type: paper
+    lang: en
+    published: '2018-09-13'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: nhlbi-cad-risk
+    title: "Coronary Heart Disease - Risk Factors"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/coronary-heart-disease/risk-factors"
+    type: government
+    lang: en
+    published: '2024-12-27'
+    accessed: '2026-12-25'
+  - key: ghr-ldlr
+    title: "LDLR gene"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/gene/ldlr/"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: hpa-119
+    title: "低溫來襲別大意 「護心3式」安心過聖誕"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=19729"
+    type: government
+    lang: zh-TW
+    published: '2025-12-25'
+    accessed: '2026-12-25'
+  - key: nhlbi-mi-dx
+    title: "Heart Attack - Diagnosis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/heart-attack/diagnosis"
+    type: government
+    lang: en
+    published: '2022-03-24'
+    accessed: '2026-12-25'
+  - key: nhlbi-cad-dx
+    title: "Coronary Heart Disease - Diagnosis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/coronary-heart-disease/diagnosis"
+    type: government
+    lang: en
+    published: '2024-12-27'
+    accessed: '2026-12-25'
+  - key: nhlbi-mi-treat
+    title: "Heart Attack - Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/heart-attack/treatment"
+    type: government
+    lang: en
+    published: '2022-03-24'
+    accessed: '2026-12-25'
+  - key: deaths-2025
+    title: "114 年國人死因統計結果（簡報）"
+    publisher: "衛生福利部統計處"
+    url: "https://www.mohw.gov.tw/dl-100916-73f4ce53-0d62-4d3e-86bf-0f0af23e9349.html"
+    type: government
+    lang: zh-TW
+    published: '2026-06-22'
+    accessed: '2026-12-25'
+  - key: ami-pci-asia
+    title: "Institutional Variance in Mortality after Percutaneous Coronary Intervention for Acute Myocardial Infarction in Korea, Japan, and Taiwan"
+    publisher: "International journal of health policy and management"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37579412/"
+    type: paper
+    lang: en
+    published: '2023-04-05'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: ascvd-tw
+    title: "Clinical burden and management gaps in atherosclerotic cardiovascular disease: A nationwide study of 687,212 patients in Taiwan, 2017-2023"
+    publisher: "International journal of cardiology. Heart & vasculature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40698316/"
+    type: paper
+    lang: en
+    published: '2025-07-16'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: complete-revasc
+    title: "Complete revascularization in patients with acute myocardial infarction and multivessel disease: Pooled analysis of Kaplan-Meier-derived individual-patient-data"
+    publisher: "American heart journal"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41046115/"
+    type: paper
+    lang: en
+    published: '2025-10-02'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: nhlbi-cad-treat
+    title: "Coronary Heart Disease - Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/coronary-heart-disease/treatment"
+    type: government
+    lang: en
+    published: '2024-12-27'
+    accessed: '2026-12-25'
+  - key: ischemia-ext
+    title: "Long-Term Survival After Initial Invasive or Conservative Management of Stable Coronary Disease in ISCHEMIA-EXTEND"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42998244/"
+    type: paper
+    lang: en
+    published: '2026-12-22'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: target-first
+    title: "Early Discontinuation of Aspirin after PCI in Low-Risk Acute Myocardial Infarction"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40888726/"
+    type: paper
+    lang: en
+    published: '2025-08-31'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: "用成分英文名查詢有效許可證"
+  - key: vesalius
+    title: "Evolocumab in Patients without a Previous Myocardial Infarction or Stroke"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41211925/"
+    type: paper
+    lang: en
+    published: '2025-11-08'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: select
+    title: "Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37952131/"
+    type: paper
+    lang: en
+    published: '2023-11-11'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: nhi-pcsk9
+    title: "藥品給付規定 2.6.4 PCSK9 血脂調節劑（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/2.6.4"
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用逐字轉載的健保條文"
+  - key: nhi-riva
+    title: "藥品給付規定 2.1.4.2 Rivaroxaban（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/2.1.4.2"
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用逐字轉載的健保條文"
+  - key: enlicitide-nejm
+    title: "A Placebo-Controlled Trial of the Oral PCSK9 Inhibitor Enlicitide"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41879224/"
+    type: paper
+    lang: en
+    published: '2026-02-05'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: fda-lipfendra
+    title: "openFDA：LIPFENDRA（enlicitide）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:LIPFENDRA"
+    type: regulator
+    lang: en
+    published: '2026-07-15'
+    accessed: '2026-12-25'
+    note: "核准日取自 Drugs@FDA 的 NDA 220848 紀錄"
+  - key: nct-enlicitide
+    title: "CORALreef Outcomes（NCT06008756）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06008756"
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: orion4
+    title: "Inclisiran Reduces Cardiovascular Events in ORION-4 Outcomes Trial"
+    publisher: "HCPLive"
+    url: "https://www.hcplive.com/view/inclisiran-reduces-cardiovascular-events-orion-4-outcomes-trial"
+    type: news
+    lang: en
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: lpa-horizon
+    title: "Pelacarsen and Cardiovascular Outcomes in Patients with High Lipoprotein(a)"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43001734/"
+    type: paper
+    lang: en
+    published: '2026-11-07'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: nct-olpasiran
+    title: "OCEAN(a) - Outcomes Trial（NCT05581303）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05581303"
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nct-lepodisiran
+    title: "Lepodisiran 心血管事件試驗（NCT06292013）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06292013"
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: bb-ipd
+    title: "Beta-Blockers after Myocardial Infarction with Normal Ejection Fraction"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41211954/"
+    type: paper
+    lang: en
+    published: '2025-11-09'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: verve102
+    title: "In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42187087/"
+    type: paper
+    lang: en
+    published: '2026-05-25'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: colchicine-meta
+    title: "Colchicine for secondary prevention of vascular events: a meta-analysis of trials"
+    publisher: "European Heart Journal"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40314334/"
+    type: paper
+    lang: en
+    published: '2025-07-07'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: ghr-pcsk9
+    title: "PCSK9 gene"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/gene/pcsk9/"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: ghr-apob
+    title: "APOB gene"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/gene/apob/"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: lpa-review
+    title: "Pelacarsen and Lp(a)HORIZON: Interpreting the disconnect between lipoprotein(a) lowering and cardiovascular outcomes"
+    publisher: "The American journal of medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42880684/"
+    type: paper
+    lang: en
+    published: '2026-10-15'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-1
+  checkedBy: gene-checker-i
+  checkedOn: '2026-12-25'
+  notes: '逐句比對 NHLBI、世衛、健保條文、許可證檔與各試驗摘要；補上 TARGET-FIRST 與完全打通試驗的病人條件，NSTEMI 死亡率寫明比較年份。'

@@ -1,0 +1,175 @@
+kind: disease
+nameZh: 擴張型心肌病變
+nameEn: Dilated cardiomyopathy
+aliases: [擴大型心肌病變, DCM]
+group: heart-vessel
+depth: short
+codes:
+  icd10: [I42.0]
+spot: m-torso-heart
+picture: heart
+oneLiner: 心室撐大變薄，收縮無力，打不出足夠的血
+summary: 擴張型心肌病變是心臟腔室撐大、心肌變薄變弱的病，常發展成心臟衰竭。有些人是感染、喝酒或藥物造成，約三成找得到遺傳原因。治療和一般心臟衰竭大致相同，基因檢測還能幫忙評估心律不整的風險。
+mechanism:
+  text: 左心室先擴大，再影響其他腔室。心肌被拉長後力氣變小，每次收縮打出的血不夠，心臟只好更用力，越撐越大。心肌裡的電訊號也容易亂，引發心律不整。
+  src: [ghr-dcm, nhlbi-cmp-types]
+causes:
+  - text: 後天原因包括心肌梗塞、瓣膜疾病、感染、長期大量喝酒，以及某些藥物。懷孕末期到產後幾個月也可能發生，叫周產期心肌病變。很多人找不到原因。
+    src: [ghr-dcm, nhlbi-cmp-causes, nhlbi-cmp-types]
+  - text: 三到五成的病人有家族史。約 25% 到 35% 找得到致病基因，其中最常見的是 TTN。帶有基因變化的人不一定發病。
+    src: [ghr-dcm]
+signs:
+  - text: 多在中年開始，出現活動時喘、躺平時喘、疲倦、腳腫、心悸或昏倒。少數人沒有其他症狀就猝死。
+    src: [ghr-dcm]
+detection:
+  - text: 心臟超音波看心室有沒有變大、收縮力剩多少，並排除冠心病和瓣膜問題。找到致病基因後，家人可以做同一個基因的檢測；一等親也都建議檢查心臟。
+    src: [ghr-dcm, nhlbi-cmp-types, dcm-family]
+numbers:
+  - label: 盛行率
+    value: 可能高達每 250 人有 1 人
+    asOf: '2026'
+    src: ghr-dcm
+    note: 國際估計，不是台灣的數字
+    basis: official
+care:
+  - when: 確診後
+    text: 用治療心臟衰竭的幾類藥一起減輕心臟負擔。原因能處理的要先處理，例如戒酒或治療瓣膜。突然發生的類型，有些會自己恢復。
+    src: [nhlbi-cmp-treat, nhlbi-cmp-causes, jcma-hf]
+treatments:
+  - kind: drug
+    title: 心臟衰竭用藥
+    text: 擋血管收縮素的藥、乙型阻斷劑、醛固酮拮抗劑和 SGLT2 抑制劑。水腫時加利尿劑，有血塊風險時用抗凝血藥。
+    src: [jcma-hf, nhlbi-cmp-treat]
+  - kind: device
+    title: 去顫器與節律器
+    text: 有致命心律不整風險的人，可能要裝植入式去顫器，心跳亂掉時用電擊拉回來。2026 年一項 2,660 人的研究發現，LMNA、FLNC 等高風險基因有致病變化的人，嚴重心律不整的風險是找不到致病基因者的 3.25 倍；收縮力還正常的人，風險也有 2.36 倍。
+    src: [nhlbi-hf-treat, dcm-genotype]
+  - kind: transplant
+    title: 心室輔助器與移植
+    text: 藥物和裝置都撐不住時，用輔助器幫忙打血，或等待心臟移植。
+    src: [nhlbi-hf-treat]
+research:
+  - title: 幫虛弱的心肌多出一點力
+    stage: phase2
+    text: danicamtiv 直接加強心肌肌凝蛋白的力量。2025 年發表的二期試驗有 41 人，短期用藥後，帶 MYH7 變化的人射出分率平均增加 8.8 個百分點，帶 TTN 變化的增加 5.9 個百分點。試驗沒有對照組，時間也很短，這個藥還在試驗中。
+    src: [danicamtiv]
+  - title: 補上 BAG3 基因
+    stage: phase1
+    text: BAG3 是致病基因之一。現在有兩項早期試驗用病毒載體把正常的 BAG3 基因送進身體，分別在 2025 年 10 月和 2026 年 4 月開始，預計各收 6 人和 8 人，先看安全性。
+    src: [nct-bag3-rocket, nct-bag3-alexion]
+genes:
+  - symbol: TTN
+    text: 做出心肌裡像彈簧的肌聯蛋白，占全部病例的 15% 到 20%。
+    src: [ghr-dcm]
+  - symbol: LMNA
+    text: 做出細胞核的支架蛋白。帶有致病變化的人，心律不整的風險特別高。
+    src: [dcm-genotype, ghr-lmna]
+trials:
+  cond: AREA[Condition]("dilated cardiomyopathy")
+companies: []
+related: [heart-failure, hypertrophic-cardiomyopathy, myocarditis-pericarditis, inherited-arrhythmia]
+glossary: [gene-therapy, aav-vector]
+sources:
+  - key: ghr-dcm
+    title: "Nonsyndromic dilated cardiomyopathy"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/condition/nonsyndromic-dilated-cardiomyopathy/"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nhlbi-cmp-types
+    title: "Types of Cardiomyopathy"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/cardiomyopathy/types"
+    type: government
+    lang: en
+    published: '2024-12-06'
+    accessed: '2026-12-25'
+  - key: nhlbi-cmp-causes
+    title: "Cardiomyopathy - Causes and Risk Factors"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/cardiomyopathy/causes"
+    type: government
+    lang: en
+    published: '2024-12-07'
+    accessed: '2026-12-25'
+  - key: dcm-family
+    title: "Clinical care of family members of patients with dilated cardiomyopathy"
+    publisher: "European Heart Journal"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40902100/"
+    type: paper
+    lang: en
+    published: '2025-11-14'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: nhlbi-cmp-treat
+    title: "Cardiomyopathy - Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/cardiomyopathy/treatment"
+    type: government
+    lang: en
+    published: '2024-12-07'
+    accessed: '2026-12-25'
+  - key: jcma-hf
+    title: "Temporal and institutional differences in heart failure guideline adherence in Taiwan（全文）"
+    publisher: "Journal of the Chinese Medical Association"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13792611/"
+    type: paper
+    lang: en
+    published: '2026-10-08'
+    accessed: '2026-12-25'
+  - key: nhlbi-hf-treat
+    title: "Heart Failure - Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/heart-failure/treatment"
+    type: government
+    lang: en
+    published: '2022-03-24'
+    accessed: '2026-12-25'
+  - key: dcm-genotype
+    title: "Genotype and arrhythmic risk in dilated cardiomyopathy"
+    publisher: "European Heart Journal"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42864989/"
+    type: paper
+    lang: en
+    published: '2026-10-13'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: danicamtiv
+    title: "Danicamtiv, a Selective Agonist of Cardiac Myosin, for Dilated Cardiomyopathy: A Phase 2 Open-Label Trial"
+    publisher: "Journal of the American College of Cardiology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41217321/"
+    type: paper
+    lang: en
+    published: '2025-09-29'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: nct-bag3-rocket
+    title: "RP-A701 用於 BAG3 擴張型心肌病變（NCT07137338）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07137338"
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nct-bag3-alexion
+    title: "ALXN2350 用於 BAG3 擴張型心肌病變（NCT07218887）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07218887"
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: ghr-lmna
+    title: "LMNA gene"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/gene/lmna/"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-1
+  checkedBy: disease-checker-a
+  checkedOn: "2026-12-25"
+  notes: "逐條對過來源；補上收縮力正常者的風險倍數與兩項 BAG3 試驗的開始時間，改寫去顫器的適用對象"

@@ -1,0 +1,155 @@
+symbol: TCF7L2
+nameEn: "transcription factor 7 like 2"
+nameZh: "轉錄因子 7 類似物 2 基因"
+aliases: ["TCF-4", "TCF4（舊名）", "hTcf-4"]
+hgnc: "HGNC:11641"
+location: 10q25.2-q25.3
+product: "TCF7L2，抓住 DNA、開關其他基因的轉錄因子"
+aminoAcids: 619
+group: metabolism
+oneLiner: "細胞裡的基因開關，影響飯後胰島素夠不夠"
+does:
+  text: "TCF7L2 是轉錄因子，工作是抓住 DNA，決定別的基因要開還是關。細胞收到 Wnt 這種生長訊號時，它和夥伴 β-catenin 一起把基因打開；沒有訊號時，它反而負責關上。小腸裡負責更新的幹細胞，要靠它才能維持。吃飽時，腸道會送訊號給胰臟的 β 細胞，能不能多分泌一點胰島素，也受它影響。"
+  src: [up-tcf, incretin]
+changes:
+  text: "最受注意的是一個常見的單字母差異 rs7903146，C 換成 T。18 人的小型研究發現，喝下糖水後，帶 T 的人 β 細胞的反應只有別人的一半，問題出在它對腸道荷爾蒙不夠敏感。血糖已經偏高的人裡，帶兩份 T 的惡化成糖尿病的風險是沒有 T 的 1.55 倍。它推高機率，不決定結果。"
+  src: [incretin, dpp]
+conditions:
+  - condition: type-2-diabetes
+    name: 第 2 型糖尿病
+    text: "TCF7L2 是影響最大的常見變異之一，但只是一小塊拼圖。2024 年匯集 253 萬人的研究，找到 611 個和第 2 型糖尿病有關的位置，影響的途徑可以分成八群。"
+    src: [incretin, t2d-2024]
+  - condition: colorectal-cancer
+    name: 大腸癌
+    text: "大腸癌細胞常失去煞車基因 APC，TCF7L2 和 β-catenin 的組合就會一直開著，可能是細胞走向癌變的早期關鍵。這是腫瘤細胞裡發生的事，和天生的血糖風險是兩回事。"
+    src: [korinek]
+  - name: "TCF7L2 相關神經發展疾病"
+    text: "少數孩子帶有父母沒有的新變化，幼年發展較慢，約一半有近視，有些人有自閉症或過動症。2021 年整理的 11 人中，多數後來智力正常，或只有輕度障礙。"
+    src: [neuro]
+medicines:
+  - drug: metformin
+    name: metformin
+    text: "不針對 TCF7L2。美國糖尿病預防計畫看 3,548 人、平均三年：帶兩份 T 的人，惡化風險在安慰劑組是 1.81 倍、metformin 組 1.62 倍、改變生活組 1.15 倍。三組差距還不到統計顯著，不能拿來選藥。"
+    src: [dpp]
+  - name: "磺醯尿素類（sulfonylurea）"
+    text: "一類歷史悠久的口服降血糖藥。蘇格蘭 901 名新用藥者中，帶兩份風險型的人，血糖沒控制下來的勝算約是兩倍（勝算比 1.95）；換成 metformin 就看不到這種差別。目前是研究發現，不是選藥標準。"
+    src: [godarts]
+testing:
+  text: "診斷第 2 型糖尿病要看血糖，這個基因的結果只能說明傾向。台灣 3,040 人的研究把 24 個風險變異一起算進預測模型，準確度也只從 0.627 升到 0.657（0.5 等於亂猜，1 是全對）。只驗 TCF7L2 一個位置，能告訴個人的更少。"
+  src: [tw-24]
+taiwan:
+  text: "歐洲人常見的 T 型，在台灣很少。2025 年一項 1,111 人的台灣研究裡，沒有糖尿病的人只有 2.9% 帶有 T，糖尿病人是 5.3%。臺大醫院團隊 2007 年曾在同一個基因找到另一個風險位置 rs290487，後來近一萬人的中國研究卻沒有重現。從歐洲資料推算台灣人的風險，要特別小心。"
+  src: [tw-2025, tw-2007, rs290487]
+story:
+  text: "2006 年，冰島的 deCODE 公司比對糖尿病人和健康人的 DNA，在 10 號染色體鎖定 TCF7L2，丹麥和美國的樣本也得到同樣結果。在那之前，這個基因是大腸癌研究的主角，當時叫 TCF-4。一個管腸道細胞生長的基因，為什麼會牽動血糖？研究者後來把目光轉向胰臟和腸道荷爾蒙，到今天還在拼湊完整的答案。"
+  src: [grant, korinek, incretin]
+sources:
+  - key: up-tcf
+    title: "Q9NQB0（TCF7L2）條目"
+    publisher: "UniProt"
+    url: "https://rest.uniprot.org/uniprotkb/Q9NQB0.txt"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+  - key: incretin
+    title: "TCF7L2 variant rs7903146 affects the risk of type 2 diabetes by modulating incretin action"
+    publisher: "Diabetes"
+    url: "https://pubmed.ncbi.nlm.nih.gov/19934000/"
+    type: paper
+    lang: en
+    published: "2009-11-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: dpp
+    title: "TCF7L2 polymorphisms and progression to diabetes in the Diabetes Prevention Program"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/16855264/"
+    type: paper
+    lang: en
+    published: "2006-07-20"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: t2d-2024
+    title: "Genetic drivers of heterogeneity in type 2 diabetes pathophysiology"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38374256/"
+    type: paper
+    lang: en
+    published: "2024-02-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: korinek
+    title: "Constitutive transcriptional activation by a beta-catenin-Tcf complex in APC-/- colon carcinoma"
+    publisher: "Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/9065401/"
+    type: paper
+    lang: en
+    published: "1997-03-21"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: neuro
+    title: "De novo variants in TCF7L2 are associated with a syndromic neurodevelopmental disorder"
+    publisher: "American Journal of Medical Genetics Part A"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34003604/"
+    type: paper
+    lang: en
+    published: "2021-05-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: godarts
+    title: "Variation in TCF7L2 influences therapeutic response to sulfonylureas: a GoDARTs study"
+    publisher: "Diabetes"
+    url: "https://pubmed.ncbi.nlm.nih.gov/17519421/"
+    type: paper
+    lang: en
+    published: "2007-05-22"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-24
+    title: "Validation of type 2 diabetes risk variants identified by genome-wide association studies in Han Chinese population: a replication study and meta-analysis"
+    publisher: "PLOS ONE"
+    url: "https://pubmed.ncbi.nlm.nih.gov/24736664/"
+    type: paper
+    lang: en
+    published: "2014-04-15"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-2025
+    title: "Association of TCF7L2 rs7903146 (C/T) Polymorphism with Type 2 Diabetes Mellitus in a Chinese Population: Clinical Characteristics and Ethnic Context"
+    publisher: "Diagnostics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40870963/"
+    type: paper
+    lang: en
+    published: "2025-08-21"
+    accessed: "2026-12-25"
+    note: "讀取的是 Europe PMC 的全文。"
+  - key: tw-2007
+    title: "Association study of the genetic polymorphisms of the transcription factor 7-like 2 (TCF7L2) gene and type 2 diabetes in the Chinese population"
+    publisher: "Diabetes"
+    url: "https://pubmed.ncbi.nlm.nih.gov/17579206/"
+    type: paper
+    lang: en
+    published: "2007-06-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: rs290487
+    title: "Rs290487 of TCF7L2 gene is not associated with type 2 diabetes in Chinese Han population: a case control study and meta-analysis"
+    publisher: "Experimental and Clinical Endocrinology & Diabetes"
+    url: "https://pubmed.ncbi.nlm.nih.gov/24002895/"
+    type: paper
+    lang: en
+    published: "2013-09-03"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: grant
+    title: "Variant of transcription factor 7-like 2 (TCF7L2) gene confers risk of type 2 diabetes"
+    publisher: "Nature Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/16415884/"
+    type: paper
+    lang: en
+    published: "2006-01-15"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-16, checkedBy: gene-checker-f, checkedOn: "2026-12-25", notes: "逐句比對 UniProt、摘要、台灣 2025 年研究全文表格與作者單位；數字全部相符，只把小腸與大腸癌兩句改得更清楚。" }

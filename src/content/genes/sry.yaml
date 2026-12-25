@@ -1,0 +1,145 @@
+symbol: SRY
+nameEn: "sex determining region Y"
+nameZh: "Y 染色體性別決定區基因"
+aliases: ["TDF"]
+hgnc: "HGNC:11311"
+location: Yp11.2
+product: "SRY，啟動睪丸發育的開關蛋白"
+aminoAcids: 204
+group: development
+oneLiner: "Y 染色體上的開關，讓胚胎開始長出睪丸"
+does:
+  text: "胚胎剛開始時，性腺還沒有決定要變成睪丸或卵巢。帶有 Y 染色體的胚胎，大約第六週會打開 SRY。它做出的蛋白質抓住 DNA，把它折出一個彎，接著打開 SOX9 等基因，睪丸就開始成形，子宮和輸卵管不再發育。兩條都是 X 的胚胎，則由另一組基因帶著長出卵巢。"
+  src: [ml-sry, sinclair-2025, sry-2022, zfy-1989]
+changes:
+  text: "SRY 像第一張骨牌，後面還有大約 30 個基因接手。它失去功能時，帶有 XY 染色體的胚胎不會長出睪丸，身體往女性發展。反過來，父親製造精子時，SRY 偶爾會跑到 X 染色體上，帶有 XX 的孩子也會長出睪丸。所以染色體、性腺、荷爾蒙和外觀不一定一致，醫學上稱為性發展差異。"
+  src: [ml-sry, sinclair-2025]
+conditions:
+  - name: "Swyer 症候群（46,XY 完全性腺發育不全）"
+    text: "約每 8 萬人有 1 人，其中約 15% 找得到 SRY 變化。她們有子宮，但沒有能運作的卵巢，有些人是青春期一直沒來才發現。殘留的性腺組織可能癌變，通常會先切除。"
+    src: [mlc-swyer]
+  - name: "46,XX 睪丸型性發展差異"
+    text: "約每 2 萬名男性有 1 人。八成是 SRY 移到了 X 染色體上。睪丸通常較小，沒有精子，青春期可能需要補充睪固酮。"
+    src: [mlc-46xx, xxmale-tw-2013]
+  - name: "卵睪型性發展差異"
+    text: "同一個人同時有卵巢和睪丸的組織，約一成是 SRY 移到 X 染色體造成的。"
+    src: [ml-sry]
+medicines:
+  - name: 荷爾蒙治療
+    text: "沒有直接針對 SRY 的藥，補的是身體沒做出來的荷爾蒙。Swyer 症候群的人可以用它啟動青春期、保護骨頭；有子宮的人，可能用捐贈的卵子或胚胎懷孕。"
+    src: [mlc-swyer]
+testing:
+  text: "醫療上用來找青春期沒來、沒有精子或外生殖器不易分辨的原因。體育界則拿它決定參賽資格：世界田徑總會 2025 年 7 月宣布，要參加 9 月東京世錦賽等頂尖賽事女子組的選手，都得先驗 SRY；國際奧會 2026 年 3 月也宣布，2028 年洛杉磯奧運起照做，原則上一生驗一次。田總認為它能可靠代表生理性別；發現這個基因的 Andrew Sinclair 則反對，說驗到只代表基因存在，看不出它有沒有作用，也看不出身體對睪固酮有沒有反應。"
+  src: [xxmale-tw-2013, mlc-swyer, mlc-46xx, wa-review-2026, npr-ioc-2026, sinclair-2025]
+taiwan:
+  text: "國內有一份小型研究。輔仁大學等團隊 2013 年發表三位 46,XX 男性的分析，兩位找得到 SRY，一位沒有；沒有的那位，另一個基因 FGF9 多了一份；作者說，還要更多病例才能確認。國外的資料也一樣，這類男性約兩成沒有 SRY。可見 SRY 是最常見的開關，但不是唯一的路，少了它仍可能長出睪丸。"
+  src: [xxmale-tw-2013, mlc-46xx]
+story:
+  text: "1987 年，美國團隊在 Y 染色體上找到 ZFY，認為它可能就是決定男性的基因。兩年後，另一個團隊發現有些 XX 男性身上根本沒有 ZFY，卻帶著 Y 染色體上旁邊的另一小段，真正的開關應該在那裡。1990 年，倫敦的團隊在那裡找到 SRY。隔年，倫敦的研究者把老鼠的這個基因放進 XX 胚胎，生下一隻長著睪丸的老鼠，取名 Randy，登上各國報紙頭版。"
+  src: [page-1987, zfy-1989, sinclair-1990, randy-2016]
+molecule: sry-dna
+sources:
+  - key: ml-sry
+    title: "SRY gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/sry/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: sinclair-2025
+    title: "SRY gene test for women athletes is misguided, by geneticist who discovered it"
+    publisher: "Daily Maverick（原刊於 The Conversation）"
+    url: "https://www.dailymaverick.co.za/article/2025-08-25-sry-gene-test-for-women-athletes-is-misguided-geneticist"
+    type: news
+    lang: en
+    published: "2025-08-25"
+    accessed: "2026-12-25"
+    note: "作者 Andrew Sinclair 是 1990 年發現 SRY 的研究者。"
+  - key: sry-2022
+    title: "Tenuous Transcriptional Threshold of Human Sex Determination. I. SRY and Swyer Syndrome at the Edge of Ambiguity"
+    publisher: "Frontiers in Endocrinology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35957822/"
+    type: paper
+    lang: en
+    published: "2022-07-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: zfy-1989
+    title: "Genetic evidence that ZFY is not the testis-determining factor"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/2594087/"
+    type: paper
+    lang: en
+    published: "1989-12-21"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: mlc-swyer
+    title: "Swyer syndrome"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/condition/swyer-syndrome/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlc-46xx
+    title: "46,XX testicular difference of sex development"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/condition/46xx-testicular-difference-of-sex-development/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: xxmale-tw-2013
+    title: "Cytogenic and molecular analyses of 46,XX male syndrome with clinical comparison to other groups with testicular azoospermia of genetic origin"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/23380608/"
+    type: paper
+    lang: en
+    published: "2012-08-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: wa-review-2026
+    title: "Sex testing in women's sport: historical harms, contemporary risks, and World Athletics' 2025 policy shift"
+    publisher: "Frontiers in Sports and Active Living"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41743893/"
+    type: paper
+    lang: en
+    published: "2026-02-10"
+    accessed: "2026-12-25"
+    note: "摘要讀自 PubMed，全文讀自 Europe PMC 官方 API；文中引述世界田徑總會 2025-07-30 的新聞稿。"
+  - key: npr-ioc-2026
+    title: "The Olympic committee bans trans athletes from women's events, raising many questions"
+    publisher: "NPR"
+    url: "https://www.npr.org/2026/03/26/nx-s1-5762579/ioc-bans-trans-women-events-genetic-testing"
+    type: news
+    lang: en
+    published: "2026-03-26"
+    accessed: "2026-12-25"
+  - key: page-1987
+    title: "The sex-determining region of the human Y chromosome encodes a finger protein"
+    publisher: "Cell"
+    url: "https://pubmed.ncbi.nlm.nih.gov/3690661/"
+    type: paper
+    lang: en
+    published: "1987-12-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: sinclair-1990
+    title: "A gene from the human sex-determining region encodes a protein with homology to a conserved DNA-binding motif"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/1695712/"
+    type: paper
+    lang: en
+    published: "1990-07-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: randy-2016
+    title: "Of sex and determination: marking 25 years of Randy, the sex-reversed mouse"
+    publisher: "Development"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27190031/"
+    type: paper
+    lang: en
+    published: "2016-05-15"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-18, checkedBy: gene-checker-i, checkedOn: "2026-12-25", notes: "田徑總會與國際奧會的檢測規定改寫清楚（一生一次是奧會的說法）；台灣研究補上作者保留；癌變風險與 ZFY 的說法改照來源。" }

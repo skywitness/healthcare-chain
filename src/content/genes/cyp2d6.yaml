@@ -1,0 +1,166 @@
+symbol: CYP2D6
+nameEn: "cytochrome P450 family 2 subfamily D member 6 (gene/pseudogene)"
+nameZh: "細胞色素 P450 2D6 基因"
+aliases: ["P450-DB1", "CYP2D"]
+hgnc: "HGNC:2625"
+location: 22q13.2
+product: "CYP2D6，肝臟裡處理多種藥物的酵素"
+aminoAcids: 497
+group: drug-response
+oneLiner: "處理約四分之一常用藥的酵素，每個人快慢差很多"
+does:
+  text: "CYP2D6 是肝臟的另一種藥物加工酵素，處理的藥包括抗憂鬱藥、抗精神病藥、止痛藥、止咳藥、降血壓用的乙型阻斷劑和止吐藥，最多約占常用處方藥的四分之一。有些藥經過它就失效，有些藥要經過它才變成真正有作用的成分。"
+  src: [ncbi-2d6]
+changes:
+  text: "這個基因的變化方式特別多：有人整個基因不見，有人多出好幾份，還有的和旁邊長得很像的 CYP2D7 拼在一起。結果是有人幾乎不能加工，有人快得過頭。依族群不同，估計有 0.4% 到 5.4% 的人屬於代謝不良，1% 到 21% 屬於超快代謝。"
+  src: [ncbi-2d6, gaedigk]
+conditions:
+  - condition: breast-cancer
+    name: "乳癌（tamoxifen 治療）"
+    text: "tamoxifen 要靠 CYP2D6 變成更強的 endoxifen。代謝差的人 endoxifen 濃度較低；有些研究發現復發較多，但各研究結果不一。"
+    src: [cpic-tam]
+  - condition: gaucher-disease
+    name: "高雪氏症"
+    text: "口服藥 eliglustat 由這個酵素分解，美國仿單要求用藥前先驗 CYP2D6。超快代謝的人，血中濃度可能不夠，藥效出不來。"
+    src: [cerdelga]
+  - condition: depression
+    name: "憂鬱症"
+    text: "多種抗憂鬱藥由 CYP2D6 代謝。國際指引依代謝快慢提出選藥和調整的建議，用來減少無效和副作用。"
+    src: [cpic-ssri]
+medicines:
+  - name: "可待因（codeine）"
+    text: "要靠 CYP2D6 變成嗎啡才有止痛效果。代謝不良的人可能沒效，超快代謝的人則可能過量。有兒童在扁桃腺手術後用藥，發生呼吸抑制甚至死亡，美國仿單把 12 歲以下列為禁用。台灣有許可證，核准用途包括止咳和止痛。"
+    src: [codeine-label, cpic-opi, tfda]
+  - name: "tamoxifen"
+    text: "荷爾蒙受體陽性乳癌的常用藥，台灣已核准。2025 年發表的試驗把 235 位病人隨機分組，代謝較差的人加上低劑量 endoxifen，六週後多數達到目標濃度，較嚴重的副作用 7.5%，安慰劑組 5.2%；試驗只看濃度，沒有看能不能減少復發。"
+    src: [tamendox, tfda]
+  - name: "eliglustat（Cerdelga）"
+    text: "第一型高雪氏症的口服藥，台灣 2017 年核准。許可證的適應症直接列出 CYP2D6 代謝不佳、中度和廣泛代謝這三類病人，沒有列超快代謝者。"
+    src: [tfda]
+testing:
+  text: "驗的時候要連基因份數和拼接一起看，一般的基因晶片和短片段定序很難判準。同時吃的藥也會壓低酵素活性，讓基因正常的人表現得像代謝不良，所以報告只是參考，用什麼藥由醫師綜合判斷。目前仿單明確要求先驗的例子是 eliglustat。"
+  src: [tpmi-pgx, cpic-tam, cerdelga]
+taiwan:
+  text: "東亞人最常見的是 *10，酵素還能工作，只是比較慢，平均占 45%，歐洲人只有 2.6%；完全失效的 *4 在東亞反而很少。台灣的大型研究目前還讀不準這個基因：台灣精準醫療計畫分析近 49 萬人的用藥基因，台大醫院分析 3,562 人的外顯子，都因為判讀困難，把 CYP2D6 排除在外。"
+  src: [gaedigk, tpmi-pgx, tw-wes]
+story:
+  text: "1977 年發表的研究請 94 位志願者服用降血壓藥 debrisoquine，再收集尿液。照理每個人應該差不多，結果志願者卻分成兩群：多數人把藥轉化得很好，少數人幾乎原封不動排出來。追查家族後，看出這是單一基因的隱性遺傳。1988 年，另一個團隊複製出這個基因，證明代謝不良者的肝臟裡幾乎沒有這種酵素，因為基因出錯，訊息剪接也跟著錯。"
+  src: [mahgoub, gonzalez]
+sources:
+  - key: ncbi-2d6
+    title: "CYP2D6 gene（NCBI Gene 摘要）"
+    publisher: "美國國家生物技術資訊中心（NCBI）"
+    url: "https://www.ncbi.nlm.nih.gov/gene/1565"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+    note: "用 NCBI 的 API 讀取這個基因的摘要。"
+  - key: gaedigk
+    title: "Prediction of CYP2D6 phenotype from genotype across world populations"
+    publisher: "Genetics in Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27388693/"
+    type: paper
+    lang: en
+    published: "2016-07-07"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要與 Europe PMC 全文。"
+  - key: cpic-tam
+    title: "CPIC Guideline for CYP2D6 and Tamoxifen Therapy"
+    publisher: "Clinical Pharmacology & Therapeutics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29385237/"
+    type: paper
+    lang: en
+    published: "2018-01-31"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: cerdelga
+    title: "openFDA：CERDELGA（eliglustat）美國仿單"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22CERDELGA%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2024-03-03"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: cpic-ssri
+    title: "CPIC Guideline for CYP2D6, CYP2C19, CYP2B6, SLC6A4, and HTR2A Genotypes and Serotonin Reuptake Inhibitor Antidepressants"
+    publisher: "Clinical Pharmacology & Therapeutics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37032427/"
+    type: paper
+    lang: en
+    published: "2023-05-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: codeine-label
+    title: "openFDA：Codeine Sulfate Tablets 美國仿單"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22CODEINE+SULFATE%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2025-12-22"
+    accessed: "2026-12-25"
+  - key: cpic-opi
+    title: "CPIC Guideline for CYP2D6, OPRM1, and COMT Genotypes and Select Opioid Therapy"
+    publisher: "Clinical Pharmacology & Therapeutics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33387367/"
+    type: paper
+    lang: en
+    published: "2021-02-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tamendox
+    title: "Supplementation of Tamoxifen with Low-Dose Endoxifen in Patients with Breast Cancer with Impaired Tamoxifen Metabolism (TAMENDOX)"
+    publisher: "Clinical Cancer Research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41036998/"
+    type: paper
+    lang: en
+    published: "2025-12-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tpmi-pgx
+    title: "Clinical impact of pharmacogenetic risk variants in a large chinese cohort"
+    publisher: "Nature Communications"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40634300/"
+    type: paper
+    lang: en
+    published: "2025-07-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要與 Europe PMC 全文。"
+  - key: tw-wes
+    title: "Pharmacogenomic Calling From Whole-Exome Sequencing in the Taiwanese Population"
+    publisher: "Molecular Genetics & Genomic Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41559003/"
+    type: paper
+    lang: en
+    published: "2026-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要與 Europe PMC 全文。"
+  - key: mahgoub
+    title: "Polymorphic hydroxylation of Debrisoquine in man"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/71400/"
+    type: paper
+    lang: en
+    published: "1977-09-17"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: gonzalez
+    title: "Characterization of the common genetic defect in humans deficient in debrisoquine metabolism"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/3123997/"
+    type: paper
+    lang: en
+    published: "1988-02-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-17, checkedBy: gene-checker-h, checkedOn: "2026-12-25", notes: "逐句比對來源、論文全文、美國仿單與許可證檔；可待因用途、eliglustat 適應症依許可證改寫，刪去沒有來源的地點與評語，補 TAMENDOX 副作用數字。" }

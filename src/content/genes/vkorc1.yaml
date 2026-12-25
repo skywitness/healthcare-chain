@@ -1,0 +1,158 @@
+symbol: VKORC1
+nameEn: "vitamin K epoxide reductase complex subunit 1"
+nameZh: "維生素 K 環氧化物還原酶複合體次單元 1 基因"
+aliases: ["VKOR", "VKCFD2"]
+hgnc: "HGNC:23663"
+location: 16p11.2
+product: "VKORC1，讓維生素 K 能重複使用的酵素"
+aminoAcids: 163
+group: drug-response
+oneLiner: "讓維生素 K 能重複使用，血液才凝得起來"
+does:
+  text: "受傷時血會凝固，靠的是一群凝血因子，其中幾種要有維生素 K 幫忙才能開工。維生素 K 用過一次就變了樣子，VKORC1 蛋白質把它還原，讓它再用一次。這個酵素主要在肝臟，只有 163 個胺基酸。抗凝血藥 warfarin 就是卡住它，讓能用的維生素 K 變少，血液比較不容易結成塊。"
+  src: [ml-vkorc1, rost-2004, vkor-structure, li-2004]
+changes:
+  text: "最常見的變化不在蛋白質本身，而在基因前面的調控區，叫 −1639G>A。帶有 A 版本的人，做出來的酵素比較少，不需要太多 warfarin 就能壓住。另一些少見的變化剛好相反：蛋白質換了一個胺基酸，warfarin 抓不牢，需要的量就多。兩種都是藥物反應的差別，要用到這個藥才會顯現。"
+  src: [ml-vkorc1, yuan-2005]
+conditions:
+  - condition: atrial-fibrillation
+    name: 心房顫動
+    text: "心房亂跳時，血液容易在裡面結塊，再沖到腦部造成中風。warfarin 在台灣核准用來預防這種血栓。"
+    src: [tfda, li-2004]
+  - condition: venous-thromboembolism
+    name: 深部靜脈栓塞與肺栓塞
+    text: "對 warfarin 敏感的人用到一般的量，可能出血；有抗性的人用一般的量，又擋不住新的血塊。"
+    src: [ml-vkorc1, tfda]
+  - name: "第二型維生素 K 依賴型凝血因子缺乏症（VKCFD2）"
+    text: "罕見的遺傳病。VKORC1 本身失去功能，好幾種靠維生素 K 開工的凝血因子同時不夠用。"
+    src: [rost-2004]
+medicines:
+  - name: warfarin
+    text: "直接卡在 VKORC1 上。台灣有多張許可證，用於靜脈血栓、肺栓塞，以及心房顫動或換瓣膜後的血塊。出血是最主要的風險，所以用藥期間要抽血看凝血時間。"
+    src: [vkor-structure, tfda, gift-2017]
+  - name: "維生素 K1（phytomenadione）"
+    text: "補上被擋掉的維生素 K。台灣核准用於維生素 K 不足或受干擾造成的低凝血酶原症，也用來預防新生兒因缺乏維生素 K 而出血。"
+    src: [tfda]
+  - drug: apixaban
+    name: apixaban
+    text: "較新的口服抗凝血藥，直接擋住活化的第十凝血因子（Xa），不經過維生素 K 和 VKORC1 這條路。台灣已核准。"
+    src: [anticoag-history, tfda]
+testing:
+  text: "通常和 CYP2C9 一起驗，台灣有檢測套組的許可證。好處看對象：美國 GIFT 試驗收 1,650 位換髖或膝關節的長者，嚴重出血、藥效過頭、血栓或死亡合計，先驗基因的一組 10.8%，一般做法 14.7%；參加者九成是白人。東南亞 322 人的試驗裡，先驗基因的一組前兩週調整用量的次數較少，出血和血栓沒有差別。基因型只是參考，藥量仍要由醫師抽血追蹤決定。"
+  src: [gift-2017, sea-warfarin-2026, tfda-device]
+taiwan:
+  text: "漢人大多帶有 A 版本。中研院 2005 年的研究裡，95 位健康漢人有 82% 兩份都是 A，白人只有 14%，這是亞洲人需要的 warfarin 通常較少的原因之一。2025 年，台灣精準醫療計畫分析 486,956 人，發現 99.9% 至少帶有一個會影響用藥的變異，主要就是因為這個版本太普遍。"
+  src: [yuan-2005, tpmi-2025]
+story:
+  text: "1920 年代，北美的牛吃了壞掉的甜苜蓿乾草，不停出血。威斯康辛大學的林克（Karl Link）團隊在 1939 年找出禍首，後來又做出 warfarin，先拿來毒老鼠，1950 年代才用在人身上。藥用了五十年，沒有人知道它卡住的基因是哪個。2004 年 2 月，德國和美國兩個團隊在同一期《自然》公布答案，線索之一是毒不死的老鼠。"
+  src: [clot-history, rost-2004, li-2004]
+molecule: warfarin
+sources:
+  - key: ml-vkorc1
+    title: "VKORC1 gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/vkorc1/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: rost-2004
+    title: "Mutations in VKORC1 cause warfarin resistance and multiple coagulation factor deficiency type 2"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/14765194/"
+    type: paper
+    lang: en
+    published: "2004-02-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: vkor-structure
+    title: "Structural basis of antagonizing the vitamin K catalytic cycle for anticoagulation"
+    publisher: "Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33154105/"
+    type: paper
+    lang: en
+    published: "2020-11-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: li-2004
+    title: "Identification of the gene for vitamin K epoxide reductase"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/14765195/"
+    type: paper
+    lang: en
+    published: "2004-02-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: yuan-2005
+    title: "A novel functional VKORC1 promoter polymorphism is associated with inter-individual and inter-ethnic differences in warfarin sensitivity"
+    publisher: "Human Molecular Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/15888487/"
+    type: paper
+    lang: en
+    published: "2005-05-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到有效的許可證。"
+  - key: gift-2017
+    title: "Effect of Genotype-Guided Warfarin Dosing on Clinical Events and Anticoagulation Control Among Patients Undergoing Hip or Knee Arthroplasty: The GIFT Randomized Clinical Trial"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/28973620/"
+    type: paper
+    lang: en
+    published: "2017-09-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: anticoag-history
+    title: "Discovery of anticoagulant drugs: a historical perspective"
+    publisher: "Current Drug Discovery Technologies"
+    url: "https://pubmed.ncbi.nlm.nih.gov/21838662/"
+    type: paper
+    lang: en
+    published: "2012-06-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: sea-warfarin-2026
+    title: "Subgroup analysis of genotype guided vs traditional warfarin dosing in Asian patients from an open label randomized trial"
+    publisher: "Scientific Reports"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41484425/"
+    type: paper
+    lang: en
+    published: "2026-01-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda-device
+    title: "全部醫療器材許可證資料集（衛署醫器製字第 003028、003029、003044 號）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.fda.gov.tw/data/opendata/export/68/csv"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: tpmi-2025
+    title: "Clinical impact of pharmacogenetic risk variants in a large chinese cohort"
+    publisher: "Nature Communications"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40634300/"
+    type: paper
+    lang: en
+    published: "2025-07-09"
+    accessed: "2026-12-25"
+    note: "台灣精準醫療計畫的資料；摘要讀自 PubMed，全文讀自 Europe PMC 官方 API。"
+  - key: clot-history
+    title: "History of drugs for thrombotic disease. Discovery, development, and directions for the future"
+    publisher: "Circulation"
+    url: "https://pubmed.ncbi.nlm.nih.gov/8281678/"
+    type: paper
+    lang: en
+    published: "1994-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-18, checkedBy: gene-checker-h, checkedOn: "2026-12-25", notes: "逐句比對來源、論文全文、許可證檔與醫材許可證；內容相符，改清楚東南亞試驗的比較對象，並註明基因型只是參考。" }

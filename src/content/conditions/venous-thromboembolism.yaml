@@ -1,0 +1,357 @@
+kind: disease
+nameZh: 深部靜脈栓塞與肺栓塞
+nameEn: Venous thromboembolism
+aliases: ["靜脈血栓栓塞症", "深部靜脈血栓", "經濟艙症候群", "DVT", "PE", "VTE"]
+group: heart-vessel
+depth: full
+codes: { icd10: ["I26", "I80.2", "I82.4"] }
+spot: m-full-vessels
+picture: vessels
+oneLiner: "腿部深處的靜脈長出血塊，脫落後可能卡住肺動脈"
+summary: "血塊長在腿或骨盆的深層靜脈，叫深部靜脈栓塞；血塊脫落、順著血流卡進肺動脈，就是肺栓塞，嚴重時會致命。治療以抗凝血藥為主，現在多半用口服藥。研究顯示台灣的發生率比白人低，但癌症病人和剛動完手術的人仍要留意。"
+mechanism:
+  text: "血液凝固本來是為了止血。靜脈裡血流變慢、血管內壁受傷，或身體正在發炎時，血塊可能在沒有傷口的地方形成。腿部深層靜脈的血塊一旦脫落，會隨血流經過心臟，堵在肺動脈，使血液難以換到氧氣，右邊的心臟也要更費力。"
+  src: [nhlbi-vte-c, acc-pe]
+types:
+  - name: 深部靜脈栓塞
+    nameEn: Deep vein thrombosis (DVT)
+    text: "血塊多半長在小腿、大腿或骨盆的深層靜脈。手臂也可能發生，常和放在靜脈裡的大型導管有關。"
+    src: [nhlbi-vte]
+  - name: 肺栓塞
+    nameEn: Pulmonary embolism (PE)
+    text: "血塊堵住肺動脈。輕的可能沒有明顯不舒服，重的會造成休克。2026 年的美國指引依嚴重程度分成 A 到 E 五類。"
+    src: [nhlbi-vte, acc-pe]
+  - name: 慢性血栓栓塞性肺病
+    nameEn: Chronic thromboembolic pulmonary disease
+    text: "少數人的血塊沒有完全溶掉，長期堵著肺動脈，造成喘、疲倦、肺高壓和右心衰竭。"
+    src: [acc-pe]
+causes:
+  - text: "長時間不動會讓腿部血流變慢，例如手術後臥床、長途飛行。大手術和嚴重外傷也會傷到血管。手術後的頭三個月風險最高，之後慢慢下降。"
+    src: [nhlbi-vte-c]
+  - text: "癌症、懷孕和產後六週內、含雌激素的藥物、肥胖和吸菸，都會讓血液比較容易凝固。"
+    src: [acc-pe]
+  - text: "年齡也有關係。40 歲以後，大約每過 10 年風險就接近加倍。"
+    src: [nhlbi-vte-c]
+  - text: "家族史也算在內。病人的兄弟姊妹發生的機會，是一般人的兩倍以上。台灣的研究沒有在病人身上找到歐美常見的第五凝血因子 Leiden 變異，和血栓關係最大的遺傳因素是蛋白 C 與蛋白 S 不足。"
+    src: [nhlbi-vte-c, shen-2000]
+signs:
+  - text: "深部靜脈栓塞常見的表現是腿部腫脹、一碰就痛。肺栓塞常見的是突然喘、胸痛、心跳加快、頭暈或昏倒。"
+    src: [nhlbi-vte-s, acc-pe]
+  - text: "有些人完全沒有感覺，直到出現嚴重併發症才發現。胸痛加上呼吸困難可能是肺栓塞或心肌梗塞，需要立刻就醫。"
+    src: [nhlbi-vte-s, nhlbi-ph-s]
+detection:
+  - text: "醫師先評估可能性。可能性不高時抽血驗 D-dimer，這是血塊分解後留下的碎片。數值正常，就不太可能是肺栓塞；數值偏高或可能性很大，再做影像檢查。"
+    src: [acc-pe]
+  - text: "確認肺栓塞的標準檢查是肺血管電腦斷層。對顯影劑過敏等不能做的人，可改做肺部通氣灌流掃描。腿部的血塊，常用血管超音波檢查。"
+    src: [acc-pe, nhi-riva]
+numbers:
+  - label: 台灣成人一年的發生率
+    value: "每 10 萬人 15.9 人"
+    asOf: "2002"
+    src: lee-2010
+    basis: study
+    note: "2001～2002 年健保資料，5,347 位病人。年代較早，研究指出比白人低。"
+  - label: 台灣病人一年內再次發生的比例
+    value: "9.4%"
+    asOf: "2002"
+    src: lee-2010
+    basis: study
+    note: "同一份研究；近四年時累計 14.4%。"
+  - label: 美國每年因肺栓塞住院
+    value: "約 47 萬人"
+    asOf: "2026"
+    src: acc-pe
+    basis: official
+    note: "美國心臟協會 2026 年統計。高風險病人約 5 人中有 1 人死亡。"
+care:
+  - when: 病情穩定、風險低
+    text: "多數人確診後用口服抗凝血藥治療。症狀輕、風險低的人，通常評估後就能從急診回家。抗凝血藥不會把血塊溶掉，作用是不讓它變大，也避免長出新的，讓身體慢慢自己清除。"
+    src: [acc-pe, nhlbi-vte-t]
+  - when: 肺栓塞合併休克或心肺快撐不住
+    text: "除了抗凝血藥，可能要用藥把血塊溶掉、用導管取出，或開刀取出。這些做法出血風險較高，只用在嚴重的病人。"
+    src: [acc-pe, nhlbi-vte-t]
+  - when: 懷孕中
+    text: "口服的新型抗凝血藥可能影響胎兒，不建議在懷孕時使用，會改用肝素類的針劑。"
+    src: [acc-pe]
+  - when: 出院之後
+    text: "指引建議出院一週內就要追蹤，三個月內回診評估要不要繼續用藥，並在第一年裡持續問病人會不會喘、走路有沒有受限，以便及早發現慢性血栓造成的肺高壓。"
+    src: [acc-pe]
+treatments:
+  - kind: drug
+    title: 口服抗凝血藥
+    text: "apixaban、rivaroxaban、edoxaban 和 dabigatran 直接擋住凝血過程的一個步驟，台灣都已核准治療這個病。AMPLIFY 試驗收 5,395 人，治療六個月，apixaban 組復發或因此死亡 2.3%，先打 enoxaparin 再吃 warfarin 的傳統治療 2.7%，嚴重出血 0.6% 對 1.8%。最主要的副作用是出血。"
+    drugs: [apixaban]
+    src: [amplify, tfda]
+  - kind: drug
+    title: 肝素與 warfarin
+    text: "使用多年的傳統組合。肝素是針劑，作用快，懷孕時也能用。warfarin 是口服藥，擋住維生素 K 的作用。現在指引優先選新型口服藥，因為較方便，嚴重出血也較少。"
+    src: [acc-pe, nhlbi-vte-t]
+  - kind: drug
+    title: 血栓溶解劑
+    text: "從靜脈給藥，把血塊直接溶掉，可能引起突然出血，所以只用在有生命危險的時候。台灣核准 alteplase 用於急性大片肺栓塞。"
+    src: [nhlbi-vte-t, tfda]
+  - kind: device
+    title: 導管取栓與導管溶栓
+    text: "把細管送進肺動脈，直接抽出血塊，或在血塊旁邊放藥。PEERLESS 試驗收 550 位中度風險的病人比較兩者，抽取組住加護病房和病情惡化較少，死亡率和嚴重出血沒有差別。"
+    src: [peerless, nhlbi-vte-t]
+  - kind: device
+    title: 下腔靜脈濾網
+    text: "放在腹部大靜脈裡的小網子，攔住往肺部跑的血塊。它不會阻止新血塊形成，通常只給不能用抗凝血藥的人。"
+    src: [nhlbi-vte-t]
+  - kind: lifestyle
+    title: 預防
+    text: "開刀前可和醫療團隊討論預防計畫。得過肺栓塞或風險高的人搭長途車或飛機時，指引建議多起身活動，並穿壓力襪。"
+    src: [nhlbi-vte-c, acc-pe]
+taiwan:
+  - text: "健保給付 rivaroxaban 和 apixaban 治療深部靜脈栓塞與肺栓塞，也給付預防復發。條件是要有影像或血管超音波確診，之後定期評估是否繼續。"
+    src: [nhi-riva, nhi-apix]
+  - text: "健保資料顯示，2014 到 2016 年間，新型口服藥在台灣病人的使用比例從 0.3% 升到 60.2%。用新藥的人復發和嚴重出血比用 warfarin 少，不過這是觀察性研究，不是隨機分組的試驗。"
+    src: [chen-2020]
+research:
+  - title: 第十一凝血因子藥遇到挫折
+    stage: phase3
+    text: "研究人員希望找到能防血栓、又比較不會出血的藥，目標之一是第十一凝血因子。abelacimab 用在癌症病人的兩項三期試驗（1,150 人與 417 人，台灣也有試驗點）在 2026 年由藥廠決定終止。和 apixaban 比較的那項，初步結果是出血較少，血栓復發卻較多。"
+    src: [nct-aster, fxi-review]
+  - title: 另一種第十一因子抗體 cenvacibart
+    stage: phase3
+    text: "再生元（Regeneron）的抗體 cenvacibart（REGN7508）在膝關節置換後的二期試驗，113 人中 7% 出現血栓，用 enoxaparin 的 58 人是 17%，兩組都沒有嚴重出血。膝關節手術的三期試驗正在收人，2026 年 8 月又開始一項以癌症病人為主的三期試驗，預計 1,600 人。它仍是試驗中的藥，還沒有核准。"
+    src: [roxi, nct-cenva]
+  - title: 超音波導管溶栓
+    stage: phase3
+    text: "HI-PEITHO 試驗收 544 位中度風險、但心肺已經吃力的肺栓塞病人。加做超音波輔助的導管溶栓，七天內死亡、病情惡化或復發是 4.0%，只用抗凝血藥是 10.3%，差別主要來自病情惡化較少。嚴重出血 4.1% 對 2.2%，差異不顯著。這項試驗用的是已上市的器材，登記為第四期，由器材廠出資。"
+    src: [hi-peitho]
+  - title: 長期用藥能不能減量
+    stage: phase3
+    text: "需要長期用藥的人，減量可以少出血。RENOVE（2,768 人）五年復發 2.2% 對全量 1.8%，臨床上重要的出血 9.9% 對 15.2%，但沒有達到「不比全量差」的統計標準。癌症病人的 API-CAT（1,766 人）則達標，一年復發 2.1% 對 2.8%。"
+    src: [renove, api-cat]
+genes:
+  - symbol: PROS1
+    text: "做出蛋白 S，負責讓凝血過程停下來。先天不足時，比較容易長血栓。"
+    src: [mlg-ps]
+  - symbol: PROC
+    text: "做出蛋白 C，會關掉幾個凝血蛋白。輕度不足估計約每 500 人有 1 人。"
+    src: [mlg-pc]
+  - symbol: SERPINC1
+    text: "做出抗凝血酶。先天不足較少見，估計每 2,000 到 3,000 人有 1 人。"
+    src: [mlg-at]
+  - symbol: F5
+    text: "Leiden 變異是歐洲人最常見的遺傳性血栓體質，3%～8% 的人帶一份；台灣的研究沒有找到。"
+    src: [mlg-f5, shen-2000]
+trials: { cond: "Venous Thromboembolism" }
+companies: [bristol-myers-squibb, pfizer, bayer, regeneron, novartis, boston-scientific]
+related: [pulmonary-hypertension, varicose-veins, antiphospholipid-syndrome, atrial-fibrillation, hip-fracture]
+glossary: [non-inferiority, control-group, phase-3, nhi-taiwan]
+sources:
+  - key: nhlbi-vte-c
+    title: "Venous Thromboembolism: Causes and Risk Factors"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/venous-thromboembolism/causes"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: acc-pe
+    title: "First AHA/ACC acute pulmonary embolism guideline: prompt diagnosis and treatment are key"
+    publisher: "美國心臟學院（ACC）"
+    url: "https://www.acc.org/about-acc/press-releases/2026/02/19/19/27/first-ahaacc-acute-pulmonary-embolism-guideline-prompt-diagnosis-and-treatment-are-key"
+    type: association
+    lang: en
+    published: "2026-02-19"
+    accessed: "2026-12-25"
+  - key: nhlbi-vte
+    title: "Venous Thromboembolism: What Is Venous Thromboembolism?"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/venous-thromboembolism"
+    type: government
+    lang: en
+    published: "2022-09-19"
+    accessed: "2026-12-25"
+  - key: shen-2000
+    title: "Protein C and protein S deficiencies are the most important risk factors associated with thrombosis in Chinese venous thrombophilic patients in Taiwan"
+    publisher: "Thrombosis Research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/10973672/"
+    type: paper
+    lang: en
+    published: "2000-09-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhlbi-vte-s
+    title: "Venous Thromboembolism: Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/venous-thromboembolism/symptoms"
+    type: government
+    lang: en
+    published: "2022-09-19"
+    accessed: "2026-12-25"
+  - key: nhlbi-ph-s
+    title: "Pulmonary Hypertension: Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/pulmonary-hypertension/symptoms"
+    type: government
+    lang: en
+    published: "2022-03-24"
+    accessed: "2026-12-25"
+  - key: nhi-riva
+    title: "藥品給付規定 2.1.4.2 Rivaroxaban（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/2.1.4.2"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: lee-2010
+    title: "Incidence and cumulative recurrence rates of venous thromboembolism in the Taiwanese population"
+    publisher: "Journal of Thrombosis and Haemostasis"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20345707/"
+    type: paper
+    lang: en
+    published: "2010-03-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhlbi-vte-t
+    title: "Venous Thromboembolism: Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/venous-thromboembolism/treatment"
+    type: government
+    lang: en
+    published: "2022-09-20"
+    accessed: "2026-12-25"
+  - key: amplify
+    title: "Oral apixaban for the treatment of acute venous thromboembolism"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/23808982/"
+    type: paper
+    lang: en
+    published: "2013-07-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症。"
+  - key: peerless
+    title: "Large-Bore Mechanical Thrombectomy Versus Catheter-Directed Thrombolysis in the Management of Intermediate-Risk Pulmonary Embolism: Primary Results of the PEERLESS Randomized Controlled Trial"
+    publisher: "Circulation"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39470698/"
+    type: paper
+    lang: en
+    published: "2024-10-29"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhi-apix
+    title: "藥品給付規定 2.1.4.3 Apixaban（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/2.1.4.3"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: chen-2020
+    title: "Changing Treatment Patterns in Patients With Venous Thromboembolism in Taiwan"
+    publisher: "Circulation Journal"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31932560/"
+    type: paper
+    lang: en
+    published: "2020-01-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-aster
+    title: "A Study Comparing Abelacimab to Apixaban in the Treatment of Cancer-associated VTE（NCT05171049）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05171049"
+    type: registry
+    lang: en
+    published: "2026-02-23"
+    accessed: "2026-12-25"
+    note: "對照 dalteparin 的 MAGNOLIA 試驗見 https://clinicaltrials.gov/study/NCT05171075 。"
+  - key: fxi-review
+    title: "Factor XI Inhibitors: Hope, Hype, Hard Lessons"
+    publisher: "Hämostaseologie"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43166667/"
+    type: paper
+    lang: en
+    published: "2026-12-10"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: roxi
+    title: "Efficacy and safety of REGN9933A2 and REGN7508Cat for preventing postoperative venous thromboembolism (ROXI-VTE-I and ROXI-VTE-II)"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41218619/"
+    type: paper
+    lang: en
+    published: "2025-11-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-cenva
+    title: "Treatment and Secondary Prevention of Venous Thromboembolism (VTE) in Adult Participants With Solid and Hematologic Cancers（NCT07493304）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07493304"
+    type: registry
+    lang: en
+    published: "2026-12-17"
+    accessed: "2026-12-25"
+    note: "膝關節置換的三期試驗見 https://clinicaltrials.gov/study/NCT07015905 。"
+  - key: hi-peitho
+    title: "Ultrasound-Facilitated, Catheter-Directed Fibrinolysis for Acute Pulmonary Embolism"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41910345/"
+    type: paper
+    lang: en
+    published: "2026-03-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: renove
+    title: "Extended treatment of venous thromboembolism with reduced-dose versus full-dose direct oral anticoagulants in patients at high risk of recurrence"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40023651/"
+    type: paper
+    lang: en
+    published: "2025-03-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: api-cat
+    title: "Extended Reduced-Dose Apixaban for Cancer-Associated Venous Thromboembolism"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40162636/"
+    type: paper
+    lang: en
+    published: "2025-03-29"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: mlg-ps
+    title: "Protein S deficiency: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/protein-s-deficiency/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlg-pc
+    title: "Protein C deficiency: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/protein-c-deficiency/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlg-at
+    title: "Hereditary antithrombin deficiency: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/hereditary-antithrombin-deficiency/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlg-f5
+    title: "Factor V Leiden thrombophilia: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/factor-v-leiden-thrombophilia/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: disease-writer-2, checkedBy: disease-checker-a, checkedOn: "2026-12-25", notes: "逐條對過來源；補上試驗病人條件與對照組、改正癌症試驗的收案對象、註明 HI-PEITHO 為第四期" }

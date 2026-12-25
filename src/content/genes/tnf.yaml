@@ -1,0 +1,189 @@
+symbol: TNF
+nameEn: "tumor necrosis factor"
+nameZh: "腫瘤壞死因子基因"
+aliases: ["TNF-alpha", "TNFA", "TNFSF2"]
+hgnc: "HGNC:11892"
+location: 6p21.33
+product: "腫瘤壞死因子（TNF），啟動發炎的訊號蛋白質"
+aminoAcids: 233
+group: immune
+oneLiner: "拉響發炎警報的訊號，叫免疫細胞趕來支援"
+does:
+  text: "TNF 是一種細胞激素，也就是免疫細胞之間傳話的蛋白質，主要由巨噬細胞放出。發現病菌時，它接上其他細胞的受體，叫大家進入發炎狀態、召集援手，必要時讓受感染的細胞自毀。巨噬細胞要殺死躲在肺裡的結核菌，也得靠它。"
+  src: [ncbi-tnf, tnf-def]
+changes:
+  text: "自體免疫疾病裡，問題通常不在 TNF 基因壞掉，而是警報響太大聲、停不下來。天生完全做不出 TNF 的人極少，2024 年報告的兩位成人，除了反覆得肺結核，其他都很健康。基因開關上的常見小變異（-308）研究很多，但 19 項研究合計，它和類風濕性關節炎沒有明顯關聯。"
+  src: [ncbi-tnf, tnf-def, tnf-308]
+conditions:
+  - condition: rheumatoid-arthritis
+    name: "類風濕性關節炎"
+    text: "TNF 是關節持續發炎的關鍵訊號，所以成為生物製劑的重要目標。健保 2026 年 12 月起，把生物製劑擴大到有高風險因子的中度病人。"
+    src: [elliott-1994, mohw-dec]
+  - condition: crohns-disease
+    name: "克隆氏症"
+    text: "腸道反覆發炎的疾病。對 infliximab 有反應的 335 位病人裡，持續用藥的兩組第 30 週有 39% 和 45% 處於緩解，改用安慰劑的 21%，各組嚴重感染的比例相近。"
+    src: [accent]
+  - condition: tuberculosis
+    name: "結核病"
+    text: "TNF 平常幫忙關住結核菌。infliximab 上市後，美國 FDA 到 2001 年 5 月收到 70 件用藥後發生結核病的通報，多數在用藥三次以內就發病，而且常跑到肺以外的地方。"
+    src: [keane-2001]
+medicines:
+  - drug: adalimumab
+    name: "adalimumab"
+    text: "抓住 TNF 的抗體。407 位類風濕性關節炎病人在 methotrexate 之外加用它，第 24 週症狀達到改善標準的有 63%，加用安慰劑的 30%；加框警語包括嚴重感染、結核病和惡性腫瘤。台灣除了原廠藥，還有好幾種生物相似藥，健保給付多種疾病。"
+    src: [humira-label, tfda, mohw-dec]
+  - drug: infliximab
+    name: "infliximab"
+    text: "早期就進入臨床試驗的 TNF 抗體，適應症包括克隆氏症、潰瘍性結腸炎、類風濕性關節炎和僵直性脊椎炎。台灣有原廠藥和生物相似藥。"
+    src: [elliott-1994, tfda]
+  - drug: etanercept
+    name: "etanercept"
+    text: "不是抗體，而是把 TNF 的受體做成誘餌，讓 TNF 先黏上去。台灣核准用於類風濕性關節炎、乾癬性關節炎、僵直性脊椎炎和乾癬等。"
+    src: [enbrel-label, tfda]
+  - name: "balinatunfib"
+    text: "想把 TNF 藥做成口服的嘗試：小分子改變 TNF 的形狀，讓它接不上其中一種受體。潰瘍性結腸炎的二期試驗收了 170 人，2026 年提前終止，賽諾菲登錄的理由是「業務決定」。台灣沒有許可證。"
+    src: [balina-fih, ct-balina, tfda]
+testing:
+  text: "用 TNF 抑制劑以前要查的不是 TNF 基因，是有沒有潛伏性結核感染，因為壓低 TNF 可能讓沉睡的結核菌醒來。論文分析過的常見變異 -308，也無法告訴醫師誰會得類風濕性關節炎。"
+  src: [keane-2001, tnf-308]
+taiwan:
+  text: "健保資料庫顯示，2003 到 2017 年有 17,764 人因自體免疫疾病用過 TNF 抑制劑，其中類風濕性關節炎占近六成，僵直性脊椎炎約兩成。敗血症的發生率是每 10 萬人年 1,088 例，同時用類固醇的人和克隆氏症病人風險較高。2026 年 12 月起，健保放寬七種自體免疫疾病的給付，並延長部分療程。"
+  src: [tw-tnfi, mohw-dec]
+story:
+  text: "1975 年，研究者在老鼠血清裡找到一種能讓腫瘤壞死的物質，取名腫瘤壞死因子。十年後，另一群人追查感染時擾亂代謝的「惡病質素」，純化出來才發現很可能是同一種蛋白質。後來的藥反過來擋住它：1994 年的試驗裡，高劑量組 24 位類風濕性關節炎病人，四週後有 19 位改善，安慰劑組 24 位只有 2 位。"
+  src: [carswell-1975, beutler-1985, elliott-1994]
+molecule: tnf-adalimumab
+sources:
+  - key: balina-fih
+    title: "First-in-Human Single and Multiple Ascending Dose Studies of Balinatunfib, a Small Molecule Inhibitor of TNFR1 Signaling in Healthy Participants"
+    publisher: "Clinical Pharmacology and Therapeutics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40159671/"
+    type: paper
+    lang: en
+    published: "2025-03-30"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: enbrel-label
+    title: "Enbrel（etanercept）美國仿單"
+    publisher: "openFDA"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ENBREL%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2024-10-31"
+    accessed: "2026-12-25"
+  - key: ncbi-tnf
+    title: "TNF gene（NCBI Gene 摘要）"
+    publisher: "美國國家生物技術資訊中心（NCBI）"
+    url: "https://www.ncbi.nlm.nih.gov/gene/7124"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+    note: "用 NCBI 的 API 讀取這個基因的摘要。"
+  - key: tnf-def
+    title: "Tuberculosis in otherwise healthy adults with inherited TNF deficiency"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39198650/"
+    type: paper
+    lang: en
+    published: "2024-08-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tnf-308
+    title: "Association between TNF-α promoter -308 A/G polymorphism and rheumatoid arthritis: a meta-analysis"
+    publisher: "Rheumatology International"
+    url: "https://pubmed.ncbi.nlm.nih.gov/24306269/"
+    type: paper
+    lang: en
+    published: "2013-12-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: elliott-1994
+    title: "Randomised double-blind comparison of chimeric monoclonal antibody to tumour necrosis factor alpha (cA2) versus placebo in rheumatoid arthritis"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/7934491/"
+    type: paper
+    lang: en
+    published: "1994-10-22"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: mohw-dec
+    title: "健保放寬自體免疫疾病等多項藥品規定 再提升治療可近性"
+    publisher: "衛生福利部中央健康保險署"
+    url: "https://www.mohw.gov.tw/cp-16-88633-1.html"
+    type: government
+    lang: zh-TW
+    published: "2026-11-30"
+    accessed: "2026-12-25"
+  - key: accent
+    title: "Maintenance infliximab for Crohn’s disease: the ACCENT I randomised trial"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/12047962/"
+    type: paper
+    lang: en
+    published: "2002-05-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: keane-2001
+    title: "Tuberculosis associated with infliximab, a tumor necrosis factor alpha-neutralizing agent"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/11596589/"
+    type: paper
+    lang: en
+    published: "2001-10-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: humira-label
+    title: "openFDA：HUMIRA（adalimumab）美國仿單"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22HUMIRA%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2025-12-23"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: ct-balina
+    title: "balinatunfib（SAR441566）用於潰瘍性結腸炎的二期試驗（NCT06867094）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06867094"
+    type: registry
+    lang: en
+    published: "2026-11-20"
+    accessed: "2026-12-25"
+  - key: tw-tnfi
+    title: "Factors associated with sepsis risk in immune-mediated inflammatory diseases receiving tumor necrosis factor inhibitors: a nationwide study"
+    publisher: "Therapeutic Advances in Musculoskeletal Disease"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32595776/"
+    type: paper
+    lang: en
+    published: "2020-06-16"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: carswell-1975
+    title: "An endotoxin-induced serum factor that causes necrosis of tumors"
+    publisher: "PNAS"
+    url: "https://pubmed.ncbi.nlm.nih.gov/1103152/"
+    type: paper
+    lang: en
+    published: "1975-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: beutler-1985
+    title: "Identity of tumour necrosis factor and the macrophage-secreted factor cachectin"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/2993897/"
+    type: paper
+    lang: en
+    published: "1985-08-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-17, checkedBy: gene-checker-h, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔與健保新聞稿；補 adalimumab 試驗人數與併用藥、etanercept 與 balinatunfib 的機制來源，刪去來源沒有的歷史推論。" }

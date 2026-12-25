@@ -1,0 +1,472 @@
+kind: disease
+nameZh: 高血壓
+nameEn: Hypertension
+aliases: [血壓高, High blood pressure]
+group: heart-vessel
+depth: full
+codes:
+  icd10: [I10, I15]
+spot: m-full-vessels
+picture: vessels
+oneLiner: 血管裡的壓力長期太高，慢慢傷到心臟、腦和腎臟
+summary: 高血壓是血液推擠血管壁的力量長期過高。2021 到 2025 年的全國調查顯示，台灣 19 歲以上成人有 30.5% 血壓達到 140/90 mmHg 或正在用降血壓藥；改用台灣 2022 年指引的 130/80 標準，比例是 43.5%。多數人沒有感覺，只能靠量血壓發現。控制方法是少鹽、減重、運動，再加上幾類用了很多年的藥。2026 年美國核准了兩種擋住醛固酮製造的新藥，給用藥後血壓仍降不下來的人，台灣還沒有許可證。
+mechanism:
+  text: 心臟把血液打進動脈，血管壁就承受壓力。身體靠一串荷爾蒙調節這股壓力：血管收縮素讓血管變窄，也促使腎上腺分泌醛固酮，醛固酮叫腎臟留住鹽和水，血壓就上升。年紀大了，血管會變厚變硬，血壓也容易偏高。壓力長期太高，動脈會硬化，送到心臟的血液和氧氣減少，腦部的血管可能堵住或破裂，腎臟也會受損。
+  src: [ghr-agt, nhlbi-htn-causes, who-htn]
+types:
+  - name: 原發性高血壓
+    nameEn: Primary (essential) hypertension
+    text: 最常見的一種，找不到單一原因。多半隨年紀慢慢出現，和許多基因與生活習慣有關。
+    src: [mlp-htn, ghr-htn]
+  - name: 次發性高血壓
+    nameEn: Secondary hypertension
+    text: 由別的疾病或藥物引起，約占一成；用藥後仍難控制的人裡，比例升到 20% 到 35%。常見原因有原發性醛固酮症、腎動脈狹窄和阻塞型睡眠呼吸中止。
+    src: [tsoc-2022]
+  - name: 頑固型高血壓
+    nameEn: Resistant hypertension
+    text: 三種降血壓藥都用到合適的量，血壓仍達 130/80 以上，或要四種以上才壓得住。判定前要先排除量法不對、沒有按時用藥等情況。
+    src: [tsoc-2022]
+  - name: 白袍與隱匿性高血壓
+    nameEn: White-coat and masked hypertension
+    text: 白袍是在診間偏高、在家正常，隱匿性剛好相反。一項用 130/80 當標準的研究裡，台灣病人各有 21% 和 11%。隱匿性的心血管風險和一直偏高的人相近。
+    src: [tsoc-2022]
+causes:
+  - text: 年紀大、家人有高血壓，風險都比較高。科學家已找到一百多個和原發性高血壓有關的基因變化，多數單獨的影響很小。
+    src: [who-htn, ghr-htn, nhlbi-htn-causes]
+  - text: 吃太鹹是可以改變的主要原因。台灣人平均每天吃進超過 3 公克的鈉，世界衛生組織的上限是 2 公克。這些鈉主要來自鹽、醬料和加工食品，而東亞人的血壓對鹽比較敏感。
+    src: [sodium-tw]
+  - text: 體重過重、很少活動、喝酒、抽菸、蔬果吃得少，也會提高風險。環境因素裡，影響最大的是空氣汙染。
+    src: [who-htn]
+  - text: 有糖尿病或慢性腎臟病的人風險較高。有些藥物和興奮劑也會讓血壓升高。
+    src: [who-htn, nhlbi-htn-causes, tsoc-2022]
+signs:
+  - text: 多數人完全沒有症狀。國健署最新調查顯示，台灣的高血壓病人超過三成不知道自己有這個病。
+    src: [who-htn, hpa-722]
+  - text: 血壓非常高（通常是 180/120 以上）時，可能出現劇烈頭痛、胸痛、喘、噁心嘔吐、視力模糊、意識混亂。世界衛生組織提醒，這時要立刻就醫。
+    src: [who-htn]
+  - text: 長期沒有控制，會造成心絞痛、心肌梗塞、心臟衰竭、心律不整、中風和腎臟受損。有些人是出現這些問題才發現血壓高。
+    src: [who-htn, nhlbi-htn]
+detection:
+  - text: 台灣 2022 年指引用家裡量的血壓來診斷，平均達到 130/80 mmHg 就算高血壓。世界衛生組織用的門檻仍是 140/90，所以看數字時要先看用哪一套標準。
+    src: [tsoc-2022, who-htn]
+  - text: 在家量用「722」：連續 7 天、早晚各量 1 次、每次量 2 遍。這樣能分辨只在診間偏高的人，也能抓出診間正常、在家卻偏高的人。
+    src: [hpa-722, tsoc-2022]
+  - text: 公費的成人預防保健服務包含量血壓和抽血、驗尿。30 到 39 歲每 5 年一次，40 到 64 歲每 3 年一次，65 歲以上每年一次。30 到 39 歲是 2025 年起才納入。
+    src: [hpa-adult]
+  - text: 有些人要再查有沒有原發性醛固酮症，也就是腎上腺做出太多醛固酮。台灣 780 萬名高血壓病人裡，2001 到 2022 年只有 4.4% 做過這項篩檢；2022 年連頑固型病人也只有 1.0%。
+    src: [pa-tw]
+numbers:
+  - label: 台灣成人的高血壓盛行率
+    value: 30.5%（140/90 標準）；43.5%（130/80 標準）
+    asOf: '2025'
+    src: nahsit
+    note: 2021 到 2025 年全國調查，19 歲以上，正在用降血壓藥的人也算。用 140/90 標準，男性 35.1%、女性 26.0%
+    basis: official
+  - label: 台灣一年死於高血壓性疾病的人數
+    value: 8,517 人
+    asOf: '2025'
+    src: deaths-2025
+    note: 十大死因第 6 名。心臟疾病和腦血管疾病另外計算，高血壓也是這些病的重要原因
+    basis: official
+  - label: 台灣照護網內達到控制的三高病人
+    value: 約 62%
+    asOf: 2026-03
+    src: udn-888
+    note: 三高指高血壓、高血糖、高血脂，不是單看高血壓。政府的目標是 2030 年達到八成
+    basis: media
+  - label: 全球 30 到 79 歲的高血壓人數
+    value: 約 14 億人，其中 23% 控制在目標內
+    asOf: '2024'
+    src: who-htn
+    note: 用 140/90 mmHg 的標準；44% 的人不知道自己有高血壓
+    basis: official
+care:
+  - when: 血壓偏高、風險低
+    text: 台灣指引把收縮壓 120 以上就當作該注意的範圍，先調整生活習慣，並定期在家量血壓。130 到 139 的人如果風險因素少於三個，心臟、腦、腎臟也沒有受損，可以先不用藥。
+    src: [tsoc-2022]
+  - when: 需要用藥
+    text: 血壓到 140/90，或 130/80 以上又已有器官受損、心血管疾病或多項風險，指引建議確診後就開始用藥。血壓比目標高出 20/10 以上時，指引建議一開始就用兩種藥，最好做成同一顆，比較不會漏服。
+    src: [tsoc-2022]
+  - when: 高齡者
+    text: 台灣高血壓學會 2026 年發布高齡者專用的指引，目標血壓依年齡和共病分級。身體虛弱、站起來會血壓驟降的人，要避免壓得太低，也要考慮能不能減藥。
+    src: [ths-2026]
+  - when: 頑固型
+    text: 先確認量法、用藥習慣、鹽分攝取，以及有沒有其他藥物讓血壓升高，再找次發性原因。都排除後才加上第四種藥，或評估腎動脈神經阻斷術。
+    src: [tsoc-2022]
+treatments:
+  - kind: lifestyle
+    title: 少鹽、減重、運動、戒菸酒
+    text: 有高血壓的人每天少吃 1 公克鈉，收縮壓平均約降 3 mmHg。中國農村的 SSaSS 試驗有 20,995 人，多半中過風，平均追蹤 4.74 年，改用含鉀低鈉鹽的村子，中風率比用一般鹽的低 14%。但腎臟不好、容易血鉀過高的人用含鉀的鹽要小心。
+    src: [sodium-tw, ssass]
+  - kind: drug
+    title: 擋住血管收縮素（ACEI、ARB）
+    text: 讓血管不要收得太緊，也有保護腎臟的作用。代表藥物有 enalapril、losartan、olmesartan。要注意血鉀過高，懷孕時不能用。ACEI 會引起乾咳，亞洲人比較常見。
+    src: [who-htn, tsoc-2022]
+  - kind: drug
+    title: 鈣離子阻斷劑
+    text: 讓血管壁的肌肉放鬆。amlodipine 這一類的主要副作用是腳水腫，劑量高時比較常見，也可能臉潮紅、頭痛、心悸。
+    src: [who-htn, tsoc-2022]
+  - kind: drug
+    title: 利尿劑
+    text: 幫身體排掉多餘的鹽和水。最常用的是 thiazide 類，要留意血鈉和血鉀變低；有痛風的人不太適合。
+    src: [who-htn, nhlbi-htn-treat, tsoc-2022]
+  - kind: drug
+    title: 乙型阻斷劑
+    text: 讓心跳變慢、心臟出力變小。台灣指引把它和前面幾類並列為第一線。氣喘、心跳過慢或某些傳導異常的人不能用。
+    src: [tsoc-2022]
+  - kind: device
+    title: 腎動脈神經阻斷術
+    text: 把導管伸進腎動脈，破壞血管旁的交感神經。16 項有假手術對照的試驗合計 2,819 人，診間收縮壓平均比假手術多降約 4.3 mmHg，但多數結果的證據品質很低。台灣有醫院提供，2026 年 5 月時健保不給付。
+    src: [rdn-meta, tvbs-rdn]
+  - kind: drug
+    title: 擋住內皮素的藥
+    text: 內皮素會讓血管強力收縮。aprocitentan 在美國 2024 年 3 月核准。PRECISION 試驗 730 名頑固型病人用 4 週後，收縮壓比安慰劑多降約 4 mmHg；最常見的副作用是水腫，用藥組 9% 到 18%，安慰劑組 2%。台灣沒有許可證。
+    src: [precision, fda-tryvio, tfda]
+taiwan:
+  - text: 「三高防治 888」計畫的目標是 2030 年讓八成的三高病人加入照護網、八成接受生活諮詢、八成獲得控制。到 2026 年 3 月，三項分別是 61%、52% 和 62%。
+    src: [udn-888]
+  - text: 台灣高血壓學會、心臟學會等團體 2026 年發表減鈉共識，主張食品包裝正面強制標示鈉含量，並請業者調整配方，目標是 2030 年把鈉攝取減少三成。
+    src: [sodium-tw]
+  - text: 傳統的降血壓藥在台灣選擇很多，也有學名藥。baxdrostat、lorundrostat、aprocitentan 和 zilebesiran 到 2026 年 12 月都還查不到許可證。
+    src: [tfda]
+research:
+  - title: 直接少做醛固酮的新藥
+    stage: new
+    text: 醛固酮分泌失調，是血壓難控制的重要原因之一。baxdrostat 和 lorundrostat 擋住製造它的酵素，美國分別在 2026 年 5 月和 12 月核准，要和其他降血壓藥一起用。BaxHTN 試驗有 796 人，12 週後收縮壓比安慰劑多降約 9 到 10 mmHg；Launch-HTN 有 1,083 人，6 週時多降約 9 mmHg。兩種藥都可能讓血鉀過高、血鈉過低。能不能減少中風和心肌梗塞還不知道。
+    src: [baxhtn, fda-bax, label-bax, launch-htn, lohypto]
+  - title: 作用很久的 RNA 注射藥
+    stage: phase3
+    text: zilebesiran 用小干擾 RNA 讓肝臟少做血管收縮素原，從源頭降血壓。二期 KARDIA-3 試驗用在已吃多種藥的高風險病人，三個月時收縮壓比安慰劑多降 5 mmHg，沒有達到統計顯著。三期 ZENITH 試驗預計收 11,000 人，看能不能減少心血管事件，台灣也有試驗點，主要結果預計 2030 年才有。
+    src: [kardia3, zenith]
+  - title: 血壓要壓到多低
+    stage: phase3
+    text: 2025 年一項分析合併六個大型試驗、80,220 人的資料，八成是亞洲人。目標設在 120 或 130 以下的人，追蹤 3.2 年有 5.3% 發生心血管事件，標準目標組是 7.1%。代價是低血壓、昏倒等不良事件增加，幅度和好處差不多大。研究者認為整體仍是利大於弊，但要看每個人的情況。
+    src: [bp-ipd]
+  - title: 好幾種藥、每種少量、做成一顆
+    stage: new
+    text: 一顆藥裡放好幾種藥，每種只用一點，讓降壓效果相加。QUARTET 兩項試驗合計 653 人，四合一低劑量藥丸 12 週後收縮壓比單一種藥多降 6.5 mmHg。美國 2025 年 6 月核准了一種含 telmisartan、amlodipine 和 indapamide 的三合一藥。
+    src: [quartet, fda-widaplik]
+genes:
+  - symbol: AGT
+    text: 做出血管收縮素原，整套升血壓荷爾蒙的起點。zilebesiran 就是讓肝臟少做它。
+    src: [ghr-agt, kardia3]
+  - symbol: CYP11B2
+    text: 做出醛固酮合成酶。baxdrostat 和 lorundrostat 擋住的就是這個酵素。
+    src: [ghr-cyp11b2, baxhtn, launch-htn]
+  - symbol: KCNJ5
+    text: 腎上腺腺瘤常見的後天突變，會讓醛固酮分泌過多。台灣 148 名開刀病人裡有 59.5% 帶有這種突變。
+    src: [ghr-kcnj5, apa-tw]
+  - symbol: SCNN1B
+    text: 突變會讓腎臟留住太多鹽，造成罕見的 Liddle 症候群，年輕時就出現高血壓。
+    src: [ghr-liddle]
+trials:
+  cond: AREA[Condition](hypertension NOT pulmonary NOT portal NOT ocular NOT intracranial)
+companies: [astrazeneca, alnylam, roche, medtronic]
+related: [coronary-artery-disease, heart-failure, stroke, chronic-kidney-disease, primary-aldosteronism, preeclampsia, sleep-apnea]
+glossary: [hormone, sirna, placebo, control-group, enzyme, phase-3]
+plates: [artery-plaque]
+sources:
+  - key: ghr-agt
+    title: "AGT gene"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/gene/agt/"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nhlbi-htn-causes
+    title: "High Blood Pressure - Causes and Risk Factors"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/high-blood-pressure/causes"
+    type: government
+    lang: en
+    published: '2024-04-30'
+    accessed: '2026-12-25'
+  - key: who-htn
+    title: "Hypertension（世界衛生組織事實清單）"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/hypertension"
+    type: government
+    lang: en
+    published: '2025-09-25'
+    accessed: '2026-12-25'
+  - key: mlp-htn
+    title: "High Blood Pressure"
+    publisher: "MedlinePlus"
+    url: "https://medlineplus.gov/highbloodpressure.html"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: ghr-htn
+    title: "Hypertension"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/condition/hypertension/"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tsoc-2022
+    title: "2022 Guidelines of the Taiwan Society of Cardiology and the Taiwan Hypertension Society for the Management of Hypertension"
+    publisher: "Acta Cardiologica Sinica"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9121756/"
+    type: association
+    lang: en
+    published: '2022-05'
+    accessed: '2026-12-25'
+  - key: sodium-tw
+    title: "Joint Expert Consensus on the Sodium Reduction Policy in Taiwan: A Collaborative Declaration by the Taiwan Hypertension Society (THS), Taiwan Society of Cardiology (TSOC), International Life Sciences Institute (ILSI), and Nutrition Society of Taiwan (NST)"
+    publisher: "Acta Cardiologica Sinica"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42780603/"
+    type: paper
+    lang: en
+    published: '2026-09'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: hpa-722
+    title: "國健署教你「722」與「3C」血壓管理密碼 輕鬆護心過一夏"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.mohw.gov.tw/cp-16-87239-1.html"
+    type: government
+    lang: zh-TW
+    published: '2026-07-22'
+    accessed: '2026-12-25'
+  - key: nhlbi-htn
+    title: "What Is High Blood Pressure?"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/high-blood-pressure"
+    type: government
+    lang: en
+    published: '2024-04-25'
+    accessed: '2026-12-25'
+  - key: hpa-adult
+    title: "成人預防保健服務下修至30歲 逾30萬青年受惠"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.mohw.gov.tw/cp-16-84856-1.html"
+    type: government
+    lang: zh-TW
+    published: '2025-12-18'
+    accessed: '2026-12-25'
+  - key: pa-tw
+    title: "Screening and diagnosis trends for primary aldosteronism: a longitudinal nationwide study of 7.8 million people"
+    publisher: "European journal of endocrinology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42504928/"
+    type: paper
+    lang: en
+    published: '2026-08-03'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: nahsit
+    title: "國民營養健康調查（110–114 年第三波總報告）"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=3999&pid=20557"
+    type: government
+    lang: zh-TW
+    published: '2026-12-02'
+    accessed: '2026-12-25'
+    note: "血壓見 5.2 節與表 3.5.7；腎臟與血脂等見同章"
+  - key: deaths-2025
+    title: "114 年國人死因統計結果（簡報）"
+    publisher: "衛生福利部統計處"
+    url: "https://www.mohw.gov.tw/dl-100916-73f4ce53-0d62-4d3e-86bf-0f0af23e9349.html"
+    type: government
+    lang: zh-TW
+    published: '2026-06-22'
+    accessed: '2026-12-25'
+  - key: udn-888
+    title: "大家醫計畫 助民眾自我健康管理"
+    publisher: "聯合報元氣網"
+    url: "https://health.udn.com/health/story/5999/9588839"
+    type: news
+    lang: zh-TW
+    published: '2026-06-26'
+    accessed: '2026-12-25'
+    note: "引述健保署長陳亮妤"
+  - key: ths-2026
+    title: "Key highlights of the 2026 Taiwan Hypertension Society guidelines for the management of hypertension in older adults"
+    publisher: "Hypertension Research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42934266/"
+    type: paper
+    lang: en
+    published: '2026-10-27'
+    accessed: '2026-12-25'
+    note: "台灣高血壓學會 2026 年高齡者高血壓指引的重點整理。以 NCBI E-utilities 讀取摘要"
+  - key: ssass
+    title: "Effect of Salt Substitution on Cardiovascular Events and Death"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34459569/"
+    type: paper
+    lang: en
+    published: '2021-08-29'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: nhlbi-htn-treat
+    title: "High Blood Pressure - Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/high-blood-pressure/treatment"
+    type: government
+    lang: en
+    published: '2024-04-30'
+    accessed: '2026-12-25'
+  - key: rdn-meta
+    title: "Renal Denervation Effects on Blood Pressure in Resistant and Uncontrolled Hypertension: A Meta-Analysis of Sham-Controlled Randomized Clinical Trials"
+    publisher: "Clinical cardiology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40022571/"
+    type: paper
+    lang: en
+    published: '2025-03'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: tvbs-rdn
+    title: "吃三種藥血壓還降不下來？4族群應考慮「腎動脈阻斷術」自救"
+    publisher: "TVBS 健康2.0"
+    url: "https://health.tvbs.com.tw/nutrition/362892"
+    type: news
+    lang: zh-TW
+    published: '2026-05-11'
+    accessed: '2026-12-25'
+    note: "引述馬偕紀念醫院心臟內科醫師"
+  - key: precision
+    title: "Dual endothelin antagonist aprocitentan for resistant hypertension (PRECISION): a multicentre, blinded, randomised, parallel-group, phase 3 trial"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36356632/"
+    type: paper
+    lang: en
+    published: '2022-11-07'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: fda-tryvio
+    title: "Drugs@FDA：TRYVIO（aprocitentan）NDA 217686"
+    publisher: "美國 FDA（openFDA 資料）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:aprocitentan"
+    type: regulator
+    lang: en
+    published: '2024-03-19'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: "用成分英文名查詢有效許可證"
+  - key: baxhtn
+    title: "Efficacy and Safety of Baxdrostat in Uncontrolled and Resistant Hypertension"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40888730/"
+    type: paper
+    lang: en
+    published: '2025-08-30'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: fda-bax
+    title: "Drugs@FDA：BAXFENDY（baxdrostat）NDA 219878"
+    publisher: "美國 FDA（openFDA 資料）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:baxdrostat"
+    type: regulator
+    lang: en
+    published: '2026-05-15'
+    accessed: '2026-12-25'
+  - key: label-bax
+    title: "openFDA：BAXFENDY（baxdrostat）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:BAXFENDY"
+    type: regulator
+    lang: en
+    published: '2026-08-07'
+    accessed: '2026-12-25'
+  - key: launch-htn
+    title: "Lorundrostat in Participants With Uncontrolled Hypertension and Treatment-Resistant Hypertension: The Launch-HTN Randomized Clinical Trial"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40587141/"
+    type: paper
+    lang: en
+    published: '2025-08-05'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: lohypto
+    title: "FDA Approves Mineralys Therapeutics' Lohypto (lorundrostat) for Adults with Hypertension Not Adequately Controlled on Other Antihypertensive Medications"
+    publisher: "Mineralys Therapeutics（Morningstar 刊登的新聞稿）"
+    url: "https://www.morningstar.com/news/globe-newswire/9899633/fda-approves-mineralys-therapeutics-lohypto-lorundrostat-for-adults-with-hypertension-not-adequately-controlled-on-other-antihypertensive-medications"
+    type: press-release
+    lang: en
+    published: '2026-12-21'
+    accessed: '2026-12-25'
+  - key: kardia3
+    title: "KARDIA-3 trial examines blood-pressure lowering effects of zilebesiran in hypertensive patients at high cardiovascular risk"
+    publisher: "歐洲心臟學會（ESC）"
+    url: "https://www.escardio.org/news/press/press-releases/KARDIA-3-trial-examines-blood-pressure-lowering-effects-of-zilebesiran-in-hypertensive-patients-at-high-cardiovascular-risk/"
+    type: association
+    lang: en
+    published: '2025-08-30'
+    accessed: '2026-12-25'
+  - key: zenith
+    title: "ZENITH：Zilebesiran in Patients With Hypertension Not Adequately Controlled and With Either Established Cardiovascular Disease or High Risk for Cardiovascular Disease（NCT07181109）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07181109"
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: bp-ipd
+    title: "Benefit-harm trade-offs of intensive blood pressure control versus standard blood pressure control on cardiovascular and renal outcomes: an individual participant data analysis of randomised controlled trials"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40902616/"
+    type: paper
+    lang: en
+    published: '2025-08-31'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: quartet
+    title: "Pooled randomised QUARTET trials assessing effectiveness of a single pill for hypertension"
+    publisher: "Open heart"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41419232/"
+    type: paper
+    lang: en
+    published: '2025-12-18'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: fda-widaplik
+    title: "Drugs@FDA：WIDAPLIK（telmisartan、amlodipine、indapamide）"
+    publisher: "美國 FDA（openFDA 資料）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:WIDAPLIK"
+    type: regulator
+    lang: en
+    published: '2025-06-05'
+    accessed: '2026-12-25'
+  - key: ghr-cyp11b2
+    title: "CYP11B2 gene"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/gene/cyp11b2/"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: ghr-kcnj5
+    title: "KCNJ5 gene"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/gene/kcnj5/"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: apa-tw
+    title: "Prevalence and clinical correlates of somatic mutation in aldosterone producing adenoma-Taiwanese population"
+    publisher: "Scientific reports"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26066391/"
+    type: paper
+    lang: en
+    published: '2015-06-12'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: ghr-liddle
+    title: "Liddle syndrome"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/condition/liddle-syndrome/"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-1
+  checkedBy: gene-checker-i
+  checkedOn: '2026-12-25'
+  notes: '逐句比對台灣指引全文、國民營養健康調查總報告、摘要與美國核准紀錄；補上 aprocitentan 水腫比例，修正 120 的定義與醛固酮的說法。'

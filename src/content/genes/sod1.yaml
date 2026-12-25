@@ -1,0 +1,151 @@
+symbol: SOD1
+nameEn: "superoxide dismutase 1"
+nameZh: "超氧化物歧化酶 1 基因"
+aliases: ["ALS1", "Cu/Zn SOD", "IPOA"]
+hgnc: "HGNC:11179"
+location: 21q22.11
+product: "超氧化物歧化酶 1，抓著銅和鋅的抗氧化酵素"
+aminoAcids: 154
+group: brain
+oneLiner: "清掉有害氧分子的酵素，摺錯會毒害神經"
+does:
+  text: "細胞運作時會冒出帶電的超氧自由基，不處理就會傷害細胞。SOD1 抓著一個銅和一個鋅，把它轉成氧氣和過氧化氫，全身的細胞都有它。兩個 SOD1 會湊成一對一起工作。"
+  src: [ml-sod1, rosen]
+changes:
+  text: "已知的致病變化至少兩百種，大多只換掉一個胺基酸。出乎意料的是，問題看來不在酵素變弱，而是突變的蛋白質變得有毒，確切原因還在研究：小鼠帶著人類的突變 SOD1，酵素活性幾乎沒變，照樣癱瘓。所以治療的方向是讓細胞少做一點，而不是補充酵素。"
+  src: [ml-sod1, mouse]
+conditions:
+  - condition: als
+    name: 肌萎縮性脊髓側索硬化症（漸凍症）
+    text: "家族性漸凍症裡，亞洲有 30.0%、歐洲有 14.8% 是 SOD1 變化；沒有家族史的病人中只有 1% 多。不同變化差別很大，美國常見的 A5V，病人的存活時間通常比較短。"
+    src: [epi, ml-sod1]
+  - name: "SOD1 完全缺乏症"
+    text: "兩份基因都失去作用的孩子，動作能力會逐漸退步、四肢僵硬，和漸凍症是不同的病。這提醒研究者，把 SOD1 壓得太低也可能有代價。"
+    src: [deficiency]
+medicines:
+  - drug: tofersen
+    name: tofersen
+    text: "反義寡核苷酸，讓細胞少做 SOD1。三期試驗 108 人、28 週，功能沒有明顯優於安慰劑，血中神經損傷指標則下降，美國據此加速核准。各試驗中有 8 人出現脊髓或神經根發炎。台灣 2025 年 12 月核准，2026 年 11 月的給付規定沒有列入。"
+    src: [label-qalsody, tfda, nhi-ch1]
+  - drug: tofersen
+    name: "tofersen：發病前就用（ATLAS 試驗）"
+    text: "血中的神經損傷指標在症狀出現前就會升高。這項三期試驗讓還沒發病的 SOD1 帶有者提早用藥，和安慰劑比較，看能不能延後發病。已停止收案，共 158 人，預計 2028 年有主要結果。"
+    src: [ct-atlas]
+  - name: "ALN-SOD"
+    text: "同樣想減少 SOD1 的新藥，由再生元主持試驗。一、二期試驗預計收 54 名 SOD1 漸凍症病人，先確認安全性，台灣有 2 個試驗點。還沒有療效結果。"
+    src: [ct-alnsod]
+testing:
+  text: "2023 年的專家共識建議，所有漸凍症病人都應該有機會做基因檢測，至少包含 C9orf72、SOD1、FUS 和 TARDBP，不論有沒有家族史。SOD1 已經有對應的藥，驗出來會影響治療選擇。還沒發病的家屬要不要驗，則需要先做遺傳諮詢。"
+  src: [guideline]
+taiwan:
+  text: "台灣團隊檢查 161 名台灣漸凍症病人，20.5% 找到致病變化，其中 SOD1 最多，占全部病人的 7.5%。這和亞洲其他地方的趨勢一致：歐洲最常見的是 C9orf72，亞洲則是 SOD1。對台灣來說，有藥可用的這個基因剛好也是最常見的。"
+  src: [tw-als, epi]
+story:
+  text: "1993 年，研究者在 13 個漸凍症家族找到 11 種 SOD1 錯字。既然它是抗氧化酵素，大家自然懷疑是自由基清不掉。隔年的小鼠實驗推翻了這個猜測：酵素幾乎一樣能幹，老鼠還是癱瘓，毒性來自突變的蛋白質本身。三十年後的藥，走的正是減少 SOD1 這條路，而不是增加它。"
+  src: [rosen, mouse, label-qalsody]
+sources:
+  - key: ml-sod1
+    title: "SOD1 gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/sod1/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: rosen
+    title: "Mutations in Cu/Zn superoxide dismutase gene are associated with familial amyotrophic lateral sclerosis"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/8446170/"
+    type: paper
+    lang: en
+    published: "1993-03-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: mouse
+    title: "Motor neuron degeneration in mice that express a human Cu,Zn superoxide dismutase mutation"
+    publisher: "Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/8209258/"
+    type: paper
+    lang: en
+    published: "1994-06-17"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: epi
+    title: "Genetic epidemiology of amyotrophic lateral sclerosis: a systematic review and meta-analysis"
+    publisher: "Journal of Neurology, Neurosurgery, and Psychiatry"
+    url: "https://pubmed.ncbi.nlm.nih.gov/28057713/"
+    type: paper
+    lang: en
+    published: "2017-01-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: deficiency
+    title: "SOD1 deficiency: a novel syndrome distinct from amyotrophic lateral sclerosis"
+    publisher: "Brain"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31332433/"
+    type: paper
+    lang: en
+    published: "2019-08-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: label-qalsody
+    title: "openFDA：Qalsody 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22QALSODY%22&limit=1"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到成品許可證。"
+  - key: nhi-ch1
+    title: "藥品給付規定第 1 節 神經系統藥物目錄（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/ch/1"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: ct-atlas
+    title: "ATLAS：tofersen 用於還沒發病的 SOD1 帶有者（NCT04856982）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT04856982"
+    type: registry
+    lang: en
+    published: "2026-12-09"
+    accessed: "2026-12-25"
+  - key: ct-alnsod
+    title: "ALN-SOD 用於 SOD1 漸凍症（NCT06351592）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06351592"
+    type: registry
+    lang: en
+    published: "2026-09-11"
+    accessed: "2026-12-25"
+  - key: guideline
+    title: "Evidence-based consensus guidelines for ALS genetic testing and counseling"
+    publisher: "Annals of Clinical and Translational Neurology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37691292/"
+    type: paper
+    lang: en
+    published: "2023-09-10"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-als
+    title: "Extensive molecular genetic survey of Taiwanese patients with amyotrophic lateral sclerosis"
+    publisher: "Neurobiology of Aging"
+    url: "https://pubmed.ncbi.nlm.nih.gov/24908169/"
+    type: paper
+    lang: en
+    published: "2014-05-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-16, checkedBy: gene-checker-g, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔與試驗登錄；致病機轉改成還在研究的說法，A5V 改寫為存活時間較短，刪掉摘要沒寫的醫院名稱。" }

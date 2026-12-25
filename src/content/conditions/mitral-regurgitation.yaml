@@ -1,0 +1,169 @@
+kind: disease
+nameZh: 二尖瓣逆流與脫垂
+nameEn: Mitral regurgitation and mitral valve prolapse
+aliases: [二尖瓣閉鎖不全, 二尖瓣脫垂, MR, MVP]
+group: heart-vessel
+depth: short
+codes:
+  icd10: [I34.0, I34.1, I05.1]
+spot: m-torso-heart
+picture: heart
+oneLiner: 左心的瓣膜關不緊，每次心跳都有血漏回去
+summary: 二尖瓣隔開左心房和左心室。它關不緊時，心臟每跳一次就有一部分血倒流，叫二尖瓣逆流。二尖瓣脫垂是瓣葉太鬆、往後鼓起，是逆流的常見原因之一，但多數有脫垂的人不需要治療。輕微的只要追蹤；嚴重的可以開刀修補，不適合開刀的人可以用導管把瓣葉夾起來。
+mechanism:
+  text: 血液倒流回左心房，往前送到全身的血就變少，心臟得更用力。時間久了左心會撐大，肺部積水，最後變成心臟衰竭，也容易出現心房顫動。
+  src: [mlp-mr]
+types:
+  - name: 原發性（瓣膜本身的問題）
+    nameEn: Primary (degenerative)
+    text: 瓣葉太鬆或拉住瓣膜的腱索斷掉，脫垂是代表。感染、風濕熱也會直接破壞瓣膜。
+    src: [mlp-mr, mlp-mvp]
+  - name: 次發性（心臟撐大造成）
+    nameEn: Secondary (functional)
+    text: 瓣膜本身沒壞，是左心室因心肌梗塞或心臟衰竭變大，把瓣膜拉開，關不緊。
+    src: [mlp-mr, reshape]
+causes:
+  - text: 二尖瓣脫垂多半是天生的，有家族傾向。馬凡氏症候群等結締組織疾病、脊椎側彎的人比較常見。
+    src: [mlp-mvp]
+signs:
+  - text: 常常沒有症狀，或慢慢出現疲倦、活動時喘、心悸、咳嗽、躺下後喘醒。
+    src: [mlp-mr]
+  - text: 心肌梗塞或腱索突然斷裂時，會在短時間內喘不過氣，需要緊急處理。
+    src: [mlp-mr]
+detection:
+  - text: 醫師用聽診器可能聽到心雜音，脫垂時還會有喀喇聲。心臟超音波能看出漏多少、為什麼漏，以及心臟有沒有變大。
+    src: [mlp-mr, mlp-mvp]
+numbers:
+  - label: 台灣年輕軍人有二尖瓣脫垂的比例
+    value: 3.36%
+    asOf: '2021'
+    src: mvp-tw
+    note: 花蓮 2,442 名 18 到 39 歲的軍人，都做了心臟超音波，不能代表全部國人
+    basis: study
+care:
+  - when: 輕度或只有脫垂
+    text: 多數人沒有症狀，不必治療，定期回診追蹤即可。
+    src: [mlp-mr, mlp-mvp]
+  - when: 重度
+    text: 原發性的以手術修補為主。次發性的先用藥把心臟衰竭控制好，仍有症狀再評估用導管或手術修補。
+    src: [nhlbi-valve-treat, matterhorn]
+treatments:
+  - kind: surgery
+    title: 手術修補或置換
+    text: 縫合或重塑瓣葉、修補腱索、在瓣膜底部加一個環。修不好才換成機械或組織瓣膜。
+    src: [nhlbi-valve-treat]
+  - kind: device
+    title: 經導管夾合術（TEER）
+    text: 從血管送進夾子，把兩片瓣葉中間夾在一起，減少漏血。三項試驗合計 1,422 名次發性逆流病人，在用藥之外加做夾合術的人，兩年內因心臟衰竭住院的較少，但三項試驗的結果差異很大，單看死亡沒有顯著差別。
+    src: [teer-meta, matterhorn]
+  - kind: drug
+    title: 藥物
+    text: 利尿劑幫忙排掉肺部積水，降血壓的藥減輕心臟負擔。合併心房顫動的人，會用抗凝血藥預防血塊。藥物能緩解症狀，但不能修好瓣膜。
+    src: [mlp-mr]
+research:
+  - title: 不開胸就換二尖瓣
+    stage: new
+    text: 有些人既不能開刀，也不適合夾合術。SAPIEN M3 用導管從血管送進新瓣膜，美國 2025 年 12 月核准。ENCIRCLE 試驗治療了 299 人，2 年後受檢的人有 97% 只剩輕微逆流或沒有逆流；但兩年內有 25.1% 的人過世，6.6% 發生造成失能的中風。試驗沒有對照組，無法和其他治療直接比較。
+    src: [fda-m3, encircle, encircle-2y]
+  - title: 夾合術和開刀哪個好
+    stage: phase3
+    text: MATTERHORN 試驗把 210 名次發性逆流病人隨機分成夾合術或開刀。1 年內死亡、因心臟衰竭住院、中風或需要再次處理的比例為 16.7% 對 22.5%，達到「不比開刀差」的統計標準；30 天內的重大併發症少很多（14.9% 對 54.8%）。人數不多，長期結果仍待觀察。
+    src: [matterhorn]
+trials:
+  cond: AREA[Condition](mitral)
+companies: [abbott, edwards-lifesciences]
+related: [heart-failure, atrial-fibrillation, aortic-stenosis, infective-endocarditis, rheumatic-heart-disease]
+glossary: [non-inferiority, control-group]
+sources:
+  - key: mlp-mr
+    title: "Mitral valve regurgitation"
+    publisher: "MedlinePlus 醫學百科"
+    url: "https://medlineplus.gov/ency/article/000176.htm"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mlp-mvp
+    title: "Mitral Valve Prolapse"
+    publisher: "MedlinePlus"
+    url: "https://medlineplus.gov/mitralvalveprolapse.html"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: reshape
+    title: "Transcatheter Valve Repair in Heart Failure with Moderate to Severe Mitral Regurgitation"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39216092/"
+    type: paper
+    lang: en
+    published: '2024-08-31'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: mvp-tw
+    title: "Prevalence and characteristics of mitral valve prolapse in military young adults in Taiwan of the CHIEF Heart Study"
+    publisher: "Scientific reports"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33526804/"
+    type: paper
+    lang: en
+    published: '2021-02-01'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: nhlbi-valve-treat
+    title: "Heart Valve Diseases - Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/heart-valve-diseases/treatment"
+    type: government
+    lang: en
+    published: '2022-03-24'
+    accessed: '2026-12-25'
+  - key: matterhorn
+    title: "Transcatheter Repair versus Mitral-Valve Surgery for Secondary Mitral Regurgitation"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39216093/"
+    type: paper
+    lang: en
+    published: '2024-08-31'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: teer-meta
+    title: "Transcatheter edge-to-edge repair plus guideline-directed medical therapy versus guideline-directed medical therapy alone for symptomatic functional mitral regurgitation: a comprehensive, up-to-date meta-analysis of randomised trials"
+    publisher: "EuroIntervention"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41549691/"
+    type: paper
+    lang: en
+    published: '2026-01-19'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: fda-m3
+    title: "PMA P250019：SAPIEN M3 Transcatheter Mitral Valve Replacement System"
+    publisher: "美國 FDA（openFDA 醫材資料）"
+    url: "https://api.fda.gov/device/pma.json?search=pma_number:P250019&sort=decision_date:asc&limit=1"
+    type: regulator
+    lang: en
+    published: '2025-12-22'
+    accessed: '2026-12-25'
+  - key: encircle
+    title: "Percutaneous transcatheter valve replacement in individuals with mitral regurgitation unsuitable for surgery or transcatheter edge-to-edge repair: a prospective, multicountry, single-arm trial"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41167201/"
+    type: paper
+    lang: en
+    published: '2025-10-27'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: encircle-2y
+    title: "Percutaneous Transcatheter Mitral Valve Replacement for Symptomatic Mitral Regurgitation: 2-Year Outcomes From the ENCIRCLE Trial"
+    publisher: "Journal of the American College of Cardiology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42980633/"
+    type: paper
+    lang: en
+    published: '2026-11-03'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-1
+  checkedBy: disease-checker-a
+  checkedOn: "2026-12-25"
+  notes: "逐條對過來源；改寫脫垂預後與瓣膜置換結果的說法，補上比較對象與追蹤時間"

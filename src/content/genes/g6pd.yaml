@@ -1,0 +1,151 @@
+symbol: G6PD
+nameEn: "glucose-6-phosphate dehydrogenase"
+nameZh: "葡萄糖-6-磷酸去氫酶基因"
+aliases: ["G6PD1"]
+hgnc: "HGNC:4057"
+location: Xq28
+product: "葡萄糖-6-磷酸去氫酶，保護紅血球的酵素"
+aminoAcids: 515
+group: blood
+oneLiner: "幫紅血球擋住氧化傷害的酵素，缺了就是蠶豆症"
+does:
+  text: "細胞工作時會產生活性氧，這種分子到處搞破壞。G6PD 在處理葡萄糖的途中，順便做出一種叫 NADPH 的物質，專門用來化解它們。別的細胞還有其他酵素能做 NADPH，紅血球只能靠 G6PD，所以這個酵素一不夠，最先出事的就是紅血球。"
+  src: [ml-g6pd]
+changes:
+  text: "已知超過 200 種變化會讓酵素變少或不穩定。多數人平常完全沒事，遇到感染、某些藥物或蠶豆時，紅血球才會在短時間內大量破裂。基因在 X 染色體上，男性只有一份，壞了就缺乏；女性兩份各有一批紅血球在用，一份有變化時好壞混在一起，酵素高低因人而異，篩檢也比較容易漏掉。"
+  src: [ml-g6pd, luzzatto2014, g6pd-guides]
+conditions:
+  - condition: g6pd-deficiency
+    name: 蠶豆症（G6PD 缺乏症）
+    text: "全世界約有 4 億人，集中在非洲、亞洲、地中海和中東，也就是瘧疾常見的地區。研究者認為，它讓瘧原蟲比較難侵入紅血球，帶有它的人反而多一點保護。許多人一輩子都沒有症狀。"
+    src: [mlc-g6pd]
+  - condition: hemolytic-anemia
+    name: 急性溶血性貧血
+    text: "紅血球破掉的速度超過身體補充的速度，臉色蒼白、眼白變黃、尿色變深，也會喘和心跳加快。最常見的導火線是感染，其次是某些抗生素和瘧疾藥，也可能是吃了蠶豆。"
+    src: [mlc-g6pd]
+  - condition: neonatal-jaundice
+    name: 新生兒黃疸
+    text: "G6PD 缺乏是新生兒黃疸的重要原因，輕重都有。2025 年的回顧指出，過去被歸為「較輕」的變異，還有只帶一份的女寶寶，風險也不能小看。"
+    src: [mlc-g6pd, who-class]
+medicines:
+  - name: "primaquine、tafenoquine（要避開的藥）"
+    text: "防止間日瘧復發的藥，會讓缺乏 G6PD 的人溶血。美國仿單規定，缺乏或還沒驗過的人禁用 tafenoquine。泰國先用快篩儀器測酵素，再決定用哪種藥和用法；187 名病人裡沒有確認的急性溶血性貧血，但不少人出現可能和溶血有關的不適。台灣沒有這兩種藥的許可證。"
+    src: [label-krintafel, thai-g6pd, tfda]
+  - name: "rasburicase（法舒克，要避開的藥）"
+    text: "化療時用來快速降尿酸的藥，台灣有許可證。美國仿單的加框警語明白寫著，G6PD 缺乏的人不能用，會造成溶血；高風險的人用藥前要先篩檢。"
+    src: [label-elitek, tfda]
+testing:
+  text: "台灣的寶寶出生後採腳跟血就會篩檢，偏低的再到醫院測酵素活性確認。基因檢測可以找出是哪一型，也能看出只帶一份的女性。2026 年有研究整理各國 32 份指引，發現許多做法仍會漏掉這群女性。世界衛生組織也改了分級，把原本的第二、第三級合併成 B 級，指酵素活性低於正常的 45%。"
+  src: [tw-g6pd1999, hpa-nbs, g6pd-guides, who-class]
+taiwan:
+  text: "蠶豆症是台灣新生兒篩檢最常驗出的疾病。2024 年篩檢 134,276 人，2,958 人確認異常，約 2.2%；歷年累計 148,256 人。最常見的變異是 1376G>T（1999 年的統計占 46.8%），其次是 1388G>A。2026 年一項 3,562 人的基因分析也得到相近的比例，約 2% 的人屬於 G6PD 缺乏。"
+  src: [hpa-nbs, tw-g6pd1999, tw-pgx]
+story:
+  text: "1950 年代，駐韓美軍大規模服用瘧疾藥 primaquine，有些士兵突然黃疸和貧血，非裔士兵比較多。芝加哥的團隊接著在監獄找志願者做實驗，這種做法今天不會被允許。1956 年他們發現，這些人紅血球裡的 G6PD 活性明顯偏低；不久後又確定，吃蠶豆發病也是同一個原因。這是「基因決定藥物反應」最早的例子之一。"
+  src: [luzzatto2014]
+sources:
+  - key: ml-g6pd
+    title: "G6PD gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/g6pd/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: luzzatto2014
+    title: "G6PD deficiency: a classic example of pharmacogenetics with on-going clinical implications"
+    publisher: "British Journal of Haematology"
+    url: "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4153881/fullTextXML"
+    type: paper
+    lang: en
+    published: "2013-12-28"
+    accessed: "2026-12-25"
+    note: "從 Europe PMC 讀取全文。"
+  - key: g6pd-guides
+    title: "A Scoping Review of G6PD Screening Guidelines"
+    publisher: "Genetics in Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43230644/"
+    type: paper
+    lang: en
+    published: "2026-12-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: mlc-g6pd
+    title: "Glucose-6-phosphate dehydrogenase deficiency"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/condition/glucose-6-phosphate-dehydrogenase-deficiency/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: who-class
+    title: "Revised World Health Organization (WHO) classification of G6PD gene variants: Relevance to neonatal hyperbilirubinemia"
+    publisher: "Seminars in Fetal & Neonatal Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40023662/"
+    type: paper
+    lang: en
+    published: "2025-02-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: label-krintafel
+    title: "openFDA：Krintafel（tafenoquine） 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?limit=1&search=openfda.brand_name:%22KRINTAFEL%22"
+    type: regulator
+    lang: en
+    published: "2023-08-02"
+    accessed: "2026-12-25"
+  - key: thai-g6pd
+    title: "Prospective observational study to assess the feasibility and safety of appropriate Plasmodium vivax radical cure with tafenoquine or primaquine after quantitative G6PD testing during pilot implementation in Thailand"
+    publisher: "BMJ Global Health"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40274286/"
+    type: paper
+    lang: en
+    published: "2025-04-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到有效的一筆。"
+  - key: label-elitek
+    title: "openFDA：Elitek（rasburicase） 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?limit=1&search=openfda.brand_name:%22ELITEK%22"
+    type: regulator
+    lang: en
+    published: "2026-07-30"
+    accessed: "2026-12-25"
+  - key: tw-g6pd1999
+    title: "Neonatal screening for glucose-6-phosphate dehydrogenase deficiency in Taiwan"
+    publisher: "Southeast Asian Journal of Tropical Medicine and Public Health"
+    url: "https://pubmed.ncbi.nlm.nih.gov/11400791/"
+    type: paper
+    lang: en
+    published: "1999"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: hpa-nbs
+    title: "新生兒先天性代謝異常疾病篩檢歷年成果表（更新至 113 年）"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4083&pid=401"
+    type: government
+    lang: zh-TW
+    published: "2026-01-12"
+    accessed: "2026-12-25"
+    note: "數字在附件試算表。"
+  - key: tw-pgx
+    title: "Pharmacogenomic Calling From Whole-Exome Sequencing in the Taiwanese Population: A Real-World Experience"
+    publisher: "Molecular Genetics & Genomic Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41559003/"
+    type: paper
+    lang: en
+    published: "2026-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-15, checkedBy: gene-checker-e, checkedOn: "2026-12-25", notes: "逐句比對來源、國健署歷年篩檢試算表、美國仿單與許可證檔；泰國研究補上可能和溶血有關的不良事件，其餘相符。" }

@@ -1,0 +1,192 @@
+kind: disease
+nameZh: 心肌炎與心包膜炎
+nameEn: Myocarditis and pericarditis
+aliases: [心肌發炎, 心包炎, 猛爆性心肌炎]
+group: heart-vessel
+depth: short
+codes:
+  icd10: [I40, I41, I51.4, I30, I31]
+spot: m-torso-heart
+picture: heart
+oneLiner: 心臟肌肉或外面的薄膜發炎，多半由病毒引起
+summary: 心肌炎是心臟肌肉發炎，心包膜炎是包住心臟的薄膜發炎，兩者可能一起出現。最常見的原因是病毒感染，年輕的成人比較多。多數人能順利恢復，但少數心肌炎會惡化到心臟打不動，需要葉克膜。心包膜炎的麻煩是容易復發。
+mechanism:
+  text: 病毒進入心肌後，免疫系統出動清除，卻連心肌細胞一起傷到，心臟收縮變弱，電訊號也可能亂掉。心包膜發炎時，兩層薄膜互相摩擦引起刺痛；裡面積了太多水會壓住心臟，叫心包填塞，可能致命。
+  src: [nhlbi-hi-causes, nhlbi-myo, nhlbi-peri]
+causes:
+  - text: 病毒最常見，包括流感、新冠病毒、腺病毒和引起手足口病的克沙奇病毒。紅斑性狼瘡等自體免疫疾病、癌症的免疫治療藥也會引起。
+    src: [nhlbi-hi-causes, myo-jama]
+  - text: 接種 mRNA 新冠疫苗後也可能發生，但很罕見。台灣 2021 到 2022 年的通報資料中，最高的是 12 到 17 歲男性打完第二劑 BNT 疫苗，心肌炎和心包膜炎合計每百萬人約 127 例。
+    src: [myo-tw-vax]
+signs:
+  - text: 心肌炎可能有胸痛、喘、心悸、疲倦、發燒，之前常有感冒或腸胃不適。胸痛、喘得厲害或症狀變嚴重時，要立刻就醫。
+    src: [nhlbi-myo, nhlbi-hi-symptoms]
+  - text: 心包膜炎的胸痛很尖銳，呼吸時更痛，坐起來往前傾會好一點。
+    src: [nhlbi-peri]
+detection:
+  - text: 做心電圖、心臟超音波，抽血驗發炎指數和心肌旋轉蛋白。要確定是心肌炎，得靠心臟磁振造影，或取一小塊心肌化驗。
+    src: [nhlbi-myo, myo-jama]
+numbers:
+  - label: 全球急性心肌炎的發生率
+    value: 每年每十萬人 4 到 14 人，死亡率 1% 到 7%
+    asOf: '2023'
+    src: myo-jama
+    note: 住院病人約 75% 病程單純，幾乎沒有死亡；合併心臟衰竭或心室心律不整的，約 12% 死亡或需要移植
+    basis: study
+  - label: 台灣心肌炎病人日後的心血管死亡率
+    value: 6.52%，對照組 3.18%
+    asOf: '2017'
+    src: myo-tw-long
+    note: 健保資料，2000 到 2004 年的 13,250 名病人，平均追蹤 10.4 年
+    basis: study
+treatments:
+  - kind: supportive
+    title: 心肌炎：支持治療
+    text: 休息，並用藥支持心臟。嚴重時用強心藥、葉克膜或輔助器撐過危險期。類固醇目前用在特定類型，例如巨細胞、嗜酸性球或自體免疫疾病引起的心肌炎。
+    src: [myo-jama]
+  - kind: drug
+    title: 心包膜炎：消炎藥加秋水仙素
+    text: 非類固醇消炎藥用來止痛消炎。隨機試驗支持加上秋水仙素，它是急性和復發病人的基本治療。類固醇能控制症狀，但之後復發的比例高。
+    src: [peri-history]
+  - kind: drug
+    title: 一直復發：阻斷介白素-1
+    text: 介白素-1 是發炎訊號。RHAPSODY 試驗先讓病人用 rilonacept 控制下來，再把 61 位有效的人隨機分組：改用安慰劑的人 74% 復發，繼續用藥的 7%。常見副作用是注射處反應和上呼吸道感染。美國已核准，台灣沒有許可證。
+    src: [rhapsody, fda-arcalyst, tfda]
+research:
+  - title: 類固醇能不能救重症心肌炎
+    stage: phase3
+    text: 急性心肌炎要不要用類固醇，一直缺少好的隨機試驗。MYTHS 試驗預計收 288 位已經心臟衰竭、收縮力明顯變差的病人，在標準治療之外比較靜脈注射類固醇和生理食鹽水，主要資料預計 2028 年收齊。
+    src: [nct-myths, myo-jama]
+  - title: 復發性心包膜炎的新藥
+    stage: phase3
+    text: rilonacept 要持續打針，停藥後又常復發。KPL-387 正在做預計 325 人的二、三期試驗，看能不能壓下發作、減少復發。CardiolRx（成分是藥品級大麻二酚）的三期試驗預計收 110 名用介白素-1 藥物滿一年、準備停藥的人，看能不能不復發。兩項的主要資料預計 2027 年收齊，這兩種藥都還在試驗中。
+    src: [nct-kpl387, nct-maveric, rhapsody]
+trials:
+  cond: myocarditis OR pericarditis
+companies: []
+related: [heart-failure, dilated-cardiomyopathy, covid-19, influenza, enterovirus, lupus]
+glossary: [inflammation, immune-system, placebo]
+sources:
+  - key: nhlbi-hi-causes
+    title: "Heart Inflammation - Causes and Risk Factors"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/heart-inflammation/causes"
+    type: government
+    lang: en
+    published: '2023-10-10'
+    accessed: '2026-12-25'
+  - key: nhlbi-myo
+    title: "Heart Inflammation - Myocarditis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/heart-inflammation/myocarditis"
+    type: government
+    lang: en
+    published: '2023-10-10'
+    accessed: '2026-12-25'
+  - key: nhlbi-peri
+    title: "Heart Inflammation - Pericarditis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/heart-inflammation/pericarditis"
+    type: government
+    lang: en
+    published: '2023-10-10'
+    accessed: '2026-12-25'
+  - key: myo-jama
+    title: "Diagnosis and Treatment of Acute Myocarditis: A Review"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37014337/"
+    type: paper
+    lang: en
+    published: '2023-04-04'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: myo-tw-vax
+    title: "Risk of myocarditis and pericarditis following coronavirus disease 2019 messenger RNA Vaccination-A nationwide study"
+    publisher: "Journal of microbiology, immunology, and infection = Wei mian yu gan ran za zhi"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36804307/"
+    type: paper
+    lang: en
+    published: '2023-02-08'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: nhlbi-hi-symptoms
+    title: "Heart Inflammation - Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/heart-inflammation/symptoms"
+    type: government
+    lang: en
+    published: '2023-10-10'
+    accessed: '2026-12-25'
+  - key: myo-tw-long
+    title: "Increased risk of ventricular tachycardia and cardiovascular death in patients with myocarditis during the long-term follow-up: A national representative cohort from the National Health Insurance Research Database"
+    publisher: "Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/28471960/"
+    type: paper
+    lang: en
+    published: '2017-05'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: peri-history
+    title: "From Hippocrates to Biologics, The Evolving History of Pericarditis: A Review"
+    publisher: "Circulation"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42804572/"
+    type: paper
+    lang: en
+    published: '2026-09-28'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: rhapsody
+    title: "Phase 3 Trial of Interleukin-1 Trap Rilonacept in Recurrent Pericarditis"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33200890/"
+    type: paper
+    lang: en
+    published: '2020-11-16'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: fda-arcalyst
+    title: "Drugs@FDA：ARCALYST（rilonacept）BLA 125249"
+    publisher: "美國 FDA（openFDA 資料）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22BLA125249%22"
+    type: regulator
+    lang: en
+    published: '2021-03-18'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: "用成分英文名查詢有效許可證"
+  - key: nct-myths
+    title: "MYTHS：MYocarditis THerapy With Steroids（NCT05150704）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05150704"
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nct-kpl387
+    title: "KPL-387 用於復發性心包膜炎（NCT07010159）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07010159"
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nct-maveric
+    title: "MAVERIC：CardiolRx in Recurrent Pericarditis（NCT06708299）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06708299"
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-1
+  checkedBy: disease-checker-a
+  checkedOn: "2026-12-25"
+  notes: "逐條對過來源；改正疫苗通報數字的範圍（含心包膜炎、BNT 第二劑），補上 RHAPSODY 與 MYTHS 的試驗設計"

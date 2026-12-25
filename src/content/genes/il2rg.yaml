@@ -1,0 +1,150 @@
+symbol: IL2RG
+nameEn: "interleukin 2 receptor subunit gamma"
+nameZh: "介白素 2 受體 γ 鏈基因"
+aliases: ["CD132", "SCIDX1", "common gamma chain"]
+hgnc: "HGNC:6010"
+location: Xq13.1
+product: "共同 γ 鏈，好幾種免疫訊號受體共用的零件"
+aminoAcids: 369
+group: immune
+oneLiner: "多種免疫訊號共用的插座，少了它就長不出免疫細胞"
+does:
+  text: "骨髓裡的細胞要長成 T 細胞、B 細胞和自然殺手細胞，得一路收到不同的生長訊號。這些訊號各有自己的受體，但介白素 2、4、7、9、15 等訊號的受體都共用同一個零件，叫共同 γ 鏈，由 IL2RG 做出。它的一端露在細胞外接訊號，另一端在細胞內把訊號往下傳。"
+  src: [ml-il2rg, cavazzana-2000]
+changes:
+  text: "零件壞掉，好幾條訊號同時斷線，免疫細胞長不出來。已知有數百種變化會造成這種情況，多半只改了一個或幾個字母。基因在 X 染色體上，男孩只有一份，壞了就發病；女孩有兩份，帶有一份壞的通常沒有症狀，但每次懷孕有一半機率傳給孩子。"
+  src: [ml-il2rg, gr-xscid]
+conditions:
+  - condition: primary-immunodeficiency
+    name: "X 染色體性聯嚴重複合型免疫缺乏症"
+    text: "嬰兒出生時看起來健康，之後反覆感染，沒有治療會致命。各種嚴重複合型合計約每 6 萬名新生兒 1 人，其中四分之一到三分之一是這一型。也有較輕的類型，較晚才發現。"
+    src: [ml-xscid, gr-xscid]
+medicines:
+  - name: "造血幹細胞移植"
+    text: "換上別人的健康造血幹細胞，是目前的標準治療。美國和加拿大追蹤 902 名各型病童，2010 到 2018 年移植的五年存活率 87%；靠新生兒篩檢及早發現的孩子是 92.5%，因病發才發現的 79.9%。"
+    src: [pidtc-2023]
+  - name: "慢病毒基因治療"
+    text: "取出病童自己的造血幹細胞，補上正常的 IL2RG 再輸回。2019 年發表的 8 名嬰兒沒有對照組，追蹤中位數約 16 個月，免疫細胞都長了出來，急性副作用輕微。不過這項試驗的登錄資料在 2026 年 11 月標示為「自願暫停」，沒有說明原因。"
+    src: [mamcarz-2019, ct-lvx]
+  - name: "鹼基編輯"
+    text: "不塞進新基因，直接把錯字改回來。美國國家衛生研究院正在進行一／二期試驗，對象是 3 歲以上、帶有四種特定變化之一的病人，預計收 18 人，2034 年底才會有主要結果。"
+    src: [ct-base]
+  - drug: tofacitinib
+    name: "tofacitinib（JAK 抑制劑）"
+    text: "同一條路，反過來用。共同 γ 鏈靠 JAK 酵素往細胞內傳話，擋住 JAK 就能讓過度活躍的免疫細胞安靜，用於類風濕性關節炎等疾病。台灣已核准。"
+    src: [jak3, tfda]
+testing:
+  text: "新生兒篩檢不是直接驗 IL2RG，而是量腳跟血裡一種環狀 DNA（TREC），它是 T 細胞成熟過程留下的副產品，數量太少就要追查。確診再靠基因檢測。限制是較輕的類型可能篩不出來。家族裡已知有這個變化時，產前或出生後可以直接檢查。"
+  src: [gr-xscid, asia-scid]
+taiwan:
+  text: "台灣從 2010 年開始用 TREC 篩檢新生兒，2012 年推廣到全國。78 個月內篩了 920,398 名新生兒，找到 7 名典型的嚴重複合型病童，約每 13 萬人 1 名；其中 6 名在感染以前就接受移植，全部存活。這個數字包含各種基因造成的類型，不只 IL2RG；另外還找到 8 名變異型。"
+  src: [asia-scid]
+story:
+  text: "2000 年，研究團隊用病毒把正常的 IL2RG 送進兩名病童的造血幹細胞，十個月後免疫功能和同齡孩子相當，論文寫下「完全矯正」。但病毒會插進基因體的哪裡，沒有人能控制。治療成功的 9 名孩子裡，後來有 4 名得了 T 細胞白血病，因為載體剛好插在致癌基因旁邊，把它打開；其中 3 名經化療緩解。之後的試驗換用設計不同的慢病毒載體，並檢查病毒插在哪些位置。"
+  src: [cavazzana-2000, howe-2008, mamcarz-2019]
+sources:
+  - key: ml-il2rg
+    title: "IL2RG gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/il2rg/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: cavazzana-2000
+    title: "Gene therapy of human severe combined immunodeficiency (SCID)-X1 disease"
+    publisher: "Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/10784449/"
+    type: paper
+    lang: en
+    published: "2000-04-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: gr-xscid
+    title: "X-Linked Severe Combined Immunodeficiency（GeneReviews）"
+    publisher: "華盛頓大學 GeneReviews，美國國家醫學圖書館收錄"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20301584/"
+    type: paper
+    lang: en
+    published: "2025-12-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 上的章節摘要；日期是章節最近的更新日。"
+  - key: ml-xscid
+    title: "X-linked severe combined immunodeficiency"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/condition/x-linked-severe-combined-immunodeficiency/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: pidtc-2023
+    title: "Measuring the effect of newborn screening on survival after haematopoietic cell transplantation for severe combined immunodeficiency: a 36-year longitudinal study"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37352885/"
+    type: paper
+    lang: en
+    published: "2023-06-20"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: mamcarz-2019
+    title: "Lentiviral Gene Therapy Combined with Low-Dose Busulfan in Infants with SCID-X1"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30995372/"
+    type: paper
+    lang: en
+    published: "2019-04-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ct-lvx
+    title: "LVXSCID-ND：慢病毒基因治療新生兒 X-SCID（NCT01512888）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT01512888"
+    type: registry
+    lang: en
+    published: "2026-11-16"
+    accessed: "2026-12-25"
+  - key: ct-base
+    title: "X-SCID 鹼基編輯造血幹細胞試驗（NCT06851767）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06851767"
+    type: registry
+    lang: en
+    published: "2026-11-19"
+    accessed: "2026-12-25"
+  - key: jak3
+    title: "Selective inhibition of JAK3 signaling is sufficient to reverse alopecia areata"
+    publisher: "JCI Insight"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33830087/"
+    type: paper
+    lang: en
+    published: "2021-04-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: asia-scid
+    title: "The clinical and socioeconomic aspects of T-cell receptor excision circle based newborn screening for severe combined immunodeficiency in Southeast and East Asia"
+    publisher: "Frontiers in Immunology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40458401/"
+    type: paper
+    lang: en
+    published: "2025-05-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要與 Europe PMC 全文。"
+  - key: howe-2008
+    title: "Insertional oncogenesis in 4 patients after retrovirus-mediated gene therapy of SCID-X1"
+    publisher: "Journal of Clinical Investigation"
+    url: "https://pubmed.ncbi.nlm.nih.gov/18688285/"
+    type: paper
+    lang: en
+    published: "2008-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-17, checkedBy: gene-checker-h, checkedOn: "2026-12-25", notes: "逐句比對來源與試驗登錄；台灣篩檢數字核對到全文，補追蹤時間、鹼基編輯只收四種變化，以及篩檢另找到的變異型。" }

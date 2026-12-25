@@ -1,0 +1,158 @@
+symbol: DPYD
+nameEn: "dihydropyrimidine dehydrogenase"
+nameZh: "二氫嘧啶去氫酶基因"
+aliases: ["DPD", "DHPDHase"]
+hgnc: "HGNC:3012"
+location: 1p21.3
+product: "DPD，分解嘧啶和化療藥 5-FU 的酵素"
+aminoAcids: 1025
+group: drug-response
+oneLiner: "拆解化療藥 5-FU 的酵素，缺了它，化療可能致命"
+does:
+  text: "尿嘧啶和胸腺嘧啶是組成 RNA 和 DNA 的零件，用不到的要拆掉。DPYD 做出的酵素叫 DPD，專門拆這兩種。化療藥 5-FU 長得和它們很像，也由 DPD 處理：進到身體的 5-FU，超過八成被它分解。口服藥 capecitabine 會在體內變成 5-FU，走的是同一條路。"
+  src: [mlc-dpd, fda-dpd, tdrf-dpd]
+changes:
+  text: "變化會讓 DPD 變少或失靈。還剩一些功能叫部分缺乏，幾乎沒有功能叫完全缺乏。完全缺乏的人用 5-FU，藥排不掉，口腔和腸道會潰爛、嚴重腹瀉、白血球過低，可能致命；部分缺乏的人風險也較高。美國仿單估計，白人有 3% 到 5% 部分缺乏、0.2% 完全缺乏，亞洲人的資料還不夠估計。很多人平常完全沒有症狀，用了藥才發現。"
+  src: [fda-dpd, xeloda, mlc-dpd]
+conditions:
+  - condition: colorectal-cancer
+    name: 大腸直腸癌
+    text: "5-FU 在台灣的適應症包括結腸癌和直腸癌。capecitabine 核准用於第三期結腸癌手術後，以及轉移性大腸直腸癌。"
+    src: [tfda]
+  - condition: gastric-cancer
+    name: 胃癌
+    text: "5-FU、capecitabine 和 tegafur 在台灣都有胃癌的適應症。三種藥最後都變成 5-FU，都和 DPD 有關。"
+    src: [tfda, tdrf-dpd]
+  - condition: breast-cancer
+    name: 乳癌
+    text: "其他化療無效的局部晚期或轉移性乳癌，可能用到 capecitabine。"
+    src: [tfda]
+  - name: "二氫嘧啶去氫酶缺乏症"
+    text: "同樣缺這個酵素，表現差很多。嚴重的人在嬰兒期就出現癲癇、頭圍小和發展遲緩，也有人一直沒有症狀。"
+    src: [mlc-dpd]
+medicines:
+  - name: "5-FU、capecitabine"
+    text: "最常用的化療藥之一，台灣都有核准。美國仿單有最高等級的加框警語：除非必須馬上治療，用藥前先驗 DPYD，完全缺乏的人避免使用。capecitabine 的仿單在 2025 年 10 月改版，5-FU 的仿單也做了同樣的修訂。"
+    src: [xeloda, fda-dpd, tfda, henricks-2018]
+  - name: "S-1（愛斯萬）"
+    text: "把 DPD 變成幫手的設計：tegafur 會變成 5-FU，另外加入的 gimeracil 故意擋住 DPD，讓藥撐久一點。台灣核准用於胃癌、胰臟癌、大腸直腸癌、膽道癌等。"
+    src: [s1-review, tfda]
+  - name: "uridine triacetate（解毒劑）"
+    text: "用無害的原料和 5-FU 搶位置，用在過量或很早就出現嚴重中毒的病人；試驗只能和過去的病人比，沒有同時的對照組。美國 2015 年核准，台灣沒有許可證。"
+    src: [uta-2025, tfda]
+testing:
+  text: "可以驗 DPYD 基因，或量血液裡的尿嘧啶。歐盟 2020 年起建議用藥前先查。荷蘭 17 家醫院有 1,103 人先驗四種變異，8% 帶有一份；醫師替他們先減量後，嚴重副作用（39%）還是比沒有變異的人（23%）多，但其中幾種變異的風險比過去不減量時低。驗到正常不代表不會中毒：一篇 2025 年的回顧估計，早期嚴重中毒只有兩到三成能靠篩檢避開。怎麼用藥要由醫師決定。"
+  src: [ema-dpd, henricks-2018, uta-2025]
+taiwan:
+  text: "歐美那套檢測，搬到台灣不一定夠用。高雄醫學大學 2004 年驗了 300 位台灣人，歐美最重視的 *2A 一個也沒有，找到的四種變異又和酵素量無關。日本 301 位病人的研究則發現，嚴重副作用和多種極少見的變異有關，這類變異要把基因讀得更完整才看得到。食藥署在 2019 年的風險溝通表裡，建議醫師開藥前可以先安排基因檢測。"
+  src: [dpyd-tw-2004, dpyd-jp-2020, tdrf-dpd]
+story:
+  text: "1990 年代，日本核准了帶狀疱疹新藥 sorivudine，40 天內就有 18 位病人死亡。他們都有癌症，同時在吃會變成 5-FU 的口服藥。研究者後來在老鼠身上重現經過：腸道細菌把 sorivudine 變成另一種物質，牢牢黏住 DPD，酵素就此報廢，5-FU 衝到極高的濃度。這些病人等於被另一種藥造成了 DPD 缺乏。"
+  src: [sorivudine-1998]
+sources:
+  - key: mlc-dpd
+    title: "Dihydropyrimidine dehydrogenase deficiency"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/condition/dihydropyrimidine-dehydrogenase-deficiency/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: fda-dpd
+    title: "Safety labeling update for capecitabine and fluorouracil (5-FU) on risks associated with dihydropyrimidine dehydrogenase (DPD) deficiency"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/safety-labeling-update-capecitabine-and-fluorouracil-5-fu-risks-associated-dihydropyrimidine"
+    type: regulator
+    lang: en
+    published: "2026-02-05"
+    accessed: "2026-12-25"
+  - key: tdrf-dpd
+    title: "Fluorouracil 及其相關成分藥品安全資訊風險溝通表"
+    publisher: "衛生福利部食品藥物管理署，財團法人藥害救濟基金會刊載"
+    url: "https://www.tdrf.org.tw/2019/04/08/safety02-20/"
+    type: regulator
+    lang: zh-TW
+    published: "2019-04-08"
+    accessed: "2026-12-25"
+    note: "讀取的是該頁附的 PDF。"
+  - key: xeloda
+    title: "Xeloda（capecitabine）美國仿單，2026 年 11 月版"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22XELODA%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-11-30"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到有效的許可證。"
+  - key: henricks-2018
+    title: "DPYD genotype-guided dose individualisation of fluoropyrimidine therapy in patients with cancer: a prospective safety analysis"
+    publisher: "The Lancet Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30348537/"
+    type: paper
+    lang: en
+    published: "2018-10-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: s1-review
+    title: "S-1: a promising new oral fluoropyrimidine derivative"
+    publisher: "Expert Opinion on Investigational Drugs"
+    url: "https://pubmed.ncbi.nlm.nih.gov/19243284/"
+    type: paper
+    lang: en
+    published: "2009-03"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: uta-2025
+    title: "Review of the fluoropyrimidine antidote uridine triacetate"
+    publisher: "British Journal of Clinical Pharmacology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39468799/"
+    type: paper
+    lang: en
+    published: "2024-10-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ema-dpd
+    title: "EMA recommendations on DPD testing prior to treatment with fluorouracil, capecitabine, tegafur and flucytosine"
+    publisher: "歐洲藥品管理局（EMA）"
+    url: "https://www.ema.europa.eu/en/news/ema-recommendations-dpd-testing-prior-treatment-fluorouracil-capecitabine-tegafur-and-flucytosine"
+    type: regulator
+    lang: en
+    published: "2020-04-30"
+    accessed: "2026-12-25"
+  - key: dpyd-tw-2004
+    title: "Dihydropyrimidine dehydrogenase pharmacogenetics in the Taiwanese population"
+    publisher: "Cancer Chemotherapy and Pharmacology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/15132136/"
+    type: paper
+    lang: en
+    published: "2004-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: dpyd-jp-2020
+    title: "Impact of DPYD, DPYS, and UPB1 gene variations on severe drug-related toxicity in patients with cancer"
+    publisher: "Cancer Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32619063/"
+    type: paper
+    lang: en
+    published: "2020-07-20"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: sorivudine-1998
+    title: "A possible mechanism of eighteen patient deaths caused by interactions of sorivudine, a new antiviral drug, with oral 5-fluorouracil prodrugs"
+    publisher: "Journal of Pharmacology and Experimental Therapeutics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/9808711/"
+    type: paper
+    lang: en
+    published: "1998-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-18, checkedBy: gene-checker-h, checkedOn: "2026-12-25", notes: "逐句比對來源、美國仿單、許可證檔與食藥署風險溝通表；荷蘭研究的安全性說法改得更精確，補部分缺乏的風險與解毒劑試驗沒有同時對照組。" }

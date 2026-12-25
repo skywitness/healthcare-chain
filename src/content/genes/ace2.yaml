@@ -1,0 +1,156 @@
+symbol: ACE2
+nameEn: "angiotensin converting enzyme 2"
+nameZh: "血管收縮素轉化酶 2 基因"
+aliases: ["ACEH"]
+hgnc: "HGNC:13557"
+location: Xp22.2
+product: "ACE2，細胞表面的酵素，也是新冠病毒的入口"
+aminoAcids: 805
+group: infection
+oneLiner: "平常調節血壓、幫腸道吸收養分，卻成了新冠病毒的入口"
+does:
+  text: "ACE2 像插在細胞表面的剪刀，把血管收縮素 II 剪成讓血管放鬆的形式，和血壓、心臟、腎臟的調節有關。它在小腸最多，還有另一份工作：陪著運送胺基酸的蛋白質站到細胞表面。沒有 ACE2 的老鼠，腸道吸收色胺酸變差。"
+  src: [gene-ace2, ace2-gut-2020]
+changes:
+  text: "ACE2 多一點、少一點，影響不同。有一種少見的版本讓 ACE2 的量少 37%，帶有它的人感染新冠病毒的勝算也低四成，等於門比較少。但如果失去功能，就會生病：2026 年 12 月發表的研究指出，它會造成藍尿布症候群。基因在 X 染色體上，男性只有一份，所以病人幾乎都是男性。"
+  src: [ace2-gwas-2022, bds-2026, swissinfo-2026]
+conditions:
+  - condition: covid-19
+    name: 新冠肺炎
+    text: "病毒表面的棘蛋白抓住 ACE2，才能進入細胞。2003 年的 SARS 病毒，以及另一種人類冠狀病毒 NL63，走的也是這扇門。"
+    src: [gene-ace2, zhou-2020]
+  - name: "藍尿布症候群（blue diaper syndrome）"
+    text: "1964 年就有人描述。沒被吸收的色胺酸由腸道細菌變成別的物質，跟著尿液排出，碰到空氣變藍，把尿布染色。寶寶還會血鈣過高、腎臟鈣化、長得慢。"
+    src: [swissinfo-2026]
+  - condition: kidney-stones
+    name: 泌尿道結石
+    text: "ACE2 失去功能時，腸道吸收太多鈣，容易長腎結石。瑞士一群腎結石病人裡，約 1% 到 2% 帶有少見的 ACE2 變化。"
+    src: [swissinfo-2026]
+medicines:
+  - name: "重組 ACE2（APN01）"
+    text: "把 ACE2 做成漂在血液裡的誘餌，讓病毒抓錯對象。178 位新冠住院病人的二期試驗，28 天內死亡或插管使用呼吸器的，用藥組 88 人中有 9 人、安慰劑組 90 人中有 12 人，差距不明顯。沒有核准上市。"
+    src: [ct-apn01]
+  - name: "改良型誘餌（ACE2-Fc）"
+    text: "把 ACE2 接上抗體的尾巴，讓吞噬細胞來清掉黏住的病毒。2026 年的研究從鼻子給藥，先用藥的老鼠感染後受到完整保護。人體的效果還沒有證實。"
+    src: [decoy-nasal-2026]
+testing:
+  text: "一般人驗 ACE2，沒辦法知道自己會不會得新冠；把許多基因的常見變異加起來預測重症，也只比年齡、慢性病等資料多一點點幫助。新的用途是找結石的原因：兒童或年輕人就長腎結石時，可以查這個基因。研究者在老鼠身上看到低鈣飲食有幫助，但對其他腎結石病人反而有害，所以要先查清楚原因，由醫師決定。"
+  src: [ace2-gwas-2022, swissinfo-2026]
+taiwan:
+  text: "台灣的研究者參與了兩條路線。找出藍尿布症候群原因的國際團隊，作者名單裡有台大醫院的兩位研究者。2025 年，台大與中研院的團隊發表 ACE2-Fc 誘餌的實驗：從最早的病毒株到 KP.3，它都認得棘蛋白，擋住帶有這些棘蛋白的假病毒，也減少棘蛋白引起的血塊。目前還是實驗室的結果。"
+  src: [bds-2026, decoy-tw-2025]
+story:
+  text: "2000 年，研究者在心臟衰竭病人的心室裡找到 ACE2。它和降血壓藥的目標 ACE 是親戚，卻不會被其中的 captopril 和 lisinopril 擋住。2003 年 SARS 爆發，科學家用病毒的棘蛋白去找它在細胞上抓的對象，撈到的就是 ACE2。2020 年 2 月，新冠病毒的早期論文確認走同一扇門。2025 年，又有蝙蝠身上的 HKU5 病毒被發現能用人的 ACE2，學者認為要留意它跨到人身上的可能。"
+  src: [donoghue-2000, li-2003, zhou-2020, hku5-2025]
+molecule: spike
+sources:
+  - key: gene-ace2
+    title: "ACE2 angiotensin converting enzyme 2（Gene ID 59272）"
+    publisher: "美國國家生物技術資訊中心（NCBI Gene）"
+    url: "https://www.ncbi.nlm.nih.gov/gene/59272"
+    type: government
+    lang: en
+    published: "2020-11"
+    accessed: "2026-12-25"
+    note: "透過 NCBI 官方 API 讀取摘要。"
+  - key: ace2-gut-2020
+    title: "ACE2 and gut amino acid transport"
+    publisher: "Clinical Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33140827/"
+    type: paper
+    lang: en
+    published: "2020-11-13"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ace2-gwas-2022
+    title: "Genome-wide analysis provides genetic evidence that ACE2 influences COVID-19 risk and yields risk scores associated with severe disease"
+    publisher: "Nature Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35241825/"
+    type: paper
+    lang: en
+    published: "2022-03-03"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: bds-2026
+    title: "Blue Diaper Syndrome, Absorptive Hypercalciuria, and ACE2 Variants"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43159658/"
+    type: paper
+    lang: en
+    published: "2026-12-10"
+    accessed: "2026-12-25"
+    note: "這是一篇沒有摘要的投書，只讀到 PubMed 與 Europe PMC 上的題目、作者與單位；內容依 swissinfo 對作者的採訪。"
+  - key: swissinfo-2026
+    title: "Swiss researchers solve rare 'blue nappy syndrome' mystery"
+    publisher: "SWI swissinfo.ch（Keystone-SDA）"
+    url: "https://www.swissinfo.ch/eng/various/research-team-solves-the-mystery-of-the-rare-blue-nappy-syndrome/92525756"
+    type: news
+    lang: en
+    published: "2026-12-11"
+    accessed: "2026-12-25"
+  - key: zhou-2020
+    title: "A pneumonia outbreak associated with a new coronavirus of probable bat origin"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32015507/"
+    type: paper
+    lang: en
+    published: "2020-02-03"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ct-apn01
+    title: "Recombinant Human Angiotensin-converting Enzyme 2 (rhACE2) as a Treatment for Patients With COVID-19（NCT04335136）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT04335136"
+    type: registry
+    lang: en
+    published: "2021-08-02"
+    accessed: "2026-12-25"
+    note: "讀取的是登錄資料裡的結果欄位。"
+  - key: decoy-nasal-2026
+    title: "Redirection of SARS-CoV-2 to phagocytes by intranasal sACE2-Fc as a universal decoy confers complete prophylactic protection"
+    publisher: "eLife"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42149106/"
+    type: paper
+    lang: en
+    published: "2026-05-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: decoy-tw-2025
+    title: "The ACE2 decoy receptor can overcome immune escape by rapid mutating SARS-CoV-2 variants and reduce cytokine induction and clot formation"
+    publisher: "Journal of Biomedical Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40571942/"
+    type: paper
+    lang: en
+    published: "2025-06-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: donoghue-2000
+    title: "A novel angiotensin-converting enzyme-related carboxypeptidase (ACE2) converts angiotensin I to angiotensin 1-9"
+    publisher: "Circulation Research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/10969042/"
+    type: paper
+    lang: en
+    published: "2000-09-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: li-2003
+    title: "Angiotensin-converting enzyme 2 is a functional receptor for the SARS coronavirus"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/14647384/"
+    type: paper
+    lang: en
+    published: "2003-11-27"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: hku5-2025
+    title: "Bat-infecting merbecovirus HKU5-CoV lineage 2 can use human ACE2 as a cell entry receptor"
+    publisher: "Cell"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39970913/"
+    type: paper
+    lang: en
+    published: "2025-02-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-18, checkedBy: gene-checker-i, checkedOn: "2026-12-25", notes: "NCBI Gene 改用資料服務核對，試驗人數與作者單位查證相符；補上兩組人數，並說明重症預測用的是多個基因。" }

@@ -1,0 +1,155 @@
+kind: disease
+nameZh: 陣發性上心室頻脈
+nameEn: Paroxysmal supraventricular tachycardia
+aliases: ["PSVT", "SVT", "上心室心搏過速"]
+group: heart-vessel
+depth: short
+codes: { icd10: ["I47.1", "I45.6"] }
+spot: m-torso-heart
+picture: heart
+oneLiner: "心跳突然飆快，又突然停下來"
+summary: "心臟的電路出現短路，心跳可能突然超過每分鐘 100 下，甚至到 250 下，幾分鐘或幾小時後又忽然恢復。多半沒有生命危險。反覆發作的人常用導管電燒治療，台灣的資料顯示，電燒後的復發率約 2%。"
+mechanism:
+  text: "正常心跳由心房的節律點發號施令，再傳到心室。這個病的電訊號在心室以上的位置出現異常迴路，一圈一圈快速繞行，使心跳加快。"
+  src: [mlp-psvt, nhlbi-arr]
+types:
+  - name: 沃夫－巴金森－懷特症候群
+    nameEn: Wolff-Parkinson-White syndrome (WPW)
+    text: "心房和心室之間天生多一條電路，讓訊號繞過正常的關卡。每 1,000 人約有 1 到 3 人，有些人一輩子沒有發作。這個症候群常在年輕人和嬰兒身上引起症狀，極少數人會心跳停止。"
+    src: [mlg-wpw, mlp-psvt]
+causes:
+  - text: "許多人找不到特定原因，有些和天生多出來的電路有關。喝酒、咖啡因、吸菸和非法興奮劑會增加發作機會。"
+    src: [mlp-psvt, mlg-wpw]
+signs:
+  - text: "突然心悸、胸悶、喘或焦慮，有時頭暈，少數人昏倒。發作和停止都很突然。"
+    src: [mlp-psvt]
+detection:
+  - text: "發作時做檢查會看到心跳很快。因為發作時有時無，可能要戴 24 小時心電圖或更長時間的記錄器。有些人要做心臟電生理檢查，才能確定診斷並選擇治療方式。"
+    src: [mlp-psvt]
+numbers:
+  - label: 台灣電燒治療後的復發率
+    value: "2.0%"
+    asOf: "2010"
+    src: rfca-tw
+    basis: study
+    note: "2001～2010 年健保資料，平均追蹤 4.3 年；沃夫－巴金森－懷特症候群是 4.9%。"
+treatments:
+  - kind: other
+    title: 用力閉氣（伐氏操作）
+    text: "像解便一樣閉氣用力，有時能打斷發作。英國急診的試驗分析 428 人，用力後馬上躺平抬腿，一分鐘內 43% 恢復正常心跳，傳統做法是 17%。適不適合自己做，要先問過醫師。"
+    src: [revert, mlp-psvt]
+  - kind: drug
+    title: 急診用藥與電擊
+    text: "閉氣無效時，急診會從靜脈給藥，例如台灣核准的 adenosine 和 verapamil 針劑。情況不穩定時用電擊讓心跳恢復。"
+    src: [mlp-psvt, tfda]
+  - kind: device
+    title: 導管電燒
+    text: "把細導管從血管送進心臟，燒掉造成短路的一小塊組織。這是目前多數反覆發作病人的首選。可能的併發症有出血、感染、心臟外圍積水（心包膜積液），也有人之後需要裝心律調節器。"
+    src: [mlp-psvt, rfca-tw, nhlbi-arr-t]
+research:
+  - title: 自己噴的鼻噴劑 etripamil
+    stage: new
+    text: "美國 2025 年 12 月核准，讓成人在發作時自己使用。RAPID 試驗收 692 人，其中 184 人確認發作，30 分鐘內恢復正常心跳的有 64%，安慰劑 31%。常見副作用是鼻子不舒服，也有昏倒的風險。台灣還沒有核准。"
+    src: [cardamyst, tfda]
+  - title: 用脈衝電場取代燒灼
+    stage: phase2
+    text: "脈衝電場不靠高溫，而是用電場破壞目標細胞，希望少傷到周圍組織，已經用在心房顫動。2026 年中國 8 家醫院發表 621 人的比較，一年成功率和傳統電燒相近（其中一型是 97.2% 對 96.3%）。研究不是隨機分組，還需要更大的隨機試驗；也有研究擔心燒灼的效果不夠持久。"
+    src: [pfa-svt, pfa-review]
+genes:
+  - symbol: PRKAG2
+    text: "少數沃夫－巴金森－懷特症候群和它有關，有些人還合併心肌肥厚。"
+    src: [mlg-wpw]
+trials: { cond: "Supraventricular Tachycardia" }
+related: [atrial-fibrillation, inherited-arrhythmia, hypertrophic-cardiomyopathy]
+glossary: [placebo, control-group, randomization]
+sources:
+  - key: mlp-psvt
+    title: "Paroxysmal supraventricular tachycardia (PSVT): MedlinePlus Medical Encyclopedia"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/ency/article/000183.htm"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-arr
+    title: "Arrhythmias: Types"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/arrhythmias/types"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlg-wpw
+    title: "Wolff-Parkinson-White syndrome: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/wolff-parkinson-white-syndrome/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: rfca-tw
+    title: "Trend and risk factors of recurrence and complications after arrhythmias radiofrequency catheter ablation: a nation-wide observational study in Taiwan"
+    publisher: "BMJ Open"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31152025/"
+    type: paper
+    lang: en
+    published: "2019-05-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: revert
+    title: "Postural modification to the standard Valsalva manoeuvre for emergency treatment of supraventricular tachycardias (REVERT)"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26314489/"
+    type: paper
+    lang: en
+    published: "2015-08-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症。"
+  - key: nhlbi-arr-t
+    title: "Arrhythmias: Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/arrhythmias/treatment"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: cardamyst
+    title: "openFDA：Cardamyst（etripamil）美國仿單（2026 年 10 月版）"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?limit=1&search=openfda.brand_name:CARDAMYST"
+    type: regulator
+    lang: en
+    published: "2026-10-29"
+    accessed: "2026-12-25"
+    note: "核准日期（2025-12-12）見 https://api.fda.gov/drug/drugsfda.json?search=application_number:NDA218571 。"
+  - key: pfa-svt
+    title: "Pulsed electric field and radiofrequency ablation for paroxysmal supraventricular tachycardia: a propensity score-matched comparison (PFA-SVT study)"
+    publisher: "Clinical Research in Cardiology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41925740/"
+    type: paper
+    lang: en
+    published: "2026-04-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: pfa-review
+    title: "Safety and outcomes of pulsed field ablation in the management of supraventricular arrhythmia: A systematic review"
+    publisher: "Trends in Cardiovascular Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40714216/"
+    type: paper
+    lang: en
+    published: "2025-07-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-2
+  checkedBy: disease-checker-b
+  checkedOn: '2026-12-25'
+  notes: 逐句核對來源與藥品許可證；刪掉「常見於年輕人」與「最常見的一型」，改正電生理檢查與併發症的說法

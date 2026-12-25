@@ -1,0 +1,156 @@
+symbol: HFE
+nameEn: "homeostatic iron regulator"
+nameZh: "鐵平衡調節基因"
+aliases: ["HFE1", "HLA-H（舊名）"]
+hgnc: "HGNC:4886"
+location: 6p22.2
+product: "HFE 蛋白，在細胞表面偵測體內的鐵夠不夠"
+aminoAcids: 348
+group: metabolism
+oneLiner: "替身體盤點鐵的存量，鐵夠了就少吸收"
+does:
+  text: "鐵是造血的原料，存太多又會傷器官，所以身體要隨時盤點。HFE 蛋白待在肝細胞和腸細胞表面，感應體內的鐵量，再影響肝臟要做多少鐵調素。鐵調素像鐵的守門員，決定從食物吸收多少、從倉庫放出多少。運作正常時，食物裡的鐵平均只有約一成會被吸收。"
+  src: [ml-hfe]
+changes:
+  text: "最重要的變化是 C282Y。蛋白質到不了細胞表面，鐵調素跟著不足，腸道就一直吸收鐵。要從父母各拿到一份才有明顯影響。歐洲裔每千人約有 5 人兩份都是 C282Y；英國追蹤這樣的人，推估到 80 歲時，男性約 56%、女性約 41% 被診斷出血鐵沉積症。另一種常見的 H63D 幾乎不會單獨致病。"
+  src: [ml-hfe, beutler, ukb-2024]
+conditions:
+  - condition: hemochromatosis
+    name: 血鐵沉積症
+    text: "多出來的鐵堆在肝、胰臟、心臟、關節和皮膚。早期是疲倦、無力和關節痛，沒有處理可能走到肝硬化、糖尿病或心臟衰竭。男性比女性常見。"
+    src: [gr-hfe]
+  - condition: liver-cancer
+    name: 肝癌
+    text: "兩份 C282Y 的英國男性，推估到 75 歲有 7.2% 得原發性肝癌，沒有變化的男性是 0.6%。女性沒有看到明顯差別。"
+    src: [liver]
+  - condition: porphyria
+    name: 紫質症
+    text: "遲發性皮膚紫質症的病人，帶有 HFE 變化的比例比一般人高。鐵太多可能卡住血基質的製造，讓中間產物紫質累積。"
+    src: [ml-hfe]
+medicines:
+  - name: "放血治療"
+    text: "主要的治療不是藥，而是定期抽血，直接把多餘的鐵帶走，再用鐵蛋白的數字決定間隔。不適合放血的人，可能改用排鐵藥。已經出現的肝硬化、糖尿病和關節病變，要另外治療。"
+    src: [gr-hfe]
+  - name: "rusfertide（Mimrylo）"
+    text: "仿造鐵調素的胜肽。血鐵沉積症的二期試驗只有 16 人、24 週，沒有對照組，15 人期間不必放血，最常見的副作用是注射處疼痛。美國 2026 年 8 月核准它，但用途是真性紅血球增多症，不是血鐵沉積症。台灣沒有許可證。"
+    src: [rusfertide, label-mimrylo, tfda]
+  - name: "把 C282Y 改回來的鹼基編輯"
+    text: "2026 年，德國團隊用脂質奈米粒把編輯工具送進小鼠，肝裡最多 67% 的 C282Y 被改回正常，鐵的堆積也減少。目前只有小鼠和培養細胞的結果。"
+    src: [base-2026]
+testing:
+  text: "通常先抽血，再驗基因。運鐵蛋白飽和度（血裡的鐵多不多）和鐵蛋白（存了多少鐵）都偏高時，再驗 HFE。多數病人兩份都是 C282Y，對得上就能確診。確診病人的成年兄弟姊妹可以考慮檢查，好在器官受傷之前發現。只帶一份 C282Y 的人，通常不會發病。"
+  src: [gr-hfe]
+taiwan:
+  text: "C282Y 在台灣幾乎看不到。2005 年的兩項研究一共檢查 475 名健康人與肝病病人，沒有任何人帶有它；H63D 在健康人裡也不到 5%。其中一項研究裡，超過三分之一的 C 型肝炎和脂肪肝病人存鐵偏高，卻和 HFE 無關。歐美的檢測經驗不能直接搬到台灣。"
+  src: [tw-mah, tw-lin]
+story:
+  text: "1996 年，美國加州的公司找到這個基因，83% 的病人兩份都是同一種變化，看來很適合全民篩檢。2002 年，另一項美國研究潑了冷水：152 名兩份 C282Y 的人，只有 1 人有典型症狀。2024 年，英國把 45 萬人平均追蹤 13 年，又發現病痛比以為的多。追多久、怎樣才算發病，答案差很多。"
+  src: [feder, beutler, ukb-2024]
+sources:
+  - key: ml-hfe
+    title: "HFE gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/hfe/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: beutler
+    title: "Penetrance of 845G--> A (C282Y) HFE hereditary haemochromatosis mutation in the USA"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/11812557/"
+    type: paper
+    lang: en
+    published: "2002-01-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ukb-2024
+    title: "HFE genotypes, haemochromatosis diagnosis and clinical outcomes at age 80 years: a prospective cohort study in the UK Biobank"
+    publisher: "BMJ Open"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38479735/"
+    type: paper
+    lang: en
+    published: "2024-03-13"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: gr-hfe
+    title: "HFE-Related Hemochromatosis（GeneReviews）"
+    publisher: "華盛頓大學 GeneReviews，美國國家醫學圖書館收錄"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20301613/"
+    type: paper
+    lang: en
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 上的章節摘要。"
+  - key: liver
+    title: "Association of Hemochromatosis HFE p.C282Y Homozygosity With Hepatic Malignancy"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33231665/"
+    type: paper
+    lang: en
+    published: "2020-11-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: rusfertide
+    title: "Rusfertide for the treatment of iron overload in HFE-related haemochromatosis: an open-label, multicentre, proof-of-concept phase 2 trial"
+    publisher: "The Lancet Gastroenterology & Hepatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37863080/"
+    type: paper
+    lang: en
+    published: "2023-10-17"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: label-mimrylo
+    title: "openFDA：Mimrylo 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22MIMRYLO%22&limit=1"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+    note: "核准日 2026-08-28 見 openFDA 核准紀錄 NDA220605。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到成品許可證。"
+  - key: base-2026
+    title: "In vivo base editing alleviates hepatic iron accumulation and fibrosis in models of HFE-related hereditary hemochromatosis"
+    publisher: "Journal of Hepatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42269836/"
+    type: paper
+    lang: en
+    published: "2026-06-10"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-mah
+    title: "Prevalence and clinical implications of HFE gene mutations (C282Y and H63D) in patients with chronic hepatitis B and C in Taiwan"
+    publisher: "Liver International"
+    url: "https://pubmed.ncbi.nlm.nih.gov/15780041/"
+    type: paper
+    lang: en
+    published: "2005-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-lin
+    title: "Prevalence of HFE mutations and relation to serum iron status in patients with chronic hepatitis C and patients with nonalcoholic fatty liver disease in Taiwan"
+    publisher: "World Journal of Gastroenterology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/15991291/"
+    type: paper
+    lang: en
+    published: "2005-07-07"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: feder
+    title: "A novel MHC class I-like gene is mutated in patients with hereditary haemochromatosis"
+    publisher: "Nature Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/8696333/"
+    type: paper
+    lang: en
+    published: "1996-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-16, checkedBy: gene-checker-f, checkedOn: "2026-12-25", notes: "逐句比對 MedlinePlus、GeneReviews、摘要、美國仿單與許可證檔（台灣兩項研究人數重新加總為 475 人）；檢查順序與治療兩句改得更貼近來源。" }

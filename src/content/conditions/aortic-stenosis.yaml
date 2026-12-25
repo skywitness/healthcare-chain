@@ -1,0 +1,167 @@
+kind: disease
+nameZh: 主動脈瓣狹窄
+nameEn: Aortic stenosis
+aliases: [主動脈瓣膜狹窄]
+group: heart-vessel
+depth: short
+codes:
+  icd10: [I35.0, I06.0, Q23.0]
+spot: m-torso-heart
+picture: heart
+oneLiner: 心臟出口的瓣膜鈣化變硬打不開，血送不出去
+summary: 主動脈瓣是心臟把血送往全身的最後一道門。多數病人是年紀大了，瓣膜慢慢鈣化變硬。初期沒有感覺，等到活動時胸痛、喘或昏倒，通常已經很嚴重。主要治療是換瓣膜，可以開胸，也可以從血管送進去。近兩年的試驗支持更早處理。
+mechanism:
+  text: 瓣膜的開口越來越小，左心室要用更大的力氣才能把血擠出去，心肌因此變厚。撐久了心臟會衰竭，血液回堵到肺，腦部和身體得到的血也不夠。
+  src: [mlp-as]
+types:
+  - name: 老化鈣化型
+    nameEn: Calcific aortic stenosis
+    text: 最常見。鈣沉積在瓣膜上，高齡者為主。胸部照過放射線的人可能較早發生。
+    src: [mlp-as]
+  - name: 先天與風濕性
+    nameEn: Congenital and rheumatic
+    text: 天生只有兩片瓣葉的人，鈣化會提早出現。鏈球菌感染後的風濕熱也會傷到瓣膜，但要好幾年後才看得出來。
+    src: [mlp-as]
+causes:
+  - text: 主要是老化。美國的醫學資料估計，65 歲以上約 2% 的人有這個病，男性較多。
+    src: [mlp-as]
+signs:
+  - text: 病情嚴重前常沒有症狀。之後可能在活動時胸悶、喘、心悸、容易累，或突然頭暈、昏倒。
+    src: [mlp-as]
+detection:
+  - text: 很多人是醫師聽到心雜音才發現。心臟超音波用來確診、判斷嚴重程度和定期追蹤。
+    src: [mlp-as]
+numbers:
+  - label: 台灣一年做經導管換瓣膜的件數
+    value: 超過 1,000 件
+    asOf: '2024'
+    src: tavi-tw
+    note: 2020 年約 300 件，健保 2021 年 2 月開始給付
+    basis: study
+care:
+  - when: 輕中度、沒有症狀
+    text: 定期做心臟超音波，有高血壓也要一併治療。藥物用來緩解心臟衰竭或心律不整的症狀，不能讓瓣膜重新打開。
+    src: [mlp-as]
+  - when: 重度
+    text: 評估換瓣膜。要開胸還是走導管，由心臟內外科一起看年齡、預期壽命、共病和瓣膜構造來決定。
+    src: [tatcs-as]
+treatments:
+  - kind: device
+    title: 經導管主動脈瓣置換（TAVI）
+    text: 用導管把新瓣膜從血管送進心臟，不必開胸。PARTNER 3 試驗的低風險病人追蹤 7 年，瓣膜損壞的比例和開刀差不多；另一種瓣膜的 Evolut 試驗則發現，7 年時需要再處理瓣膜的人比開刀多（9.8% 對 6.0%）。
+    src: [nhlbi-valve-treat, partner3-7y, evolut-6y]
+  - kind: surgery
+    title: 開胸換瓣膜
+    text: 機械瓣膜耐用，但要終身用抗凝血藥；動物組織做的瓣膜不必，但可能要再換。
+    src: [nhlbi-valve-treat]
+taiwan:
+  - text: 健保 2021 年起給付 TAVI，限開刀風險很高，或曾開過心臟、肝硬化、肺功能很差等不適合開刀的重度病人。每件都要審查，不符合條件的人要自費。2026 年 1 月衛福部長說，是否擴大還要評估。
+    src: [tavi-tw, cna-tavi]
+research:
+  - title: 還沒有症狀就先換
+    stage: phase3
+    text: EARLY TAVR 試驗有 901 名重度但沒症狀的病人，追蹤中位數 3.8 年，死亡、中風或因心血管問題緊急住院的比例，早換為 26.8%，先觀察為 45.3%，差別主要在住院；觀察組後來也有 87% 換了瓣膜。南韓的試驗收 145 名非常嚴重但沒症狀的病人，追蹤 10 年，早開刀的人因手術或心血管疾病死亡較少（3% 對 24%）。
+    src: [early-tavr, recovery10]
+  - title: 中度狹窄也要處理嗎
+    stage: phase3
+    text: 2026 年 11 月發表的 PROGRESS 試驗收了 744 名中度狹窄、但已有症狀或心臟變化的人。2 年時死亡或心臟衰竭的比例，做 TAVI 的為 16.7%，觀察的為 23.9%。單看死亡沒有比較少（8.4% 對 7.3%），長期效果還要追蹤。
+    src: [progress]
+trials:
+  cond: AREA[Condition](aortic AND stenosis)
+companies: [edwards-lifesciences, medtronic, abbott, boston-scientific]
+related: [heart-failure, mitral-regurgitation, coronary-artery-disease, rheumatic-heart-disease, infective-endocarditis]
+glossary: [control-group]
+sources:
+  - key: mlp-as
+    title: "Aortic stenosis"
+    publisher: "MedlinePlus 醫學百科"
+    url: "https://medlineplus.gov/ency/article/000178.htm"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tavi-tw
+    title: "Reimbursement policy and outcomes after transcatheter aortic valve implantation（全文）"
+    publisher: "Journal of the Chinese Medical Association"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13387782/"
+    type: paper
+    lang: en
+    published: '2026-05-18'
+    accessed: '2026-12-25'
+  - key: tatcs-as
+    title: "Taiwan Association of Thoracic and Cardiovascular Surgery (TATCS) Position Statement: Surgeon's Role in the Present Era of Isolated Severe Aortic Stenosis Patient Management"
+    publisher: "Acta Cardiologica Sinica"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42205131/"
+    type: paper
+    lang: en
+    published: '2026-05'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: nhlbi-valve-treat
+    title: "Heart Valve Diseases - Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/heart-valve-diseases/treatment"
+    type: government
+    lang: en
+    published: '2022-03-24'
+    accessed: '2026-12-25'
+  - key: partner3-7y
+    title: "Seven-Year Valve Durability With Transcatheter or Surgical Aortic Valve Replacement: An Ad Hoc Analysis of the PARTNER 3 Randomized Clinical Trial"
+    publisher: "JAMA cardiology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42340728/"
+    type: paper
+    lang: en
+    published: '2026-08-01'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: evolut-6y
+    title: "Six-Year Outcomes After Transcatheter vs Surgical Aortic Valve Replacement in Low-Risk Patients With Aortic Stenosis"
+    publisher: "Journal of the American College of Cardiology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41697183/"
+    type: paper
+    lang: en
+    published: '2026-02-16'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: cna-tavi
+    title: "極簡經導管心臟瓣膜置換 健保是否擴大適用待議"
+    publisher: "中央社"
+    url: "https://www.cna.com.tw/news/ahel/202601140137.aspx"
+    type: news
+    lang: zh-TW
+    published: '2026-01-14'
+    accessed: '2026-12-25'
+  - key: early-tavr
+    title: "Transcatheter Aortic-Valve Replacement for Asymptomatic Severe Aortic Stenosis"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39466903/"
+    type: paper
+    lang: en
+    published: '2024-10-28'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: recovery10
+    title: "Early Surgery or Conservative Care for Asymptomatic Aortic Stenosis at 10 Years"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41880613/"
+    type: paper
+    lang: en
+    published: '2026-03-26'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: progress
+    title: "TAVR in Patients with Moderate Aortic Stenosis with At-Risk Features"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42970708/"
+    type: paper
+    lang: en
+    published: '2026-11-02'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-1
+  checkedBy: disease-checker-a
+  checkedOn: "2026-12-25"
+  notes: "逐條對過來源；補上健保 TAVI 的給付條件與起始年份、韓國試驗的病人條件"

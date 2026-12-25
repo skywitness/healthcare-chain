@@ -1,0 +1,166 @@
+symbol: SCN5A
+nameEn: "sodium voltage-gated channel alpha subunit 5"
+nameZh: "心臟鈉離子通道基因"
+aliases: ["Nav1.5", "LQT3", "HH1", "CMD1E"]
+hgnc: "HGNC:10593"
+location: 3p22.2
+product: "Nav1.5，心臟的鈉離子通道"
+aminoAcids: 2016
+group: heart
+oneLiner: "點燃每一次心跳的開關，打不開或關不緊都會出事"
+does:
+  text: "心跳是一波電流傳過整顆心臟。最先動作的是鈉離子通道：它一打開，鈉湧進心肌細胞，電就點著了，再一路傳下去，讓心房和心室依序收縮。SCN5A 做的就是心肌細胞裡的這種通道，數量很多。它要在對的時間打開，也要在對的時間關上，心跳才會整齊。"
+  src: [ml-scn5a]
+changes:
+  text: "同一個基因，壞的方向不同，病也不同。鈉進得太少，會造成布魯格達氏症候群、心跳太慢或傳導中斷；通道關不緊，鈉一直漏進來，就是第三型長 QT 症候群。帶有變化的人不一定發病：2026 年五家大學醫院的研究收了 162 位帶有者（心電圖本來就很典型的人不算在內），43% 連用藥物誘發都看不到典型心電圖；不過這些人裡約一半，後來傳導還是逐漸變慢。"
+  src: [ml-scn5a, scn5a-carriers-2026]
+conditions:
+  - condition: inherited-arrhythmia
+    name: 遺傳性心律不整（Brugada 與長 QT 症候群）
+    text: "布魯格達氏症候群約三成和 SCN5A 有關，多在休息或睡眠中發作，男性是女性的 8 到 10 倍，猝死平均發生在 40 歲左右。"
+    src: [mlc-brugada]
+  - name: 第三型長 QT 症候群
+    text: "占長 QT 的 5% 到 10%。第一型多在運動時發作，第三型不同：有症狀的病人裡，39% 的發作在休息或睡覺時，運動時只占 13%。"
+    src: [ml-scn5a, schwartz-2001]
+  - name: "病竇症候群、進行性心臟傳導阻滯"
+    text: "心臟自己的節律器發不出穩定的訊號，或訊號在半路斷掉。心跳可能太慢，也可能太快，會頭暈、昏倒，嚴重時心跳停止。"
+    src: [ml-scn5a]
+  - condition: atrial-fibrillation
+    name: 心房顫動
+    text: "有些 SCN5A 變異改變鈉的流量，讓心房亂跳。它只是眾多原因之一。"
+    src: [ml-scn5a]
+medicines:
+  - name: mexiletine
+    text: "擋住漏進來的鈉。34 位第三型病人的研究比較用藥前後同樣長的時間（用藥中位數 36 個月），每年發作率從 10.3% 降到 0.7%；沒有另設對照組。台灣有許可證，適應症是心室性心律不整。"
+    src: [mexiletine-lqt3, tfda]
+  - name: THRV-1268
+    text: "口服藥，目標是縮短 QT。美國的二／三期試驗正在收第二型和第三型長 QT 病人，預計 84 人，還沒有結果。"
+    src: [ct-thrv]
+  - name: 基因治療
+    text: "SCN5A 太長，裝不進常用的 AAV 病毒。克里夫蘭診所等團隊改送一個小幫手基因 MOG1，把更多通道送到細胞表面，止住了老鼠的心律不整。還在動物階段。"
+    src: [mog1-2022]
+testing:
+  text: "家裡已經有人驗到變化時，查同一個位置最有意義：帶有的人就算當下心電圖正常，傳導也可能慢慢變差，需要追蹤。對病人來說，約七成的布魯格達氏症候群驗不到 SCN5A 變化，驗不到不能排除。2022 年一項研究比對 2,820 位病人，發現許多常見的小差異加起來也會推高風險，所以它往往不是單一基因的病。"
+  src: [scn5a-carriers-2026, mlc-brugada, brs-gwas-2022]
+taiwan:
+  text: "台灣的布魯格達病人，帶有 SCN5A 變化的比例較低：台大醫院等 47 位病人裡約 8%，白人是 20% 到 25%。心電圖上有類似圖形的人卻不少，5,214 位 55 歲以上民眾的社區調查中有 3.32%，多半是不典型的第二、三型；追蹤四年，死亡率和其他人沒有明顯差別。單看心電圖有這種圖形，不等於會猝死。"
+  src: [scn5a-tw-2015, halst-2015]
+story:
+  text: "東南亞有一種怪病：年輕人在睡夢中突然死去。1992 年，布魯格達（Brugada）等人報告八位反覆差點猝死的病人，心電圖有同一種特別的圖形，心臟的構造卻看不出異常。1998 年，研究者在三個類似的家族裡找到禍首 SCN5A。後來的研究確認，東南亞的夜間猝死和布魯格達氏症候群是同一種病，兩個謎團有了同一個答案。"
+  src: [mlc-brugada, brugada-1992, chen-1998]
+sources:
+  - key: ml-scn5a
+    title: "SCN5A gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/scn5a/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: scn5a-carriers-2026
+    title: "Clinical profile and prognosis of brugada syndrome SCN5A variant carriers with negative sodium channel blocker challenge"
+    publisher: "Europace"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41812135/"
+    type: paper
+    lang: en
+    published: "2026-03-10"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: mlc-brugada
+    title: "Brugada syndrome"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/condition/brugada-syndrome/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mexiletine-lqt3
+    title: "Gene-Specific Therapy With Mexiletine Reduces Arrhythmic Events in Patients With Long QT Syndrome Type 3"
+    publisher: "Journal of the American College of Cardiology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26940925/"
+    type: paper
+    lang: en
+    published: "2016-03-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: schwartz-2001
+    title: "Genotype-phenotype correlation in the long-QT syndrome: gene-specific triggers for life-threatening arrhythmias"
+    publisher: "Circulation"
+    url: "https://pubmed.ncbi.nlm.nih.gov/11136691/"
+    type: paper
+    lang: en
+    published: "2001-01-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到有效的許可證。"
+  - key: ct-thrv
+    title: "THRV-1268 in Long QT Syndrome Type 2 and Type 3（NCT07277582）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07277582"
+    type: registry
+    lang: en
+    published: "2026-09-21"
+    accessed: "2026-12-25"
+  - key: mog1-2022
+    title: "Gene therapy targeting protein trafficking regulator MOG1 in mouse models of Brugada syndrome, arrhythmias, and mild cardiomyopathy"
+    publisher: "Science Translational Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35675436/"
+    type: paper
+    lang: en
+    published: "2022-06-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: brs-gwas-2022
+    title: "Genome-wide association analyses identify new Brugada syndrome risk loci and highlight a new mechanism of sodium channel regulation in disease susceptibility"
+    publisher: "Nature Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35210625/"
+    type: paper
+    lang: en
+    published: "2022-02-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: scn5a-tw-2015
+    title: "Unique clinical characteristics and SCN5A mutations in patients with Brugada syndrome in Taiwan"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26154754/"
+    type: paper
+    lang: en
+    published: "2013-03-15"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: halst-2015
+    title: "Prevalence and prognosis of Brugada electrocardiogram patterns in an elderly Han Chinese population: a nation-wide community-based study (HALST cohort)"
+    publisher: "Europace"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26842116/"
+    type: paper
+    lang: en
+    published: "2015-10"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: brugada-1992
+    title: "Right bundle branch block, persistent ST segment elevation and sudden cardiac death: a distinct clinical and electrocardiographic syndrome"
+    publisher: "Journal of the American College of Cardiology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/1309182/"
+    type: paper
+    lang: en
+    published: "1992-11-15"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: chen-1998
+    title: "Genetic basis and molecular mechanism for idiopathic ventricular fibrillation"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/9521325/"
+    type: paper
+    lang: en
+    published: "1998-03-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-18, checkedBy: gene-checker-i, checkedOn: "2026-12-25", notes: "第三型發作時機補上 2001 年研究的數字與來源；帶有者研究補上收案條件；病竇症候群與夜間猝死的描述改照 MedlinePlus。" }

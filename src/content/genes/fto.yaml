@@ -1,0 +1,153 @@
+symbol: FTO
+nameEn: "FTO alpha-ketoglutarate dependent dioxygenase"
+nameZh: "脂肪量與肥胖相關基因"
+aliases: ["ALKBH9", "KIAA1752", "Fatso"]
+hgnc: "HGNC:24678"
+location: 16q12.2
+product: "FTO 酵素，會改動 RNA 上的甲基標記"
+aminoAcids: 505
+group: metabolism
+oneLiner: "處理 RNA 標記的酵素，常見差異和體重有關"
+does:
+  text: "基因要先抄成 RNA，才能拿去做蛋白質。RNA 上常掛著一種小標記 m6A，會影響這份抄本怎麼被處理。FTO 是動這個標記的酵素。過去說它直接把標記拆掉，2025 年的試管實驗則發現，它多半只做到一半，標記是後來自己慢慢脫落的。它在人體裡究竟負責什麼，還有很多沒弄清楚，只知道發育少不了它。"
+  src: [kaur, dmg, boissel]
+changes:
+  text: "和體重有關的差異很常見，位在 FTO 裡不寫進蛋白質的段落。歐洲裔成人中約 16% 兩份都是風險型，平均比沒有風險型的人重約 3 公斤，肥胖的勝算（發生和沒發生的比）是 1.67 倍。它牽動的多半不是 FTO 本身，而是遠處的 IRX3 和 IRX5：這兩個基因會影響脂肪細胞是燃燒能量，還是存起來。"
+  src: [frayling, smemo, claussnitzer]
+conditions:
+  - condition: obesity
+    name: 肥胖症
+    text: "合併 96,551 名亞洲人的資料，每多一份風險型，肥胖的勝算變成 1.25 倍，BMI 平均多 0.26。這是群體的平均值，單看一個人，影響很小。"
+    src: [asia]
+  - condition: type-2-diabetes
+    name: 第 2 型糖尿病
+    text: "同一份亞洲資料中，每多一份風險型，第 2 型糖尿病的勝算是 1.15 倍；扣掉體重的影響後剩 1.10 倍，表示有一部分是透過變胖造成的。"
+    src: [asia]
+  - name: "FTO 酵素完全失效"
+    text: "極少數孩子兩份 FTO 都失去酵素作用，會嚴重生長遲緩、多處畸形，無法存活。這和常見差異造成的體重變化是兩回事，也說明發育少不了 FTO。"
+    src: [boissel]
+medicines:
+  - name: "FTO 抑制劑（FB23-2 等）"
+    text: "還在實驗室，目標也不是減重。2026 年的研究把 FB23-2 用在兒童瀰漫性中線膠質瘤的細胞上，癌細胞分裂變慢、存活變少。這是培養細胞的結果，離變成藥還很遠。"
+    src: [dmg]
+testing:
+  text: "這個差異驗得到，但結果很難用來決定怎麼減重。八項隨機對照試驗、9,563 人的資料合起來看，不論用飲食、運動還是藥物，帶不帶風險型，減下來的體重都沒有明顯差別。作者的結論是：天生的傾向至少有一部分可以抵銷。"
+  src: [bmj]
+taiwan:
+  text: "臺大醫院團隊 2008 年的研究中，風險型的頻率是 12.6%，歐洲人約 45%，但每一份對體重的影響差不多。臺灣人體生物資料庫 20,906 人平均追蹤 3.7 年：不運動時，帶風險型的人胖得比較多；規律運動時，他們反而胖得比較少。2026 年台灣兒童肥胖研究的主要訊號之一，也在 FTO 附近。"
+  src: [ntuh, twb, tw-kids]
+story:
+  text: "1999 年，研究者在一種腳趾相連的突變小鼠身上，找到一個跟著消失的新基因，取名 Fatso。2007 年，另一群人本來在找糖尿病基因，最強的訊號卻指向體重，位置就在 FTO。2014 年劇情又轉了一次：那段 DNA 隔著一百萬個字母左右，真正牽動的很可能是另一個基因 IRX3。「肥胖基因」的名號，至今掛在它頭上。"
+  src: [fatso, frayling, smemo]
+sources:
+  - key: kaur
+    title: "Evidence human FTO catalyses hydroxylation of N6-methyladenosine without direct formation of a demethylated product contrasting with ALKBH5/2/3 and bacterial AlkB"
+    publisher: "Nucleic Acids Research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40874592/"
+    type: paper
+    lang: en
+    published: "2025-08-27"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: boissel
+    title: "Loss-of-function mutation in the dioxygenase-encoding FTO gene causes severe growth retardation and multiple malformations"
+    publisher: "American Journal of Human Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/19559399/"
+    type: paper
+    lang: en
+    published: "2009-06-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: frayling
+    title: "A common variant in the FTO gene is associated with body mass index and predisposes to childhood and adult obesity"
+    publisher: "Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/17434869/"
+    type: paper
+    lang: en
+    published: "2007-04-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: smemo
+    title: "Obesity-associated variants within FTO form long-range functional connections with IRX3"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/24646999/"
+    type: paper
+    lang: en
+    published: "2014-03-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: claussnitzer
+    title: "FTO Obesity Variant Circuitry and Adipocyte Browning in Humans"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26287746/"
+    type: paper
+    lang: en
+    published: "2015-08-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: asia
+    title: "Association of genetic variation in FTO with risk of obesity and type 2 diabetes with data from 96,551 East and South Asians"
+    publisher: "Diabetologia"
+    url: "https://pubmed.ncbi.nlm.nih.gov/22109280/"
+    type: paper
+    lang: en
+    published: "2011-11-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: dmg
+    title: "RNA N6-methyladenosine (m6A) regulates cell cycle progression in diffuse midline glioma (DMG) and confers sensitivity to FTO inhibition"
+    publisher: "Cell Death & Disease"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41888518/"
+    type: paper
+    lang: en
+    published: "2026-03-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: bmj
+    title: "FTO genotype and weight loss: systematic review and meta-analysis of 9563 individual participant data from eight randomised controlled trials"
+    publisher: "BMJ"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27650503/"
+    type: paper
+    lang: en
+    published: "2016-09-20"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ntuh
+    title: "Common variation in the fat mass and obesity-associated (FTO) gene confers risk of obesity and modulates BMI in the Chinese population"
+    publisher: "Diabetes"
+    url: "https://pubmed.ncbi.nlm.nih.gov/18487448/"
+    type: paper
+    lang: en
+    published: "2008-05-16"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: twb
+    title: "FTO Obesity Variant-Exercise Interaction on Changes in Body Weight and BMI: The Taiwan Biobank Study"
+    publisher: "The Journal of Clinical Endocrinology & Metabolism"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33929497/"
+    type: paper
+    lang: en
+    published: "2021-08-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-kids
+    title: "The first genome-wide association study on pediatric obesity in Taiwan"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42297719/"
+    type: paper
+    lang: en
+    published: "2026-06-15"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: fatso
+    title: "Cloning of Fatso (Fto), a novel gene deleted by the Fused toes (Ft) mouse mutation"
+    publisher: "Mammalian Genome"
+    url: "https://pubmed.ncbi.nlm.nih.gov/10501967/"
+    type: paper
+    lang: en
+    published: "1999-10"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-16, checkedBy: gene-checker-f, checkedOn: "2026-12-25", notes: "逐句比對十二篇摘要與作者單位；m6A 的作用改成來源撐得住的說法，刪掉來源沒寫的研究者國籍，IRX3 改成較保留的語氣。" }

@@ -1,0 +1,185 @@
+kind: disease
+nameZh: 肥厚型心肌病變
+nameEn: Hypertrophic cardiomyopathy
+aliases: [肥厚性心肌病變, HCM]
+group: heart-vessel
+depth: short
+codes:
+  icd10: [I42.1, I42.2]
+spot: m-torso-heart
+picture: heart
+oneLiner: 心肌不明原因變厚，常和遺傳有關
+summary: 這是最常見的遺傳性心臟病，全球約每 500 人有 1 人。心肌長得太厚，可能擋住血流，也容易心律不整。多數病人壽命正常，但少數人會猝死，所以要評估風險，家人也要檢查。近年有了直接讓心肌放鬆的藥，台灣健保 2026 年 4 月起有條件給付。
+mechanism:
+  text: 心肌靠肌凝蛋白等零件互相拉動來收縮。這些零件的基因出問題，心肌就收縮過度、放鬆不完全，久了越來越厚。約六到七成的人，增厚的部分會在收縮時擋住血液流出心臟的通道，叫阻塞型；其餘是非阻塞型。
+  src: [hcm-jama, ghr-hcm]
+causes:
+  - text: 約三到四成的病人找得到致病的基因變化，最常見的是 MYH7 和 MYBPC3。從父母一方遺傳到一份就可能發病，但帶有的人不一定發病。其他病人的原因還不清楚。
+    src: [hcm-jama, ghr-hcm]
+signs:
+  - text: 很多人沒有症狀。大約 35% 到 40% 的人活動時會喘、胸痛或頭暈，也可能心悸或昏倒。少數人在沒有症狀時就猝死，全部病人合計每年約 0.8%。
+    src: [hcm-jama, ghr-hcm]
+detection:
+  - text: 主要靠心臟超音波，左心室壁超過 15 公釐而且找不到其他原因，就可能是。再做隨身心電圖、運動測試和磁振造影評估風險。
+    src: [hcm-jama, hcm-tsoc]
+  - text: 指引建議一等親（父母、兄弟姊妹、子女）做基因檢測或心臟超音波。
+    src: [hcm-jama]
+numbers:
+  - label: 台灣全國登錄收錄的人數
+    value: 534 人
+    asOf: 2025-03
+    src: hcm-thic
+    note: 13 家醫院。其中肥厚型心肌病變 284 人、外觀很像的法布瑞氏症 227 人、類澱粉心肌病變 23 人
+    basis: study
+care:
+  - when: 有症狀
+    text: 先用乙型阻斷劑，或 verapamil、diltiazem。效果不夠再考慮心肌肌凝蛋白抑制劑，或做手術把過厚的心肌變薄。病人不必完全不動，2026 年的綜述建議維持規律的輕到中度活動，能做到什麼程度由醫師評估。
+    src: [hcm-jama]
+treatments:
+  - kind: targeted
+    title: 心肌肌凝蛋白抑制劑
+    text: 讓過度用力的心肌放鬆。EXPLORER-HCM 試驗有 251 名有症狀的阻塞型病人，30 週後運動能力和症狀達標的比例，mavacamten 為 37%，安慰劑為 17%。它可能讓心臟收縮變太弱，甚至心臟衰竭，用藥期間要定期做超音波。
+    src: [explorer, nhi-camzyos, fda-myqorzo]
+  - kind: surgery
+    title: 削薄心肌的手術
+    text: 開刀切掉一部分心室中隔，九成以上的人症狀改善；或從血管注射酒精，讓過厚的心肌萎縮，約七成五到八成改善。
+    src: [hcm-jama]
+taiwan:
+  - text: 健保從 2026 年 4 月起給付 mavacamten，限 18 歲以上、有症狀的阻塞型病人，用過乙型阻斷劑或鈣離子阻斷劑仍控制不好（或不能用這些藥），而且要事前審查。aficamten 台灣還沒有許可證。
+    src: [nhi-camzyos, tfda]
+research:
+  - title: 非阻塞型也開始有藥
+    stage: phase3
+    text: mavacamten 用在非阻塞型的 580 人試驗沒有達到目標。2026 年發表的 ACACIA-HCM 試驗有 517 人，aficamten 用 36 週後，運動能力和生活品質分數（滿分 100，多進步 3 分）都比安慰劑好；但 10.5% 的人心臟收縮暫時變弱，安慰劑組是 0.8%。它在美國只核准用於阻塞型。
+    src: [odyssey, acacia, fda-myqorzo]
+  - title: 補上正常的 MYBPC3 基因
+    stage: phase1
+    text: TN-201 用病毒載體把正常的 MYBPC3 基因送進心肌。早期試驗初步顯示，心肌裡的蛋白質增加，心肌肥厚的指標下降。這項試驗還在早期階段，不能確定效果和長期安全性。
+    src: [mypeak]
+genes:
+  - symbol: MYBPC3
+    text: 做出穩定心肌收縮單位的蛋白質，是最常見的致病基因之一。
+    src: [ghr-hcm]
+  - symbol: MYH7
+    text: 做出心肌的肌凝蛋白，也就是收縮時出力的馬達。台灣的研究裡它也是最常突變的基因之一。
+    src: [ghr-hcm, hcm-tw-genes]
+trials:
+  cond: AREA[Condition]("hypertrophic cardiomyopathy")
+companies: [bristol-myers-squibb]
+related: [dilated-cardiomyopathy, heart-failure, atrial-fibrillation, inherited-arrhythmia]
+glossary: [aav-vector, gene-therapy, placebo]
+sources:
+  - key: hcm-jama
+    title: "Hypertrophic Cardiomyopathy: A Review"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43071397/"
+    type: paper
+    lang: en
+    published: '2026-12-22'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: ghr-hcm
+    title: "Nonsyndromic hypertrophic cardiomyopathy"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/condition/nonsyndromic-hypertrophic-cardiomyopathy/"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: hcm-tsoc
+    title: "2026 Expert Consensus Recommendations on Hypertrophic Cardiomyopathy: A Report of the Task Force of the Taiwan Society of Cardiology"
+    publisher: "Acta Cardiologica Sinica"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42205123/"
+    type: paper
+    lang: en
+    published: '2026-05'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: hcm-thic
+    title: "Rationale, Objectives and Study Design of the Taiwan Registry of Hypertrophic Cardiomyopathy (THIC)"
+    publisher: "Acta Cardiologica Sinica"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41608273/"
+    type: paper
+    lang: en
+    published: '2026-01'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: explorer
+    title: "Mavacamten for treatment of symptomatic obstructive hypertrophic cardiomyopathy (EXPLORER-HCM): a randomised, double-blind, placebo-controlled, phase 3 trial"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32871100/"
+    type: paper
+    lang: en
+    published: '2020-08-29'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: nhi-camzyos
+    title: "藥品給付規定 2.19 Mavacamten（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/2.19"
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用逐字轉載的健保條文"
+  - key: fda-myqorzo
+    title: "openFDA：MYQORZO（aficamten）美國仿單（2026 年 11 月版）"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:MYQORZO"
+    type: regulator
+    lang: en
+    published: '2026-11-17'
+    accessed: '2026-12-25'
+    note: "首次核准日 2025-12-19 取自 Drugs@FDA 的 NDA 219083 紀錄"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: "用成分英文名查詢有效許可證"
+  - key: odyssey
+    title: "Mavacamten in Symptomatic Nonobstructive Hypertrophic Cardiomyopathy"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40888717/"
+    type: paper
+    lang: en
+    published: '2025-08-30'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: acacia
+    title: "Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42663312/"
+    type: paper
+    lang: en
+    published: '2026-08-28'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: mypeak
+    title: "First-in-human study of TN-201, an AAV9 gene replacement therapy in MYBPC3-associated hypertrophic cardiomyopathy: initial safety, pharmacodynamic, and imaging results from MyPEAK-1"
+    publisher: "Cardiovascular research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41206746/"
+    type: paper
+    lang: en
+    published: '2025-12-31'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: hcm-tw-genes
+    title: "Detection of mutations in symptomatic patients with hypertrophic cardiomyopathy in Taiwan"
+    publisher: "Journal of cardiology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/25086479/"
+    type: paper
+    lang: en
+    published: '2014-07-30'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-1
+  checkedBy: disease-checker-a
+  checkedOn: "2026-12-25"
+  notes: "逐條對過來源；補上試驗時間、安慰劑組數字與健保條件，改正手術改善比例與運動的說法"

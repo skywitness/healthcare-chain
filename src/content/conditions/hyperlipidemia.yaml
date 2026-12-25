@@ -1,0 +1,338 @@
+kind: disease
+nameZh: 高血脂（高膽固醇）
+nameEn: Hyperlipidemia (high blood cholesterol)
+aliases: ["血脂異常", "高膽固醇血症", "高三酸甘油酯血症", "Dyslipidemia"]
+group: heart-vessel
+depth: full
+codes: { icd10: ["E78"] }
+spot: m-full-vessels
+picture: vessels
+oneLiner: "血液裡的膽固醇或三酸甘油酯太多，會慢慢堵住血管"
+summary: "高血脂本身幾乎沒有感覺，卻會讓脂肪堆在血管壁上，多年後提高心肌梗塞和中風的機會。台灣 18 歲以上約三成的人有高血脂。抽血就能發現，從生活習慣和藥物兩方面都能改善，健保在 2026 年放寬了用藥條件。"
+mechanism:
+  text: "膽固醇是身體需要的脂肪，要搭著脂蛋白在血液裡移動。低密度脂蛋白（LDL，俗稱壞膽固醇）把膽固醇送到全身，太多時會堆在動脈壁，形成斑塊，擋住部分血流，日後可能造成心肌梗塞或中風。高密度脂蛋白（HDL）則把多餘的膽固醇帶回肝臟。"
+  src: [nhlbi-chol, nhlbi-chol-d]
+types:
+  - name: 高膽固醇血症
+    nameEn: Hypercholesterolemia
+    text: "LDL 膽固醇偏高。這是目前治療最主要的目標，因為它和血管堵塞的關係最直接。"
+    src: [nhlbi-chol-d, nhi-lipid]
+  - name: 高三酸甘油酯血症
+    nameEn: Hypertriglyceridemia
+    text: "三酸甘油酯是血液裡的另一種脂肪，偏高也和冠狀動脈心臟病的風險有關。"
+    src: [nhlbi-chol-d]
+  - name: 家族性高膽固醇血症
+    nameEn: Familial hypercholesterolemia
+    text: "天生清除 LDL 的能力不足，從小就偏高，可能很年輕就心肌梗塞。本站另有專頁。"
+    src: [mlg-fh]
+causes:
+  - text: "飲食裡的飽和脂肪太多，例如肥肉和高脂乳製品，會讓 LDL 上升。活動量少、體重過重、吸菸和喝酒過量也有影響。"
+    src: [nhlbi-chol-c]
+  - text: "基因也很重要，家人之間的膽固醇常常差不多。所以體重正常、飲食清淡的人也可能偏高。"
+    src: [nhlbi-chol-c, nhlbi-chol]
+  - text: "有些疾病會連帶使血脂升高，例如糖尿病、慢性腎臟病、甲狀腺功能低下、多囊性卵巢症候群和睡眠呼吸中止症。"
+    src: [nhlbi-chol-c]
+  - text: "類固醇、部分抗心律不整藥、治療青春痘的維生素 A 酸類藥物和某些抗排斥藥，也可能讓血脂變差。"
+    src: [nhlbi-chol-c]
+signs:
+  - text: "通常沒有症狀，多半是健康檢查抽血才發現。長期沒有處理，第一次出現的問題可能就是心肌梗塞或中風。"
+    src: [nhlbi-chol-s, mohw-adult]
+  - text: "膽固醇非常高的人，可能在手肘、膝蓋、手部或腳踝附近出現黃色的脂肪突起，或在眼睛的角膜外圍看到一圈灰白色的環。這多半和家族遺傳有關。"
+    src: [nhlbi-chol-s]
+detection:
+  - text: "抽血檢查總膽固醇、LDL、HDL 和三酸甘油酯。總膽固醇減掉 HDL，得到的是「非 HDL 膽固醇」，也常用來判斷風險。"
+    src: [nhlbi-chol-d]
+  - text: "台灣的成人預防保健服務包含血脂檢查，從 2025 年起放寬到 30 歲：30～39 歲每 5 年一次、40～64 歲每 3 年一次、65 歲以上每年一次，免費。"
+    src: [mohw-adult]
+numbers:
+  - label: 台灣 18 歲以上高血脂盛行率
+    value: "31.6%"
+    asOf: "2025"
+    src: hpa-2026
+    basis: official
+    note: "2021～2025 年國民營養健康調查，經加權調整。"
+  - label: 台灣各年齡層高血脂盛行率
+    value: "14.2%、35.6%、50.1%"
+    asOf: "2025"
+    src: hpa-2026
+    basis: official
+    note: "依序是 18～39 歲、40～64 歲、65 歲以上；同一調查。"
+  - label: 健保對心血管極高風險病人訂的 LDL 目標
+    value: "低於 55 mg/dL"
+    asOf: "2026-09-01"
+    src: nhi-lipid
+    basis: official
+    note: "風險越低目標越寬，沒有任何心血管風險因子的人是低於 160 mg/dL。"
+care:
+  - when: 還沒有心血管疾病、風險不高
+    text: "先花幾個月調整生活習慣並處理其他風險因子，再抽血確認。還是沒達標才加藥。這也是健保對中、低風險的人規定的順序。"
+    src: [nhi-lipid]
+  - when: 高風險或已有心血管疾病
+    text: "生活習慣和藥物同時開始。先用 statin，或加上 ezetimibe。追蹤後還沒達標，再考慮 PCSK9 抗體、siRNA 等針劑，或 bempedoic acid。"
+    src: [nhi-lipid]
+  - when: 風險怎麼算
+    text: "健保的新規定把人分成低、中、高、非常高、極高風險。同樣的 LDL 數字，曾經心肌梗塞的人要壓得更低，因為再次發作的機會較大。"
+    src: [nhi-lipid]
+treatments:
+  - kind: lifestyle
+    title: 飲食、運動與戒菸
+    text: "減少肥肉和高脂乳製品，多吃蔬果和全穀，規律活動，戒菸並減少飲酒。體重過重的人，減掉 3%～5% 的體重，LDL 就可能下降。"
+    src: [nhlbi-chol-t]
+  - kind: drug
+    title: statin 類藥物
+    text: "減少肝臟製造膽固醇，是用得最多的一類。atorvastatin 的 ASCOT 試驗收 10,305 位有高血壓和其他風險因子、沒有心肌梗塞病史的人，追蹤中位數 3.3 年，用藥組冠心病死亡或心肌梗塞 1.9%，安慰劑組 3.0%。少數人會肌肉受損，血糖也可能略升。"
+    drugs: [atorvastatin]
+    src: [lipitor-label, nhlbi-chol-t]
+  - kind: drug
+    title: ezetimibe 與 bempedoic acid
+    text: "ezetimibe 減少腸道吸收膽固醇，常和 statin 併用。bempedoic acid 在肝臟擋住製造膽固醇的另一個步驟，台灣 2024 年核准，給 statin 用到最大耐受量仍未達標，或不能用 statin 的人，要留意尿酸上升。"
+    src: [nhlbi-chol-t, nexletol, tfda]
+  - kind: drug
+    title: PCSK9 抗體針劑
+    text: "PCSK9 會破壞肝臟回收 LDL 的受體，擋住它就能多清掉一些 LDL。VESALIUS-CV 試驗裡有 3,655 位糖尿病病人還沒有明顯動脈硬化，隨機分組後，evolocumab 組五年內冠心病死亡、心肌梗塞或缺血性中風是 5.0%，安慰劑組 7.1%。常見副作用是上呼吸道感染和注射部位不適。"
+    drugs: [evolocumab]
+    src: [vesalius, repatha-label]
+  - kind: drug
+    title: inclisiran（siRNA）
+    text: "用小片段 RNA 讓肝細胞少做 PCSK9，目的和抗體相同，常見副作用是注射部位反應和關節痛。台灣核准用於 12 歲以上的原發性高血脂症，不包括同合子型（兩份基因都異常）的家族性高膽固醇血症。"
+    drugs: [inclisiran]
+    src: [leqvio-label, tfda]
+taiwan:
+  - text: "健保從 2026 年 9 月起改用新的給付表，依心血管風險決定何時開始用藥、要降到多少，和九個醫學會訂的 2025 年共識一致。不過規定裡列出的一批藥品仍適用舊標準。"
+    src: [mohw-lipid, nhi-lipid]
+  - text: "evolocumab、alirocumab 和 2026 年 12 月新納入的 inclisiran，健保給付發生重大心血管事件一年內、用了口服藥 LDL 仍高於 100 mg/dL 的人，用藥前要審查。同合子型的家族性高膽固醇血症，只有 evolocumab 有給付。"
+    src: [nhi-pcsk9]
+research:
+  - title: 吃的 PCSK9 藥 enlicitide
+    stage: new
+    text: "美國 FDA 在 2026 年 7 月核准，是第一個口服的 PCSK9 藥，用於成人高膽固醇血症。三期試驗收 2,909 位有過心血管疾病或風險較高的人，24 週後 LDL 比安慰劑多降約 56 個百分點，副作用比例相近。能不能減少心肌梗塞，要等 14,550 人的試驗，預計 2029 年完成，台灣也有試驗點。台灣還沒有核准。"
+    src: [first-oral, fda-enlicitide, enlicitide, nct-coral, tfda]
+  - title: 降低脂蛋白（a）沒有減少發作
+    stage: phase3
+    text: "脂蛋白（a）有多高由遺傳決定，偏高的人心血管風險較高。pelacarsen 能把它降掉一大半，但 2026 年 11 月發表的 8,350 人試驗，中位數追蹤 4.7 年，心血管事件 12.3%，安慰劑 12.1%，沒有差別。檢驗數字變好，不一定代表發作會變少。"
+    src: [nhlbi-chol-d, pelacarsen]
+  - title: 改寫一次基因的療法 VERVE-102
+    stage: phase2
+    text: "用脂質奈米粒把鹼基編輯工具送進肝臟，永久關掉 PCSK9 基因。2026 年發表的一期試驗有 35 人，只打一次，最高劑量組 LDL 平均降 62%，有輸注反應和肝指數短暫上升。對照安慰劑的二期試驗已在 2026 年 9 月開始。長期安全性還不清楚。"
+    src: [verve, nct-verve2]
+genes:
+  - symbol: PCSK9
+    text: "控制肝臟表面 LDL 受體的數量。天生失去功能的人 LDL 較低，心血管疾病也較少，新藥想模仿的就是這個效果。"
+    src: [verve, repatha-label]
+  - symbol: LDLR
+    text: "做出 LDL 受體，把 LDL 從血液裡撈走。受體壞掉是家族性高膽固醇血症最常見的原因。"
+    src: [mlg-fh]
+  - symbol: APOB
+    text: "LDL 表面的蛋白質，讓受體認得它。有些變化會讓受體抓不住 LDL。"
+    src: [mlg-apob]
+trials: { cond: "Hypercholesterolemia" }
+companies: [novartis, amgen, merck-msd, sanofi, regeneron, eli-lilly]
+related: [familial-hypercholesterolemia, coronary-artery-disease, stroke, hypertension, type-2-diabetes, metabolic-syndrome]
+glossary: [sirna, gene-editing, placebo, surrogate-endpoint, relative-absolute-risk]
+plates: [artery-plaque]
+sources:
+  - key: nhlbi-chol
+    title: "Blood Cholesterol: What Is Blood Cholesterol?"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/blood-cholesterol"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-chol-d
+    title: "Blood Cholesterol: Diagnosis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/blood-cholesterol/diagnosis"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhi-lipid
+    title: "藥品給付規定 2.6.1 降血脂藥物給付規定表（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/2.6.1"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: mlg-fh
+    title: "Familial hypercholesterolemia: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/familial-hypercholesterolemia/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-chol-c
+    title: "Blood Cholesterol: Causes and Risk Factors"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/blood-cholesterol/causes"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-chol-s
+    title: "Blood Cholesterol: Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/blood-cholesterol/symptoms"
+    type: government
+    lang: en
+    published: "2024-04-18"
+    accessed: "2026-12-25"
+  - key: mohw-adult
+    title: "成人預防保健服務下修至30歲 逾30萬青年受惠"
+    publisher: "衛生福利部"
+    url: "https://www.mohw.gov.tw/cp-16-84856-1.html"
+    type: government
+    lang: zh-TW
+    published: "2025-12-18"
+    accessed: "2026-12-25"
+  - key: hpa-2026
+    title: "115 年健康促進統計年報"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=268&pid=20536"
+    type: government
+    lang: zh-TW
+    published: "2026-12-01"
+    accessed: "2026-12-25"
+    note: "見報告第 2 頁圖 3，資料來自 2021～2025 年國民營養健康調查。"
+  - key: nhlbi-chol-t
+    title: "Blood Cholesterol: Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: lipitor-label
+    title: "openFDA：Lipitor 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LIPITOR%22&limit=1"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: nexletol
+    title: "openFDA：Nexletol（bempedoic acid）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?limit=1&search=openfda.brand_name:NEXLETOL"
+    type: regulator
+    lang: en
+    published: "2026-06-25"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症。"
+  - key: vesalius
+    title: "Evolocumab to Reduce First Major Cardiovascular Events in Patients Without Known Significant Atherosclerosis and With Diabetes: Results From the VESALIUS-CV Trial"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41903215/"
+    type: paper
+    lang: en
+    published: "2026-04-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: repatha-label
+    title: "openFDA：Repatha（evolocumab）美國仿單（2026 年 10 月版）"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?limit=1&search=openfda.brand_name:REPATHA"
+    type: regulator
+    lang: en
+    published: "2026-10-12"
+    accessed: "2026-12-25"
+  - key: leqvio-label
+    title: "openFDA：Leqvio（inclisiran）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?limit=1&search=openfda.brand_name:LEQVIO"
+    type: regulator
+    lang: en
+    published: "2026-08-19"
+    accessed: "2026-12-25"
+  - key: mohw-lipid
+    title: "健保精進藥品給付 提升慢性病及罕見疾病治療照護"
+    publisher: "衛生福利部"
+    url: "https://www.mohw.gov.tw/cp-16-87716-1.html"
+    type: government
+    lang: zh-TW
+    published: "2026-08-31"
+    accessed: "2026-12-25"
+  - key: nhi-pcsk9
+    title: "藥品給付規定 2.6.4 PCSK9 血脂調節劑（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/2.6.4"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: first-oral
+    title: "Enlicitide: The first oral PCSK9 inhibitor approved for treatment of hypercholesterolemia"
+    publisher: "Drug Discoveries & Therapeutics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42604807/"
+    type: paper
+    lang: en
+    published: "2026-08-14"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: fda-enlicitide
+    title: "openFDA：Lipfendra（enlicitide）核准紀錄與仿單（NDA220848）"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?limit=1&search=openfda.brand_name:LIPFENDRA"
+    type: regulator
+    lang: en
+    published: "2026-07-15"
+    accessed: "2026-12-25"
+    note: "核准日期見 https://api.fda.gov/drug/drugsfda.json?search=application_number:NDA220848 。"
+  - key: enlicitide
+    title: "A Placebo-Controlled Trial of the Oral PCSK9 Inhibitor Enlicitide"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41879224/"
+    type: paper
+    lang: en
+    published: "2026-02-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-coral
+    title: "Enlicitide Decanoate (MK-0616 Oral PCSK9 Inhibitor) Cardiovascular Outcomes Study (CORALreef Outcomes)（NCT06008756）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06008756"
+    type: registry
+    lang: en
+    published: "2026-04-23"
+    accessed: "2026-12-25"
+  - key: pelacarsen
+    title: "Pelacarsen and Cardiovascular Outcomes in Patients with High Lipoprotein(a)"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43001734/"
+    type: paper
+    lang: en
+    published: "2026-11-07"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: verve
+    title: "In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42187087/"
+    type: paper
+    lang: en
+    published: "2026-05-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-verve2
+    title: "A Study of VERVE-102 (LY4636581) in Adults With or at High Risk for Cardiovascular Disease（NCT07839936）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07839936"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlg-apob
+    title: "APOB gene: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/gene/apob/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: disease-writer-2, checkedBy: disease-checker-a, checkedOn: "2026-12-25", notes: "逐條對過來源；改正 VESALIUS-CV 人數寫法、evolocumab 健保給付範圍、黃色瘤部位，補上試驗與許可證的病人條件" }

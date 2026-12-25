@@ -1,0 +1,211 @@
+kind: disease
+nameZh: 主動脈瘤與主動脈剝離
+nameEn: Aortic aneurysm and aortic dissection
+aliases: [腹主動脈瘤, 胸主動脈瘤]
+group: heart-vessel
+depth: short
+codes:
+  icd10: [I71]
+spot: m-full-vessels
+picture: vessels
+oneLiner: 最粗的動脈撐大成瘤，或血管壁突然撕裂
+summary: 主動脈是全身最粗的動脈。血管壁變弱而慢慢鼓起來，叫主動脈瘤，多半沒有感覺。內層突然撕裂、血液灌進夾層，就是主動脈剝離，會劇烈胸背痛，隨時有生命危險。小的動脈瘤以戒菸、控制血壓和追蹤為主；太大或已經撕裂，就要手術或放支架。
+mechanism:
+  text: 主動脈壁變弱後，血壓會把它撐成鼓包，變大後可能破裂。剝離則是內層裂開一道口，血液鑽進血管壁裡往前撕，可能壓住通往其他器官的分支，造成缺血。
+  src: [nhlbi-aa, nhlbi-aa-causes, mlp-ad]
+types:
+  - name: 腹主動脈瘤
+    nameEn: Abdominal aortic aneurysm
+    text: 最常見，位在肚子裡。腹部這一段的直徑達 3 公分就算，多半發生在 65 歲以後，和抽菸關係很大。
+    src: [nhlbi-aa, nhlbi-aa-dx, nhlbi-aa-causes]
+  - name: 主動脈剝離
+    nameEn: Aortic dissection
+    text: 裂在靠近心臟的升主動脈，要緊急開刀；只裂在下行段的，可能先用藥控制，或以手術、支架處理。
+    src: [mlp-ad]
+causes:
+  - text: 抽菸是腹主動脈瘤的主要風險，還會讓瘤長得更快、更容易破。胸主動脈瘤最重要的風險是高血壓。
+    src: [nhlbi-aa-causes]
+  - text: 估計至少兩成的胸主動脈瘤與剝離是家族遺傳。馬凡氏症候群、天生只有兩片瓣葉的主動脈瓣，也會提高風險。
+    src: [ghr-ftaad, ghr-marfan, nhlbi-aa-causes]
+signs:
+  - text: 主動脈瘤多半沒有症狀，有時肚子會有跳動感，或因為壓到旁邊的組織而背痛、聲音沙啞。
+    src: [nhlbi-aa-sym]
+  - text: 剝離或破裂時，胸、背或腹部會突然劇痛，像被撕開一樣，可能冒冷汗、昏倒。這是要立刻送急診的急症。
+    src: [mlp-ad, nhlbi-aa-sym]
+detection:
+  - text: 腹主動脈瘤用超音波就能量大小並追蹤。胸主動脈要靠心臟超音波、電腦斷層或磁振造影。
+    src: [nhlbi-aa-dx]
+  - text: 懷疑剝離時，可以做顯影劑電腦斷層、磁振造影或經食道超音波。它的表現很像心肌梗塞，所以也要抽血確認。
+    src: [mlp-ad]
+numbers:
+  - label: 台灣主動脈剝離的發生率
+    value: 每年每十萬人，男性 12.69 人、女性 5.34 人
+    asOf: '2018'
+    src: ad-tw
+    note: 健保資料，2005 到 2018 年。30 天死亡率男性 14.1%、女性 18.1%
+    basis: study
+  - label: 台灣腹主動脈瘤手術改用支架的比例
+    value: 從 28% 升到 96%
+    asOf: '2018'
+    src: aaa-tw
+    note: 健保資料，2007 到 2018 年
+    basis: study
+care:
+  - when: 還小、沒有症狀
+    text: 重點是戒菸、控制血壓和膽固醇，並定期量大小。研究顯示適度活動不會增加破裂風險，醫師可能會請病人避免舉很重的東西。
+    src: [nhlbi-aa-treat]
+  - when: 太大、長太快或剝離
+    text: 用人工血管取代或撐住受損的那一段。升主動脈剝離要緊急手術。
+    src: [nhlbi-aa-treat, mlp-ad]
+treatments:
+  - kind: drug
+    title: 控制血壓的藥
+    text: 用乙型阻斷劑、ACEI 或 ARB。剝離時會用靜脈注射的藥降血壓。
+    src: [nhlbi-aa-treat, mlp-ad]
+  - kind: surgery
+    title: 開放式手術
+    text: 切掉動脈瘤，縫上人工血管，恢復期約一個月。台灣健保資料裡，開刀的腹主動脈瘤病人長期存活比放支架的好，但這不是隨機比較。
+    src: [nhlbi-aa-treat, aaa-tw]
+  - kind: device
+    title: 血管內支架
+    text: 從鼠蹊的動脈送進包著布料的支架，讓血液不再灌進瘤裡。傷口小、恢復快。
+    src: [nhlbi-aa-treat, aaa-tw]
+research:
+  - title: 沒有併發症的剝離要不要先放支架
+    stage: phase3
+    text: 下行主動脈剝離沒有併發症時，可以只用藥控制。美國 IMPROVE-AD（預計 1,100 人）和北歐 SUNDAY（預計 554 人）正在比較，早點加做支架會不會更好。兩項都還在收人，主要資料預計在 2027 年底和 2030 年收齊。
+    src: [nct-improve-ad, nct-sunday]
+  - title: 用 metformin 讓動脈瘤長慢一點
+    stage: phase2
+    text: 2026 年一項分析整理 13 項研究、150,630 人，用 metformin 的人動脈瘤每年少長 0.65 公釐。但多數是觀察性研究，不能證明是藥的功勞。美國的 LIMIT 二期試驗正在沒有糖尿病的病人身上和安慰劑比較。這個用途還在試驗中。
+    src: [dm-aaa-meta, nct-limit]
+genes:
+  - symbol: FBN1
+    text: 做出結締組織的支架蛋白，突變會造成馬凡氏症候群，主動脈容易撐大和撕裂。
+    src: [ghr-marfan]
+  - symbol: ACTA2
+    text: 家族性胸主動脈瘤與剝離最常見的已知原因，占 14% 到 20%。它影響血管壁肌肉的收縮。
+    src: [ghr-ftaad]
+trials:
+  cond: AREA[Condition](aortic AND (aneurysm OR dissection))
+companies: [medtronic]
+related: [hypertension, coronary-artery-disease, peripheral-artery-disease, brain-aneurysm]
+glossary: [ct-mri]
+sources:
+  - key: nhlbi-aa
+    title: "What Is Aortic Aneurysm?"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/aortic-aneurysm"
+    type: government
+    lang: en
+    published: '2022-03-24'
+    accessed: '2026-12-25'
+  - key: nhlbi-aa-causes
+    title: "Aortic Aneurysm - Causes and Risk Factors"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/aortic-aneurysm/causes"
+    type: government
+    lang: en
+    published: '2022-03-24'
+    accessed: '2026-12-25'
+  - key: mlp-ad
+    title: "Aortic dissection"
+    publisher: "MedlinePlus 醫學百科"
+    url: "https://medlineplus.gov/ency/article/000181.htm"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nhlbi-aa-dx
+    title: "Aortic Aneurysm - Diagnosis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/aortic-aneurysm/diagnosis"
+    type: government
+    lang: en
+    published: '2022-03-24'
+    accessed: '2026-12-25'
+  - key: ghr-ftaad
+    title: "Familial thoracic aortic aneurysm and dissection"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/condition/familial-thoracic-aortic-aneurysm-and-dissection/"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: ghr-marfan
+    title: "Marfan syndrome"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/condition/marfan-syndrome/"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nhlbi-aa-sym
+    title: "Aortic Aneurysm - Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/aortic-aneurysm/symptoms"
+    type: government
+    lang: en
+    published: '2022-03-24'
+    accessed: '2026-12-25'
+  - key: ad-tw
+    title: "Sex Differences in Temporal Trends and Risk Factors of Aortic Dissection in Taiwan"
+    publisher: "Journal of the American Heart Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36846990/"
+    type: paper
+    lang: en
+    published: '2023-02-27'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: aaa-tw
+    title: "Influence of endovascular surgery on abdominal aortic aneurysm management strategies from a national health insurance database survey"
+    publisher: "Journal of the Chinese Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39169450/"
+    type: paper
+    lang: en
+    published: '2024-08-22'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: nhlbi-aa-treat
+    title: "Aortic Aneurysm - Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/aortic-aneurysm/treatment"
+    type: government
+    lang: en
+    published: '2022-03-24'
+    accessed: '2026-12-25'
+  - key: nct-improve-ad
+    title: "IMPROVE-AD（NCT06087029）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06087029"
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nct-sunday
+    title: "SUNDAY：Scandinavian Trial of Uncomplicated Aortic Dissection Therapy（NCT05215587）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05215587"
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: dm-aaa-meta
+    title: "Associations of antidiabetic medications with abdominal aortic aneurysm growth and clinical outcomes: A systematic review and meta-analysis"
+    publisher: "Journal of vascular surgery"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41967728/"
+    type: paper
+    lang: en
+    published: '2026-04-11'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: nct-limit
+    title: "Limiting AAA With Metformin（NCT04500756）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT04500756"
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-1
+  checkedBy: disease-checker-a
+  checkedOn: "2026-12-25"
+  notes: "逐條對過來源；遺傳比例改為至少兩成、補上剝離的檢查與處理、寫明兩項支架試驗和 LIMIT 仍在收案"

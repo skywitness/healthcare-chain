@@ -1,0 +1,160 @@
+symbol: LPA
+nameEn: "lipoprotein(a)"
+nameZh: "載脂蛋白(a) 基因"
+aliases: ["Lp(a)", "apolipoprotein(a)", "LP"]
+hgnc: "HGNC:6667"
+location: 6q25.3-q26
+product: "載脂蛋白(a)，扣在 LDL 上變成脂蛋白(a)"
+aminoAcids: 2040
+group: metabolism
+oneLiner: "天生決定脂蛋白(a) 高低的基因"
+does:
+  text: "肝臟用 LPA 做出載脂蛋白(a)，再把它扣在一顆類似 LDL 的顆粒上，合起來叫脂蛋白(a)，簡寫 Lp(a)。這個蛋白質裡有一種叫 kringle 的環狀結構，一個接一個重複，每個人重複的次數不同，從兩次到四十幾次都有，所以蛋白質的長度也因人而異，資料庫裡的標準長度只是其中一種。"
+  src: [lpa-biology, ncbi-lpa]
+changes:
+  text: "重複次數越少，蛋白質越小，肝臟做得越快，血液裡的 Lp(a) 就越高。高低主要由遺傳決定，發炎或荷爾蒙只會造成暫時的波動。估計全球有多達兩成的人偏高。它會把氧化的脂質帶進血管壁和心臟瓣膜，也會干擾身體溶解血塊。偏高代表風險增加，不等於一定會發病。"
+  src: [lpa-biology]
+conditions:
+  - condition: coronary-artery-disease
+    name: 冠狀動脈心臟病
+    text: "Lp(a) 天生越高，心肌梗塞的風險越大。2025 年的遺傳分析比較東亞人和歐洲人，兩邊的關係幾乎一樣。"
+    src: [lpa-eastasia]
+  - condition: aortic-stenosis
+    name: 主動脈瓣狹窄
+    text: "Lp(a) 會把氧化脂質送到瓣膜的細胞，引發一連串反應，讓瓣膜像骨頭一樣慢慢鈣化變硬。"
+    src: [lpa-biology]
+  - condition: stroke
+    name: 缺血性中風
+    text: "和大動脈硬化造成的中風關係最明顯，和心臟血塊造成的關係較弱，和小血管阻塞型、腦出血則看不出關聯。整體來說，影響比心肌梗塞小。"
+    src: [lpa-eastasia]
+medicines:
+  - name: pelacarsen
+    text: "第一個走完大型試驗的 Lp(a) 藥，結果讓人失望。8,322 位心血管疾病病人，一年後 Lp(a) 中位數從 236 降到約 64 nmol/L，但追蹤中位數 4.7 年，心血管事件是 12.3%，安慰劑組 12.1%，沒有差別；嚴重不良事件則沒有比安慰劑組多。結果在 2026 年 11 月發表。"
+    src: [horizon]
+  - name: olpasiran
+    text: "用小干擾 RNA 讓肝臟少做載脂蛋白(a)。能不能減少發作，要看 7,297 位已有心血管疾病的人參加的三期試驗，對照組用安慰劑，台灣有試驗點，預計 2028 年完成主要評估。"
+    src: [lpa-kronenberg, ct-ocean]
+  - name: lepodisiran
+    text: "同樣是小干擾 RNA。三期試驗約 17,300 人，除了已有心血管疾病的人，也包括還沒發作過的高風險者。台灣有試驗點，預計 2029 年完成主要評估。"
+    src: [lpa-kronenberg, ct-acclaim]
+  - name: muvalaplin
+    text: "吃的藥，讓載脂蛋白(a) 扣不上 LDL。三期試驗 2025 年 9 月開始，預計收 10,450 人，台灣也有試驗點。以上四種藥在台灣都沒有許可證。"
+    src: [ct-move, lpa-kronenberg, tfda]
+testing:
+  text: "抽血測 Lp(a) 就好，不必驗基因。因為高低大致由遺傳決定，2026 年的專家回顧主張每個人一生至少測一次，免得低估了心血管風險。測到偏高時，現在能做的是把血壓、LDL、抽菸這些可以改變的風險管得更嚴，專門的藥還在試驗。"
+  src: [lpa-kronenberg]
+taiwan:
+  text: "長庚醫院 51,934 人的資料裡，Lp(a) 中位數是 9.6 mg/dL。原本沒有心血管疾病的人，如果達到 30 mg/dL，後來發生心肌梗塞、中風等事件的風險，比沒達到的人高約 24%；原本就有病的人則高約 36%。研究者因此認為，30 mg/dL 這條線在台灣也適用。這是回顧醫院病歷的研究，不能直接當成全民的分布。"
+  src: [tw-cgmh]
+story:
+  text: "1963 年，遺傳學家貝格（Kåre Berg）發現有些人的 LDL 上多了一種抗原，而且會在家族裡遺傳。1974 年他又報告，冠心病病人比較常偏高。1987 年基因的序列讀出來，長得很像負責溶解血塊的纖溶酶原。又過了將近四十年，2026 年一場大型試驗公布結果：藥把 Lp(a) 降下來了，發作卻沒有變少。換成別的藥、降得更多會不會不一樣，要看還在進行的幾項試驗。"
+  src: [lpa-berg, mclean1987, horizon]
+sources:
+  - key: lpa-biology
+    title: "The biology of lipoprotein(a): From genetics to molecular mechanisms"
+    publisher: "European Journal of Clinical Investigation"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41042035/"
+    type: paper
+    lang: en
+    published: "2025-10-03"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ncbi-lpa
+    title: "LPA（Gene ID 4018）基因摘要"
+    publisher: "美國國家生物技術資訊中心（NCBI Gene）"
+    url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4018&retmode=json"
+    type: government
+    lang: en
+    published: "2009-12"
+    accessed: "2026-12-25"
+    note: "從 NCBI 官方 API 讀取 RefSeq 摘要。"
+  - key: lpa-eastasia
+    title: "Causal Relevance of Lp(a) for Coronary Heart Disease and Stroke Types in East Asian and European Ancestry Populations: A Mendelian Randomization Study"
+    publisher: "Circulation"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40297899/"
+    type: paper
+    lang: en
+    published: "2025-04-29"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: horizon
+    title: "Pelacarsen and Cardiovascular Outcomes in Patients with High Lipoprotein(a)（Lp(a)HORIZON）"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43001734/"
+    type: paper
+    lang: en
+    published: "2026-11-07"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: lpa-kronenberg
+    title: "Lipoprotein(a) unmasked: From genetic drivers to therapeutic interventions"
+    publisher: "Journal of Internal Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43206377/"
+    type: paper
+    lang: en
+    published: "2026-12-17"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ct-ocean
+    title: "OCEAN(a) Outcomes Trial：Olpasiran（NCT05581303）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05581303"
+    type: registry
+    lang: en
+    published: "2026-10-27"
+    accessed: "2026-12-25"
+  - key: ct-acclaim
+    title: "Lepodisiran on the Reduction of Major Adverse Cardiovascular Events（NCT06292013）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06292013"
+    type: registry
+    lang: en
+    published: "2026-12-08"
+    accessed: "2026-12-25"
+  - key: ct-move
+    title: "MOVE-Lp(a)：Muvalaplin on Major Cardiovascular Events（NCT07157774）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07157774"
+    type: registry
+    lang: en
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到有效的一筆。"
+  - key: tw-cgmh
+    title: "Clinical Significance of Elevated Lipoprotein(a) in Primary and Secondary Prevention: A Multi-institutional Study"
+    publisher: "European Journal of Preventive Cardiology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41123420/"
+    type: paper
+    lang: en
+    published: "2025-10-22"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: lpa-berg
+    title: "Interaction between the number of KIV2 repeats and the cholesterol content of an Lp(a) particle: What to do with these novel data?"
+    publisher: "Journal of Lipid Research"
+    url: "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13499401/fullTextXML"
+    type: paper
+    lang: en
+    published: "2026-07-23"
+    accessed: "2026-12-25"
+    note: "從 Europe PMC 讀取全文。"
+  - key: mclean1987
+    title: "cDNA sequence of human apolipoprotein(a) is homologous to plasminogen"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/3670400/"
+    type: paper
+    lang: en
+    published: "1987-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-15, checkedBy: gene-checker-f, checkedOn: "2026-12-25", notes: "逐句比對摘要、全文、試驗登記（含台灣試驗點）與許可證檔；刪掉來源沒有的國籍與失敗原因推測，pelacarsen 補上嚴重不良事件。" }

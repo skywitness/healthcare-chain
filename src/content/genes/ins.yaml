@@ -1,0 +1,156 @@
+symbol: INS
+nameEn: "insulin"
+nameZh: "胰島素基因"
+aliases: ["IDDM2"]
+hgnc: "HGNC:6081"
+location: 11p15.5
+product: "胰島素，叫細胞收下血糖的荷爾蒙"
+aminoAcids: 110
+group: metabolism
+oneLiner: "做出胰島素，讓血液裡的糖進到細胞"
+does:
+  text: "胰臟的 β 細胞讀這個基因，先做出一條長鏈，再剪成 A、B 兩段，用雙硫鍵扣在一起，才是能用的胰島素。它讓葡萄糖從血液進到細胞，變成能量。製造過程中剪下的 C 胜肽也會進到血液裡，驗它就知道身體還做不做得出胰島素。"
+  src: [ml-ins, zimislecel]
+changes:
+  text: "不同的變化，後果差很多。有些讓胰島素折錯形狀，卡在細胞裡把 β 細胞拖垮，一份就會發病；有些是根本做不出能用的胰島素，兩份都壞才發病。基因附近還有一段長短不一的重複序列，某些版本會讓胸腺多做一點胰島素，可能幫免疫系統提早認得它，第 1 型糖尿病的風險因此較低。"
+  src: [stoy2021, pugliese1997]
+conditions:
+  - name: 永久性新生兒糖尿病
+    text: "出生六個月內就發病，約 20% 到 25% 由 INS 的變化造成。同樣的病如果是 KCNJ11 或 ABCC8 基因引起，有口服藥可以治療；INS 引起的則要用胰島素。"
+    src: [ml-ins, gr-pndm]
+  - name: 年輕型糖尿病第 10 型（MODY10）
+    text: "少見的顯性遺傳糖尿病。前胰島素折疊出錯，β 細胞慢慢受損。現在用口服降血糖藥或胰島素控制，修正基因的方法還在動物和細胞實驗階段。"
+    src: [mody10]
+  - condition: type-1-diabetes
+    name: 第 1 型糖尿病
+    text: "免疫系統攻擊 β 細胞造成。胰島素本身就是被攻擊的目標之一，INS 旁邊那段重複序列的版本，會影響發病風險的高低。"
+    src: [pugliese1997]
+medicines:
+  - name: 人類胰島素（Humulin 等）
+    text: "把人類的胰島素基因放進細菌，讓細菌大量製造。1982 年 10 月美國核准，是第一個用基因重組技術做出來的藥品；在那之前，胰島素只能從牛和豬的胰臟提煉。台灣有許可證。"
+    src: [fda-insulin100, tfda]
+  - drug: insulin-glargine
+    name: "甘精胰島素（glargine，蘭德仕等）"
+    text: "把人類胰島素稍微改造，讓它作用得更久，屬於長效型，也不必再靠動物的胰臟。美國 2000 年核准，台灣也核准用於糖尿病。"
+    src: [fda-insulin100, tfda]
+  - drug: insulin-icodec
+    name: "icodec（週胰保，Awiqli）"
+    text: "作用能維持約一週的基礎胰島素。582 位第 1 型病人的試驗，26 週內嚴重低血糖 47 次，對照的每日一次 degludec 組 17 次；26 週時兩組血糖控制差不多。台灣 2025 年核准用於成人糖尿病。"
+    src: [ct-onwards6, tfda]
+  - name: zimislecel（幹細胞養成的胰島）
+    text: "12 位第 1 型病人接受完整劑量，一年後 10 人不必再打胰島素。沒有對照組，要長期用抗排斥藥；全部 14 人中 2 人死亡，死因是感染和原有的失智惡化。還在試驗中，台灣未核准。"
+    src: [zimislecel, tfda]
+testing:
+  text: "六個月大以前就發病、而且一直不好的糖尿病，專家建議做基因檢測，因為是哪個基因會決定用什麼藥。KCNJ11 和 ABCC8 型有口服藥，INS 型則用胰島素。只要一份就發病的類型，多半是孩子身上新發生的，爸媽都沒有；知道是哪一種，才能算出下一胎的機會。"
+  src: [gr-pndm]
+taiwan:
+  text: "永久性新生兒糖尿病在台灣很少，罕見疾病統計到 2026 年 10 月累計只有 2 人。2018 年一項研究收了 110 位五歲前發病的台灣兒童，替其中 28 位驗不到自體抗體的孩子定序，沒有人是 INS 的變化，只有 1 人的變化落在另一個基因 KCNJ11。"
+  src: [hpa-rare, tw-ins2018]
+story:
+  text: "胰島素創下好幾個第一。桑格（Frederick Sanger）從 1940 年代開始拆解它，讀出兩條鏈的胺基酸順序，1955 年再弄清楚兩條鏈怎麼相連，1958 年得到諾貝爾獎。1970 年代，美國的牛、豬胰臟供應越來越少，大家擔心缺藥。1978 年，希望城醫學中心和 Genentech 把人類胰島素的兩段指令放進細菌，細菌真的做了出來，四年後成為第一個基因重組藥品。"
+  src: [sanger-nobel, fda-insulin100]
+molecule: insulin
+sources:
+  - key: ml-ins
+    title: "INS gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/ins/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: zimislecel
+    title: "Stem Cell-Derived, Fully Differentiated Islets for Type 1 Diabetes"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40544428/"
+    type: paper
+    lang: en
+    published: "2025-06-20"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: stoy2021
+    title: "In celebration of a century with insulin: Update of insulin gene mutations in diabetes"
+    publisher: "Molecular Metabolism"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34174481/"
+    type: paper
+    lang: en
+    published: "2021-06-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: pugliese1997
+    title: "The insulin gene is transcribed in the human thymus and transcription levels correlated with allelic variation at the INS VNTR-IDDM2 susceptibility locus for type 1 diabetes"
+    publisher: "Nature Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/9054945/"
+    type: paper
+    lang: en
+    published: "1997-03"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: gr-pndm
+    title: "Permanent Neonatal Diabetes Mellitus（GeneReviews）"
+    publisher: "華盛頓大學 GeneReviews，美國國家醫學圖書館收錄"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20301620/"
+    type: paper
+    lang: en
+    published: "2025-09-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 上的章節摘要；日期是章節最近的更新日。"
+  - key: mody10
+    title: "Maturity-Onset Diabetes of the Young 10 (MODY10): A Comprehensive Review of Genetics, Clinical Features, and Therapeutic Advances"
+    publisher: "International Journal of Molecular Sciences"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40869431/"
+    type: paper
+    lang: en
+    published: "2025-08-21"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: fda-insulin100
+    title: "100 Years of Insulin"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/about-fda/fda-history-exhibits/100-years-insulin"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到有效的一筆。"
+  - key: ct-onwards6
+    title: "ONWARDS 6（NCT04848480）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT04848480"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: hpa-rare
+    title: "115 年 10 月罕見疾病通報個案統計表"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531"
+    type: government
+    lang: zh-TW
+    published: "2026-11-26"
+    accessed: "2026-12-25"
+    note: "個案數累計到 2026 年 10 月 31 日，死亡數累計到 2026 年 6 月 30 日。"
+  - key: tw-ins2018
+    title: "Mutation screening of INS and KCNJ11 genes in Taiwanese children with type 1B diabetic onset before the age of 5 years"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29361385/"
+    type: paper
+    lang: en
+    published: "2018-02-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: sanger-nobel
+    title: "Frederick Sanger: Facts"
+    publisher: "諾貝爾獎官網"
+    url: "https://www.nobelprize.org/prizes/chemistry/1958/sanger/facts/"
+    type: other
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-15, checkedBy: gene-checker-f, checkedOn: "2026-12-25", notes: "逐句比對 MedlinePlus、FDA 百年展頁、摘要、試驗登記結果、國健署統計表與許可證檔；胰臟供應減少改寫為美國的情形，血糖結果補上時間點。" }

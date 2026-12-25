@@ -1,0 +1,216 @@
+kind: disease
+nameZh: 周邊動脈疾病
+nameEn: Peripheral artery disease
+aliases: [周邊動脈阻塞, 下肢動脈阻塞, 間歇性跛行, PAD]
+group: heart-vessel
+depth: short
+codes:
+  icd10: [I70.2, I73.9]
+spot: m-full-vessels
+picture: vessels
+oneLiner: 腿部動脈變窄，走路會痛，嚴重時傷口不癒合
+summary: 腿部的動脈和心臟的冠狀動脈一樣，會堆積斑塊而變窄。典型表現是走一段路小腿就痛，休息就好。有些人沒感覺，但心肌梗塞和中風的風險同樣偏高。嚴重時傷口長不好，甚至要截肢。治療靠戒菸、走路訓練和藥物，不夠再打通血管。
+mechanism:
+  text: 脂肪、膽固醇和鈣在腿部動脈壁上堆成斑塊，血流變少，走路時供應不上就會痛。堵得更嚴重時，連休息都痛，傷口也長不好。
+  src: [nhlbi-pad-causes, nhlbi-pad-sym]
+causes:
+  - text: 抽菸是最主要的風險因素。糖尿病、高血壓、高膽固醇、慢性腎臟病和年紀增加也會提高風險。
+    src: [nhlbi-pad-treat, nhlbi-pad-causes]
+signs:
+  - text: 走路或爬樓梯時小腿、大腿或臀部痠痛，休息就緩解，叫間歇性跛行。大約四分之一的人有這種典型症狀，五分之一完全沒有。
+    src: [nhlbi-pad-sym]
+  - text: 嚴重時休息也痛，腳變冷、變白或發紫，腳趾或腳上的傷口久不癒合。
+    src: [nhlbi-pad-sym]
+detection:
+  - text: 先做踝肱指數，也就是比較腳踝和手臂的血壓。低於 0.90 就可能有病，低於 0.40 代表很嚴重。
+    src: [nhlbi-pad-dx]
+numbers:
+  - label: 台灣第二型糖尿病人有周邊動脈疾病的比例
+    value: 10.0%
+    asOf: '2003'
+    src: pad-tw-dm
+    note: 單一教學醫院門診 610 人，用踝肱指數低於 0.9 判定。資料較舊
+    basis: study
+  - label: 台灣病人住院時有驗低密度膽固醇的比例
+    value: 39.2%
+    asOf: '2023'
+    src: ascvd-tw
+    note: 健保資料，2017 到 2023 年。同一研究裡中風病人是 80.2%，周邊動脈疾病最低
+    basis: study
+care:
+  - when: 走路會痛
+    text: 戒菸、在指導下做走路訓練，加上降膽固醇藥和抗血小板藥。訓練能改善走路能力，藥物則減少心臟病和中風。
+    src: [nhlbi-pad-treat]
+  - when: 休息也痛或傷口不癒合
+    text: 這個階段有截肢的風險。生活調整和藥物不夠時，會用導管打通血管或做繞道手術，把血流救回來。
+    src: [nhlbi-pad-treat, nhlbi-pad-sym]
+treatments:
+  - kind: drug
+    title: 抗血小板與抗凝血藥
+    text: aspirin 或 clopidogrel 預防血塊。VOYAGER PAD 試驗有 6,564 名打通過血管的人，aspirin 再加低劑量 rivaroxaban 的一組，3 年內急性肢體缺血、大截肢、心肌梗塞、缺血性中風或心血管死亡的比例為 17.3%，只用 aspirin 的為 19.9%，但嚴重出血較多（5.94% 對 4.06%）。
+    src: [nhlbi-pad-treat, voyager]
+  - kind: drug
+    title: cilostazol
+    text: 抗血小板藥的一種，可以減輕症狀、讓人走得比較遠。可能頭痛、腹瀉、心悸。
+    src: [nhlbi-pad-treat, tfda]
+  - kind: device
+    title: 打通或繞過血管
+    text: 用氣球撐開狹窄處，必要時放支架，或做繞道手術。SirPAD 試驗有 1,252 人，用塗了 sirolimus 的氣球，1 年內非計畫的大截肢，或因嚴重缺血要再打通血管的比例為 8.8%，普通氣球為 15.0%；死亡率差不多。
+    src: [nhlbi-pad-treat, sirpad]
+taiwan:
+  - text: 健保給付低劑量 rivaroxaban 併用 aspirin，限有症狀而且高風險的病人，例如接受過繞道手術或氣球擴張、曾因此截肢或有壞疽，或有間歇性跛行而且檢查證實狹窄超過 50%。cilostazol 用在這個病時，限休息時不痛、組織沒有壞死的間歇性跛行，屬第二線治療。
+    src: [nhi-riva, nhi-cilostazol]
+research:
+  - title: semaglutide 讓人走得更遠
+    stage: new
+    text: STRIDE 試驗有 792 名同時有第二型糖尿病和間歇性跛行的人。用 semaglutide 一年後，最遠步行距離的中位數增加 21%，安慰劑組增加 8%，嚴重副作用以腸胃問題較多。台灣已核准這個用途，限第二型糖尿病合併周邊動脈疾病的成人。沒有糖尿病的人是否有效還不知道。另一種糖尿病藥 metformin 在 202 名沒有糖尿病的病人身上試過，沒有讓人走得更遠。
+    src: [stride, permet, tfda]
+  - title: 膝蓋以下的可吸收支架
+    stage: phase3
+    text: 膝蓋以下的動脈用氣球撐開後，常常又塞住。LIFE-BTK 試驗有 261 名嚴重缺血的病人，用會被身體吸收的帶藥支架，2 年後再狹窄的比例為 28.5%，只用氣球的為 48.2%；保住腿的比例差不多（94.7% 對 97.3%）。美國在 2024 年 4 月核准。
+    src: [life-btk, fda-esprit]
+trials:
+  cond: AREA[Condition]("peripheral artery disease" OR "peripheral arterial disease" OR "limb ischemia" OR claudication)
+companies: [abbott, bayer, novo-nordisk]
+related: [coronary-artery-disease, stroke, type-2-diabetes, hyperlipidemia, hypertension, chronic-kidney-disease]
+glossary: [placebo, control-group]
+plates: [artery-plaque]
+sources:
+  - key: nhlbi-pad-causes
+    title: "Peripheral Artery Disease - Causes and Risk Factors"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/peripheral-artery-disease/causes"
+    type: government
+    lang: en
+    published: '2022-03-24'
+    accessed: '2026-12-25'
+  - key: nhlbi-pad-sym
+    title: "Peripheral Artery Disease - Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/peripheral-artery-disease/symptoms"
+    type: government
+    lang: en
+    published: '2022-03-24'
+    accessed: '2026-12-25'
+  - key: nhlbi-pad-treat
+    title: "Peripheral Artery Disease - Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/peripheral-artery-disease/treatment"
+    type: government
+    lang: en
+    published: '2022-03-24'
+    accessed: '2026-12-25'
+  - key: nhlbi-pad-dx
+    title: "Peripheral Artery Disease - Diagnosis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/peripheral-artery-disease/diagnosis"
+    type: government
+    lang: en
+    published: '2022-03-24'
+    accessed: '2026-12-25'
+  - key: pad-tw-dm
+    title: "Prevalence and risk factors of peripheral arterial obstructive disease in Taiwanese type 2 diabetic patients"
+    publisher: "Angiology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/12785026/"
+    type: paper
+    lang: en
+    published: '2003'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: ascvd-tw
+    title: "Clinical burden and management gaps in atherosclerotic cardiovascular disease: A nationwide study of 687,212 patients in Taiwan, 2017-2023"
+    publisher: "International journal of cardiology. Heart & vasculature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40698316/"
+    type: paper
+    lang: en
+    published: '2025-07-16'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: voyager
+    title: "Rivaroxaban in Peripheral Artery Disease after Revascularization"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32222135/"
+    type: paper
+    lang: en
+    published: '2020-03-28'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: "用成分英文名查詢有效許可證"
+  - key: sirpad
+    title: "Sirolimus-Coated Balloon Angioplasty for Infrainguinal Artery Disease"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41911022/"
+    type: paper
+    lang: en
+    published: '2026-03-30'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: nhi-riva
+    title: "藥品給付規定 2.1.4.2 Rivaroxaban（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/2.1.4.2"
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用逐字轉載的健保條文"
+  - key: nhi-cilostazol
+    title: "藥品給付規定 2.1.1.5 Cilostazol（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/2.1.1.5"
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用逐字轉載的健保條文"
+  - key: stride
+    title: "Semaglutide and walking capacity in people with symptomatic peripheral artery disease and type 2 diabetes (STRIDE): a phase 3b, double-blind, randomised, placebo-controlled trial"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40169145/"
+    type: paper
+    lang: en
+    published: '2025-03-29'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: permet
+    title: "Metformin to Improve Walking Performance in Lower Extremity Peripheral Artery Disease: The PERMET Randomized Clinical Trial"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41205146/"
+    type: paper
+    lang: en
+    published: '2026-02-03'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: life-btk
+    title: "Drug-Eluting Resorbable Scaffold Versus Balloon Angioplasty for Below-the-Knee Peripheral Artery Disease: 2-Year Results From the LIFE-BTK Trial"
+    publisher: "Circulation"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40927852/"
+    type: paper
+    lang: en
+    published: '2025-09-10'
+    accessed: '2026-12-25'
+    note: "以 NCBI E-utilities 讀取摘要"
+  - key: fda-esprit
+    title: "PMA：Esprit BTK Everolimus Eluting Resorbable Scaffold System"
+    publisher: "美國 FDA（openFDA 醫材資料）"
+    url: "https://api.fda.gov/device/pma.json?search=trade_name:%22ESPRIT+BTK%22&sort=decision_date:asc&limit=1"
+    type: regulator
+    lang: en
+    published: '2024-04-26'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-1
+  checkedBy: disease-checker-a
+  checkedOn: "2026-12-25"
+  notes: "逐條對過來源；改正 semaglutide 已在台灣核准、metformin 試驗對象為沒有糖尿病的人，補上健保條件與試驗終點"

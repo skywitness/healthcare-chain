@@ -1,0 +1,156 @@
+symbol: APP
+nameEn: "amyloid beta precursor protein"
+nameZh: "類澱粉前驅蛋白基因"
+aliases: ["AD1", "amyloid precursor protein"]
+hgnc: "HGNC:620"
+location: 21q21.3
+product: "類澱粉前驅蛋白，切開後會產生 β 類澱粉蛋白"
+aminoAcids: 770
+group: brain
+oneLiner: "神經細胞膜上的蛋白質，切開後產生類澱粉"
+does:
+  text: "APP 是穿過細胞膜的蛋白質，許多組織都有，腦裡也有。它平常做什麼還沒有完全弄清楚，可能幫助細胞相連，也幫助發育中的神經細胞移動到定位。酵素會把它剪成小段，其中一段叫 β 類澱粉蛋白（Aβ）。Aβ 本身不是廢物，可能和神經的適應能力有關；做太多，或做出特別黏的版本，才會出事。"
+  src: [ml-app]
+changes:
+  text: "會致病的變化，有的讓 Aβ 變多，有的讓 Aβ 變長、變得更黏；多一份 APP 基因也會造成同樣的病，唐氏症就是例子。從父母之一得到一份，多半會在 65 歲前得到阿茲海默症，但這種家族很少，不到早發型的一成。冰島人身上還找到一個相反的變化 A673T：在實驗室裡，它讓 Aβ 的產量少約四成；帶有它的長者，也比較不會失智。"
+  src: [ml-app, nia, ds, iceland]
+conditions:
+  - condition: alzheimers-disease
+    name: 阿茲海默症
+    text: "不到一成的病人在 65 歲前發病，其中又只有 10% 到 15% 可以歸因於 APP、PSEN1 或 PSEN2 的變化。多數人沒有 APP 突變，腦中堆積的斑塊卻一樣是由 APP 切出來的。"
+    src: [nia, ml-app]
+  - condition: down-syndrome
+    name: 唐氏症
+    text: "APP 位在 21 號染色體，唐氏症的人多一條，也就多一份 APP。幾乎所有人到 40 歲，腦中都有阿茲海默症的病變；約七成在 54 歲左右被診斷出失智。"
+    src: [ds, nia]
+  - condition: stroke
+    name: "遺傳性腦類澱粉血管病變與腦出血"
+    text: "有些變化讓 Aβ 堆在腦血管壁上，血管變脆、容易破裂出血，中年就可能中風並出現失智。最常見的是荷蘭型。"
+    src: [ml-app]
+medicines:
+  - drug: lecanemab
+    name: lecanemab
+    text: "清除 Aβ 的抗體，不改變基因。早期病人的試驗 1,795 人、18 個月，兩組都變差，失智量表比安慰劑組少惡化 0.45 分（27%）；21% 的人影像上出現腦水腫或出血痕跡，安慰劑組 9%，也有致命的腦出血個案。台灣 2025 年核准，2026 年 11 月的給付規定沒有列入。"
+    src: [label-leqembi, tfda, nhi-dem]
+  - drug: donanemab
+    name: donanemab
+    text: "專門清除已經結成斑塊的 Aβ。1,736 人、76 週的試驗，兩組都變差，失智量表比安慰劑組少惡化 0.70 分（29%）；36% 的人影像上出現腦水腫或出血痕跡，安慰劑組 14%，曾有病例致命。台灣 2025 年核准，2026 年 11 月的給付規定也沒有列入。"
+    src: [label-kisunla, tfda, nhi-dem]
+  - name: "mivelsiran（ALN-APP）"
+    text: "siRNA 藥，讓細胞少做 APP。正在做兩項二期試驗，對象是腦類澱粉血管病變，以及唐氏症相關的阿茲海默症。公司說，一期試驗中腦脊髓液的 Aβ42 明顯下降，常見的副作用是注射過程造成的疼痛和頭痛；能不能延緩病情還不知道，尚未核准。"
+    src: [alny-q3]
+testing:
+  text: "這不是健康檢查的項目。很年輕就發病、家族裡又有多人早發失智時，神經科醫師才可能安排，通常和 PSEN1、PSEN2 一起驗。驗出致病變化，子女各有一半機會也帶有它，影響的是一家人，檢查前最好先和醫師談清楚。"
+  src: [nia]
+taiwan:
+  text: "臺北榮總檢查 77 名疑似家族性阿茲海默症的病人，17 人找到基因變化，其中 16 人在 PSEN1，只有 1 人在 APP，是一種叫 D678H 的變化，可見這群病人裡 APP 變化相當少見。藥物方面，兩種抗類澱粉抗體都有許可證，但只限沒有或只有一份 APOE ε4 的早期病人。"
+  src: [vgh, tfda]
+story:
+  text: "1987 年，研究者從腦中斑塊的蛋白質往回找，找到製造它的基因，位置就在 21 號染色體。這解開了一個老問題：為什麼多一條 21 號染色體的唐氏症，年長後腦中也有同樣的斑塊。1991 年，另一組研究者在兩個沒有親戚關係的家族找到同一個 APP 錯字，而且錯字跟著疾病一起遺傳，顯示有些阿茲海默症可能就是這個基因出錯造成的。"
+  src: [kang, goate]
+molecule: amyloid-beta
+sources:
+  - key: ml-app
+    title: "APP gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/app/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nia
+    title: "Alzheimer's Disease Genetics Fact Sheet"
+    publisher: "美國國家老化研究所（NIA）"
+    url: "https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/alzheimers-disease-genetics-fact-sheet"
+    type: government
+    lang: en
+    published: "2023-03-01"
+    accessed: "2026-12-25"
+  - key: ds
+    title: "Down syndrome and Alzheimer's disease: insights into biomarkers, clinical symptoms, and pathology"
+    publisher: "The Lancet Neurology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40818475/"
+    type: paper
+    lang: en
+    published: "2025-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: iceland
+    title: "A mutation in APP protects against Alzheimer's disease and age-related cognitive decline"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/22801501/"
+    type: paper
+    lang: en
+    published: "2012-08-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: label-leqembi
+    title: "openFDA：Leqembi 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LEQEMBI%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-07-21"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到成品許可證。"
+  - key: nhi-dem
+    title: "藥品給付規定 1.3.3 失智症治療藥品（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/1.3.3"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: label-kisunla
+    title: "openFDA：Kisunla 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22KISUNLA%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-10-13"
+    accessed: "2026-12-25"
+  - key: alny-q3
+    title: "Alnylam Pharmaceuticals Reports Third Quarter 2026 Financial Results and Highlights Recent Period Progress"
+    publisher: "Alnylam"
+    url: "https://investors.alnylam.com/press-release/2026/alnylam-pharmaceuticals-reports-third-quarter-2026-financial-results-and-highlights-recent-period-progress"
+    type: press-release
+    lang: en
+    published: "2026-10-29"
+    accessed: "2026-12-25"
+  - key: vgh
+    title: "Mutational analysis in familial Alzheimer's disease of Han Chinese in Taiwan with a predominant mutation PSEN1 p.Met146Ile"
+    publisher: "Scientific Reports"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33188256/"
+    type: paper
+    lang: en
+    published: "2020-11-13"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: kang
+    title: "The precursor of Alzheimer's disease amyloid A4 protein resembles a cell-surface receptor"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/2881207/"
+    type: paper
+    lang: en
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: goate
+    title: "Segregation of a missense mutation in the amyloid precursor protein gene with familial Alzheimer's disease"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/1671712/"
+    type: paper
+    lang: en
+    published: "1991-02-21"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-16, checkedBy: gene-checker-g, checkedOn: "2026-12-25", notes: "逐句比對來源與許可證檔；A673T 少四成標明是實驗室結果，兩種抗體補上兩組都變差，刪掉來源沒寫的給藥方式與團隊所在地。" }
