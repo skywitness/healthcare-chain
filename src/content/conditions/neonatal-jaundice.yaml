@@ -1,0 +1,197 @@
+kind: disease
+nameZh: 新生兒黃疸
+nameEn: Neonatal jaundice
+aliases: [寶寶黃疸, 新生兒高膽紅素血症]
+group: pregnancy-newborn
+depth: short
+codes:
+  icd10: [P55, P57-P59]
+spot: m-torso-liver
+picture: liver
+oneLiner: "寶寶皮膚和眼白變黃，多半會自己退；太早、太黃或大便變白要就醫"
+summary: "很多寶寶出生兩三天後皮膚和眼白會變黃，因為肝臟還沒成熟，來不及處理膽紅素。多半兩週左右自己消退，不必治療。少數寶寶升得太快、太高，膽紅素會傷到大腦，所以出生後幾天要追蹤，必要時照光。出生 24 小時內就變黃、超過兩週不退，或大便顏色變淺，都要就醫找原因。這多半是寶寶的肝臟還沒準備好，不是爸媽照顧不好，母奶通常也可以繼續餵。"
+mechanism:
+  text: "老舊紅血球分解後會留下橘黃色的膽紅素，由肝臟處理，再跟著大便排出去。新生兒的肝臟還沒完全成熟，處理和排出都比較慢，膽紅素就留在血液裡，讓皮膚變黃。"
+  src: [hpa-jaund, nhs-jaund]
+types:
+- name: "生理性黃疸"
+  nameEn: Physiological jaundice
+  text: "最常見。出生 2 到 3 天出現，一週左右最黃，之後慢慢退。"
+  src: [hpa-jaund]
+- name: "和母乳有關的黃疸"
+  nameEn: Breast milk jaundice
+  text: "有的是奶喝得不夠，有的是母乳成分讓膽紅素退得慢。對足月兒大多無害，可能到 2 到 3 個月才完全消退。滿月後還黃，要請醫師抽血確認。"
+  src: [hpa-jaund, hpa-kid]
+- name: "疾病造成的黃疸"
+  nameEn: Pathological jaundice
+  text: "例如媽媽和寶寶血型不合、蠶豆症、感染，或膽管堵住的膽道閉鎖。"
+  src: [hpa-jaund, nhs-jaund]
+causes:
+- text: "台灣寶寶較容易出現高膽紅素，和幾種常見的基因型有關：UGT1A1 的一種變化、HO-1 的一種變化，以及 G6PD 缺乏（蠶豆症）。這些是天生的體質。"
+  src: [tw-hb-gene]
+signs:
+- text: "從臉開始變黃，再往身體和手腳。在明亮的光線下看，或輕壓鼻尖，比較容易看出來。"
+  src: [hpa-jaund, nhs-jaund]
+- text: "國健署提醒，寶寶膚色越來越黃，又出現吸奶無力、軟弱倦怠、嗜睡、嘔吐或發燒，要立即回小兒科就醫。出現這些情形，要立刻撥 119 或去急診：很難叫醒、不吃奶、身體軟趴趴或僵硬、抽動、發燒或體溫過低、呼吸費力或很快、一直沒有尿。出生不到 24 小時就變黃，也一樣。"
+  src: [hpa-jaund, nhs-jaund]
+detection:
+- text: "用儀器貼著皮膚測，或抽血驗膽紅素。標準依出生幾小時和週數而不同，同一個數字在不同寶寶身上，意思可能不一樣。"
+  src: [nhs-jaund, nice-98]
+- text: "回家後對照《兒童健康手冊》的大便卡。1 到 6 號是不正常的顏色，可能是膽道閉鎖，要儘快就醫；這種病越早開刀越好。出生 14 天後還黃，也要帶回醫院檢驗。"
+  src: [hpa-kidbook, hpa-kid, tw-stool]
+numbers:
+- label: "台灣新生兒因明顯黃疸住院的比例"
+  value: "13.7%"
+  asOf: "2010"
+  src: tw-snj
+  basis: study
+  note: "2000 年是 5.9%。同期間黃疸住院病人的死亡率從 0.51% 降到 0.26%"
+- label: "台灣核黃疸（膽紅素傷到大腦）的發生率"
+  value: "每 10 萬名活產約 0.86 人"
+  asOf: "2010"
+  src: tw-snj
+  basis: study
+  note: "2000 到 2010 年平均，已經很少見"
+care:
+- when: "沒有超過治療標準"
+  text: "讓寶寶多吃，促進排便，把膽紅素帶出去。不要用曬太陽來治療，也不要自己買藥給寶寶吃。"
+  src: [nhs-jaund, hpa-jaund, nice-98]
+treatments:
+- kind: device
+  title: "照光治療"
+  text: "用特定波長的光照皮膚，把膽紅素變成容易排出的樣子。多半照兩天左右，可以停下來餵奶。"
+  src: [hpa-jaund, nhs-jaund, nice-98]
+- kind: other
+  title: "換血"
+  text: "膽紅素升得太快或到了危險程度，才在加護病房換血，把膽紅素和攻擊紅血球的抗體一起移出。現在很少需要。"
+  src: [hpa-jaund, nice-98, nhs-jaund]
+taiwan:
+- text: "出生後的公費新生兒篩檢包含蠶豆症。2024 年篩檢 134,276 人，2,958 人確認異常，約 2.2%。這些寶寶要避開萘丸（臭丸）、蠶豆和某些藥物，也比較容易黃疸。"
+  src: [hpa-nbs, hpa-kid]
+research:
+- title: "照光可以分段嗎"
+  stage: clinical
+  text: "台灣團隊把 69 名寶寶隨機分組，一組每天照 12 小時，一組連續照。照光天數和住院時間幾乎一樣，兩組都在第 2 天降到標準以下，副作用也相近。2026 年 8 月發表，人數少，還要大型試驗確認；如果可行，寶寶離開燈光的時間就會變多。"
+  src: [tw-ipt]
+- title: "極罕見遺傳型的基因治療"
+  stage: phase1
+  text: "克里格勒－納賈爾症候群的人天生缺少處理膽紅素的酵素，要長年照光。早期試驗用病毒把 UGT1A1 基因送進肝臟，用較高劑量的 3 人，一年半後都不必照光；較低劑量的 2 人沒有達標。沒有嚴重不良事件，常見頭痛和肝指數變化。沒有對照組，台灣未核准。"
+  src: [cn-gt-2023]
+genes:
+- symbol: UGT1A1
+  text: "做出處理膽紅素的酵素。東亞人常見的一種變化會讓它比較慢，寶寶高膽紅素的風險約 1.5 倍。"
+  src: [tw-hb-gene]
+- symbol: G6PD
+  text: "保護紅血球。缺乏時紅血球容易破裂，產生更多膽紅素，風險約 2 倍。"
+  src: [tw-hb-gene, hpa-kid]
+- symbol: HMOX1
+  text: "製造 HO-1，把血紅素拆成膽紅素的前一步。開關區較短的版本，風險約 2.2 倍。"
+  src: [tw-hb-gene]
+trials:
+  cond: "Neonatal Jaundice OR Neonatal Hyperbilirubinemia"
+related: [g6pd-deficiency, biliary-atresia, preterm-birth, hemolytic-anemia, thalassemia]
+glossary: [gene, enzyme, randomization, gene-therapy]
+sources:
+- key: hpa-kidbook
+  title: "兒童健康手冊（2026 年 6 月版）"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.hpa.gov.tw/Pages/EBook.aspx?nodeid=1139"
+  type: government
+  lang: zh-TW
+  published: "2026-06"
+  accessed: "2026-12-25"
+  note: "大便卡與膽道閉鎖見第 20–21 頁。"
+- key: hpa-jaund
+  title: "新生兒黃疸"
+  publisher: "衛生福利部國民健康署孕產兒關懷網站"
+  url: "https://mammy.hpa.gov.tw/Articles/1016/1890"
+  type: government
+  lang: zh-TW
+  published: "2021-10-22"
+  accessed: "2026-12-25"
+- key: nhs-jaund
+  title: "Jaundice in babies"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/jaundice-in-babies/"
+  type: government
+  lang: en
+  published: "2026-03-24"
+  accessed: "2026-12-25"
+- key: hpa-kid
+  title: "兒童健康手冊：衛教資料"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.hpa.gov.tw/Pages/ashx/GetFile.ashx?lang=c&type=1&sid=5f93032cf66d4c0c856b26e3692650d6"
+  type: government
+  lang: zh-TW
+  published: "2026-06"
+  accessed: "2026-12-25"
+- key: tw-hb-gene
+  title: "Risk assessment of gene variants for neonatal hyperbilirubinemia in Taiwan"
+  publisher: "BMC Pediatrics"
+  url: "https://pubmed.ncbi.nlm.nih.gov/27557546/"
+  type: paper
+  lang: en
+  published: "2016-08-24"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nice-98
+  title: "Jaundice in newborn babies under 28 days（CG98）"
+  publisher: "英國國家健康暨照護卓越研究院（NICE）"
+  url: "https://www.nice.org.uk/guidance/cg98/chapter/Recommendations"
+  type: government
+  lang: en
+  published: "2023-10-31"
+  accessed: "2026-12-25"
+- key: tw-stool
+  title: "Universal screening for biliary atresia using an infant stool color card in Taiwan"
+  publisher: "Hepatology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/18306391/"
+  type: paper
+  lang: en
+  published: "2008-04"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-snj
+  title: "Outcomes of neonatal jaundice in Taiwan"
+  publisher: "Archives of Disease in Childhood"
+  url: "https://pubmed.ncbi.nlm.nih.gov/29472193/"
+  type: paper
+  lang: en
+  published: "2018-02-22"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: hpa-nbs
+  title: "新生兒先天性代謝異常疾病篩檢歷年成果表（更新至 113 年）"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4083&pid=401"
+  type: government
+  lang: zh-TW
+  published: "2026-01-12"
+  accessed: "2026-12-25"
+  note: "數字在附件試算表。"
+- key: tw-ipt
+  title: "Intermittent phototherapy in neonatal hyperbilirubinemia: A pilot randomized controlled trial in Taiwan"
+  publisher: "Journal of the Formosan Medical Association"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42642267/"
+  type: paper
+  lang: en
+  published: "2026-08-25"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: cn-gt-2023
+  title: "Gene Therapy in Patients with the Crigler-Najjar Syndrome"
+  publisher: "New England Journal of Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37585628/"
+  type: paper
+  lang: en
+  published: "2023-08-17"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-28
+  checkedBy: disease-checker-cc
+  checkedOn: "2026-12-25"
+  notes: "逐句比對原文；緊急警訊補上國健署的用語並排在前面，補出生 14 天後仍黃要回診，基因治療補上低劑量組與副作用"

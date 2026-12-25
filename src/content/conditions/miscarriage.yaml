@@ -1,0 +1,227 @@
+kind: disease
+nameZh: 流產
+nameEn: Miscarriage
+aliases: [自然流產, 小產]
+group: pregnancy-newborn
+depth: short
+codes:
+  icd10: [O02.1, O03, O20.0, N96]
+spot: f-torso-uterus
+picture: uterus
+oneLiner: "懷孕早期自然失去胎兒，很常見，多半不是媽媽做了什麼造成的"
+summary: "流產是懷孕早期自然失去胎兒。它比多數人以為的常見：已經知道懷孕的人裡，約 15% 會發生。最常見的原因是胚胎的染色體出錯，多半是偶然，不是媽媽吃了什麼、做了什麼。流產一旦開始就擋不住，治療是讓過程安全結束。大多數人之後可以順利懷孕。每個人難過的時間不同，需要時可以找人幫忙。"
+mechanism:
+  text: "卵子和精子結合時，染色體可能多一條或少一條，胚胎就沒辦法正常發育，懷孕因此停止。這種錯誤多半在受孕時就發生了，不是父母能控制的。"
+  src: [nhs-wales-mis, nature-meio]
+types:
+- name: "先兆性流產"
+  nameEn: Threatened miscarriage
+  text: "有出血或悶痛，但胎兒還有心跳。出血不等於一定會流產。"
+  src: [hpa-bleed, nhs-mis]
+- name: "過期流產"
+  nameEn: Missed miscarriage
+  text: "胎兒已經沒有心跳，身體卻沒有任何感覺，產檢照超音波才知道。"
+  src: [nhs-mis]
+- name: "反覆流產"
+  nameEn: Recurrent miscarriage
+  text: "英國指連續 3 次以上，約 100 人有 1 人。約一半查不出原因，但很多人後來仍順利懷孕。"
+  src: [nhs-wales-mis]
+causes:
+- text: "最常見的是胚胎染色體異常。女性 35 歲、男性 40 歲以後機會增加。糖尿病、甲狀腺或凝血疾病、子宮構造異常、菸和酒也有關。"
+  src: [nhs-wales-mis, lancet-mis, nhs-mis]
+- text: "英國衛教特別列出和流產無關的事：運動、性行為、工作、提東西、受到驚嚇、心情不好、搭飛機、吃辣。許多媽媽會責怪自己，但多數流產不是因為她做了或沒做什麼。"
+  src: [nhs-wales-mis]
+signs:
+- text: "陰道出血、下腹悶痛或絞痛、流出組織或液體，也可能完全沒有症狀。國健署的手冊寫明，懷孕期間陰道出血，不管量多少，都應該立即就醫；原因有很多，不一定是流產。如果出血多到很快浸濕衛生棉、肚子劇痛、肩膀痛，或頭暈快要昏倒，立刻撥 119。"
+  src: [hpa-momhealth, hpa-momedu, hpa-bleed, nhs-mis]
+detection:
+- text: "用超音波看胎兒的位置和心跳，有時隔 48 小時抽兩次血，看懷孕荷爾蒙的變化。太早可能無法確定，要隔一到兩週再查一次。"
+  src: [nhs-wales-mis, hpa-bleed]
+numbers:
+- label: "已知懷孕後流產的機會"
+  value: "約 15.3%"
+  asOf: "2021"
+  src: lancet-mis
+  basis: study
+  note: "國際研究的合計。有過 1 次的婦女占 10.8%，3 次以上占 0.7%"
+- label: "台灣一年因流產相關情形就醫的人數"
+  value: "43,405 人"
+  asOf: "2025"
+  src: nhi-yearbook
+  basis: official
+  note: "健保診斷碼 O00–O03、O07–O08，也包含子宮外孕和葡萄胎"
+care:
+- when: "已經確定流產"
+  text: "有三種做法：等身體自己排出、用藥，或用手術吸出。英國指引建議先等 7 到 14 天；有感染、出血風險高，或自己不想等的人，可以直接選後兩種。"
+  src: [nice-126-mis, nhs-mis]
+treatments:
+- kind: watch
+  title: "等待"
+  text: "大多數人不需要其他治療。期間會出血和腹痛，要先問清楚什麼情況該回醫院。"
+  src: [nice-126-mis, nhs-mis]
+- kind: drug
+  title: "藥物"
+  text: "英國指引對過期流產用 mifepristone 加 misoprostol，讓組織比較快排出，少一些後續手術。台灣這兩種藥的許可證沒有列這個用途，要由醫師評估。"
+  src: [nice-126-mis, tfda]
+- kind: surgery
+  title: "真空吸引手術"
+  text: "用細管經陰道進入子宮吸出組織，多半當天可以回家。"
+  src: [nhs-mis]
+- kind: hormone
+  title: "黃體素"
+  text: "PRISM 試驗的 4,153 名早期出血孕婦，用黃體素和安慰劑的活產率是 75% 和 72%，整體沒有明顯差別。英國指引只建議給「這次有出血，而且以前流產過」的人。台灣有幾種黃體素類藥品，許可證列有先兆性或習慣性流產。"
+  src: [prism, nice-126-mis, tfda]
+taiwan:
+- text: "受僱者流產有產假。2027 年 1 月 1 日起，懷孕 3 個月以上是四星期，2 個月以上未滿 3 個月是二星期，未滿 2 個月是十日；在這之前分別是四星期、一星期和五日。"
+  src: [law-gew15, hpa-momedu]
+- text: "國健署的孕產婦關懷專線 0800-870-870 可以免費諮詢。需要有人聽你說時，衛福部 1925 安心專線 24 小時免付費。悲傷、焦慮持續很久或影響生活時，請告訴醫師，伴侶也一樣。"
+  src: [mammy, mohw-1925, lancet-mis, nhs-wales-mis]
+research:
+- title: "染色體為什麼會出錯"
+  stage: lab
+  text: "2026 年 1 月發表的研究分析近 14 萬個試管胚胎，發現媽媽身上一些常見的基因差異，會影響卵子分配染色體的準確度。這些還不能用來預測誰會流產。"
+  src: [nature-meio]
+- title: "反覆流產和子宮內膜"
+  stage: clinical
+  text: "2025 年 6 月發表的研究檢查 924 名婦女的子宮內膜，發現有些人的內膜每個月準備著床的反應太弱或停住，再流產的風險較高，和年齡無關。這項研究沒有測試治療方法。"
+  src: [decidual]
+trials:
+  cond: "Miscarriage"
+related: [ectopic-pregnancy, antiphospholipid-syndrome, polycystic-ovary-syndrome, infertility, preterm-birth, hypothyroidism]
+glossary: [hormone, placebo, gene]
+sources:
+- key: hpa-momhealth
+  title: "孕媽咪健康手冊（2026 年 6 月版）"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.hpa.gov.tw/Pages/EBook.aspx?nodeid=4842"
+  type: government
+  lang: zh-TW
+  published: "2026-06"
+  accessed: "2026-12-25"
+  note: "危險徵兆見第 13 頁。"
+- key: hpa-momedu
+  title: "孕媽咪衛教手冊（2026 年 6 月版）"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.hpa.gov.tw/Pages/EBook.aspx?nodeid=4839"
+  type: government
+  lang: zh-TW
+  published: "2026-06"
+  accessed: "2026-12-25"
+  note: "初期出血見「懷孕初期常見小問題」；修法前的產假日數見第 88 頁。"
+- key: mohw-1925
+  title: "1925安心專線（依舊愛我）"
+  publisher: "衛生福利部心理健康司"
+  url: "https://dep.mohw.gov.tw/DOMHAOH/cp-4906-54077-107.html"
+  type: government
+  lang: zh-TW
+  published: "2025-08-28"
+  accessed: "2026-12-25"
+- key: nhs-wales-mis
+  title: "Miscarriage"
+  publisher: "英國威爾斯國民保健署（NHS 111 Wales）"
+  url: "https://111.wales.nhs.uk/Miscarriage/"
+  type: government
+  lang: en
+  published: "2025-07-31"
+  accessed: "2026-12-25"
+- key: nature-meio
+  title: "Common variation in meiosis genes shapes human recombination and aneuploidy"
+  publisher: "Nature"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41565805/"
+  type: paper
+  lang: en
+  published: "2026-01-21"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: hpa-bleed
+  title: "別讓產前出血影響妳的好孕氣"
+  publisher: "衛生福利部國民健康署孕產兒關懷網站"
+  url: "https://mammy.hpa.gov.tw/Articles/15/2037"
+  type: government
+  lang: zh-TW
+  published: "2021-11-15"
+  accessed: "2026-12-25"
+- key: nhs-mis
+  title: "Miscarriage"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/miscarriage/"
+  type: government
+  lang: en
+  published: "2026-08-19"
+  accessed: "2026-12-25"
+- key: lancet-mis
+  title: "Miscarriage matters: the epidemiological, physical, psychological, and economic costs of early pregnancy loss"
+  publisher: "The Lancet"
+  url: "https://pubmed.ncbi.nlm.nih.gov/33915094/"
+  type: paper
+  lang: en
+  published: "2021-04-27"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-yearbook
+  title: "114 年度全民健康保險醫療統計年報"
+  publisher: "衛生福利部統計處"
+  url: "https://www.mohw.gov.tw/dl-104065-aac9899b-82c8-4867-aa00-b61e749c302f.html"
+  type: government
+  lang: zh-TW
+  published: "2026-12-18"
+  accessed: "2026-12-25"
+  note: "ZIP 檔。門、住診合計人數見「一」表 4，住院人數見「十」表 4。"
+- key: nice-126-mis
+  title: "Ectopic pregnancy and miscarriage: Management of miscarriage（NG126）"
+  publisher: "英國國家健康暨照護卓越研究院（NICE）"
+  url: "https://www.nice.org.uk/guidance/ng126/chapter/Management-of-miscarriage"
+  type: government
+  lang: en
+  published: "2026-06-17"
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+- key: prism
+  title: "A Randomized Trial of Progesterone in Women with Bleeding in Early Pregnancy"
+  publisher: "New England Journal of Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/31067371/"
+  type: paper
+  lang: en
+  published: "2019-05-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: law-gew15
+  title: "性別平等工作法第 15 條（2026 年 12 月 2 日修正，2027 年 1 月 1 日施行）"
+  publisher: "全國法規資料庫"
+  url: "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030014&flno=15"
+  type: law
+  lang: zh-TW
+  published: "2026-12-02"
+  accessed: "2026-12-25"
+- key: mammy
+  title: "孕產兒關懷網站（免費諮詢專線 0800-870-870）"
+  publisher: "衛生福利部國民健康署"
+  url: "https://mammy.hpa.gov.tw/"
+  type: government
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: decidual
+  title: "Stalling of the endometrial decidual reaction determines the recurrence risk of miscarriage"
+  publisher: "Science Advances"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40561039/"
+  type: paper
+  lang: en
+  published: "2025-06-25"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-28
+  checkedBy: disease-checker-cc
+  checkedOn: "2026-12-25"
+  notes: "逐句比對原文；出血就醫提示改以國健署手冊為準，查對性別平等工作法第 15 條的日數與日期並補上修法前的日數，補黃體素的台灣核准狀態與 1925 專線"

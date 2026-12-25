@@ -1,0 +1,192 @@
+kind: disease
+nameZh: 神經管缺損
+nameEn: Neural tube defects
+aliases: [脊柱裂, 無腦畸形, 神經管缺陷]
+group: pregnancy-newborn
+depth: short
+codes:
+  icd10: [Q00, Q01, Q05]
+spot: m-torso-spine
+picture: spine
+oneLiner: "懷孕第一個月，胎兒的腦或脊椎沒有完全閉合；孕前補充葉酸能降低機會"
+summary: "胎兒的腦和脊髓，一開始是一條管子。它在懷孕第一個月就要閉合，很多人那時還不知道自己懷孕。沒有完全閉合就是神經管缺損，最常見的是脊柱裂和無腦畸形。確切原因還不清楚，多數家庭沒有家族史，不是父母的錯。懷孕前就開始攝取足夠的葉酸，可以大幅降低機會，但不能完全避免。脊柱裂可以手術，多數孩子能長大成人，只是可能需要長期的協助。"
+mechanism:
+  text: "神經管的上端會變成腦，下面變成脊髓。上端沒有閉合，腦和頭骨無法發育；下段沒有閉合，脊髓或外膜會從脊椎的缺口露出來，神經因此受傷，影響腿、膀胱和腸道。"
+  src: [mlp-ntd, nhs-sb, mlg-sb]
+types:
+- name: "開放性脊柱裂"
+  nameEn: Open spina bifida
+  text: "脊髓或外面的膜從背部的缺口突出，影響較大，需要手術和長期照護。"
+  src: [nhs-sb]
+- name: "閉鎖性脊柱裂"
+  nameEn: Closed spina bifida
+  text: "骨頭有小缺口，但有皮膚蓋住。多數人沒有症狀，一輩子不知道自己有。"
+  src: [nhs-sb]
+- name: "無腦畸形"
+  nameEn: Anencephaly
+  text: "大部分的腦和頭骨沒有發育。寶寶會在出生前或出生後不久過世，目前沒有治療方法。"
+  src: [mlp-ntd]
+causes:
+- text: "由許多基因和環境因素一起造成，沒有一個基因是主因。葉酸不足是研究最明確的一項，但不是唯一的原因。"
+  src: [mlg-sb, nichd-ntd]
+- text: "控制不佳的糖尿病、肥胖、某些抗癲癇藥（例如 valproate、carbamazepine），或近親有脊柱裂，風險較高。正在吃藥的人不要自己停藥，懷孕前先和醫師討論。"
+  src: [nichd-ntd, nhs-sb, hpa-risk]
+signs:
+- text: "輕重看缺口的位置。開放性的可能腿無力或不能走、下半身沒有感覺、大小便難以控制，也可能水腦、脊椎側彎。閉鎖性的，背上可能有一撮毛、凹洞或脂肪塊。"
+  src: [nhs-sb]
+detection:
+- text: "多半在產檢超音波或母血檢查時發現，再安排更詳細的檢查確認。英國在懷孕 20 週的超音波檢查；台灣的公費超音波也有一次在 20 週前後。"
+  src: [mlp-ntd, nhs-sb, hpa-prenatal]
+numbers:
+- label: "台灣最嚴重一型脊柱裂的發生率"
+  value: "每 1 萬名活產 1.87 人"
+  asOf: "2024"
+  src: tw-mmc
+  basis: study
+  note: "脊髓脊膜膨出（MMC），台灣醫院團隊的論文引用，以活產計算"
+- label: "台灣 20 到 49 歲女性葉酸缺乏的比例"
+  value: "10.29%"
+  asOf: "2023"
+  src: mohw-folate
+  basis: official
+  note: "2019 到 2023 年國民營養健康調查"
+care:
+- when: "產前診斷出脊柱裂"
+  text: "團隊會說明嚴重程度、手術時機和孩子將來可能需要的協助。可以多問幾次，和不同專科的醫師談過再決定；有些做法有懷孕週數的限制，可以先問清楚。"
+  src: [nhs-sb, tw-mmc]
+- when: "出生以後"
+  text: "通常在 48 小時內手術，把脊髓放回去、關閉缺口。已經受傷的神經無法恢復，但能避免繼續受損。之後要長期追蹤水腦、膀胱與腸道、骨骼和學習。"
+  src: [nhs-sb, mlp-ntd]
+treatments:
+- kind: lifestyle
+  title: "葉酸：懷孕前就開始"
+  text: "5 項試驗合計 7,391 名女性，懷孕前後補充葉酸的人，寶寶有神經管缺損的機會少約七成（相對風險）。國健署建議從懷孕前一個月開始攝取足夠的量。補充了仍不能完全避免；神經管閉合得很早，很多人那時還不知道自己懷孕。遇到了，請不要責怪自己。"
+  src: [coch-folate, mohw-folate, mlp-ntd]
+- kind: surgery
+  title: "胎兒手術"
+  text: "MOMS 試驗分析 158 名孩子：出生前就修補脊柱裂的，一歲前要裝引流管處理水腦的比例是 40%，出生後才修補的是 82%；兩歲半時的行動能力也較好。代價是早產增加，母親的子宮傷口也可能裂開。"
+  src: [moms]
+- kind: surgery
+  title: "水腦引流與復健"
+  text: "腦脊髓液積太多時，裝一條細管把它引流到身體別的地方。物理治療、職能治療、輔具和膀胱照護，幫助孩子上學和獨立生活。"
+  src: [nhs-sb]
+taiwan:
+- text: "台灣已有醫院能用內視鏡做胎兒脊柱裂手術，但經驗還很少：2024 年的報告裡，15 個家庭中有 1 例接受手術，還不能推論其他孩子的結果。"
+  src: [tw-mmc]
+- text: "《優生保健法》第 9 條規定，醫學上認定胎兒「有畸型發育之虞」時，懷孕婦女可以依自己的意願施行人工流產。要不要繼續懷孕，由當事人自己決定。"
+  src: [eugenic-act]
+research:
+- title: "胎兒手術加上幹細胞"
+  stage: phase1
+  text: "美國 CuRe 試驗在修補脊柱裂時，放上一片胎盤來源的幹細胞，希望改善行走能力。2026 年 2 月發表的前 6 例，傷口都完整，沒有感染或腫瘤。人數很少、沒有對照組，還不知道有沒有效，接下來會擴大到 35 人。"
+  src: [cure]
+trials:
+  cond: "\"Neural Tube Defects\" OR \"Spina Bifida\""
+related: [hydrocephalus, scoliosis, urinary-incontinence, epilepsy, miscarriage, vitamin-b12-deficiency]
+glossary: [gene, control-group, clinical-trial]
+sources:
+- key: mlp-ntd
+  title: "Neural Tube Defects（Health Topics）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/neuraltubedefects.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nhs-sb
+  title: "Spina bifida"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/spina-bifida/"
+  type: government
+  lang: en
+  published: "2025-11-12"
+  accessed: "2026-12-25"
+- key: mlg-sb
+  title: "Spina bifida: MedlinePlus Genetics"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/condition/spina-bifida/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nichd-ntd
+  title: "What causes neural tube defects (NTDs)?"
+  publisher: "美國國家兒童健康與人類發展研究所（NICHD）"
+  url: "https://www.nichd.nih.gov/health/topics/ntds/conditioninfo/causes"
+  type: government
+  lang: en
+  published: "2018-08-17"
+  accessed: "2026-12-25"
+- key: hpa-risk
+  title: "孕媽咪健康手冊：常見的高危險妊娠"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.hpa.gov.tw/Pages/ashx/GetFile.ashx?lang=c&type=1&sid=159185a172a841ac87b71606cc5f1565"
+  type: government
+  lang: zh-TW
+  published: "2026-06"
+  accessed: "2026-12-25"
+- key: hpa-prenatal
+  title: "孕婦產前檢查項目及補助金額"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=194"
+  type: government
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: tw-mmc
+  title: "The clinical experience of fetoscopic repair of myelomeningocele in Taiwan: The dilemma in prenatal decision-making and first successful case"
+  publisher: "Taiwanese Journal of Obstetrics and Gynecology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39482001/"
+  type: paper
+  lang: en
+  published: "2024-11"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mohw-folate
+  title: "葉酸攝取 4 要訣　守護母嬰健康"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.mohw.gov.tw/cp-16-81835-1.html"
+  type: government
+  lang: zh-TW
+  published: "2025-03-12"
+  accessed: "2026-12-25"
+- key: coch-folate
+  title: "Effects and safety of periconceptional oral folate supplementation for preventing birth defects"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/26662928/"
+  type: paper
+  lang: en
+  published: "2015-12-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: moms
+  title: "A randomized trial of prenatal versus postnatal repair of myelomeningocele"
+  publisher: "New England Journal of Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/21306277/"
+  type: paper
+  lang: en
+  published: "2011-02-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: eugenic-act
+  title: "優生保健法（2009 年 7 月 8 日修正）"
+  publisher: "全國法規資料庫"
+  url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070001"
+  type: law
+  lang: zh-TW
+  published: "2009-07-08"
+  accessed: "2026-12-25"
+- key: cure
+  title: "Feasibility and safety of cellular therapy for in-utero repair of myelomeningocele (CuRe Trial): a first-in-human, phase 1, single-arm study"
+  publisher: "The Lancet"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41763744/"
+  type: paper
+  lang: en
+  published: "2026-02-28"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-28
+  checkedBy: disease-checker-cc
+  checkedOn: "2026-12-25"
+  notes: "逐句比對原文；把「葉酸能預防大部分」改成不讓家長自責的說法，寫清楚 MOMS 試驗的人數與時間點，查對優生保健法第 9 條用字"

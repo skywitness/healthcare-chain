@@ -1,0 +1,219 @@
+kind: disease
+nameZh: 產後大出血
+nameEn: Postpartum hemorrhage
+aliases: [產後出血, PPH]
+group: pregnancy-newborn
+depth: short
+codes:
+  icd10: [O72]
+spot: f-torso-uterus
+picture: uterus
+oneLiner: "生產後出血過多，惡化很快，常沒有預兆；及早處理可以救命"
+summary: "生產後流一些血是正常的，太多、太快就是產後大出血。最常見的原因是子宮沒有收縮，血管關不起來。它可能發生在任何產婦身上，很多人事前沒有危險因素，所以醫院在產後會密切觀察出血量。一發現就同時按摩子宮、用藥和補充液體，及時處理可以避免死亡。回家後如果突然大量出血，要立刻撥 119。"
+mechanism:
+  text: "胎盤剝離後，原本連著它的血管是打開的，要靠子宮用力收縮把它們夾緊。子宮沒力、產道裂傷、胎盤留在裡面，或血液不容易凝固，都會讓血止不住。"
+  src: [pph-cause, hpa-post]
+causes:
+- text: "合計 327 項研究，子宮收縮無力約占七成，產道裂傷和胎盤殘留各約 17% 和 16%，也可能同時有好幾個原因。"
+  src: [pph-cause]
+- text: "貧血、以前發生過、剖腹產、多胞胎、前置胎盤、胎兒太大、子癲前症的風險較高。但很多人完全沒有這些情形。"
+  src: [pph-cause, who-pph-gl]
+signs:
+- text: "產後排出物會由鮮紅慢慢變淡，大約 2 個月內結束。如果突然大量出血，或出血時覺得頭暈、快昏倒、心跳得很用力，要立刻撥 119。"
+  src: [hpa-post, nhs-early]
+- text: "國健署提醒，排出物的量不減反增、有異味，就要儘快就醫；一直是鮮紅色，也要告訴醫護人員。有血塊、發燒，或肚子越來越痛，可能是感染，也要看醫師。"
+  src: [hpa-uterus, hpa-post, nhs-early]
+detection:
+- text: "只靠眼睛估計，會漏掉約一半。世界衛生組織 2025 年的新標準是：用有刻度的集血袋量，達到 500 毫升，或達到 300 毫升而且血壓、心跳不正常，就立刻處理。"
+  src: [pph-dx, pph-epi, who-pph-gl]
+numbers:
+- label: "全球每年因產後大出血死亡的人數"
+  value: "約 4.3 萬人"
+  asOf: "2026-06"
+  src: pph-epi
+  basis: study
+  note: "每年約 2,700 萬人發生"
+- label: "台灣生產事故救濟的孕產婦死亡中，由它造成的比例"
+  value: "30.5%（53 件）"
+  asOf: "2024"
+  src: birthacc-2025
+  basis: official
+  note: "2016 到 2024 年審定救濟的案件，居第一位；只算提出申請的人"
+care:
+- when: "一發現就同時做"
+  text: "按摩子宮、用子宮收縮藥和止血藥、打點滴、檢查產道有沒有裂傷，止不住就馬上找更多人手或轉院。關鍵是一起做，不要一項一項等。"
+  src: [who-pph-gl, emotive]
+treatments:
+- kind: drug
+  title: "子宮收縮藥"
+  text: "oxytocin 是預防和治療的主力，carbetocin 也用來預防，台灣都有核准。許多醫院在寶寶出生後就例行使用。"
+  src: [who-pph-gl, tfda, nhs-stages]
+- kind: drug
+  title: "止血藥 tranexamic acid"
+  text: "WOMAN 試驗有 20,060 名大出血的產婦，產後 3 小時內用藥的，因出血死亡是 1.2%，安慰劑組 1.7%，血栓沒有明顯增加，但切除子宮的比例也沒有減少。研究者建議一出血就儘早用。台灣有這種針劑，許可證列的是全身和局部出血。"
+  src: [woman, tfda]
+- kind: surgery
+  title: "輸血與手術"
+  text: "還是止不住時，用輸血、修補裂傷或開刀止血。最後才切除子宮，這是為了救命。經歷過的人，身體和心理都需要長一點的時間復原。"
+  src: [who-pph-gl, pph-epi, pph-dx]
+taiwan:
+- text: "《生產事故救濟條例》2016 年施行，不必證明誰有錯，就能申請。截至 2025 年底，各種生產事故合計核予 2,532 件。衛福部也推動產後大出血的組合式照護，近年因此死亡的案件有下降趨勢。"
+  src: [mohw-10y, mohw-acc]
+- text: "產後多久排出物會結束、怎麼按摩子宮，國健署的孕媽咪衛教手冊都有說明，也可以打免費專線 0800-870-870。"
+  src: [hpa-post, mammy]
+research:
+- title: "量準一點、一次做完"
+  stage: practice
+  text: "E-MOTIVE 試驗在非洲 80 家醫院、21 萬名自然產婦中進行。用集血袋量血，再把各項處置一次做完的醫院，嚴重出血、開刀止血或死亡的比例是 1.6%，照平常做的醫院是 4.3%。2025 年的國際指引採用了同一套做法。"
+  src: [emotive, who-pph-gl]
+- title: "前置胎盤，剖腹時就先用止血藥"
+  stage: phase3
+  text: "2026 年 5 月發表的三期試驗，中國約 1,700 名前置胎盤的產婦剖腹時，剪斷臍帶後 5 分鐘內就用 tranexamic acid 或安慰劑，產後大出血是 29.7% 對 35.1%，好處不大但看得出來，嚴重不良事件都是 0.5%。台灣的許可證沒有寫明這個預防用途。"
+  src: [txa-previa, tfda]
+trials:
+  cond: "Postpartum Hemorrhage"
+related: [preeclampsia, uterine-fibroids, iron-deficiency-anemia, von-willebrand-disease, postpartum-depression]
+glossary: [placebo, control-group, randomization]
+sources:
+- key: hpa-uterus
+  title: "產後子宮收縮不良問題大！促進子宮復原怎麼做？"
+  publisher: "衛生福利部國民健康署孕產兒關懷網站"
+  url: "https://mammy.hpa.gov.tw/Articles/21/3618"
+  type: government
+  lang: zh-TW
+  published: "2025-08-20"
+  accessed: "2026-12-25"
+- key: pph-cause
+  title: "Causes of and risk factors for postpartum haemorrhage: a systematic review and meta-analysis"
+  publisher: "The Lancet"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40188841/"
+  type: paper
+  lang: en
+  published: "2025-04-03"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: hpa-post
+  title: "孕媽咪衛教手冊：產後挑戰"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.hpa.gov.tw/Pages/ashx/GetFile.ashx?lang=c&type=1&sid=406d5fba2b7c435082ce543e0a0b337e"
+  type: government
+  lang: zh-TW
+  published: "2026-06"
+  accessed: "2026-12-25"
+- key: who-pph-gl
+  title: "Global health agencies issue new recommendations to help end deaths from postpartum haemorrhage"
+  publisher: "世界衛生組織（WHO）"
+  url: "https://www.who.int/news/item/05-10-2025-global-health-agencies-issue-new-recommendations-to-help-end-deaths-from-postpartum-haemorrhage"
+  type: government
+  lang: en
+  published: "2025-10-05"
+  accessed: "2026-12-25"
+- key: nhs-early
+  title: "Early days"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/pregnancy/labour-and-birth/after-the-birth/early-days/"
+  type: government
+  lang: en
+  published: "2026-04-09"
+  accessed: "2026-12-25"
+- key: pph-dx
+  title: "Diagnosis and treatment of postpartum haemorrhage: a race against time"
+  publisher: "The Lancet"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42285120/"
+  type: paper
+  lang: en
+  published: "2026-06-12"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: pph-epi
+  title: "Postpartum haemorrhage: epidemiology, consequences, and missed opportunities"
+  publisher: "The Lancet"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42285119/"
+  type: paper
+  lang: en
+  published: "2026-06-12"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: birthacc-2025
+  title: "生產事故救濟 2025 年報"
+  publisher: "衛生福利部生產事故救濟專區"
+  url: "https://www.safebirthtw.org.tw/upload/filedata/20251127142005_file_0.pdf"
+  type: government
+  lang: zh-TW
+  published: "2025-12-01"
+  accessed: "2026-12-25"
+- key: emotive
+  title: "Randomized Trial of Early Detection and Treatment of Postpartum Hemorrhage"
+  publisher: "New England Journal of Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37158447/"
+  type: paper
+  lang: en
+  published: "2023-05-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+- key: nhs-stages
+  title: "The stages of labour and birth"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/pregnancy/labour-and-birth/what-happens/the-stages-of-labour-and-birth/"
+  type: government
+  lang: en
+  published: "2025-12-08"
+  accessed: "2026-12-25"
+- key: woman
+  title: "Effect of early tranexamic acid administration on mortality, hysterectomy, and other morbidities in women with post-partum haemorrhage (WOMAN): an international, randomised, double-blind, placebo-controlled trial"
+  publisher: "The Lancet"
+  url: "https://pubmed.ncbi.nlm.nih.gov/28456509/"
+  type: paper
+  lang: en
+  published: "2017-04-26"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mohw-10y
+  title: "生產事故救濟十年有成　打造安心生產、國家保障的新典範"
+  publisher: "衛生福利部"
+  url: "https://www.mohw.gov.tw/cp-16-87086-1.html"
+  type: government
+  lang: zh-TW
+  published: "2026-07-05"
+  accessed: "2026-12-25"
+- key: mohw-acc
+  title: "衛福部公布最新生產事故救濟報告　3 政策方向守護母嬰"
+  publisher: "衛生福利部"
+  url: "https://www.mohw.gov.tw/cp-16-85253-1.html"
+  type: government
+  lang: zh-TW
+  published: "2026-01-24"
+  accessed: "2026-12-25"
+- key: mammy
+  title: "孕產兒關懷網站（免費諮詢專線 0800-870-870）"
+  publisher: "衛生福利部國民健康署"
+  url: "https://mammy.hpa.gov.tw/"
+  type: government
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: txa-previa
+  title: "Prophylactic tranexamic acid for the prevention of postpartum haemorrhage in women with placenta praevia: multicentre, double blind, randomised, placebo controlled, phase 3 trial"
+  publisher: "BMJ"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42128454/"
+  type: paper
+  lang: en
+  published: "2026-05-13"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-28
+  checkedBy: disease-checker-cc
+  checkedOn: "2026-12-25"
+  notes: "逐句比對原文；產後就醫提示改以國健署手冊與孕產兒關懷網站為準，補上止血藥的台灣核准狀態，改正前置胎盤試驗的用藥時間與地點"

@@ -1,0 +1,165 @@
+kind: disease
+nameZh: 子宮外孕
+nameEn: Ectopic pregnancy
+aliases: [異位妊娠, 輸卵管懷孕]
+group: pregnancy-newborn
+depth: short
+codes:
+  icd10: [O00]
+spot: f-torso-ovaries
+picture: female-pelvis
+oneLiner: "受精卵長在子宮外面，多半在輸卵管；一旦破裂會大量內出血，是急症"
+summary: "正常懷孕時，受精卵會在子宮裡著床。子宮外孕是它停在別的地方，最常見的是輸卵管。胚胎在那裡沒有辦法正常長大，懷孕無法繼續，放著不管可能撐破輸卵管，造成危險的內出血。及早發現，可以觀察、用藥或手術，多數人之後還能懷孕。它常常找不到原因，失去孩子的難過也需要時間和陪伴。"
+mechanism:
+  text: "輸卵管負責把卵送到子宮。它如果變窄或堵住，受精卵會卡在半路，就地著床，越長越大就可能把輸卵管撐破。少數會著床在卵巢、子宮頸或腹腔。"
+  src: [nhs-ect, mlp-ect, hpa-bleed]
+causes:
+- text: "很多人找不到原因。輸卵管受過傷的人風險較高：骨盆腔發炎、披衣菌等性傳染病、輸卵管或骨盆腔手術、子宮內膜異位症，或以前有過子宮外孕（再發約 10%）。"
+  src: [nhs-ect, mlp-ect]
+- text: "35 歲以上、抽菸、接受不孕治療也有關。裝避孕器很少懷孕，但萬一懷孕，是子宮外孕的機會比較高。"
+  src: [nhs-ect, mlp-ect]
+signs:
+- text: "多在懷孕第 4 到 12 週出現：月經沒來、單側下腹痛、陰道出血或褐色分泌物、肩膀尖端痛。有些人沒有症狀。國健署的手冊寫明，懷孕期間陰道出血（不管量多少）、持續或劇烈的腹痛，都應該立即就醫；可能懷孕但還沒驗的人也一樣。"
+  src: [hpa-momhealth, nhs-ect]
+- text: "突然劇烈腹痛、頭很暈或昏倒、想吐、臉色很蒼白，可能是輸卵管破了。內出血太多會休克，要立刻撥 119 或去急診。"
+  src: [nhs-ect, hpa-bleed]
+detection:
+- text: "陰道超音波看胚囊在哪裡，再抽血驗懷孕荷爾蒙 hCG。太早的時候照不到，要隔幾天再驗，看數值怎麼變化。"
+  src: [hpa-bleed, nhs-ect]
+numbers:
+- label: "英國懷孕中是子宮外孕的比例"
+  value: "約 90 次中有 1 次"
+  asOf: "2026-08-19"
+  src: nhs-ect
+  basis: official
+  note: "一年約 11,000 次。破裂造成死亡在英國極少見"
+care:
+- when: "沒有破裂、病情穩定"
+  text: "依疼痛、大小和 hCG 高低決定。病灶小、hCG 低的可以觀察或用藥，都要能按時回診抽血，直到數值歸零。"
+  src: [nice-126-ect]
+- when: "很痛、較大或已經破裂"
+  text: "直接手術。英國指引也建議，看得到胎兒心跳或 hCG 很高的人先手術。"
+  src: [nice-126-ect, nhs-ect]
+treatments:
+- kind: watch
+  title: "觀察"
+  text: "有些會自己停止並被身體吸收。英國指引說，在合適的人身上，觀察和用藥的破裂風險看來沒有差別，但這方面的證據有限；觀察期間如果變嚴重，要馬上住院。"
+  src: [nice-126-ect, nhs-ect]
+- kind: drug
+  title: "methotrexate"
+  text: "打一針讓細胞停止分裂。約三成的人後來仍需要手術。用藥後要隔一段時間才能再懷孕，因為藥可能傷害胎兒。台灣有這種藥，但許可證沒有列子宮外孕，屬於仿單以外的使用。"
+  src: [nhs-ect, gem3, nice-126-ect, tfda]
+- kind: surgery
+  title: "腹腔鏡手術"
+  text: "通常切除那一側的輸卵管。ESEP 試驗的 446 人，另一側輸卵管都健康，保留輸卵管和切除的人，後來自然懷孕並持續下去的比例是 60.7% 和 56.2%，統計上沒有差別。"
+  src: [nhs-ect, esep]
+taiwan:
+- text: "健保資料研究發現，得過子宮外孕的人，前 5 年的懷孕率比沒得過的人低，到第 10 至 14 年反而超過。下次懷孕時請儘早告訴醫師，早一點照超音波確認位置。"
+  src: [tw-ect-fert, nhs-ect]
+research:
+- title: "加上標靶藥沒有比較好"
+  stage: clinical
+  text: "GEM3 試驗的 328 人都用 methotrexate，一半再加肺癌藥 gefitinib，一半加安慰劑。後來需要手術的是 30% 和 29%，沒有差別，加藥的人腹瀉和疹子較多。2023 年發表。"
+  src: [gem3]
+- title: "改用 letrozole"
+  stage: clinical
+  text: "這種乳癌藥會降低雌激素。2026 年 6 月的回顧合併 8 項小型研究、548 人，單獨使用的成功率略高於 methotrexate，抽血的肝功能和血小板也比較好。研究規模小，還要更大、更嚴謹的試驗確認。台灣沒有核准這個用途。"
+  src: [letro-ect, tfda]
+trials:
+  cond: "Ectopic Pregnancy AND NOT Autonomous Cortisol Secretion"
+related: [miscarriage, pelvic-inflammatory-disease, gonorrhea-chlamydia, endometriosis, infertility]
+glossary: [hormone, placebo, targeted-therapy]
+sources:
+- key: hpa-momhealth
+  title: "孕媽咪健康手冊（2026 年 6 月版）"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.hpa.gov.tw/Pages/EBook.aspx?nodeid=4842"
+  type: government
+  lang: zh-TW
+  published: "2026-06"
+  accessed: "2026-12-25"
+  note: "危險徵兆見第 13 頁。"
+- key: nhs-ect
+  title: "Ectopic pregnancy"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/ectopic-pregnancy/"
+  type: government
+  lang: en
+  published: "2026-08-19"
+  accessed: "2026-12-25"
+- key: mlp-ect
+  title: "Ectopic Pregnancy（Health Topics）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/ectopicpregnancy.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: hpa-bleed
+  title: "別讓產前出血影響妳的好孕氣"
+  publisher: "衛生福利部國民健康署孕產兒關懷網站"
+  url: "https://mammy.hpa.gov.tw/Articles/15/2037"
+  type: government
+  lang: zh-TW
+  published: "2021-11-15"
+  accessed: "2026-12-25"
+- key: nice-126-ect
+  title: "Ectopic pregnancy and miscarriage: Management of tubal ectopic pregnancy（NG126）"
+  publisher: "英國國家健康暨照護卓越研究院（NICE）"
+  url: "https://www.nice.org.uk/guidance/ng126/chapter/Management-of-tubal-ectopic-pregnancy"
+  type: government
+  lang: en
+  published: "2026-06-17"
+  accessed: "2026-12-25"
+- key: gem3
+  title: "Combination of gefitinib and methotrexate to treat tubal ectopic pregnancy (GEM3): a multicentre, randomised, double-blind, placebo-controlled trial"
+  publisher: "The Lancet"
+  url: "https://pubmed.ncbi.nlm.nih.gov/36738759/"
+  type: paper
+  lang: en
+  published: "2023-02-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+- key: esep
+  title: "Salpingotomy versus salpingectomy in women with tubal pregnancy (ESEP study): an open-label, multicentre, randomised controlled trial"
+  publisher: "The Lancet"
+  url: "https://pubmed.ncbi.nlm.nih.gov/24499812/"
+  type: paper
+  lang: en
+  published: "2014-02-03"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-ect-fert
+  title: "Long-term follow up of fecundability after ectopic pregnancy in Taiwan: a nationwide population-based study"
+  publisher: "Frontiers in Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39512620/"
+  type: paper
+  lang: en
+  published: "2024-10-24"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: letro-ect
+  title: "The efficacy of letrozole in the medical management of ectopic pregnancy: a systematic review and meta-analysis"
+  publisher: "European Journal of Clinical Pharmacology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42362983/"
+  type: paper
+  lang: en
+  published: "2026-06-27"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-28
+  checkedBy: disease-checker-cc
+  checkedOn: "2026-12-25"
+  notes: "逐句比對原文；就醫提示改以國健署孕媽咪健康手冊為準，119 的情形補上休克風險，補清楚 ESEP 與台灣研究的比較對象和時間"

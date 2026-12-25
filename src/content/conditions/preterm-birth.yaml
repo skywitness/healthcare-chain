@@ -1,0 +1,429 @@
+kind: disease
+nameZh: 早產
+nameEn: Preterm birth
+aliases: [早產兒, 未足月生產]
+group: pregnancy-newborn
+depth: full
+codes:
+  icd10: [O60, P07]
+spot: f-torso-uterus
+picture: uterus
+oneLiner: "懷孕滿 20 週、未滿 37 週就生產，約一半找不到原因，不是媽媽的錯"
+summary: "早產是指懷孕滿 20 週、未滿 37 週就生產。2025 年台灣每 100 名活產嬰兒約有 11 名早產。國健署在衛教手冊裡寫得很明白：早產不是誰的錯，約一半查不出原因。越早出生，肺、腦、腸道和眼睛越不成熟，問題也越多；最多的是 34 週以後的晚期早產，情況通常好得多。規律宮縮、陰道出血或破水，都要立即就醫。治療的重點是爭取幾天時間，讓媽媽用藥幫寶寶的肺和腦做準備，並送到有新生兒加護病房的醫院。"
+mechanism:
+  text: "足月前子宮就開始規律收縮，或子宮頸提早變短、打開，或羊膜先破，生產就會提前。有時是母親或寶寶有危險，醫師決定提早生。最後幾週寶寶的肺、腦和肝還在發育，所以每多待幾天都有差別。"
+  src: [nichd-ptb, nichd-ptb-cause, hpa-ptb-book]
+types:
+- name: "晚期早產"
+  nameEn: Late preterm
+  text: "34 到 36 週出生，美國的資料占早產兒七成以上。結果通常比更早出生的好，但第一年的死亡風險仍比足月兒高。"
+  src: [nichd-ptb]
+- name: "未滿 32 週"
+  nameEn: Very and extremely preterm
+  text: "世界衛生組織再分成 28 到 31 週，以及未滿 28 週兩組。週數越短，腦出血、慢性肺病、視網膜病變和腸道壞死的機會越大。"
+  src: [who-ptb, hpa-pt-home]
+- name: "自發性早產"
+  nameEn: Spontaneous preterm birth
+  text: "陣痛或破水自己提早發生，大多數早產屬於這一種，原因常常不明。"
+  src: [who-ptb, nichd-ptb-cause]
+- name: "醫療上需要的提早生產"
+  nameEn: Medically indicated preterm birth
+  text: "例如嚴重子癲前症，繼續懷孕對母親或寶寶更危險，所以催生或剖腹。"
+  src: [nichd-ptb-cause, who-ptb]
+causes:
+- text: "約一半找不到原因。找得到的，國健署歸成五類：感染、子宮被撐得太大（多胞胎、羊水過多）、妊娠併發症、母親原有的疾病，以及子宮頸閉鎖不全。"
+  src: [hpa-ptb-book]
+- text: "以前早產過，是最能預測下一次早產的因素之一。懷雙胞胎或三胞胎、子宮頸偏短，風險也高。"
+  src: [nichd-ptb-cause, nichd-ptb-risk]
+- text: "高血壓、糖尿病、泌尿道或陰道感染、前置胎盤，都會增加機會，可以在產檢時發現並處理。"
+  src: [nichd-ptb-risk, who-ptb]
+- text: "年齡有影響。台灣 2025 年，25 到 29 歲產婦的活產嬰兒有 8.9% 早產，40 到 44 歲是 15.4%。"
+  src: [hpa-birth]
+- text: "菸、二手菸和酒會增加風險。長時間站立工作、壓力大也和早產有關，這些需要家人和職場一起分擔，不該由孕婦一個人承受。"
+  src: [hpa-ptb, nichd-ptb-risk]
+signs:
+- text: "國健署列出三個徵兆：一小時內有 6 次以上宮縮，像經痛那樣悶痛，休息一小時也沒有改善；陰道出血，不管是大量，還是少量但一直有；陰道流出大量像水的液體，可能是破水。"
+  src: [hpa-ptb-book]
+- text: "未滿 37 週出現其中一項，就應立即就醫；胎動停止，或比平常少一半，也一樣。半夜或出血量多，直接去急診。出血多到很快浸濕衛生棉、肚子劇痛或快要昏倒時，立刻撥 119。"
+  src: [hpa-momhealth, hpa-ptb, hpa-ptb-book, nhs-bleed]
+detection:
+- text: "醫師會看宮縮的規律、檢查子宮頸有沒有變薄打開，並監測寶寶的心跳。"
+  src: [nichd-ptb-dx, nhs-ptb]
+- text: "用陰道超音波量子宮頸長度，或驗陰道分泌物裡的胎兒纖維連接蛋白。這兩項主要用來排除：結果正常，近幾天內生產的機會很低。"
+  src: [nichd-ptb-dx, nice-25]
+- text: "台灣的公費產檢在懷孕 16、20、24 週安排早產的衛教，超音波也會確認胎數、胎盤位置和羊水量。"
+  src: [hpa-prenatal]
+numbers:
+- label: "台灣早產兒占活產的比例"
+  value: "10.8%"
+  asOf: "2025"
+  src: hpa-birth
+  basis: official
+  note: "108,544 名活產嬰兒中，11,730 名未滿 37 週；2004 年是 8.9%"
+- label: "台灣極低出生體重早產兒存活出院"
+  value: "9,243 名中的 8,044 名"
+  asOf: "2017"
+  src: tpfn
+  basis: study
+  note: "2011 到 2017 年登錄，出生體重 1,500 公克以下，約 87%"
+- label: "全球一年的早產兒"
+  value: "約 1,340 萬名"
+  asOf: "2020"
+  src: who-ptb
+  basis: official
+  note: "各國的比例從 4% 到 16% 不等"
+care:
+- when: "有早產的徵兆"
+  text: "先確認是不是真的要生了。需要時用藥讓宮縮慢下來，目的是爭取時間打類固醇、把孕婦轉到有新生兒加護病房的醫院，不是一直拖到足月。"
+  src: [nhs-ptb, who-ptb, nice-25]
+- when: "已經破水、還沒陣痛"
+  text: "給抗生素預防感染，多半先住院觀察。若驗出乙型鏈球菌，又在 34 到 37 週之間，會建議直接生產。"
+  src: [nhs-ptb, nice-25]
+- when: "醫師請妳在家安胎"
+  text: "沒有破水、出血或宮縮時，可以下床走動。長期臥床並不能預防早產，有些人反而更容易早產，還會增加肌肉無力和血栓的機會。"
+  src: [hpa-ptb-book, nichd-ptb-tx]
+- when: "寶寶出生以後"
+  text: "幫忙呼吸、保暖、餵母乳、預防感染，並讓父母儘早和寶寶肌膚接觸。出院後要定期追蹤生長、視力、聽力和動作、語言發展，發現落後就能早一點開始療育。"
+  src: [who-ptb, hpa-pt-home, hpa-pt-fu]
+treatments:
+- kind: drug
+  title: "類固醇：讓肺先成熟"
+  text: "生產前打給媽媽。考科藍回顧整理 27 項試驗、11,272 名孕婦，和沒有用的人相比，新生兒死亡少 22%，呼吸窘迫症候群少 29%（都是相對風險）；媽媽的感染沒有明顯增加。"
+  src: [acs-coch]
+- kind: drug
+  title: "硫酸鎂：保護腦部"
+  text: "預期會在 34 週前生產時給媽媽。6 項試驗、約 6,100 名孩子合起來看，兩歲前診斷腦性麻痺的比例比安慰劑組少 29%，約每 60 名孩子少 1 名。死亡率差別不大，到學齡時的好處還不確定。因為副作用而停藥的媽媽比較多。"
+  src: [mg-coch, nice-25]
+- kind: drug
+  title: "安胎藥"
+  text: "讓子宮放鬆。台灣核准 atosiban 用來延遲早產；英國指引先用 nifedipine，這是仿單以外的使用。它的作用是爭取時間，2025 年的大型試驗沒有看到 atosiban 讓寶寶更健康。"
+  src: [tfda, nice-25, apostel8]
+- kind: hormone
+  title: "黃體素：預防"
+  text: "給曾經早產或子宮頸偏短的單胞胎孕婦。9 項試驗、3,769 人合計，陰道用黃體素讓 34 週前早產少 22%；對雙胞胎沒有幫助。另一種注射劑 Makena 曾在美國加速核准，因為後續試驗沒有證實效果，2023 年撤銷。台灣的黃體素許可證沒有寫明子宮頸偏短這個用途。"
+  src: [eppic, fda-makena, nice-25, tfda]
+- kind: surgery
+  title: "子宮頸環紮"
+  text: "把子宮頸縫起來，接近預產期再拆線。英國指引用在子宮頸偏短，而且以前早產過，或在孕中期失去過寶寶的人。"
+  src: [nichd-ptb-tx, nice-25]
+- kind: drug
+  title: "照顧寶寶的藥"
+  text: "台灣有許可證的包括：治療呼吸窘迫的表面張力素（從氣管送進肺）、治療呼吸暫停的咖啡因，以及讓心臟旁的動脈導管關閉的 ibuprofen 針劑。"
+  src: [tfda]
+- kind: supportive
+  title: "袋鼠式照護"
+  text: "寶寶貼在父母胸口，皮膚碰皮膚。五國 3,211 名出生體重 1 到 1.8 公斤的嬰兒隨機分組，一出生就開始的，28 天內死亡 12.0%；等病情穩定才開始的，15.7%。"
+  src: [kmc, who-ptb]
+taiwan:
+- text: "健保給付安胎藥 atosiban，限懷孕 24 到 33 週、有規律宮縮而且子宮頸已經有變化的人，並且要先用過 ritodrine 效果不好，或屬於容易出現嚴重副作用的高風險孕婦。"
+  src: [nhi-atosiban]
+- text: "國健署的居家照護計畫，收出生體重偏低或有特殊健康情況的早產兒，出院前就開始評估，之後用家訪、視訊和電話陪伴，最長到矯正年齡 2 歲，不另外收費。2025 年 9 月底有 81 家合作醫院。"
+  src: [mohw-preterm, hpa-pt-home]
+- text: "健保也給付早產兒視網膜病變用藥、母乳補充品和預防呼吸道融合病毒的單株抗體，各有條件。孕婦有問題可以打國健署免費專線 0800-870-870。"
+  src: [mohw-preterm, mammy]
+research:
+- title: "安胎藥真的對寶寶有好處嗎"
+  stage: clinical
+  text: "APOSTEL 8 試驗把 30 到 33 週有早產跡象的 752 名孕婦，隨機分成 atosiban 和安慰劑。寶寶死亡或有嚴重併發症的比例是 8% 對 9%，沒有差別，媽媽的不良事件也相近。研究者認為，這個週數不該人人都用。2025 年 3 月發表。"
+  src: [apostel8]
+- title: "抽血找出低風險孕婦裡的高風險者"
+  stage: clinical
+  text: "美國 PRIME 試驗在懷孕 18 到 20 週抽血，算出風險高的人給黃體素、阿斯匹靈和護理師每週電話關心。4,806 人的分析裡，寶寶併發症的勝算少 20%，住院也短一些。這是檢測公司主辦的試驗，而且幾項措施一起做，分不出哪一項有用。2026 年 1 月發表。"
+  src: [prime, ct-prime]
+- title: "動脈導管沒關，不一定要馬上用藥"
+  stage: clinical
+  text: "482 名極早產兒隨機分組，先觀察，或直接用藥讓導管關閉。死亡或慢性肺病的比例相近（80.9% 對 79.6%），但先觀察的死亡較少，4.1% 對 9.6%，試驗因此提前停止。2026 年 2 月發表，可能會改變做法。"
+  src: [pda-trial]
+- title: "人工子宮"
+  stage: lab
+  text: "2017 年，美國團隊把相當於人類極早產階段的小羊，放在裝滿液體的袋子裡，用臍帶連接供氧，維持了最多 4 週，肺和腦都繼續發育。目的是當作早產兒的過渡，不是取代懷孕。目前還是動物實驗。"
+  src: [lamb]
+genes:
+- symbol: EBF1
+  text: "比對四萬多名歐洲裔婦女的基因，發現它附近的變化和懷孕長短、早產都有關，而且作用來自媽媽的基因。"
+  src: [gwas-ptb]
+- symbol: EEFSEC
+  text: "同一項研究發現的另一個基因。這幾個基因過去已知和子宮發育、母親的營養、血管控制有關。"
+  src: [gwas-ptb]
+- symbol: AGTR2
+  text: "和前兩個基因一樣，與懷孕長短、早產都有關，但還不能用來預測誰會早產。"
+  src: [gwas-ptb]
+trials:
+  cond: "Preterm Birth AND NOT Premature Ejaculation"
+related: [preeclampsia, gestational-diabetes, rsv, cerebral-palsy, neonatal-jaundice, miscarriage, postpartum-depression]
+glossary: [hormone, randomization, placebo, control-group, relative-absolute-risk, accelerated-approval, nhi-taiwan]
+sources:
+- key: hpa-momhealth
+  title: "孕媽咪健康手冊（2026 年 6 月版）"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.hpa.gov.tw/Pages/EBook.aspx?nodeid=4842"
+  type: government
+  lang: zh-TW
+  published: "2026-06"
+  accessed: "2026-12-25"
+  note: "危險徵兆見第 13 頁，早產見第 44 頁。"
+- key: nichd-ptb
+  title: "About Preterm Labor and Birth"
+  publisher: "美國國家兒童健康與人類發展研究所（NICHD）"
+  url: "https://www.nichd.nih.gov/health/topics/preterm/conditioninfo/default"
+  type: government
+  lang: en
+  published: "2023-05-09"
+  accessed: "2026-12-25"
+- key: nichd-ptb-cause
+  title: "What causes preterm labor and birth?"
+  publisher: "美國國家兒童健康與人類發展研究所（NICHD）"
+  url: "https://www.nichd.nih.gov/health/topics/preterm/conditioninfo/causes"
+  type: government
+  lang: en
+  published: "2023-05-09"
+  accessed: "2026-12-25"
+- key: hpa-ptb-book
+  title: "孕媽咪衛教手冊：難以預料的狀況題"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.hpa.gov.tw/Pages/ashx/GetFile.ashx?lang=c&type=1&sid=61666b7379de42959febe3c13d4723c4"
+  type: government
+  lang: zh-TW
+  published: "2026-06"
+  accessed: "2026-12-25"
+- key: who-ptb
+  title: "Preterm birth"
+  publisher: "世界衛生組織（WHO）"
+  url: "https://www.who.int/news-room/fact-sheets/detail/preterm-birth"
+  type: government
+  lang: en
+  published: "2023-05-10"
+  accessed: "2026-12-25"
+- key: hpa-pt-home
+  title: "新生兒-早產兒居家照護錦囊(1)"
+  publisher: "衛生福利部國民健康署孕產兒關懷網站"
+  url: "https://mammy.hpa.gov.tw/Articles/1017/3622"
+  type: government
+  lang: zh-TW
+  published: "2025-08-21"
+  accessed: "2026-12-25"
+- key: nichd-ptb-risk
+  title: "What are the risk factors for preterm labor and birth?"
+  publisher: "美國國家兒童健康與人類發展研究所（NICHD）"
+  url: "https://www.nichd.nih.gov/health/topics/preterm/conditioninfo/who_risk"
+  type: government
+  lang: en
+  published: "2026-11-18"
+  accessed: "2026-12-25"
+- key: hpa-birth
+  title: "114 年出生通報統計年報"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=649&pid=20268"
+  type: government
+  lang: zh-TW
+  published: "2026-08"
+  accessed: "2026-12-25"
+  note: "PDF 附件。懷孕週數見表 1.13、4.4 與歷年表 7.3。"
+- key: hpa-ptb
+  title: "寶寶提早報到問題多！準媽媽如何辨別早產徵兆？"
+  publisher: "衛生福利部國民健康署孕產兒關懷網站"
+  url: "https://mammy.hpa.gov.tw/Articles/14/3567"
+  type: government
+  lang: zh-TW
+  published: "2025-06-11"
+  accessed: "2026-12-25"
+- key: nhs-bleed
+  title: "Vaginal bleeding in pregnancy"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/vaginal-bleeding/"
+  type: government
+  lang: en
+  published: "2026-02-17"
+  accessed: "2026-12-25"
+- key: nichd-ptb-dx
+  title: "How do health care providers diagnose preterm labor?"
+  publisher: "美國國家兒童健康與人類發展研究所（NICHD）"
+  url: "https://www.nichd.nih.gov/health/topics/preterm/conditioninfo/diagnosed"
+  type: government
+  lang: en
+  published: "2023-05-09"
+  accessed: "2026-12-25"
+- key: nhs-ptb
+  title: "Premature labour and birth"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/pregnancy/labour-and-birth/signs-of-labour/premature-labour-and-birth/"
+  type: government
+  lang: en
+  published: "2026-04-29"
+  accessed: "2026-12-25"
+- key: nice-25
+  title: "Preterm labour and birth（NG25）"
+  publisher: "英國國家健康暨照護卓越研究院（NICE）"
+  url: "https://www.nice.org.uk/guidance/ng25/chapter/Recommendations"
+  type: government
+  lang: en
+  published: "2022-06-10"
+  accessed: "2026-12-25"
+- key: hpa-prenatal
+  title: "孕婦產前檢查項目及補助金額"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=194"
+  type: government
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: tpfn
+  title: "Medical Needs of Very-Low-Birth-Weight Preterm Infants Post-Discharge: A Population-Based Study in Taiwan"
+  publisher: "Neonatology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40334647/"
+  type: paper
+  lang: en
+  published: "2025-05-07"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nichd-ptb-tx
+  title: "What treatments are used to prevent preterm labor and birth?"
+  publisher: "美國國家兒童健康與人類發展研究所（NICHD）"
+  url: "https://www.nichd.nih.gov/health/topics/preterm/conditioninfo/treatments"
+  type: government
+  lang: en
+  published: "2026-11-18"
+  accessed: "2026-12-25"
+- key: hpa-pt-fu
+  title: "早產兒追蹤檢查很重要"
+  publisher: "衛生福利部國民健康署孕產兒關懷網站"
+  url: "https://mammy.hpa.gov.tw/Articles/1017/1928"
+  type: government
+  lang: zh-TW
+  published: "2021-10-28"
+  accessed: "2026-12-25"
+- key: acs-coch
+  title: "Antenatal corticosteroids for accelerating fetal lung maturation for women at risk of preterm birth"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/33368142/"
+  type: paper
+  lang: en
+  published: "2020-12-25"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mg-coch
+  title: "Magnesium sulphate for women at risk of preterm birth for neuroprotection of the fetus"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42689525/"
+  type: paper
+  lang: en
+  published: "2026-09-03"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+- key: apostel8
+  title: "Atosiban versus placebo for threatened preterm birth (APOSTEL 8): a multicentre, randomised controlled trial"
+  publisher: "The Lancet"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40049187/"
+  type: paper
+  lang: en
+  published: "2025-03-03"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: eppic
+  title: "Evaluating Progestogens for Preventing Preterm birth International Collaborative (EPPPIC): meta-analysis of individual participant data from randomised controlled trials"
+  publisher: "The Lancet"
+  url: "https://pubmed.ncbi.nlm.nih.gov/33773630/"
+  type: paper
+  lang: en
+  published: "2021-03-27"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: fda-makena
+  title: "FDA Commissioner and Chief Scientist Announce Decision to Withdraw Approval of Makena"
+  publisher: "美國 FDA"
+  url: "https://www.fda.gov/news-events/press-announcements/fda-commissioner-and-chief-scientist-announce-decision-withdraw-approval-makena"
+  type: regulator
+  lang: en
+  published: "2023-04-06"
+  accessed: "2026-12-25"
+- key: kmc
+  title: "Immediate \"Kangaroo Mother Care\" and Survival of Infants with Low Birth Weight"
+  publisher: "New England Journal of Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/34038632/"
+  type: paper
+  lang: en
+  published: "2021-05-27"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-atosiban
+  title: "藥品給付規定 15.2 Atosiban"
+  publisher: "中央健康保險署條文（事審救星逐字轉載）"
+  url: "https://nhi.hematology.tw/d/15.2"
+  type: law
+  lang: zh-TW
+  published: "2025-08-01"
+  accessed: "2026-12-25"
+- key: mohw-preterm
+  title: "2025 臺東世界早產兒日　點亮紫色希望之光"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.mohw.gov.tw/cp-16-84531-1.html"
+  type: government
+  lang: zh-TW
+  published: "2025-11-15"
+  accessed: "2026-12-25"
+- key: mammy
+  title: "孕產兒關懷網站（免費諮詢專線 0800-870-870）"
+  publisher: "衛生福利部國民健康署"
+  url: "https://mammy.hpa.gov.tw/"
+  type: government
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: prime
+  title: "Neonatal impact of maternal biomarker screening for risk of preterm birth with targeted interventions (PRIME): A multicenter, randomized, controlled trial"
+  publisher: "Pregnancy"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42597049/"
+  type: paper
+  lang: en
+  published: "2026-01-06"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ct-prime
+  title: "Prematurity Risk Assessment Combined With Clinical Interventions for Improving Neonatal outcoMEs（NCT04301518）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT04301518"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: pda-trial
+  title: "Expectant Management vs Medication for Patent Ductus Arteriosus in Preterm Infants: The PDA Randomized Clinical Trial"
+  publisher: "JAMA"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41364689/"
+  type: paper
+  lang: en
+  published: "2026-02-17"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: lamb
+  title: "An extra-uterine system to physiologically support the extreme premature lamb"
+  publisher: "Nature Communications"
+  url: "https://pubmed.ncbi.nlm.nih.gov/28440792/"
+  type: paper
+  lang: en
+  published: "2017-04-25"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: gwas-ptb
+  title: "Genetic Associations with Gestational Duration and Spontaneous Preterm Birth"
+  publisher: "New England Journal of Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/28877031/"
+  type: paper
+  lang: en
+  published: "2017-09-06"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-28
+  checkedBy: disease-checker-cc
+  checkedOn: "2026-12-25"
+  notes: "逐句比對原文；就醫提示改以國健署孕媽咪健康手冊為準並補上胎動減少，改正硫酸鎂的分母並補副作用與學齡結果，改正環紮的對象條件與居家照護計畫的收案對象"
