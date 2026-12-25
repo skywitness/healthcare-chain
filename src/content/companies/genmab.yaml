@@ -1,0 +1,58 @@
+depth: brief
+name: Genmab A/S
+nameZh: Genmab
+aliases: [GMAB]
+website: https://www.genmab.com
+hq: { cityZh: 丹麥哥本哈根, country: DK }
+region: EU
+founded: 1999
+ownership: listed
+listings:
+  - { exchange: OMX, ticker: GMAB }
+  - { exchange: NASDAQ, ticker: GMAB }
+primarySegment: biotech
+segments: [biotech]
+role: 丹麥的抗體藥公司，發明抗體後授權給嬌生、諾華等大藥廠，靠抽權利金賺錢
+summary: Genmab 發明了多發性骨髓瘤用藥 Darzalex，交給嬌生開發和銷售，自己依銷售額抽 12% 到 20% 的權利金。2026 年前三季營收 32.4 億美元，權利金就占 27.0 億。它正努力改成自己賣藥：和艾伯維共同銷售淋巴瘤用藥 Epkinly，2025 年 12 月又買下荷蘭的 Merus，取得頭頸癌候選藥 petosemtamab。
+products:
+  - name: Darzalex（daratumumab）
+    nameZh: 兆科
+    category: 單株抗體
+    description: 用於多發性骨髓瘤，由嬌生取得全球獨家授權並銷售，Genmab 收權利金。
+    src: q3-report
+  - name: Epkinly／Tepkinly（epcoritamab）
+    nameZh: 艾可來
+    category: 雙特異性抗體
+    description: 用於復發或難治的淋巴瘤，一端抓住癌細胞、一端抓住 T 細胞，與艾伯維共同開發。
+    src: q3-report
+  - name: Tivdak（tisotumab vedotin）
+    nameZh: 緹樂
+    category: 抗體藥物複合體
+    description: 用於化療後惡化的子宮頸癌，與輝瑞共同開發。
+    src: q3-report
+  - name: Petosemtamab
+    category: 試驗中的雙特異性抗體
+    description: 用於頭頸癌與大腸癌，有四項三期試驗，各國都還沒核准。
+    src: q3-report
+facts:
+  - { label: 2025 年營收, value: 37.2 億美元, asOf: "2025-12-31", src: sec-facts, basis: company }
+  - { label: 2026 年前三季權利金收入, value: 27.0 億美元, asOf: "2026-09-30", src: q3-report, note: "同期總營收 32.4 億美元", basis: company }
+  - { label: petosemtamab 頭頸癌三期收案, value: 699 人, asOf: "2026-12-25", src: hn1-reg, note: 與 pembrolizumab 併用，隨機分兩組, basis: official }
+timeline:
+  - { date: "2025-12-12", title: 完成收購荷蘭抗體公司 Merus, detail: "為此借款 55 億美元。", kind: acquisition, src: q3-report }
+  - { date: "2026-10-28", title: petosemtamab 頭頸癌三期試驗達到主要終點, detail: "收 699 人，加上 pembrolizumab 一起用，對照組只用 pembrolizumab，比的是存活時間與腫瘤縮小的比率。這是首次期中分析，公司說沒有新的安全問題，但還沒公布副作用數字與完整結果。", kind: trial, src: hn1 }
+  - { date: "2026-12-04", title: 延後在美國送件申請 Epkinly 的淋巴瘤第一線用途, detail: "美國 FDA 看過三期資料後，公司決定另請獨立單位重新評估。", kind: other, src: epcor }
+relationships:
+  - { company: johnson-johnson, type: partner, note: 取得 Darzalex 全球獨家授權並付權利金, src: q3-report }
+  - { company: novartis, type: partner, note: 銷售 Kesimpta 並付權利金, src: q3-report }
+  - { company: abbvie, type: partner, note: 共同開發與銷售 epcoritamab, src: q3-report }
+  - { company: pfizer, type: partner, note: 共同開發 Tivdak, src: q3-report }
+sources:
+  - { key: q3-report, title: "Interim Report for the Nine Months Ended September 30, 2026", publisher: Genmab, url: "https://via.ritzau.dk/files/90446/15272788/600911/en", type: filing, lang: en, published: "2026-11-05", accessed: "2026-12-25" }
+  - { key: hn1, title: "Genmab Announces Statistically Significant, Clinically Meaningful Improvement in Overall Survival and Objective Response with Petosemtamab Combination at First Interim Analysis", publisher: Genmab（Finviz 轉載新聞稿）, url: "https://finviz.com/news/410089/genmab-announces-statistically-significant-clinically-meaningful-improvement-in-overall-survival-and-objective-response-with-petosemtamab-combination-at-first-interim-analysis-in-first-line-rm-patients-with-pd-l1-head-and-neck-cancer", type: press-release, lang: en, published: "2026-10-28", accessed: "2026-12-25" }
+  - { key: hn1-reg, title: "LiGeR-HN1（NCT06525220）", publisher: ClinicalTrials.gov, url: "https://clinicaltrials.gov/study/NCT06525220", type: registry, lang: en, accessed: "2026-12-25" }
+  - { key: epcor, title: "Genmab and AbbVie Provide Update on Epcoritamab Regulatory Timeline", publisher: Genmab、AbbVie（Morningstar 轉載新聞稿）, url: "https://www.morningstar.com/news/globe-newswire/1001316917/genmab-and-abbvie-provide-update-on-epcoritamab-regulatory-timeline", type: press-release, lang: en, published: "2026-12-04", accessed: "2026-12-25" }
+  - { key: sec-facts, title: "Genmab A/S：年報 XBRL 數據（companyfacts）", publisher: 美國證券交易委員會（SEC）, url: "https://data.sec.gov/api/xbrl/companyfacts/CIK0001434265.json", type: filing, lang: en, accessed: "2026-12-25" }
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: writer-intl-1, checkedBy: checker-intl-1, checkedOn: "2026-12-25" }

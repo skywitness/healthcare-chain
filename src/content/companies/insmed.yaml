@@ -1,0 +1,47 @@
+depth: brief
+name: Insmed Incorporated
+nameZh: Insmed
+aliases: [INSM]
+website: https://insmed.com
+hq: { cityZh: 紐澤西州布里奇沃特, country: US }
+region: US
+ownership: listed
+listings:
+  - { exchange: NASDAQ, ticker: INSM }
+primarySegment: biotech
+segments: [biotech]
+role: 專做慢性肺病用藥的美國公司，2026 年 11 月和賽諾菲簽下收購協議，尚未完成
+summary: Insmed 有兩個上市的藥，都治療長期肺病。Brinsupri 在 2025 年 8 月取得美國核准，用於支氣管擴張症，2026 年第三季賣了 4 億美元；Arikayce 是吸入型抗生素，用於一種難治的肺部感染。賽諾菲在 2026 年 11 月宣布以約 410 億美元收購它，要等股東與主管機關同意，預計 2027 年上半年完成，現在仍是獨立公司。
+products:
+  - name: Brinsupri（brensocatib）
+    category: 口服小分子藥
+    description: 用於非囊性纖維化支氣管擴張症，作用是抑制讓白血球釋出發炎蛋白的酵素 DPP1。美、歐、英、日已核准，台灣查無許可證。
+    src: q3-2026
+  - name: Arikayce
+    category: 吸入型抗生素
+    description: 用於治療選擇有限的 MAC 肺病（一種非結核分枝桿菌感染）。美國屬加速核准，仿單寫明臨床益處還沒確立。台灣查無許可證。
+    src: arikayce-label
+  - name: TPIP
+    category: 試驗中的吸入藥
+    description: 用於肺動脈高壓與肺纖維化，正在做三期試驗，還沒核准。
+    src: deal
+facts:
+  - { label: 2025 年營收, value: 6.06 億美元, asOf: "2025-12-31", src: sec-facts, basis: company }
+  - { label: 2026 年第三季營收, value: 5.24 億美元, asOf: "2026-09-30", src: q3-2026, note: "Brinsupri 4.00 億、Arikayce 1.24 億美元", basis: company }
+  - { label: Brinsupri 台灣許可證, value: 查無, asOf: "2026-12-25", src: tfda, basis: official }
+timeline:
+  - { date: "2025-08-12", title: Brinsupri 取得美國 FDA 核准, kind: approval, src: fda-brinsupri }
+  - { date: "2025-11-18", title: Brinsupri 取得歐盟上市許可, kind: approval, src: ema-brinsupri }
+  - { date: "2026-09", title: 美國 FDA 受理 Arikayce 擴大適用病人的申請, detail: "目標是所有 MAC 肺病病人，FDA 預計 2027 年 1 月 28 日前決定，現在還沒核准。", kind: other, src: q3-2026 }
+  - { date: "2026-11-24", title: 賽諾菲宣布以約 410 億美元收購 Insmed, detail: "尚未完成，需要 Insmed 股東與美國等地主管機關同意，預計 2027 年上半年完成。", kind: deal, src: deal }
+sources:
+  - { key: deal, title: "Sanofi to acquire Insmed in strategic step that strengthens long-term future", publisher: Sanofi, url: "https://www.sanofi.com/en/media-room/press-releases/2026/2026-11-24-06-30-00-3409002", type: press-release, lang: en, published: "2026-11-24", accessed: "2026-12-25" }
+  - { key: q3-2026, title: "Insmed Reports Third-Quarter 2026 Financial Results and Provides Business Update", publisher: Insmed（Finviz 轉載新聞稿）, url: "https://finviz.com/news/411257/insmed-reports-third-quarter-2026-financial-results-and-provides-business-update", type: press-release, lang: en, published: "2026-10-29", accessed: "2026-12-25" }
+  - { key: fda-brinsupri, title: "Drugs@FDA：Brinsupri（NDA217673）", publisher: 美國食品藥物管理局（openFDA）, url: "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:brensocatib", type: regulator, lang: en, accessed: "2026-12-25" }
+  - { key: ema-brinsupri, title: "Brinsupri EPAR", publisher: 歐洲藥品管理局（EMA）, url: "https://www.ema.europa.eu/en/medicines/human/EPAR/brinsupri", type: regulator, lang: en, accessed: "2026-12-25" }
+  - { key: arikayce-label, title: "Arikayce 美國仿單", publisher: 美國食品藥物管理局（openFDA）, url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:arikayce&limit=1", type: regulator, lang: en, accessed: "2026-12-25" }
+  - { key: sec-facts, title: "Insmed：年報 XBRL 數據（companyfacts）", publisher: 美國證券交易委員會（SEC）, url: "https://data.sec.gov/api/xbrl/companyfacts/CIK0001104506.json", type: filing, lang: en, accessed: "2026-12-25" }
+  - { key: tfda, title: 藥品許可證資料集（未註銷）, publisher: 食品藥物管理署, url: "https://data.fda.gov.tw/data/opendata/export/36/csv", type: dataset, lang: zh-TW, accessed: "2026-12-25" }
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: writer-intl-1, checkedBy: checker-intl-1, checkedOn: "2026-12-25" }
