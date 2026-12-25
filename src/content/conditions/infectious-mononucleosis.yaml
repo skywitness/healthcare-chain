@@ -1,0 +1,193 @@
+kind: disease
+nameZh: 傳染性單核球增多症
+nameEn: Infectious mononucleosis
+aliases:
+  - 接吻病
+  - 腺熱
+  - 單核球增多症
+  - EB 病毒感染
+group: infection
+depth: short
+codes:
+  icd10:
+    - B27
+  orpha: []
+spot: m-torso-lymph
+picture: lymph
+oneLiner: EB 病毒引起的發燒、喉嚨痛和極度疲倦，多半幾週內自己好
+summary: 傳染性單核球增多症多數由 EB 病毒引起，靠口水傳染，俗稱接吻病。青少年和年輕成人最容易出現典型症狀：發燒、喉嚨痛、脖子淋巴結腫大，還有拖很久的疲倦。沒有藥能殺死病毒，多數人 2 到 4 週好轉。恢復期通常要避開劇烈運動，因為腫大的脾臟偶爾會破裂。台灣約九成的人感染過，大多在小時候，而且沒有感覺。
+mechanism:
+  text: EB 病毒主要住在 B 細胞（製造抗體的白血球）裡。青少年或成人第一次感染時，身體會派出大量 T 細胞去清除它們，血液裡的淋巴球因此暴增、外型也變得特殊，淋巴結、扁桃腺和脾臟跟著腫大。小孩感染時通常沒有這麼激烈的反應，所以多半沒感覺。
+  src:
+    - ebv-asym
+    - amssm
+    - medline
+causes:
+  - text: 主要靠口水傳染，例如接吻、共用杯子餐具。從感染到發病約 4 到 6 週，所以常常找不出是誰傳染的。少數病例由巨細胞病毒等其他病毒引起。
+    src:
+      - medline
+      - medline-cmv
+  - text: 年紀愈大才第一次感染，症狀愈明顯。台灣 5 到 7 歲的孩子已有 88.7% 感染過。
+    src:
+      - medline
+      - tw-ebv
+signs:
+  - text: 極度疲倦、發燒、喉嚨痛、頭痛和全身痠痛，脖子和腋下淋巴結腫大。扁桃腺可能覆蓋一層白膜，很像細菌性扁桃腺炎。
+    src:
+      - medline
+      - medline-enc
+  - text: 腹部突然劇痛，可能是脾臟破裂，要立刻急診。發生率約 0.1% 到 0.5%，九成在發病一個月內。
+    src:
+      - medline-enc
+      - spleen
+detection:
+  - text: 醫師看喉嚨、摸淋巴結和脾臟，再抽血看淋巴球型態和肝指數。需要確認時，驗 EB 病毒抗體或嗜異性抗體。
+    src:
+      - amssm
+      - medline
+numbers:
+  - label: 台灣感染過 EB 病毒的比例
+    value: 88.5%
+    asOf: '2007'
+    src: tw-ebv
+    note: 全國 1,411 份血清；2 歲兒童已有 52.8%
+    basis: study
+care:
+  - when: 一般病人
+    text: 休息、補充水分、退燒止痛。發燒多在 10 天內退，疲倦可能拖上 2 到 3 個月，少數人更久。兒童和青少年用阿斯匹靈可能引發少見但嚴重的雷氏症候群，所以衛教資料都提醒不要給。
+    src:
+      - medline
+      - medline-enc
+  - when: 恢復運動
+    text: 衛教資料建議約一個月內避開劇烈運動和會碰撞的運動。過去的指引是發病後 3 週，但 2019 年的研究發現，3 週內發生的脾臟受傷只占 74%，31 天內才涵蓋 90%。
+    src:
+      - medline
+      - spleen
+treatments:
+  - kind: supportive
+    title: 症狀治療
+    text: 抗病毒藥和類固醇對一般病人都沒有明確好處，治療以減輕症狀為主。只有症狀很嚴重時，醫師才可能考慮用類固醇。
+    src:
+      - amssm
+      - medline-enc
+  - kind: drug
+    title: 抗生素不是用來治這個病
+    text: 抗生素殺不死病毒。如果誤當成細菌感染而吃了 ampicillin 或 amoxicillin，還比較容易起疹子。真的合併鏈球菌感染時，醫師會改用別類抗生素。
+    src:
+      - medline
+      - medline-enc
+research:
+  - title: EB 病毒疫苗
+    stage: phase1
+    text: 感染過 EB 病毒的人，日後得多發性硬化症的風險比沒感染過的人高 30 倍以上（但得病的仍是極少數），鼻咽癌和部分淋巴瘤也和它有關，所以疫苗的目標不只是預防這次發燒。莫德納的 mRNA-1189 第一／二期試驗收了 867 人，美國國衛院的奈米顆粒疫苗也在做第一期試驗，都還在看安全性和抗體，還沒有公布結果。
+    src:
+      - ebv-review
+      - mrna-1189
+      - nih-ebv
+      - tw-ebv-cancer
+trials:
+  cond: Infectious Mononucleosis
+companies:
+  - moderna
+related:
+  - tonsillitis
+  - cytomegalovirus
+  - multiple-sclerosis
+  - nasopharyngeal-cancer
+  - burkitt-lymphoma
+glossary:
+  - vaccine
+  - antibody
+  - mrna
+sources:
+  - key: medline
+    title: Infectious Mononucleosis
+    publisher: MedlinePlus（美國國家醫學圖書館）
+    url: https://medlineplus.gov/infectiousmononucleosis.html
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: medline-enc
+    title: Mononucleosis
+    publisher: MedlinePlus（美國國家醫學圖書館）
+    url: https://medlineplus.gov/ency/article/000591.htm
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: medline-cmv
+    title: CMV infection
+    publisher: MedlinePlus（美國國家醫學圖書館）
+    url: https://medlineplus.gov/ency/article/000568.htm
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: amssm
+    title: 'American Medical Society of Sports Medicine Position Statement: Mononucleosis and Athletic Participation'
+    publisher: Clinical journal of sport medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/37186809/
+    type: paper
+    lang: en
+    published: '2023-05-15'
+    accessed: '2026-12-25'
+  - key: spleen
+    title: 'Association of Splenic Rupture and Infectious Mononucleosis: A Retrospective Analysis and Review of Return-to-Play Recommendations'
+    publisher: Sports health
+    url: https://pubmed.ncbi.nlm.nih.gov/31550435/
+    type: paper
+    lang: en
+    published: '2019'
+    accessed: '2026-12-25'
+  - key: tw-ebv
+    title: A large-scale seroprevalence of Epstein-Barr virus in Taiwan
+    publisher: PloS one
+    url: https://pubmed.ncbi.nlm.nih.gov/25615611/
+    type: paper
+    lang: en
+    published: '2015'
+    accessed: '2026-12-25'
+  - key: tw-ebv-cancer
+    title: Trends in the incidence of the Epstein-Barr virus-associated malignancies extranodal NK/T-cell lymphoma and nasopharyngeal carcinoma in Taiwan
+    publisher: PloS one
+    url: https://pubmed.ncbi.nlm.nih.gov/39739673/
+    type: paper
+    lang: en
+    published: '2024'
+    accessed: '2026-12-25'
+  - key: ebv-review
+    title: 'Epstein-Barr virus as a leading cause of multiple sclerosis: mechanisms and implications'
+    publisher: Nature reviews. Neurology
+    url: https://pubmed.ncbi.nlm.nih.gov/36759741/
+    type: paper
+    lang: en
+    published: 2023-03
+    accessed: '2026-12-25'
+  - key: ebv-asym
+    title: 'Asymptomatic Primary Infection with Epstein-Barr Virus: Observations on Young Adult Cases'
+    publisher: Journal of virology
+    url: https://pubmed.ncbi.nlm.nih.gov/28835490/
+    type: paper
+    lang: en
+    published: '2017-11-01'
+    accessed: '2026-12-25'
+  - key: mrna-1189
+    title: A Study of an Epstein-Barr Virus (EBV) Candidate Vaccine, mRNA-1189, in 10- to 30-Year-Old Healthy Adolescents and Adults（NCT05164094）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05164094
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nih-ebv
+    title: Epstein-Barr Virus gH/gL/gp42-Ferritin Nanoparticle Vaccine With or Without gp350-Ferritin in Healthy Adults（NCT06908096）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06908096
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-14
+  checkedBy: disease-checker-i
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源；莫德納試驗改為第一／二期，補上恢復運動時間的依據，去掉指示語氣

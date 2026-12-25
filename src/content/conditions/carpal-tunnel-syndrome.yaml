@@ -1,0 +1,129 @@
+kind: disease
+nameZh: 腕隧道症候群
+nameEn: Carpal tunnel syndrome
+aliases: [滑鼠手, 正中神經壓迫, CTS]
+group: brain-nerve
+depth: short
+codes:
+  icd10: [G56.0]
+spot: m-full-nerves
+oneLiner: "手腕裡的正中神經被壓住，大拇指到無名指發麻"
+summary: "手腕掌側有一條窄窄的通道，正中神經和九條彎曲手指的肌腱都從這裡通過。通道變窄或肌腱周圍腫起來，神經就被壓住，大拇指、食指、中指和半邊無名指會發麻、刺痛，半夜特別明顯。症狀輕的人可以戴護具、調整動作；壓迫太久可能讓手指永久麻木、拇指根部肌肉萎縮，這時通常會考慮手術。女性和 50 多歲的人比較常見。"
+mechanism:
+  text: "通道的底和兩側是腕骨，上面蓋著一條堅韌的韌帶，幾乎沒有伸展空間。裡面一腫，壓力就上升，正中神經的血流減少，於是發麻、疼痛，最後無力。"
+  src: [cts-aaos]
+causes:
+  - text: "通常是幾個因素加在一起：天生通道較窄、長時間重複手部動作、手腕一直彎著，以及懷孕水腫。糖尿病、類風濕性關節炎和甲狀腺疾病的人也較常見。"
+    src: [cts-aaos]
+  - text: "台灣健保資料比較 9,442 名病人和 37,768 名對照者，發現手腕受過傷、肥胖、痛風和類風濕性關節炎的關聯最明顯。女性和 50 到 59 歲的人發生率最高。"
+    src: [cts-tw]
+signs:
+  - text: "大拇指到無名指麻、刺痛或像觸電，常在半夜痛醒，甩一甩手會好一點。嚴重時扣鈕扣不靈活、拿東西容易掉。"
+    src: [cts-aaos]
+detection:
+  - text: "主要靠症狀和理學檢查，例如輕敲手腕或讓手腕彎曲，看手指會不會麻。美國骨科醫學會 2024 年的指引認為，症狀典型的人不必例行做神經傳導或超音波，診斷不確定時再做。"
+    src: [cts-aaos, cts-cpg]
+care:
+  - when: 症狀輕、剛開始
+    text: "睡覺時戴護具讓手腕保持平直，減少長時間彎曲手腕的動作，必要時調整工作環境。"
+    src: [cts-aaos]
+  - when: 中重度、肌肉萎縮或保守治療無效
+    text: "考慮手術減壓。如果已經非常嚴重，開刀後感覺和力氣可能無法完全恢復，但仍有助於避免惡化。"
+    src: [cts-cpg, cts-aaos]
+treatments:
+  - kind: drug
+    title: 局部類固醇注射
+    text: "消腫止痛，通常只能緩解一段時間，不會改變長期的走向。"
+    src: [cts-cpg, cts-aaos]
+  - kind: surgery
+    title: 腕隧道鬆解手術
+    text: "切開通道上方的韌帶，讓神經有空間。可以開小傷口或用內視鏡，結果相近，多半當天回家。夜間症狀常在一週左右改善，握力約兩三個月恢復，完全復原可能要一年。"
+    src: [cts-aaos]
+taiwan:
+  - text: "台灣的復健團隊測試過在超音波引導下，把葡萄糖水打在神經周圍。63 隻手腕的試驗比較三種注射量，三組都有改善，量多的一組前三個月較好，半年後就沒有差別。這項試驗沒有安慰劑組，看不出比不打好多少。"
+    src: [cts-dex]
+research:
+  - title: 先開刀還是先打針
+    stage: phase3
+    text: "荷蘭 DISTRICTS 試驗收 934 人，2025 年發表。18 個月後恢復的比例，先手術的是 61%，先打類固醇的是 45%，即使打針組之後也可以再打或開刀。兩組出現不良事件的比例相近。"
+    src: [cts-dis]
+  - title: 從手腕提早發現心臟病
+    stage: phase2
+    text: "轉甲狀腺素蛋白的類澱粉沉積症，常在心臟出問題之前就先影響手腕。英國研究化驗 555 名超過 50 歲的手術病人切下的組織，39% 有類澱粉；其中 116 人接受心臟檢查，28% 心臟已有沉積。"
+    src: [cts-attr]
+genes:
+  - symbol: TTR
+    text: "變化會讓轉甲狀腺素蛋白沉積在神經、手腕和心臟，腕隧道症候群可能是表現之一。"
+    src: [mg-ttr, cts-attr]
+trials:
+  cond: Carpal Tunnel Syndrome
+related: [peripheral-neuropathy, rheumatoid-arthritis, type-2-diabetes, hypothyroidism, tendinopathy, attr-amyloidosis]
+glossary: [control-group, placebo, side-effect]
+sources:
+  - key: cts-aaos
+    title: "Carpal Tunnel Syndrome"
+    publisher: "美國骨科醫學會（AAOS）OrthoInfo"
+    url: https://www.orthoinfo.org/bodypart/hand-wrist/carpal-tunnel-syndrome/
+    type: association
+    lang: en
+    accessed: '2026-12-25'
+  - key: cts-tw
+    title: "Risk Factors of Carpal Tunnel Syndrome in Taiwan: A Population-Based Cohort Study"
+    publisher: "Annals of Plastic Surgery"
+    url: https://pubmed.ncbi.nlm.nih.gov/34270471/
+    type: paper
+    lang: en
+    published: '2022-01-01'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: cts-cpg
+    title: "AAOS Clinical Practice Guidelines for Carpal Tunnel Syndrome: Synopsis and Practice Implications"
+    publisher: "Journal of General Internal Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/42970225/
+    type: paper
+    lang: en
+    published: '2026-11-02'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: cts-dex
+    title: "Volume Matters in Ultrasound-Guided Perineural Dextrose Injection for Carpal Tunnel Syndrome: A Randomized, Double-Blinded, Three-Arm Trial"
+    publisher: "Frontiers in Pharmacology"
+    url: https://pubmed.ncbi.nlm.nih.gov/33391002/
+    type: paper
+    lang: en
+    published: '2020-12-17'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: cts-dis
+    title: "Surgery versus corticosteroid injection for carpal tunnel syndrome (DISTRICTS): an open-label, multicentre, randomised controlled trial"
+    publisher: "The Lancet"
+    url: https://pubmed.ncbi.nlm.nih.gov/40517008/
+    type: paper
+    lang: en
+    published: '2025-06-14'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: cts-attr
+    title: "Early Diagnosis of ATTR-CM Using Carpal Tunnel Biopsy Examination: EDUCATE: A United Kingdom Prospective Multicenter Study"
+    publisher: "JACC: Heart Failure"
+    url: https://pubmed.ncbi.nlm.nih.gov/41528278/
+    type: paper
+    lang: en
+    published: '2026-01-13'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: mg-ttr
+    title: "Transthyretin amyloidosis"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/condition/transthyretin-amyloidosis/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-9
+  checkedBy: disease-checker-h
+  checkedOn: "2026-12-25"
+  notes: "逐句比對來源；嚴重個案的手術效果照骨科醫學會衛教改寫，台灣研究補上對照人數，葡萄糖水試驗寫明看不出比不打好多少。"

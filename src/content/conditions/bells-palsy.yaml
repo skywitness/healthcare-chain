@@ -1,0 +1,143 @@
+kind: disease
+nameZh: 顏面神經麻痺
+nameEn: Bell's palsy
+aliases: [貝爾氏麻痺, 面癱, 歪嘴風, 特發性顏面神經麻痺]
+group: brain-nerve
+depth: short
+codes:
+  icd10: [G51.0]
+spot: m-full-nerves
+oneLiner: "半邊臉突然癱軟、眼睛閉不緊，多數人半年內會恢復"
+summary: "控制表情的顏面神經突然發炎腫脹，半邊臉就動不了，眼睛閉不緊，嘴角也歪向一邊。症狀在兩三天內出現，通常幾週後開始好轉，多數人半年內恢復大部分功能。成人在發作三天內開始用類固醇，完全恢復的機會較高。它的樣子和中風有些像，所以臉突然歪掉時要立刻就醫，先排除中風。"
+mechanism:
+  text: "顏面神經從腦部出來，控制表情肌肉，也管一部分味覺和耳朵的感覺。目前認為它受到發炎和腫脹影響而暫時失靈，但為什麼會腫起來還不清楚。"
+  src: [nin-bp]
+causes:
+  - text: "真正原因不明。可能的誘因包括潛伏在體內的病毒（例如單純疱疹或水痘病毒）重新活躍，以及壓力、睡眠不足或小感冒讓免疫力下降。"
+    src: [nin-bp]
+  - text: "懷孕、肥胖、高血壓、糖尿病和上呼吸道感染的人風險較高，15 到 45 歲最常見。"
+    src: [nin-bp]
+signs:
+  - text: "半邊臉無力，眉毛和嘴角下垂，流口水。眼睛會乾澀或一直流淚，也可能耳後疼痛、味覺改變，或對大聲音特別敏感。"
+    src: [nin-bp]
+  - text: "如果臉歪之外還有手腳無力或說話不清，要當作中風處理，立刻撥打 119。"
+    src: [st-2026]
+detection:
+  - text: "醫師檢查臉的上半部和下半部，並排除中風等原因，通常不必抽血或做影像。如果是慢慢惡化，或還有其他神經症狀，才需要進一步檢查。"
+    src: [nin-bp, bp-rev]
+numbers:
+  - label: 每年新發生的人數
+    value: 每 10 萬人 20 到 30 人
+    asOf: '2025'
+    src: bp-rev
+    basis: study
+    note: "美國基層醫療回顧文章引用的數字，不是台灣的統計。"
+care:
+  - when: 剛發作三天內
+    text: "成人的標準做法是在三天內開始短期的類固醇治療，同時保護閉不緊的眼睛，例如點潤滑眼藥、睡覺時遮住，避免乾燥和受傷。"
+    src: [nin-bp, bp-nejm]
+treatments:
+  - kind: drug
+    title: 類固醇
+    text: "減輕神經腫脹。英國試驗收 551 名發作三天內的病人，3 個月後完全恢復的比例，用 prednisolone 的是 83.0%，沒用的是 63.6%，沒有嚴重副作用。"
+    src: [bp-nejm]
+  - kind: drug
+    title: 抗病毒藥
+    text: "同一項試驗裡，單用 acyclovir 或加在類固醇上，都沒有更好。2025 年的回顧文章則認為，它能減少日後臉部肌肉不該動時跟著動。"
+    src: [bp-nejm, bp-rev]
+  - kind: supportive
+    title: 復健與後遺症處理
+    text: "恢復不完全的人可以做臉部物理治療；肌肉亂連動或抽動時，可以打肉毒桿菌素。手術的角色還不明確。"
+    src: [bp-rev]
+taiwan:
+  - text: "台灣一項研究分析三年內 775 名病人，發現男性和 50 歲以下的人在寒冷月份較常發作，但嚴重程度和季節無關。"
+    src: [bp-tw]
+research:
+  - title: 兒童要不要用類固醇
+    stage: phase3
+    text: "187 名兒童的試驗中，一個月後恢復的比例，類固醇組是 49%，安慰劑組 57%，看不出好處；半年後兩組都超過九成。這項試驗沒有收滿人數，還不能下定論。瑞典另一項 343 人的試驗在 2026 年 8 月完成，登錄網站上還沒有結果。"
+    src: [bp-child, bp-se]
+  - title: 急性期電刺激
+    stage: phase2
+    text: "2025 年整理 14 項試驗、1,311 人的分析顯示，在一般治療外加上電刺激，恢復不完全的比例約少三分之一。但其中六項試驗偏差風險高，追蹤也短，還要更好的試驗確認。"
+    src: [bp-es]
+trials:
+  cond: Bell Palsy
+related: [stroke, shingles, herpes-simplex, guillain-barre-syndrome]
+glossary: [placebo, control-group, inflammation]
+sources:
+  - key: nin-bp
+    title: "Bell's Palsy"
+    publisher: "美國國家神經疾病與中風研究所（NINDS）"
+    url: https://www.ninds.nih.gov/health-information/disorders/bells-palsy
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: st-2026
+    title: "預防中風關鍵5招 辨識徵兆分秒必爭"
+    publisher: "衛生福利部"
+    url: https://www.mohw.gov.tw/cp-16-88307-1.html
+    type: government
+    lang: zh-TW
+    published: '2026-10-28'
+    accessed: '2026-12-25'
+  - key: bp-rev
+    title: "Bell's Palsy"
+    publisher: "Primary Care: Clinics in Office Practice"
+    url: https://pubmed.ncbi.nlm.nih.gov/39939082/
+    type: paper
+    lang: en
+    published: '2025-01-03'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: bp-nejm
+    title: "Early treatment with prednisolone or acyclovir in Bell's palsy"
+    publisher: "The New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/17942873/
+    type: paper
+    lang: en
+    published: '2007-10-18'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: bp-tw
+    title: "Correlation between the incidence and severity of Bell's palsy and seasonal variations in Taiwan"
+    publisher: "International Journal of Neuroscience"
+    url: https://pubmed.ncbi.nlm.nih.gov/23293978/
+    type: paper
+    lang: en
+    published: '2013-02-19'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: bp-child
+    title: "Efficacy of Prednisolone for Bell Palsy in Children: A Randomized, Double-Blind, Placebo-Controlled, Multicenter Trial"
+    publisher: "Neurology"
+    url: https://pubmed.ncbi.nlm.nih.gov/36008143/
+    type: paper
+    lang: en
+    published: '2022-11-14'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: bp-se
+    title: "Evaluation of Cortisone Treatment in Children With Acute Facial Nerve Palsy（NCT03781700）"
+    publisher: "ClinicalTrials.gov"
+    url: https://clinicaltrials.gov/study/NCT03781700
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: bp-es
+    title: "Electric Stimulation Therapy for Bell's Palsy in the Acute Stage: A Systematic Review and Meta-Analysis"
+    publisher: "Facial Plastic Surgery & Aesthetic Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/41167647/
+    type: paper
+    lang: en
+    published: '2025-10-09'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-9
+  checkedBy: disease-checker-h
+  checkedOn: "2026-12-25"
+  notes: "逐句比對來源與試驗登錄；統一用「疱疹」並補上水痘病毒，台灣季節研究與兒童類固醇試驗的結論照原文改寫。"

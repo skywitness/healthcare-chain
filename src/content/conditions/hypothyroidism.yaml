@@ -1,0 +1,276 @@
+kind: disease
+nameZh: 甲狀腺功能低下
+nameEn: Hypothyroidism
+aliases: [甲減, 甲低, 甲狀腺機能低下, 甲狀腺機能減退, 橋本氏甲狀腺炎]
+group: metabolic-hormone
+depth: full
+codes:
+  icd10: [E00-E03, E06.3, E89.0]
+spot: m-head-thyroid
+picture: thyroid
+oneLiner: 甲狀腺素不夠，身體像轉速變慢，人容易累、怕冷、變胖
+summary: 甲狀腺素不足時，全身的運轉都會變慢。成人最常見的原因是橋本氏甲狀腺炎，免疫系統慢慢破壞甲狀腺；甲狀腺開刀或做過放射性碘之後也常發生。症狀來得慢，也和很多毛病相似，要抽血才能確定。治療是補充和人體相同的甲狀腺素，多數人可以控制得很好。新生兒若天生缺乏，早點補充可以避免智能發展受損，台灣從 1984 年起全面篩檢。
+mechanism:
+  text: 甲狀腺用碘製造荷爾蒙，再由血液送到全身，控制能量用得多快。荷爾蒙不夠時，腦下垂體會分泌更多促甲狀腺素（TSH）催它工作，所以多數病人的 TSH 會偏高。如果問題出在腦下垂體或下視丘，催促的訊號本身就不夠，TSH 不一定高。
+  src: [niddk, mlg-ch]
+types:
+  - name: 橋本氏甲狀腺炎
+    nameEn: Hashimoto’s disease
+    text: 自體免疫疾病，也是最常見的原因。甲狀腺長期發炎，漸漸做不出足夠的荷爾蒙，脖子可能變大。
+    src: [niddk, mlg-hash]
+  - name: 亞臨床甲狀腺功能低下
+    nameEn: Subclinical hypothyroidism
+    text: TSH 已經偏高，但甲狀腺素還在正常範圍，多數人沒有明顯感覺。要不要治療要看年齡、TSH 高低和症狀。
+    src: [nice, jcem-sub]
+  - name: 先天性甲狀腺功能低下
+    nameEn: Congenital hypothyroidism
+    text: 出生時甲狀腺沒長好、位置不對，或無法製造荷爾蒙。約 80% 到 85% 是甲狀腺沒有長好。
+    src: [mlg-ch]
+  - name: 中樞性甲狀腺功能低下
+    nameEn: Central hypothyroidism
+    text: 甲狀腺本身沒壞，是腦下垂體或下視丘沒有發出足夠的指令，比較少見。
+    src: [niddk, mlg-ch]
+causes:
+  - text: 免疫系統攻擊甲狀腺。女性遠多於男性，60 歲以上較常見。有第 1 型糖尿病、乾燥症、類風濕性關節炎、紅斑狼瘡或乳糜瀉的人，機會也較高。
+    src: [niddk]
+  - text: 治療留下的結果。甲狀腺全部切除後一定會低下；放射性碘和頭頸部放射線也會慢慢破壞甲狀腺。
+    src: [niddk]
+  - text: 藥物。部分心臟病藥、躁鬱症藥和癌症藥會干擾甲狀腺，近年的一些癌症新藥尤其要留意。
+    src: [niddk]
+  - text: 甲狀腺發炎或生產後，有些人會先亢進一陣子，再變成低下。有的會恢復，有的變成永久。
+    src: [niddk]
+  - text: 碘太少或太多都可能造成。橋本氏病人對碘比較敏感，大量吃海帶、海藻或碘補充品，可能讓病情出現或加重。
+    src: [niddk]
+signs:
+  - text: 常見的有疲倦、體重增加、怕冷、關節肌肉痠痛、皮膚乾、頭髮乾而稀疏、經血過多或不規則、心跳變慢、情緒低落。這些都很常見，不一定是甲狀腺的問題。
+    src: [niddk]
+  - text: 症狀發展得慢，可能好幾個月甚至幾年才察覺。膽固醇偏高有時是線索。
+    src: [niddk]
+  - text: 極少數長期沒有治療的嚴重病人會昏迷，身體功能慢到危及生命，要立即就醫。
+    src: [niddk]
+detection:
+  - text: 抽血驗 TSH 和游離甲狀腺素。症狀只能當線索，不能用來下診斷。難以懷孕的女性也常會檢查甲狀腺。
+    src: [niddk]
+  - text: 新生兒出生滿 48 小時後從腳跟採血，驗 TSH。異常的寶寶會再抽血確認。台灣從 1984 年起全國篩檢，現在是公費新生兒篩檢的一部分。
+    src: [tw-ch, mohw-nbs]
+numbers:
+  - label: 台灣新生兒發生率
+    value: 約每 2,000 人 1 人
+    asOf: '2008'
+    src: tw-ch
+    note: 1988 到 2008 年的篩檢資料。其中一部分是暫時的，長大後不必再用藥。
+    basis: study
+  - label: 台灣 45 歲以上女性的尿碘中位數
+    value: 77.5–99.5 微克／公升
+    asOf: '2025'
+    src: survey
+    note: 世界衛生組織把 50 到 99 列為輕度碘缺乏。2021 到 2025 年調查，反映整個族群，不能用來判斷個人。
+    basis: official
+  - label: 美國 12 歲以上的盛行率
+    value: 將近 5%
+    asOf: '2026'
+    src: niddk
+    note: 多數病人症狀輕微或不明顯。本頁沒有找到台灣的全國調查數字。
+    basis: official
+care:
+  - when: 確定甲狀腺素不足
+    text: 補充 levothyroxine，成分和人體自己做的荷爾蒙相同。開始幾週後抽血調整，穩定後一年大約檢查一次。補過頭也有害，可能引起心房顫動或骨質疏鬆。
+    src: [niddk, nice]
+  - when: 亞臨床功能低下
+    text: 不是每個人都要吃藥。英國指引建議 TSH 連續兩次達 10 以上再考慮治療；未滿 65 歲、有症狀的人可以試用半年，沒有改善就考慮停藥。針對年長者的隨機試驗沒有看到保護心臟的效果。
+    src: [nice, jcem-sub]
+  - when: 懷孕
+    text: 沒有治療會影響母親和胎兒。甲狀腺素在懷孕時可以安全使用，而且需要量常會增加，所以懷孕後要及早由醫師重新評估。
+    src: [niddk]
+  - when: 新生兒
+    text: 越早補充越好，才能避免智能障礙和長不高。台灣一家醫學中心 152 名病童中，48% 是永久性的，其他人後來不必再用藥。
+    src: [tw-ch, mlg-ch]
+treatments:
+  - kind: hormone
+    title: levothyroxine（T4）
+    text: 標準治療，補的就是健康甲狀腺會分泌的同一種荷爾蒙。只要量合適並持續使用，多數人可以完全控制。需要量可能改變，例如懷孕時常要增加，所以要定期抽血。台灣有許可證。
+    src: [niddk, nice, tfda]
+  - kind: hormone
+    title: T3 或天然甲狀腺製劑
+    text: 有些人補了 T4 仍覺得不舒服，會想加上 T3（liothyronine）。英國指引不建議常規使用，因為沒有足夠證據證明比較好，長期安全也不清楚；天然甲狀腺萃取物則建議不要用。台灣沒有 liothyronine 的許可證，但仍有幾張早年核發的甲狀腺製劑許可證。
+    src: [nice, sweden-t3, tfda]
+  - kind: watch
+    title: 定期抽血追蹤
+    text: 輕微、沒有症狀的亞臨床低下，可以先不吃藥，隔一段時間再驗。英國指引建議，有潛在甲狀腺疾病跡象的人大約一年驗一次，沒有的人兩到三年一次。
+    src: [nice]
+  - kind: other
+    title: 年長者重新評估需不需要
+    text: 很多人一開始吃就吃一輩子。荷蘭 2026 年發表的研究讓 370 名 60 歲以上、病情穩定的人在醫師監測下逐步減藥，一年後 95 人（25.7%）成功停藥，功能維持在可接受範圍。研究沒有對照組，也不表示可以自行停藥，多數人仍然需要。
+    src: [jama-stop]
+  - kind: lifestyle
+    title: 留意碘的攝取
+    text: 甲狀腺需要碘，但橋本氏病人不適合大量吃海帶、海藻或碘補充品，有些咳嗽糖漿也含碘。懷孕的人則需要比平常多的碘，補多少要和醫師討論。
+    src: [niddk]
+taiwan:
+  - text: 先天性甲狀腺功能低下從 1984 年起就在全國新生兒篩檢的項目裡。台灣新生兒的篩檢率在 99% 以上，2026 年 7 月起公費項目增加到 22 項，檢驗費改為全額補助。
+    src: [tw-ch, mohw-nbs, mohw-nbs24]
+  - text: 食藥署許可證資料中，有效的 levothyroxine 藥品都是口服錠劑，沒有長效針劑。
+    src: [tfda]
+research:
+
+  - title: 一週打一次的甲狀腺素
+    stage: phase3
+    text: 皮下注射的 XP-8121 作用可維持約一週，希望減少天天吃藥的負擔。三期試驗正在和原本的口服藥比較，預計收 500 人，2028 年底完成主要評估。
+    src: [ct-xp]
+  - title: 更平穩的 T3 補充方式
+    stage: lab
+    text: 口服 T3 會讓血中濃度忽高忽低。研究人員用微針貼片慢慢釋放 T3，在大鼠身上讓濃度維持 18 到 24 小時。另一方面，瑞典 18 萬多人的登記研究指出，過去多項試驗沒有看到 T4 加 T3 明顯較好。
+    src: [mnp-t3, sweden-t3]
+  - title: 用幹細胞長出甲狀腺
+    stage: lab
+    text: 2022 年有團隊用人類胚胎幹細胞養出會製造荷爾蒙的迷你甲狀腺，移植後讓沒有甲狀腺的小鼠恢復荷爾蒙濃度。離用在人身上還很遠。
+    src: [organoid]
+genes:
+  - symbol: PAX8
+    text: 負責讓甲狀腺長成形。變化會造成先天性甲狀腺發育不全。
+    src: [mlg-ch]
+  - symbol: TSHR
+    text: 接收促甲狀腺素的開關。壞掉時，甲狀腺長不好或聽不到指令。
+    src: [mlg-ch]
+  - symbol: DUOX2
+    text: 參與製造甲狀腺素的步驟。有變化時，甲狀腺雖然長好了，卻做不出足夠的荷爾蒙。
+    src: [mlg-ch]
+  - symbol: TPO
+    text: 把碘接到荷爾蒙上的酵素。兩份都有變化時，會造成先天性功能低下。
+    src: [mlg-ch, mlg-tpo]
+trials:
+  cond: Hypothyroidism
+related: [hyperthyroidism, thyroid-nodule, type-1-diabetes, sjogrens-disease, celiac-disease, infertility]
+glossary: [hormone, enzyme, immune-system, inflammation, receptor, placebo, phase-3]
+sources:
+  - key: niddk
+    title: 'Hypothyroidism (Underactive Thyroid)'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mlg-hash
+    title: 'Hashimoto’s disease'
+    publisher: 'MedlinePlus Genetics（美國國家醫學圖書館）'
+    url: 'https://medlineplus.gov/genetics/condition/hashimotos-disease/'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mlg-ch
+    title: 'Congenital hypothyroidism'
+    publisher: 'MedlinePlus Genetics（美國國家醫學圖書館）'
+    url: 'https://medlineplus.gov/genetics/condition/congenital-hypothyroidism/'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mlg-tpo
+    title: 'TPO gene'
+    publisher: 'MedlinePlus Genetics（美國國家醫學圖書館）'
+    url: 'https://medlineplus.gov/genetics/gene/tpo/'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nice
+    title: 'Thyroid disease: assessment and management（NG145）'
+    publisher: '英國國家健康與照顧卓越研究院（NICE）'
+    url: 'https://www.nice.org.uk/guidance/ng145/chapter/Recommendations'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw-ch
+    title: 'Term birth and levothyroxine dosage are significant factors associated with permanent congenital hypothyroidism: experience from a medical center in Taiwan'
+    publisher: 'BMC Pediatrics'
+    url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12522789/'
+    type: paper
+    lang: en
+    published: '2025-10-14'
+    accessed: '2026-12-25'
+  - key: mohw-nbs
+    title: '生育保健之遺傳相關檢驗補助精進方案（115 年 7 月 1 日起）'
+    publisher: '衛生福利部國民健康署'
+    url: 'https://mohw.gov.tw/cp-2704-87007-1.html'
+    type: government
+    lang: zh-TW
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: mohw-nbs24
+    title: '新生兒先天性代謝異常疾病篩檢（蠶豆症）說明'
+    publisher: '衛生福利部國民健康署'
+    url: 'https://www.mohw.gov.tw/cp-6652-78477-1.html'
+    type: government
+    lang: zh-TW
+    published: '2024'
+    accessed: '2026-12-25'
+  - key: survey
+    title: '國民營養健康調查（民國 110–114 年第三波總報告）'
+    publisher: '衛生福利部國民健康署'
+    url: 'https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=3999&pid=20557'
+    type: government
+    lang: zh-TW
+    published: '2026-12-02'
+    accessed: '2026-12-25'
+    note: '報告註明內容不代表國民健康署立場'
+  - key: jcem-sub
+    title: 'Levothyroxine treatment response of cardiometabolic biomarkers in older adults with subclinical hypothyroidism'
+    publisher: 'Journal of Clinical Endocrinology & Metabolism'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/41965091/'
+    type: paper
+    lang: en
+    published: '2026-08-01'
+    accessed: '2026-12-25'
+  - key: jama-stop
+    title: 'Discontinuation of Levothyroxine in Adults Aged 60 Years or Older'
+    publisher: 'JAMA'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/41941226/'
+    type: paper
+    lang: en
+    published: '2026-04-06'
+    accessed: '2026-12-25'
+  - key: ct-xp
+    title: 'XP-8121 Compared to Oral Levothyroxine（NCT08000655）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT08000655'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: mnp-t3
+    title: 'Delivery of liothyronine by microneedle patch for the treatment of hypothyroidism'
+    publisher: 'Drug Delivery and Translational Research'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42681334/'
+    type: paper
+    lang: en
+    published: '2026-09-02'
+    accessed: '2026-12-25'
+  - key: sweden-t3
+    title: 'Psychiatric morbidity following liothyronine exposure in autoimmune hypothyroidism: a Swedish nationwide cohort study'
+    publisher: 'Journal of the Endocrine Society'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42255516/'
+    type: paper
+    lang: en
+    published: '2026-05-07'
+    accessed: '2026-12-25'
+  - key: organoid
+    title: 'Transplantable human thyroid organoids generated from embryonic stem cells to rescue hypothyroidism'
+    publisher: 'Nature Communications'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/36396935/'
+    type: paper
+    lang: en
+    published: '2022-11-17'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: '全部藥品許可證資料集（資料集 9122）'
+    publisher: '衛生福利部食品藥物管理署'
+    url: 'https://data.gov.tw/dataset/9122'
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-7
+  checkedBy: disease-checker-g
+  checkedOn: '2026-12-25'
+  notes: '重新打開全部來源逐句比對；台灣篩檢歷史與發生率改引論文全文，修正英國指引的年齡條件'

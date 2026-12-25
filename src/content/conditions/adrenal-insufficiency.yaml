@@ -1,0 +1,175 @@
+kind: disease
+nameZh: 腎上腺功能不全
+nameEn: Adrenal insufficiency
+aliases: [愛迪生氏病, 腎上腺皮質功能低下]
+group: metabolic-hormone
+depth: short
+codes:
+  icd10: [E27.1, E27.4]
+  orpha: []
+spot: m-torso-adrenals
+picture: adrenals
+oneLiner: 腎上腺做不出足夠的皮質醇，身體遇到生病或受傷時會撐不住
+summary: 腎上腺功能不全是身體缺少皮質醇，有時也缺醛固酮。皮質醇幫助我們應付感染、受傷等壓力，缺乏時會長期疲倦、吃不下、變瘦，嚴重時血壓驟降，稱為腎上腺危象，必須立即就醫。最常見的原因是長期使用類固醇後突然停藥。治療是終身或暫時補充缺少的荷爾蒙，多數人補足後可以正常生活。
+mechanism:
+  text: 大腦的下視丘和腦下垂體一層層發出指令，叫腎上腺製造皮質醇。三個環節任何一個出問題，皮質醇都會不足。長期吃類固醇時，大腦會停止發出指令。
+  src: [niddk-ai, niddk-ai-sym]
+types:
+  - name: 原發性（愛迪生氏病）
+    nameEn: Addison's disease
+    text: 腎上腺本身受損，皮質醇不足，常常連調節鹽分的醛固酮也不夠。
+    src: [niddk-ai]
+  - name: 次發性與三發性
+    text: 腦下垂體或下視丘沒有發出足夠的指令，包括類固醇突然停用造成的。
+    src: [niddk-ai, niddk-ai-sym]
+causes:
+  - text: 最常見的是長期使用類固醇後突然停藥。歐美指引估計，至少 1% 的人口長期使用類固醇，都有這個風險。
+    src: [niddk-ai-sym, gc-ai]
+  - text: 愛迪生氏病在已開發國家有八到九成是自體免疫，免疫系統攻擊腎上腺。結核病過去是主因，現在少見得多。
+    src: [niddk-ai-sym]
+signs:
+  - text: 常見的有長期疲倦、肌肉無力、食慾差、體重減輕和腹痛，站起來時頭暈。愛迪生氏病還可能讓疤痕、皮膚皺摺和口腔黏膜變黑。症狀來得慢，容易被忽略。
+    src: [niddk-ai-sym]
+detection:
+  - text: 最常用的檢查是注射人造的 ACTH，看血中的皮質醇會不會上升。確認後再抽血找抗體，或做影像檢查找原因。
+    src: [niddk-ai-dx]
+numbers:
+  - label: 台灣每年因此住院的新病人
+    value: 每 10 萬人 15.2 人
+    asOf: '2008'
+    src: tw-ai
+    note: 1996 年是 6.4 人。77% 的病人初次診斷時在 60 歲以上。只算住院病人，資料較舊
+    basis: study
+care:
+  - when: 平時
+    text: 每天補充皮質醇，生病、受傷或手術時身體需要更多，醫師會事先教病人怎麼應變。
+    src: [niddk-ai-tx]
+  - when: 腎上腺危象
+    text: 嘔吐或腹瀉而吃不下藥、嚴重感染或受傷時可能發生，會危及生命，要立即到急診或撥 119。醫院會從靜脈給類固醇、鹽水和葡萄糖。
+    src: [niddk-ai-tx]
+treatments:
+  - kind: hormone
+    title: 補充皮質醇
+    text: 最常用口服的 hydrocortisone，代替身體做不出來的皮質醇；較少用 prednisone 這類藥。目的是補足缺少的量。
+    src: [niddk-ai-tx]
+  - kind: hormone
+    title: 補充醛固酮
+    text: 原發性的病人若缺醛固酮，還要用 fludrocortisone 維持鹽分和血壓。台灣有核准用於愛迪生氏病。
+    src: [niddk-ai-tx, tfda]
+  - kind: supportive
+    title: 類固醇慢慢減量
+    text: 長期使用類固醇的人要由醫師逐步減量，讓腎上腺有時間恢復，可能需要好幾個月。
+    src: [niddk-ai-sym, gc-ai]
+research:
+  - title: 一天吃一次是不是更好
+    stage: phase3
+    text: 46 人的雙盲交叉試驗比較一天一次低劑量 prednisolone 和一天三次 hydrocortisone，各用 4 個月。吃 prednisolone 時，骨骼新陳代謝的指標較低，體重平均多減約 1.9 公斤，自評的生活品質沒有差別。人數少、時間短，還不知道能不能減少併發症或死亡。
+    src: [pred-hc]
+  - title: 類固醇一定要慢慢停嗎
+    stage: phase3
+    text: 瑞士主導的 TOASST 試驗（登記為第四期）計畫收 530 人，一組用四週慢慢減量，一組直接停用、改吃安慰劑。2026 年仍在收人，預計 2027 年得到主要結果。
+    src: [toasst]
+genes:
+  - symbol: CYP21A2
+    text: 製造皮質醇需要的酵素。變化會造成先天性腎上腺增生症，出生就缺乏皮質醇。
+    src: [gene-cyp21a2]
+  - symbol: ABCD1
+    text: 變化會讓特殊脂肪酸堆積，傷害腎上腺和神經，稱為腎上腺腦白質失養症。
+    src: [gene-abcd1]
+trials:
+  cond: adrenal insufficiency
+related: [cushings-syndrome, congenital-adrenal-hyperplasia, adrenoleukodystrophy, pituitary-tumor, tuberculosis]
+glossary: [hormone, immune-system, enzyme]
+sources:
+  - key: niddk-ai
+    title: "Definition & Facts of Adrenal Insufficiency & Addison's Disease"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease/definition-facts
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: niddk-ai-sym
+    title: "Symptoms & Causes of Adrenal Insufficiency & Addison's Disease"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease/symptoms-causes
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: gc-ai
+    title: "ESE and Endocrine Society Joint Clinical Guideline: Diagnosis and Therapy of Glucocorticoid-induced Adrenal Insufficiency"
+    publisher: "Journal of Clinical Endocrinology & Metabolism"
+    url: https://pubmed.ncbi.nlm.nih.gov/38724043/
+    type: paper
+    lang: en
+    published: '2024'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: niddk-ai-dx
+    title: "Diagnosis of Adrenal Insufficiency & Addison's Disease"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease/diagnosis
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw-ai
+    title: "Epidemiology of adrenal insufficiency: a nationwide study of hospitalizations in Taiwan from 1996 to 2008"
+    publisher: "Journal of the Chinese Medical Association"
+    url: https://pubmed.ncbi.nlm.nih.gov/23497966/
+    type: paper
+    lang: en
+    published: '2013'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: niddk-ai-tx
+    title: "Treatment for Adrenal Insufficiency & Addison's Disease"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease/treatment
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+  - key: pred-hc
+    title: "Prednisolone Once Daily vs Hydrocortisone Thrice Daily in Hypoadrenalism: A Randomized Clinical Trial"
+    publisher: "JAMA Network Open"
+    url: https://pubmed.ncbi.nlm.nih.gov/41874506/
+    type: paper
+    lang: en
+    published: '2026-03-02'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: toasst
+    title: "Taper Or Abrupt Steroid Stop: TOASST trial（NCT03153527）"
+    publisher: "ClinicalTrials.gov"
+    url: https://clinicaltrials.gov/study/NCT03153527
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: gene-cyp21a2
+    title: "CYP21A2 gene"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/gene/cyp21a2/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: gene-abcd1
+    title: "ABCD1 gene"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/gene/abcd1/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-6
+  checkedBy: disease-checker-k
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源；刪去來源沒有的「模仿分泌」說法，改正骨代謝指標的寫法，註明 TOASST 登記為第四期

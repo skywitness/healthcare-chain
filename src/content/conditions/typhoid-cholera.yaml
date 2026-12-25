@@ -1,0 +1,268 @@
+kind: disease
+nameZh: 傷寒與霍亂
+nameEn: Typhoid fever and cholera
+aliases:
+  - 腸熱病
+  - 傷寒桿菌感染
+  - 副傷寒
+  - 霍亂弧菌感染
+group: infection
+depth: short
+codes:
+  icd10:
+    - A00
+    - A01
+  orpha: []
+spot: m-torso-small-intestine
+picture: intestines
+oneLiner: 吃喝到被糞便汙染的食物或水而得；一個讓人發燒，一個讓人脫水
+summary: 傷寒和霍亂都是「病從口入」的細菌感染，但樣子很不同。傷寒桿菌會進入血液，讓人發燒好幾週；霍亂弧菌留在腸子裡，重症會大量水瀉，幾小時內就可能脫水致命。及時治療，兩種病多半都能好。台灣現在每年只有零星病例，2026 年截至 12 月 25 日傷寒 9 例、霍亂 3 例，多和境外感染或生食海鮮有關。全球的難題是抗藥性和乾淨飲水不足；2025 年通報的霍亂死亡有 7,870 人，是 1999 年以來最多。
+mechanism:
+  text: 傷寒桿菌穿過腸壁，跑進血液，再到肝、脾和膽囊繁殖，所以全身發燒，嚴重時小腸會出血或穿孔。霍亂弧菌留在腸子裡放出毒素，讓腸壁細胞不停排水，糞便變得像洗米水，最危險的是脫水。
+  src:
+    - cdc-typhoid
+    - medline-typhoid
+    - cdc-cholera
+    - medline-cholera
+types:
+  - name: 傷寒
+    nameEn: Typhoid fever
+    text: 潛伏期多為 8 到 14 天。2% 到 5% 的人好了以後會長期帶菌，細菌常躲在有結石或發炎的膽囊裡，自己沒症狀卻能傳給別人。
+    src:
+      - cdc-typhoid
+  - name: 霍亂
+    nameEn: Cholera
+    text: 潛伏期幾小時到 5 天。多數人沒有症狀或只是輕微拉肚子。重症不治療，致死率可超過 50%；及時補水，可以降到 1% 以下。
+    src:
+      - cdc-cholera-2026
+      - who-cholera
+causes:
+  - text: 喝到或吃到被病人、帶菌者糞便汙染的水和食物。生蠔、生魚片等生食海鮮，是台灣近年本土病例的可疑來源。
+    src:
+      - cdc-typhoid-2026
+      - cdc-cholera-2026
+  - text: 胃酸能殺死部分細菌。胃酸不足、切除過胃或正在吃制酸劑的人，比較容易發病。
+    src:
+      - cdc-cholera-2026
+      - cdc-typhoid
+signs:
+  - text: 傷寒常見持續發燒、頭痛、沒胃口、腹痛、便秘或腹瀉，身上可能有紅疹。
+    src:
+      - cdc-typhoid
+  - text: 霍亂常見大量水瀉、嘔吐，很少腹痛。口渴、眼窩凹陷、尿變少、抽筋是脫水的訊號，要立刻就醫。
+    src:
+      - cdc-cholera
+      - cdc-cholera-2026
+      - medline-cholera
+detection:
+  - text: 傷寒主要靠抽血培養細菌，發燒的第一週最容易養出來。霍亂則驗糞便。養出細菌後，還會測試哪些抗生素有效。
+    src:
+      - medline-typhoid
+      - who-cholera
+      - xdr-review
+numbers:
+  - label: 台灣傷寒確定病例
+    value: 9 例
+    asOf: 2026-12
+    src: nidss-ty
+    note: 2026 年截至 12 月 25 日，其中 6 例是境外移入；2025 年全年 15 例
+    basis: official
+  - label: 台灣霍亂確定病例
+    value: 3 例
+    asOf: 2026-12
+    src: nidss-ch
+    note: 2026 年截至 12 月 25 日，其中 1 例本土；2024 與 2025 年都是 0 例
+    basis: official
+care:
+  - when: 傷寒
+    text: 用抗生素治療，多數人 2 到 4 週內好轉。細菌常有抗藥性，醫師會依培養結果調整藥物。症狀消失後，身體裡可能還有細菌，所以治療後會再檢驗，確認沒有細菌之前要避免替別人準備食物。
+    src:
+      - medline-typhoid
+      - who-typhoid
+  - when: 霍亂
+    text: 最重要的是立刻補水。輕症喝口服電解質液，重症要快速打點滴，並加上抗生素。
+    src:
+      - who-cholera
+      - cdc-cholera-qa
+treatments:
+  - kind: supportive
+    title: 補充水分與電解質
+    text: 口服電解質液把流失的水和鹽分補回來，比打點滴便宜，也容易使用。多數霍亂病人症狀輕微，靠它就能治療。
+    src:
+      - who-cholera
+      - medline-cholera
+  - kind: drug
+    title: 抗生素
+    text: 用來治療傷寒和重症霍亂。整理全球 1972 到 2024 年的研究（菌株近九成來自南亞），驗過的傷寒菌株有 42.4% 對 ciprofloxacin 有抗藥性。巴基斯坦還有大量「廣泛抗藥性」菌株，能用的藥更少。
+    src:
+      - who-cholera
+      - medline-typhoid
+      - xdr-review
+  - kind: vaccine
+    title: 疫苗
+    text: 台灣用專案進口的傷寒多醣體疫苗，給要去高風險地區的旅客評估接種，2 歲以上可打，保護力約 2 到 3 年。世界衛生組織建議流行國家的兒童用結合型疫苗，6 個月大就能打。口服霍亂疫苗主要用在流行國家防疫，台灣沒有核准。
+    src:
+      - cdc-typhoid-vac
+      - who-typhoid
+      - who-cholera
+      - tfda
+taiwan:
+  - text: 兩者都是第二類法定傳染病，醫師懷疑時要在 24 小時內通報。2022 年到 2026 年 10 月的 42 例傷寒中，31 例是境外移入，以印尼最多。
+    src:
+      - cdc-typhoid-2026
+      - cdc-cholera-2026
+      - nidss-ty
+research:
+  - title: 結合型疫苗能不能保護沒打的人
+    stage: phase3
+    text: 孟加拉的試驗讓 9 個月到 15 歲的孩子打結合型傷寒疫苗，對照組打日本腦炎疫苗。追蹤兩年，打傷寒疫苗的人得病少了 83%。但 2026 年的分析發現，只打孩子，沒辦法讓周圍沒打的人也受到保護，可能連大人都要打。
+    src:
+      - tcv-herd
+  - title: 一劑就夠的口服霍亂疫苗
+    stage: phase1
+    text: PanChol 是減毒的活菌疫苗，喝一次就好。第一期試驗有 57 位健康成人，劑量足夠且有驗血的 45 人全部產生抗體。接種後有輕微不適的人比安慰劑組多（69% 對 38%），腹瀉的比例則差不多（39% 對 38%）。下一步是在流行地區和兒童身上測試。
+    src:
+      - panchol
+trials:
+  cond: Typhoid Fever OR Cholera
+related:
+  - gastroenteritis
+  - food-poisoning
+  - hepatitis-a-e
+  - parasitic-worms
+  - antibiotic-resistance
+glossary:
+  - vaccine
+  - tfda
+sources:
+  - key: cdc-typhoid
+    title: 傷寒：疾病介紹
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/Page/gXEE7U98550jIpPlE95idw
+    type: government
+    lang: zh-TW
+    published: '2018-12-12'
+    accessed: '2026-12-25'
+  - key: cdc-cholera
+    title: 霍亂：疾病介紹
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/Page/_4feI9zoZHebv13eGw7ALg
+    type: government
+    lang: zh-TW
+    published: '2018-12-12'
+    accessed: '2026-12-25'
+  - key: cdc-cholera-qa
+    title: 霍亂 Q&A
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/QAPage/unHZGyub4d31pkEW-EsbPQ
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: cdc-cholera-2026
+    title: 國內出現今年首例本土霍亂確定病例　籲請民眾注意飲食及手部衛生
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/ListContent/_iM1L_HZ6bCiuWtp3mSI8g?uaid=OHs51mPXJZFMHmS-obVNUA
+    type: government
+    lang: zh-TW
+    published: '2026-06-23'
+    accessed: '2026-12-25'
+  - key: cdc-typhoid-2026
+    title: 國內出現今年首例本土傷寒確定病例 籲請民眾注意飲食及手部衛生
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/ListContent/QkcBkEl_M5bnU7OR8wZLIg?uaid=VkWKnzSuPKHiKFvrJ-xo0A
+    type: government
+    lang: zh-TW
+    published: '2026-10-06'
+    accessed: '2026-12-25'
+  - key: cdc-typhoid-vac
+    title: 傷寒疫苗
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/ListContent/YipvR33b32K-dsMI2eIrIg?uaid=-EHqnOHSFXal6KiCE-riMg
+    type: government
+    lang: zh-TW
+    published: '2026-02-05'
+    accessed: '2026-12-25'
+  - key: nidss-ty
+    title: 傳染病統計資料查詢系統：傷寒
+    publisher: 衛生福利部疾病管制署
+    url: https://nidss.cdc.gov.tw/nndss/disease?id=002
+    type: dataset
+    lang: zh-TW
+    published: '2026-12-25'
+    accessed: '2026-12-25'
+  - key: nidss-ch
+    title: 傳染病統計資料查詢系統：霍亂
+    publisher: 衛生福利部疾病管制署
+    url: https://nidss.cdc.gov.tw/nndss/disease?id=001
+    type: dataset
+    lang: zh-TW
+    published: '2026-12-25'
+    accessed: '2026-12-25'
+  - key: who-typhoid
+    title: Typhoid
+    publisher: 世界衛生組織（WHO）
+    url: https://www.who.int/news-room/fact-sheets/detail/typhoid
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: who-cholera
+    title: Cholera
+    publisher: 世界衛生組織（WHO）
+    url: https://www.who.int/news-room/fact-sheets/detail/cholera
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: medline-typhoid
+    title: Typhoid fever
+    publisher: MedlinePlus（美國國家醫學圖書館）
+    url: https://medlineplus.gov/ency/article/001332.htm
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: medline-cholera
+    title: Cholera
+    publisher: MedlinePlus（美國國家醫學圖書館）
+    url: https://medlineplus.gov/ency/article/000303.htm
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: xdr-review
+    title: An updated systematic review on antimicrobial resistance among Salmonella Typhi worldwide
+    publisher: Clinical microbiology and infection
+    url: https://pubmed.ncbi.nlm.nih.gov/42601018/
+    type: paper
+    lang: en
+    published: '2026-08-14'
+    accessed: '2026-12-25'
+  - key: tcv-herd
+    title: 'Higher population coverage with typhoid conjugate vaccine is needed to induce herd protection: evidence from a cluster-randomised trial in urban Bangladesh'
+    publisher: BMJ global health
+    url: https://pubmed.ncbi.nlm.nih.gov/43119739/
+    type: paper
+    lang: en
+    published: '2026-12-01'
+    accessed: '2026-12-25'
+  - key: panchol
+    title: 'Safety and immunogenicity of PanChol, a single-dose live-attenuated oral cholera vaccine: results from a phase 1a, double-blind, randomised, placebo-controlled trial'
+    publisher: The Lancet Infectious Diseases
+    url: https://pubmed.ncbi.nlm.nih.gov/41519137/
+    type: paper
+    lang: en
+    published: 2026-05
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-14
+  checkedBy: disease-checker-i
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源與疾管署病例數；補上兩項疫苗試驗的對照組與不良反應比例，刪掉來源沒有的自費說法

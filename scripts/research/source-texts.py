@@ -7,7 +7,7 @@ P=str(__import__('pathlib').Path(__file__).resolve().parents[2])+'/'; R=P+'resea
 U=set()
 for d in __import__('glob').glob(P+'research/staging/content/*/*.*'):
     s=open(d,encoding='utf-8').read()
-    if 'fact-checked' not in s: U.update(re.findall(r'url:\s*"?(https?://[^"\s}]+)"?',s))
+    if 'fact-checked' not in s: U.update(re.findall(r'url:\s*["\']?(https?://[^"\'\s}]+)',s))
 IDX={}; L=threading.Lock()
 if os.path.exists(R+'index.tsv'):
     for l in open(R+'index.tsv',encoding='utf-8'): a=l.rstrip('\n').split('\t'); IDX[a[0]]=a[1:]

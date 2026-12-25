@@ -1,0 +1,193 @@
+kind: disease
+nameZh: 破傷風
+nameEn: Tetanus
+aliases:
+- 新生兒破傷風
+- 破傷風桿菌感染
+group: infection
+depth: short
+codes:
+  icd10:
+  - A33-A35
+spot: m-full-muscles
+picture: muscles
+oneLiner: 傷口裡的細菌放出神經毒素，讓全身肌肉不停痙攣
+summary: 破傷風桿菌的芽孢（休眠中的細菌）藏在泥土、灰塵和動物糞便裡，從傷口進入身體後放出神經毒素，造成張不開嘴、全身肌肉劇烈痙攣，可能影響呼吸而致命。它不會人傳人，疫苗能預防，但保護力會隨時間減弱。台灣 2018 年以來每年通報不到 10 例。傷口沾到泥土，或被生鏽的東西割傷時，要到醫院處理。
+mechanism:
+  text: 芽孢進到缺氧的傷口深處後甦醒，細菌留在原地，不會破壞周圍組織，但會放出影響神經的毒素。毒素擋住脊髓和肌肉之間的訊號，肌肉失去控制，不停收縮。痙攣的力道可能大到讓肌肉撕裂，甚至造成脊椎骨折。
+  src:
+  - medline
+  - vaccine-tw
+causes:
+- text: 刺傷、撕裂傷、燒燙傷，或任何沾到泥土、糞便的傷口都可能感染。從沒打過疫苗，或距離上次接種超過 10 年的人風險較高。
+  src:
+  - cdc-intro
+  - qa
+- text: 新生兒破傷風來自不乾淨的接生和臍帶護理。全球 2021 年約有 7,700 名新生兒因此死亡，比 2000 年少了 84%。
+  src:
+  - who
+signs:
+- text: 通常在受傷後 3 到 21 天出現。最早多半是下巴緊、嘴巴張不開、吞嚥困難，接著脖子、背和肚子僵硬，一點聲音就引發痛苦的痙攣，但人是清醒的。這是急症，要立即就醫。
+  src:
+  - cdc-intro
+  - qa
+  - who
+detection:
+- text: 沒有專門的檢驗可以確診，靠醫師看症狀和受傷史判斷，化驗只用來排除腦膜炎等症狀相似的病。台灣的病例定義也沒有檢驗條件，所以統計上都是「通報未確定病例」。
+  src:
+  - case-def
+  - medline
+  - nidss
+numbers:
+- label: 台灣破傷風通報病例
+  value: 3 例
+  asOf: '2025'
+  src: nidss
+  basis: official
+  note: 2026 年截至 12 月 25 日是 5 例；2016 年是 14 例。新生兒破傷風 2016 年以來都是 0
+- label: 病人死亡的比例
+  value: 沒治療約 25%，妥善治療低於 15%
+  asOf: '2026'
+  src: medline
+  basis: estimate
+  note: 美國國家醫學圖書館的衛教資料，不是台灣的數字
+treatments:
+- kind: drug
+  title: 中和毒素並清理傷口
+  text: 注射人類破傷風免疫球蛋白來中和毒素，同時清除傷口的壞死組織，並用抗生素殺死細菌。打進肌肉的免疫球蛋白很難到達脊髓，所以還要靠支持治療撐過去。
+  src:
+  - cdc-intro
+  - medline
+  - who
+  - intrathecal
+- kind: supportive
+  title: 控制痙攣、維持呼吸
+  text: 在安靜、光線暗的病房照顧，用鎮靜藥和肌肉鬆弛劑減少痙攣，必要時插管用呼吸器，直到痙攣緩解。
+  src:
+  - cdc-intro
+  - medline
+- kind: vaccine
+  title: 破傷風疫苗
+  text: 多半和白喉、百日咳疫苗合在一起。完成基礎接種後，保護力至少 10 年。得過破傷風的人也要補打，因為生病不會產生免疫力。
+  src:
+  - cdc-intro
+  - who
+taiwan:
+- text: 破傷風是第三類法定傳染病。幼兒公費接種四劑五合一疫苗，滿 5 歲到入學前再追加一劑；之後疾病管制署建議每 10 年追加一次，常接觸泥土、動物或容易受傷的人尤其需要。受傷後要不要打疫苗或免疫球蛋白，由醫師依傷口和接種史決定。
+  src:
+  - nidss
+  - cdc-intro
+research:
+- title: 取代血漿製品的單株抗體
+  stage: phase3
+  text: 人類破傷風免疫球蛋白來自捐血者的血漿，全球供應吃緊。siltartoxatug 是實驗室製造的單株抗體。三期試驗把 675 位受傷後需要預防的人隨機分組，打這個抗體的人有 95.4% 抗體上升到目標，免疫球蛋白組是 53.2%，不良事件比例相近（38.2% 對 33.9%）。試驗看的是抗體量，不是得病的人數；用途是預防，不是治療已經發病的人。台灣未核准。
+  src:
+  - siltartoxatug
+  - tfda
+- title: 把抗毒素打進脊椎，沒有幫助
+  stage: phase3
+  text: 越南的試驗收了 272 位成人病人，抗毒素除了打進肌肉，一半的人再打到脊髓周圍。這組需要呼吸器的比例是 43%，只做假處置的是 50%，差距不顯著；作法安全，但整體沒有好處。
+  src:
+  - intrathecal
+trials:
+  cond: Tetanus
+related:
+- pertussis
+- polio
+- snakebite
+- burns
+glossary:
+- vaccine
+- monoclonal-antibody
+- antibody
+- placebo
+sources:
+- key: medline
+  title: Tetanus
+  publisher: MedlinePlus（美國國家醫學圖書館）
+  url: https://medlineplus.gov/ency/article/000615.htm
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: vaccine-tw
+  title: 白喉破傷風非細胞性百日咳、ｂ型嗜血桿菌及不活化小兒麻痺五合一疫苗 (DTaP-Hib-IPV)
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Category/Page/4buEpU_Wqb7WhVNeDk84tg
+  type: government
+  lang: zh-TW
+  accessed: '2026-12-25'
+- key: cdc-intro
+  title: 疾病介紹（破傷風）
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Category/Page/b_g66XwX3n0_06CFbs9aCQ
+  type: government
+  lang: zh-TW
+  published: '2026-04-21'
+  accessed: '2026-12-25'
+- key: qa
+  title: Q&A（破傷風）
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Category/QAPage/Fb6eoaLDn0r0iM5B3TmiuQ
+  type: government
+  lang: zh-TW
+  published: '2019-06-06'
+  accessed: '2026-12-25'
+- key: who
+  title: Tetanus
+  publisher: 世界衛生組織（WHO）
+  url: https://www.who.int/news-room/fact-sheets/detail/tetanus
+  type: government
+  lang: en
+  published: '2026-07-15'
+  accessed: '2026-12-25'
+- key: case-def
+  title: 傳染病病例定義：破傷風
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/File/Get/9mXtICTXA86NISmVoaYGag
+  type: government
+  lang: zh-TW
+  accessed: '2026-12-25'
+- key: nidss
+  title: 傳染病統計資料查詢系統：破傷風
+  publisher: 衛生福利部疾病管制署
+  url: https://nidss.cdc.gov.tw/nndss/disease?id=037
+  type: dataset
+  lang: zh-TW
+  published: '2026-12-25'
+  accessed: '2026-12-25'
+  note: 以「年」為單位查詢 2016 到 2026 年，2026 年資料截至 12 月 25 日。
+- key: intrathecal
+  title: 'Human versus equine intramuscular antitoxin, with or without human intrathecal antitoxin, for the treatment of adults with tetanus: a 2 × 2 factorial randomised controlled trial'
+  publisher: The Lancet Global Health
+  url: https://pubmed.ncbi.nlm.nih.gov/35561721/
+  type: paper
+  lang: en
+  published: 2022-06
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: siltartoxatug
+  title: 'Recombinant monoclonal antibody siltartoxatug versus plasma-derived human tetanus immunoglobulin for tetanus: a randomized, double-blind, active-controlled, phase 3 trial'
+  publisher: Nature Medicine
+  url: https://pubmed.ncbi.nlm.nih.gov/40628965/
+  type: paper
+  lang: en
+  published: '2025-07-08'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: 查破傷風免疫球蛋白與單株抗體；siltartoxatug 沒有許可證。
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-13
+  checkedBy: disease-checker-i
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源與疾管署通報數；說明統計為何是未確定病例，並寫清楚兩項試驗的分組與看的指標

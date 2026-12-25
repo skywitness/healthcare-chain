@@ -1,0 +1,204 @@
+kind: disease
+nameZh: 恙蟲病
+nameEn: Scrub typhus
+aliases:
+- 叢林型斑疹傷寒
+- 恙蟲立克次體感染
+group: infection
+depth: short
+codes:
+  icd10:
+  - A75.3
+oneLiner: 草叢裡的恙蟎幼蟲叮咬傳染，會高燒並在叮咬處留下焦痂
+summary: 恙蟲病由恙蟲病立克次體引起，躲在草叢裡的恙蟎幼蟲叮人時傳給人。典型表現是持續高燒、頭痛、淋巴結腫大，叮咬處有一塊不痛的黑色焦痂。台灣全年都有病例，6 到 7 月最多，集中在花東和離島。用對抗生素多半很快退燒；沒有適當治療時，死亡率最高可達六成。
+mechanism:
+  text: 恙蟎幼蟲小到幾乎看不見，叮咬時把立克次體從唾液送進皮膚。這種細菌只能住在細胞裡。它常先在叮咬處留下焦痂，再引起全身發炎，嚴重時會傷到肺、肝、心血管、腎和腦。
+  src:
+  - cdc-intro
+  - manual
+  - intrest
+  - mouse
+causes:
+- text: 走過或坐在草叢時，恙蟎趁機爬上身體。老鼠是主要宿主，帶菌的恙蟎還會把細菌傳給下一代，終身都能傳染。不會人傳人。
+  src:
+  - cdc-intro
+signs:
+- text: 潛伏期約 9 到 12 天。突然持續高燒、頭痛、背痛、發冷、淋巴結腫大，約一週後出現紅疹。叮咬處通常有焦痂，但不會痛。
+  src:
+  - cdc-intro
+  - jul3
+detection:
+- text: 發燒加上焦痂和草叢活動史，是重要的線索。確診靠血液或焦痂的核酸檢測、培養，或抽血驗抗體。鉤端螺旋體病和 Q 熱一開始也是不明原因的發燒，焦痂是恙蟲病比較特別的地方。
+  src:
+  - case-def
+  - south-tw
+  - jul3
+numbers:
+- label: 台灣恙蟲病確定病例
+  value: 205 例
+  asOf: '2025'
+  src: nidss
+  basis: official
+  note: 2026 年截至 12 月 25 日是 195 例；2016 年是 488 例，近十年大致下降
+treatments:
+- kind: drug
+  title: doxycycline 或 azithromycin
+  text: 首選是口服的四環黴素類藥物 doxycycline，azithromycin 是替代選擇。2026 年中國一家醫院發表 512 人的觀察研究，單用 doxycycline 和單用 azithromycin 的人，48 小時內退燒的比例是 82.0% 和 78.8%，併發症和安全性也相近。
+  src:
+  - manual
+  - oral2026
+- kind: drug
+  title: 重症合併兩種藥
+  text: 印度的隨機試驗分析 794 位重症病人，都用靜脈注射。合併 doxycycline 和 azithromycin 的人，出現死亡、併發症未好或持續發燒的比例是 33%，只用一種的是 47% 到 48%。三組的 28 天死亡率和不良事件相近。台灣目前沒有仍有效的 doxycycline 注射劑許可證。
+  src:
+  - intrest
+  - tfda
+taiwan:
+- text: 恙蟲病是第四類法定傳染病。到草叢活動時穿長袖衣褲、把褲管紮進襪子、使用政府核可的防蚊藥劑，回家後儘快洗澡並更換全部衣物，可以減少叮咬。2006 到 2016 年的病例中，澎湖、金門、臺東和花蓮合計超過一半。
+  src:
+  - cdc-intro
+  - mol-tw
+research:
+- title: 療程能不能縮短
+  stage: phase3
+  text: 牛津大學主持的第四期試驗（藥品上市後的研究）預計收 177 位病人，比較較短的 doxycycline、較短的 azithromycin 和標準療程，看臨床反應和細菌清除的情形，也檢查有沒有抗藥性。已停止收人，還沒有公布結果。
+  src:
+  - scrub-trial
+- title: 研究 80 年仍沒有疫苗
+  stage: lab
+  text: 立克次體的型別太多，得過一種，對另一種的保護很短，而且還不清楚人體靠什麼得到長期保護。2026 年，研究者做出帶有人類干擾素基因的小鼠，把細菌打進皮膚後，會長出像人一樣的焦痂，將來可用來測試候選疫苗。
+  src:
+  - vaccine-need
+  - mouse
+  - cdc-intro
+trials:
+  cond: Scrub Typhus
+related:
+- leptospirosis
+- dengue
+- pneumonia
+- meningitis-encephalitis
+glossary:
+- vaccine
+- pcr
+- animal-model
+- antibody
+sources:
+- key: cdc-intro
+  title: 疾病介紹（恙蟲病）
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Category/Page/uoJu4kugqQMThmC8cnCWFA
+  type: government
+  lang: zh-TW
+  published: '2018-12-12'
+  accessed: '2026-12-25'
+- key: intrest
+  title: Intravenous Doxycycline, Azithromycin, or Both for Severe Scrub Typhus
+  publisher: The New England Journal of Medicine
+  url: https://pubmed.ncbi.nlm.nih.gov/36856615/
+  type: paper
+  lang: en
+  published: '2023-03-02'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: mouse
+  title: A humanized IFN-γ mouse model reveals skin eschar formation, enhanced susceptibility and scrub typhus pathogenesis
+  publisher: PLoS Pathogens
+  url: https://pubmed.ncbi.nlm.nih.gov/41671322/
+  type: paper
+  lang: en
+  published: '2026-02-11'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: jul3
+  title: 國內暑假旅遊旺季到來 疾管署提醒戶外踏青防恙蟲 防護做雙重
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Bulletin/Detail/wRdoZ9VaEQzqKyOzDSEIng?typeid=9
+  type: government
+  lang: zh-TW
+  published: '2026-07-03'
+  accessed: '2026-12-25'
+- key: case-def
+  title: 傳染病病例定義：恙蟲病
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/File/Get/HokZ-GoxP8OiWXEM8pi8tg
+  type: government
+  lang: zh-TW
+  accessed: '2026-12-25'
+- key: south-tw
+  title: 'Differentiating leptospirosis from Rickettsial diseases and Q fever: A syndrome-based study in Southern Taiwan'
+  publisher: Tropical Doctor
+  url: https://pubmed.ncbi.nlm.nih.gov/42178686/
+  type: paper
+  lang: en
+  published: '2026-05-24'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: nidss
+  title: 傳染病統計資料查詢系統：恙蟲病
+  publisher: 衛生福利部疾病管制署
+  url: https://nidss.cdc.gov.tw/nndss/disease?id=0812
+  type: dataset
+  lang: zh-TW
+  published: '2026-12-25'
+  accessed: '2026-12-25'
+  note: 以「年」為單位查詢 2016 到 2026 年，2026 年資料截至 12 月 25 日。
+- key: manual
+  title: 恙蟲病傳染病防治工作手冊
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/File/Get/_COmDyJyXweJgrOlpS6epA
+  type: government
+  lang: zh-TW
+  published: 2021-05
+  accessed: '2026-12-25'
+- key: oral2026
+  title: Evaluation of Oral Doxycycline, Azithromycin, or Sequential Doxycycline-Azithromycin Treatment for Scrub Typhus
+  publisher: Mediterranean Journal of Hematology and Infectious Diseases
+  url: https://pubmed.ncbi.nlm.nih.gov/41821567/
+  type: paper
+  lang: en
+  published: '2026-03-01'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: mol-tw
+  title: Molecular epidemiology of scrub typhus in Taiwan during 2006-2016
+  publisher: PLoS Neglected Tropical Diseases
+  url: https://pubmed.ncbi.nlm.nih.gov/35486655/
+  type: paper
+  lang: en
+  published: '2022-04-29'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: scrub-trial
+  title: Scrub Typhus Antibiotic Resistance Trial（NCT03083197）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT03083197
+  type: registry
+  lang: en
+  published: '2026-04-28'
+  accessed: '2026-12-25'
+- key: vaccine-need
+  title: A scrub typhus vaccine presents a challenging unmet need
+  publisher: NPJ Vaccines
+  url: https://pubmed.ncbi.nlm.nih.gov/36759505/
+  type: paper
+  lang: en
+  published: '2023-02-09'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: '2026-12'
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-13
+  checkedBy: disease-checker-i
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源；小鼠是皮內注射細菌而不是被叮咬，試驗 177 人是預計人數，補上首選與替代藥的分別和台灣沒有 doxycycline 注射劑

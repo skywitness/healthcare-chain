@@ -1,0 +1,338 @@
+kind: disease
+nameZh: 幽門螺旋桿菌感染
+nameEn: Helicobacter pylori infection
+aliases: [幽門桿菌, 胃幽門螺旋桿菌, H. pylori]
+group: digestive
+depth: full
+codes:
+  icd10: [B96.81]
+spot: m-torso-stomach
+picture: esophagus-stomach
+oneLiner: 住在胃裡的細菌，多數人沒有感覺，卻是潰瘍和胃癌的主因之一
+summary: 幽門螺旋桿菌躲在胃壁的黏液裡，多半在小時候感染，之後長期留在胃中。它通常沒有症狀，但會讓胃慢慢發炎，是消化性潰瘍和胃癌的重要原因。衛福部說，台灣 20 歲以上的人約 3 成感染。抗生素可以清除它，不過細菌的抗藥性讓治療變難。2026 年起，45 到 74 歲民眾有終身一次的公費糞便抗原檢測。
+mechanism:
+  text: 胃酸能殺死多數細菌，但幽門螺旋桿菌會中和身邊的胃酸，鑽進黏液層，黏在胃壁細胞上。免疫細胞聚集過來卻碰不到它，結果是發炎一直持續，細菌還在。發炎久了，有些人的胃黏膜變薄，叫做萎縮性胃炎，再往後可能走向癌症。
+  src: [nci-hp]
+types:
+  - name: 慢性胃炎
+    nameEn: Chronic gastritis
+    text: 多數感染的人都有長期的胃部發炎，但自己不一定感覺得到。
+    src: [nci-hp, mlp-hp]
+  - name: 消化性潰瘍
+    nameEn: Peptic ulcer
+    text: 部分感染的人，胃或十二指腸的內壁會破出傷口。
+    src: [nci-hp, mlp-hp]
+  - name: 胃腺癌
+    nameEn: Gastric adenocarcinoma
+    text: 世界衛生組織的癌症研究機構在 1994 年把這種細菌列為致癌物。衛福部也把它列為胃癌的主要風險因子。
+    src: [nci-hp, mohw-hp]
+  - name: 胃 MALT 淋巴瘤
+    nameEn: Gastric MALT lymphoma
+    text: 少見的淋巴瘤，幾乎所有病人都感染這種細菌。用抗生素清除細菌後，腫瘤會縮小。
+    src: [nci-hp]
+causes:
+  - text: 主要經由嘴巴傳染：接觸到感染者的唾液、嘔吐物或糞便，或吃到被汙染的食物和水。多數人是小時候感染的。
+    src: [nci-hp, pu-causes]
+  - text: 傳染多半發生在家人之間，所以研究者認為，以家庭為單位檢查和治療，有機會減少傳播。
+    src: [taipei2]
+  - text: 居住擁擠、衛生條件差的環境，兒童比較容易感染。
+    src: [nci-hp]
+  - text: 體質也有影響。台灣人體生物資料庫 10 萬多人的分析發現，某些免疫相關基因（HLA）的型別和較高或較低的感染機會有關。
+    src: [hp-hla]
+signs:
+  - text: 通常沒有症狀。嘉義縣的社區篩檢中，陽性後在一家醫院做胃鏡的有 458 人，約四分之一已經有胃潰瘍，17% 有十二指腸潰瘍。
+    src: [mlp-hp, hp-chiayi]
+  - text: 如果引起潰瘍，可能出現空腹時特別明顯的上腹悶痛或灼熱感、脹氣、噁心或體重下降。單看症狀無法判斷有沒有感染，要靠檢查。
+    src: [mlp-hp]
+detection:
+  - text: 首選是碳 13 吹氣檢查或糞便抗原檢查，兩者都不必做胃鏡。吹氣檢查利用細菌會分解尿素的特性，喝下含標記尿素的液體，再驗呼出的氣體。
+    src: [taipei2, pu-dx]
+  - text: 胃鏡能取下一小塊胃壁組織化驗，也能同時看有沒有潰瘍或癌症。國際共識建議，感染者如果有警訊或胃癌風險高，應該做胃鏡。
+    src: [taipei2, mohw-hp]
+  - text: 抽血驗抗體比較適合感染率低的地區拿來初篩，陽性之後要再用別的方法確認。
+    src: [taipei2]
+  - text: 台灣的公費檢測從 2026 年 1 月 1 日開始，用糞便抗原，對象是 45 到 74 歲民眾。採檢方式和大腸癌的糞便潛血檢查相似，可以一起做。
+    src: [mohw-hp]
+numbers:
+  - label: 台灣 20 歲以上的感染率
+    value: 約 30%
+    asOf: 2026-01-27
+    src: mohw-hp
+    basis: official
+    note: 衛福部新聞稿的數字，沒有寫明調查年份
+  - label: 嘉義縣 50 到 69 歲民眾的糞便抗原陽性率
+    value: 25.6%
+    asOf: "2024"
+    src: hp-chiayi
+    basis: study
+    note: 2023 年 7 月起的社區篩檢，共 5,749 人
+  - label: 全球成人感染率
+    value: 43.9%
+    asOf: "2022"
+    src: hp-global
+    basis: study
+    note: 2015 到 2022 年的研究；1990 年以前是 52.6%
+  - label: 台灣菌株對 clarithromycin 的抗藥比例
+    value: 18.0%
+    asOf: "2024"
+    src: hp-resist
+    basis: study
+    note: 2019 到 2024 年、1,408 株未曾治療者的菌株；metronidazole 為 31.0%，levofloxacin 為 28.7%，amoxicillin 只有 1.3%
+care:
+  - when: 驗到陽性
+    text: 2025 年的台北國際共識認為，所有感染的成人都應該有機會接受治療，不必等到出現症狀。各年齡層除菌都能降低胃癌風險，在癌前病變出現之前清除，效果最大。
+    src: [taipei2]
+  - when: 第一次治療
+    text: 抗藥性高的地區，共識偏向含鉍劑的四合一療法，也可以用新型的胃酸抑制藥（P-CAB）搭配抗生素。醫師可能會避開病人過去用過的抗生素，因為細菌可能已經有抗藥性。
+    src: [taipei2, pu-tx]
+  - when: 治療之後
+    text: 共識強烈建議再檢查一次，確認細菌真的清除了。沒有清乾淨時，留下來的細菌可能產生抗藥性。
+    src: [taipei2, mlp-hp, pu-tx]
+  - when: 第一次沒有成功
+    text: 醫師會換一套藥，避開可能已經有抗藥性的抗生素。台大醫院正在比較「先驗抗藥性再選藥」和「照指引選藥」哪一種比較好。
+    src: [pu-tx, hp-ast]
+treatments:
+  - kind: drug
+    title: 三合一療法
+    text: 兩種抗生素（常用 clarithromycin 和 amoxicillin）加上抑制胃酸的藥。遇到對 clarithromycin 有抗藥性的細菌，效果會變差。台灣一項 390 人、分成三組的隨機試驗中，用這套藥的清除率是 83.1%。
+    src: [hp-bav]
+  - kind: drug
+    title: 含鉍劑的四合一療法
+    text: 鉍劑、抑制胃酸的藥，加上兩種抗生素，常用於抗藥性高的地區，或第一次治療失敗之後。
+    src: [taipei2, hp-ast]
+  - kind: drug
+    title: P-CAB 搭配抗生素
+    text: 用抑制胃酸更強、更持久的 vonoprazan，讓抗生素發揮作用。同一項台灣試驗中，只搭配 amoxicillin 的清除率是 83.8%，再加鉍劑提高到 93.8%；三組不良事件的比例在 8.5% 到 13.8% 之間，沒有明顯差別。食藥署核准 vonoprazan 用於輔助清除幽門螺旋桿菌。
+    src: [hp-bav, pcab-review, tfda]
+  - kind: lifestyle
+    title: 減少感染與傳播
+    text: 衛福部建議用公筷母匙、不共用杯子和餐具、不吃不潔的食物。共同生活的人也可以一起檢查。
+    src: [mohw-hp]
+taiwan:
+  - text: 健保給付第一次除菌治療，條件是用碳 13 吹氣、糞便抗原或胃鏡切片確診感染，並附上檢測報告。這項規定最近一次修訂在 2024 年 8 月。
+    src: [nhi-acid]
+  - text: 馬祖從 2004 到 2018 年推動全島 30 歲以上民眾檢查和除菌，感染率從 64.2% 降到 15.0%。和過去的資料相比，胃癌發生率減少約 53%；死亡率也下降，但還沒有達到統計顯著。
+    src: [hp-matsu]
+research:
+  - title: 全民檢查能防住多少胃癌
+    stage: phase3
+    text: 彰化的試驗把 24 萬人隨機分組，實際約 15 萬人收到邀請，其中一組除了大腸癌篩檢，還加驗幽門螺旋桿菌。追蹤到 2020 年，兩組的胃癌發生率和死亡率沒有顯著差別；事後校正參加率等差異後，發生率較低，死亡率仍然一樣。中國臨朐縣 18 萬人的試驗追蹤 11.8 年，感染者中接受除菌的那一組，胃癌少了約 14%。
+    src: [jama-hp, linqu]
+  - title: 和大腸癌篩檢一起做，值得嗎
+    stage: new
+    text: 2026 年用彰化試驗資料做的模型估算，在台灣把糞便抗原加進大腸癌篩檢，能增加民眾的健康壽命，也可能省錢，投入 1 元約有 5 元的效益。不確定性仍在：約三分之二的模擬結果是省錢。感染率愈低，效益愈小。
+    src: [hp-cost]
+  - title: 少用一種抗生素
+    stage: phase3
+    text: 抗生素用得愈多，抗藥性愈嚴重。研究者想用 vonoprazan 加鉍劑，只配一種抗生素 amoxicillin。前面提到的 390 人試驗結果不錯，台大醫院 2026 年起再收 990 人確認，也會觀察腸道菌和抗藥性的變化。
+    src: [hp-bav, hp-ntuh]
+  - title: 還沒有疫苗
+    stage: phase3
+    text: 中國 2015 年發表的三期試驗，讓 4,464 名兒童接種口服疫苗或安慰劑，第一年的保護力是 71.8%，兩組出現不良反應的比例都約 7%。但能不能因此減少潰瘍和胃癌，還需要更長的追蹤。到 2026 年，專家仍把缺少疫苗列為防治的主要難題。
+    src: [hp-vaccine, hp-nejm]
+genes:
+  - symbol: HLA-DQA1
+    text: 免疫細胞用來展示病菌碎片的蛋白質。台灣的研究中，01:03 型和較高的感染機會有關。
+    src: [hp-hla]
+  - symbol: HLA-DRB1
+    text: 同一類免疫基因。台灣的研究中，08:03 型和較高的感染機會有關。
+    src: [hp-hla]
+  - symbol: HLA-DQB1
+    text: 06:01 型和較高的感染機會有關，05:02 型則可能有保護作用。
+    src: [hp-hla]
+trials:
+  cond: '"Helicobacter pylori infection" OR "Helicobacter pylori"'
+companies: [takeda]
+related: [peptic-ulcer, gastric-cancer, marginal-zone-lymphoma, functional-dyspepsia, antibiotic-resistance]
+glossary: [vaccine, randomization, placebo, side-effect, tfda, nhi-taiwan]
+sources:
+  - key: nci-hp
+    title: "Helicobacter pylori (H. pylori) and Cancer"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/about-cancer/causes-prevention/risk/infectious-agents/h-pylori-fact-sheet"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlp-hp
+    title: "Helicobacter Pylori Infections"
+    publisher: "美國國家醫學圖書館 MedlinePlus"
+    url: "https://medlineplus.gov/helicobacterpyloriinfections.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mohw-hp
+    title: "預防胃癌再升級 115年起全面推動公費「胃幽門螺旋桿菌」檢測"
+    publisher: "衛生福利部（國民健康署）"
+    url: "https://www.mohw.gov.tw/cp-16-85266-1.html"
+    type: government
+    lang: zh-TW
+    published: "2026-01-27"
+    accessed: "2026-12-25"
+  - key: pu-causes
+    title: "Symptoms & Causes of Peptic Ulcers"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/symptoms-causes"
+    type: government
+    lang: en
+    published: "2022-09"
+    accessed: "2026-12-25"
+  - key: taipei2
+    title: "Screening and eradication of Helicobacter pylori for gastric cancer prevention: Taipei Global Consensus II"
+    publisher: "Gut（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40912906/"
+    type: paper
+    lang: en
+    published: "2025-10-08"
+    accessed: "2026-12-25"
+  - key: hp-hla
+    title: "Genome-wide association and HLA association analyses identify determinants of Helicobacter pylori infection（台灣人體生物資料庫）"
+    publisher: "Communications Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43073304/"
+    type: paper
+    lang: en
+    published: "2026-08-07"
+    accessed: "2026-12-25"
+  - key: hp-chiayi
+    title: "Community-based Helicobacter pylori screening and empiric eradication in Chiayi county, Taiwan"
+    publisher: "Journal of the Formosan Medical Association（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42315471/"
+    type: paper
+    lang: en
+    published: "2026-06-18"
+    accessed: "2026-12-25"
+  - key: pu-dx
+    title: "Diagnosis of Peptic Ulcers"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/diagnosis"
+    type: government
+    lang: en
+    published: "2022-09"
+    accessed: "2026-12-25"
+  - key: hp-global
+    title: "Global Prevalence of Helicobacter pylori Infection and Incidence of Gastric Cancer Between 1980 and 2022"
+    publisher: "Gastroenterology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38176660/"
+    type: paper
+    lang: en
+    published: "2024-04"
+    accessed: "2026-12-25"
+  - key: hp-resist
+    title: "Sequential changes of antibiotic resistances of Helicobacter pylori in Taiwan from 2019 to 2024"
+    publisher: "World Journal of Gastroenterology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41180781/"
+    type: paper
+    lang: en
+    published: "2025-10-21"
+    accessed: "2026-12-25"
+  - key: pu-tx
+    title: "Treatment for Peptic Ulcers"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/treatment"
+    type: government
+    lang: en
+    published: "2022-09"
+    accessed: "2026-12-25"
+  - key: hp-ast
+    title: "Susceptibility-guided vs Empiric Therapy for Rescue Treatment of Helicobacter Pylori Infection（NCT05332444）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05332444"
+    type: registry
+    lang: en
+    published: "2026-04-15"
+    accessed: "2026-12-25"
+  - key: hp-bav
+    title: "Bismuth-Amoxicillin-Vonoprazan Triple, Amoxicillin-Vonoprazan Dual, and Clarithromycin-Based Triple Therapies for First-Line Treatment of Helicobacter pylori Infection"
+    publisher: "Helicobacter（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42639978/"
+    type: paper
+    lang: en
+    published: "2026-07"
+    accessed: "2026-12-25"
+  - key: pcab-review
+    title: "Potassium-Competitive Acid Blockers in GERD and Helicobacter pylori Infection: The Emerging Role of Fexuprazan"
+    publisher: "Drugs（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42946944/"
+    type: paper
+    lang: en
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: nhi-acid
+    title: "藥品給付規定 7.1 消化性潰瘍用藥"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/7.1"
+    type: law
+    lang: zh-TW
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: hp-matsu
+    title: "Mass eradication of Helicobacter pylori to reduce gastric cancer incidence and mortality: a long-term cohort study on Matsu Islands"
+    publisher: "Gut（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32792335/"
+    type: paper
+    lang: en
+    published: "2021-02"
+    accessed: "2026-12-25"
+  - key: jama-hp
+    title: "Screening for Helicobacter pylori to Prevent Gastric Cancer: A Pragmatic Randomized Clinical Trial"
+    publisher: "JAMA（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39348147/"
+    type: paper
+    lang: en
+    published: "2024-11-19"
+    accessed: "2026-12-25"
+  - key: linqu
+    title: "Gastric cancer prevention by community eradication of Helicobacter pylori: a cluster-randomized controlled trial"
+    publisher: "Nature Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39079993/"
+    type: paper
+    lang: en
+    published: "2024-11"
+    accessed: "2026-12-25"
+  - key: hp-cost
+    title: "Cost-Effectiveness of Fecal Immunochemical Testing Alone vs Co-Testing With Helicobacter pylori Stool Antigen"
+    publisher: "JAMA（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42223961/"
+    type: paper
+    lang: en
+    published: "2026-07-07"
+    accessed: "2026-12-25"
+  - key: hp-ntuh
+    title: "Effect of Bismuth Add-on to Dual Therapy for Helicobacter Pylori Eradication（NCT07576959）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07576959"
+    type: registry
+    lang: en
+    published: "2026-05-08"
+    accessed: "2026-12-25"
+  - key: hp-vaccine
+    title: "Efficacy, safety, and immunogenicity of an oral recombinant Helicobacter pylori vaccine in children in China: phase 3 trial"
+    publisher: "The Lancet（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26142048/"
+    type: paper
+    lang: en
+    published: "2015-10-10"
+    accessed: "2026-12-25"
+  - key: hp-nejm
+    title: "Helicobacter pylori Infection: Advances, Challenges, and the Road Ahead"
+    publisher: "The New England Journal of Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42906088/"
+    type: paper
+    lang: en
+    published: "2026-10-22"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-4
+  checkedBy: disease-checker-j
+  checkedOn: "2026-12-25"
+  notes: "逐句比對共識、試驗摘要、NCI 頁面與試驗登錄；改正除菌時機與疫苗限制的說法，補上彰化試驗實際受邀人數"

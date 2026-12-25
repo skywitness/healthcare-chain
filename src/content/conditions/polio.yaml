@@ -1,0 +1,200 @@
+kind: disease
+nameZh: 小兒麻痺症
+nameEn: Poliomyelitis
+aliases:
+- 脊髓灰質炎
+- 小兒麻痺
+- polio
+group: infection
+depth: short
+codes:
+  icd10:
+  - A80
+  - B91
+spot: m-torso-spine
+picture: spine
+oneLiner: 小兒麻痺病毒破壞運動神經，少數人終身麻痺，靠疫苗預防
+summary: 小兒麻痺病毒經由糞口傳染，超過九成的感染者沒有明顯症狀，不到 1% 的人會肢體麻痺，而且可能終身無法恢復。它沒有藥可治，但疫苗非常有效，全球病例比 1988 年少了 99% 以上。台灣 1983 年以後就沒有野生株病毒引起的病例。目前野生株只剩巴基斯坦和阿富汗還在流行，另外有些國家出現疫苗衍生株病毒。
+mechanism:
+  text: 病毒從嘴巴進入，在腸道繁殖。多數時候到此為止。少數情況下，病毒侵入神經系統，破壞脊髓裡指揮肌肉的運動神經細胞，肌肉收不到指令就會無力、萎縮，通常是腿，而且左右不對稱。如果控制呼吸的肌肉也麻痺，就可能致命。
+  src:
+  - who
+  - cdc-intro
+types:
+- name: 野生株病毒
+  nameEn: Wild poliovirus
+  text: 原本有三型。第 2 型在 1999 年、第 3 型在 2012 年絕跡，只剩第 1 型。
+  src:
+  - end-opv
+- name: 疫苗衍生株病毒
+  nameEn: Vaccine-derived poliovirus
+  text: 口服活疫苗裡減弱的病毒，在接種率低的地方長期傳播，突變後恢復致病力。現在全球的麻痺病例多半由它引起。
+  src:
+  - end-opv
+  - novel-uganda
+causes:
+- text: 主要經由受糞便汙染的手、水和食物傳染，也會經由喉嚨分泌物。病毒在糞便中可存在 3 到 6 週以上，沒有症狀的人也會傳染。沒打過疫苗的人，不分年齡都可能感染。
+  src:
+  - cdc-intro
+  - who
+signs:
+- text: 約 10% 的人有發燒、頭痛、嘔吐等輕微症狀，約 1% 出現脖子僵硬的無菌性腦膜炎。突然手腳無力是最重要的警訊，要立即就醫，並告知旅遊史和疫苗接種史。
+  src:
+  - cdc-intro
+  - qa
+detection:
+- text: 台灣要求醫師發現未滿 15 歲的兒童突然肢體無力時，在 24 小時內通報，並採集糞便檢驗病毒。疾病管制署也定期化驗汙水處理廠的水，提早發現病毒入侵。
+  src:
+  - cdc-intro
+numbers:
+- label: 台灣小兒麻痺症確定病例
+  value: 0 例
+  asOf: '2026-12-25'
+  src: nidss
+  basis: official
+  note: 2016 年以來都是 0。疾管署工作手冊記載，1982 年曾大流行，報告 1,042 例、98 人死亡
+- label: 巴基斯坦野生株病例
+  value: 12 例
+  asOf: '2026-12-22'
+  src: gpei
+  basis: official
+  note: 2025 年是 31 例。同一時間，剛果民主共和國有 113 例第 2 型疫苗衍生株病例
+treatments:
+- kind: vaccine
+  title: 不活化疫苗與口服疫苗
+  text: 不活化疫苗用打的，不含活病毒，不會引起小兒麻痺，台灣用這一種。口服活疫苗能在腸道產生免疫，還能連帶保護周圍沒打疫苗的人，但約 240 萬分之一的機率引發疫苗相關的麻痺，也可能產生疫苗衍生株。
+  src:
+  - cdc-intro
+  - vaccine-tw
+  - end-opv
+- kind: supportive
+  title: 支持治療與復健
+  text: 沒有專門的藥。急性期控制症狀，嚴重時幫忙維持呼吸；之後靠物理治療、支架或矯正鞋，必要時做骨科手術，盡量恢復行動能力。
+  src:
+  - cdc-intro
+  - medline
+taiwan:
+- text: 小兒麻痺症是第二類法定傳染病。幼兒在滿 2、4、6 和 18 個月公費接種含不活化疫苗的五合一疫苗，滿 5 歲到入學前再追加一劑。世界衛生組織在 2000 年 10 月宣布台灣所在的西太平洋區根除小兒麻痺。
+  src:
+  - nidss
+  - cdc-intro
+  - manual
+research:
+- title: 比較不會突變的口服疫苗
+  stage: phase1
+  text: 研究者改造疫苗病毒的基因，讓它更難變回有毒的樣子。第 1 型和第 3 型的新疫苗在美國完成第一期試驗（205 位成人），安全性和引起的免疫反應都和舊疫苗相近，可以進入第二期。同樣做法的第 2 型疫苗 nOPV2 已用在疫情控制：分析烏干達的 231 個病毒株，多數維持穩定，但汙水中有一株和其他腸病毒重組後恢復了毒性，幸好沒有大範圍擴散。
+  src:
+  - novel-uganda
+  - novel13
+trials:
+  cond: Poliomyelitis
+companies:
+- sanofi
+related:
+- enterovirus
+- tetanus
+- guillain-barre-syndrome
+- spinal-cord-injury
+glossary:
+- vaccine
+- mutation
+- immune-system
+sources:
+- key: who
+  title: Poliomyelitis
+  publisher: 世界衛生組織（WHO）
+  url: https://www.who.int/news-room/fact-sheets/detail/poliomyelitis
+  type: government
+  lang: en
+  published: '2025-04-02'
+  accessed: '2026-12-25'
+- key: cdc-intro
+  title: 疾病介紹（小兒麻痺症）
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Category/Page/qyLFvWvmI961Nn1aCieyKg
+  type: government
+  lang: zh-TW
+  published: '2024-03-13'
+  accessed: '2026-12-25'
+- key: end-opv
+  title: 'From eradicating wild poliovirus to eradicating vaccine-derived polioviruses: why oral polio vaccine use must now be ended'
+  publisher: International Health
+  url: https://pubmed.ncbi.nlm.nih.gov/42841208/
+  type: paper
+  lang: en
+  published: '2026-10-07'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: novel-uganda
+  title: Higher stability of novel live-attenuated oral poliovirus type 2 (nOPV2) despite the emergence of a neurovirulent double recombinant strain in Uganda
+  publisher: Nature Microbiology
+  url: https://pubmed.ncbi.nlm.nih.gov/41555038/
+  type: paper
+  lang: en
+  published: '2026-01-19'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: qa
+  title: Q&A（小兒麻痺症）
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Category/QAPage/tFpye57aFURotSFCcV_EtA
+  type: government
+  lang: zh-TW
+  published: '2019-06-13'
+  accessed: '2026-12-25'
+- key: nidss
+  title: 傳染病統計資料查詢系統：小兒麻痺症
+  publisher: 衛生福利部疾病管制署
+  url: https://nidss.cdc.gov.tw/nndss/disease?id=045
+  type: dataset
+  lang: zh-TW
+  published: '2026-12-25'
+  accessed: '2026-12-25'
+  note: 以「年」為單位查詢 2016 到 2026 年，2026 年資料截至 12 月 25 日。
+- key: gpei
+  title: Polio this week as of 22 December 2026
+  publisher: Global Polio Eradication Initiative（GPEI）
+  url: https://polioeradication.org/about-polio/polio-this-week/
+  type: association
+  lang: en
+  published: '2026-12-22'
+  accessed: '2026-12-25'
+- key: vaccine-tw
+  title: 白喉破傷風非細胞性百日咳、ｂ型嗜血桿菌及不活化小兒麻痺五合一疫苗 (DTaP-Hib-IPV)
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Category/Page/4buEpU_Wqb7WhVNeDk84tg
+  type: government
+  lang: zh-TW
+  accessed: '2026-12-25'
+- key: medline
+  title: Polio
+  publisher: MedlinePlus（美國國家醫學圖書館）
+  url: https://medlineplus.gov/ency/article/001402.htm
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: manual
+  title: 小兒麻痺症／急性無力肢體麻痺防治工作手冊（2026 年 11 月修訂）
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/File/Get/A_Gtq7RzWTzO31qn4Qxnyw
+  type: government
+  lang: zh-TW
+  published: 2026-11
+  accessed: '2026-12-25'
+- key: novel13
+  title: 'Safety and immunogenicity of novel live attenuated type 1 and type 3 oral poliomyelitis vaccines in healthy adults in the USA: a first-in-human, observer-masked, multicentre, phase 1 randomised controlled trial'
+  publisher: The Lancet Infectious Diseases
+  url: https://pubmed.ncbi.nlm.nih.gov/40818478/
+  type: paper
+  lang: en
+  published: '2025-08-13'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-13
+  checkedBy: disease-checker-i
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源、疾管署病例數與全球根除計畫週報；修正通報年齡為未滿 15 歲，補上試驗地點

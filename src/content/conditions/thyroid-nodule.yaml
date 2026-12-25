@@ -1,0 +1,162 @@
+kind: disease
+nameZh: 甲狀腺結節
+nameEn: Thyroid nodule
+aliases: [甲狀腺瘤, 結節性甲狀腺腫]
+group: metabolic-hormone
+depth: short
+codes:
+  icd10: [E04.1, E04.2]
+  orpha: []
+spot: m-head-thyroid
+picture: thyroid
+oneLiner: 脖子前方的甲狀腺長出一顆或多顆腫塊，很常見，絕大多數不是癌
+summary: 甲狀腺結節是甲狀腺裡長出的腫塊，也可能是裝著液體的囊腫。各國研究合併起來，大約每四個人就有一人有結節，女性和年長者更多。台灣健保資料中，第一次做細針穿刺的 7,700 人裡，後來有 3.6% 診斷出甲狀腺癌。所以重點不是急著切除，而是分辨哪幾顆需要處理。
+mechanism:
+  text: 甲狀腺負責製造調節新陳代謝的荷爾蒙，某一群細胞長得太多就會形成結節。大部分不分泌荷爾蒙，稱為冷結節；少數會自己製造荷爾蒙，稱為熱結節，可能引起甲狀腺功能亢進。
+  src: [mlp-nodule]
+causes:
+  - text: 很多時候找不到原因。已知的關聯包括橋本氏甲狀腺炎和飲食缺碘。頭頸部曾接受放射線照射的人，結節是癌的機會比較高。
+    src: [mlp-nodule]
+signs:
+  - text: 多半沒有症狀，常在做其他檢查時意外發現。太大的結節可能造成吞嚥不順、聲音沙啞，或平躺時呼吸困難。
+    src: [mlp-nodule]
+detection:
+  - text: 先抽血看甲狀腺功能，再用超音波評估是癌的機會。可疑的結節才用細針抽取細胞化驗，不是每一顆都要扎針。只有約 5–10% 的結節是癌。
+    src: [mlp-nodule, nodule-surv, mol-test]
+  - text: 大約四分之一的穿刺結果介於良性與惡性之間，要靠重抽、基因檢測或手術進一步確認。
+    src: [mol-test, mlp-nodule]
+numbers:
+  - label: 台灣首次穿刺後診斷出甲狀腺癌的比例
+    value: 3.6%（7,700 人中 276 人）
+    asOf: '2009'
+    src: tw-fna
+    note: 健保抽樣資料，2004–2009 年追蹤。這是需要穿刺的人，不是所有有結節的人
+    basis: study
+  - label: 全球一般民眾的盛行率
+    value: 約 24.8%
+    asOf: '2022'
+    src: nodule-prev
+    note: 合併 102 篇研究，各研究的檢查方法不同。女性約 36.5%，男性約 23.5%
+    basis: study
+care:
+  - when: 良性、沒有症狀
+    text: 通常只要定期用超音波追蹤。良性結節也可能慢慢變大，變大不等於變成癌。
+    src: [mlp-nodule, nodule-surv]
+  - when: 可疑、壓迫或分泌荷爾蒙
+    text: 化驗像癌、無法判斷，或已經影響呼吸吞嚥時，會考慮手術。過度分泌荷爾蒙的結節也可以用放射碘。
+    src: [mlp-nodule]
+treatments:
+  - kind: surgery
+    title: 甲狀腺切除
+    text: 切掉部分或全部甲狀腺，同時確定腫塊的性質。之後可能終身缺少甲狀腺素，要用藥補充。
+    src: [mlp-nodule]
+  - kind: other
+    title: 射頻燒灼
+    text: 在超音波引導下把針插進良性結節加熱，讓它縮小。台灣五家醫學中心治療 762 人，半年後不論結節大小，多半能縮小一半以上；併發症有 40 件（4.8%），病人都自行恢復，沒有再開刀。這項研究沒有和手術直接比較。
+    src: [tw-rfa]
+  - kind: radiation
+    title: 放射碘
+    text: 帶有放射性的碘會被甲狀腺吸收，讓熱結節縮小、降低活性。懷孕和哺乳的人不能用，之後也可能變成甲狀腺功能低下。
+    src: [mlp-nodule]
+research:
+  - title: 用基因檢測減少不必要的手術
+    stage: new
+    text: 化驗結果模稜兩可的結節，真正是癌的機會約 16–48%。檢驗穿刺細胞的基因變化，可以找出風險較低、不必急著開刀的人。2026 年的回顧認為，它已經減少了不必要的手術。
+    src: [mol-test]
+  - title: 用電脈衝縮小良性結節
+    stage: phase1
+    text: 不靠高溫，而是用奈秒等級的高壓電脈衝破壞結節細胞。美國 MD 安德森癌症中心正在追蹤 30 人的結節大小和併發症，主要結果預計 2028 年完成。這是觀察性研究，沒有對照組。
+    src: [npfa]
+genes:
+  - symbol: TSHR
+    text: 接收「製造荷爾蒙」指令的受體。變化讓它一直開著，甲狀腺就會過度分泌。
+    src: [gene-tshr]
+  - symbol: DICER1
+    text: 天生帶有變化的人，除了甲狀腺多發結節，也較容易長肺部、腎臟和卵巢的腫瘤。
+    src: [gene-dicer1]
+trials:
+  cond: thyroid nodule
+related: [thyroid-cancer, hyperthyroidism, hypothyroidism]
+glossary: [hormone, receptor, biomarker]
+sources:
+  - key: mlp-nodule
+    title: "Thyroid nodule"
+    publisher: "MedlinePlus（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/ency/article/007265.htm
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nodule-surv
+    title: "Long-Term Surveillance for Benign Thyroid Nodules"
+    publisher: "Endocrine Practice"
+    url: https://pubmed.ncbi.nlm.nih.gov/40769308/
+    type: paper
+    lang: en
+    published: '2025-08-05'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: mol-test
+    title: "Molecular testing for the management of indeterminate thyroid nodules"
+    publisher: "Endocrine-Related Cancer"
+    url: https://pubmed.ncbi.nlm.nih.gov/41609503/
+    type: paper
+    lang: en
+    published: '2026-02-17'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tw-fna
+    title: "Thyroid fine-needle aspiration biopsy and thyroid cancer diagnosis: a nationwide population-based study"
+    publisher: "PLoS One"
+    url: https://pubmed.ncbi.nlm.nih.gov/26020790/
+    type: paper
+    lang: en
+    published: '2015-05-28'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: nodule-prev
+    title: "Mapping global epidemiology of thyroid nodules among general population: A systematic review and meta-analysis"
+    publisher: "Frontiers in Oncology"
+    url: https://pubmed.ncbi.nlm.nih.gov/36439513/
+    type: paper
+    lang: en
+    published: '2022-11-10'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tw-rfa
+    title: "Multicenter Study of Benign Thyroid Nodules with Radiofrequency Ablation: Results of 762 Cases over 4 Years in Taiwan"
+    publisher: "Journal of Personalized Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/35055378/
+    type: paper
+    lang: en
+    published: '2022-01-06'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: npfa
+    title: "Nanosecond Pulsed Field Ablation in the Management of Benign Thyroid Nodules（NCT07226804）"
+    publisher: "ClinicalTrials.gov"
+    url: https://clinicaltrials.gov/study/NCT07226804
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: gene-tshr
+    title: "TSHR gene"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/gene/tshr/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: gene-dicer1
+    title: "DICER1 gene"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/gene/dicer1/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-6
+  checkedBy: disease-checker-g
+  checkedOn: '2026-12-25'
+  notes: '逐句比對 MedlinePlus、論文摘要與試驗登錄；補上結節是癌的比例，改寫射頻燒灼的併發症說法'

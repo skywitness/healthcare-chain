@@ -1,0 +1,219 @@
+kind: disease
+nameZh: 不寧腿症候群
+nameEn: Restless legs syndrome (RLS)
+aliases: [腿部躁動症, 不安腿症候群, RLS]
+group: brain-nerve
+depth: short
+codes:
+  icd10: [G25.8]
+spot: m-full-nerves
+oneLiner: "一躺下或坐久，腿就有說不出的不舒服，非動不可"
+summary: "傍晚和晚上休息時，腿裡像有東西在爬、拉或抽，一定要動一動才舒服，因此很難入睡。腦部缺鐵和多巴胺失調可能是原因，也常和懷孕、腎衰竭一起出現。治療觀念這幾年改變很大：先查鐵質，再考慮用藥；過去最常用的多巴胺類藥物，因為久用可能讓症狀更嚴重，2025 年的美國指引不再建議當作一般首選。"
+mechanism:
+  text: "大腦的基底核用多巴胺控制動作。這套系統失調，就可能出現不自主的動作。腦部的鐵不足也可能和發病有關。"
+  src: [nin-rls]
+causes:
+- text: "多數人找不到原因，但常有家族史。缺鐵、末期腎臟病與透析、神經病變、懷孕後期都和它有關；部分止吐藥、抗憂鬱藥、抗精神病藥和抗組織胺也可能加重症狀。"
+  src: [nin-rls]
+signs:
+- text: "有四個特點：很想動腿、休息時出現、動一動會緩解、傍晚到晚上最嚴重。許多人睡著後，腿還會每隔 15 到 40 秒抽動一次。"
+  src: [nin-rls]
+detection:
+- text: "沒有專門的檢查，靠症狀判斷。抽血會看鐵蛋白和運鐵蛋白飽和度，這是判斷要不要補鐵的依據；也要排除腎臟病等其他原因。"
+  src: [nin-rls, aasm]
+numbers:
+- label: "台灣 15 歲以上有不寧腿的比例"
+  value: "1.57%"
+  asOf: "2006"
+  src: rlstw
+  basis: study
+  note: "4,011 人的電話訪問"
+- label: "全球 20–79 歲成人有不寧腿的比例"
+  value: "7.1%"
+  asOf: "2019"
+  src: rlsglobal
+  basis: study
+  note: "整合 52 篇論文的模型估計，調查方法和台灣的不同"
+- label: "台灣孕婦有不寧腿的比例"
+  value: "10.4%"
+  asOf: "2011"
+  src: rlspreg
+  basis: study
+  note: "單一醫院 461 名待產婦；多數在產後一週內消失"
+care:
+- when: "治療順序"
+  text: "先找出會加重症狀的東西，例如酒精、咖啡因、某些藥物和沒治療的睡眠呼吸中止。再檢查鐵質，不足就補。症狀仍影響睡眠時才加藥。"
+  src: [aasm, nin-rls]
+treatments:
+- kind: drug
+  title: "補充鐵質"
+  text: "美國指引對鐵質指標符合條件的人，強烈建議靜脈注射的羧基麥芽糖鐵；口服鐵劑是次一級的建議。台灣的同成分針劑（鐵林傑）核准用於缺鐵性貧血，不包括不寧腿。"
+  src: [aasm, tfda]
+- kind: drug
+  title: "Gabapentin 類藥物"
+  text: "原本用於癲癇和神經痛。gabapentin、pregabalin 和 gabapentin enacarbil 都是美國指引強烈建議的藥。"
+  src: [aasm, l-hor]
+- kind: drug
+  title: "多巴胺類藥物"
+  text: "pramipexole 和 ropinirole 短期能減輕症狀，但久用可能讓症狀提早出現、變得更強，還可能引起難以控制的衝動行為。美國指引不建議當作一般的長期用藥。"
+  src: [aasm, rlsrev]
+- kind: device
+  title: "腿部神經刺激"
+  text: "戴在小腿的裝置刺激腓神經，模擬腿在動的感覺。133 名藥物控制不好的病人參加試驗，4 週後 45% 的人有改善，假裝置組 16%；最常見的副作用是輕微不適和皮膚刺激。美國已核准這種裝置。"
+  src: [tomac, nin-rls]
+taiwan:
+- text: "台灣核准用於不寧腿的藥只有 pramipexole 和 ropinirole，健保給付前要先排除腎衰竭、缺鐵和多發性神經病變。gabapentin 和 pregabalin 在台灣沒有這項核准用途，gabapentin 的健保規定也沒有列入不寧腿。"
+  src: [tfda, nhi-pd, nhi-gaba, nhi-gaba2]
+research:
+- title: "失智長者半夜躁動，可能是腿不舒服"
+  stage: phase2
+  text: "147 名合併阿茲海默症、夜間躁動和不寧腿的長者參加試驗。用 gabapentin enacarbil 8 週後，和安慰劑組相比，躁動減少，每晚多睡約 48 分鐘；但不良事件較多（81% 比 69%），跌倒也有增加的趨勢。作者認為需要更大、更久的試驗。"
+  src: [rlsdem]
+genes:
+- symbol: MEIS1
+  text: "歐洲人最強的風險基因之一；亞洲人的研究則指向 MAP2K5、UTRN 等位置。2024 年的大型分析共找到 164 個風險位置。"
+  src: [rlsgene, rlsgwas]
+trials:
+  cond: "Restless Legs Syndrome"
+related: [insomnia, iron-deficiency-anemia, kidney-failure, peripheral-neuropathy, parkinsons-disease, sleep-apnea]
+glossary: [side-effect, control-group, placebo, fda, tfda, nhi-taiwan]
+sources:
+- key: nin-rls
+  title: "Restless Legs Syndrome"
+  publisher: 美國國家神經疾病與中風研究所（NINDS）
+  url: "https://www.ninds.nih.gov/health-information/disorders/restless-legs-syndrome"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: aasm
+  title: "Treatment of restless legs syndrome and periodic limb movement disorder: an American Academy of Sleep Medicine clinical practice guideline"
+  publisher: Journal of Clinical Sleep Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/39324694/"
+  type: paper
+  lang: en
+  published: "2025"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: rlstw
+  title: "The prevalence of restless legs syndrome in Taiwanese adults"
+  publisher: Psychiatry and Clinical Neurosciences
+  url: "https://pubmed.ncbi.nlm.nih.gov/20447013/"
+  type: paper
+  lang: en
+  published: "2010"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: rlsglobal
+  title: "The global and regional prevalence of restless legs syndrome among adults: A systematic review and modelling analysis"
+  publisher: "Journal of Global Health（摘要）"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38843039/"
+  type: paper
+  lang: en
+  published: "2024-06-07"
+  accessed: "2026-12-25"
+- key: rlspreg
+  title: "Risk factors and prevalence rate of restless legs syndrome among pregnant women in Taiwan"
+  publisher: Sleep Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/22854259/"
+  type: paper
+  lang: en
+  published: "2012-07-31"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: 衛生福利部食品藥物管理署
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證的適應症；查不到許可證的藥視為台灣未核准。"
+- key: l-hor
+  title: "Gabapentin enacarbil 美國仿單"
+  publisher: 美國 FDA（openFDA）
+  url: "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22gabapentin+enacarbil%22"
+  type: regulator
+  lang: en
+  published: "2026-11-16"
+  accessed: "2026-12-25"
+- key: rlsrev
+  title: "Management of restless legs syndrome when gabapentinoids fail: intravenous iron and opioids"
+  publisher: Current Opinion in Pulmonary Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/42713782/"
+  type: paper
+  lang: en
+  published: "2026-09-07"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tomac
+  title: "Efficacy and safety of tonic motor activation (TOMAC) for medication-refractory restless legs syndrome: a randomized clinical trial"
+  publisher: Sleep
+  url: "https://pubmed.ncbi.nlm.nih.gov/37458698/"
+  type: paper
+  lang: en
+  published: "2023"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-pd
+  title: "藥品給付規定 1.3.4 帕金森氏症治療藥品（健保署 2026-11-23 版）"
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: "https://nhi.hematology.tw/d/1.3.4"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: nhi-gaba
+  title: "藥品給付規定 1.3.2.2 Gabapentin 等（健保署 2026-11-23 版）"
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: "https://nhi.hematology.tw/d/1.3.2.2"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: nhi-gaba2
+  title: "藥品給付規定 1.1.6 Gabapentin、lidocaine 貼片劑（健保署 2026-11-23 版）"
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: "https://nhi.hematology.tw/d/1.1.6"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: rlsdem
+  title: "Treatment of Restless Legs Syndrome Improves Agitation and Sleep in Persons with Dementia: A Randomized Trial"
+  publisher: Journal of the American Medical Directors Association
+  url: "https://pubmed.ncbi.nlm.nih.gov/39909068/"
+  type: paper
+  lang: en
+  published: "2025-03-31"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: rlsgene
+  title: "Genetic Association Studies in Restless Legs Syndrome: Risk Variants & Ethnic Differences"
+  publisher: The Canadian Journal of Neurological Sciences
+  url: "https://pubmed.ncbi.nlm.nih.gov/38267254/"
+  type: paper
+  lang: en
+  published: "2024-01-25"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: rlsgwas
+  title: "Genome-wide meta-analyses of restless legs syndrome yield insights into genetic architecture, disease biology and risk prediction"
+  publisher: Nature Genetics
+  url: "https://pubmed.ncbi.nlm.nih.gov/38839884/"
+  type: paper
+  lang: en
+  published: "2024-06-05"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-8
+  checkedBy: disease-checker-h
+  checkedOn: "2026-12-25"
+  notes: "逐句比對來源、許可證檔與健保條文；全球盛行率原本沒有來源，補上論文並獨立成一則，鐵劑與神經刺激的建議和副作用照原文改寫。"

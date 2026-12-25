@@ -1,0 +1,174 @@
+kind: disease
+nameZh: 周邊神經病變
+nameEn: Peripheral neuropathy
+aliases: [末梢神經病變, 周圍神經病變, 多發性神經病變, 神經炎]
+group: brain-nerve
+depth: short
+codes:
+  icd10: [G60-G64]
+spot: m-full-nerves
+oneLiner: "手腳的神經受損，出現麻、刺痛、無力或感覺變鈍"
+summary: "腦和脊髓以外的神經統稱周邊神經，負責感覺、動作和自動調節。它們受損時，常從腳趾開始發麻、刺痛或灼熱，再慢慢往上。已知的類型超過一百種，常見的原因是糖尿病，也可能是缺維生素 B12、酒精、化療藥或免疫問題。處理的重點是找出原因；原因排除後，神經有機會慢慢恢復。疼痛可以用藥控制，但多半只能減輕。"
+mechanism:
+  text: "神經像很長的電線。線的本體或外面的絕緣層壞掉，訊號就會中斷、變弱，或在不該傳的時候亂傳。離腦部最遠的腳通常最先受影響。感覺神經受損會麻痛，運動神經受損會無力，自律神經受損則會影響流汗、血壓和排尿。"
+  src: [nin-pn]
+causes:
+  - text: "在美國，糖尿病是最常見的原因。其他包括神經受壓或外傷、腎臟病、維生素 B12 不足、維生素 B6 過量、酒精、感染、自體免疫疾病，以及部分化療藥。有些人找不到原因，少數是遺傳造成。"
+    src: [nin-pn]
+signs:
+  - text: "手腳麻、刺痛或灼熱，夜裡較明顯，有時連棉被碰到都痛。也可能扣不好鈕扣、走路不穩，或受傷了卻不覺得痛。"
+    src: [nin-pn]
+detection:
+  - text: "醫師會測觸覺、震動感和肌力，抽血找糖尿病、維生素不足等原因，再用神經傳導與肌電圖判斷受損的位置和程度。只傷到細小神經時，這項檢查可能正常，要靠皮膚切片。"
+    src: [nin-pn]
+numbers:
+  - label: 台灣第二型糖尿病人有這個病的比例
+    value: 21.3%
+    asOf: '2017'
+    src: dpn-tw
+    basis: study
+    note: "醫院門診 2,837 名成人，用問卷和檢查量表篩檢。有神經病變的人裡，21.2% 同時有神經痛。"
+care:
+  - when: 找得到原因
+    text: "先處理原因，例如控制血糖、補充缺乏的維生素、戒酒，或調整傷神經的藥。免疫引起的可以用免疫球蛋白、類固醇或血漿置換。"
+    src: [nin-pn]
+treatments:
+  - kind: drug
+    title: 神經痛用藥
+    text: "常用 duloxetine、pregabalin、gabapentin 和 nortriptyline。英國 OPTION-DM 試驗讓 130 名糖尿病神經痛病人輪流試三種用藥組合，每種用 16 週，疼痛（滿分 10 分）都從 6.6 分降到 3.3 分，效果沒有差別；試驗沒有安慰劑組，頭暈、噁心、口乾等副作用則各有不同。"
+    src: [nin-pn, option]
+  - kind: drug
+    title: 局部止痛
+    text: "lidocaine 貼片或辣椒素藥膏適合小範圍的疼痛。官方衛教不建議用鴉片類止痛藥處理這種痛。"
+    src: [nin-pn]
+  - kind: supportive
+    title: 輔具與足部保護
+    text: "支架和合適的鞋子能改善走路、預防足部受傷。運動、戒菸和維持體重也有幫助。"
+    src: [nin-pn]
+taiwan:
+  - text: "健保給付 pregabalin 和 duloxetine 用於糖尿病引起的神經痛，但要由神經科專科醫師診斷或有神經傳導檢查證實，疼痛達 4 分以上，每三個月評估一次，沒有改善就要停用。"
+    src: [n-preg, n-dulo]
+research:
+  - title: 新型止痛藥 suzetrigine
+    stage: phase3
+    text: "它擋住周邊神經上傳送疼痛的鈉離子通道。它在糖尿病神經痛的二期試驗收 194 人，12 週後疼痛下降約 2.1 到 2.3 分，和 pregabalin 組的 2.1 分相近，但試驗沒有安慰劑組。兩項三期試驗共約 1,870 人，預計 2027 年上半年有主要結果。美國目前只核准用於急性疼痛，台灣沒有許可證。"
+    src: [suz2, suz3, suz3b, l-jour, tfda]
+  - title: 免疫球蛋白對小纖維神經病變
+    stage: phase3
+    text: "2026 年整理七項研究的結果：兩項隨機試驗都看不出比安慰劑好，看起來有效的多是沒有對照組的小研究。作者不支持常規使用。"
+    src: [sfn]
+genes:
+  - symbol: TTR
+    text: "變化會讓轉甲狀腺素蛋白堆積在神經和心臟，造成神經病變，有些人也會有腕隧道症候群。"
+    src: [mg-ttr]
+trials:
+  cond: Peripheral Neuropathy
+companies: [vertex]
+related: [type-2-diabetes, carpal-tunnel-syndrome, guillain-barre-syndrome, charcot-marie-tooth, vitamin-b12-deficiency, shingles, attr-amyloidosis]
+glossary: [placebo, control-group, nhi-taiwan, phase-3]
+sources:
+  - key: nin-pn
+    title: "Peripheral Neuropathy"
+    publisher: "美國國家神經疾病與中風研究所（NINDS）"
+    url: https://www.ninds.nih.gov/health-information/disorders/peripheral-neuropathy
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: dpn-tw
+    title: "Prevalence and biochemical risk factors of diabetic peripheral neuropathy with or without neuropathic pain in Taiwanese adults with type 2 diabetes mellitus"
+    publisher: "Diabetes & Metabolic Syndrome"
+    url: https://pubmed.ncbi.nlm.nih.gov/29042249/
+    type: paper
+    lang: en
+    published: '2017-09-28'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: option
+    title: "Comparison of amitriptyline supplemented with pregabalin, pregabalin supplemented with amitriptyline, and duloxetine supplemented with pregabalin for the treatment of diabetic peripheral neuropathic pain (OPTION-DM)"
+    publisher: "The Lancet"
+    url: https://pubmed.ncbi.nlm.nih.gov/36007534/
+    type: paper
+    lang: en
+    published: '2022-08-22'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: n-preg
+    title: "藥品給付規定 1.1.7 Pregabalin（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: https://nhi.hematology.tw/d/1.1.7
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。"
+  - key: n-dulo
+    title: "藥品給付規定 1.1.8 Duloxetine（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: https://nhi.hematology.tw/d/1.1.8
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。"
+  - key: suz2
+    title: "VX-548（suzetrigine）用於疼痛性糖尿病周邊神經病變的二期試驗（NCT05660538）"
+    publisher: "ClinicalTrials.gov"
+    url: https://clinicaltrials.gov/study/NCT05660538
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: suz3
+    title: "Suzetrigine 用於糖尿病周邊神經病變疼痛的三期試驗（NCT06628908）"
+    publisher: "ClinicalTrials.gov"
+    url: https://clinicaltrials.gov/study/NCT06628908
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: suz3b
+    title: "Suzetrigine 用於糖尿病周邊神經病變疼痛的另一項三期試驗（NCT07231419）"
+    publisher: "ClinicalTrials.gov"
+    url: https://clinicaltrials.gov/study/NCT07231419
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: l-jour
+    title: "openFDA：Journavx 美國仿單"
+    publisher: "美國食品藥物管理局（FDA）（openFDA）"
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22JOURNAVX%22&limit=1
+    type: regulator
+    lang: en
+    published: '2026-07-21'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: "依成分英文名查有效許可證與適應症；查不到許可證的藥視為台灣未核准。"
+  - key: sfn
+    title: "Use of Intravenous Immunoglobulin Therapy for Small Fiber Neuropathy: A Systematic Review of Current Clinical Evidence"
+    publisher: "Journal of the Peripheral Nervous System"
+    url: https://pubmed.ncbi.nlm.nih.gov/42419753/
+    type: paper
+    lang: en
+    published: '2026-09'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: mg-ttr
+    title: "Transthyretin amyloidosis"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/condition/transthyretin-amyloidosis/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-9
+  checkedBy: disease-checker-h
+  checkedOn: "2026-12-25"
+  notes: "逐句比對來源、試驗登錄與健保條文；糖尿病是最常見原因註明是美國資料，用藥試驗補上滿分、週數與沒有安慰劑組。"

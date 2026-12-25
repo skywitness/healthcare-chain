@@ -1,0 +1,203 @@
+kind: disease
+nameZh: 退伍軍人病
+nameEn: Legionnaires' disease
+aliases:
+- 退伍軍人菌感染
+- 退伍軍人症
+- 龐提亞克熱
+group: infection
+depth: short
+codes:
+  icd10:
+  - A48.1
+  - A48.2
+spot: m-torso-lungs
+picture: lungs
+oneLiner: 吸入帶菌的水霧引起的肺炎，和冷卻水塔、熱水系統有關
+summary: 退伍軍人菌住在水裡，冷卻水塔、熱水管線、按摩池和淋浴用水都可能有。人吸進帶菌的水霧後得到肺炎，不會人傳人。50 歲以上、抽菸、有慢性病或免疫力差的人風險較高。這種菌在 1976 年美國一場大會的肺炎疫情後才被發現。台灣 2024 年確診 1,119 例，是近十年最多，2025 年是 850 例。治療一定要用抗生素，延誤用藥會讓死亡風險上升。
+mechanism:
+  text: 這種細菌平常寄生在水中的原蟲體內。被吸進肺部後，它用類似的方法感染人的細胞，造成嚴重肺炎。水溫攝氏 20 到 50 度時長得最好，所以沒有好好清洗的熱水系統和冷卻水塔最容易出問題。
+  src:
+  - who
+types:
+- name: 退伍軍人病
+  nameEn: Legionnaires' disease
+  text: 有肺炎，潛伏期多半 2 到 10 天。沒有治療時，第一週通常會愈來愈嚴重。
+  src:
+  - who
+- name: 龐提亞克熱
+  nameEn: Pontiac fever
+  text: 沒有肺炎，像流感，幾天內自己好，不需要抗生素，也不會致命。
+  src:
+  - who
+  - cdc-intro
+causes:
+- text: 吸入帶菌的水霧，或被帶菌的水嗆到。曾經找到的來源有空調冷卻水塔、冷熱水系統、按摩池和加濕器，有的疫情離源頭 3 公里以上。
+  src:
+  - who
+- text: 長者、抽菸者、糖尿病、慢性肺病、腎臟病、癌症病人，以及用類固醇或接受器官移植的人，比較容易得病。
+  src:
+  - qa
+signs:
+- text: 發高燒、發冷、頭痛、肌肉痠痛、咳嗽和喘，常合併拉肚子、腹痛，有些人意識混亂。這些表現和其他肺炎很難區分。
+  src:
+  - who
+  - qa
+detection:
+- text: 可以驗尿液裡的抗原，或從痰培養細菌、做核酸檢測。尿液檢查會漏掉一部分病人：2026 年發表的一項 344 人研究中，核酸或培養陽性的人只有 25.6% 尿液也是陽性。所以有懷疑時，不等報告就會先用藥。
+  src:
+  - case-def
+  - cohort2026
+  - medline
+numbers:
+- label: 台灣退伍軍人病確定病例
+  value: 850 例
+  asOf: '2025'
+  src: nidss
+  basis: official
+  note: 62 例是境外移入。2024 年 1,119 例，2023 年 424 例；2026 年截至 12 月 25 日是 664 例
+- label: 病人 30 天內死亡的比例
+  value: 11.9%
+  asOf: '2025-09'
+  src: cohort2026
+  basis: study
+  note: 2019 年 1 月到 2025 年 9 月某醫療體系的 344 位成人，45% 免疫功能低下；不是台灣的數字
+treatments:
+- kind: drug
+  title: 能進入細胞的抗生素
+  text: 主要是氟喹諾酮類（例如 levofloxacin）和巨環類（例如 azithromycin）。整合 3,525 位病人，兩類的死亡率是 6.9% 和 7.4%，沒有差別。最嚴重的病人是否要合併兩種，還沒有定論；2026 年一項 93 人的回顧研究看不出合併用藥比較好，但只用一種藥的僅 13 人，還不能下結論。
+  src:
+  - meta
+  - cdc-intro
+  - combo2026
+- kind: supportive
+  title: 氧氣與重症照護
+  text: 血氧不足時給氧氣，嚴重時用呼吸器或葉克膜。瑞士和德國 110 位加護病房病人的研究中，用葉克膜的人病情更重，28 天死亡率是 25%，沒用的是 21%，差距不顯著。
+  src:
+  - medline
+  - icu
+taiwan:
+- text: 退伍軍人病是第三類法定傳染病。預防靠管理水：醫院和公共場所要定期清洗消毒冷卻水塔與供水系統。目前沒有疫苗。
+  src:
+  - nidss
+  - cdc-intro
+  - who
+research:
+- title: 用基因定序追出傳染源
+  stage: lab
+  text: 2025 年夏天，紐約哈林區爆發 118 例、7 人死亡的疫情。衛生單位每天用電腦分析病例的時間和地點，一發現異常群聚，當天就展開調查，3 天內採樣 43 個冷卻水塔系統，再比對細菌的全基因體，查出病人的菌株和同一個街區的兩座水塔高度相似。
+  src:
+  - harlem
+trials:
+  cond: Legionnaires Disease OR Legionellosis
+related:
+- pneumonia
+- ards
+- sepsis
+- copd
+glossary:
+- sequencing
+- pcr
+- antibody
+sources:
+- key: who
+  title: Legionellosis
+  publisher: 世界衛生組織（WHO）
+  url: https://www.who.int/news-room/fact-sheets/detail/legionellosis
+  type: government
+  lang: en
+  published: '2022-09-06'
+  accessed: '2026-12-25'
+- key: cdc-intro
+  title: 疾病介紹（退伍軍人病）
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Category/Page/iUeTArJHVRSR1VDy0P6hsg
+  type: government
+  lang: zh-TW
+  published: '2018-12-12'
+  accessed: '2026-12-25'
+- key: qa
+  title: Q&A（退伍軍人病）
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Category/QAPage/4-Y8-fITAAjq1p3_yKZFVQ
+  type: government
+  lang: zh-TW
+  published: '2019-06-06'
+  accessed: '2026-12-25'
+- key: case-def
+  title: 傳染病病例定義：退伍軍人病
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/File/Get/t5j7Tf8Hl2PBMMA6tgHqoQ
+  type: government
+  lang: zh-TW
+  accessed: '2026-12-25'
+- key: cohort2026
+  title: 'Legionella Pneumonia in the Modern Era: Clinical Features and Predictors of Mortality'
+  publisher: Clinical Infectious Diseases
+  url: https://pubmed.ncbi.nlm.nih.gov/41721519/
+  type: paper
+  lang: en
+  published: '2026-10-07'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: medline
+  title: Legionnaires disease
+  publisher: MedlinePlus（美國國家醫學圖書館）
+  url: https://medlineplus.gov/ency/article/000616.htm
+  type: government
+  lang: en
+  published: '2025-02-05'
+  accessed: '2026-12-25'
+- key: nidss
+  title: 傳染病統計資料查詢系統：退伍軍人病
+  publisher: 衛生福利部疾病管制署
+  url: https://nidss.cdc.gov.tw/nndss/disease?id=4828
+  type: dataset
+  lang: zh-TW
+  published: '2026-12-25'
+  accessed: '2026-12-25'
+  note: 以「年」為單位查詢 2016 到 2026 年，2026 年資料截至 12 月 25 日。
+- key: meta
+  title: Are Fluoroquinolones or Macrolides Better for Treating Legionella Pneumonia? A Systematic Review and Meta-analysis
+  publisher: Clinical Infectious Diseases
+  url: https://pubmed.ncbi.nlm.nih.gov/32296816/
+  type: paper
+  lang: en
+  published: '2021-06-01'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: combo2026
+  title: 'Monotherapy versus combination therapy in severe Legionella pneumonia: a multicenter retrospective observational study'
+  publisher: Critical Care
+  url: https://pubmed.ncbi.nlm.nih.gov/41764574/
+  type: paper
+  lang: en
+  published: '2026-02-28'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: icu
+  title: 'Demographics and outcome of Legionella pneumonia in the intensive care unit: a retrospective multicenter cohort study'
+  publisher: Critical Care
+  url: https://pubmed.ncbi.nlm.nih.gov/40835943/
+  type: paper
+  lang: en
+  published: '2025-08-20'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: harlem
+  title: Outbreak of Legionnaires' Disease Associated with Cooling Tower Systems in Central Harlem
+  publisher: NEJM Evidence
+  url: https://pubmed.ncbi.nlm.nih.gov/42334300/
+  type: paper
+  lang: en
+  published: '2026-06-23'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-13
+  checkedBy: disease-checker-i
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源與疾管署病例數；刪掉來源沒有的溫泉，補上合併用藥研究只有 13 人單用一種藥的限制

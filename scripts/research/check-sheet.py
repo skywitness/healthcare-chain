@@ -11,7 +11,7 @@ for l in open(R+'research/evidence/text/index.tsv',encoding='utf-8'):
 def sources(s):
     out=[]
     for b in re.split(r'\n\s*- (?=\{?\s*key:|key:)',s)[1:]:
-        k=re.search(r'key:\s*"?([\w.-]+)',b); u=re.search(r'url:\s*"?(https?://[^"\s}]+)',b)
+        k=re.search(r'key:\s*["\']?([\w.-]+)',b); u=re.search(r'url:\s*["\']?(https?://[^"\'\s}]+)',b)
         if k and u: out.append((k.group(1),u.group(1)))
     return out
 def text(u):

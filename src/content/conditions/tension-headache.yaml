@@ -1,0 +1,195 @@
+kind: disease
+nameZh: 緊縮型頭痛
+nameEn: Tension-type headache
+aliases: [緊張型頭痛, 壓力型頭痛, TTH]
+group: brain-nerve
+depth: short
+codes:
+  icd10: [G44.2]
+spot: m-head-brain
+picture: brain
+oneLiner: "頭像被帶子勒緊的悶痛，是最常見的一種頭痛"
+summary: "痛感多半在兩側，像被箍住或壓著，程度輕到中等，走路、爬樓梯不會更痛，也不會噁心嘔吐。偶爾發作時，休息或用一般止痛藥通常就夠了。要小心的是太常吃止痛藥：全球估計，緊縮型頭痛造成的失能，一半以上和用藥過度有關。"
+mechanism:
+  text: "頭頸部的肌肉和筋膜變得敏感，不斷送出疼痛訊號；時間久了，大腦處理疼痛的方式也會改變，一點點刺激就覺得痛。基因、壓力、焦慮和憂鬱也有影響。"
+  src: [hallmark, nin-head]
+types:
+- name: "偶發型與陣發型"
+  nameEn: Episodic tension-type headache
+  text: "一個月頭痛不到 15 天，每次通常幾小時，有時會拖好幾天。"
+  src: [who-head, apap]
+- name: "慢性型"
+  nameEn: Chronic tension-type headache
+  text: "一個月頭痛 15 天以上，可能整天都悶痛，對生活的影響比陣發型大。"
+  src: [apap, who-head, nin-head]
+causes:
+- text: "常見的誘因有壓力、睡不好、脫水、喝酒，以及長時間低頭看手機或盯著電腦。女性、年輕人、容易疲倦或睡眠困難的人比較常見。"
+  src: [nin-head]
+signs:
+- text: "兩側頭部、臉或頸部有壓迫感，有時一路緊到脖子。有些人會怕光或怕吵，但不會兩樣都有。"
+  src: [nin-head, who-head]
+detection:
+- text: "靠問診和神經檢查判斷。頭痛日記很有用，記下發作時間、強度、可能的誘因和吃過的藥。"
+  src: [nin-head, nhs-tth]
+- text: "突然爆發的劇烈頭痛、合併發燒和脖子僵硬、手腳無力、說話困難、看不清楚，或頭部受傷後的頭痛，都不是一般的緊縮型頭痛，要立即就醫。"
+  src: [nin-head, nhs-tth]
+numbers:
+- label: "亞太地區成人一年內有緊縮型頭痛的比例"
+  value: "16.2%"
+  asOf: "2014"
+  src: asiahead
+  basis: study
+  note: "多國調查的中位數，範圍 10.8%–33.8%；沒有查到台灣近年的全國數字"
+- label: "緊縮型頭痛的失能中，與用藥過度有關的比例"
+  value: "男性 59%、女性 56%"
+  asOf: "2023"
+  src: gbdhead
+  basis: estimate
+  note: "全球疾病負擔研究的估計"
+care:
+- when: "偶爾痛"
+  text: "休息、放鬆、冷熱敷，必要時用一般止痛藥。"
+  src: [nhs-tth]
+- when: "經常痛"
+  text: "重點改成預防：調整睡眠和壓力、規律運動、避免常吃止痛藥，並由醫師評估要不要用預防藥。"
+  src: [nhs-tth, nin-head, who-head]
+treatments:
+- kind: drug
+  title: "止痛藥"
+  text: "乙醯胺酚和布洛芬等藥可以緩解單次發作，但完全止痛的機會不算高。八項試驗、5,890 人的整理發現，和安慰劑相比，平均每 22 人服用乙醯胺酚，才多 1 人在兩小時內完全不痛。"
+  src: [apap, ettnma]
+- kind: drug
+  title: "預防用藥"
+  text: "醫師有時會用抗憂鬱藥 amitriptyline 來預防。2026 年整理 35 項試驗的分析認為，它可能減少慢性病人每月的頭痛天數，但證據品質低，副作用也比安慰劑多。這是核准以外的用途，台灣核准的是憂鬱症。"
+  src: [ttpred, nhs-tth, tfda]
+- kind: other
+  title: "針灸"
+  text: "218 名慢性病人的隨機試驗中，到第 16 週，頭痛天數至少減半的人占 68%，淺刺的對照組是 48%；到第 32 週仍有差別，不良事件少而輕微。"
+  src: [acup]
+- kind: lifestyle
+  title: "放鬆與行為治療"
+  text: "生物回饋、放鬆訓練、冥想和認知行為治療，可以幫助處理和壓力有關的頭痛。"
+  src: [nin-head]
+taiwan:
+- text: "肉毒桿菌素在台灣核准的頭痛用途是慢性偏頭痛，不包括緊縮型頭痛。"
+  src: [tfda]
+research:
+- title: "肉毒桿菌素能不能預防慢性頭痛"
+  stage: phase2
+  text: "同一份 2026 年的整理發現，肉毒桿菌素可能讓慢性病人每月少痛約 4 天，但證據品質低、各試驗結果差異大。以病名查詢試驗登錄網站，目前沒有正在收案的二、三期藥物試驗。"
+  src: [ttpred, ct-tth]
+trials:
+  cond: "Tension-Type Headache"
+related: [migraine, anxiety-disorders, depression, insomnia, tmd, fibromyalgia]
+glossary: [placebo, control-group, side-effect, randomization, tfda]
+sources:
+- key: hallmark
+  title: "Hallmarks of primary headache: part 2- Tension-type headache"
+  publisher: The Journal of Headache and Pain
+  url: "https://pubmed.ncbi.nlm.nih.gov/40676501/"
+  type: paper
+  lang: en
+  published: "2025-07-17"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nin-head
+  title: "Headache"
+  publisher: 美國國家神經疾病與中風研究所（NINDS）
+  url: "https://www.ninds.nih.gov/health-information/disorders/headache"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: who-head
+  title: "Headache disorders（Fact sheet）"
+  publisher: 世界衛生組織（WHO）
+  url: "https://www.who.int/news-room/fact-sheets/detail/headache-disorders"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: apap
+  title: "Paracetamol (acetaminophen) for acute treatment of episodic tension-type headache in adults"
+  publisher: Cochrane Database of Systematic Reviews
+  url: "https://pubmed.ncbi.nlm.nih.gov/27306653/"
+  type: paper
+  lang: en
+  published: "2016-06-16"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhs-tth
+  title: "Tension headaches"
+  publisher: 英國國民保健署（NHS）
+  url: "https://www.nhs.uk/conditions/tension-headaches/"
+  type: government
+  lang: en
+  published: "2025-08-01"
+  accessed: "2026-12-25"
+- key: asiahead
+  title: "Epidemiology of headache disorders in the Asia-pacific region"
+  publisher: Headache
+  url: "https://pubmed.ncbi.nlm.nih.gov/24666014/"
+  type: paper
+  lang: en
+  published: "2014-03-25"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: gbdhead
+  title: "Global, regional, and national burden of headache disorders, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023"
+  publisher: The Lancet Neurology
+  url: "https://pubmed.ncbi.nlm.nih.gov/41240916/"
+  type: paper
+  lang: en
+  published: "2025"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ettnma
+  title: "Efficacy and safety of simple analgesics for acute treatment of episodic tension-type headache in adults: a network meta-analysis"
+  publisher: Annals of Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/38813682/"
+  type: paper
+  lang: en
+  published: "2024-05-30"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ttpred
+  title: "Comparative effects of pharmacological interventions in the prophylactic treatment of tension-type headache: systematic review and network meta-analysis"
+  publisher: Annals of Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/41548075/"
+  type: paper
+  lang: en
+  published: "2026-01-18"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: 衛生福利部食品藥物管理署
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證的適應症；查不到許可證的藥視為台灣未核准。"
+- key: acup
+  title: "Acupuncture for Patients With Chronic Tension-Type Headache: A Randomized Controlled Trial"
+  publisher: Neurology
+  url: "https://pubmed.ncbi.nlm.nih.gov/35732505/"
+  type: paper
+  lang: en
+  published: "2022-10-03"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ct-tth
+  title: "ClinicalTrials.gov 查詢：Tension-Type Headache"
+  publisher: ClinicalTrials.gov
+  url: "https://clinicaltrials.gov/search?cond=Tension-Type%20Headache&aggFilters=phase:2%203,status:rec"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+  note: "以病名和「招募中」查詢二、三期試驗，沒有符合的項目。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-8
+  checkedBy: disease-checker-h
+  checkedOn: "2026-12-25"
+  notes: "逐句比對來源、許可證檔與試驗登錄；刪掉來源沒有的頭皮壓痛說法，止痛藥補上試驗人數與安慰劑比較，2026 年整理的證據品質照原文寫。"

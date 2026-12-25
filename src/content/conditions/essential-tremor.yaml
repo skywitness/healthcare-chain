@@ -1,0 +1,175 @@
+kind: disease
+nameZh: 原發性顫抖
+nameEn: Essential tremor (ET)
+aliases: [本態性震顫, 原發性震顫, 家族性顫抖, ET]
+group: brain-nerve
+depth: short
+codes:
+  icd10: [G25.0]
+spot: m-head-brain
+picture: brain-inside
+oneLiner: "做動作時雙手不自主發抖，不是巴金森氏症"
+summary: "拿餐具、寫字、端杯子時手抖得特別明顯。這是最常見的動作障礙之一，許多人的家人也有同樣的情況。有些人一直很輕微，有些人會慢慢加重。症狀輕的人不一定要治療；影響生活時，可以用藥，效果不好再考慮手術或超音波。"
+mechanism:
+  text: "確切原因還不清楚。研究發現病人的小腦有輕微退化，而小腦正是協調動作的地方。視丘裡的一小塊區域也和抖動有關，因此成為手術的目標。"
+  src: [nin-et]
+causes:
+- text: "五到七成的病例和遺傳有關，家族性的人往往較早出現。2022 年一項 48 萬名歐洲裔的研究找到 5 個相關的基因位置。"
+  src: [nin-et, etgwas]
+signs:
+- text: "兩隻手在做動作或舉著不動時發抖，也可能影響頭、聲音或腿。壓力、焦慮和疲倦會讓抖動更明顯。"
+  src: [nin-et]
+detection:
+- text: "主要靠問診和神經檢查：看抖動出現在休息還是動作時、影響哪些部位，再抽血或驗尿排除其他原因。必要時做腦部影像。"
+  src: [nin-et]
+numbers:
+- label: "全球盛行率"
+  value: "0.32%"
+  asOf: "2020"
+  src: etprev
+  basis: study
+  note: "整合 29 項研究；80 歲以上約 2.9%"
+- label: "台灣病人中有家族史的比例"
+  value: "33%"
+  asOf: "2009"
+  src: ettw
+  basis: study
+  note: "單一研究的 153 名病人；31% 有頭部顫抖"
+care:
+- when: "影響生活時"
+  text: "先從藥物、職能治療和輔具開始，例如較重的餐具；少喝咖啡因可能有幫助。藥物沒有效果或嚴重影響生活時，再評估手術。"
+  src: [nin-et]
+treatments:
+- kind: drug
+  title: "口服藥"
+  text: "propranolol 和部分抗癲癇藥（例如 primidone）是常用的選擇。2026 年的國際回顧發現，這兩種藥都有不只一項試驗看到抖動減輕，但試驗規模小、時間短、設計有缺點，證據還不足以下定論。"
+  src: [nin-et, etmds]
+- kind: surgery
+  title: "深部腦刺激"
+  text: "把電極放進視丘，用電刺激壓住抖動，是最常見的手術方式。"
+  src: [nin-et]
+- kind: device
+  title: "聚焦超音波"
+  text: "在磁振造影引導下，用超音波燒灼視丘的一小點，不必開顱。76 名吃藥效果不好的病人參加試驗，手抖評分（滿分 32 分，愈高愈嚴重）3 個月後從 18.1 降到 9.6，假治療組幾乎沒變。一年後仍有 14% 的人感覺異常、9% 的人走路不穩。這項試驗只治療一側。"
+  src: [fus]
+taiwan:
+- text: "propranolol 的台灣許可證列有「控制原發性震顫」。primidone 在台灣核准的用途只有癲癇，用在顫抖屬於核准以外的使用。"
+  src: [tfda]
+research:
+- title: "ulixacaltamide 等待美國審查"
+  stage: review
+  text: "它調節 T 型鈣離子通道，想讓異常的神經訊號安靜下來。2026 年的回顧文章說，它在大型三期試驗中有效。公司表示 FDA 正在審查，預定 2027 年 1 月 29 日前決定。作用類似的 suvecaltamide 在 420 人的二期試驗中沒有勝過安慰劑。台灣未核准。"
+  src: [etrev, praxis, suve, tfda]
+- title: "穿戴式神經刺激器"
+  stage: phase3
+  text: "裝置刺激手臂的三條神經，並用人工智慧隨時調整強度。美國和中國的試驗收 125 人，90 天後日常活動評分改善 6.9 分，假裝置組 2.7 分；三分之一的人皮膚受刺激。這類裝置有些已在美國取得上市許可。"
+  src: [tpns, etrev]
+trials:
+  cond: "Essential Tremor"
+related: [parkinsons-disease, dystonia, spinocerebellar-ataxia, hyperthyroidism]
+glossary: [control-group, randomization, phase-3, side-effect, fda, tfda]
+sources:
+- key: nin-et
+  title: "Tremor"
+  publisher: 美國國家神經疾病與中風研究所（NINDS）
+  url: "https://www.ninds.nih.gov/health-information/disorders/tremor"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: etgwas
+  title: "Association of Essential Tremor With Novel Risk Loci: A Genome-Wide Association Study and Meta-analysis"
+  publisher: JAMA Neurology
+  url: "https://pubmed.ncbi.nlm.nih.gov/34982113/"
+  type: paper
+  lang: en
+  published: "2022"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: etprev
+  title: "The global prevalence of essential tremor, with emphasis on age and sex: A meta-analysis"
+  publisher: Journal of Global Health
+  url: "https://pubmed.ncbi.nlm.nih.gov/33880180/"
+  type: paper
+  lang: en
+  published: "2021-04-10"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ettw
+  title: "Clinical characteristics of essential tremor in Taiwan: an exploratory-comparative study"
+  publisher: European Journal of Neurology
+  url: "https://pubmed.ncbi.nlm.nih.gov/21707869/"
+  type: paper
+  lang: en
+  published: "2011-06-27"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: etmds
+  title: "Update on Medical Treatments for Essential Tremor: An International Parkinson and Movement Disorder Society Evidence-Based Medicine Review"
+  publisher: Movement Disorders
+  url: "https://pubmed.ncbi.nlm.nih.gov/41556478/"
+  type: paper
+  lang: en
+  published: "2026-01-20"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: fus
+  title: "A Randomized Trial of Focused Ultrasound Thalamotomy for Essential Tremor"
+  publisher: New England Journal of Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/27557301/"
+  type: paper
+  lang: en
+  published: "2016"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: 衛生福利部食品藥物管理署
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證的適應症；查不到許可證的藥視為台灣未核准。"
+- key: etrev
+  title: "Non-surgical treatment of essential tremor: What's in store?"
+  publisher: Parkinsonism & Related Disorders
+  url: "https://pubmed.ncbi.nlm.nih.gov/42744684/"
+  type: paper
+  lang: en
+  published: "2026-09-03"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: praxis
+  title: "Ulixacaltamide Demonstrates Broad Functional Improvement Across Individual Domains of Activities of Daily Living in Essential Tremor（MDS 2026 海報）"
+  publisher: Praxis Precision Medicines
+  url: "https://praxismedicines.com/wp-content/uploads/2026/10/P643_Souza_MDS2026_E3-ADL-Domain-Analysis.pdf"
+  type: company-site
+  lang: en
+  published: "2026-10"
+  accessed: "2026-12-25"
+- key: suve
+  title: "A double-blind, randomized, multicenter, phase 2b study of the safety and efficacy of suvecaltamide in essential tremor"
+  publisher: Parkinsonism & Related Disorders
+  url: "https://pubmed.ncbi.nlm.nih.gov/42167194/"
+  type: paper
+  lang: en
+  published: "2026-05-07"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tpns
+  title: "Transcutaneous Peripheral Nerve Stimulation for Essential Tremor: A Randomized Clinical Trial"
+  publisher: JAMA Neurology
+  url: "https://pubmed.ncbi.nlm.nih.gov/41114984/"
+  type: paper
+  lang: en
+  published: "2025"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-8
+  checkedBy: disease-checker-h
+  checkedOn: "2026-12-25"
+  notes: "逐句比對來源與許可證檔；補上超音波試驗的收案條件與評分滿分，基因研究註明是歐洲裔，口服藥的證據強度照 2026 年回顧改寫。"

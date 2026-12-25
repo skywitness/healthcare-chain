@@ -1,0 +1,400 @@
+kind: disease
+nameZh: 痛風
+nameEn: Gout
+aliases: [痛風性關節炎, 尿酸結晶關節炎]
+group: metabolic-hormone
+depth: full
+codes:
+  icd10: [M10]
+spot: m-full-bones
+oneLiner: "尿酸太多，結晶堆在關節裡，突然引發劇烈的關節發炎"
+summary: "痛風常在半夜突然發作，大腳趾又紅又腫，連被子碰到都痛。不治療的話，發作通常一到兩週會退，但只要尿酸一直偏高，結晶就繼續堆，之後可能長出痛風石、傷到關節和腎臟。治療要分開看成兩件事：先止住這次的發炎，再把尿酸長期壓到目標以下。健保資料顯示，台灣大約每 16 人就有 1 人有痛風。"
+mechanism:
+  text: "身體分解「普林」時會產生尿酸。普林存在於細胞裡，也存在於許多食物裡。尿酸平常溶在血液裡，再由腎臟排出。濃度長期太高，就會在關節裡形成尿酸鹽結晶。免疫系統把結晶當成敵人攻擊，關節便突然發炎。"
+  src: [mlp-gout2, mlp-gout, gwasgout]
+types:
+- name: "只有尿酸高，還沒發作"
+  nameEn: Asymptomatic hyperuricemia
+  text: "血裡尿酸偏高，但關節從來沒有發炎。尿酸高的人不一定會得痛風。台灣的 febuxostat 許可證寫明，不建議用在這種情況。"
+  src: [mlp-gout, tfda]
+- name: "急性痛風發作"
+  nameEn: Gout flare
+  text: "一個或少數幾個關節突然劇痛，最常見的是大腳趾、膝蓋和腳踝。不治療的話，通常一到兩週會消退，之後可能再犯，而且可能拖得更久。"
+  src: [mlp-gout, nhs-gout]
+- name: "慢性痛風與痛風石"
+  nameEn: Tophaceous gout
+  text: "反覆發作多年後，尿酸在皮下和關節旁堆成硬塊，常見在手指、手肘和耳朵。關節可能受損、變形，活動也會受限。"
+  src: [mlp-gout, mlp-gout2, nhs-gout]
+causes:
+- text: "尿酸做得太多，或腎臟排得不夠，都會讓濃度升高。有腎臟病、肥胖、糖尿病、高血壓的人比較容易得。"
+  src: [mlp-gout, nhs-gout]
+- text: "男性較多，女性多半在停經後才增加，年紀愈大愈常見。喝酒、吃很多紅肉與內臟、常喝含果糖的甜飲，也會提高風險。"
+  src: [mlp-gout, mlp-gout2]
+- text: "有些藥會讓尿酸上升，例如利尿劑和低劑量阿斯匹靈。能不能換藥，由開藥的醫師判斷。"
+  src: [mlp-gout, mlp-gout2]
+- text: "基因的影響不小。2024 年一項 260 萬人的分析，找到 377 個和痛風有關的基因位置。台灣的研究也發現，帶有 ABCG2 基因 Q141K 變化的人較容易長痛風石，同時喝酒的人風險更高。"
+  src: [gwasgout, abcg2]
+- text: "喝太多酒、吃一頓大餐、脫水、關節受傷、手術或發高燒，都可能引發一次發作。"
+  src: [nhs-gout]
+signs:
+- text: "典型的發作來得很快，常在夜裡。關節又紅、又腫、又熱，痛到不能碰，有些人會發燒。"
+  src: [mlp-gout]
+- text: "拖了多年的痛風，會在手指、手肘或耳朵的皮下摸到硬塊，也比較容易有腎結石。"
+  src: [mlp-gout, nhs-gout]
+- text: "如果關節愈來愈痛，又發高燒、發冷或想吐，可能是關節裡有細菌感染，需要緊急處理。"
+  src: [nhs-gout]
+detection:
+- text: "最直接的方法是用細針抽一點關節液，看裡面有沒有尿酸結晶。"
+  src: [mlp-gout, nhs-gout]
+- text: "抽血驗尿酸是輔助，不能單獨下診斷，因為尿酸高的人不一定有痛風。"
+  src: [mlp-gout]
+- text: "早期的 X 光可能看不出異常。診斷還不清楚、或沒辦法抽關節液時，醫師會再安排其他影像檢查。"
+  src: [mlp-gout, nhs-gout]
+numbers:
+- label: "台灣有痛風的人口比例"
+  value: "6.24%"
+  asOf: "2010"
+  src: kuo
+  basis: study
+  note: "以全體健保投保人計算，約 146 萬人；東部縣市與離島最高"
+- label: "台灣 19 歲以上成人有高尿酸血症的比例"
+  value: "男性 18.6%、女性 8.2%"
+  asOf: "2025"
+  src: nahsit
+  basis: official
+  note: "2021–2025 年抽樣調查；男性尿酸 7.7、女性 6.6 mg/dL 以上，或正在用降尿酸藥，就算在內"
+- label: "台灣痛風病人有用降尿酸藥的比例"
+  value: "約 23%"
+  asOf: "2010"
+  src: kuo
+  basis: study
+  note: "研究認為當時的治療明顯不足"
+care:
+- when: "正在發作"
+  text: "愈早開始治療愈好。消炎止痛藥、秋水仙素、類固醇是美國風濕病學會同樣強力建議的三類選擇，由醫師依病人的其他疾病挑選。休息、抬高患肢和冰敷可以減輕疼痛。"
+  src: [acr, mlp-gout, nhs-gout]
+- when: "常發作、有痛風石或關節已受損"
+  text: "美國指引強力建議開始長期降尿酸：從低劑量起步，定期抽血，逐步調到血中尿酸低於 6 mg/dL。不痛的時候也要持續。"
+  src: [acr, nhs-gout]
+- when: "剛開始降尿酸的階段"
+  text: "這段時間仍可能發作，所以指引建議同時使用一段時間的抗發炎藥來預防。"
+  src: [acr]
+- when: "尿酸有沒有達標，差別在哪"
+  text: "英國 2026 年發表的研究追蹤近 11 萬名新用藥的病人。一年內降到目標以下的人，痛風發作較少，五年內發生心血管事件的風險也低約 9%。這是觀察性研究，不能證明是降尿酸直接造成的。"
+  src: [t2t]
+treatments:
+- kind: drug
+  title: "發作時的消炎藥"
+  text: "常用的有非類固醇消炎止痛藥、秋水仙素和類固醇。類固醇可以口服，也可以打進發炎的關節。國健署提醒，長期使用非類固醇消炎藥的人要定期檢查腎功能。"
+  src: [acr, mlp-gout, hpa-kidney]
+- kind: drug
+  title: "減少尿酸生成"
+  text: "allopurinol 和 febuxostat 擋住製造尿酸的酵素。美國指引以 allopurinol 為第一線。FAST 試驗比較兩種藥（6,128 人，追蹤約 4 年），每 100 人每年發生心血管事件的次數是 febuxostat 1.72、allopurinol 2.05，febuxostat 沒有比較差。"
+  src: [acr, fast]
+- kind: drug
+  title: "促進尿酸排出"
+  text: "benzbromarone 讓更多尿酸從腎臟排出。2005 到 2010 年的健保資料顯示，台灣開這類藥比抑制生成的藥還多。同類的新藥 dotinurad（優利斯）2025 年 10 月在台灣核准。中國的三期試驗（451 人、24 週）中，73.6% 的人達標，febuxostat 組是 38.1%，兩組不良事件相近。"
+  src: [kuo, tfda, dotichina]
+- kind: drug
+  title: "直接分解尿酸的針劑"
+  text: "pegloticase 是能把尿酸分解掉的酵素，美國核准給其他藥都控制不了的慢性痛風。身體容易對它產生抗體，讓藥失效，甚至嚴重過敏。台灣未核准。"
+  src: [l-kry, naspr, tfda]
+- kind: drug
+  title: "阻斷發炎訊號的針劑"
+  text: "canakinumab 擋住 IL-1β 這個發炎訊號。美國和歐盟核准用在不能使用一般消炎藥的痛風發作。台灣核准的用途是週期性發燒等自體發炎疾病，不包括痛風。"
+  src: [l-ila, ema-ila, tfda]
+- kind: lifestyle
+  title: "飲食與生活"
+  text: "少喝酒（尤其啤酒）、體重過重的人慢慢減重、少吃紅肉和含糖飲料、多喝水，有助於預防發作。"
+  src: [mlp-gout, nhs-gout]
+taiwan:
+- text: "健保給付 febuxostat 限慢性痛風病人，而且要先用過 benzbromarone 仍降不到 6 mg/dL，或有慢性腎臟病、尿酸結石、痛風石、肝硬化等情況。"
+  src: [nhi-febu]
+- text: "allopurinol 可能引發嚴重的皮膚過敏，帶有 HLA-B*58:01 基因型的人風險特別高。台灣 15 家醫學中心在用藥前先驗基因，2,910 人中有 19.6% 帶有這個基因型，研究人員建議他們不要用 allopurinol。沒有帶的人用藥後，沒有人發生嚴重皮膚反應；依過去的發生率，原本預期會有 7 人。這是和歷史資料比較，不是隨機試驗。"
+  src: [hla]
+research:
+- title: "降低抗體反應的尿酸分解酵素"
+  stage: phase3
+  text: "NASP 先打一種包在奈米微粒裡的免疫調節藥，再打分解尿酸的酵素，想避開抗體的問題。兩項三期試驗共 265 名難控制的病人，用藥 6 次後，高、低劑量組分別有 51% 和 43% 達標，安慰劑組 8%；口腔發炎在高劑量組較多。美國 FDA 的 2026 年新藥名單（到 12 月 18 日）還沒有它，台灣也未核准。"
+  src: [nasp, fda-2026, tfda]
+- title: "dotinurad 對上 allopurinol"
+  stage: phase3
+  text: "中國的三期試驗拿 dotinurad 和 febuxostat 比。另一項三期試驗改和第一線的 allopurinol 比，有 122 個試驗點，預計收 500 人，原定 2027 年 11 月收集完主要資料。"
+  src: [t-doti, dotichina]
+- title: "減少再發的 IL-1β 抗體"
+  stage: phase3
+  text: "firsekibart 用在不適合一般消炎藥的人。中國的三期試驗收 313 人，和類固醇針劑比較。到第 48 週，再次發作的比例是 44.9% 對 74.8%，不良事件兩組都約九成。後半段病人知道自己用什麼藥，結果要保守看。台灣未核准。"
+  src: [firse, tfda]
+- title: "口服的發炎小體抑制劑"
+  stage: phase2
+  text: "dapansutrile 是口服藥，擋住啟動發炎的開關 NLRP3。二、三期合併的試驗預計收 300 名正在發作的病人，和安慰劑比較，原定 2026 年底收集完主要資料，還沒有公布結果。"
+  src: [dapa2a, t-dapa]
+genes:
+- symbol: ABCG2
+  text: "把尿酸送出體外的運輸蛋白。Q141K 變化會提高痛風石的風險，在台灣漢人和原住民都看得到。"
+  src: [mg-abcg2, abcg2]
+- symbol: SLC2A9
+  text: "和尿酸運輸有關的基因。台灣的研究發現，它和 ABCG2、SLC22A12 的特定變化一起出現時，痛風風險更高。"
+  src: [alpk1]
+- symbol: SLC22A12
+  text: "做出腎臟回收尿酸的蛋白質 URAT1，是 dotinurad 這類新藥的靶點。"
+  src: [mg-slc22a12, pipe]
+- symbol: HLA-B
+  text: "帶有 HLA-B*58:01 的人使用 allopurinol，較容易發生嚴重皮膚過敏。台灣的研究中，約五分之一的漢人帶有它。"
+  src: [hla]
+trials:
+  cond: "Gout"
+companies: [standard-chem-pharm, amgen]
+related: [chronic-kidney-disease, kidney-stones, metabolic-syndrome, hypertension, obesity, rheumatoid-arthritis, osteoarthritis]
+glossary: [enzyme, inflammation, control-group, randomization, phase-3, side-effect, tfda, nhi-taiwan]
+sources:
+- key: mlp-gout2
+  title: "Gout（Health Topics）"
+  publisher: MedlinePlus，美國國家醫學圖書館（NLM）
+  url: "https://medlineplus.gov/gout.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp-gout
+  title: "Gout（Medical Encyclopedia）"
+  publisher: MedlinePlus，美國國家醫學圖書館（NLM）
+  url: "https://medlineplus.gov/ency/article/000422.htm"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: gwasgout
+  title: "A genome-wide association analysis reveals new pathogenic pathways in gout"
+  publisher: Nature Genetics
+  url: "https://pubmed.ncbi.nlm.nih.gov/39406924/"
+  type: paper
+  lang: en
+  published: "2024-10-15"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: 衛生福利部食品藥物管理署
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證的適應症；查不到許可證的藥視為台灣未核准。"
+- key: nhs-gout
+  title: "Gout"
+  publisher: 英國國民保健署（NHS）
+  url: "https://www.nhs.uk/conditions/gout/"
+  type: government
+  lang: en
+  published: "2023-08-24"
+  accessed: "2026-12-25"
+- key: abcg2
+  title: "Joint effects of alcohol consumption and ABCG2 Q141K on chronic tophaceous gout risk"
+  publisher: The Journal of Rheumatology
+  url: "https://pubmed.ncbi.nlm.nih.gov/24532835/"
+  type: paper
+  lang: en
+  published: "2014-02-15"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: kuo
+  title: "Epidemiology and management of gout in Taiwan: a nationwide population study"
+  publisher: Arthritis Research & Therapy
+  url: "https://pubmed.ncbi.nlm.nih.gov/25612613/"
+  type: paper
+  lang: en
+  published: "2015-01-23"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nahsit
+  title: "國民營養健康調查（110–114 年第三波總報告）"
+  publisher: 衛生福利部國民健康署
+  url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=3999&pid=20557"
+  type: government
+  lang: zh-TW
+  published: "2026-12-02"
+  accessed: "2026-12-25"
+  note: "腎功能見第 145–150 頁，尿酸見第 151–152 頁。"
+- key: acr
+  title: "2020 American College of Rheumatology Guideline for the Management of Gout"
+  publisher: Arthritis Care & Research
+  url: "https://pubmed.ncbi.nlm.nih.gov/32391934/"
+  type: paper
+  lang: en
+  published: "2020-05-11"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: t2t
+  title: "Treat-to-Target Urate-Lowering Treatment and Cardiovascular Outcomes in Patients With Gout"
+  publisher: JAMA Internal Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/41587055/"
+  type: paper
+  lang: en
+  published: "2026"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: hpa-kidney
+  title: "沒痛沒症狀，腎臟就沒事？"
+  publisher: 衛生福利部國民健康署
+  url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=19977"
+  type: government
+  lang: zh-TW
+  published: "2026-12-01"
+  accessed: "2026-12-25"
+- key: fast
+  title: "Long-term cardiovascular safety of febuxostat compared with allopurinol in patients with gout (FAST): a multicentre, prospective, randomised, open-label, non-inferiority trial"
+  publisher: The Lancet
+  url: "https://pubmed.ncbi.nlm.nih.gov/33181081/"
+  type: paper
+  lang: en
+  published: "2020-11-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: dotichina
+  title: "Efficacy and Safety of Dotinurad Versus Febuxostat for the Treatment of Gout: A Randomized, Multicenter, Double-Blind, Phase 3 Trial in China"
+  publisher: Arthritis & Rheumatology
+  url: "https://pubmed.ncbi.nlm.nih.gov/40417858/"
+  type: paper
+  lang: en
+  published: "2025-09-08"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: l-kry
+  title: "Krystexxa（pegloticase）美國仿單"
+  publisher: 美國 FDA（openFDA）
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:KRYSTEXXA"
+  type: regulator
+  lang: en
+  published: "2026-11-02"
+  accessed: "2026-12-25"
+- key: naspr
+  title: "Nanoencapsulated Sirolimus Plus Pegadricase (NASP) in Uncontrolled Gout: Current Status and Future Directions"
+  publisher: Drugs
+  url: "https://pubmed.ncbi.nlm.nih.gov/41629465/"
+  type: paper
+  lang: en
+  published: "2026-02-03"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: l-ila
+  title: "Ilaris（canakinumab）美國仿單"
+  publisher: 美國 FDA（openFDA）
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:ILARIS"
+  type: regulator
+  lang: en
+  accessed: "2026-12-25"
+- key: ema-ila
+  title: "Ilaris | European Medicines Agency"
+  publisher: 歐洲藥品管理局（EMA）
+  url: "https://www.ema.europa.eu/en/medicines/human/EPAR/ilaris"
+  type: regulator
+  lang: en
+  accessed: "2026-12-25"
+- key: nhi-febu
+  title: "藥品給付規定 2.11.1 Febuxostat（健保署 2026-11-23 版）"
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: "https://nhi.hematology.tw/d/2.11.1"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: hla
+  title: "Use of HLA-B*58:01 genotyping to prevent allopurinol induced severe cutaneous adverse reactions in Taiwan: national prospective cohort study"
+  publisher: BMJ
+  url: "https://pubmed.ncbi.nlm.nih.gov/26399967/"
+  type: paper
+  lang: en
+  published: "2015-09-23"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nasp
+  title: "Efficacy and Safety of Nanoencapsulated Sirolimus Plus Pegadricase: Results From the Randomized, Placebo-Controlled Phase 3 Trials"
+  publisher: Arthritis & Rheumatology
+  url: "https://pubmed.ncbi.nlm.nih.gov/42351343/"
+  type: paper
+  lang: en
+  published: "2026-06-25"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: fda-2026
+  title: "Novel Drug Approvals 2026"
+  publisher: 美國 FDA
+  url: "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+  type: regulator
+  lang: en
+  published: "2026-12-18"
+  accessed: "2026-12-25"
+  note: "清單更新到 2026-12-18 核准的藥。"
+- key: t-doti
+  title: "Dotinurad Versus Allopurinol in Participants With Gout（NCT07089875）"
+  publisher: ClinicalTrials.gov
+  url: "https://clinicaltrials.gov/study/NCT07089875"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: firse
+  title: "Efficacy and Safety of Firsekibart in Patients with Acute Gout Unsuitable for Standard Therapy: 48-Week Results from an Open-Label Extension of a Randomized Phase 3 Trial"
+  publisher: Advances in Therapy
+  url: "https://pubmed.ncbi.nlm.nih.gov/42154367/"
+  type: paper
+  lang: en
+  published: "2026-05-19"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: dapa2a
+  title: "Dapansutrile, an oral selective NLRP3 inflammasome inhibitor, for treatment of gout flares: an open-label, dose-adaptive, proof-of-concept, phase 2a trial"
+  publisher: The Lancet Rheumatology
+  url: "https://pubmed.ncbi.nlm.nih.gov/33005902/"
+  type: paper
+  lang: en
+  published: "2020-04-08"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: t-dapa
+  title: "Dapansutrile Tablets in Acute Gout Flare（NCT05658575）"
+  publisher: ClinicalTrials.gov
+  url: "https://clinicaltrials.gov/study/NCT05658575"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: mg-abcg2
+  title: "ABCG2 gene: MedlinePlus Genetics"
+  publisher: 美國國家醫學圖書館（NLM）
+  url: "https://medlineplus.gov/genetics/gene/abcg2/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: alpk1
+  title: "Variants of ALPK1 with ABCG2, SLC2A9, and SLC22A12 increased the positive predictive value for gout"
+  publisher: Journal of Human Genetics
+  url: "https://pubmed.ncbi.nlm.nih.gov/29215084/"
+  type: paper
+  lang: en
+  published: "2017-11-08"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mg-slc22a12
+  title: "SLC22A12 gene: MedlinePlus Genetics"
+  publisher: 美國國家醫學圖書館（NLM）
+  url: "https://medlineplus.gov/genetics/gene/slc22a12/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: pipe
+  title: "Targeted Treatment for Hyperuricemia: The Drug Pipeline"
+  publisher: Drugs & Aging
+  url: "https://pubmed.ncbi.nlm.nih.gov/42387087/"
+  type: paper
+  lang: en
+  published: "2026-07-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-8
+  checkedBy: disease-checker-g
+  checkedOn: '2026-12-25'
+  notes: "逐句比對摘要、仿單、健保條文與營養調查報告；修正發作消退的時間，補上基因篩檢研究是和歷史資料比較"

@@ -1,0 +1,217 @@
+kind: disease
+nameZh: 妊娠糖尿病
+nameEn: Gestational diabetes
+aliases:
+  - 妊娠期糖尿病
+  - 孕期糖尿病
+  - GDM
+group: metabolic-hormone
+depth: short
+codes:
+  icd10:
+    - O24.4
+  orpha: []
+spot: f-torso-uterus
+picture: uterus
+oneLiner: 懷孕後才出現的高血糖，生產後多半恢復，但要追蹤
+summary: 懷孕中後期，身體的荷爾蒙變化會讓胰島素變得不靈敏。胰臟補不上時，血糖就會升高，這就是妊娠糖尿病。它通常沒有症狀，所以台灣在懷孕 24 到 28 週安排公費檢查。多數人靠飲食和運動就能控制，少數需要胰島素。寶寶出生後血糖多半恢復正常，但媽媽日後得第 2 型糖尿病的風險較高。
+mechanism:
+  text: 懷孕時身體會製造特別的荷爾蒙，體重也增加，細胞因此對胰島素反應變差。多數孕婦的胰臟會多做一些胰島素來補足；補不足的人血糖就偏高。媽媽血糖太高，寶寶容易長得太大，出生後反而可能低血糖。
+  src:
+    - niddk-gdm
+causes:
+  - text: 懷孕前體重過重、孕期體重增加太多、家人有糖尿病，或以前懷孕得過的人，機會較高。年紀也有影響，台灣以 31 歲以上的孕婦增加最多。
+    src:
+      - niddk-gdm
+      - gdm-tw
+      - adips
+signs:
+  - text: 通常沒有症狀，少數人覺得比平常口渴或頻尿，這些在懷孕時本來就常見，所以要靠抽血檢查。
+    src:
+      - niddk-gdm
+detection:
+  - text: 在懷孕 24 到 28 週，空腹喝下 75 公克葡萄糖水，分別驗空腹、1 小時和 2 小時的血糖。台灣自 2021 年 7 月起納入公費產檢。
+    src:
+      - hpa-prenatal
+      - gdm-lancet
+  - text: 風險高的人，例如曾得過妊娠糖尿病，醫師可能在懷孕初期就先檢查，找出原本就有、只是還沒發現的糖尿病。
+    src:
+      - niddk-gdm
+      - adips
+numbers:
+  - label: 台灣孕婦盛行率
+    value: 13.4%
+    asOf: '2015'
+    src: gdm-tw
+    note: 2004 年是 7.6%，12 年間增加到 1.8 倍；全球約 14%
+    basis: study
+  - label: 台灣婦女產後得第 2 型糖尿病的風險
+    value: 2.83 倍
+    asOf: '2016'
+    src: gdm-tw-t2d
+    note: 2004 到 2011 年生產的 71,611 名妊娠糖尿病婦女，產後追蹤 5 年，和沒有得過的人相比
+    basis: study
+care:
+  - when: 懷孕期間
+    text: 醫療團隊會幫忙訂飲食計畫，搭配適合的運動，並量血糖看有沒有達標；飲食和運動不夠時加用胰島素。隨機試驗證實，24 到 28 週發現後治療有好處。
+    src:
+      - niddk-gdm
+      - gdm-lancet
+  - when: 生產之後
+    text: 產後 12 週內要再驗一次血糖，確認是否恢復。就算正常，美國的建議是以後每 3 年檢查一次，因為日後得第 2 型糖尿病的風險較高。
+    src:
+      - niddk-gdm
+treatments:
+  - kind: lifestyle
+    title: 飲食與運動
+    text: 主要是分配好吃什麼、吃多少和什麼時候吃。吃太少會讓身體大量燃燒脂肪、產生酮體，對媽媽和寶寶都可能有害，所以孕期不適合減重。
+    src:
+      - niddk-gdm
+  - kind: drug
+    title: 胰島素
+    text: 飲食和運動達不到目標時，通常是第一選擇，不會傷害寶寶。
+    src:
+      - niddk-gdm
+  - kind: drug
+    title: 口服藥 metformin
+    text: 整理 10 項隨機試驗的分析顯示，用它的人，新生兒低血糖較少，寶寶出生體重略輕。它可能通過胎盤，對孩子長期的影響還不清楚。它在台灣核准的用途是第 2 型糖尿病。
+    drugs:
+      - metformin
+    src:
+      - metformin-gdm
+      - tfda
+research:
+  - title: 更早發現、更早治療
+    stage: phase3
+    text: TOBOGM 試驗讓 802 名高風險孕婦在 20 週前就檢查，立刻治療的人，新生兒出現問題的比例是 24.9%，等到後期才處理的是 30.5%。但妊娠高血壓沒有減少。哪些人該提早檢查，各國還在討論。
+    src:
+      - tobogm
+      - gdm-lancet
+  - title: 用連續血糖監測取代扎手指
+    stage: phase3
+    text: 2026 年發表的 GRACE 試驗在歐洲收 375 人，戴連續血糖監測器的孕婦，寶寶過大的比例是 4%，自己扎手指的是 10%。不過寶寶偏小的比例是 19% 對 13%，差異未達統計顯著；作者認為可能和血糖控制較嚴有關，還要再研究。
+    src:
+      - grace
+genes:
+  - symbol: MTNR1B
+    text: 褪黑激素的接收器，影響胰島素分泌。它的常見變異對血糖的影響在懷孕時會變得更明顯。
+    src:
+      - gdm-gwas
+      - gdm-genes
+trials:
+  cond: Gestational Diabetes
+related:
+  - type-2-diabetes
+  - preeclampsia
+  - obesity
+  - polycystic-ovary-syndrome
+  - preterm-birth
+  - metabolic-syndrome
+glossary:
+  - insulin
+  - hormone
+  - cgm
+  - randomization
+sources:
+  - key: niddk-gdm
+    title: Gestational Diabetes
+    publisher: 美國國家糖尿病、消化與腎臟疾病研究院（NIDDK）
+    url: https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/gestational/all-content
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: gdm-tw
+    title: Increasing trend in the prevalence of gestational diabetes mellitus in Taiwan
+    publisher: Journal of Diabetes Investigation
+    url: https://pubmed.ncbi.nlm.nih.gov/34008344/
+    type: paper
+    lang: en
+    published: 2021-11
+    accessed: '2026-12-25'
+  - key: adips
+    title: Australasian Diabetes in Pregnancy Society (ADIPS) 2025 consensus recommendations for the screening, diagnosis and classification of gestational diabetes
+    publisher: Medical Journal of Australia
+    url: https://pubmed.ncbi.nlm.nih.gov/40544364/
+    type: paper
+    lang: en
+    published: '2025-08-04'
+    accessed: '2026-12-25'
+  - key: hpa-prenatal
+    title: 孕婦產前檢查項目及補助金額
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/List.aspx?nodeid=194
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: gdm-lancet
+    title: Epidemiology and management of gestational diabetes
+    publisher: Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/38909620/
+    type: paper
+    lang: en
+    published: '2024-07-13'
+    accessed: '2026-12-25'
+  - key: gdm-tw-t2d
+    title: 'Risks after Gestational Diabetes Mellitus in Taiwanese Women: A Nationwide Retrospective Cohort Study'
+    publisher: Biomedicines
+    url: https://pubmed.ncbi.nlm.nih.gov/37626617/
+    type: paper
+    lang: en
+    published: '2023-07-27'
+    accessed: '2026-12-25'
+  - key: metformin-gdm
+    title: 'Metformin safety during pregnancy in women with gestational diabetes mellitus: A systematic review and meta-analysis of maternal, neonatal and long-term outcomes'
+    publisher: Diabetic Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/41354637/
+    type: paper
+    lang: en
+    published: 2026-02
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: tobogm
+    title: Treatment of Gestational Diabetes Mellitus Diagnosed Early in Pregnancy
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/37144983/
+    type: paper
+    lang: en
+    published: '2023-06-08'
+    accessed: '2026-12-25'
+  - key: grace
+    title: 'Glycaemic control and pregnancy outcomes with real-time continuous glucose monitoring in gestational diabetes (GRACE): an open-label, multicentre, multinational, randomised controlled trial'
+    publisher: Lancet Diabetes & Endocrinology
+    url: https://pubmed.ncbi.nlm.nih.gov/41308662/
+    type: paper
+    lang: en
+    published: 2026-01
+    accessed: '2026-12-25'
+  - key: gdm-gwas
+    title: Multi-ancestry, trans-generational GWAS meta-analysis of gestational diabetes and glycaemic traits during pregnancy reveals limited evidence of pregnancy-specific genetic effects
+    publisher: Nature Communications
+    url: https://pubmed.ncbi.nlm.nih.gov/42225636/
+    type: paper
+    lang: en
+    published: '2026-06-01'
+    accessed: '2026-12-25'
+  - key: gdm-genes
+    title: 'Gestational Diabetes and Genetics: MTNR1B, CDKAL1, and IRS1 as Critical Players'
+    publisher: Genes
+    url: https://pubmed.ncbi.nlm.nih.gov/41898821/
+    type: paper
+    lang: en
+    published: '2026-02-27'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-5
+  checkedBy: disease-checker-g
+  checkedOn: '2026-12-25'
+  notes: 逐句比對 NIDDK 衛教、國健署產檢頁與論文摘要；營養師的說法改成來源寫的醫療團隊，補上產後追蹤頻率的出處

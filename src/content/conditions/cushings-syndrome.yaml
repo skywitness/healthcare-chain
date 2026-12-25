@@ -1,0 +1,178 @@
+kind: disease
+nameZh: 庫欣氏症候群
+nameEn: Cushing's syndrome
+aliases: [庫欣氏症, 庫欣症候群, 高皮質醇症]
+group: metabolic-hormone
+depth: short
+codes:
+  icd10: [E24]
+  orpha: []
+spot: m-torso-adrenals
+picture: adrenals
+oneLiner: 體內的壓力荷爾蒙皮質醇長期太多，身形、血壓和血糖都跟著改變
+summary: 皮質醇是腎上腺製造的壓力荷爾蒙。它長期過多，會讓臉變圓、肚子變大、四肢變細，還會引起高血壓和糖尿病。最常見的原因是長期使用高劑量類固醇；另一類是身體自己做太多，多半來自腦下垂體或腎上腺的腫瘤，在台灣每年每百萬人只有約 4 人。
+mechanism:
+  text: 腦下垂體分泌的 ACTH 會叫腎上腺製造皮質醇。平常皮質醇夠了，指令就會減少，入睡後也會降低。腫瘤不聽這套指揮。
+  src: [niddk-cush]
+types:
+  - name: 藥物造成
+    nameEn: Exogenous
+    text: 長期使用高劑量類固醇，例如治療氣喘、類風濕性關節炎或紅斑狼瘡，是最常見的原因。
+    src: [niddk-cush]
+  - name: 身體自己做太多
+    nameEn: Endogenous
+    text: 腦下垂體瘤分泌太多 ACTH（稱為庫欣氏病），或腎上腺腫瘤自己製造皮質醇，少數來自肺部等其他部位的腫瘤。台灣病人 64.6% 屬於腎上腺型；美國則約八成來自腦下垂體。
+    src: [niddk-cush, tw-cush]
+causes:
+  - text: 腫瘤多半不會遺傳，少數人和多發性內分泌腫瘤等遺傳疾病有關。
+    src: [mg-cush]
+signs:
+  - text: 常見的變化有體重增加但手腳細、圓臉、後頸脂肪堆積、容易瘀青，以及腹部寬大的紫色紋路。兒童則是發胖但長得慢。
+    src: [niddk-cush]
+detection:
+  - text: 先確認有沒有使用類固醇，再驗 24 小時尿液、深夜唾液，或服用類固醇後隔天抽血的抑制試驗。通常要做兩種來確認。
+    src: [niddk-cush]
+  - text: 確認皮質醇過多後，再驗 ACTH、做磁振造影或電腦斷層，找出來源。
+    src: [niddk-cush]
+numbers:
+  - label: 台灣每年新病人（體內原因）
+    value: 每百萬人約 3.8 人
+    asOf: '2017'
+    src: tw-cush
+    note: 健保資料，2006 年是 4.8 人。平均診斷年齡 45 歲，八成是女性
+    basis: study
+care:
+  - when: 類固醇引起
+    text: 由醫師把劑量慢慢降到能控制原本疾病的最低量，或改用其他藥。突然停掉會讓身體缺乏皮質醇，很危險。
+    src: [niddk-cush, niddk-ai-sym]
+  - when: 腫瘤引起
+    text: 能切除就先手術。術後身體可能要 6 到 18 個月才能恢復製造足夠的皮質醇，這段時間要用藥補充。
+    src: [niddk-cush]
+treatments:
+  - kind: surgery
+    title: 切除腫瘤
+    text: 腦下垂體腫瘤從鼻腔進入切除，由經驗豐富的醫師操作時成功率可達九成。腎上腺腫瘤則切除那一側的腎上腺。
+    src: [niddk-cush]
+  - kind: radiation
+    title: 放射治療
+    text: 用在手術失敗或不能手術的腦下垂體腫瘤，可能要好幾年才見效。
+    src: [niddk-cush]
+  - kind: drug
+    title: 壓低皮質醇的藥
+    text: osilodrostat 擋住製造皮質醇的酵素。73 人的試驗中，12 週時 77% 的人尿液皮質醇恢復正常，安慰劑組 8%；常見食慾變差、關節痛和噁心。台灣 2025 年核准給不能手術或手術後沒治好的成人。另一種藥 pasireotide 作用在腦下垂體，在庫欣氏症候群裡只用於庫欣氏病。
+    src: [linc-4, tfda]
+taiwan:
+  - text: 健保給付 pasireotide，限不能手術或手術後仍未控制的庫欣氏病。
+    src: [nhi-548]
+research:
+  - title: 擋住皮質醇作用的 relacorilant
+    stage: review
+    text: 它不減少皮質醇，而是占住受體。GRACE 試驗有 152 人先用藥 22 週，62 名有反應的人再隨機分組，改吃安慰劑的人血壓較容易失控。美國 FDA 2025 年底沒有核准，理由包括療效證據不足和肝臟傷害的疑慮。公司 2026 年 6 月重新送件，審查期限延到 2027 年 3 月 17 日。
+    src: [grace, rela-crl, rela-review]
+genes:
+  - symbol: USP8
+    text: 庫欣氏病最常見的基因變化，只出現在腫瘤細胞裡，讓細胞分泌過多 ACTH。
+    src: [mg-cush]
+  - symbol: PRKAR1A
+    text: 天生變化會造成 Carney 症候群，腎上腺可能長出許多小結節。
+    src: [gene-prkar1a]
+trials:
+  cond: Cushing Syndrome
+related: [pituitary-tumor, adrenal-insufficiency, adrenocortical-carcinoma, primary-aldosteronism, metabolic-syndrome]
+glossary: [hormone, receptor, enzyme, placebo, complete-response-letter]
+sources:
+  - key: niddk-cush
+    title: "Cushing's Syndrome"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/endocrine-diseases/cushings-syndrome
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw-cush
+    title: "Cushing Syndrome Is Associated With a Higher Risk of Cancer: A Nationwide Cohort Study"
+    publisher: "Journal of Clinical Endocrinology & Metabolism"
+    url: https://pubmed.ncbi.nlm.nih.gov/38867482/
+    type: paper
+    lang: en
+    published: '2025'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: mg-cush
+    title: "Cushing disease"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/condition/cushing-disease/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: niddk-ai-sym
+    title: "Symptoms & Causes of Adrenal Insufficiency & Addison's Disease"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease/symptoms-causes
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: linc-4
+    title: "Randomized Trial of Osilodrostat for the Treatment of Cushing Disease"
+    publisher: "Journal of Clinical Endocrinology & Metabolism"
+    url: https://pubmed.ncbi.nlm.nih.gov/35325149/
+    type: paper
+    lang: en
+    published: '2022'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+  - key: nhi-548
+    title: "藥品給付規定 5.4.8 Pasireotide（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: https://nhi.hematology.tw/d/5.4.8
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。"
+  - key: grace
+    title: "Efficacy and safety of relacorilant for the treatment of patients with Cushing's syndrome (GRACE)"
+    publisher: "The Lancet Diabetes & Endocrinology"
+    url: https://pubmed.ncbi.nlm.nih.gov/41730814/
+    type: paper
+    lang: en
+    published: '2026-02-20'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: rela-crl
+    title: "openFDA：relacorilant（NDA 219398）完全回應函"
+    publisher: "美國食品藥物管理局（FDA）（openFDA）"
+    url: https://api.fda.gov/transparency/crl.json?search=text:relacorilant&limit=3
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: rela-review
+    title: "FDA Extends Relacorilant Review for Hypercortisolism to March 2027"
+    publisher: "HCPLive"
+    url: https://www.hcplive.com/view/fda-extends-relacorilant-review-for-hypercortisolism-to-march-2027
+    type: news
+    lang: en
+    published: '2026-12-11'
+    accessed: '2026-12-25'
+  - key: gene-prkar1a
+    title: "PRKAR1A gene"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/gene/prkar1a/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-6
+  checkedBy: disease-checker-g
+  checkedOn: '2026-12-25'
+  notes: '逐句比對 NIDDK、論文摘要、FDA 不核准信與許可證；補上腫瘤的其他來源與 osilodrostat 台灣核准條件，修正 pasireotide 用途'

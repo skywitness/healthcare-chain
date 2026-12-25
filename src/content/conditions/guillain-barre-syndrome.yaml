@@ -1,0 +1,177 @@
+kind: disease
+nameZh: 格林－巴利症候群
+nameEn: Guillain-Barré syndrome
+aliases: [急性多發性神經炎, 急性發炎性去髓鞘多發性神經根病變, 吉蘭－巴雷症候群, GBS]
+group: brain-nerve
+depth: short
+codes:
+  icd10: [G61.0]
+  orpha: [2103]
+spot: m-full-nerves
+oneLiner: "免疫系統誤攻神經，幾天到幾週內從腳往上無力"
+summary: "這是一種少見的急性自體免疫疾病。感染過後，免疫系統誤把周邊神經當成敵人攻擊，讓人在幾天到幾週內從雙腳開始無力，嚴重時連呼吸的肌肉都動不了，必須住院觀察。免疫球蛋白或血漿置換可以縮短病程。多數人最後會恢復，但可能要花幾週到幾年，有些人會留下無力、麻木或疲倦。它不會傳染，也不會遺傳。"
+mechanism:
+  text: "有些細菌和病毒的表面和神經很像。免疫系統對付感染時，把神經一起當成目標，破壞神經外層的髓鞘，或直接傷到神經的本體。訊號傳不過去，肌肉就聽不到指令。"
+  src: [nin-gbs]
+causes:
+  - text: "常在腸胃炎或呼吸道感染後幾天到幾週發生，曲狀桿菌是最常見的誘因之一。手術有時也會引發。"
+    src: [nin-gbs]
+  - text: "極少數疫苗會略增風險。英格蘭的資料估計，75 到 79 歲的人接種雙價 RSV 疫苗後，每百萬劑約多出 23 例，作者認為疫苗的好處遠大於這個風險。"
+    src: [nin-gbs, gbs-rsv]
+signs:
+  - text: "先是手腳刺麻或背痛，接著兩側一起無力，爬樓梯或走路變困難。多數人兩週內到達最嚴重的程度。有一種少見的型別（Miller Fisher 症候群）是眼睛轉不動和走路不穩。"
+    src: [nin-gbs]
+  - text: "快速惡化的無力、吞嚥困難或呼吸費力是急症，要立即就醫。"
+    src: [nin-gbs]
+detection:
+  - text: "醫師看兩側無力的速度和消失的反射，再抽腦脊髓液、做神經傳導檢查。如果八週後還在惡化，要考慮是慢性的類似疾病。"
+    src: [nin-gbs, gbs-ean]
+numbers:
+  - label: 台灣的發生率
+    value: 每 10 萬人每年 1.65 人
+    asOf: '2011'
+    src: gbs-tw
+    basis: study
+    note: "1997–2011 年健保住院資料，共 5,998 人。男性是女性的 1.54 倍，50 歲以後明顯增加。"
+care:
+  - when: 急性期
+    text: "住院監測呼吸、心跳和血壓，需要時用呼吸器。無法自己走路的病人，會用免疫球蛋白或血漿置換；發病兩週內開始，兩種效果相當。"
+    src: [nin-gbs, gbs-ean]
+treatments:
+  - kind: drug
+    title: 靜脈免疫球蛋白
+    text: "從健康捐血者的血漿製成，用來壓下錯誤的免疫攻擊。93 名預後較差的病人試過加打第二輪，恢復沒有比安慰劑好，包括血栓在內的嚴重不良事件反而較多（35% 對 16%）。"
+    src: [nin-gbs, gbs-sid]
+  - kind: other
+    title: 血漿置換
+    text: "把血液引出體外，換掉帶有攻擊抗體的血漿，再把血球送回去。"
+    src: [nin-gbs]
+  - kind: supportive
+    title: 復健與預防併發症
+    text: "急性期過後靠物理和職能治療恢復力氣。類固醇在試驗中沒有效果。"
+    src: [nin-gbs]
+taiwan:
+  - text: "健保有條件給付免疫球蛋白：18 歲以上限發病兩週內、呼吸衰竭或瀕臨呼吸衰竭的人；未滿 18 歲限無法自己走路的孩子。不能和血漿置換併用。"
+    src: [n-ivig]
+  - text: "台灣分析 2003 到 2017 年 65 歲以上接種流感疫苗的 1,348 萬筆資料，其中 374 人因這種病住院；接種後六週內發病的風險沒有增加。"
+    src: [gbs-flu]
+research:
+  - title: 擋住補體的 tanruprubart
+    stage: review
+    text: "神經受損和「補體」這套免疫蛋白有關，這個抗體擋住它的第一步。三期試驗收 242 人，在孟加拉和菲律賓進行，公司宣布結果良好，但登錄網站還沒有公布結果。歐盟審查中，公司預期 2027 年 1 月有審查意見，美國預定 2027 年第一季送件。台灣未核准。"
+    src: [gbs-anx1, gbs-anx3, annexon, annexon-home, tfda]
+trials:
+  cond: Guillain-Barre Syndrome
+related: [peripheral-neuropathy, myasthenia-gravis, gastroenteritis, rsv, influenza]
+glossary: [immune-system, antibody, placebo, nhi-taiwan]
+plates: [immune-response]
+sources:
+  - key: nin-gbs
+    title: "Guillain-Barré Syndrome"
+    publisher: "美國國家神經疾病與中風研究所（NINDS）"
+    url: https://www.ninds.nih.gov/health-information/disorders/guillain-barre-syndrome
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: gbs-rsv
+    title: "Assessing the risk of Guillain-Barré syndrome in older adults after bivalent RSV pre-F vaccination in England"
+    publisher: "Nature Communications"
+    url: https://pubmed.ncbi.nlm.nih.gov/41381510/
+    type: paper
+    lang: en
+    published: '2025-12-11'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: gbs-ean
+    title: "European Academy of Neurology/Peripheral Nerve Society Guideline on diagnosis and treatment of Guillain-Barré syndrome"
+    publisher: "European Journal of Neurology"
+    url: https://pubmed.ncbi.nlm.nih.gov/37814552/
+    type: paper
+    lang: en
+    published: '2023-10-10'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: gbs-tw
+    title: "A 15-Year Nationwide Epidemiological Analysis of Guillain-Barré Syndrome in Taiwan"
+    publisher: "Neuroepidemiology"
+    url: https://pubmed.ncbi.nlm.nih.gov/26088600/
+    type: paper
+    lang: en
+    published: '2015-06-16'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: "依成分英文名查有效許可證與適應症；查不到許可證的藥視為台灣未核准。"
+  - key: gbs-sid
+    title: "Second intravenous immunoglobulin dose in patients with Guillain-Barré syndrome with poor prognosis (SID-GBS)"
+    publisher: "The Lancet Neurology"
+    url: https://pubmed.ncbi.nlm.nih.gov/33743237/
+    type: paper
+    lang: en
+    published: '2021-03-17'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: n-ivig
+    title: "藥品給付規定 8.1.3 高單位免疫球蛋白（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: https://nhi.hematology.tw/d/8.1.3
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。"
+  - key: gbs-flu
+    title: "Risk of Guillain-Barré Syndrome Among Older Adults Receiving Influenza Vaccine in Taiwan"
+    publisher: "JAMA Network Open"
+    url: https://pubmed.ncbi.nlm.nih.gov/36129709/
+    type: paper
+    lang: en
+    published: '2022-09-01'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: gbs-anx1
+    title: "Results From a Phase 1 Study Evaluating the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Efficacy of ANX005, a C1q Inhibitor, in Patients With Guillain-Barré Syndrome"
+    publisher: "Journal of the Peripheral Nervous System"
+    url: https://pubmed.ncbi.nlm.nih.gov/40000167/
+    type: paper
+    lang: en
+    published: '2025-03'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: gbs-anx3
+    title: "ANX005 用於格林－巴利症候群的三期試驗（NCT04701164）"
+    publisher: "ClinicalTrials.gov"
+    url: https://clinicaltrials.gov/study/NCT04701164
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: annexon
+    title: "Pipeline"
+    publisher: "Annexon Biosciences"
+    url: https://annexonbio.com/pipeline/
+    type: company-site
+    lang: en
+    accessed: '2026-12-25'
+  - key: annexon-home
+    title: "Annexon Biosciences 首頁"
+    publisher: "Annexon Biosciences"
+    url: https://annexonbio.com/
+    type: company-site
+    lang: en
+    accessed: '2026-12-25'
+    note: "首頁公告 ANX005 三期試驗達成正面初步結果。"
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-9
+  checkedBy: disease-checker-h
+  checkedOn: "2026-12-25"
+  notes: "逐句比對來源、試驗登錄、健保條文與許可證檔；治療時機改成兩週內開始時兩種效果相當，流感疫苗研究補上住院人數，新藥註明台灣未核准。"

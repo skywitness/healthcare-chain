@@ -1,0 +1,156 @@
+kind: disease
+nameZh: 三叉神經痛
+nameEn: Trigeminal neuralgia
+aliases: [tic douloureux, 顏面神經痛]
+group: brain-nerve
+depth: short
+codes:
+  icd10: [G50.0]
+spot: m-full-nerves
+oneLiner: "臉部像被電到的劇痛，刷牙或吹風都可能引發"
+summary: "三叉神經負責臉部的感覺。它受到壓迫或損傷時，半邊臉會突然出現觸電般的劇痛，每次通常幾秒，最長兩分鐘，但一天可能發作很多次。一般止痛藥幫助不大，要用能擋住疼痛訊號的抗癲癇藥，無效時可以手術。台灣有一件特別的事：使用第一線藥物 carbamazepine 之前，要先驗一個基因，避免嚴重的皮膚反應。"
+mechanism:
+  text: "三叉神經左右各一條，再分成三支，把額頭、臉頰和下巴的感覺送到腦部。神經根被旁邊的血管壓住時，就可能送出劇痛的訊號。最常受影響的是管臉頰和下巴的兩支。"
+  src: [nin-tn]
+causes:
+  - text: "最常見的是血管壓到神經根。約 15% 由多發性硬化症、腫瘤或血管畸形引起，其餘找不到原因。多在 50 歲以後發生，女性比男性多。"
+    src: [nin-tn]
+signs:
+  - text: "通常只痛一側。洗臉、刮鬍子、刷牙、吃東西、說話或吹到風都可能引發，睡著時很少發作。它常停一陣子又再來，有些人會越來越頻繁。"
+    src: [nin-tn]
+detection:
+  - text: "靠描述疼痛的樣子和神經學檢查。歐洲指引建議每位病人都做磁振造影，因為光看症狀無法排除腫瘤等原因；有沒有血管貼著神經，也會影響要不要手術。"
+    src: [tn-ean]
+numbers:
+  - label: 全球一年內有這個病的比例（估計）
+    value: 每 10 萬人約 45 人
+    asOf: '2026'
+    src: tn-epi
+    basis: study
+    note: "整理 17 項研究、超過 1.7 億人的資料。各研究差距很大，95% 信賴區間是 15 到 134 人。"
+care:
+  - when: 剛確診
+    text: "先用藥，carbamazepine 或 oxcarbazepine 是首選。lamotrigine、gabapentin、baclofen 或肉毒桿菌素等，可以單獨用，也可以加在首選藥上。"
+    src: [tn-ean]
+  - when: 藥物無效或副作用太大
+    text: "評估手術。確定有血管壓迫的人，首選微血管減壓術。"
+    src: [tn-ean]
+treatments:
+  - kind: drug
+    title: carbamazepine 等抗癲癇藥
+    text: "阻斷疼痛訊號，減少發作。可能讓人疲倦、記憶變差，也可能影響骨髓造血。最需要防範的是嚴重皮膚反應。"
+    src: [nin-tn, tn-hla, tfda]
+  - kind: surgery
+    title: 微血管減壓術
+    text: "把貼著或纏住神經的血管移開，不必破壞神經，長期止痛的效果在各種手術中最好，但也最侵入。風險包括聽力受損、腦脊髓液滲漏和感染。"
+    src: [nin-tn]
+  - kind: radiation
+    title: 放射手術與神經阻斷
+    text: "用聚焦放射線、氣球壓迫、注射甘油或射頻加熱，故意傷害一部分神經來擋住疼痛。臉部可能麻木，幾年後也較容易再痛。"
+    src: [nin-tn]
+taiwan:
+  - text: "帶有 HLA-B*1502 基因型的人，用 carbamazepine 容易出現嚴重皮膚反應。台灣 23 家醫院篩檢 4,877 人，7.7% 帶有它而避開這種藥，結果服藥的人裡沒有人發生；依過去的發生率，原本估計會有約 10 人。健保規定，新病人用藥前要先查健保卡有沒有檢測註記，沒驗過的宜先檢測，陽性者不得開立。"
+    src: [tn-hla, n-cbz]
+research:
+  - title: 新機轉止痛藥 basimglurant
+    stage: phase3
+    text: "它抑制神經上的一種麩胺酸受體（mGluR5），路線和現有的抗癲癇藥不同。二、三期合併試驗收了 166 人，和安慰劑比較，預計 2027 年 2 月有主要結果。"
+    src: [tn-bas, tn-med]
+  - title: 開刀和放射手術哪個好
+    stage: phase3
+    text: "2026 年 12 月的整合分析納入四項研究、600 人：減壓手術後三個月內和一到兩年的止痛都比放射手術好。但這些研究都沒有隨機分組，偏差風險高，也沒有合併比較兩者的安全性，作者認為還需要隨機試驗。"
+    src: [tn-srs]
+genes:
+  - symbol: HLA-B
+    text: "免疫系統用來辨認外來物的基因。*1502 型和 carbamazepine 引起的嚴重皮膚反應有關。"
+    src: [tn-hla]
+trials:
+  cond: Trigeminal Neuralgia
+related: [multiple-sclerosis, shingles, migraine, tmd, drug-allergy]
+glossary: [placebo, side-effect, nhi-taiwan, gene]
+sources:
+  - key: nin-tn
+    title: "Trigeminal Neuralgia"
+    publisher: "美國國家神經疾病與中風研究所（NINDS）"
+    url: https://www.ninds.nih.gov/health-information/disorders/trigeminal-neuralgia
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tn-ean
+    title: "European Academy of Neurology guideline on trigeminal neuralgia"
+    publisher: "European Journal of Neurology"
+    url: https://pubmed.ncbi.nlm.nih.gov/30860637/
+    type: paper
+    lang: en
+    published: '2019-04-08'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tn-epi
+    title: "Global Incidence and Prevalence of Trigeminal Neuralgia, 1945-2024: A Systematic Review and Meta-Regression Analysis"
+    publisher: "Journal of Clinical Neurology"
+    url: https://pubmed.ncbi.nlm.nih.gov/41517817/
+    type: paper
+    lang: en
+    published: '2026-01'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tn-hla
+    title: "Carbamazepine-induced toxic effects and HLA-B*1502 screening in Taiwan"
+    publisher: "The New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/21428768/
+    type: paper
+    lang: en
+    published: '2011-03-24'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: "依成分英文名查有效許可證與適應症；查不到許可證的藥視為台灣未核准。"
+  - key: n-cbz
+    title: "藥品給付規定 1.3.2.6 Carbamazepine（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: https://nhi.hematology.tw/d/1.3.2.6
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。"
+  - key: tn-bas
+    title: "Basimglurant 用於三叉神經痛（NCT05217628）"
+    publisher: "ClinicalTrials.gov"
+    url: https://clinicaltrials.gov/study/NCT05217628
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: tn-med
+    title: "Medical management of refractory trigeminal neuralgia"
+    publisher: "Current Opinion in Neurology"
+    url: https://pubmed.ncbi.nlm.nih.gov/41952523/
+    type: paper
+    lang: en
+    published: '2026-04-29'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tn-srs
+    title: "Microvascular decompression versus stereotactic radiosurgery for treatment of idiopathic trigeminal neuralgia: systematic review and meta-analysis"
+    publisher: "Neurosurgical Review"
+    url: https://pubmed.ncbi.nlm.nih.gov/43153159/
+    type: paper
+    lang: en
+    published: '2026-12-08'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-9
+  checkedBy: disease-checker-h
+  checkedOn: "2026-12-25"
+  notes: "逐句比對來源、試驗登錄與健保條文；基因檢測的健保規定照條文改寫，藥物的使用方式與手術比較的限制照原文補齊。"

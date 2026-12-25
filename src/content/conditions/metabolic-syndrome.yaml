@@ -1,0 +1,205 @@
+kind: disease
+nameZh: 代謝症候群
+nameEn: Metabolic syndrome
+aliases:
+  - 胰島素阻抗症候群
+  - MetS
+group: metabolic-hormone
+depth: short
+codes:
+  icd10:
+    - E88.81
+  orpha: []
+spot: m-full-vessels
+picture: vessels
+oneLiner: 腰圍、血壓、血糖、血脂有好幾項不正常，日後容易得糖尿病和心臟病
+summary: 代謝症候群不是單一疾病，而是五項指標中有三項以上不正常：腰圍過粗、血壓偏高、空腹血糖偏高、三酸甘油酯偏高、好的膽固醇偏低。它沒有感覺，卻會讓日後得糖尿病的風險變成 6 倍，心臟病和腦中風變成 2 倍。台灣將近四成的成人符合。它可以改善，重點是改變生活習慣。
+mechanism:
+  text: 核心問題是「胰島素阻抗」。腹部的脂肪細胞釋放脂肪酸和發炎物質，讓細胞對胰島素反應變差，葡萄糖進不去，血糖就升高。身體接著出現三酸甘油酯上升、好的膽固醇下降、血壓升高，幾件事互相加乘，加速血管硬化。
+  src:
+    - nhlbi-mets-cause
+    - hpa-mets
+causes:
+  - text: 國民健康署指出，不良的生活型態約占成因的一半，遺傳約占兩成。久坐、高糖高油低纖的飲食、飲酒過量和壓力都會推一把；年齡增加，或家人有高血壓、糖尿病、高血脂的人，機會也較高。
+    src:
+      - hpa-mets
+      - nhlbi-mets-cause
+signs:
+  - text: 血壓高、三酸甘油酯高和好的膽固醇低，通常都沒有感覺，看得到的線索多半只有腰圍變粗。血糖很高時，才可能覺得口渴、頻尿或疲倦。
+    src:
+      - nhlbi-mets-sym
+detection:
+  - text: 台灣的標準是五項中符合三項以上：腰圍男性 90 公分、女性 80 公分以上；血壓 130/85 mmHg 以上；空腹血糖 100 mg/dL 以上；三酸甘油酯 150 mg/dL 以上；高密度脂蛋白膽固醇男性低於 40、女性低於 50 mg/dL。
+    src:
+      - hpa-mets
+numbers:
+  - label: 台灣 19 歲以上成人盛行率
+    value: 37.1%
+    asOf: '2025'
+    src: nahsit
+    note: 2021 到 2025 年國民營養健康調查；男性 42.5%、女性 32.2%。1993 到 1996 年是 9.8% 與 13.9%
+    basis: official
+  - label: 台灣 65 到 74 歲盛行率
+    value: 60.7%
+    asOf: '2025'
+    src: nahsit
+    note: 同一調查，19 到 44 歲是 19.5%
+    basis: official
+care:
+  - when: 剛發現
+    text: 先改生活習慣：少糖少油多纖維、每天動 30 分鐘、戒菸、睡好。體重過重的人，減少目前體重的 3% 到 5% 就能改善部分指標。
+    src:
+      - hpa-mets
+      - nhlbi-mets-tx
+  - when: 指標仍然偏高
+    text: 生活習慣改變還不夠時，會加上藥物，分別處理血壓、血脂和血糖，目標是不要走到糖尿病、心臟病和中風。
+    src:
+      - nhlbi-mets-tx
+treatments:
+  - kind: lifestyle
+    title: 飲食、運動與睡眠
+    text: 最優先的治療，重點是做得久。美國的試驗顯示，把吃蔬菜和快走變成每天的習慣，兩年後仍看得到好處。
+    src:
+      - nhlbi-mets-tx
+      - elm
+  - kind: drug
+    title: 分別控制三高的藥
+    text: 降血壓藥、降血脂藥和降血糖藥，依各項數值決定要不要用。它們降低的是心血管風險，不能取代生活習慣的改變。
+    src:
+      - nhlbi-mets-tx
+  - kind: drug
+    title: 減重藥與減重手術
+    text: 生活調整不夠時的選擇。整理 56 項試驗的分析顯示，semaglutide 和 tirzepatide 平均減重超過 10%，也讓較多人血糖恢復正常；常見副作用是噁心、嘔吐與腹瀉。兩種藥在台灣都沒有核准用於「代謝症候群」，核准的是糖尿病和體重控制等用途。
+    drugs:
+      - semaglutide
+      - tirzepatide
+    src:
+      - obesity-nma
+      - glp1-umbrella
+      - tfda
+      - nhlbi-mets-tx
+taiwan:
+  - text: 國民健康署的「代謝症候群防治計畫」由參加的診所和醫院提供衛教、檢驗追蹤與轉介。對象是 20 到 69 歲、符合三項指標或屬於糖尿病前期的人，2027 年起適用新修訂的內容。
+    src:
+      - hpa-mets-plan
+research:
+  - title: 習慣養成能不能維持兩年
+    stage: phase3
+    text: 美國 ELM 試驗把 618 人分兩組，一組參加 6 個月的小組課程，練習每餐吃蔬菜、快走和管理情緒，另一組只收衛教資料；兩組都有活動量計。兩年後，不再符合代謝症候群的人是 27.8% 和 21.2%。差距不大，但顯示改變可以維持。
+    src:
+      - elm
+  - title: 限制進食時間
+    stage: phase2
+    text: 把一天的進食時間縮在 8 到 10 小時內。108 人的 3 個月試驗中，糖化血色素比只做營養諮詢的人多降 0.1 個百分點，效果不大，長期影響還不清楚。
+    src:
+      - timet
+trials:
+  cond: Metabolic Syndrome
+related:
+  - obesity
+  - type-2-diabetes
+  - hypertension
+  - hyperlipidemia
+  - fatty-liver-disease
+  - coronary-artery-disease
+  - stroke
+glossary:
+  - insulin
+  - glp-1
+  - hormone
+  - relative-absolute-risk
+plates:
+  - artery-plaque
+sources:
+  - key: nhlbi-mets-cause
+    title: 'Metabolic Syndrome: Causes and Risk Factors'
+    publisher: 美國國家心肺血液研究院（NHLBI）
+    url: https://www.nhlbi.nih.gov/health/metabolic-syndrome/causes
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: hpa-mets
+    title: 代謝症候群
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/List.aspx?nodeid=221
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: nhlbi-mets-sym
+    title: Metabolic Syndrome：Symptoms
+    publisher: 美國國家心肺血液研究院（NHLBI）
+    url: https://www.nhlbi.nih.gov/health/metabolic-syndrome/symptoms
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nahsit
+    title: 國民營養健康調查（110-114年第三波總報告）
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=3999&pid=20557
+    type: government
+    lang: zh-TW
+    published: '2026-12-02'
+    accessed: '2026-12-25'
+  - key: nhlbi-mets-tx
+    title: 'Metabolic Syndrome: Treatment'
+    publisher: 美國國家心肺血液研究院（NHLBI）
+    url: https://www.nhlbi.nih.gov/health/metabolic-syndrome/treatment
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: elm
+    title: 'Lifestyle Intervention for Sustained Remission of Metabolic Syndrome: A Randomized Clinical Trial'
+    publisher: JAMA Internal Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/41207299/
+    type: paper
+    lang: en
+    published: '2026-01-01'
+    accessed: '2026-12-25'
+  - key: obesity-nma
+    title: A systematic review and meta-analysis of the efficacy and safety of pharmacological treatments for obesity in adults
+    publisher: Nature Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/41039116/
+    type: paper
+    lang: en
+    published: 2025-10
+    accessed: '2026-12-25'
+  - key: glp1-umbrella
+    title: 'GLP-1 Receptor Agonists and Noncardiometabolic Outcomes: An Umbrella Review of Meta-Analyses'
+    publisher: JAMA Network Open
+    url: https://pubmed.ncbi.nlm.nih.gov/41915388/
+    type: paper
+    lang: en
+    published: '2026-03-02'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: hpa-mets-plan
+    title: 116年代謝症候群防治計畫（115年11月2日公告修正）
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/ashx/GetFile.ashx?lang=c&type=1&sid=e36bed0b94de42e29eaf496594136c65
+    type: government
+    lang: zh-TW
+    published: '2026-11-02'
+    accessed: '2026-12-25'
+  - key: timet
+    title: 'Time-Restricted Eating in Adults With Metabolic Syndrome: A Randomized Controlled Trial'
+    publisher: Annals of Internal Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/39348690/
+    type: paper
+    lang: en
+    published: 2024-11
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-5
+  checkedBy: disease-checker-g
+  checkedOn: '2026-12-25'
+  notes: 逐句比對國健署與 NHLBI 網頁、營養調查報告和摘要；改寫「三高的前兆」等來源沒有的說法，症狀改引 NHLBI 症狀頁

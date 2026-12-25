@@ -1,0 +1,220 @@
+kind: disease
+nameZh: 禽流感
+nameEn: Avian influenza
+aliases:
+  - 新型A型流感
+  - H5N1
+  - H7N9
+  - 人類禽流感
+group: infection
+depth: short
+codes:
+  icd10:
+    - J09
+  orpha: []
+spot: m-torso-lungs
+picture: lungs
+oneLiner: 鳥類的流感病毒偶爾傳給人，輕則結膜炎，重則嚴重肺炎
+summary: 禽流感原本是鳥的病，偶爾會傳給接觸病禽的人，在台灣稱為「新型 A 型流感」。它目前不會在人和人之間持續傳播，但有些亞型讓人病得很重：2025 年全球 30 例 H5N1，有 12 人死亡。台灣 2026 年出現首例本土 H7N7 感染，是一位養鴨業者，治療後出院，沒有傳給別人。一般人感染的機會很低，養禽、宰殺和清場人員風險較高。
+mechanism:
+  text: 野生水鳥是多數 A 型流感病毒的天然宿主，會把病毒傳給雞、鴨，近年也傳到乳牛等哺乳動物。人類對這些病毒幾乎沒有抵抗力，所以一旦感染深入肺部，可能很快變成嚴重肺炎。公衛最擔心的是病毒在人體內變異，或和季節流感病毒交換基因，變得能在人群中快速傳開。
+  src:
+    - who-ai
+    - cdc-ai
+    - cdc-ai-qa
+types:
+  - name: H5N1
+    text: 全球禽類與乳牛疫情的主角。2024 年 3 到 10 月美國的 46 例人類感染幾乎都很輕，九成以上有結膜炎；柬埔寨 2025 年的 18 例則有 9 人死亡。
+    src:
+      - us-46
+      - cdc-feb2026
+  - name: H7N9 與其他亞型
+    text: H7N9 在 2013 到 2019 年於中國造成超過 1,500 例，之後沒有新病例。H9N2 通常較輕。H7 型病例過去多半是結膜炎或像感冒的症狀，但荷蘭 2003 年有 1 人死亡，台灣的 H7N7 病人也得了肺炎，疾病管制署把 H7N7 列為嚴重度高的亞型。
+    src:
+      - who-ai
+      - cdc-ai
+      - tw-h7n7
+causes:
+  - text: 直接接觸生病或死掉的禽鳥、牠們的糞便，或待在受汙染的禽舍、活禽市場。煮熟的雞肉和雞蛋不會傳染。
+    src:
+      - who-ai
+signs:
+  - text: 常見發燒、咳嗽、喉嚨痛，或眼睛發紅、結膜炎。重症會快速變成呼吸困難和肺炎。
+    src:
+      - cdc-ai
+      - who-ai
+detection:
+  - text: 有上述症狀而且近期接觸過禽畜的人，醫師會通報，並採喉嚨或痰液檢體驗病毒亞型。在台灣，禽場出現疫情時，接觸者要接受 10 天健康追蹤。
+    src:
+      - who-ai
+      - cdc-feb2026
+      - cdc-h7n7
+numbers:
+  - label: 全球 2025 年 H5N1 人類病例
+    value: 30 例，12 人死亡
+    asOf: '2025'
+    src: cdc-feb2026
+    note: 其中 18 例在柬埔寨；同年各亞型合計 73 例
+    basis: official
+  - label: 台灣新型 A 型流感確定病例
+    value: 1 例
+    asOf: 2026-12
+    src: nidss-nflu
+    note: 2026 年截至 12 月 25 日；2024、2025 年是 0 例，2021 到 2023 年每年 1 例。這個分類也包含豬流感等其他動物的流感
+    basis: official
+care:
+  - when: 懷疑感染
+    text: 疾病管制署請有症狀的人戴口罩儘速就醫，主動告知禽畜接觸史。醫院會隔離病人，用流感抗病毒藥和支持性治療，衛生單位則追蹤接觸過病人的人。
+    src:
+      - who-ai
+      - cdc-ai-qa
+      - cdc-ai
+treatments:
+  - kind: drug
+    title: 流感抗病毒藥
+    text: 用的藥和季節流感相同，例如 oseltamivir（克流感）。世界衛生組織有條件建議重症流感在發病 48 小時內使用，接觸過動物流感病毒的人也可以用藥預防。這些建議的證據品質都偏低。
+    src:
+      - who-bmj
+      - cdc-ai-qa
+  - kind: supportive
+    title: 重症照護
+    text: 肺炎嚴重時需要氧氣、呼吸器和加護照護。世界衛生組織不建議在重症流感常規使用類固醇。
+    src:
+      - who-bmj
+      - cdc-ai
+  - kind: vaccine
+    title: H5N1 人用疫苗
+    text: 國外已有 H5N1 人用疫苗，但在台灣沒有有效的許可證，而且沒有足夠證據顯示它擋得住其他亞型。
+    src:
+      - cdc-ai-qa
+      - tfda
+taiwan:
+  - text: 屬於第五類法定傳染病。禽畜業者可以公費打季節流感疫苗，目的是減少兩種病毒在同一個人身上混合。2022 年 11 月到 2026 年 1 月，台灣有 135 個禽場確診 H5N1。
+    src:
+      - nidss-nflu
+      - cdc-ai-qa
+      - cdc-feb2026
+research:
+  - title: 大流行用的 mRNA 疫苗
+    stage: phase3
+    text: 傳統流感疫苗生產較慢，大流行時會來不及。莫德納的 mRNA-1018 針對 H5 病毒，三期試驗在英美收了 4,050 位成人，看的是抗體和安全性，預計 2027 年 1 月完成主要評估。另一種會自我複製的 mRNA 疫苗在 212 人的一期試驗中，隔 8 週打第二劑，抗體比隔 4 週更高、更持久。
+    src:
+      - mrna-1018
+      - arct
+trials:
+  cond: Avian Influenza OR H5N1
+companies:
+  - moderna
+related:
+  - influenza
+  - pneumonia
+  - ards
+  - conjunctivitis
+glossary:
+  - vaccine
+  - mrna
+  - antibody
+  - tfda
+sources:
+  - key: who-ai
+    title: Influenza (avian and other zoonotic)
+    publisher: 世界衛生組織（WHO）
+    url: https://www.who.int/news-room/fact-sheets/detail/influenza-(avian-and-other-zoonotic)
+    type: government
+    lang: en
+    published: '2026-01-21'
+    accessed: '2026-12-25'
+  - key: cdc-ai
+    title: 新型A型流感：疾病介紹
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/Page/x5SmlX6xXFAZ_GaK5Xdxdg
+    type: government
+    lang: zh-TW
+    published: '2021-08-26'
+    accessed: '2026-12-25'
+  - key: cdc-ai-qa
+    title: 新型A型流感 Q&A
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/QAPage/1Sx2LIqL2oi1-EXqJCGIvg
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: cdc-feb2026
+    title: 冬季為禽流感好發季節，疾管署籲請禽場相關從業人員加強防護措施
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/ListContent/YOV9UFS6G0mxK6hM1NARmg?uaid=giyutoLsHxpQ5W4W5-0bHg
+    type: government
+    lang: zh-TW
+    published: '2026-02-03'
+    accessed: '2026-12-25'
+  - key: cdc-h7n7
+    title: 國內檢出首例本土H7N7新A流人類病例 農衛啟動防疫一體聯合行動完成公衛風險評估為「低風險」
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/ListContent/YOV9UFS6G0mxK6hM1NARmg?uaid=N1P8C-k3KudXQW2VAkp9UQ
+    type: government
+    lang: zh-TW
+    published: '2026-05-05'
+    accessed: '2026-12-25'
+  - key: tw-h7n7
+    title: Avian Influenza A(H7N7) Virus Pneumonia in Duck Farmer, Taiwan, 2026
+    publisher: Emerging infectious diseases
+    url: https://pubmed.ncbi.nlm.nih.gov/43167987/
+    type: paper
+    lang: en
+    published: 2027-01
+    accessed: '2026-12-25'
+  - key: nidss-nflu
+    title: 傳染病統計資料查詢系統：新型 A 型流感
+    publisher: 衛生福利部疾病管制署
+    url: https://nidss.cdc.gov.tw/nndss/disease?id=NFluA
+    type: dataset
+    lang: zh-TW
+    published: '2026-12-25'
+    accessed: '2026-12-25'
+  - key: us-46
+    title: Highly Pathogenic Avian Influenza A(H5N1) Virus Infections in Humans
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/39740051/
+    type: paper
+    lang: en
+    published: '2025-02-27'
+    accessed: '2026-12-25'
+  - key: who-bmj
+    title: Summary of WHO clinical practice guidelines for influenza
+    publisher: BMJ (Clinical research ed.)
+    url: https://pubmed.ncbi.nlm.nih.gov/41760115/
+    type: paper
+    lang: en
+    published: '2026-02-27'
+    accessed: '2026-12-25'
+  - key: mrna-1018
+    title: A Study of mRNA-1018-H5 Pandemic Influenza Vaccine in Healthy Adults（NCT07496450）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07496450
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: arct
+    title: 'Extended dosing intervals enhance the durability of a self-amplifying mRNA vaccine against pandemic H5N1 influenza: a randomized, observer-blind, dose-finding Phase I study'
+    publisher: Nature Communications
+    url: https://pubmed.ncbi.nlm.nih.gov/42928290/
+    type: paper
+    lang: en
+    published: '2026-09-24'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-14
+  checkedBy: disease-checker-i
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源與疾管署病例數；修正 H7N7 的嚴重度說法、台灣病例數包含豬流感，並把疫苗與用藥建議改成來源的說法

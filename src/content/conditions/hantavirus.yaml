@@ -1,0 +1,258 @@
+kind: disease
+nameZh: 漢他病毒症候群
+nameEn: Hantavirus disease
+aliases:
+  - 漢他病毒出血熱
+  - 漢他病毒肺症候群
+  - 安地斯病毒
+  - 首爾病毒
+group: infection
+depth: short
+codes:
+  icd10:
+    - A98.5
+    - B33.4
+  orpha: []
+spot: m-torso-kidneys
+picture: kidneys
+oneLiner: 吸入被老鼠糞尿汙染的灰塵而感染的病毒，可能傷腎，也可能傷肺
+summary: 漢他病毒由老鼠等齧齒類動物攜帶，人通常是打掃或工作時吸進被鼠尿、鼠糞汙染的灰塵而得病。亞洲和歐洲的型別主要傷腎，美洲的型別主要傷肺，致死率高得多。台灣近五年每年只有 3 到 6 例，都是症狀較輕的首爾病毒，2026 年截至 12 月 25 日有 4 例。同年春天，一艘從阿根廷出發的郵輪發生安地斯病毒群聚，13 人感染、3 人死亡，是少見的人傳人事件。
+mechanism:
+  text: 病毒長期住在老鼠身上，老鼠自己不會生病，卻會從尿液、糞便和唾液排出病毒。人吸進去之後，病毒感染血管內壁的細胞，小血管變得會漏，血小板也下降。影響腎臟時，會出血、少尿、腎衰竭；影響肺部時，液體漏進肺裡，病人很快就喘不過氣、血壓下降。
+  src:
+    - cdc-hanta
+    - hanta-review
+    - who-hanta
+types:
+  - name: 出血熱併腎症候群
+    nameEn: Haemorrhagic fever with renal syndrome
+    text: 見於亞洲和歐洲。突然高燒、下背痛、出血，接著尿變少、腎功能變差。整體致死率 5% 到 15%，台灣的首爾病毒通常較輕。
+    src:
+      - cdc-hanta
+      - cdc-ship
+  - name: 肺症候群
+    nameEn: Hantavirus cardiopulmonary syndrome
+    text: 見於美洲。先像感冒，再快速變成呼吸困難和休克，致死率約 35% 到 50%。代表是北美的無名病毒和南美的安地斯病毒。
+    src:
+      - cdc-hanta
+      - who-hanta
+      - andes-review
+causes:
+  - text: 打掃有鼠糞的倉庫、處理或捕捉老鼠、待在不通風又有老鼠的地方，都會增加風險。被老鼠咬傷也可能感染，台灣 2026 年就有這樣的病例。
+    src:
+      - cdc-hanta
+      - cdc-may2026
+  - text: 人傳人非常少見，只有安地斯病毒確認過。2026 年郵輪群聚的基因分析顯示，共用艙房、密閉空間和近距離照顧讓它在船上傳開，病毒株本身並不特別。
+    src:
+      - ship-genome
+      - ship-review
+      - who-hanta
+signs:
+  - text: 接觸後約 1 到 8 週發病。一開始是發燒、頭痛、肌肉痛和腸胃不適，很像流感或登革熱。之後可能出現尿少、出血，或咳嗽、呼吸急促。
+    src:
+      - who-hanta
+detection:
+  - text: 早期很難和其他感染區分，有沒有接觸老鼠是重要線索。確診靠抽血驗抗體或病毒核酸。
+    src:
+      - who-hanta
+numbers:
+  - label: 台灣漢他病毒症候群確定病例
+    value: 4 例
+    asOf: 2026-12
+    src: nidss-hanta
+    note: 2026 年截至 12 月 25 日，都是本土病例；2025 年全年 3 例
+    basis: official
+care:
+  - when: 確診或高度懷疑
+    text: 沒有核准的抗病毒藥，靠支持性治療撐過血管滲漏的階段。住院監測呼吸、心臟和腎臟，肺部衰竭時要接呼吸器，甚至用葉克膜。愈早進加護病房，存活機會愈好。
+    src:
+      - who-hanta
+      - medline-hanta
+      - hcps-icu
+treatments:
+  - kind: drug
+    title: 抗病毒藥 ribavirin
+    text: 中國 242 人的隨機試驗中，和安慰劑相比，出血熱併腎症候群病人用藥後死亡減少，副作用是可以恢復的貧血。但用在歐洲的普馬拉病毒，73 人的試驗看不出病毒量下降得更快，副作用還更多。世界衛生組織指出，目前沒有核准用於漢他病毒的藥。
+    src:
+      - riba-china
+      - riba-puuv
+      - who-hanta
+  - kind: other
+    title: 防鼠與安全清掃
+    text: 疾病管制署的防鼠口號是「不讓鼠來、不讓鼠住、不讓鼠吃」。清理鼠糞的官方做法是先開窗，戴口罩和手套，灑稀釋漂白水等 5 分鐘，再用紙巾擦掉，避免直接掃起灰塵。
+    src:
+      - cdc-may2026
+taiwan:
+  - text: 屬於第二類法定傳染病。台灣歷年驗到的都是首爾病毒，從未檢出安地斯病毒，也沒有它的宿主老鼠。2017 年到 2026 年 5 月累計 46 例，40 歲以上占三分之二。
+    src:
+      - nidss-hanta
+      - cdc-ship
+      - cdc-may2026
+research:
+  - title: 安地斯病毒疫苗
+    stage: phase1
+    text: 一支 DNA 疫苗在 48 位健康成人身上完成第一期試驗，多數人產生抗體，沒有相關的嚴重不良反應。2026 年的後續研究把這些人的抗體先打進倉鼠體內，再讓牠們接觸致命的病毒，存活明顯增加。目前仍沒有核准的疫苗。
+    src:
+      - andv-p1
+      - andv-hamster
+  - title: 用抗體搶救
+    stage: lab
+    text: 研究者讓經過基因改造的牛產生人類抗體，做成能對付四種漢他病毒的 SAB-163。倉鼠在接觸致命的安地斯病毒 5 天後才用藥，仍全部存活。這還只是動物實驗，還沒有人體療效的資料。
+    src:
+      - sab163
+      - ab-review
+trials:
+  cond: Hantavirus Infections
+related:
+  - leptospirosis
+  - acute-kidney-injury
+  - ards
+  - dengue
+glossary:
+  - vaccine
+  - antibody
+  - dna
+sources:
+  - key: cdc-hanta
+    title: 漢他病毒症候群：疾病介紹
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/Page/oR_-fHp0c7x0RCdpK0q7FQ
+    type: government
+    lang: zh-TW
+    published: '2026-03-20'
+    accessed: '2026-12-25'
+  - key: cdc-may2026
+    title: 國內新增1例漢他病毒症候群確定病例 請民眾落實「防鼠三不」措施
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/ListContent/RNewy5yBj4zj3XIEZep-Lg?uaid=keNVcZqUvZvihL8j2hOBrQ
+    type: government
+    lang: zh-TW
+    published: '2026-05-19'
+    accessed: '2026-12-25'
+  - key: cdc-ship
+    title: 國際郵輪發生漢他病毒安地斯型群聚事件 疾管署持續密切監測並已組成專案小組因應
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/ListContent/RNewy5yBj4zj3XIEZep-Lg?uaid=l26a4ubInJSp3tioH9HjiA
+    type: government
+    lang: zh-TW
+    published: '2026-05-07'
+    accessed: '2026-12-25'
+  - key: nidss-hanta
+    title: 傳染病統計資料查詢系統：漢他病毒症候群
+    publisher: 衛生福利部疾病管制署
+    url: https://nidss.cdc.gov.tw/nndss/disease?id=HANTA
+    type: dataset
+    lang: zh-TW
+    published: '2026-12-25'
+    accessed: '2026-12-25'
+  - key: who-hanta
+    title: Hantavirus
+    publisher: 世界衛生組織（WHO）
+    url: https://www.who.int/news-room/fact-sheets/detail/hantavirus
+    type: government
+    lang: en
+    published: '2026-05-06'
+    accessed: '2026-12-25'
+  - key: medline-hanta
+    title: Hantavirus pulmonary syndrome
+    publisher: MedlinePlus（美國國家醫學圖書館）
+    url: https://medlineplus.gov/ency/article/001382.htm
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: hanta-review
+    title: 'Hantavirus Infection: Review of Clinical Management'
+    publisher: Acta medica Indonesiana
+    url: https://pubmed.ncbi.nlm.nih.gov/42421388/
+    type: paper
+    lang: en
+    published: 2026-04
+    accessed: '2026-12-25'
+  - key: hcps-icu
+    title: Critical care management of hantavirus cardiopulmonary syndrome. A narrative review
+    publisher: Journal of critical care
+    url: https://pubmed.ncbi.nlm.nih.gov/39024823/
+    type: paper
+    lang: en
+    published: 2024-12
+    accessed: '2026-12-25'
+  - key: andes-review
+    title: Andes Virus - A Clinical Review
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/42456129/
+    type: paper
+    lang: en
+    published: '2026-10-01'
+    accessed: '2026-12-25'
+  - key: riba-china
+    title: Prospective, double-blind, concurrent, placebo-controlled clinical trial of intravenous ribavirin therapy of hemorrhagic fever with renal syndrome
+    publisher: The Journal of infectious diseases
+    url: https://pubmed.ncbi.nlm.nih.gov/1683355/
+    type: paper
+    lang: en
+    published: 1991-12
+    accessed: '2026-12-25'
+  - key: riba-puuv
+    title: Insufficient efficacy and safety of intravenous ribavirin in treatment of haemorrhagic fever with renal syndrome caused by Puumala virus
+    publisher: Infectious diseases (London, England)
+    url: https://pubmed.ncbi.nlm.nih.gov/28276794/
+    type: paper
+    lang: en
+    published: 2017-07
+    accessed: '2026-12-25'
+  - key: ship-genome
+    title: Hantavirus pulmonary syndrome outbreak linked to cruise ship travel in April-May 2026
+    publisher: Science
+    url: https://pubmed.ncbi.nlm.nih.gov/43019393/
+    type: paper
+    lang: en
+    published: '2026-12-24'
+    accessed: '2026-12-25'
+  - key: sab163
+    title: Preclinical evaluation of a fully human, quadrivalent-hantavirus polyclonal antibody derived from a non-human source
+    publisher: MBio
+    url: https://pubmed.ncbi.nlm.nih.gov/39258903/
+    type: paper
+    lang: en
+    published: '2024-10-16'
+    accessed: '2026-12-25'
+  - key: ab-review
+    title: 'Antibody-based therapies against Andes virus: from neutralization to Fc-mediated protection'
+    publisher: Biological research
+    url: https://pubmed.ncbi.nlm.nih.gov/43218627/
+    type: paper
+    lang: en
+    published: '2026-09-28'
+    accessed: '2026-12-25'
+  - key: ship-review
+    title: 2026 Cruise Ship-associated Andes Hantavirus Outbreak and Public Health Response
+    publisher: Public health weekly report
+    url: https://pubmed.ncbi.nlm.nih.gov/42434045/
+    type: paper
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: andv-p1
+    title: 'Safety and Immunogenicity of an Andes Virus DNA Vaccine by Needle-Free Injection: A Randomized, Controlled Phase 1 Study'
+    publisher: The Journal of infectious diseases
+    url: https://pubmed.ncbi.nlm.nih.gov/37380156/
+    type: paper
+    lang: en
+    published: '2024-01-12'
+    accessed: '2026-12-25'
+  - key: andv-hamster
+    title: 'Evaluation of Andes virus vaccine-derived human antibody for protection in Syrian hamsters: a passive transfer study using phase 1 trial sera'
+    publisher: EBioMedicine
+    url: https://pubmed.ncbi.nlm.nih.gov/42945893/
+    type: paper
+    lang: en
+    published: 2026-11
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-14
+  checkedBy: disease-checker-i
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源與疾管署病例數；補上 ribavirin 試驗的對照與人數，修正倉鼠實驗過度肯定的說法

@@ -1,0 +1,267 @@
+kind: disease
+nameZh: 巨細胞病毒感染
+nameEn: Cytomegalovirus infection
+aliases:
+  - CMV
+  - 先天性巨細胞病毒感染
+  - 巨細胞病毒視網膜炎
+group: infection
+depth: short
+codes:
+  icd10:
+    - B25
+    - P35.1
+  orpha: []
+oneLiner: 多數大人帶著也沒事，但對胎兒和免疫力低的人很危險的病毒
+summary: 巨細胞病毒非常普遍，台灣南部約 87% 的孕婦感染過，健康的人多半沒有感覺。它對兩種人危險：一是胎兒，懷孕初期第一次感染的媽媽可能傳給寶寶，造成聽力損失和腦部傷害；二是接受移植或免疫力很低的人，病毒會重新活躍，傷害肺、腸道和眼睛。2025 年，莫德納的 mRNA 疫苗三期試驗失敗，目前仍沒有疫苗可用。
+mechanism:
+  text: 它和水痘、EB 病毒同屬疱疹病毒家族，感染後終身潛伏在體內，平常靠免疫系統壓住。移植後要吃抗排斥藥，或愛滋病毒讓免疫力變差時，病毒就會重新活躍，侵犯不同器官。懷孕初期第一次感染時，病毒可能經由胎盤傳給胎兒，傷害正在發育的大腦和聽力；懷孕 12 週以後才感染，造成傷害的機會很低。
+  src:
+    - medline-cmv
+    - medline
+    - medline-ccmv
+    - bjog
+causes:
+  - text: 病毒在口水、尿液等體液裡。孕婦最常見的感染來源是幼兒的口水和尿液，換尿布後用肥皂洗手，就能降低風險。
+    src:
+      - medline
+      - bjog
+      - medline-ccmv
+signs:
+  - text: 健康的人頂多像感冒，或像傳染性單核球增多症，休息 4 到 6 週會自己好。免疫力低的人可能出現肺炎、腸炎、肝炎，或傷到視網膜。
+    src:
+      - medline-cmv
+      - tfda
+  - text: 先天感染的寶寶，約每 8 人有 1 人出生時就有異狀，例如黃疸、頭圍小、抽搐。其他人多半沒事，但少數之後才出現聽力問題。
+    src:
+      - medline-ccmv
+      - bjog
+detection:
+  - text: 驗血可以知道有沒有感染過、病毒量多少。懷疑先天性感染時，會在出生後 2 到 3 週內驗寶寶的尿液。新生兒聽力篩檢可能漏掉：台灣一項研究篩檢 1,716 名新生兒，3 人驗出病毒，出生時的聽力篩檢都通過。所以感染的寶寶要持續追蹤聽力。
+    src:
+      - medline-cmv
+      - medline-ccmv
+      - tw-hearing
+      - bjog
+numbers:
+  - label: 台灣孕婦感染過的比例
+    value: 87.28%
+    asOf: '2015'
+    src: tw-preg
+    note: 高雄、嘉義 456 位孕婦；懷孕期間才第一次感染的只有 0.65%
+    basis: study
+  - label: 台北新生兒的先天性感染率
+    value: 0.46%
+    asOf: '2021'
+    src: tw-ccmv
+    note: 單一市立醫院篩檢 1,532 名新生兒，7 人陽性
+    basis: study
+care:
+  - when: 有症狀的先天性感染
+    text: 有神經症狀的寶寶常用抗病毒藥。96 人的隨機試驗比較用藥 6 個月和 6 週：6 個月大時聽力沒有差別，2 歲時較長的那組聽力正常或改善的比例較高（77% 對 64%）。約兩成寶寶白血球明顯下降。
+    src:
+      - medline-ccmv
+      - valgan-nejm
+  - when: 移植病人
+    text: 有兩種做法：高風險的人先吃藥預防，或定期抽血，一驗到病毒增加就開始治療。2025 年的系統性回顧看腎臟、肝臟等器官移植，認為兩者預防發病的效果可能差不多，但證據品質偏低。
+    src:
+      - leter-jama
+      - preemptive
+treatments:
+  - kind: drug
+    title: ganciclovir 與 valganciclovir
+    text: 預防和治療的標準用藥，前者注射、後者口服，台灣都有核准。最大的問題是壓低白血球。
+    src:
+      - tfda
+      - leter-jama
+  - kind: drug
+    title: letermovir（預防）
+    text: 優點是比較少壓低白血球。高風險腎臟移植病人的三期試驗有 589 人用藥，一年內發病的比例和 valganciclovir 相近（10.4% 對 11.8%），白血球過低則少很多（26% 對 64%）。台灣核准用於異體造血幹細胞移植和高風險的腎臟移植；依健保署 2026 年 11 月 23 日版規定，健保只有條件給付前者。
+    src:
+      - leter-jama
+      - tfda
+      - nhi-107
+  - kind: drug
+    title: maribavir（難治型）
+    text: 給移植後用其他藥無效或受不了的人。352 人的三期試驗中，8 週清除病毒的比例是 55.7%，傳統藥物組 23.9%；因副作用停藥的也較少（13.2% 對 31.9%）。台灣 2023 年核准，健保 2024 年 11 月起有條件給付。
+    src:
+      - solstice
+      - tfda
+      - nhi-107
+taiwan:
+  - text: 不在台灣的法定傳染病清單裡，所以沒有官方病例數，目前的資料來自個別醫院的研究。
+    src:
+      - cdc-list
+      - tw-ccmv
+      - tw-preg
+research:
+  - title: mRNA 疫苗三期失敗
+    stage: phase3
+    text: 莫德納的 mRNA-1647 收了 7,454 位健康受試者，目標是讓沒感染過的女性不被感染。2025 年的最終分析沒有達到主要目標，試驗提前結束，沒有發現新的安全疑慮。適合孕前施打的疫苗要怎麼繼續做，專家 2026 年還在討論。
+    src:
+      - mrna-1647
+      - jama-ped
+  - title: 懷孕初期用藥擋住病毒
+    stage: phase3
+    text: 以色列的隨機試驗分析 90 位在受孕前後或懷孕初期第一次感染的孕婦，用 valaciclovir 的人，羊水驗出病毒的比例是 11%，安慰劑組 30%，沒有出現重大不良事件。英國 2025 年的專家文件也認為，早期用藥能降低胎兒感染。這在台灣不是核准用途。
+    src:
+      - valaci
+      - bjog
+      - tfda
+trials:
+  cond: Cytomegalovirus Infections
+companies:
+  - merck-msd
+  - takeda
+  - moderna
+related:
+  - infectious-mononucleosis
+  - hearing-loss
+  - hiv
+  - herpes-simplex
+glossary:
+  - vaccine
+  - mrna
+  - immune-system
+  - tfda
+  - nhi-taiwan
+sources:
+  - key: medline
+    title: Cytomegalovirus Infections
+    publisher: MedlinePlus（美國國家醫學圖書館）
+    url: https://medlineplus.gov/cytomegalovirusinfections.html
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: medline-cmv
+    title: CMV infection
+    publisher: MedlinePlus（美國國家醫學圖書館）
+    url: https://medlineplus.gov/ency/article/000568.htm
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: medline-ccmv
+    title: Congenital cytomegalovirus
+    publisher: MedlinePlus（美國國家醫學圖書館）
+    url: https://medlineplus.gov/ency/article/001343.htm
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: bjog
+    title: 'Congenital Cytomegalovirus Infection: Update on Screening, Diagnosis and Treatment: Scientific Impact Paper No. 56'
+    publisher: BJOG
+    url: https://pubmed.ncbi.nlm.nih.gov/39434207/
+    type: paper
+    lang: en
+    published: 2025-01
+    accessed: '2026-12-25'
+  - key: tw-ccmv
+    title: 'The prevalence and demographic features of congenital cytomegalovirus infection in an urban area of East Asia: A population-based study'
+    publisher: PloS one
+    url: https://pubmed.ncbi.nlm.nih.gov/33765031/
+    type: paper
+    lang: en
+    published: '2021'
+    accessed: '2026-12-25'
+  - key: tw-hearing
+    title: Concurrent Hearing, Genetic, and Cytomegalovirus Screening in Newborns, Taiwan
+    publisher: The Journal of pediatrics
+    url: https://pubmed.ncbi.nlm.nih.gov/29681450/
+    type: paper
+    lang: en
+    published: 2018-08
+    accessed: '2026-12-25'
+  - key: tw-preg
+    title: Seroprevalence and risk factors for cytomegalovirus infection among pregnant women in southern Taiwan, 2014-2015
+    publisher: Taiwanese journal of obstetrics & gynecology
+    url: https://pubmed.ncbi.nlm.nih.gov/35361395/
+    type: paper
+    lang: en
+    published: 2022-03
+    accessed: '2026-12-25'
+  - key: valgan-nejm
+    title: Valganciclovir for symptomatic congenital cytomegalovirus disease
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/25738669/
+    type: paper
+    lang: en
+    published: '2015-03-05'
+    accessed: '2026-12-25'
+  - key: leter-jama
+    title: 'Letermovir vs Valganciclovir for Prophylaxis of Cytomegalovirus in High-Risk Kidney Transplant Recipients: A Randomized Clinical Trial'
+    publisher: JAMA
+    url: https://pubmed.ncbi.nlm.nih.gov/37279999/
+    type: paper
+    lang: en
+    published: '2023-07-03'
+    accessed: '2026-12-25'
+  - key: solstice
+    title: 'Maribavir for Refractory Cytomegalovirus Infections With or Without Resistance Post-Transplant: Results From a Phase 3 Randomized Clinical Trial'
+    publisher: Clinical infectious diseases
+    url: https://pubmed.ncbi.nlm.nih.gov/34864943/
+    type: paper
+    lang: en
+    published: '2022-09-10'
+    accessed: '2026-12-25'
+  - key: valaci
+    title: 'Valaciclovir to prevent vertical transmission of cytomegalovirus after maternal primary infection during pregnancy: a randomised, double-blind, placebo-controlled trial'
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/32919517/
+    type: paper
+    lang: en
+    published: '2020-09-12'
+    accessed: '2026-12-25'
+  - key: mrna-1647
+    title: A Study to Evaluate the Efficacy, Safety, and Immunogenicity of mRNA-1647 Cytomegalovirus Vaccine in Healthy Participants 16 to 40 Years of Age（NCT05085366）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05085366
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: jama-ped
+    title: 'A Vaccine to Prevent Congenital Cytomegalovirus: Where Do We Go Next?'
+    publisher: JAMA pediatrics
+    url: https://pubmed.ncbi.nlm.nih.gov/41770579/
+    type: paper
+    lang: en
+    published: '2026-05-01'
+    accessed: '2026-12-25'
+  - key: cdc-list
+    title: 傳染病介紹（法定傳染病分類清單）
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Disease/Index
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: preemptive
+    title: Pre-emptive treatment for cytomegalovirus viraemia to prevent cytomegalovirus disease in solid organ transplant recipients
+    publisher: The Cochrane database of systematic reviews
+    url: https://pubmed.ncbi.nlm.nih.gov/39807668/
+    type: paper
+    lang: en
+    published: '2025-01-14'
+    accessed: '2026-12-25'
+  - key: nhi-107
+    title: 藥品給付規定 10.7 抗病毒劑（健保署條文逐字轉載）
+    publisher: 事審救星（轉載衛生福利部中央健康保險署公告）
+    url: https://nhi.hematology.tw/d/10.7
+    type: other
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-14
+  checkedBy: disease-checker-i
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源、許可證與健保條文；補上聽力試驗短期沒有差別、letermovir 的腎臟移植適應症，修正 12 週後風險的說法

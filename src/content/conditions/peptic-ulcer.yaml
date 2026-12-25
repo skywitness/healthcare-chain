@@ -1,0 +1,329 @@
+kind: disease
+nameZh: 消化性潰瘍
+nameEn: Peptic ulcer disease
+aliases: [胃潰瘍, 十二指腸潰瘍, 胃出血, PUD]
+group: digestive
+depth: full
+codes:
+  icd10: [K25-K28]
+spot: m-torso-stomach
+picture: esophagus-stomach
+oneLiner: 胃或十二指腸的內壁破了一個傷口，多半和細菌或止痛藥有關
+summary: 消化性潰瘍是胃或十二指腸內壁的傷口。兩大原因是幽門螺旋桿菌感染，以及吃阿斯匹靈、布洛芬這類消炎止痛藥。治療要同時做兩件事：用抑制胃酸的藥讓傷口癒合，再把原因除掉，才不會一再復發。多數潰瘍會癒合，但出血或穿孔可能致命。2025 年台灣有 520 人死於潰瘍，約八成是 65 歲以上的人。
+mechanism:
+  text: 胃裡有很酸的胃液，內壁靠一層黏膜保護。幽門螺旋桿菌會讓胃長期發炎；消炎止痛藥則讓黏膜變得容易受傷。保護變弱之後，內壁就會破掉，形成傷口。傷到血管會出血，傷口穿透整層胃壁就是穿孔，胃裡的東西流進腹腔，會引起腹膜炎。
+  src: [pu-causes, pu-facts, mlp-hp]
+types:
+  - name: 胃潰瘍
+    nameEn: Gastric ulcer
+    text: 傷口在胃。台灣 2001 到 2019 年因潰瘍住院的抽樣資料中，占 56.1%。
+    src: [pu-facts, pud-season]
+  - name: 十二指腸潰瘍
+    nameEn: Duodenal ulcer
+    text: 傷口在胃後面的第一段小腸。同一份資料中占 36.3%，其餘沒有註明位置。
+    src: [pu-facts, pud-season]
+  - name: 藥物引起的潰瘍
+    nameEn: NSAID- or aspirin-induced ulcer
+    text: 由阿斯匹靈或其他消炎止痛藥造成。藥量高、吃得久、同時吃兩種以上，或本身感染幽門螺旋桿菌，風險更高。
+    src: [pu-causes]
+  - name: 原因不明的潰瘍
+    nameEn: Idiopathic ulcer
+    text: 找不到細菌，也沒有吃相關藥物。日本 2026 年的指引指出，這類潰瘍有增加的趨勢。
+    src: [jsge, pu-causes]
+  - name: 胃泌素瘤引起的潰瘍
+    nameEn: Zollinger-Ellison syndrome
+    text: 少見。腫瘤讓胃製造過多胃酸，因而反覆長潰瘍。
+    src: [pu-causes]
+causes:
+  - text: 幽門螺旋桿菌感染是主要原因。2026 年一項研究估計，全球 57% 的消化性潰瘍可歸因於它，也就是如果沒有這種細菌，這些潰瘍理論上可以避免。
+    src: [hp-paf, pu-causes]
+  - text: 阿斯匹靈、布洛芬（ibuprofen）、萘普生（naproxen）等消炎止痛藥，是另一個常見原因。如果又同時使用類固醇、某些抗憂鬱藥或骨質疏鬆藥，風險會再增加。
+    src: [pu-causes, pu-facts]
+  - text: 年紀較大、曾經得過潰瘍、吸菸的人，比較容易得病。重症病人，以及肝硬化、慢性阻塞性肺病等嚴重慢性病的病人，也可能長潰瘍。
+    src: [pu-facts, pu-causes]
+  - text: 體質也有影響。英國 45 萬多人的基因分析，找到 8 個和潰瘍有關的位置，有些和是否容易感染幽門螺旋桿菌、胃酸分泌有關。
+    src: [pud-gwas]
+signs:
+  - text: 最常見的是上腹部悶痛或灼熱感，時有時無。有人在空腹或半夜痛，吃東西後暫時緩解；也有人吃了更痛。其他表現有吃一點就飽、脹氣、打嗝、噁心和嘔吐。
+    src: [pu-causes]
+  - text: 很多人完全沒有症狀，等到出現併發症才發現。
+    src: [pu-causes]
+  - text: 官方衛教列出要立刻就醫的情況：大便變黑或帶血、吐血或吐出像咖啡渣的東西、突然劇烈腹痛不止、頭暈或昏倒。
+    src: [pu-causes]
+detection:
+  - text: 確診靠胃鏡。醫師能直接看到傷口，也會夾取胃壁組織化驗，找出原因並排除癌症等其他疾病。
+    src: [pu-dx, pu-causes]
+  - text: 同時要檢查有沒有幽門螺旋桿菌，方法有吹氣檢查、糞便抗原，或用胃鏡取下的組織化驗。
+    src: [pu-dx, mohw-hp]
+  - text: 醫師會問最近吃過哪些藥，特別是止痛藥和阿斯匹靈，也會問以前有沒有潰瘍或家族史。
+    src: [pu-dx]
+numbers:
+  - label: 台灣一年因消化性潰瘍就醫的人數
+    value: 約 129 萬人
+    asOf: "2025"
+    src: nhi-stat
+    basis: official
+    note: 健保診斷碼 K25–K28，門診、急診和住院合計，不等於確診人數
+  - label: 台灣一年因消化性潰瘍住院的人數
+    value: 63,531 人
+    asOf: "2025"
+    src: nhi-stat
+    basis: official
+    note: 包含住院期間同時有這個診斷的人；男性 37,446 人，女性 26,085 人
+  - label: 台灣一年死於胃及十二指腸潰瘍的人數
+    value: 520 人
+    asOf: "2025"
+    src: death
+    basis: official
+    note: 其中 410 人在 65 歲以上
+  - label: 台灣十二指腸潰瘍出血的住院率
+    value: 每 10 萬人從 108.0 人降到 40.1 人
+    asOf: "2006"
+    src: pud-1997
+    basis: study
+    note: 1997 年到 2006 年的變化；同一時期，除菌治療和強效胃酸抑制藥（PPI）的使用都大增
+care:
+  - when: 有潰瘍，沒有出血
+    text: 用抑制胃酸的藥讓傷口癒合，同時找原因。沒有處理原因，潰瘍容易復發。潰瘍久久不好時，會再做胃鏡並取樣。
+    src: [pu-tx]
+  - when: 驗到幽門螺旋桿菌
+    text: 加上兩種以上抗生素清除細菌，結束後要再檢查一次，確認細菌真的不見了。清除細菌能幫助潰瘍癒合，並減少復發。
+    src: [pu-tx, taipei2]
+  - when: 由止痛藥或阿斯匹靈引起
+    text: 醫師會評估能不能停用、減量，或換成比較不傷胃的止痛藥。必須繼續吃的人，會加上抑制胃酸的藥保護胃。
+    src: [pu-tx]
+  - when: 潰瘍出血
+    text: 要住院。先穩定血壓，再做內視鏡止血。歐洲 2026 年指引不建議搶在 12 小時內做內視鏡，除非輸液後血壓仍然不穩。內視鏡止不住血時，考慮用血管栓塞；栓塞失敗或當地做不到，才開刀。
+    src: [esge, pu-tx]
+  - when: 穿孔或阻塞
+    text: 要在醫院處理。醫師會依情況做內視鏡或手術。
+    src: [pu-tx, pu-facts]
+treatments:
+  - kind: drug
+    title: 氫離子幫浦阻斷劑（PPI）
+    text: 大幅減少胃酸，讓傷口有機會長好。必須長期吃止痛藥的人，也用它預防潰瘍。
+    src: [pu-tx]
+  - kind: drug
+    title: 鉀離子競爭型阻斷劑（P-CAB）
+    text: 較新的抑制胃酸藥，代表藥物是 vonoprazan。日本 2026 年指引把它列為消化性潰瘍，以及阿斯匹靈、止痛藥引起潰瘍的第一線用藥。台灣也核准用於胃潰瘍和十二指腸潰瘍。
+    src: [jsge, tfda]
+  - kind: drug
+    title: 除菌治療
+    text: 兩種以上抗生素，加上抑制胃酸的藥，有時再加鉍劑。它處理的是病因，只用在驗到幽門螺旋桿菌的人。
+    src: [pu-tx]
+  - kind: device
+    title: 內視鏡止血
+    text: 透過胃鏡用金屬夾夾住血管、加熱凝固或注射藥物。較新的是外掛式止血夾（OTSC）。整合 6 項隨機試驗、621 名上消化道出血病人（不含靜脈曲張出血）的分析發現，和標準止血法相比，它讓 30 天內再出血減少，但死亡率沒有差別。這類器械在台灣有許可證。
+    src: [esge, otsc, tfda-dev]
+  - kind: surgery
+    title: 手術
+    text: 現在很少人需要為潰瘍開刀，主要用在穿孔、止不住的出血，或一直不癒合的潰瘍。
+    src: [pu-tx, esge]
+taiwan:
+  - text: 健保給付活動性或正在癒合的潰瘍用藥，但原則上要有胃鏡或上消化道攝影的報告，而且有使用期限。曾經證實有潰瘍、又必須吃消炎止痛藥的人，在吃藥期間也可以使用。
+    src: [nhi-acid]
+  - text: 經吹氣、糞便抗原或胃鏡切片確診感染幽門螺旋桿菌的人，健保給付第一次除菌治療。2026 年起，45 到 74 歲民眾還有終身一次的公費糞便抗原檢測。
+    src: [nhi-acid, mohw-hp]
+research:
+  - title: 先除菌，能不能減少阿斯匹靈造成的出血
+    stage: phase3
+    text: 英國 HEAT 試驗讓 5,352 名長期吃阿斯匹靈、感染幽門螺旋桿菌的 60 歲以上民眾，隨機接受除菌或安慰劑。前兩年半，因潰瘍出血而住院或死亡的事件，除菌組 6 起，安慰劑組 17 起，之後差別就消失了。最常見的副作用是味覺改變。2025 年的完整報告認為，對這群人全面篩檢不符合成本效益。
+    src: [heat, heat-hta]
+  - title: 新型胃酸藥預防止痛藥潰瘍
+    stage: phase3
+    text: 392 名要長期吃消炎止痛藥的人，隨機使用 tegoprazan 或 lansoprazole，比較 24 週內長潰瘍的比例。2026 年發表的結果是，tegoprazan 預防潰瘍的效果不比 lansoprazole 差，不良反應也相近；不過主要分析只納入照計畫完成的 269 人。台灣未核准 tegoprazan。
+    src: [tego-nsaid, tfda]
+  - title: 外掛式止血夾成為第一線選項
+    stage: new
+    text: 潰瘍止血後，最怕又開始流血。歐洲 2026 年的指引把外掛式止血夾列為高風險出血的第一線替代選項，理由是再出血的風險比標準做法低。不過目前的隨機試驗還看不出它能減少死亡或縮短住院。
+    src: [esge, otsc]
+trials:
+  cond: '"peptic ulcer" OR "gastric ulcer" OR "duodenal ulcer"'
+companies: [takeda]
+related: [helicobacter-pylori, gerd, functional-dyspepsia, gastric-cancer, iron-deficiency-anemia]
+glossary: [side-effect, placebo, randomization, non-inferiority, phase-3, tfda, nhi-taiwan]
+sources:
+  - key: pu-causes
+    title: "Symptoms & Causes of Peptic Ulcers"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/symptoms-causes"
+    type: government
+    lang: en
+    published: "2022-09"
+    accessed: "2026-12-25"
+  - key: pu-facts
+    title: "Definition & Facts for Peptic Ulcers"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/definition-facts"
+    type: government
+    lang: en
+    published: "2022-09"
+    accessed: "2026-12-25"
+  - key: mlp-hp
+    title: "Helicobacter Pylori Infections"
+    publisher: "美國國家醫學圖書館 MedlinePlus"
+    url: "https://medlineplus.gov/helicobacterpyloriinfections.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: pud-season
+    title: "Seasonal variations in peptic ulcer disease incidence in Taiwan: a real-world database analysis"
+    publisher: "BMJ Open Gastroenterology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39581693/"
+    type: paper
+    lang: en
+    published: "2024-11-24"
+    accessed: "2026-12-25"
+  - key: jsge
+    title: "Evidence-based clinical practice guidelines for peptic ulcer disease 2026（日本消化器病學會）"
+    publisher: "Journal of Gastroenterology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42635735/"
+    type: paper
+    lang: en
+    published: "2026-10"
+    accessed: "2026-12-25"
+  - key: hp-paf
+    title: "The Disease Burden of Helicobacter pylori Beyond Gastric Cancer"
+    publisher: "Gastroenterology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41236450/"
+    type: paper
+    lang: en
+    published: "2026-02"
+    accessed: "2026-12-25"
+  - key: pud-gwas
+    title: "GWAS of peptic ulcer disease implicates Helicobacter pylori infection, other gastrointestinal disorders and depression"
+    publisher: "Nature Communications（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33608531/"
+    type: paper
+    lang: en
+    published: "2021-02-19"
+    accessed: "2026-12-25"
+  - key: pu-dx
+    title: "Diagnosis of Peptic Ulcers"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/diagnosis"
+    type: government
+    lang: en
+    published: "2022-09"
+    accessed: "2026-12-25"
+  - key: mohw-hp
+    title: "預防胃癌再升級 115年起全面推動公費「胃幽門螺旋桿菌」檢測"
+    publisher: "衛生福利部（國民健康署）"
+    url: "https://www.mohw.gov.tw/cp-16-85266-1.html"
+    type: government
+    lang: zh-TW
+    published: "2026-01-27"
+    accessed: "2026-12-25"
+  - key: nhi-stat
+    title: "114 年度全民健康保險醫療統計年報（門、住診合計就診統計）"
+    publisher: "衛生福利部統計處"
+    url: "https://dep.mohw.gov.tw/DOS/lp-5103-113.html"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+    note: "就診人數由健保申報的診斷碼計算，同一人有多個診斷碼會分別計入，不是確診人數"
+  - key: death
+    title: "114 年死因統計年報"
+    publisher: "衛生福利部統計處"
+    url: "https://dep.mohw.gov.tw/DOS/lp-5069-113.html"
+    type: dataset
+    lang: zh-TW
+    published: "2026-08-31"
+    accessed: "2026-12-25"
+  - key: pud-1997
+    title: "Reduced hospitalization for peptic ulcer disease associated with H pylori eradication and proton pump inhibitor use（台灣全國世代研究）"
+    publisher: "Clinical Gastroenterology and Hepatology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/19264578/"
+    type: paper
+    lang: en
+    published: "2009-04"
+    accessed: "2026-12-25"
+  - key: pu-tx
+    title: "Treatment for Peptic Ulcers"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/treatment"
+    type: government
+    lang: en
+    published: "2022-09"
+    accessed: "2026-12-25"
+  - key: taipei2
+    title: "Screening and eradication of Helicobacter pylori for gastric cancer prevention: Taipei Global Consensus II"
+    publisher: "Gut（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40912906/"
+    type: paper
+    lang: en
+    published: "2025-10-08"
+    accessed: "2026-12-25"
+  - key: esge
+    title: "Endoscopic diagnosis and management of peptic ulcer bleeding: ESGE Guideline, Update 2026"
+    publisher: "Endoscopy（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42127996/"
+    type: paper
+    lang: en
+    published: "2026-08"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: otsc
+    title: "Over-the-scope clips for nonvariceal upper gastrointestinal bleeding: a systematic review and meta-analysis of randomized studies"
+    publisher: "Postgraduate Medical Journal（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39500365/"
+    type: paper
+    lang: en
+    published: "2025-03-16"
+    accessed: "2026-12-25"
+  - key: tfda-dev
+    title: "醫療器材許可證資料集"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.fda.gov.tw/data/opendata/export/68/csv"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: nhi-acid
+    title: "藥品給付規定 7.1 消化性潰瘍用藥"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/7.1"
+    type: law
+    lang: zh-TW
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: heat
+    title: "Helicobacter pylori eradication for primary prevention of peptic ulcer bleeding in older patients prescribed aspirin in primary care (HEAT)"
+    publisher: "The Lancet（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36335970/"
+    type: paper
+    lang: en
+    published: "2022-11-05"
+    accessed: "2026-12-25"
+  - key: heat-hta
+    title: "Eradication of Helicobacter pylori for prevention of aspirin-associated peptic ulcer bleeding in adults over 65 years: the HEAT RCT"
+    publisher: "Health Technology Assessment（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40844182/"
+    type: paper
+    lang: en
+    published: "2025-08"
+    accessed: "2026-12-25"
+  - key: tego-nsaid
+    title: "Tegoprazan for the Prevention of Peptic Ulcer in Patients on Long-Term NSAIDs: A Phase III Study"
+    publisher: "Gut and Liver（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42325011/"
+    type: paper
+    lang: en
+    published: "2026-07-15"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-4
+  checkedBy: disease-checker-j
+  checkedOn: "2026-12-25"
+  notes: "逐句比對衛教頁、指引摘要、死因與健保統計、醫材許可證；刪掉穿孔「常需要手術」等來源沒有的說法，補上試驗實際分析人數"

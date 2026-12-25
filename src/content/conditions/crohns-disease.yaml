@@ -1,0 +1,424 @@
+kind: disease
+nameZh: 克隆氏症
+nameEn: Crohn's disease
+aliases: [克隆氏病, 克羅恩氏症, 局部性腸炎, CD]
+group: digestive
+depth: full
+codes:
+  icd10: [K50]
+spot: m-torso-small-intestine
+picture: intestines
+oneLiner: 免疫系統失調引起的慢性腸炎，從嘴巴到肛門都可能發炎
+summary: 克隆氏症是一種慢性腸道發炎，最常發生在小腸末端和大腸開頭，但整條消化道都可能受影響。發炎會深入腸壁，久了可能讓腸子變窄、穿孔，或長出不正常的通道（廔管）。病情時好時壞，目前無法治癒，目標是長期控制發炎。台灣的病人比歐美少，但一直在增加。近年的研究發現，診斷後及早使用生物製劑，可以減少日後開刀。
+mechanism:
+  text: 免疫系統對平常住在腸道裡的細菌反應過度，讓腸壁持續發炎、變厚，內層出現潰瘍。發炎可能一段一段出現，中間夾著正常的腸子。潰瘍穿過腸壁，會和旁邊的腸子、膀胱或皮膚接通，形成廔管；反覆發炎留下的疤痕則會讓腸道變窄，造成阻塞。
+  src: [cd-causes, mlg-cd, tsibd, cd-facts]
+types:
+  - name: 小腸末端與大腸
+    nameEn: Ileocolic disease
+    text: 最常見的位置是小腸末端（迴腸）和大腸的開頭，所以大腸鏡檢查會一併伸進迴腸查看。
+    src: [cd-facts, tsibd]
+  - name: 狹窄型
+    nameEn: Stricturing
+    text: 腸壁腫脹或結疤，讓通道變窄，嚴重時食物過不去。目前的藥主要對付發炎，還沒有藥能逆轉已經形成的疤痕。
+    src: [mlg-cd, tsibd, cd-fibrosis]
+  - name: 穿透型
+    nameEn: Penetrating
+    text: 潰瘍穿過腸壁，形成廔管或膿瘍。廔管可能感染，有時需要引流或手術。
+    src: [cd-facts, cd-tx]
+  - name: 肛門周圍病變
+    nameEn: Perianal disease
+    text: 肛門旁邊出現廔管、膿瘍或肛裂。台灣的共識把手術和 TNF 抑制劑都列為肛門廔管的治療選項，也可以合用。
+    src: [cd-facts, tsibd]
+causes:
+  - text: 確切原因不明，目前認為是基因、免疫反應、腸道細菌和環境一起造成。研究也看到病人和健康人的腸道菌相不同，兩者的關係還在研究。
+    src: [cd-causes]
+  - text: 父母或手足有發炎性腸道疾病的人，風險較高。約 15% 的病人，父母、手足或子女也有人得病，但它不照固定的遺傳規則傳下去。
+    src: [mlg-cd, cd-facts]
+  - text: 吸菸會讓得病的機會增加約一倍，也可能讓手術後更容易復發。
+    src: [cd-causes, tsibd]
+  - text: 東亞病人的基因背景和歐美不同：NOD2 變異出現的頻率、TNFSF15 影響的大小，在兩群人之間都有差別。
+    src: [ibd-gwas]
+signs:
+  - text: 常見表現是腹瀉、肚子絞痛和體重下降，也可能疲倦、發燒、噁心、沒有胃口或貧血。
+    src: [cd-causes]
+  - text: 有些人的關節、皮膚或眼睛也會發炎。兒童可能長得慢、青春期來得晚。
+    src: [cd-causes, cd-facts]
+  - text: 病情會反覆：發作期之間，可能好幾週到好幾年沒有症狀。治療時不能只看症狀，也要追蹤腸道發炎有沒有真的消退。
+    src: [cd-facts, tsibd]
+detection:
+  - text: 沒有單一檢查能確診。醫師會把症狀、大腸鏡、影像和切片放在一起判斷。大腸鏡要伸進小腸末端，並在發炎和正常的地方都取樣。
+    src: [tsibd, cd-dx]
+  - text: 小腸不容易用內視鏡看到，會加做磁振造影或電腦斷層，必要時吞一顆裝有鏡頭的膠囊。
+    src: [tsibd, cd-dx]
+  - text: 台灣的共識特別提醒，要先排除腸結核。兩者看起來很像，治療方向卻不同：克隆氏症用的藥會壓低免疫力，可能讓結核惡化。用生物製劑前，也要檢查潛伏結核和 B 型肝炎。
+    src: [tsibd]
+  - text: 糞便裡的鈣衛蛋白是發炎的指標，可以幫忙分辨克隆氏症和大腸激躁症，也用來追蹤治療效果。
+    src: [tsibd]
+numbers:
+  - label: 台灣克隆氏症發生率
+    value: 每 10 萬人 0.81 人
+    asOf: "2020"
+    src: ibd-tw
+    basis: study
+    note: 以新領重大傷病證明的人計算，2016 年是 0.65 人；沒有申請證明的病人沒有算進去
+  - label: 台灣病人登記時的年齡中位數
+    value: 37 歲
+    asOf: "2020"
+    src: ibd-tw
+    basis: study
+    note: 2016 到 2020 年新登記的 880 人，男性是女性的 1.83 倍
+  - label: 台灣一年因克隆氏症或潰瘍性結腸炎就醫的人數
+    value: 約 3.1 萬人
+    asOf: "2025"
+    src: nhi-stat
+    basis: official
+    note: 健保診斷碼 K50–K51，兩種病合計，不等於確診人數
+  - label: 確診後 10 年內需要手術的比例
+    value: 30% 到 55%
+    asOf: "2024"
+    src: cd-tx
+    basis: estimate
+    note: 美國的資料，引用自 2018 年的指引
+care:
+  - when: 輕度
+    text: 可以先用 5-胺基水楊酸，或短期使用類固醇，也有以飲食治療搭配營養配方的做法。效果不夠時，台灣的共識建議升級治療。
+    src: [tsibd]
+  - when: 中度到重度，剛診斷
+    text: 過去習慣從弱的藥開始，無效再升級。386 人的英國 PROFILE 試驗（醫師和病人都知道分組）改變了想法：一開始就用 infliximab 加免疫調節劑，一年內持續緩解、不靠類固醇也不必開刀的比例是 79%，逐步升級組是 15%，嚴重不良事件也較少。台灣健保目前仍要求先試過傳統藥物。
+    src: [profile, nhi-crohn]
+  - when: 維持期
+    text: 症狀消失後多半要繼續用藥，避免復發。類固醇只能短期使用，不能拿來長期維持。治療目標不只是沒有症狀，還包括腸黏膜癒合。
+    src: [tsibd, cd-tx]
+  - when: 狹窄、膿瘍或廔管
+    text: 狹窄可以用內視鏡撐開或手術切除；膿瘍要用抗生素並引流；肛門廔管可以手術、用生物製劑，兩者合用的效果可能比較好。手術能處理併發症，但不能治癒疾病。
+    src: [tsibd, cd-tx]
+  - when: 兒童
+    text: 輕度到中度的兒童，首選是有一段時間只喝特殊營養配方；另一種做法是特定飲食加上部分營養配方，比較容易持續。兒童要避免長期使用類固醇，並追蹤生長曲線。
+    src: [tsibd]
+treatments:
+  - kind: drug
+    title: 類固醇與免疫調節劑
+    text: 類固醇用來壓下急性發炎，但長期用會造成骨質流失等問題。azathioprine、methotrexate 等免疫調節劑用來維持緩解。azathioprine 可能讓白血球過低，和 NUDT15 基因有關，也會增加淋巴瘤和皮膚癌的風險。
+    src: [tsibd, cd-facts, nudt15]
+  - kind: immuno
+    title: TNF 抑制劑
+    text: 抗體抓住發炎訊號 TNF。infliximab 和 adalimumab 屬於這一類，對肛門廔管也有幫助。主要風險是嚴重感染，包括結核病，所以用藥前要先檢查。
+    drugs: [infliximab, adalimumab]
+    src: [tsibd, label-ifx]
+  - kind: immuno
+    title: 擋住 IL-23 的抗體
+    text: IL-23 是讓發炎持續的訊號。520 人的 SEQUENCE 試驗中，先前用 TNF 抑制劑無效或無法耐受的病人，第 48 週腸鏡下緩解的比例，risankizumab 是 31.8%，ustekinumab 是 16.2%，不良事件比例相近。台灣已核准 ustekinumab、risankizumab 和 guselkumab。
+    drugs: [ustekinumab, risankizumab, guselkumab]
+    src: [sequence, tfda]
+  - kind: immuno
+    title: 作用集中在腸道的抗體
+    text: vedolizumab 擋住某些白血球進入發炎的腸道。用於中度到重度、對其他藥物反應不好的成人。
+    drugs: [vedolizumab]
+    src: [tfda, vedo-label]
+  - kind: targeted
+    title: 口服 JAK 抑制劑
+    text: upadacitinib 在細胞內關掉發炎訊號，用口服。673 名先用藥有反應的人進入維持期試驗，第 52 週臨床緩解率在兩種劑量是 36.2% 和 51.5%，安慰劑組是 15.2%。帶狀疱疹較多；美國仿單另有嚴重感染、血栓和癌症等加框警語。
+    drugs: [upadacitinib]
+    src: [uendure, label-upa]
+  - kind: surgery
+    title: 手術
+    text: 切除變窄、穿孔或藥物無效的腸段，也用來處理膿瘍和廔管。病變只在小腸末端一小段時，台灣的共識認為手術也可以是一開始的選擇。術後仍可能復發，要持續追蹤。
+    src: [tsibd, cd-tx]
+taiwan:
+  - text: 克隆氏症屬於健保重大傷病。生物製劑要先通過事前審查，條件包括傳統藥物充分治療後仍無法控制，或肛門廔管無法癒合。upadacitinib 限其他生物製劑無效或無法耐受的人。guselkumab 在台灣已核准，但還沒有列入克隆氏症的給付條文。
+    src: [nhi-crohn, tsibd, tfda]
+  - text: 健保給付的生物製劑，一次療程大多約一年，結束後至少隔 3 個月，復發才能再申請；連續兩次停藥後很快復發的人，可以申請持續使用。2026 年 12 月起，指定的兩種生物相似藥（Remsima 靜脈注射劑和 Yuflyma）延長到約兩年，申請前先試傳統藥物的時間也縮短；其他品項不適用。
+    src: [nhi-crohn, tsibd]
+research:
+  - title: 及早用強效藥，能不能改變病程
+    stage: phase3
+    text: PROFILE 試驗 2026 年公布五年追蹤。一開始就用 infliximab 的 193 人，有 6 人開過腹部手術；逐步升級的 193 人有 26 人。嚴重感染和癌症的比例相近。這表示早期用藥的好處，可能在試驗結束後還持續。
+    src: [profile5]
+  - title: 抗 TL1A 抗體
+    stage: phase3
+    text: TL1A 同時推動發炎和纖維化，擋住它可能一舉兩得。二期試驗中，46 人用高劑量 duvakitug，第 14 週有 48% 腸鏡明顯改善，安慰劑組 46 人是 13%；嚴重不良事件沒有增加。duvakitug 和另一個同類抗體 tulisokibart 都在做三期試驗，台灣也有試驗點。
+    src: [duva, tuli-p2, duva-p3, tuli-p3]
+  - title: 同時擋住兩種訊號
+    stage: phase3
+    text: 把 guselkumab 和 golimumab（TNF 抑制劑）做成一劑。公司在 2026 年的研討會公布二期結果：第 48 週，高劑量組有 50.8% 緩解，單用 guselkumab 是 42.5%，單用 golimumab 是 25.4%。換過好幾種藥都無效的人，差距比較明顯。2026 年 5 月開始三期試驗，台灣也參加。
+    src: [duet-hcp, duet-p3]
+  - title: 週期性低熱量飲食
+    stage: phase2
+    text: 97 人的隨機試驗，請輕度到中度病人每月連續 5 天改吃模仿斷食的低熱量餐點，持續 3 個月。69% 的人症狀明顯改善，照常飲食的人是 44%。受試者知道自己在哪一組，人數也不多，還不能取代藥物。
+    src: [fmd]
+  - title: 幹細胞治療肛門廔管沒有成功
+    stage: phase3
+    text: darvadstrocel 是一種幹細胞製劑。第一個三期試驗顯示有效，但 568 人的第二個三期試驗中，第 24 週癒合的比例是 48.8%，安慰劑組是 46.3%，沒有顯著差別。
+    src: [admire2]
+genes:
+  - symbol: NOD2
+    text: 幫免疫系統察覺腸道裡的細菌。變異會影響得病風險，但出現頻率在東亞和歐洲族群差很多。
+    src: [mlg-cd, ibd-gwas]
+  - symbol: TNFSF15
+    text: 做出 TL1A 蛋白，也就是新一代抗體的靶點。台灣的研究也發現它和克隆氏症有關。
+    src: [hgnc-tnfsf15, tnfsf15-tw]
+  - symbol: IL23R
+    text: IL-23 的受體，和腸道發炎有關。擋住 IL-23 的藥就是從這條路線下手。
+    src: [mlg-cd]
+  - symbol: ATG16L1
+    text: 參與細胞清除細菌的過程（自噬）。變異可能讓腸道免疫反應失常。
+    src: [mlg-cd]
+  - symbol: NUDT15
+    text: 分解 azathioprine 類藥物。台灣 73 名兒童期發病的發炎性腸道疾病病人中，約五分之一帶有代謝較慢的型別，用藥後白血球過低的風險較高。
+    src: [nudt15]
+trials:
+  cond: '"Crohn disease"'
+companies: [abbvie, johnson-johnson, takeda, celltrion, sanofi, teva, merck-msd]
+related: [ulcerative-colitis, irritable-bowel-syndrome, anal-fissure-fistula, intestinal-obstruction, colorectal-cancer, small-intestine-cancer, tuberculosis]
+glossary: [biologic, biosimilar, monoclonal-antibody, immune-system, inflammation, placebo, boxed-warning, nhi-taiwan]
+sources:
+  - key: cd-causes
+    title: "Symptoms & Causes of Crohn’s Disease"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/crohns-disease/symptoms-causes"
+    type: government
+    lang: en
+    published: "2024-07"
+    accessed: "2026-12-25"
+  - key: mlg-cd
+    title: "Crohn's disease"
+    publisher: "美國國家醫學圖書館 MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/condition/crohns-disease/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: tsibd
+    title: "Management of Crohn's disease in Taiwan: consensus guideline of the Taiwan Society of Inflammatory Bowel Disease updated in 2023"
+    publisher: "Intestinal Research（PMC 全文）"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11309825/"
+    type: paper
+    lang: en
+    published: "2024-07"
+    accessed: "2026-12-25"
+  - key: cd-facts
+    title: "Definition & Facts for Crohn’s Disease"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/crohns-disease/definition-facts"
+    type: government
+    lang: en
+    published: "2024-07"
+    accessed: "2026-12-25"
+  - key: cd-fibrosis
+    title: "Anti-fibrotic therapy in Crohn's disease: hype or reality?"
+    publisher: "Expert Review of Gastroenterology & Hepatology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42364152/"
+    type: paper
+    lang: en
+    published: "2026-07"
+    accessed: "2026-12-25"
+  - key: cd-tx
+    title: "Treatment for Crohn’s Disease"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/crohns-disease/treatment"
+    type: government
+    lang: en
+    published: "2024-07"
+    accessed: "2026-12-25"
+  - key: ibd-gwas
+    title: "Genetic architecture of the inflammatory bowel diseases across East Asian and European ancestries"
+    publisher: "Nature Genetics（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37156999/"
+    type: paper
+    lang: en
+    published: "2023-05"
+    accessed: "2026-12-25"
+  - key: cd-dx
+    title: "Diagnosis of Crohn’s Disease"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/crohns-disease/diagnosis"
+    type: government
+    lang: en
+    published: "2024-07"
+    accessed: "2026-12-25"
+  - key: ibd-tw
+    title: "Temporal Trends of Inflammatory Bowel Diseases in Taiwan from 2016 to 2020: A Population-Based Study"
+    publisher: "Digestive Diseases and Sciences（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38949750/"
+    type: paper
+    lang: en
+    published: "2024-09"
+    accessed: "2026-12-25"
+  - key: nhi-stat
+    title: "114 年度全民健康保險醫療統計年報（門、住診合計就診統計）"
+    publisher: "衛生福利部統計處"
+    url: "https://dep.mohw.gov.tw/DOS/lp-5103-113.html"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+    note: "就診人數由健保申報的診斷碼計算，同一人有多個診斷碼會分別計入，不是確診人數"
+  - key: profile
+    title: "Top-down versus accelerated step-up treatment strategies for patients with newly diagnosed Crohn's disease (PROFILE)"
+    publisher: "The Lancet Gastroenterology & Hepatology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38402895/"
+    type: paper
+    lang: en
+    published: "2024-05"
+    accessed: "2026-12-25"
+  - key: nhi-crohn
+    title: "藥品給付規定 8.2.4.7 克隆氏症生物製劑（115/12/1 修訂）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/8.2.4.7"
+    type: law
+    lang: zh-TW
+    published: "2026-12-01"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: nudt15
+    title: "The prevalence and impacts of NUDT15 variants in pediatric-onset inflammatory bowel disease patients in Taiwan"
+    publisher: "Pediatrics and Neonatology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42907239/"
+    type: paper
+    lang: en
+    published: "2026-10-08"
+    accessed: "2026-12-25"
+  - key: label-ifx
+    title: "openFDA：Remicade 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22REMICADE%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2025-06-03"
+    accessed: "2026-12-25"
+  - key: sequence
+    title: "Risankizumab versus Ustekinumab for Moderate-to-Severe Crohn's Disease（SEQUENCE）"
+    publisher: "The New England Journal of Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39018531/"
+    type: paper
+    lang: en
+    published: "2024-07-18"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: vedo-label
+    title: "openFDA：Entyvio 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ENTYVIO%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-04-29"
+    accessed: "2026-12-25"
+  - key: uendure
+    title: "Upadacitinib Maintenance Therapy in Crohn's Disease: Final Results From U-ENDURE"
+    publisher: "Clinical Gastroenterology and Hepatology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40738276/"
+    type: paper
+    lang: en
+    published: "2026-03"
+    accessed: "2026-12-25"
+  - key: label-upa
+    title: "openFDA：Rinvoq 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22RINVOQ%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-11-19"
+    accessed: "2026-12-25"
+  - key: profile5
+    title: "Long-term outcomes of top-down therapy versus a conventional step-up strategy in adults newly diagnosed with Crohn's disease: 5-year follow-up of the PROFILE trial"
+    publisher: "The Lancet Gastroenterology & Hepatology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42721994/"
+    type: paper
+    lang: en
+    published: "2026-11"
+    accessed: "2026-12-25"
+  - key: duva
+    title: "Efficacy and safety of duvakitug in patients with Crohn's disease (RELIEVE UCCD): a phase 2b trial"
+    publisher: "The Lancet Gastroenterology & Hepatology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42462749/"
+    type: paper
+    lang: en
+    published: "2026-09"
+    accessed: "2026-12-25"
+  - key: tuli-p2
+    title: "Safety and efficacy of the anti-TL1A monoclonal antibody tulisokibart for Crohn's disease: a phase 2a induction trial"
+    publisher: "The Lancet Gastroenterology & Hepatology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40456235/"
+    type: paper
+    lang: en
+    published: "2025-08"
+    accessed: "2026-12-25"
+  - key: duva-p3
+    title: "An Induction Study of Duvakitug in Crohn's Disease（NCT07184931）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07184931"
+    type: registry
+    lang: en
+    published: "2026-12-22"
+    accessed: "2026-12-25"
+  - key: tuli-p3
+    title: "A Study of Tulisokibart (MK-7240) in Crohn's Disease（NCT06430801）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06430801"
+    type: registry
+    lang: en
+    published: "2026-12-22"
+    accessed: "2026-12-25"
+  - key: duet-hcp
+    title: "JNJ-4804 Phase 2b Data Show Higher Week-48 Remission in Refractory UC, Crohn Disease"
+    publisher: "HCPLive"
+    url: "https://www.hcplive.com/view/jnj-4804-phase-2b-data-show-higher-week-48-remission-in-refractory-uc-crohn-disease"
+    type: news
+    lang: en
+    published: "2026-05-05"
+    accessed: "2026-12-25"
+    note: "內容整理自嬌生公布的資料，尚未見於經審查的期刊"
+  - key: duet-p3
+    title: "DUET ENCORE-CD（NCT07577843）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07577843"
+    type: registry
+    lang: en
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+  - key: fmd
+    title: "A fasting-mimicking diet in patients with mild-to-moderate Crohn's disease: a randomized controlled trial"
+    publisher: "Nature Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41530382/"
+    type: paper
+    lang: en
+    published: "2026-03"
+    accessed: "2026-12-25"
+  - key: admire2
+    title: "Darvadstrocel in Patients With Crohn's Disease With Complex Perianal Fistulas: The ADMIRE CD II Phase 3 Randomized Trial"
+    publisher: "Gastroenterology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41790076/"
+    type: paper
+    lang: en
+    published: "2026-06"
+    accessed: "2026-12-25"
+  - key: hgnc-tnfsf15
+    title: "HGNC：TNFSF15（別名 TL1A）"
+    publisher: "HUGO 基因命名委員會（HGNC）"
+    url: "https://rest.genenames.org/fetch/symbol/TNFSF15"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+  - key: tnfsf15-tw
+    title: "Combining TNFSF15 and ASCA IgA can be used as a predictor for the stenosis/perforating phenotype of Crohn's disease（台灣）"
+    publisher: "Journal of Gastroenterology and Hepatology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/24783249/"
+    type: paper
+    lang: en
+    published: "2014-04"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-4
+  checkedBy: disease-checker-j
+  checkedOn: "2026-12-25"
+  notes: "逐句比對台灣共識、試驗摘要、健保條文、許可證與試驗登錄；改正健保療程與停藥規則，補上試驗病人條件"

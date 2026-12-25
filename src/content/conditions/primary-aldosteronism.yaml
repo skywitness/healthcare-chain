@@ -1,0 +1,176 @@
+kind: disease
+nameZh: 原發性醛固酮症
+nameEn: Primary aldosteronism
+aliases: [原發性高醛固酮症, 原發性皮質醛酮症, Conn 氏症候群]
+group: metabolic-hormone
+depth: short
+codes:
+  icd10: [E26.0]
+  orpha: []
+spot: m-torso-adrenals
+picture: adrenals
+oneLiner: 腎上腺做太多留鹽的荷爾蒙，造成高血壓，是找得到原因、能治療的一種
+summary: 醛固酮叫腎臟留住鹽和水，太多時血壓就會升高，血鉀可能過低。一般估計高血壓病人裡有 5–15% 屬於這一種，但很少被檢查出來：台灣 780 萬名高血壓病人中，22 年間只有 4.4% 驗過。單側腎上腺出問題可以手術，兩側都有問題則多半用藥擋住醛固酮。
+mechanism:
+  text: 醛固酮由腎上腺製造，生病時，腎上腺不管身體需不需要都一直分泌。鹽和水留在體內，血壓上升，血鉀也可能變低。時間久了，心臟、大腦、腎臟和眼睛都可能受損。
+  src: [mlp-pa, pa-guide, gene-kcnj5]
+types:
+  - name: 單側腺瘤
+    nameEn: Aldosterone-producing adenoma
+    text: 一側腎上腺長出良性腫瘤，自己製造醛固酮，有機會靠手術解決。
+    src: [mlp-pa, pa-tw-who]
+  - name: 兩側增生
+    nameEn: Bilateral adrenal hyperplasia
+    text: 兩邊腎上腺都分泌過多，通常用藥物治療。
+    src: [pa-tw-who, pa-guide]
+causes:
+  - text: 腺瘤多半是腎上腺細胞在成長過程中累積基因變化造成的，不會遺傳。少數家族性的類型會遺傳。
+    src: [gene-kcnj5, mg-fh]
+signs:
+  - text: 主要表現就是高血壓。血鉀過低時，可能疲倦、頭痛、肌肉無力或發麻。
+    src: [mlp-pa]
+detection:
+  - text: 抽血同時驗醛固酮和腎素，看兩者的比值。2025 年美國內分泌學會指引建議所有高血壓病人都驗；台灣醫師 2024 年發表的建議則先聚焦在藥物難控制、血鉀低、40 歲以前發病和有家族史的人。
+    src: [pa-guide, pa-tw-who]
+  - text: 要考慮手術的人，會再做電腦斷層和腎上腺靜脈取血，確認是哪一側。只看影像可能切錯邊。
+    src: [pa-guide, mlp-pa]
+numbers:
+  - label: 台灣高血壓病人的年度篩檢率
+    value: 0.75%
+    asOf: '2022'
+    src: pa-tw-screen
+    note: 2001 年是 0.26%。就算是藥物難控制的高血壓，也只有 1.0% 的人驗過；驗過的人裡約 6.7–8.0% 確診
+    basis: study
+care:
+  - when: 單側、願意手術
+    text: 切除有問題的腎上腺，血壓可能恢復正常。有些人仍要吃降血壓藥，但種類或用量常常可以減少。
+    src: [mlp-pa, pa-guide]
+  - when: 兩側或不適合手術
+    text: 長期用擋住醛固酮受體的藥，並減少鹽分。
+    src: [mlp-pa, pa-guide]
+treatments:
+  - kind: surgery
+    title: 腎上腺切除
+    text: 台灣健保資料追蹤 2,699 名病人，接受手術的人日後死亡和末期腎臟病的風險比一般高血壓病人低；用藥的人則沒有看到同樣的差別。這是觀察性研究，不是隨機試驗。
+    src: [pa-tw-adx]
+  - kind: drug
+    title: 醛固酮受體阻斷劑
+    text: spironolactone 占住醛固酮的受體，台灣有核准用於這個病。長期使用可能讓男性乳房變大或影響性功能。
+    src: [mlp-pa, tfda]
+research:
+  - title: 直接減少製造醛固酮的 baxdrostat
+    stage: phase3
+    text: 擋住合成醛固酮的酵素，而不是只擋受體。先前 15 人的二期試驗沒有對照組，12 週時收縮壓平均降 24.9 mmHg。三期試驗 BaxPA 已收滿 246 人，和安慰劑比較，台灣也有試驗點，預計 2027 年 7 月得到主要結果。美國 2026 年 5 月先核准它用於控制不佳的高血壓，還不包括這個病；台灣未核准。
+    src: [spark, baxpa, baxfendy-label, tfda]
+  - title: 找出沒被發現的病人
+    stage: new
+    text: 2025 年美國內分泌學會的指引改為建議所有高血壓病人都驗，流程也比較簡單。但台灣全國研究顯示，2022 年的篩檢率仍不到 1%，連高風險的人也很少驗。
+    src: [pa-tw-screen, pa-guide]
+genes:
+  - symbol: KCNJ5
+    text: 腎上腺細胞的鉀離子通道。約四成的醛固酮腺瘤帶有它的變化，讓細胞一直分泌。
+    src: [gene-kcnj5]
+  - symbol: CYP11B2
+    text: 製造醛固酮的酵素。和鄰近的 CYP11B1 錯接在一起時，會造成第一型家族性醛固酮症。
+    src: [mg-fh]
+trials:
+  cond: primary aldosteronism
+companies: [astrazeneca]
+related: [hypertension, cushings-syndrome, adrenocortical-carcinoma, chronic-kidney-disease, atrial-fibrillation]
+glossary: [hormone, enzyme, receptor, phase-3, placebo]
+sources:
+  - key: mlp-pa
+    title: "Primary and secondary hyperaldosteronism"
+    publisher: "MedlinePlus（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/ency/article/000330.htm
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: pa-guide
+    title: "Primary Aldosteronism: An Endocrine Society Clinical Practice Guideline"
+    publisher: "Journal of Clinical Endocrinology & Metabolism"
+    url: https://pubmed.ncbi.nlm.nih.gov/40658480/
+    type: paper
+    lang: en
+    published: '2025'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: gene-kcnj5
+    title: "KCNJ5 gene"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/gene/kcnj5/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: pa-tw-who
+    title: "Who needs to be screened for primary aldosteronism?"
+    publisher: "Journal of the Formosan Medical Association"
+    url: https://pubmed.ncbi.nlm.nih.gov/37633770/
+    type: paper
+    lang: en
+    published: '2023-08-24'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: mg-fh
+    title: "Familial hyperaldosteronism"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/condition/familial-hyperaldosteronism/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: pa-tw-screen
+    title: "Screening and diagnosis trends for primary aldosteronism: a longitudinal nationwide study of 7.8 million people"
+    publisher: "European Journal of Endocrinology"
+    url: https://pubmed.ncbi.nlm.nih.gov/42504928/
+    type: paper
+    lang: en
+    published: '2026-08-03'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: pa-tw-adx
+    title: "Adrenalectomy Improves the Long-Term Risk of End-Stage Renal Disease and Mortality of Primary Aldosteronism"
+    publisher: "Journal of the Endocrine Society"
+    url: https://pubmed.ncbi.nlm.nih.gov/31086833/
+    type: paper
+    lang: en
+    published: '2019-03-25'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+  - key: spark
+    title: "A Study of CIN-107 in Adults With Primary Aldosteronism（NCT04605549）"
+    publisher: "ClinicalTrials.gov"
+    url: https://clinicaltrials.gov/study/NCT04605549
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: baxpa
+    title: "BaxPA：baxdrostat 用於原發性醛固酮症（NCT07007793）"
+    publisher: "ClinicalTrials.gov"
+    url: https://clinicaltrials.gov/study/NCT07007793
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: baxfendy-label
+    title: "openFDA：Baxfendy 美國仿單"
+    publisher: "美國食品藥物管理局（FDA）（openFDA）"
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22BAXFENDY%22&limit=1
+    type: regulator
+    lang: en
+    published: '2026-08-07'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-6
+  checkedBy: disease-checker-k
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源、試驗登錄與許可證；更正台灣建議的發表年份、指引名稱與併發症寫法
