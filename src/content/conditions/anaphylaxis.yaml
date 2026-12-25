@@ -1,0 +1,153 @@
+kind: disease
+nameZh: 過敏性休克
+nameEn: Anaphylaxis
+aliases: [全身性嚴重過敏反應, 嚴重過敏反應, Anaphylactic shock]
+group: allergy
+depth: short
+codes:
+  icd10: [T78.0, T78.2, T80.5, T88.6]
+spot: m-full-vessels
+oneLiner: "來得很快的嚴重過敏，會喘不過氣、血壓驟降，要立刻撥 119"
+summary: "過敏性休克是會致命的過敏反應，通常在接觸過敏原後幾分鐘內開始，常見原因是食物、藥物和蜂螫。喉嚨或舌頭腫起來、呼吸困難、頭暈或昏倒時，要立刻撥 119。身上有腎上腺素自動注射筆就馬上使用。即使症狀好轉也一定要到急診，因為幾小時後可能再發作。"
+mechanism:
+  text: "身體對過敏原反應過度，皮膚、喉嚨、肺、腸胃和血管可能同時出問題。嚴格來說，血壓突然下降時才叫過敏性休克；這一頁講的是整個嚴重過敏反應，血壓沒有下降也可能致命。"
+  src: [mlp-ana, nhs-ana]
+causes:
+  - text: "常見的有花生、堅果、海鮮、牛奶和蛋等食物，抗生素、消炎止痛藥等藥物，還有蜜蜂、胡蜂、火蟻等蟲螫和乳膠。少數由運動引起，也有人找不到原因。"
+    src: [mlp-ana, nhs-ana]
+  - text: "以前發生過、有氣喘或某些過敏的人，風險比較高。"
+    src: [mlp-ana]
+signs:
+  - text: "喉嚨、嘴唇或舌頭腫，喘或呼吸有雜音，聲音沙啞、吞嚥困難，頭暈、昏倒或意識混亂，嘴唇或皮膚發紫、蒼白。出現這些情形，要立刻撥 119。"
+    src: [nhs-ana]
+  - text: "也可能起疹、發癢、嘔吐或腹瀉。沒有皮膚症狀，仍可能是過敏性休克。"
+    src: [mlp-ana]
+detection:
+  - text: "主要看症狀，以及發作前吃了什麼、用了什麼藥、碰到什麼。發作後儘快抽血可以提供線索；之後由過敏專科醫師用皮膚或血液檢查找原因。"
+    src: [mlp-ana]
+numbers:
+  - label: "台灣的發生率"
+    value: "每年每 10 萬人 8.20 人"
+    asOf: "2013"
+    src: ana-tw
+    basis: study
+    note: "健保資料。2001 年是 4.79 人，平均每年增加約 5%。"
+care:
+  - when: "發作當下"
+    text: "臺北榮總毒物科說明，蜂螫後要儘快拿掉螫針，發生過敏性休克應立即使用腎上腺素。英國國民保健署的步驟是：有自動注射筆就先使用，接著叫救護車（台灣撥 119），說明可能是過敏性休克；再讓病人躺下，腿可以抬高，呼吸困難就墊高肩膀或慢慢坐起來，懷孕的人向左側躺。美國國家醫學圖書館補充，嘔吐時要側躺。不要站起來或走動，覺得好一點也一樣。"
+    src: [vgh-bee, nhs-ana, mlp-ana]
+  - when: "到了醫院"
+    text: "醫師會給腎上腺素、氧氣和點滴。症狀可能幾小時後再出現，所以可能要留在醫院觀察幾個小時。"
+    src: [nhs-ana, mlp-ana]
+  - when: "出院以後"
+    text: "避開已知的過敏原，和家人、學校或公司說好緊急時怎麼做。醫師可能開自動注射筆，並教你和身邊的人怎麼用。"
+    src: [nhs-ana, mlp-ana]
+treatments:
+  - kind: drug
+    title: "腎上腺素"
+    text: "唯一的第一線藥物，越早用越好，不要等著看會不會自己好。台灣有醫療院所用的針劑，也有成人和兒童的自動注射筆；許可證寫明注射筆只供緊急使用，不能取代後續醫療。"
+    src: [mlp-ana, neffy-p3, tfda]
+  - kind: supportive
+    title: "抗組織胺只能止癢"
+    text: "抗組織胺藥可以減輕皮膚症狀，但作用太慢，治不了過敏性休克，不能用來代替腎上腺素。"
+    src: [mlp-ana]
+taiwan:
+  - text: "台灣一家大型醫學中心兩個院區的急診，回顧 2001 到 2020 年 771 名病人，只有 38.1% 接受肌肉注射腎上腺素，65 歲以上更少，是 29.8%。出院時轉介過敏專科的只有 15.3%。"
+    src: [ana-ed]
+research:
+  - title: "不用打針的腎上腺素"
+    stage: practice
+    text: "美國 2024 年 8 月核准鼻噴劑 neffy。三期試驗讓 15 名因食物測試而發作的 6 到 17 歲病人使用，症狀消失的時間中位數是 16 分鐘，有 1 人兩個多小時後再次發作，改打腎上腺素針劑；較常見的副作用是手抖和鼻黏膜發紅。試驗沒有對照組，人數也少。台灣未核准。"
+    src: [fda-neffy, neffy-p3, tfda]
+  - title: "先提高門檻，減少意外"
+    stage: practice
+    text: "omalizumab 定期注射可以減少意外吃到食物時的過敏反應，美國已核准，台灣沒有核准這個用途。用藥的人仍要避開過敏原，它也不能拿來急救；它自己也可能引發過敏性休克。"
+    src: [label-xolair, tfda]
+trials:
+  cond: "Anaphylaxis"
+related: [food-allergy, drug-allergy, urticaria, asthma, allergic-rhinitis]
+glossary: [immune-system, antibody, control-group, boxed-warning]
+plates: [immune-response]
+sources:
+  - key: nhs-ana
+    title: "Anaphylaxis"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/anaphylaxis/"
+    type: government
+    lang: en
+    published: "2023-06-21"
+    accessed: "2026-12-25"
+  - key: mlp-ana
+    title: "Anaphylaxis"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/anaphylaxis.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ana-tw
+    title: "Increasing trends of anaphylaxis-related events: an analysis of anaphylaxis using nationwide data in Taiwan, 2001-2013"
+    publisher: "The World Allergy Organization journal"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30349617/"
+    type: paper
+    lang: en
+    published: "2018-10-10"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ana-ed
+    title: "Physician adherence to anaphylaxis guidelines among different age groups in emergency departments: 20-Year observational study"
+    publisher: "Annals of allergy, asthma & immunology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38151099/"
+    type: paper
+    lang: en
+    published: "2023-12-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名與適應症查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+  - key: neffy-p3
+    title: "Epinephrine Nasal Spray Improves Allergic Symptoms in Patients Undergoing Oral Food Challenge, Phase 3 Trial"
+    publisher: "The journal of allergy and clinical immunology. In practice"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40639499/"
+    type: paper
+    lang: en
+    published: "2025-07-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: fda-neffy
+    title: "openFDA：neffy 核准紀錄（NDA214697）"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:%22NEFFY%22"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: label-xolair
+    title: "openFDA：Xolair 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22XOLAIR%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-11-13"
+    accessed: "2026-12-25"
+  - key: vgh-bee
+    title: "被蜂螫了，怎麼辦？（衛生教育）"
+    publisher: "臺北榮民總醫院臨床毒物與職業醫學部"
+    url: "https://wd.vghtpe.gov.tw/CT/Fpage.action?muid=6&fid=1057"
+    type: government
+    lang: zh-TW
+    published: "2020-03-12"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-24
+  checkedBy: disease-checker-y
+  checkedOn: "2026-12-25"
+  notes: "逐句核對急救步驟，補上臺北榮總毒物科的說明與鼻噴劑副作用，改正留院觀察的說法"

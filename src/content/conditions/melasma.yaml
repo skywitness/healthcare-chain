@@ -1,0 +1,157 @@
+kind: disease
+nameZh: 肝斑
+nameEn: Melasma
+aliases: [黃褐斑, 孕斑]
+group: skin
+depth: short
+codes:
+  icd10: [L81.1]
+spot: m-head-skin
+oneLiner: "臉上左右對稱的褐色斑塊，和肝臟沒有關係"
+summary: "肝斑是皮膚的色素細胞做了太多黑色素，在臉頰、額頭、鼻子和上唇形成左右對稱的褐色斑。它不是癌症，也不會變成皮膚癌。日曬、懷孕、荷爾蒙和體質都會影響。防曬是所有治療的基礎；藥物可以變淡，但停止治療後常會再出現，雷射也可能讓它變得更黑。"
+mechanism:
+  text: "色素細胞製造過多黑色素，堆在表皮、真皮，或兩層都有。陽光中的紫外線和可見光會刺激它繼續製造，所以夏天常比較明顯，冬天會變淡。"
+  src: [dn-mel, bad-mel]
+types:
+  - name: "表皮型"
+    text: "深褐色，邊界清楚，對治療的反應通常較好。"
+    src: [dn-mel]
+  - name: "真皮型與混合型"
+    text: "真皮型偏灰藍、邊界模糊，治療效果較差。兩層都有的混合型最常見，通常只能改善一部分。"
+    src: [dn-mel]
+causes:
+  - text: "女性遠多於男性，多在 20 到 40 歲開始。約六成的人有家人也有肝斑。"
+    src: [dn-mel]
+  - text: "懷孕、避孕藥、荷爾蒙補充治療和日曬都可能引發或加重。少數和甲狀腺疾病有關。"
+    src: [bad-mel, dn-mel]
+signs:
+  - text: "臉頰、額頭、鼻子、上唇或下巴有平的褐色或灰褐色斑，左右兩邊都有，不痛不癢。脖子和前臂等曬得到太陽的地方也可能出現。"
+    src: [bad-mel, dn-mel]
+detection:
+  - text: "醫師看外觀，再用伍氏燈和皮膚鏡看色素的深淺，通常就能判斷。雀斑、曬斑和發炎後留下的色素看起來很像，偶爾需要切片確認。"
+    src: [dn-mel]
+numbers:
+  - label: "全球各地的盛行率"
+    value: "1%–50%"
+    asOf: "2017"
+    src: mel-rev
+    basis: study
+    note: "各研究調查的族群和地區不同，所以差距很大。發表年。"
+care:
+  - when: "所有人"
+    text: "一年四季都要防曬：戴帽子、遮陽、擦防曬乳。懷孕時出現的肝斑，生產後幾個月可能自己變淡，不一定要治療。"
+    src: [dn-mel, bad-mel]
+  - when: "想要變淡"
+    text: "先由醫師開外用藥。效果不夠時，才考慮口服藥或加上其他處置。"
+    src: [mel-delphi, mel-ebr]
+treatments:
+  - kind: drug
+    title: "三合一外用藥膏"
+    text: "含 hydroquinone、維他命 A 酸和類固醇，整理 113 項研究的文獻回顧認為，它和單用 hydroquinone 的證據最充足。副作用多半是刺激、乾燥、發紅，也可能發炎後變黑。台灣有核准用於臉部中重度肝斑短期治療的三合一藥膏，並要配合防曬。要由醫師開立和追蹤，懷孕時應避免。"
+    src: [mel-ebr, bad-mel, tfda]
+  - kind: drug
+    title: "口服 tranexamic acid（傳明酸）"
+    text: "原本是止血藥，台灣核准的口服劑型只用於出血，用於肝斑屬於仿單核准適應症以外的用途。整合 4 項試驗、490 人，在三合一藥膏之外加上它，斑的嚴重度降得較多，復發也較少。它有增加血栓的疑慮，美國仿單寫明，得過血栓或正在用複方荷爾蒙避孕的人不能用，必須由醫師評估。"
+    src: [mel-txa, tfda, label-txa]
+  - kind: device
+    title: "雷射與化學換膚"
+    text: "效果不一，不比外用藥好，副作用的風險卻較高，可能讓斑變黑或留下白斑，要由有經驗的醫師執行。"
+    src: [mel-ebr, bad-mel]
+research:
+  - title: "國際專家的共識"
+    stage: practice
+    text: "2025 年發表的共識由 11 國的 38 位皮膚科醫師討論，台灣也有參與。重點是防曬不可少，三合一藥膏要在醫師監督下使用，另外可以選擇杜鵑花酸、麴酸和口服傳明酸。"
+    src: [mel-delphi]
+  - title: "低能量雷射沒有比較好"
+    stage: clinical
+    text: "2025 年一項隨機試驗，讓病人半邊臉打低能量的銣雅鉻雷射，另外半邊是假治療，兩邊都擦 hydroquinone 和防曬。兩邊變淡的程度差不多，雷射沒有帶來額外的好處。到第 6 個月，病人自己感覺的改善也變少了。"
+    src: [mel-laser]
+trials:
+  cond: "Melasma"
+related: [acne, hyperthyroidism, vitiligo, rosacea]
+glossary: [hormone, side-effect, randomization, tfda]
+sources:
+  - key: dn-mel
+    title: "Melasma"
+    publisher: "DermNet"
+    url: "https://dermnetnz.org/topics/melasma"
+    type: association
+    lang: en
+    accessed: "2026-12-25"
+  - key: bad-mel
+    title: "Melasma（病人衛教）"
+    publisher: "英國皮膚科醫師學會（British Association of Dermatologists）"
+    url: "https://www.skinhealthinfo.org.uk/condition/melasma/"
+    type: association
+    lang: en
+    published: "2024-06"
+    accessed: "2026-12-25"
+  - key: mel-rev
+    title: "Melasma: an Up-to-Date Comprehensive Review"
+    publisher: "Dermatology and therapy"
+    url: "https://pubmed.ncbi.nlm.nih.gov/28726212/"
+    type: paper
+    lang: en
+    published: "2017-07-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: mel-delphi
+    title: "Delphi consensus on melasma management by international experts and pigmentary disorders society"
+    publisher: "Journal of the European Academy of Dermatology and Venereology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40996222/"
+    type: paper
+    lang: en
+    published: "2025-09-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: mel-ebr
+    title: "Melasma Treatment: An Evidence-Based Review"
+    publisher: "American journal of clinical dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31802394/"
+    type: paper
+    lang: en
+    published: "2020-04-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名與適應症查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+  - key: mel-txa
+    title: "Assessing the efficacy of oral tranexamic acid as an adjuvant to triple combination topical treatment in melasma: a meta-analysis of randomized controlled trials"
+    publisher: "Clinical and experimental dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38848545/"
+    type: paper
+    lang: en
+    published: "2024-11-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: label-txa
+    title: "openFDA：口服 tranexamic acid 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22TRANEXAMIC+ACID%22+AND+openfda.route:%22ORAL%22&limit=1"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: mel-laser
+    title: "Treatment of Melasma Using Low-Fluence QS Nd: YAG (1064 nm) Laser: A Blind, Randomized, Placebo-Controlled Trial"
+    publisher: "Dermatologic surgery"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40932145/"
+    type: paper
+    lang: en
+    published: "2025-09-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-24
+  checkedBy: disease-checker-y
+  checkedOn: "2026-12-25"
+  notes: "核對衛教頁、五篇論文摘要與台灣許可證（原廠三合一藥膏已註銷，仍有同成分藥膏有效），改清楚藥膏的證據與孕期用語"

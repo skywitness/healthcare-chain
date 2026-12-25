@@ -1,0 +1,167 @@
+kind: disease
+nameZh: 食物中毒
+nameEn: Food poisoning
+aliases: [食品中毒, 食源性疾病]
+group: injury-poison
+depth: short
+codes:
+  icd10: [A05, T61, T62]
+spot: m-torso-stomach
+oneLiner: "吃到被細菌、病毒或毒素汙染的食物，上吐下瀉"
+summary: "食物中毒是吃下帶有細菌、病毒、毒素或化學物質的食物，常見症狀是腹瀉、嘔吐、腹痛和發燒。多數人補充水分後，幾天到一週會自己好。但有些毒素會致命。吐血、劇烈腹痛或頭痛、呼吸困難、意識混亂、膚色發青，要立刻撥 119 或去急診。"
+mechanism:
+  text: "有兩種情形：吃進活的細菌或病毒，在身體裡造成感染；或是吃進它們已經做好的毒素。有些毒素煮過也不會消失，例如金黃色葡萄球菌的毒素，所以加熱不一定能讓壞掉的食物變安全。"
+  src: [fp-qa]
+types:
+  - name: "細菌"
+    text: "仙人掌桿菌常見於米飯，金黃色葡萄球菌常見於肉製品和盒餐，沙門氏桿菌常見於蛋和禽肉，腸炎弧菌常見於海鮮。"
+    src: [fp-qa]
+  - name: "病毒"
+    text: "以諾羅病毒最多。"
+    src: [fp-stat]
+  - name: "天然毒與化學物質"
+    text: "包括有毒植物和菇類、河豚毒、貝毒、組織胺、農藥和重金屬。"
+    src: [fp-qa, fp-stat]
+causes:
+  - text: "主要原因是加熱不夠、煮好後在室溫放太久、生食和熟食互相汙染，以及處理食物的人沒洗乾淨手或傷口沒有包好。攝氏 7 到 60 度是細菌長得快的危險溫度。"
+    src: [fp-qa]
+signs:
+  - text: "腹瀉、噁心、嘔吐、腹痛、發燒、頭痛和虛弱，可能在幾小時或幾天內出現。長者、嬰幼兒和免疫力差的人比較嚴重。"
+    src: [fp-qa, nhs-fp]
+  - text: "吐血、嘔吐物是綠色、劇烈腹痛或頭痛、脖子僵硬怕光、呼吸困難、意識混亂、皮膚或嘴唇發青，或懷疑吃到有毒的東西，要立刻撥 119 或去急診。血便、一直吐到喝不下水、尿變少，也要儘快就醫。"
+    src: [nhs-fp]
+detection:
+  - text: "一起吃的人有相同症狀，是重要線索；要確定原因，得從病人檢體或剩餘食物驗出病原體或毒素。食藥署提醒，懷疑食物中毒要儘快就醫，剩下的食物密封冷藏、不要冷凍，並通知衛生單位；醫院要在 24 小時內通報。"
+    src: [fp-qa, fp-def]
+numbers:
+  - label: "台灣一年通報的食物中毒"
+    value: "1,212 案、5,650 人"
+    asOf: "2025"
+    src: fp-stat
+    basis: official
+    note: "沒有人死亡。只算有通報的案件。"
+  - label: "其中由諾羅病毒引起的人數"
+    value: "1,478 人"
+    asOf: "2025"
+    src: fp-stat
+    basis: official
+    note: "165 案，是查明原因的案件中最多的。"
+care:
+  - when: "症狀輕微"
+    text: "最重要的是小口、多次補充水分，避免脫水，多休息，吃得下再吃。英國國民保健署提醒，果汁和汽水可能讓腹瀉更嚴重，12 歲以下的兒童不要吃止瀉藥。"
+    src: [nhs-fp, mlp-fp]
+  - when: "嚴重或高風險的人"
+    text: "嬰幼兒、長者、免疫力差的人，以及有脫水或上述警訊的人，要就醫，嚴重時需要住院。"
+    src: [nhs-fp, mlp-fp]
+treatments:
+  - kind: supportive
+    title: "補充水分和電解質"
+    text: "補回流失的水分和鹽分，是治療的基礎。"
+    src: [mlp-fp, nhs-fp]
+  - kind: drug
+    title: "抗生素"
+    text: "多數人會自己好，用不到。查出特定病因後，醫師才決定要不要用。"
+    src: [mlp-fp]
+taiwan:
+  - text: "依食藥署的定義，兩人以上吃了相同食物、出現相似症狀，就算一件食物中毒；肉毒桿菌毒素、化學物質和天然毒素，只要一人也算。2025 年有 957 案發生在餐廳等供膳場所，159 案在家裡。"
+    src: [fp-def, fp-stat]
+  - text: "2024 年 3 月台北一家餐廳發生台灣第一起邦克列酸中毒，33 人發病，6 人死亡，和粿條有關。"
+    src: [fp-ba1, fp-ba2]
+  - text: "臺北榮總毒藥物防治諮詢中心有 24 小時諮詢電話：02-2871-7121。情況危急時先撥 119。"
+    src: [pcc]
+research:
+  - title: "用血中毒素濃度判斷輕重"
+    stage: clinical
+    text: "台灣團隊分析邦克列酸事件的 33 名病人，發現血中濃度越高，病情越重；住院和死亡的人濃度都高於一條參考線。2026 年發表，希望幫助醫師及早決定誰該住院。這只是一次事件的回顧，還要驗證。"
+    src: [fp-ba2]
+  - title: "預防諾羅病毒的口服疫苗"
+    stage: phase2
+    text: "目前還沒有核准的諾羅病毒疫苗。2025 年發表的二期試驗，讓志願者吃疫苗錠或安慰劑，再接觸病毒。疫苗組比較不容易感染，排出的病毒也較少。在日常生活中能不能防病，還要三期試驗證明。"
+    src: [fp-noro]
+trials:
+  cond: "Foodborne Diseases"
+related: [gastroenteritis, norovirus-rotavirus, typhoid-cholera, hepatitis-a-e, clostridioides-difficile]
+glossary: [vaccine, placebo, phase-2, phase-3]
+sources:
+  - key: fp-stat
+    title: "民國 114 年食品中毒發生狀況"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639117646086696727&type=4"
+    type: government
+    lang: zh-TW
+    published: "2026-04-14"
+    accessed: "2026-12-25"
+    note: "歷年資料頁：https://www.fda.gov.tw/TC/siteContent.aspx?sid=323 。資料可能因未來修正而更新。"
+  - key: fp-qa
+    title: "食品中毒常見問與答"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://www.fda.gov.tw/TC/siteContent.aspx?sid=2572"
+    type: government
+    lang: zh-TW
+    published: "2025-08-18"
+    accessed: "2026-12-25"
+  - key: fp-def
+    title: "食品中毒定義"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://www.fda.gov.tw/TC/siteContent.aspx?sid=2275"
+    type: government
+    lang: zh-TW
+    published: "2026-12-15"
+    accessed: "2026-12-25"
+  - key: nhs-fp
+    title: "Food poisoning"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/food-poisoning/"
+    type: government
+    lang: en
+    published: "2024-12-19"
+    accessed: "2026-12-25"
+  - key: mlp-fp
+    title: "Foodborne Illness"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/foodborneillness.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: pcc
+    title: "毒藥物防治諮詢中心（24 小時諮詢服務）"
+    publisher: "臺北榮民總醫院毒藥物防治諮詢中心"
+    url: "https://www.pcc-vghtpe.tw/"
+    type: government
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: fp-ba1
+    title: "First documented outbreak of Bongkrekic acid food poisoning in Taiwan, March-April 2024"
+    publisher: "Journal of infection and public health"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41270448/"
+    type: paper
+    lang: en
+    published: "2025-11-13"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: fp-ba2
+    title: "A bongkrekic acid incident in Taiwan, and a proposed nomogram for determining clinical severity"
+    publisher: "Clinical toxicology (Philadelphia, Pa.)"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42227675/"
+    type: paper
+    lang: en
+    published: "2026-06-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: fp-noro
+    title: "An oral norovirus vaccine generates mucosal immunity and reduces viral shedding in a phase 2 placebo-controlled challenge study"
+    publisher: "Science translational medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40367195/"
+    type: paper
+    lang: en
+    published: "2025-05-14"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-24
+  checkedBy: disease-checker-y
+  checkedOn: "2026-12-25"
+  notes: "核對食藥署年度統計與英國衛教的就醫警訊，改正確診方式的說法，刪掉沒有來源的句子"

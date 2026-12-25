@@ -1,0 +1,195 @@
+kind: disease
+nameZh: 熱傷害
+nameEn: Heat illness
+aliases: [中暑, 熱中暑, 熱衰竭, 熱痙攣]
+group: injury-poison
+depth: short
+codes:
+  icd10: [T67]
+spot: m-head-brain
+oneLiner: "天熱時身體散不了熱，體溫失控，嚴重時會昏迷致命"
+summary: "熱傷害是身體產生的熱來不及散掉。輕的時候頭暈、噁心、抽筋；最嚴重的是中暑，體溫飆高、意識不清，會致命。出現症狀時要馬上離開高溫環境並降溫。如果體溫持續上升、嘔吐，或意識不清、昏迷、抽搐，要立刻撥 119，一邊等救護車一邊降溫。"
+mechanism:
+  text: "身體主要靠流汗散熱。又熱又悶、水分不足或運動過度時，熱散不掉，體溫就會升高。中暑時體溫可能在幾分鐘內升到攝氏 41 度以上，有生命危險。"
+  src: [mlp-heat, hpa-may]
+types:
+  - name: "熱痙攣"
+    text: "激烈運動時肌肉疼痛、抽筋，多在肚子、手臂或腿。"
+    src: [mlp-heat]
+  - name: "熱衰竭"
+    text: "大量流汗、皮膚濕冷蒼白、疲倦、頭暈、噁心。沒有處理可能變成中暑。"
+    src: [nhs-heat, mlp-heat]
+  - name: "中暑（熱中暑）"
+    nameEn: Heat stroke
+    text: "體溫常超過攝氏 40 度，意識混亂、抽搐或昏迷。皮膚常常又熱又乾，但約一半的病人還是會流汗。這是急症，會致命。"
+    src: [hpa-dx, nhs-heat, mlp-heat]
+causes:
+  - text: "長者、嬰幼兒、慢性病人、體重過重的人，以及在戶外工作或運動的人風險較高。有些藥會影響排汗和排尿，喝酒也會增加風險。"
+    src: [mlp-heat, hpa-3h]
+  - text: "不出門也可能發生，例如待在悶熱、不通風的室內。"
+    src: [hpa-fall]
+signs:
+  - text: "國民健康署列出的警訊有體溫升高、皮膚乾熱變紅、心跳加快、噁心、嘔吐、頭痛和無力。"
+    src: [hpa-3h, hpa-fall]
+  - text: "體溫持續上升、停止流汗、嘔吐、意識不清、抽搐或昏迷，要立刻撥 119 或送醫。降溫並補充水分 30 分鐘後還沒好轉，也要叫救護車。"
+    src: [hpa-child, hpa-fall, nhs-heat]
+detection:
+  - text: "醫師依發病經過和症狀判斷。熱衰竭的體溫很少超過攝氏 40 度，通常不影響意識；中暑的人體溫更高，而且意識改變。還在流汗，不代表不是中暑。"
+    src: [hpa-dx]
+numbers:
+  - label: "台灣因熱傷害就醫的人數（19 年合計）"
+    value: "101,614 人"
+    asOf: "2018"
+    src: heat-tw
+    basis: study
+    note: "2000–2018 年健保資料。男性占 56.2%，20–44 歲占 44.8%。"
+  - label: "台灣中暑病人三個月內的死亡率"
+    value: "1.0%"
+    asOf: "2018"
+    src: heat-tw
+    basis: study
+    note: "同一份健保資料，也包含沒有住院的病人。"
+care:
+  - when: "發生當下"
+    text: "國民健康署公布五個步驟：移到陰涼通風處；鬆開或脫去衣物，躺平休息；潑冷水、擦拭身體再搧風，幫忙散熱；人清醒時，才喝加少許鹽的冷開水或電解質飲料，不要一次大量喝冰水；送醫。過程中只要情況嚴重或意識不清，就立刻撥 119。不要用酒精擦身體，也不要吃退燒藥。"
+    src: [hpa-aid, hpa-may, hpa-dw, hpa-child]
+  - when: "等救護車時"
+    text: "持續降溫。國民健康署說明，冰袋可以放在脖子、腋窩等處；失去意識的人要側躺、頭向後仰，保持呼吸道暢通，並注意呼吸。英國國民保健署提醒，沒有生命跡象時要做心肺復甦術。病人就算醒來，也不要讓他自己走動，仍要送醫。"
+    src: [hpa-aid, nhs-heat]
+  - when: "到了醫院"
+    text: "最要緊的是快點把體溫降到攝氏 39 度以下，同時用點滴補充水分和電解質，維持器官功能。"
+    src: [hpa-dx, heat-sccm]
+treatments:
+  - kind: supportive
+    title: "主動降溫"
+    text: "美國重症醫學會 2025 年的指引強烈建議主動降溫，其中泡冷水或冰水最快。國民健康署也說，泡冷水（頭要在水面上）是降溫最快的方法；沒辦法泡時，就潑冷水再搧風。"
+    src: [heat-sccm, hpa-aid]
+  - kind: other
+    title: "退燒藥沒有用"
+    text: "中暑不是感染引起的發燒，國民健康署說明吃退燒藥沒有幫助。美國重症醫學會的指引也指出，沒有證據支持用藥物控制中暑的體溫，應該避免。"
+    src: [hpa-aid, heat-sccm]
+taiwan:
+  - text: "疾管署監測全台急診的就醫資料。國民健康署統計，2026 年到 9 月 23 日為止，18 歲以下因熱傷害就診有 144 人次。"
+    src: [hpa-child]
+  - text: "國民健康署建議避免在上午 10 點到下午 2 點外出，不要等口渴才喝水。"
+    src: [hpa-may, hpa-fall]
+research:
+  - title: "泡冰水降溫寫進指引"
+    stage: practice
+    text: "2025 年的指引由 18 位專家整理證據後寫成，只有兩項強烈建議：要主動降溫，不能只靠被動降溫；不要用影響體溫的藥物。"
+    src: [heat-sccm]
+  - title: "降到更低溫，沒有更好"
+    stage: clinical
+    text: "中國 10 間加護病房的小型隨機試驗，比較 35 名插管的中暑病人，把體溫降到 35 度或維持 37 度左右。28 天存活率是 82.4% 和 83.3%，沒有差別；低溫組嚴重腸胃損傷（52.9% 對 0%）和心律不整（41.2% 對 11.1%）較多。2026 年發表，人數還太少。"
+    src: [heat-ttm]
+trials:
+  cond: "Heat Stroke"
+related: [acute-kidney-injury, epilepsy, hypertension, stroke, burns]
+glossary: [randomization, control-group]
+sources:
+  - key: hpa-child
+    title: "不怕秋老虎咬人 外出牢記「防熱4招」護兒童遠離熱傷害"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=20339"
+    type: government
+    lang: zh-TW
+    published: "2026-09-24"
+    accessed: "2026-12-25"
+  - key: hpa-fall
+    title: "立秋已過暑氣未退　處暑防熱傷害不可鬆懈"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=20255"
+    type: government
+    lang: zh-TW
+    published: "2026-08-14"
+    accessed: "2026-12-25"
+  - key: hpa-may
+    title: "高溫暖熱　掌握「涼補心」預防熱傷害"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=20092"
+    type: government
+    lang: zh-TW
+    published: "2026-05-25"
+    accessed: "2026-12-25"
+  - key: hpa-dw
+    title: "端午防熱大作戰 慢性病患「三要訣」遠離熱傷害"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=20138"
+    type: government
+    lang: zh-TW
+    published: "2026-06-17"
+    accessed: "2026-12-25"
+  - key: hpa-3h
+    title: "高溫來襲不驚慌，三高族群安心預防熱傷害"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=577&pid=19194"
+    type: government
+    lang: zh-TW
+    published: "2025-07-10"
+    accessed: "2026-12-25"
+  - key: nhs-heat
+    title: "Heat exhaustion and heatstroke"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/"
+    type: government
+    lang: en
+    published: "2026-05-28"
+    accessed: "2026-12-25"
+  - key: mlp-heat
+    title: "Heat Illness"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/heatillness.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: heat-tw
+    title: "Epidemiological characteristics of heat-related illness: a nationwide study in Taiwan"
+    publisher: "BMC public health"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40993647/"
+    type: paper
+    lang: en
+    published: "2025-09-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: heat-sccm
+    title: "Society of Critical Care Medicine Guidelines for the Treatment of Heat Stroke"
+    publisher: "Critical care medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39982186/"
+    type: paper
+    lang: en
+    published: "2025-02-21"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: heat-ttm
+    title: "Targeted Temperature Management at 35°C vs. 37°C for Heatstroke in ICU: A Pilot Randomized Controlled Trial"
+    publisher: "Critical care medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42560130/"
+    type: paper
+    lang: en
+    published: "2026-08-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: hpa-aid
+    title: "熱傷害急救處理"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=577&pid=10751"
+    type: government
+    lang: zh-TW
+    published: "2026-01-21"
+    accessed: "2026-12-25"
+  - key: hpa-dx
+    title: "熱傷害的診斷與處置"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=577&pid=10746"
+    type: government
+    lang: zh-TW
+    published: "2026-01-21"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-24
+  checkedBy: disease-checker-y
+  checkedOn: "2026-12-25"
+  notes: "補上國民健康署的急救五步驟與不用酒精、退燒藥的提醒，改正「中暑一定不流汗」的說法"

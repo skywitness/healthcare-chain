@@ -1,0 +1,216 @@
+kind: disease
+nameZh: 毒蛇咬傷
+nameEn: Snakebite envenoming
+aliases: [蛇咬傷, 蛇毒中毒]
+group: injury-poison
+depth: short
+codes:
+  icd10: [T63.0]
+spot: m-full-nerves
+oneLiner: "蛇毒進入身體，可能讓傷口壞死、流血不止或無法呼吸"
+summary: "被蛇咬了，不管認不認得出是哪一種蛇，都要立刻撥 119 或去急診。有些毒蛇咬了不太痛，之後卻可能讓呼吸肌肉麻痺。等救護車時保持冷靜，被咬的部位儘量不動；不要切開傷口、用嘴吸、冰敷，也不要緊緊綁住。抗蛇毒血清是主要的治療，要在醫院裡由醫師判斷使用。"
+mechanism:
+  text: "蛇毒由毒牙注入。出血性蛇毒破壞組織和血管，並干擾血液凝固；神經性蛇毒擋住神經給肌肉的訊號，眼皮下垂、吞嚥困難，嚴重時不能呼吸。有些蛇毒也會傷腎。"
+  src: [anti-krait, anti-tm, anti-rv]
+types:
+  - name: "出血性：赤尾青竹絲、龜殼花、百步蛇"
+    text: "以龜殼花為例，咬傷處疼痛、腫脹、瘀血，少數起血疱；嚴重時會引起腔室症候群，也就是腫脹壓迫肌肉和血管。"
+    src: [anti-tm, vgh-snake]
+  - name: "神經性：雨傘節"
+    text: "局部不太痛、咬痕不明顯，隨後全身無力，隨時可能呼吸衰竭。"
+    src: [anti-krait]
+  - name: "神經性：眼鏡蛇（飯匙倩）"
+    text: "傷口紅腫、疼痛、組織壞死，也可能頭昏、嘔吐、眼皮下垂，少數會呼吸衰竭。"
+    src: [anti-cobra]
+  - name: "混合性：鎖鍊蛇"
+    text: "局部症狀可能輕微，但全身出血、血栓和腎衰竭很嚴重。"
+    src: [anti-rv]
+causes:
+  - text: "台灣有六種重要的陸地毒蛇：赤尾青竹絲、龜殼花、百步蛇、眼鏡蛇、雨傘節和鎖鍊蛇。健保資料中，夏天最多（35.9%），東部的發生率是北部的 6.8 倍，男性是女性的 2.5 倍。農民和 65 歲以上的人風險較高。"
+    src: [anti-use, snake-tw]
+signs:
+  - text: "傷口腫痛、瘀血、起水疱或組織壞死；眼皮下垂、說話或吞嚥困難、全身無力、呼吸費力；身上出血或血尿。看起來沒事也要就醫檢查。"
+    src: [anti-krait, anti-rv, anti-cobra, nhs-snake]
+detection:
+  - text: "醫師依傷口、全身症狀和抽血檢查凝血、腎功能來判斷是哪一種蛇。記住蛇的顏色和花紋，或在安全距離外拍照，都有幫助；不要靠近或捕捉蛇。"
+    src: [anti-rv, nhs-snake]
+numbers:
+  - label: "台灣用抗蛇毒血清的人數"
+    value: "每年約 979 人"
+    asOf: "2021"
+    src: cdc-5
+    basis: official
+    note: "2017–2021 年健保資料平均。八成三用的是抗龜殼花及赤尾青竹絲的血清。"
+  - label: "台灣毒蛇咬傷的死亡率"
+    value: "0.18%"
+    asOf: "2021"
+    src: cdc-5
+    basis: official
+    note: "另一項研究分析 2002–2014 年用過血清的 12,542 人，死亡率是 0.11%。"
+care:
+  - when: "發生當下"
+    text: "疾病管制署的「五要五不」：要當成毒蛇咬傷處理、記住蛇的外觀、脫掉飾品、包紮傷口上緣、保持冷靜並儘快就醫；不要割開傷口、用嘴吸、冰敷、喝酒或刺激性飲料，也不要延誤就醫。"
+    src: [cdc-5]
+  - when: "要不要包紮，說法不同"
+    text: "疾病管制署說的包紮，是在傷口靠近心臟的那一側包彈性繃帶，鬆緊要能插進一根手指。臺北榮總毒物科建議不要綑綁，以免影響血液循環、造成組織壞死；英國也說不要緊緊綁住。共同的原則是不能綁緊、儘快送醫。台灣的兩個單位都建議，把被咬的手腳放低，低於心臟。"
+    src: [mohw-snake, vgh-snake, nhs-snake]
+  - when: "等救護車時"
+    text: "被咬的部位儘量不動，鬆開附近的衣物。英國國民保健署提醒，不要吃阿斯匹靈或布洛芬，以免加重出血，也不要自己開車去醫院。"
+    src: [nhs-snake]
+  - when: "到了醫院"
+    text: "醫師依症狀決定要不要用血清，並密切監測呼吸、凝血和腎功能。"
+    src: [anti-use, anti-krait, anti-rv]
+treatments:
+  - kind: drug
+    title: "抗蛇毒血清"
+    text: "中和蛇毒，減輕中毒症狀。台灣有四種：抗出血性（赤尾青竹絲、龜殼花）、抗神經性（眼鏡蛇、雨傘節）、抗百步蛇和抗鎖鍊蛇，各對應特定的蛇。有明顯中毒症狀才用；少數人會過敏，所以要在醫院使用，並先備好急救藥。"
+    src: [anti-use, vgh-snake, tfda]
+  - kind: supportive
+    title: "呼吸支持與傷口照護"
+    text: "不能呼吸時插管、用呼吸器撐過去。傷口要消毒並預防破傷風，組織壞死時要動手術清除，嚴重的可能需要植皮或截肢。"
+    src: [anti-cobra, anti-krait]
+taiwan:
+  - text: "抗蛇毒血清由疾病管制署製造和供應，2025 年 7 月時有 195 家醫療院所備有血清。它是健保給付的處方藥，醫院之間可以緊急調用。"
+    src: [cdc-av, cdc-5]
+  - text: "臺北榮總毒藥物防治諮詢中心有 24 小時諮詢電話：02-2871-7121。被咬時先撥 119，不要等電話諮詢。"
+    src: [pcc]
+research:
+  - title: "一種血清對付很多種蛇"
+    stage: lab
+    text: "傳統血清用動物血漿製造，常常無法對付所有的毒蛇。2025 年發表的研究混合 8 種羊駝和大羊駝的奈米抗體，在動物實驗中擋住 17 種非洲眼鏡蛇科毒蛇的致命毒性，也減少皮膚壞死。這還是動物實驗，測試的也不是台灣的蛇。"
+    src: [snake-nano]
+  - title: "蛇毒抑制劑 varespladib 沒有達標"
+    stage: phase2
+    text: "varespladib 是研究中的蛇毒抑制劑。印度和美國的雙盲試驗分析 139 名病人，在血清之外加上它，恢復的快慢和安慰劑沒有明顯差別。這些病人平均在被咬 7 小時後才用藥，蛇的種類也很雜，結果不容易解讀。2026 年發表。"
+    src: [snake-p2]
+trials:
+  cond: "Snakebite"
+related: [anaphylaxis, tetanus, acute-kidney-injury, cellulitis]
+glossary: [antibody, placebo, double-blind, animal-model, nhi-taiwan]
+sources:
+  - key: anti-use
+    title: "毒蛇咬傷緊急處置要點：簡介與血清使用注意事項"
+    publisher: "衛生福利部全國解毒劑儲備網（臺北榮民總醫院毒藥物防治諮詢中心）"
+    url: "https://www.pcc-vghtpe.tw/stocking/data-detail-765.htm"
+    type: government
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: anti-krait
+    title: "雨傘節 Bungarus multicinctus"
+    publisher: "衛生福利部全國解毒劑儲備網（臺北榮民總醫院毒藥物防治諮詢中心）"
+    url: "https://www.pcc-vghtpe.tw/stocking/data-detail-781.htm"
+    type: government
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: anti-cobra
+    title: "眼鏡蛇 Naja atra"
+    publisher: "衛生福利部全國解毒劑儲備網（臺北榮民總醫院毒藥物防治諮詢中心）"
+    url: "https://www.pcc-vghtpe.tw/stocking/data-detail-780.htm"
+    type: government
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: anti-tm
+    title: "龜殼花 Protobothrops mucrosquamatus"
+    publisher: "衛生福利部全國解毒劑儲備網（臺北榮民總醫院毒藥物防治諮詢中心）"
+    url: "https://www.pcc-vghtpe.tw/stocking/data-detail-783.htm"
+    type: government
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: anti-rv
+    title: "鎖鍊蛇 Daboia siamensis"
+    publisher: "衛生福利部全國解毒劑儲備網（臺北榮民總醫院毒藥物防治諮詢中心）"
+    url: "https://www.pcc-vghtpe.tw/stocking/data-detail-785.htm"
+    type: government
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: nhs-snake
+    title: "Snake bites"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/snake-bites/"
+    type: government
+    lang: en
+    published: "2026-07-17"
+    accessed: "2026-12-25"
+  - key: snake-tw
+    title: "Nationwide and long-term epidemiological research of snakebite envenomation in Taiwan during 2002-2014 based on the use of snake antivenoms: A study utilizing National Health Insurance Database"
+    publisher: "PLoS neglected tropical diseases"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37289739/"
+    type: paper
+    lang: en
+    published: "2023-06-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: cdc-av
+    title: "抗蛇毒血清管理原則"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Uploads/7c65ba7e-343b-49ea-b795-fa9f416e6604.pdf"
+    type: government
+    lang: zh-TW
+    published: "2021-08-02"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名與適應症查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+  - key: pcc
+    title: "毒藥物防治諮詢中心（24 小時諮詢服務）"
+    publisher: "臺北榮民總醫院毒藥物防治諮詢中心"
+    url: "https://www.pcc-vghtpe.tw/"
+    type: government
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: snake-p2
+    title: "Adjunctive Varespladib after antivenom administration for snakebite: A phase II randomized clinical trial"
+    publisher: "PLoS neglected tropical diseases"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42766697/"
+    type: paper
+    lang: en
+    published: "2026-09-21"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: snake-nano
+    title: "Nanobody-based recombinant antivenom for cobra, mamba and rinkhals bites"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41162699/"
+    type: paper
+    lang: en
+    published: "2025-10-29"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: cdc-5
+    title: "8月為國內毒蛇咬傷及抗蛇毒血清使用最高峰，請民眾注意防範，若被蛇咬勿驚慌，記下毒蛇外觀並儘速就醫"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/DsOWi7xENcOvz-fprmlIXw?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2025-07-29"
+    accessed: "2026-12-25"
+  - key: mohw-snake
+    title: "清明掃墓、野外踏青謹防蛇咬"
+    publisher: "衛生福利部（資料來源：疾病管制署）"
+    url: "https://www.mohw.gov.tw/fp-3199-22245-1.html"
+    type: government
+    lang: zh-TW
+    published: "2014-03-27"
+    accessed: "2026-12-25"
+  - key: vgh-snake
+    title: "毒蛇咬傷基本處置"
+    publisher: "臺北榮民總醫院臨床毒物與職業醫學部"
+    url: "https://wd.vghtpe.gov.tw/CT/Fpage.action?muid=14452&fid=13253"
+    type: government
+    lang: zh-TW
+    published: "2023-02-16"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-24
+  checkedBy: disease-checker-y
+  checkedOn: "2026-12-25"
+  notes: "急救步驟改以疾病管制署「五要五不」為主，寫明台灣與英國對包紮的不同建議，更新血清使用人數與死亡率"

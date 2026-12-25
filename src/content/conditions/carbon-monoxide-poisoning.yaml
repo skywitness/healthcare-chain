@@ -1,0 +1,199 @@
+kind: disease
+nameZh: 一氧化碳中毒
+nameEn: Carbon monoxide poisoning
+aliases: [CO 中毒]
+group: injury-poison
+depth: short
+codes:
+  icd10: [T58]
+spot: m-torso-lungs
+picture: lungs
+oneLiner: "吸進無色無味的毒氣，身體缺氧，睡著時也可能致命"
+summary: "一氧化碳看不到也聞不到，瓦斯、木材、煤炭、汽油等燃燒時都可能產生。它會搶走血液裡氧氣的位置，讓腦和心臟缺氧。台灣的意外多半和熱水器安裝或使用不當、環境不通風有關。在屋內突然頭痛、頭暈、噁心，要馬上到戶外並儘快就醫；有人呼吸困難、意識混亂、全身無力或昏倒，立刻撥 119。"
+mechanism:
+  text: "紅血球裡的血紅素負責送氧。一氧化碳和血紅素結合得比氧氣緊得多，血液就送不了氧；它還會妨礙細胞使用氧氣，引起發炎。腦和心臟最需要氧氣，也最容易受傷。"
+  src: [co-rev, co-hb]
+causes:
+  - text: "內政部消防署指出，國內事故多半是燃氣熱水器安裝或使用不當，加上環境不通風，例如陽台加蓋密閉。冬天最多。"
+    src: [nfa-plan, co-tw]
+  - text: "在室內或帳篷裡烤肉、使用露營爐，或在車庫等密閉空間發動汽車，也會讓一氧化碳累積。"
+    src: [nhs-co]
+signs:
+  - text: "頭痛、頭暈、噁心、嘔吐、無力、胸痛、喘、意識混亂，很像其他疾病。離開那個房間就好轉、回去又不舒服，或全家人同時出現症狀，都是重要線索。睡著或喝醉的人，可能還沒有症狀就死亡。"
+    src: [nhs-co, mlp-co, tp-aid]
+  - text: "呼吸困難、突然意識混亂、昏倒、全身無力，或胸口、肌肉疼痛，要立刻撥 119 或去急診。"
+    src: [nhs-co]
+detection:
+  - text: "到醫院檢查血中一氧化碳的量。它的症狀很像其他疾病，常常不容易分辨。"
+    src: [nhs-co, mlp-co]
+numbers:
+  - label: "台灣一氧化碳中毒的病人"
+    value: "25,912 人"
+    asOf: "2012"
+    src: co-tw
+    basis: study
+    note: "1999–2012 年全國中毒資料庫累計，包含各種原因。"
+  - label: "其中留下神經後遺症的比例"
+    value: "9.1%"
+    asOf: "2012"
+    src: co-tw
+    basis: study
+    note: "同一份資料中，三個月內的死亡率是 5.0%。"
+care:
+  - when: "發生當下"
+    text: "臺北市政府消防局公布的步驟：打開窗戶；關掉瓦斯或燃燒器具；撥 119；等救護車時，把中毒的人移到通風處、鬆開衣物，救人的人也要先確定自己安全；沒有呼吸和心跳時做心肺復甦術。英國國民保健署沒有提開窗，而是強調關掉器具後馬上到戶外，得到專業人員的意見以前不要再進屋。"
+    src: [tp-aid, nhs-co]
+  - when: "到了醫院"
+    text: "用面罩給氧氣，直到症狀消失、血中一氧化碳降下來。記憶、走路或說話的問題，可能在症狀緩解 2 到 40 天後才出現。"
+    src: [nhs-co, co-hb, vgh-co]
+treatments:
+  - kind: supportive
+    title: "高濃度氧氣"
+    text: "目前的標準治療。一氧化碳中毒沒有專門的解毒劑。"
+    src: [co-rev, nhs-co]
+  - kind: device
+    title: "高壓氧"
+    text: "在加壓艙裡吸純氧，讓一氧化碳更快離開血液。台灣約四分之一的病人做過。25,737 名台灣病人的資料分析，做過的人死亡風險較低（風險比 0.74）；但 2026 年整合 6 項隨機試驗，沒有看到死亡率或神經後遺症明顯減少，證據品質也低。該不該做，由醫師依病情決定。"
+    src: [vgh-co, co-tw, co-hbo-tw, co-hbo-meta]
+taiwan:
+  - text: "消防法規定，燃氣熱水器要裝在建築物外牆，或裝在有開口、和戶外空氣流通的地方；做不到的，必須裝排氣管把廢氣排到戶外，而且只能由有證照的人安裝。"
+    src: [law-fire]
+  - text: "臺北市政府消防局整理的預防五步驟：保持通風、定期檢修、使用安全的品牌、選對型式、安全安裝。"
+    src: [tp-fire]
+research:
+  - title: "用藥預防神經後遺症"
+    stage: phase3
+    text: "台灣的中國醫藥大學附設醫院從 2025 年開始，計畫收 128 名病人，看打類固醇 dexamethasone 加上 N-acetylcysteine 的人，神經後遺症會不會比較少。登錄為第四期試驗（藥品上市後的研究），隨機分組，對照組打生理食鹽水。預計 2027 年 6 月收完主要資料，還沒有結果。"
+    src: [ct-cotw]
+  - title: "高壓氧要用多大的壓力"
+    stage: clinical
+    text: "一家高壓氧中心回顧 30 年、312 名病人，用較高壓力治療的人，之後出現神經精神後遺症的比例是 19.3%，較低壓力的是 36.2%；多做幾次沒有更好。這是回顧研究，不能證明因果。2026 年發表。"
+    src: [co-dose]
+trials:
+  cond: "Carbon Monoxide Poisoning"
+related: [coronary-artery-disease, heart-failure, delirium, vascular-dementia, heat-illness]
+glossary: [control-group, randomization]
+sources:
+  - key: nhs-co
+    title: "Carbon monoxide poisoning"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/carbon-monoxide-poisoning/"
+    type: government
+    lang: en
+    published: "2025-12-16"
+    accessed: "2026-12-25"
+  - key: mlp-co
+    title: "Carbon Monoxide Poisoning"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/carbonmonoxidepoisoning.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: co-rev
+    title: "Carbon Monoxide Poisoning: Pathogenesis, Management, and Future Directions of Therapy"
+    publisher: "American journal of respiratory and critical care medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27753502/"
+    type: paper
+    lang: en
+    published: "2017-03-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: co-hb
+    title: "Pathophysiology, clinics, diagnosis and treatment of heart involvement in carbon monoxide poisoning"
+    publisher: "Clinical biochemistry"
+    url: "https://pubmed.ncbi.nlm.nih.gov/22705450/"
+    type: paper
+    lang: en
+    published: "2012-06-14"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nfa-plan
+    title: "113 年度防範一氧化碳中毒執行計畫"
+    publisher: "內政部消防署"
+    url: "https://www.nfa.gov.tw/cht/index.php?act=download&ids=19746"
+    type: government
+    lang: zh-TW
+    published: "2024"
+    accessed: "2026-12-25"
+  - key: tp-fire
+    title: "防範一氧化碳中毒（影片說明）"
+    publisher: "臺北市政府消防局"
+    url: "https://www.119.gov.taipei/News_Video.aspx?n=E3008FD1C924BC66&sms=484C652B52ECA25F"
+    type: government
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: law-fire
+    title: "消防法第 15-1 條"
+    publisher: "全國法規資料庫（內政部）"
+    url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120001"
+    type: law
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: co-tw
+    title: "Demographic and clinical characteristics of carbon monoxide poisoning: nationwide data between 1999 and 2012 in Taiwan"
+    publisher: "Scandinavian journal of trauma, resuscitation and emergency medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/28705214/"
+    type: paper
+    lang: en
+    published: "2017-07-14"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: co-hbo-tw
+    title: "Hyperbaric Oxygen Therapy Is Associated With Lower Short- and Long-Term Mortality in Patients With Carbon Monoxide Poisoning"
+    publisher: "Chest"
+    url: "https://pubmed.ncbi.nlm.nih.gov/28427969/"
+    type: paper
+    lang: en
+    published: "2017-04-17"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: co-hbo-meta
+    title: "Evaluating the Efficacy of Hyperbaric Oxygen Therapy for Acute Carbon Monoxide Poisoning: A Systematic Review and Meta-Analysis"
+    publisher: "Acute medicine & surgery"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41624627/"
+    type: paper
+    lang: en
+    published: "2026-01-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: co-dose
+    title: "The effects of hyperbaric oxygen dosing on the delayed neuropsychiatric sequalae of carbon monoxide poisoning"
+    publisher: "Clinical toxicology (Philadelphia, Pa.)"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42148903/"
+    type: paper
+    lang: en
+    published: "2026-05-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ct-cotw
+    title: "Dexamethasone 加上 N-acetylcysteine 預防一氧化碳中毒後神經後遺症的試驗（NCT06811675）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06811675"
+    type: registry
+    lang: en
+    published: "2025-03-26"
+    accessed: "2026-12-25"
+  - key: tp-aid
+    title: "一氧化碳中毒（防災教育雲）"
+    publisher: "臺北市政府消防局"
+    url: "https://www.disasterlearning.gov.taipei/tw/Knowledge/ugC_Knowledge_Detail.aspx?ID=139&TID=8"
+    type: government
+    lang: zh-TW
+    published: "2021-11-15"
+    accessed: "2026-12-25"
+  - key: vgh-co
+    title: "冬日危機_談意外致一氧化碳中毒"
+    publisher: "臺北榮民總醫院臨床毒物與職業醫學部"
+    url: "https://wd.vghtpe.gov.tw/CT/Fpage.action?muid=16234&fid=14814"
+    type: government
+    lang: zh-TW
+    published: "2023-01-03"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-24
+  checkedBy: disease-checker-y
+  checkedOn: "2026-12-25"
+  notes: "急救步驟改以臺北市政府消防局為主並寫明和英國的差異，補上全家同時不適的線索，更正台灣試驗的期別與評估時間"

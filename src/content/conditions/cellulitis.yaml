@@ -1,0 +1,187 @@
+kind: disease
+nameZh: 蜂窩性組織炎
+nameEn: Cellulitis
+aliases: [蜂窩組織炎, 蜂窩性織炎]
+group: skin
+depth: short
+codes:
+  icd10: [L03]
+spot: m-head-skin
+oneLiner: "細菌從傷口鑽進皮膚深層，患部又紅又腫、又熱又痛"
+summary: "蜂窩性組織炎是細菌感染皮膚深層和皮下組織，最常發生在小腿。患部會紅、腫、熱、痛，也可能發燒。它要用抗生素治療，早點治療多半能完全康復；拖延的話，細菌可能擴散到血液、肌肉和骨頭。患部以外還出現高燒、呼吸急促、意識混亂或皮膚發紫，要撥 119 或去急診。"
+mechanism:
+  text: "皮膚有傷口、蟲咬或乾裂時，細菌會從缺口進到深層組織，引起感染和發炎。最常見的是 A 群鏈球菌。有時缺口小到看不出來。因為感染在皮膚深層，不會直接傳給別人。"
+  src: [nhs-cell, mlp-cell]
+types:
+  - name: "眼睛部位的蜂窩性組織炎"
+    text: "很嚴重，要儘快就醫。眼白可能變紅，但不一定會出現。"
+    src: [nhs-cell]
+  - name: "容易混淆：壞死性筋膜炎"
+    nameEn: Necrotizing fasciitis
+    text: "少見但會致命的軟組織感染，要儘快手術。剛開始和蜂窩性組織炎很難分辨。"
+    src: [tw-nf]
+causes:
+  - text: "糖尿病、免疫力差、過重、行動不便、淋巴水腫、手術傷口，以及以前得過，都會提高風險。香港腳會讓皮膚破裂，容易得病的人要儘早治療香港腳。"
+    src: [nhs-cell]
+  - text: "台灣的健保資料分析了 2001 到 2013 年 195,841 名病人，發現氣溫越高的月份，發生率也越高。"
+    src: [tw-weather]
+signs:
+  - text: "皮膚紅、腫、熱、痛，有時起水疱。也可能發燒、發冷、淋巴結腫痛。"
+    src: [nhs-cell, mlp-cell]
+  - text: "同時出現高燒或發抖、心跳或呼吸很快、皮膚出現紫斑、頭暈快昏倒、意識混亂、皮膚濕冷蒼白，表示可能有危及生命的併發症，要立刻撥 119 或去急診，不要自己開車。"
+    src: [nhs-cell]
+detection:
+  - text: "醫師看皮膚的樣子判斷，必要時採檢皮膚或抽血，找出是哪一種細菌。"
+    src: [mlp-cell]
+numbers:
+  - label: "台灣因皮膚及皮下組織感染就醫的人數"
+    value: "254 萬人"
+    asOf: "2025"
+    src: nhi-yb
+    basis: official
+    note: "門診、急診和住院合計 2,540,130 人。診斷碼 L00–L08，包含蜂窩性組織炎、膿疱、癤等多種感染。"
+  - label: "台灣壞死性筋膜炎病人的住院死亡率"
+    value: "32.2%"
+    asOf: "2011"
+    src: tw-nf
+    basis: study
+    note: "2002–2011 年健保住院資料，7,391 名動過手術並住進加護病房的病人。"
+care:
+  - when: "輕微、範圍小"
+    text: "醫師開口服抗生素。開始用藥的前 48 小時，症狀可能先變重，之後應該好轉；兩三天後仍沒有起色就要回診。英國國民保健署提醒，醫師開的抗生素要吃完，好轉了也一樣。休息時把患部墊高，可以減輕腫脹。"
+    src: [nhs-cell]
+  - when: "嚴重"
+    text: "要到醫院治療，用靜脈注射的抗生素。"
+    src: [nhs-cell, mlp-cell]
+  - when: "一再復發"
+    text: "保持皮膚清潔和滋潤，小傷口要清潔。常復發的人，醫師可能開長期的低劑量抗生素。"
+    src: [nhs-cell]
+treatments:
+  - kind: drug
+    title: "抗生素"
+    text: "主要的治療，可能引起腹瀉、嘔吐或起疹。台灣核准的 dicloxacillin、cefazolin 等抗生素可用於葡萄球菌和鏈球菌感染。一項整合分析比較 10 項試驗、1,936 人，各種抗生素治好蜂窩性組織炎的比例沒有顯著差別。"
+    src: [nhs-cell, tfda, abx-nma]
+  - kind: drug
+    title: "預防復發的青黴素"
+    text: "英國和愛爾蘭的雙盲試驗收了 274 名小腿反覆感染的病人。用藥 12 個月期間，青黴素組 22% 復發，安慰劑組 37%；停藥後兩組就沒有差別。不良事件的人數也沒有明顯差別。"
+    src: [penicillin]
+taiwan:
+  - text: "台灣西南部一家醫院回顧 143 名四肢壞死性筋膜炎的病人，最常見的病菌是弧菌，占 26.6%，整體死亡率 15.4%。"
+    src: [tw-vibrio]
+research:
+  - title: "壓力治療減少腿部復發"
+    stage: clinical
+    text: "澳洲一家醫院把 90 名慢性腿水腫又反覆感染的成人隨機分組。2026 年發表的結果，追蹤 18 個月（中位數），用壓力衣物的人有 20% 復發，只接受衛教的有 47%；因復發住院的是 9% 和 18%。參加的人知道自己分在哪一組，對照組後來也能用壓力衣物。感染還沒好時不要穿壓力襪。"
+    src: [compression, nhs-cell]
+  - title: "加上消炎止痛藥會不會好得快"
+    stage: phase3
+    text: "過去的研究人數太少，看不出答案。加拿大計畫收 884 人，讓所有人都吃抗生素，再隨機加上 naproxen 或安慰劑，比較 72 小時內有多少人紅的範圍縮小至少兩成。截至 2026 年 12 月還沒開始收人。"
+    src: [ct-naproxen]
+trials:
+  cond: "Cellulitis"
+related: [lymphedema, tinea, sepsis, type-2-diabetes, antibiotic-resistance, scabies, obesity]
+glossary: [inflammation, placebo, randomization, control-group, double-blind]
+sources:
+  - key: nhs-cell
+    title: "Cellulitis"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/cellulitis/"
+    type: government
+    lang: en
+    published: "2024-04-18"
+    accessed: "2026-12-25"
+  - key: mlp-cell
+    title: "Cellulitis"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/cellulitis.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhi-yb
+    title: "114 年度全民健康保險醫療統計年報（門、住診合計，表 4 人數）"
+    publisher: "衛生福利部統計處"
+    url: "https://www.mohw.gov.tw/dl-104065-aac9899b-82c8-4867-aa00-b61e749c302f.html"
+    type: government
+    lang: zh-TW
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+    note: "ZIP 檔，內含「一、門、住診合計（包括急診）就診統計.xlsx」。"
+  - key: tw-weather
+    title: "The association of cellulitis incidence and meteorological factors in Taiwan"
+    publisher: "Epidemiology and infection"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30869041/"
+    type: paper
+    lang: en
+    published: "2019-01-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-nf
+    title: "Predisposing factors of necrotizing fasciitis with comparison to cellulitis in Taiwan: A nationwide population-based case-control study"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30738634/"
+    type: paper
+    lang: en
+    published: "2019-02-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-vibrio
+    title: "Microbiology and surgical indicators of necrotizing fasciitis in a tertiary hospital of southwest Taiwan"
+    publisher: "International journal of infectious diseases"
+    url: "https://pubmed.ncbi.nlm.nih.gov/22154593/"
+    type: paper
+    lang: en
+    published: "2011-12-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名與適應症查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+  - key: abx-nma
+    title: "Efficacy and safety of first- and second-line antibiotics for cellulitis and erysipelas: a network meta-analysis of randomized controlled trials"
+    publisher: "Archives of dermatological research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39240378/"
+    type: paper
+    lang: en
+    published: "2024-09-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: penicillin
+    title: "Penicillin to prevent recurrent leg cellulitis"
+    publisher: "The New England journal of medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/23635049/"
+    type: paper
+    lang: en
+    published: "2013-05-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: compression
+    title: "Sustained benefit of compression therapy for preventing recurrent leg cellulitis: extended follow-up of a randomised controlled trial"
+    publisher: "EClinicalMedicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42597865/"
+    type: paper
+    lang: en
+    published: "2026-08-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ct-naproxen
+    title: "Naproxen Versus Placebo as Adjunct Treatment of Cellulitis（NCT07665476）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07665476"
+    type: registry
+    lang: en
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-24
+  checkedBy: disease-checker-y
+  checkedOn: "2026-12-25"
+  notes: "逐句核對英國衛教、論文摘要與健保年報，補上抗生素副作用，改清楚壓力治療與止痛藥試驗的設計"

@@ -1,0 +1,194 @@
+kind: disease
+nameZh: 天疱瘡與類天疱瘡
+nameEn: Pemphigus and pemphigoid
+aliases: [天疱瘡, 類天疱瘡, 大疱性類天疱瘡, 自體免疫水疱病]
+group: skin
+depth: short
+codes:
+  icd10: [L10, L12]
+spot: m-head-skin
+oneLiner: "免疫系統誤攻皮膚和黏膜，身上或嘴裡起水疱"
+summary: "這是兩類自體免疫疾病，不會傳染。天疱瘡的水疱淺，一碰就破，常從嘴裡開始；類天疱瘡的水疱深，又大又緊，不容易破，多半很癢，主要發生在 60 歲以上的人。兩種病都可能因傷口感染而危及生命，但藥物能控制。水疱很痛、發熱或流膿是感染的警訊，要儘快就醫。"
+mechanism:
+  text: "免疫系統誤攻健康的皮膚。天疱瘡的抗體攻擊讓細胞互相黏住的蛋白質，位置在皮膚最上層和口腔黏膜，細胞一鬆開就起水疱，很容易破。類天疱瘡攻擊的位置較深，水疱不容易破。"
+  src: [mlp-pem, up-dsg3]
+types:
+  - name: "尋常性天疱瘡"
+    nameEn: Pemphigus vulgaris
+    text: "嘴裡和喉嚨先起水疱、破皮，吞東西會痛；皮膚的水疱通常過幾個月才出現。"
+    src: [nhs-pv]
+  - name: "大疱性類天疱瘡"
+    nameEn: Bullous pemphigoid
+    text: "先是很癢的疹子，幾週後才起水疱，也有人一直沒有水疱。通常幾年內會自己消退，但可能復發。"
+    src: [nhs-bp, mlp-pem]
+causes:
+  - text: "還不清楚為什麼會發病，可能和基因、環境都有關。有些藥物、曬傷、手術和燒燙傷，可能引發類天疱瘡。"
+    src: [mlp-pem, nhs-bp]
+  - text: "台灣健保資料比較糖尿病人，用 DPP-4 抑制劑的 6,340 人得類天疱瘡的風險，約是沒用的人的 2.4 倍。這種研究不能證明因果，要不要調整用藥，由醫師判斷。"
+    src: [tw-dpp4]
+signs:
+  - text: "皮膚或嘴裡的水疱、破皮一直不好，或反覆出現；長者身上的癢疹幾週都沒有消退，也要看醫師。水疱不要自己弄破，以免感染。"
+    src: [nhs-pv, nhs-bp]
+detection:
+  - text: "由皮膚科醫師診斷。會切一小塊皮膚化驗，再抽血檢查有沒有引起這種病的抗體，也會確認正在用哪些藥。"
+    src: [mlp-pem]
+numbers:
+  - label: "台灣天疱瘡的發生率"
+    value: "每年每百萬人 4.70 人"
+    asOf: "2010"
+    src: tw-pem
+    basis: study
+    note: "2003 年是 3.19 人；2011–2015 年上下波動。健保資料，不含類天疱瘡。"
+care:
+  - when: "天疱瘡"
+    text: "以類固醇加上抑制免疫的藥控制，水疱通常幾週後癒合，之後多半還要用藥好幾年來防止復發。"
+    src: [nhs-pv]
+  - when: "類天疱瘡"
+    text: "主要用外用或口服類固醇，有時也用抗生素。類固醇可能造成高血壓、骨質流失和感染，所以會儘量少用，用量也壓到最低。"
+    src: [nhs-bp, mlp-pem]
+treatments:
+  - kind: targeted
+    title: "rituximab"
+    text: "減少做抗體的 B 細胞。135 名中重度尋常性天疱瘡病人的試驗中，兩組都用類固醇；到第 52 週，這組 40% 完全緩解且停掉類固醇，mycophenolate mofetil 組 10%。嚴重不良事件較多，分別是 22% 和 15%。台灣已核准。"
+    drugs: [rituximab]
+    src: [pemphix, tfda]
+  - kind: targeted
+    title: "dupilumab"
+    text: "擋住 IL-4 和 IL-13 的發炎訊號。106 名成人類天疱瘡病人的雙盲試驗中，第 36 週持續緩解的有 18.3%，安慰劑組 6.1%，兩組都同時用口服類固醇。人數少，統計上還不能排除這項差距只是巧合；止癢的效果比較明確。常見副作用有關節痛和結膜炎。台灣已核准。"
+    drugs: [dupilumab]
+    src: [label-dupi, tfda]
+taiwan:
+  - text: "天疱瘡是健保重大傷病，證明的效期是永久。類天疱瘡不在項目裡。"
+    src: [cat]
+  - text: "健保從 2020 年 11 月起有條件給付 rituximab，主要給類固醇控制不了的成人中重度尋常性天疱瘡病人，要事前審查，並附切片和螢光染色或抗體檢驗報告。"
+    src: [nhi-827]
+research:
+  - title: "清掉抗體，卻沒有比較好"
+    stage: phase3
+    text: "efgartigimod 能快速降低血中的抗體。三期試驗收了 222 名中重度天疱瘡病人，兩組都用類固醇，尋常性天疱瘡的病人在 30 週內達到緩解的比例是 35.5%，安慰劑組 30.3%，沒有顯著差別。2026 年發表。"
+    src: [address]
+  - title: "改造自己的 T 細胞"
+    stage: phase1
+    text: "CAR-T 細胞能清除 B 細胞。2026 年的初步報告有 4 名尋常性天疱瘡病人，治療前沒有先做化療，嚴重程度都下降，1 人有輕微的細胞激素釋放症候群。人數太少，也沒有對照組，還不能確定效果。"
+    src: [cart-pv]
+trials:
+  cond: "Pemphigus OR Pemphigoid"
+related: [drug-allergy, urticaria, behcets-disease, type-2-diabetes, atopic-dermatitis]
+glossary: [antibody, immune-system, control-group, placebo, car-t, nhi-taiwan]
+sources:
+  - key: nhs-pv
+    title: "Pemphigus vulgaris"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/pemphigus-vulgaris/"
+    type: government
+    lang: en
+    published: "2026-03-17"
+    accessed: "2026-12-25"
+  - key: nhs-bp
+    title: "Bullous pemphigoid"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/bullous-pemphigoid/"
+    type: government
+    lang: en
+    published: "2025-02-06"
+    accessed: "2026-12-25"
+  - key: mlp-pem
+    title: "Pemphigus"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/pemphigus.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: up-dsg3
+    title: "Desmoglein-3（DSG3_HUMAN，P32926）"
+    publisher: "UniProt"
+    url: "https://rest.uniprot.org/uniprotkb/P32926.txt"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+  - key: tw-pem
+    title: "National trends in incidence, mortality, hospitalizations, and expenditures for pemphigus in Taiwan"
+    publisher: "Journal of dermatological science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32859457/"
+    type: paper
+    lang: en
+    published: "2020-08-13"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-dpp4
+    title: "Increased risk of bullous pemphigoid in dipeptidyl peptidase 4 inhibitors: A nationwide, population-based, cohort study in Taiwan"
+    publisher: "The Journal of dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31885117/"
+    type: paper
+    lang: en
+    published: "2019-12-29"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: pemphix
+    title: "Rituximab versus Mycophenolate Mofetil in Patients with Pemphigus Vulgaris"
+    publisher: "The New England journal of medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34097368/"
+    type: paper
+    lang: en
+    published: "2021-05-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: label-dupi
+    title: "openFDA：Dupixent 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22DUPIXENT%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-04-22"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名與適應症查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+  - key: cat
+    title: "全民健保重大傷病檔資料庫使用手冊（附重大傷病項目與診斷碼）"
+    publisher: "衛生福利部"
+    url: "https://www.mohw.gov.tw/dl-95542-993dc24c-545f-4c24-96c9-e61c9a7c3c17.html"
+    type: government
+    lang: zh-TW
+    published: "2026-01-27"
+    accessed: "2026-12-25"
+  - key: nhi-827
+    title: "藥品給付規定 8.2.7 Rituximab 注射劑（健保署 2026-11-23 版）"
+    publisher: "中央健康保險署條文（成大醫院血液科網站逐字轉載）"
+    url: "https://nhi.hematology.tw/d/8.2.7"
+    type: law
+    lang: zh-TW
+    published: "2026-12-01"
+    accessed: "2026-12-25"
+  - key: address
+    title: "Efficacy and safety of subcutaneous efgartigimod with prednisone in moderate-to-severe pemphigus (ADDRESS): a global, phase III, randomised controlled, double-blind trial"
+    publisher: "The British journal of dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42723554/"
+    type: paper
+    lang: en
+    published: "2026-10-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: cart-pv
+    title: "CD19 CAR T-cell therapy is feasible for patients with pemphigus vulgaris treated without lymphodepletion in the RESET-PV trial"
+    publisher: "Blood"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42201777/"
+    type: paper
+    lang: en
+    published: "2026-07-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-24
+  checkedBy: disease-checker-y
+  checkedOn: "2026-12-25"
+  notes: "核對兩項試驗數字與台灣許可證適應症，寫明 dupilumab 主要結果未達統計顯著，刪掉抗生素能消炎的說法"

@@ -1,0 +1,182 @@
+kind: disease
+nameZh: 多汗症
+nameEn: Hyperhidrosis
+aliases: [手汗症, 腋下多汗, 原發性局部多汗症]
+group: skin
+depth: short
+codes:
+  icd10: [R61, L74.5]
+spot: m-head-skin
+oneLiner: "身體不需要散熱時也一直流汗，常見於手、腳和腋下"
+summary: "多汗症是流的汗遠超過散熱所需，可能只在手掌、腳底或腋下，也可能全身都有。多數找不到原因，有些則是別的疾病或藥物引起，例如甲狀腺或神經的問題、低血糖。治療從外用藥開始，手術放在最後，因為術後常見身體其他地方變得更會流汗。"
+mechanism:
+  text: "汗腺由交感神經控制。多汗症的人，交感神經對汗腺的刺激過強，多半由情緒引起，不是為了散熱。"
+  src: [hh-rev]
+types:
+  - name: "原發性多汗症"
+    text: "找不到其他病因。最常見的部位是腋下，也常見於手掌和腳。"
+    src: [nhs-hh, hh-rev, ets-tw]
+  - name: "次發性多汗症"
+    text: "由其他疾病或藥物引起，治療要從原因下手。"
+    src: [nhs-hh]
+causes:
+  - text: "天熱、運動、緊張、發燒和更年期，流汗變多是正常的。不正常的多汗，可能和甲狀腺、神經系統疾病或低血糖有關，也可能是藥物的副作用。"
+    src: [mlp-sweat, nhs-hh]
+signs:
+  - text: "不熱也沒有運動時仍大量流汗，已經影響日常生活、持續半年以上，或在夜裡盜汗，就要看醫師，確認有沒有別的病。"
+    src: [nhs-hh]
+detection:
+  - text: "醫師會問流汗的部位和時間、家族史和正在用的藥。懷疑是其他疾病引起時，再安排檢查。"
+    src: [nhs-hh]
+numbers:
+  - label: "台灣一年內新診斷的手汗症病人"
+    value: "15,839 人"
+    asOf: "2004"
+    src: ets-tw
+    basis: study
+    note: "健保資料，約每萬人 7.2 人，20–29 歲最多。其中 23.7% 後來接受手術。資料較舊，只算有就醫的人。"
+  - label: "美國人有多汗症的比例"
+    value: "約 4.8%"
+    asOf: "2016"
+    src: us-hh
+    basis: study
+    note: "線上調查 8,160 人自己回答的結果；發表年。"
+care:
+  - when: "症狀較輕"
+    text: "穿寬鬆的衣服和吸汗的襪子，少喝酒、少吃辣。藥師可以協助選擇止汗劑。"
+    src: [nhs-hh]
+  - when: "影響生活"
+    text: "由皮膚科醫師評估，可選擇外用藥、口服藥、電流離子導入，或在腋下注射肉毒桿菌素。都無效時才考慮手術。"
+    src: [nhs-hh, hh-rev]
+treatments:
+  - kind: drug
+    title: "外用抗膽鹼藥"
+    text: "擋住神經叫汗腺出汗的訊號。日本 284 名手汗症病人的雙盲試驗中，oxybutynin 乳液用 4 週，52.8% 的人汗量減少一半以上，安慰劑組 24.3%；沒有嚴重不良事件，但只追蹤 4 週。台灣 2025 年 3 月核准這款乳液，用於 12 歲以上的原發性手掌多汗症。"
+    src: [oxy-p3, tfda]
+  - kind: device
+    title: "電流離子導入"
+    text: "把手腳泡在水裡或貼著濕墊，通上微弱的電流，減少出汗。"
+    src: [nhs-hh]
+  - kind: surgery
+    title: "胸腔鏡交感神經手術"
+    text: "切除或切斷一段控制手汗的交感神經。整合 10 項研究、3,117 人，術後約 62% 的人其他部位變得更會流汗，稱為代償性多汗；有評估嚴重程度的研究中，約 23% 屬於嚴重。年紀大、體重重和抽菸的人風險較高。"
+    src: [ch-meta, hh-rev]
+taiwan:
+  - text: "除了手掌用的乳液，台灣核准用於多汗的還有氯化鋁外用液、口服的 propantheline，以及用在腋下的兩種肉毒桿菌素。"
+    src: [tfda]
+research:
+  - title: "少動一節神經，減少代償性多汗"
+    stage: clinical
+    text: "2026 年一項整合分析比較 11 項研究、3,090 人。手術避開第二胸椎旁的 T2 神經節，出現代償性多汗的人比較少，嚴重的也較少。研究作者認為，還需要更多前瞻性研究確認。"
+    src: [t2-meta]
+  - title: "腋下外用藥 sofpironium"
+    stage: practice
+    text: "美國 2024 年 6 月核准，用於原發性腋下多汗。整合 5 項試驗、1,398 人，用藥的人汗量比用無藥基劑的人少，但口乾、用藥處發炎、疼痛和發癢也較多，因副作用停藥的人也較多。台灣未核准。"
+    src: [sofpi, fda-sofdra, tfda]
+trials:
+  cond: "Hyperhidrosis"
+related: [hyperthyroidism, anxiety-disorders, type-2-diabetes, tinea, contact-dermatitis]
+glossary: [side-effect, placebo, double-blind, tfda]
+sources:
+  - key: nhs-hh
+    title: "Excessive sweating (hyperhidrosis)"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/hyperhidrosis/"
+    type: government
+    lang: en
+    published: "2023-11-07"
+    accessed: "2026-12-25"
+  - key: mlp-sweat
+    title: "Sweat"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/sweat.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: hh-rev
+    title: "Hyperhidrosis: evolving concepts and a comprehensive review"
+    publisher: "The surgeon"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20709287/"
+    type: paper
+    lang: en
+    published: "2010-07-13"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ets-tw
+    title: "Incidence and frequency of endoscopic sympathectomy for the treatment of hyperhidrosis palmaris in Taiwan"
+    publisher: "The Kaohsiung journal of medical sciences"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20227651/"
+    type: paper
+    lang: en
+    published: "2010-03-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: us-hh
+    title: "Hyperhidrosis: an update on prevalence and severity in the United States"
+    publisher: "Archives of dermatological research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27744497/"
+    type: paper
+    lang: en
+    published: "2016-10-15"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: oxy-p3
+    title: "A novel lotion formulation of 20% oxybutynin hydrochloride for the treatment of primary palmar hyperhidrosis: A randomized, placebo-controlled, double-blind, phase III study"
+    publisher: "Journal of the American Academy of Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36990320/"
+    type: paper
+    lang: en
+    published: "2023-03-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名與適應症查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+  - key: ch-meta
+    title: "Which patients are more likely to experience compensatory hyperhidrosis after endoscopic thoracic sympathectomy: a meta-analysis and systematic review"
+    publisher: "PeerJ"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40124609/"
+    type: paper
+    lang: en
+    published: "2025-03-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: t2-meta
+    title: "T2-sparing vs T2-including sympathectomy for hyperhidrosis: a meta-analysis on compensatory sweating"
+    publisher: "Journal of cardiothoracic surgery"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42351253/"
+    type: paper
+    lang: en
+    published: "2026-06-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: sofpi
+    title: "Sofpironium Bromide for the Treatment of Primary Axillary Hyperhidrosis: A Systematic Review and Meta-Analysis of Randomized Controlled Trials"
+    publisher: "Cureus"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42272574/"
+    type: paper
+    lang: en
+    published: "2026-05-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: fda-sofdra
+    title: "openFDA：Sofdra 核准紀錄（NDA217347）"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:%22SOFDRA%22"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-24
+  checkedBy: disease-checker-y
+  checkedOn: "2026-12-25"
+  notes: "逐句核對論文摘要與台灣許可證適應症，補上試驗追蹤期間與外用藥的副作用"

@@ -1,0 +1,162 @@
+kind: disease
+nameZh: 蟹足腫
+nameEn: Keloid
+aliases: [瘢瘤, 蟹足腫疤痕, 疤痕疙瘩]
+group: skin
+depth: short
+codes:
+  icd10: [L91.0]
+spot: m-head-skin
+oneLiner: "傷口癒合後疤痕停不下來，長得比原本的傷口還大"
+summary: "蟹足腫是傷口癒合後，皮膚做了太多膠原蛋白，疤痕變硬、凸起，並長到原本傷口的範圍以外。長大的時候可能又癢又痛。目前沒有方法能讓它完全消失，治療能改善外觀、減輕不適。動手術切除時，常搭配放射治療或打類固醇，減少再長。"
+mechanism:
+  text: "膠原蛋白是撐起皮膚的蛋白質。皮膚裡的膠原蛋白太多時，傷口長好後疤痕還會繼續長大，往外超過原本的傷口。"
+  src: [nhs-kel]
+causes:
+  - text: "割傷、燒燙傷、手術、青春痘和穿耳洞都可能引起，也有人沒有明顯受過傷。亞洲、非洲和拉丁美洲裔的人、8 到 30 歲、懷孕，以及以前長過的人比較容易長。"
+    src: [nhs-kel]
+  - text: "台灣健保資料追蹤 8,371 名異位性皮膚炎病人，得蟹足腫的風險約是沒有這種病的人的 3.2 倍，病情越重風險越高。"
+    src: [kel-ad]
+signs:
+  - text: "受傷後幾週到幾年，長出凸起、硬、光滑發亮的疤，常見於胸口、肩膀、下巴、脖子、小腿和耳朵。長大的時候可能會癢或痛，長在關節附近會影響活動。"
+    src: [nhs-kel]
+detection:
+  - text: "擔心疤痕或不確定是不是蟹足腫，可以請醫師看。早點治療，可能阻止它繼續長大。"
+    src: [nhs-kel]
+numbers:
+  - label: "台灣每年新發生蟹足腫的比例"
+    value: "約 0.15%"
+    asOf: "2014"
+    src: kel-tw
+    basis: study
+    note: "從 100 萬人的健保抽樣資料算出，女性是男性的 1.33 倍；發表年。"
+care:
+  - when: "一般情況"
+    text: "多從注射或外用類固醇、矽膠貼片、加壓開始。常要試過幾種方法才找到有用的。"
+    src: [nhs-kel]
+  - when: "要動手術時"
+    text: "手術切除後，加上放射治療或打類固醇來減少復發。長在皮膚張力大的地方比較容易復發。"
+    src: [nhs-kel, kel-rt, kel-ear]
+treatments:
+  - kind: drug
+    title: "疤痕內注射類固醇"
+    text: "把類固醇 triamcinolone 打進疤裡，改善外觀。整合 22 項隨機試驗、1,398 個病例的分析發現，加上抗癌藥 5-FU 的效果比只打類固醇好；這兩種藥治療蟹足腫，在台灣都不是核准的用途。"
+    src: [nhs-kel, kel-nma, tfda]
+  - kind: radiation
+    title: "手術後的放射治療"
+    text: "照射切除後的傷口，減少再長。整合 45 項研究、1,885 個耳朵蟹足腫的分析，手術後照射的復發率約 13%，打類固醇約 12%，差別不明顯；但打類固醇的復發率在不同追蹤時間之間差很多。"
+    src: [kel-ear]
+  - kind: other
+    title: "矽膠、加壓、冷凍與雷射"
+    text: "可以改善外觀、減輕不適。醫師會看情況選擇。"
+    src: [nhs-kel]
+taiwan:
+  - text: "triamcinolone 注射劑和 5-FU 在台灣都有許可證，但核准的適應症沒有列出蟹足腫。前者用於皮膚炎、關節炎等，後者用於癌症。"
+    src: [tfda]
+research:
+  - title: "擋住發炎訊號，讓疤變平"
+    stage: phase2
+    text: "美國的二期試驗讓 20 名蟹足腫病人用 dupilumab，24 週後，疤痕量表的中位數從 78 分降到 65 分（12 分最輕，120 分最重）。只有 14 人完成並納入計算。這項試驗沒有對照組，還不能說是藥的效果，美國和台灣都未核准這個用途。另一項口服藥 ritlecitinib 的二期試驗正在收 30 人。"
+    src: [ct-dupi, ct-ritle, tfda, label-dupi]
+  - title: "會不會復發，位置比劑量重要"
+    stage: clinical
+    text: "2026 年一項分析整理 57 項手術後放射治療的研究、9,909 個病灶，發現影響復發的主要是長在哪裡：皮膚張力低的地方，復發風險低了約七成；照射劑量的影響則不明顯。"
+    src: [kel-rt]
+trials:
+  cond: "Keloid"
+related: [atopic-dermatitis, acne, burns]
+glossary: [control-group, randomization, phase-2]
+sources:
+  - key: nhs-kel
+    title: "Keloid scars"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/keloid-scars/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: kel-tw
+    title: "Keloid incidence in Asian people and its comorbidity with other fibrosis-related diseases: a nationwide population-based study"
+    publisher: "Archives of dermatological research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/25081927/"
+    type: paper
+    lang: en
+    published: "2014-08-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: kel-ad
+    title: "Keloid risk in patients with atopic dermatitis: a nationwide retrospective cohort study in Taiwan"
+    publisher: "BMJ open"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30021755/"
+    type: paper
+    lang: en
+    published: "2018-07-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: kel-nma
+    title: "Comparative Efficacy and Recurrence of Combination Therapies in Keloid Management: A Systematic Review and Network Meta-analysis"
+    publisher: "Plastic and reconstructive surgery. Global open"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40771257/"
+    type: paper
+    lang: en
+    published: "2025-08-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: kel-ear
+    title: "Which Adjuvant Modality Is Superior after Auricular Keloid Excision: Radiotherapy or Triamcinolone? A Systematic Review and Meta-Analysis"
+    publisher: "Facial plastic surgery & aesthetic medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41636029/"
+    type: paper
+    lang: en
+    published: "2026-02-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: kel-rt
+    title: "Anatomical location overrides biologically effective dose as a predictor of keloid recurrence after adjuvant radiotherapy: a systematic review and meta-regression"
+    publisher: "Strahlentherapie und Onkologie"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42207254/"
+    type: paper
+    lang: en
+    published: "2026-05-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名與適應症查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+  - key: ct-dupi
+    title: "Dupilumab 用於蟹足腫的二期試驗（含結果）（NCT05128383）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05128383"
+    type: registry
+    lang: en
+    published: "2026-09-18"
+    accessed: "2026-12-25"
+  - key: ct-ritle
+    title: "Ritlecitinib 用於蟹足腫的二期試驗（NCT06373458）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06373458"
+    type: registry
+    lang: en
+    published: "2026-09-01"
+    accessed: "2026-12-25"
+  - key: label-dupi
+    title: "openFDA：Dupixent 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22DUPIXENT%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-04-22"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-24
+  checkedBy: disease-checker-y
+  checkedOn: "2026-12-25"
+  notes: "核對英國衛教、論文摘要、試驗登錄結果與許可證，刪掉沒有來源的說法，寫明用藥屬核准外用途與試驗完成人數"

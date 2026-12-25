@@ -1,0 +1,178 @@
+kind: disease
+nameZh: 燒燙傷
+nameEn: Burns and scalds
+aliases: [燒傷, 燙傷, 灼傷]
+group: injury-poison
+depth: short
+codes:
+  icd10: [T20-T32]
+spot: m-head-skin
+oneLiner: "高溫、電或化學物質傷到皮膚，第一時間沖冷水最重要"
+summary: "燒燙傷是火、熱水、蒸氣、電或化學物質傷到皮膚。傷得越深、面積越大越危險，嚴重時會休克、感染甚至死亡。國民健康署教的急救是「沖、脫、泡、蓋、送」。面積大、傷口深、傷在臉或會陰，或是由電、化學品造成的，要立刻撥 119 或去急診。"
+mechanism:
+  text: "皮膚是擋住細菌的屏障。燒燙傷破壞這層屏障，會引起腫脹和水疱，也讓細菌容易進來。大面積燒傷還會讓全身發炎，嚴重時多個器官失去功能。"
+  src: [mlp-burn, burn-vitc]
+types:
+  - name: "一度"
+    text: "只傷到皮膚最外層。"
+    src: [mlp-burn]
+  - name: "二度"
+    text: "傷到外層和下面一層。"
+    src: [mlp-burn]
+  - name: "三度"
+    text: "皮膚最深層和底下的組織都受損或壞死，可能要植皮。"
+    src: [mlp-burn]
+causes:
+  - text: "台灣 43 家醫院在 1997 到 2003 年收治 12,381 名燒燙傷住院病人，43.2% 是被熱水、熱湯等燙傷，32.5% 是火焰燒傷。超過一半發生在家裡，未滿 7 歲的兒童占 26.4%。"
+    src: [burn-tw]
+  - text: "幼兒皮膚薄，同樣的溫度和時間會傷得更深。長者和糖尿病人末梢感覺比較遲鈍，使用暖暖包、電毯可能低溫燙傷而沒有察覺。"
+    src: [hpa-burn2, hpa-cold]
+signs:
+  - text: "皮膚腫、起水疱或脫皮，疼痛。面積大或傷口深，傷在臉、會陰或臀部，或是由電、酸鹼等化學品造成時，要立刻撥 119 或去急診，不要自己開車。"
+    src: [mlp-burn, nhs-burn]
+detection:
+  - text: "醫師看傷口的深度、面積、位置和造成的原因，決定要不要住院。"
+    src: [mlp-burn, nhs-burn]
+numbers:
+  - label: "台灣因燒燙傷就醫的人數"
+    value: "17.7 萬人"
+    asOf: "2025"
+    src: nhi-yb
+    basis: official
+    note: "門診、急診和住院合計 176,534 人，診斷碼 T20–T32，包含化學灼傷。"
+care:
+  - when: "發生當下"
+    text: "國民健康署公布的步驟：持續沖冷水 15 到 30 分鐘；在水中小心脫掉或剪開傷處附近的衣物，黏住皮膚的不要硬撕；繼續用冷水泡 30 分鐘；用乾淨的紗布、布單或衣物蓋住；儘快送醫。英國的做法略有不同，是用流動的涼水沖 20 分鐘，並拿掉傷處附近的首飾。"
+    src: [hpa-burn, nhs-burn]
+  - when: "不要做的事"
+    text: "英國國民保健署提醒，不要塗乳膏、油或奶油，不要貼 OK 繃或有黏性的敷料，也不要弄破水疱。"
+    src: [nhs-burn]
+  - when: "住院治療"
+    text: "清潔傷口、換藥、止痛、從靜脈補充水分，必要時用抗生素。傷口深的要動手術，並用植皮重建皮膚。"
+    src: [nhs-burn, mlp-burn]
+treatments:
+  - kind: drug
+    title: "外用抗菌藥"
+    text: "預防或治療傷口感染。台灣核准的磺胺嘧啶銀乳膏（silver sulfadiazine），用於二度或三度燒傷的感染。"
+    src: [mlp-burn, tfda]
+  - kind: surgery
+    title: "清創與植皮"
+    text: "切除壞死的皮膚，再移植健康的皮膚蓋住傷口。"
+    src: [mlp-burn, nhs-burn]
+  - kind: drug
+    title: "鳳梨酵素清創凝膠"
+    text: "用酵素溶掉焦痂，少動刀。整合 4 項試驗、336 人，需要手術切除的人比標準治療少了約九成；但醫師和病人都知道用的是哪一種治療，而且只收燒傷面積有限、及早治療的病人。台灣曾核准用於成人的深二度和三度燒燙傷，但許可證有效日期是 2026 年 6 月 2 日，到 2026 年 12 月為止，政府資料裡沒有展延紀錄。"
+    src: [burn-bbd, tfda]
+taiwan:
+  - text: "燒燙傷面積達全身 20% 以上，或臉部燒燙傷合併五官功能障礙，屬於健保重大傷病，證明效期一年。"
+    src: [cat]
+research:
+  - title: "高劑量維他命 C 反而有害"
+    stage: phase3
+    text: "有人提出它可能減輕全身發炎。24 家燒傷中心的雙盲試驗收了 238 名嚴重燒傷的成人，期中分析發現沒有好處、還可能有害，提前停止。第 28 天死亡率是 15.0%，安慰劑組 7.6%。2026 年發表在《美國醫學會雜誌》。"
+    src: [burn-vitc]
+trials:
+  cond: "Burns"
+related: [keloid, sepsis, acute-kidney-injury, tetanus, heat-illness, ptsd]
+glossary: [placebo, double-blind, control-group, nhi-taiwan]
+sources:
+  - key: hpa-burn
+    title: "從廚房到浴室 守護兒童遠離燒燙傷危機"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=19561"
+    type: government
+    lang: zh-TW
+    published: "2025-11-05"
+    accessed: "2026-12-25"
+  - key: hpa-burn2
+    title: "5招防燒燙傷全攻略！守護寶貝遠離危險"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=18813"
+    type: government
+    lang: zh-TW
+    published: "2025-02-08"
+    accessed: "2026-12-25"
+  - key: hpa-cold
+    title: "低溫來襲 學會三招保護心血管"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=19830"
+    type: government
+    lang: zh-TW
+    published: "2026-02-06"
+    accessed: "2026-12-25"
+  - key: nhs-burn
+    title: "Burns and scalds"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/burns-and-scalds/"
+    type: government
+    lang: en
+    published: "2026-03-31"
+    accessed: "2026-12-25"
+  - key: mlp-burn
+    title: "Burns"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/burns.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhi-yb
+    title: "114 年度全民健康保險醫療統計年報（門、住診合計，表 4 人數）"
+    publisher: "衛生福利部統計處"
+    url: "https://www.mohw.gov.tw/dl-104065-aac9899b-82c8-4867-aa00-b61e749c302f.html"
+    type: government
+    lang: zh-TW
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+    note: "ZIP 檔，內含「一、門、住診合計（包括急診）就診統計.xlsx」。"
+  - key: burn-tw
+    title: "A seven-year epidemiology study of 12,381 admitted burn patients in Taiwan--using the Internet registration system of the Childhood Burn Foundation"
+    publisher: "Burns"
+    url: "https://pubmed.ncbi.nlm.nih.gov/15649611/"
+    type: paper
+    lang: en
+    published: "2005-01-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名與適應症查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+  - key: cat
+    title: "全民健保重大傷病檔資料庫使用手冊（附重大傷病項目與診斷碼）"
+    publisher: "衛生福利部"
+    url: "https://www.mohw.gov.tw/dl-95542-993dc24c-545f-4c24-96c9-e61c9a7c3c17.html"
+    type: government
+    lang: zh-TW
+    published: "2026-01-27"
+    accessed: "2026-12-25"
+  - key: burn-vitc
+    title: "High-Dose Intravenous Vitamin C and Mortality and Organ Dysfunction in Severe Burn Injury: The VICTORY Randomized Clinical Trial"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42267875/"
+    type: paper
+    lang: en
+    published: "2026-09-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: burn-bbd
+    title: "Bromelain-based enzymatic debridement versus standard of care in deep partial- and full-thickness burns: A systematic review and meta-analysis of randomized controlled trials"
+    publisher: "Burns"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42520422/"
+    type: paper
+    lang: en
+    published: "2026-07-22"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-24
+  checkedBy: disease-checker-y
+  checkedOn: "2026-12-25"
+  notes: "逐句核對急救步驟，補上英國做法的差異與不要貼黏性敷料，刪掉來源沒有的「先撥 119」次序；核對年報人數與許可證"
