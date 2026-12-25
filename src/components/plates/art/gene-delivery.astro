@@ -16,21 +16,27 @@ const pics = import.meta.glob<{ default: ImageMetadata }>('../../../assets/anato
 const photo = (id: string, [x, y, w, h]: readonly number[], cls = '') =>
   (['light', 'dark'] as const).map((t) => `<image href="${pics[`../../../assets/anatomy/${id}-${t}.avif`]!.default.src}" x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="none" class="only-${t} ${cls}"/>`).join('');
 const rnd = seeded(23);
-// very faint tissue behind everything: cells around jittered points, each cut out by the lines half way to its neighbours
-const seeds: [number, number][] = [];
-for (let j = 0; j < 14; j++) for (let i = 0; i < 17; i++) seeds.push([-110 + i * 88 + (j % 2) * 44 + (rnd() - 0.5) * 44, -190 + j * 82 + (rnd() - 0.5) * 40]);
-const cells = seeds.map(([x, y], n) => {
+// very faint tissue behind everything: cells around jittered points, each cut out by the lines half way to its neighbours;
+// one patch of 6 × 6 cells that fits onto itself on all sides, repeated as a pattern (238 single cells weighed 12 KB)
+const TW = 528, TH = 492, r1 = (v: number) => String(Math.round(v)), pair = (a: number, b: number) => `${r1(a)}${Math.round(b) < 0 ? '' : ' '}${r1(b)}`;
+const base = Array.from({ length: 36 }, (_, n) => ({ x: (n % 6) * 88 + (Math.floor(n / 6) % 2) * 44 + (rnd() - 0.5) * 44, y: Math.floor(n / 6) * 82 + (rnd() - 0.5) * 40, cx: (rnd() - 0.5) * 16, cy: (rnd() - 0.5) * 16, r: 9 + rnd() * 5 }));
+const seeds = [-1, 0, 1].flatMap((a) => [-1, 0, 1].flatMap((b) => base.map((q) => ({ ...q, x: q.x + a * TW, y: q.y + b * TH }))));
+const cells = seeds.map(({ x, y, cx, cy, r }, n) => {
+  if (x < -70 || x > TW + 70 || y < -70 || y > TH + 70) return '';
   let poly: [number, number][] = [[x - 90, y - 90], [x + 90, y - 90], [x + 90, y + 90], [x - 90, y + 90]];
-  seeds.forEach(([u, v], k) => {
+  seeds.forEach(({ x: u, y: v }, k) => {
     if (k === n || Math.hypot(u - x, v - y) > 190) return;
     const mx = (x + u) / 2, my = (y + v) / 2, dx = u - x, dy = v - y, side = (p: readonly number[]) => (p[0]! - mx) * dx + (p[1]! - my) * dy, next: [number, number][] = [];
     poly.forEach((p, i) => { const q = poly[(i + 1) % poly.length]!, a = side(p), c = side(q); if (a <= 0) next.push(p); if (a < 0 !== c < 0) { const t = a / (a - c); next.push([p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t]); } });
     poly = next;
   });
-  const shrink = 0.86, at = (p: readonly number[]) => [x + (p[0]! - x) * shrink, y + (p[1]! - y) * shrink] as const, P = poly.map(at), mid = (a: readonly number[], c: readonly number[]) => `${((a[0]! + c[0]!) / 2).toFixed(0)} ${((a[1]! + c[1]!) / 2).toFixed(0)}`;
-  return `<path d="M${mid(P.at(-1)!, P[0]!)}${P.map((p, i) => `Q${p[0].toFixed(0)} ${p[1].toFixed(0)} ${mid(p, P[(i + 1) % P.length]!)}`).join('')}Z"/><circle cx="${(x + (rnd() - 0.5) * 16).toFixed(0)}" cy="${(y + (rnd() - 0.5) * 16).toFixed(0)}" r="${(9 + rnd() * 5).toFixed(0)}"/>`;
+  const P = poly.map((p) => [Math.round(x + (p[0] - x) * 0.86), Math.round(y + (p[1] - y) * 0.86)] as const), mid = (a: readonly number[], c: readonly number[]) => [Math.round((a[0]! + c[0]!) / 2), Math.round((a[1]! + c[1]!) / 2)] as const;
+  if (P.every((p) => p[0] < 0) || P.every((p) => p[0] > TW) || P.every((p) => p[1] < 0) || P.every((p) => p[1] > TH)) return '';
+  const first = mid(P.at(-1)!, P[0]!); let from: readonly number[] = first;
+  const d = P.map((p, i) => { const to = mid(p, P[(i + 1) % P.length]!), t = `q${pair(p[0] - from[0]!, p[1] - from[1]!)} ${pair(to[0] - from[0]!, to[1] - from[1]!)}`; from = to; return t; }).join('');
+  return `<path d="M${pair(first[0], first[1])}${d}Z"/><circle cx="${r1(x + cx)}" cy="${r1(y + cy)}" r="${r1(r)}"/>`;
 }).join('');
-const ground = `<g class="gd__tissue">${cells}</g>`;
+const ground = `<defs><pattern id="gd-cells" width="${TW}" height="${TH}" patternUnits="userSpaceOnUse"><g class="gd__tissue">${cells}</g></pattern></defs><rect x="-240" y="-300" width="1800" height="1300" fill="url(#gd-cells)"/>`;
 const BODY = [-40, 6, 470, 697] as const;
 const body = `<defs><linearGradient id="gd-g" x1="0" y1="600" x2="0" y2="700" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="gd-m" maskUnits="userSpaceOnUse" x="-60" y="-40" width="520" height="760"><rect x="-60" y="-40" width="520" height="760" fill="url(#gd-g)"/></mask></defs><g mask="url(#gd-m)">${photo('gd-body', BODY)}</g>`;
 const tile = (n: number, id: string, r: readonly number[]) => photo(id, r, `gd__t gd__t${n}`);
