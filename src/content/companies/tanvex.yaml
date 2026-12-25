@@ -1,0 +1,115 @@
+depth: brief
+name: "Tanvex BioPharma"
+nameZh: 泰福生技
+aliases: ["泰福", "泰福-KY", "6541", "Bora Biologics"]
+website: https://www.tanvex.com
+hq: { cityZh: 新竹縣竹北市, country: TW }
+region: TW
+founded: 2013
+ownership: listed
+listings:
+  - { exchange: TWSE, ticker: "6541" }
+primarySegment: cdmo
+segments: [cdmo, generics-biosimilars]
+role: "從生物相似藥轉做生物藥代工的公司，工廠在竹北與聖地牙哥，最大法人股東是保瑞"
+summary: "泰福原本以開發生物相似藥為主。白血球生長針劑 Nypozi 在 2024 年取得美國核准，現在由 Cipla 在美國銷售，泰福供貨並分潤。2025 年 1 月它合併保瑞藥業旗下的保瑞生技，改用「Bora Biologics」的名字替客戶開發、生產抗體等生物藥，保瑞董事長盛保熙也接任董事長；不過泰福是保瑞的關係企業，營收不併入保瑞。第二個自有產品是乳癌用藥 trastuzumab 的生物相似藥 TX05：2026 年 6 月 FDA 要求委外製劑廠先改善設施，沒有核准，泰福 7 月補件重送，到 12 月還沒有核准。"
+products:
+  - name: "Bora Biologics"
+    nameZh: "生物藥代工（CDMO）"
+    category: 委託開發製造
+    description: "從細胞株、製程開發做到商業量產；竹北做前期開發，聖地牙哥廠通過 FDA 查核，可做商業生產。"
+    src: merger
+  - name: "Nypozi (filgrastim-txid)"
+    category: 生物相似藥
+    description: "參考藥是 Neupogen，用來刺激白血球生成。美國由 Cipla 負責行銷，泰福收供貨款並分享利潤。"
+    src: cipla
+  - name: "TX05 (trastuzumab)"
+    category: 生物相似藥（美國尚未核准）
+    description: "乳癌標靶藥 Herceptin 的生物相似藥。2026 年 6 月沒有過關，公司說 FDA 的意見針對委外製劑廠的設施，沒有質疑產品本身。"
+    src: tx05
+facts:
+  - { label: "董事長", value: "盛保熙（兼任保瑞董事長）", asOf: "2025-03-27", src: board, basis: company }
+  - { label: "和保瑞的關係", value: "營收不併入保瑞合併營收", asOf: "2026-09-23", src: not-consolidated, basis: media }
+  - { label: "聖地牙哥廠新增產能", value: "兩座 2,000 公升反應器", asOf: "2026-03-19", src: conf-2026-03, basis: company, note: "2026 年第一季到位" }
+relationships:
+  - { company: bora, type: partner, note: "2025 年合併保瑞生技後，保瑞成為泰福最大法人股東；合併案公布時預計持股約 30.5%", src: egm }
+timeline:
+  - { date: "2024-06-28", title: "Nypozi 取得美國 FDA 核准", kind: approval, src: fda-nypozi }
+  - { date: "2025-01-20", title: "完成合併保瑞生技，代工業務改用 Bora Biologics 品牌", kind: acquisition, src: merger }
+  - { date: "2025-06-30", title: "把 Nypozi 的美國行銷授權給 Cipla 子公司", kind: deal, src: cipla }
+  - { date: "2026-07-24", title: "TX05 補件後重新向 FDA 送審", detail: "FDA 6 月要求委外製劑廠先改善設施，沒有核准；公司說改善已完成。", kind: milestone, src: tx05-resubmit }
+sources:
+  - key: merger
+    title: "強強聯手！泰福生技合併保瑞生技 台灣最大國際級CDMO戰隊成軍"
+    publisher: "NOWnews 今日新聞"
+    url: "https://www.nownews.com/news/6637232"
+    type: news
+    lang: zh-TW
+    published: "2025-01-20"
+    accessed: "2026-12-25"
+  - key: board
+    title: "Press Releases（2025-03-27 董事會改選，Bobby Sheng 任董事長）"
+    publisher: "Tanvex BioPharma"
+    url: "https://www.tanvex.com/news.php"
+    type: press-release
+    lang: en
+    accessed: "2026-12-25"
+  - key: egm
+    title: "泰福通過合併保瑞生技案 拚共造國際CDMO戰隊"
+    publisher: "旺得富理財網"
+    url: "https://wantrich.chinatimes.com/news/20241015900461-420101"
+    type: news
+    lang: zh-TW
+    published: "2024-10-15"
+    accessed: "2026-12-25"
+  - key: tx05
+    title: "泰福申請乳癌生物相似藥美國藥證 美FDA要求補件"
+    publisher: "中央社"
+    url: "https://www.cna.com.tw/news/afe/202606250183.aspx"
+    type: news
+    lang: zh-TW
+    published: "2026-06-25"
+    accessed: "2026-12-25"
+  - key: conf-2026-03
+    title: "保瑞法說會／董座盛保熙：去年為公司整合年 今年起重啟國際併購腳步"
+    publisher: "經濟日報"
+    url: "https://money.udn.com/money/story/5607/9391921"
+    type: news
+    lang: zh-TW
+    published: "2026-03-20"
+    accessed: "2026-12-25"
+  - key: fda-nypozi
+    title: "openFDA drugsfda：NYPOZI（BLA761126）"
+    publisher: "U.S. FDA"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:nypozi&limit=2"
+    type: regulator
+    lang: en
+    published: "2024-06-28"
+    accessed: "2026-12-25"
+  - key: cipla
+    title: "泰福生技首個生物相似藥進軍美國！旗下 Tanvex USA 與 Cipla 簽授權"
+    publisher: "TechNews 科技新報"
+    url: "https://finance.technews.tw/2025/06/30/tanvex-usa/"
+    type: news
+    lang: zh-TW
+    published: "2025-06-30"
+    accessed: "2026-12-25"
+  - key: tx05-resubmit
+    title: "泰福-KY 代子公司公告向美國 FDA 提交生物相似藥 TX05 藥證申覆資料"
+    publisher: "公開資訊觀測站重大訊息／MoneyDJ 轉載"
+    url: "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=bb6e8cc6-4ebc-4576-8b15-b4078e8fd011"
+    type: filing
+    lang: zh-TW
+    published: "2026-07-27"
+    accessed: "2026-12-25"
+  - key: not-consolidated
+    title: "大分子平台價值鏈加速延伸 保瑞CDMO業務添新動能"
+    publisher: "MoneyDJ 理財網"
+    url: "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=93404f94-20fd-4a5c-9623-840e94984593"
+    type: news
+    lang: zh-TW
+    published: "2026-09-23"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: writer-tw-5, checkedBy: checker-tw-5, checkedOn: "2026-12-25" }

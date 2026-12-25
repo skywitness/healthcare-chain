@@ -1,0 +1,93 @@
+depth: brief
+name: "Applied BioCode"
+nameZh: 瑞磁生技
+aliases: ["ABC-KY", "瑞磁", "6598", "BioCode"]
+website: https://www.apbiocode.com/tw/
+hq: { cityZh: 臺北市內湖區, country: TW }
+region: TW
+founded: 2016
+ownership: listed
+listings:
+  - { exchange: TWSE, ticker: "6598" }
+primarySegment: diagnostics-imaging
+segments: [diagnostics-imaging]
+role: "做多重病原體檢測的公司：一份檢體同時查多種病菌，主要賣給美國大型實驗室"
+summary: "拉肚子或呼吸道感染可能由十幾種病原體引起，瑞磁的產品讓實驗室用一份檢體一次查完。關鍵是帶有數位條碼的微小磁珠，每種條碼對應一個檢測目標。腸胃道與呼吸道兩套檢測都有美國 FDA 許可，客戶以美國實驗室為主。另一門生意是把磁珠賣給動物檢測大廠愛德士（IDEXX），用在寵物檢測，2025 年約占營收 35%。前身公司 2008 年在美國成立，現在的控股公司設於 2016 年。"
+products:
+  - name: "BioCode Gastrointestinal Pathogen Panel (GPP)"
+    nameZh: "腸胃道多元檢測套組"
+    category: 體外診斷試劑
+    description: "一次檢測並區分 17 種造成腸胃道感染的細菌、病毒與寄生蟲，在美國與台灣都有上市許可。"
+    src: site
+  - name: "BioCode Respiratory Pathogen Panel (RPP)"
+    nameZh: "呼吸道多元檢測套組"
+    category: 體外診斷試劑
+    description: "檢測上呼吸道感染的常見病毒與細菌；2026 年 5 月新版獲 FDA 許可，可搭配賽默飛的核酸萃取儀使用。"
+    src: rpp-2026
+  - name: "BioCode MDx-3000"
+    nameZh: "全自動分子診斷系統"
+    category: 檢驗儀器
+    description: "讓檢驗所大量上機的自動化檢測機台。2026 年 12 月和美國 HealthTrackRx 的合約，就是出租機台、持續供應試劑。"
+    src: healthtrackrx
+  - name: "Barcoded Magnetic Beads (BMB)"
+    nameZh: "數位生物條碼磁珠"
+    category: 檢測原料
+    description: "用半導體製程做出的條碼磁珠，最多 4,096 種條碼，也供應給愛德士做寵物檢測。"
+    src: about
+facts:
+  - { label: "愛德士占營收", value: "約 35%", asOf: "2025", src: bt-2026, basis: media, note: "今周刊 2026 年 7 月報導" }
+relationships:
+  - { company: thermo-fisher, type: partner, note: "呼吸道檢測新版搭配賽默飛 KingFisher 核酸萃取儀取得 FDA 許可", src: rpp-2026 }
+timeline:
+  - { date: "2025-01-10", title: "腸胃道檢測套組新版取得 FDA 510(k) 許可", kind: approval, src: fda-510k }
+  - { date: "2026-05-01", title: "呼吸道檢測套組新版取得 FDA 510(k) 許可", kind: approval, src: fda-510k }
+  - { date: "2026-12-12", title: "和美國檢驗公司 HealthTrackRx 簽四年供貨合約", detail: "供應傳染病檢測試劑，並出租 MDx-3000 機台。", kind: deal, src: healthtrackrx }
+sources:
+  - key: site
+    title: "瑞磁生技集團首頁（產品介紹）"
+    publisher: "Applied BioCode"
+    url: "https://www.apbiocode.com/tw/"
+    type: company-site
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: about
+    title: "關於我們"
+    publisher: "Applied BioCode"
+    url: "https://www.apbiocode.com/tw/%e9%97%9c%e6%96%bc%e6%88%91%e5%80%91/"
+    type: company-site
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: fda-510k
+    title: "openFDA 510(k)：申請人 Applied BioCode"
+    publisher: "U.S. FDA"
+    url: "https://api.fda.gov/device/510k.json?search=applicant:%22applied+biocode%22&limit=30&sort=decision_date:desc"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: rpp-2026
+    title: "瑞磁呼吸道檢測新品獲美 FDA 上市許可"
+    publisher: "聯合新聞網"
+    url: "https://udn.com/news/story/7241/9479714"
+    type: news
+    lang: zh-TW
+    published: "2026-05-04"
+    accessed: "2026-12-25"
+  - key: bt-2026
+    title: "逛超市逛出「全球唯一」生技專利，瑞磁獨家技術獲 FDA 認證，長征 18 年首度虧轉盈（今周刊）"
+    publisher: "TechNews 科技新報"
+    url: "https://finance.technews.tw/2026/07/25/applied-biocodesupermarket-inspired-globally-unique-biotech-patent-exclusive-fda-approval-first-profit-18-year/"
+    type: news
+    lang: zh-TW
+    published: "2026-07-25"
+    accessed: "2026-12-25"
+  - key: healthtrackrx
+    title: "ABC-KY 代子公司公告與 HealthTrackRx 簽訂供貨合約"
+    publisher: "公開資訊觀測站重大訊息／MoneyDJ 轉載"
+    url: "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=2dbeeef0-4d42-44b8-872b-28d3ccbd3aa8"
+    type: filing
+    lang: zh-TW
+    published: "2026-12-13"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: writer-tw-5, checkedBy: checker-tw-5, checkedOn: "2026-12-25" }

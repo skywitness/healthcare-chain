@@ -1,0 +1,95 @@
+depth: brief
+name: "Foresee Pharmaceuticals"
+nameZh: 逸達生技
+aliases: ["逸達", "6576", "Foresee", "Camcevi"]
+website: https://www.foreseepharma.com
+hq: { cityZh: 臺北市南港區, country: TW }
+region: TW
+founded: 2013
+ownership: listed
+listings:
+  - { exchange: TPEx, ticker: "6576" }
+primarySegment: biotech
+segments: [biotech]
+role: "做長效針劑的新藥公司，攝護腺癌針劑康紓維已在美國、歐盟、台灣與中國核准"
+summary: "逸達的專長是長效針劑：讓藥打進皮下後慢慢釋放。攝護腺癌用藥康紓維（Camcevi）已在美國、歐盟和台灣核准，2026 年 10 月再宣布獲中國核准，美國由 Accord、中國由長春金賽藥業銷售。同一種成分也想用在兒童中樞性性早熟，第三期試驗已完成，公司預計 2027 年第一季向美國送件。其他新藥在 2026 年陸續授權出去：1 月是 MMP-12 抑制劑，12 月是口服藥 mirivadelgat，公司集中資源做針劑。"
+products:
+  - name: "Camcevi (leuprolide)"
+    nameZh: "康紓維"
+    category: 長效針劑（已上市）
+    description: "抑制男性荷爾蒙的攝護腺癌用藥。成分是老藥 leuprolide，逸達做的是不必現場調配的長效配方；台灣 2023 年取得許可證。"
+    src: tfda
+  - name: "Camcevi ETM"
+    category: 長效針劑（美國核准）
+    description: "同成分的另一種劑型，2025 年 8 月獲美國 FDA 核准用於晚期攝護腺癌，由 Accord 持有藥證。"
+    src: fda
+  - name: "FP-001 for central precocious puberty"
+    category: 長效針劑（待送件）
+    description: "同一種成分用在兒童中樞性性早熟，第三期試驗收 94 人、沒有對照組。台灣與美國都還沒核准這項用途。"
+    src: ct-cpp
+  - name: "Mirivadelgat (FP-045)"
+    category: 口服候選藥（第二期）
+    description: "ALDH2 活化劑，正在做間質性肺病相關肺高壓的第二期試驗，全球權利已授權給 Mitovera，這家公司是逸達的關係人 QPS 新設立的。"
+    src: related-party
+timeline:
+  - { date: "2025-08-25", title: "Camcevi ETM 取得美國 FDA 核准", kind: approval, src: fda }
+  - { date: "2026-01-08", title: "把 MMP-12 抑制劑全球權利授權給 Primevera", detail: "另取得 Primevera 19% 股權與個位數百分比的權利金。", kind: deal, upfront: "1,000 萬美元", milestones: "最高 5.745 億美元", src: primevera }
+  - { date: "2026-10-12", title: "宣布康紓維獲中國藥監單位核准用於晚期攝護腺癌", kind: approval, src: china }
+  - { date: "2026-12-23", title: "把 ALDH2 活化劑全球權利授權給關係人設立的 Mitovera", detail: "經股東臨時會通過；另取得 Mitovera 19% 股權與個位數百分比的權利金。", kind: deal, upfront: "500 萬美元", milestones: "最高 4.73 億美元", src: mitovera }
+sources:
+  - key: mitovera
+    title: "Foresee Announces Global Licensing Agreement for ALDH2 Activators with Mitovera Therapeutics"
+    publisher: "Foresee Pharmaceuticals"
+    url: "https://www.foreseepharma.com/en/news/category/press_releases/foresee_pharmaceuticals_announces_global_licensing_agreement_for_aldh2_activators_with_mitovera_therapeutics_llc"
+    type: press-release
+    lang: en
+    published: "2026-12-23"
+    accessed: "2026-12-25"
+  - key: china
+    title: "Foresee Announces China NMPA Approval of CAMCEVI"
+    publisher: "Foresee Pharmaceuticals"
+    url: "https://www.foreseepharma.com/en/news/category/press_releases/foresee_pharmaceuticals_announces_china_nmpa_approval_of_camcevi__42_mg_for_the_treatment_of_advanced_prostate_cancer__changchun_genescience_pharmaceutical_will_commercialize_in_china"
+    type: press-release
+    lang: en
+    published: "2026-10-12"
+    accessed: "2026-12-25"
+  - key: fda
+    title: "openFDA drugsfda：CAMCEVI KIT（NDA211488）與 CAMCEVI ETM（NDA219745）"
+    publisher: "U.S. FDA"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:camcevi&limit=5"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "藥品許可證資料集（未註銷藥品許可證）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.fda.gov.tw/data/opendata/export/36/csv"
+    type: regulator
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: ct-cpp
+    title: "Efficacy, Safety, and Pharmacokinetics of Leuprolide Mesylate in Subjects With Central Precocious Puberty（NCT05493709）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05493709"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: primevera
+    title: "Taiwan's Foresee Pharma inks $584.5M deal with Primevera Therapeutics"
+    publisher: "BioSpectrum Asia"
+    url: "https://www.biospectrumasia.com/news/123/27073/taiwans-foresee-pharma-inks-584-5m-deal-with-primevera-therapeutics.html"
+    type: news
+    lang: en
+    published: "2026-01"
+    accessed: "2026-12-25"
+  - key: related-party
+    title: "逸達（補充公告）董事會決議將 ALDH2 活化劑授權予關係人"
+    publisher: "逸達生物科技重大訊息／GeneOnline 轉載"
+    url: "https://geneonline.news/逸達-6576-補充公告-本公司董事會決議通過將aldh2活化/"
+    type: filing
+    lang: zh-TW
+    published: "2026-11-13"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: writer-tw-5, checkedBy: checker-tw-5, checkedOn: "2026-12-25" }

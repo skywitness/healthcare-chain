@@ -1,0 +1,102 @@
+depth: brief
+name: "Handa Pharmaceuticals"
+nameZh: 漢達生技
+aliases: ["漢達", "6620", "漢達生技醫藥", "Phyrago", "Omcazio"]
+website: https://handapharma.com.tw
+hq: { cityZh: 臺南市新市區, country: TW }
+region: TW
+founded: 2014
+ownership: listed
+listings:
+  - { exchange: TPEx, ticker: "6620" }
+primarySegment: generics-biosimilars
+segments: [generics-biosimilars, biotech]
+role: "改良現有藥物劑型的公司，兩個癌症標靶藥 Phyrago 與 Omcazio 已獲美國核准"
+summary: "漢達做的是「改良型」的藥：成分是別人發明的，它換配方與劑型，再到美國申請藥證。白血病標靶藥 Phyrago 2025 年 10 月在美國上市，由 Cycle 銷售。第二個標靶藥 Omcazio 用於晚期腎細胞癌、肝癌等，2026 年 9 月取得美國 FDA 核准。12 月董事會決定在美國自己賣，但原廠 Exelixis 在 11 月再次提告專利侵權，官司還沒結束；公司說上市準備已進入收尾。兩個藥在台灣都還沒有許可證，已先找好經銷夥伴。"
+products:
+  - name: "Phyrago (dasatinib)"
+    category: 改良型新藥（美國上市）
+    description: "用於慢性骨髓性白血病與部分急性淋巴性白血病的標靶藥，2025 年由漢達買下藥證，美國由 Cycle 銷售。台灣未核准。"
+    src: history
+  - name: "Omcazio (cabozantinib)"
+    category: 改良型新藥（美國核准）
+    description: "用於晚期腎細胞癌、曾用過 sorafenib 的肝癌等。有效成分和原廠藥 Cabometyx 一樣是 cabozantinib，但換了鹽類與配方。台灣未核准。"
+    src: fda-label
+  - name: "Tascenso ODT (fingolimod)"
+    category: 改良型新藥（美國上市）
+    description: "多發性硬化症用藥的口溶錠，由 Cycle 在美國銷售。"
+    src: history
+  - name: "Varenicline"
+    nameZh: "戒菸輔助劑（學名藥）"
+    category: 學名藥
+    description: "2025 年 5 月獲美國核准；台灣授權瑩碩生技，2026 年以「快戒士」之名取得許可證。"
+    src: history
+facts:
+  - { label: "台灣許可證", value: "Phyrago、Omcazio 都還沒有", asOf: "2026-12-25", src: tfda, basis: official }
+  - { label: "Omcazio 美國核准日", value: "2026 年 9 月 3 日", asOf: "2026-09-03", src: fda, basis: official }
+relationships:
+  - { company: orient-europharma, type: partner, note: "友華取得 Omcazio 在台灣與東南亞的獨家經銷權", src: omcazio-2026-12 }
+  - { company: orient-pharma, type: supplier, note: "友霖是 Omcazio 的委外生產廠", src: omcazio-2026-12 }
+  - { company: scinopharm, type: partner, note: "台灣神隆 2025 年以私募入股，成為策略投資人", src: history }
+timeline:
+  - { date: "2025-10", title: "Phyrago 在美國上市", kind: product, src: history }
+  - { date: "2026-09-03", title: "Omcazio 取得美國 FDA 最終核准", detail: "FDA 同時駁回原廠提出的公民訴願。", kind: approval, src: approval-news }
+  - { date: "2026-11-03", title: "原廠 Exelixis 再次在美國提告 Omcazio 專利侵權", detail: "案件在德拉瓦州聯邦地方法院；Exelixis 7 月的第一次訴訟已在 8 月自行撤回。", kind: other, src: lawsuit }
+  - { date: "2026-12-17", title: "董事會決定 Omcazio 在美國自行銷售", detail: "還沒有上市；公司說準備工作已進入收尾階段。", kind: milestone, src: omcazio-2026-12 }
+sources:
+  - key: omcazio-2026-12
+    title: "漢達生技宣布OMCAZIO™ 採美國自行銷售策略，並攜手友華生技布局東南亞及台灣市場"
+    publisher: "漢達生技"
+    url: "https://handapharma.com.tw/%e6%bc%a2%e9%81%94%e7%94%9f%e6%8a%80%e5%ae%a3%e5%b8%83omcazio-%e6%8e%a1%e7%be%8e%e5%9c%8b%e8%87%aa%e8%a1%8c%e9%8a%b7%e5%94%ae%e7%ad%96%e7%95%a5%ef%bc%8c%e4%b8%a6%e6%94%9c%e6%89%8b%e5%8f%8b/"
+    type: press-release
+    lang: zh-TW
+    published: "2026-12-22"
+    accessed: "2026-12-25"
+  - key: history
+    title: "沿革與里程碑"
+    publisher: "漢達生技"
+    url: "https://handapharma.com.tw/about/history/"
+    type: company-site
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: approval-news
+    title: "漢達抗癌新藥獲美最終核准"
+    publisher: "旺得富理財網"
+    url: "https://wantrich.chinatimes.com/news/20260907900201-420101"
+    type: news
+    lang: zh-TW
+    published: "2026-09-07"
+    accessed: "2026-12-25"
+  - key: fda
+    title: "openFDA drugsfda：OMCAZIO（NDA220613）"
+    publisher: "U.S. FDA"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:omcazio&limit=5"
+    type: regulator
+    lang: en
+    published: "2026-09-03"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "藥品許可證資料集（未註銷藥品許可證）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.fda.gov.tw/data/opendata/export/36/csv"
+    type: regulator
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: fda-label
+    title: "openFDA 藥品仿單：OMCAZIO"
+    publisher: "U.S. FDA"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:omcazio&limit=1"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: lawsuit
+    title: "原廠再提專利訴訟，漢達HND-039商業計畫受關注"
+    publisher: "MoneyDJ 理財網"
+    url: "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=54390268-1204-4e6e-964b-7ea92af39786"
+    type: news
+    lang: zh-TW
+    published: "2026-11-05"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: writer-tw-5, checkedBy: checker-tw-5, checkedOn: "2026-12-25" }

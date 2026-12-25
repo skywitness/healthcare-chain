@@ -1,0 +1,95 @@
+depth: brief
+name: "Medeon Biodesign"
+nameZh: 益安生醫
+aliases: ["益安", "6499", "Medeon"]
+website: https://www.medeonbiodesign.com
+hq: { cityZh: 臺北市士林區, country: TW }
+region: TW
+founded: 2012
+ownership: listed
+listings:
+  - { exchange: TPEx, ticker: "6499" }
+primarySegment: medical-devices
+segments: [medical-devices]
+role: "自己開發微創手術器材，也替國際醫材廠設計並代工球囊與導管的公司"
+summary: "益安有兩條路。一條是自己開發微創手術器材，再賣掉或授權：血管止血裝置 Cross-Seal 在 2018 年讓與日本 Terumo，2023 年由 Terumo 的美國公司取得核准，但 2025 年 Terumo 提出放棄里程碑的通知，後續款項還在協商。另一條是透過子公司益興生醫，替國際大廠與新創代工醫療球囊、導管與成品組裝。2025 年「委託研究收入」占營收 69%，最大一家客戶就占 46%。自有產品裡走最遠的是攝護腺肥大用的 Urocross，2026 年先後取得美國與台灣上市許可，10 月在美國完成第一例商業使用。"
+products:
+  - name: "Urocross"
+    nameZh: "「悠樂舒」擴張系統"
+    category: 泌尿科醫材
+    description: "給攝護腺肥大、排尿困難的男性用：用膀胱鏡把擴張器放進攝護腺部位，之後再取出，不是永久植入。由子公司意能生技（Prodeon）開發。"
+    src: urocross
+  - name: "Duett"
+    nameZh: "胸主動脈修復醫材"
+    category: 心血管醫材（試驗中）
+    description: "開胸手術時用來接合人工血管與自體血管，目標是少花縫合時間。美國第二階段樞紐試驗進行中，還沒上市。"
+    src: milestones
+  - name: "Cross-Seal"
+    nameZh: "大口徑心導管術後止血裝置"
+    category: 心血管醫材（已讓與）
+    description: "心導管手術後縫合大腿動脈傷口的裝置，全球權利已讓與 Terumo。2025 年 5 月 Terumo 提出「里程碑放棄通知」，益安說合約仍有效，雙方還在協商。"
+    src: ar2025
+  - name: "Medical balloon and catheter CDMO"
+    nameZh: "醫療球囊與導管代工"
+    category: 醫材代工
+    description: "在美國就近服務客戶、在台灣放大量產，替醫材公司做球囊、導管、半成品與成品組裝。"
+    src: ar2025
+facts:
+  - { label: "委託研究收入占營收", value: "69.08%", asOf: "2025-12-31", src: ar2025, basis: company, note: "其餘 30.92% 為商品銷售" }
+  - { label: "Cross-Seal 美國核准日", value: "2023 年 9 月 26 日", asOf: "2023-09-26", src: fda-pma, basis: official, note: "申請人是 Terumo Medical" }
+relationships:
+  - { company: center-lab, type: partner, note: "晟德大藥廠是益安最大股東，2025 年報載占兩席董事", src: ar2025 }
+timeline:
+  - { date: "2025-08", title: "Duett 獲 FDA 同意執行第二階段樞紐試驗", kind: trial, src: milestones }
+  - { date: "2026-03-12", title: "Urocross 取得美國 FDA 510(k) 許可", kind: approval, src: fda-510k }
+  - { date: "2026-10", title: "Urocross 在美國完成第一例商業使用", kind: product, src: milestones }
+  - { date: "2026-10-28", title: "Urocross 以「悠樂舒」之名取得台灣醫療器材許可證", detail: "申請商是益安的全資子公司益創生醫，公司 11 月 4 日對外宣布。", kind: approval, src: tfda-device }
+sources:
+  - key: ar2025
+    title: "114 年度年報"
+    publisher: "益安生醫"
+    url: "https://www.medeonbiodesign.com/wp-content/uploads/2026/07/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1%E4%B8%8A%E5%82%B3%E6%AA%94.pdf"
+    type: annual-report
+    lang: zh-TW
+    published: "2026"
+    accessed: "2026-12-25"
+  - key: milestones
+    title: "公司大事紀"
+    publisher: "益安生醫"
+    url: "https://www.medeonbiodesign.com/we-milestones/?lang=zh"
+    type: company-site
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: urocross
+    title: "Urocross 產品頁"
+    publisher: "益安生醫"
+    url: "https://www.medeonbiodesign.com/urocross/?lang=zh"
+    type: company-site
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: fda-510k
+    title: "openFDA 510(k)：Urocross Expander System（K253525）"
+    publisher: "U.S. FDA"
+    url: "https://api.fda.gov/device/510k.json?search=device_name:urocross&limit=3"
+    type: regulator
+    lang: en
+    published: "2026-03-12"
+    accessed: "2026-12-25"
+  - key: fda-pma
+    title: "openFDA PMA：Cross-Seal（P210017，Terumo Medical Corporation）"
+    publisher: "U.S. FDA"
+    url: "https://api.fda.gov/device/pma.json?search=trade_name:%22cross-seal%22&limit=5"
+    type: regulator
+    lang: en
+    published: "2023-09-26"
+    accessed: "2026-12-25"
+  - key: tfda-device
+    title: "醫療器材許可證資料集（衛部醫器輸字第 039223 號）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.fda.gov.tw/data/opendata/export/68/csv"
+    type: regulator
+    lang: zh-TW
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: writer-tw-5, checkedBy: checker-tw-5, checkedOn: "2026-12-25" }
