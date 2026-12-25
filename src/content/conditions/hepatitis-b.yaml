@@ -1,0 +1,484 @@
+kind: disease
+nameZh: B 型肝炎
+nameEn: Hepatitis B
+aliases:
+  - B 肝
+  - 慢性 B 型肝炎
+  - B 肝帶原
+  - HBV
+group: liver-gall-pancreas
+depth: full
+codes:
+  icd10:
+    - B16
+    - B18.0
+    - B18.1
+  orpha: []
+spot: m-torso-liver
+picture: liver
+oneLiner: B 型肝炎病毒感染肝臟；慢性感染會提高肝硬化和肝癌風險
+summary: B 型肝炎靠血液和體液傳染，嬰兒時期感染的人約 95% 會變成慢性。它通常沒有感覺，卻是台灣肝硬化與肝癌的主因之一。台灣從 1986 年起讓新生兒全面打疫苗，40 到 79 歲的陽性率已從 2011 年的 15.6% 降到 2026 年的 8.5%。口服藥能壓住病毒、降低肝癌風險，但很難根除。2026 年台灣核准了一種新藥，有機會讓部分病人停藥。
+mechanism:
+  text: 病毒鑽進肝細胞後，會在細胞核裡留下一份穩定的環狀 DNA（cccDNA），像藏在保險箱裡的母片，隨時能印出新的病毒。現有的口服藥能擋住病毒複製，卻動不了這份母片，所以停藥後病毒可能捲土重來。病毒長年活躍會讓肝臟反覆發炎、結疤，最後可能變成肝硬化或肝癌。血液裡的病毒量愈高，日後得肝癌的機會愈大。
+  src:
+    - cccdna
+    - reveal
+    - niddk-hbv
+types:
+  - name: 急性 B 型肝炎
+    nameEn: Acute hepatitis B
+    text: 剛感染後的短期發炎，可能完全沒有症狀，也可能持續幾週。多數健康的成人會自己清除病毒。
+    src:
+      - who-hbv
+      - niddk-hbv
+  - name: 慢性 B 型肝炎（帶原）
+    nameEn: Chronic hepatitis B
+    text: 血液裡的表面抗原超過 6 個月沒有消失。感染時年紀愈小，愈容易變慢性：嬰幼兒約 95%，成人不到 5%。
+    src:
+      - who-hbv
+      - nhi-hbv
+  - name: e 抗原陽性或陰性
+    nameEn: HBeAg-positive or negative
+    text: e 抗原陽性通常代表病毒多、傳染力強。驗它可以幫醫師判斷病程，也影響健保的用藥條件和停藥時機。
+    src:
+      - cdc-hbv-vac
+      - nhi-hbv
+  - name: 合併 D 型肝炎
+    nameEn: Hepatitis B and D coinfection
+    text: D 型肝炎病毒要借用 B 型肝炎的外殼才能感染肝細胞，所以只發生在有 B 型肝炎的人身上，是病毒性肝炎裡最兇的一種。
+    src:
+      - hcp-azure
+causes:
+  - text: 病毒存在血液和體液裡，經由傷口或黏膜進入身體。途徑包括共用針頭、牙刷或刮鬍刀，消毒不完全的刺青、穿耳洞與針灸，以及性行為。
+    src:
+      - cdc-hbv-qa
+  - text: 母親在生產前後傳給寶寶，是台灣 B 型肝炎盛行的重要原因，40% 到 50% 的帶原者是這樣感染的。
+    src:
+      - cdc-hbv-vac
+  - text: 帶原者的唾液裡可能有病毒，但疾病管制署說明，平常不至於因此造成感染；病毒量高時才比較需要留意。
+    src:
+      - cdc-hbv-vac
+  - text: 曾經感染過的人，在做化療、用類固醇或免疫抑制藥時，潛伏的病毒可能重新活躍，嚴重時會急性肝衰竭。
+    src:
+      - niddk-hbv
+      - nhi-hbv
+signs:
+  - text: 大部分人沒有症狀。慢性感染的人常要到幾十年後出現肝硬化等併發症，才開始覺得不對勁。
+    src:
+      - cdc-hbv-qa
+      - niddk-hbv
+  - text: 急性發作時可能食慾變差、疲倦、噁心、嘔吐、肚子不舒服，皮膚和眼白變黃，尿液變成茶色。
+    src:
+      - cdc-hbv-qa
+detection:
+  - text: 抽血驗「表面抗原」。陽性代表正在感染，持續超過 6 個月就是慢性。如果沒有感染過、表面抗體也是陰性，代表還沒有保護力，疾病管制署建議高風險的人接種疫苗。
+    src:
+      - cdc-hbv-qa
+      - nhi-hbv
+  - text: 台灣提供終身一次的免費 B、C 型肝炎抽血篩檢，對象是民國 75 年（含）以前出生、79 歲以下的人。截至 2026 年 7 月，已有超過 788 萬人做過。
+    src:
+      - hpa-hep-2026
+  - text: 確定是慢性後，再驗病毒量、肝指數（ALT）和 e 抗原，並用超音波或肝纖維化掃描看肝臟有沒有變硬。這些數字決定要不要用藥。
+    src:
+      - nhi-hbv
+      - niddk-hbv
+  - text: 慢性病人就算沒有感覺，國民健康署也提醒依醫囑每 3 到 6 個月抽血並做腹部超音波，目的是及早發現肝癌。
+    src:
+      - hpa-liver
+numbers:
+  - label: 台灣 40 到 79 歲的 B 型肝炎陽性率
+    value: 8.5%
+    asOf: '2026'
+    src: hpa-hep-2026
+    note: 2011 年是 15.6%
+    basis: official
+  - label: 台灣急性 B 型肝炎確定病例
+    value: 106 例
+    asOf: 2026-12
+    src: nidss-hbv
+    note: 2026 年截至 12 月 25 日；2025 年全年 141 例
+    basis: official
+  - label: 全球慢性感染人數
+    value: 約 2.4 億人
+    asOf: '2024'
+    src: who-hbv
+    note: 其中只有 27% 的人知道自己感染
+    basis: estimate
+  - label: 用抗病毒藥的人 7 年內得肝癌的比例
+    value: 7.3%
+    asOf: '2014'
+    src: hbv-na-tw
+    note: 台灣健保資料，沒用藥的對照組是 22.7%；各 21,595 人，不是隨機試驗
+    basis: study
+care:
+  - when: 急性感染
+    text: 沒有專門的藥，以休息、補充營養與水分為主。多數成人會自己好。少數人肝功能急速惡化，要住院，甚至評估換肝。
+    src:
+      - who-hbv
+      - niddk-hbv
+  - when: 慢性、肝臟還沒明顯發炎
+    text: 病毒量低、肝指數正常的人，先定期追蹤，不急著用藥。什麼時候該開始治療，國際指引正往「更早」調整，但還有爭議。
+    src:
+      - attention
+      - hbv-expand
+  - when: 慢性、病毒活躍又發炎
+    text: 用口服抗病毒藥 entecavir 或 tenofovir 壓住病毒，減少肝硬化和肝癌。多數人要長期吃，停藥後肝炎可能嚴重發作，美國仿單把這點列為加框警語，所以停藥要由醫師安排。
+    src:
+      - who-hbv
+      - nhi-hbv
+      - label-taf
+  - when: 已有肝硬化或要做化療
+    text: 肝硬化而且驗得到病毒的人，要長期用藥。要接受化療、rituximab 或中高劑量類固醇的帶原者，則在治療前就先吃抗病毒藥，避免病毒重新活躍。
+    src:
+      - nhi-hbv
+  - when: 懷孕
+    text: 產檢會驗表面抗原。健保給付病毒量很高的孕婦，在懷孕後期到產後短期使用抗病毒藥。母親帶原的寶寶，出生後要儘快打免疫球蛋白和第一劑疫苗。
+    src:
+      - cdc-hbv-vac
+      - nhi-hbv
+treatments:
+  - kind: vaccine
+    title: B 型肝炎疫苗
+    text: 疫苗能提供接近 100% 的保護。台灣從 1986 年 7 月起全面為新生兒接種，共三劑，第一劑在出生 24 小時內打。母親是帶原者的寶寶再加一劑免疫球蛋白。疫苗上路後，台灣兒童肝癌的發生率降到原本的四分之一到三分之一。
+    src:
+      - who-hbv
+      - cdc-hbv-vac
+      - hbv-vac-hcc
+  - kind: drug
+    title: 口服抗病毒藥
+    text: entecavir 和 tenofovir 擋住病毒複製，是目前的主力，台灣都已核准。它們能讓血液裡驗不到病毒，但很少讓表面抗原消失，所以多半要長期服用。
+    src:
+      - who-hbv
+      - hbv-options
+      - tfda
+  - kind: immuno
+    title: 長效干擾素
+    text: 注射藥，一方面抑制病毒，一方面推免疫系統一把。只有少數人能因此讓表面抗原消失，研究者也在試著拿它和新藥搭配。曾在台灣核准用於 B 型肝炎的長效干擾素珮格西施，許可證已全部註銷。
+    src:
+      - elebsiran
+      - hbv-options
+      - tfda
+  - kind: drug
+    title: 反義寡核苷酸 bepirovirsen
+    text: 皮下注射，抓住病毒的 RNA，讓它做不出表面抗原。兩項三期試驗共約 1,800 人，用藥組有 19% 到 20% 在停掉所有藥物約半年後仍驗不到病毒和表面抗原，安慰劑組是 0%。治療期間較嚴重（3 級以上）的不良事件為 16% 對 3%，美國仿單有嚴重肝臟反應與血小板過低的加框警語。
+    src:
+      - bwell
+      - hcp-bepi
+      - fda-hibsago
+  - kind: transplant
+    title: 肝臟移植
+    text: 肝硬化末期、肝衰竭或部分肝癌病人的選擇。移植後要用抗病毒藥，防止新的肝臟再被感染，台灣健保有給付。
+    src:
+      - niddk-hbv
+      - nhi-hbv
+taiwan:
+  - text: 食藥署在 2026 年 11 月 24 日核發 bepirovirsen（賀舒肝）的許可證，比美國晚約一個月。適用對象是沒有肝硬化、已用口服藥把病毒壓住至少 6 個月、而且表面抗原濃度不高的成人。截至 2026 年 12 月，健保的 B 型肝炎抗病毒藥條文還沒有列入它。
+    src:
+      - tfda
+      - nhi-hbv
+      - fda-hibsago
+  - text: 口服抗病毒藥由健保有條件給付，要看病毒量、肝指數與肝纖維化程度。一般要肝指數達正常上限 2 倍以上；肝纖維化已經嚴重的人，肝指數超過正常就可能符合。纖維化可以用掃描或抽血算出的 FIB-4 來證明，不一定要切片。
+    src:
+      - nhi-hbv
+  - text: 急性 B 型肝炎是第三類法定傳染病，醫師診斷後要通報。
+    src:
+      - nidss-hbv
+      - cdc-hbv-qa
+research:
+  - title: 停藥後能維持多久
+    stage: new
+    text: bepirovirsen 讓約五分之一的病人達到「功能性治癒」，也就是停藥後病毒和表面抗原都驗不到。這不等於病毒完全清除，肝細胞裡的 cccDNA 還在。2026 年 11 月公布的追蹤顯示，多數達標的人到第 96 週仍維持。表面抗原濃度高的人不在核准範圍內。
+    src:
+      - hcp-8nov
+      - hcp-bepi
+      - cccdna
+  - title: 小干擾 RNA 搭配干擾素
+    stage: phase2
+    text: elebsiran 讓病毒的 RNA 被分解。二期試驗中，加上長效干擾素後，停藥 24 週時有 21% 到 33% 的人表面抗原消失，只用干擾素的是 6%，但每組只有 18、19 人，還要更大的試驗才能確認。
+    src:
+      - elebsiran
+  - title: 要不要更早開始治療
+    stage: clinical
+    text: ATTENTION 試驗用已上市的 tenofovir alafenamide，在韓國和台灣收 734 位病毒量中到高、但肝指數正常或只略高的人。追蹤中位數 17.7 個月時，發生肝癌、肝功能失償或死亡的人，早用藥組有 2 人，觀察組有 9 人，還沒達到可以提前結束試驗的標準。台灣的 TORCH-B 試驗也看到，早用藥的人肝纖維化惡化較少。
+    src:
+      - attention
+      - torchb
+  - title: 直接對付 cccDNA
+    stage: phase1
+    text: 基因編輯藥 PBGENE-HBV 和表觀遺傳編輯藥 Tune-401，目標是剪掉或關掉藏在肝細胞裡的病毒母片。兩者都在做第一期試驗，先看安全性，離能用還很遠。
+    src:
+      - pbgene
+      - tune401
+      - hbv-options
+  - title: D 型肝炎終於有藥
+    stage: phase3
+    text: bulevirtide 在 2026 年 5 月獲美國加速核准，台灣還沒有許可證。另一組還在試驗中的新藥是 elebsiran 加 tobevibart，每月注射。三期試驗 ECLIPSE 1（124 人）中，用這兩種藥的人第 48 週有 44% 驗不到病毒且肝指數正常，延後治療的人是 0%，最常見的副作用是類似流感的症狀。
+    src:
+      - hcp-eclipse
+      - hcp-azure
+      - tfda
+genes:
+  - symbol: SLC10A1
+    text: 做出病毒進入肝細胞的「門」（NTCP）。帶有 S267F 變異的漢人較不容易感染，慢性感染後也較少出現肝硬化和肝癌。
+    src:
+      - ntcp
+  - symbol: HLA-DPB1
+    text: 幫免疫系統辨認外來物。日本與泰國的研究發現，它的不同版本影響感染後會不會變慢性。
+    src:
+      - hla-dp
+trials:
+  cond: Chronic Hepatitis B
+companies:
+  - gsk
+  - gilead
+related:
+  - liver-cancer
+  - cirrhosis
+  - hepatitis-c
+  - hepatitis-a-e
+  - fatty-liver-disease
+  - hiv
+glossary:
+  - vaccine
+  - dna
+  - rna
+  - antisense-oligonucleotide
+  - sirna
+  - gene-editing
+  - tfda
+  - nhi-taiwan
+sources:
+  - key: cccdna
+    title: 'Metabolic-epigenetic regulation of the HBV cccDNA reservoir: pathways underpinning viral persistence'
+    publisher: Frontiers in Microbiology
+    url: https://pubmed.ncbi.nlm.nih.gov/42936208/
+    type: paper
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: reveal
+    title: Risk of hepatocellular carcinoma across a biological gradient of serum hepatitis B virus DNA level
+    publisher: JAMA
+    url: https://pubmed.ncbi.nlm.nih.gov/16391218/
+    type: paper
+    lang: en
+    published: '2006-01-04'
+    accessed: '2026-12-25'
+  - key: niddk-hbv
+    title: Hepatitis B
+    publisher: 美國國家糖尿病、消化與腎臟疾病研究院（NIDDK）
+    url: https://www.niddk.nih.gov/health-information/liver-disease/viral-hepatitis/hepatitis-b
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: who-hbv
+    title: Hepatitis B
+    publisher: 世界衛生組織（WHO）
+    url: https://www.who.int/news-room/fact-sheets/detail/hepatitis-b
+    type: government
+    lang: en
+    published: '2026-12-11'
+    accessed: '2026-12-25'
+  - key: nhi-hbv
+    title: 藥品給付規定 10.7.3 慢性 B 型肝炎口服抗病毒藥（健保署 2026-11-23 版逐字轉載，條文最近修訂 2025-06-01）
+    publisher: 事審救星（轉載衛生福利部中央健康保險署公告）
+    url: https://nhi.hematology.tw/d/10.7.3
+    type: other
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: cdc-hbv-vac
+    title: B型肝炎疫苗 (Hepatitis B)
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/Page/E8uaEwWTLCW_axUVTbDn1g
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: hcp-azure
+    title: 'Brelovitug for Chronic Hepatitis D: Phase 3 AZURE-1 Results'
+    publisher: HCPLive
+    url: https://www.hcplive.com/view/brelovitug-meets-primary-end-point-in-phase-3-azure-1-for-hepatitis-d
+    type: news
+    lang: en
+    published: '2026-11-11'
+    accessed: '2026-12-25'
+  - key: cdc-hbv-qa
+    title: 急性病毒性B型肝炎 Q&A
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/QAPage/fkdr5ySN7xlm1Au1nc7OPA
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: hpa-hep-2026
+    title: 世界肝炎日：一次抽血掌握肝臟健康 及早發現、及早治療降低肝病風險
+    publisher: 衛生福利部國民健康署
+    url: https://www.mohw.gov.tw/cp-7401-87266-1.html
+    type: government
+    lang: zh-TW
+    published: '2026-07-28'
+    accessed: '2026-12-25'
+  - key: hpa-liver
+    title: 要追蹤 早治療 肝緊顧健康 8成肝癌與B、C型肝炎有關
+    publisher: 衛生福利部國民健康署
+    url: https://www.mohw.gov.tw/cp-16-78542-1.html
+    type: government
+    lang: zh-TW
+    published: '2024-04-30'
+    accessed: '2026-12-25'
+  - key: nidss-hbv
+    title: 傳染病統計資料查詢系統：急性病毒性B型肝炎
+    publisher: 衛生福利部疾病管制署
+    url: https://nidss.cdc.gov.tw/nndss/disease?id=0703
+    type: dataset
+    lang: zh-TW
+    published: '2026-12-25'
+    accessed: '2026-12-25'
+  - key: hbv-na-tw
+    title: 'Association of nucleos(t)ide analogue therapy with reduced risk of hepatocellular carcinoma in patients with chronic hepatitis B: a nationwide cohort study'
+    publisher: Gastroenterology
+    url: https://pubmed.ncbi.nlm.nih.gov/24704525/
+    type: paper
+    lang: en
+    published: 2014-07
+    accessed: '2026-12-25'
+  - key: attention
+    title: Early antiviral treatment with tenofovir alafenamide to prevent serious clinical adverse events in adults with chronic hepatitis B and moderate or high viraemia (ATTENTION)
+    publisher: Lancet Gastroenterology & Hepatology
+    url: https://pubmed.ncbi.nlm.nih.gov/39914435/
+    type: paper
+    lang: en
+    published: 2025-04
+    accessed: '2026-12-25'
+  - key: hbv-expand
+    title: 'Expanding treatment guidelines for chronic hepatitis B: A narrative review'
+    publisher: Journal of the Formosan Medical Association
+    url: https://pubmed.ncbi.nlm.nih.gov/42744736/
+    type: paper
+    lang: en
+    published: 2026-09
+    accessed: '2026-12-25'
+  - key: label-taf
+    title: openFDA：Vemlidy 美國仿單
+    publisher: 美國食品藥物管理局（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22VEMLIDY%22&limit=1
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: hbv-vac-hcc
+    title: Decreasing incidence of hepatocellular carcinoma among children following universal hepatitis B immunization
+    publisher: Liver International
+    url: https://pubmed.ncbi.nlm.nih.gov/14708890/
+    type: paper
+    lang: en
+    published: 2003-10
+    accessed: '2026-12-25'
+  - key: hbv-options
+    title: Evaluating the potential of treatment options for chronic hepatitis B
+    publisher: Expert Review of Anti-infective Therapy
+    url: https://pubmed.ncbi.nlm.nih.gov/42864874/
+    type: paper
+    lang: en
+    published: '2026-10-16'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: elebsiran
+    title: 'Elebsiran and PEG-IFNα for chronic hepatitis B infection: a partially randomized, open-label, phase 2 trial'
+    publisher: Nature Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/41203919/
+    type: paper
+    lang: en
+    published: 2026-01
+    accessed: '2026-12-25'
+  - key: bwell
+    title: Phase 3 Results of Bepirovirsen Treatment for Chronic Hepatitis B Virus Infection
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/42206582/
+    type: paper
+    lang: en
+    published: '2026-06-25'
+    accessed: '2026-12-25'
+  - key: hcp-bepi
+    title: FDA Approves Bepirovirsen for Chronic Hepatitis B
+    publisher: HCPLive
+    url: https://www.hcplive.com/view/fda-approves-bepirovirsen-for-chronic-hepatitis-b
+    type: news
+    lang: en
+    published: '2026-10-20'
+    accessed: '2026-12-25'
+  - key: fda-hibsago
+    title: FDA approves first-of-its-kind chronic hepatitis B treatment
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment
+    type: regulator
+    lang: en
+    published: '2026-10-20'
+    accessed: '2026-12-25'
+  - key: hcp-8nov
+    title: 8 Hepatology Headlines You Missed in November 2026
+    publisher: HCPLive
+    url: https://www.hcplive.com/view/8-hepatology-headlines-you-missed-in-november-2026
+    type: news
+    lang: en
+    published: '2026-12-03'
+    accessed: '2026-12-25'
+  - key: torchb
+    title: Once-daily tenofovir disoproxil fumarate in treatment-naive Taiwanese patients with chronic hepatitis B and minimally raised alanine aminotransferase (TORCH-B)
+    publisher: Lancet Infectious Diseases
+    url: https://pubmed.ncbi.nlm.nih.gov/33524314/
+    type: paper
+    lang: en
+    published: 2021-06
+    accessed: '2026-12-25'
+  - key: pbgene
+    title: Phase 1 Study to Evaluate Safety and Antiviral Activity of PBGENE-HBV in Adult Patients With Chronic Hepatitis B（NCT06680232）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06680232
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: tune401
+    title: Phase 1b, Open-label Study of Tune-401 to Assess Safety, PK and PD in Adults With Chronic Hepatitis B（NCT06671093）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06671093
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: hcp-eclipse
+    title: What ECLIPSE 1 Means for Hepatitis Delta Treatment, With Nancy Reau, MD
+    publisher: HCPLive
+    url: https://www.hcplive.com/view/what-eclipse-1-means-for-hepatitis-delta-treatment-with-nancy-reau-md
+    type: news
+    lang: en
+    published: '2026-11-13'
+    accessed: '2026-12-25'
+  - key: ntcp
+    title: The Loss-of-Function S267F Variant in HBV Receptor NTCP Reduces Human Risk for HBV Infection and Disease Progression
+    publisher: Journal of Infectious Diseases
+    url: https://pubmed.ncbi.nlm.nih.gov/29905807/
+    type: paper
+    lang: en
+    published: '2018-09-22'
+    accessed: '2026-12-25'
+  - key: hla-dp
+    title: A genome-wide association study identifies variants in the HLA-DP locus associated with chronic hepatitis B in Asians
+    publisher: Nature Genetics
+    url: https://pubmed.ncbi.nlm.nih.gov/19349983/
+    type: paper
+    lang: en
+    published: 2009-05
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-5
+  checkedBy: disease-checker-m
+  checkedOn: '2026-12-25'
+  notes: 補上陽性率年份與試驗人數，更正 ATTENTION 試驗的分期說法與收案條件，寫明 D 型肝炎新藥名稱

@@ -1,0 +1,211 @@
+kind: disease
+nameZh: 胰臟炎
+nameEn: Pancreatitis
+aliases:
+  - 急性胰臟炎
+  - 慢性胰臟炎
+  - 胰腺炎
+group: liver-gall-pancreas
+depth: short
+codes:
+  icd10:
+    - K85
+    - K86.0
+    - K86.1
+  orpha: []
+spot: m-torso-pancreas
+picture: pancreas
+oneLiner: 胰臟的消化酵素提早作用，反過來傷到胰臟自己
+summary: 胰臟會製造消化酵素和胰島素。酵素提早在胰臟裡活化，就會引起發炎，造成上腹痛，有時痛到背後。急性胰臟炎來得突然，多數人幾天內好轉，但台灣 2000 到 2009 年的健保資料裡，約五分之一屬於嚴重型。慢性胰臟炎是反覆受傷、結疤，會影響消化和血糖。最常見的原因是膽結石和長期大量喝酒。
+mechanism:
+  text: 消化酵素平常要到小腸才開始工作。膽結石堵住出口、酒精或其他刺激，會讓酵素還在胰臟時就活化，反過來傷害胰臟組織。發炎嚴重時，影響會擴散到全身，造成肺、腎或心臟衰竭。
+  src:
+    - niddk-panc
+    - mlp-hp
+causes:
+  - text: 膽結石是急性胰臟炎最常見的原因，大量喝酒則是慢性胰臟炎最常見的原因。吸菸、肥胖和部分藥物也會增加風險。
+    src:
+      - niddk-panc
+  - text: 血液裡的三酸甘油酯過高也會引發。少數人是遺傳，例如 PRSS1 基因變異讓酵素容易提早活化。
+    src:
+      - niddk-panc
+      - mlp-hp
+signs:
+  - text: 主要是上腹痛，可能傳到背部，並有噁心、嘔吐、發燒。劇痛不止、呼吸急促或皮膚變黃時，要立即就醫。慢性的人可能吃完更痛，或出現油膩、惡臭的糞便和體重減輕。
+    src:
+      - niddk-panc
+detection:
+  - text: 抽血看澱粉酶和脂解酶有沒有升高，再用超音波找膽結石，用電腦斷層或磁振造影看胰臟和膽管。慢性胰臟炎早期不容易診斷。
+    src:
+      - niddk-panc
+numbers:
+  - label: 台灣首次急性胰臟炎發生率
+    value: 每 10 萬人每年約 36.9 人
+    asOf: '2009'
+    src: panc-tw
+    note: 2000 到 2009 年健保資料的平均，嚴重病人的比例從 21.0% 升到 22.3%；資料年代較早
+    basis: study
+  - label: 台灣住院死亡率
+    value: 3.3%
+    asOf: '2009'
+    src: panc-tw
+    note: 嚴重病人為 13.3%；2000 年分別為 4.3% 與 18.5%
+    basis: study
+care:
+  - when: 急性
+    text: 住院打點滴、止痛。249 人的 WATERFALL 試驗發現，點滴灌得又快又多並沒有更好，反而有 20.5% 的人水分過多，適量組只有 6.3%。嚴重時要進加護病房，壞死組織感染時用內視鏡或插管引流。
+    src:
+      - niddk-panc
+      - waterfall
+      - wonder01
+  - when: 慢性
+    text: 不喝酒最重要。以止痛、補充消化酵素和脂溶性維生素、控制血糖為主；胰管阻塞或持續疼痛時，用內視鏡或手術處理。
+    src:
+      - niddk-panc
+treatments:
+  - kind: supportive
+    title: 點滴、止痛與營養
+    text: 目前沒有藥能直接讓急性胰臟炎停下來，支持性治療就是標準做法。不能進食時，用管灌或靜脈補充營養。
+    src:
+      - zego-p2b
+      - niddk-panc
+  - kind: surgery
+    title: 內視鏡與手術
+    text: 用內視鏡取出卡在膽管或胰管的結石、撐開狹窄處，也能引流膿瘍。膽結石引起的人，通常要切除膽囊，避免再發。
+    src:
+      - niddk-panc
+  - kind: drug
+    title: 消化酵素
+    text: 慢性胰臟炎病人的胰臟做不出足夠酵素時，用來幫助消化，減少油便和營養不良。它不能讓胰臟恢復。
+    src:
+      - niddk-panc
+research:
+  - title: 用 RNA 藥降三酸甘油酯來預防
+    stage: new
+    text: olezarsen 降低 APOC3 蛋白質。1,061 名重度高三酸甘油酯病人的 12 個月試驗中，急性胰臟炎的發生率約是安慰劑組的 15%，高劑量組較常出現肝指數升高與血小板偏低。美國在 2026 年 6 月核准它用於這類成人，搭配飲食控制，台灣還沒有許可證。同樣針對 APOC3 的 plozasiran，三期試驗也看到急性胰臟炎減少。
+    src:
+      - core-tg
+      - plozasiran
+      - fda-olez
+      - tfda
+  - title: 直接壓住急性發炎
+    stage: phase2
+    text: zegocractin 擋住鈣離子進入細胞的通道。216 人的二期試驗沒有達到主要目標（恢復進食的時間），但在次要指標上，高劑量組沒有人出現新的嚴重呼吸衰竭，安慰劑組有 4 人，還要三期試驗確認。另一項試驗正在測試 infliximab。
+    src:
+      - zego-p2b
+      - rapid-i
+genes:
+  - symbol: PRSS1
+    text: 做出胰蛋白酶原。變異會讓它提早活化，是遺傳性胰臟炎最主要的原因。
+    src:
+      - mlp-hp
+trials:
+  cond: Pancreatitis
+related:
+  - gallstones
+  - pancreatic-cancer
+  - hyperlipidemia
+  - alcohol-use-disorder
+  - cystic-fibrosis
+  - type-2-diabetes
+glossary:
+  - enzyme
+  - antisense-oligonucleotide
+  - sirna
+  - placebo
+  - inflammation
+sources:
+  - key: niddk-panc
+    title: Pancreatitis
+    publisher: 美國國家糖尿病、消化與腎臟疾病研究院（NIDDK）
+    url: https://www.niddk.nih.gov/health-information/digestive-diseases/pancreatitis/all-content
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mlp-hp
+    title: Hereditary pancreatitis
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/condition/hereditary-pancreatitis/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: panc-tw
+    title: 'Epidemiology of first-attack acute pancreatitis in Taiwan from 2000 through 2009: a nationwide population-based study'
+    publisher: Pancreas
+    url: https://pubmed.ncbi.nlm.nih.gov/22699142/
+    type: paper
+    lang: en
+    published: 2012-07
+    accessed: '2026-12-25'
+  - key: waterfall
+    title: Aggressive or Moderate Fluid Resuscitation in Acute Pancreatitis
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/36103415/
+    type: paper
+    lang: en
+    published: '2022-09-15'
+    accessed: '2026-12-25'
+  - key: wonder01
+    title: 'Immediate or On-Demand Endoscopic Necrosectomy for Necrotizing Pancreatitis: A Randomized Controlled Trial (WONDER-01)'
+    publisher: Gastroenterology
+    url: https://pubmed.ncbi.nlm.nih.gov/41720198/
+    type: paper
+    lang: en
+    published: 2026-07
+    accessed: '2026-12-25'
+  - key: zego-p2b
+    title: 'Zegocractin for acute pancreatitis with systemic inflammatory response syndrome: a randomized, controlled, dose-ranging, phase 2b trial'
+    publisher: EClinicalMedicine
+    url: https://pubmed.ncbi.nlm.nih.gov/41938843/
+    type: paper
+    lang: en
+    published: 2026-03
+    accessed: '2026-12-25'
+  - key: core-tg
+    title: Olezarsen for Managing Severe Hypertriglyceridemia and Pancreatitis Risk
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/41211918/
+    type: paper
+    lang: en
+    published: '2026-01-29'
+    accessed: '2026-12-25'
+  - key: plozasiran
+    title: Plozasiran for Severe Hypertriglyceridemia and Risk of Pancreatitis
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/42981569/
+    type: paper
+    lang: en
+    published: '2026-11-05'
+    accessed: '2026-12-25'
+  - key: fda-olez
+    title: openFDA：olezarsen（Tryngolza）核准紀錄
+    publisher: 美國食品藥物管理局（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22OLEZARSEN%22&limit=5
+    type: regulator
+    lang: en
+    published: '2026-06-24'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: rapid-i
+    title: 'Randomised treatment of acute pancreatitis with infliximab: protocol for a double-blind, placebo-controlled, multi-centre, adaptive, phase 2 superiority trial (RAPID-I)'
+    publisher: BMJ Open
+    url: https://pubmed.ncbi.nlm.nih.gov/42760074/
+    type: paper
+    lang: en
+    published: '2026-09-18'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-5
+  checkedBy: disease-checker-m
+  checkedOn: '2026-12-25'
+  notes: 補上嚴重比例的資料來源與年份，寫明 olezarsen 核准對象與 zegocractin 結果只是次要指標

@@ -1,0 +1,242 @@
+kind: disease
+nameZh: 酒精性肝病
+nameEn: Alcohol-related liver disease
+aliases:
+  - 酒精性肝炎
+  - 酒精性肝硬化
+  - ALD
+group: liver-gall-pancreas
+depth: short
+codes:
+  icd10:
+    - K70
+  orpha: []
+spot: m-torso-liver
+picture: liver-inside
+oneLiner: 長期大量喝酒傷了肝臟，從脂肪肝到肝炎、肝硬化
+summary: 酒精性肝病分三個階段：脂肪肝、肝炎和肝硬化。早期的脂肪肝多半沒有症狀，戒酒後常能恢復；到了肝硬化，受損的部分通常無法復原。不必喝到醉也可能得病。最重要的治療是停止喝酒，但長期大量喝酒的人突然停酒有危險，需要醫療協助。
+mechanism:
+  text: 肝臟負責分解酒精。長年喝太多，肝細胞先堆積脂肪，接著發炎、壞死，最後由疤痕取代，變成肝硬化。同樣喝很多，只有少數人會走到肝硬化，基因和糖尿病等因素有影響。
+  src:
+    - mlpe-ald
+    - nhs-ald
+    - ald-genes
+types:
+  - name: 酒精性肝炎
+    nameEn: Alcohol-associated hepatitis
+    text: 肝臟發炎腫大，黃疸可能突然出現或惡化。嚴重的人 1 個月內的死亡率有 20% 到 50%。
+    src:
+      - acg-ald
+      - nhs-ald
+  - name: 酒精性肝硬化
+    nameEn: Alcohol-related cirrhosis
+    text: 肝臟布滿疤痕，通常無法恢復，肝癌風險也會提高。
+    src:
+      - nhs-ald
+      - sld-tw
+causes:
+  - text: 喝得愈多、愈久，風險愈高。女性喝較少的量就可能受傷。吸菸、糖尿病和帶有某些基因變異的人，更容易變成肝硬化。
+    src:
+      - mlpe-ald
+      - ald-genes
+      - ald-smoke
+signs:
+  - text: 早期多半沒有感覺，之後可能疲倦、噁心、右上腹不舒服，變嚴重會出現黃疸、腹水和腿腫。吐血、解黑便、突然意識混亂或呼吸困難是急症，要立即就醫或撥 119。
+    src:
+      - nhs-ald
+      - mlpe-ald
+detection:
+  - text: 醫師會詢問喝酒的情形，抽血看肝功能，用超音波等影像看肝臟和脾臟，並排除病毒性肝炎等其他原因，必要時做肝臟切片。
+    src:
+      - nhs-ald
+      - mlpe-ald
+numbers:
+  - label: 酒精性肝病的人得肝硬化的風險
+    value: 4.74 倍
+    asOf: '2024'
+    src: sld-tw
+    note: 台灣 332,175 名健檢者，追蹤中位數 16 年，和沒有脂肪肝、也沒有代謝問題的人相比；肝癌風險是 2.59 倍
+    basis: study
+care:
+  - when: 任何階段
+    text: 完全停止喝酒是影響長期結果的關鍵。心理治療、戒酒藥物和支持團體都能幫忙。每天喝很多的人不要自己突然停，可能發生危險的戒斷反應。
+    src:
+      - acg-ald
+      - nhs-ald
+  - when: 嚴重酒精性肝炎
+    text: 要住院。類固醇是目前唯一證實有效的藥，能讓 5 到 6 成的嚴重病人在 1 個月時有存活好處，但有感染風險，用藥幾天後要評估是否值得繼續。
+    src:
+      - acg-ald
+      - fmt-ah
+treatments:
+  - kind: lifestyle
+    title: 戒酒治療
+    text: 認知行為治療、支持團體和減少酒癮的藥可以一起用。美國 2024 年的資料顯示，因酒精性肝病住院的人，出院後用到核准戒酒藥的不到兩成。
+    src:
+      - nhs-ald
+      - ald-maud
+  - kind: supportive
+    title: 處理肝硬化併發症
+    text: 用利尿劑或抽腹水減輕腫脹，用內視鏡處理食道靜脈曲張，並接種肝炎、流感與肺炎鏈球菌疫苗。
+    src:
+      - mlpe-ald
+  - kind: transplant
+    title: 肝臟移植
+    text: 末期肝硬化的選擇。過去多半要先戒酒 6 個月，近年美國指引認為，藥物無效的嚴重肝炎病人經過仔細挑選，可以更早評估。
+    src:
+      - mlpe-ald
+      - acg-ald
+      - hcp-ah
+research:
+  - title: 減重藥幫忙少喝酒
+    stage: phase2
+    text: 2026 年公布的 pemvidutide 二期試驗，對象是體重過重的中重度酒精使用障礙者。24 週時，用藥組有 42.2% 的人不再有大量飲酒的日子，安慰劑組 17.4%。但另一項 270 人的試驗裡，semaglutide 等藥改善了抽血的肝纖維化指標，喝酒的量卻沒有明顯減少。這些結果都還只在研討會上發表。
+    src:
+      - hcp-ald26
+  - title: 嚴重肝炎的新藥
+    stage: phase2
+    text: larsucosterol 的 307 人試驗沒有達到主要目標，90 天內死亡或換肝的比例沒有顯著差別。2026 年整理 35 項試驗的分析也指出，只看品質較好的研究，還沒有哪種治療確定能提高 90 天存活率。
+    src:
+      - larsu
+      - ah-nma
+genes:
+  - symbol: ALDH2
+    text: 分解酒精的第二步。東亞人常見的變異讓人喝酒容易臉紅不適，也因此較少喝，酒精性肝病較少。
+    src:
+      - aldh2-asia
+      - aldh2-tw
+  - symbol: PNPLA3
+    text: 影響肝臟處理脂肪。帶有風險版本的大量飲酒者，較容易變成肝硬化。
+    src:
+      - ald-genes
+trials:
+  cond: Alcohol-Related Liver Disease
+related:
+  - alcohol-use-disorder
+  - cirrhosis
+  - fatty-liver-disease
+  - liver-cancer
+  - pancreatitis
+glossary:
+  - placebo
+  - glp-1
+  - endpoint
+sources:
+  - key: mlpe-ald
+    title: Alcoholic liver disease
+    publisher: MedlinePlus Medical Encyclopedia
+    url: https://medlineplus.gov/ency/article/000281.htm
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nhs-ald
+    title: Alcohol-related liver disease (ARLD)
+    publisher: 英國國民保健署（NHS）
+    url: https://www.nhs.uk/conditions/alcohol-related-liver-disease-arld/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: ald-genes
+    title: A genetic risk score and diabetes predict development of alcohol-related cirrhosis in drinkers
+    publisher: Journal of Hepatology
+    url: https://pubmed.ncbi.nlm.nih.gov/34656649/
+    type: paper
+    lang: en
+    published: 2022-02
+    accessed: '2026-12-25'
+  - key: acg-ald
+    title: 'ACG Clinical Guideline: Alcohol-Associated Liver Disease'
+    publisher: American Journal of Gastroenterology
+    url: https://pubmed.ncbi.nlm.nih.gov/38174913/
+    type: paper
+    lang: en
+    published: '2024-01-01'
+    accessed: '2026-12-25'
+  - key: sld-tw
+    title: Long-term Risks of Cirrhosis and Hepatocellular Carcinoma Across Steatotic Liver Disease Subtypes
+    publisher: American Journal of Gastroenterology（國立陽明交通大學等）
+    url: https://pubmed.ncbi.nlm.nih.gov/38534155/
+    type: paper
+    lang: en
+    published: '2024-11-01'
+    accessed: '2026-12-25'
+  - key: ald-smoke
+    title: 'Impacts of smoking on alcoholic liver disease: a nationwide cohort study'
+    publisher: Frontiers in Public Health
+    url: https://pubmed.ncbi.nlm.nih.gov/39171308/
+    type: paper
+    lang: en
+    published: '2024'
+    accessed: '2026-12-25'
+  - key: fmt-ah
+    title: 'Fecal microbiota transplantation compared with prednisolone in severe alcoholic hepatitis patients: a randomized trial'
+    publisher: Hepatology International
+    url: https://pubmed.ncbi.nlm.nih.gov/36469298/
+    type: paper
+    lang: en
+    published: 2023-02
+    accessed: '2026-12-25'
+  - key: ald-maud
+    title: Nationwide trends of six medications for alcohol use disorder prescriptions post-discharge in patients hospitalized with alcohol-associated liver disease between 2015 and 2024
+    publisher: Drug and Alcohol Dependence
+    url: https://pubmed.ncbi.nlm.nih.gov/42879917/
+    type: paper
+    lang: en
+    published: '2026-11-01'
+    accessed: '2026-12-25'
+  - key: hcp-ah
+    title: Alcohol-Associated Hepatitis Grows as a Liver Transplant Indication
+    publisher: HCPLive
+    url: https://www.hcplive.com/view/alcohol-associated-hepatitis-grows-as-a-liver-transplant-indication
+    type: news
+    lang: en
+    published: '2026-11-18'
+    accessed: '2026-12-25'
+  - key: hcp-ald26
+    title: 'Liver Lineup: Alcohol-Related and Metabolic Liver Disease in 2026'
+    publisher: HCPLive
+    url: https://www.hcplive.com/view/liver-lineup-alcohol-related-and-metabolic-liver-disease-in-2026
+    type: news
+    lang: en
+    published: '2026-12-23'
+    accessed: '2026-12-25'
+  - key: larsu
+    title: Larsucosterol for the Treatment of Alcohol-Associated Hepatitis
+    publisher: NEJM Evidence
+    url: https://pubmed.ncbi.nlm.nih.gov/39873544/
+    type: paper
+    lang: en
+    published: 2025-02
+    accessed: '2026-12-25'
+  - key: ah-nma
+    title: 'Network Meta-Analysis: Treatments for Acute Alcohol-Associated Hepatitis'
+    publisher: Liver International
+    url: https://pubmed.ncbi.nlm.nih.gov/42860771/
+    type: paper
+    lang: en
+    published: 2026-11
+    accessed: '2026-12-25'
+  - key: aldh2-asia
+    title: Strong protective effect of the aldehyde dehydrogenase gene (ALDH2) 504lys (*2) allele against alcoholism and alcohol-induced medical diseases in Asians
+    publisher: Human Genetics
+    url: https://pubmed.ncbi.nlm.nih.gov/22102315/
+    type: paper
+    lang: en
+    published: 2012-05
+    accessed: '2026-12-25'
+  - key: aldh2-tw
+    title: 'Effect of ALDH2 rs671 and ADH1B rs1229984 polymorphisms on habitual alcohol use: evidence from a large Taiwanese cohort'
+    publisher: BJPsych Open
+    url: https://pubmed.ncbi.nlm.nih.gov/42478497/
+    type: paper
+    lang: en
+    published: '2026-07-21'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-5
+  checkedBy: disease-checker-m
+  checkedOn: '2026-12-25'
+  notes: 補上二期試驗的對象、時間與僅在研討會發表的限制，核對台灣世代風險倍數與指引內容

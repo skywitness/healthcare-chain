@@ -1,0 +1,206 @@
+kind: disease
+nameZh: A 型與 E 型肝炎
+nameEn: Hepatitis A and hepatitis E
+aliases:
+  - A 肝
+  - E 肝
+  - HAV
+  - HEV
+group: liver-gall-pancreas
+depth: short
+codes:
+  icd10:
+    - B15
+    - B17.2
+  orpha: []
+spot: m-torso-liver
+picture: liver
+oneLiner: 吃進被汙染的食物或水而感染的急性肝炎，多數會自己好
+summary: A 型和 E 型肝炎都是「病從口入」的急性肝炎。多數人幾週內會自己痊癒，也不會變成慢性帶原，但老年人、慢性肝病病人和孕婦可能變成猛爆性肝炎。台灣的 A 型肝炎從 2025 年 3 月起明顯增加，2026 年到 12 月 25 日已有 736 例；2025 年的本土病人以男性和 20 到 39 歲的人最多。A 型肝炎有疫苗，E 型肝炎的疫苗台灣還沒有。
+mechanism:
+  text: 病毒隨糞便排出，汙染水、食物或雙手，再從嘴巴進入身體，最後到肝臟繁殖，引起發炎。A 型肝炎也會經由性接觸（例如口對肛門）傳染。台灣分離出的 E 型肝炎病毒屬於基因型 4；沒煮熟的豬肉和豬內臟可能帶有 E 型肝炎病毒。
+  src:
+    - cdc-hav-qa
+    - cdc-hev-qa
+    - who-hev
+types:
+  - name: A 型肝炎
+    nameEn: Hepatitis A
+    text: 痊癒後終身免疫，不會變慢性。約 10% 到 15% 的人在 6 個月內症狀會再出現一次。致死率約千分之三。
+    src:
+      - cdc-hav-qa
+  - name: E 型肝炎
+    nameEn: Hepatitis E
+    text: 通常也會自己好。懷孕後期感染特別危險，死亡率可達 20% 到 25%。器官移植等免疫力低的人偶爾會變成慢性。
+    src:
+      - who-hev
+causes:
+  - text: 生飲生食、吃沒煮熟的貝類或豬內臟、到流行地區旅行，以及和感染者同住或有親密接觸，都會增加機會。
+    src:
+      - cdc-hav-qa
+      - cdc-hev-qa
+  - text: 台灣年輕人多半沒有抵抗力。2020 年的調查中，21 到 40 歲只有約 10% 的人有 A 型肝炎抗體，所以病毒傳進來就容易擴散。
+    src:
+      - cdc-hav-news
+signs:
+  - text: 常見發燒、疲倦、食慾不振、噁心和腹部不舒服，幾天後皮膚與眼白變黃、尿液變深。小孩感染常常沒有症狀。
+    src:
+      - cdc-hav-qa
+      - cdc-hev-qa
+      - who-hav
+detection:
+  - text: 光看症狀分不出是哪一型肝炎。抽血驗 IgM 抗體可以確認最近感染了哪一種病毒，必要時加驗病毒的 RNA。
+    src:
+      - who-hav
+      - who-hev
+numbers:
+  - label: 台灣急性 A 型肝炎確定病例
+    value: 736 例
+    asOf: 2026-12
+    src: nidss-hav
+    note: 2026 年截至 12 月 25 日；2025 年全年 485 例，2025 年本土病例已是 9 年來最高
+    basis: official
+  - label: 台灣急性 E 型肝炎確定病例
+    value: 11 例
+    asOf: 2026-12
+    src: nidss-hev
+    note: 2026 年截至 12 月 25 日；2025 年全年 4 例
+    basis: official
+care:
+  - when: 一般病人
+    text: 沒有專門對付這兩種病毒的藥。以休息、補充水分和營養為主，並避免不必要的藥，尤其是可能傷肝的，例如含乙醯胺酚的止痛藥。恢復可能要好幾週。
+    src:
+      - who-hav
+      - who-hev
+  - when: 肝臟急速衰竭
+    text: 少數人會變成猛爆性肝炎，也就是肝臟急速衰竭，需要住院治療。有症狀的孕婦感染 E 型肝炎，世界衛生組織建議也要考慮住院。
+    src:
+      - who-hev
+      - who-hav
+treatments:
+  - kind: vaccine
+    title: A 型肝炎疫苗
+    text: 不活化疫苗，共兩劑。打一劑後約 95% 的人有抗體，打完兩劑可維持 20 年以上。確定病例的家人、同住者和性伴侶，符合條件的可以公費接種一劑。
+    src:
+      - cdc-hav-vac
+      - cdc-hav-qa
+  - kind: supportive
+    title: 支持性照護與預防傳染
+    text: 補充水分、控制噁心與疼痛。飯前、便後和備餐前用肥皂洗手，食物煮熟，是避免傳給家人的重點。
+    src:
+      - who-hav
+      - cdc-hav-qa
+taiwan:
+  - text: 2017 年以後出生的幼兒可公費接種 A 型肝炎疫苗，2025 年起在滿 18 個月和 27 個月各打一劑。因為疫情，2026 年 6 月 12 日起，一年內驗過沒有抗體、也沒打過疫苗的愛滋病毒感染者也可公費打一劑。
+    src:
+      - cdc-hav-vac
+      - cdc-hav-qa
+  - text: A 型肝炎是第二類法定傳染病，E 型肝炎是第三類。E 型肝炎疫苗在台灣沒有許可證。
+    src:
+      - cdc-hav-qa
+      - cdc-hev-qa
+      - tfda
+research:
+  - title: E 型肝炎疫苗用在疫情現場
+    stage: practice
+    text: 中國研發的 HEV 239 疫苗 2011 年起在中國核准使用，當地的三期試驗保護力高。2022 年南蘇丹的流離失所者營地爆發疫情，首次用它來緊急防疫。2025 年發表的研究估計兩劑保護力約 68%，但病例只有 21 人，誤差範圍大到連「沒有效果」都不能排除，還不能下定論。
+    src:
+      - hev-bentiu
+      - who-hev
+trials:
+  cond: Hepatitis A OR Hepatitis E
+related:
+  - hepatitis-b
+  - hepatitis-c
+  - hiv
+  - food-poisoning
+  - gastroenteritis
+glossary:
+  - vaccine
+  - antibody
+  - rna
+sources:
+  - key: cdc-hav-qa
+    title: A型肝炎 Q&A
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/QAPage/XXlsM4mL24lvoSPrZZJDSg
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: cdc-hev-qa
+    title: 急性病毒性E型肝炎 Q&A
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/QAPage/UmSMdkH2Re2J87gHSxvvRg
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: who-hev
+    title: Hepatitis E
+    publisher: 世界衛生組織（WHO）
+    url: https://www.who.int/news-room/fact-sheets/detail/hepatitis-e
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: cdc-hav-news
+    title: A型肝炎疫情為近9年新高 提醒民眾注意飲食衛生 避免不安全性行為並建議接種疫苗
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/ListContent/ZugyY-x3XDe26NTBjj5XOQ?uaid=MpyGmB7q3cFrNGGn1AzHMg
+    type: government
+    lang: zh-TW
+    published: '2026-01-06'
+    accessed: '2026-12-25'
+  - key: who-hav
+    title: Hepatitis A
+    publisher: 世界衛生組織（WHO）
+    url: https://www.who.int/news-room/fact-sheets/detail/hepatitis-a
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nidss-hav
+    title: 傳染病統計資料查詢系統：急性病毒性A型肝炎
+    publisher: 衛生福利部疾病管制署
+    url: https://nidss.cdc.gov.tw/nndss/disease?id=0701
+    type: dataset
+    lang: zh-TW
+    published: '2026-12-25'
+    accessed: '2026-12-25'
+  - key: nidss-hev
+    title: 傳染病統計資料查詢系統：急性病毒性E型肝炎
+    publisher: 衛生福利部疾病管制署
+    url: https://nidss.cdc.gov.tw/nndss/disease?id=070e
+    type: dataset
+    lang: zh-TW
+    published: '2026-12-25'
+    accessed: '2026-12-25'
+  - key: cdc-hav-vac
+    title: A型肝炎疫苗 (Hepatitis A)
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/Page/2Tj7bMQQXoyKu2BvJma89w
+    type: government
+    lang: zh-TW
+    published: '2025-01-02'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: hev-bentiu
+    title: 'The effectiveness of two doses of recombinant hepatitis E vaccine in response to an outbreak in Bentiu, South Sudan: a case-control and bias indicator study'
+    publisher: Lancet Infectious Diseases
+    url: https://pubmed.ncbi.nlm.nih.gov/39798583/
+    type: paper
+    lang: en
+    published: 2025-05
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-5
+  checkedBy: disease-checker-m
+  checkedOn: '2026-12-25'
+  notes: 修正公費疫苗條件、病例統計日期與住院說明，E 型肝炎疫苗研究改標為真實世界使用並寫明誤差

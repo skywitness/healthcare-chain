@@ -1,0 +1,255 @@
+kind: disease
+nameZh: 自體免疫性肝炎與原發性膽汁性膽管炎
+nameEn: Autoimmune hepatitis and primary biliary cholangitis
+aliases:
+  - 自體免疫性肝炎
+  - 原發性膽汁性膽管炎
+  - 原發性膽汁性肝硬化
+  - AIH
+  - PBC
+group: liver-gall-pancreas
+depth: short
+codes:
+  icd10:
+    - K75.4
+    - K74.3
+  orpha: []
+spot: m-torso-liver
+picture: liver-inside
+oneLiner: 免疫系統誤攻肝細胞或肝內小膽管，多見於女性
+summary: 這兩種病都是免疫系統認錯對象。自體免疫性肝炎攻擊肝細胞，用類固醇和免疫抑制劑控制；原發性膽汁性膽管炎攻擊肝裡的小膽管，用膽汁酸藥物 UDCA 延緩惡化。兩種都可能多年沒有症狀，靠抽血發現，及早治療能降低肝硬化的機會。有些人會同時有兩種病的特徵。
+mechanism:
+  text: 免疫系統製造出攻擊自己的抗體和淋巴球。在自體免疫性肝炎，它們直接傷害肝細胞；在原發性膽汁性膽管炎，肝裡的小膽管逐漸被破壞，膽汁排不出去，反過來毒害肝臟。時間久了，兩者都會結疤，變成肝硬化。
+  src:
+    - niddk-aih
+    - niddk-pbc
+types:
+  - name: 自體免疫性肝炎
+    nameEn: Autoimmune hepatitis (AIH)
+    text: 分第 1 型和第 2 型，第 1 型占大多數，第 2 型只占 5% 到 10%，多在兒童期發病。常合併甲狀腺疾病等其他自體免疫病。
+    src:
+      - niddk-aih
+  - name: 原發性膽汁性膽管炎
+    nameEn: Primary biliary cholangitis (PBC)
+    text: 舊名「原發性膽汁性肝硬化」。多在中年以後發現，常合併乾燥症。
+    src:
+      - niddk-pbc
+causes:
+  - text: 確切原因不明。一般認為是有遺傳體質的人，碰到病毒、藥物等環境因素後引發。
+    src:
+      - niddk-aih
+      - niddk-pbc
+signs:
+  - text: 很多人沒有症狀，是抽血發現肝指數異常才知道。自體免疫性肝炎可能疲倦、關節痛、黃疸；原發性膽汁性膽管炎最常見的是疲倦和皮膚癢。
+    src:
+      - niddk-aih
+      - niddk-pbc
+detection:
+  - text: 抽血看肝指數和自體抗體。約 95% 的原發性膽汁性膽管炎病人驗得到抗粒線體抗體（AMA），再加上鹼性磷酸酶升高就能診斷。自體免疫性肝炎沒有單一檢查，多半還要做肝臟切片。
+    src:
+      - niddk-pbc
+      - niddk-aih
+numbers:
+  - label: 台灣自體免疫性肝炎盛行率
+    value: 每 10 萬人約 20.5 人
+    asOf: '2023'
+    src: aih-tw
+    note: 2016 到 2023 年健保資料的平均，共 8,909 名病人，約三分之二是女性
+    basis: study
+  - label: 台灣自體免疫性肝炎病人 8 年內出現肝硬化
+    value: 19.2%
+    asOf: '2023'
+    src: aih-tw
+    note: 同一研究，8 年內換肝的有 1.5%
+    basis: study
+care:
+  - when: 自體免疫性肝炎
+    text: 先用類固醇壓下發炎，再加免疫抑制劑，慢慢減少類固醇。多數人停藥後會復發，所以通常要長期用藥或追蹤；自行停藥可能很危險。
+    src:
+      - niddk-aih
+  - when: 原發性膽汁性膽管炎
+    text: 先用 UDCA。反應夠好的人，不必換肝的時間能延長。反應不夠時，國外已有第二線藥物可加上去。皮膚癢、疲倦、骨質疏鬆和乾眼要另外處理。
+    src:
+      - niddk-pbc
+      - label-livdelzi
+treatments:
+  - kind: drug
+    title: 類固醇加免疫抑制劑
+    text: 用於自體免疫性肝炎，常用 azathioprine 或 mycophenolate。一項隨機試驗追蹤 67 人 3 年：用 mycophenolate 的人較快讓抽血指標恢復正常，但 3 年時仍用原藥維持正常的比例（76% 對 azathioprine 的 57%）還沒有顯著差別。
+    src:
+      - niddk-aih
+      - camaro3y
+  - kind: drug
+    title: UDCA
+    text: 一種膽汁酸藥物，用於原發性膽汁性膽管炎。它不能治癒，但能延緩肝臟受損。台灣有多張許可證。
+    src:
+      - niddk-pbc
+      - tfda
+  - kind: drug
+    title: 第二線的 PPAR 促效劑
+    text: seladelpar 和 elafibranor 減少膽汁酸製造。一項試驗收了 193 名 UDCA 效果不夠或受不了副作用的人，12 個月時用 seladelpar 的人有 61.7% 達到抽血目標，安慰劑組 20.0%，不良事件的比例和嚴重程度相近。兩種藥在美國都是加速核准，還沒有證明能延長存活；台灣都還沒有許可證。
+    src:
+      - response-pbc
+      - label-livdelzi
+      - label-iqirvo
+      - tfda
+  - kind: transplant
+    title: 肝臟移植
+    text: 肝臟衰竭，或肝硬化引發肝癌時的選擇。已經肝硬化的人，要定期做超音波和抽血找肝癌。
+    src:
+      - niddk-pbc
+      - niddk-aih
+research:
+  - title: 專門止癢的藥
+    stage: new
+    text: 膽汁酸堆積會讓皮膚非常癢。linerixibat 擋住小腸把膽汁酸吸回去，238 人的 24 週三期試驗中，癢的程度比安慰劑組多降 0.72 分（滿分 10 分），但 61% 的人腹瀉，安慰劑組是 18%。美國在 2026 年 3 月核准，台灣還沒有許可證。
+    src:
+      - glisten
+      - fda-lyn
+      - tfda
+  - title: 舊藥退場，新藥要證明更多
+    stage: phase3
+    text: 第二線藥 obeticholic acid 被發現可能造成嚴重肝損傷，在美國已停售。新藥因此更受檢視：elafibranor 的兩年資料顯示抽血指標持續改善，但能不能減少肝衰竭和死亡還沒有證明。saroglitazar 則因工廠查核問題，2026 年 11 月被美國退回申請。
+    src:
+      - fda-oca
+      - oca-status
+      - elative2y
+      - label-iqirvo
+      - hcp-saro
+trials:
+  cond: Autoimmune Hepatitis OR Primary Biliary Cholangitis
+companies:
+  - gilead
+  - gsk
+related:
+  - cirrhosis
+  - sjogrens-disease
+  - liver-cancer
+  - ulcerative-colitis
+  - osteoporosis
+glossary:
+  - immune-system
+  - antibody
+  - accelerated-approval
+  - complete-response-letter
+  - surrogate-endpoint
+plates:
+  - immune-response
+sources:
+  - key: niddk-aih
+    title: Autoimmune Hepatitis
+    publisher: 美國國家糖尿病、消化與腎臟疾病研究院（NIDDK）
+    url: https://www.niddk.nih.gov/health-information/liver-disease/autoimmune-hepatitis/all-content
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: niddk-pbc
+    title: Primary Biliary Cholangitis (Primary Biliary Cirrhosis)
+    publisher: 美國國家糖尿病、消化與腎臟疾病研究院（NIDDK）
+    url: https://www.niddk.nih.gov/health-information/liver-disease/primary-biliary-cholangitis/all-content
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: aih-tw
+    title: 'Characteristic geoepidemiology and phenotype of autoimmune hepatitis: an 8-year population-based study in Taiwan'
+    publisher: Hepatology International
+    url: https://pubmed.ncbi.nlm.nih.gov/42848155/
+    type: paper
+    lang: en
+    published: '2026-10-08'
+    accessed: '2026-12-25'
+  - key: label-livdelzi
+    title: openFDA：Livdelzi（seladelpar）美國仿單
+    publisher: 美國食品藥物管理局（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LIVDELZI%22&limit=1
+    type: regulator
+    lang: en
+    published: '2026-02-03'
+    accessed: '2026-12-25'
+  - key: camaro3y
+    title: 'Azathioprine vs. mycophenolate mofetil in treatment-naive autoimmune hepatitis: 3-year follow-up of the CAMARO trial'
+    publisher: JHEP Reports
+    url: https://pubmed.ncbi.nlm.nih.gov/42880409/
+    type: paper
+    lang: en
+    published: '2026-10-15'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: response-pbc
+    title: A Phase 3 Trial of Seladelpar in Primary Biliary Cholangitis
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/38381664/
+    type: paper
+    lang: en
+    published: '2024-02-29'
+    accessed: '2026-12-25'
+  - key: label-iqirvo
+    title: openFDA：Iqirvo（elafibranor）美國仿單
+    publisher: 美國食品藥物管理局（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22IQIRVO%22&limit=1
+    type: regulator
+    lang: en
+    published: '2026-08-11'
+    accessed: '2026-12-25'
+  - key: glisten
+    title: 'Linerixibat in patients with primary biliary cholangitis and cholestatic pruritus (GLISTEN): a randomised, multicentre, double-blind, placebo-controlled, phase 3 trial'
+    publisher: Lancet Gastroenterology & Hepatology
+    url: https://pubmed.ncbi.nlm.nih.gov/41173016/
+    type: paper
+    lang: en
+    published: 2026-01
+    accessed: '2026-12-25'
+  - key: fda-lyn
+    title: openFDA：linerixibat（Lynavoy）核准紀錄
+    publisher: 美國食品藥物管理局（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22LINERIXIBAT%22&limit=5
+    type: regulator
+    lang: en
+    published: '2026-03-17'
+    accessed: '2026-12-25'
+  - key: fda-oca
+    title: Serious liver injury being observed in patients without cirrhosis taking Ocaliva (obeticholic acid) to treat primary biliary cholangitis
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/drug-safety-communications/serious-liver-injury-being-observed-patients-without-cirrhosis-taking-ocaliva-obeticholic-acid-treat
+    type: regulator
+    lang: en
+    published: '2024-12-12'
+    accessed: '2026-12-25'
+  - key: oca-status
+    title: openFDA：obeticholic acid（Ocaliva）核准與銷售狀態
+    publisher: 美國食品藥物管理局（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22OBETICHOLIC%20ACID%22&limit=5
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: elative2y
+    title: 'Elafibranor in primary biliary cholangitis: Two-year placebo-controlled outcomes and long-term open-label data from the ELATIVE phase III trial'
+    publisher: Journal of Hepatology
+    url: https://pubmed.ncbi.nlm.nih.gov/42660235/
+    type: paper
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: hcp-saro
+    title: FDA Issues Complete Response Letter for Saroglitazar in Primary Biliary Cholangitis
+    publisher: HCPLive
+    url: https://www.hcplive.com/view/fda-issues-complete-response-letter-saroglitazar-primary-biliary-cholangitis
+    type: news
+    lang: en
+    published: '2026-12-21'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-5
+  checkedBy: disease-checker-m
+  checkedOn: '2026-12-25'
+  notes: 寫明各試驗的收案對象、人數與安慰劑組副作用比例，核對美國加速核准狀態、停售紀錄與台灣許可證

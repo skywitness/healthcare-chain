@@ -1,0 +1,366 @@
+kind: disease
+nameZh: 代謝性脂肪肝
+nameEn: Metabolic dysfunction-associated steatotic liver disease (MASLD)
+aliases: [脂肪肝, 非酒精性脂肪肝, 代謝功能異常相關脂肪肝病, MASLD, MASH]
+group: liver-gall-pancreas
+depth: full
+codes:
+  icd10: [K76.0, K75.8]
+  orpha: []
+spot: m-torso-liver
+picture: liver-inside
+oneLiner: 脂肪堆在肝臟裡，多數人沒事，少數人會發炎、結疤，走到肝硬化
+summary: 代謝性脂肪肝是肝臟堆積過多脂肪，而且同時有肥胖、血糖、血壓或血脂等代謝問題。一項台灣研究裡，2016–2021 年的受檢者每 10 人有近 4 人符合。多數人只有脂肪、沒有明顯發炎；少數人會發炎並結疤，之後可能肝硬化或得肝癌。減重、運動和控制代謝問題是治療的基礎。已經有中重度纖維化的人，台灣核准司美格魯肽，美國另外還有 resmetirom，但兩者能不能減少肝硬化和死亡，還在等後續試驗證明。
+mechanism:
+  text: 身體處理糖和脂肪的功能失衡時，多餘的脂肪會存進肝細胞。有些人的肝臟就停在這一步。另一些人的肝細胞受傷，引起發炎，身體用疤痕去補，疤痕愈積愈多，肝臟就變硬，最後可能成為肝硬化。為什麼有人會發炎、有人不會，目前還沒有完整的答案，基因是原因之一。
+  src: [niddk-nafld, gene-pnpla3, udn-fatty]
+types:
+  - name: 單純脂肪肝
+    nameEn: MASL
+    text: 有脂肪，但幾乎沒有發炎或損傷。通常不會進展成嚴重肝病，但仍代表代謝出了問題。
+    src: [niddk-nafld]
+  - name: 脂肪性肝炎（MASH）
+    nameEn: Metabolic dysfunction-associated steatohepatitis
+    text: 除了脂肪，還有發炎和肝細胞損傷，可能一路造成纖維化、肝硬化和肝癌。美國估計約 1.5–6.5% 的成人屬於這一型。
+    src: [niddk-nafld]
+  - name: 依疤痕多寡分期（F0 到 F4）
+    nameEn: Fibrosis stages
+    text: F0 是沒有纖維化，F2、F3 是中度到重度，F4 就是肝硬化。纖維化達到 F2 以上，之後出問題的風險比較高，也是決定要不要用藥的關鍵。
+    src: [maestro, masld-consensus]
+causes:
+  - text: 肥胖、胰島素阻抗和第 2 型糖尿病是最主要的關聯。約三分之一到三分之二的第 2 型糖尿病人有脂肪肝，嚴重肥胖的人超過九成。
+    src: [niddk-nafld, niddk-nafld-causes]
+  - text: 三酸甘油脂或膽固醇異常、高血壓、腰圍過大等代謝症候群的項目愈多，發展成脂肪性肝炎的機會愈高。
+    src: [niddk-nafld-causes]
+  - text: 台灣 30 到 49 歲的脂肪肝增加最快，報導指出和手搖飲與高糖飲食有關。國健署也提醒，缺乏運動、糖分和酒精都會增加風險。
+    src: [udn-fatty]
+  - text: 基因會影響體質。帶有 PNPLA3 基因 I148M 變化的人，肝臟比較容易堆積脂肪，也比較容易發炎和肝硬化。
+    src: [gene-pnpla3]
+  - text: 大量喝酒、部分藥物（例如類固醇）和少數遺傳病也會造成脂肪肝，診斷時要分開判斷。
+    src: [niddk-nafld-causes]
+signs:
+  - text: 多半沒有感覺，連已經肝硬化的人都可能沒有症狀。有些人會疲倦，或覺得右上腹不舒服。
+    src: [niddk-nafld-causes]
+  - text: 走到肝硬化時，可能出現肚子積水、脾臟變大和肌肉流失。
+    src: [niddk-nafld-dx]
+detection:
+  - text: 多半是健檢時抽血看到肝指數偏高，或做腹部超音波時發現。超音波、電腦斷層和磁振造影看得到脂肪，但看不出有沒有發炎。
+    src: [niddk-nafld-dx]
+  - text: 2023 年起國際改用新名稱。診斷條件是肝臟有脂肪，加上五項心血管代謝風險中的至少一項；「非酒精性脂肪肝」是舊名。
+    src: [masld-name]
+  - text: 接著要找出誰已經有疤痕。2026 年的國際共識建議先用抽血結果計算 FIB-4 指數，分數偏高的人再用超音波測肝臟硬度，或驗 ELF 血液指標。
+    src: [masld-consensus]
+  - text: 肝臟切片是唯一能確定脂肪性肝炎的方法，但有風險，不會每個人都做，通常留給懷疑已有嚴重纖維化或診斷不清楚的人。
+    src: [niddk-nafld-dx]
+numbers:
+  - label: 台灣受檢成人的比例
+    value: 37.9%
+    asOf: '2021'
+    src: tw-masld
+    note: 2016–2021 年資料；2001–2005 年是 31.1%。來自兩個大型世代、共 426,478 人，不是全國隨機抽樣，50 歲以下上升最明顯
+    basis: study
+  - label: 全球人數
+    value: 約 13 億人（16.1%）
+    asOf: '2023'
+    src: gbd-masld
+    note: 全球疾病負擔研究的模型估計，預測 2050 年增加到約 18 億人。估算方法和台灣研究不同，比例不能直接相比
+    basis: estimate
+  - label: 美國成人有脂肪性肝炎的比例
+    value: 約 1.5–6.5%
+    asOf: '2016'
+    src: niddk-nafld
+    note: 同一份資料估計約 24% 的美國成人有脂肪肝，可見多數人沒有走到發炎這一步
+    basis: estimate
+care:
+  - when: 沒有明顯纖維化
+    text: 重點是減重、運動和飲食，並控制糖尿病、高血壓和血脂。脂肪肝病人最常見的死因其實是心血管疾病，不是肝病。
+    src: [niddk-nafld, niddk-nafld-tx]
+  - when: 中度到重度纖維化（F2–F3）
+    text: 生活調整之外，可以考慮用藥。國際共識把 resmetirom 和司美格魯肽都列為選項，依病人的體重、血糖和心血管狀況挑選，不建議一開始就兩種一起用。約一年後再測肝臟硬度，看有沒有效。
+    src: [masld-consensus]
+  - when: 已經肝硬化（F4）
+    text: 到 2026 年底，還沒有藥物核准用來治療脂肪性肝炎造成的肝硬化。治療以控制代謝問題、預防和處理併發症為主，並定期檢查有沒有肝癌。
+    src: [iqvia-mash, niddk-nafld-tx, niddk-cirr-tx]
+  - when: 肝功能衰竭或有肝癌
+    text: 肝臟撐不住時，藥物已經無法恢復功能，醫師會評估適不適合換肝。
+    src: [niddk-nafld-tx]
+treatments:
+  - kind: lifestyle
+    title: 減重與運動
+    text: 體重減少 3–5% 就能減少肝臟的脂肪，要改善發炎和纖維化，可能需要減少 7–10%。就算體重沒變，運動本身也有好處。減得太快反而可能讓肝病惡化。
+    src: [niddk-nafld-tx]
+  - kind: drug
+    title: 司美格魯肽
+    text: 模仿腸道荷爾蒙 GLP-1，讓食慾和體重下降。三期試驗先公布前 800 人（F2–F3 病人）的結果：72 週時，62.9% 的人肝炎消退且纖維化沒惡化，安慰劑組 34.3%；纖維化改善為 36.8% 對 22.4%。腸胃不適較多。美國是加速核准，台灣已核准週纖達用於 F2–F3。
+    drugs: [semaglutide]
+    src: [essence, wegovy-mash, tfda]
+  - kind: drug
+    title: resmetirom
+    text: 口服藥，模仿甲狀腺荷爾蒙在肝臟的作用來減少脂肪。966 人用藥 52 週，肝炎消退的比例是 25.9–29.9%，安慰劑組 9.7%；纖維化改善 24.2–25.9% 對 14.2%。腹瀉和噁心較多。美國 2024 年加速核准，台灣未核准。
+    drugs: [resmetirom]
+    src: [maestro, rezdiffra-fda, tfda]
+  - kind: surgery
+    title: 減重手術
+    text: 生活調整不夠時，醫師有時會建議肥胖的病人使用減重藥物或接受手術，適不適合要個別評估。
+    src: [niddk-cirr-tx]
+  - kind: transplant
+    title: 肝臟移植
+    text: 用健康的肝臟換掉已經衰竭的肝臟，是其他治療都用完之後的選項。
+    src: [niddk-nafld-tx, niddk-cirr-tx]
+taiwan:
+  - text: 週纖達（司美格魯肽）在台灣的許可證包括 F2–F3、還沒有肝硬化的脂肪性肝炎成人。resmetirom 沒有台灣許可證。
+    src: [tfda]
+  - text: 健保的 GLP-1 類藥物給付規定（2027 年 1 月 1 日版）只限第 2 型糖尿病，沒有列入脂肪性肝炎。
+    src: [nhi-glp1]
+  - text: 根據 2026 年 8 月的報導，國健署和食藥署正在推動用紅、黃、綠三色標示食品的糖、鹽和脂肪，初期由業者自願採用。
+    src: [udn-fatty]
+research:
+  - title: 同時作用兩種荷爾蒙受體的 survodutide
+    stage: phase3
+    text: 除了 GLP-1，還啟動升糖素受體，希望直接減少肝臟脂肪。SYNCHRONIZE-MASLD 有 216 名肥胖而且脂肪肝風險較高的成人，48 週後 68.5% 的用藥者肝臟脂肪減少三成以上，安慰劑組 28.6%；副作用以腸胃問題為主。這項試驗只看脂肪，沒有證明纖維化改善，看切片結果的三期試驗還在進行。
+    src: [sync-masld, iqvia-mash]
+  - title: 另一種雙重作用藥 efinopegdutide
+    stage: phase2
+    text: 381 名 F2–F3 病人用藥 52 週，三個劑量組的肝炎消退比例是 56–63%，安慰劑組 13%，不遮盲的司美格魯肽組 53%。纖維化改善最多的是中間劑量（52%，安慰劑組 21%）；高劑量組是 34%，和安慰劑沒有統計上的明顯差別，還需要更大的試驗確認。
+    src: [efino]
+  - title: 挑戰已經肝硬化的階段
+    stage: phase2
+    text: efruxifermin 模仿代謝荷爾蒙 FGF21。181 名代償期肝硬化病人在 36 週時，纖維化改善的比例和安慰劑沒有明顯差別（18–19% 對 13%），主要目標失敗。到 96 週，高劑量組 29%、安慰劑組 11%，所以仍進入三期。這一類藥的三期切片結果預計 2027 年起陸續公布。
+    src: [efrux, iqvia-mash]
+  - title: 切片判讀不可靠，讓結果延後
+    stage: phase3
+    text: 口服藥 lanifibranor 的三期試驗有 1,009 名 F2–F3 病人，原訂 2026 年第四季公布結果。12 月公司發現切片判讀不夠可靠，要和美國 FDA 討論重新判讀，2027 年第一季才會更新時程。這也點出這類試驗太依賴切片的問題。
+    src: [nativ3]
+  - title: 關掉風險基因 PNPLA3
+    stage: phase2
+    text: 用小干擾 RNA 讓肝臟少做有問題的 PNPLA3 蛋白質，只針對帶有兩份風險變化的人。ALN-PNP 正在二期試驗，也測試和 GLP-1 藥併用；Madrigal 在 2026 年 5 月取得另一個同類藥的授權。目前還不知道能不能減少肝硬化。
+    src: [aln-pnp, iqvia-mash]
+genes:
+  - symbol: PNPLA3
+    text: 幫助肝臟處理脂肪。I148M 變化讓它的活性下降、脂肪堆積，脂肪肝、肝炎和肝硬化的風險都上升。
+    src: [gene-pnpla3]
+  - symbol: TM6SF2
+    text: E167K 變化和脂肪肝、脂肪性肝炎與肝纖維化有關。
+    src: [tm6sf2]
+  - symbol: HSD17B13
+    text: 有一種讓蛋白質失去功能的變化反而有保護作用，帶有它的人較少走到脂肪性肝炎和肝硬化。
+    src: [hsd17b13]
+trials:
+  cond: metabolic dysfunction-associated steatotic liver disease
+companies: [novo-nordisk, madrigal, boehringer-ingelheim, merck-msd, regeneron]
+related: [cirrhosis, obesity, type-2-diabetes, metabolic-syndrome, liver-cancer, alcohol-related-liver-disease, hyperlipidemia, coronary-artery-disease]
+glossary: [glp-1, receptor, inflammation, accelerated-approval, surrogate-endpoint, placebo, sirna, phase-3]
+sources:
+  - key: niddk-nafld
+    title: "Definition & Facts of NAFLD & NASH"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash/definition-facts
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: gene-pnpla3
+    title: "PNPLA3 gene"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/gene/pnpla3/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: udn-fatty
+    title: "脂肪肝恐一路惡化成肝癌 國健署推「紅黃綠標示」助減糖、護肝"
+    publisher: "聯合新聞網"
+    url: https://udn.com/news/story/7266/9669502
+    type: news
+    lang: zh-TW
+    published: '2026-08-04'
+    accessed: '2026-12-25'
+  - key: maestro
+    title: "A Phase 3, Randomized, Controlled Trial of Resmetirom in NASH with Liver Fibrosis"
+    publisher: "New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/38324483/
+    type: paper
+    lang: en
+    published: '2024'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: masld-consensus
+    title: "Updated Global Consensus Recommendations for Risk Stratification, Treatment Initiation, and Response Monitoring in MASLD"
+    publisher: "Clinical Gastroenterology and Hepatology"
+    url: https://pubmed.ncbi.nlm.nih.gov/41950980/
+    type: paper
+    lang: en
+    published: '2026-04-07'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: niddk-nafld-causes
+    title: "Symptoms & Causes of NAFLD & NASH"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash/symptoms-causes
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: niddk-nafld-dx
+    title: "Diagnosis of NAFLD & NASH"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash/diagnosis
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: masld-name
+    title: "A multisociety Delphi consensus statement on new fatty liver disease nomenclature"
+    publisher: "Hepatology"
+    url: https://pubmed.ncbi.nlm.nih.gov/37363821/
+    type: paper
+    lang: en
+    published: '2023-06-24'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tw-masld
+    title: "Prevalence and associated factors of metabolic dysfunction-associated steatotic liver disease in Taiwan, 2001-2021"
+    publisher: "Hepatology International"
+    url: https://pubmed.ncbi.nlm.nih.gov/42399578/
+    type: paper
+    lang: en
+    published: '2026-07-03'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: gbd-masld
+    title: "Global burden of metabolic dysfunction-associated steatotic liver disease, 1990-2023, and projections to 2050"
+    publisher: "The Lancet Gastroenterology & Hepatology"
+    url: https://pubmed.ncbi.nlm.nih.gov/41990758/
+    type: paper
+    lang: en
+    published: '2026-04-13'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: niddk-nafld-tx
+    title: "Treatment for NAFLD & NASH"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash/treatment
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+    note: "這一頁的藥物段落還沒有更新，本站只引用減重與運動的部分。"
+  - key: iqvia-mash
+    title: "MASH enters its competitive era"
+    publisher: "IQVIA"
+    url: https://www.iqvia.com/locations/emea/blogs/2026/12/mash-enters-its-competitive-era
+    type: analyst
+    lang: en
+    published: '2026-12-10'
+    accessed: '2026-12-25'
+  - key: niddk-cirr-tx
+    title: "Treatment for Cirrhosis"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/treatment
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: essence
+    title: "Phase 3 Trial of Semaglutide in Metabolic Dysfunction-Associated Steatohepatitis"
+    publisher: "New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/40305708/
+    type: paper
+    lang: en
+    published: '2025-04-30'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: wegovy-mash
+    title: "NDA 215256/S-024 核准函（加速核准：MASH）"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215256Orig1s024ltr.pdf
+    type: regulator
+    lang: en
+    published: '2025-08-15'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+  - key: rezdiffra-fda
+    title: "openFDA：Rezdiffra 美國仿單（2026 年 7 月版）"
+    publisher: "美國食品藥物管理局（FDA）（openFDA）"
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22REZDIFFRA%22&limit=1
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: nhi-glp1
+    title: "藥品給付規定 5.1.3.2 GLP-1 受體促效劑（健保署 2026-11-23 版，附 2027-01-01 生效的修訂）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: https://nhi.hematology.tw/d/5.1.3.2
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。"
+  - key: sync-masld
+    title: "Survodutide in adults with obesity and MASLD: SYNCHRONIZE-MASLD, a randomized, double-blind, placebo-controlled phase 3 trial"
+    publisher: "Nature Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/42252333/
+    type: paper
+    lang: en
+    published: '2026-06-07'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: efino
+    title: "Efficacy and safety of efinopegdutide in adults with MASH and stage 2-3 fibrosis: a phase 2b, randomised, placebo-controlled study"
+    publisher: "The Lancet"
+    url: https://pubmed.ncbi.nlm.nih.gov/43003105/
+    type: paper
+    lang: en
+    published: '2026-11-09'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: efrux
+    title: "Efruxifermin in Compensated Liver Cirrhosis Caused by MASH"
+    publisher: "New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/40341827/
+    type: paper
+    lang: en
+    published: '2025-05-09'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: nativ3
+    title: "Lanifibranor NATiV3 Topline Results Delayed Over Unreliable Biopsy Reads"
+    publisher: "HCPLive"
+    url: https://www.hcplive.com/view/lanifibranor-nativ3-topline-results-delayed-over-unreliable-biopsy-reads
+    type: news
+    lang: en
+    published: '2026-12-09'
+    accessed: '2026-12-25'
+  - key: aln-pnp
+    title: "A Phase 2a Study of ALN-PNP With and Without a GLP1R Agonist（NCT07527910）"
+    publisher: "ClinicalTrials.gov"
+    url: https://clinicaltrials.gov/study/NCT07527910
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: tm6sf2
+    title: "The Genetics of Clinical Liver Diseases: Insight into the TM6SF2 E167K Variant"
+    publisher: "Journal of Clinical and Translational Hepatology"
+    url: https://pubmed.ncbi.nlm.nih.gov/30271746/
+    type: paper
+    lang: en
+    published: '2018'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: hsd17b13
+    title: "A Protein-Truncating HSD17B13 Variant and Protection from Chronic Liver Disease"
+    publisher: "New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/29562163/
+    type: paper
+    lang: en
+    published: '2018'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-6
+  checkedBy: disease-checker-m
+  checkedOn: '2026-12-25'
+  notes: 補上 resmetirom 加速核准的仿單來源與健保條文版本，寫清楚試驗對象與未達統計差異的結果

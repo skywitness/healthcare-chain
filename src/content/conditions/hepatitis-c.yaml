@@ -1,0 +1,326 @@
+kind: disease
+nameZh: C 型肝炎
+nameEn: Hepatitis C
+aliases: [C 肝, 慢性 C 型肝炎, HCV 感染]
+group: liver-gall-pancreas
+depth: full
+codes:
+  icd10: [B17.1, B18.2]
+  orpha: []
+spot: m-torso-liver
+picture: liver
+oneLiner: 靠血液傳染的肝炎病毒，感染後多半沒感覺，現在吃藥大多能清除
+summary: C 型肝炎病毒主要經由血液傳染，讓肝臟長期發炎。急性期大多沒有症狀，約七成的人會變成慢性，其中 15–30% 在二十年內走到肝硬化，之後還可能得肝癌。目前沒有疫苗，但口服抗病毒藥能讓 95% 以上的人清除病毒。台灣健保從 2019 年起給付所有慢性病人，到 2025 年底，診斷率與治療率都超過世界衛生組織的消除目標。治好以後仍可能再感染，安全注射一樣重要。
+mechanism:
+  text: 病毒跟著血液進入身體，侵入細胞並引起肝臟發炎。大約三成的人在半年內靠免疫系統自己清掉病毒，其他人的病毒會留下來。發炎持續幾十年，正常的肝組織慢慢被疤痕取代，血液流過肝臟也受到阻礙，這就是肝硬化。肝硬化的人比較容易得肝癌。
+  src: [who-hcv, niddk-hcv]
+types:
+  - name: 急性 C 型肝炎
+    nameEn: Acute hepatitis C
+    text: 感染後的前六個月。只有約 20–30% 的人會不舒服，所以很少在這時候被發現。在台灣屬於第三類法定傳染病。
+    src: [niddk-hcv, cdc-hcv]
+  - name: 慢性 C 型肝炎
+    nameEn: Chronic hepatitis C
+    text: 病毒超過六個月還在。疾管署的資料是約 70–80% 的感染者會走到這一步，往往幾十年後才因為肝臟受損而出現症狀。
+    src: [cdc-hcv, who-hcv]
+  - name: 病毒的六種基因型
+    nameEn: HCV genotypes 1–6
+    text: 病毒主要分成六種基因型。台灣 2017–2018 年用藥的 29,087 名明顯纖維化病人中，1b 型占 59.5%，第 2 型占 30.1%。現在的藥多半六型都能用。
+    src: [tw-genotype, epclusa-label]
+causes:
+  - text: 最常見的傳染途徑是重複使用或沒有消毒乾淨的針具與醫療器材、沒有篩檢的輸血，以及共用注射毒品的針具。
+    src: [who-hcv]
+  - text: 台灣較年長的病人多半是 1b 型和第 2 型，研究者認為和幾十年前的醫療行為有關。1a、第 3 和第 6 型的病人比較年輕、男性較多，和近年的注射毒品有關。
+    src: [tw-genotype]
+  - text: 醫療感染現在仍會發生。2026 年新北市一家診所爆發群聚，累計 11 名急性病人曾在那裡打針，其中 9 人的病毒序列相似度達 99.7–100%。稽查發現針頭留在藥瓶上重複取藥等多項缺失。
+    src: [mohw-clinic]
+  - text: 母親傳給胎兒、會接觸血液的性行為也可能傳染，但比較少見。哺乳、擁抱、一起吃飯或共用餐具不會傳染。
+    src: [who-hcv, niddk-hcv]
+signs:
+  - text: 急性期若有症狀，可能是發燒、疲倦、食慾不振、肚子悶痛、噁心、嘔吐或皮膚眼白變黃。
+    src: [cdc-hcv]
+  - text: 慢性期通常幾十年都沒有感覺。等到出現症狀時，常常已經有嚴重的肝臟損傷，所以要靠抽血才能提早發現。
+    src: [who-hcv]
+detection:
+  - text: 第一步抽血驗 C 型肝炎抗體，看有沒有感染過。約三成的人病毒已經自己清除，抗體仍然是陽性，所以還要再驗病毒的 RNA（遺傳物質），才知道病毒是不是還在。
+    src: [who-hcv]
+  - text: 台灣提供終身一次的免費 B、C 型肝炎抽血篩檢，對象是 1986 年（含）以前出生、79 歲以下的民眾。到 2026 年 7 月，已有超過 788 萬人檢查過。
+    src: [hpa-hepatitis]
+  - text: 確診後會評估肝臟受損的程度，常用測量肝臟硬度的超音波和抽血，不一定要切片。治療前也會驗有沒有合併 B 型肝炎和愛滋病毒。
+    src: [niddk-hcv, who-hcv]
+numbers:
+  - label: 台灣 40–79 歲民眾的陽性率
+    value: 1.1%
+    asOf: '2026'
+    src: hpa-hepatitis
+    note: 來自成人預防保健服務的篩檢資料；2011 年是 3.6%
+    basis: official
+  - label: 台灣慢性病人的診斷率與治療率
+    value: 92.4% 與 92.7%
+    asOf: 2025-12
+    src: mohw-hcv
+    note: 世界衛生組織的 2030 年目標是 90% 以上確診、其中 80% 以上接受治療
+    basis: official
+  - label: 台灣急性 C 型肝炎確定病例
+    value: 430 例
+    asOf: '2025'
+    src: nidss-hcv
+    note: 2026 年到 12 月 25 日累計 462 例，數字之後會再修正
+    basis: official
+  - label: 全球慢性感染人數
+    value: 約 4,700 萬人
+    asOf: '2026'
+    src: who-hcv
+    note: 世界衛生組織估計；2024 年約 23.9 萬人因此死亡
+    basis: estimate
+care:
+  - when: 慢性、還沒有嚴重肝硬化
+    text: 不分基因型、不管肝臟纖維化到什麼程度，都可以用全口服抗病毒藥。目標是停藥 12 週後驗不到病毒，醫學上視為治好。
+    src: [who-hcv, c-beyond, mohw-hcv]
+  - when: 剛感染的急性期
+    text: 以前常要先等半年，看病毒會不會自己消失。現在台灣與美國都核准 glecaprevir／pibrentasvir 用在急性期，一項 286 人的試驗中 96.2% 的人清除病毒，但試驗沒有對照組。疾管署說明，急性和慢性 C 肝的口服藥都有健保給付。
+    src: [gp-acute, tfda, mavyret-fda, mohw-clinic]
+  - when: 肝硬化已經失去代償
+    text: 指肝功能撐不住、出現腹水等併發症。健保規定 sofosbuvir／velpatasvir 要和另一種抗病毒藥 ribavirin 併用，治療期間需要密切追蹤。
+    src: [nhi-10711]
+  - when: 已經有肝癌
+    text: 台灣全國登錄資料中，2,205 名肝癌病人用藥後有 96.6% 清除病毒，略低於沒有肝癌的人（98.8%）。清除病毒的人存活較久，但這是觀察性研究，不能證明全是藥的效果。
+    src: [tw-hcc-daa]
+  - when: 治好以後
+    text: 抗體可能一直是陽性，不代表沒治好。藥物不能防止再次感染，之後接觸到病毒還是會得。已經肝硬化的人得肝癌的機會仍比較高，醫師可能會安排抽血和超音波追蹤。
+    src: [who-hcv, hcv-nano, niddk-hcv]
+treatments:
+  - kind: drug
+    title: 全口服抗病毒藥
+    text: 直接擋住病毒複製時需要的蛋白質，通常把兩種攻擊點不同的成分合成一錠。能治好 95% 以上的人，療程短、副作用少。第一批不必再搭配干擾素的組合，是 2013 到 2014 年才在美國和歐洲核准的。
+    src: [who-hcv, niddk-hcv]
+  - kind: drug
+    title: sofosbuvir／velpatasvir
+    text: 同時擋住病毒的 NS5B 和 NS5A 兩個蛋白質。一項試驗中，用藥組 624 人有 618 人在停藥 12 週後驗不到病毒（99%），安慰劑組沒有人達到。最常見的副作用是頭痛和疲倦。台灣核准用於 12 歲以上、體重至少 30 公斤的病人。
+    drugs: [sofosbuvir-velpatasvir]
+    src: [epclusa-label, tfda]
+  - kind: drug
+    title: glecaprevir／pibrentasvir
+    text: 擋住病毒的 NS3/4A 和 NS5A，六種基因型都能用。台灣核准用於 12 歲以上的急性或慢性病人。
+    src: [mavyret-label, tfda]
+  - kind: drug
+    title: 第一次沒治好時的三合一藥
+    text: sofosbuvir、velpatasvir 再加上 voxilaprevir，用在先前吃過口服新藥但病毒又出現的成人，而且肝功能還能代償。台灣在 2020 年核准。
+    src: [tfda]
+  - kind: supportive
+    title: 治療前先驗 B 型肝炎
+    text: 仿單有加框警語：同時帶有 B 型肝炎的人，在 C 肝治療期間或之後，B 肝病毒可能重新活躍，曾有肝衰竭與死亡的案例，所以要先驗、過程中也要追蹤。
+    src: [epclusa-label, mavyret-label]
+  - kind: lifestyle
+    title: 保護肝臟的生活習慣
+    text: 不喝酒、維持健康體重，可以減少肝臟的額外負擔。
+    src: [who-hcv]
+taiwan:
+  - text: 健保從 2017 年開始給付口服新藥，起初只給纖維化較嚴重的人，2019 年起取消這項限制。國健署 2025 年的說明是，將近 20 萬元的藥費由健保全額給付。
+    src: [mohw-hcv-2019, mohw-hcv, hpa-hepatitis-c]
+  - text: 透析病人、接受美沙冬替代治療的人和愛滋病毒感染者是優先照顧的族群，治療率都達到 95%。台灣推動消除 C 肝的經驗在 2026 年 10 月以讀者來函的形式刊登於《刺胳針》。
+    src: [mohw-hcv]
+  - text: 彰化縣把篩檢、確診和給藥串在一起，並把治療帶到基層。和計畫前相比，校正後的完成治療比例從 38.7% 提高到 83.9%。
+    src: [chips-c]
+research:
+  - title: 療程更短的新口服藥
+    stage: phase3
+    text: bemnifosbuvir 加 ruzasvir 的北美三期試驗有 905 人。沒有肝硬化的人用 8 週，對照的 sofosbuvir／velpatasvir 用 12 週，整體清除病毒的比例是 93.9% 對 94.8%，達到「不比現有藥差」的標準。這是公司 2026 年 7 月公布的初步結果，另一項北美以外的試驗預計 2027 年初公布。
+    src: [c-beyond]
+  - title: 一發現就治療急性感染
+    stage: new
+    text: 早一點治療，可以減少病人失聯和繼續傳染的機會。美國在 2025 年 6 月核准 glecaprevir／pibrentasvir 用於急性期。依據的試驗收了 286 人，將近一半同時感染愛滋病毒，沒有人因為藥物停藥，但沒有設對照組。
+    src: [mavyret-fda, gp-acute]
+  - title: 第一代疫苗沒有成功
+    stage: phase2
+    text: 548 名有感染風險的成人隨機接種疫苗或安慰劑。疫苗讓 78% 的人產生 T 細胞反應，感染後的病毒量也比較低，但在照計畫完成接種的人裡，兩組變成慢性感染的都是 14 人，沒有預防效果。看來光靠這種 T 細胞反應還不夠。
+    src: [hcv-vaccine-rct]
+  - title: 換一種設計的奈米顆粒疫苗
+    stage: lab
+    text: 病毒表面的蛋白質 E1E2 很會變，也很難在實驗室穩定製造，是疫苗一直做不出來的原因之一。美國 Scripps 研究所 2026 年 3 月發表穩定的 E1E2，並把許多份排在奈米顆粒上，在動物身上引起針對病毒表面的免疫反應，還沒有進入人體試驗。
+    src: [hcv-nano]
+trials:
+  cond: hepatitis C
+companies: [gilead, abbvie]
+related: [hepatitis-b, cirrhosis, liver-cancer, hepatitis-a-e, fatty-liver-disease, hiv]
+glossary: [rna, antibody, screening, boxed-warning, placebo, control-group, non-inferiority, vaccine, nhi-taiwan]
+sources:
+  - key: who-hcv
+    title: "Hepatitis C"
+    publisher: "世界衛生組織（WHO）"
+    url: https://www.who.int/news-room/fact-sheets/detail/hepatitis-c
+    type: government
+    lang: en
+    published: '2026-07-28'
+    accessed: '2026-12-25'
+  - key: niddk-hcv
+    title: "Hepatitis C"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/liver-disease/viral-hepatitis/hepatitis-c
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: cdc-hcv
+    title: "急性病毒性C型肝炎"
+    publisher: "衛生福利部疾病管制署"
+    url: https://www.cdc.gov.tw/Disease/SubIndex/doMF09qGF5gl7twtgRD-SA
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: tw-genotype
+    title: "The epidemiological profile of chronic hepatitis C with advanced hepatic fibrosis regarding virus genotype in Taiwan: A nationwide study"
+    publisher: "Journal of the Formosan Medical Association"
+    url: https://pubmed.ncbi.nlm.nih.gov/33516585/
+    type: paper
+    lang: en
+    published: '2021'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: epclusa-label
+    title: "openFDA：Epclusa 美國仿單"
+    publisher: "美國食品藥物管理局（FDA）（openFDA）"
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22EPCLUSA%22&limit=1
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: mohw-clinic
+    title: "國內診所發生急性病毒性C型肝炎群聚事件 疾管署和衛生局已擴大調查"
+    publisher: "衛生福利部疾病管制署"
+    url: https://www.mohw.gov.tw/cp-16-87753-1.html
+    type: government
+    lang: zh-TW
+    published: '2026-09-02'
+    accessed: '2026-12-25'
+  - key: hpa-hepatitis
+    title: "世界肝炎日：一次抽血掌握肝臟健康 及早發現、及早治療降低肝病風險"
+    publisher: "衛生福利部國民健康署"
+    url: https://www.mohw.gov.tw/cp-7401-87266-1.html
+    type: government
+    lang: zh-TW
+    published: '2026-07-28'
+    accessed: '2026-12-25'
+  - key: mohw-hcv
+    title: "臺灣消除C肝之路 獲全球頂尖權威醫學期刊《The Lancet》刊登肯定"
+    publisher: "衛生福利部"
+    url: https://www.mohw.gov.tw/cp-16-88169-1.html
+    type: government
+    lang: zh-TW
+    published: '2026-10-09'
+    accessed: '2026-12-25'
+  - key: nidss-hcv
+    title: "傳染病統計資料查詢系統：急性病毒性C型肝炎"
+    publisher: "衛生福利部疾病管制署"
+    url: https://nidss.cdc.gov.tw/nndss/disease?id=0705
+    type: government
+    lang: zh-TW
+    published: '2026-12-25'
+    accessed: '2026-12-25'
+    note: "2026 年累計數為讀取當天的即時數字，之後會再修正。"
+  - key: c-beyond
+    title: "Atea reports positive topline results in Phase III hepatitis C study"
+    publisher: "Clinical Trials Arena"
+    url: https://www.clinicaltrialsarena.com/news/atea-topline-results-hepatitis-c-study/
+    type: news
+    lang: en
+    published: '2026-07'
+    accessed: '2026-12-25'
+    note: "數字由公司公布，還沒有經過同儕審查的論文。"
+  - key: gp-acute
+    title: "A single-arm phase IIIb study of 8-week glecaprevir/pibrentasvir treatment in adults with acute hepatitis C"
+    publisher: "Journal of Hepatology"
+    url: https://pubmed.ncbi.nlm.nih.gov/41297677/
+    type: paper
+    lang: en
+    published: '2025-11-24'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+  - key: mavyret-fda
+    title: "openFDA：Mavyret 核准紀錄（NDA209394）"
+    publisher: "美國食品藥物管理局（FDA）（openFDA）"
+    url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA209394%22
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: nhi-10711
+    title: "藥品給付規定 10.7.11 Sofosbuvir/velpatasvir（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: https://nhi.hematology.tw/d/10.7.11
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。"
+  - key: tw-hcc-daa
+    title: "Direct-acting antiviral therapy for patients with hepatitis C virus-related hepatocellular carcinoma: A nationwide cohort study"
+    publisher: "Clinical and Molecular Hepatology"
+    url: https://pubmed.ncbi.nlm.nih.gov/39905837/
+    type: paper
+    lang: en
+    published: '2025'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: hcv-nano
+    title: "Nanoparticle vaccine approach takes on a new target: Hepatitis C virus"
+    publisher: "Scripps Research"
+    url: https://www.scripps.edu/news-events/news/20260303-zhu-nanoparticle-vaccine/
+    type: press-release
+    lang: en
+    published: '2026-03-03'
+    accessed: '2026-12-25'
+  - key: mavyret-label
+    title: "openFDA：Mavyret 美國仿單"
+    publisher: "美國食品藥物管理局（FDA）（openFDA）"
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22MAVYRET%22&limit=1
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: mohw-hcv-2019
+    title: "C肝全口服新藥給付條件不再設限須肝纖維化，明年元月上路"
+    publisher: "衛生福利部"
+    url: https://mohw.gov.tw/cp-16-45248-1.html
+    type: government
+    lang: zh-TW
+    published: '2018-11-15'
+    accessed: '2026-12-25'
+  - key: hpa-hepatitis-c
+    title: "B、C肝篩檢免空腹 45-79歲民眾近7成已接受檢查！"
+    publisher: "衛生福利部國民健康署"
+    url: https://www.mohw.gov.tw/cp-16-82777-1.html
+    type: government
+    lang: zh-TW
+    published: '2025-06-16'
+    accessed: '2026-12-25'
+  - key: chips-c
+    title: "Towards hepatitis C elimination with integrated risk-based screening and decentralized care in Taiwan"
+    publisher: "Nature Communications"
+    url: https://pubmed.ncbi.nlm.nih.gov/42140918/
+    type: paper
+    lang: en
+    published: '2026-05-15'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: hcv-vaccine-rct
+    title: "Randomized Trial of a Vaccine Regimen to Prevent Chronic HCV Infection"
+    publisher: "New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/33567193/
+    type: paper
+    lang: en
+    published: '2021'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-6
+  checkedBy: disease-checker-m
+  checkedOn: '2026-12-25'
+  notes: 核對台灣診斷率、病例數、許可證與健保條文，修正刺胳針刊登形式、疫苗試驗的分析族群與藥費說明年份

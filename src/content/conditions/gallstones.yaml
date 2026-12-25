@@ -1,0 +1,190 @@
+kind: disease
+nameZh: 膽結石與膽囊炎
+nameEn: Gallstones and cholecystitis
+aliases:
+  - 膽結石
+  - 膽石症
+  - 膽囊結石
+  - 膽囊發炎
+group: liver-gall-pancreas
+depth: short
+codes:
+  icd10:
+    - K80
+    - K81
+  orpha: []
+spot: m-torso-gallbladder
+picture: biliary-pancreas
+oneLiner: 膽汁結成石頭；多數沒感覺，卡住出口會劇痛或發炎
+summary: 膽囊儲存肝臟做的膽汁，膽汁成分失衡時會結成石頭。多數人沒有症狀，不需要治療。石頭卡住出口時，右上腹會劇痛；一直不通，就變成膽囊炎、膽管炎或胰臟炎，要盡快就醫。有症狀的標準治療是用腹腔鏡切除膽囊。
+mechanism:
+  text: 膽汁裡的膽固醇或膽紅素太多、膽鹽太少，或膽囊收縮不夠、排不乾淨，就會慢慢結晶成石頭。石頭堵住膽囊出口時，膽汁排不出去，膽囊脹大、發炎，還可能感染。石頭掉到總膽管，則可能堵住膽管或胰管。
+  src:
+    - niddk-gall
+types:
+  - name: 膽固醇結石
+    nameEn: Cholesterol stones
+    text: 黃綠色，主要是硬化的膽固醇，和肥胖、快速減重較有關。
+    src:
+      - niddk-gall
+  - name: 色素結石
+    nameEn: Pigment stones
+    text: 顏色深，由膽紅素形成。通常不能靠吃藥溶解，需要手術。
+    src:
+      - niddk-gall
+causes:
+  - text: 年齡是重要因素。台灣一個鄉村的研究中，65 歲以上得病的勝算是 40 歲以下的 7 到 14 倍，有脂肪肝的人約是 2 倍。女性、有家族史、糖尿病和肥胖的人也較常見。
+    src:
+      - gall-tw
+      - niddk-gall
+  - text: 太快瘦下來也會長石頭，例如極低熱量飲食或減重手術後。減重藥 semaglutide 也有關聯：成人試驗裡，用藥組有 1.6% 出現膽結石，安慰劑組 0.7%。
+    src:
+      - niddk-gall
+      - label-wegovy
+signs:
+  - text: 典型發作是右上腹痛，有時持續好幾個小時，常在大餐後或晚上出現。疼痛不停，加上發燒、皮膚或眼白變黃、茶色尿，代表可能有感染或阻塞，需要立即就醫。
+    src:
+      - niddk-gall
+detection:
+  - text: 腹部超音波是找膽結石最好的檢查。抽血可看出有沒有感染、膽管或胰臟發炎；懷疑石頭掉進膽管時，再加做磁振造影。
+    src:
+      - niddk-gall
+numbers:
+  - label: 台灣成人盛行率
+    value: 5.0%
+    asOf: '2006'
+    src: gall-tw
+    note: 一個鄉村 3,333 名成人的超音波調查，年代較早；男性 4.6%、女性 5.4%
+    basis: study
+care:
+  - when: 沒有症狀或反覆疼痛
+    text: 健康檢查偶然發現、從來不痛的結石，不需要開刀。會反覆疼痛的人，建議用腹腔鏡切除膽囊：整理 4 項試驗、677 人的分析顯示，開刀的人日後膽絞痛和結石併發症較少，但會承擔手術本身的併發症；死亡率沒有明顯差別。
+    src:
+      - nice-gall
+      - chole-meta
+  - when: 急性膽囊炎
+    text: 英國指引建議確診後 1 週內就用腹腔鏡切除。膽囊化膿又不能開刀的人，保守治療無效時可以先插管把膿引流出來。
+    src:
+      - nice-gall
+treatments:
+  - kind: surgery
+    title: 腹腔鏡膽囊切除
+    text: 在肚子上開幾個小洞，把整個膽囊連同石頭拿掉。沒有膽囊仍能正常生活，少數人會有一陣子大便較軟。併發症很少見，其中最常見的是傷到膽管。
+    src:
+      - niddk-gall
+  - kind: surgery
+    title: 內視鏡取石
+    text: 石頭掉進總膽管時，從嘴巴放內視鏡到十二指腸，進入膽管把石頭取出，常和切除膽囊搭配。
+    src:
+      - niddk-gall
+      - nice-gall
+  - kind: drug
+    title: 溶石藥
+    text: ursodeoxycholic acid 是膽汁酸，對小的膽固醇結石較有用，見效很慢，而且結石可能再長。多用在不能開刀的人，或快速減重時預防結石。
+    src:
+      - niddk-gall
+research:
+  - title: 不能開刀的人改用內視鏡引流
+    stage: practice
+    text: 傳統做法是從皮膚插管引流，要掛著管子。新做法是用內視鏡超音波，在腸胃道和膽囊之間放支架。2026 年一篇分析整理 6 項研究，其中 3 項有再住院資料：因引流問題再住院的比例，內視鏡組 7.0%，插管組 37.1%。但 6 項裡只有一項是隨機試驗，合併計算後差異並不穩固，證據仍弱。
+    src:
+      - eus-gbd
+  - title: 用螢光看清膽管
+    stage: practice
+    text: 手術前打入會發螢光的染劑 ICG，讓膽管亮起來。整理 8 項試驗、1,586 人的分析顯示，醫師更容易認出總膽管，但膽管受傷的次數沒有明顯差別。
+    src:
+      - icg-chole
+genes:
+  - symbol: ABCG8
+    text: 把固醇類送進膽汁的幫浦之一。某些常見版本會把過多膽固醇打進膽汁，體重過重時風險更高。
+    src:
+      - mlp-abcg8
+      - gall-prs
+trials:
+  cond: Gallstones OR Cholecystitis
+related:
+  - pancreatitis
+  - gallbladder-cancer
+  - fatty-liver-disease
+  - obesity
+  - metabolic-syndrome
+glossary:
+  - inflammation
+  - ct-mri
+sources:
+  - key: niddk-gall
+    title: Gallstones
+    publisher: 美國國家糖尿病、消化與腎臟疾病研究院（NIDDK）
+    url: https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/all-content
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: gall-tw
+    title: 'Prevalence and risk factors of gallstone disease in an adult population of Taiwan: an epidemiological survey'
+    publisher: Journal of Gastroenterology and Hepatology
+    url: https://pubmed.ncbi.nlm.nih.gov/16984599/
+    type: paper
+    lang: en
+    published: 2006-11
+    accessed: '2026-12-25'
+  - key: label-wegovy
+    title: openFDA：Wegovy 美國仿單
+    publisher: 美國食品藥物管理局（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22WEGOVY%22&limit=1
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: nice-gall
+    title: 'Gallstone disease: diagnosis and management（CG188）建議'
+    publisher: 英國國家健康與照護卓越研究院（NICE）
+    url: https://www.nice.org.uk/guidance/cg188/chapter/Recommendations
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: chole-meta
+    title: 'Cholecystectomy versus conservative management for patients with uncomplicated symptomatic gallstones and cholecystitis: an updated systematic review and meta-analysis'
+    publisher: BMC Surgery
+    url: https://pubmed.ncbi.nlm.nih.gov/42265664/
+    type: paper
+    lang: en
+    published: '2026-06-10'
+    accessed: '2026-12-25'
+  - key: eus-gbd
+    title: 'Endoscopic ultrasound-guided versus percutaneous transhepatic gallbladder drainage in surgically high-risk patients with acute cholecystitis: a systematic review and meta-analysis'
+    publisher: Surgical Endoscopy
+    url: https://pubmed.ncbi.nlm.nih.gov/42773261/
+    type: paper
+    lang: en
+    published: 2026-10
+    accessed: '2026-12-25'
+  - key: icg-chole
+    title: 'Indocyanine green fluorescent cholangiography in laparoscopic cholecystectomy: A systematic review and meta-analysis with trial sequential analysis of randomized controlled trials'
+    publisher: Surgery
+    url: https://pubmed.ncbi.nlm.nih.gov/39891966/
+    type: paper
+    lang: en
+    published: 2025-05
+    accessed: '2026-12-25'
+  - key: mlp-abcg8
+    title: ABCG8 gene
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/gene/abcg8/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: gall-prs
+    title: Obesity, Adiposity, and Risk of Symptomatic Gallstone Disease According to Genetic Susceptibility
+    publisher: Clinical Gastroenterology and Hepatology
+    url: https://pubmed.ncbi.nlm.nih.gov/34217876/
+    type: paper
+    lang: en
+    published: 2022-05
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-5
+  checkedBy: disease-checker-m
+  checkedOn: '2026-12-25'
+  notes: 補上保守治療與手術的取捨，更正引流研究的資料來源數與證據強度，修正膽囊化膿引流的條件

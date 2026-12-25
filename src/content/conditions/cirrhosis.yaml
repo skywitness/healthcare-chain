@@ -1,0 +1,346 @@
+kind: disease
+nameZh: 肝硬化
+nameEn: Cirrhosis
+aliases: [肝臟硬化]
+group: liver-gall-pancreas
+depth: full
+codes:
+  icd10: [K74.6, K70.3]
+  orpha: []
+spot: m-torso-liver
+picture: liver
+oneLiner: 肝臟長年受傷後被疤痕取代，變硬、血液過不去，功能慢慢下降
+summary: 肝硬化是各種慢性肝病的共同終點。B 型與 C 型肝炎、喝酒和脂肪肝反覆傷害肝臟，正常組織就會被疤痕取代。早期常常沒有感覺，等到肚子積水、吐血或意識混亂，代表肝臟已經撐不住。治療的第一步是把病因拿掉，例如壓住病毒或戒酒，部分病人的疤痕會因此減少。肝臟完全失去功能時，唯一的治療仍是移植；細胞治療等研究還在起步。
+mechanism:
+  text: 肝臟受傷時會用疤痕修補。傷害一直不停，疤痕就連成一片，把正常組織隔開。疤痕擋住血流，從腸胃送血到肝臟的門靜脈壓力升高，稱為門脈高壓。腹水、食道靜脈曲張和脾臟變大都和它有關。能工作的肝細胞也愈來愈少，毒素清不掉，就可能影響腦部。
+  src: [niddk-cirr, niddk-cirr-dx]
+types:
+  - name: 代償期
+    nameEn: Compensated cirrhosis
+    text: 肝臟雖然有疤痕，剩下的部分還應付得來，通常沒有明顯症狀。這時候處理病因，有機會避免惡化。
+    src: [predesci, niddk-cirr-tx]
+  - name: 失代償期
+    nameEn: Decompensated cirrhosis
+    text: 出現腹水、靜脈曲張出血或肝腦病變其中一項，就代表進入這個階段，之後的狀況通常會明顯變差。
+    src: [predesci]
+causes:
+  - text: 慢性 B 型與 C 型肝炎。約 15–30% 的慢性 C 型肝炎病人，會在二十年內變成肝硬化。
+    src: [niddk-cirr-sym, who-hcv]
+  - text: 長期過量喝酒，以及和肥胖、第 2 型糖尿病有關的代謝性脂肪肝。有些人同時有兩種以上的原因，肝臟受傷更快。
+    src: [niddk-cirr-sym]
+  - text: 比較少見的原因包括自體免疫性肝炎、膽管發炎或阻塞，以及威爾森氏症、血鐵沉積症等遺傳病。
+    src: [niddk-cirr-sym]
+  - text: 長期使用某些藥物、長期心臟衰竭造成肝臟充血，也可能走到肝硬化。有些病人始終找不到原因。
+    src: [niddk-cirr-sym]
+signs:
+  - text: 早期可能只有疲倦、虛弱、皮膚癢、食慾變差、噁心或體重減輕，也常常完全沒有症狀。
+    src: [niddk-cirr-sym]
+  - text: 肝功能變差後，可能出現皮膚和眼白變黃、容易瘀青、肚子積水、腳水腫、意識混亂或個性改變。
+    src: [niddk-cirr-sym]
+  - text: 吐血、解黑便或便中帶血，可能是食道或胃的靜脈曲張破裂，需要立刻就醫。
+    src: [niddk-cirr-tx]
+detection:
+  - text: 抽血看肝指數、白蛋白、血球數量，並檢查有沒有 B、C 型肝炎或自體免疫疾病。單一數值正常，不代表沒有肝硬化。
+    src: [niddk-cirr-dx]
+  - text: 超音波、電腦斷層或磁振造影可以看肝臟形狀。測量肝臟硬度的檢查（彈性超音波）能估計疤痕多寡，也能追蹤變化。
+    src: [niddk-cirr-dx]
+  - text: 其他檢查無法確定時，才用細針取一小塊肝臟切片化驗。
+    src: [niddk-cirr-dx]
+  - text: 確診後，醫師可能建議每半年抽血並做超音波找肝癌，因為多數肝癌長在已經硬化的肝臟上。
+    src: [niddk-cirr-tx, niddk-cirr]
+numbers:
+  - label: 台灣一年死於慢性肝病及肝硬化的人數
+    value: 4,107 人
+    asOf: '2022'
+    src: hpa-liver
+    note: 當年全國主要死因第 11 位；另有 7,781 人死於肝癌
+    basis: official
+  - label: 美國成人的盛行率
+    value: 約每 400 人有 1 人
+    asOf: '2019'
+    src: niddk-cirr
+    note: 這是美國的估計。很多人沒有症狀、沒有被診斷，實際人數可能更多
+    basis: estimate
+  - label: 治療 B 型肝炎五年後，切片不再是肝硬化的比例
+    value: 74%（96 人中 71 人）
+    asOf: '2012'
+    src: tdf-regress
+    note: 藥物是 tenofovir，追蹤 5 年並重複切片。沒有對照組，也只算有完成兩次切片的人
+    basis: study
+care:
+  - when: 代償期
+    text: 先處理病因：B 型肝炎用藥壓住病毒，C 型肝炎把病毒清除，酒精性肝病要完全戒酒，脂肪肝則要減重。門脈壓力已經偏高的人，可以用 β 阻斷劑降低壓力，減少日後出現腹水的機會。
+    src: [niddk-cirr-tx, predesci]
+  - when: 腹水與水腫
+    text: 限制鹽分，並用利尿劑排出水分。積水太多時，用針抽出來，順便檢查有沒有感染。
+    src: [niddk-cirr-tx]
+  - when: 靜脈曲張出血
+    text: 這是急症，要立刻到醫院。醫師會用內視鏡或手術止血，也會用藥降低靜脈壓力，減少再次破裂的機會。
+    src: [niddk-cirr-tx]
+  - when: 肝腦病變
+    text: 肝臟清不掉的毒素影響腦部，病人會混亂、嗜睡或性情改變。治療是用藥降低體內的毒素。
+    src: [niddk-cirr-tx]
+  - when: 肝衰竭
+    text: 唯一的治療是換肝。醫師會在其他方法都無效之後，評估病人適不適合。
+    src: [niddk-cirr-tx]
+treatments:
+  - kind: drug
+    title: 抗病毒治療
+    text: 針對 B 型肝炎的長期用藥能讓部分疤痕退回去。一項追蹤 5 年的研究裡，原本有肝硬化的 96 人中，71 人再次切片時已不算肝硬化。C 型肝炎則可以用口服藥清除病毒。
+    drugs: [sofosbuvir-velpatasvir]
+    src: [tdf-regress, niddk-cirr-tx]
+  - kind: drug
+    title: β 阻斷劑
+    text: 原本是心臟和血壓用藥，也能降低門靜脈壓力。PREDESCI 試驗收了 201 名門脈壓力已明顯升高的代償期病人，追蹤期間惡化或死亡的比例是 16%，安慰劑組 27%，差別主要來自腹水變少；兩組副作用相近。
+    src: [predesci]
+  - kind: drug
+    title: 處理急性腎衰竭的 terlipressin
+    text: 肝硬化可能讓腎臟突然失去功能，稱為肝腎症候群。300 人的試驗中，用藥組 32% 腎功能恢復，安慰劑組 17%；但用藥組有 11% 死於呼吸問題，安慰劑組 2%，90 天死亡率也沒有比較低。台灣有核准這項用途。
+    src: [confirm, tfda]
+  - kind: other
+    title: 內視鏡止血
+    text: 從嘴巴放入內視鏡，直接找到食道或胃裡破裂的靜脈並止血。內視鏡止不住時，還可能需要手術。
+    src: [niddk-cirr-tx]
+  - kind: transplant
+    title: 肝臟移植
+    text: 換上別人捐贈的肝臟，是肝衰竭唯一的治療方法。通常在其他方法都用過之後才考慮。
+    src: [niddk-cirr-tx]
+  - kind: supportive
+    title: 疫苗與避免額外傷害
+    text: 肝硬化的人比較容易感染，美國國家衛生研究院建議接種 A 肝、B 肝、流感、肺炎和帶狀疱疹疫苗，並避免生食海鮮、酒精與傷肝的藥物或草藥。
+    src: [niddk-cirr-tx]
+taiwan:
+  - text: 健保規定，符合條件的 B 型肝炎合併肝硬化病人，可以長期使用口服抗病毒藥。
+    src: [nhi-hbv]
+  - text: 因為台灣約八成肝癌病人有慢性 B、C 型肝炎，國健署提供終身一次免費抽血篩檢，2025 年起對象是 1986 年（含）以前出生、79 歲以下的民眾。
+    src: [hpa-liver, hpa-hepatitis]
+  - text: 2025 年台灣男性的死因排名中，慢性肝病及肝硬化是第 11 名，前一年是第 10 名。
+    src: [deaths-2025]
+research:
+  - title: 用自己的巨噬細胞修復肝臟
+    stage: phase2
+    text: 抽出病人的單核球，在實驗室養成巨噬細胞再輸回，希望減少發炎和疤痕。51 人的試驗在 90 天時沒有達到主要目標。2026 年公布最長 4 年的追蹤，細胞治療組死亡或換肝的比例是 30.8%，一般照護組是 58.3%。人數少、沒有遮盲，還需要更大的試驗。
+    src: [macro-nm, macro-ltfu]
+  - title: 降血脂藥加抗生素沒有幫助
+    stage: phase3
+    text: 早期研究認為 simvastatin 加 rifaximin 能減少併發症。歐洲 14 家醫院的三期試驗有 237 名失代償期病人，12 個月內肝病急遽惡化、連帶器官衰竭的比例是 17.9%，安慰劑組 14.2%，沒有差別，而且用藥組有 3 人出現橫紋肌溶解。這個方向目前算是失敗。
+    src: [liverhope]
+  - title: 讓脂肪肝造成的肝硬化變好
+    stage: phase3
+    text: 目前還沒有核准的藥。efruxifermin 在 36 週沒有達到主要目標，96 週時高劑量組 29% 的人纖維化改善，安慰劑組 11%。resmetirom 也正在三期試驗測試代償期肝硬化，結果預計 2027 年公布。
+    src: [efrux, iqvia-mash]
+genes:
+  - symbol: PNPLA3
+    text: I148M 變化讓肝臟容易堆積脂肪，也增加肝硬化的風險。
+    src: [gene-pnpla3]
+  - symbol: HSD17B13
+    text: 讓蛋白質失去功能的變化有保護作用，酒精性和非酒精性肝硬化的風險都比較低。
+    src: [hsd17b13]
+  - symbol: ATP7B
+    text: 負責把銅運出肝臟。它的變化會造成威爾森氏症，銅堆積起來傷害肝臟。
+    src: [gene-atp7b, niddk-cirr-sym]
+  - symbol: HFE
+    text: 調節鐵的吸收。C282Y 變化是血鐵沉積症的常見原因，過多的鐵會傷害肝臟。
+    src: [gene-hfe, niddk-cirr-sym]
+  - symbol: SERPINA1
+    text: 製造保護肺部的 α1-抗胰蛋白酶。某些變化會讓人缺乏這種蛋白質，增加肺病和肝病的風險。
+    src: [gene-serpina1]
+trials:
+  cond: liver cirrhosis
+companies: [novo-nordisk, madrigal]
+related: [hepatitis-b, hepatitis-c, alcohol-related-liver-disease, fatty-liver-disease, liver-cancer, autoimmune-liver-disease, wilson-disease, hemochromatosis]
+glossary: [inflammation, placebo, control-group, cell-therapy, endpoint, nhi-taiwan]
+sources:
+  - key: niddk-cirr
+    title: "Definition & Facts for Cirrhosis"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/definition-facts
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: niddk-cirr-dx
+    title: "Diagnosis of Cirrhosis"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/diagnosis
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: predesci
+    title: "β blockers to prevent decompensation of cirrhosis in patients with clinically significant portal hypertension (PREDESCI)"
+    publisher: "The Lancet"
+    url: https://pubmed.ncbi.nlm.nih.gov/30910320/
+    type: paper
+    lang: en
+    published: '2019-03-22'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: niddk-cirr-tx
+    title: "Treatment for Cirrhosis"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/treatment
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: niddk-cirr-sym
+    title: "Symptoms & Causes of Cirrhosis"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/symptoms-causes
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: who-hcv
+    title: "Hepatitis C"
+    publisher: "世界衛生組織（WHO）"
+    url: https://www.who.int/news-room/fact-sheets/detail/hepatitis-c
+    type: government
+    lang: en
+    published: '2026-07-28'
+    accessed: '2026-12-25'
+  - key: hpa-liver
+    title: "要追蹤 早治療 肝緊顧健康 8成肝癌與B、C型肝炎有關"
+    publisher: "衛生福利部國民健康署"
+    url: https://www.mohw.gov.tw/cp-16-78542-1.html
+    type: government
+    lang: zh-TW
+    published: '2024-04-30'
+    accessed: '2026-12-25'
+  - key: tdf-regress
+    title: "Regression of cirrhosis during treatment with tenofovir disoproxil fumarate for chronic hepatitis B: a 5-year open-label follow-up study"
+    publisher: "The Lancet"
+    url: https://pubmed.ncbi.nlm.nih.gov/23234725/
+    type: paper
+    lang: en
+    published: '2012-12-10'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: confirm
+    title: "Terlipressin plus Albumin for the Treatment of Type 1 Hepatorenal Syndrome"
+    publisher: "New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/33657294/
+    type: paper
+    lang: en
+    published: '2021'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+  - key: nhi-hbv
+    title: "藥品給付規定 10.7.3 B 型肝炎口服抗病毒藥（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: https://nhi.hematology.tw/d/10.7.3
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。"
+  - key: hpa-hepatitis
+    title: "世界肝炎日：一次抽血掌握肝臟健康 及早發現、及早治療降低肝病風險"
+    publisher: "衛生福利部國民健康署"
+    url: https://www.mohw.gov.tw/cp-7401-87266-1.html
+    type: government
+    lang: zh-TW
+    published: '2026-07-28'
+    accessed: '2026-12-25'
+  - key: deaths-2025
+    title: "114 年死因統計結果分析"
+    publisher: "衛生福利部統計處"
+    url: https://www.mohw.gov.tw/dl-100916-73f4ce53-0d62-4d3e-86bf-0f0af23e9349.html
+    type: government
+    lang: zh-TW
+    published: '2026-06-22'
+    accessed: '2026-12-25'
+  - key: macro-nm
+    title: "Autologous macrophage therapy for liver cirrhosis: a phase 2 open-label randomized controlled trial"
+    publisher: "Nature Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/39794616/
+    type: paper
+    lang: en
+    published: '2025-01-10'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: macro-ltfu
+    title: "Autologous macrophage therapy increases transplant-free survival in cirrhosis: Long-term follow-up of a phase 2 clinical trial"
+    publisher: "Cell Stem Cell"
+    url: https://pubmed.ncbi.nlm.nih.gov/42184827/
+    type: paper
+    lang: en
+    published: '2026-05-25'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: liverhope
+    title: "Simvastatin and Rifaximin in Decompensated Cirrhosis: A Randomized Clinical Trial"
+    publisher: "JAMA"
+    url: https://pubmed.ncbi.nlm.nih.gov/39908052/
+    type: paper
+    lang: en
+    published: '2025'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: efrux
+    title: "Efruxifermin in Compensated Liver Cirrhosis Caused by MASH"
+    publisher: "New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/40341827/
+    type: paper
+    lang: en
+    published: '2025-05-09'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: iqvia-mash
+    title: "MASH enters its competitive era"
+    publisher: "IQVIA"
+    url: https://www.iqvia.com/locations/emea/blogs/2026/12/mash-enters-its-competitive-era
+    type: analyst
+    lang: en
+    published: '2026-12-10'
+    accessed: '2026-12-25'
+  - key: gene-pnpla3
+    title: "PNPLA3 gene"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/gene/pnpla3/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: hsd17b13
+    title: "A Protein-Truncating HSD17B13 Variant and Protection from Chronic Liver Disease"
+    publisher: "New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/29562163/
+    type: paper
+    lang: en
+    published: '2018'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: gene-atp7b
+    title: "ATP7B gene"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/gene/atp7b/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: gene-hfe
+    title: "HFE gene"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/gene/hfe/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: gene-serpina1
+    title: "SERPINA1 gene"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/gene/serpina1/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-6
+  checkedBy: disease-checker-m
+  checkedOn: '2026-12-25'
+  notes: 補上 β 阻斷劑試驗的收案條件與三期試驗主要指標的意思，核對死因排名、肝腎症候群用藥的台灣許可與細胞治療追蹤數字
