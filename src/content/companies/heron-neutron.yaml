@@ -1,0 +1,102 @@
+depth: brief
+name: "Heron Neutron Medical Corp."
+nameZh: 禾榮科
+aliases: ["禾榮科技", "HNMC", "貝努", "7799"]
+website: https://www.heron-neutron.com/
+hq: { cityZh: 新竹縣竹北市, country: TW }
+region: TW
+founded: 2017
+ownership: listed
+listings:
+  - { exchange: TWSE, ticker: "7799" }
+primarySegment: medical-devices
+segments: [medical-devices, biotech]
+role: "替醫院建置硼中子捕獲治療（BNCT）設備的公司，也開發搭配使用的含硼藥物"
+summary: "禾榮科做的是硼中子捕獲治療：先替病人注射含硼藥物，讓硼累積在腫瘤細胞，再用中子照射，藉此破壞癌細胞。它賣的是整套設備，包括迴旋加速器、中子束調整器和治療計畫軟體。設備「貝努」2024 年 6 月取得台灣醫療器材許可證，但自行開發的含硼藥物還在試驗，現階段病人多是參加臨床試驗或恩慈治療。公司列出六個醫院建置案，分布在台灣、南京和新加坡，2026 年 11 月董事會又通過認購新加坡上市醫療公司 SAM Holdings 的新股，完成後會持有約一半股權。"
+products:
+  - name: "AB-BNCT system"
+    nameZh: "貝努中子放射照射系統"
+    category: 放射治療設備
+    description: "用迴旋加速器產生中子的治療系統，已有台灣第二等級醫療器材許可證。"
+    src: tfda-device
+  - name: "B10 L-BPA"
+    category: 試驗中新藥
+    description: "搭配中子照射的含硼藥物，還在試驗中，用於復發型腦膜瘤等癌症，尚未取得藥證。"
+    src: meningioma
+facts:
+  - { label: "B10 L-BPA 腦膜瘤試驗人數", value: "10 人", asOf: "2026-05-11", src: ct-meningioma, note: "一／二期，單組、沒有對照組，已完成", basis: official }
+  - { label: "新加坡醫材註冊", value: "已送件", asOf: "2026-12-10", src: conf-2026-12, note: "2026 年 5 月送件，簡報沒有提到核准" }
+  - { label: "設備建置合作醫院", value: "6 家", asOf: "2026-12-10", src: conf-2026-12, note: "中國醫藥大學新竹附醫、臺北榮總、竹銘、義大、南京明基、新加坡國立大學醫院" }
+relationships:
+  - { company: ge-healthcare, type: partner, note: "2026 年 10 月簽合作協議，探索放射治療軟體用於 BNCT 流程", src: ge-deal }
+  - { company: siemens-healthineers, type: partner, note: "2026 年 1 月起合作診療一體化平台，11 月擴及設備代理與維修", src: conf-2026-12 }
+  - { company: pell-bmt, type: partner, note: "2026 年 3 月起合作研究 BNCT 合併免疫療法", src: history }
+timeline:
+  - { date: "2024-06-23", title: "「貝努」取得台灣醫療器材許可證", kind: approval, src: tfda-device }
+  - { date: "2025-09-15", title: "股票在證交所上市", kind: ipo, src: profile }
+  - { date: "2026-10-23", title: "與 GE HealthCare 簽署合作協議", kind: deal, src: ge-deal }
+  - { date: "2026-11-10", title: "董事會通過認購 SAM Holdings 新股，完成後持股約 50%", detail: "交易金額為新加坡幣 5,363 萬元，由新加坡子公司認購。這是董事會決議日，不是交割日。", kind: acquisition, src: sam-deal }
+sources:
+  - key: tfda-device
+    title: "醫療器材許可證資料集"
+    publisher: "食品藥物管理署"
+    url: "https://data.fda.gov.tw/data/opendata/export/68/csv"
+    type: dataset
+    lang: zh-TW
+    accessed: "2026-12-24"
+  - key: conf-2026-12
+    title: "2026 年 12 月 10 日法人說明會簡報"
+    publisher: "禾榮科技"
+    url: "https://www.heron-neutron.com/files/InvestorRelations/2.%20InvestorConference/20261210_IRConferencePresentation_CN.pdf"
+    type: ir-presentation
+    lang: zh-TW
+    published: "2026-12-10"
+    accessed: "2026-12-25"
+  - key: ct-meningioma
+    title: "A Study of the Boron Neutron Capture Therapy (BNCT) Using B10 L-BPA in Recurrent Meningioma"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06668987"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: meningioma
+    title: "禾榮科B10 L-BPA復發型腦膜瘤臨床試驗報佳音"
+    publisher: "禾榮科技（轉載工商時報）"
+    url: "https://www.heron-neutron.com/news-Post/Yd8uxNK5iI6OMoq4"
+    type: press-release
+    lang: zh-TW
+    published: "2026-08-27"
+    accessed: "2026-12-25"
+  - key: ge-deal
+    title: "禾榮科技與 GE HealthCare 簽署合作協議 共同探索智慧放射治療技術於 BNCT 治療流程之應用"
+    publisher: "禾榮科技"
+    url: "https://www.heron-neutron.com/news-Post/sxwmSDsejmCOPPDt"
+    type: press-release
+    lang: zh-TW
+    published: "2026-10-23"
+    accessed: "2026-12-25"
+  - key: sam-deal
+    title: "禾榮科斥資13.8億獲星國醫療公司 SAM Holdings控制權 搶攻東南亞市場"
+    publisher: "禾榮科技（轉載經濟日報）"
+    url: "https://www.heron-neutron.com/news-Post/qsbj1rWthvKAihfp"
+    type: press-release
+    lang: zh-TW
+    published: "2026-11-11"
+    accessed: "2026-12-25"
+  - key: history
+    title: "里程碑"
+    publisher: "禾榮科技"
+    url: "https://www.heron-neutron.com/about-History"
+    type: company-site
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: profile
+    title: "上市公司基本資料"
+    publisher: "臺灣證券交易所開放資料"
+    url: "https://openapi.twse.com.tw/v1/opendata/t187ap03_L"
+    type: filing
+    lang: zh-TW
+    accessed: "2026-12-24"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: writer-tw-7, checkedBy: checker-tw-7, checkedOn: "2026-12-25" }
