@@ -1,0 +1,194 @@
+kind: disease
+nameZh: 類血友病
+nameEn: Von Willebrand disease (VWD)
+aliases: [溫韋伯氏病, 溫韋伯氏疾病, VWD]
+group: blood
+depth: short
+codes:
+  icd10: [D68.0]
+  orpha: [903]
+spot: m-full-vessels
+picture: vessels
+oneLiner: "少了讓血小板黏住傷口的膠水，容易瘀青和流血不止"
+summary: "類血友病是最常見的遺傳性出血疾病，男女都會得。病人缺少一種幫血小板黏在傷口上的蛋白，所以容易瘀青、流鼻血、經血量大，拔牙或手術後血不容易止。多數人症狀輕微，常常到手術或貧血時才發現。"
+mechanism:
+  text: "溫韋伯氏因子（VWF）像膠水，把血小板黏在受傷的血管壁上，也防止其他凝血蛋白太快被分解。它的量不夠或做得不好，傷口就難以形成血塊。"
+  src: [mlg, mlp]
+types:
+- name: 第一型
+  nameEn: Type 1
+  text: "VWF 的量偏少。約占四分之三，多半症狀輕。"
+  src: [mlg]
+- name: 第二型
+  nameEn: Type 2
+  text: "量夠但功能不正常，約占 15%。再分成 2A、2B、2M、2N，適合的藥不一樣。"
+  src: [mlg, nhi]
+- name: 第三型
+  nameEn: Type 3
+  text: "幾乎沒有 VWF，約占 5%，出血最嚴重。"
+  src: [mlg]
+causes:
+- text: "VWF 基因改變造成。第一、二型多半只要從父母一方遺傳到就會發病；第三型要兩邊都有。少數成人因為骨髓或免疫疾病而後天得到。"
+  src: [mlg]
+signs:
+- text: "常見的有容易瘀青、流鼻血很久、牙齦出血、經血過多，以及受傷、手術或拔牙後滲血。台灣的研究中，男性最常見的是拔牙後出血，女性是經血過多。"
+  src: [mlg, tw65]
+detection:
+- text: "抽血驗 VWF 的量、功能和第八凝血因子。數值偏低不一定就是這個病，所以診斷不容易，要配合出血史和家族史。確診後還要分型，才知道哪種藥有用。"
+  src: [mlp, dx]
+numbers:
+- label: "台灣貧血合併經血過多的女性中，患有類血友病的比例"
+  value: "16.1%"
+  asOf: "2007"
+  src: tw-ida
+  basis: study
+  note: "56 名同時有缺鐵性貧血和經血過多的女性中有 9 人。人數少，不能代表一般女性。"
+treatments:
+- kind: drug
+  title: Desmopressin
+  text: "讓身體把儲存的 VWF 放出來，是第一型的首選。第三型和 2B 型不適合用。使用前通常要先測試反應。"
+  src: [mlp, nhi, mgmt]
+- kind: drug
+  title: VWF 濃縮製劑
+  text: "直接補充 VWF，用在出血較重、要動大手術，或 desmopressin 無效的人。台灣用的是從血漿製成、同時含第八凝血因子的產品；美國另有基因重組的 VWF，台灣沒有許可證。"
+  src: [nhi, label-von, tfda]
+- kind: drug
+  title: 抗纖維蛋白溶解藥與荷爾蒙
+  text: "口鼻小出血、拔牙和經血過多時，可以用 tranexamic acid 讓血塊不要太快溶掉。經血過多也可以用荷爾蒙製劑控制。"
+  src: [nhi]
+taiwan:
+- text: "健保給付 desmopressin 和 VWF 濃縮製劑，並依第一、二、三型分別訂出出血、手術和生產時的使用原則。這套規定從 2014 年沿用至今（2026 年 11 月版）。"
+  src: [nhi]
+research:
+- title: 皮下注射的預防藥
+  stage: phase3
+  text: "嚴重病人現在要靠靜脈注射預防出血，很不方便。兩種皮下注射藥正在三期試驗：emicizumab 模仿第八凝血因子，用於第三型，預計收 75 人；VGA039 抑制體內的天然抗凝血機制，各型都收，預計 60 人。兩項預計 2027 和 2028 年完成主要評估。"
+  src: [emi, vga, novel]
+- title: 讓自己的 VWF 留久一點
+  stage: phase1
+  text: "HMB-002 是抓住 VWF 的抗體，希望減慢它被清除的速度。早期的期中報告裡，第一型病人打一次後兩週，VWF 升到約 1.5 倍，沒有通報不良事件。目前還在一、二期試驗，能不能減少出血還不知道。"
+  src: [novel, hmb]
+genes:
+- symbol: VWF
+  text: "製造溫韋伯氏因子。不同的改變會讓它變少、功能不良或幾乎消失，對應到三種類型。"
+  src: [mlg]
+trials: { cond: "von Willebrand Disease" }
+companies: [takeda, roche]
+related: [hemophilia, iron-deficiency-anemia, immune-thrombocytopenia, dysmenorrhea]
+glossary: [antibody, protein, bispecific-antibody, phase-3, nhi-taiwan]
+sources:
+- key: mlg
+  title: "Von Willebrand disease: MedlinePlus Genetics"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/condition/von-willebrand-disease/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp
+  title: "Von Willebrand disease: MedlinePlus Medical Encyclopedia"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/ency/article/000544.htm"
+  type: government
+  lang: en
+  published: "2026-01-29"
+  accessed: "2026-12-25"
+- key: dx
+  title: "ASH ISTH NHF WFH 2021 guidelines on the diagnosis of von Willebrand disease"
+  publisher: "Blood advances"
+  url: "https://pubmed.ncbi.nlm.nih.gov/33570651/"
+  type: paper
+  lang: en
+  published: "2021"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mgmt
+  title: "ASH ISTH NHF WFH 2021 guidelines on the management of von Willebrand disease"
+  publisher: "Blood advances"
+  url: "https://pubmed.ncbi.nlm.nih.gov/33570647/"
+  type: paper
+  lang: en
+  published: "2021"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw65
+  title: "von Willebrand disease: a clinical and laboratory study of sixty-five patients"
+  publisher: "Annals of hematology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/21643680/"
+  type: paper
+  lang: en
+  published: "2011-06-04"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-ida
+  title: "Prevalence of von Willebrand disease in women with iron deficiency anaemia and menorrhagia in Taiwan"
+  publisher: "Haemophilia"
+  url: "https://pubmed.ncbi.nlm.nih.gov/18498402/"
+  type: paper
+  lang: en
+  published: "2008-05-17"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: novel
+  title: "Novel therapies for von Willebrand disease"
+  publisher: "Blood Advances"
+  url: "https://europepmc.org/article/PMC/PMC13449370"
+  type: paper
+  lang: en
+  published: "2026"
+  accessed: "2026-12-25"
+  note: "讀取的是 Europe PMC 全文。"
+- key: emi
+  title: "A Study to Assess the Efficacy and Safety of Emicizumab in Participants With Type 3 Von Willebrand Disease（NCT06998524）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT06998524"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: vga
+  title: "Study to Evaluate Subcutaneous VGA039 in Patients With Von Willebrand Disease（NCT07115004）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT07115004"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: hmb
+  title: "A Study Assessing HMB-002 in Participants With Von Willebrand Disease（NCT06754852）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT06754852"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: label-von
+  title: "openFDA：Vonvendi（重組 VWF） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22VONVENDI%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-07-28"
+  accessed: "2026-12-25"
+- key: nhi
+  title: "藥品給付規定 4.2.4 類血友病治療藥品（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/4.2.4"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證與適應症；查不到有效許可證的藥視為台灣未核准。"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-16
+  checkedBy: disease-checker-p
+  checkedOn: '2026-12-25'
+  notes: "健保規定補上年份與版本；HMB-002 的期中結果用 Europe PMC 全文核對並補上安全性；其餘逐條相符"

@@ -1,0 +1,231 @@
+kind: disease
+nameZh: 鐮刀型細胞疾病
+nameEn: Sickle cell disease
+aliases: [鐮刀型貧血, 鐮刀型紅血球疾病, 鐮狀細胞貧血, SCD]
+group: blood
+depth: short
+codes:
+  icd10: [D57]
+  orpha: [232]
+spot: m-full-marrow
+picture: vessels
+oneLiner: 血紅素基因差一個字，紅血球變成鐮刀狀，塞住血管又容易破
+summary: 鐮刀型細胞疾病是遺傳性血液病。紅血球變硬、變成彎月形，卡在小血管裡造成劇痛，也提早破裂造成貧血，久了傷到腦、肺、腎。全球 2021 年約 774 萬人有這個病，近八成在撒哈拉以南非洲，台灣少見。2023 年美國核准第一個 CRISPR 基因編輯療法，治的就是它，但治療前要做高劑量化療，台灣也還沒有。
+mechanism:
+  text: 血紅素負責運送氧氣。製造它的 HBB 基因出現一個改變，做出血紅素 S，讓紅血球變硬、變成鐮刀狀。這種紅血球不容易彎曲，會堵住血流；正常紅血球能活 90 到 120 天，它只有 10 到 20 天。
+  src: [who, nhlbi, nhlbi-causes, mlg]
+causes:
+  - text: 父母各給一個異常基因才會發病。只帶一個的人叫帶因者，通常沒有症狀。帶因者比較不怕嚴重的瘧疾，所以這個基因在瘧疾流行的地方特別常見。
+    src: [nhlbi-causes, who]
+signs:
+  - text: 最典型的是突然劇痛，可持續數小時到數天。小寶寶可能先出現手腳腫痛。貧血讓人疲倦、皮膚和眼白變黃，脾臟受損後也容易感染。
+    src: [who, nhlbi-symptoms]
+  - text: 劇痛、發燒、胸痛和呼吸困難，或說話不清、單側無力等中風表現，都是急症，要立即就醫。
+    src: [nhlbi-symptoms]
+detection:
+  - text: 抽血看有沒有血紅素 S，基因檢測可以確認。美國把它放進新生兒篩檢，也能在產前檢查。
+    src: [nhlbi-dx]
+numbers:
+  - label: 全球病人數
+    value: 約 774 萬人
+    asOf: "2021"
+    src: who
+    basis: official
+    note: 每年約 51.5 萬名新生兒患病，近八成在撒哈拉以南非洲
+  - label: 高雄榮總檢出血紅素 S 的人數
+    value: 0 人
+    asOf: 2008-03
+    src: tw-hb
+    basis: study
+    note: 1,434 名驗糖化血色素的病人，找到 5 種其他變異，沒有血紅素 S；不是全國調查
+care:
+  - when: 平時
+    text: 從嬰兒期開始用 hydroxyurea 減少發作，幼兒用抗生素預防嚴重感染，並接種疫苗。腦部超音波異常的孩子要定期輸血，預防中風。
+    src: [nhlbi-tx, who]
+  - when: 疼痛發作
+    text: 用止痛藥，嚴重時住院使用較強的止痛藥。出現急性胸部症候群或中風時需要緊急輸血。
+    src: [nhlbi-tx]
+treatments:
+  - kind: drug
+    title: hydroxyurea
+    text: 美國 1998 年核准的口服藥，從嬰兒到成人都常用，減少疼痛發作和住院。可能讓白血球、血小板偏低，孕婦不能用。
+    src: [nhlbi-tx]
+  - kind: transplant
+    title: 造血幹細胞移植
+    text: 換掉製造異常紅血球的骨髓，可能治癒，但風險不小：美國資料中，16 歲以下約 5%、16 歲以上約 9% 的人死於移植相關問題。
+    src: [nhlbi-tx]
+  - kind: gene
+    title: 基因編輯與基因治療
+    text: Casgevy 剪開自己幹細胞裡的一個開關，讓胎兒時期的血紅素重新開工，2023 年 12 月在美國成為第一個獲准的 CRISPR 療法，2026 年 7 月擴大到 2 歲以上。2026 年 12 月公布的最終結果中，46 人全部至少一年沒有嚴重發作，之後有 8 人再度發作；試驗沒有對照組。治療前要做高劑量化療，所有人都出現第三級以上的副作用，多半來自化療。另一種 Lyfgenia 曾有病人發生血癌，附有最嚴重等級的警語。兩種台灣都沒有核准。
+    drugs: [exagamglogene-autotemcel]
+    src: [climb, fda-scd, casgevy, lyfgenia, tfda]
+taiwan:
+  - text: 食藥署的許可證資料裡，沒有任何藥品列出鐮刀型細胞疾病的適應症，我們也沒有查到全國病人數。
+    src: [tfda]
+research:
+  - title: 口服的紅血球能量藥
+    stage: phase3
+    text: mitapivat 幫紅血球多製造能量，減少破裂。207 人的三期試驗中，41% 的人血紅素明顯上升，安慰劑組 3%；但疼痛發作次數沒有顯著減少（每年 2.6 次對 3.1 次）。它在美國已用於海洋性貧血，美國仿單到 2026 年 8 月還沒有列入這個病。
+    src: [riseup, aqvesme]
+  - title: 上市後又撤回的藥
+    stage: phase3
+    text: voxelotor 用來防止紅血球變成鐮刀狀。2024 年 9 月，輝瑞公司表示它的風險大於好處，在全球撤回。2026 年公布的 88 人試驗中，它對腿部潰瘍也沒有幫助。另一種藥 crizanlizumab，歐盟在 2023 年撤銷許可，美國還有仿單。
+    src: [nhlbi, resolve, ema-adakveo, adakveo-us]
+genes:
+  - symbol: HBB
+    text: 做出血紅素的 β 鏈。一個字母改變就產生血紅素 S。
+    src: [who, mlg]
+  - symbol: BCL11A
+    text: 出生後關掉胎兒血紅素的開關，Casgevy 剪的就是控制它的位置。
+    src: [climb]
+trials:
+  cond: '"Sickle Cell Disease"'
+companies: [vertex, crispr-therapeutics]
+related: [thalassemia, hemolytic-anemia, g6pd-deficiency, malaria, stroke]
+glossary: [gene-editing, gene-therapy, mutation, boxed-warning, placebo, surrogate-endpoint]
+sources:
+  - key: who
+    title: "Sickle-cell disease"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/sickle-cell-disease"
+    type: government
+    lang: en
+    published: "2025-08-06"
+    accessed: "2026-12-25"
+  - key: nhlbi
+    title: "What Is Sickle Cell Disease?"
+    publisher: "美國國家心肺血液研究院（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/sickle-cell-disease"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-causes
+    title: "Sickle Cell Disease: Causes and Risk Factors"
+    publisher: "美國國家心肺血液研究院（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/sickle-cell-disease/causes"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-symptoms
+    title: "Sickle Cell Disease: Symptoms"
+    publisher: "美國國家心肺血液研究院（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/sickle-cell-disease/symptoms"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-dx
+    title: "Sickle Cell Disease: Diagnosis"
+    publisher: "美國國家心肺血液研究院（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/sickle-cell-disease/diagnosis"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-tx
+    title: "Sickle Cell Disease: Treatment"
+    publisher: "美國國家心肺血液研究院（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/sickle-cell-disease/treatment"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlg
+    title: "Sickle cell disease"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/condition/sickle-cell-disease/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: tw-hb
+    title: "Common hemoglobin variants in southern Taiwan and their effect on the determination of HbA1c"
+    publisher: "Journal of the Chinese Medical Association（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/19581142/"
+    type: paper
+    lang: en
+    published: "2009-07"
+    accessed: "2026-12-25"
+  - key: climb
+    title: "Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial"
+    publisher: "Nature Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43187779/"
+    type: paper
+    lang: en
+    published: "2026-12-15"
+    accessed: "2026-12-25"
+  - key: casgevy
+    title: "CASGEVY"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://www.fda.gov/vaccines-blood-biologics/casgevy"
+    type: regulator
+    lang: en
+    published: "2026-07-02"
+    accessed: "2026-12-25"
+  - key: lyfgenia
+    title: "openFDA：Lyfgenia 美國仿單"
+    publisher: "美國食品藥物管理局（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LYFGENIA%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-07-21"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: riseup
+    title: "Efficacy and safety of mitapivat in patients with sickle cell disease (RISE UP): a phase 3, double-blind, global, randomised, placebo-controlled trial"
+    publisher: "The Lancet（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42913682/"
+    type: paper
+    lang: en
+    published: "2026-10-24"
+    accessed: "2026-12-25"
+  - key: aqvesme
+    title: "openFDA：mitapivat（Aqvesme）美國仿單"
+    publisher: "美國食品藥物管理局（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.generic_name:MITAPIVAT&limit=5"
+    type: regulator
+    lang: en
+    published: "2026-08-27"
+    accessed: "2026-12-25"
+  - key: resolve
+    title: "Phase 3, randomised, placebo-controlled trial of voxelotor for the resolution of leg ulcers in sickle cell disease: RESOLVE"
+    publisher: "British Journal of Haematology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42880978/"
+    type: paper
+    lang: en
+    published: "2026-10-15"
+    accessed: "2026-12-25"
+  - key: ema-adakveo
+    title: "Adakveo（許可已撤銷）"
+    publisher: "歐洲藥品管理局（EMA）"
+    url: "https://www.ema.europa.eu/en/medicines/human/EPAR/adakveo"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: adakveo-us
+    title: "openFDA：Adakveo（crizanlizumab）美國仿單"
+    publisher: "美國食品藥物管理局（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ADAKVEO%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-06-04"
+    accessed: "2026-12-25"
+  - key: fda-scd
+    title: "FDA Approves First Gene Therapies to Treat Patients with Sickle Cell Disease"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease"
+    type: regulator
+    lang: en
+    published: "2023-12-08"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-15
+  checkedBy: disease-checker-p
+  checkedOn: '2026-12-25'
+  notes: "改寫 voxelotor 撤回的原因與試驗人數，補上 crizanlizumab 撤銷年份與 Casgevy 試驗沒有對照組"

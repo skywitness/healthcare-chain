@@ -1,0 +1,159 @@
+kind: disease
+nameZh: 再生不良性貧血
+nameEn: Aplastic anemia
+aliases: [骨髓衰竭, AA]
+group: blood
+depth: short
+codes:
+  icd10: [D61]
+  orpha: [88]
+spot: m-full-marrow
+oneLiner: 骨髓不再造血，紅血球、白血球和血小板一起不夠
+summary: 再生不良性貧血不只是貧血。骨髓裡的造血幹細胞被破壞，三種血球都減少，人會疲倦、容易感染和出血。最常見的原因是免疫系統誤殺造血幹細胞。重度的病人不治療會很快危及生命；年輕又有合適捐贈者的人做骨髓移植，其他人用免疫抑制療法，再加上刺激造血的藥。它不是癌症，但日後得到白血病等其他血液病的風險較高。
+mechanism:
+  text: 骨髓像一間血球工廠，造血幹細胞是最源頭的機器。多數病人是免疫系統裡的 T 細胞攻擊這些機器，骨髓細胞愈來愈少，空出來的地方被脂肪填滿。
+  src: [nhlbi, mlp, treg]
+causes:
+  - text: 多半是免疫問題，也有很多人找不到原因。化學治療、放射線、苯等化學物質、少數藥物和病毒感染也可能引起，極少數是遺傳的。
+    src: [nhlbi, mlp]
+signs:
+  - text: 紅血球不足時疲倦、臉色蒼白、活動會喘；血小板不足時容易瘀青、流鼻血、牙齦出血，皮膚出現小紅點；白血球不足時，也有人反覆感染或感染得很嚴重。
+    src: [mlp]
+  - text: 沒有原因的出血、血止不住，要立即就醫；反覆感染或異常疲倦，也要請醫師檢查。
+    src: [mlp]
+detection:
+  - text: 抽血會看到三種血球都低，再做骨髓切片，確認骨髓細胞變少、脂肪變多。
+    src: [mlp, nhlbi]
+numbers:
+  - label: 台灣每年新發生率
+    value: 每百萬人 5.67 人
+    asOf: "2010"
+    src: tw-aa
+    basis: study
+    note: 2001 到 2010 年健保重大傷病資料共 1,270 人；70 歲以上最多（19.83 人），2 到 9 歲是另一個高峰
+  - label: 台灣病人的五年存活率
+    value: 60.0%
+    asOf: "2010"
+    src: tw-aa
+    basis: study
+    note: 同一研究，所有年齡與嚴重度合計；當時還沒有 eltrombopag 這類新藥
+care:
+  - when: 重度
+    text: 年輕又有合適捐贈者，優先考慮造血幹細胞移植，手足組織型完全相合時效果最好。不適合移植的人用抗胸腺細胞球蛋白（ATG）加環孢靈壓住免疫系統，現在再加上 eltrombopag，是國際上的標準做法。
+    src: [mlp, race, maa]
+  - when: 輕度或中度
+    text: 沒有症狀時可以先觀察；血球太低時用環孢靈，並依需要輸血。
+    src: [mlp, maa]
+treatments:
+  - kind: transplant
+    title: 造血幹細胞移植
+    text: 換上健康的造血系統，可能治癒。主要風險是感染和捐贈者細胞攻擊身體，所以較常用在 50 歲以下的人。
+    src: [mlp, nhi-atg]
+  - kind: immuno
+    title: 免疫抑制療法
+    text: ATG 和環孢靈一起壓住攻擊骨髓的免疫細胞，讓骨髓有機會重新造血，但可能復發。
+    src: [mlp, race]
+  - kind: drug
+    title: 刺激造血的藥
+    text: eltrombopag 幫助骨髓製造新的血球。歐洲 197 人的三期試驗中，加上它的人兩年內完全恢復的有 62%，沒加的 35%；兩年存活率是 91% 對 86%，差距還不夠明確，血癌沒有增加。台灣已核准用在第一線；另一種針劑 romiplostim 核准給免疫抑制療法無效的人。
+    src: [race, tfda]
+taiwan:
+  - text: 依 2026 年 11 月版的健保規定，eltrombopag 和 romiplostim 有給付，但限免疫抑制療法反應不佳、又不適合移植的嚴重成人病人；和 ATG 併用的第一線用法沒有列在條件裡。
+    src: [nhi-tpo, nhi-atg]
+research:
+  - title: 中度病人也提早加藥
+    stage: phase3
+    text: 中度病人過去沒有公認的做法。2026 年發表的三期試驗有 85 人，能評估的 75 人中，環孢靈加 eltrombopag 半年後 71% 有反應，加安慰劑的是 43%。安慰劑組沒有完全恢復的人改加這種藥，到第 48 週也有 74% 有反應；兩組的復發率沒有明顯差別。
+    src: [maa]
+  - title: 用自己的調節 T 細胞安撫免疫
+    stage: phase1
+    text: 病人體內負責踩煞車的調節 T 細胞太少。研究團隊取出這些細胞，培養增加後輸回去。6 名治療無效的病人中，3 人血球上升，沒有相關的不良反應。人數很少，還在早期。
+    src: [treg]
+trials:
+  cond: '"Aplastic Anemia"'
+companies: [novartis]
+related: [pnh, myelodysplastic-syndrome, immune-thrombocytopenia, acute-myeloid-leukemia, hemolytic-anemia]
+glossary: [immune-system, clinical-trial, placebo, side-effect]
+sources:
+  - key: nhlbi
+    title: "Aplastic Anemia"
+    publisher: "美國國家心肺血液研究院（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/anemia/aplastic-anemia"
+    type: government
+    lang: en
+    published: "2022-03-24"
+    accessed: "2026-12-25"
+  - key: mlp
+    title: "Aplastic anemia"
+    publisher: "美國國家醫學圖書館 MedlinePlus"
+    url: "https://medlineplus.gov/ency/article/000554.htm"
+    type: government
+    lang: en
+    published: "2026-01-29"
+    accessed: "2026-12-25"
+  - key: treg
+    title: "Phase I trial of autologous regulatory T cells for immune aplastic anemia"
+    publisher: "Haematologica（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41742894/"
+    type: paper
+    lang: en
+    published: "2026-02-26"
+    accessed: "2026-12-25"
+  - key: tw-aa
+    title: "Incidence and treatment outcome of aplastic anemia in Taiwan: real-world data from single-institute experience and a nationwide population-based database"
+    publisher: "Annals of Hematology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30178191/"
+    type: paper
+    lang: en
+    published: "2018-09-03"
+    accessed: "2026-12-25"
+  - key: race
+    title: "Eltrombopag Added to Standard Immunosuppressive Treatment as Front-Line Therapy for Severe Aplastic Anemia: Long-Term Outcomes of the RACE Study"
+    publisher: "American Journal of Hematology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42472670/"
+    type: paper
+    lang: en
+    published: "2026-07-19"
+    accessed: "2026-12-25"
+  - key: maa
+    title: "Eltrombopag plus cyclosporine for moderate aplastic anemia: a placebo-controlled, double-blind phase 3 trial"
+    publisher: "Blood（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42611779/"
+    type: paper
+    lang: en
+    published: "2026-11-19"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: nhi-tpo
+    title: "藥品給付規定 4.3.2 Eltrombopag、Romiplostim（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/4.3.2"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: nhi-atg
+    title: "藥品給付規定 8.1.4 Thymoglobuline（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/8.1.4"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-15
+  checkedBy: disease-checker-p
+  checkedOn: '2026-12-25'
+  notes: "中度病人試驗補上可評估人數與安慰劑對照，健保規定標上版本，感染症狀的說法改準確"

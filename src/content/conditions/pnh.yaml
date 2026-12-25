@@ -1,0 +1,227 @@
+kind: disease
+nameZh: 陣發性夜間血紅素尿症
+nameEn: Paroxysmal nocturnal hemoglobinuria (PNH)
+aliases: [PNH, 陣發性夜間血紅素尿]
+group: blood
+depth: short
+codes:
+  icd10: [D59.5]
+  orpha: [447]
+spot: m-full-marrow
+oneLiner: "紅血球少了保護傘，被自己的補體打破，尿變成茶色"
+summary: "陣發性夜間血紅素尿症是一種罕見的後天血液病，不會遺傳給孩子。骨髓的造血幹細胞出現基因變化，做出缺少保護蛋白的紅血球，被血液裡的補體打破，造成貧血、茶色尿和血栓。台灣累計通報 176 人。現在有多種擋住補體的藥，能減少溶血，讓很多人不用再輸血。2025 年起台灣也有了口服藥。"
+mechanism:
+  text: "補體是血液裡負責打破細菌的蛋白。正常血球表面有保護蛋白，補體不會傷到它們。病人的造血幹細胞因為 PIGA 基因改變，做不出固定這些保護蛋白的「掛勾」，紅血球就被打破，血紅素漏到血液和尿裡，也讓血液容易凝成血栓。"
+  src: [mlg, mlp]
+types:
+- name: 典型溶血型
+  nameEn: Classical hemolytic/thrombotic PNH
+  text: "以溶血或血栓為主，是補體抑制劑的主要對象。"
+  src: [ipig]
+- name: 合併血球低下
+  nameEn: PNH with significant cytopenias
+  text: "除了溶血，白血球或血小板也明顯不足，常和再生不良性貧血等骨髓衰竭有關。"
+  src: [ipig, mlg]
+causes:
+- text: "PIGA 基因在出生後才於某個造血幹細胞改變，不是父母遺傳的。曾經得過再生不良性貧血的人，比較容易出現這種細胞。"
+  src: [mlg]
+signs:
+- text: "疲倦、臉色蒼白、喘，尿液呈深色，常在早上最明顯。也可能肚子痛、背痛。血栓是最危險的併發症，常發生在腹部的大靜脈。"
+  src: [mlg, mlp]
+detection:
+- text: "流式細胞儀檢查血球表面是否少了保護蛋白，是確診的關鍵。抽血驗乳酸去氫酶（LDH）可以看溶血的程度。只驗到少量缺陷細胞但沒有溶血或血栓，不算典型的病。"
+  src: [mlp, ipig]
+numbers:
+- label: "台灣累計通報的罕病個案"
+  value: "176 人"
+  asOf: "2026-10"
+  src: rare
+  basis: official
+  note: "其中 32 人已過世（統計到 2026 年 6 月）。"
+- label: "台灣南部病人發生血栓的比例"
+  value: "16.7%"
+  asOf: "2015"
+  src: tw24
+  basis: study
+  note: "四家醫學中心 30 年共 24 名病人；腎功能受損的占 29.2%。"
+treatments:
+- kind: targeted
+  title: C5 抑制劑
+  text: "eculizumab、ravulizumab、crovalimab 擋住補體 C5，紅血球就不會在血管裡被打破。藥效類似，差別在打針的方式和間隔。擋住補體也會增加嚴重腦膜炎雙球菌感染的風險，所以要先打疫苗，出現發燒等症狀要快點就醫。"
+  drugs: [ravulizumab]
+  src: [label-ult, commodore, mlp, tfda]
+- kind: drug
+  title: 口服的補體抑制劑
+  text: "iptacopan 擋住更上游的因子 B。用 C5 抑制劑仍貧血的人中，換成它之後，60 人裡有 51 人不靠輸血就讓血紅素上升 2 g/dL 以上，繼續原本藥物的 35 人則沒有人做到。頭痛最常見。danicopan 則是加在 C5 抑制劑之外一起吃。"
+  src: [apply, tfda]
+- kind: transplant
+  title: 造血幹細胞移植
+  text: "換掉有問題的造血幹細胞，是可能治好這個病的方法，也能處理合併的再生不良性貧血。"
+  src: [mlp]
+- kind: supportive
+  title: 輸血與抗凝血藥
+  text: "貧血時輸血、補充葉酸和鐵，有血栓或高風險時用抗凝血藥。"
+  src: [mlp, ipig]
+taiwan:
+- text: "屬於公告的罕見疾病。健保給付 C5 抑制劑，但限嚴重溶血性貧血或危及生命的血栓等情形，要逐案審查。用了仍貧血的成人，2026 年 3 月起可以申請加用 danicopan，9 月起可改成單用 iptacopan，10 月起可單用 pegcetacoplan；最後這種藥在食藥署許可證檔裡還查不到。"
+  src: [rare, nhi1, nhi2, tfda]
+research:
+- title: 抗體加 siRNA，減少打針次數
+  stage: phase3
+  text: "pozelimab 擋住 C5，cemdisiran 讓肝臟少做 C5，兩者合用想讓補體壓得更穩。24 人的二期試驗中，28 週內有 83% 的人溶血一直控制得住，沒有另設對照組。長期的三期試驗正在收案，台灣也有試驗點，預計 2028 年完成主要評估。"
+  src: [poze, poze3]
+- title: 擋住更上游的 MASP-3
+  stage: phase3
+  text: "zaltenibart 作用在 C5 的更上游。二期試驗收了 13 名用 ravulizumab 仍貧血的人，約半年後血紅素平均上升 3.27 g/dL；1 人因嚴重不良事件停藥，也沒有對照組。諾和諾德計畫在 2027 年開始兩項三期試驗，各收 90 人，和 C5 抑制劑直接比較。"
+  src: [pharm, zalt1, zalt2]
+genes:
+- symbol: PIGA
+  text: "製造細胞表面掛勾（GPI）的第一步需要它。它在造血幹細胞裡改變後，保護蛋白就掛不上去。"
+  src: [mlg]
+trials: { cond: "Paroxysmal Nocturnal Hemoglobinuria" }
+companies: [astrazeneca, novartis, roche, regeneron, novo-nordisk]
+related: [aplastic-anemia, hemolytic-anemia, myelodysplastic-syndrome, venous-thromboembolism, ttp]
+glossary: [orphan-drug, monoclonal-antibody, sirna, gene, vaccine, prior-authorization, nhi-taiwan]
+sources:
+- key: mlg
+  title: "Paroxysmal nocturnal hemoglobinuria: MedlinePlus Genetics"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/condition/paroxysmal-nocturnal-hemoglobinuria/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp
+  title: "Paroxysmal nocturnal hemoglobinuria (PNH): MedlinePlus Medical Encyclopedia"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/ency/article/000534.htm"
+  type: government
+  lang: en
+  published: "2026-01-29"
+  accessed: "2026-12-25"
+- key: ipig
+  title: "IPIG Modified Delphi Panel Consensus Recommendations for the Diagnosis and Management of Paroxysmal Nocturnal Hemoglobinuria"
+  publisher: "American journal of hematology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/43158024/"
+  type: paper
+  lang: en
+  published: "2026-12-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: rare
+  title: "115 年 10 月罕見疾病通報個案統計表"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531"
+  type: government
+  lang: zh-TW
+  published: "2026-11-30"
+  accessed: "2026-12-25"
+  note: "個案數至 2026-10-31，死亡數至 2026-06-30。個案數為累計通報，沒有扣除死亡者。"
+- key: pharm
+  title: "Pharmacological Therapies in Paroxysmal Nocturnal Haemoglobinuria: Focus on Complement Inhibition"
+  publisher: "Drugs"
+  url: "https://europepmc.org/article/PMC/PMC12572029"
+  type: paper
+  lang: en
+  published: "2025-09-23"
+  accessed: "2026-12-25"
+  note: "讀取的是 Europe PMC 全文。"
+- key: tw24
+  title: "Distinct clinical characteristics of paroxysmal nocturnal hemoglobinuria in patients in Southern Taiwan: A multicenter investigation"
+  publisher: "The Kaohsiung journal of medical sciences"
+  url: "https://pubmed.ncbi.nlm.nih.gov/28811010/"
+  type: paper
+  lang: en
+  published: "2017-07-02"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: commodore
+  title: "Phase 3 randomized COMMODORE 2 trial: Crovalimab versus eculizumab in patients with paroxysmal nocturnal hemoglobinuria naive to complement inhibition"
+  publisher: "American journal of hematology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38884175/"
+  type: paper
+  lang: en
+  published: "2024-06-17"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: apply
+  title: "Oral Iptacopan Monotherapy in Paroxysmal Nocturnal Hemoglobinuria"
+  publisher: "The New England journal of medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38477987/"
+  type: paper
+  lang: en
+  published: "2024"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: poze
+  title: "Safety, Efficacy, and Patient-Reported Outcomes From a Phase 2 Randomized Trial of Pozelimab and Cemdisiran Combination in Patients With Paroxysmal Nocturnal Hemoglobinuria"
+  publisher: "EJHaem"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40708708/"
+  type: paper
+  lang: en
+  published: "2025-07-24"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: poze3
+  title: "Long-term Treatment With Pozelimab + Cemdisiran in Paroxysmal Nocturnal Hemoglobinuria（NCT05744921）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT05744921"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: zalt1
+  title: "Zaltenibart Compared With C5 Inhibitor in Adults With PNH Who Have an Inadequate Response（NCT07978633）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT07978633"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: zalt2
+  title: "Zaltenibart Compared With C5 Inhibitor in PNH（NCT07973537）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT07973537"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: label-ult
+  title: "openFDA：Ultomiris（ravulizumab） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ULTOMIRIS%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-10-29"
+  accessed: "2026-12-25"
+- key: nhi1
+  title: "藥品給付規定 8.2.10 Eculizumab、ravulizumab、crovalimab（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/8.2.10"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: nhi2
+  title: "藥品給付規定 8.2.19 Danicopan、iptacopan、pegcetacoplan（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/8.2.19"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證與適應症；查不到有效許可證的藥視為台灣未核准。"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-16
+  checkedBy: disease-checker-p
+  checkedOn: '2026-12-25'
+  notes: "健保三種新藥分別寫明起始月份、註明 pegcetacoplan 查不到許可證，兩項二期試驗補上沒有對照組與停藥人數"

@@ -1,0 +1,326 @@
+kind: disease
+nameZh: 缺鐵性貧血
+nameEn: Iron deficiency anemia
+aliases: [缺鐵貧血, IDA]
+group: blood
+depth: full
+codes:
+  icd10: [D50]
+spot: m-full-marrow
+oneLiner: "鐵不夠用，身體做不出足夠的血紅素，血液帶氧能力下降"
+summary: "鐵是血紅素的原料。鐵用完了，血液能帶的氧氣變少，人就容易累、頭暈，一動就喘。最常見的原因是流血，包括經血過多和腸胃道慢慢滲血，其次是吸收不好、吃得不夠和懷孕。補鐵通常有效，但一定要找出鐵從哪裡流失，因為胃癌和大腸癌也可能先以貧血表現。台灣 2021–2025 年的調查裡，35 到 49 歲女性每 5 人約有 1 人缺鐵性貧血。"
+mechanism:
+  text: "紅血球在骨髓裡製造，靠裡面的血紅素帶氧，而鐵是血紅素的關鍵原料。身體平常從食物吸收鐵，也回收老舊紅血球裡的鐵。流失比補充快的時候，會先用掉庫存；庫存見底以後，血紅素才跟著下降。"
+  src: [mlp, jama]
+types:
+  - name: "缺鐵，但還沒貧血"
+    nameEn: Iron deficiency without anemia
+    text: "庫存的鐵已經偏低，血紅素還正常。有些人這時就會疲倦、不容易專心。在高收入國家，沒有懷孕的育齡女性約 38% 屬於這一類。"
+    src: [jama]
+  - name: "缺鐵性貧血"
+    nameEn: Iron deficiency anemia
+    text: "鐵少到連血紅素也做不足。這是最常見的一種貧血。"
+    src: [nhlbi, mlp]
+  - name: "發炎讓鐵用不出來"
+    text: "心臟衰竭、肥胖等造成長期發炎的狀況，會讓身體難以調節和使用鐵。有發炎的人，驗血的判讀標準也和一般人不同。"
+    src: [nhlbi, ash26]
+  - name: "口服鐵劑沒效的遺傳型"
+    nameEn: IRIDA
+    text: "很少見。TMPRSS6 基因改變，讓擋住鐵吸收的荷爾蒙「鐵調素」（hepcidin）太高，口服鐵劑部分或完全無效，靜脈鐵劑多半有用。"
+    src: [irida, tmprss6]
+causes:
+  - text: "流血是最常見的原因。經血量多或經期長、消化性潰瘍、大腸癌，以及長期吃阿斯匹靈或消炎止痛藥造成的腸胃出血，都會把鐵帶走。"
+    src: [jama, nhlbi, mlp]
+  - text: "懷孕和哺乳需要更多鐵。高收入國家的資料顯示，懷孕最後三個月有多達 84% 的孕婦缺鐵。"
+    src: [jama, mlp]
+  - text: "吸收不好也會缺鐵。乳糜瀉、克隆氏症、減重手術後的人比較常見。感染幽門螺旋桿菌的人，得缺鐵性貧血的機會也比較高。"
+    src: [nhlbi, mlp, hp]
+  - text: "吃得不夠。嚴格吃素的人，以及 9 個月到 1 歲、正要從奶類換成固體食物的幼兒，容易攝取不足。"
+    src: [mlp, nhlbi]
+signs:
+  - text: "輕微時可能沒有感覺。常見的是疲倦、頭暈、臉色蒼白、手腳冰冷，活動時喘。"
+    src: [nhlbi, mlp]
+  - text: "比較嚴重時，指甲變脆、舌頭痛、掉頭髮，有人會很想吃冰塊或不是食物的東西，也有人睡覺時腿一直想動。"
+    src: [mlp]
+  - text: "大便發黑像柏油或帶血、經血量很大，是可能的出血線索，需要就醫檢查。"
+    src: [mlp]
+detection:
+  - text: "抽血看血紅素和紅血球，再驗鐵蛋白（ferritin）和運鐵蛋白飽和度。鐵蛋白代表庫存，運鐵蛋白飽和度代表正在運送的鐵。"
+    src: [mlp, jama, nahsit]
+  - text: "鐵蛋白多低才算缺鐵，標準正在改。美國血液學會 2026 年的指引建議，沒有發炎的成人用 30 ng/mL 以下，不要再用 15；有症狀或持續有風險的人可以放寬到 50。台灣的營養調查仍以低於 15 計算，換成新標準，缺鐵的人會更多。"
+    src: [ash26, nahsit]
+  - text: "接著要找鐵流失的地方。醫師可能安排糞便潛血、胃鏡、大腸鏡，或檢查泌尿道和子宮。台北榮總早年分析 101 名大腸癌病人，約一半有貧血。"
+    src: [mlp, vgh]
+  - text: "海洋性貧血的紅血球也偏小，容易和缺鐵混淆。看到這種紅血球時，兩種可能都要查。"
+    src: [tif]
+numbers:
+  - label: "台灣 19–44 歲女性有缺鐵性貧血的比例"
+    value: "13.7%"
+    asOf: "2025"
+    src: nahsit
+    basis: official
+    note: "2021–2025 年抽樣調查；血紅素低於 12 g/dL 且鐵蛋白低於 15 ng/mL。同年齡男性是 0.1%。"
+  - label: "台灣 35–49 歲女性有缺鐵性貧血的比例"
+    value: "19.4%"
+    asOf: "2025"
+    src: nahsit
+    basis: official
+    note: "同一調查，15–19 歲是 2.4%，20–34 歲是 10.0%。"
+  - label: "台灣孕婦在第 24–28 週驗出貧血的比例"
+    value: "約 17.4%"
+    asOf: "2023-06"
+    src: hpa
+    basis: official
+    note: "2021 年 7 月到 2023 年 6 月超過 26 萬人次；包含缺鐵以外的貧血。"
+  - label: "全球 15–49 歲、沒有懷孕的女性有貧血的比例"
+    value: "30%"
+    asOf: "2019"
+    src: who
+    basis: official
+    note: "約 5.39 億人；包含缺鐵以外的貧血。"
+care:
+  - when: "大多數人"
+    text: "先用口服鐵劑。血紅素恢復後，還要再補一段時間，讓身體的庫存填滿。同時要找出缺鐵的原因並治療。"
+    src: [jama, mlp]
+  - when: "吃不了、吸收差或一直在流血"
+    text: "口服鐵劑不舒服、有乳糜瀉、做過減重手術、有慢性腎臟病或發炎性腸道疾病，或持續出血時，會考慮靜脈鐵劑，通常一次到幾次就能把鐵補回來。"
+    src: [jama, nhlbi]
+  - when: "懷孕中後期"
+    text: "可以考慮靜脈鐵劑。2026 年的統合分析整理 29 項隨機試驗、11,771 名缺鐵性貧血的孕婦：靜脈組生產時的血紅素比口服組平均高 0.59 g/dL，生產住院期間需要輸血的比例也較低，輕微副作用較少，沒有嚴重不良事件的報告。"
+    src: [jama, pregmeta]
+  - when: "貧血嚴重"
+    text: "輸血可以很快補上紅血球和鐵，用在嚴重的缺鐵性貧血。身體裡還在出血時，可能要手術止血。"
+    src: [nhlbi]
+treatments:
+  - kind: drug
+    title: "口服鐵劑"
+    text: "補上製造血紅素的原料，是最常用的治療。常見副作用是噁心、便秘、拉肚子、肚子不舒服，嘴裡有金屬味。台灣有多種含亞鐵或三價鐵的口服藥取得許可證。"
+    src: [nhlbi, mlp, tfda]
+  - kind: drug
+    title: "靜脈鐵劑"
+    text: "把鐵直接輸進血管，不經過腸道。台灣核准的有蔗糖鐵，以及 2021 年核准的 Ferinject（鐵林傑），後者限口服鐵劑無效或無法使用的成人。副作用有嘔吐和頭痛。Ferinject 的成分還容易讓血磷下降：兩項試驗共 245 人，追蹤 35 天，約四分之三的人出現，用另一種靜脈鐵劑的人約 8%。"
+    src: [nhlbi, tfda, phos]
+  - kind: other
+    title: "處理流血和吸收問題"
+    text: "潰瘍、經血過多、腸道疾病要各自治療。合併幽門螺旋桿菌感染的人，7 項試驗的統合分析發現，除菌加補鐵比單獨補鐵更能提高鐵蛋白；血紅素的差別則不明確。"
+    src: [jama, hp]
+  - kind: drug
+    title: "腎臟病病人的造血針劑"
+    text: "腎臟病病人的紅血球生成素不足，骨髓收不到製造紅血球的訊號。醫師可能把刺激造血的藥和鐵劑一起用。"
+    src: [nhlbi]
+  - kind: lifestyle
+    title: "飲食"
+    text: "瘦紅肉、豆類、豆腐、蛋、深綠色蔬菜含鐵較多。維生素 C 幫助吸收鐵，紅茶會減少吸收。"
+    src: [nhlbi]
+taiwan:
+  - text: "公費產檢包含兩次貧血檢驗，分別在懷孕第 12 週前和第 24 到 28 週。第二次是 2021 年 7 月新增的。國健署提醒，懷孕初期就發現貧血的人，要分清楚是遺傳造成的，還是營養素不足。"
+    src: [hpa]
+  - text: "台灣 3,612 名心臟收縮力變差的心衰竭病人裡，只有 18.4% 驗過鐵。驗過的人有 43.6% 缺鐵，他們因心臟病死亡或因心衰竭住院的風險也較高。"
+    src: [hftw]
+research:
+  - title: "心臟衰竭又缺鐵，要不要補"
+    stage: phase3
+    text: "FAIR-HF2 試驗收了 1,105 名心衰竭且缺鐵的病人，比較靜脈鐵劑和安慰劑，追蹤中位數 16.6 個月。因心臟病死亡或第一次因心衰竭住院的人，鐵劑組 141 人、安慰劑組 166 人，差距沒有達到試驗事先訂的統計標準。嚴重不良事件兩組相近（48.2% 和 49.9%）。"
+    src: [fairhf2]
+  - title: "孕婦在貧血之前就補鐵"
+    stage: phase3
+    text: "巴基斯坦的試驗收 600 名缺鐵但還沒貧血的孕婦，比較靜脈加口服鐵劑和只用口服預防。生產前的血紅素平均是 11.6 和 10.8 g/dL，沒有人發生嚴重不良事件。這項試驗的主要目標是血紅素，不是寶寶的健康結果。"
+    src: [pregnon]
+  - title: "有的靜脈鐵劑為什麼傷骨頭"
+    stage: lab
+    text: "2026 年的研究先看 357 名病人，再用超過 2 萬人的資料庫驗證，發現用 ferric carboxymaltose（Ferinject 的成分）的人，骨折比用 ferric derisomaltose 的多。小鼠實驗顯示前者讓骨頭堆了較多鐵，造骨的基因變弱。病人的部分是觀察性研究，不能單獨證明因果。ferric derisomaltose 在台灣沒有許可證。"
+    src: [fxbone, tfda]
+  - title: "給孩子的新型口服鐵劑"
+    stage: phase3
+    text: "ferric maltol 在美國和英國的試驗，讓 61 名 2 到 17 歲的孩子隨機用新藥或傳統的硫酸亞鐵 12 週。血紅素平均增加 1.25 和 1.15 g/dL，不良事件比例相近（29% 和 30%），大一點的孩子較常說新藥味道可以接受。試驗人數少，也沒有遮盲。台灣未核准。"
+    src: [maltol, tfda]
+genes:
+  - symbol: TMPRSS6
+    text: "負責壓低鐵調素。這個基因改變後，鐵調素太高，腸道吸收不了鐵，口服鐵劑也難以改善。"
+    src: [tmprss6, irida]
+trials:
+  cond: "Iron Deficiency Anemia"
+related: [thalassemia, vitamin-b12-deficiency, helicobacter-pylori, peptic-ulcer, colorectal-cancer, uterine-fibroids, restless-legs-syndrome, chronic-kidney-disease]
+glossary: [hormone, inflammation, placebo, control-group, randomization, phase-3, side-effect, tfda]
+sources:
+  - key: mlp
+    title: "Iron deficiency anemia（Medical Encyclopedia）"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/ency/article/000584.htm"
+    type: government
+    lang: en
+    published: "2025-04-01"
+    accessed: '2026-12-25'
+  - key: nhlbi
+    title: "Iron-Deficiency Anemia"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: jama
+    title: "Iron Deficiency in Adults: A Review"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40159291/"
+    type: paper
+    lang: en
+    published: "2025-05-27"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: ash26
+    title: "American Society of Hematology 2026 guidelines for diagnosis of iron deficiency"
+    publisher: "Blood Advances"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13743953/"
+    type: paper
+    lang: en
+    published: "2026-11-10"
+    accessed: '2026-12-25'
+    note: "經 NCBI E-utilities 讀取 PMC 全文；PubMed 42747316。"
+  - key: irida
+    title: "How I treat iron-refractory iron deficiency anaemia-An expert opinion-based treatment guidance for children and adults"
+    publisher: "British Journal of Haematology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39985323/"
+    type: paper
+    lang: en
+    published: "2025-02-22"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: tmprss6
+    title: "TMPRSS6 gene"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/genetics/gene/tmprss6/"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: hp
+    title: "An updated systematic review and meta-analysis on the association between Helicobacter pylori infection and iron deficiency anemia"
+    publisher: "Helicobacter"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27411077/"
+    type: paper
+    lang: en
+    published: "2016-07-13"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: nahsit
+    title: "國民營養健康調查（110–114 年第三波總報告）"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=3999&pid=20557"
+    type: government
+    lang: zh-TW
+    published: "2026-12-02"
+    accessed: '2026-12-25'
+    note: "缺鐵與貧血見第 154–161 頁與第 216 頁起的育齡婦女章節。"
+  - key: vgh
+    title: "The prevalence of iron deficiency anemia and its clinical implications in patients with colorectal carcinoma"
+    publisher: "Journal of the Chinese Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/18364262/"
+    type: paper
+    lang: en
+    published: "2008-03"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: tif
+    title: "TIF Guidelines for the Management of Transfusion-Dependent β-Thalassemia"
+    publisher: "HemaSphere"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11880825/"
+    type: paper
+    lang: en
+    published: "2025-03-05"
+    accessed: '2026-12-25'
+    note: "經 NCBI E-utilities 讀取 PMC 全文；PubMed 40045934。"
+  - key: hpa
+    title: "每6名孕婦就有1位貧血 善用貧血檢驗 掌握飲食4技巧 遠離孕期貧血風險"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.mohw.gov.tw/cp-6559-76269-1.html"
+    type: government
+    lang: zh-TW
+    published: "2023-10-17"
+    accessed: '2026-12-25'
+  - key: who
+    title: "Anaemia（Fact sheet）"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/anaemia"
+    type: government
+    lang: en
+    published: "2025-02-10"
+    accessed: '2026-12-25'
+  - key: pregmeta
+    title: "Intravenous vs Oral Iron for Treating Iron Deficiency Anemia in Pregnancy: A Systematic Review and Meta-Analysis"
+    publisher: "JAMA Network Open"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42776532/"
+    type: paper
+    lang: en
+    published: "2026-09-01"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: '2026-12-25'
+    note: "依成分英文名查有效許可證與適應症；查不到許可證的藥視為台灣未核准。"
+  - key: phos
+    title: "Effects of Iron Isomaltoside vs Ferric Carboxymaltose on Hypophosphatemia in Iron-Deficiency Anemia: Two Randomized Clinical Trials"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32016310/"
+    type: paper
+    lang: en
+    published: "2020-02-04"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: hftw
+    title: "Iron deficiency in Taiwanese patients with heart failure and reduced ejection fraction"
+    publisher: "Journal of the Chinese Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37314316/"
+    type: paper
+    lang: en
+    published: "2023-06-14"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: fairhf2
+    title: "Intravenous Ferric Carboxymaltose in Heart Failure With Iron Deficiency: The FAIR-HF2 DZHK05 Randomized Clinical Trial"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40159390/"
+    type: paper
+    lang: en
+    published: "2025-06-10"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: pregnon
+    title: "Intravenous iron for non-anaemic iron deficiency in pregnancy: a multicentre, two-arm, randomised controlled trial"
+    publisher: "The Lancet. Haematology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41482443/"
+    type: paper
+    lang: en
+    published: "2026-01"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: fxbone
+    title: "Ferric carboxymaltose increases fracture risk in patients and reduces bone formation in mice with iron deficiency anemia"
+    publisher: "Blood"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41849242/"
+    type: paper
+    lang: en
+    published: "2026-07-02"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: maltol
+    title: "Safety and Efficacy of Oral Ferric Maltol and Ferrous Sulfate for Iron Deficiency Anemia in Infants, Children and Adolescents: A Multicenter Randomized Trial"
+    publisher: "Paediatric Drugs"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42458190/"
+    type: paper
+    lang: en
+    published: "2026-07-15"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-17
+  checkedBy: disease-checker-p
+  checkedOn: '2026-12-25'
+  notes: "逐條比對 2021–2025 年國民營養健康調查報告書、指引與試驗；補上血磷試驗的追蹤期間，改正長期發炎的例子"

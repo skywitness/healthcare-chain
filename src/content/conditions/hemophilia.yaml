@@ -1,0 +1,409 @@
+kind: disease
+nameZh: 血友病
+nameEn: Hemophilia
+aliases: [A 型血友病, B 型血友病, 先天性凝血因子缺乏]
+group: blood
+depth: full
+codes:
+  icd10: [D66, D67]
+  orpha: [98878, 98879]
+spot: m-full-vessels
+oneLiner: "天生缺少凝血因子，血不容易止住，關節和肌肉反覆出血"
+summary: "血友病人缺少第八凝血因子（A 型）或第九凝血因子（B 型），受傷後血流得比較久。嚴重的人沒有受傷也會在關節和肌肉裡出血，次數多了，關節就會壞掉。現在的治療重點是平常就預防，不等出血才處理。台灣到 2026 年 3 月有 1,042 名病人納入健保照護網。這幾年陸續出現一週打一次的長效因子、皮下注射的新藥和基因治療。"
+mechanism:
+  text: "血管破了以後，凝血因子會一個接一個啟動，最後做出血塊把傷口堵住。第八或第九因子不夠，這個接力就斷在中間，血塊做不好。一般來說，因子愈少，出血愈嚴重。"
+  src: [mlpa, mg, jth26]
+types:
+  - name: "A 型血友病"
+    nameEn: Hemophilia A
+    text: "缺少第八凝血因子，是最常見的一型。台灣健保照護網的病人裡，約 83% 是 A 型。"
+    src: [mg, nhi26]
+  - name: "B 型血友病"
+    nameEn: Hemophilia B
+    text: "缺少第九凝血因子。表現和 A 型很像，要靠驗血分辨，用的凝血因子也不同。"
+    src: [mg, mlp]
+  - name: "重度"
+    text: "因子活性不到正常的 1%。小碰撞、甚至沒有原因也會出血。"
+    src: [basis, mg]
+  - name: "輕度與中度"
+    text: "還有一些因子，可能到手術或受傷才發現。名稱容易讓人放心，但一篇 2025 年的整理發現，超過兩成的人仍發生過嚴重出血。"
+    src: [mg, mild]
+  - name: "後天性血友病"
+    nameEn: Acquired hemophilia
+    text: "很少見，和遺傳無關。成年後免疫系統突然攻擊自己的第八因子，造成皮膚和肌肉出血，有時和懷孕、癌症或免疫疾病有關。"
+    src: [mg]
+causes:
+  - text: "F8 或 F9 基因改變，都在 X 染色體上。男性只有一條 X，改變了就會發病，所以病人大多是男性。"
+    src: [mg, mlp]
+  - text: "女性通常靠另一條 X 補上。帶因的媽媽生的兒子有一半機會得病，女兒有一半機會帶因；男病人的女兒都會帶因，兒子不會得到這個基因改變。"
+    src: [mlpa]
+  - text: "帶因的女性也可能因子偏低而容易出血。國際血栓與止血學會 2026 年的指引指出，女性病人常被忽略，診斷也來得晚。"
+    src: [mlp, women]
+  - text: "約三分之一的 A 型病人找不到家族史，是基因新發生的改變。"
+    src: [bmrn]
+signs:
+  - text: "關節出血最典型，膝蓋、手肘、腳踝最常見，會腫、痛、緊繃。皮膚容易瘀青，肌肉裡也可能積血成塊。"
+    src: [mlp]
+  - text: "拔牙、割包皮、手術或打針後血流不停，常流鼻血，尿或大便帶血。嚴重的孩子開始爬、開始走路時常常就會出現。"
+    src: [mlp, mlpa]
+  - text: "少數嚴重病人會腦出血，有生命危險，需要立即就醫。"
+    src: [mlp]
+detection:
+  - text: "先做一般凝血檢查，看血多久才凝固；不正常時，再分別測第八和第九因子的活性。這樣可以分出類型和嚴重程度。"
+    src: [mlp, mlpa]
+  - text: "家裡有人得病時，可以驗 F8 或 F9 基因，找出帶因的女性，也可以在懷孕時或寶寶出生後檢查。"
+    src: [mlp]
+  - text: "有些病人治療後會產生「抗體」（inhibitor），讓補進去的因子失效。這種抗體可以抽血測濃度，結果會影響接下來用哪一種藥。"
+    src: [mlpa, nhiemi]
+numbers:
+  - label: "台灣納入健保血友病照護網的人數"
+    value: "1,042 人"
+    asOf: "2026-03"
+    src: nhi26
+    basis: official
+    note: "A 型 866 人、B 型 176 人。"
+  - label: "每 10 萬名男嬰出生時有血友病的人數"
+    value: "A 型 24.6 人、B 型 5.0 人"
+    asOf: "2019"
+    src: iorio
+    basis: study
+    note: "澳洲、加拿大、法國、義大利、紐西蘭、英國的登記資料合併估計；其中重度 A 型 9.5 人、重度 B 型 1.5 人。"
+care:
+  - when: "重度，還沒有抗體"
+    text: "以預防為主：固定補充凝血因子，或用其他預防出血的藥，保護關節。健保署說明，台灣的治療已從「有症狀才治療」轉成「預防性治療」。"
+    src: [nhi26, mlp]
+  - when: "已經產生抗體"
+    text: "A 型可以用不受抗體影響的雙特異性抗體來預防。出血時改用繞過第八因子的止血藥。另一條路是免疫耐受治療，讓身體重新接受凝血因子，台灣健保 2023 年起給付。"
+    src: [nhi26, nhiemi, mlpa]
+  - when: "輕度 A 型"
+    text: "可以用 desmopressin，把存在血管內壁的第八因子放出來，不一定要輸凝血因子。"
+    src: [mlpa]
+  - when: "手術或拔牙前"
+    text: "先用 desmopressin 或凝血因子，把止血能力拉高再進行。"
+    src: [mlpa]
+treatments:
+  - kind: drug
+    title: "補充凝血因子"
+    text: "把缺少的第八或第九因子從靜脈補進去，可以止血，也可以預防。長效型把注射次數減少到一週一次左右。efanesoctocog alfa 的三期試驗有 133 名重度 A 型病人每週打一次、共 52 週，平均每年出血 0.71 次，沒有隨機的對照組。台灣 2023 年核准。長期使用可能產生抗體。"
+    src: [mlp, xtend, tfda, nhi26]
+  - kind: drug
+    title: "雙特異性抗體 emicizumab"
+    text: "一手抓一個凝血因子，代替第八因子的工作，皮下注射，只用於 A 型。HAVEN 3 試驗把 89 名原本出血才治療的人隨機分組，至少 24 週，用藥組每年需要治療的出血是 1.3 到 1.5 次，沒有預防治療的組是 38.2 次。常見副作用是注射部位反應、頭痛和關節痛。台灣已核准。"
+    drugs: [emicizumab]
+    src: [lhem, tfda]
+  - kind: targeted
+    title: "解除凝血的煞車：抗體藥"
+    text: "身體有一種叫 TFPI 的蛋白，會替凝血踩煞車。concizumab 和 marstacimab 抓住它，讓剩下的凝血能力發揮出來，A 型和 B 型都能用。美國仿單警告 marstacimab 可能引起血栓。台灣在 2025 年核准這兩種藥，都限 12 歲以上。"
+    src: [basis, lhym, tfda]
+  - kind: drug
+    title: "解除凝血的煞車：RNA 藥 fitusiran"
+    text: "用小片段 RNA 減少另一個煞車「抗凝血酶」，皮下注射。120 名沒有抗體的重度病人試驗約 9 個月，用藥組平均每年出血 3.1 次，出血才治療的組 31.0 次；23% 的用藥者肝指數上升。那時的劑量較高，後來為了降低血栓風險改成較低的劑量。美國仿單有血栓和膽囊疾病的加框警語。台灣 2026 年 2 月核准。"
+    src: [atlas, ole, lqfi, tfda]
+  - kind: gene
+    title: "B 型的基因治療"
+    text: "etranacogene（Hemgenix）用病毒載體把第九因子基因送進肝臟，只打一次。54 名男性追蹤五年，每年出血從 4.16 次降到 1.52 次，第九因子維持在正常值的 36% 左右。沒有對照組，是和自己治療前比。肝指數上升是最常見的副作用。台灣 2024 年 12 月核准，限 18 歲以上、中重度至重度、沒有出現過抗體的病人。"
+    src: [hopeb, lheg, tfda]
+  - kind: supportive
+    title: "復健與整合照護"
+    text: "關節已經受損時，物理治療可以幫助活動；嚴重的關節可能要置換。病人壽命變長，也開始要一起照顧心血管等老化問題。"
+    src: [mlp, mlpa, jth26]
+taiwan:
+  - text: "健保給付近年一直放寬：emicizumab 從 2023 年起擴大到沒有抗體的重度 A 型，2026 年 3 月再放寬條件；fitusiran 2026 年 8 月起給付 12 歲以上重度病人；concizumab 2026 年 11 月起給付 12 歲以上、有抗體的病人。這三種藥不能同時使用。"
+    src: [nhi26, nhiemi, nhifitu, nhiconc]
+  - text: "台灣 420 名重度 A 型病人的健保資料顯示，預防性因子用得最足的人，出血風險比用得最少的人低約 55%。這是觀察性研究。"
+    src: [twpro]
+  - text: "39 名有抗體的重度 A 型病人改用 emicizumab 後，每年出血次數的中位數從 24 次降到 0 次，效果維持到第三年，沒有嚴重不良事件。這項全國研究沒有對照組。"
+    src: [twemi]
+research:
+  - title: "更省事的雙特異性抗體 Mim8"
+    stage: phase3
+    text: "denecimig（Mim8）和 emicizumab 原理相同。三期試驗把 58 名原本出血才治療的病人隨機分組，每週或每月打 Mim8 的人，平均每年出血 0.57 和 0.20 次，繼續原治療的人 15.76 次。約 2.6% 的注射有局部反應，沒有人發生血栓。到 2026 年 12 月中，美國的新藥核准名單和台灣的許可證都還沒有它。"
+    src: [mim8, fda26, tfda]
+  - title: "把基因插進固定的位置"
+    stage: phase1
+    text: "現有的基因治療很難用在孩子身上，效果能撐多久也不確定。REGV131 把第九因子基因直接放進病人的 DNA，希望身體長期自己製造凝血因子。一、二期試驗 2024 年開始，預計收 130 名 B 型病人，最小 2 歲，目前還在收人。"
+    src: [regv, hgt]
+  - title: "A 型的基因治療：有效，藥廠卻退出"
+    stage: phase3
+    text: "valoctocogene（Roctavian）的三期試驗有 134 名重度 A 型男性，沒有對照組。需要治療的出血從每年 4.8 次降到 0.8 次，但第八因子會逐年減少，三年後中位數是 8.3 IU/dL，17 人恢復預防治療。這個藥在歐美都核准過，但 BioMarin 找不到願意接手的買家，2026 年 2 月宣布退出市場，並說明和療效、安全性無關。"
+    src: [gener8, bmrn]
+  - title: "TFPI 抗體擴大到更多病人"
+    stage: new
+    text: "marstacimab 原本只用於沒有抗體的人。2026 年發表的三期資料中，48 名原本出血才治療、而且有抗體的病人，每年出血從 19.78 次降到 1.39 次，沒有人發生血栓；試驗沒有對照組，是和用藥前半年比。美國現在的仿單已包含有抗體的病人和 6 歲以上兒童。台灣的許可證仍限 12 歲以上、沒有抗體的病人。"
+    src: [basisinh, lhym, tfda]
+genes:
+  - symbol: F8
+    text: "做出第八凝血因子，在 X 染色體上。改變後造成 A 型血友病。"
+    src: [mg]
+  - symbol: F9
+    text: "做出第九凝血因子，也在 X 染色體上。改變後造成 B 型血友病。"
+    src: [mg]
+trials:
+  cond: "Hemophilia"
+companies: [csl, sanofi, novo-nordisk, pfizer, chugai, roche, uniqure, biomarin]
+related: [von-willebrand-disease, immune-thrombocytopenia, osteoarthritis, venous-thromboembolism]
+glossary: [bispecific-antibody, sirna, gene-therapy, aav-vector, gene-editing, control-group, phase-3, boxed-warning, orphan-drug, tfda, nhi-taiwan]
+sources:
+  - key: mlp
+    title: "Hemophilia（Health Topics）"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/hemophilia.html"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mlpa
+    title: "Hemophilia A（Medical Encyclopedia）"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/ency/article/000538.htm"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mg
+    title: "Hemophilia"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/genetics/condition/hemophilia/"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: jth26
+    title: "Diagnosis and management of hemophilia A and B"
+    publisher: "Journal of Thrombosis and Haemostasis"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41967712/"
+    type: paper
+    lang: en
+    published: "2026-04-10"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhi26
+    title: "持續完善血友病照護網絡 提升病友生活品質與治療可近性"
+    publisher: "衛生福利部中央健康保險署"
+    url: "https://www.mohw.gov.tw/cp-2704-86168-1.html"
+    type: government
+    lang: zh-TW
+    published: "2026-04-17"
+    accessed: '2026-12-25'
+  - key: basis
+    title: "Marstacimab prophylaxis in hemophilia A/B without inhibitors: results from the phase 3 BASIS trial"
+    publisher: "Blood"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40608864/"
+    type: paper
+    lang: en
+    published: "2025-10-02"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: mild
+    title: "Mild or moderate hemophilia is not always a mild or moderate bleeding disorder: Back to the clinical phenotype"
+    publisher: "HemaSphere"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40134524/"
+    type: paper
+    lang: en
+    published: "2025-03-25"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: women
+    title: "The diagnosis and evaluation of women and girls with hemophilia and hemophilia carriers: guidance from the SSC of the ISTH"
+    publisher: "Journal of Thrombosis and Haemostasis"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42362028/"
+    type: paper
+    lang: en
+    published: "2026-06-26"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: bmrn
+    title: "BioMarin Voluntarily Withdraws ROCTAVIAN (valoctocogene roxaparvovec-rvox) from the Market"
+    publisher: "BioMarin"
+    url: "https://www.biomarin.com/news/company-statements/biomarin-voluntarily-withdraws-roctavian-from-the-market/"
+    type: press-release
+    lang: en
+    published: "2026-02-23"
+    accessed: '2026-12-25'
+  - key: iorio
+    title: "Establishing the Prevalence and Prevalence at Birth of Hemophilia in Males: A Meta-analytic Approach Using National Registries"
+    publisher: "Annals of Internal Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31499529/"
+    type: paper
+    lang: en
+    published: "2019-09-10"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhiemi
+    title: "藥品給付規定 4.2.7 雙特異性單株抗體藥物（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/4.2.7"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: '2026-12-25'
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: nhifitu
+    title: "藥品給付規定 4.2.8 fitusiran（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/4.2.8"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: '2026-12-25'
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: nhiconc
+    title: "藥品給付規定 4.2.9 Concizumab（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/4.2.9"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: '2026-12-25'
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: xtend
+    title: "Efanesoctocog Alfa Prophylaxis for Patients with Severe Hemophilia A"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36720133/"
+    type: paper
+    lang: en
+    published: "2023-01-26"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: '2026-12-25'
+    note: "依成分英文名查有效許可證與適應症；查不到許可證的藥視為台灣未核准。"
+  - key: lhem
+    title: "openFDA：Hemlibra 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22HEMLIBRA%22&limit=1"
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: lhym
+    title: "Hympavzi（marstacimab）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.generic_name:marstacimab"
+    type: regulator
+    lang: en
+    published: "2026-11-26"
+    accessed: '2026-12-25'
+  - key: atlas
+    title: "Fitusiran prophylaxis in people with severe haemophilia A or haemophilia B without inhibitors (ATLAS-A/B): a multicentre, open-label, randomised, phase 3 trial"
+    publisher: "The Lancet. Haematology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37003278/"
+    type: paper
+    lang: en
+    published: "2023-03-29"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: lqfi
+    title: "Qfitlia（fitusiran）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:QFITLIA"
+    type: regulator
+    lang: en
+    published: "2025-09-16"
+    accessed: '2026-12-25'
+  - key: ole
+    title: "Safety and efficacy of a fitusiran antithrombin-based dose regimen in people with hemophilia A or B: the ATLAS-OLE study"
+    publisher: "Blood"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40053895/"
+    type: paper
+    lang: en
+    published: "2025-06-19"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: hopeb
+    title: "Final Analysis of a Study of Etranacogene Dezaparvovec for Hemophilia B"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41358585/"
+    type: paper
+    lang: en
+    published: "2025-12-07"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: lheg
+    title: "Hemgenix（etranacogene dezaparvovec）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:HEMGENIX"
+    type: regulator
+    lang: en
+    published: "2026-05-01"
+    accessed: '2026-12-25'
+  - key: twpro
+    title: "Effectiveness of Prophylactic Coagulation Factor Replacement Therapy in Patients with Severe Hemophilia A in Taiwan - A Population-Based Study"
+    publisher: "Clinical Epidemiology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36536898/"
+    type: paper
+    lang: en
+    published: "2022-12-13"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: twemi
+    title: "Efficacy, safety and cost of emicizumab prophylaxis in haemophilia A patients with inhibitors: A nationwide observational study in Taiwan"
+    publisher: "Haemophilia"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37819166/"
+    type: paper
+    lang: en
+    published: "2023-10-11"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: mim8
+    title: "Mim8 Bispecific Antibody Prophylaxis in Hemophilia A with or without Inhibitors"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42054679/"
+    type: paper
+    lang: en
+    published: "2026-04-30"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: fda26
+    title: "Novel Drug Approvals 2026"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    type: regulator
+    lang: en
+    published: "2026-12-18"
+    accessed: '2026-12-25'
+    note: "清單更新到 2026-12-18 核准的藥。"
+  - key: regv
+    title: "A Study to Investigate the Safety and Effectiveness of a Coagulation Factor IX Gene Insertion Therapy (REGV131-LNP1265)…（NCT06379789）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06379789"
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: hgt
+    title: "Recent advances in gene therapy for hemophilia"
+    publisher: "International Journal of Hematology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43083992/"
+    type: paper
+    lang: en
+    published: "2026-11-25"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: gener8
+    title: "Three-year outcomes of valoctocogene roxaparvovec gene therapy for hemophilia A"
+    publisher: "Journal of Thrombosis and Haemostasis"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38614387/"
+    type: paper
+    lang: en
+    published: "2024-04-12"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: basisinh
+    title: "Efficacy and safety of marstacimab prophylaxis in hemophilia A/B with inhibitors: results from the phase 3 BASIS trial"
+    publisher: "Blood"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41351884/"
+    type: paper
+    lang: en
+    published: "2026-02-26"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-17
+  checkedBy: disease-checker-p
+  checkedOn: '2026-12-25'
+  notes: "HAVEN 3 改成隨機分組的 89 人，補上 Roctavian 的出血次數與幾項試驗沒有對照組的限制，許可證與健保條文逐條核對"

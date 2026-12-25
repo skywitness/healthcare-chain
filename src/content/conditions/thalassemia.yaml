@@ -1,0 +1,388 @@
+kind: disease
+nameZh: 海洋性貧血
+nameEn: Thalassemia
+aliases: [地中海型貧血, 地中海貧血]
+group: blood
+depth: full
+codes:
+  icd10: [D56]
+  orpha: [846, 848]
+spot: m-full-marrow
+oneLiner: "天生血紅素做不夠，輕的沒感覺，重的要終身輸血"
+summary: "血紅素由兩種蛋白鏈組成。基因讓其中一種做得太少，就是海洋性貧血，分成甲型和乙型。台灣約 6% 的人帶因，大多沒有症狀；但夫妻是同型帶因者時，每一胎有四分之一的機會是重型。重型病人要定期輸血，再用排鐵藥清掉輸血帶進來的鐵。1993 年開始的孕期篩檢，讓重型寶寶大幅減少。基因治療在美國已核准，台灣還沒有。"
+mechanism:
+  text: "成人的血紅素多半是兩條 α 鏈配兩條 β 鏈。α 鏈做太少是甲型，β 鏈做太少是乙型。兩種鏈數量不平衡，紅血球在骨髓裡還沒長好就壞掉，送出去的也容易提早破裂，於是貧血，身體對鐵的調節也跟著亂掉。"
+  src: [mgb, lancet22]
+types:
+  - name: "帶因者（輕型）"
+    nameEn: Thalassemia trait
+    text: "只有部分基因改變，通常沒有症狀，頂多輕微貧血。不必治療，主要影響是可能傳給下一代。台灣的帶因者以甲型較多。"
+    src: [nhc, nht, hpa]
+  - name: "血紅素 H 病（甲型）"
+    nameEn: Hemoglobin H disease
+    text: "四份 α 基因通常失去三份。貧血輕到中度，肝脾可能腫大，會有黃疸。多數人能活到成年，感染、懷孕或手術時偶爾需要輸血。"
+    src: [mga, nht]
+  - name: "重型甲型（胎兒水腫）"
+    nameEn: Hb Bart hydrops fetalis
+    text: "四份 α 基因都沒有作用。胎兒在出生前就嚴重貧血、全身水腫，沒有治療時多半死產或出生不久死亡，媽媽也容易發生子癲前症、早產和異常出血。"
+    src: [mga]
+  - name: "中型乙型"
+    nameEn: Beta thalassemia intermedia
+    text: "兩份 β 基因都改變，但病情比重型輕。貧血輕到中度，不必固定輸血，仍可能長得慢、骨骼異常，也比較容易長血栓。"
+    src: [mgb, nhc]
+  - name: "重型乙型"
+    nameEn: Beta thalassemia major
+    text: "兩歲以前就出現嚴重貧血，需要經常輸血才能維持生命。"
+    src: [mgb, hpa]
+causes:
+  - text: "這是遺傳病。甲型和乙型大多要父母雙方都傳下改變的基因才會發病。父母是同型帶因者時，每一胎有四分之一的機會是重型。"
+    src: [hpa, mgb]
+  - text: "甲型多半是 16 號染色體上的 HBA1、HBA2 基因缺了一段。台灣 2019–2022 年的一項篩檢發現，甲型帶因者有 52.7% 屬於「東南亞型」缺失。"
+    src: [mga, nhc, ngs]
+  - text: "乙型是 11 號染色體上的 HBB 基因改變。南台灣 2003–2012 年的檢體裡，最常見的是 IVS-II-654 這種改變，占乙型的 46.2%。"
+    src: [mgb, nhc, south]
+signs:
+  - text: "帶因者平常沒有不舒服，常常是抽血或產檢時才知道。"
+    src: [hpa, nhc]
+  - text: "重型的孩子在兩歲前出現臉色蒼白、體重和身高長不上來、黃疸。之後肝、脾、心臟可能變大，骨骼變形，青春期延後。"
+    src: [mgb]
+  - text: "長期的麻煩多半來自鐵過量。台灣 454 名重型病人的健保資料（2007–2011 年）顯示，18.9% 有心臟衰竭、17.6% 有心律不整、21.2% 有糖尿病、23.1% 性腺功能不足。"
+    src: [twsurv]
+detection:
+  - text: "抽血看紅血球大小是第一步。海洋性貧血和缺鐵都會讓紅血球變小，醫師要先分清楚是不是缺鐵，再做血紅素分析或基因檢查。"
+    src: [tif, hpa]
+  - text: "台灣從 1993 年起全面做孕期篩檢。準媽媽第一次產檢驗血，紅血球體積在 80 fl 以下，就請準爸爸也驗。兩人都偏小再查是不是帶因；確定是同型帶因者，胎兒可以做產前遺傳診斷。"
+    src: [hpa, births]
+  - text: "只看紅血球大小會漏掉一部分人。台灣 1,901 人的研究用基因定序比對，這種方法會漏掉 33.8% 的甲型和 12.5% 的乙型帶因者，漏掉的多半是較輕的類型。"
+    src: [ngs]
+  - text: "長期輸血的病人要定期驗鐵蛋白，並用磁振造影（MRI）測肝臟和心臟裡的鐵，才知道排鐵夠不夠。"
+    src: [tif]
+numbers:
+  - label: "台灣人帶有海洋性貧血基因的比例"
+    value: "約 6%"
+    asOf: "2017-05"
+    src: hpa
+    basis: official
+    note: "國健署以 2016 年底人口估算約 141 萬人。2025 年發表的一項基因定序研究（1,901 人）測到 9.2%，因為連沒有徵兆的帶因者也找得出來。"
+  - label: "台灣累計通報的重型海洋性貧血病人"
+    value: "420 人，其中 40 人已過世"
+    asOf: "2026-10"
+    src: rare
+    basis: official
+    note: "罕見疾病通報累計數；死亡數統計到 2026 年 6 月底。"
+  - label: "台灣重型病人的年死亡率"
+    value: "2.9%（2007 年）降到 0.7%（2011 年）"
+    asOf: "2011"
+    src: twsurv
+    basis: study
+    note: "健保資料 454 人，不含做過造血幹細胞移植的人；年齡中位數 17.2 歲。"
+care:
+  - when: "帶因者"
+    text: "不需要治療。國健署呼籲，家裡有海洋性貧血患者或帶因者的育齡男女接受檢查。"
+    src: [nht, hpa]
+  - when: "血紅素 H 病與中型乙型"
+    text: "平常追蹤血紅素和鐵。感染、懷孕、手術時身體負擔變大，可能需要短期輸血。不靠輸血的病人也可能鐵過量，台灣健保對這群人另訂了排鐵藥的給付條件。"
+    src: [nht, chel]
+  - when: "重型"
+    text: "定期輸血加排鐵是基礎。國際海洋性貧血聯盟 2025 年的指引指出，排鐵能延長生命、減少心臟衰竭；預防鐵堆積比事後補救好，因為鐵造成的傷害常常無法復原。"
+    src: [tif]
+  - when: "年紀小，又有相合的捐贈者"
+    text: "同一份指引建議，有組織型完全相合的捐贈者時，趁鐵過量的併發症還沒出現就考慮造血幹細胞移植。14 歲以下、由組織型相合的手足捐贈，結果很好。"
+    src: [tif]
+treatments:
+  - kind: supportive
+    title: "輸血"
+    text: "直接補上正常的紅血球。重型病人每隔幾週要輸一次，維持足夠的血紅素，也讓骨髓不必過度工作。代價是每次輸血都帶進鐵，鐵會愈積愈多，傷害肝臟、心臟和內分泌。"
+    src: [nht, tif, mgb]
+  - kind: drug
+    title: "排鐵藥"
+    text: "藥抓住多餘的鐵，再排出體外。deferasirox 和 deferiprone 是口服藥，deferoxamine 要慢慢打進皮下。副作用各不相同：deferasirox 可能起疹子、噁心、拉肚子，deferiprone 可能讓白血球過低、容易感染，deferoxamine 可能影響視力和聽力。前兩種在台灣有有效的許可證。"
+    src: [nht, tfda]
+  - kind: drug
+    title: "luspatercept（Reblozyl）"
+    text: "幫助骨髓裡的紅血球長成熟的針劑。三期試驗 336 名成人中，第 13–24 週輸血量至少減三分之一的人，用藥組 21.4%、安慰劑組 4.5%。較常見的副作用有骨頭痛、頭暈、血壓升高，血栓也要留意。台灣 2022 年核准用於乙型的成人病人。"
+    src: [believe, tif, tfda]
+  - kind: drug
+    title: "mitapivat（Aqvesme）"
+    text: "讓紅血球產生能量的酵素更活躍的口服藥，甲型和乙型都能用。不必輸血的 194 名成人中，24 週後血紅素明顯上升的有 42%，安慰劑組 2%。美國 2025 年 12 月核准，仿單有嚴重肝損傷的加框警語。台灣未核准。"
+    src: [energize, fdamita, laqv, tfda]
+  - kind: transplant
+    title: "造血幹細胞移植"
+    text: "用捐贈者健康的造血幹細胞換掉病人的，成功後不必再輸血。前面要先用化療清空骨髓，捐贈者的組織型又要相合，只有少數人合適。"
+    src: [nht, tif]
+  - kind: gene
+    title: "基因治療"
+    text: "取出病人自己的造血幹細胞，修改後輸回。beti-cel 放進一份可用的 β 基因，三期 41 人中 37 人（90.2%）不再需要輸血；exa-cel 用 CRISPR 讓胎兒型血紅素重新開工。這些結果都沒有對照組，也都要先做高劑量化療。美國已核准，台灣都沒有。"
+    drugs: [exagamglogene-autotemcel]
+    src: [beticel, lzyn, fdacas, tfda]
+taiwan:
+  - text: "孕期篩檢的效果很明顯。南台灣 2003–2012 年的檢體，重型的發生比 1986–1995 年少了 91%。不過 1994 到 2003 年全國仍有 97 名重型乙型寶寶出生，其中 83 名和篩檢流程的漏洞有關。"
+    src: [south, births]
+  - text: "重型海洋性貧血是公告的罕見疾病。依國健署 2017 年的說明，國健署和六都衛生局補助帶因確診與胎兒的產前遺傳診斷，並提供遺傳諮詢。"
+    src: [hpa]
+  - text: "健保 2024 年 1 月起給付 luspatercept，限輸血量很大的重型乙型成人病人，要先申請核准。排鐵藥 deferasirox 給付 2 歲以上、因輸血而鐵過量的病人。"
+    src: [luspa, chel]
+research:
+  - title: "CRISPR 療法用到更小的孩子"
+    stage: new
+    text: "2026 年發表的三期試驗，讓 15 名 5 到 11 歲、需要長期輸血的孩子接受 exa-cel。追蹤滿 16 個月的 8 人都不必再輸血。但所有孩子都發生嚴重等級的不良事件，2 人因前置化療出現嚴重肝靜脈阻塞，其中 1 人死亡。沒有對照組。美國的核准已擴大到 2 歲以上，台灣未核准。"
+    src: [exakids, fdacas, tfda]
+  - title: "用鹼基編輯打開胎兒型血紅素"
+    stage: phase1
+    text: "CS-101 用鹼基編輯改掉 BCL11A 平常抓住的那一小段 DNA，讓胎兒型血紅素重新開工。中國的一期試驗有 5 名病人，追蹤中位數 23 個月，5 人都停止輸血，沒有人死亡或得癌症。人數很少，而且同樣要先做高劑量化療。"
+    src: [cs101]
+  - title: "有效，公司卻停下來"
+    stage: phase1
+    text: "reni-cel 用另一種剪刀 Cas12a 打開胎兒型血紅素。試驗收了 9 名病人，沒有對照組，最後一次追蹤時都不必輸血，但有 4 人發生感染、發燒或肺部發炎等嚴重不良事件。Editas 公司調整開發順序，提早結束試驗。結果 2026 年發表，屬於事先沒有規劃的分析。"
+    src: [renicel]
+  - title: "不取出細胞，直接在體內編輯"
+    stage: lab
+    text: "現在的基因治療要取細胞、化療、再輸回，步驟複雜，能接受的病人有限。研究人員改用脂質奈米顆粒，把編輯工具直接送進體內的造血幹細胞。在移植了病人細胞的小鼠身上已經做到，還沒有用在人身上。"
+    src: [invivo]
+genes:
+  - symbol: HBB
+    text: "做出 β 鏈。兩份都改變時，會造成中型或重型乙型海洋性貧血。"
+    src: [mgb]
+  - symbol: HBA1
+    text: "做出 α 鏈。人有 HBA1 和 HBA2 各兩份，共四份，失去愈多，甲型愈嚴重。"
+    src: [mga]
+  - symbol: HBA2
+    text: "和 HBA1 相鄰，也做 α 鏈。甲型多半是這兩個基因缺了一段。"
+    src: [mga]
+  - symbol: BCL11A
+    text: "出生後負責關掉胎兒型血紅素。exa-cel、reni-cel 和 CS-101 都是解除這個開關的作用。"
+    src: [exakids, renicel, cs101]
+trials:
+  cond: "Thalassemia"
+companies: [vertex, crispr-therapeutics, bristol-myers-squibb, editas-medicine]
+related: [sickle-cell-disease, iron-deficiency-anemia, hemolytic-anemia, g6pd-deficiency, hemochromatosis, heart-failure]
+glossary: [gene-therapy, gene-editing, cell-therapy, mutation, sequencing, placebo, control-group, phase-3, boxed-warning, tfda, nhi-taiwan]
+sources:
+  - key: mgb
+    title: "Beta thalassemia"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/genetics/condition/beta-thalassemia/"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mga
+    title: "Alpha thalassemia"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/genetics/condition/alpha-thalassemia/"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nhc
+    title: "Thalassemia：Causes and Risk Factors"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/thalassemia/causes"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nht
+    title: "Thalassemia：Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/thalassemia/treatment"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: lancet22
+    title: "Thalassaemia"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35691301/"
+    type: paper
+    lang: en
+    published: "2022-06-09"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: hpa
+    title: "帶因夫妻孕期接受檢查，防治重型海洋性貧血兒"
+    publisher: "衛生福利部國民健康署"
+    url: "https://mohw.gov.tw/cp-16-12164-1.html"
+    type: government
+    lang: zh-TW
+    published: "2017-05-08"
+    accessed: '2026-12-25'
+  - key: rare
+    title: "115 年 10 月罕見疾病通報個案統計表"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531"
+    type: government
+    lang: zh-TW
+    published: "2026-11-30"
+    accessed: '2026-12-25'
+    note: "個案數至 2026-10-31，死亡數至 2026-06-30。"
+  - key: ngs
+    title: "Enhancing thalassemia carrier detection: Advancing genetic screening strategies in prenatal care"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40544106/"
+    type: paper
+    lang: en
+    published: "2025-06-20"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: south
+    title: "The epidemiologic transition of thalassemia and associated hemoglobinopathies in southern Taiwan"
+    publisher: "Annals of Hematology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27891555/"
+    type: paper
+    lang: en
+    published: "2016-11-28"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: births
+    title: "Beta-thalassemia major births after National Screening Program in Taiwan"
+    publisher: "Pediatric Blood & Cancer"
+    url: "https://pubmed.ncbi.nlm.nih.gov/17427230/"
+    type: paper
+    lang: en
+    published: "2008-01"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: twsurv
+    title: "Survival and complication rates in patients with thalassemia major in Taiwan"
+    publisher: "Pediatric Blood & Cancer"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27571924/"
+    type: paper
+    lang: en
+    published: "2016-08-30"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: tif
+    title: "TIF Guidelines for the Management of Transfusion-Dependent β-Thalassemia"
+    publisher: "HemaSphere"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11880825/"
+    type: paper
+    lang: en
+    published: "2025-03-05"
+    accessed: '2026-12-25'
+    note: "經 NCBI E-utilities 讀取 PMC 全文；PubMed 40045934。"
+  - key: chel
+    title: "藥品給付規定 4.3.1 Deferasirox（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/4.3.1"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: '2026-12-25'
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: luspa
+    title: "藥品給付規定 4.3.6 Luspatercept（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/4.3.6"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: '2026-12-25'
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: '2026-12-25'
+    note: "依成分英文名查有效許可證與適應症；查不到許可證的藥視為台灣未核准。"
+  - key: believe
+    title: "A Phase 3 Trial of Luspatercept in Patients with Transfusion-Dependent β-Thalassemia"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32212518/"
+    type: paper
+    lang: en
+    published: "2020-03-26"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: energize
+    title: "Mitapivat in adults with non-transfusion-dependent α-thalassaemia or β-thalassaemia (ENERGIZE): a phase 3, international, randomised, double-blind, placebo-controlled trial"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40544857/"
+    type: paper
+    lang: en
+    published: "2025-06-19"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: fdamita
+    title: "openFDA：mitapivat 核准紀錄（NDA216196）"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:mitapivat"
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: laqv
+    title: "Aqvesme（mitapivat）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:AQVESME"
+    type: regulator
+    lang: en
+    published: "2026-08-27"
+    accessed: '2026-12-25'
+  - key: beticel
+    title: "Long-term efficacy and safety results of betibeglogene autotemcel gene therapy for transfusion-dependent β-thalassemia"
+    publisher: "Blood"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41525466/"
+    type: paper
+    lang: en
+    published: "2026-05-07"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: lzyn
+    title: "Zynteglo（betibeglogene autotemcel）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:ZYNTEGLO"
+    type: regulator
+    lang: en
+    published: "2026-07-21"
+    accessed: '2026-12-25'
+  - key: fdacas
+    title: "CASGEVY"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/vaccines-blood-biologics/casgevy"
+    type: regulator
+    lang: en
+    published: "2026-07-02"
+    accessed: '2026-12-25'
+  - key: exakids
+    title: "Exa-cel in Children with Transfusion-Dependent β-Thalassemia or Sickle Cell Disease"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42274009/"
+    type: paper
+    lang: en
+    published: "2026-06-11"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: cs101
+    title: "Clinical application of base editing for treating β-thalassaemia"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41951736/"
+    type: paper
+    lang: en
+    published: "2026-04-08"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: renicel
+    title: "CRISPR-Cas12a Gene Editing of HBG1 and HBG2 Promoters to Treat β-Thalassemia"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41931048/"
+    type: paper
+    lang: en
+    published: "2026-04-02"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: invivo
+    title: "In vivo genome editing of human haematopoietic stem cells for treatment of blood disorders using mRNA delivery"
+    publisher: "Nature Biomedical Engineering"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40796944/"
+    type: paper
+    lang: en
+    published: "2025-08-12"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-17
+  checkedBy: disease-checker-p
+  checkedOn: '2026-12-25'
+  notes: "補上 reni-cel 沒有對照組與嚴重不良事件、寫明 97 名是重型乙型、補助說明標上 2017 年，並核對許可證與健保條文"

@@ -1,0 +1,319 @@
+kind: disease
+nameZh: 蠶豆症
+nameEn: Glucose-6-phosphate dehydrogenase (G6PD) deficiency
+aliases: [G6PD 缺乏症, 葡萄糖-六-磷酸鹽脫氫酶缺乏症]
+group: blood
+depth: full
+codes:
+  icd10: [D55.0]
+  orpha: [362]
+spot: m-full-marrow
+oneLiner: "紅血球少了保護酵素，碰到蠶豆或某些藥物可能突然溶血"
+summary: "蠶豆症是紅血球裡的 G6PD 酵素不足。這種酵素像防鏽劑，幫紅血球擋住氧化傷害。少了它，平常多半沒事，但吃到蠶豆、感染，或接觸萘丸和某些藥物時，紅血球可能在短時間內大量破掉。台灣 2024 年篩檢的新生兒，約 2.2% 確認有這個病，出生後的腳跟血篩檢會驗。沒有藥能補回酵素，做法是避開誘因，看病時主動告訴醫師。"
+mechanism:
+  text: "細胞運作時會產生傷害自己的活性氧。G6PD 負責製造清除活性氧的物質。酵素不夠，又遇到蠶豆、藥物或感染帶來的額外氧化壓力，紅血球就會破裂，這叫溶血。老的紅血球破完以後，骨髓補上的新紅血球酵素比較足，所以發作大多很快過去。"
+  src: [mg, mlp]
+types:
+  - name: "大多數人：平常沒症狀"
+    text: "酵素活性偏低，但夠應付日常生活。只有遇到誘因時才會急性溶血。台灣常見的基因型多半屬於這一類。"
+    src: [who23, blood20, tw99]
+  - name: "少數人：長期溶血"
+    nameEn: Chronic nonspherocytic hemolytic anemia
+    text: "很少見的基因改變，讓紅血球一直提早破裂，沒有誘因也長期貧血。"
+    src: [who23, blood20]
+  - name: "女性帶因者"
+    text: "女性有兩條 X 染色體，一條正常時多半較輕或沒症狀。但兩條 X 會隨機關掉一條，有些女性剛好關掉正常的那條，表現就和男性差不多。"
+    src: [mg]
+causes:
+  - text: "G6PD 基因在 X 染色體上，父親不會傳給兒子。男性只有一條 X，所以病人以男性為多。台灣 1987–1997 年的篩檢統計，男嬰 3.1%、女嬰 0.9%。"
+    src: [mg, tw99]
+  - text: "全世界約有四到五億人缺少這種酵素，集中在瘧疾流行過的地方。帶有這個改變的人比較不容易得嚴重瘧疾，所以基因被留了下來。"
+    src: [mg, blood20]
+  - text: "蠶豆是證據最清楚的食物誘因。一篇文獻回顧查遍各種食物和添加物，只有蠶豆有確定的臨床證據。"
+    src: [diet]
+  - text: "藥物方面，治瘧疾的 primaquine 和降尿酸的 rasburicase 風險明確。萘丸（臭丸）也會引發溶血，國健署並提醒不要用紫藥水。"
+    src: [blood20, mlp, card]
+signs:
+  - text: "急性溶血時，臉色蒼白、疲倦、喘、心跳快，皮膚和眼白變黃，尿液變成暗紅色或茶色。國健署提醒，出現這些情況要儘快就醫。"
+    src: [mg, mlp, card]
+  - text: "新生兒的表現是黃疸。少數寶寶的黃疸素升得很高，會傷到腦部，留下永久的神經損傷。"
+    src: [hpa, kern]
+detection:
+  - text: "台灣從 1987 年 7 月起全面篩檢新生兒。寶寶出生滿 48 小時採腳跟血，每年篩檢率平均在 99% 以上。篩檢異常不等於確定得病，還要再抽血確認。"
+    src: [tw99, hpa]
+  - text: "確診是測紅血球裡的 G6PD 酵素活性。懷疑溶血時，還會驗血紅素、黃疸指數和尿液裡的血紅素。"
+    src: [mlp]
+  - text: "基因檢測可以幫忙診斷。國際藥物基因體組織 CPIC 也用基因型來判斷哪些藥要避開。"
+    src: [cpic]
+  - text: "有糖尿病的人要留意：紅血球壽命變短，糖化血色素會偏低，看起來像血糖控制得不錯。2024 年一項以非裔為主的研究發現，同樣的糖化血色素下，G6PD 缺乏的人較常發生視網膜病變。"
+    src: [a1c]
+numbers:
+  - label: "台灣一年新生兒篩檢確認的人數"
+    value: "2,958 人"
+    asOf: "2024"
+    src: nbs
+    basis: official
+    note: "篩檢 134,276 人，約 2.2%；占當年新生兒篩檢發現個案（3,340 人）的大多數。國健署衛教常用的說法是每 100 個寶寶約 3 個。"
+  - label: "台灣新生兒的比例（男嬰、女嬰）"
+    value: "2.81%、0.7%"
+    asOf: "2005"
+    src: tw08
+    basis: study
+    note: "台大醫院篩檢中心 1996–2005 年 121 萬名新生兒的資料，合計 1.82%。"
+  - label: "全球有 G6PD 缺乏的人數"
+    value: "約 5 億人"
+    asOf: "2020"
+    src: blood20
+    basis: study
+    note: "大多一輩子沒有症狀；各來源估計在 4 億到 5 億以上。"
+care:
+  - when: "平常"
+    text: "不需要吃藥。國健署的做法是：不吃蠶豆和蠶豆製品，衣櫥和廁所不放萘丸，含薄荷醇的涼涼產品先問醫師或藥師，看病時出示蠶豆症提醒卡。"
+    src: [card, hpa]
+  - when: "急性溶血"
+    text: "立即就醫。醫師會停掉引發溶血的藥，治療感染，嚴重時輸血。多數發作會自己停下來，極少數嚴重的會傷到腎臟，甚至死亡。"
+    src: [mlp]
+  - when: "新生兒黃疸"
+    text: "黃疸素太高時照藍光，幫助身體把它分解掉；最嚴重時要換血。長庚醫院早年的 413 名嚴重黃疸嬰兒中，黃疸素愈高的組別，蠶豆症所占的比例也愈高。"
+    src: [jaun, kern]
+treatments:
+  - kind: lifestyle
+    title: "避開誘因"
+    text: "這是最重要的一步。蠶豆、萘丸和高風險藥物不要碰。正常使用量的食品添加物，對大多數人是安全的。"
+    src: [card, diet, cpic]
+  - kind: other
+    title: "用藥前先分風險"
+    text: "CPIC 的國際指引把藥分成三級：高風險要避開，中風險小心用，低風險可以照一般方式使用。同一種藥，各國仿單的警語常常互相矛盾。以色列追蹤 31,962 名 G6PD 缺乏的人，13 年間 71 人因嚴重溶血住院，其中 51 人吃了蠶豆，只有 3 人懷疑和藥物有關。哪些藥能用，由醫師或藥師判斷。"
+    src: [cpic, clalit]
+  - kind: supportive
+    title: "輸血"
+    text: "急性溶血讓血紅素掉得太低時，輸入正常的紅血球，撐到骨髓補上來。"
+    src: [mlp]
+  - kind: device
+    title: "照光與換血"
+    text: "用在黃疸太高的新生兒。特殊藍光讓皮膚裡的黃疸素分解；換血則是把寶寶的血逐步換成捐血者的血，留給最嚴重的情況。"
+    src: [jaun]
+taiwan:
+  - text: "公費新生兒篩檢 21 項疾病，蠶豆症是發現最多的一項。國健署提醒家長不要為了保險延後篩檢；金管會 2012 年已函請保險公會，0 歲新生兒投保時，篩檢項目的疾病不適用等待期。"
+    src: [hpa]
+  - text: "台灣最常見的基因型是 1376G>T，占 46.8%，其次是 1388G>A，占 16.2%。這項分析用的是 1990 年代的新生兒檢體。"
+    src: [tw99]
+  - text: "台灣一家醫學中心分析 3,562 人的外顯子定序資料，約 2% 有 G6PD 缺乏，用藥時需要留意，比例高於東亞整體和歐洲人。"
+    src: [pgx]
+research:
+  - title: "先驗酵素，再給防瘧疾復發的藥"
+    stage: phase3
+    text: "防止間日瘧復發的藥會讓蠶豆症患者溶血，所以要先驗酵素。2026 年發表的四國試驗收 960 名酵素活性在 70% 以上的成人，三組用不同的藥或療程。半年內復發的比例，短程的兩組是 13.0% 和 12.6%，傳統組 18.5%，差距沒有達到事先訂的標準。另有手持裝置 MyG6PD 能當場測酵素，2025 年的評估顯示準確度接近實驗室方法。"
+    src: [effort, myg6pd]
+  - title: "缺酵素的人能不能安全用 primaquine"
+    stage: phase1
+    text: "泰國的研究讓 24 名缺乏 G6PD 的健康男性慢慢加量服用。血紅素中位數最多下降 3.7 g/dL，3 人因溶血或肝指數異常停藥，沒有和藥物有關的嚴重不良事件。這是在醫院嚴密監測下做的。另一項在衣索比亞、巴布亞紐幾內亞和巴西的研究預計收 100 名酵素偏低的瘧疾病人，還在進行。"
+    src: [prima, menzies]
+  - title: "把酵素喚醒的小分子"
+    stage: lab
+    text: "2018 年的研究找到 AG1，能提高正常和多種突變 G6PD 的活性，包括廣東型。它在細胞、斑馬魚和人的紅血球裡減少了氧化傷害。目前沒有核准的藥可以治療酵素缺乏，在 ClinicalTrials.gov 上也查不到這類藥的人體試驗。"
+    src: [ag1, ctg]
+genes:
+  - symbol: G6PD
+    text: "做出保護紅血球的酵素，在 X 染色體上。已知的改變超過兩百種，多數只讓酵素變少或不穩定，不會完全沒有。"
+    src: [blood20, mg]
+trials:
+  cond: "G6PD Deficiency"
+related: [neonatal-jaundice, hemolytic-anemia, thalassemia, malaria, gout, type-2-diabetes, iron-deficiency-anemia]
+glossary: [enzyme, gene, mutation, screening, biomarker, side-effect, phase-1, phase-3]
+sources:
+  - key: mg
+    title: "Glucose-6-phosphate dehydrogenase deficiency"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/genetics/condition/glucose-6-phosphate-dehydrogenase-deficiency/"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mlp
+    title: "Glucose-6-phosphate dehydrogenase deficiency（Medical Encyclopedia）"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/ency/article/000528.htm"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: blood20
+    title: "Glucose-6-phosphate dehydrogenase deficiency"
+    publisher: "Blood"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32702756/"
+    type: paper
+    lang: en
+    published: "2020-09-10"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: who23
+    title: "Genetic variants causing G6PD deficiency: Clinical and biochemical data support new WHO classification"
+    publisher: "British Journal of Haematology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37415281/"
+    type: paper
+    lang: en
+    published: "2023-07-06"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw99
+    title: "Neonatal screening for glucose-6-phosphate dehydrogenase deficiency in Taiwan"
+    publisher: "The Southeast Asian Journal of Tropical Medicine and Public Health"
+    url: "https://pubmed.ncbi.nlm.nih.gov/11400791/"
+    type: paper
+    lang: en
+    published: "1999"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw08
+    title: "Changes in incidence and sex ratio of glucose-6-phosphate dehydrogenase deficiency by population drift in Taiwan"
+    publisher: "The Southeast Asian Journal of Tropical Medicine and Public Health"
+    url: "https://pubmed.ncbi.nlm.nih.gov/18567456/"
+    type: paper
+    lang: en
+    published: "2008-01"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: diet
+    title: "Dietary restrictions for people with glucose-6-phosphate dehydrogenase deficiency"
+    publisher: "Nutrition Reviews"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30380124/"
+    type: paper
+    lang: en
+    published: "2019-02-01"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: card
+    title: "葡萄糖-六-磷酸鹽脫氫酶缺乏症（俗稱蠶豆症）應注意事項"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4083&pid=15210"
+    type: government
+    lang: zh-TW
+    published: "2022-04-11"
+    accessed: '2026-12-25'
+    note: "內容見網頁附件的注意事項卡（PDF）。"
+  - key: hpa
+    title: "出生48小時新生兒篩檢黃金期 及早發現及早治療，寶貝健康最安心!"
+    publisher: "衛生福利部國民健康署"
+    url: "https://mohw.gov.tw/cp-16-78477-1.html"
+    type: government
+    lang: zh-TW
+    published: "2024-04-24"
+    accessed: '2026-12-25'
+  - key: nbs
+    title: "新生兒先天性代謝異常疾病篩檢歷年成果表（更新至 113 年）"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4083&pid=401"
+    type: government
+    lang: zh-TW
+    published: "2026-01-12"
+    accessed: '2026-12-25'
+  - key: kern
+    title: "Clinical characteristics of G6PD deficiency in infants with marked hyperbilirubinemia"
+    publisher: "Journal of Pediatric Hematology/oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20051781/"
+    type: paper
+    lang: en
+    published: "2010-01"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: jaun
+    title: "Newborn jaundice（Medical Encyclopedia）"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/ency/article/001559.htm"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: cpic
+    title: "Expanded Clinical Pharmacogenetics Implementation Consortium Guideline for Medication Use in the Context of G6PD Genotype"
+    publisher: "Clinical Pharmacology and Therapeutics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36049896/"
+    type: paper
+    lang: en
+    published: "2022-09-24"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: pgx
+    title: "Pharmacogenomic Calling From Whole-Exome Sequencing in the Taiwanese Population-A Real-World Experience"
+    publisher: "Molecular Genetics & Genomic Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41559003/"
+    type: paper
+    lang: en
+    published: "2026-01"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: a1c
+    title: "Adaptive selection at G6PD and disparities in diabetes complications"
+    publisher: "Nature Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38918629/"
+    type: paper
+    lang: en
+    published: "2024-06-25"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: clalit
+    title: "Medications and Acute Hemolysis in G6PD-Deficient Patients - A Real-World Study"
+    publisher: "Clinical Pharmacology and Therapeutics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38842030/"
+    type: paper
+    lang: en
+    published: "2024-06-06"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: myg6pd
+    title: "Portable Point-of-Care Device for Dual Detection of Glucose-6-Phosphate Dehydrogenase Deficiency and Hemoglobin in Low-Resource Settings"
+    publisher: "Biosensors"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41002317/"
+    type: paper
+    lang: en
+    published: "2025-09-03"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: effort
+    title: "Effectiveness and safety of 7-day high-dose primaquine and single-dose tafenoquine versus 14-day low-dose primaquine in patients with Plasmodium vivax malaria (EFFORT): a multicentre, open-label, randomised, controlled, superiority trial"
+    publisher: "The Lancet. Infectious Diseases"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41690325/"
+    type: paper
+    lang: en
+    published: "2026-02-11"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: ag1
+    title: "Correcting glucose-6-phosphate dehydrogenase deficiency with a small-molecule activator"
+    publisher: "Nature Communications"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30279493/"
+    type: paper
+    lang: en
+    published: "2018-10-02"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: ctg
+    title: "ClinicalTrials.gov 查詢：G6PD Deficiency"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/search?cond=G6PD%20Deficiency"
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+    note: "以 API v2 查詢，共 59 項試驗，沒有 G6PD 活化劑。"
+  - key: prima
+    title: "Primaquine in glucose-6-phosphate dehydrogenase deficiency: an adaptive pharmacometric assessment of ascending dose regimens in healthy volunteers"
+    publisher: "ELife"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38319064/"
+    type: paper
+    lang: en
+    published: "2024-02-06"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: menzies
+    title: "Primaquine for Vivax Malaria in G6PD Intermediate and Deficient Cases（NCT07468513）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07468513"
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-17
+  checkedBy: disease-checker-p
+  checkedOn: '2026-12-25'
+  notes: "台灣新生兒篩檢改用國健署 2024 年成果表（2,958 人、約 2.2%），和 G6PD 基因頁一致；提醒卡與試驗逐條核對"

@@ -1,0 +1,150 @@
+kind: disease
+nameZh: 維生素 B12 缺乏與巨母紅血球性貧血
+nameEn: Vitamin B12 deficiency and megaloblastic anemia
+aliases: [維他命 B12 缺乏, 惡性貧血, 巨母紅血球貧血]
+group: blood
+depth: short
+codes:
+  icd10: [D51, E53.8]
+spot: m-torso-stomach
+picture: esophagus-stomach
+oneLiner: "缺少造血和神經需要的維生素，貧血之外也可能手腳麻"
+summary: "維生素 B12 是做紅血球和維護神經的必需品，只存在於肉、蛋、奶等動物性食物和添加它的食品。缺乏時紅血球變得又大又少，也可能手腳麻、走路不穩。原因多半是吸收不好，不只是吃得不夠。補充之後貧血多半能恢復，但神經受損拖太久可能回不來。"
+mechanism:
+  text: "身體靠 B12 製造 DNA。不夠時，骨髓裡的紅血球長得大卻分裂不了，數量就變少。B12 要和胃做出的內在因子結合，才能在小腸吸收，胃或小腸出問題都會影響。身體的存量可以用好幾年，所以症狀往往很晚才出現。"
+  src: [ods, mlp]
+types:
+- name: 惡性貧血
+  nameEn: Pernicious anemia
+  text: "免疫系統攻擊胃壁細胞或內在因子，造成 B12 吸收不了。名稱雖然嚇人，它不是癌症，不過得到胃部腫瘤的風險比較高。"
+  src: [pa]
+- name: 飲食或其他吸收問題
+  nameEn: Dietary or other malabsorption
+  text: "長期吃全素、切除過胃或小腸，或有克隆氏症等腸道疾病。"
+  src: [mlp]
+causes:
+- text: "除了惡性貧血和飲食，長期吃胃藥或糖尿病藥 metformin、喝酒過量，都可能讓 B12 變低。"
+  src: [mlp, ods]
+- text: "把笑氣（一氧化二氮）當娛樂用途吸入，會讓體內的 B12 失去作用。這種情形下血中濃度可能看起來正常，神經卻已經受傷。"
+  src: [mlp, n2o]
+signs:
+- text: "疲倦、臉色蒼白、喘、食慾差、舌頭紅腫。神經受影響時會手腳麻刺、走路不穩、記憶變差或情緒改變，而且不一定同時有貧血。"
+  src: [mlp, ods]
+detection:
+- text: "抽血看紅血球大小和 B12 濃度。數值落在邊緣時，加驗甲基丙二酸和同半胱胺酸。懷疑惡性貧血時再驗內在因子抗體和胃壁細胞抗體。"
+  src: [ods, mlp]
+numbers:
+- label: "台灣奶素女性缺乏 B12 的比例"
+  value: "11.4%"
+  asOf: "2021"
+  src: tw-veg
+  basis: study
+  note: "140 名女性中有 16 人。這是單一研究，不代表所有吃素的人。"
+- label: "美國成人缺乏的比例"
+  value: "約 3.6%"
+  asOf: "2018"
+  src: ods
+  basis: official
+  note: "2007 到 2018 年全國調查，以血中濃度低於 200 pg/mL 計算。查不到台灣全國性的數字。"
+treatments:
+- kind: drug
+  title: 補充 B12
+  text: "吸收有問題的人多半用打針的方式定期補充，有些人要終身使用。飲食不足的人可以吃口服補充劑；有些吸收不良的人用高劑量口服也有效。"
+  src: [mlp, pa]
+- kind: other
+  title: 處理原因
+  text: "檢查藥物、飲食和腸胃疾病。惡性貧血的人可能有胃瘜肉，得胃癌的機會也比較高，要一起留意。"
+  src: [mlp, pa]
+taiwan:
+- text: "台灣的口腔醫學團隊發現，舌頭發炎、嘴巴灼熱或口腔扁平苔癬的病人中，有 12% 到 27% 帶有胃壁細胞抗體。532 名抗體陽性的病人，惡性貧血和 B12 缺乏的比例都比陰性的病人高。"
+  src: [tw-oral]
+research:
+- title: 打針、鼻噴哪個好
+  stage: clinical
+  text: "印度的隨機試驗讓 153 名成人分別用鼻噴、肌肉注射或靜脈注射。28 天後三組的血紅素都上升約 1.8 到 2.5 g/dL，校正其他因素後沒有明顯差別。這項試驗只看一個月內的血液數字，沒有回答神經症狀恢復得如何。"
+  src: [route]
+- title: 血裡夠，腦和脊髓裡卻不夠
+  stage: clinical
+  text: "2026 年的研究在原因不明的脊髓病變病人中，發現一種抗體會擋住 B12 進入中樞神經。第一批 32 人中有 18 人驗到，另外兩批病人也有將近一半。5 名帶有抗體的人補充 B12，部分還合併免疫治療，有 4 人改善；人數太少，還要試驗確認。"
+  src: [cd320]
+trials: { cond: "Vitamin B 12 Deficiency" }
+related: [iron-deficiency-anemia, peripheral-neuropathy, crohns-disease, type-2-diabetes, helicobacter-pylori, oral-ulcer]
+glossary: [dna, antibody, side-effect, randomization]
+sources:
+- key: ods
+  title: "Vitamin B12: Health Professional Fact Sheet"
+  publisher: "美國國家衛生研究院膳食補充品辦公室（NIH ODS）"
+  url: "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/"
+  type: government
+  lang: en
+  published: "2025-07-02"
+  accessed: "2026-12-25"
+- key: mlp
+  title: "Vitamin B12 deficiency anemia: MedlinePlus Medical Encyclopedia"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/ency/article/000574.htm"
+  type: government
+  lang: en
+  published: "2026-01-29"
+  accessed: "2026-12-25"
+- key: pa
+  title: "Pernicious anemia: MedlinePlus Medical Encyclopedia"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/ency/article/000569.htm"
+  type: government
+  lang: en
+  published: "2026-01-29"
+  accessed: "2026-12-25"
+- key: tw-veg
+  title: "Vitamin B12 deficiency and anemia in 140 Taiwanese female lacto-vegetarians"
+  publisher: "Journal of the Formosan Medical Association = Taiwan yi zhi"
+  url: "https://pubmed.ncbi.nlm.nih.gov/33906782/"
+  type: paper
+  lang: en
+  published: "2021-04-25"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-oral
+  title: "Prevalences of vitamin B12 deficiency, pernicious anemia, macrocytosis, and hyperhomocysteinemia in 532 serum gastric parietal cell antibody-positive oral mucosal disease patients"
+  publisher: "Journal of dental sciences"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42688707/"
+  type: paper
+  lang: en
+  published: "2026-07-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: n2o
+  title: "The Toxic Legacy of Recreational Nitrous Oxide Use: A Systematic Review and Meta-Analysis of Multisystem Complications From Functional Vitamin B12 Deficiency"
+  publisher: "Cureus"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42306345/"
+  type: paper
+  lang: en
+  published: "2026-05-16"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: route
+  title: "Comparative Efficacy of Intranasal, Intramuscular, and Intravenous Vitamin B12 Therapy for Hematological Recovery in Vitamin B12 Deficiency Anemia: A Randomized Controlled Trial"
+  publisher: "American journal of hematology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42393020/"
+  type: paper
+  lang: en
+  published: "2026-07-02"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: cd320
+  title: "Anti-CD320 Autoantibodies and Central Nervous System Vitamin B12 Deficiency in Idiopathic Myelopathy"
+  publisher: "JAMA neurology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42606839/"
+  type: paper
+  lang: en
+  published: "2026-08-17"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-16
+  checkedBy: disease-checker-p
+  checkedOn: '2026-12-25'
+  notes: "兩項人體研究改標臨床研究並補上限制（只看 28 天、部分合併免疫治療），刪去來源沒有的胃鏡說法"

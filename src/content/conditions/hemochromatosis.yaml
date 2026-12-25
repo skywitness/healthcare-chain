@@ -1,0 +1,155 @@
+kind: disease
+nameZh: 血鐵沉積症
+nameEn: Hemochromatosis
+aliases: [血色素沉著症, 遺傳性血色素沉著症, 鐵質沉著症]
+group: blood
+depth: short
+codes:
+  icd10: [E83.1]
+spot: m-torso-liver
+picture: liver
+oneLiner: "身體的鐵太多排不掉，慢慢傷害肝臟、心臟和關節"
+summary: "血鐵沉積症是體內的鐵累積到有害的程度。人體不太會自己排鐵，多出來的鐵會堆在肝臟、心臟、胰臟和關節。遺傳型在北歐裔很常見，在亞洲人身上少得多。另一種是次發型，多半是海洋性貧血等病人長期輸血造成的。早點發現並降低鐵量，可以避免肝硬化和肝癌。"
+mechanism:
+  text: "鐵調素（hepcidin）像閘門，控制腸道吸收多少鐵。遺傳型的閘門失靈，每天都從食物吸收過多的鐵，要幾十年才累積到傷害器官。次發型則多半是輸血帶進來的鐵。"
+  src: [niddk, rev]
+types:
+- name: 遺傳型（原發性）
+  nameEn: Hereditary hemochromatosis
+  text: "多半是 HFE 基因兩個複本都改變，少數是其他控制鐵的基因。男性通常比女性早發病，症狀多在 40 歲以後出現。"
+  src: [niddk]
+- name: 次發型
+  nameEn: Secondary iron overload
+  text: "多半因為嚴重貧血需要長期輸血，例如海洋性貧血和骨髓衰竭。"
+  src: [niddk]
+causes:
+- text: "北歐裔約每 225 人有 1 人帶有兩個 HFE C282Y 變異，但不是每個人都會發病。喝酒過量和慢性 C 型肝炎會讓鐵的傷害更嚴重。"
+  src: [niddk]
+signs:
+- text: "很多人沒有症狀。之後可能出現疲倦、膝蓋和手指關節痛、性慾降低、肝臟附近疼痛、膚色變深偏灰或古銅色。嚴重時會有肝硬化、糖尿病或心臟衰竭。"
+  src: [niddk]
+detection:
+- text: "抽血看運鐵蛋白飽和度和鐵蛋白，兩項都偏高時就要懷疑。接著驗基因確認是不是遺傳型，也可以用磁振造影估計肝臟的含鐵量，必要時才做肝切片。"
+  src: [niddk, vami]
+numbers:
+- label: "台灣受檢者帶有 HFE 變異的比例"
+  value: "C282Y 為 0%，H63D（單一複本）為 7.1%"
+  asOf: "2019"
+  src: tw-hfe
+  basis: study
+  note: "238 人的研究，約一半是鉛作業勞工，17 人帶有一個 H63D。歐美最常見的 C282Y 沒有人驗到，所以歐美的篩檢方式不能直接套用。"
+treatments:
+- kind: other
+  title: 放血治療
+  text: "像捐血一樣定期抽血，身體製造新血時會用掉庫存的鐵。這是遺傳型的標準治療，簡單又便宜。鐵降到正常後改成間隔較久的維持治療。已經形成的肝硬化不一定能恢復。"
+  src: [niddk]
+- kind: drug
+  title: 排鐵劑
+  text: "因為貧血而輸血的人不能放血，要用藥把鐵帶出體外。台灣核准口服的 deferasirox，用於輸血造成的鐵質沉積，也用於部分不需規律輸血的海洋性貧血病人。"
+  src: [niddk, tfda]
+taiwan:
+- text: "健保給付 deferasirox，對象是重型海洋性貧血、骨髓增生不良症候群或再生不良性貧血等需要長期輸血的人，並依鐵蛋白或肝臟含鐵量訂出標準。"
+  src: [nhi]
+research:
+- title: 用藥取代放血
+  stage: phase2
+  text: "放血有副作用，也會影響生活，有些人做了症狀仍在。口服的 vamifeport 擋住鐵進入血液的通道（ferroportin），正在 84 名 HFE 型病人身上和安慰劑比較，看能不能降低肝臟的鐵。試驗已經收滿病人，預計 2028 年完成主要評估。"
+  src: [delphi, crit, vami]
+- title: 直接修正 HFE 基因
+  stage: lab
+  text: "2026 年的研究用脂質奈米粒把鹼基編輯工具送進小鼠肝臟，最多修正 67% 的 C282Y 變異，肝臟的鐵明顯減少，也沒有驗到脫靶。目前只在小鼠和人類幹細胞做過，還沒有人體試驗。"
+  src: [edit]
+genes:
+- symbol: HFE
+  text: "控制身體從食物吸收多少鐵。C282Y 變異在北歐裔常見，在台灣很少。"
+  src: [niddk, tw-hfe]
+trials: { cond: "Hemochromatosis" }
+companies: [csl]
+related: [thalassemia, cirrhosis, liver-cancer, type-2-diabetes, dilated-cardiomyopathy, porphyria]
+glossary: [gene, mutation, gene-editing, placebo, nhi-taiwan]
+sources:
+- key: niddk
+  title: "Hemochromatosis"
+  publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+  url: "https://www.niddk.nih.gov/health-information/liver-disease/hemochromatosis/all-content"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: rev
+  title: "Emerging pharmacological therapies for hereditary hemochromatosis"
+  publisher: "Hepatology international"
+  url: "https://pubmed.ncbi.nlm.nih.gov/43079175/"
+  type: paper
+  lang: en
+  published: "2026-11-24"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-hfe
+  title: "Interactive Effects between Chronic Lead Exposure and the Homeostatic Iron Regulator Transport HFE Polymorphism on the Human Red Blood Cell Mean Corpuscular Volume (MCV)"
+  publisher: "International journal of environmental research and public health"
+  url: "https://pubmed.ncbi.nlm.nih.gov/30691187/"
+  type: paper
+  lang: en
+  published: "2019-01-27"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: delphi
+  title: "Delphi expert consensus on phlebotomy limitations and treatment challenges in HFE-related hemochromatosis"
+  publisher: "Clinical hematology international"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42666846/"
+  type: paper
+  lang: en
+  published: "2026-08-26"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: crit
+  title: "Ferritin Normalization Is Not Disease Control in HFE-Related Hemochromatosis: Residual Risk, Transferrin Saturation, and the Hepcidin-Ferroportin Axis"
+  publisher: "European journal of haematology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42764193/"
+  type: paper
+  lang: en
+  published: "2026-09-20"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: vami
+  title: "Efficacy and Safety of Vamifeport in HFE-Related Hereditary Hemochromatosis（NCT07332091）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT07332091"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: edit
+  title: "In vivo base editing alleviates hepatic iron accumulation and fibrosis in models of HFE-related hereditary hemochromatosis"
+  publisher: "Journal of hepatology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42269836/"
+  type: paper
+  lang: en
+  published: "2026-06-10"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi
+  title: "藥品給付規定 4.3.1 Deferasirox（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/4.3.1"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證與適應症；查不到有效許可證的藥視為台灣未核准。"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-16
+  checkedBy: disease-checker-p
+  checkedOn: '2026-12-25'
+  notes: "改正放血限制的說法與 vamifeport 試驗的收案狀態，台灣 HFE 研究補上受試者背景；和 HFE 基因頁一致"

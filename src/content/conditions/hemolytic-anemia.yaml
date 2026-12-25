@@ -1,0 +1,203 @@
+kind: disease
+nameZh: 自體免疫性溶血性貧血
+nameEn: Autoimmune hemolytic anemia (AIHA)
+aliases: [AIHA, 自體免疫溶血性貧血, 免疫性溶血性貧血]
+group: blood
+depth: short
+codes:
+  icd10: [D59.1]
+  orpha: [98375]
+spot: m-torso-spleen
+picture: spleen
+oneLiner: "免疫系統攻擊自己的紅血球，造血趕不上破壞就貧血"
+summary: "自體免疫性溶血性貧血是身體做出攻擊自己紅血球的抗體，紅血球提早被破壞，造成貧血。依抗體在什麼溫度作用，分成溫型和冷型，兩型的治療重點很不一樣。溫型先用類固醇，但有些人會復發；2026 年 8 月美國核准了降低抗體的新藥用於溫型，台灣還沒有。"
+mechanism:
+  text: "紅血球平常能活約 120 天。病人的抗體黏上紅血球後，脾臟等處把它們當成異常的血球清掉，有時補體也會幫忙破壞。骨髓會加緊製造，但趕不上破壞的速度，血紅素就往下掉。"
+  src: [mlp, mlp-ha, cad]
+types:
+- name: 溫型
+  nameEn: Warm AIHA
+  text: "抗體多半是 IgG，把紅血球標記起來，送去破壞。"
+  src: [energy, review]
+- name: 冷凝集素疾病
+  nameEn: Cold agglutinin disease
+  text: "抗體（IgM）在低溫時讓紅血球結塊並活化補體。天冷時手腳等末端的血液循環會變差，背後常是骨髓裡一小群異常的 B 細胞。"
+  src: [cad]
+causes:
+- text: "很多人找不到原因。其他人和自體免疫疾病、某些癌症、感染或藥物有關。台灣一項全國研究發現，HIV 感染者得病的風險約是一般人的 20.9 倍，但仍很少見，19,052 人中有 23 人。"
+  src: [mlp, tw-hiv, cad]
+signs:
+- text: "容易累、心悸、頭暈、臉色蒼白、喘。脾臟變大時左上腹可能不舒服，血紅素漏到尿裡會讓尿色變深。"
+  src: [mlp]
+detection:
+- text: "抽血看到貧血、網狀紅血球增加、乳酸去氫酶和膽紅素上升，代表紅血球正在被破壞。直接抗球蛋白試驗（Coombs 試驗）能驗出黏在紅血球上的抗體或補體，用來確認是免疫造成的。"
+  src: [mlp]
+numbers:
+- label: "丹麥原發性病人診斷後一年的存活率"
+  value: "82.7%"
+  asOf: "2016"
+  src: dk
+  basis: study
+  note: "丹麥 1980 到 2016 年的全國資料，原發性 1,460 人；存活時間中位數 9.8 年。這是絕對存活率，沒有扣除其他原因的死亡。查不到台灣的數字。"
+treatments:
+- kind: drug
+  title: 類固醇
+  text: "溫型的第一步，能控制多數人的貧血。但有些人會復發，或離不開類固醇，長期用又會增加嚴重感染的風險。"
+  src: [mlp, lumina]
+- kind: targeted
+  title: Rituximab
+  text: "清除做抗體的 B 細胞，溫型和冷型都會用，可以和類固醇合併或在復發時使用。整理 37 項研究、1,057 人的分析中（也包含微血管病變型的溶血性貧血），整體反應率為 84%，約兩成的人之後復發。台灣的許可證沒有列出這個用途。"
+  drugs: [rituximab]
+  src: [rtx, review, tfda]
+- kind: targeted
+  title: 降低抗體的 nipocalimab
+  text: "讓血液裡的 IgG 加速分解。115 人的試驗中，血紅素穩定回升的比例，每四週注射組 23.7%，安慰劑組 7.7%。美國在 2026 年 8 月核准用於 12 歲以上、用過類固醇的溫型病人，台灣沒有許可證。"
+  src: [energy, label-ima, tfda]
+- kind: other
+  title: 冷型的保暖與補體抑制劑
+  text: "避免受寒是最重要的一步。sutimlimab 擋住補體，能很快減少溶血，在美國、歐盟和日本核准，台灣沒有。"
+  src: [cad, suti, tfda]
+taiwan:
+- text: "後天性溶血性貧血列在重大傷病項目，條件是成人未經治療時血紅素經常低於 8 g/dL，證明有效期五年。"
+  src: [cat]
+research:
+- title: 口服 BTK 抑制劑
+  stage: phase3
+  text: "rilzabrutinib 擋住免疫細胞裡的 BTK 酵素，讓攻擊減弱。22 名用過類固醇的溫型病人中，14 人在 24 週內血紅素回升，但沒有對照組。三期試驗正在收案，預計 90 人，2028 年完成主要評估。"
+  src: [lumina, rilza3]
+- title: 還缺少挑藥的方法
+  stage: clinical
+  text: "新藥分別針對 B 細胞、抗體、脾臟和補體，但 2026 年的整理指出，目前沒有任何指標能預測誰適合哪一種，多數藥也只有單組試驗的資料。直接比較不同藥物的試驗還很少。"
+  src: [review]
+trials: { cond: "Autoimmune Hemolytic Anemia" }
+companies: [johnson-johnson, sanofi, novartis]
+related: [lupus, immune-thrombocytopenia, chronic-lymphocytic-leukemia, pnh, g6pd-deficiency, waldenstrom]
+glossary: [antibody, immune-system, monoclonal-antibody, kinase-inhibitor, placebo, nhi-taiwan]
+sources:
+- key: mlp
+  title: "Immune hemolytic anemia: MedlinePlus Medical Encyclopedia"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/ency/article/000576.htm"
+  type: government
+  lang: en
+  published: "2026-01-29"
+  accessed: "2026-12-25"
+- key: mlp-ha
+  title: "Hemolytic anemia: MedlinePlus Medical Encyclopedia"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/ency/article/000571.htm"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: cad
+  title: "Cold Agglutinin Disease-Keeping a Cool Head in Diagnosis and Management"
+  publisher: "British journal of hospital medicine (London, England"
+  url: "https://pubmed.ncbi.nlm.nih.gov/43096080/"
+  type: paper
+  lang: en
+  published: "2026"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: review
+  title: "From Pathways to Patients: Toward Precision Therapeutics in Warm Autoimmune Hemolytic Anemia"
+  publisher: "European journal of haematology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/43103819/"
+  type: paper
+  lang: en
+  published: "2026-11-27"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: energy
+  title: "Nipocalimab for warm autoimmune hemolytic anemia: results from the phase 2/3 randomized, double-blind ENERGY study"
+  publisher: "Blood"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42664110/"
+  type: paper
+  lang: en
+  published: "2026"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: label-ima
+  title: "openFDA：Imaavy（nipocalimab） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22IMAAVY%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-08-21"
+  accessed: "2026-12-25"
+- key: rtx
+  title: "Efficacy and safety of rituximab in autoimmune and microangiopathic hemolytic anemia: a systematic review and meta-analysis"
+  publisher: "Experimental hematology & oncology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/32322437/"
+  type: paper
+  lang: en
+  published: "2020-04-15"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: suti
+  title: "Sutimlimab for cold agglutinin disease: an updated perspective from approval to real-world clinical treatment"
+  publisher: "Expert review of hematology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42417584/"
+  type: paper
+  lang: en
+  published: "2026-07-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: lumina
+  title: "Rilzabrutinib, an oral Bruton tyrosine kinase inhibitor, in patients with warm autoimmune haemolytic anaemia: a prospective, single-arm, multicentre, phase 2b safety and clinical activity study (LUMINA 2)"
+  publisher: "The Lancet. Haematology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42822477/"
+  type: paper
+  lang: en
+  published: "2026"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: rilza3
+  title: "Oral Rilzabrutinib in Warm Autoimmune Hemolytic Anemia（NCT07086976）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT07086976"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: dk
+  title: "Survival in autoimmune hemolytic anemia remains poor, results from a nationwide cohort with 37 years of follow-up"
+  publisher: "European journal of haematology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/35276014/"
+  type: paper
+  lang: en
+  published: "2022-03-19"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-hiv
+  title: "Human Immunodeficiency Virus Infection Increases the Risk of Incident Autoimmune Hemolytic Anemia: A Population-Based Cohort Study in Taiwan"
+  publisher: "The Journal of infectious diseases"
+  url: "https://pubmed.ncbi.nlm.nih.gov/29149339/"
+  type: paper
+  lang: en
+  published: "2017"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: cat
+  title: "全民健保重大傷病檔資料庫使用手冊（附重大傷病項目與診斷碼）"
+  publisher: "衛生福利部"
+  url: "https://www.mohw.gov.tw/dl-95542-993dc24c-545f-4c24-96c9-e61c9a7c3c17.html"
+  type: government
+  lang: zh-TW
+  published: "2026-01-27"
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證與適應症；查不到有效許可證的藥視為台灣未核准。"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-16
+  checkedBy: disease-checker-p
+  checkedOn: '2026-12-25'
+  notes: "逐條比對試驗、丹麥與台灣資料均相符；改正「兩型治療完全不同」與 BTK 藥的作用說法，文獻整理改標臨床研究"
