@@ -43,18 +43,18 @@ approvals:
 - market: EU
   status: approved
   date: '1999-08-13'
-  indication: 用於克隆氏症、類風濕性關節炎、潰瘍性結腸炎、僵直性脊椎炎、乾癬性關節炎和乾癬。
+  indication: 用於克隆氏症、類風濕性關節炎、潰瘍性結腸炎、僵直性脊椎炎、乾癬性關節炎和乾癬，多半限傳統治療效果不足或不能用的人。克隆氏症和潰瘍性結腸炎也核准用於 6 歲以上兒童。
   src: ema-list
 - market: JP
   status: approved
   date: '2002-01-17'
-  indication: 首次核准用於克隆氏症，2003 年增加類風濕性關節炎，2015 年增加川崎病急性期。
+  indication: 首次核准用於克隆氏症，2003 年增加類風濕性關節炎，2010 年增加乾癬、僵直性脊椎炎和潰瘍性結腸炎，2015 年增加川崎病急性期，另外也核准用於貝歇氏症的部分病變。各項都限既有治療效果不足的病人。
   src: pmda-ifx
 - market: CN
   status: approved
   date: 2006-05
   dateNote: 西安楊森的公告只寫到月份
-  indication: 類風濕性關節炎、克隆氏症、僵直性脊椎炎、乾癬等，之後增加潰瘍性結腸炎。
+  indication: 中重度活動性的類風濕性關節炎和克隆氏症（克隆氏症包括 6 歲以上兒童）、活動性僵直性脊椎炎，以及其他全身治療無效或不能用的重度斑塊型乾癬成人。之後增加傳統治療效果不好的中重度潰瘍性結腸炎成人。
   src: janssen-ifx
 - market: TW
   status: approved
@@ -96,8 +96,11 @@ patent:
   text: 美國從 2016 年到 2019 年核准了 4 個生物相似藥：Inflectra、Renflexis、Ixifi 和 Avsola。賽特瑞恩的皮下注射劑型 Zymfentra 則在 2023-10-20 另外取得核准。
   src: fda-approval
 reimbursement:
-  taiwan: 有條件給付，用於類風濕性關節炎、僵直性脊椎炎、克隆氏症和潰瘍性結腸炎。2026 年 1 月，原廠類克的健保價是每瓶 8,109 元，生物相似藥類希瑪是 7,097 元。2026-12-01 起，兩種腸道疾病的生物製劑療程延長到 2 年。
-  src: nhi
+  taiwan: 有條件給付，要事前審查，限傳統治療效果不好或不能用的類風濕性關節炎、僵直性脊椎炎、克隆氏症和潰瘍性結腸炎；兩種腸道疾病也給付 6 歲以上兒童。2026 年 1 月，原廠類克的健保價是每瓶 8,109 元，生物相似藥類希瑪是 7,097 元。2026-12-01 起，成人的兩種腸道疾病若用類希瑪靜脈注射劑，總療程上限從約 1 年延長到約 2 年；用原廠類克的上限沒有變。
+  src:
+  - nhi
+  - nhi-ibd
+  - mohw-1130
 chainNotes:
 - 台灣原本還有另外兩個生物相似藥。炎落克在 2024 年自請註銷；英息飛的許可證在 2025 年 6 月到期，2026 年 6 月註銷。現在剩原廠的類克和賽特瑞恩的類希瑪。
 - 歐盟在 2013-09-10 同一天核准 Remsima 和 Inflectra，兩個名字背後是同一家公司做的抗體。Inflectra 在歐盟的許可已在 2026 年 5 月撤回。
@@ -139,6 +142,7 @@ sources:
   lang: ja
   published: '2018'
   accessed: '2026-12-25'
+  note: 2010 年增加的用途見 PMDA 英文核准清單 https://www.pmda.go.jp/files/000283995.pdf
 - key: janssen-ifx
   title: 中国首个用于治疗溃疡性结肠炎的生物制剂获批
   publisher: 西安楊森新聞稿（中國醫藥創新促進會轉載）
@@ -190,7 +194,24 @@ sources:
   lang: zh-TW
   published: '2026-08-24'
   accessed: '2026-12-25'
-  note: 附件二與附件六是 2026 年 1 月的公告內容。2026-12-01 起放寬自體免疫疾病生物製劑的內容，見衛福部 2026-11-30 新聞稿 https://www.mohw.gov.tw/cp-16-88633-1.html
+  note: 附件二與附件六是 2026 年 1 月的公告內容
+- key: nhi-ibd
+  title: 藥品給付規定 8.2.4.7.1 克隆氏症成人治療部分（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/8.2.4.7.1
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 潰瘍性結腸炎見 https://nhi.hematology.tw/d/8.2.4.9.1；兒童見 8.2.4.7.2 與 8.2.4.9.2
+- key: mohw-1130
+  title: 健保放寬自體免疫疾病等多項藥品規定 再提升治療可近性
+  publisher: 衛生福利部
+  url: https://www.mohw.gov.tw/cp-16-88633-1.html
+  type: government
+  lang: zh-TW
+  published: '2026-11-30'
+  accessed: '2026-12-25'
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

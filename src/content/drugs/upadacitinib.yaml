@@ -33,19 +33,19 @@ approvals:
 - market: EU
   status: approved
   date: '2019-12-16'
-  indication: 首次核准用於類風濕性關節炎，目前還包括異位性皮膚炎、潰瘍性結腸炎、克隆氏症、嚴重圓禿和非節段型白斑等。
+  indication: 首次核准用於類風濕性關節炎，之後增加乾癬性關節炎、中軸型脊椎關節炎（含僵直性脊椎炎）、2 歲以上的多關節型兒童關節炎、潰瘍性結腸炎、克隆氏症和巨細胞動脈炎，以及 12 歲以上的中重度異位性皮膚炎、嚴重圓禿和非節段型白斑。關節和腸道疾病都限先前治療效果不夠或無法耐受的人。
   src: ema-list
 - market: JP
   status: approved
   date: '2020-01-23'
-  indication: 首次核准用於現有治療效果不夠的類風濕性關節炎。2021 年增加乾癬性關節炎和異位性皮膚炎。
+  indication: 首次核准用於現有治療效果不夠的類風濕性關節炎。之後增加乾癬性關節炎、異位性皮膚炎、僵直性脊椎炎、非放射線中軸型脊椎關節炎、潰瘍性結腸炎、克隆氏症和巨細胞動脈炎，都限現有治療效果不夠的人。2026-08-24 增加多關節型兒童關節炎，也有同樣的限制；2026-11-16 增加大範圍且難治的圓禿。
   src: pmda-list
 - market: CN
   status: approved
   date: 2022-02
   dateNote: 媒體於 2022-02-24 報導藥監局網站已公布核准
-  indication: 首次核准用於適合全身性治療的中重度異位性皮膚炎，成人與 12 歲以上青少年。
-  src: phirda-cn
+  indication: 首次核准用於 12 歲以上的中重度異位性皮膚炎；現行範圍限難治型，而且對其他全身性治療（如類固醇或生物製劑）反應不佳或不適合的人。之後增加類風濕性關節炎、僵直性脊椎炎、潰瘍性結腸炎和克隆氏症，原則上限 TNF 抑制劑無效、無法耐受或不能使用的人；乾癬性關節炎和非放射線中軸型脊椎關節炎，限先前治療效果不夠的人；另有巨細胞動脈炎。2026 年 10 月媒體報導再增加嚴重圓禿。
+  src: nhsa-cn
 - market: TW
   status: approved
   date: '2020-07-27'
@@ -87,8 +87,10 @@ patent:
   text: 艾伯維在 2025 年 9 月公布，已和挑戰專利的學名藥廠全部和解，美國的學名藥要到 2037 年 4 月才會進場。這個日期的前提，是取得完成兒童試驗換來的額外保護期。
   src: pharmaphorum
 reimbursement:
-  taiwan: 有條件給付，包括類風濕性關節炎、乾癬性關節炎、僵直性脊椎炎、12 歲以上的異位性皮膚炎、克隆氏症和潰瘍性結腸炎。腸道疾病限用於其他生物製劑失敗或無法耐受的人，用藥前還要排除有血栓風險的病人。
-  src: nhi
+  taiwan: 有條件給付，包括類風濕性關節炎、乾癬性關節炎、僵直性脊椎炎、12 歲以上的異位性皮膚炎、克隆氏症和潰瘍性結腸炎。腸道疾病限用於其他生物製劑失敗或無法耐受的人，用藥前還要排除有血栓風險的病人。到 2026-11-23 版的給付規定，巨細胞動脈炎和圓禿沒有列入。
+  src:
+  - nhi
+  - nhi-2026
 chainNotes:
 - 它是小分子藥錠，不需要細胞培養和無菌充填。保護期過後，競爭者會是學名藥，不是生物相似藥，兩者的審查和生產難度差很多。
 - 美國在 2026-10-16 核准過 Aurobindo 的學名藥，但資料庫把它標成停售。核准文件和市面上買不買得到，是兩件事。
@@ -129,14 +131,16 @@ sources:
   type: regulator
   lang: en
   accessed: '2026-12-25'
-- key: phirda-cn
-  title: 艾伯维AD新药乌帕替尼在中国获批 盘点全球迭代上市的8款JAK抑制剂
-  publisher: 一度醫藥（中國醫藥創新促進會轉載）
-  url: https://www.phirda.com/artilce_26920.html?cId=1
-  type: news
+  note: 2026 年 8 月與 11 月增加的用途，見 PMDA 日文版 2026 年度新藥核准清單：https://www.pmda.go.jp/files/000283984.pdf
+- key: nhsa-cn
+  title: 国家基本医疗保险、生育保险和工伤保险药品目录（2026 年）
+  publisher: 中國國家醫療保障局
+  url: https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html
+  type: government
   lang: zh-CN
-  published: '2022-02-28'
+  published: '2026-11-14'
   accessed: '2026-12-25'
+  note: 目錄列的是醫保支付範圍，這裡用來對照適應症。2022 年 2 月首次核准見中國醫藥創新促進會轉載的報導 https://www.phirda.com/artilce_26920.html?cId=1 ；嚴重圓禿見摩熵醫藥 2026 年 10 月報導 https://www.pharnexcloud.com/zixun/zcsp_385001
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -184,6 +188,15 @@ sources:
   published: '2026-08-24'
   accessed: '2026-12-25'
   note: 附件二與附件六是 2026 年 1 月的公告內容
+- key: nhi-2026
+  title: 藥品給付規定第 8 節 免疫製劑（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/ch/8
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。克隆氏症見 https://nhi.hematology.tw/d/8.2.4.7 ，潰瘍性結腸炎見 https://nhi.hematology.tw/d/8.2.4.9 ，異位性皮膚炎見 https://nhi.hematology.tw/d/13.17
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

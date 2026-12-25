@@ -40,19 +40,19 @@ approvals:
 - market: EU
   status: approved
   date: '2009-01-16'
-  indication: 首次核准用於斑塊性乾癬，後來增加乾癬性關節炎、克隆氏症和潰瘍性結腸炎。
+  indication: 首次核准用於中重度斑塊性乾癬，後來增加乾癬性關節炎、克隆氏症和潰瘍性結腸炎，都限先前治療效果不夠、無法耐受或不能使用的人。乾癬可用於 6 歲以上，克隆氏症和潰瘍性結腸炎可用於 2 歲以上。
   src: ema-list
 - market: JP
   status: approved
   date: '2011-01-21'
-  indication: 首次核准用於現有治療效果不夠的斑塊性乾癬與乾癬性關節炎。2017-03-30 增加克隆氏症，2020-03-25 增加潰瘍性結腸炎。
+  indication: 首次核准用於現有治療效果不夠的斑塊性乾癬與乾癬性關節炎。2017-03-30 增加克隆氏症，2020-03-25 增加潰瘍性結腸炎，同樣限現有治療效果不夠的人；這兩種病在 2026-08-24 和 2026-12-18 分別開放兒童使用。
   src: pmda-list
 - market: CN
   status: approved
   date: '2017'
   dateNote: 媒體報導只寫 2017 年
-  indication: 原廠藥用於成人與兒童斑塊性乾癬，以及克隆氏症。
-  src: bjnews
+  indication: 成人與 6 歲以上兒童的中重度斑塊性乾癬，限其他全身性治療或照光治療無效、無法耐受或不能使用的人；以及傳統治療或 TNF 抑制劑無效、失效或無法耐受的成人中重度克隆氏症。
+  src: nhsa-cn
 - market: TW
   status: approved
   date: '2011-12-05'
@@ -95,8 +95,10 @@ patent:
   text: 嬌生說，Stelara 讓 2026 年第三季的藥品部門成長率少了約 6.9 個百分點。這個藥在美國和歐洲都已經有多個生物相似藥核准。
   src: jnj-q3
 reimbursement:
-  taiwan: 有條件給付喜達諾，用於乾癬、乾癬性關節炎、克隆氏症和潰瘍性結腸炎，都要先通過事前審查。2026 年 1 月的品項表還沒有始達邁。2026-12-01 起，克隆氏症和潰瘍性結腸炎的生物製劑療程延長到 2 年，乾癬也新增 2 年的減量療程。
-  src: nhi
+  taiwan: 有條件給付，用於乾癬、乾癬性關節炎，以及成人的克隆氏症和潰瘍性結腸炎，都要先通過事前審查，也要先試過傳統治療。乾癬性關節炎還限用過 TNF、IL-17 或 JAK 抑制劑但無效或無法耐受的人。2026-12-01 起，腸道疾病的 2 年療程和乾癬的減量療程只適用指定的其他生物相似藥，不包括 ustekinumab。
+  src:
+  - nhi
+  - nhi-2026
 chainNotes:
 - 美國從 2023 年 10 月到 2025 年 5 月，核准了 8 個品牌的生物相似藥。歐盟清單上目前有效的有 11 個商品名，另有 3 個核准後撤回。
 - 歐盟的商品名數目不等於廠商數目。Stada、三星 Bioepis、賽特瑞恩等公司，都用過兩個名字取得同一種藥的許可。
@@ -137,14 +139,16 @@ sources:
   type: regulator
   lang: en
   accessed: '2026-12-25'
-- key: bjnews
-  title: 华东医药乌司奴单抗新增儿童斑块状银屑病适应症获批
-  publisher: 新京報
-  url: https://www.bjnews.com.cn/detail/1741058071168257.html
-  type: news
+  note: 2026 年 8 月與 12 月開放兒童使用，見 PMDA 日文版 2026 年度新藥核准清單：https://www.pmda.go.jp/files/000283984.pdf
+- key: nhsa-cn
+  title: 国家基本医疗保险、生育保险和工伤保险药品目录（2026 年）
+  publisher: 中國國家醫療保障局
+  url: https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html
+  type: government
   lang: zh-CN
-  published: 2025-03
+  published: '2026-11-14'
   accessed: '2026-12-25'
+  note: 目錄列的是醫保支付範圍，這裡用來對照適應症。原廠藥在 2017 年核准，見新京報 2025 年 3 月報導 https://www.bjnews.com.cn/detail/1741058071168257.html
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -194,6 +198,15 @@ sources:
   published: '2026-08-24'
   accessed: '2026-12-25'
   note: 附件二與附件六是 2026 年 1 月的公告內容。2026-12-01 起放寬自體免疫疾病生物製劑的內容，見衛福部 2026-11-30 新聞稿 https://www.mohw.gov.tw/cp-16-88633-1.html
+- key: nhi-2026
+  title: 藥品給付規定 8.2.4.7 克隆氏症用藥（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/8.2.4.7
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。潰瘍性結腸炎見 https://nhi.hematology.tw/d/8.2.4.9 ，乾癬見 https://nhi.hematology.tw/d/8.2.4.6 ，乾癬性關節炎見 https://nhi.hematology.tw/d/8.2.4.4
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

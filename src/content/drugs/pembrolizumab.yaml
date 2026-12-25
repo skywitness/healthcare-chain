@@ -26,7 +26,7 @@ approvals:
 - market: EU
   status: approved
   date: '2015-07-17'
-  indication: 首次取得許可後，用途擴大到肺癌等多種癌症。
+  indication: 首次核准用於成人晚期（無法切除或轉移性）黑色素瘤，之後用途擴大到肺癌等多種癌症，各有條件。
   src: ema
 - market: JP
   status: approved
@@ -37,7 +37,7 @@ approvals:
   status: approved
   date: '2018-07'
   dateNote: 默沙東於 2018-07-26 公告
-  indication: 首次核准用於先前治療失敗、無法切除或轉移性的黑色素瘤。
+  indication: 首次核准用於先前一種治療失敗、無法切除或轉移性的成人黑色素瘤，之後陸續增加非小細胞肺癌等其他癌症。
   src: merck-cn
 - market: TW
   status: approved
@@ -69,8 +69,8 @@ sideEffects:
   serious: 免疫系統可能攻擊任何器官，造成肺炎、腸炎、肝炎、腎炎或內分泌問題，嚴重時會致命。也可能發生輸注反應。
   src: label
 reimbursement:
-  taiwan: 有條件給付。藥品給付規定列出的癌症，包括符合條件的黑色素瘤、非小細胞肺癌、典型何杰金氏淋巴瘤、泌尿道上皮癌、頭頸部鱗狀細胞癌、大腸直腸癌和早期三陰性乳癌。2026 年 10 月起，頭頸部鱗狀細胞癌的第一線治療增加和化療併用，用於轉移性或無法切除的復發病人。有些癌症還要看 PD-L1 表現量，用藥前要先通過審查。之後的異動以健保署公告為準。
-  src: [nhi-rules, mohw-oct]
+  taiwan: 有條件給付。藥品給付規定列出的癌症，包括符合條件的黑色素瘤、非小細胞肺癌、典型何杰金氏淋巴瘤、泌尿道上皮癌、頭頸部鱗狀細胞癌、帶有特定基因特徵（MSI-H 或 dMMR）的大腸直腸癌，以及第 2 期到第 3B 期的早期三陰性乳癌。2026 年 10 月起，頭頸部鱗狀細胞癌的第一線治療增加和化療併用，用於轉移性或無法切除的復發病人。有些癌症還要看 PD-L1 表現量，用藥前要先通過審查。之後的異動以健保署公告為準。
+  src: [nhi-2026, nhi-rules, mohw-oct]
 chainNotes:
 - 同一個藥可以一路增加用途。每增加一種癌症，都要另外做試驗、另外申請，這是大藥廠投入大量三期試驗的原因之一。
 - 抗體用中國倉鼠卵巢細胞（CHO）生產，這是生物藥工廠最常見的細胞。
@@ -110,7 +110,8 @@ sources:
   url: https://www.ema.europa.eu/en/medicines/human/EPAR/keytruda
   type: regulator
   lang: en
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
+  note: 首次許可的適用對象，見 EMA 2015-05-21 的審查意見摘要：https://www.ema.europa.eu/en/documents/smop-initial/chmp-summary-positive-opinion-keytruda_en.pdf
 - key: nct02142738
   title: KEYNOTE-024（NCT02142738）
   publisher: ClinicalTrials.gov
@@ -139,7 +140,7 @@ sources:
   url: https://www.pmda.go.jp/files/000283995.pdf
   type: regulator
   lang: en
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
 - key: merck-cn
   title: KEYTRUDA (pembrolizumab) is the First Anti-PD-1 Therapy Approved in China for Advanced Melanoma
   publisher: 默沙東（Merck）
@@ -147,7 +148,8 @@ sources:
   type: press-release
   lang: en
   published: '2018-07-26'
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
+  note: 之後增加的肺癌用途，見默沙東新聞稿（2024 年 12 月，第四項非小細胞肺癌用途）：https://www.merck.com/news/mercks-keytruda-pembrolizumab-approved-in-china-in-combination-with-chemotherapy-as-neoadjuvant-treatment-then-continued-as-monotherapy-after-surgery-as-adjuvant-treatment-for-patien/
 - key: nhi-rules
   title: 全民健康保險藥物給付項目及支付標準附件六：藥品給付規定（收錄 2026 年 1 月公告內容）
   publisher: 衛生福利部（全國法規資料庫）
@@ -155,7 +157,16 @@ sources:
   type: law
   lang: zh-TW
   published: '2026-08-24'
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
+- key: nhi-2026
+  title: 藥品給付規定 9.69 免疫檢查點抑制劑（健保署 2026-11-23 版）
+  publisher: 健保署條文，成大醫院血液科網站逐字轉載
+  url: https://nhi.hematology.tw/d/9.69
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

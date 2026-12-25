@@ -27,18 +27,18 @@ approvals:
   - market: EU
     status: approved
     date: '2021-11-22'
-    indication: 用於無法切除或轉移性的三陰性乳癌，以及用過荷爾蒙治療與至少兩種全身治療的荷爾蒙受體陽性、HER2 陰性乳癌。
+    indication: 首次核准用於至少接受過兩種全身治療、無法切除或轉移性的三陰性乳癌。2023 年增加用過荷爾蒙治療、並在晚期階段另外接受過至少兩種全身治療的荷爾蒙受體陽性、HER2 陰性乳癌。晚期三陰性乳癌的第一線治療分兩次增加：2026-06-22 核准單獨使用，限不適合 PD-1 或 PD-L1 免疫藥的病人；2026-08-21 核准和 pembrolizumab 併用，限腫瘤的 PD-L1 表現量達到標準的病人。
     src: ema
   - market: JP
     status: approved
     date: '2024-09-24'
-    indication: 首次核准用於化學治療後的三陰性乳癌，2026-03-23 增加荷爾蒙受體陽性、HER2 陰性乳癌。
+    indication: 首次核准用於用過化學治療、無法手術或復發的三陰性乳癌。2026-03-23 增加同樣條件的荷爾蒙受體陽性、HER2 陰性乳癌。2026-12-18 三陰性乳癌再獲新核准，清單上的適用對象是無法手術或復發的病人，不再寫明要先用過化學治療。
     src: pmda
   - market: CN
     status: approved
     date: 2022-06
     dateNote: 雲頂新耀於 2022-06-09 公告
-    indication: 首次核准用於至少接受過兩種全身治療的三陰性乳癌。
+    indication: 首次核准用於至少接受過兩種全身治療（其中一種在轉移後）、無法切除的局部晚期或轉移性三陰性乳癌。2025 年 4 月增加荷爾蒙受體陽性、HER2 陰性乳癌，限用過荷爾蒙治療、轉移後又接受過至少兩種其他全身治療的病人。
     src: cn-pr
   - market: TW
     status: approved
@@ -87,8 +87,8 @@ sideEffects:
   serious: 美國仿單有加框警語：嚴重的嗜中性球減少，可能危及生命；以及嚴重腹瀉。也有敗血症和肺炎致死的案例。
   src: label
 reimbursement:
-  taiwan: 有條件給付。藥品給付規定（收錄到 2026 年 1 月）列出兩種情況：至少接受過兩次全身治療的三陰性乳癌，以及用過 CDK4/6 抑制劑和至少兩線化療、有內臟轉移的荷爾蒙受體陽性、HER2 陰性乳癌。兩者另有條件，用藥前要先通過審查。用於三陰性乳癌時，和 trastuzumab deruxtecan 只能擇一。之後的異動以健保署公告為準。
-  src: nhi-rules
+  taiwan: 有條件給付。藥品給付規定（健保署 2026-11-23 版）列出兩種情況，都限無法切除的局部晚期或轉移性病人：至少接受過兩次全身治療無效的三陰性乳癌，以及用過 CDK4/6 抑制劑但不超過 12 個月、轉移後用過至少兩線化療、有內臟轉移的荷爾蒙受體陽性、HER2 陰性乳癌。兩者另有條件，用藥前要先通過審查。用於三陰性乳癌時，和 trastuzumab deruxtecan 只能擇一。之後的異動以健保署公告為準。
+  src: [nhi-2026, nhi-rules]
 chainNotes:
   - 第一次向 FDA 申請沒有過關，2019 年 1 月收到完整回覆函，補件後在 2020 年 4 月才加速核准。當時的公司 Immunomedics 同年被吉立亞併購。
   - 這個抗體用小鼠骨髓瘤細胞生產，和多數抗體藥用的中國倉鼠卵巢細胞不同。藥物和連接子則用化學合成。
@@ -125,6 +125,7 @@ sources:
     type: regulator
     lang: en
     accessed: '2026-12-25'
+    note: 晚期第一線治療的核准日期，見 EMA 的核准後程序紀錄：https://www.ema.europa.eu/en/documents/procedural-steps-after/trodelvy-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf。和 pembrolizumab 併用的適應症原文見 EMA 產品資訊：https://www.ema.europa.eu/en/documents/product-information/trodelvy-epar-product-information_en.pdf
   - key: pmda
     title: List of Approved Drugs（2004 年 4 月至 2026 年 6 月）
     publisher: 日本醫藥品醫療機器綜合機構（PMDA）
@@ -132,6 +133,7 @@ sources:
     type: regulator
     lang: en
     accessed: '2026-12-25'
+    note: 2026-12-18 的核准見 PMDA 2026 年度日文清單：https://www.pmda.go.jp/files/000283984.pdf
   - key: cn-pr
     title: Everest Medicines Announces Approval of Trodelvy in China for Second-Line Metastatic Triple-Negative Breast Cancer
     publisher: 雲頂新耀（Everest Medicines，BioSpace 轉載）
@@ -140,7 +142,7 @@ sources:
     lang: en
     published: '2022-06-09'
     accessed: '2026-12-25'
-    note: 吉立亞在 2022 年 8 月宣布買回雲頂新耀手上的大中華區等亞洲權利：https://www.gilead.com/news/news-details/2022/gilead-to-acquire-remaining-worldwide-rights-of-trodelvy
+    note: 2025 年 4 月增加的用途，見中國國家醫保局公示的 2025 年申報資料：https://www.nhsa.gov.cn/attach/Ypsn2025/YPSW202500244/YPSW202500244.pdf。吉立亞在 2022 年 8 月宣布買回雲頂新耀手上的大中華區等亞洲權利：https://www.gilead.com/news/news-details/2022/gilead-to-acquire-remaining-worldwide-rights-of-trodelvy
   - key: tfda
     title: 全部藥品許可證資料集（資料集 9122）
     publisher: 衛生福利部食品藥物管理署
@@ -165,6 +167,15 @@ sources:
     published: '2026-08-24'
     accessed: '2026-12-25'
     note: 健保署 2026-11-23 版的同一條文沒有再修訂，見成大醫院血液科網站逐字轉載：https://nhi.hematology.tw/d/9.106
+  - key: nhi-2026
+    title: 藥品給付規定 9.106 Sacituzumab govitecan（健保署 2026-11-23 版）
+    publisher: 健保署條文，成大醫院血液科網站逐字轉載
+    url: https://nhi.hematology.tw/d/9.106
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

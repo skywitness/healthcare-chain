@@ -43,19 +43,19 @@ approvals:
 - market: EU
   status: approved
   date: '2000-02-02'
-  indication: 用於類風濕性關節炎、兒童慢性關節炎、乾癬性關節炎、中軸性脊椎關節炎和乾癬。
+  indication: 用於類風濕性關節炎、兒童慢性關節炎、乾癬性關節炎、中軸性脊椎關節炎（含僵直性脊椎炎）和中重度乾癬，乾癬可用於 6 歲以上。多數用途限傳統治療效果不夠或無法耐受的病人。
   src: ema-list
 - market: JP
   status: approved
   date: '2005-01-19'
-  indication: 首次核准用於類風濕性關節炎，後來增加兒童慢性關節炎。
+  indication: 首次核准用於類風濕性關節炎，2009-07-07 增加多關節型的兒童慢性關節炎；都限現有治療效果不夠的病人。
   src: pmda-list
 - market: CN
   status: approved
-  date: 2010-02
-  dateNote: 媒體報導的日期是 2010-02-26；同類國產藥益賽普在 2005 年就核准
-  indication: 類風濕性關節炎等，媒體報導沒有列出完整用途
-  src: sina-cn
+  date: '2010-02-26'
+  dateNote: 輝瑞中文說明書上的核准日期；同類國產藥益賽普在 2005 年就核准
+  indication: 傳統藥物效果不夠的中重度類風濕性關節炎成人，以及常規治療無效的嚴重僵直性脊椎炎成人
+  src: pfizer-cn
 - market: TW
   status: approved
   date: '2002-04-30'
@@ -97,8 +97,8 @@ patent:
   text: 核准不等於開賣。Eticovo 在 2019 年取得美國核准，到 2026 年 11 月還沒有在美國上市。梯瓦那時宣布取得它的美國銷售權，生產仍由三星 Bioepis 負責。
   src: biopharm
 reimbursement:
-  taiwan: 有條件給付，用於類風濕性關節炎、兒童慢性關節炎、乾癬性關節炎、僵直性脊椎炎和乾癬，都要先通過事前審查。2026-12-01 起，健保放寬類風濕性關節炎、僵直性脊椎炎和乾癬的生物製劑規定；衛福部新聞稿沒有逐一列出適用的藥。2026 年 1 月，50 毫克針筒的健保價：原廠恩博 6,271 元，生物相似藥爾瑞易 4,254 元。
-  src: nhi
+  taiwan: 有條件給付，用於類風濕性關節炎、兒童慢性關節炎、乾癬性關節炎、僵直性脊椎炎和乾癬，都要先通過事前審查，一般也要先用過傳統治療仍無效。2026-12-01 起放寬規定，其中三項在 etanercept 裡只限生物相似藥爾瑞易，恩博不適用：高風險的中度類風濕性關節炎、僵直性脊椎炎較低的發炎指標門檻，以及乾癬的減量療程。2026 年 1 月，50 毫克針筒的健保價：原廠恩博 6,271 元，生物相似藥爾瑞易 4,254 元。
+  src: [nhi, nhi-rules]
 chainNotes:
 - 在台灣，生物相似藥不一定留得住。宜妥適在 2024 年 3 月、能奔在 2026 年 6 月先後自請註銷許可證，目前只剩爾瑞易和原廠恩博競爭。
 - 台灣的永昕做過類似的藥，成分叫 opinercept，商品名瑪力優。2018 年取得許可證，用於類風濕性關節炎，2023 年自請註銷。
@@ -132,6 +132,7 @@ sources:
   type: regulator
   lang: en
   accessed: '2026-12-25'
+  note: 適應症全文見 Enbrel 產品資訊：https://www.ema.europa.eu/en/documents/product-information/enbrel-epar-product-information_en.pdf
 - key: pmda-list
   title: List of Approved Drugs, April 2004 to June 2026
   publisher: 日本醫藥品醫療機器綜合機構（PMDA）
@@ -139,14 +140,15 @@ sources:
   type: regulator
   lang: en
   accessed: '2026-12-25'
-- key: sina-cn
-  title: 时隔四年，70亿美元大品种又迎来一位国内竞争者
-  publisher: 新浪醫藥新聞（中國醫藥創新促進會轉載）
-  url: https://www.phirda.com/artilce_20020.html
-  type: news
+- key: pfizer-cn
+  title: 注射用依那西普（恩利）说明书
+  publisher: 輝瑞（Pfizer）
+  url: https://labeling.pfizer.com/ShowLabeling.aspx?id=14392
+  type: company-site
   lang: zh-CN
-  published: '2019-05-22'
+  published: '2019-09-02'
   accessed: '2026-12-25'
+  note: 注射液劑型的說明書（2025 年版）適應症相同：https://labeling.pfizer.com/ShowLabeling.aspx?id=14494 。益賽普 2005 年核准見新浪醫藥新聞：https://www.phirda.com/artilce_20020.html
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -190,6 +192,15 @@ sources:
   published: '2026-08-24'
   accessed: '2026-12-25'
   note: 附件二與附件六是 2026 年 1 月的公告內容。2026-12-01 起放寬自體免疫疾病生物製劑的內容，見衛福部 2026-11-30 新聞稿 https://www.mohw.gov.tw/cp-16-88633-1.html
+- key: nhi-rules
+  title: 藥品給付規定 8.2.4.2 類風濕性關節炎（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/8.2.4.2
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用逐字轉載的條文。僵直性脊椎炎見 https://nhi.hematology.tw/d/8.2.4.3 ，乾癬見 https://nhi.hematology.tw/d/8.2.4.6.1
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

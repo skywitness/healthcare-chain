@@ -26,19 +26,19 @@ approvals:
 - market: EU
   status: approved
   date: '2007-06-14'
-  indication: 多發性骨髓瘤、帶有 5q 缺失的骨髓增生不良症候群，以及部分淋巴瘤。
+  indication: 限成人。多發性骨髓瘤：移植後的維持治療、不適合移植者的第一線治療，以及治療過至少一次的病人。另外用於需要輸血、帶有 5q 缺失的較低風險骨髓增生不良症候群，復發或難治的被套細胞淋巴瘤，以及治療過的濾泡性淋巴瘤。
   src: ema
 - market: JP
   status: approved
   date: '2010-06-25'
-  indication: 首次核准用於復發或難治的多發性骨髓瘤，之後增加骨髓增生不良症候群與部分淋巴瘤等用途。
+  indication: 首次核准用於復發或難治的多發性骨髓瘤，2015 年改為多發性骨髓瘤，不再限復發或難治。2010 年增加帶有 5q 缺失的骨髓增生不良症候群；復發或難治的成人 T 細胞白血病／淋巴瘤在 2017 年、濾泡性與邊緣區淋巴瘤在 2020 年增加。
   src: pmda
 - market: CN
   status: approved
-  date: 2013-06
-  dateNote: 依中國醫師 2017 年發表的論文
-  indication: 核准用於治療過至少一次的多發性骨髓瘤。
-  src: cn-paper
+  date: 2013-02
+  dateNote: 原開發公司 Celgene 在 2013 年 2 月公布核准，當時預計第二季末才開始供貨
+  indication: 首次核准用於治療過至少一次的多發性骨髓瘤成人。2018 年 2 月增加沒治療過、不適合移植的多發性骨髓瘤，2020 年 11 月增加治療過的濾泡性淋巴瘤（和 rituximab 併用）。
+  src: beigene-2023
 - market: TW
   status: approved
   date: '2010-06-15'
@@ -71,8 +71,10 @@ patent:
   text: 美國的學名藥在 2022 年 3 月上市，但依專利和解協議限制數量，到 2026 年才不再限量。必治妥施貴寶的 Revlimid 營收在 2025 年降到 29.51 億美元，年減 49%。
   src: ajmc
 reimbursement:
-  taiwan: 有條件給付，要事前審查。不適合幹細胞移植的多發性骨髓瘤可用於第一線，先前治療失敗的病人也可以申請，這兩種都要和類固醇併用，終生可用的療程數有上限。另外也有條件給付部分瀰漫性大型 B 細胞淋巴瘤（2025 年 10 月起）與濾泡性淋巴瘤（2026 年 5 月起）。
-  src: nhi-rule
+  taiwan: 有條件給付，要事前審查。不適合幹細胞移植的多發性骨髓瘤可用於第一線，先前治療失敗的病人也可以申請，這兩種都要和類固醇併用，終生可用的療程數有上限。另外也有條件給付一線治療後復發、不適合移植的瀰漫性大型 B 細胞淋巴瘤（2025 年 10 月起，和 tafasitamab 併用），以及復發或難治的濾泡性淋巴瘤（2026 年 5 月起，和 rituximab 併用）。淋巴瘤的兩項都限部分廠牌。健保署 2026-11-23 版的規定沒有列出骨髓增生不良症候群。
+  src:
+  - nhi-rule
+  - nhi-943
 chainNotes:
 - 在美國，它只能透過特別的管制計畫取得，處方、藥局和病人都要遵守避孕與驗孕的規定。2026 年 11 月 FDA 要求藥廠簡化這套計畫，例如治療期間有些驗孕可以在家做；新版核准前，舊規定照常適用。
 - 台灣有 27 張製劑許可證和 1 張原料藥許可證。除了原廠，還有台灣東洋、美時，以及瑞迪博士、Hetero 與 Mylan 在印度生產的學名藥。美時和台灣東洋的產品在台灣生產。
@@ -113,15 +115,15 @@ sources:
   type: regulator
   lang: en
   accessed: '2026-12-25'
-- key: cn-paper
-  title: 来那度胺治疗复发难治性多发性骨髓瘤57例临床观察
-  publisher: 中華血液學雜誌
-  url: https://doi.org/10.3760/cma.j.issn.0253-2727.2017.06.005
-  type: paper
-  lang: zh-CN
-  published: '2017'
+- key: beigene-2023
+  title: BeiGene, Ltd. 2023 Annual Report（Form 10-K，REVLIMID 一節）
+  publisher: 百濟神州（香港交易所披露易）
+  url: https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0226/2024022600741.pdf
+  type: annual-report
+  lang: en
+  published: '2024-02-26'
   accessed: '2026-12-25'
-  note: 以 Europe PMC 開放全文（PMC7342977）讀取
+  note: 首次核准的月份見 Celgene 2013 年 2 月新聞稿（Business Wire 中文站刊登）https://www.businesswirechina.com/en/news/17556.html
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -148,6 +150,14 @@ sources:
   published: 2026-03
   accessed: '2026-12-25'
   note: 濾泡性淋巴瘤的規定見 115 年 5 月 1 日生效的修訂對照表：https://www.rootlaw.com.tw/Attach/S-Doc/01611504080012-002.pdf
+- key: nhi-943
+  title: 藥品給付規定 9.43 Lenalidomide（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/9.43
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

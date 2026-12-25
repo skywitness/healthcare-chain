@@ -27,7 +27,7 @@ approvals:
 - market: EU
   status: approved
   date: '2013-06-21'
-  indication: 轉移性與高風險的攝護腺癌，包括還沒轉移、但治療後 PSA 指數快速上升的病人。
+  indication: 去勢抗性攝護腺癌：高風險但還沒轉移，或已轉移、沒有或只有輕微症狀而還不需要化療，或用過 docetaxel 後惡化。對雄性素去除治療仍有反應的攝護腺癌：已轉移，和雄性素去除治療併用；或還沒轉移、但治療後 PSA 指數再度上升（生化復發），屬高風險而且不適合救援性放射治療的病人。
   src: ema
 - market: JP
   status: approved
@@ -36,10 +36,10 @@ approvals:
   src: pmda
 - market: CN
   status: approved
-  date: 2019-11
-  dateNote: 媒體引用米內網資料，只寫到月份
-  indication: 首次核准用於晚期的去勢抗性攝護腺癌。
-  src: cn-news
+  date: '2019-11-18'
+  dateNote: 中國說明書登載的核准日
+  indication: 雄性素去除治療失敗後沒有或只有輕微症狀、還沒做過化療的轉移性去勢抗性攝護腺癌，轉移風險高的非轉移性去勢抗性攝護腺癌，以及轉移性激素敏感性攝護腺癌。依據 2024 年 8 月版說明書。
+  src: cn-label
 - market: TW
   status: approved
   date: '2015-12-07'
@@ -78,8 +78,8 @@ sideEffects:
   serious: 癲癇（約 0.6%）、少見的腦部病變（PRES）、嚴重過敏、缺血性心臟病、跌倒與骨折，以及吞嚥困難或噎到。
   src: label
 reimbursement:
-  taiwan: 有條件給付。健保把它和 abiraterone、apalutamide、darolutamide 列為同類的新型荷爾蒙藥品，每位病人終生只給付其中一種，除非出現嚴重不耐受。
-  src: nhi-rule
+  taiwan: 有條件給付，要先通過審查。健保署 2026-11-23 版規定列出四種病人：高風險、還沒轉移的去勢抗性攝護腺癌；高風險、已轉移但對去勢仍敏感的攝護腺癌；已轉移的去勢抗性攝護腺癌，沒有或只有輕微症狀而且沒做過化療；以及已轉移的去勢抗性攝護腺癌，用過 docetaxel 化療仍無效。還沒轉移的生化復發沒有列入。健保把它和 abiraterone、apalutamide、darolutamide 列為同類的新型荷爾蒙藥品，每位病人終生只給付其中一種，除非出現嚴重不耐受。
+  src: [nhi-2026, nhi-rule]
 chainNotes:
 - 台灣已有四家藥廠的學名藥拿到許可證：美時（2020 年）、健喬信元（2023 年）、瑞迪博士（2025 年）和生達（2025 年 12 月）。其中美時與生達在台灣生產。
 - 美國聯邦醫療保險談出的價格從 2027 年 1 月 1 日生效：30 天份 7,004 美元，比 2024 年牌價 13,480 美元低 48%。
@@ -120,13 +120,13 @@ sources:
   type: regulator
   lang: en
   accessed: '2026-12-25'
-- key: cn-news
-  title: 44亿大品种首仿，重磅上市
-  publisher: 健康界
-  url: https://www.cn-healthcare.com/articlewm/20210901/content-1259397.html
-  type: news
+- key: cn-label
+  title: 恩扎卢胺软胶囊说明书（2024 年 8 月 1 日修改版）
+  publisher: 安斯泰來（Astellas）
+  url: https://www.astellas.com/content/dam/astellas-com/global/en/documents/2024.08.01_enzalutamide-cap_chn-prescriber_china.pdf
+  type: company-site
   lang: zh-CN
-  published: '2021-09-02'
+  published: '2024-08-01'
   accessed: '2026-12-25'
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
@@ -144,6 +144,15 @@ sources:
   lang: zh-TW
   published: 2026-03
   accessed: '2026-12-25'
+- key: nhi-2026
+  title: 藥品給付規定 9.54 Enzalutamide（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/9.54
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

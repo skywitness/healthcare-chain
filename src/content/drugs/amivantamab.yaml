@@ -26,7 +26,7 @@ approvals:
   - market: EU
     status: approved
     date: '2021-12-09'
-    indication: 首次取得有條件許可，2024-06-27 轉為一般許可。目前用於帶有 EGFR exon 20 插入突變，或 exon 19 缺失與 L858R 突變的晚期非小細胞肺癌。
+    indication: 首次取得有條件許可，2024-06-27 轉為一般許可。目前用於兩類晚期非小細胞肺癌。EGFR exon 20 插入突變：第一線和化療併用，或含鉑化療無效後單獨使用。exon 19 缺失或 L858R 突變：第一線和 lazertinib 併用，或 EGFR 標靶藥無效後和化療併用。
     src: ema
   - market: JP
     status: approved
@@ -37,7 +37,7 @@ approvals:
     status: approved
     date: 2025-02
     dateNote: 嬌生於 2025-02-11 公告
-    indication: 首次核准和 carboplatin、pemetrexed 併用，做為 EGFR exon 20 插入突變晚期非小細胞肺癌的第一線治療。
+    indication: 首次核准和 carboplatin、pemetrexed 併用，做為 EGFR exon 20 插入突變晚期非小細胞肺癌的第一線治療。到 2025 年 8 月又增加兩項 exon 19 缺失或 L858R 突變的用途：EGFR 標靶藥治療期間或之後惡化的非鱗狀肺癌，以及和 lazertinib 併用的第一線治療。
     src: cn-news
   - market: TW
     status: approved
@@ -77,8 +77,8 @@ sideEffects:
   serious: 嚴重的輸注反應、間質性肺病或肺炎、靜脈血栓與肺栓塞、嚴重皮膚反應和眼睛發炎，都曾有危及生命或死亡的案例。可能傷害胎兒。
   src: label
 reimbursement:
-  taiwan: 有條件給付，2025 年 10 月起。藥品給付規定（收錄到 2026 年 1 月）只列出一種情況：和 carboplatin、pemetrexed 併用，做為 EGFR exon 20 插入突變晚期非小細胞肺癌的第一線治療，用藥前要先通過審查。和 lazertinib 併用沒有列在裡面。之後的異動以健保署公告為準。
-  src: nhi-rules
+  taiwan: 有條件給付，2025 年 10 月起。健保署 2026-11-23 版的藥品給付規定只列出一種情況：和 carboplatin、pemetrexed 併用，做為 EGFR exon 20 插入突變晚期非小細胞肺癌的第一線治療，用藥前要先通過審查。和 lazertinib 併用沒有列在裡面。之後的異動以健保署公告為準。
+  src: [nhi-2026, nhi-rules]
 chainNotes:
   - 先用沒有對照組的試驗取得少見突變的核准，再做大型三期試驗，擴大到較常見的突變。同一個藥的用途是一步一步加上去的。
   - 大藥廠的產能不全靠自己。台灣許可證登載的原料藥製造廠，除了嬌生在愛爾蘭的工廠，還有 Biogen、富士軟片 Diosynth（丹麥），皮下注射劑則有三星生物。
@@ -130,6 +130,7 @@ sources:
     lang: zh-CN
     published: '2025-02-11'
     accessed: '2026-12-25'
+    note: 之後增加的兩項用途，見新華網 2025-08-08 刊登的嬌生公告：https://www.news.cn/digital/20250808/8f894467f09f4edeb463dda1c01876e1/c.html
   - key: tfda
     title: 全部藥品許可證資料集（資料集 9122）
     publisher: 衛生福利部食品藥物管理署
@@ -171,7 +172,15 @@ sources:
     lang: zh-TW
     published: '2026-08-24'
     accessed: '2026-12-25'
-    note: 健保署 2026-11-23 版的同一條文沒有再修訂，見成大醫院血液科網站逐字轉載：https://nhi.hematology.tw/d/9.126
+  - key: nhi-2026
+    title: 藥品給付規定 9.126 Amivantamab（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.126
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，內容和 2026 年 1 月公告的附件六相同
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

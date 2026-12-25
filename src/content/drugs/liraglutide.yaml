@@ -8,7 +8,7 @@ brands:
   nameZh: 善纖達
   note: 用於體重控制
 - name: Xultophy
-  note: 和基礎胰島素 insulin degludec 做成的複方；台灣沒有許可證
+  note: 和基礎胰島素 insulin degludec 做成的複方；台灣的許可證（諾胰福）已在 2023 年 12 月註銷
 modality: peptide
 target: GLP-1 受體
 tagline: 較早上市的 GLP-1 胜肽藥，原廠決定在 2026 年底前停止在歐盟銷售糖尿病用的 Victoza
@@ -38,19 +38,19 @@ approvals:
 - market: EU
   status: approved
   date: '2009-06-30'
-  indication: 首次核准為第二型糖尿病（Victoza）；體重控制用的 Saxenda 在 2015-03-23 取得許可。諾和諾德已決定在 2026 年底前停止在歐盟銷售 Victoza。
+  indication: 首次核准為第二型糖尿病（Victoza），現在用於 10 歲以上、血糖控制不好的病人。體重控制用的 Saxenda 在 2015-03-23 取得許可，對象是肥胖，或過重且有相關共病的成人，也包括部分 6 歲以上的肥胖兒童與青少年。諾和諾德已決定在 2026 年底前停止在歐盟銷售 Victoza。
   src: ema-list
 - market: JP
   status: approved
   date: '2010-01-20'
-  indication: 第二型糖尿病（Victoza）。PMDA 到 2026 年 6 月的清單沒有 Saxenda。
+  indication: 第二型糖尿病（Victoza）。PMDA 的核准清單（查到 2026 年 12 月）沒有 Saxenda。
   src: pmda-list
 - market: CN
   status: approved
-  date: '2011'
-  dateNote: 媒體報導只寫到年份
-  indication: 第二型糖尿病；體重控制的用途沒有在中國核准。
-  src: jiemian
+  date: '2011-03-15'
+  dateNote: 諾和諾德公布 Victoza 核准的日期
+  indication: 第二型糖尿病（Victoza）。體重控制用途由中美華東的同成分產品「利魯平」在 2023 年 7 月公告取得核准，對象是肥胖，或過重且有相關共病的成人；到 2026 年 11 月，諾和諾德自己的產品還沒有在中國取得這項用途。
+  src: huadong-2023
 - market: TW
   status: approved
   date: '2011-03-03'
@@ -84,10 +84,15 @@ patent:
   text: 美國第一個 liraglutide 學名藥在 2024-12-23 核准，到 2026 年 12 月共有 12 筆學名藥申請獲准。
   src: fda-generics
 reimbursement:
-  taiwan: 2026 年 1 月的健保品項表有糖尿病用的胰妥善，沒有體重控制用的善纖達。
-  src: nhi
+  taiwan: 糖尿病用的胰妥善有條件給付，限第二型糖尿病，而且用過其他降血糖藥仍控制不好；發生過重大心血管事件的人條件較寬。2026 年 1 月的健保品項表沒有體重控制用的善纖達。
+  src:
+  - nhi
+  - nhi-glp1
 chainNotes:
-- 歐洲藥品管理局公告，諾和諾德會在 2026 年底前停止在歐盟銷售 Victoza，原因是商業考量，不是安全或品質問題。中國媒體報導，公司說明這是全球計畫，中國市場會依庫存逐步停供；本站沒有找到諾和諾德自己公開的全球公告。
+- text: 歐洲藥品管理局公告，諾和諾德會在 2026 年底前停止在歐盟銷售 Victoza，原因是商業考量，不是安全或品質問題。中國媒體報導，公司說明這是全球計畫，中國市場會依庫存逐步停供；本站沒有找到諾和諾德自己公開的全球公告。
+  src:
+  - ema-list
+  - jiemian
 - 原廠用酵母菌做出胜肽骨架，再接上脂肪酸。學名藥也需要合格的胜肽原料藥，台灣神隆就在 2026-01-20 拿到台灣的 liraglutide 原料藥許可證。
 - 同一個成分用在糖尿病與體重控制，商品名、許可證和健保給付都分開。看新聞時要先分清楚是哪一個產品。
 glossary:
@@ -133,6 +138,7 @@ sources:
   type: regulator
   lang: en
   accessed: '2026-12-25'
+  note: 2026 年 4 月到 12 月見 PMDA 日文清單 https://www.pmda.go.jp/files/000283984.pdf
 - key: jiemian
   title: 【独家】诺和诺德年底起逐步撤市利拉鲁肽
   publisher: 界面新聞
@@ -177,6 +183,23 @@ sources:
   published: '2015'
   accessed: '2026-12-25'
   note: 讀取的是 PubMed 摘要（經 NCBI E-utilities）
+- key: huadong-2023
+  title: 关于全资子公司获得药品注册证书的公告（公告编号 2023-047）
+  publisher: 華東醫藥（深圳證券交易所公告）
+  url: https://disc.static.szse.cn/disc/disk03/finalpage/2023-07-05/64ee06e7-54d3-4179-b6c0-f4c92d463e57.PDF
+  type: filing
+  lang: zh-CN
+  published: '2023-07-05'
+  accessed: '2026-12-25'
+  note: Victoza 在中國的核准見諾和諾德 2011-03-15 公司公告 https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=2776；原廠產品沒有體重控制用途，見界面新聞 2026-11-26 報導 https://m.jiemian.com/article/15377065.html
+- key: nhi-glp1
+  title: 藥品給付規定 5.1.3.2 Liraglutide 等 GLP-1 受體促效劑（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/5.1.3.2
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

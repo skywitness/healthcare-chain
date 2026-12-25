@@ -31,18 +31,18 @@ approvals:
 - market: EU
   status: approved
   date: '2017-11-10'
-  indication: 首次核准用於斑塊性乾癬，目前還包括乾癬性關節炎、潰瘍性結腸炎和克隆氏症。
+  indication: 首次核准用於成人中重度斑塊性乾癬，後來擴大到 6 歲以上，都限適合全身性治療的人。目前還包括成人的乾癬性關節炎，以及中重度潰瘍性結腸炎和克隆氏症，這三種都限先前治療效果不夠或無法耐受的病人。
   src: ema-list
 - market: JP
   status: approved
   date: '2018-03-23'
-  indication: 首次核准用於斑塊性乾癬、乾癬性關節炎、膿皰性乾癬和乾癬性紅皮症。2018 年 11 月增加掌蹠膿皰症，2025 年增加潰瘍性結腸炎和克隆氏症。
+  indication: 首次核准用於斑塊性乾癬、乾癬性關節炎、膿皰性乾癬和乾癬性紅皮症。2018-11-21 增加掌蹠膿皰症，2025-03-27 增加中重度潰瘍性結腸炎，2025-06-24 增加中重度克隆氏症。全部都限現有治療效果不夠的病人。
   src: pmda-list
 - market: CN
   status: approved
   date: 2019-12
   dateNote: 西安楊森於 2019-12-30 公告
-  indication: 首次核准用於適合全身性治療的中重度斑塊性乾癬成人。
+  indication: 首次核准用於適合全身性治療的中重度斑塊性乾癬成人。2025-02-20 增加中重度克隆氏症，2025-04-30 增加中重度潰瘍性結腸炎，都限傳統治療或生物製劑效果不夠、失效或無法耐受的成人。
   src: janssen-cn
 - market: TW
   status: approved
@@ -86,8 +86,8 @@ patent:
   text: 嬌生 2026 年第三季財報把 Tremfya 列為藥品部門成長的主要來源之一；同一季，Stelara 讓部門成長率少了約 6.9 個百分點。一個藥受到生物相似藥競爭時，同一條路線的下一代藥可以接手。
   src: jnj-q3
 reimbursement:
-  taiwan: 有條件給付，用於乾癬與乾癬性關節炎，都要先通過事前審查；其中周邊關節炎要先用過其他生物製劑或標靶藥。2026 年 1 月的給付規定，克隆氏症和潰瘍性結腸炎的部分還沒有列入它。2026-12-01 起，乾癬新增 2 年的生物製劑減量療程；衛福部新聞稿沒有逐一列出適用的藥。
-  src: nhi
+  taiwan: 有條件給付，用於乾癬、乾癬性關節炎和掌蹠膿皰症，都要先通過事前審查；其中周邊關節炎要先用過其他生物製劑或標靶藥。到 2026-11-23 的給付規定為止，克隆氏症和潰瘍性結腸炎的條文都沒有列入它。2026-12-01 起新增的乾癬減量療程只限爾瑞易和友福邁這兩種生物相似藥，它不適用。
+  src: [nhi, nhi-rules]
 chainNotes:
 - 台灣許可證上的原料藥製造廠有兩家：嬌生在愛爾蘭的工廠，以及美國的百健。百健自己也賣神經科藥物，同時替別家公司生產抗體。
 - 它直接和 adalimumab、secukinumab 比過。這類試驗能回答「和現有的藥比怎樣」，只和安慰劑比的試驗回答不了。
@@ -121,6 +121,7 @@ sources:
   type: regulator
   lang: en
   accessed: '2026-12-25'
+  note: 適應症全文見 Tremfya 產品資訊：https://www.ema.europa.eu/en/documents/product-information/tremfya-epar-product-information_en.pdf
 - key: pmda-list
   title: List of Approved Drugs, April 2004 to June 2026
   publisher: 日本醫藥品醫療機器綜合機構（PMDA）
@@ -136,6 +137,7 @@ sources:
   lang: zh-CN
   published: '2019-12-30'
   accessed: '2026-12-25'
+  note: 克隆氏症與潰瘍性結腸炎的核准日期，見中國醫保局 2025 年申報資料：https://www.nhsa.gov.cn/attach/Ypsn2025/YPSN202500132/YPSN202500132.pdf
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -183,6 +185,15 @@ sources:
   published: '2026-08-24'
   accessed: '2026-12-25'
   note: 附件二與附件六是 2026 年 1 月的公告內容。2026-12-01 起放寬自體免疫疾病生物製劑的內容，見衛福部 2026-11-30 新聞稿 https://www.mohw.gov.tw/cp-16-88633-1.html
+- key: nhi-rules
+  title: 藥品給付規定 8.2.4.11 掌蹠膿皰症（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/8.2.4.11
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用逐字轉載的條文。乾癬見 https://nhi.hematology.tw/d/8.2.4.6.1 ，乾癬性關節炎見 https://nhi.hematology.tw/d/8.2.4.4 ，克隆氏症見 https://nhi.hematology.tw/d/8.2.4.7.1 ，潰瘍性結腸炎見 https://nhi.hematology.tw/d/8.2.4.9.1
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

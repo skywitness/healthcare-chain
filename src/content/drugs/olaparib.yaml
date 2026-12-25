@@ -32,19 +32,19 @@ approvals:
 - market: EU
   status: approved
   date: '2014-12-16'
-  indication: 卵巢癌、乳癌、胰臟癌、攝護腺癌與子宮內膜癌的特定用途。
+  indication: 卵巢癌、乳癌、胰臟癌與攝護腺癌的特定用途，多數要有 BRCA 突變或 HRD 陽性。子宮內膜癌限錯配修復功能正常的人，和 durvalumab 併用作為維持治療。
   src: ema
 - market: JP
   status: approved
   date: '2018-01-19'
-  indication: 首次核准用於復發卵巢癌的維持治療，之後擴大到乳癌、攝護腺癌、胰臟癌與子宮內膜癌。
+  indication: 首次核准用於對含鉑化療有反應的復發卵巢癌，作為維持治療。之後增加 BRCA 突變或 HRD 陽性卵巢癌的第一線維持治療，帶有 BRCA 突變的乳癌、攝護腺癌與胰臟癌，以及錯配修復功能正常的子宮內膜癌。
   src: pmda
 - market: CN
   status: approved
   date: 2018-08
-  dateNote: BioCentury 於 2018-08-23 報導
-  indication: 首次核准用於對含鉑化療有反應的復發卵巢癌，作為維持治療。
-  src: biocentury
+  dateNote: 申報資料只寫到月份；目前用途依 2026 年 6 月申報資料列出的說明書適應症
+  indication: 首次核准用於對含鉑化療有反應的復發卵巢癌，作為維持治療。目前還用於 BRCA 突變或 HRD 陽性卵巢癌的第一線維持治療、帶有 BRCA 突變且 HER2 陰性的高風險早期乳癌手術後治療，以及和 abiraterone 併用，治療帶有 BRCA 突變的轉移性去勢抗性攝護腺癌（2025-07-29 核准）。2021 年 6 月曾附條件核准在新型荷爾蒙藥失敗後單獨使用，現行說明書已經沒有這一項。
+  src: nhsa-ola
 - market: TW
   status: approved
   date: '2018-06-05'
@@ -74,8 +74,10 @@ sideEffects:
   serious: 骨髓增生不良症候群或急性骨髓性白血病（約 1.2%，多數致命）、肺炎、靜脈血栓和肝毒性。
   src: label
 reimbursement:
-  taiwan: 有條件給付。2025 年 6 月起擴大到 HRD 陽性的晚期卵巢癌維持治療（和 bevacizumab 併用）、帶有 BRCA 突變的高風險早期乳癌手術後治療，以及帶有 BRCA 突變的轉移性攝護腺癌第一線治療（和 abiraterone 併用）。
-  src: mohw-2025
+  taiwan: 有條件給付，要先驗出規定的基因變化，並通過審查。用途包括：晚期卵巢癌第一線含鉑化療有反應後的維持治療，BRCA 突變可單獨用，HRD 陽性則和 bevacizumab 併用；化療後、帶有 BRCA 突變的轉移性三陰性乳癌；帶有 BRCA 突變、HER2 陰性的高風險早期乳癌手術後治療；帶有 BRCA 突變的轉移性去勢抗性攝護腺癌，在新型荷爾蒙藥後惡化時單獨用，或在還沒化療時和 abiraterone 併用。其中兩項併用和早期乳癌是 2025 年 6 月起增加的。
+  src:
+  - nhi-rule
+  - mohw-2025
 chainNotes:
 - 藥和檢測綁在一起賣。美國仿單的每一項用途都要求用核准的伴隨式檢測挑選病人，檢測公司因此跟著有生意。
 - 同一種弱點可以跨癌別使用：從卵巢癌開始，再到乳癌、胰臟癌和攝護腺癌。每多一個癌別，都要另外做試驗、另外送審。
@@ -115,14 +117,6 @@ sources:
   type: regulator
   lang: en
   accessed: '2026-12-25'
-- key: biocentury
-  title: China approves Lynparza in ovarian cancer
-  publisher: BioCentury
-  url: https://www.biocentury.com/article/297563/china-approves-lynparza-in-ovarian-cancer
-  type: news
-  lang: en
-  published: '2018-08-23'
-  accessed: '2026-12-25'
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -148,6 +142,24 @@ sources:
   lang: zh-TW
   published: '2025-05-19'
   accessed: '2026-12-25'
+- key: nhsa-ola
+  title: 2026年国家医保药品目录调整申报材料（公示版）：奥拉帕利片
+  publisher: 中國國家醫療保障局（阿斯特捷利康申報）
+  url: https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600120/YPSN202600120.pdf
+  type: government
+  lang: zh-CN
+  published: 2026-06
+  accessed: '2026-12-25'
+  note: 列出說明書全部適應症、首次上市月份與攝護腺癌兩項用途的核准日。2025 年 7 月的申報資料還列有攝護腺癌單獨使用：https://www.nhsa.gov.cn/attach/Ypsn2025/YPSN202500180/YPSN202500180.pdf 。這項用途的附條件核准見默沙東 2021-06-24 新聞稿：https://www.merck.com/news/lynparza-olaparib-approved-in-china-for-the-treatment-of-certain-patients-with-brca-mutated-metastatic-castration-resistant-prostate-cancer/
+- key: nhi-rule
+  title: 藥品給付規定 9.85 PARP 抑制劑（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/9.85
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。2026 年 1 月版的官方條文見全國法規資料庫附件六：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060035
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

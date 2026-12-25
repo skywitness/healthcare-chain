@@ -24,19 +24,19 @@ approvals:
   - market: EU
     status: approved
     date: '2022-08-23'
-    indication: 首次取得有條件許可，2026-08-20 轉為一般許可。用於復發或難治型多發性骨髓瘤，可單獨使用，或和 daratumumab 併用。
+    indication: 首次取得有條件許可，2026-08-20 轉為一般許可。現在用於至少接受過一線治療的復發或難治型多發性骨髓瘤成人病人，可單獨使用，或和 daratumumab 併用。單獨使用原本限至少接受過三線治療，2026 年 10 月才放寬。
     src: ema
   - market: JP
     status: approved
     date: '2024-12-27'
-    indication: 用於復發或難治型多發性骨髓瘤，限標準治療無效或無法耐受時使用。
+    indication: 首次核准用於復發或難治型多發性骨髓瘤，限標準治療無效或無法耐受時使用。2026-06-19 核准和 talquetamab 併用，用於骨髓外也長出腫瘤的病人；2026-09-16 再核准和 daratumumab 併用，從這次起，核准清單上的適應症不再有原本的限制。2026-12-18 又核准一項用法變更，適應症沒有再改。
     src: pmda
   - market: CN
     status: approved
-    date: 2024-06
-    dateNote: 媒體於 2024-06-25 報導嬌生的公告
-    indication: 用於至少接受過三線治療的復發或難治型多發性骨髓瘤。
-    src: cn-news
+    date: '2024-06-18'
+    dateNote: 說明書上的核准日期
+    indication: 首次屬附條件核准，單獨用於至少接受過三線治療（包括蛋白酶體抑制劑、免疫調節劑和抗 CD38 抗體）的復發或難治型多發性骨髓瘤成人病人。2026 年 10 月公布擴大到至少接受過一線治療（包括抗 CD38 抗體和 lenalidomide）的病人。
+    src: cn-label
   - market: TW
     status: approved
     date: '2023-02-08'
@@ -75,7 +75,7 @@ sideEffects:
   serious: 美國仿單有加框警語：細胞激素釋放症候群和神經毒性，都可能致命。各試驗合計有 65% 的人出現細胞激素釋放症候群，多數屬於輕度。嚴重感染也曾造成死亡。美國規定只能透過風險管理計畫供藥。
   src: label
 reimbursement:
-  taiwan: 有條件給付，2025 年 5 月起。藥品給付規定（收錄到 2026 年 1 月）限用於至少接受過四線治療、最近一次治療後又惡化的復發或難治型多發性骨髓瘤，要先通過審查，每人終生有給付次數上限。它和同類藥 elranatamab 只能擇一。之後的異動以健保署公告為準。
+  taiwan: 有條件給付，2025 年 5 月起。藥品給付規定限用於至少接受過四線治療（包括蛋白酶體抑制劑、免疫調節劑和抗 CD38 抗體）、最近一次治療後又惡化的復發或難治型多發性骨髓瘤成人病人，要先通過審查，每人終生有給付次數上限。它和同類藥 elranatamab 只能擇一。之後的異動以健保署公告為準。
   src: nhi-rules
 chainNotes:
   - 同樣攻擊 BCMA，有兩條路：CAR-T 要替每位病人單獨製作細胞，雙特異性抗體可以像一般藥品先生產好、放在醫院。前者考驗製造，後者考驗長期用藥的感染管理。
@@ -114,6 +114,7 @@ sources:
     type: regulator
     lang: en
     accessed: '2026-12-25'
+    note: 現行適應症以產品資訊 4.1 節為準：https://www.ema.europa.eu/en/documents/product-information/tecvayli-epar-product-information_en.pdf ；網頁上的摘要還是放寬前的舊條件。
   - key: pmda
     title: List of Approved Drugs（2004 年 4 月至 2026 年 6 月）
     publisher: 日本醫藥品醫療機器綜合機構（PMDA）
@@ -121,14 +122,16 @@ sources:
     type: regulator
     lang: en
     accessed: '2026-12-25'
-  - key: cn-news
-    title: J&J's Tecvayli Earns NMPA Approval for Relapsed or Refractory Multiple Myeloma
-    publisher: Fineline Cube
-    url: https://flcube.com/?p=2846
-    type: news
-    lang: en
-    published: '2024-06-25'
+    note: 2026 年 9 月和 12 月的核准見日文清單 https://www.pmda.go.jp/files/000283984.pdf ，併用說明見嬌生日本 2026-06-19 新聞稿 https://kyodonewsprwire.jp/release/202606191137 與 2026-09-16 新聞稿 https://kyodonewsprwire.jp/release/202609166026
+  - key: cn-label
+    title: 特立妥单抗注射液说明书（核准日期 2024 年 6 月 18 日）
+    publisher: 西安楊森（嬌生在中國的公司）
+    url: https://www.xian-janssen.com.cn/sites/default/files/PDF/%E7%89%B9%E7%AB%8B%E5%A6%A5%E5%8D%95%E6%8A%97%E6%B3%A8%E5%B0%84%E6%B6%B2_0.pdf
+    type: company-site
+    lang: zh-CN
+    published: '2024-06-18'
     accessed: '2026-12-25'
+    note: 2026 年擴大用途見嬌生中國 2026-10-22 新聞稿：https://www.prnasia.com/story/552795-1.shtml
   - key: tfda
     title: 全部藥品許可證資料集（資料集 9122）
     publisher: 衛生福利部食品藥物管理署

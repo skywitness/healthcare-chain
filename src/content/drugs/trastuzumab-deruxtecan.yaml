@@ -26,18 +26,19 @@ approvals:
 - market: EU
   status: conditional
   date: '2021-01-18'
-  indication: 首次取得許可為 HER2 陽性轉移性乳癌，之後增加 HER2 低表現乳癌等用途。目前仍是有條件許可，公司要補交肺癌與其他實體腫瘤的試驗資料。
+  indication: 首次取得許可時，限接受過至少兩種抗 HER2 治療的 HER2 陽性轉移性乳癌。現在 HER2 陽性轉移性乳癌第一線（和 pertuzumab 併用）就能用；另外增加 HER2 低表現與超低表現乳癌、帶有 HER2 突變的肺癌、胃癌和其他 HER2 陽性實體腫瘤，這幾項都限先前治療過的人。目前仍是有條件許可，公司要補交肺癌與其他實體腫瘤的試驗資料。
   src: ema
 - market: JP
   status: approved
   date: '2020-03-25'
-  indication: 首次核准用於接受過化療、無法切除或復發的 HER2 陽性乳癌，限標準治療無效或無法耐受時使用。
+  dateNote: 當時屬於「有條件的早期核准」
+  indication: 首次核准用於接受過化療、無法切除或復發的 HER2 陽性乳癌，限標準治療無效或無法耐受時使用；經過 2022-11-24 和 2026-09-16 兩次放寬，現在 HER2 陽性乳癌不再要求先用過化療。之後增加 HER2 低表現與超低表現乳癌、化療後惡化的胃癌和帶有 HER2 突變的肺癌，以及標準治療無效或無法耐受的其他 HER2 陽性實體腫瘤。
   src: pmda
 - market: CN
   status: approved
   date: '2023-02'
   dateNote: 阿斯特捷利康於 2023-02-24 公告
-  indication: 首次核准用於接受過抗 HER2 治療、無法切除或轉移性的 HER2 陽性乳癌。
+  indication: 首次核准用於接受過抗 HER2 治療、無法切除或轉移性的 HER2 陽性乳癌。之後增加治療過的 HER2 低表現與超低表現乳癌、胃癌，以及帶有 HER2 突變的肺癌。2026 年再增加轉移性乳癌第一線（和 pertuzumab 併用）、部分 HER2 陽性早期乳癌手術前後的治療，以及治療過或沒有其他合適療法的 HER2 陽性（IHC 3+）實體腫瘤。胃癌第三線、肺癌、手術前治療和其他實體腫瘤，核准時都是附條件核准；手術前治療已在 2026 年 10 月公布轉為常規核准。
   src: az-cn
 - market: TW
   status: approved
@@ -68,8 +69,10 @@ sideEffects:
   serious: 美國仿單有加框警語：可能引起間質性肺病，曾有死亡案例；懷孕時使用可能傷害胎兒。也可能影響心臟功能。
   src: label
 reimbursement:
-  taiwan: 有條件給付。藥品給付規定（收錄到 2026 年 1 月）列出兩種情況：HER2 過度表現的轉移性乳癌二線治療，以及荷爾蒙受體陰性、HER2 弱陽性的晚期乳癌。兩者都另有條件，用藥前要先通過審查。之後的異動以健保署公告為準。
-  src: nhi-rules
+  taiwan: 有條件給付。到 2026-11-23 版的藥品給付規定，列出兩種情況：HER2 過度表現、已轉移到主要臟器的乳癌二線治療，以及荷爾蒙受體陰性、HER2 弱陽性、至少用過一種化療的晚期乳癌。兩者都另有條件，用藥前要先通過審查。之後的異動以健保署公告為準。
+  src:
+  - nhi-rules
+  - nhi-2026
 chainNotes:
 - 抗體用細胞生產，連接子和藥物用化學合成，最後再接在一起。一個產品要用到兩種完全不同的製程。台灣許可證登載的製造廠是瑞士的 Lonza，它是代工廠，也就是說這個產品有一部分靠委外生產。
 - 日本公司先開發，再和跨國藥廠共同開發、共同銷售，是授權合作的一種型態。
@@ -99,7 +102,8 @@ sources:
   url: https://www.ema.europa.eu/en/medicines/human/EPAR/enhertu
   type: regulator
   lang: en
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
+  note: 首次許可的適用對象見 CHMP 2020-12-10 意見摘要 https://www.ema.europa.eu/en/documents/smop-initial/chmp-summary-positive-opinion-enhertu_en.pdf ；第一線併用 pertuzumab 見現行產品資訊 https://www.ema.europa.eu/en/documents/product-information/enhertu-epar-product-information_en.pdf
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -114,7 +118,8 @@ sources:
   url: https://www.pmda.go.jp/files/000283995.pdf
   type: regulator
   lang: en
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
+  note: 2026 年 9 月的變更見 PMDA 日文版 2026 年度新藥核准清單：https://www.pmda.go.jp/files/000283984.pdf
 - key: az-cn
   title: Enhertu approved in China for patients with HER2-positive metastatic breast cancer treated with one or more prior anti-HER2-based regimens
   publisher: 阿斯特捷利康（AstraZeneca）
@@ -122,8 +127,8 @@ sources:
   type: press-release
   lang: en
   published: '2023-02-24'
-  accessed: '2026-12-24'
-  note: 這份新聞稿也說明兩家公司的合作範圍：2019 年 3 月起全球共同開發與銷售，日本除外；第一三共負責生產與供應。
+  accessed: '2026-12-25'
+  note: 這份新聞稿也說明兩家公司的合作範圍：2019 年 3 月起全球共同開發與銷售，日本除外；第一三共負責生產與供應。後來的適應症見中國國家醫保局 2026 年藥品目錄 https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html ，以及第一三共新聞稿：胃癌第三線附條件核准 https://www.daiichisankyo.com/files/news/pressrelease/pdf/202408/20240813_E.pdf ；肺癌附條件核准 https://www.daiichisankyo.com/files/news/pressrelease/pdf/202410/20241014_E.pdf ；手術前治療附條件核准 https://www.daiichisankyo.com/files/news/pressrelease/pdf/202603/20260327_E.pdf ；第一線乳癌 https://www.daiichisankyo.com/files/news/pressrelease/pdf/202608/20260812_E.pdf ；手術後治療，以及手術前治療轉為常規核准 https://www.daiichisankyo.com/files/news/pressrelease/pdf/202610/20261008_E1.pdf ；其他實體腫瘤附條件核准 https://www.daiichisankyo.com/files/news/pressrelease/pdf/202610/20261022_E1.pdf
 - key: nhi-rules
   title: 全民健康保險藥物給付項目及支付標準附件六：藥品給付規定（收錄 2026 年 1 月公告內容）
   publisher: 衛生福利部（全國法規資料庫）
@@ -132,8 +137,17 @@ sources:
   lang: zh-TW
   published: '2026-08-24'
   accessed: '2026-12-24'
-asOf: '2026-12-24'
-lastVerified: '2026-12-24'
+- key: nhi-2026
+  title: 藥品給付規定 9.115 Trastuzumab deruxtecan（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/9.115
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
 editorial:
   status: fact-checked
   author: writer-drugs

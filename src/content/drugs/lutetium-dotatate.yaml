@@ -35,8 +35,8 @@ approvals:
   src: pmda
 - market: CN
   status: not-approved
-  indication: 沒有找到 Lutathera 在中國大陸的核准紀錄。先通醫藥的同成分學名藥 XTR008 已送件，2026 年 10 月時還在審查，到 12 月沒有找到核准消息。
-  src: cn-news
+  indication: 到 2026 年 11 月，Lutathera 還沒有在中國核准。先通醫藥的同成分學名藥 XTR008 已送件審查，對象是惡性度較低（第 1、2 級）、體抑素受體陽性的胃腸胰神經內分泌腫瘤；到 12 月 25 日沒有查到核准公告。
+  src: cn-xiantong
 - market: TW
   status: approved
   date: '2021-04-07'
@@ -69,8 +69,10 @@ patent:
   text: 美國 FDA 在 2026 年 9 月核准兩個成分相同的產品：Curium 的 Bexlutry（9 月 14 日）與 Lantheus 的 Bravnetsa（9 月 21 日）。後者是第一個走學名藥申請（ANDA）途徑完整核准的放射性配體治療藥物。
   src: bravnetsa
 reimbursement:
-  taiwan: 還沒有健保給付，要自費。健保署在 2026 年 3 月表示，藥商從 2021 年提出申請後已開過 5 次專家會議，能不能給付仍在討論。
-  src: udn-2026
+  taiwan: 還沒有健保給付，要自費。健保署在 2026 年 3 月表示，藥商從 2021 年提出申請後已開過 5 次專家會議，能不能給付仍在討論。健保署 2026-11-23 版的抗癌藥給付規定還沒有列出這個藥。
+  src:
+  - udn-2026
+  - nhi-list
 chainNotes:
 - 從標定時間起，它只能保存 72 小時。不能囤貨，工廠、運輸和醫院排程要對準，產線離醫院愈遠愈難安排。
 - 鎦-177 有兩種製造路線，原料分別是鎦-176 與鐿-176，會影響醫院要怎麼處理放射性廢棄物。
@@ -111,14 +113,15 @@ sources:
   lang: en
   accessed: '2026-12-25'
   note: 許可證轉移見諾華日本 2023-03-31 新聞稿：https://prod1.novartis.com/jp-ja/sites/novartis_jp/files/pr20230331.pdf
-- key: cn-news
-  title: 先通医药通过港交所聆讯 为中国首家获得创新放射性药物上市批准的企业
-  publisher: 智通財經（證券之星刊登）
-  url: https://wap.stockstar.com/detail/IG2026102900020908
-  type: news
-  lang: zh-CN
-  published: '2026-10-29'
+- key: cn-xiantong
+  title: 先通醫藥全球發售招股章程
+  publisher: 先通醫藥（香港交易所披露易）
+  url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1116/2026111600012_c.pdf
+  type: filing
+  lang: zh-TW
+  published: '2026-11-16'
   accessed: '2026-12-25'
+  note: 資料截至 2026-11-07。之後到 12 月 25 日，披露易上這家公司的公告裡沒有 XTR008 的核准。
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -162,6 +165,15 @@ sources:
   published: '2026-03-20'
   accessed: '2026-12-25'
   note: 病友出國治療與自費情況見中央社：https://www.cna.com.tw/news/aipl/202511070145.aspx
+- key: nhi-list
+  title: 藥品給付規定第 9 節抗癌瘤藥物：條文目錄（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/ch/9
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 目錄列出 9.1 到 9.141 的全部藥名；只用來確認有沒有這個藥
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

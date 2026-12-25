@@ -22,15 +22,15 @@ approvals:
   src: fda-approval
 - market: EU
   status: not-approved
-  indication: 公司 2026 年第三季公告只列出美國核准。
-  src: vertex-q3
+  indication: 歐盟未核准。歐洲藥品管理局 2026 年 12 月的藥品清單和審查中清單，都沒有這個藥。
+  src: ema-list
 - market: JP
   status: not-approved
   indication: 日本未核准。PMDA 的核准清單查到 2026 年 12 月 18 日，沒有這個藥。
   src: pmda-2026
 - market: CN
   status: not-approved
-  indication: 公司 2026 年第三季公告只列出美國核准。
+  indication: 沒有找到中國大陸的核准紀錄；公司 2026 年第三季公告只列出美國核准。
   src: vertex-q3
 - market: TW
   status: not-approved
@@ -89,6 +89,14 @@ sources:
   type: regulator
   lang: en
   accessed: '2026-12-25'
+- key: ema-list
+  title: 'Medicines output: all human medicines (JSON)'
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+  note: 審查中的新藥清單（2026 年 12 月）：https://www.ema.europa.eu/en/documents/report/applications-new-human-medicines-under-evaluation-december-2026_en.xlsx
 - key: pmda-2026
   title: 2026年度承認品目一覧（新医薬品）
   publisher: 日本醫藥品醫療機器綜合機構（PMDA）

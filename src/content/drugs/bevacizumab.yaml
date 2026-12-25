@@ -33,17 +33,17 @@ approvals:
   - market: EU
     status: approved
     date: '2005-01-12'
-    indication: 用於轉移性大腸直腸癌、乳癌、非小細胞肺癌、腎細胞癌、卵巢癌與子宮頸癌，各有條件。
+    indication: 用於轉移性大腸直腸癌、轉移性乳癌、非鱗狀非小細胞肺癌、腎細胞癌、卵巢癌與子宮頸癌，各有條件。
     src: ema
   - market: JP
     status: approved
     date: '2007-04-18'
-    indication: 首次核准用於無法切除的晚期或復發大腸直腸癌，之後增加肺癌、乳癌、卵巢癌等用途。
+    indication: 首次核准用於無法切除的晚期或復發大腸直腸癌，之後增加非鱗狀非小細胞肺癌、乳癌、惡性神經膠質瘤、卵巢癌、子宮頸癌與肝細胞癌，各有條件。2026-06-19 又增加第二型神經纖維瘤病。
     src: pmda
   - market: CN
     status: approved
     date: 2010-02
-    indication: 首次核准用於轉移性大腸直腸癌，之後增加非鱗狀非小細胞肺癌。
+    indication: 首次核准用於轉移性大腸直腸癌，之後增加非鱗狀非小細胞肺癌、復發的膠質母細胞瘤、肝細胞癌、卵巢癌與子宮頸癌，各有條件。
     src: nmpa
   - market: TW
     status: approved
@@ -83,8 +83,8 @@ sideEffects:
   serious: 胃腸穿孔與廔管、傷口不易癒合、嚴重或致命的出血、動脈或靜脈血栓、高血壓危象、腎臟傷害，以及一種叫後部可逆性腦病變的腦部併發症。可能傷害胎兒。
   src: label
 reimbursement:
-  taiwan: 有條件給付。藥品給付規定（收錄到 2026 年 1 月）列出轉移性大腸直腸癌、復發的膠質母細胞瘤、卵巢癌、子宮頸癌、帶有特定 EGFR 突變並有腦轉移的肺癌，以及和 atezolizumab 併用的肝癌與肺癌。不同廠牌能用的項目不一樣，用藥前要先通過審查。之後的異動以健保署公告為準。
-  src: nhi-rules
+  taiwan: 有條件給付。健保署 2026-11-23 版的藥品給付規定列出轉移性大腸直腸癌、復發的膠質母細胞瘤、卵巢癌、子宮頸癌、帶有特定 EGFR 突變並有腦轉移的肺癌，和 atezolizumab 併用的肝癌與肺癌，以及早產兒視網膜病變（台灣的許可證沒有這項用途）。不同廠牌能用的項目不一樣，癌症用途在用藥前要先通過審查。之後的異動以健保署公告為準。
+  src: [nhi-2026, nhi-rules, tfda]
 chainNotes:
   - 台灣目前有效的生物相似藥許可證有 Mvasi、Abevmy、Alymsys 和 Vegzelma 四個品牌。Alymsys 由美時化學製藥持有台灣許可證，藥在西班牙生產：台灣公司負責的是取得許可和銷售。
   - 健保把每個用途能用哪些廠牌寫得很細。生物相似藥進了健保，也不等於自動取得原廠藥的所有用途。
@@ -133,6 +133,7 @@ sources:
     type: regulator
     lang: zh-CN
     accessed: '2026-12-25'
+    note: 這份 2020 年的文件只列前兩項。肝細胞癌見羅氏 2020-10-29 新聞稿 https://www.roche.com/media/releases/med-cor-2020-10-29；其餘見生物相似藥廠商的公告：東曜藥業外推原廠在中國核准的其他用途（格隆匯轉載）https://hk.usmartglobal.com/en/news-detail/6906975404477759855，以及國藥集團中國生物（新京報 2025-01-13 報導）https://m.bjnews.com.cn/detail/1736765877168447.html
   - key: tfda
     title: 全部藥品許可證資料集（資料集 9122）
     publisher: 衛生福利部食品藥物管理署
@@ -149,7 +150,15 @@ sources:
     lang: zh-TW
     published: '2026-08-24'
     accessed: '2026-12-25'
-    note: 健保署 2026-11-23 版的同一條文沒有再修訂，見成大醫院血液科網站逐字轉載：https://nhi.hematology.tw/d/9.37
+  - key: nhi-2026
+    title: 藥品給付規定 9.37 Bevacizumab（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.37
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，內容和 2026 年 1 月公告的附件六相同。早產兒視網膜病變見 https://nhi.hematology.tw/d/14.9.7
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

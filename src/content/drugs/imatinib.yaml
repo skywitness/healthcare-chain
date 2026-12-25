@@ -27,20 +27,20 @@ approvals:
 - market: EU
   status: approved
   date: '2001-11-07'
-  indication: 費城染色體陽性的慢性骨髓性白血病與急性淋巴性白血病、胃腸道基質瘤等。
+  indication: 費城染色體陽性的慢性骨髓性白血病與急性淋巴性白血病、KIT 陽性的胃腸道基質瘤、帶有 PDGFR 基因變化的幾種血液疾病，以及不能手術的皮膚肉瘤（DFSP），各有條件
   src: ema
 - market: JP
   status: approved
   date: '2001-11-21'
   dateNote: 最早核准的膠囊；錠劑在 2005-03-09 核准
-  indication: 首次核准用於慢性骨髓性白血病，之後增加胃腸道基質瘤與急性淋巴性白血病等用途。
+  indication: 首次核准用於慢性骨髓性白血病，之後增加 KIT 陽性的胃腸道基質瘤（2003 年）、費城染色體陽性急性淋巴性白血病（2007 年），以及帶有 FIP1L1-PDGFRα 基因變化的兩種血液疾病（2012 年）。
   src: pmda-reexam
 - market: CN
   status: approved
   date: '2002'
-  dateNote: 資料庫業者只寫 2002 年進入中國市場，沒有列出核准日
-  indication: 用於慢性骨髓性白血病與胃腸道基質瘤等。
-  src: cn-2002
+  dateNote: 沒有查到核准日；學術論文寫美國上市的隔年獲准進入中國，資料庫業者寫 2002 年進入中國市場
+  indication: 費城染色體陽性的慢性骨髓性白血病；費城染色體陽性急性淋巴性白血病，限新診斷並合併化療的兒童，以及復發或難治的成人；帶有 FIP1L1-PDGFRα 或 PDGFR 基因變化的幾種血液疾病；不能手術或已轉移的胃腸道基質瘤，以及 KIT 陽性、復發風險高的成人手術後的輔助治療
+  src: nhc-2025
 - market: TW
   status: approved
   date: '2001-10-03'
@@ -73,8 +73,8 @@ patent:
   text: 台灣的有效成分專利在 2013 年到期，之後本土藥廠陸續推出學名藥。
   src: twreporter
 reimbursement:
-  taiwan: 有給付，2002 年 5 月納入健保。目前的給付條件以健保署公告為準。
-  src: twreporter
+  taiwan: 有給付，2002 年 5 月納入健保。用於慢性骨髓性白血病、費城染色體陽性急性淋巴性白血病、不能手術或已轉移的胃腸道基質瘤，以及帶有 PDGFR 基因變化的幾種血液疾病和皮膚肉瘤（DFSP），各有條件。高風險胃腸道基質瘤手術後的輔助治療，和 PDGFR 相關的血液疾病，要先通過事前審查。
+  src: [twreporter, nhi-rules]
 chainNotes:
 - 台灣目前有 14 張 imatinib 製劑許可證。除了原廠，中國化學、台灣東洋和杏輝等本土藥廠也在台灣生產。另外有 6 張原料藥許可證，其中台耀化學的在台灣製造。同一個成分，從原料到藥錠都能在台灣找到廠商。
 - 它的多數用途都對應一個找得到的異常：費城染色體、KIT 或 PDGFR 的變化。所以用藥前要先做檢驗，診斷和治療在產業鏈上綁在一起。
@@ -115,13 +115,15 @@ sources:
   lang: ja
   published: '2023'
   accessed: '2026-12-25'
-- key: cn-2002
-  title: 全球首个肿瘤靶向药伊马替尼仿制申请获受理，鲁抗医药进军肿瘤治疗领域
-  publisher: 摩熵醫藥（藥融雲）
-  url: https://www.pharnexcloud.com/zixun/zcsp_37513
-  type: other
+- key: nhc-2025
+  title: 新型抗肿瘤药物临床应用指导原则（2025 年版）
+  publisher: 中國國家衛生健康委員會
+  url: https://www.nhc.gov.cn/yzygj/c100067/202601/460c2377aa294b55baacd339b8b19eb8/files/%E6%96%B0%E5%9E%8B%E6%8A%97%E8%82%BF%E7%98%A4%E8%8D%AF%E7%89%A9%E4%B8%B4%E5%BA%8A%E5%BA%94%E7%94%A8%E6%8C%87%E5%AF%BC%E5%8E%9F%E5%88%99%EF%BC%882025%E5%B9%B4%E7%89%88%EF%BC%89.pdf
+  type: government
   lang: zh-CN
+  published: '2026-01-19'
   accessed: '2026-12-25'
+  note: 適應症見第 174 與 205 頁。進入中國市場的年份，見摩熵醫藥 https://www.pharnexcloud.com/zixun/zcsp_37513 ，以及上海交通大學安泰經管學院網站上的論文 https://acem.sjtu.edu.cn/ueditor/jsp/upload/file/20240412/1712904929287085852.pdf
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -138,6 +140,15 @@ sources:
   lang: zh-TW
   published: '2018-11-14'
   accessed: '2026-12-25'
+- key: nhi-rules
+  title: 藥品給付規定 9.22 imatinib（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/9.22
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用逐字轉載的條文
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

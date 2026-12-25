@@ -34,19 +34,19 @@ approvals:
 - market: EU
   status: approved
   date: '2018-02-08'
-  indication: 首次核准為第二型糖尿病（Ozempic）。體重控制用的 Wegovy 在 2022-01-06 取得許可。
+  indication: 首次核准用於成人第二型糖尿病（Ozempic），口服錠 Rybelsus 在 2020-04-03 取得許可。體重控制用的 Wegovy 在 2022-01-06 取得許可，用於肥胖、或過重且有相關共病的成人，以及 12 歲以上的肥胖青少年；2026-07-14 增加 Wegovy 錠，只限成人。2026-03-26 又以 Kayshild 這個商品名取得有條件許可，用於有中重度肝纖維化、還沒有肝硬化的成人脂肪性肝炎（MASH）。
   src: ema-list
 - market: JP
   status: approved
   date: '2018-03-23'
-  indication: 首次核准為第二型糖尿病（Ozempic）。Wegovy 在 2023-03-27 核准用於肥胖症，2026-06-19 再增加有肝纖維化的脂肪性肝炎（MASH）。
+  indication: 首次核准用於第二型糖尿病（Ozempic），口服錠 Rybelsus 在 2020-06-29 核准。Wegovy 在 2023-03-27 核准用於肥胖症，限 BMI 達到標準、有高血壓、血脂異常或第二型糖尿病，而且飲食和運動效果不夠的人；2026-06-19 再增加有中重度肝纖維化、還沒有肝硬化的脂肪性肝炎（MASH）。
   src: pmda-list
 - market: CN
   status: approved
   date: '2021-04'
-  dateNote: 諾和諾德財報只寫到月份
-  indication: 第二型糖尿病（Ozempic）
-  src: novo-2021-q3
+  dateNote: 國家醫保局公布的申報資料只寫到月份
+  indication: 首次核准用於成人第二型糖尿病（Ozempic），現在還用於降低兩類糖尿病人的風險：合併心血管疾病的人發生心血管事件，以及合併慢性腎臟病的人腎功能惡化和心血管死亡（2025 年 7 月公布）。糖尿病用的口服錠在 2024 年 1 月核准。Wegovy 在 2024 年 6 月核准用於肥胖、或過重且有相關共病的成人，之後增加降低心血管疾病合併過重或肥胖的成人發生心血管事件的風險；2026-09-10 再增加有中重度肝纖維化、還沒有肝硬化的成人脂肪性肝炎（MASH）。
+  src: nhsa
 - market: TW
   status: approved
   date: '2019-06-24'
@@ -77,8 +77,8 @@ sideEffects:
   serious: 急性胰臟炎、膽囊疾病、嚴重腸胃反應、嚴重過敏，以及脫水引起的急性腎損傷；糖尿病人可能出現視網膜病變惡化。美國仿單在 2026 年 12 月加上少見視神經病變（NAION）的警語，這種病會讓一隻眼睛突然看不清楚，目前還沒有確定是不是藥物造成的。仿單另有加框警語：鼠類實驗中看到甲狀腺 C 細胞腫瘤，對人的影響還不清楚。
   src: label
 reimbursement:
-  taiwan: 健保有條件給付胰妥讚，用於第二型糖尿病。健保署公告，2027 年 1 月 1 日起把特定患者的糖化血色素門檻從 8.5% 降到 8.0%，支付價也會調降。2026 年 1 月的健保品項表沒有體重控制用的週纖達，也沒有口服的瑞倍適。
-  src: [nhi, cna-nhi-2027]
+  taiwan: 健保有條件給付胰妥讚，只限第二型糖尿病。一般病人要先用過 metformin 等口服藥，再併用其他指定的降血糖藥滿 6 個月，糖化血色素仍高於 8.5%；發生過重大心血管事件的病人，用過 metformin 後血糖仍控制不好就可以考慮。健保署公告，2027 年 1 月 1 日起把門檻從 8.5% 降到 8.0%，支付價也會調降。2026 年 1 月的健保品項表沒有體重控制用的週纖達，也沒有口服的瑞倍適。
+  src: [nhi-glp1, cna-nhi-2027, nhi]
 chainNotes:
 - 胜肽的骨架用酵母菌發酵生產，再接上脂肪酸。生產要同時用到發酵與化學修飾兩種能力。
 - 產品多半裝在預填式注射筆裡，所以除了藥本身，注射筆、針頭和無菌充填的產能也會影響供貨。
@@ -119,7 +119,8 @@ sources:
   url: https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json
   type: regulator
   lang: en
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
+  note: Kayshild 的有條件許可見 https://www.ema.europa.eu/en/medicines/human/EPAR/kayshild ；Wegovy 錠的許可日見 https://www.ema.europa.eu/en/documents/procedural-steps-after/wegovy-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf
 - key: nct03548935
   title: STEP 1（NCT03548935）
   publisher: ClinicalTrials.gov
@@ -140,15 +141,16 @@ sources:
   url: https://www.pmda.go.jp/files/000283995.pdf
   type: regulator
   lang: en
-  accessed: '2026-12-24'
-- key: novo-2021-q3
-  title: 'Financial report for the period 1 January 2021 to 30 September 2021'
-  publisher: 諾和諾德（Novo Nordisk）
-  url: https://ml-eu.globenewswire.com/Resource/Download/55ede868-1686-4d59-9a68-ee0b4470d4e7
-  type: press-release
-  lang: en
-  published: '2021-11-03'
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
+- key: nhsa
+  title: 2025年国家医保药品目录调整申报材料（公示版）：司美格鲁肽注射液
+  publisher: 中國國家醫療保障局
+  url: https://www.nhsa.gov.cn/attach/Ypsn2025/YPSN202500162/YPSN202500162.pdf
+  type: government
+  lang: zh-CN
+  published: '2025'
+  accessed: '2026-12-25'
+  note: 口服錠見同一批申報資料 https://www.nhsa.gov.cn/attach/Ypsnsp2025/YPSW202500488/YPSW202500488.pdf ；慢性腎臟病用途見諾和諾德 2025-07-18 新聞稿 https://www.prnasia.com/story/497073-1.shtml ；Wegovy 在 2024 年 6 月核准見該公司 2024 年上半年財報 https://ml-eu.globenewswire.com/Resource/Download/bdc1c4ee-6369-40c4-9182-4373fc9396a7 ；MASH 用途見該公司 2026-09-10 新聞稿 https://www.novonordisk.com.cn/content/nncorp/cn/zh_cn/news---media/2026091001.html ；Wegovy 目前的三項用途見該公司 2026-10-21 新聞稿 https://www.novonordisk.com.cn/content/nncorp/cn/zh_cn/news---media/2026102101.html
 - key: nhi
   title: '全民健康保險藥物給付項目及支付標準（附件二品項表、附件六給付規定）'
   publisher: 全國法規資料庫
@@ -156,8 +158,17 @@ sources:
   type: law
   lang: zh-TW
   published: '2026-08-24'
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
   note: '附件二與附件六是 2026 年 1 月的公告內容'
+- key: nhi-glp1
+  title: 藥品給付規定 5.1.3.2 GLP-1 受體促效劑（健保署 2026-11-23 版，附 2027-01-01 生效的修訂）
+  publisher: 健保署條文，成大醫院血液科網站逐字轉載
+  url: https://nhi.hematology.tw/d/5.1.3.2
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -166,8 +177,8 @@ sources:
   lang: zh-TW
   published: 2026-12
   accessed: '2026-12-24'
-asOf: '2026-12-24'
-lastVerified: '2026-12-24'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
 editorial:
   status: fact-checked
   author: writer-drugs

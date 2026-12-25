@@ -22,18 +22,18 @@ approvals:
 - market: EU
   status: approved
   date: '2016-02-01'
-  indication: 先獲有條件許可，2017-04-24 轉為正式許可。用於帶有 EGFR 突變的非小細胞肺癌，包括手術後的輔助治療與第一線治療。
+  indication: 先獲有條件許可，2017-04-24 轉為正式許可。現在用於帶有特定 EGFR 突變的成人非小細胞肺癌：第 1B 到 3A 期手術後的輔助治療、無法手術的局部晚期病人在含鉑放化療後沒有惡化時的治療、局部晚期或轉移性的第一線治療，以及帶有 T790M 突變的病人。
   src: ema
 - market: JP
   status: approved
   date: '2016-03-28'
-  indication: 首次核准用於對 EGFR 標靶藥產生抗藥性、帶有 T790M 突變的非小細胞肺癌。
+  indication: 首次核准用於對 EGFR 標靶藥產生抗藥性、帶有 T790M 突變、無法手術或復發的非小細胞肺癌。之後擴大到帶有 EGFR 突變、無法手術或復發的病人（2018）、手術後的輔助治療（2022），以及局部晚期、無法手術者放化療後的維持治療（2025）。
   src: pmda
 - market: CN
   status: approved
   date: '2017-03'
   dateNote: 阿斯特捷利康於 2017-03-27 公告
-  indication: 首次核准用於 EGFR 標靶藥治療後惡化、帶有 T790M 突變的非小細胞肺癌。
+  indication: 首次核准用於 EGFR 標靶藥治療後惡化、帶有 T790M 突變的局部晚期或轉移性非小細胞肺癌。國家醫保目錄 2026 年版列出的用途，還包括帶有特定 EGFR 突變者的第一線治療、第 1B 到 3A 期手術後的治療，以及無法手術者放化療後沒有惡化時的治療。
   src: az-cn
 - market: TW
   status: approved
@@ -64,8 +64,8 @@ sideEffects:
   serious: 間質性肺病或肺炎、心律變化（QTc 延長）、心肌病變、角膜炎，以及少見的嚴重皮膚反應和再生不良性貧血。
   src: label
 reimbursement:
-  taiwan: 有條件給付。2024 年 10 月起，帶有特定 EGFR 突變的第 3B、3C 與第 4 期肺腺癌可用於第一線治療；2026 年 12 月起，增加早期肺癌手術後的輔助治療。詳細條件以健保署公告為準。
-  src: mohw-2026
+  taiwan: 有條件給付，用藥前要先通過審查。帶有特定 EGFR 突變（Exon 19 缺失或 L858R）的第 3B、3C 與第 4 期肺腺癌，可用於第一線治療，這是 2024 年 10 月擴大後的範圍。用過其他 EGFR 標靶藥失敗、帶有 T790M 突變的局部晚期或轉移性非小細胞肺癌，可用於第二線。2026 年 12 月起，增加第 1B 到 3A 期非鱗狀非小細胞肺癌手術後的輔助治療，同樣限帶有 Exon 19 缺失或 L858R 突變的成人。之後的異動以健保署公告為準。
+  src: [nhi-2026, mohw-2026]
 chainNotes:
 - 標靶藥和基因檢測綁在一起：美國仿單要求用核准的檢測確認突變。藥賣得好，檢測也跟著有需求。
 - FLAURA 在台灣設有試驗點。衛福部 2024 年的資料指出，台灣的肺腺癌約 50～60% 帶有 EGFR 突變，這個藥擴大給付時，健保署估計一年藥費最高 91 億元，是健保單一藥品年度費用最高的。
@@ -96,7 +96,7 @@ sources:
   url: https://www.ema.europa.eu/en/medicines/human/EPAR/tagrisso
   type: regulator
   lang: en
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
 - key: nct02296125
   title: FLAURA（NCT02296125）
   publisher: ClinicalTrials.gov
@@ -125,7 +125,7 @@ sources:
   url: https://www.pmda.go.jp/files/000283995.pdf
   type: regulator
   lang: en
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
 - key: az-cn
   title: Tagrisso approved in China as first-in-class treatment for EGFR T790M mutation-positive metastatic non-small cell lung cancer
   publisher: 阿斯特捷利康（AstraZeneca）
@@ -133,7 +133,8 @@ sources:
   type: press-release
   lang: en
   published: '2017-03-27'
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
+  note: 之後增加的用途，見中國國家醫保局公布的國家醫保目錄 2026 年版（2027-01-01 起執行）第 909 項：https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html
 - key: mohw-2026
   title: 健保癌藥給付擴大乳癌肺癌接軌國際 落實健康台灣
   publisher: 衛生福利部
@@ -141,10 +142,19 @@ sources:
   type: government
   lang: zh-TW
   published: '2026-12-03'
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
   note: 第一線治療的擴大給付、EGFR 突變比例與藥費，見衛福部 2024-10-17 新聞稿：https://www.mohw.gov.tw/cp-16-80274-1.html
-asOf: '2026-12-24'
-lastVerified: '2026-12-24'
+- key: nhi-2026
+  title: 藥品給付規定 9.80 Osimertinib（健保署 2026-11-23 版）
+  publisher: 健保署條文，成大醫院血液科網站逐字轉載
+  url: https://nhi.hematology.tw/d/9.80
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
 editorial:
   status: fact-checked
   author: writer-drugs

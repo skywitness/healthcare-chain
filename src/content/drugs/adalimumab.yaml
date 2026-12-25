@@ -39,18 +39,18 @@ approvals:
   status: approved
   date: '2003-09-08'
   dateNote: Humira 的日期；同成分的 Trudexa 早一週取得許可，後來撤回
-  indication: 用於類風濕性關節炎等多種自體免疫疾病。
+  indication: 用於類風濕性關節炎、僵直性脊椎炎、乾癬性關節炎、乾癬、克隆氏症、潰瘍性結腸炎、化膿性汗腺炎與葡萄膜炎等；多數用途限傳統治療效果不夠、無法耐受或不適合的病人。
   src: ema-list
 - market: JP
   status: approved
   date: '2008-04-16'
-  indication: 首次核准為傳統治療效果不夠的類風濕性關節炎，之後陸續增加其他適應症。
+  indication: 首次核准為傳統治療效果不夠的類風濕性關節炎，之後增加乾癬、乾癬性關節炎、僵直性脊椎炎、克隆氏症、潰瘍性結腸炎、葡萄膜炎與化膿性汗腺炎等，多數限傳統治療效果不夠的病人。
   src: pmda-list
 - market: CN
   status: approved
   date: '2010'
   dateNote: 藥監局文件只寫 2010 年首次獲准進口
-  indication: 類風濕性關節炎、僵直性脊椎炎和乾癬，後來增加克隆氏症等。
+  indication: 類風濕性關節炎、僵直性脊椎炎和乾癬，後來增加葡萄膜炎、克隆氏症，以及兒童的多關節型幼年特發性關節炎、乾癬與克隆氏症；多數限傳統治療效果不夠，或需要全身性治療的病人。
   src: nmpa
 - market: TW
   status: approved
@@ -76,8 +76,8 @@ patent:
   text: 美國第一個 adalimumab 生物相似藥 Amjevita 在 2016-09-23 核准，到 2024 年 2 月累計 10 個，之後到 2026 年 12 月沒有再增加。核准不等於馬上開賣，實際上市時間還可能受專利影響。
   src: fda-approval
 reimbursement:
-  taiwan: 健保給付復邁和多種生物相似藥，用於類風濕性關節炎、乾癬性關節炎、僵直性脊椎炎、乾癬、克隆氏症和潰瘍性結腸炎等。每種病都有各自的條件，而且要先通過事前審查。2026 年 12 月 1 日起再擴大到化膿性汗腺炎，以及 18 歲以上的非感染性葡萄膜炎；克隆氏症和潰瘍性結腸炎的療程也延長到 2 年。
-  src: [nhi, mohw-dec]
+  taiwan: 健保給付復邁和多種生物相似藥，用於類風濕性關節炎、乾癬性關節炎、僵直性脊椎炎、乾癬、克隆氏症和潰瘍性結腸炎等。每種病都有各自的條件，而且要先通過事前審查。2026 年 12 月 1 日起再擴大到成人的中重度化膿性汗腺炎和非感染性葡萄膜炎，都限傳統治療反應不佳或無法耐受的人；成人克隆氏症和潰瘍性結腸炎的療程也延長到約 2 年。這些新增部分，在 adalimumab 裡只限生物相似藥 Yuflyma（友福邁），復邁和其他廠牌不適用。
+  src: [nhi, mohw-dec, nhi-rules-dec]
 chainNotes:
 - 同一個藥可以治很多種病，想做生物相似藥的公司就多。美國核准了 10 個，歐盟清單上目前有效的也有 10 個商品名。
 - 生物相似藥由不同公司生產，三星 Bioepis、Celltrion、輝瑞和山德士都在其中，可以看到誰有能力做抗體。
@@ -87,6 +87,15 @@ glossary:
 - patent-cliff
 - indication
 sources:
+- key: nhi-rules-dec
+  title: 藥品給付規定 8.2.4.14 化膿性汗腺炎（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/8.2.4.14
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用逐字轉載的條文。葡萄膜炎見 https://nhi.hematology.tw/d/8.2.4.10，克隆氏症見 https://nhi.hematology.tw/d/8.2.4.7.1，潰瘍性結腸炎見 https://nhi.hematology.tw/d/8.2.4.9.1
 - key: mohw-dec
   title: 健保放寬自體免疫疾病等多項藥品規定 再提升治療可近性
   publisher: 衛生福利部
@@ -115,7 +124,8 @@ sources:
   url: https://www.ema.europa.eu/en/documents/report/medicines-output-medicines_json-report_en.json
   type: regulator
   lang: en
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
+  note: 適應症全文見 Humira 產品資訊 https://www.ema.europa.eu/en/documents/product-information/humira-epar-product-information_en.pdf
 - key: nct00195702
   title: 類風濕性關節炎試驗（NCT00195702）
   publisher: ClinicalTrials.gov
@@ -129,7 +139,7 @@ sources:
   url: https://www.pmda.go.jp/files/000283995.pdf
   type: regulator
   lang: en
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
 - key: nmpa
   title: '阿达木单抗注射液生物类似药临床试验指导原则'
   publisher: 中國國家藥品監督管理局
@@ -137,7 +147,8 @@ sources:
   type: regulator
   lang: zh-CN
   published: '2020-08'
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
+  note: 這份 2020 年的文件只列到克隆氏症。其餘用途見復星醫藥 2024-05-22 公告，列出原廠當時在中國核准的全部 8 項：https://www.fosunpharma.com/content/details38_11942.html
 - key: nhi
   title: '全民健康保險藥物給付項目及支付標準（附件二品項表、附件六給付規定）'
   publisher: 全國法規資料庫
@@ -145,7 +156,7 @@ sources:
   type: law
   lang: zh-TW
   published: '2026-08-24'
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
   note: '附件二與附件六是 2026 年 1 月的公告內容'
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）

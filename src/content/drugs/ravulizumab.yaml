@@ -32,18 +32,18 @@ approvals:
 - market: EU
   status: approved
   date: '2019-07-02'
-  indication: PNH、aHUS、全身型重症肌無力與泛視神經脊髓炎
+  indication: 體重 10 公斤以上的 PNH 與 aHUS 病人，以及全身型重症肌無力與泛視神經脊髓炎。後兩種都限帶有特定抗體的成人。
   src: ema
 - market: JP
   status: approved
   date: '2019-06-18'
-  indication: 先核准用於 PNH，之後增加 aHUS（2020）、全身型重症肌無力（2022）與泛視神經脊髓炎的預防復發（2023）。2026-12-18 以附條件核准增加 IgA 腎病變。
+  indication: 先核准用於 PNH，之後增加 aHUS（2020）、全身型重症肌無力（2022，限免疫球蛋白或血漿清除治療仍控制不好的病人）與泛視神經脊髓炎的預防復發（2023）。2026-12-18 以附條件核准增加 IgA 腎病變。
   src: pmda-list
 - market: CN
   status: approved
   date: '2025-04'
-  dateNote: 公司在 2025-04-22 公布第一個用途
-  indication: 先核准用於全身型重症肌無力，之後增加泛視神經脊髓炎（2025 年 8 月初報導）與 PNH（公司在 2026-08-20 公布）。
+  dateNote: 國家醫保局公示的申報資料寫的首次上市時間
+  indication: 先核准用於全身型重症肌無力，2025 年 8 月增加泛視神經脊髓炎，兩種都限帶有特定抗體的成人。公司在 2026-08-20 公布增加 PNH，適用 1 個月以上的兒童與成人。
   src: az-cn
 - market: TW
   status: approved
@@ -84,8 +84,8 @@ sideEffects:
   serious: 美國仿單有加框警語：會提高嚴重腦膜炎雙球菌感染的風險，可能很快危及生命，打過疫苗的人也可能發生。美國規定只能透過限制性的管理計畫供藥。
   src: label
 reimbursement:
-  taiwan: 健保有條件給付。給付規定把它和 eculizumab 放在同一節，對象是經國民健康署認定的 PNH 與 aHUS 病人，要逐案送特殊專案審查；2026 年 1 月的版本沒有列出全身型重症肌無力。2025 年 2 月以前已在使用 eculizumab、又符合續用條件的病人，可以轉換過來。2026 年 1 月品項表中，兩種包裝的支付價分別為 133,233 元與 439,668 元，之後的調整以健保署公告為準。
-  src: nhi
+  taiwan: 健保有條件給付。給付規定把它和 eculizumab、crovalimab 放在同一節，對象是經國民健康署認定的兩種病人：PNH 限有嚴重溶血性貧血、血栓等情形的人，aHUS 限對血漿治療反應不佳的重症病人，都要逐案送特殊專案審查。健保署 2026-11-23 版的這一節沒有列出全身型重症肌無力和泛視神經脊髓炎。2025 年 2 月以前已在使用 eculizumab、又符合續用條件的病人，可以轉換過來。較小包裝的支付價在 2026 年 2 月從 133,233 元調降為 123,241 元，之後的調整以健保署公告為準。
+  src: [nhi-2026, nhi, vghtpe]
 chainNotes:
 - 它是同公司 eculizumab 的長效版。主要試驗就是拿新藥和舊藥比，證明不比舊藥差，再逐步增加其他用途。
 - 從台灣許可證看得到代工分工：Lonza 的西班牙廠和 Alexion 的愛爾蘭廠製造原料藥，成品的製造廠包括美國印第安納州的布盧明頓廠。許可證上寫的還是 Catalent，但這座廠在 2024 年 12 月已經歸諾和諾德。
@@ -136,7 +136,7 @@ sources:
   lang: zh-CN
   published: '2026-08-20'
   accessed: '2026-12-25'
-  note: 全身型重症肌無力的核准消息（2025-04-22）：https://www.itiger.com/news/2529431125；泛視神經脊髓炎的核准消息（2025-08-01）：https://flcube.com/?p=38361
+  note: 首次上市時間和前兩種用途的抗體條件，見中國國家醫保局公示的 2026 年申報資料：https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600205/YPSW202600205.pdf；泛視神經脊髓炎的核准月份，見阿斯特捷利康 2025 年前三季業績公告：https://www.astrazeneca.com/content/dam/az/PDF/2025/9m-q3/9M-and-Q3-2025-results-announcement.pdf
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -155,6 +155,23 @@ sources:
   published: '2026-08-24'
   accessed: '2026-12-25'
   note: 附件二與附件六是 2026 年 1 月的公告內容；給付規定第 8.2.10 節。中國醫保目錄 2025 年版見 https://ybj.sh.gov.cn/cmsres/7d/7d35775ee6eb4f82a941eb808190da94/aaf2ae7d166f3c2bc6da66ee98a55f23.pdf
+- key: vghtpe
+  title: 藥品通告 S-2195（2026-02-01）
+  publisher: 臺北榮民總醫院藥學部
+  url: https://wd.vghtpe.gov.tw/pharm/files/2.1/4/115/S-2195(NEW).pdf
+  type: government
+  lang: zh-TW
+  published: '2026-02-01'
+  accessed: '2026-12-25'
+- key: nhi-2026
+  title: 藥品給付規定 8.2.10 Eculizumab、ravulizumab、crovalimab（健保署 2026-11-23 版）
+  publisher: 健保署條文，成大醫院血液科網站逐字轉載
+  url: https://nhi.hematology.tw/d/8.2.10
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

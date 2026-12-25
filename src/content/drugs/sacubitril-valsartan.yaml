@@ -23,19 +23,19 @@ approvals:
 - market: EU
   status: approved
   date: '2015-11-19'
-  indication: 射出分率降低的成人慢性心臟衰竭，以及 1 歲以上兒少的部分心臟衰竭
+  indication: 成人有症狀、射出分率降低的慢性心臟衰竭，以及 1 歲以上兒少有症狀、左心室收縮功能不全的慢性心臟衰竭。
   src: ema
 - market: JP
   status: approved
   date: '2020-06-29'
-  indication: 首次核准為慢性心臟衰竭；2021-09-27 增加高血壓。
+  indication: 首次核准用於慢性心臟衰竭，限已經接受標準治療的病人；2021-09-27 增加高血壓，2024-02-09 增加兒童的慢性心臟衰竭。
   src: pmda-list
 - market: CN
   status: approved
-  date: '2017'
-  dateNote: 媒體報導只寫到年份
-  indication: 首次核准為射出分率降低的心臟衰竭；2021 年 6 月公布增加原發性高血壓。
-  src: chinadaily
+  date: '2017-07'
+  dateNote: 諾華中國在 2017-07-28 公告
+  indication: 首次核准用於射出分率降低的成人慢性心臟衰竭；2021-06-01 增加原發性高血壓。
+  src: novartis-cn
 - market: TW
   status: approved
   date: '2015-12-08'
@@ -68,8 +68,8 @@ patent:
   text: 美國第一批學名藥在 2024-05-28 核准，到 2026 年 12 月共有 16 筆學名藥申請獲准。
   src: fda-generics
 reimbursement:
-  taiwan: 2026 年 1 月的健保品項表有健安心的三種規格。
-  src: nhi
+  taiwan: 有條件給付，只限有症狀的慢性收縮性心臟衰竭。原則上左心室射出分率要在 35% 以下；36% 到 40% 的病人，要無法耐受 SGLT2 抑制劑才能用。用之前要先接受 ACEI 或 ARB 類藥物、乙型阻斷劑和 SGLT2 抑制劑治療，射出分率仍偏低，或無法耐受 SGLT2 抑制劑而且還有症狀。健保品項表有健安心的三種規格。之後的異動以健保署公告為準。
+  src: [nhi-214, nhi]
 chainNotes:
 - 看試驗要看怎麼挑人。PARADIGM-HF 在正式分組前先讓所有人試用兩種藥，不適應的人先退出，仿單因此註明，試驗裡的副作用比例會比實際使用時低。
 - 美國學名藥從 2024 年 5 月起陸續核准。諾華公布，Entresto 在 2026 年第三季的全球銷售為 11.65 億美元，比前一年同期少 38%。
@@ -118,14 +118,15 @@ sources:
   type: regulator
   lang: en
   accessed: '2026-12-25'
-- key: chinadaily
-  title: China approved 1st new hypertension therapy over a decade
-  publisher: 中國日報（China Daily）
-  url: https://www.chinadaily.com.cn/a/202106/08/WS60beb154a31024ad0bac42e6.html
-  type: news
-  lang: en
-  published: '2021-06-08'
+- key: novartis-cn
+  title: 诺华心衰治疗创新药获批上市，与欧美上市仅隔两年
+  publisher: 諾華製藥（中國）
+  url: https://www.prnasia.com/story/183964-1.shtml
+  type: press-release
+  lang: zh-CN
+  published: '2017-07-28'
   accessed: '2026-12-25'
+  note: 高血壓用途的核准日見該公司 2021-06-03 新聞稿：https://www.prnasia.com/story/321101-1.shtml ；說明書上的兩項用途見該公司送交中國國家醫保局的申報資料（2023 年公示版）：https://www.nhsa.gov.cn/attach/Ypsn2023/YPSN202300182/YPSN202300182-N1.pdf
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -143,6 +144,15 @@ sources:
   published: '2026-08-24'
   accessed: '2026-12-25'
   note: 附件二是 2026 年 1 月的公告內容
+- key: nhi-214
+  title: 藥品給付規定 2.14 Sacubitril+Valsartan（健保署 2026-11-23 版）
+  publisher: 健保署條文，成大醫院血液科網站逐字轉載
+  url: https://nhi.hematology.tw/d/2.14
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

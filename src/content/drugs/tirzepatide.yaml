@@ -28,17 +28,18 @@ approvals:
 - market: EU
   status: approved
   date: '2022-09-15'
-  indication: 首次核准為第二型糖尿病（Mounjaro），目前同一商品名也可用於體重控制。
+  indication: 首次核准用於成人第二型糖尿病（Mounjaro），現在 10 歲以上可用。同一商品名也核准用於體重控制，限肥胖、或過重且有相關共病的成人。
   src: ema
 - market: JP
   status: approved
   date: '2022-09-26'
-  indication: 首次核准為第二型糖尿病（Mounjaro）。Zepbound 在 2024-12-27 核准用於肥胖症，2026-05-18 增加中重度睡眠呼吸中止症。
+  indication: 首次核准用於第二型糖尿病（Mounjaro）。Zepbound 在 2024-12-27 核准用於肥胖症，限 BMI 達到標準、有高血壓、血脂異常或第二型糖尿病，而且飲食和運動效果不夠的人；2026-05-18 把第二型糖尿病的條件放寬到其他血糖異常，同一天增加中重度睡眠呼吸中止症，限 BMI 27 以上的病人。
   src: pmda-list
 - market: CN
   status: approved
   date: '2024-05'
-  indication: 成人第二型糖尿病的血糖控制。2025 年的說明書還包括體重控制，以及肥胖成人的中重度睡眠呼吸中止症。
+  dateNote: 國家醫保局公布的申報資料只寫到月份
+  indication: 首次核准用於 metformin 等口服藥治療後仍控制不好的成人第二型糖尿病；2026-02-11 公布擴大，單獨使用或和其他降血糖藥併用都可以。2024 年 7 月增加肥胖、或過重且有相關共病的成人體重控制，2025 年的說明書又加上肥胖成人的中重度睡眠呼吸中止症。
   src: nhsa
 - market: TW
   status: approved
@@ -69,8 +70,8 @@ sideEffects:
   serious: 嚴重腸胃反應、急性胰臟炎、膽囊疾病、脫水引起的急性腎損傷和嚴重過敏。美國仿單在 2026 年 12 月加上少見視神經病變（NAION）的警語，這種病會讓一隻眼睛突然看不清楚，目前還沒有確定是不是藥物造成的。仿單另有加框警語：大鼠實驗中看到甲狀腺 C 細胞腫瘤，對人的影響還不清楚。
   src: label
 reimbursement:
-  taiwan: 2026 年 1 月的健保品項表沒有猛健樂，本站也沒有查到之後納入給付的公告。
-  src: nhi
+  taiwan: 2026 年 1 月的健保品項表沒有猛健樂。健保署 2026-11-23 版的 GLP-1 類藥物給付規定，以及 2027 年 1 月 1 日生效的修訂，也都沒有列入它。之後的異動以健保署公告為準。
+  src: [nhi, nhi-glp1]
 chainNotes:
 - 同一個成分在美國用兩個商品名分開賣：糖尿病叫 Mounjaro，體重控制叫 Zepbound。歐盟則共用 Mounjaro 一個名字。看新聞或營收時，要先分清楚講的是哪一個。
 - SURMOUNT-5 的對照組是對手的藥，不是安慰劑。這種試驗能直接比較兩個藥，但出錢的是其中一家藥廠，讀結果時要把這點算進去。
@@ -100,7 +101,7 @@ sources:
   url: https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro
   type: regulator
   lang: en
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
 - key: nct04184622
   title: SURMOUNT-1（NCT04184622）
   publisher: ClinicalTrials.gov
@@ -121,7 +122,7 @@ sources:
   url: https://www.pmda.go.jp/files/000283995.pdf
   type: regulator
   lang: en
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
 - key: nhsa
   title: '2025年国家医保药品目录调整申报材料（公示版）：替尔泊肽注射液'
   publisher: 中國國家醫療保障局
@@ -129,7 +130,8 @@ sources:
   type: government
   lang: zh-CN
   published: '2025'
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
+  note: 體重控制的核准月份與適用對象見禮來中國 2025-01-02 新聞稿 https://www.prnasia.com/story/474608-1.shtml ；2026 年擴大糖尿病用途見該公司 2026-02-11 新聞稿 https://www.prnasia.com/story/522300-1.shtml
 - key: nhi
   title: '全民健康保險藥物給付項目及支付標準（附件二品項表、附件六給付規定）'
   publisher: 全國法規資料庫
@@ -137,8 +139,17 @@ sources:
   type: law
   lang: zh-TW
   published: '2026-08-24'
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
   note: '附件二與附件六是 2026 年 1 月的公告內容'
+- key: nhi-glp1
+  title: 藥品給付規定 5.1.3.2 GLP-1 受體促效劑（健保署 2026-11-23 版，附 2027-01-01 生效的修訂）
+  publisher: 健保署條文，成大醫院血液科網站逐字轉載
+  url: https://nhi.hematology.tw/d/5.1.3.2
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -147,8 +158,8 @@ sources:
   lang: zh-TW
   published: 2026-12
   accessed: '2026-12-24'
-asOf: '2026-12-24'
-lastVerified: '2026-12-24'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
 editorial:
   status: fact-checked
   author: writer-drugs

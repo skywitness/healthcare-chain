@@ -24,12 +24,13 @@ approvals:
 - market: EU
   status: approved
   date: '2020-05-18'
-  indication: 先獲有條件許可，2022-05-17 轉為正式許可。
+  dateNote: 先獲有條件許可，2022-05-17 轉為正式許可
+  indication: 用於 SMN1 基因兩份都有突變的 5q 型 SMA 病人，而且臨床診斷為第一型，或 SMN2 基因最多 3 套。脊椎腔注射劑型 Itvisma 在 2026-06-30 核准，用於 2 歲以上的病人。
   src: ema
 - market: JP
   status: approved
   date: '2020-03-19'
-  indication: 用於脊髓性肌肉萎縮症。
+  indication: 用於未滿 2 歲、AAV9 抗體陰性的 SMA 病人，包括基因檢查預測會發病、但還沒有症狀的人。脊椎腔注射劑型在 2026-04-03 核准，用於 2 歲以上、AAV9 抗體陰性的病人。
   src: pmda-regen
 - market: CN
   status: unknown
@@ -56,8 +57,10 @@ sideEffects:
   serious: 美國仿單有加框警語：可能造成嚴重肝損傷和急性肝衰竭，曾有死亡案例。也可能出現血小板減少、血栓性微血管病變和心肌指標上升。FDA 在 2026-11-06 公告，正在調查腫瘤風險：上市後有病人長出腫瘤，其中兩例證實病毒載體的 DNA 插進了和癌症有關的 GLI1 基因。FDA 當時仍認為，核准用途的好處大於風險。
   src: label
 reimbursement:
-  taiwan: 有條件給付，2023 年 8 月起納入健保。衛福部資料列出的藥費是每人約 4,900 萬元，終身一次。2024 年的媒體報導指出，對象是 6 個月內的嬰兒。最新條件以健保署公告為準。
-  src: mohw-new-drugs
+  taiwan: 有條件給付，2023 年 8 月起納入健保，要先通過專案審查。健保署 2026-11-23 版規定的對象是治療時 6 個月以下、經基因確診的病人，SMN2 基因套數與症狀也要符合規定。用過 nusinersen 或 risdiplam、AAV9 抗體過高或依賴呼吸器的人除外。衛福部資料列出的藥費是每人約 4,900 萬元，終身一次。
+  src:
+  - nhi-rule
+  - mohw-new-drugs
 chainNotes:
 - 一次性治療讓「怎麼付錢」變成難題：費用集中在一次，效果卻要很多年才看得完整。
 - AAV 載體要用細胞生產，製程和一般抗體藥不同，需要專門的產線。
@@ -79,7 +82,8 @@ sources:
   url: https://www.ema.europa.eu/en/medicines/human/EPAR/zolgensma
   type: regulator
   lang: en
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
+  note: Itvisma 見 https://www.ema.europa.eu/en/medicines/human/EPAR/itvisma
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -110,7 +114,8 @@ sources:
   url: https://www.pmda.go.jp/files/000241236.pdf
   type: regulator
   lang: en
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
+  note: 適用對象見 PMDA 審查報告 https://www.pmda.go.jp/regenerative_medicines/2020/R20200407001/300242000_30200FZX00001_A100_2.pdf ；脊椎腔注射劑型見 2026 年度核准清單 https://www.pmda.go.jp/files/000283990.pdf
 - key: novartis-q3
   title: Novartis Q3 2026 Results（投資人簡報）
   publisher: 諾華（Novartis）
@@ -125,10 +130,18 @@ sources:
   url: https://www.mohw.gov.tw/dl-86348-4e861e44-891d-4ae6-bf96-8358e2ca08cb.html
   type: government
   lang: zh-TW
-  accessed: '2026-12-24'
-  note: 6 個月內嬰兒的給付對象，見工商時報 2024-08-15 報導：https://www.ctee.com.tw/news/20240815700001-430905
-asOf: '2026-12-24'
-lastVerified: '2026-12-24'
+  accessed: '2026-12-25'
+- key: nhi-rule
+  title: 藥品給付規定 1.6.7 Onasemnogene abeparvovec（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/1.6.7
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
 editorial:
   status: fact-checked
   author: writer-drugs

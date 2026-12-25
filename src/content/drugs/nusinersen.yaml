@@ -25,19 +25,19 @@ approvals:
 - market: EU
   status: approved
   date: '2017-05-30'
-  indication: 5q 型脊髓性肌肉萎縮症。高劑量療程在 2026 年 1 月核准。
+  indication: 5q 型脊髓性肌肉萎縮症。高劑量療程在 2026-01-09 核准。
   src: ema
 - market: JP
   status: approved
   date: '2017-07-03'
-  indication: 先核准用於嬰兒型，2017 年 9 月擴大適用範圍。高劑量療程在 2025-09-19 核准。
+  indication: 先核准用於嬰兒型，2017-09-22 擴大到脊髓性肌肉萎縮症，不再限嬰兒型。2022-03-28 再加上基因檢查預測會發病、但還沒有症狀的人。高劑量療程在 2025-09-19 核准。
   src: pmda-list
 - market: CN
   status: approved
   date: '2019-02'
   dateNote: 公司在 2019-02-28 公布
   indication: 5q 型脊髓性肌肉萎縮症
-  src: biocentury
+  src: nhsa-nus
 - market: TW
   status: approved
   date: '2019-01-22'
@@ -77,8 +77,10 @@ sideEffects:
   serious: 可能出現血小板減少、凝血異常與腎毒性，仿單要求用藥前先驗血和驗尿。也有嚴重低血鈉的個案。上市後有腦膜炎、水腦症和過敏反應的通報。
   src: label
 reimbursement:
-  taiwan: 健保有條件給付，適用對象逐步放寬：2023 年擴大到 3 歲內發病確診的人，2024 年 8 月再擴大到 18 歲以下發病確診的人，並取消開始治療時的上肢動作功能門檻。2026 年 1 月品項表的支付價是每瓶約 184 萬元。最新條件以健保署公告為準。
-  src: mohw-2024
+  taiwan: 健保有條件給付，要先通過專案審查。健保署 2026-11-23 版規定的對象是經基因檢測確認、由新生兒篩檢確診或 18 歲以下發病確診的病人；長時間依賴呼吸器的人除外。它和 risdiplam、基因治療原則上只能擇一。適用對象是逐步放寬的：2023 年擴大到 3 歲內發病，2024 年 8 月再擴大到 18 歲以下，並取消開始治療時的上肢動作功能門檻。2026 年 1 月品項表的支付價是每瓶約 184 萬元。
+  src:
+  - nhi-rule
+  - mohw-2024
 chainNotes:
 - 補足 SMN 蛋白的療法現在有三種路線：打進脊椎腔的 nusinersen、口服的 risdiplam、一次性的基因治療。付錢的人要比較的是長年累積的藥費和一次付清的藥費。2026 年 9 月，美國又核准作用在肌肉的抗體 apitegromab，給已經在用前兩類藥的人；台灣未核准。
 - 藥要由醫師做腰椎穿刺打進脊椎腔，所以醫院的人力和床位也是成本的一部分。
@@ -112,7 +114,7 @@ sources:
   type: regulator
   lang: en
   accessed: '2026-12-25'
-  note: 高劑量療程的歐盟核准見百健 2026-01-12 新聞稿：https://finviz.com/news/273867/biogen-receives-european-commission-approval-for-high-dose-regimen-of-spinraza-nusinersen-for-spinal-muscular-atrophy
+  note: 高劑量療程（新規格）的核准日見歐盟執委會藥品登記簿：https://ec.europa.eu/health/documents/community-register/html/h1188.htm
 - key: pmda-list
   title: List of Approved Drugs, April 2004 to June 2026
   publisher: 日本醫藥品醫療機器綜合機構（PMDA）
@@ -120,14 +122,14 @@ sources:
   type: regulator
   lang: en
   accessed: '2026-12-25'
-- key: biocentury
-  title: Biogen gets Chinese approval for Spinraza
-  publisher: BioCentury
-  url: https://www.biocentury.com/article/301117/biogen-gets-chinese-approval-for-spinraza
-  type: news
-  lang: en
-  published: '2019-02-28'
+- key: nhsa-nus
+  title: 2025年国家医保药品目录调整申报材料（公示版）：诺西那生钠注射液
+  publisher: 中國國家醫療保障局（百健申報）
+  url: https://www.nhsa.gov.cn/attach/Ypsn2025/YPSN202500089/YPSN202500089.pdf
+  type: government
+  lang: zh-CN
   accessed: '2026-12-25'
+  note: 列出說明書全部適應症與首次上市月份。2019-02-28 公布獲批見 BioCentury 報導：https://www.biocentury.com/article/301117/biogen-gets-chinese-approval-for-spinraza
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -146,6 +148,15 @@ sources:
   published: '2024-08-16'
   accessed: '2026-12-25'
   note: 2023 年的放寬見衛福部 2023-02-21 新聞：https://www.mohw.gov.tw/fp-6567-73704-1.html。支付價見全國法規資料庫附件二品項表（2026 年 1 月）：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060035
+- key: nhi-rule
+  title: 藥品給付規定 1.6.4 Nusinersen、risdiplam（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/1.6.4
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

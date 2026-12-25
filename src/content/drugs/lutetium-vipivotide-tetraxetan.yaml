@@ -22,19 +22,19 @@ approvals:
 - market: EU
   status: approved
   date: '2022-12-09'
-  indication: 用於 PSMA 陽性、已接受過荷爾蒙類藥物與化療的轉移性攝護腺癌。諾華曾申請把用途提前到化療之前，後來撤回。
+  indication: 和雄性素去除治療併用，用於 PSMA 陽性、病情惡化的轉移性去勢抗性攝護腺癌，限用過新型荷爾蒙藥和紫杉烷類化療的成人。諾華曾申請把用途提前到化療之前，2026-03-23 撤回申請。
   src: ema
 - market: JP
   status: approved
   date: '2025-09-19'
-  indication: 用於 PSMA 陽性的轉移性去勢抗性攝護腺癌。
+  indication: 先核准用於 PSMA 陽性、有遠處轉移的去勢抗性攝護腺癌。2026-11-16 擴大到 PSMA 陽性、有遠處轉移的攝護腺癌，包括對荷爾蒙治療仍有反應的病人。
   src: pmda
 - market: CN
   status: approved
-  date: '2025'
-  dateNote: 諾華年報只寫 2025 年，沒有列出日期
-  indication: 用於 PSMA 陽性的轉移性去勢抗性攝護腺癌，可在化療之前使用。
-  src: novartis-ar
+  date: 2025-11
+  dateNote: 諾華的申報資料只寫到 2025 年 11 月；新增用途的月份依諾華 2026 年第三季簡報
+  indication: 用於 PSMA 陽性的轉移性去勢抗性攝護腺癌，都限用過新型荷爾蒙藥後惡化的成人：一類適合延後化療，另一類也用過紫杉烷類化療。2026 年 8 月再核准和新型荷爾蒙藥併用，治療對荷爾蒙治療仍有反應的轉移性攝護腺癌。
+  src: nhsa-2026
 - market: TW
   status: approved
   date: '2025-01-23'
@@ -60,7 +60,13 @@ reimbursement:
 chainNotes:
 - 鎦-177 的半衰期約 6.6 天，產品從標定時間起只能保存 5 天。不能囤貨，工廠、運輸和醫院排程要一起對準。
 - 病人要先做 PSMA 影像檢查，確認腫瘤有這個標記，診斷和治療是一組。
-- 同樣要提前到化療之前使用，美國、日本和中國核准了，歐盟的審查意見則是資料不足，諾華在 2026 年 3 月撤回申請。各地主管機關對同一份資料的判斷可以不同。
+- text: 同樣要提前到化療之前使用，美國、日本和中國核准了，歐盟的審查意見則是資料不足，諾華在 2026 年 3 月撤回申請。2026 年下半年，美國、日本和中國又核准用於對荷爾蒙治療仍有反應的病人。各地主管機關對同一份資料的判斷可以不同。
+  src:
+  - fda-approval
+  - pmda
+  - nhsa-2026
+  - novartis-q3
+  - ema
 glossary:
 - radiopharmaceutical
 - target
@@ -87,7 +93,8 @@ sources:
   url: https://www.ema.europa.eu/en/medicines/human/EPAR/pluvicto
   type: regulator
   lang: en
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
+  note: 撤回申請的經過見 EMA 說明：https://www.ema.europa.eu/en/medicines/human/variation/pluvicto
 - key: nct03511664
   title: VISION（NCT03511664）
   publisher: ClinicalTrials.gov
@@ -109,16 +116,26 @@ sources:
   url: https://www.pmda.go.jp/files/000283995.pdf
   type: regulator
   lang: en
-  accessed: '2026-12-24'
-- key: novartis-ar
-  title: Novartis Annual Report 2025
+  accessed: '2026-12-25'
+  note: 2026-11-16 擴大用途見 PMDA 日文清單 https://www.pmda.go.jp/files/000283984.pdf 與審查報告 https://www.pmda.go.jp/drugs/2026/P20261124002/300242000_30700AMX00239_A100_1.pdf
+- key: nhsa-2026
+  title: 国家医保局 人力资源社会保障部关于印发《国家基本医疗保险、生育保险和工伤保险药品目录》以及《商业健康保险创新药品目录》（2026年）的通知
+  publisher: 中國國家醫療保障局
+  url: https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html
+  type: government
+  lang: zh-CN
+  published: '2026-11-14'
+  accessed: '2026-12-25'
+  note: 附件《商业健康保险创新药品目录》第 28 項逐字列出兩項去勢抗性攝護腺癌用途。2025 年 11 月首次上市見國家醫保局公開的申報資料：https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600594/YPSW202600594.pdf
+- key: novartis-q3
+  title: Novartis Q3 2026 Results（投資人簡報）
   publisher: 諾華（Novartis）
-  url: https://www.novartis.com/sites/novartis_com/files/novartis-annual-report-2025.pdf
-  type: annual-report
+  url: https://www.novartis.com/sites/novartis_com/files/q3-2026-investor-presentation.pdf
+  type: ir-presentation
   lang: en
-  published: '2026'
-  accessed: '2026-12-24'
-  note: 歐盟撤回申請的經過，見 EMA 說明：https://www.ema.europa.eu/en/medicines/human/variation/pluvicto
+  published: '2026-10-27'
+  accessed: '2026-12-25'
+  note: 寫明中國在 2026 年 8 月核准依據 PSMAddition 試驗的新用途；適用對象見諾華中國新聞稿（新浪轉載）https://news.sina.cn/sx/2026-08-26/detail-iniprcpy2257818.d.html
 - key: udn-2026
   title: 台灣泌尿科醫學會呼籲攝護腺癌精準放射標靶納入健保給付
   publisher: 聯合新聞網
@@ -127,8 +144,8 @@ sources:
   lang: zh-TW
   published: '2026-05-26'
   accessed: '2026-12-24'
-asOf: '2026-12-24'
-lastVerified: '2026-12-24'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
 editorial:
   status: fact-checked
   author: writer-drugs

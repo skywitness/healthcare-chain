@@ -28,19 +28,19 @@ approvals:
 - market: EU
   status: approved
   date: '2015-01-14'
-  indication: 首次核准用於斑塊性乾癬，目前還包括乾癬性關節炎、僵直性脊椎炎、化膿性汗腺炎和風濕性多肌痛症。
+  indication: 首次核准用於中重度斑塊性乾癬，現在 6 歲以上可用。之後增加的用途，都限先前治療效果不夠的病人：乾癬性關節炎、僵直性脊椎炎、X 光還看不出變化的中軸性脊椎關節炎、6 歲以上的兩種幼年型關節炎、12 歲以上的中重度化膿性汗腺炎，以及風濕性多肌痛症（類固醇效果不夠，或減量時復發）。
   src: ema-list
 - market: JP
   status: approved
   date: '2014-12-26'
-  indication: 首次核准用於現有治療效果不夠的斑塊性乾癬與乾癬性關節炎。2018-12-21 增加僵直性脊椎炎。
+  indication: 首次核准用於現有治療效果不夠的斑塊性乾癬與乾癬性關節炎。之後增加膿皰性乾癬（2015-12-21）、僵直性脊椎炎（2018-12-21）和 X 光還看不出變化的中軸性脊椎關節炎（2020-08-21），同樣限現有治療效果不夠的病人。
   src: pmda-list
 - market: CN
   status: approved
   date: 2019-03
-  dateNote: 諾華公告只寫到月份
-  indication: 首次核准用於中重度斑塊性乾癬。2020 年 4 月增加僵直性脊椎炎。
-  src: novartis-cn
+  dateNote: 諾華送交國家醫保局的資料只寫到月份
+  indication: 首次核准用於中重度斑塊性乾癬，現在 6 歲以上可用。之後增加成人的僵直性脊椎炎（2020 年 4 月）、乾癬性關節炎、中重度化膿性汗腺炎，以及 X 光還看不出變化的中軸性脊椎關節炎（2026-02-02）。其中三種關節炎都限先前治療效果不夠的病人。
+  src: nhsa
 - market: TW
   status: approved
   date: '2015-08-26'
@@ -82,8 +82,8 @@ patent:
   text: 美國 Medicare 只和「還沒有學名藥或生物相似藥競爭」的藥談價，Cosentyx 在 2026 年談定。30 天份的價格是 2,600 美元，比 2025 年同樣份量的藥費總額（折扣前）少 67%，2028-01-01 生效。
   src: cms-2028
 reimbursement:
-  taiwan: 有條件給付，包括乾癬、乾癬性關節炎、僵直性脊椎炎、兒童接骨點發炎相關關節炎，以及 2025 年 7 月加入的化膿性汗腺炎，都要先通過事前審查。2026-12-01 起，乾癬新增 2 年的生物製劑減量療程，也取消用滿 6 個月要換回免疫抑制劑的限制。
-  src: nhi
+  taiwan: 有條件給付，都要先通過事前審查，也都限傳統治療效果不夠或無法接受的病人。項目包括中重度乾癬、乾癬性關節炎、僵直性脊椎炎、6 歲以上的接骨點發炎相關關節炎，以及 2025 年 7 月加入的成人中重度化膿性汗腺炎。以前有部分乾癬病人用滿 6 個月要換回免疫抑制劑，這項限制在 2026-12-01 取消，只有紅皮症型還保留。同一天新增的 2 年減量療程只適用兩種生物相似藥（Erelzi 和 Yuflyma），不包括它。
+  src: [nhi-psoriasis, mohw-dec, nhi]
 chainNotes:
 - 日本在 2014 年 12 月先核准，歐盟和美國在隔年 1 月跟上，三地相差不到一個月。
 - 台灣許可證列出的原料藥製造廠在法國和奧地利，都是諾華自己的工廠。
@@ -124,14 +124,15 @@ sources:
   type: regulator
   lang: en
   accessed: '2026-12-25'
-- key: novartis-cn
-  title: 诺华可善挺（司库奇尤单抗）强直性脊柱炎适应症获批
-  publisher: 諾華中國（美通社）
-  url: https://www.prnasia.com/story/278715-1.shtml
-  type: press-release
+- key: nhsa
+  title: 2026年国家医保药品目录调整申报材料（公示版）：司库奇尤单抗注射液
+  publisher: 中國國家醫療保障局
+  url: https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600262/YPSN202600262.pdf
+  type: government
   lang: zh-CN
-  published: '2020-04-28'
+  published: '2026-06-10'
   accessed: '2026-12-25'
+  note: 僵直性脊椎炎用途的核准見諾華中國 2020-04-28 新聞稿：https://www.prnasia.com/story/278715-1.shtml
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -178,7 +179,24 @@ sources:
   lang: zh-TW
   published: '2026-08-24'
   accessed: '2026-12-25'
-  note: 附件二與附件六是 2026 年 1 月的公告內容。2026-12-01 起放寬自體免疫疾病生物製劑的內容，見衛福部 2026-11-30 新聞稿 https://www.mohw.gov.tw/cp-16-88633-1.html
+  note: 附件二與附件六是 2026 年 1 月的公告內容。
+- key: nhi-psoriasis
+  title: 藥品給付規定 8.2.4.6.1 乾癬（健保署 2026-11-23 版）
+  publisher: 健保署條文，成大醫院血液科網站逐字轉載
+  url: https://nhi.hematology.tw/d/8.2.4.6.1
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。化膿性汗腺炎見 8.2.4.14：https://nhi.hematology.tw/d/8.2.4.14
+- key: mohw-dec
+  title: 健保放寬自體免疫疾病等多項藥品規定 再提升治療可近性
+  publisher: 衛生福利部
+  url: https://www.mohw.gov.tw/cp-16-88633-1.html
+  type: government
+  lang: zh-TW
+  published: '2026-11-30'
+  accessed: '2026-12-25'
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

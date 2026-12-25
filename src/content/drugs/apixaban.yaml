@@ -26,7 +26,7 @@ approvals:
 - market: EU
   status: approved
   date: '2011-05-18'
-  indication: 髖或膝關節置換術後預防靜脈血栓、非瓣膜性心房顫動病人預防中風，以及深部靜脈栓塞與肺栓塞的治療和預防復發
+  indication: 成人髖或膝關節置換術後預防靜脈血栓、有中風風險因子的非瓣膜性心房顫動成人預防中風與全身性栓塞，以及深部靜脈栓塞與肺栓塞的治療和預防復發。靜脈血栓的治療和預防復發，也可用於出生滿 28 天到未滿 18 歲的病人
   src: ema
 - market: JP
   status: approved
@@ -71,8 +71,8 @@ patent:
   text: 美國 FDA 在 2019-12-23 就核准了頭兩個學名藥，但專利官司由原廠勝訴。必治妥施貴寶在 2021 年表示，學名藥最早要到 2028-04-01 才能在美國上市。
   src: bms-patent
 reimbursement:
-  taiwan: 2026 年 1 月的健保品項表有原廠的艾必克凝，也有學名藥安必莎。
-  src: nhi
+  taiwan: 有條件給付。非瓣膜性心房顫動的病人至少要符合一項條件，例如曾中風或全身性栓塞、有症狀的心臟衰竭、75 歲以上，或 65 歲以上又有糖尿病、高血壓或冠狀動脈疾病。深部靜脈栓塞與肺栓塞的治療和預防復發也有給付。2026 年 1 月的健保品項表有原廠的艾必克凝，也有學名藥安必莎。
+  src: [nhi, nhi-rules]
 chainNotes:
 - 「核准」不等於「上市」。美國在 2019 年就核准 apixaban 學名藥，但卡在專利，要等到 2028 年以後才可能上市；台灣則在 2019 年 12 月就發出學名藥許可證，2026 年已列入健保品項。
 - 它是美國聯邦醫保第一批談判的 10 種藥之一。2026 年起，30 天用量的談判價是 231 美元，2023 年牌價是 521 美元。
@@ -115,6 +115,7 @@ sources:
   type: regulator
   lang: en
   accessed: '2026-12-25'
+  note: EMA 的委員會在 2026-12-10 建議把兒童用途從滿 28 天擴大到出生起，還要等歐盟執委會決定：https://www.ema.europa.eu/en/medicines/human/variation/eliquis
 - key: pmda-list
   title: List of Approved Drugs, April 2004 to June 2026
   publisher: 日本醫藥品醫療機器綜合機構（PMDA）
@@ -129,6 +130,7 @@ sources:
   type: news
   lang: other
   accessed: '2026-12-25'
+  note: 中國醫藥（600056）2026-06-08 的公告寫的主要用途仍是同一項（東方財富網轉載）：https://finance.eastmoney.com/a/202606083763642976.html
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -146,6 +148,15 @@ sources:
   published: '2026-08-24'
   accessed: '2026-12-25'
   note: 附件二是 2026 年 1 月的公告內容
+- key: nhi-rules
+  title: 藥品給付規定 2.1.4.3 Apixaban（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/2.1.4.3
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文。條文最近一次修訂是 2022-02-01
 - key: aristotle
   title: Apixaban versus warfarin in patients with atrial fibrillation
   publisher: New England Journal of Medicine

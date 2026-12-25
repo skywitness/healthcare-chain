@@ -36,7 +36,7 @@ approvals:
 - market: JP
   status: approved
   date: '2021-06-23'
-  indication: 預防偏頭痛發作
+  indication: 預防成人的偏頭痛發作，限每月發作多次或慢性偏頭痛，而且做過其他處理後，日常生活仍受影響的病人
   src: pmda-list
 - market: CN
   status: approved
@@ -73,8 +73,8 @@ sideEffects:
   serious: 上市後有過敏性休克與血管性水腫、需要住院甚至手術的嚴重便秘、血壓升高，以及雷諾氏現象的通報。
   src: label
 reimbursement:
-  taiwan: 健保有條件給付。2026 年 1 月的品項表有艾久維，支付價 9,495 元；給付對象是難治型的慢性偏頭痛。條件以健保署公告為準。
-  src: nhi
+  taiwan: 健保有條件給付，用於預防慢性偏頭痛，要先通過事前審查，並由神經內科或神經外科專科醫師處方。病人要符合慢性偏頭痛的診斷，而且用過三種以上預防藥物仍無效或無法耐受。頭痛天數較少的陣發性偏頭痛不在給付範圍。2026 年 1 月的健保價是 9,495 元。
+  src: [nhi, nhi-rules]
 chainNotes:
 - 安慰劑組的頭痛天數也會減少，所以看偏頭痛藥的效果，要看和安慰劑相差幾天，不能只看用藥前後的變化。
 - 從台灣許可證看得到抗體藥的分工：原料藥由韓國 Celltrion 製造，德國 Vetter 充填成品，再由德國 Merckle 做次包裝。
@@ -114,6 +114,7 @@ sources:
   type: regulator
   lang: en
   accessed: '2026-12-25'
+  note: 適用病人的條件見審查報告：https://www.pmda.go.jp/drugs/2021/P20210625001/180078000_30300AMX00279_A100_1.pdf
 - key: cn-pr
   title: 神基製藥旗下偏頭痛創新產品艾久維夫瑞奈珠單抗注射液成功納入2026國家醫保藥品目錄
   publisher: 神基製藥（美通社，Macau Business 刊登）
@@ -122,6 +123,7 @@ sources:
   lang: zh-TW
   published: '2026-11-14'
   accessed: '2026-12-25'
+  note: 中國醫保局 2026 年公布的申報資料也寫 2026 年 6 月上市、用於成人偏頭痛的預防性治療：https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600378/YPSW202600378.pdf
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -139,7 +141,16 @@ sources:
   lang: zh-TW
   published: '2026-08-24'
   accessed: '2026-12-25'
-  note: 附件二與附件六是 2026 年 1 月的公告內容。給付對象為難治型慢性偏頭痛，見奇美醫院醫師說明（2024-09-30）：https://n.yam.com/Article/20240930370169
+  note: 附件二是 2026 年 1 月的公告內容
+- key: nhi-rules
+  title: 藥品給付規定 1.6.5 galcanezumab、fremanezumab（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/1.6.5
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用逐字轉載的條文
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

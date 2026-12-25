@@ -31,19 +31,19 @@ approvals:
 - market: EU
   status: approved
   date: '2019-04-26'
-  indication: 首次核准用於斑塊性乾癬，目前還包括乾癬性關節炎、克隆氏症和潰瘍性結腸炎。
+  indication: 首次核准用於成人中重度斑塊性乾癬，2026-06-19 擴大到 6 歲以上。目前還包括成人的乾癬性關節炎，以及中重度克隆氏症和潰瘍性結腸炎，這三種都限先前治療無效或無法耐受的病人。
   src: ema-list
 - market: JP
   status: approved
   date: '2019-03-26'
-  indication: 首次核准用於斑塊性乾癬、乾癬性關節炎、膿皰性乾癬和乾癬性紅皮症。2022-09-26 增加克隆氏症，2024-06-24 增加潰瘍性結腸炎。
+  indication: 首次核准用於斑塊性乾癬、乾癬性關節炎、膿皰性乾癬和乾癬性紅皮症，2026-09-16 再核准用於兒童。2022-09-26 增加中重度克隆氏症，2023-05-25 增加掌蹠膿皰症，2024-06-24 增加中重度潰瘍性結腸炎。全部都限既有治療效果不足的病人。
   src: pmda-list
 - market: CN
   status: approved
   date: 2025-03
-  dateNote: 媒體報導的日期是 2025-03-10
-  indication: 在中國首次核准的是中重度克隆氏症，不是乾癬。2026 年 1 月增加潰瘍性結腸炎。
-  src: zhitong
+  dateNote: 國家醫保局公示的申報資料寫的首次上市時間
+  indication: 在中國首次核准的是成人中重度克隆氏症，不是乾癬。2026-01-14 增加成人中重度潰瘍性結腸炎。兩種都限傳統治療或生物製劑效果不足、或無法耐受的病人。
+  src: nhsa-cn
 - market: TW
   status: approved
   date: '2019-09-27'
@@ -86,8 +86,8 @@ patent:
   text: 艾伯維 2026 年第三季的 Skyrizi 營收是 57.8 億美元，比前一年同季多 22.7%；過去的主力 Humira 剩 6.8 億美元，少了 31.2%。Humira 已經有很多生物相似藥，公司靠 Skyrizi 和 Rinvoq 補上。
   src: abbvie-q3
 reimbursement:
-  taiwan: 有條件給付，用於乾癬、乾癬性關節炎和 16 歲以上的克隆氏症，都要先通過事前審查。2026 年 1 月的給付規定，潰瘍性結腸炎的部分還沒有列入它。2026-12-01 起，克隆氏症的生物製劑療程延長到 2 年，乾癬也新增 2 年的減量療程。
-  src: nhi
+  taiwan: 有條件給付，都要先通過事前審查。乾癬限中重度，而且照光和其他全身治療無效、或因醫療因素無法接受的病人；乾癬性關節炎限傳統藥物無效的病人，周邊關節型還要先用過其他生物製劑等藥物；克隆氏症限 16 歲以上，傳統藥物治療無效或副作用嚴重等情形的病人。潰瘍性結腸炎和掌蹠膿皰症的給付規定沒有列入它。2026-12-01 起，健保把克隆氏症的生物製劑療程延長到 2 年，也新增乾癬的 2 年減量療程，但條文只適用指定的幾種生物相似藥，不包括它。
+  src: [nhi-crohn, nhi-psoriasis, nhi]
 chainNotes:
 - 台灣許可證列出的工廠分散在好幾國：德國的百靈佳殷格翰，艾伯維在美國、新加坡、德國和義大利的廠，還有義大利的代工廠 Patheon。一支針要經過很多家工廠。
 - 皮下注射用的隨身注射器、注射筆和針筒，各有自己的充填和包裝廠。生物藥的產能，不只看抗體做了多少。
@@ -121,6 +121,7 @@ sources:
   type: regulator
   lang: en
   accessed: '2026-12-25'
+  note: 兒童乾癬的核准日期，見 EMA 的核准後程序紀錄：https://www.ema.europa.eu/en/documents/procedural-steps-after/skyrizi-epar-procedural-steps-taken-scientific-information-after-authorisation_en.pdf
 - key: pmda-list
   title: List of Approved Drugs, April 2004 to June 2026
   publisher: 日本醫藥品醫療機器綜合機構（PMDA）
@@ -128,14 +129,16 @@ sources:
   type: regulator
   lang: en
   accessed: '2026-12-25'
-- key: zhitong
-  title: 艾伯维利生奇珠单抗新适应症在华获批 用于治疗溃疡性结肠炎
-  publisher: 智通財經（老虎社區轉載）
-  url: https://www.itiger.com/news/2605145750
-  type: news
+  note: 2026-09-16 的兒童核准見 PMDA 2026 年度日文清單：https://www.pmda.go.jp/files/000283984.pdf
+- key: nhsa-cn
+  title: 2026年国家医保药品目录调整申报材料（公示版）：利生奇珠单抗注射液
+  publisher: 艾伯維申報，中國國家醫療保障局公示
+  url: https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600146/YPSN202600146.pdf
+  type: government
   lang: zh-CN
-  published: 2026-01
+  published: '2026-06'
   accessed: '2026-12-25'
+  note: 首次核准時的用途見 2025 年的申報資料：https://www.nhsa.gov.cn/attach/Ypsn2025/YPSW202500473/YPSW202500473.pdf。國家醫保目錄 2026 年版第 334、335 項的適用對象相同：https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -185,6 +188,24 @@ sources:
   published: '2026-08-24'
   accessed: '2026-12-25'
   note: 附件二與附件六是 2026 年 1 月的公告內容。2026-12-01 起放寬自體免疫疾病生物製劑的內容，見衛福部 2026-11-30 新聞稿 https://www.mohw.gov.tw/cp-16-88633-1.html
+- key: nhi-crohn
+  title: 藥品給付規定 8.2.4.7 克隆氏症生物製劑（健保署 2026-11-23 版）
+  publisher: 健保署條文，成大醫院血液科網站逐字轉載
+  url: https://nhi.hematology.tw/d/8.2.4.7
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文。潰瘍性結腸炎為 8.2.4.9（https://nhi.hematology.tw/d/8.2.4.9），掌蹠膿皰症為 8.2.4.11（https://nhi.hematology.tw/d/8.2.4.11），兩節都沒有列出 risankizumab。
+- key: nhi-psoriasis
+  title: 藥品給付規定 8.2.4.6 乾癬生物製劑（健保署 2026-11-23 版）
+  publisher: 健保署條文，成大醫院血液科網站逐字轉載
+  url: https://nhi.hematology.tw/d/8.2.4.6
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文。乾癬性關節炎為 8.2.4.4（https://nhi.hematology.tw/d/8.2.4.4）與 8.2.4.5（https://nhi.hematology.tw/d/8.2.4.5）。
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

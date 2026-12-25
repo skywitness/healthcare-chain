@@ -28,7 +28,7 @@ approvals:
 - market: EU
   status: approved
   date: '2021-11-22'
-  indication: 華氏巨球蛋白血症、邊緣區淋巴瘤、慢性淋巴球性白血病，以及和另一種抗體藥併用的濾泡性淋巴瘤。
+  indication: 慢性淋巴球性白血病；華氏巨球蛋白血症，限治療過、或第一線但不適合化學免疫治療的人；用過抗 CD20 藥物的邊緣區淋巴瘤；以及和 obinutuzumab 併用、治療過至少兩次的復發或難治濾泡性淋巴瘤。
   src: ema
 - market: JP
   status: approved
@@ -39,7 +39,7 @@ approvals:
   status: approved
   date: 2020-06
   dateNote: 百濟神州於 2020-06-03 公告
-  indication: 用於治療過的慢性淋巴球性白血病與被套細胞淋巴瘤。最初是附條件核准，2023 年轉為常規核准。
+  indication: 首次以附條件方式核准，用於治療過的慢性淋巴球性白血病與被套細胞淋巴瘤；慢性淋巴球性白血病這項在 2023 年 4 月轉為常規核准。現在慢性淋巴球性白血病和華氏巨球蛋白血症都不限治療過的人，被套細胞淋巴瘤仍限治療過的人。2024 年再增加和 obinutuzumab 併用、治療過至少兩線的濾泡性淋巴瘤，核准時是附條件核准。
   src: bg-cn
 - market: TW
   status: approved
@@ -79,8 +79,10 @@ sideEffects:
   serious: 嚴重或致命的出血、感染、血球減少、心律不整、肝毒性，以及發生第二種癌症。
   src: label
 reimbursement:
-  taiwan: 有條件給付。被套細胞淋巴瘤、華氏巨球蛋白血症和濾泡性淋巴瘤都要先用過其他治療；慢性淋巴球性白血病在 2025 年 10 月擴大，依 17p 缺失、IGHV 基因狀態和先前治療的次數決定能不能申請。健保規定同類的三種 BTK 抑制劑只能選一種，除非受不了副作用才能互換。
-  src: nhi-rule
+  taiwan: 有條件給付，要先通過審查。被套細胞淋巴瘤要先用過其他治療；華氏巨球蛋白血症限化學免疫治療後復發的人；濾泡性淋巴瘤限用過至少兩線治療的人，並和 obinutuzumab 併用；慢性淋巴球性白血病在 2025 年 10 月納入，依 17p 缺失、IGHV 基因狀態和先前治療的次數決定能不能申請。2026-11-23 版的規定沒有列入邊緣區淋巴瘤。健保規定同類的三種 BTK 抑制劑只能選一種，除非受不了副作用才能互換。
+  src:
+  - nhi-rule
+  - nhi-2026
 chainNotes:
 - 它的研發公司在中國起家，卻在 2019 年先拿到美國核准，2020 年才在中國核准。新藥公司選在哪裡先送件，會影響整個上市計畫。
 - ALPINE 直接拿同類藥當對照組。同一類藥有好幾個時，醫師和保險都想知道差別在哪裡，這種「頭對頭」試驗就有參考價值，但公司也要承擔輸掉的風險。
@@ -128,7 +130,7 @@ sources:
   lang: en
   published: '2020-06-03'
   accessed: '2026-12-25'
-  note: 2023 年由附條件核准轉為常規核准，見 AJMC 報導：https://www.ajmc.com/view/china-approves-zanubrutinib-in-treatment-naive-cll-sll-and-waldenstr-m-macroglobulinemia
+  note: 2023 年轉為常規核准與增加第一線用途，見公司 2023-05-06 新聞稿 https://www.biospace.com/beigene-receives-new-approvals-for-brukinsa-zanubrutinib-in-china ；目前的適用對象對照中國國家醫保局 2026 年藥品目錄 https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html ；濾泡性淋巴瘤附條件核准見 Fineline 2024-05-14 報導 https://flcube.com/?p=3835
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -155,6 +157,15 @@ sources:
   published: 2026-04
   accessed: '2026-12-25'
   note: 2025 年 10 月擴大給付的說明見工商時報：https://www.ctee.com.tw/news/20251113701849-431401
+- key: nhi-2026
+  title: 藥品給付規定 9.104 Zanubrutinib（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/9.104
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

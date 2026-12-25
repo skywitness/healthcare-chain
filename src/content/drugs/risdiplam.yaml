@@ -35,13 +35,13 @@ approvals:
 - market: JP
   status: approved
   date: '2021-06-23'
-  indication: 脊髓性肌肉萎縮症。2024-09-24 起擴大到 2 個月以下的嬰兒。
+  indication: 脊髓性肌肉萎縮症。2024-09-24 起擴大到還沒有症狀、但基因檢測預測會發病的人，以及未滿 2 個月的嬰兒。
   src: pmda-list
 - market: CN
   status: approved
   date: '2021-06'
-  dateNote: 媒體報導的核准月份
-  indication: 核准時用於 2 個月以上的病人；國家醫保目錄 2025 年版寫的是 16 日齡以上。
+  dateNote: 國家醫保局公示的申報資料寫的首次上市時間
+  indication: 核准時用於 2 個月以上的脊髓性肌肉萎縮症病人；國家醫保目錄 2025 年版和 2026 年版寫的都是 16 日齡以上。
   src: nrdl
 - market: TW
   status: approved
@@ -82,8 +82,8 @@ sideEffects:
   serious: 上市後有皮膚血管炎的通報，停藥後恢復。第一型嬰兒的試驗中有 6 名死亡，另有 1 名退出後死亡。這個試驗沒有對照組；仿單引用過去的病程，這類嬰兒沒有治療時，最多約四分之一能不靠長期呼吸器活過 14 個月大。
   src: label
 reimbursement:
-  taiwan: 健保有條件給付，口服溶液在 2023 年 4 月起納入，2024 年 8 月放寬到 18 歲以下發病確診的人。2026 年 6 月起刪除「治療年齡大於 2 個月」的限制，並新增膜衣錠；口服溶液每人一年藥費約 622 萬元，膜衣錠約 566 萬元。
-  src: udn-sma
+  taiwan: 健保有條件給付，口服溶液在 2023 年 4 月起納入。對象是基因檢測確認、經國民健康署認定的病人，要符合兩種情況之一：新生兒篩檢確診，或 18 歲以下發病確診（2024 年 8 月放寬）。長時間依賴呼吸器的病人不包括在內，每案都要送專案審查，和 nusinersen、onasemnogene abeparvovec 只能擇一。2026 年 6 月起刪除「治療年齡大於 2 個月」的限制，並新增膜衣錠；口服溶液每人一年藥費約 622 萬元，膜衣錠約 566 萬元。
+  src: [nhi-2026, udn-sma]
 chainNotes:
 - 口服藥可以在家吃，省下反覆住院和腰椎穿刺，這是它和注射藥競爭的主要理由。
 - 新藥收入會往上游流：PTC Therapeutics 公布 2026 年第三季從這個藥收到 8,170 萬美元權利金。
@@ -126,6 +126,7 @@ sources:
   type: regulator
   lang: en
   accessed: '2026-12-25'
+  note: 2024 年擴大用途的內容見 PMDA 審查報告（日文）：https://www.pmda.go.jp/drugs/2024/P202410001002/450045000_30300AMX00294_A100_1.pdf
 - key: nrdl
   title: 国家基本医疗保险、生育保险和工伤保险药品目录（2025 年）（含本市医保支付办法）
   publisher: 上海市醫療保障局
@@ -133,7 +134,7 @@ sources:
   type: government
   lang: zh-CN
   accessed: '2026-12-25'
-  note: 第 317 項。核准月份與適用年齡見 https://www.pharnexcloud.com/zixun/sx_3663 與 https://www.phirda.com/artilce_25241.html
+  note: 第 317 項。2026 年版（2027-01-01 起執行）第 364 項的文字相同，見中國國家醫保局：https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html。首次上市時間見該局公示的 2026 年申報資料：https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600239/YPSN202600239.pdf。核准時的適用年齡見《醫藥經濟報》2021-08-26 訪問藥審中心的報導：https://www.phirda.com/artilce_25241.html
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -151,6 +152,15 @@ sources:
   published: '2026-06-01'
   accessed: '2026-12-25'
   note: 2023 年 4 月納入給付見衛福部資料：https://www.mohw.gov.tw/dl-86348-4e861e44-891d-4ae6-bf96-8358e2ca08cb.html；2024 年 8 月的放寬見衛福部新聞：https://www.mohw.gov.tw/cp-2704-79655-1.html
+- key: nhi-2026
+  title: 藥品給付規定 1.6.4 Nusinersen、risdiplam（健保署 2026-11-23 版）
+  publisher: 健保署條文，成大醫院血液科網站逐字轉載
+  url: https://nhi.hematology.tw/d/1.6.4
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

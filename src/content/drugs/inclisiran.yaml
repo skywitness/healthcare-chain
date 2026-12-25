@@ -25,7 +25,7 @@ approvals:
 - market: EU
   status: approved
   date: '2020-12-09'
-  indication: 用於成人原發性高膽固醇血症或混合型血脂異常。
+  indication: 成人原發性高膽固醇血症或混合型血脂異常，以及 12 歲以上異合子家族性高膽固醇血症；都限 statin 用到可耐受上限仍未達標，或不能用 statin 的人。
   src: ema
 - market: JP
   status: approved
@@ -35,7 +35,7 @@ approvals:
 - market: CN
   status: approved
   date: '2023-08-22'
-  indication: 成人原發性高膽固醇血症或混合型血脂異常，作為飲食之外的輔助治療
+  indication: 成人原發性高膽固醇血症或混合型血脂異常，作為飲食之外的輔助治療，限 statin 用到可耐受上限仍未達標，或不能用 statin 的人
   src: nhsa
 - market: TW
   status: approved
@@ -75,8 +75,8 @@ sideEffects:
   serious: 曾有過敏反應的報告，包括全身性過敏和血管性水腫。曾對這個藥嚴重過敏的人不能使用。
   src: label
 reimbursement:
-  taiwan: 2026 年 1 月的健保品項表沒有樂脂益，本站也沒有查到之後納入給付的公告。同樣針對 PCSK9 的抗體藥 evolocumab 和 alirocumab 則有條件給付。
-  src: nhi
+  taiwan: 2026-12-01 起有條件給付，要先通過事前審查。對象是發生重大心血管事件後一年內、用過 statin 等降血脂藥，LDL 仍高於 100 mg/dL 的成人。同樣針對 PCSK9 的抗體藥 evolocumab 和 alirocumab，對心血管事件病人的條件相同，但不能和它同時使用。
+  src: nhi-rules
 chainNotes:
 - 它先用膽固醇數值取得核准，能不能減少心臟病與中風，要靠 ORION-4 這種長期試驗回答。看新聞時要分清楚這兩件事。
 - RNA 藥物的原料是合成的核酸，和傳統小分子、抗體都是不同的供應鏈。
@@ -106,14 +106,15 @@ sources:
   url: https://www.ema.europa.eu/en/medicines/human/EPAR/leqvio
   type: regulator
   lang: en
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
+  note: 適應症以現行產品資訊為準，網頁上的適應症摘要較舊：https://www.ema.europa.eu/en/documents/product-information/leqvio-epar-product-information_en.pdf
 - key: pmda-list
   title: 'List of Approved Drugs, April 2004 to June 2026'
   publisher: 日本醫藥品醫療機器綜合機構（PMDA）
   url: https://www.pmda.go.jp/files/000283995.pdf
   type: regulator
   lang: en
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
 - key: nhsa
   title: '英克司兰钠注射液（乐可为）2025年国家医保药品目录调整申报幻灯片'
   publisher: 中國國家醫療保障局
@@ -121,7 +122,7 @@ sources:
   type: government
   lang: zh-CN
   published: '2025'
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
 - key: orion4
   title: 'Inclisiran Reduces Cardiovascular Events in ORION-4 Outcomes Trial'
   publisher: HCPLive
@@ -130,15 +131,15 @@ sources:
   lang: en
   published: '2026-11-23'
   accessed: '2026-12-24'
-- key: nhi
-  title: '全民健康保險藥物給付項目及支付標準（附件二品項表、附件六給付規定）'
-  publisher: 全國法規資料庫
-  url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060035
+- key: nhi-rules
+  title: 藥品給付規定 2.6.4.3 inclisiran（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/2.6.4.3
   type: law
   lang: zh-TW
-  published: '2026-08-24'
-  accessed: '2026-12-24'
-  note: '附件二與附件六是 2026 年 1 月的公告內容'
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用逐字轉載的條文。evolocumab 見 https://nhi.hematology.tw/d/2.6.4.1 ，alirocumab 見 https://nhi.hematology.tw/d/2.6.4.2
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -147,8 +148,8 @@ sources:
   lang: zh-TW
   published: 2026-12
   accessed: '2026-12-24'
-asOf: '2026-12-24'
-lastVerified: '2026-12-24'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
 editorial:
   status: fact-checked
   author: writer-drugs

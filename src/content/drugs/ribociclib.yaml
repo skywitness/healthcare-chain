@@ -24,7 +24,7 @@ approvals:
 - market: EU
   status: approved
   date: '2017-08-22'
-  indication: 荷爾蒙受體陽性、HER2 陰性的晚期乳癌，以及復發風險高的早期乳癌手術後輔助治療。
+  indication: 用於荷爾蒙受體陽性、HER2 陰性的乳癌，都要和荷爾蒙治療併用：女性的局部晚期或轉移性乳癌，以及復發風險高的早期乳癌手術後輔助治療。
   src: ema
 - market: JP
   status: not-approved
@@ -33,7 +33,7 @@ approvals:
 - market: CN
   status: approved
   date: '2023-01-19'
-  indication: 首次核准用於停經前或正要停經、荷爾蒙受體陽性且 HER2 陰性的晚期乳癌。
+  indication: 首次核准用於停經前或正要停經的女性，和芳香環轉化酶抑制劑併用，當作荷爾蒙受體陽性、HER2 陰性局部晚期或轉移性乳癌的第一個荷爾蒙治療。國家醫保目錄 2026 年版列出的用途，已不限停經狀態，也包括復發風險高的早期乳癌輔助治療。
   src: cde
 - market: TW
   status: approved
@@ -64,8 +64,8 @@ sideEffects:
   serious: 間質性肺病或肺炎、嚴重皮膚反應、心律變化（QT 延長）、肝毒性和嚴重的嗜中性球減少。
   src: label
 reimbursement:
-  taiwan: 有條件給付。轉移性乳癌已有給付，2026 年 12 月起放寬轉移性乳癌的療程限制，並新增復發風險高的早期乳癌手術後輔助治療。詳細條件以健保署公告為準。
-  src: mohw-2026
+  taiwan: 有條件給付，用藥前要先通過審查，對象都是荷爾蒙受體陽性、HER2 陰性的乳癌。已轉移的病人可以申請，但有中樞神經轉移、器官危急症狀，或只轉移到骨頭的人不包括在內。2026 年 12 月起，放寬轉移性乳癌的療程限制，並新增復發風險高的早期乳癌手術後輔助治療，要和芳香環轉化酶抑制劑併用。之後的異動以健保署公告為準。
+  src: [nhi-2026, mohw-2026]
 chainNotes:
 - 用途從晚期往前移到手術後，用藥的人數和時間都會增加。NATALEE 收了 5,101 人，其中多數人即使只用荷爾蒙治療，3 年內也沒有復發，所以要很多人、很長時間才看得出差別，試驗的規模和費用也跟著變大。
 - 美國聯邦醫療保險把 Kisqali 選進 2028 年適用的藥價談判名單。2024 年 11 月到 2025 年 10 月，這項保險在它上面花了約 15.8 億美元，約 1.7 萬人使用。
@@ -116,6 +116,7 @@ sources:
   lang: zh-CN
   published: 2023-09
   accessed: '2026-12-25'
+  note: 之後增加的用途，見中國國家醫保局公布的國家醫保目錄 2026 年版（2027-01-01 起執行）第 199 項：https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -132,6 +133,15 @@ sources:
   lang: zh-TW
   published: '2026-12-03'
   accessed: '2026-12-25'
+- key: nhi-2026
+  title: 藥品給付規定 9.72 CDK4/6 抑制劑（健保署 2026-11-23 版）
+  publisher: 健保署條文，成大醫院血液科網站逐字轉載
+  url: https://nhi.hematology.tw/d/9.72
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

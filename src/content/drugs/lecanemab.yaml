@@ -26,18 +26,18 @@ approvals:
 - market: EU
   status: approved
   date: '2025-04-15'
-  indication: 用於早期阿茲海默症，限沒有或只有一個 ApoE4 基因的人，因為有兩個 ApoE4 的人副作用風險較高。
+  indication: 用於早期阿茲海默症的成人（輕度認知障礙或輕度失智），要先確認腦中有類澱粉蛋白，而且限沒有或只有一個 ApoE4 基因的人，因為有兩個 ApoE4 的人副作用風險較高。
   src: ema
 - market: JP
   status: approved
   date: '2023-09-25'
-  indication: 延緩阿茲海默症引起的輕度認知障礙與輕度失智的惡化
+  indication: 延緩阿茲海默症引起的輕度認知障礙與輕度失智的惡化。皮下注射劑型在 2026-09-16 核准。
   src: pmda-list
 - market: CN
   status: approved
   date: '2024-01-09'
   dateNote: 公司公布日
-  indication: 阿茲海默症引起的輕度認知障礙與輕度失智
+  indication: 阿茲海默症引起的輕度認知障礙與輕度失智。皮下注射劑型也已核准（公司 2026-09-03 公布），可以從治療一開始就用。
   src: eisai-cn
 - market: TW
   status: approved
@@ -59,8 +59,10 @@ sideEffects:
   serious: 美國仿單有加框警語：ARIA 可能嚴重甚至致命。試驗中用藥組有 21% 出現影像變化，安慰劑組為 9%；直徑超過 1 公分的腦出血分別為 0.7% 與 0.1%。
   src: label
 reimbursement:
-  taiwan: 2026 年 1 月的健保品項表沒有樂意保，本站也沒有查到之後納入給付的公告。
-  src: nhi
+  taiwan: 2026 年 1 月的健保品項表沒有樂意保，健保署 2026-11-23 版的失智症用藥給付規定也沒有列出，本站沒有查到之後納入給付的公告。
+  src:
+  - nhi
+  - nhi-dementia
 chainNotes:
 - 用藥前要確認腦中有類澱粉蛋白，治療期間還要多次做 MRI。這個藥要用得起來，影像設備、判讀人力和醫院流程都要跟上。
 - 美國和歐盟核准的對象不同：歐盟和台灣都排除有兩個 ApoE4 基因的人；美國沒有排除，但在加框警語中提醒他們的風險較高。同一份試驗資料，各國主管機關的判斷可以不一樣。
@@ -90,14 +92,15 @@ sources:
   url: https://www.ema.europa.eu/en/medicines/human/EPAR/leqembi
   type: regulator
   lang: en
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
 - key: pmda-list
   title: 'List of Approved Drugs, April 2004 to June 2026'
   publisher: 日本醫藥品醫療機器綜合機構（PMDA）
   url: https://www.pmda.go.jp/files/000283995.pdf
   type: regulator
   lang: en
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
+  note: 皮下注射劑型的核准見 PMDA 2026 年度日文清單 https://www.pmda.go.jp/files/000283984.pdf
 - key: eisai-cn
   title: '“LEQEMBI” (Lecanemab) Approved for the Treatment of Alzheimer’s Disease in China'
   publisher: 衛采（Eisai）
@@ -105,7 +108,8 @@ sources:
   type: press-release
   lang: en
   published: '2024-01-09'
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
+  note: 皮下注射劑型見衛采 2026-09-03 新聞稿 https://www.eisai.com/news/2026/news202649.html
 - key: nhi
   title: '全民健康保險藥物給付項目及支付標準（附件二品項表、附件六給付規定）'
   publisher: 全國法規資料庫
@@ -113,7 +117,7 @@ sources:
   type: law
   lang: zh-TW
   published: '2026-08-24'
-  accessed: '2026-12-24'
+  accessed: '2026-12-25'
   note: '附件二與附件六是 2026 年 1 月的公告內容'
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
@@ -123,8 +127,16 @@ sources:
   lang: zh-TW
   published: 2026-12
   accessed: '2026-12-24'
-asOf: '2026-12-24'
-lastVerified: '2026-12-24'
+- key: nhi-dementia
+  title: 藥品給付規定 1.3.3 失智症治療藥品（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/1.3.3
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
 editorial:
   status: fact-checked
   author: writer-drugs

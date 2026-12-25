@@ -23,18 +23,18 @@ approvals:
 - market: EU
   status: approved
   date: '2022-02-16'
-  indication: 第二型糖尿病相關、有白蛋白尿的慢性腎臟病，以及射出分率 40% 以上的慢性心臟衰竭
+  indication: 成人第二型糖尿病相關、有白蛋白尿的慢性腎臟病，以及射出分率 40% 以上、有症狀的慢性心臟衰竭
   src: ema
 - market: JP
   status: approved
   date: '2022-03-28'
-  indication: 首次核准為第二型糖尿病相關的慢性腎臟病；2025-12-22 增加慢性心臟衰竭。
+  indication: 首次核准為第二型糖尿病相關的慢性腎臟病，不含末期腎衰竭或透析中的病人；2025-12-22 增加慢性心臟衰竭，限已接受標準治療、射出分率正常或只輕度降低的病人。
   src: pmda-list
 - market: CN
   status: approved
   date: 2022-06
   dateNote: 公司交給中國醫保局的申報資料只寫到月份
-  indication: 首次核准為第二型糖尿病相關的慢性腎臟病；2026-05-19 增加射出分率 40% 以上的心臟衰竭。
+  indication: 首次核准為第二型糖尿病相關的慢性腎臟病，現行說明書限有白蛋白尿的成人；2026-05-19 增加射出分率 40% 以上的成人心臟衰竭。
   src: nhsa
 - market: TW
   status: approved
@@ -77,8 +77,8 @@ patent:
   text: 拜耳在中國醫保的申報資料寫明，中國的化合物專利在 2033 年 2 月到期。
   src: nhsa
 reimbursement:
-  taiwan: 2026 年 1 月的健保品項表和給付規定都沒有可申達。之後有沒有納入給付，本站沒有查到可核對的公告。
-  src: nhi
+  taiwan: 沒有查到健保給付。2026 年 1 月的健保品項表沒有可申達，健保署 2026-11-23 更新的藥品給付規定也沒有它的條文。
+  src: [nhi, nhi-rules]
 chainNotes:
 - 同一顆藥橫跨糖尿病、腎臟和心臟三個科。每增加一個用途，都要有自己的三期試驗，再分別向各國送件。
 - 美國核准第一型糖尿病的用途時，主要依據是 FINE-ONE 試驗：242 人、6 個月、和安慰劑比，看的是尿中白蛋白有沒有減少。仿單寫的是「預期」能降低腎功能惡化的風險。這是替代指標，和直接證明少洗腎不一樣。
@@ -117,6 +117,7 @@ sources:
   type: regulator
   lang: en
   accessed: '2026-12-25'
+  note: 心臟衰竭用途的審查報告：https://www.pmda.go.jp/drugs/2025/P20251219001/630004000_30400AMX00176_A100_1.pdf
 - key: nhsa
   title: 2026年国家医保药品目录调整申报材料（公示版）：非奈利酮片
   publisher: 中國國家醫療保障局
@@ -143,6 +144,15 @@ sources:
   published: '2026-08-24'
   accessed: '2026-12-25'
   note: 附件二是 2026 年 1 月的公告內容
+- key: nhi-rules
+  title: 藥品給付規定 第 2 節 心臟血管及腎臟藥物（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/ch/2
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用逐字轉載的條文。在該站搜尋 finerenone，藥名與條文都沒有結果
 - key: fidelio
   title: Effect of Finerenone on Chronic Kidney Disease Outcomes in Type 2 Diabetes
   publisher: New England Journal of Medicine

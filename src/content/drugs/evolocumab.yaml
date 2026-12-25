@@ -24,7 +24,7 @@ approvals:
 - market: EU
   status: approved
   date: '2015-07-17'
-  indication: 原發性高膽固醇血症或混合型血脂異常、同合子家族性高膽固醇血症，以及已有動脈硬化性心血管疾病的成人
+  indication: 成人原發性高膽固醇血症或混合型血脂異常，以及 10 歲以上異合子家族性高膽固醇血症，限 statin 用到可耐受上限仍未達標，或不能用 statin 的人；10 歲以上同合子家族性高膽固醇血症；已有動脈硬化性心血管疾病或風險高的成人，用來降低心血管風險
   src: ema
 - market: JP
   status: approved
@@ -34,7 +34,7 @@ approvals:
 - market: CN
   status: approved
   date: '2018-07-31'
-  indication: 首次核准為 12 歲以上的同合子家族性高膽固醇血症；2019 年 1 月公布增加已有動脈硬化性心血管疾病的成人。
+  indication: 首次核准為 12 歲以上的同合子家族性高膽固醇血症；2019 年 1 月公布增加已有動脈硬化性心血管疾病的成人。現在也可用於成人原發性高膽固醇血症或混合型血脂異常，限 statin 用到可耐受上限仍未達標，或不能用 statin 的人。
   src: amgen-cn
 - market: TW
   status: approved
@@ -66,8 +66,8 @@ sideEffects:
   serious: 曾有嚴重過敏反應，包括血管性水腫。曾對這個藥嚴重過敏的人不能使用。
   src: label
 reimbursement:
-  taiwan: 健保有條件給付，需要事前審查，對象是發生重大心血管事件後的部分病人，以及同合子家族性高膽固醇血症病人。2025-09-01 起放寬條件，開始治療的 LDL 門檻從 135 降到 100 mg/dL。
-  src: mohw
+  taiwan: 健保有條件給付，需要事前審查。對象有兩種：發生重大心血管事件後一年內、用過 statin 等降血脂藥，LDL 仍高於 100 mg/dL 的成人；以及用藥後仍未達標的同合子家族性高膽固醇血症病人。心血管事件病人的 LDL 門檻，是 2025-09-01 從 135 降到 100 mg/dL 的。
+  src: [mohw, nhi-rules]
 chainNotes:
 - 同一個靶點可以有兩種產業鏈：evolocumab 是細胞培養生產的抗體，inclisiran 是化學合成的小段 RNA，原料、工廠和設備都不同。
 - 它先用膽固醇數值取得核准，再用上萬人的長期試驗證明能減少心血管事件。現行美國仿單（2026 年 10 月版）把對象寫成「心血管事件風險較高的成人」，並列出 VESALIUS-CV 的結果。
@@ -101,6 +101,7 @@ sources:
   type: regulator
   lang: en
   accessed: '2026-12-25'
+  note: 適應症以現行產品資訊為準，網頁上的適應症摘要較舊：https://www.ema.europa.eu/en/documents/product-information/repatha-epar-product-information_en.pdf
 - key: pmda-list
   title: List of Approved Drugs, April 2004 to June 2026
   publisher: 日本醫藥品醫療機器綜合機構（PMDA）
@@ -116,6 +117,7 @@ sources:
   lang: en
   published: '2019-01-24'
   accessed: '2026-12-25'
+  note: 現行說明書列出的全部適應症，見中國醫保局 2025 年申報資料：https://www.nhsa.gov.cn/attach/Ypsn2025/YPSN202500050/YPSN202500050.pdf
 - key: tfda
   title: 全部藥品許可證資料集（資料集 9122）
   publisher: 衛生福利部食品藥物管理署
@@ -133,6 +135,15 @@ sources:
   published: '2025-08-19'
   accessed: '2026-12-25'
   note: 完整給付條件見健保藥品給付規定第 2.6.4.1 節：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060035
+- key: nhi-rules
+  title: 藥品給付規定 2.6.4.1 evolocumab（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/2.6.4.1
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用逐字轉載的條文
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:

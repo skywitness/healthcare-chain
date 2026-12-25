@@ -26,16 +26,16 @@ approvals:
     src: smmt-crl
   - market: EU
     status: not-approved
-    indication: 未核准，仍是試驗中的藥。
-    src: smmt-h3
+    indication: 未核准，仍是試驗中的藥。歐洲藥品管理局 2026 年 12 月公布的審查中清單裡沒有它。
+    src: ema-eval
   - market: JP
     status: not-approved
-    indication: 未核准，仍是試驗中的藥。
+    indication: 未核准，仍是試驗中的藥。PMDA 的核准清單（查到 2026 年 12 月）裡沒有它。
     src: smmt-h3
   - market: CN
     status: approved
     date: '2024-05-24'
-    indication: 首次核准和化學治療併用，治療 EGFR 突變、用過標靶藥後惡化的非鱗狀非小細胞肺癌。到 2026 年 11 月共核准三項肺癌用途。
+    indication: 首次核准和化學治療併用，治療 EGFR 突變、用過標靶藥後惡化的局部晚期或轉移性非鱗狀非小細胞肺癌。之後增加兩項第一線用途：單獨用於 PD-L1 陽性、沒有 EGFR 突變和 ALK 變異的晚期非小細胞肺癌，以及和化學治療併用於晚期鱗狀非小細胞肺癌（公司 2026-08-12 公布核准）。
     src: akeso-2024
   - market: TW
     status: not-approved
@@ -105,6 +105,7 @@ sources:
     lang: en
     published: '2024-05-31'
     accessed: '2026-12-25'
+    note: 第二項用途的原文見中國醫保局申報資料 https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600281/YPSN202600281.pdf；第三項見康方 2026-08-12 新聞稿 https://www.akesobio.com/en/media/akeso-news/260812/
   - key: smmt-crl
     title: Summit Therapeutics Provides Update Regarding Ivonescimab Biologics License Application
     publisher: Summit Therapeutics
@@ -121,7 +122,16 @@ sources:
     lang: en
     published: '2026-11-30'
     accessed: '2026-12-25'
-    note: 這份新聞稿也說明授權範圍包括美洲、歐洲、中東、非洲與日本，這些地區都還沒核准；中國已核准三項肺癌用途。
+    note: 這份新聞稿也說明授權範圍包括美洲、歐洲、中東、非洲與日本，這些地區都還沒核准；中國已核准三項肺癌用途。PMDA 清單見 https://www.pmda.go.jp/files/000283995.pdf 與 https://www.pmda.go.jp/files/000283984.pdf
+  - key: ema-eval
+    title: Applications for new human medicines under evaluation, December 2026
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/documents/report/applications-new-human-medicines-under-evaluation-december-2026_en.xlsx
+    type: regulator
+    lang: en
+    published: 2026-12
+    accessed: '2026-12-25'
+    note: 只用來確認有沒有送件審查中。
   - key: tfda
     title: 全部藥品許可證資料集（資料集 9122）
     publisher: 衛生福利部食品藥物管理署
