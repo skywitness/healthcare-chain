@@ -26,13 +26,13 @@ causes:
   - text: 確切原因不明，多半屬於自體免疫疾病。有一部分成人是癌症引發的，切除腫瘤後症狀可能改善。
     src: [ninds, mlp-dm]
 signs:
-  - text: 舉手梳頭、從椅子站起來、爬樓梯變得吃力，可能在幾週到幾個月內加重。皮肌炎的疹子常在臉、指節、頸部、肩膀和上胸。
-    src: [mlp-dm]
-  - text: 吞嚥困難或呼吸喘，表示可能影響到吞嚥的肌肉或肺，要儘快請醫師檢查。
-    src: [mlp-dm]
+  - text: 舉手梳頭、從椅子站起來、爬樓梯變得吃力，多半慢慢加重。皮肌炎的疹子常在眼皮、臉、脖子和手背。
+    src: [nhs, ninds]
+  - text: 有些人會吞嚥困難或呼吸不順，表示病情可能影響到吞嚥或肺。肺部發炎有時惡化得很快，要儘快檢查。
+    src: [nhs, iim-ild]
 detection:
-  - text: 抽血看肌肉酵素和自體抗體，搭配肌電圖、磁振造影，必要時取一小塊肌肉或皮膚化驗，也會檢查肺功能。
-    src: [mlp-dm]
+  - text: 抽血看肌肉酵素和自體抗體，搭配肌電圖、磁振造影，必要時取一小塊肌肉化驗。
+    src: [nhs, dm-drugs, jdm-cohort]
   - text: 確診前後三年內癌症風險較高。國際指引依類型、抗體和症狀把病人分成三級風險，再決定檢查範圍。
     src: [imacs]
 numbers:
@@ -54,12 +54,12 @@ care:
     src: [mlp-dm, nhs]
   - when: 效果不夠
     text: 加上靜脈注射免疫球蛋白或生物製劑。
-    src: [mlp-dm]
+    src: [nhs, dm-drugs]
 treatments:
   - kind: drug
     title: 類固醇與免疫抑制劑
-    text: 目前的主要治療。免疫抑制劑的用意，是讓類固醇能減量，甚至取代它。
-    src: [mlp-dm]
+    text: 目前的主要治療。加上免疫抑制劑，可以減少類固醇的用量和副作用，也降低減藥時復發的機會。
+    src: [iim-review, dm-drugs]
   - kind: immuno
     title: 靜脈注射免疫球蛋白
     text: 取自捐血者的抗體，能調節免疫。95 名皮肌炎成人的試驗中，16 週後有改善的占 79%，安慰劑組 44%；常見頭痛、發燒和噁心，少數人發生血栓。美國已核准用於成人皮肌炎，台灣健保 2026 年 10 月版的給付項目沒有這個病。
@@ -240,11 +240,43 @@ sources:
     lang: en
     published: "2026-11-13"
     accessed: "2026-12-25"
+  - key: iim-ild
+    title: "Associated factors in the development of rapidly progressive interstitial lung disease in patients with idiopathic inflammatory myopathies: a systematic review and meta-analysis"
+    publisher: "Frontiers in Immunology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40837588/"
+    type: paper
+    lang: en
+    published: "2025-08-05"
+    accessed: "2026-12-25"
+  - key: jdm-cohort
+    title: "Clinical features, muscle biopsy scores, myositis specific antibody profiles and outcome in juvenile dermatomyositis"
+    publisher: "Seminars in Arthritis and Rheumatism"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33360233/"
+    type: paper
+    lang: en
+    published: "2020-12-22"
+    accessed: "2026-12-25"
+  - key: iim-review
+    title: "Current diagnosis and treatment of polymyositis and dermatomyositis"
+    publisher: "Modern Rheumatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29669460/"
+    type: paper
+    lang: en
+    published: "2018-05-09"
+    accessed: "2026-12-25"
+  - key: dm-drugs
+    title: "Pharmacological Strategies in Dermatomyositis: Current Treatments and Future Directions"
+    publisher: "Medical Science Monitor"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39275800/"
+    type: paper
+    lang: en
+    published: "2024-09-14"
+    accessed: "2026-12-25"
 asOf: "2026-12-25"
 lastVerified: "2026-12-25"
 editorial:
   status: fact-checked
   author: disease-writer-15
-  checkedBy: disease-checker-q
+  checkedBy: disease-checker-x
   checkedOn: "2026-12-25"
-  notes: "補上漏寫的重大傷病資格並附官方來源；dazukibart 試驗補死亡個案；brepocitinib 補上試驗對象；健保免疫球蛋白規定補年份；標題改順。"
+  notes: "補上漏寫的重大傷病資格並附官方來源；dazukibart 試驗補死亡個案；brepocitinib 補上試驗對象；健保免疫球蛋白規定補年份；標題改順。症狀、檢查與藥物改引 NHS 和論文摘要，刪去加重所需的時間與指節、肩膀、上胸的疹子。複核五句改引來源的說法，與 NHS 和醫學回顧相符。"

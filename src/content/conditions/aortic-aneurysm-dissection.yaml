@@ -21,7 +21,7 @@ types:
   - name: 主動脈剝離
     nameEn: Aortic dissection
     text: 裂在靠近心臟的升主動脈，要緊急開刀；只裂在下行段的，可能先用藥控制，或以手術、支架處理。
-    src: [mlp-ad]
+    src: [aas-review]
 causes:
   - text: 抽菸是腹主動脈瘤的主要風險，還會讓瘤長得更快、更容易破。胸主動脈瘤最重要的風險是高血壓。
     src: [nhlbi-aa-causes]
@@ -35,8 +35,8 @@ signs:
 detection:
   - text: 腹主動脈瘤用超音波就能量大小並追蹤。胸主動脈要靠心臟超音波、電腦斷層或磁振造影。
     src: [nhlbi-aa-dx]
-  - text: 懷疑剝離時，可以做顯影劑電腦斷層、磁振造影或經食道超音波。它的表現很像心肌梗塞，所以也要抽血確認。
-    src: [mlp-ad]
+  - text: 懷疑剝離時，可以做電腦斷層、磁振造影或經食道超音波。它的表現和心肌梗塞等急症很像，一項整理 12 篇研究的回顧發現，約三分之一的病人一開始被誤診。
+    src: [aas-review, aad-misdx]
 numbers:
   - label: 台灣主動脈剝離的發生率
     value: 每年每十萬人，男性 12.69 人、女性 5.34 人
@@ -201,11 +201,27 @@ sources:
     type: registry
     lang: en
     accessed: '2026-12-25'
+  - key: aas-review
+    title: "Acute Aortic Dissection and Intramural Hematoma: A Systematic Review"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27533160/"
+    type: paper
+    lang: en
+    published: "2016-08-01"
+    accessed: "2026-12-25"
+  - key: aad-misdx
+    title: 'Misdiagnosis of aortic dissection: A systematic review of the literature'
+    publisher: 'The American Journal of Emergency Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/34968970/'
+    type: paper
+    lang: en
+    published: '2022-03-01'
+    accessed: '2026-12-25'
 asOf: '2026-12-25'
 lastVerified: "2026-12-25"
 editorial:
   status: fact-checked
   author: disease-writer-1
-  checkedBy: disease-checker-a
+  checkedBy: disease-checker-x
   checkedOn: "2026-12-25"
-  notes: "逐條對過來源；遺傳比例改為至少兩成、補上剝離的檢查與處理、寫明兩項支架試驗和 LIMIT 仍在收案"
+  notes: "逐條對過來源；遺傳比例改為至少兩成、補上剝離的檢查與處理、寫明兩項支架試驗和 LIMIT 仍在收案。剝離的處理與檢查改引系統性回顧，刪去抽血確認。複核時把誤診的說法從單一病例報告換成 12 篇研究的系統性回顧。"

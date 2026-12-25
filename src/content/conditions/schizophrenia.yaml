@@ -41,10 +41,10 @@ signs:
   - text: 多數病人沒有暴力傾向。整體來說，他們被別人傷害的機會，比沒有生病的人高。
     src: [nimh-sz]
 detection:
-  - text: 沒有抽血或影像檢查可以直接確診。精神科醫師會和本人及家人會談，了解症狀、功能變化、成長過程和家族史。
-    src: [ml-sz]
-  - text: 腦部影像和抽血用來排除其他疾病，醫師也會了解是否使用藥物或毒品。
-    src: [ml-sz]
+  - text: 目前還沒有專屬的抽血或影像指標，診斷主要靠症狀。精神科醫師會詳細了解症狀、個人經歷和目前的生活狀況。
+    src: [nhs-sz, sz-bio]
+  - text: 第一次發作時通常會抽血，排除其他疾病；有可疑的徵兆時，再做腦部影像。醫師也會了解是否使用藥物或毒品。
+    src: [fep-medical, nhs-sz]
 numbers:
   - label: 台灣一年因思覺失調症等精神病症就醫的人數
     value: 15 萬 2,101 人
@@ -345,11 +345,35 @@ sources:
     published: "2025-11-01"
     accessed: "2026-12-25"
     note: "讀取的是摘要。"
+  - key: nhs-sz
+    title: "Schizophrenia - Diagnosis"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/mental-health/conditions/schizophrenia/diagnosis/"
+    type: government
+    lang: en
+    published: "2023-04-13"
+    accessed: "2026-12-25"
+  - key: sz-bio
+    title: "Research advances on biomarkers for schizophrenia diagnosis and treatment"
+    publisher: "Science progress"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43076159/"
+    type: paper
+    lang: en
+    published: "2026-10-01"
+    accessed: "2026-12-25"
+  - key: fep-medical
+    title: "[First-episode psychosis as primary manifestation of medical disease: An update]"
+    publisher: "La Revue de medecine interne"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31421899/"
+    type: paper
+    lang: en
+    published: "2019-08-14"
+    accessed: "2026-12-25"
 asOf: "2026-12-25"
 lastVerified: '2026-12-25'
 editorial:
   status: fact-checked
   author: disease-writer-11
-  checkedBy: disease-checker-k
-  checkedOn: '2026-12-25'
-  notes: 逐條核對來源、統計年報原檔、重大傷病附表、許可證與試驗登錄；補清楚長效針劑與 semaglutide 試驗的比較對象，其餘相符
+  checkedBy: disease-checker-x
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、統計年報原檔、重大傷病附表、許可證與試驗登錄；補清楚長效針劑與 semaglutide 試驗的比較對象，其餘相符。診斷方式改引 NHS 和論文摘要，刪去與家人會談、成長過程和家族史。複核診斷兩句，與 NHS 和論文摘要相符。"

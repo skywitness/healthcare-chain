@@ -17,10 +17,10 @@ causes:
   - text: 多半是免疫問題，也有很多人找不到原因。化學治療、放射線、苯等化學物質、少數藥物和病毒感染也可能引起，極少數是遺傳的。
     src: [nhlbi, mlp]
 signs:
-  - text: 紅血球不足時疲倦、臉色蒼白、活動會喘；血小板不足時容易瘀青、流鼻血、牙齦出血，皮膚出現小紅點；白血球不足時，也有人反覆感染或感染得很嚴重。
-    src: [mlp]
-  - text: 沒有原因的出血、血止不住，要立即就醫；反覆感染或異常疲倦，也要請醫師檢查。
-    src: [mlp]
+  - text: 紅血球不足時疲倦、臉色蒼白、活動會喘；血小板不足時容易瘀青、流鼻血、牙齦出血，皮膚出現小紅點；白血球不足時，也有人反覆感染，或感染拖很久才好。
+    src: [nhlbi, nhlbi-anemia, nhlbi-plt, mlp-aa]
+  - text: 流血時按壓傷口仍止不住，要立即就醫；反覆感染、容易瘀青或異常疲倦，都可能是這個病的表現。
+    src: [nhlbi-plt, mlp-aa]
 detection:
   - text: 抽血會看到三種血球都低，再做骨髓切片，確認骨髓細胞變少、脂肪變多。
     src: [mlp, nhlbi]
@@ -149,11 +149,32 @@ sources:
     published: "2026-11-23"
     accessed: "2026-12-25"
     note: "只引用網頁逐字轉載的健保署條文"
+  - key: nhlbi-anemia
+    title: "Anemia - Symptoms"
+    publisher: "美國國家心肺血液研究院（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/anemia/symptoms"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-plt
+    title: "Platelet Disorders - Thrombocytopenia"
+    publisher: "美國國家心肺血液研究院（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/thrombocytopenia"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlp-aa
+    title: "Aplastic Anemia（Health Topics）"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/aplasticanemia.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
 asOf: "2026-12-25"
 lastVerified: '2026-12-25'
 editorial:
   status: fact-checked
   author: disease-writer-15
-  checkedBy: disease-checker-p
-  checkedOn: '2026-12-25'
-  notes: "中度病人試驗補上可評估人數與安慰劑對照，健保規定標上版本，感染症狀的說法改準確"
+  checkedBy: disease-checker-x
+  checkedOn: "2026-12-25"
+  notes: "中度病人試驗補上可評估人數與安慰劑對照，健保規定標上版本，感染症狀的說法改準確。症狀與就醫時機改引 NHLBI 與 MedlinePlus 主題頁。複核症狀與就醫時機，與 NHLBI、MedlinePlus 相符。"

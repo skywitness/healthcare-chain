@@ -21,8 +21,8 @@ signs:
   - text: 併發症包括細菌感染的蜂窩性組織炎、肺炎、腦炎和敗血症。未滿一歲的嬰兒、孕婦、成人和免疫力低的人風險較高。
     src: [cdc-vzv]
 detection:
-  - text: 醫師多半看疹子的樣子和接觸史就能判斷，需要時再採檢確認。
-    src: [ml-cp]
+  - text: 醫師多半看疹子的樣子和接觸史就能判斷；疹子不典型或病情嚴重時，會採檢確認。
+    src: [dn-cp, cdc-vzvlab]
 numbers:
   - label: 台灣水痘併發症確定病例
     value: 66 例
@@ -39,8 +39,8 @@ numbers:
 treatments:
   - kind: supportive
     title: 減輕不舒服
-    text: 健康的兒童以止癢、剪短指甲避免抓破為主。美國衛教提醒，水痘病人不要用阿斯匹靈，因為和嚴重的雷氏症候群有關；也不要用 ibuprofen，因為可能讓後續的細菌感染變嚴重。發燒要用什麼藥，先問醫師或藥師。
-    src: [ml-cp]
+    text: 健康的兒童以止癢、剪短指甲避免抓破為主。英國 NHS 提醒，16 歲以下的孩子不要用阿斯匹靈，因為會提高雷氏症候群這種嚴重疾病的風險；除非醫師指示，也不要用 ibuprofen，因為可能引起嚴重的皮膚感染。發燒要用什麼藥，先問醫師或藥師。
+    src: [nhs-cp, mlp-reye]
   - kind: drug
     title: 抗病毒藥
     text: acyclovir 在出疹後很早使用，可以縮短病程、減輕症狀，但能不能減少少見的嚴重併發症還不確定。健康的兒童不一定需要，青少年、成人和有皮膚或肺部疾病的人比較可能用到。
@@ -161,11 +161,42 @@ sources:
     published: "2026-05-26"
     accessed: "2026-12-25"
     note: "讀取的是摘要。"
+  - key: nhs-cp
+    title: "Chickenpox"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/chickenpox/"
+    type: government
+    lang: en
+    published: "2025-01-31"
+    accessed: "2026-12-25"
+  - key: dn-cp
+    title: 'Chickenpox (varicella)'
+    publisher: 'DermNet'
+    url: 'https://dermnetnz.org/topics/chickenpox'
+    type: association
+    lang: en
+    published: '2026-03-03'
+    accessed: '2026-12-25'
+  - key: cdc-vzvlab
+    title: 'Laboratory Testing for Varicella-Zoster Virus (VZV)'
+    publisher: '美國疾病管制暨預防中心（CDC）'
+    url: 'https://www.cdc.gov/chickenpox/php/laboratories/index.html'
+    type: government
+    lang: en
+    published: '2024-05-10'
+    accessed: '2026-12-25'
+  - key: mlp-reye
+    title: 'Reye''s Syndrome（Health Topics）'
+    publisher: 'MedlinePlus，美國國家醫學圖書館（NLM）'
+    url: 'https://medlineplus.gov/reyesyndrome.html'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
 asOf: "2026-12-25"
 lastVerified: "2026-12-25"
 editorial:
   status: fact-checked
   author: disease-writer-11
-  checkedBy: disease-checker-d
+  checkedBy: disease-checker-x
   checkedOn: "2026-12-25"
-  notes: "逐條核對來源，並以疾管署統計系統與 2027 年 1 月版接種時程表核對台灣數字；改正痊癒時間，補上避免使用的止痛藥"
+  notes: "逐條核對來源，並以疾管署統計系統與 2027 年 1 月版接種時程表核對台灣數字；改正痊癒時間，補上避免使用的止痛藥。診斷與居家照護改引 DermNet、美國 CDC 和 NHS。複核時換掉原本依據單一病例報告的診斷說法，補回阿斯匹靈與雷氏症候群的關係。"

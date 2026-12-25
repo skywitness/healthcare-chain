@@ -16,11 +16,11 @@ types:
 - name: "立即型過敏"
   nameEn: Immediate reaction
   text: "用藥後很快出現蕁麻疹、嘴唇或舌頭腫、喘，嚴重時是過敏性休克。青黴素類抗生素是常見原因。"
-  src: [mlp-drug]
+  src: [nhs-abx, mlp-ana]
 - name: "一般藥疹"
   nameEn: Drug rash
-  text: "最常見，皮膚起疹、發癢，可能當天或過一段時間才出現，多數不嚴重。"
-  src: [mlp-drug]
+  text: "最常見，皮膚起疹、發癢。第一次用某種藥，疹子常在 1 到 2 週後才出現，再次用到時會更快。抗生素引起的過敏多半是輕到中度。"
+  src: [dn-morb, mlp-dr, nhs-abx]
 - name: "史蒂芬斯－強生症候群與毒性表皮溶解症"
   nameEn: SJS/TEN
   text: "同一種病的輕重兩端。前者約 10% 的病人死亡，後者最高到 50%。口腔、眼睛和生殖器的黏膜常一起受損。"
@@ -30,8 +30,8 @@ types:
   text: "通常在開始用藥後 2 到 8 週才發作，除了疹子還會發燒、淋巴結腫大，甚至傷到內臟。停藥後仍可能拖好幾週。"
   src: [dn-dress]
 - name: "不是過敏的副作用"
-  text: "吃藥後噁心、拉肚子多半是藥的副作用。阿斯匹靈也可能不經過免疫系統，就引起蕁麻疹或氣喘。"
-  src: [mlp-drug]
+  text: "吃抗生素後噁心、拉肚子，多半是藥的副作用。阿斯匹靈和同類的止痛消炎藥，也可能不經過免疫系統，就引起蕁麻疹或氣喘。"
+  src: [nhs-abx, nsaid-ap, nsaid-hs]
 causes:
 - text: "常引起嚴重皮膚反應的藥有：抗癲癇藥（carbamazepine、phenytoin、lamotrigine）、降尿酸藥 allopurinol、磺胺類抗生素，和一部分消炎止痛藥。"
   src: [mlg-sjs, mohw-drug]
@@ -102,8 +102,8 @@ treatments:
   src: [mlp-drug, mlp-epi]
 - kind: drug
   title: "抗組織胺與類固醇"
-  text: "抗組織胺減輕癢和疹子，較明顯的反應會加上外用或口服類固醇。"
-  src: [mlp-drug]
+  text: "輕到中度的反應，多半用抗組織胺就能緩解；有些人會再加上外用或口服類固醇。"
+  src: [nhs-abx, nhs-allergy]
 - kind: targeted
   title: "etanercept"
   text: "擋住發炎訊號 TNF。台灣的隨機試驗收了 96 名史蒂芬斯－強生症候群病人，中重度的人皮膚長好的時間中位數是 14 天，類固醇組 19 天；腸胃道出血 2.6%，類固醇組 18.2%。2025 年的整合分析裡，只有它的死亡率低於單用支持性照護，但結果不精確，還不能下定論。台灣也未核准這個用途。"
@@ -111,8 +111,8 @@ treatments:
   src: [tnf-rct, en-meta, tfda]
 - kind: immuno
   title: "藥物減敏"
-  text: "一定要用某種藥、又沒有替代品時，過敏專科醫師會從極小的量開始，讓身體暫時能接受。過程有風險，只能在醫療院所做。"
-  src: [mlp-drug]
+  text: "一定要用某種藥、又沒有替代品時，醫師可以在幾小時到幾天內，讓身體暫時能接受這種藥。過程可能引發嚴重過敏，要先評估好處是不是大於風險，並由受過訓練的醫療人員執行。"
+  src: [desens, desens-safe]
 - kind: surgery
   title: "羊膜移植保護眼睛"
   text: "眼睛受損嚴重時，把羊膜蓋在眼球表面保護傷口。長庚醫院 119 名急性期看過眼科的病人，46% 有嚴重的眼睛併發症；發病 7 天內就做羊膜移植的人，之後的眼睛後遺症比較輕。這是病歷回顧，不是隨機試驗。"
@@ -336,11 +336,74 @@ sources:
     published: '2025-04-01'
     accessed: '2026-12-25'
     note: '讀取的是 PubMed 摘要。'
+  - key: nhs-abx
+    title: 'Antibiotics - Side effects'
+    publisher: '英國國民保健署（NHS）'
+    url: 'https://www.nhs.uk/medicines/antibiotics/side-effects/'
+    type: government
+    lang: en
+    published: '2022-11-11'
+    accessed: '2026-12-25'
+  - key: nhs-allergy
+    title: 'Allergies'
+    publisher: '英國國民保健署（NHS）'
+    url: 'https://www.nhs.uk/conditions/allergies/'
+    type: government
+    lang: en
+    published: '2026-03-05'
+    accessed: '2026-12-25'
+  - key: mlp-dr
+    title: 'Drug Reactions（Health Topics）'
+    publisher: 'MedlinePlus，美國國家醫學圖書館（NLM）'
+    url: 'https://medlineplus.gov/drugreactions.html'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nsaid-hs
+    title: 'Management of patients with nonaspirin-exacerbated respiratory disease aspirin hypersensitivity reactions'
+    publisher: 'Allergy and Asthma Proceedings'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/25562554/'
+    type: paper
+    lang: en
+    published: '2015-01-01'
+    accessed: '2026-12-25'
+  - key: nsaid-ap
+    title: 'Nonsteroidal anti-inflammatory drug hypersensitivity in the Asia-Pacific'
+    publisher: 'Asia Pacific Allergy'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/30402405/'
+    type: paper
+    lang: en
+    published: '2018-10-23'
+    accessed: '2026-12-25'
+  - key: desens
+    title: 'Clinical applications of drug desensitization in the Asia-Pacific region'
+    publisher: 'Asia Pacific Allergy'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/22053290/'
+    type: paper
+    lang: en
+    published: '2011-04-26'
+    accessed: '2026-12-25'
+  - key: dn-morb
+    title: 'Morbilliform drug reaction (maculopapular drug eruption)'
+    publisher: 'DermNet'
+    url: 'https://dermnetnz.org/topics/morbilliform-drug-reaction'
+    type: association
+    lang: en
+    published: '2024-08-26'
+    accessed: '2026-12-25'
+  - key: desens-safe
+    title: 'Rapid drug desensitization for hypersensitivity reactions to chemotherapy and monoclonal antibodies in the 21st century'
+    publisher: 'Journal of Investigational Allergology and Clinical Immunology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/24834769/'
+    type: paper
+    lang: en
+    published: '2014-01-01'
+    accessed: '2026-12-25'
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:
   status: fact-checked
   author: disease-writer-22
-  checkedBy: disease-checker-v
+  checkedBy: disease-checker-x
   checkedOn: "2026-12-25"
-  notes: "逐句核對來源、試驗登錄、健保條文、藥害救濟月報與許可證；分開寫兩項基因篩檢研究的結果，補上 etanercept 死亡率分析的限制"
+  notes: "逐句核對來源、試驗登錄、健保條文、藥害救濟月報與許可證；分開寫兩項基因篩檢研究的結果，補上 etanercept 死亡率分析的限制。過敏類型、抗組織胺與藥物減敏改引 NHS、MedlinePlus 主題頁和論文摘要。複核時把藥疹的時間改引 DermNet，減敏補回要由受過訓練的人員執行。"

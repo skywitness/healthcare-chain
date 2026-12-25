@@ -20,12 +20,12 @@ types:
   src: [mlp-disc-ency, nhs-disc]
 - name: "頸椎間盤突出"
   nameEn: Cervical disc herniation
-  text: "第二常見。動脖子會痛，疼痛可能傳到肩胛骨、手臂和手指，手也可能麻。"
-  src: [mlp-disc-ency]
+  text: "脖子會痛，動的時候可能更痛；疼痛可能傳到手臂，肩膀、手臂和手也可能發麻。"
+  src: [cerv-afp, nhs-disc]
 - name: "胸椎間盤突出"
   nameEn: Thoracic disc herniation
-  text: "發生在上背到中背，很少見。"
-  src: [mlp-disc-ency]
+  text: "和頸椎、腰椎相比很少見，有症狀的多半在胸椎下段。"
+  src: [thor-disc, thor-surg]
 - name: "膨出、突出與脫落"
   nameEn: Bulge, protrusion, extrusion, sequestration
   text: "依凸出的程度來分。只是鼓起來的叫膨出，碎片整塊掉出來的叫脫落。脫落的反而最容易被身體吸收（約 88%），只是膨出的大約只有 13%。"
@@ -47,8 +47,8 @@ signs:
 - text: "臀部或會陰麻木、尿不出來、大小便失控、單腳或雙腳失去感覺，可能是大片神經被壓住，要立刻去急診。"
   src: [nhs-disc]
 detection:
-- text: "醫師先問診，再檢查反射、力氣和感覺。躺著或坐著把腿伸直抬高時，如果腿痛起來，就很像是腰椎間盤突出。"
-  src: [mlp-disc-ency]
+- text: "醫師先問診，再檢查反射、力氣和感覺。躺著把腿伸直抬高時，如果腿痛起來，可能是腰椎間盤突出；但其他問題也會這樣，不能只靠這一項判斷。"
+  src: [slr-coch, slr-sp]
 - text: "一開始通常不需要影像檢查。治療後沒有改善，或考慮打針、開刀時，再做磁振造影（MRI），看清楚哪條神經被壓到。"
   src: [nhs-disc, mlp-disc-ency]
 - text: "只照 X 光看不出椎間盤突出，它主要用來排除別的問題。影像結果一定要和症狀對照，因為沒有症狀的人裡，也有三到四成看得到突出。"
@@ -341,11 +341,51 @@ sources:
   type: government
   lang: en
   accessed: "2026-12-25"
+- key: thor-disc
+  title: "Thoracic disc herniation, avoidance, and management of the surgical complications"
+  publisher: "International Orthopaedics"
+  url: "https://pubmed.ncbi.nlm.nih.gov/30666348/"
+  type: paper
+  lang: en
+  published: "2019-01-21"
+  accessed: "2026-12-25"
+- key: thor-surg
+  title: "Surgical treatment of thoracic disc herniation: an overview"
+  publisher: "International Orthopaedics"
+  url: "https://pubmed.ncbi.nlm.nih.gov/30406842/"
+  type: paper
+  lang: en
+  published: "2018-11-08"
+  accessed: "2026-12-25"
+- key: slr-coch
+  title: "Physical examination for lumbar radiculopathy due to disc herniation in patients with low-back pain"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/20166095/"
+  type: paper
+  lang: en
+  published: "2010-02-17"
+  accessed: "2026-12-25"
+- key: slr-sp
+  title: "Straight Leg Raise Test (Archived)"
+  publisher: "StatPearls"
+  url: "https://pubmed.ncbi.nlm.nih.gov/30969539/"
+  type: paper
+  lang: en
+  published: "2023-06-12"
+  accessed: "2026-12-25"
+- key: cerv-afp
+  title: 'Nonoperative Management of Cervical Radiculopathy'
+  publisher: 'American Family Physician'
+  url: 'https://pubmed.ncbi.nlm.nih.gov/27175952/'
+  type: paper
+  lang: en
+  published: '2016-05-01'
+  accessed: '2026-12-25'
 asOf: "2026-12-25"
 lastVerified: "2026-12-25"
 editorial:
   status: fact-checked
   author: disease-writer-20
-  checkedBy: disease-checker-t
+  checkedBy: disease-checker-x
   checkedOn: "2026-12-25"
-  notes: "逐條核對來源、健保統計年報與 FDA 退件信；condoliase 二度退件後改標三期，並把脊椎類固醇注射的正反證據寫清楚"
+  notes: "逐條核對來源、健保統計年報與 FDA 退件信；condoliase 二度退件後改標三期，並把脊椎類固醇注射的正反證據寫清楚。頸椎、胸椎間盤突出與抬腿檢查改引論文摘要，補上抬腿檢查不能單獨下診斷。複核時頸椎症狀改引醫學回顧，胸椎的位置改成原文說法。"

@@ -16,12 +16,12 @@ mechanism:
 types:
 - name: 惡性貧血
   nameEn: Pernicious anemia
-  text: "免疫系統攻擊胃壁細胞或內在因子，造成 B12 吸收不了。名稱雖然嚇人，它不是癌症，不過得到胃部腫瘤的風險比較高。"
-  src: [pa]
+  text: "免疫系統攻擊胃裡製造內在因子的細胞，造成 B12 吸收不了。名稱雖然嚇人，它不是癌症，不過得到胃癌的風險比較高。"
+  src: [nhs-b12-c, nhs-b12-comp]
 - name: 飲食或其他吸收問題
   nameEn: Dietary or other malabsorption
   text: "長期吃全素、切除過胃或小腸，或有克隆氏症等腸道疾病。"
-  src: [mlp]
+  src: [nhlbi-b12, nhs-b12-c]
 causes:
 - text: "除了惡性貧血和飲食，長期吃胃藥或糖尿病藥 metformin、喝酒過量，都可能讓 B12 變低。"
   src: [mlp, ods]
@@ -50,11 +50,11 @@ treatments:
 - kind: drug
   title: 補充 B12
   text: "吸收有問題的人多半用打針的方式定期補充，有些人要終身使用。飲食不足的人可以吃口服補充劑；有些吸收不良的人用高劑量口服也有效。"
-  src: [mlp, pa]
+  src: [nhs-b12-t, ods]
 - kind: other
   title: 處理原因
   text: "檢查藥物、飲食和腸胃疾病。惡性貧血的人可能有胃瘜肉，得胃癌的機會也比較高，要一起留意。"
-  src: [mlp, pa]
+  src: [nhlbi-b12, nhs-b12-comp, pa-scope]
 taiwan:
 - text: "台灣的口腔醫學團隊發現，舌頭發炎、嘴巴灼熱或口腔扁平苔癬的病人中，有 12% 到 27% 帶有胃壁細胞抗體。532 名抗體陽性的病人，惡性貧血和 B12 缺乏的比例都比陰性的病人高。"
   src: [tw-oral]
@@ -87,13 +87,44 @@ sources:
   lang: en
   published: "2026-01-29"
   accessed: "2026-12-25"
-- key: pa
-  title: "Pernicious anemia: MedlinePlus Medical Encyclopedia"
-  publisher: "美國國家醫學圖書館（NLM）"
-  url: "https://medlineplus.gov/ency/article/000569.htm"
+- key: nhlbi-b12
+  title: "Vitamin B12–Deficiency Anemia"
+  publisher: "美國國家心肺血液研究所（NHLBI）"
+  url: "https://www.nhlbi.nih.gov/health/anemia/vitamin-b12-deficiency-anemia"
   type: government
   lang: en
-  published: "2026-01-29"
+  accessed: "2026-12-25"
+- key: nhs-b12-c
+  title: "Vitamin B12 or folate deficiency anaemia - Causes"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/causes/"
+  type: government
+  lang: en
+  published: "2023-02-20"
+  accessed: "2026-12-25"
+- key: nhs-b12-t
+  title: "Vitamin B12 or folate deficiency anaemia - Treatment"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/treatment/"
+  type: government
+  lang: en
+  published: "2023-02-20"
+  accessed: "2026-12-25"
+- key: nhs-b12-comp
+  title: "Vitamin B12 or folate deficiency anaemia - Complications"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/complications/"
+  type: government
+  lang: en
+  published: "2023-02-20"
+  accessed: "2026-12-25"
+- key: pa-scope
+  title: "Gastroscopic screening in 80 patients with pernicious anaemia"
+  publisher: "Gut"
+  url: "https://pubmed.ncbi.nlm.nih.gov/6642278/"
+  type: paper
+  lang: en
+  published: "1983-12-01"
   accessed: "2026-12-25"
 - key: tw-veg
   title: "Vitamin B12 deficiency and anemia in 140 Taiwanese female lacto-vegetarians"
@@ -145,6 +176,6 @@ lastVerified: '2026-12-25'
 editorial:
   status: fact-checked
   author: disease-writer-16
-  checkedBy: disease-checker-p
-  checkedOn: '2026-12-25'
-  notes: "兩項人體研究改標臨床研究並補上限制（只看 28 天、部分合併免疫治療），刪去來源沒有的胃鏡說法"
+  checkedBy: disease-checker-x
+  checkedOn: "2026-12-25"
+  notes: "兩項人體研究改標臨床研究並補上限制（只看 28 天、部分合併免疫治療），刪去來源沒有的胃鏡說法。惡性貧血、飲食成因與補充方式改引 NHS、NHLBI、NIH 膳食補充品辦公室和胃鏡研究。複核惡性貧血、成因、補充方式與胃部檢查四句，與 NHS、NIH 和論文摘要相符。"

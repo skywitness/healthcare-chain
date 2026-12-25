@@ -28,31 +28,31 @@ types:
   src: [who-oa, acr-oa]
 - name: "別的問題引起的關節炎"
   nameEn: Secondary osteoarthritis
-  text: "關節骨折、韌帶受傷、痛風、類風濕性關節炎、血友病造成的關節出血，或骨頭缺血壞死，都可能讓關節提早退化。"
-  src: [mlp-oa-ency]
+  text: "關節受過傷或開過刀，或被痛風、類風濕性關節炎等疾病嚴重破壞，都可能讓關節提早退化。年輕人得病，常是因為以前受過傷。"
+  src: [nhs-oa, mlp-oa]
 causes:
 - text: "年紀愈大愈常見。全球的病人有 73% 超過 55 歲，60% 是女性。"
   src: [who-oa]
 - text: "體重過重會提高膝蓋和髖部的風險。原因不只是壓力變大，肥胖帶來的代謝異常和全身發炎也有份。"
   src: [who-oa]
-- text: "關節受過傷，或工作時每天跪著、蹲著超過一小時，常搬重物、爬樓梯，風險都比較高。"
-  src: [mlp-oa-ency]
+- text: "工作上常要搬重物、跪著、蹲著或爬高爬低，膝蓋退化的風險比坐著工作的人高。"
+  src: [oa-work]
 - text: "這個病有家族傾向。2025 年一項將近 200 萬人的基因分析，找到 962 個和它有關的位置，超過一半是新發現的。"
   src: [mlp-oa-ency, gwas-oa]
 signs:
-- text: "主要是關節痛和僵硬，走路、上下樓梯等用到關節的時候更痛，休息會好一些。動的時候可能聽到或感覺到摩擦聲。"
-  src: [mlp-oa-ency]
-- text: "早上起床會僵，通常 30 分鐘內就鬆開。病情變重以後，休息時也會痛，甚至半夜痛醒。"
-  src: [mlp-oa-ency]
+- text: "主要是關節痛和僵硬，活動關節時更痛，休息會好一些。動的時候可能聽到或感覺到摩擦聲。"
+  src: [mlp-oa, nhs-oa]
+- text: "早上起床會僵，通常 30 分鐘內就鬆開。病情嚴重時，有些人休息時也會痛，還會影響睡眠。"
+  src: [nhs-oa, who-oa]
 - text: "影像和感覺不一定一致。有些人的 X 光已經看得出退化，卻完全沒有症狀。"
-  src: [mlp-oa-ency]
+  src: [oa-xray]
 detection:
 - text: "英國指引認為，45 歲以上、活動時關節痛、早上不僵或僵不超過 30 分鐘的人，醫師問診和檢查就能診斷，不必例行照影像。"
   src: [nice-oa]
 - text: "X 光可以看到關節間隙變窄、骨頭末端磨損和骨刺。症狀不典型，或懷疑是別的病時，才更需要影像。"
   src: [mlp-oa-ency, nice-oa]
-- text: "抽血無法診斷退化性關節炎，主要用來排除類風濕性關節炎或痛風。"
-  src: [mlp-oa-ency]
+- text: "醫師通常不必靠抽血診斷；抽血主要用來排除類風濕性關節炎等其他疾病。"
+  src: [nhs-oa]
 numbers:
 - label: "台灣因膝關節炎就醫的人數"
   value: "914,290 人"
@@ -362,11 +362,35 @@ sources:
   type: government
   lang: en
   accessed: "2026-12-25"
+- key: nhs-oa
+  title: "Osteoarthritis"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/osteoarthritis/"
+  type: government
+  lang: en
+  published: "2023-03-20"
+  accessed: "2026-12-25"
+- key: oa-work
+  title: "Occupational Risk in Knee Osteoarthritis: A Systematic Review and Meta-Analysis of Observational Studies"
+  publisher: "Arthritis Care & Research"
+  url: "https://pubmed.ncbi.nlm.nih.gov/32638548/"
+  type: paper
+  lang: en
+  published: "2020-09-01"
+  accessed: "2026-12-25"
+- key: oa-xray
+  title: "Asymptomatic and symptomatic individuals with the same radiographic evidence of knee osteoarthritis walk with different knee moments and muscle activity"
+  publisher: "Journal of Orthopaedic Research"
+  url: "https://pubmed.ncbi.nlm.nih.gov/27775183/"
+  type: paper
+  lang: en
+  published: "2016-11-01"
+  accessed: "2026-12-25"
 asOf: "2026-12-25"
 lastVerified: "2026-12-25"
 editorial:
   status: fact-checked
   author: disease-writer-20
-  checkedBy: disease-checker-t
+  checkedBy: disease-checker-x
   checkedOn: "2026-12-25"
-  notes: "逐條核對來源、健保統計年報與食藥署許可證；補上英國指引對護膝的保留態度，更正運動試驗的追蹤時間"
+  notes: "逐條核對來源、健保統計年報與食藥署許可證；補上英國指引對護膝的保留態度，更正運動試驗的追蹤時間。成因、症狀與檢查改引 NHS、MedlinePlus 主題頁、WHO 和論文摘要，刪去血友病、骨頭缺血壞死與每天超過一小時的門檻。複核六句改引來源的說法，與 NHS、世界衛生組織和論文摘要相符。"

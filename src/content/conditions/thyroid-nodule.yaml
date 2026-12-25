@@ -12,14 +12,14 @@ picture: thyroid
 oneLiner: 脖子前方的甲狀腺長出一顆或多顆腫塊，很常見，絕大多數不是癌
 summary: 甲狀腺結節是甲狀腺裡長出的腫塊，也可能是裝著液體的囊腫。各國研究合併起來，大約每四個人就有一人有結節，女性和年長者更多。台灣健保資料中，第一次做細針穿刺的 7,700 人裡，後來有 3.6% 診斷出甲狀腺癌。所以重點不是急著切除，而是分辨哪幾顆需要處理。
 mechanism:
-  text: 甲狀腺負責製造調節新陳代謝的荷爾蒙，某一群細胞長得太多就會形成結節。大部分不分泌荷爾蒙，稱為冷結節；少數會自己製造荷爾蒙，稱為熱結節，可能引起甲狀腺功能亢進。
-  src: [mlp-nodule]
+  text: 甲狀腺負責製造調節新陳代謝的荷爾蒙，結節是裡面長出的實心腫塊或囊腫。大部分不會讓荷爾蒙過多；少數（約 5%）會變得太活躍，稱為熱結節，可能引起甲狀腺功能亢進。
+  src: [mlp-thyroid, tn-jama, niddk-hyper, tn-hot]
 causes:
-  - text: 很多時候找不到原因。已知的關聯包括橋本氏甲狀腺炎和飲食缺碘。頭頸部曾接受放射線照射的人，結節是癌的機會比較高。
-    src: [mlp-nodule]
+  - text: 整理 25 項研究的分析發現，碘不足的人比較常有結節；碘太多是不是也有影響，結果還不一致。小時候接受過放射線照射的人，結節是癌的機會比較高。
+    src: [tn-iodine, tn-rad]
 signs:
-  - text: 多半沒有症狀，常在做其他檢查時意外發現。太大的結節可能造成吞嚥不順、聲音沙啞，或平躺時呼吸困難。
-    src: [mlp-nodule]
+  - text: 多半沒有症狀，常在做其他檢查時意外發現。甲狀腺腫得太大時，可能聲音沙啞、吞嚥或呼吸困難。
+    src: [tn-bmj, nhs-goitre]
 detection:
   - text: 先抽血看甲狀腺功能，再用超音波評估是癌的機會。可疑的結節才用細針抽取細胞化驗，不是每一顆都要扎針。只有約 5–10% 的結節是癌。
     src: [mlp-nodule, nodule-surv, mol-test]
@@ -44,20 +44,20 @@ care:
     src: [mlp-nodule, nodule-surv]
   - when: 可疑、壓迫或分泌荷爾蒙
     text: 化驗像癌、無法判斷，或已經影響呼吸吞嚥時，會考慮手術。過度分泌荷爾蒙的結節也可以用放射碘。
-    src: [mlp-nodule]
+    src: [tn-jama, tn-afp, niddk-hyper]
 treatments:
   - kind: surgery
     title: 甲狀腺切除
-    text: 切掉部分或全部甲狀腺，同時確定腫塊的性質。之後可能終身缺少甲狀腺素，要用藥補充。
-    src: [mlp-nodule]
+    text: 切掉部分或全部甲狀腺。只切一部分的人，荷爾蒙可能恢復正常，也可能變得不足、需要補充；全部切除的人，要終身用藥補充甲狀腺素。
+    src: [niddk-hyper]
   - kind: other
     title: 射頻燒灼
     text: 在超音波引導下把針插進良性結節加熱，讓它縮小。台灣五家醫學中心治療 762 人，半年後不論結節大小，多半能縮小一半以上；併發症有 40 件（4.8%），病人都自行恢復，沒有再開刀。這項研究沒有和手術直接比較。
     src: [tw-rfa]
   - kind: radiation
     title: 放射碘
-    text: 帶有放射性的碘會被甲狀腺吸收，讓熱結節縮小、降低活性。懷孕和哺乳的人不能用，之後也可能變成甲狀腺功能低下。
-    src: [mlp-nodule]
+    text: 帶有放射性的碘會慢慢破壞製造荷爾蒙的甲狀腺細胞，讓過度活躍的結節降低活性。懷孕和哺乳的人不能用，之後常會變成甲狀腺功能低下。
+    src: [niddk-hyper]
 research:
   - title: 用基因檢測減少不必要的手術
     stage: practice
@@ -152,11 +152,81 @@ sources:
     type: government
     lang: en
     accessed: '2026-12-25'
+  - key: mlp-thyroid
+    title: "Thyroid Diseases（Health Topics）"
+    publisher: "MedlinePlus（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/thyroiddiseases.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: niddk-hyper
+    title: "Hyperthyroidism (Overactive Thyroid)"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/endocrine-diseases/hyperthyroidism"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhs-goitre
+    title: "Goitre"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/goitre/"
+    type: government
+    lang: en
+    published: "2026-03-11"
+    accessed: "2026-12-25"
+  - key: tn-jama
+    title: "The Diagnosis and Management of Thyroid Nodules: A Review"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29509871/"
+    type: paper
+    lang: en
+    published: "2018-03-01"
+    accessed: "2026-12-25"
+  - key: tn-bmj
+    title: "Thyroid nodules: diagnostic evaluation based on thyroid cancer risk assessment"
+    publisher: "BMJ"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31911452/"
+    type: paper
+    lang: en
+    published: "2020-01-07"
+    accessed: "2026-12-25"
+  - key: tn-afp
+    title: "Thyroid Nodules: Advances in Evaluation and Management"
+    publisher: "American Family Physician"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32866364/"
+    type: paper
+    lang: en
+    published: "2020-09-01"
+    accessed: "2026-12-25"
+  - key: tn-hot
+    title: "Malignancy risk of hyperfunctioning thyroid nodules compared with non-toxic nodules: systematic review and a meta-analysis"
+    publisher: "Thyroid Research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33632297/"
+    type: paper
+    lang: en
+    published: "2021-02-25"
+    accessed: "2026-12-25"
+  - key: tn-iodine
+    title: "Correlations between iodine status and the risk of thyroid nodules, a systematic review and dose-response meta-analysis"
+    publisher: "Frontiers in Endocrinology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41675569/"
+    type: paper
+    lang: en
+    published: "2026-01-27"
+    accessed: "2026-12-25"
+  - key: tn-rad
+    title: "Size, number, and distribution of thyroid nodules and the risk of malignancy in radiation-exposed patients who underwent surgery"
+    publisher: "Journal of Clinical Endocrinology & Metabolism"
+    url: "https://pubmed.ncbi.nlm.nih.gov/18381575/"
+    type: paper
+    lang: en
+    published: "2008-04-01"
+    accessed: "2026-12-25"
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:
   status: fact-checked
   author: disease-writer-6
-  checkedBy: disease-checker-g
-  checkedOn: '2026-12-25'
-  notes: '逐句比對 MedlinePlus、論文摘要與試驗登錄；補上結節是癌的比例，改寫射頻燒灼的併發症說法'
+  checkedBy: disease-checker-x
+  checkedOn: "2026-12-25"
+  notes: "逐句比對 MedlinePlus、論文摘要與試驗登錄；補上結節是癌的比例，改寫射頻燒灼的併發症說法。機轉、成因、症狀與治療改引 NIDDK、NHS、MedlinePlus 主題頁和論文摘要，刪去橋本氏甲狀腺炎的關聯，碘的說法改為太少或太多都有關。複核時改準碘和結節的關係（只有碘不足的差別明確），並補上部分切除後也可能需要用藥。"

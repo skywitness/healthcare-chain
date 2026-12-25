@@ -17,7 +17,7 @@ types:
   - name: 抗體缺乏
     nameEn: Antibody deficiencies
     text: B 細胞做不出足夠的抗體，常反覆呼吸道和腸胃感染。
-    src: [mlp]
+    src: [ab-def, ab-scig]
   - name: 嚴重複合型免疫缺乏症
     nameEn: Severe combined immunodeficiency (SCID)
     text: T 細胞幾乎沒有功能，嬰兒期就嚴重感染，沒治療多半活不過兩歲。
@@ -48,8 +48,8 @@ numbers:
     note: 1985 到 2010 年、183 個家庭；研究者認為成人病人被低估
 care:
   - when: 平時
-    text: 重點是防感染。醫師會依類型給預防性的抗生素、抗病毒或抗黴菌藥，也會提醒避開正在生病，或剛接種活病毒疫苗的人。
-    src: [mlp]
+    text: 重點是防感染。醫師會依類型給預防性的抗生素或抗黴菌藥。很多類型不適合接種活性減毒疫苗，要個別判斷；不活化疫苗則可以安全接種，但保護力因人而異。
+    src: [pid-rev, iei-vacc]
 treatments:
   - kind: immuno
     title: 補充免疫球蛋白
@@ -216,11 +216,43 @@ sources:
     lang: en
     published: "2025-10-16"
     accessed: "2026-12-25"
+  - key: ab-def
+    title: "Known and potential molecules associated with altered B cell development leading to predominantly antibody deficiencies"
+    publisher: "Pediatric Allergy and Immunology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34181780/"
+    type: paper
+    lang: en
+    published: "2021-07-24"
+    accessed: "2026-12-25"
+  - key: ab-scig
+    title: "Immunoglobulin treatment for primary antibody deficiencies: advantages of the subcutaneous route"
+    publisher: "BioDrugs"
+    url: "https://pubmed.ncbi.nlm.nih.gov/17402794/"
+    type: paper
+    lang: en
+    published: "2007-01-01"
+    accessed: "2026-12-25"
+  - key: pid-rev
+    title: "Primary immunodeficiency"
+    publisher: "Allergy, Asthma & Clinical Immunology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30275850/"
+    type: paper
+    lang: en
+    published: "2018-09-12"
+    accessed: "2026-12-25"
+  - key: iei-vacc
+    title: "Comprehensive vaccination guidelines for patients with inborn errors of immunity: A European Society for Immunodeficiencies Consensus"
+    publisher: "Journal of Allergy and Clinical Immunology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42994533/"
+    type: paper
+    lang: en
+    published: "2026-11-06"
+    accessed: "2026-12-25"
 asOf: "2026-12-25"
 lastVerified: "2026-12-25"
 editorial:
   status: fact-checked
   author: disease-writer-15
-  checkedBy: disease-checker-q
+  checkedBy: disease-checker-x
   checkedOn: "2026-12-25"
-  notes: "補上漏寫的重大傷病資格（五年）並附官方來源；台灣 SCID 發生率已對全文；ADA 長期追蹤改列病人研究並寫明 59 人的定義；先導編輯改成來源的說法；健保規定補年份。"
+  notes: "補上漏寫的重大傷病資格（五年）並附官方來源；台灣 SCID 發生率已對全文；ADA 長期追蹤改列病人研究並寫明 59 人的定義；先導編輯改成來源的說法；健保規定補年份。抗體缺乏與日常防感染改引論文摘要，疫苗說法依歐洲學會共識改寫，刪去抗病毒藥與避開病人。複核抗體缺乏與防感染兩句，補上疫苗保護力的限制。"

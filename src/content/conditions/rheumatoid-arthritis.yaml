@@ -16,12 +16,12 @@ mechanism:
 types:
 - name: 血清陽性
   nameEn: Seropositive RA
-  text: "血液裡驗得到類風濕因子或抗 CCP 抗體，多數病人屬於這一型。抗 CCP 抗體比較專一，診斷上的價值較高。"
-  src: [mlp]
+  text: "血液裡驗得到類風濕因子或抗 CCP 抗體，多數病人屬於這一型。抗 CCP 抗體比較專一，沒有這個病的人幾乎驗不到。"
+  src: [mlp-ccp, nhs-ra-dx]
 - name: 血清陰性
   nameEn: Seronegative RA
-  text: "少數人這兩種抗體都驗不到。關節表現若很典型，而且已經排除其他關節炎，仍可能診斷為類風濕性關節炎。"
-  src: [mlp]
+  text: "有些病人這兩種抗體都驗不到，所以驗血陰性不能排除這個病，要合併症狀和其他檢查一起判斷。"
+  src: [mlp-ccp, mlp-rf, nhs-ra-dx]
 - name: 反覆型風濕症
   nameEn: Palindromic rheumatism
   text: "嚴格說還不算類風濕性關節炎。關節一陣一陣地腫痛，發作完又恢復。其中不少人後來會變成類風濕性關節炎，所以研究常找這群人來試預防的方法。"
@@ -34,17 +34,17 @@ causes:
 - text: "女性得病的機會是男性的 2 到 3 倍，可能和荷爾蒙有關。體重過重、牙周發炎、工作上長期吸入粉塵和空氣汙染，也和較高的風險有關。"
   src: [mlg, who]
 signs:
-- text: "手指、手腕、腳等處的關節腫、熱、痛，左右兩邊常常一起發作。早上起床時關節僵硬，常超過一小時。下背部通常不受影響。"
-  src: [mlp]
+- text: "手指、手腕、腳等處的關節腫、熱、痛，左右兩邊常常一起發作。早上起床時關節僵硬，常超過 30 分鐘。"
+  src: [nhs-ra, nhs-ra-sx]
 - text: "很多人覺得疲倦，也可能低燒、變瘦或貧血。有些人皮膚下長出硬塊，或同時有眼乾、口乾。"
   src: [mlg, mlp]
 - text: "關節以外也會發炎。肺部可能出現間質性肺病，血管硬化的風險也比較高。"
   src: [mlg, mlp]
 detection:
-- text: "沒有單一檢查能確診。醫師看哪些關節腫痛、是否持續超過六週，再抽血驗類風濕因子、抗 CCP 抗體和發炎指數，並排除其他關節炎。"
-  src: [mlp]
+- text: "沒有單一檢查能確診。醫師會問症狀、檢查關節，再抽血驗類風濕因子、抗 CCP 抗體和發炎指數，並排除其他關節炎。"
+  src: [nhs-ra-dx, mlp-ra]
 - text: "X 光、超音波或磁振造影可以看關節受損的情形。"
-  src: [mlp]
+  src: [nhs-ra-dx, mlp-ra]
 - text: "追蹤病情常用一種叫 DAS28 的分數，把 28 個關節的腫痛數目、紅血球沉降速率和病人自評合在一起算。健保一般以大於 5.1 當作申請生物製劑的門檻，低於 2.6 算緩解。"
   src: [nhi-ra]
 numbers:
@@ -101,8 +101,8 @@ treatments:
   src: [tfda, label-rinvoq]
 - kind: drug
   title: 止痛消炎藥與類固醇
-  text: "很快就能減輕腫痛，但單獨使用擋不住關節破壞，長期用又有副作用，所以只適合短期使用。"
-  src: [mlp]
+  text: "能減輕疼痛、僵硬和發炎，常用在等抗風濕藥生效，或突然發作的時候。類固醇長期用有嚴重副作用，所以通常只短期使用。"
+  src: [nhs-ra-tx]
 - kind: surgery
   title: 復健與手術
   text: "物理治療、運動和護具可以維持關節活動和肌力。關節嚴重損壞時，可能需要切除滑膜或置換人工關節。"
@@ -355,11 +355,64 @@ sources:
   published: "2026-12"
   accessed: "2026-12-25"
   note: "依產品英文名查有效許可證。"
+- key: mlp-ra
+  title: "Rheumatoid Arthritis（Health Topics）"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/rheumatoidarthritis.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp-ccp
+  title: "CCP Antibody Test"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/lab-tests/ccp-antibody-test/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp-rf
+  title: "Rheumatoid Factor (RF) Test"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/lab-tests/rheumatoid-factor-rf-test/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nhs-ra
+  title: "Rheumatoid arthritis"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/rheumatoid-arthritis/"
+  type: government
+  lang: en
+  published: "2023-03-08"
+  accessed: "2026-12-25"
+- key: nhs-ra-sx
+  title: "Rheumatoid arthritis - Symptoms"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/rheumatoid-arthritis/symptoms/"
+  type: government
+  lang: en
+  published: "2023-03-08"
+  accessed: "2026-12-25"
+- key: nhs-ra-dx
+  title: "Rheumatoid arthritis - Diagnosis"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/rheumatoid-arthritis/diagnosis/"
+  type: government
+  lang: en
+  published: "2023-03-08"
+  accessed: "2026-12-25"
+- key: nhs-ra-tx
+  title: "Rheumatoid arthritis - Treatment"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/rheumatoid-arthritis/treatment/"
+  type: government
+  lang: en
+  published: "2023-03-08"
+  accessed: "2026-12-25"
 asOf: "2026-12-25"
 lastVerified: "2026-12-25"
 editorial:
   status: fact-checked
   author: disease-writer-16
-  checkedBy: disease-checker-q
+  checkedBy: disease-checker-x
   checkedOn: "2026-12-25"
-  notes: "健保規定補上年份與版本，DAS28 改成給付門檻的說法；反覆型風濕症註明還不算類風濕性關節炎；AMPLIFIED 結論改成不超過摘要；用藥補上對象與限制。"
+  notes: "健保規定補上年份與版本，DAS28 改成給付門檻的說法；反覆型風濕症註明還不算類風濕性關節炎；AMPLIFIED 結論改成不超過摘要；用藥補上對象與限制。分型、症狀、診斷與類固醇改引 MedlinePlus 和 NHS，晨僵改為超過 30 分鐘，刪去六週門檻與下背部。複核六句改引來源的說法，與 NHS、MedlinePlus 相符。"

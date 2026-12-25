@@ -11,26 +11,26 @@ picture: heart
 oneLiner: 心臟出口的瓣膜鈣化變硬打不開，血送不出去
 summary: 主動脈瓣是心臟把血送往全身的最後一道門。多數病人是年紀大了，瓣膜慢慢鈣化變硬。初期沒有感覺，等到活動時胸痛、喘或昏倒，通常已經很嚴重。主要治療是換瓣膜，可以開胸，也可以從血管送進去。近兩年的試驗支持更早處理。
 mechanism:
-  text: 瓣膜的開口越來越小，左心室要用更大的力氣才能把血擠出去，心肌因此變厚。撐久了心臟會衰竭，血液回堵到肺，腦部和身體得到的血也不夠。
-  src: [mlp-as]
+  text: 瓣膜的開口越來越小，心臟要更用力才能把血送到全身，左心室的肌肉因此變厚。撐久了補償不過來，就會出現心臟衰竭、心絞痛或昏倒。
+  src: [as-afp, nhlbi-valve-types]
 types:
   - name: 老化鈣化型
     nameEn: Calcific aortic stenosis
-    text: 最常見。鈣沉積在瓣膜上，高齡者為主。胸部照過放射線的人可能較早發生。
-    src: [mlp-as]
+    text: 已開發國家最常見的心臟瓣膜疾病。瓣膜變厚、變硬並有鈣沉積，高齡者為主。胸部照過治癌的放射線，也可能讓瓣膜變厚變窄。
+    src: [as-nrdp, nhlbi-valve-causes]
   - name: 先天與風濕性
     nameEn: Congenital and rheumatic
-    text: 天生只有兩片瓣葉的人，鈣化會提早出現。鏈球菌感染後的風濕熱也會傷到瓣膜，但要好幾年後才看得出來。
-    src: [mlp-as]
+    text: 天生只有兩片瓣葉的人，比較容易出現鈣化和狹窄。鏈球菌感染後的風濕熱也會傷到瓣膜，但可能好幾年後才看得出來。
+    src: [as-nrdp, mlp-valve]
 causes:
-  - text: 主要是老化。美國的醫學資料估計，65 歲以上約 2% 的人有這個病，男性較多。
-    src: [mlp-as]
+  - text: 主要是老化。美國估計，65 歲以上有 1%–2% 的人有這個病，75 歲以上約 12%，男性較多。
+    src: [as-jama, nhlbi-valve-causes]
 signs:
   - text: 病情嚴重前常沒有症狀。之後可能在活動時胸悶、喘、心悸、容易累，或突然頭暈、昏倒。
-    src: [mlp-as]
+    src: [nhlbi-valve-sym, as-afp]
 detection:
-  - text: 很多人是醫師聽到心雜音才發現。心臟超音波用來確診、判斷嚴重程度和定期追蹤。
-    src: [mlp-as]
+  - text: 醫師用聽診器聽到心雜音，可能就是線索。心臟超音波用來確診、判斷嚴重程度和定期追蹤。
+    src: [mlp-valve, as-jama]
 numbers:
   - label: 台灣一年做經導管換瓣膜的件數
     value: 超過 1,000 件
@@ -40,8 +40,8 @@ numbers:
     basis: study
 care:
   - when: 輕中度、沒有症狀
-    text: 定期做心臟超音波，有高血壓也要一併治療。藥物用來緩解心臟衰竭或心律不整的症狀，不能讓瓣膜重新打開。
-    src: [mlp-as]
+    text: 定期做心臟超音波，有高血壓也要一併治療。藥物能緩解症狀、減輕心臟負擔，但還沒有藥證實能減慢瓣膜變窄。
+    src: [as-jama, nhlbi-valve-treat, as-nrdp]
   - when: 重度
     text: 評估換瓣膜。要開胸還是走導管，由心臟內外科一起看年齡、預期壽命、共病和瓣膜構造來決定。
     src: [tatcs-as]
@@ -72,13 +72,58 @@ companies: [edwards-lifesciences, medtronic, abbott, boston-scientific]
 related: [heart-failure, mitral-regurgitation, coronary-artery-disease, rheumatic-heart-disease, infective-endocarditis]
 glossary: [control-group]
 sources:
-  - key: mlp-as
-    title: "Aortic stenosis"
-    publisher: "MedlinePlus 醫學百科"
-    url: "https://medlineplus.gov/ency/article/000178.htm"
+  - key: as-jama
+    title: "Calcific Aortic Stenosis: A Review"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39527048/"
+    type: paper
+    lang: en
+    published: "2024-12-01"
+    accessed: "2026-12-25"
+  - key: as-afp
+    title: "Aortic Stenosis: Diagnosis and Treatment"
+    publisher: "American Family Physician"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26926974/"
+    type: paper
+    lang: en
+    published: "2016-03-01"
+    accessed: "2026-12-25"
+  - key: as-nrdp
+    title: "Calcific aortic stenosis"
+    publisher: "Nature Reviews Disease Primers"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27188578/"
+    type: paper
+    lang: en
+    published: "2016-03-03"
+    accessed: "2026-12-25"
+  - key: nhlbi-valve-types
+    title: "Heart Valve Diseases - Types"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/heart-valve-diseases/types"
     type: government
     lang: en
-    accessed: '2026-12-25'
+    accessed: "2026-12-25"
+  - key: nhlbi-valve-causes
+    title: "Heart Valve Diseases - Causes and Risk Factors"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/heart-valve-diseases/causes"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-valve-sym
+    title: "Heart Valve Diseases - Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/heart-valve-diseases/symptoms"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlp-valve
+    title: "Heart Valve Diseases（Health Topics）"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/heartvalvediseases.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
   - key: tavi-tw
     title: "Reimbursement policy and outcomes after transcatheter aortic valve implantation（全文）"
     publisher: "Journal of the Chinese Medical Association"
@@ -162,6 +207,6 @@ lastVerified: "2026-12-25"
 editorial:
   status: fact-checked
   author: disease-writer-1
-  checkedBy: disease-checker-a
+  checkedBy: disease-checker-x
   checkedOn: "2026-12-25"
-  notes: "逐條對過來源；補上健保 TAVI 的給付條件與起始年份、韓國試驗的病人條件"
+  notes: "逐條對過來源；補上健保 TAVI 的給付條件與起始年份、韓國試驗的病人條件。機轉、成因、比例、症狀與追蹤改引 JAMA 等回顧、NHLBI 與 MedlinePlus 主題頁，比例改為 65 歲以上 1%–2%。複核七句改引來源的說法，「最常見」補上範圍。"

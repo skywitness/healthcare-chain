@@ -37,8 +37,8 @@ causes:
 - text: "喝太多酒、吃一頓大餐、脫水、關節受傷、手術或發高燒，都可能引發一次發作。"
   src: [nhs-gout]
 signs:
-- text: "典型的發作來得很快，常在夜裡。關節又紅、又腫、又熱，痛到不能碰，有些人會發燒。"
-  src: [mlp-gout]
+- text: "典型的發作來得很快，常在夜裡。關節又紅、又腫、又熱，痛到可能把人痛醒。"
+  src: [mlp-gout2]
 - text: "拖了多年的痛風，會在手指、手肘或耳朵的皮下摸到硬塊，也比較容易有腎結石。"
   src: [mlp-gout, nhs-gout]
 - text: "如果關節愈來愈痛，又發高燒、發冷或想吐，可能是關節裡有細菌感染，需要緊急處理。"
@@ -47,7 +47,7 @@ detection:
 - text: "最直接的方法是用細針抽一點關節液，看裡面有沒有尿酸結晶。"
   src: [mlp-gout, nhs-gout]
 - text: "抽血驗尿酸是輔助，不能單獨下診斷，因為尿酸高的人不一定有痛風。"
-  src: [mlp-gout]
+  src: [mlp-uric, nhs-gout]
 - text: "早期的 X 光可能看不出異常。診斷還不清楚、或沒辦法抽關節液時，醫師會再安排其他影像檢查。"
   src: [mlp-gout, nhs-gout]
 numbers:
@@ -390,11 +390,18 @@ sources:
   published: "2026-07-01"
   accessed: "2026-12-25"
   note: "讀取的是 PubMed 摘要。"
+- key: mlp-uric
+  title: "Uric Acid Test"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/lab-tests/uric-acid-test/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
 asOf: "2026-12-25"
 lastVerified: "2026-12-25"
 editorial:
   status: fact-checked
   author: disease-writer-8
-  checkedBy: disease-checker-g
-  checkedOn: '2026-12-25'
-  notes: "逐句比對摘要、仿單、健保條文與營養調查報告；修正發作消退的時間，補上基因篩檢研究是和歷史資料比較"
+  checkedBy: disease-checker-x
+  checkedOn: "2026-12-25"
+  notes: "逐句比對摘要、仿單、健保條文與營養調查報告；修正發作消退的時間，補上基因篩檢研究是和歷史資料比較。發作症狀與驗尿酸的說法改引 MedlinePlus 主題頁和檢驗頁，刪去發燒。複核發作症狀與尿酸檢查，與 MedlinePlus、NHS 相符。"

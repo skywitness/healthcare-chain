@@ -40,10 +40,10 @@ causes:
 signs:
   - text: "輕微時可能沒有感覺。常見的是疲倦、頭暈、臉色蒼白、手腳冰冷，活動時喘。"
     src: [nhlbi, mlp]
-  - text: "比較嚴重時，指甲變脆、舌頭痛、掉頭髮，有人會很想吃冰塊或不是食物的東西，也有人睡覺時腿一直想動。"
-    src: [mlp]
-  - text: "大便發黑像柏油或帶血、經血量很大，是可能的出血線索，需要就醫檢查。"
-    src: [mlp]
+  - text: "還可能指甲變形、舌頭痛、掉頭髮。有人會很想吃冰塊或紙這類不是食物的東西，也有人睡覺時腿一直想動（腿不寧症候群）。"
+    src: [nhs-ida, jama]
+  - text: "大便發黑像柏油或帶血，可能是腸胃道出血；經血量很大，也會流失很多鐵。這些線索都需要就醫檢查。"
+    src: [niddk-gib, nhlbi]
 detection:
   - text: "抽血看血紅素和紅血球，再驗鐵蛋白（ferritin）和運鐵蛋白飽和度。鐵蛋白代表庫存，運鐵蛋白飽和度代表正在運送的鐵。"
     src: [mlp, jama, nahsit]
@@ -316,11 +316,26 @@ sources:
     published: "2026-07-15"
     accessed: '2026-12-25'
     note: "讀取的是 PubMed 摘要。"
+  - key: nhs-ida
+    title: "Iron deficiency anaemia"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/iron-deficiency-anaemia/"
+    type: government
+    lang: en
+    published: "2024-01-26"
+    accessed: "2026-12-25"
+  - key: niddk-gib
+    title: "Symptoms & Causes of GI Bleeding"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/gastrointestinal-bleeding/symptoms-causes"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:
   status: fact-checked
   author: disease-writer-17
-  checkedBy: disease-checker-p
-  checkedOn: '2026-12-25'
-  notes: "逐條比對 2021–2025 年國民營養健康調查報告書、指引與試驗；補上血磷試驗的追蹤期間，改正長期發炎的例子"
+  checkedBy: disease-checker-x
+  checkedOn: "2026-12-25"
+  notes: "逐條比對 2021–2025 年國民營養健康調查報告書、指引與試驗；補上血磷試驗的追蹤期間，改正長期發炎的例子。較少見的症狀與出血線索改引 NHS 與 NIDDK。複核時刪去「比較少見」，因為回顧文章裡異食和腿不寧都不少見。"

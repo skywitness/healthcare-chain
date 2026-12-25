@@ -57,7 +57,7 @@
 | 新圖解 | 28 | GLP-1、台灣地圖還是舊版；CAR-T、放射性藥物、動脈粥狀硬化、腎臟、神經突觸還沒畫 |
 | 3D 場景 | 1（人體） | 5 |
 
-- 待辦：已上線的 80 頁（79 個病症頁、1 篇基因主題）引用了 `medlineplus.gov/ency/`。這些頁面的條款禁止自動工具存取，2026-12-25 起不再使用；484 句引用到它，其中 126 句只靠它。要逐頁換成可自由使用的來源並重新核對。
+- `medlineplus.gov/ency/`（醫學百科）條款禁止自動工具存取，2026-12-25 起不再使用。只靠它的 126 句已換成其他來源並重新查核；其餘句子另有來源，連結先保留，更新到那些頁面時一併換掉。
 - 撤稿檢查：`python3 scripts/research/retractions.py` 向 PubMed 確認全站引用的論文有沒有被撤稿，大量新增內容前要跑一次。
 - 查核流程：`scripts/research/source-texts.py` 先把草稿引用的來源存成純文字，查核者用 `scripts/research/check-sheet.py` 並排比對，照 `research/BRIEF-FASTCHECK.md` 做。
 - 還沒查核的草稿放在 `research/staging/`（不進版本庫）。名冊在 `research/roster-*.txt`，尚未發布的名稱在 `src/data/names.json`，頁面會先顯示成純文字。

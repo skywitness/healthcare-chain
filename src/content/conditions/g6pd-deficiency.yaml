@@ -41,8 +41,8 @@ signs:
 detection:
   - text: "台灣從 1987 年 7 月起全面篩檢新生兒。寶寶出生滿 48 小時採腳跟血，每年篩檢率平均在 99% 以上。篩檢異常不等於確定得病，還要再抽血確認。"
     src: [tw99, hpa]
-  - text: "確診是測紅血球裡的 G6PD 酵素活性。懷疑溶血時，還會驗血紅素、黃疸指數和尿液裡的血紅素。"
-    src: [mlp]
+  - text: "確診是抽血測 G6PD 酵素的量。懷疑溶血時，還會驗黃疸指數等血液項目，可能也要驗尿。"
+    src: [mlp-g6pdt, nhlbi-ha, mlp-bili]
   - text: "基因檢測可以幫忙診斷。國際藥物基因體組織 CPIC 也用基因型來判斷哪些藥要避開。"
     src: [cpic]
   - text: "有糖尿病的人要留意：紅血球壽命變短，糖化血色素會偏低，看起來像血糖控制得不錯。2024 年一項以非裔為主的研究發現，同樣的糖化血色素下，G6PD 缺乏的人較常發生視網膜病變。"
@@ -71,8 +71,8 @@ care:
     text: "不需要吃藥。國健署的做法是：不吃蠶豆和蠶豆製品，衣櫥和廁所不放萘丸，含薄荷醇的涼涼產品先問醫師或藥師，看病時出示蠶豆症提醒卡。"
     src: [card, hpa]
   - when: "急性溶血"
-    text: "立即就醫。醫師會停掉引發溶血的藥，治療感染，嚴重時輸血。多數發作會自己停下來，極少數嚴重的會傷到腎臟，甚至死亡。"
-    src: [mlp]
+    text: "立即就醫。醫師會找出並避開誘因，例如蠶豆或引發溶血的藥。多數發作會自己停下來，但嚴重時要住院和輸血。整理蠶豆症病例報告的回顧裡，有成人腎衰竭和嬰兒死亡的案例。"
+    src: [favism, g6pd-afp]
   - when: "新生兒黃疸"
     text: "黃疸素太高時照藍光，幫助身體把它分解掉；最嚴重時要換血。長庚醫院早年的 413 名嚴重黃疸嬰兒中，黃疸素愈高的組別，蠶豆症所占的比例也愈高。"
     src: [jaun, kern]
@@ -87,12 +87,12 @@ treatments:
     src: [cpic, clalit]
   - kind: supportive
     title: "輸血"
-    text: "急性溶血讓血紅素掉得太低時，輸入正常的紅血球，撐到骨髓補上來。"
-    src: [mlp]
+    text: "急性溶血多半會自己停下來；少數人貧血太嚴重，需要輸血。"
+    src: [g6pd-afp]
   - kind: device
     title: "照光與換血"
-    text: "用在黃疸太高的新生兒。特殊藍光讓皮膚裡的黃疸素分解；換血則是把寶寶的血逐步換成捐血者的血，留給最嚴重的情況。"
-    src: [jaun]
+    text: "用在黃疸太高的新生兒。照光是主要治療，用特殊的光照在皮膚上；照光效果不夠時才換血，目的是避免黃疸素傷到腦部。"
+    src: [nhs-jaundice, g6pd-kern, g6pd-afp]
 taiwan:
   - text: "公費新生兒篩檢 21 項疾病，蠶豆症是發現最多的一項。國健署提醒家長不要為了保險延後篩檢；金管會 2012 年已函請保險公會，0 歲新生兒投保時，篩檢項目的疾病不適用等待期。"
     src: [hpa]
@@ -309,11 +309,64 @@ sources:
     type: registry
     lang: en
     accessed: '2026-12-25'
+  - key: mlp-g6pdt
+    title: "G6PD Test"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/lab-tests/g6pd-test/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlp-bili
+    title: "Bilirubin Blood Test"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/lab-tests/bilirubin-blood-test/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-ha
+    title: "Hemolytic Anemia"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/anemia/hemolytic-anemia"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: favism
+    title: "Favism: Clinical Features at Different Ages"
+    publisher: "Nutrients"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36678214/"
+    type: paper
+    lang: en
+    published: "2023-01-10"
+    accessed: "2026-12-25"
+  - key: g6pd-afp
+    title: "Diagnosis and management of G6PD deficiency"
+    publisher: "American Family Physician"
+    url: "https://pubmed.ncbi.nlm.nih.gov/16225031/"
+    type: paper
+    lang: en
+    published: "2005-10-01"
+    accessed: "2026-12-25"
+  - key: g6pd-kern
+    title: "Glucose-6-phosphate dehydrogenase deficiency: a hidden risk for kernicterus"
+    publisher: "Seminars in Perinatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/15686267/"
+    type: paper
+    lang: en
+    published: "2004-10-01"
+    accessed: "2026-12-25"
+  - key: nhs-jaundice
+    title: "Jaundice in babies"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/jaundice-in-babies/"
+    type: government
+    lang: en
+    published: "2026-03-24"
+    accessed: "2026-12-25"
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:
   status: fact-checked
   author: disease-writer-17
-  checkedBy: disease-checker-p
-  checkedOn: '2026-12-25'
-  notes: "台灣新生兒篩檢改用國健署 2024 年成果表（2,958 人、約 2.2%），和 G6PD 基因頁一致；提醒卡與試驗逐條核對"
+  checkedBy: disease-checker-x
+  checkedOn: "2026-12-25"
+  notes: "台灣新生兒篩檢改用國健署 2024 年成果表（2,958 人、約 2.2%），和 G6PD 基因頁一致；提醒卡與試驗逐條核對。檢查、急性溶血與新生兒黃疸的處理改引 MedlinePlus 檢驗頁、NHLBI、NHS 與論文摘要。複核檢查與處理四句，分清楚一般情形和病例報告裡的嚴重案例。"

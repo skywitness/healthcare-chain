@@ -30,8 +30,8 @@ causes:
   - text: "反覆用力握、捏、轉手腕是主要負擔。女性、50 到 59 歲、有糖尿病或類風濕性關節炎的人風險較高，這是台灣健保資料的結果。"
     src: [twhand, trig]
 signs:
-  - text: "關節旁邊沿著肌腱痛，活動時加重，有時半夜也會痛。"
-    src: [mlp]
+  - text: "肌腱的地方痛，活動時加重，關節也比較不好動。有時會腫、發熱，動的時候感覺有摩擦聲。"
+    src: [nhs-tend]
 detection:
   - text: "醫師按壓痛點、請你做特定動作，通常就能診斷。板機指和媽媽手多半不必照 X 光。"
     src: [mlp, trig, dq]
@@ -44,8 +44,8 @@ numbers:
     note: "2010–2014 年健保資料。"
 care:
   - when: "剛開始"
-    text: "讓受傷的肌腱休息，用護具固定，減少引發疼痛的動作，再慢慢加入伸展和肌力訓練。"
-    src: [mlp]
+    text: "英國 NHS 的建議是先讓受傷的肌腱休息幾天，用繃帶或軟護具支撐，避免提重物、用力抓握等引發疼痛的動作。不太痛以後要慢慢活動，以免關節僵硬；拖很久沒好，可以做物理治療。"
+    src: [nhs-tend]
   - when: "還是痛或卡住"
     text: "媽媽手和板機指可以考慮打類固醇，沒有改善再評估開刀鬆解。"
     src: [dq, trig]
@@ -164,11 +164,19 @@ sources:
     published: "2026-04-23"
     accessed: '2026-12-25'
     note: "讀取的是 PubMed 摘要。"
+  - key: nhs-tend
+    title: "Tendonitis"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/tendonitis/"
+    type: government
+    lang: en
+    published: "2023-06-09"
+    accessed: "2026-12-25"
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:
   status: fact-checked
   author: disease-writer-17
-  checkedBy: disease-checker-s
-  checkedOn: '2026-12-25'
-  notes: 補上 PRP 早期沒有差別與護具好處有限，統合研究改標臨床研究，刪除來源沒有的早上僵硬與注射次數
+  checkedBy: disease-checker-x
+  checkedOn: "2026-12-25"
+  notes: "補上 PRP 早期沒有差別與護具好處有限，統合研究改標臨床研究，刪除來源沒有的早上僵硬與注射次數。症狀與初期照護改引 NHS，刪去半夜疼痛。複核症狀與初期照護，與 NHS 相符。"

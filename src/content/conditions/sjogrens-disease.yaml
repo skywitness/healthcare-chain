@@ -43,8 +43,8 @@ signs:
 detection:
 - text: "眼乾口乾很常見，也可能由很多其他狀況引起，所以要靠多項檢查一起判斷。C 型肝炎和 IgG4 相關疾病的表現很像，要先排除。"
   src: [mlg, mlp]
-- text: "抽血驗抗 Ro（SSA）、抗 La（SSB）、抗核抗體和類風濕因子。"
-  src: [mlp]
+- text: "抽血驗抗 Ro（SSA）、抗 La（SSB）、抗核抗體和類風濕因子。早期的病人不一定驗得出來。"
+  src: [sj-epi, sj-bio]
 - text: "眼科用濾紙測淚液分泌，超音波或磁振造影看唾液腺。必要時取一小塊唾液腺做切片。"
   src: [mlp, nhi-pilo]
 numbers:
@@ -88,8 +88,8 @@ care:
 treatments:
 - kind: supportive
   title: 補充水分與保護牙齒
-  text: "人工淚液和潤滑眼膏減輕眼乾，淚管塞能把眼淚留久一點。口水少容易蛀牙，要勤刷牙、用牙線、定期看牙醫。抗組織胺等藥會讓嘴巴更乾。"
-  src: [mlp]
+  text: "人工淚液和潤滑眼膏減輕眼乾，淚管塞能把眼淚留久一點。口水少容易蛀牙，要勤刷牙、用牙線、少吃甜食、定期看牙醫。抗組織胺等藥可能讓嘴巴更乾。"
+  src: [mlp-sj, nidcr-sj, nhs-antih]
 - kind: drug
   title: 促進唾液分泌的藥
   text: "pilocarpine 和 cevimeline 刺激還有功能的唾液腺。台灣都有許可證，健保給付有口乾症狀且符合診斷標準的人。"
@@ -335,11 +335,49 @@ sources:
   published: "2026-12"
   accessed: "2026-12-25"
   note: "依成分英文名查有效許可證與適應症；查不到有效許可證的藥視為台灣未核准。"
+- key: mlp-sj
+  title: "Sjögren's Disease（Health Topics）"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/sjogrensdisease.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nidcr-sj
+  title: "Sjögren's Disease"
+  publisher: "美國國家牙科與顱顏研究所（NIDCR）"
+  url: "https://www.nidcr.nih.gov/health-info/sjogrens-disease"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nhs-antih
+  title: "Antihistamines"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/medicines/antihistamines/"
+  type: government
+  lang: en
+  published: "2023-05-16"
+  accessed: "2026-12-25"
+- key: sj-epi
+  title: 'The epidemiology of Sjögren''s syndrome'
+  publisher: 'Clinical Epidemiology'
+  url: 'https://pubmed.ncbi.nlm.nih.gov/25114590/'
+  type: paper
+  lang: en
+  published: '2014-07-30'
+  accessed: '2026-12-25'
+- key: sj-bio
+  title: 'The Potential Role for Early Biomarker Testing as Part of a Modern, Multidisciplinary Approach to Sjögren''s Syndrome Diagnosis'
+  publisher: 'Advances in Therapy'
+  url: 'https://pubmed.ncbi.nlm.nih.gov/28283891/'
+  type: paper
+  lang: en
+  published: '2017-03-10'
+  accessed: '2026-12-25'
 asOf: "2026-12-25"
 lastVerified: "2026-12-25"
 editorial:
   status: fact-checked
   author: disease-writer-16
-  checkedBy: disease-checker-q
+  checkedBy: disease-checker-x
   checkedOn: "2026-12-25"
-  notes: "傳統抗風濕藥的效果改成多半沒有或很小；懷孕追蹤改成來源的說法；腺體外侵犯的治療語氣放緩；健保與重大傷病補年份。"
+  notes: "傳統抗風濕藥的效果改成多半沒有或很小；懷孕追蹤改成來源的說法；腺體外侵犯的治療語氣放緩；健保與重大傷病補年份。抗體檢查與日常照護改引 MedlinePlus 主題頁、NIDCR、NHS 和論文摘要，刪去用牙線。複核時把抗體檢查的來源從單一病例報告換成兩篇醫學回顧。"

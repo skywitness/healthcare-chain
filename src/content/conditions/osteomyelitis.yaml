@@ -13,18 +13,18 @@ mechanism:
   text: "最常見的元兇是金黃色葡萄球菌。它會結成一層保護膜，躲進骨頭裡極細的小管，甚至藏在細胞內，免疫系統和抗生素都不容易清乾淨。發炎同時破壞骨頭，所以容易復發。"
   src: [nrm22, sa26]
 causes:
-  - text: "糖尿病、洗腎、血液循環差、免疫力低、骨頭裝有鋼釘或鋼板的人風險較高。大人常發生在腳、脊椎和骨盆，孩子常發生在手腳的長骨。"
-    src: [mlp]
+  - text: "糖尿病、心血管疾病、免疫力低、骨折、有傷口或動過手術的人風險較高。經由血液感染時，孩子多半發生在手腳的長骨，大人則以脊椎為主。"
+    src: [nhs-om, om-afp, om-sp]
   - text: "卡介苗是減毒的活菌，極少數幼兒接種後會引發骨炎或骨髓炎。疾管署監測 2008–2011 年出生的孩子，約百萬分之 50，仍建議按時接種。"
     src: [bcg, bcgnews]
 signs:
-  - text: "骨頭某一處持續痛，局部紅、腫、熱，可能發燒、發冷、流膿。慢性的人症狀時好時壞。"
-    src: [mlp]
+  - text: "骨頭某一處很痛，局部紅、腫、熱，可能發燒，最常發生在腿。孩子可能走路一跛一跛，或不肯動手腳。"
+    src: [nhs-om]
   - text: "接種過卡介苗的幼兒，如果在兩三歲間出現局部腫脹、肢體無力、走路不穩，疾管署提醒儘快看小兒科，並告知接種時間。"
     src: [bcgnews]
 detection:
-  - text: "驗血看發炎指數、做血液培養，並用 X 光和磁振造影看範圍。取一小塊骨頭化驗，才能知道是哪一種菌、該用哪一種抗生素。"
-    src: [mlp]
+  - text: "驗血看發炎指數、做血液培養，並用 X 光和磁振造影看範圍。取一小塊骨頭化驗最準，能幫忙確認是哪一種菌、該用哪一種抗生素。"
+    src: [om-sp, om-afp]
 numbers:
   - label: "複雜骨關節感染治療一年後失敗的比例"
     value: "約 13–15%"
@@ -34,11 +34,11 @@ numbers:
     note: "英國 OVIVA 試驗 1,054 人；口服組 13.2%、靜脈組 14.6%。"
 care:
   - when: "急性感染"
-    text: "抗生素通常要用上好幾週，再看發炎指數和症狀決定何時停。"
-    src: [mlp]
+    text: "抗生素通常要用上好幾週，嚴重的要更久。發病後 3 到 5 天內就治療，多半能完全好。"
+    src: [nhs-om]
   - when: "有死骨、膿瘍或金屬植入物"
-    text: "需要開刀清創，必要時拿掉鋼板，空洞再補骨。腳部循環差的人可能要先打通血管。嚴重時可能截肢，糖尿病人尤其要小心。"
-    src: [mlp]
+    text: "多半需要開刀，把膿排掉、壞掉的骨頭清除（清創），留下的空洞可能要重建，有時要開不只一次。"
+    src: [nhs-om, om-sp]
 treatments:
   - kind: drug
     title: "抗生素"
@@ -129,11 +129,35 @@ sources:
     published: "2026-11-06"
     accessed: '2026-12-25'
     note: "讀取的是 PubMed 摘要。"
+  - key: nhs-om
+    title: "Osteomyelitis"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/osteomyelitis/"
+    type: government
+    lang: en
+    published: "2023-08-16"
+    accessed: "2026-12-25"
+  - key: om-afp
+    title: "Osteomyelitis: Diagnosis and Treatment"
+    publisher: "American Family Physician"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34652112/"
+    type: paper
+    lang: en
+    published: "2021-10-01"
+    accessed: "2026-12-25"
+  - key: om-sp
+    title: "Osteomyelitis"
+    publisher: "StatPearls"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30335283/"
+    type: paper
+    lang: en
+    published: "2026-10-27"
+    accessed: "2026-12-25"
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:
   status: fact-checked
   author: disease-writer-17
-  checkedBy: disease-checker-s
-  checkedOn: '2026-12-25'
-  notes: 更正兩項治療策略試驗的階段標示與取樣試驗的比較方式，其餘數字與卡介苗資料核對無誤
+  checkedBy: disease-checker-x
+  checkedOn: "2026-12-25"
+  notes: "更正兩項治療策略試驗的階段標示與取樣試驗的比較方式，其餘數字與卡介苗資料核對無誤。風險、症狀、檢查與手術改引 NHS 和論文摘要，刪去洗腎、打通血管與截肢。複核五句改引來源的說法，補上及早治療的時間。"

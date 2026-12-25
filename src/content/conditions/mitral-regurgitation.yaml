@@ -11,8 +11,8 @@ picture: heart
 oneLiner: 左心的瓣膜關不緊，每次心跳都有血漏回去
 summary: 二尖瓣隔開左心房和左心室。它關不緊時，心臟每跳一次就有一部分血倒流，叫二尖瓣逆流。二尖瓣脫垂是瓣葉太鬆、往後鼓起，是逆流的常見原因之一，但多數有脫垂的人不需要治療。輕微的只要追蹤；嚴重的可以開刀修補，不適合開刀的人可以用導管把瓣葉夾起來。
 mechanism:
-  text: 血液倒流回左心房，往前送到全身的血就變少，心臟得更用力。時間久了左心會撐大，肺部積水，最後變成心臟衰竭，也容易出現心房顫動。
-  src: [mlp-mr]
+  text: 血液倒流回左心房，心臟要更用力才能把血送到全身。時間久了，心臟和肺裡的壓力升高，可能變成心臟衰竭，也可能出現心房顫動。
+  src: [nhlbi-valve-types, nhs-valve]
 types:
   - name: 原發性（瓣膜本身的問題）
     nameEn: Primary (degenerative)
@@ -26,10 +26,10 @@ causes:
   - text: 二尖瓣脫垂多半是天生的，有家族傾向。馬凡氏症候群等結締組織疾病、脊椎側彎的人比較常見。
     src: [mlp-mvp]
 signs:
-  - text: 常常沒有症狀，或慢慢出現疲倦、活動時喘、心悸、咳嗽、躺下後喘醒。
-    src: [mlp-mr]
-  - text: 心肌梗塞或腱索突然斷裂時，會在短時間內喘不過氣，需要緊急處理。
-    src: [mlp-mr]
+  - text: 常常沒有症狀，或慢慢出現疲倦、活動時喘、頭暈、心悸、腳踝水腫。
+    src: [nhs-valve, nhlbi-valve-sym]
+  - text: 急性的嚴重逆流很少見，最常見的原因是拉住瓣膜的腱索斷裂、固定腱索的乳突肌斷裂（可能發生在心肌梗塞後），或瓣膜感染。肺部可能很快積水，甚至休克，需要緊急處理。
+    src: [mr-ahf, mr-acute]
 detection:
   - text: 醫師用聽診器可能聽到心雜音，脫垂時還會有喀喇聲。心臟超音波能看出漏多少、為什麼漏，以及心臟有沒有變大。
     src: [mlp-mr, mlp-mvp]
@@ -58,8 +58,8 @@ treatments:
     src: [teer-meta, matterhorn]
   - kind: drug
     title: 藥物
-    text: 利尿劑幫忙排掉肺部積水，降血壓的藥減輕心臟負擔。合併心房顫動的人，會用抗凝血藥預防血塊。藥物能緩解症狀，但不能修好瓣膜。
-    src: [mlp-mr]
+    text: 利尿劑幫忙排掉身體和肺部的積水，降血壓的藥保護心臟，也可能用藥放慢心跳，或用抗凝血藥降低血塊的風險。瓣膜受損嚴重時，通常還是要修補或更換。
+    src: [nhs-valve]
 research:
   - title: 不開胸就換二尖瓣
     stage: new
@@ -159,11 +159,49 @@ sources:
     published: '2026-11-03'
     accessed: '2026-12-25'
     note: "以 NCBI E-utilities 讀取摘要"
+  - key: nhs-valve
+    title: "Heart valve disease"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/heart-valve-disease/"
+    type: government
+    lang: en
+    published: "2025-01-22"
+    accessed: "2026-12-25"
+  - key: nhlbi-valve-types
+    title: "Heart Valve Diseases - Types"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/heart-valve-diseases/types"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-valve-sym
+    title: "Heart Valve Diseases - Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/heart-valve-diseases/symptoms"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mr-acute
+    title: "Transcatheter Mitral Edge-to-Edge Repair for Treatment of Acute Mitral Regurgitation"
+    publisher: "Canadian Journal of Cardiology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37209883/"
+    type: paper
+    lang: en
+    published: "2023-05-18"
+    accessed: "2026-12-25"
+  - key: mr-ahf
+    title: 'Acute mitral regurgitation with and without acute heart failure'
+    publisher: 'Heart Failure Reviews'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/37414917/'
+    type: paper
+    lang: en
+    published: '2023-09-01'
+    accessed: '2026-12-25'
 asOf: '2026-12-25'
 lastVerified: "2026-12-25"
 editorial:
   status: fact-checked
   author: disease-writer-1
-  checkedBy: disease-checker-a
+  checkedBy: disease-checker-x
   checkedOn: "2026-12-25"
-  notes: "逐條對過來源；改寫脫垂預後與瓣膜置換結果的說法，補上比較對象與追蹤時間"
+  notes: "逐條對過來源；改寫脫垂預後與瓣膜置換結果的說法，補上比較對象與追蹤時間。機轉、症狀與藥物改引 NHS、NHLBI，急性逆流改引論文摘要，刪去咳嗽和躺下後喘醒。複核時把腱索斷裂的說法從病例報告改引醫學回顧。"

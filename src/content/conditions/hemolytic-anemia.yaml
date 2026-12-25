@@ -27,11 +27,11 @@ causes:
 - text: "很多人找不到原因。其他人和自體免疫疾病、某些癌症、感染或藥物有關。台灣一項全國研究發現，HIV 感染者得病的風險約是一般人的 20.9 倍，但仍很少見，19,052 人中有 23 人。"
   src: [mlp, tw-hiv, cad]
 signs:
-- text: "容易累、心悸、頭暈、臉色蒼白、喘。脾臟變大時左上腹可能不舒服，血紅素漏到尿裡會讓尿色變深。"
-  src: [mlp]
+- text: "容易累、頭暈、心跳快、喘，臉色蒼白或皮膚、眼白發黃，尿的顏色可能變深。脾臟也可能變大。"
+  src: [nhlbi-ha, mlp-g6pdt]
 detection:
-- text: "抽血看到貧血、網狀紅血球增加、乳酸去氫酶和膽紅素上升，代表紅血球正在被破壞。直接抗球蛋白試驗（Coombs 試驗）能驗出黏在紅血球上的抗體或補體，用來確認是免疫造成的。"
-  src: [mlp]
+- text: "抽血看到貧血、網狀紅血球增加、膽紅素上升，代表紅血球可能正在被破壞。直接抗球蛋白試驗（Coombs 試驗）驗的是黏在紅血球上的抗體或補體，是診斷自體免疫型的關鍵，但也有少數病人驗出來是陰性。"
+  src: [mlp-retic, mlp-bili, aiha-dx]
 numbers:
 - label: "丹麥原發性病人診斷後一年的存活率"
   value: "82.7%"
@@ -193,11 +193,47 @@ sources:
   published: "2026-12"
   accessed: "2026-12-25"
   note: "依成分英文名查有效許可證與適應症；查不到有效許可證的藥視為台灣未核准。"
+- key: nhlbi-ha
+  title: "Hemolytic Anemia"
+  publisher: "美國國家心肺血液研究所（NHLBI）"
+  url: "https://www.nhlbi.nih.gov/health/anemia/hemolytic-anemia"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp-g6pdt
+  title: "G6PD Test"
+  publisher: "MedlinePlus（美國國家醫學圖書館）"
+  url: "https://medlineplus.gov/lab-tests/g6pd-test/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp-retic
+  title: "Reticulocyte Count"
+  publisher: "MedlinePlus（美國國家醫學圖書館）"
+  url: "https://medlineplus.gov/lab-tests/reticulocyte-count/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp-bili
+  title: "Bilirubin Blood Test"
+  publisher: "MedlinePlus（美國國家醫學圖書館）"
+  url: "https://medlineplus.gov/lab-tests/bilirubin-blood-test/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: aiha-dx
+  title: "Autoimmune Hemolytic Anemias: Challenges in Diagnosis and Therapy"
+  publisher: "Transfusion Medicine and Hemotherapy"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39371250/"
+  type: paper
+  lang: en
+  published: "2024-08-27"
+  accessed: "2026-12-25"
 asOf: "2026-12-25"
 lastVerified: '2026-12-25'
 editorial:
   status: fact-checked
   author: disease-writer-16
-  checkedBy: disease-checker-p
-  checkedOn: '2026-12-25'
-  notes: "逐條比對試驗、丹麥與台灣資料均相符；改正「兩型治療完全不同」與 BTK 藥的作用說法，文獻整理改標臨床研究"
+  checkedBy: disease-checker-x
+  checkedOn: "2026-12-25"
+  notes: "逐條比對試驗、丹麥與台灣資料均相符；改正「兩型治療完全不同」與 BTK 藥的作用說法，文獻整理改標臨床研究。症狀與檢查改引 NHLBI、MedlinePlus 檢驗頁和回顧論文，刪去乳酸去氫酶與左上腹不適。複核症狀與檢查兩句，寫明 Coombs 試驗用來診斷自體免疫型。"

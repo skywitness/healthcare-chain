@@ -21,11 +21,11 @@ causes:
   - text: "許多人找不到特定原因，有些和天生多出來的電路有關。喝酒、咖啡因、吸菸和非法興奮劑會增加發作機會。"
     src: [mlp-psvt, mlg-wpw]
 signs:
-  - text: "突然心悸、胸悶、喘或焦慮，有時頭暈，少數人昏倒。發作和停止都很突然。"
-    src: [mlp-psvt]
+  - text: "心跳突然變得很快，可能心悸、胸悶、喘、頭暈或虛弱，也有人昏倒。發作和停止都很突然。"
+    src: [nhs-svt, nhlbi-arr-s]
 detection:
-  - text: "發作時做檢查會看到心跳很快。因為發作時有時無，可能要戴 24 小時心電圖或更長時間的記錄器。有些人要做心臟電生理檢查，才能確定診斷並選擇治療方式。"
-    src: [mlp-psvt]
+  - text: "要靠心電圖抓到發作時的心跳。因為發作時有時無，可能要戴著記錄器一段時間，或在皮下植入更長期的記錄器。有些人要做心臟電生理檢查，找出心律不整的來源。"
+    src: [nhlbi-arr-d, nhs-svt]
 numbers:
   - label: 台灣電燒治療後的復發率
     value: "2.0%"
@@ -145,11 +145,33 @@ sources:
     published: "2025-07-24"
     accessed: "2026-12-25"
     note: "讀取的是 PubMed 摘要。"
+  - key: nhs-svt
+    title: "Supraventricular tachycardia (SVT)"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/supraventricular-tachycardia-svt/"
+    type: government
+    lang: en
+    published: "2024-06-12"
+    accessed: "2026-12-25"
+  - key: nhlbi-arr-s
+    title: "Arrhythmias - Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/arrhythmias/symptoms"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhlbi-arr-d
+    title: "Arrhythmias - Diagnosis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/arrhythmias/diagnosis"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
 asOf: "2026-12-25"
 lastVerified: '2026-12-25'
 editorial:
   status: fact-checked
   author: disease-writer-2
-  checkedBy: disease-checker-b
-  checkedOn: '2026-12-25'
-  notes: 逐句核對來源與藥品許可證；刪掉「常見於年輕人」與「最常見的一型」，改正電生理檢查與併發症的說法
+  checkedBy: disease-checker-x
+  checkedOn: "2026-12-25"
+  notes: "逐句核對來源與藥品許可證；刪掉「常見於年輕人」與「最常見的一型」，改正電生理檢查與併發症的說法。症狀與檢查改引 NHS 與 NHLBI，刪去焦慮。複核症狀與檢查兩句，刪去來源沒有的「少數人」。"

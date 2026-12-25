@@ -16,12 +16,12 @@ mechanism:
 types:
   - name: 機械性阻塞
     nameEn: Mechanical obstruction
-    text: 有東西擋住：沾黏、疝氣、腫瘤、腸扭轉、腸套疊或硬掉的糞便。
-    src: [mlp-obs]
+    text: 有東西擋住：最常見的是沾黏、疝氣和腫瘤，也可能是腸扭轉、腸套疊或硬掉的糞便。
+    src: [obs-afp, niddk-volv, niddk-lgi, impaction]
   - name: 麻痺性腸阻塞
     nameEn: Paralytic ileus
-    text: 沒有東西擋住，是腸子不蠕動。常見於腹部手術後、感染、血鉀過低，或使用鴉片類止痛藥。
-    src: [mlp-obs]
+    text: 沒有東西擋住，是腸子不蠕動。常見於手術後；鴉片類止痛藥、電解質失衡也會造成，敗血性休克等重症病人也可能出現。
+    src: [ileus-sp, ileus-mgmt]
 causes:
   - text: 沾黏是小腸阻塞最常見的原因。做過開腹手術的人，九成以上會有沾黏，但大多數沒有症狀。腹腔鏡手術留下的沾黏比傳統開腹手術少。
     src: [adh-niddk]
@@ -163,11 +163,57 @@ sources:
     lang: en
     published: "2026-02-01"
     accessed: "2026-12-25"
+  - key: obs-afp
+    title: "Intestinal Obstruction: Evaluation and Management"
+    publisher: "American Family Physician"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30215917/"
+    type: paper
+    lang: en
+    published: "2018-09-01"
+    accessed: "2026-12-25"
+  - key: niddk-volv
+    title: 'Colonic Volvulus'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究院（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/digestive-diseases/anatomic-problems-lower-gi-tract/colonic-volvulus'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: niddk-lgi
+    title: 'Anatomic Problems of the Lower GI Tract'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究院（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/digestive-diseases/anatomic-problems-lower-gi-tract'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: impaction
+    title: 'Constipation and fecal impaction in the long-term care patient'
+    publisher: 'Clinics in Geriatric Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/2842023/'
+    type: paper
+    lang: en
+    published: '1988-08-01'
+    accessed: '2026-12-25'
+  - key: ileus-sp
+    title: 'Ileus（StatPearls）'
+    publisher: 'StatPearls Publishing'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/32644363/'
+    type: paper
+    lang: en
+    published: '2023-01-01'
+    accessed: '2026-12-25'
+  - key: ileus-mgmt
+    title: 'Management of postoperative ileus'
+    publisher: 'American Journal of Therapeutics'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/18090881/'
+    type: paper
+    lang: en
+    published: '2007-11-01'
+    accessed: '2026-12-25'
 asOf: "2026-12-25"
 lastVerified: "2026-12-25"
 editorial:
   status: fact-checked
   author: disease-writer-4
-  checkedBy: disease-checker-l
+  checkedBy: disease-checker-x
   checkedOn: "2026-12-25"
-  notes: 補上沒開過刀病人的成因比例與保守治療結果，支架適用條件照歐洲指引改寫，手術與材料研究改標為臨床研究
+  notes: "補上沒開過刀病人的成因比例與保守治療結果，支架適用條件照歐洲指引改寫，手術與材料研究改標為臨床研究。兩種阻塞的成因改引論文摘要，麻痺性腸阻塞刪去感染。複核時把腸阻塞與腸麻痺的原因，從病例報告改引 NIDDK 與醫學回顧，血鉀過低改寫成電解質失衡。"

@@ -36,7 +36,7 @@ causes:
   - text: "F8 或 F9 基因改變，都在 X 染色體上。男性只有一條 X，改變了就會發病，所以病人大多是男性。"
     src: [mg, mlp]
   - text: "女性通常靠另一條 X 補上。帶因的媽媽生的兒子有一半機會得病，女兒有一半機會帶因；男病人的女兒都會帶因，兒子不會得到這個基因改變。"
-    src: [mlpa]
+    src: [mlg-risk, mg]
   - text: "帶因的女性也可能因子偏低而容易出血。國際血栓與止血學會 2026 年的指引指出，女性病人常被忽略，診斷也來得晚。"
     src: [mlp, women]
   - text: "約三分之一的 A 型病人找不到家族史，是基因新發生的改變。"
@@ -76,11 +76,11 @@ care:
     text: "A 型可以用不受抗體影響的雙特異性抗體來預防。出血時改用繞過第八因子的止血藥。另一條路是免疫耐受治療，讓身體重新接受凝血因子，台灣健保 2023 年起給付。"
     src: [nhi26, nhiemi, mlpa]
   - when: "輕度 A 型"
-    text: "可以用 desmopressin，把存在血管內壁的第八因子放出來，不一定要輸凝血因子。"
-    src: [mlpa]
+    text: "可以用 desmopressin，讓身體把存著的第八因子放進血液，不一定要輸凝血因子。"
+    src: [ddavp-review, ddavp-88]
   - when: "手術或拔牙前"
-    text: "先用 desmopressin 或凝血因子，把止血能力拉高再進行。"
-    src: [mlpa]
+    text: "通常要先用 desmopressin 或凝血因子，把止血能力拉高再進行。desmopressin 的效果因人而異，手術前會先試用確認。"
+    src: [nhs-haemo, ddavp-surg]
 treatments:
   - kind: drug
     title: "補充凝血因子"
@@ -399,11 +399,50 @@ sources:
     published: "2026-02-26"
     accessed: '2026-12-25'
     note: "讀取的是 PubMed 摘要。"
+  - key: mlg-risk
+    title: "If a genetic disorder runs in my family, what are the chances that my children will have the condition?"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/genetics/understanding/inheritance/riskassessment/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ddavp-review
+    title: "Desmopressin as a hemostatic and blood sparing agent in bleeding disorders"
+    publisher: "European Journal of Haematology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36656570/"
+    type: paper
+    lang: en
+    published: "2023-02-12"
+    accessed: "2026-12-25"
+  - key: ddavp-88
+    title: "Desmopressin: a nontransfusional form of treatment for congenital and acquired bleeding disorders"
+    publisher: "Blood"
+    url: "https://pubmed.ncbi.nlm.nih.gov/3052622/"
+    type: paper
+    lang: en
+    published: "1988-11-01"
+    accessed: "2026-12-25"
+  - key: ddavp-surg
+    title: "Desmopressin and antifibrinolytics"
+    publisher: "International Anesthesiology Clinics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/2228279/"
+    type: paper
+    lang: en
+    published: "1990-01-01"
+    accessed: "2026-12-25"
+  - key: nhs-haemo
+    title: "Haemophilia"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/haemophilia/"
+    type: government
+    lang: en
+    published: "2025-01-09"
+    accessed: "2026-12-25"
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:
   status: fact-checked
   author: disease-writer-17
-  checkedBy: disease-checker-p
-  checkedOn: '2026-12-25'
-  notes: "HAVEN 3 改成隨機分組的 89 人，補上 Roctavian 的出血次數與幾項試驗沒有對照組的限制，許可證與健保條文逐條核對"
+  checkedBy: disease-checker-x
+  checkedOn: "2026-12-25"
+  notes: "HAVEN 3 改成隨機分組的 89 人，補上 Roctavian 的出血次數與幾項試驗沒有對照組的限制，許可證與健保條文逐條核對。遺傳機率與 desmopressin 的說明改引 MedlinePlus Genetics、NHS 與論文摘要。複核遺傳機率與 desmopressin 三句，與來源相符。"

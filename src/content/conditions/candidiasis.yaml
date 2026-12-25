@@ -11,8 +11,8 @@ picture: mouth-throat
 oneLiner: 身上本來就有的酵母菌長太多，常見於口腔、陰道和皮膚皺摺
 summary: 念珠菌是一種酵母菌，平常少量住在口腔、腸道、陰道和皮膚上，不會造成問題。吃抗生素、血糖偏高或免疫力下降時，它可能長得太多，引起鵝口瘡、陰道搔癢或皮膚紅疹，這些多半不嚴重。真正危險的是住院重症病人的血液感染，近年又出現對多種藥有抗藥性的耳念珠菌。
 mechanism:
-  text: 身體的免疫力和其他好菌，平常會互相制衡，不讓念珠菌長太多。這個平衡被打破後，念珠菌大量繁殖，侵犯黏膜或皮膚表面。如果進入血液，可能擴散到全身器官。
-  src: [ml-vag, ml-thrush]
+  text: 免疫系統和身體裡的好菌，平常讓念珠菌維持在少量。生病、吃抗生素或細菌的平衡改變時，念珠菌就會大量繁殖，引起黏膜或皮膚感染。如果進入血液，可能危及生命。
+  src: [mlp-yeast, nhs-thrush]
 types:
   - name: 黏膜與皮膚感染
     text: 包括口腔的鵝口瘡、陰道感染、尿布疹，以及腋下、鼠蹊、乳房下方的皮膚感染。健康的人也會得。
@@ -22,14 +22,14 @@ types:
     text: 念珠菌進入血液或內臟，主要發生在免疫力很差或重症住院的病人，死亡率高。
     src: [cand-guide, fosma-design]
 causes:
-  - text: 常見誘因是使用抗生素、類固醇（包括部分氣喘吸入劑）、化療或免疫抑制藥，以及糖尿病、肥胖和愛滋病毒感染。陰道念珠菌感染不是性傳染病。
-    src: [ml-thrush, ml-skin, ml-vag]
+  - text: 常見誘因是使用抗生素、氣喘吸入劑、化療或免疫抑制藥，以及糖尿病、肥胖和愛滋病毒感染。陰道念珠菌感染不算性傳染病。
+    src: [nhs-othrush, nhs-thrush, intertrigo]
 signs:
-  - text: 鵝口瘡是口腔和舌頭上的白色斑塊；陰道感染會搔癢、灼熱，分泌物變多，可能像乳酪塊；皮膚感染則是皺摺處又紅又癢。
-    src: [ml-thrush, ml-vag, ml-skin]
+  - text: 鵝口瘡是口腔裡的白色斑塊，擦掉後會留下紅點；陰道感染會搔癢、刺痛，常有像乳酪塊的白色分泌物；皮膚感染會起疹子、發癢，皮膚皺摺處是常見位置。
+    src: [nhs-othrush, nhs-thrush, mlp-yeast, intertrigo]
 detection:
-  - text: 多半看外觀，再刮一點檢體在顯微鏡下確認。常復發時會檢查有沒有糖尿病等原因。
-    src: [ml-thrush, ml-vag, ml-skin]
+  - text: 多半看外觀和症狀判斷。不確定或常復發時，會採檢體用顯微鏡看或做黴菌培養，並找出糖尿病等誘因。
+    src: [intertrigo, rvvc, nhs-thrush]
 treatments:
   - kind: drug
     title: 外用或口服抗黴菌藥
@@ -145,11 +145,50 @@ sources:
     lang: en
     published: "2026-11-19"
     accessed: "2026-12-25"
+  - key: mlp-yeast
+    title: "Yeast Infections（Health Topics）"
+    publisher: "MedlinePlus（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/yeastinfections.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhs-thrush
+    title: "Thrush in men and women"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/thrush-in-men-and-women/"
+    type: government
+    lang: en
+    published: "2023-07-28"
+    accessed: "2026-12-25"
+  - key: nhs-othrush
+    title: "Oral thrush (mouth thrush)"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/oral-thrush-mouth-thrush/"
+    type: government
+    lang: en
+    published: "2026-10-09"
+    accessed: "2026-12-25"
+  - key: intertrigo
+    title: "Recurrent candidal intertrigo: challenges and solutions"
+    publisher: "Clinical, Cosmetic and Investigational Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29713190/"
+    type: paper
+    lang: en
+    published: "2018-04-17"
+    accessed: "2026-12-25"
+  - key: rvvc
+    title: "Clinical challenges in diagnosis and treatment of recurrent vulvovaginal candidiasis"
+    publisher: "SAGE Open Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36105548/"
+    type: paper
+    lang: en
+    published: "2022-09-08"
+    accessed: "2026-12-25"
 asOf: "2026-12-25"
 lastVerified: "2026-12-25"
 editorial:
   status: fact-checked
   author: disease-writer-12
-  checkedBy: disease-checker-f
+  checkedBy: disease-checker-x
   checkedOn: "2026-12-25"
-  notes: "逐條核對來源、食藥署許可證與試驗登錄；補上 rezafungin 的嚴重不良事件比例、果園研究的樣本數，修正抗藥菌株說法"
+  notes: "逐條核對來源、食藥署許可證與試驗登錄；補上 rezafungin 的嚴重不良事件比例、果園研究的樣本數，修正抗藥菌株說法。機轉、誘因、症狀與檢查改引 NHS、MedlinePlus 主題頁與回顧論文。複核成因、誘因、症狀與診斷，與 NHS、MedlinePlus 和論文摘要相符。"

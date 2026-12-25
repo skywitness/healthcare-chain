@@ -10,24 +10,24 @@ spot: m-head-skin
 oneLiner: "皮膚碰到刺激物或過敏原後，又紅又癢、起水疱或乾裂"
 summary: "皮膚直接碰到某種東西後發炎，就是接觸性皮膚炎。大多數是「刺激性」，清潔劑、溶劑這類東西直接傷了皮膚；少數是「過敏性」，免疫系統對鎳、香料、染髮劑等產生過敏。找出原因並避開，通常兩三週會好。過敏一旦形成，多半會跟著一輩子。"
 mechanism:
-  text: "刺激性的，是化學物質直接傷害皮膚，碰得多、碰得久，誰都可能發生。過敏性的，是免疫系統先「記住」某種物質，之後再碰到才發作，所以第一次使用沒事，不代表不會過敏。疹子常在接觸後 24 到 48 小時才出現。"
-  src: [mlp]
+  text: "刺激性的，是化學物質直接傷害皮膚，經常碰、碰得久就可能發生。過敏性的，是免疫系統先「記住」某種物質，之後再碰到才發作，所以第一次使用沒事，不代表不會過敏。疹子常在接觸後幾小時到幾天才出現。"
+  src: [nhs, nhs-causes]
 types:
   - name: "刺激性接觸性皮膚炎"
-    text: "最常見。肥皂、清潔劑、水泥、溶劑、長時間悶濕都可能引起。有異位性皮膚炎的人較容易發生。"
-    src: [mlp]
+    text: "最常見。肥皂、清潔劑、水泥、溶劑、經常碰水都可能引起。有異位性皮膚炎的人較容易發生。"
+    src: [nhs, nhs-causes]
   - name: "過敏性接觸性皮膚炎"
-    text: "常見過敏原有鎳等金屬、香料、防腐劑、染髮劑、橡膠和黏膠。有些東西要再照到陽光才會發作。"
-    src: [mlp]
+    text: "常見過敏原有鎳、鈷等金屬、香料、防腐劑、染髮劑、橡膠和強力膠。有些外用藥和植物也會引起。"
+    src: [nhs-causes]
 causes:
   - text: "南台灣一家醫學中心 2019–2023 年替 57 名病人做貼膚試驗，最常見的過敏原是鈷（24.6%）、綜合香料（19.3%）、秘魯香脂（17.5%）和鎳（15.8%）。美髮業和手部濕疹的關聯較明顯。人數少，不能代表全台灣。"
     src: [tw]
 signs:
-  - text: "接觸的部位發紅、很癢，可能起水疱、滲水、結痂，久了變厚、脫屑。刺激性的多半乾、裂、灼痛。最常長在手上；染髮劑和化妝品則長在頭、臉、脖子。"
-    src: [mlp]
+  - text: "接觸的部位發紅、很癢，可能乾裂或起水疱。刺激性的多半乾、紅、灼熱或刺痛，嚴重時水疱很痛。身體任何地方都可能發生，最常長在手和臉。"
+    src: [nhs, nhs-symptoms]
 detection:
-  - text: "醫師會問工作、保養品、飾品和最近換過的東西。反覆發作時做貼膚試驗：把可能的過敏原貼在皮膚上，兩天後撕掉，再過約兩天看反應，要回診幾次。"
-    src: [mlp]
+  - text: "醫師會問症狀何時開始、碰過哪些東西，以及工作和生活習慣。找不到原因時做貼膚試驗：把可能的過敏原貼在皮膚上，兩天後撕掉，再過約兩天看反應，要回診幾次。"
+    src: [nhs-diagnosis]
 numbers:
   - label: "一般人對至少一種常見接觸物過敏的比例"
     value: "約 20.1%"
@@ -37,11 +37,11 @@ numbers:
     note: "整理 28 項研究、20,107 人；女性 27.9%、男性 13.2%，最多的是鎳（11.4%）。測出過敏不等於正在發病。"
 care:
   - when: "剛發作"
-    text: "先用大量清水沖掉殘留物，停止接觸，再用保濕劑修復皮膚。"
-    src: [mlp]
+    text: "先用溫水沖掉殘留物，停止接觸，再擦保濕劑，減少皮膚乾燥。"
+    src: [nhs]
   - when: "範圍大或反覆發作"
-    text: "短期使用外用類固醇，嚴重時由醫師開口服類固醇。做貼膚試驗找原因，工作引起的可能要調整工作內容。"
-    src: [mlp]
+    text: "短期使用外用類固醇；範圍大又嚴重時，醫師才會開口服類固醇。做貼膚試驗找原因，工作引起的要做好防護，並請雇主協助減少接觸。"
+    src: [nhs-treatment, nhs-diagnosis]
 treatments:
   - kind: lifestyle
     title: "避開原因與保護皮膚"
@@ -49,8 +49,8 @@ treatments:
     src: [mlp, nhs]
   - kind: drug
     title: "外用抗發炎藥"
-    text: "類固醇藥膏最常用，只適合短期；長期使用會讓皮膚更容易受刺激。醫師也可能開 tacrolimus 或 pimecrolimus 這類不含類固醇的藥膏。"
-    src: [mlp]
+    text: "類固醇藥膏能較快減輕發炎，強效的只適合短期，用得多可能讓皮膚變薄。醫師也可能開 tacrolimus 或 pimecrolimus 這類不含類固醇的藥膏。"
+    src: [nhs-treatment, hand-eczema, acd-kids]
 research:
   - title: "慢性手部濕疹的非類固醇藥膏"
     stage: new
@@ -131,11 +131,59 @@ sources:
     published: "2025-04-16"
     accessed: '2026-12-25'
     note: "讀取的是 PubMed 摘要。"
+  - key: nhs-causes
+    title: "Contact dermatitis - Causes"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/contact-dermatitis/causes/"
+    type: government
+    lang: en
+    published: "2023-05-03"
+    accessed: "2026-12-25"
+  - key: nhs-symptoms
+    title: "Contact dermatitis - Symptoms"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/contact-dermatitis/symptoms/"
+    type: government
+    lang: en
+    published: "2023-05-03"
+    accessed: "2026-12-25"
+  - key: nhs-diagnosis
+    title: "Contact dermatitis - Diagnosis"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/contact-dermatitis/diagnosis/"
+    type: government
+    lang: en
+    published: "2023-05-03"
+    accessed: "2026-12-25"
+  - key: nhs-treatment
+    title: "Contact dermatitis - Treatment"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/contact-dermatitis/treatment/"
+    type: government
+    lang: en
+    published: "2023-05-03"
+    accessed: "2026-12-25"
+  - key: hand-eczema
+    title: "Chronic hand eczema: Common questions and practical recommendations from the EADV Contact Dermatitis Task Force"
+    publisher: "Journal of the European Academy of Dermatology and Venereology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41020637/"
+    type: paper
+    lang: en
+    published: "2025-09-29"
+    accessed: "2026-12-25"
+  - key: acd-kids
+    title: "Allergic contact dermatitis in children: a practical approach to management"
+    publisher: "Skin Therapy Letter"
+    url: "https://pubmed.ncbi.nlm.nih.gov/12548328/"
+    type: paper
+    lang: en
+    published: "2002-10-01"
+    accessed: "2026-12-25"
 asOf: '2026-12-25'
 lastVerified: "2026-12-25"
 editorial:
   status: fact-checked
   author: disease-writer-17
-  checkedBy: disease-checker-r
+  checkedBy: disease-checker-x
   checkedOn: "2026-12-25"
-  notes: 逐條核對來源，統一水疱用字，補清楚療效指標與台灣許可證現況
+  notes: "逐條核對來源，統一水疱用字，補清楚療效指標與台灣許可證現況。成因、症狀、檢查與照護改引 NHS，刪去照光才發作與發作部位的細節。複核八句改引 NHS 的說法，與原文相符。"

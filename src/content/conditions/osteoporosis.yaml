@@ -24,8 +24,8 @@ types:
   src: [mlp-op-ency, uspstf]
 - name: "疾病或藥物引起"
   nameEn: Secondary osteoporosis
-  text: "長期使用類固醇、某些抗癲癇藥，以及乳癌或攝護腺癌的荷爾蒙治療都可能造成。類風濕性關節炎、克隆氏症也會提高風險。"
-  src: [mlp-op-ency]
+  text: "長期使用類固醇、某些抗癲癇藥，以及乳癌或攝護腺癌的荷爾蒙治療都可能造成。類風濕性關節炎、糖尿病也會提高風險。"
+  src: [op-drug, nhs-op]
 - name: "骨質疏少"
   nameEn: Osteopenia
   text: "骨密度偏低，但還沒到骨質疏鬆。骨密度分數（T 值）介於 -1 和 -2.5 之間，之後有可能變成骨質疏鬆。"
@@ -42,8 +42,8 @@ causes:
 signs:
 - text: "早期沒有症狀。最常骨折的地方是脊椎、髖部和手腕。"
   src: [mlp-op, mlp-op-ency]
-- text: "脊椎可能在沒有受傷的情況下被壓扁，突然或慢慢出現背痛。時間久了會變矮、駝背。"
-  src: [mlp-op-ency]
+- text: "脊椎骨可能出現小骨折，引起背痛，人也會變矮、駝背。很多人是輕輕跌一跤就骨折，才發現自己骨質疏鬆。"
+  src: [nhs-op]
 detection:
 - text: "標準檢查是雙能量 X 光骨密度檢查（DXA），輻射量低，通常量脊椎和髖部。結果和健康年輕人比較，換算成 T 值：-2.5 以下就算骨質疏鬆。"
   src: [mlp-op-ency, mlp-bd]
@@ -51,8 +51,8 @@ detection:
   src: [mohw-bone]
 - text: "美國預防醫學工作小組 2025 年建議，65 歲以上女性都做篩檢；較年輕的停經後女性先評估風險。男性的證據仍不足。"
   src: [uspstf, mlp-op]
-- text: "確診後，醫師可能再抽血、驗尿，看看是不是別的疾病造成骨頭流失。"
-  src: [mlp-op-ency]
+- text: "醫師可能再抽血驗鈣、維生素 D 或某些荷爾蒙，幫忙確認診斷，也用來追蹤治療效果。"
+  src: [mlp-bd]
 numbers:
 - label: "台灣 50 歲以上有骨質疏鬆的比例"
   value: "女性 38.3%、男性 23.9%"
@@ -401,11 +401,27 @@ sources:
   type: government
   lang: en
   accessed: "2026-12-25"
+- key: nhs-op
+  title: "Osteoporosis"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/osteoporosis/"
+  type: government
+  lang: en
+  published: "2026-10-29"
+  accessed: "2026-12-25"
+- key: op-drug
+  title: "Incidence and prevalence of medication-induced osteoporosis: evidence-based review"
+  publisher: "Current Opinion in Rheumatology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/18525357/"
+  type: paper
+  lang: en
+  published: "2008-07-01"
+  accessed: "2026-12-25"
 asOf: "2026-12-25"
 lastVerified: "2026-12-25"
 editorial:
   status: fact-checked
   author: disease-writer-20
-  checkedBy: disease-checker-t
+  checkedBy: disease-checker-x
   checkedOn: "2026-12-25"
-  notes: "逐條核對來源、健保給付規定與食藥署許可證；補上椎體灌骨水泥效果有限的考科藍回顧，以及 zoledronate 只打一次的結果"
+  notes: "逐條核對來源、健保給付規定與食藥署許可證；補上椎體灌骨水泥效果有限的考科藍回顧，以及 zoledronate 只打一次的結果。藥物與疾病風險、脊椎骨折和確診後的檢查改引 NHS、MedlinePlus 檢驗頁與回顧論文，刪去克隆氏症與驗尿。複核藥物、症狀與抽血三句，與來源相符。"

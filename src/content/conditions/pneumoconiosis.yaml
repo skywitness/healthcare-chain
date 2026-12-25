@@ -15,16 +15,16 @@ mechanism:
 types:
   - name: 矽肺症
     nameEn: Silicosis
-    text: "二氧化矽粉塵引起，見於採礦、採石、隧道、噴砂、玻璃製造和石材切割。通常接觸十年以上才有症狀，暴露量很高時一年內就可能發病。"
-    src: [medline-silica]
+    text: "二氧化矽粉塵引起，見於採礦、採石、營建拆除、噴砂、玻璃和陶瓷製造、石材切割。多半接觸 10 到 20 年後才發病，暴露量很高時，幾個月就可能發病。"
+    src: [nhs-sil]
   - name: 煤礦工人塵肺症
     nameEn: Coal worker's pneumoconiosis
-    text: "長年吸入煤塵引起，俗稱黑肺症。單純型很少造成失能，複雜型會越來越喘。"
-    src: [medline-coal]
+    text: "長年吸入煤塵引起，俗稱黑肺症。美國礦工的調查發現，X 光上的病變越嚴重，肺功能異常的人越多；最嚴重的一型叫進行性大塊肺纖維化。"
+    src: [cwp-spiro]
   - name: 石綿肺
     nameEn: Asbestosis
-    text: "石綿纖維引起的肺纖維化，症狀常在接觸 20 年以後才出現。石綿也會引起肺癌和間皮瘤。"
-    src: [medline-asbestos]
+    text: "石綿纖維引起的肺纖維化，症狀常在接觸 20 到 30 年後才出現。石綿也會引起肺癌和間皮瘤。"
+    src: [nhs-asb, mlp-asb]
 causes:
   - text: "原因就是吸入粉塵，濃度越高、時間越長，風險越大。抽菸本身不會引起塵肺症，但會加重肺的損傷。"
     src: [medline-coal, medline-silica, osha]
@@ -32,8 +32,8 @@ signs:
   - text: "早期常常沒有症狀，只在胸部 X 光看到異常。之後會咳嗽、活動時喘，嚴重時極度疲倦和呼吸困難。接觸過二氧化矽的人，也比較容易得結核病、肺癌和自體免疫疾病。"
     src: [osha, medline-silica, tb-meta]
 detection:
-  - text: "醫師會仔細問過去做過哪些工作，再看胸部 X 光、電腦斷層和肺功能檢查，並排除結核病。"
-    src: [medline-silica]
+  - text: "醫師會仔細問過去做過哪些工作，再看胸部 X 光、電腦斷層和肺功能檢查，也可能檢查有沒有結核病。"
+    src: [nhs-sil]
 numbers:
   - label: 台灣矽肺症病例
     value: "1,466 例"
@@ -48,8 +48,8 @@ treatments:
     src: [medline-silica, ats-stone]
   - kind: supportive
     title: 減輕症狀與防感染
-    text: "以支氣管擴張劑、氧氣和肺復原改善喘。醫師會追蹤結核病，並建議接種流感和肺炎鏈球菌疫苗。極少數嚴重的病人會評估肺臟移植。"
-    src: [medline-silica, medline-coal]
+    text: "以支氣管擴張劑、氧氣和肺復原改善喘。矽肺症的人較容易得結核病，可能要定期檢查；醫師也會建議接種流感和肺炎鏈球菌疫苗。極少數嚴重的病人會評估肺臟移植。"
+    src: [nhs-sil, nhs-asb]
 taiwan:
   - text: "勞工健康保護規則要求雇主讓從事粉塵作業的勞工每年做特殊健康檢查，並依結果分四級管理，第四級代表檢查異常而且和工作有關。"
     src: [law-health]
@@ -82,12 +82,36 @@ sources:
     lang: en
     published: "2025-04-10"
     accessed: "2026-12-25"
-  - key: medline-asbestos
-    title: "Asbestosis"
-    publisher: "美國國家醫學圖書館（MedlinePlus）"
-    url: "https://medlineplus.gov/ency/article/000118.htm"
+  - key: nhs-sil
+    title: "Silicosis"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/silicosis/"
     type: government
     lang: en
+    published: "2024-01-23"
+    accessed: "2026-12-25"
+  - key: nhs-asb
+    title: "Asbestosis"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/asbestosis/"
+    type: government
+    lang: en
+    published: "2023-07-31"
+    accessed: "2026-12-25"
+  - key: mlp-asb
+    title: "Asbestos（Health Topics）"
+    publisher: "美國國家醫學圖書館（MedlinePlus）"
+    url: "https://medlineplus.gov/asbestos.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: cwp-spiro
+    title: "Lung-function impairment among US underground coal miners, 2005 to 2009: geographic patterns and association with coal workers' pneumoconiosis"
+    publisher: "Journal of Occupational and Environmental Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/23787575/"
+    type: paper
+    lang: en
+    published: "2013-07-01"
     accessed: "2026-12-25"
   - key: osha
     title: "Silica, Crystalline - Health Effects"
@@ -167,4 +191,4 @@ sources:
     note: "查 pirfenidone 的適應症，只有特發性肺纖維化。"
 asOf: "2026-12-25"
 lastVerified: "2026-12-25"
-editorial: { status: fact-checked, author: disease-writer-3, checkedBy: disease-checker-n, checkedOn: "2026-12-25", notes: "研究階段更正；法規、病例數與臨床說法核對無誤" }
+editorial: { status: fact-checked, author: disease-writer-3, checkedBy: disease-checker-x, checkedOn: "2026-12-25", notes: "研究階段更正；法規、病例數與臨床說法核對無誤。三種塵肺症、檢查與治療改引 NHS、MedlinePlus 主題頁和美國礦工調查。複核五句改引 NHS 的說法，結核病檢查寫明是針對矽肺症。" }

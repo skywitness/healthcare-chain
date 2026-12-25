@@ -18,8 +18,8 @@ types:
   text: "常和戴隱形眼鏡有關，戴著過夜風險更高。臺大醫院 2007 到 2016 年的住院病人裡，最常見的菌是綠膿桿菌。"
   src: [mlp-ulcer, tw-mk]
 - name: "疱疹病毒性"
-  text: "單純疱疹病毒引起，可能反覆發作，壓力、日曬或抵抗力變差都可能引發。"
-  src: [mlp-ulcer]
+  text: "單純疱疹病毒引起，可能反覆發作。美國一項 308 人的追蹤研究發現，紫外線較強的那幾週，待在戶外滿 8 小時的人復發機會較高，但只有 44 次復發，還不能下定論；心理壓力則沒有找到關聯。"
+  src: [hsv-uv, hsv-stress]
 - name: "黴菌性和棘阿米巴"
   text: "黴菌多半在植物刮傷眼睛後感染。棘阿米巴是單細胞的寄生蟲，主要感染戴隱形眼鏡的人，很少見，沒有治療可能失去視力。"
   src: [mlp-ulcer, ema-akan]
@@ -49,8 +49,8 @@ numbers:
   note: "長庚醫院 2015–2018 年 65 名病人；一成四需要手術"
 care:
 - when: "懷疑感染"
-  text: "要儘快治療，避免角膜結疤。還不確定病原時，醫師會先用能對付多種細菌的抗生素眼藥水，化驗結果出來再換。"
-  src: [mlp-ulcer]
+  text: "細菌性角膜炎是眼科急症，也是角膜失明的常見原因，要儘快治療。培養結果出來前，醫師會先依顯微鏡初步檢查選抗生素，結果出來再調整。"
+  src: [bk-review]
 treatments:
 - kind: drug
   title: "針對病原的眼藥水"
@@ -161,11 +161,35 @@ sources:
     published: '2026-08-01'
     accessed: '2026-12-25'
     note: '讀取的是 PubMed 摘要。'
+  - key: hsv-uv
+    title: 'Association between unprotected ultraviolet radiation exposure and recurrence of ocular herpes simplex virus'
+    publisher: 'American Journal of Epidemiology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/24142918/'
+    type: paper
+    lang: en
+    published: '2013-10-18'
+    accessed: '2026-12-25'
+  - key: hsv-stress
+    title: 'Psychological stress and other potential triggers for recurrences of herpes simplex virus eye infections. Herpetic Eye Disease Study Group'
+    publisher: 'Archives of Ophthalmology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/11115255/'
+    type: paper
+    lang: en
+    published: '2000-12-01'
+    accessed: '2026-12-25'
+  - key: bk-review
+    title: 'Treatment-Resistant Bacterial Keratitis: Challenges and Solutions'
+    publisher: 'Clinical Ophthalmology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/32099313/'
+    type: paper
+    lang: en
+    published: '2020-01-29'
+    accessed: '2026-12-25'
 asOf: '2026-12-25'
 lastVerified: '2026-12-25'
 editorial:
   status: fact-checked
   author: disease-writer-22
-  checkedBy: disease-checker-v
+  checkedBy: disease-checker-x
   checkedOn: "2026-12-25"
-  notes: "逐句核對來源與許可證；把單一醫院的統計寫明是臺大醫院，標明 Akantior 是歐盟第一個核准的棘阿米巴用藥"
+  notes: "逐句核對來源與許可證；把單一醫院的統計寫明是臺大醫院，標明 Akantior 是歐盟第一個核准的棘阿米巴用藥。疱疹病毒性角膜炎的復發誘因改引兩項追蹤研究，更正壓力的說法；感染治療改引回顧論文。複核時補上紫外線研究的人數與限制。"

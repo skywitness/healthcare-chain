@@ -18,15 +18,15 @@ types:
 - name: 全身性紅斑狼瘡
   nameEn: Systemic lupus erythematosus
   text: "最常說的狼瘡，可能影響皮膚、關節、腎臟、心肺、血液和神經。"
-  src: [mlp]
+  src: [mlg, mlp-lupus]
 - name: 狼瘡腎炎
   nameEn: Lupus nephritis
   text: "狼瘡影響到腎臟。要做腎臟切片看損傷的程度，沒有控制好可能走到洗腎或換腎。"
-  src: [mlp]
+  src: [niddk-ln]
 - name: 皮膚型狼瘡
   nameEn: Cutaneous (discoid) lupus
-  text: "只有皮膚症狀，沒有侵犯內臟，例如圓盤狀狼瘡。"
-  src: [mlp]
+  text: "影響皮膚的狼瘡，起疹子或破皮多半在曬太陽之後。常見的兩種是圓盤狀狼瘡和亞急性皮膚型狼瘡。"
+  src: [mlp-lupus]
 - name: 藥物引起的狼瘡
   nameEn: Drug-induced lupus
   text: "估計約一成的狼瘡由藥物引發，已知可能有關的藥超過 80 種。"
@@ -39,15 +39,15 @@ causes:
 - text: "陽光、病毒感染、壓力、化學物質和某些藥物，都可能誘發或加重狼瘡。"
   src: [mlg]
 signs:
-- text: "幾乎每個病人都有過關節痛或腫。約一半的人臉頰和鼻梁會長出像蝴蝶的紅疹，曬太陽後更明顯。"
-  src: [mlp]
-- text: "常見的還有疲倦、不明原因發燒、掉髮、嘴巴破、深呼吸時胸痛，以及手指遇冷變色。"
-  src: [mlp]
+- text: "大多數病人會關節痛，常左右兩邊的同一個關節一起痛。臉頰和鼻梁可能長出像蝴蝶的紅疹，曬太陽後更明顯。"
+  src: [mlg]
+- text: "常見的還有疲倦、發燒、掉髮、嘴巴破、深呼吸時胸痛，以及手指遇冷變色。"
+  src: [mlp-lupus, nhs-lupus]
 - text: "約三分之一的人腎臟會發炎，可能出現腿腫。影響腦部時可能有頭痛、癲癇、記憶或性格改變。"
   src: [mlg, mlp]
 detection:
-- text: "抽血驗抗核抗體（ANA）。幾乎所有狼瘡病人都是陽性，但陽性不等於狼瘡，還要合併症狀和其他檢查判斷。"
-  src: [mlp]
+- text: "抽血驗抗核抗體（ANA）。大多數狼瘡病人是陽性，但有些健康的人也是陽性，所以還要合併症狀和其他檢查判斷。"
+  src: [mlp-ana, ana-acc]
 - text: "抗雙股 DNA 抗體、補體 C3 和 C4 能幫助診斷，也常用來追蹤病情。血球檢查可以看出貧血或血小板減少。"
   src: [mlp, nhi-beli]
 - text: "驗尿和腎功能是必要的檢查。懷疑腎炎時要做腎臟切片，決定治療方式。"
@@ -85,8 +85,8 @@ care:
   text: "嚴重侵犯器官時用 cyclophosphamide，反應不佳的人可以考慮 rituximab。"
   src: [eular-sle]
 - when: 想懷孕時
-  text: "很多病人能順利懷孕生產，但狼瘡本身和部分藥物可能傷害胎兒，所以要先和醫師計畫。有嚴重心臟或腎臟問題，或帶有某些抗體的人，風險較高。"
-  src: [mlp]
+  text: "懷孕前要先和醫師討論風險，並檢查用藥需不需要調整。美國一項 385 人的研究裡，病情穩定的孕婦約八成沒有嚴重的懷孕併發症。主要風險是病情復發、早產和子癇前症；合併抗磷脂症候群的人要特別留意。媽媽帶有抗 Ro、抗 La 抗體時，寶寶可能有心臟問題。"
+  src: [nhs-lupus, sle-preg, sle-promisse]
 treatments:
 - kind: drug
   title: Hydroxychloroquine
@@ -392,11 +392,64 @@ sources:
   published: "2026-12"
   accessed: "2026-12-25"
   note: "依成分英文名查有效許可證與適應症；查不到有效許可證的藥視為台灣未核准。"
+- key: mlp-lupus
+  title: "Lupus（Health Topics）"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/lupus.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp-ana
+  title: "ANA (Antinuclear Antibody) Test"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/lab-tests/ana-antinuclear-antibody-test/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: niddk-ln
+  title: "Lupus & Kidney Disease (Lupus Nephritis)"
+  publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+  url: "https://www.niddk.nih.gov/health-information/kidney-disease/lupus-nephritis"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nhs-lupus
+  title: "Lupus"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/lupus/"
+  type: government
+  lang: en
+  published: "2023-07-19"
+  accessed: "2026-12-25"
+- key: ana-acc
+  title: "Antinuclear antibodies (ANA) screening by enzyme immunoassay with nuclear HEp-2 cell extract and recombinant antigens: analytical and clinical evaluation"
+  publisher: "Clinical Biochemistry"
+  url: "https://pubmed.ncbi.nlm.nih.gov/12413607/"
+  type: paper
+  lang: en
+  published: "2002-09-01"
+  accessed: "2026-12-25"
+- key: sle-preg
+  title: "Modern Management of Pregnancy in Systemic Lupus Erythematosus: From Prenatal Counseling to Postpartum Support"
+  publisher: "Journal of Clinical Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38929983/"
+  type: paper
+  lang: en
+  published: "2024-06-13"
+  accessed: "2026-12-25"
+- key: sle-promisse
+  title: 'Predictors of Pregnancy Outcomes in Patients With Lupus: A Cohort Study'
+  publisher: 'Annals of Internal Medicine'
+  url: 'https://pubmed.ncbi.nlm.nih.gov/26098843/'
+  type: paper
+  lang: en
+  published: '2015-08-04'
+  accessed: '2026-12-25'
 asOf: "2026-12-25"
 lastVerified: "2026-12-25"
 editorial:
   status: fact-checked
   author: disease-writer-16
-  checkedBy: disease-checker-q
+  checkedBy: disease-checker-x
   checkedOn: "2026-12-25"
-  notes: "健保規定補年份並限定為成人；台灣許可證補抗體陽性條件；「帶有變化的人大多不發病」改為不一定發病；盛行率註明抽樣來源。"
+  notes: "健保規定補年份並限定為成人；台灣許可證補抗體陽性條件；「帶有變化的人大多不發病」改為不一定發病；盛行率註明抽樣來源。分型、症狀、抗核抗體與懷孕改引 MedlinePlus、NIDDK、NHS 和論文摘要，刪去蝴蝶斑約一半的比例。複核時補回多數病情穩定的孕婦能順利生產，並附美國研究的數字。"
