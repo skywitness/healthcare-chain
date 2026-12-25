@@ -1,0 +1,523 @@
+kind: cancer
+nameZh: 膀胱癌
+nameEn: Bladder cancer
+aliases: [膀胱泌尿上皮癌, 泌尿道上皮癌, 移行細胞癌, NMIBC, MIBC]
+group: urinary-men
+depth: full
+codes:
+  icd10: [C67]
+spot: m-torso-bladder
+picture: male-pelvis
+oneLiner: 長在膀胱內壁的癌症，最常見的警訊是不痛的血尿，有沒有長進肌肉決定怎麼治
+summary: 膀胱內壁有一層會伸縮的泌尿上皮，九成以上的膀胱癌從這裡長出來。最大的可避免風險是抽菸。多數人發現時癌細胞還沒長進膀胱肌肉，可以從尿道刮除，再把藥灌進膀胱，但容易復發，要長期用膀胱鏡追蹤。一旦長進肌肉，常要切除膀胱，或用放射線加化療保留膀胱。近幾年，抗體藥物複合體加免疫藥先後改寫了轉移時和手術前後的治療。
+mechanism:
+  text: 腎臟把血液裡的廢物濾進尿液，包括菸草裡的致癌物。尿液集中在膀胱裡，內壁的細胞長期接觸這些物質，DNA 容易受損。受損的範圍常不只一處，所以腫瘤會同時或先後長在好幾個地方，刮除後也可能在別的位置再長。癌細胞往下長，穿過黏膜進到肌肉層後，就比較容易擴散。
+  src: [nci-risk, pdq]
+types:
+  - name: 非肌肉侵犯性膀胱癌
+    nameEn: Non-muscle-invasive（NMIBC）
+    text: 癌細胞還在黏膜或黏膜下層。新診斷的病人約七到八成是這一型。可以保留膀胱，主要問題是復發，少數會進展到肌肉。
+    src: [pdq]
+  - name: 肌肉侵犯性膀胱癌
+    nameEn: Muscle-invasive（MIBC）
+    text: 癌細胞長進膀胱肌肉，擴散到其他器官的機會高很多，要用切除膀胱或放射線加化療等較強的治療。
+    src: [pdq]
+  - name: 原位癌
+    nameEn: Carcinoma in situ（CIS）
+    text: 平平地長在表面，不像突起的腫瘤那麼明顯，但屬於高惡性度，進展的風險高。常見症狀是頻尿和排尿疼痛。
+    src: [pdq, fda-n803]
+  - name: 低惡性度與高惡性度
+    nameEn: Low-grade / high-grade
+    text: 低惡性度的常復發，但很少長進肌肉，也很少致命。膀胱癌的死亡幾乎都來自高惡性度。
+    src: [pdq]
+  - name: 鱗狀細胞癌、腺癌等少見類型
+    nameEn: Non-urothelial
+    text: 鱗狀細胞癌約占 2% 到 7%，和長期發炎或寄生蟲感染有關；腺癌約 2%；小細胞癌更少見。純粹的鱗狀細胞癌或腺癌長進肌肉時，專家共識是直接切除膀胱。
+    src: [pdq, eau-path]
+  - name: 帶有 FGFR3 變化
+    nameEn: FGFR3-altered
+    text: FGFR3 是細胞表面的生長開關。晚期病人驗出它有變化時，可以用口服的標靶藥 erdafitinib。
+    src: [eau-path, fda-erda]
+causes:
+  - text: 抽菸是最主要的原因。歐洲泌尿科醫學會引用的整合分析顯示，現在抽菸的人風險約為不抽菸者的 4.1 倍，已戒菸的人約 2.2 倍。
+    src: [eau-epi, pdq]
+  - text: 工作接觸染料、油漆、橡膠、皮革、金屬或石油產品裡的芳香胺等化學物質，風險會增加。
+    src: [pdq, nci-risk]
+  - text: 飲水含砷。台灣西南沿海早年喝高砷的深井水，當地膀胱癌死亡率偏高；改供自來水後，死亡率逐年下降。
+    src: [arsenic-2005, pdq]
+  - text: 含馬兜鈴酸的中草藥。廣防己等植物含有這種致癌物，台灣在 2003 年禁用廣防己、青木香、關木通、馬兜鈴、天仙藤五種藥材和製劑。
+    src: [pdq, mohw-aa]
+  - text: 骨盆做過放射線、用過 cyclophosphamide 化療、長期放尿管或慢性發炎，也和膀胱癌有關。年紀愈大風險愈高，男性比女性多。
+    src: [pdq, nci-risk]
+signs:
+  - text: 最常見的是血尿，尿液可能呈鐵鏽色到鮮紅色，常常不痛。血尿可能出現一次就停一段時間，也可能少到只有驗尿才看得出來，所以停了不代表沒事。
+    src: [nci-sym, auh]
+  - text: 也可能頻尿、排尿灼熱或疼痛、夜尿、膀胱沒滿卻想尿。這些表現更常來自感染等其他原因，要靠檢查分辨。
+    src: [nci-sym]
+detection:
+  - text: 最有用的檢查是膀胱鏡，把細鏡子從尿道伸進去直接看，可以在門診做。電腦斷層和超音波不夠靈敏，不能取代它。
+    src: [pdq]
+  - text: 看到腫瘤後，會在麻醉下把它刮下來化驗。這一步同時是診斷和治療，要確認有沒有長進肌肉、惡性度高不高。高惡性度的人常在幾週後再刮一次，避免低估。
+    src: [pdq]
+  - text: 泌尿上皮從腎盂、輸尿管一路連到膀胱，癌細胞可能同時長在上游，所以常要一併檢查上泌尿道，多用電腦斷層泌尿道造影。
+    src: [pdq]
+  - text: 歐洲指引不建議對一般人做膀胱癌例行篩檢。衛福部列為可篩檢的癌症是大腸癌、乳癌、口腔癌、胃癌、肺癌和子宮頸癌，也沒有膀胱癌。治療後要按計畫回診做膀胱鏡，因為復發很常見。
+    src: [eau-nmibc-dx, mohw-death, pdq]
+numbers:
+  - label: 台灣一年新診斷人數
+    value: 2,562 人
+    asOf: '2023'
+    src: registry
+    note: 男性 1,826 人，女性 736 人。診斷年齡中位數 72 歲。
+    basis: official
+  - label: 台灣年齡標準化發生率
+    value: 每 10 萬人 5.27 人
+    asOf: '2023'
+    src: registry
+    note: 男性 8.29 人，女性 2.70 人。
+    basis: official
+  - label: 台灣男性一年死亡人數
+    value: 764 人
+    asOf: '2025'
+    src: death-114
+    note: 男性癌症死因第 10 位。
+    basis: official
+  - label: 美國 5 年相對存活率：癌細胞只在最表層
+    value: 98.0%
+    asOf: '2022'
+    src: seer
+    note: 美國 SEER 登記，2016 到 2022 年確診。長得較深但還在膀胱裡的「局部期」是 73.0%。
+    basis: official
+  - label: 美國 5 年相對存活率：已遠處轉移
+    value: 9.6%
+    asOf: '2022'
+    src: seer
+    note: 美國 SEER 登記，2016 到 2022 年確診，多數人還沒用到近年的新組合。
+    basis: official
+care:
+  - when: 沒長進肌肉，風險較低
+    text: 從尿道刮除腫瘤，手術後馬上灌注一次化療藥到膀胱，之後定期做膀胱鏡。中度風險的人容易復發，歐洲指引多半建議再灌一段時間的化療藥，灌卡介苗是另一個選項。
+    src: [pdq, eau-nmibc]
+  - when: 沒長進肌肉，高風險
+    text: 刮除後，把減毒的卡介苗（BCG）定期灌進膀胱，刺激免疫系統清除殘留的癌細胞，並維持一段時間。歐洲指引把它列為高風險病人的首選，因為能減少復發，也可能降低進展的機會。卡介苗沒有效時，指引建議切除膀胱；不能或不願意切除的人，可以考慮新的灌注藥或免疫藥。
+    src: [pdq, eau-tx, eau-nmibc, tfda]
+  - when: 長進肌肉，還沒轉移
+    text: 傳統做法是先化療再切除膀胱。現在的歐洲指引把手術前後合併藥物列為標準：可用 cisplatin 的人，用化療加 durvalumab；不能用的人，用 enfortumab vedotin 加 pembrolizumab。這兩種用法台灣都已核准。不切膀胱的人，可以選「三合一」：盡量刮乾淨，再同時做放射線和化療。
+    src: [eau-tx, fda-niagara, tfda]
+  - when: 不能切除或已轉移
+    text: 第一線首選是 enfortumab vedotin 加 pembrolizumab。EV-302 試驗收 886 人，整體存活中位數 31.5 個月，含鉑化療組（以 cisplatin 或 carboplatin 為主）16.1 個月；常見副作用有皮疹、手腳麻、高血糖。不適合的人改用含鉑化療，再接 avelumab 維持，或化療加 nivolumab。
+    src: [fda-ev302, eau-met]
+  - when: 用藥後又惡化
+    text: 看之前用過什麼來選。沒用過含鉑化療的可以補上；沒用過 enfortumab vedotin 的可以用；驗出 FGFR3 變化、用過免疫藥的人可用 erdafitinib。
+    src: [eau-met, fda-erda]
+treatments:
+  - kind: surgery
+    title: 經尿道刮除腫瘤（TURBT）
+    text: 器械從尿道進去，把腫瘤刮下來，肚子沒有傷口。幾乎所有膀胱癌都從這一步開始。長進肌肉的癌，單靠刮除通常不夠。
+    src: [pdq, eau-tx]
+  - kind: immuno
+    title: 卡介苗膀胱灌注
+    text: 用導尿管把卡介苗放進膀胱，引發局部免疫反應。整合分析顯示，有做維持治療的人，復發風險比灌注化療藥 mitomycin 低 32%。用藥單張列出的常見反應有發燒、輕微血尿、嘔吐和淋巴結腫大。
+    src: [pdq, tpech-bcg]
+  - kind: surgery
+    title: 膀胱根除手術
+    text: 男性通常連攝護腺一起切除，女性可能連子宮和部分陰道。之後要重建尿液出口，常用一段小腸接到腹壁，或做成新的膀胱。手術很大，90 天內死亡率約 3% 到 8%，也常影響性功能。
+    src: [eau-tx, pdq]
+  - kind: radiation
+    title: 保留膀胱的放射線加化療
+    text: 適合腫瘤單一、膀胱功能還好的人。原本要切膀胱的病人裡，約 25% 到 30% 可能適合。之後仍要定期做膀胱鏡，復發時可能還是得切除。目前沒有直接比較它和切除手術的隨機試驗。
+    src: [eau-tx, pdq]
+  - kind: chemo
+    title: 含鉑化療
+    text: cisplatin 加 gemcitabine 是手術前和轉移時的基本組合。腎功能不好的人不適合 cisplatin，轉移時會以 carboplatin 代替；手術前則不建議這樣做。
+    src: [eau-tx, eau-met]
+  - kind: adc
+    title: 抗體藥物複合體
+    text: enfortumab vedotin 用抗體找到癌細胞表面的 Nectin-4，再把化療藥送進去。台灣核准用於晚期，以及不適合 cisplatin 的肌肉侵犯性膀胱癌手術前後。要注意嚴重皮膚反應、神經病變和高血糖。
+    drugs: [enfortumab-vedotin]
+    src: [tfda, eau-path, fda-ev304]
+  - kind: immuno
+    title: 免疫檢查點抑制劑
+    text: pembrolizumab、nivolumab、durvalumab、avelumab 放開免疫細胞的煞車。依情況用在手術前後、轉移時的合併治療或化療後維持。pembrolizumab 也核准用於卡介苗無效、不切膀胱的原位癌。煞車放開後，免疫系統也可能攻擊正常器官。
+    drugs: [pembrolizumab, nivolumab]
+    src: [tfda, eau-met, fda-ev304]
+  - kind: targeted
+    title: FGFR 標靶藥
+    text: erdafitinib 是口服藥，用在帶有 FGFR3 變化、用過免疫藥等治療又惡化的人。266 人的試驗中，整體存活中位數 12.1 個月，化療組 7.8 個月。常見副作用是血磷上升、指甲病變、腹瀉和口腔發炎。台灣有許可證。
+    src: [fda-erda, tfda]
+taiwan:
+  - text: 晚期第一線用 enfortumab vedotin 加 pembrolizumab，台灣已核准，但健保署 2026-11-23 版規定沒有列入這個組合，手術前後的免疫藥組合也沒有列入。enfortumab vedotin 的給付，限用過含鉑化療和免疫藥後又惡化的人。
+    src: [tfda, nhi-9109, nhi-969]
+  - text: 免疫藥有條件給付，都要先通過審查。包括：2026 年 2 月起，第一線 nivolumab 加 cisplatin 和 gemcitabine；不適合化療者單用 pembrolizumab；含鉑化療失敗後的第二線；以及化療後用 avelumab 維持。部分用途要看 PD-L1 表現量和腎功能。
+    src: [nhi-969]
+  - text: 食藥署許可證檔中，用於膀胱的卡介苗只有一張，已在 2017 年註銷。台北市立聯合醫院的用藥單張則列出 SII-ONCO-BCG 這個產品。本站沒有查到公開說明目前怎麼供應、怎麼付費，要問治療的醫院。
+    src: [tfda, tpech-bcg]
+research:
+  - title: 手術前後改用 ADC 加免疫藥
+    stage: new
+    text: EV-304 三期試驗收 808 名可以用 cisplatin 的病人。手術前後用 enfortumab vedotin 加 pembrolizumab，兩年後沒有復發、惡化或死亡的比例是 79.4%，手術前做化療的是 66.2%；存活率 86.9% 對 81.3%。嚴重副作用較多，為 75.7% 對 67.2%。美國 FDA 在 2026 年 7 月把用途擴大到所有準備切膀胱的病人；11 月又核准改搭 durvalumab 的版本，限不能或不願用 cisplatin 的人。台灣目前只核准前一個組合，限不適合 cisplatin 的人。
+    src: [ev304-nejm, fda-ev304, fda-volga, tfda]
+  - title: 用血液裡的腫瘤 DNA 決定要不要再治療
+    stage: new
+    text: 切除膀胱後定期抽血，找血液裡殘留的腫瘤 DNA。IMvigor011 三期試驗只治療驗出陽性的 250 人，用 atezolizumab 的人整體存活中位數 32.8 個月，安慰劑組 21.1 個月，代價是可能出現免疫藥的副作用。美國 FDA 在 2026 年 5 月核准這種用法和配套檢測。atezolizumab 在台灣沒有膀胱癌的用途。
+    src: [fda-imv011, tfda]
+  - title: 第一次治療就把免疫藥加進卡介苗
+    stage: new
+    text: POTOMAC 試驗分三組，共 1,018 人。durvalumab 加卡介苗讓高風險復發或死亡的風險比單用卡介苗低 32%，美國 FDA 在 2026 年 5 月核准。不過另一個同類試驗 ALBAN 用 atezolizumab，517 人沒有差別，嚴重副作用還比較多。同類藥結果不一致，歐洲指引認為只能在仔細挑選的病人身上考慮。台灣還沒核准。
+    src: [fda-potomac, alban, eau-nmibc, tfda]
+  - title: 卡介苗無效後，保住膀胱的灌注藥
+    stage: new
+    text: 美國有兩種新做法。一是放在膀胱裡慢慢釋放 gemcitabine 的裝置 Inlexzo，2025 年 9 月核准；二是和卡介苗併用的免疫藥 Anktiva，2026 年 10 月擴大用途。前者 83 人中 82% 的原位癌消失，其中約一半維持一年以上；後者 77 人中 62%，常有排尿疼痛、頻尿和血尿。兩個試驗都沒有對照組，FDA 也提醒，拖延切除膀胱可能讓癌症轉移。另外，想用同一種裝置取代放射線加化療、治療肌肉侵犯性膀胱癌的 SunRISe-2 試驗失敗了，結果反而比較差。台灣兩種都沒有許可證。
+    src: [fda-tar200, fda-n803, sunrise2, tfda]
+  - title: 溶瘤病毒 cretostimogene
+    stage: phase3
+    text: 這種改造過的病毒灌進膀胱後，會在癌細胞裡複製並把它撐破，同時引來免疫細胞。卡介苗無效的 110 人中，75% 的原位癌曾經完全消失，沒有第三級以上的藥物相關副作用，但這個試驗沒有對照組。另一項三期試驗在 2026 年 11 月公布，中度風險病人刮除後使用，復發風險比只追蹤低 68%（367 人）。公司預計 2027 年 3 月前先送出卡介苗無效的申請，第二季再送中度風險的申請。
+    src: [bond003, pivot006]
+  - title: 針對 HER2 的抗體藥物複合體
+    stage: phase3
+    text: 部分膀胱癌表面有 HER2。一項 484 名晚期病人的三期試驗中，disitamab vedotin 加 toripalimab 的整體存活中位數 31.5 個月，化療組 16.9 個月，較嚴重的副作用也比化療少。對照組是化療，沒有和現在的首選組合比較。另一項三期試驗台灣也有參加，還沒有結果。不是每種抗體藥物複合體都成功：sacituzumab govitecan 在 711 人的試驗沒有延長存活（10.3 對 9.0 個月），美國在 2024 年 11 月撤回這項用途。
+    src: [rc48-nejm, nct05911295, tropics04, fda-withdrawn]
+genes:
+  - symbol: FGFR3
+    text: 細胞表面的生長開關。發生變化時會一直開著，也是 erdafitinib 的用藥依據。
+    src: [eau-path, fda-erda]
+  - symbol: NECTIN4
+    text: 做出 Nectin-4，多數泌尿上皮癌細胞表面都有，是 enfortumab vedotin 的靶點。
+    src: [eau-path]
+  - symbol: ERBB2
+    text: 做出 HER2。表現量較高的膀胱癌，正在測試或使用 HER2 的抗體藥物複合體。
+    src: [rc48-nejm, eau-met]
+  - symbol: RB1
+    text: 踩煞車的抑癌基因。遺傳到變異的人風險較高；在腫瘤中的變化可能和化療效果有關。
+    src: [pdq, eau-path]
+  - symbol: HRAS
+    text: 遺傳性變異造成 Costello 症候群，帶有的人得膀胱癌的風險較高。
+    src: [pdq]
+  - symbol: NAT2
+    text: 影響身體分解芳香胺的速度。代謝慢的抽菸者，膀胱癌風險比其他抽菸者高。
+    src: [pdq]
+registry: 膀胱
+trials:
+  cond: bladder cancer
+companies: [astellas, pfizer, merck-msd, astrazeneca, bristol-myers-squibb, johnson-johnson, roche, natera]
+related: [upper-tract-urothelial-cancer, kidney-cancer, prostate-cancer]
+glossary: [adc, checkpoint-inhibitor, liquid-biopsy, companion-diagnostic, control-group, overall-survival, chemotherapy]
+plates: [adc-structure]
+sources:
+  - key: pdq
+    title: Bladder Cancer Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/bladder/hp/bladder-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-05-02'
+    accessed: '2026-12-25'
+  - key: nci-sym
+    title: Bladder Cancer Symptoms
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/bladder/symptoms
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nci-risk
+    title: Bladder Cancer Causes and Risk Factors
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/bladder/causes-risk-factors
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: eau-epi
+    title: 'EAU Guidelines on Muscle-invasive and Metastatic Bladder Cancer: Epidemiology and Aetiology'
+    publisher: 歐洲泌尿科醫學會（EAU）
+    url: https://uroweb.org/guidelines/muscle-invasive-and-metastatic-bladder-cancer/chapter/epidemiology-and-aetiology
+    type: association
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: eau-path
+    title: 'EAU Guidelines on Muscle-invasive and Metastatic Bladder Cancer: Pathology and Classification Systems'
+    publisher: 歐洲泌尿科醫學會（EAU）
+    url: https://uroweb.org/guidelines/muscle-invasive-and-metastatic-bladder-cancer/chapter/pathology-and-classification-systems
+    type: association
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: eau-tx
+    title: 'EAU Guidelines on Muscle-invasive and Metastatic Bladder Cancer: Disease Management'
+    publisher: 歐洲泌尿科醫學會（EAU）
+    url: https://uroweb.org/guidelines/muscle-invasive-and-metastatic-bladder-cancer/chapter/disease-management
+    type: association
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: eau-met
+    title: 'EAU Guidelines on Muscle-invasive and Metastatic Bladder Cancer: Metastatic Disease'
+    publisher: 歐洲泌尿科醫學會（EAU）
+    url: https://uroweb.org/guidelines/muscle-invasive-and-metastatic-bladder-cancer/chapter/metastatic-disease
+    type: association
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: eau-nmibc
+    title: 'EAU Guidelines on Non-muscle-invasive Bladder Cancer: Disease Management'
+    publisher: 歐洲泌尿科醫學會（EAU）
+    url: https://uroweb.org/guidelines/non-muscle-invasive-bladder-cancer/chapter/disease-management
+    type: association
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+    note: 2026 年更新摘要見 https://pubmed.ncbi.nlm.nih.gov/42457459/
+  - key: arsenic-2005
+    title: Bladder cancer mortality reduction after installation of a tap-water supply system in an arsenious-endemic area in southwestern Taiwan
+    publisher: Environmental Research
+    url: https://pubmed.ncbi.nlm.nih.gov/15721893/
+    type: paper
+    lang: en
+    published: '2005-05'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: mohw-aa
+    title: 勿聽信偏方或服用來源不明藥品，健康有保障
+    publisher: 衛生福利部
+    url: https://mohw.gov.tw/cp-16-40923-1.html
+    type: government
+    lang: zh-TW
+    published: '2018-04-29'
+    accessed: '2026-12-25'
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: death-114
+    title: 114 年死因統計結果分析
+    publisher: 衛生福利部統計處
+    url: https://www.mohw.gov.tw/dl-100916-73f4ce53-0d62-4d3e-86bf-0f0af23e9349.html
+    type: government
+    lang: zh-TW
+    published: '2026-06-22'
+    accessed: '2026-12-25'
+  - key: seer
+    title: 'Cancer Stat Facts: Bladder Cancer'
+    publisher: 美國國家癌症研究所 SEER
+    url: https://seer.cancer.gov/statfacts/html/urinb.html
+    type: government
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: nhi-969
+    title: 藥品給付規定 9.69 免疫檢查點抑制劑（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.69
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文。健保署 2026-12-15 又公告修訂，2027 年 1 月 1 日生效；網頁所附的新條文只改續用條件，沒有新增泌尿道上皮癌的用途。
+  - key: nhi-9109
+    title: 藥品給付規定 9.109 Enfortumab vedotin（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.109
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文。
+  - key: tpech-bcg
+    title: 癌克-BCG 免疫治療劑用藥指導單張（TPE202406）
+    publisher: 臺北市立聯合醫院藥劑科
+    url: https://www-ws.gov.taipei/001/Upload/446/relfile/22055/9242829/c0206e93-13b6-4453-8b82-d83b5f8b88bb.pdf
+    type: government
+    lang: zh-TW
+    published: 2024-06
+    accessed: '2026-12-25'
+  - key: mohw-death
+    title: 國人死亡人數連續3年下降 十大死因中6項死因人數、死亡率都減少
+    publisher: 衛生福利部
+    url: https://mohw.gov.tw/cp-16-86970-1.html
+    type: government
+    lang: zh-TW
+    published: '2026-06-22'
+    accessed: '2026-12-25'
+  - key: auh
+    title: 膀胱癌介紹：症狀與放射、化療、免疫治療方式說明
+    publisher: 亞洲大學附屬醫院
+    url: https://www.auh.org.tw/NewsInfo/HealthEducationInfo?docid=2122
+    type: other
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: eau-nmibc-dx
+    title: 'EAU Guidelines on Non-muscle-invasive Bladder Cancer: Diagnosis'
+    publisher: 歐洲泌尿科醫學會（EAU）
+    url: https://uroweb.org/guidelines/non-muscle-invasive-bladder-cancer/chapter/diagnosis
+    type: association
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: fda-ev302
+    title: FDA approves enfortumab vedotin-ejfv with pembrolizumab for locally advanced or metastatic urothelial cancer
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-enfortumab-vedotin-ejfv-pembrolizumab-locally-advanced-or-metastatic-urothelial-cancer
+    type: regulator
+    lang: en
+    published: '2023-12-15'
+    accessed: '2026-12-25'
+  - key: fda-erda
+    title: FDA approves erdafitinib for locally advanced or metastatic urothelial carcinoma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-erdafitinib-locally-advanced-or-metastatic-urothelial-carcinoma
+    type: regulator
+    lang: en
+    published: '2024-01-19'
+    accessed: '2026-12-25'
+  - key: fda-niagara
+    title: FDA approves durvalumab for muscle invasive bladder cancer
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-durvalumab-muscle-invasive-bladder-cancer
+    type: regulator
+    lang: en
+    published: '2025-03-28'
+    accessed: '2026-12-25'
+  - key: fda-ev304
+    title: FDA approves pembrolizumab or pembrolizumab and berahyaluronidase alfa-pmph each with enfortumab vedotin-ejfv for muscle invasive bladder cancer
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-pembrolizumab-or-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-enfortumab-vedotin
+    type: regulator
+    lang: en
+    published: '2026-07-10'
+    accessed: '2026-12-25'
+  - key: fda-volga
+    title: FDA approves durvalumab with enfortumab vedotin-ejfv for muscle invasive bladder cancer
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-durvalumab-enfortumab-vedotin-ejfv-muscle-invasive-bladder-cancer
+    type: regulator
+    lang: en
+    published: '2026-11-13'
+    accessed: '2026-12-25'
+  - key: ev304-nejm
+    title: Enfortumab Vedotin and Pembrolizumab in Cisplatin-Eligible Bladder Cancer
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/42485627/
+    type: paper
+    lang: en
+    published: '2026-07-23'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: fda-imv011
+    title: FDA approves atezolizumab for adjuvant treatment of muscle invasive bladder cancer in patients with molecular residual disease
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-atezolizumab-adjuvant-treatment-muscle-invasive-bladder-cancer-patients-molecular
+    type: regulator
+    lang: en
+    published: '2026-05-15'
+    accessed: '2026-12-25'
+  - key: fda-potomac
+    title: FDA approves durvalumab in combination with Bacillus Calmette-Guerin for high-risk non-muscle invasive bladder cancer
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-durvalumab-combination-bacillus-calmette-guerin-high-risk-non-muscle-invasive-bladder
+    type: regulator
+    lang: en
+    published: '2026-05-28'
+    accessed: '2026-12-25'
+  - key: alban
+    title: 'ALBAN (GETUG-AFU 37): a phase III, randomized, open-label international trial of intravenous atezolizumab and intravesical Bacillus Calmette-Guérin (BCG) versus BCG alone in BCG-naive high-risk, non-muscle-invasive bladder cancer (NMIBC)'
+    publisher: Annals of Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/41110692/
+    type: paper
+    lang: en
+    published: '2026-01'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: fda-tar200
+    title: FDA approves gemcitabine intravesical system for non-muscle invasive bladder cancer
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-gemcitabine-intravesical-system-non-muscle-invasive-bladder-cancer
+    type: regulator
+    lang: en
+    published: '2025-09-09'
+    accessed: '2026-12-25'
+  - key: fda-n803
+    title: FDA approves an expanded indication for nogapendekin alfa inbakicept-pmln for BCG-unresponsive non-muscle invasive bladder cancer
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-expanded-indication-nogapendekin-alfa-inbakicept-pmln-bcg-unresponsive-non-muscle
+    type: regulator
+    lang: en
+    published: '2026-10-14'
+    accessed: '2026-12-25'
+  - key: bond003
+    title: 'Intravesical cretostimogene grenadenorepvec oncolytic immunotherapy in high-risk, BCG-unresponsive, non-muscle-invasive bladder cancer with carcinoma in situ (BOND-003 Cohort C): a single-arm, phase 3 trial'
+    publisher: The Lancet Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42508433/
+    type: paper
+    lang: en
+    published: '2026-08'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: pivot006
+    title: Cretostimogene reduces recurrence risk by 68% in phase 3 PIVOT-006 trial in NMIBC
+    publisher: Urology Times
+    url: https://www.urologytimes.com/view/cretostimogene-reduces-recurrence-risk-by-68-in-phase-3-pivot-006-trial-in-nmibc
+    type: news
+    lang: en
+    published: '2026-11-16'
+    accessed: '2026-12-25'
+  - key: rc48-nejm
+    title: Disitamab Vedotin plus Toripalimab in HER2-Expressing Advanced Urothelial Cancer
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/41124210/
+    type: paper
+    lang: en
+    published: '2025-12-11'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: nct05911295
+    title: Disitamab vedotin 加 pembrolizumab 的三期試驗（NCT05911295）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05911295
+    type: registry
+    lang: en
+    published: '2026-07-22'
+    accessed: '2026-12-25'
+  - key: sunrise2
+    title: 'Gemcitabine Intravesical System (gem-iDRS) Plus Cetrelimab Versus Trimodality Therapy in Muscle-Invasive Bladder Cancer: the Randomized Phase III SunRISe-2 Trial'
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/43159681/
+    type: paper
+    lang: en
+    published: '2026-12-09'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: tropics04
+    title: 'Sacituzumab govitecan in advanced urothelial carcinoma: TROPiCS-04, a phase III randomized trial'
+    publisher: Annals of Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/39934055/
+    type: paper
+    lang: en
+    published: '2025-05'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: fda-withdrawn
+    title: Withdrawn | Cancer Accelerated Approvals
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/resources-information-approved-drugs/withdrawn-cancer-accelerated-approvals
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-6
+  checkedBy: cancer-checker-6
+  checkedOn: '2026-12-25'
+  notes: 重查 38 筆來源。補上美國 2026-11-13 核准的 durvalumab 加 enfortumab vedotin；更正中度風險的灌注首選、cretostimogene 送件時程；讀到健保 9.69 的 2027 年新條文，確認沒有新增泌尿道上皮癌用途。

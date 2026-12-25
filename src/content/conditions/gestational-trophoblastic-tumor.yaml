@@ -1,0 +1,211 @@
+kind: cancer
+nameZh: 妊娠滋養層腫瘤
+nameEn: Gestational trophoblastic neoplasia
+aliases: [妊娠滋養層贅瘤, 絨毛膜癌, GTN]
+group: breast-women
+depth: short
+codes:
+  icd10: [C58, D39.2]
+spot: f-torso-uterus
+picture: uterus
+oneLiner: 懷孕後，胎盤細胞不正常生長變成的腫瘤，很少見，多數能治好
+summary: 滋養層細胞負責形成胎盤。懷孕結束後，這種細胞繼續不正常地生長，就成為妊娠滋養層腫瘤，最常發生在葡萄胎之後。它會放出懷孕荷爾蒙 hCG，抽血就能追蹤病情。化學治療的效果很好，低風險的病人幾乎都能治好，很多人之後還能懷孕。研究重點是免疫治療，用來幫助化療無效的人。
+mechanism:
+  text: 葡萄胎是受精出錯的懷孕，沒有長出正常的胎兒，胎盤組織變成一顆顆水泡。細胞若鑽進子宮肌肉，或隨血流跑到肺、腦、肝等處，就成為惡性腫瘤。腫瘤帶有來自父親的染色體，不完全是病人自己的組織。
+  src: [pdq, pdq-patient]
+types:
+  - name: 侵入性葡萄胎
+    nameEn: Invasive mole
+    text: 葡萄胎組織鑽進子宮肌肉，很少轉移，有時會自己消失。治療方式和絨毛膜癌相近。
+    src: [pdq]
+  - name: 絨毛膜癌
+    nameEn: Choriocarcinoma
+    text: 侵犯性最強，容易轉移到肺、腦和肝，但對化療反應很好。多半在葡萄胎、流產或子宮外孕之後出現，約四分之一發生在足月生產後。
+    src: [pdq]
+  - name: 胎盤部位與上皮樣滋養層腫瘤
+    nameEn: Placental site and epithelioid trophoblastic tumors
+    text: 非常罕見，長得慢，可能在生產後好幾個月到幾年才出現。hCG 升得不多，對化療反應較差，所以以手術為主。
+    src: [pdq]
+causes:
+  - text: 最常見的前身是葡萄胎。完全性葡萄胎有 15% 到 25% 會變成侵入性葡萄胎，部分性葡萄胎不到 5%。
+    src: [pdq]
+  - text: 懷孕年齡小於 20 歲或大於 35 歲、曾經有過葡萄胎的人，風險比較高。
+    src: [pdq, pdq-patient]
+signs:
+  - text: 最常見的是和月經無關的陰道出血，或產後出血比一般久。懷孕時子宮可能比週數大，也可能有甲狀腺亢進的表現。絨毛膜癌轉移到腦時會有神經症狀。
+    src: [pdq, pdq-patient]
+detection:
+  - text: 靠抽血驗 hCG 加骨盆超音波。葡萄胎清除後要持續驗 hCG，先每週驗到恢復正常，之後再追蹤幾個月。hCG 停住不降或又上升，就要懷疑變成腫瘤，再用影像檢查有沒有轉移。追蹤期間要避孕，因為新的懷孕也會讓 hCG 上升，容易混淆。
+    src: [pdq]
+numbers:
+  - label: 台灣一年登記的女性絨毛膜癌
+    value: 7 人
+    asOf: '2023'
+    src: tw-report
+    note: 只算絨毛膜癌這種組織型態：子宮體 1 人，陰道、外陰、胎盤等部位 6 人
+    basis: official
+  - label: 低風險病人最終治癒的比例
+    value: 99% 以上
+    asOf: '2024-07'
+    src: pdq
+    note: 美國國家癌症研究所整理的治療結果，包含第一種藥無效後換藥的人
+    basis: official
+  - label: 高風險病人的存活率
+    value: 約 90%
+    asOf: '2025'
+    src: figo
+    note: 國際婦產科聯盟 2025 年整理，化學治療為主，必要時加手術或放射治療
+    basis: study
+care:
+  - when: 低風險（評分 0 到 6 分）
+    text: 評分看年齡、hCG 高低、轉移位置等八項因素。低風險用單一化療藥，多半是 methotrexate 或 actinomycin D。無效就換藥或改用多種藥，幾乎都能治好。
+    src: [pdq, figo]
+  - when: 高風險（7 分以上）
+    text: 一開始就合併多種化療藥，最常用的組合稱為 EMA/CO。腫瘤特別多的人先用較溫和的化療起頭，減少早期死亡。腦轉移可能加放射治療，頑固的病灶可以手術切除。
+    src: [pdq, figo]
+  - when: 胎盤部位與上皮樣滋養層腫瘤
+    text: 局限在子宮時，標準治療是切除子宮。已經擴散時，合併手術和多種化療藥。
+    src: [pdq]
+treatments:
+  - kind: chemo
+    title: 單一藥物化學治療
+    text: 中國 8 家醫院的隨機試驗有 228 名低風險病人。只靠第一種藥就完全緩解的比例，actinomycin D 為 72.8%，methotrexate 為 54.4%；無效的人換成合併化療後，兩組都全數緩解。前者噁心和掉髮較多，後者肝指數較常上升。
+    src: [actd-mtx]
+  - kind: chemo
+    title: 多種藥物合併化學治療
+    text: 用於高風險或單一藥物無效的人。272 名高風險病人的追蹤顯示，78% 用 EMA/CO 就完全緩解，加上後續治療，長期治癒率為 86%；這份資料沒有對照組。沒有切除子宮的人，約一半保有生育力。
+    src: [pdq]
+  - kind: surgery
+    title: 手術
+    text: 葡萄胎先用真空吸引清除。切除子宮主要用於胎盤部位滋養層腫瘤，或對化療沒反應的病灶。
+    src: [pdq, figo]
+taiwan:
+  - text: 食藥署許可證中，methotrexate 列有絨毛性腫瘍（這類腫瘤的舊稱）等用途。actinomycin D 沒有有效的許可證，最後一張在 2013 年註銷；醫院目前怎麼取得，這份資料看不出來。免疫檢查點抑制劑的許可證和健保給付規定，都沒有列妊娠滋養層腫瘤。
+    src: [tfda, nhi-io]
+research:
+  - title: 化療無效後用 pembrolizumab
+    stage: phase2
+    text: 2026 年發表的國際回顧收集 16 國 76 名對化療有抗藥性的病人。60 名有明顯腫瘤的人中，72% 完全緩解，兩年存活率 86%。這是事後整理的病例，沒有對照組。另一種免疫藥 avelumab 用在單一化療無效的人，15 人有 8 人 hCG 恢復正常；用在多種化療都無效的人，7 人只有 1 人成功，試驗提前停止。
+    src: [pembro, avelumab-a, avelumab-b]
+  - title: 一開始就加免疫藥，少用化療
+    stage: phase2
+    text: 法國的 TROPHAMET 試驗讓低風險病人第一線就用 avelumab 加 methotrexate。26 人中 25 人 hCG 恢復正常，追蹤中位數 41 個月沒有人復發，想懷孕的 14 人有 13 人成功。22% 的人有中度以上副作用。試驗沒有對照組，還要和單獨化療比較。
+    src: [trophamet]
+genes:
+  - symbol: CD274
+    text: 做出 PD-L1。各種妊娠滋養層腫瘤都有表現，用它躲過免疫攻擊，這也是試用免疫藥的理由。
+    src: [avelumab-a]
+  - symbol: HLA-G
+    text: 影響免疫辨識的蛋白質。對 pembrolizumab 有反應的腫瘤表現量較高，正在研究能不能用來預測療效。
+    src: [pembro]
+trials:
+  cond: Gestational Trophoblastic Neoplasia
+companies: [merck-msd, merck-kgaa]
+related: [endometrial-cancer, uterine-sarcoma, ovarian-cancer, testicular-cancer]
+glossary: [chemotherapy, checkpoint-inhibitor, immunotherapy, biomarker, hormone, control-group]
+sources:
+  - key: pdq
+    title: Gestational Trophoblastic Disease Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/gestational-trophoblastic/hp/gtd-treatment-pdq
+    type: government
+    lang: en
+    published: '2024-07-19'
+    accessed: '2026-12-25'
+  - key: pdq-patient
+    title: Gestational Trophoblastic Disease Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/gestational-trophoblastic/patient/gtd-treatment-pdq
+    type: government
+    lang: en
+    published: '2022-02-25'
+    accessed: '2026-12-25'
+  - key: figo
+    title: 'Diagnosis and management of gestational trophoblastic disease: 2025 update'
+    publisher: International Journal of Gynecology & Obstetrics
+    url: https://pubmed.ncbi.nlm.nih.gov/40631439/
+    type: paper
+    lang: en
+    published: '2025-07-09'
+    accessed: '2026-12-25'
+    note: 國際婦產科聯盟（FIGO）2025 年癌症報告；以 NCBI E-utilities 讀取摘要
+  - key: tw-report
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    published: '2025-12-30'
+    accessed: '2026-12-25'
+    note: 見第 77 頁（子宮體）與第 81 頁（陰道、外陰部、胎盤及其他女性生殖器官）
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+    note: actinomycin D 以成分名 dactinomycin 查詢，兩張許可證分別在 1992 年和 2013 年註銷
+  - key: nhi-io
+    title: 藥品給付規定 9.69 免疫檢查點抑制劑（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.69
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
+  - key: actd-mtx
+    title: 'Efficacy and safety of biweekly single-dose actinomycin D versus multiday methotrexate in low-risk gestational trophoblastic neoplasia: a prospective multicenter randomized trial'
+    publisher: Annals of Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/40543844/
+    type: paper
+    lang: en
+    published: '2025-06-19'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要；收案條件是評分 0 到 4 分
+  - key: pembro
+    title: An International Study of Pembrolizumab for Drug-Resistant Gestational Trophoblastic Neoplasia
+    publisher: NEJM Evidence
+    url: https://pubmed.ncbi.nlm.nih.gov/42937425/
+    type: paper
+    lang: en
+    published: '2026-10-27'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: trophamet
+    title: 'Avelumab Plus Methotrexate for Gestational Trophoblastic Tumors: The TROPHAMET Phase 1/2 Nonrandomized Clinical Trial'
+    publisher: JAMA Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42275082/
+    type: paper
+    lang: en
+    published: '2026-08-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要；主辦醫院在法國里昂，見 ClinicalTrials.gov NCT04396223
+  - key: avelumab-a
+    title: 'Avelumab in Patients With Gestational Trophoblastic Tumors With Resistance to Single-Agent Chemotherapy: Cohort A of the TROPHIMMUN Phase II Trial'
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/32716740/
+    type: paper
+    lang: en
+    published: '2020-07-27'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: avelumab-b
+    title: 'Avelumab in patients with gestational trophoblastic tumors with resistance to polychemotherapy: Cohort B of the TROPHIMMUN phase 2 trial'
+    publisher: Gynecologic Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/36401942/
+    type: paper
+    lang: en
+    published: '2022-11-16'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-13
+  checkedBy: cancer-checker-13
+  checkedOn: '2026-12-25'
+  notes: 補上 avelumab 用在單一化療無效者的結果與 actinomycin D 取得方式的限制，改順 hCG 追蹤與絨毛膜癌的說法

@@ -1,0 +1,102 @@
+---
+/** 治療方式對照表：每一種癌症 × 治療種類。 */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/ui/PageHero.astro';
+import MedicalNotice from '../../components/shared/MedicalNotice.astro';
+import { safeCollection } from '../../lib/collections';
+import { CANCER_GROUPS, TREATMENTS } from '../../lib/conditions';
+import { conditionHref, sectionHref } from '../../lib/paths';
+const all = (await safeCollection('conditions')).filter((e) => e.data.kind === 'cancer');
+const kinds = ['surgery', 'radiation', 'chemo', 'hormone', 'targeted', 'adc', 'immuno', 'cell', 'radioligand', 'transplant', 'watch'].filter((k) => all.some((e) => e.data.treatments.some((t) => t.kind === k)));
+const count = (k: string) => all.filter((e) => e.data.treatments.some((t) => t.kind === k)).length;
+---
+
+<BaseLayout title="癌症治療方式對照" description="每一種癌症現在用哪些治療：手術、放射線、化學治療、荷爾蒙、標靶、抗體藥物複合體、免疫、細胞治療與放射性藥物，一張表對照。" breadcrumbs={[{ label: '癌症', href: sectionHref('cancers') }, { label: '治療方式對照' }]} section="cancers">
+  <PageHero title="治療方式對照" lede="有圓點，表示該癌症頁介紹了這種治療。實際用不用、什麼時候用，要看期別、類型和病人的狀況。" accent="var(--hue-pharma)" />
+  <div class="container">
+    <MedicalNotice />
+    <div class="tm" tabindex="0" role="region" aria-label="治療方式對照表，可左右捲動">
+      <table>
+        <thead><tr><th scope="col">癌症</th>{kinds.map((k) => <th scope="col"><svg viewBox="0 0 24 24" aria-hidden="true"><path d={TREATMENTS[k]!.icon} /></svg><span>{TREATMENTS[k]!.label}</span></th>)}</tr></thead>
+        {Object.entries(CANCER_GROUPS).filter(([g]) => all.some((e) => e.data.group === g)).map(([g, label]) => (
+          <tbody>
+            <tr><th scope="colgroup" colspan={kinds.length + 1} class="tm__g">{label}</th></tr>
+            {all.filter((e) => e.data.group === g).map((e) => (
+              <tr>
+                <th scope="row"><a href={conditionHref(e)}>{e.data.nameZh}</a></th>
+                {kinds.map((k) => { const t = e.data.treatments.find((x) => x.kind === k); return <td>{t && <span class="tm__on" title={`${TREATMENTS[k]!.label}：${t.title}`}><span class="sr-only">有</span></span>}</td>; })}
+              </tr>
+            ))}
+          </tbody>
+        ))}
+        <tfoot><tr><th scope="row">幾種癌症用到</th>{kinds.map((k) => <td>{count(k)}</td>)}</tr></tfoot>
+      </table>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .tm {
+    overflow: auto;
+    max-block-size: 85vh;
+    border-block: 1px solid var(--c-border);
+  }
+  table {
+    border-collapse: separate;
+    border-spacing: 0;
+    inline-size: 100%;
+    min-inline-size: 58rem;
+    font-size: var(--fs-s);
+  }
+  th,
+  td {
+    padding: 0.5rem 0.4rem;
+    border-block-end: 1px solid var(--c-border);
+    text-align: center;
+    line-height: 1.5;
+  }
+  tr > :first-child {
+    position: sticky;
+    inset-inline-start: 0;
+    background: var(--c-bg);
+    text-align: start;
+    font-weight: var(--fw-semibold);
+    min-inline-size: 11rem;
+    max-inline-size: 15rem;
+  }
+  thead th {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 1;
+    background: var(--c-bg);
+    vertical-align: bottom;
+  }
+  thead th:first-child {
+    z-index: 2;
+  }
+  thead svg {
+    display: block;
+    inline-size: 1.7rem;
+    margin: 0 auto 0.2rem;
+    fill: none;
+    stroke: var(--seg-pharma);
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .tm .tm__g {
+    padding-block-start: var(--space-5);
+    font-size: var(--fs-m);
+    font-weight: var(--fw-bold);
+  }
+  .tm__on {
+    display: inline-block;
+    inline-size: 0.95rem;
+    block-size: 0.95rem;
+    border-radius: 50%;
+    background: var(--hue-pharma);
+  }
+  tbody tr:hover > * {
+    background: var(--c-accent-soft);
+  }
+</style>

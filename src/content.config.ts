@@ -13,4 +13,7 @@ export const collections = {
   diseases: defineCollection({ loader: g('diseases', '*.mdx'), schema: S.disease }),
   glossary: defineCollection({ loader: g('glossary', '*.yaml'), schema: S.glossary }),
   policy: defineCollection({ loader: g('policy', '*.yaml'), schema: S.policy }),
+  conditions: defineCollection({ loader: g('conditions', '*.yaml'), schema: S.condition }),
+  genes: defineCollection({ loader: g('genes', '*.yaml'), schema: S.gene }),
+  'gene-topics': defineCollection({ loader: g('gene-topics', '*.mdx'), schema: S.geneTopic }),
 };

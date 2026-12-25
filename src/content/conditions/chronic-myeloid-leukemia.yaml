@@ -1,0 +1,386 @@
+kind: cancer
+nameZh: 慢性骨髓性白血病
+nameEn: Chronic myeloid leukemia
+aliases: [CML, 慢性骨髓球性白血病]
+group: blood-lymph
+depth: full
+codes:
+  icd10: [C92.1]
+  orpha: [521]
+spot: m-full-marrow
+picture: spleen
+oneLiner: 染色體接錯造成的血癌，多數人靠口服標靶藥長期控制
+summary: 慢性骨髓性白血病（CML）幾乎都來自同一個錯誤：第 9 和第 22 號染色體互換片段，形成費城染色體，做出一種停不下來的蛋白質 BCR::ABL1。2001 年起，專門關掉這個蛋白質的口服藥陸續上市，多數病人的壽命已接近一般人。現在的問題變成：第一線選哪一種藥、副作用受不了或失效時換什麼，以及哪些人有機會停藥。進入急性期的病人仍然很難治，所以重點是在慢性期就控制住。
+mechanism:
+  text: 第 9 號染色體上的 ABL1 基因，斷裂後接到第 22 號染色體的 BCR 基因旁邊，形成 BCR::ABL1 融合基因。變短的第 22 號染色體叫費城染色體。融合基因做出的酪胺酸激酶不需要訊號就一直開著，叫細胞不停分裂，又不讓細胞正常死亡，於是白血球大量增加。這個變化是出生後才發生的，不會遺傳給小孩。
+  src: [mp-cml, pdq-hp, pdq-patient]
+types:
+  - name: 慢性期
+    nameEn: Chronic phase
+    text: 血液和骨髓裡的芽細胞（沒長成的白血球）不到 10%。症狀輕微或沒有症狀，這時開始吃標靶藥，大多能長期控制。
+    src: [pdq-hp, mp-cml]
+  - name: 加速期
+    nameEn: Accelerated phase
+    text: 芽細胞占 10% 至 19%。脾臟可能越來越大，貧血加重，表示病情正在失去控制。
+    src: [pdq-hp]
+  - name: 急性期（芽細胞期）
+    nameEn: Blast phase
+    text: 芽細胞達到 20% 以上，表現像急性白血病，會發燒、骨頭痛，治療困難得多。
+    src: [pdq-hp]
+  - name: 帶有 T315I 突變
+    nameEn: CML with T315I mutation
+    text: BCR::ABL1 上的一個變化，會讓 imatinib 和三種第二代藥都失效。可用的是 ponatinib、asciminib，或考慮異體移植。
+    src: [pdq-hp, tfda]
+causes:
+  - text: 幾乎所有病人都有 BCR::ABL1 融合基因。它是在一生中某個時候偶然發生的，不是遺傳來的，也不會傳給小孩。
+    src: [mp-cml, pdq-patient]
+  - text: 年紀越大風險越高，兒童很少見。
+    src: [pdq-hp, pdq-patient]
+  - text: 接觸過高劑量的游離輻射，風險會增加。
+    src: [pdq-hp]
+signs:
+  - text: 約一半的人診斷時沒有症狀，是因為其他原因抽血才發現。
+    src: [mp-cml]
+  - text: 有症狀時，常見的是疲倦、體重下降、夜間盜汗、發燒，以及左邊肋骨下方脹痛、食慾變差，這是脾臟變大造成的。
+    src: [pdq-patient, mp-cml]
+detection:
+  - text: 抽血會看到白血球明顯增加，醫師也會檢查脾臟有沒有變大。確診要在血液裡找到 BCR::ABL1，方法是 FISH（用螢光標記找基因位置）或 RT-PCR（最靈敏的基因檢測）。
+    src: [pdq-hp]
+  - text: 典型的慢性期病人不一定要做骨髓檢查。懷疑進入加速期或急性期時，才需要抽骨髓確認。
+    src: [pdq-hp]
+  - text: 開始治療後，要定期抽血看 BCR::ABL1 剩多少。一年後理想的目標是降到 0.1% 以下，叫主要分子反應；降到 0.01% 以下叫深層分子反應，這樣的人才有機會討論停藥。
+    src: [pdq-hp]
+numbers:
+  - label: 台灣一年新發生的白血病
+    value: 2,930 人
+    asOf: '2023'
+    src: registry
+    basis: official
+    note: 包含急性、慢性、骨髓性與淋巴性等所有白血病，CML 沒有單獨列出
+  - label: 美國 5 年相對存活率
+    value: 71.1%
+    asOf: '2022'
+    src: seer
+    basis: official
+    note: 美國 SEER 資料，2016–2022 年，所有年齡與期別合計
+  - label: 慢性期用標靶藥的 10 年存活率
+    value: 超過 90%
+    asOf: '2025'
+    src: pdq-hp
+    basis: official
+    note: 美國 NCI 整理的臨床試驗資料，指新診斷、慢性期、接受酪胺酸激酶抑制劑治療的病人，不能和上面的全國統計直接比較
+  - label: 停藥 3 年後仍維持緩解的比例
+    value: 46%
+    asOf: '2024'
+    src: euroski
+    basis: study
+    note: 歐洲 EURO-SKI 試驗，678 人中有 309 人停藥 36 個月後仍維持主要分子反應；只收深層分子反應已經穩定的病人
+care:
+  - when: 新診斷，慢性期
+    text: 確診後就開始吃酪胺酸激酶抑制劑，目前有五種可選：imatinib、dasatinib、nilotinib、bosutinib 和 asciminib。後四種比較快達到主要分子反應，但到目前為止，沒有一種證明能讓人比吃 imatinib 活得更久。選擇時會看疾病風險、年紀、其他疾病、副作用，以及想不想爭取停藥。
+    src: [pdq-hp, asco-edbk]
+  - when: 藥物失效或副作用受不了
+    text: 先檢查 BCR::ABL1 有沒有新的突變，再決定換哪一種抑制劑。用過兩種以上仍不行的人，可以用 asciminib 或 ponatinib。ponatinib 會增加心血管事件，有心臟病、高血壓或糖尿病的人要特別評估。
+    src: [pdq-hp, tfda]
+  - when: 帶有 T315I 突變
+    text: ponatinib 和 asciminib 在台灣都核准用於這種突變。都沒有效的人，如果身體狀況允許，會考慮異體造血幹細胞移植。
+    src: [tfda, pdq-hp]
+  - when: 加速期或急性期
+    text: 先用抑制劑把病情壓回來，身體狀況允許就評估異體移植。急性期的結果仍然不好：美國一家醫院回顧 1997 到 2016 年的 477 名病人，整體存活時間中位數只有 12 個月。
+    src: [pdq-hp]
+  - when: 反應很深、想停藥
+    text: 吃藥 3 到 5 年以上、BCR::ABL1 長期降到 0.0032% 以下的人，是最適合討論停藥的對象。停藥後約一半的人會再驗到上升，幾乎都能靠原本的藥再壓下來，所以要由醫師評估，停藥後也要持續抽血追蹤。
+    src: [pdq-hp]
+treatments:
+  - kind: targeted
+    title: Imatinib（第一代）
+    text: 2001 年在美國核准的第一個 BCR::ABL1 抑制劑。這類藥問世後，病人每年死亡的比例從 10% 至 20% 降到約 1%。專利已經過期，台灣有多家學名藥，現在仍是第一線的選項之一。
+    drugs: [imatinib]
+    src: [tfda, pdq-hp, mgmt2025, twreporter]
+  - kind: targeted
+    title: 第二代抑制劑
+    text: 包括 dasatinib、nilotinib 和 bosutinib，比 imatinib 更強，較快達到主要分子反應，但各自的副作用不同，例如 dasatinib 可能造成肋膜積水。三種在台灣都可用於第一線或換藥。
+    src: [pdq-hp, tfda]
+  - kind: targeted
+    title: Asciminib
+    text: 其他抑制劑擠進酵素的 ATP 位置，asciminib 則抓住另一個口袋（肉豆蔻醯位），從旁邊把酵素關掉。台灣核准用於新診斷、治療過以及帶有 T315I 突變的慢性期成人。美國的第一線用途目前仍是加速核准，要靠後續試驗確認。
+    src: [tfda, fda-asc, label-asc, embi2]
+  - kind: targeted
+    title: Ponatinib（第三代）
+    text: 連 T315I 突變也擋得住，用於至少兩種抑制劑失敗，或帶有 T315I 突變的人。它會增加動脈阻塞等心血管事件；台灣的核准內容寫明，不用於新診斷的慢性期病人。
+    src: [pdq-hp, tfda]
+  - kind: transplant
+    title: 異體造血幹細胞移植
+    text: 有機會完全清除癌細胞，但治療相關死亡率約 5% 至 10%。標靶藥出現後，只留給急性期、T315I 突變且 ponatinib 無效，或所有藥都受不了的人。
+    src: [pdq-hp]
+  - kind: drug
+    title: Hydroxyurea 與干擾素
+    text: Hydroxyurea 主要用來把過高的白血球快速降下來，不是現在的主要治療。標靶藥在懷孕初期不能用，這時會考慮干擾素。
+    src: [pdq-hp, preg]
+taiwan:
+  - text: 第一線有四種藥給付：imatinib、dasatinib、nilotinib，以及 2026 年 2 月起的 bosutinib。後三種不能合併使用。
+    src: [nhi-ima, nhi-dasa, nhi-nilo, nhi-bosu]
+  - text: Asciminib 從 2025 年 9 月起給付，限慢性期、用過兩種以上抑制劑仍受不了或無效的成人，帶有 T315I 或 V299L 突變的不給付。它在台灣雖已核准用於新診斷，第一線用途還沒有健保給付。
+    src: [nhi-asc, tfda]
+  - text: Ponatinib 給付給帶有 T315I 突變的人，以及加速期或急性期、用過兩種以上抑制劑失敗的人。2027 年 1 月 1 日起，兩種以上抑制劑失敗的條件不再限加速期或急性期。
+    src: [nhi-pona]
+research:
+  - title: Asciminib 能不能取代現有的第一線藥
+    stage: phase3
+    text: ASC4FIRST 試驗把 405 名新診斷的人隨機分組，對照組由醫師選 imatinib 或第二代藥。追蹤中位數 2.2 年，第 96 週達到主要分子反應的比例是 74.1% 對 52.0%；和第二代藥相比是 72.0% 對 56.9%，試驗沒有設計成正式比較這一項。因副作用停藥的也較少。還不知道能不能讓人活得更久或更常成功停藥。台灣有參與這項試驗。
+    src: [asc96, pdq-hp, ct-asc4]
+  - title: 下一代的 BCR::ABL1 抑制劑
+    stage: phase2
+    text: embibatinib（原名 TERN-701）和 asciminib 抓同一個口袋。CARDINAL 一、二期試驗治療 153 名用過藥的人（中位數 3 種），沒有對照組。一開始還沒達到主要分子反應的 66 人裡，55% 在 24 週內達到。27% 有第 3 級以上（較嚴重）的副作用，3% 因副作用停藥。已取得美國的突破性治療認定。
+    src: [embi, embi2]
+  - title: 抗藥時的新選擇：ELVN-001 與 olverembatinib
+    stage: phase3
+    text: 兩種藥都在做三期試驗，對象是慢性期、已經用過其他抑制劑的病人。ELVN-001 和醫師選的第二代藥比較，預計收 450 人。olverembatinib 在中國已核准，三期試驗和 bosutinib 比較，另外也收帶有 T315I 突變的人，預計共 333 人。主要結果預計 2027 到 2028 年才有，兩項試驗登錄的地點都沒有台灣。
+    src: [ct-elvn, ct-olver, olver-jama]
+  - title: 讓更多人安全停藥
+    stage: phase2
+    text: 停藥後約一半的人會復發，研究者想提高成功率。做法之一是在原本的藥之外加上 asciminib，把癌細胞壓得更低再停藥。美國一項二期試驗收的是停藥失敗過一次的人，還在進行。加拿大的三期試驗想讓第一次停藥就更容易成功，卻只收到 8 人，因為收不到足夠的人而提早結束。
+    src: [euroski, ct-tfr1, ct-tfr3]
+genes:
+  - symbol: BCR
+    text: 位在第 22 號染色體，斷裂點就在這裡，和 ABL1 接成融合基因。
+    src: [pdq-hp]
+  - symbol: ABL1
+    text: 位在第 9 號染色體，本來負責調控細胞生長。融合後一直開著，是所有標靶藥的靶點。
+    src: [mp-cml, pdq-hp]
+  - symbol: ASXL1
+    text: 診斷時就帶有變化的人反應較差。315 人的研究中，兩年內出現抗藥突變的比例是 35%，沒有變化的人是 1%。
+    src: [asxl1]
+registry: 白血病
+trials:
+  cond: Chronic Myeloid Leukemia
+companies: [novartis, bristol-myers-squibb, pfizer, merck-msd]
+related: [myeloproliferative-neoplasm, acute-myeloid-leukemia, acute-lymphoblastic-leukemia, chronic-lymphocytic-leukemia]
+glossary: [kinase-inhibitor, targeted-therapy, generic-drug, accelerated-approval, breakthrough-therapy, control-group, mutation, nhi-taiwan]
+sources:
+  - key: pdq-hp
+    title: Chronic Myeloid Leukemia Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/leukemia/hp/cml-treatment-pdq
+    type: government
+    published: '2025-03-13'
+    accessed: '2026-12-25'
+  - key: pdq-patient
+    title: Chronic Myeloid Leukemia Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/leukemia/patient/cml-treatment-pdq
+    type: government
+    published: '2025-04-09'
+    accessed: '2026-12-25'
+  - key: mp-cml
+    title: Chronic myeloid leukemia
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/condition/chronic-myeloid-leukemia/
+    type: government
+    accessed: '2026-12-25'
+  - key: seer
+    title: "Cancer Stat Facts: Leukemia — Chronic Myeloid Leukemia (CML)"
+    publisher: 美國 NCI SEER
+    url: https://seer.cancer.gov/statfacts/html/cmyl.html
+    type: government
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料（資料集 6399）
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: twreporter
+    title: 最有戲的一顆藥──《我不是藥神》之神藥密碼「922」
+    publisher: 報導者
+    url: https://www.twreporter.org/a/opinion-dying-to-survive-drug-glivec
+    type: news
+    lang: zh-TW
+    published: '2018-11-14'
+    accessed: '2026-12-25'
+  - key: euroski
+    title: "European Stop Tyrosine Kinase Inhibitor Trial (EURO-SKI) in Chronic Myeloid Leukemia: Final Analysis and Novel Prognostic Factors for Treatment-Free Remission"
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/38471049/
+    type: paper
+    published: '2024-06-01'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: asco-edbk
+    title: Which Is the Best Tyrosine Kinase Inhibitor for Newly Diagnosed Chronic Myelogenous Leukemia?
+    publisher: ASCO Educational Book
+    url: https://pubmed.ncbi.nlm.nih.gov/40273384/
+    type: paper
+    published: '2025-06'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: mgmt2025
+    title: Management of chronic myeloid leukemia in 2025
+    publisher: Cancer
+    url: https://pubmed.ncbi.nlm.nih.gov/40616814/
+    type: paper
+    published: '2025-07-15'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: preg
+    title: How I manage chronic myeloid leukemia during pregnancy
+    publisher: Blood
+    url: https://pubmed.ncbi.nlm.nih.gov/40758938/
+    type: paper
+    published: '2026-01-22'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: fda-asc
+    title: FDA grants accelerated approval to asciminib for newly diagnosed chronic myeloid leukemia
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-asciminib-newly-diagnosed-chronic-myeloid-leukemia
+    type: regulator
+    published: '2024-10-29'
+    accessed: '2026-12-25'
+  - key: label-asc
+    title: openFDA：Scemblix 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22SCEMBLIX%22&limit=1
+    type: regulator
+    published: '2026-09-22'
+    accessed: '2026-12-25'
+  - key: asc96
+    title: Asciminib demonstrates superior efficacy and safety in newly diagnosed chronic myeloid leukemia in the ASC4FIRST trial
+    publisher: Blood
+    url: https://pubmed.ncbi.nlm.nih.gov/41397287/
+    type: paper
+    published: '2026-03-26'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: ct-asc4
+    title: "NCT04971226：A Study of Oral Asciminib Versus Other TKIs in Adult Patients With Newly Diagnosed Ph+ CML-CP"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT04971226
+    type: registry
+    accessed: '2026-12-25'
+  - key: embi
+    title: "Jabbour: Most Patients Respond, Stay on Therapy With Embibatinib in Pretreated CML"
+    publisher: AJMC
+    url: https://www.ajmc.com/view/jabbour-most-patients-respond-stay-on-therapy-with-embibatinib-in-pretreated-cml
+    type: news
+    published: '2026-12-15'
+    accessed: '2026-12-25'
+  - key: embi2
+    title: "CARDINAL: Embibatinib, a Novel Allosteric BCR::ABL1 Inhibitor in Previously Treated CML"
+    publisher: OncoDaily
+    url: https://oncodaily.com/hematology/embibatinib-cardinal-ash26-653461
+    type: news
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: ct-elvn
+    title: "NCT07905183：A Study of ELVN-001 Versus Investigator-Selected TKI, in CP-CML Previously Treated With One or More TKIs"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07905183
+    type: registry
+    accessed: '2026-12-25'
+  - key: ct-olver
+    title: "NCT06423911：Study of Olverembatinib (HQP1351) in Patients With CML-CP"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06423911
+    type: registry
+    accessed: '2026-12-25'
+  - key: olver-jama
+    title: "Olverembatinib After Failure of Tyrosine Kinase Inhibitors, Including Ponatinib or Asciminib: A Phase 1b Randomized Clinical Trial"
+    publisher: JAMA Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/39570620/
+    type: paper
+    published: '2025-01-01'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: ct-tfr1
+    title: "NCT04838041：Treatment Free Remission After Asciminib Based Therapy in Chronic Phase CML（HJKC3-0003）"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT04838041
+    type: registry
+    accessed: '2026-12-25'
+  - key: ct-tfr3
+    title: "NCT05413915：Asciminib Used in Consolidation With Imatinib vs. Imatinib to Achieve TFR in CP-CML"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05413915
+    type: registry
+    accessed: '2026-12-25'
+  - key: asxl1
+    title: "Impact of ASXL1 at diagnosis in patients with CML receiving frontline potent TKIs: high risk of kinase domain mutations"
+    publisher: Blood
+    url: https://pubmed.ncbi.nlm.nih.gov/40896831/
+    type: paper
+    published: '2025-12-04'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: nhi-ima
+    title: 藥品給付規定 9.22 Imatinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.22
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-dasa
+    title: 藥品給付規定 9.30 Dasatinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.30
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-nilo
+    title: 藥品給付規定 9.32 Nilotinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.32
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-bosu
+    title: 藥品給付規定 9.132 Bosutinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.132
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-asc
+    title: 藥品給付規定 9.122 Asciminib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.122
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-pona
+    title: 藥品給付規定 9.67 Ponatinib（健保署 2026-11-23 版，及 2027-01-01 生效的修訂條文）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.67
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文與公告
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-7
+  checkedBy: cancer-checker-7
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源；改用新達到主要分子反應的比例描述 CARDINAL，補上 V299L 的健保排除條件，修正 ponatinib 與三期試驗對象的說法

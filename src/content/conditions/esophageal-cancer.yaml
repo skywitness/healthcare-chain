@@ -1,0 +1,403 @@
+kind: cancer
+nameZh: 食道癌
+nameEn: Esophageal cancer
+aliases: [食道鱗狀細胞癌, 食道腺癌, oesophageal cancer, ESCC]
+group: digestive
+depth: full
+codes:
+  icd10: [C15]
+spot: m-torso-esophagus
+picture: esophagus-stomach
+oneLiner: 食道內壁長出的癌，台灣病人九成以上是男性，和菸、酒、檳榔關係密切
+summary: 食道是把食物從喉嚨送到胃的管子，食道癌從它的內壁長出來。主要有兩型：鱗狀細胞癌和菸、酒、檳榔有關，腺癌和長期胃食道逆流有關，兩型的治療方式不同。很早期可以用內視鏡切除；還能開刀的，手術前通常先做化療或化療加放射治療；晚期第一次用藥，多半是化療加免疫治療。它早期少有症狀，等到吞嚥困難時，常已經侵犯較深。
+mechanism:
+  text: 食道內壁鋪著一層扁平的鱗狀細胞。菸和酒長期刺激這層細胞，可能讓它變成鱗狀細胞癌。另一條路是胃酸反覆流上來，刺激食道下段，細胞逐漸換成不正常的樣子（巴瑞特氏食道），之後可能變成腺癌。癌從內壁往外長，食道的淋巴管又很密，開始有症狀時，癌往往已經長進肌肉層或更深，也可能轉移到淋巴結。
+  src: [nci-what, nci-causes, pdq]
+types:
+  - name: 鱗狀細胞癌
+    nameEn: Squamous cell carcinoma
+    text: 全球最多的一型。2018 年全球估計有 57.2 萬名新病人，其中 48.2 萬人是這一型，東亞的發生率最高。多長在食道上段和中段，對放射治療加化療的反應較好。
+    src: [gut2020, nci-what, pdq]
+  - name: 腺癌
+    nameEn: Adenocarcinoma
+    text: 從腺體細胞長出來，多在食道下段、靠近胃的位置。北歐發生率最高，在美國和西歐已經比鱗狀細胞癌多。基因特徵很像一部分的胃癌。
+    src: [gut2020, nci-what, pdq, tcga]
+  - name: 胃食道接合處癌
+    nameEn: Gastroesophageal junction cancer
+    text: 長在食道和胃的交界。依位置和範圍，可能歸為食道癌或胃癌，治療要由多個專科一起決定。
+    src: [pdq]
+  - name: HER2 陽性腺癌
+    nameEn: HER2-positive adenocarcinoma
+    text: 部分腺癌的 HER2 蛋白過多，晚期時可以使用抗 HER2 藥物，做法和 HER2 陽性胃癌相同。
+    src: [tcga, fda-zani]
+causes:
+  - text: 菸、酒、檳榔是主要的危險因子。台灣社區世代研究發現，喝酒、吸菸、嚼檳榔的人，得食道癌的機率分別是沒有這些習慣者的 3.80 倍、2.29 倍和 2.62 倍。2022 年的新病人中，75.6% 有吸菸行為，46.8% 有嚼檳榔行為。
+    src: [mohw]
+  - text: 有些人天生分解酒精的能力較差。台灣一項研究比較 406 名鱗狀細胞癌病人和 656 名沒有得病的人，發現 ALDH2 酵素功能不足的人喝酒，風險明顯升高，喝得愈多愈高。
+    src: [aldh2]
+  - text: 國健署提醒少吃過燙的食物（超過攝氏 65 度），以及香腸、臘肉等含亞硝酸鹽的食物。
+    src: [mohw]
+  - text: 長期而嚴重的胃食道逆流，和食道腺癌關係密切，肥胖可能讓風險更高。有巴瑞特氏食道的人，風險也比一般人高。
+    src: [nci-causes, pdq]
+signs:
+  - text: 早期大多沒有明顯症狀。常見的表現是吞嚥困難、吞東西會痛或有異物感，以及體重減輕。
+    src: [mohw, nci-symptoms]
+  - text: 也可能出現食物逆流、火燒心、聲音沙啞、胸骨後方疼痛、上腹痛或久咳。這些表現也常來自其他疾病，需要檢查才能分辨。
+    src: [mohw, nci-symptoms]
+detection:
+  - text: 台灣的公費癌症篩檢沒有食道癌這一項。國健署的說明是，目前還沒有經實證有效的篩檢工具。
+    src: [mohw, hpa-screen]
+  - text: 確診要靠內視鏡。醫師用細長的鏡子伸進食道，看到可疑的地方就夾下一小塊組織，在顯微鏡下檢查。
+    src: [nci-diagnosis]
+  - text: 確診後用內視鏡超音波、胸腹部電腦斷層和正子掃描判斷期別。內視鏡超音波判斷腫瘤深度的準確率約 85% 到 90%，正子掃描較容易發現遠處的轉移。
+    src: [pdq]
+  - text: 已知有巴瑞特氏食道的人，會定期做內視鏡追蹤，希望在早期就發現腺癌。
+    src: [pdq]
+numbers:
+  - label: 台灣一年新診斷人數
+    value: 3,000 人
+    asOf: "2023"
+    src: registry
+    basis: official
+    note: 男性 2,749 人，女性 251 人，男性占 91.6%
+  - label: 台灣年齡標準化發生率
+    value: 每 10 萬人 7.18 人
+    asOf: "2023"
+    src: registry
+    basis: official
+    note: 男性每 10 萬人 13.83 人，女性 1.08 人
+  - label: 台灣診斷年齡中位數
+    value: 61 歲
+    asOf: "2023"
+    src: registry
+    basis: official
+  - label: 美國 5 年相對存活率
+    value: 局限在食道 48.6%，擴散到附近淋巴結 29.1%，遠端轉移 5.3%
+    asOf: "2022"
+    src: seer
+    basis: official
+    note: 美國 SEER 資料，2016–2022 年診斷的病人，全部期別合計 22.2%。美國以腺癌較多，和台灣不同
+care:
+  - when: 很早期，只在表層
+    text: 可以用內視鏡切除病灶，或開刀切除食道，治好的機會高。
+    src: [pdq]
+  - when: 局部晚期、能開刀的鱗狀細胞癌
+    text: 常見做法是先做化療加放射治療，再開刀。CROSS 試驗有 366 人，整體存活時間中位數（一半的人活得比這更久）從只開刀的 24 個月，延長到 48.6 個月；其中鱗狀細胞癌是 81.6 個月對 21.1 個月。日本則常用先化療、再開刀的做法。
+    src: [pdq, dcf]
+  - when: 局部晚期、能開刀的腺癌
+    text: 可以在手術前後各做一段 FLOT 化療（四種藥合用），也可以先做化療加放射治療再開刀。438 人的 ESOPEC 試驗比較這兩種做法，FLOT 的 3 年存活率是 57.4%，先做化放療的是 50.7%。FLOT 較辛苦，第 3 級以上不良事件是 58.0%，另一組是 50.0%。
+    src: [esopec]
+  - when: 不適合或不想開刀
+    text: 可以用化療加放射治療當作主要治療，叫做根治性化學放射治療。對鱗狀細胞癌來說，它的結果可能和先化放療再開刀相當。
+    src: [pdq]
+  - when: 手術後仍有殘留癌細胞
+    text: 先做過化放療、切下的組織還看得到癌細胞的人，可以用 nivolumab 降低復發。794 人的 CheckMate 577 試驗中，沒有復發的時間中位數是 22.4 個月，安慰劑是 11.0 個月；但最後分析的整體存活時間（51.7 對 35.3 個月）沒有達到統計顯著，也沒有發現新的安全問題。
+    src: [pdq, cm577]
+  - when: 晚期、轉移或復發
+    text: 第一次用藥以化療加免疫檢查點抑制劑為主。970 人的 CheckMate 648 試驗中，PD-L1 陽性的鱗狀細胞癌病人用 nivolumab 加化療，整體存活時間中位數是 15.4 個月，只用化療是 9.1 個月；PD-L1 陰性的人看不出差別。全部病人的第 3 級以上不良事件是 47% 對 36%。之後惡化、還沒用過免疫治療的人，接著可用免疫藥。腺癌還要檢查 HER2。
+    src: [pdq, fda-zani]
+treatments:
+  - kind: surgery
+    title: 內視鏡切除
+    text: 不用開胸，從口腔伸入內視鏡，把很表淺的癌或癌前病變切下來。
+    src: [nci-treatment, pdq]
+  - kind: surgery
+    title: 食道切除手術
+    text: 切除有腫瘤的食道和附近淋巴結，再把胃往上拉，和剩下的食道接起來，讓病人能吞嚥。有時改用一段腸子來接。局部晚期的人，常先用化療或放射治療縮小腫瘤再開刀。
+    src: [nci-treatment, pdq]
+  - kind: radiation
+    title: 化療加放射治療
+    text: 兩種治療同時進行，彼此加強效果。可以放在手術前，也可以取代手術。CROSS 試驗中，92% 的人能把腫瘤切乾淨，只開刀的是 69%；常見副作用是白血球減少、食慾差和疲倦。
+    src: [pdq]
+  - kind: chemo
+    title: 化學治療
+    text: 用在手術前後或轉移之後。鱗狀細胞癌常用含鉑藥物加 5-FU 類或紫杉醇類；腺癌常用 FLOT，也就是 5-FU、leucovorin、oxaliplatin 和 docetaxel 四種藥合用。
+    src: [pdq, esopec]
+  - kind: immuno
+    title: 免疫檢查點抑制劑
+    text: 解除癌細胞對免疫細胞的壓制。單獨使用時，嚴重副作用比化療少：419 人的 ATTRACTION-3 試驗比較第二線治療，nivolumab 的整體存活時間中位數是 10.9 個月，化療是 8.4 個月，第 3、4 級副作用是 18% 對 63%。少數人會出現嚴重的免疫性肺炎。
+    drugs: [nivolumab, pembrolizumab]
+    src: [pdq]
+  - kind: targeted
+    title: 抗 HER2 藥物
+    text: 只用於 HER2 陽性的腺癌，和化療併用。過去的標準藥是 trastuzumab。美國 FDA 在 2026 年 8 月核准 zanidatamab，用於胃、胃食道接合處和食道腺癌的第一線治療。台灣還沒有核准 zanidatamab，trastuzumab 的許可證也只寫胃腺癌和胃食道接合處腺癌，沒有寫食道腺癌。
+    drugs: [trastuzumab]
+    src: [fda-zani, tfda]
+  - kind: supportive
+    title: 維持吞嚥與營養
+    text: 腫瘤堵住食道時，可以放金屬支架撐開，或用放射治療、雷射讓通道變大。目的是讓病人能吞東西，不是治癒癌症。
+    src: [pdq, nci-treatment]
+taiwan:
+  - text: 健保有條件給付鱗狀細胞癌的免疫治療，PD-L1 都要達到規定的分數。第一線是 nivolumab 加化療，2026 年 2 月起給付，用於無法以化放療或手術治癒的人。化療後惡化的第二線，可用 nivolumab；2026 年 10 月起增加 tislelizumab。
+    src: [nhi-ici]
+  - text: 有些用途食藥署已核准，但健保署 2026-11-23 版規定沒有列入：手術後的 nivolumab 輔助治療、nivolumab 加 ipilimumab、第一線的 pembrolizumab 或 tislelizumab 加化療，以及用於食道腺癌的 nivolumab。
+    src: [tfda, nhi-ici]
+research:
+  - title: 同時對準 EGFR 和 HER3 的抗體藥物複合體
+    stage: new
+    text: 免疫治療加化療失敗後，過去沒有好的選擇。中國的 PANKU-Esophagus01 三期試驗有 497 名鱗狀細胞癌病人，用 izalontamab brengitecan 的人整體存活時間中位數是 9.79 個月，化療是 7.20 個月。第 3 級以上副作用較多，是 85.1% 對 59.3%，多為血球減少。中國在 2026 年 7 月核准，台灣未核准。
+    src: [panku, iza-cn, tfda]
+  - title: 腫瘤消失的人，能不能先不開刀
+    stage: phase3
+    text: 部分病人做完化放療後，檢查已找不到腫瘤。荷蘭的 SANO 試驗讓其中 198 人改為密切追蹤，復發才開刀；5 年存活率是 50%，直接開刀的 111 人是 54%，差別不顯著。追蹤組有 43% 的人免去了切除食道的手術，但遠處轉移較多，是 46% 對 29%。另一項預計 1,020 人的三期試驗正在進行，台灣也有一家醫院參加。
+    src: [sano, needs]
+  - title: 手術前就加上免疫治療
+    stage: phase3
+    text: 中國的 ESCORT-NEO 試驗有 391 名能開刀的鱗狀細胞癌病人。術前化療加 camrelizumab 後，切下的組織完全看不到癌細胞的比例，依化療組合是 28.0% 和 15.4%，只用化療是 4.7%；嚴重副作用三組相近，在 28.8% 到 34.1% 之間。這是短期指標，能不能減少復發，發表時資料還不成熟。
+    src: [escort]
+  - title: TIGIT 抗體沒有成功
+    stage: phase3
+    text: 研究者曾希望再放開 TIGIT 這道免疫煞車。SKYSCRAPER-07 三期試驗有 760 名做完化放療、無法開刀的鱗狀細胞癌病人，tiragolumab 加 atezolizumab 沒有比安慰劑好，試驗沒有達到主要目標。單獨使用 atezolizumab 的一組反而活得較久，但依試驗設計，這個結果只能當作線索。
+    src: [sky07]
+  - title: 對準 B7-H3 的抗體藥物複合體
+    stage: phase3
+    text: B7-H3 常出現在食道鱗狀細胞癌的表面。Ifinatamab deruxtecan 用抗體把化療藥送到這些細胞。三期試驗 IDeate-Esophageal01 預計收 510 名治療過的病人，和化療比較整體存活時間，台灣有 5 個試驗點，主要結果預計 2028 年。
+    src: [ideate, adc-review]
+genes:
+  - symbol: ALDH2
+    text: 做出分解酒精代謝物的酵素。帶有功能不足基因型的人喝酒，鱗狀細胞癌的風險較高。
+    src: [aldh2]
+  - symbol: ADH1B
+    text: 做出分解酒精的另一種酵素，基因型會影響喝酒帶來的食道癌風險。
+    src: [aldh2]
+  - symbol: CCND1
+    text: 在鱗狀細胞癌常被放大，也就是同一個基因多出許多份。
+    src: [tcga]
+  - symbol: SOX2
+    text: 在鱗狀細胞癌常被放大，是和腺癌不同的特徵。
+    src: [tcga]
+  - symbol: ERBB2
+    text: 做出 HER2 蛋白，在腺癌較常被放大，是抗 HER2 藥物的靶點。
+    src: [tcga, fda-zani]
+  - symbol: VEGFA
+    text: 血管內皮生長因子的基因，在腺癌較常被放大。
+    src: [tcga]
+registry: 食道
+trials:
+  cond: esophageal cancer
+companies: [bristol-myers-squibb, beone, daiichi-sankyo]
+related: [gastric-cancer, laryngeal-cancer, oral-cancer, oropharyngeal-cancer]
+glossary: [checkpoint-inhibitor, chemotherapy, adc, biomarker, overall-survival, control-group]
+sources:
+  - key: pdq
+    title: Esophageal Cancer Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/esophageal/hp/esophageal-treatment-pdq
+    type: government
+    lang: en
+    published: "2025-03-21"
+    accessed: "2026-12-25"
+  - key: nci-what
+    title: What Is Esophageal Cancer?
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/esophageal/what-is-esophageal-cancer
+    type: government
+    lang: en
+    published: "2025-05-12"
+    accessed: "2026-12-25"
+  - key: nci-causes
+    title: Esophageal Cancer Causes, Risk Factors, and Prevention
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/esophageal/causes-risks-prevention
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nci-symptoms
+    title: Esophageal Cancer Symptoms
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/esophageal/symptoms
+    type: government
+    lang: en
+    published: "2025-05-12"
+    accessed: "2026-12-25"
+  - key: nci-diagnosis
+    title: Esophageal Cancer Diagnosis & Prognosis
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/esophageal/diagnosis-prognosis
+    type: government
+    lang: en
+    published: "2025-05-12"
+    accessed: "2026-12-25"
+  - key: nci-treatment
+    title: Esophageal Cancer Treatment
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/esophageal/treatment
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mohw
+    title: 國民健康署食道癌新聞稿（111 年癌症登記資料）
+    publisher: 衛生福利部（國民健康署）
+    url: https://www.mohw.gov.tw/cp-16-82374-1.html
+    type: government
+    lang: zh-TW
+    published: "2025-05-02"
+    accessed: "2026-12-25"
+  - key: hpa-screen
+    title: 癌症篩檢介紹（乳癌、子宮頸癌、大腸癌、口腔癌、肺癌）
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/List.aspx?nodeid=211
+    type: government
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: seer
+    title: "Cancer Stat Facts: Esophageal Cancer"
+    publisher: 美國國家癌症研究所 SEER 計畫
+    url: https://seer.cancer.gov/statfacts/html/esoph.html
+    type: registry
+    lang: en
+    published: "2026"
+    accessed: "2026-12-25"
+  - key: gut2020
+    title: Global burden of oesophageal and gastric cancer by histology and subsite in 2018
+    publisher: Gut（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/32606208/
+    type: paper
+    lang: en
+    published: "2020-09"
+    accessed: "2026-12-25"
+  - key: tcga
+    title: Integrated genomic characterization of oesophageal carcinoma
+    publisher: Nature（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/28052061/
+    type: paper
+    lang: en
+    published: "2017-01-12"
+    accessed: "2026-12-25"
+  - key: aldh2
+    title: Carcinogenetic impact of ADH1B and ALDH2 genes on squamous cell carcinoma risk of the esophagus
+    publisher: International Journal of Cancer（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/18033686/
+    type: paper
+    lang: en
+    published: "2008-03-15"
+    accessed: "2026-12-25"
+  - key: dcf
+    title: Response to chemotherapy could predict the prognosis of esophageal squamous cell carcinoma treated with neoadjuvant DCF followed by surgery
+    publisher: Esophagus（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/38987434/
+    type: paper
+    lang: en
+    published: "2024-10"
+    accessed: "2026-12-25"
+    note: 摘要的背景段落說明日本的標準做法與 JCOG9907、JCOG1109 試驗
+  - key: esopec
+    title: Perioperative Chemotherapy or Preoperative Chemoradiotherapy in Esophageal Cancer（ESOPEC）
+    publisher: New England Journal of Medicine（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/39842010/
+    type: paper
+    lang: en
+    published: "2025-01-23"
+    accessed: "2026-12-25"
+  - key: cm577
+    title: "Adjuvant nivolumab in resected esophageal or gastroesophageal junction cancer: First results of overall survival from CheckMate 577"
+    publisher: Journal of Clinical Oncology（Duke 大學論文資料庫收錄摘要）
+    url: https://scholars.duke.edu/publication/1707013
+    type: paper
+    lang: en
+    published: "2025-06"
+    accessed: "2026-12-25"
+  - key: fda-zani
+    title: FDA approves zanidatamab-hrii and tislelizumab-jsgr for HER2-positive gastric, gastroesophageal junction, or esophageal adenocarcinoma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-zanidatamab-hrii-and-tislelizumab-jsgr-her2-positive-gastric-gastroesophageal-junction
+    type: regulator
+    lang: en
+    published: "2026-08-25"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: nhi-ici
+    title: 藥品給付規定 9.69 免疫檢查點抑制劑（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.69
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: 只引用網頁逐字轉載的健保署條文
+  - key: panku
+    title: "Izalontamab Brengitecan in Recurrent or Metastatic Esophageal Squamous Cell Carcinoma: The PANKU-Esophagus01 Randomized Clinical Trial"
+    publisher: JAMA（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/43018949/
+    type: paper
+    lang: en
+    published: "2026-11-12"
+    accessed: "2026-12-25"
+  - key: iza-cn
+    title: China's NMPA Approves Iza-Bren for Pretreated Recurrent/Metastatic ESCC
+    publisher: OncLive
+    url: https://www.onclive.com/view/china-s-nmpa-approves-iza-bren-for-pretreated-recurrent-metastatic-escc
+    type: news
+    lang: en
+    published: "2026-07-17"
+    accessed: "2026-12-25"
+  - key: sano
+    title: "Active surveillance versus standard surgery after neoadjuvant chemoradiotherapy for oesophageal cancer: long-term results (SANO)"
+    publisher: Annals of Oncology（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/42918421/
+    type: paper
+    lang: en
+    published: "2026-10-23"
+    accessed: "2026-12-25"
+  - key: needs
+    title: Chemoradiotherapy Followed by Planned Surgery or by Surveillance and Surgery Only When Needed for Oesophageal Cancer（NCT04460352）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT04460352
+    type: registry
+    lang: en
+    published: "2025-03-06"
+    accessed: "2026-12-25"
+  - key: escort
+    title: "Neoadjuvant chemotherapy with or without camrelizumab in resectable esophageal squamous cell carcinoma (ESCORT-NEO/NCCES01)"
+    publisher: Nature Medicine（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/38956195/
+    type: paper
+    lang: en
+    published: "2024-09"
+    accessed: "2026-12-25"
+  - key: sky07
+    title: Atezolizumab with or without tiragolumab in unresectable esophageal squamous-cell carcinoma following definitive concurrent chemoradiotherapy (SKYSCRAPER-07)
+    publisher: Annals of Oncology（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/42628839/
+    type: paper
+    lang: en
+    published: "2026-11"
+    accessed: "2026-12-25"
+  - key: ideate
+    title: A Study of Ifinatamab Deruxtecan in Subjects With Pretreated Advanced or Metastatic ESCC（IDeate-Esophageal01，NCT06644781）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06644781
+    type: registry
+    lang: en
+    published: "2026-10-26"
+    accessed: "2026-12-25"
+  - key: adc-review
+    title: Antibody-Drug Conjugates in the Treatment of Esophageal Cancer
+    publisher: Current Treatment Options in Oncology（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/42700288/
+    type: paper
+    lang: en
+    published: "2026-09-05"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: cancer-writer-4
+  checkedBy: cancer-checker-4
+  checkedOn: "2026-12-25"
+  notes: 改寫腺癌的手術前後治療，避免說成單一標準；補 trastuzumab 在台灣的許可範圍、tislelizumab 第一線未給付、公費篩檢的官方來源；SANO 與 ESCORT-NEO 補充說明

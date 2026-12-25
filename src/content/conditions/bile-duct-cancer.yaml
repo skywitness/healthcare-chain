@@ -1,0 +1,616 @@
+kind: cancer
+nameZh: 膽管癌
+nameEn: Cholangiocarcinoma
+aliases:
+  - 膽道癌
+  - 肝內膽管癌
+  - 肝外膽管癌
+  - 肝門部膽管癌
+  - 克拉斯金氏腫瘤
+  - CCA
+group: digestive
+depth: full
+codes:
+  icd10:
+    - C22.1
+    - C24.0
+  orpha: []
+spot: m-torso-gallbladder
+picture: biliary-pancreas
+oneLiner: 長在輸送膽汁的管子裡的癌，早期難發現，有些人出現黃疸才查出來
+summary: 膽管癌長在把膽汁從肝臟送到小腸的管子裡，依位置分成肝內、肝門部和遠端三種。它早期少有症狀，又緊貼大血管，診斷時多半已經不能切除。能完全切除是唯一的治癒機會。不能切除時，目前的第一線是化療加免疫治療；之後依腫瘤基因選藥，尤其是 FGFR2 融合、IDH1 突變和 HER2 陽性。2026 年，一種新的合併療法在中國的三期試驗中勝過現行標準，但還沒在美國或台灣核准。
+mechanism:
+  text: 膽管長期發炎、膽汁不流通時，管壁的細胞反覆受損和修補，容易累積變異而變成癌。腫瘤把管子堵住，膽汁排不出去，就會出現黃疸、皮膚癢和發燒。有些膽管癌帶有特定的基因異常，例如負責接收生長訊號的 FGFR2 基因，和別的基因接在一起（稱為融合），因此成為標靶藥的目標。
+  src:
+    - nci-bile-rf
+    - cca-genetics
+    - who-fluke
+    - pdq-bile
+    - gene-fgfr2
+types:
+  - name: 肝內膽管癌
+    nameEn: Intrahepatic cholangiocarcinoma
+    text: 長在肝臟裡的膽管。美國 NCI 的資料中只占膽管癌約一成。台灣的比例高得多，2023 年有 1,279 人，比膽囊癌加上肝外膽管癌的 1,228 人還多。FGFR2 融合和 IDH1 突變主要見於這一型。
+    src:
+      - nci-bile
+      - pdq-bile
+      - claridhy
+      - hpa-report
+  - name: 肝門部膽管癌
+    nameEn: Perihilar cholangiocarcinoma (Klatskin tumor)
+    text: 長在左右肝管離開肝臟、會合的地方，NCI 的資料中約占一半。很容易造成黃疸，手術常要連同部分肝臟一起切除。
+    src:
+      - pdq-bile
+  - name: 遠端膽管癌
+    nameEn: Distal cholangiocarcinoma
+    text: 長在靠近胰臟與小腸的總膽管，NCI 的資料中約占 40%。手術範圍較大，常要連胰臟頭部和十二指腸一起切除（惠普爾手術）。
+    src:
+      - pdq-bile
+      - nci-bile
+  - name: FGFR2 融合
+    nameEn: FGFR2 fusion or rearrangement
+    text: 約占肝內膽管癌的 15%，有專屬的口服標靶藥。
+    src:
+      - pdq-bile
+  - name: IDH1 突變
+    nameEn: IDH1-mutant
+    text: 在肝內膽管癌最多約占 20%，可以用 IDH1 抑制劑 ivosidenib。
+    src:
+      - claridhy
+  - name: HER2 陽性
+    nameEn: HER2-positive
+    text: 細胞表面的 HER2 特別多，可用針對 HER2 的雙特異性抗體或抗體藥物複合體，目前多用在化療之後。
+    src:
+      - pdq-bile
+      - fda-zanidatamab
+causes:
+  - text: 膽管囊腫、膽管結石、肝硬化、慢性 B 型與 C 型肝炎，是一項整合 25 個研究的分析中最強的風險因子，肝內和肝外膽管癌都是如此。
+    src:
+      - cca-risk
+  - text: 原發性硬化性膽管炎（膽管慢性發炎、逐漸變窄的疾病）的病人，一生中得膽管癌的機會約 10–20%。長年的潰瘍性結腸炎也有關聯。
+    src:
+      - psc
+      - pdq-bile
+  - text: 肝吸蟲會寄生在膽管裡引起長年發炎。人是因為生吃或吃沒煮熟的淡水魚而感染，中華肝吸蟲和泰國肝吸蟲都被列為致癌物，主要流行於亞洲。
+    src:
+      - who-fluke
+  - text: 多數病人找不到明確原因，已知的風險因子只能解釋少數個案。
+    src:
+      - cca-risk
+signs:
+  - text: 肝門部和遠端的腫瘤常堵住膽管，表現有皮膚與眼白變黃、皮膚癢、茶色尿、糞便顏色變淺、腹痛、發燒和體重下降。
+    src:
+      - nci-bile
+      - pdq-bile
+  - text: 肝內膽管癌較少造成黃疸，症狀不明顯，有時看起來像其他癌症轉移到肝臟，不容易分辨。
+    src:
+      - pdq-bile
+detection:
+  - text: 目前沒有例行的篩檢。這種癌通常擴散之後才被發現，很少能完全切除。
+    src:
+      - nci-bile
+      - nci-bile-dx
+  - text: 檢查包括抽血看肝功能與腫瘤標記 CA 19-9、CEA，加上腹部超音波、電腦斷層與磁振造影。磁振膽胰管造影（MRCP）能把整個膽管系統畫出來。
+    src:
+      - nci-bile-dx
+  - text: 用內視鏡從十二指腸進入膽管（ERCP），或從皮膚穿刺進入，可以取得細胞化驗，也能同時放支架引流膽汁。
+    src:
+      - nci-bile-dx
+  - text: 不能切除時，要檢驗腫瘤的基因特徵。2026 年一項研究分析 1,254 位膽道癌病人，32% 帶有證據較充分、有對應藥物的變異，肝內膽管癌為 40%。
+    src:
+      - msk-btc
+      - pdq-bile
+numbers:
+  - label: 台灣肝內膽管癌新診斷人數
+    value: 1,279 人
+    asOf: '2023'
+    src: hpa-report
+    note: 肝與肝內膽管癌個案中，組織型態為膽管癌的人數。
+    basis: official
+  - label: 台灣膽囊與肝外膽管癌新診斷人數
+    value: 1,228 人
+    asOf: '2023'
+    src: hpa-report
+    note: 國民健康署把膽囊癌和肝外膽管癌合併統計，不含肝內膽管。同年死亡 655 人。
+    basis: official
+  - label: 肝內膽管癌診斷時已是第 IV 期
+    value: 約 44%
+    asOf: '2023'
+    src: hpa-report
+    note: 台灣申報詳細資料的 1,175 位肝內膽管癌病人中有 520 人。
+    basis: official
+  - label: 美國五年相對存活率（肝內）
+    value: 局部 37%、擴散到附近 13%、遠端 4%
+    asOf: '2021'
+    src: acs-bile
+    note: SEER 資料，2015–2021 年診斷。
+    basis: official
+  - label: 美國五年相對存活率（肝外）
+    value: 整體 13%
+    asOf: '2021'
+    src: acs-bile
+    note: SEER 資料，2015–2021 年診斷。局部 19%、擴散到附近 20%、遠端 2%。
+    basis: official
+care:
+  - when: 可以切除
+    text: 以手術完全切乾淨為目標，這是唯一可能治癒的方法。肝內型切除部分肝臟；肝門部型要切膽管加部分肝臟；遠端型多做惠普爾手術。黃疸嚴重時，可能先放支架或引流再開刀。
+    src:
+      - pdq-bile
+  - when: 手術之後
+    text: 復發很常見。美國 NCI 的整理以口服 capecitabine 作為輔助化療的標準，不過在英國 447 人的試驗中，它延長存活的效果沒有達到統計顯著。2026 年發表的 ACTICCA-1 試驗確認，改用較強的 cisplatin 加 gemcitabine 沒有顯著比較好。日本的試驗則支持口服 S-1：440 人中，三年存活率為 77.1%，只觀察的為 67.6%；較嚴重的副作用以白血球低下和膽道感染較常見。
+    src:
+      - pdq-bile
+      - acticca-1
+      - ascot
+  - when: 不能切除或已轉移（第一線）
+    text: 標準做法是 gemcitabine 加 cisplatin 化療，再加上免疫藥 durvalumab 或 pembrolizumab。加入免疫藥之後，存活期中位數從大約 11 個月延長到近 13 個月，兩個三期試驗的結果相近。
+    src:
+      - pdq-bile
+      - fda-pembro-btc
+  - when: 第一線治療失效後
+    text: 先看腫瘤基因：FGFR2 融合、IDH1 突變、HER2 陽性、MSI-H（DNA 修復功能不足）或 NRG1 融合都有對應的藥，但有些只在美國核准。美國一家癌症中心 1,254 位病人的回顧顯示，標靶治療和化療相比，延後了惡化，整體存活期沒有延長。沒有這些變異的人，可以用 FOLFOX 化療。
+    src:
+      - pdq-bile
+      - msk-btc
+      - claridhy
+      - fda-zanidatamab
+      - fda-zenocutuzumab
+  - when: 膽管被堵住
+    text: 用內視鏡或從皮膚穿刺放支架、引流膽汁，緩解黃疸、搔癢和肝功能受影響帶來的不適。
+    src:
+      - pdq-bile
+      - nci-bile-dx
+treatments:
+  - kind: surgery
+    title: 手術切除
+    text: 範圍依位置而定，常要連部分肝臟或胰臟頭部一起切。美國 NCI 整理的文獻中，遠端膽管癌只有 25–30% 能完全切除，更靠近肝臟的更低；遠端型手術後五年存活率約 20–50%，各研究差距很大。
+    src:
+      - pdq-bile
+  - kind: chemo
+    title: 化學治療
+    text: gemcitabine 加 cisplatin 是不能切除時的基礎組合。ABC-02 試驗 410 人中，兩藥合用的存活期中位數為 11.7 個月，單用 gemcitabine 為 8.1 個月。第一線失效後可用 FOLFOX，常見白血球低下、疲倦和感染。
+    src:
+      - pdq-bile
+  - kind: immuno
+    title: 化療加免疫治療
+    text: TOPAZ-1 試驗 685 人中，加 durvalumab 的存活期中位數為 12.9 個月，加安慰劑為 11.3 個月；兩年存活率為 24.9% 與 10.4%。KEYNOTE-966 試驗 1,069 人中，加 pembrolizumab 為 12.7 個月，安慰劑 10.9 個月。嚴重副作用的比例沒有明顯增加。
+    drugs:
+      - pembrolizumab
+    src:
+      - pdq-bile
+  - kind: targeted
+    title: FGFR2 標靶藥
+    text: 口服的 pemigatinib 擋住 FGFR 訊號，台灣核准用於接受過全身治療、帶有 FGFR2 融合或重排的膽管癌。最常見的副作用是血磷過高。用久了腫瘤可能產生抗藥性。
+    src:
+      - tfda
+      - pdq-bile
+      - btc-review
+  - kind: targeted
+    title: IDH1 抑制劑
+    text: 口服的 ivosidenib。ClarIDHy 試驗 187 人中，腫瘤沒惡化的時間中位數為 2.7 個月，安慰劑 1.4 個月；存活期為 10.3 與 7.5 個月，未達統計顯著；安慰劑組有七成後來也換用這個藥，可能縮小了差距。常見腹水、噁心、腹瀉與疲倦。台灣已核准用於治療過、帶有 IDH1 變異的病人。
+    src:
+      - pdq-bile
+      - claridhy
+      - fda-ivosidenib
+      - tfda
+  - kind: targeted
+    title: HER2 標靶藥
+    text: 雙特異性抗體 zanidatamab 在美國以加速核准用於治療過的 HER2 陽性（IHC 3+）膽道癌，台灣還沒核准。trastuzumab deruxtecan 在台灣可用於 HER2 強陽性、治療過且沒有其他合適選擇的實體腫瘤，不限癌別。
+    drugs:
+      - trastuzumab-deruxtecan
+    src:
+      - fda-zanidatamab
+      - tfda
+  - kind: supportive
+    title: 膽道引流
+    text: 在堵住的膽管放支架，或從皮膚穿刺引流膽汁。目的是減輕黃疸和搔癢，改善生活品質。它不能縮小腫瘤，常和其他治療搭配。
+    src:
+      - pdq-bile
+      - nci-bile-dx
+taiwan:
+  - text: 健保從 2025 年 2 月起，在晚期膽道癌第一線給付 durvalumab 併用 gemcitabine 與 cisplatin，這是第一個納入健保的膽道癌免疫藥。pembrolizumab 併用同樣的化療在台灣也已核准，但健保沒有給付這個用途。
+    src:
+      - nhi-969
+      - nhi-btc
+      - tfda
+  - text: 健保有條件給付 pemigatinib，對象是接受過全身治療、帶有 FGFR2 融合或重排的肝內膽管癌。台灣已核准的 ivosidenib，則沒有列入健保的抗腫瘤藥給付規定（2026-11-23 版）。
+    src:
+      - nhi-998
+      - tfda
+      - nhi-index
+  - text: 截至 2026 年 12 月，zanidatamab、lirafugratinib、zenocutuzumab 與 ivonescimab 都沒有台灣的藥品許可證。
+    src:
+      - tfda
+research:
+  - title: 雙特異性抗體 ivonescimab 加化療
+    stage: phase3
+    text: ivonescimab 同時擋住 PD-1 和血管生長因子 VEGF。HARMONi-GI1 試驗在中國收 682 人，和現行標準 durvalumab 加化療相比，存活期中位數為 14.9 與 12.1 個月，第 3–4 級不良事件為 82.0% 與 72.3%。2026 年 10 月公布的這項期中分析，是第一個勝過現行標準的三期試驗。好處主要出現在肝內膽管癌；肝外膽管癌和膽囊癌的人數較少，還看不出差別。中國以外的病人是否同樣受益也還不知道。美國和台灣都還沒核准。
+    src:
+      - harmoni-gi1
+      - harmoni-detail
+      - fda-list
+      - tfda
+  - title: 把 HER2 藥物移到第一線
+    stage: phase3
+    text: 兩個國際三期試驗正在收案，台灣都有參與。HERIZON-BTC-302 在標準治療（化療，可再加免疫藥）之外加上 zanidatamab。另一個試驗用 trastuzumab deruxtecan 加雙特異性抗體 rilvegostomig，和現行的化療加 durvalumab 比較。兩者的主要資料預計 2028 年收齊。
+    src:
+      - btc-302
+      - btc-01
+  - title: 新一代 FGFR2 藥物
+    stage: new
+    text: 目標之一是對付抗藥性。lirafugratinib 在 2026 年 9 月獲美國核准，用於治療過的 FGFR2 融合或重排病人。REFOCUS 單組試驗收了 116 位沒用過 FGFR 抑制劑的人，46% 腫瘤明顯縮小，效果維持時間中位數 11.8 個月；要留意眼睛毒性和血磷過高。另一個藥 tinengotinib 的三期試驗已收滿病人，台灣有參與，還在等結果。
+    src:
+      - fda-lirafugratinib
+      - first-308
+      - btc-review
+  - title: NRG1 融合，極少數人的標靶
+    stage: new
+    text: NRG1 基因融合在膽管癌極為罕見。zenocutuzumab 在 2026 年 5 月獲美國核准，用於治療後惡化的病人；依據是 19 位可評估的病人，其中 36.8% 腫瘤縮小，沒有對照組。常見腹瀉、疲倦和輸注反應，也要留意間質性肺病與心臟功能下降。
+    src:
+      - fda-zenocutuzumab
+  - title: 手術前後的治療怎麼加強
+    stage: phase3
+    text: 只在手術後加強化療的 ACTICCA-1 試驗（591 人）沒有成功。另一個方向是手術前就先化療：GAIN 試驗只收到 68 人就提早停止，先化療組的存活期中位數為 27.8 個月，先手術組 14.6 個月；但人數太少，先手術組也只有 23% 的人真的做了術後化療，還不能下定論。在手術後加 rilvegostomig 的 ARTEMIDE-Biliary01 試驗已收滿病人，台灣有參與。
+    src:
+      - acticca-1
+      - gain
+      - artemide-01
+  - title: 第二線的 tovecimig 加 paclitaxel
+    stage: phase3
+    text: tovecimig 同時擋住 DLL4 與 VEGF-A 兩個血管訊號。COMPANION-002 試驗 168 人中，腫瘤沒惡化的時間中位數為 4.7 個月，單用 paclitaxel 為 2.6 個月，但存活期沒有差別；第 3 級以上不良事件較多（93.5% 對 64.2%）。美國 FDA 建議先做一個能證明延長存活的新試驗。
+    src:
+      - companion-002
+      - tovecimig-fda
+genes:
+  - symbol: FGFR2
+    text: 細胞表面的生長訊號接收器。約 15% 的肝內膽管癌帶有它的融合，有專屬標靶藥。
+    src:
+      - gene-fgfr2
+      - pdq-bile
+  - symbol: IDH1
+    text: 參與細胞代謝的酵素。突變後會產生異常代謝物，可能干擾細胞正常成熟；有對應的標靶藥 ivosidenib。
+    src:
+      - gene-idh1
+      - claridhy
+  - symbol: ERBB2
+    text: 製造 HER2 蛋白。過多時可用 zanidatamab 或 trastuzumab deruxtecan。
+    src:
+      - pdq-bile
+  - symbol: KRAS
+    text: 傳遞生長訊號。約 17% 的膽道癌帶有它的變異，相關藥物還在研究。
+    src:
+      - gene-kras
+      - msk-btc
+  - symbol: NRG1
+    text: 極少數膽管癌帶有它的融合，美國已有對應的藥。
+    src:
+      - fda-zenocutuzumab
+registry: 膽囊及肝外膽管
+trials:
+  cond: cholangiocarcinoma
+companies:
+  - astrazeneca
+  - merck-msd
+  - akeso
+  - daiichi-sankyo
+related:
+  - gallbladder-cancer
+  - liver-cancer
+  - pancreatic-cancer
+glossary:
+  - chemotherapy
+  - immunotherapy
+  - targeted-therapy
+  - bispecific-antibody
+  - adc
+  - biomarker
+  - ngs
+  - accelerated-approval
+  - overall-survival
+  - kinase-inhibitor
+sources:
+  - key: nci-bile-rf
+    title: Bile Duct Cancer Causes and Risk Factors
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/liver/bile-duct-cancer/causes-risk-factors
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: who-fluke
+    title: Foodborne trematode infections (fact sheet)
+    publisher: 世界衛生組織（WHO）
+    url: https://www.who.int/news-room/fact-sheets/detail/foodborne-trematode-infections
+    type: government
+    lang: en
+    published: '2026-11-25'
+    accessed: '2026-12-25'
+  - key: pdq-bile
+    title: Bile Duct Cancer (Cholangiocarcinoma) Treatment (PDQ) – Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/liver/hp/bile-duct-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-03-28'
+    accessed: '2026-12-25'
+  - key: cca-genetics
+    title: Cholangiocarcinoma
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/condition/cholangiocarcinoma/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: gene-fgfr2
+    title: FGFR2 gene
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/gene/fgfr2/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nci-bile
+    title: What Is Bile Duct Cancer (Cholangiocarcinoma)?
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/liver/bile-duct-cancer
+    type: government
+    lang: en
+    published: '2024-05-15'
+    accessed: '2026-12-25'
+  - key: claridhy
+    title: 'Final Overall Survival Efficacy Results of Ivosidenib for Patients With Advanced Cholangiocarcinoma With IDH1 Mutation: The Phase 3 Randomized Clinical ClarIDHy Trial'
+    publisher: JAMA Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/34554208/
+    type: paper
+    lang: en
+    published: '2021-11-01'
+    accessed: '2026-12-25'
+  - key: hpa-report
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    published: 2025-12
+    accessed: '2026-12-25'
+  - key: fda-zanidatamab
+    title: FDA grants accelerated approval to zanidatamab-hrii for previously treated unresectable or metastatic HER2-positive biliary tract cancer
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-zanidatamab-hrii-previously-treated-unresectable-or-metastatic-her2
+    type: regulator
+    lang: en
+    published: '2024-11-20'
+    accessed: '2026-12-25'
+  - key: cca-risk
+    title: 'Risk factors for intrahepatic and extrahepatic cholangiocarcinoma: A systematic review and meta-analysis'
+    publisher: Journal of Hepatology
+    url: https://pubmed.ncbi.nlm.nih.gov/31536748/
+    type: paper
+    lang: en
+    published: 2020-01
+    accessed: '2026-12-25'
+  - key: psc
+    title: Primary sclerosing cholangitis
+    publisher: Translational Gastroenterology and Hepatology
+    url: https://pubmed.ncbi.nlm.nih.gov/33824933/
+    type: paper
+    lang: en
+    published: '2021'
+    accessed: '2026-12-25'
+  - key: nci-bile-dx
+    title: Bile Duct Cancer Diagnosis
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/liver/bile-duct-cancer/diagnosis
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: msk-btc
+    title: Molecular and Clinical Determinants of Targeted Therapy Treatment in Biliary Tract Cancer
+    publisher: Clinical Cancer Research
+    url: https://pubmed.ncbi.nlm.nih.gov/42360806/
+    type: paper
+    lang: en
+    published: '2026-09-15'
+    accessed: '2026-12-25'
+  - key: acs-bile
+    title: Survival Rates for Bile Duct Cancer
+    publisher: 美國癌症協會（ACS）
+    url: https://www.cancer.org/cancer/types/bile-duct-cancer/detection-diagnosis-staging/survival-by-stage.html
+    type: association
+    lang: en
+    accessed: '2026-12-25'
+  - key: acticca-1
+    title: Adjuvant chemotherapy with cisplatin and gemcitabine compared with standard of care after curative intent resection of cholangiocarcinoma and muscle-invasive gallbladder carcinoma (ACTICCA-1/AIO-HEP-0112 trial)
+    publisher: Annals of Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42926109/
+    type: paper
+    lang: en
+    published: '2026-10-24'
+    accessed: '2026-12-25'
+  - key: ascot
+    title: 'Adjuvant S-1 compared with observation in resected biliary tract cancer (JCOG1202, ASCOT): a multicentre, open-label, randomised, controlled, phase 3 trial'
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/36681415/
+    type: paper
+    lang: en
+    published: '2023-01-21'
+    accessed: '2026-12-25'
+  - key: fda-pembro-btc
+    title: FDA approves pembrolizumab with chemotherapy for biliary tract cancer
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-pembrolizumab-chemotherapy-biliary-tract-cancer
+    type: regulator
+    lang: en
+    published: '2023-10-31'
+    accessed: '2026-12-25'
+  - key: fda-zenocutuzumab
+    title: FDA approves zenocutuzumab-zbco for advanced, unresectable or metastatic cholangiocarcinoma
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-zenocutuzumab-zbco-advanced-unresectable-or-metastatic-cholangiocarcinoma
+    type: regulator
+    lang: en
+    published: '2026-05-08'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: btc-review
+    title: 'Systemic therapy of biliary tract cancer: The road to personalised strategies'
+    publisher: Journal of Hepatology
+    url: https://pubmed.ncbi.nlm.nih.gov/42550920/
+    type: paper
+    lang: en
+    published: 2026-10
+    accessed: '2026-12-25'
+  - key: fda-ivosidenib
+    title: 'FDA Approval Summary: Ivosidenib for the Treatment of Patients with Advanced Unresectable or Metastatic, Chemotherapy Refractory Cholangiocarcinoma with an IDH1 Mutation'
+    publisher: Clinical Cancer Research
+    url: https://pubmed.ncbi.nlm.nih.gov/35259259/
+    type: paper
+    lang: en
+    published: '2022-07-01'
+    accessed: '2026-12-25'
+  - key: nhi-969
+    title: 藥品給付規定 9.69 免疫檢查點抑制劑（健保署 2026-11-23 版逐字轉載）
+    publisher: 事審救星（轉載衛生福利部中央健康保險署公告）
+    url: https://nhi.hematology.tw/d/9.69
+    type: other
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: nhi-btc
+    title: 健保給付接軌國際 再通過給付多項新藥 最快114年2月1日生效
+    publisher: 衛生福利部中央健康保險署
+    url: https://www.mohw.gov.tw/cp-16-80934-1.html
+    type: government
+    lang: zh-TW
+    published: '2024-12-21'
+    accessed: '2026-12-25'
+  - key: nhi-998
+    title: 藥品給付規定 9.98 Pemigatinib（健保署 2026-11-23 版逐字轉載）
+    publisher: 事審救星（轉載衛生福利部中央健康保險署公告）
+    url: https://nhi.hematology.tw/d/9.98
+    type: other
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: nhi-index
+    title: 藥品給付規定第 9 節抗腫瘤藥物條文目錄（健保署 2026-11-23 版）
+    publisher: 事審救星（轉載衛生福利部中央健康保險署公告）
+    url: https://nhi.hematology.tw/
+    type: other
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: harmoni-gi1
+    title: Ivonescimab Plus Chemotherapy Represents a New SOC in First-Line Biliary Tract Cancer
+    publisher: OncLive
+    url: https://onclive.com/view/ivonescimab-plus-chemotherapy-improves-os-vs-durvalumab-plus-chemotherapy-in-first-line-biliary
+    type: news
+    lang: en
+    published: '2026-10-25'
+    accessed: '2026-12-25'
+  - key: harmoni-detail
+    title: 'HARMONi-GI1 at ESMO 2026: Ivonescimab Plus Chemotherapy in Advanced Biliary Tract Cancer'
+    publisher: OncoDaily
+    url: https://oncodaily.com/gastrointestinal-oncology/harmoni-gi1
+    type: news
+    lang: en
+    published: 2026-10
+    accessed: '2026-12-25'
+  - key: fda-list
+    title: Oncology (Cancer)/Hematologic Malignancies Approval Notifications
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancer-hematologic-malignancies-approval-notifications
+    type: regulator
+    lang: en
+    published: '2026-12-21'
+    accessed: '2026-12-25'
+  - key: btc-302
+    title: Zanidatamab With Standard-of-care Therapy Against Standard-of-care Therapy for Advanced HER2-positive Biliary Tract Cancer (NCT06282575)
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06282575
+    type: registry
+    lang: en
+    published: '2026-12-11'
+    accessed: '2026-12-25'
+  - key: btc-01
+    title: Phase 3 Study of T-DXd and Rilvegostomig Versus SoC in Advanced HER2-expressing Biliary Tract Cancer (NCT06467357)
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06467357
+    type: registry
+    lang: en
+    published: '2026-12-21'
+    accessed: '2026-12-25'
+  - key: fda-lirafugratinib
+    title: FDA approves lirafugratinib for previously treated, unresectable, locally advanced or metastatic cholangiocarcinoma
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-lirafugratinib-previously-treated-unresectable-locally-advanced-or-metastatic
+    type: regulator
+    lang: en
+    published: '2026-09-23'
+    accessed: '2026-12-25'
+  - key: first-308
+    title: Study of Tinengotinib vs. Physician's Choice in FGFR-altered Cholangiocarcinoma (NCT05948475)
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05948475
+    type: registry
+    lang: en
+    published: '2026-07-06'
+    accessed: '2026-12-25'
+  - key: gain
+    title: 'Resezierbare biliäre Tumoren: Neoadjuvante Chemotherapie verlängert das Überleben'
+    publisher: Deutsches Ärzteblatt
+    url: https://www.aerzteblatt.de/archiv/resezierbare-biliaere-tumoren-neoadjuvante-chemotherapie-verlaengert-das-ueberleben-4ba788b6-e310-4324-935c-4b63ff939bd0
+    type: news
+    lang: de
+    published: '2025-07-11'
+    accessed: '2026-12-25'
+  - key: artemide-01
+    title: Rilvegostomig + Chemotherapy as Adjuvant Therapy for Biliary Tract Cancer After Resection (ARTEMIDE-Biliary01, NCT06109779)
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06109779
+    type: registry
+    lang: en
+    published: '2026-10-16'
+    accessed: '2026-12-25'
+  - key: companion-002
+    title: 'COMPANION-002: A Randomized Phase II/III Trial of Tovecimig Plus Paclitaxel Versus Paclitaxel Alone as a Second-Line Therapy in Patients With Advanced Biliary Tract Cancer'
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42920414/
+    type: paper
+    lang: en
+    published: '2026-10-24'
+    accessed: '2026-12-25'
+  - key: tovecimig-fda
+    title: Tovecimig Submission for Biliary Tract Cancer Is Proceeding Despite FDA Request for New Trial
+    publisher: Targeted Oncology
+    url: https://www.targetedonc.com/view/tovecimig-biliary-tract-cancer-fda-bla
+    type: news
+    lang: en
+    published: '2026-09-23'
+    accessed: '2026-12-25'
+  - key: gene-idh1
+    title: IDH1 gene
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/gene/idh1/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: gene-kras
+    title: KRAS gene
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/gene/kras/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-3
+  checkedBy: cancer-checker-3
+  checkedOn: '2026-12-25'
+  notes: 補上 HARMONi-GI1 好處集中在肝內膽管癌、標靶治療未延長整體存活、pembrolizumab 與 ivosidenib 的台灣核准與健保落差；修正 HERIZON-BTC-302 的對照設計，刪除沒有來源的說法。

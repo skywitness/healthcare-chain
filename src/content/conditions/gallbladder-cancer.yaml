@@ -1,0 +1,283 @@
+kind: cancer
+nameZh: 膽囊癌
+nameEn: Gallbladder cancer
+aliases:
+  - 膽囊惡性腫瘤
+group: digestive
+depth: short
+codes:
+  icd10:
+    - C23
+  orpha: []
+spot: m-torso-gallbladder
+picture: biliary-pancreas
+oneLiner: 從膽囊內壁長出來的少見癌症，有些是切除膽囊後化驗才意外發現
+summary: 膽囊是肝臟下方儲存膽汁的小袋子。膽囊癌早期很少有症狀，有些人是因為膽結石等原因切掉膽囊，化驗後才知道有癌。癌細胞還在最內層時，切除膽囊多半就能治好；等到出現黃疸或疼痛，常常已經無法完全切除。晚期的用藥和膽管癌相同，以化療加免疫治療為主，HER2 陽性的人另有標靶藥。
+mechanism:
+  text: 癌細胞從膽囊壁最內層的黏膜開始，一層層往外長，再侵犯旁邊的肝臟和淋巴結。膽囊藏在肝臟後面，早期又沒有感覺，所以很難提早發現。
+  src:
+    - nci-gb
+    - nci-gb-sym
+    - pdq-gb
+types:
+  - name: 腺癌
+    nameEn: Adenocarcinoma
+    text: 最常見的類型。台灣 2023 年膽囊與肝外膽管癌中，男性 84.9%、女性 83.5% 屬於腺癌。其中乳突狀癌的預後比其他類型好。
+    src:
+      - hpa-report
+      - pdq-gb
+  - name: HER2（ERBB2）有變異
+    nameEn: ERBB2-altered
+    text: 一項 260 位病人的研究中，14% 的腫瘤有 ERBB2 變異，多數是基因數目增加。這群人有機會用針對 HER2 的藥。
+    src:
+      - gb-erbb2
+causes:
+  - text: 膽結石是最常見的風險因子，多數病人同時有膽結石。但反過來看風險很低，有膽結石的人只有不到 1% 會得膽囊癌。
+    src:
+      - pdq-gb
+      - nci-gb-sym
+  - text: 膽囊息肉、肥胖與高血糖等代謝問題，以及沙門氏菌等慢性感染，也被列為風險因子。
+    src:
+      - gb-review
+signs:
+  - text: 早期很少有症狀。常見的表現是黃疸、上腹疼痛、發燒、噁心、腹脹或腹部硬塊，這些也常見於其他肝膽疾病。
+    src:
+      - nci-gb-sym
+      - pdq-gb
+detection:
+  - text: 手術前很難確定，有些是因其他原因切除膽囊、化驗後才發現。懷疑時，用腹部超音波、電腦斷層、磁振造影和內視鏡超音波看腫瘤範圍，判斷能不能切除。
+    src:
+      - nci-gb-dx
+      - nci-gb-sym
+      - pdq-gb
+numbers:
+  - label: 台灣膽囊與肝外膽管癌新診斷人數
+    value: 1,228 人
+    asOf: '2023'
+    src: hpa-report
+    note: 國民健康署把兩者合併統計，沒有單獨公布膽囊癌。同年死亡 655 人。
+    basis: official
+  - label: 美國五年相對存活率
+    value: 局部 67%、擴散到附近 29%、遠端 4%
+    asOf: '2021'
+    src: acs-gb
+    note: SEER 資料，2015–2021 年診斷的膽囊癌。
+    basis: official
+care:
+  - when: 意外發現、只在最內層
+    text: 癌細胞只在黏膜層時，切掉膽囊後超過 8 成的人可以治癒，通常不需要再做其他治療。長得更深時，會考慮再次手術，切除附近的肝臟與淋巴結，因為常有殘留的癌細胞。
+    src:
+      - pdq-gb
+  - when: 不能切除、轉移或復發
+    text: 第一線是 gemcitabine 加 cisplatin 化療，再加上 durvalumab 或 pembrolizumab。黃疸時先放支架或引流膽汁。膽囊癌太少見，試驗多半和膽管癌一起收案，結果套用到膽囊癌要保守看待。
+    src:
+      - pdq-gb
+      - fda-pembro-btc
+      - tfda
+treatments:
+  - kind: surgery
+    title: 手術
+    text: 從單純切除膽囊，到連同一部分肝臟和附近淋巴結一起切除，依腫瘤深度決定。已經擴散到遠處時，手術無法治癒。
+    src:
+      - pdq-gb
+  - kind: immuno
+    title: 化療加免疫治療
+    text: KEYNOTE-966 試驗收了 1,069 位膽道癌病人（膽囊癌歸在膽道癌裡）。化療加 pembrolizumab 的存活期中位數為 12.7 個月，加安慰劑為 10.9 個月；造成暫停用藥的常見副作用有白血球與血小板低下、貧血、發燒和膽管發炎。
+    drugs:
+      - pembrolizumab
+    src:
+      - fda-pembro-btc
+      - pdq-gb
+  - kind: targeted
+    title: HER2 標靶藥
+    text: 美國以加速核准讓 zanidatamab 用於治療過的 HER2 陽性（IHC 3+）膽道癌，台灣還沒核准。trastuzumab deruxtecan 在台灣可用於 HER2 強陽性、治療過且沒有其他合適選擇的實體腫瘤。
+    drugs:
+      - trastuzumab-deruxtecan
+    src:
+      - fda-zanidatamab
+      - tfda
+taiwan:
+  - text: 健保從 2025 年 2 月起，給付 durvalumab 併用 gemcitabine 與 cisplatin 作為晚期膽道癌第一線治療，用藥前要先審查。
+    src:
+      - nhi-969
+      - nhi-btc
+research:
+  - title: 手術前先治療，提高切乾淨的機會
+    stage: phase3
+    text: 印度的 POLCAGB 試驗收了 124 位局部晚期病人：手術前做化療加放療的人，存活期中位數為 21.8 個月，只做化療的為 10.1 個月。試驗收案太慢，人數不到原定的一半，還需要更大的試驗確認。美國的 NCT04559139 試驗比較手術前後都化療和只在手術後化療，收案已結束，正在等結果。
+    src:
+      - polcagb
+      - ea2197
+  - title: 新的免疫合併療法對膽囊癌有沒有用
+    stage: phase3
+    text: 雙特異性抗體 ivonescimab 同時擋住 PD-1 和血管生長因子 VEGF。HARMONi-GI1 試驗在中國收了 682 位膽道癌病人，兩組都做化療，分別加 ivonescimab 或 durvalumab，全體的存活期中位數為 14.9 與 12.1 個月。但只看其中 157 位膽囊癌病人，兩組的死亡風險相近，還看不出好處。第 3–4 級不良事件為 82.0% 與 72.3%。台灣沒有這個藥的許可證。
+    src:
+      - harmoni-gi1
+      - tfda
+genes:
+  - symbol: ERBB2
+    text: 製造 HER2 蛋白。一項美國與智利的研究中，約 14% 的膽囊癌帶有變異；HER2 特別多的人有對應的藥。
+    src:
+      - gb-erbb2
+  - symbol: TP53
+    text: 監看 DNA 損傷的煞車基因，它的突變和膽囊癌的形成有關。
+    src:
+      - gene-tp53
+      - gb-review
+registry: 膽囊及肝外膽管
+trials:
+  cond: gallbladder cancer
+companies:
+  - merck-msd
+  - astrazeneca
+related:
+  - bile-duct-cancer
+  - liver-cancer
+  - pancreatic-cancer
+glossary:
+  - chemotherapy
+  - immunotherapy
+  - targeted-therapy
+  - accelerated-approval
+  - overall-survival
+sources:
+  - key: nci-gb
+    title: What Is Gallbladder Cancer?
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/gallbladder/what-is-gallbladder-cancer
+    type: government
+    lang: en
+    published: '2025-04-10'
+    accessed: '2026-12-25'
+  - key: nci-gb-sym
+    title: Gallbladder Cancer Symptoms
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/gallbladder/symptoms
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: pdq-gb
+    title: Gallbladder Cancer Treatment (PDQ) – Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/gallbladder/hp/gallbladder-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-02-12'
+    accessed: '2026-12-25'
+  - key: hpa-report
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    published: 2025-12
+    accessed: '2026-12-25'
+  - key: gb-erbb2
+    title: 'Clinical and Genomic Characterization of ERBB2-Altered Gallbladder Cancer: Exploring Differences Between an American and a Chilean Cohort'
+    publisher: JCO Global Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/39388662/
+    type: paper
+    lang: en
+    published: 2024-10
+    accessed: '2026-12-25'
+  - key: gb-review
+    title: Review of risk factors and surgical treatment progress for gallbladder cancer
+    publisher: Hereditas
+    url: https://pubmed.ncbi.nlm.nih.gov/41272918/
+    type: paper
+    lang: en
+    published: '2025-11-21'
+    accessed: '2026-12-25'
+  - key: nci-gb-dx
+    title: Gallbladder Cancer Diagnosis & Prognosis
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/gallbladder/diagnosis-prognosis
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: acs-gb
+    title: Survival Rates for Gallbladder Cancer
+    publisher: 美國癌症協會（ACS）
+    url: https://www.cancer.org/cancer/types/gallbladder-cancer/detection-diagnosis-staging/survival-rates.html
+    type: association
+    lang: en
+    accessed: '2026-12-25'
+  - key: fda-pembro-btc
+    title: FDA approves pembrolizumab with chemotherapy for biliary tract cancer
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-pembrolizumab-chemotherapy-biliary-tract-cancer
+    type: regulator
+    lang: en
+    published: '2023-10-31'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: fda-zanidatamab
+    title: FDA grants accelerated approval to zanidatamab-hrii for previously treated unresectable or metastatic HER2-positive biliary tract cancer
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-zanidatamab-hrii-previously-treated-unresectable-or-metastatic-her2
+    type: regulator
+    lang: en
+    published: '2024-11-20'
+    accessed: '2026-12-25'
+  - key: nhi-969
+    title: 藥品給付規定 9.69 免疫檢查點抑制劑（健保署 2026-11-23 版逐字轉載）
+    publisher: 事審救星（轉載衛生福利部中央健康保險署公告）
+    url: https://nhi.hematology.tw/d/9.69
+    type: other
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: nhi-btc
+    title: 健保給付接軌國際 再通過給付多項新藥 最快114年2月1日生效
+    publisher: 衛生福利部中央健康保險署
+    url: https://www.mohw.gov.tw/cp-16-80934-1.html
+    type: government
+    lang: zh-TW
+    published: '2024-12-21'
+    accessed: '2026-12-25'
+  - key: polcagb
+    title: 'POLCAGB Results at ASCO 2025: Concurrent Chemoradiation Plus Chemotherapy Improves Survival and Resection Outcomes in Locally Advanced Gallbladder Cancer'
+    publisher: OncoDaily
+    url: https://oncodaily.com/oncolibrary/polcagb-results
+    type: news
+    lang: en
+    published: 2025-06
+    accessed: '2026-12-25'
+  - key: harmoni-gi1
+    title: Ivonescimab Plus Chemotherapy Represents a New SOC in First-Line Biliary Tract Cancer
+    publisher: OncLive
+    url: https://onclive.com/view/ivonescimab-plus-chemotherapy-improves-os-vs-durvalumab-plus-chemotherapy-in-first-line-biliary
+    type: news
+    lang: en
+    published: '2026-10-25'
+    accessed: '2026-12-25'
+  - key: ea2197
+    title: Comparison of Chemotherapy Before and After Surgery Versus After Surgery Alone for the Treatment of Gallbladder Cancer (NCT04559139)
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT04559139
+    type: registry
+    lang: en
+    published: '2026-10-19'
+    accessed: '2026-12-25'
+  - key: gene-tp53
+    title: TP53 gene
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/gene/tp53/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-3
+  checkedBy: cancer-checker-3
+  checkedOn: '2026-12-25'
+  notes: 修正「切除膽結石時發現」與「多半意外發現」的說法，補上 HARMONi-GI1 的膽囊癌次族群結果，ERBB2 比例寫明研究來源。

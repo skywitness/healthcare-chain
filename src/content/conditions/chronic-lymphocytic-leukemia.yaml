@@ -1,0 +1,423 @@
+kind: cancer
+nameZh: 慢性淋巴球性白血病
+nameEn: Chronic lymphocytic leukemia
+aliases: [CLL, 慢性淋巴性白血病, 小淋巴球性淋巴瘤（SLL）]
+group: blood-lymph
+depth: full
+codes:
+  icd10: [C91.1]
+  orpha: [67038]
+spot: m-full-marrow
+picture: lymph
+oneLiner: B 淋巴球慢慢累積的血癌，很多人一開始只需要觀察
+summary: 慢性淋巴球性白血病（CLL）是 B 淋巴球慢慢累積在血液、骨髓和淋巴結的癌症，多半發生在中老年人。它在歐美很常見，在台灣少得多，不過 1986 到 2005 年間發生率一路上升。很多人診斷時沒有症狀，只需要定期追蹤，太早治療並不會活得更久。需要治療時，口服的 BTK 抑制劑和 BCL2 抑制劑已經取代傳統化療，成為主要做法。現在的研究重點是療程能不能有終點，以及兩類藥都失效後還能用什麼。
+mechanism:
+  text: B 淋巴球本來負責製造抗體，幫忙抵抗感染。CLL 的 B 淋巴球看起來成熟，卻沒有正常功能，慢慢堆積在血液、骨髓、淋巴結和脾臟。正常血球和抗體變少，容易感染、貧血和出血。有時免疫系統還會攻擊自己的紅血球或血小板。
+  src: [pdq-hp, pdq-patient]
+types:
+  - name: 有 17p 缺失或 TP53 變化
+    nameEn: del(17p) or TP53 aberration
+    text: 第 17 號染色體短臂少了一段，連帶失去 TP53 基因。對化療反應差，所以不用化療，直接用標靶藥。台灣的健保條件也特別看這一項。
+    src: [pdq-hp, nhi-zanu]
+  - name: IGHV 沒有突變
+    nameEn: Unmutated IGHV
+    text: IGHV 是製造抗體的基因。沒有突變的人病情進展較快，用化療也較早復發，標靶藥的好處更明顯。
+    src: [pdq-hp]
+  - name: IGHV 有突變
+    nameEn: Mutated IGHV
+    text: 病程較慢，過去的資料顯示存活時間長得多。未滿 60 歲、需要治療的人，用過化療加 rituximab 後，有些能十年以上不復發。
+    src: [pdq-hp]
+  - name: 小淋巴球性淋巴瘤（SLL）
+    nameEn: Small lymphocytic lymphoma
+    text: 和 CLL 可以看成同一種病。癌細胞主要在淋巴結和脾臟，不在血液裡，治療方式基本上相同。
+    src: [acs-what]
+  - name: 轉變成侵襲性淋巴瘤（Richter 轉化）
+    nameEn: Richter transformation
+    text: 約 2% 至 10% 的病人，癌細胞會變成長得很快的淋巴瘤，多半是瀰漫性大 B 細胞淋巴瘤。治療過 CLL 的人發生時預後很差。
+    src: [pdq-hp]
+causes:
+  - text: 年紀是最明確的風險因子，診斷時平均約 70 歲，約九成的人超過 50 歲。男性稍多。
+    src: [acs-risk]
+  - text: 父母、兄弟姊妹或子女有 CLL 的人，風險較高。
+    src: [acs-risk]
+  - text: 北美和歐洲比亞洲常見。住在美國的亞裔，風險和住在亞洲的人差不多，所以專家認為差異主要和遺傳有關。台灣 1986 到 2005 年的發生率仍持續上升，越晚出生的世代越明顯，研究者推測生活方式和環境也有影響。
+    src: [acs-risk, tw-cll]
+  - text: 幾乎每個病人之前都有「單株 B 淋巴球增多症」，也就是血液裡有少量異常 B 淋巴球，但還不到白血病的標準。多數有這種狀況的人不會變成 CLL。
+    src: [acs-risk, pdq-hp]
+  - text: 有些研究發現，長期接觸某些農藥或越戰使用的落葉劑「橙劑」和 CLL 有關，但農藥的部分還需要更多研究。
+    src: [acs-risk]
+signs:
+  - text: 一開始通常沒有症狀，常在例行抽血時發現淋巴球太多。
+    src: [pdq-patient]
+  - text: 之後可能出現脖子、腋下或鼠蹊部不痛的淋巴結腫大、疲倦、發燒或感染、肋骨下方脹痛、容易瘀青，以及不明原因的體重下降。
+    src: [pdq-patient]
+detection:
+  - text: 抽血就能診斷。血液裡的淋巴球通常超過每立方毫米 5,000 個，再用流式細胞儀確認它們帶有 CD5、CD19、CD23 等特定標記，而且來自同一個細胞。多數人不需要做骨髓檢查。
+    src: [pdq-hp]
+  - text: 開始治療前要檢查染色體（特別是 17p 缺失）、TP53 基因和 IGHV 狀態，因為結果會影響選藥。也要先驗 B 型和 C 型肝炎。
+    src: [pdq-hp]
+  - text: 分期看兩件事：淋巴結、肝、脾有沒有腫大，以及有沒有貧血或血小板太少。台灣健保的部分藥物會依 Rai 或 Binet 分期決定能不能申請。
+    src: [pdq-hp, nhi-ritu]
+numbers:
+  - label: 台灣一年新發生的白血病
+    value: 2,930 人
+    asOf: '2023'
+    src: registry
+    basis: official
+    note: 包含急性、慢性、骨髓性與淋巴性等所有白血病，CLL 沒有單獨列出
+  - label: 美國 5 年相對存活率
+    value: 90.2%
+    asOf: '2022'
+    src: seer
+    basis: official
+    note: 美國 SEER 資料，2016–2022 年，所有年齡與期別合計
+  - label: 美國診斷年齡中位數
+    value: 71 歲
+    asOf: '2023'
+    src: seer
+    basis: official
+    note: 美國 SEER 資料，2019–2023 年
+  - label: 美國每 10 萬人每年新病例
+    value: 4.8 人
+    asOf: '2023'
+    src: seer
+    basis: official
+    note: 美國 SEER 2019–2023 年，年齡標準化。台灣所有白血病加起來是 8.49 人（2023 年，標準人口不同，不能直接比較）
+care:
+  - when: 沒有症狀的早期
+    text: 標準做法是觀察，定期抽血和檢查，不是放著不管。六項試驗的合併分析比較「馬上化療」和「等有需要再化療」，10 年存活沒有差別。目前也沒有試驗證明，沒症狀就開始吃新的標靶藥會比觀察好。
+    src: [pdq-hp]
+  - when: 出現需要治療的狀況
+    text: 包括貧血或血小板太低、脾臟或淋巴結很大、淋巴球數快速增加，或體重下降、盜汗等症狀。這時多半選不含化療的組合：一種是持續吃 BTK 抑制劑，一種是有終點的 venetoclax 組合。2026 年發表的 CLL17 試驗顯示，兩種策略的疾病控制差不多。
+    src: [pdq-hp, cll17]
+  - when: 有 17p 缺失或 TP53 變化
+    text: 不用化療。BTK 抑制劑和 venetoclax 對這群人都有效，但這群人整體上還是比較容易復發，臨床試驗也是選項之一。
+    src: [pdq-hp]
+  - when: 復發，或一類藥已經失效
+    text: 通常換成還沒用過的那一類藥。ibrutinib 這類 BTK 抑制劑失效後，還可以用結合方式不同的 pirtobrutinib，台灣已核准用在這種情況。BTK 抑制劑和 BCL2 抑制劑都用過的人，在美國可以用 CAR-T 產品 lisocabtagene maraleucel（加速核准），台灣沒有許可證。
+    src: [pdq-hp, tfda, fda-breyanzi]
+  - when: Richter 轉化
+    text: 沒有標準療法。通常用侵襲性淋巴瘤的化療組合，有反應的人常建議接著做異體移植。以前治療過 CLL 的人，存活時間中位數約 6 到 14 個月，新療法多半還在臨床試驗中。
+    src: [pdq-hp]
+treatments:
+  - kind: watch
+    title: 觀察追蹤
+    text: 病情穩定、沒有症狀時，先不用藥，定期看血球、淋巴結和脾臟的變化。病情可能穩定很長一段時間，不到 5% 的人甚至會自己縮小。
+    src: [pdq-hp]
+  - kind: targeted
+    title: BTK 抑制劑
+    text: BTK 是 B 細胞生長訊號的開關，這類口服藥把它關掉，要持續吃到失效或受不了。ibrutinib、acalabrutinib、zanubrutinib 在台灣都已核准。可能造成出血和心律不整；後兩種的心房顫動比 ibrutinib 少。
+    drugs: [zanubrutinib]
+    src: [pdq-hp, tfda]
+  - kind: targeted
+    title: Venetoclax 組合
+    text: BCL2 讓癌細胞不容易死亡，venetoclax 把它擋住。通常搭配抗體藥 obinutuzumab 或 rituximab，也可以搭配 BTK 抑制劑，療程有終點。癌細胞死得太快會影響腎臟和電解質，叫腫瘤溶解症候群，所以剛開始用藥時要慢慢加量、密切抽血。
+    src: [pdq-hp, tfda, cll17, label-ven]
+  - kind: targeted
+    title: Acalabrutinib 加 venetoclax
+    text: 美國 2026 年 2 月核准，兩種都是口服藥，療程有終點。AMPLIFY 試驗收 867 名沒治療過的人，追蹤中位數 41 個月，3 年時仍存活且病情沒有惡化的比例是 76.5%，化療加抗體組 66.5%。再加 obinutuzumab 的那一組，感染死亡較多。試驗不收 17p 缺失或 TP53 變化的人。台灣也已核准這個組合用於第一線。
+    src: [fda-acala, pdq-hp, tfda]
+  - kind: targeted
+    title: Pirtobrutinib（非共價 BTK 抑制劑）
+    text: 和 BTK 的結合方式不同，前面的 BTK 抑制劑因 C481 突變失效時仍可能有效。台灣核准用於治療過、用過 BTK 抑制劑的復發或難治病人。美國 2026 年 10 月再擴大到第一線，限沒有 17p 缺失的人；台灣還沒有這個用途。
+    src: [pdq-hp, tfda, fda-pirto]
+  - kind: immuno
+    title: 抗 CD20 抗體
+    text: rituximab 和 obinutuzumab 黏在 B 細胞表面的 CD20 上，引來免疫系統清除。現在多和 venetoclax 或化療一起用。開始治療前要先驗 B 型肝炎。
+    drugs: [rituximab]
+    src: [pdq-hp, tfda]
+  - kind: chemo
+    title: 化學治療
+    text: 包括 fludarabine、cyclophosphamide、bendamustine 和 chlorambucil，多半搭配抗 CD20 抗體。它們會傷害 DNA，可能讓復發後更難治，也可能引發第二種癌症，所以能不用就盡量不用。IGHV 有突變的年輕病人仍可能受益。
+    src: [pdq-hp]
+  - kind: cell
+    title: CD19 CAR-T（台灣未核准）
+    text: 用改造過的自體 T 細胞攻擊 B 細胞。美國是加速核准，用於 BTK 抑制劑和 BCL2 抑制劑都用過的人，要靠後續試驗確認。關鍵試驗沒有對照組，49 名兩類藥都失效的人中，18% 達到完全緩解；117 名用藥的人裡，9% 有嚴重的細胞激素釋放症候群（免疫反應過強），18% 有嚴重神經症狀。
+    src: [fda-breyanzi, transcend]
+taiwan:
+  - text: BTK 抑制劑 ibrutinib、acalabrutinib 和 zanubrutinib 的健保條件相同。有 17p 缺失的人可以申請；沒有 17p 缺失的人，要先用過含烷化劑和抗 CD20 抗體的化療組合，仍惡化或復發，IGHV 沒有突變者要一種，其他人要兩種。三種只能擇一，要事先審查，總療程有上限。
+    src: [nhi-ibru, nhi-acala, nhi-zanu]
+  - text: 在這種病，venetoclax 只給付單獨用在有 17p 缺失、治療過的人。venetoclax 加 obinutuzumab、acalabrutinib 加 venetoclax 這兩種第一線組合，台灣已核准，但還沒有健保給付。
+    src: [nhi-ven, nhi-obi, nhi-acala, tfda]
+  - text: 沒有 17p 缺失的人，第一線的健保選項仍以化療加抗體為主，例如 rituximab 加 fludarabine 和 cyclophosphamide，或身體較弱者用 obinutuzumab 加 chlorambucil。這和美國多半不再先用化療的做法不同。
+    src: [nhi-ritu, nhi-obi, pdq-hp]
+research:
+  - title: 持續吃藥，還是有終點的療程
+    stage: phase3
+    text: CLL17 試驗把 909 名沒治療過的人分成三組：持續吃 ibrutinib、有終點的 venetoclax 加 obinutuzumab、有終點的 venetoclax 加 ibrutinib。追蹤中位數 34.2 個月，3 年時仍存活且病情沒有惡化的比例分別是 81.0%、81.1% 和 79.4%，證明有終點的療程不比較差。常見副作用是感染、腸胃問題和血球減少。追蹤還要更久，才知道停藥後復發要怎麼接。
+    src: [cll17]
+  - title: 兩種有終點的組合正面比較
+    stage: phase3
+    text: MAJIC 試驗有 607 人，比較口服的 acalabrutinib 加 venetoclax，和 venetoclax 加 obinutuzumab，並用殘存癌細胞的檢查決定能不能提早停藥。2026 年底的期中分析，有反應的比例是 91.2% 和 90.7%；嚴重副作用 55.7% 對 67.6%，但口服組多數人要用藥比較久。病情惡化時間的主要結果還沒出來。
+    src: [majic]
+  - title: Pirtobrutinib 提前到第一線
+    stage: new
+    text: BRUIN CLL-313 試驗把 282 名沒治療過、沒有 17p 缺失的人隨機分組，追蹤中位數約 28 個月。病情惡化或死亡的風險，pirtobrutinib 組比 bendamustine 加 rituximab 組低 80%；整體存活資料還不成熟。常見副作用有上呼吸道感染和皮疹。美國因此在 2026 年 10 月核准。另一項三期試驗收 662 名沒用過 BTK 抑制劑的人，直接和 ibrutinib 比較，有反應的比例是 87.0% 對 78.5%，心房顫動和高血壓也較少，但病情惡化時間還要更久的追蹤才能下結論。
+    src: [fda-pirto, cll314]
+  - title: 把 BTK 分解掉的藥
+    stage: phase3
+    text: 抑制劑是把 BTK 關掉，降解劑則讓細胞把 BTK 整個分解，就算 BTK 已經突變也可能有效。tacabrutideg（原名 BGB-16673）的一期試驗有 67 名可評估的人，先前治療次數中位數是 4 次，沒有對照組，追蹤中位數約 25 個月，85.1% 有反應；感染和白血球低下是主要的嚴重副作用。三期試驗已經展開，其中一項直接和 pirtobrutinib 比較，另一項在台灣有試驗點，已收完病人。
+    src: [tacab, tacab-lancet, ct-taca-pirto, ct-taca-304]
+  - title: 新一代 BCL2 抑制劑 sonrotoclax
+    stage: phase3
+    text: 和 venetoclax 同類，實驗室資料顯示更強。早期試驗中，86 名沒治療過的人用 sonrotoclax 加 zanubrutinib，追蹤中位數 39.5 個月，只有 1 人惡化；沒有對照組，62% 有嚴重副作用，以白血球低下最多。直接和 venetoclax 加 obinutuzumab 比較的三期試驗已收完 652 人，結果還沒出來。美國只以加速核准用於被套細胞淋巴瘤，還沒有核准用於 CLL；台灣沒有許可證。
+    src: [sonro, ct-celestial, tfda]
+  - title: Richter 轉化的雙特異性抗體
+    stage: phase2
+    text: epcoritamab 一手抓 CD20、一手抓 T 細胞。一、二期試驗收 42 人，沒有對照組，追蹤中位數 22.9 個月，47.6% 有反應，沒有達到事先設定的 50% 目標。還沒治療過 Richter 轉化的人反應較好（57.1%）。86% 出現細胞激素釋放症候群，多半不嚴重。研究者認為值得繼續研究。
+    src: [epco]
+genes:
+  - symbol: TP53
+    text: 隨 17p 缺失一起失去，或本身出現突變的人，對化療反應差，要改用標靶藥。
+    src: [pdq-hp]
+  - symbol: BTK
+    text: 傳遞 B 細胞生長訊號的酵素，是口服標靶藥的靶點。C481 位置突變會讓 ibrutinib 這類藥失效。
+    src: [pdq-hp]
+  - symbol: BCL2
+    text: 讓細胞不容易死亡的蛋白質，是 venetoclax 的靶點。少數復發的人會出現 BCL2 突變。
+    src: [pdq-hp, murano]
+  - symbol: NOTCH1
+    text: 帶有變化的人，發生 Richter 轉化的風險較高。
+    src: [pdq-hp]
+  - symbol: PLCG2
+    text: 在 tacabrutideg 的試驗中，用過多種治療的人約 15% 帶有突變。
+    src: [tacab]
+registry: 白血病
+trials:
+  cond: Chronic Lymphocytic Leukemia
+companies: [beone, astrazeneca, eli-lilly, abbvie, johnson-johnson]
+related: [diffuse-large-b-cell-lymphoma, mantle-cell-lymphoma, hairy-cell-leukemia, waldenstrom, follicular-lymphoma]
+glossary: [targeted-therapy, kinase-inhibitor, protein-degrader, bispecific-antibody, car-t, progression-free-survival, non-inferiority, accelerated-approval, control-group, nhi-taiwan]
+sources:
+  - key: pdq-hp
+    title: Chronic Lymphocytic Leukemia Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/leukemia/hp/cll-treatment-pdq
+    type: government
+    published: '2025-04-25'
+    accessed: '2026-12-25'
+  - key: pdq-patient
+    title: Chronic Lymphocytic Leukemia Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/leukemia/patient/cll-treatment-pdq
+    type: government
+    published: '2024-10-15'
+    accessed: '2026-12-25'
+  - key: acs-risk
+    title: Risk Factors for Chronic Lymphocytic Leukemia (CLL)
+    publisher: American Cancer Society
+    url: https://www.cancer.org/cancer/types/chronic-lymphocytic-leukemia/causes-risks-prevention/risk-factors.html
+    type: association
+    accessed: '2026-12-25'
+  - key: acs-what
+    title: What Is Chronic Lymphocytic Leukemia (CLL)?
+    publisher: American Cancer Society
+    url: https://www.cancer.org/cancer/types/chronic-lymphocytic-leukemia/about/what-is-cll.html
+    type: association
+    accessed: '2026-12-25'
+  - key: seer
+    title: "Cancer Stat Facts: Leukemia — Chronic Lymphocytic Leukemia (CLL)"
+    publisher: 美國 NCI SEER
+    url: https://seer.cancer.gov/statfacts/html/clyl.html
+    type: government
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料（資料集 6399）
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: tw-cll
+    title: "The incidence of chronic lymphocytic leukemia in Taiwan, 1986-2005: a distinct increasing trend with birth-cohort effect"
+    publisher: Blood
+    url: https://pubmed.ncbi.nlm.nih.gov/20713960/
+    type: paper
+    published: '2010-11-25'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: cll17
+    title: Fixed-Duration versus Continuous Treatment for Chronic Lymphocytic Leukemia
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/41358601/
+    type: paper
+    published: '2026-03-12'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: label-ven
+    title: openFDA：Venclexta 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22VENCLEXTA%22&limit=1
+    type: regulator
+    published: '2026-12-10'
+    accessed: '2026-12-25'
+  - key: murano
+    title: "The MURANO study: final analysis and retreatment/crossover substudy results of VenR for patients with relapsed/refractory CLL"
+    publisher: Blood
+    url: https://pubmed.ncbi.nlm.nih.gov/40009494/
+    type: paper
+    published: '2025-06-05'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: fda-acala
+    title: FDA approves acalabrutinib with venetoclax for chronic lymphocytic leukemia or small lymphocytic lymphoma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-acalabrutinib-venetoclax-chronic-lymphocytic-leukemia-or-small-lymphocytic-lymphoma
+    type: regulator
+    published: '2026-02-19'
+    accessed: '2026-12-25'
+  - key: fda-pirto
+    title: FDA approves pirtobrutinib for previously untreated chronic lymphocytic leukemia or small lymphocytic lymphoma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-pirtobrutinib-previously-untreated-chronic-lymphocytic-leukemia-or-small-lymphocytic
+    type: regulator
+    published: '2026-10-02'
+    accessed: '2026-12-25'
+  - key: cll314
+    title: Pirtobrutinib Versus Ibrutinib in Treatment-Naïve and Relapsed/Refractory Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/41353787/
+    type: paper
+    published: '2026-02-20'
+    accessed: '2026-12-25'
+    note: BRUIN CLL-314 試驗；讀的是 PubMed 摘要
+  - key: fda-breyanzi
+    title: BREYANZI (lisocabtagene maraleucel)
+    publisher: 美國 FDA
+    url: https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/breyanzi-lisocabtagene-maraleucel
+    type: regulator
+    accessed: '2026-12-25'
+  - key: transcend
+    title: "Lisocabtagene maraleucel in chronic lymphocytic leukaemia and small lymphocytic lymphoma (TRANSCEND CLL 004): a multicentre, open-label, single-arm, phase 1-2 study"
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/37295445/
+    type: paper
+    published: '2023-08-19'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: majic
+    title: Early MAJIC Data Show Venetoclax Combos Drive Similar Responses in Untreated CLL
+    publisher: AJMC
+    url: https://www.ajmc.com/view/early-majic-data-venetoclax-combos-drive-similar-responses-in-untreated-cll
+    type: news
+    published: '2026-12-12'
+    accessed: '2026-12-25'
+  - key: tacab
+    title: Tacabrutideg Shows Sustained Responses in Heavily Pretreated R/R CLL/SLL
+    publisher: OncLive
+    url: https://www.onclive.com/view/tacabrutideg-shows-sustained-responses-in-heavily-pretreated-r-r-cll-sll
+    type: news
+    published: '2026-12-14'
+    accessed: '2026-12-25'
+  - key: tacab-lancet
+    title: "Tacabrutideg, a novel Bruton tyrosine kinase degrader, in B-cell malignancies (CaDAnCe-101): phase 1 results from an ongoing, international, multicentre, open-label, phase 1/2 trial"
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/43192596/
+    type: paper
+    published: '2026-12-15'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: ct-taca-pirto
+    title: "NCT06973187：A Study to Evaluate the Safety and Efficacy of Tacabrutideg (BGB-16673) Compared to Pirtobrutinib in Adults With Relapsed/Refractory CLL"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06973187
+    type: registry
+    accessed: '2026-12-25'
+  - key: ct-taca-304
+    title: "NCT06970743：A Study of BGB-16673 Compared to Investigator's Choice in Participants With Relapsed/Refractory CLL or SLL"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06970743
+    type: registry
+    accessed: '2026-12-25'
+  - key: sonro
+    title: Sonrotoclax Plus Zanubrutinib Holds 100% 3-Year PFS in Untreated CLL
+    publisher: AJMC
+    url: https://www.ajmc.com/view/sonrotoclax-plus-zanubrutinib-holds-100-3-year-pfs-in-untreated-cll
+    type: news
+    published: '2026-12-21'
+    accessed: '2026-12-25'
+  - key: ct-celestial
+    title: "NCT06073821：Study of Sonrotoclax Plus Zanubrutinib Compared With Venetoclax Plus Obinutuzumab in Participants With CLL"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06073821
+    type: registry
+    accessed: '2026-12-25'
+  - key: epco
+    title: "Epcoritamab monotherapy for Richter transformation (EPCORE CLL-1): findings from a single-arm, multicentre, open-label, phase 1b/2 trial"
+    publisher: The Lancet Haematology
+    url: https://pubmed.ncbi.nlm.nih.gov/41380698/
+    type: paper
+    published: 2026-01
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: nhi-ibru
+    title: 藥品給付規定 9.61 Ibrutinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.61
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-acala
+    title: 藥品給付規定 9.100 Acalabrutinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.100
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-zanu
+    title: 藥品給付規定 9.104 Zanubrutinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.104
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-ven
+    title: 藥品給付規定 9.71 Venetoclax（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.71
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-obi
+    title: 藥品給付規定 9.79 Obinutuzumab（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.79
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-ritu
+    title: 藥品給付規定 9.20 Rituximab 注射劑（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.20
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-7
+  checkedBy: cancer-checker-7
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源；補上 pirtobrutinib 第一線不含 17p 缺失、sonrotoclax 為加速核准等條件，改正台灣發生率趨勢的年代與存活指標的說法

@@ -1,0 +1,559 @@
+kind: cancer
+nameZh: 胃癌
+nameEn: Gastric cancer (stomach cancer)
+aliases: [胃腺癌, 胃惡性腫瘤, stomach cancer]
+group: digestive
+depth: full
+codes:
+  icd10: [C16]
+spot: m-torso-stomach
+picture: esophagus-stomach
+oneLiner: 胃壁內層的細胞長出的癌，多數和長期感染幽門螺旋桿菌有關
+summary: 胃癌多半從胃壁最內層的腺體細胞長出來，叫做胃腺癌。主要的危險因子是長期感染幽門螺旋桿菌，台灣從 2026 年起提供 45 到 74 歲民眾終身一次的公費檢測。癌還很淺時，可以用內視鏡或手術切掉；侵犯較深但還能開刀的，手術前後會加上化療，近年又加入免疫治療；已經轉移的，要先檢查腫瘤有沒有 HER2、PD-L1、CLDN18.2 這些標記，再決定用哪一種藥。
+mechanism:
+  text: 幽門螺旋桿菌長期住在胃的黏膜裡，會引起慢性發炎。有些人的黏膜慢慢變薄，叫做萎縮性胃炎，之後變化一步步加重，最後可能變成癌。很多感染的人沒有症狀，也不是每個人都會走到這一步。癌細胞會往胃壁深處長，再跑到附近的淋巴結，或經由血液和腹膜擴散。
+  src: [nci-causes, pdq]
+types:
+  - name: 腸型腺癌
+    nameEn: Intestinal type
+    text: 癌細胞還會排成管狀或腺體的樣子，分化較好，也就是長得比較像正常細胞。
+    src: [pdq]
+  - name: 瀰漫型腺癌
+    nameEn: Diffuse type
+    text: 癌細胞分化差，長得不像正常細胞，也不形成腺體，會散開來滲進胃壁。
+    src: [pdq]
+  - name: 胃食道接合處癌
+    nameEn: Gastroesophageal junction cancer
+    text: 長在胃和食道交界的位置。治療方式可能比照食道癌，要由多個專科一起討論。
+    src: [pdq]
+  - name: HER2 陽性
+    nameEn: HER2-positive
+    text: 癌細胞表面的 HER2 蛋白過多，可以使用對準 HER2 的藥。一項國際試驗檢測 3,665 名病人的腫瘤，22% 是陽性。
+    src: [pdq]
+  - name: CLDN18.2 陽性
+    nameEn: Claudin 18.2-positive
+    text: CLDN18.2 是胃黏膜細胞之間的連接蛋白，癌細胞常保留它，因此成為用藥的靶點。一項在中國和日本進行的試驗，篩檢 2,550 名病人，約 48% 是陽性。
+    src: [cldn-review, ghope]
+  - name: 微衛星不穩定（MSI-H／dMMR）
+    nameEn: Microsatellite instability-high
+    text: 細胞修補 DNA 錯誤的功能壞掉，累積大量突變。這類腫瘤可以考慮用免疫檢查點抑制劑。
+    src: [tcga, pdq]
+  - name: EB 病毒陽性
+    nameEn: Epstein-Barr virus-positive
+    text: 癌細胞裡有 EB 病毒，常見 PIK3CA 突變，PD-L1 和 PD-L2 的基因也常增加。
+    src: [tcga]
+causes:
+  - text: 幽門螺旋桿菌感染是主要的危險因子。衛福部指出，胃癌約有 8 到 9 成由它引起，台灣 20 歲以上的人約 30% 有感染。它會經由唾液、嘔吐物或糞便傳給別人。治療感染可以降低胃癌風險。
+    src: [mohw-hp, nci-causes]
+  - text: 有些胃部狀況會提高風險，包括萎縮性胃炎、腸上皮化生（胃黏膜變成像腸子的細胞）、惡性貧血和 EB 病毒感染。肥胖與胃食道逆流主要和胃上段的癌有關。
+    src: [nci-causes]
+  - text: 吸菸、少吃蔬菜水果，以及常吃高鹽、煙燻或保存不當的食物，可能提高風險。吸菸還會讓幽門螺旋桿菌的治療效果變差。
+    src: [nci-causes]
+  - text: 父母、手足或子女得過胃癌的人，風險較高。少數人帶有遺傳變異，例如 CDH1 變異引起的遺傳性瀰漫型胃癌，以及林奇症候群。
+    src: [nci-causes, pdq-genetics]
+signs:
+  - text: 早期多半沒有症狀。有症狀時，可能是消化不良、飯後脹氣、輕微噁心、食慾變差或火燒心，這些也常見於其他胃病。
+    src: [nci-symptoms]
+  - text: 癌擴散之後，可能出現血便、嘔吐、不明原因的體重減輕、胃痛、皮膚和眼白變黃、腹水或吞嚥困難。這些表現也可能來自別的疾病，需要檢查才能分辨。
+    src: [nci-symptoms]
+detection:
+  - text: 台灣的公費檢測：2026 年 1 月 1 日起，45 到 74 歲民眾終身可做一次「糞便抗原檢測胃幽門螺旋桿菌」。它找的是細菌，不是癌。陽性的人要回診，由醫師安排除菌治療或進一步檢查。
+    src: [mohw-hp]
+  - text: 篩檢能預防多少胃癌，證據還在累積。彰化的試驗把 24 萬名 50 到 69 歲的人隨機分組，其中約 15 萬人收到邀請並列入分析，比較「加做幽門螺旋桿菌檢測」與「只做大腸癌糞便潛血檢查」。兩組的胃癌發生率和死亡率沒有顯著差別；事後校正參加率等差異後，加做的一組胃癌發生率較低，死亡率仍然沒有差別。
+    src: [jama-hp]
+  - text: 確診要靠胃鏡。醫師用細長的內視鏡看胃壁，夾下一小塊組織，送到顯微鏡下檢查。同一塊組織可以檢查幽門螺旋桿菌，也可以檢查 HER2、PD-L1、微衛星不穩定等標記。
+    src: [nci-diagnosis]
+  - text: 確診後要弄清楚擴散到哪裡，常用電腦斷層、內視鏡超音波和正子掃描。有時還要做腹腔鏡：在肚皮開小洞，伸進鏡頭看腹腔裡有沒有轉移，並取樣檢查。
+    src: [nci-diagnosis]
+numbers:
+  - label: 台灣一年新診斷人數
+    value: 4,518 人
+    asOf: "2023"
+    src: registry
+    basis: official
+    note: 男性 2,589 人，女性 1,929 人
+  - label: 台灣年齡標準化發生率
+    value: 每 10 萬人 9.78 人
+    asOf: "2023"
+    src: registry
+    basis: official
+    note: 1987 年是有紀錄以來的高點，每 10 萬人 15.96 人
+  - label: 台灣診斷年齡中位數
+    value: 69 歲
+    asOf: "2023"
+    src: registry
+    basis: official
+  - label: 台灣 5 年存活率
+    value: 早期約 75% 以上，第 4 期不到 10%
+    asOf: 2026-01-27
+    src: mohw-hp
+    basis: official
+    note: 早期指第 0 期與第 1 期。衛福部新聞稿沒有寫明統計年份
+  - label: 美國 5 年相對存活率
+    value: 局限在胃 78.1%，擴散到附近淋巴結 39.0%，遠端轉移 8.1%
+    asOf: "2022"
+    src: seer
+    basis: official
+    note: 美國 SEER 資料，2016–2022 年診斷的病人，不是台灣數字
+care:
+  - when: 只在黏膜層的早期癌
+    text: 腫瘤小、分化好、沒有潰瘍，而且只在最表層時，淋巴結轉移的機會低，可以考慮用內視鏡把病灶切下來，保留整個胃。切下的組織如果發現侵犯較深或邊緣不乾淨，通常要再開刀。
+    src: [pdq]
+  - when: 第一期
+    text: 以手術為主，切除部分或全部的胃，並清除附近的淋巴結。已經有淋巴結轉移或侵犯肌肉層的人，會討論要不要加上化療或放射治療。
+    src: [pdq]
+  - when: 第二、三期，還能開刀
+    text: 手術之外要加上全身治療。歐美多在手術前後各做一段化療：716 人的 FLOT4 試驗中，新組合 FLOT 的整體存活時間中位數（一半的人活得比這更久）是 50 個月，舊組合 ECF／ECX 是 35 個月；FLOT 的嚴重感染、白血球低下、腹瀉和神經病變較多。也可以先開刀再化療：韓國、中國和台灣的 CLASSIC 試驗有 1,035 人，3 年沒有復發的比例是 74%，只開刀是 59%。美國和台灣還核准在 FLOT 之外加上免疫藥 durvalumab。
+    src: [pdq, fda-durva, tfda]
+  - when: 轉移或無法開刀，第一次用藥
+    text: 先驗標記再選藥。HER2 陰性的人，用化療加免疫檢查點抑制劑，美國把這項用途限定在 PD-L1 有表現的腫瘤；CLDN18.2 陽性的人，也可以用化療加 zolbetuximab。HER2 陽性的人，用化療加 trastuzumab，PD-L1 也有表現時可再加 pembrolizumab；美國在 2026 年又核准 zanidatamab 的組合，台灣還沒有。目標是延長生命和減輕症狀，長期緩解並不常見。
+    src: [pdq, us-label, fda-pembro-her2, fda-zani, tfda]
+  - when: 第一線治療後惡化
+    text: 腫瘤仍是 HER2 陽性的人，可用抗體藥物複合體（帶著化療藥的抗體）trastuzumab deruxtecan。微衛星不穩定的人，可用 pembrolizumab。其他人常用 paclitaxel 加 ramucirumab。用過兩種以上治療的人，還有口服化療 trifluridine／tipiracil。是否繼續用藥，要看體力和副作用。
+    src: [dg04, pdq]
+  - when: 阻塞、出血或疼痛
+    text: 腫瘤堵住胃的出入口時，可以放支架撐開，或手術繞道，讓病人能進食。放射治療可以減輕出血、疼痛和阻塞。
+    src: [pdq]
+treatments:
+  - kind: surgery
+    title: 內視鏡切除
+    text: 從口腔伸入內視鏡，把表層的病灶切下來，不必開腹。只適合淋巴結轉移機會很低的早期癌，之後要定期追蹤胃鏡。
+    src: [pdq, nci-treatment]
+  - kind: surgery
+    title: 胃切除手術
+    text: 依腫瘤位置切除部分的胃或整個胃，同時清除附近的淋巴結。全部切除時，外科醫師會把食道接到小腸，讓病人還能進食。
+    src: [nci-treatment, pdq]
+  - kind: chemo
+    title: 化學治療
+    text: 手術前後使用，目的是縮小腫瘤、減少復發；轉移時用來控制病情。常用 5-FU、capecitabine、S-1、含鉑藥物和 docetaxel。約 1% 到 2% 的人帶有 DPYD 基因變異，代謝 5-FU 類藥物的能力差，可能出現嚴重甚至致命的毒性。
+    src: [pdq]
+  - kind: immuno
+    title: 免疫檢查點抑制劑
+    text: 癌細胞會踩住免疫細胞的煞車，這類藥把煞車放開。1,581 人的 CheckMate 649 試驗中，nivolumab 加化療的整體存活時間中位數是 14.0 個月，只用化療是 11.3 個月；兩組各約 790 人，第 3、4 級（較嚴重）的副作用分別有 462 人和 341 人。免疫反應過強時，也可能傷到正常器官。
+    drugs: [nivolumab, pembrolizumab]
+    src: [pdq, fda-durva]
+  - kind: targeted
+    title: 抗 HER2 抗體
+    text: Trastuzumab 抓住癌細胞表面的 HER2，和化療一起用於 HER2 陽性的晚期胃癌。594 人的 ToGA 試驗中，加了 trastuzumab 的整體存活時間中位數是 13.8 個月，只用化療是 11.1 個月，兩組副作用的發生率沒有明顯差別。
+    drugs: [trastuzumab]
+    src: [pdq]
+  - kind: adc
+    title: 抗體藥物複合體（ADC）
+    text: 抗體帶著化療藥，找到 HER2 陽性的癌細胞再放藥。494 人的 DESTINY-Gastric04 試驗比較第二線治療，trastuzumab deruxtecan 的整體存活時間中位數是 14.7 個月，ramucirumab 加 paclitaxel 是 11.4 個月。用這個藥的人有 13.9% 出現間質性肺病或肺炎，多數較輕；對照組是 1.3%。
+    drugs: [trastuzumab-deruxtecan]
+    src: [dg04]
+  - kind: targeted
+    title: 抗 CLDN18.2 抗體
+    text: Zolbetuximab 抓住 CLDN18.2，和化療一起用於 HER2 陰性的晚期胃癌。565 人的 SPOTLIGHT 試驗中，病情沒有惡化的時間中位數是 10.61 個月，安慰劑加化療是 8.67 個月；507 人的 GLOW 試驗中，整體存活時間中位數是 14.39 個月，對照組是 12.16 個月。常見的嚴重副作用是嘔吐和噁心。
+    src: [pdq, fda-zolbe]
+  - kind: targeted
+    title: 抑制血管生成
+    text: Ramucirumab 擋住腫瘤長血管的訊號。665 人的 RAINBOW 試驗中，它加上 paclitaxel 的整體存活時間中位數是 9.6 個月，安慰劑加 paclitaxel 是 7.4 個月。嚴重的白血球低下、疲倦、高血壓和腹痛較多。
+    src: [pdq]
+taiwan:
+  - text: 健保有條件給付兩種第一線的選擇，都要和化療併用，而且只能擇一，失敗時不能互換。一是 nivolumab，用於沒有 HER2 過度表現、PD-L1 分數（CPS）5 以上的晚期胃癌；二是 zolbetuximab，2026 年 4 月起用於 CLDN18.2 陽性、HER2 陰性的胃腺癌。
+    src: [nhi-ici, nhi-zolbe]
+  - text: HER2 陽性的轉移性胃癌，健保給付 trastuzumab 加化療作為第一次化療。手術後的 S-1 輔助化療，以及兩種以上治療失敗後的 trifluridine／tipiracil，也有條件給付。腹膜轉移的病人在減積手術（盡量切掉看得到的腫瘤）時同時做腹腔溫熱化療，耗材也有條件給付；不過美國 NCI 仍把這種做法列為研究中。
+    src: [nhi-tras, nhi-s1, nhi-lonsurf, nhi-device, nci-treatment]
+  - text: 有些藥食藥署已核准用於胃癌，但健保署 2026-11-23 版規定沒有列入這項用途：手術前後的 durvalumab、和化療併用的 pembrolizumab 與 tislelizumab、第二線的 trastuzumab deruxtecan，以及 ramucirumab（健保只給付肝癌）。
+    src: [tfda, nhi-ici, nhi-tdxd, nhi-ramu]
+  - text: 到 2026 年 12 月，食藥署的藥品許可證資料集還查不到 zanidatamab 和 sonesitatug vedotin，表示這兩種新藥在台灣還沒有核准。
+    src: [tfda]
+research:
+  - title: 同時抓住 HER2 兩個位置的抗體
+    stage: new
+    text: Zanidatamab 是雙特異性抗體，一次抓住 HER2 的兩個不同位置。HERIZON-GEA-01 三期試驗中，zanidatamab 加 tislelizumab 和化療的 302 人，整體存活時間中位數是 26.4 個月；trastuzumab 加化療的 308 人是 19.2 個月。嚴重腹瀉較多，約 25% 對 13%。美國 FDA 在 2026 年 8 月 25 日核准用於第一線，台灣未核准。
+    src: [herizon, fda-zani]
+  - title: 把免疫治療提早到手術前後
+    stage: new
+    text: MATTERHORN 三期試驗讓 948 名可以開刀的病人，在 FLOT 化療之外加上 durvalumab 或安慰劑。加藥的一組死亡風險降低 22%（風險比 0.78），可能和治療有關的死亡是 1%，對照組不到 1%。美國在 2025 年 11 月核准，台灣的許可證也已列入這項用途。設計相近、改用 pembrolizumab 的 KEYNOTE-585 試驗，則沒有明顯延長「沒有復發或惡化的時間」。
+    src: [matterhorn, fda-durva, tfda, keynote585]
+  - title: 對準 CLDN18.2 的抗體藥物複合體
+    stage: review
+    text: CLARITY-Gastric01 三期試驗收治用過藥的病人。用過兩種以上治療的人，sonesitatug vedotin 的整體存活時間中位數是 10.0 個月，醫師選擇的治療是 5.0 個月；另一個主要目標「病情沒有惡化的時間」沒有達到統計顯著，噁心較多（54% 對 27%）。美國 FDA 在 2026 年 11 月給予優先審查，預計 2027 年第二季決定。
+    src: [clarity, sone-pr]
+  - title: CAR-T 細胞治療
+    stage: new
+    text: 取出病人的 T 細胞，改造成會認 CLDN18.2，再輸回體內。中國的二期試驗有 156 人，都用過至少兩種治療；用 satri-cel 的人，病情沒有惡化的時間中位數是 3.25 個月，用醫師選擇的藥是 1.77 個月。但用藥的人 99% 出現第 3 級以上不良事件，95% 出現細胞激素釋放症候群（免疫反應過強）。中國在 2026 年 6 月核准，是第一個用於實體腫瘤的 CAR-T。台灣未核准。
+    src: [satri, satri-cn, carsgen, tfda]
+  - title: 把化療藥直接放進腹腔
+    stage: phase3
+    text: 胃癌常轉移到腹膜，打點滴的化療不容易在那裡達到高濃度。中國的 DRAGON-01 試驗有 222 名腹膜轉移病人接受治療，加上腹腔內 paclitaxel 的整體存活時間中位數是 19.4 個月，只用一般化療是 13.9 個月，嚴重副作用沒有增加。試驗只在中國進行，對照組也沒有用現在常用的免疫治療。
+    src: [dragon01]
+  - title: 新藥往第一線移動
+    stage: phase3
+    text: 目前的試驗把已證實有效的藥提早使用。DESTINY-Gastric05 測試第一線就用 trastuzumab deruxtecan，預計 726 人；另一項試驗在化療加 pembrolizumab 之外，再加 zolbetuximab，預計 500 人。兩項在台灣都有試驗點，不過第二項的台灣試驗點已不再收新病人。主要結果都預計在 2028 年。
+    src: [ct-dg05, ct-zolbe]
+  - title: FGFR2b 抗體的挫折
+    stage: phase3
+    text: Bemarituzumab 對準 FGFR2b 蛋白。FORTITUDE-101 三期試驗初步分析時有存活好處，但追蹤愈久，好處愈小；加上免疫治療的另一項三期試驗，因為療效不足停止，第一線的開發也結束了。它提醒研究者，太早看的結果不一定站得住。
+    src: [fgfr2b]
+genes:
+  - symbol: ERBB2
+    text: 做出 HER2 蛋白。基因增加時，癌細胞表面的 HER2 過多，可用抗 HER2 藥物。
+    src: [pdq]
+  - symbol: CLDN18
+    text: 做出 CLDN18.2 蛋白，平時只出現在胃的上皮細胞，是新一代胃癌藥的靶點。
+    src: [cldn-review]
+  - symbol: CDH1
+    text: 讓細胞彼此黏住。天生帶有變異的人，容易得遺傳性瀰漫型胃癌；近年研究認為，發展成晚期癌的風險比過去估計的低。
+    src: [pdq-genetics, cdh1]
+  - symbol: MLH1
+    text: 修補 DNA 錯誤。天生的變異會造成林奇症候群，也會提高胃癌風險。
+    src: [pdq-genetics]
+  - symbol: PIK3CA
+    text: 在 EB 病毒陽性的胃癌反覆出現突變。
+    src: [tcga]
+  - symbol: RHOA
+    text: 在瀰漫型較多的一群胃癌（基因體穩定型）較常突變。
+    src: [tcga]
+  - symbol: FGFR2
+    text: 傳遞生長訊號的受體，部分胃癌有過度表現，是研究中的靶點。
+    src: [fgfr2b]
+registry: 胃
+trials:
+  cond: gastric cancer
+companies: [astellas, daiichi-sankyo, astrazeneca, beone, tty-biopharm]
+related: [esophageal-cancer, gist, marginal-zone-lymphoma, neuroendocrine-tumor, small-intestine-cancer]
+glossary: [biomarker, companion-diagnostic, checkpoint-inhibitor, monoclonal-antibody, bispecific-antibody, adc, car-t, overall-survival]
+sources:
+  - key: pdq
+    title: Gastric Cancer Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/stomach/hp/stomach-treatment-pdq
+    type: government
+    lang: en
+    published: "2025-02-21"
+    accessed: "2026-12-25"
+  - key: pdq-genetics
+    title: Genetics of Gastric Cancer (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/stomach/hp/gastric-genetics-pdq
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nci-causes
+    title: Stomach Cancer Causes and Risk Factors
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/stomach/causes-risk-factors
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nci-symptoms
+    title: Stomach Cancer Symptoms
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/stomach/symptoms
+    type: government
+    lang: en
+    published: "2024-10-30"
+    accessed: "2026-12-25"
+  - key: nci-diagnosis
+    title: Stomach Cancer Diagnosis
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/stomach/diagnosis
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nci-treatment
+    title: Stomach Cancer Treatment
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/stomach/treatment
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mohw-hp
+    title: 預防胃癌再升級 115年起全面推動公費「胃幽門螺旋桿菌」檢測
+    publisher: 衛生福利部（國民健康署）
+    url: https://www.mohw.gov.tw/cp-16-85266-1.html
+    type: government
+    lang: zh-TW
+    published: "2026-01-27"
+    accessed: "2026-12-25"
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: seer
+    title: "Cancer Stat Facts: Stomach Cancer"
+    publisher: 美國國家癌症研究所 SEER 計畫
+    url: https://seer.cancer.gov/statfacts/html/stomach.html
+    type: registry
+    lang: en
+    published: "2026"
+    accessed: "2026-12-25"
+  - key: jama-hp
+    title: "Screening for Helicobacter pylori to Prevent Gastric Cancer: A Pragmatic Randomized Clinical Trial"
+    publisher: JAMA（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/39348147/
+    type: paper
+    lang: en
+    published: "2024-11-19"
+    accessed: "2026-12-25"
+  - key: tcga
+    title: Comprehensive molecular characterization of gastric adenocarcinoma
+    publisher: Nature（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/25079317/
+    type: paper
+    lang: en
+    published: "2014-09-11"
+    accessed: "2026-12-25"
+  - key: cldn-review
+    title: "Claudin-18.2 in Gastric and Gastroesophageal Junction Adenocarcinoma: From Biology to Therapeutic Targeting"
+    publisher: Targeted Oncology（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/42599559/
+    type: paper
+    lang: en
+    published: "2026-09"
+    accessed: "2026-12-25"
+  - key: cdh1
+    title: Advancing the Evaluation and Management of CDH1-Associated Gastric Cancer
+    publisher: Journal of the National Comprehensive Cancer Network（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/40203872/
+    type: paper
+    lang: en
+    published: "2025-04"
+    accessed: "2026-12-25"
+  - key: dg04
+    title: Trastuzumab Deruxtecan or Ramucirumab plus Paclitaxel in Gastric Cancer（DESTINY-Gastric04）
+    publisher: New England Journal of Medicine（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/40454632/
+    type: paper
+    lang: en
+    published: "2025-07-24"
+    accessed: "2026-12-25"
+  - key: herizon
+    title: Zanidatamab with and without Tislelizumab in HER2-Positive Gastroesophageal Cancer（HERIZON-GEA-01）
+    publisher: New England Journal of Medicine（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/42202319/
+    type: paper
+    lang: en
+    published: "2026-05-28"
+    accessed: "2026-12-25"
+  - key: fda-zani
+    title: FDA approves zanidatamab-hrii and tislelizumab-jsgr for HER2-positive gastric, gastroesophageal junction, or esophageal adenocarcinoma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-zanidatamab-hrii-and-tislelizumab-jsgr-her2-positive-gastric-gastroesophageal-junction
+    type: regulator
+    lang: en
+    published: "2026-08-25"
+    accessed: "2026-12-25"
+  - key: fda-pembro-her2
+    title: FDA approves pembrolizumab for HER2 positive gastric or gastroesophageal junction adenocarcinoma expressing PD-L1 (CPS ≥1)
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-pembrolizumab-her2-positive-gastric-or-gastroesophageal-junction-adenocarcinoma
+    type: regulator
+    lang: en
+    published: "2025-03-19"
+    accessed: "2026-12-25"
+  - key: us-label
+    title: openFDA：Keytruda 美國仿單（適應症 1.10 胃癌）
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=set_id:%229333c79b-d487-4538-a9f0-71b91a02b287%22&limit=1
+    type: regulator
+    lang: en
+    published: "2026-10-16"
+    accessed: "2026-12-25"
+  - key: fda-zolbe
+    title: FDA approves zolbetuximab-clzb with chemotherapy for gastric or gastroesophageal junction adenocarcinoma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-zolbetuximab-clzb-chemotherapy-gastric-or-gastroesophageal-junction-adenocarcinoma
+    type: regulator
+    lang: en
+    published: "2024-10-18"
+    accessed: "2026-12-25"
+  - key: matterhorn
+    title: "Perioperative durvalumab plus FLOT for resectable gastric and gastro-oesophageal junction adenocarcinoma (MATTERHORN): final overall survival"
+    publisher: The Lancet（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/42716074/
+    type: paper
+    lang: en
+    published: "2026-09-19"
+    accessed: "2026-12-25"
+  - key: fda-durva
+    title: FDA approves durvalumab for resectable gastric or gastroesophageal junction adenocarcinoma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-durvalumab-resectable-gastric-or-gastroesophageal-junction-adenocarcinoma
+    type: regulator
+    lang: en
+    published: "2025-11-25"
+    accessed: "2026-12-25"
+  - key: keynote585
+    title: "KEYNOTE-585 Fails While Matterhorn Succeeds in Gastric Cancer: What Lessons Can We Learn?"
+    publisher: Journal of Clinical Oncology（PubMed）
+    url: https://pubmed.ncbi.nlm.nih.gov/40829094/
+    type: paper
+    lang: en
+    published: "2025-10-10"
+    accessed: "2026-12-25"
+  - key: clarity
+    title: CLARITY-Gastric01 Shows OS Benefit With Sonesitatug Vedotin in Pretreated CLDN18.2+ Gastroesophageal Carcinoma
+    publisher: OncLive
+    url: https://www.onclive.com/view/clarity-gastric01-shows-os-benefit-with-sonesitatug-vedotin-in-pretreated-cldn18-2-gastroesophageal-carcinoma
+    type: news
+    lang: en
+    published: "2026-10-25"
+    accessed: "2026-12-25"
+    note: 2026 年歐洲腫瘤醫學會年會（ESMO）發表的試驗結果
+  - key: sone-pr
+    title: FDA Grants Priority Review to Sonesitatug Vedotin in CLDN18.2+ Gastroesophageal Cancer
+    publisher: OncLive
+    url: https://www.onclive.com/view/fda-grants-priority-review-to-sonesitatug-vedotin-in-cldn18-2-gastroesophageal-cancer
+    type: news
+    lang: en
+    published: "2026-11-19"
+    accessed: "2026-12-25"
+  - key: ghope
+    title: Arcotatug Tavatecan Improves Survival in CLDN18.2+ Advanced Gastric or GEJ Adenocarcinoma（G-HOPE-001）
+    publisher: OncLive
+    url: https://www.onclive.com/view/arcotatug-tavatecan-improves-survival-in-cldn18-2-advanced-gastric-or-gej-adenocarcinoma
+    type: news
+    lang: en
+    published: "2026-10-23"
+    accessed: "2026-12-25"
+  - key: satri
+    title: "Claudin-18 isoform 2-specific CAR T-cell therapy (satri-cel) versus treatment of physician's choice (CT041-ST-01)"
+    publisher: The Lancet（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/40460847/
+    type: paper
+    lang: en
+    published: "2025-06-07"
+    accessed: "2026-12-25"
+  - key: satri-cn
+    title: China Approves World's First CAR T-Cell Therapy for Solid Tumors
+    publisher: Association for the Advancement of Blood & Biotherapies（AABB）
+    url: https://www.aabb.org/news-resources/news/article/2026/07/01/china-approves-world-s-first-car-t-cell-therapy-for-solid-tumors
+    type: association
+    lang: en
+    published: "2026-07-01"
+    accessed: "2026-12-25"
+  - key: carsgen
+    title: CARsgen Therapeutics Announces 2026 Interim Results
+    publisher: 科濟藥業（CARsgen Therapeutics）
+    url: https://www.carsgen.com/en/news/20260819/
+    type: press-release
+    lang: en
+    published: "2026-08-19"
+    accessed: "2026-12-25"
+  - key: dragon01
+    title: "Intraperitoneal and Intravenous Paclitaxel Plus S-1 for Gastric Cancer With Peritoneal Metastasis（DRAGON-01）"
+    publisher: JAMA Oncology（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/42166134/
+    type: paper
+    lang: en
+    published: "2026-07-01"
+    accessed: "2026-12-25"
+  - key: ct-dg05
+    title: Study of T-DXd, Chemotherapy, Pembrolizumab, and Trastuzumab in First-Line Metastatic HER2-Positive Gastric or GEJ Cancer（NCT06731478）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06731478
+    type: registry
+    lang: en
+    published: "2026-12-15"
+    accessed: "2026-12-25"
+  - key: ct-zolbe
+    title: A Study of Zolbetuximab Together With Pembrolizumab and Chemotherapy in Adults With Gastric Cancer（NCT06901531）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06901531
+    type: registry
+    lang: en
+    published: "2026-12-02"
+    accessed: "2026-12-25"
+  - key: fgfr2b
+    title: "FGFR2b as a Therapeutic Biomarker in Gastric Cancer: Lessons from Bemarituzumab"
+    publisher: Current Oncology Reports（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/42931855/
+    type: paper
+    lang: en
+    published: "2026-10-26"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: nhi-ici
+    title: 藥品給付規定 9.69 免疫檢查點抑制劑（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.69
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: 只引用網頁逐字轉載的健保署條文
+  - key: nhi-zolbe
+    title: 藥品給付規定 9.133 Zolbetuximab（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.133
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: 只引用網頁逐字轉載的健保署條文
+  - key: nhi-tras
+    title: 藥品給付規定 9.18 Trastuzumab（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.18
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: 只引用網頁逐字轉載的健保署條文
+  - key: nhi-s1
+    title: 藥品給付規定 9.46 Tegafur／gimeracil／oteracil 複方製劑（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.46
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: 只引用網頁逐字轉載的健保署條文
+  - key: nhi-lonsurf
+    title: 藥品給付規定 9.66 Trifluridine／tipiracil（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.66
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: 只引用網頁逐字轉載的健保署條文
+  - key: nhi-tdxd
+    title: 藥品給付規定 9.115 Trastuzumab deruxtecan（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.115
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: 只引用網頁逐字轉載的健保署條文
+  - key: nhi-ramu
+    title: 藥品給付規定 9.92 Ramucirumab（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.92
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: 只引用網頁逐字轉載的健保署條文
+  - key: nhi-device
+    title: 全民健康保險藥物給付項目及支付標準附件七：特殊材料給付規定（T301-1 腹腔內溫熱化療）
+    publisher: 衛生福利部（全國法規資料庫）
+    url: https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000423553&lan=C
+    type: law
+    lang: zh-TW
+    published: "2026-08-24"
+    accessed: "2026-12-25"
+    note: 收錄 2026 年 1 月公告內容，之後的異動以健保署公告為準
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: cancer-writer-4
+  checkedBy: cancer-checker-4
+  checkedOn: "2026-12-25"
+  notes: 補上 HER2 陰性免疫治療在美國的 PD-L1 限制、durvalumab 與 zanidatamab 的核准現況、satri-cel 的對照組與副作用、台灣試驗點狀態；彰化試驗補實際分析人數；健保未列入的藥加上 tislelizumab

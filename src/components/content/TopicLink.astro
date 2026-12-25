@@ -1,0 +1,11 @@
+---
+/** 連到基因主題：<TopicLink id="crispr-cas" /> */
+import { getEntry } from 'astro:content';
+import { topicHref } from '../../lib/paths';
+interface Props {
+  id: string;
+}
+const e = await getEntry('gene-topics', Astro.props.id);
+---
+
+{e ? <a href={topicHref(e.id)}>{Astro.slots.has('default') ? <slot /> : e.data.title}</a> : Astro.slots.has('default') ? <slot /> : <span>{Astro.props.id}</span>}

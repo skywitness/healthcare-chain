@@ -1,0 +1,126 @@
+---
+/** 癌症總覽：可轉動的人體、台灣人數排名、全部癌症清單、入口。 */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/ui/PageHero.astro';
+import MedicalNotice from '../../components/shared/MedicalNotice.astro';
+import OrganPicture from '../../components/anatomy/OrganPicture.astro';
+import Stage3D from '../../components/scene/Stage3D.astro';
+import ConditionList from '../../components/condition/ConditionList.astro';
+import registry from '../../data/cancer-registry.json';
+import { atlasData } from '../../lib/atlas';
+import { safeCollection } from '../../lib/collections';
+import { CANCER_GROUPS } from '../../lib/conditions';
+import { LIVE } from '../../lib/live';
+import { conditionHref, withBase } from '../../lib/paths';
+
+const all = (await safeCollection('conditions')).filter((e) => e.data.kind === 'cancer').sort((a, b) => a.data.nameZh.localeCompare(b.data.nameZh, 'zh-Hant-TW'));
+type S = { n: number };
+const sites = registry.sites as unknown as Record<string, { all: S; m: S; f: S }>;
+/** registry class → page that covers it, for the ranking (the class can be wider than the page) */
+const PAGE: Record<string, string> = { '肺、支氣管及氣管': 'non-small-cell-lung-cancer', 結直腸: 'colorectal-cancer', 女性乳房: 'breast-cancer', 肝及肝內膽管: 'liver-cancer', 攝護腺: 'prostate-cancer', '口腔、口咽及下咽': 'oral-cancer', 甲狀腺: 'thyroid-cancer', 胃: 'gastric-cancer', 子宮體: 'endometrial-cancer', 胰: 'pancreatic-cancer', 非何杰金氏淋巴瘤: 'diffuse-large-b-cell-lymphoma', 食道: 'esophageal-cancer', 白血病: 'acute-myeloid-leukemia', 膀胱: 'bladder-cancer', 皮膚: 'basal-cell-carcinoma' };
+const byId = new Map(all.map((e) => [e.id, e]));
+const total = sites['全癌症']!.all.n;
+const rank = Object.entries(sites).filter(([k]) => k !== '全癌症').map(([k, v]) => ({ k, n: v.all.n || v.m.n + v.f.n })).sort((a, b) => b.n - a.n).slice(0, 12);
+const doors = [
+  ...(LIVE.cancerBasics ? [{ href: '/cancers/basics/', t: '先看懂癌症', s: '癌症怎麼開始、怎麼擴散、免疫系統為什麼沒有擋住，用互動圖解一步步看。' }] : []),
+  { href: '/cancers/treatments/', t: '治療方式對照', s: '每一種癌症現在用哪些治療，一張表看完。' },
+  { href: '/cancers/research/', t: '研究走到哪裡', s: '全部癌症正在研究的方向，依階段排列。' },
+];
+---
+
+<BaseLayout title="癌症" description={`${all.length} 種癌症：是什麼、怎麼發現、現在怎麼治療、研究走到哪裡，加上台灣 1979 到 ${registry.last} 年的發生率變化與進行中的試驗。`} breadcrumbs={[{ label: '癌症' }]} section="cancers">
+  <PageHero title="癌症" lede={`${all.length} 種癌症，每一種都說明：是什麼、怎麼發現、現在怎麼治療、研究走到哪裡。`} accent="var(--hue-pharma)" class="ci-hero">
+    <div slot="art" class="ci-art"><OrganPicture id="cell-cancer" alt="" eager /></div>
+  </PageHero>
+  <div class="container">
+    <MedicalNotice />
+    <nav class="ci-doors" aria-label="癌症主題">{doors.map((d) => <a href={withBase(d.href)}><b>{d.t}</b><span>{d.s}</span></a>)}</nav>
+
+    <h2 id="body">從身體找</h2>
+    <Stage3D id="body-atlas" height="tall" data={atlasData(all)} caption="點選器官，會列出相關的癌症。不方便使用 3D 的話，下面的清單有全部連結。" />
+
+    <h2 id="taiwan">台灣最多人得的癌症</h2>
+    <p class="ci-note">{registry.last} 年新確診的癌症共 {total.toLocaleString('zh-TW')} 人。這是國健署癌症登記的分類，一類可能包含好幾種癌症。</p>
+    <ol class="ci-rank">
+      {rank.map((r) => {
+        const e = byId.get(PAGE[r.k] ?? '');
+        return <li style={`--v:${r.n / rank[0]!.n}`}>{e ? <a href={conditionHref(e)}>{r.k}</a> : <span>{r.k}</span>}<i aria-hidden="true" /><b>{r.n.toLocaleString('zh-TW')}</b></li>;
+      })}
+    </ol>
+    <p class="ci-note">資料來源：<a href={registry.source.url} rel="noopener noreferrer">{registry.source.label}</a>。</p>
+
+    <h2 id="all">全部癌症</h2>
+    <ConditionList entries={all} groups={CANCER_GROUPS} unit="種" placeholder="搜尋癌症、英文名或基因，例如：肺癌、lymphoma、EGFR" />
+  </div>
+</BaseLayout>
+
+<style>
+  .ci-art {
+    inline-size: min(100%, 19rem);
+    margin-inline: auto;
+  }
+  h2 {
+    margin-block: var(--space-8) var(--space-4);
+  }
+  .ci-doors {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    gap: var(--space-4);
+  }
+  .ci-doors a {
+    display: grid;
+    gap: var(--space-2);
+    padding: var(--space-5);
+    border-radius: var(--radius-l);
+    background: color-mix(in oklab, var(--hue-pharma) var(--room-tint), var(--room-base));
+    color: var(--c-fg);
+    text-decoration: none;
+    line-height: 1.7;
+  }
+  .ci-doors b {
+    font-size: var(--fs-l);
+  }
+  .ci-doors a:hover b {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  .ci-note {
+    max-inline-size: 44em;
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+    line-height: 1.8;
+  }
+  .ci-rank {
+    display: grid;
+    gap: 2px;
+    margin: var(--space-4) 0;
+    padding: 0;
+    list-style: none;
+  }
+  .ci-rank li {
+    display: grid;
+    grid-template-columns: minmax(8.5rem, 15rem) 1fr;
+    align-items: center;
+    column-gap: var(--space-4);
+    position: relative;
+    min-block-size: 2.4rem;
+  }
+  .ci-rank i {
+    grid-column: 2;
+    grid-row: 1;
+    inline-size: calc((100% - 5rem) * var(--v));
+    block-size: 1.35rem;
+    border-radius: 0 4px 4px 0;
+    background: var(--chart-1);
+  }
+  .ci-rank b {
+    grid-column: 2;
+    grid-row: 1;
+    margin-inline-start: calc((100% - 5rem) * var(--v) + 0.6rem);
+    font-variant-numeric: tabular-nums;
+  }
+  .ci-rank :is(a, span) {
+    grid-column: 1;
+    line-height: 1.5;
+  }
+</style>

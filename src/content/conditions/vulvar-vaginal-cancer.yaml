@@ -1,0 +1,261 @@
+kind: cancer
+nameZh: 外陰癌與陰道癌
+nameEn: Vulvar and vaginal cancer
+aliases:
+  - 外陰癌
+  - 陰道癌
+group: breast-women
+depth: short
+codes:
+  icd10: [C51, C52]
+spot: f-torso-uterus
+picture: female-pelvis
+oneLiner: 女性外生殖器或陰道表面細胞長出的少見癌症，年長者較多
+summary: 外陰癌長在大小陰唇等外生殖器，陰道癌長在陰道壁，兩種都少見。台灣 2023 年連同少數其他部位共 202 人，年齡中位數 69 歲。一群和 HPV 感染有關，另一群和長期皮膚發炎有關，預後較差。外陰癌以手術為主，陰道癌多半用放射線治療。因為病人少，大型試驗很少，晚期用藥多半借用子宮頸癌的經驗。
+mechanism:
+  text: 外陰和陰道表面都是扁平的鱗狀細胞，九成以上的外陰癌和八到九成的陰道癌從這種細胞長出來。一條路是高危險型 HPV 長期感染，先變成癌前病變，再變成癌。另一條路和 HPV 無關，在慢性發炎的皮膚上發生，常帶有 TP53 突變。
+  src: [pdq-vulvar, pdq-vaginal, genomics]
+types:
+  - name: 和 HPV 有關的外陰癌
+    nameEn: HPV-associated vulvar carcinoma
+    text: 病人較年輕，預後較好。占外陰癌的比例，美國的估計從不到四成到約七成都有。一項研究裡，第一期病人 10 年內沒有死於這個癌症的比例為 93%。
+    src: [molecular, genomics, nci-hpv]
+  - name: 和 HPV 無關的外陰癌
+    nameEn: HPV-independent vulvar carcinoma
+    text: 年長者較多，容易復發。同一項研究裡，帶有 p53 突變的第一期病人，10 年內沒有死於這個癌症的比例只有 58%。
+    src: [molecular, genomics]
+  - name: 陰道癌
+    nameEn: Vaginal cancer
+    text: 八到九成是鱗狀細胞癌，約 75% 和 HPV 有關。腫瘤如果同時長到子宮頸，會歸為子宮頸癌。
+    src: [pdq-vaginal, nci-hpv]
+causes:
+  - text: 高危險型 HPV 長期感染和年齡增加是主要風險。切除過子宮的人，也比較容易得陰道癌。
+    src: [pdq-vulvar, pdq-vaginal]
+signs:
+  - text: 外陰癌可能有腫塊或傷口、搔癢、出血、疼痛。陰道癌可能有不正常出血、性行為疼痛、骨盆痛、陰道腫塊，或排尿疼痛、便秘。陰道癌早期可能沒有症狀。
+    src: [pdq-vulvar, pdq-vaginal]
+detection:
+  - text: 沒有標準的篩檢方法。抹片不是用來找這兩種癌症，只偶爾會發現陰道癌。確診要切片，也要檢查子宮頸，確定腫瘤不是從那裡來的。
+    src: [nci-hpv, pdq-vaginal]
+numbers:
+  - label: 台灣一年新確診人數
+    value: 202 人
+    asOf: '2023'
+    src: registry
+    note: 國健署的「其他女性生殖器官」類別，包含外陰、陰道、胎盤與其他部位；其中鱗狀細胞癌 113 人
+    basis: official
+  - label: 美國外陰癌的五年相對存活率
+    value: 局限在外陰 85.5%、擴散到附近 51.4%、遠端轉移 20.8%
+    asOf: '2022'
+    src: seer
+    note: 美國 SEER 2016 到 2022 年的病人
+    basis: official
+  - label: 美國陰道癌的五年相對存活率
+    value: 局限在陰道 76%、擴散到附近 59%、遠端轉移 24%
+    asOf: '2021'
+    src: acs-vaginal
+    note: 美國 SEER 2015 到 2021 年的病人
+    basis: official
+care:
+  - when: 還在局部，外陰癌
+    text: 切除腫瘤和周圍一圈正常皮膚，並檢查鼠蹊部淋巴結，因為有沒有轉移到那裡最影響預後。切不乾淨或淋巴結有轉移時，加放射線治療。
+    src: [pdq-vulvar, postop]
+  - when: 還在局部，陰道癌
+    text: 很早期可以選放射線或手術。範圍較大時，標準治療是放射線，有時比照子宮頸癌，同時加化學治療。
+    src: [pdq-vaginal]
+  - when: 轉移或復發
+    text: 沒有公認的標準用藥，多半借用子宮頸癌的化學治療組合。局部復發有時還能再切除或照放射線。
+    src: [pdq-vulvar, pdq-vaginal, ca-review]
+treatments:
+  - kind: surgery
+    title: 手術與哨兵淋巴結
+    text: 現在盡量縮小切除範圍。腫瘤小於 4 公分、檢查看不出淋巴結轉移的外陰癌，可以先切哨兵淋巴結，也就是癌細胞最先會到的那幾顆；沒有癌細胞就不必清除整片鼠蹊部淋巴結。只切哨兵淋巴結的人約 2% 有慢性淋巴水腫，再清除整片的人約 25%。
+    src: [pdq-vulvar]
+  - kind: radiation
+    title: 放射線加化學治療
+    text: 用在無法手術的人。一項二期試驗裡，52 名局部晚期外陰癌病人同時接受化學治療和放射線，73% 治療後找不到癌細胞，但試驗沒有對照組。血球減少和皮膚發炎是最常見的嚴重副作用。
+    src: [gog279]
+  - kind: drug
+    title: 癌前病變：imiquimod 乳膏
+    text: 塗在患部，刺激免疫系統去清除病變。奧地利隨機試驗有 110 名外陰高度癌前病變病人，半年後病變消失的比例為 80%，手術為 79%；之後復發的比例為 33% 對 20%，差別未達統計顯著。台灣沒有核准這個用途，只核准治療生殖器疣等。
+    src: [pitvin, pitvin-long, imiquimod, tfda]
+taiwan:
+  - text: 台灣核准的九價 HPV 疫苗，用途包括預防外陰癌和陰道癌，國中男女生可以公費接種。
+    src: [tfda, hpa-hpv]
+research:
+  - title: 放射線加免疫治療
+    stage: phase2
+    text: 24 名無法手術的外陰癌病人，在放射線和化學治療之外加上 pembrolizumab，75% 腫瘤明顯縮小，半年沒有復發的比例為 70%。這是 2025 年公布的小型試驗，沒有對照組。
+    src: [pembro-rt]
+  - title: 哨兵淋巴結有轉移，能不能不清除
+    stage: phase2
+    text: GROINSS-V III 試驗讓哨兵淋巴結轉移超過 2 毫米的外陰癌病人，改用放射線加化學治療，看鼠蹊部會不會復發。先前的試驗只用放射線，有 22% 在鼠蹊部復發。這次預計收 157 人，2028 年有主要結果。
+    src: [groinss3, postop]
+genes:
+  - symbol: TP53
+    text: 和 HPV 無關的外陰癌約 83% 有變化，和 HPV 有關的只有 6%。
+    src: [genomics]
+  - symbol: PIK3CA
+    text: 和 HPV 有關的外陰癌約 31% 有變化，會讓生長訊號變強。
+    src: [genomics]
+registry: 其他女性生殖器官
+trials:
+  cond: '"vulvar cancer" OR "vaginal cancer"'
+related: [cervical-cancer, anal-cancer, penile-cancer, melanoma]
+glossary: [vaccine, checkpoint-inhibitor, control-group, mutation]
+sources:
+  - key: pdq-vulvar
+    title: Vulvar Cancer Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/vulvar/hp/vulvar-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-05-14'
+    accessed: '2026-12-25'
+  - key: pdq-vaginal
+    title: Vaginal Cancer Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/vaginal/hp/vaginal-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-04-03'
+    accessed: '2026-12-25'
+  - key: nci-hpv
+    title: HPV and Cancer
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/about-cancer/causes-prevention/risk/infectious-agents/hpv-and-cancer
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: seer
+    title: 'Cancer Stat Facts: Vulvar Cancer'
+    publisher: 美國國家癌症研究所 SEER 計畫
+    url: https://seer.cancer.gov/statfacts/html/vulva.html
+    type: dataset
+    lang: en
+    accessed: '2026-12-25'
+  - key: acs-vaginal
+    title: Survival Rates for Vaginal Cancer
+    publisher: 美國癌症協會（ACS）
+    url: https://www.cancer.org/cancer/types/vaginal-cancer/detection-diagnosis-staging/survival-rates.html
+    type: association
+    lang: en
+    published: '2026-10-23'
+    accessed: '2026-12-25'
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+    note: 組織形態見 112 年癌症登記報告第 80 到 81 頁：https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+  - key: hpa-hpv
+    title: 男孩女孩齊接種 HPV遠離我 公費人類乳突病毒（HPV）疫苗擴大施打
+    publisher: 衛生福利部國民健康署
+    url: https://www.mohw.gov.tw/cp-16-83470-1.html
+    type: government
+    lang: zh-TW
+    published: '2025-08-12'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: ca-review
+    title: Comprehensive management of vulvovaginal cancers
+    publisher: 'CA: A Cancer Journal for Clinicians'
+    url: https://pubmed.ncbi.nlm.nih.gov/40377134/
+    type: paper
+    lang: en
+    published: '2025-05-16'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: molecular
+    title: Prognostic implications of HPV and TP53 status in early-stage vulvar squamous cell carcinoma
+    publisher: Gynecologic Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42743681/
+    type: paper
+    lang: en
+    published: '2026-09-15'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要。回顧性研究，176 名第一期病人
+  - key: genomics
+    title: 'Vulvar Squamous Cell Carcinoma: Comprehensive Genomic Profiling of HPV+ Versus HPV- Forms Reveals Distinct Sets of Potentially Actionable Molecular Targets'
+    publisher: JCO Precision Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/32923875/
+    type: paper
+    lang: en
+    published: '2020-06-16'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要，280 名病人
+  - key: postop
+    title: Postoperative management of vulvar cancer
+    publisher: International Journal of Gynecological Cancer
+    url: https://pubmed.ncbi.nlm.nih.gov/35256421/
+    type: paper
+    lang: en
+    published: 2022-03
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: gog279
+    title: 'Phase II Trial of Cisplatin, Gemcitabine, and Intensity-Modulated Radiation Therapy for Locally Advanced Vulvar Squamous Cell Carcinoma: NRG Oncology/GOG Study 279'
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/38574312/
+    type: paper
+    lang: en
+    published: '2024-04-04'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: pitvin
+    title: 'Topical imiquimod versus surgery for vulvar intraepithelial neoplasia: a multicentre, randomised, phase 3, non-inferiority trial'
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/35483400/
+    type: paper
+    lang: en
+    published: '2022-04-25'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: pitvin-long
+    title: 'Risk factors for recurrence of vulvar high-grade squamous intra-epithelial lesions: long-term follow-up of the PITVIN Study'
+    publisher: International Journal of Gynecological Cancer
+    url: https://pubmed.ncbi.nlm.nih.gov/41791272/
+    type: paper
+    lang: en
+    published: '2026-02-11'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: imiquimod
+    title: Imiquimod Topical
+    publisher: MedlinePlus（美國國家醫學圖書館）
+    url: https://medlineplus.gov/druginfo/meds/a698010.html
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: pembro-rt
+    title: Pembrolizumab Plus Chemoradiation Hits ORR End Point in Unresectable Vulvar Cancer
+    publisher: OncLive
+    url: https://www.onclive.com/view/pembrolizumab-plus-chemoradiation-hits-orr-end-point-in-unresectable-vulvar-cancer
+    type: news
+    lang: en
+    published: '2025-06-20'
+    accessed: '2026-12-25'
+  - key: groinss3
+    title: GROINSS-V III（NCT05076942）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05076942
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-2
+  checkedBy: cancer-checker-2
+  checkedOn: '2026-12-25'
+  notes: 逐條打開來源核對。修正 HPV 相關比例的說法、陰道癌同步化療的程度與 pembrolizumab 試驗的描述，補上放射線加化療的副作用，刪去一個基因以縮短篇幅

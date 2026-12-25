@@ -1,0 +1,315 @@
+kind: cancer
+nameZh: 髓母細胞瘤
+nameEn: Medulloblastoma
+aliases:
+  - MB
+  - 髓芽細胞瘤
+group: childhood
+depth: short
+codes:
+  icd10:
+    - C71.6
+  orpha:
+    - 616
+spot: m-head-brain
+picture: brain-inside
+oneLiner: 長在小腦的惡性腦瘤，七成發生在兒童，存活率依基因分群差很多
+summary: 髓母細胞瘤長在小腦，是兒童常見的惡性腦瘤，約三成病人是成人。它長得快，容易沿著腦脊髓液擴散到脊髓。三歲以上的標準治療是手術、全腦全脊髓放射治療，再加化療。存活率從三成到九成都有，主要看是哪一群，以及診斷時有沒有擴散。存活的人常留下聽力、學習和荷爾蒙方面的後遺症，所以現在的研究方向有兩個：低風險的減少治療，高風險的找新藥。
+mechanism:
+  text: 腫瘤來自小腦發育時留下的胚胎型細胞。依基因可以分成四群，起因各不相同：有的是 WNT 或 SHH 這兩條管發育的訊號關不掉，有的是 MYC 等生長基因過度活躍。同樣叫髓母細胞瘤，不同群的存活率差很多，治療強度也跟著不同。
+  src:
+    - nci-mb
+    - pdq-mb
+types:
+  - name: WNT 型
+    nameEn: WNT-activated
+    text: 約占一成，多見於較大的兒童，很少擴散。預後最好，五年存活率超過九成。
+    src:
+      - pdq-mb
+      - wnt-review
+  - name: SHH 型
+    nameEn: SHH-activated
+    text: 約占四分之一，多見於三歲以下的幼兒，以及青少年和成人。TP53 沒有異常的預後較好；有 TP53 異常的，五年存活率不到三成。
+    src:
+      - pdq-mb
+  - name: 第 3 群
+    nameEn: Group 3
+    text: 約占四分之一，男孩較多。MYC 基因大量增加的，五年存活率不到一半；沒有的，和多數病人差不多。
+    src:
+      - pdq-mb
+  - name: 第 4 群
+    nameEn: Group 4
+    text: 最常見，約占四成，男孩較多，復發的時間通常比較晚。
+    src:
+      - pdq-mb
+causes:
+  - text: 多數找不到原因。約 5% 的病人天生帶有癌症相關基因變異，例如 APC、PTCH1、SUFU、TP53、BRCA2 和 PALB2。SHH 型的比例更高，所以會建議遺傳諮詢。
+    src:
+      - pdq-mb
+signs:
+  - text: 多半因為塞住腦脊髓液、腦壓升高：早上起床時頭痛、嘔吐、嗜睡，加上走路不穩。通常在症狀出現後兩到三個月內診斷。嬰兒可能只是活動力差、發育倒退或頭圍變大。
+    src:
+      - pdq-mb
+detection:
+  - text: 做腦和整條脊椎的磁振造影（MRI），看有沒有擴散。手術後再抽腦脊髓液找癌細胞，並把腫瘤送基因檢查，分出是哪一群。
+    src:
+      - pdq-mb
+numbers:
+  - label: 台灣一年新診斷，腦部胚胎性瘤
+    value: 21 人
+    asOf: '2023'
+    src: hpa-report
+    note: 所有年齡，男性 12 人、女性 9 人。包含髓母細胞瘤和其他較少見的胚胎性瘤。
+    basis: official
+  - label: 美國兒童五年相對存活率
+    value: 65.3%
+    asOf: '2021'
+    src: cbtrus
+    note: 2004–2021 年診斷，0–14 歲，包含髓母細胞瘤和其他預後較差的胚胎性瘤。
+    basis: official
+care:
+  - when: 三歲以上，一般風險
+    text: 指腫瘤幾乎切光、沒有擴散。手術後做較低劑量的全腦全脊髓放射治療，再加強照射腫瘤位置，接著化療。五年沒有復發的比例約 70% 到 85%。
+    src:
+      - pdq-mb
+  - when: 三歲以上，高風險
+    text: 指已經擴散、殘留較多，或細胞特別惡性。同樣是手術、放射治療和化療，但放射劑量較高。五到七成的人能長期控制。
+    src:
+      - pdq-mb
+  - when: 三歲以下
+    text: 放射線會傷害發育中的腦，所以先用較強的化療，盡量延後或不做放射治療。SHH 型和特定細胞型態的幼兒，效果特別好。
+    src:
+      - pdq-mb
+  - when: 復發
+    text: 沒有標準治療。做過放射治療和化療的孩子，八成以上兩年內會再惡化。105 人的隨機試驗裡（也收了其他胚胎性瘤），temozolomide 和 irinotecan 再加 bevacizumab，存活中位數 19 個月，沒有加是 13 個月；兩組副作用相近，各有 1 人腦出血。
+    src:
+      - pdq-mb
+      - bev-cog
+treatments:
+  - kind: surgery
+    title: 手術
+    text: 盡量切除，也讓腦脊髓液恢復流通。約四分之一的孩子手術後一兩天會暫時不說話、走路不穩，叫小腦緘默症，其中約一半留下長期影響。
+    src:
+      - pdq-mb
+  - kind: radiation
+    title: 全腦全脊髓放射治療
+    text: 因為容易沿著腦脊髓液擴散，要照整個腦和脊髓。質子治療的療效和傳統放射線相近，但照到周圍器官的劑量較少。
+    src:
+      - pdq-mb
+      - nci-mb
+  - kind: chemo
+    title: 化療
+    text: 常用 cisplatin、lomustine 或 cyclophosphamide、vincristine 的組合。cisplatin 可能傷聽力。
+    src:
+      - pdq-mb
+  - kind: supportive
+    title: 減少和追蹤後遺症
+    text: 加拿大追蹤 230 名存活五年以上的人，24.9% 需要助聽器，中風和日後死亡的風險也高於同齡人。美國的隨機試驗用 sodium thiosulfate 保護聽力，用 cisplatin 後聽力受損的兒童是 22.4%，沒用是 54.0%（121 人，包含多種癌症）。台灣沒有這個用途的許可證。
+    src:
+      - ontario
+      - sts
+      - tfda
+taiwan:
+  - text: 健保從 2026 年 1 月起給付兒童癌症的質子治療，中樞神經腫瘤也在內，預估每年約 100 名兒童受惠。
+    src:
+      - mohw-proton
+      - ctee-proton
+  - text: 台灣 2016 年起推動兒童髓母細胞瘤的基因分群，2020 年發表 52 名病人的結果，四群都有。10 名 SHH 型病人裡，4 人帶有相關的遺傳變異。
+    src:
+      - tw-mb
+research:
+  - title: WNT 型減少治療
+    stage: phase2
+    text: 歐洲 SIOP-PNET5 試驗讓 82 名未滿 16 歲、切除乾淨也沒有擴散的 WNT 型病人，接受比標準更低的全腦全脊髓放射劑量和較少的化療。2026 年 6 月公布，追蹤中位數 67 個月，三年沒有復發或死亡的比例是 88.7%；45 名檢查聽力的孩子裡，3 人有較嚴重的聽損，59 人裡有 7 人需要補充生長激素。這是單組試驗，完整論文還沒發表。
+    src:
+      - pnet5
+  - title: SHH 型的口服藥 silmitasertib：效果有限
+    stage: phase2
+    text: 台灣生華科參與開發的藥，擋住 SHH 訊號下游的 CK2。美國兒童腦瘤聯盟（PBTC）的試驗裡，12 名復發的青少年和成人沒有人腫瘤明顯縮小，全部受試者中有 2 人病情穩定了一段時間。藥物耐受性不錯。試驗因為經費中止而提早結束，研究者認為活性有限。
+    src:
+      - pbtc053
+      - pbtc-ct
+  - title: CAR-T 直接注入腦室
+    stage: phase1
+    text: 改造病人的 T 細胞去認腫瘤表面的 B7-H3。2026 年發表的試驗替 26 名復發或難治的兒童和年輕人注入腦室，含髓母細胞瘤在內的多種腦瘤，常見副作用是頭痛、發燒和噁心，2 人腫瘤部分縮小。這一階段主要看安全性，沒有對照組。
+    src:
+      - b7h3
+genes:
+  - symbol: CTNNB1
+    text: 85% 到 90% 的 WNT 型有突變，是分群的重要依據。
+    src:
+      - pdq-mb
+  - symbol: PTCH1
+    text: SHH 訊號的煞車，SHH 型常見突變，也可能是遺傳的。
+    src:
+      - pdq-mb
+  - symbol: TP53
+    text: SHH 型合併這個突變時預後很差，而且常是天生帶有。
+    src:
+      - pdq-mb
+  - symbol: MYC
+    text: 第 3 群裡約 15% 大量增加，是預後差的指標。
+    src:
+      - pdq-mb
+trials:
+  cond: Medulloblastoma
+companies:
+  - senhwa
+related:
+  - intracranial-germ-cell-tumor
+  - low-grade-glioma
+  - glioblastoma
+  - neuroblastoma
+  - retinoblastoma
+glossary:
+  - chemotherapy
+  - car-t
+  - biomarker
+  - clinical-trial
+  - randomization
+  - nhi-taiwan
+sources:
+  - key: nci-mb
+    title: 'Medulloblastoma: Diagnosis and Treatment'
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/rare-brain-spine-tumor/tumors/medulloblastoma
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: pdq-mb
+    title: Childhood Medulloblastoma and Other Central Nervous System Embryonal Tumors Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/brain/hp/child-cns-embryonal-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-04-11'
+    accessed: '2026-12-25'
+  - key: wnt-review
+    title: Evolving Biology and Therapy of WNT-Activated Medulloblastoma
+    publisher: Journal of the National Comprehensive Cancer Network
+    url: https://pubmed.ncbi.nlm.nih.gov/40967259/
+    type: paper
+    lang: en
+    published: '2025-09-18'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: hpa-report
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+    note: 組織形態人數：腦部見第 97 頁，腦膜、脊髓見第 99 頁，其他內分泌腺見第 103 頁
+  - key: cbtrus
+    title: 'CBTRUS Statistical Report: Primary Brain and Other Central Nervous System Tumors Diagnosed in the United States in 2018-2022'
+    publisher: Neuro-Oncology（美國腦瘤中央登記處 CBTRUS）
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12527013/
+    type: paper
+    lang: en
+    published: '2025-10-14'
+    accessed: '2026-12-25'
+    note: 存活率取自表 13（2004–2021 年診斷，美國 43 個癌症登記處）
+  - key: bev-cog
+    title: 'Temozolomide with irinotecan versus temozolomide, irinotecan plus bevacizumab for recurrent medulloblastoma of childhood: Report of a COG randomized Phase II screening trial'
+    publisher: Pediatric Blood & Cancer
+    url: https://pubmed.ncbi.nlm.nih.gov/33844469/
+    type: paper
+    lang: en
+    published: '2021-04-12'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: ontario
+    title: 'The Burden of Surviving Childhood Medulloblastoma: A Population-Based, Matched Cohort Study in Ontario, Canada'
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/36696605/
+    type: paper
+    lang: en
+    published: '2023-01-25'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: sts
+    title: 'Otoprotective Effects of Sodium Thiosulfate by Demographic and Clinical Characteristics: A Report From Children''s Oncology Group Study ACCL0431'
+    publisher: Pediatric Blood & Cancer
+    url: https://pubmed.ncbi.nlm.nih.gov/39654065/
+    type: paper
+    lang: en
+    published: '2024-12-09'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+    note: 查成分英文名，只算沒有註銷的許可證
+  - key: mohw-proton
+    title: 健保115年1月起新增高血脂及兒童癌症質子治療等醫療服務
+    publisher: 衛生福利部
+    url: https://www.mohw.gov.tw/cp-16-85076-1.html
+    type: government
+    lang: zh-TW
+    published: 2026-01
+    accessed: '2026-12-25'
+  - key: ctee-proton
+    title: 兒童癌症質子治療首納健保 每年百人受惠
+    publisher: 工商時報
+    url: https://www.ctee.com.tw/news/20260112700818-431401
+    type: news
+    lang: zh-TW
+    published: '2026-01-12'
+    accessed: '2026-12-25'
+  - key: tw-mb
+    title: 'Molecular-Clinical Correlation in Pediatric Medulloblastoma: A Cohort Series Study of 52 Cases in Taiwan'
+    publisher: Cancers
+    url: https://pubmed.ncbi.nlm.nih.gov/32168907/
+    type: paper
+    lang: en
+    published: '2020-03-11'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: pnet5
+    title: 'ID #514 Treatment de-intensification for WNT medulloblastoma: Results from the favourable-risk arm of the SIOP-PNET5-MB study'
+    publisher: Neuro-Oncology Pediatrics（會議摘要）
+    url: https://doi.org/10.1093/neuped/wuag026.187
+    type: paper
+    lang: en
+    published: '2026-06-23'
+    accessed: '2026-12-25'
+    note: 以 Crossref 讀取摘要全文
+  - key: pbtc053
+    title: 'ID #651 A phase 1/2 and surgical Pediatric Brain Tumor Consortium (PBTC) study evaluating the casein kinase 2 (CK2) inhibitor CX-4945 (silmitasertib sodium) in children and adults with recurrent sonic hedgehog (SHH) medulloblastoma (MB): PBTC-053'
+    publisher: Neuro-Oncology Pediatrics（會議摘要）
+    url: https://doi.org/10.1093/neuped/wuag026.260
+    type: paper
+    lang: en
+    published: '2026-06-23'
+    accessed: '2026-12-25'
+    note: 以 Crossref 讀取摘要全文
+  - key: pbtc-ct
+    title: Testing the Safety and Tolerability of CX-4945 in Patients With Recurrent Medulloblastoma Who May or May Not Have Surgery（NCT03904862）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT03904862
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: b7h3
+    title: 'Intracerebroventricular B7-H3-targeting chimeric antigen receptor T cells for non-pontine diffuse midline glioma and recurrent/refractory pediatric CNS tumors: A phase 1 trial'
+    publisher: Neuro-Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42503899/
+    type: paper
+    lang: en
+    published: '2026-12-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-12
+  checkedBy: cancer-checker-12
+  checkedOn: '2026-12-25'
+  notes: 刪掉來源沒有的「六到七成能存活」，改寫成依分群的範圍；補上復發試驗的副作用與收案範圍，改正 SIOP-PNET5 的年齡條件和指標定義。

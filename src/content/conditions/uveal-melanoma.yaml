@@ -1,0 +1,276 @@
+kind: cancer
+nameZh: 葡萄膜黑色素瘤
+nameEn: Uveal melanoma
+aliases: ["眼內黑色素瘤", "脈絡膜黑色素瘤", "眼睛黑色素瘤"]
+group: brain-eye
+depth: short
+codes: { icd10: ["C69.3-C69.4"], orpha: [] }
+spot: m-head-eyes
+picture: eye-socket
+oneLiner: "長在眼球裡的黑色素瘤，和皮膚黑色素瘤是不同的病"
+summary: "葡萄膜黑色素瘤長在眼球中層，是成人最常見的眼內癌，在台灣非常少見。用放射治療或摘除眼球，多半能控制住眼睛裡的腫瘤；難的是有些人之後會轉移，最常到肝臟。它的基因和皮膚黑色素瘤不同，一般的免疫藥效果差。帶有特定免疫基因型的人有一種延長存活的藥 tebentafusp，但台灣還沒有。2026 年底，第一個口服標靶組合開始在美國審查。"
+mechanism:
+  text: "葡萄膜是眼球的中層，包括虹膜、睫狀體和脈絡膜，裡面有製造色素的細胞。約 95% 的腫瘤帶有 GNAQ 或 GNA11 變異，讓一種叫 PKC 的生長訊號一直開著。這裡沒有淋巴管，癌細胞主要從血液跑出去，第一站通常是肝臟。診斷時只有 2% 到 3% 的人已有轉移，但有些人多年後才出現。"
+  src: [pdq, optimum-01, review-periop]
+types:
+  - name: 脈絡膜黑色素瘤
+    nameEn: Choroidal melanoma
+    text: "最常見，長在視網膜後面。可能讓視網膜剝離，視力明顯下降。"
+    src: [pdq]
+  - name: 睫狀體黑色素瘤
+    nameEn: Ciliary body melanoma
+    text: "較少見，位置隱密，可能造成視力模糊。侵犯睫狀體的腫瘤預後較差。"
+    src: [pdq]
+  - name: 虹膜黑色素瘤
+    nameEn: Iris melanoma
+    text: "最少見，長在眼睛有顏色的部分，容易早發現，很少轉移，五年存活率超過 95%。"
+    src: [pdq]
+causes:
+  - text: "原因還不清楚。皮膚白、眼睛顏色淺、年紀大的人較常見。它和陽光的關係，各研究結果不一致。"
+    src: [pdq, nci-patient]
+  - text: "少數和遺傳有關。天生帶有 BAP1 變異的人，得這種癌、皮膚黑色素瘤、腎臟癌和間皮瘤的機會都較高。"
+    src: [gene-bap1]
+signs:
+  - text: "早期常沒有症狀，有時是例行眼科檢查、散瞳看眼底時才發現。可能的表現有視力模糊、飛蚊、閃光、虹膜上出現深色斑點，或瞳孔形狀改變。這些也可能是其他眼病。"
+    src: [nci-patient, pdq]
+detection:
+  - text: "主要靠有經驗的眼科醫師散瞳檢查，再加眼部超音波和螢光血管攝影，很少需要切片。很小的病灶和良性的痣很難區分，會先觀察有沒有長大。"
+    src: [pdq, nci-patient]
+  - text: "有取得腫瘤細胞時，可以檢查第 3 號染色體有沒有缺失，以及基因的活動類型，用來估計預後。"
+    src: [pdq]
+numbers:
+  - label: 台灣發生率
+    value: "每年每百萬人 0.36 人"
+    asOf: "2018"
+    src: tw-uveal
+    basis: study
+    note: "1980 到 2018 年的登記資料，39 年共 314 人，平均 52 歲。美國約為每百萬人 4.3 人（NCI）。"
+  - label: 台灣五年存活率
+    value: "58.3%"
+    asOf: "2018"
+    src: tw-uveal
+    basis: study
+    note: "整體（絕對）存活率，1980 到 2018 年診斷、不分期別。"
+  - label: 美國五年相對存活率
+    value: "84%"
+    asOf: "2021"
+    src: acs
+    basis: official
+    note: "2015 到 2021 年診斷的眼睛黑色素瘤。局限在眼內 88%，擴散到附近 65%，遠端轉移 19%。"
+care:
+  - when: 小型、還不確定
+    text: "可以先密集追蹤，確定長大再治療。也可以直接做局部放射治療。早治療能不能防止轉移，還沒有定論。"
+    src: [pdq]
+  - when: 中型或大型
+    text: "中型腫瘤多半選擇保留眼球的放射治療。腫瘤太大、造成嚴重青光眼或侵犯視神經時，仍要摘除眼球。"
+    src: [pdq]
+  - when: 已經轉移
+    text: "先驗 HLA-A*02:01 這種免疫基因型。陽性的人在美國第一線用 tebentafusp；陰性的人目前多用一般的免疫藥，效果有限。只轉移到肝臟時，可以考慮針對肝臟的治療。"
+    src: [onclive-chmielowski, tebe-3y, fda-hepzato]
+treatments:
+  - kind: radiation
+    title: 放射治療
+    text: "常用的是「敷貼治療」：把帶有放射性小粒子的薄片暫時縫在眼球外面。1,317 人的隨機試驗中，它和摘除眼球的存活率沒有差別，85% 的人五年後仍保有眼球，但視力常會慢慢變差。質子治療適合較大或靠近視神經的腫瘤。"
+    src: [pdq, nci-patient]
+  - kind: surgery
+    title: 摘除眼球
+    text: "用在腫瘤很大、視力已經救不回來，或放射治療後復發。手術後多半可以裝上顏色相配的義眼。"
+    src: [pdq, nci-patient]
+  - kind: immuno
+    title: 雙特異性藥物 tebentafusp
+    text: "一端抓住腫瘤，一端抓住 T 細胞，只核准給 HLA-A*02:01 陽性的人。378 人的三期試驗中，存活期中位數是 21.6 個月，對照組（一般免疫藥或化療）是 16.9 個月。最常見的副作用是細胞激素釋放症候群（免疫反應過強，89% 的人出現過）、皮疹和發燒。美國 2022 年核准，台灣沒有許可證。"
+    src: [tebe-3y, tebe-ascopost, tfda]
+  - kind: device
+    title: 肝臟灌注化療
+    text: "用專用的導管系統，把化療藥 melphalan 直接灌進肝動脈。美國 2023 年核准給轉移以肝臟為主的人：91 人中 36.3% 腫瘤明顯縮小，沒有對照組。可能造成大出血、肝損傷和血球低下，美國只准在特定管制計畫下使用。台灣的藥品許可證裡沒有這套產品。"
+    src: [fda-hepzato, tfda]
+taiwan:
+  - text: "全國登記資料顯示，1980 到 2018 年約 39% 的病人摘除眼球，34% 接受放射治療，兩組的存活率相近。"
+    src: [tw-uveal]
+  - text: "就算 tebentafusp 引進台灣，能用的人也不多。台灣一項研究裡，12,170 位對照組病人的 HLA-A 基因有 9.8% 是 HLA-A*02:01；由此推算，帶有這一型的人不到兩成。"
+    src: [tw-hla]
+research:
+  - title: 第一個口服標靶組合
+    stage: review
+    text: "darovasertib 擋住 PKC，crizotinib 擋住腫瘤改走的 MET 訊號。OptimUM-02 試驗收了 313 位還沒用過藥、HLA-A*02:01 陰性的病人，病情沒有惡化的時間中位數是 6.9 個月，一般免疫藥組 3.1 個月；能否延長壽命還在追蹤。多數人會腹瀉、噁心、水腫。美國 FDA 預定 2027 年 5 月 30 日前決定。crizotinib 在台灣核准的適應症沒有這種癌。"
+    src: [onclive-nda, tfda]
+  - title: 先縮小腫瘤，保住眼球
+    stage: phase3
+    text: "手術或放射治療前先用 darovasertib 的二期試驗裡，原本要摘除眼球的 58 人中有 56.9% 保住了眼球，沒有對照組。但接續的三期試驗因為醫院啟動和收人困難，2026 年 11 月停止。另一條路是 bel-sar，先打針再照雷射，針對早期小腫瘤；108 人的三期試驗已收滿，預計 2027 年下半年有結果。"
+    src: [onclive-neoadj, belsar, ct-compass]
+  - title: 治療眼睛以後，預防轉移
+    stage: phase3
+    text: "高風險的人至少一半會復發，目前的標準做法是定期追蹤。兩個三期試驗正在收人：ATOM 讓 HLA-A*02:01 陽性的人使用 tebentafusp，OptimUM-11 使用 darovasertib 加 crizotinib，都和觀察比較。主要結果估計要等到 2032 到 2034 年。"
+    src: [ct-atom, ct-optimum11]
+genes:
+  - symbol: GNAQ
+    text: "傳遞細胞表面的訊號。變異讓它關不掉，細胞因此過度生長。"
+    src: [gene-gnaq, optimum-01]
+  - symbol: GNA11
+    text: "和 GNAQ 作用相近，腫瘤通常帶有兩者其中之一的變異。"
+    src: [gene-gna11, optimum-01]
+  - symbol: BAP1
+    text: "抑制腫瘤的基因。變異狀態可以幫忙判斷預後；天生帶有變異的人也容易得其他癌。"
+    src: [review-molecular, gene-bap1]
+trials: { cond: "uveal melanoma" }
+companies: []
+related: [melanoma, retinoblastoma, mesothelioma, liver-cancer]
+glossary: [bispecific-antibody, targeted-therapy, kinase-inhibitor, immunotherapy, progression-free-survival, priority-review]
+sources:
+  - key: pdq
+    title: "Intraocular (Uveal) Melanoma Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/eye/hp/intraocular-melanoma-treatment-pdq"
+    type: government
+    lang: en
+    published: "2025-05-16"
+    accessed: "2026-12-25"
+  - key: nci-patient
+    title: "Intraocular (Uveal) Melanoma Treatment (PDQ®)–Patient Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/eye/patient/intraocular-melanoma-treatment-pdq"
+    type: government
+    lang: en
+    published: "2025-02-14"
+    accessed: "2026-12-25"
+  - key: tw-uveal
+    title: "A 39-Year Nationwide Study of Uveal Melanoma in Taiwan"
+    publisher: "Cancer Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40231836/"
+    type: paper
+    lang: en
+    published: "2025-04"
+    accessed: "2026-12-25"
+  - key: acs
+    title: "Eye Cancer Survival Rates"
+    publisher: "美國癌症協會（American Cancer Society）"
+    url: "https://www.cancer.org/cancer/types/eye-cancer/detection-diagnosis-staging/survival-rates.html"
+    type: association
+    lang: en
+    accessed: "2026-12-25"
+  - key: optimum-01
+    title: "Darovasertib and Crizotinib First-Line Treatment for Metastatic Uveal Melanoma: Overall Survival, Efficacy, and Safety From the OptimUM-01 Study"
+    publisher: "Journal of Clinical Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42950186/"
+    type: paper
+    lang: en
+    published: "2026-10-28"
+    accessed: "2026-12-25"
+  - key: review-periop
+    title: "Neoadjuvant and adjuvant therapy in uveal melanoma: toward systemic control of a systemic disease"
+    publisher: "Cancer Treatment Reviews"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42407376/"
+    type: paper
+    lang: en
+    published: "2026-09"
+    accessed: "2026-12-25"
+  - key: review-molecular
+    title: "Ocular Melanoma: A Comprehensive Review with a Focus on Molecular Biology"
+    publisher: "International Journal of Molecular Sciences"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41097064/"
+    type: paper
+    lang: en
+    published: "2025-10-08"
+    accessed: "2026-12-25"
+  - key: onclive-chmielowski
+    title: "Darovasertib Plus Crizotinib Shows Activity Regardless of HLA Status in Metastatic Uveal Melanoma"
+    publisher: "OncLive"
+    url: "https://www.onclive.com/view/darovasertib-plus-crizotinib-shows-activity-regardless-of-hla-status-in-metastatic-uveal-melanoma"
+    type: news
+    lang: en
+    published: "2026-12-17"
+    accessed: "2026-12-25"
+  - key: tebe-3y
+    title: "Three-Year Overall Survival with Tebentafusp in Metastatic Uveal Melanoma"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37870955/"
+    type: paper
+    lang: en
+    published: "2023-12-14"
+    accessed: "2026-12-25"
+  - key: tebe-ascopost
+    title: "Tebentafusp-tebn for Unresectable or Metastatic Uveal Melanoma"
+    publisher: "The ASCO Post"
+    url: "https://ascopost.com/articles/2022/02-february/tebentafusp-tebn-for-unresectable-or-metastatic-uveal-melanoma/"
+    type: news
+    lang: en
+    published: "2022-02"
+    accessed: "2026-12-25"
+  - key: fda-hepzato
+    title: "FDA approves melphalan as a liver-directed treatment for uveal melanoma"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-approves-melphalan-liver-directed-treatment-uveal-melanoma"
+    type: regulator
+    lang: en
+    published: "2023-08-14"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: tw-hla
+    title: "Genetic Susceptibility of HLA Alleles to Non-Steroidal Anti-Inflammatory Drug Hypersensitivity in the Taiwanese Population"
+    publisher: "Biomedicines"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10741656/"
+    type: paper
+    lang: en
+    published: "2023-12-11"
+    accessed: "2026-12-25"
+  - key: onclive-nda
+    title: "FDA Accepts NDA, Grants Priority Review to Darovasertib Plus Crizotinib in Metastatic Uveal Melanoma"
+    publisher: "OncLive"
+    url: "https://www.onclive.com/view/fda-accepts-nda-grants-priority-review-to-darovasertib-plus-crizotinib-in-metastatic-uveal"
+    type: news
+    lang: en
+    published: "2026-11-30"
+    accessed: "2026-12-25"
+  - key: onclive-neoadj
+    title: "Neoadjuvant Darovasertib Shrinks Tumors as Focus Shifts to Adjuvant Therapy in Primary Uveal Melanoma"
+    publisher: "OncLive"
+    url: "https://www.onclive.com/view/neoadjuvant-darovasertib-shrinks-tumors-as-focus-shifts-to-adjuvant-therapy-in-primary-uveal-melanoma"
+    type: news
+    lang: en
+    published: "2026-12-22"
+    accessed: "2026-12-25"
+  - key: belsar
+    title: "Phase 3 Bel-sar Trial Reaches Enrollment Goal"
+    publisher: "Retinal Physician"
+    url: "https://retinalphysician.com/news/2026/phase-3-belsar-trial-reaches-enrollment-goal/"
+    type: news
+    lang: en
+    published: "2026-06-02"
+    accessed: "2026-12-25"
+  - key: ct-compass
+    title: "Belzupacap Sarotalocan (AU-011) Compared to Sham Control in Primary Indeterminate Lesions or Small Choroidal Melanoma (CoMpass, NCT06007690)"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06007690"
+    type: registry
+    lang: en
+    published: "2026-10-13"
+    accessed: "2026-12-25"
+  - key: ct-atom
+    title: "Adjuvant Tebentafusp in High Risk Ocular Melanoma (ATOM, NCT06246149)"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06246149"
+    type: registry
+    lang: en
+    published: "2026-12-04"
+    accessed: "2026-12-25"
+  - key: ct-optimum11
+    title: "Study of Adjuvant Darovasertib and Crizotinib in Participants With Primary Non-metastatic Uveal Melanoma (OptimUM-11, NCT07804186)"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07804186"
+    type: registry
+    lang: en
+    published: "2026-12-15"
+    accessed: "2026-12-25"
+  - { key: gene-gnaq, title: "GNAQ gene", publisher: "MedlinePlus Genetics", url: "https://medlineplus.gov/genetics/gene/gnaq/", type: government, lang: en, accessed: "2026-12-25" }
+  - { key: gene-gna11, title: "GNA11 gene", publisher: "MedlinePlus Genetics", url: "https://medlineplus.gov/genetics/gene/gna11/", type: government, lang: en, accessed: "2026-12-25" }
+  - { key: gene-bap1, title: "BAP1 gene", publisher: "MedlinePlus Genetics", url: "https://medlineplus.gov/genetics/gene/bap1/", type: government, lang: en, accessed: "2026-12-25" }
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: cancer-writer-11, checkedBy: cancer-checker-11, checkedOn: "2026-12-25", notes: "改正 tebentafusp 最常見副作用；補台灣 HLA-A*02:01 頻率；bel-sar 補登錄來源；發現方式與試驗時程改正" }

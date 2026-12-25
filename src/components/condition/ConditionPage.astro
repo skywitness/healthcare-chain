@@ -1,0 +1,444 @@
+---
+/** 病症頁（癌症與疾病共用）：是什麼 → 為什麼 → 怎麼發現 → 現在怎麼治 → 研究走到哪 → 基因、試驗、公司。 */
+import type { CollectionEntry } from 'astro:content';
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import MedicalNotice from '../shared/MedicalNotice.astro';
+import FactList from '../shared/FactList.astro';
+import BodySpot from '../anatomy/BodySpot.astro';
+import OrganPicture from '../anatomy/OrganPicture.astro';
+import RegistryTrend from '../charts/RegistryTrend.astro';
+import DrugChip from '../content/DrugChip.astro';
+import Src from './Src.astro';
+import Plate from '../plates/Plate.astro';
+import CompanyRows from '../company/CompanyRows.astro';
+import { registerSources } from '../content/page-state';
+import { safeCollection, safeEntries, readData } from '../../lib/collections';
+import { groupLabel, STAGES, TREATMENTS } from '../../lib/conditions';
+import { conditionHref, geneHref, sectionHref } from '../../lib/paths';
+import type { ConditionTrials } from '../../schemas/condition-trials';
+
+interface Props {
+  entry: CollectionEntry<'conditions'>;
+}
+const { entry } = Astro.props;
+const d = entry.data;
+registerSources(Astro, d.sources);
+const cancer = d.kind === 'cancer';
+const section = cancer ? 'cancers' : 'diseases';
+const group = groupLabel(d.group, d.kind);
+const related = await safeEntries('conditions', d.related);
+const companies = await safeEntries('companies', d.companies);
+const genePages = new Map((await safeCollection('genes')).map((g) => [g.data.symbol, g.id]));
+const trials = readData<ConditionTrials>(`condition-trials/${entry.id}.json`);
+const hue = cancer ? 'var(--hue-pharma)' : 'var(--hue-api-materials)';
+const heads = [
+  ['what', '身體裡發生什麼事'], ...(d.numbers.length || d.registry ? [['numbers', '有多少人']] : []), ['why', '為什麼會發生'], ['find', '怎麼發現'], ['care', '現在怎麼治療'],
+  ...(d.taiwan.length ? [['taiwan', '在台灣']] : []), ...(d.research.length ? [['research', '正在研究什麼']] : []), ...(d.genes.length ? [['genes', '相關的基因']] : []), ...(trials ? [['trials', '進行中的試驗']] : []),
+  ...(companies.length ? [['companies', '相關公司']] : []),
+].map(([slug, text]) => ({ depth: 2, slug: slug!, text: text! }));
+const stage = (id: string) => STAGES.findIndex((s) => s.id === id);
+---
+
+<ArticleLayout
+  title={d.nameZh}
+  kicker={group}
+  subtitle={d.oneLiner}
+  description={d.summary.slice(0, 150)}
+  accent={hue}
+  headings={heads}
+  sources={d.sources}
+  lastVerified={d.lastVerified}
+  updated={d.asOf}
+  breadcrumbs={[{ label: cancer ? '癌症' : '疾病', href: sectionHref(section) }, { label: d.nameZh }]}
+  section={section}
+  searchType={cancer ? '癌症' : '疾病'}
+>
+  <p slot="header" class="cd__en"><span lang="en">{d.nameEn}</span>{d.aliases.length > 0 && <span>也叫{d.aliases.join('、')}</span>}</p>
+  <div slot="hero">
+    <div class:list={['cd__top', { 'cd__top--pic': d.spot || d.picture }]}>
+      <div>
+        <p class="cd__summary">{d.summary}</p>
+        <MedicalNotice />
+      </div>
+      {(d.spot || d.picture) && (
+        <div class:list={['cd__pics', { 'cd__pics--two': d.spot && d.picture }]}>
+          {d.spot && <BodySpot spot={d.spot} label={d.nameZh} class="cd__spot" />}
+          {d.picture && <OrganPicture id={d.picture} alt="" class="cd__organ" eager />}
+        </div>
+      )}
+    </div>
+  </div>
+
+  <div class="cd not-prose">
+    <section aria-labelledby="what">
+      <h2 id="what">身體裡發生什麼事</h2>
+      <p>{d.mechanism.text}<Src k={d.mechanism.src} /></p>
+      {d.types.length > 0 && (
+        <dl class="cd__types">
+          {d.types.map((t) => <div><dt>{t.name}{t.nameEn && <span lang="en">{t.nameEn}</span>}</dt><dd>{t.text}<Src k={t.src} /></dd></div>)}
+        </dl>
+      )}
+      {d.plates.map((id) => <Plate id={id} />)}
+    </section>
+
+    {(d.numbers.length > 0 || d.registry) && (
+      <section aria-labelledby="numbers">
+        <h2 id="numbers">有多少人</h2>
+        {d.numbers.length > 0 && <FactList facts={d.numbers} />}
+        {d.registry && <RegistryTrend site={d.registry} name={d.registry === '全癌症' ? '癌症' : d.nameZh} />}
+      </section>
+    )}
+
+    <section aria-labelledby="why">
+      <h2 id="why">為什麼會發生</h2>
+      <ul class="cd__list">{d.causes.map((x) => <li>{x.text}<Src k={x.src} /></li>)}</ul>
+    </section>
+
+    <section aria-labelledby="find">
+      <h2 id="find">怎麼發現</h2>
+      <h3>可能出現的狀況</h3>
+      <ul class="cd__list">{d.signs.map((x) => <li>{x.text}<Src k={x.src} /></li>)}</ul>
+      <p class="cd__aside">有這些狀況不代表得了這個病，沒有症狀也不代表沒事。擔心的話，請讓醫師檢查。</p>
+      <h3>檢查與確診</h3>
+      <ul class="cd__list">{d.detection.map((x) => <li>{x.text}<Src k={x.src} /></li>)}</ul>
+    </section>
+
+    <section aria-labelledby="care">
+      <h2 id="care">現在怎麼治療</h2>
+      {d.care.length > 0 && (
+        <ol class="cd__care">
+          {d.care.map((c) => <li><h3>{c.when}</h3><p>{c.text}<Src k={c.src} /></p></li>)}
+        </ol>
+      )}
+      <h3 class="cd__sub">治療的種類</h3>
+      <div class="cd__tx">
+        {d.treatments.map((t) => (
+          <article>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d={TREATMENTS[t.kind]!.icon} /></svg>
+            <div>
+              <h4>{t.title}{t.title !== TREATMENTS[t.kind]!.label && <small>{TREATMENTS[t.kind]!.label}</small>}</h4>
+              <p>{t.text}<Src k={t.src} /></p>
+              {t.drugs.length > 0 && <p class="cd__drugs">{t.drugs.map((x) => <DrugChip id={x.id} />)}</p>}
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    {d.taiwan.length > 0 && (
+      <section aria-labelledby="taiwan" class="cd__tw">
+        <h2 id="taiwan">在台灣</h2>
+        <ul class="cd__list">{d.taiwan.map((x) => <li>{x.text}<Src k={x.src} /></li>)}</ul>
+      </section>
+    )}
+
+    {d.research.length > 0 && (
+      <section aria-labelledby="research">
+        <h2 id="research">正在研究什麼</h2>
+        <p class="cd__aside">越往右越接近能用的治療。走到第三期仍然可能失敗。</p>
+        <div class="cd__rs">
+          {[...d.research].sort((a, b) => stage(b.stage) - stage(a.stage)).map((r) => (
+            <article>
+              <ol class="cd__track" aria-label={`目前階段：${STAGES[stage(r.stage)]!.label}`}>
+                {STAGES.map((s, i) => <li class:list={[{ on: i <= stage(r.stage), now: i === stage(r.stage) }]}>{i === stage(r.stage) && <span>{s.label}</span>}</li>)}
+              </ol>
+              <h3>{r.title}</h3>
+              <p>{r.text}<Src k={r.src} /></p>
+            </article>
+          ))}
+        </div>
+      </section>
+    )}
+
+    {d.genes.length > 0 && (
+      <section aria-labelledby="genes">
+        <h2 id="genes">相關的基因</h2>
+        <dl class="cd__genes">
+          {d.genes.map((g) => <div><dt>{genePages.has(g.symbol) ? <a href={geneHref(genePages.get(g.symbol)!)}>{g.symbol}</a> : g.symbol}</dt><dd>{g.text}<Src k={g.src} /></dd></div>)}
+        </dl>
+      </section>
+    )}
+
+    {trials && (
+      <section aria-labelledby="trials">
+        <h2 id="trials">進行中的試驗</h2>
+        <p>
+          ClinicalTrials.gov 上正在進行的介入性試驗有 <b>{trials.total.toLocaleString('zh-TW')}</b> 項，其中第三期 <b>{trials.phase3.toLocaleString('zh-TW')}</b> 項，在台灣有試驗點的 <b>{trials.taiwan.toLocaleString('zh-TW')}</b> 項。
+          {trials.top.length > 0 && '下面列出人數最多的第三期試驗。預計完成日是試驗單位的估計。'}
+        </p>
+        {trials.top.length > 0 && (
+          <ul class="cd__trials">
+            {trials.top.map((t) => (
+              <li><a href={`https://clinicaltrials.gov/study/${t.nct}`} rel="noopener noreferrer" lang="en">{t.title}</a><small><span lang="en">{t.sponsor}</span>・{t.enrollment?.toLocaleString('zh-TW') ?? '—'} 人・預計 {t.done ?? '—'}{t.taiwan && '・台灣有試驗點'}</small></li>
+            ))}
+          </ul>
+        )}
+        <p class="cd__aside">查詢條件 <span lang="en">{trials.query.replace(/EXPANSION\[\w+\]|AREA\[\w+\]/g, '').replace(/\s+/g, ' ')}</span>，{trials.fetched} 由程式抓取。</p>
+      </section>
+    )}
+    {companies.length > 0 && <section aria-labelledby="companies"><h2 id="companies">相關公司</h2><CompanyRows companies={companies} showSegment /></section>}
+    {related.length > 0 && (
+      <section aria-labelledby="related">
+        <h2 id="related">延伸閱讀</h2>
+        <ul class="cd__rel">{related.map((r) => <li><a href={conditionHref(r)}>{r.data.nameZh}</a><span>{r.data.oneLiner}</span></li>)}</ul>
+      </section>
+    )}
+  </div>
+</ArticleLayout>
+
+<style>
+  .cd__en {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3em 1.2em;
+    margin: 0;
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+  .cd__top {
+    display: grid;
+    gap: var(--space-6);
+    align-items: center;
+  }
+  .cd__summary {
+    max-inline-size: 38em;
+    margin-block: 0 var(--space-5);
+    font-size: var(--fs-l);
+    line-height: 1.85;
+  }
+  .cd__pics {
+    display: grid;
+    gap: var(--space-5);
+    align-items: center;
+    padding: var(--space-5);
+    border-radius: var(--radius-l);
+    background: var(--plate-bg);
+  }
+  .cd__pics--two {
+    grid-template-columns: 2fr 3fr;
+  }
+  .cd__pics :global(.cd__spot) {
+    inline-size: 100%;
+    max-inline-size: 15rem;
+    margin-inline: auto;
+  }
+  .cd__pics :global(.cd__organ img) {
+    max-block-size: 24rem;
+    object-fit: contain;
+  }
+  @media (min-width: 64rem) {
+    .cd__top--pic {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  .cd section + section {
+    margin-block-start: var(--space-8);
+  }
+  .cd h2 {
+    margin-block: 0 var(--space-4);
+    font-size: var(--fs-2xl);
+  }
+  .cd h3 {
+    margin-block: var(--space-5) var(--space-2);
+    font-size: var(--fs-l);
+  }
+  .cd p,
+  .cd__list li,
+  .cd dd {
+    line-height: 1.9;
+  }
+  .cd p {
+    max-inline-size: 42em;
+    margin-block: 0 var(--space-3);
+  }
+  .cd .cd__aside {
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+  .cd__list {
+    display: grid;
+    gap: var(--space-3);
+    max-inline-size: 42em;
+    margin: 0 0 var(--space-3);
+    padding-inline-start: 1.2em;
+  }
+  .cd__list li::marker {
+    color: var(--ph, var(--hue-pharma));
+  }
+  .cd__types,
+  .cd__genes {
+    display: grid;
+    gap: 0;
+    margin: var(--space-5) 0 0;
+  }
+  .cd__types > div,
+  .cd__genes > div {
+    display: grid;
+    gap: 0.2rem var(--space-5);
+    padding-block: var(--space-3);
+    border-block-start: 1px solid var(--c-border);
+  }
+  .cd dt {
+    font-weight: var(--fw-bold);
+    line-height: 1.6;
+  }
+  .cd dt span {
+    display: block;
+    font-size: var(--fs-s);
+    font-weight: 400;
+    color: var(--c-fg-muted);
+  }
+  .cd dd {
+    margin: 0;
+  }
+  @media (min-width: 40rem) {
+    .cd__types > div {
+      grid-template-columns: 13em 1fr;
+    }
+    .cd__genes > div {
+      grid-template-columns: 7em 1fr;
+    }
+  }
+  .cd__care {
+    display: grid;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .cd__care li {
+    position: relative;
+    padding: 0 0 var(--space-5) 2.2rem;
+  }
+  .cd__care li::before {
+    content: '';
+    position: absolute;
+    inset: 0.65em auto 0 0.4rem;
+    inline-size: 2px;
+    background: color-mix(in oklab, var(--hue-pharma) 35%, var(--c-bg));
+  }
+  .cd__care li:last-child::before {
+    display: none;
+  }
+  .cd__care li::after {
+    content: '';
+    position: absolute;
+    inset: 0.55em auto auto 0;
+    inline-size: 0.9rem;
+    block-size: 0.9rem;
+    border-radius: 50%;
+    background: var(--hue-pharma);
+  }
+  .cd__care h3 {
+    margin-block: 0 var(--space-1);
+  }
+  .cd .cd__care p {
+    margin: 0;
+  }
+  .cd__tx {
+    display: grid;
+    gap: var(--space-5) var(--space-6);
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+  }
+  .cd__tx article {
+    display: grid;
+    grid-template-columns: 2.75rem 1fr;
+    gap: var(--space-3);
+  }
+  .cd__tx svg {
+    inline-size: 2.75rem;
+    block-size: 2.75rem;
+    padding: 0.55rem;
+    border-radius: 50%;
+    background: color-mix(in oklab, var(--hue-pharma) 14%, var(--c-bg));
+    fill: none;
+    stroke: var(--seg-pharma);
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .cd__tx h4 {
+    margin-block: 0.25rem var(--space-1);
+    font-size: var(--fs-m);
+    line-height: 1.6;
+  }
+  .cd__tx small {
+    margin-inline-start: 0.7em;
+    font-weight: 400;
+    color: var(--c-fg-muted);
+  }
+  .cd__tx p {
+    font-size: 0.97em;
+  }
+  .cd .cd__drugs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4em;
+  }
+  .cd__tw {
+    padding: var(--space-5);
+    border-radius: var(--radius-l);
+    background: color-mix(in oklab, var(--hue-pharma) 7%, var(--c-bg));
+  }
+  .cd__rs {
+    display: grid;
+    gap: var(--space-6);
+  }
+  .cd__rs h3 {
+    margin-block: var(--space-2) var(--space-1);
+  }
+  .cd__track {
+    display: flex;
+    gap: 4px;
+    margin: 0;
+    padding: 0 0 1.5em;
+    list-style: none;
+    max-inline-size: 26rem;
+  }
+  .cd__track li {
+    position: relative;
+    margin: 0;
+    flex: 1;
+    block-size: 0.5rem;
+    border-radius: 2px;
+    background: var(--c-border);
+  }
+  .cd__track .on {
+    background: color-mix(in oklab, var(--hue-biotech) 55%, var(--c-bg));
+  }
+  .cd__track .now {
+    background: var(--hue-biotech);
+  }
+  .cd__track span {
+    position: absolute;
+    inset-block-start: 0.7rem;
+    inset-inline-end: 0;
+    font-size: var(--fs-s);
+    font-weight: var(--fw-bold);
+    line-height: 1.4;
+    white-space: nowrap;
+  }
+  .cd__track li:nth-child(-n + 2) span {
+    inset-inline: 0 auto;
+  }
+  .cd__trials,
+  .cd__rel {
+    display: grid;
+    gap: 0;
+    margin: 0 0 var(--space-4);
+    padding: 0;
+    list-style: none;
+  }
+  .cd__trials li,
+  .cd__rel li {
+    padding-block: var(--space-3);
+    border-block-start: 1px solid var(--c-border);
+    line-height: 1.6;
+  }
+  .cd__trials small,
+  .cd__rel span {
+    display: block;
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+</style>

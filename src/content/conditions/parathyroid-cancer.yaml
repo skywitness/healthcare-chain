@@ -1,0 +1,208 @@
+kind: cancer
+nameZh: 副甲狀腺癌
+nameEn: Parathyroid cancer
+aliases: [副甲狀腺惡性腫瘤]
+group: endocrine
+depth: short
+codes: { icd10: [C75.0], orpha: [] }
+spot: m-head-thyroid
+picture: thyroid
+oneLiner: 極罕見的癌症，讓血鈣飆高，傷害骨頭和腎臟
+summary: 副甲狀腺癌是最罕見的癌症之一，台灣 2023 年只有 12 人診斷。麻煩的多半不是腫瘤本身，而是它分泌大量副甲狀腺素，把血鈣推到危險的程度。第一次手術就連同周圍組織完整切除，是最重要的治療。它容易復發，復發後常常再開刀，並用藥物控制血鈣。目前沒有標準的全身性抗癌藥。
+mechanism:
+  text: 副甲狀腺是甲狀腺旁的四顆小腺體，像豌豆那麼大，分泌副甲狀腺素來調節血鈣。長了癌症後，副甲狀腺素分泌過量，骨頭裡的鈣被釋放出來，血鈣因此升高，造成骨質疏鬆和腎結石。病人很少直接死於腫瘤，多數是死於控制不住的高血鈣。
+  src: [nci-para, pdq-para]
+causes:
+  - text: 多數人找不到原因。第一型多發性內分泌腫瘤（MEN1），和家族性的副甲狀腺機能亢進，會增加風險。
+    src: [pdq-para, nci-para]
+  - text: CDC73 基因是最重要的線索，最多七成的病人有變異，其中約三分之一是父母遺傳的。
+    src: [ml-cdc73]
+signs:
+  - text: 症狀多半來自高血鈣，包括疲倦、虛弱、噁心、便秘、很容易口渴、尿多和體重減輕。也可能骨頭痛、骨折、腎結石、脖子有腫塊或聲音沙啞。其他疾病也會有類似表現。
+    src: [nci-para, pdq-para]
+detection:
+  - text: 抽血會看到血鈣和副甲狀腺素都很高，再用超音波、核醫掃描或電腦斷層找出是哪一顆。血鈣特別高、副甲狀腺素高出正常好幾倍（可能是正常上限的 3 到 10 倍）、脖子摸得到腫塊，或同時傷到骨頭和腎臟，就要懷疑是癌症。
+    src: [pdq-para, nci-para]
+  - text: 它和常見的良性腺瘤很難分辨，在顯微鏡下也很像。有些人是良性腺瘤手術後看病理報告，甚至復發時才知道是癌。
+    src: [pdq-para, nci-para]
+numbers:
+  - label: 台灣一年新診斷人數
+    value: 12 人
+    asOf: "2023"
+    src: hpa
+    basis: official
+    note: 登記在「其他內分泌腺」類別裡。這個類別一年 256 人，還包含腎上腺、腦下垂體、松果體和副神經節的腫瘤
+  - label: 美國手術後 5 年存活率
+    value: 83.8%
+    asOf: "2016"
+    src: para-seer
+    basis: study
+    note: 美國 SEER 資料庫，1975–2016 年診斷、只接受手術的病人，不分期別，不是台灣數字。摘要沒有說明是整體還是相對存活率
+care:
+  - when: 還在頸部
+    text: 先把血鈣降下來，再手術。手術時把腫瘤連同那一側的甲狀腺和黏住的組織一次切除，不弄破腫瘤外膜。整塊切除的局部復發率約 8%，只切除副甲狀腺的約 51%。
+    src: [pdq-para]
+  - when: 復發或轉移
+    text: 四到六成的人會復發，多半在手術後 2 到 5 年，所以要終身追蹤。這種癌長得慢，復發和轉移的病灶能切就切，可以讓血鈣下降、減輕症狀。
+    src: [pdq-para]
+treatments:
+  - kind: surgery
+    title: 整塊切除
+    text: 目前唯一確定有效的治療。腫瘤如果侵犯喉返神經，可能要一起切除，手術後聲音會改變。淋巴結只有在腫大或變硬時才清除。
+    src: [pdq-para]
+  - kind: supportive
+    title: 控制血鈣的藥
+    text: 包括靜脈輸液、雙磷酸鹽，和讓腫瘤少分泌副甲狀腺素的 cinacalcet。Cinacalcet 在美國核准用於副甲狀腺癌的高血鈣。Denosumab 減少骨頭釋出鈣，台灣核准用於雙磷酸鹽無效的惡性高血鈣症。這些藥控制的是血鈣，不會消除腫瘤。
+    drugs: [denosumab]
+    src: [pdq-para, label-cina, tfda]
+  - kind: radiation
+    title: 手術後放射治療
+    text: 效果還有爭議。美國的回顧研究分析 549 位病人，把病情相近的人配對比較後，照過放射線的人 10 年內沒有死於這種癌的比例是 90.3%，沒照的是 72.2%。這不是隨機試驗，照射的人只有 64 位，不能直接下結論。
+    src: [para-rt, para-review]
+taiwan:
+  - text: 台灣的 cinacalcet 許可證只用於透析病人的次發性副甲狀腺機能亢進，沒有列副甲狀腺癌，用在這裡屬於仿單外使用。
+    src: [tfda]
+research:
+  - title: 標靶藥 lenvatinib
+    stage: phase2
+    text: 無法手術的副甲狀腺癌沒有標準的全身性藥物，過去只有零星的個案報告。韓國延世大學發起的二期試驗，讓病人使用同時擋 VEGFR 和 FGFR 的 lenvatinib，預計收 18 人，看腫瘤有沒有縮小。試驗規模小，也沒有對照組，結果預計 2028 年。
+    src: [nct-lenva-pc, para-review]
+  - title: 用基因檢測找免疫治療的機會
+    stage: lab
+    text: 日本分析全國資料庫的 25 位病人，28% 的腫瘤基因突變量偏高（每百萬鹼基 10 個以上）。免疫治療藥 pembrolizumab 在台灣和美國都核准用於突變量高、治療後惡化又沒有其他合適選擇的實體腫瘤；台灣的門檻也是 10 個，美國在 2026 年 10 月提高到 13 個。不過，免疫治療用在副甲狀腺癌的證據還很弱。
+    src: [para-cgp, tfda, fda-list, para-review]
+  - title: 用射頻消融處理頸部復發
+    stage: phase1
+    text: 頸部反覆開刀很困難。美國安德森癌症中心正在做小型試驗，用超音波引導細針，把復發的病灶加熱燒掉，看安不安全、能不能讓血鈣下降，預計收 20 人。
+    src: [nct-rfa-pc]
+genes:
+  - symbol: CDC73
+    text: 做出 parafibromin，抑制細胞生長。兩份基因都壞掉時，可能長出副甲狀腺癌。
+    src: [ml-cdc73]
+  - symbol: MEN1
+    text: 天生帶有變異會得 MEN1 症候群。日本的研究中，24% 的副甲狀腺癌有變異。
+    src: [ml-men1, para-cgp]
+  - symbol: TP53
+    text: 平時阻止受損的細胞分裂。日本的研究中，32% 的副甲狀腺癌有變異。
+    src: [para-cgp]
+trials: { cond: parathyroid carcinoma }
+related: [thyroid-cancer, adrenocortical-carcinoma, pheochromocytoma, neuroendocrine-tumor]
+glossary: [hormone, mutation, targeted-therapy, clinical-trial]
+sources:
+  - key: nci-para
+    title: "Parathyroid Cancer Treatment (PDQ®)–Patient Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/parathyroid/patient/parathyroid-treatment-pdq"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: pdq-para
+    title: "Parathyroid Cancer Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/parathyroid/hp/parathyroid-treatment-pdq"
+    type: government
+    lang: en
+    published: "2024-07-05"
+    accessed: "2026-12-25"
+  - key: ml-cdc73
+    title: "CDC73 gene"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/genetics/gene/cdc73/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: hpa
+    title: "112 年癌症登記報告"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733"
+    type: government
+    lang: zh-TW
+    published: "2025-12"
+    accessed: "2026-12-25"
+  - key: para-seer
+    title: "Parathyroid Carcinoma: Incidence, Survival Analysis, and Management: A Study from the SEER Database"
+    publisher: "Cancers（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35326576/"
+    type: paper
+    lang: en
+    published: "2022-03-10"
+    accessed: "2026-12-25"
+  - key: label-cina
+    title: "openFDA：cinacalcet 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.generic_name:cinacalcet&limit=1"
+    type: regulator
+    lang: en
+    published: "2025-12-12"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: para-rt
+    title: "The Impact of Adjuvant Radiotherapy Administration on Disease-Specific Survival in Patients with Parathyroid Carcinoma"
+    publisher: "Annals of Surgical Oncology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40802086/"
+    type: paper
+    lang: en
+    published: "2026-01"
+    accessed: "2026-12-25"
+  - key: para-review
+    title: "Parathyroid carcinoma: from molecular pathogenesis to multidisciplinary management"
+    publisher: "Journal of Clinical Endocrinology & Metabolism（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42400268/"
+    type: paper
+    lang: en
+    published: "2026-10-16"
+    accessed: "2026-12-25"
+  - key: nct-lenva-pc
+    title: "Lenvatinib 用於晚期副甲狀腺癌的二期試驗（NCT07843901）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07843901"
+    type: registry
+    lang: en
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: para-cgp
+    title: "Comprehensive genomic profiling and tumor mutational burden in parathyroid carcinoma: a nationwide real-world study from Japan"
+    publisher: "Endocrine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42455276/"
+    type: paper
+    lang: en
+    published: "2026-07-15"
+    accessed: "2026-12-25"
+  - key: fda-list
+    title: "Oncology (Cancer)/Hematologic Malignancies Approval Notifications"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancer-hematologic-malignancies-approval-notifications"
+    type: regulator
+    lang: en
+    published: "2026-12-21"
+    accessed: "2026-12-25"
+  - key: nct-rfa-pc
+    title: "射頻消融用於復發副甲狀腺癌的試驗（NCT07475780）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07475780"
+    type: registry
+    lang: en
+    published: "2026-10-07"
+    accessed: "2026-12-25"
+  - key: ml-men1
+    title: "MEN1 gene"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/genetics/gene/men1/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: cancer-writer-15
+  checkedBy: cancer-checker-15
+  checkedOn: "2026-12-25"
+  notes: 補上台灣 pembrolizumab 的突變量門檻，註明存活率的定義限制，改順診斷與放射治療的說明

@@ -1,0 +1,436 @@
+kind: cancer
+nameZh: 急性淋巴性白血病
+nameEn: Acute lymphoblastic leukemia
+aliases: [ALL, 急性淋巴芽細胞白血病, 急性淋巴球性白血病]
+group: blood-lymph
+depth: full
+codes:
+  icd10: [C91.0]
+  orpha: [513]
+spot: m-full-marrow
+oneLiner: 兒童最常見的癌症，沒長成的淋巴球在骨髓裡不停增生
+summary: 急性淋巴性白血病（ALL）是兒童最常見的癌症，成人也會得。沒長成的淋巴球塞滿骨髓，讓人貧血、感染和出血，也可能躲進腦和脊髓。多種化療藥合併使用是治療的基礎，多數孩子可以治好，成人比較難治。近年最大的改變是免疫治療：blinatumomab、抗體藥物複合體和 CAR-T 原本用在復發的人，現在 blinatumomab 已往前移到第一線。帶有費城染色體的成人，也開始有不靠傳統化療的組合。
+mechanism:
+  text: 淋巴球是負責抵抗感染的白血球，分成 B 細胞和 T 細胞。ALL 的細胞停在不成熟的階段，叫做淋巴芽細胞，不會抵抗感染，卻一直增加。它們塞滿骨髓後，正常血球變少，就會貧血、感染和容易出血。癌細胞也會跑到腦和脊髓、淋巴結、脾臟、肝臟或睪丸。
+  src: [pdq-patient]
+types:
+  - name: B 細胞型（B-ALL）
+    nameEn: B-cell ALL
+    text: 最常見，約占八成。癌細胞表面通常有 CD19，大多數也有 CD22，這兩個標記是抗體藥和 CAR-T 的靶點。
+    src: [pdq-hp, cd22, dual-car]
+  - name: T 細胞型（T-ALL）
+    nameEn: T-cell ALL
+    text: 占 10% 至 15%。復發後能用的藥比 B 細胞型少很多。美國的兒童試驗會在化療中加入 nelarabine，台灣沒有這個藥的許可證。
+    src: [pdq-hp, pdq-child, wucart-news, tfda]
+  - name: 費城染色體陽性（Ph+）
+    nameEn: Philadelphia chromosome-positive ALL
+    text: 第 9 和第 22 號染色體互換片段，形成 BCR::ABL1 融合基因。成人約兩成有，兒童少見。過去很難治，加上酪胺酸激酶抑制劑後明顯改善。
+    src: [pdq-hp]
+  - name: 類費城染色體型
+    nameEn: BCR::ABL1-like (Ph-like) ALL
+    text: 沒有費城染色體，但基因活動的樣子很像。占兒童 B 細胞型的 10% 至 20%，年紀越大越常見，預後較差。
+    src: [pdq-child]
+  - name: KMT2A 重組型
+    nameEn: KMT2A-rearranged ALL
+    text: 常見於嬰兒，診斷時白血球往往很高，也較容易侵犯腦和脊髓，對治療的反應較差。
+    src: [pdq-child]
+  - name: ETV6::RUNX1 型與高超二倍體型
+    nameEn: ETV6::RUNX1 and high hyperdiploid ALL
+    text: 高超二倍體是指癌細胞的染色體比正常多出許多條。這兩型加起來約占兒童標準風險 B-ALL 的六成，預後較好。
+    src: [pdq-child, tpog]
+  - name: 成熟 B 細胞型（伯基特型）
+    nameEn: Burkitt leukemia
+    text: 帶有 MYC 基因的重組，不到 5%。它比照伯基特淋巴瘤，用短而密集的化療，和一般 ALL 不同。
+    src: [pdq-hp, pdq-child]
+causes:
+  - text: 已知的風險因子有出生前接觸 X 光、出生後接受高劑量放射線，以及以前做過化療。有這些因子的人多半不會得病，沒有的人也可能得病。
+    src: [pdq-child, pdq-patient]
+  - text: 唐氏症兒童得 ALL 的風險是一般兒童的 20 到 30 倍。第一型神經纖維瘤、李－佛美尼症候群（天生帶有 TP53 基因變化）等遺傳疾病也會增加風險。
+    src: [pdq-child]
+  - text: 有些孩子出生時就帶有少量異常細胞。一項研究檢查 1,000 份臍帶血，5% 找得到 ETV6::RUNX1 融合基因，但後來得到這型白血病的兒童不到萬分之一，可見只有這個變化還不足以致病。
+    src: [pdq-child]
+signs:
+  - text: 常見的表現有疲倦無力、發燒、夜間盜汗、容易瘀青或流血、皮膚出現針尖大的紅點，以及反覆感染。
+    src: [pdq-hp]
+  - text: 有些人會骨頭或關節痛、淋巴結腫大（通常不痛）、肚子脹、食慾變差或體重下降。這些表現也可能由其他疾病引起。
+    src: [pdq-hp, pdq-patient]
+detection:
+  - text: 先抽血看血球，再做骨髓檢查，用流式細胞儀看細胞表面的標記，分辨是 B 細胞型還是 T 細胞型。
+    src: [pdq-hp]
+  - text: 骨髓細胞要檢查染色體和融合基因，尤其要盡快知道有沒有費城染色體或 BCR::ABL1，因為治療會完全不同。
+    src: [pdq-hp]
+  - text: 醫師會用細針從背部抽取腦脊髓液，看癌細胞有沒有跑到腦和脊髓。
+    src: [pdq-patient]
+  - text: 治療後會檢查微量殘留病灶（MRD），也就是顯微鏡看不到、但更靈敏的方法驗得出來的癌細胞。兒童治療團隊幾乎都用它決定後面的化療要多強。
+    src: [pdq-child]
+  - text: 健保從 2024 年 5 月起給付次世代基因定序，B 細胞型和 T 細胞型 ALL 都列入，每人每種癌症終身給付一次。
+    src: [mohw-ngs]
+numbers:
+  - label: 台灣一年新發生的白血病
+    value: 2,930 人
+    asOf: '2023'
+    src: registry
+    basis: official
+    note: 包含急性、慢性、骨髓性與淋巴性等所有白血病，ALL 沒有單獨列出
+  - label: 台灣兒童 5 年整體存活率
+    value: 86.9%
+    asOf: '2023'
+    src: tpog
+    basis: study
+    note: 台灣兒童癌症研究群 TPOG-ALL-2013 療程的研究，2023 年發表；5 年無事件存活率（沒有治療失敗、復發或死亡）是 77.8%。上一代的 2002 年療程，5 年整體存活率是 76.5%
+  - label: 美國未滿 15 歲兒童 5 年存活率
+    value: 約 90%
+    asOf: '2020'
+    src: pdq-child
+    basis: official
+    note: 美國資料，1975 年約 60%；15–19 歲則從 28% 升到超過 75%
+  - label: 美國 5 年相對存活率
+    value: 73.2%
+    asOf: '2022'
+    src: seer
+    basis: official
+    note: 美國 SEER 資料，2016–2022 年，兒童與成人合計
+  - label: 美國診斷年齡中位數
+    value: 18 歲
+    asOf: '2023'
+    src: seer
+    basis: official
+    note: 美國 SEER 資料，2019–2023 年
+care:
+  - when: 兒童與青少年，新診斷
+    text: 先用幾種化療藥一起把癌細胞壓下來，叫誘導；再做鞏固和維持治療。同時把藥打進脊髓液，防止癌細胞躲在腦部，頭部放射治療現在只留給少數情況。醫師依年齡、白血球數、基因型和 MRD 決定強度，風險高的孩子治療會加重。青少年和年輕成人用兒童的療程，結果比用成人療程好。
+    src: [pdq-child]
+  - when: 成人，沒有費城染色體
+    text: 以多種化療藥為主，緩解後可再加 blinatumomab。E1910 試驗把 224 名已緩解的成人隨機分組，追蹤中位數 4.5 年，化療加 blinatumomab 組 5 年存活率 82.4%，只用化療組 62.5%。較常見的副作用是血球減少、頭痛、感染和顫抖。復發風險高的人會評估異體移植。
+    src: [fda-blin, pdq-hp]
+  - when: 成人，帶有費城染色體
+    text: 標準做法是酪胺酸激酶抑制劑加化療，之後依反應決定要不要移植。2026 年發表的一項三期試驗顯示，ponatinib 加 blinatumomab、不用傳統化療，結果比 imatinib 加化療好，詳見下方研究。
+    src: [pdq-hp, all2820]
+  - when: 復發或難治
+    text: B 細胞型可以用 blinatumomab、inotuzumab ozogamicin 或 CAR-T，多半希望再次緩解後接著做異體移植。T 細胞型的選擇少得多，主要靠化療和移植。帶有 KMT2A 重組的人，美國可以用 menin 抑制劑 revumenib，台灣還沒有核准。
+    src: [pdq-hp, wucart-news, fda-rev, tfda]
+treatments:
+  - kind: chemo
+    title: 多種藥物合併化療
+    text: 常用 vincristine、類固醇、蒽環類藥物和 asparaginase，分成誘導、鞏固、維持幾個階段。正常血球也會下降，治療期間要輸血和預防感染。治癒的人仍要長期追蹤，因為副作用可能好幾年後才出現。
+    src: [pdq-hp, pdq-child]
+  - kind: chemo
+    title: 中樞神經預防性治療
+    text: 一般化療藥不容易進到腦和脊髓。如果不處理，多數孩子最後會在這裡復發。做法是把藥直接打進脊髓液，再加上能進入腦部的全身性化療。
+    src: [pdq-child]
+  - kind: targeted
+    title: 酪胺酸激酶抑制劑
+    text: 關掉 BCR::ABL1 發出的生長訊號，只用在帶有費城染色體的人，通常和化療一起用。台灣有 imatinib、dasatinib 和 ponatinib。ponatinib 併用化療用於新診斷成人，美國是 2024 年的加速核准，要靠後續試驗確認；台灣的許可證也有這個用途。
+    drugs: [imatinib]
+    src: [pdq-hp, fda-pona, tfda]
+  - kind: immuno
+    title: Blinatumomab（雙特異性抗體）
+    text: 一手抓癌細胞的 CD19，一手抓 T 細胞的 CD3，讓免疫細胞靠近並攻擊癌細胞。用在 B 細胞型的三種情況：復發或難治、緩解後仍有微量殘留病灶，以及沒有費城染色體者的鞏固治療。台灣三種用途都已核准。副作用包括細胞激素釋放症候群（免疫反應過強）和感染。
+    src: [pdq-hp, tfda, fda-blin]
+  - kind: adc
+    title: Inotuzumab ozogamicin
+    text: 抗體認出 CD22，把化療毒素帶進癌細胞，用在復發或難治的 B 細胞型。218 人的三期試驗中，緩解率 80.7%，標準化療組 29.4%；整體存活時間中位數 7.7 對 6.7 個月，差異沒有達到統計門檻。肝臟血管阻塞較多（11% 對 1%）。台灣已核准用於成人。
+    src: [pdq-hp, tfda]
+  - kind: cell
+    title: CD19 CAR-T 細胞治療
+    text: 取出病人的 T 細胞，改造成認得 CD19 後再輸回去。台灣核准的是 tisagenlecleucel，用於 25 歲以下的 B 細胞型，限難治、移植後復發或第二次以上復發的人。美國另有兩種給成人的產品：brexucabtagene autoleucel 和 2024 年 11 月核准的 obecabtagene autoleucel，台灣都沒有許可證。
+    drugs: [tisagenlecleucel]
+    src: [tfda, label-tecartus, fda-obe]
+  - kind: transplant
+    title: 異體造血幹細胞移植
+    text: 輸入捐贈者的造血幹細胞，靠捐贈者的免疫細胞清除殘存癌細胞。多用在復發後再次緩解，或第一次緩解但風險高的成人。移植物抗宿主病（捐贈者的免疫細胞攻擊病人的身體）、感染和肝臟併發症可能致命，所以預後好的孩子不需要一開始就移植。
+    src: [pdq-hp, pdq-child]
+taiwan:
+  - text: 健保給付 blinatumomab 的對象都要計畫移植，並先通過審查：復發或難治的 B-ALL 兒童；沒有費城染色體、至少兩種化療無效或第二次以上復發的成人；以及緩解後仍有微量殘留病灶的成人。沒有費城染色體者的鞏固治療雖已核准，還沒有列入給付。inotuzumab ozogamicin 也限計畫移植的成人。
+    src: [nhi-blin, nhi-ino, tfda]
+  - text: Tisagenlecleucel 有條件給付，限 25 歲以下，要經專家小組專案審查，每人終身一次。能執行的醫院也要符合條件。
+    src: [nhi-kym]
+  - text: 費城染色體陽性的人，imatinib 併用化療有給付。ponatinib 原本只給付 T315I 突變，或 imatinib 與 dasatinib 都失敗的成人；2027 年 1 月 1 日起，擴大到新診斷、併用化療的成人。
+    src: [nhi-ima, nhi-pona]
+research:
+  - title: 費城染色體陽性：不用傳統化療
+    stage: phase3
+    text: 義大利的 GIMEMA ALL2820 試驗把 236 名新診斷成人隨機分組，追蹤中位數 23.7 個月。24 個月無事件存活率（沒有治療失敗、復發或死亡等事件），ponatinib 加 blinatumomab 是 86%，imatinib 加化療是 67%；整體存活率 90% 對 85%，第 3 級以上（較嚴重）的副作用 34% 對 47%。ponatinib 已知可能造成血管阻塞，試驗中只出現在用較高劑量的人。追蹤時間還短，這個組合也還不是台灣核准的用途。
+    src: [all2820-nejm, all2820, tfda]
+  - title: 標準風險兒童，第一線加 blinatumomab
+    stage: phase3
+    text: AALL1731 試驗的對象是新診斷、屬於標準風險，但復發機會不是最低的兒童，1,440 人隨機分組，追蹤中位數 2.5 年。3 年無病存活率（緩解後沒有復發或死亡），化療加 blinatumomab 是 96.0%，只用化療是 87.9%。效果夠明顯，隨機分組因此提早結束。加藥後非致命的敗血症和導管感染較多。
+    src: [aall1731]
+  - title: 治療 T 細胞型的 CAR-T
+    stage: phase2
+    text: T 細胞攻擊 T 細胞癌會誤傷自己人，所以要先用基因編輯拿掉 CD7 等標記，而且多用健康捐贈者的細胞來做。英國的 BE-CAR7 一期試驗治療 11 人，沒有對照組，9 人深度緩解後接受移植，7 人在移植後 3 到 36 個月仍緩解，但病毒感染很常見。美國的 soficabtagene geleucel 取得突破性治療認定，二期試驗進行中。
+    src: [becar7, wucart, wucart-news, ct-wucart]
+  - title: 同時瞄準 CD19 和 CD22 的 CAR-T
+    stage: phase2
+    text: 癌細胞丟掉 CD19，是 CAR-T 後復發的原因之一。美國一項一、二期試驗把兩種 CAR-T 一起輸給 46 名未滿 30 歲的病人，沒有對照組，追蹤中位數 20 個月。曾在 CAR-T 後復發的 35 人中，89% 在 28 天時緩解且驗不到殘存癌細胞，69% 在追蹤時仍存活。48% 出現一種過度發炎的併發症，研究者因此降低劑量。
+    src: [dual-car]
+  - title: 改成皮下注射的 blinatumomab
+    stage: phase2
+    text: 現在的 blinatumomab 要長時間連續滴注，改成皮下注射會簡單得多。一、二期試驗收 88 名復發或難治的成人，沒有對照組，測試的兩種劑量各有 75% 和 79% 在前兩個療程內緩解，但 80% 的人有嚴重不良事件，包括免疫反應過強和神經症狀。用在新診斷成人、和靜脈滴注直接比較的三期試驗已經登記，還沒開始收人。
+    src: [scblin, ct-scblin]
+genes:
+  - symbol: ABL1
+    text: 和 BCR 接在一起後一直發出生長訊號，是激酶抑制劑的靶點。帶有 T315I 突變的人可用 ponatinib。
+    src: [pdq-hp, tfda]
+  - symbol: BCR
+    text: 費城染色體的另一半。多數 Ph+ ALL 的融合蛋白質（p190）比慢性骨髓性白血病的小。
+    src: [pdq-hp]
+  - symbol: ETV6
+    text: 和 RUNX1 融合是兒童常見的變化，預後較好。少數家族天生帶有 ETV6 變化，血小板偏低，也較容易得 ALL。
+    src: [pdq-child]
+  - symbol: KMT2A
+    text: 重組型多見於嬰兒，較難治。
+    src: [pdq-child]
+  - symbol: IKZF1
+    text: 和 B 細胞發育有關。缺失常見於類費城染色體型；台灣兒童研究也發現，缺失的人預後較差。
+    src: [pdq-child, tw-ikzf1]
+  - symbol: CRLF2
+    text: 唐氏症兒童的 ALL 約五到六成有這個基因的變化。
+    src: [pdq-child]
+  - symbol: TP53
+    text: 天生帶有變化的人較容易得 ALL，治療結果較差，也較容易再得第二種癌症。
+    src: [pdq-child]
+registry: 白血病
+trials:
+  cond: Acute Lymphoblastic Leukemia
+companies: [amgen, novartis, pfizer]
+related: [acute-myeloid-leukemia, chronic-myeloid-leukemia, burkitt-lymphoma, t-cell-nk-cell-lymphoma]
+glossary: [chemotherapy, bispecific-antibody, car-t, adc, kinase-inhibitor, gene-editing, breakthrough-therapy, accelerated-approval, control-group, nhi-taiwan]
+sources:
+  - key: pdq-hp
+    title: Acute Lymphoblastic Leukemia Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/leukemia/hp/adult-all-treatment-pdq
+    type: government
+    published: '2025-03-17'
+    accessed: '2026-12-25'
+  - key: pdq-patient
+    title: Acute Lymphoblastic Leukemia Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/leukemia/patient/adult-all-treatment-pdq
+    type: government
+    published: '2025-05-12'
+    accessed: '2026-12-25'
+  - key: pdq-child
+    title: Childhood Acute Lymphoblastic Leukemia Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/leukemia/hp/child-all-treatment-pdq
+    type: government
+    published: '2025-04-21'
+    accessed: '2026-12-25'
+  - key: seer
+    title: "Cancer Stat Facts: Leukemia — Acute Lymphocytic Leukemia (ALL)"
+    publisher: 美國 NCI SEER
+    url: https://seer.cancer.gov/statfacts/html/alyl.html
+    type: government
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料（資料集 6399）
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: tpog
+    title: Clinical impact of minimal residual disease and genetic subtypes on the prognosis of childhood acute lymphoblastic leukemia
+    publisher: Cancer
+    url: https://pubmed.ncbi.nlm.nih.gov/36537587/
+    type: paper
+    published: '2023-03-01'
+    accessed: '2026-12-25'
+    note: 台灣兒童癌症研究群的資料；讀的是 PubMed 摘要
+  - key: tw-ikzf1
+    title: "Refining risk stratification in paediatric B-acute lymphoblastic leukaemia: Combining IKZF1plus and Day 15 MRD positivity"
+    publisher: British Journal of Haematology
+    url: https://pubmed.ncbi.nlm.nih.gov/38479427/
+    type: paper
+    published: '2024-04'
+    accessed: '2026-12-25'
+    note: 台灣 TPOG-ALL-2013 療程的 412 名兒童；讀的是 PubMed 摘要
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: mohw-ngs
+    title: 健保5月1日起給付癌症精準醫療「實體癌/血癌次世代基因定序檢測(NGS)」2萬多名癌友受惠
+    publisher: 衛生福利部
+    url: https://www.mohw.gov.tw/cp-16-78416-1.html
+    type: government
+    lang: zh-TW
+    published: '2024-04-19'
+    accessed: '2026-12-25'
+  - key: fda-blin
+    title: FDA approves blinatumomab as consolidation for CD19-positive Philadelphia chromosome-negative B-cell precursor acute lymphoblastic leukemia
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-blinatumomab-consolidation-cd19-positive-philadelphia-chromosome-negative-b-cell
+    type: regulator
+    published: '2024-06-14'
+    accessed: '2026-12-25'
+  - key: fda-pona
+    title: FDA grants accelerated approval to ponatinib with chemotherapy for newly diagnosed Philadelphia chromosome-positive acute lymphoblastic leukemia
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-ponatinib-chemotherapy-newly-diagnosed-philadelphia-chromosome
+    type: regulator
+    published: '2024-03-19'
+    accessed: '2026-12-25'
+    note: 2026 年 8 月版的美國仿單仍寫為加速核准，見 openFDA：https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ICLUSIG%22&limit=1
+  - key: fda-obe
+    title: FDA approves obecabtagene autoleucel for adults with relapsed or refractory B-cell precursor acute lymphoblastic leukemia
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-obecabtagene-autoleucel-adults-relapsed-or-refractory-b-cell-precursor-acute
+    type: regulator
+    published: '2024-11-08'
+    accessed: '2026-12-25'
+  - key: label-tecartus
+    title: openFDA：Tecartus 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22TECARTUS%22&limit=1
+    type: regulator
+    published: '2026-06-16'
+    accessed: '2026-12-25'
+  - key: fda-rev
+    title: FDA approves revumenib for relapsed or refractory acute leukemia with a KMT2A translocation
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-revumenib-relapsed-or-refractory-acute-leukemia-kmt2a-translocation
+    type: regulator
+    published: '2024-11-15'
+    accessed: '2026-12-25'
+  - key: all2820
+    title: Ponatinib/Blinatumomab Improves Event-Free Survival in Ph-Positive ALL
+    publisher: The ASCO Post
+    url: https://www.ascopost.com/articles/2026/11-november/ponatinibblinatumomab-improves-event-free-survival-in-ph-positive-all/
+    type: news
+    published: 2026-11
+    accessed: '2026-12-25'
+    note: 介紹刊登在 New England Journal of Medicine 的 GIMEMA ALL2820 試驗
+  - key: all2820-nejm
+    title: "Ponatinib-Blinatumomab or Imatinib-Chemotherapy for Adult Ph-Positive ALL"
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/42874102/
+    type: paper
+    published: '2026-10-15'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: cd22
+    title: "CD22 Expression in B-Cell Acute Lymphoblastic Leukemia: Biological Significance and Implications for Inotuzumab Therapy in Adults"
+    publisher: Cancers
+    url: https://pubmed.ncbi.nlm.nih.gov/32012891/
+    type: paper
+    published: '2020-01-28'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: aall1731
+    title: Blinatumomab in Standard-Risk B-Cell Acute Lymphoblastic Leukemia in Children
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/39651791/
+    type: paper
+    published: '2025-02-27'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: becar7
+    title: Universal Base-Edited CAR7 T Cells for T-Cell Acute Lymphoblastic Leukemia
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/41363805/
+    type: paper
+    published: '2026-01-08'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: wucart
+    title: Phase 1/2 trial of anti-CD7 allogeneic WU-CART-007 for patients with relapsed/refractory T-cell malignancies
+    publisher: Blood
+    url: https://pubmed.ncbi.nlm.nih.gov/40445850/
+    type: paper
+    published: '2025-09-04'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: wucart-news
+    title: Innovative CAR-T cell therapy receives FDA Breakthrough Therapy designation
+    publisher: WashU Medicine
+    url: https://medicine.washu.edu/news/innovative-car-t-cell-therapy-receives-fda-breakthrough-therapy-designation/
+    type: press-release
+    accessed: '2026-12-25'
+  - key: ct-wucart
+    title: "NCT06514794：A Phase 2 Study of WU-CART-007, an Anti-CD7 Allogeneic CAR-T Cell Therapy in T-ALL and LBL"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06514794
+    type: registry
+    accessed: '2026-12-25'
+  - key: dual-car
+    title: "ASH 2026: Co-Infusing Two CAR T-Cell Therapies in Highly Refractory B-Cell ALL"
+    publisher: The ASCO Post
+    url: https://ascopost.com/articles/2026/12-december/co-infusing-two-car-t-cell-therapies-in-highly-refractory-b-cell-all/
+    type: news
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: scblin
+    title: "Subcutaneous blinatumomab in adults with relapsed or refractory B-cell acute lymphoblastic leukaemia: post-hoc safety and activity analysis from a multicentre, single-arm, phase 1/2 trial"
+    publisher: The Lancet Haematology
+    url: https://pubmed.ncbi.nlm.nih.gov/40532723/
+    type: paper
+    published: '2025-07'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: ct-scblin
+    title: "NCT07223190：A Study Evaluating Subcutaneous Versus Intravenous Blinatumomab in Newly Diagnosed Adults With B-cell Precursor ALL"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07223190
+    type: registry
+    accessed: '2026-12-25'
+  - key: nhi-blin
+    title: 藥品給付規定 9.64 Blinatumomab（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.64
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-ino
+    title: 藥品給付規定 9.73 Inotuzumab ozogamicin（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.73
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-kym
+    title: 藥品給付規定 9.103 Tisagenlecleucel（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.103
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-ima
+    title: 藥品給付規定 9.22 Imatinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.22
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-pona
+    title: 藥品給付規定 9.67 Ponatinib（健保署 2026-11-23 版，及 2027-01-01 生效的修訂條文）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.67
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文與公告
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-7
+  checkedBy: cancer-checker-7
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源；改引 ALL2820 與皮下 blinatumomab 論文並補上嚴重不良事件比例，修正健保條件、年齡範圍與 CD22 的說法

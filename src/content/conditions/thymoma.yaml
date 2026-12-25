@@ -1,0 +1,221 @@
+kind: cancer
+nameZh: 胸腺瘤與胸腺癌
+nameEn: Thymoma and thymic carcinoma
+aliases: ["胸腺上皮腫瘤", "TET"]
+group: chest
+depth: short
+codes: { icd10: ["C37"], orpha: [99867, 99868] }
+spot: m-torso-thymus
+picture: chest
+oneLiner: "長在胸骨後方胸腺裡的少見腫瘤，常和重症肌無力一起出現"
+summary: "胸腺在胸骨後面、心臟上方，是訓練 T 細胞的地方。胸腺瘤通常長得慢；胸腺癌比較少見，但長得快、容易轉移。能不能完全切除，對預後影響很大。胸腺瘤還有一個特點：訓練 T 細胞的工作出了錯，免疫系統可能攻擊自己，最常見的是重症肌無力（肌肉容易疲乏無力）。這也讓免疫藥在胸腺瘤的風險特別高。"
+mechanism:
+  text: "胸腺負責淘汰會攻擊自己身體的 T 細胞。胸腺瘤裡一個叫 AIRE 的基因表現減少，這道篩選變鬆，攻擊自己的 T 細胞就跑進血液裡，引起自體免疫疾病。"
+  src: [pdq]
+types:
+  - name: 胸腺瘤（A、AB、B1、B2、B3 型）
+    nameEn: Thymoma
+    text: "細胞長得還像正常胸腺，通常長得慢，很少跑到遠處。A 型和 AB 型預後最好，B3 型最容易復發。台灣 2023 年有 528 人。"
+    src: [pdq, nci-patient, hpa-report]
+  - name: 胸腺癌
+    nameEn: Thymic carcinoma
+    text: "細胞已經不像胸腺，長得快，診斷時常已擴散。台灣 2023 年有 162 人。很少合併自體免疫疾病。"
+    src: [pdq, nci-patient, hpa-report]
+causes:
+  - text: "原因還不清楚。目前找不到明顯的遺傳、環境或生活習慣因素，已知的只有年齡和族群有差別。這類腫瘤的基因突變數量，是成人實體腫瘤裡最少的。"
+    src: [acs-causes, pdq]
+signs:
+  - text: "多數人沒有症狀，常是做胸部 X 光或電腦斷層時意外發現。約三分之一有症狀，包括咳嗽、喘、胸痛、聲音沙啞，或臉、頸和手臂腫脹。"
+    src: [pdq, nci-patient]
+  - text: "也可能先出現免疫問題。胸腺瘤病人最常見的是重症肌無力，各資料的比例從兩成到六成五都有；其次是抗體太少、容易感染，或紅血球製造不足造成貧血。"
+    src: [pdq, acs-causes]
+detection:
+  - text: "電腦斷層看腫瘤大小，以及有沒有侵犯血管、心包膜和肺。看起來能完全切除時，常直接手術，切下來再化驗。"
+    src: [pdq]
+numbers:
+  - label: 台灣一年新診斷
+    value: "754 人"
+    asOf: "2023"
+    src: registry
+    basis: official
+    note: "登記類別是「胸腺、心臟與中隔」，也包含心臟和兩肺之間（縱膈腔）的其他腫瘤；其中胸腺瘤 528 人、胸腺癌 162 人。年齡中位數 59 歲。"
+  - label: 美國五年相對存活率
+    value: "75%"
+    asOf: "2021"
+    src: acs
+    basis: official
+    note: "2015～2021 年診斷，胸腺瘤與胸腺癌合計；局限期 94%、區域擴散 79%、遠端轉移 42%。"
+care:
+  - when: 能完全切除
+    text: "手術是主要治療。第一期切乾淨以後，加放射治療沒有好處；第二期要不要加，研究結果不一致；侵犯到鄰近器官的第三期，手術後多半會加放射治療。"
+    src: [pdq]
+  - when: 局部侵犯、暫時切不掉
+    text: "先用化療縮小腫瘤，再手術和放射治療；仍然不能手術的人，用化療加放射治療。"
+    src: [pdq]
+  - when: 轉移或復發
+    text: "第一線是含鉑化療。化療無效後沒有公認的標準，可能用另一種化療、口服標靶藥，或再次手術切除局部復發的腫瘤。"
+    src: [pdq, pecati]
+treatments:
+  - kind: surgery
+    title: 手術
+    text: "切除整個胸腺，侵犯到的組織也一起拿掉。手術前通常會驗血查重症肌無力，因為有些人術後會突然加重，可以用藥預防。切除以後，自體免疫疾病不一定會好轉。"
+    src: [pdq, acs-surgery]
+  - kind: chemo
+    title: 含鉑化療
+    text: "cisplatin 或 carboplatin 搭配其他化療藥。胸腺瘤的反應比胸腺癌好：同一種組合（carboplatin 加 paclitaxel）在 46 人的二期試驗裡，腫瘤明顯縮小的比例是胸腺瘤 43%、胸腺癌 22%。這項試驗沒有和其他治療比較。"
+    src: [pdq]
+  - kind: targeted
+    title: 口服標靶藥
+    text: "lenvatinib、sunitinib 等藥能抑制腫瘤的血管。胸腺癌的小型二期試驗裡，用 lenvatinib 的 42 人有 38% 腫瘤明顯縮小，沒有對照組，常見高血壓、手腳皮膚反應和腹瀉。台灣的許可證沒有胸腺腫瘤這項用途。"
+    src: [pdq, tfda]
+taiwan:
+  - text: "健保的免疫藥給付規定沒有列出胸腺瘤或胸腺癌，食藥署的許可證資料裡，也沒有藥把它寫進適應症。"
+    src: [nhi-io, tfda]
+research:
+  - title: lenvatinib 加 pembrolizumab
+    stage: phase2
+    text: "PECATI 試驗收 43 位含鉑化療無效的胸腺癌或 B3 型胸腺瘤病人，2026 年 11 月發表最終結果：追蹤中位數 24.6 個月，病情沒有惡化的時間中位數 22.1 個月，26% 的人腫瘤明顯縮小。這項試驗沒有對照組，也不收有自體免疫疾病的人。44% 的人有嚴重副作用，28% 因此停掉至少一種藥。台灣未核准這項用途。"
+    src: [pecati, tfda]
+  - title: 第一線就加免疫藥
+    stage: phase2
+    text: "一項二期試驗讓 24 位胸腺癌或 B3 型胸腺瘤病人，第一線用 toripalimab 加化療，病情沒有惡化的時間中位數 19.3 個月，一半的人有嚴重副作用。PD-1 和 VEGF 雙抗體 ivonescimab 也在試，但只有 7 人的初步結果。兩項都沒有對照組，台灣未核准。"
+    src: [toripalimab, ivonescimab, tfda]
+  - title: 免疫藥對胸腺瘤的風險
+    stage: phase2
+    text: "2026 年一項彙整 26 項研究、797 人的分析發現，用免疫檢查點抑制劑後，出現嚴重免疫副作用的比例，胸腺瘤是 49%，胸腺癌是 10%。胸腺瘤常見的是肌炎、心肌炎和重症肌無力。整體來看，副作用出現的時間中位數只有 16 天，作者主張從第一次用藥就監測心臟和肌肉。"
+    src: [irae-2026]
+genes:
+  - symbol: GTF2I
+    text: "特定的一個突變出現在 82% 的 A 型和 74% 的 AB 型胸腺瘤，帶有它的人預後較好。"
+    src: [petrini-2014]
+  - symbol: TP53
+    text: "胸腺癌裡反覆出現突變的基因之一。"
+    src: [petrini-2014]
+registry: 胸腺、心臟與中隔
+trials: { cond: "Thymoma OR Thymic Carcinoma" }
+companies: [eisai, merck-msd]
+related: [non-small-cell-lung-cancer, mesothelioma, neuroendocrine-tumor]
+glossary: [immune-system, checkpoint-inhibitor, targeted-therapy, phase-2]
+sources:
+  - key: pdq
+    title: "Thymoma and Thymic Carcinoma Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/thymus-cancer/hp/thymoma-treatment-pdq"
+    type: government
+    lang: en
+    published: "2024-10-25"
+    accessed: "2026-12-25"
+  - key: nci-patient
+    title: "Thymoma and Thymic Carcinoma"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/thymus-cancer/thymoma-thymic-carcinoma"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: acs-causes
+    title: "Thymus Cancer Causes, Risk Factors, and Prevention"
+    publisher: "美國癌症協會（American Cancer Society）"
+    url: "https://www.cancer.org/cancer/types/thymus-cancer/causes-risks-prevention.html"
+    type: association
+    lang: en
+    published: "2026-08-12"
+    accessed: "2026-12-25"
+  - key: acs-surgery
+    title: "Surgery for Thymus Cancer"
+    publisher: "美國癌症協會（American Cancer Society）"
+    url: "https://www.cancer.org/cancer/types/thymus-cancer/treating/surgery.html"
+    type: association
+    lang: en
+    published: "2026-08-12"
+    accessed: "2026-12-25"
+  - key: acs
+    title: "Survival Rates for Thymus Cancer"
+    publisher: "美國癌症協會（American Cancer Society），資料來自 SEER"
+    url: "https://www.cancer.org/cancer/types/thymus-cancer/detection-diagnosis-staging/survival-rates.html"
+    type: association
+    lang: en
+    published: "2026-08-12"
+    accessed: "2026-12-25"
+  - key: registry
+    title: "衛生福利部國民健康署癌症登記資料（資料集 6399）"
+    publisher: "衛生福利部國民健康署"
+    url: "https://data.gov.tw/dataset/6399"
+    type: dataset
+    lang: zh-TW
+    accessed: "2026-12-25"
+    note: "組織型態人數見 112 年癌症登記報告第 61 頁。"
+  - key: hpa-report
+    title: "112 年癌症登記報告"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733"
+    type: government
+    lang: zh-TW
+    published: "2025-12-30"
+    accessed: "2026-12-25"
+    note: "見第 60～61 頁。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "在有效許可證的適應症欄查「胸腺」，沒有結果。"
+  - key: nhi-io
+    title: "藥品給付規定 9.69 免疫檢查點抑制劑（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/9.69"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: pecati
+    title: "Advanced Thymic Tumors: Long-Term Survival With Lenvatinib/Pembrolizumab (PECATI)"
+    publisher: "The ASCO Post"
+    url: "https://ascopost.com/articles/2026/11-november/advanced-thymic-tumors-long-term-survival-with-lenvatinibpembrolizumab/"
+    type: news
+    lang: en
+    published: "2026-11-19"
+    accessed: "2026-12-25"
+    note: "數字和論文摘要（https://pubmed.ncbi.nlm.nih.gov/43025701/ ）核對過，相符。"
+  - key: toripalimab
+    title: "First-line toripalimab in combination with platinum-doublet chemotherapy for advanced B3 thymoma and thymic carcinoma: an open-label prospective phase Ⅱ trial"
+    publisher: "ESMO Open"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42854640/"
+    type: paper
+    lang: en
+    published: "2026-10-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ivonescimab
+    title: "Ivonescimab plus chemotherapy as first-line treatment for advanced thymic carcinoma: preliminary results of a phase II trial with biomarker analyses"
+    publisher: "Journal for ImmunoTherapy of Cancer"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42778290/"
+    type: paper
+    lang: en
+    published: "2026-09-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: irae-2026
+    title: "Histology-specific immune toxicity patterns of checkpoint inhibitors in thymic epithelial tumours: A systematic review, meta-analysis, and pharmacovigilance study"
+    publisher: "Lung Cancer"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43103180/"
+    type: paper
+    lang: en
+    published: "2026-11-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: petrini-2014
+    title: "A specific missense mutation in GTF2I occurs at high frequency in thymic epithelial tumors"
+    publisher: "Nature Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/24974848/"
+    type: paper
+    lang: en
+    published: "2014-06-29"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: cancer-writer-1, checkedBy: cancer-checker-1, checkedOn: "2026-12-25", notes: "逐條核對來源。補上第二期放射治療的爭議、PECATI 不收自體免疫病人、lenvatinib 的反應率，並說明免疫副作用發生時間是整體數字。" }

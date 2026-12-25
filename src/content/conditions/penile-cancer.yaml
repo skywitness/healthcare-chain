@@ -1,0 +1,217 @@
+kind: cancer
+nameZh: 陰莖癌
+nameEn: Penile cancer
+aliases: [陰莖鱗狀細胞癌]
+group: urinary-men
+depth: short
+codes:
+  icd10: [C60]
+spot: m-torso-prostate
+oneLiner: 長在陰莖皮膚或包皮內側的少見癌症，約三分之一到一半和 HPV 感染有關
+summary: 陰莖癌在台灣很少見，絕大多數是鱗狀細胞癌，多半從包皮內側或龜頭的表皮長出來。早期發現通常治得好，也常能保留器官。它會先跑到鼠蹊部的淋巴結，淋巴結有沒有癌細胞，是影響存活最重要的因素。
+mechanism:
+  text: 皮膚表層的鱗狀細胞長期受到刺激，變得不受控制。一條路和人類乳突病毒（HPV）感染有關，另一條路和病毒無關，和長期發炎、硬化性苔癬有關。癌細胞先往深處長，再沿淋巴管到鼠蹊部，接著到骨盆，再往更遠的地方。
+  src: [afu-2026, eau-epi, eau-dx]
+types:
+  - name: 鱗狀細胞癌
+    nameEn: Squamous cell carcinoma
+    text: 超過 95%。其中基底樣和疣狀樣（warty）兩種和 HPV 關係最密切。
+    src: [eau-epi, pdq]
+  - name: 表皮內的癌前病變
+    nameEn: Penile intraepithelial neoplasia（PeIN）
+    text: 異常細胞還只在最表層。約 5% 到 15% 會變成侵犯性的癌，可以用藥膏、雷射或小範圍切除處理。
+    src: [pdq, eau-tx]
+causes:
+  - text: HPV 感染。約三分之一到一半的陰莖癌和它有關。台灣從 2025 年 9 月起，公費疫苗擴大到國中男生。
+    src: [eau-epi, hpa-hpv]
+  - text: 包皮過緊（包莖）、長期發炎、硬化性苔癬和抽菸，都會增加風險。出生時割過包皮的人較少得病，可能和比較不會包莖有關。
+    src: [eau-epi, pdq]
+signs:
+  - text: 陰莖上出現發紅、傷口、硬塊、分泌物或出血。有包莖的人，病灶可能藏在包皮底下。這些也可能是別的原因，但病灶一直不好，就要切片確認。
+    src: [nci-sym, eau-dx, afu-2026]
+detection:
+  - text: 靠醫師檢查和切片確診。鼠蹊部摸不到腫塊，不代表沒有轉移，中高風險的人會做前哨淋巴結切片，只取第一站的淋巴結來化驗。
+    src: [eau-dx, afu-2026]
+numbers:
+  - label: 台灣一年新診斷人數
+    value: 110 人
+    asOf: '2023'
+    src: registry
+    note: 類別是「其他男性生殖器官」，包含陰莖、陰囊等，不是只有陰莖癌。診斷年齡中位數 66.5 歲。
+    basis: official
+  - label: 5 年癌症特異存活率：沒有淋巴結轉移
+    value: 約 95%
+    asOf: '2026'
+    src: eau-dx
+    note: 歐洲泌尿科醫學會指引整理的估計，不是台灣數字。淋巴結轉移由輕到重（N1、N2、N3），依序約 80%、65%、35%。
+    basis: study
+care:
+  - when: 早期，還在表面或龜頭
+    text: 以保留器官為優先，可用藥膏、雷射、局部切除或切除龜頭後重建。保留愈多，局部復發的機會愈高，所以要密集追蹤。腫瘤較深或較大時，才切除部分或全部陰莖。
+    src: [eau-tx, pdq]
+  - when: 鼠蹊部淋巴結有轉移
+    text: 要清除鼠蹊部淋巴結。淋巴結很大或已到骨盆的人，指引建議先用含 cisplatin 和紫杉醇類的化療，縮小後再開刀，之後可能加放射線。
+    src: [eau-tx]
+  - when: 已有遠處轉移
+    text: 指引建議第一線用含鉑化療。化療中又惡化的人，指引建議提供參加臨床試驗的機會。放射線可以用來緩解症狀。
+    src: [eau-tx]
+treatments:
+  - kind: surgery
+    title: 手術
+    text: 主要治療。目標是切乾淨，同時盡量保留排尿和性功能。淋巴結清除手術可能造成傷口感染和長期腿部水腫。
+    src: [eau-tx, pdq]
+  - kind: radiation
+    title: 放射線治療
+    text: 可以用在不能或不想開刀的人，也用在淋巴結轉移較嚴重的人手術之後，有時會合併化療。
+    src: [eau-tx, pdq]
+  - kind: chemo
+    title: 含鉑化療
+    text: 常用 cisplatin 加紫杉醇類。手術前使用時，約一半的病人腫瘤會縮小。
+    src: [eau-tx, neo-2026]
+taiwan:
+  - text: 食藥署許可證檔裡，沒有查到列出陰莖癌的免疫藥或標靶藥。預防方面，國中男女生都可以公費接種九價 HPV 疫苗。它能減少 HPV 感染，但能降低多少陰莖癌，目前還沒有足夠的資料。
+    src: [tfda, hpa-hpv, eau-epi]
+research:
+  - title: 淋巴結轉移該先做什麼
+    stage: phase3
+    text: 因為病人少，這種癌長期缺乏大型隨機試驗。國際合作的 InPACT 三期試驗計畫收 200 人，比較直接開刀、先化療、先化療加放射線三種順序，看哪一種活得久。試驗已停止收案，預計 2027 年有主要結果。
+    src: [inpact, neo-2026]
+  - title: 化療加免疫藥
+    stage: phase2
+    text: 巴西的 HERCULES 試驗讓晚期病人用含鉑化療加 pembrolizumab。可以評估的 33 人中，39.4% 腫瘤明顯縮小，整體存活中位數 9.6 個月，約一半的人出現較嚴重的副作用。試驗沒有對照組，還不能證明比單用化療好。
+    src: [hercules, eau-tx]
+  - title: 抗體藥物複合體
+    stage: phase2
+    text: 膀胱癌用的 enfortumab vedotin 會找上 Nectin-4，一項二期試驗正在測試它對晚期陰莖癌有沒有用，計畫收 28 人，還沒有結果。另一種針對 EGFR 的同類藥物加上免疫藥，第一階段 10 人中有 6 人腫瘤縮小，人數還太少。兩種都沒有核准用在陰莖癌。
+    src: [nct-ev, nct-mrg]
+genes:
+  - symbol: TP53
+    text: 抑癌基因。和 HPV 無關的陰莖癌較常有變化，也和較差的預後有關。
+    src: [eau-epi]
+registry: 其他男性生殖器官
+trials:
+  cond: penile cancer
+related: [prostate-cancer, testicular-cancer, squamous-cell-skin-cancer, anal-cancer]
+glossary: [vaccine, chemotherapy, adc, control-group]
+sources:
+  - key: pdq
+    title: Penile Cancer Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/penile/hp/penile-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-05-07'
+    accessed: '2026-12-25'
+  - key: nci-sym
+    title: Penile Cancer Symptoms
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/penile/symptoms
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: eau-epi
+    title: 'EAU Guidelines on Penile Cancer: Epidemiology, Aetiology and Pathology'
+    publisher: 歐洲泌尿科醫學會（EAU）
+    url: https://uroweb.org/guidelines/penile-cancer/chapter/epidemiology-aetiology-and-pathology
+    type: association
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: eau-dx
+    title: 'EAU Guidelines on Penile Cancer: Diagnostic Evaluation and Staging'
+    publisher: 歐洲泌尿科醫學會（EAU）
+    url: https://uroweb.org/guidelines/penile-cancer/chapter/diagnostic-evaluation-and-staging
+    type: association
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: eau-tx
+    title: 'EAU Guidelines on Penile Cancer: Disease Management'
+    publisher: 歐洲泌尿科醫學會（EAU）
+    url: https://uroweb.org/guidelines/penile-cancer/chapter/disease-management
+    type: association
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: afu-2026
+    title: 'French AFU Cancer Committee Guidelines - Update 2026-2028: Penile cancer'
+    publisher: The French Journal of Urology
+    url: https://pubmed.ncbi.nlm.nih.gov/43051713/
+    type: paper
+    lang: en
+    published: '2026-11'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: hpa-hpv
+    title: 男孩女孩齊接種　HPV遠離我 公費人類乳突病毒（HPV）疫苗擴大施打
+    publisher: 衛生福利部國民健康署
+    url: https://mohw.gov.tw/cp-16-83470-1.html
+    type: government
+    lang: zh-TW
+    published: '2025-08-12'
+    accessed: '2026-12-25'
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: neo-2026
+    title: 'Neoadjuvant Treatment for Penile Cancer: A Systematic Review of Contemporary Evidence'
+    publisher: Cancers
+    url: https://pubmed.ncbi.nlm.nih.gov/42192955/
+    type: paper
+    lang: en
+    published: '2026-05-14'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: inpact
+    title: InPACT（NCT02305654）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT02305654
+    type: registry
+    lang: en
+    published: '2026-08-31'
+    accessed: '2026-12-25'
+  - key: hercules
+    title: 'Pembrolizumab Plus Platinum-Based Chemotherapy for Patients With Advanced Penile Cancer: The Nonrandomized HERCULES (LACOG 0218) Clinical Trial'
+    publisher: JAMA Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/40965911/
+    type: paper
+    lang: en
+    published: '2025-11-01'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: nct-ev
+    title: Enfortumab vedotin 治療晚期陰莖癌的二期試驗（NCT06104618）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06104618
+    type: registry
+    lang: en
+    published: '2026-06-08'
+    accessed: '2026-12-25'
+  - key: nct-mrg
+    title: Becotatug vedotin 加 pucotenlimab 治療 EGFR 陽性陰莖癌的二期試驗（NCT07054307）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07054307
+    type: registry
+    lang: en
+    published: '2026-11-18'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-6
+  checkedBy: cancer-checker-6
+  checkedOn: '2026-12-25'
+  notes: 重查 14 筆來源。更正好發位置、癌前病變的說法、擴散順序與轉移時的指引內容；InPACT 的 200 人是計畫人數；補上 HPV 疫苗對陰莖癌效果資料不足。

@@ -5,10 +5,12 @@ import {
   Currency, EXCHANGES, Editorial, Fact, GLOSSARY_CATEGORIES, IsoDate, LAYER_IDS, Level, MARKETS, MODALITIES,
   PLATE_IDS, PartialDate, Region, Source, TRACK_IDS,
 } from './common';
+import { makeV3Schemas } from './v3';
 
 export * from './common';
+export * from './v3';
 
-export type CollectionName = 'learn' | 'segments' | 'companies' | 'drugs' | 'diseases' | 'glossary' | 'policy';
+export type CollectionName = 'learn' | 'segments' | 'companies' | 'drugs' | 'diseases' | 'glossary' | 'policy' | 'conditions' | 'genes' | 'gene-topics';
 export type RefValue = { collection: string; id: string };
 export type Ref = (c: CollectionName) => z.ZodType<RefValue, any>;
 
@@ -228,7 +230,9 @@ export function makeSchemas(ref: Ref) {
     tagline: z.string().max(60),
     description: z.string().min(40).max(160),
     keyFacts: z.array(Fact).min(2).max(6),
-    drugs: z.array(ref('drugs')).min(1),
+    drugs: z.array(ref('drugs')).default([]),
+    /** 本站相關的癌症與疾病頁 */
+    conditions: z.array(ref('conditions')).max(20).default([]),
     companies: z.array(ref('companies')).default([]),
     segments: z.array(ref('segments')).default([]),
     glossary: z.array(ref('glossary')).default([]),
@@ -277,6 +281,6 @@ export function makeSchemas(ref: Ref) {
     sources: z.array(Source).min(3),
   });
 
-  return { learn, segment, company, drug, disease, glossary, policy };
+  return { learn, segment, company, drug, disease, glossary, policy, ...makeV3Schemas(ref) };
 }
 export type Schemas = ReturnType<typeof makeSchemas>;

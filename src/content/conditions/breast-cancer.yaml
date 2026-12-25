@@ -1,0 +1,552 @@
+kind: cancer
+nameZh: 乳癌
+nameEn: Breast cancer
+aliases:
+  - 乳房惡性腫瘤
+group: breast-women
+depth: full
+codes:
+  icd10: [C50, D05]
+spot: f-torso-breast
+picture: breast
+oneLiner: 乳房裡乳管或小葉的細胞不受控制地增生
+summary: 乳癌是台灣女性最常見的癌症，2023 年有 17,779 名女性確診侵襲性乳癌。醫師會先檢驗癌細胞有沒有荷爾蒙受體和 HER2，把乳癌分成幾型，因為每一型用的藥不同。早期乳癌以手術為主，再搭配放射線和藥物，目標是清除腫瘤、防止復發。已經轉移的乳癌，治療目標是延長生命、維持生活品質。研究有兩個方向：用新的荷爾蒙藥和帶著化療藥的抗體（ADC）把癌症壓得更久，以及找出哪些人可以少治療一點。
+mechanism:
+  text: 乳房裡有製造乳汁的小葉，和把乳汁送到乳頭的乳管，乳癌從這些地方的細胞開始。癌細胞還沒有穿出乳管時叫原位癌；侵入周圍組織後就是侵襲癌，可能沿著淋巴或血液跑到腋下淋巴結、骨頭、肝、肺或腦。多數乳癌細胞有接收雌激素等荷爾蒙的受體，荷爾蒙會促使它們生長。另一些乳癌細胞的 HER2 蛋白質太多，這類腫瘤往往比較有侵略性。
+  src: [seer-subtypes, nci-symptoms, pdq]
+types:
+  - name: 荷爾蒙受體陽性、HER2 陰性
+    nameEn: HR-positive, HER2-negative
+    text: 最常見的一型。2023 年台灣女性新診斷的乳癌（含原位癌）約 60% 屬於這一型。主要靠荷爾蒙治療；復發風險高或已經轉移時，再加上標靶藥。
+    src: [tw-ssf, pdq]
+  - name: HER2 陽性
+    nameEn: HER2-positive
+    text: 癌細胞上的 HER2 太多。台灣約 20% 屬於這一型，其中一半以上同時有荷爾蒙受體。用認得 HER2 的抗體和 ADC 治療。
+    src: [tw-ssf, pdq]
+  - name: 三陰性
+    nameEn: Triple-negative
+    text: 雌激素受體、黃體素受體和 HER2 都沒有，所以荷爾蒙藥和抗 HER2 藥派不上用場。台灣約占 9%。主要用化學治療、免疫治療和 ADC。
+    src: [tw-ssf, pdq]
+  - name: HER2 弱陽性與微陽性
+    nameEn: HER2-low and HER2-ultralow
+    text: HER2 有一點，但沒有達到陽性標準。這群人以前都算 HER2 陰性，現在晚期病人在符合條件時可以用 trastuzumab deruxtecan。
+    src: [tfda, fda-list]
+  - name: 原位癌
+    nameEn: Ductal carcinoma in situ (DCIS)
+    text: 癌細胞還在乳管裡，沒有侵入周圍組織。2023 年台灣有 3,641 名女性確診乳房原位癌。有些日後會變成侵襲癌，但各研究估計的機率差很多。
+    src: [tw-report, pdq]
+  - name: 侵襲性小葉癌
+    nameEn: Invasive lobular carcinoma
+    text: 占台灣女性侵襲性乳癌約 5.5%。細胞缺少互相黏住的蛋白質，常排成一線而不成團，乳房攝影比較不容易看到，評估範圍時更需要磁振造影。
+    src: [tw-report, pdq]
+  - name: 男性乳癌
+    nameEn: Male breast cancer
+    text: 男性也有乳房組織，也會得乳癌。2023 年台灣有 67 名男性確診，年齡中位數 65 歲。
+    src: [tw-report]
+causes:
+  - text: 年齡增加是最重要的風險因素。其他因素包括家裡有人得過乳癌、初經早、停經晚、沒有生育或較晚生第一胎、停經後肥胖、喝酒、停經後使用雌激素加黃體素的荷爾蒙療法，以及胸部接受過放射線照射。
+    src: [pdq]
+  - text: 5% 到 10% 的乳癌病人可能帶有遺傳性的 BRCA1 或 BRCA2 基因變化。遺傳到有害變化的女性，一生中有超過六成會得乳癌；一般美國女性約 13%。
+    src: [pdq, nci-brca]
+  - text: 世界衛生組織指出，約八成乳癌發生在除了性別和年齡之外，沒有其他特定風險因素的女性身上。
+    src: [who]
+  - text: 運動、哺餵母乳和較早懷孕，與較低的乳癌風險有關。
+    src: [pdq]
+signs:
+  - text: 早期乳癌常常沒有症狀。美國國家癌症研究所列出的變化包括：乳房或腋下有硬塊或變厚的地方、乳房大小或形狀改變、皮膚凹陷或紅腫脫屑、乳頭變平或改變方向，以及不是乳汁的分泌物。
+    src: [nci-symptoms]
+  - text: 大多數乳房變化不是癌症，乳癌通常也不會痛。但外表分不出良性或惡性，出現新的變化時要由醫師檢查。
+    src: [nci-symptoms]
+  - text: 轉移後的症狀看癌細胞跑到哪裡，例如骨頭痛或骨折、喘、一直乾咳、黃疸、嚴重頭痛。
+    src: [nci-symptoms]
+detection:
+  - text: 台灣提供 40 到 74 歲女性每 2 年 1 次公費乳房 X 光攝影。2025 年起，40 到 44 歲和 70 到 74 歲也納入。國健署引用的資料顯示，每 2 年檢查一次可降低 41% 的乳癌死亡率。
+    src: [hpa-screening]
+  - text: 篩檢異常不等於得了癌症。國健署的資料是，每 17 名攝影疑似異常的人，確診後約有 1 人是乳癌。確診要靠切片，也就是取一小塊組織用顯微鏡看；超音波和磁振造影用來看位置和範圍。
+    src: [hpa-followup, pdq]
+  - text: 確診後會檢驗雌激素受體、黃體素受體和 HER2，決定用哪一類藥。荷爾蒙受體陽性、HER2 陰性的早期乳癌，還可以做多基因檢測，估計復發風險，判斷化學治療有沒有幫助。
+    src: [pdq]
+  - text: 人工智慧已經用來輔助看片。瑞典 MASAI 隨機試驗有 105,934 名女性參加，有癌症的人裡，用人工智慧輔助時有 80.5% 在篩檢時就被找出來，由兩位醫師看片為 73.8%；兩次篩檢之間才冒出來的癌症沒有比較多。
+    src: [masai]
+numbers:
+  - label: 台灣一年新確診的女性
+    value: 17,779 人
+    asOf: '2023'
+    src: registry
+    note: 只算侵襲癌，年齡中位數 57 歲。年齡標準化發生率從 1979 年每十萬人 11.87 人，升到 2023 年 91.20 人
+    basis: official
+  - label: 台灣女性的五年相對存活率
+    value: 88.9%
+    asOf: '2024'
+    src: tw-survival
+    note: 2019 到 2023 年診斷、追蹤到 2024 年的侵襲性乳癌，所有期別合計
+    basis: official
+  - label: 台灣女性確診時的期別
+    value: 0 期 16.5%、I 期 31.9%、II 期 32.6%、III 期 10.7%、IV 期 7.3%
+    asOf: '2023'
+    src: tw-report
+    note: 長表申報的 20,420 名女性，包含原位癌
+    basis: official
+  - label: 台灣依期別看的五年存活率
+    value: 第 0 期和 I 期超過九成，第 IV 期三成多
+    asOf: '2020'
+    src: hpa-followup
+    note: 國健署公布的女性乳癌相對存活率，2016 到 2020 年的資料，新聞稿沒有列出第 II、III 期
+    basis: official
+  - label: 美國各期別的五年相對存活率
+    value: 局限在乳房 100.0%、擴散到附近 87.5%、遠端轉移 33.8%
+    asOf: '2022'
+    src: seer
+    note: 美國 SEER 2016 到 2022 年的女性病人。相對存活率 100% 的意思是，存活情形和沒有乳癌的同齡女性相近
+    basis: official
+care:
+  - when: 原位癌
+    text: 做法是保留乳房的手術加放射線治療，或切除整個乳房。荷爾蒙受體陽性的人可能再用 tamoxifen 等藥物，減少復發。低風險的原位癌能不能先觀察，還在研究。
+    src: [pdq, comet]
+  - when: 早期，荷爾蒙受體陽性
+    text: 先手術，保留乳房的人通常要再做放射線治療，之後長期使用荷爾蒙治療。化學治療不是人人需要，要看期別、年齡和多基因檢測的結果。復發風險高的人，加上 ribociclib 或 abemaciclib 可以減少復發；帶有遺傳性 BRCA 突變的高風險病人，還可以用 olaparib。
+    src: [pdq, tfda]
+  - when: 早期，HER2 陽性或三陰性
+    text: 腫瘤較大或有淋巴結轉移時，常先用藥再手術，因為手術時還有沒有殘留的癌細胞，能決定下一步用什麼藥。HER2 陽性用化學治療加抗 HER2 抗體；有殘留時，手術後改用 T-DM1 或 trastuzumab deruxtecan 這兩種 ADC。第二、三期三陰性用化學治療加 pembrolizumab。
+    src: [pdq, fda-tdxd-early, tfda]
+  - when: 轉移，荷爾蒙受體陽性
+    text: 第一線通常是芳香環轉化酶抑制劑（一種荷爾蒙治療）加 CDK4/6 抑制劑。惡化後，會看腫瘤或血液裡有沒有 ESR1、PIK3CA 等基因變化，再選對應的藥。荷爾蒙治療都沒有效果後，才輪到 ADC 或化學治療。
+    src: [esr1-testing, pdq, tfda]
+  - when: 轉移，HER2 陽性或三陰性
+    text: HER2 陽性的第一線，過去用化學治療加兩種抗 HER2 抗體，現在多了 trastuzumab deruxtecan 加 pertuzumab 的選擇。三陰性要看 PD-L1，也就是癌細胞用來躲過免疫攻擊的蛋白質：表現量高的，用 pembrolizumab 加化學治療，或加 sacituzumab govitecan 這種 ADC；不適合免疫治療的，可以單獨用 ADC。帶有遺傳性 BRCA 突變的人，可以用 PARP 抑制劑，讓癌細胞更難修補 DNA。
+    src: [fda-tdxd-1l, fda-sg, tfda, pdq]
+treatments:
+  - kind: surgery
+    title: 手術與放射線治療
+    text: 保留乳房的手術只切掉腫瘤和周圍組織，之後照放射線；不照射的話，同一側乳房復發的風險超過 20%。另一種做法是切除整個乳房，可以重建。隨機試驗顯示，兩種做法的存活率相同。腋下通常先切哨兵淋巴結，也就是癌細胞最先會到的那幾顆，沒有癌細胞就不必清掉整片淋巴結。
+    src: [pdq]
+  - kind: hormone
+    title: 荷爾蒙治療
+    text: 擋住雌激素對癌細胞的作用，只對荷爾蒙受體陽性的乳癌有用。tamoxifen 占住受體；芳香環轉化酶抑制劑讓身體少做雌激素，用在停經後，停經前的人要同時抑制卵巢功能；fulvestrant 會讓受體被分解。常見副作用有關節痛和熱潮紅。
+    src: [pdq, lidera, fda-gire]
+  - kind: targeted
+    title: CDK4/6 抑制劑
+    text: 細胞要分裂得先通過一道關卡，這類口服藥讓癌細胞停在那裡，要和荷爾蒙治療一起用。NATALEE 試驗有 5,101 名第二、三期病人，3 年時沒有復發、新癌症或死亡的比例，加上 ribociclib 為 90.7%，只用荷爾蒙治療為 87.6%；約 20% 的人因副作用永久停用 ribociclib。同類藥還有 abemaciclib 和 palbociclib。
+    drugs: [ribociclib]
+    src: [kisqali, tfda]
+  - kind: chemo
+    title: 化學治療
+    text: 用藥物殺死正在分裂的細胞。三陰性和 HER2 陽性的早期乳癌常會用到；荷爾蒙受體陽性的早期乳癌，多基因檢測顯示低風險時通常不需要。手術前或手術後給，存活率相同，但手術前給可以縮小腫瘤，也能看出藥有沒有效。
+    src: [pdq]
+  - kind: targeted
+    title: 抗 HER2 抗體
+    text: trastuzumab 黏住 HER2，擋住生長訊號，也讓免疫細胞比較容易認出癌細胞；pertuzumab 黏在 HER2 的另一個位置，常一起用。兩項早期乳癌試驗合併 4,063 人，追蹤中位數 8.3 年時，化學治療加 trastuzumab 的估計存活率為 86.9%，只用化學治療為 79.4%。可能造成心臟衰竭，要定期檢查心臟。
+    drugs: [trastuzumab]
+    src: [herceptin, pdq]
+  - kind: adc
+    title: 抗體藥物複合體（ADC）
+    text: 用抗體把化療藥送進癌細胞。trastuzumab deruxtecan 認 HER2，連 HER2 弱陽性的乳癌也能用；sacituzumab govitecan 和 datopotamab deruxtecan 認另一種表面蛋白質 Trop-2。它們仍有化療常見的副作用，trastuzumab deruxtecan 要特別注意間質性肺病，sacituzumab govitecan 要注意白血球減少和腹瀉。
+    drugs: [trastuzumab-deruxtecan, sacituzumab-govitecan, datopotamab-deruxtecan]
+    src: [tfda, fda-tdxd-early, fda-sg]
+  - kind: immuno
+    title: 免疫檢查點抑制劑
+    text: pembrolizumab 放開免疫細胞的煞車，用在三陰性乳癌。KEYNOTE-522 試驗有 1,174 名早期病人，手術前後加上 pembrolizumab，3 年時沒有復發、惡化或死亡的比例為 84.5%，安慰劑組為 76.8%；後續追蹤顯示，死亡風險也少了 34%。免疫系統可能攻擊正常器官，嚴重的治療相關副作用也比較多（32.5% 對 19.5%）。
+    drugs: [pembrolizumab]
+    src: [pdq, keytruda]
+  - kind: targeted
+    title: 依基因變化選的藥
+    text: 檢測到特定基因變化才用。遺傳性 BRCA 突變用 olaparib 或 talazoparib；PIK3CA 等變化用 inavolisib、capivasertib 或 alpelisib；ESR1 突變用 imlunestrant 或 camizestrant。這些藥在台灣都有許可證，適用條件各不相同。
+    drugs: [olaparib]
+    src: [tfda]
+taiwan:
+  - text: 健保在 2026 年 12 月起，把 ribociclib 擴大到復發風險高的早期乳癌手術後治療，並放寬轉移性乳癌使用 ribociclib 和 palbociclib 的療程限制。健保署說，早期 8 項、晚期 12 項乳癌用藥規定，已全部接軌美國 NCCN 治療指引。
+    src: [mohw-2026]
+  - text: trastuzumab deruxtecan 有條件給付，用藥前要先審查。健保 2026-11-23 版只列兩種情況：已轉移到主要臟器的 HER2 陽性二線治療，以及荷爾蒙受體陰性、HER2 弱陽性、用過化學治療的晚期乳癌。台灣核准的用途比較多，手術前後和轉移後第一線都還沒有列入給付。
+    src: [nhi-tdxd, tfda]
+  - text: 有些藥台灣已核准，但健保 2026-11-23 版抗癌藥目錄沒有列出，例如 datopotamab deruxtecan、inavolisib、imlunestrant 和 tucatinib，以及 11 月底才核准的 camizestrant。美國已核准的 giredestrant 和 vepdegestrant，在台灣還查不到許可證。
+    src: [tfda, nhi-list, fda-list]
+research:
+  - title: 血液驗出 ESR1 突變就換藥
+    stage: new
+    text: 轉移病人用芳香環轉化酶抑制劑一段時間後，ESR1 基因可能突變，讓藥失效。SERENA-6 試驗定期抽血，把驗出突變、影像還沒惡化的 315 人分成兩組：換成 camizestrant 的人，病情沒有惡化的時間中位數為 16.0 個月，沒換的為 9.2 個月，兩組都繼續用 CDK4/6 抑制劑。它和某些影響心律的藥併用時可能造成心律不整，美國列為加框警語。美國 2026 年 9 月加速核准，還要後續試驗確認；台灣 11 月核准。但 SERENA-4 試驗顯示，不看突變、一開始就用，沒有明顯比較好。
+    src: [fda-cami, tfda, sabcs]
+  - title: 手術後的新口服荷爾蒙藥
+    stage: new
+    text: 雌激素受體陽性的早期乳癌，最多有四分之一的人在 5 年內復發。lidERA 三期試驗有 4,170 人，手術後用 giredestrant，3 年時沒有侵襲性復發或死亡的比例為 92.4%，標準荷爾蒙治療為 89.6%。心跳變慢比較常見（11.3% 對 3.2%），整體存活的資料還不成熟。美國在 2026 年 11 月 23 日核准，台灣還沒有許可證。
+    src: [fda-gire, lidera, tfda]
+  - title: HER2 陽性：ADC 提前到手術前後
+    stage: new
+    text: DESTINY-Breast05 三期試驗收了 1,635 名手術後仍有殘留癌細胞的病人。3 年時沒有侵襲性復發或死亡的比例，trastuzumab deruxtecan 為 92.4%，T-DM1 為 83.7%。間質性肺病是加框警語。美國在 2026 年 5 月核准手術前和手術後兩種用途，台灣的許可證也已列入，健保還沒有給付。
+    src: [fda-tdxd-early, tfda, nhi-tdxd]
+  - title: 三陰性第一線：用 ADC 取代化療
+    stage: phase3
+    text: 美國在 2026 年 5 月和 6 月核准兩種 Trop-2 ADC 用於晚期三陰性乳癌的第一線，台灣也已核准。第三種 sacituzumab tirumotecan 在中國的三期試驗有 537 人，幾乎都是 PD-L1 表現低的病人，病情沒有惡化的時間中位數為 12.1 個月，化學治療為 6.0 個月；能不能延長生命還不知道，口腔炎和眼睛表面的副作用要注意。台灣還沒有它的許可證。
+    src: [optitrop03, fda-list, tfda]
+  - title: 藥效很好的人能不能不開刀
+    stage: phase3
+    text: 日本 JCOG1806 試驗收 HER2 陽性早期病人，342 名符合條件的人先用藥，其中 195 人之後檢查不到腫瘤，就不動乳房和腋下手術，改做放射線並繼續抗 HER2 治療。這 195 人 3 年時沒有遠端轉移的比例為 98.5%，局部復發 1.5%。試驗沒有對照組，追蹤中位數 4.3 年，還不能當作常規做法。
+    src: [jcog1806, sabcs]
+  - title: 哪些人可以少做一點手術
+    stage: phase3
+    text: INSEMA 隨機試驗分析 4,858 名保留乳房、腫瘤在 5 公分以內、檢查看不出腋下轉移的病人。5 年時沒有侵襲性復發或死亡的比例，不切腋下淋巴結的人為 91.9%，切哨兵淋巴結的人為 91.7%。不切的人手臂水腫較少，但腋下復發稍多（1.0% 對 0.3%）。COMET 隨機試驗分析 957 名低風險原位癌病人，2 年內同側出現侵襲癌的比例，先觀察的人為 4.2%，照標準治療的人為 5.9%；追蹤時間還短。
+    src: [insema, comet]
+genes:
+  - symbol: BRCA1
+    text: 做出的蛋白質幫忙修補 DNA。遺傳到有害變化的女性，一生中有超過六成會得乳癌，得卵巢癌的風險也明顯較高。
+    src: [nci-brca]
+  - symbol: BRCA2
+    text: 和 BRCA1 一樣與修補 DNA 有關。帶有有害變化的男性，到 70 歲時約有 1.8% 到 7.1% 會得乳癌。
+    src: [nci-brca]
+  - symbol: PALB2
+    text: 遺傳到致病變化的女性，到 80 歲時得乳癌的風險估計為 53%。
+    src: [palb2]
+  - symbol: ERBB2
+    text: 做出 HER2 蛋白質。基因拷貝太多時 HER2 過多，就是 HER2 陽性乳癌。
+    src: [jama-review]
+  - symbol: ESR1
+    text: 做出雌激素受體。突變後不需要雌激素也會一直活動，是芳香環轉化酶抑制劑失效的常見原因。
+    src: [esr1-biology, serena6]
+  - symbol: PIK3CA
+    text: 突變會讓叫細胞生長的訊號停不下來。乳癌有對應的標靶藥，要先檢測。
+    src: [ghr-pik3ca, tfda]
+  - symbol: TP53
+    text: 20% 到 40% 的乳癌帶有後天的 TP53 突變，這類腫瘤比較容易復發。
+    src: [ghr-tp53]
+  - symbol: CDH1
+    text: 做出讓細胞互相黏住的蛋白質，小葉癌常有這個基因的變化。遺傳到的變化會提高小葉癌和胃癌的風險。
+    src: [ghr-cdh1]
+registry: 女性乳房
+trials:
+  cond: breast cancer
+companies: [roche, astrazeneca, daiichi-sankyo, novartis, eli-lilly, gilead, pfizer, merck-msd, eirgenix]
+related: [ovarian-cancer, endometrial-cancer, uterine-sarcoma]
+glossary: [hormone, receptor, biomarker, adc, targeted-therapy, checkpoint-inhibitor, companion-diagnostic, liquid-biopsy, accelerated-approval, boxed-warning, control-group]
+sources:
+  - key: pdq
+    title: Breast Cancer Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/breast/hp/breast-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-04-25'
+    accessed: '2026-12-25'
+  - key: nci-symptoms
+    title: Signs and Symptoms of Breast Cancer
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/breast/symptoms
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nci-brca
+    title: 'BRCA Gene Changes: Cancer Risk and Genetic Testing Fact Sheet'
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/about-cancer/causes-prevention/genetics/brca-fact-sheet
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: who
+    title: Breast cancer（世界衛生組織事實清單）
+    publisher: 世界衛生組織（WHO）
+    url: https://www.who.int/news-room/fact-sheets/detail/breast-cancer
+    type: government
+    lang: en
+    published: '2026-07-03'
+    accessed: '2026-12-25'
+  - key: seer
+    title: 'Cancer Stat Facts: Female Breast Cancer'
+    publisher: 美國國家癌症研究所 SEER 計畫
+    url: https://seer.cancer.gov/statfacts/html/breast.html
+    type: dataset
+    lang: en
+    accessed: '2026-12-25'
+  - key: seer-subtypes
+    title: 'Cancer Stat Facts: Female Breast Cancer Subtypes'
+    publisher: 美國國家癌症研究所 SEER 計畫
+    url: https://seer.cancer.gov/statfacts/html/breast-subtypes.html
+    type: dataset
+    lang: en
+    accessed: '2026-12-25'
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: tw-report
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    published: 2025-12
+    accessed: '2026-12-25'
+    note: 組織形態見乳房一節（第 72 到 73 頁），期別見表十四之一（第 610 頁）
+  - key: tw-survival
+    title: 台灣 10 大癌症 108 到 112 年新發個案存活率（追蹤至 113 年）
+    publisher: 台灣癌症登記中心
+    url: https://twcr.tw/wp-content/uploads/2025/12/Survival_108_112.pdf
+    type: dataset
+    lang: zh-TW
+    published: 2025-12
+    accessed: '2026-12-25'
+  - key: tw-ssf
+    title: 112 年癌症登記長表特定因子（SSF）分布統計
+    publisher: 台灣癌症登記中心
+    url: https://twcr.tw/wp-content/uploads/2025/12/Y112_SSF.pdf
+    type: dataset
+    lang: zh-TW
+    published: 2025-12
+    accessed: '2026-12-25'
+    note: 表 14-1，20,420 名女性。約 9% 的人檢驗結果不詳，多數是原位癌
+  - key: hpa-screening
+    title: 健康臺灣-114年起擴大癌症篩檢 您的健康政府來顧
+    publisher: 衛生福利部國民健康署
+    url: https://www.mohw.gov.tw/cp-16-80948-1.html
+    type: government
+    lang: zh-TW
+    published: '2024-12-24'
+    accessed: '2026-12-25'
+  - key: hpa-followup
+    title: 定期癌篩 異常及早確診 國民健康署與中央健康保險署攜手醫院「主動追陽」
+    publisher: 衛生福利部國民健康署
+    url: https://www.mohw.gov.tw/cp-16-76430-1.html
+    type: government
+    lang: zh-TW
+    published: '2023-10-27'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: mohw-2026
+    title: 健保癌藥給付擴大乳癌肺癌接軌國際 落實健康台灣
+    publisher: 衛生福利部
+    url: https://www.mohw.gov.tw/cp-16-88683-1.html
+    type: government
+    lang: zh-TW
+    published: '2026-12-03'
+    accessed: '2026-12-25'
+  - key: nhi-tdxd
+    title: 藥品給付規定 9.115 Trastuzumab deruxtecan（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.115
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
+  - key: nhi-list
+    title: 藥品給付規定第 9 節抗癌瘤藥物：條文目錄（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/ch/9
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 目錄列出 9.1 到 9.141 的全部藥名；只用來確認有沒有這個藥。
+  - key: fda-list
+    title: Oncology (Cancer) / Hematologic Malignancies Approval Notifications
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancer-hematologic-malignancies-approval-notifications
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: fda-tdxd-1l
+    title: FDA approves fam-trastuzumab deruxtecan-nxki with pertuzumab for unresectable or metastatic HER2-positive breast cancer
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/drug-approvals-and-databases/fda-approves-fam-trastuzumab-deruxtecan-nxki-pertuzumab-unresectable-or-metastatic-her2-positive
+    type: regulator
+    lang: en
+    published: '2025-12-15'
+    accessed: '2026-12-25'
+  - key: fda-tdxd-early
+    title: FDA approves two separate indications for fam-trastuzumab deruxtecan-nxki in HER2-positive early-stage breast cancer
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-two-separate-indications-fam-trastuzumab-deruxtecan-nxki-her2-positive-early-stage
+    type: regulator
+    lang: en
+    published: '2026-05-15'
+    accessed: '2026-12-25'
+  - key: fda-sg
+    title: FDA approves sacituzumab govitecan-hziy as monotherapy and in combination with pembrolizumab for first-line treatment of triple-negative breast cancer
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-sacituzumab-govitecan-hziy-monotherapy-and-combination-pembrolizumab-first-line
+    type: regulator
+    lang: en
+    published: '2026-06-24'
+    accessed: '2026-12-25'
+  - key: fda-cami
+    title: FDA grants accelerated approval to camizestrant with a CDK4/6 inhibitor for ESR1-mutated HR-positive, HER2-negative locally advanced or metastatic breast cancer
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-camizestrant-cdk46-inhibitor-esr1-mutated-hr-positive-her2-negative
+    type: regulator
+    lang: en
+    published: '2026-09-04'
+    accessed: '2026-12-25'
+  - key: fda-gire
+    title: FDA approves giredestrant for adjuvant treatment of ER-positive, HER2-negative, Stage I, II, and III breast cancer at intermediate to high risk of recurrence
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-giredestrant-adjuvant-treatment-er-positive-her2-negative-stage-i-ii-and-iii-breast
+    type: regulator
+    lang: en
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: kisqali
+    title: openFDA：Kisqali 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22KISQALI%22&limit=1
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: herceptin
+    title: openFDA：Herceptin 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=set_id:%22492dbdb2-077e-4064-bff3-372d6af0a7a2%22&limit=1
+    type: regulator
+    lang: en
+    published: '2026-11-13'
+    accessed: '2026-12-25'
+  - key: keytruda
+    title: openFDA：Keytruda 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=set_id:%229333c79b-d487-4538-a9f0-71b91a02b287%22&limit=1
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: lidera
+    title: Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/43111415/
+    type: paper
+    lang: en
+    published: '2026-11-25'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: serena6
+    title: First-Line Camizestrant for Emerging ESR1-Mutated Advanced Breast Cancer
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/40454637/
+    type: paper
+    lang: en
+    published: '2025-06-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: optitrop03
+    title: Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/43158512/
+    type: paper
+    lang: en
+    published: '2026-12-09'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: jcog1806
+    title: Omission of Surgery in Early HER2-Positive Breast Cancer With Clinical Complete Response After Primary Systemic Therapy (JCOG1806, AMATERAS-BC)
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/43164535/
+    type: paper
+    lang: en
+    published: '2026-12-10'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: insema
+    title: Axillary Surgery in Breast Cancer - Primary Results of the INSEMA Trial
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/39665649/
+    type: paper
+    lang: en
+    published: '2025-03-13'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: comet
+    title: 'Active Monitoring With or Without Endocrine Therapy for Low-Risk Ductal Carcinoma In Situ: The COMET Randomized Clinical Trial'
+    publisher: JAMA
+    url: https://pubmed.ncbi.nlm.nih.gov/39665585/
+    type: paper
+    lang: en
+    published: '2025-03-18'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: masai
+    title: 'Interval cancer, sensitivity, and specificity comparing AI-supported mammography screening with standard double reading without AI in the MASAI study'
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/41620232/
+    type: paper
+    lang: en
+    published: '2026-01-31'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: sabcs
+    title: What Changes After SABCS 2026? Top 10 Major Insights Reshaping Breast Cancer Treatment
+    publisher: OncoDaily
+    url: https://oncodaily.com/breast-oncology/sabcs-2026-cover
+    type: news
+    lang: en
+    published: '2026-12-12'
+    accessed: '2026-12-25'
+    note: SERENA-4 試驗 1,371 人，病情沒有惡化的時間中位數為 30.9 對 27.6 個月，風險比 0.90，沒有達到主要目標
+  - key: esr1-testing
+    title: 'ESR1 ctDNA testing: literature review and comparison of assays for ESR1 mutation detection in advanced hormone receptor-positive breast cancer'
+    publisher: Expert Review of Molecular Diagnostics
+    url: https://pubmed.ncbi.nlm.nih.gov/41186491/
+    type: paper
+    lang: en
+    published: '2025-11-06'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: esr1-biology
+    title: 'Decoding estrogen receptor and GPER biology: structural insights and therapeutic advances in ERα-positive breast cancer'
+    publisher: Frontiers in Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/40641933/
+    type: paper
+    lang: en
+    published: '2025-06-26'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: jama-review
+    title: 'Breast Cancer Treatment: A Review'
+    publisher: JAMA
+    url: https://pubmed.ncbi.nlm.nih.gov/30667505/
+    type: paper
+    lang: en
+    published: '2019-01-22'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要，只用來說明 ERBB2 基因放大與分型的關係
+  - key: palb2
+    title: 'Cancer Risks Associated With Germline PALB2 Pathogenic Variants: An International Study of 524 Families'
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/31841383/
+    type: paper
+    lang: en
+    published: '2019-12-16'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: ghr-pik3ca
+    title: PIK3CA gene
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/gene/pik3ca/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: ghr-tp53
+    title: TP53 gene
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/gene/tp53/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: ghr-cdh1
+    title: CDH1 gene
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/gene/cdh1/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-2
+  checkedBy: cancer-checker-2
+  checkedOn: '2026-12-25'
+  notes: 逐條打開來源核對。補上家族病史、台灣依期別的存活率、KEYNOTE-522 的死亡風險、camizestrant 的加框警語與各試驗的對照條件，改順幾句話

@@ -1,0 +1,513 @@
+kind: cancer
+nameZh: 黑色素瘤
+nameEn: Melanoma
+aliases: ["惡性黑色素瘤", "黑色素細胞瘤", "皮膚黑色素瘤"]
+group: skin
+depth: full
+codes: { icd10: ["C43"], orpha: [] }
+spot: m-head-skin
+oneLiner: "從製造黑色素的細胞長出來的皮膚癌，台灣人多半長在手腳"
+summary: "黑色素瘤是常見皮膚癌裡最容易致命的一種。2023 年台灣新診斷 301 人，169 人因它死亡。歐美病人多和曬太陽有關，台灣人則以手掌、腳底、指甲下的「肢端型」居多。還沒擴散時切除，多數人可以治好；擴散後主要靠免疫藥，帶有 BRAF 突變的人還可以用標靶藥。2026 年的重要進展，是依每個人的腫瘤量身做的 mRNA 藥：它在三期試驗減少了手術後的復發，美國正在審查。"
+mechanism:
+  text: "黑色素細胞負責做出皮膚的顏色。紫外線等傷害讓它的 DNA 累積變異，生長訊號一直開著，細胞就失控增生。在歐美的研究中，約一半的腫瘤帶有 BRAF 變異，其次是 RAS 和 NF1，它們都管同一條生長訊號。癌細胞往皮膚深處長得越厚，就越可能跑到淋巴結和其他器官。"
+  src: [pdq, gene-braf, gene-nf1]
+types:
+  - name: 肢端黑色素瘤
+    nameEn: Acral melanoma
+    text: "長在手掌、腳底或指甲下。一家台灣醫院 177 位局部期病人中，占 70%。帶 BRAF 突變的比例較低，單用 PD-1 抗體的效果也比較差。"
+    src: [tw-acral, tw-genes, cn-cohort]
+  - name: 黏膜黑色素瘤
+    nameEn: Mucosal melanoma
+    text: "長在鼻腔、口腔、腸胃道或泌尿生殖道的內壁，DNA 變異的樣子和紫外線無關。位置隱密，常拖到較晚才診斷。台灣專家共識指出，肢端型加黏膜型占台灣病人的多數。"
+    src: [pdq, tw-consensus]
+  - name: 其他皮膚型（表淺擴散型、結節型等）
+    nameEn: Superficial spreading, nodular, lentigo maligna
+    text: "歐美最常見的是表淺擴散型。這些名稱是依外觀和生長方式分的，本身不決定用什麼藥；影響治療的是厚度、有沒有擴散，以及腫瘤的基因。"
+    src: [pdq, concord]
+  - name: BRAF 突變型
+    nameEn: BRAF-altered
+    text: "歐美研究占 52%，台灣一項 119 人的研究只有 14%。其中 V600 這個位置的突變有專屬標靶藥，所以用藥前要先驗。"
+    src: [pdq, tw-braf, tw-consensus]
+  - name: RAS 或 NF1 突變型
+    nameEn: RAS- or NF1-altered
+    text: "歐美研究分別占 28% 和 14%。美國沒有專門核准給這兩型的標靶藥，治療以免疫藥為主。"
+    src: [pdq]
+  - name: KIT 突變型
+    nameEn: KIT-altered
+    text: "見於部分肢端型和黏膜型。早期研究顯示，這群人可能對 KIT 抑制劑有反應，但還在試驗階段。"
+    src: [pdq]
+causes:
+  - text: "陽光和人工日曬床的紫外線。短時間強烈曝曬到曬傷，和黑色素瘤的關係最明顯，尤其是小時候或青少年時期多次曬到起水泡。"
+    src: [pdq-prevention, nci-patient]
+  - text: "痣很多、有大顆的痣，或家族有「不典型痣」的人風險較高。皮膚白、容易曬傷、自己或家人得過黑色素瘤、免疫力較弱，也會增加風險。"
+    src: [nci-patient]
+  - text: "約 5% 到 10% 發生在有多人罹病的家族。最主要的遺傳基因是 CDKN2A，占家族性黑色素瘤的 35% 到 40%。"
+    src: [pdq-genetics]
+  - text: "膚色較深的人也會得。黏膜型的 DNA 變異看不出紫外線的痕跡，成因還不清楚，單靠防曬避免不了。"
+    src: [nci-patient, pdq]
+signs:
+  - text: "常見表現是痣或色斑變了樣：形狀不對稱、邊緣不整齊、顏色不均勻、直徑通常大於 6 公釐，而且持續在變。英文用 ABCDE 五個字母來記。"
+    src: [nci-patient]
+  - text: "也可能發癢、滲液、破皮或流血，或在旁邊長出新的小痣。這些變化也可能是良性的，要化驗才知道。"
+    src: [nci-patient, pdq]
+  - text: "超過一半的黑色素瘤長在原本看起來正常的皮膚上，不是由舊的痣變來。手掌、腳底和指甲下也會長，台灣病人尤其如此。"
+    src: [pdq, tw-acral]
+detection:
+  - text: "懷疑時，最好把整個病灶切下來化驗，不要刮除或燒灼，病理醫師才能準確量出腫瘤多厚。厚度和表面有沒有潰瘍，是分期最重要的兩件事。"
+    src: [pdq]
+  - text: "腫瘤厚度達 0.8 公釐以上，會考慮做「前哨淋巴結切片」：找出最先接收腫瘤引流的淋巴結，檢查有沒有看不見的轉移。"
+    src: [pdq]
+  - text: "要用全身性藥物之前，台灣專家共識要求先驗腫瘤的 BRAF 基因。"
+    src: [tw-consensus]
+  - text: "台灣的免費癌症篩檢沒有皮膚癌這一項。國際上也還沒有足夠證據，證明替沒有症狀的人全面檢查皮膚能減少死亡。"
+    src: [mohw-screening, pdq-screening]
+numbers:
+  - label: 台灣一年新診斷
+    value: "301 人"
+    asOf: "2023"
+    src: hpa-report
+    basis: official
+    note: "男性 153 人、女性 148 人，診斷年齡中位數 71 歲與 66 歲。"
+  - label: 台灣一年死亡
+    value: "169 人"
+    asOf: "2023"
+    src: hpa-report
+    basis: official
+    note: "只算皮膚的黑色素瘤。"
+  - label: 台灣五年存活率
+    value: "60% 以下"
+    asOf: "2014"
+    src: concord
+    basis: study
+    note: "2010 到 2014 年診斷的成人、不分期別，已排除其他死因（淨存活率）。同一份跨國調查裡，美國在 90% 以上。台灣的肢端型是 65.6%。"
+  - label: 美國五年相對存活率
+    value: "94.7%"
+    asOf: "2022"
+    src: seer
+    basis: official
+    note: "2016 到 2022 年診斷的病人。局部期 100%，擴散到附近淋巴結 76.0%，遠端轉移 34.0%。美國病人的類型和台灣不同，不能直接套用。"
+  - label: 台灣病人帶 BRAF 突變的比例
+    value: "14.3%"
+    asOf: "2015"
+    src: tw-braf
+    basis: study
+    note: "119 個腫瘤中有 17 個，多數是 V600E。"
+care:
+  - when: 第 0 到第 II 期（只在皮膚）
+    text: "切除腫瘤，連同周圍一圈正常皮膚，範圍依厚度決定。多數人到此就完成治療。第 IIB、IIC 期長得較厚或有潰瘍，復發風險高，手術後可以加用 PD-1 抗體；台灣核准這項用途的是 pembrolizumab。"
+    src: [pdq, eado, tfda]
+  - when: 第 III 期，可以手術
+    text: "傳統做法是先切除，再用 PD-1 抗體，或 BRAF 加 MEK 抑制劑（限 BRAF V600 突變）降低復發。淋巴結裡只有顯微鏡才看得到的癌細胞時，多半改用超音波追蹤，不再全部清除。歐洲指引已把「先用免疫藥、再手術」列為選項；台灣的藥品許可證還沒有這項用途。"
+    src: [pdq, eado, tfda]
+  - when: 無法切除或已經轉移
+    text: "首選是免疫藥：單用 PD-1 抗體，或加上 CTLA-4、LAG-3 抗體。有 BRAF V600 突變時，多數人也適合先用免疫藥。DREAMseq 試驗的 265 位 BRAF 突變病人中，先用 nivolumab 加 ipilimumab 的兩年存活率是 71.8%，先用標靶藥是 51.5%；兩組嚴重副作用的比例相近。"
+    src: [eado, dreamseq]
+  - when: 免疫藥失效之後
+    text: "有 BRAF V600 突變的人改用 BRAF 加 MEK 抑制劑。沒有突變的人選擇較少，常用另一種免疫組合、化療或參加試驗。美國另有細胞治療 lifileucel 和溶瘤病毒 RP1，兩者都是加速核准，台灣還沒有許可證。"
+    src: [eado, pdq, fda-lifileucel, fda-rp1, tfda]
+treatments:
+  - kind: surgery
+    title: 手術切除
+    text: "還沒擴散時的主要治療。切除範圍通常是腫瘤外 1 到 2 公分，試驗顯示切得更寬並沒有讓人活得更久。同一次手術可以做前哨淋巴結切片。"
+    src: [pdq, eado]
+  - kind: immuno
+    title: PD-1 抗體，單用或加 CTLA-4 抗體
+    text: "放開 T 細胞的煞車。CheckMate 067 試驗 945 人追蹤十年，存活期中位數在 nivolumab 加 ipilimumab 組是 71.9 個月，單用 nivolumab 36.9 個月，單用 ipilimumab 19.9 個月。代價是合用時 55% 的人有嚴重副作用，單用 nivolumab 是 16%，原因是免疫系統攻擊腸道、肝臟、內分泌等器官。"
+    drugs: [nivolumab, pembrolizumab]
+    src: [cm067, pdq]
+  - kind: immuno
+    title: PD-1 加 LAG-3 抗體
+    text: "nivolumab 加 relatlimab 做成一劑。RELATIVITY-047 試驗 714 人中，病情沒有惡化的時間中位數是 10.1 個月，單用 nivolumab 是 4.6 個月；嚴重副作用 18.9% 對 9.7%。美國已核准用於無法切除或轉移的病人，台灣沒有 relatlimab 的許可證。"
+    src: [pdq, fda-opdualag, tfda]
+  - kind: targeted
+    title: BRAF 加 MEK 抑制劑
+    text: "口服藥，只給 BRAF V600 突變的人，兩種合用比單用 BRAF 抑制劑有效。COMBI-d 試驗 423 人中，dabrafenib 加 trametinib 的存活期中位數是 25.1 個月，單用 dabrafenib 是 18.7 個月，合用時較常發燒。腫瘤縮得快，但幾乎所有人最後都會出現抗藥性。"
+    src: [pdq]
+  - kind: cell
+    title: 腫瘤浸潤淋巴球（lifileucel）
+    text: "從病人的腫瘤取出 T 細胞，在實驗室大量培養後輸回去，之前要先做化療、之後要打 IL-2。美國 2024 年加速核准，用於 PD-1 抗體失效的人：73 人中 31.5% 腫瘤明顯縮小，沒有對照組。仿單警告可能致死，包括嚴重感染和心肺、腎臟傷害。台灣沒有許可證。"
+    src: [fda-lifileucel, tfda]
+  - kind: gene
+    title: 打進腫瘤的改造病毒（T-VEC）
+    text: "改造過的皰疹病毒，直接注射到皮膚、皮下或淋巴結的病灶，讓腫瘤破裂並引來免疫細胞。436 人的試驗中，腫瘤持續縮小超過半年的比例是 16%，對照組（改打 GM-CSF 這種免疫刺激蛋白）2%，但沒有證明能延長壽命，對內臟的轉移也沒有證明有效。台灣沒有許可證。"
+    src: [pdq, tfda]
+  - kind: chemo
+    title: 化學治療
+    text: "dacarbazine 是用了幾十年的老藥，只有 10% 到 20% 的人腫瘤縮小，沒有試驗證明能延長壽命。現在多半在免疫藥和標靶藥都不適用時才考慮。"
+    src: [pdq]
+  - kind: radiation
+    title: 放射治療
+    text: "黑色素瘤對放射線比較不敏感，主要用來減輕症狀，例如腦轉移、骨轉移或脊髓受到壓迫。"
+    src: [pdq]
+taiwan:
+  - text: "免疫藥：健保給付 PD-1 抗體的條件，是無法切除或轉移的第三、四期、之前至少有一次全身性治療失敗，而且單獨使用。第一線使用、加上 ipilimumab 合用，以及手術後的預防性使用，都不在給付條件裡。"
+    src: [nhi-969]
+  - text: "標靶藥：BRAF V600 突變的病人，健保給付 dabrafenib 加 trametinib，用於無法切除或轉移，以及第三期完全切除之後；vemurafenib 給付於無法切除或轉移。都要事前審查。"
+    src: [nhi-991, nhi-952]
+  - text: "台灣還沒有許可證的藥：relatlimab、lifileucel、T-VEC 和 RP1。"
+    src: [tfda]
+research:
+  - title: 量身訂做的 mRNA 藥，減少復發
+    stage: review
+    text: "intismeran 依每個人腫瘤的變異，編入最多 34 種目標，教 T 細胞認出癌細胞。INTerpath-001 三期試驗收 1,137 位手術後的高風險病人，台灣有參與。兩年沒有復發的比例，加上 pembrolizumab 是 82.2%，只用 pembrolizumab 是 70.0%；第三級以上（較嚴重）的不良事件是 23.6% 對 20.3%，常見發燒和注射處疼痛。能不能延長壽命還不知道。美國 FDA 預定 2027 年 6 月 28 日前決定。"
+    src: [nejm-intismeran, onclive-intismeran, onclive-review, ct-intismeran]
+  - title: 先用免疫藥，再動手術
+    stage: phase3
+    text: "腫瘤還在體內時用藥，T 細胞有更多機會學會辨認。NADINA 三期試驗 423 位第三期病人中，先用 ipilimumab 加 nivolumab 再開刀的人，兩年沒有惡化、復發或死亡的比例是 77.3%；先開刀、再用 nivolumab 的人是 55.7%。和藥物有關的嚴重副作用是 31.1% 對 15.9%。腫瘤幾乎消失的人，手術後不再用藥，只追蹤。"
+    src: [nadina-2y, pdq]
+  - title: 溶瘤病毒 RP1 加 nivolumab
+    stage: new
+    text: "給 PD-1 抗體失效的人。病毒注射到腫瘤裡，希望讓全身的免疫反應重新啟動。美國 2026 年 8 月加速核准，依據是 IGNYTE 試驗：91 人中 24.2% 腫瘤明顯縮小，沒有對照組。FDA 的專家會議以 10 比 3 支持，但有人質疑試驗設計。確認效果的三期試驗還在收人，主要看存活期。"
+    src: [fda-rp1, rp1-adcom, ct-ignyte3]
+  - title: 細胞治療提早用、換目標
+    stage: phase3
+    text: "一是把 lifileucel 提前到第一線，TILVANCE-301 三期試驗正拿它加 pembrolizumab 和單用 pembrolizumab 比較；先前沒有對照組的小型試驗，24 人中有 15 人腫瘤縮小。二是改造 T 細胞去認 PRAME 這個目標（anzu-cel），SUPRAME 三期試驗預計 2027 年上半年公布結果。"
+    src: [til-first, ct-tilvance, immatics]
+  - title: 肢端型需要自己的證據
+    stage: phase3
+    text: "大型試驗多在歐美做，肢端型很少。中國的 MELATORCH 三期試驗 255 人中，六成是肢端型：第一線用 PD-1 抗體 toripalimab，比化療 dacarbazine 少 29% 的惡化或死亡風險，但腫瘤縮小的比例只有 11.0%，化療是 8.6%，用 PD-1 抗體的人有 28% 出現嚴重副作用。只靠 PD-1 抗體對這一型還不夠，研究者正在試不同的合併療法。"
+    src: [melatorch, cn-cohort]
+  - title: 三個沒有成功的組合
+    stage: phase3
+    text: "把免疫藥加上去不一定更好。手術後用 nivolumab 加 relatlimab 的 RELATIVITY-098 試驗，1,093 人的復發率和單用 nivolumab 沒有差別。另一種 LAG-3 抗體 fianlimab 加 cemiplimab，1,546 人的第一線試驗也在 2026 年 5 月公布沒有達標。疫苗 IO102-IO103 加 pembrolizumab 的 407 人試驗，差一點達到統計門檻。"
+    src: [relativity-098, fianlimab, io102]
+genes:
+  - symbol: BRAF
+    text: "生長訊號路徑的一環。V600E 突變讓訊號一直開著，約見於一半的非遺傳性黑色素瘤，台灣的比例較低（約 14%）。有專屬標靶藥。"
+    src: [gene-braf, tw-braf]
+  - symbol: NRAS
+    text: "在 BRAF 的上游傳遞生長訊號。台灣 119 個腫瘤中約 10% 有突變，較常見於淋巴結轉移的病人。"
+    src: [gene-nras, tw-braf]
+  - symbol: NF1
+    text: "平常負責關掉 RAS。失去作用時，生長訊號就停不下來。"
+    src: [gene-nf1, pdq]
+  - symbol: KIT
+    text: "細胞表面的生長訊號接收器，變異較常出現在肢端型和黏膜型。"
+    src: [gene-kit, pdq]
+  - symbol: CDKN2A
+    text: "管住細胞分裂的煞車。天生帶有變異的人較早發病，也較容易得胰臟癌。"
+    src: [gene-cdkn2a]
+  - symbol: TERT
+    text: "維持染色體末端的長度。變異和黑色素瘤風險升高有關。"
+    src: [gene-tert]
+  - symbol: MC1R
+    text: "決定黑色素的種類。某些變化讓皮膚較白、較不能抵擋紫外線，風險因此增加。"
+    src: [gene-mc1r]
+trials: { cond: "melanoma" }
+companies: [bristol-myers-squibb, merck-msd, moderna, novartis, roche, regeneron]
+related: [uveal-melanoma, squamous-cell-skin-cancer, basal-cell-carcinoma, merkel-cell-carcinoma]
+glossary: [immunotherapy, checkpoint-inhibitor, targeted-therapy, kinase-inhibitor, mrna, cell-therapy, accelerated-approval, overall-survival, progression-free-survival, control-group]
+sources:
+  - key: pdq
+    title: "Melanoma Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/skin/hp/melanoma-treatment-pdq"
+    type: government
+    lang: en
+    published: "2025-05-02"
+    accessed: "2026-12-25"
+  - key: nci-patient
+    title: "Melanoma Treatment (PDQ®)–Patient Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/skin/patient/melanoma-treatment-pdq"
+    type: government
+    lang: en
+    published: "2025-05-16"
+    accessed: "2026-12-25"
+  - key: pdq-prevention
+    title: "Skin Cancer Prevention (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/skin/hp/skin-prevention-pdq"
+    type: government
+    lang: en
+    published: "2025-04-08"
+    accessed: "2026-12-25"
+  - key: pdq-screening
+    title: "Skin Cancer Screening (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/skin/hp/skin-screening-pdq"
+    type: government
+    lang: en
+    published: "2025-05-09"
+    accessed: "2026-12-25"
+  - key: pdq-genetics
+    title: "Genetics of Skin Cancer (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/skin/hp/skin-genetics-pdq"
+    type: government
+    lang: en
+    published: "2025-05-09"
+    accessed: "2026-12-25"
+  - key: hpa-report
+    title: "112 年癌症登記報告"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733"
+    type: government
+    lang: zh-TW
+    published: "2025-12"
+    accessed: "2026-12-25"
+  - key: seer
+    title: "Cancer Stat Facts: Melanoma of the Skin"
+    publisher: "美國國家癌症研究所 SEER 計畫"
+    url: "https://seer.cancer.gov/statfacts/html/melan.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mohw-screening
+    title: "擴大癌症篩檢 善用資源共創健康"
+    publisher: "衛生福利部"
+    url: "https://www.mohw.gov.tw/cp-2704-82810-1.html"
+    type: government
+    lang: zh-TW
+    published: "2025-06-19"
+    accessed: "2026-12-25"
+  - key: tw-acral
+    title: "Risk factors of recurrence and distant metastasis in primary cutaneous melanoma in Taiwan"
+    publisher: "Scientific Reports"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34697327/"
+    type: paper
+    lang: en
+    published: "2021-10-25"
+    accessed: "2026-12-25"
+  - key: tw-genes
+    title: "Genetic alterations in primary melanoma in Taiwan"
+    publisher: "British Journal of Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31408190/"
+    type: paper
+    lang: en
+    published: "2020-05"
+    accessed: "2026-12-25"
+  - key: tw-braf
+    title: "Prevalence of BRAF and NRAS mutations in cutaneous melanoma patients in Taiwan"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/25767048/"
+    type: paper
+    lang: en
+    published: "2016-02"
+    accessed: "2026-12-25"
+  - key: tw-consensus
+    title: "Clinical practice consensus for the diagnosis and management of melanoma in Taiwan"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37690868/"
+    type: paper
+    lang: en
+    published: "2024-01"
+    accessed: "2026-12-25"
+  - key: cn-cohort
+    title: "Efficacy and safety of anti-PD-1-based therapies in advanced melanoma across acral and mucosal subtypes: a nationwide retrospective cohort study"
+    publisher: "Cancer Immunology, Immunotherapy"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42334611/"
+    type: paper
+    lang: en
+    published: "2026-06-23"
+    accessed: "2026-12-25"
+  - key: concord
+    title: "Does the morphology of cutaneous melanoma help to explain the international differences in survival? (CONCORD-3)"
+    publisher: "British Journal of Dermatology"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9542891/"
+    type: paper
+    lang: en
+    published: "2022-09"
+    accessed: "2026-12-25"
+  - key: eado
+    title: "European consensus-based interdisciplinary guideline for melanoma. Part 2: Treatment - Update 2024"
+    publisher: "European Journal of Cancer"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39709737/"
+    type: paper
+    lang: en
+    published: "2025-01-17"
+    accessed: "2026-12-25"
+  - key: dreamseq
+    title: "Combination Dabrafenib and Trametinib Versus Combination Nivolumab and Ipilimumab for Patients With Advanced BRAF-Mutant Melanoma: The DREAMseq Trial"
+    publisher: "Journal of Clinical Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36166727/"
+    type: paper
+    lang: en
+    published: "2023-01-10"
+    accessed: "2026-12-25"
+  - key: cm067
+    title: "Final, 10-Year Outcomes with Nivolumab plus Ipilimumab in Advanced Melanoma"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39282897/"
+    type: paper
+    lang: en
+    published: "2025-01-02"
+    accessed: "2026-12-25"
+  - key: fda-opdualag
+    title: "OPDUALAG (nivolumab and relatlimab-rmbw) 美國仿單"
+    publisher: "美國食品藥物管理局（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22OPDUALAG%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-06-08"
+    accessed: "2026-12-25"
+  - key: fda-lifileucel
+    title: "FDA grants accelerated approval to lifileucel for unresectable or metastatic melanoma"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-lifileucel-unresectable-or-metastatic-melanoma"
+    type: regulator
+    lang: en
+    published: "2024-02-16"
+    accessed: "2026-12-25"
+  - key: fda-rp1
+    title: "FDA grants accelerated approval to vusolimogene oderparepvec-wtpg in combination with nivolumab for melanoma"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-vusolimogene-oderparepvec-wtpg-combination-nivolumab-melanoma"
+    type: regulator
+    lang: en
+    published: "2026-08-06"
+    accessed: "2026-12-25"
+  - key: rp1-adcom
+    title: "FDA Panel Votes 10-3 In Favor of RP1 Plus Nivolumab for Advanced Melanoma"
+    publisher: "Targeted Oncology"
+    url: "https://www.targetedonc.com/view/ctgtac-votes-10-3-in-favor-of-rp1-plus-nivolumab-for-advanced-melanoma"
+    type: news
+    lang: en
+    published: "2026-07-30"
+    accessed: "2026-12-25"
+  - key: ct-ignyte3
+    title: "Randomized Phase 3 Study of Vusolimogene Oderparepvec in Combination With Nivolumab vs Physician's Choice (IGNYTE-3, NCT06264180)"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06264180"
+    type: registry
+    lang: en
+    published: "2026-07-15"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: nhi-969
+    title: "藥品給付規定 9.69 免疫檢查點抑制劑（健保署 2026-11-23 版逐字轉載）"
+    publisher: "事審救星（轉載衛生福利部中央健康保險署公告）"
+    url: "https://nhi.hematology.tw/d/9.69"
+    type: other
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: nhi-991
+    title: "藥品給付規定 9.91 Dabrafenib、Trametinib（健保署 2026-11-23 版逐字轉載）"
+    publisher: "事審救星（轉載衛生福利部中央健康保險署公告）"
+    url: "https://nhi.hematology.tw/d/9.91"
+    type: other
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: nhi-952
+    title: "藥品給付規定 9.52 Vemurafenib（健保署 2026-11-23 版逐字轉載）"
+    publisher: "事審救星（轉載衛生福利部中央健康保險署公告）"
+    url: "https://nhi.hematology.tw/d/9.52"
+    type: other
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: nejm-intismeran
+    title: "Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43013837/"
+    type: paper
+    lang: en
+    published: "2026-12-17"
+    accessed: "2026-12-25"
+  - key: onclive-intismeran
+    title: "Adjuvant Intismeran Autogene Plus Pembrolizumab Improves RFS and DMFS in Melanoma"
+    publisher: "OncLive"
+    url: "https://www.onclive.com/view/adjuvant-intismeran-autogene-plus-pembrolizumab-improves-rfs-and-dmfs-in-melanoma"
+    type: news
+    lang: en
+    published: "2026-10-24"
+    accessed: "2026-12-25"
+  - key: onclive-review
+    title: "FDA Grants Priority Review to Intismeran Autogene Plus Pembrolizumab in Resected Melanoma"
+    publisher: "OncLive"
+    url: "https://www.onclive.com/view/fda-grants-priority-review-to-intismeran-pembrolizumab-in-melanoma"
+    type: news
+    lang: en
+    published: "2026-12-22"
+    accessed: "2026-12-25"
+  - key: ct-intismeran
+    title: "A Clinical Study of Intismeran Autogene (V940) Plus Pembrolizumab in People With High-Risk Melanoma (V940-001, NCT05933577)"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05933577"
+    type: registry
+    lang: en
+    published: "2025-09-24"
+    accessed: "2026-12-25"
+  - key: nadina-2y
+    title: "Neoadjuvant Nivolumab/Ipilimumab Shows Superior EFS in Resectable Melanoma"
+    publisher: "CancerNetwork"
+    url: "https://www.cancernetwork.com/view/neoadjuvant-nivolumab-ipilimumab-shows-superior-efs-in-resectable-melanoma"
+    type: news
+    lang: en
+    published: "2025-11-05"
+    accessed: "2026-12-25"
+  - key: til-first
+    title: "TIL Therapy Plus Pembrolizumab for Advanced Melanoma"
+    publisher: "The ASCO Post"
+    url: "https://ascopost.com/news/october-2026/til-therapy-plus-pembrolizumab-for-advanced-melanoma/"
+    type: news
+    lang: en
+    published: "2026-10-28"
+    accessed: "2026-12-25"
+  - key: ct-tilvance
+    title: "Lifileucel Regimen Plus Pembrolizumab Compared With Pembrolizumab Alone in Participants With Untreated Advanced Melanoma (TILVANCE-301, NCT05727904)"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05727904"
+    type: registry
+    lang: en
+    published: "2026-09-24"
+    accessed: "2026-12-25"
+  - key: immatics
+    title: "Immatics Announces Second Quarter 2026 Financial Results and Business Update"
+    publisher: "Immatics（Finviz 轉載新聞稿）"
+    url: "https://finviz.com/news/383108/immatics-announces-second-quarter-2026-financial-results-and-business-update"
+    type: press-release
+    lang: en
+    published: "2026-08-18"
+    accessed: "2026-12-25"
+  - key: melatorch
+    title: "Toripalimab vs Dacarbazine as First-Line Therapy for Advanced Melanoma of Acral Subtype: The Phase 3 MELATORCH Randomized Clinical Trial"
+    publisher: "JAMA Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41481311/"
+    type: paper
+    lang: en
+    published: "2026-03-01"
+    accessed: "2026-12-25"
+  - key: relativity-098
+    title: "Adjuvant nivolumab and relatlimab in stage III/IV melanoma: the randomized phase 3 RELATIVITY-098 trial"
+    publisher: "Nature Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41109920/"
+    type: paper
+    lang: en
+    published: "2025-12"
+    accessed: "2026-12-25"
+  - key: fianlimab
+    title: "Fianlimab Combo Does Not Significantly Improve PFS in Advanced Melanoma"
+    publisher: "CancerNetwork"
+    url: "https://www.cancernetwork.com/view/fianlimab-combo-does-not-significantly-improve-pfs-in-advanced-melanoma"
+    type: news
+    lang: en
+    published: "2026-05-19"
+    accessed: "2026-12-25"
+  - key: io102
+    title: "IO102-IO103 immune-modulatory cancer vaccine and pembrolizumab in melanoma"
+    publisher: "Annals of Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42025759/"
+    type: paper
+    lang: en
+    published: "2026-07"
+    accessed: "2026-12-25"
+  - { key: gene-braf, title: "BRAF gene", publisher: "MedlinePlus Genetics", url: "https://medlineplus.gov/genetics/gene/braf/", type: government, lang: en, accessed: "2026-12-25" }
+  - { key: gene-nras, title: "NRAS gene", publisher: "MedlinePlus Genetics", url: "https://medlineplus.gov/genetics/gene/nras/", type: government, lang: en, accessed: "2026-12-25" }
+  - { key: gene-nf1, title: "NF1 gene", publisher: "MedlinePlus Genetics", url: "https://medlineplus.gov/genetics/gene/nf1/", type: government, lang: en, accessed: "2026-12-25" }
+  - { key: gene-kit, title: "KIT gene", publisher: "MedlinePlus Genetics", url: "https://medlineplus.gov/genetics/gene/kit/", type: government, lang: en, accessed: "2026-12-25" }
+  - { key: gene-cdkn2a, title: "CDKN2A gene", publisher: "MedlinePlus Genetics", url: "https://medlineplus.gov/genetics/gene/cdkn2a/", type: government, lang: en, accessed: "2026-12-25" }
+  - { key: gene-tert, title: "TERT gene", publisher: "MedlinePlus Genetics", url: "https://medlineplus.gov/genetics/gene/tert/", type: government, lang: en, accessed: "2026-12-25" }
+  - { key: gene-mc1r, title: "MC1R gene", publisher: "MedlinePlus Genetics", url: "https://medlineplus.gov/genetics/gene/mc1r/", type: government, lang: en, accessed: "2026-12-25" }
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: cancer-writer-11, checkedBy: cancer-checker-11, checkedOn: "2026-12-25", notes: "補上台灣五年存活率（CONCORD-3）；健保條件補「單獨使用」；NADINA 與 DREAMseq 補對照組；不良事件改寫為第三級以上；若干句子改順" }

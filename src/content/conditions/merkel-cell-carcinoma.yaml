@@ -1,0 +1,239 @@
+kind: cancer
+nameZh: 默克細胞癌
+nameEn: Merkel cell carcinoma
+aliases: ["梅克爾細胞癌", "皮膚神經內分泌癌", "MCC"]
+group: skin
+depth: short
+codes: { icd10: ["C44"], orpha: [79140] }
+spot: m-head-skin
+oneLiner: "少見但長得很快的皮膚癌，和一種病毒或長年日曬有關"
+summary: "默克細胞癌很少見，2023 年台灣只有 19 人確診。它看起來常只是一顆不痛的硬塊，卻長得快，很早就會跑到淋巴結。這種癌對免疫藥特別敏感：轉移時先用 PD-1 或 PD-L1 抗體，約一半的人有效，取代了過去的化療。手術後要不要馬上加免疫藥，2025 到 2026 年公布的兩個三期試驗都沒有給出明確的答案。"
+mechanism:
+  text: "它有兩條來路。一條是「默克細胞多瘤病毒」：健康人的皮膚上也找得到，少數情況下，病毒基因嵌進細胞的 DNA，做出讓細胞不停分裂的蛋白。另一條是紫外線累積出大量變異。兩種腫瘤的 RB1、TP53 這兩個煞車都出了問題。病人對病毒的免疫反應越強，預後越好，這也是當初想到用免疫藥的理由。"
+  src: [pdq, eado-mcc, tw-mcc]
+types:
+  - name: 病毒陽性
+    nameEn: Merkel cell polyomavirus-positive
+    text: "美國約占 70% 到 80%；台灣五家醫院 38 位病人中占 45%。預後通常比較好。"
+    src: [pdq, tw-mcc]
+  - name: 病毒陰性
+    nameEn: Merkel cell polyomavirus-negative
+    text: "多和紫外線有關。台灣的研究裡，這群人的存活期較短，有些腫瘤還混著皮膚鱗狀細胞癌。免疫藥對兩型都可能有效。"
+    src: [tw-mcc, eado-mcc, pdq]
+causes:
+  - text: "高齡、長年日曬，以及免疫力受壓抑，例如愛滋病毒感染、血液癌症或器官移植後用藥。病毒也會出現在健康人身上，帶有病毒不等於會得這種癌。"
+    src: [eado-mcc, pdq]
+  - text: "台灣的特別之處是砷：38 位病人中有 5 位有慢性砷中毒。作者認為砷可能是病毒和紫外線之外的第三個原因，還需要更多研究。"
+    src: [tw-mcc]
+signs:
+  - text: "常見表現是曬得到太陽的皮膚上，長出一顆紅色或紫色的硬塊，不痛，但長得很快。外觀不特別，切片前很少有人想到它；這些變化也可能是別的病。"
+    src: [nci-patient, pdq]
+detection:
+  - text: "切片後用特殊染色確認，並和小細胞肺癌的轉移區分。確診時約 26% 已有淋巴結轉移、8% 已有遠處轉移，所以通常會做全身影像。"
+    src: [eado-mcc, pdq]
+  - text: "摸不到淋巴結腫大的人，也建議做前哨淋巴結切片，因為約三分之一其實已有顯微鏡才看得到的轉移。"
+    src: [pdq, eado-mcc]
+numbers:
+  - label: 台灣一年新診斷
+    value: "19 人"
+    asOf: "2023"
+    src: hpa-report
+    basis: official
+    note: "男性 11 人、女性 8 人。"
+  - label: 美國五年相對存活率
+    value: "69%"
+    asOf: "2021"
+    src: acs
+    basis: official
+    note: "2015 到 2021 年診斷的病人。局部期 79%，擴散到附近組織或淋巴結 66%，遠端轉移 31%。"
+care:
+  - when: 還在皮膚
+    text: "手術切除並做前哨淋巴結切片，之後通常在原處加放射治療。腫瘤很小、沒有其他危險因子的人，可能不必照射。"
+    src: [pdq, eado-mcc]
+  - when: 淋巴結有癌細胞
+    text: "淋巴結手術、放射治療或兩者並用。手術後加化療或免疫藥，還沒有證明能延長存活期。"
+    src: [pdq, eado-mcc]
+  - when: 已經轉移
+    text: "先用單一種 PD-1 或 PD-L1 抗體。化療留給不能用免疫藥或已經失效的人，因為它雖然能讓腫瘤縮小，效果多半不持久。"
+    src: [pdq, eado-mcc]
+treatments:
+  - kind: surgery
+    title: 手術加放射治療
+    text: "切除腫瘤和周圍 1 到 2 公分的皮膚，再照射原處或淋巴結區。這種癌容易在附近復發，九成的復發出現在診斷後兩年內，所以前兩年的追蹤特別重要。"
+    src: [pdq]
+  - kind: immuno
+    title: PD-1 與 PD-L1 抗體
+    text: "avelumab、pembrolizumab、retifanlimab 都已在美國核准，依據是沒有對照組的試驗。pembrolizumab 的 50 人試驗中，58% 腫瘤明顯縮小，三年存活率 59.4%。約四到五成的人一開始就無效。副作用是免疫系統可能攻擊正常器官。台灣核准的是 avelumab。"
+    drugs: [pembrolizumab]
+    src: [pdq, fda-verified, review-2026, tfda]
+  - kind: chemo
+    title: 化學治療
+    text: "用藥和小細胞肺癌類似。一項回溯研究中，轉移的病人有 57% 腫瘤縮小，但存活期中位數只有 9 個月，而且毒性大，對年長者負擔重。"
+    src: [pdq]
+taiwan:
+  - text: "avelumab 在台灣核准用於轉移的成人病人。健保只給付含鉑化療失敗之後又惡化的第四期病人，所以第一線使用不在給付範圍內。"
+    src: [tfda, nhi-969]
+research:
+  - title: 手術後要不要馬上用免疫藥
+    stage: phase3
+    text: "STAMP 試驗 293 人中，pembrolizumab 組兩年沒有復發的比例是 73%，觀察組 66%，差別不顯著，但遠處轉移的風險少了 42%；嚴重副作用是 31% 對 4%，有 1 人因此死亡。ADAM 試驗 100 人，用 avelumab 的人一年內復發率是 12.8%，安慰劑組 40.4%，但主要指標沒有達到統計門檻。2026 年 11 月一篇合併三個試驗的分析認為，結果偏向有利，但證據很弱，也可能沒有幫助。ADAM 的主持人認為，部分病人可以先密切追蹤，復發再用藥。"
+    src: [stamp, adam, adam-onclive, adjuvant-meta]
+  - title: 手術前先用免疫藥
+    stage: phase2
+    text: "2026 年發表的二期試驗中，26 人先用 pembrolizumab 加口服藥 lenvatinib，58% 手術時已找不到癌細胞；但 54% 有嚴重副作用，多半是高血壓，也沒有對照組。另一項 135 人的二期試驗，在切除腫瘤之後、檢查淋巴結之前使用 cemiplimab，和安慰劑比較。"
+    src: [neoadj-lenva, ct-neoadj]
+  - title: 讓無效的腫瘤變得有效
+    stage: phase3
+    text: "約四到五成的人用免疫藥一開始就無效。一項二／三期試驗先把 IFx-Hu2.0 或安慰劑打進腫瘤，再用 pembrolizumab，看能不能讓更多人有效。預計收 118 人，目前還沒有結果。"
+    src: [review-2026, ct-ifx]
+genes:
+  - symbol: RB1
+    text: "管住細胞分裂的煞車。台灣的研究中，59% 的腫瘤完全看不到它做的蛋白，病毒陰性者較多。"
+    src: [tw-mcc, gene-rb1]
+  - symbol: TP53
+    text: "監看 DNA 損傷，並阻止受損的細胞分裂，在兩種類型的腫瘤裡都有異常。"
+    src: [eado-mcc, gene-tp53]
+trials: { cond: "merkel cell carcinoma" }
+companies: [merck-kgaa, merck-msd]
+related: [squamous-cell-skin-cancer, melanoma, basal-cell-carcinoma, small-cell-lung-cancer]
+glossary: [checkpoint-inhibitor, immunotherapy, chemotherapy, control-group, phase-3]
+sources:
+  - key: pdq
+    title: "Merkel Cell Carcinoma Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/skin/hp/merkel-cell-treatment-pdq"
+    type: government
+    lang: en
+    published: "2025-05-09"
+    accessed: "2026-12-25"
+  - key: nci-patient
+    title: "Merkel Cell Carcinoma Treatment (PDQ®)–Patient Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/skin/patient/merkel-cell-treatment-pdq"
+    type: government
+    lang: en
+    published: "2025-05-16"
+    accessed: "2026-12-25"
+  - key: eado-mcc
+    title: "Diagnosis and treatment of Merkel cell carcinoma: European consensus-based interdisciplinary guideline - Update 2022"
+    publisher: "European Journal of Cancer"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35732101/"
+    type: paper
+    lang: en
+    published: "2022-08"
+    accessed: "2026-12-25"
+  - key: tw-mcc
+    title: "Merkel cell carcinoma in Taiwan: a subset is chronic arsenicism-related, and the Merkel cell polyomavirus-negative cases are pathologically distinct from virus-related cases with a poorer outcome"
+    publisher: "Pathology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39939227/"
+    type: paper
+    lang: en
+    published: "2025-04"
+    accessed: "2026-12-25"
+  - key: hpa-report
+    title: "112 年癌症登記報告"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733"
+    type: government
+    lang: zh-TW
+    published: "2025-12"
+    accessed: "2026-12-25"
+  - key: acs
+    title: "Survival Rates for Merkel Cell Carcinoma"
+    publisher: "美國癌症協會（American Cancer Society）"
+    url: "https://www.cancer.org/cancer/types/merkel-cell-skin-cancer/detection-diagnosis-staging/survival-rates.html"
+    type: association
+    lang: en
+    accessed: "2026-12-25"
+  - key: fda-verified
+    title: "Verified Clinical Benefit | Cancer Accelerated Approvals"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://www.fda.gov/drugs/resources-information-approved-drugs/verified-clinical-benefit-cancer-accelerated-approvals"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: review-2026
+    title: "Merkel cell carcinoma immunotherapy: key questions in the era of immune checkpoint blockade"
+    publisher: "Journal for ImmunoTherapy of Cancer"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41529910/"
+    type: paper
+    lang: en
+    published: "2026-01-13"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: nhi-969
+    title: "藥品給付規定 9.69 免疫檢查點抑制劑（健保署 2026-11-23 版逐字轉載）"
+    publisher: "事審救星（轉載衛生福利部中央健康保險署公告）"
+    url: "https://nhi.hematology.tw/d/9.69"
+    type: other
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: stamp
+    title: "Adjuvant Pembrolizumab in Merkel Cell Carcinoma"
+    publisher: "The ASCO Post"
+    url: "https://ascopost.com/news/october-2025/adjuvant-pembrolizumab-in-merkel-cell-carcinoma/"
+    type: news
+    lang: en
+    published: "2025-10"
+    accessed: "2026-12-25"
+  - key: adam
+    title: "ASCO 2026: Adjuvant Avelumab Reduced Relapse Risk in Stage III Merkel Cell Carcinoma"
+    publisher: "JNCCN 360"
+    url: "https://jnccn360.org/advanced-skin-cancers/news/adjuvant-avelumab-reduced-relapse-risk-in-stage-iii-merkel-cell-carcinoma/"
+    type: news
+    lang: en
+    published: "2026-06-26"
+    accessed: "2026-12-25"
+  - key: adam-onclive
+    title: "Adjuvant Avelumab Numerically Improves RFS in High-Risk Merkel Cell Carcinoma"
+    publisher: "OncLive"
+    url: "https://www.onclive.com/view/adjuvant-avelumab-numerically-improves-rfs-in-high-risk-merkel-cell-carcinoma"
+    type: news
+    lang: en
+    published: "2026-09-23"
+    accessed: "2026-12-25"
+  - key: adjuvant-meta
+    title: "Adjuvant PD-1 or PD-L1 blockade for Merkel cell carcinoma: a systematic review and meta-analysis"
+    publisher: "Clinical and Translational Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42975857/"
+    type: paper
+    lang: en
+    published: "2026-11-03"
+    accessed: "2026-12-25"
+  - key: neoadj-lenva
+    title: "Neoadjuvant lenvatinib plus pembrolizumab in Merkel cell carcinoma: an investigator-initiated, open-label phase II trial"
+    publisher: "Journal for ImmunoTherapy of Cancer"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41534900/"
+    type: paper
+    lang: en
+    published: "2026-01-14"
+    accessed: "2026-12-25"
+  - key: ct-neoadj
+    title: "Neoadjuvant Merkel Cell Carcinoma Therapy With the PD-1 Inhibitor Cemiplimab (NCT07387198)"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07387198"
+    type: registry
+    lang: en
+    published: "2026-11-09"
+    accessed: "2026-12-25"
+  - key: ct-ifx
+    title: "Trial of IFx-Hu2.0 as an Adjunctive Therapy to Pembrolizumab in Checkpoint-Inhibitor Naïve Participants With Advanced or Metastatic Merkel Cell Carcinoma (NCT06947928)"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06947928"
+    type: registry
+    lang: en
+    published: "2026-04-17"
+    accessed: "2026-12-25"
+  - { key: gene-rb1, title: "RB1 gene", publisher: "MedlinePlus Genetics", url: "https://medlineplus.gov/genetics/gene/rb1/", type: government, lang: en, accessed: "2026-12-25" }
+  - { key: gene-tp53, title: "TP53 gene", publisher: "MedlinePlus Genetics", url: "https://medlineplus.gov/genetics/gene/tp53/", type: government, lang: en, accessed: "2026-12-25" }
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: cancer-writer-11, checkedBy: cancer-checker-11, checkedOn: "2026-12-25", notes: "補 2026 年 11 月統合分析；改正對免疫藥無效的比例與研究者說法；TP53 說明改正" }

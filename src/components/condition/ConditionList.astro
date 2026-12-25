@@ -1,0 +1,71 @@
+---
+/** Searchable list of conditions, grouped by body system. */
+import type { CollectionEntry } from 'astro:content';
+import FilterBar from '../shared/FilterBar.astro';
+import { groupLabel } from '../../lib/conditions';
+import { conditionHref } from '../../lib/paths';
+interface Props {
+  entries: readonly CollectionEntry<'conditions'>[];
+  groups: Record<string, string>;
+  unit: string;
+  placeholder: string;
+}
+const { entries, groups, unit, placeholder } = Astro.props;
+const present = Object.entries(groups).filter(([g]) => entries.some((e) => e.data.group === g));
+const q = (e: CollectionEntry<'conditions'>) => [e.data.nameZh, e.data.nameEn, ...e.data.aliases, ...e.data.genes.map((g) => g.symbol)].join(' ').toLowerCase();
+---
+
+<FilterBar unit={unit} total={entries.length} placeholder={placeholder} groups={[{ key: 'sys', label: '部位', options: present.map(([value, label]) => ({ value, label })) }]}>
+  {present.map(([g]) => {
+    const list = entries.filter((e) => e.data.group === g);
+    return (
+      <section class="cl" data-group>
+        <h3>{groupLabel(g, entries[0]!.data.kind)}</h3>
+        <ul>
+          {list.map((e) => (
+            <li data-item data-q={q(e)} data-sys={g}>
+              <a href={conditionHref(e)}><b>{e.data.nameZh}</b><span>{e.data.oneLiner}</span></a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    );
+  })}
+</FilterBar>
+
+<style>
+  .cl {
+    margin-block-start: var(--space-6);
+  }
+  h3 {
+    margin-block: 0 var(--space-2);
+    font-size: var(--fs-l);
+  }
+  ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+    gap: 0 var(--space-6);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  li {
+    border-block-start: 1px solid var(--c-border);
+  }
+  a {
+    display: block;
+    padding-block: var(--space-3);
+    color: var(--c-fg);
+    text-decoration: none;
+    line-height: 1.6;
+  }
+  a:hover b {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  span {
+    display: block;
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+</style>

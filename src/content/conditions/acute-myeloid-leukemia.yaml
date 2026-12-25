@@ -1,0 +1,480 @@
+kind: cancer
+nameZh: 急性骨髓性白血病
+nameEn: Acute myeloid leukemia
+aliases: [AML, 急性非淋巴性白血病]
+group: blood-lymph
+depth: full
+codes:
+  icd10: [C92.0, C92.4]
+  orpha: [519, 520]
+spot: m-full-marrow
+oneLiner: 骨髓裡沒長成的白血球大量增生，擠掉正常造血，惡化得很快
+summary: 急性骨髓性白血病（AML）是成人最常見的急性白血病。骨髓裡沒長成的白血球大量增生，正常血球變少，病人因此容易貧血、感染和出血，不治療通常很快惡化。怎麼治療主要看兩件事：病人能不能承受高強度化療，以及癌細胞帶有哪些基因變化。年長或體弱的人現在多了 venetoclax 的組合，帶有 FLT3 或 IDH1 變化的人有對應的標靶藥。其中一型叫急性前骨髓細胞白血病，治療方式完全不同，結果也好得多。目前最受注意的研究是 menin 抑制劑。
+mechanism:
+  text: 骨髓裡的造血幹細胞，正常會一步步長成紅血球、血小板和白血球。AML 的細胞停在不成熟的階段，叫做芽細胞，而且一直增加。芽細胞塞滿骨髓和血液，正常血球的空間變少，於是出現貧血、感染和容易出血。它們也可能跑到腦和脊髓、皮膚或牙齦，有時會聚成一塊腫瘤。
+  src: [pdq-patient]
+types:
+  - name: 急性前骨髓細胞白血病（APL）
+    nameEn: Acute promyelocytic leukemia
+    text: 占 AML 的 5% 至 8%。第 15 和第 17 號染色體互換片段，形成 PML::RARA 融合基因。容易嚴重出血，要盡快治療，用藥和其他 AML 完全不同。
+    src: [pdq-hp, pdq-patient]
+  - name: 核心結合因子型
+    nameEn: Core binding factor AML
+    text: 帶有 t(8;21) 或 inv(16) 這兩種染色體變化。緩解後再用高劑量 cytarabine 做鞏固化療，長期存活的機會較高，第一次緩解時通常不建議移植。
+    src: [pdq-hp]
+  - name: NPM1 突變型
+    nameEn: AML with NPM1 mutation
+    text: 沒有同時帶 FLT3-ITD 變化時，預後較好。復發時，美國已有 menin 抑制劑可用，台灣還沒有核准。
+    src: [pdq-hp, fda-rev-npm1, tfda]
+  - name: FLT3 突變型
+    nameEn: AML with FLT3 mutation
+    text: 新診斷的病人約三成有，分成 ITD 和 TKD 兩種，常和較差的結果有關。治療時會在化療之外加上 FLT3 抑制劑。
+    src: [hovon156, pdq-hp]
+  - name: IDH1 或 IDH2 突變型
+    nameEn: AML with IDH1 or IDH2 mutation
+    text: 兩種變化各有對應的口服抑制劑。IDH1 用的 ivosidenib 台灣已核准，IDH2 用的 enasidenib 台灣沒有許可證。
+    src: [pdq-hp, tfda]
+  - name: KMT2A 重組型
+    nameEn: AML with KMT2A rearrangement
+    text: 第 11 號染色體上的 KMT2A 基因斷掉後接錯位置，占 AML 的 5% 至 6%。兒童較多，也見於以前做過某些化療的人。
+    src: [pdq-hp]
+  - name: 和骨髓增生不良或過去治療有關的 AML
+    nameEn: Myelodysplasia-related or therapy-related AML
+    text: 有些由骨髓增生不良症候群演變而來，有些發生在做過化療或放射治療之後。預後較差，第一次緩解時常會考慮異體移植。
+    src: [pdq-hp]
+causes:
+  - text: 年紀越大風險越高，45 歲以前不常見，男性比女性多。有風險因子的人多半不會得病，沒有任何已知風險因子的人也可能得病。
+    src: [pdq-hp, pdq-patient]
+  - text: 抽菸會增加風險，這是少數可以改變的因素。
+    src: [pdq-patient]
+  - text: 以前做過化療或放射治療的人，風險較高。接觸核子輻射等環境中的放射線，或化學物質苯，也會增加風險。
+    src: [pdq-patient]
+  - text: 有些人先得骨髓增生不良症候群等血液疾病，後來才變成 AML。少數遺傳疾病也會增加風險。
+    src: [pdq-patient, pdq-hp]
+signs:
+  - text: 常見的表現有疲倦無力、發燒、感染、臉色蒼白，以及容易瘀青或出血。這些和流感等常見疾病很像，要靠抽血和骨髓檢查才能分辨。
+    src: [pdq-patient]
+  - text: 症狀多半在診斷前 4 到 6 週內出現。急性前骨髓細胞白血病可能同時有嚴重出血和血栓的問題。
+    src: [pdq-hp, pdq-patient]
+detection:
+  - text: 先抽血看血球的數量和形態，再做骨髓檢查。血液或骨髓裡的芽細胞達到 20% 就能診斷；如果有 t(15;17)、t(8;21)、inv(16) 等特定染色體變化，不到 20% 也算。
+    src: [pdq-hp]
+  - text: 接著用流式細胞儀看細胞表面的標記，分辨是骨髓性還是淋巴性，並檢查染色體與 FLT3、NPM1、CEBPA 等基因。這些結果決定預後分組，也決定能用哪些標靶藥。
+    src: [pdq-hp]
+  - text: 健保從 2024 年 5 月起給付次世代基因定序，AML 是列入的血液腫瘤之一。每人每種癌症終身給付一次，要在符合資格的醫院做。
+    src: [mohw-ngs]
+  - text: 治療後，醫師會用更靈敏的方法找殘存的癌細胞，叫做微量殘留病灶（MRD）。顯微鏡下已經緩解的人，多數體內仍有少量癌細胞。
+    src: [pdq-hp]
+numbers:
+  - label: 台灣一年新發生的白血病
+    value: 2,930 人
+    asOf: '2023'
+    src: registry
+    basis: official
+    note: 包含急性、慢性、骨髓性與淋巴性等所有白血病，AML 沒有單獨列出
+  - label: 美國 5 年相對存活率
+    value: 33.4%
+    asOf: '2022'
+    src: seer
+    basis: official
+    note: 美國 SEER 資料，2016–2022 年，所有年齡與亞型合計
+  - label: 美國診斷年齡中位數
+    value: 70 歲
+    asOf: '2023'
+    src: seer
+    basis: official
+    note: 美國 SEER 資料，2019–2023 年
+  - label: 台灣成人整體存活時間中位數
+    value: 6.27 個月
+    asOf: '2015'
+    src: tw-aml
+    basis: study
+    note: 2011–2015 年癌症登記的 3,292 名 20 歲以上病人，不含急性前骨髓細胞白血病。有做化療的人是 12.43 個月，沒有做的人是 2.03 個月。這是較早年代的資料
+care:
+  - when: 新診斷，能承受高強度化療
+    text: 標準做法是 cytarabine 加一種蒽環類藥物（daunorubicin 或 idarubicin），先把骨髓裡的芽細胞降到 5% 以下、血球恢復，這叫完全緩解。帶有 FLT3 變化的人再加 FLT3 抑制劑；染色體屬於預後較好的人，可能加上 gemtuzumab ozogamicin。2026 年有兩項試驗可能改變這個做法，見下方研究。
+    src: [pdq-hp, paradigm-nejm, hovon150]
+  - when: 新診斷，年長或有其他疾病
+    text: 不適合高強度化療的人，常用 venetoclax 加 azacitidine。VIALE-A 試驗收 431 人，追蹤中位數 43.2 個月，合併組存活時間中位數 14.7 個月，azacitidine 加安慰劑組 9.6 個月。合併組的血球減少和感染較多。帶有 IDH1 變化的人，也可以用 ivosidenib 加 azacitidine。
+    src: [viale-final, viale, pdq-hp]
+  - when: 達到緩解之後
+    text: 緩解不等於治好，還要接著做鞏固化療。預後中等或較差的人會評估異體造血幹細胞移植；預後較好的人通常先不移植，等復發再說。不適合移植的人，可以用口服 azacitidine 做維持治療，台灣已核准。
+    src: [pdq-hp, tfda]
+  - when: 復發或治療沒有反應
+    text: 目前沒有單一標準療法。醫師會看癌細胞的基因：FLT3 變化可用 gilteritinib，IDH1 變化可用 ivosidenib。能再次緩解的人，會評估異體移植。帶有 KMT2A 重組或 NPM1 突變的人，美國可以用 menin 抑制劑，台灣還沒有核准。
+    src: [pdq-hp, fda-rev-kmt2a, fda-rev-npm1, tfda]
+  - when: 急性前骨髓細胞白血病
+    text: 低到中度風險的人用全反式維甲酸（ATRA）加三氧化二砷，不必做傳統化療。三期試驗裡，這樣治療的 77 人全部緩解，2 年存活率 99%；對照組 79 人用 ATRA 加化療，2 年存活率 91%。治療中可能出現分化症候群，呼吸會變困難，要立刻處理。白血球很高的高風險病人，要再加上化療。
+    src: [pdq-hp]
+treatments:
+  - kind: chemo
+    title: 高強度化療
+    text: 以 cytarabine 加蒽環類藥物為主，殺死分裂快的細胞。正常血球也會一起下降，治療期間需要輸血，也要嚴防感染。蒽環類藥物累積量越高，越可能傷到心臟。
+    src: [pdq-hp]
+  - kind: targeted
+    title: Venetoclax 加低甲基化藥物
+    text: 癌細胞靠 BCL2 這個蛋白質避免死亡，venetoclax 把它擋住，再搭配 azacitidine 或 decitabine。用在 75 歲以上，或因其他疾病不適合高強度化療的新診斷病人，台灣也已核准。美國 2026 年 5 月又核准全口服的組合（decitabine 加 cedazuridine 錠劑，再加 venetoclax），依據是一項 101 人、沒有對照組的試驗；台灣還沒有這種錠劑。
+    src: [pdq-hp, fda-inqovi, tfda]
+  - kind: targeted
+    title: FLT3 抑制劑
+    text: 擋住 FLT3 傳出的生長訊號。midostaurin 和 quizartinib 與化療一起用在新診斷的病人，quizartinib 限 FLT3-ITD 這一種變化。gilteritinib 單獨用在復發或難治的病人。三種藥台灣都已核准。
+    src: [pdq-hp, tfda]
+  - kind: targeted
+    title: IDH1 抑制劑 ivosidenib
+    text: 抑制出錯的 IDH1 酵素。一項三期試驗收 146 名不適合高強度化療的病人，追蹤中位數 12.4 個月，ivosidenib 加 azacitidine 組存活時間中位數 24 個月，安慰劑加 azacitidine 組 7.9 個月。分化症候群（14% 對 8%）和出血（41% 對 29%）較多。台灣已核准。
+    src: [pdq-hp, tfda]
+  - kind: adc
+    title: Gemtuzumab ozogamicin
+    text: 抗體認出癌細胞表面的 CD33，把毒素帶進細胞。和化療併用時，染色體屬於預後較好的人受益最明顯，預後較差的人看不到好處。可能造成嚴重甚至致命的肝臟血管阻塞。台灣核准用於新診斷或首次復發、CD33 陽性的成人。
+    src: [pdq-hp, tfda]
+  - kind: transplant
+    title: 異體造血幹細胞移植
+    text: 先用化療或放射治療壓制或清空骨髓，再輸入捐贈者的造血幹細胞。捐贈者的免疫細胞會幫忙清除殘存的癌細胞，所以復發率最低。代價是移植物抗宿主病（捐贈者的免疫細胞攻擊病人的身體）、感染和肝臟併發症，治療本身也可能致命。
+    src: [pdq-hp]
+  - kind: drug
+    title: 全反式維甲酸與三氧化二砷
+    text: 只用在急性前骨髓細胞白血病。全反式維甲酸讓卡住的細胞繼續長成熟，三氧化二砷除了促進成熟，也會讓癌細胞死亡。兩種藥在台灣都有許可證。
+    src: [pdq-hp, tfda]
+  - kind: targeted
+    title: Menin 抑制劑（台灣未核准）
+    text: KMT2A 重組和 NPM1 突變的癌細胞，要靠 menin 和 KMT2A 結合才能維持不成熟的狀態，這類口服藥會拆開兩者。美國核准 revumenib 用於帶有 KMT2A 轉位（基因斷掉後接到別的染色體）的復發或難治急性白血病，也核准 revumenib 和 ziftomenib 用於沒有其他合適選擇的復發或難治 NPM1 突變 AML。要留意分化症候群和心律異常。
+    src: [fda-rev-kmt2a, fda-rev-npm1, fda-zif, blex, menin-ajmc, tfda]
+taiwan:
+  - text: 健保給付 venetoclax 併用 azacitidine 或低劑量 cytarabine，要先通過審查。條件是 75 歲以上；18 到 74 歲則要體能明顯變差，並有心臟、肺或肝臟功能問題。以前因骨髓增生不良症候群用過 azacitidine 的人不符合。
+    src: [nhi-ven]
+  - text: Midostaurin 和 quizartinib 與第一線化療併用有給付，兩者只能擇一。gilteritinib 給付給計畫移植的復發或難治成人，2026 年 8 月起增加移植後的維持治療。gemtuzumab ozogamicin 限新診斷的原發型 AML，而且染色體要屬於預後較好的一組。
+    src: [nhi-mido, nhi-quiz, nhi-gilt, nhi-gemt]
+  - text: 有許可證不代表有健保。ivosidenib 在 2024 年 10 月核准，但健保署 2026-11-23 版的抗癌藥給付規定清單裡沒有它。revumenib、ziftomenib、enasidenib 和 glasdegib 在台灣都還沒有許可證。
+    src: [tfda, nhi-list]
+research:
+  - title: 能承受化療的人，改用較溫和的組合
+    stage: phase2
+    text: PARADIGM 試驗把 172 名能接受高強度化療的美國病人隨機分組，追蹤中位數 21.9 個月。沒有治療失敗、復發或死亡的時間中位數，venetoclax 加 azacitidine 是 14.5 個月，化療是 6.2 個月；嚴重感染 28% 對 41%。整體存活是 21.5 對 18 個月，試驗沒有正式比較這一項。試驗排除了 FLT3 突變、核心結合因子型和未滿 60 歲的 NPM1 突變病人，所以不能套用到所有人。
+    src: [paradigm-nejm, paradigm]
+  - title: 高強度化療加上 IDH1 抑制劑
+    stage: phase3
+    text: HOVON150 試驗把 487 名新診斷、帶有 IDH1 突變、能接受高強度化療的病人隨機分組（約 95% 是 AML），在化療之外加上 ivosidenib 或安慰劑。追蹤中位數 35.9 個月，3 年存活率是 76.8% 對 56.8%。嚴重不良事件較多（61.4% 對 51.2%），影響心律的 QT 延長也較多。結果在 2026 年 12 月發表；ivosidenib 目前在美國和台灣核准的第一線用途，都只限不適合高強度化療的人。
+    src: [hovon150, hovon150-news, tfda]
+  - title: 把 menin 抑制劑提前到第一線
+    stage: phase3
+    text: 目前 menin 抑制劑只在復發後使用。早期試驗 KOMET-007 讓 99 名新診斷病人用 ziftomenib 加化療，88% 達到完全緩解，追蹤中位數 11 到 17.6 個月。這項試驗沒有對照組，96% 的人有第 3 級以上（較嚴重）的副作用，多半是血球減少。三期試驗 KOMET-017、EVOLVE-2（revumenib）和 cAMeLot-2（bleximenib）還在收人，其中 KOMET-017 和 cAMeLot-2 在台灣有試驗點，主要結果預計 2029 年以後才有。
+    src: [komet007, ct-komet017, ct-evolve2, ct-camelot2]
+  - title: FLT3 抑制劑誰比較好
+    stage: phase3
+    text: HOVON 156 試驗讓 768 名新診斷病人在化療外加上 gilteritinib 或 midostaurin，追蹤中位數 43.2 個月。兩組 48 個月存活率是 59% 和 60%，沒有差別；gilteritinib 組復發較少，但嚴重副作用較多。2026 年底公布的 PrE0905 二期試驗有 180 人，主要指標沒有達標，但 4 年沒有治療失敗、復發或死亡的比例是 54.4% 對 37.9%，偏向 gilteritinib。第一線該不該換藥，還沒有定論。
+    src: [hovon156, pre0905]
+  - title: 高風險 APL 減少化療
+    stage: phase3
+    text: APOLLO 試驗收 133 名白血球很高的急性前骨髓細胞白血病病人，追蹤中位數 37 個月。全反式維甲酸加三氧化二砷、只配少量化療的一組，2 年時沒有治療失敗、復發或死亡的比例是 88%；用標準化療組合的是 71%。嚴重不良事件也較少（32% 對 68%）。試驗因疫情期間收案太慢而提早結束，人數比原先計畫少。
+    src: [apollo]
+  - title: 失敗的方向：CD47 抗體 magrolimab
+    stage: phase3
+    text: 癌細胞用 CD47 對免疫系統發出「別吃我」的訊號，magrolimab 想把它擋掉。ENHANCE-3 試驗把 378 人隨機分組，在 venetoclax 加 azacitidine 之外再加 magrolimab 或安慰劑。追蹤約 7.5 個月，存活時間中位數是 10.7 對 14.1 個月，沒有比較好，致命的不良事件還比較多（19.0% 對 11.4%），試驗因此提早停止。
+    src: [enhance3, cd47]
+genes:
+  - symbol: FLT3
+    text: 控制細胞生長的受體。約三成病人有變化，多和較差的結果有關，有三種抑制劑可用。
+    src: [hovon156, pdq-hp]
+  - symbol: NPM1
+    text: 突變後蛋白質跑錯位置，造血細胞長不成熟。沒有合併 FLT3-ITD 時預後較好。
+    src: [pdq-hp]
+  - symbol: IDH1
+    text: 出錯的酵素可以用 ivosidenib 抑制。
+    src: [pdq-hp]
+  - symbol: IDH2
+    text: 出錯的酵素可以用 enasidenib 抑制，台灣沒有這個藥。
+    src: [pdq-hp, tfda]
+  - symbol: KMT2A
+    text: 位在第 11 號染色體，斷裂後會接到許多不同的基因，復發時可用 menin 抑制劑。
+    src: [pdq-hp, fda-rev-kmt2a]
+  - symbol: RARA
+    text: 和 PML 基因接在一起，讓血球停在前骨髓細胞階段，是 APL 的主因。
+    src: [mp-apl]
+  - symbol: TP53
+    text: 帶有變化的人屬於預後較差的一組，單靠化療很難治好，會考慮移植。
+    src: [pdq-hp]
+  - symbol: CEBPA
+    text: 協助骨髓細胞分化的基因。兩份都有變化時，預後較好。
+    src: [pdq-hp]
+registry: 白血病
+trials:
+  cond: Acute Myeloid Leukemia
+companies: [abbvie, astellas, daiichi-sankyo]
+related: [myelodysplastic-syndrome, acute-lymphoblastic-leukemia, chronic-myeloid-leukemia, myeloproliferative-neoplasm]
+glossary: [chemotherapy, targeted-therapy, kinase-inhibitor, adc, mutation, control-group, overall-survival, accelerated-approval, nhi-taiwan]
+sources:
+  - key: pdq-hp
+    title: Acute Myeloid Leukemia Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/leukemia/hp/adult-aml-treatment-pdq
+    type: government
+    published: '2025-03-14'
+    accessed: '2026-12-25'
+  - key: pdq-patient
+    title: Acute Myeloid Leukemia Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/leukemia/patient/adult-aml-treatment-pdq
+    type: government
+    published: '2025-05-16'
+    accessed: '2026-12-25'
+  - key: seer
+    title: "Cancer Stat Facts: Leukemia — Acute Myeloid Leukemia (AML)"
+    publisher: 美國 NCI SEER
+    url: https://seer.cancer.gov/statfacts/html/amyl.html
+    type: government
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料（資料集 6399）
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: tw-aml
+    title: "Real-World Outcomes of Patients with Acute Myeloid Leukemia in Taiwan: A Nationwide Population-Based Study, 2011-2015"
+    publisher: Clinical Lymphoma, Myeloma & Leukemia
+    url: https://pubmed.ncbi.nlm.nih.gov/33931380/
+    type: paper
+    published: '2021-08'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: mohw-ngs
+    title: 健保5月1日起給付癌症精準醫療「實體癌/血癌次世代基因定序檢測(NGS)」2萬多名癌友受惠
+    publisher: 衛生福利部
+    url: https://www.mohw.gov.tw/cp-16-78416-1.html
+    type: government
+    lang: zh-TW
+    published: '2024-04-19'
+    accessed: '2026-12-25'
+  - key: viale
+    title: Azacitidine and Venetoclax in Previously Untreated Acute Myeloid Leukemia
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/32786187/
+    type: paper
+    published: '2020-08-13'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: viale-final
+    title: "Long-term follow-up of VIALE-A: Venetoclax and azacitidine in chemotherapy-ineligible untreated acute myeloid leukemia"
+    publisher: American Journal of Hematology
+    url: https://pubmed.ncbi.nlm.nih.gov/38343151/
+    type: paper
+    published: '2024-04'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: fda-inqovi
+    title: FDA approves oral combination of decitabine and cedazuridine tablets with venetoclax for newly diagnosed acute myeloid leukemia
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-oral-combination-decitabine-and-cedazuridine-tablets-venetoclax-newly-diagnosed-acute
+    type: regulator
+    published: '2026-05-13'
+    accessed: '2026-12-25'
+  - key: fda-rev-kmt2a
+    title: FDA approves revumenib for relapsed or refractory acute leukemia with a KMT2A translocation
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-revumenib-relapsed-or-refractory-acute-leukemia-kmt2a-translocation
+    type: regulator
+    published: '2024-11-15'
+    accessed: '2026-12-25'
+  - key: fda-rev-npm1
+    title: FDA approves revumenib for relapsed or refractory acute myeloid leukemia with a susceptible NPM1 mutation
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-revumenib-relapsed-or-refractory-acute-myeloid-leukemia-susceptible-npm1-mutation
+    type: regulator
+    published: '2025-10-24'
+    accessed: '2026-12-25'
+  - key: fda-zif
+    title: FDA approves ziftomenib for relapsed or refractory acute myeloid leukemia with a NPM1 mutation
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-ziftomenib-relapsed-or-refractory-acute-myeloid-leukemia-npm1-mutation
+    type: regulator
+    published: '2025-11-13'
+    accessed: '2026-12-25'
+  - key: menin-ajmc
+    title: Syndax's Botwood Touts Range of Revumenib as Competition Among Menin Inhibitors Rises
+    publisher: AJMC
+    url: https://www.ajmc.com/view/syndax-s-botwood-touts-range-of-revumenib-as-competition-among-menin-inhibitors-rises
+    type: news
+    published: '2026-12-20'
+    accessed: '2026-12-25'
+  - key: blex
+    title: cAMeLot-1 Meets Primary Endpoint With Bleximenib in KMT2A-Rearranged and NPM1-Mutated AML
+    publisher: OncoDaily
+    url: https://oncodaily.com/hematology/bleximenib-camelot-1-ash26-654133
+    type: news
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: paradigm
+    title: Azacitidine/Venetoclax Improves Event-Free Survival in Fit Patients With AML
+    publisher: The ASCO Post
+    url: https://ascopost.com/articles/2026/09-september/azacitidinevenetoclax-improves-event-free-survival-in-fit-patients-with-aml/
+    type: news
+    published: 2026-09
+    accessed: '2026-12-25'
+    note: 介紹刊登在 New England Journal of Medicine 的 PARADIGM 試驗
+  - key: paradigm-nejm
+    title: "Azacitidine-Venetoclax or Induction Chemotherapy for Acute Myeloid Leukemia"
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/42685316/
+    type: paper
+    published: '2026-09-03'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: hovon150
+    title: "Ivosidenib and Intensive Chemotherapy in IDH1-Mutant Acute Myeloid Leukemia"
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/43183190/
+    type: paper
+    published: '2026-12-13'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: hovon150-news
+    title: HOVON150 Data Support Adding Ivosidenib to Intensive Chemo in Newly Diagnosed IDH1-Mutated AML
+    publisher: OncLive
+    url: https://www.onclive.com/view/hovon150-data-support-adding-ivosidenib-to-intensive-chemo-in-newly-diagnosed-idh1-mutated-aml
+    type: news
+    published: '2026-12-13'
+    accessed: '2026-12-25'
+  - key: komet007
+    title: Ziftomenib Plus 7+3 Elicits Durable Responses in Newly Diagnosed NPM1-Mutant and KMT2A-Rearranged AML
+    publisher: OncLive
+    url: https://www.onclive.com/view/ziftomenib-plus-7-3-elicits-durable-responses-in-newly-diagnosed-npm1-mutant-and-kmt2a-rearranged-aml
+    type: news
+    published: '2026-06-14'
+    accessed: '2026-12-25'
+  - key: ct-komet017
+    title: "NCT07007312：Studies to Assess Ziftomenib in Combination With Ven+Aza or 7+3 in Patients With Untreated NPM1-m or KMT2A-r AML"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07007312
+    type: registry
+    published: '2026-12-14'
+    accessed: '2026-12-25'
+  - key: ct-evolve2
+    title: "NCT06652438：Revumenib in Combination With Azacitidine + Venetoclax in Patients NPM1-mutated or KMT2A-rearranged AML"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06652438
+    type: registry
+    published: '2026-12-07'
+    accessed: '2026-12-25'
+  - key: ct-camelot2
+    title: "NCT06852222：A Study of Bleximenib, Venetoclax and Azacitidine For Treatment of Participants With Newly Diagnosed AML"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06852222
+    type: registry
+    published: '2026-11-03'
+    accessed: '2026-12-25'
+  - key: hovon156
+    title: Gilteritinib Yields Comparable Efficacy vs Midostaurin in Newly Diagnosed FLT3-Mutated AML but Fails to Meet Phase 3 Primary End Point
+    publisher: OncLive
+    url: https://www.onclive.com/view/gilteritinib-yields-comparable-efficacy-vs-midostaurin-in-newly-diagnosed-flt3-mutated-aml-but-fails-to-meet-phase-3-primary-end-point
+    type: news
+    published: '2026-06-14'
+    accessed: '2026-12-25'
+  - key: pre0905
+    title: "ASH 2026: Gilteritinib Improves Event-Free Survival in Patients With FLT3-Mutated AML"
+    publisher: The ASCO Post
+    url: https://ascopost.com/articles/2026/12-december/gilteritinib-improves-event-free-survival-in-patients-with-flt3-mutated-aml/
+    type: news
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: apollo
+    title: "Arsenic Trioxide and All-Trans Retinoic Acid Combination Therapy for the Treatment of High-Risk Acute Promyelocytic Leukemia: Results From the APOLLO Trial"
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/40825164/
+    type: paper
+    published: '2025-10-10'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: enhance3
+    title: "The ENHANCE-3 study: venetoclax and azacitidine plus magrolimab or placebo for untreated AML unfit for intensive therapy"
+    publisher: Blood
+    url: https://pubmed.ncbi.nlm.nih.gov/40233321/
+    type: paper
+    published: '2025-07-31'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: cd47
+    title: Therapeutic Targeting of the Macrophage Immune Checkpoint CD47 in Myeloid Malignancies
+    publisher: Frontiers in Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/32038992/
+    type: paper
+    published: '2020-01-22'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: mp-apl
+    title: Acute promyelocytic leukemia
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/condition/acute-promyelocytic-leukemia/
+    type: government
+    accessed: '2026-12-25'
+  - key: nhi-ven
+    title: 藥品給付規定 9.71 Venetoclax（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.71
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-mido
+    title: 藥品給付規定 9.76 Midostaurin（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.76
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-quiz
+    title: 藥品給付規定 9.125 Quizartinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.125
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-gilt
+    title: 藥品給付規定 9.99 Gilteritinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.99
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-gemt
+    title: 藥品給付規定 9.113 Gemtuzumab ozogamicin（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.113
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-list
+    title: 藥品給付規定第 9 節抗癌瘤藥物清單（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/ch/9
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只用來確認條文裡列了哪些成分
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-7
+  checkedBy: cancer-checker-7
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源；補上 HOVON150 三期結果與 PARADIGM 論文，修正 menin 抑制劑的適用條件、KOMET-007 副作用的說法，補寫 PrE0905 主要指標未達標

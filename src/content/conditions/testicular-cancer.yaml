@@ -1,0 +1,426 @@
+kind: cancer
+nameZh: 睪丸癌
+nameEn: Testicular cancer
+aliases: [睪丸生殖細胞瘤, 精細胞瘤, 非精細胞瘤]
+group: urinary-men
+depth: full
+codes:
+  icd10: [C62]
+spot: m-torso-testes
+picture: testes
+oneLiner: 多半發生在年輕男性，由製造精子的細胞癌變，就算轉移也常能治好
+summary: 睪丸癌整體不多，卻是台灣 20 到 29 歲男性最常見的癌症。它幾乎都從製造精子的生殖細胞長出來，對含 cisplatin 的化學治療特別敏感，所以擴散之後仍有很高的機會治好。治療第一步是切除那一側睪丸，之後依期別選擇定期追蹤、化學治療、放射治療或淋巴結手術。因為病人年輕、多半能活很久，現在的研究重點是減少長期副作用，以及幫助少數化療無效的人。
+mechanism:
+  text: 癌變可能在胎兒時期就埋下種子：有些原始生殖細胞沒有正常成熟，留在睪丸的小管裡，染色體整套加倍後形成癌前病變。之後第 12 號染色體短臂增加，再加上其他改變，就變成會侵犯的癌。這類腫瘤對含 cisplatin 的化學治療特別敏感；最多約 8% 會產生抗藥性，和 TP53、MDM2 的改變有關。
+  src: [evolution, screening]
+types:
+  - name: 精細胞瘤
+    nameEn: Seminoma
+    text: 台灣 2023 年有 174 人，占 54%。長得比較慢，對放射治療和化學治療都很敏感，不會製造胎兒蛋白（AFP）。
+    src: [tw-report, pdq, nci-types]
+  - name: 非精細胞瘤
+    nameEn: Nonseminoma
+    text: 包括胚胎性癌、卵黃囊瘤、絨毛膜癌和畸胎瘤，多半好幾種混在一起，台灣最多的是混合型（97 人）。長得比較快，對放射治療較不敏感。只要混有這些成分，就照非精細胞瘤治療。
+    src: [tw-report, pdq, nci-types]
+  - name: 睪丸內的癌前病變
+    nameEn: Germ cell neoplasia in situ
+    text: 異常細胞還在小管裡。約一半會在幾年內變成侵犯性的癌，可以選擇定期追蹤、低劑量放射治療或切除。
+    src: [pdq]
+  - name: 性索基質瘤
+    nameEn: Sex cord-stromal tumor
+    text: 從支持和分泌荷爾蒙的細胞長出來，很少見，台灣 2023 年有 4 人。
+    src: [tw-report]
+causes:
+  - text: 隱睪症（睪丸沒有降到陰囊）是最明確的危險因子，風險是一般人的 3 到 17 倍，約 7% 到 10% 的病人有這個病史。青春期前做手術把睪丸固定到陰囊，可能降低風險，但還不確定。
+    src: [pdq, screening]
+  - text: 父親或兄弟得過睪丸癌的人風險較高。遺傳研究已找到數十個和風險有關的位置，靠近 KITLG、DMRT1 等生殖細胞發育的基因，但每一個的影響都不大。
+    src: [pdq, gwas]
+  - text: 一側得過睪丸癌的人，15 年內另一側也得到的機會約 2%，所以治療後仍要留意另一側。
+    src: [pdq]
+  - text: 發生率和族群有關，北歐和瑞士最高，亞洲和非洲最低，原因還不清楚。過去 40 年全球的發生率增加一倍以上。
+    src: [screening]
+signs:
+  - text: 最常見的是一側睪丸有不痛的腫塊或變大。也可能覺得陰囊沉重或突然積水，睪丸或陰囊不舒服，下腹或鼠蹊部悶痛。這些表現也可能由其他疾病引起，要檢查才能分辨。
+    src: [nci-symptoms]
+detection:
+  - text: 沒有建議的常規篩檢。多數是病人自己發現的，但沒有研究證明定期自我檢查能減少死亡，因為各期別的治療效果都很好。早點發現的好處，是治療可以少一些。
+    src: [screening]
+  - text: 懷疑時先抽血驗三種腫瘤標記：AFP、β-hCG 和 LDH。診斷和治療是同一步，從鼠蹊部切除整顆睪丸，再用顯微鏡確認。不會從陰囊直接切片，以免癌細胞散到陰囊和附近的淋巴結。
+    src: [pdq]
+  - text: 之後用電腦斷層檢查後腹腔的淋巴結和其他部位。電腦斷層和標記都正常、手術後也沒有再治療的人，仍有約兩成到三成會復發，因為有些微小轉移看不見，所以後續追蹤很重要。
+    src: [pdq]
+numbers:
+  - label: 台灣一年新確診人數
+    value: 320 人
+    asOf: '2023'
+    src: registry
+    note: 年齡中位數 33 歲；同一年有 22 人因此死亡
+    basis: official
+  - label: 台灣 20 到 29 歲男性的發生人數
+    value: 109 人，居所有癌症第一
+    asOf: '2023'
+    src: tw-report
+    note: 占這個年齡層男性所有癌症的 20%
+    basis: official
+  - label: 台灣發生率的變化
+    value: 每十萬名男性 0.27 人升到 2.86 人
+    asOf: '2023'
+    src: registry
+    note: 1979 年和 2023 年相比，已依年齡標準化
+    basis: official
+  - label: 美國的五年相對存活率
+    value: 94.6%
+    asOf: '2022'
+    src: seer
+    note: 美國 SEER 2016 到 2022 年的病人，所有期別合計
+    basis: official
+  - label: 美國各期別的五年相對存活率
+    value: 局限在睪丸 99%、到附近淋巴結 96%、遠端轉移 72%
+    asOf: '2021'
+    src: acs
+    note: 美國 2015 到 2021 年診斷的病人，由美國癌症協會依 SEER 資料整理
+    basis: official
+care:
+  - when: 第一期精細胞瘤
+    text: 切除睪丸後，多數人可以只做定期追蹤，約 15% 會復發，復發後幾乎都能治好。不想承擔復發風險的人，可以選擇 carboplatin 化療來降低復發。放射治療效果相近，但會增加日後得到其他癌症的機會，現在已較少用在第一期。不管選哪一種，治癒率都接近 100%。
+    src: [pdq]
+  - when: 第一期非精細胞瘤
+    text: 切除睪丸後，約七成的人不需要再治療。可以定期追蹤、切除後腹腔淋巴結，或做短期 BEP 化學治療，三種做法的疾病存活率都約 99%，專家對哪一種最好沒有共識。
+    src: [pdq]
+  - when: 第二期（擴散到後腹腔淋巴結）
+    text: 精細胞瘤傳統上用放射治療或化學治療，淋巴結很大的人以化學治療為主；近年有試驗讓範圍小的病人直接手術。非精細胞瘤依腫瘤標記和淋巴結大小，選擇手術或化學治療，超過 95% 能治好。
+    src: [pdq, rplnd]
+  - when: 第三期（轉移到肺等處）
+    text: 用 BEP，也就是 bleomycin、etoposide 加 cisplatin。非精細胞瘤依轉移位置和腫瘤標記分成好、中、差三組，精細胞瘤只有好和中兩組。非精細胞瘤化療後殘留的腫塊，能切除就切除，因為約一半裡面還有癌細胞或畸胎瘤。
+    src: [pdq]
+  - when: 復發
+    text: 第一次復發後，仍有約一半能治好。用 ifosfamide 和 cisplatin 為主的化療，或高劑量化療加自體幹細胞移植，哪一種比較好還在比較。多次復發後效果就差很多，存活通常不到一年。
+    src: [refractory, pdq, nct-tiger]
+treatments:
+  - kind: surgery
+    title: 切除睪丸
+    text: 從鼠蹊部把整顆睪丸和精索一起拿出來，既是診斷也是治療。許多病人在治療前精子就偏少，治療後多半會逐漸恢復。
+    src: [pdq]
+  - kind: watch
+    title: 定期追蹤
+    text: 第一期病人不立刻加治療，而是定期抽血、照影像，復發才治療。好處是多數人不必承受化療或放射治療的副作用，前提是能配合長期回診。
+    src: [pdq]
+  - kind: chemo
+    title: 含 cisplatin 的化學治療
+    text: 轉移病人的主力是 BEP。2006 年彙整多項化療試驗的資料，非精細胞瘤好、中、差三組的五年存活率分別為 94%、83% 和 71%。長期可能影響聽力、腎臟和肺，心血管疾病和第二種癌症的風險也會增加。
+    src: [pdq, survivorship]
+  - kind: surgery
+    title: 後腹腔淋巴結廓清術
+    text: 切除腹部深處、大血管旁的淋巴結，用於部分非精細胞瘤和化療後殘留的腫塊。可能傷到控制射精的神經，保留神經的做法能大幅減少這個問題。
+    src: [pdq]
+  - kind: radiation
+    title: 放射治療
+    text: 主要用於精細胞瘤，照射後腹腔淋巴結。照射範圍內在十年或更久以後長出其他癌症的風險會增加，心血管疾病也比較多。
+    src: [pdq, seminoma2]
+  - kind: transplant
+    title: 高劑量化療加自體幹細胞移植
+    text: 先收集病人自己的造血幹細胞，用高劑量化療後再輸回，用於復發的病人。一項隨機試驗沒有看到存活改善，毒性和治療相關死亡卻較多；後來的大型回顧資料則偏向有效，所以還沒有定論。
+    src: [pdq, refractory]
+  - kind: supportive
+    title: 保存精子
+    text: 化學治療、放射治療和淋巴結手術都可能影響生育。治療前可以先冷凍精子。兩項大型研究中，約七成的人治療後仍然生了孩子，孩子的先天異常沒有增加，不過這方面的資料還不充足。
+    src: [pdq]
+taiwan:
+  - text: 2023 年診斷的 320 人中，95% 接受手術，35% 接受化學治療，只有 3% 接受放射治療。
+    src: [tw-report]
+  - text: 政府從 2025 年 9 月起補助癌症病人保存精子或卵子，但對象限 18 到 40 歲的乳癌或血液癌病人，到 2026 年 12 月睪丸癌仍不在內。臺南市政府另有補助。
+    src: [mohw-fertility, tvbs]
+  - text: 復發時常用的 ifosfamide 在台灣的許可證列有睪丸癌。這個藥 2026 年供應不穩，食藥署公開徵求廠商，並核准專案進口印度製的產品因應。
+    src: [tfda, mohw-supply]
+research:
+  - title: 第二期精細胞瘤：用手術代替化療
+    stage: phase2
+    text: 放射治療和化學治療的副作用可能幾十年後才出現，所以想試試只動手術。2026 年的統合分析彙整 4 項前瞻性試驗、216 人，切除後腹腔淋巴結後，兩年沒有復發的比例為 85%，93% 保住射精功能，10% 有嚴重併發症。這些試驗都沒有對照組，也還不知道長期結果。
+    src: [rplnd, survivorship]
+  - title: 用血液裡的微小 RNA 抓復發
+    stage: phase2
+    text: miR-371a-3p 是生殖細胞瘤會放進血液的一小段 RNA。在 616 名病人和 258 名對照者身上，敏感度 90%、特異度 94%，比傳統標記好很多，但驗不出畸胎瘤。另一項 258 人的追蹤中，39 名復發者全部驗得出來，卻沒有明顯提早發現。北美有一項 956 人的驗證研究還在追蹤，它還沒有成為常規檢查。
+    src: [m371, m371-relapse, nct-mir, mir-review]
+  - title: 復發後要不要高劑量化療
+    stage: phase3
+    text: 這個爭論已經幾十年。TIGER 試驗把 420 名復發或第一線治療無效的病人隨機分成兩組，比較傳統劑量化療，和高劑量化療加幹細胞移植，看哪一組活得久。已經收滿病人，預計 2031 年有主要結果。
+    src: [nct-tiger, refractory]
+  - title: 風險高的人加強，風險低的人減量
+    stage: phase3
+    text: 轉移且預後較差的人，P3BEP 試驗測試把 BEP 的間隔縮短，預計收 500 人，2029 年底有主要結果。標準風險的人則反過來想減少傷害：另一項涵蓋兒童到成人的試驗，比較用 carboplatin 取代 cisplatin 行不行，連同只追蹤、不化療的低風險病人，預計收 1,780 人。兩項都還沒有結果。
+    src: [nct-p3bep, nct-agct]
+  - title: 化療都無效時：瞄準 CLDN6
+    stage: phase1
+    text: 對含鉑化療都無效的人，標靶藥到目前沒有明顯效果。CLDN6 是胎兒時期才有的蛋白質，有些癌細胞會重新做出來。針對它的 CAR-T 細胞在一期試驗中，較高劑量的 7 名生殖細胞瘤病人有 4 人腫瘤縮小；全部 22 人中有 46% 出現細胞激素釋放症候群，也就是發燒等全身發炎反應。雙特異性抗體也在一期試驗，都還沒核准。
+    src: [bnt211, refractory, nct-xmab]
+genes:
+  - symbol: KIT
+    text: 生殖細胞存活需要的訊號開關。部分精細胞瘤有活化突變。
+    src: [tcga]
+  - symbol: KRAS
+    text: 生長訊號的開關，部分精細胞瘤有突變。
+    src: [tcga, evolution]
+  - symbol: NRAS
+    text: 和 KRAS 同一家族，也是只在含精細胞瘤成分的腫瘤裡找到突變。
+    src: [tcga]
+  - symbol: TP53
+    text: 做出 p53。原發腫瘤很少突變，但和化療抗藥性有關。
+    src: [evolution, tcga]
+  - symbol: KITLG
+    text: 做出啟動 KIT 的訊號蛋白質，附近的常見遺傳差異和睪丸生殖細胞瘤的風險有關。
+    src: [gwas]
+  - symbol: DMRT1
+    text: 和性別決定有關的基因，附近的常見遺傳差異會稍微提高風險。
+    src: [gwas, dmrt1]
+registry: 睪丸
+trials:
+  cond: Testicular Germ Cell Tumor
+related: [intracranial-germ-cell-tumor, ovarian-cancer, gestational-trophoblastic-tumor, prostate-cancer, penile-cancer]
+glossary: [chemotherapy, biomarker, car-t, bispecific-antibody, rna, sensitivity-specificity, randomization, control-group]
+sources:
+  - key: pdq
+    title: Testicular Cancer Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/testicular/hp/testicular-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-05-16'
+    accessed: '2026-12-25'
+  - key: screening
+    title: Testicular Cancer Screening (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/testicular/hp/testicular-screening-pdq
+    type: government
+    lang: en
+    published: '2025-04-07'
+    accessed: '2026-12-25'
+  - key: nci-symptoms
+    title: Testicular Cancer Symptoms
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/testicular/symptoms
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nci-types
+    title: What Is Testicular Cancer?
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/testicular/what-is-testicular-cancer
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: seer
+    title: 'Cancer Stat Facts: Testicular Cancer'
+    publisher: 美國國家癌症研究所 SEER 計畫
+    url: https://seer.cancer.gov/statfacts/html/testis.html
+    type: dataset
+    lang: en
+    accessed: '2026-12-25'
+  - key: acs
+    title: Survival Rates for Testicular Cancer
+    publisher: 美國癌症協會
+    url: https://www.cancer.org/cancer/types/testicular-cancer/detection-diagnosis-staging/survival-rates.html
+    type: association
+    lang: en
+    published: '2025-08-10'
+    accessed: '2026-12-25'
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+    note: 死亡人數見 112 年癌症登記報告第 84 頁
+  - key: tw-report
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    published: '2025-12-30'
+    accessed: '2026-12-25'
+    note: 組織形態與首次療程見第 85 頁，各年齡層排名見表六（第 282 頁）
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: mohw-supply
+    title: 食藥署說明化療藥品及 Methylphenidate 等藥品供應情形
+    publisher: 衛生福利部食品藥物管理署
+    url: https://www.mohw.gov.tw/cp-16-87541-1.html
+    type: government
+    lang: zh-TW
+    published: '2026-08-23'
+    accessed: '2026-12-25'
+  - key: mohw-fertility
+    title: 114 年起癌友生育保存補助 最高 7 萬元
+    publisher: 衛生福利部
+    url: https://mohw.gov.tw/cp-16-83501-1.html
+    type: government
+    lang: zh-TW
+    published: '2025-08-15'
+    accessed: '2026-12-25'
+  - key: tvbs
+    title: 抗癌後怕不孕？凍卵取精最高補助 7 萬元 首年卻僅 196 例申請
+    publisher: 健康 2.0（TVBS）
+    url: https://health.tvbs.com.tw/nutrition/368005
+    type: news
+    lang: zh-TW
+    published: '2026-12-08'
+    accessed: '2026-12-25'
+    note: 報導寫明睪丸腫瘤不在現行中央補助範圍內
+  - key: evolution
+    title: Evolution of Testicular Germ Cell Tumors in the Molecular Era With Histogenetic Implications
+    publisher: Advances in Anatomic Pathology
+    url: https://pubmed.ncbi.nlm.nih.gov/38525515/
+    type: paper
+    lang: en
+    published: '2024-03-25'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: tcga
+    title: Integrated Molecular Characterization of Testicular Germ Cell Tumors
+    publisher: Cell Reports
+    url: https://pubmed.ncbi.nlm.nih.gov/29898407/
+    type: paper
+    lang: en
+    published: '2018-06-12'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要；共 137 個原發腫瘤
+  - key: gwas
+    title: Overlapping genetic etiology of pediatric and adult germ cell tumors
+    publisher: Journal of the National Cancer Institute
+    url: https://pubmed.ncbi.nlm.nih.gov/41941753/
+    type: paper
+    lang: en
+    published: '2026-09-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: dmrt1
+    title: Variants near DMRT1, TERT and ATF7IP are associated with testicular germ cell cancer
+    publisher: Nature Genetics
+    url: https://pubmed.ncbi.nlm.nih.gov/20543847/
+    type: paper
+    lang: en
+    published: '2010-06-13'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: seminoma2
+    title: 'Clinical stage II seminoma: management options'
+    publisher: World Journal of Urology
+    url: https://pubmed.ncbi.nlm.nih.gov/34655305/
+    type: paper
+    lang: en
+    published: '2021-10-16'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: rplnd
+    title: 'Surgery in stage IIA/IIB seminoma: A "Living systematic review" and meta-analysis of prospective studies'
+    publisher: Indian Journal of Urology
+    url: https://pubmed.ncbi.nlm.nih.gov/42099840/
+    type: paper
+    lang: en
+    published: '2026-03-27'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: survivorship
+    title: 'Optimizing testicular cancer therapy: Survivorship perspectives on reducing late toxicities without compromising outcomes'
+    publisher: Urologic Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42265043/
+    type: paper
+    lang: en
+    published: '2026-06-09'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: refractory
+    title: 'Treatment options in platinum-refractory male germ cell cancers: current standards and future directions'
+    publisher: Therapeutic Advances in Medical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42239618/
+    type: paper
+    lang: en
+    published: '2026-05-31'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: m371
+    title: 'Serum Levels of MicroRNA-371a-3p (M371 Test) as a New Biomarker of Testicular Germ Cell Tumors: Results of a Prospective Multicentric Study'
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/30875280/
+    type: paper
+    lang: en
+    published: '2019-03-15'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: m371-relapse
+    title: Detection of Recurrence through microRNA-371a-3p Serum Levels in a Follow-up of Stage I Testicular Germ Cell Tumors in the DRKS-00019223 Study
+    publisher: Clinical Cancer Research
+    url: https://pubmed.ncbi.nlm.nih.gov/37967143/
+    type: paper
+    lang: en
+    published: '2024-01-17'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: mir-review
+    title: 'Small size, major effect: microRNAs shaping testicular germ cell tumour biology and clinical practice'
+    publisher: Nature Reviews Urology
+    url: https://pubmed.ncbi.nlm.nih.gov/43064732/
+    type: paper
+    lang: en
+    published: '2026-11-20'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要；仍有技術問題要解決，還不能廣泛當成常規檢查
+  - key: bnt211
+    title: 'CLDN6-specific CAR-T cells plus amplifying RNA vaccine in relapsed or refractory solid tumors: the phase 1 BNT211-01 trial'
+    publisher: Nature Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/37872225/
+    type: paper
+    lang: en
+    published: '2023-10-23'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: nct-mir
+    title: ClinicalTrials.gov：A Study of miRNA 371 in Patients With Germ Cell Tumors（NCT04435756）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT04435756
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nct-tiger
+    title: ClinicalTrials.gov：TIGER（NCT02375204）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT02375204
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nct-p3bep
+    title: ClinicalTrials.gov：P3BEP（NCT02582697）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT02582697
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nct-agct
+    title: ClinicalTrials.gov：AGCT1531（NCT03067181）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT03067181
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nct-xmab
+    title: ClinicalTrials.gov：XmAb541（NCT06276491）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06276491
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-13
+  checkedBy: cancer-checker-13
+  checkedOn: '2026-12-25'
+  notes: 第一期精細胞瘤的放射治療改寫成現在已較少用並說明原因；存活率補上五年與年份；刪掉來源沒寫的免疫藥說法；AGCT1531 人數補上包含追蹤組

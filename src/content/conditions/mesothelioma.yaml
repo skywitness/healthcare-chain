@@ -1,0 +1,292 @@
+kind: cancer
+nameZh: 惡性間皮瘤
+nameEn: Malignant mesothelioma
+aliases: ["惡性胸膜間皮瘤", "惡性肋膜間皮瘤", "間皮細胞瘤", "MPM"]
+group: chest
+depth: short
+codes: { icd10: ["C45"], orpha: [50251, 168811] }
+spot: m-torso-pleura
+picture: chest
+oneLiner: "長在包覆肺和腹部器官薄膜上的癌症，多半和石綿有關"
+summary: "惡性間皮瘤長在包覆內臟的薄膜上，最常見的位置是包著肺的胸膜。多數病人接觸過石綿，而且往往是幾十年前的事。它很難完全切除，目前以免疫藥和化療延長存活為主。台灣 2023 年診斷出胸膜 97 人、腹膜 19 人。"
+mechanism:
+  text: "石綿纖維很細，吸進去以後會卡在體內很久，長期引起發炎和疤痕。隔了幾十年，薄膜上的間皮細胞可能變成癌細胞。腫瘤裡常見 BAP1、NF2 這些抑制腫瘤的基因失去功能。"
+  src: [asbestos-fs, bueno-2016]
+types:
+  - name: 上皮型
+    nameEn: Epithelioid
+    text: "約占六成，預後比其他類型好。顯微鏡下有時會和肺腺癌混淆。"
+    src: [pdq]
+  - name: 非上皮型（肉瘤樣型與雙相型）
+    nameEn: Non-epithelioid
+    text: "預後較差。台灣健保目前只給付這一型使用免疫藥。"
+    src: [pdq, nhi-io]
+  - name: 腹膜間皮瘤
+    nameEn: Peritoneal mesothelioma
+    text: "長在腹腔的薄膜上，比胸膜型少見，治療方式不同。台灣 2023 年有 19 人（登記類別是後腹膜腔及腹膜）。"
+    src: [pdq, hpa-report]
+causes:
+  - text: "石綿是最主要的原因，約七到八成病人有接觸史，從接觸到發病可能要 10 到 40 年以上。石綿工人帶回家的纖維，也可能增加家人的風險。"
+    src: [pdq, asbestos-fs]
+  - text: "台灣從 2018 年起，除了研究、試驗和教育用途，全面禁用石綿。但環境部估計還有超過 24 萬棟建築使用石綿瓦屋頂，拆除時要避免吸入粉塵。"
+    src: [pts-2024, who-asbestos]
+signs:
+  - text: "常見表現有喘、肋骨下方疼痛、胸腔或腹部積水、腹部腫脹、疲倦和不明原因的體重減輕。這些症狀也可能來自其他疾病。"
+    src: [nci-symptoms]
+detection:
+  - text: "先用胸部 X 光和電腦斷層找出異常，再取組織化驗。只抽胸水或細針採樣常常不夠，用胸腔鏡取得足夠的組織，才容易和肺腺癌分清楚。"
+    src: [nci-diagnosis, pdq]
+numbers:
+  - label: 台灣一年新診斷的胸膜癌症
+    value: "105 人"
+    asOf: "2023"
+    src: registry
+    basis: official
+    note: "登記類別是「胸膜」，其中 97 人是惡性間皮瘤；男性 87 人，年齡中位數 69 歲。"
+  - label: 美國五年相對存活率
+    value: "15%"
+    asOf: "2021"
+    src: acs
+    basis: official
+    note: "2015～2021 年診斷的胸膜間皮瘤；局限期 23%、區域擴散 15%、遠端轉移 11%。"
+care:
+  - when: 腫瘤範圍小
+    text: "可考慮在有經驗的醫院手術，但不一定有好處。英國的 MARS 2 試驗（335 人）發現，化療再加上大範圍胸膜切除，存活中位數 19.3 個月，只用化療是 24.8 個月，嚴重不良事件也多很多。"
+    src: [pdq, mars2]
+  - when: 不能手術的胸膜間皮瘤
+    text: "第一線用 nivolumab 加 ipilimumab 兩種免疫藥，或用 pemetrexed 加含鉑化療，可再加上免疫藥 pembrolizumab，或抑制血管新生的 bevacizumab（台灣沒有核准 bevacizumab 用於間皮瘤）。"
+    src: [pdq, fda-pembro, tfda]
+  - when: 腹膜間皮瘤
+    text: "體力好、腫瘤沒有擴散到腹腔外的人，可手術盡量清除腫瘤，並在腹腔灌注加熱的化療藥。"
+    src: [pdq]
+treatments:
+  - kind: immuno
+    title: 免疫藥
+    text: "CheckMate 743 試驗（605 人）中，nivolumab 加 ipilimumab 的存活中位數（一半的人活過這個時間）是 18.1 個月，化療是 14.1 個月，嚴重副作用約三成，兩組相近。pembrolizumab 加化療的好處較小：KEYNOTE-483 試驗（440 人）是 17.3 個月對 16.1 個月，嚴重副作用 27% 對 15%。兩種用法台灣都已核准。"
+    drugs: [nivolumab, pembrolizumab]
+    src: [pdq, kn483, tfda]
+  - kind: chemo
+    title: 化學治療
+    text: "pemetrexed 加 cisplatin 是用了多年的標準組合，常見副作用是血球減少、疲倦、噁心和喘。治療時會搭配葉酸和維生素 B12 來減輕副作用。"
+    src: [pdq, tfda]
+  - kind: supportive
+    title: 減輕症狀
+    text: "胸水是主要的困擾之一。可以引流，或在胸膜之間放入藥物讓它黏合，減少積水。放射治療可用來止痛。"
+    src: [pdq, nci-treatment]
+taiwan:
+  - text: "健保給付 ipilimumab 加 nivolumab 做為第一線治療，但只限無法切除、非上皮型的胸膜間皮瘤，用藥前要審查。pembrolizumab 已核准這項用途，2026-11-23 版的給付規定沒有列入。"
+    src: [nhi-io, tfda]
+research:
+  - title: 針對 YAP／TEAD 的口服藥
+    stage: phase3
+    text: "間皮瘤常有 YAP 和 TEAD 這組蛋白質一直催促細胞生長的問題，VT3989 就是要擋住它。2025 年發表的早期試驗沒有對照組，47 位用了調整後劑量的間皮瘤病人中，26% 腫瘤明顯縮小，常見副作用是蛋白尿和水腫。三期試驗預計收 350 位用過化療和免疫藥的上皮型病人，和化療比較，還沒開始收案。台灣未核准。"
+    src: [vt3989, nct-steadfast, tfda]
+  - title: 台灣公司的 ADI-PEG 20
+    stage: phase3
+    text: "這個藥分解血液裡的精胺酸，讓不會自己製造的癌細胞缺原料。ATOMIC-Meso 試驗收 249 位非上皮型病人，合併化療的存活中位數是 9.3 個月，安慰劑加化療是 7.7 個月；嚴重副作用 28.8% 對 16.9%。北極星藥業在 2026 年 5 月決定撤回美國的上市申請，台灣也未核准。"
+    src: [atomic-meso, udn-polaris, tfda]
+  - title: 更多免疫藥組合受挫
+    stage: phase3
+    text: "化療加 durvalumab 的 DREAM3R 試驗收案太慢而提前結束，174 人的結果是存活中位數 21 個月對 18 個月，差距不顯著。同時擋 PD-1 和 CTLA-4 的 volrustomig 原本有 863 人的三期試驗，阿斯特捷利康在 2026 年 12 月宣布終止整個計畫。"
+    src: [dream3r, volrustomig]
+genes:
+  - symbol: BAP1
+    text: "抑制腫瘤的基因，常在間皮瘤裡失去功能。少數人天生帶有突變，得間皮瘤和黑色素瘤的風險較高。"
+    src: [bueno-2016, bap1]
+  - symbol: NF2
+    text: "間皮瘤常見的突變基因。它失去功能後，控制細胞生長的 Hippo 訊號路線可能失靈，這也是 YAP／TEAD 新藥瞄準的路線。"
+    src: [bueno-2016, vt3989]
+registry: 胸膜
+trials: { cond: "Mesothelioma" }
+companies: [bristol-myers-squibb, merck-msd, polaris-pharma]
+related: [non-small-cell-lung-cancer, small-cell-lung-cancer, uveal-melanoma]
+glossary: [checkpoint-inhibitor, chemotherapy, control-group, overall-survival]
+sources:
+  - key: pdq
+    title: "Malignant Mesothelioma Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/mesothelioma/hp/mesothelioma-treatment-pdq"
+    type: government
+    lang: en
+    published: "2025-05-12"
+    accessed: "2026-12-25"
+  - key: asbestos-fs
+    title: "Asbestos Exposure and Cancer Risk Fact Sheet"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/asbestos/asbestos-fact-sheet"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nci-symptoms
+    title: "Symptoms of Mesothelioma"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/mesothelioma/symptoms"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nci-diagnosis
+    title: "Mesothelioma Diagnosis & Prognosis"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/mesothelioma/diagnosis-prognosis"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nci-treatment
+    title: "Mesothelioma Treatment"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/mesothelioma/treatment"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: who-asbestos
+    title: "Asbestos (Fact sheet)"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/asbestos"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: pts-2024
+    title: "石綿致癌全面禁用 環境部補助拆除後清運費"
+    publisher: "公視新聞網"
+    url: "https://news.pts.org.tw/article/722869"
+    type: news
+    lang: zh-TW
+    published: "2024-11-06"
+    accessed: "2026-12-25"
+  - key: bap1
+    title: "BAP1 gene: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/gene/bap1/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: bueno-2016
+    title: "Comprehensive genomic analysis of malignant pleural mesothelioma identifies recurrent mutations, gene fusions and splicing alterations"
+    publisher: "Nature Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26928227/"
+    type: paper
+    lang: en
+    published: "2016-02-29"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: registry
+    title: "衛生福利部國民健康署癌症登記資料（資料集 6399）"
+    publisher: "衛生福利部國民健康署"
+    url: "https://data.gov.tw/dataset/6399"
+    type: dataset
+    lang: zh-TW
+    accessed: "2026-12-25"
+    note: "組織型態人數見 112 年癌症登記報告第 59 頁。"
+  - key: hpa-report
+    title: "112 年癌症登記報告"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733"
+    type: government
+    lang: zh-TW
+    published: "2025-12-30"
+    accessed: "2026-12-25"
+    note: "胸膜見第 58～59 頁，後腹膜腔及腹膜見第 49 頁。"
+  - key: acs
+    title: "Survival Rates for Pleural Mesothelioma"
+    publisher: "美國癌症協會（American Cancer Society），資料來自 SEER"
+    url: "https://www.cancer.org/cancer/types/malignant-mesothelioma/detection-diagnosis-staging/survival-statistics.html"
+    type: association
+    lang: en
+    published: "2026-02-03"
+    accessed: "2026-12-25"
+  - key: mars2
+    title: "Extended pleurectomy decortication and chemotherapy versus chemotherapy alone for pleural mesothelioma (MARS 2)"
+    publisher: "The Lancet Respiratory Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38740044/"
+    type: paper
+    lang: en
+    published: "2024-05-10"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: fda-pembro
+    title: "FDA approves pembrolizumab with chemotherapy for unresectable advanced or metastatic malignant pleural mesothelioma"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-approves-pembrolizumab-chemotherapy-unresectable-advanced-or-metastatic-malignant-pleural"
+    type: regulator
+    lang: en
+    published: "2024-09-17"
+    accessed: "2026-12-25"
+  - key: kn483
+    title: "Pembrolizumab plus chemotherapy versus chemotherapy in untreated advanced pleural mesothelioma in Canada, Italy, and France (KEYNOTE-483)"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37931632/"
+    type: paper
+    lang: en
+    published: "2023-11-03"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；資料集裡沒有 pegargiminase、VT3989 的許可證，bevacizumab 的適應症沒有間皮瘤。"
+  - key: nhi-io
+    title: "藥品給付規定 9.69 免疫檢查點抑制劑（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/9.69"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: vt3989
+    title: "YAP/TEAD inhibitor VT3989 in solid tumors: a phase 1/2 trial"
+    publisher: "Nature Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41111090/"
+    type: paper
+    lang: en
+    published: "2025-10-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-steadfast
+    title: "A Phase 3 Trial in Advanced Epithelioid Mesothelioma (sTEADfast)（NCT07824986）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07824986"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: atomic-meso
+    title: "Pegargiminase Plus First-Line Chemotherapy in Patients With Nonepithelioid Pleural Mesothelioma: The ATOMIC-Meso Randomized Clinical Trial"
+    publisher: "JAMA Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38358753/"
+    type: paper
+    lang: en
+    published: "2024"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: udn-polaris
+    title: "北極星藥業撤惡性間皮瘤藥證申請 調整美子公司人力"
+    publisher: "聯合新聞網"
+    url: "https://udn.com/news/story/7252/9524931"
+    type: news
+    lang: zh-TW
+    published: "2026-05-25"
+    accessed: "2026-12-25"
+  - key: dream3r
+    title: "Durvalumab Plus Chemo Yields Inconclusive Results in Advanced Pleural Mesothelioma"
+    publisher: "OncLive"
+    url: "https://www.onclive.com/view/durvalumab-plus-chemo-yields-inconclusive-results-in-advanced-pleural-mesothelioma"
+    type: news
+    lang: en
+    published: "2025-10-19"
+    accessed: "2026-12-25"
+  - key: volrustomig
+    title: "Volrustomig Development Is Discontinued Across HNSCC, Cervical Cancer, and Mesothelioma"
+    publisher: "OncLive"
+    url: "https://www.onclive.com/view/volrustomig-development-is-discontinued-across-hnscc-cervical-cancer-and-mesothelioma"
+    type: news
+    lang: en
+    published: "2026-12-22"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: cancer-writer-1, checkedBy: cancer-checker-1, checkedOn: "2026-12-25", notes: "逐條核對來源。VT3989 改用 47 人的反應率並補上三期收案條件，補上 KEYNOTE-483 的副作用比例與 bevacizumab 台灣未核准，修正台灣人數與葉酸說法。" }

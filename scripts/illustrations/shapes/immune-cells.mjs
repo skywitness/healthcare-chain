@@ -1,0 +1,60 @@
+// A T cell against a cancer cell, both cut open → shapes/immune-cells.glb (immune-brake; car-t-journey uses the free cells)
+//   node scripts/illustrations/shapes/immune-cells.mjs
+// Positions are drawing units (1200 × 675, y down; 1 µm ≈ 34 units). Two states: "a-" the T cell is held back, "b-" it attacks.
+import { capsule, directions, fbm, noise, place, seeded, smax, smin, surface, tube, write } from './sculpt.mjs';
+import { along, balls, merge, stage } from './worldkit.mjs';
+const W = 1200, H = 675, EL = 12, K = stage(W, H, EL), at = K.at, out = {}, t0 = Date.now(), log = (s) => console.log(s, ((Date.now() - t0) / 1000).toFixed(1), 's');
+const add = (n, ...m) => (out[n] = out[n] ? merge(out[n], ...m) : merge(...m)), len = Math.hypot;
+export const T0 = [326, 352], C0 = [838, 338], X0 = 520; // centres and the plane of contact
+const TC = at(...T0, -14), CC = at(...C0, -20), RT = 186, RC = 300, XC = X0 - W / 2;
+/** nearest of many directions, quickly: directions sorted into a cube grid */
+const near = (D, n = 14) => { const m = n + 2, G = Array.from({ length: m ** 3 }, () => []), g = (q) => Math.floor(((q + 1) / 2) * n) + 1; D.forEach((d, i) => { const [a, b, c] = d.map(g); for (let x = -1; x < 2; x++) for (let y = -1; y < 2; y++) for (let z = -1; z < 2; z++) G[Math.min(m - 1, Math.max(0, a + x)) + m * (Math.min(m - 1, Math.max(0, b + y)) + m * Math.min(m - 1, Math.max(0, c + z)))].push(i); }); return (x, y, z) => { let b = -1, s = -2; for (const i of G[g(x) + m * (g(y) + m * g(z))]) { const d = D[i], c = d[0] * x + d[1] * y + d[2] * z; if (c > s) { s = c; b = i; } } return b; }; };
+/** cell body: a ball pressed flat at the contact plane; side −1 = left cell */
+const body = (C, R, side, f, amp, seed) => (x, y, z) => { const a = x - C[0], b = y - C[1], c = z - C[2]; const r = Math.sqrt(a * a + b * b + c * c); if (r > R + 95 || (r < R - 70 && (x - XC) * side > 60)) return r - R; return smax(r - R - amp * fbm(a * f + seed, b * f, c * f, 3), side < 0 ? x - (XC - 3 - 5 * noise(y * 0.02, z * 0.02, 3)) : XC + 3 - 5 * noise(y * 0.02, z * 0.02, 3) - x, 34); };
+const tBody = body(TC, RT, -1, 0.012, 16, 3), cBody = body(CC, RC, 1, 0.009, 26, 8);
+// villi on the T cell, blebs and feelers on the cancer cell
+const VD = directions(1500), VN = near(VD), VL = VD.map((_, i) => 8 + 9 * Math.abs(noise(i * 1.7, 3.1, 8.2)));
+const tSkin = (x, y, z) => { let d = tBody(x, y, z); if (d < -8 || d > 22) return d; if (x > XC - 14) return d; const a = x - TC[0], b = y - TC[1], c = z - TC[2], r = Math.sqrt(a * a + b * b + c * c), i = VN(a / r, b / r, c / r); if (i < 0) return d; const D = VD[i], s = D[0] * a + D[1] * b + D[2] * c, off = Math.sqrt(Math.max(0, r * r - s * s)); return smin(d, Math.max(off - 2.1, d - VL[i]), 4); };
+const R1 = seeded(12), BL = directions(150).map((d) => ({ d, s: 9 + 17 * R1() ** 2 })), FE = directions(60).filter(() => R1() > 0.45).map((d) => ({ d, l: 26 + 44 * R1() }));
+const blebs = (L, C, R, base) => (x, y, z) => { let d = base(x, y, z); if (d > 40 || d < -30 || x < XC + 26) return d; const u = x - C[0], v = y - C[1], w = z - C[2], r = Math.sqrt(u * u + v * v + w * w); for (const b of L) { const D = b.d, c = D[0] * u + D[1] * v + D[2] * w; if (c < 0.94 * r) continue; const q = R + (b.o ?? 0); d = smin(d, Math.sqrt((u - D[0] * q) ** 2 + (v - D[1] * q) ** 2 + (w - D[2] * q) ** 2) - b.s, 9); } return d; };
+const cSkinA = (() => { const b = blebs(BL, CC, RC - 4, cBody); return (x, y, z) => { let d = b(x, y, z); if (d > 80 || d < -4) return d; const v = [x - CC[0], y - CC[1], z - CC[2]], r = len(...v); if (v[0] < -200) return d; for (const f of FE) { if (f.d[0] * v[0] + f.d[1] * v[1] + f.d[2] * v[2] < 0.93 * r) continue; const k = capsule(...v, f.d.map((q) => q * (RC - 10)), f.d.map((q, i) => q * (RC + f.l) + (i === 1 ? 5 : 0)), 7, 2.4); if (k < 22) d = smin(d, k, 12); } return d; }; })();
+// the dying cell: big blebs all over
+const cSkinB = blebs(directions(120).map((d) => ({ d, s: 22 + 30 * R1(), o: -6 + 14 * R1() })), CC, RC - 14, cBody);
+const cut = (x, y, z) => z + 3 * noise(x * 0.03, y * 0.03, 5);
+const boxOf = (C, R, pad) => [[C[0] - R - pad, C[1] - R - pad, C[2] - R - pad], [C[0] + R + pad, C[1] + R + pad, 10]];
+const shell = (skin, inner, th, C, R, pad, st) => { const B = boxOf(C, R, pad); return { wall: surface((x, y, z) => { const c = cut(x, y, z); if (c > 12) return c; const i = inner(x, y, z); if (i < -th - 12) return -i - th; const d = skin(x, y, z); return smax(smax(d, -(i + th), 5), c, 5); }, ...B, st), lining: surface((x, y, z) => { const c = cut(x, y, z) + 4; if (c > 10) return c; return Math.max(Math.abs(inner(x, y, z) + th + 0.5) - 2.2, c); }, ...B, st * 1.15) }; };
+{ const s = shell(tSkin, tBody, 13, TC, RT, 26, 2.1); out['t-wall'] = s.wall; out['t-lining'] = s.lining; log('T cell'); }
+{ const a = shell(cSkinA, cBody, 17, CC, RC, 78, 3), b = shell(cSkinB, cBody, 15, CC, RC, 60, 3); out['a-c-wall'] = a.wall; out['a-c-lining'] = a.lining; out['b-c-wall'] = b.wall; out['b-c-lining'] = b.lining; log('cancer cell'); }
+
+// ── inside the T cell ──
+const nucleus = (c, r, seed, lump, st) => { const B = [c.map((v) => v - Math.max(...r) * 1.3), [c[0] + r[0] * 1.35, c[1] + r[1] * 1.35, c[2] + r[2] * 1.3]]; return surface((x, y, z) => { const a = (x - c[0]) / r[0], b = (y - c[1]) / r[1], q = (z - c[2]) / r[2], l = len(a, b, q); return (l - 1 - lump * fbm(a * 1.6 + seed, b * 1.6, q * 1.6, 3) - 0.018 * noise(a * 9, b * 9, q * 9 + seed)) * Math.min(...r); }, ...B, st); };
+out['t-nucleus'] = nucleus(at(276, 346, -44), [104, 112, 92], 4, 0.16, 2.2);
+const mito = (() => { const s = surface((x, y, z) => capsule(x, y, z, [-15, 0, 0], [15, 2, 0], 9.4) - 1.1 * Math.sin(x * 0.72) - 0.7 * noise(x * 0.2, y * 0.2, z * 0.2), [-28, -13, -13], [28, 15, 13], 1.3); return (x, y, z, rot, u) => place(s, at(x, y, z), rot, u); })();
+for (const [x, y, r, u] of [[214, 236, 40, 0.9], [396, 222, -20, 0.85], [190, 470, -48, 0.9], [300, 494, 6, 0.95], [422, 470, 62, 0.85], [154, 330, 88, 0.8], [324, 214, 8, 0.8]]) add('t-mito', mito(x, y, -28, [0, 20, r], u));
+// lytic granules: spread out (a) or gathered at the contact (b)
+const gran = (L, name) => add(name, balls(L.map(([x, y, z, r]) => [...at(x, y, z), r]), 3));
+{ const r = seeded(6), A = [], B = []; for (let i = 0; i < 400 && A.length < 24; i++) { const a = r() * 6.28, q = 126 + 36 * r(), x = 326 + q * Math.cos(a), y = 350 + q * Math.sin(a), z = -10 - 40 * r(); if (x > 470 || Math.hypot((x - 276) / 118, (y - 346) / 124) < 1) continue; if (A.every((p) => Math.hypot(p[0] - x, p[1] - y) > 17)) A.push([x, y, z, 6.5 + 2.5 * r()]); }
+  for (let i = 0; i < 900 && B.length < 26; i++) { const y = 352 + (r() - 0.5) * 190, x = 494 - 78 * r() ** 1.5 - 0.0014 * (y - 352) ** 2, z = -6 - 34 * r(); if (B.every((p) => Math.hypot(p[0] - x, p[1] - y) > 15)) B.push([x, y, z, 6.5 + 2.5 * r()]); } gran(A, 'a-granule'); gran(B, 'b-granule'); }
+// centrosome and microtubules: behind the nucleus or up at the contact
+const tubes = (name, c, ends) => { for (const e of ends) add(name, tube(along([at(...c), at((c[0] * 2 + e[0]) / 3, (c[1] * 2 + e[1]) / 3 + 5, (c[2] * 2 + e[2]) / 3), at((c[0] + e[0] * 2) / 3 + 4, (c[1] + e[1] * 2) / 3, (c[2] + e[2] * 2) / 3), at(...e)], 9).map((s) => [...s.p, 1.7]), 8, 2)); add(name, tube([[...at(c[0] - 5, c[1] - 3, c[2]), 4], [...at(c[0] + 5, c[1] + 3, c[2]), 4]], 14, 3), tube([[...at(c[0] + 5, c[1] - 8, c[2] + 4), 3.6], [...at(c[0] - 3, c[1] - 14, c[2] + 6), 3.6]], 14, 3)); };
+tubes('a-mt', [388, 262, -26], [[440, 226, -30], [462, 300, -26], [440, 420, -30], [330, 196, -50], [420, 340, -20], [250, 196, -60]]);
+tubes('b-mt', [424, 352, -16], [[494, 290, -20], [500, 340, -18], [498, 392, -20], [470, 452, -26], [440, 240, -30], [396, 200, -40], [380, 500, -40]]);
+
+// ── inside the cancer cell ──
+out['a-c-nucleus'] = nucleus(at(872, 350, -64), [150, 138, 104], 9, 0.34, 3);
+add('a-c-nucleoli', balls([[...at(836, 318, 28), 21], [...at(918, 380, 22), 16]], 3));
+{ const r = seeded(18), L = []; for (let i = 0; i < 260 && L.length < 15; i++) { const a = r() * 6.28, q = 0.7 + 0.27 * r(), x = 838 + 270 * q * Math.cos(a), y = 340 + 270 * q * Math.sin(a); if (Math.hypot((x - 872) / 186, (y - 350) / 176) < 1 || x < 566) continue; if (L.every((p) => Math.hypot(p[0] - x, p[1] - y) > 62)) L.push([x, y, r() * 180]); } for (const [x, y, a] of L) { add('a-c-mito', mito(x, y, -34, [0, 24, a], 1.12)); add('b-c-mito', mito(x + 4, y + 3, -34, [0, 24, a], 0.94)); }
+  const V = []; for (let i = 0; i < 500 && V.length < 26; i++) { const a = r() * 6.28, q = 0.62 + 0.36 * r(), x = 838 + 272 * q * Math.cos(a), y = 340 + 272 * q * Math.sin(a); if (Math.hypot((x - 872) / 172, (y - 350) / 160) < 1 || x < 556 || L.some((p) => Math.hypot(p[0] - x, p[1] - y) < 32) || V.some((p) => Math.hypot(p[0] - x, p[1] - y) < 22)) continue; V.push([x, y, -24 - 10 * r(), 4 + 6 * r()]); } gran(V, 'c-bubble'); }
+{ // rough ER around the nucleus
+  const c = at(872, 350, -64); add('c-er', ...[172, 188, 204].map((q) => surface((x, y, z) => { const a = Math.atan2(y - c[1], x - c[0]), r = len(x - c[0], (y - c[1]) * 1.06) - q - 5 * Math.sin(a * 7 + q) - 4 * noise(x * 0.02, y * 0.02, q); return smax(smax(Math.abs(r) - 3, Math.abs(z + 34) - 26, 3), (Math.abs(((a + 6.283 + 0.4) % 6.283) - 3.1416) - 0.95) * 60, 4); }, [c[0] - 230, c[1] - 230, -64], [c[0] + 230, c[1] + 230, -4], 2.6))); }
+// the dying one: nucleus shrunk and broken into dense pieces, holes in the membrane at the contact
+{ const r = seeded(27); for (const [x, y, z, q] of [[846, 330, -40, 62], [930, 300, -40, 38], [922, 392, -36, 46], [820, 424, -34, 32], [872, 262, -40, 26], [988, 350, -40, 24], [776, 372, -34, 22], [882, 462, -36, 20], [760, 300, -34, 15], [960, 440, -34, 17]]) out['b-c-nucleus'] = merge(out['b-c-nucleus'] ?? [], nucleus(at(x, y, z), [q, q * (0.86 + 0.2 * r()), q * 0.9], x, 0.12, 2)); }
+{ const r = seeded(5), G = [], P = []; for (let i = 0; i < 64; i++) { const y = 262 + 184 * ((i + r()) / 64), t = r(); G.push([506 + 58 * t, y + (r() - 0.5) * 10, 4 + 10 * r(), 1.6 + 1.5 * r()]); } gran(G, 'b-grains'); for (let i = 0; i < 40; i++) { const a = r() * 6.28, q = 40 * Math.sqrt(r()); P.push([590 + q * Math.cos(a) * 1.3, 350 + 2 * q * Math.sin(a), -4 + 8 * r(), 1.8 + 1.4 * r()]); } gran(P, 'b-grains');
+  for (const y of [282, 316, 350, 386, 418]) add('b-pores', place(tube(Array.from({ length: 13 }, (_, i) => [0, 7 * Math.cos((i / 12) * 6.283), 7 * Math.sin((i / 12) * 6.283), 2.1]), 8, 3), at(529 + 3 * Math.sin(y), y, 5), [0, 30, 0])); }
+log('inside');
+
+// ── neighbours: whole cancer cells of the nest and other T cells ──
+const lump = (R, seed, st, n = 60) => { const r = seeded(seed * 31 + 7), L = directions(n).map((d) => ({ d: d.map((v) => v + 0.2 * (r() - 0.5)), s: R * (0.06 + 0.13 * r() ** 2) })); return surface((x, y, z) => { let d = len(x, y * 1.05, z) - R * (0.9 + 0.17 * fbm((x / R) * 1.4 + seed, (y / R) * 1.4, (z / R) * 1.4, 3)); for (const b of L) { const k = len(x - b.d[0] * R * 0.94, y - b.d[1] * R * 0.94, z - b.d[2] * R * 0.94) - b.s; if (k < 14) d = smin(d, k, 7); } return d; }, [-R * 1.4, -R * 1.4, -R * 1.4], [R * 1.4, R * 1.4, R * 1.4], st); };
+{ const A = lump(130, 3, 4), B = lump(130, 6, 4); for (const [x, y, z, q, rot, u] of [[1150, 64, -260, A, 20, 1.15], [1190, 330, -300, B, 70, 1.05], [1120, 600, -240, A, 200, 1.2], [830, 690, -330, B, 140, 1.0], [880, -10, -330, B, 300, 1.05], [640, 40, -380, A, 90, 0.72], [660, 650, -380, A, 260, 0.7]]) add('nest', place(q, at(x, y, z), [rot, rot * 0.7, rot], u)); }
+{ const D = directions(700), N = near(D, 10), L = D.map((_, i) => 5 + 6 * Math.abs(noise(i * 1.7, 1.1, 2.2))), R = 74; out['t-free'] = surface((x, y, z) => { const r = len(x, y, z) || 1, d = r - R - 7 * fbm(x * 0.03, y * 0.03, z * 0.03, 3); if (d < -6 || d > 14) return d; const i = N(x / r, y / r, z / r); if (i < 0) return d; const s = D[i][0] * x + D[i][1] * y + D[i][2] * z, o = Math.sqrt(Math.max(0, r * r - s * s)); return smin(d, Math.max(o - 1.5, d - L[i]), 2.6); }, [-94, -94, -94], [94, 94, 94], 1.7); }
+log('neighbours'); await write('immune-cells', out);

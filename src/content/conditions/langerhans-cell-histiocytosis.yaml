@@ -1,0 +1,251 @@
+kind: cancer
+nameZh: 蘭格罕細胞組織球增生症
+nameEn: Langerhans cell histiocytosis
+aliases: [LCH, 蘭格漢氏細胞組織球增生症, 嗜伊紅性肉芽腫]
+group: blood-lymph
+depth: short
+codes:
+  icd10: [C96.0, C96.5, C96.6]
+  orpha: [389]
+spot: m-full-bones
+picture: skull
+oneLiner: 免疫細胞異常堆積，常侵犯骨頭，幼兒和吸菸成人較多
+summary: 這是一種少見的疾病，帶有基因突變的免疫細胞堆在骨頭、皮膚或其他器官，造成破壞。它算不算真正的癌症還有爭議，目前歸類為骨髓系的腫瘤。輕的可能自己消失，重的會侵犯肝臟、脾臟和骨髓，危及生命。兒童多在兩三歲發病，成人則常是吸菸者的肺部病變。約一半病人帶有 BRAF 突變，口服標靶藥效果快，但停藥後常復發。
+mechanism:
+  text: 出問題的細胞來自骨髓，長得像皮膚裡的蘭格罕細胞，但不是同一種。它們多半帶有 BRAF 等基因突變，讓細胞內的 MAPK 生長訊號一直開著，於是一直堆積，還引來其他免疫細胞，形成會破壞組織的腫塊。這些突變是後天發生的，多半不會遺傳。
+  src: [pdq-hp, ghr]
+types:
+  - name: 單一系統型
+    nameEn: Single-system LCH
+    text: 只侵犯一種器官或系統，最常見的是骨頭，也可能只有皮膚。預後通常很好，有些不必吃藥。
+    src: [pdq-patient, pdq-hp]
+  - name: 多系統型，沒有侵犯危險器官
+    nameEn: Multisystem LCH, risk-organ negative
+    text: 兩種以上的系統受影響，例如骨頭、皮膚加腦下垂體，但肝、脾和骨髓沒事。死亡風險低，復發較多。
+    src: [pdq-hp, pdq-patient]
+  - name: 多系統型，侵犯危險器官
+    nameEn: Multisystem LCH, risk-organ positive
+    text: 侵犯肝臟、脾臟或骨髓，多半是兩歲以下的幼兒，是死亡風險最高的一群。
+    src: [pdq-hp, pdq-patient]
+  - name: 成人肺部型
+    nameEn: Adult pulmonary LCH
+    text: 九成以上發生在吸菸的年輕成人，可能造成氣胸和呼吸困難。
+    src: [pdq-hp, pdq-patient]
+causes:
+  - text: 起因不清楚。提過的風險因子包括新生兒時期感染、家族癌症史和父母接觸溶劑，但都沒有一致的證據。成人肺部型和吸菸關係最明確。
+    src: [pdq-hp]
+signs:
+  - text: 症狀看侵犯哪裡。骨頭會疼痛或腫起一塊，常在頭骨；嬰兒皮膚可能像久不好的乳痂或紅疹。也可能耳朵反覆流膿、牙齒鬆動。
+    src: [pdq-patient, pdq-hp]
+  - text: 侵犯腦下垂體時會一直口渴、尿很多，稱為尿崩症，可能是永久的。
+    src: [pdq-patient, ghr]
+detection:
+  - text: 切片後在顯微鏡下看細胞，並驗出 CD1a 或 CD207 標記才能確診。接著用 X 光、電腦斷層或正子掃描看全身侵犯範圍，抽血看肝功能和血球，並常檢查有沒有 BRAF 突變。
+    src: [pdq-hp, pdq-patient]
+numbers:
+  - label: 台大醫院兒童病人的 5 年整體存活率
+    value: 98.1%
+    asOf: '2018'
+    src: tw-lch
+    basis: study
+    note: 單一醫院 53 人，1994–2015 年治療，追蹤到 2018 年，絕對存活率
+  - label: 15 歲以下兒童每年新病例
+    value: 每 100 萬人 2 至 10 人
+    asOf: '2025'
+    src: pdq-hp
+    basis: official
+    note: 美國 NCI 整理的國際估計，不是台灣數字
+care:
+  - when: 只有一處骨頭或皮膚
+    text: 骨頭常在切片時順便刮除，必要時局部打類固醇，之後觀察。兒童只有皮膚病變又沒有症狀的話，先觀察就好，但要追蹤，因為嬰兒可能發展成多系統型。
+    src: [pdq-hp]
+  - when: 多處骨頭或多系統
+    text: 兒童的標準是 vinblastine 加類固醇的化療。LCH-III 試驗收了 400 多人，侵犯危險器官的人 5 年存活率是 84%，高於更早兩項試驗的 62% 和 69%（不是同時比較）；沒有侵犯危險器官的人，療程較長的一組 5 年內復發較少（37% 對 54%）。
+    src: [pdq-hp, lch3]
+  - when: 復發或化療無效
+    text: 可用 cladribine、cytarabine 等較強的化療，或改用 BRAF、MEK 標靶藥。強化療會讓血球降到很低，容易嚴重感染。
+    src: [pdq-hp]
+  - when: 成人
+    text: 肺部型第一步是戒菸，有些人戒菸後就改善。其他成人缺少大型試驗。vinblastine 對成人的神經傷害較大，所以越來越常一開始就用 BRAF 或 MEK 抑制劑。
+    src: [pdq-hp]
+treatments:
+  - kind: chemo
+    title: 化學治療
+    text: Vinblastine 加 prednisone 是兒童第一線。cytarabine 和 cladribine 多用在復發或成人。副作用包括神經病變、白血球低下和感染。
+    src: [pdq-hp]
+  - kind: targeted
+    title: BRAF 與 MEK 抑制劑
+    text: 關掉過度活躍的 MAPK 訊號。54 名用 vemurafenib 的病人，8 週後病灶全部消失或縮小，但沒有對照組；30 人停藥後有 24 人復發，常見副作用是皮疹和怕光。美國 2022 年核准 cobimetinib 用於成人的組織球腫瘤，包括這個病。台灣有這些藥，但許可證上沒有這個病。
+    src: [pdq-hp, asco-cobi, tfda]
+taiwan:
+  - text: 台灣兒童癌症研究群（TPOG）從 1994 年起有自己的化療方案，台大醫院 53 名兒童就是照這套方案治療。vemurafenib、dabrafenib 和 trametinib 的健保條文只列黑色素瘤和肺癌，用在這個病屬於核准以外的用途。
+    src: [tw-lch, nhi-dab, nhi-vem, tfda]
+research:
+  - title: MEK 抑制劑 luvometinib
+    stage: new
+    text: 不管是哪種突變都可能有效。成人試驗中，29 名可評估的組織球腫瘤病人有 82.8% 病灶明顯縮小，43.3% 出現嚴重不良事件；兒童試驗中，42 名復發或難治的病人有 90.5% 病灶明顯縮小，8.7% 有嚴重副作用。兩項都沒有對照組。中國 2025 年核准用於成人，2026 年擴大到兩歲以上復發或難治的兒童。台灣沒有許可證。
+    src: [luvo-adult, luvo-child, fosun, flcube, tfda]
+  - title: 標靶藥能不能停、能不能護腦
+    stage: phase2
+    text: 26 國 288 名化療無效兒童的觀察研究顯示，用標靶藥的 5 年存活率達 98%，但 113 人停藥後有 69 人復發。有些孩子後來腦部逐漸退化，標靶藥似乎擋不住：143 名原本沒有這個問題的孩子裡，60 人用藥後仍然出現。另一項研究裡 53 名已經退化的病人，55% 用藥後症狀改善。該用多久、怎麼停，還沒有答案。
+    src: [mapk288, ndlch]
+  - title: 第一線該用哪種化療
+    stage: phase3
+    text: 美國的試驗預計把 124 人隨機分組，比較單用 cytarabine 和標準的 vinblastine 加類固醇，預計 2027 年有主要結果。跨國的 LCH-IV 計畫已收滿 1,400 名兒童和青少年，想找出更好的療程和復發後的做法，預計 2031 年完成。
+    src: [ct-cyta, ct-lch4]
+genes:
+  - symbol: BRAF
+    text: 約一半病人有 V600E 突變，侵犯危險器官或腦部退化的人比例更高，有這個突變才適合用 BRAF 抑制劑。
+    src: [pdq-hp]
+  - symbol: MAP2K1
+    text: 做出 MEK1。沒有 BRAF 突變的人裡，約三分之一到一半有這個突變，MEK 抑制劑仍可能有效。
+    src: [pdq-hp, nature-cobi]
+trials:
+  cond: AREA[Condition]"Langerhans Cell Histiocytosis"
+companies: [roche, novartis]
+related: [acute-myeloid-leukemia, melanoma, pituitary-tumor]
+glossary: [chemotherapy, targeted-therapy, kinase-inhibitor, mutation, control-group, clinical-trial, nhi-taiwan]
+sources:
+  - key: pdq-hp
+    title: Langerhans Cell Histiocytosis Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/langerhans/hp/langerhans-treatment-pdq
+    type: government
+    published: '2025-01-06'
+    accessed: '2026-12-25'
+  - key: pdq-patient
+    title: Langerhans Cell Histiocytosis Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/langerhans/patient/langerhans-treatment-pdq
+    type: government
+    published: '2024-06-06'
+    accessed: '2026-12-25'
+  - key: ghr
+    title: Langerhans cell histiocytosis
+    publisher: MedlinePlus Genetics（美國國家醫學圖書館）
+    url: https://medlineplus.gov/genetics/condition/langerhans-cell-histiocytosis/
+    type: government
+    accessed: '2026-12-25'
+  - key: tw-lch
+    title: "Clinical outcomes of childhood Langerhans cell histiocytosis in Taiwan: A single-center, 20-year experience"
+    publisher: Journal of the Formosan Medical Association
+    url: https://pubmed.ncbi.nlm.nih.gov/32741735/
+    type: paper
+    published: 2021-01
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: lch3
+    title: Therapy prolongation improves outcome in multisystem Langerhans cell histiocytosis
+    publisher: Blood
+    url: https://pubmed.ncbi.nlm.nih.gov/23589673/
+    type: paper
+    published: '2013-06-20'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: asco-cobi
+    title: FDA Approves Oral MEK Inhibitor Cobimetinib for Histiocytic Neoplasms
+    publisher: The ASCO Post
+    url: https://ascopost.com/articles/2022/12-december/fda-approves-oral-mek-inhibitor-cobimetinib-for-histiocytic-neoplasms/
+    type: news
+    published: 2022-12
+    accessed: '2026-12-25'
+  - key: nature-cobi
+    title: Efficacy of MEK inhibition in patients with histiocytic neoplasms
+    publisher: Nature
+    url: https://pubmed.ncbi.nlm.nih.gov/30867592/
+    type: paper
+    published: 2019-03
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: luvo-adult
+    title: "Luvometinib in patients with Langerhans cell histiocytosis, Erdheim-Chester disease, and other histiocytic neoplasms: a single-arm, multicentre, phase 2 study"
+    publisher: EClinicalMedicine
+    url: https://pubmed.ncbi.nlm.nih.gov/41035796/
+    type: paper
+    published: 2025-10
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: luvo-child
+    title: "Luvometinib in recurrent/refractory pediatric Langerhans cell histiocytosis: a single-arm, multi-center, phase 2 trial"
+    publisher: Blood Cancer Journal
+    url: https://pubmed.ncbi.nlm.nih.gov/43187562/
+    type: paper
+    published: '2026-07-29'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: fosun
+    title: Fosun Pharma's Self-Developed Innovative Drug Luvometinib Tablet Approved in China
+    publisher: 復星醫藥
+    url: https://www.fosunpharma.com/en/content/details37_16647.html
+    type: press-release
+    published: '2025-05-29'
+    accessed: '2026-12-25'
+  - key: flcube
+    title: Fosun Pharma Secures NMPA Approval for Fumaining in Pediatric Langerhans Cell Histiocytosis – Expands MEK Inhibitor Franchise
+    publisher: "Insight, China's Pharmaceutical Industry"
+    url: https://flcube.com/?p=68285
+    type: news
+    published: '2026-06-16'
+    accessed: '2026-12-25'
+  - key: mapk288
+    title: "Long-term MAPK inhibition of childhood refractory-Langerhans cell histiocytosis: an observational study of 288 patients"
+    publisher: Blood Advances
+    url: https://pubmed.ncbi.nlm.nih.gov/41678955/
+    type: paper
+    published: '2026-05-26'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: ndlch
+    title: "Efficacy of MAPK inhibitors in children with neurodegenerative Langerhans cell histiocytosis: Results from the European Consortium for Histiocytosis"
+    publisher: HemaSphere
+    url: https://pubmed.ncbi.nlm.nih.gov/42261376/
+    type: paper
+    published: 2026-06
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: ct-cyta
+    title: "NCT02670707：Vinblastine/Prednisone Versus Single Therapy With Cytarabine for Langerhans Cell Histiocytosis (LCH)"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT02670707
+    type: registry
+    accessed: '2026-12-25'
+  - key: ct-lch4
+    title: "NCT02205762：LCH-IV, International Collaborative Treatment Protocol for Children and Adolescents With Langerhans Cell Histiocytosis"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT02205762
+    type: registry
+    accessed: '2026-12-25'
+  - key: nhi-dab
+    title: 藥品給付規定 9.91 Dabrafenib、Trametinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.91
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-vem
+    title: 藥品給付規定 9.52 Vemurafenib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.52
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-9
+  checkedBy: cancer-checker-9
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源。補上標靶藥未能防止腦部退化的結果、中國兒童核准的病人條件與兩項試驗的預計完成年，並改順句子。

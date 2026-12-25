@@ -1,0 +1,438 @@
+kind: cancer
+nameZh: 小細胞肺癌
+nameEn: Small cell lung cancer
+aliases: ["SCLC", "肺小細胞癌"]
+group: chest
+depth: full
+codes: { icd10: ["C34"], orpha: [70573] }
+spot: m-torso-lungs
+picture: lungs-airways
+oneLiner: "長得快、很早就擴散的肺癌，和吸菸的關係非常密切"
+summary: "小細胞肺癌只占肺癌的一小部分（台灣約 6%），但長得快，多數人診斷時已經擴散。它一開始對化療和放射治療反應很好，難的是很容易復發。還沒擴散出胸腔時，標準做法是化療加放射治療，之後用免疫藥鞏固；擴散後以化療加免疫藥為主。這種癌症幾十年來進展很慢，最近變化卻很大：2026 年的三期試驗顯示，把 T 細胞拉到癌細胞旁邊的 tarlatamab，提早到第一線維持治療使用，能明顯延長存活，不過美國和台灣都還沒有核准這項用途。"
+mechanism:
+  text: "幾乎所有小細胞肺癌都同時失去兩個煞車基因：TP53 和 RB1。少了這兩道管制，細胞分裂得非常快，也很早就跑到別的器官。這種細胞帶有神經內分泌細胞的特徵，有些會分泌荷爾蒙，造成和腫瘤位置無關的症狀。它的表面常有 DLL3 這種蛋白質，正常組織很少，成了新藥的目標。"
+  src: [george-2015, nrdp-2021, pdq, dll3]
+types:
+  - name: 局限期
+    nameEn: Limited stage
+    text: "腫瘤只在一側胸腔和附近的淋巴結，能放進同一個放射治療範圍，大約對應第一到第三期。約三成病人屬於這一期，化療加放射治療有機會治好。"
+    src: [pdq, nrdp-2021]
+  - name: 擴散期
+    nameEn: Extensive stage
+    text: "已經超出局限期的範圍，多半轉移到腦、肝、骨頭等處。台灣 2023 年有 74.6% 的病人診斷時就是第四期。"
+    src: [pdq, hpa-report, medline-genetics]
+  - name: 混合型小細胞癌
+    nameEn: Combined small cell carcinoma
+    text: "同一個腫瘤裡還混有非小細胞肺癌的成分。病理科要仔細判斷，因為兩類肺癌的治療方式差很多。"
+    src: [pdq]
+  - name: 四種分子分型
+    nameEn: SCLC-A, N, P, I
+    text: "研究者依 ASCL1、NEUROD1、POU2F3 三個基因的活躍程度，加上「發炎型」，把它分成四種。這套分類還在研究階段，沒有用來決定平常的治療。"
+    src: [gay-2021]
+causes:
+  - text: "和吸菸的關係非常密切。吸菸量越大、時間越長、越早開始，得肺癌的風險越高。確診以後戒菸仍然重要：局限期病人邊治療邊吸菸，存活可能比較差。"
+    src: [nrdp-2021, pdq]
+  - text: "其他會增加肺癌風險的因素有二手菸、氡氣（一種天然放射性氣體）、空氣汙染、胸部放射治療，以及工作上接觸石綿、砷、鉻、鈹、鎳。"
+    src: [pdq]
+  - text: "年齡越大風險越高，家族裡有人得過肺癌也是風險。台灣 2023 年的病人有 85% 是男性，約 85% 在 55 歲到 84 歲之間。"
+    src: [pdq, hpa-report]
+signs:
+  - text: "最常見的是越來越嚴重的咳嗽和喘，也可能胸痛、聲音沙啞、疲倦、沒有食慾、體重減輕或咳血。這些症狀很多疾病都會有。"
+    src: [pdq]
+  - text: "腫瘤壓到上腔靜脈時，臉部會腫、頭頸部靜脈會鼓起來。轉移到腦可能有神經功能異常或個性改變，轉移到骨頭會痛。"
+    src: [pdq]
+  - text: "少數人的症狀來自腫瘤分泌的荷爾蒙或引發的免疫反應，例如抗利尿激素過多、庫欣氏症候群（皮質醇過多），以及造成肌肉無力的藍伯-伊頓症候群。"
+    src: [pdq]
+detection:
+  - text: "台灣公費的低劑量電腦斷層肺癌篩檢，也包含吸菸的高風險族群：50 到 74 歲、吸菸史達 20 包-年以上（每天包數乘以年數）、還在吸菸或戒菸未滿 15 年的人，每 2 年 1 次。"
+    src: [mohw-2026-ldct, mohw-2025]
+  - text: "確診要取出組織，由有經驗的病理科醫師判讀。小細胞肺癌在顯微鏡下可能和非小細胞肺癌混淆，而前者一般不以手術為主要治療，分清楚才不會用錯方法。"
+    src: [pdq]
+  - text: "接著用胸部與上腹部電腦斷層、骨骼掃描、腦部磁振造影等檢查，判斷是局限期還是擴散期。腦部特別重要，因為這種癌症很常轉移到腦。"
+    src: [pdq]
+numbers:
+  - label: 台灣一年新診斷
+    value: "1,267 人"
+    asOf: "2023"
+    src: hpa-report
+    basis: official
+    note: "占全部肺癌 19,986 人的 6.3%，男性 1,090 人、女性 177 人。本頁的趨勢圖包含所有肺癌。"
+  - label: 診斷時已是第四期
+    value: "74.6%"
+    asOf: "2023"
+    src: hpa-report
+    basis: official
+    note: "台灣，納入期別統計的 1,113 人；第一期只有 3.1%。"
+  - label: 美國五年相對存活率
+    value: "9%"
+    asOf: "2018"
+    src: acs
+    basis: official
+    note: "2012～2018 年診斷；局限在肺部 34%、擴散到鄰近組織或淋巴結 20%、遠端轉移 4%。當時免疫藥和 tarlatamab 還不普遍。"
+care:
+  - when: 局限期
+    text: "標準做法是含鉑化療（用白金化合物的化療）和胸部放射治療同時進行。做完後病情沒有惡化的人，再用免疫藥 durvalumab 鞏固成果，台灣已核准。只有極少數腫瘤很小、還沒擴散到淋巴結的人，會考慮先開刀，再加化療。"
+    src: [pdq, tfda]
+  - when: 擴散期，第一線
+    text: "用 etoposide 加 carboplatin 或 cisplatin 化療，同時加上 PD-L1 免疫藥 atezolizumab 或 durvalumab。化療結束後，免疫藥繼續用來維持。對化療反應好的人，有時再加胸部放射治療。"
+    src: [pdq, tfda]
+  - when: 擴散期，維持治療
+    text: "用過 atezolizumab 和化療、沒有惡化的人，可以在 atezolizumab 之外加上 lurbinectedin 維持，美國在 2025 年 10 月核准，台灣也已核准。tarlatamab 加 durvalumab 的維持治療在三期試驗延長了存活，但美國和台灣都還沒核准這項用途。"
+    src: [fda-lurb, tfda, dellphi305, imdelltra-label]
+  - when: 復發或惡化
+    text: "可以用 tarlatamab，三期試驗證明它比化療更能延長存活。其他選擇有化療藥 topotecan 或 lurbinectedin。如果第一線化療結束 90 天以後才復發，再用一次原來的化療，約有一半的人仍有反應。"
+    src: [pdq, dellphi304, tfda]
+  - when: 腦部的預防
+    text: "過去常在治療結束後做預防性全腦放射治療。2026 年公布的 MAVERICK 試驗支持另一種做法：不照射，改用磁振造影定期追蹤，認知功能保留得比較好。"
+    src: [pdq, maverick]
+treatments:
+  - kind: chemo
+    title: 含鉑化療
+    text: "etoposide 加 cisplatin 或 carboplatin，用了幾十年仍是基礎。這種癌細胞分裂快，對化療很敏感，擴散期有 50～80% 的人腫瘤明顯縮小，但多半會再復發。cisplatin 要搭配大量輸液，心血管不好的人較難承受；carboplatin 對血液以外的器官影響較小，是常用的替代。"
+    src: [pdq]
+  - kind: radiation
+    title: 胸部放射治療
+    text: "局限期和化療一起做，統合分析顯示 3 年存活率比單用化療多約 5 個百分點。越早加入、越快做完，效果可能越好，但有的試驗發現食道發炎也比較多。擴散期病人則常用來控制腦部、骨頭轉移的症狀。"
+    src: [pdq]
+  - kind: immuno
+    title: PD-L1 免疫藥
+    text: "讓免疫細胞重新認出癌細胞。局限期的 ADRIATIC 試驗（530 人）在化放療後比較 durvalumab 和安慰劑，存活中位數（一半的人活過這個時間）是 55.9 個月對 33.4 個月，肺部發炎較多（38% 對 30%）。擴散期的好處小得多：IMpower133 試驗（403 人）加上 atezolizumab，存活中位數 12.3 個月，只用化療是 10.3 個月，嚴重副作用兩組相近。"
+    src: [pdq]
+  - kind: immuno
+    title: 雙特異性抗體 tarlatamab
+    text: "一邊抓癌細胞上的 DLL3，一邊抓 T 細胞。DeLLphi-304 試驗收 509 位化療後惡化的病人，存活中位數 13.6 個月，化療組 8.3 個月；追蹤更久後，兩年存活率約 30% 對 15%。嚴重副作用 54% 對 80%。約一半的人會發生細胞激素釋放症候群，也就是免疫反應一下子過強，多半較輕，集中在最初幾次用藥，但也可能危及生命。台灣 2025 年 2 月核准，用在化療後惡化的擴散期病人。"
+    drugs: [tarlatamab]
+    src: [dellphi304, dellphi304-ext, pdq, imdelltra-label, tfda]
+  - kind: chemo
+    title: lurbinectedin
+    text: "干擾癌細胞讀取基因的化療藥。IMforte 試驗（483 人）在第一線化療後，比較 atezolizumab 有沒有加上它：從維持治療開始算，存活中位數 13.2 個月對 10.6 個月，嚴重副作用 38% 對 22%，以貧血和白血球、血小板減少為主。台灣也參加了這項試驗。"
+    src: [imforte, fda-lurb, tfda]
+  - kind: radiation
+    title: 腦部放射治療
+    text: "已經轉移到腦時用來控制病情。沒有轉移時做的預防性照射，能減少腦轉移，但可能影響記憶和思考。現在也可以不照射，改用磁振造影定期追蹤。"
+    src: [pdq, maverick]
+  - kind: surgery
+    title: 手術
+    text: "很少用。多數人診斷時已經擴散；局限期的隨機試驗（328 人）顯示，在化放療之外再開刀，沒有延長存活。只有非常早期、腫瘤很小的人可能適合，開完還是要加化療。"
+    src: [pdq]
+taiwan:
+  - text: "健保給付擴散期第一線的免疫藥：atezolizumab 或 durvalumab 和化療併用，限先前沒有做過化療、沒有腦部或脊髓轉移的成人，用藥前要先通過審查。"
+    src: [nhi-io]
+  - text: "tarlatamab、lurbinectedin 和局限期用的 durvalumab，台灣都已核准，但健保署 2026-11-23 版的抗癌藥給付規定還沒有列出這些用途。最新狀況以健保署公告為準。"
+    src: [tfda, nhi-list, nhi-io]
+research:
+  - title: tarlatamab 提前到第一線
+    stage: phase3
+    text: "DeLLphi-305 試驗收 563 位擴散期病人，都已完成第一線化療加免疫藥、沒有惡化。加上 tarlatamab 的人存活中位數 21.1 個月，只用 durvalumab 的是 12.7 個月；嚴重副作用 46.8% 對 40.6%，近半數用 tarlatamab 的人發生細胞激素釋放症候群。結果 2026 年 10 月發表，台灣也有參加。美國仿單和台灣許可證都還沒有這項用途。局限期病人的三期試驗收了 404 人，還在進行。"
+    src: [dellphi305, nct-305, imdelltra-label, tfda, nct-306]
+  - title: 瞄準 B7-H3 的 ADC
+    stage: phase3
+    text: "這類 ADC 用抗體辨認一種叫 B7-H3 的免疫檢查點蛋白質，把化療藥送進癌細胞。中國有兩項三期試驗在 2026 年成功，都和 topotecan 比：TAISHAN-302（451 人）存活中位數 13.3 個月對 9.4 個月，ARTEMIS-008（461 人）18.5 個月對 10.3 個月，嚴重副作用都比 topotecan 少。要留意間質性肺病（肺部組織發炎），ARTEMIS-008 有 12% 的人發生。台灣都未核准。"
+    src: [taishan302, artemis008, tfda]
+  - title: 同類藥在美國撤回申請
+    stage: phase3
+    text: "另一個 B7-H3 的 ADC，ifinatamab deruxtecan，只靠二期試驗向美國申請加速核准。該試驗沒有對照組，用較高劑量的 137 人有 48% 腫瘤明顯縮小，4.4% 死於和治療有關的副作用。FDA 認為資料不足以支持加速核准，公司在 2026 年 9 月撤回申請，等三期試驗 IDeate-Lung02 的結果。台灣有參加這項三期試驗。"
+    src: [idxd-withdraw, ideate01, nct-ideate02]
+  - title: 用磁振造影代替預防性腦部照射
+    stage: phase3
+    text: "MAVERICK 試驗收 304 位沒有腦轉移的病人，一組只用磁振造影追蹤，一組再加預防性全腦照射。追蹤中位數 22 個月，只追蹤的人認知功能衰退或死亡的風險低 40%，嚴重副作用 0.8% 對 7.9%。目前看不出存活有差別，但最後的存活分析還沒完成。"
+    src: [maverick]
+  - title: 沒有成功的試驗
+    stage: phase3
+    text: "lurbinectedin 用在復發病人的三期試驗 LAGOON（724 人）沒有過關：單獨用的存活中位數 8.7 個月，topotecan 或 irinotecan 是 10.7 個月。局限期的 LU005 試驗讓 atezolizumab 和化放療同時開始，存活也沒有變好（中位數 31.1 個月，只做化放療的是 36.1 個月）。成功的 ADRIATIC 試驗不同，是化放療做完才開始用免疫藥。"
+    src: [lagoon, lu005, pdq]
+  - title: 依分子分型選藥
+    stage: lab
+    text: "現在所有小細胞肺癌都用同一套治療。分析腫瘤基因表現後，研究者發現四種分型的弱點不同，例如發炎型從免疫藥得到的好處最多，其他型在實驗室裡對 PARP、Aurora 激酶或 BCL-2 抑制劑敏感。困難是腫瘤會在治療中變換分型。這些目前是實驗室和回溯分析的線索，還不是用藥依據。"
+    src: [gay-2021, lancet-2026]
+genes:
+  - symbol: TP53
+    text: "DNA 受損時負責踩煞車的基因，幾乎所有小細胞肺癌都失去它的功能。"
+    src: [george-2015]
+  - symbol: RB1
+    text: "管制細胞何時分裂的基因，幾乎都和 TP53 一起失去功能，是這種癌症的特徵。"
+    src: [george-2015]
+  - symbol: DLL3
+    text: "癌細胞表面常有、正常組織很少的蛋白質，tarlatamab 就是抓它。"
+    src: [dll3]
+  - symbol: CD276
+    text: "製造 B7-H3 蛋白質，是好幾個 ADC 新藥的目標。"
+    src: [hgnc-cd276, taishan302, artemis008]
+  - symbol: ASCL1
+    text: "開關其他基因的蛋白質，研究者用它的活躍程度定義其中一種分子分型（SCLC-A）。"
+    src: [gay-2021]
+  - symbol: NOTCH1
+    text: "所屬的 NOTCH 家族基因，約 25% 的腫瘤有失去功能的突變。"
+    src: [george-2015]
+registry: 肺、支氣管及氣管
+trials: { cond: '"Small Cell Lung Cancer" NOT "Non-small Cell Lung Cancer"' }
+companies: [amgen, astrazeneca, roche, daiichi-sankyo, merck-msd, beone]
+related: [non-small-cell-lung-cancer, neuroendocrine-tumor, mesothelioma]
+glossary: [chemotherapy, checkpoint-inhibitor, bispecific-antibody, adc, overall-survival, control-group, accelerated-approval, phase-3]
+plates: [adc-structure]
+sources:
+  - key: pdq
+    title: "Small Cell Lung Cancer Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/lung/hp/small-cell-lung-treatment-pdq"
+    type: government
+    lang: en
+    published: "2026-10-27"
+    accessed: "2026-12-25"
+  - key: nrdp-2021
+    title: "Small-cell lung cancer (Primer)"
+    publisher: "Nature Reviews Disease Primers"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33446664/"
+    type: paper
+    lang: en
+    published: "2021-01-14"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: george-2015
+    title: "Comprehensive genomic profiles of small cell lung cancer"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26168399/"
+    type: paper
+    lang: en
+    published: "2015-07-13"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: gay-2021
+    title: "Patterns of transcription factor programs and immune pathway activation define four major subtypes of SCLC with distinct therapeutic vulnerabilities"
+    publisher: "Cancer Cell"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33482121/"
+    type: paper
+    lang: en
+    published: "2021-01-21"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: lancet-2026
+    title: "The changing therapeutic landscape of small-cell lung cancer"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42702213/"
+    type: paper
+    lang: en
+    published: "2026-09-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: dll3
+    title: "AMG 757, a Half-Life Extended, DLL3-Targeted Bispecific T-Cell Engager, Shows High Potency and Sensitivity in Preclinical Models of Small-Cell Lung Cancer"
+    publisher: "Clinical Cancer Research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33203642/"
+    type: paper
+    lang: en
+    published: "2020-11-17"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: medline-genetics
+    title: "Lung cancer: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/lung-cancer/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: hpa-report
+    title: "112 年癌症登記報告"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733"
+    type: government
+    lang: zh-TW
+    published: "2025-12-30"
+    accessed: "2026-12-25"
+    note: "組織型態見第 57 頁，期別與年齡見表十三之二（第 602 頁）。"
+  - key: mohw-2026-ldct
+    title: "新春不忘排肺篩 掌握先機不「肺」力"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.mohw.gov.tw/cp-7395-85289-1.html"
+    type: government
+    lang: zh-TW
+    published: "2026-01-29"
+    accessed: "2026-12-25"
+  - key: mohw-2025
+    title: "肺癌死亡率連 9 年下降 早期診斷是關鍵"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.mohw.gov.tw/cp-7179-82095-1.html"
+    type: government
+    lang: zh-TW
+    published: "2025-04-08"
+    accessed: "2026-12-25"
+  - key: acs
+    title: "Lung Cancer Survival Rates"
+    publisher: "美國癌症協會（American Cancer Society），資料來自 SEER"
+    url: "https://www.cancer.org/cancer/types/lung-cancer/detection-diagnosis-staging/survival-rates.html"
+    type: association
+    lang: en
+    published: "2025-06-27"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「未核准」的藥，資料集裡沒有許可證。"
+  - key: nhi-io
+    title: "藥品給付規定 9.69 免疫檢查點抑制劑（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/9.69"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: nhi-list
+    title: "藥品給付規定第 9 節抗癌瘤藥物：條文目錄（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/ch/9"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "目錄列出 9.1 到 9.141 的全部藥名；只用來確認有沒有這些藥。"
+  - key: fda-lurb
+    title: "FDA approves lurbinectedin in combination with atezolizumab or atezolizumab and hyaluronidase-tqjs for extensive-stage small cell lung cancer"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-approves-lurbinectedin-combination-atezolizumab-or-atezolizumab-and-hyaluronidase-tqjs-extensive"
+    type: regulator
+    lang: en
+    published: "2025-10-02"
+    accessed: "2026-12-25"
+  - key: imforte
+    title: "Efficacy and safety of first-line maintenance therapy with lurbinectedin plus atezolizumab in extensive-stage small-cell lung cancer (IMforte)"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40473449/"
+    type: paper
+    lang: en
+    published: "2025-06-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: dellphi304
+    title: "Tarlatamab in Small-Cell Lung Cancer after Platinum-Based Chemotherapy (DeLLphi-304)"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40454646/"
+    type: paper
+    lang: en
+    published: "2025-06-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: dellphi304-ext
+    title: "Extended follow-up of tarlatamab in patients with small-cell lung cancer after platinum-based chemotherapy in the randomized phase III DeLLphi-304 study"
+    publisher: "Annals of Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42933636/"
+    type: paper
+    lang: en
+    published: "2026-10-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: dellphi305
+    title: "Tarlatamab-Durvalumab Maintenance for Extensive-Stage Small-Cell Lung Cancer (DeLLphi-305)"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42929702/"
+    type: paper
+    lang: en
+    published: "2026-10-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: imdelltra-label
+    title: "openFDA：Imdelltra 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22TARLATAMAB%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-09-11"
+    accessed: "2026-12-25"
+  - key: nct-305
+    title: "DeLLphi-305（NCT06211036）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06211036"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: nct-306
+    title: "Study Evaluating Tarlatamab After Chemoradiotherapy in Limited-Stage Small-Cell Lung Cancer (DeLLphi-306)（NCT06117774）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06117774"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: taishan302
+    title: "Tambotatug Pelitecan in Small-Cell Lung Cancer after Platinum-Based Therapy (TAISHAN-302)"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42734213/"
+    type: paper
+    lang: en
+    published: "2026-09-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要；試驗地點見 https://clinicaltrials.gov/study/NCT06612151"
+  - key: artemis008
+    title: "Risvutatug rezetecan versus topotecan in patients with relapsed small-cell lung cancer in China (ARTEMIS-008)"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43112883/"
+    type: paper
+    lang: en
+    published: "2026-11-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: hgnc-cd276
+    title: "HGNC: CD276 molecule (alias B7-H3)"
+    publisher: "HUGO Gene Nomenclature Committee"
+    url: "https://rest.genenames.org/fetch/symbol/CD276"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+  - key: idxd-withdraw
+    title: "Ifinatamab Deruxtecan Biologics License Application for Certain Patients with Previously Treated Extensive-Stage Small Cell Lung Cancer Voluntarily Withdrawn"
+    publisher: "默沙東（Merck）、第一三共"
+    url: "https://www.merck.com/news/ifinatamab-deruxtecan-biologics-license-application-for-certain-patients-with-previously-treated-extensive-stage-small-cell-lung-cancer-voluntarily-withdrawn/"
+    type: press-release
+    lang: en
+    published: "2026-09-25"
+    accessed: "2026-12-25"
+  - key: ideate01
+    title: "Ifinatamab Deruxtecan in Patients With Extensive-Stage Small Cell Lung Cancer: Primary Analysis of the Phase II IDeate-Lung01 Trial"
+    publisher: "Journal of Clinical Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41086386/"
+    type: paper
+    lang: en
+    published: "2025-10-14"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-ideate02
+    title: "IDeate-Lung02（NCT06203210）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06203210"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: maverick
+    title: "MAVERICK Trial Supports Brain MRI Surveillance Alone as Standard of Care for SCLC"
+    publisher: "The ASCO Post"
+    url: "https://ascopost.com/articles/2026/09-september/maverick-trial-supports-brain-mri-surveillance-alone-as-standard-of-care-for-sclc/"
+    type: news
+    lang: en
+    published: "2026-09-15"
+    accessed: "2026-12-25"
+    note: "2026 年世界肺癌大會（WCLC）發表，還不是完整論文；最終存活分析尚未完成。"
+  - key: lagoon
+    title: "Lurbinectedin Alone or Combined with Irinotecan Versus Investigator's Choice (Topotecan or Irinotecan) in Relapsed Small Cell Lung Cancer: Results from the Phase 3 LAGOON Trial"
+    publisher: "Journal of Thoracic Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43143305/"
+    type: paper
+    lang: en
+    published: "2026-12-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: lu005
+    title: "Chemoradiation ± Atezolizumab in Limited-Stage Small Cell Lung Cancer: Results of NRG Oncology/Alliance LU005"
+    publisher: "Journal of Clinical Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41529214/"
+    type: paper
+    lang: en
+    published: "2026-01-13"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: cancer-writer-1, checkedBy: cancer-checker-1, checkedOn: "2026-12-25", notes: "逐條核對來源。修正年齡比例與 ASCL1 的說明，刪掉沒有來源的推論；補上 tarlatamab 的兩年存活率與可能危及生命的警語、LU005 的對照說明。" }

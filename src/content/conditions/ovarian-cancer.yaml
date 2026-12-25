@@ -1,0 +1,585 @@
+kind: cancer
+nameZh: 卵巢癌、輸卵管癌與原發性腹膜癌
+nameEn: Ovarian, fallopian tube and primary peritoneal cancer
+aliases: [卵巢惡性腫瘤, 上皮性卵巢癌, EOC]
+group: breast-women
+depth: full
+codes:
+  icd10: [C56, C57.0, C48.1, C48.2]
+spot: f-torso-ovaries
+picture: ovaries
+oneLiner: 從卵巢、輸卵管或腹膜長出來的癌症，三者治法相同，常到晚期才發現
+summary: 這三種癌症長得像、治法也一樣，所以放在一起談。最常見的一型，很多可能是從輸卵管末端開始的。早期症狀不明顯，也沒有證實有效的篩檢，台灣約四成五的卵巢癌病人確診時已經是第三、四期。標準治療是手術加含鉑化學治療；有 BRCA 突變或 DNA 修補缺陷的人，再用 PARP 抑制劑延後復發。多數晚期病人後來會復發。近兩三年，含鉑藥物無效的復發有了幾種能延長存活的新藥，研究重心是把化療藥直接送進癌細胞的抗體藥（ADC）。
+mechanism:
+  text: 輸卵管末端像手指一樣張開，緊貼著卵巢，也直接通到腹腔。最常見的高惡性度漿液性癌，許多可能先在這裡出現病變，細胞再脫落到卵巢和腹膜上生長，所以很早就會散布在肚子裡，有時形成腹水。這些癌細胞幾乎都失去了 p53 這道煞車，不少還有 BRCA 等 DNA 修補工具壞掉的問題，這個弱點後來成為用藥的目標。
+  src: [pdq, five-types, primer]
+types:
+  - name: 高惡性度漿液性癌
+    nameEn: High-grade serous carcinoma
+    text: 台灣最多的一型，2023 年有 615 人，占 32%。長得快，多半晚期才發現，但一開始對含鉑化療反應好。BRCA 突變主要出現在這一型，PARP 抑制劑也主要用在這裡。
+    src: [tw-report, five-types, tw-brca, pdq]
+  - name: 明亮細胞癌
+    nameEn: Clear cell carcinoma
+    text: 台灣 2023 年有 364 人，占 19%；國際文獻的比例約 10%。和子宮內膜異位症有關，對化學治療的反應率低，是目前研究的重點之一。
+    src: [tw-report, five-types, prevention, ccc-most]
+  - name: 子宮內膜樣癌
+    nameEn: Endometrioid carcinoma
+    text: 台灣占 16%。也和子宮內膜異位症有關，發現時的期別通常比漿液性癌早。
+    src: [tw-report, five-types, prevention]
+  - name: 黏液性癌
+    nameEn: Mucinous carcinoma
+    text: 台灣占 10%。常見的基因變化是 KRAS 突變，部分腫瘤的 HER2 增加。
+    src: [tw-report, five-types]
+  - name: 低惡性度漿液性癌
+    nameEn: Low-grade serous carcinoma
+    text: 少見，台灣 2023 年有 37 人。病人比較年輕，腫瘤長得慢，但化學治療不太有效，所以常考慮荷爾蒙藥和擋住 MEK 訊號的標靶藥。
+    src: [tw-report, pdq]
+  - name: 生殖細胞瘤與性索間質腫瘤
+    nameEn: Germ cell and sex cord-stromal tumors
+    text: 不是上皮細胞長出來的，治法另成一套。生殖細胞瘤對含鉑化療反應很好，許多年輕病人只要切除一側卵巢，就能保留生育力。台灣 2023 年分別有 64 人和 91 人。
+    src: [tw-report, germ]
+  - name: 邊緣性腫瘤
+    nameEn: Borderline tumor
+    text: 細胞有些異常，但沒有往下侵犯，現在一般不算癌症。早期只做手術，不需要再加其他治療，十年存活率約 95%。
+    src: [prevention, borderline]
+causes:
+  - text: 遺傳是最明確的原因，約兩成病人有家族關聯。天生帶有 BRCA1 有害變化的女性，一生中得到卵巢癌的機率約 39% 到 58%，BRCA2 約 13% 到 29%，美國一般女性約 1.1%。林奇症候群等其他遺傳疾病也會提高風險。帶有變化不等於一定會生病。
+    src: [pdq, nci-brca]
+  - text: 子宮內膜異位症會稍微提高風險，主要是明亮細胞癌和子宮內膜樣癌。丹麥追蹤 45,790 名子宮內膜異位症病人，得到明亮細胞癌的機會約是一般女性的 3.6 倍，子宮內膜樣癌約 1.6 倍；不過實際得到卵巢癌的人很少，共 186 人。
+    src: [prevention]
+  - text: 年紀愈大，風險愈高。停經後使用荷爾蒙治療、體重過重和身高較高，也和風險增加有關，但影響比遺傳小得多。
+    src: [pdq, prevention]
+  - text: 生過孩子、哺餵母乳、使用過口服避孕藥，以及切除輸卵管的人，風險比較低。口服避孕藥也有代價：會增加靜脈血栓，使用期間乳癌風險也可能稍微升高。帶有 BRCA 變化的人預防性切除卵巢和輸卵管，風險可降低約九成，但會提早停經，可能有熱潮紅、骨質流失等問題。
+    src: [prevention, nci-brca]
+  - text: 既然許多癌症從輸卵管開始，切子宮或結紮時順便拿掉兩側輸卵管，就成為新的預防做法。加拿大安大略省在 2026 年發表的研究比較 196,839 人，順便切除的人得到卵巢癌的風險低約 40%。這是觀察性研究，不是隨機試驗。
+    src: [ontario, esgo]
+signs:
+  - text: 早期症狀容易被當成消化不良或壓力。常見的是持續腹脹或肚子變大、頻尿或急尿、吃一點就飽或沒胃口，以及持續的骨盆或腹部疼痛。
+    src: [nci-symptoms]
+  - text: 比較少見或晚期的表現有疲倦、背痛、月經改變、便秘或腹瀉、體重減輕、摸到腹部腫塊，或因胸腔積水而喘。這些症狀也常由其他疾病引起，要檢查才能分辨。
+    src: [nci-symptoms]
+detection:
+  - text: 沒有證實有效的篩檢。英國把約 20 萬名停經後女性分組，每年驗 CA-125 或做陰道超音波，追蹤中位數 16.3 年，死於卵巢癌的比例沒有降低，還有人因為偽陽性做了不必要的手術。美國 FDA 早在 2016 年就不建議任何族群用現有檢查做篩檢，台灣的公費癌症篩檢也沒有這一項。
+    src: [screening, hpa-screening]
+  - text: 懷疑時會做內診、超音波、電腦斷層和抽血驗 CA-125。CA-125 在子宮內膜異位症等良性疾病也會升高，不能單獨當成診斷。確定診斷要靠手術或切片取得的組織，期別也多半在手術中確認。
+    src: [pdq, nci-brca]
+  - text: 診斷後會驗 BRCA 突變和 HRD（同源重組缺陷，指細胞修補 DNA 的能力有缺口），結果決定適不適合用 PARP 抑制劑。復發時還可能驗葉酸受體 α 和 PD-L1。健保給付卵巢癌、輸卵管癌和原發性腹膜癌的次世代基因定序，每人每癌別一次，差額自付。
+    src: [nhi-parp, tfda, mohw-ngs]
+numbers:
+  - label: 台灣一年新確診人數
+    value: 1,943 人
+    asOf: '2023'
+    src: registry
+    note: 包含卵巢、輸卵管及寬韌帶，年齡中位數 55 歲；同一年有 751 人因此死亡
+    basis: official
+  - label: 台灣發生率的變化
+    value: 每十萬名女性 2.08 人升到 10.82 人
+    asOf: '2023'
+    src: registry
+    note: 1979 年和 2023 年相比，已依年齡標準化
+    basis: official
+  - label: 台灣的五年相對存活率
+    value: 66.5%
+    asOf: '2024'
+    src: tw-survival
+    note: 2019 到 2023 年診斷、追蹤到 2024 年的侵襲癌，所有期別合計
+    basis: official
+  - label: 台灣卵巢癌確診時的期別
+    value: I 期 786 人、II 期 150 人、III 期 521 人、IV 期 300 人
+    asOf: '2023'
+    src: tw-report
+    note: 只算卵巢癌，不含輸卵管癌，醫院長表申報 1,809 人，另有 52 人期別不詳
+    basis: official
+  - label: 美國各期別的五年相對存活率
+    value: 局限在原處 91.9%、到附近 70.1%、遠端轉移 31.5%
+    asOf: '2022'
+    src: seer
+    note: 美國 SEER 2016 到 2022 年的卵巢癌病人
+    basis: official
+care:
+  - when: 早期（第 I 期）
+    text: 先手術切除子宮、兩側卵巢輸卵管和網膜，並檢查腹膜與淋巴結。分化好、只在卵巢內的腫瘤，可能只靠手術就夠；其他多半再加含鉑化學治療。想生育、腫瘤惡性度低的人，可以評估只切除一側。
+    src: [pdq]
+  - when: 晚期（第 III、IV 期）
+    text: 手術盡量清除看得到的腫瘤，加上 carboplatin 和 paclitaxel 化學治療。可以先開刀，也可以先化療再開刀。2026 年的考科藍回顧彙整 2,380 人，兩種順序的存活相同；先化療的人手術後死亡較少（0.5% 對 2.6%），需要造口的也較少。
+    src: [pdq, cochrane]
+  - when: 化療有效之後的維持治療
+    text: 目的是延後復發。有 BRCA 突變的人用 olaparib 或 niraparib；沒有 BRCA 突變但 HRD 陽性的人，用 niraparib，或 olaparib 加 bevacizumab。兩者都沒有的人從 PARP 抑制劑得到的好處較小，標準做法是用 bevacizumab 或定期追蹤。
+    src: [solo1, paola1, prima, pdq, zejula, nct-sactmt]
+  - when: 復發，離上次化療超過半年
+    text: 稱為「鉑敏感」復發，通常再用一次含鉑化學治療，可以加 bevacizumab。帶有 BRCA 突變、對化療又有反應的人，可以用 PARP 抑制劑維持。台灣的許可證沒有限定 BRCA 突變，但 niraparib 的許可證註明，沒有遺傳突變的人存活有較差的趨勢。少數經過挑選的人可以再次手術。
+    src: [pdq, zejula, tfda]
+  - when: 復發，化療後半年內就惡化
+    text: 稱為「鉑抗藥」復發，一般改用單一化療藥，可以加 bevacizumab。葉酸受體 α 高表現的人可用 mirvetuximab soravtansine；PD-L1 陽性、先前用過一到兩種治療的人可用 paclitaxel 加 pembrolizumab，兩者台灣都已核准。美國另外核准 relacorilant 加 nab-paclitaxel，用於曾用過 bevacizumab 的人，台灣還沒有。
+    src: [pdq, fda-mirv, fda-pembro, fda-relac, tfda]
+treatments:
+  - kind: surgery
+    title: 減積手術
+    text: 把看得到的腫瘤盡量切乾淨，有時要連一段腸子或其他器官一起切。手術後殘留的腫瘤愈少，存活愈好，完全看不到殘留的人最好。
+    src: [pdq]
+  - kind: chemo
+    title: 含鉑化學治療
+    text: carboplatin 加 paclitaxel 是幾十年來的主力，常見副作用是血球下降、手腳麻和掉髮。手術中把加熱的化療藥灌進腹腔（HIPEC）仍有爭議。荷蘭的三期試驗有 245 名先做過化療的病人，加做的人存活中位數 44.9 個月，沒做的人 33.3 個月，但血栓和腸阻塞較多。
+    src: [pdq]
+  - kind: targeted
+    title: PARP 抑制劑
+    text: 擋住癌細胞剩下的 DNA 修補工具。SOLO-1 試驗有 391 名帶 BRCA 突變的晚期病人，用 olaparib 維持的人 7 年存活率 67.0%，安慰劑組 46.5%，但差距沒有達到事先設定的統計門檻。niraparib 的 PRIMA 試驗有 733 人，追蹤 6 年後兩組存活沒有差別。副作用有貧血、疲倦，少數人得到骨髓增生不良症候群或急性骨髓性白血病（PRIMA 用藥組 2.3%，安慰劑組 1.6%）。
+    drugs: [olaparib]
+    src: [solo1, prima, pdq]
+  - kind: targeted
+    title: bevacizumab
+    text: 擋住腫瘤長新血管的訊號。GOG-0218 試驗有 1,873 名第三、四期病人，全程加用的人，病情沒有惡化的時間中位數 14.1 個月，只用化療是 10.3 個月，但整體存活沒有差別。副作用有高血壓、出血、血栓，少數人腸胃穿孔。
+    drugs: [bevacizumab]
+    src: [pdq]
+  - kind: adc
+    title: mirvetuximab soravtansine
+    text: 抗體認得癌細胞表面的葉酸受體 α，把化療藥帶進去。MIRASOL 試驗有 453 名受體陽性、鉑抗藥的病人，存活中位數 16.5 個月，化療組 12.7 個月。視力模糊和角膜傷害是主要副作用，用藥前後都要檢查眼睛。台灣在 2026 年 5 月核准。
+    src: [fda-mirv, tfda, nhi-mirv]
+  - kind: immuno
+    title: pembrolizumab
+    text: 免疫藥在卵巢癌失敗過好幾次，KEYNOTE-B96 是少數成功的三期試驗。643 名鉑抗藥病人都用 paclitaxel，一半加上 pembrolizumab，一半加安慰劑。在 PD-L1 陽性的 466 人裡，存活中位數分別是 18.2 和 14.0 個月。和治療有關的嚴重副作用較多，是 68% 對 55%。美國 2026 年 2 月核准用於 PD-L1 陽性的人，台灣也已列入許可證。
+    drugs: [pembrolizumab]
+    src: [fda-pembro, kn-b96, pdq, tfda]
+  - kind: hormone
+    title: 低惡性度漿液性癌的用藥
+    text: 這一型多半帶有荷爾蒙受體，復發時可用 letrozole 或 anastrozole 一類的荷爾蒙藥。MEK 抑制劑 trametinib 在二、三期試驗中有 130 人使用，病情沒有惡化的時間中位數 13.0 個月，標準治療 7.5 個月；它的台灣許可證沒有列卵巢癌。
+    src: [pdq, tfda]
+taiwan:
+  - text: 健保給付第三、四期、第一線化療有效後的維持治療：有 BRCA 突變可用 olaparib 或 niraparib，沒有突變但 HRD 陽性的高惡性度腫瘤可用 niraparib，olaparib 加 bevacizumab 也限 HRD 陽性。都有使用期限，並要事前審查。沒有這兩種變化的人，以及復發後的維持治療，都不在給付條文裡。
+    src: [nhi-parp]
+  - text: mirvetuximab soravtansine 從 2026 年 12 月起有健保，限受體高表現、鉑抗藥的高惡性度漿液性癌，而且用過一到三種全身性治療，用藥前要驗視力。bevacizumab 給付第四期手術後，以及化療後 6 到 12 個月內復發的病人，各有條件。
+    src: [nhi-mirv, nhi-beva]
+  - text: 健保 2026-11-23 版的免疫檢查點抑制劑規定沒有列卵巢癌，所以 pembrolizumab 雖然核准，健保沒有給付這項用途。relacorilant、avutometinib 和 rinatabart sesutecan 在台灣都還沒有許可證。
+    src: [nhi-io, tfda]
+research:
+  - title: 新一代葉酸受體 ADC：Rina-S
+    stage: phase3
+    text: rinatabart sesutecan 也找葉酸受體 α，但受體不多的腫瘤也能用。2026 年 10 月公布的三期試驗 RAINFOL-02 有 584 名鉑抗藥病人，和單一化療藥相比，疾病惡化或死亡的風險低 71%，死亡風險低 57%。目前只有藥廠公布的初步結果，還沒說明存活多了幾個月。早期試驗約四成五的人有嚴重貧血。尚未核准。
+    src: [rina-topline, rina-p1]
+  - title: 換個目標：CDH6 ADC
+    stage: phase3
+    text: raludotatug deruxtecan 找的是癌細胞上的 CDH6。二期試驗有 107 名鉑抗藥病人，50.5% 腫瘤明顯縮小，沒有對照組；有 4 人出現藥物引起的肺部發炎。三期部分正和化學治療比較，預計 2028 年有主要結果。台北、桃園、台中和台南都有試驗點，但已不再收新病人。
+    src: [rdxd-p2, nct-rdxd]
+  - title: 沒有 HRD 的人：維持治療改用 ADC
+    stage: phase3
+    text: 這群人用 PARP 抑制劑好處較小，是第一線治療的缺口。2026 年有三項三期試驗開始收案，分別測試 sacituzumab tirumotecan、torvutatug samrotecan 和 raludotatug deruxtecan，在化療後接著用，各收 800 到 950 人，台灣都有試驗點。最早要到 2030 年才有主要結果。
+    src: [nct-sactmt, nct-torva, nct-rdxd1l]
+  - title: 擋住類固醇受體，讓化療更有效
+    stage: new
+    text: relacorilant 擋住細胞裡的類固醇受體，讓癌細胞對化療更敏感。ROSELLA 三期試驗有 381 名用過 bevacizumab 的鉑抗藥病人，加上它的人存活中位數 16.0 個月，只用 nab-paclitaxel 是 11.9 個月，不需要先驗生物標記。常見副作用是血球下降、疲倦和噁心，也可能讓腎上腺功能不足；要靠類固醇保命的人不能用。美國 2026 年 3 月核准，台灣還沒有。
+    src: [fda-relac, rosella]
+  - title: 低惡性度漿液性癌的組合藥
+    stage: new
+    text: avutometinib 加 defactinib 同時擋住兩條生長訊號。RAMP 201 二期試驗中，帶 KRAS 突變的 57 人有 44% 腫瘤明顯縮小，沒有對照組。美國 2025 年 5 月以加速核准用於 KRAS 突變的復發病人，要靠進行中的三期試驗 RAMP 301 證實。約一成的人因副作用停藥。
+    src: [fda-avuto, ramp201]
+  - title: 明亮細胞癌的免疫治療
+    stage: phase2
+    text: 這一型對化療反應差，但有些人對免疫藥的反應能維持很久。澳洲和紐西蘭的二期試驗用 nivolumab 加 ipilimumab，28 人中 54% 腫瘤明顯縮小；美國的試驗有 32 人，只有 9%。兩項都沒有對照組，收的病人也不同。前者有 35% 的人出現嚴重的免疫副作用，1 人死於心肌炎。還不能當成標準治療。
+    src: [ccc-most, ccc-dart]
+genes:
+  - symbol: TP53
+    text: 做出讓受損細胞停下來的 p53。約 96% 的高惡性度漿液性癌帶有這個基因的突變。
+    src: [five-types]
+  - symbol: BRCA1
+    text: 負責修補 DNA。天生帶有害變化的女性，一生得到卵巢癌的機率約 39% 到 58%。
+    src: [nci-brca]
+  - symbol: BRCA2
+    text: 同樣負責修補 DNA，卵巢癌風險比 BRCA1 低。台灣一項 99 人的研究中，漿液性癌有 26% 驗出 BRCA1 或 BRCA2 突變。
+    src: [nci-brca, tw-brca]
+  - symbol: ARID1A
+    text: 調整基因開關的蛋白質。約一半的明亮細胞癌、三成的子宮內膜樣癌有突變，在旁邊的子宮內膜異位組織裡也找得到。
+    src: [five-types]
+  - symbol: PIK3CA
+    text: 生長訊號的一環，約三分之一的明亮細胞癌有活化突變。
+    src: [five-types]
+  - symbol: KRAS
+    text: 常見於低惡性度漿液性癌和黏液性癌，也是 avutometinib 加 defactinib 挑選病人的依據。
+    src: [five-types, fda-avuto]
+  - symbol: FOLR1
+    text: 做出葉酸受體 α，是 mirvetuximab soravtansine 和 Rina-S 的目標，用前者之前要先驗表現量。
+    src: [fda-mirv, rina-topline]
+registry: 卵巢、輸卵管及寬韌帶
+trials:
+  cond: '"Ovarian Cancer"'
+companies: [astrazeneca, merck-msd, roche, gsk, abbvie, genmab, daiichi-sankyo, takeda]
+related: [breast-cancer, endometrial-cancer, cervical-cancer, testicular-cancer, gestational-trophoblastic-tumor]
+glossary: [chemotherapy, targeted-therapy, adc, checkpoint-inhibitor, biomarker, ngs, overall-survival, progression-free-survival, hazard-ratio, accelerated-approval, false-positive]
+plates: [adc-structure]
+sources:
+  - key: pdq
+    title: Ovarian Epithelial, Fallopian Tube, and Primary Peritoneal Cancer Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/ovarian/hp/ovarian-epithelial-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-05-14'
+    accessed: '2026-12-25'
+    note: 2026 年的新核准不在這份摘要裡，另外引用 FDA 與期刊
+  - key: prevention
+    title: Ovarian, Fallopian Tube, and Primary Peritoneal Cancers Prevention (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/ovarian/hp/ovarian-prevention-pdq
+    type: government
+    lang: en
+    published: '2025-04-09'
+    accessed: '2026-12-25'
+  - key: screening
+    title: Ovarian, Fallopian Tube, and Primary Peritoneal Cancers Screening (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/ovarian/hp/ovarian-screening-pdq
+    type: government
+    lang: en
+    published: '2025-04-09'
+    accessed: '2026-12-25'
+  - key: germ
+    title: Ovarian Germ Cell Tumors Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/ovarian/hp/ovarian-germ-cell-treatment-pdq
+    type: government
+    lang: en
+    published: '2024-09-18'
+    accessed: '2026-12-25'
+  - key: borderline
+    title: Ovarian Borderline Tumors Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/ovarian/hp/ovarian-borderline-tumors-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-02-12'
+    accessed: '2026-12-25'
+  - key: nci-symptoms
+    title: Ovarian Cancer Signs and Symptoms
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/ovarian/symptoms
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nci-brca
+    title: 'BRCA Gene Changes: Cancer Risk and Genetic Testing Fact Sheet'
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/about-cancer/causes-prevention/genetics/brca-fact-sheet
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: seer
+    title: 'Cancer Stat Facts: Ovarian Cancer'
+    publisher: 美國國家癌症研究所 SEER 計畫
+    url: https://seer.cancer.gov/statfacts/html/ovary.html
+    type: dataset
+    lang: en
+    accessed: '2026-12-25'
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+    note: 死亡人數見 112 年癌症登記報告第 78 頁
+  - key: tw-report
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    published: '2025-12-30'
+    accessed: '2026-12-25'
+    note: 組織形態見第 79 頁（包含卵巢、輸卵管及寬韌帶），期別見表十七之一、之二（第 648 到 650 頁）
+  - key: tw-survival
+    title: 台灣女性 10 大癌症 108 到 112 年新發個案存活率（追蹤至 113 年）
+    publisher: 台灣癌症登記中心
+    url: https://twcr.tw/wp-content/uploads/2025/12/Survival_108_112.pdf
+    type: dataset
+    lang: zh-TW
+    published: 2025-12
+    accessed: '2026-12-25'
+  - key: hpa-screening
+    title: 健康臺灣-114年起擴大癌症篩檢 您的健康政府來顧
+    publisher: 衛生福利部國民健康署
+    url: https://www.mohw.gov.tw/cp-16-80948-1.html
+    type: government
+    lang: zh-TW
+    published: '2024-12-24'
+    accessed: '2026-12-25'
+    note: 列出的公費項目是子宮頸癌、乳癌、大腸癌、口腔癌和肺癌
+  - key: mohw-ngs
+    title: 健保 5 月 1 日起給付癌症精準醫療「實體癌/血癌次世代基因定序檢測（NGS）」
+    publisher: 衛生福利部中央健康保險署
+    url: https://www.mohw.gov.tw/cp-16-78416-1.html
+    type: government
+    lang: zh-TW
+    published: '2024-04-19'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: nhi-parp
+    title: 藥品給付規定 9.85 PARP 抑制劑（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.85
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
+  - key: nhi-beva
+    title: 藥品給付規定 9.37 Bevacizumab（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.37
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
+  - key: nhi-mirv
+    title: 藥品給付規定 9.141 Mirvetuximab soravtansine（2026-12-01 生效）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.141
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
+  - key: nhi-io
+    title: 藥品給付規定 9.69 免疫檢查點抑制劑（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.69
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文；在條文裡查不到「卵巢」。
+  - key: zejula
+    title: openFDA：Zejula 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ZEJULA%22&limit=1
+    type: regulator
+    lang: en
+    published: '2026-07-28'
+    accessed: '2026-12-25'
+    note: 美國的第一線用途限 HRD 陽性，復發後維持限遺傳性 BRCA 突變；台灣許可證的範圍較寬，但註明沒有 BRCA 突變的人存活有較差的趨勢。
+  - key: fda-mirv
+    title: FDA approves mirvetuximab soravtansine-gynx for FRα positive, platinum-resistant epithelial ovarian, fallopian tube, or primary peritoneal cancer
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-mirvetuximab-soravtansine-gynx-fra-positive-platinum-resistant-epithelial-ovarian
+    type: regulator
+    lang: en
+    published: '2024-03-22'
+    accessed: '2026-12-25'
+  - key: fda-pembro
+    title: FDA approves pembrolizumab with paclitaxel for platinum-resistant epithelial ovarian, fallopian tube, or primary peritoneal carcinoma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-pembrolizumab-paclitaxel-platinum-resistant-epithelial-ovarian-fallopian-tube-or
+    type: regulator
+    lang: en
+    published: '2026-02-10'
+    accessed: '2026-12-25'
+  - key: fda-relac
+    title: FDA approves relacorilant with nab-paclitaxel for platinum-resistant epithelial ovarian, fallopian tube, or primary peritoneal cancer
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-relacorilant-nab-paclitaxel-platinum-resistant-epithelial-ovarian-fallopian-tube-or
+    type: regulator
+    lang: en
+    published: '2026-03-25'
+    accessed: '2026-12-25'
+  - key: fda-avuto
+    title: FDA grants accelerated approval to the combination of avutometinib and defactinib for KRAS-mutated recurrent low-grade serous ovarian cancer
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-combination-avutometinib-and-defactinib-kras-mutated-recurrent-low
+    type: regulator
+    lang: en
+    published: '2025-05-08'
+    accessed: '2026-12-25'
+  - key: primer
+    title: Ovarian cancer
+    publisher: Nature Reviews Disease Primers
+    url: https://pubmed.ncbi.nlm.nih.gov/41786760/
+    type: paper
+    lang: en
+    published: '2026-03-05'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: five-types
+    title: 'Ovarian carcinomas: at least five different diseases with distinct histological features and molecular genetics'
+    publisher: Human Pathology
+    url: https://pubmed.ncbi.nlm.nih.gov/29944973/
+    type: paper
+    lang: en
+    published: '2018-06-23'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: tw-brca
+    title: Prevalence and clinical significance of BRCA1/2 germline and somatic mutations in Taiwanese patients with ovarian cancer
+    publisher: Oncotarget
+    url: https://pubmed.ncbi.nlm.nih.gov/27907908/
+    type: paper
+    lang: en
+    published: '2016-12-20'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要；26% 包含遺傳和腫瘤自己產生的突變，漿液性癌共 46 人
+  - key: ontario
+    title: 'Effectiveness of opportunistic bilateral salpingectomy in preventing epithelial ovarian cancer: a population-based study'
+    publisher: Journal of the National Cancer Institute
+    url: https://pubmed.ncbi.nlm.nih.gov/42528271/
+    type: paper
+    lang: en
+    published: '2026-12-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: esgo
+    title: 'Opportunistic Salpingectomy for Prevention of Tubo-Ovarian Carcinoma: The European Society of Gynaecological Oncology Consensus Statements'
+    publisher: JAMA
+    url: https://pubmed.ncbi.nlm.nih.gov/41627806/
+    type: paper
+    lang: en
+    published: '2026-03-10'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: cochrane
+    title: Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer
+    publisher: Cochrane Database of Systematic Reviews
+    url: https://pubmed.ncbi.nlm.nih.gov/42522792/
+    type: paper
+    lang: en
+    published: '2026-07-29'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: solo1
+    title: 'Overall Survival With Maintenance Olaparib at a 7-Year Follow-Up in Patients With Newly Diagnosed Advanced Ovarian Cancer and a BRCA Mutation: The SOLO1/GOG 3004 Trial'
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/36082969/
+    type: paper
+    lang: en
+    published: '2023-01-20'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要；存活差距沒有達到試驗事先設定的統計門檻
+  - key: paola1
+    title: 'Olaparib plus bevacizumab first-line maintenance in ovarian cancer: final overall survival results from the PAOLA-1/ENGOT-ov25 trial'
+    publisher: Annals of Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/37211045/
+    type: paper
+    lang: en
+    published: '2023-05-19'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: prima
+    title: 'Niraparib first-line maintenance therapy in patients with newly diagnosed advanced ovarian cancer: final overall survival results from the PRIMA/ENGOT-OV26/GOG-3012 trial'
+    publisher: Annals of Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/39284381/
+    type: paper
+    lang: en
+    published: '2024-09-14'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: kn-b96
+    title: 'Pembrolizumab plus weekly paclitaxel in platinum-resistant recurrent ovarian cancer (ENGOT-ov65/KEYNOTE-B96): a multicentre, randomised, double-blind, phase 3 study'
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/41974150/
+    type: paper
+    lang: en
+    published: '2026-04-18'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: rosella
+    title: 'Overall survival with relacorilant and nab-paclitaxel in patients with platinum-resistant ovarian cancer (ROSELLA): a phase 3 randomised controlled trial'
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/41974149/
+    type: paper
+    lang: en
+    published: '2026-04-18'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: rina-topline
+    title: Rinatabart Sesutecan Improves Survival in Platinum-Resistant Ovarian Cancer
+    publisher: OncLive（報導 Genmab 2026-10-23 新聞稿）
+    url: https://www.onclive.com/view/rinatabart-sesutecan-improves-survival-in-platinum-resistant-ovarian-cancer
+    type: news
+    lang: en
+    published: '2026-10-26'
+    accessed: '2026-12-25'
+    note: Genmab 投資人網站拒絕自動讀取，改用引用該新聞稿的專業媒體
+  - key: rina-p1
+    title: 'Rinatabart sesutecan in advanced ovarian cancer and advanced or recurrent endometrial cancer: results from dose-optimization cohorts in the phase I/II RAINFOL-01 study'
+    publisher: International Journal of Gynecological Cancer
+    url: https://pubmed.ncbi.nlm.nih.gov/43144653/
+    type: paper
+    lang: en
+    published: '2026-11-09'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: rdxd-p2
+    title: Raludotatug Deruxtecan Demonstrated Clinically Meaningful Response Rates in Patients with Recurrent Platinum-Resistant Ovarian, Primary Peritoneal or Fallopian Tube Cancer in Phase 2 Part of REJOICE-Ovarian01 Phase 2/3 Trial
+    publisher: 默沙東（Merck）
+    url: https://www.merck.com/news/raludotatug-deruxtecan-demonstrated-clinically-meaningful-response-rates-in-patients-with-recurrent-platinum-resistant-ovarian-primary-peritoneal-or-fallopian-tube-cancer-in-phase-2-part-of-rejoice-o/
+    type: press-release
+    lang: en
+    published: '2025-10-19'
+    accessed: '2026-12-25'
+  - key: nct-rdxd
+    title: ClinicalTrials.gov：REJOICE-Ovarian01（NCT06161025）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06161025
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nct-sactmt
+    title: ClinicalTrials.gov：Sac-TMT in Non-HRD Positive Advanced Ovarian Cancer（NCT07318558）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07318558
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nct-torva
+    title: ClinicalTrials.gov：Torvutatug Samrotecan Plus Bevacizumab as First-line Maintenance（NCT07851025）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07851025
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nct-rdxd1l
+    title: ClinicalTrials.gov：REJOICE-Ovarian04（NCT07776691）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07776691
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: ramp201
+    title: 'Efficacy and Safety of Avutometinib ± Defactinib in Recurrent Low-Grade Serous Ovarian Cancer: Primary Analysis of ENGOT-OV60/GOG-3052/RAMP 201'
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/40644648/
+    type: paper
+    lang: en
+    published: '2025-07-11'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: ccc-most
+    title: 'Nivolumab and Ipilimumab Combination Treatment in Advanced Ovarian and Endometrial Clear Cell Cancers: A Nonrandomized Clinical Trial'
+    publisher: JAMA Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/40608313/
+    type: paper
+    lang: en
+    published: '2025-09-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要；28 人中 24 人是卵巢癌
+  - key: ccc-dart
+    title: 'DART/SWOG/NCI phase II anti-CTLA-4/PD-1 trial: clear cell carcinomas of ovary, endometrium, cervix'
+    publisher: Journal for ImmunoTherapy of Cancer
+    url: https://pubmed.ncbi.nlm.nih.gov/41672597/
+    type: paper
+    lang: en
+    published: '2026-02-11'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要；32 人中 19 人是卵巢癌
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-13
+  checkedBy: cancer-checker-13
+  checkedOn: '2026-12-25'
+  notes: 更正 FDA 反對篩檢的時間與因果、KEYNOTE-B96 的分組寫法、relacorilant 的適用條件；補上鉑抗藥復發可加 bevacizumab、台灣確診期別，以及健保不含復發後維持；風險比改成白話

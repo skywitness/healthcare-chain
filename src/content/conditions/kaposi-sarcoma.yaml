@@ -1,0 +1,249 @@
+kind: cancer
+nameZh: 卡波西氏肉瘤
+nameEn: Kaposi sarcoma
+aliases: [KS, 卡波西肉瘤, 卡波氏肉瘤]
+group: bone-soft
+depth: short
+codes:
+  icd10: [C46]
+  orpha: [33276]
+oneLiner: 由人類皰疹病毒第八型引起，皮膚或黏膜長出紫紅色斑塊的癌症
+summary: 卡波西氏肉瘤（KS）是由人類皰疹病毒第八型（HHV-8）引起的癌症，常在皮膚或口腔黏膜長出紫紅色的斑塊，有時也長在肺或腸胃道。多數感染這種病毒的人不會得病，免疫力變差時才容易發生，例如愛滋病毒感染，或器官移植後使用免疫抑制藥。和免疫力低下有關的類型，第一步是讓免疫力恢復，很多人因此好轉；範圍大或影響內臟時再加上化療。研究重點是免疫療法和口服藥。
+mechanism:
+  text: 幾乎所有卡波西氏肉瘤都找得到 HHV-8。病灶裡混著癌細胞、新生血管、紅血球和白血球，多半呈紫色。免疫力變差時，才容易在皮膚、黏膜、淋巴結或內臟長出來。
+  src: [pdq-patient, pdq-hp]
+types:
+  - name: 愛滋病相關型
+    nameEn: AIDS-associated KS
+    text: 可能長在皮膚、口腔、淋巴結和內臟。有了抗病毒藥之後大幅減少，但病毒控制良好的人仍可能發生。
+    src: [pdq-hp]
+  - name: 經典型
+    nameEn: Classic KS
+    text: 多見於 50 到 70 歲的男性，常從腳踝或腳底開始，進展很慢。
+    src: [pdq-hp]
+  - name: 移植相關型
+    nameEn: Transplant-related KS
+    text: 常在開始用免疫抑制藥的幾個月內出現。器官移植者的風險約是一般人的 200 倍。
+    src: [pdq-hp]
+  - name: 地方流行型
+    nameEn: Endemic KS
+    text: 見於撒哈拉以南的非洲，和愛滋病毒無關，兒童的病情可能較嚴重。
+    src: [pdq-hp]
+causes:
+  - text: 幾乎所有病人的病灶裡都有 HHV-8，免疫力變差時風險更高。台灣 1998 至 2009 年的健保資料顯示，愛滋病毒感染者得這種病的風險，約是一般人的 298 倍。
+    src: [pdq-patient, pdq-hp, tw-hiv]
+  - text: HHV-8 可以經由沒有保護的性行為傳染，唾液可能也是途徑之一。台灣研究發現，愛滋病毒感染者第一次就醫時驗到 HHV-8 抗體的比例，從 2014 年的 8.1% 升到 2018 年的 20.0%。
+    src: [tw-hhv8, pdq-hp]
+signs:
+  - text: 皮膚或口腔出現紫色、紅色或褐色的斑塊或結節，腿部可能水腫。長在腸胃道時可能出血，也可能沒有症狀。
+    src: [pdq-hp, pdq-patient]
+detection:
+  - text: 切一小塊病灶做病理檢查來確診。懷疑內臟也有時，做胸部 X 光、內視鏡或支氣管鏡。愛滋病毒感染者還要看 CD4 免疫細胞的數量，判斷免疫力。
+    src: [pdq-patient, pdq-hp]
+numbers:
+  - label: 台灣一家醫學中心 20 年的病人
+    value: 55 人
+    asOf: '2016'
+    src: tw-ks
+    basis: study
+    note: 高雄醫學大學附設醫院，1996–2016 年；經典型 37 人、愛滋病相關型 17 人、藥物引起 1 人。這是單一醫院的人數，不是全國人數
+  - label: 全球一年新病例
+    value: 超過 34,000 人
+    asOf: '2020'
+    src: ijc2022
+    basis: study
+    note: 依國際癌症研究機構 GLOBOCAN 2020 估計，多數在撒哈拉以南的非洲
+  - label: 美國愛滋病毒感染者得病後的存活時間中位數
+    value: 14.2 年
+    asOf: '2019'
+    src: jama2026
+    basis: study
+    note: 美國癌症資料庫 3,628 名成人，2004–2019 年診斷，不分期別
+care:
+  - when: 和愛滋病毒有關
+    text: 一定要用抗病毒藥。只長在皮膚、範圍小的人，多半光靠抗病毒藥就會縮小；病灶多、水腫或影響內臟的人，通常要再加化療。
+    src: [pdq-hp]
+  - when: 器官移植之後
+    text: 由移植團隊評估，減少或更換免疫抑制藥，病灶常會跟著消退。
+    src: [pdq-hp]
+  - when: 經典型，病灶少
+    text: 放射治療、手術、冷凍或雷射都可以。單一病灶控制得很好，但旁邊的皮膚常會再長出新的。
+    src: [pdq-hp]
+treatments:
+  - kind: radiation
+    title: 局部治療
+    text: 放射治療、手術、冷凍，或把藥打進病灶。用在數量少、範圍小的病灶，之後可能在別處再長。
+    src: [pdq-hp]
+  - kind: chemo
+    title: 微脂體 doxorubicin 與 paclitaxel
+    text: 範圍廣或影響內臟時使用。一項隨機試驗收 73 名愛滋病相關型的病人，有反應的比例是 46% 和 56%，2 年存活率相近（78% 和 79%）。較嚴重的毒性，paclitaxel 組稍多（84% 對 66%）。在台灣，兩種藥的許可證都包含愛滋病相關的卡波西氏肉瘤，paclitaxel 列為第二線。
+    src: [pdq-hp, ks-rct, tfda]
+  - kind: drug
+    title: Pomalidomide（台灣未核准此用途）
+    text: 調節免疫的口服藥。早期試驗收 28 人，沒有對照組，71% 有反應，沒有惡化的時間中位數 10 個月，常見副作用是中性球低下、貧血和疲倦，懷孕時使用可能造成胎兒畸形。美國以加速核准，用於抗病毒藥無效的愛滋病相關型，以及沒有感染愛滋病毒的成人。台灣只核准用於多發性骨髓瘤。
+    src: [pdq-hp, pom-label, tfda]
+taiwan:
+  - text: 國健署 2023 年的癌症登記報告，把皮膚的卡波西氏肉瘤和血管肉瘤併成一類，沒有單獨的人數。
+    src: [hpa-report]
+  - text: 健保給付微脂體 doxorubicin 給 CD4 低於 200，而且黏膜、皮膚或內臟有病變的愛滋病相關病人；paclitaxel 給付在第二線。
+    src: [nhi-lipo, nhi-pac]
+research:
+  - title: 免疫檢查點抑制劑
+    stage: phase2
+    text: pembrolizumab 的二期試驗收 17 名經典型或地方流行型病人，追蹤中位數 20.4 個月，71% 的人病灶縮小，2 人出現較嚴重的副作用。2026 年的回顧指出，直接證據仍只有這種小型、沒有對照組的試驗，還不能當成標準治療。台灣沒有核准這個用途。
+    src: [pdq-hp, ici2026, tfda]
+  - title: Pomalidomide 的後續試驗
+    stage: phase2
+    text: 美國的加速核准是依反應率，之後還要有試驗確認效果。美國國家癌症研究所另有一項二期試驗，預計收 45 人，沒有對照組，主要看反應能維持多久，已停止收人，主要結果預計 2027 年才有。
+    src: [ct-pom, pom-label]
+  - title: 其他正在測試的方向
+    stage: phase2
+    text: 美國的研究聯盟 AIDS Malignancy Consortium 正在測試口服藥 nirogacestat，預計收 28 人；另外規劃一項三期試驗，在愛滋病毒感染者身上直接比較微脂體 doxorubicin 和 paclitaxel，預計收 130 人，還沒開始收人。兩項都還沒有結果。
+    src: [ct-niro, ct-paclitaxel]
+trials:
+  cond: Kaposi Sarcoma
+companies: [bristol-myers-squibb, merck-msd]
+related: [soft-tissue-sarcoma, melanoma, t-cell-nk-cell-lymphoma]
+glossary: [chemotherapy, checkpoint-inhibitor, immune-system, accelerated-approval, control-group]
+sources:
+  - key: pdq-hp
+    title: Kaposi Sarcoma Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/soft-tissue-sarcoma/hp/kaposi-treatment-pdq
+    type: government
+    published: '2025-05-07'
+    accessed: '2026-12-25'
+  - key: pdq-patient
+    title: Kaposi Sarcoma Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/soft-tissue-sarcoma/patient/kaposi-treatment-pdq
+    type: government
+    published: '2023-05-17'
+    accessed: '2026-12-25'
+  - key: hpa-report
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    published: '2025-12-30'
+    accessed: '2026-12-25'
+    note: 見第 354 頁表七「皮膚（續）」，形態碼 9120/3（血管肉瘤）與 9140/3（卡波西氏肉瘤）合併為「血管肉瘤」
+  - key: tw-ks
+    title: "Clinical features of Kaposi's sarcoma: experience from a Taiwanese medical center"
+    publisher: International Journal of Dermatology
+    url: https://pubmed.ncbi.nlm.nih.gov/31102268/
+    type: paper
+    published: 2019-12
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: ks-rct
+    title: "Randomized trial of paclitaxel versus pegylated liposomal doxorubicin for advanced human immunodeficiency virus-associated Kaposi sarcoma"
+    publisher: Cancer
+    url: https://pubmed.ncbi.nlm.nih.gov/20564162/
+    type: paper
+    published: '2010-08-15'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: tw-hiv
+    title: Cancer incidence in a Nationwide HIV/AIDS patient cohort in Taiwan in 1998-2009
+    publisher: Journal of Acquired Immune Deficiency Syndromes
+    url: https://pubmed.ncbi.nlm.nih.gov/24583616/
+    type: paper
+    published: '2014-04-01'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: tw-hhv8
+    title: Seroepidemiology of the human herpesvirus 8 infection among people living with HIV in Taiwan, 2014-2018
+    publisher: Journal of Microbiology, Immunology and Infection
+    url: https://pubmed.ncbi.nlm.nih.gov/33349600/
+    type: paper
+    published: 2021-10
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: ijc2022
+    title: "Burden of Kaposi sarcoma according to HIV status: A systematic review and global analysis"
+    publisher: International Journal of Cancer
+    url: https://pubmed.ncbi.nlm.nih.gov/35085400/
+    type: paper
+    published: '2022-06-15'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: jama2026
+    title: Clinical and Sociodemographic Factors Associated With Survival in Patients With HIV and Kaposi Sarcoma
+    publisher: JAMA Network Open
+    url: https://pubmed.ncbi.nlm.nih.gov/43137947/
+    type: paper
+    published: '2026-12-01'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: ici2026
+    title: "Immune-checkpoint blockade and candidate predictive biomarkers in HIV-negative Kaposi sarcoma: current evidence and a practical research framework"
+    publisher: Frontiers in Immunology
+    url: https://pubmed.ncbi.nlm.nih.gov/42964809/
+    type: paper
+    published: '2026-10-16'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: pom-label
+    title: openFDA：Pomalidomide 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22POMALIDOMIDE%22&limit=1
+    type: regulator
+    published: '2026-01-30'
+    accessed: '2026-12-25'
+  - key: ct-pom
+    title: "NCT04577755：Pomalidomide Treatment in Patients With Kaposi Sarcoma"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT04577755
+    type: registry
+    published: '2026-11-18'
+    accessed: '2026-12-25'
+  - key: ct-niro
+    title: "NCT07539454：Nirogacestat in Patients With Kaposi Sarcoma"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07539454
+    type: registry
+    published: '2026-10-20'
+    accessed: '2026-12-25'
+  - key: ct-paclitaxel
+    title: "NCT05411237：Paclitaxel and Pegylated Liposomal Doxorubicin for Treatment of HIV-related Kaposi Sarcoma"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05411237
+    type: registry
+    published: '2026-01-23'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: nhi-lipo
+    title: 藥品給付規定 9.14 Doxorubicin hydrochloride liposome injection（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.14
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-pac
+    title: 藥品給付規定 9.5 Paclitaxel 成分劑（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.5
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-10
+  checkedBy: cancer-checker-10
+  checkedOn: '2026-12-25'
+  notes: 把與血管肉瘤混算的台灣人數換成高雄醫學大學附設醫院的病人資料，補上 pomalidomide 的核准條件、化療試驗的毒性與類型限制。

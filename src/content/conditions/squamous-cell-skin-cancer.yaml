@@ -1,0 +1,383 @@
+kind: cancer
+nameZh: 皮膚鱗狀細胞癌
+nameEn: Cutaneous squamous cell carcinoma
+aliases: ["皮膚鱗狀上皮細胞癌", "cSCC", "CSCC"]
+group: skin
+depth: full
+codes: { icd10: ["C44"], orpha: [] }
+spot: m-head-skin
+oneLiner: "長年日曬累積出來的皮膚癌，多數切除就好，少數會轉移"
+summary: "皮膚鱗狀細胞癌從表皮外層的細胞長出來，是台灣第二常見的皮膚癌，2023 年新診斷 1,613 人。多數早期切除就能治好，但它比基底細胞癌兇，有一小部分會跑到淋巴結或其他器官，尤其是長在嘴唇、舊疤上，或免疫力受壓抑的人。切不掉或轉移時，PD-1 免疫藥是第一線。近兩年的重點，是把免疫藥提前到手術前後：手術後用 cemiplimab 已在美國核准，手術前使用還在試驗。"
+mechanism:
+  text: "鱗狀細胞是表皮外層負責製造角質的細胞。紫外線一次次傷害 DNA。TP53、NOTCH1 這類當煞車的基因壞掉以後，變異就越積越快。有些會先形成日光性角化症，這時已經可以看到 CDKN2A 和 TERT 的變異；再加上其他變異，細胞才會往下鑽，變成可能轉移的癌。大多數日光性角化症不會走到這一步。"
+  src: [evolution, pdq]
+types:
+  - name: 日光性角化症（癌前病變）
+    nameEn: Actinic keratosis
+    text: "長年曝曬處出現的紅色、粗糙、脫屑斑塊，多在臉和手背。它是可能的前身，但變成癌的機率很低，一項研究估計每年不到千分之一。"
+    src: [pdq]
+  - name: 原位癌（鮑恩氏病）
+    nameEn: Squamous cell carcinoma in situ, Bowen disease
+    text: "癌細胞還留在表皮，沒有往下鑽。變成侵襲癌的比例約 3% 到 4%。台灣烏腳病流行地區因為飲水含砷，過去特別多。"
+    src: [pdq, tw-arsenic-2024]
+  - name: 低風險的侵襲癌
+    nameEn: Low-risk invasive cSCC
+    text: "占絕大多數，屬於容易治療的一群，切除並確認邊緣乾淨，多半就能治好。"
+    src: [eado-1, eado-2, pdq]
+  - name: 高風險的侵襲癌
+    nameEn: High-risk invasive cSCC
+    text: "直徑 2 公分以上、深度 4 公釐以上、細胞分化差、侵犯神經，或長在嘴唇、耳朵、疤痕上，復發和轉移的機會較高。危險因子越多，風險越高。"
+    src: [pdq, eado-1]
+  - name: 局部晚期或轉移
+    nameEn: Locally advanced or metastatic
+    text: "侵犯太深、無法用手術或放射治療清除，或已經跑到淋巴結與其他器官。這時主要靠全身性的免疫藥。"
+    src: [eado-1, eado-2]
+causes:
+  - text: "長年累積的日曬。和基底細胞癌、黑色素瘤不同，它和每天曝曬的關係最深，戶外工作的人是典型的高風險族群。人工日曬床也會增加風險。"
+    src: [pdq-genetics, pdq]
+  - text: "喝到含砷的井水。1979 到 2007 年的登記資料顯示，台灣烏腳病流行地區的發生率是其他地區的 4 到 6 倍。"
+    src: [tw-arsenic-2016]
+  - text: "免疫力長期受壓抑。接受器官移植的人，風險是一般人的 65 到 250 倍，發病較早，腫瘤也較容易復發和轉移。"
+    src: [pdq-genetics]
+  - text: "舊傷口與慢性發炎。燙傷疤痕、長年不癒的潰瘍，或做過放射治療的皮膚，可能在多年後長出這種癌，文獻估計平均要 26 年。"
+    src: [pdq-genetics, pdq]
+signs:
+  - text: "常見表現是一直不癒合的傷口，或隆起、發紅、脫屑、容易出血結痂的斑塊。最常長在耳朵、下唇、手背等曬得到太陽的地方。"
+    src: [nci-patient, pdq]
+  - text: "舊疤或慢性傷口長出新的硬塊、持續破皮，也是需要化驗的情況。皮膚的變化不一定是癌症，要由醫師檢查。"
+    src: [pdq-genetics, nci-patient]
+detection:
+  - text: "確診一定要切片化驗。報告會寫腫瘤多深、細胞分化好不好、有沒有侵犯神經，用來判斷復發風險。"
+    src: [eado-1, pdq]
+  - text: "所有病人都要檢查附近的淋巴結，嘴唇、耳朵、疤痕上的腫瘤尤其重要；需要時再做超音波、電腦斷層等影像檢查，或做淋巴結切片。"
+    src: [pdq, eado-1]
+  - text: "衛生福利部 2025 年公布的免費癌症篩檢有五種：子宮頸癌、口腔癌、乳癌、大腸癌和肺癌，沒有皮膚癌。"
+    src: [mohw-screening]
+numbers:
+  - label: 台灣一年新診斷
+    value: "1,613 人"
+    asOf: "2023"
+    src: hpa-report
+    basis: official
+    note: "男性 994 人、女性 619 人。趨勢圖用的是「皮膚」類別，還包含基底細胞癌和黑色素瘤，共 4,709 人。"
+  - label: 台灣一年死亡（非黑色素瘤皮膚癌）
+    value: "130 人"
+    asOf: "2023"
+    src: hpa-report
+    basis: official
+    note: "包含基底細胞癌等其他類型，沒有單獨列出鱗狀細胞癌。"
+  - label: 轉移的比例
+    value: "日曬部位 5%、耳朵 9%、嘴唇 14%"
+    asOf: "2025"
+    src: pdq
+    basis: study
+    note: "美國 PDQ 整理的歷史病例。長在疤痕或曬不到太陽的部位時約 38%。轉移約有七成在一年內發現。"
+care:
+  - when: 日光性角化症與原位癌
+    text: "不一定要開刀，可以用冷凍、外用藥或光動力治療。台灣核准用在臉部或頭皮日光性角化症的外用藥有 imiquimod 和 tirbanibulin。"
+    src: [pdq, tfda]
+  - when: 還沒擴散
+    text: "首選是手術切除並化驗邊緣，或邊切邊驗的莫氏手術，切乾淨是關鍵。不能開刀的人用放射治療。之後要定期追蹤，原處復發有 95% 出現在五年內。"
+    src: [eado-2, pdq]
+  - when: 復發風險高
+    text: "例如淋巴結轉移較嚴重或侵犯神經，手術後常再加放射治療。美國 2025 年 10 月核准在這之後使用 cemiplimab，用來降低復發；歐洲指引則主張由多科醫師逐案討論。台灣的許可證還沒有這項用途。"
+    src: [fda-cpost, cpost, eado-2, tfda]
+  - when: 切不掉或已經轉移
+    text: "第一線是 PD-1 抗體，歐洲和台灣核准的是 cemiplimab。失效後可以參加試驗，或考慮 EGFR 抗體 cetuximab 合併免疫藥、化療或放射治療。"
+    src: [eado-2, tfda]
+treatments:
+  - kind: surgery
+    title: 手術切除
+    text: "連同周圍一圈皮膚切下來化驗。莫氏手術一次切一薄層、當場看邊緣，適合眼皮、鼻子旁、耳朵等位置，以及復發、邊界不清或侵犯神經的腫瘤。目前還沒有隨機試驗直接比較各種局部治療。"
+    src: [pdq]
+  - kind: radiation
+    title: 放射治療
+    text: "用在三種情況：不能或不適合開刀；切除後仍有殘留；高風險腫瘤或淋巴結轉移手術後的加強治療。放射線可能引發新癌的體質，例如著色性乾皮症，要避免。"
+    src: [pdq, eado-2]
+  - kind: device
+    title: 冷凍、刮除與光動力治療
+    text: "處理小而表淺的病灶。原位癌的隨機試驗中，光動力治療一年後仍完全清除的比例是 80%，冷凍或外用 5-FU 是 69%。這些方法看不到腫瘤的深度，不適合高風險的腫瘤。"
+    src: [pdq]
+  - kind: immuno
+    title: PD-1 抗體（切不掉或轉移）
+    text: "放開 T 細胞的煞車，讓它攻擊癌細胞。cemiplimab 的二期試驗沒有對照組，轉移的 59 人中 47%、局部晚期 78 人中 44% 腫瘤明顯縮小；約 7% 到 8% 的人因副作用停藥，另有 5 起致命的不良事件。美國另外核准 pembrolizumab 和 PD-L1 抗體 cosibelimab。"
+    drugs: [pembrolizumab]
+    src: [pdq, fda-cosibelimab]
+  - kind: immuno
+    title: 手術與放射治療後的 cemiplimab
+    text: "只給手術和放射治療後復發風險仍高的人。C-POST 試驗 415 人中，兩年沒有復發或死亡的比例是 87.1%，安慰劑組 64.1%；第三級以上（較嚴重）的不良事件是 23.9% 對 14.2%。到目前為止，還沒有看到存活期延長。"
+    src: [cpost, review-early]
+  - kind: targeted
+    title: EGFR 抗體
+    text: "cetuximab 擋住細胞表面的生長訊號接收器 EGFR。歐洲指引把它放在第二線，和 PD-1 抗體合用。台灣核准的適應症裡沒有皮膚癌。"
+    src: [eado-2, tfda]
+taiwan:
+  - text: "cemiplimab 在台灣核准用於不適合手術或放射治療的局部晚期與轉移病人，不包括手術後的預防性使用。cosibelimab 沒有台灣許可證。pembrolizumab 的台灣適應症沒有列出這種癌，只有不分癌別、用於「高腫瘤突變負荷」（基因變異特別多）腫瘤的一項。"
+    src: [tfda]
+  - text: "健保的免疫檢查點抑制劑給付規定，沒有把皮膚鱗狀細胞癌列入。"
+    src: [nhi-969]
+  - text: "烏腳病流行地區改接自來水以後出生的世代，原位癌（鮑恩氏病）的差距已經消失；但登記到 2019 年的資料顯示，侵襲性的皮膚鱗狀細胞癌仍比其他地區多。"
+    src: [tw-arsenic-2024]
+research:
+  - title: 手術後用免疫藥，一成一敗
+    stage: new
+    text: "同樣是 PD-1 抗體，cemiplimab 的 C-POST 試驗成功，美國 2025 年 10 月核准；pembrolizumab 的 KEYNOTE-630 試驗沒有達標。兩個試驗收的人不同。事後分析發現，在淋巴結轉移較嚴重的人身上，兩種藥都減少了復發。這只是線索，還需要驗證；接下來的問題是誰的風險高到值得用。C-POST 也還沒證明能延長壽命。"
+    src: [fda-cpost, posthoc, review-early]
+  - title: 手術前先用免疫藥
+    stage: phase3
+    text: "二期試驗 79 人先用 cemiplimab 再開刀，51% 切下來已找不到癌細胞；追蹤中位數 54 個月，這些人都沒有復發。因為沒有對照組，還要靠三期試驗 C-PRE（預計 420 人）直接和先開刀比較。登錄資料顯示，C-PRE 在 2026 年 12 月是暫停收人的狀態，沒有說明原因。"
+    src: [neoadj-final, ct-cpre]
+  - title: 把免疫藥打進腫瘤，取代手術
+    stage: phase3
+    text: "給 1 到 2 公分的早期腫瘤。cemiplimab 直接注射到病灶的一期試驗有 41 人，後續的兩組裡，約六成的人化驗已找不到癌細胞，副作用都不嚴重。美國和澳洲正在做 369 人的三期試驗，直接和手術比較，預計 2030 年有主要結果。"
+    src: [intralesional, ct-clear]
+  - title: 器官移植病人能不能用免疫藥
+    stage: phase2
+    text: "PD-1 抗體可能讓身體排斥移植的器官，所以這些高風險病人一直被排除在試驗外。一期試驗換用另一套抗排斥藥再加 cemiplimab，12 位腎臟移植病人都沒有排斥，11 人中 5 人腫瘤縮小，但 1 人因換藥引起的過敏死亡。二期試驗 CONTRAC-2 準備收 22 人。"
+    src: [contrac-1, ct-contrac2]
+  - title: 菸鹼醯胺能不能預防
+    stage: phase3
+    text: "這是維生素 B3 的一種。2025 年美國退伍軍人的回溯研究有 3 萬多人，用過的人皮膚癌風險少 14%，但器官移植的人整體看不出差別。2026 年有學者指出研究方法有缺陷，還不能當作定論；歐洲指引則把它列為預防選項之一。加拿大正以 396 位移植病人做隨機試驗。"
+    src: [nicotinamide-va, nicotinamide-critique, eado-1, ct-spring]
+genes:
+  - symbol: TP53
+    text: "監看 DNA 損傷，並阻止受損的細胞分裂。2026 年一項大型基因資料庫分析中，83.5% 的腫瘤有變異。"
+    src: [genie, gene-tp53]
+  - symbol: NOTCH1
+    text: "幫助細胞決定要分化成什麼。56.3% 的腫瘤有變異。表皮細胞少了它，變異會累積得更快。"
+    src: [genie, evolution, gene-notch1]
+  - symbol: CDKN2A
+    text: "管住細胞分裂。在日光性角化症階段就會出現變異，44.4% 的腫瘤帶有。"
+    src: [genie, evolution, gene-cdkn2a]
+  - symbol: TERT
+    text: "維持染色體末端的長度，讓癌細胞能一直分裂。41.4% 的腫瘤有變異。"
+    src: [genie, gene-tert]
+registry: 皮膚
+trials: { cond: "\"cutaneous squamous cell carcinoma\" OR \"squamous cell skin cancer\"" }
+companies: [regeneron, merck-msd]
+related: [basal-cell-carcinoma, melanoma, merkel-cell-carcinoma, oral-cancer]
+glossary: [checkpoint-inhibitor, immunotherapy, placebo, control-group, phase-2, phase-3, antibody]
+sources:
+  - key: pdq
+    title: "Skin Cancer Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/skin/hp/skin-treatment-pdq"
+    type: government
+    lang: en
+    published: "2025-05-12"
+    accessed: "2026-12-25"
+  - key: nci-patient
+    title: "Skin Cancer Treatment (PDQ®)–Patient Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/skin/patient/skin-treatment-pdq"
+    type: government
+    lang: en
+    published: "2025-05-01"
+    accessed: "2026-12-25"
+  - key: pdq-genetics
+    title: "Genetics of Skin Cancer (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/skin/hp/skin-genetics-pdq"
+    type: government
+    lang: en
+    published: "2025-05-09"
+    accessed: "2026-12-25"
+  - key: hpa-report
+    title: "112 年癌症登記報告"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733"
+    type: government
+    lang: zh-TW
+    published: "2025-12"
+    accessed: "2026-12-25"
+  - key: mohw-screening
+    title: "擴大癌症篩檢 善用資源共創健康"
+    publisher: "衛生福利部"
+    url: "https://www.mohw.gov.tw/cp-2704-82810-1.html"
+    type: government
+    lang: zh-TW
+    published: "2025-06-19"
+    accessed: "2026-12-25"
+  - key: eado-1
+    title: "European consensus-based interdisciplinary guideline for invasive cutaneous squamous cell carcinoma. Part 1: Diagnostics and prevention - Update 2026"
+    publisher: "European Journal of Cancer"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42248744/"
+    type: paper
+    lang: en
+    published: "2026-07-26"
+    accessed: "2026-12-25"
+  - key: eado-2
+    title: "European consensus-based interdisciplinary guideline for invasive cutaneous squamous cell carcinoma: Part 2. Treatment - update 2026"
+    publisher: "European Journal of Cancer"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42263355/"
+    type: paper
+    lang: en
+    published: "2026-07-26"
+    accessed: "2026-12-25"
+  - key: evolution
+    title: "Genetic evolution of keratinocytes to cutaneous squamous cell carcinoma"
+    publisher: "Nature Communications"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41309580/"
+    type: paper
+    lang: en
+    published: "2025-11-27"
+    accessed: "2026-12-25"
+  - key: genie
+    title: "Genomic Insights into Cutaneous Squamous Cell Carcinoma"
+    publisher: "Cancers"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41749812/"
+    type: paper
+    lang: en
+    published: "2026-02-09"
+    accessed: "2026-12-25"
+  - key: tw-arsenic-2016
+    title: "Relationship between arsenic-containing drinking water and skin cancers in the arseniasis endemic areas in Taiwan"
+    publisher: "The Journal of Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26283637/"
+    type: paper
+    lang: en
+    published: "2016-02"
+    accessed: "2026-12-25"
+  - key: tw-arsenic-2024
+    title: "Reduced burden of Arsenic-Related cancers after water mitigation in Taiwan"
+    publisher: "Environment International"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38461779/"
+    type: paper
+    lang: en
+    published: "2024-03"
+    accessed: "2026-12-25"
+  - key: fda-cpost
+    title: "FDA approves cemiplimab-rwlc for adjuvant treatment of cutaneous squamous cell carcinoma"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-approves-cemiplimab-rwlc-adjuvant-treatment-cutaneous-squamous-cell-carcinoma"
+    type: regulator
+    lang: en
+    published: "2025-10-08"
+    accessed: "2026-12-25"
+  - key: cpost
+    title: "Adjuvant Cemiplimab or Placebo in High-Risk Cutaneous Squamous-Cell Carcinoma"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40454639/"
+    type: paper
+    lang: en
+    published: "2025-08-21"
+    accessed: "2026-12-25"
+  - key: posthoc
+    title: "Adjuvant anti-PD-1 therapy in high-risk cutaneous squamous-cell carcinoma: post hoc insights from the C-POST and KEYNOTE-630 studies"
+    publisher: "Immuno-Oncology and Technology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41567503/"
+    type: paper
+    lang: en
+    published: "2026-03"
+    accessed: "2026-12-25"
+  - key: review-early
+    title: "Immunotherapy for early-stage cutaneous squamous cell carcinoma"
+    publisher: "Journal for ImmunoTherapy of Cancer"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42203264/"
+    type: paper
+    lang: en
+    published: "2026-05-27"
+    accessed: "2026-12-25"
+  - key: fda-cosibelimab
+    title: "FDA approves cosibelimab-ipdl for metastatic or locally advanced cutaneous squamous cell carcinoma"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-approves-cosibelimab-ipdl-metastatic-or-locally-advanced-cutaneous-squamous-cell-carcinoma"
+    type: regulator
+    lang: en
+    published: "2024-12-13"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: nhi-969
+    title: "藥品給付規定 9.69 免疫檢查點抑制劑（健保署 2026-11-23 版逐字轉載）"
+    publisher: "事審救星（轉載衛生福利部中央健康保險署公告）"
+    url: "https://nhi.hematology.tw/d/9.69"
+    type: other
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: neoadj-final
+    title: "Neoadjuvant Cemiplimab for Stage II to IV cSCC: Insights From Phase 2 Final Analysis"
+    publisher: "DocWire News"
+    url: "https://www.docwirenews.com/post/final-phase-2-analysis-supports-neoadjuvant-cemiplimab-for-stage-ii-to-iv-cscc"
+    type: news
+    lang: en
+    published: "2026-12-08"
+    accessed: "2026-12-25"
+  - key: ct-cpre
+    title: "Neoadjuvant Immunotherapy With Response-Adapted Treatment Versus Standard-of-Care Treatment for Resectable Stage III/IV CSCC (C-PRE, NCT06568172)"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06568172"
+    type: registry
+    lang: en
+    published: "2026-12-10"
+    accessed: "2026-12-25"
+  - key: intralesional
+    title: "Intralesional cemiplimab for patients with early-stage cutaneous squamous cell carcinoma: Results from a dose-escalation study with expansion cohorts"
+    publisher: "Journal of the American Academy of Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42962928/"
+    type: paper
+    lang: en
+    published: "2026-10-30"
+    accessed: "2026-12-25"
+  - key: ct-clear
+    title: "Intralesional Cemiplimab Versus Primary Surgery in Participants With Early Stage CSCC (NCT06585410)"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06585410"
+    type: registry
+    lang: en
+    published: "2026-12-15"
+    accessed: "2026-12-25"
+  - key: contrac-1
+    title: "Cemiplimab for Kidney Transplant Recipients With Advanced Cutaneous Squamous Cell Carcinoma"
+    publisher: "Journal of Clinical Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38252908/"
+    type: paper
+    lang: en
+    published: "2024-03-20"
+    accessed: "2026-12-25"
+  - key: ct-contrac2
+    title: "A Phase 2 Study of Cemiplimab for Kidney Transplant Recipients With Advanced CSCC (CONTRAC-2, NCT07715734)"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07715734"
+    type: registry
+    lang: en
+    published: "2026-10-15"
+    accessed: "2026-12-25"
+  - key: nicotinamide-va
+    title: "Nicotinamide for Skin Cancer Chemoprevention"
+    publisher: "JAMA Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40960808/"
+    type: paper
+    lang: en
+    published: "2025-11-01"
+    accessed: "2026-12-25"
+  - key: nicotinamide-critique
+    title: "Nicotinamide for Skin Cancer Chemoprevention: The Jury Was Out and Still is"
+    publisher: "American Journal of Clinical Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41505062/"
+    type: paper
+    lang: en
+    published: "2026-03"
+    accessed: "2026-12-25"
+  - key: ct-spring
+    title: "Nicotinamide Chemoprevention for Keratinocyte Carcinoma in Solid Organ Transplant Recipients (NCT05955924)"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05955924"
+    type: registry
+    lang: en
+    published: "2026-10-13"
+    accessed: "2026-12-25"
+  - { key: gene-tp53, title: "TP53 gene", publisher: "MedlinePlus Genetics", url: "https://medlineplus.gov/genetics/gene/tp53/", type: government, lang: en, accessed: "2026-12-25" }
+  - { key: gene-notch1, title: "NOTCH1 gene", publisher: "MedlinePlus Genetics", url: "https://medlineplus.gov/genetics/gene/notch1/", type: government, lang: en, accessed: "2026-12-25" }
+  - { key: gene-cdkn2a, title: "CDKN2A gene", publisher: "MedlinePlus Genetics", url: "https://medlineplus.gov/genetics/gene/cdkn2a/", type: government, lang: en, accessed: "2026-12-25" }
+  - { key: gene-tert, title: "TERT gene", publisher: "MedlinePlus Genetics", url: "https://medlineplus.gov/genetics/gene/tert/", type: government, lang: en, accessed: "2026-12-25" }
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: cancer-writer-11, checkedBy: cancer-checker-11, checkedOn: "2026-12-25", notes: "移除無法驗證的 NRG 來源，C-PRE 改用登錄狀態；莫氏手術部位、不良事件等級、局部復發比例與菸鹼醯胺限制改正" }

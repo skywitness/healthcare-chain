@@ -1,0 +1,226 @@
+kind: cancer
+nameZh: 小腸癌
+nameEn: Small intestine cancer
+aliases: [小腸腺癌, 十二指腸癌, small bowel adenocarcinoma]
+group: digestive
+depth: short
+codes:
+  icd10: [C17]
+spot: m-torso-small-intestine
+picture: intestines
+oneLiner: 小腸長出的少見癌症，最常見的腺癌多半長在十二指腸
+summary: 小腸很長，長出癌的機會卻不高。小腸的惡性腫瘤有好幾種，本頁以腺癌為主，它從內壁的腺體細胞長出來，多在靠近胃的十二指腸。能完全切除是治好的關鍵；已經轉移的，通常借用大腸癌的化療組合。因為病人少，大型試驗也少，很多做法還在摸索。
+mechanism:
+  text: 腺癌從小腸內壁的腺體細胞長出來，長大後可能堵住腸子。它常見的突變包括 KRAS、TP53 和 APC。約三成腫瘤修補 DNA 錯誤的功能有缺陷，這群病人比較可能從免疫治療得到好處；不過在已經轉移的腫瘤，這個比例只有約一成。
+  src: [nci, genomics, zebra]
+types:
+  - name: 腺癌
+    nameEn: Adenocarcinoma
+    text: 占小腸原發惡性腫瘤的 25% 到 50%，多數長在十二指腸。
+    src: [pdq]
+  - name: 神經內分泌瘤
+    nameEn: Neuroendocrine tumor
+    text: 約占兩成，常在小腸末段的迴腸，可能同時長好幾顆。治療方式和腺癌不同。
+    src: [pdq]
+  - name: 其他類型
+    nameEn: Sarcoma, GIST, lymphoma
+    text: 包括平滑肌肉瘤、胃腸道基質瘤和淋巴瘤，各有自己的治療方式。
+    src: [pdq]
+causes:
+  - text: 風險較高的情況有克隆氏症、乳糜瀉、家族性大腸瘜肉症，以及高脂飲食。一項分析 188 個腫瘤的研究中，約 22% 的病人本來就有容易得病的體質或疾病，以林奇症候群和克隆氏症最多。
+    src: [nci, genomics]
+signs:
+  - text: 常見表現是腹部中間疼痛或絞痛、不明原因的體重減輕、腹部腫塊和血便。這些表現也常來自其他腸胃問題。
+    src: [nci]
+detection:
+  - text: 沒有常規篩檢。一般胃鏡最遠只看到十二指腸，更深的小腸要靠膠囊內視鏡、小腸鏡或電腦斷層，最後由切片確認。
+    src: [nci]
+numbers:
+  - label: 台灣一年新診斷人數
+    value: 554 人
+    asOf: "2023"
+    src: registry
+    basis: official
+    note: 男性 335 人，女性 219 人。依部位統計，包含腺癌以外的類型
+  - label: 台灣診斷年齡中位數
+    value: 65 歲
+    asOf: "2023"
+    src: registry
+    basis: official
+  - label: 美國 5 年相對存活率
+    value: 局限在小腸 86.3%，擴散到附近淋巴結 79.6%，遠端轉移 47.9%
+    asOf: "2022"
+    src: seer
+    basis: official
+    note: 美國 SEER 資料，2016–2022 年診斷。這是所有類型合計，不能直接套用在腺癌
+care:
+  - when: 可以切除
+    text: 把有腫瘤的那段小腸完整切除。手術後加化療有沒有好處，還沒有大型試驗的答案。
+    src: [pdq, jballad]
+  - when: 轉移或復發
+    text: 第一線常用 FOLFOX 或 CAPOX，也就是含 oxaliplatin 的化療組合。惡化之後沒有公認的標準藥物，會看基因檢測結果或參加試驗。
+    src: [zebra, metropolis]
+treatments:
+  - kind: surgery
+    title: 小腸切除
+    text: 目標是把腫瘤完全切掉。無法切除而堵住腸子時，可以手術繞道，讓食物通過。
+    src: [pdq]
+  - kind: chemo
+    title: 含鉑化療
+    text: FOLFOX 和 CAPOX 都是 oxaliplatin 加上 5-FU 類藥物，用來控制轉移的病情。法國回顧 255 名病人的病歷，有 45 人另外加上 bevacizumab 這類抑制血管生成的藥，整體存活時間中位數是 23.1 個月，只用化療的是 15.9 個月；但這不是隨機試驗，還需要確認。
+    src: [zebra, metropolis, ageo]
+  - kind: immuno
+    title: 免疫檢查點抑制劑
+    text: 40 人的 ZEBRA 試驗中，pembrolizumab 只讓 8% 的人腫瘤明顯縮小；微衛星不穩定（MSI-H）的病人則有一半有效，但人數很少。這項試驗沒有對照組，63% 的人出現第 3 級以上不良事件。所以用藥前要先檢查標記。
+    drugs: [pembrolizumab]
+    src: [zebra]
+taiwan:
+  - text: 台灣核准 pembrolizumab 用於治療後惡化、沒有其他合適選擇的 MSI-H 實體腫瘤，小腸癌也可能符合；但健保署 2026-11-23 版規定列出的 MSI-H 用途沒有小腸癌。
+    src: [tfda, nhi-ici]
+research:
+  - title: 手術後要不要化療
+    stage: phase3
+    text: 國際的 BALLAD 試驗和日本的 J-BALLAD 試驗，都在比較手術後做化療和只追蹤的差別，兩邊打算合併分析。J-BALLAD 從 2017 年開始，預計收 150 人。到 2026 年 12 月還查不到這兩項試驗的結果，BALLAD 的登錄頁也從 2015 年後就沒有更新。
+    src: [jballad, ballad]
+  - title: 第一線要不要用更強的化療
+    stage: phase2
+    text: 德國的 FIRE-12 試驗在 2026 年 10 月開始，預計 86 人，隨機比較改良版 FOLFIRINOX（多加 irinotecan）和 FOLFOX。法國也有一項 130 人的試驗，同時測試這兩種組合。兩項都還沒有結果。
+    src: [fire12, folforinox]
+  - title: 第二線的抗體藥物複合體
+    stage: phase2
+    text: 日本準備測試 sacituzumab tirumotecan，用於含鉑化療失敗的小腸腺癌，預計 2027 年 1 月開始，收 27 人。抗體會把化療藥帶到有 TROP2 蛋白的癌細胞。試驗沒有對照組，只能先看腫瘤會不會縮小。
+    src: [metropolis]
+genes:
+  - symbol: KRAS
+    text: 約 42% 的小腸腺癌有突變，轉移的腫瘤更常見。
+    src: [genomics]
+  - symbol: TP53
+    text: 約 40% 的小腸腺癌有突變。
+    src: [genomics]
+  - symbol: ERBB2
+    text: 約 10% 的小腸腺癌有突變，但在已經轉移的腫瘤沒有發現。
+    src: [genomics]
+registry: 小腸
+trials:
+  cond: '"small bowel adenocarcinoma"'
+related: [neuroendocrine-tumor, gist, colorectal-cancer, gastric-cancer, appendix-cancer]
+glossary: [chemotherapy, checkpoint-inhibitor, biomarker, clinical-trial]
+sources:
+  - key: pdq
+    title: Small Intestine Cancer Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/small-intestine/hp/small-intestine-treatment-pdq
+    type: government
+    lang: en
+    published: "2025-03-06"
+    accessed: "2026-12-25"
+  - key: nci
+    title: Small Intestine Cancer Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/small-intestine/patient/small-intestine-treatment-pdq
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: genomics
+    title: "Genomic profiling of small bowel adenocarcinoma: a pooled analysis from 3 databases"
+    publisher: British Journal of Cancer（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/38745088/
+    type: paper
+    lang: en
+    published: "2024-07"
+    accessed: "2026-12-25"
+  - key: zebra
+    title: "ZEBRA: A Multicenter Phase II Study of Pembrolizumab in Patients with Advanced Small-Bowel Adenocarcinoma"
+    publisher: Clinical Cancer Research（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/33883178/
+    type: paper
+    lang: en
+    published: "2021-07-01"
+    accessed: "2026-12-25"
+  - key: ageo
+    title: "Efficacy of targeted therapies for metastatic small bowel adenocarcinoma treatment: A retrospective study by AGEO"
+    publisher: European Journal of Cancer（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/41980356/
+    type: paper
+    lang: en
+    published: "2026-05-15"
+    accessed: "2026-12-25"
+  - key: jballad
+    title: Randomized phase III trial of post-operative chemotherapy for patients with stage I/II/III small bowel adenocarcinoma (JCOG1502C, J-BALLAD)
+    publisher: Japanese Journal of Clinical Oncology（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/30590606/
+    type: paper
+    lang: en
+    published: "2019-03-01"
+    accessed: "2026-12-25"
+  - key: ballad
+    title: Phase III Trial Investigating the Potential Benefit of Adjuvant Chemotherapy for Small Bowel Adenocarcinoma（BALLAD，NCT02502370）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT02502370
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: fire12
+    title: First-line Treatment in Locally Advanced or Metastatic Small Bowel Adenocarcinoma（FIRE-12，NCT07844057）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07844057
+    type: registry
+    lang: en
+    published: "2026-11-16"
+    accessed: "2026-12-25"
+  - key: folforinox
+    title: Modified FOLFIRINOX and Modified FOLFOX in Locally Advanced or Metastatic Small Bowel Adenocarcinoma（FOLFORINOX SBA，NCT06278545）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06278545
+    type: registry
+    lang: en
+    published: "2024-02-26"
+    accessed: "2026-12-25"
+  - key: metropolis
+    title: Sacituzumab Tirumotecan in Patients With Advanced Small Bowel Adenocarcinoma（METROPOLIS，NCT07720258）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07720258
+    type: registry
+    lang: en
+    published: "2026-12-08"
+    accessed: "2026-12-25"
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: seer
+    title: "Cancer Stat Facts: Small Intestine Cancer"
+    publisher: 美國國家癌症研究所 SEER 計畫
+    url: https://seer.cancer.gov/statfacts/html/smint.html
+    type: registry
+    lang: en
+    published: "2026"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: nhi-ici
+    title: 藥品給付規定 9.69 免疫檢查點抑制劑（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.69
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: 只引用網頁逐字轉載的健保署條文
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: cancer-writer-4
+  checkedBy: cancer-checker-4
+  checkedOn: "2026-12-25"
+  notes: 補轉移腫瘤的修補缺陷比例、回顧研究的人數與數字、BALLAD 登錄頁久未更新；修正 ERBB2 的說法

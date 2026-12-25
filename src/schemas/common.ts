@@ -28,8 +28,18 @@ export type LayerId = (typeof LAYER_IDS)[number];
 export const PLATE_IDS = [
   'chain-panorama', 'trial-funnel', 'drug-sizes', 'money-flow',
   'glp1-action', 'adc-structure', 'biologics-plant', 'hospital-devices', 'sequencing-flow', 'patent-timeline', 'taiwan-map',
+  // 第三版：癌症
+  'cancer-origin', 'tumor-ecosystem', 'metastasis', 'cancer-treatments', 'immune-brake', 'car-t-journey', 'radioligand', 'cancer-taiwan-trends',
+  // 第三版：基因
+  'scale-journey', 'central-dogma', 'chromosome-map', 'mutation-types', 'inheritance', 'epigenetics', 'gene-editing-tools', 'gene-delivery', 'rna-medicines', 'sequencing-generations', 'genome-content', 'gene-history',
+  // 第三版：疾病
+  'artery-plaque', 'immune-response', 'neuron-synapse', 'kidney-filter',
 ] as const;
 export type PlateId = (typeof PLATE_IDS)[number];
+
+/** 3D 場景：src/three/scenes/<id>/（index.ts 與 meta.json），先顯示 src/assets/scene-posters/ 的靜態圖 */
+export const SCENE_IDS = ['body-atlas', 'antibody-pd1', 'crispr-cut', 'glp1-receptor', 'aav-capsid', 'cell-cutaway'] as const;
+export type SceneId = (typeof SCENE_IDS)[number];
 
 export const GLOSSARY_CATEGORIES = [
   'basics',

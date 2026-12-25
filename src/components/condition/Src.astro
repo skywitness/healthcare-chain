@@ -1,0 +1,9 @@
+---
+/** Several citation markers in a row: <Src k={['pdq', 'seer']} /> */
+import Cite from '../content/Cite.astro';
+interface Props {
+  k: readonly string[];
+}
+---
+
+{Astro.props.k.map((k) => <Cite k={k} />)}

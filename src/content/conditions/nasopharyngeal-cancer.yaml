@@ -1,0 +1,563 @@
+kind: cancer
+nameZh: 鼻咽癌
+nameEn: Nasopharyngeal carcinoma
+aliases:
+  - NPC
+group: head-neck
+depth: full
+codes:
+  icd10:
+    - C11
+  orpha: []
+spot: m-head-nose
+picture: mouth-throat
+oneLiner: 長在鼻子後方、喉嚨最上段的癌症，多和 EB 病毒有關，對放射治療敏感
+summary: 鼻咽在鼻腔後方、軟顎上方，位置隱密，早期不容易發現。鼻咽癌在歐美少見，在台灣和華南較常見，多數和 EB 病毒（EBV）、遺傳體質有關。治療的主角是放射治療，不是手術。比較晚期的先用化療縮小腫瘤，再做放射治療加化療。復發或轉移時，2026 年台灣的專家共識是第一線用免疫藥加化療；食藥署已核准 tislelizumab 用在這裡，但健保還沒有給付。台灣的發生率四十年來降了約一半。
+mechanism:
+  text: 全世界超過 95% 的成人都感染過 EBV，只有少數人得鼻咽癌。2026 年的研究發現，帶有特定免疫基因（HLA）的人，如果又感染某個高風險病毒株，風險會高出很多。病毒的蛋白質 LMP1，或細胞自己的 CYLD、TRAF3 等基因壞掉，都會讓 NF-κB 這條促進生長的訊號一直開著，細胞就停不下來。
+  src:
+    - ebv-hla
+    - nfkb
+types:
+  - name: 非角化型鼻咽癌
+    nameEn: Nonkeratinizing carcinoma
+    text: 最常見，分為分化型和未分化型，和 EBV 感染有關，主要出現在亞洲。未分化型對放射治療和化療最敏感。
+    src:
+      - pdq-npc
+  - name: 角化型鱗狀細胞癌
+    nameEn: Keratinizing squamous cell carcinoma
+    text: 在美國占不到兩成，和菸、酒有關。治療效果通常比非角化型差。
+    src:
+      - pdq-npc
+causes:
+  - text: EB 病毒。國際癌症研究機構認定它會引起鼻咽癌。感染非常普遍，所以驗到抗體不代表得了癌。
+    src:
+      - iarc
+      - ebv-hla
+  - text: 家族與體質。台灣追蹤 1 萬多名男性，家中有多人得過鼻咽癌的人，風險是一般社區男性的 6.8 倍。有家族史、又驗出 EBV 抗體的人，風險更高。
+    src:
+      - tw-family
+  - text: 中式鹹魚、甲醛和木屑。國際癌症研究機構認定三者都有充分證據會引起鼻咽癌；傳統醃漬蔬菜的證據有限。
+    src:
+      - iarc
+  - text: 吸菸和大量喝酒，主要和角化型有關。
+    src:
+      - pdq-npc
+signs:
+  - text: 頸部腫塊最常見，就診時約四分之三的人已有頸部淋巴結腫大。其他還有鼻塞、流鼻血、耳鳴、聽力變差、中耳炎和喉嚨痛。
+    src:
+      - pdq-npc
+      - nci-npc
+  - text: 腫瘤往上侵犯顱底的神經時，可能頭痛、看東西有兩個影子、臉部麻木或無力。這些情況也常有別的原因，需要醫師檢查才能分辨。
+    src:
+      - pdq-npc
+      - nci-npc
+detection:
+  - text: 台灣的公費癌症篩檢是乳癌、子宮頸癌、大腸癌、口腔癌和肺癌，不包括鼻咽癌。
+    src:
+      - hpa-screen
+  - text: 醫師用細長的內視鏡從鼻子進去看鼻咽，取一小塊組織化驗。磁振造影看顱底有沒有被侵犯，正子掃描找遠處轉移，再抽血量 EBV DNA。
+    src:
+      - pdq-npc
+  - text: 抽血篩檢在高風險地區有研究基礎。香港的研究替 2 萬多名沒有症狀的人抽血驗 EBV DNA，找出 34 名病人，71% 屬於第 1、2 期，過去的病人只有 20%。第一次驗出陽性的有 1,112 人，絕大多數沒有得癌。這不是隨機試驗，是和過去的病人比較。
+    src:
+      - ebv-screen
+  - text: 分期在 2025 年改版。新版（第九版）把沒有轉移的都放在第 1 到 3 期，只有轉移才算第 4 期。舊版的第 4 期還包含很大的腫瘤和很多淋巴結，所以新舊數字不能直接比。
+    src:
+      - tnm9
+numbers:
+  - label: 台灣一年新診斷人數
+    value: 1,456 人
+    asOf: '2023'
+    src: tw-registry
+    note: 男性 1,084 人，女性 372 人。
+    basis: official
+  - label: 台灣年齡標準化發生率
+    value: 每 10 萬人 4.2 人
+    asOf: '2023'
+    src: tw-registry
+    note: 1981 年是 8.2 人，為登記以來最高。
+    basis: official
+  - label: 台灣診斷年齡中位數
+    value: 54 歲
+    asOf: '2023'
+    src: tw-registry
+    note: 全部癌症的中位數是 65 歲。
+    basis: official
+  - label: 台灣診斷時已是第 4 期的比例
+    value: 42.5%
+    asOf: '2023'
+    src: tw-consensus
+    note: 台灣頭頸部腫瘤醫學會公布，媒體轉述。登記用舊版分期，包含還沒轉移的局部晚期。
+    basis: media
+  - label: 台灣第 4 期的五年相對存活率
+    value: 59%
+    asOf: '2023'
+    src: tw-consensus
+    note: 台灣頭頸部腫瘤醫學會公布，媒體轉述。報導沒有寫明是哪幾年診斷的病人。
+    basis: media
+  - label: 美國五年相對存活率，依範圍
+    value: 只在鼻咽 86%，附近 79%，遠處轉移 40%
+    asOf: '2021'
+    src: acs-npc
+    note: 美國 SEER，2015–2021 年診斷。美國病人的類型和台灣不同。
+    basis: official
+care:
+  - when: 早期
+    text: 第 1 期只做放射治療。有些舊版分期第 2 期或風險較低的第 3 期、血液病毒量也低的人，同樣可以只做放射治療：在 341 人的試驗裡，3 年沒有復發或惡化的比例是 90.5%，加上化療的 91.9%，沒有比較差，嚴重副作用也較少。
+    src:
+      - pdq-npc
+  - when: 局部晚期
+    text: 先用 gemcitabine 加 cisplatin 等化療縮小腫瘤，再做放射治療加 cisplatin。480 人的試驗，先做化療的五年存活率 87.9%，沒有先做的 78.8%。治療後復發風險仍高的人，可以再吃一段時間的低劑量口服化療 capecitabine。
+    src:
+      - pdq-npc
+      - csco-asco
+      - metcape
+  - when: 局部晚期要不要加免疫藥
+    text: 還沒有定論。2026 年 11 月中美兩個學會的指引認為，免疫藥能減少復發，但是否延長壽命的資料還不夠，所以不表態支持或反對。台灣的共識則認為，高風險的病人可以考慮。
+    src:
+      - csco-asco
+      - tw-consensus-2
+  - when: 復發或轉移
+    text: 第一線用 PD-1 免疫藥加 gemcitabine 和含鉑化療，台灣 17 位專家一致同意。診斷時已有轉移，但病灶在 3 個以內、分布在 2 個以內的器官、體力也好的人，2026 年的國際共識建議以治癒為目標，合併免疫藥、化療，以及鼻咽和轉移病灶的局部治療。
+    src:
+      - tw-consensus
+      - icoo
+  - when: 只在原來的地方復發
+    text: 腫瘤小、離頸動脈夠遠的，可以用內視鏡從鼻子進去切除。不適合開刀的，考慮再次放射治療或藥物。同一個地方再照射，嚴重的後期副作用較多。
+    src:
+      - tw-consensus
+      - tw-consensus-2
+      - pdq-npc
+treatments:
+  - kind: radiation
+    title: 放射治療
+    text: 鼻咽癌的主要治療，範圍包括鼻咽和兩側頸部淋巴結。強度調控放射治療（IMRT）讓口乾變少。長期可能有口乾、牙齒問題、聽力變差、吞嚥困難和張口困難。甲狀腺或腦下垂體被照到的人，三到四成甲狀腺功能會變低。
+    drugs: []
+    src:
+      - pdq-npc
+      - csco-asco
+  - kind: chemo
+    title: 化療
+    text: 放射治療前用 gemcitabine 加 cisplatin，或含 docetaxel 的三種藥組合；放射治療期間用 cisplatin。主要副作用是血球下降、嘔吐和口腔黏膜破損。放射治療後，部分高風險病人再用口服 capecitabine。
+    drugs: []
+    src:
+      - pdq-npc
+      - csco-asco
+  - kind: immuno
+    title: PD-1 免疫藥加化療
+    text: tislelizumab 的 RATIONALE-309 有 263 人，對照組是安慰劑加同樣化療。病情沒有惡化的時間中位數 9.6 個月和 7.4 個月。存活時間 45.3 個月和 31.8 個月，但統計上還不能確定有差別；安慰劑組惡化後也能改用這個藥。免疫副作用 53% 和 38%，大多輕微。同類的 toripalimab 在 289 人的試驗裡，死亡風險少了約三分之一（風險比 0.63），台灣也有參加。美國核准了 toripalimab 和 penpulimab，台灣沒有這兩種藥的許可證。
+    drugs: []
+    src:
+      - rationale309
+      - pdq-npc
+      - fda-penp
+      - tfda
+  - kind: adc
+    title: 抗體藥物複合體（ADC）
+    text: 用抗體把化療藥送進癌細胞，用在化療和免疫藥都無效之後。iza-bren 抓 EGFR 和 HER3，386 人的試驗裡，腫瘤明顯縮小的比例 54.6%，化療組 27.0%；嚴重副作用 80% 和 62%，有 4 人死於治療。becotatug vedotin 只抓 EGFR，173 人的試驗裡是 30.2% 和 11.5%，副作用和化療相近。兩種藥是否延長壽命都還沒有定論。中國分別在 2026 年 6 月和 2025 年 10 月核准，台灣都未核准。
+    drugs: []
+    src:
+      - izabren
+      - izabren-first
+      - beco-m001
+      - beco-first
+      - tfda
+  - kind: surgery
+    title: 手術
+    text: 鼻咽靠近顱底和頸動脈，第一次治療很少開刀。手術主要用在放射治療後還留著的頸部淋巴結，或局部復發的小腫瘤。台灣的共識把距離頸動脈不到 5 毫米、侵入顱內，列為不能切除。
+    drugs: []
+    src:
+      - pdq-npc
+      - tw-consensus
+  - kind: supportive
+    title: 長期追蹤與後遺症照顧
+    text: 復發的人裡，近六成在兩年內，8.1% 在五年後。追蹤包括檢查鼻咽和頸部、做影像、抽血驗 EBV DNA，並注意甲狀腺、聽力、牙齒和吞嚥。
+    drugs: []
+    src:
+      - tw-consensus
+      - pdq-npc
+taiwan:
+  - text: 食藥署核准 tislelizumab 加 gemcitabine 和 cisplatin，用於不適合手術或放射治療、復發或轉移的成人鼻咽癌第一線。台灣頭頸部腫瘤醫學會說，這是台灣第一個用於這類病人的 PD-1 免疫藥。
+    src:
+      - tfda
+      - tw-consensus
+  - text: 健保的免疫藥條文寫明，頭頸部鱗狀細胞癌的給付「不含鼻咽癌」，tislelizumab 的給付也沒有列入鼻咽癌。醫學會說，gemcitabine 用在鼻咽癌同樣受給付限制。
+    src:
+      - nhi-io
+      - tw-consensus
+  - text: 台灣頭頸部腫瘤醫學會在 2026 年 11 月發表台灣第一份鼻咽癌治療共識，由 17 位專家提出 22 項聲明，涵蓋局部晚期、復發或轉移，以及哪些病人適合手術。
+    src:
+      - tw-consensus
+research:
+  - title: 局部晚期加入免疫藥
+    stage: phase3
+    text: 兩項中國的第三期試驗都看到復發減少。camrelizumab 試驗 390 人，3 年沒有惡化的比例 83.4%，對照組 71.3%；sintilimab 試驗 425 人，3 年為 86% 和 76%。兩者約一成的人有嚴重免疫副作用。只在放化療之後才加免疫藥，好處就不明確：sintilimab 的第二期試驗有 150 人，兩組沒有明顯差別，但人數少，還不能排除有幫助。
+    src:
+      - camre
+      - continuum
+      - sinti-adj
+  - title: 用免疫藥換掉一部分化療
+    stage: phase3
+    text: DIAMOND 試驗有 532 人，兩組都用 toripalimab 和前導化療，一組在放射治療期間不再用 cisplatin。不用的一組 3 年沒有復發的比例 88.3%，照常使用的 87.6%，沒有比較差；嘔吐的人從 60% 降到 26%，生活品質較好。追蹤時間還短，要再看長期存活。
+    src:
+      - diamond
+  - title: 抗體藥物複合體加免疫藥
+    stage: phase3
+    text: becotatug vedotin 單用時，約三成病人的腫瘤明顯縮小。研究人員想知道，加上 PD-1 抗體 pucotenlimab 會不會更好。31 名含鉑化療和免疫藥都無效的病人裡，71% 腫瘤明顯縮小，病情沒有惡化的時間中位數 12 個月，約四成有嚴重（第 3 級以上）副作用。人數少、沒有對照組，隨機對照的第三期試驗正在進行。
+    src:
+      - becotatug
+      - beco-m001
+  - title: 看血液 EBV DNA 調整治療
+    stage: phase2
+    text: EP-STAR 試驗在化療期間反覆抽血，病毒 DNA 清除不夠快的人改用加強治療。接受調整的 110 人，3 年沒有復發的比例 89.1%，比沒有調整的外部對照組好。它不是隨機試驗，還要確認。台灣醫學會也希望先把各醫院的檢驗方法統一。
+    src:
+      - epstar
+      - tw-consensus
+  - title: EBV 疫苗
+    stage: phase1
+    text: 如果能預防 EBV 感染，理論上可以減少鼻咽癌。莫德納的 mRNA-1189 第一、二期試驗收了 867 名健康的青少年和年輕成人，這一階段主要看安全性。能不能預防癌症，要追蹤很多年才知道。
+    src:
+      - mrna1189
+  - title: 改造 T 細胞：目前效果有限
+    stage: phase1
+    text: 研究人員改造病人的 T 細胞，讓它認得 EBV 的 LMP2 蛋白。24 名至少兩線治療失敗的病人都能承受，改造的細胞也進到腫瘤裡，但沒有人的腫瘤明顯縮小。研究團隊打算調整劑量和合併用藥。
+    src:
+      - tcrt
+genes:
+  - symbol: CYLD
+    text: 壓住 NF-κB 生長訊號的煞車。在鼻咽癌裡失去功能，會推動癌細胞生長。
+    src:
+      - nfkb
+  - symbol: TRAF3
+    text: 同樣是 NF-κB 的煞車。這類煞車基因的異常合計出現在 41% 的 EBV 陽性鼻咽癌。
+    src:
+      - nfkb
+  - symbol: NFKBIA
+    text: NF-κB 的另一個煞車，也在鼻咽癌裡發現異常。
+    src:
+      - nfkb
+  - symbol: HLA-A
+    text: 決定免疫細胞能看見哪些病毒碎片。A*11:01 這一型和特定病毒株的搭配，會影響得鼻咽癌的風險。
+    src:
+      - ebv-hla
+  - symbol: EGFR
+    text: 細胞表面接收生長訊號的蛋白質，是 iza-bren 和 becotatug vedotin 的靶點之一。
+    src:
+      - izabren
+      - becotatug
+  - symbol: ERBB3
+    text: 做出 HER3，是 iza-bren 的另一個靶點。
+    src:
+      - izabren
+registry: 鼻咽
+trials:
+  cond: '"Nasopharyngeal Carcinoma"'
+companies:
+  - beone
+  - akeso
+  - moderna
+  - bristol-myers-squibb
+related:
+  - oropharyngeal-cancer
+  - nasal-sinus-cancer
+  - laryngeal-cancer
+  - oral-cancer
+  - burkitt-lymphoma
+  - t-cell-nk-cell-lymphoma
+glossary:
+  - chemotherapy
+  - checkpoint-inhibitor
+  - adc
+  - liquid-biopsy
+  - biomarker
+  - placebo
+  - non-inferiority
+  - progression-free-survival
+  - overall-survival
+  - nhi-taiwan
+sources:
+  - key: ebv-hla
+    title: EBV strain interacts with host HLA to drive nasopharyngeal carcinoma risk
+    publisher: Nature
+    url: https://pubmed.ncbi.nlm.nih.gov/41986726/
+    type: paper
+    lang: en
+    published: 2026-05
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: nfkb
+    title: Exome and genome sequencing of nasopharynx cancer identifies NF-κB pathway activating mutations
+    publisher: Nature Communications
+    url: https://pubmed.ncbi.nlm.nih.gov/28098136/
+    type: paper
+    lang: en
+    published: '2017-01-18'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: pdq-npc
+    title: Nasopharyngeal Carcinoma Treatment (PDQ) – Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/head-and-neck/hp/adult/nasopharyngeal-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-05-14'
+    accessed: '2026-12-25'
+  - key: iarc
+    title: List of classifications by cancer sites with sufficient or limited evidence in humans, IARC Monographs Volumes 1–143a
+    publisher: 國際癌症研究機構（IARC）
+    url: https://monographs.iarc.who.int/wp-content/uploads/2019/07/Classifications_by_cancer_site.pdf
+    type: government
+    lang: en
+    published: '2026-12-04'
+    accessed: '2026-12-25'
+  - key: tw-family
+    title: 'Familial tendency and risk of nasopharyngeal carcinoma in Taiwan: effects of covariates on risk'
+    publisher: American Journal of Epidemiology
+    url: https://pubmed.ncbi.nlm.nih.gov/21148719/
+    type: paper
+    lang: en
+    published: '2011-02-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: nci-npc
+    title: Nasopharyngeal Cancer Treatment (PDQ) – Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/head-and-neck/patient/adult/nasopharyngeal-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-05-12'
+    accessed: '2026-12-25'
+  - key: hpa-screen
+    title: 癌症篩檢介紹(乳癌、子宮頸癌、大腸癌、口腔癌、肺癌)
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/List.aspx?nodeid=211
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: ebv-screen
+    title: Analysis of Plasma Epstein-Barr Virus DNA to Screen for Nasopharyngeal Cancer
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/28792880/
+    type: paper
+    lang: en
+    published: '2017-08-10'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: tnm9
+    title: Ninth Version of the AJCC and UICC Nasopharyngeal Cancer TNM Staging Classification
+    publisher: JAMA Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/39388190/
+    type: paper
+    lang: en
+    published: '2024-10-10'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: tw-registry
+    title: 衛生福利部國民健康署癌症登記資料（1979–2023）
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: tw-consensus
+    title: 鼻咽癌逾4成確診已第四期！台灣首部治療共識　明訂用藥與手術評估
+    publisher: 健康醫療網（鏡週刊轉載）
+    url: https://www.mirrormedia.mg/external/healthnews_70388
+    type: news
+    lang: zh-TW
+    published: '2026-11-18'
+    accessed: '2026-12-25'
+    note: 轉述台灣頭頸部腫瘤醫學會發布的治療共識與 2023 年資料
+  - key: acs-npc
+    title: Survival Rates for Nasopharyngeal Cancer
+    publisher: 美國癌症協會（American Cancer Society）
+    url: https://www.cancer.org/cancer/types/nasopharyngeal-cancer/detection-diagnosis-staging/survival-rates.html
+    type: association
+    lang: en
+    published: '2026-03-03'
+    accessed: '2026-12-25'
+  - key: csco-asco
+    title: 'Treatment of Stage IB to III Nasopharyngeal Carcinoma: CSCO-ASCO Guideline Update'
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/43008242/
+    type: paper
+    lang: en
+    published: '2026-11-10'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: metcape
+    title: 'Long-term outcomes of adjuvant metronomic capecitabine in locoregionally advanced nasopharyngeal carcinoma: a randomized, controlled, multicenter, phase 3 study'
+    publisher: Nature Cancer
+    url: https://pubmed.ncbi.nlm.nih.gov/42380630/
+    type: paper
+    lang: en
+    published: 2026-07
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: tw-consensus-2
+    title: 台灣日增4確診！醫:鼻咽癌40至64歲要留意
+    publisher: 三立新聞網（鏡週刊轉載）
+    url: https://www.mirrormedia.mg/external/setn_1942626
+    type: news
+    lang: zh-TW
+    published: '2026-11-21'
+    accessed: '2026-12-25'
+    note: 轉述台灣頭頸部腫瘤醫學會發布的治療共識
+  - key: icoo
+    title: 'Curative-intent management of de novo metastatic nasopharyngeal carcinoma: an evidence-based consensus guideline from the International Collaborating Oncology Organisations'
+    publisher: The Lancet Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42933448/
+    type: paper
+    lang: en
+    published: 2026-11
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: rationale309
+    title: 'First-Line Tislelizumab Plus Chemotherapy for Recurrent or Metastatic Nasopharyngeal Cancer: Three-Year Follow-Up of the Phase 3 RATIONALE-309 Randomized Clinical Trial'
+    publisher: JAMA Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/41746630/
+    type: paper
+    lang: en
+    published: '2026-04-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: fda-penp
+    title: FDA approves penpulimab-kcqx for non-keratinizing nasopharyngeal carcinoma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-penpulimab-kcqx-non-keratinizing-nasopharyngeal-carcinoma
+    type: regulator
+    lang: en
+    published: '2025-04-23'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: izabren
+    title: Izalontamab brengitecan, an EGFR and HER3 bispecific antibody-drug conjugate, versus chemotherapy in heavily pretreated recurrent or metastatic nasopharyngeal carcinoma
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/41125110/
+    type: paper
+    lang: en
+    published: '2025-11-08'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: izabren-first
+    title: 'Izalontamab Brengitecan: First Approval'
+    publisher: Drugs
+    url: https://pubmed.ncbi.nlm.nih.gov/43084204/
+    type: paper
+    lang: en
+    published: '2026-11-25'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: beco-m001
+    title: 'Becotatug vedotin for recurrent/metastatic nasopharyngeal carcinoma (Magic-M001): a multicenter, randomized trial'
+    publisher: Annals of Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42309209/
+    type: paper
+    lang: en
+    published: 2026-10
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: beco-first
+    title: 'Becotatug Vedotin: First Approval'
+    publisher: Drugs
+    url: https://pubmed.ncbi.nlm.nih.gov/41787195/
+    type: paper
+    lang: en
+    published: 2026-04
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: nhi-io
+    title: 藥品給付規定 9.69 免疫檢查點抑制劑
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.69
+    type: law
+    lang: zh-TW
+    published: '2026-12-01'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文與附表，沒有引用該站自己整理的說明。條文最新修訂為 2026-12-01 生效；2026-12-15 另公告修訂續用規定，預計 2027-01-01 生效，沒有增加鼻咽癌。
+  - key: camre
+    title: 'Standard chemoradiotherapy with concurrent and adjuvant camrelizumab in patients with high risk nasopharyngeal carcinoma: multicentre, randomised, open label, phase 3 trial'
+    publisher: BMJ
+    url: https://pubmed.ncbi.nlm.nih.gov/41667193/
+    type: paper
+    lang: en
+    published: '2026-02-10'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: continuum
+    title: Induction-concurrent chemoradiotherapy with or without sintilimab in patients with locoregionally advanced nasopharyngeal carcinoma in China (CONTINUUM)
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/38824941/
+    type: paper
+    lang: en
+    published: '2024-06-22'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: sinti-adj
+    title: 'Adjuvant Sintilimab-Capecitabine vs Capecitabine Alone in Locoregionally Advanced Nasopharyngeal Carcinoma: A Randomized Clinical Trial'
+    publisher: JAMA Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/43231476/
+    type: paper
+    lang: en
+    published: '2026-12-23'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: diamond
+    title: 'Toripalimab Combination Therapy Without Concurrent Cisplatin for Nasopharyngeal Carcinoma: The DIAMOND Randomized Clinical Trial'
+    publisher: JAMA
+    url: https://pubmed.ncbi.nlm.nih.gov/40839372/
+    type: paper
+    lang: en
+    published: '2025-09-16'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: becotatug
+    title: Becotatug Vedotin Combined With Pucotenlimab in Platinum- and Immunotherapy-Resistant Recurrent or Metastatic Nasopharyngeal Carcinoma
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42641116/
+    type: paper
+    lang: en
+    published: 2026-10
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: epstar
+    title: Risk-adaptive therapy guided by dynamic ctDNA in nasopharyngeal carcinoma
+    publisher: Nature
+    url: https://pubmed.ncbi.nlm.nih.gov/41813900/
+    type: paper
+    lang: en
+    published: 2026-04
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: mrna1189
+    title: mRNA-1189（NCT05164094）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05164094
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: tcrt
+    title: LMP2-Specific TCR-T Cells Traffic to Recurrent or Metastatic Nasopharyngeal Carcinoma and Remodel the Tumor Microenvironment in a Phase I Trial
+    publisher: Clinical Cancer Research
+    url: https://pubmed.ncbi.nlm.nih.gov/43165194/
+    type: paper
+    lang: en
+    published: '2026-12-10'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-5
+  checkedBy: cancer-checker-5
+  checkedOn: '2026-12-25'
+  notes: 更正 sintilimab 輔助治療為第二期試驗；補上 becotatug vedotin 已在中國核准與 173 人對照試驗、toripalimab 的存活結果；刪掉與許可證檔對不上的「2026 年 9 月增加用途」；改用期刊來源

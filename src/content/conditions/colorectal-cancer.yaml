@@ -1,0 +1,686 @@
+kind: cancer
+nameZh: 大腸直腸癌
+nameEn: Colorectal cancer
+aliases:
+  - 大腸癌
+  - 結直腸癌
+  - 結腸癌
+  - 直腸癌
+  - CRC
+group: digestive
+depth: full
+codes:
+  icd10:
+    - C18-C20
+  orpha: []
+spot: m-torso-large-intestine
+picture: colon
+oneLiner: 從大腸或直腸內壁長出來的癌，多半由息肉慢慢變成
+summary: 大腸直腸癌長在大腸或直腸的內壁，大多由腺瘤息肉演變而來，所以能靠篩檢提早攔下。2023 年台灣新診斷 19,074 人，是發生人數第二多的癌症。早期以手術為主，擴散後靠化療、標靶與免疫治療控制。選藥前要先驗腫瘤的基因，因為 RAS、BRAF、KRAS G12C、HER2 與 DNA 修復功能會決定哪些藥可能有用。2026 年美國的大變化，是核准修復功能不足的腫瘤在手術前後也用免疫治療，部分直腸癌病人因此沒有開刀；台灣還沒核准這兩種用法。
+mechanism:
+  text: 腸壁細胞的 DNA 變異一點一點累積，正常黏膜先長成突起的腺瘤，也就是一種息肉，其中一部分再變成癌。最早、也最常見的變化之一，是負責煞車的 APC 基因失去作用。多數大腸癌走「染色體不穩定」這條路，染色體片段會遺失或增加；約 10–15% 走另一條路，DNA 抄寫錯誤一直沒有修正，稱為高度微衛星不穩定（MSI-H）。癌細胞會往腸壁深處長，再到附近淋巴結；轉移常見於肝臟。
+  src:
+    - pdq-genetics
+    - pdq-colon
+types:
+  - name: 腺癌
+    nameEn: Adenocarcinoma
+    text: 最常見的類型，從腸壁的腺體細胞長出來。台灣 2023 年的個案中，男性 92.0%、女性 91.0% 屬於這一型。這一頁的治療都以它為主。
+    src:
+      - hpa-report
+      - pdq-colon
+  - name: 修復功能不足型（dMMR／MSI-H）
+    nameEn: Mismatch repair deficient
+    text: 修正 DNA 抄寫錯誤的基因壞掉了。約占全部大腸直腸癌的 10–15%，第四期約 4%。這一型適合用免疫檢查點抑制劑，所以診斷時要先驗。
+    src:
+      - pdq-genetics
+      - pdq-colon
+      - fda-nivo-ipi-crc
+  - name: RAS 沒有突變（RAS 野生型）
+    nameEn: RAS wild-type
+    text: 轉移時可以在化療外加上擋住 EGFR 的抗體 cetuximab 或 panitumumab。腫瘤帶有 KRAS 突變時，把這類抗體加進化療沒有幫助，試驗中病情反而惡化得更快。
+    src:
+      - pdq-colon
+  - name: BRAF V600E 突變
+    nameEn: BRAF V600E-mutant
+    text: 約占轉移性大腸直腸癌的 10%，預後較差。單獨用 BRAF 抑制劑沒有效果，要同時擋住 EGFR。
+    src:
+      - pdq-colon
+  - name: KRAS G12C 突變
+    nameEn: KRAS G12C-mutant
+    text: 約占 4%，預後較差。KRAS G12C 抑制劑要和 EGFR 抗體一起用，避免腫瘤改走 EGFR 這條路繞過去。
+    src:
+      - pdq-colon
+  - name: HER2 陽性
+    nameEn: HER2-positive
+    text: 少數腫瘤細胞表面的 HER2 特別多，可以用針對 HER2 的藥。這些藥目前用在標準化療之後。
+    src:
+      - fda-tucatinib
+causes:
+  - text: 年紀增長是最主要的風險因子。父母、子女或兄弟姊妹得過大腸直腸癌，或自己長過高風險的腺瘤，風險也比較高。
+    src:
+      - pdq-colon
+      - nci-colon
+  - text: 少數病人是遺傳造成。最常見的是林奇症候群（Lynch syndrome），約占新診斷個案的 3%，成因是 MLH1、MSH2、MSH6、PMS2 等修復基因天生帶有變異。另一種是家族性腺瘤性息肉症（FAP），APC 基因天生有變異，腸道會長出大量息肉。
+    src:
+      - pdq-genetics
+  - text: 常吃加工肉與紅肉、蔬果吃得少、缺乏運動、體重過重、吸菸和飲酒，都會增加風險。這些是可以改變的部分。
+    src:
+      - who-crc
+  - text: 長年的潰瘍性結腸炎或克隆氏症（腸道慢性發炎的疾病）也會增加風險。
+    src:
+      - pdq-colon
+signs:
+  - text: 早期多半沒有症狀。常見的表現有糞便帶血、排便習慣改變（腹瀉、便秘或糞便變細）、腹痛、疲倦，以及不明原因的體重下降。
+    src:
+      - who-crc
+      - nci-colon
+  - text: 這些表現也可能來自其他疾病。糞便潛血檢查陽性不等於得了癌症，痔瘡、息肉或其他腸胃出血都可能造成。
+    src:
+      - hpa-screen
+      - nci-colon
+detection:
+  - text: 台灣有公費篩檢。45 至 74 歲的人，以及 40 至 44 歲且父母、兄弟姊妹或子女得過大腸癌的人，每 2 年可以做一次免費的糞便潛血檢查，檢查前不必限制飲食。
+    src:
+      - hpa-screen
+  - text: 篩檢陽性要接著做大腸鏡，看到息肉可以切除，在變成癌之前攔下來。國民健康署引用的資料顯示，陽性後超過 6 個月沒做大腸鏡，罹癌風險增加 30%；拖過一年才做，查出晚期大腸癌的風險是 2.8 倍。
+    src:
+      - hpa-screen
+  - text: 確診要靠切片化驗。接著用電腦斷層、磁振造影等影像看有沒有擴散，並檢驗腫瘤的基因特徵，用來決定治療。
+    src:
+      - who-crc
+  - text: 抽血驗腫瘤標記 CEA 不適合拿來篩檢，因為沒生病卻偏高、生病卻正常的情況都很多。
+    src:
+      - pdq-colon
+numbers:
+  - label: 台灣新診斷人數
+    value: 19,074 人
+    asOf: '2023'
+    src: hpa-report
+    note: 結腸、直腸與肛門合計，不含原位癌。診斷年齡中位數為男性 66 歲、女性 68 歲。
+    basis: official
+  - label: 台灣死亡人數
+    value: 6,791 人
+    asOf: '2023'
+    src: hpa-report
+    note: 結腸、直腸與肛門合計。
+    basis: official
+  - label: 台灣五年存活率
+    value: 第 0–1 期 9 成以上；第 4 期 16%
+    asOf: '2023'
+    src: hpa-screen
+    note: 國民健康署依 112 年癌症登記資料公布，新聞稿沒有寫明是相對或絕對存活率。
+    basis: official
+  - label: 美國五年相對存活率
+    value: 65.4%
+    asOf: '2022'
+    src: seer-crc
+    note: 2016–2022 年診斷的病人。局部期 91.3%、擴散到附近淋巴結 75.2%、遠端轉移 16.9%。
+    basis: official
+care:
+  - when: 第 0–II 期結腸癌、第 0–I 期直腸癌
+    text: 以手術切掉腫瘤與附近淋巴結為主；第 0 期有時只切除息肉就可以。第 II 期結腸癌手術後要不要加化療，專家看法不一，整體效益不大，要看個人的復發風險。
+    src:
+      - pdq-colon
+      - pdq-rectal
+  - when: 第 III 期結腸癌（淋巴結有癌細胞）
+    text: 手術後接著做輔助化療，通常是氟嘧啶類藥物（5-FU 或 capecitabine）加 oxaliplatin，用來降低復發。腫瘤若屬於修復功能不足型，美國在 2026 年 10 月核准化療再加免疫藥 atezolizumab；台灣還沒有核准這個用法。
+    src:
+      - pdq-colon
+      - fda-atezolizumab
+      - tfda
+  - when: 局部晚期直腸癌（第 II–III 期）
+    text: 多數病人先做放射治療與化療，再動手術。把這兩種治療都排在手術前，稱為「全程術前治療」，是目前多數病人的首選。治療後如果腫瘤完全看不到，可以選擇先不開刀、密集追蹤。腫瘤太靠近肛門而必須切除肛門時，會需要永久造口。
+    src:
+      - pdq-rectal
+  - when: 已經轉移
+    text: 第一線多用 FOLFOX 或 FOLFIRI 化療（5-FU 搭配 oxaliplatin 或 irinotecan），再加上 bevacizumab；RAS 沒有突變、腫瘤長在左側腸道的人，加 EGFR 抗體的存活期比加 bevacizumab 略長。MSI-H 的病人以免疫治療作第一線。轉移只在肝或肺而且切得乾淨時，手術仍有機會治癒。
+    src:
+      - pdq-colon
+      - paradigm
+      - fda-nivo-ipi-crc
+  - when: 標準治療都用過之後
+    text: 可以用口服的 fruquintinib、regorafenib，或 trifluridine／tipiracil。FRESCO-2 試驗 691 人中，fruquintinib 組的存活期中位數是 7.4 個月，安慰劑組 4.8 個月；常見副作用是高血壓、手腳紅腫疼痛和蛋白尿。
+    src:
+      - fda-fruquintinib
+      - tfda
+treatments:
+  - kind: surgery
+    title: 手術
+    text: 切除有腫瘤的腸段與附近淋巴結，再把兩端接起來。接不回去時，會在腹壁做一個造口讓糞便排出，有些只是暫時的。在結腸癌，腹腔鏡手術的復發率與存活率和開腹手術相近，住院較短。
+    src:
+      - nci-colon
+      - pdq-colon
+  - kind: chemo
+    title: 化學治療
+    text: 主要是 5-FU 或口服的 capecitabine，搭配 oxaliplatin 或 irinotecan。手術後用來降低復發，轉移時用來控制病情。oxaliplatin 會傷神經，讓手腳麻木刺痛，用得越久越常見。
+    src:
+      - pdq-colon
+  - kind: radiation
+    title: 放射治療
+    text: 主要用在直腸癌，通常在手術前做，目的是減少腫瘤在骨盆腔復發。和化療合用後，一部分病人的腫瘤會完全消失，因此可以選擇不開刀、改為密集追蹤。
+    src:
+      - pdq-rectal
+  - kind: targeted
+    title: 擋住血管或 EGFR 的抗體
+    text: bevacizumab 擋住腫瘤長新血管的訊號，可以和第一線化療併用。cetuximab 與 panitumumab 擋住細胞表面的生長訊號接收器 EGFR，只適合 RAS 沒有突變的腫瘤。
+    drugs:
+      - bevacizumab
+    src:
+      - pdq-colon
+  - kind: targeted
+    title: BRAF V600E 標靶
+    text: encorafenib 加 cetuximab。美國在 2026 年 2 月正式核准這個組合再加化療。依據的 BREAKWATER 試驗收的是轉移後還沒治療過的病人：這一組 236 人的存活期中位數為 30.3 個月，標準治療組 243 人為 15.1 個月；要留意新的皮膚癌、肝毒性、出血與心律變化。台灣只核准不加化療的組合，用於接受過全身治療的病人。
+    src:
+      - fda-encorafenib
+      - tfda
+  - kind: immuno
+    title: 免疫檢查點抑制劑
+    text: 這類藥放開免疫細胞的煞車（PD-1 或 CTLA-4），目前主要用在 MSI-H／dMMR 的腫瘤。CheckMate 8HW 試驗的第一線分析有 255 人，化療組疾病沒惡化的時間中位數是 5.8 個月；nivolumab 加 ipilimumab 組到分析時還有過半的人沒有惡化，所以算不出中位數。常見疲倦、腹瀉與搔癢，也可能讓免疫系統攻擊正常器官。pembrolizumab 是另一個第一線選擇。
+    drugs:
+      - nivolumab
+      - pembrolizumab
+    src:
+      - fda-nivo-ipi-crc
+      - fda-atezolizumab
+      - pdq-colon
+  - kind: targeted
+    title: KRAS G12C 標靶
+    text: 口服的 sotorasib 專門擋住 KRAS G12C 這個突變蛋白，再加上 EGFR 抗體 panitumumab，免得腫瘤改走 EGFR 這條路。美國與台灣都核准用於帶有這個突變、已經用過三種標準化療藥的轉移病人。
+    drugs:
+      - sotorasib
+    src:
+      - fda-sotorasib
+      - tfda
+      - pdq-colon
+  - kind: adc
+    title: 針對 HER2 的藥
+    text: 美國以加速核准讓 tucatinib 加 trastuzumab 用於化療後惡化、RAS 沒有突變的 HER2 陽性病人；台灣的 tucatinib 只核准乳癌。抗體藥物複合體 trastuzumab deruxtecan 在台灣可用於 HER2 強陽性（IHC 3+）、治療過且沒有其他合適選擇的實體腫瘤。
+    drugs:
+      - trastuzumab-deruxtecan
+      - trastuzumab
+    src:
+      - fda-tucatinib
+      - tfda
+  - kind: transplant
+    title: 肝臟移植
+    text: 給少數人的選擇：轉移只在肝臟、一直無法切除，而且化療有效。TransMet 試驗 94 人中，換肝加化療組的五年存活率為 56.6%，只做化療為 12.6%。接受移植的人有 80% 發生嚴重不良事件，只做化療的人為 83%。
+    src:
+      - transmet
+taiwan:
+  - text: MSI-H／dMMR 的轉移性大腸直腸癌，健保在第一線給付 pembrolizumab（2025 年 6 月起），以及 ipilimumab 併用 nivolumab（2026 年 12 月起），用藥前要先通過審查。
+    src:
+      - nhi-969
+  - text: BRAF V600E 突變的病人，健保在第二線給付 encorafenib 併用 cetuximab。標準治療都用過之後，fruquintinib、regorafenib 與 trifluridine／tipiracil 也有條件給付。
+    src:
+      - nhi-9134
+      - nhi-9136
+      - nhi-951
+      - nhi-966
+  - text: 台灣還沒核准的用途包括：dostarlimab 治療直腸癌、atezolizumab 作為大腸癌手術後的輔助治療。sotorasib 併用 panitumumab 在台灣已經核准，但健保的抗腫瘤藥給付規定（2026-11-23 版）沒有列入 sotorasib；trastuzumab deruxtecan 也只給付乳癌。
+    src:
+      - tfda
+      - nhi-index
+      - nhi-9115
+research:
+  - title: 直腸癌先用免疫藥，不急著開刀
+    stage: new
+    text: 對象是修復功能不足型（dMMR／MSI-H）的第 II、III 期直腸癌。先用 PD-1 抗體 dostarlimab，腫瘤消失就密集追蹤。AZUR-1 試驗 154 人中，71% 只用這個藥，沒有再做其他治療也沒有惡化，追蹤時間中位數約 26 個月。美國在 2026 年 10 月加速核准，台灣還沒核准。限制是試驗沒有對照組，藥物可能引起免疫相關副作用，也只適合這一小群病人。
+    src:
+      - fda-dostarlimab
+      - tfda
+  - title: 抽血找殘留癌細胞，決定要不要化療
+    stage: phase3
+    text: 手術後血液裡還測得到腫瘤 DNA（ctDNA）的人，復發風險高很多。照檢驗結果調整治療，成績卻不一致。第 II 期的 DYNAMIC 試驗靠它減少化療，結果不比標準做法差。第 III 期的 DYNAMIC-III 試驗分析 968 人：陰性的人減少化療，三年無復發率 85.3%，標準治療 88.1%，沒有達到「不比較差」的門檻；陽性的人加強化療也沒有更好。2026 年公布的 CIRCULATE 試驗讓第 II 期的陽性病人加做化療，但提早結束、只有 41 人，主要分析未達顯著差異。
+    src:
+      - dynamic-3
+      - circulate
+  - title: 運動與阿斯匹靈能不能減少復發
+    stage: phase3
+    text: CHALLENGE 試驗讓 889 位做完輔助化療的結腸癌病人參加運動計畫或只拿衛教資料，五年無病存活率為 80.3% 與 73.9%，運動組肌肉骨骼不適較多。ALASCCA 試驗中，PIK3CA 熱點突變的 314 人，低劑量阿斯匹靈組三年復發率 7.7%，安慰劑組 14.1%；全體嚴重不良事件為 16.8% 與 11.6%。阿斯匹靈能否延長壽命還不清楚，也不適合每個人。
+    src:
+      - challenge
+      - alascca
+      - aspirin-review
+  - title: 讓免疫治療對多數大腸癌也有用
+    stage: review
+    text: 多數大腸直腸癌不是 MSI-H。STELLAR-303 是第一個在這群病人身上成功的免疫合併療法三期試驗：901 人中，口服 zanzalintinib 加 atezolizumab 的存活期中位數為 10.9 個月，regorafenib 為 9.4 個月。嚴重的治療相關不良事件也比較多（26% 對 10%），包括腸穿孔致死。美國 FDA 還在審查，目標日期延到 2027 年 3 月 3 日。
+    src:
+      - stellar-303
+      - stellar-comment
+      - zanza-fda
+  - title: KRAS G12C 標靶藥一成一敗
+    stage: phase3
+    text: CodeBreaK 300 試驗 160 人中，sotorasib 加 panitumumab 組疾病沒惡化的時間中位數為 5.6 個月，標準治療 2 個月，但整體存活期沒有顯著差異；常見皮疹、皮膚乾與腹瀉。同類的 adagrasib 加 cetuximab 在 461 人的 KRYSTAL-10 試驗沒有贏過化療，美國在 2026 年 9 月撤銷這項加速核准。sotorasib 的第一線三期試驗 CodeBreaK 301 收案中，台灣有參與。
+    src:
+      - fda-sotorasib
+      - krystal-10
+      - fda-withdrawn
+      - codebreak-301
+  - title: 年輕病人為什麼變多
+    stage: lab
+    text: 許多國家 50 歲以下的大腸直腸癌在 20 年間增加了一倍，原因還不清楚。2025 年一項研究分析 11 國 981 個腫瘤的基因體，發現腸道細菌毒素 colibactin 留下的變異痕跡，在 40 歲前確診的人身上出現的比例，是 70 歲以上病人的 3.3 倍。這提示幼年時接觸這類細菌可能有關，但還沒有證明因果。
+    src:
+      - colibactin
+genes:
+  - symbol: APC
+    text: 平常抑制細胞生長。失去作用是多數大腸癌最早的一步；天生帶有變異會造成家族性腺瘤性息肉症。
+    src:
+      - gene-apc
+      - pdq-genetics
+  - symbol: KRAS
+    text: 傳遞生長訊號。有突變時，化療加 EGFR 抗體沒有幫助；其中 G12C 這一型已有專屬的標靶藥。
+    src:
+      - gene-kras
+      - pdq-colon
+  - symbol: BRAF
+    text: 位在 KRAS 下游。V600E 突變預後較差，有專屬的標靶組合。
+    src:
+      - gene-braf
+      - pdq-colon
+  - symbol: MLH1
+    text: 修正 DNA 抄寫錯誤。天生變異會造成林奇症候群；在腫瘤裡被關掉則會造成 MSI-H。
+    src:
+      - gene-mlh1
+      - pdq-genetics
+  - symbol: MSH2
+    text: 和 MLH1 一樣負責修正 DNA 抄寫錯誤，也是林奇症候群的致病基因。
+    src:
+      - gene-msh2
+      - pdq-genetics
+  - symbol: PIK3CA
+    text: 製造生長訊號酵素 PI3K 的一部分。ALASCCA 試驗用它的突變挑選適合阿斯匹靈的病人。
+    src:
+      - gene-pik3ca
+      - alascca
+  - symbol: TP53
+    text: 監看 DNA 損傷、決定修復或讓細胞自毀。它所在的染色體片段在大腸癌中常遺失。
+    src:
+      - gene-tp53
+      - pdq-genetics
+  - symbol: ERBB2
+    text: 製造 HER2 蛋白。過多時可以考慮針對 HER2 的藥。
+    src:
+      - fda-tucatinib
+registry: 結直腸
+trials:
+  cond: colorectal cancer
+companies:
+  - bristol-myers-squibb
+  - merck-msd
+  - roche
+  - gsk
+  - pfizer
+  - amgen
+  - takeda
+  - daiichi-sankyo
+related:
+  - appendix-cancer
+  - small-intestine-cancer
+  - anal-cancer
+  - liver-cancer
+  - gastric-cancer
+  - endometrial-cancer
+glossary:
+  - chemotherapy
+  - targeted-therapy
+  - immunotherapy
+  - checkpoint-inhibitor
+  - biomarker
+  - liquid-biopsy
+  - accelerated-approval
+  - overall-survival
+  - progression-free-survival
+  - adc
+sources:
+  - key: pdq-genetics
+    title: Genetics of Colorectal Cancer (PDQ) – Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/colorectal/hp/colorectal-genetics-pdq
+    type: government
+    lang: en
+    published: '2025-03-21'
+    accessed: '2026-12-25'
+  - key: pdq-colon
+    title: Colon Cancer Treatment (PDQ) – Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-02-12'
+    accessed: '2026-12-25'
+  - key: hpa-report
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    published: 2025-12
+    accessed: '2026-12-25'
+  - key: fda-nivo-ipi-crc
+    title: FDA approves nivolumab with ipilimumab for unresectable or metastatic MSI-H or dMMR colorectal cancer
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-nivolumab-ipilimumab-unresectable-or-metastatic-msi-h-or-dmmr-colorectal-cancer
+    type: regulator
+    lang: en
+    published: '2025-04-08'
+    accessed: '2026-12-25'
+  - key: fda-tucatinib
+    title: FDA grants accelerated approval to tucatinib with trastuzumab for colorectal cancer
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tucatinib-trastuzumab-colorectal-cancer
+    type: regulator
+    lang: en
+    published: '2023-01-19'
+    accessed: '2026-12-25'
+  - key: nci-colon
+    title: Colon Cancer Treatment (PDQ) – Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/colorectal/patient/colon-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-05-16'
+    accessed: '2026-12-25'
+  - key: who-crc
+    title: Colorectal cancer (fact sheet)
+    publisher: 世界衛生組織（WHO）
+    url: https://www.who.int/news-room/fact-sheets/detail/colorectal-cancer
+    type: government
+    lang: en
+    published: '2026-02-13'
+    accessed: '2026-12-25'
+  - key: hpa-screen
+    title: 別等晚期才驚慌！篩檢響應「大腸癌防治月」
+    publisher: 衛生福利部國民健康署
+    url: https://www.mohw.gov.tw/cp-16-85816-1.html
+    type: government
+    lang: zh-TW
+    published: '2026-03-18'
+    accessed: '2026-12-25'
+  - key: seer-crc
+    title: 'Cancer Stat Facts: Colorectal Cancer'
+    publisher: 美國國家癌症研究所 SEER 計畫
+    url: https://seer.cancer.gov/statfacts/html/colorect.html
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: pdq-rectal
+    title: Rectal Cancer Treatment (PDQ) – Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/colorectal/hp/rectal-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-02-12'
+    accessed: '2026-12-25'
+  - key: fda-atezolizumab
+    title: FDA approves atezolizumab in combination with chemotherapy for Stage III mismatch repair deficient colon cancer
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-atezolizumab-combination-chemotherapy-stage-iii-mismatch-repair-deficient-colon-cancer
+    type: regulator
+    lang: en
+    published: '2026-10-08'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: paradigm
+    title: Panitumumab vs Bevacizumab Added to Standard First-line Chemotherapy and Overall Survival Among Patients With RAS Wild-type, Left-Sided Metastatic Colorectal Cancer
+    publisher: JAMA
+    url: https://pubmed.ncbi.nlm.nih.gov/37071094/
+    type: paper
+    lang: en
+    published: '2023-04-18'
+    accessed: '2026-12-25'
+  - key: fda-fruquintinib
+    title: FDA approves fruquintinib in refractory metastatic colorectal cancer
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-fruquintinib-refractory-metastatic-colorectal-cancer
+    type: regulator
+    lang: en
+    published: '2023-11-08'
+    accessed: '2026-12-25'
+  - key: fda-encorafenib
+    title: FDA grants traditional approval to encorafenib for metastatic colorectal cancer with a BRAF V600E mutation
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-encorafenib-metastatic-colorectal-cancer-braf-v600e-mutation
+    type: regulator
+    lang: en
+    published: '2026-02-24'
+    accessed: '2026-12-25'
+  - key: transmet
+    title: Liver transplantation plus chemotherapy versus chemotherapy alone in patients with permanently unresectable colorectal liver metastases (TransMet)
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/39306468/
+    type: paper
+    lang: en
+    published: '2024-09-21'
+    accessed: '2026-12-25'
+  - key: nhi-969
+    title: 藥品給付規定 9.69 免疫檢查點抑制劑（健保署 2026-11-23 版逐字轉載）
+    publisher: 事審救星（轉載衛生福利部中央健康保險署公告）
+    url: https://nhi.hematology.tw/d/9.69
+    type: other
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: nhi-9134
+    title: 藥品給付規定 9.134 Encorafenib（健保署 2026-11-23 版逐字轉載）
+    publisher: 事審救星（轉載衛生福利部中央健康保險署公告）
+    url: https://nhi.hematology.tw/d/9.134
+    type: other
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: nhi-9136
+    title: 藥品給付規定 9.136 Fruquintinib（健保署 2026-11-23 版逐字轉載）
+    publisher: 事審救星（轉載衛生福利部中央健康保險署公告）
+    url: https://nhi.hematology.tw/d/9.136
+    type: other
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: nhi-951
+    title: 藥品給付規定 9.51 Regorafenib（健保署 2026-11-23 版逐字轉載）
+    publisher: 事審救星（轉載衛生福利部中央健康保險署公告）
+    url: https://nhi.hematology.tw/d/9.51
+    type: other
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: nhi-966
+    title: 藥品給付規定 9.66 Trifluridine／tipiracil（健保署 2026-11-23 版逐字轉載）
+    publisher: 事審救星（轉載衛生福利部中央健康保險署公告）
+    url: https://nhi.hematology.tw/d/9.66
+    type: other
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: nhi-9115
+    title: 藥品給付規定 9.115 Trastuzumab deruxtecan（健保署 2026-11-23 版逐字轉載）
+    publisher: 事審救星（轉載衛生福利部中央健康保險署公告）
+    url: https://nhi.hematology.tw/d/9.115
+    type: other
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: nhi-index
+    title: 藥品給付規定第 9 節抗腫瘤藥物條文目錄（健保署 2026-11-23 版）
+    publisher: 事審救星（轉載衛生福利部中央健康保險署公告）
+    url: https://nhi.hematology.tw/
+    type: other
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: fda-dostarlimab
+    title: FDA grants accelerated approval to dostarlimab for locally advanced rectal cancer
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-dostarlimab-locally-advanced-rectal-cancer
+    type: regulator
+    lang: en
+    published: '2026-10-19'
+    accessed: '2026-12-25'
+  - key: dynamic-3
+    title: 'Circulating tumor DNA-guided adjuvant therapy in locally advanced colon cancer: the randomized phase 2/3 DYNAMIC-III trial'
+    publisher: Nature Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/41115959/
+    type: paper
+    lang: en
+    published: 2025-12
+    accessed: '2026-12-25'
+  - key: circulate
+    title: ctDNA-Guided Adjuvant Chemotherapy Significantly Improves DFS, TTR in Stage II Colon Cancer
+    publisher: OncLive
+    url: https://www.onclive.com/view/ctdna-guided-adjuvant-chemotherapy-improves-dfs-reduces-disease-recurrence-in-stage-ii-colon-cancer
+    type: news
+    lang: en
+    published: '2026-05-31'
+    accessed: '2026-12-25'
+  - key: challenge
+    title: Structured Exercise after Adjuvant Chemotherapy for Colon Cancer
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/40450658/
+    type: paper
+    lang: en
+    published: '2025-07-03'
+    accessed: '2026-12-25'
+  - key: alascca
+    title: Low-Dose Aspirin for PI3K-Altered Localized Colorectal Cancer
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/40961426/
+    type: paper
+    lang: en
+    published: '2025-09-18'
+    accessed: '2026-12-25'
+  - key: aspirin-review
+    title: 'From ASCOLT to ALASCCA: A Practical Framework for Biomarker-Selected Adjuvant Aspirin in PI3K-Altered Colorectal Cancer'
+    publisher: Journal of Gastrointestinal Cancer
+    url: https://pubmed.ncbi.nlm.nih.gov/43013199/
+    type: paper
+    lang: en
+    published: '2026-11-11'
+    accessed: '2026-12-25'
+  - key: stellar-303
+    title: 'Zanzalintinib plus atezolizumab versus regorafenib in refractory colorectal cancer (STELLAR-303): a randomised, open-label, phase 3 trial'
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/41130252/
+    type: paper
+    lang: en
+    published: '2025-11-15'
+    accessed: '2026-12-25'
+  - key: stellar-comment
+    title: 'STELLAR-303: Breaking the immunotherapy wall in MSS colorectal cancer'
+    publisher: Med
+    url: https://pubmed.ncbi.nlm.nih.gov/41519113/
+    type: paper
+    lang: en
+    published: '2026-01-09'
+    accessed: '2026-12-25'
+  - key: zanza-fda
+    title: FDA Extends Review Period for Zanzalintinib Plus Atezolizumab NDA in Pretreated mCRC
+    publisher: OncLive
+    url: https://www.onclive.com/view/fda-extends-review-period-for-zanzalintinib-plus-atezolizumab-nda-in-pretreated-mcrc
+    type: news
+    lang: en
+    published: '2026-09-11'
+    accessed: '2026-12-25'
+  - key: fda-sotorasib
+    title: FDA approves sotorasib with panitumumab for KRAS G12C-mutated colorectal cancer
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-sotorasib-panitumumab-kras-g12c-mutated-colorectal-cancer
+    type: regulator
+    lang: en
+    published: '2025-01-16'
+    accessed: '2026-12-25'
+  - key: krystal-10
+    title: FDA Withdraws Adagrasib/Cetuximab Approval in KRAS G12C-Mutated CRC
+    publisher: CancerNetwork
+    url: https://www.cancernetwork.com/view/fda-withdraws-adagrasib-cetuximab-approval-in-kras-g12c-mutated-crc
+    type: news
+    lang: en
+    published: '2026-09-08'
+    accessed: '2026-12-25'
+  - key: fda-withdrawn
+    title: Withdrawn | Cancer Accelerated Approvals
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/resources-information-approved-drugs/withdrawn-cancer-accelerated-approvals
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: codebreak-301
+    title: Study of Sotorasib, Panitumumab and FOLFIRI Versus FOLFIRI With or Without Bevacizumab-awwb in Treatment-naïve Participants With Metastatic Colorectal Cancer With KRAS p.G12C Mutation (NCT06252649)
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06252649
+    type: registry
+    lang: en
+    published: '2026-09-03'
+    accessed: '2026-12-25'
+  - key: colibactin
+    title: Geographic and age variations in mutational processes in colorectal cancer
+    publisher: Nature
+    url: https://pubmed.ncbi.nlm.nih.gov/40267983/
+    type: paper
+    lang: en
+    published: 2025-07
+    accessed: '2026-12-25'
+  - key: gene-apc
+    title: APC gene
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/gene/apc/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: gene-kras
+    title: KRAS gene
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/gene/kras/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: gene-braf
+    title: BRAF gene
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/gene/braf/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: gene-mlh1
+    title: MLH1 gene
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/gene/mlh1/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: gene-msh2
+    title: MSH2 gene
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/gene/msh2/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: gene-pik3ca
+    title: PIK3CA gene
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/gene/pik3ca/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: gene-tp53
+    title: TP53 gene
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/gene/tp53/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-3
+  checkedBy: cancer-checker-3
+  checkedOn: '2026-12-25'
+  notes: 補上結腸癌與直腸癌期別的區別、encorafenib 核准的試驗對象、第 II 期 ctDNA 試驗的正面結果，以及 sotorasib 與 trastuzumab deruxtecan 的健保現況；修正 KRAS 突變與 EGFR 抗體、colibactin 倍數的說法。

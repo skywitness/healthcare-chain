@@ -1,0 +1,361 @@
+kind: cancer
+nameZh: 何杰金氏淋巴瘤
+nameEn: Hodgkin lymphoma
+aliases: [HL, 何杰金氏淋巴癌, 何杰金氏病, 霍奇金淋巴瘤]
+group: blood-lymph
+depth: full
+codes:
+  icd10: [C81]
+  orpha: [98293]
+spot: m-torso-lymph
+picture: lymph
+oneLiner: 年輕人也會得的淋巴癌，多數病人可以治癒
+summary: 何杰金氏淋巴瘤是淋巴球變成的癌症，常從脖子或胸部的淋巴結開始。台灣 2023 年有 205 人新診斷，年齡中位數只有 35 歲。治療以化療為主，部分人加放射線，美國估計最多九成的新病人能治癒。多數人治好後還有很長的人生，所以現在除了治好，也要設法減少不孕、心臟病和日後的第二種癌症。2026 年美國核准第三、四期病人一開始就用免疫藥 nivolumab 搭配化療，台灣還沒有核准這個用途。
+mechanism:
+  text: 腫大的淋巴結裡，真正的癌細胞其實很少。它們叫 Reed-Sternberg 細胞，是又大又不正常的淋巴球，可能有好幾個細胞核。四周圍滿了免疫細胞，卻攻擊不了它們。一個重要原因是癌細胞第 9 號染色體的一小段變多，讓表面長出大量的 PD-L1 和 PD-L2，等於踩住免疫細胞的煞車。放開這個煞車的 PD-1 免疫藥，現在已是主要治療之一。
+  src: [pdq-patient, pdl1, pdq-hp]
+types:
+  - name: 典型何杰金氏淋巴瘤
+    nameEn: Classic Hodgkin lymphoma
+    text: 絕大多數病人屬於這一型。癌細胞表面有 CD30，所以能用針對 CD30 的抗體藥物複合體。底下再分成結節硬化、混合細胞、淋巴球豐富和淋巴球缺乏四種。
+    src: [pdq-patient, pdq-hp]
+  - name: 結節硬化型
+    nameEn: Nodular sclerosis
+    text: 典型裡最常見的一種。台灣一項病理研究中，它的比例從 1982–1995 年的 53% 升到 1996–2007 年的 68%，越來越接近西方國家。
+    src: [tw-subtype]
+  - name: 結節性淋巴球為主型（NLPHL）
+    nameEn: Nodular lymphocyte-predominant Hodgkin lymphoma
+    text: 少見，長得慢。癌細胞帶的是 CD20，沒有 CD30，所以用的藥不同，例如 rituximab。約 10% 的人在 10 年內會轉變成長得快的 B 細胞淋巴瘤。
+    src: [pdq-patient, pdq-hp]
+causes:
+  - text: 年齡有兩個高峰。美國的資料顯示 20 到 39 歲最多，65 歲以後又有一個較小的高峰。男性的風險略高。
+    src: [pdq-hp, pdq-patient]
+  - text: 兒童或青少年時期感染過 EB 病毒的人，風險較高。台灣一項研究檢查 173 個病人的檢體，其中一半驗得到 EB 病毒。不過這種病毒很常見，感染過的人絕大多數不會得淋巴瘤。
+    src: [pdq-hp, tw-subtype, lymphoma-action]
+  - text: 父母或兄弟姊妹得過何杰金氏淋巴瘤的人，風險較高。也有很多病人沒有任何已知的風險因子。
+    src: [pdq-patient]
+signs:
+  - text: 最常見的是脖子、腋下或鼠蹊部的淋巴結腫大，通常不會痛。
+    src: [pdq-patient]
+  - text: 有些人會不明原因發燒、夜間盜汗到濕透，或半年內體重掉了一成以上。這三項合稱 B 症狀，會影響分期和治療的選擇。
+    src: [pdq-hp]
+  - text: 也可能覺得很疲倦，或皮膚發癢，洗澡或喝酒後癢得更明顯。
+    src: [pdq-patient]
+detection:
+  - text: 要取出淋巴結組織才能確診，最好把整顆淋巴結切下來。病理醫師找 Reed-Sternberg 細胞，並檢查 CD30、CD15 和 CD20 等標記，分清楚是哪一型。
+    src: [pdq-hp, pdq-patient]
+  - text: 用正子電腦斷層（PET-CT）看癌細胞分布在哪些地方，決定第一到第四期。它已經取代過去的骨髓切片。治療前也會驗 B 型、C 型肝炎和愛滋病毒。
+    src: [pdq-hp]
+  - text: 做完前兩次化療後通常再做一次 PET。結果是預測治療會不會失敗的最好工具，醫師會據此決定減輕還是加強治療。
+    src: [pdq-hp]
+numbers:
+  - label: 台灣一年新診斷
+    value: 205 人
+    asOf: '2023'
+    src: registry
+    basis: official
+    note: 男性 114 人、女性 91 人，診斷年齡中位數 35 歲。每 10 萬人 0.89 人（年齡標準化）
+  - label: 美國 5 年相對存活率
+    value: 89.3%
+    asOf: '2022'
+    src: seer
+    basis: official
+    note: 美國 SEER 資料，2016–2022 年，所有期別合計
+  - label: 美國第一期到第四期 5 年相對存活率
+    value: 92.7%、95.4%、87.7%、82.8%
+    asOf: '2022'
+    src: seer
+    basis: official
+    note: 美國 SEER 17 個登記區，2016–2022 年，依序為第一、二、三、四期
+  - label: 台大醫院病人的 10 年整體存活率
+    value: 79%
+    asOf: '2004'
+    src: tw-ntuh
+    basis: study
+    note: 單一醫院 133 人，1985–2004 年診斷，早於現在的新藥
+care:
+  - when: 早期（一、二期），沒有風險因子
+    text: 先做 ABVD 化療，中途用 PET 看反應。PET 正常的人可以不照放射線，整體存活沒有差別，但復發會多一些。德國 HD16 試驗有 628 名 PET 正常的人，5 年時病情沒有惡化的比例，有照的是 93.4%，沒照的是 86.1%。放射線的代價要很多年後才看得到，包括第二種癌症和心臟病。
+    src: [pdq-hp]
+  - when: 早期，但有風險因子
+    text: 風險因子包括胸部腫塊很大、有 B 症狀，或三處以上淋巴結受侵犯。多數人用化療加放射線。中途 PET 仍有殘留時，試驗支持換成更強的 BEACOPP 化療：381 人隨機分組，之後都照放射線，5 年整體存活率 96%，續用 ABVD 的是 89%。更強的化療也比較容易造成不孕。
+    src: [pdq-hp]
+  - when: 晚期（三、四期）
+    text: 美國的首選是 nivolumab 加 AVD 化療，不適合免疫藥的人改用 brentuximab vedotin 加 AVD。歐洲另有較強的 BrECADD，用在 60 歲以下的人。考量費用時，ABVD 仍是合理的選擇。台灣已核准 brentuximab vedotin 的這兩種第一線搭配，nivolumab 的第一線用途還沒有。
+    src: [pdq-hp, fda-nivo, hd21, tfda]
+  - when: 復發或難治
+    text: 通常先用另一組藥把癌細胞壓下來，再做自體幹細胞移植。超過一半的人能長期不復發，甚至治癒。還沒用過 brentuximab vedotin 或 PD-1 免疫藥的人，可以考慮兩種合用。身體不適合移植的人，可以單用 PD-1 免疫藥緩解病情。
+    src: [pdq-hp]
+  - when: 結節性淋巴球為主型
+    text: 沒有症狀、腫瘤量少的人可以先觀察。早期多半只照局部放射線，晚期用 rituximab 加化療。因為有機會轉變成長得快的淋巴瘤，要長期追蹤，復發時要重新切片。
+    src: [pdq-hp]
+treatments:
+  - kind: chemo
+    title: ABVD 化療
+    text: 由 doxorubicin、bleomycin、vinblastine 和 dacarbazine 組成，當了三十年的標準。bleomycin 會傷肺，年紀大的人尤其要小心；晚期病人中途 PET 正常時，後面可以拿掉它，效果幾乎不變。doxorubicin 會增加日後心臟病的風險。ABVD 對生育能力的影響較小。
+    src: [pdq-hp]
+  - kind: chemo
+    title: BrECADD（台灣已核准）
+    text: 把 brentuximab vedotin 放進較強的化療。HD21 試驗有 1,482 名 60 歲以下的晚期病人，追蹤中位數 48 個月，4 年時病情沒有惡化的比例是 94.3%，舊的強效化療 eBEACOPP 是 90.9%。嚴重的治療傷害較少，但仍有 42%（對 59%）。治療後生殖功能恢復的比例，男性和女性也都較高。
+    src: [hd21, hd21-fertility, tfda]
+  - kind: adc
+    title: Brentuximab vedotin
+    text: 抗體黏上癌細胞的 CD30，再把化療藥送進去。第一線搭配 AVD，和 ABVD 比較的試驗有 1,334 人，追蹤中位數 73 個月，6 年整體存活率 93.9% 對 89.4%；代價是手腳麻痛的神經病變較多，大多會好轉。移植後復發風險高的人也可以用。台灣已核准這些用途。
+    src: [pdq-hp, tfda]
+  - kind: immuno
+    title: Nivolumab 加 AVD（台灣未核准）
+    text: 放開免疫煞車，再加三種化療藥。S1826 試驗有 994 名 12 歲以上的三、四期病人，追蹤中位數 2.1 年，2 年時病情沒有惡化的比例是 92%，brentuximab vedotin 組是 83%；明顯的神經病變是 3% 對 32%。9% 的人出現免疫引起的副作用。台灣的許可證還沒有這個用途。
+    drugs: [nivolumab]
+    src: [pdq-hp, fda-nivo, tfda]
+  - kind: immuno
+    title: 復發後單用 PD-1 免疫藥
+    text: Pembrolizumab 和 nivolumab 都可用在復發的人。一項試驗把 304 名不能移植或移植後復發的人分兩組，病情沒有惡化的時間中位數，pembrolizumab 組是 13.2 個月，brentuximab vedotin 組是 8.3 個月；嚴重副作用是 16% 對 11%。台灣兩種都已核准，nivolumab 的條件較嚴。
+    drugs: [pembrolizumab, nivolumab]
+    src: [pdq-hp, tfda]
+  - kind: radiation
+    title: 放射治療
+    text: 現在很少單獨使用，多半接在化療後面，只照原本有癌細胞的地方。年輕女性照到胸部，日後得乳癌的風險會增加；照到脖子可能造成甲狀腺功能低下。放射線範圍和劑量已比過去小很多。
+    src: [pdq-hp]
+  - kind: transplant
+    title: 自體幹細胞移植
+    text: 先存下自己的造血幹細胞，用很強的化療清除癌細胞，再輸回來重建骨髓。對復發但仍對化療有反應的人，隨機試驗中 3 年治療沒有失敗的比例是 55%，只用化療的是 34%，但整體存活沒有差別。多年後的影響包括性腺和甲狀腺功能低下、心臟病，以及第二種癌症。
+    src: [pdq-hp]
+  - kind: supportive
+    title: 保留生育能力與長期追蹤
+    text: 治療前可以先冷凍卵子或精子。過去的資料顯示，治療後 15 到 20 年，累計死於第二種癌症、心血管病或肺纖維化的人，會超過死於這個淋巴瘤的人，所以治好以後仍要長期追蹤。脖子照過放射線的人要定期驗甲狀腺；吸菸會讓肺癌風險再增加。
+    src: [pdq-hp]
+taiwan:
+  - text: 健保給付 brentuximab vedotin 用在第一線，但只限第四期、預後分數 4 到 7 分、CD30 陽性的成人，而且條文寫的是搭配 AVD，沒有列 BrECADD。移植後復發風險高的人，以及移植後復發，或不能移植且至少用過兩種治療的人，也可以申請。都要事先審查，終身有給付上限。
+    src: [nhi-bv]
+  - text: Nivolumab 和 pembrolizumab 的健保條件相同，只給付做過自體移植、又用過移植後的 brentuximab vedotin，仍然復發或惡化的成人。
+    src: [nhi-pd1]
+  - text: Nivolumab 加 AVD 用在第一線，美國 2026 年 3 月核准，歐盟的適應症也已納入。台灣許可證上的何杰金氏淋巴瘤用途，仍只有多次治療後復發的人，而且是加速核准。
+    src: [fda-nivo, ema-nivo, tfda]
+research:
+  - title: 免疫藥進入晚期第一線
+    stage: new
+    text: S1826 試驗讓美國在 2026 年 3 月核准 nivolumab 加 AVD。它對年紀大的人幫助特別明顯：99 名 60 歲以上的病人，2 年整體存活率是 96%，brentuximab vedotin 組是 85%，感染和神經病變也較少。追蹤還短，免疫藥的長期影響要再觀察。
+    src: [fda-nivo, s1826-old]
+  - title: N-AVD 和 BrECADD 怎麼選
+    stage: phase3
+    text: 兩種做法還沒有隨機比較的結果。2026 年 12 月，兩個團隊在學會年會上合併各自三期試驗中 930 名 18 到 60 歲病人的資料，用統計方法調整差異後，3 年病情沒有惡化的比例，BrECADD 是 94.9%，nivolumab 加 AVD 是 90.6%；整體存活都接近 99%。代價是嚴重的治療傷害 44% 對 11%。風險分數低的人差距很小，風險高的人差距較大。直接比較兩者的三期試驗 N-BRAVE 正在進行。
+    src: [joint]
+  - title: 早期病人能不能也加新藥、少照放射線
+    stage: phase3
+    text: 美國和加拿大的試驗預計收 1,875 名一、二期的兒童和成人，把標準治療和加入 brentuximab vedotin、nivolumab 的新做法拿來比較。另一項跨國試驗 RADAR 預計收 1,042 人，用 brentuximab vedotin 取代 ABVD 裡的 bleomycin。兩項都依 PET 結果調整治療，預計最快 2030 年才有主要結果。
+    src: [ct-ahod, ct-radar]
+  - title: 抽血找癌細胞的 DNA
+    stage: phase2
+    text: 化療後血液裡還有沒有癌細胞的 DNA，可能比影像更早看出誰會復發。HD21 的分析發現，兩次化療後驗得到的人，4 年病情沒有惡化的比例推估是 72.2%，驗不到的是 95.3%。美國的 PRECISE-HL 試驗正在測試，驗不到的人能不能少做化療。目前還不能用來決定一般病人的治療。
+    src: [mrd, ct-precise]
+  - title: 復發後的雙重或三重免疫組合
+    stage: phase2
+    text: Nivolumab 加 brentuximab vedotin 已是復發時的選項，歐盟核准給 5 到 30 歲、一次治療後復發或難治的人。再加第三種藥 ipilimumab 的試驗收 147 人，完全緩解（檢查已看不到癌細胞）的比例是 70.3%，兩種藥是 64.7%，沒有達到目標，嚴重皮疹還變多。研究者仍想知道，這類組合能不能讓部分人不用移植。
+    src: [e4412, ema-nivo]
+  - title: PD-1 免疫藥失效後的 LAG-3 藥
+    stage: phase2
+    text: LAG-3 是另一個免疫煞車。KEYFORM-008 試驗收 203 名 PD-1 藥失效的人，favezelimab 加 pembrolizumab 的病情沒有惡化時間中位數是 6.4 個月，化療是 5.7 個月，雖然達到統計標準，差距很小；腫瘤縮小的比例反而較低（44.2% 對 67.7%），不過嚴重的治療副作用也較少（18.3% 對 40.2%）。藥廠已終止這個藥的整個開發計畫。
+    src: [keyform]
+genes:
+  - symbol: CD274
+    text: 做出 PD-L1，免疫煞車的按鈕。一項研究檢查 108 個典型病人的檢體，97% 在這個位置有拷貝數變化。
+    src: [pdl1]
+  - symbol: PDCD1LG2
+    text: 做出 PD-L2，和 PD-L1 的基因相鄰，常一起變多。
+    src: [pdl1]
+  - symbol: JAK2
+    text: 傳遞生長訊號的酵素。它的訊號會讓癌細胞再做出更多 PD-L1 和 PD-L2。
+    src: [pdl1]
+  - symbol: TNFRSF8
+    text: 做出 CD30。典型的癌細胞表面有很多，正常細胞很少，是 brentuximab vedotin 的靶點。
+    src: [pdq-hp, hgnc-cd30]
+registry: 何杰金氏淋巴瘤
+trials:
+  cond: '"Classic Hodgkin Lymphoma"'
+companies: [bristol-myers-squibb, takeda, merck-msd]
+related: [diffuse-large-b-cell-lymphoma, follicular-lymphoma, t-cell-nk-cell-lymphoma]
+glossary: [chemotherapy, adc, checkpoint-inhibitor, immunotherapy, progression-free-survival, overall-survival, control-group, accelerated-approval, biomarker, nhi-taiwan]
+sources:
+  - key: pdq-hp
+    title: Hodgkin Lymphoma Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/lymphoma/hp/adult-hodgkin-treatment-pdq
+    type: government
+    published: '2025-02-12'
+    accessed: '2026-12-25'
+  - key: pdq-patient
+    title: Hodgkin Lymphoma Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/lymphoma/patient/adult-hodgkin-treatment-pdq
+    type: government
+    published: '2026-10-15'
+    accessed: '2026-12-25'
+  - key: seer
+    title: "Cancer Stat Facts: Hodgkin Lymphoma"
+    publisher: 美國 NCI SEER
+    url: https://seer.cancer.gov/statfacts/html/hodg.html
+    type: government
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料（資料集 6399）
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: tw-subtype
+    title: Changing patterns in the frequency of Hodgkin lymphoma subtypes and Epstein-Barr virus association in Taiwan
+    publisher: Cancer Science
+    url: https://pubmed.ncbi.nlm.nih.gov/18201268/
+    type: paper
+    published: 2008-02
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: tw-ntuh
+    title: Clinical characteristics and treatment response of Hodgkin's lymphoma in Taiwan
+    publisher: Journal of the Formosan Medical Association
+    url: https://pubmed.ncbi.nlm.nih.gov/18218572/
+    type: paper
+    published: 2008-01
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: lymphoma-action
+    title: Causes and risk factors for lymphoma
+    publisher: Lymphoma Action
+    url: https://lymphoma-action.org.uk/information-and-support/what-lymphoma/causes-and-risk-factors-lymphoma
+    type: association
+    accessed: '2026-12-25'
+  - key: pdl1
+    title: PD-L1 and PD-L2 Genetic Alterations Define Classical Hodgkin Lymphoma and Predict Outcome
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/27069084/
+    type: paper
+    published: '2016-08-10'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: hgnc-cd30
+    title: HGNC：TNFRSF8（TNF receptor superfamily member 8，舊名 CD30）
+    publisher: HUGO Gene Nomenclature Committee
+    url: https://rest.genenames.org/fetch/symbol/TNFRSF8
+    type: dataset
+    accessed: '2026-12-25'
+  - key: fda-nivo
+    title: FDA approves nivolumab with chemotherapy for previously untreated Hodgkin lymphoma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-nivolumab-chemotherapy-previously-untreated-hodgkin-lymphoma
+    type: regulator
+    published: '2026-03-20'
+    accessed: '2026-12-25'
+  - key: ema-nivo
+    title: Opdivo（nivolumab）EPAR
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/medicines/human/EPAR/opdivo
+    type: regulator
+    accessed: '2026-12-25'
+  - key: hd21
+    title: "Assessing the efficacy and tolerability of PET-guided BrECADD versus eBEACOPP in advanced-stage, classical Hodgkin lymphoma (HD21): a randomised, multicentre, parallel, open-label, phase 3 trial"
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/38971175/
+    type: paper
+    published: '2024-07-27'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: hd21-fertility
+    title: "Fertility in patients with advanced-stage classic Hodgkin lymphoma treated with BrECADD versus eBEACOPP: a secondary analysis of the multicentre, randomised, parallel, open-label, phase 3 HD21 trial"
+    publisher: The Lancet Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/40652943/
+    type: paper
+    published: 2025-08
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: s1826-old
+    title: Nivolumab-AVD Versus Brentuximab Vedotin-AVD in Older Patients With Advanced-Stage Classic Hodgkin Lymphoma Enrolled on S1826
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/40523203/
+    type: paper
+    published: '2025-09-20'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: joint
+    title: "BrECADD vs Nivolumab-AVD in Advanced-Stage Classic Hodgkin Lymphoma: Joint GHSG/SWOG Analysis"
+    publisher: OncoDaily
+    url: https://oncodaily.com/hematology/brecadd-vs-n-avd-ash26-653987
+    type: news
+    published: '2026-12-15'
+    accessed: '2026-12-25'
+  - key: ct-ahod
+    title: "NCT05675410：A Study to Compare Standard Therapy to Treat Hodgkin Lymphoma to the Use of Two Drugs, Brentuximab Vedotin and Nivolumab"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05675410
+    type: registry
+    accessed: '2026-12-25'
+  - key: ct-radar
+    title: "NCT04685616：Brentuximab Vedotin in Early Stage Hodgkin Lymphoma（RADAR）"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT04685616
+    type: registry
+    accessed: '2026-12-25'
+  - key: mrd
+    title: MRD-2 in the GHSG HD21 trial assessed by a validated circulating tumor DNA sequencing assay
+    publisher: Blood
+    url: https://pubmed.ncbi.nlm.nih.gov/41662627/
+    type: paper
+    published: '2026-05-07'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: ct-precise
+    title: "NCT06745076：Personalized Reduction of Chemotherapy Intensity Through ctDNA Evaluation for the Treatment of Patients With Advanced Hodgkin Lymphoma（PRECISE-HL）"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06745076
+    type: registry
+    accessed: '2026-12-25'
+  - key: e4412
+    title: A randomized phase 2 study of ipilimumab, nivolumab, and brentuximab vedotin in patients with relapsed Hodgkin lymphoma
+    publisher: Blood
+    url: https://pubmed.ncbi.nlm.nih.gov/41662628/
+    type: paper
+    published: '2026-04-30'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: keyform
+    title: Favezelimab Combo Boosts PFS vs Chemo in PD-1–Refractory Hodgkin Lymphoma
+    publisher: CancerNetwork
+    url: https://www.cancernetwork.com/view/favezelimab-combo-boosts-pfs-vs-chemo-in-pd-1-refractory-hodgkin-lymphoma
+    type: news
+    published: '2026-06-14'
+    accessed: '2026-12-25'
+  - key: nhi-bv
+    title: 藥品給付規定 9.56 Brentuximab vedotin（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.56
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-pd1
+    title: 藥品給付規定 9.69 免疫檢查點抑制劑（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.69
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-9
+  checkedBy: cancer-checker-9
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源。改正 EB 病毒比例的歧義寫法、補上兩種新療法直接比較的試驗、LAG-3 試驗的副作用比較與男性生殖功能結果，並改順句子。

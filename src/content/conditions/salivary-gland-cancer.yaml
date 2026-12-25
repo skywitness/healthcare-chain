@@ -1,0 +1,308 @@
+kind: cancer
+nameZh: 唾液腺癌
+nameEn: Salivary gland cancer
+aliases:
+  - 腮腺癌
+  - 頜下腺癌
+  - 腺樣囊狀癌
+  - 黏液表皮樣癌
+group: head-neck
+depth: short
+codes:
+  icd10:
+    - C07
+    - C08
+  orpha: []
+spot: m-head-salivary
+oneLiner: 長在製造口水的腺體的少見癌症，種類很多，用藥要先化驗腫瘤特徵
+summary: 唾液腺分布在耳前、下巴、舌下和口腔黏膜，長出的腫瘤有一半以上是良性。惡性的種類很多，長得快慢差很大。能開刀就先開刀，高風險的加做放射治療。復發或轉移時沒有通用的標準藥物，要化驗腫瘤有沒有 HER2、雄性素受體或 NTRK 融合等特徵，再選藥。
+mechanism:
+  text: 唾液腺的腫瘤有將近 40 種組織型態，是全身變化最多的一群。有些類型帶有特定的基因重組（基因接錯位置），例如腺樣囊狀癌常牽涉 MYB 和 NFIB。
+  src:
+    - pdq-sal
+    - acc-mol
+types:
+  - name: 黏液表皮樣癌
+    nameEn: Mucoepidermoid carcinoma
+    text: 最常見。低惡性度的早期腫瘤，通常開刀就能控制；高惡性度的要加做放射治療。
+    src:
+      - pdq-sal
+  - name: 腺樣囊狀癌
+    nameEn: Adenoid cystic carcinoma
+    text: 長得慢，但喜歡沿著神經走，常在多年後復發或轉移到遠處。目前沒有核准的專用藥物。
+    src:
+      - pdq-sal
+      - acc-ami
+  - name: 唾液腺導管癌
+    nameEn: Salivary duct carcinoma
+    text: 惡性度高、容易轉移。常帶有 HER2 或雄性素受體，可以用對應的藥。
+    src:
+      - pdq-sal
+      - sdc-review
+causes:
+  - text: 頭頸部照過放射線，以及喝酒，國際癌症研究機構都認定有充分證據。橡膠製造等職業的風險也較高。多數病人找不到原因。
+    src:
+      - pdq-sal
+      - iarc
+signs:
+  - text: 最常見的是耳前、臉頰、下巴或口腔裡一個不痛的腫塊。臉部麻木、無力或持續疼痛，比較像惡性腫瘤壓到神經，需要醫師檢查。
+    src:
+      - pdq-sal
+      - nci-sal
+detection:
+  - text: 多半先用細針抽一點細胞化驗，再用磁振造影或電腦斷層看範圍。這種癌不容易判讀，美國國家癌症研究所建議請有經驗的病理醫師再看一次。
+    src:
+      - nci-sal
+numbers:
+  - label: 台灣一年新診斷人數
+    value: 382 人
+    asOf: '2023'
+    src: tw-registry
+    note: 主唾液腺。男性 211 人，女性 171 人；年齡標準化發生率每 10 萬人 1.07 人。
+    basis: official
+  - label: 美國五年相對存活率，依範圍
+    value: 只在腺體 96%，附近 70%，遠處轉移 42%
+    asOf: '2021'
+    src: acs-sal
+    note: 美國 SEER，2015–2021 年診斷，各類型合計。
+    basis: official
+care:
+  - when: 可以開刀
+    text: 手術切除，中、高惡性度的多半一起清除同側頸部淋巴結。腫瘤較大、惡性度高、切除邊緣有癌細胞或淋巴結轉移時，再加放射治療。
+    src:
+      - sfro
+  - when: 復發或轉移
+    text: 先化驗腫瘤特徵。有對應特徵的用標靶或荷爾蒙藥，效果多半比化療好；沒有的以含鉑化療為主，效果有限。單用免疫藥的成績不理想。
+    src:
+      - sgc-review
+treatments:
+  - kind: surgery
+    title: 手術
+    text: 腮腺緊鄰顏面神經，手術後可能臉部無力，或在吃東西時臉頰發紅、流汗。
+    drugs: []
+    src:
+      - pdq-sal
+  - kind: radiation
+    title: 放射治療
+    text: 用在手術後，或不能開刀的人。手術後再加化療有沒有幫助，還沒有答案：美國 252 人的隨機試驗還沒公布結果。
+    drugs: []
+    src:
+      - sfro
+      - pdq-sal
+      - rtog1008
+  - kind: targeted
+    title: 看腫瘤特徵選藥
+    text: HER2 陽性：可用 trastuzumab 加化療，或抗體藥物複合體 trastuzumab deruxtecan。雄性素受體陽性：用阻斷雄性素的荷爾蒙療法。帶 NTRK 融合：24 人用 larotrectinib，92% 腫瘤明顯縮小，副作用大多輕微，沒有對照組。trastuzumab 和荷爾蒙藥在台灣沒有核准用於唾液腺癌。
+    drugs:
+      - trastuzumab
+      - trastuzumab-deruxtecan
+    src:
+      - sdc-review
+      - laro-sgc
+      - tfda
+taiwan:
+  - text: 健保給付 larotrectinib，用於帶 NTRK 融合、無法切除或轉移，而且沒有其他合適治療的唾液腺腫瘤，要事先審查。
+    src:
+      - nhi-laro
+  - text: 食藥署核准 trastuzumab deruxtecan 用於 HER2 強陽性（3+）、治療過且沒有其他合適選擇的晚期實體腫瘤，不限部位。
+    src:
+      - tfda
+research:
+  - title: 新的 HER2 抗體藥物複合體
+    stage: phase2
+    text: trastuzumab rezetecan 的第二期試驗，HER2 高表現的 24 人裡 92% 腫瘤明顯縮小，低表現的 22 人是 46%。四成的人有嚴重副作用，以白血球下降最多。試驗沒有對照組，台灣未核准。
+    src:
+      - shr-a1811
+      - tfda
+  - title: 兩種荷爾蒙藥一起用
+    stage: phase2
+    text: 日本的試驗看雄性素受體陽性的病人：darolutamide 單用只有 8% 的人腫瘤明顯縮小，加上 goserelin 是 45%。兩組不是隨機分配，不能直接比較。
+    src:
+      - discovary
+  - title: 腺樣囊狀癌的 MYB 藥物
+    stage: phase1
+    text: REM-422 讓細胞少做 MYB 蛋白。公司公布，驗出相關特徵的 7 人裡，3 人腫瘤明顯縮小，第二期正在收案。另一個藥 amivantamab 沒有成功，18 人裡只有 1 人縮小。
+    src:
+      - rem422
+      - acc-ami
+genes:
+  - symbol: ERBB2
+    text: 做出 HER2。過多時，可以用抗 HER2 的藥。
+    src:
+      - sdc-review
+  - symbol: NTRK3
+    text: 常和 ETV6 接在一起，多見於分泌型癌，可以用 larotrectinib。
+    src:
+      - laro-sgc
+  - symbol: MYB
+    text: 腺樣囊狀癌裡常因基因重組而過度活躍，是新藥的靶點。
+    src:
+      - acc-mol
+      - rem422
+registry: 主唾液腺
+trials:
+  cond: '"Salivary Gland Cancer" OR "Salivary Gland Carcinoma"'
+companies:
+  - daiichi-sankyo
+  - hengrui
+related:
+  - oral-cancer
+  - nasal-sinus-cancer
+  - oropharyngeal-cancer
+glossary:
+  - biomarker
+  - targeted-therapy
+  - adc
+  - hormone
+sources:
+  - key: pdq-sal
+    title: Salivary Gland Cancer Treatment (PDQ) – Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/head-and-neck/hp/adult/salivary-gland-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-05-13'
+    accessed: '2026-12-25'
+  - key: acc-mol
+    title: 'Salivary glands adenoid cystic carcinoma: a molecular profile update and potential implications'
+    publisher: Frontiers in Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/37476370/
+    type: paper
+    lang: en
+    published: '2023-07-05'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: acc-ami
+    title: 'Amivantamab for Recurrent or Metastatic Adenoid Cystic Carcinoma: A Phase 2 Nonrandomized Clinical Trial'
+    publisher: JAMA Otolaryngology–Head & Neck Surgery
+    url: https://pubmed.ncbi.nlm.nih.gov/41746627/
+    type: paper
+    lang: en
+    published: '2026-04-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: sdc-review
+    title: 'Palliative systemic therapy for locally advanced or metastatic salivary duct carcinoma: A comprehensive review'
+    publisher: Cancer Treatment Reviews
+    url: https://pubmed.ncbi.nlm.nih.gov/40680490/
+    type: paper
+    lang: en
+    published: 2025-09
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: iarc
+    title: List of classifications by cancer sites with sufficient or limited evidence in humans, IARC Monographs Volumes 1–143a
+    publisher: 國際癌症研究機構（IARC）
+    url: https://monographs.iarc.who.int/wp-content/uploads/2019/07/Classifications_by_cancer_site.pdf
+    type: government
+    lang: en
+    published: '2026-12-04'
+    accessed: '2026-12-25'
+  - key: nci-sal
+    title: Salivary Gland Cancer Treatment (PDQ) – Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/head-and-neck/patient/adult/salivary-gland-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-03-14'
+    accessed: '2026-12-25'
+  - key: tw-registry
+    title: 衛生福利部國民健康署癌症登記資料（1979–2023）
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: acs-sal
+    title: Survival Rates for Salivary Gland Cancer
+    publisher: 美國癌症協會（American Cancer Society）
+    url: https://www.cancer.org/cancer/types/salivary-gland-cancer/detection-diagnosis-staging/survival-rates.html
+    type: association
+    lang: en
+    published: '2026-03-11'
+    accessed: '2026-12-25'
+  - key: sfro
+    title: 'Radiotherapy of salivary gland tumours: 2025 update'
+    publisher: Cancer/Radiothérapie
+    url: https://pubmed.ncbi.nlm.nih.gov/41273889/
+    type: paper
+    lang: en
+    published: '2025-11-21'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: sgc-review
+    title: 'Systemic Therapy for Salivary Gland Cancers: A Review of Targeted and Chemotherapeutic Approaches'
+    publisher: Current Treatment Options in Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/41553612/
+    type: paper
+    lang: en
+    published: '2026-01-19'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: rtog1008
+    title: RTOG 1008（NCT01220583）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT01220583
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: laro-sgc
+    title: Larotrectinib Treatment for Patients With TRK Fusion-Positive Salivary Gland Cancers
+    publisher: The Oncologist
+    url: https://pubmed.ncbi.nlm.nih.gov/35536733/
+    type: paper
+    lang: en
+    published: '2022-05-10'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: nhi-laro
+    title: 藥品給付規定 9.95 Larotrectinib
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.95
+    type: law
+    lang: zh-TW
+    published: '2024-06-01'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文。
+  - key: shr-a1811
+    title: Biomarker-Stratified Phase II Trial of Trastuzumab Rezetecan in Advanced Salivary Gland Carcinoma Across Cohorts With High and Low Human Epidermal Growth Factor Receptor 2 Expression
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42579830/
+    type: paper
+    lang: en
+    published: '2026-09-20'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: discovary
+    title: 'Darolutamide Alone and in Combination With Goserelin in Androgen Receptor-Positive Salivary Gland Carcinoma: Results From the Phase II DISCOVARY Trial'
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42546251/
+    type: paper
+    lang: en
+    published: '2026-09-20'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: rem422
+    title: Remix Therapeutics Announces Positive Data from Phase 1/2 ARIA Study of First-in-Class MYB mRNA Degrader, REM-422, in Patients with Adenoid Cystic Carcinoma
+    publisher: Remix Therapeutics（BioSpace 轉載）
+    url: https://www.biospace.com/press-releases/remix-therapeutics-announces-positive-data-from-phase-1-2-aria-study-of-first-in-class-myb-mrna-degrader-rem-422-in-patients-with-adenoid-cystic-carcinoma-acc-at-the-american-society-of-clinical-oncology-annual-meeting-2026
+    type: press-release
+    lang: en
+    published: '2026-05-21'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-5
+  checkedBy: cancer-checker-5
+  checkedOn: '2026-12-25'
+  notes: 補健保 larotrectinib 的條件、REM-422 的病人條件與存活率頁的更新日期；把難懂的「標記」改成「特徵」並縮短句子

@@ -1,0 +1,25 @@
+---
+/**
+ * Drawing bench, dev server only (`astro build` emits nothing here): /lab/plate/<id>/, /lab/scene/<id>/ and /lab/library/all/.
+ * scripts/illustrations/shot.mjs photographs these pages in light, dark, desktop and phone framing.
+ */
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Plate from '../../../components/plates/Plate.astro';
+import Stage3D from '../../../components/scene/Stage3D.astro';
+import LibrarySheet from '../../../components/plates/LibrarySheet.astro';
+import { existsSync } from 'node:fs';
+import { PLATE_IDS, SCENE_IDS, type PlateId, type SceneId } from '../../../schemas/common';
+
+export function getStaticPaths() {
+  if (import.meta.env.PROD) return [];
+  return [{ params: { kind: 'library', id: 'all' } }, ...PLATE_IDS.map((id) => ({ params: { kind: 'plate', id } })), ...SCENE_IDS.map((id) => ({ params: { kind: 'scene', id } }))];
+}
+const { kind, id } = Astro.params as { kind: string; id: string };
+const ready = kind !== 'plate' || existsSync(`src/components/plates/art/${id}.astro`);
+---
+
+<BaseLayout title={`工作台：${id}`} description="開發用預覽頁">
+  <div class="container" style="max-inline-size: 66rem; padding-block: 1.5rem" data-lab>
+    {kind === 'library' ? <LibrarySheet /> : !ready ? <p>還沒有 art/{id}.astro</p> : kind === 'plate' ? <Plate id={id as PlateId} /> : <Stage3D id={id as SceneId} urlOverrides />}
+  </div>
+</BaseLayout>

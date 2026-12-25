@@ -1,0 +1,531 @@
+kind: cancer
+nameZh: 骨髓增生不良症候群
+nameEn: Myelodysplastic syndromes
+aliases: [MDS, 骨髓化生不良症候群, 骨髓分化不良症候群, 骨髓化生不良腫瘤]
+group: blood-lymph
+depth: full
+codes:
+  icd10: [D46]
+  orpha: [52688]
+spot: m-full-marrow
+oneLiner: 骨髓做出的血球發育不良、早早死掉，血球不足，有些會變成血癌
+summary: 骨髓增生不良症候群（MDS）是一群骨髓的癌症，多半發生在 60 歲以後。造血幹細胞出了問題，做出的血球長不成熟，於是貧血、容易感染和出血，有些人會變成急性骨髓性白血病。治療先看風險高低：低風險的人重點是改善貧血、少輸血；高風險的人要延長生命，用藥以 azacitidine 為主，能承受的人做異體造血幹細胞移植，這是目前唯一可能治好的方法。近年有幾種改善貧血的新藥；但在高風險的人身上，試過的多種新組合都沒有勝過單用 azacitidine。
+mechanism:
+  text: 骨髓裡的造血幹細胞，正常會長成紅血球、白血球和血小板。MDS 的幹細胞帶有基因變化，做出的血球形狀和功能都不正常，有的在骨髓裡就死掉，有的進到血液後很快死亡。所以骨髓裡的細胞常常很多，血液裡的血球卻不夠。不成熟的芽細胞越積越多，達到 20% 時通常就算急性骨髓性白血病。
+  src: [pdq-patient, pdq-hp, ipssm]
+types:
+  - name: 低芽細胞型
+    nameEn: MDS with low blasts
+    text: 芽細胞（還沒長成熟的血球）不多，主要問題是一種或多種血球偏低，尤其是貧血。一項 852 人的研究裡約占 36%。治療以改善貧血和減少輸血為主。
+    src: [who2022, pdq-hp]
+  - name: 5q 缺失型
+    nameEn: MDS with isolated del(5q)
+    text: 主要的變化是缺了第 5 號染色體長臂的一段，芽細胞不多。存活較久，用 lenalidomide 後，不少人可以不再輸血。
+    src: [pdq-hp]
+  - name: SF3B1 突變型（常有環形鐵芽細胞）
+    nameEn: MDS with SF3B1 mutation
+    text: 紅血球的前身裡堆積太多鐵，在顯微鏡下排成一圈，主要表現是貧血。病程通常較慢，luspatercept 常用在這一型。
+    src: [sf3b1, ipssm, luspa-label]
+  - name: 芽細胞過多型
+    nameEn: MDS with increased blasts
+    text: 骨髓裡的芽細胞占 5% 到 19%。約四分之一到三分之一會變成急性骨髓性白血病，芽細胞越多，風險越高。
+    src: [pdq-hp]
+  - name: TP53 雙重失活型
+    nameEn: MDS with biallelic TP53 inactivation
+    text: TP53 基因的兩份都失去功能，是預後最差的一型。一項 852 人的研究裡約占 7%，存活時間中位數只有 10 個月。
+    src: [who2022]
+  - name: 骨髓細胞稀少型
+    nameEn: Hypoplastic MDS
+    text: 約一成病人的骨髓細胞不是太多，而是太少，血球往往很低。這型用免疫抑制治療比較可能有反應。
+    src: [pdq-hp]
+  - name: 和過去治療有關的 MDS
+    nameEn: Therapy-related MDS
+    text: 發生在做過化療或放射治療之後。移植的結果較差，5 年後仍存活而且沒有復發的比例約 8% 至 30%。
+    src: [pdq-hp]
+causes:
+  - text: 約九成病人找不到明確原因。年紀越大越常見，男性比女性多。台灣 2023 年的新病人裡，60 歲以上占了 83%。
+    src: [pdq-hp, hpa-report]
+  - text: 以前因為其他癌症做過化療或放射治療，風險會增加。有些化療藥特別相關，例如烷化劑和拓撲異構酶抑制劑這兩類。
+    src: [pdq-hp]
+  - text: 抽菸、放射線，以及苯、農藥、肥料和重金屬等物質，都和風險增加有關。
+    src: [pdq-hp, pdq-patient]
+signs:
+  - text: 早期常常沒有症狀，做一般抽血檢查時才發現血球偏低。
+    src: [pdq-patient]
+  - text: 常見的表現有喘、疲倦、臉色比平常蒼白、容易瘀青或出血，以及皮膚上的小紅點。這些都和血球不足有關，也可能是其他疾病造成的。
+    src: [pdq-patient]
+detection:
+  - text: 先抽血看血球數量，並在顯微鏡下看血球的形狀。醫師也要排除維生素 B12 或葉酸不足等其他原因。
+    src: [pdq-patient, pdq-hp]
+  - text: 確診要做骨髓檢查，看細胞是否發育不良、芽細胞占多少，並檢查染色體。約一半病人驗得到染色體變化。
+    src: [ajh2026, pdq-hp]
+  - text: 醫師用評分系統分出風險高低，常用的是 IPSS-R，看血球、芽細胞和染色體。較新的 IPSS-M 再加上 31 個基因的突變，比起 IPSS-R，有 46% 的人被重新歸類。分到哪一級，會決定怎麼治療。
+    src: [ajh2026, ipssm]
+numbers:
+  - label: 台灣一年新發生的 MDS
+    value: 426 人
+    asOf: '2023'
+    src: hpa-report
+    basis: official
+    note: 男 264 人、女 162 人；國健署的類別叫「骨髓分化不良症候群」，計入白血病大類
+  - label: 台灣新病人中 60 歲以上
+    value: 83%
+    asOf: '2023'
+    src: hpa-report
+    basis: official
+    note: 426 人中有 352 人，依報告的年齡別人數計算
+  - label: 台灣一年新發生的白血病
+    value: 2,930 人
+    asOf: '2023'
+    src: registry
+    basis: official
+    note: 包含急性、慢性白血病，以及 MDS 和骨髓增生性腫瘤
+  - label: 美國診斷年齡中位數
+    value: 76 歲
+    asOf: '2026'
+    src: nrco2026
+    basis: study
+    note: 2026 年回顧論文引用的美國病人資料
+care:
+  - when: 低風險，血球還夠
+    text: 可以先追蹤。治療通常等到血球太低、影響生活時才開始。
+    src: [pdq-hp]
+  - when: 低風險，貧血明顯
+    text: 體內紅血球生成素不高的人，國外常先打紅血球生成素。luspatercept 是另一個第一線選擇：COMMANDS 試驗有 363 人，追蹤中位數約 17 個月，至少 12 週不必輸血而且血紅素上升的比例是 60%，紅血球生成素組是 35%；約一成的人出現較嚴重的高血壓。5q 缺失型則用 lenalidomide。
+    src: [pdq-hp, commands]
+  - when: 低風險，前面的藥無效
+    text: 可以換用還沒試過的 luspatercept，也可能用低甲基化藥物。美國另有 imetelstat，給需要經常輸血的人。先後順序還沒有定論，因為這些藥沒有直接互相比較過。
+    src: [seq2026, pdq-hp, fda-imet]
+  - when: 高風險，能承受移植
+    text: 盡早評估異體造血幹細胞移植。美國一項試驗收 384 名 50 到 75 歲的人，有相合捐贈者的一組，3 年存活率 47.9%，沒有的是 26.6%。移植本身有感染、移植物抗宿主病和死亡的風險，治好的機會約 30% 至 60%，看風險分級而定。
+    src: [bmtctn, pdq-hp, ajh2026]
+  - when: 高風險，不適合移植
+    text: 標準治療是 azacitidine。三期試驗收 358 人，存活時間中位數 24 個月，傳統治療是 16 個月；2 年存活率 51% 對 26%。常見副作用是噁心、血球減少和發燒。要用好幾個療程才看得出效果。
+    src: [pdq-hp, vidaza-label]
+  - when: 復發或用藥無效
+    text: azacitidine 這類藥失效後，目前沒有通用的標準治療。帶有 IDH1 突變的人可以用 ivosidenib，能承受的人評估移植，其他人常會考慮參加臨床試驗。
+    src: [ajh2026, fda-ivo]
+treatments:
+  - kind: supportive
+    title: 輸血、抗生素與排鐵
+    text: 貧血明顯時輸紅血球，血小板太低或出血時輸血小板，發燒時盡快用抗生素。長期輸血會讓鐵堆積在心臟和肝臟，可以用排鐵劑，但它能不能延長存活還不清楚。
+    src: [pdq-hp, pdq-patient]
+  - kind: drug
+    title: 紅血球生成素
+    text: 刺激骨髓多做紅血球，用在低風險、貧血的人。本來體內濃度就低、輸血不多的人效果較好，反應平均維持約兩年。台灣這類藥的許可證和健保條文都沒有列入 MDS。
+    src: [pdq-hp, tfda, nhi-epo]
+  - kind: drug
+    title: Luspatercept
+    text: 幫助紅血球在最後階段長成熟，是皮下注射藥。美國核准給貧血、風險屬於很低到中度的人，沒用過紅血球生成素也可以用。台灣核准給同樣風險、需要輸血的貧血病人。常見問題有疲倦、腹瀉和高血壓。
+    src: [luspa-label, commands, tfda]
+  - kind: drug
+    title: Lenalidomide
+    text: 用在低風險、需要輸血、帶有 5q 缺失的人。三期試驗中，43% 至 52% 的人超過半年不必輸血，安慰劑組是 6%。白血球和血小板會明顯下降，也有血栓風險。沒有 5q 缺失的人效果差得多。
+    drugs: [lenalidomide]
+    src: [pdq-hp, revlimid-label]
+  - kind: drug
+    title: Imetelstat（台灣未核准）
+    text: 抑制端粒酶，減少不正常造血幹細胞的增生。美國 2024 年 6 月核准給低風險、需要經常輸血、紅血球生成素無效或不適用的人。試驗收 178 人，追蹤中位數約 18 到 20 個月，至少 8 週不必輸血的比例是 39.8%，安慰劑組 15%；整體存活沒有明顯差別。較嚴重的中性球低下（72%，安慰劑組 7%）和血小板低下（65%，安慰劑組 8%）很常見。
+    src: [rytelo-label, imet-fda-jco, imerge, tfda]
+  - kind: chemo
+    title: 低甲基化藥物（azacitidine、decitabine）
+    text: 除了殺死分裂快的細胞，也讓控制生長的基因恢復正常運作。用在高風險的人；azacitidine 有延長存活的證據，decitabine 在兩項試驗裡沒有。美國有口服的 decitabine 加 cedazuridine，台灣只有注射劑型核准用於 MDS。
+    src: [pdq-hp, pdq-patient, inqovi-label, tfda]
+  - kind: transplant
+    title: 異體造血幹細胞移植
+    text: 先用化療壓制或清空骨髓，再輸入捐贈者的造血幹細胞，讓新的骨髓和免疫系統取代舊的。這是唯一可能治好的方法。用強度較低的前置治療，讓一些年長的人也能做，但復發的機會較高。
+    src: [pdq-hp, ajh2026]
+  - kind: targeted
+    title: IDH1 抑制劑 ivosidenib
+    text: 擋住突變的 IDH1 酵素，讓細胞繼續成熟。只用在帶有 IDH1 突變、復發或難治的人。美國 2023 年 10 月核准，依據的試驗只有 18 人、沒有對照組，38.9% 達到完全緩解。台灣 2024 年 10 月的許可證也包含這個用途。常見副作用有腹瀉、疲倦和關節痛，也可能影響心律；少數人會出現分化症候群，可能致命。
+    src: [fda-ivo, tfda]
+taiwan:
+  - text: 健保給付 azacitidine 或 decitabine 給高風險病人，兩者只能擇一，第一次申請要先審查。條文寫明 azacitidine 用在 MDS 時不能和 venetoclax 併用。
+    src: [nhi-aza, nhi-dec]
+  - text: 核准不等於給付。luspatercept 已核准用於 MDS，但健保目前只給付重型海洋性貧血；lenalidomide 核准用於 5q 缺失型，健保條文沒有列入 MDS；ivosidenib 也不在抗癌藥給付清單裡。紅血球生成素的健保給付限腎臟病和化療引起的貧血。
+    src: [tfda, nhi-luspa, nhi-len, nhi-list, nhi-epo]
+  - text: 因輸血造成鐵質堆積的 MDS 病人，健保給付排鐵劑 deferasirox。imetelstat 和口服的 decitabine 加 cedazuridine 在台灣沒有許可證。
+    src: [nhi-iron, tfda]
+research:
+  - title: 失敗的方向：azacitidine 加 venetoclax
+    stage: phase3
+    text: 這個組合在急性骨髓性白血病有效，早期試驗在 MDS 也很被看好。VERONA 三期試驗把 509 名高風險病人隨機分組，追蹤中位數 41.2 個月，有反應的人確實比較多（76.2% 對 57.7%），但存活時間中位數是 22.18 個月，單用 azacitidine 是 21.68 個月，幾乎一樣。中性球和血小板低下是最常見的副作用。研究人員仍在看它能不能幫病人銜接移植。
+    src: [verona, verona-ash, ven2026]
+  - title: 失敗的方向：magrolimab 與 tamibarotene
+    stage: phase3
+    text: magrolimab 是瞄準 CD47 蛋白的抗體。ENHANCE 三期試驗有 539 人，加上它之後存活時間中位數是 15.9 個月，只用 azacitidine 是 18.6 個月，致命的不良事件還比較多（15.2% 對 9.8%）。tamibarotene 專門給 RARA 基因過度活躍的人，246 人的三期試驗也沒有提高完全緩解率。
+    src: [enhance, tamib]
+  - title: 還不需要輸血時就治療貧血
+    stage: phase3
+    text: 目前多半等到要輸血才用藥。ELEMENT-MDS 試驗收了 402 名還不需要輸血的低風險病人，比較 luspatercept 和紅血球生成素，看能不能延後開始輸血的時間，主要結果預計 2028 年才有。COMMANDS 的長期追蹤顯示 luspatercept 組存活較長的趨勢，但差別沒有達到統計標準。
+    src: [ct-element, commands-eha]
+  - title: 新的貧血藥 elritercept
+    stage: phase3
+    text: 作用和 luspatercept 類似，也希望同時改善血小板。二期試驗沒有對照組，77 人中有 39% 至少 8 週不必輸血，這是 2026 年底年會的報告。三期試驗和安慰劑比較，預計收 225 人，台灣有 6 個試驗點，主要結果預計 2028 年才有。
+    src: [elri, elri-p1, ct-elri]
+  - title: IDH1 突變的人，第一線就用 ivosidenib
+    stage: phase2
+    text: 一項二期試驗收 48 人，沒有對照組。其中沒治療過的高風險病人，用藥 3 個療程後 78.3% 有反應，一年存活率 91.3%；用過 azacitidine 才換藥的人，一年存活率只有 18.2%。兩群人的病情本來就不同，不能直接比，還要靠對照試驗確認。
+    src: [idiome]
+  - title: 瞄準巨噬細胞的 bexmarilimab
+    stage: phase2
+    text: 這種抗體瞄準巨噬細胞和單核球上的 Clever-1，和 azacitidine 一起用。2026 年底公布的一／二期結果，20 名沒治療過的高風險病人有 85% 出現反應、45% 完全緩解，但沒有對照組。在高風險 MDS，過去好幾種藥也曾在早期試驗看起來很好，後來卻失敗，所以要看 2026 年第四季開始的隨機試驗。
+    src: [ash-mds, hr-fail]
+genes:
+  - symbol: SF3B1
+    text: 參與 RNA 剪接，是 MDS 最常突變的剪接基因。突變的人常有環形鐵芽細胞，病程通常較慢。
+    src: [sf3b1, ipssm]
+  - symbol: TP53
+    text: 壓制腫瘤的基因。兩份都出問題時預後最差，存活時間中位數約 10 個月。
+    src: [ipssm, who2022]
+  - symbol: FLT3
+    text: 控制細胞生長的受體。出現突變是預後差的指標之一。
+    src: [ipssm]
+  - symbol: KMT2A
+    text: 基因內有一段重複時，預後較差，是 IPSS-M 評分的重要項目。
+    src: [ipssm]
+  - symbol: IDH1
+    text: 突變的酵素可以用 ivosidenib 抑制，美國和台灣都核准給復發或難治的人。
+    src: [fda-ivo, tfda]
+trials:
+  cond: Myelodysplastic Syndromes
+companies: [bristol-myers-squibb, takeda, abbvie]
+related: [acute-myeloid-leukemia, myeloproliferative-neoplasm, chronic-myeloid-leukemia, multiple-myeloma]
+glossary: [chemotherapy, targeted-therapy, mutation, control-group, placebo, overall-survival, phase-3, nhi-taiwan]
+sources:
+  - key: pdq-hp
+    title: Myelodysplastic Syndromes Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/myeloproliferative/hp/myelodysplastic-treatment-pdq
+    type: government
+    published: '2024-09-19'
+    accessed: '2026-12-25'
+  - key: pdq-patient
+    title: Myelodysplastic Syndromes Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/myeloproliferative/patient/myelodysplastic-treatment-pdq
+    type: government
+    published: '2024-10-04'
+    accessed: '2026-12-25'
+  - key: ajh2026
+    title: "Myelodysplastic Syndromes: 2026 Update on Diagnosis, Risk-Stratification and Management"
+    publisher: American Journal of Hematology
+    url: https://pubmed.ncbi.nlm.nih.gov/42400116/
+    type: paper
+    published: 2026-09
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: nrco2026
+    title: "A 2026 update on myelodysplastic neoplasms: current state, challenges and future directions"
+    publisher: Nature Reviews Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/41981151/
+    type: paper
+    published: 2026-07
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: seq2026
+    title: Choosing and sequencing anemia-directed treatment options in lower-risk myelodysplastic syndromes
+    publisher: Hematology (American Society of Hematology Education Program)
+    url: https://pubmed.ncbi.nlm.nih.gov/43171213/
+    type: paper
+    published: '2026-12-11'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: who2022
+    title: Comparison of the revised 4th (2016) and 5th (2022) editions of the World Health Organization classification of myelodysplastic neoplasms
+    publisher: Leukemia
+    url: https://pubmed.ncbi.nlm.nih.gov/36224330/
+    type: paper
+    published: 2022-12
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: ipssm
+    title: Molecular International Prognostic Scoring System for Myelodysplastic Syndromes
+    publisher: NEJM Evidence
+    url: https://pubmed.ncbi.nlm.nih.gov/38319256/
+    type: paper
+    published: 2022-07
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: sf3b1
+    title: "SF3B1-mutant MDS as a distinct disease subtype: a proposal from the International Working Group for the Prognosis of MDS"
+    publisher: Blood
+    url: https://pubmed.ncbi.nlm.nih.gov/32347921/
+    type: paper
+    published: '2020-07-09'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: hpa-report
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    published: '2025-12-30'
+    accessed: '2026-12-25'
+    note: 見第 107 頁與第 164～165 頁的年齡別人數
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料（資料集 6399）
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: commands
+    title: "Luspatercept versus epoetin alfa in erythropoiesis-stimulating agent-naive, transfusion-dependent, lower-risk myelodysplastic syndromes (COMMANDS): primary analysis"
+    publisher: The Lancet Haematology
+    url: https://pubmed.ncbi.nlm.nih.gov/39038479/
+    type: paper
+    published: 2024-09
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: commands-eha
+    title: Luspatercept Sustains Long-Term Transfusion Independence, Favorable OS Trend in ESA-Naive Lower-Risk MDS
+    publisher: OncLive
+    url: https://www.onclive.com/view/luspatercept-sustains-transfusion-independence-favorable-os-trend-esa-naive-lower-risk-mds
+    type: news
+    published: '2026-07-03'
+    accessed: '2026-12-25'
+  - key: luspa-label
+    title: openFDA：Reblozyl 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22REBLOZYL%22&limit=1
+    type: regulator
+    published: '2026-10-20'
+    accessed: '2026-12-25'
+  - key: revlimid-label
+    title: openFDA：Revlimid 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22REVLIMID%22&limit=1
+    type: regulator
+    published: '2023-03-24'
+    accessed: '2026-12-25'
+  - key: vidaza-label
+    title: openFDA：Vidaza 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22VIDAZA%22&limit=1
+    type: regulator
+    published: '2024-01-29'
+    accessed: '2026-12-25'
+  - key: inqovi-label
+    title: openFDA：Inqovi 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22INQOVI%22&limit=1
+    type: regulator
+    published: '2026-05-25'
+    accessed: '2026-12-25'
+  - key: fda-imet
+    title: FDA approves imetelstat for low- to intermediate-1 risk myelodysplastic syndromes with transfusion-dependent anemia
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-imetelstat-low-intermediate-1-risk-myelodysplastic-syndromes-transfusion-dependent
+    type: regulator
+    published: '2024-06-06'
+    accessed: '2026-12-25'
+  - key: rytelo-label
+    title: openFDA：Rytelo 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22RYTELO%22&limit=1
+    type: regulator
+    published: '2026-04-22'
+    accessed: '2026-12-25'
+  - key: imet-fda-jco
+    title: "US Food and Drug Administration Approval Summary: Imetelstat for Selected Patients With Low- to Intermediate-1 Risk Myelodysplastic Syndromes With Transfusion-Dependent Anemia"
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/41135032/
+    type: paper
+    published: '2025-12-10'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: imerge
+    title: Imetelstat in patients with lower-risk myelodysplastic syndromes who have relapsed or are refractory to erythropoiesis-stimulating agents (IMerge)
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/38048786/
+    type: paper
+    published: '2024-01-20'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: fda-ivo
+    title: FDA approves ivosidenib for myelodysplastic syndromes
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-ivosidenib-myelodysplastic-syndromes
+    type: regulator
+    published: '2023-10-24'
+    accessed: '2026-12-25'
+  - key: bmtctn
+    title: Biologic Assignment Trial of Reduced-Intensity Hematopoietic Cell Transplantation Based on Donor Availability in Patients 50-75 Years of Age With Advanced Myelodysplastic Syndrome
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/34106753/
+    type: paper
+    published: '2021-10-20'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: verona
+    title: Venetoclax Plus Azacitidine Fails to Provide OS Advantage in Treatment-Naive, Higher-Risk MDS
+    publisher: OncLive
+    url: https://www.onclive.com/view/venetoclax-plus-azacitidine-fails-to-provide-os-advantage-in-treatment-naive-higher-risk-mds
+    type: news
+    published: '2025-09-04'
+    accessed: '2026-12-25'
+    note: VERONA 試驗（NCT04401748）在 2025 年 SOHO 年會公布的結果
+  - key: verona-ash
+    title: Venetoclax Plus Azacitidine Misses OS End Point in Newly Diagnosed Higher-Risk MDS
+    publisher: OncLive
+    url: https://www.onclive.com/view/venetoclax-plus-azacitidine-misses-os-end-point-in-newly-diagnosed-higher-risk-mds
+    type: news
+    published: '2026-01-20'
+    accessed: '2026-12-25'
+  - key: ven2026
+    title: "Venetoclax-based combinations in high-risk myelodysplastic syndromes: highlights from ASH 2025 & EHA 2026"
+    publisher: Experimental Hematology & Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42888461/
+    type: paper
+    published: '2026-10-16'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: enhance
+    title: "Magrolimab Plus Azacitidine Versus Placebo Plus Azacitidine in Patients With Untreated Higher-Risk Myelodysplastic Syndromes: The Phase III ENHANCE Study"
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42441929/
+    type: paper
+    published: '2026-09-10'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: tamib
+    title: Pivotal results of SELECT-MDS-1 phase 3 study of tamibarotene with azacitidine in newly diagnosed higher-risk MDS
+    publisher: Blood Advances
+    url: https://pubmed.ncbi.nlm.nih.gov/40334070/
+    type: paper
+    published: '2025-08-26'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: ct-element
+    title: "NCT05949684：Efficacy and Safety of Luspatercept in Participants With MDS and Anemia Not Receiving Blood Transfusions（ELEMENT-MDS）"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05949684
+    type: registry
+    published: '2026-06-30'
+    accessed: '2026-12-25'
+  - key: elri
+    title: How Elritercept Rebalances Late-Stage Erythropoiesis in Lower-Risk MDS
+    publisher: CancerNetwork
+    url: https://www.cancernetwork.com/view/how-elritercept-rebalances-late-stage-erythropoiesis-in-lower-risk-mds
+    type: news
+    published: '2026-12-18'
+    accessed: '2026-12-25'
+  - key: elri-p1
+    title: Elritercept, a modified activin receptor IIA ligand trap, increased erythropoiesis and thrombopoiesis in a phase 1 trial
+    publisher: Blood Advances
+    url: https://pubmed.ncbi.nlm.nih.gov/39437803/
+    type: paper
+    published: '2025-01-14'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: ct-elri
+    title: "NCT06499285：A Study of Elritercept to Treat Anemia in Adults With Very Low, Low, or Intermediate Risk Myelodysplastic Syndromes"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06499285
+    type: registry
+    published: '2026-12-04'
+    accessed: '2026-12-25'
+  - key: idiome
+    title: Ivosidenib monotherapy in IDH1 mutated myelodysplastic neoplasm/syndrome
+    publisher: Leukemia
+    url: https://pubmed.ncbi.nlm.nih.gov/42642621/
+    type: paper
+    published: 2026-12
+    accessed: '2026-12-25'
+    note: IDIOME 試驗（NCT03503409）；讀的是 PubMed 摘要
+  - key: ash-mds
+    title: ASH 2026 Posters Reveal Key Updates Across Myelodysplastic Syndromes
+    publisher: CancerNetwork
+    url: https://www.cancernetwork.com/view/ash-2026-posters-reveal-key-updates-across-myelodysplastic-syndromes
+    type: news
+    published: '2026-12-17'
+    accessed: '2026-12-25'
+  - key: hr-fail
+    title: "Learning from late-stage trial failures in higher-risk myelodysplastic syndromes: towards adaptive and biomarker-enriched designs"
+    publisher: Expert Review of Anticancer Therapy
+    url: https://pubmed.ncbi.nlm.nih.gov/41762737/
+    type: paper
+    published: 2026-05
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要；作者有人任職於 bexmarilimab 的開發公司
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: nhi-aza
+    title: 藥品給付規定 9.44 Azacitidine（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.44
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-dec
+    title: 藥品給付規定 9.96 Decitabine（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.96
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-luspa
+    title: 藥品給付規定 4.3.6 Luspatercept（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/4.3.6
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-len
+    title: 藥品給付規定 9.43 Lenalidomide（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.43
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-epo
+    title: 藥品給付規定 4.1.1 紅血球生成素（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/4.1.1
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-iron
+    title: 藥品給付規定 4.3.1 Deferasirox（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/4.3.1
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文；條文用的名稱是「骨髓造血功能不良症候群」
+  - key: nhi-list
+    title: 藥品給付規定第 9 節抗癌瘤藥物：條文目錄（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/ch/9
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 目錄列出全部藥名；只用來確認有沒有這個藥
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-10
+  checkedBy: cancer-checker-10
+  checkedOn: '2026-12-25'
+  notes: 補上紅血球生成素在台灣沒有 MDS 的許可與給付，刪去來源沒有的 5q 缺失型說法，改正移植數字的定義與報告頁碼，補上對照組數字。

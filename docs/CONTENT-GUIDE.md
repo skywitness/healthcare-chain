@@ -59,10 +59,14 @@ sources:
 
 **疾病** `diseases/<id>.mdx`：怎麼發生 → 藥怎麼作用 → 誰付錢 → 對產業鏈的影響。藥物、試驗與公司清單由頁面自動帶入。
 
+**病症** `conditions/<id>.yaml`（癌症 `kind: cancer`、疾病 `kind: disease`）：是什麼、為什麼、怎麼發現、現在怎麼治、研究走到哪、相關基因。格式在 `src/schemas/v3.ts`，寫法在 `research/BRIEF-V3.md`。名冊：`research/roster-cancers.txt`、`research/roster-diseases.txt`。發生率趨勢圖讀 `src/data/cancer-registry.json`，試驗數讀 `src/data/condition-trials/`，都由程式產生。
+
+**基因** `genes/<符號小寫>.yaml` 與**基因主題** `gene-topics/<id>.mdx`：寫法在 `research/BRIEF-V3.md`。名冊：`research/roster-genes.txt`、`research/roster-gene-topics.txt`。
+
 **制度** `policy/<id>.yaml`：五個地區並列；提案、定案、生效、訴訟中要用 `status` 分清楚。
 
 ## 5. MDX 元件（不用 import）
 
-`<Term id>`（id 要列在 frontmatter `glossary`）、`<Cite k>`、`<CompanyChip id>`、`<DrugChip id>`、`<DiseaseLink id>`、`<SegmentChip id>`、`<LearnLink id>`、`<Callout type="info|tip|warn|analogy|data" title>`、`<DeepDive title>`、`<LevelSection level title>`、`<FlowSteps steps={[…]}>`、`<Compare left={{title,items}} right={{title,items}}>`、`<StatGrid items={[{label,value,note}]}>`、`<Plate id="chain-panorama|trial-funnel|drug-sizes|money-flow">`。
+`<Term id>`（id 要列在 frontmatter `glossary`）、`<Cite k>`、`<CompanyChip id>`、`<DrugChip id>`、`<DiseaseLink id>`、`<SegmentChip id>`、`<LearnLink id>`、`<ConditionLink id>`、`<GeneLink id>`、`<TopicLink id>`、`<Callout type="info|tip|warn|analogy|data" title>`、`<DeepDive title>`、`<LevelSection level title>`、`<FlowSteps steps={[…]}>`、`<Compare left={{title,items}} right={{title,items}}>`、`<StatGrid items={[{label,value,note}]}>`、`<Plate id="chain-panorama|trial-funnel|drug-sizes|money-flow">`。
 
 站內連結一律用元件，不寫 `](/…)`。內文從 `##` 開始。不用 emoji。

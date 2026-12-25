@@ -1,0 +1,402 @@
+kind: cancer
+nameZh: 胃腸道基質瘤
+nameEn: Gastrointestinal stromal tumor
+aliases: [胃腸道間質瘤, 腸胃道間質瘤, GIST]
+group: digestive
+depth: full
+codes:
+  icd10: [C16, C17, C49]
+spot: m-torso-stomach
+picture: esophagus-stomach
+oneLiner: 從胃腸壁深層長出來的肉瘤，多半由 KIT 基因突變引起，以手術和標靶藥治療
+summary: 胃腸道基質瘤不是一般的胃癌或腸癌。它長在胃腸壁的深層，多半在胃或小腸，由 KIT 或 PDGFRA 基因的突變推動。能切除時以手術為主，復發風險高的人手術後再用標靶藥 imatinib。不能切除或轉移時，傳統化學治療幾乎沒有用；imatinib 讓這種病從無藥可用變成可以控制，有效時間的中位數約兩到三年多。癌細胞後來常長出新的突變而抗藥，研究重點就是能壓住這些突變的新一代藥物。
+mechanism:
+  text: 胃腸壁裡有一種節律細胞（卡哈爾氏間質細胞），負責帶動腸胃蠕動。它的表面有 KIT 開關，平常要接到訊號才會打開。KIT 或相近的 PDGFRA 發生突變後，開關一直開著，細胞就不停生長。腫瘤像一顆球從胃腸壁往內或往外長，很少跑到淋巴結，轉移時多半到肝臟或腹膜。
+  src: [pdq]
+types:
+  - name: KIT 突變型
+    nameEn: KIT-mutant
+    text: 約占八成。最常見的是外顯子 11 突變，對 imatinib 反應最好；外顯子 9 突變約占一成，多在小腸，反應較差。台灣一項 134 人的研究中，找得到突變的腫瘤有 99% 是 KIT。
+    src: [pdq, tw-mutation]
+  - name: PDGFRA 突變型
+    nameEn: PDGFRA-mutant
+    text: 約占 5% 到 8%，多半在胃。其中最常見的 D842V 突變對 imatinib 沒有反應，要改用 avapritinib。
+    src: [pdq]
+  - name: SDH 缺失型
+    nameEn: SDH-deficient
+    text: 細胞的能量工廠少了一種酵素（SDH）。多半是兒童和年輕人，長在胃，常有好幾顆，也可能到淋巴結。長得慢，但對一般標靶藥反應差。
+    src: [pdq]
+  - name: 其他沒有 KIT、PDGFRA 突變的類型
+    nameEn: NF1-related and other wild-type
+    text: 包括第一型神經纖維瘤病（NF1）引起的，常有好幾顆，用 imatinib 通常無效。極少數帶有 BRAF 或 NTRK 變化，可能有對應的標靶藥。
+    src: [pdq]
+causes:
+  - text: 絕大多數是細胞在一生中偶然產生的 KIT 或 PDGFRA 突變，不是遺傳來的。各年齡都可能發生，以年長者最多，確診年齡中位數約 65 到 69 歲，男女差不多。
+    src: [pdq]
+  - text: 少數和遺傳有關：NF1、天生帶有 SDH 基因變化，或極少見的家族性 KIT 突變。年輕就發病、腫瘤有好幾顆，或同時有副神經節瘤的人，比較可能是遺傳型。
+    src: [pdq]
+  - text: 發生率各地不同，美國國家癌症研究所列出盛行率最高的地方是上海、台灣、韓國和挪威。小於 1 公分的腫瘤多半沒有症狀，實際人數可能更多。
+    src: [pdq]
+signs:
+  - text: 最常見的是腸胃出血，可能吐血或解黑便，也可能慢慢失血造成貧血。其他表現有腹痛、吃一點就飽、吞嚥困難或腸阻塞。小的腫瘤常沒有症狀，是做胃鏡、影像檢查或其他手術時意外發現的。
+    src: [pdq]
+detection:
+  - text: 腫瘤長在黏膜底下，一般胃鏡切片不容易夾到，常用內視鏡超音波引導細針取樣，再用電腦斷層看範圍。從肚皮外直接穿刺有出血和散播的風險。影像很典型、又能切除的腫瘤，有些外科醫師會直接手術。
+    src: [pdq]
+  - text: 病理科用 CD117（KIT 蛋白質）和 DOG1 染色確認，約 95% 的腫瘤 CD117 呈陽性。基因檢測很重要，因為突變型別決定用哪一種藥。健保署 2024 年說明，這種腫瘤的基因檢測規劃用單基因檢測，不在次世代定序的給付範圍。
+    src: [pdq, mohw-ngs]
+  - text: 開刀前後要評估復發風險，看腫瘤大小、細胞分裂的速度、長在胃還是其他地方，以及有沒有破裂。長在小腸的比長在胃的容易復發，腫瘤破裂會明顯提高風險。
+    src: [pdq]
+numbers:
+  - label: 台灣一年新確診人數
+    value: 胃 967 人、小腸 300 人、結腸直腸 61 人
+    asOf: '2023'
+    src: tw-report
+    note: 國健署把它分散記在各器官底下，這是三個主要部位的人數。胃部的基質瘤從 2020 年起才全部申報，之前只報高風險的，所以不能和早年的數字直接比
+    basis: official
+  - label: 台灣發生率的變化
+    value: 每十萬人 1.13 人升到 1.97 人
+    asOf: '2008'
+    src: tw-epi
+    note: 1998 年和 2008 年相比，已依年齡調整；部分原因是檢查進步
+    basis: study
+  - label: 台灣的五年存活率（2005 到 2008 年診斷）
+    value: 70.2%
+    asOf: '2008'
+    src: tw-epi
+    note: 觀察存活率，所有期別合計；1998 到 2001 年診斷的人是 58.9%
+    basis: study
+  - label: 台灣晚期病人用 imatinib 的四年存活率
+    value: 79.5%
+    asOf: '2020'
+    src: tw-tki
+    note: 2010 到 2020 年診斷、使用標靶藥的 224 名晚期或復發病人
+    basis: study
+  - label: 美國各期別的五年相對存活率
+    value: 局限在原處 96%、到附近 87%、遠端轉移 57%
+    asOf: '2021'
+    src: acs
+    note: 美國 2015 到 2021 年診斷的病人，由美國癌症協會依 SEER 資料整理
+    basis: official
+care:
+  - when: 很小的腫瘤（2 公分以下）
+    text: 細胞分裂慢的小腫瘤很少惡化，可以用內視鏡定期追蹤，不一定要馬上開刀。這個大小該怎麼處理，專家的看法還不一致。
+    src: [pdq]
+  - when: 能切除
+    text: 手術完整切除，盡量不弄破腫瘤。它很少跑到淋巴結，所以通常不必大範圍清除淋巴結，也不必切掉太多正常組織，位置合適時可用腹腔鏡。
+    src: [pdq]
+  - when: 太大或位置困難
+    text: 先用 imatinib 讓腫瘤縮小再開刀，有機會保留胃或直腸。用藥前要先驗基因，避免用在沒有反應的突變型別。
+    src: [pdq]
+  - when: 切除後復發風險高
+    text: 手術後用 imatinib 降低復發，目前以三年為標準。PDGFRA D842V 突變、SDH 缺失和 NF1 相關的腫瘤不容易受益，一般不用。
+    src: [pdq, adjuvant-review]
+  - when: 不能切除或已轉移
+    text: 多數人第一線用 imatinib，有效就持續使用；PDGFRA D842V 突變用 avapritinib。只有少數病灶、藥物控制得住的人，可以再評估手術。
+    src: [pdq]
+  - when: imatinib 失效以後
+    text: 依序換成 sunitinib、regorafenib、ripretinib，台灣三種都有核准。美國在 2026 年 11 月核准第二線用 bezuclastinib 加 sunitinib，台灣還沒有。帶有 SDH 缺失等特殊型別的人，可以優先考慮臨床試驗。
+    src: [pdq, fda-bezu, tfda]
+treatments:
+  - kind: surgery
+    title: 手術
+    text: 局部腫瘤的主要治療。腫瘤外面的假包膜很脆弱，破掉可能讓癌細胞散到腹腔，所以手術重點是完整、不弄破。
+    src: [pdq]
+  - kind: targeted
+    title: imatinib
+    text: 關掉 KIT 和 PDGFRA 的訊號。SSG XVIII 試驗有 400 名切除後高風險的病人，用三年的人五年存活率 92%，用一年的人 82%，嚴重副作用較多（33% 對 20%）。轉移病人從用藥到惡化的時間，中位數約 2 到 3 年多。常見副作用有水腫、腹瀉、噁心、疲倦和肌肉抽筋。
+    drugs: [imatinib]
+    src: [pdq]
+  - kind: targeted
+    title: avapritinib
+    text: 專門對付 PDGFRA D842V 突變。早期試驗中 56 名這種突變的病人，88% 腫瘤明顯縮小，沒有對照組。副作用包括貧血、水腫，以及記憶或思考變差。沒有這種突變的人用它，效果反而不如 regorafenib。
+    src: [pdq, tfda]
+  - kind: targeted
+    title: sunitinib 與 regorafenib
+    text: 除了 KIT，也擋住長新血管的訊號。imatinib 失效後，312 人的試驗中，sunitinib 組腫瘤惡化前的時間中位數約 27 週，安慰劑組 6 週。兩種藥都失效後，199 人的試驗中，regorafenib 組 4.8 個月，安慰劑組 0.9 個月。高血壓、手腳皮膚反應和腹瀉常見。
+    src: [pdq]
+  - kind: targeted
+    title: ripretinib
+    text: 用在三種以上標靶藥都用過之後。INVICTUS 試驗有 129 人，存活中位數 15.1 個月，安慰劑組 6.6 個月。副作用有高血壓、疲倦、手腳皮膚反應，也要留意皮膚癌和心臟功能。
+    src: [pdq]
+  - kind: other
+    title: 化學治療與放射治療
+    text: 傳統化學治療對這種腫瘤幾乎無效，不用在主要治療。放射治療只偶爾用來減輕疼痛或止血。
+    src: [pdq]
+taiwan:
+  - text: 健保給付 imatinib 用於不能切除或轉移的病人；完全切除後的預防性使用限高風險的人，例如腫瘤大於 10 公分、細胞分裂很快或腫瘤破裂，最多三年，並要事前審查。
+    src: [nhi-ima]
+  - text: imatinib 之後，健保依序給付 sunitinib、regorafenib，從 2025 年 9 月起也給付 ripretinib，限用過三種以上標靶藥的晚期病人。avapritinib 限驗出 PDGFRA D842V 突變的人。這幾種都要事前審查。
+    src: [nhi-suni, nhi-rego, nhi-ripre, nhi-ava]
+  - text: bezuclastinib 和試驗中的 velzatinib 在台灣都沒有許可證，但台灣醫院參與了兩種藥的三期試驗。
+    src: [tfda, nct-peak, nct-velz2, nct-velz1]
+research:
+  - title: 第二線改用兩種藥一起擋
+    stage: new
+    text: KIT 蛋白質有開和關兩種形狀，抗藥突變會讓單一藥物抓不住。bezuclastinib 和 sunitinib 各抓一種。PEAK 三期試驗有 413 人，合併用藥組病情沒有惡化的時間中位數 16.5 個月，只用 sunitinib 是 9.2 個月，嚴重副作用較多，仿單以加框警語提醒肝毒性。美國 2026 年 11 月 24 日核准，存活資料還不成熟。
+    src: [fda-bezu, bezu-review]
+  - title: 新一代 KIT 藥 velzatinib
+    stage: phase3
+    text: 設計成能壓住多種原發和抗藥突變。早期試驗沒有對照組：23 名第一線病人有 65% 腫瘤明顯縮小，48 名第二線病人有 40%，33% 的人有藥物引起的嚴重副作用，以血球下降為主。兩項三期試驗分別在第二線和 sunitinib 比（450 人）、在第一線和 imatinib 比（800 人），預計 2028 年和 2032 年有主要結果。
+    src: [velz-p1, nct-velz2, nct-velz1]
+  - title: 手術後該吃藥幾年
+    stage: phase3
+    text: 停藥後復發會增加，所以有人想延長。法國的 IMADGIST 試驗讓 136 名用滿三年的高風險病人隨機停藥或再用三年，繼續用的人復發或死亡風險低六成，但追蹤約四年半，整體存活沒有差別。延長可能只是把復發往後延，還不能確定能多治好人。
+    src: [imadgist, adjuvant-review, pdq]
+  - title: SDH 缺失型終於有線索
+    stage: phase2
+    text: 2026 年發表的二期試驗用 rogaratinib 擋住 FGFR 訊號，24 人中 42% 腫瘤明顯縮小，病情沒有惡化的時間中位數 31 個月。另一種藥 olverembatinib 的早期試驗有 26 人，23% 縮小，中國正在做小型三期試驗。兩項都沒有對照組，藥物也都還沒核准用於這種腫瘤。
+    src: [rogaratinib, olverem, nct-olverem]
+  - title: 依抗藥突變選藥
+    stage: phase3
+    text: 直接換新藥不一定比較好：ripretinib 在第二線和 sunitinib 比較的 453 人試驗沒有勝出（8.0 對 8.3 個月）。後續的 INSIGHT 試驗改成先驗基因，只收 KIT 外顯子 11 加上 17 或 18 突變的 54 人，已停止收案，預計 2027 年底有主要結果。
+    src: [pdq, nct-insight, secondline-review]
+genes:
+  - symbol: KIT
+    text: 細胞表面的生長開關。約八成的腫瘤有突變，突變位置影響 imatinib 的效果。
+    src: [pdq]
+  - symbol: PDGFRA
+    text: 和 KIT 很像的開關，5% 到 8% 的腫瘤有突變，D842V 對 imatinib 沒有反應。
+    src: [pdq]
+  - symbol: SDHB
+    text: SDH 酵素的一部分。病理科看不到 SDHB 蛋白質，就表示是 SDH 缺失型。
+    src: [pdq]
+  - symbol: NF1
+    text: 抑制生長訊號的基因，天生缺損會造成神經纖維瘤病，也會提高得到這種腫瘤的機會。
+    src: [pdq]
+  - symbol: BRAF
+    text: 極少數沒有 KIT、PDGFRA 突變的腫瘤帶有 V600E 突變。
+    src: [pdq]
+trials:
+  cond: Gastrointestinal Stromal Tumors
+companies: [novartis, pfizer, bayer, gsk]
+related: [gastric-cancer, small-intestine-cancer, colorectal-cancer, soft-tissue-sarcoma, pheochromocytoma]
+glossary: [kinase-inhibitor, targeted-therapy, mutation, receptor, placebo, progression-free-survival, overall-survival, boxed-warning]
+sources:
+  - key: pdq
+    title: Gastrointestinal Stromal Tumors Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/soft-tissue-sarcoma/hp/gist-treatment-pdq
+    type: government
+    lang: en
+    published: '2024-12-13'
+    accessed: '2026-12-25'
+  - key: tw-report
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    published: '2025-12-30'
+    accessed: '2026-12-25'
+    note: 見胃、小腸與結直腸各節的組織形態表（胃腸基質瘤），男女合計
+  - key: tw-epi
+    title: 'The epidemiology of gastrointestinal stromal tumors in Taiwan, 1998-2008: a nation-wide cancer registry-based study'
+    publisher: BMC Cancer
+    url: https://pubmed.ncbi.nlm.nih.gov/24548660/
+    type: paper
+    lang: en
+    published: '2014-02-18'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: tw-tki
+    title: 'Survival of advanced/recurrent gastrointestinal stromal tumors treated with tyrosine kinase inhibitors in Taiwan: a nationwide registry study'
+    publisher: BMC Cancer
+    url: https://pubmed.ncbi.nlm.nih.gov/38992597/
+    type: paper
+    lang: en
+    published: '2024-07-11'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: tw-mutation
+    title: Spectrum and prognostication of KIT and PDGFRA mutation in gastrointestinal stromal tumors
+    publisher: European Journal of Surgical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/17532173/
+    type: paper
+    lang: en
+    published: '2007-05-29'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: acs
+    title: Survival Rates for Gastrointestinal Stromal Tumors
+    publisher: 美國癌症協會
+    url: https://www.cancer.org/cancer/types/gastrointestinal-stromal-tumor/detection-diagnosis-staging/survival-rates.html
+    type: association
+    lang: en
+    published: '2026-03-10'
+    accessed: '2026-12-25'
+  - key: mohw-ngs
+    title: 健保 5 月 1 日起給付癌症精準醫療「實體癌/血癌次世代基因定序檢測（NGS）」
+    publisher: 衛生福利部中央健康保險署
+    url: https://www.mohw.gov.tw/cp-16-78416-1.html
+    type: government
+    lang: zh-TW
+    published: '2024-04-19'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: nhi-ima
+    title: 藥品給付規定 9.22 Imatinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.22
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
+  - key: nhi-suni
+    title: 藥品給付規定 9.31 Sunitinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.31
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文
+  - key: nhi-rego
+    title: 藥品給付規定 9.51 Regorafenib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.51
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文
+  - key: nhi-ripre
+    title: 藥品給付規定 9.123 Ripretinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.123
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文
+  - key: nhi-ava
+    title: 藥品給付規定 9.97 Avapritinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.97
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文
+  - key: fda-bezu
+    title: FDA approves bezuclastinib in combination with sunitinib for advanced gastrointestinal stromal tumors
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors
+    type: regulator
+    lang: en
+    published: '2026-11-24'
+    accessed: '2026-12-25'
+  - key: bezu-review
+    title: Evaluating bezuclastinib for the treatment of advanced gastrointestinal stromal tumours
+    publisher: Expert Opinion on Pharmacotherapy
+    url: https://pubmed.ncbi.nlm.nih.gov/42690334/
+    type: paper
+    lang: en
+    published: '2026-09-14'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: velz-p1
+    title: Velzatinib Elicits Responses in First- and Second-Line KIT-Mutant GIST
+    publisher: CancerNetwork（報導 CTOS 2026 年會）
+    url: https://www.cancernetwork.com/view/velzatinib-elicits-responses-in-first--and-second-line-kit-mutant-gist
+    type: news
+    lang: en
+    published: '2026-11-25'
+    accessed: '2026-12-25'
+    note: 縮小比例是未經再次確認的數字；經確認後為 61% 與 38%
+  - key: imadgist
+    title: A randomized study of 6 versus 3 years of adjuvant imatinib in patients with localized GIST at high risk of relapse
+    publisher: Annals of Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/39241959/
+    type: paper
+    lang: en
+    published: '2024-09-04'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: adjuvant-review
+    title: Adjuvant treatment of gastrointestinal stromal tumors (GIST)-state of the art, controversies, and future directions
+    publisher: ESMO Gastrointestinal Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42688621/
+    type: paper
+    lang: en
+    published: '2026-08-24'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: rogaratinib
+    title: 'Fibroblast growth factor receptor inhibition for succinate dehydrogenase-deficient gastrointestinal stromal tumors: a phase 2 trial'
+    publisher: Nature Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/42191879/
+    type: paper
+    lang: en
+    published: '2026-05-26'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: olverem
+    title: 'Olverembatinib, a multikinase inhibitor that modulates lipid metabolism, in advanced succinate dehydrogenase-deficient gastrointestinal stromal tumors: a phase 1b study and translational research'
+    publisher: Signal Transduction and Targeted Therapy
+    url: https://pubmed.ncbi.nlm.nih.gov/41184234/
+    type: paper
+    lang: en
+    published: '2025-11-04'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: secondline-review
+    title: 'Gastrointestinal stromal tumors: can we do better than sunitinib in the second line?'
+    publisher: Expert Opinion on Pharmacotherapy
+    url: https://pubmed.ncbi.nlm.nih.gov/42872468/
+    type: paper
+    lang: en
+    published: '2026-10-18'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: nct-peak
+    title: ClinicalTrials.gov：PEAK（NCT05208047）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05208047
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nct-velz2
+    title: ClinicalTrials.gov：IDRX-42 Versus Sunitinib After Imatinib Therapy（NCT07218926）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07218926
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nct-velz1
+    title: ClinicalTrials.gov：StrateGIST Frontline（NCT07585266）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07585266
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nct-olverem
+    title: ClinicalTrials.gov：A Study of Olverembatinib in SDH-deficient GIST（NCT06640361）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06640361
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nct-insight
+    title: ClinicalTrials.gov：INSIGHT（NCT05734105）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05734105
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-13
+  checkedBy: cancer-checker-13
+  checkedOn: '2026-12-25'
+  notes: 把 imatinib 的效果改成有來源的時間；台灣人數註明 2020 年起申報規則改變；存活率標出診斷年份

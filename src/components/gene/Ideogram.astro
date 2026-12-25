@@ -1,0 +1,75 @@
+---
+/** 染色體條帶圖，標出基因位置。<Ideogram location="17q21.31" symbol="BRCA1" /> Bands: UCSC hg38 cytoBand (src/data/cytobands.json). */
+import bands from '../../data/cytobands.json';
+interface Props {
+  location: string;
+  symbol: string;
+}
+const { location, symbol } = Astro.props;
+const m = location.match(/^(\d{1,2}|X|Y|MT)([pq][\d.]*)?/);
+const chr = m?.[1] ?? '';
+const list = (bands.chromosomes as unknown as Record<string, [string, number, string][]>)[chr];
+const W = 860, L = 24, H = 34, Y = 44;
+const total = list?.at(-1)?.[1] ?? 1, X = (mb: number) => +(L + (mb / 249) * (W - 2 * L)).toFixed(1);
+const want = m?.[2] ?? '';
+// bands whose name starts with the given one (or the reverse, when the gene is given more finely than the map)
+let hit = (list ?? []).map((b, i) => ({ b, from: i ? list![i - 1]![1] : 0 })).filter(({ b }) => want.length > 1 && (b[0].startsWith(want) || want.startsWith(b[0])));
+const x0 = hit.length ? X(hit[0]!.from) : 0, x1 = hit.length ? X(hit.at(-1)!.b[1]) : 0, mid = (x0 + x1) / 2;
+const cen = (list ?? []).findIndex((b) => b[2] === 'acen'), cx = cen >= 0 ? X(list![cen]![1]) : 0, end = X(total), rad = H / 2;
+const outline = `M${L + rad} ${Y}H${cx - 12}Q${cx} ${Y + rad} ${cx + 12} ${Y}H${end - rad}a${rad} ${rad} 0 0 1 0 ${H}H${cx + 12}Q${cx} ${Y + rad} ${cx - 12} ${Y + H}H${L + rad}a${rad} ${rad} 0 0 1 0 -${H}z`;
+const id = `ideo-${symbol.toLowerCase()}`;
+---
+
+{list ? (
+  <figure class="ideo">
+    <svg viewBox={`0 0 ${W} 112`} role="img" aria-label={`${symbol} 在第 ${chr} 號染色體的 ${location} 位置`}>
+      <clipPath id={id}><path d={outline} /></clipPath>
+      <g clip-path={`url(#${id})`}>
+        <rect x={L} y={Y} width={end - L} height={H} class="ideo__base" />
+        {list.map((b, i) => { const a = X(i ? list[i - 1]![1] : 0); return b[2] === 'gneg' ? null : <rect x={a} y={Y} width={X(b[1]) - a} height={H} class={`ideo__${b[2]}`} />; })}
+        {hit.length > 0 && <rect x={x0} y={Y} width={Math.max(x1 - x0, 3)} height={H} class="ideo__hit" />}
+      </g>
+      <path d={outline} class="ideo__line" />
+      {hit.length > 0 && <path d={`M${mid} ${Y - 4}V24`} class="ideo__pin" />}
+      {hit.length > 0 && <text x={Math.max(60, Math.min(W - 60, mid))} y="17" text-anchor="middle" class="ideo__sym">{symbol}</text>}
+      <text x={L} y="102">{chr === 'X' || chr === 'Y' ? `${chr} 染色體` : `第 ${chr} 號染色體`}</text>
+      <text x={end} y="102" text-anchor="end">約 {Math.round(total)} 百萬個字母</text>
+    </svg>
+    <figcaption>依真實長度與染色條帶繪製。條帶資料：<a href={bands.url} rel="noopener noreferrer">UCSC Genome Browser（hg38）</a></figcaption>
+  </figure>
+) : <p class="ideo__mt">這個基因在粒線體 DNA 上，不在細胞核的染色體裡。</p>}
+
+<style>
+  .ideo {
+    margin: 0;
+  }
+  svg {
+    inline-size: 100%;
+    block-size: auto;
+    overflow: visible;
+  }
+  text {
+    font-size: 15px;
+    fill: var(--c-fg-muted);
+  }
+  .ideo__sym {
+    font-size: 20px;
+    font-weight: 700;
+    fill: var(--c-fg);
+  }
+  .ideo__base { fill: color-mix(in oklab, var(--hue-research-tools) 12%, var(--c-bg)); }
+  .ideo__gpos25 { fill: color-mix(in oklab, var(--hue-research-tools) 30%, var(--c-bg)); }
+  .ideo__gpos50 { fill: color-mix(in oklab, var(--hue-research-tools) 50%, var(--c-bg)); }
+  .ideo__gpos75 { fill: color-mix(in oklab, var(--hue-research-tools) 72%, var(--c-bg)); }
+  .ideo__gpos100 { fill: var(--hue-research-tools); }
+  .ideo__gvar, .ideo__stalk { fill: color-mix(in oklab, var(--hue-research-tools) 22%, var(--c-bg)); }
+  .ideo__acen { fill: var(--hue-biotech); }
+  .ideo__hit { fill: var(--art-glow); }
+  .ideo__line { fill: none; stroke: var(--c-fg); stroke-width: 1.6; }
+  .ideo__pin { stroke: var(--c-fg); stroke-width: 2; }
+  figcaption, .ideo__mt { font-size: var(--fs-xs); color: var(--c-fg-muted); }
+  @media (max-width: 40rem) {
+    text { font-size: 24px; }
+    .ideo__sym { font-size: 32px; }
+  }
+</style>

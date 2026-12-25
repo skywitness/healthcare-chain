@@ -1,0 +1,168 @@
+---
+/**
+ * 發生率趨勢：國健署癌症登記，年齡標準化發生率（每十萬人），1979 年起。
+ *   <RegistryTrend site="結直腸" name="大腸直腸癌" />
+ * One line for a cancer of one sex, otherwise men and women. Server-rendered; src/client/trend.ts adds the crosshair.
+ */
+import data from '../../data/cancer-registry.json';
+
+interface Props {
+  site: string;
+  name: string;
+}
+const { site, name } = Astro.props;
+type S = { rate: (number | null)[]; n: number; median: number | null };
+const d = (data.sites as unknown as Record<string, Record<'all' | 'm' | 'f', S>>)[site];
+if (!d) throw new Error(`RegistryTrend: no site "${site}"`);
+const has = (s: S) => s.rate.filter((x) => x).length > 5;
+const series = [{ id: 'm', label: '男性', s: d.m, c: 'var(--chart-1)' }, { id: 'f', label: '女性', s: d.f, c: 'var(--chart-5)' }].filter((x) => has(x.s));
+/** registry classes that match one page */
+const EXACT = new Set(['女性乳房', '子宮頸', '結直腸', '食道', '胃', '甲狀腺', '攝護腺', '睪丸', '胰', '膀胱', '何杰金氏淋巴瘤', '漿細胞瘤', '小腸', '主唾液腺', '鼻咽', '不明原發部位', '腎']);
+const N = d.m.rate.length, W = 760, H = 300, L = 46, R = 74, T = 18, B = 30;
+const top = Math.max(...series.flatMap((x) => x.s.rate.map((v) => v ?? 0)));
+const step = [0.05, 0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50].find((s) => top / s <= 5) ?? 100, max = Math.ceil(top / step) * step;
+const X = (i: number) => +(L + (i / (N - 1)) * (W - L - R)).toFixed(1), Y = (v: number) => +(T + (1 - v / max) * (H - T - B)).toFixed(1);
+const ticks = Array.from({ length: Math.round(max / step) + 1 }, (_, i) => +(i * step).toFixed(2));
+const line = (s: S) => s.rate.map((v, i) => (v === null ? '' : `${i && s.rate[i - 1] !== null ? 'L' : 'M'}${X(i)} ${Y(v)}`)).join('');
+const years = [1980, 1990, 2000, 2010, 2020];
+// keep the end labels apart
+const ends = series.map((x) => ({ ...x, v: x.s.rate.at(-1) ?? 0, y: Y(x.s.rate.at(-1) ?? 0) })).sort((a, b) => a.y - b.y);
+if (ends.length === 2 && ends[1]!.y - ends[0]!.y < 46) { const m = (ends[0]!.y + ends[1]!.y) / 2; ends[0]!.y = m - 23; ends[1]!.y = m + 23; }
+const first = (s: S) => s.rate.find((v) => v !== null) ?? 0;
+const summary = series.map((x) => `${x.label}從 ${data.first} 年的 ${first(x.s).toFixed(1)} 變成 ${data.last} 年的 ${(x.s.rate.at(-1) ?? 0).toFixed(1)}`).join('；');
+---
+
+<figure class="trend" data-trend data-first={data.first} data-l={L} data-r={R} data-w={W}>
+  <figcaption>
+    <b>台灣「{site}」癌症發生率的變化</b>
+    <span>每十萬人每年新確診的人數，已扣除人口老化的影響（年齡標準化，WHO 2000 年世界標準人口）</span>
+  </figcaption>
+  <div class="trend__plot">
+    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`${name}年齡標準化發生率，每十萬人：${summary}`}>
+      {ticks.map((t) => <><path d={`M${L} ${Y(t)}H${W - R}`} class="trend__grid" /><text x={L - 8} y={Y(t) + 4} text-anchor="end">{t}</text></>)}
+      {years.map((y) => <text x={X(y - data.first)} y={H - 8} text-anchor="middle">{y}</text>)}
+      {series.map((x) => <path d={line(x.s)} class="trend__line" style={`stroke:${x.c}`} />)}
+      {ends.map((x) => (
+        <g>
+          <circle cx={X(N - 1)} cy={Y(x.v)} r="4.500" class="trend__dot" style={`fill:${x.c}`} />
+          <text x={X(N - 1) + 11} y={x.y - 1} class="trend__v">{x.v.toFixed(1)}</text>
+          {series.length > 1 && <text x={X(N - 1) + 11} y={x.y + 15} class="trend__name">{x.label}</text>}
+        </g>
+      ))}
+      <g data-cross display="none"><path d={`M0 ${T}V${H - B}`} class="trend__cross" />{series.map((x) => <circle r="5" class="trend__dot" style={`fill:${x.c}`} data-p={x.id} />)}</g>
+    </svg>
+    <p class="trend__tip" data-tip hidden></p>
+    <script type="application/json" data-series set:html={JSON.stringify(series.map((x) => ({ id: x.id, label: x.label, rate: x.s.rate, y: x.s.rate.map((v) => (v === null ? null : Y(v))) })))} />
+  </div>
+  <details>
+    <summary>看數字</summary>
+    <div class="scroll-x">
+      <table>
+        <thead><tr><th>年</th>{series.map((x) => <th>{x.label}</th>)}</tr></thead>
+        <tbody>{Array.from({ length: N }, (_, i) => N - 1 - i).filter((i) => i % 4 === (N - 1) % 4 || i === 0).map((i) => <tr><td>{data.first + i}</td>{series.map((x) => <td>{x.s.rate[i]?.toFixed(2) ?? '—'}</td>)}</tr>)}</tbody>
+      </table>
+    </div>
+  </details>
+  <p class="trend__src">
+    {data.last} 年新確診 {(series.length > 1 ? d.all.n || d.m.n + d.f.n : series[0]!.s.n).toLocaleString('zh-TW')} 人。{EXACT.has(site) ? '' : `這是國健署的分類，範圍和本頁的${name}不完全相同。`}來源：<a href={data.source.url} rel="noopener noreferrer">{data.source.label}</a>（{data.last} 年是最新公布的年度）。
+  </p>
+</figure>
+
+<script>
+  import '../../client/trend';
+</script>
+
+<style>
+  .trend {
+    margin: var(--space-6) 0 0;
+    container-type: inline-size;
+  }
+  figcaption b {
+    display: block;
+    font-size: var(--fs-l);
+  }
+  figcaption span,
+  .trend__src {
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+    line-height: 1.7;
+  }
+  .trend__plot {
+    position: relative;
+    margin-block: var(--space-4) var(--space-2);
+  }
+  svg {
+    inline-size: 100%;
+    block-size: auto;
+    overflow: visible;
+    touch-action: pan-y;
+  }
+  text {
+    font-size: 13px;
+    fill: var(--chart-label);
+    font-variant-numeric: tabular-nums;
+  }
+  .trend__v {
+    font-size: 17px;
+    font-weight: 700;
+    fill: var(--c-fg);
+  }
+  .trend__grid {
+    stroke: var(--chart-grid);
+    fill: none;
+  }
+  .trend__line {
+    fill: none;
+    stroke-width: 2.5;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+  }
+  .trend__dot {
+    stroke: var(--c-bg);
+    stroke-width: 2;
+  }
+  .trend__cross {
+    stroke: var(--chart-axis);
+    fill: none;
+  }
+  .trend__tip {
+    position: absolute;
+    inset-block-start: 0;
+    margin: 0;
+    padding: 0.4em 0.8em;
+    border-radius: var(--radius-m);
+    background: var(--c-fg);
+    color: var(--c-bg);
+    font-size: var(--fs-s);
+    line-height: 1.5;
+    white-space: pre;
+    pointer-events: none;
+    translate: -50% 0;
+  }
+  summary {
+    cursor: pointer;
+    font-size: var(--fs-s);
+  }
+  table {
+    font-size: var(--fs-s);
+    font-variant-numeric: tabular-nums;
+  }
+  th,
+  td {
+    padding: 0.35rem 1.5rem 0.35rem 0;
+    text-align: start;
+    border-block-end: 1px solid var(--c-border);
+  }
+  @container (max-width: 34rem) {
+    text {
+      font-size: 21px;
+    }
+    .trend__v {
+      font-size: 25px;
+    }
+    .trend__name {
+      font-size: 19px;
+      transform: translateY(6px);
+    }
+  }
+</style>

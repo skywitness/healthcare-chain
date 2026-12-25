@@ -1,0 +1,309 @@
+kind: cancer
+nameZh: 視網膜母細胞瘤
+nameEn: Retinoblastoma
+aliases:
+  - 視網膜芽細胞瘤
+  - RB
+group: childhood
+depth: short
+codes:
+  icd10:
+    - C69.2
+  orpha:
+    - 790
+spot: m-head-eyes
+picture: eye-socket
+oneLiner: 幼兒眼睛裡的癌症，瞳孔反白光是最常見的線索，及早治療大多能保命
+summary: 視網膜母細胞瘤長在眼底感光的視網膜，三分之二在 2 歲前發現。最常見的線索，是用閃光燈拍照時瞳孔反白光。起因是 RB1 基因的兩份都失去作用，四分之一到三成的孩子是先天就帶有變化，會影響另一隻眼睛、兄弟姊妹和日後得到其他癌症的風險。美國的五年存活率超過九成五。治療先求保命，再求保住眼球和視力。
+mechanism:
+  text: RB1 做出的蛋白質是細胞分裂的煞車。每個細胞有兩份 RB1，視網膜的感光細胞在發育時兩份都壞掉，就會不停分裂。先天已經壞一份的孩子，只要再壞一份就會發病，所以較早發生，也常兩眼都有。
+  src:
+    - rb1
+    - lancet26
+    - pdq-rb
+types:
+  - name: 遺傳型
+    nameEn: Heritable
+    text: 約占 25% 到 30%。全身細胞都帶有 RB1 變化。兩眼都有的都屬於這型，單眼的約 15% 也是。其中只有四分之一是父母也得過，其餘是新發生的變化。
+    src:
+      - pdq-rb
+  - name: 非遺傳型
+    nameEn: Nonheritable
+    text: 約占 70% 到 75%。變化只在眼睛的細胞裡，都是單眼，不會傳給下一代。
+    src:
+      - pdq-rb
+      - rb1
+  - name: 眼外擴散
+    nameEn: Extraocular
+    text: 癌細胞沿視神經或血液跑到眼眶、腦、骨頭或骨髓。跑到腦部的很難治。
+    src:
+      - pdq-rb
+causes:
+  - text: 起因是 RB1 基因變化，多數是偶然發生。有家族史的孩子，國外指引建議出生第一個月內就檢查眼底，並驗基因。
+    src:
+      - pdq-rb
+signs:
+  - text: 國健署提醒，腫瘤較大時，瞳孔會出現白色反光，拍照後兩眼的瞳孔反光不同。其他線索有斜視、眼睛紅或痛、眼球變大。這些情況也有別的原因，需要眼科醫師檢查。
+    src:
+      - hpa-kids
+      - nci-rb
+detection:
+  - text: 孩子麻醉後散瞳，醫師檢查整個眼底，再配合超音波和磁振造影。通常不切片，因為可能讓癌細胞散出眼球。
+    src:
+      - pdq-rb
+      - bjo-cfdna
+  - text: 抽血驗 RB1，可以判斷是不是遺傳型。確定變化的位置後，家人也能直接驗，再決定要不要定期檢查眼底。
+    src:
+      - pdq-rb
+numbers:
+  - label: 台灣一年新診斷人數
+    value: 13 人
+    asOf: '2023'
+    src: hpa112
+    note: 男 4 人、女 9 人，都是 0 到 4 歲。
+    basis: official
+  - label: 台灣發生率
+    value: 約每 16,500 名新生兒 1 人
+    asOf: '2019'
+    src: tw-rb40
+    note: 1980–2019 年全國癌症登記。
+    basis: study
+  - label: 美國五年相對存活率
+    value: 單眼 96.8%，雙眼 97.0%
+    asOf: '2018'
+    src: us-rb
+    note: 1996–2018 年診斷的 5,730 人。
+    basis: study
+care:
+  - when: 單眼、腫瘤很大
+    text: 直接摘除眼球。美國 321 人的試驗，摘除後依化驗結果決定要不要化療，兩年存活率 99%。
+    src:
+      - pdq-rb
+  - when: 還有機會保留眼球
+    text: 先用化療縮小腫瘤，再用雷射或冷凍清除。兩眼都有的，依較嚴重的那一眼決定治療，盡量不照射放射線。
+    src:
+      - pdq-rb
+  - when: 擴散到眼外
+    text: 先做密集化療，再加放射治療；轉移到遠處的，有時加上高劑量化療和自體幹細胞移植。
+    src:
+      - pdq-rb
+treatments:
+  - kind: surgery
+    title: 眼球摘除
+    text: 用在腫瘤很大、視力救不回來的眼睛，之後可以裝義眼。3 歲以前摘除，眼眶發育會受影響，兩邊可能不對稱。
+    drugs: []
+    src:
+      - pdq-rb
+  - kind: chemo
+    title: 動脈化療與全身化療
+    text: 動脈化療把藥直接送進供應眼睛的血管。143 隻晚期病眼（都是單眼發病）的隨機試驗，兩年後腫瘤沒有惡化而且保住眼球的比例 53%，全身化療是 27%，存活率沒有差別。風險是眼睛血管狹窄、視網膜剝離，要在經驗多的醫院做。
+    drugs: []
+    src:
+      - pdq-rb
+      - cochrane
+  - kind: chemo
+    title: 眼內注射化療
+    text: 把藥打進玻璃體，對付漂浮在眼球裡的癌細胞。264 隻眼睛的回顧，68% 完全消失。打越多次，視網膜功能可能下降。
+    drugs: []
+    src:
+      - pdq-rb
+  - kind: radiation
+    title: 放射治療
+    text: 貼片放射治療用在中等大小的單一腫瘤。體外照射會影響臉骨發育，遺傳型的孩子日後得其他癌的比例，照過的約 30%，沒照過的約 9%，所以留到最後才用。
+    drugs: []
+    src:
+      - pdq-rb
+taiwan:
+  - text: 1980 到 2019 年的全國研究發現，台灣孩子診斷的年齡提早了，但存活率仍低於多數已開發國家。1999 到 2018 年的病人裡，超過四分之三第一步是手術。
+    src:
+      - tw-rb40
+      - tw-rb20
+research:
+  - title: 抽一點房水，代替切片
+    stage: lab
+    text: 眼睛裡的腫瘤不能切片，研究人員改抽眼球前方的房水，分析腫瘤釋出的 DNA。2026 年 12 月發表的研究測量這些 DNA 的量，能分辨腫瘤還在活動或已經停止。目前還不是常規檢查。
+    src:
+      - bjo-cfdna
+      - rb-review
+  - title: 劑量較高的眼內 topotecan
+    stage: phase1
+    text: 中國 15 名復發或難治的孩子，注射後追蹤中位數 9 個月，93% 保住眼球，視網膜電位沒有明顯變差，沒有嚴重副作用。人數少、時間短，也沒有對照組。
+    src:
+      - topo
+  - title: 慢慢放藥的貼片，和專攻 RB1 的病毒
+    stage: phase1
+    text: 加拿大把含 topotecan 的貼片放在眼球外側，26 人的第一期試驗已結束，正式結果還沒發表。西班牙試用一種只在 RB1 失靈的細胞裡繁殖的病毒 VCN-01，最早幾名病人的腫瘤有反應，但眼內會發炎。這項 13 人的試驗在 2024 年結束，也還沒有看到完整結果。
+    src:
+      - steprb
+      - vcn-ct
+      - vcn
+      - rb-review
+genes:
+  - symbol: RB1
+    text: 細胞分裂的煞車。先天變化的人，日後骨肉瘤、軟組織肉瘤和黑色素瘤的風險也較高。
+    src:
+      - rb1
+      - pdq-rb
+  - symbol: MYCN
+    text: 不到 2% 的腫瘤找不到 RB1 變化，其中約一半是 MYCN 大量複製。
+    src:
+      - lancet26
+trials:
+  cond: '"Retinoblastoma"'
+companies: []
+related:
+  - neuroblastoma
+  - uveal-melanoma
+  - osteosarcoma
+  - strabismus-amblyopia
+  - wilms-tumor
+glossary:
+  - gene
+  - mutation
+  - chemotherapy
+  - liquid-biopsy
+  - phase-1
+sources:
+  - key: pdq-rb
+    title: Retinoblastoma Treatment (PDQ) – Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/retinoblastoma/hp/retinoblastoma-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-04-03'
+    accessed: '2026-12-25'
+  - key: nci-rb
+    title: Retinoblastoma Treatment (PDQ) – Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/retinoblastoma/patient/retinoblastoma-treatment-pdq
+    type: government
+    lang: en
+    published: '2021-10-07'
+    accessed: '2026-12-25'
+  - key: rb1
+    title: RB1 gene
+    publisher: MedlinePlus Genetics（美國國家醫學圖書館）
+    url: https://medlineplus.gov/genetics/gene/rb1/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: lancet26
+    title: Retinoblastoma
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/42982077/
+    type: paper
+    lang: en
+    published: '2026-11-04'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: hpa-kids
+    title: 兒童癌症5年存活率8成，早期診治效果佳
+    publisher: 衛生福利部國民健康署
+    url: https://www.mohw.gov.tw/fp-16-58852-1.html
+    type: government
+    lang: zh-TW
+    published: '2021-03-31'
+    accessed: '2026-12-25'
+  - key: bjo-cfdna
+    title: 'Cell-free DNA profiling in aqueous humour: a potential tool for discriminating active from inactive retinoblastoma'
+    publisher: British Journal of Ophthalmology
+    url: https://pubmed.ncbi.nlm.nih.gov/43223664/
+    type: paper
+    lang: en
+    published: '2026-12-21'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: hpa112
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    published: 2025-12
+    accessed: '2026-12-25'
+    note: 視網膜母細胞瘤人數見報告第 95 頁與表七。
+  - key: tw-rb40
+    title: 'Updated retinoblastoma incidence and outcome in children in Taiwan from 1980 to 2019: a 40-year nationwide study'
+    publisher: Eye
+    url: https://pubmed.ncbi.nlm.nih.gov/38307989/
+    type: paper
+    lang: en
+    published: '2024-02-02'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: us-rb
+    title: 'Nationwide incidence and survival of retinoblastoma in the USA between 1996 and 2018: a review of 5730 cases'
+    publisher: Ophthalmic Genetics
+    url: https://pubmed.ncbi.nlm.nih.gov/39927550/
+    type: paper
+    lang: en
+    published: '2025-02-10'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: cochrane
+    title: Intravenous chemotherapy versus intra-arterial chemotherapy for retinoblastoma
+    publisher: Cochrane Database of Systematic Reviews
+    url: https://pubmed.ncbi.nlm.nih.gov/41700592/
+    type: paper
+    lang: en
+    published: '2026-02-17'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: tw-rb20
+    title: 'Retinoblastoma Incidence in Taiwan Over a Recent 20-Year Period: A Comprehensive Nationwide Study'
+    publisher: International Journal of General Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/38476628/
+    type: paper
+    lang: en
+    published: '2024-03-08'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: rb-review
+    title: 'Retinoblastoma: A Review of Advances in Diagnosis, Therapy, and Global Equity'
+    publisher: Paediatric Drugs
+    url: https://pubmed.ncbi.nlm.nih.gov/43159013/
+    type: paper
+    lang: en
+    published: '2026-12-09'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: topo
+    title: 'High-Dose Intravitreal Topotecan for Refractory or Recurrent Retinoblastoma: Efficacy, Safety, and Intraocular Cytokine Profiles'
+    publisher: American Journal of Ophthalmology
+    url: https://pubmed.ncbi.nlm.nih.gov/43009085/
+    type: paper
+    lang: en
+    published: '2026-11-10'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: steprb
+    title: STEP-RB（NCT04428879）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT04428879
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: vcn-ct
+    title: VCN-01 in Patients With Refractory Retinoblastoma（NCT03284268）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT03284268
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: vcn
+    title: Therapeutic targeting of the RB1 pathway in retinoblastoma with the oncolytic adenovirus VCN-01
+    publisher: Science Translational Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/30674657/
+    type: paper
+    lang: en
+    published: '2019-01-23'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-16
+  checkedBy: cancer-checker-16
+  checkedOn: '2026-12-25'
+  notes: 補上 VCN-01 試驗的人數與結束時間，更正登記年齡層，改寫房水檢測的說明

@@ -1,0 +1,325 @@
+kind: cancer
+nameZh: 子宮肉瘤
+nameEn: Uterine sarcoma
+aliases:
+  - 子宮平滑肌肉瘤
+  - 子宮內膜基質肉瘤
+group: breast-women
+depth: short
+codes:
+  icd10: [C54]
+spot: f-torso-uterus
+picture: uterus
+oneLiner: 子宮肌肉或支撐組織長出的少見癌症，外表很像子宮肌瘤
+summary: 子宮肉瘤長在子宮的肌肉或支撐組織，和從內膜長出來的子宮內膜癌不同，台灣一年約 200 人。手術前很難和良性的子宮肌瘤分辨，常常切下來化驗才知道。治療以完整切除子宮為主。平滑肌肉瘤容易復發；低惡性度的內膜基質肉瘤預後好得多，還能用荷爾蒙藥控制。
+mechanism:
+  text: 平滑肌肉瘤從子宮的肌肉層長出來，平常抑制腫瘤的 TP53、RB1 基因常失去作用，切除後仍容易轉移。內膜基質肉瘤從內膜底下的支撐細胞長出來，低惡性度的常由兩個基因錯接引起，長得慢。
+  src: [pdq, genomics, olatmz-p2, ess-review]
+types:
+  - name: 平滑肌肉瘤
+    nameEn: Leiomyosarcoma
+    text: 最常見，好發年齡約 50 歲，切除後復發率高。
+    src: [tw-report, pdq, olatmz-p2]
+  - name: 低惡性度內膜基質肉瘤
+    nameEn: Low-grade endometrial stromal sarcoma
+    text: 長得慢，常帶有荷爾蒙受體。早期五年存活率超過九成，但復發並不少見。
+    src: [ess-review]
+  - name: 高惡性度內膜基質肉瘤與未分化肉瘤
+    nameEn: High-grade ESS and undifferentiated sarcoma
+    text: 比較凶猛。高惡性度內膜基質肉瘤沒有荷爾蒙受體，所以靠手術和化學治療，不用荷爾蒙藥。
+    src: [ess-review, acs]
+causes:
+  - text: 已知的風險是骨盆照過放射線，以及用過乳癌藥 tamoxifen。沒有這些因素的人也可能得。
+    src: [nci]
+signs:
+  - text: 不是月經的出血、停經後出血、陰道裡有腫塊、腹部疼痛或脹滿、頻尿。這些和子宮肌瘤很像，要檢查才能分辨。
+    src: [nci-symptoms, myoma-review]
+detection:
+  - text: 磁振造影能提供線索，但手術前還沒有方法可以確定。日本 15 家醫院的研究裡，約兩成的肉瘤在手術前沒被認出來。確診要靠切下來的組織。
+    src: [kamogawa, myoma-review]
+  - text: 美國一項研究裡，因子宮肌瘤切除子宮的人，約每 256 人有 1 人意外發現肉瘤。把肌瘤在腹腔裡絞碎再取出，可能讓癌細胞散開，所以美國 FDA 要求懷疑惡性時不要絞碎，其他情況也要在密閉袋裡做。
+    src: [morcellation-study, fda-morcellation]
+numbers:
+  - label: 台灣一年新確診人數
+    value: 平滑肌肉瘤 114 人、內膜基質肉瘤 64 人、其他肉瘤 33 人
+    asOf: '2023'
+    src: tw-report
+    note: 國健署把它們算在「子宮體」類別裡，這個類別多數是子宮內膜癌
+    basis: official
+  - label: 美國平滑肌肉瘤的五年相對存活率
+    value: 局限在子宮 61%、擴散到附近 28%、遠端轉移 13%
+    asOf: '2021'
+    src: acs
+    note: 美國 SEER 2015 到 2021 年的病人
+    basis: official
+  - label: 美國低惡性度內膜基質肉瘤的五年相對存活率
+    value: 局限在子宮 98%、擴散到附近 88%、遠端轉移 78%
+    asOf: '2021'
+    src: acs
+    note: 美國 SEER 2015 到 2021 年的病人
+    basis: official
+care:
+  - when: 還在子宮裡
+    text: 完整切除子宮。平滑肌肉瘤手術後再加化學治療或放射線，目前沒有證據能延長存活。
+    src: [pdq, gog277]
+  - when: 轉移或復發，平滑肌肉瘤
+    text: 第一線用含 doxorubicin 的化學治療。之後可用 trabectedin、pazopanib，或 gemcitabine 加 docetaxel。
+    src: [lms04, pdq, tfda]
+  - when: 轉移或復發，內膜基質肉瘤
+    text: 低惡性度的用荷爾蒙治療，腫瘤能切就切；高惡性度的用化學治療。
+    src: [ess-review]
+treatments:
+  - kind: surgery
+    title: 手術
+    text: 最重要的治療，也是確診的方法。內膜基質肉瘤通常連卵巢一起切除，以減少復發，淋巴結不必常規清除。
+    src: [pdq, ess-review]
+  - kind: chemo
+    title: 化學治療
+    text: LMS-04 三期試驗有 150 名平滑肌肉瘤病人，67 人長在子宮。doxorubicin 加 trabectedin 的存活時間中位數為 33 個月，只用 doxorubicin 為 24 個月，嚴重副作用也多很多（97% 對 56%）。
+    src: [lms04, lms04-pfs, lms04-news]
+  - kind: hormone
+    title: 荷爾蒙治療
+    text: 芳香環轉化酶抑制劑或黃體素類藥物，用在低惡性度內膜基質肉瘤。tamoxifen 反而不能用，因為它在子宮的作用像雌激素。
+    src: [ess-review, pdq]
+taiwan:
+  - text: 台灣核准 trabectedin 用於化學治療後的平滑肌肉瘤，沒有包含第一線併用；健保 2026-11-23 版抗癌藥目錄也沒有列出它。pazopanib 有給付，用於化學治療失敗的晚期軟組織肉瘤，要先審查。
+    src: [tfda, nhi-list, nhi-pazo]
+research:
+  - title: PARP 抑制劑加 temozolomide：沒有成功
+    stage: phase3
+    text: 部分平滑肌肉瘤修補 DNA 的能力有缺陷，早期試驗看到希望。但 2025 年公布的二／三期隨機試驗裡，olaparib 加 temozolomide 的 37 人，病情沒有惡化的時間中位數為 3.2 個月，用 trabectedin 或 pazopanib 的 37 人為 5.5 個月，試驗因此停止收人。
+    src: [olatmz-p2, olatmz-p3]
+  - title: lurbinectedin 加 doxorubicin
+    stage: phase3
+    text: SaLuDo 三期試驗收了 469 名轉移的平滑肌肉瘤病人（不限子宮），比較第一線 doxorubicin 加或不加 lurbinectedin，預計 2029 年有主要結果。
+    src: [nct06088290, saludo]
+  - title: 內膜基質肉瘤的基因地圖
+    stage: lab
+    text: 2026 年一項研究分析 80 個腫瘤，7.5% 的突變特別多，可能適合免疫治療，還要在病人身上證實。
+    src: [ess-genome]
+genes:
+  - symbol: TP53
+    text: 約 56% 的晚期子宮平滑肌肉瘤有這個基因的突變，讓它失去作用。
+    src: [genomics]
+  - symbol: RB1
+    text: 約 51% 的晚期子宮平滑肌肉瘤有突變，細胞分裂少了煞車。
+    src: [genomics]
+  - symbol: JAZF1
+    text: 和 SUZ12 基因錯接，是低惡性度內膜基質肉瘤最常見的變化，可以幫助診斷。
+    src: [jazf1]
+trials:
+  cond: '"uterine leiomyosarcoma" OR "endometrial stromal sarcoma" OR "uterine sarcoma"'
+related: [endometrial-cancer, soft-tissue-sarcoma, breast-cancer]
+glossary: [chemotherapy, hormone, control-group, mutation]
+sources:
+  - key: pdq
+    title: Uterine Sarcoma Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/uterine/hp/uterine-sarcoma-treatment-pdq
+    type: government
+    lang: en
+    published: '2024-12-17'
+    accessed: '2026-12-25'
+  - key: nci
+    title: What Is Uterine Sarcoma?
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/uterine/sarcoma
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nci-symptoms
+    title: Uterine Sarcoma Symptoms
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/uterine/sarcoma/symptoms
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: acs
+    title: Survival Rates for Uterine Sarcoma
+    publisher: 美國癌症協會（ACS）
+    url: https://www.cancer.org/cancer/types/uterine-sarcoma/detection-diagnosis-staging/survival-rates.html
+    type: association
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw-report
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    published: 2025-12
+    accessed: '2026-12-25'
+    note: 組織形態見子宮體一節（第 77 頁）
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: nhi-list
+    title: 藥品給付規定第 9 節抗癌瘤藥物：條文目錄（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/ch/9
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 目錄列出 9.1 到 9.141 的全部藥名；只用來確認有沒有這個藥。
+  - key: nhi-pazo
+    title: 藥品給付規定 9.41 Pazopanib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.41
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
+  - key: fda-morcellation
+    title: 'UPDATE: Perform Only Contained Morcellation When Laparoscopic Power Morcellation Is Appropriate: FDA Safety Communication'
+    publisher: 美國 FDA
+    url: https://www.fda.gov/medical-devices/safety-communications/update-perform-only-contained-morcellation-when-laparoscopic-power-morcellation-appropriate-fda
+    type: regulator
+    lang: en
+    published: '2020-12-29'
+    accessed: '2026-12-25'
+  - key: morcellation-study
+    title: 'Incidence of sarcoma in patients undergoing hysterectomy for benign indications: a population-based study'
+    publisher: American Journal of Obstetrics and Gynecology
+    url: https://pubmed.ncbi.nlm.nih.gov/30447212/
+    type: paper
+    lang: en
+    published: '2018-11-14'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要。美國一郡的資料，因肌瘤切子宮的人約每 256 人有 1 人意外發現肉瘤
+  - key: kamogawa
+    title: 'Differentiation of uterine fibroids and sarcomas by MRI and serum LDH levels: a multicenter study of the KAMOGAWA study'
+    publisher: Journal of Gynecologic Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/40223553/
+    type: paper
+    lang: en
+    published: '2025-04-04'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要。手術前診斷的敏感度為 77.7%
+  - key: myoma-review
+    title: Preoperative differential diagnosis - uterine sarcoma or myoma?
+    publisher: Przegląd Menopauzalny
+    url: https://pubmed.ncbi.nlm.nih.gov/41694185/
+    type: paper
+    lang: en
+    published: 2025-12
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: ess-review
+    title: 'Endometrial Stromal Sarcoma: An Update'
+    publisher: Cancers
+    url: https://pubmed.ncbi.nlm.nih.gov/40507372/
+    type: paper
+    lang: en
+    published: '2025-06-05'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: gog277
+    title: Adjuvant Gemcitabine Plus Docetaxel Followed by Doxorubicin Versus Observation for High-Grade Uterine Leiomyosarcoma
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/30289732/
+    type: paper
+    lang: en
+    published: '2018-10-05'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: lms04
+    title: Doxorubicin-Trabectedin with Trabectedin Maintenance in Leiomyosarcoma
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/39231341/
+    type: paper
+    lang: en
+    published: '2024-09-05'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: lms04-pfs
+    title: Doxorubicin alone versus doxorubicin with trabectedin as first-line therapy for metastatic or unresectable leiomyosarcoma (LMS-04)
+    publisher: The Lancet Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/35835135/
+    type: paper
+    lang: en
+    published: '2022-07-11'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: lms04-news
+    title: Survival Outcomes With Addition of Trabectedin in Leiomyosarcoma
+    publisher: The ASCO Post
+    url: https://ascopost.com/articles/2024/09-september/survival-outcomes-with-addition-of-trabectedin-to-docetaxel-in-leiomyosarcoma/
+    type: news
+    lang: en
+    published: 2024-09
+    accessed: '2026-12-25'
+  - key: olatmz-p2
+    title: Phase II Study of Olaparib and Temozolomide for Advanced Uterine Leiomyosarcoma (NCI Protocol 10250)
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/37467452/
+    type: paper
+    lang: en
+    published: '2023-07-19'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: olatmz-p3
+    title: Olaparib/Temozolomide Fails to Meet PFS End Point in Previously Treated Advanced Uterine Leiomyosarcoma
+    publisher: OncLive
+    url: https://www.onclive.com/view/olaparib-temozolomide-fails-to-meet-pfs-end-point-in-previously-treated-advanced-uterine-leiomyosarcoma
+    type: news
+    lang: en
+    published: '2025'
+    accessed: '2026-12-25'
+  - key: saludo
+    title: 'SaLudo: a randomized phase IIb/III study of lurbinectedin plus doxorubicin as first-line treatment in leiomyosarcoma'
+    publisher: Future Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/39932221/
+    type: paper
+    lang: en
+    published: '2025-02-11'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: nct06088290
+    title: SaLuDo（NCT06088290）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06088290
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: ess-genome
+    title: Integrated mutational landscape analysis of endometrial stromal sarcoma
+    publisher: Proceedings of the National Academy of Sciences
+    url: https://pubmed.ncbi.nlm.nih.gov/41591910/
+    type: paper
+    lang: en
+    published: '2026-01-27'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: genomics
+    title: Genomic Landscape of Uterine Sarcomas Defined Through Prospective Clinical Sequencing
+    publisher: Clinical Cancer Research
+    url: https://pubmed.ncbi.nlm.nih.gov/32299819/
+    type: paper
+    lang: en
+    published: '2020-04-16'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: jazf1
+    title: JAZF1/SUZ12 gene fusion in endometrial stromal sarcomas
+    publisher: Orphanet Journal of Rare Diseases
+    url: https://pubmed.ncbi.nlm.nih.gov/26879382/
+    type: paper
+    lang: en
+    published: '2016-02-16'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-2
+  checkedBy: cancer-checker-2
+  checkedOn: '2026-12-25'
+  notes: 逐條打開來源核對。刪掉來源不支持的說法，改寫手術前診斷與絞碎腫瘤兩段，寫明 trabectedin 在台灣的核准範圍，並縮短篇幅

@@ -11,9 +11,9 @@ const warn = (f: string, m: string) => { warnings++; console.log(`⚠ ${f}: ${m}
 
 if (process.argv.includes('--dist')) {
   const NOTICE = '不是醫療建議，用藥請詢問醫師或藥師';
-  const pages = globSync(['drugs/**/index.html', 'diseases/**/index.html'], { cwd: 'dist' });
+  const pages = globSync(['drugs/**/index.html', 'diseases/**/index.html', 'cancers/**/index.html', 'genes/**/index.html', '!genes/industry/index.html'], { cwd: 'dist' });
   for (const p of pages) if (!readFileSync(`dist/${p}`, 'utf8').includes(NOTICE)) err(p, 'medical notice is missing');
-  console.log(`\n${pages.length} drug and disease pages · ${errors} errors`);
+  console.log(`\n${pages.length} drug, cancer, disease and gene pages · ${errors} errors`);
   process.exit(errors || !pages.length ? 1 : 0);
 }
 

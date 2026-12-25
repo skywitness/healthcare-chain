@@ -1,0 +1,31 @@
+---
+/**
+ * <BodySpot spot="m-torso-lungs" label="肺" /> — where in the body an organ sits: one shared transparent body picture per
+ * theme, with the organ laid on top. Pictures: scripts/illustrations/anatomy (BodyParts3D and HuBMAP, both CC BY 4.0).
+ */
+import type { ImageMetadata } from 'astro';
+import index from '../../assets/anatomy/index.json';
+
+interface Props {
+  spot: string;
+  /** organ name for the text alternative */
+  label: string;
+  class?: string | undefined;
+}
+const { spot, label, class: className } = Astro.props;
+const files = import.meta.glob<{ default: ImageMetadata }>('../../assets/anatomy/{on,body}-*.webp', { eager: true });
+const url = (id: string, t: string) => files[`../../assets/anatomy/${id}-${t}.webp`]?.default.src;
+const at = (index as unknown as Record<string, { over?: string; x: number; y: number; w: number; h: number }>)[`on-${spot}`];
+if (!at?.over) throw new Error(`BodySpot: no picture for "${spot}"`);
+const base = index[at.over as 'body-m-full'] as { w: number; h: number };
+const pct = (v: number) => `${(v * 100).toFixed(2)}%`;
+---
+
+<div class:list={['bspot', className]} role="img" aria-label={`${label}在身體的位置`} style={`aspect-ratio:${base.w}/${base.h}`}>
+  {['light', 'dark'].map((t) => (
+    <div class={`only-${t}`}>
+      <img src={url(at.over!, t)} width={base.w} height={base.h} alt="" loading="lazy" decoding="async" />
+      <img src={url(`on-${spot}`, t)} alt="" loading="lazy" decoding="async" class="bspot__on" style={`left:${pct(at.x)};top:${pct(at.y)};width:${pct(at.w)}`} />
+    </div>
+  ))}
+</div>

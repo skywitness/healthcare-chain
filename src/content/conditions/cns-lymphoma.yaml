@@ -1,0 +1,216 @@
+kind: cancer
+nameZh: 原發性中樞神經系統淋巴瘤
+nameEn: Primary central nervous system lymphoma
+aliases: [PCNSL, 腦部淋巴瘤]
+group: brain-eye
+depth: short
+codes:
+  icd10: [C83.3]
+  orpha: [46135]
+spot: m-head-brain
+picture: brain-inside
+oneLiner: 只長在腦、脊髓或眼睛裡的淋巴癌，靠強效化療而非開刀
+summary: 這是一種只出現在腦、脊髓、腦脊髓液或眼睛裡的淋巴瘤，幾乎都是 B 細胞型。它長得快，但不靠開刀治療，手術只用來取樣化驗。治療以高劑量 methotrexate 化療為主，體力許可的人接著做自體幹細胞移植。台灣 2012 到 2020 年有 820 人確診，年齡中位數 65 歲。復發很常見，這時可用的口服藥 tirabrutinib 在台灣已核准，健保也有條件給付，美國 2026 年底才核准。
+mechanism:
+  text: 癌變的 B 淋巴球在腦或眼睛裡生長，身體其他地方找不到淋巴瘤。癌細胞的生長訊號常卡在開啟的狀態，最常見的原因是 MYD88 和 CD79B 基因突變。訊號會經過一個叫 BTK 的酵素，所以擋住它的藥有效。腦部有血腦障壁保護，很多藥進不去，治療要選能穿過它的藥。
+  src: [pdq-hp, label-velexbru]
+types:
+  - name: 瀰漫性大 B 細胞型
+    nameEn: Diffuse large B-cell lymphoma of the CNS
+    text: 占絕大多數，台灣的資料是 94%。下面的治療都以這一型為主。
+    src: [tw-pcnsl, pdq-hp]
+  - name: 免疫低下相關
+    nameEn: Immunodeficiency-associated
+    text: 發生在愛滋病毒感染或移植後的人，幾乎都和 EB 病毒有關。愛滋病毒控制好以後，治療方式和其他人相同。
+    src: [pdq-hp, pdq-patient]
+  - name: 眼內淋巴瘤
+    nameEn: Intraocular lymphoma
+    text: 從眼睛開始。只治療眼睛可以清掉癌細胞，但多數人之後腦部會復發。
+    src: [pdq-hp]
+causes:
+  - text: 免疫力低下是最明確的風險，包括愛滋病毒感染和器官移植。但很多病人沒有這些問題。台灣的病人男性略多，75 歲以上的發生率明顯較高。
+    src: [pdq-patient, tw-pcnsl]
+signs:
+  - text: 症狀看長在哪裡，可能有頭痛、噁心嘔吐、意識混亂、癲癇、手腳無力、複視或聽力變差。
+    src: [pdq-patient]
+detection:
+  - text: 磁振造影看到病灶後，在影像定位下取一小塊組織化驗，或在腦脊髓液中找到癌細胞，才能確診。還要檢查眼睛、驗愛滋病毒，並做全身 PET-CT，確認身體其他地方沒有淋巴瘤。
+    src: [pdq-patient, pdq-hp]
+numbers:
+  - label: 台灣 2012–2020 年新診斷
+    value: 820 人
+    asOf: '2020'
+    src: tw-pcnsl
+    basis: study
+    note: 9 年合計，年齡標準化發生率每 10 萬人 0.39 人，年齡中位數 65 歲
+  - label: 台灣病人的整體存活率（1 年、2 年、3 年）
+    value: 61.5%、48.3%、40.2%
+    asOf: '2020'
+    src: tw-pcnsl
+    basis: study
+    note: 2012–2020 年全國資料，絕對存活率。未滿 50 歲的存活中位數 5.71 年，80 歲以上 0.69 年
+care:
+  - when: 第一線
+    text: 先用含高劑量 methotrexate 的多種藥化療，加上抗體藥 rituximab。腫瘤縮小的人接著做鞏固治療，清除殘留的癌細胞：體力好的人做自體幹細胞移植，不適合的人用低劑量全腦放射線或其他化療。標準劑量的全腦放射線會造成走路不穩和記憶退化，現在盡量不用。
+    src: [pdq-hp]
+  - when: 年長或腎功能不好
+    text: 多數 75 歲以上的人受不了高劑量 methotrexate。無法做強效化療時，最常用的組合是 lenalidomide 加 rituximab。
+    src: [pdq-hp]
+  - when: 復發或難治
+    text: 預後不好，存活時間中位數約 6 到 12 個月；之前沒做過移植、又能再次緩解並接著做自體移植的人，可以到 43 至 50 個月。可用的藥有 BTK 抑制劑、lenalidomide、temozolomide，也有人再用一次 methotrexate 或放射線。
+    src: [pdq-hp, dfci]
+treatments:
+  - kind: chemo
+    title: 高劑量 methotrexate 組合
+    text: 這種藥能進到腦裡，但必須住院施打，腎功能太差的人不能用。一項隨機試驗把 227 人分三組，追蹤中位數 88 個月，四種藥的 MATRix 組整體存活率 56%，三種藥 37%，兩種藥 21%。台灣的資料中，治療期間 88% 的人有感染，54% 白血球低下。
+    drugs: [rituximab]
+    src: [pdq-hp, tw-pcnsl]
+  - kind: transplant
+    title: 自體幹細胞移植
+    text: 化療見效後，用能進到腦裡的 thiotepa 等強效化療清除殘餘癌細胞，再輸回自己的造血幹細胞。2026 年發表的三期試驗有 229 名 70 歲以下的人，追蹤中位數 45 個月，3 年病情沒有惡化的比例是 78%，用一般化療鞏固的是 51%，整體存活也較好；移植組有 5 人死於嚴重不良事件，對照組 2 人。
+    src: [ielsg43]
+  - kind: targeted
+    title: Tirabrutinib（BTK 抑制劑）
+    text: 口服藥，能進到腦裡，擋住 B 細胞的生長訊號，用於復發或難治的人。美國的二期試驗有 48 人，沒有對照組，67% 腫瘤明顯縮小，效果持續時間中位數 9.3 個月；常見副作用是皮疹、貧血和白血球低下，1 人死於肺部黴菌感染。台灣 2021 年核准。
+    src: [prospect, label-velexbru, tfda]
+taiwan:
+  - text: 健保給付 tirabrutinib 給復發或難治、曾用過至少兩個療程高劑量 methotrexate 的成人，限大 B 細胞型，排除愛滋病毒感染者。要單獨使用並事先審查，給付期間有上限。
+    src: [nhi-tira]
+  - text: CAR-T 藥 axicabtagene ciloleucel（Yescarta）在台灣的許可證寫明不適用於這種淋巴瘤。美國原本也有同樣的限制，2026 年 2 月才拿掉。
+    src: [tfda, dfci]
+research:
+  - title: Tirabrutinib 在美國核准，三期試驗進行中
+    stage: new
+    text: 美國 2026 年 12 月 3 日給它加速核准，用於已用過高劑量 methotrexate 療法的人，依據是沒有對照組的試驗中腫瘤縮小的比例。是否真的比現有做法好，要看 IGNITE 三期試驗：預計收 132 人，和 rituximab 加 temozolomide 比較，2027 年底才有主要結果。
+    src: [fda-tira, ct-ignite, igniteplan]
+  - title: CAR-T 細胞治療
+    stage: phase2
+    text: CAR-T 是把病人的 T 細胞改造後輸回，去攻擊癌細胞。過去擔心傷害神經，試驗多把這群人排除在外。美國一項 18 人的試驗用 axicabtagene ciloleucel，沒有對照組，13 名原發病人裡 69% 完全緩解；全部 18 人病情沒有惡化的時間中位數是 14.3 個月，28% 有嚴重的神經毒性。另一項試驗把 lisocabtagene maraleucel 提前給不能移植的新病人，預計收 65 人。
+    src: [dfci, ct-carolyn]
+  - title: 減輕第一線化療
+    stage: phase3
+    text: MATRix 效果好，但很傷身體。德國的 OptiMATe 試驗把 331 人隨機分成標準做法和減輕化療兩組，最後都接自體移植，比較哪一組病情控制得久。收案已結束，預計 2028 年有主要結果。
+    src: [ct-optimate]
+genes:
+  - symbol: MYD88
+    text: 常見突變，讓 B 細胞的生長訊號一直開著。
+    src: [pdq-hp]
+  - symbol: CD79B
+    text: B 細胞受體的一部分，也常突變。訊號會往下傳到 BTK，所以能用 BTK 抑制劑來擋。
+    src: [pdq-hp, label-velexbru]
+trials:
+  cond: AREA[Condition]"Primary CNS Lymphoma"
+companies: [gilead]
+related: [diffuse-large-b-cell-lymphoma, glioblastoma, burkitt-lymphoma]
+glossary: [chemotherapy, kinase-inhibitor, car-t, progression-free-survival, overall-survival, control-group, accelerated-approval, nhi-taiwan]
+sources:
+  - key: pdq-hp
+    title: Primary Central Nervous System Lymphoma Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/lymphoma/hp/primary-cns-lymphoma-treatment-pdq
+    type: government
+    published: '2025-05-13'
+    accessed: '2026-12-25'
+  - key: pdq-patient
+    title: Primary CNS Lymphoma Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/lymphoma/patient/primary-cns-lymphoma-treatment-pdq
+    type: government
+    published: '2023-05-25'
+    accessed: '2026-12-25'
+  - key: tw-pcnsl
+    title: "Nationwide Incidence, Treatment Pattern, and Prognosis of Primary CNS Lymphoma in Taiwan, 2012-2020: A Retrospective Cohort Study"
+    publisher: Cancer Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/41906256/
+    type: paper
+    published: 2026-04
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: ielsg43
+    title: "High-dose chemotherapy followed by autologous stem-cell transplantation versus non-myeloablative consolidation in primary CNS lymphoma (MATRix/IELSG43): a randomised phase 3 trial"
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/42486133/
+    type: paper
+    published: '2026-08-08'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: prospect
+    title: "Efficacy and safety of tirabrutinib monotherapy for relapsed/refractory primary CNS lymphoma: PROSPECT phase 2 trial"
+    publisher: Blood
+    url: https://pubmed.ncbi.nlm.nih.gov/42821736/
+    type: paper
+    published: '2026-12-24'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: fda-tira
+    title: FDA grants accelerated approval to tirabrutinib for primary central nervous system lymphoma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma
+    type: regulator
+    published: '2026-12-03'
+    accessed: '2026-12-25'
+  - key: label-velexbru
+    title: openFDA：Velexbru（tirabrutinib）美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22VELEXBRU%22&limit=1
+    type: regulator
+    published: '2026-12-04'
+    accessed: '2026-12-25'
+  - key: igniteplan
+    title: "IGNITE: a phase III study of tirabrutinib versus rituximab and temozolomide combination therapy in relapsed/refractory primary central nervous system lymphoma"
+    publisher: Future Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42317052/
+    type: paper
+    published: 2026-06
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: ct-ignite
+    title: "NCT07104032：IGNITE: Study of Tirabrutinib vs Rituximab and Temozolomide for Relapsed/Refractory Primary Central Nervous System Lymphoma (PCNSL)"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07104032
+    type: registry
+    accessed: '2026-12-25'
+  - key: dfci
+    title: FDA lifts CAR T-cell therapy exclusion for primary CNS lymphoma
+    publisher: Dana-Farber Cancer Institute
+    url: https://www.dana-farber.org/for-physicians/clinical-resources/hematologic-malignancies/advances-newsletter/2026-issue-22/fda-lifts-car-t-cell-therapy-exclusion-for-primary-cns-lymphoma
+    type: other
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: ct-carolyn
+    title: "NCT07015242：The CAROLYN Trial: Lisocabtagene Maraleucel as First-Line Therapy for Primary Central Nervous System Lymphoma (PCNSL) in Transplant-Ineligible Patients"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07015242
+    type: registry
+    accessed: '2026-12-25'
+  - key: ct-optimate
+    title: "NCT04931368：OptiMATe: De-escalated Induction Treatment in Primary CNS Lymphoma"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT04931368
+    type: registry
+    accessed: '2026-12-25'
+  - key: nhi-tira
+    title: 藥品給付規定 9.110 Tirabrutinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.110
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-9
+  checkedBy: cancer-checker-9
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源。更正 CAR-T 試驗的無惡化時間屬於全部 18 人、BTK 說明改引美國仿單、補追蹤時間與台灣副作用數字，並精簡句子。

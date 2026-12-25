@@ -1,0 +1,304 @@
+kind: cancer
+nameZh: 軟骨肉瘤
+nameEn: Chondrosarcoma
+aliases:
+- 軟骨惡性肉瘤
+group: bone-soft
+depth: short
+codes:
+  icd10:
+  - C40
+  - C41
+  orpha:
+  - 55880
+spot: m-full-bones
+oneLiner: 會製造軟骨的骨頭癌症，多見於中老年，主要靠手術
+summary: 軟骨肉瘤的癌細胞會製造軟骨，多半發生在 40 歲以後，常長在骨盆、大腿骨上段和肩膀。台灣 2023 年有 40 人確診，在從骨頭長出來的癌症裡，人數只比骨肉瘤少。大多數長得慢，主要靠手術切乾淨。難處在於它對化學治療和放射線都不敏感，切不掉或轉移以後，一直沒有公認的標準用藥。ozekibart 是第一個在隨機試驗延緩惡化的藥，2026 年已經送到美國 FDA 審查。
+mechanism:
+  text: 軟骨細胞失控生長，做出大量軟骨。約三分之二的腫瘤有 IDH1 或 IDH2 突變，這個突變會讓細胞的代謝和基因開關跟著改變。它天生就對化學治療和放射線有抗性，缺氧的環境和周圍的軟骨基質可能也有關係。
+  src:
+  - olutasidenib
+  - cs-molecular
+types:
+- name: 傳統型
+  nameEn: Conventional chondrosarcoma
+  text: 最常見，依惡性度分成 1 到 3 級，多數屬於長得慢的低級數。級數越高，長得越快，也越容易擴散。
+  src:
+  - acs-bone-treat
+  - chonquer
+  - cs-molecular
+- name: 非典型軟骨腫瘤
+  nameEn: Atypical cartilaginous tumor
+  text: 長在手腳長骨的低惡性度病灶。2026 年義大利專家共識認為，有些人可以先定期追蹤，要治療時以刮除為主。
+  src:
+  - act-consensus
+- name: 去分化型
+  nameEn: Dedifferentiated chondrosarcoma
+  text: 腫瘤有一部分變成高惡性度的肉瘤，預後差。日本登錄 2006 到 2022 年 132 名病人，五年內沒有死於這個病的比例，沒有轉移的是 37%，有轉移的約 10%。
+  src:
+  - ddcs-japan
+- name: 間質型
+  nameEn: Mesenchymal chondrosarcoma
+  text: 很少見，由 HEY1 和 NCOA2 基因錯接引起，常用類似伊文氏肉瘤的化學治療。
+  src:
+  - cs-molecular
+  - acs-bone-treat
+causes:
+- text: 多數找不到原因。有些從良性的軟骨腫瘤變來：多發性骨軟骨瘤多半是 EXT1 或 EXT2 基因的遺傳變化，長出的骨軟骨瘤約 5% 會變成軟骨肉瘤；歐利爾病和馬富奇症候群會長出許多內生軟骨瘤，一生中變成軟骨肉瘤的機會約一半。
+  src:
+  - acs-bone-causes
+signs:
+- text: 最常見的是患部疼痛，起初時有時無，晚上或活動時較明顯，之後變成持續痛。也可能摸到腫塊，或骨頭在痛了幾個月後突然斷掉。
+  src:
+  - acs-bone-signs
+detection:
+- text: 先照 X 光，再用磁振造影或電腦斷層看範圍，切片確診並判定惡性度。長在手腳長骨、看起來惡性度低的，義大利專家共識認為影像有侵犯性或無法判斷時才需要切片。
+  src:
+  - nci-bone
+  - act-consensus
+numbers:
+- label: 台灣一年新確診人數
+  value: 40 人（男 26、女 14）
+  asOf: '2023'
+  src: hpa-report
+  note: 軟骨肉瘤約占所有骨頭與關節癌症的四分之一
+  basis: official
+- label: 美國的五年相對存活率
+  value: 局限 91%、侵犯附近 71%、遠端轉移 28%
+  asOf: '2021'
+  src: acs-bone-survival
+  note: 美國 SEER 2015 到 2021 年確診的病人，全部合計 78%
+  basis: official
+care:
+- when: 手腳長骨、低惡性度
+  text: 可以把腫瘤刮乾淨，再用酚或低溫處理殘留的細胞，用骨水泥或骨頭填補。有些人可以先追蹤。
+  src:
+  - acs-bone-treat
+  - act-consensus
+- when: 骨盆、脊椎或較高惡性度
+  text: 要連同周圍組織整塊切除，手腳能保就保。顱底等切不乾淨的位置，手術前後加放射線治療。
+  src:
+  - acs-bone-treat
+- when: 切不掉或已轉移
+  text: 傳統型沒有標準用藥，美國也還沒有核准過任何一種；常用抑制血管的口服標靶藥，或參加試驗。去分化型和間質型比較會用化學治療。
+  src:
+  - ozekibart-bla
+  - cs-emerging
+  - acs-bone-treat
+treatments:
+- kind: surgery
+  title: 手術
+  text: 主要的治療方法。長在手腳的，有機會保住肢體，有時截肢才切得乾淨。長在顱底的很難完全切除，也可能造成嚴重後遺症。已經轉移但腫瘤還小的，也可以手術切除。
+  src:
+  - acs-bone-treat
+  - cs-molecular
+- kind: radiation
+  title: 質子等高劑量放射線
+  text: 軟骨肉瘤要很高的劑量才殺得死，所以多用質子或強度調控放射線治療，把能量集中在腫瘤。主要用在顱底，或不能手術的人。
+  src:
+  - acs-bone-treat
+taiwan:
+- text: ifosfamide 的台灣許可證寫了軟骨肉瘤，但傳統型對化學治療多半沒有反應。ivosidenib 在台灣核准用於帶 IDH1 突變的急性骨髓性白血病和膽管癌等，沒有軟骨肉瘤；它的 CHONQUER 三期試驗正在臺大醫院和臺北榮總收人。健保給付 pazopanib 時排除軟骨肉瘤。
+  src:
+  - tfda
+  - acs-bone-treat
+  - chonquer
+  - nhi-pazo
+research:
+- title: ozekibart：美國 FDA 審查中
+  stage: review
+  text: 這種抗體會啟動癌細胞的自毀開關 DR5。ChonDRAgon 隨機試驗有 206 名切不掉或轉移的第 2、3 級傳統型病人，病情沒有惡化的時間中位數是 5.5 個月，安慰劑組 2.7 個月。常見疲倦、便秘和噁心，肝臟副作用是 11.8% 對 4.5%，多半輕微。報導沒有提到存活時間有沒有變長。FDA 預計 2027 年 4 月 14 日前決定，台灣未核准。
+  src:
+  - ozekibart-bla
+  - tfda
+- title: 擋住 IDH1 突變的 ivosidenib
+  stage: phase3
+  text: 一期試驗裡，13 名傳統型病人有 3 人腫瘤明顯縮小，6 人用藥超過一年，沒有嚴重副作用被認為和藥有關。CHONQUER 三期試驗預計收 156 人，和安慰劑比較，主要結果預計 2028 年出來。同類藥 olutasidenib 的早期試驗則只讓一半的人病情穩定，沒有人腫瘤明顯縮小。
+  src:
+  - ivosidenib-p1
+  - chonquer
+  - olutasidenib
+- title: 去分化型用免疫藥加標靶藥
+  stage: phase2
+  text: 中國的 FLAIL-C 試驗有 70 名去分化型或高惡性度傳統型的病人。用 PD-1 抗體加抑制血管的 anlotinib，六個月時沒有惡化的比例是 60%，只用 anlotinib 是 31%，去分化型的好處最明顯。試驗沒有隨機分組，論文摘要也沒有交代副作用，還要更大的試驗確認。
+  src:
+  - flail-c
+genes:
+- symbol: IDH1
+  text: 最常見的突變之一，ivosidenib 就是針對它。IDH1 和 IDH2 合計約占 65%。
+  src:
+  - olutasidenib
+  - ivosidenib-p1
+- symbol: EXT1
+  text: 天生帶有變化會得多發性骨軟骨瘤，其中少數會變成軟骨肉瘤。
+  src:
+  - acs-bone-causes
+- symbol: TP53
+  text: 和腫瘤惡化有關的變化之一。
+  src:
+  - cs-molecular
+trials:
+  cond: chondrosarcoma
+related:
+- osteosarcoma
+- ewing-sarcoma
+- soft-tissue-sarcoma
+glossary:
+- mutation
+- targeted-therapy
+- placebo
+- control-group
+- progression-free-survival
+sources:
+- key: olutasidenib
+  title: 'Olutasidenib in recurrent/relapsed locally advanced or metastatic IDH1-mutated chondrosarcoma: phase 1b/2 trial'
+  publisher: Nature Communications
+  url: https://pubmed.ncbi.nlm.nih.gov/41611702/
+  type: paper
+  lang: en
+  published: '2026-01-29'
+  accessed: '2026-12-25'
+  note: 以 NCBI E-utilities 讀取摘要
+- key: cs-molecular
+  title: 'Molecular landscape of chondrosarcoma: From tumor biology to therapeutic vulnerabilities'
+  publisher: Biochimica et Biophysica Acta - Reviews on Cancer
+  url: https://pubmed.ncbi.nlm.nih.gov/42863530/
+  type: paper
+  lang: en
+  published: '2026-10-12'
+  accessed: '2026-12-25'
+  note: 以 NCBI E-utilities 讀取摘要
+- key: acs-bone-treat
+  title: Treating Bone Cancer
+  publisher: 美國癌症協會（ACS）
+  url: https://www.cancer.org/cancer/types/bone-cancer/treating.html
+  type: association
+  lang: en
+  published: '2026-01-05'
+  accessed: '2026-12-25'
+- key: chonquer
+  title: CHONQUER（NCT06127407）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT06127407
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: act-consensus
+  title: 'Management of atypical cartilaginous tumors (ACT): an Italian Sarcoma Group (ISG) consensus document'
+  publisher: Critical Reviews in Oncology/Hematology
+  url: https://pubmed.ncbi.nlm.nih.gov/42103040/
+  type: paper
+  lang: en
+  published: '2026-05-06'
+  accessed: '2026-12-25'
+  note: 以 NCBI E-utilities 讀取摘要
+- key: ddcs-japan
+  title: 'Predicting survival outcomes in dedifferentiated chondrosarcoma: a prognostic factor analysis from a National Registry'
+  publisher: SICOT-J
+  url: https://pubmed.ncbi.nlm.nih.gov/40079610/
+  type: paper
+  lang: en
+  published: '2025-03-13'
+  accessed: '2026-12-25'
+  note: 以 NCBI E-utilities 讀取摘要
+- key: acs-bone-causes
+  title: Bone Cancer Causes, Risk Factors, and Prevention
+  publisher: 美國癌症協會（ACS）
+  url: https://www.cancer.org/cancer/types/bone-cancer/causes-risks-prevention.html
+  type: association
+  lang: en
+  published: '2026-01-05'
+  accessed: '2026-12-25'
+- key: acs-bone-signs
+  title: Signs and Symptoms of Bone Cancer
+  publisher: 美國癌症協會（ACS）
+  url: https://www.cancer.org/cancer/types/bone-cancer/detection-diagnosis-staging/signs-symptoms.html
+  type: association
+  lang: en
+  published: '2026-01-05'
+  accessed: '2026-12-25'
+- key: nci-bone
+  title: Primary Bone Cancer
+  publisher: 美國國家癌症研究所（NCI）
+  url: https://www.cancer.gov/types/bone/bone-fact-sheet
+  type: government
+  lang: en
+  published: '2018-11-20'
+  accessed: '2026-12-25'
+- key: hpa-report
+  title: 112 年癌症登記報告
+  publisher: 衛生福利部國民健康署
+  url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+  type: government
+  lang: zh-TW
+  published: '2025-12'
+  accessed: '2026-12-25'
+  note: 組織形態人數見骨、關節及關節軟骨（第 62 到 63 頁），以及結締組織、軟組織及其他皮下組織（第 64 到 65 頁）
+- key: acs-bone-survival
+  title: Survival Rates for Bone Cancer
+  publisher: 美國癌症協會（ACS）
+  url: https://www.cancer.org/cancer/types/bone-cancer/detection-diagnosis-staging/survival-statistics.html
+  type: association
+  lang: en
+  published: '2026-01-05'
+  accessed: '2026-12-25'
+- key: ozekibart-bla
+  title: FDA Accepts BLA for Ozekibart in Conventional Chondrosarcoma
+  publisher: OncLive
+  url: https://www.onclive.com/view/fda-accepts-bla-for-ozekibart-in-conventional-chondrosarcoma
+  type: news
+  lang: en
+  published: '2026-06-15'
+  accessed: '2026-12-25'
+- key: cs-emerging
+  title: Emerging therapeutic strategies and clinical development of investigational agents for conventional chondrosarcoma
+  publisher: Expert Opinion on Investigational Drugs
+  url: https://pubmed.ncbi.nlm.nih.gov/42757818/
+  type: paper
+  lang: en
+  published: '2026-09-20'
+  accessed: '2026-12-25'
+  note: 以 NCBI E-utilities 讀取摘要
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: '2026-12'
+  accessed: '2026-12-25'
+- key: nhi-pazo
+  title: 藥品給付規定 9.41 Pazopanib（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/9.41
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
+- key: ivosidenib-p1
+  title: 'Phase I Study of the Mutant IDH1 Inhibitor Ivosidenib: Long-term Safety and Clinical Activity in Patients with Conventional Chondrosarcoma'
+  publisher: Clinical Cancer Research
+  url: https://pubmed.ncbi.nlm.nih.gov/40100120/
+  type: paper
+  lang: en
+  published: '2025-06-03'
+  accessed: '2026-12-25'
+  note: 以 NCBI E-utilities 讀取摘要
+- key: flail-c
+  title: 'Anti-PD-1 antibody plus anlotinib vs. anlotinib alone in patients with refractory chondrosarcoma: A multicenter, non-randomized phase 2 FLAIL-C trial'
+  publisher: Med
+  url: https://pubmed.ncbi.nlm.nih.gov/40882625/
+  type: paper
+  lang: en
+  published: '2025-08-28'
+  accessed: '2026-12-25'
+  note: 以 NCBI E-utilities 讀取摘要
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-14
+  checkedBy: cancer-checker-14
+  checkedOn: '2026-12-25'
+  notes: 逐條打開來源核對。補上 ozekibart 試驗的病人條件、台灣 ifosfamide 許可證包含軟骨肉瘤，把「沒有核准的藥」限定為美國，並改順幾句。

@@ -1,0 +1,259 @@
+kind: cancer
+nameZh: 伊文氏肉瘤
+nameEn: Ewing sarcoma
+aliases:
+- 尤文氏肉瘤
+- 依文氏肉瘤
+group: bone-soft
+depth: short
+codes:
+  icd10:
+  - C40
+  - C41
+  - C49
+  orpha:
+  - 319
+spot: m-full-bones
+oneLiner: 兩個基因錯接引起的肉瘤，長在青少年的骨頭或軟組織
+summary: 伊文氏肉瘤多半發生在青少年和年輕人，可以長在骨頭，也可以長在軟組織，常見位置是骨盆、肋骨和大腿骨。它在台灣很少見，2023 年只有 14 人確診。它對化學治療和放射線都有反應，標準做法是先化學治療，再用手術或放射線處理原來的腫瘤。美國的統計裡，沒有轉移的人約八成能活過五年，已經轉移的約四成。復發後沒有公認的標準藥，這是目前研究的重點。
+mechanism:
+  text: 幾乎都從一個意外開始：EWSR1 基因斷裂後，接到 ETS 家族的基因上，85% 到 90% 接到的是 FLI1。錯接的基因做出一個不該存在的蛋白質，打亂許多基因的開關。癌細胞要靠這個蛋白質才能存活，所以研究者一直想直接擋住它。
+  src:
+  - pdq-ew
+  - sarc037
+types:
+- name: 長在骨頭
+  nameEn: Skeletal Ewing sarcoma
+  text: 約占八成，最常見的位置是骨盆（18%），其次是大腿骨和肋骨。長在骨盆或軀幹中央的，預後比長在手腳的差。
+  src:
+  - pdq-ew
+- name: 長在軟組織
+  nameEn: Extraskeletal Ewing sarcoma
+  text: 病人年紀稍大，腫瘤多在軀幹。治療相同，預後比長在骨頭的好一些。
+  src:
+  - pdq-ew
+- name: CIC、BCOR 等類似的肉瘤
+  nameEn: CIC-rearranged and BCOR-altered sarcomas
+  text: 顯微鏡下很像，但錯接的基因不同。2020 年起，世界衛生組織把它們獨立分類，要靠基因檢測分辨。
+  src:
+  - pdq-ew
+causes:
+- text: 基因錯接是出生後在單一細胞裡偶然發生的，不是從父母遺傳來的，也找不到可以避免的原因。在美國，白人的發生率是黑人的九倍，亞洲裔介於中間，可能和天生的基因差異有關。
+  src:
+  - acs-ew-causes
+  - pdq-ew
+signs:
+- text: 患部疼痛、腫脹或摸到溫熱的腫塊，也可能發燒或無緣無故骨折。從症狀出現到確診常拖得久，中位數是 2 到 5 個月。
+  src:
+  - pdq-ew-patient
+  - pdq-ew
+detection:
+- text: 先用磁振造影看腫瘤，再切片並檢驗 EWSR1 有沒有錯接。約四分之一的人確診時已經轉移，最常到肺、骨頭和骨髓，所以還要做胸部電腦斷層和正子掃描。
+  src:
+  - pdq-ew
+numbers:
+- label: 台灣一年新確診人數
+  value: 14 人（骨頭 4、軟組織 10）
+  asOf: '2023'
+  src: hpa-report
+  note: 國健署把骨頭裡的伊文氏肉瘤算在骨與關節的癌症裡，只占一小部分
+  basis: official
+- label: 美國的五年相對存活率
+  value: 局限 81%、侵犯附近 77%、遠端轉移 41%
+  asOf: '2021'
+  src: acs-ew
+  note: 美國 SEER 2015 到 2021 年確診的病人，全部合計 65%
+  basis: official
+care:
+- when: 沒有轉移
+  text: 先做多種藥物的化學治療，再用手術或放射線處理原來的腫瘤，之後繼續化學治療。目前多採用美國的組合 VDC/IE：歐洲的 EE2012 試驗把 640 人隨機分組，用它的人復發和死亡都比用歐洲舊組合的少，療程也比較短。
+  src:
+  - pdq-ew
+- when: 確診時已經轉移
+  text: 用同一套化學治療，原來的腫瘤和轉移處能處理就處理，肺轉移的人可能加做肺部放射線。加入更多藥或提高劑量，大多沒有更好。
+  src:
+  - pdq-ew
+- when: 復發
+  text: 沒有標準的第二線藥。rEECur 試驗逐步比較四種化學治療，高劑量 ifosfamide 的存活結果最好，但腎臟和神經的副作用明顯；也會用 topotecan 加 cyclophosphamide，或 irinotecan 加 temozolomide。兩年內就復發的人預後很差，五年存活率約 7%，兩年後才復發的是 30%。
+  src:
+  - pdq-ew
+treatments:
+- kind: chemo
+  title: 化學治療
+  text: VDC/IE 是 vincristine、doxorubicin、cyclophosphamide，和 ifosfamide、etoposide 輪流給。美國的隨機試驗有 568 名沒有轉移的病人，縮短兩次化學治療的間隔，十年存活率從 69% 提高到 76%，副作用沒有增加。
+  src:
+  - pdq-ew
+- kind: surgery
+  title: 手術或放射線治療
+  text: 能完整切除、又不會嚴重影響功能的，通常選手術；切不乾淨或位置困難的用放射線，有時兩種都用。放射線可能影響孩子的骨頭生長，也有日後長出新癌症的風險。
+  src:
+  - pdq-ew
+  - acs-ew-rt
+taiwan:
+- text: 台灣沒有專門核准用於伊文氏肉瘤的標靶藥或免疫藥。健保給付 pazopanib 治療軟組織肉瘤時，也明文排除伊文氏肉瘤。
+  src:
+  - tfda
+  - nhi-pazo
+research:
+- title: ozekibart 加化學治療
+  stage: phase2
+  text: ozekibart 會啟動癌細胞表面的自毀開關 DR5。一／二期試驗把它和 irinotecan、temozolomide 一起用在復發的病人，可評估的 51 人裡，62.7% 腫瘤明顯縮小，病情沒有惡化的時間中位數是 6.0 個月。較早公布的資料裡，36% 有嚴重腹瀉。這是公司 2026 年 11 月公布的結果，沒有對照組，台灣未核准。
+  src:
+  - ozekibart-ew
+  - ozekibart-ew-safety
+  - tfda
+- title: 直接壓制錯接的蛋白質
+  stage: phase2
+  text: trabectedin 短時間給藥，能壓低 EWS::FLI1 這個錯接蛋白質的作用，低劑量 irinotecan 會加強效果。2026 年發表的 SARC037 試驗收了 37 名復發病人，二期階段有 33% 的人腫瘤明顯縮小，48% 在六個月時沒有惡化；嚴重副作用以血球低下和肝指數上升為主。沒有對照組，台灣也沒有核准用於這種病。
+  src:
+  - sarc037
+  - tfda
+- title: 驗血找出容易復發的人
+  stage: phase3
+  text: 歐洲的研究分析 347 名病人的血液和腫瘤，發現確診時血液裡就驗到 TP53、STAG2 或 CDKN2A 變化的人，復發和死亡的風險都比較高，將來也許能用來決定誰需要更強的治療。另一個方向沒有成功：EE2012 試驗給 272 人加或不加骨質藥物 zoledronic acid，三年沒有復發或惡化的比例是 59% 對 57%。
+  src:
+  - ew-ctdna
+  - ee2012-zol
+genes:
+- symbol: EWSR1
+  text: 斷裂後和別的基因錯接，是伊文氏肉瘤的起點，也是確診時要驗的基因。
+  src:
+  - pdq-ew
+- symbol: FLI1
+  text: 最常和 EWSR1 錯接的對象，占 85% 到 90%。
+  src:
+  - pdq-ew
+- symbol: STAG2
+  text: 確診時血液裡驗到它、TP53 或 CDKN2A 的變化，復發風險較高。
+  src:
+  - ew-ctdna
+trials:
+  cond: '"Ewing Sarcoma"'
+related:
+- osteosarcoma
+- rhabdomyosarcoma
+- soft-tissue-sarcoma
+- chondrosarcoma
+- neuroblastoma
+glossary:
+- chemotherapy
+- gene
+- control-group
+- progression-free-survival
+sources:
+- key: pdq-ew
+  title: Ewing Sarcoma and Undifferentiated Small Round Cell Sarcomas of Bone and Soft Tissue Treatment (PDQ®)–Health Professional Version
+  publisher: 美國國家癌症研究所（NCI）
+  url: https://www.cancer.gov/types/bone/hp/ewing-treatment-pdq
+  type: government
+  lang: en
+  published: '2024-11-27'
+  accessed: '2026-12-25'
+- key: sarc037
+  title: 'Trabectedin and low-dose irinotecan to target EWS::FLI1 in Ewing sarcoma: a phase 1/2 trial'
+  publisher: Nature Medicine
+  url: https://pubmed.ncbi.nlm.nih.gov/41991689/
+  type: paper
+  lang: en
+  published: '2026-04-16'
+  accessed: '2026-12-25'
+  note: 以 NCBI E-utilities 讀取摘要
+- key: pdq-ew-patient
+  title: Ewing Sarcoma Treatment (PDQ®)–Patient Version
+  publisher: 美國國家癌症研究所（NCI）
+  url: https://www.cancer.gov/types/bone/patient/ewing-treatment-pdq
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: hpa-report
+  title: 112 年癌症登記報告
+  publisher: 衛生福利部國民健康署
+  url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+  type: government
+  lang: zh-TW
+  published: '2025-12'
+  accessed: '2026-12-25'
+  note: 組織形態人數見骨、關節及關節軟骨（第 62 到 63 頁），以及結締組織、軟組織及其他皮下組織（第 64 到 65 頁）
+- key: acs-ew
+  title: Prognostic Factors and Survival Rates for Ewing Sarcoma
+  publisher: 美國癌症協會（ACS）
+  url: https://www.cancer.org/cancer/types/ewing-tumor/detection-diagnosis-staging/survival-rates.html
+  type: association
+  lang: en
+  published: '2026-01-12'
+  accessed: '2026-12-25'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: '2026-12'
+  accessed: '2026-12-25'
+- key: nhi-pazo
+  title: 藥品給付規定 9.41 Pazopanib（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/9.41
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
+- key: ozekibart-ew
+  title: Inhibrx Announces Updated Clinical Data for Ozekibart (INBRX-109) in Ewing Sarcoma
+  publisher: Inhibrx Biosciences（經 BioSpace 刊登）
+  url: https://www.biospace.com/press-releases/inhibrx-announces-updated-clinical-data-for-ozekibart-inbrx-109-in-ewing-sarcoma
+  type: press-release
+  lang: en
+  published: '2026-11-17'
+  accessed: '2026-12-25'
+- key: ozekibart-ew-safety
+  title: Ozekibart Plus Chemo Shows Promising Activity in R/R Ewing Sarcoma
+  publisher: Targeted Oncology
+  url: https://www.targetedonc.com/view/ozekibart-plus-chemo-shows-promising-activity-in-r-r-ewing-sarcoma
+  type: news
+  lang: en
+  published: '2026-03-17'
+  accessed: '2026-12-25'
+- key: ee2012-zol
+  title: 'Addition of zoledronic acid to consolidation chemotherapy in Ewing sarcoma-EURO EWING 2012 (EE2012): an international, open-label, randomised controlled phase III trial'
+  publisher: British Journal of Cancer
+  url: https://pubmed.ncbi.nlm.nih.gov/41832299/
+  type: paper
+  lang: en
+  published: '2026-03-15'
+  accessed: '2026-12-25'
+  note: 以 NCBI E-utilities 讀取摘要
+- key: ew-ctdna
+  title: Circulating Tumor DNA Profiling Across Phase II/III Ewing Sarcoma Trials Identifies High-Risk Patients With TP53, STAG2, and CDKN2A Alterations
+  publisher: Journal of Clinical Oncology
+  url: https://pubmed.ncbi.nlm.nih.gov/42981545/
+  type: paper
+  lang: en
+  published: '2026-11-04'
+  accessed: '2026-12-25'
+  note: 以 NCBI E-utilities 讀取摘要
+- key: acs-ew-causes
+  title: Causes, Risk Factors, and Prevention of Ewing Sarcoma
+  publisher: 美國癌症協會（ACS）
+  url: https://www.cancer.org/cancer/types/ewing-tumor/causes-risks-prevention.html
+  type: association
+  lang: en
+  published: '2026-01-12'
+  accessed: '2026-12-25'
+- key: acs-ew-rt
+  title: Radiation Therapy for Ewing Sarcoma
+  publisher: 美國癌症協會（ACS）
+  url: https://www.cancer.org/cancer/types/ewing-tumor/treating/radiation-therapy.html
+  type: association
+  lang: en
+  published: '2026-01-12'
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-14
+  checkedBy: cancer-checker-14
+  checkedOn: '2026-12-25'
+  notes: 逐條打開來源核對。存活率寫明是美國，補上 rEECur 試驗對復發用藥的比較結果，修正遺傳和族群的說法，替放射線的長期副作用補來源。

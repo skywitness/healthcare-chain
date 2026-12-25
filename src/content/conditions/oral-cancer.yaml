@@ -1,0 +1,598 @@
+kind: cancer
+nameZh: 口腔癌
+nameEn: Oral cavity cancer
+aliases:
+  - 口腔鱗狀細胞癌
+  - 舌癌
+  - 頰黏膜癌
+  - 牙齦癌
+  - 口底癌
+  - 唇癌
+group: head-neck
+depth: full
+codes:
+  icd10:
+    - C00
+    - C02-C06
+  orpha: []
+spot: m-head-mouth
+picture: mouth-throat
+oneLiner: 長在嘴唇、舌頭、牙齦或臉頰內側的癌症，台灣多和檳榔、菸、酒有關
+summary: 口腔癌從口腔內側的黏膜長出來，大多是鱗狀細胞癌。台灣病人約九成是男性，主要和嚼檳榔、吸菸、喝酒有關，政府替高風險的人出錢做口腔檢查。早期以手術或放射治療為主；比較晚期的多半先手術，再做放射治療，風險高的人加上化療。局部晚期、可以開刀，而且腫瘤帶有 PD-L1（一種叫免疫細胞停手的訊號）的病人，手術前後可以加上免疫藥 pembrolizumab。美國在 2025 年核准這個用法，台灣也已核准，但健保條文還沒有這一項。復發或轉移時以免疫藥為主。
+mechanism:
+  text: 口腔表面是一層扁平的鱗狀細胞。檳榔、菸、酒長期刺激同一片黏膜，細胞的基因一次次受損，有時先變成白斑或紅斑，再變成會往深處鑽的癌。和吸菸有關的頭頸癌，幾乎都失去 TP53，也常失去 CDKN2A，這兩個基因平常負責讓細胞停止分裂。
+  src:
+    - mohw-2026
+    - pdq-oral
+    - tcga
+types:
+  - name: 鱗狀細胞癌
+    nameEn: Squamous cell carcinoma
+    text: 最常見，從黏膜表面的扁平細胞長出來。本頁的治療說明主要是這一型。
+    src:
+      - nci-oral
+  - name: 小唾液腺癌
+    nameEn: Minor salivary gland carcinoma
+    text: 口腔黏膜下有許多小唾液腺，也會長癌。硬顎的癌多半屬於這一類，用藥方式和鱗狀細胞癌不同，見「唾液腺癌」。
+    src:
+      - pdq-oral
+  - name: 癌前病變：白斑與紅斑
+    nameEn: Leukoplakia and erythroplakia
+    text: 白斑是擦不掉的白色斑塊，可能只是角質變厚、黴菌感染或扁平苔癬，也可能已經是早期癌症，要靠切片分辨。
+    src:
+      - pdq-oral
+causes:
+  - text: 嚼檳榔。國際癌症研究機構認定，不論有沒有加菸草，檳榔嚼塊都會引起口腔癌。衛福部也提醒，檳榔子本身就是第一級致癌物，不加紅灰、白灰或荖花一樣有風險。
+    src:
+      - iarc
+      - mohw-2026
+  - text: 吸菸、使用無煙菸草（例如嚼菸）和喝酒，也都有充分證據會引起口腔癌。同時吸菸、喝酒又嚼檳榔的人，得口腔癌的機會可高達一般人的 123 倍。人類乳突病毒（HPV）第 16 型也在國際癌症研究機構的名單上，不過它和口咽癌的關係更密切。
+    src:
+      - iarc
+      - mohw-2026
+      - pdq-prev
+  - text: 曾經得過頭頸癌。得過一次的人，之後在口腔、咽喉再長出另一個新的癌，機會比別人高，所以治療後仍要戒菸、戒檳並長期追蹤。
+    src:
+      - pdq-prev
+      - pdq-oral
+  - text: 長期日曬，主要影響嘴唇。
+    src:
+      - nci-oral
+signs:
+  - text: 國健署用「破、斑、硬、突、腫」幫助記憶：黏膜破皮超過兩週沒有癒合、出現不明的紅斑或白斑、黏膜變硬變緊甚至嘴巴張不開、表面有不規則突起，以及臉或頸部腫塊、兩側不對稱。
+    src:
+      - hpa-signs
+  - text: 也可能出現麻木、出血、牙齒鬆動、假牙突然不合，或咀嚼、吞嚥、轉動舌頭困難。這些情況也常有別的原因。有些人完全沒有感覺，是在一般牙科檢查時發現的。
+    src:
+      - nci-oral
+detection:
+  - text: 公費篩檢：30 歲以上有嚼檳榔（含已戒）或吸菸的人，以及 18 歲以上未滿 30 歲、有嚼檳榔（含已戒）的原住民，每 2 年一次免費口腔黏膜檢查。
+    src:
+      - mohw-2026
+      - hpa-screen
+  - text: 篩檢的效果，研究看法不一。2017 年分析 233 萬名高風險者，校正後，受檢的人口腔癌死亡風險是沒受檢者的 0.74 倍。2026 年另一篇看全國男性，早期個案變多，但晚期個案和死亡率沒有下降，作者認為減少檳榔和菸更重要。兩篇都不是隨機試驗。
+    src:
+      - screen-2017
+      - screen-2026
+  - text: 確診靠切片。醫師再用磁振造影或電腦斷層看腫瘤範圍和頸部淋巴結。分期除了看大小，也看往下鑽多深，因為越深，癌細胞跑到淋巴結的機會越高。
+    src:
+      - pdq-oral
+  - text: 考慮用免疫藥時，會加驗腫瘤的 PD-L1 表現量，通常寫成「綜合陽性分數（CPS）」。在台灣，手術前後使用或單獨使用 pembrolizumab，核准條件都是分數 1 以上；和化療併用則沒有這個限制。
+    src:
+      - tfda
+numbers:
+  - label: 台灣一年新診斷人數
+    value: 8,522 人
+    asOf: '2023'
+    src: tw-registry
+    note: 包含口咽癌與下咽癌。男性 7,641 人，女性 881 人。
+    basis: official
+  - label: 台灣年齡標準化發生率
+    value: 每 10 萬人 21.2 人
+    asOf: '2023'
+    src: tw-registry
+    note: 包含口咽癌與下咽癌。最高是 2014 年的 23.2 人，之後緩慢下降。
+    basis: official
+  - label: 台灣診斷年齡中位數
+    value: 60 歲
+    asOf: '2023'
+    src: tw-registry
+    note: 包含口咽癌與下咽癌。
+    basis: official
+  - label: 台灣五年相對存活率，依期別
+    value: 第 1 期 84.7%，第 4 期 38.2%
+    asOf: '2021'
+    src: tw-stage
+    note: 2016–2020 年資料，追蹤到 2021 年。第 2 期 75.1%，第 3 期 61.8%。
+    basis: official
+care:
+  - when: 早期（第 1、2 期）
+    text: 手術或放射治療擇一，要看腫瘤位置，以及治療後說話、吞嚥和外觀的影響。就算摸不到淋巴結，也可能已有看不見的轉移。印度一項 500 人的隨機試驗，手術時一起清除頸部淋巴結，3 年存活率 80.0%；等復發才清的 67.5%。
+    src:
+      - pdq-oral
+      - end
+  - when: 局部晚期、可以開刀
+    text: 多半先手術，再做放射治療。如果切除邊緣還有癌細胞，或癌細胞已突破淋巴結外膜，放射治療期間會加上含鉑化療。腫瘤有 PD-L1（CPS 1 以上）的病人，手術前後可以加上 pembrolizumab。
+    src:
+      - pdq-oral
+      - pdq-oro
+      - fda-pembro
+      - tfda
+  - when: 局部晚期、不能開刀
+    text: 以放射治療同時加化療為主。整合 63 項隨機試驗的分析顯示，同時加化療的病人，存活率比只做放射治療多 8 個百分點。
+    src:
+      - pdq-oral
+  - when: 復發或轉移
+    text: 先看能不能再開刀或再照射。不行時用全身藥物：腫瘤有 PD-L1 的可以單用 pembrolizumab；不論有沒有 PD-L1，都可以把它和含鉑化療一起用。這些藥無效後，還有 cetuximab 和其他化療。美國在 2026 年 11 月加速核准 amivantamab，台灣還沒核准這個用途。
+    src:
+      - pdq-oral
+      - fda-ami
+      - tfda
+treatments:
+  - kind: surgery
+    title: 手術與重建
+    text: 把腫瘤連同周圍一圈正常組織切除，需要時一起清除頸部淋巴結。缺損較大時，用皮瓣或假體重建。舌頭切除範圍小的人多半還能清楚說話，切得多時可能嗆到、吞嚥和說話困難。
+    drugs: []
+    src:
+      - pdq-oral
+  - kind: radiation
+    title: 放射治療
+    text: 可以從體外照射，也可以把放射源直接放進腫瘤。可單獨用在早期，也常用在手術後。照射前要先檢查牙齒，減少日後的併發症。治療期間仍吸菸的人，效果較差。
+    drugs: []
+    src:
+      - pdq-oral
+  - kind: chemo
+    title: 含鉑化療
+    text: cisplatin 等藥物讓癌細胞對放射線更敏感，多和放射治療同時使用，也用在復發或轉移的病人。比較嚴重的副作用是白血球下降和感染，腎臟和聽力也可能受損。
+    drugs: []
+    src:
+      - pdq-oro
+  - kind: immuno
+    title: 手術前後的免疫藥
+    text: pembrolizumab 擋住 PD-1，讓免疫細胞重新攻擊癌細胞。KEYNOTE-689 有 714 人，對照組只做標準治療。CPS 1 以上的病人，3 年沒有惡化、復發或死亡的比例是 58.2%，對照組 44.9%。嚴重（第 3 級以上）的治療相關副作用為 44.6% 和 42.9%。整體存活的資料還不夠成熟。
+    drugs:
+      - pembrolizumab
+    src:
+      - kn689
+      - fda-pembro
+  - kind: immuno
+    title: 復發或轉移的免疫藥
+    text: KEYNOTE-048 有 882 人。CPS 1 以上的病人單用 pembrolizumab，存活時間中位數 12.3 個月；cetuximab 加化療是 10.3 個月。嚴重不良事件為 55% 和 83%。另一項試驗有 361 名含鉑化療後惡化的病人，用 nivolumab 的存活時間中位數 7.5 個月，用其他單一藥物的 5.1 個月；嚴重副作用為 13.1% 和 35.1%。
+    drugs:
+      - pembrolizumab
+      - nivolumab
+    src:
+      - pdq-oral
+  - kind: targeted
+    title: cetuximab
+    text: 抓住癌細胞表面 EGFR 的抗體。在 442 人的試驗裡，化療加上它，存活時間中位數從 7.4 個月延長到 10.1 個月。常見副作用是像青春痘的皮疹，也可能發生輸注反應。
+    drugs: []
+    src:
+      - pdq-oro
+  - kind: targeted
+    title: amivantamab
+    text: 同時抓 EGFR 和 MET 的雙特異性抗體。美國在 2026-11-05 加速核准，用於含鉑化療和免疫藥之後惡化的頭頸部鱗狀細胞癌。依據是 102 人、沒有對照組的試驗，42% 的人腫瘤明顯縮小。要注意過敏反應、肺部發炎和皮膚副作用。台灣未核准這個用途。
+    drugs:
+      - amivantamab
+    src:
+      - fda-ami
+      - tfda
+  - kind: supportive
+    title: 牙科、吞嚥與語言復健
+    text: 治療會影響咀嚼、吞嚥和說話，牙科假體重建和復健是治療的一部分。如果要用 5-FU 類化療，約 1% 到 2% 的人天生不易代謝這類藥，可能出現嚴重副作用。
+    drugs: []
+    src:
+      - pdq-oral
+taiwan:
+  - text: 食藥署核准 pembrolizumab 用於頭頸部鱗狀細胞癌的手術前後、復發或轉移的第一線，以及含鉑化療後惡化；nivolumab 用於含鉑化療後惡化。amivantamab 在台灣只核准用於肺癌。
+    src:
+      - tfda
+  - text: 健保有條件給付復發、轉移或無法切除的頭頸部鱗狀細胞癌：第一線可單用 pembrolizumab（CPS 1 以上），2026 年 10 月起也可和化療併用，不看 PD-L1；含鉑化療失敗後可用 pembrolizumab 或 nivolumab，各有 PD-L1 門檻。都要事先審查。手術前後使用的 pembrolizumab 不在條文裡。
+    src:
+      - nhi-io
+      - mohw-oct
+  - text: 健保也給付 cetuximab，用於不能再做局部治療的復發或轉移頭頸部鱗狀細胞癌，限從沒用過這個藥的病人，要事先審查。
+    src:
+      - nhi-cetux
+research:
+  - title: petosemtamab 加免疫藥，第一線使用
+    stage: phase3
+    text: petosemtamab 同時抓 EGFR 和 LGR5，想一併對付癌細胞和類似幹細胞的癌細胞。LiGeR-HN1 收了 699 人，台灣有試驗點。公司在 2026 年 10 月公布，加上它比單用 pembrolizumab 的死亡風險低一半（風險比 0.50）。目前只有公司的初步公告，說沒有新的安全問題；存活時間中位數和詳細副作用還沒發表，藥也還沒核准。
+    src:
+      - liger
+      - liger-ct
+  - title: ficerafusp alfa，針對 HPV 陰性腫瘤
+    stage: phase3
+    text: 這個藥一邊抓 EGFR，一邊攔下讓免疫細胞進不來的 TGF-β。早期試驗 42 人，和 pembrolizumab 併用；HPV 陰性的 28 人裡，54% 腫瘤明顯縮小，沒有對照組；約 45% 的人有第 3 級副作用，以貧血和皮疹較多。有安慰劑對照的第二、三期試驗 FORTIFI-HN01 正在收案，台灣有試驗點，期中結果預計 2027 年年中公布。
+    src:
+      - fice
+      - fortifi-ct
+      - bicara
+  - title: 手術後的放化療加 nivolumab
+    stage: phase3
+    text: NIVOPOST-OP 找來 680 名手術後復發風險高的病人，在 cisplatin 和放射治療之外加上 nivolumab。追蹤中位數約 30 個月，復發或死亡的風險少了約四分之一（風險比 0.76）。很嚴重的第 4 級治療相關副作用從 5% 增加到 10%。台灣未核准這個用途。
+    src:
+      - nivopostop
+      - tfda
+  - title: 前哨淋巴結切片，少清一點淋巴結
+    stage: phase3
+    text: 先找出癌細胞最可能先到的那幾顆淋巴結，化驗沒有癌細胞就不做整片清除，希望減少肩頸僵硬。日本 271 人的隨機試驗裡，3 年存活率是 87.9%，整片清除的一組 86.6%，頸部功能也比較好。美國和加拿大的第二、三期試驗 NRG-HN006 預計收 686 人，還在進行。2026 年美國口腔顎面外科學會把它列為可接受的做法之一。
+    src:
+      - slnb
+      - hn006
+      - aaoms
+  - title: 硼中子捕獲治療（BNCT）
+    stage: phase1
+    text: 先把含硼的藥送進癌細胞，再照中子，產生的能量會破壞癌細胞。台灣已有復發頭頸癌的藥物試驗，規模約 21 到 24 人。2026 年 7 月，食藥署又同意一項第一、二期試驗，把它用在局部晚期口腔癌手術之前。含硼藥物還沒有取得藥證，效果要等試驗結果。
+    src:
+      - bnct-ctee
+      - bnct-line
+      - tfda
+  - title: 失敗的方向：monalizumab
+    stage: phase3
+    text: monalizumab 想放開免疫細胞的另一個煞車（NKG2A），早期試驗看起來有效。INTERLINK-1 讓化療和免疫藥都無效的病人使用 cetuximab，再隨機加上 monalizumab 或安慰劑。和 HPV 無關的 216 人裡，存活時間中位數是 8.8 個月和 8.6 個月，沒有差別，試驗提前結束。
+    src:
+      - interlink
+      - nkg2a
+genes:
+  - symbol: TP53
+    text: 負責在 DNA 受損時讓細胞停下來。和吸菸有關的頭頸癌幾乎都失去它的功能。
+    src:
+      - tcga
+  - symbol: CDKN2A
+    text: 做出 p16 蛋白，讓細胞不要分裂太快。和吸菸有關的頭頸癌常失去這個基因。
+    src:
+      - tcga
+      - cdkn2a
+  - symbol: PIK3CA
+    text: 突變後會一直送出生長訊號。一小群預後較好的口腔癌帶有 HRAS 或 PIK3CA 突變。
+    src:
+      - tcga
+  - symbol: HRAS
+    text: 另一個生長訊號的開關，在一小群預後較好的口腔癌裡被打開。
+    src:
+      - tcga
+  - symbol: NOTCH1
+    text: 在一部分口腔癌裡失去功能，常和 CASP8、TP53 的改變一起出現。
+    src:
+      - tcga
+  - symbol: EGFR
+    text: 細胞表面接收生長訊號的蛋白質，在頭頸癌裡常過多，是 cetuximab、amivantamab 等藥的靶點。
+    src:
+      - origami4
+      - pdq-oro
+  - symbol: DPYD
+    text: 負責分解 5-FU 類化療藥。約 1% 到 2% 的人天生帶有變異，用藥時可能出現嚴重副作用。
+    src:
+      - pdq-oral
+registry: 口腔、口咽及下咽
+trials:
+  cond: '"Oral Cavity Squamous Cell Carcinoma" OR "Oral Squamous Cell Carcinoma" OR "Oral Cavity Carcinoma"'
+companies:
+  - merck-msd
+  - bristol-myers-squibb
+  - johnson-johnson
+  - genmab
+  - heron-neutron
+related:
+  - oropharyngeal-cancer
+  - laryngeal-cancer
+  - salivary-gland-cancer
+  - nasopharyngeal-cancer
+  - esophageal-cancer
+glossary:
+  - chemotherapy
+  - checkpoint-inhibitor
+  - immunotherapy
+  - targeted-therapy
+  - bispecific-antibody
+  - biomarker
+  - accelerated-approval
+  - hazard-ratio
+  - overall-survival
+sources:
+  - key: mohw-2026
+    title: 衛福部響應「123檳榔防制日」「2026年全球口腔癌治理高峰會」攜手國際深化口腔癌防治
+    publisher: 衛生福利部
+    url: https://mohw.gov.tw/cp-16-88679-1.html
+    type: government
+    lang: zh-TW
+    published: '2026-12-03'
+    accessed: '2026-12-25'
+  - key: pdq-oral
+    title: Lip and Oral Cavity Cancer Treatment (PDQ) – Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/head-and-neck/hp/adult/lip-mouth-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-05-14'
+    accessed: '2026-12-25'
+  - key: tcga
+    title: Comprehensive genomic characterization of head and neck squamous cell carcinomas
+    publisher: Nature
+    url: https://pubmed.ncbi.nlm.nih.gov/25631445/
+    type: paper
+    lang: en
+    published: '2015-01-29'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: nci-oral
+    title: Lip and Oral Cavity Cancer Treatment (PDQ) – Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/head-and-neck/patient/adult/lip-mouth-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-05-16'
+    accessed: '2026-12-25'
+  - key: iarc
+    title: List of classifications by cancer sites with sufficient or limited evidence in humans, IARC Monographs Volumes 1–143a
+    publisher: 國際癌症研究機構（IARC）
+    url: https://monographs.iarc.who.int/wp-content/uploads/2019/07/Classifications_by_cancer_site.pdf
+    type: government
+    lang: en
+    published: '2026-12-04'
+    accessed: '2026-12-25'
+  - key: pdq-prev
+    title: Oral Cavity, Oropharyngeal, Hypopharyngeal, and Laryngeal Cancers Prevention (PDQ) – Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/head-and-neck/hp/oral-prevention-pdq
+    type: government
+    lang: en
+    published: '2025-04-14'
+    accessed: '2026-12-25'
+  - key: hpa-signs
+    title: 預防口腔癌 3重點 口腔癌友呼籲 賺錢也要顧健康
+    publisher: 衛生福利部國民健康署
+    url: https://mohw.gov.tw/cp-16-74362-1.html
+    type: government
+    lang: zh-TW
+    published: '2023-04-20'
+    accessed: '2026-12-25'
+  - key: hpa-screen
+    title: 癌症篩檢介紹(乳癌、子宮頸癌、大腸癌、口腔癌、肺癌)
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/List.aspx?nodeid=211
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: screen-2017
+    title: Population-based screening program for reducing oral cancer mortality in 2,334,299 Taiwanese cigarette smokers and/or betel quid chewers
+    publisher: Cancer
+    url: https://pubmed.ncbi.nlm.nih.gov/28055109/
+    type: paper
+    lang: en
+    published: '2017-05-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: screen-2026
+    title: 'Outcomes of the first national oral cancer screening programme in Taiwan, 2004-2022: a population-based study'
+    publisher: BMJ Evidence-Based Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/40592562/
+    type: paper
+    lang: en
+    published: '2026-03-20'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: tw-registry
+    title: 衛生福利部國民健康署癌症登記資料（1979–2023）
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: tw-stage
+    title: 105-109 年 5 項癌症 5 年期別相對存活率
+    publisher: 衛生福利部國民健康署
+    url: https://mohw.gov.tw/dl-84952-6ffee9ab-0725-46b1-ac1a-e568c720491b.html
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+    note: 表格是圖片，讀取 PDF 畫面取得數字。口腔癌第 0 期個案少，數字變動大，所以不引用。
+  - key: end
+    title: Elective versus Therapeutic Neck Dissection in Node-Negative Oral Cancer
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/26027881/
+    type: paper
+    lang: en
+    published: '2015-08-06'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: pdq-oro
+    title: Oropharyngeal Cancer Treatment (PDQ) – Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/head-and-neck/hp/adult/oropharyngeal-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-05-14'
+    accessed: '2026-12-25'
+  - key: fda-pembro
+    title: FDA approves neoadjuvant and adjuvant pembrolizumab for resectable locally advanced head and neck squamous cell carcinoma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-neoadjuvant-and-adjuvant-pembrolizumab-resectable-locally-advanced-head-and-neck
+    type: regulator
+    lang: en
+    published: '2025-06-12'
+    accessed: '2026-12-25'
+  - key: fda-ami
+    title: FDA grants accelerated approval to amivantamab and hyaluronidase-lpuj for recurrent or metastatic head and neck squamous cell carcinoma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-amivantamab-and-hyaluronidase-lpuj-recurrent-or-metastatic-head-and
+    type: regulator
+    lang: en
+    published: '2026-11-05'
+    accessed: '2026-12-25'
+  - key: kn689
+    title: Neoadjuvant and Adjuvant Pembrolizumab in Locally Advanced Head and Neck Cancer
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/40532178/
+    type: paper
+    lang: en
+    published: '2025-07-03'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: nhi-io
+    title: 藥品給付規定 9.69 免疫檢查點抑制劑
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.69
+    type: law
+    lang: zh-TW
+    published: '2026-12-01'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文與附表，沒有引用該站自己整理的說明。條文最新修訂為 2026-12-01 生效；2026-12-15 另公告修訂續用規定，預計 2027-01-01 生效，沒有增加鼻咽癌。
+  - key: mohw-oct
+    title: 癌症治療接軌國際再向前　健保同步擴大罕病用藥照護
+    publisher: 衛生福利部
+    url: https://www.mohw.gov.tw/cp-16-88129-1.html
+    type: government
+    lang: zh-TW
+    published: '2026-10-02'
+    accessed: '2026-12-25'
+  - key: nhi-cetux
+    title: 藥品給付規定 9.27 Cetuximab
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.27
+    type: law
+    lang: zh-TW
+    published: '2026-05-01'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文。
+  - key: liger
+    title: Petosemtamab Plus Pembrolizumab Hits Phase 3 OS, ORR Primary End Points in PD-L1–Positive R/M HNSCC
+    publisher: OncLive
+    url: https://www.onclive.com/view/petosemtamab-plus-pembrolizumab-hits-phase-3-os-orr-primary-end-points-in-pd-l1-positive-r-m-hnscc
+    type: news
+    lang: en
+    published: '2026-10-28'
+    accessed: '2026-12-25'
+    note: 轉述 Genmab 2026-10-28 新聞稿
+  - key: liger-ct
+    title: LiGeR-HN1（NCT06525220）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06525220
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: fice
+    title: 'Ficerafusp Alfa (BCA101) With Pembrolizumab for Recurrent or Metastatic Head and Neck Squamous Cell Carcinoma: Two-Year Results of an Expansion Cohort of a Phase I/Ib Trial'
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42102329/
+    type: paper
+    lang: en
+    published: '2026-06-20'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: fortifi-ct
+    title: FORTIFI-HN01（NCT06788990）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06788990
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: bicara
+    title: Bicara Therapeutics Reports Third Quarter 2026 Financial Results and Provides Business Update
+    publisher: Bicara Therapeutics（BioSpace 轉載）
+    url: https://biospace.com/press-releases/bicara-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update
+    type: press-release
+    lang: en
+    published: '2026-11-09'
+    accessed: '2026-12-25'
+  - key: nivopostop
+    title: Nivolumab added to cisplatin and radiotherapy versus cisplatin and radiotherapy alone after surgery for people with squamous cell carcinoma of the head and neck at a high risk of relapse (GORTEC 2018-01 NIVOPOST-OP)
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/41448222/
+    type: paper
+    lang: en
+    published: '2026-01-24'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: slnb
+    title: 'Neck Dissections Based on Sentinel Lymph Node Navigation Versus Elective Neck Dissections in Early Oral Cancers: A Randomized, Multicenter, and Noninferiority Trial'
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/33877855/
+    type: paper
+    lang: en
+    published: '2021-06-20'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: hn006
+    title: NRG-HN006（NCT04333537）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT04333537
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: aaoms
+    title: American Association of Oral and Maxillofacial Surgeons' Position Paper on the Management of the Clinically Negative Neck (cN0) in cT1N0 and cT2N0 Oral Squamous Cell Carcinoma
+    publisher: Journal of Oral and Maxillofacial Surgery
+    url: https://pubmed.ncbi.nlm.nih.gov/42202880/
+    type: paper
+    lang: en
+    published: 2026-10
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: bnct-ctee
+    title: 布局BNCT完整解決方案 禾榮科2026拚藥證
+    publisher: 工商時報
+    url: https://www.ctee.com.tw/news/20260305700190-430504
+    type: news
+    lang: zh-TW
+    published: '2026-03-05'
+    accessed: '2026-12-25'
+  - key: bnct-line
+    title: 禾榮科 本公司研發之B10 L-BPA注射液術前輔助治療局部晚期口腔癌之第一及第二期學術研究用人體臨床試驗，通過台灣衛生福利部食品藥物管理署(TFDA)新藥臨床試驗(IND)審查
+    publisher: 公開資訊觀測站重大訊息（MoneyDJ、LINE TODAY 轉載）
+    url: https://today.line.me/tw/v3/article/x2W8Llq
+    type: press-release
+    lang: zh-TW
+    published: '2026-07-15'
+    accessed: '2026-12-25'
+  - key: interlink
+    title: 'INTERLINK-1: A Phase III, Randomized, Placebo-Controlled Study of Monalizumab plus Cetuximab in Recurrent/Metastatic Head and Neck Squamous Cell Carcinoma'
+    publisher: Clinical Cancer Research
+    url: https://pubmed.ncbi.nlm.nih.gov/40300079/
+    type: paper
+    lang: en
+    published: '2025-07-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: nkg2a
+    title: 'The CD94/NKG2A-HLA-E Axis as a Target in Cancer Immunotherapy: A Critical Perspective'
+    publisher: Clinical Cancer Research
+    url: https://pubmed.ncbi.nlm.nih.gov/41499220/
+    type: paper
+    lang: en
+    published: '2026-03-16'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: cdkn2a
+    title: CDKN2A gene
+    publisher: MedlinePlus Genetics（美國國家醫學圖書館）
+    url: https://medlineplus.gov/genetics/gene/cdkn2a/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: origami4
+    title: 'Amivantamab in Recurrent/Metastatic Head and Neck Squamous Cell Cancer After Checkpoint Inhibitor and Chemotherapy: Pivotal Results From the Phase Ib/II OrigAMI-4 Study'
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42218660/
+    type: paper
+    lang: en
+    published: '2026-08-20'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-5
+  checkedBy: cancer-checker-5
+  checkedOn: '2026-12-25'
+  notes: 補上 HPV 第 16 型與 PD-L1 條件的差別、免疫藥副作用與存活資料未成熟；說明 FORTIFI-HN01 與 NRG-HN006 是第二、三期；為 monalizumab 的作用補來源；親自重看台灣期別存活率圖表，數字相符

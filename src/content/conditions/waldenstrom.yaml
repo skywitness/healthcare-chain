@@ -1,0 +1,256 @@
+kind: cancer
+nameZh: 華氏巨球蛋白血症
+nameEn: Waldenström macroglobulinemia
+aliases: [WM, 淋巴漿細胞性淋巴瘤, Waldenström 氏巨球蛋白血症]
+group: blood-lymph
+depth: short
+codes:
+  icd10: [C88.0]
+  orpha: [33226]
+spot: m-full-marrow
+picture: lymph
+oneLiner: 罕見、進展慢的淋巴瘤，做出太多 IgM 抗體，讓血液變稠
+summary: 華氏巨球蛋白血症（WM）是一種罕見、進展慢的 B 細胞淋巴瘤。癌細胞在骨髓裡做出大量叫做 IgM 的大型抗體，讓血液變稠，也壓縮正常造血。沒有症狀的人可以先觀察。需要治療時，常用抗體加化療，或每天吃的 BTK 抑制劑（擋住癌細胞生長訊號的藥）；兩種路線還沒有在隨機試驗裡直接比較過。研究重點是 BTK 抑制劑失效之後怎麼辦。
+mechanism:
+  text: 癌細胞長得介於淋巴球和漿細胞之間，占住骨髓，讓正常血球變少，也可能跑到淋巴結、肝臟和脾臟。它們做出的 IgM 太多時，血液會變稠，也可能傷到神經，或在低溫時結塊、堵住小血管。
+  src: [mp-genetics, pdq-hp]
+types:
+  - name: MYD88 突變型
+    nameEn: MYD88-mutated WM
+    text: 超過九成的病人屬於這型。這個突變讓細胞很依賴 BTK 傳來的生長訊號，所以 BTK 抑制劑的效果好。
+    src: [ash2025, mp-genetics]
+  - name: 同時有 CXCR4 突變
+    nameEn: MYD88 and CXCR4-mutated WM
+    text: 約三成病人有。ASPEN 試驗中，這群人用 BTK 抑制劑達到深度反應的比例較低（zanubrutinib 21.2%，ibrutinib 10.0%），選藥時會一起考慮。
+    src: [mp-genetics, aspen, soho2026]
+causes:
+  - text: 確切原因還不清楚，主要是後天出現的基因變化。男性約是女性的兩倍。約兩成病人的家人也有這種病或其他 B 細胞疾病。這種淋巴瘤可能和 C 型肝炎有關，所以病人也會驗 C 肝。
+    src: [mp-genetics, pdq-hp]
+signs:
+  - text: 最常見的是貧血造成的虛弱和疲倦，也可能發燒、夜間盜汗、體重減輕，或手腳麻木無力。
+    src: [mp-genetics]
+  - text: 血液變稠時，可能流鼻血、牙齦出血、視力模糊、頭痛、頭暈或意識混亂。
+    src: [mp-genetics]
+detection:
+  - text: 抽血看到單一種 IgM 過多，再做骨髓檢查找癌細胞，並驗 MYD88 基因。懷疑血液太稠時，會測黏稠度。
+    src: [soho2026, pdq-hp]
+numbers:
+  - label: 台灣一年新發生的淋巴漿細胞性淋巴瘤
+    value: 76 人
+    asOf: '2023'
+    src: hpa-report
+    basis: official
+    note: 男 56 人、女 20 人。這個類別包含華氏巨球蛋白血症，計入非何杰金氏淋巴瘤（全部 3,386 人）
+  - label: 美國每年新病例
+    value: 約 1,000–1,500 人
+    asOf: '2026'
+    src: mp-genetics
+    basis: official
+    note: 美國估計，約每百萬人 3 人
+  - label: 台灣病人整體存活時間中位數
+    value: 9.2 年
+    asOf: '2023'
+    src: tw-wm
+    basis: study
+    note: 台大醫院資料庫 135 名病人，2002–2023 年，年齡中位數 66.8 歲
+care:
+  - when: 沒有症狀
+    text: 先觀察，不必馬上治療，定期追蹤病情有沒有變化。
+    src: [pdq-hp]
+  - when: 血液太稠，出現症狀
+    text: 先做血漿置換，移走過多的 IgM。效果是暫時的，還要接著用藥。
+    src: [pdq-hp]
+  - when: 需要治療
+    text: 兩條主要路線：一是固定療程的 rituximab 加 bendamustine 等化療，做完就停；二是每天吃 zanubrutinib 這類 BTK 抑制劑，一直用到失效或受不了副作用。兩者沒有在隨機試驗裡直接比較過，MYD88、CXCR4 和 TP53 的檢查結果，可能影響選擇。
+    src: [soho2026, pdq-hp]
+  - when: 復發
+    text: 要看先前用過什麼。抗體加化療和 BTK 抑制劑都用過的人，選擇較少。非共價 BTK 抑制劑、BTK 降解劑和 BCL-2 抑制劑在這群人身上有不錯的早期結果，但多半還在試驗中。
+    src: [soho2026, beyond2026]
+treatments:
+  - kind: targeted
+    title: BTK 抑制劑
+    text: 擋住癌細胞賴以生存的 BTK 訊號。ASPEN 三期試驗收 201 名 MYD88 突變的人，追蹤中位數 44.4 個月，達到深度反應的比例 zanubrutinib 是 36.3%，ibrutinib 是 25.3%，研究者認為療效相近。zanubrutinib 的心房顫動較少（7.9% 對 23.5%），中性球低下較多（34.7% 對 20.4%）。兩種藥台灣都核准用於這種病。
+    drugs: [zanubrutinib]
+    src: [aspen, tfda]
+  - kind: chemo
+    title: Rituximab 加化療
+    text: rituximab 認得 B 細胞表面的 CD20，常和 bendamustine 或 cyclophosphamide 一起用。單用 rituximab 時，IgM 可能突然升高，要密切追蹤。B 肝帶原者的病毒可能再活化，台大醫院的研究裡，沒有預防用藥的帶原者全部發生。
+    drugs: [rituximab]
+    src: [pdq-hp, soho2026, tw-wm]
+  - kind: other
+    title: 血漿置換
+    text: 把血液引出體外，換掉含有過多 IgM 的血漿，再把血球送回體內。用在血液太稠的急性症狀，例如視網膜病變或腦部症狀。
+    src: [pdq-hp, pdq-mm]
+taiwan:
+  - text: 健保有條件給付 zanubrutinib，對象是抗體加注射化療至少四個療程後復發的成人，還要符合年齡、血球等條件中的至少三項。ibrutinib 有這個用途的許可證，但健保條文沒有列入。zanubrutinib 膠囊的許可證限治療過的人，或不適合化療加抗體的人第一線使用；2026 年 10 月核准的錠劑已經沒有這些限制。
+    src: [nhi-zanu, nhi-ibru, tfda]
+research:
+  - title: BTK 抑制劑失效後，改把 BTK 整個分解
+    stage: phase2
+    text: tacabrutideg 不是擋住 BTK，而是讓細胞把它分解掉，所以對產生抗藥突變的細胞也可能有效。2026 年 12 月發表的一／二期試驗裡，有 43 名至少用過兩線治療的這種病人，沒有對照組，81% 有反應，估計 72% 的反應能維持 15 個月。各種淋巴癌病人合計 228 人，22% 有較嚴重的中性球低下，10% 有較嚴重的肺炎，2% 死於和治療有關的不良事件。台灣還沒有核准。
+    src: [cadance, tfda]
+  - title: 換一種方式結合的 pirtobrutinib
+    stage: phase2
+    text: 它和 BTK 的結合方式不同，不受常見抗藥突變影響。80 名復發或難治的病人中，82.5% 有反應，用過舊的 BTK 抑制劑的人也有 81%，追蹤中位數 35 個月，沒有對照組。71% 有較嚴重的不良事件，最常見的是貧血和中性球低下。台灣和美國核准的用途都還沒有包含這種病。
+    src: [bruin, ash2025, tfda, jaypirca-label]
+  - title: 放射性藥物 iopofosine I-131
+    stage: phase2
+    text: 把放射性碘帶進癌細胞，只做短期、固定次數的治療。二期試驗中，剛用過 BTK 抑制劑的 24 人有 87.5% 出現反應，反應維持的時間中位數是 16 個月，主要的嚴重副作用是血球減少。人數少，也沒有對照組。藥廠預計 2027 年上半年向美國申請加速核准，並開始三期試驗。
+    src: [iopo, ct-iopo]
+genes:
+  - symbol: MYD88
+    text: 幫助細胞存活的訊號蛋白。超過九成病人有突變，是診斷的重要線索。
+    src: [mp-genetics, ash2025]
+  - symbol: CXCR4
+    text: 約三成病人有突變，多半和 MYD88 突變一起出現，會影響對 BTK 抑制劑的反應。
+    src: [mp-genetics, aspen]
+  - symbol: BTK
+    text: 癌細胞賴以生存的激酶。治療中出現的 C481S 突變，會讓 zanubrutinib 這類藥失效。
+    src: [ash2025]
+trials:
+  cond: Waldenstrom Macroglobulinemia
+companies: [beone, eli-lilly]
+related: [multiple-myeloma, marginal-zone-lymphoma, chronic-lymphocytic-leukemia, follicular-lymphoma]
+glossary: [kinase-inhibitor, monoclonal-antibody, protein-degrader, radiopharmaceutical, control-group, mutation]
+sources:
+  - key: pdq-hp
+    title: Indolent B-Cell Non-Hodgkin Lymphoma Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/lymphoma/hp/indolent-b-cell-lymphoma-treatment-pdq
+    type: government
+    published: '2025-05-14'
+    accessed: '2026-12-25'
+  - key: mp-genetics
+    title: Waldenström macroglobulinemia
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/condition/waldenstrom-macroglobulinemia/
+    type: government
+    accessed: '2026-12-25'
+  - key: soho2026
+    title: "SOHO State-of-the-Art Updates and Next Questions: Current Approach to Waldenström Macroglobulinemia"
+    publisher: Clinical Lymphoma, Myeloma & Leukemia
+    url: https://pubmed.ncbi.nlm.nih.gov/42509106/
+    type: paper
+    published: 2026-09
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: beyond2026
+    title: Beyond BTK Inhibition in Waldenström Macroglobulinemia
+    publisher: Current Hematologic Malignancy Reports
+    url: https://pubmed.ncbi.nlm.nih.gov/43184844/
+    type: paper
+    published: '2026-12-14'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: pdq-mm
+    title: Plasma Cell Neoplasms (Including Multiple Myeloma) Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/myeloma/patient/myeloma-treatment-pdq
+    type: government
+    published: '2023-11-17'
+    accessed: '2026-12-25'
+    note: 說明血漿置換的做法
+  - key: ash2025
+    title: "Novel agents and evolving strategies in Waldenström macroglobulinemia: clinical trial updates from ASH 2025"
+    publisher: Experimental Hematology & Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42665819/
+    type: paper
+    published: '2026-08-28'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: aspen
+    title: "Zanubrutinib Versus Ibrutinib in Symptomatic Waldenström Macroglobulinemia: Final Analysis From the Randomized Phase III ASPEN Study"
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/37478390/
+    type: paper
+    published: '2023-11-20'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: tw-wm
+    title: "Impact of Comorbidities on Patients With Waldenström Macroglobulinemia in Taiwan: A Multicenter Study"
+    publisher: JCO Global Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/40215436/
+    type: paper
+    published: 2025-04
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: hpa-report
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    published: '2025-12-30'
+    accessed: '2026-12-25'
+    note: 見表一之二（白血病及惡性淋巴瘤申報發生人數）；分類定義見附錄五
+  - key: cadance
+    title: "Tacabrutideg, a novel Bruton tyrosine kinase degrader, in B-cell malignancies (CaDAnCe-101): phase 1 results from an ongoing phase 1/2 trial"
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/43192596/
+    type: paper
+    published: '2026-12-15'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: bruin
+    title: "Safety and activity of pirtobrutinib in patients with relapsed or refractory Waldenström macroglobulinaemia: 5-year follow-up of the phase 1/2 BRUIN trial"
+    publisher: The Lancet Haematology
+    url: https://pubmed.ncbi.nlm.nih.gov/42069409/
+    type: paper
+    published: 2026-05
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: jaypirca-label
+    title: openFDA：Jaypirca 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22JAYPIRCA%22&limit=1
+    type: regulator
+    published: '2026-10-02'
+    accessed: '2026-12-25'
+  - key: iopo
+    title: Iopofosine I 131 Shows Activity in Post-BTKi Waldenström Macroglobulinemia
+    publisher: Targeted Oncology
+    url: https://www.targetedonc.com/view/iopofosine-i-131-post-btki-waldenstrom-macroglobulinemia
+    type: news
+    published: '2026-10-16'
+    accessed: '2026-12-25'
+  - key: ct-iopo
+    title: "NCT07766421：Evaluation of Iopofosine I 131 vs. R-CD in WM Patients"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07766421
+    type: registry
+    published: '2026-08-14'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: nhi-zanu
+    title: 藥品給付規定 9.104 Zanubrutinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.104
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-ibru
+    title: 藥品給付規定 9.61 Ibrutinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.61
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-10
+  checkedBy: cancer-checker-10
+  checkedOn: '2026-12-25'
+  notes: 補上 ASPEN 試驗療效相近的結論、台灣膠囊與錠劑許可的差別，改正副作用與反應時間的說法。

@@ -1,0 +1,199 @@
+kind: cancer
+nameZh: 原發部位不明癌
+nameEn: Cancer of unknown primary
+aliases: ["不明原發部位癌", "原發不明癌", "CUP"]
+group: other
+depth: short
+codes: { icd10: ["C80"], orpha: [631251] }
+oneLiner: "發現時已經轉移，做完檢查仍找不到從哪裡開始的癌症"
+summary: "癌症通常以最早長出來的器官命名。有一小群病人先發現的是轉移的腫瘤，做完切片、影像和基因檢測，還是找不到源頭，就稱為原發部位不明癌。它不是單一疾病，而是許多癌症的集合，所以治療差很多。約兩成屬於預後較好的類型，可以照最可能的癌別治療；其餘以化療為主，近年加上基因檢測，替部分病人找到標靶藥或免疫藥。"
+mechanism:
+  text: "癌細胞很早就離開原來的地方，在別處長大，源頭反而很小、已經消失，或在以前的手術中被切掉了。癌細胞往往還留有原本器官的一些特徵，所以病理科能從外觀、蛋白質和基因推測來源，但有些人到最後都找不到。"
+  src: [cup-patient, pdq]
+types:
+  - name: 預後較好的類型（約兩成）
+    nameEn: Favourable subset
+    text: "有線索指向特定癌別。例如女性只有腋下淋巴結有腺癌，照乳癌治療；頸部淋巴結有鱗狀細胞癌，照頭頸癌的方向找源頭和治療。"
+    src: [pdq]
+  - name: 預後較差的類型（約八成）
+    nameEn: Unfavourable subset
+    text: "沒有明確線索，多半是腺癌或未分化癌，常有多處轉移。"
+    src: [pdq]
+causes:
+  - text: "原因要看真正的來源是哪一種癌，所以沒有單一答案。彙整多項研究的結果顯示，吸菸會增加風險。"
+    src: [pdq]
+signs:
+  - text: "表現看轉移到哪裡，可能是摸到腫塊、某處持續疼痛、久咳或聲音沙啞、排便或排尿習慣改變、不明原因的發燒或體重減輕，也可能沒有症狀。"
+    src: [cup-patient]
+detection:
+  - text: "切片是關鍵。病理科用特殊染色判斷細胞像哪個器官，再做次世代定序，看基因變化和可能的來源。影像方面會做全身正子電腦斷層（PET-CT），一項彙整 38 項研究的分析顯示，它替 22% 的人找到源頭。"
+    src: [pdq]
+numbers:
+  - label: 台灣一年新診斷
+    value: "681 人"
+    asOf: "2023"
+    src: registry
+    basis: official
+    note: "登記類別是「不明原發部位」，占所有癌症的 0.49%，年齡中位數 72 歲；同一年有 685 人因此死亡。"
+  - label: 診斷後一年仍存活
+    value: "約 30%"
+    asOf: "2025-05"
+    src: pdq
+    basis: official
+    note: "美國國家癌症研究所整理的概略數字，各類型合計；個別類型差異很大。"
+care:
+  - when: 有線索指向某種癌
+    text: "照那一種癌的標準方式治療，有些人能長期控制。只有單一或少數幾處轉移時，可以針對那幾處手術或放射治療。"
+    src: [pdq]
+  - when: 找不到線索
+    text: "多半用含鉑化療（用白金化合物的化療），搭配紫杉醇類或 gemcitabine。有對應基因變化的人改用標靶藥或免疫藥。身體狀況很差時，以減輕不適的緩和醫療為主。"
+    src: [pdq]
+treatments:
+  - kind: chemo
+    title: 含鉑化療
+    text: "carboplatin 或 cisplatin 加一種化療藥，不針對特定器官。它能控制部分腫瘤，但還沒有隨機試驗證明比只做支持治療活得更久。"
+    src: [pdq]
+  - kind: targeted
+    title: 不分癌別的標靶藥
+    text: "有些藥看基因變化，不看癌症長在哪裡，所以原發不明也能用。台灣核准的有 NTRK 融合藥 larotrectinib、用於 BRAF V600E 的 dabrafenib 加 trametinib，以及用於 HER2 強陽性（IHC 3+）的 trastuzumab deruxtecan，都限沒有其他合適的治療，或治療後又惡化的人。"
+    drugs: [trastuzumab-deruxtecan]
+    src: [tfda, pdq]
+  - kind: immuno
+    title: 免疫檢查點抑制劑
+    text: "治療過又惡化、沒有其他合適治療時，pembrolizumab 可用於 DNA 修復機制失靈（MSI-H）或基因突變數量很高（TMB-H）的實體腫瘤。美國在 2026 年 10 月把 TMB-H 轉為正式核准，同時把門檻從每百萬鹼基 10 個突變提高到 13 個，因為 10 到 13 個之間沒有證實有效；台灣許可證仍寫 10 個以上。日本另外核准 nivolumab 治療原發部位不明癌，台灣沒有這項用途。"
+    drugs: [pembrolizumab, nivolumab]
+    src: [fda-tmb, pdq, tfda, nivo-japan]
+taiwan:
+  - text: "2023 年診斷的 681 人中，第一輪治療用化療的占 23%，接受緩和照護的占 34%，用標靶藥或免疫藥的各不到 4%。健保給付的次世代定序限定癌別，2024 年公告的清單裡沒有原發部位不明癌，不分癌別的只有「NTRK 基因融合實體腫瘤」一項。"
+    src: [hpa-report, mohw-ngs]
+research:
+  - title: 先驗基因，再依結果選藥
+    stage: phase2
+    text: "CUPISCO 試驗收 436 位先做化療、病情受到控制的病人，一組依基因檢測結果改用標靶藥或免疫藥，一組繼續化療。2026 年更新的結果：病情沒有惡化的時間中位數 6.1 個月對 4.4 個月；存活中位數 15.2 個月對 12.8 個月，差距沒有達到統計顯著。依基因選藥的人用藥時間較長，和治療有關的嚴重副作用也較多，是 49% 對 36%。"
+    src: [cupisco-2026]
+  - title: 推測來源再治療，有用嗎
+    stage: phase3
+    text: "2019 年的兩項隨機試驗都沒有好處，但當時很多新藥還沒上市；彙整五項研究、1,114 人的分析也沒有看到好處。中國一家醫院 2024 年發表的 Fudan CUP-001 試驗（182 人）結果相反：用 90 個基因的檢測推測來源，再照那種癌治療，病情沒有惡化的時間中位數 9.6 個月，一般化療是 6.6 個月，嚴重副作用相近（56% 對 61%）。"
+    src: [pdq, fudan]
+  - title: 用 AI 判斷腫瘤的來源
+    stage: lab
+    text: "2025 年發表的 GPSai 用二十萬筆基因資料訓練，在來源已知的腫瘤上有 95% 準確，能替 84% 的原發不明病人提出可能的來源。2026 年日本團隊的 DNA 甲基化模型也有類似成績，但只在來源已知的腫瘤測試過。照著 AI 的答案治療能不能活得更久，還沒有答案。"
+    src: [gpsai, asco-methyl]
+genes:
+  - symbol: NTRK1
+    text: "和其他基因錯接時會讓細胞不停生長，不管癌症長在哪裡都有對應的標靶藥。"
+    src: [pdq, tfda]
+  - symbol: BRAF
+    text: "帶有 V600E 突變時，可用不分癌別的標靶藥組合。"
+    src: [pdq, tfda]
+registry: 不明原發部位
+trials: { cond: "Cancer of Unknown Primary" }
+companies: [roche, merck-msd]
+related: [non-small-cell-lung-cancer, small-cell-lung-cancer, breast-cancer, oropharyngeal-cancer, ovarian-cancer, neuroendocrine-tumor, melanoma]
+glossary: [ngs, biomarker, targeted-therapy, checkpoint-inhibitor, liquid-biopsy, progression-free-survival]
+sources:
+  - key: pdq
+    title: "Cancer of Unknown Primary (CUP) Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/unknown-primary/hp/unknown-primary-treatment-pdq"
+    type: government
+    lang: en
+    published: "2025-05-07"
+    accessed: "2026-12-25"
+  - key: cup-patient
+    title: "Carcinoma of Unknown Primary Treatment (PDQ®)–Patient Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/unknown-primary/patient/unknown-primary-treatment-pdq"
+    type: government
+    lang: en
+    published: "2021-12-17"
+    accessed: "2026-12-25"
+  - key: registry
+    title: "衛生福利部國民健康署癌症登記資料（資料集 6399）"
+    publisher: "衛生福利部國民健康署"
+    url: "https://data.gov.tw/dataset/6399"
+    type: dataset
+    lang: zh-TW
+    accessed: "2026-12-25"
+    note: "占比與死亡人數見 112 年癌症登記報告第 104 頁。"
+  - key: hpa-report
+    title: "112 年癌症登記報告"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733"
+    type: government
+    lang: zh-TW
+    published: "2025-12-30"
+    accessed: "2026-12-25"
+    note: "見第 104～105 頁。"
+  - key: mohw-ngs
+    title: "健保 5 月 1 日起給付癌症精準醫療「實體癌/血癌次世代基因定序檢測（NGS）」"
+    publisher: "衛生福利部中央健康保險署"
+    url: "https://www.mohw.gov.tw/cp-16-78416-1.html"
+    type: government
+    lang: zh-TW
+    published: "2024-04-19"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；在適應症欄查「原發部位不明」，沒有結果。"
+  - key: fda-tmb
+    title: "FDA grants traditional approval for pembrolizumab or pembrolizumab and berahyaluronidase alfa-pmph for unresectable or metastatic TMB-H solid tumors with updated indication"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-pembrolizumab-or-pembrolizumab-and-berahyaluronidase-alfa-pmph"
+    type: regulator
+    lang: en
+    published: "2026-10-16"
+    accessed: "2026-12-25"
+  - key: nivo-japan
+    title: "Real-world safety and effectiveness of nivolumab in patients with cancer of unknown primary: results from a nationwide post-marketing surveillance in Japan"
+    publisher: "International Journal of Clinical Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42645637/"
+    type: paper
+    lang: en
+    published: "2026-08-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: cupisco-2026
+    title: "Molecularly Guided Therapy Versus Continued Chemotherapy in Unfavorable Cancer of Unknown Primary: Updated Efficacy and Safety From the Randomized, Phase II CUPISCO Study"
+    publisher: "Journal of Clinical Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42691436/"
+    type: paper
+    lang: en
+    published: "2026-09-03"
+    accessed: "2026-12-25"
+    note: "副作用比例取自 PMC 全文（PMC13682720）表格。期刊另刊登一則勘誤（PMC13682721），公開網頁只有標題，沒有說明更正內容，本頁無法確認是否影響這些數字。"
+  - key: fudan
+    title: "Site-specific therapy guided by a 90-gene expression assay versus empirical chemotherapy in patients with cancer of unknown primary (Fudan CUP-001)"
+    publisher: "The Lancet Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39068945/"
+    type: paper
+    lang: en
+    published: "2024-07-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: gpsai
+    title: "GPSai: A Clinically Validated AI Tool for Tissue of Origin Prediction during Routine Tumor Profiling"
+    publisher: "Cancer Research Communications"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40741943/"
+    type: paper
+    lang: en
+    published: "2025-09-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要；作者任職於開發這項檢測的 Caris Life Sciences。"
+  - key: asco-methyl
+    title: "Methylation-Based AI Model Classifies Tumors of Unknown Origin"
+    publisher: "The ASCO Post"
+    url: "https://ascopost.com/articles/2026/04-april/methylation-based-ai-model-classifies-tumors-of-unknown-origin/"
+    type: news
+    lang: en
+    published: "2026-04-21"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: cancer-writer-1, checkedBy: cancer-checker-1, checkedOn: "2026-12-25", notes: "逐條核對來源。補上彙整分析沒有好處的結果、Fudan 試驗的副作用、免疫藥的使用條件與 MSI-H；CUPISCO 的勘誤內容公開網頁讀不到，已在來源註明。" }

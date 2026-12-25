@@ -1,0 +1,277 @@
+kind: cancer
+nameZh: 嗜鉻細胞瘤與副神經節瘤
+nameEn: Pheochromocytoma and paraganglioma
+aliases: [親鉻細胞瘤, 副神經節瘤, PPGL]
+group: endocrine
+depth: short
+codes: { icd10: [C74.1, C75.5], orpha: [] }
+spot: m-torso-adrenals
+picture: adrenals
+oneLiner: 會大量放出腎上腺素類荷爾蒙的罕見腫瘤，讓血壓忽高忽低
+summary: 這兩種腫瘤來自同一類細胞：長在腎上腺中央的叫嗜鉻細胞瘤，長在其他地方的叫副神經節瘤。多數會放出腎上腺素類的荷爾蒙，引起一陣一陣的高血壓、頭痛和心悸。約三到四成和遺傳有關，在內分泌腫瘤裡是很高的比例。多數人手術後就能控制，但要終身追蹤；少數會轉移，美國 2025 年核准了第一種口服藥。
+mechanism:
+  text: 這些細胞平時在遇到壓力時放出腎上腺素和正腎上腺素，讓心跳加快、血壓升高。變成腫瘤後會不定時大量放出。有些人的 SDH 或 VHL 基因壞了，細胞誤以為缺氧，HIF-2α 蛋白堆積，不斷催促腫瘤生長和長血管。新藥 belzutifan 就是要擋住這個蛋白。
+  src: [ml-pgl, ml-sdhb, ml-vhl, belz-nejm]
+types:
+  - name: 嗜鉻細胞瘤
+    nameEn: Pheochromocytoma
+    text: 長在腎上腺中央的髓質，多數會分泌荷爾蒙。約一半的人兩次發作之間血壓也偏高。
+    src: [ml-pgl, pdq-pheo]
+  - name: 交感神經型副神經節瘤
+    nameEn: Sympathetic paraganglioma
+    text: 多在腹部、腎上腺以外的位置，通常也會分泌荷爾蒙，比嗜鉻細胞瘤容易轉移。
+    src: [ml-pgl]
+  - name: 頭頸部副神經節瘤
+    nameEn: Parasympathetic (head and neck) paraganglioma
+    text: 多半不分泌荷爾蒙，表現是脖子腫塊、單側聽力變差或吞嚥困難。
+    src: [ml-pgl, pdq-pheo]
+causes:
+  - text: 約 35% 到 40% 的病人帶有遺傳的基因變異，常見的有 SDHB、SDHD、VHL、RET 和 NF1。沒有家族史的人也可能驗出來，所以現在的做法是先了解基因，再決定怎麼治療和追蹤。目前沒有發現和環境、飲食或生活習慣有關。
+    src: [pdq-pheo, ppgl-review, acc-hered]
+signs:
+  - text: 典型表現是一陣一陣的高血壓、頭痛、冒汗、心悸、發抖和臉色蒼白，可能在用力、受傷、麻醉或手術時發作。嚴重的高血壓危象可能致命。另外約一半的人沒有症狀，是做影像檢查或家族篩檢時發現的。
+    src: [pdq-pheo]
+detection:
+  - text: 抽血或收集 24 小時的尿液，驗荷爾蒙的代謝物（metanephrines）。確認升高後，再用電腦斷層或磁振造影找位置，必要時加做核醫造影。壓力、某些藥物和食物都可能讓數值稍微偏高。
+    src: [pdq-pheo]
+numbers:
+  - label: 台灣一年新診斷人數
+    value: 109 人
+    asOf: "2023"
+    src: hpa
+    basis: official
+    note: 男性 47 人，女性 62 人。這是癌症登記報告「嗜鉻細胞瘤」一欄，組織代碼也包含副神經節瘤，但只算長在內分泌腺的。所屬的「其他內分泌腺」類別一年 256 人，還包含其他腺體的腫瘤
+  - label: 已轉移病人的 5 年整體存活率
+    value: 50%～70%
+    asOf: "2024"
+    src: pdq-pheo
+    basis: study
+    note: 美國 NCI 整理的幾項研究，不是台灣數字
+care:
+  - when: 還沒轉移
+    text: 先用 α 阻斷劑把血壓控制好，再用腹腔鏡或開腹手術切除。如果心跳太快，才加上 β 阻斷劑，而且一定要在 α 阻斷劑之後，順序錯了可能引發危險的高血壓。手術後每年要抽血檢查，終身追蹤。
+    src: [pdq-pheo, jes]
+  - when: 無法切除或轉移
+    text: 能切除的轉移病灶可以考慮切除。不能切的人先控制血壓和荷爾蒙，再依腫瘤的量、症狀和惡化速度，選擇放射性藥物、口服標靶藥或化療。這種病太少見，還沒有三期試驗比較這些治療，不知道哪一種應該先用。
+    src: [pdq-pheo, jes, nccn]
+treatments:
+  - kind: surgery
+    title: 手術切除
+    text: 6 公分以下、沒有侵犯周圍的嗜鉻細胞瘤，多半可以用腹腔鏡切除。有遺傳疾病、兩側都長的人，盡量保留部分腎上腺皮質，避免終身依賴類固醇。
+    src: [pdq-pheo]
+  - kind: targeted
+    title: Belzutifan
+    text: 擋住 HIF-2α 的口服藥。美國 2025 年 5 月核准，用於無法手術或轉移的病人。72 人的試驗中，26% 腫瘤明顯縮小，效果持續的時間中位數是 20.4 個月；60 位原本吃降血壓藥的人，32% 至少有一種藥減量一半以上。最常見的副作用是貧血，22% 的人達到嚴重程度（第 3 級）。試驗沒有對照組。
+    src: [fda-belz, belz-nejm]
+  - kind: targeted
+    title: Sunitinib
+    text: 第一個有隨機對照試驗證據的藥。78 人的 FIRSTMAPPP 試驗中，一年後病情沒有惡化的比例是 36%，安慰劑是 19%。常見的嚴重副作用是疲倦和高血壓。台灣的適應症沒有這種病，用在這裡屬於仿單外使用。
+    src: [firstmappp, tfda]
+  - kind: radioligand
+    title: 放射性藥物
+    text: 腫瘤會像吸收正腎上腺素那樣，把碘-131 MIBG 吸進去，再被輻射破壞。這類藥 Azedra 在 2018 年獲美國核准，但廠商在 2023 年宣布停產，只供應到 2024 年第一季。另一種做法是用鎦-177 DOTATATE 對準體抑素受體，屬於仿單外使用。
+    drugs: [lutetium-dotatate]
+    src: [pdq-pheo, pdq-gi, azedra-fda, azedra-stop, label-luta]
+taiwan:
+  - text: Belzutifan 在台灣 2026 年取得許可證，用途是腎細胞癌，和逢希伯-林道症候群相關的腎細胞癌、中樞神經血管母細胞瘤與胰臟神經內分泌瘤，不包括這種病。碘-123 MIBG 造影劑則已核准用來找嗜鉻細胞瘤。
+    src: [tfda]
+research:
+  - title: 鎦-177 放射性藥物
+    stage: phase2
+    text: 美國國家癌症研究所的二期試驗收了 36 位惡化中的病人，半年後 86% 沒有惡化，沒有惡化的時間中位數是 19.9 個月；帶有 SDH 變異的人效果較差（12.9 對 24.3 個月）。治療時 17% 的人突然大量放出荷爾蒙，血壓飆高，有些要在加護病房進行。試驗沒有對照組。
+    src: [lu-ppgl]
+  - title: α 粒子藥物 211At-MABG
+    stage: phase1
+    text: 日本團隊把 MIBG 上的碘換成砈-211，改放出射程短、破壞力強的 α 粒子。2026 年發表的第一個人體試驗只有 10 人，沒有出現限制劑量的毒性，12 週內 1 人腫瘤縮小、7 人穩定。下一步要測試多次給藥。
+    src: [mabg]
+genes:
+  - symbol: SDHB
+    text: 參與細胞製造能量。天生帶有變異的人容易長副神經節瘤，也較容易轉移。
+    src: [ml-sdhb, pdq-pheo]
+  - symbol: SDHD
+    text: 和 SDHB 是同一個酵素的零件。變異多造成頭頸部副神經節瘤，從父親遺傳來才會發病。
+    src: [ml-pgl]
+  - symbol: VHL
+    text: 變異造成逢希伯-林道症候群。長了嗜鉻細胞瘤的病人，一半以上兩側都長，但很少轉移。
+    src: [pdq-pheo]
+  - symbol: RET
+    text: 變異造成第二型多發性內分泌腫瘤，常同時有甲狀腺髓質癌。
+    src: [ml-ret, pdq-pheo, pdq-thy]
+  - symbol: NF1
+    text: 變異造成第一型神經纖維瘤病，嗜鉻細胞瘤是可能的表現之一。
+    src: [pdq-pheo]
+trials: { cond: pheochromocytoma OR paraganglioma }
+companies: [merck-msd, pfizer]
+related: [adrenocortical-carcinoma, thyroid-cancer, neuroendocrine-tumor, kidney-cancer, neuroblastoma]
+glossary: [hormone, radiopharmaceutical, targeted-therapy, control-group, placebo]
+sources:
+  - key: ml-pgl
+    title: "Hereditary paraganglioma-pheochromocytoma"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/genetics/condition/hereditary-paraganglioma-pheochromocytoma/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ml-sdhb
+    title: "SDHB gene"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/genetics/gene/sdhb/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ml-vhl
+    title: "VHL gene"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/genetics/gene/vhl/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: belz-nejm
+    title: "Belzutifan for Advanced Pheochromocytoma or Paraganglioma"
+    publisher: "New England Journal of Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41124218/"
+    type: paper
+    lang: en
+    published: "2025-11-20"
+    accessed: "2026-12-25"
+  - key: hpa
+    title: "112 年癌症登記報告"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733"
+    type: government
+    lang: zh-TW
+    published: "2025-12"
+    accessed: "2026-12-25"
+  - key: pdq-pheo
+    title: "Pheochromocytoma and Paraganglioma Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/pheochromocytoma/hp/pheochromocytoma-treatment-pdq"
+    type: government
+    lang: en
+    published: "2024-12-12"
+    accessed: "2026-12-25"
+  - key: ppgl-review
+    title: "Paraganglioma and phaeochromocytoma: a review of current guidelines and new diagnostic and therapeutic approaches"
+    publisher: "Endocrine-Related Cancer（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42820462/"
+    type: paper
+    lang: en
+    published: "2026-10-01"
+    accessed: "2026-12-25"
+  - key: acc-hered
+    title: "Hereditary Conditions Associated with Adrenocortical Carcinoma, Pheochromocytoma, and Other Adrenal Tumors: Genetic Testing and Management Recommendations"
+    publisher: "Endocrinology and Metabolism Clinics of North America（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42067272/"
+    type: paper
+    lang: en
+    published: "2026-06"
+    accessed: "2026-12-25"
+  - key: jes
+    title: "Japan Endocrine Society Clinical Practice Guideline for the Diagnosis and Management of Pheochromocytoma and Paraganglioma 2025"
+    publisher: "Endocrine Journal（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41083371/"
+    type: paper
+    lang: en
+    published: "2026-01-06"
+    accessed: "2026-12-25"
+  - key: nccn
+    title: "NCCN Guidelines® Insights: Neuroendocrine and Adrenal Tumors, Version 2.2026"
+    publisher: "Journal of the National Comprehensive Cancer Network"
+    url: "https://jnccn.org/view/journals/jnccn/24/12/article-e260056.xml"
+    type: paper
+    lang: en
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: fda-belz
+    title: "FDA approves belzutifan for pheochromocytoma or paraganglioma"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-approves-belzutifan-pheochromocytoma-or-paraganglioma"
+    type: regulator
+    lang: en
+    published: "2025-05-14"
+    accessed: "2026-12-25"
+  - key: firstmappp
+    title: "Sunitinib for metastatic progressive phaeochromocytomas and paragangliomas: results from FIRSTMAPPP"
+    publisher: "The Lancet（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38402886/"
+    type: paper
+    lang: en
+    published: "2024-03-16"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: pdq-gi
+    title: "Gastrointestinal Neuroendocrine Tumors Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/gi-neuroendocrine-tumors/hp/gi-neuroendocrine-treatment-pdq"
+    type: government
+    lang: en
+    published: "2025-05-09"
+    accessed: "2026-12-25"
+  - key: azedra-fda
+    title: "openFDA：Azedra（iobenguane I-131）核准與上市狀態（NDA209607）"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA209607%22"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: azedra-stop
+    title: "Important Update: AZEDRA (iobenguane I-131)"
+    publisher: "Pheo Para Alliance（病友團體）"
+    url: "https://pheopara.org/2023/08/important-update-azedra-iobenguane-i-131"
+    type: association
+    lang: en
+    published: "2023-08"
+    accessed: "2026-12-25"
+  - key: label-luta
+    title: "openFDA：Lutathera 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LUTATHERA%22&limit=1"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: lu-ppgl
+    title: "Phase II Study of 177Lu-DOTATATE for Progressive Metastatic Pheochromocytomas and Paragangliomas: Interim Analysis"
+    publisher: "Journal of Clinical Oncology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40829092/"
+    type: paper
+    lang: en
+    published: "2025-10"
+    accessed: "2026-12-25"
+  - key: mabg
+    title: "First-in-Human, Open-label, Single-Arm Phase I Study of [211At] meta-Astatobenzylguanidine in Patients with Pheochromocytoma or Paraganglioma"
+    publisher: "Clinical Cancer Research（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42490294/"
+    type: paper
+    lang: en
+    published: "2026-10-01"
+    accessed: "2026-12-25"
+  - key: ml-ret
+    title: "RET gene"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/genetics/gene/ret/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: pdq-thy
+    title: "Thyroid Cancer Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq"
+    type: government
+    lang: en
+    published: "2025-05-09"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: cancer-writer-15
+  checkedBy: cancer-checker-15
+  checkedOn: "2026-12-25"
+  notes: 更正台灣 109 人的涵蓋範圍（代碼包含副神經節瘤），刪去術前準備的天數，補上 VHL 來源與副作用程度

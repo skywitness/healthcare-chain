@@ -1,0 +1,532 @@
+kind: cancer
+nameZh: 攝護腺癌
+nameEn: Prostate cancer
+aliases: [前列腺癌, 去勢抗性攝護腺癌（CRPC）]
+group: urinary-men
+depth: full
+codes:
+  icd10: [C61]
+spot: m-torso-prostate
+picture: prostate
+oneLiner: 長在男性攝護腺的癌症，靠雄性素生長，很多長得慢，少數會跑到骨頭
+summary: 攝護腺是膀胱下方、大小像核桃的腺體，負責製造部分精液。這裡的癌細胞多半靠雄性素（男性荷爾蒙）生長，所以壓低雄性素是晚期治療的主軸。台灣男性 2023 年有 9,985 人確診，年齡中位數 72 歲。低風險的早期癌可以先定期追蹤，不急著治療。已經轉移的癌很難完全消除，但新型荷爾蒙藥、針對 DNA 修復弱點的 PARP 抑制劑，以及帶放射性的藥，讓治療選擇比過去多。
+mechanism:
+  text: 攝護腺細胞需要雄性素才能正常運作，主要的雄性素是睪丸製造的睪固酮。攝護腺癌細胞保留了這個習慣，雄性素會推動它生長。手術或藥物把雄性素壓低，癌細胞多半會先縮小或停下來。過一段時間，有些癌細胞學會在雄性素很低的環境裡繼續長，這時就稱為「去勢抗性」。癌細胞擴散時，最常跑到骨頭。
+  src: [pdq-patient, nci-prev, pdq, eau-tx]
+types:
+  - name: 腺癌
+    nameEn: Adenocarcinoma
+    text: 超過 95% 的攝護腺癌屬於這一型，從腺體組織長出來。病理醫師用葛里森分數（Gleason）描述細胞和正常組織差多少，分數愈高，通常愈具侵襲性。
+    src: [pdq]
+  - name: 神經內分泌型（小細胞型）
+    nameEn: Neuroendocrine prostate cancer
+    text: 少見，行為和小細胞肺癌相似。有的一開始就是這一型，有的在長期壓低雄性素後才轉變，估計占去勢抗性攝護腺癌的 15% 到 20%。
+    src: [eau-tx]
+  - name: 去勢敏感性（荷爾蒙敏感性）
+    nameEn: Castration-sensitive
+    text: 這是疾病狀態，不是細胞種類。「去勢」在這裡指用藥或手術把睪固酮壓到很低。癌細胞仍受雄性素控制，壓低雄性素有效。美國 FDA 在 2026 年換了一個新的正式名稱，指的是同一群病人。
+    src: [fda-psmaddition, pdq]
+  - name: 去勢抗性
+    nameEn: Castration-resistant（CRPC）
+    text: 睪固酮已經壓到很低，PSA 指數仍連續上升，或影像出現新病灶。治療要換方向，也要做基因檢測。
+    src: [eau-tx]
+  - name: 帶有 BRCA 等 DNA 修復基因變化
+    nameEn: HRR-mutated
+    text: 癌細胞修補 DNA 的能力變差，PARP 抑制劑可以利用這個弱點。美國一項多基因檢測中，10.9% 的病人帶有遺傳性的 DNA 修復基因致病變異，BRCA2 最多，占 4.5%。
+    src: [eau-epi, fda-amplitude]
+  - name: PTEN 缺失型
+    nameEn: PTEN-deficient
+    text: 腫瘤失去 PTEN 這種踩煞車的蛋白質。美國在 2026 年核准一個專門用在這群病人的合併治療，用藥前要先做組織染色檢查。
+    src: [fda-capi]
+causes:
+  - text: 年齡是最主要的因素。50 歲以前很少見，之後隨年紀增加。整理多項解剖研究的結果，80 歲以上男性約有 59% 攝護腺裡找得到癌細胞。
+    src: [nci-prev, eau-epi]
+  - text: 父親、兄弟或兒子得過攝護腺癌，風險比一般人高。同一家族裡的人數愈多，風險愈高。
+    src: [nci-prev, eau-epi]
+  - text: 遺傳到 BRCA2 的致病變異，風險約為一般人的 2.5 到 4.6 倍，而且比較容易是惡性度高的類型。HOXB13、CHEK2、ATM、BRCA1 和林奇氏症候群的基因也有關。
+    src: [eau-epi]
+  - text: 種族和地區有差別。美國的非裔男性較常得病，也較常因此死亡。東亞的發生率原本偏低，近年持續上升，一部分和 PSA 檢查做得多有關。
+    src: [nci-prev, eau-epi]
+  - text: 保健食品不能預防攝護腺癌。美國的大型試驗發現，單吃維生素 E 補充劑的男性，風險反而上升，停用後仍然如此。
+    src: [nci-prev]
+signs:
+  - text: 早期通常沒有症狀。腫瘤變大壓到尿道時，會出現尿流變弱、急尿、排尿要等很久、夜尿、尿不乾淨。這些表現更常來自良性的攝護腺肥大。
+    src: [pdq]
+  - text: 擴散到骨頭時，可能出現骨頭痛或病理性骨折（骨頭被癌細胞侵蝕，輕微外力就斷）。國健署提醒，排尿異常、夜尿頻繁或不明原因的骨骼疼痛，應及早就醫評估。
+    src: [pdq, hpa-2025]
+detection:
+  - text: 常用的起點是抽血驗 PSA（攝護腺特異抗原）和肛門指診。PSA 升高不等於癌症，攝護腺肥大和發炎也會讓它上升。確診要靠切片，用細針從會陰或直腸取出組織。
+    src: [pdq, pdq-patient, eau-dx]
+  - text: 切片前先做磁振造影（MRI），可以找出可疑位置，也能減少不必要的切片。風險較高的人，再用 PSMA 正子造影看有沒有擴散。PSMA 是多數攝護腺癌細胞表面的一種蛋白質，台灣在 2025 年 12 月核准了兩種這類造影劑。
+    src: [eau-guide1, eau-dx, tfda]
+  - text: PSA 篩檢能救人，但代價不小。歐洲 16 萬名 55 到 69 歲男性的隨機試驗追蹤 23 年，受邀篩檢的人死於攝護腺癌的比率低 13%。換算起來，每邀請 456 人篩檢，少一人死於這個病。確診人數同時多了 30%，其中有些癌症其實不會造成傷害。
+    src: [erspc]
+  - text: 該不該篩檢，各機構看法不同。國健署 2025 年引用的美國建議是：55 到 69 歲男性先和醫師談過利弊再決定，70 歲以上不建議。美國癌症協會 2026 年更新的指引比較積極：一般風險的男性 50 到 69 歲每 2 年驗一次 PSA，70 到 74 歲和醫師討論要不要繼續，75 歲以上一般不建議。
+    src: [hpa-2025, tvbs-2026]
+  - text: 台灣目前沒有攝護腺癌的公費篩檢。衛福部長 2026 年 7 月表示正在規劃，希望 2027 年推動，對象和方式還沒定。健保給付 PSA 檢查也有條件：滿 50 歲，或有家族史且滿 45 歲，還要加上超音波或指診發現攝護腺肥大、硬塊等情況。排尿功能障礙、治療後追蹤等另有規定。
+    src: [udn-2026, tvbs-2026]
+numbers:
+  - label: 台灣一年新診斷人數
+    value: 9,985 人
+    asOf: '2023'
+    src: registry
+    note: 只算男性。診斷年齡中位數 72 歲。
+    basis: official
+  - label: 台灣年齡標準化發生率
+    value: 每 10 萬名男性 43.91 人
+    asOf: '2023'
+    src: registry
+    note: 1979 年是 1.85 人。數字已經校正人口老化的影響。
+    basis: official
+  - label: 台灣一年死亡人數
+    value: 1,895 人
+    asOf: '2025'
+    src: death-114
+    note: 男性癌症死因第 5 位。標準化死亡率為每 10 萬名男性 7.5 人，比前一年低 3.8%。
+    basis: official
+  - label: 台灣初次確診就是第四期的比例
+    value: 28.06%
+    asOf: '2026'
+    src: udn-lu
+    note: 台灣泌尿科醫學會 2026 年 5 月記者會的說法，由媒體轉述，報導沒有寫是哪一年的資料。
+    basis: media
+  - label: 美國 5 年相對存活率：診斷時還沒遠處轉移
+    value: 約 100%
+    asOf: '2022'
+    src: seer
+    note: 美國 SEER 登記，2016 到 2022 年確診的男性，局部與區域期別都是 100%。相對存活率是和同年齡一般人相比。
+    basis: official
+  - label: 美國 5 年相對存活率：診斷時已遠處轉移
+    value: 40.1%
+    asOf: '2022'
+    src: seer
+    note: 美國 SEER 登記，2016 到 2022 年確診。診斷時已轉移的約占 9%。
+    basis: official
+care:
+  - when: 低風險的早期癌
+    text: 歐洲泌尿科醫學會 2026 年指引以「積極監測」為標準做法：定期驗 PSA、做指診和重複切片，等癌症有變化再治療。英國的 ProtecT 試驗把 1,643 人隨機分成監測、手術或放射線，15 年後死於攝護腺癌的比例是 3.1%、2.2% 和 2.9%，沒有明顯差別；但監測組出現轉移的比例較高，為 9.4%，另外兩組約 5%。這個試驗有三分之一以上的人其實是中、高風險。
+    src: [eau-tx, eau-guide1, protect]
+  - when: 中、高風險但還沒轉移
+    text: 主要選擇是切除攝護腺，或放射線治療。放射線常搭配壓低雄性素的藥。高風險的人用藥時間較長，有些還會加上 abiraterone。選哪一種，要看年紀、其他疾病，以及能不能接受尿失禁、勃起功能受損或腸道方面的副作用。
+    src: [eau-tx, pdq]
+  - when: 治療後 PSA 又上升
+    text: 這叫生化復發，影像上不一定看得到病灶。手術後復發的人，常用放射線補救。PSMA 正子造影可以幫忙找出位置。PSA 上升很慢的人可以先觀察；上升快、轉移風險高的人，可能用 enzalutamide 等荷爾蒙藥。
+    src: [eau-tx, tfda]
+  - when: 已轉移，仍受荷爾蒙控制
+    text: 現在的標準是一開始就合併治療：壓低雄性素，再加一種新型荷爾蒙藥。單用壓低雄性素的做法，只留給身體無法承受的人。轉移多的病人可以再加化療 docetaxel。轉移少的人，在攝護腺本身做放射線也有幫助。
+    src: [eau-tx, pdq]
+  - when: 去勢抗性，已轉移
+    text: 醫師會看之前用過什麼藥、轉移在哪裡，再加上基因檢測結果來選。已經用過一種新型荷爾蒙藥的人，指引不建議再換另一種，因為兩種藥常會一起失效；化療（docetaxel、cabazitaxel）是指引列出的主要選項。只有骨頭轉移的人可能用鐳-223，腫瘤帶有 PSMA 的人可能用鎦-177 PSMA 放射性藥物，帶有 BRCA 等變化的人可用 PARP 抑制劑。目標是延長生命和控制症狀，不是完全清除。
+    src: [eau-tx, pdq]
+treatments:
+  - kind: watch
+    title: 積極監測
+    text: 適合低風險的人。它不是放著不管，而是按計畫追蹤，發現癌症變得活躍就轉為治療。好處是避開或延後手術與放射線的副作用。年紀大或有其他重病的人，則可能採用「觀察等待」，有症狀才處理。
+    src: [pdq, eau-tx]
+  - kind: surgery
+    title: 攝護腺根除手術
+    text: 把整個攝護腺連同精囊拿掉，常以機器手臂或腹腔鏡進行。適合預期還能活十年以上、癌症還在局部的人。主要的長期問題是尿失禁和勃起功能障礙。
+    src: [pdq, eau-tx]
+  - kind: radiation
+    title: 放射線治療
+    text: 從體外照射，或把小顆放射源放進攝護腺（近接治療）。中、高風險的人常同時壓低雄性素。可能影響排尿、排便和性功能，有些副作用多年後才出現。對轉移到骨頭的疼痛，放射線也能緩解。
+    src: [pdq, eau-tx]
+  - kind: hormone
+    title: 壓低雄性素與新型荷爾蒙藥
+    text: 基礎是用針劑或切除睪丸，讓睪固酮降到很低。新型荷爾蒙藥再多擋一層：abiraterone 減少雄性素的製造，enzalutamide、apalutamide、darolutamide 占住雄性素受體。常見副作用有熱潮紅、性慾與性功能下降、骨骼變弱。
+    drugs: [enzalutamide]
+    src: [pdq, pdq-patient, tfda]
+  - kind: chemo
+    title: 化學治療
+    text: 對去勢抗性的病人，docetaxel 比舊的化療藥 mitoxantrone 更能延長存活。用過它仍惡化的人，可以換 cabazitaxel。轉移多、身體狀況允許的人，也會在一開始就把 docetaxel 加進荷爾蒙治療。要注意白血球低下和感染。
+    src: [pdq, eau-tx]
+  - kind: targeted
+    title: PARP 抑制劑
+    text: 用在帶有 BRCA 等 DNA 修復基因變化的人。癌細胞已經少一套修補工具，藥物再擋住另一套，細胞就撐不住。代表藥物有 olaparib、niraparib、talazoparib、rucaparib，前三種在台灣有許可證。貧血常見，少數人會出現血液方面的癌症。
+    drugs: [olaparib]
+    src: [pdq, tfda, fda-tala3]
+  - kind: radioligand
+    title: 帶放射性的藥物
+    text: 鎦-177 PSMA 會抓住癌細胞表面的 PSMA，在旁邊放出輻射，用之前要先以正子造影確認腫瘤有這個標記。鐳-223 則會集中到骨頭轉移的地方。台灣兩種都有許可證。常見問題是口乾、疲倦、噁心和貧血。
+    drugs: [lutetium-vipivotide-tetraxetan]
+    src: [pdq, tfda]
+  - kind: supportive
+    title: 保護骨頭
+    text: 長期壓低雄性素會讓骨質流失，骨頭轉移也會造成骨折。指引建議在開始長期治療時檢查骨質，合併治療的人加上保護骨頭的藥，例如 denosumab 或雙磷酸鹽類。用這些藥時要補充鈣和維生素 D，並追蹤血鈣，避免血鈣過低。
+    drugs: [denosumab]
+    src: [eau-tx]
+taiwan:
+  - text: 新型荷爾蒙藥有條件給付，要先通過審查。依健保署 2026-11-23 版規定，轉移但仍受荷爾蒙控制的人，要符合「高風險」條件；生化復發還沒轉移的用途沒有列入。abiraterone、apalutamide、darolutamide、enzalutamide 原則上每人終生只給付其中一種。
+    src: [nhi-954, nhi-990]
+  - text: PARP 抑制劑對攝護腺癌的給付只列 olaparib，而且要有 BRCA1 或 BRCA2 變化，用於去勢抗性且已轉移的人。cabazitaxel 在 2026 年 8 月納入給付。鐳-223 給付用於有症狀的骨轉移、還沒有內臟轉移的人，不能和 abiraterone、enzalutamide 併用。
+    src: [nhi-985, nhi-9137, nhi-968]
+  - text: 鎦-177 PSMA 藥物在台灣有許可證，限已轉移、去勢抗性、腫瘤帶有 PSMA，而且用過新型荷爾蒙藥的人，還要用過化療或適合延後化療。台灣泌尿科醫學會 2026 年 5 月表示，它還沒有健保給付。美國 2026 年核准的更早期用途，台灣許可證還沒列入。
+    src: [tfda, udn-lu, fda-psmaddition]
+research:
+  - title: 把放射性藥物提早到第一步
+    stage: new
+    text: PSMAddition 三期試驗收了 1,144 名已轉移、仍受荷爾蒙控制、腫瘤帶有 PSMA 的病人。在荷爾蒙治療之外再加鎦-177 PSMA，影像惡化或死亡的風險比單用荷爾蒙治療低 28%。美國 FDA 在 2026 年 7 月 31 日核准。是否活得更久，資料還不成熟。要多承受骨髓抑制、腎毒性和輻射暴露。台灣還沒核准這個用途。
+    src: [fda-psmaddition, tfda]
+  - title: 依基因分組的早期合併治療
+    stage: new
+    text: 美國近一年核准三個組合，用在已轉移、仍受荷爾蒙控制的病人。niraparib 加 abiraterone 限 BRCA2 變化；talazoparib 加 enzalutamide 限修復基因變化（TALAPRO-3，599 人，惡化或死亡的風險比安慰劑組低 52%）；capivasertib 加 abiraterone 限 PTEN 缺失（1,012 人，33.2 對 25.7 個月）。最後一項差距較小。後兩項是否活得更久，資料還不成熟。PARP 抑制劑可能抑制骨髓，capivasertib 可能造成高血糖和腹瀉。台灣許可證目前只列入第一個組合（BRCA1 或 BRCA2 變化）。
+    src: [fda-amplitude, fda-tala3, fda-capi, tfda]
+  - title: 雙特異抗體 xaluritamig
+    stage: phase3
+    text: 這是把免疫細胞拉到癌細胞旁邊的做法。xaluritamig 一端抓住癌細胞的 STEAP1，另一端抓住 T 細胞，讓 T 細胞動手攻擊。首次人體試驗的 97 人中，49% 的人 PSA 降了一半以上，但 72% 出現細胞激素釋放症候群，也就是免疫反應過強引起的全身不適。兩項三期試驗進行中，台灣都有試驗點，還沒有結果。
+    src: [xalu-p1, nct06691984, nct07213674]
+  - title: α 粒子放射性藥物：錒-225 PSMA
+    stage: phase3
+    text: α 粒子的能量高、射程短，照到的範圍更小。一期試驗 AcTION 在 2026 年發表，101 人分成三組，PSA 減半的比例從 52.5%（用過鎦-177 的人）到 85.2%（治療經驗較少的人），但約九成以上的人口乾。沒有對照組，還不能說比現有藥物好。三期試驗 AcTFirst 正在收案，包括台灣，預計 2028 年完成主要資料收集。
+    src: [action-2026, nct06855277, pdq]
+  - title: EZH2 抑制劑加荷爾蒙藥
+    stage: phase3
+    text: EZH2 這個蛋白質會幫癌細胞生長和存活。mevrometostat 擋住它，再和 enzalutamide 併用。一期試驗中，併用的效果看起來比單用 enzalutamide 好。MEVPRO-1 與 MEVPRO-2 兩項三期試驗共約 1,500 人，都已停止收案，台灣有參加，預計 2027 年有主要結果。
+    src: [mevpro, nct06551324, nct06629779]
+  - title: 免疫檢查點抑制劑加化療：失敗
+    stage: phase3
+    text: CheckMate 7DX 三期試驗把 1,030 名去勢抗性病人分成兩組，都用 docetaxel，一組再加 nivolumab。整體存活中位數是 18.7 個月，對照組 18.9 個月，沒有好處，嚴重副作用還比較多。作者認為，不該把這類組合用在沒有篩選過的病人。
+    src: [cm7dx]
+genes:
+  - symbol: BRCA2
+    text: 負責修補 DNA。遺傳到致病變異的男性，風險約為一般人的 2.5 到 4.6 倍，也能用來挑選適合 PARP 抑制劑的人。
+    src: [eau-epi]
+  - symbol: AR
+    text: 做出雄性素受體，是攝護腺癌生長的主要開關。enzalutamide、apalutamide 等藥就是擋住它。
+    src: [pdq]
+  - symbol: PTEN
+    text: 平常替細胞生長踩煞車。腫瘤失去它時，美國已核准 capivasertib 合併治療。
+    src: [fda-capi]
+  - symbol: ATM
+    text: 參與 DNA 修補，約 1.8% 的病人帶有遺傳性變異。rucaparib 的試驗中，這群人沒有看到明顯好處。
+    src: [eau-epi, fda-ruca]
+  - symbol: CHEK2
+    text: 參與 DNA 損傷的檢查。美國的多基因檢測中，約 2.2% 的病人帶有遺傳性致病變異。
+    src: [eau-epi]
+  - symbol: HOXB13
+    text: 帶有這個基因少見遺傳變異的男性，得攝護腺癌的機會明顯較高，研究估計的勝算比是 3.4 到 7.9。
+    src: [eau-epi]
+  - symbol: ERG
+    text: 常和別的基因接在一起，形成融合基因。癌症基因體圖譜（TCGA）分析 333 個攝護腺原發腫瘤，把其中 74% 歸成七種分子類型，ERG 融合是其中一種。
+    src: [tcga]
+registry: 攝護腺
+trials:
+  cond: prostate cancer
+companies: [novartis, astellas, pfizer, astrazeneca, johnson-johnson, bayer, amgen]
+related: [bladder-cancer, kidney-cancer, testicular-cancer, penile-cancer]
+glossary: [hormone, receptor, radiopharmaceutical, targeted-therapy, biomarker, false-positive, overall-survival, bispecific-antibody]
+sources:
+  - key: pdq
+    title: Prostate Cancer Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/prostate/hp/prostate-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-05-14'
+    accessed: '2026-12-25'
+  - key: pdq-patient
+    title: Prostate Cancer Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/prostate/patient/prostate-treatment-pdq
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nci-prev
+    title: Prostate Cancer Prevention (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/prostate/patient/prostate-prevention-pdq
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: eau-epi
+    title: 'EAU Guidelines on Prostate Cancer: Epidemiology and Aetiology'
+    publisher: 歐洲泌尿科醫學會（EAU）
+    url: https://uroweb.org/guidelines/prostate-cancer/chapter/epidemiology-and-aetiology
+    type: association
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: eau-dx
+    title: 'EAU Guidelines on Prostate Cancer: Diagnostic Evaluation'
+    publisher: 歐洲泌尿科醫學會（EAU）
+    url: https://uroweb.org/guidelines/prostate-cancer/chapter/diagnostic-evaluation
+    type: association
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: eau-tx
+    title: 'EAU Guidelines on Prostate Cancer: Treatment'
+    publisher: 歐洲泌尿科醫學會（EAU）
+    url: https://uroweb.org/guidelines/prostate-cancer/chapter/treatment
+    type: association
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: eau-guide1
+    title: 'EAU-EANM-ESTRO-ESUR-ISUP-SIOG Guidelines on Prostate Cancer-2026 Update. Part I: Screening, Diagnosis, and Local Treatment with Curative Intent'
+    publisher: European Urology
+    url: https://pubmed.ncbi.nlm.nih.gov/42457454/
+    type: paper
+    lang: en
+    published: '2026-09'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: hpa-2025
+    title: 攝護腺癌為男性常見癌症　出現異常症狀應及早就醫
+    publisher: 衛生福利部國民健康署
+    url: https://mohw.gov.tw/cp-16-84354-1.html
+    type: government
+    lang: zh-TW
+    published: '2025-10-30'
+    accessed: '2026-12-25'
+  - key: udn-2026
+    title: 攝護腺癌每年增9000人 石崇良：今年底提出公費篩檢計畫…盼明年上路
+    publisher: 聯合新聞網
+    url: https://udn.com/news/story/7266/9661037
+    type: news
+    lang: zh-TW
+    published: '2026-07-30'
+    accessed: '2026-12-25'
+  - key: tvbs-2026
+    title: 睽違16年 攝護腺癌篩檢指引大翻轉！美癌症協會：50歲起每2年驗PSA攝護腺癌
+    publisher: TVBS 健康
+    url: https://health.tvbs.com.tw/cancer/367511
+    type: news
+    lang: zh-TW
+    published: '2026-11-17'
+    accessed: '2026-12-25'
+    note: 美國癌症協會 2026 年指引與健保給付 PSA 的條件，由台大醫院泌尿部主任闕士傑說明。
+  - key: erspc
+    title: European Study of Prostate Cancer Screening - 23-Year Follow-up
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/41160819/
+    type: paper
+    lang: en
+    published: '2025-10-30'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: protect
+    title: Fifteen-Year Outcomes after Monitoring, Surgery, or Radiotherapy for Prostate Cancer
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/36912538/
+    type: paper
+    lang: en
+    published: '2023-04-27'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: death-114
+    title: 114 年死因統計結果分析
+    publisher: 衛生福利部統計處
+    url: https://www.mohw.gov.tw/dl-100916-73f4ce53-0d62-4d3e-86bf-0f0af23e9349.html
+    type: government
+    lang: zh-TW
+    published: '2026-06-22'
+    accessed: '2026-12-25'
+  - key: seer
+    title: 'Cancer Stat Facts: Prostate Cancer'
+    publisher: 美國國家癌症研究所 SEER
+    url: https://seer.cancer.gov/statfacts/html/prost.html
+    type: government
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: nhi-954
+    title: 藥品給付規定 9.54 Enzalutamide（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.54
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
+  - key: nhi-990
+    title: 藥品給付規定 9.90 Apalutamide（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.90
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文。darolutamide 見 9.94：https://nhi.hematology.tw/d/9.94 ；abiraterone 見 9.49：https://nhi.hematology.tw/d/9.49
+  - key: nhi-985
+    title: 藥品給付規定 9.85 PARP 抑制劑（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.85
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文。
+  - key: nhi-9137
+    title: 藥品給付規定 9.137 Cabazitaxel（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.137
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，自 115 年 8 月 1 日起給付。
+  - key: nhi-968
+    title: 藥品給付規定 9.68 Radium-223（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.68
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文。
+  - key: udn-lu
+    title: 近3成攝護腺癌晚期確診 篩檢、標靶治療應給付
+    publisher: 聯合新聞網（台灣醒報）
+    url: https://udn.com/news/story/6649/9526416
+    type: news
+    lang: zh-TW
+    published: '2026-05-26'
+    accessed: '2026-12-25'
+  - key: fda-psmaddition
+    title: FDA approves lutetium Lu 177 vipivotide tetraxetan with androgen receptor pathway inhibitor therapy for metastatic androgen pathway modulation-naïve or -sensitive prostate cancer
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-lutetium-lu-177-vipivotide-tetraxetan-androgen-receptor-pathway-inhibitor-therapy
+    type: regulator
+    lang: en
+    published: '2026-07-31'
+    accessed: '2026-12-25'
+  - key: fda-capi
+    title: FDA approves capivasertib with abiraterone and prednisone for PTEN-deficient androgen pathway modulation-naïve or -sensitive prostate cancer
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-capivasertib-abiraterone-and-prednisone-pten-deficient-androgen-pathway-modulation
+    type: regulator
+    lang: en
+    published: '2026-06-12'
+    accessed: '2026-12-25'
+  - key: fda-tala3
+    title: FDA approves talazoparib with enzalutamide for metastatic androgen pathway modulation-naïve or -sensitive prostate cancer with HRR gene mutations
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-talazoparib-enzalutamide-metastatic-androgen-pathway-modulation-naive-or-sensitive
+    type: regulator
+    lang: en
+    published: '2026-10-26'
+    accessed: '2026-12-25'
+  - key: fda-amplitude
+    title: FDA approves niraparib and abiraterone acetate plus prednisone for BRCA2-mutated metastatic castration-sensitive prostate cancer
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-niraparib-and-abiraterone-acetate-plus-prednisone-brca2-mutated-metastatic-castration
+    type: regulator
+    lang: en
+    published: '2025-12-12'
+    accessed: '2026-12-25'
+  - key: fda-ruca
+    title: FDA grants regular approval to rucaparib for metastatic castration-resistant prostate cancer
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-grants-regular-approval-rucaparib-metastatic-castration-resistant-prostate-cancer
+    type: regulator
+    lang: en
+    published: '2025-12-17'
+    accessed: '2026-12-25'
+  - key: xalu-p1
+    title: 'Xaluritamig, a STEAP1 × CD3 XmAb 2+1 Immune Therapy for Metastatic Castration-Resistant Prostate Cancer: Results from Dose Exploration in a First-in-Human Study'
+    publisher: Cancer Discovery
+    url: https://pubmed.ncbi.nlm.nih.gov/37861461/
+    type: paper
+    lang: en
+    published: '2024-01-12'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: nct06691984
+    title: Xaluritamig 對 cabazitaxel 或第二種荷爾蒙藥的三期試驗（NCT06691984）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06691984
+    type: registry
+    lang: en
+    published: '2026-05-15'
+    accessed: '2026-12-25'
+  - key: nct07213674
+    title: Xaluritamig 加 abiraterone 的三期試驗（NCT07213674）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07213674
+    type: registry
+    lang: en
+    published: '2026-10-20'
+    accessed: '2026-12-25'
+  - key: action-2026
+    title: Phase 1 AcTION trial establishes RP2D for 225Ac-PSMA-617
+    publisher: Urology Times
+    url: https://www.urologytimes.com/view/phase-1-action-trial-establishes-rp2d-for-225ac-psma-617
+    type: news
+    lang: en
+    published: '2026-06-02'
+    accessed: '2026-12-25'
+  - key: nct06855277
+    title: AcTFirst（NCT06855277）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06855277
+    type: registry
+    lang: en
+    published: '2026-12-10'
+    accessed: '2026-12-25'
+  - key: mevpro
+    title: 'Phase III randomized studies of mevrometostat and enzalutamide in metastatic prostate cancer (MEVPRO-1 and MEVPRO-2): trial protocols'
+    publisher: Future Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42108644/
+    type: paper
+    lang: en
+    published: '2026-05'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: nct06551324
+    title: MEVPRO-1（NCT06551324）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06551324
+    type: registry
+    lang: en
+    published: '2026-10-30'
+    accessed: '2026-12-25'
+  - key: nct06629779
+    title: MEVPRO-2（NCT06629779）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06629779
+    type: registry
+    lang: en
+    published: '2026-11-18'
+    accessed: '2026-12-25'
+  - key: cm7dx
+    title: 'Nivolumab plus docetaxel versus placebo plus docetaxel for androgen receptor pathway inhibitor-pretreated and chemotherapy-naive metastatic castration-resistant prostate cancer (CheckMate 7DX): a double-blind, randomised, phase 3 trial'
+    publisher: The Lancet Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/41449150/
+    type: paper
+    lang: en
+    published: '2026-01'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: tcga
+    title: The Molecular Taxonomy of Primary Prostate Cancer
+    publisher: Cell
+    url: https://pubmed.ncbi.nlm.nih.gov/26544944/
+    type: paper
+    lang: en
+    published: '2015-11-05'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-6
+  checkedBy: cancer-checker-6
+  checkedOn: '2026-12-25'
+  notes: 重查 37 筆來源。更正 DNA 修復基因變異比例（15.6% 改 10.9%）、去勢抗性的用藥順序、補鈣說明與 TCGA 分型說法；刪去沒有依據的「第一個」與解剖研究的推論；補上美國癌症協會 2026 年新指引、台灣第四期比例、鎦-177 藥物的台灣條件。

@@ -307,3 +307,44 @@
     background: white;
   }
 }
+
+/* Pictures that come in a light and a dark version */
+.only-dark {
+  display: none;
+}
+:root[data-theme='dark'] .only-dark {
+  display: revert;
+}
+:root[data-theme='dark'] .only-light {
+  display: none;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .only-dark {
+    display: revert;
+  }
+  :root:not([data-theme='light']) .only-light {
+    display: none;
+  }
+}
+
+/* The glass body with one organ lit (components/anatomy/BodySpot.astro) and organ close-ups */
+.bspot {
+  position: relative;
+}
+.bspot > div {
+  position: absolute;
+  inset: 0;
+}
+.bspot img:first-child {
+  inline-size: 100%;
+  block-size: 100%;
+}
+.bspot .bspot__on {
+  position: absolute;
+  max-inline-size: none;
+  block-size: auto;
+}
+.organ img {
+  inline-size: 100%;
+  block-size: auto;
+}

@@ -1,0 +1,592 @@
+kind: cancer
+nameZh: 胰臟癌
+nameEn: Pancreatic cancer
+aliases: [胰腺癌, 胰管腺癌, 胰臟導管腺癌, PDAC]
+group: digestive
+depth: full
+codes:
+  icd10: [C25]
+spot: m-torso-pancreas
+picture: pancreas
+oneLiner: 胰管細胞長出的癌，早期少有症狀，發現時常常已經擴散
+summary: 胰臟在胃的後方，負責做消化液和胰島素。約九成的胰臟癌長在輸送消化液的胰管，叫做導管腺癌，一般說的胰臟癌就是它。它早期幾乎沒有症狀，只有少數人發現時還能開刀。目前有機會治好的做法是手術加化療；已經轉移的，以多種化療藥合用為主。超過九成的病人帶有 KRAS 突變，對準它的藥 daraxonrasib 在 2026 年 8 月於美國核准，台灣還沒有核准。
+mechanism:
+  text: KRAS 是叫細胞分裂的開關，平常會自己關掉。超過 90% 的胰臟癌帶有 KRAS 突變，開關一直開著，細胞就不停分裂。這種癌周圍還長滿緻密的纖維組織，藥物不容易進去，免疫系統也較難認出癌細胞，這是它難治的原因之一。胰臟藏在腹腔深處，也讓癌不容易早期發現。
+  src: [ml-kras, nci-research, pdq]
+types:
+  - name: 導管腺癌
+    nameEn: Pancreatic ductal adenocarcinoma
+    text: 約占九成，從胰管的細胞長出來。本頁的治療和研究主要在講這一型。
+    src: [nci-what]
+  - name: 腺鱗癌
+    nameEn: Adenosquamous carcinoma
+    text: 很少見，診斷時多半已是晚期，預後差。用藥和導管腺癌相同。
+    src: [nci-what]
+  - name: 腺泡細胞癌與膠樣癌
+    nameEn: Acinar cell carcinoma; colloid carcinoma
+    text: 兩種都少見。前者來自製造消化酵素的細胞，後者會產生大量黏液。膠樣癌的預後比導管腺癌好，腺泡細胞癌也可能較好。
+    src: [nci-what]
+  - name: 實質性偽乳突瘤
+    nameEn: Solid pseudopapillary tumor
+    text: 多見於年輕女性，長得慢，很少轉移，預後通常良好。
+    src: [nci-what]
+  - name: 帶有遺傳性 BRCA 變異
+    nameEn: Germline BRCA1/2-mutated
+    text: 約 4% 到 8% 的病人天生帶有 BRCA1 或 BRCA2 變異，修補 DNA 的能力較差。這類腫瘤對含鉑化療的反應較好，也可能用到 PARP 抑制劑。
+    src: [pdq]
+  - name: 微衛星不穩定（MSI-H／dMMR）
+    nameEn: Microsatellite instability-high
+    text: 約占 1% 到 3%，細胞修補 DNA 錯誤的功能壞掉，可能適合免疫治療。
+    src: [nci-research]
+  - name: 胰臟神經內分泌瘤
+    nameEn: Pancreatic neuroendocrine tumor
+    text: 長在製造荷爾蒙的細胞。成因、治療和預後都和胰臟癌很不一樣，要看成另一種病。
+    src: [nci-what]
+causes:
+  - text: 吸菸是主要的危險因子。菸裡的有害物質會傷害胰臟細胞的 DNA。
+    src: [nci-causes]
+  - text: 年齡愈大，風險愈高，在美國將近三分之二的病人診斷時已滿 65 歲。
+    src: [nci-causes]
+  - text: 最多約 10% 的胰臟癌和遺傳有關，牽涉的基因包括 BRCA1、BRCA2、PALB2、ATM、CDKN2A 和 STK11。父母或手足得過胰臟癌的人，風險也較高。
+    src: [nci-causes]
+  - text: 糖尿病、慢性胰臟炎和肥胖都會提高風險。長期大量喝酒可能引起慢性胰臟炎，間接增加風險。
+    src: [nci-causes]
+signs:
+  - text: 早期沒有明顯症狀，多半等到擴散後才出現。常見的有上腹部或背部疼痛、不明原因的體重減輕、食慾變差、疲倦、噁心和脹氣。
+    src: [nci-symptoms]
+  - text: 腫瘤壓住膽管時，皮膚和眼白會變黃，尿色變深，大便變淺，皮膚發癢。
+    src: [nci-symptoms, nci-diagnosis]
+  - text: 沒有肥胖、家族史等危險因子的人突然得到糖尿病，偶爾是胰臟癌的線索，但大多數新診斷的糖尿病和胰臟癌無關。美國的資料是，新診斷糖尿病的人約 1% 在三年內發現胰臟癌。
+    src: [nci-symptoms, nci-research]
+detection:
+  - text: 一般人不建議做胰臟癌篩檢，因為還沒有標準的篩檢方法。台灣的公費癌症篩檢目前也沒有這一項。
+    src: [nci-screening, hpa-screen, tvbs]
+  - text: 家族中有兩位以上近親得病，或帶有特定遺傳變異的人，美國建議定期用影像追蹤。CAPS5 研究追蹤 1,461 名高風險的人，在追蹤中發現的 9 例胰臟癌，有 7 例還在第一期。這是觀察性研究，沒有和不追蹤的人隨機比較。
+    src: [nci-screening, caps5]
+  - text: 診斷靠電腦斷層、磁振造影和內視鏡超音波，再用細針取出組織確認。影像也用來判斷腫瘤有沒有包住大血管、能不能切除。
+    src: [nci-diagnosis, pdq]
+  - text: 抽血驗 CA 19-9 可以幫忙追蹤病情，但不能單獨用來診斷。約一成的病人天生做不出 CA 19-9。國衛院團隊在 2026 年發現，數值極低的病人，存活時間和數值很高的人差不多短，所以數值低不一定代表安全。
+    src: [nhri, pdq]
+numbers:
+  - label: 台灣一年新診斷人數
+    value: 3,427 人
+    asOf: "2023"
+    src: registry
+    basis: official
+    note: 男性 1,794 人，女性 1,633 人。依部位統計，沒有區分細胞類型
+  - label: 台灣年齡標準化發生率
+    value: 每 10 萬人 7.53 人
+    asOf: "2023"
+    src: registry
+    basis: official
+    note: 1979 年是每 10 萬人 1.11 人
+  - label: 台灣癌症死因排名
+    value: 第 7 名
+    asOf: "2025"
+    src: mohw-death
+    basis: official
+    note: 標準化死亡率比前一年上升，同時上升的還有肺癌和卵巢癌
+  - label: 美國 5 年相對存活率
+    value: 局限在胰臟 43.6%，擴散到附近淋巴結 17.0%，遠端轉移 3.4%
+    asOf: "2022"
+    src: seer
+    basis: official
+    note: 美國 SEER 資料，2016–2022 年診斷的病人，不是台灣數字。全部期別合計 13.7%
+  - label: 美國病人診斷時已遠端轉移
+    value: 51%
+    asOf: "2022"
+    src: seer
+    basis: official
+    note: 局限在胰臟的只有 15%
+care:
+  - when: 可以切除
+    text: 先開刀，恢復後做化療降低復發。493 人的 PRODIGE-24 試驗中，四種藥合用的 FOLFIRINOX，整體存活時間中位數（一半的人活得比這更久）是 53.5 個月，只用 gemcitabine 是 35.5 個月；5 年存活率是 43.2% 對 31.4%。代價是第 3、4 級副作用較多，是 75.9% 對 52.9%。亞洲也常用口服的 S-1。
+    src: [pdq]
+  - when: 邊緣可切除（腫瘤貼近血管）
+    text: 多數指引建議先做化療，有時加放射治療，讓腫瘤縮小再開刀，提高切乾淨的機會。可以直接開刀的人要不要也先化療，研究結果還不一致。
+    src: [pdq, norpact, cassandra]
+  - when: 局部晚期，包住大血管
+    text: 以化療為主，用藥和轉移時相同。沒有惡化的人，可能再加化療合併放射治療，不過好處仍有爭議。少數人治療後可以重新評估手術。
+    src: [pdq]
+  - when: 轉移，第一次用藥
+    text: 體力好的人用多種化療藥。FOLFIRINOX 的整體存活時間中位數是 11.1 個月，單用 gemcitabine 是 6.8 個月（342 人），但毒性較強。另一種組合 NALIRIFOX 是 11.1 個月，nab-paclitaxel 加 gemcitabine 是 9.2 個月（770 人），前者腹瀉較多，後者血球減少較多。
+    src: [pdq]
+  - when: 第一線治療後惡化
+    text: 用過 gemcitabine 的人，可用微脂體 irinotecan 加 5-FU。美國在 2026 年 8 月核准 RAS 抑制劑 daraxonrasib，用於已接受過全身性治療、或不適合多種藥合用的轉移病人；台灣還沒有核准。這時也會看基因檢測的結果，找出少數有對應藥物的人。
+    src: [pdq, fda-dara, tfda]
+  - when: 減輕症狀
+    text: 膽管或十二指腸被堵住時，可以用內視鏡放支架或手術繞道。消化酵素不足的人可補充酵素，幫助吸收營養。嚴重的腹痛可以做神經阻斷。
+    src: [pdq, nci-treatment]
+treatments:
+  - kind: surgery
+    title: 胰臟切除手術
+    text: 腫瘤在胰頭時，要切除胰頭、膽囊，以及部分的小腸、膽管和胃，再重新接好，叫做胰十二指腸切除術（Whipple 手術）。在體部或尾部，則切除那一段，有時連脾臟一起。手術複雜，美國的研究發現，常做這種手術的醫院死亡率較低。
+    src: [nci-treatment, pdq]
+  - kind: chemo
+    title: 多種化療藥合用
+    text: FOLFIRINOX 由 5-FU、leucovorin、irinotecan 和 oxaliplatin 組成；NALIRIFOX 把其中的 irinotecan 包進微脂體，讓藥較容易留在腫瘤裡；另一種是 gemcitabine 加 nab-paclitaxel。常見副作用是白血球低下、腹瀉、疲倦和手腳發麻。
+    src: [pdq]
+  - kind: targeted
+    title: RAS 抑制劑
+    text: Daraxonrasib 是口服藥，卡住處於開啟狀態的 RAS 蛋白。500 人的 RASolute 302 三期試驗中，用過一種化療的病人改吃這個藥，整體存活時間中位數是 13.2 個月，化療是 6.7 個月。第 3 級以上不良事件是 61.8% 對 69.6%。皮疹、口腔潰瘍和腹瀉要特別注意，仿單也警告腸胃穿孔和間質性肺病。
+    src: [rasolute302, fda-dara, nci-treatment]
+  - kind: targeted
+    title: PARP 抑制劑
+    text: Olaparib 阻斷癌細胞修補 DNA 的另一條路，用於帶有遺傳性 BRCA 變異、含鉑化療後沒有惡化的轉移病人。154 人的 POLO 試驗中，病情沒有惡化的時間中位數是 7.4 個月，安慰劑是 3.8 個月；但整體存活時間沒有差別（18.9 對 18.1 個月），嚴重副作用也較多（40% 對 23%）。
+    drugs: [olaparib]
+    src: [pdq]
+  - kind: immuno
+    title: 免疫檢查點抑制劑
+    text: 對多數胰臟癌沒有效。只有微衛星不穩定、錯配修復缺陷或突變量很高的少數人，才可能考慮 pembrolizumab 等藥。台灣核准 pembrolizumab 用於這類治療後惡化、沒有其他合適選擇的實體腫瘤，但健保列出的用途沒有胰臟癌。
+    drugs: [pembrolizumab]
+    src: [nci-treatment, nci-research, tfda, nhi-ici]
+  - kind: targeted
+    title: NRG1 基因融合的藥
+    text: Zenocutuzumab 是同時抓住 HER2 和 HER3 的抗體，用於帶有 NRG1 基因融合、治療後惡化的胰臟癌，這種變化很罕見。美國在 2024 年 12 月以加速核准通過，依據是沒有對照組的試驗：30 名胰臟癌病人中，40% 的人腫瘤明顯縮小。台灣未核准。
+    src: [fda-zeno, nci-research, tfda]
+  - kind: device
+    title: 腫瘤治療電場
+    text: 把貼片貼在肚皮上，用交流電場干擾癌細胞分裂，和化療一起使用。美國 FDA 在 2026 年 2 月核准這種裝置，用於局部晚期的成人病人。常見副作用是貼片下的皮膚發炎。台灣核准過同類裝置，但只限膠質母細胞瘤。
+    src: [fda-pax, panova3, tfda-device]
+  - kind: radiation
+    title: 放射治療
+    text: 用於局部晚期，或減輕疼痛等症狀。立體定位放射治療每次劑量較高，次數較少。局部晚期的人在化療之外再加放射治療，能不能延長生命，各試驗的結果不一致。
+    src: [pdq, nci-treatment]
+taiwan:
+  - text: 轉移性胰臟癌的主要化療，健保都有條件給付，包括 FOLFIRINOX 裡的 oxaliplatin、nab-paclitaxel 加 gemcitabine，以及微脂體 irinotecan。微脂體 irinotecan 原本只給付第二線，2025 年 12 月起也給付第一線。S-1 可用於局部晚期無法手術或轉移的病人。
+    src: [nhi-oxali, nhi-nab, nhi-onivyde, nhi-s1]
+  - text: Olaparib 在台灣已核准用於帶有遺傳性 BRCA 變異的轉移性胰臟癌，但健保署 2026-11-23 版的 PARP 抑制劑給付規定沒有列入胰臟癌。
+    src: [tfda, nhi-parp]
+  - text: 到 2026 年 12 月，食藥署的藥品許可證資料集還查不到 daraxonrasib 和 zenocutuzumab。Daraxonrasib 的第一線三期試驗在台灣有 5 個試驗點，都已不再收新病人。
+    src: [tfda, ct-303]
+research:
+  - title: 把 RAS 抑制劑移到第一線與手術後
+    stage: phase3
+    text: Daraxonrasib 在第二線有效之後，兩個三期試驗接著測試更早使用。RASolute 303 預計 900 人，比較單用、加化療和只用化療；另一項預計 500 人，看手術後使用能不能減少復發。早期的單組試驗中，它加化療讓 58% 的人腫瘤明顯縮小，但沒有對照組，還不能下結論。
+    src: [ct-303, ct-304, kras-review]
+  - title: 專門對準 KRAS G12D 的藥
+    stage: phase3
+    text: G12D 是胰臟癌最常見的 KRAS 突變，約占四成。做法有兩種：zoldonrasib 卡住突變蛋白，setidegrasib 讓細胞把它分解掉。Setidegrasib 的一期試驗有 21 名胰臟癌病人用到預定劑量，24% 的人腫瘤明顯縮小。兩種藥都已進入第一線三期試驗，setidegrasib 的試驗在台灣也有試驗點。
+    src: [setid, kras-review, ct-305, ct-setid]
+  - title: 癌症疫苗：還沒有過關
+    stage: phase2
+    text: 疫苗想教會免疫細胞認出癌細胞，防止手術後復發。針對 KRAS 突變的 camupepimut 做了 144 人的隨機試驗，沒有復發的時間中位數是 23.8 個月，對照組是 21.2 個月，沒有達到主要目標，不過免疫反應強的人復發較少。為每個人訂做的 mRNA 疫苗 autogene cevumeran，260 人的二期試驗還沒有結果。
+    src: [amplify, ct-cevu]
+  - title: 手術前的化療怎麼選
+    stage: phase3
+    text: 義大利的 CASSANDRA 試驗有 260 名可切除或邊緣可切除的病人。四種藥的 PAXG 組合，讓病情沒有惡化或復發的時間中位數達到 16.0 個月，改良版 FOLFIRINOX 是 10.2 個月；第 3 級以上不良事件是 66% 對 61%，整體存活時間還在追蹤。北歐 140 人的二期試驗則看不出先化療比先開刀好。能直接開刀的人要不要先化療，還沒有定論。
+    src: [cassandra, norpact]
+  - title: 腫瘤治療電場
+    stage: new
+    text: PANOVA-3 三期試驗有 571 名局部晚期病人。化療加電場的整體存活時間中位數是 16.2 個月，只用化療是 14.2 個月；疼痛較晚加重（15.2 對 9.1 個月），但病情沒有惡化的時間沒有差別。76.3% 的人有皮膚反應，多數是輕到中度。存活只多約兩個月，一項成本分析認為，以目前的價格，在美國和中國都不符合成本效益。
+    src: [panova3, panova-cost]
+  - title: 抑制 GSK-3β 的新藥
+    stage: phase2
+    text: Elraglusib 抑制 GSK-3β 這個酵素，在實驗室研究中有抗癌作用。二期隨機試驗分析 233 名還沒治療過的轉移病人，加上這個藥的整體存活時間中位數是 10.1 個月，只用化療是 7.2 個月，嚴重白血球低下較多（52.3% 對 30.8%）。三期試驗還在規劃。
+    src: [elra]
+genes:
+  - symbol: KRAS
+    text: 細胞分裂的開關。超過 90% 的胰臟癌有突變，讓開關關不掉，是新藥的主要靶點。
+    src: [ml-kras, nci-research]
+  - symbol: TP53
+    text: 平時阻止受損的細胞分裂，在胰臟癌常有突變。
+    src: [tcga, ml-tp53]
+  - symbol: CDKN2A
+    text: 讓細胞分裂踩煞車，在胰臟癌常有突變；天生帶有變異的人風險較高。
+    src: [tcga, nci-causes, ml-cdkn2a]
+  - symbol: SMAD4
+    text: 傳遞抑制生長的訊號，在胰臟癌常有突變。
+    src: [tcga, ml-smad4]
+  - symbol: BRCA2
+    text: 修補 DNA。天生帶有變異的人風險較高，得病後可能適合含鉑化療和 PARP 抑制劑。
+    src: [nci-causes, pdq]
+  - symbol: PALB2
+    text: 天生帶有變異會提高胰臟癌和乳癌的風險。
+    src: [nci-causes]
+  - symbol: NRG1
+    text: 少數腫瘤的 NRG1 和別的基因接在一起，持續發出生長訊號，可用 zenocutuzumab。
+    src: [fda-zeno, zeno-nejm]
+  - symbol: PRSS1
+    text: 變異會造成遺傳性胰臟炎，長期發炎會提高胰臟癌風險。
+    src: [nci-causes]
+registry: 胰
+trials:
+  cond: pancreatic adenocarcinoma
+companies: [pharmaengine, tty-biopharm, astrazeneca]
+related: [neuroendocrine-tumor, bile-duct-cancer, gallbladder-cancer, small-intestine-cancer]
+glossary: [mutation, chemotherapy, targeted-therapy, overall-survival, accelerated-approval, control-group, mrna, biomarker]
+sources:
+  - key: pdq
+    title: Pancreatic Cancer Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/pancreatic/hp/pancreatic-treatment-pdq
+    type: government
+    lang: en
+    published: "2025-02-12"
+    accessed: "2026-12-25"
+  - key: nci-what
+    title: What Is Pancreatic Cancer?
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/pancreatic/what-is-pancreatic-cancer
+    type: government
+    lang: en
+    published: "2026-07-30"
+    accessed: "2026-12-25"
+  - key: nci-causes
+    title: Pancreatic Cancer Causes and Risk Factors
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/pancreatic/causes-risk-factors
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nci-symptoms
+    title: Pancreatic Cancer Symptoms
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/pancreatic/symptoms
+    type: government
+    lang: en
+    published: "2026-07-30"
+    accessed: "2026-12-25"
+  - key: nci-screening
+    title: Pancreatic Cancer Screening
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/pancreatic/screening
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nci-diagnosis
+    title: Pancreatic Cancer Diagnosis
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/pancreatic/diagnosis
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nci-treatment
+    title: Pancreatic Cancer Treatment
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/pancreatic/treatment
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nci-research
+    title: Advances in Pancreatic Cancer Research
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/pancreatic/research
+    type: government
+    lang: en
+    published: "2026-09-23"
+    accessed: "2026-12-25"
+  - key: ml-kras
+    title: KRAS gene
+    publisher: MedlinePlus Genetics（美國國家醫學圖書館）
+    url: https://medlineplus.gov/genetics/gene/kras/
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ml-smad4
+    title: SMAD4 gene
+    publisher: MedlinePlus Genetics（美國國家醫學圖書館）
+    url: https://medlineplus.gov/genetics/gene/smad4/
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ml-tp53
+    title: TP53 gene
+    publisher: MedlinePlus Genetics（美國國家醫學圖書館）
+    url: https://medlineplus.gov/genetics/gene/tp53/
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ml-cdkn2a
+    title: CDKN2A gene
+    publisher: MedlinePlus Genetics（美國國家醫學圖書館）
+    url: https://medlineplus.gov/genetics/gene/cdkn2a/
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: tvbs
+    title: 胰臟癌、食道癌納入公費篩檢？國健署回應了
+    publisher: TVBS 健康 2.0
+    url: https://health.tvbs.com.tw/cancer/365111
+    type: news
+    lang: zh-TW
+    published: "2026-08-11"
+    accessed: "2026-12-25"
+    note: 引用國健署署長說明目前六種公費癌症篩檢的範圍
+  - key: caps5
+    title: "The Multicenter Cancer of Pancreas Screening Study: Impact on Stage and Survival（CAPS5）"
+    publisher: Journal of Clinical Oncology（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/35704792/
+    type: paper
+    lang: en
+    published: "2022-10-01"
+    accessed: "2026-12-25"
+  - key: nhri
+    title: 國家衛生研究院胰臟癌 CA19-9「雙門檻」研究新聞稿
+    publisher: 衛生福利部（國家衛生研究院）
+    url: https://www.mohw.gov.tw/cp-16-87463-1.html
+    type: government
+    lang: zh-TW
+    published: "2026-08-17"
+    accessed: "2026-12-25"
+  - key: hpa-screen
+    title: 癌症篩檢介紹（乳癌、子宮頸癌、大腸癌、口腔癌、肺癌）
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/List.aspx?nodeid=211
+    type: government
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: mohw-death
+    title: 114 年國人死因統計結果
+    publisher: 衛生福利部統計處
+    url: https://www.mohw.gov.tw/cp-16-86970-1.html
+    type: government
+    lang: zh-TW
+    published: "2026-06-22"
+    accessed: "2026-12-25"
+  - key: seer
+    title: "Cancer Stat Facts: Pancreatic Cancer"
+    publisher: 美國國家癌症研究所 SEER 計畫
+    url: https://seer.cancer.gov/statfacts/html/pancreas.html
+    type: registry
+    lang: en
+    published: "2026"
+    accessed: "2026-12-25"
+  - key: tcga
+    title: Integrated Genomic Characterization of Pancreatic Ductal Adenocarcinoma
+    publisher: Cancer Cell（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/28810144/
+    type: paper
+    lang: en
+    published: "2017-08-14"
+    accessed: "2026-12-25"
+  - key: rasolute302
+    title: Daraxonrasib or Chemotherapy in Previously Treated Metastatic Pancreatic Cancer（RASolute 302）
+    publisher: New England Journal of Medicine（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/42223072/
+    type: paper
+    lang: en
+    published: "2026-07-23"
+    accessed: "2026-12-25"
+  - key: fda-dara
+    title: FDA approves daraxonrasib for metastatic pancreatic adenocarcinoma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma
+    type: regulator
+    lang: en
+    published: "2026-08-26"
+    accessed: "2026-12-25"
+  - key: fda-zeno
+    title: FDA grants accelerated approval to zenocutuzumab-zbco for non-small cell lung cancer and pancreatic adenocarcinoma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-zenocutuzumab-zbco-non-small-cell-lung-cancer-and-pancreatic
+    type: regulator
+    lang: en
+    published: "2024-12-04"
+    accessed: "2026-12-25"
+  - key: zeno-nejm
+    title: Efficacy of Zenocutuzumab in NRG1 Fusion-Positive Cancer
+    publisher: New England Journal of Medicine（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/39908431/
+    type: paper
+    lang: en
+    published: "2025-02-06"
+    accessed: "2026-12-25"
+  - key: fda-pax
+    title: FDA Approves First-of-Its-Kind Device to Treat Pancreatic Cancer
+    publisher: 美國 FDA
+    url: https://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-device-treat-pancreatic-cancer
+    type: regulator
+    lang: en
+    published: "2026-02-12"
+    accessed: "2026-12-25"
+  - key: panova3
+    title: "Tumor Treating Fields With Gemcitabine and Nab-Paclitaxel for Locally Advanced Pancreatic Adenocarcinoma（PANOVA-3）"
+    publisher: Journal of Clinical Oncology（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/40448572/
+    type: paper
+    lang: en
+    published: "2025-07-20"
+    accessed: "2026-12-25"
+  - key: panova-cost
+    title: "Tumor treating field plus chemotherapy for locally advanced pancreatic adenocarcinoma: An international cost-effectiveness analysis"
+    publisher: Scientific Reports（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/42185415/
+    type: paper
+    lang: en
+    published: "2026-05-25"
+    accessed: "2026-12-25"
+  - key: cassandra
+    title: "Preoperative mFOLFIRINOX versus PAXG for stage I-III resectable and borderline resectable pancreatic ductal adenocarcinoma (PACT-21 CASSANDRA)"
+    publisher: The Lancet（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/41275879/
+    type: paper
+    lang: en
+    published: "2025-11-20"
+    accessed: "2026-12-25"
+  - key: norpact
+    title: Neoadjuvant FOLFIRINOX versus upfront surgery for resectable pancreatic head cancer (NORPACT-1)
+    publisher: The Lancet Gastroenterology & Hepatology（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/38237621/
+    type: paper
+    lang: en
+    published: "2024-03"
+    accessed: "2026-12-25"
+  - key: kras-review
+    title: "KRAS in pancreatic cancer: from molecular biology to transformative therapeutics"
+    publisher: Journal of Hematology & Oncology（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/42963543/
+    type: paper
+    lang: en
+    published: "2026-10-30"
+    accessed: "2026-12-25"
+  - key: setid
+    title: Setidegrasib in Advanced Non-Small-Cell Lung Cancer and Pancreatic Cancer
+    publisher: New England Journal of Medicine（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/41879829/
+    type: paper
+    lang: en
+    published: "2026-04-09"
+    accessed: "2026-12-25"
+  - key: amplify
+    title: "Lymph node-targeted, mKRAS-specific amphiphile vaccine in pancreatic cancer: the randomized phase 2 AMPLIFY-7P trial"
+    publisher: Nature Medicine（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/42919966/
+    type: paper
+    lang: en
+    published: "2026-10-23"
+    accessed: "2026-12-25"
+  - key: elra
+    title: "Elraglusib and chemotherapy in metastatic pancreatic ductal adenocarcinoma: a randomized controlled phase 2 trial"
+    publisher: Nature Medicine（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/41981308/
+    type: paper
+    lang: en
+    published: "2026-05"
+    accessed: "2026-12-25"
+  - key: ct-303
+    title: Study of Daraxonrasib and Daraxonrasib + GnP as First-line Treatment in Metastatic Pancreatic Adenocarcinoma（RASolute 303，NCT07491445）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07491445
+    type: registry
+    lang: en
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+  - key: ct-304
+    title: Study of Daraxonrasib in Patients With Resected Pancreatic Ductal Adenocarcinoma（NCT07252232）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07252232
+    type: registry
+    lang: en
+    published: "2026-10-23"
+    accessed: "2026-12-25"
+  - key: ct-305
+    title: Study of Zoldonrasib + Chemotherapy vs Placebo + Chemotherapy as First-line Treatment in Metastatic KRAS G12D-mutated Pancreatic Adenocarcinoma（RASolute 305，NCT07621718）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07621718
+    type: registry
+    lang: en
+    published: "2026-12-15"
+    accessed: "2026-12-25"
+  - key: ct-setid
+    title: A Study to Evaluate Setidegrasib Given With mFOLFIRINOX or NALIRIFOX in People With Pancreatic Cancer（NCT07409272）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07409272
+    type: registry
+    lang: en
+    published: "2026-11-03"
+    accessed: "2026-12-25"
+  - key: ct-cevu
+    title: Adjuvant Autogene Cevumeran Plus Atezolizumab and mFOLFIRINOX Versus mFOLFIRINOX Alone in Resected PDAC（NCT05968326）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05968326
+    type: registry
+    lang: en
+    published: "2026-12-04"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: tfda-device
+    title: 醫療器材許可證資料集
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.fda.gov.tw/data/opendata/export/68/csv
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-17"
+    accessed: "2026-12-25"
+    note: 衛部醫器輸字第036258號，愛普盾腫瘤電場治療裝置，適應症為膠質母細胞瘤
+  - key: nhi-oxali
+    title: 藥品給付規定 9.10 Oxaliplatin（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.10
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: 只引用網頁逐字轉載的健保署條文
+  - key: nhi-nab
+    title: 藥品給付規定 9.5.2 Albumin-based paclitaxel（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.5.2
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: 只引用網頁逐字轉載的健保署條文
+  - key: nhi-onivyde
+    title: 藥品給付規定 9.12.2 Irinotecan 微脂體注射劑（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.12.2
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: 只引用網頁逐字轉載的健保署條文
+  - key: nhi-s1
+    title: 藥品給付規定 9.46 Tegafur／gimeracil／oteracil 複方製劑（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.46
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: 只引用網頁逐字轉載的健保署條文
+  - key: nhi-ici
+    title: 藥品給付規定 9.69 免疫檢查點抑制劑（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.69
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: 只引用網頁逐字轉載的健保署條文
+  - key: nhi-parp
+    title: 藥品給付規定 9.85 PARP 抑制劑（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.85
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: 只引用網頁逐字轉載的健保署條文
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: cancer-writer-4
+  checkedBy: cancer-checker-4
+  checkedOn: "2026-12-25"
+  notes: daraxonrasib 補上完整的美國核准對象；補 pembrolizumab 在台灣的核准與給付、台灣試驗點已停止收案；修正放射治療、纖維組織與電場試驗的說法

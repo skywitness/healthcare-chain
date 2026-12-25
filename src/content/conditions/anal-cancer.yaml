@@ -1,0 +1,276 @@
+kind: cancer
+nameZh: 肛門癌
+nameEn: Anal cancer
+aliases:
+  - 肛管癌
+  - 肛門鱗狀細胞癌
+group: digestive
+depth: short
+codes:
+  icd10:
+    - C21
+  orpha: []
+spot: m-torso-large-intestine
+picture: rectum
+oneLiner: 長在肛門的少見癌症，約 9 成和 HPV 感染有關，多以化療加放射線治療
+summary: 肛門癌和大腸直腸癌位置很近，卻是不同的病。最常見的是鱗狀細胞癌，主要由人類乳突病毒（HPV）引起，所以 HPV 疫苗可以預防。還沒轉移時，標準做法是同時做化療和放射治療，多數人能保住肛門。晚期病人方面，美國在 2025 年、歐盟在 2026 年先後核准免疫藥 retifanlimab 併用化療，台灣還沒有核准。
+mechanism:
+  text: 高危險型 HPV（主要是 16 型和 18 型）長期留在肛門的黏膜裡，讓細胞出現病變，其中一部分會變成癌。免疫力較弱的人比較難清除病毒，風險也比較高。
+  src:
+    - pdq-anal
+    - nci-anal-rf
+    - anchor
+types:
+  - name: 鱗狀細胞癌
+    nameEn: Squamous cell carcinoma
+    text: 最常見，這一頁的治療以它為主。台灣 2023 年 151 位肛門癌病人中，84 位是這一型。
+    src:
+      - hpa-report
+      - nci-anal
+  - name: 腺癌
+    nameEn: Adenocarcinoma
+    text: 在美國很少見，台灣 2023 年卻有 46 位。臨床特性和直腸腺癌相近。
+    src:
+      - hpa-report
+      - nci-anal
+      - pdq-anal
+causes:
+  - text: HPV 感染是最主要的風險因子，約 9 成病人有肛門 HPV 感染。
+    src:
+      - nci-anal-rf
+  - text: 感染 HIV、器官移植後使用抗排斥藥，或其他原因造成免疫力低下的人，風險較高。得過子宮頸癌、陰道癌或外陰癌的女性，以及吸菸的人，風險也較高。
+    src:
+      - nci-anal-rf
+signs:
+  - text: 常見的表現有肛門出血、旁邊摸到腫塊、疼痛或壓迫感、搔癢、分泌物，或排便習慣改變。其他疾病也會有類似表現。
+    src:
+      - nci-anal-sym
+detection:
+  - text: 用肛門指診與肛門鏡檢查，再切片確診。在 HIV 感染者身上，美國的 ANCHOR 試驗（4,446 人）發現，先治療肛門的高度癌前病變，變成癌症的比率比只追蹤的人低 57%（9 例對 21 例，追蹤時間中位數約 2 年）。
+    src:
+      - nci-anal-dx
+      - anchor
+numbers:
+  - label: 台灣新診斷人數
+    value: 151 人
+    asOf: '2023'
+    src: hpa-report
+    note: 男性 78 人、女性 73 人；同年死亡 46 人。
+    basis: official
+  - label: 美國五年相對存活率
+    value: 70.9%
+    asOf: '2022'
+    src: seer-anal
+    note: 2016–2022 年診斷。局部期 85.0%、擴散到附近淋巴結 70.1%、遠端轉移 36.5%。
+    basis: official
+care:
+  - when: 還沒轉移（第 I–III 期）
+    text: 標準治療是放射線合併化療（5-FU 或 capecitabine，加 mitomycin），目的是保住肛門。肛門外圍皮膚的小腫瘤若沒有碰到括約肌，可以只做局部切除。腫瘤消退得慢，通常治療後約半年才判斷是否完全消失。如果還有殘留或復發，再考慮切除肛門並做永久造口。
+    src:
+      - pdq-anal
+  - when: 轉移或無法手術的復發
+    text: 以 carboplatin 加 paclitaxel 化療為主。美國在 2025 年核准再加上 PD-1 抗體 retifanlimab 作第一線，歐盟也在 2026 年 3 月核准。台灣還沒有核准。
+    src:
+      - pdq-anal
+      - fda-retifanlimab
+      - ema-zynyz
+      - ema-chmp
+      - tfda
+treatments:
+  - kind: radiation
+    title: 同步化學放射治療
+    text: 放射線和化療同時做，控制局部腫瘤的效果比只做放射線好。英國 ACT I 試驗 585 人中，合併治療的人有 36% 局部沒控制住或復發，只做放射線的人為 59%；兩組的整體存活率沒有顯著差異。常見副作用是皮膚發炎、腹瀉和血球低下。
+    src:
+      - pdq-anal
+      - act4
+  - kind: immuno
+    title: retifanlimab 加化療
+    text: POD1UM-303 試驗 308 人中，腫瘤沒惡化的時間中位數為 9.3 個月，安慰劑加化療為 7.4 個月；期中分析時，存活期的差異還沒達到統計顯著。嚴重不良事件較多（47.4% 對 38.8%），第 3 級以上最常見的是白血球低下與貧血。
+    src:
+      - pod1um-303
+      - fda-retifanlimab
+  - kind: vaccine
+    title: HPV 疫苗
+    text: 九價 HPV 疫苗在台灣的適應症包含預防肛門癌與癌前病變。它只能預防感染，不能治療已經存在的感染或癌症，在接觸病毒之前接種效果較好。
+    drugs:
+      - hpv-vaccine
+    src:
+      - tfda
+      - nci-anal-prev
+      - hpa-hpv
+taiwan:
+  - text: 公費 HPV 疫苗從 2025 年 9 月起，由國中女生擴大到國中男生。retifanlimab 還沒有台灣的藥品許可證。
+    src:
+      - hpa-hpv
+      - tfda
+research:
+  - title: 早期病人能不能少照一點放射線
+    stage: phase2
+    text: 英國 PLATO-ACT4 試驗收了 163 位早期病人，用較低劑量的放射線合併化療。三年後仍沒有癌症的比例為 87.6%，標準劑量組為 83.6%；第 3 級以上的急性副作用為 35% 與 46%。這個試驗的設計不是用來判定哪一組比較好。
+    src:
+      - act4
+      - act4-leeds
+  - title: 化學放射治療後再加免疫治療
+    stage: phase3
+    text: 美國 EA2165 試驗把 344 位高風險的第 II–IIIB 期病人分成兩組，做完化學放射治療後，一組用 nivolumab，一組只追蹤，看能不能減少復發。收案已結束，主要資料預計 2027 年底收齊。
+    src:
+      - ea2165
+trials:
+  cond: anal cancer
+related:
+  - colorectal-cancer
+  - cervical-cancer
+  - vulvar-vaginal-cancer
+  - penile-cancer
+glossary:
+  - chemotherapy
+  - immunotherapy
+  - checkpoint-inhibitor
+  - vaccine
+  - progression-free-survival
+sources:
+  - key: pdq-anal
+    title: Anal Cancer Treatment (PDQ) – Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/anal/hp/anal-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-02-12'
+    accessed: '2026-12-25'
+  - key: nci-anal-rf
+    title: Anal Cancer Causes and Risk Factors
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/anal/causes-risk-factors
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: anchor
+    title: Treatment of Anal High-Grade Squamous Intraepithelial Lesions to Prevent Anal Cancer
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/35704479/
+    type: paper
+    lang: en
+    published: '2022-06-16'
+    accessed: '2026-12-25'
+  - key: hpa-report
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    published: 2025-12
+    accessed: '2026-12-25'
+  - key: nci-anal
+    title: What Is Anal Cancer?
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/anal/what-is-anal-cancer
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nci-anal-sym
+    title: Anal Cancer Symptoms
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/anal/symptoms
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nci-anal-dx
+    title: Anal Cancer Diagnosis & Prognosis
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/anal/diagnosis-prognosis
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: seer-anal
+    title: 'Cancer Stat Facts: Anal Cancer'
+    publisher: 美國國家癌症研究所 SEER 計畫
+    url: https://seer.cancer.gov/statfacts/html/anus.html
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: fda-retifanlimab
+    title: FDA approves retifanlimab-dlwr with carboplatin and paclitaxel and as a single agent for squamous cell carcinoma of the anal canal
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-retifanlimab-dlwr-carboplatin-and-paclitaxel-and-single-agent-squamous-cell-carcinoma
+    type: regulator
+    lang: en
+    published: '2025-05-15'
+    accessed: '2026-12-25'
+  - key: ema-zynyz
+    title: Zynyz (retifanlimab) – EPAR
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/medicines/human/EPAR/zynyz
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: ema-chmp
+    title: 'Zynyz: CHMP post-authorisation summary of positive opinion'
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/documents/smop/chmp-post-authorisation-summary-positive-opinion-zynyz-emavr0000247788_en.pdf
+    type: regulator
+    lang: en
+    published: '2026-01-29'
+    accessed: '2026-12-25'
+  - key: act4
+    title: 'Standard versus reduced-dose chemoradiotherapy in anal cancer (PLATO-ACT4): short-term results of a phase 2 randomised controlled trial'
+    publisher: The Lancet Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/40334666/
+    type: paper
+    lang: en
+    published: 2025-06
+    accessed: '2026-12-25'
+  - key: pod1um-303
+    title: Retifanlimab with carboplatin and paclitaxel for locally recurrent or metastatic squamous cell carcinoma of the anal canal (POD1UM-303/InterAACT-2)
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/40517007/
+    type: paper
+    lang: en
+    published: '2025-06-14'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: nci-anal-prev
+    title: Anal Cancer Prevention
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/anal/prevention
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: hpa-hpv
+    title: 男孩女孩齊接種 HPV遠離我 公費人類乳突病毒（HPV）疫苗擴大施打
+    publisher: 衛生福利部國民健康署
+    url: https://www.mohw.gov.tw/cp-16-83470-1.html
+    type: government
+    lang: zh-TW
+    published: '2025-08-12'
+    accessed: '2026-12-25'
+  - key: act4-leeds
+    title: Breakthrough in anal cancer treatment
+    publisher: 英國里茲大學
+    url: https://www.leeds.ac.uk/research-32/news/article/5782/breakthrough-in-anal-cancer-treatment
+    type: press-release
+    lang: en
+    published: '2025-05-15'
+    accessed: '2026-12-25'
+  - key: ea2165
+    title: Nivolumab After Combined Modality Therapy in Treating Patients With High Risk Stage II-IIIB Anal Cancer (EA2165, NCT03233711)
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT03233711
+    type: registry
+    lang: en
+    published: '2026-12-11'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-3
+  checkedBy: cancer-checker-3
+  checkedOn: '2026-12-25'
+  notes: 修正 EA2165 試驗有追蹤對照組、歐盟核准時間為 2026 年 3 月；補上小腫瘤可局部切除、ACT I 整體存活無顯著差異、ANCHOR 的實際人數。

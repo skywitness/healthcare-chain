@@ -1,0 +1,330 @@
+kind: cancer
+nameZh: 皮膚基底細胞癌
+nameEn: Basal cell carcinoma
+aliases: ["基底細胞癌", "BCC"]
+group: skin
+depth: full
+codes: { icd10: ["C44"], orpha: [] }
+spot: m-head-skin
+oneLiner: "台灣最常見的皮膚癌，長得慢、很少轉移，但會往下侵蝕"
+summary: "基底細胞癌從表皮最底層的細胞長出來，2023 年台灣新診斷 2,471 人，超過皮膚癌的一半。它很少轉移，也很少致命，問題在於會慢慢吃掉周圍組織，長在眼睛、鼻子旁邊時特別麻煩。絕大多數用手術切除就能解決。少數切不掉或轉移的人，可以用擋住 Hedgehog 訊號的口服藥，失效後再用免疫藥。2026 年有兩個新進展：美國核准不用開刀的光動力治療；一種預防新病灶的凝膠，在遺傳型病人的三期試驗達標。"
+mechanism:
+  text: "皮膚細胞有一條叫 Hedgehog 的生長訊號，平常由 PTCH1 蛋白當煞車，壓住下游的 SMO。紫外線等傷害弄壞 PTCH1，或讓 SMO 自己開啟，訊號就停不下來，細胞一直分裂。一項分析 293 個腫瘤的研究發現，85% 帶有這條路徑的變異。腫瘤長得慢、很少轉移，但會破壞當地的皮膚和更深的組織。"
+  src: [pdq-genetics, bonilla, pdq]
+types:
+  - name: 結節型
+    nameEn: Nodular
+    text: "最典型的樣子：微微隆起、像珍珠一樣有光澤的小腫塊，表面看得到細小血管，中央有時會破。台灣一項比較遺傳型與一般型病人的研究裡，它也是最常見的類型。"
+    src: [pdq, tw-bcns]
+  - name: 表淺型
+    nameEn: Superficial
+    text: "扁平的斑塊，多長在軀幹和四肢，常常不只一處，約占 15% 到 20%。因為淺，除了手術，還可以考慮光動力治療或外用藥。"
+    src: [ameluz]
+  - name: 硬化型
+    nameEn: Morpheaform
+    text: "看起來像疤，摸起來硬。邊界不清楚，用一般方法不容易一次切乾淨。"
+    src: [pdq]
+  - name: 遺傳型（戈林症候群）
+    nameEn: Gorlin syndrome, basal cell nevus syndrome
+    text: "天生帶有 PTCH1 等基因變異，年輕時就一再長出許多基底細胞癌。台灣兩家醫學中心的 18 位病人，第一次診斷的平均年齡是 37.5 歲。"
+    src: [tw-bcns, gene-ptch1]
+causes:
+  - text: "紫外線是最主要的環境因素，包括陽光和人工日曬床。皮膚白、容易曬傷的人風險較高。"
+    src: [pdq-prevention, pdq]
+  - text: "喝到含砷的井水。1979 到 2007 年的登記資料顯示，台灣烏腳病流行地區的發生率是其他地區的 3 到 4 倍。"
+    src: [tw-arsenic-2016]
+  - text: "免疫力長期受壓抑。接受器官移植的人，風險約是一般人的 10 倍。"
+    src: [pdq-genetics]
+  - text: "得過一次皮膚癌的人，之後比較容易再長新的，因為整片皮膚都受過同樣的日曬傷害。家人得過皮膚癌也會增加風險。"
+    src: [pdq, pdq-genetics]
+signs:
+  - text: "常見表現是一直不癒合的傷口，或一塊隆起、光滑、有珍珠光澤的皮膚；也可能像疤一樣硬，呈白色、黃色或蠟狀，或是紅色脫屑、容易出血結痂的斑塊。"
+    src: [nci-patient]
+  - text: "亞洲病人的腫瘤多半帶有色素，看起來偏黑。台灣一項 143 人的研究裡，105 人是這種色素型。"
+    src: [tw-pigmented]
+  - text: "多半沒有不舒服。最常長在曬得到太陽的地方，其中鼻子最多。皮膚的變化不一定是癌症，要由醫師檢查。"
+    src: [pdq, nci-patient]
+detection:
+  - text: "醫師用肉眼和皮膚鏡檢查，外觀不典型時一定要切片化驗。這種癌很少轉移，通常不必做全身掃描。"
+    src: [eado-bcc, pdq]
+  - text: "位置和邊界決定麻煩程度。臉部中央、眼皮、鼻子、耳朵周圍和頭皮屬於容易復發的位置。"
+    src: [pdq]
+  - text: "衛生福利部 2025 年公布的免費癌症篩檢有五種：子宮頸癌、口腔癌、乳癌、大腸癌和肺癌，沒有皮膚癌。"
+    src: [mohw-screening]
+numbers:
+  - label: 台灣一年新診斷
+    value: "2,471 人"
+    asOf: "2023"
+    src: hpa-report
+    basis: official
+    note: "男性 1,184 人、女性 1,287 人，分別占男、女皮膚癌的 47% 與 59%。趨勢圖用的是「皮膚」類別，還包含鱗狀細胞癌和黑色素瘤，共 4,709 人。"
+  - label: 台灣一年死亡（非黑色素瘤皮膚癌）
+    value: "130 人"
+    asOf: "2023"
+    src: hpa-report
+    basis: official
+    note: "這個數字包含鱗狀細胞癌等其他類型，沒有單獨列出基底細胞癌。"
+  - label: 臉部腫瘤手術後的復發比例
+    value: "3%"
+    asOf: "2025"
+    src: pdq
+    basis: study
+    note: "隨機試驗追蹤 30 個月，一般切除 171 個腫瘤中 5 個復發，莫氏手術 160 個中 3 個（2%），差別不顯著。復發可能拖到五年以後，要長期追蹤。"
+care:
+  - when: 小而表淺、低風險
+    text: "手術切除是首選。不適合或不想開刀時，可以考慮刮除加電燒、冷凍、光動力治療或外用藥。這些方法不能化驗邊緣，沒辦法馬上確認有沒有清乾淨。"
+    src: [eado-bcc, pdq]
+  - when: 臉部、復發或邊界不清
+    text: "歐洲指引主張用「邊切邊驗」的方式，例如莫氏手術，確定邊緣沒有癌細胞再收工，也能少切正常皮膚。不能開刀的人可以用放射治療。"
+    src: [eado-bcc, pdq]
+  - when: 局部晚期或轉移
+    text: "手術和放射治療都不適合時，第一線是口服的 Hedgehog 抑制劑。失效、不適合或受不了副作用時，第二線用 PD-1 抗體 cemiplimab。這一步要由多科醫師一起討論。"
+    src: [eado-bcc]
+  - when: 治療以後
+    text: "定期檢查皮膚。約 18% 的復發出現在五年以後，也要留意別處長出新的腫瘤。"
+    src: [pdq]
+treatments:
+  - kind: surgery
+    title: 手術切除
+    text: "把腫瘤連同周圍一圈皮膚切下來化驗邊緣。360 人的隨機試驗中，臉部小型腫瘤四年內沒清乾淨或復發的比例，手術是 0.7%，放射治療是 7.5%；病人對手術後外觀的滿意度也較高。"
+    src: [pdq]
+  - kind: surgery
+    title: 莫氏顯微手術
+    text: "一次切一薄層，當場用顯微鏡看邊緣，還有癌細胞才再切下一層。適合眼皮、鼻子、耳朵等位置，以及復發或邊界不清的腫瘤。需要專門技術，費用也比一般切除高。"
+    src: [pdq]
+  - kind: radiation
+    title: 放射治療
+    text: "給手術會造成很大缺損，或不能、不想開刀的人。戈林症候群等體質特殊的人要避免，因為放射線可能引發新的癌。"
+    src: [pdq, eado-bcc]
+  - kind: device
+    title: 光動力治療
+    text: "塗上感光藥，再照特定波長的光，讓腫瘤細胞被氧化破壞。美國 2026 年 9 月核准 10% ALA 凝膠用於表淺型：187 人的試驗中，治療組 66% 的腫瘤在外觀和化驗上都消失，對照組 5%；這是最後一次照光後 12 週的結果。常見照光處疼痛和發紅。台灣沒有這種外用藥的許可證。"
+    src: [ameluz, pdq, tfda]
+  - kind: drug
+    title: 外用藥 imiquimod
+    text: "刺激皮膚的免疫反應來清除腫瘤。台灣核准給免疫功能正常的成人，用於小於 2 公分、不在手腳、又不適合開刀的表淺型。美國 PDQ 提醒，現有試驗多半只追蹤 6 到 12 週，看不出長期效果。"
+    src: [tfda, pdq]
+  - kind: targeted
+    title: Hedgehog 抑制劑
+    text: "口服藥，擋住 SMO。vismodegib 的樞紐試驗沒有對照組，局部晚期 63 人中 43% 腫瘤明顯縮小，轉移的 33 人中 30%，維持時間中位數 7.6 個月。常見肌肉抽筋、掉髮、味覺改變和體重下降。台灣核准的是 vismodegib，同類的 sonidegib 沒有許可證。"
+    src: [pdq, tfda]
+  - kind: immuno
+    title: PD-1 抗體 cemiplimab
+    text: "給 Hedgehog 抑制劑無效或不能用的人。138 人的試驗沒有對照組，腫瘤明顯縮小的比例在局部晚期是 32%、轉移是 22%；轉移病人的效果維持時間中位數是 16.7 個月。免疫系統可能攻擊正常器官，是主要的副作用。美國和台灣都已核准這項用途。"
+    src: [fda-libtayo, tfda]
+taiwan:
+  - text: "台灣有許可證的全身性藥物是 vismodegib 和 cemiplimab。cemiplimab 限用在 Hedgehog 抑制劑治療過，或不能用這類藥的局部晚期與轉移病人。"
+    src: [tfda]
+  - text: "健保的免疫檢查點抑制劑給付規定，沒有把基底細胞癌列入。"
+    src: [nhi-969]
+  - text: "烏腳病流行地區改接自來水以後出生的世代，肺癌、膀胱癌等砷相關癌症的差距已經縮小；但登記到 2019 年的資料顯示，基底細胞癌和皮膚鱗狀細胞癌仍比其他地區多，差距沒有變小。"
+    src: [tw-arsenic-2024]
+research:
+  - title: 預防新病灶的凝膠 patidegib
+    stage: phase3
+    text: "把 Hedgehog 抑制劑做成塗在臉上的凝膠，希望避開口服藥的全身副作用。113 位戈林症候群病人的三期試驗中，一年長出的臉部新腫瘤平均 0.76 個，塗空白凝膠的人 1.61 個，少了 53%；需要開刀的新腫瘤則沒有顯著減少。少數人掉髮或抽筋，都很輕微。公司預計 2027 年第二季向美國申請上市。"
+    src: [patidegib]
+  - title: 先用藥縮小，再動手術
+    stage: phase2
+    text: "給長在臉部、直接切會傷到功能或外觀的人。VISMONEO 試驗 55 人先吃 vismodegib，80% 的人手術範圍因此變小；三年內，縮小的 44 人中有 36% 復發。沒有對照組，還不能說比直接開刀好。美國另有一項 30 人的試驗，正在測試手術前用免疫藥。"
+    src: [vismoneo, ct-opdualag]
+  - title: 含化療藥的微針貼片
+    stage: phase2
+    text: "把 doxorubicin 裝在會溶解的微針上，貼在腫瘤表面。2026 年公布的 90 人試驗，初步結果並不清楚：在第 57 天接受評估的人裡，高劑量組 15 人中 40% 找不到癌細胞，但只貼空白微針的 16 人也有 38%。需要更大的試驗，才知道是不是藥的作用。"
+    src: [microneedle]
+  - title: 塗藥預防臉部再長
+    stage: phase3
+    text: "美國退伍軍人醫療體系正在做 1,630 人的隨機試驗，讓高風險的人在臉上塗 imiquimod 或安慰劑，看一年和三年內會不會少長基底細胞癌。預計 2032 年完成主要分析。"
+    src: [ct-b3c]
+genes:
+  - symbol: PTCH1
+    text: "踩住 Hedgehog 訊號的煞車。293 個腫瘤中 73% 有變異；天生帶有變異會造成戈林症候群。"
+    src: [bonilla, gene-ptch1]
+  - symbol: SMO
+    text: "Hedgehog 訊號的開關，約 20% 的腫瘤有變異，也是 vismodegib 的靶點。"
+    src: [bonilla, pdq]
+  - symbol: SUFU
+    text: "在更下游壓住 Hedgehog 訊號，約 8% 的腫瘤有變異。少數戈林症候群病人是這個基因出問題。"
+    src: [bonilla, pdq-genetics]
+  - symbol: TP53
+    text: "監看 DNA 損傷、阻止受損細胞分裂，約 61% 的腫瘤有變異。"
+    src: [bonilla, gene-tp53]
+registry: 皮膚
+trials: { cond: "basal cell carcinoma" }
+companies: [roche, regeneron]
+related: [squamous-cell-skin-cancer, melanoma, merkel-cell-carcinoma, medulloblastoma]
+glossary: [targeted-therapy, checkpoint-inhibitor, immunotherapy, target, control-group, phase-2, phase-3]
+sources:
+  - key: pdq
+    title: "Skin Cancer Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/skin/hp/skin-treatment-pdq"
+    type: government
+    lang: en
+    published: "2025-05-12"
+    accessed: "2026-12-25"
+  - key: nci-patient
+    title: "Skin Cancer Treatment (PDQ®)–Patient Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/skin/patient/skin-treatment-pdq"
+    type: government
+    lang: en
+    published: "2025-05-01"
+    accessed: "2026-12-25"
+  - key: pdq-prevention
+    title: "Skin Cancer Prevention (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/skin/hp/skin-prevention-pdq"
+    type: government
+    lang: en
+    published: "2025-04-08"
+    accessed: "2026-12-25"
+  - key: pdq-genetics
+    title: "Genetics of Skin Cancer (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/skin/hp/skin-genetics-pdq"
+    type: government
+    lang: en
+    published: "2025-05-09"
+    accessed: "2026-12-25"
+  - key: hpa-report
+    title: "112 年癌症登記報告"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733"
+    type: government
+    lang: zh-TW
+    published: "2025-12"
+    accessed: "2026-12-25"
+  - key: mohw-screening
+    title: "擴大癌症篩檢 善用資源共創健康"
+    publisher: "衛生福利部"
+    url: "https://www.mohw.gov.tw/cp-2704-82810-1.html"
+    type: government
+    lang: zh-TW
+    published: "2025-06-19"
+    accessed: "2026-12-25"
+  - key: eado-bcc
+    title: "European consensus-based interdisciplinary guideline for diagnosis and treatment of basal cell carcinoma-update 2023"
+    publisher: "European Journal of Cancer"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37604067/"
+    type: paper
+    lang: en
+    published: "2023-10"
+    accessed: "2026-12-25"
+  - key: bonilla
+    title: "Genomic analysis identifies new drivers and progression pathways in skin basal cell carcinoma"
+    publisher: "Nature Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26950094/"
+    type: paper
+    lang: en
+    published: "2016-04"
+    accessed: "2026-12-25"
+  - key: tw-bcns
+    title: "Basal Cell Nevus Syndrome and Sporadic Basal Cell Carcinoma: A Comparative Study of Clinicopathological Features"
+    publisher: "Acta Dermato-Venereologica"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40105068/"
+    type: paper
+    lang: en
+    published: "2025-03-19"
+    accessed: "2026-12-25"
+  - key: tw-pigmented
+    title: "Treatment of Pigmented Basal Cell Carcinoma with 3 mm Surgical Margin in Asians"
+    publisher: "BioMed Research International"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27652267/"
+    type: paper
+    lang: en
+    published: "2016-08-29"
+    accessed: "2026-12-25"
+  - key: tw-arsenic-2016
+    title: "Relationship between arsenic-containing drinking water and skin cancers in the arseniasis endemic areas in Taiwan"
+    publisher: "The Journal of Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26283637/"
+    type: paper
+    lang: en
+    published: "2016-02"
+    accessed: "2026-12-25"
+  - key: tw-arsenic-2024
+    title: "Reduced burden of Arsenic-Related cancers after water mitigation in Taiwan"
+    publisher: "Environment International"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38461779/"
+    type: paper
+    lang: en
+    published: "2024-03"
+    accessed: "2026-12-25"
+  - key: ameluz
+    title: "FDA Approves Aminolevulinic Acid Gel With PDT for Superficial Basal Cell Carcinoma"
+    publisher: "Targeted Oncology"
+    url: "https://www.targetedonc.com/view/fda-approves-aminolevulinic-acid-gel-with-pdt-for-superficial-basal-cell-carcinoma"
+    type: news
+    lang: en
+    published: "2026-09-14"
+    accessed: "2026-12-25"
+  - key: fda-libtayo
+    title: "LIBTAYO (cemiplimab-rwlc) 美國仿單"
+    publisher: "美國食品藥物管理局（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LIBTAYO%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-08-31"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: nhi-969
+    title: "藥品給付規定 9.69 免疫檢查點抑制劑（健保署 2026-11-23 版逐字轉載）"
+    publisher: "事審救星（轉載衛生福利部中央健康保險署公告）"
+    url: "https://nhi.hematology.tw/d/9.69"
+    type: other
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: patidegib
+    title: "Patidegib Gel Cuts New Facial Basal Cell Carcinoma Rate by 53% in Gorlin Syndrome"
+    publisher: "CancerNetwork"
+    url: "https://www.cancernetwork.com/view/patidegib-gel-cuts-new-facial-basal-cell-carcinoma-rate-by-53-in-gorlin-syndrome"
+    type: news
+    lang: en
+    published: "2026-12-01"
+    accessed: "2026-12-25"
+  - key: vismoneo
+    title: "Vismodegib in neoadjuvant treatment of locally advanced basal cell carcinoma: First results of a multicenter, open-label, phase 2 trial (VISMONEO study)"
+    publisher: "EClinicalMedicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33997740/"
+    type: paper
+    lang: en
+    published: "2021-04-26"
+    accessed: "2026-12-25"
+  - key: ct-opdualag
+    title: "Neoadjuvant Nivolumab + Relatlimab (Opdualag) Versus Nivolumab for Resectable High-Risk Basal Cell Carcinoma (NCT06624475)"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06624475"
+    type: registry
+    lang: en
+    published: "2026-07-28"
+    accessed: "2026-12-25"
+  - key: microneedle
+    title: "Topline Results Show Day-57 Tumor Clearance With Investigational BCC Patch"
+    publisher: "Dermatology Times"
+    url: "https://www.dermatologytimes.com/view/topline-results-show-day-57-tumor-clearance-with-investigational-bcc-patch"
+    type: news
+    lang: en
+    published: "2026-03-05"
+    accessed: "2026-12-25"
+  - key: ct-b3c
+    title: "CSP #2019 - Basal Cell Carcinoma Chemoprevention Trial (B3C, NCT05212246)"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05212246"
+    type: registry
+    lang: en
+    published: "2026-11-02"
+    accessed: "2026-12-25"
+  - { key: gene-ptch1, title: "PTCH1 gene", publisher: "MedlinePlus Genetics", url: "https://medlineplus.gov/genetics/gene/ptch1/", type: government, lang: en, accessed: "2026-12-25" }
+  - { key: gene-tp53, title: "TP53 gene", publisher: "MedlinePlus Genetics", url: "https://medlineplus.gov/genetics/gene/tp53/", type: government, lang: en, accessed: "2026-12-25" }
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: cancer-writer-11, checkedBy: cancer-checker-11, checkedOn: "2026-12-25", notes: "補台灣色素型的外觀與來源；微針試驗補第 57 天的實際人數；免費篩檢寫明年份；若干句子改順" }

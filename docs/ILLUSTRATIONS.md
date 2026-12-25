@@ -1,20 +1,41 @@
-# 圖解與版面規範
+# 圖解與版面規範（第三版）
 
-## 視覺概念
-淺色模式像染色後的組織切片：白底、蘇木紫、伊紅粉。深色模式像同一張切片放在螢光顯微鏡下：近黑的底、發亮的標記。平塗色塊、清楚輪廓，不用漸層光暈、玻璃質感或裝飾線。
+## 目標
+每張圖都要做到三件事：看一眼就懂主題、放大看有東西可看、每按一步畫面都真的改變。參考站是 <https://skywitness.github.io/ai-chain/>，我們要比它更精緻。人體與分子一律用真實資料畫成的圖庫，不要自己用橢圓形代替器官或蛋白質。
 
-## 顏色
-- 14 個環節與 5 層各有一個色相 `--hue-<id>`（只用來填色），文字用 `--seg-<id>`、`--layer-<id>`。
-- 插畫在 `<svg class="art" style="--k: var(--hue-…)">` 裡用類別：`a` 強、`b` 中、`c` 淡、`d` 深、`p` 紙、`n` 墨、`m` 金屬、`g` 琥珀、`leaf` 植物；線條 `sa` `sp` `sn` `sm` `sg`。
-- 琥珀色 `--art-glow` 只代表「錢」或重點，不當裝飾。
+## 視覺語言
+- 淺色模式像染色標本與解剖圖譜：粉白底、柔和立體、細墨線。深色模式像螢光顯微鏡與 X 光：近黑的底、邊緣發亮。
+- 一張圖就是一個完整的場景，不是一排卡片加小圖示。物件之間有前後、有大小、有環境。背景可以有很淡的組織紋理或剖面，不要一片空白，也不要裝飾用的漸層光斑。
+- 立體感：主體用兩到三階明暗加一條墨線；同一張圖的光都從左上方來。
+- 琥珀色 `--art-glow` 只給「正在看的重點」或「錢」。同一種東西在全站用同一個色：癌細胞與疾病粉紅 `pharma`、T 細胞與免疫紫 `biotech`、DNA 靛藍 `research-tools`、RNA 橘 `payers`、病毒載體綠 `medical-devices`、藥物藍 `api-materials`、檢驗青 `cdmo`。
+- 色碼只寫在 `src/styles/tokens.css`；圖裡用 `var(--hue-…)`、`var(--art-…)`、`color-mix(in oklab, …)`。
 
-## 零件
-- `segment-art.ts`：14 張環節插畫（200 × 122，地板線 y = 120），用 `<SegmentArt id="…"/>`。
-- `draw.ts`：`person`、`plant`、`r`、`ci`、`pa`、`times` 等繪圖函式。
-- 紅十字是受保護的標誌，醫院用「H」。
+## 圖庫（先看有什麼可用：開發伺服器的 /lab/library/all/）
+`src/components/plates/library.ts`：
+- `mol(id, x, y, 每奈米幾單位)`：真實分子（RCSB PDB 座標算圖）。清單與寫法在 `scripts/illustrations/molecules.json`；要新增時先用 RCSB API 確認每條鏈是什麼，再跑 `python3 scripts/illustrations/render_molecules.py <id>`。
+- `organ(id, x, y, 寬)`：器官特寫。`spot(id, x, y, 寬)`：透明人體上亮著某個器官。清單與視角在 `scripts/illustrations/anatomy/views.json`；要新視角就加一筆再跑 `node scripts/illustrations/anatomy/render.mjs <id>`（先 `ls research/evidence/anatomy/body.glb`，沒有就依 `build.mjs` 開頭說明重建）。
+- 細胞與微生物也在圖庫，用 `organ()` 放：`cell-t`、`cell-b`、`cell-cancer`、`cell-macrophage`、`cell-red`、`cell-red-side`、`cell-platelet`、`cell-cutaway`（剖開的細胞）、`neuron`、`virus`、`bacterium`、`chromosome`、`helix`（長段 DNA）。
+- 需要圖庫沒有的立體東西（血管斷面、組織切面、突觸、腎絲球…）就自己雕：在 `scripts/illustrations/shapes/<名稱>.mjs` 用 `sculpt.mjs`（距離場、管子、組合、`write()`）做模型，在 `scripts/illustrations/anatomy/views/<名稱>.json` 寫視角，再跑 `render.mjs <id>`。零件寫成 `"<名稱>/<零件>"`，可以切開（`cut`）、變透明（`look: glass|ghost`）。範例：`shapes/cells.mjs`、`views/cells.json`。成品單張 ≤ 180 KB。一個場景裡的主角都應該是這種立體圖，SVG 只畫流動、訊號、箭頭、背景與示意線。
+- 用了圖庫就在 meta 的 `sources` 列出來源：分子列 PDB 編號網址；人體列「BodyParts3D，© 日本生命科學資料庫中心（CC BY 4.0）」與「Human Reference Atlas，HuBMAP（CC BY 4.0）」。
 
-## 圖解（plate）
-`art/<id>.astro` 畫圖，`meta/<id>.json` 放標題、完整文字說明、導覽步驟與來源。用 `data-on="1 2"` 標出哪些步驟保持明亮。樣式寫在 `<style is:inline>`，選擇器帶自己的前綴。圖裡的數字一定要在 `sources` 列來源。
-文字優先用 HTML 排版，手機（容器小於 44rem）要能換行重排。直排文字用「一字寬＋換行」，不用 `writing-mode`。
+## 寫一張圖
+`src/components/plates/art/<id>.astro` 用 `<Stage>`（說明在 `Stage.astro` 開頭），`meta/<id>.json` 放標題、完整文字說明、步驟與來源。範例：`art/drug-sizes.astro`。
+- `<Stage w={1200} h={675} cams={[…]} camsNarrow={[…]} labels={[…]}>`：一張連續的大圖，每一步鏡頭推到不同地方。手機另外設定鏡頭（畫面 1:1），重點要占滿畫面。
+- 標籤用 `labels`（HTML 文字，縮放時大小不變），引線指到東西。每一步亮著的標籤 2–5 個，短句。不要把字畫進 SVG。
+- 狀態變化：`data-show="2 3"` 出現或消失，`data-on="2"` 亮或淡，或用 `bm-plate[data-step='2'] .x { … }` 移動、變形。會動的東西用 CSS 動畫並放在 `@media (prefers-reduced-motion: no-preference)` 裡；暫停鈕會自動處理 `.flow`、`.scan` 等 class，自訂動畫也要在 `bm-plate[data-paused]` 時停住（看 `plates.css`）。
+- 第 0 步是總覽，之後 3–6 步由淺到深。說明文字講「發生什麼事、為什麼重要」，不要只描述畫面。
+- 示意的地方要在說明裡講清楚（大小、數量、位置哪些是示意）。圖裡的數字都要有來源。
+- 樣式寫 `<style is:inline>`，class 用自己的前綴。隨機形狀用 `seeded()`，每次建置要一樣。SVG 字串保持在 60 KB 以內；大量重複圖形用 `<symbol>`／`<use>`。
+- 分子、細胞、比例、解剖位置要正確。拿不準就查來源，不要編。
+- 紅十字是受保護的標誌，醫院用「H」。不畫血腥畫面，不畫裸露的真人。
 
-`taiwan-map` 的家數讀 `src/data/tw-companies.json`，輪廓在 `taiwan-outline.json`（內政部縣市界線，經 taiwan-atlas 簡化）。`hospital-devices` 的等級查自食藥署醫療器材許可證資料。
+## 自己先看過
+開發伺服器在 4400 埠（`curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:4400/lab/library/all/`，沒開才用 `npx astro dev --port 4400 --host 127.0.0.1` 開）。
+`node scripts/illustrations/shot.mjs plate <id> <輸出資料夾>` 會拍淺色、深色、桌面、手機每一步，並列出被切掉或重疊的標籤。用 Read 看圖，改到四種畫面都好看、警告為零。同時只開一個截圖程式。
+自評五題，每題要 4 分以上（滿分 5）才交件：一眼看懂、細節耐看、構圖飽滿、步驟有意義、手機好讀。
+
+## 3D 場景
+`src/three/scenes/<id>/`（`index.ts`＋`meta.json`），引擎在 `src/three/core/`（搬自姊妹站）。先顯示靜態海報，讀者捲到附近才載入。範例：`body-atlas`。截圖用 `shot.mjs scene <id>`。
+
+## 舊元件
+`segment-art.ts`（14 張環節插畫，200 × 122）與 `draw.ts` 的人物、植物、建築仍可用在產業類圖解。`taiwan-map` 的家數讀 `src/data/tw-companies.json`，輪廓在 `taiwan-outline.json`。`hospital-devices` 的等級查自食藥署醫療器材許可證資料。

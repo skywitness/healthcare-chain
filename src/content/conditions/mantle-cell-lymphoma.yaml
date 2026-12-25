@@ -1,0 +1,384 @@
+kind: cancer
+nameZh: 被套細胞淋巴瘤
+nameEn: Mantle cell lymphoma
+aliases:
+  - MCL
+group: blood-lymph
+depth: short
+codes:
+  icd10:
+    - C83.1
+  orpha:
+    - 52416
+spot: m-torso-lymph
+picture: lymph
+oneLiner: 少見的淋巴瘤，多見於年長男性，發現時多半已經擴散
+summary: 被套細胞淋巴瘤是少見的 B 細胞淋巴瘤，多見於六十多歲以上的男性，發現時多半已是第三、四期。它對治療反應好，但通常會再復發，很難完全治好。治療重心正從高強度化療加移植，轉到口服的 BTK 抑制劑。2026 年 12 月發表的三期試驗顯示，年長病人第一線改用口服藥加抗體、不用化療，惡化得比較慢。美國正在審查這個用法，台灣還沒有核准。
+mechanism:
+  text: 濾泡外圍有一圈 B 細胞，叫做被套區，這種淋巴瘤就從那裡長出來。超過 95% 的病人，第 11 和第 14 號染色體互換了片段，讓 CCND1 基因製造過多的 cyclin D1，推動細胞不斷分裂。異常的 B 細胞會跑到淋巴結、脾臟、骨髓和腸道。
+  src:
+    - pdq-mcl
+    - pdq-patient
+types:
+  - name: 溫和型（非淋巴結型）
+    nameEn: Leukemic non-nodal MCL
+    text: 約占 20%。癌細胞主要在血液裡，淋巴結不太腫大。許多人可以先觀察，存活時間中位數超過 15 年。
+    src:
+      - pdq-mcl
+  - name: 典型（淋巴結型）
+    nameEn: Nodal MCL
+    text: 約占 80%，淋巴結明顯腫大，惡化較快，通常需要治療。
+    src:
+      - pdq-mcl
+  - name: 高風險型
+    nameEn: Blastoid or TP53-altered MCL
+    text: 癌細胞像未成熟的芽細胞，或帶有 TP53 變化。傳統化療效果特別差，會優先考慮標靶藥組合、CAR-T 或臨床試驗。
+    src:
+      - pdq-mcl
+causes:
+  - text: 真正的原因還不清楚。診斷年齡中位數約 65 歲。台灣 2002 至 2012 年的登記資料裡，每年新診斷的男性是女性的 2 到 6 倍。
+    src:
+      - il-mcl
+      - pdq-mcl
+      - tw-subtype
+  - text: 父母、兄弟姊妹或子女得過血液癌症的人，風險約為 2 倍。這是合併 13 個研究、557 名病人的分析。
+    src:
+      - il-mcl
+signs:
+  - text: 淋巴結腫大、脾臟變大最常見，也可能在大腸長出許多小息肉。有些人會發燒、夜間流汗到濕透、體重減輕。
+    src:
+      - pdq-mcl
+      - pdq-patient
+detection:
+  - text: 台灣的公費癌症篩檢沒有淋巴瘤這一項。確診要做切片，並檢查 cyclin D1 或第 11、14 號染色體的互換。
+    src:
+      - hpa-screen
+      - pdq-mcl
+  - text: 用正子與電腦斷層掃描決定期別，有些人要加做大腸鏡或骨髓檢查。TP53 變化會影響治療選擇。治療前也要驗 B 型肝炎。
+    src:
+      - pdq-mcl
+numbers:
+  - label: 台灣一年新發生的非何杰金氏淋巴瘤
+    value: 3,386 人
+    asOf: '2023'
+    src: registry
+    basis: official
+    note: 包含所有非何杰金氏淋巴瘤
+  - label: 台灣一年新診斷的被套細胞淋巴瘤
+    value: 22 至 56 人
+    asOf: '2012'
+    src: tw-subtype
+    basis: study
+    note: 2002–2012 年癌症登記，20 歲以上，各年人數的範圍。現在的人數可能不同
+  - label: 占非何杰金氏淋巴瘤的比例（美國）
+    value: 約 5%
+    asOf: '2025'
+    src: pdq-mcl
+    basis: official
+    note: 美國一年約 4,000 名新病人
+care:
+  - when: 新診斷，體力好的 65 歲以下
+    text: 以前的標準是化療加抗體，再做自體移植。TRIANGLE 試驗收 870 人，追蹤中位數 55 個月：化療中加入 ibrutinib、不做移植的人，4 年存活率 90%，傳統做法 81%；加了 ibrutinib 後再移植也沒有更好。代價是後續追蹤期間嚴重感染較多（26% 對 15%）。台灣已核准這種用法。
+    src:
+      - triangle
+      - tfda
+  - when: 新診斷，年長或不適合移植
+    text: 常用 bendamustine 加 rituximab。ECHO 試驗收 598 名 65 歲以上的人，追蹤中位數 49.8 個月，再加 acalabrutinib 的人沒有惡化的時間中位數 66.4 個月，加安慰劑 49.6 個月，整體存活沒有顯著差別。加藥組有 12% 發生致命不良反應。美國和台灣都已核准。
+    src:
+      - echo
+      - fda-acala
+      - pdq-mcl
+      - tfda
+  - when: 復發或沒有反應
+    text: 還沒用過 BTK 抑制劑的人先用這類藥。用過又惡化的人，可換成結合方式不同的 pirtobrutinib；台灣核准給至少用過兩線治療、其中包括 BTK 抑制劑的人。美國還有 CAR-T 可用；台灣的兩種 CAR-T 都沒有核准這個用途。
+    src:
+      - pdq-mcl
+      - tfda
+      - fda-list
+treatments:
+  - kind: targeted
+    title: BTK 抑制劑
+    text: 口服藥，擋住 BTK 這個酵素，讓 B 細胞收不到生長訊號。台灣核准的有 ibrutinib、acalabrutinib、zanubrutinib 和 pirtobrutinib。要留意出血和心律不整。後來的 acalabrutinib 和 zanubrutinib，心房顫動（3% 至 4%）比 ibrutinib（10% 至 12%）少。美國現在的 ibrutinib 仿單已經沒有列這個病，zanubrutinib 和 pirtobrutinib 在美國仍是加速核准。
+    drugs:
+      - zanubrutinib
+    src:
+      - pdq-mcl
+      - tfda
+      - fda-ibru
+      - fda-aa
+  - kind: chemo
+    title: 化療加抗 CD20 抗體
+    text: 抗體 rituximab 配上化療藥 bendamustine，或讓 R-CHOP 和含 cytarabine 的組合輪流。有效後用 rituximab 維持，可以延後復發。沒有症狀的溫和型病人可以先觀察。
+    drugs:
+      - rituximab
+    src:
+      - pdq-mcl
+  - kind: cell
+    title: CAR-T 細胞治療
+    text: 把病人的 T 細胞改造成能認 CD19。美國用於復發或難治的病人，多半在 BTK 抑制劑無效之後。依據的試驗沒有對照組。主要風險是細胞激素釋放症候群和神經毒性。
+    src:
+      - pdq-mcl
+      - fda-list
+taiwan:
+  - text: 健保給付 bendamustine 加 rituximab，用於不適合自體移植的第三、四期新病人。治療過至少一次的人，可以申請 ibrutinib、acalabrutinib 或 zanubrutinib，三種只能選一種，受不了副作用才能互換。都要事前審查。
+    src:
+      - nhi-9-42
+      - nhi-9-20
+      - nhi-9-61
+      - nhi-9-100
+      - nhi-9-104
+  - text: 第一線使用 ibrutinib 或 acalabrutinib 的組合，以及 pirtobrutinib，台灣有核准，但健保署 2026-11-23 版的規定沒有列入這個病的給付。
+    src:
+      - tfda
+      - nhi-9-61
+      - nhi-9-100
+      - nhi-ch9
+research:
+  - title: 年長病人第一線不用化療
+    stage: review
+    text: MANGROVE 試驗收 510 名年長或不適合移植的新病人，追蹤中位數 44.1 個月。zanubrutinib 加 rituximab 的人，4 年沒有惡化的比例 62.4%，bendamustine 加 rituximab 是 46.2%。整體存活還沒有定論。前 6 個月，嚴重不良事件比化療組少（19.1% 對 23.6%）；但口服藥要一直吃，整段期間累計較多（56.6% 對 46%）。美國 FDA 2026 年 11 月給予優先審查，台灣未核准第一線用途。
+    src:
+      - mangrove
+      - mangrove-ajmc
+      - tfda
+  - title: 新的 BCL2 抑制劑 sonrotoclax
+    stage: new
+    text: 美國 2026 年 5 月以加速核准，用於兩線以上治療後的病人，而且要用過 BTK 抑制劑。依據的試驗有 103 人，沒有對照組，52% 的人腫瘤縮小；37% 有嚴重不良反應，以肺炎最多。和 zanubrutinib 併用的三期試驗還在收人。台灣未核准。
+    src:
+      - fda-sonro
+      - ct-sonro
+      - tfda
+genes:
+  - symbol: CCND1
+    text: 和第 14 號染色體接在一起後過度活躍，製造太多 cyclin D1，推動細胞分裂。這是診斷的關鍵。
+    src:
+      - pdq-mcl
+  - symbol: TP53
+    text: 抑癌基因。壞掉的人對傳統化療反應差，要考慮別的治療。
+    src:
+      - pdq-mcl
+  - symbol: SOX11
+    text: 表現高的多半是惡化較快的淋巴結型，溫和型則很低或沒有。
+    src:
+      - pdq-mcl
+trials:
+  cond: '"Mantle Cell Lymphoma"'
+companies:
+  - beone
+  - astrazeneca
+  - eli-lilly
+  - johnson-johnson
+  - gilead
+related:
+  - follicular-lymphoma
+  - marginal-zone-lymphoma
+  - chronic-lymphocytic-leukemia
+  - diffuse-large-b-cell-lymphoma
+glossary:
+  - kinase-inhibitor
+  - monoclonal-antibody
+  - car-t
+  - accelerated-approval
+  - progression-free-survival
+  - overall-survival
+sources:
+  - key: pdq-mcl
+    title: Mantle Cell Lymphoma Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/lymphoma/hp/mantle-cell-lymphoma-treatment
+    type: government
+    lang: en
+    published: '2025-05-12'
+    accessed: '2026-12-25'
+  - key: pdq-patient
+    title: Non-Hodgkin Lymphoma Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/lymphoma/patient/adult-nhl-treatment-pdq
+    type: government
+    lang: en
+    published: '2026-10-15'
+    accessed: '2026-12-25'
+  - key: il-mcl
+    title: 'Medical history, lifestyle, family history, and occupational risk factors for mantle cell lymphoma: the InterLymph Non-Hodgkin Lymphoma Subtypes Project'
+    publisher: Journal of the National Cancer Institute Monographs
+    url: https://pubmed.ncbi.nlm.nih.gov/25174028/
+    type: paper
+    lang: en
+    published: 2014-08
+    accessed: '2026-12-25'
+    note: 讀的是論文摘要，經 Europe PMC 官方 API 取得
+  - key: tw-subtype
+    title: Subtype-specific epidemiology of lymphoid malignancies in Taiwan compared to Japan and the United States, 2002-2012
+    publisher: Cancer Medicine
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6246924/
+    type: paper
+    lang: en
+    published: '2018-10-09'
+    accessed: '2026-12-25'
+    note: 台灣癌症登記資料庫 2002–2012 年，21,929 名 20 歲以上的淋巴瘤病人。研究沒有納入未滿 20 歲和沒有病理確診的人
+  - key: hpa-screen
+    title: 癌症篩檢介紹（乳癌、子宮頸癌、大腸癌、口腔癌、肺癌）
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/List.aspx?nodeid=211
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: triangle
+    title: 'Addition of autologous stem-cell transplantation to an ibrutinib-containing first-line treatment in patients aged 18-65 years with mantle cell lymphoma (TRIANGLE): 4·5-year follow-up'
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/42134356/
+    type: paper
+    lang: en
+    published: 2026-05
+    accessed: '2026-12-25'
+    note: 讀的是論文摘要，經 Europe PMC 官方 API 取得
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: echo
+    title: Acalabrutinib Plus Bendamustine-Rituximab in Untreated Mantle Cell Lymphoma
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/40311141/
+    type: paper
+    lang: en
+    published: '2025-05-01'
+    accessed: '2026-12-25'
+    note: 讀的是論文摘要，經 Europe PMC 官方 API 取得
+  - key: fda-acala
+    title: FDA approves acalabrutinib with bendamustine and rituximab for previously untreated mantle cell lymphoma
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-acalabrutinib-bendamustine-and-rituximab-previously-untreated-mantle-cell-lymphoma
+    type: regulator
+    lang: en
+    published: '2025-01-16'
+    accessed: '2026-12-25'
+  - key: fda-list
+    title: Oncology (Cancer) / Hematologic Malignancies Approval Notifications
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancer-hematologic-malignancies-approval-notifications
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: nhi-9-42
+    title: 藥品給付規定 9.42 Bendamustine（健保署 2026-11-23 版）
+    publisher: 成大醫院血液科網站（逐字轉載健保署條文）
+    url: https://nhi.hematology.tw/d/9.42
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明
+  - key: nhi-9-20
+    title: 藥品給付規定 9.20 Rituximab 注射劑（健保署 2026-11-23 版）
+    publisher: 成大醫院血液科網站（逐字轉載健保署條文）
+    url: https://nhi.hematology.tw/d/9.20
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明
+  - key: nhi-9-61
+    title: 藥品給付規定 9.61 Ibrutinib（健保署 2026-11-23 版）
+    publisher: 成大醫院血液科網站（逐字轉載健保署條文）
+    url: https://nhi.hematology.tw/d/9.61
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明
+  - key: nhi-9-100
+    title: 藥品給付規定 9.100 Acalabrutinib（健保署 2026-11-23 版）
+    publisher: 成大醫院血液科網站（逐字轉載健保署條文）
+    url: https://nhi.hematology.tw/d/9.100
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明
+  - key: nhi-9-104
+    title: 藥品給付規定 9.104 Zanubrutinib（健保署 2026-11-23 版）
+    publisher: 成大醫院血液科網站（逐字轉載健保署條文）
+    url: https://nhi.hematology.tw/d/9.104
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明
+  - key: nhi-ch9
+    title: 藥品給付規定第九節 抗癌瘤藥物條文清單（健保署 2026-11-23 版）
+    publisher: 成大醫院血液科網站（逐字轉載健保署條文）
+    url: https://nhi.hematology.tw/ch/9
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明
+  - key: mangrove
+    title: Chemotherapy-Free Regimen Shows Superiority in First-Line Mantle Cell Lymphoma
+    publisher: The ASCO Post
+    url: https://ascopost.com/articles/2026/12-december/chemotherapy-free-regimen-shows-superiority-in-first-line-mantle-cell-lymphoma/
+    type: news
+    lang: en
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: mangrove-ajmc
+    title: Zanubrutinib-Rituximab Tops Bendamustine-Rituximab in Untreated MCL
+    publisher: The American Journal of Managed Care
+    url: https://www.ajmc.com/view/zanubrutinib-rituximab-tops-bendamustine-rituximab-in-untreated-mcl
+    type: news
+    lang: en
+    published: '2026-12-22'
+    accessed: '2026-12-25'
+  - key: fda-sonro
+    title: FDA grants accelerated approval to sonrotoclax for relapsed or refractory mantle cell lymphoma
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-sonrotoclax-relapsed-or-refractory-mantle-cell-lymphoma
+    type: regulator
+    lang: en
+    published: '2026-05-13'
+    accessed: '2026-12-25'
+  - key: ct-sonro
+    title: Sonrotoclax 加 zanubrutinib 三期試驗（NCT06742996）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06742996
+    type: registry
+    lang: en
+    published: '2026-10-29'
+    accessed: '2026-12-25'
+  - key: fda-aa
+    title: Ongoing Cancer Accelerated Approvals
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/resources-information-approved-drugs/ongoing-cancer-accelerated-approvals
+    type: regulator
+    lang: en
+    published: '2026-12-22'
+    accessed: '2026-12-25'
+    note: 目前仍屬加速核准、還沒有轉為正式核准的癌症用途清單
+  - key: fda-ibru
+    title: openFDA：Imbruvica 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22IMBRUVICA%22&limit=1
+    type: regulator
+    lang: en
+    published: '2025-10-21'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-8
+  checkedBy: cancer-checker-8
+  checkedOn: '2026-12-25'
+  notes: 補 pirtobrutinib 的台灣條件、美國加速核准與 ibrutinib 撤除的適應症、MANGROVE 前六個月的副作用比較；改正 CAR-T 用途；刪除尚無結果的 BRUIN MCL-321 一則

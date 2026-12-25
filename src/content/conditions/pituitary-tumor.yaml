@@ -1,0 +1,304 @@
+kind: cancer
+nameZh: 腦下垂體瘤
+nameEn: Pituitary tumor
+aliases:
+  - 腦垂體瘤
+  - 腦下垂體腺瘤
+  - PitNET
+  - 腦下垂體神經內分泌腫瘤
+group: brain-eye
+depth: short
+codes:
+  icd10:
+    - D35.2
+    - C75.1
+  orpha:
+    - 99408
+spot: m-head-pituitary
+picture: pituitary
+oneLiner: 長在腦下垂體的腫瘤，絕大多數是良性，可能打亂荷爾蒙或壓到視神經
+summary: 腦下垂體在腦的底部，負責指揮全身的荷爾蒙。這裡的腫瘤絕大多數是良性，有症狀的只是少數。會造成問題的有兩種情況：分泌過多荷爾蒙，或長大後壓到視神經。治療看類型：最常見的泌乳素瘤用藥物就能控制，其他有症狀的多半先從鼻腔開刀。真正會轉移的只占千分之一到千分之二。
+mechanism:
+  text: 腦下垂體有好幾種細胞，各自製造不同的荷爾蒙。哪一種細胞長成腫瘤，就可能分泌過多的那一種荷爾蒙。也有約三成的腫瘤不會造成荷爾蒙過多，要等長大壓到旁邊的視神經或正常腺體，才出現症狀。
+  src:
+    - pdq-pit
+types:
+  - name: 泌乳素瘤
+    nameEn: Prolactinoma
+    text: 最常見的分泌型。女性可能月經停止、沒懷孕卻泌乳、不容易懷孕；男性可能性慾降低、勃起困難。
+    src:
+      - pdq-pit
+  - name: 生長激素瘤
+    nameEn: Somatotroph adenoma
+    text: 成人會得肢端肥大症，手腳和下巴變大、臉部變粗；發生在年輕人會變成巨人症。變化很慢，台灣 272 名病人從出現症狀到確診，平均隔了 6.9 年。
+    src:
+      - pdq-pit
+      - tw-acro
+  - name: 促腎上腺皮質素瘤（庫欣氏病）
+    nameEn: Corticotroph adenoma
+    text: 讓身體的皮質醇過多，常見軀幹變胖、皮膚變薄、容易瘀青和骨質流失。不治療會增加心血管疾病和感染的死亡風險。
+    src:
+      - pdq-pit
+  - name: 無功能性腫瘤
+    nameEn: Nonfunctioning adenoma
+    text: 不造成荷爾蒙過多，占約三成到三成五。常常是長大壓到周圍，出現視野缺損或頭痛才被發現，也有人是做檢查時意外看到。
+    src:
+      - pdq-pit
+causes:
+  - text: 多數是單獨發生。少數和遺傳疾病有關，例如第一型多發性內分泌腫瘤（MEN1）、卡尼氏複合症（Carney complex）和家族性肢端肥大症。
+    src:
+      - pdq-pit
+signs:
+  - text: 腫瘤變大時會頭痛、視野變窄，或因正常腺體受壓而荷爾蒙不足。各種分泌型還有自己的症狀，見上方類型。
+    src:
+      - pdq-pit
+  - text: 少數人的腫瘤突然出血或壞死，可能頭痛、嘔吐、看東西缺一塊。視力快速變差時，通常要馬上手術；大型泌乳素瘤例外，有時可以先用藥並密切觀察。
+    src:
+      - pdq-pit
+detection:
+  - text: 抽血驗荷爾蒙，加上腦下垂體磁振造影（MRI）。腫瘤小於 1 公分叫微腺瘤，1 公分以上叫大腺瘤。壓到視神經時還要檢查視野。
+    src:
+      - pdq-pit
+      - incidentaloma
+  - text: 做腦部影像時意外發現的，依大小決定要不要驗荷爾蒙、檢查視力和追蹤。
+    src:
+      - incidentaloma
+numbers:
+  - label: 美國年齡標準化發生率
+    value: 每 10 萬人 4.81 人
+    asOf: '2022'
+    src: cbtrus
+    note: 2018–2022 年平均，99.5% 是非惡性。
+    basis: official
+  - label: 美國五年相對存活率
+    value: 97.1%
+    asOf: '2021'
+    src: cbtrus
+    note: 2004–2021 年診斷，所有年齡。
+    basis: official
+  - label: 台灣一年登記為惡性的個案
+    value: 71 人
+    asOf: '2023'
+    src: hpa-report
+    note: 只收編碼為惡性的個案，不是所有腦下垂體瘤。世界衛生組織 2022 年的分類建議一律編為惡性，所以這個數字不等於會轉移的人數。
+    basis: official
+care:
+  - when: 泌乳素瘤
+    text: 先用多巴胺促效劑 cabergoline 或 bromocriptine，新診斷的病人九成以上有效，大腫瘤也可能明顯縮小。藥物無效或受不了副作用時才開刀。
+    src:
+      - pdq-pit
+  - when: 其他有症狀的腫瘤
+    text: 多半先手術，大部分從鼻腔進去。手術沒有控制住的，再用藥物或放射治療。
+    src:
+      - pdq-pit
+      - rt-delphi
+  - when: 小而沒有症狀
+    text: 可以先觀察並定期追蹤，不一定要治療。沒有治療的無功能性腫瘤可能維持不變、縮小或長大，事先很難預測；小型泌乳素瘤常常大小不變，甚至自己縮小。
+    src:
+      - incidentaloma
+      - cab-nfpa
+      - pdq-pit
+treatments:
+  - kind: surgery
+    title: 經鼻手術
+    text: 用顯微鏡或內視鏡從鼻腔經過蝶竇切除腫瘤。無功能性腫瘤手術後，七到八成的人視野改善。庫欣氏病的緩解率多半在 70% 到 90%，大腫瘤較低。
+    src:
+      - pdq-pit
+  - kind: drug
+    title: 控制荷爾蒙的藥
+    text: 肢端肥大症用體抑素類似物，例如 octreotide、lanreotide 和 pasireotide。庫欣氏病可用 osilodrostat 減少皮質醇：73 人的試驗裡，12 週後 77% 的人尿液皮質醇恢復正常，安慰劑是 8%，常見食慾下降、關節痛和噁心。這些藥台灣都已核准。
+    src:
+      - pdq-pit
+      - linc4
+      - tfda
+  - kind: radiation
+    title: 放射治療
+    text: 通常排在手術和藥物之後。見效慢，可能要 2 到 10 年；傳統照射後十年，約三成的人腦下垂體功能不足，所以要追蹤十年以上。現在多用比較精準的立體定位方式。
+    src:
+      - rt-delphi
+      - pdq-pit
+taiwan:
+  - text: 食藥署核准 cabergoline、bromocriptine 用於泌乳素過高，octreotide、lanreotide、pasireotide 用於肢端肥大症，pasireotide 和 osilodrostat 用於手術無法治癒的庫欣氏病或庫欣氏症。osilodrostat 是 2025 年 6 月才核准的。
+    src:
+      - tfda
+  - text: 無功能性腫瘤目前沒有標準用藥。臺大醫院正在做 cabergoline 的隨機試驗，預計收 30 人。2026 年的回顧認為，現有證據還不支持常規使用。
+    src:
+      - ntuh-cab
+      - cab-nfpa
+research:
+  - title: 肢端肥大症的口服藥 paltusotine
+    stage: new
+    text: 過去的體抑素類似物多半要打針。111 名沒有用藥的病人，用這種口服藥 24 週後，55.6% 的人荷爾蒙指標（IGF-1）恢復正常，安慰劑是 5.3%；常見副作用是腹瀉和腹痛。美國 2025 年 9 月、歐盟 2026 年 4 月核准，台灣未核准。
+    src:
+      - palt
+      - palt-fda
+      - palt-ema
+      - tfda
+  - title: 擋住皮質醇作用的 relacorilant
+    stage: review
+    text: 用於庫欣氏症候群，不減少皮質醇，而是擋住它的受體。三期試驗先讓 152 人用藥，再把 62 名有效的人隨機分組，繼續用藥的人比改用安慰劑的人，血壓較不會失控，副作用大致相近。美國 FDA 2025 年 12 月退回申請，沒有核准；公司 2026 年 6 月重新送件，審查期限延到 2027 年 3 月 17 日。
+    src:
+      - rela
+genes:
+  - symbol: MEN1
+    text: 天生變異會引起第一型多發性內分泌腫瘤，腦下垂體瘤是其中一種表現。
+    src:
+      - pdq-pit
+  - symbol: TP53
+    text: 正在研究能不能用來預測哪些腫瘤會變得凶猛，還要更多病人驗證。
+    src:
+      - who-pit
+trials:
+  cond: '"pituitary adenoma" OR "pituitary tumor" OR acromegaly OR prolactinoma OR "cushing disease"'
+companies:
+  - novartis
+related:
+  - acromegaly
+  - cushings-syndrome
+  - meningioma
+  - glioblastoma
+  - neuroendocrine-tumor
+glossary:
+  - hormone
+  - receptor
+  - placebo
+  - randomization
+  - complete-response-letter
+sources:
+  - key: pdq-pit
+    title: Pituitary Tumors Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/pituitary/hp/pituitary-treatment-pdq
+    type: government
+    lang: en
+    published: '2024-12-17'
+    accessed: '2026-12-25'
+  - key: tw-acro
+    title: A registry of acromegaly patients and one year following up in Taiwan
+    publisher: Journal of the Formosan Medical Association
+    url: https://pubmed.ncbi.nlm.nih.gov/30612883/
+    type: paper
+    lang: en
+    published: '2019-01-04'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: incidentaloma
+    title: 'Pituitary incidentaloma: a Pituitary Society international consensus guideline statement'
+    publisher: Nature Reviews Endocrinology
+    url: https://pubmed.ncbi.nlm.nih.gov/40555795/
+    type: paper
+    lang: en
+    published: '2025-06-24'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: cbtrus
+    title: 'CBTRUS Statistical Report: Primary Brain and Other Central Nervous System Tumors Diagnosed in the United States in 2018-2022'
+    publisher: Neuro-Oncology（美國腦瘤中央登記處 CBTRUS）
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12527013/
+    type: paper
+    lang: en
+    published: '2025-10-14'
+    accessed: '2026-12-25'
+    note: 存活率取自表 13（2004–2021 年診斷，美國 43 個癌症登記處）
+  - key: hpa-report
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+    note: 組織形態人數：腦部見第 97 頁，腦膜、脊髓見第 99 頁，其他內分泌腺見第 103 頁
+  - key: rt-delphi
+    title: Pituitary Society Delphi consensus on the role of radiotherapy for pituitary adenomas
+    publisher: Pituitary
+    url: https://pubmed.ncbi.nlm.nih.gov/42776342/
+    type: paper
+    lang: en
+    published: '2026-09-23'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: linc4
+    title: Randomized Trial of Osilodrostat for the Treatment of Cushing Disease
+    publisher: Journal of Clinical Endocrinology & Metabolism
+    url: https://pubmed.ncbi.nlm.nih.gov/35325149/
+    type: paper
+    lang: en
+    published: '2022-06-16'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+    note: 查成分英文名，只算沒有註銷的許可證
+  - key: ntuh-cab
+    title: Cabergoline in the Management of Nonfunctioning Pituitary Adenoma（NCT07034859）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07034859
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: cab-nfpa
+    title: 'Cabergoline for non-functioning pituitary adenomas: an update on an old clinical controversy'
+    publisher: Pituitary
+    url: https://pubmed.ncbi.nlm.nih.gov/42888280/
+    type: paper
+    lang: en
+    published: '2026-10-16'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: palt
+    title: Rapid and Sustained Response of Biochemically Uncontrolled Acromegaly to Once-daily Oral Paltusotine Treatment
+    publisher: Journal of Clinical Endocrinology & Metabolism
+    url: https://pubmed.ncbi.nlm.nih.gov/41128642/
+    type: paper
+    lang: en
+    published: '2026-03-17'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: palt-fda
+    title: 'Paltusotine: First Approval'
+    publisher: Drugs
+    url: https://pubmed.ncbi.nlm.nih.gov/41296264/
+    type: paper
+    lang: en
+    published: '2025-11-26'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: palt-ema
+    title: Palsonify（paltusotine）EPAR
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/medicines/human/EPAR/palsonify
+    type: regulator
+    lang: en
+    published: '2026-04-23'
+    accessed: '2026-12-25'
+  - key: rela
+    title: FDA Extends Relacorilant Review for Hypercortisolism to March 2027
+    publisher: HCPLive
+    url: https://www.hcplive.com/view/fda-extends-relacorilant-review-for-hypercortisolism-to-march-2027
+    type: news
+    lang: en
+    published: '2026-12-11'
+    accessed: '2026-12-25'
+  - key: who-pit
+    title: 'The 2022 WHO classification of tumors of the pituitary gland: An update on aggressive and metastatic pituitary neuroendocrine tumors'
+    publisher: Brain Pathology
+    url: https://pubmed.ncbi.nlm.nih.gov/39218431/
+    type: paper
+    lang: en
+    published: '2024-09-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-12
+  checkedBy: cancer-checker-12
+  checkedOn: '2026-12-25'
+  notes: 刪掉來源沒有的「1 公分以上」說法；補上泌乳素瘤不必立刻手術的例外、放射治療後功能不足的比例、relacorilant 的對照組與副作用。

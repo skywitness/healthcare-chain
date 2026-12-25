@@ -1,0 +1,291 @@
+kind: cancer
+nameZh: 橫紋肌肉瘤
+nameEn: Rhabdomyosarcoma
+aliases:
+- RMS
+- 橫紋肌惡性肉瘤
+group: bone-soft
+depth: short
+codes:
+  icd10:
+  - C49
+  orpha:
+  - 780
+spot: m-full-muscles
+oneLiner: 兒童最常見的軟組織肉瘤，癌細胞像沒長成的肌肉
+summary: 橫紋肌肉瘤的癌細胞像沒有發育完成的骨骼肌，是兒童最常見的軟組織肉瘤，一半發生在 10 歲以前。它不一定長在肌肉，頭頸部、膀胱、攝護腺、陰道附近都很常見。台灣 2023 年有 24 人確診。治療一定包含化學治療，再加上手術或放射線。沒有轉移的孩子超過七成能活過五年；一開始就轉移的，機會低很多。療程後要不要接著用低劑量化學治療，專家還在爭論。
+mechanism:
+  text: 本來要長成肌肉的細胞停在半路，一直分裂。常見的有兩種路線：腺泡型多半是 PAX3 或 PAX7 基因和 FOXO1 錯接，做出異常的蛋白質；胚胎型沒有這種錯接，約一半是 RAS 這條生長訊號出現突變。有沒有 FOXO1 錯接，比顯微鏡下的樣子更能預測預後。
+  src:
+  - acs-rms
+  - pdq-rms
+types:
+- name: 胚胎型
+  nameEn: Embryonal
+  text: 占美國病例的 57%，最常見於 4 歲以下，多長在頭頸部和泌尿生殖道，預後較好。
+  src:
+  - pdq-rms
+- name: 腺泡型
+  nameEn: Alveolar
+  text: 約占 23%，各年齡都有，常長在手腳和軀幹。約 80% 有 FOXO1 錯接，比較容易轉移和復發，治療也要加強。
+  src:
+  - pdq-rms
+- name: 梭形細胞／硬化型
+  nameEn: Spindle cell/sclerosing
+  text: 占 3% 到 10%。帶有 MYOD1 突變的惡化快、預後差，嬰兒的梭形細胞型反而多半預後很好。
+  src:
+  - pdq-rms
+- name: 多形性
+  nameEn: Pleomorphic
+  text: 幾乎只出現在成人，惡性度高。
+  src:
+  - pdq-rms
+causes:
+- text: 多數是偶發，找不到原因。美國 615 名病人裡，約 7% 天生帶有容易致癌的基因變化，例如李－佛美尼症候群（TP53）、第一型神經纖維瘤病（NF1）和 DICER1 症候群。
+  src:
+  - pdq-rms
+signs:
+- text: 看長在哪裡：身上摸到腫塊、眼睛凸出或斜視、流鼻血或像鼻塞、血尿、陰道出血、排尿或排便困難。這些症狀多半有別的原因，美國癌症協會建議，過了一週左右沒有改善就去看醫師。
+  src:
+  - acs-rms-signs
+detection:
+- text: 用磁振造影或電腦斷層看位置，切片後要驗 FOXO1 有沒有錯接，因為它會影響治療的強度。還要檢查肺、骨頭、骨髓和淋巴結；長在手腳或軀幹的，通常要取前哨淋巴結（最先接到腫瘤引流的淋巴結）化驗。
+  src:
+  - pdq-rms
+numbers:
+- label: 台灣一年新確診人數
+  value: 24 人（男 14、女 10）
+  asOf: '2023'
+  src: hpa-report
+  note: 只算登記在軟組織類別的人數
+  basis: official
+- label: 沒有轉移者，五年沒有復發或惡化的比例
+  value: 低風險 91%、標準 78%、中等 65%、高風險 49%
+  asOf: '2016'
+  src: rms-risk
+  note: 北美和歐洲 10 個試驗、4,621 名病人（1990 到 2016 年），依年齡、位置、大小和 FOXO1 等分級
+  basis: study
+- label: 美國的五年相對存活率
+  value: 未滿 15 歲 71%、15 到 19 歲 52%
+  asOf: '2017'
+  src: pdq-rms
+  note: 1975 年是 53% 和 30%，近年進步停滯
+  basis: official
+care:
+- when: 沒有轉移
+  text: 依風險決定強度。低風險用 vincristine 加 dactinomycin，有些人加一點 cyclophosphamide；風險較高的，北美加足量 cyclophosphamide，歐洲改用 ifosfamide。局部再用手術或放射線處理。
+  src:
+  - pdq-rms
+  - acs-rms-chemo
+- when: 確診時已經轉移
+  text: 用類似的化學治療，加上局部手術或放射線。五年存活率在五成以下，年紀小於 1 歲或 10 歲以上、轉移到骨頭或骨髓、轉移處多的人更低。換藥或加藥，至今都沒有比標準組合更好。
+  src:
+  - pdq-rms
+  - acs-rms-chemo
+- when: 復發
+  text: 沒有標準做法。常用 vincristine、irinotecan 加 temozolomide 或 vinorelbine 等，能手術或放射線的再處理一次，整體預後不好。
+  src:
+  - pdq-rms
+treatments:
+- kind: chemo
+  title: 化學治療
+  text: 每個人都需要，藥物的組合和強度依風險分級決定。常見的長期問題有手腳神經受損、影響生育，少數人日後會得白血病。
+  src:
+  - acs-rms-chemo
+  - pdq-rms
+- kind: surgery
+  title: 手術與放射線治療
+  text: 一開始只有在不影響外觀和功能時才會整個切掉，否則先化學治療，等腫瘤縮小再處理。這種癌對放射線敏感，多數病人都會用到；眼眶的腫瘤用化學治療加放射線，存活率超過九成。
+  src:
+  - pdq-rms
+taiwan:
+- text: 台灣的許可證裡，ifosfamide 和一種 vincristine 針劑的適應症寫了橫紋肌肉瘤。常用的 dactinomycin 查不到有效的許可證，最後一張在 2013 年由廠商註銷。國內沒有合適的替代藥時，《藥事法》允許專案核准輸入；醫院實際怎麼取得，這份資料看不出來。健保給付 pazopanib 時排除橫紋肌肉瘤。
+  src:
+  - tfda
+  - law482
+  - nhi-pazo
+research:
+- title: 延長低劑量化學治療，有沒有用？
+  stage: phase3
+  text: 歐洲 RMS2005 試驗讓 371 名高風險、沒有轉移的病人在療程後停藥，或繼續用低劑量 cyclophosphamide 和 vinorelbine。十年存活率是繼續用藥 83%、停藥 71%；代價是約八成的人白血球明顯低下，31% 發生感染。但美國 2026 年拿兩個舊試驗回頭比較，看不出差別，不過那不是隨機分組。美國 2026 年 7 月開始的三期試驗，預計收 342 名中風險病人，比較「劑量較高、時間較短」和「劑量較低、再加延長治療」。
+  src:
+  - rms2005
+  - rms2005-first
+  - cog-maint
+  - nct07466316
+- title: 一開始就轉移的人，加 vinorelbine 有用嗎？
+  stage: phase3
+  text: ARST2031 試驗收了 113 名高風險病人，也就是一開始就有轉移的人，比較第一線化學治療加或不加 vinorelbine，兩組最後都有低劑量的延長治療。主要資料在 2026 年 6 月收集完成，還沒公布結果。
+  src:
+  - arst2031
+  - pdq-rms
+- title: 瞄準錯接的蛋白質與 FGFR4
+  stage: lab
+  text: 2026 年國際專家會議把直接拆掉 PAX3::FOXO1、PAX7::FOXO1 蛋白質列為優先方向，多數還在實驗室。認得 FGFR4 的 CAR-T 和抗體藥物複合體已經有人體試驗，結果還沒出來。
+  src:
+  - rms-workshop
+genes:
+- symbol: FOXO1
+  text: 和 PAX3 或 PAX7 錯接，出現在約 80% 的腺泡型，代表風險較高。
+  src:
+  - pdq-rms
+  - rms-risk
+- symbol: PAX3
+  text: 最常和 FOXO1 錯接的對象，約占腺泡型的 60%，預後比 PAX7 錯接的差。
+  src:
+  - pdq-rms
+- symbol: MYOD1
+  text: 梭形細胞／硬化型的突變，惡化快。一系列 12 名兒童中有 10 人死於這個病。
+  src:
+  - pdq-rms
+- symbol: TP53
+  text: 胚胎型約 10% 到 15% 有變化；天生帶有變化的人屬於李－佛美尼症候群。
+  src:
+  - pdq-rms
+trials:
+  cond: EXPANSION[Term]rhabdomyosarcoma
+related:
+- soft-tissue-sarcoma
+- ewing-sarcoma
+- osteosarcoma
+- neuroblastoma
+- wilms-tumor
+glossary:
+- chemotherapy
+- gene
+- car-t
+- adc
+- clinical-trial
+sources:
+- key: acs-rms
+  title: Rhabdomyosarcoma
+  publisher: 美國癌症協會（ACS）
+  url: https://www.cancer.org/cancer/types/rhabdomyosarcoma.html
+  type: association
+  lang: en
+  published: '2025-06-02'
+  accessed: '2026-12-25'
+- key: pdq-rms
+  title: Childhood Rhabdomyosarcoma Treatment (PDQ®)–Health Professional Version
+  publisher: 美國國家癌症研究所（NCI）
+  url: https://www.cancer.gov/types/soft-tissue-sarcoma/hp/rhabdomyosarcoma-treatment-pdq
+  type: government
+  lang: en
+  published: '2025-04-11'
+  accessed: '2026-12-25'
+- key: acs-rms-signs
+  title: Signs and Symptoms of Rhabdomyosarcoma
+  publisher: 美國癌症協會（ACS）
+  url: https://www.cancer.org/cancer/types/rhabdomyosarcoma/detection-diagnosis-staging/signs-symptoms.html
+  type: association
+  lang: en
+  published: '2025-06-02'
+  accessed: '2026-12-25'
+- key: hpa-report
+  title: 112 年癌症登記報告
+  publisher: 衛生福利部國民健康署
+  url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+  type: government
+  lang: zh-TW
+  published: '2025-12'
+  accessed: '2026-12-25'
+  note: 組織形態人數見骨、關節及關節軟骨（第 62 到 63 頁），以及結締組織、軟組織及其他皮下組織（第 64 到 65 頁）
+- key: rms-risk
+  title: 'Toward a Common Risk Stratification for Localized Rhabdomyosarcoma: Results of an International Soft Tissue Sarcoma Consortium Pooled Analysis'
+  publisher: Journal of Clinical Oncology
+  url: https://pubmed.ncbi.nlm.nih.gov/43153594/
+  type: paper
+  lang: en
+  published: '2026-12-08'
+  accessed: '2026-12-25'
+  note: 以 NCBI E-utilities 讀取摘要
+- key: acs-rms-chemo
+  title: Chemotherapy for Rhabdomyosarcoma
+  publisher: 美國癌症協會（ACS）
+  url: https://www.cancer.org/cancer/types/rhabdomyosarcoma/treating/chemotherapy.html
+  type: association
+  lang: en
+  published: '2025-06-02'
+  accessed: '2026-12-25'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: '2026-12'
+  accessed: '2026-12-25'
+- key: nhi-pazo
+  title: 藥品給付規定 9.41 Pazopanib（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/9.41
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
+- key: rms2005
+  title: 'Maintenance Chemotherapy in Patients With High-Risk Rhabdomyosarcoma: Long-Term Survival Analysis of the European Paediatric Soft Tissue Sarcoma Study Group RMS 2005 Trial'
+  publisher: Journal of Clinical Oncology
+  url: https://pubmed.ncbi.nlm.nih.gov/40053891/
+  type: paper
+  lang: en
+  published: '2025-03-07'
+  accessed: '2026-12-25'
+  note: 以 NCBI E-utilities 讀取摘要
+- key: cog-maint
+  title: Does Maintenance Therapy Improve Survival of Patients With Intermediate-Risk Rhabdomyosarcoma Treated With VAC/VI Regimen? A Report From the Children's Oncology Group
+  publisher: JCO Oncology Advances
+  url: https://pubmed.ncbi.nlm.nih.gov/43230344/
+  type: paper
+  lang: en
+  published: '2026-11-18'
+  accessed: '2026-12-25'
+  note: 以 NCBI E-utilities 讀取摘要
+- key: nct07466316
+  title: 中風險橫紋肌肉瘤化學治療比較試驗（NCT07466316）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT07466316
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: arst2031
+  title: ARST2031（NCT04994132）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT04994132
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: rms-workshop
+  title: Paediatric Therapeutic Development Workshop on rhabdomyosarcoma
+  publisher: British Journal of Cancer
+  url: https://pubmed.ncbi.nlm.nih.gov/42288687/
+  type: paper
+  lang: en
+  published: '2026-06-13'
+  accessed: '2026-12-25'
+  note: 以 NCBI E-utilities 讀取摘要
+- key: rms2005-first
+  title: 'Vinorelbine and continuous low-dose cyclophosphamide as maintenance chemotherapy in patients with high-risk rhabdomyosarcoma (RMS 2005): a multicentre, open-label, randomised, phase 3 trial'
+  publisher: The Lancet Oncology
+  url: https://pubmed.ncbi.nlm.nih.gov/31562043/
+  type: paper
+  lang: en
+  published: '2019-09-24'
+  accessed: '2026-12-25'
+  note: 以 NCBI E-utilities 讀取摘要
+- key: law482
+  title: 藥事法第 48-2 條
+  publisher: 全國法規資料庫
+  url: https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0030001&flno=48-2
+  type: law
+  lang: zh-TW
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-14
+  checkedBy: cancer-checker-14
+  checkedOn: '2026-12-25'
+  notes: 逐條打開來源核對。更正美國 2026 年三期試驗比較的內容，補上 RMS2005 的副作用、轉移病人的不利因素，以及專案核准輸入的法源。

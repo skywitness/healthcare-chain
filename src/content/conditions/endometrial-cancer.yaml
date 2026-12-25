@@ -1,0 +1,498 @@
+kind: cancer
+nameZh: 子宮內膜癌
+nameEn: Endometrial cancer
+aliases:
+  - 子宮體癌
+group: breast-women
+depth: full
+codes:
+  icd10: [C54]
+spot: f-torso-uterus
+picture: uterus
+oneLiner: 子宮內側那層內膜的細胞癌變，最常見的警訊是停經後出血
+summary: 子宮內膜癌從子宮最內層的內膜長出來，台灣的發生率四十多年來一直上升，和肥胖、雌激素長期刺激有關。它常在早期就因為不正常出血被發現，所以多數人靠手術就能治好。這幾年變化很大：醫師開始依腫瘤的四種基因分型決定手術後要不要再治療；晚期病人在化學治療之外多了免疫治療。目前最受注意的研究，是把化療藥送進癌細胞的 ADC。
+mechanism:
+  text: 子宮內膜每個月會隨雌激素增厚，再隨月經剝落，黃體素負責讓增厚停下來。雌激素太多、黃體素不夠時，內膜會一直增生，有些細胞因此累積突變，變成癌症。脂肪細胞也會製造雌激素，所以肥胖會提高風險。另一群子宮內膜癌和荷爾蒙沒有明顯關係，多半發生在已經萎縮的內膜，常帶有 TP53 突變，預後也比較差。
+  src: [pdq, jama-2026]
+types:
+  - name: 子宮內膜樣癌
+    nameEn: Endometrioid carcinoma
+    text: 最常見。台灣 2023 年子宮體癌裡，低惡性度的占 63%，高惡性度的占 10%。低惡性度的多半和雌激素有關，預後較好。
+    src: [tw-report, pdq]
+  - name: 漿液性癌與明亮細胞癌
+    nameEn: Serous and clear cell carcinoma
+    text: 在台灣合計約占 7.6%。即使看起來還在早期，也容易復發，手術後通常要加化學治療。
+    src: [tw-report, pdq]
+  - name: 癌肉瘤
+    nameEn: Carcinosarcoma
+    text: 同時有癌和肉瘤的樣子，在台灣約占 4.4%。以前歸在子宮肉瘤，現在認為源頭是內膜的癌細胞，照高風險的子宮內膜癌治療。
+    src: [tw-report, pdq]
+  - name: 基因分型一：POLE 突變型
+    nameEn: POLE-mutated
+    text: 負責校對 DNA 的 POLE 壞掉，突變數量非常多，預後反而好。早期病人手術後通常可以不再治療。
+    src: [pdq, portec4a]
+  - name: 基因分型二：錯配修復缺陷型
+    nameEn: Mismatch repair deficient (dMMR / MSI-H)
+    text: 修補 DNA 複製錯誤的工具壞掉，所以突變很多。預後中等，晚期時從免疫治療得到的好處最大。
+    src: [pdq, ruby-4y]
+  - name: 基因分型三：p53 異常型
+    nameEn: p53 abnormal
+    text: 預後最差的一型，漿液性癌多半屬於這一型。即使在早期，手術後也常需要更多治療。
+    src: [pdq, tcga, portec4a]
+  - name: 基因分型四：沒有特殊變化型
+    nameEn: No specific molecular profile (NSMP)
+    text: 沒有上面三種變化，預後中等。要再看腫瘤惡性度、侵犯深度等條件來判斷風險。
+    src: [pdq]
+causes:
+  - text: 長期受雌激素刺激、又沒有黃體素平衡，是主要原因。常見情形包括肥胖、初經早或停經晚、沒有生育、多囊性卵巢症候群、糖尿病，以及停經後只補充雌激素。
+    src: [pdq]
+  - text: 國健署指出，BMI 大於 30 的人，風險是正常體重者的 2 到 10 倍。台灣研究則發現，肥胖女性的風險約是正常體重者的 2 倍。
+    src: [hpa-2024, hpa-2025]
+  - text: 治療或預防乳癌的 tamoxifen 會刺激子宮內膜，風險因此上升。用藥中出現不正常出血，需要檢查內膜。
+    src: [pdq]
+  - text: 約 3% 到 5% 和遺傳有關，主要是林奇症候群，也就是遺傳到錯配修復基因的變化。這些人確診年齡的中位數約 48 歲，也容易得大腸直腸癌。
+    src: [genetics-pdq, ghr-lynch]
+signs:
+  - text: 不正常的陰道出血是最常見的表現，75% 到 90% 的病人因此就醫。常見情形是停經後又出血、兩次月經之間出血、經血變多，或持續有紅色分泌物。
+    src: [jama-2026, hpa-2025]
+  - text: 也可能有貧血、疲倦或下腹疼痛。異常出血的原因很多，不一定是癌症，但停經後出血需要檢查。
+    src: [hpa-2025, hpa-2024]
+detection:
+  - text: 目前沒有國際公認有效的子宮內膜癌篩檢工具，台灣也沒有公費篩檢。子宮頸抹片不是用來找它的，只有約 10% 的病人會在抹片上看到掉下來的癌細胞，所以抹片正常不能排除。
+    src: [hpa-2024, hpa-2025]
+  - text: 醫師會先用陰道超音波看內膜厚度，再取內膜組織化驗。取樣可以在門診做，也可以做子宮內膜刮搔；需要時用子宮鏡直接看裡面。確診一定要有組織。
+    src: [pdq, jama-2026]
+  - text: 確診後會化驗腫瘤的錯配修復蛋白質、p53 和 POLE，把它分到四種基因分型。分型會影響手術後要不要再治療，也決定晚期用哪種藥。
+    src: [pdq]
+numbers:
+  - label: 台灣一年新確診人數（子宮體癌）
+    value: 3,690 人
+    asOf: '2023'
+    src: registry
+    note: 子宮體癌包含子宮內膜癌和子宮肉瘤，其中 93% 是子宮內膜癌。年齡中位數 57 歲
+    basis: official
+  - label: 台灣子宮體癌發生率的變化
+    value: 每十萬名女性 1.00 人升到 19.26 人
+    asOf: '2023'
+    src: registry
+    note: 1979 年和 2023 年相比，已依年齡標準化，包含子宮肉瘤
+    basis: official
+  - label: 台灣子宮體癌的五年相對存活率
+    value: 82.1%
+    asOf: '2024'
+    src: tw-survival
+    note: 2019 到 2023 年診斷、追蹤到 2024 年的侵襲癌，所有期別合計，包含子宮肉瘤
+    basis: official
+  - label: 台灣子宮體癌確診時的期別
+    value: 0 期 8.0%、I 期 64.6%、II 期 5.0%、III 期 11.8%、IV 期 9.0%
+    asOf: '2023'
+    src: tw-report
+    note: 醫院長表申報的 3,783 人，其餘期別不詳
+    basis: official
+  - label: 美國各期別的五年相對存活率
+    value: 局限在子宮 94.9%、擴散到附近 70.1%、遠端轉移 19.9%
+    asOf: '2022'
+    src: seer
+    note: 美國 SEER 2016 到 2022 年的子宮體癌病人
+    basis: official
+care:
+  - when: 早期，風險低
+    text: 標準治療是切除子宮和兩側輸卵管、卵巢，多用腹腔鏡等微創手術，恢復較快，存活率和開腹相近。也可以只切哨兵淋巴結，看有沒有轉移。低風險的人手術後追蹤就好。有些年輕病人可以評估保留卵巢。
+    src: [pdq, jama-2026]
+  - when: 早期，風險中等或較高
+    text: 手術後可能加陰道內的近接放射線，減少局部復發；惡性度高、侵犯較深的人，可能照骨盆放射線。漿液性、明亮細胞癌和癌肉瘤則常加化學治療。有做基因分型時也會列入考慮：POLE 突變型可以少治療，p53 異常型則可能要多治療。
+    src: [pdq, jama-2026, portec4a]
+  - when: 很早期，想保留生育能力
+    text: 低惡性度的子宮內膜樣癌、磁振造影確認只在內膜的人，可以評估先用高劑量黃體素，不立刻切子宮。這段期間要定期取內膜化驗，因為可能復發。完成生育後，仍建議切除子宮。
+    src: [fertility]
+  - when: 第三、四期或復發的第一線
+    text: 能手術的先手術，再用 carboplatin 加 paclitaxel 化學治療，並考慮同時加上 PD-1 或 PD-L1 免疫藥，之後單獨用免疫藥維持。錯配修復缺陷型的好處最大。只在陰道局部復發、之前沒照過放射線的人，放射線仍可能治好。
+    src: [pdq, jama-2026, ruby-os]
+  - when: 第一線之後惡化
+    text: 沒用過免疫藥的人：錯配修復缺陷型可單獨用免疫藥，其他型可用 lenvatinib 加 pembrolizumab。HER2 強陽性的人可用 trastuzumab deruxtecan。荷爾蒙受體陽性、惡性度低的腫瘤，可用黃體素類藥物。其他人用單一化學治療藥，效果有限。
+    src: [tfda, kn775, pdq, trofuse005]
+treatments:
+  - kind: surgery
+    title: 手術
+    text: 切除子宮、輸卵管和卵巢，並評估淋巴結。它既是治療，也是分期的依據。2,616 人的隨機試驗中，腹腔鏡和開腹手術的 5 年存活率都是 89.8%，腹腔鏡住院時間較短，也比較快恢復日常活動。
+    src: [pdq]
+  - kind: radiation
+    title: 放射線治療
+    text: 近接治療是把放射源暫時放進陰道，只照最容易復發的位置；體外照射的範圍包括整個骨盆。它能減少局部復發，但沒有證實能延長存活。近接治療對腸胃的副作用比較少，所以是第一期手術後需要放射線時的首選。
+    src: [pdq]
+  - kind: chemo
+    title: 化學治療
+    text: carboplatin 加 paclitaxel 是標準組合，用在第三、四期、復發，以及惡性度高的早期病人。1,381 人的三期試驗顯示，它和三種藥的組合相比，死亡風險幾乎相同，存活時間中位數為 37 對 41 個月，所以成為標準。
+    src: [pdq]
+  - kind: immuno
+    title: 免疫檢查點抑制劑
+    text: 放開免疫細胞的煞車，和化學治療一起用，再單獨維持。RUBY 試驗有 494 人，和只用化學治療相比，加上 dostarlimab 後死亡風險少 31%；其中錯配修復缺陷型追蹤約 4 年，死亡風險少 66%。同類藥還有 pembrolizumab 和 durvalumab。免疫系統可能攻擊正常器官，例如甲狀腺、肺和腸。
+    drugs: [pembrolizumab]
+    src: [ruby-os, ruby-4y, tfda, keytruda]
+  - kind: targeted
+    title: lenvatinib 加 pembrolizumab
+    text: lenvatinib 是口服標靶藥，和免疫藥搭配後，連錯配修復正常的腫瘤也有效。827 名用過含鉑化學治療的病人裡，存活時間中位數為 18.3 個月，化學治療為 11.4 個月。代價是副作用重，88.9% 的人出現嚴重副作用，化學治療為 72.7%，其中最常見的是高血壓。
+    drugs: [pembrolizumab]
+    src: [kn775, pdq, tfda]
+  - kind: targeted
+    title: durvalumab 加 olaparib 維持
+    text: DUO-E 試驗有 718 人，化學治療加 durvalumab 後，再用 durvalumab 和 PARP 抑制劑 olaparib 維持，惡化或死亡的風險比只用化學治療少 45%。台灣核准這個組合用於錯配修復正常的病人；美國只核准 durvalumab 用於錯配修復缺陷的病人，沒有核准加 olaparib。
+    drugs: [olaparib]
+    src: [duo-e, tfda, fda-list]
+  - kind: hormone
+    title: 荷爾蒙治療
+    text: 用黃體素類藥物，讓內膜細胞停止增生。用在想保留生育能力的很早期病人，或荷爾蒙受體陽性的轉移病人。沒有黃體素受體的腫瘤很少有反應：一項 115 人的研究裡，受體陽性有 75% 腫瘤縮小，陰性只有 7%。
+    src: [pdq, fertility]
+  - kind: adc
+    title: trastuzumab deruxtecan
+    text: 認得 HER2 的 ADC。二期試驗的 40 名子宮內膜癌病人裡，57.5% 腫瘤明顯縮小，沒有對照組。台灣和美國都核准用於 HER2 強陽性、治療過且沒有其他合適療法的實體腫瘤，美國屬於加速核准。要注意間質性肺病，曾有人因此死亡。
+    drugs: [trastuzumab-deruxtecan]
+    src: [pantumor02, tfda, fda-list]
+taiwan:
+  - text: 健保從 2026 年 8 月起，給付 dostarlimab 加化學治療、之後單獨使用，用於錯配修復缺陷的晚期或首次復發病人第一線治療，用藥前要先審查。錯配修復正常的病人還沒有納入。
+    src: [nhi-io]
+  - text: 台灣已核准 dostarlimab、pembrolizumab 和 durvalumab 三種免疫藥和化學治療併用，也核准 lenvatinib 加 pembrolizumab。但在健保 2026-11-23 版規定裡，除了 dostarlimab，其他都還沒有子宮內膜癌的給付。
+    src: [tfda, nhi-io, nhi-lenva]
+research:
+  - title: Trop-2 ADC：sacituzumab tirumotecan
+    stage: review
+    text: 化學治療和免疫藥都用過的人，過去只能再用單一化療藥。TroFuse-005 三期試驗有 776 人，用這個 ADC 的人存活時間中位數為 19.0 個月，化學治療為 12.1 個月，死亡風險少 32%。嚴重副作用較多（69% 對 57%），貧血和口腔炎最常見。癌肉瘤和錯配修復缺陷型沒有看到明顯好處，但人數少，還不能下定論。美國 FDA 優先審查中，目標日期是 2027 年 6 月 15 日；台灣還沒有許可證。
+    src: [trofuse005, trofuse-news, fda-date, tfda]
+  - title: 依基因分型決定手術後治療
+    stage: phase3
+    text: PORTEC-4a 試驗有 564 名風險中等偏高的早期病人。依分型治療的那組，46% 的人屬於低風險，手術後不必照放射線。5 年陰道復發率為 4.5%，全部照近接放射線的那組為 1.6%，差距在事先訂的容許範圍內。這代表將近一半的人手術後可以不再治療，但要接受稍高的局部復發機會。
+    src: [portec4a]
+  - title: 手術後加免疫藥：不是人人有效
+    stage: phase3
+    text: KEYNOTE-B21 試驗有 1,095 名已切乾淨的高風險病人，手術後的化學治療加上 pembrolizumab，整體沒有減少復發，兩組 2 年沒有復發或死亡的比例是 75% 和 76%。但錯配修復缺陷的 281 人似乎有好處，風險少約七成。RAINBO 計畫裡有一項三期試驗，正在這群人身上，比較放射線加 durvalumab 和只用放射線（可加化學治療）。
+    src: [b21, nct05255653]
+  - title: 第一線不用化療：沒有成功
+    stage: phase3
+    text: lenvatinib 加 pembrolizumab 在第二線有效，研究者想知道能不能提前取代化學治療。LEAP-001 試驗有 842 人，錯配修復正常的病人存活時間中位數為 30.9 對 29.4 個月，沒有達到試驗標準，嚴重副作用反而較多（79% 對 67%）。化學治療因此仍是第一線的基礎。
+    src: [leap001]
+  - title: HER2 腫瘤：ADC 移到第一線
+    stage: phase3
+    text: 兩項三期試驗正在測試 trastuzumab deruxtecan。一項收晚期、錯配修復正常、有 HER2 表現的病人，搭配免疫藥，和標準的化學治療加 pembrolizumab 比較，預計收 600 人；另一項用在手術後，預計收 710 人。台灣都有試驗點，還沒有結果。
+    src: [nct06989112, nct07022483]
+  - title: 減重藥能不能幫忙保留子宮
+    stage: phase2
+    text: 肥胖是主因之一，研究者想知道 GLP-1 藥物加黃體素，能不能讓更多年輕病人免於切除子宮。美國病歷資料比對兩組各 432 名 45 歲以下的人（包含癌前病變），18 個月內切除子宮的比例為 10.2%，只用黃體素的為 23.4%。這種回顧資料可能受其他因素影響，只有 20 人的二期試驗在 2026 年才開始。
+    src: [glp1-ec, nct07107334]
+genes:
+  - symbol: PTEN
+    text: 平常會踩住細胞生長的煞車，可能是子宮內膜癌最常突變的基因。
+    src: [ghr-pten, tcga]
+  - symbol: POLE
+    text: 複製 DNA 時負責校對。突變的腫瘤錯誤非常多，但預後好，手術後常可少治療。
+    src: [pdq, tcga]
+  - symbol: MLH1
+    text: 錯配修復基因之一。壞掉時 DNA 錯誤愈積愈多，遺傳到變化就是林奇症候群。
+    src: [ghr-lynch]
+  - symbol: MSH2
+    text: 錯配修復基因之一。MLH1 和 MSH2 有遺傳變化的人，一生得癌症的風險比 MSH6、PMS2 高。
+    src: [ghr-lynch]
+  - symbol: TP53
+    text: 突變的腫瘤預後差，漿液性癌很常見。
+    src: [pdq, tcga]
+  - symbol: PIK3CA
+    text: 子宮內膜樣癌常見的突變，讓生長訊號變強。
+    src: [tcga]
+  - symbol: ERBB2
+    text: 做出 HER2。過度表現在和雌激素無關的那群腫瘤較常見，有對應的 ADC。
+    src: [pdq, pantumor02]
+  - symbol: CTNNB1
+    text: 子宮內膜樣癌常見的突變。PORTEC-4a 試驗用它把沒有特殊變化型再分成風險低和中等。
+    src: [tcga, portec4a]
+registry: 子宮體
+trials:
+  cond: endometrial cancer
+companies: [gsk, merck-msd, astrazeneca, eisai, daiichi-sankyo, gilead]
+related: [uterine-sarcoma, ovarian-cancer, cervical-cancer, colorectal-cancer, breast-cancer]
+glossary: [checkpoint-inhibitor, adc, hormone, biomarker, targeted-therapy, hazard-ratio, overall-survival, non-inferiority, accelerated-approval, priority-review]
+sources:
+  - key: pdq
+    title: Endometrial Cancer Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/uterine/hp/endometrial-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-05-14'
+    accessed: '2026-12-25'
+  - key: genetics-pdq
+    title: Genetics of Breast and Gynecologic Cancers (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/breast/hp/breast-ovarian-genetics-pdq
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: jama-2026
+    title: 'Endometrial Cancer: A Review'
+    publisher: JAMA
+    url: https://pubmed.ncbi.nlm.nih.gov/41973450/
+    type: paper
+    lang: en
+    published: '2026-05-12'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: seer
+    title: 'Cancer Stat Facts: Uterine Cancer'
+    publisher: 美國國家癌症研究所 SEER 計畫
+    url: https://seer.cancer.gov/statfacts/html/corp.html
+    type: dataset
+    lang: en
+    accessed: '2026-12-25'
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: tw-report
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    published: 2025-12
+    accessed: '2026-12-25'
+    note: 組織形態見子宮體一節（第 76 到 77 頁），期別見表十六之二（第 642 頁）
+  - key: tw-survival
+    title: 台灣女性 10 大癌症 108 到 112 年新發個案存活率（追蹤至 113 年）
+    publisher: 台灣癌症登記中心
+    url: https://twcr.tw/wp-content/uploads/2025/12/Survival_108_112.pdf
+    type: dataset
+    lang: zh-TW
+    published: 2025-12
+    accessed: '2026-12-25'
+  - key: hpa-2024
+    title: 異常出血要注意 小心子宮內膜癌找上門
+    publisher: 衛生福利部國民健康署
+    url: https://www.mohw.gov.tw/cp-16-80346-1.html
+    type: government
+    lang: zh-TW
+    published: '2024-10-29'
+    accessed: '2026-12-25'
+  - key: hpa-2025
+    title: 遠離子宮內膜癌 就從「警覺出血」開始
+    publisher: 衛生福利部國民健康署
+    url: https://www.mohw.gov.tw/cp-16-82959-1.html
+    type: government
+    lang: zh-TW
+    published: '2025-07-04'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: nhi-io
+    title: 藥品給付規定 9.69 免疫檢查點抑制劑（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.69
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
+  - key: nhi-lenva
+    title: 藥品給付規定 9.63 Lenvatinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.63
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文；條文只列甲狀腺癌和肝細胞癌。
+  - key: fda-list
+    title: Oncology (Cancer) / Hematologic Malignancies Approval Notifications
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancer-hematologic-malignancies-approval-notifications
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+    note: durvalumab 用於 dMMR 子宮內膜癌見 2024-06-14；trastuzumab deruxtecan 用於 HER2 陽性（IHC 3+）實體腫瘤的加速核准見 2024-04-05
+  - key: keytruda
+    title: openFDA：Keytruda 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=set_id:%229333c79b-d487-4538-a9f0-71b91a02b287%22&limit=1
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: ruby-os
+    title: Overall survival in patients with endometrial cancer treated with dostarlimab plus carboplatin-paclitaxel in the randomized RUBY trial
+    publisher: Annals of Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/38866180/
+    type: paper
+    lang: en
+    published: '2024-06-10'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: ruby-4y
+    title: Four-year survival outcomes with dostarlimab plus chemotherapy in mismatch repair deficient/microsatellite instability-high primary advanced or recurrent endometrial cancer in the RUBY trial
+    publisher: Gynecologic Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42215378/
+    type: paper
+    lang: en
+    published: '2026-05-29'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: kn775
+    title: Lenvatinib plus Pembrolizumab for Advanced Endometrial Cancer
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/35045221/
+    type: paper
+    lang: en
+    published: '2022-01-19'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: duo-e
+    title: 'Durvalumab Plus Carboplatin/Paclitaxel Followed by Maintenance Durvalumab With or Without Olaparib as First-Line Treatment for Advanced Endometrial Cancer: The Phase III DUO-E Trial'
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/37864337/
+    type: paper
+    lang: en
+    published: '2023-10-21'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: pantumor02
+    title: 'Trastuzumab deruxtecan in HER2-expressing gynecologic cancers from DESTINY-PanTumor02'
+    publisher: Journal of Gynecologic Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42135959/
+    type: paper
+    lang: en
+    published: '2026-05-06'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: fertility
+    title: 'Fertility-sparing treatments for patients with endometrial cancer: A comprehensive review'
+    publisher: Clinical and Experimental Reproductive Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/41069261/
+    type: paper
+    lang: en
+    published: '2025-10-10'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: trofuse005
+    title: "Sacituzumab tirumotecan versus treatment of physician's choice in previously treated endometrial cancer (TroFuse-005): a randomised, open-label, phase 3 trial"
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/42933460/
+    type: paper
+    lang: en
+    published: '2026-10-26'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: trofuse-news
+    title: 'TroFuse-005: Sacituzumab Tirumotecan Improves Overall Survival in Previously Treated Endometrial Cancer'
+    publisher: The ASCO Post
+    url: https://ascopost.com/articles/2026/12-december/trofuse-005-sacituzumab-tirumotecan-improves-overall-survival-in-previously-treated-endometrial-cancer/
+    type: news
+    lang: en
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: fda-date
+    title: Sac-TMT Earns FDA Priority Review in Pretreated Endometrial Cancer
+    publisher: CancerNetwork
+    url: https://www.cancernetwork.com/view/sac-tmt-earns-fda-priority-review-in-pretreated-endometrial-cancer
+    type: news
+    lang: en
+    published: '2026-11-03'
+    accessed: '2026-12-25'
+  - key: portec4a
+    title: 'Molecular profile-based adjuvant treatment for women with high-intermediate risk endometrial cancer (PORTEC-4a)'
+    publisher: The Lancet Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/41449145/
+    type: paper
+    lang: en
+    published: 2026-01
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: b21
+    title: 'KEYNOTE-B21: pembrolizumab or placebo plus adjuvant chemotherapy with or without radiotherapy in patients with newly diagnosed, high-risk endometrial cancer'
+    publisher: Annals of Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/39284383/
+    type: paper
+    lang: en
+    published: '2024-09-14'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: leap001
+    title: 'First-Line Lenvatinib Plus Pembrolizumab Versus Chemotherapy for Advanced Endometrial Cancer: A Randomized, Open-Label, Phase III Trial'
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/39591551/
+    type: paper
+    lang: en
+    published: '2024-11-26'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: glp1-ec
+    title: Impact of GLP-1 RA plus progestin therapy on fertility-sparing management of endometrial intraepithelial neoplasia and endometrial cancer
+    publisher: Gynecologic Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42000371/
+    type: paper
+    lang: en
+    published: 2026-04
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: nct05255653
+    title: RAINBO（NCT05255653）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05255653
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nct06989112
+    title: DESTINY-Endometrial01（NCT06989112）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06989112
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nct07022483
+    title: Trastuzumab Deruxtecan 手術後輔助治療試驗（NCT07022483）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07022483
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nct07107334
+    title: GLP-1 藥物加黃體素子宮內避孕器試驗（NCT07107334）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07107334
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: tcga
+    title: Integrated genomic characterization of endometrial carcinoma
+    publisher: Nature
+    url: https://pubmed.ncbi.nlm.nih.gov/23636398/
+    type: paper
+    lang: en
+    published: '2013-05-02'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: ghr-lynch
+    title: Lynch syndrome
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/condition/lynch-syndrome/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: ghr-pten
+    title: PTEN gene
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/gene/pten/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-2
+  checkedBy: cancer-checker-2
+  checkedOn: '2026-12-25'
+  notes: 逐條打開來源核對。把容易和「嚴重不良事件」混淆的數字改寫成嚴重副作用並補上對照組，補充 sacituzumab tirumotecan 沒有明顯好處的族群，統一林奇症候群的寫法

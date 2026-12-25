@@ -1,0 +1,317 @@
+kind: cancer
+nameZh: 肝母細胞瘤
+nameEn: Hepatoblastoma
+aliases:
+  - 肝胚細胞瘤
+group: childhood
+depth: short
+codes:
+  icd10:
+    - C22.2
+  orpha:
+    - 449
+spot: m-torso-liver
+picture: liver
+oneLiner: 幼兒最常見的肝癌，和大人的肝癌不同，靠化療加手術多半能治好
+summary: 肝母細胞瘤由還沒長成熟的肝細胞形成，通常在 3 歲以前發現。它和 B 型肝炎引起的成人肝癌是不同的病。常見的表現是肚子脹大或摸到硬塊。九成孩子血液裡的甲型胎兒蛋白（AFP）會升高，可以用來診斷和追蹤。治好的關鍵是完整切除；一開始切不掉的，先用含 cisplatin 的化療縮小，仍切不掉再考慮肝臟移植。
+mechanism:
+  text: 超過八成的腫瘤有 CTNNB1 基因變化，讓叫做 WNT 的生長訊號一直開著，停在胚胎或胎兒階段的肝細胞就不斷增生。它是兒童癌症裡基因突變最少的一種，平均每個腫瘤只有三個左右。
+  src:
+    - pdq-hb
+types:
+  - name: 分化良好的胎兒型
+    nameEn: Well-differentiated fetal
+    text: 約占 4%，看起來很像正常的胎兒肝細胞。完整切除後幾乎不需要化療，三到五年存活率 100%。
+    src:
+      - pdq-hb
+  - name: 一般型
+    nameEn: Epithelial or mixed
+    text: 最常見，混合不同成熟度的肝細胞，有些還帶有像骨頭的組織。手術外還需要化療。
+    src:
+      - pdq-hb
+  - name: 小細胞未分化型
+    nameEn: Small cell undifferentiated
+    text: 少見。要驗 SMARCB1，因為缺少它的其實是肝臟橫紋肌樣瘤，治療方式不同。
+    src:
+      - pdq-hb
+causes:
+  - text: 早產和體重過輕。台灣追蹤 208 萬名新生兒，不到 33 週出生的孩子風險明顯較高（風險比約 14），體重不到 2,500 公克的風險比約 3。
+    src:
+      - tw-birth
+  - text: 少數遺傳疾病，例如貝克威思－韋德曼症候群、家族性大腸瘜肉症（APC 基因）、18 三體症。國外專家建議風險 1% 以上的孩子，從出生到 4 歲左右定期做超音波和驗 AFP。
+    src:
+      - pdq-hb
+signs:
+  - text: 肚子脹大、摸到硬塊或疼痛、沒有胃口、噁心嘔吐、體重下降。腫瘤還小時可能沒有症狀。這些情況也可能有別的原因。
+    src:
+      - nci-hb
+detection:
+  - text: 抽血驗 AFP，再做超音波、電腦斷層或磁振造影，並檢查肺部有沒有轉移。新生兒的 AFP 本來就很高，到 1 歲左右才降到正常，所以要和同年齡的數值比較。多數孩子還要切片。
+    src:
+      - pdq-hb
+      - nci-hb
+numbers:
+  - label: 台灣一年新診斷人數
+    value: 10 人
+    asOf: '2023'
+    src: hpa112
+    note: 男 7 人、女 3 人，其中 6 人是 0 到 4 歲。
+    basis: official
+  - label: 台灣 0 到 4 歲發生率
+    value: 每百萬人每年 7.3 人
+    asOf: '2012'
+    src: tw-inc
+    note: 1995–2012 年台灣癌症登記，18 年間各年齡共 211 人。
+    basis: study
+  - label: 五年存活率，沒有轉移但一開始切不掉
+    value: 95%
+    asOf: '2012'
+    src: c5vd
+    note: 美國兒童腫瘤協作組 AHEP0731 試驗，93 人，2009–2012 年收案，化療用四種藥。
+    basis: study
+  - label: 三年存活率，診斷時已轉移
+    value: 79%
+    asOf: '2009'
+    src: pdq-hb
+    note: 歐洲 SIOPEL-4 試驗，39 人，2005–2009 年。各種報告的範圍是 20% 到 79%。
+    basis: study
+care:
+  - when: 一開始就能切除
+    text: 約兩到三成的孩子屬於這種。先手術，再做少量化療。美國 49 人的試驗這樣治療，五年存活率 91%。歐洲多半先化療再手術。
+    src:
+      - pdq-hb
+  - when: 一開始切不掉
+    text: 先化療，約四分之三會縮小到可以切除。化療後仍切不掉的，考慮肝臟移植，所以要及早和移植團隊討論。
+    src:
+      - pdq-hb
+  - when: 轉移或復發
+    text: 最常轉移到肺。用較密集的化療，肺部病灶消失或切乾淨後，再處理肝臟。
+    src:
+      - pdq-hb
+treatments:
+  - kind: surgery
+    title: 手術
+    text: 完整切除是治好的必要條件。邊緣只剩顯微鏡下才看得到的癌細胞時，配合化療，復發沒有明顯增加。美國 221 名孩子的試驗裡，93% 最後完成切除或移植。
+    drugs: []
+    src:
+      - pdq-hb
+      - ahep0731
+  - kind: chemo
+    title: 化療
+    text: cisplatin 是主力，風險較高再加 doxorubicin 等藥。主要的長期傷害是聽力：歐洲試驗裡只用 cisplatin 的孩子，63% 聽力變差。
+    drugs: []
+    src:
+      - pdq-hb
+      - sts
+  - kind: transplant
+    title: 肝臟移植
+    text: 用在化療後仍無法切除，而且肝臟以外沒有殘留病灶的孩子。
+    drugs: []
+    src:
+      - pdq-hb
+  - kind: supportive
+    title: 保護聽力的硫代硫酸鈉
+    text: 在 cisplatin 打完之後才用。109 名孩子的隨機試驗，聽力變差的比例從 63% 降到 33%，三年存活率 98% 和 92%，沒有減弱抗癌效果。美國核准用於沒有轉移的兒童實體腫瘤。台灣沒有這個用途的許可證。
+    drugs: []
+    src:
+      - sts
+      - pedmark
+      - tfda
+taiwan:
+  - text: 台灣嬰兒的發生率偏高：1995 到 2009 年，是美國、法國、英格蘭北部和日本大阪的 2 到 5 倍，原因不明。
+    src:
+      - tw-infant
+research:
+  - title: PHITT：低風險少治療，高風險換藥
+    stage: phase3
+    text: 歐洲、美國等地合作的 PHITT 試驗，比較低風險的孩子減少化療次數會不會影響效果，也比較中、高風險的不同化療組合。已停止收案，結果還沒發表。2026 年歐洲的專家先提出過渡期的影像判讀和手術共識。
+    src:
+      - phitt
+      - ahep1531
+      - siopel
+  - title: 針對 GPC3 的免疫細胞治療
+    stage: phase1
+    text: GPC3 是肝母細胞瘤常見、正常成人組織很少有的蛋白質。美國的第一期試驗把病人的 T 細胞改造成認得 GPC3。第一版用在 12 人身上，其中 5 人是肝母細胞瘤，沒有人的腫瘤明顯縮小。第二版讓細胞自己製造 IL-15（幫 T 細胞存活的蛋白質），12 人裡有 4 人明顯縮小，但這 12 人裡沒有肝母細胞瘤病人，細胞激素風暴（免疫反應過強）也變多。再加上 IL-21 的新版，2025 年底開始在孩子身上試，還沒有結果。
+    src:
+      - gpc3
+      - gpc3-tcr
+      - gpc3-ped
+genes:
+  - symbol: CTNNB1
+    text: 超過八成的腫瘤有變化，是最主要的起因。
+    src:
+      - pdq-hb
+  - symbol: APC
+    text: 先天變化會造成大腸瘜肉症。一項 50 人的研究裡，一成沒有家族史的孩子也帶有它。
+    src:
+      - pdq-hb
+  - symbol: NFE2L2
+    text: 約 5% 的腫瘤有變化，可能讓癌細胞比較耐得住化療，存活率較低。
+    src:
+      - pdq-hb
+trials:
+  cond: '"Hepatoblastoma"'
+companies: []
+related:
+  - liver-cancer
+  - wilms-tumor
+  - neuroblastoma
+  - retinoblastoma
+glossary:
+  - chemotherapy
+  - biomarker
+  - car-t
+  - phase-3
+  - randomization
+sources:
+  - key: pdq-hb
+    title: Childhood Liver Cancer Treatment (PDQ) – Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/liver/hp/child-liver-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-01-06'
+    accessed: '2026-12-25'
+  - key: nci-hb
+    title: Hepatoblastoma
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/liver/childhood-liver-cancer/hepatoblastoma
+    type: government
+    lang: en
+    published: '2025-02-21'
+    accessed: '2026-12-25'
+  - key: tw-birth
+    title: 'Gestational risk factors and childhood cancers: A cohort study in Taiwan'
+    publisher: International Journal of Cancer
+    url: https://pubmed.ncbi.nlm.nih.gov/32020595/
+    type: paper
+    lang: en
+    published: '2020-09-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: hpa112
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    published: 2025-12
+    accessed: '2026-12-25'
+    note: 肝母細胞瘤人數見報告第 43 頁與表七。
+  - key: tw-inc
+    title: 'Hepatoblastoma incidence in Taiwan: A population-based study'
+    publisher: Journal of the Chinese Medical Association
+    url: https://pubmed.ncbi.nlm.nih.gov/29459224/
+    type: paper
+    lang: en
+    published: '2018-02-17'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: tw-infant
+    title: 'Infant Cancer in Taiwan: Incidence and Trends (1995-2009)'
+    publisher: PLoS One
+    url: https://pubmed.ncbi.nlm.nih.gov/26110595/
+    type: paper
+    lang: en
+    published: '2015-06-25'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: sts
+    title: Sodium Thiosulfate for Protection from Cisplatin-Induced Hearing Loss
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/29924955/
+    type: paper
+    lang: en
+    published: '2018-06-21'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: pedmark
+    title: Pedmark (sodium thiosulfate) 仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?limit=1&search=openfda.brand_name:Pedmark
+    type: regulator
+    lang: en
+    published: '2025-10-27'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: ahep0731
+    title: 'Implementation of Comprehensive Surgical Guidelines for Hepatoblastoma: Analysis of the Children''s Oncology Group AHEP0731 Phase III Trial'
+    publisher: Annals of Surgery
+    url: https://pubmed.ncbi.nlm.nih.gov/40996219/
+    type: paper
+    lang: en
+    published: '2025-09-25'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: phitt
+    title: PHITT（NCT03017326）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT03017326
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: ahep1531
+    title: AHEP1531（NCT03533582）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT03533582
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: siopel
+    title: 'Radio-surgical decision-making in hepatoblastoma in the post-PHITT era: SIOPEL consensus recommendations'
+    publisher: Seminars in Pediatric Surgery
+    url: https://pubmed.ncbi.nlm.nih.gov/42276863/
+    type: paper
+    lang: en
+    published: '2026-06-07'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: gpc3
+    title: Interleukin-15-armoured GPC3 CAR T cells for patients with solid cancers
+    publisher: Nature
+    url: https://pubmed.ncbi.nlm.nih.gov/39604730/
+    type: paper
+    lang: en
+    published: '2024-11-27'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取 PMC 全文（PMC12704925），病人組成見延伸資料表 1
+  - key: gpc3-ped
+    title: IMPACT（NCT07148050）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07148050
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: gpc3-tcr
+    title: T-cell receptor-engineered T-cell therapy using a glypican-3-specific TCR derived from a hepatoblastoma vaccine responder for HLA-A2-positive glypican-3-expressing cancers
+    publisher: Cancer Letters
+    url: https://pubmed.ncbi.nlm.nih.gov/42362103/
+    type: paper
+    lang: en
+    published: '2026-06-26'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: c5vd
+    title: 'Doxorubicin in combination with cisplatin, 5-flourouracil, and vincristine is feasible and effective in unresectable hepatoblastoma: A Children''s Oncology Group study'
+    publisher: Cancer
+    url: https://pubmed.ncbi.nlm.nih.gov/34762296/
+    type: paper
+    lang: en
+    published: '2021-11-11'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-16
+  checkedBy: cancer-checker-16
+  checkedOn: '2026-12-25'
+  notes: 更正 AHEP0731 切不掉組的收案年份並補原始論文，寫明 GPC3 細胞治療有反應的都不是肝母細胞瘤病人，更正登記年齡層

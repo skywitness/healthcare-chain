@@ -1,0 +1,244 @@
+kind: cancer
+nameZh: 顱內生殖細胞瘤
+nameEn: Intracranial germ cell tumor
+aliases: [中樞神經系統生殖細胞瘤, 松果體區生殖細胞瘤, CNS GCT]
+group: childhood
+depth: short
+codes:
+  icd10: [C71, C75.1, C75.3]
+spot: m-head-brain
+picture: brain-inside
+oneLiner: 長在腦部中線的生殖細胞腫瘤，多見於青少年，東亞比歐美常見
+summary: 生殖細胞本來會變成精子或卵子，少數卻在腦部中線長成腫瘤，最常在松果體和腦下垂體上方。病人多是 10 到 19 歲的青少年，男生較多。最常見的純生殖細胞瘤（germinoma）對化學治療和放射治療都很敏感，絕大多數能治好；其他型態較難治。因為病人年輕，研究重點是減少腦部放射線，同時保住治癒率。
+mechanism:
+  text: 主要的假說是，胚胎時期的原始生殖細胞走錯路，留在腦裡，後來癌變；它們的染色體變化和身體其他部位的生殖細胞瘤很像。腫瘤壓迫腦下垂體一帶會讓荷爾蒙失調，壓迫松果體旁的通道會讓腦脊髓液流不出去，造成腦壓上升。
+  src: [pdq]
+types:
+  - name: 純生殖細胞瘤
+    nameEn: Germinoma
+    text: 最常見。不靠手術切除，化學治療和放射治療就有很高的治癒率。
+    src: [pdq]
+  - name: 非純生殖細胞瘤（NGGCT）
+    nameEn: Nongerminomatous germ cell tumor
+    text: 包括卵黃囊瘤、絨毛膜癌、胚胎性癌和混合型。常會放出 AFP 或 β-hCG，需要較強的化學治療和較廣的放射治療。
+    src: [pdq]
+  - name: 畸胎瘤
+    nameEn: Teratoma
+    text: 含有毛髮、肌肉、骨頭等不同組織，分成熟型和未成熟型。主要靠手術完整切除。
+    src: [pdq, pdq-patient]
+causes:
+  - text: 高峰在 10 到 19 歲，男生明顯較多。歐美的兒童腦瘤中約 2% 到 5% 是這種腫瘤，東亞約 8% 到 20%。
+    src: [epi, pdq]
+  - text: 地區差異的原因還不清楚。近年的遺傳研究發現，BAK1 基因附近的一種常見差異和風險有關，而且在東亞人比較多，可能是部分原因。這不是單一基因的遺傳病。
+    src: [epi, gwas, pdq]
+signs:
+  - text: 長在腦下垂體上方時，常先出現異常口渴和尿多（尿崩症，缺乏抗利尿激素），可能持續好幾個月到幾年，之後才有生長或青春期異常、視力變差。長在松果體時，多是頭痛、噁心嘔吐、看東西有兩個影子、眼睛不容易往上看。
+    src: [pdq, pdq-patient]
+detection:
+  - text: 做腦部和脊髓的磁振造影，並抽血和腦脊髓液檢查 AFP 與 β-hCG。標記明顯升高時，有時不必切片就能診斷；標記正常或只稍微升高時，要用內視鏡或開顱手術取得組織。還要檢查荷爾蒙和視野。
+    src: [pdq]
+numbers:
+  - label: 台灣一年登記的人數
+    value: 37 人
+    asOf: '2023'
+    src: tw-report
+    note: 各年齡合計，腦 20 人，松果體、腦下垂體等其他內分泌腺 17 人；其他神經系統另有 2 人未計入
+    basis: official
+  - label: 局部純生殖細胞瘤的五年存活率
+    value: 98%
+    asOf: '2018'
+    src: siop2
+    note: 歐洲 SIOP-CNS-GCT II 試驗，2012 到 2018 年治療的 166 名病人，整體存活率
+    basis: study
+  - label: 非純生殖細胞瘤的五年存活率
+    value: 85.4%
+    asOf: '2015'
+    src: asia-nggct
+    note: 韓國、台灣、新加坡和日本 1995 到 2015 年治療的 251 名病人，整體存活率，包含畸胎瘤；最差的卵黃囊瘤是 68.8%
+    basis: study
+care:
+  - when: 純生殖細胞瘤，沒有擴散
+    text: 標準做法是先化學治療，再對整個腦室做放射治療。只照腫瘤本身並不夠，因為復發常在腦室其他地方。單獨做放射治療也有效，但劑量或範圍較大。
+    src: [pdq]
+  - when: 純生殖細胞瘤，已擴散到腦或脊髓
+    text: 放射治療範圍要擴大到整個腦和脊髓。歐洲的試驗用這種做法，61 名擴散病人的五年存活率是 100%。美國進行中的試驗則先做化學治療，再依反應決定放射劑量。
+    src: [pdq, siop2, nct-germinoma]
+  - when: 非純生殖細胞瘤
+    text: 先用較強的化學治療，剩下的腫瘤必要時手術切除，再做放射治療。最合適的藥物和照射範圍還沒有定論。
+    src: [pdq]
+treatments:
+  - kind: radiation
+    title: 放射治療
+    text: 治癒的關鍵，但可能影響學習、內分泌和視力，也可能引起其他腫瘤，所以三歲以下的孩子可能先用化學治療代替。質子治療讓正常腦組織少受照射，彙整 41 項研究的分析顯示存活和傳統放射線相當，能不能保護認知功能還要研究。
+    src: [pdq, pdq-patient, proton]
+  - kind: chemo
+    title: 化學治療
+    text: carboplatin、cisplatin、etoposide 和 ifosfamide 是常用的藥。純生殖細胞瘤如果只靠化療，84% 能完全緩解，但後來一半會復發，所以目前仍要接放射治療。
+    src: [pdq]
+  - kind: surgery
+    title: 手術
+    text: 用來取得組織、疏通腦脊髓液，或切除畸胎瘤與化療後殘留的腫塊。
+    src: [pdq]
+  - kind: supportive
+    title: 補充荷爾蒙與長期追蹤
+    text: 尿崩症和腦下垂體功能低下多半是永久的，腫瘤控制之後仍要長期補充荷爾蒙，並由內分泌科追蹤青春期等發育問題。
+    src: [pdq, puberty]
+taiwan:
+  - text: 台灣癌症登記的研究顯示，1995 到 2009 年間，青少年男性的顱內與脊髓生殖細胞瘤發生率上升。台灣的醫院也參與亞洲多國的合作研究。
+    src: [tw-trend, asia-nggct]
+research:
+  - title: 化療反應好，就少照一點
+    stage: phase2
+    text: 2026 年發表的歐洲試驗 SIOP-CNS-GCT II 結果顯示，局部純生殖細胞瘤病人化療後完全看不到腫瘤時，不再對腫瘤位置加強照射，64 人只有 2 人復發，和有殘留、仍加強照射的人差不多。這是依反應分組，不是隨機比較。美國的二期試驗正測試進一步降低劑量，預計收 240 人。
+    src: [siop2, nct-germinoma]
+  - title: 不用化療，只做低劑量放射治療
+    stage: phase2
+    text: 亞洲多中心研究回顧 139 名純生殖細胞瘤病人，只用劑量較低的放射治療，十年存活率 98%，沒有嚴重的放射線副作用。松果體和腦下垂體上方同時有腫瘤的人，如果沒有照整個腦和脊髓，五年內沒有復發的比例只有 63%。這是回顧資料，沒有和化療加放射治療直接比較，作者計畫再做二期試驗。
+    src: [asia-rt]
+  - title: 非純生殖細胞瘤：照射範圍怎麼縮小
+    stage: phase2
+    text: 先前的試驗把放射範圍縮小到腦室，結果 10% 的人只在脊髓復發，因此提前停止，不過整體存活和過去照射整個腦與脊髓的試驗差不多。接續的 ACNS2021 試驗依化療反應決定照射範圍，反應不好的人改用高劑量化療加幹細胞移植，預計收 160 人，2029 年底有主要結果。
+    src: [pdq, nct-nggct]
+genes:
+  - symbol: KIT
+    text: 生殖細胞存活需要的訊號開關。KIT 和下游 RAS 路徑的突變出現在超過一半的顱內生殖細胞瘤。
+    src: [nature2014]
+  - symbol: KRAS
+    text: KIT 下游的生長訊號，部分腫瘤有後天突變。
+    src: [nature2014]
+  - symbol: BAK1
+    text: 控制細胞死亡的基因，附近的常見遺傳差異和生殖細胞瘤風險有關，這個差異在東亞人較常見。
+    src: [gwas, epi]
+trials:
+  cond: CNS germ cell tumor AND (germinoma OR nongerminomatous)
+related: [testicular-cancer, ovarian-cancer, pituitary-tumor, medulloblastoma, low-grade-glioma]
+glossary: [chemotherapy, biomarker, hormone, ct-mri]
+sources:
+  - key: pdq
+    title: Childhood Central Nervous System Germ Cell Tumors Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/brain/hp/child-cns-germ-cell-treatment-pdq
+    type: government
+    lang: en
+    published: '2024-10-08'
+    accessed: '2026-12-25'
+  - key: pdq-patient
+    title: Childhood Central Nervous System Germ Cell Tumors Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/brain/patient/child-cns-germ-cell-treatment-pdq
+    type: government
+    lang: en
+    published: '2024-11-06'
+    accessed: '2026-12-25'
+  - key: tw-report
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    published: '2025-12-30'
+    accessed: '2026-12-25'
+    note: 組織形態「生殖細胞瘤」見腦（第 97 頁）與其他內分泌腺（第 103 頁）
+  - key: epi
+    title: 'Epidemiology of central nervous system germ cell tumors: global patterns, geographic variation, and methodological challenges'
+    publisher: Frontiers in Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42985076/
+    type: paper
+    lang: en
+    published: '2026-10-21'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: gwas
+    title: Overlapping genetic etiology of pediatric and adult germ cell tumors
+    publisher: Journal of the National Cancer Institute
+    url: https://pubmed.ncbi.nlm.nih.gov/41941753/
+    type: paper
+    lang: en
+    published: '2026-09-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: siop2
+    title: 'Final report of the SIOP-CNS-GCT II protocol for germinoma: Omitting radiotherapy boost is safe in localized disease in complete remission after chemotherapy'
+    publisher: Neuro-Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42234858/
+    type: paper
+    lang: en
+    published: '2026-09-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: asia-rt
+    title: 'Reduced-dose radiotherapy without chemotherapy for intracranial germinomas: Results from an Asian multicenter study'
+    publisher: Neuro-Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42706991/
+    type: paper
+    lang: en
+    published: '2026-12-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: asia-nggct
+    title: 'Outcomes of intracranial non-germinomatous germ cell tumors: a retrospective Asian multinational study on treatment strategies and prognostic factors'
+    publisher: Journal of Neuro-Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/36045266/
+    type: paper
+    lang: en
+    published: '2022-08-31'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: proton
+    title: 'A systematic review and meta-analysis of x-ray therapy versus proton beam therapy for pediatric central nervous system germ cell tumors: TRP-Germinoma 2025'
+    publisher: International Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/40839232/
+    type: paper
+    lang: en
+    published: '2025-08-21'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要；41 項研究中 5 項用質子，非純生殖細胞瘤的資料不足
+  - key: puberty
+    title: Pubertal dysfunctions in intracranial germ cell tumors
+    publisher: Frontiers in Endocrinology
+    url: https://pubmed.ncbi.nlm.nih.gov/42238235/
+    type: paper
+    lang: en
+    published: '2026-05-19'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: tw-trend
+    title: 'Pre-pubertal and adolescent germ cell neoplasms in Taiwan: time trends and geographic variation'
+    publisher: Andrology
+    url: https://pubmed.ncbi.nlm.nih.gov/26227297/
+    type: paper
+    lang: en
+    published: '2015-07-30'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: nature2014
+    title: Novel somatic and germline mutations in intracranial germ cell tumours
+    publisher: Nature
+    url: https://pubmed.ncbi.nlm.nih.gov/24896186/
+    type: paper
+    lang: en
+    published: '2014-06-04'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要；共 62 個病例
+  - key: nct-germinoma
+    title: ClinicalTrials.gov：A Study of Lower Radiotherapy Dose to Treat Children With CNS Germinoma（NCT06368817）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06368817
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nct-nggct
+    title: ClinicalTrials.gov：ACNS2021（NCT04684368）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT04684368
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-13
+  checkedBy: cancer-checker-13
+  checkedOn: '2026-12-25'
+  notes: 更正擴散病人的治療寫法（歐洲試驗來源沒有寫先化療）；第一則研究的階段改為二期；存活率註明包含畸胎瘤；補上縮小照射範圍試驗的存活結果

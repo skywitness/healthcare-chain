@@ -1,0 +1,91 @@
+---
+/** 疾病專題（跨疾病的深度文章）：怎麼發生 → 藥怎麼作用 → 有哪些藥 → 誰在做 → 誰付錢 → 進行中的試驗。 */
+import { render, type CollectionEntry } from 'astro:content';
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import CompanyRows from '../../components/company/CompanyRows.astro';
+import DrugRows from '../../components/drug/DrugRows.astro';
+import TrialTable from '../../components/drug/TrialTable.astro';
+import FactList from '../../components/shared/FactList.astro';
+import MedicalNotice from '../../components/shared/MedicalNotice.astro';
+import NextSteps from '../../components/content/NextSteps.astro';
+import { mdxComponents } from '../../components/content/mdx-components';
+import { registerSources } from '../../components/content/page-state';
+import { readData, safeEntries, type SegmentId } from '../../lib/collections';
+import { conditionHref, sectionHref } from '../../lib/paths';
+import type { TrialSnapshot } from '../../schemas/trials';
+
+interface Props {
+  entry: CollectionEntry<'diseases'>;
+}
+const { entry } = Astro.props;
+const d = entry.data;
+registerSources(Astro, d.sources);
+const { Content, headings } = await render(entry);
+const drugs = await safeEntries('drugs', d.drugs);
+const conditions = await safeEntries('conditions', d.conditions);
+const companies = await safeEntries('companies', d.companies);
+const snap = d.trialSnapshot ? readData<TrialSnapshot>(`trials/${d.trialSnapshot}.json`) : undefined;
+const extra = [
+  ...(conditions.length ? [{ depth: 2, slug: 'conditions', text: '相關的疾病頁' }] : []),
+  ...(drugs.length ? [{ depth: 2, slug: 'drugs', text: '有哪些藥' }] : []),
+  ...(snap ? [{ depth: 2, slug: 'trials', text: '進行中的試驗' }] : []),
+  ...(companies.length ? [{ depth: 2, slug: 'companies', text: '誰在做' }] : []),
+];
+---
+
+<ArticleLayout
+  title={d.title}
+  subtitle={d.tagline}
+  description={d.description}
+  accent="var(--hue-api-materials)"
+  headings={[...headings, ...extra]}
+  sources={d.sources}
+  lastVerified={d.lastVerified}
+  updated={d.asOf}
+  breadcrumbs={[{ label: '疾病', href: sectionHref('diseases') }, { label: d.title }]}
+  section="diseases"
+  searchType="疾病專題"
+>
+  <div slot="hero">
+    <MedicalNotice />
+    <FactList facts={d.keyFacts} />
+  </div>
+  <Content components={mdxComponents} />
+  <Fragment slot="after">
+    {conditions.length > 0 && <section class="dzs" aria-labelledby="conditions"><h2 id="conditions">相關的疾病頁</h2><ul class="dzs__c">{conditions.map((c) => <li><a href={conditionHref(c)}><b>{c.data.nameZh}</b><span>{c.data.oneLiner}</span></a></li>)}</ul></section>}
+    {drugs.length > 0 && <section class="dzs" aria-labelledby="drugs"><h2 id="drugs">有哪些藥</h2><DrugRows drugs={drugs} /></section>}
+    {snap && <section class="dzs" aria-labelledby="trials"><h2 id="trials">進行中的試驗</h2><TrialTable snapshot={snap} /></section>}
+    {companies.length > 0 && <section class="dzs" aria-labelledby="companies"><h2 id="companies">誰在做</h2><CompanyRows companies={companies} showSegment /></section>}
+  </Fragment>
+  <NextSteps slot="next" title="相關環節" items={d.segments.slice(0, 3).map((s) => ({ segment: s.id as SegmentId }))} />
+</ArticleLayout>
+
+<style>
+  .dzs {
+    margin-block-start: var(--space-8);
+  }
+  .dzs__c {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+    gap: 0 var(--space-6);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .dzs__c a {
+    display: block;
+    padding-block: var(--space-3);
+    border-block-start: 1px solid var(--c-border);
+    color: var(--c-fg);
+    text-decoration: none;
+    line-height: 1.6;
+  }
+  .dzs__c span {
+    display: block;
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+  .dzs h2 {
+    margin-block-end: var(--space-4);
+  }
+</style>

@@ -1,0 +1,306 @@
+kind: cancer
+nameZh: 威爾姆氏腫瘤
+nameEn: Wilms tumor (nephroblastoma)
+aliases:
+  - 腎母細胞瘤
+  - 威爾姆氏瘤
+  - 腎胚細胞瘤
+group: childhood
+depth: short
+codes:
+  icd10:
+    - C64
+  orpha:
+    - 654
+spot: m-torso-kidneys
+picture: kidneys
+oneLiner: 幼兒最常見的腎臟癌，大多能靠手術加化療治好
+summary: 威爾姆氏腫瘤由胎兒時期留下來的腎臟前身細胞長成，平均三歲多確診。最常見的情形，是大人替孩子洗澡時摸到肚子有不痛的硬塊。約九成的腫瘤屬於預後好的組織型，美國的五年存活率超過九成。治療以切除腫瘤為主，配合化療，範圍較大的再加放射治療。研究的重點，是讓風險低的孩子少受一點治療，並找出容易復發的孩子。
+mechanism:
+  text: 胚胎時期的腎臟細胞有些沒有成熟，留在腎臟裡，日後可能長成腫瘤。約三分之一的腫瘤帶有 WT1、CTNNB1 或 AMER1 的變化，這些基因都和腎臟發育有關。
+  src:
+    - pdq-wt
+types:
+  - name: 組織型良好
+    nameEn: Favorable histology
+    text: 約占九成。各期別的四年存活率都在 90% 以上（美國的試驗資料）。
+    src:
+      - pdq-wt
+      - acs-wt
+  - name: 組織型不良（退行性變）
+    nameEn: Anaplastic
+    text: 約占一成，癌細胞的細胞核特別大、分裂的樣子也不正常，常有 TP53 變化，對化療較不敏感。其中範圍廣又已轉移的，四年存活率只有 30% 到 70%。
+    src:
+      - pdq-wt
+      - acs-wt
+  - name: 兩側腎臟都有
+    nameEn: Bilateral (stage V)
+    text: 約占 5%，較常和先天的基因變化有關。治療要同時保住腎臟功能。
+    src:
+      - pdq-wt
+causes:
+  - text: 多數孩子原本健康，沒有家族史。約一成同時有先天異常，例如沒有虹膜的 WAGR 症候群。
+    src:
+      - pdq-wt
+  - text: 發生率和族群有關。15 歲以下每百萬人每年，美國約 9.7 人，台灣兒童癌症研究群早年的統計是 2.9 人。
+    src:
+      - pdq-wt
+      - tpog-wt
+signs:
+  - text: 多半是肚子一側有不痛的硬塊。約四成會肚子痛，近兩成尿液看得到血，四分之一血壓偏高。這些情況也可能有別的原因。
+    src:
+      - pdq-wt
+detection:
+  - text: 先做超音波，再用電腦斷層或磁振造影看範圍，並檢查肺部。如果看起來能直接切除，通常不先切片，因為切片可能讓癌細胞散開，期別也會跟著提高。
+    src:
+      - pdq-wt
+  - text: 先天風險高的孩子，國外指引建議從小定期做腎臟超音波，一般到 8 歲左右。
+    src:
+      - pdq-wt
+numbers:
+  - label: 台灣一年新診斷人數
+    value: 14 人
+    asOf: '2023'
+    src: hpa112
+    note: 男 9 人、女 5 人，其中 11 人是 0 到 4 歲。
+    basis: official
+  - label: 台灣五年存活率
+    value: 88.6%
+    asOf: '2004'
+    src: tpog-wt
+    note: 台灣兒童癌症研究群 W-91 試驗，70 人，各期別合計，計入所有死因；2004 年發表，資料較舊。
+    basis: study
+  - label: 美國五年相對存活率
+    value: 92.6%
+    asOf: '2019'
+    src: us-wt
+    note: 美國全國癌症登記，2001–2019 年診斷的 7,567 名未滿 20 歲病人，各期別合計。
+    basis: study
+care:
+  - when: 第 1、2 期
+    text: 切除長腫瘤的那顆腎臟，再用兩種藥的化療。2 歲以下、腫瘤很小的第 1 期，美國的試驗只做手術：116 人裡有 12 人復發，但四年後全部存活。
+    src:
+      - pdq-wt
+  - when: 第 3、4 期
+    text: 手術加三種以上藥物的化療，第 3 期還要照射腹部。肺部轉移在化療後完全消失的，可以不照肺部：美國 133 名這樣治療的孩子，四年存活率 96%。
+    src:
+      - pdq-wt
+  - when: 兩側都有
+    text: 先化療縮小腫瘤，再只切除腫瘤、盡量留下正常腎臟。美國 180 人的試驗，四年存活率 95%。
+    src:
+      - pdq-wt
+treatments:
+  - kind: surgery
+    title: 手術
+    text: 重點是完整拿出腫瘤，不讓它破裂。北美習慣先手術再化療，歐洲習慣先化療再手術，兩種做法的存活率相近。
+    drugs: []
+    src:
+      - pdq-wt
+      - sr-wt
+  - kind: chemo
+    title: 化療
+    text: 基本藥物是 vincristine 和 dactinomycin，風險較高再加 doxorubicin 等藥。doxorubicin 會傷心臟。歐洲等地 583 名第 2、3 期、中度風險的孩子參加隨機試驗：不用它的，兩年內沒有復發的比例略低（88.2%，用的是 92.6%），但五年存活率相近（95.8% 和 96.5%），所以這群孩子可以不用。
+    drugs: []
+    src:
+      - pdq-wt
+      - siop2001
+  - kind: radiation
+    title: 放射治療
+    text: 用在第 3 期以上或組織型不好的腫瘤，照射腹部或轉移的部位。長大後得到第二種癌、心臟病和不孕的風險會提高，所以現在盡量少用。
+    drugs: []
+    src:
+      - pdq-wt
+taiwan:
+  - text: 中部一家醫院 2001 到 2021 年治療 23 名孩子，五年存活率 100%，3 人復發。有 2 人在治療中肝臟受損、血小板下降，這是少見但嚴重的併發症。
+    src:
+      - tw-hts
+  - text: 基本用藥 dactinomycin 沒有有效的台灣許可證，前一張在 2013 年由藥商自請註銷。不過健保 2026 年 1 月的藥品給付表仍列有這個藥的針劑。《藥事法》第 48-2 條規定，國內沒有合適的替代藥時，政府可以專案核准輸入。
+    src:
+      - tfda
+      - nhi-list
+      - law482
+research:
+  - title: 用基因標記和化療反應決定治療強度
+    stage: phase3
+    text: 第一號染色體長臂多一份（1q 增加），是最能預測復發的標記，約 28% 的腫瘤有。美國的第三期試驗 AREN2231 在 2025 年 4 月開始，預計收 1,656 名孩子：沒有不良標記的減少用藥；第 2 期有不良標記的，測試能不能用 irinotecan 取代 doxorubicin。2026 年的 352 人分析也發現，化療後腫瘤仍屬高風險型的 20 人，四年存活率只有 62%，中度風險型是 93%。
+    src:
+      - pdq-wt
+      - aren2231
+      - pch
+  - title: 復發後的新藥 selinexor
+    stage: phase2
+    text: 這種腫瘤的 XPO1 蛋白常過度活躍，selinexor 能擋住它，在移植到小鼠身上的腫瘤有效。美國的第二期試驗收復發或難治的威爾姆氏腫瘤等病人，預計 45 人，還沒有結果。
+    src:
+      - xpo1
+      - selinexor
+genes:
+  - symbol: WT1
+    text: 腎臟和生殖器官發育的開關。一到兩成的腫瘤有變化。先天就有變化的，較多是兩側都長的孩子。
+    src:
+      - pdq-wt
+  - symbol: CTNNB1
+    text: 約 15% 的腫瘤有變化，讓推動細胞生長的 WNT 訊號一直開著，常和 WT1 變化一起出現。
+    src:
+      - pdq-wt
+  - symbol: TP53
+    text: 多見於組織型不良的腫瘤，和治療效果不好有關。
+    src:
+      - pdq-wt
+      - siop-cnv
+trials:
+  cond: '"Wilms Tumor"'
+companies: []
+related:
+  - kidney-cancer
+  - neuroblastoma
+  - hepatoblastoma
+  - retinoblastoma
+glossary:
+  - chemotherapy
+  - biomarker
+  - phase-3
+  - randomization
+sources:
+  - key: pdq-wt
+    title: Wilms Tumor and Other Childhood Kidney Tumors Treatment (PDQ) – Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/kidney/hp/wilms-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-04-15'
+    accessed: '2026-12-25'
+  - key: acs-wt
+    title: Survival Rates for Wilms Tumors
+    publisher: 美國癌症協會（American Cancer Society）
+    url: https://www.cancer.org/cancer/types/wilms-tumor/detection-diagnosis-staging/survival-rates.html
+    type: association
+    lang: en
+    published: '2025-01-21'
+    accessed: '2026-12-25'
+  - key: tpog-wt
+    title: 'Epidemiology, clinical features and treatment outcome of Wilms'' tumor in Taiwan: a report from Taiwan Pediatric Oncology Group'
+    publisher: Journal of the Formosan Medical Association
+    url: https://pubmed.ncbi.nlm.nih.gov/15083240/
+    type: paper
+    lang: en
+    published: 2004-02
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: us-wt
+    title: Incidence and Survival of Children and Adolescents With Wilms Tumor, United States, 2001-2020
+    publisher: Cancer Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/39928531/
+    type: paper
+    lang: en
+    published: 2025-02
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: hpa112
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    published: 2025-12
+    accessed: '2026-12-25'
+    note: 腎母細胞瘤人數見報告第 89 頁與表七。
+  - key: sr-wt
+    title: 'Preoperative Chemotherapy and Its Efficacy in Pediatric Wilms Tumor: A Systematic Review of Randomized Controlled Trials'
+    publisher: Cureus
+    url: https://pubmed.ncbi.nlm.nih.gov/42997641/
+    type: paper
+    lang: en
+    published: '2026-10-07'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: siop2001
+    title: 'Omission of doxorubicin from the treatment of stage II-III, intermediate-risk Wilms'' tumour (SIOP WT 2001): an open-label, non-inferiority, randomised controlled trial'
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/26164096/
+    type: paper
+    lang: en
+    published: '2015-07-09'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: tw-hts
+    title: 'Hepatopathy-thrombocytopenia syndrome and disease relapse in pediatric wilms tumor: A 20-year retrospective analysis in a single center'
+    publisher: Pediatrics & Neonatology
+    url: https://pubmed.ncbi.nlm.nih.gov/40451684/
+    type: paper
+    lang: en
+    published: '2025-05-23'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: law482
+    title: 藥事法第 48-2 條
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0030001&flno=48-2
+    type: law
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: aren2231
+    title: AREN2231（NCT06401330）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06401330
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: pch
+    title: 'Impact of post-chemotherapy classification on outcomes in stage III and IV unilateral favorable histology Wilms tumor: Pooled data from Children''s Oncology Group AREN0532, AREN0533, and AREN03B2 studies'
+    publisher: Cancer
+    url: https://pubmed.ncbi.nlm.nih.gov/42751801/
+    type: paper
+    lang: en
+    published: '2026-10-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: xpo1
+    title: Validation of a non-oncogene encoded vulnerability to exportin 1 inhibition in pediatric renal tumors
+    publisher: Med
+    url: https://pubmed.ncbi.nlm.nih.gov/36195086/
+    type: paper
+    lang: en
+    published: '2022-10-03'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: selinexor
+    title: A Study of Selinexor in People With Wilms Tumors and Other Solid Tumors（NCT05985161）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05985161
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: siop-cnv
+    title: The Clinical Impact of Somatic Copy Number Variations in Patients With Stage IV Wilms Tumor Enrolled in the SIOP 2001 Trial and Study
+    publisher: Pediatric Blood & Cancer
+    url: https://pubmed.ncbi.nlm.nih.gov/39895484/
+    type: paper
+    lang: en
+    published: '2025-02-03'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: nhi-list
+    title: '全民健康保險藥物給付項目及支付標準第七十九條附件二（115 年 1 月）'
+    publisher: 衛生福利部，全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000423548&lan=C
+    type: law
+    lang: zh-TW
+    published: '2026-01'
+    accessed: '2026-12-25'
+    note: 藥品代碼 X000168277，DACTILON（DACTINOMYCIN）0.5MG/VIAL。
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-16
+  checkedBy: cancer-checker-16
+  checkedOn: '2026-12-25'
+  notes: 補上健保給付表列有 dactinomycin 針劑，更正診斷年齡與登記年齡層的說法，補上不用 doxorubicin 時復發略多，改用較好懂的組織型名稱

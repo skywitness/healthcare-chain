@@ -12,8 +12,11 @@ import LevelSection from './LevelSection.astro';
 import FlowSteps from './FlowSteps.astro';
 import Compare from './Compare.astro';
 import StatGrid from './StatGrid.astro';
+import ConditionLink from './ConditionLink.astro';
+import GeneLink from './GeneLink.astro';
+import TopicLink from './TopicLink.astro';
 import Plate from '../plates/Plate.astro';
 
 export const mdxComponents = {
-  Term, Cite, CompanyChip, DrugChip, DiseaseLink, SegmentChip, LearnLink, Callout, DeepDive, LevelSection, FlowSteps, Compare, StatGrid, Plate,
+  Term, Cite, CompanyChip, DrugChip, DiseaseLink, SegmentChip, LearnLink, Callout, DeepDive, LevelSection, FlowSteps, Compare, StatGrid, Plate, ConditionLink, GeneLink, TopicLink,
 } as const;

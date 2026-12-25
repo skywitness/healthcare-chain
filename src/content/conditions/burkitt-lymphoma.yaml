@@ -1,0 +1,300 @@
+kind: cancer
+nameZh: 伯基特氏淋巴瘤
+nameEn: Burkitt lymphoma
+aliases:
+  - BL
+  - Burkitt 氏淋巴瘤
+group: blood-lymph
+depth: short
+codes:
+  icd10:
+    - C83.7
+  orpha:
+    - 543
+spot: m-torso-lymph
+picture: lymph
+oneLiner: 長得最快的淋巴瘤之一，要馬上治療，但對化療反應很好
+summary: 伯基特氏淋巴瘤是 B 細胞的癌症，腫瘤長得非常快，不及早治療會致命。它同時對化療很敏感：在高收入國家，約九成的兒童和四分之三的成人可以治好。治療是短期、密集的多種化療加上 rituximab，並預防癌細胞跑到腦和脊髓。復發後的選擇很少，CAR-T 的效果目前也不理想，新的試驗準備測試雙特異性抗體。
+mechanism:
+  text: 幾乎所有病人都有同一種變化：第 8 號染色體上的 MYC 基因移到抗體基因旁邊，最常見的是和第 14 號染色體互換片段。抗體基因在 B 細胞裡一直很活躍，MYC 就跟著全力開動，不停下令分裂。通常還要加上 ID3、TCF3、TP53 等基因出錯，才會變成淋巴瘤。
+  src:
+    - bl-review
+    - bl-novel
+types:
+  - name: 地方型
+    nameEn: Endemic Burkitt lymphoma
+    text: 見於非洲赤道地區和巴布亞紐幾內亞的兒童，和瘧疾、EB 病毒有關。傳統上多長在下顎或眼眶，近年長在腹部的也變多了。
+    src:
+      - bl-novel
+  - name: 散發型
+    nameEn: Sporadic Burkitt lymphoma
+    text: 世界各地都有，歐美病例多屬這一型，常長在腹部，尤其是小腸和大腸交界處。
+    src:
+      - bl-novel
+  - name: 免疫缺陷相關型
+    nameEn: Immunodeficiency-associated Burkitt lymphoma
+    text: 最常見於感染愛滋病毒的人，也見於器官移植後的人。新的分類建議再依腫瘤裡有沒有 EB 病毒來分。
+    src:
+      - bl-novel
+causes:
+  - text: EB 病毒和反覆感染惡性瘧，是非洲兒童得病的重要因素。歐美病人的腫瘤只有一到兩成驗得到 EB 病毒，亞洲各研究從 20% 到 80% 不等。
+    src:
+      - bl-review
+  - text: 感染愛滋病毒會提高風險，在歐美約為一般人的 60 倍。各地的男性病人都比女性多，約為 2 到 5 倍。
+    src:
+      - bl-review
+signs:
+  - text: 腫塊在短時間內快速變大。散發型常見腹部腫塊，可能造成腸阻塞；地方型常見下顎腫大，腹部也常受影響。癌細胞也可能侵犯骨髓、腦和脊髓。
+    src:
+      - bl-guide
+      - pdq-patient
+detection:
+  - text: 台灣的公費癌症篩檢沒有淋巴瘤這一項。確診要盡快切片，並檢查 MYC 基因有沒有斷裂移位。癌細胞分裂極快，Ki-67 這個指標通常超過 95%。
+    src:
+      - hpa-screen
+      - bl-review
+  - text: 因為容易侵犯骨髓和神經系統，診斷時要檢查骨髓和腦脊髓液。感染愛滋病毒的人，抗病毒治療要和化療同時進行。
+    src:
+      - bl-novel
+numbers:
+  - label: 台灣一年新發生的非何杰金氏淋巴瘤
+    value: 3,386 人
+    asOf: '2023'
+    src: registry
+    basis: official
+    note: 包含所有非何杰金氏淋巴瘤
+  - label: 台灣一年新診斷的伯基特氏淋巴瘤（成人）
+    value: 39 至 58 人
+    asOf: '2012'
+    src: tw-subtype
+    basis: study
+    note: 2002–2012 年癌症登記，各年人數的範圍。這項研究只算 20 歲以上，沒有包含兒童和青少年
+  - label: 成人 3 年整體存活率（依風險）
+    value: 低風險 96%，中風險 76%，高風險 59%
+    asOf: '2025'
+    src: bl-novel
+    basis: study
+    note: 美國多家癌症中心 633 名成人的回顧資料。風險看年齡、體力、乳酸去氫酶和是否侵犯神經系統
+care:
+  - when: 兒童與青少年
+    text: 依期別和風險，用短期密集的多種化療。高風險的孩子再加 rituximab：一項 328 人的隨機試驗（86% 是伯基特氏淋巴瘤），追蹤中位數 39.9 個月，3 年內沒有惡化、復發或死亡的比例是 93.9%，只用化療的是 82.3%。一年後抗體偏低的人數約為只用化療的兩倍。
+    src:
+      - ritux-child
+      - pdq-child
+  - when: 成人
+    text: 可用高強度的 R-CODOX-M/R-IVAC，或較溫和的 DA-EPOCH-R。一項隨機試驗收 89 名高風險成人，追蹤中位數 28.5 個月，2 年沒有惡化的比例是 76% 和 70%，差別不顯著；嚴重感染是 56% 和 34%。試驗因收案太慢提早結束，人數偏少。年長或有其他疾病的人多半選後者。
+    src:
+      - hovon-bl
+      - bl-novel
+  - when: 復發或沒有反應
+    text: 目前沒有理想的標準療法。會先換一種化療，有效的人再評估移植。成人 CAR-T 的多中心回顧只有 31 人、沒有對照組：1 個月時 41.9% 完全緩解，6 個月剩 19.4%，存活時間中位數 6 個月，16.1% 的人在 28 天內過世。
+    src:
+      - bl-cart
+      - bl-novel
+treatments:
+  - kind: chemo
+    title: 短期密集的多種化療
+    text: 輪流使用好幾種化療藥，集中在短時間內攻擊。一般淋巴瘤用的 CHOP 組合在這裡失敗率高。治療期間血球會降得很低，容易感染。
+    src:
+      - bl-novel
+  - kind: immuno
+    title: Rituximab
+    text: 認得 B 細胞表面 CD20 的抗體，和化療一起用。台灣許可證上這個病的用途，限 6 個月以上、未滿 18 歲、還沒治療過的晚期病人。
+    drugs:
+      - rituximab
+    src:
+      - tfda
+      - ritux-child
+  - kind: supportive
+    title: 預防神經侵犯與腫瘤溶解
+    text: 高風險病人要把化療藥打進脊髓腔，預防癌細胞跑進腦和脊髓。癌細胞大量死亡時會釋出尿酸和鉀，可能傷到腎臟，所以要補水並用藥降尿酸。
+    src:
+      - bl-novel
+      - pdq-aggr
+taiwan:
+  - text: Rituximab 在台灣的許可證包含兒童晚期伯基特氏淋巴瘤，要和化療併用。健保署 2026-11-23 版的 rituximab 給付規定沒有列出這個病名，實際能不能申請要問治療的醫院。
+    src:
+      - tfda
+      - nhi-9-20
+research:
+  - title: 在化療外加上雙特異性抗體 glofitamab
+    stage: phase2
+    text: 美國國家癌症研究所登錄了一項二／三期隨機試驗，在化療加抗體之外再加 glofitamab，對象是伯基特氏淋巴瘤和雙重打擊型淋巴瘤。預計收 271 人，登錄資料寫 2027 年 7 月開始，主要結果要到 2033 年。之前只有 3 名病人的病例報告，用它加上另一種藥有效。台灣未核准這個用途。
+    src:
+      - ct-bl-glofit
+      - bl-novel
+      - tfda
+  - title: 從 MYC 造成的弱點下手
+    stage: phase2
+    text: MYC 過度活躍的癌細胞很依賴粒線體供應原料，devimistat 就是干擾粒線體的藥。2025 年發表的二期試驗沒有對照組，13 名復發病人有 2 人完全緩解，其他人很快惡化。研究者認為效果仍低，重點應放在改善第一線治療。
+    src:
+      - devimistat
+genes:
+  - symbol: MYC
+    text: 下令細胞分裂的基因。移到抗體基因旁邊後全力開動，是這個病的必要條件。
+    src:
+      - bl-review
+      - bl-novel
+  - symbol: ID3
+    text: 平常負責壓住另一個基因 TCF3。壞掉後，B 細胞的生長訊號一直開著，散發型約七成有 ID3 或 TCF3 變化。
+    src:
+      - bl-novel
+  - symbol: CCND3
+    text: 推動細胞走完分裂週期。約四到五成的散發型有突變，地方型很少。
+    src:
+      - bl-novel
+trials:
+  cond: AREA[Condition]"Burkitt Lymphoma"
+companies:
+  - roche
+related:
+  - diffuse-large-b-cell-lymphoma
+  - acute-lymphoblastic-leukemia
+  - hodgkin-lymphoma
+glossary:
+  - chemotherapy
+  - monoclonal-antibody
+  - bispecific-antibody
+  - car-t
+  - overall-survival
+sources:
+  - key: bl-review
+    title: 'Burkitt lymphoma: current understanding, unmet needs, and research directions'
+    publisher: Blood Advances
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13672841/
+    type: paper
+    lang: en
+    published: '2026-07-17'
+    accessed: '2026-12-25'
+  - key: bl-novel
+    title: Novel Molecular Insights and Evolution of Less Toxic Therapeutic Strategies in Burkitt Lymphoma
+    publisher: Cancers
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12564111/
+    type: paper
+    lang: en
+    published: '2025-10-18'
+    accessed: '2026-12-25'
+  - key: bl-guide
+    title: Burkitt Lymphoma—A Guide to Biological Features, Diagnosis and Differential Diagnosis
+    publisher: Cancers
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12938643/
+    type: paper
+    lang: en
+    published: '2026-02-10'
+    accessed: '2026-12-25'
+  - key: pdq-patient
+    title: Non-Hodgkin Lymphoma Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/lymphoma/patient/adult-nhl-treatment-pdq
+    type: government
+    lang: en
+    published: '2026-10-15'
+    accessed: '2026-12-25'
+  - key: hpa-screen
+    title: 癌症篩檢介紹（乳癌、子宮頸癌、大腸癌、口腔癌、肺癌）
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/List.aspx?nodeid=211
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: tw-subtype
+    title: Subtype-specific epidemiology of lymphoid malignancies in Taiwan compared to Japan and the United States, 2002-2012
+    publisher: Cancer Medicine
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6246924/
+    type: paper
+    lang: en
+    published: '2018-10-09'
+    accessed: '2026-12-25'
+    note: 台灣癌症登記資料庫 2002–2012 年，21,929 名 20 歲以上的淋巴瘤病人。研究沒有納入未滿 20 歲和沒有病理確診的人
+  - key: ritux-child
+    title: Rituximab for High-Risk, Mature B-Cell Non-Hodgkin’s Lymphoma in Children
+    publisher: The New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/32492302/
+    type: paper
+    lang: en
+    published: 2020-06
+    accessed: '2026-12-25'
+    note: 讀的是論文摘要，經 Europe PMC 官方 API 取得
+  - key: pdq-child
+    title: Childhood Non-Hodgkin Lymphoma Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/lymphoma/hp/child-nhl-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-04-17'
+    accessed: '2026-12-25'
+  - key: hovon-bl
+    title: R-CODOX-M/R-IVAC versus DA-EPOCH-R in patients with newly diagnosed Burkitt lymphoma (HOVON/SAKK)
+    publisher: The Lancet Haematology
+    url: https://pubmed.ncbi.nlm.nih.gov/37922925/
+    type: paper
+    lang: en
+    published: '2023-10-31'
+    accessed: '2026-12-25'
+    note: 讀的是論文摘要，經 Europe PMC 官方 API 取得
+  - key: bl-cart
+    title: Outcomes among adult recipients of CAR T-cell therapy for Burkitt lymphoma
+    publisher: Blood
+    url: https://pubmed.ncbi.nlm.nih.gov/39938007/
+    type: paper
+    lang: en
+    published: 2025-06
+    accessed: '2026-12-25'
+    note: 讀的是論文摘要，經 Europe PMC 官方 API 取得
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: pdq-aggr
+    title: Aggressive B-Cell Non-Hodgkin Lymphoma Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/lymphoma/hp/aggressive-b-cell-lymphoma-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-05-12'
+    accessed: '2026-12-25'
+  - key: nhi-9-20
+    title: 藥品給付規定 9.20 Rituximab 注射劑（健保署 2026-11-23 版）
+    publisher: 成大醫院血液科網站（逐字轉載健保署條文）
+    url: https://nhi.hematology.tw/d/9.20
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明
+  - key: ct-bl-glofit
+    title: Glofitamab 加化學免疫治療用於伯基特氏與雙重打擊型淋巴瘤的二／三期試驗（NCT07724457）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07724457
+    type: registry
+    lang: en
+    published: '2026-12-22'
+    accessed: '2026-12-25'
+  - key: devimistat
+    title: Novel devimistat results in complete remissions in heavily pretreated Burkitt lymphoma in a phase 2 trial
+    publisher: Blood Advances
+    url: https://pubmed.ncbi.nlm.nih.gov/40674734/
+    type: paper
+    lang: en
+    published: 2025-11
+    accessed: '2026-12-25'
+    note: 讀的是論文摘要，經 Europe PMC 官方 API 取得
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-8
+  checkedBy: cancer-checker-8
+  checkedOn: '2026-12-25'
+  notes: 改正台灣人數只算 20 歲以上、不含兒童；改正地方型近年常見部位與 CCND3 比例；補 rituximab 許可證條件與兒童試驗組成

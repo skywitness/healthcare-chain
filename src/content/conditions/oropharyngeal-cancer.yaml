@@ -1,0 +1,592 @@
+kind: cancer
+nameZh: 口咽癌
+nameEn: Oropharyngeal cancer
+aliases:
+  - 扁桃腺癌
+  - 舌根癌
+  - 軟顎癌
+  - OPSCC
+group: head-neck
+depth: full
+codes:
+  icd10:
+    - C01
+    - C05.1
+    - C05.2
+    - C09
+    - C10
+  orpha: []
+spot: m-head-mouth
+picture: mouth-throat
+oneLiner: 長在扁桃腺、舌根這一段喉嚨的癌症，和 HPV 感染、菸、酒、檳榔有關
+summary: 口咽是嘴巴後方的喉嚨，包括扁桃腺、舌根和軟顎。這裡的癌分成兩種：由人類乳突病毒（HPV）引起的，和主要由菸、酒、檳榔引起的。兩種的分期方式和預後不同，所以確診時會化驗腫瘤是不是和 HPV 有關。台灣約四分之一屬於 HPV 相關，美國則至少七成。目前的標準是手術或放射治療，比較晚期的再加 cisplatin 化療。研究的重點之一，是讓預後好的病人少承受一點治療，但直接減少放射劑量的大型試驗沒有成功。
+mechanism:
+  text: HPV 第 16 型會感染扁桃腺和舌根的黏膜，有些感染最後引起癌症。這類腫瘤的基因變化，和菸、酒造成的不一樣：HPV 相關的腫瘤很少有 TP53 突變，常見 PIK3CA 突變，約五分之一失去 TRAF3；和吸菸有關的腫瘤則幾乎都失去 TP53，也常失去 CDKN2A。
+  src:
+    - iarc
+    - pdq-oro
+    - tcga
+types:
+  - name: HPV 陽性（p16 陽性）
+    nameEn: HPV-associated
+    text: 多半長在扁桃腺和舌根，存活率比較高，有自己的分期標準。實務上用 p16 染色當作指標。
+    src:
+      - pdq-oro
+      - tw-hpv-1999
+  - name: HPV 陰性
+    nameEn: HPV-negative
+    text: 主要和菸、酒、檳榔有關，存活率較低。美國核准的 amivantamab 只用於和 HPV 無關的腫瘤。
+    src:
+      - pdq-oro
+      - tw-p16
+      - fda-ami
+  - name: 其他少見類型
+    nameEn: Other types
+    text: 扁桃腺和舌根也會長淋巴瘤，或由小唾液腺長出的癌，治療方式完全不同。
+    src:
+      - pdq-oro
+causes:
+  - text: HPV 感染，主要是第 16 型。台灣分析 2018 到 2021 年的 5,671 名病人，23.2% 是 p16 陽性；女性病人裡超過一半（52.5%）。美國的比例至少七成。
+    src:
+      - iarc
+      - tw-p16
+      - hn005
+  - text: 吸菸、喝酒和嚼檳榔都會增加風險，同時有吸菸和喝酒習慣的人特別高。HPV 陽性的人如果也有這些習慣，存活率會明顯變差。
+    src:
+      - pdq-prev
+      - pdq-oro
+      - tw-p16
+  - text: 曾得過頭頸癌。得過的人每年約有 3% 到 7% 的機會在口腔、咽喉或食道再長出另一個癌。美國的研究發現，典型的 HPV 相關病人機會低得多，吸菸的人則較高。
+    src:
+      - pdq-oro
+  - text: 預防：九價 HPV 疫苗在台灣核准用於預防相關型別引起的口咽癌。美國一項研究比對 102 萬名 9 到 26 歲的男性，接種者得 HPV 相關癌症的風險約為沒接種者的 0.54 倍。這是觀察性研究，而且把頭頸、食道、肛門、陰莖的癌合在一起算，還看不出單獨對口咽癌的效果。
+    src:
+      - tfda
+      - hpv-males
+signs:
+  - text: 喉嚨痛一直不好、吞嚥困難、耳朵痛、嘴巴張不開、舌頭轉動不順、體重不明原因下降，或在頸部、喉嚨摸到或看到腫塊。這些情況也常有別的原因。
+    src:
+      - nci-oro
+  - text: 舌根沒有痛覺神經，腫瘤長大前常常沒有感覺。晚期的舌根癌，約七成以上已經跑到同一側的頸部淋巴結，脖子可能摸得到腫塊。
+    src:
+      - pdq-oro
+detection:
+  - text: 目前沒有早期篩檢口咽癌的檢查，台灣的公費癌症篩檢也沒有這一項。公費口腔黏膜檢查是為了找口腔癌。
+    src:
+      - hpv-early
+      - hpa-screen
+  - text: 醫師會看喉嚨、摸頸部，用內視鏡檢查並取一小塊組織化驗，再做 p16 染色，判斷是不是 HPV 相關。
+    src:
+      - pdq-oro
+      - nci-oro
+  - text: 磁振造影、電腦斷層和正子掃描用來看腫瘤範圍、頸部淋巴結和有沒有轉移。p16 陽性和陰性用不同的分期表，同樣寫「第 2 期」，意思並不一樣。
+    src:
+      - pdq-oro
+  - text: 研究中的抽血檢測：美國用保存的血液，比較 28 名後來得口咽癌的人和 28 名對照者。這些血液是診斷前 1 到 11 年抽的，有 22 名病人驗到 HPV DNA，對照者都沒有。人數很少，還不能當作篩檢。
+    src:
+      - hpv-early
+numbers:
+  - label: 台灣一年新診斷人數
+    value: 8,522 人
+    asOf: '2023'
+    src: tw-registry
+    note: 包含口腔癌與下咽癌，登記資料沒有把口咽癌單獨列出。
+    basis: official
+  - label: 台灣口咽癌中 p16 陽性的比例
+    value: 23.2%
+    asOf: '2021'
+    src: tw-p16
+    note: 2018–2021 年診斷的 5,671 名鱗狀細胞癌病人。
+    basis: study
+  - label: 台灣五年整體存活率，依 p16
+    value: 陽性 69.0%，陰性 37.9%
+    asOf: '2021'
+    src: tw-p16
+    note: 2018–2021 年診斷，不分期別，計入所有死因。
+    basis: study
+  - label: p16 陽性者的五年整體存活率，依生活習慣
+    value: 沒有菸、酒、檳榔 78.6%，吸菸加其他習慣 57.6%
+    asOf: '2021'
+    src: tw-p16
+    note: 台灣，2018–2021 年診斷，不分期別。
+    basis: study
+care:
+  - when: 早期（第 1、2 期）
+    text: 放射治療或手術擇一，控制腫瘤的效果相近。選哪一種，主要看治療後的吞嚥、說話功能，以及醫院的經驗。
+    src:
+      - pdq-oro
+  - when: 局部晚期
+    text: 標準做法之一是放射治療同時加 cisplatin 化療，好處是保留器官。另一種是先手術，再依化驗結果做放射治療；切除邊緣還有癌細胞或癌細胞突破淋巴結外膜時，再加化療。HPV 陽性的人目前也用同樣強度的治療。
+    src:
+      - pdq-oro
+      - hn005
+  - when: 不適合 cisplatin 的人
+    text: 年紀大、腎功能差或聽力受損的人，有時用 cetuximab 配合放射治療。但它不能當成同樣好、比較溫和的替代品：HPV 陽性病人的隨機試驗裡，cetuximab 組的五年存活率 77.9%，cisplatin 組 84.6%。
+    src:
+      - pdq-oro
+      - nhi-cetux
+  - when: 復發或轉移
+    text: 能開刀或再照射的先做局部治療。不行時，第一線用免疫藥 pembrolizumab，單用或加含鉑化療；含鉑化療後惡化可用 nivolumab 等藥。美國新核准的 amivantamab 不用於 HPV 相關的口咽癌。
+    src:
+      - pdq-oro
+      - fda-ami
+treatments:
+  - kind: radiation
+    title: 放射治療
+    text: 強度調控放射治療（IMRT）能避開部分唾液腺，減少口乾。長期可能有口乾、吞嚥困難和甲狀腺功能低下，所以治療後要追蹤甲狀腺。治療期間仍吸菸的人，效果較差。
+    drugs: []
+    src:
+      - pdq-oro
+  - kind: surgery
+    title: 經口手術
+    text: 從嘴巴進去切除腫瘤，可以用機器手臂輔助，傷害比傳統開放手術小，常一起清除頸部淋巴結。不過它也有風險：一項 61 人的隨機試驗，手術組有 2 人死於治療，試驗因此提前停止。
+    drugs: []
+    src:
+      - pdq-oro
+      - orator2
+  - kind: chemo
+    title: cisplatin 化療
+    text: 和放射治療同時使用。整合約一百項頭頸癌試驗的分析顯示，放射治療同時加化療，五年存活率從 27.7% 提高到 33.6%。cisplatin 的副作用包括白血球下降、感染、腎臟和聽力受損。
+    drugs: []
+    src:
+      - pdq-oro
+  - kind: targeted
+    title: cetuximab
+    text: 抓住 EGFR 的抗體。在 424 名局部晚期頭頸癌病人裡，放射治療加上它，比只做放射治療更能延後惡化。常見副作用是像青春痘的皮疹和輸注反應。
+    drugs: []
+    src:
+      - pdq-oro
+  - kind: immuno
+    title: 免疫藥（PD-1 抑制劑）
+    text: KEYNOTE-048 有 882 名復發或轉移的頭頸癌病人。PD-L1 分數（CPS）1 以上的人單用 pembrolizumab，存活時間中位數 12.3 個月，cetuximab 加化療 10.3 個月。嚴重（第 3 級以上）不良事件為 55% 和 83%。免疫系統可能誤傷正常器官，例如讓甲狀腺功能變低。
+    drugs:
+      - pembrolizumab
+      - nivolumab
+    src:
+      - pdq-oro
+  - kind: immuno
+    title: 手術前後的 pembrolizumab
+    text: 美國和台灣都核准用於可以開刀、CPS 1 以上的局部晚期頭頸部鱗狀細胞癌。714 人的試驗裡，CPS 1 以上者 3 年沒有惡化、復發或死亡的比例為 58.2%，只做標準治療的 44.9%；嚴重副作用為 44.6% 和 42.9%。據業界分析，美國 NCCN 治療指引把 p16 陽性的口咽癌排除在外。
+    drugs:
+      - pembrolizumab
+    src:
+      - fda-pembro
+      - tfda
+      - kn689
+      - keychain
+  - kind: targeted
+    title: amivantamab（限 HPV 無關的腫瘤）
+    text: 同時抓 EGFR 和 MET。美國在 2026-11-05 加速核准，用於含鉑化療和免疫藥之後惡化的頭頸部鱗狀細胞癌，排除 HPV 相關的口咽癌。依據是 102 人、沒有對照組的試驗，42% 的人腫瘤明顯縮小。要注意過敏反應、肺部發炎和皮膚副作用。台灣未核准這個用途。
+    drugs:
+      - amivantamab
+    src:
+      - fda-ami
+      - tfda
+  - kind: vaccine
+    title: 九價 HPV 疫苗
+    text: 用來預防，不能治療已經得到的癌。台灣核准 9 到 45 歲的人接種，預防範圍包括口咽和其他頭頸部的癌症。在接觸到病毒之前完成接種，保護效果最好。
+    drugs:
+      - hpv-vaccine
+    src:
+      - tfda
+      - hpa-hpv
+taiwan:
+  - text: 2025 年 9 月起，公費 HPV 疫苗從國中女生擴大到國中男生，在學校集中接種。政府的說明把口咽癌列為男生也要接種的理由之一。
+    src:
+      - hpa-hpv
+  - text: 健保給付 cetuximab 配合放射治療，用於局部晚期口咽癌，限 70 歲以上、腎功能差、聽力受損，或無法耐受含鉑化療的人，要事先審查。
+    src:
+      - nhi-cetux
+  - text: 健保有條件給付復發、轉移或無法切除病人的免疫藥：第一線可單用 pembrolizumab，2026 年 10 月起也可和化療併用；含鉑化療失敗後可用 pembrolizumab 或 nivolumab。手術前後使用的 pembrolizumab 不在條文裡。
+    src:
+      - nhi-io
+      - mohw-oct
+research:
+  - title: 減少放射劑量：大型試驗失敗
+    stage: phase3
+    text: HPV 陽性病人多半活得久，長期副作用就更重要。第二、三期試驗 NRG-HN005 有 382 人，多數不吸菸，比較標準治療、少照一點加 cisplatin、少照一點加 nivolumab。2 年沒有惡化的比例是 98.1%、88.6% 和 90.3%，兩種減量都沒達到「不比標準差」的門檻，試驗提前結束。標準治療沒有改變。
+    src:
+      - hn005
+  - title: 手術後少照一點，用抽血挑人
+    stage: phase3
+    text: MC1675 讓手術後的 HPV 陽性病人改用較短、較低的放射治療加 docetaxel。194 人裡，嚴重的長期副作用是 3%，標準治療 11%。試驗主要比的是副作用，不是存活。後續分析發現，手術後血液仍驗得到 HPV DNA 的人比較容易惡化。現在有第二期試驗用這種抽血結果決定誰適合減量。
+    src:
+      - mc1675
+      - dart-ctdna
+      - dart2-ct
+  - title: 質子治療：兩個試驗答案不同
+    stage: phase3
+    text: 美國 440 人的試驗，質子組控制腫瘤的效果不比一般放射治療差，五年存活率 90.9%，對照組 81.0%，裝餵食管的人也較少。英國 205 人的試驗則發現，一年後的生活品質和餵食管使用沒有差別。兩篇都在 2026 年登上《刺胳針》。
+    src:
+      - proton-us
+      - torpedo
+  - title: 用免疫藥取代化療
+    stage: phase2
+    text: KEYCHAIN 讓 102 名風險較高的 p16 陽性病人，在放射治療時用 pembrolizumab 或 cisplatin。2 年沒有惡化的比例是 84% 和 70%，嚴重副作用 36% 和 46%。但這是第二期試驗，統計門檻較寬，還要第三期確認。之前有多項第三期試驗在放射治療期間使用免疫藥，都沒有達到主要目標。
+    src:
+      - keychain
+  - title: 治療用 HPV 疫苗
+    stage: phase3
+    text: 想教免疫細胞認出 HPV 第 16 型的蛋白質。PDS0101 加 pembrolizumab 的第二期結果，53 名第一次用免疫藥的病人存活時間中位數 39.3 個月，沒有對照組；已經用過免疫藥的 22 人，沒有人腫瘤明顯縮小。13.8% 的人有嚴重副作用。它的第三期只收 12 人，2026 年因經費不足終止。另一個疫苗 BNT113 的二、三期試驗已收滿 358 人，台灣有試驗點，還沒有結果。
+    src:
+      - pds-p2
+      - pds-ct
+      - bnt113-ct
+  - title: petosemtamab 加 pembrolizumab
+    stage: phase3
+    text: 同時抓 EGFR 和 LGR5 的雙特異性抗體，第一線用於 PD-L1 陽性的復發或轉移病人。公司在 2026 年 10 月公布，比單用 pembrolizumab 的死亡風險低一半（風險比 0.50），不論 HPV 陽性或陰性都有好處。完整資料還沒發表，藥也還沒核准。
+    src:
+      - liger
+      - liger-ct
+genes:
+  - symbol: CDKN2A
+    text: 做出 p16 蛋白，讓細胞不要分裂太快。HPV 陰性的腫瘤常失去它；HPV 陽性的腫瘤反而驗得到 p16，所以拿來當指標。
+    src:
+      - cdkn2a
+      - tcga
+      - tw-hpv-1999
+  - symbol: TP53
+    text: 負責在 DNA 受損時讓細胞停下來。和吸菸有關的腫瘤幾乎都失去它，HPV 陽性的很少突變。
+    src:
+      - tcga
+  - symbol: PIK3CA
+    text: 生長訊號的開關，是 HPV 相關頭頸癌最常見的突變之一。
+    src:
+      - tcga
+  - symbol: TRAF3
+    text: 平常幫忙壓住 NF-κB 這條發炎訊號，約五分之一的 HPV 相關頭頸癌失去它。
+    src:
+      - tcga
+      - nfkb
+  - symbol: EGFR
+    text: 細胞表面接收生長訊號的蛋白質，在頭頸癌裡常過多，是 cetuximab 和多種雙特異性抗體的靶點。
+    src:
+      - origami4
+      - pdq-oro
+registry: 口腔、口咽及下咽
+trials:
+  cond: '"Oropharyngeal Cancer"'
+companies:
+  - merck-msd
+  - bristol-myers-squibb
+  - johnson-johnson
+  - genmab
+  - biontech
+related:
+  - oral-cancer
+  - laryngeal-cancer
+  - nasopharyngeal-cancer
+  - cervical-cancer
+  - anal-cancer
+  - cancer-of-unknown-primary
+glossary:
+  - vaccine
+  - chemotherapy
+  - checkpoint-inhibitor
+  - targeted-therapy
+  - bispecific-antibody
+  - biomarker
+  - liquid-biopsy
+  - phase-3
+  - non-inferiority
+  - hazard-ratio
+sources:
+  - key: iarc
+    title: List of classifications by cancer sites with sufficient or limited evidence in humans, IARC Monographs Volumes 1–143a
+    publisher: 國際癌症研究機構（IARC）
+    url: https://monographs.iarc.who.int/wp-content/uploads/2019/07/Classifications_by_cancer_site.pdf
+    type: government
+    lang: en
+    published: '2026-12-04'
+    accessed: '2026-12-25'
+  - key: pdq-oro
+    title: Oropharyngeal Cancer Treatment (PDQ) – Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/head-and-neck/hp/adult/oropharyngeal-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-05-14'
+    accessed: '2026-12-25'
+  - key: tcga
+    title: Comprehensive genomic characterization of head and neck squamous cell carcinomas
+    publisher: Nature
+    url: https://pubmed.ncbi.nlm.nih.gov/25631445/
+    type: paper
+    lang: en
+    published: '2015-01-29'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取 PMC 全文（PMC4311405）
+  - key: tw-hpv-1999
+    title: Rising incidence of HPV positive oropharyngeal cancer in Taiwan between 1999 and 2014 where betel nut chewing is common
+    publisher: BMC Cancer
+    url: https://pubmed.ncbi.nlm.nih.gov/35313837/
+    type: paper
+    lang: en
+    published: '2022-03-21'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: tw-p16
+    title: Prognostic heterogeneity of HPV-associated oropharyngeal cancer in a Taiwanese population
+    publisher: BMC Cancer
+    url: https://pubmed.ncbi.nlm.nih.gov/41492174/
+    type: paper
+    lang: en
+    published: '2026-01-05'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: fda-ami
+    title: FDA grants accelerated approval to amivantamab and hyaluronidase-lpuj for recurrent or metastatic head and neck squamous cell carcinoma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-amivantamab-and-hyaluronidase-lpuj-recurrent-or-metastatic-head-and
+    type: regulator
+    lang: en
+    published: '2026-11-05'
+    accessed: '2026-12-25'
+  - key: hn005
+    title: Study Finds Standard Chemoradiation Therapy Superior to Deintensification Approaches for HPV-Related Oropharyngeal Cancer
+    publisher: The ASCO Post
+    url: https://ascopost.com/news/april-2025/study-finds-standard-chemoradiation-therapy-superior-to-deintensification-approaches-for-hpv-related-oropharyngeal-cancer
+    type: news
+    lang: en
+    published: '2025-04-25'
+    accessed: '2026-12-25'
+  - key: pdq-prev
+    title: Oral Cavity, Oropharyngeal, Hypopharyngeal, and Laryngeal Cancers Prevention (PDQ) – Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/head-and-neck/hp/oral-prevention-pdq
+    type: government
+    lang: en
+    published: '2025-04-14'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: hpv-males
+    title: Nine-Valent Human Papillomavirus Vaccination and Related Cancers in Males
+    publisher: JAMA Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/41954909/
+    type: paper
+    lang: en
+    published: '2026-06-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: nci-oro
+    title: Oropharyngeal Cancer Treatment (PDQ) – Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/head-and-neck/patient/adult/oropharyngeal-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-05-16'
+    accessed: '2026-12-25'
+  - key: hpv-early
+    title: Circulating tumor human papillomavirus DNA whole genome sequencing enables human papillomavirus-associated oropharynx cancer early detection
+    publisher: Journal of the National Cancer Institute
+    url: https://pubmed.ncbi.nlm.nih.gov/40925715/
+    type: paper
+    lang: en
+    published: '2026-01-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: hpa-screen
+    title: 癌症篩檢介紹(乳癌、子宮頸癌、大腸癌、口腔癌、肺癌)
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/List.aspx?nodeid=211
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: tw-registry
+    title: 衛生福利部國民健康署癌症登記資料（1979–2023）
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: nhi-cetux
+    title: 藥品給付規定 9.27 Cetuximab
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.27
+    type: law
+    lang: zh-TW
+    published: '2026-05-01'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文。
+  - key: orator2
+    title: 'Radiation vs. trans-oral surgery for treatment de-escalation in HPV-related oropharyngeal cancers: Primary analysis of the ORATOR2 randomized trial'
+    publisher: European Journal of Cancer
+    url: https://pubmed.ncbi.nlm.nih.gov/40121836/
+    type: paper
+    lang: en
+    published: '2025-05-02'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: fda-pembro
+    title: FDA approves neoadjuvant and adjuvant pembrolizumab for resectable locally advanced head and neck squamous cell carcinoma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-neoadjuvant-and-adjuvant-pembrolizumab-resectable-locally-advanced-head-and-neck
+    type: regulator
+    lang: en
+    published: '2025-06-12'
+    accessed: '2026-12-25'
+  - key: kn689
+    title: Neoadjuvant and Adjuvant Pembrolizumab in Locally Advanced Head and Neck Cancer
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/40532178/
+    type: paper
+    lang: en
+    published: '2025-07-03'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: keychain
+    title: 'ASCO26: Solid Tumour Data Readouts Outline Merck & Co''s Oncology Prowess'
+    publisher: Pharmaceutical Technology（GlobalData）
+    url: https://www.pharmaceutical-technology.com/analyst-comment/asco26-solid-tumour-data-readouts-outline-merck-cos-oncology-prowess/
+    type: news
+    lang: en
+    published: '2026-06-05'
+    accessed: '2026-12-25'
+    note: 轉述 2026 年美國臨床腫瘤學會年會發表的 KEYCHAIN 試驗（NCT03383094）
+  - key: hpa-hpv
+    title: 男孩女孩齊接種 HPV遠離我 公費人類乳突病毒（HPV）疫苗擴大施打
+    publisher: 衛生福利部國民健康署
+    url: https://mohw.gov.tw/cp-16-83470-1.html
+    type: government
+    lang: zh-TW
+    published: '2025-08-12'
+    accessed: '2026-12-25'
+  - key: nhi-io
+    title: 藥品給付規定 9.69 免疫檢查點抑制劑
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.69
+    type: law
+    lang: zh-TW
+    published: '2026-12-01'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文與附表，沒有引用該站自己整理的說明。條文最新修訂為 2026-12-01 生效；2026-12-15 另公告修訂續用規定，預計 2027-01-01 生效，沒有增加鼻咽癌。
+  - key: mohw-oct
+    title: 癌症治療接軌國際再向前　健保同步擴大罕病用藥照護
+    publisher: 衛生福利部
+    url: https://www.mohw.gov.tw/cp-16-88129-1.html
+    type: government
+    lang: zh-TW
+    published: '2026-10-02'
+    accessed: '2026-12-25'
+  - key: mc1675
+    title: 'De-escalated adjuvant radiotherapy versus standard adjuvant treatment for human papillomavirus-associated oropharyngeal squamous cell carcinoma (MC1675): a phase 3, open-label, randomised controlled trial'
+    publisher: The Lancet Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/40907518/
+    type: paper
+    lang: en
+    published: 2025-09
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: dart-ctdna
+    title: 'ctDNA and Recurrence Risk for Adjuvant De-Escalation in HPV-Positive Oropharyngeal Carcinoma: A Secondary Analysis of the DART Phase 3 Randomized Clinical Trial'
+    publisher: JAMA Otolaryngology–Head & Neck Surgery
+    url: https://pubmed.ncbi.nlm.nih.gov/40402484/
+    type: paper
+    lang: en
+    published: '2025-07-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: dart2-ct
+    title: DART 2.0（NCT05541016）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05541016
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: proton-us
+    title: 'Proton versus photon radiotherapy for patients with oropharyngeal cancer in the USA: a multicentre, randomised, open-label, non-inferiority phase 3 trial'
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/41391462/
+    type: paper
+    lang: en
+    published: '2026-01-10'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: torpedo
+    title: 'Proton beam therapy for oropharyngeal cancer (TORPEdO): a phase 3, randomised controlled trial'
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/41875914/
+    type: paper
+    lang: en
+    published: '2026-03-28'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: pds-p2
+    title: 'PDS0101 With Pembrolizumab in HPV16-Positive Recurrent/Metastatic Head and Neck Squamous Cell Carcinoma: A Phase 2 Nonrandomized Clinical Trial'
+    publisher: JAMA Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42752531/
+    type: paper
+    lang: en
+    published: '2026-11-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: pds-ct
+    title: VERSATILE-003（NCT06790966）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06790966
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: bnt113-ct
+    title: AHEAD-MERIT，BNT113（NCT04534205）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT04534205
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: liger
+    title: Petosemtamab Plus Pembrolizumab Hits Phase 3 OS, ORR Primary End Points in PD-L1–Positive R/M HNSCC
+    publisher: OncLive
+    url: https://www.onclive.com/view/petosemtamab-plus-pembrolizumab-hits-phase-3-os-orr-primary-end-points-in-pd-l1-positive-r-m-hnscc
+    type: news
+    lang: en
+    published: '2026-10-28'
+    accessed: '2026-12-25'
+    note: 轉述 Genmab 2026-10-28 新聞稿
+  - key: liger-ct
+    title: LiGeR-HN1（NCT06525220）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06525220
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: cdkn2a
+    title: CDKN2A gene
+    publisher: MedlinePlus Genetics（美國國家醫學圖書館）
+    url: https://medlineplus.gov/genetics/gene/cdkn2a/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nfkb
+    title: Exome and genome sequencing of nasopharynx cancer identifies NF-κB pathway activating mutations
+    publisher: Nature Communications
+    url: https://pubmed.ncbi.nlm.nih.gov/28098136/
+    type: paper
+    lang: en
+    published: '2017-01-18'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: origami4
+    title: 'Amivantamab in Recurrent/Metastatic Head and Neck Squamous Cell Cancer After Checkpoint Inhibitor and Chemotherapy: Pivotal Results From the Phase Ib/II OrigAMI-4 Study'
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42218660/
+    type: paper
+    lang: en
+    published: '2026-08-20'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-5
+  checkedBy: cancer-checker-5
+  checkedOn: '2026-12-25'
+  notes: 更正 TRAF3 缺失比例（約五分之一）、抽血研究的年數、同步化療的分析對象；刪掉把第二期試驗算成第三期的「六項」；補副作用、疫苗研究限制與免疫藥失效族群

@@ -1,0 +1,221 @@
+kind: cancer
+nameZh: 毛細胞白血病
+nameEn: Hairy cell leukemia
+aliases: [HCL, 毛髮狀細胞白血病]
+group: blood-lymph
+depth: short
+codes:
+  icd10: [C91.4]
+  orpha: [58017]
+spot: m-full-marrow
+picture: spleen
+oneLiner: 罕見、進展很慢的 B 細胞血癌，癌細胞邊緣像長了毛
+summary: 毛細胞白血病（HCL）是罕見的慢性血癌，異常的 B 淋巴球堆積在骨髓、血液和脾臟，在顯微鏡下邊緣像長了毛，因此得名。它進展很慢，有些人可以先觀察。需要治療時，化療藥 cladribine 效果好，復發後再治療也常有效，但很少完全根除。典型病人幾乎都有 BRAF V600E 突變，現在的研究重點是用標靶藥減少化療。
+mechanism:
+  text: 骨髓做出太多異常的 B 淋巴球，占掉正常血球的空間，所以容易感染、貧血和出血。癌細胞也會塞在脾臟，讓脾臟變大。主因是 BRAF 基因出現 V600E 突變，讓細胞一直收到生長訊號。
+  src: [pdq-patient, guideline, vr-nejm]
+types:
+  - name: 典型毛細胞白血病
+    nameEn: Classic hairy cell leukemia
+    text: 超過 95% 帶有 BRAF V600E 突變，對 cladribine 這類化療藥通常反應很好，也可以用 BRAF 抑制劑。
+    src: [guideline]
+  - name: 變異型（HCL-V）
+    nameEn: Hairy cell leukemia variant
+    text: 約占一成，沒有 BRAF V600E 突變。白血球常偏高，進展較快，只用化療效果較差，通常要加上 rituximab。
+    src: [pdq-hp, guideline]
+causes:
+  - text: 確切原因還不清楚。歐洲和澳洲的合併研究發現，務農的人風險較高，做越久越明顯；男性明顯多於女性，約是 3.7 比 1。
+    src: [interlymph]
+signs:
+  - text: 常見的表現有疲倦、反覆感染、容易瘀青或出血，以及肋骨下方脹痛或飽脹，這和脾臟變大有關。
+    src: [pdq-patient]
+detection:
+  - text: 抽血常發現各種血球都偏少，抹片可能看到帶毛的細胞。確診靠流式細胞儀看細胞表面標記，再驗 BRAF 基因。
+    src: [pdq-hp, pdq-patient]
+numbers:
+  - label: 美國每年新病例
+    value: 約 1,200–1,300 人
+    asOf: '2025'
+    src: pdq-hp
+    basis: official
+    note: 美國 NCI 的估計
+  - label: 台灣一年新發生的白血病
+    value: 2,930 人
+    asOf: '2023'
+    src: registry
+    basis: official
+    note: 包含急性、慢性、骨髓性與淋巴性等所有白血病；毛細胞白血病很罕見，沒有單獨列出
+care:
+  - when: 沒有症狀、血球還夠
+    text: 可以先觀察，定期抽血追蹤。血球太低、脾臟越來越大或反覆感染時，才開始治療。
+    src: [pdq-hp]
+  - when: 需要治療
+    text: 標準做法是 cladribine，可以加上 rituximab。它會讓免疫力下降一段時間，所以年長、體弱或正在感染的人，可能改用 BRAF 抑制劑等不含化療的組合。
+    src: [pdq-hp, ajh2026]
+  - when: 復發
+    text: 隔了幾年才復發的人，再用一次同類化療藥常常還有效。也可以用 BRAF 抑制劑加 rituximab，或 BTK 抑制劑 ibrutinib。該先用哪一種還沒有定論。
+    src: [pdq-hp, ajh2026]
+treatments:
+  - kind: chemo
+    title: 嘌呤類似物（cladribine）
+    text: 長得像 DNA 原料（嘌呤）的化療藥，是第一線的標準治療。常見問題是發燒和白血球低下，約三分之一的人在治療後有感染。台灣有 cladribine 針劑的許可證，用途就是這種病；同類藥 pentostatin 台灣沒有許可證。
+    src: [pdq-hp, tfda]
+  - kind: targeted
+    title: BRAF 抑制劑加抗體
+    text: vemurafenib 擋住突變的 BRAF，常和 rituximab 或 obinutuzumab 一起用。二期試驗中，30 名復發或難治的人用 vemurafenib 加 rituximab，沒有對照組，87% 完全緩解，追蹤中位數 37 個月時 78% 仍存活且沒有惡化，副作用多半輕微。台灣和美國都還沒有核准它用於這種病，台灣的用途只有黑色素瘤。
+    drugs: [rituximab]
+    src: [vr-nejm, pdq-hp, tfda, label-zelboraf]
+taiwan:
+  - text: 仍在效期內、用途寫明這種病的許可證，只查到 cladribine 針劑。BRAF 抑制劑、ibrutinib 和 rituximab 用在這種病，都不在台灣核准的用途內。
+    src: [tfda]
+research:
+  - title: 第一線不用化療
+    stage: phase2
+    text: 30 名沒治療過的人用 vemurafenib 加 obinutuzumab，沒有對照組，90% 達到完全緩解，追蹤中位數 34.9 個月時沒有人復發；常見副作用是皮疹和關節痛，有 3 人因副作用退出。美國正在做隨機試驗，直接和 cladribine 加 rituximab 比較，預計收 86 人，還沒有結果。
+    src: [vo-evid, ct-vo]
+  - title: 瞄準 CD22 的 CAR-T
+    stage: phase1
+    text: 美國國家癌症研究所正在測試認得 CD22 的 CAR-T（改造過的 T 細胞），典型和變異型病人都能參加。一期試驗先看安全性，預計收 27 人，還沒有結果。
+    src: [ct-car22]
+  - title: 退場的藥：moxetumomab pasudotox
+    stage: phase3
+    text: 這種把抗體接上細菌毒素的藥，曾在美國和歐盟核准給至少治療過兩次的人。80 人的關鍵試驗沒有對照組，追蹤中位數 24.6 個月，36% 得到半年以上的完全緩解，但有血管滲漏等少見的嚴重副作用。藥廠因商業考量停售，歐盟在 2021 年 7 月撤銷許可。
+    src: [moxe-long, moxe-fda, ema-lumox]
+genes:
+  - symbol: BRAF
+    text: V600E 突變讓細胞一直收到生長訊號，超過 95% 的典型病人有，也是標靶藥的靶點。
+    src: [guideline, vr-nejm]
+  - symbol: MAP2K1
+    text: 在變異型找到的變化之一，是研究中的靶點。
+    src: [hclv]
+trials:
+  cond: Hairy Cell Leukemia
+related: [chronic-lymphocytic-leukemia, marginal-zone-lymphoma, waldenstrom]
+glossary: [chemotherapy, targeted-therapy, monoclonal-antibody, mutation, control-group]
+sources:
+  - key: pdq-hp
+    title: Hairy Cell Leukemia Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/leukemia/hp/hairy-cell-treatment-pdq
+    type: government
+    published: '2025-02-21'
+    accessed: '2026-12-25'
+  - key: pdq-patient
+    title: Hairy Cell Leukemia Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/leukemia/patient/hairy-cell-treatment-pdq
+    type: government
+    published: '2025-04-23'
+    accessed: '2026-12-25'
+  - key: guideline
+    title: Updated consensus guidelines for the diagnosis and management of patients with HCL and HCL variant
+    publisher: Blood
+    url: https://pubmed.ncbi.nlm.nih.gov/41980020/
+    type: paper
+    published: '2026-07-02'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: ajh2026
+    title: "Hairy Cell Leukemia: 2026 Update on Diagnosis, Risk-Stratification, and Treatment"
+    publisher: American Journal of Hematology
+    url: https://pubmed.ncbi.nlm.nih.gov/42740575/
+    type: paper
+    published: 2026-12
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: interlymph
+    title: "Medical history, lifestyle, and occupational risk factors for hairy cell leukemia: the InterLymph Non-Hodgkin Lymphoma Subtypes Project"
+    publisher: Journal of the National Cancer Institute Monographs
+    url: https://pubmed.ncbi.nlm.nih.gov/25174032/
+    type: paper
+    published: 2014-08
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料（資料集 6399）
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: label-zelboraf
+    title: openFDA：Zelboraf 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ZELBORAF%22&limit=1
+    type: regulator
+    published: '2026-08-28'
+    accessed: '2026-12-25'
+  - key: vr-nejm
+    title: Vemurafenib plus Rituximab in Refractory or Relapsed Hairy-Cell Leukemia
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/33979489/
+    type: paper
+    published: '2021-05-13'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: vo-evid
+    title: Vemurafenib and Obinutuzumab as Frontline Therapy for Hairy Cell Leukemia
+    publisher: NEJM Evidence
+    url: https://pubmed.ncbi.nlm.nih.gov/38320179/
+    type: paper
+    published: 2023-10
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: ct-vo
+    title: "NCT06561360：A Study of Vemurafenib and Obinutuzumab Compared to Cladribine and Rituximab in People With Hairy Cell Leukemia"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06561360
+    type: registry
+    accessed: '2026-12-25'
+  - key: ct-car22
+    title: "NCT04815356：Phase I Study of Anti-CD22 Chimeric Receptor T Cells in Patients With Relapsed/Refractory Hairy Cell Leukemia and Variant"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT04815356
+    type: registry
+    accessed: '2026-12-25'
+  - key: moxe-long
+    title: "Moxetumomab pasudotox in heavily pre-treated patients with relapsed/refractory hairy cell leukemia (HCL): long-term follow-up from the pivotal trial"
+    publisher: Journal of Hematology & Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/33627164/
+    type: paper
+    published: '2021-02-24'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: moxe-fda
+    title: "Moxetumomab pasudotox for hairy cell leukemia: preclinical development to FDA approval"
+    publisher: Blood Advances
+    url: https://pubmed.ncbi.nlm.nih.gov/31594764/
+    type: paper
+    published: '2019-10-08'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: ema-lumox
+    title: Lumoxiti | European Medicines Agency
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/medicines/human/EPAR/lumoxiti
+    type: regulator
+    accessed: '2026-12-25'
+  - key: hclv
+    title: Advances in the Treatment of Hairy Cell Leukemia Variant
+    publisher: Current Treatment Options in Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/35178674/
+    type: paper
+    published: 2022-01
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-7
+  checkedBy: cancer-checker-7
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源；刪除已過期的干擾素許可證，精簡已退場藥物的段落

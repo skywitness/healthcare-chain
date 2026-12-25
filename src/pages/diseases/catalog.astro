@@ -1,0 +1,76 @@
+---
+/** 疾病總目錄：Mondo 疾病本體的全部疾病名稱，瀏覽器端搜尋（資料 public/data/disease-catalog.json，由 scripts/harvest/disease-catalog.py 產生）。 */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/ui/PageHero.astro';
+import MedicalNotice from '../../components/shared/MedicalNotice.astro';
+import { readData } from '../../lib/collections';
+import { sectionHref, withBase } from '../../lib/paths';
+const m = readData<{ total: number; zh: number; pages: number; version: string; kb: number }>('disease-catalog-meta.json') ?? { total: 0, zh: 0, pages: 0, version: '', kb: 0 };
+---
+
+<BaseLayout title="疾病總目錄" description={`${m.total.toLocaleString('zh-TW')} 個疾病名稱與國際編號，可用中文或英文搜尋。`} breadcrumbs={[{ label: '疾病', href: sectionHref('diseases') }, { label: '總目錄' }]} section="diseases">
+  <PageHero title="疾病總目錄" lede={`${m.total.toLocaleString('zh-TW')} 個疾病名稱，附國際編號。用中文或英文都能找。`} accent="var(--hue-api-materials)" />
+  <div class="container">
+    <MedicalNotice />
+    <div class="cat" data-catalog={withBase('/data/disease-catalog.json')} data-base={withBase('/')}>
+      <label class="cat__q js-only">
+        <span>搜尋疾病名稱或編號</span>
+        <input type="search" placeholder="例如：痛風、Gaucher、ORPHA:355" autocomplete="off" />
+      </label>
+      <p class="cat__n" aria-live="polite" data-n>輸入兩個字以上開始搜尋（第一次會下載約 {(m.kb / 1024).toFixed(1)} MB 的目錄）。</p>
+      <ol class="cat__list" data-list></ol>
+      <noscript>搜尋功能需要 JavaScript。</noscript>
+    </div>
+    <section class="cat__about">
+      <h2>這份目錄從哪裡來</h2>
+      <p>疾病名稱與編號來自 <a href="https://mondo.monarchinitiative.org/" rel="noopener noreferrer">Mondo 疾病本體</a>（CC BY 4.0，{m.version} 版），它把 Orphanet、OMIM、ICD 等多套分類對齊成一份。中文名有 {m.zh.toLocaleString('zh-TW')} 個，其中 {m.pages.toLocaleString('zh-TW')} 個有本站的說明頁，其餘取自 <a href="https://www.wikidata.org/" rel="noopener noreferrer">維基資料</a>（CC0），由志工編寫，可能和台灣醫界的正式譯名不同。</p>
+      <p>沒有可靠中文名的疾病保留英文，不用機器翻譯。收錄在這裡只表示這個名稱存在，不代表本站有說明內容。</p>
+    </section>
+  </div>
+</BaseLayout>
+
+<script>
+  import '../../client/catalog';
+</script>
+
+<style>
+  .cat__q span {
+    display: block;
+    margin-block-end: var(--space-2);
+    font-weight: var(--fw-bold);
+  }
+  input {
+    inline-size: min(100%, 34rem);
+    min-block-size: 3.2rem;
+    padding: 0 1.2rem;
+    border: 1.5px solid var(--c-border-strong);
+    border-radius: var(--radius-pill);
+    background: var(--c-bg);
+    color: var(--c-fg);
+    font-size: var(--fs-m);
+  }
+  .cat__n {
+    margin-block: var(--space-3);
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+  .cat__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .cat__list :global(li) {
+    padding-block: var(--space-3);
+    border-block-start: 1px solid var(--c-border);
+    line-height: 1.6;
+  }
+  .cat__list :global(small) {
+    display: block;
+    color: var(--c-fg-muted);
+  }
+  .cat__about {
+    max-inline-size: 42em;
+    margin-block-start: var(--space-8);
+    line-height: 1.9;
+  }
+</style>

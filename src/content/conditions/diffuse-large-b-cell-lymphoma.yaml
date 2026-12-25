@@ -1,0 +1,618 @@
+kind: cancer
+nameZh: 瀰漫性大 B 細胞淋巴瘤
+nameEn: Diffuse large B-cell lymphoma
+aliases:
+  - DLBCL
+  - 瀰漫性大型 B 細胞淋巴瘤
+group: blood-lymph
+depth: full
+codes:
+  icd10:
+    - C83.3
+  orpha:
+    - 544
+spot: m-torso-lymph
+picture: lymph
+oneLiner: 最常見的非何杰金氏淋巴瘤，長得快，但不少人第一次治療就能治好
+summary: 瀰漫性大 B 細胞淋巴瘤是 B 細胞（一種白血球）變成的癌症，在台灣約占所有淋巴瘤的四成多。它長得快，所以確診後通常很快就要治療；它對藥物的反應也好，早期病人多數能治好，晚期也約有一半。治療效果不好或復發的人，現在有 CAR-T、雙特異性抗體和抗體藥物複合體可用。2026 年有兩項三期試驗發現，第一次治療就加上新藥，能降低惡化的風險。這兩種組合還沒有證明能活得更久，台灣也都還沒有核准。
+mechanism:
+  text: B 細胞是負責製造抗體的白血球。它們在淋巴結的生發中心裡快速分裂，並且刻意改動自己的基因，好做出更準的抗體。這個過程容易出錯。瀰漫性大 B 細胞淋巴瘤多半就從這個階段的 B 細胞長出來：BCL6、MYC、BCL2 等基因出錯，細胞一直分裂，又不會按時死亡，淋巴結就快速變大。癌細胞也常出現在脾臟、肝臟、骨髓或其他器官。
+  src:
+    - molecular
+    - pdq-patient
+types:
+  - name: 生發中心 B 細胞型（GCB）
+    nameEn: Germinal center B-cell-like
+    text: 來自生發中心裡的 B 細胞，常見 EZH2 變化和 BCL2 基因移位，整體結果較好。POLARIX 試驗的亞型分析裡，這一型把標準組合 R-CHOP 換成新組合 Pola-R-CHP，看不出比較好。
+    src:
+      - molecular
+      - pdq-aggr
+  - name: 活化 B 細胞型（ABC）
+    nameEn: Activated B-cell-like
+    text: 來自離開生發中心之後的 B 細胞，靠一條叫 NF-κB 的生存訊號活下去，常帶有 MYD88 或 CD79B 變化，用標準組合 R-CHOP 的效果較差。加入新藥 polatuzumab vedotin 的好處，主要出現在這一型。
+    src:
+      - molecular
+      - pdq-aggr
+  - name: 雙重打擊型高度惡性 B 細胞淋巴瘤
+    nameEn: High-grade B-cell lymphoma with MYC and BCL2 rearrangements
+    text: MYC 和 BCL2 兩個基因都斷裂重組，預後特別差。醫師會考慮更密集的治療或臨床試驗，但最好的做法還沒有定論。
+    src:
+      - pdq-aggr
+  - name: 原發性縱膈腔大 B 細胞淋巴瘤
+    nameEn: Primary mediastinal large B-cell lymphoma
+    text: 長在胸骨後方，多見於 30 到 40 歲的女性，可能壓到呼吸道，引起咳嗽或呼吸困難。化療加 rituximab 的效果好，許多人可以不做胸部放射治療，減少日後的副作用。
+    src:
+      - pdq-aggr
+      - pdq-patient
+  - name: 由濾泡性淋巴瘤轉變而來
+    nameEn: Transformed follicular lymphoma
+    text: 長得慢的濾泡性淋巴瘤，有一部分會轉成瀰漫性大 B 細胞淋巴瘤。一項追蹤 2,652 人、中位數 6.8 年的研究，約 14% 的人後來轉成惡性度較高的類型。
+    src:
+      - pdq-indol
+causes:
+  - text: 多數病人找不到單一原因。年紀大、男性、免疫力低下的人風險較高。免疫力低下包括感染愛滋病毒，以及器官移植後長期使用免疫抑制劑。
+    src:
+      - pdq-patient
+      - il-dlbcl
+  - text: 一項合併 19 個研究、比較 4,667 名病人和 22,639 名對照者的分析發現，會讓 B 細胞過度活化的自體免疫疾病、C 型肝炎感染、家人得過非何杰金氏淋巴瘤，這三種情況的風險各約為一般人的 2 倍。
+    src:
+      - il-dlbcl
+  - text: B 型肝炎病毒也和 B 細胞淋巴瘤有關，在 B 肝盛行的國家最明顯。病毒怎麼影響 B 細胞，還在研究。
+    src:
+      - hbv
+  - text: EB 病毒感染和幽門螺旋桿菌感染，也和某些非何杰金氏淋巴瘤有關。
+    src:
+      - pdq-patient
+signs:
+  - text: 最常見的是很快變大的腫塊，多半在頸部、腋下、鼠蹊或腹部的淋巴結。也可能長在淋巴結以外的地方，症狀就看壓到哪個器官。
+    src:
+      - pdq-aggr
+      - pdq-patient
+  - text: 有些人會發燒、夜間流汗到濕透，或體重不明原因減輕，醫師稱為 B 症狀。疲倦也很常見。感染等其他疾病也會有這些表現。
+    src:
+      - pdq-patient
+      - pdq-aggr
+detection:
+  - text: 台灣的公費癌症篩檢沒有淋巴瘤這一項。這個病多半是病人發現腫塊或身體不舒服後，就醫檢查才診斷出來。
+    src:
+      - hpa-screen
+      - pdq-aggr
+  - text: 確診要做切片，在顯微鏡下看組織。法國一項超過 32,000 例的回顧中，取出整顆淋巴結的切片有 98.1% 能確診，粗針切片是 92.3%。
+    src:
+      - pdq-aggr
+  - text: 病理科會用染色和螢光原位雜合（FISH）檢查癌細胞，看表面有沒有 CD20、CD19，以及 MYC、BCL2 等基因有沒有重組。這些結果會影響用藥。
+    src:
+      - pdq-patient
+      - pdq-aggr
+  - text: 接著做正子與電腦斷層掃描決定期別。病灶都在橫膈同一側多半是第一、二期，橫膈上下都有，或廣泛侵犯其他器官，就是第三、四期。需要時再做骨髓切片。
+    src:
+      - pdq-aggr
+      - pdq-patient
+  - text: 治療前要驗 B 型肝炎。用了抗 CD20 藥物，得過 B 肝的人體內的病毒可能再度活躍。一項 326 人的回顧研究裡，預防性使用抗病毒藥，再度活躍的比例從 10.8% 降到 2.1%。
+    src:
+      - pdq-aggr
+numbers:
+  - label: 台灣一年新發生的非何杰金氏淋巴瘤
+    value: 3,386 人
+    asOf: '2023'
+    src: registry
+    basis: official
+    note: 包含所有非何杰金氏淋巴瘤
+  - label: 台灣淋巴瘤中，這一型占的比例
+    value: 44.2%
+    asOf: '2012'
+    src: tw-subtype
+    basis: study
+    note: 2002–2012 年癌症登記，20 歲以上的 21,929 名淋巴瘤病人中有 9,688 人
+  - label: 美國 5 年相對存活率
+    value: 64.8%
+    asOf: '2022'
+    src: seer-dlbcl
+    basis: official
+    note: 美國 SEER 資料，2016–2022 年，所有期別合計
+  - label: 美國 5 年相對存活率（依期別）
+    value: 第一期 79.9%，第二期 76.0%，第三期 67.5%，第四期 56.3%
+    asOf: '2022'
+    src: seer-dlbcl
+    basis: official
+    note: 美國 SEER 資料，2016–2022 年
+  - label: 南台灣單一醫院 5 年整體存活率
+    value: 52.7%
+    asOf: '2017'
+    src: tw-ks
+    basis: study
+    note: 高雄長庚醫院 2008–2013 年診斷的 241 人，所有期別。CAR-T 和雙特異性抗體上市前的資料
+care:
+  - when: 第一、二期
+    text: 常用 R-CHOP：抗體 rituximab、三種化療藥加類固醇。腫塊不大、風險低的人可以減少化療次數。一項 334 人的隨機試驗，追蹤中位數 64 個月，化療後加做放射治療的人和沒做的人，5 年存活率沒有差別（92% 至 96%）。腫塊大的人，通常會再加放射治療。
+    src:
+      - pdq-aggr
+  - when: 第三、四期
+    text: R-CHOP 用了二十多年。風險中等以上的人也可以用 Pola-R-CHP，把其中的 vincristine 換成 polatuzumab vedotin。POLARIX 試驗比較 879 人，追蹤中位數 64.1 個月，5 年內沒有惡化的比例是 64.9% 對 59.1%，整體存活沒有顯著差別。新組合較容易出現白血球低下合併發燒，也比較貴。
+    src:
+      - polarix5
+      - pdq-aggr
+  - when: 第一線無效，或 12 個月內復發
+    text: 體力許可的人優先考慮 CAR-T。ZUMA-7 試驗收 359 人，追蹤中位數 47.2 個月，用 axicabtagene ciloleucel 的人 4 年存活率 54.6%，先化療再做自體移植的人 46.0%。CAR-T 組有 6% 出現嚴重的細胞激素釋放症候群，21% 出現嚴重的神經毒性。
+    src:
+      - pdq-aggr
+  - when: 12 個月以後才復發
+    text: CAR-T 沒有證明比較好，標準做法仍是先用化療加抗體，有效的人再做自體造血幹細胞移植。不適合移植的人，可以用 tafasitamab 加 lenalidomide，或 glofitamab 加兩種化療藥（gemcitabine 和 oxaliplatin）等組合。
+    src:
+      - pdq-aggr
+      - starglo
+      - tfda
+  - when: 兩線以上治療後又惡化
+    text: 還沒用過 CAR-T 的人可以評估。其他選擇有雙特異性抗體 glofitamab 和 epcoritamab、抗體藥物複合體 loncastuximab tesirine，以及口服藥 selinexor，台灣都已核准。前三種在美國仍是加速核准，要等後續試驗確認好處。放射治療可以緩解局部症狀。
+    src:
+      - pdq-aggr
+      - tfda
+      - fda-aa
+treatments:
+  - kind: chemo
+    title: R-CHOP
+    text: Rituximab 會黏上 B 細胞表面的 CD20，引來免疫系統攻擊，再加上 cyclophosphamide、doxorubicin、vincristine 三種化療藥和類固醇。一項試驗收 399 名 60 歲以上的病人，加上 rituximab 的 10 年存活率是 44%，只用化療是 28%。doxorubicin 累積量高時可能傷到心臟。
+    drugs:
+      - rituximab
+    src:
+      - pdq-aggr
+  - kind: adc
+    title: 抗體藥物複合體
+    text: 把化療毒素接在抗體上，帶進癌細胞。Polatuzumab vedotin 認 CD79b，用在第一線和復發後；loncastuximab tesirine 認 CD19，用在兩線以上治療後。Brentuximab vedotin 認 CD30，美國 2025 年核准它和 lenalidomide、rituximab 併用，對象是兩線以上治療後、不能做自體移植或 CAR-T 的人；台灣沒有這項用途。
+    src:
+      - pdq-aggr
+      - fda-bv
+      - tfda
+  - kind: cell
+    title: CAR-T 細胞治療
+    text: 取出病人自己的 T 細胞，裝上能辨認 CD19 的受體，再輸回體內。台灣核准 axicabtagene ciloleucel 和 tisagenlecleucel。第三種 lisocabtagene maraleucel 在美國使用，台灣沒有許可證。主要風險是細胞激素釋放症候群（發燒、血壓下降）和神經毒性，要在有經驗的醫院施打。
+    drugs:
+      - axicabtagene-ciloleucel
+      - tisagenlecleucel
+    src:
+      - pdq-aggr
+      - tfda
+      - nhi-9-140
+  - kind: immuno
+    title: 雙特異性抗體
+    text: 一端抓住癌細胞的 CD20，另一端抓住 T 細胞的 CD3，把 T 細胞拉過去殺癌細胞。它是現成的藥，不必像 CAR-T 那樣替每個人製造。STARGLO 試驗收 274 名不適合移植的復發病人，追蹤中位數 47.4 個月，glofitamab 加化療的存活時間中位數 25.0 個月，rituximab 加同樣化療是 12.5 個月。用 glofitamab 的人，嚴重不良事件較多（55% 對 17%）；44% 有細胞激素釋放症候群，多半輕微。
+    src:
+      - pdq-aggr
+      - starglo
+      - starglo-4y
+      - celestimo
+  - kind: immuno
+    title: Tafasitamab 加 lenalidomide
+    text: Tafasitamab 是認 CD19 的抗體，lenalidomide 是調節免疫的口服藥。用在復發或難治、不適合自體移植的病人。依據的二期試驗有 80 人，沒有對照組，所以不能直接說它比其他療法好。台灣已核准，美國仍是加速核准。
+    drugs:
+      - lenalidomide
+    src:
+      - pdq-aggr
+      - tfda
+      - fda-aa
+  - kind: transplant
+    title: 自體造血幹細胞移植
+    text: 先收集病人自己的造血幹細胞，用高劑量化療殺掉殘存癌細胞，再把幹細胞輸回去重建造血。只用在復發後化療仍然有效的人；第一次緩解時就做移植，試驗沒有證明能活得更久。
+    src:
+      - pdq-aggr
+  - kind: radiation
+    title: 放射治療
+    text: 早期病人不能做完整化療時，可以用較少的化療加放射治療。化療後對原本腫塊大的部位加做照射，好處還有爭議。復發後，低劑量照射可以緩解症狀。要考慮長期風險，例如多年後出現第二種癌症。
+    src:
+      - pdq-aggr
+taiwan:
+  - text: CAR-T 有條件給付，要通過專案審查，終身一次。Axicabtagene ciloleucel 自 2026 年 10 月起，用於第一線無效或 12 個月內復發、可以接受自體移植的人。tisagenlecleucel 用於兩線以上治療後，而且移植後復發或無法移植的人。
+    src:
+      - nhi-9-140
+      - nhi-9-103
+  - text: 兩線以上治療失敗後，健保給付 glofitamab、epcoritamab，或 polatuzumab vedotin 加兩種藥（限不適合移植的人），三者只能選一種。第一線治療後 12 個月內復發又不適合移植的人，可以申請 tafasitamab 加 lenalidomide。這些都要事前審查。
+    src:
+      - nhi-9-120
+      - nhi-9-121
+      - nhi-9-105
+      - nhi-9-124
+  - text: Pola-R-CHP 在台灣已核准用於第一線。健保署 2026 年 12 月 15 日公告，預計 2027 年 1 月 1 日起給付，限國際預後指標（IPI）3 到 5 分，或雙重、三重打擊型的病人。glofitamab 加化療在台灣也已核准，但健保只列兩線以上治療後的用途。美國 FDA 2025 年認為試驗資料不足以支持美國病人使用，沒有核准這個組合。
+    src:
+      - tfda
+      - nhi-9-105
+      - nhi-9-120
+      - glofit-crl
+research:
+  - title: 第一線加上雙特異性抗體 epcoritamab
+    stage: phase3
+    text: EPCORE DLBCL-2 試驗比較 R-CHOP 加 epcoritamab 和單用 R-CHOP，對象是新診斷、風險中高的病人。2026 年 10 月公布初步結果：惡化或死亡的風險降低 51%。公司沒有公布整體存活和詳細副作用，完整資料要等醫學會議發表。這個組合還在試驗階段，台灣未核准。
+    src:
+      - epcore2
+      - tfda
+  - title: 第一線加上 tafasitamab 和 lenalidomide
+    stage: phase3
+    text: frontMIND 試驗收 899 名風險中高的新病人，追蹤中位數 35.2 個月。在 R-CHOP 外加上兩種藥，3 年內沒有惡化的比例是 67.3%，對照組 60.7%。整體存活沒有顯著差別（81.7% 對 78.9%）。嚴重副作用較多（86.7% 對 76.1%），主要是血球低下和感染。藥廠準備申請核准，這個用途台灣未核准。
+    src:
+      - frontmind
+      - tfda
+  - title: 復發後的新組合：mosunetuzumab 加 polatuzumab
+    stage: review
+    text: SUNMO 試驗把 208 名不適合移植的復發病人分成兩組，一組用雙特異性抗體 mosunetuzumab 加 polatuzumab vedotin，一組用 rituximab 加化療。追蹤中位數 23.2 個月，沒有惡化的時間中位數是 11.5 對 3.8 個月；整體存活在期中分析還沒有顯著差別（18.7 對 13.6 個月）。用 mosunetuzumab 的人約四分之一有細胞激素釋放症候群。美國 FDA 預計 2027 年 2 月 9 日前決定，台灣未核准這個用途。
+    src:
+      - sunmo
+      - sunmo-jco
+      - tfda
+  - title: 復發後的三種新藥：惡化變慢，存活沒有差別
+    stage: phase3
+    text: 2026 年有三項三期試驗，都拿新藥和化療加 rituximab 比，對象是復發病人。單用 epcoritamab（483 人），沒有惡化的時間中位數是 3.5 對 3.0 個月；loncastuximab tesirine 加 rituximab（420 人）是 6.1 對 4.7 個月；epcoritamab 加 lenalidomide（339 人），8 個月時沒有惡化的比例是 54.8% 對 27.8%。三項的整體存活到目前都沒有差別，新藥組因不良事件死亡的比例都較高。化療組後來較多人改用其他新藥，可能拉近了差距。
+    src:
+      - epcore1
+      - epcore1-eha
+      - lotis5
+      - epcore4
+  - title: 直接在體內做出 CAR-T
+    stage: phase1
+    text: 現在的 CAR-T 要把每個人的細胞送到工廠分別改造。新方法是打一針載體，讓 T 細胞在體內裝上受體，不必先做化療。LB2501 的一期試驗在 2026 年底報告 23 名復發的 B 細胞淋巴瘤病人，追蹤中位數 5.7 個月，65.2% 腫瘤縮小。78.3% 有細胞激素釋放症候群，其中 1 人達到很嚴重的第四級。人數少、沒有對照組，還不能判斷效果能維持多久。
+    src:
+      - lb2501
+  - title: 把 CAR-T 提前到第一線
+    stage: phase3
+    text: ZUMA-23 試驗讓高風險的新病人在第一線就用 axicabtagene ciloleucel，和標準化療加抗體比較，預計 300 人。收案已經結束，主要結果預計 2031 年才有。
+    src:
+      - ct-zuma23
+genes:
+  - symbol: BCL6
+    text: 讓生發中心的 B 細胞保持快速分裂、暫時不檢查基因損傷。移位後關不掉，細胞就停在這個階段一直增加。
+    src:
+      - molecular
+  - symbol: MYC
+    text: 推動細胞分裂的總開關之一。重組後過度活躍，和 BCL2 一起出錯時病情特別凶險。
+    src:
+      - molecular
+      - pdq-aggr
+  - symbol: BCL2
+    text: 阻止細胞死亡的蛋白質。過量時，癌細胞比較不怕化療。
+    src:
+      - molecular
+  - symbol: MYD88
+    text: L265P 這個變化約見於四成的活化 B 細胞型，讓 NF-κB 訊號一直開著。
+    src:
+      - molecular
+  - symbol: CD79B
+    text: B 細胞受體的一部分，突變後不斷送出生長訊號。它做出的蛋白質也是 polatuzumab vedotin 辨認的目標。
+    src:
+      - molecular
+      - pdq-aggr
+  - symbol: EZH2
+    text: 調節基因開關的酵素。突變多見於生發中心型，會不當關掉抑癌基因。
+    src:
+      - molecular
+  - symbol: CREBBP
+    text: 失去功能後，癌細胞比較不容易被免疫系統看見。
+    src:
+      - molecular
+  - symbol: TP53
+    text: 重要的抑癌基因。壞掉的人對化療反應較差，存活也較短。
+    src:
+      - molecular
+registry: 非何杰金氏淋巴瘤
+trials:
+  cond: '"Diffuse Large B-Cell Lymphoma"'
+companies:
+  - roche
+  - genmab
+  - abbvie
+  - gilead
+  - novartis
+  - bristol-myers-squibb
+related:
+  - follicular-lymphoma
+  - burkitt-lymphoma
+  - cns-lymphoma
+  - mantle-cell-lymphoma
+  - hodgkin-lymphoma
+glossary:
+  - monoclonal-antibody
+  - chemotherapy
+  - adc
+  - car-t
+  - bispecific-antibody
+  - progression-free-survival
+  - overall-survival
+  - nhi-taiwan
+sources:
+  - key: molecular
+    title: Molecular Mechanisms of Diffuse Large B-Cell Lymphoma and the Complexities of Tumor Development
+    publisher: Saudi Medical Journal
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13264149/
+    type: paper
+    lang: en
+    published: '2026-06-08'
+    accessed: '2026-12-25'
+  - key: pdq-patient
+    title: Non-Hodgkin Lymphoma Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/lymphoma/patient/adult-nhl-treatment-pdq
+    type: government
+    lang: en
+    published: '2026-10-15'
+    accessed: '2026-12-25'
+  - key: pdq-aggr
+    title: Aggressive B-Cell Non-Hodgkin Lymphoma Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/lymphoma/hp/aggressive-b-cell-lymphoma-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-05-12'
+    accessed: '2026-12-25'
+  - key: pdq-indol
+    title: Indolent B-Cell Non-Hodgkin Lymphoma Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/lymphoma/hp/indolent-b-cell-lymphoma-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-05-14'
+    accessed: '2026-12-25'
+  - key: il-dlbcl
+    title: 'Medical history, lifestyle, family history, and occupational risk factors for diffuse large B-cell lymphoma: the InterLymph Non-Hodgkin Lymphoma Subtypes Project'
+    publisher: Journal of the National Cancer Institute Monographs
+    url: https://pubmed.ncbi.nlm.nih.gov/25174023/
+    type: paper
+    lang: en
+    published: 2014-08
+    accessed: '2026-12-25'
+    note: 讀的是論文摘要，經 Europe PMC 官方 API 取得
+  - key: hbv
+    title: 'Hepatitis B Virus and B-cell lymphoma: evidence, unmet need, clinical impact, and opportunities'
+    publisher: Frontiers in Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/37927464/
+    type: paper
+    lang: en
+    published: '2023-10-20'
+    accessed: '2026-12-25'
+    note: 讀的是論文摘要，經 Europe PMC 官方 API 取得
+  - key: hpa-screen
+    title: 癌症篩檢介紹（乳癌、子宮頸癌、大腸癌、口腔癌、肺癌）
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/List.aspx?nodeid=211
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: tw-subtype
+    title: Subtype-specific epidemiology of lymphoid malignancies in Taiwan compared to Japan and the United States, 2002-2012
+    publisher: Cancer Medicine
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6246924/
+    type: paper
+    lang: en
+    published: '2018-10-09'
+    accessed: '2026-12-25'
+    note: 台灣癌症登記資料庫 2002–2012 年，21,929 名 20 歲以上的淋巴瘤病人。研究沒有納入未滿 20 歲和沒有病理確診的人
+  - key: seer-dlbcl
+    title: 'Cancer Stat Facts: NHL — Diffuse Large B-Cell Lymphoma (DLBCL)'
+    publisher: 美國國家癌症研究所 SEER 計畫
+    url: https://seer.cancer.gov/statfacts/html/dlbcl.html
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw-ks
+    title: A comprehensive retrospective cohort study of the journey of B-cell lymphoma in Taiwan
+    publisher: Scientific Reports
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8115261/
+    type: paper
+    lang: en
+    published: 2021-05
+    accessed: '2026-12-25'
+    note: 高雄長庚紀念醫院 2008–2013 年診斷的 441 名病人；研究有藥廠研究人員參與
+  - key: polarix5
+    title: Five-Year Outcomes of the POLARIX Study Comparing Pola-R-CHP and R-CHOP in Patients With Diffuse Large B-Cell Lymphoma
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/40991874/
+    type: paper
+    lang: en
+    published: '2025-09-24'
+    accessed: '2026-12-25'
+    note: 讀的是論文摘要，經 Europe PMC 官方 API 取得
+  - key: starglo
+    title: Glofitamab plus gemcitabine and oxaliplatin (GemOx) versus rituximab-GemOx for relapsed or refractory diffuse large B-cell lymphoma (STARGLO)
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/39550172/
+    type: paper
+    lang: en
+    published: 2024-11
+    accessed: '2026-12-25'
+    note: 讀的是論文摘要，經 Europe PMC 官方 API 取得
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: fda-bv
+    title: FDA approves brentuximab vedotin with lenalidomide and rituximab for relapsed or refractory large B-cell lymphoma
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-brentuximab-vedotin-lenalidomide-and-rituximab-relapsed-or-refractory-large-b-cell
+    type: regulator
+    lang: en
+    published: '2025-02-11'
+    accessed: '2026-12-25'
+  - key: nhi-9-140
+    title: 藥品給付規定 9.140 Axicabtagene ciloleucel（健保署 2026-11-23 版）
+    publisher: 成大醫院血液科網站（逐字轉載健保署條文）
+    url: https://nhi.hematology.tw/d/9.140
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明
+  - key: celestimo
+    title: Mosunetuzumab-lenalidomide regimen cuts progression or death risk by 30% in R/R follicular lymphoma
+    publisher: News-Medical（轉載美國血液學會新聞稿）
+    url: https://www.news-medical.net/news/20261215/Mosunetuzumab-lenalidomide-regimen-cuts-progression-or-death-risk-by-3025-in-RR-follicular-lymphoma.aspx
+    type: news
+    lang: en
+    published: '2026-12-15'
+    accessed: '2026-12-25'
+  - key: nhi-9-103
+    title: 藥品給付規定 9.103 Tisagenlecleucel（健保署 2026-11-23 版）
+    publisher: 成大醫院血液科網站（逐字轉載健保署條文）
+    url: https://nhi.hematology.tw/d/9.103
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明
+  - key: nhi-9-120
+    title: 藥品給付規定 9.120 Glofitamab（健保署 2026-11-23 版）
+    publisher: 成大醫院血液科網站（逐字轉載健保署條文）
+    url: https://nhi.hematology.tw/d/9.120
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明
+  - key: nhi-9-121
+    title: 藥品給付規定 9.121 Epcoritamab（健保署 2026-11-23 版）
+    publisher: 成大醫院血液科網站（逐字轉載健保署條文）
+    url: https://nhi.hematology.tw/d/9.121
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明
+  - key: nhi-9-105
+    title: 藥品給付規定 9.105 Polatuzumab vedotin（健保署 2026-11-23 版）
+    publisher: 成大醫院血液科網站（逐字轉載健保署條文）
+    url: https://nhi.hematology.tw/d/9.105
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。2027 年起的新條文，是該站從健保署 2026-12-15 公告（健保審字第1150059482號）的修訂對照表擷取；健保署原頁拒絕自動讀取
+  - key: nhi-9-124
+    title: 藥品給付規定 9.124 Tafasitamab（健保署 2026-11-23 版）
+    publisher: 成大醫院血液科網站（逐字轉載健保署條文）
+    url: https://nhi.hematology.tw/d/9.124
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明
+  - key: glofit-crl
+    title: Genentech Provides Update on Supplemental Biologics License Application for Columvi Combination
+    publisher: Genentech
+    url: https://www.gene.com/media/press-releases/15070/2025-07-18/genentech-provides-update-on-supplementa
+    type: press-release
+    lang: en
+    published: '2025-07-18'
+    accessed: '2026-12-25'
+  - key: epcore2
+    title: Epcoritamab Plus R-CHOP Meets PFS End Point in Newly Diagnosed DLBCL
+    publisher: OncLive
+    url: https://www.onclive.com/view/epcoritamab-plus-r-chop-meets-pfs-end-point-in-newly-diagnosed-dlbcl
+    type: news
+    lang: en
+    published: '2026-10-05'
+    accessed: '2026-12-25'
+    note: 轉述 Genmab 與 AbbVie 公布的初步結果
+  - key: frontmind
+    title: Combining Targeted Immunotherapies With Standard R-CHOP Delays Progression of Aggressive B-Cell Lymphomas
+    publisher: The ASCO Post
+    url: https://ascopost.com/news/june-2026/combining-targeted-immunotherapies-with-standard-r-chop-delays-progression-of-aggressive-b-cell-lymphomas/
+    type: news
+    lang: en
+    published: '2026-06-02'
+    accessed: '2026-12-25'
+  - key: sunmo
+    title: FDA accepts supplemental Biologics License Application for Roche’s Lunsumio and Polivy combination for people with relapsed or refractory large B-cell lymphoma
+    publisher: 羅氏（Roche）
+    url: https://www.roche.com/media/releases/med-cor-2026-06-18
+    type: press-release
+    lang: en
+    published: '2026-06-18'
+    accessed: '2026-12-25'
+  - key: epcore1
+    title: Epcoritamab Misses Sole US Primary End Point of Overall Survival in R/R DLBCL
+    publisher: OncLive
+    url: https://www.onclive.com/view/epcoritamab-misses-sole-us-primary-end-point-of-overall-survival-in-r-r-dlbcl
+    type: news
+    lang: en
+    published: '2026-07-24'
+    accessed: '2026-12-25'
+  - key: epcore1-eha
+    title: Epcoritamab Significantly Improves PFS vs Chemoimmunotherapy in R/R Large B-Cell Lymphoma
+    publisher: OncLive
+    url: https://www.onclive.com/view/epcoritamab-significantly-improves-pfs-vs-chemoimmunotherapy-in-r-r-large-b-cell-lymphoma
+    type: news
+    lang: en
+    published: '2026-06-13'
+    accessed: '2026-12-25'
+  - key: lb2501
+    title: Legend’s In Vivo CAR T LB2501 Achieves 100% CR in B-Cell NHL
+    publisher: The American Journal of Managed Care
+    url: https://www.ajmc.com/view/legend-s-in-vivo-car-t-lb2501-achieves-100-cr-in-b-cell-nhl
+    type: news
+    lang: en
+    published: '2026-12-19'
+    accessed: '2026-12-25'
+  - key: ct-zuma23
+    title: ZUMA-23（NCT05605899）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05605899
+    type: registry
+    lang: en
+    published: '2026-04-15'
+    accessed: '2026-12-25'
+  - key: fda-aa
+    title: Ongoing Cancer Accelerated Approvals
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/resources-information-approved-drugs/ongoing-cancer-accelerated-approvals
+    type: regulator
+    lang: en
+    published: '2026-12-22'
+    accessed: '2026-12-25'
+    note: 目前仍屬加速核准、還沒有轉為正式核准的癌症用途清單
+  - key: starglo-4y
+    title: Glofitamab Combo Yields Sustained Survival in Relapsed/Refractory DLBCL
+    publisher: OncLive
+    url: https://www.onclive.com/view/longer-starglo-follow-up-confirms-sustained-survival-benefit-with-glofitamab-plus-gemox-in-r-r-dlbcl
+    type: news
+    lang: en
+    published: '2026-12-15'
+    accessed: '2026-12-25'
+    note: 2026 年美國血液學會年會發表的四年追蹤結果
+  - key: sunmo-jco
+    title: 'Mosunetuzumab Plus Polatuzumab Vedotin in Transplant-Ineligible Refractory/Relapsed Large B-Cell Lymphoma: Primary Results of the Phase III SUNMO Trial'
+    publisher: Journal of Clinical Oncology
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12711268/
+    type: paper
+    lang: en
+    published: '2025-10-02'
+    accessed: '2026-12-25'
+  - key: lotis5
+    title: 'LOTIS-5: Loncastuximab Tesirine Plus Rituximab Improves PFS vs R-GemOx in R/R DLBCL'
+    publisher: OncLive
+    url: https://www.onclive.com/view/lotis-5-loncastuximab-tesirine-plus-rituximab-improves-pfs-vs-r-gemox-in-r-r-dlbcl
+    type: news
+    lang: en
+    published: '2026-12-15'
+    accessed: '2026-12-25'
+  - key: epcore4
+    title: 'EPCORE DLBCL-4: Epcoritamab Plus Lenalidomide Improves PFS and CRs in R/R DLBCL'
+    publisher: OncLive
+    url: https://www.onclive.com/view/epcore-dlbcl-4-epcoritamab-plus-lenalidomide-improves-pfs-and-crs-in-r-r-dlbcl
+    type: news
+    lang: en
+    published: '2026-12-14'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-8
+  checkedBy: cancer-checker-8
+  checkedOn: '2026-12-25'
+  notes: 補上台灣亞型資料只算 20 歲以上；STARGLO 換成四年追蹤數字；補 SUNMO 存活結果、LOTIS-5 與 EPCORE DLBCL-4；標明哪些藥在美國仍是加速核准；補齊 brentuximab 與 polatuzumab 的病人條件

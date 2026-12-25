@@ -26,7 +26,13 @@ export default defineConfig({
       },
     },
     mdx({ optimize: true }),
-    sitemap({ filter: (u) => !u.includes('/dev/') }),
+    sitemap({ filter: (u) => !u.includes('/lab/') }),
   ],
   devToolbar: { enabled: false },
+  vite: {
+    // Dev only: scenes load through import(), so Vite's scan misses three; pre-bundle it at startup.
+    optimizeDeps: {
+      include: ['three', 'three/addons/controls/OrbitControls.js', 'three/addons/geometries/RoundedBoxGeometry.js', 'three/addons/utils/BufferGeometryUtils.js'],
+    },
+  },
 });

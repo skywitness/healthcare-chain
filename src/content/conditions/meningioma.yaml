@@ -1,0 +1,528 @@
+kind: cancer
+nameZh: 腦膜瘤
+nameEn: Meningioma
+aliases:
+  - 腦脊髓膜瘤
+group: brain-eye
+depth: full
+codes:
+  icd10:
+    - D32
+    - D42
+    - C70
+  orpha:
+    - 2495
+spot: m-head-brain
+picture: brain
+oneLiner: 長在包住腦的薄膜上，多數是良性、長得慢，不一定要馬上治療
+summary: 腦膜瘤是最常見的原發性腦瘤，從包住腦和脊髓的薄膜長出來。多數是第 1 級，長得慢，女性較常見。很多人是做檢查時意外發現，沒有症狀，定期追蹤就可以。有症狀或持續變大時，手術是主要治療，常能治好；第 2、3 級較容易復發，手術後常要加放射治療。目前沒有標準的藥物治療。2026 年公布的三期試驗顯示，第 2 級腫瘤完全切除後再做放射治療，復發會減少。
+mechanism:
+  text: 腦膜瘤從腦膜細胞長出，通常貼著腦的表面往內壓，而不是從腦組織裡長出來。許多腫瘤的第一步是少掉一段第 22 號染色體，讓 NF2 這個煞車基因失去作用。另一群沒有 NF2 異常，而是 TRAF7、AKT1、KLF4 或 SMO 突變，通常長得比較慢。累積的染色體異常愈多，愈容易復發。
+  src:
+    - nci-men
+    - review2026
+types:
+  - name: 第 1 級
+    nameEn: CNS WHO grade 1
+    text: 最常見，長得慢，女性較多。連同附著的硬腦膜完全切除後，常能治好。
+    src:
+      - nci-men
+      - eano-men
+  - name: 第 2 級（非典型）
+    nameEn: Atypical meningioma
+    text: 細胞分裂較快，或已經侵入腦組織，切除後較容易復發。2025 年的專家建議，外觀像第 1 級、但少了第 1 號染色體短臂，又合併第 22 號染色體缺失或 NF2 突變的，也算第 2 級。
+    src:
+      - nci-men
+      - review2026
+      - cimpact8
+  - name: 第 3 級（退行性）
+    nameEn: Anaplastic meningioma
+    text: 惡性、長得快，會侵犯腦組織，也可能轉移。只要有 TERT 啟動子突變，或兩份 CDKN2A/B 都不見，不管外觀如何都算第 3 級。
+    src:
+      - nci-men
+      - review2026
+causes:
+  - text: 多數人找不到原因。年紀愈大愈常見，第 1 級以女性為多。
+    src:
+      - nci-men
+      - cbtrus
+  - text: 放射線。小時候頭部接受過放射線的人，日後得腦膜瘤的風險較高。
+    src:
+      - nci-men
+      - cbtrus
+  - text: NF2 相關神經鞘瘤病（舊稱第二型神經纖維瘤病）。天生 NF2 基因有變異，可能長出多顆腦膜瘤和聽神經瘤。
+    src:
+      - nci-men
+      - brigatinib
+  - text: 部分合成黃體素。2026 年整理 14 項研究，用 cyproterone 的人風險約是沒用的 12.4 倍，注射型 medroxyprogesterone（一種避孕針）約 2.7 倍。美國的研究裡，避孕針的風險只見於用了超過 4 年，或 31 歲以後才開始用的人；約 1,152 名女性使用，才多出 1 例。美國 2025 年底在它的仿單加上腦膜瘤警語。
+    src:
+      - progestogen
+      - dmpa-us
+      - depo-label
+  - text: 一般避孕藥和子宮內避孕器的證據還不一致。上述 2026 年的整理沒有看到 levonorgestrel 的風險；同年丹麥的研究則發現數種口服藥和高劑量避孕器略有增加，約 1.4 到 1.7 倍。手機沒有增加風險的證據。
+    src:
+      - progestogen
+      - danish
+      - rf-review
+signs:
+  - text: 很多人沒有症狀，是因為別的原因做腦部影像時意外發現。
+    src:
+      - pdq-hp
+      - impact
+  - text: 症狀看長在哪裡，可能有視力變化、聽力或嗅覺變差、意識混亂、癲癇發作，以及早上比較嚴重的頭痛。這些症狀也常有別的原因。
+    src:
+      - nci-men
+detection:
+  - text: 主要靠磁振造影（MRI）。影像常常就能初步判斷，但要確定級別，還是得手術取出組織化驗。
+    src:
+      - eano-men
+  - text: 腦膜瘤表面有很多體抑素受體。用會黏上這種受體的藥做正子掃描，可以看清楚顱底、骨頭或手術後殘留的腫瘤。
+    src:
+      - review2026
+  - text: 意外發現的腦膜瘤，可以用 IMPACT 這個工具估計風險。它看影像特徵和身體狀況，在 15 國、1,248 名病人身上驗證過：低風險的只有 3.9% 惡化，高風險的有 51.6%。
+    src:
+      - impact
+numbers:
+  - label: 占美國原發性腦瘤的比例
+    value: 42.6%
+    asOf: '2022'
+    src: cbtrus
+    note: 2018–2022 年診斷，包含惡性與非惡性，也包含脊髓等中樞神經腫瘤。
+    basis: official
+  - label: 美國年齡標準化發生率
+    value: 每 10 萬人 10.66 人
+    asOf: '2022'
+    src: cbtrus
+    note: 2018–2022 年平均。台灣的癌症登記只收惡性，沒有良性腦膜瘤的對應數字。
+    basis: official
+  - label: 台灣一年新診斷，第 3 級（退行性）
+    value: 38 人
+    asOf: '2023'
+    src: hpa-report
+    note: 男性 18 人、女性 20 人，登記在「腦膜、脊髓及神經系統」類別。
+    basis: official
+  - label: 美國五年相對存活率
+    value: 非惡性 88.5%，惡性 62.4%
+    asOf: '2021'
+    src: cbtrus
+    note: 2004–2021 年診斷，所有年齡。非惡性包含第 1、2 級。
+    basis: official
+care:
+  - when: 意外發現、沒有症狀
+    text: 多數可以先不治療，定期做 MRI。15 個國家的研究裡，945 名先追蹤的病人，十年沒有惡化的比例是 85.7%，13.3% 的人後來接受治療。
+    src:
+      - impact
+      - eano-men
+  - when: 有症狀，或腫瘤持續變大
+    text: 先考慮手術，目標是連同附著的硬腦膜完全切除。位置危險、不能開刀或小型腫瘤，可以做立體定位放射手術或分次放射治療。第 1 級完全或部分切除後，通常觀察就好；一項試驗追蹤 60 名這類病人，十年沒有惡化的比例是 85.2%，十年存活率 94.1%。
+    src:
+      - eano-men
+      - pdq-hp
+      - rtog0539
+  - when: 第 2 級，已完全切除
+    text: 過去要不要加放射治療沒有定論。ROAM 試驗 157 人，2026 年公布：五年後還活著而且沒有復發的比例，加放射治療是 79.9%，只觀察是 64.3%；66 名接受照射的人裡，5 人（8%）發生和放射有關的嚴重不良事件。研究者建議把它列入考慮，和病人討論復發風險與長期後遺症再決定。
+    src:
+      - roam
+  - when: 第 2 級沒切乾淨，或第 3 級
+    text: 手術後做放射治療。RTOG 0539 試驗的 53 名高風險病人，十年沒有惡化的比例是 42.5%，十年存活率 51.1%，15.1% 有嚴重的放射副作用。
+    src:
+      - rtog0539
+      - pdq-hp
+  - when: 手術和放射治療後又復發
+    text: 可能再次手術或再做放射治療。藥物沒有公認的標準，bevacizumab 等抗血管藥的效果有限，專家建議優先考慮臨床試驗。
+    src:
+      - eano-men
+      - review2026
+treatments:
+  - kind: watch
+    title: 觀察追蹤
+    text: 定期做 MRI，看腫瘤有沒有變大。適合意外發現、沒有症狀的人，尤其是年紀大或有其他重病的人，不少人一輩子都不需要處理。
+    src:
+      - eano-men
+      - impact
+  - kind: surgery
+    title: 手術
+    text: 有症狀或變大時的主要治療，也能取得組織確定級別。位置靠近重要構造時，可能只能切除一部分，剩下的再追蹤或照射。
+    src:
+      - eano-men
+  - kind: radiation
+    title: 放射治療
+    text: 小於 3 公分、離重要神經夠遠的腫瘤，可以用立體定位放射手術，把高劑量集中照在腫瘤上。較大或靠近重要構造的，改用分次照射。也用在第 2、3 級手術後，或復發時。
+    src:
+      - pdq-hp
+      - pdq-pt
+      - eano-men
+  - kind: targeted
+    title: 抗血管藥物
+    text: 用在手術和放射治療都無效時。bevacizumab 和同類的口服藥，在現有研究裡結果相對好，但效果不大，還不是標準治療。台灣的許可證和健保條文都沒有列出腦膜瘤。
+    drugs:
+      - bevacizumab
+    src:
+      - eano-men
+      - tfda
+      - nhi-bev
+  - kind: radioligand
+    title: 放射性標靶藥（試驗中）
+    text: 腦膜瘤表面的體抑素受體很多，可以用 lutetium-177 標記的藥，把放射線帶到腫瘤。歐洲指引把它列為試驗中的做法，隨機試驗還在進行。這種藥在台灣只核准用於胃腸胰神經內分泌腫瘤。
+    drugs:
+      - lutetium-dotatate
+    src:
+      - eano-men
+      - lumen
+      - tfda
+taiwan:
+  - text: 台灣癌症登記 2007 到 2018 年有 204 名惡性腦膜瘤病人，存活中位數 2.4 年。手術後有沒有做放射治療，調整其他因素後看不出存活差別。這是回顧資料，作者認為需要隨機試驗。
+    src:
+      - tw-malig
+  - text: 食藥署 2022 年要求含 cyproterone 的藥改仿單：腦膜瘤病人或得過腦膜瘤的人不能使用，並加註風險會隨累積劑量增加。
+    src:
+      - mohw-cpa
+research:
+  - title: 用基因分級，決定誰需要放射治療
+    stage: phase3
+    text: 顯微鏡分級不夠準。1,964 名病人的研究發現，第 1 級腫瘤如果少掉第 1 號染色體短臂，病情沒有惡化的時間中位數只有 5.8 年，沒有缺失的是 34.5 年，表現接近第 2 級。美國的三期試驗預計 2027 年 1 月開始，用 34 個基因的檢測挑出外觀低風險、基因高風險的人，隨機分成手術後放射治療或觀察，預計收 464 人。
+    src:
+      - chr1p
+      - bn2501
+      - review2026
+  - title: 放射性標靶藥 177Lu-DOTATATE
+    stage: phase2
+    text: 幾項沒有對照組的小型研究看到初步效果。兩項隨機試驗正在收案：歐洲的 LUMEN-1（136 人）和美國的 MOMENTUM-1（約 130 人），對象是手術和放射治療後又惡化的人，和醫師選擇的現有治療比較。
+    src:
+      - lumen
+      - momentum
+      - review2026
+  - title: 依 NF2 等基因選藥
+    stage: phase2
+    text: Alliance A071401 試驗依基因配藥。CDK4/6 抑制劑 abemaciclib 用在 NF2 或 CDK 路徑異常的第 2、3 級病人，24 人裡有 58% 六個月沒有惡化，達到試驗目標，但沒有人的腫瘤明顯縮小，也沒有對照組；用藥的 36 人裡，11 人有第 3 級以上、可能和藥物有關的副作用。NF2 相關神經鞘瘤病的病人，另一項試驗用 brigatinib，40 人的主要目標腫瘤有 10% 縮小。
+    src:
+      - abema
+      - brigatinib
+  - title: 硼中子捕獲治療（BNCT）
+    stage: phase2
+    text: 先注射含硼藥物，再用中子照射。日本的隨機試驗只有 18 名放射治療後復發的第 2、3 級病人，病情沒有惡化的時間中位數，BNCT 組 14.4 個月，對照組 1.4 個月。台灣用清華大學反應器治療過 13 名復發病人，5 人腫瘤縮小，沒有嚴重副作用；禾榮科的 10 人試驗已完成，還沒有公布結果。台灣未核准搭配的含硼藥物。
+    src:
+      - bnct-rct
+      - bnct-thor
+      - bnct-hn
+      - tfda
+  - title: 免疫檢查點抑制劑：目前沒有明顯效果
+    stage: phase2
+    text: PD-1 抗體 sintilimab 的試驗有 40 名復發病人，第 2、3 級的人六個月沒有惡化的比例是 42%，沒有達到目標，也沒有人的腫瘤縮小。這是單一醫院、沒有對照組的小型試驗。
+    src:
+      - sinti
+genes:
+  - symbol: NF2
+    text: 細胞生長的煞車，失去作用常是腫瘤的第一步。天生有變異的人容易長多顆腫瘤。
+    src:
+      - review2026
+      - nci-men
+  - symbol: TRAF7
+    text: 常見於沒有 NF2 異常的腦膜瘤，通常長得慢。
+    src:
+      - review2026
+  - symbol: AKT1
+    text: 突變會打開生長訊號，已有試驗測試 AKT 抑制劑。
+    src:
+      - review2026
+  - symbol: SMO
+    text: 另一群沒有 NF2 異常的腫瘤，試驗中使用 SMO 抑制劑。
+    src:
+      - review2026
+  - symbol: KLF4
+    text: 常見於沒有 NF2 異常的腦膜瘤，通常長得慢。
+    src:
+      - review2026
+  - symbol: TERT
+    text: 啟動子有突變，不管外觀如何都算第 3 級。
+    src:
+      - review2026
+  - symbol: CDKN2A
+    text: 兩份都不見時，直接歸為第 3 級。
+    src:
+      - review2026
+trials:
+  cond: Meningioma
+companies:
+  - heron-neutron
+  - novartis
+  - eli-lilly
+related:
+  - glioblastoma
+  - low-grade-glioma
+  - pituitary-tumor
+glossary:
+  - radiopharmaceutical
+  - hormone
+  - mutation
+  - biomarker
+  - clinical-trial
+  - randomization
+  - control-group
+  - progression-free-survival
+sources:
+  - key: nci-men
+    title: 'Meningioma: Diagnosis and Treatment'
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/rare-brain-spine-tumor/tumors/meningioma
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: review2026
+    title: 'Meningioma in the modern era: Updates in stratification and therapeutic approaches'
+    publisher: Neurotherapeutics
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13679289/
+    type: paper
+    lang: en
+    published: '2026-10-12'
+    accessed: '2026-12-25'
+  - key: eano-men
+    title: EANO guideline on the diagnosis and management of meningiomas
+    publisher: Neuro-Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/34181733/
+    type: paper
+    lang: en
+    published: '2021-11-02'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: cimpact8
+    title: 'cIMPACT-NOW update 8: Clarifications on molecular risk parameters and recommendations for WHO grading of meningiomas'
+    publisher: Neuro-Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/39212325/
+    type: paper
+    lang: en
+    published: '2025-02-10'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: cbtrus
+    title: 'CBTRUS Statistical Report: Primary Brain and Other Central Nervous System Tumors Diagnosed in the United States in 2018-2022'
+    publisher: Neuro-Oncology（美國腦瘤中央登記處 CBTRUS）
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12527013/
+    type: paper
+    lang: en
+    published: '2025-10-14'
+    accessed: '2026-12-25'
+    note: 存活率取自表 13（2004–2021 年診斷，美國 43 個癌症登記處）
+  - key: brigatinib
+    title: Brigatinib in NF2-Related Schwannomatosis with Progressive Tumors
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/38904277/
+    type: paper
+    lang: en
+    published: '2024-06-27'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: progestogen
+    title: 'Progestogen use and the risk of intracranial meningioma: a systematic review and meta-analysis'
+    publisher: eClinicalMedicine
+    url: https://pubmed.ncbi.nlm.nih.gov/41732194/
+    type: paper
+    lang: en
+    published: '2026-02-12'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: dmpa-us
+    title: Depot Medroxyprogesterone Acetate and Risk of Meningioma in the US
+    publisher: JAMA Neurology
+    url: https://pubmed.ncbi.nlm.nih.gov/40892397/
+    type: paper
+    lang: en
+    published: '2025-11-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: depo-label
+    title: Depo-Provera CI（medroxyprogesterone acetate）美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22depo-provera%22+AND+meningioma&limit=1
+    type: regulator
+    lang: en
+    published: 2025-12
+    accessed: '2026-12-25'
+    note: 2025 年 12 月新增「腦膜瘤」警語（5.4）
+  - key: danish
+    title: Contraceptive Progestogens and Incident Meningioma
+    publisher: JAMA Network Open
+    url: https://pubmed.ncbi.nlm.nih.gov/42390859/
+    type: paper
+    lang: en
+    published: '2026-07-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: rf-review
+    title: 'The effect of exposure to radiofrequency fields on cancer risk in the general and working population: A systematic review of human observational studies'
+    publisher: Environment International
+    url: https://pubmed.ncbi.nlm.nih.gov/39241333/
+    type: paper
+    lang: en
+    published: 2024-09
+    accessed: '2026-12-25'
+    note: 世界衛生組織委託的系統性回顧；以 NCBI E-utilities 讀取摘要
+  - key: pdq-hp
+    title: Central Nervous System Tumors Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/brain/hp/adult-brain-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-03-28'
+    accessed: '2026-12-25'
+  - key: impact
+    title: A Clinical Tool to Identify Incidental Meningioma for Early Outpatient Management
+    publisher: JAMA Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/41264316/
+    type: paper
+    lang: en
+    published: '2026-01-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: hpa-report
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+    note: 組織形態人數：腦部見第 97 頁，腦膜、脊髓見第 99 頁，其他內分泌腺見第 103 頁
+  - key: rtog0539
+    title: 'Long-Term Analysis of NRG Oncology RTOG 0539: A Phase II Trial of Observation for Low-Risk Meningioma and Radiotherapy for Intermediate- and High-Risk Meningioma'
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42202246/
+    type: paper
+    lang: en
+    published: '2026-05-27'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: roam
+    title: 'Radiotherapy versus observation following surgical resection of WHO grade 2 atypical meningioma (ROAM/EORTC-1308): an international, multicentre, open-label, phase 3, randomised controlled trial'
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/42790456/
+    type: paper
+    lang: en
+    published: '2026-09-25'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: pdq-pt
+    title: Adult Central Nervous System Tumors Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/brain/patient/adult-brain-treatment-pdq
+    type: government
+    lang: en
+    published: '2026-10-14'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+    note: 查成分英文名，只算沒有註銷的許可證
+  - key: nhi-bev
+    title: 藥品給付規定 9.37 Bevacizumab
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.37
+    type: law
+    lang: zh-TW
+    published: '2025-10-01'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文；膠質母細胞瘤的條文自 2012-05-01 起沒有修訂
+  - key: lumen
+    title: '[177Lu]Lu-DOTATATE for Recurrent Meningioma (LUMEN-1, EORTC-2334-BTG): Study Protocol for a Randomized Phase II Trial'
+    publisher: Journal of Nuclear Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/40774695/
+    type: paper
+    lang: en
+    published: '2026-01-02'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: tw-malig
+    title: 'The role of adjuvant radiotherapy for intracranial malignant meningiomas: analysis of a nationwide database'
+    publisher: Journal of Neuro-Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/38814405/
+    type: paper
+    lang: en
+    published: '2024-05-30'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: mohw-cpa
+    title: 公告含cyproterone成分藥品之臨床效益及風險再評估結果
+    publisher: 衛生福利部
+    url: https://www.mohw.gov.tw/cp-16-71612-1.html
+    type: government
+    lang: zh-TW
+    published: '2022-09-15'
+    accessed: '2026-12-25'
+  - key: chr1p
+    title: Chromosome 1p Loss and 1q Gain for Grading of Meningioma
+    publisher: JAMA Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/40178835/
+    type: paper
+    lang: en
+    published: '2025-06-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: bn2501
+    title: Comparing Radiation After Surgery to Observation After Surgery in Patients With Clinical Low-Risk, Molecular High-Risk Meningioma（NCT07785687）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07785687
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: momentum
+    title: Comparing [177Lu]Lu-DOTATATE to Standard of Care Treatment for Patients With Meningioma That Has Come Back or Grown（NCT06955169）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06955169
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: abema
+    title: 'Abemaciclib in meningiomas with somatic NF2 or CDK pathway alterations: the phase 2 Alliance A071401 trial'
+    publisher: Nature Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/41545592/
+    type: paper
+    lang: en
+    published: '2026-01-16'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: bnct-rct
+    title: 'Investigator-led clinical trial of boron neutron capture therapy system for recurrent high-grade meningiomas after radiation therapy: Randomized phase II study'
+    publisher: Neuro-Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/41560342/
+    type: paper
+    lang: en
+    published: '2026-04-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: bnct-thor
+    title: 'Recurrent meningioma treated with boron neutron capture therapy: a feasibility study with dosimetric and clinical correlates'
+    publisher: Journal of Neuro-Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/40745077/
+    type: paper
+    lang: en
+    published: '2025-07-31'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: bnct-hn
+    title: A Study of the Boron Neutron Capture Therapy (BNCT) Using B10 L-BPA in Recurrent Meningioma（NCT06668987）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06668987
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: sinti
+    title: Phase 2 Trial of PD-1 Inhibitor Sintilimab in Recurrent/Progressive Meningioma
+    publisher: CNS Neuroscience & Therapeutics
+    url: https://pubmed.ncbi.nlm.nih.gov/41358608/
+    type: paper
+    lang: en
+    published: 2025-12
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-12
+  checkedBy: cancer-checker-12
+  checkedOn: '2026-12-25'
+  notes: 改正第 2 級的基因條件、避孕針風險的適用族群、ROAM 的指標定義；補上十年未惡化比例和 abemaciclib、BNCT 的副作用。

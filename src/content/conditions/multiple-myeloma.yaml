@@ -1,0 +1,501 @@
+kind: cancer
+nameZh: 多發性骨髓瘤
+nameEn: Multiple myeloma
+aliases: [MM, 多發性骨髓癌, 漿細胞骨髓瘤]
+group: blood-lymph
+depth: full
+codes:
+  icd10: [C90.0]
+  orpha: [29073]
+spot: m-full-bones
+picture: spine
+oneLiner: 骨髓裡製造抗體的漿細胞癌化，會傷到骨頭、腎臟和造血
+summary: 多發性骨髓瘤是漿細胞的癌症。漿細胞本來負責製造抗體，癌化後在骨髓裡大量增生，做出沒有用的抗體，傷到骨頭和腎臟，也壓縮正常造血。它很難完全治好，但很多人可以控制好幾年，中間常要經歷幾次復發和換藥。現在的第一線治療是三到四種藥一起用，適合的人再做自體幹細胞移植。近年變化最快的是雙特異性抗體和 CAR-T，美國已經讓它們在第一次復發就能用；台灣的雙特異性抗體仍限治療過很多次的人，CAR-T 還沒有核准用於這種病。
+mechanism:
+  text: 正常的漿細胞由 B 淋巴球變來，負責製造抗體對抗細菌和病毒。骨髓瘤細胞在骨髓裡不斷增加，做出叫做 M 蛋白的異常抗體，不能對抗感染，還可能讓血液變稠、傷到腎臟。癌細胞占掉骨髓的空間，紅血球、白血球和血小板都變少；骨頭也會被破壞，鈣質跑進血液，造成血鈣過高。
+  src: [pdq-patient]
+types:
+  - name: 意義不明的單株免疫球蛋白增高症（MGUS）
+    nameEn: Monoclonal gammopathy of undetermined significance
+    text: 還不是癌症。血液裡有 M 蛋白，但骨髓的漿細胞不到 10%，沒有症狀。每年約 0.5% 至 1% 的人會變成淋巴或漿細胞的癌症，所以只追蹤、不治療。
+    src: [pdq-hp]
+  - name: 悶燒型（無症狀）骨髓瘤
+    nameEn: Smoldering multiple myeloma
+    text: 骨髓的漿細胞在 10% 到 60% 之間，還沒有傷到骨頭、腎臟或造血。多數人先觀察，惡化風險高的人現在可以考慮提早用藥。
+    src: [pdq-hp, fda-smm]
+  - name: 需要治療的多發性骨髓瘤
+    nameEn: Active multiple myeloma
+    text: 出現血鈣過高、腎功能變差、貧血或骨頭破壞，或檢查顯示很快就會傷到器官，例如骨髓的漿細胞達到 60%。這時要開始治療。
+    src: [pdq-hp]
+  - name: 高風險基因型
+    nameEn: High-risk genomic myeloma
+    text: 帶有 17 號染色體短臂缺失、TP53 突變，或同時有好幾種不利的染色體變化。一項研究檢查 6,528 名新診斷病人，有 22.4% 屬於這一類。他們沒有惡化的時間中位數是 30 個月，其他人是 51 個月。
+    src: [hr-ngs]
+  - name: t(11;14) 型
+    nameEn: Myeloma with t(11;14)
+    text: 第 11 和 14 號染色體互換片段，是最常見的一種染色體互換，約占兩成。只有這一型對 venetoclax 敏感，但相關的三期試驗沒有達標。
+    src: [medici, ccnd1, canova]
+  - name: 單一漿細胞瘤
+    nameEn: Solitary plasmacytoma
+    text: 只有一處腫瘤，長在骨頭裡或喉嚨、鼻竇等軟組織。以放射治療為主，有機會治好；長在骨頭裡的，之後多半會變成多發性骨髓瘤。
+    src: [pdq-hp]
+  - name: 漿細胞白血病
+    nameEn: Plasma cell leukemia
+    text: 癌化的漿細胞大量跑進血液，預後特別差，通常會考慮更積極的治療或臨床試驗。
+    src: [pdq-hp]
+  - name: 合併類澱粉沉積症
+    nameEn: Light chain (AL) amyloidosis
+    text: 異常抗體的碎片黏在一起，沉積在心臟、腎臟和神經，讓器官變硬、失去功能。治療用的藥和骨髓瘤相近，標準組合裡有 daratumumab。
+    src: [pdq-patient, pdq-hp]
+causes:
+  - text: 確切原因還不清楚。病人的漿細胞裡有後天累積的基因變化，最常見的是第 14 號染色體和別的染色體互換片段，讓細胞生長失去控制。這些變化多半不是遺傳來的。
+    src: [mp-genetics]
+  - text: 年紀是主要的風險因子。台灣 2023 年新病人的年齡中位數是 69 歲，男性比女性多。
+    src: [registry, hpa-report]
+  - text: 幾乎所有病人在發病前都先有 MGUS，也就是血液裡慢慢上升的 M 蛋白。但有 MGUS 的人，大多數不會變成骨髓瘤。
+    src: [pdq-hp]
+  - text: 接受過放射線照射，或接觸苯這類化學物質，風險會增加。近親有人得病的人風險也較高。
+    src: [mp-genetics, pdq-patient]
+signs:
+  - text: 常見的表現有骨頭痛（特別是背部和肋骨）、骨頭容易斷、疲倦、反覆感染或不明發燒、容易瘀青或出血，以及手腳無力。這些症狀也常見於其他疾病。
+    src: [pdq-patient]
+  - text: 血鈣過高時，可能口渴、頻尿、便秘、噁心、沒有食慾，嚴重時會意識混亂。有些人完全沒有症狀，是抽血或驗尿時意外發現的。
+    src: [pdq-patient]
+detection:
+  - text: 抽血和驗尿找 M 蛋白和游離輕鏈，並檢查血球、血鈣和腎功能。M 蛋白的高低，之後也用來追蹤治療效果。
+    src: [pdq-hp]
+  - text: 骨髓檢查計算漿細胞的比例，同時檢查染色體和基因變化，用來判斷是不是高風險。
+    src: [pdq-hp]
+  - text: 用 X 光、磁振造影或正子造影合併電腦斷層，找出骨頭被破壞的地方，也看軟組織有沒有腫瘤。
+    src: [pdq-hp]
+numbers:
+  - label: 台灣一年新發生的漿細胞瘤
+    value: 897 人
+    asOf: '2023'
+    src: hpa-report
+    basis: official
+    note: 男 507 人、女 390 人。國健署的類別叫「漿細胞瘤」，包含多發性骨髓瘤與其他漿細胞腫瘤
+  - label: 台灣一年因漿細胞瘤死亡
+    value: 463 人
+    asOf: '2023'
+    src: hpa-report
+    basis: official
+    note: 包含多發性骨髓瘤與其他漿細胞腫瘤
+  - label: 美國 5 年相對存活率
+    value: 63.7%
+    asOf: '2022'
+    src: seer
+    basis: official
+    note: 美國 SEER 資料，2016–2022 年診斷，所有期別合計
+  - label: 台灣存活時間中位數
+    value: 3.12 年
+    asOf: '2015'
+    src: tw-mm
+    basis: study
+    note: 健保資料庫 4,387 名新診斷病人；2007 年是 2.10 年，2015 年升到 3.12 年。這是較早年代的資料，當時還沒有抗 CD38 抗體等新藥
+care:
+  - when: 悶燒型，還沒有症狀
+    text: 風險不高的人定期追蹤。高風險的人，daratumumab 可以延後發病：AQUILA 試驗收 390 人，追蹤中位數 65.2 個月，5 年沒有惡化的比例是 63.1%，只觀察的一組是 40.8%。整體存活和生活品質還看不出明確差別。台灣已核准這個用途，但健保還沒有給付。
+    src: [pdq-hp, tfda, nhi-dara]
+  - when: 新診斷，適合自體移植
+    text: 標準做法是抗 CD38 抗體、bortezomib、lenalidomide 和類固醇四種藥一起用，接著做自體幹細胞移植，再長期用藥維持。PERSEUS 試驗收 709 人，追蹤中位數 47.5 個月，4 年沒有惡化的比例，加 daratumumab 是 84.3%，沒加是 67.7%；較嚴重的中性球低下也較多（62% 對 51%）。
+    src: [pdq-hp, ifm2026]
+  - when: 新診斷，不適合移植
+    text: 常用 daratumumab 加 lenalidomide 和類固醇，體力夠的人再加 bortezomib，體弱的人會減少或省掉類固醇。IMROZ 試驗收 446 人，追蹤中位數 59.7 個月，5 年沒有惡化的比例，四種藥（含 isatuximab）是 63.2%，三種藥是 45.2%，兩組嚴重不良事件相近。
+    src: [pdq-hp, ifm2026]
+  - when: 第一到三次復發
+    text: 換成沒用過的藥，或再用上次有效、而且已停用一年以上的藥。常見選擇有 carfilzomib、pomalidomide、抗 CD38 抗體和 belantamab mafodotin。美國在第一次復發就可以用 CAR-T（2024 年起）和雙特異性抗體（2026 年起）。台灣的雙特異性抗體仍限治療過四線（四輪不同的治療）以上的人，CAR-T 沒有核准用於這種病。
+    src: [pdq-hp, fda-tec, tec-label, carvykti-label, fda-carvykti, tfda]
+  - when: 多次復發
+    text: 治療過四線以上，而且蛋白酶體抑制劑、免疫調節劑和抗 CD38 抗體都用過的人，台灣可以用 teclistamab、elranatamab 或 talquetamab 這三種雙特異性抗體。selinexor 是另一種口服選項。
+    src: [tfda]
+treatments:
+  - kind: targeted
+    title: 蛋白酶體抑制劑
+    text: 蛋白酶體負責清掉細胞不要的蛋白質。擋住它之後，廢棄蛋白質堆積，骨髓瘤細胞就會死亡。bortezomib 用在第一線，carfilzomib 和 ixazomib 用在復發。bortezomib 可能傷到周邊神經，也容易讓帶狀皰疹復發，治療期間會用抗病毒藥預防。三種藥台灣都有許可證。
+    src: [pdq-patient, pdq-hp, tfda]
+  - kind: drug
+    title: 免疫調節劑
+    text: lenalidomide、pomalidomide 和 thalidomide 是口服藥，會讓癌細胞分解自己生長需要的蛋白質，也幫助免疫細胞。lenalidomide 用在第一線和移植後的維持治療，pomalidomide 用在復發。會增加血栓和血球低下的風險，懷孕時使用可能造成胎兒嚴重畸形，所以有特別的管制。
+    drugs: [lenalidomide]
+    src: [pdq-patient, pdq-hp, revlimid-label, successor2]
+  - kind: immuno
+    title: 抗 CD38 抗體
+    text: 骨髓瘤細胞表面有一種叫 CD38 的蛋白質，daratumumab 和 isatuximab 接上去後，引導免疫系統清除癌細胞。現在從第一線就會用到，和其他藥一起使用。daratumumab 有皮下注射的劑型。要留意注射後的過敏反應、感染和中性球低下。
+    src: [pdq-hp, dara-label, tfda]
+  - kind: transplant
+    title: 自體造血幹細胞移植
+    text: 先收集病人自己的造血幹細胞並冷凍，再用高劑量 melphalan 殺死癌細胞，最後把幹細胞輸回去，讓骨髓重新造血。經過挑選的病人，早期死於治療的風險不到 3%。它能延後復發，但不能完全治好，是否讓人活得更久，各試驗的結果不一致。台灣 2023 年的漿細胞瘤新病人，有 15.6% 在首次療程做了骨髓或幹細胞移植。
+    src: [pdq-hp, hpa-report]
+  - kind: immuno
+    title: 雙特異性抗體
+    text: 一端抓住骨髓瘤細胞，另一端抓住 T 細胞，讓 T 細胞就近攻擊。teclistamab 和 elranatamab 認癌細胞表面的 BCMA 蛋白，talquetamab 認的是 GPRC5D。最要注意的是細胞激素釋放症候群（免疫反應過強，引起發燒和低血壓）、神經毒性和嚴重感染，剛開始用藥時通常要在醫院觀察。
+    drugs: [teclistamab]
+    src: [tec-label, fda-tal, elra-nejm, tfda]
+  - kind: cell
+    title: CAR-T 細胞治療（台灣未核准）
+    text: 抽出病人自己的 T 細胞，改造成會認 BCMA 的細胞，再輸回體內，只做一次。CARTITUDE-4 試驗收 419 名復發病人，和標準藥物組合比較，追蹤中位數 33.6 個月，cilta-cel 組的死亡風險比是 0.55（1 代表兩組一樣）。但前 10 個月的死亡比例略高（14% 對 12%），有人在輸回細胞前就惡化，也有人死於感染。還可能出現類似帕金森氏症的動作障礙，或之後得到別種血癌。
+    drugs: [ciltacabtagene-autoleucel]
+    src: [carvykti-label, tfda]
+  - kind: adc
+    title: 抗體藥物複合體 belantamab mafodotin
+    text: 抗體認得 BCMA，把毒素帶進癌細胞。DREAMM-7 試驗中，治療過兩線以上的 217 人都用 bortezomib 和類固醇，再加這個藥的一組，沒有惡化的時間中位數是 31.3 個月，加 daratumumab 的一組是 10.4 個月。92% 的人有眼睛副作用，多半較嚴重，角膜受損會影響視力，需要眼科追蹤。台灣在 2026 年 3 月核准，用於治療過一次以上的人。
+    src: [fda-blenrep, tfda]
+  - kind: supportive
+    title: 保護骨頭與預防感染
+    text: 雙磷酸鹽（zoledronate、pamidronate）或 denosumab 可以減少骨折和骨頭疼痛，少數人會有下顎骨壞死。疼痛或快要斷的骨頭可以做局部放射治療。病人的抗體不正常，打疫苗和預防性用藥也是治療的一部分。
+    drugs: [denosumab]
+    src: [pdq-hp]
+taiwan:
+  - text: 第一線的健保給付：bortezomib；適合移植的人可用 daratumumab 加 bortezomib、thalidomide 和類固醇；不適合移植的人可用 lenalidomide 加類固醇。都要先通過審查，而且要已經傷到器官，或檢查達到規定的標準。
+    src: [nhi-bort, nhi-dara, nhi-len]
+  - text: 復發後，daratumumab 和 isatuximab 只能擇一給付，carfilzomib、pomalidomide、ixazomib 和 selinexor 各有條件。雙特異性抗體 teclistamab 和 elranatamab 也只能擇一，要治療過四線以上、體能良好，而且醫師受過訓練。
+    src: [nhi-dara, nhi-isa, nhi-carf, nhi-elra, nhi-list]
+  - text: 核准不等於給付。talquetamab 和 belantamab mafodotin 有許可證，但健保署 2026-11-23 版的抗癌藥給付規定清單沒有列出；daratumumab 用在悶燒型，或和 bortezomib、lenalidomide 一起用在第一線，也不在給付條件裡。治療骨髓瘤的 CAR-T 和 iberdomide 都沒有台灣許可證。
+    src: [tfda, nhi-list, nhi-dara]
+research:
+  - title: 雙特異性抗體提前到第一次復發
+    stage: new
+    text: 三期試驗 MajesTEC-9 收 593 名治療過一到三線的人，追蹤中位數 17.3 個月，和標準藥物組合比較，單用 teclistamab 的惡化或死亡風險比是 0.29，死亡風險比是 0.60。美國因此在 2026 年 12 月放寬用途。不過 75 歲以上的人死於不良反應的比例較高（6% 對 1%）。elranatamab 的三期試驗（523 人，追蹤中位數 9.6 個月）中，一年沒有惡化的比例是 74.1% 對 48.3%，較嚴重的感染也較多（26.7% 對 18.1%）。
+    src: [fda-tec, tec-label, elra-nejm]
+  - title: 副作用可能較少的新 CAR-T：anito-cel
+    stage: new
+    text: 美國在 2026 年 12 月 21 日以加速核准，讓治療過三線以上的人使用。二期試驗有 117 人，沒有對照組，追蹤中位數 23.5 個月，96% 有反應；85% 有較嚴重的不良事件，多半是血球低下，1 人死於細胞激素釋放症候群。沒有人出現類似帕金森氏症的動作障礙，這是既有的 CAR-T 令人擔心的問題。是否真的比較好，要等對照試驗。台灣還沒有核准。
+    src: [anito-nejm, fda-anito, carvykti-label, tfda]
+  - title: 第一線能不能不做自體移植
+    stage: phase3
+    text: MIDAS 試驗把 485 名用藥後骨髓已驗不到癌細胞的人分成兩組，一組做移植，一組不做。改用更靈敏的檢查，仍驗不到癌細胞的比例是 86% 和 84%，差不多。但追蹤中位數只有 16.8 個月，長期差別還不知道。另一條路是用 CAR-T 取代移植：CARTITUDE-6 已收滿 759 人，直接和自體移植比較，主要結果預計 2033 年才完整。
+    src: [midas, ct-cart6]
+  - title: 新一代口服蛋白降解藥
+    stage: new
+    text: 這類藥讓癌細胞分解自己需要的蛋白質。iberdomide 在 2026 年 8 月取得美國加速核准，依據 420 人的比較：都加 daratumumab 和類固醇時，完全緩解而且骨髓驗不到癌細胞的比例，iberdomide 組是 41%，bortezomib 組是 21%。mezigdomide 的三期試驗有 479 人，追蹤中位數 10.6 個月，沒有惡化的時間中位數是 18.0 對 8.3 個月，但較嚴重的不良事件較多（84% 對 56%），包括血球低下和感染。台灣都還沒有核准。
+    src: [fda-iber, successor2, tfda]
+  - title: 不用抽細胞的體內 CAR-T
+    stage: phase1
+    text: 直接把改造基因的載體打進身體，讓 T 細胞在體內變成 CAR-T，省去抽細胞和製造的等待。一項一期試驗的 4 名病人都有反應，也都出現細胞激素釋放症候群和較嚴重的血球低下。其中一人維持了 15 個月，另外三人復發或惡化，後來死亡。效果能不能持久，是目前最大的問題。
+    src: [invivo]
+  - title: 沒達標的方向：venetoclax 用於 t(11;14)
+    stage: phase3
+    text: CANOVA 試驗把 263 名帶有 t(11;14) 的復發病人分成兩組，用 venetoclax 或 pomalidomide，都加類固醇。沒有惡化的時間中位數是 9.9 和 5.8 個月，差別沒有達到統計標準；治療期間的死亡反而較多（12% 對 6%）。研究人員現在想找出這群人裡誰會受益，例如排除帶有 RAS 路徑突變的人。
+    src: [canova, ccnd1]
+genes:
+  - symbol: TP53
+    text: 壓制腫瘤的基因，位在 17 號染色體。缺失或突變的人屬於高風險，惡化較快。
+    src: [hr-ngs]
+  - symbol: CCND1
+    text: t(11;14) 讓它接到抗體基因旁邊而過度活躍。這一型是唯一對 venetoclax 敏感的骨髓瘤。
+    src: [ccnd1]
+  - symbol: NSD2
+    text: t(4;14) 讓它大量表現，改變許多基因的開關，屬於較高風險的一型。有研究團隊在實驗室做出能分解它的藥。
+    src: [nsd2]
+  - symbol: CRBN
+    text: 做出 cereblon 蛋白。lenalidomide 和新一代的 mezigdomide 都是接上它，讓癌細胞分解自己需要的蛋白質。
+    src: [revlimid-label, successor2]
+registry: 漿細胞瘤
+trials:
+  cond: Multiple Myeloma
+companies: [johnson-johnson, bristol-myers-squibb, pfizer, gsk, gilead, sanofi]
+related: [waldenstrom, chronic-lymphocytic-leukemia, myelodysplastic-syndrome, diffuse-large-b-cell-lymphoma]
+glossary: [bispecific-antibody, car-t, adc, protein-degrader, monoclonal-antibody, accelerated-approval, control-group, hazard-ratio, nhi-taiwan]
+sources:
+  - key: pdq-hp
+    title: Plasma Cell Neoplasms (Including Multiple Myeloma) Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/myeloma/hp/myeloma-treatment-pdq
+    type: government
+    published: '2025-04-25'
+    accessed: '2026-12-25'
+  - key: pdq-patient
+    title: Plasma Cell Neoplasms (Including Multiple Myeloma) Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/myeloma/patient/myeloma-treatment-pdq
+    type: government
+    published: '2023-11-17'
+    accessed: '2026-12-25'
+  - key: mp-genetics
+    title: Multiple myeloma
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/condition/multiple-myeloma/
+    type: government
+    accessed: '2026-12-25'
+  - key: seer
+    title: "Cancer Stat Facts: Myeloma"
+    publisher: 美國 NCI SEER
+    url: https://seer.cancer.gov/statfacts/html/mulmy.html
+    type: government
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料（資料集 6399）
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: hpa-report
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    published: '2025-12-30'
+    accessed: '2026-12-25'
+    note: 見第 126～127 頁
+  - key: tw-mm
+    title: Treatment evolution and improved survival in multiple myeloma in Taiwan
+    publisher: Annals of Hematology
+    url: https://pubmed.ncbi.nlm.nih.gov/31802187/
+    type: paper
+    published: 2020-02
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: ifm2026
+    title: IFM 2026 Recommendations for First-line Treatment of Newly Diagnosed Multiple Myeloma
+    publisher: Clinical Lymphoma, Myeloma & Leukemia
+    url: https://pubmed.ncbi.nlm.nih.gov/42888080/
+    type: paper
+    published: 2026-12
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: hr-ngs
+    title: High-risk genomic consensus validation for patients with newly diagnosed multiple myeloma using next-generation sequencing
+    publisher: Blood
+    url: https://pubmed.ncbi.nlm.nih.gov/40991836/
+    type: paper
+    published: '2026-01-15'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: medici
+    title: "Prospective real-world evaluation of t(11;14) prevalence and disease biology in multiple myeloma: MEDICI study analysis"
+    publisher: Blood Advances
+    url: https://pubmed.ncbi.nlm.nih.gov/40829119/
+    type: paper
+    published: '2025-11-25'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: ccnd1
+    title: Genomic mechanisms of resistance to venetoclax in multiple myeloma with t(11;14)(CCND1;IGH)
+    publisher: Blood
+    url: https://pubmed.ncbi.nlm.nih.gov/41481388/
+    type: paper
+    published: '2026-04-02'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: nsd2
+    title: NSD2 degradation remediates the oncogenic cistrome in t(4;14) multiple myeloma
+    publisher: Blood
+    url: https://pubmed.ncbi.nlm.nih.gov/42371798/
+    type: paper
+    published: '2026-09-24'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: canova
+    title: "Venetoclax-Dexamethasone Versus Pomalidomide-Dexamethasone in t(11;14)-Positive Relapsed/Refractory Multiple Myeloma: Primary Results of the Randomized, Phase III CANOVA Study"
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/41370738/
+    type: paper
+    published: '2026-01-20'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: fda-smm
+    title: FDA approves daratumumab and hyaluronidase-fihj for high-risk smoldering multiple myeloma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-daratumumab-and-hyaluronidase-fihj-high-risk-smoldering-multiple-myeloma
+    type: regulator
+    published: '2025-11-06'
+    accessed: '2026-12-25'
+  - key: fda-tec
+    title: FDA approves teclistamab for relapsed or refractory multiple myeloma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma
+    type: regulator
+    published: '2026-12-10'
+    accessed: '2026-12-25'
+  - key: tec-label
+    title: openFDA：Tecvayli 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=set_id:%2254e0f974-ccee-44ea-9254-40e9883cee1e%22&limit=1
+    type: regulator
+    published: '2026-12-14'
+    accessed: '2026-12-25'
+  - key: fda-tal
+    title: FDA approves two additional multiple myeloma indications for talquetamab-tgvs
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-two-additional-multiple-myeloma-indications-talquetamab-tgvs
+    type: regulator
+    published: '2026-12-10'
+    accessed: '2026-12-25'
+  - key: elra-nejm
+    title: Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/43190629/
+    type: paper
+    published: '2026-12-15'
+    accessed: '2026-12-25'
+    note: MagnetisMM-32 試驗；讀的是 PubMed 摘要
+  - key: carvykti-label
+    title: openFDA：Carvykti 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=set_id:%227d040b91-3fb8-41db-ba7f-60a36f06e2c2%22&limit=1
+    type: regulator
+    published: '2025-10-16'
+    accessed: '2026-12-25'
+  - key: fda-carvykti
+    title: CARVYKTI（BLA 125746）：核准函與核准文件
+    publisher: 美國 FDA
+    url: https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/carvykti
+    type: regulator
+    accessed: '2026-12-25'
+  - key: revlimid-label
+    title: openFDA：Revlimid 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22REVLIMID%22&limit=1
+    type: regulator
+    published: '2023-03-24'
+    accessed: '2026-12-25'
+  - key: dara-label
+    title: openFDA：Darzalex Faspro 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22DARZALEX+FASPRO%22&limit=1
+    type: regulator
+    published: '2026-10-12'
+    accessed: '2026-12-25'
+  - key: fda-blenrep
+    title: FDA approves belantamab mafodotin-blmf for relapsed or refractory multiple myeloma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-belantamab-mafodotin-blmf-relapsed-or-refractory-multiple-myeloma
+    type: regulator
+    published: '2025-10-23'
+    accessed: '2026-12-25'
+  - key: fda-anito
+    title: FDA grants accelerated approval to anitocabtagene autoleucel for relapsed or refractory multiple myeloma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-anitocabtagene-autoleucel-relapsed-or-refractory-multiple-myeloma
+    type: regulator
+    published: '2026-12-21'
+    accessed: '2026-12-25'
+  - key: anito-nejm
+    title: Anitocabtagene Autoleucel in Patients with Relapsed or Refractory Multiple Myeloma
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/43183165/
+    type: paper
+    published: '2026-12-12'
+    accessed: '2026-12-25'
+    note: iMMagine-1 試驗；讀的是 PubMed 摘要
+  - key: midas
+    title: Measurable Residual Disease-Guided Therapy in Newly Diagnosed Myeloma
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/40459097/
+    type: paper
+    published: '2025-07-31'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: ct-cart6
+    title: "NCT05257083：DVRd Followed by Ciltacabtagene Autoleucel Versus DVRd Followed by ASCT in Newly Diagnosed Multiple Myeloma（CARTITUDE-6）"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05257083
+    type: registry
+    published: '2026-03-17'
+    accessed: '2026-12-25'
+  - key: fda-iber
+    title: FDA grants accelerated approval to iberdomide with daratumumab and hyaluronidase-fihj and dexamethasone for multiple myeloma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-iberdomide-daratumumab-and-hyaluronidase-fihj-and-dexamethasone
+    type: regulator
+    published: '2026-08-13'
+    accessed: '2026-12-25'
+  - key: successor2
+    title: "Mezigdomide, carfilzomib, and dexamethasone versus carfilzomib and dexamethasone in patients with relapsed or refractory multiple myeloma (SUCCESSOR-2)"
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/42289183/
+    type: paper
+    published: '2026-07-18'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: invivo
+    title: Extended follow-up of in vivo BCMA CAR-T therapy in relapsed/refractory multiple myeloma
+    publisher: Nature Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/42839103/
+    type: paper
+    published: 2026-11
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: nhi-bort
+    title: 藥品給付規定 9.28 Bortezomib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.28
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-dara
+    title: 藥品給付規定 9.78 Daratumumab（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.78
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-len
+    title: 藥品給付規定 9.43 Lenalidomide（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.43
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-isa
+    title: 藥品給付規定 9.108 Isatuximab（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.108
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-carf
+    title: 藥品給付規定 9.75 Carfilzomib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.75
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-elra
+    title: 藥品給付規定 9.118 Elranatamab（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.118
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-list
+    title: 藥品給付規定第 9 節抗癌瘤藥物：條文目錄（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/ch/9
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 目錄列出全部藥名；只用來確認有沒有這個藥
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-10
+  checkedBy: cancer-checker-10
+  checkedOn: '2026-12-25'
+  notes: 改正 CAR-T 在美國提前使用的年份、台灣雙特異性抗體的使用條件，補上各試驗的對照組與副作用，刪去來源沒有的說法。

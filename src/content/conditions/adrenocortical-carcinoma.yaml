@@ -1,0 +1,225 @@
+kind: cancer
+nameZh: 腎上腺皮質癌
+nameEn: Adrenocortical carcinoma
+aliases: [ACC, 腎上腺癌]
+group: endocrine
+depth: short
+codes: { icd10: [C74.0], orpha: [] }
+spot: m-torso-adrenals
+picture: adrenals
+oneLiner: 長在腎上腺外層的罕見癌症，常分泌過多荷爾蒙
+summary: 腎上腺在腎臟上方，外層叫皮質，負責製造皮質醇、醛固酮和性荷爾蒙。長在這裡的癌症很少見，每 100 萬人一年約 1 到 2 人得病，台灣 2023 年登記 28 人。超過一半的腫瘤會分泌過多荷爾蒙。能不能一次完整切除，是影響預後的關鍵。無法切除時，以 mitotane 和化療為主，效果有限，免疫治療組合還在試驗。
+mechanism:
+  text: 皮質細胞變成癌細胞後，往往繼續製造荷爾蒙，而且不受控制。最常見的是皮質醇過多。皮質醇本身會壓低免疫反應，這也是免疫治療在這種癌效果不好的可能原因之一。多數腫瘤有 IGF2 過度活躍的現象，TP53 和 Wnt 這兩條路線也常出問題。
+  src: [nci-acc, acc-sys]
+types:
+  - name: 功能性腫瘤
+    nameEn: Functioning
+    text: 約六成會分泌過多荷爾蒙，造成庫欣氏症候群、男性化或高血壓。除了抗癌，還要用藥控制荷爾蒙。
+    src: [pdq-acc, acc-sys]
+  - name: 非功能性腫瘤
+    nameEn: Nonfunctioning
+    text: 不會多分泌荷爾蒙，早期可能沒有症狀，常等腫瘤變大、壓到周圍才發現。
+    src: [pdq-acc, nci-acc-sx]
+causes:
+  - text: 多數人找不到原因。有些遺傳疾病會提高風險，包括李－佛美尼症候群（TP53 變異）、貝克威思－韋德曼症候群、卡尼複合症和林奇症候群。專家建議確診的人接受遺傳基因檢測，家人也可能需要追蹤。
+    src: [nci-acc, acc-hered]
+signs:
+  - text: 皮質醇過多時，臉、頸部和軀幹變胖，手腳卻變細。女性如果男性荷爾蒙過多，可能臉上長毛、聲音變低沉，或月經停止。醛固酮過多會造成高血壓、肌肉無力或抽筋。不分泌荷爾蒙的腫瘤，可能只有腹部疼痛或脹滿。這些情況也可能是其他疾病造成的。
+    src: [nci-acc-sx, pdq-acc]
+detection:
+  - text: 抽血和收集尿液，檢查各種腎上腺荷爾蒙，再用電腦斷層或磁振造影看腫瘤大小和有沒有擴散，胸部也要檢查。有些人是做其他檢查時意外發現。手術切下後，病理醫師依分裂速度（Ki-67）判斷復發風險。
+    src: [pdq-acc, acc-adj]
+numbers:
+  - label: 台灣一年新診斷人數
+    value: 28 人
+    asOf: "2023"
+    src: hpa
+    basis: official
+    note: 男性 11 人，女性 17 人。登記在「其他內分泌腺」類別裡，這個類別一年 256 人，還包含其他腺體的腫瘤
+  - label: 美國成人 5 年相對存活率
+    value: 局限 68%，附近擴散 49%，遠端轉移 10%
+    asOf: "2021"
+    src: acs-acc
+    basis: official
+    note: 美國 SEER 資料，2015–2021 年診斷，所有期別合計 38%，不是台灣數字
+care:
+  - when: 可以切除
+    text: 由有經驗的團隊做開腹手術，把腫瘤完整切除。即使切乾淨，仍有一半以上的人會復發。復發風險高的人，手術後常用 mitotane，有時再加化療；低風險的人可以只追蹤，因為 91 人的 ADIUVO 試驗看不出 mitotane 有明顯好處（試驗收案太慢，提早結束）。
+    src: [pdq-acc, acc-adj, adiuvo]
+  - when: 無法切除或轉移
+    text: 第一線是 etoposide、doxorubicin、cisplatin 三種化療藥加 mitotane。腫瘤少、長得慢的人，有時先只用 mitotane。之後沒有公認的標準，cabozantinib、pembrolizumab 等藥都只有小型試驗的證據，建議優先考慮臨床試驗。
+    src: [firmact, acc-sys]
+treatments:
+  - kind: drug
+    title: Mitotane
+    text: 會破壞腎上腺皮質細胞，也減少荷爾蒙分泌，在美國是唯一針對這種癌核准的藥。127 位晚期病人中，約兩成腫瘤明顯縮小。副作用不少，常見噁心、腹瀉、頭暈，也會讓正常的腎上腺失去功能，多數長期使用的人要補充類固醇。
+    src: [acc-sys, label-mito]
+  - kind: chemo
+    title: 三合一化療加 mitotane
+    text: 304 人的 FIRM-ACT 試驗中，用三種化療藥加 mitotane 的人，23.2% 腫瘤明顯縮小，用 streptozocin 加 mitotane 的是 9.2%；病情沒有惡化的時間中位數是 5.0 個月對 2.1 個月。整體存活時間 14.8 個月對 12.0 個月，差距不顯著。兩組的嚴重不良事件比例差不多。
+    src: [firmact]
+taiwan:
+  - text: Mitotane 在 2023 年取得台灣的罕見疾病藥物許可證，用於無法切除、轉移或復發的腎上腺皮質癌。另外，化療藥 ifosfamide 的適應症列有「腎上腺癌」。到 2026 年 12 月，免疫治療和標靶藥的許可證都沒有專門列出這種癌。
+    src: [tfda]
+research:
+  - title: 高風險的人手術後要不要加化療
+    stage: phase3
+    text: ADIUVO2 試驗把復發風險高的病人隨機分成兩組，一組手術後只用 mitotane，一組再加 cisplatin 和 etoposide，看哪一組復發得少。預計收 240 人，主要結果預計 2029 年初。這種癌太少見，光是收案就要好多年。
+    src: [nct-adiuvo2, acc-adj]
+  - title: 免疫治療加標靶藥
+    stage: phase2
+    text: 免疫治療藥 pembrolizumab 單獨使用的試驗中，20 位可評估的病人有 4 位腫瘤明顯縮小。中國的試驗把同類的 camrelizumab 加上抗血管新生藥 apatinib，21 人中有 52% 明顯縮小，常見的嚴重副作用是肝指數升高和淋巴球減少。兩項都沒有對照組。美國正在做 48 人的隨機試驗，比較 cabozantinib 加或不加 cemiplimab。
+    src: [acc-pembro, acc-camre, nct-cabocemi]
+  - title: 擋 IGF 訊號的藥失敗了
+    stage: phase3
+    text: 八成五以上的腫瘤有過多的 IGF2，看起來是理想的目標。但 139 人的三期試驗用 linsitinib 擋住這條路線，病情沒有惡化的時間和存活時間都沒有比安慰劑好，提早結束。研究者推測，癌細胞會改走其他生長路線。
+    src: [acc-sys]
+genes:
+  - symbol: TP53
+    text: 平時阻止受損的細胞分裂。天生帶有變異會得李－佛美尼症候群，風險較高。
+    src: [acc-hered, acc-sys]
+  - symbol: CTNNB1
+    text: 做出 β-catenin，是 Wnt 生長訊號的一環，這條路線在這種癌常被打亂。
+    src: [acc-sys]
+  - symbol: IGF2
+    text: 促進細胞生長，在約 85% 到 90% 的腫瘤過度活躍。
+    src: [acc-sys]
+trials: { cond: adrenocortical carcinoma }
+related: [pheochromocytoma, thyroid-cancer, parathyroid-cancer, neuroendocrine-tumor]
+glossary: [hormone, chemotherapy, immunotherapy, checkpoint-inhibitor, orphan-drug, control-group]
+sources:
+  - key: nci-acc
+    title: "What Is Adrenocortical Carcinoma?"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/adrenocortical/what-is-adrenocortical-carcinoma"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: acc-sys
+    title: "Systemic Therapies in Advanced Adrenocortical Carcinoma: Current Standards, Emerging Strategies, and Practical Considerations"
+    publisher: "Cancers（PMC 全文）"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13702460"
+    type: paper
+    lang: en
+    published: "2026-10-10"
+    accessed: "2026-12-25"
+  - key: pdq-acc
+    title: "Adrenocortical Carcinoma Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/adrenocortical/hp/adrenocortical-treatment-pdq"
+    type: government
+    lang: en
+    published: "2024-12-13"
+    accessed: "2026-12-25"
+  - key: nci-acc-sx
+    title: "Adrenocortical Carcinoma Symptoms"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/adrenocortical/symptoms"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: acc-hered
+    title: "Hereditary Conditions Associated with Adrenocortical Carcinoma, Pheochromocytoma, and Other Adrenal Tumors: Genetic Testing and Management Recommendations"
+    publisher: "Endocrinology and Metabolism Clinics of North America（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42067272/"
+    type: paper
+    lang: en
+    published: "2026-06"
+    accessed: "2026-12-25"
+  - key: acc-adj
+    title: "Adjuvant Therapy in Resected Adrenocortical Carcinoma: Current Evidence and Patient Selection"
+    publisher: "Cancers（PMC 全文）"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13702568"
+    type: paper
+    lang: en
+    published: "2026-10-11"
+    accessed: "2026-12-25"
+  - key: hpa
+    title: "112 年癌症登記報告"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733"
+    type: government
+    lang: zh-TW
+    published: "2025-12"
+    accessed: "2026-12-25"
+  - key: acs-acc
+    title: "Survival Rates for Adrenal Cancer"
+    publisher: "美國癌症協會（ACS），引用 SEER 資料"
+    url: "https://www.cancer.org/cancer/types/adrenal-cancer/detection-diagnosis-staging/survival-by-stage.html"
+    type: association
+    lang: en
+    published: "2026-10-05"
+    accessed: "2026-12-25"
+  - key: adiuvo
+    title: "Adjuvant mitotane versus surveillance in low-grade, localised adrenocortical carcinoma (ADIUVO)"
+    publisher: "The Lancet Diabetes & Endocrinology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37619579/"
+    type: paper
+    lang: en
+    published: "2023-10"
+    accessed: "2026-12-25"
+  - key: firmact
+    title: "Combination chemotherapy in advanced adrenocortical carcinoma (FIRM-ACT)"
+    publisher: "New England Journal of Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/22551107/"
+    type: paper
+    lang: en
+    published: "2012-06-07"
+    accessed: "2026-12-25"
+  - key: label-mito
+    title: "openFDA：Lysodren（mitotane）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.generic_name:mitotane&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-03-03"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: nct-adiuvo2
+    title: "ADIUVO2：高風險腎上腺皮質癌手術後加化療的三期試驗（NCT03583710）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT03583710"
+    type: registry
+    lang: en
+    published: "2026-07-16"
+    accessed: "2026-12-25"
+  - key: acc-pembro
+    title: "Phase 2 Study of Monotherapy with Pembrolizumab for Advanced Adrenocortical Carcinoma"
+    publisher: "Journal of Immunotherapy and Precision Oncology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41143139/"
+    type: paper
+    lang: en
+    published: "2025-10-06"
+    accessed: "2026-12-25"
+  - key: acc-camre
+    title: "Camrelizumab plus apatinib for previously treated advanced adrenocortical carcinoma: a single-arm phase 2 trial"
+    publisher: "Nature Communications（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39609453/"
+    type: paper
+    lang: en
+    published: "2024-11-29"
+    accessed: "2026-12-25"
+  - key: nct-cabocemi
+    title: "Cabozantinib 加或不加 cemiplimab 用於晚期腎上腺皮質癌的二期試驗（NCT06900595）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06900595"
+    type: registry
+    lang: en
+    published: "2026-12-04"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: cancer-writer-15
+  checkedBy: cancer-checker-15
+  checkedOn: "2026-12-25"
+  notes: 分清楚皮質醇和男性荷爾蒙過多的症狀，補上試驗提早結束與副作用，並補上台灣許可證的適應症情況

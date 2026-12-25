@@ -1,0 +1,507 @@
+kind: cancer
+nameZh: 腎細胞癌
+nameEn: Renal cell carcinoma
+aliases: [腎癌, 腎臟癌, 亮細胞腎細胞癌, RCC]
+group: urinary-men
+depth: full
+codes:
+  icd10: [C64]
+spot: m-torso-kidneys
+picture: kidneys
+oneLiner: 從腎臟過濾小管長出的癌症，多半是做檢查時意外發現，早期靠手術
+summary: 腎臟裡有許多細小的管子，負責過濾血液、製造尿液，腎細胞癌就從這些小管的內壁長出來。多數人沒有症狀，是做超音波或電腦斷層時意外發現的。還沒擴散時，手術是主要治療，小腫瘤可以只切掉一部分腎臟。傳統化療對它幾乎沒用；已轉移的人，靠免疫藥加上斷絕腫瘤血管的標靶藥。最新一類藥叫 HIF-2α 抑制劑，直接關掉最常見類型的生長開關。
+mechanism:
+  text: 最常見的亮細胞型，多半有 VHL 基因損壞。VHL 平常會清掉一種叫 HIF 的蛋白質，HIF 是細胞缺氧時的求救訊號。VHL 壞掉後，細胞以為自己一直缺氧，HIF 愈積愈多，不斷叫身體長新血管送養分過來，腫瘤因此長大。這解釋了為什麼擋血管和擋 HIF 的藥對它有效。
+  src: [eau-epi, eau-tx]
+types:
+  - name: 亮細胞型
+    nameEn: Clear cell RCC
+    text: 約占七成。多半有 VHL 變化，血管豐富。大部分的大型藥物試驗都以這一型為對象，選擇最多。
+    src: [eau-epi, eau-tx]
+  - name: 乳突型
+    nameEn: Papillary RCC
+    text: 約占 13% 到 20%，是第二常見的類型。部分腫瘤有 MET 基因變化。轉移時，指引建議可用 cabozantinib，或免疫藥加標靶藥的組合。
+    src: [eau-epi, eau-tx, tcga-prcc]
+  - name: 嫌色細胞型
+    nameEn: Chromophobe RCC
+    text: 大多是意外發現的，預後相對好。還沒轉移的病人，5 年存活率約 91%；同樣條件下，乳突型是 82%，亮細胞型是 81%。
+    src: [eau-epi]
+  - name: 帶有肉瘤樣變化
+    nameEn: Sarcomatoid features
+    text: 不是獨立類型，而是任何一型惡化後的樣子，預後差，確診時超過一半已經轉移。指引建議晚期的亮細胞型病人用免疫藥的組合治療。
+    src: [eau-epi, eau-tx]
+  - name: 遺傳性腎癌
+    nameEn: Hereditary RCC
+    text: 約占 5% 到 8%，約七成在 46 歲或更早發病。最具代表性的是逢希伯－林道症候群（VHL 症候群），一生得腎癌的機會約 30% 到 40%。
+    src: [eau-her]
+causes:
+  - text: 抽菸、肥胖和高血壓是三個確定的風險因素。腎細胞癌病人約有一半抽菸或曾經抽菸。指引列出的主要預防方法是多活動、戒菸，肥胖的人減重。確診後戒菸也和較低的死亡率有關。
+    src: [eau-epi, eau-tx]
+  - text: 父母、兄弟姊妹或子女得過腎細胞癌，風險約增為兩倍。
+    src: [eau-epi]
+  - text: 末期腎病的人，得腎細胞癌的風險約為一般人的十倍，可能需要針對性的檢查。
+    src: [eau-epi]
+  - text: 長期不當使用某些止痛藥，包括不需處方的止痛藥，也列為風險因素。
+    src: [pdq-patient]
+signs:
+  - text: 早期通常沒有感覺。歐洲指引引用的研究中，六成病人是意外發現的，小於 4 公分的腫瘤更高達 87%。
+    src: [eau-dx]
+  - text: 可能的表現有血尿、腰側持續疼痛、腹部摸到硬塊、不明原因的體重下降、食慾變差和貧血。血尿、腰痛、硬塊三個同時出現的只有 0.6%。
+    src: [pdq-patient, eau-dx]
+detection:
+  - text: 主要靠打顯影劑的電腦斷層，看腫瘤有沒有血流、長到哪裡、有沒有侵犯血管。看不清楚或不能打顯影劑時，改做磁振造影。
+    src: [eau-dx, pdq]
+  - text: 不是每個人都要切片。影像很典型、已經決定開刀的人，可以直接手術再化驗；打算只觀察、做燒灼治療，或轉移後要選藥的人，才需要先切片。
+    src: [eau-dx, eau-tx]
+  - text: 目前沒有證據支持對一般人做腎癌篩檢，台灣也沒有列入可篩檢的癌症。有兩位以上一等親得病、遺傳性症候群或末期腎病的人，另外評估。
+    src: [eau-epi, mohw-death]
+numbers:
+  - label: 台灣一年新診斷人數
+    value: 2,068 人
+    asOf: '2023'
+    src: registry
+    note: 類別是「腎」，以腎細胞癌為主，不含腎盂癌。男性 1,425 人，女性 643 人；診斷年齡中位數 62 歲。
+    basis: official
+  - label: 台灣年齡標準化發生率
+    value: 每 10 萬人 5.36 人
+    asOf: '2023'
+    src: registry
+    note: 1979 年是 0.72 人。同一個類別，已校正人口老化的影響。
+    basis: official
+  - label: 美國 5 年相對存活率：還在腎臟裡
+    value: 93.6%
+    asOf: '2022'
+    src: seer
+    note: 美國 SEER 登記，2016 到 2022 年確診，統計時和腎盂癌合併計算。約 66% 的人在這個階段確診。
+    basis: official
+  - label: 美國 5 年相對存活率：侵犯周圍或淋巴結
+    value: 77.6%
+    asOf: '2022'
+    src: seer
+    note: 美國 SEER 登記，2016 到 2022 年確診，和腎盂癌合併計算。
+    basis: official
+  - label: 美國 5 年相對存活率：已遠處轉移
+    value: 20.3%
+    asOf: '2022'
+    src: seer
+    note: 美國 SEER 登記，2016 到 2022 年確診，和腎盂癌合併計算。
+    basis: official
+care:
+  - when: 小腫瘤，還在腎臟裡
+    text: 7 公分以內的腫瘤，能切一部分就不要拿掉整顆腎臟，這樣比較能保住腎功能。年紀大、身體弱或腫瘤小於 4 公分的人，可以先定期用影像追蹤；不適合開刀的人，可以用燒灼、冷凍或立體定位放射線。
+    src: [eau-tx, pdq]
+  - when: 較大，或侵犯周圍、血管
+    text: 多半要切除整顆腎臟，腫瘤長進大靜脈時一起取出。亮細胞型、復發風險中高以上的人，手術後建議用 pembrolizumab 降低復發。KEYNOTE-564 試驗 994 人，四年存活率 91.2%，安慰劑組 86.0%；藥物相關的嚴重副作用是 18.6% 對 1.2%。
+    src: [eau-tx, kn564]
+  - when: 已轉移，第一線
+    text: 醫師先依體力、血液檢查、確診多久後需要用藥等條件，把病人分成低、中、高風險。中、高風險的首選是合併治療：nivolumab 加 ipilimumab，或一種免疫藥加一種標靶藥（axitinib、lenvatinib、cabozantinib）。低風險的人也可以只用標靶藥。不能用免疫藥的人，用 cabozantinib、sunitinib 或 pazopanib。
+    src: [eau-tx, eau-prog, pdq]
+  - when: 用過免疫藥又惡化
+    text: 通常換另一種擋血管的標靶藥，例如 cabozantinib。免疫藥和標靶藥都用過的人，可以用 belzutifan。不建議換另一種免疫藥再試。
+    src: [eau-tx, fda-ls005]
+  - when: 轉移的地方很少
+    text: 如果轉移只有少數幾處，可以考慮手術或立體定位放射線逐一處理。先切除原本的腎臟腫瘤，不是每個人都有好處，風險高的人應該先用藥。
+    src: [eau-tx]
+treatments:
+  - kind: surgery
+    title: 部分或全部腎臟切除
+    text: 早期腎癌的主要治療。能只切腫瘤就保留其餘腎臟，做法有傳統開刀、腹腔鏡和機器手臂。沒有腫大的淋巴結和同側腎上腺，不需要一起拿掉。
+    src: [eau-tx]
+  - kind: other
+    title: 冷凍、燒灼與立體定位放射線
+    text: 用細針從皮膚進去把腫瘤凍死或燒掉，或用高劑量放射線集中照射。給不適合手術的小腫瘤病人，做之前要先切片確認。腫瘤超過 3 到 4 公分時，燒灼或冷凍後復發的機會可能較高。
+    src: [eau-tx]
+  - kind: watch
+    title: 積極監測
+    text: 很多小腫瘤長得很慢。高齡或有其他重病的人，可以定期做超音波、電腦斷層或磁振造影，長大到一定程度再處理。
+    src: [eau-tx]
+  - kind: immuno
+    title: 免疫檢查點抑制劑
+    text: nivolumab、pembrolizumab、ipilimumab 放開免疫細胞的煞車。nivolumab 加 ipilimumab 的試驗收 1,096 人，追蹤 9.3 年，九年存活率 31.4%，單用 sunitinib 是 19.5%。較嚴重的藥物副作用是 48.6% 對 64.1%。免疫系統可能攻擊正常器官。
+    drugs: [nivolumab, pembrolizumab]
+    src: [cm214, eau-tx]
+  - kind: targeted
+    title: 擋血管的標靶藥
+    text: 口服藥，斷絕腫瘤的新生血管。包括 sunitinib、pazopanib、axitinib、cabozantinib、lenvatinib。現在多半和免疫藥搭配，像 nivolumab 加 cabozantinib，整體存活中位數 46.5 個月，單用 sunitinib 是 35.5 個月（651 人）；較嚴重的藥物副作用也比較多，67.8% 對 55.0%。這類藥常見高血壓、腹瀉和疲倦。
+    src: [cm9er, eau-tx]
+  - kind: targeted
+    title: HIF-2α 抑制劑
+    text: belzutifan 直接擋住 HIF-2α，讓腫瘤收不到「長血管」的命令。用在免疫藥和標靶藥都用過的亮細胞型，也用在 VHL 症候群，台灣 2026 年核准這兩種用途。在 746 人的試驗中，它的惡化或死亡風險比 everolimus 低 25%，但兩組惡化時間的中位數都是 5.6 個月，也沒有延長存活。主要副作用是貧血和血氧過低，也可能傷害胎兒。
+    src: [fda-ls005, fda-ls011, eau-tx, tfda]
+taiwan:
+  - text: 健保對晚期腎細胞癌的第一線給付以標靶藥為主，包括 sunitinib、pazopanib，以及中、高風險病人可用的 cabozantinib。國際指引首選的免疫合併治療，台灣有核准，但健保署 2026-11-23 版規定沒有把它列為第一線給付。
+    src: [nhi-931, nhi-941, nhi-974, nhi-969, tfda]
+  - text: 免疫藥目前只給付 nivolumab 單獨使用，限亮細胞型、先後至少兩線標靶藥都失敗的人。手術後預防復發的 pembrolizumab 已核准，這一版給付規定沒有列入。
+    src: [nhi-969, tfda]
+  - text: belzutifan 在 2026 年拿到兩張許可證：一張用於免疫藥和抗血管新生藥治療後的晚期亮細胞型，一張是罕見疾病藥，用於 VHL 症候群。它和 pembrolizumab 或 lenvatinib 併用，台灣都還沒核准。
+    src: [tfda]
+research:
+  - title: 手術後雙藥預防復發
+    stage: new
+    text: LITESPARK-022 收 1,841 名切除後復發風險高的亮細胞型病人。合用 pembrolizumab 和 belzutifan，兩年後沒有復發的比例是 80.7%，單用 pembrolizumab 是 73.7%。美國 FDA 在 2026 年 6 月核准。代價是第三級以上副作用從 30.2% 升到 52.1%，存活率還看不出差別，所以歐洲指引只給弱建議。
+    src: [ls022-nejm, fda-ls022, eau-adj]
+  - title: 免疫藥失效後的新組合
+    stage: new
+    text: LITESPARK-011 把 747 名用過免疫藥的病人隨機分組。病情沒有惡化的時間中位數，belzutifan 加 lenvatinib 是 14.6 個月，cabozantinib 是 10.6 個月，美國 FDA 在 2026 年 9 月核准。但整體存活 33.7 對 28.6 個月，差距沒有達到統計標準。兩組都有八成以上的人出現較嚴重的副作用。
+    src: [fda-ls011, ls011-final]
+  - title: 三種藥一起用：沒有更好
+    stage: phase3
+    text: 第一線再多加一種藥的嘗試接連失敗。LITESPARK-012 把 1,688 人分成三組。其中一組在 pembrolizumab 加 lenvatinib 之上再加 belzutifan，沒有惡化的時間中位數是 20.8 個月，沒加的是 23.7 個月，存活也沒有改善。COSMIC-313 用三藥雖然延後惡化，存活同樣沒差，嚴重副作用卻從 43% 增加到 75%。
+    src: [ls012-esmo, ls012-news, cosmic313]
+  - title: 新的 HIF-2α 抑制劑 casdatifan
+    stage: phase3
+    text: 一期試驗的 127 名多次治療失敗病人中，31% 腫瘤明顯縮小，沒有惡化的時間中位數 12.2 個月，因藥物副作用停藥的有 3%，常見的是貧血和血氧過低。這些數字沒有對照組。三期試驗把它加在 cabozantinib 上，和單用 cabozantinib 比較，計畫收 720 人，台灣也有試驗點，預計 2028 年有主要結果。
+    src: [casdatifan, nct07011719]
+  - title: 替非亮細胞型找專屬治療
+    stage: phase3
+    text: 這群病人過去很少進大型試驗。SUNNIFORECAST 二期隨機試驗收 309 人，nivolumab 加 ipilimumab 的一年存活率 78%，標準治療 68%，但整體存活的差距不顯著。三期方面，SAMETA 測試 savolitinib 加 durvalumab 治療 MET 驅動的乳突型，STELLAR-304 測試 zanzalintinib 加 nivolumab，都已收滿，等待結果。
+    src: [sunniforecast, sameta, stellar304]
+  - title: 用正子造影分辨腫瘤是不是亮細胞型
+    stage: review
+    text: 切下來的腎臟腫塊，有不少其實是良性。鋯-89 標記的抗體 girentuximab 會抓住 CAIX 這種細胞表面的蛋白質，九成以上的亮細胞型都有它，手術前照正子造影就可能分辨。三期試驗 ZIRCON 達到目標，但美國 FDA 曾退回申請。公司已經補件重送，希望 2027 年核准。同一個抗體換上鎦-177 當治療藥，也在做三期試驗。
+    src: [zircaix, zircon-re, luteon, eau-dx]
+genes:
+  - symbol: VHL
+    text: 平常清除 HIF。亮細胞型多半有它的變化；遺傳到變異會造成 VHL 症候群，一生得腎癌的機會約 30% 到 40%。
+    src: [eau-epi, eau-her]
+  - symbol: PBRM1
+    text: 和 VHL 一樣在第 3 號染色體短臂上，是亮細胞型常見的抑癌基因變化，影響 DNA 的收納方式。
+    src: [eau-epi, tcga-ccrcc]
+  - symbol: BAP1
+    text: 同樣位於 3p 的抑癌基因。遺傳到變異也會提高腎癌風險。
+    src: [eau-epi, eau-her]
+  - symbol: SETD2
+    text: 位於 3p，負責在染色體上做記號。失去它時，亮細胞型的 DNA 甲基化會大範圍改變。
+    src: [eau-epi, tcga-ccrcc]
+  - symbol: MET
+    text: 細胞表面的生長開關，和典型的乳突型有關。遺傳到變異會造成遺傳性乳突型腎癌。
+    src: [tcga-prcc, eau-her]
+  - symbol: FH
+    text: 參與細胞產生能量。缺少它的腎癌少見但惡性度高，常帶有遺傳性。
+    src: [tcga-prcc, eau-her]
+registry: 腎
+trials:
+  cond: renal cell carcinoma
+companies: [merck-msd, bristol-myers-squibb, eisai, pfizer, novartis]
+related: [upper-tract-urothelial-cancer, bladder-cancer, wilms-tumor, pheochromocytoma]
+glossary: [checkpoint-inhibitor, kinase-inhibitor, targeted-therapy, immunotherapy, progression-free-survival, overall-survival, complete-response-letter]
+sources:
+  - key: pdq
+    title: Renal Cell Cancer Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/kidney/hp/kidney-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-05-13'
+    accessed: '2026-12-25'
+  - key: pdq-patient
+    title: Renal Cell Cancer Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/kidney/patient/kidney-treatment-pdq
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: eau-epi
+    title: 'EAU Guidelines on Renal Cell Carcinoma: Epidemiology, Aetiology and Pathology'
+    publisher: 歐洲泌尿科醫學會（EAU）
+    url: https://uroweb.org/guidelines/renal-cell-carcinoma/chapter/epidemiology-aetiology-and-pathology
+    type: association
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: eau-dx
+    title: 'EAU Guidelines on Renal Cell Carcinoma: Diagnostic Evaluation'
+    publisher: 歐洲泌尿科醫學會（EAU）
+    url: https://uroweb.org/guidelines/renal-cell-carcinoma/chapter/diagnostic-evaluation
+    type: association
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: eau-tx
+    title: 'EAU Guidelines on Renal Cell Carcinoma: Disease Management'
+    publisher: 歐洲泌尿科醫學會（EAU）
+    url: https://uroweb.org/guidelines/renal-cell-carcinoma/chapter/disease-management
+    type: association
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: eau-prog
+    title: 'EAU Guidelines on Renal Cell Carcinoma: Prognostic Factors'
+    publisher: 歐洲泌尿科醫學會（EAU）
+    url: https://uroweb.org/guidelines/renal-cell-carcinoma/chapter/prognostic-factors
+    type: association
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: eau-her
+    title: 'EAU Guidelines on Renal Cell Carcinoma: Hereditary and Syndrome Specific RCC'
+    publisher: 歐洲泌尿科醫學會（EAU）
+    url: https://uroweb.org/guidelines/renal-cell-carcinoma/chapter/hereditary-and-syndrome-specific-rcc
+    type: association
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: eau-adj
+    title: 2026 Updated EAU Guidelines on the Use of Adjuvant Immune Checkpoint Inhibitor Combination Therapy for Renal Cell Carcinoma
+    publisher: European Urology
+    url: https://pubmed.ncbi.nlm.nih.gov/43234680/
+    type: paper
+    lang: en
+    published: '2026-12-23'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: mohw-death
+    title: 國人死亡人數連續3年下降 十大死因中6項死因人數、死亡率都減少
+    publisher: 衛生福利部
+    url: https://mohw.gov.tw/cp-16-86970-1.html
+    type: government
+    lang: zh-TW
+    published: '2026-06-22'
+    accessed: '2026-12-25'
+    note: 內文列出目前可篩檢的癌症。
+  - key: seer
+    title: 'Cancer Stat Facts: Kidney and Renal Pelvis Cancer'
+    publisher: 美國國家癌症研究所 SEER
+    url: https://seer.cancer.gov/statfacts/html/kidrp.html
+    type: government
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: nhi-931
+    title: 藥品給付規定 9.31 Sunitinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.31
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文。
+  - key: nhi-941
+    title: 藥品給付規定 9.41 Pazopanib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.41
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文。
+  - key: nhi-974
+    title: 藥品給付規定 9.74 Cabozantinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.74
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文。
+  - key: nhi-969
+    title: 藥品給付規定 9.69 免疫檢查點抑制劑（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.69
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文。健保署 2026-12-15 又公告修訂，2027 年 1 月 1 日生效；網頁所附的新條文只改續用條件，沒有新增腎細胞癌的用途。
+  - key: kn564
+    title: Overall Survival with Adjuvant Pembrolizumab in Renal-Cell Carcinoma
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/38631003/
+    type: paper
+    lang: en
+    published: '2024-04-18'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: cm214
+    title: 'Nivolumab plus ipilimumab versus sunitinib for first-line treatment of advanced renal cell carcinoma: final analysis of efficacy and safety from the phase III CheckMate 214 trial'
+    publisher: Annals of Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/41786248/
+    type: paper
+    lang: en
+    published: '2026-07'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: cm9er
+    title: Final analysis of nivolumab plus cabozantinib for advanced renal cell carcinoma from the randomized phase III CheckMate 9ER trial
+    publisher: Annals of Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/40998092/
+    type: paper
+    lang: en
+    published: '2026-01'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: fda-ls005
+    title: FDA approves belzutifan for advanced renal cell carcinoma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-belzutifan-advanced-renal-cell-carcinoma
+    type: regulator
+    lang: en
+    published: '2023-12-14'
+    accessed: '2026-12-25'
+  - key: fda-ls022
+    title: FDA approves belzutifan with pembrolizumab for adjuvant treatment of renal cell carcinoma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-belzutifan-pembrolizumab-adjuvant-treatment-renal-cell-carcinoma
+    type: regulator
+    lang: en
+    published: '2026-06-12'
+    accessed: '2026-12-25'
+  - key: ls022-nejm
+    title: Adjuvant Pembrolizumab plus Belzutifan for Renal-Cell Carcinoma
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/42384869/
+    type: paper
+    lang: en
+    published: '2026-07-02'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: fda-ls011
+    title: FDA approves belzutifan in combination with lenvatinib for advanced renal cell carcinoma with a clear cell component
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-belzutifan-combination-lenvatinib-advanced-renal-cell-carcinoma-clear-cell-component
+    type: regulator
+    lang: en
+    published: '2026-09-24'
+    accessed: '2026-12-25'
+  - key: ls011-final
+    title: 'Final prespecified analysis of the phase III LITESPARK-011 study: belzutifan plus lenvatinib versus cabozantinib for advanced renal cell carcinoma after anti-PD-(L)1 therapy'
+    publisher: Annals of Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42927855/
+    type: paper
+    lang: en
+    published: '2026-10-25'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: ls012-esmo
+    title: 'LITESPARK-012 at ESMO 2026: Belzutifan or Quavonlimab Plus Pembrolizumab and Lenvatinib in Advanced RCC'
+    publisher: OncoDaily
+    url: https://oncodaily.com/genitourinary-oncology/litespark-012
+    type: news
+    lang: en
+    published: 2026-10
+    accessed: '2026-12-25'
+  - key: ls012-news
+    title: LITESPARK-012 trial misses dual primary end points in advanced ccRCC
+    publisher: Urology Times
+    url: https://www.urologytimes.com/view/litespark-012-trial-misses-dual-primary-end-points-in-advanced-ccrcc
+    type: news
+    lang: en
+    published: '2026-04-21'
+    accessed: '2026-12-25'
+  - key: cosmic313
+    title: 'Cabozantinib plus nivolumab and ipilimumab in previously untreated, advanced renal cell carcinoma: final results and biomarker analyses from the phase III COSMIC-313 study'
+    publisher: Annals of Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/41720427/
+    type: paper
+    lang: en
+    published: '2026-06'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: casdatifan
+    title: Casdatifan shows durable response linked to HIF-2α biology in kidney cancer
+    publisher: Nature
+    url: https://pubmed.ncbi.nlm.nih.gov/42386974/
+    type: paper
+    lang: en
+    published: '2026-08'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: nct07011719
+    title: Casdatifan 加 cabozantinib 的三期試驗（NCT07011719）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07011719
+    type: registry
+    lang: en
+    published: '2026-12-02'
+    accessed: '2026-12-25'
+  - key: sunniforecast
+    title: Prospective randomized phase-II trial of ipilimumab/nivolumab versus standard of care in non-clear cell renal cell cancer - results of the SUNNIFORECAST trial
+    publisher: Annals of Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/40180121/
+    type: paper
+    lang: en
+    published: '2025-07'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: sameta
+    title: SAMETA（NCT05043090）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05043090
+    type: registry
+    lang: en
+    published: '2026-10-21'
+    accessed: '2026-12-25'
+  - key: stellar304
+    title: STELLAR-304（NCT05678673）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05678673
+    type: registry
+    lang: en
+    published: '2026-07-29'
+    accessed: '2026-12-25'
+  - key: zircaix
+    title: Telix resubmits BLA for TLX250-Px to FDA
+    publisher: Applied Radiology
+    url: https://www.appliedradiology.com/news/telix-resubmits-bla-for-tlx250-px-to-fda
+    type: news
+    lang: en
+    published: '2026-12-17'
+    accessed: '2026-12-25'
+  - key: zircon-re
+    title: 'Performance of [89Zr]girentuximab PET/CT in Predicting the Presence of Any Renal Malignancy: A Reanalysis of the ZIRCON Trial'
+    publisher: European Urology
+    url: https://pubmed.ncbi.nlm.nih.gov/42025513/
+    type: paper
+    lang: en
+    published: '2026-10'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: luteon
+    title: LUTEON（NCT07197580）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07197580
+    type: registry
+    lang: en
+    published: '2026-12-08'
+    accessed: '2026-12-25'
+  - key: tcga-ccrcc
+    title: Comprehensive molecular characterization of clear cell renal cell carcinoma
+    publisher: Nature
+    url: https://pubmed.ncbi.nlm.nih.gov/23792563/
+    type: paper
+    lang: en
+    published: '2013-07-04'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+  - key: tcga-prcc
+    title: Comprehensive Molecular Characterization of Papillary Renal-Cell Carcinoma
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/26536169/
+    type: paper
+    lang: en
+    published: '2016-01-14'
+    accessed: '2026-12-25'
+    note: 讀取的是 PubMed 摘要。
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-6
+  checkedBy: cancer-checker-6
+  checkedOn: '2026-12-25'
+  notes: 重查 37 筆來源。寫明 LITESPARK-012 是三組、belzutifan 和 everolimus 的中位惡化時間相同；補上 nivolumab 加 cabozantinib 的副作用與預防方法中的運動；確認健保 9.69 的 2027 年新條文沒有新增用途。

@@ -1,0 +1,465 @@
+kind: cancer
+nameZh: 骨髓增生性腫瘤
+nameEn: Myeloproliferative neoplasms
+aliases: [MPN, 骨髓增殖性腫瘤, 真性紅血球增多症, 原發性血小板過多症, 骨髓纖維化]
+group: blood-lymph
+depth: full
+codes:
+  icd10: [D45, D47.1, D47.3, D47.4]
+  orpha: [729, 3318, 824]
+spot: m-full-marrow
+picture: spleen
+oneLiner: 骨髓做出太多血球的慢性血癌，容易形成血栓，少數惡化成白血病
+summary: 骨髓增生性腫瘤（MPN）是一群慢性的血液癌症，骨髓做出太多血球。最常見的三種是真性紅血球增多症、原發性血小板過多症和骨髓纖維化，前兩種通常進展很慢，治療重點是預防血栓；骨髓纖維化較嚴重，會貧血、脾臟腫大。多數病人有 JAK2、CALR 或 MPL 基因突變。JAK 抑制劑能減輕症狀，但很少能清除癌細胞。現在的研究重點，是找到能直接對付突變細胞的藥。慢性骨髓性白血病也屬於這一類，因為治療完全不同，另外有專頁說明。
+mechanism:
+  text: 一個造血幹細胞出現突變後，生長訊號一直開著，做出太多紅血球、血小板或白血球。血球太多，血液變稠，容易形成血栓；血小板太多時，有時反而容易出血。有些人的骨髓會逐漸長出疤痕一樣的纖維，造血的工作轉到脾臟和肝臟，脾臟因此腫大。
+  src: [mp-pv, mp-et, mp-pmf, pdq-hp]
+types:
+  - name: 真性紅血球增多症（PV）
+    nameEn: Polycythemia vera
+    text: 紅血球太多，血液變稠。幾乎所有人都有 JAK2 突變。治療目標是把血容比（紅血球占血液的比例）壓在 45% 以下。
+    src: [mp-pv, pdq-hp]
+  - name: 原發性血小板過多症（ET）
+    nameEn: Essential thrombocythemia
+    text: 血小板持續太多。約六成有 JAK2 突變，其餘的人多半是 CALR 或 MPL 突變。年輕、沒有血栓病史的人，常常只需要觀察。
+    src: [pdq-hp]
+  - name: 原發性骨髓纖維化（PMF）
+    nameEn: Primary myelofibrosis
+    text: 骨髓長出纖維，造血變差，脾臟腫大，是三種裡最嚴重的。約六成有 JAK2 突變，其餘的人有一半以上帶 CALR 突變。
+    src: [pdq-hp]
+  - name: 纖維化前期
+    nameEn: Prefibrotic primary myelofibrosis
+    text: 血小板也很多，容易和原發性血小板過多症搞混，要靠骨髓切片分辨。它較容易惡化成骨髓纖維化或白血病，也比較容易出血。
+    src: [pdq-hp]
+  - name: 續發性骨髓纖維化
+    nameEn: Post-PV or post-ET myelofibrosis
+    text: 由真性紅血球增多症或原發性血小板過多症演變而來。JAK 抑制劑的用法和原發性骨髓纖維化相同。
+    src: [pdq-hp, tfda]
+  - name: 加速期與急性期
+    nameEn: Accelerated or blast phase
+    text: 芽細胞（還沒長成熟的血球）增加到 10% 以上是加速期，20% 以上等於變成急性白血病。目前沒有標準治療，存活時間中位數只有 3 到 18 個月。
+    src: [pdq-hp]
+causes:
+  - text: 主因是造血幹細胞後天出現的突變，最常見的是 JAK2 基因，其次是 CALR 和 MPL。這些突變讓生長訊號一直開著。它們多半不是遺傳來的，只有少數家族有好幾個人得病。
+    src: [mp-pv, mp-et, pdq-hp]
+  - text: 年紀越大越常見。台灣 2023 年的新病人裡，60 歲以上約占三分之二。
+    src: [hpa-report, seer-mpn]
+  - text: 為什麼會出現這些突變，目前還不清楚。
+    src: [mp-pv]
+signs:
+  - text: 早期常常沒有症狀，做一般抽血檢查時才發現血球太多。
+    src: [pdq-patient]
+  - text: 真性紅血球增多症可能頭痛、左邊肋骨下方脹，或全身發癢，尤其是洗熱水澡之後。血小板過多症可能頭痛，手腳有灼熱、刺痛的感覺。
+    src: [pdq-patient, mp-et]
+  - text: 骨髓纖維化常見疲倦、左邊肋骨下方脹痛、很快就吃飽、發燒、夜間盜汗和體重減輕。
+    src: [pdq-patient, pdq-hp]
+  - text: 有些人是因為中風、心肌梗塞、肺栓塞或腿部靜脈血栓，才發現有這種病。
+    src: [pdq-patient, mp-pv]
+detection:
+  - text: 抽血看紅血球、血小板和白血球的數量，並驗 JAK2、CALR 和 MPL 基因。驗到這些突變，有助於排除其他讓血球變多的原因。
+    src: [pdq-patient, pdq-hp]
+  - text: 骨髓切片看細胞是不是太多、有沒有纖維化，用來分辨是哪一種。也要排除帶有 BCR::ABL1 融合基因的慢性骨髓性白血病。
+    src: [pdq-hp]
+  - text: 醫師接著評估血栓風險和惡化風險，會看年紀、有沒有血栓病史、血球數和症狀。骨髓纖維化還建議加驗更多基因，用來估計預後。
+    src: [pdq-hp, ash-mf]
+numbers:
+  - label: 台灣一年新發生的骨髓增生性腫瘤
+    value: 642 人
+    asOf: '2023'
+    src: hpa-report
+    basis: official
+    note: 男 344 人、女 298 人；不含慢性骨髓性白血病。國健署把這一類計入白血病大類
+  - label: 台灣一年新發生的白血病
+    value: 2,930 人
+    asOf: '2023'
+    src: registry
+    basis: official
+    note: 包含急性、慢性白血病，以及骨髓增生性腫瘤和骨髓增生不良症候群
+  - label: 美國病人存活時間中位數，PV 與 ET
+    value: PV 150 個月、ET 152 個月
+    asOf: '2021'
+    src: seer-mpn
+    basis: study
+    note: 美國 SEER 資料，2000–2021 年診斷的成人
+  - label: 美國病人存活時間中位數，骨髓纖維化
+    value: 48 個月
+    asOf: '2021'
+    src: seer-mpn
+    basis: study
+    note: 原發性骨髓纖維化，美國 SEER 資料，2000–2021 年診斷；2016 年診斷者的 5 年相對存活率是 60.6%
+care:
+  - when: PV：每個人都要做的
+    text: 用放血把血容比壓到 45% 以下，沒有出血問題的人加低劑量阿斯匹靈。隨機試驗證實，這個目標可以減少心血管死亡和嚴重血栓。常放血會缺鐵，症狀也不一定會改善。
+    src: [pdq-hp]
+  - when: PV：血栓風險高
+    text: 60 歲以上或曾有血栓的人，再加上降低血球的藥，常用 hydroxyurea 或干擾素。無效或無法耐受時，可換 ruxolitinib。PROUD-PV 試驗收 257 人，一年後血球完全恢復正常的比例，ropeginterferon 組 43%，hydroxyurea 組 46%，差不多；延續試驗到第 5 年是 72.6% 對 52.6%。
+    src: [nhi-ropeg, pdq-hp]
+  - when: ET：風險低
+    text: 年輕、沒有血栓病史、血小板沒有高到危險程度的人，可以先觀察。一項試驗收 382 名 40 到 59 歲、沒有高風險因素的人，在阿斯匹靈之外加 hydroxyurea，血栓、出血和存活都沒有比較好。
+    src: [pdq-hp]
+  - when: ET：血栓風險高
+    text: 60 歲以上或曾有血栓的人，常用 hydroxyurea，它能減少血栓。無效或無法耐受時，可用 anagrelide 或干擾素。英國的 809 人試驗裡，兩組都吃阿斯匹靈，anagrelide 組的血栓、出血和骨髓纖維化比 hydroxyurea 組多；另一項 259 人的試驗則看不出血栓和出血有差別。
+    src: [pdq-hp]
+  - when: 骨髓纖維化：有症狀或脾臟大
+    text: 沒有症狀、風險低的人先觀察。脾臟腫大或症狀明顯時，用 JAK 抑制劑。兩項試驗合計 528 人，48 週時 ruxolitinib 組的脾臟平均縮小 30% 至 40%，用安慰劑或其他治療的人反而變大；追蹤 5 年時，其中一項的存活明顯較好。貧血明顯的人可以選 momelotinib。
+    src: [pdq-hp, tfda, ash-mf]
+  - when: 骨髓纖維化：高風險
+    text: 體能允許的人，盡早討論異體造血幹細胞移植。這是目前唯一可能治好的方法，但併發症和死亡的風險高，多半用在較年輕、高風險的病人。
+    src: [pdq-hp, ash-mf]
+treatments:
+  - kind: other
+    title: 放血
+    text: 像捐血一樣抽出一些血，讓紅血球變少、血液變稀，用在真性紅血球增多症。反覆放血會造成缺鐵，發癢和脾臟腫大也可能繼續。
+    src: [pdq-hp, pdq-patient]
+  - kind: chemo
+    title: Hydroxyurea
+    text: 口服的化療藥，減少骨髓做血球，是高風險病人常用的第一線藥。會不會增加白血病的風險，長期有爭論，幾項大型研究沒有看到一致的關聯。台灣許可證寫的用途是慢性骨髓性白血病等癌症，沒有列出這三種病。
+    src: [pdq-hp, tfda]
+  - kind: drug
+    title: 長效干擾素
+    text: ropeginterferon alfa-2b 由台灣的藥華醫藥研發，能減少血球，也能降低帶有 JAK2 突變的細胞比例。台灣核准用於真性紅血球增多症，2026 年再增加 hydroxyurea 無效或無法耐受的原發性血小板過多症。可能引發憂鬱、自體免疫和肝臟問題，也常有類似流感的症狀。
+    drugs: [ropeginterferon-alfa-2b]
+    src: [pdq-hp, besremi-label, tfda]
+  - kind: targeted
+    title: JAK 抑制劑
+    text: 擋住一直開著的 JAK 訊號，縮小脾臟，減輕盜汗、發癢和疲倦。台灣有 ruxolitinib、fedratinib 和 momelotinib 三種，都用於中高風險的骨髓纖維化，ruxolitinib 也核准用於 hydroxyurea 無效或無法耐受的真性紅血球增多症。以 ruxolitinib 來說，它不能消除骨髓的纖維，可能讓貧血加重，停藥後症狀會很快回來。
+    src: [pdq-hp, ash-mf, tfda]
+  - kind: targeted
+    title: 兼顧貧血的 momelotinib
+    text: 多數 JAK 抑制劑不能改善貧血，有時還會讓它更嚴重。momelotinib 另外擋住一個叫 ACVR1 的蛋白質，貧血也有改善。MOMENTUM 試驗收 195 名用過 JAK 抑制劑、有症狀又貧血的人，24 週時症狀減半的比例是 25%，用 danazol 的對照組是 9%。較嚴重的貧血（61% 對 75%）和血小板低下（28% 對 26%）仍然常見。
+    src: [momentum, ash-mf, tfda]
+  - kind: drug
+    title: Anagrelide
+    text: 口服藥，專門降低血小板，用在原發性血小板過多症。多半留給 hydroxyurea 無效或無法耐受的人。
+    src: [pdq-hp, surpass, tfda]
+  - kind: drug
+    title: 低劑量阿斯匹靈
+    text: 讓血小板不容易黏在一起。在真性紅血球增多症，雙盲試驗證實可以減少中風、心肌梗塞等血栓，嚴重出血沒有明顯增加。血小板過多症沒有同樣扎實的試驗，要個別衡量。
+    src: [pdq-hp]
+  - kind: transplant
+    title: 異體造血幹細胞移植
+    text: 用捐贈者的造血幹細胞換掉病人的骨髓，是骨髓纖維化唯一可能治好的方法。併發症和死亡的風險都高，所以什麼時候轉介、移植前怎麼準備，是 2026 年美國血液學會指引討論的重點。
+    src: [pdq-hp, ash-mf]
+taiwan:
+  - text: 健保給付 ropeginterferon alfa-2b 給 60 歲以上或曾有血栓、沒有脾臟腫大症狀的真性紅血球增多症病人，還要經常放血、用過其他降血球的藥仍控制不佳，血球也要超過規定的標準。原發性血小板過多症還沒有列入。
+    src: [nhi-ropeg]
+  - text: 骨髓纖維化的 ruxolitinib、fedratinib 和 momelotinib 都有給付，但三種只能擇一，惡化後不能換另一種，限不適合移植、脾臟腫大或有全身症狀的中高風險病人；momelotinib 還要有中到重度貧血。ruxolitinib 用在真性紅血球增多症，不在給付條件裡。
+    src: [nhi-ruxo, nhi-fed, nhi-mome]
+  - text: 健保給付 anagrelide 給確診的原發性血小板過多症，第一次使用要先審查。美國 2026 年核准的 rusfertide，台灣還沒有許可證。
+    src: [nhi-ana, tfda]
+research:
+  - title: 控制鐵質、少放血的 rusfertide
+    stage: new
+    text: 它模仿身體裡管理鐵質的荷爾蒙 hepcidin，讓骨髓拿不到那麼多鐵，紅血球就做得少。VERIFY 三期試驗收 293 名常常要放血的真性紅血球增多症病人，雙盲，第 20 到 32 週不需要放血的比例是 77%，安慰劑組 33%。常見副作用是注射部位反應、貧血和疲倦。美國在 2026 年 8 月 28 日核准，台灣還沒有。
+    src: [verify, fda-rus, tfda]
+  - title: 干擾素擴大到原發性血小板過多症
+    stage: new
+    text: SURPASS ET 三期試驗收 174 名血栓風險高、白血球偏高，而且 hydroxyurea 無效或無法耐受的人，96% 是亞洲人，台灣也參與。追蹤中位數 12.5 個月，第 9 和第 12 個月都達到反應標準的比例，ropeginterferon 是 43%，anagrelide 是 6%；嚴重不良事件也較少（14% 對 30%）。2026 年 6 月台灣最先核准，8 月日本和美國跟進。能不能減少血栓和骨髓纖維化，還要更久才知道。
+    src: [surpass, besremi-drug, pmda, besremi-fda, besremi-label]
+  - title: 只攻擊 CALR 突變細胞的抗體
+    stage: phase3
+    text: 約四分之一到三分之一的 ET 和骨髓纖維化病人帶有 CALR 突變，INCA033989 只認這種細胞。2026 年 12 月公布的一期結果，27 名帶有第一型突變、用較高劑量的 ET 病人，有 26 人血小板穩定下降；用過 JAK 抑制劑的骨髓纖維化病人，36 週時脾臟縮小 35% 以上的占 20%（25 人中 5 人）。兩者都沒有對照組，也還沒有經過同儕審查。ET 的三期試驗已開始收人，預計收 426 人。
+    src: [inca, ct-inca]
+  - title: JAK 抑制劑加第二種藥
+    stage: phase3
+    text: 兩項三期試驗結果很像。pelabresib 加 ruxolitinib（430 人）和 selinexor 加 ruxolitinib（353 人），24 週時脾臟明顯縮小的比例是 65.9% 對 35.2%，以及 49.8% 對 28.0%，都比單用 ruxolitinib 好；但症狀沒有明顯較好，selinexor 組較嚴重的不良事件還較多（70.1% 對 50.0%）。能不能讓人活得更久還不確定。台灣沒有核准這兩種組合，selinexor 的美國仿單（2026 年 5 月版）也沒有列入骨髓纖維化。
+    src: [manifest2, sentry, ajh-mf, xpovio-label, tfda]
+  - title: 失敗的方向：imetelstat 用於骨髓纖維化
+    stage: phase3
+    text: 這種端粒酶抑制劑在另一種血癌 MDS 已經核准。研究人員希望它能延長 JAK 抑制劑失效後的存活，三期試驗 IMpactMF 收了 327 人。2026 年 10 月，獨立委員會判斷不太可能延長存活，藥廠決定停止試驗，詳細數字還沒有公布。
+    src: [impactmf]
+  - title: 新口服藥 bomedemstat
+    stage: phase3
+    text: 擋住一種控制血球生長的蛋白質 LSD1，希望減少血小板並改善症狀。早期試驗看起來有效，現在有兩項三期試驗，分別和 hydroxyurea 以及現有的其他治療比較，各約 300 人，台灣都有試驗點。兩項都已停止收人，主要結果預計 2027 年才有。
+    src: [bomed, ct-bomed1, ct-bomed2]
+genes:
+  - symbol: JAK2
+    text: 傳送造血生長訊號的激酶。突變後一直開著，幾乎所有真性紅血球增多症、約六成的另外兩種病人都有。
+    src: [mp-pv, pdq-hp]
+  - symbol: CALR
+    text: 約四分之一到三分之一的 ET 和骨髓纖維化病人有突變。突變的蛋白質會和血小板生成素的受體結合，打開生長訊號，是新抗體的靶點。
+    src: [inca, inca-mf]
+  - symbol: MPL
+    text: 做出血小板生成素的受體。約 5% 至 10% 的 ET 和骨髓纖維化病人有突變。
+    src: [pdq-hp]
+  - symbol: TET2
+    text: 約 16% 的真性紅血球增多症病人有突變，在疾病裡的角色還不清楚。
+    src: [mp-pv]
+  - symbol: SRSF2
+    text: 在真性紅血球增多症，帶有這個基因突變的人預後較差。
+    src: [pdq-hp]
+trials:
+  cond: Polycythemia Vera OR Essential Thrombocythemia OR Myelofibrosis
+companies: [pharmaessentia, novartis, takeda, gsk, bristol-myers-squibb, merck-msd]
+related: [chronic-myeloid-leukemia, myelodysplastic-syndrome, acute-myeloid-leukemia]
+glossary: [kinase-inhibitor, mutation, target, phase-3, placebo, control-group, double-blind, nhi-taiwan]
+sources:
+  - key: pdq-hp
+    title: Myeloproliferative Neoplasms Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/myeloproliferative/hp/myeloproliferative-neoplasms-treatment
+    type: government
+    published: '2024-09-27'
+    accessed: '2026-12-25'
+  - key: pdq-patient
+    title: Myeloproliferative Neoplasms Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/myeloproliferative/patient/chronic-treatment-pdq
+    type: government
+    published: '2025-05-12'
+    accessed: '2026-12-25'
+  - key: mp-pv
+    title: Polycythemia vera
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/condition/polycythemia-vera/
+    type: government
+    accessed: '2026-12-25'
+  - key: mp-et
+    title: Essential thrombocythemia
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/condition/essential-thrombocythemia/
+    type: government
+    accessed: '2026-12-25'
+  - key: mp-pmf
+    title: Primary myelofibrosis
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/condition/primary-myelofibrosis/
+    type: government
+    accessed: '2026-12-25'
+  - key: ash-mf
+    title: American Society of Hematology 2026 guidelines for the management of myelofibrosis in adults
+    publisher: Blood Advances
+    url: https://pubmed.ncbi.nlm.nih.gov/42873117/
+    type: paper
+    published: '2026-12-08'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: hpa-report
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    published: '2025-12-30'
+    accessed: '2026-12-25'
+    note: 見第 107 頁與第 164～165 頁的年齡別人數
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料（資料集 6399）
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: seer-mpn
+    title: "Incidence, prevalence, and survival outcomes of patients with myeloproliferative neoplasms in the United States: a SEER database analysis, years 2000-2021"
+    publisher: Leukemia
+    url: https://pubmed.ncbi.nlm.nih.gov/42675140/
+    type: paper
+    published: 2026-12
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: besremi-label
+    title: openFDA：Besremi 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22BESREMI%22&limit=1
+    type: regulator
+    published: '2026-08-25'
+    accessed: '2026-12-25'
+  - key: besremi-fda
+    title: openFDA：Besremi 核准紀錄（BLA761166）
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22BLA761166%22
+    type: regulator
+    accessed: '2026-12-25'
+    note: 第 13 號補充申請（療效）2026-08-28 核准
+  - key: besremi-drug
+    title: PharmaEssentia Announces Taiwan Approval of BESREMi for Essential Thrombocythemia, Marking First Global Approval in ET
+    publisher: 藥華醫藥（PharmaEssentia）
+    url: https://hq.pharmaessentia.com/en/press_releasesdetail/PharmaEssentia-Announces-Taiwan-Approval-of-BESREMi-for-Essential-Thrombocythemia-Marking-First-Global-Approval-in-ET
+    type: press-release
+    published: '2026-06-11'
+    accessed: '2026-12-25'
+  - key: pmda
+    title: 承認品目一覧（新医薬品：2026 年 8 月）
+    publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+    url: https://www.pmda.go.jp/files/000283984.pdf
+    type: regulator
+    lang: ja
+    published: 2026-12
+    accessed: '2026-12-25'
+    note: Besremi（ベスレミ）2026-08-24 核准用於原發性血小板過多症
+  - key: surpass
+    title: "Ropeginterferon alfa-2b in hydroxyurea-intolerant or hydroxyurea-refractory essential thrombocythaemia (SURPASS ET)"
+    publisher: The Lancet Haematology
+    url: https://pubmed.ncbi.nlm.nih.gov/41193116/
+    type: paper
+    published: 2025-11
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: momentum
+    title: "Momelotinib versus danazol in symptomatic patients with anaemia and myelofibrosis (MOMENTUM)"
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/36709073/
+    type: paper
+    published: '2023-01-28'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: verify
+    title: "VERIFY: A Phase III Trial of Rusfertide Versus Placebo in Phlebotomy-Dependent Patients With Polycythemia Vera Receiving Standard-of-Care Therapy"
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42868322/
+    type: paper
+    published: '2026-12-10'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: fda-rus
+    title: FDA Approves First Drug of Its Kind for Polycythemia Vera, a Rare Blood Disorder
+    publisher: 美國 FDA
+    url: https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-its-kind-polycythemia-vera-rare-blood-disorder
+    type: regulator
+    published: '2026-08-28'
+    accessed: '2026-12-25'
+  - key: inca
+    title: Incyte Antibody INCA033989 Drives Deep Responses in CALR-Mutant ET, MF
+    publisher: BioPharm International
+    url: https://www.biopharminternational.com/view/incyte-inca033989-deep-responses-calr-mutant-et-mf
+    type: news
+    published: '2026-12-15'
+    accessed: '2026-12-25'
+    note: 報導 ASH 2026 年會公布的一期資料，還沒有經過同儕審查
+  - key: inca-mf
+    title: INCA033989 Is Safe and Produces Spleen, Symptom, Anemia, and Molecular Responses in CALR-Mutated Myelofibrosis
+    publisher: OncLive
+    url: https://www.onclive.com/view/inca033989-is-safe-and-produces-spleen-symptom-anemia-and-molecular-responses-in-calr-mutated-myelofibrosis
+    type: news
+    published: '2026-06-13'
+    accessed: '2026-12-25'
+  - key: ct-inca
+    title: "NCT07623200：A Phase 3 Study of INCA033989 Versus Best Available Therapy in Participants With Essential Thrombocythemia"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07623200
+    type: registry
+    published: '2026-12-11'
+    accessed: '2026-12-25'
+  - key: manifest2
+    title: "Pelabresib plus ruxolitinib for JAK inhibitor-naive myelofibrosis: a randomized phase 3 trial"
+    publisher: Nature Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/40065169/
+    type: paper
+    published: 2025-05
+    accessed: '2026-12-25'
+    note: MANIFEST-2 試驗；讀的是 PubMed 摘要
+  - key: sentry
+    title: "Selinexor Plus Ruxolitinib in Janus Kinase Inhibitor-Naïve Myelofibrosis: Phase III SENTRY Trial"
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42227656/
+    type: paper
+    published: 2026-08
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: ajh-mf
+    title: "New Drugs in Myelofibrosis: Incremental Progress in Symptom Management Without Disease Modification"
+    publisher: American Journal of Hematology
+    url: https://pubmed.ncbi.nlm.nih.gov/42919821/
+    type: paper
+    published: '2026-10-23'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: xpovio-label
+    title: openFDA：Xpovio 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22XPOVIO%22&limit=1
+    type: regulator
+    published: '2026-05-12'
+    accessed: '2026-12-25'
+    note: 適應症沒有列入骨髓纖維化
+  - key: impactmf
+    title: Phase 3 IMpactMF Trial Evaluating Imetelstat in R/R Myelofibrosis Is Discontinued
+    publisher: OncLive
+    url: https://www.onclive.com/view/phase-3-impactmf-trial-evaluating-imetelstat-in-r-r-myelofibrosis-is-discontinued
+    type: news
+    published: '2026-10-28'
+    accessed: '2026-12-25'
+  - key: bomed
+    title: "Bomedemstat, a lysine-specific demethylase 1 (LSD1) inhibitor, in essential thrombocythemia: phase III Shorespan-006 and Shorespan-007"
+    publisher: Future Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/43080067/
+    type: paper
+    published: 2026-10
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: ct-bomed1
+    title: "NCT06079879：Bomedemstat Versus Best Available Therapy in Essential Thrombocythemia（Shorespan-006）"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06079879
+    type: registry
+    published: '2026-10-02'
+    accessed: '2026-12-25'
+  - key: ct-bomed2
+    title: "NCT06456346：Bomedemstat Versus Hydroxyurea in Essential Thrombocythemia（Shorespan-007）"
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06456346
+    type: registry
+    published: '2026-11-20'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: nhi-ropeg
+    title: 藥品給付規定 4.3.5 Ropeginterferon alfa-2b（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/4.3.5
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-ruxo
+    title: 藥品給付規定 9.55 Ruxolitinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.55
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-fed
+    title: 藥品給付規定 9.114 Fedratinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.114
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-mome
+    title: 藥品給付規定 9.127 Momelotinib（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.127
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-ana
+    title: 藥品給付規定 4.3.3 Anagrelide（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/4.3.3
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-10
+  checkedBy: cancer-checker-10
+  checkedOn: '2026-12-25'
+  notes: 補上試驗的收案條件、對照組與副作用，加入與英國試驗不同的 259 人試驗，改正報告頁碼，並為日本核准另立來源。

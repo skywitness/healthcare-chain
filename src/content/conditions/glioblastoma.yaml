@@ -1,0 +1,609 @@
+kind: cancer
+nameZh: 膠質母細胞瘤
+nameEn: Glioblastoma
+aliases:
+  - GBM
+  - 神經膠母細胞瘤
+  - 多形性膠質母細胞瘤
+group: brain-eye
+depth: full
+codes:
+  icd10:
+    - C71
+  orpha:
+    - 360
+spot: m-head-brain
+picture: brain
+oneLiner: 成人最常見的惡性腦瘤，長得快，會滲進正常腦組織，手術切不乾淨
+summary: 膠質母細胞瘤是成人最常見的惡性腦瘤，台灣 2023 年有 401 人確診。癌細胞會滲進周圍的正常腦組織，光靠手術無法治癒，多數會在原處復發。標準治療二十年來變化不大：手術後做放射治療，加上口服化療 temozolomide，有些人再加電場治療。臨床試驗裡，病人存活時間的中位數大約是 14 到 17 個月；連同沒有接受治療的人一起算，美國的統計是 8 個月。免疫藥、標靶藥、提高放射劑量的大型試驗，到 2026 年多數沒有成功。CAR-T 和聚焦超音波還在試驗。
+mechanism:
+  text: 癌細胞可能來自腦裡的神經幹細胞或前驅細胞。它們常多出第 7 號染色體、少掉第 10 號染色體，並改變 TERT、EGFR 等基因，所以不停分裂。腫瘤裡有三到四成是正常細胞，其中的巨噬細胞會壓住免疫反應。癌細胞還會和神經細胞接上突觸，借用腦的訊號來生長。同一顆腫瘤裡的細胞差異很大，一種藥很難全部殺死。
+  src:
+    - sno-eano
+types:
+  - name: 膠質母細胞瘤，IDH 野生型
+    nameEn: Glioblastoma, IDH-wildtype
+    text: 2021 年起，世界衛生組織只把 IDH 基因沒有突變的這一型叫膠質母細胞瘤，都算第 4 級。就算顯微鏡下看起來不兇，只要有 TERT、EGFR 或第 7、10 號染色體的特定變化，也算。
+    src:
+      - who2021
+      - sno-eano
+  - name: 依 MGMT 甲基化區分
+    nameEn: MGMT promoter methylation
+    text: 這是影響用藥的標記，不是另一種病。MGMT 會修補化療造成的損傷。這個基因被甲基化關掉的人，試驗裡存活中位數是 22 到 29 個月；沒有關掉的人是 12 到 14 個月。
+    src:
+      - sno-eano
+  - name: 星狀細胞瘤，IDH 突變型，第 4 級
+    nameEn: Astrocytoma, IDH-mutant, CNS WHO grade 4
+    text: 以前叫「IDH 突變型膠質母細胞瘤」，2021 年改歸到星狀細胞瘤，用藥選擇也可能不同。看早年的統計和研究時，要注意兩種病人可能混在一起。
+    src:
+      - who2021
+      - eano2021
+  - name: 瀰漫性中線膠質瘤，H3 K27 變異
+    nameEn: Diffuse midline glioma, H3 K27-altered
+    text: 長在腦幹、視丘或脊髓，兒童和年輕人較多。很難開刀，以放射治療為主。美國 2025 年加速核准口服藥 dordaviprone，用於帶 H3 K27M 突變、治療後惡化的人；台灣未核准。
+    src:
+      - eano2021
+      - cbtrus
+      - fda-dord
+      - tfda
+causes:
+  - text: 多數病人找不到原因，也沒有癌症家族史。年紀愈大愈常見，男性比女性多。
+    src:
+      - sno-eano
+  - text: 放射線。頭頸部接受過游離輻射，例如放射治療，之後得腦瘤的風險會升高。國際癌症研究機構認定 X 射線和 γ 射線會引起腦瘤。
+    src:
+      - sno-eano
+      - cbtrus
+      - iarc
+  - text: 遺傳。約 5% 的膠質瘤有家族性。李－佛美尼症候群（TP53）、第一型神經纖維瘤病（NF1）和林奇氏症候群等少見疾病，會提高風險。
+    src:
+      - sno-eano
+  - text: 手機目前看來不是原因。世界衛生組織委託的回顧整理 63 篇研究，2024 年的結論是手機使用「很可能不會」增加膠質瘤風險。國際癌症研究機構仍把射頻電磁波列為「證據有限」。
+    src:
+      - rf-review
+      - iarc
+signs:
+  - text: 通常在幾週到幾個月內出現並加重，包括頭痛、意識或思考改變，以及手腳無力等局部神經症狀。約四分之一到三分之一的人，診斷時已經有癲癇發作。
+    src:
+      - sno-eano
+  - text: 美國國家癌症研究所也列出早晨頭痛、嘔吐、視力或說話問題、個性改變和走路不穩。這些症狀也常有別的原因，要靠檢查分辨。
+    src:
+      - pdq-pt
+detection:
+  - text: 目前沒有適合一般人的篩檢。台灣的公費癌症篩檢不包括腦瘤，歐洲指引也認為篩檢對膠質瘤沒有重要作用。
+    src:
+      - hpa-screen
+      - eano2021
+  - text: 首選檢查是打顯影劑的腦部磁振造影（MRI）。典型的樣子是邊緣發亮、中間壞死、周圍水腫。腦轉移癌和淋巴瘤看起來可能很像。
+    src:
+      - sno-eano
+  - text: 確診要取出組織化驗。除了看細胞，還要驗 IDH、TERT、EGFR 和 MGMT，因為診斷名稱和用藥都要看基因結果。
+    src:
+      - sno-eano
+      - who2021
+  - text: 放射治療後的頭三個月，影像上變大不一定是復發。最多四成的人會出現這種「假性惡化」，之後自己穩定或縮小，要再追蹤才能確定。
+    src:
+      - sno-eano
+numbers:
+  - label: 台灣一年新診斷人數
+    value: 401 人
+    asOf: '2023'
+    src: hpa-report
+    note: 男性 221 人、女性 180 人，占腦部惡性腫瘤 742 人的 54%。
+    basis: official
+  - label: 台灣腦部惡性腫瘤診斷年齡中位數
+    value: 59 歲
+    asOf: '2023'
+    src: tw-registry
+    note: 包含膠質母細胞瘤以外的腦部惡性腫瘤，例如低惡性度神經膠質瘤。本頁的趨勢圖也是這個類別。
+    basis: official
+  - label: 美國五年相對存活率
+    value: 7.0%
+    asOf: '2021'
+    src: cbtrus
+    note: 2004–2021 年診斷，所有年齡。15–39 歲 28.5%，40 歲以上 5.6%。同一份統計的存活中位數是 8 個月，包含沒有接受治療的人。
+    basis: official
+  - label: 台灣一年存活率
+    value: 50.3%
+    asOf: '2010'
+    src: tw-us
+    note: 2002–2010 年診斷。同一項研究裡，美國是 37.5%。年代較早，現在的數字可能不同。
+    basis: study
+care:
+  - when: 新診斷，體力好
+    text: 先在安全範圍內盡量切除，再做放射治療，同時服用 temozolomide，之後再單獨用藥一段時間。573 人的試驗裡，三年存活率是 16.0%，只做放射治療的人是 4.4%。美國放射腫瘤學會 2025 年的指引仍建議這樣做，並有條件地建議加上電場治療。
+    src:
+      - pdq-hp
+      - astro2025
+  - when: 高齡或體力較差
+    text: 放射治療改用次數較少的短療程，再加 temozolomide。562 名 65 歲以上病人的試驗裡，存活中位數是 9.3 個月，只做短療程放射治療是 7.6 個月，兩組的生活品質差不多。更虛弱的人，可以依 MGMT 的結果，只選放射治療或只用 temozolomide。
+    src:
+      - elderly
+      - sno-eano
+  - when: 復發
+    text: 沒有公認的標準做法。選項有再次手術、再做放射治療，或用 lomustine、temozolomide、bevacizumab。437 人的試驗裡，lomustine 加上 bevacizumab 讓腫瘤晚 2.7 個月惡化，存活時間卻沒有差別（9.1 和 8.6 個月），嚴重副作用較多。專家共識建議體力好的人考慮臨床試驗。
+    src:
+      - sno-eano
+      - eortc26101
+  - when: 控制症狀，從診斷就開始
+    text: 類固醇能減輕腦水腫，但久用副作用多，所以用能控制症狀的最低量。癲癇發作過的人要用抗癲癇藥；沒有發作過的人，預防性用藥沒有好處。兩到三成的病人會發生靜脈血栓。共識也建議及早加入緩和醫療。
+    src:
+      - sno-eano
+treatments:
+  - kind: surgery
+    title: 手術
+    text: 盡量切除腫瘤，但不造成新的神經損傷。常用導航、手術中 MRI、清醒開顱，或讓腫瘤發螢光的 5-ALA。位置太危險時只做切片。5-ALA（格麗藍）在台灣已核准用於第 3、4 級膠質瘤手術。
+    src:
+      - sno-eano
+      - eano2021
+      - tfda
+  - kind: radiation
+    title: 放射治療
+    text: 照射腫瘤和周圍一圈腦組織，是延長存活的主要治療之一。再提高劑量沒有好處：2026 年公布的三期試驗（298 人），在手術中多照一次，病情沒有惡化的時間是 11.0 個月，沒有多照是 11.4 個月，嚴重癲癇反而較多（13% 和 7%）。
+    src:
+      - sno-eano
+      - eano2021
+      - intrago
+  - kind: chemo
+    title: 口服化療 temozolomide
+    text: 破壞癌細胞的 DNA。MGMT 被甲基化關掉的腫瘤修補能力差，效果較好；沒有關掉的人，幫助可能很小。主要副作用是血球下降，尤其是血小板。台灣已核准。
+    src:
+      - eano2021
+      - sno-eano
+      - tfda
+  - kind: chemo
+    title: 植入式化療薄片 carmustine
+    text: 手術時把含化療藥的薄片放進切除後的空腔。240 人的試驗裡，存活中位數是 13.8 個月，放安慰劑薄片是 11.6 個月；扣掉第 3 級腫瘤的病人後，差別就不明顯。台灣已核准。
+    src:
+      - pdq-hp
+      - eano2021
+      - tfda
+  - kind: device
+    title: 腫瘤電場治療
+    text: 在頭皮貼上電極片，用交流電場干擾癌細胞分裂，每天大部分時間都要戴著。695 人的試驗裡，加上電場治療後存活中位數 20.9 個月，只用 temozolomide 是 16.0 個月；52% 的人頭皮有輕到中度的皮膚反應。對照組沒有戴假裝置，學界對效果仍有爭論。台灣 2023 年核准裝置。
+    src:
+      - ef14
+      - eano2021
+      - tfda-device
+  - kind: targeted
+    title: 抗血管新生藥 bevacizumab
+    text: 擋住腫瘤長新血管，能減輕腦水腫、少用類固醇。用在新診斷或復發的試驗，都沒有延長壽命。台灣核准單獨用於放射治療和 temozolomide 都失敗之後；歐盟沒有核准這個用途。
+    drugs:
+      - bevacizumab
+    src:
+      - pdq-hp
+      - eortc26101
+      - eano2021
+      - tfda
+  - kind: targeted
+    title: 依基因用的標靶藥
+    text: 少數腫瘤帶有可以用藥的變化：BRAF V600E 不到 2%，NTRK 基因融合不到 1%。前者可用 dabrafenib 加 trametinib，後者可用 larotrectinib 或 entrectinib。台灣核准這些藥用於帶有相同變化、符合條件的實體腫瘤。
+    src:
+      - sno-eano
+      - tfda
+taiwan:
+  - text: 健保給付 temozolomide，用於新診斷的膠質母細胞瘤，以及手術或放射治療後復發的膠質母細胞瘤、退行性星狀細胞瘤和退行性寡樹突膠質細胞瘤，都要事前審查。
+    src:
+      - nhi-tmz
+  - text: 健保也給付 bevacizumab，限成人復發、放射治療和 temozolomide 都失敗後單獨使用。每次再申請，都要附上影像證明沒有惡化。
+    src:
+      - nhi-bev
+  - text: 植入式的 carmustine 薄片，健保只列出復發時手術使用，要事前審查，而且不能和 temozolomide 一起用。條文沒有列出新診斷的病人。
+    src:
+      - nhi-gliadel
+  - text: 國外復發時常用的口服化療藥 lomustine，在台灣已沒有有效的許可證。
+    src:
+      - tfda
+      - sno-eano
+research:
+  - title: 免疫檢查點抑制劑：目前失敗
+    stage: phase2
+    text: NRG-BN007 收了 159 位 MGMT 沒有甲基化的新病人，放射治療時搭配兩種免疫藥（ipilimumab 加 nivolumab），或搭配 temozolomide。病情沒有惡化的時間中位數是 7.7 和 8.5 個月，免疫藥沒有比較好，原本的第三期因此取消。可能的原因是腫瘤突變少，裡面又有很多壓制免疫的細胞。研究者改試在手術前就用藥，二期試驗 GIANT 從 2025 年 11 月開始收案，預計約 92 人。
+    src:
+      - bn007
+      - sno-eano
+      - giant
+  - title: 電場治療提早，或再加免疫藥
+    stage: phase3
+    text: TRIDENT 試驗（981 人）把電場治療提早到放射治療期間就開始。2026 年 6 月廠商公布初步結果：存活中位數 17.7 個月，照原來的時間開始是 17.5 個月，沒有達到目標。另一項三期試驗 EF-41 比較電場治療加 temozolomide 時，再加 pembrolizumab 或安慰劑，規模約 741 人，預計 2029 年有主要結果。
+    src:
+      - trident
+      - ef41
+  - title: CAR-T：直接注入腦中
+    stage: phase1
+    text: 改造病人自己的 T 細胞去認癌細胞。一項試驗同時瞄準 EGFR 和 IL-13Rα2，13 名可以測量腫瘤的復發病人裡，8 人腫瘤變小，但只有 1 人縮小到算得上有效；病情沒有惡化的時間中位數只有 1.9 個月，18 人中有 10 人出現第 3 級（嚴重）神經毒性。2026 年另一項瞄準 B7-H3 的試驗有 15 人，存活中位數 19.1 個月，1 人腫瘤完全消失。兩項都沒有對照組。
+    src:
+      - cart-egfr
+      - cart-b7h3
+  - title: 用聚焦超音波打開血腦屏障
+    stage: phase3
+    text: 血腦屏障會擋住大部分藥物。北美一項試驗在病人服用 temozolomide 期間，用超音波加微小氣泡暫時打開屏障，34 名新診斷病人的存活中位數是 31.3 個月，但沒有對照組，不能證明是超音波的功勞。台灣的浩宇生醫正在做關鍵試驗，預計收 32 名復發病人，隨機比較 bevacizumab 加不加超音波。
+    src:
+      - fus
+      - navifus
+  - title: 同時測多種藥的平台試驗
+    stage: phase3
+    text: GBM AGILE 讓多種新藥共用一個對照組。第一個受測的 regorafenib 在 2026 年公布，新診斷和復發病人都沒有活得更久，副作用更多，美國的治療指引已把它刪除。PARP 抑制劑 niraparib 則在另一項三期試驗和 temozolomide 比較，約 450 名 MGMT 沒有甲基化的新病人，預計 2027 年底有主要結果。
+    src:
+      - agile
+      - gliofocus
+  - title: 硼中子捕獲治療（BNCT）
+    stage: phase2
+    text: 先注射會聚在腫瘤裡的含硼藥物，再用中子照射。日本二期試驗的復發病人，存活中位數 19.2 個月，沒有對照組。台灣的回顧研究配對比較 98 人，bevacizumab 再加上 BNCT，腫瘤晚一點惡化（5.3 和 3.7 個月），但沒有活得更久。台灣的照射設備已有醫材許可證，含硼藥物還在試驗，中國醫藥大學附設醫院的一／二期試驗預計收 10 名惡性腦瘤病人。
+    src:
+      - bnct-jp
+      - bnct-psm
+      - bnct-tw
+      - tfda-device
+      - tfda
+genes:
+  - symbol: TERT
+    text: 約 75% 的腫瘤在這個基因的開關區有突變，是診斷標準之一。
+    src:
+      - sno-eano
+      - who2021
+  - symbol: EGFR
+    text: 約四成的腫瘤有很多份拷貝，也是診斷標準之一。針對它的標靶藥和疫苗，到目前都沒有成功。
+    src:
+      - sno-eano
+      - who2021
+  - symbol: MGMT
+    text: 做出修補 DNA 的蛋白質。基因被甲基化關掉時，temozolomide 的效果較好。
+    src:
+      - sno-eano
+  - symbol: IDH1
+    text: 沒有突變才叫膠質母細胞瘤；有突變的歸到星狀細胞瘤或寡樹突膠質細胞瘤。
+    src:
+      - who2021
+  - symbol: PTEN
+    text: 生長訊號的煞車，約三成的腫瘤少掉或突變。
+    src:
+      - sno-eano
+  - symbol: CDKN2A
+    text: 細胞分裂的煞車，約六成的腫瘤少掉這個基因。
+    src:
+      - sno-eano
+  - symbol: TP53
+    text: 約三成的腫瘤有變化。天生帶有突變的人（李－佛美尼症候群）風險較高。
+    src:
+      - sno-eano
+  - symbol: BRAF
+    text: V600E 突變少見，但有藥可用。
+    src:
+      - sno-eano
+registry: 腦
+trials:
+  cond: Glioblastoma
+companies:
+  - navifus
+  - heron-neutron
+  - roche
+  - merck-msd
+related:
+  - low-grade-glioma
+  - meningioma
+  - cns-lymphoma
+  - medulloblastoma
+  - pituitary-tumor
+glossary:
+  - chemotherapy
+  - targeted-therapy
+  - checkpoint-inhibitor
+  - car-t
+  - biomarker
+  - clinical-trial
+  - control-group
+  - overall-survival
+  - progression-free-survival
+  - accelerated-approval
+  - nhi-taiwan
+sources:
+  - key: sno-eano
+    title: 'Glioblastoma in adults: A Society for Neuro-Oncology (SNO) and European Society of Neuro-Oncology (EANO) consensus review on current management and future directions'
+    publisher: Neuro-Oncology
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12908567/
+    type: paper
+    lang: en
+    published: 2025-11
+    accessed: '2026-12-25'
+  - key: who2021
+    title: 'The 2021 WHO Classification of Tumors of the Central Nervous System: a summary'
+    publisher: Neuro-Oncology
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8328013/
+    type: paper
+    lang: en
+    published: 2021-08
+    accessed: '2026-12-25'
+  - key: eano2021
+    title: EANO guidelines on the diagnosis and treatment of diffuse gliomas of adulthood
+    publisher: Nature Reviews Clinical Oncology
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7904519/
+    type: paper
+    lang: en
+    published: 2021-03
+    accessed: '2026-12-25'
+  - key: cbtrus
+    title: 'CBTRUS Statistical Report: Primary Brain and Other Central Nervous System Tumors Diagnosed in the United States in 2018-2022'
+    publisher: Neuro-Oncology（美國腦瘤中央登記處 CBTRUS）
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12527013/
+    type: paper
+    lang: en
+    published: '2025-10-14'
+    accessed: '2026-12-25'
+    note: 存活率取自表 13（2004–2021 年診斷，美國 43 個癌症登記處）
+  - key: fda-dord
+    title: FDA grants accelerated approval to dordaviprone for diffuse midline glioma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-dordaviprone-diffuse-midline-glioma
+    type: regulator
+    lang: en
+    published: '2025-08-06'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+    note: 查成分英文名，只算沒有註銷的許可證
+  - key: iarc
+    title: List of classifications by cancer sites with sufficient or limited evidence in humans, IARC Monographs
+    publisher: 國際癌症研究機構（IARC）
+    url: https://monographs.iarc.who.int/wp-content/uploads/2019/07/Classifications_by_cancer_site.pdf
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: rf-review
+    title: 'The effect of exposure to radiofrequency fields on cancer risk in the general and working population: A systematic review of human observational studies'
+    publisher: Environment International
+    url: https://pubmed.ncbi.nlm.nih.gov/39241333/
+    type: paper
+    lang: en
+    published: 2024-09
+    accessed: '2026-12-25'
+    note: 世界衛生組織委託的系統性回顧；以 NCBI E-utilities 讀取摘要
+  - key: pdq-pt
+    title: Adult Central Nervous System Tumors Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/brain/patient/adult-brain-treatment-pdq
+    type: government
+    lang: en
+    published: '2026-10-14'
+    accessed: '2026-12-25'
+  - key: hpa-screen
+    title: 癌症篩檢介紹(乳癌、子宮頸癌、大腸癌、口腔癌、肺癌)
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/List.aspx?nodeid=211
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: hpa-report
+    title: 112 年癌症登記報告
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+    note: 組織形態人數：腦部見第 97 頁，腦膜、脊髓見第 99 頁，其他內分泌腺見第 103 頁
+  - key: tw-registry
+    title: 衛生福利部國民健康署癌症登記資料（1979–2023）
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: tw-us
+    title: Comparative Brain and Central Nervous System Tumor Incidence and Survival between the United States and Taiwan Based on Population-Based Registry
+    publisher: Frontiers in Public Health
+    url: https://pubmed.ncbi.nlm.nih.gov/27493936/
+    type: paper
+    lang: en
+    published: '2016-07-21'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: pdq-hp
+    title: Central Nervous System Tumors Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/brain/hp/adult-brain-treatment-pdq
+    type: government
+    lang: en
+    published: '2025-03-28'
+    accessed: '2026-12-25'
+  - key: astro2025
+    title: 'Radiation Therapy for WHO Grade 4 Adult-Type Diffuse Glioma: An ASTRO Clinical Practice Guideline'
+    publisher: Practical Radiation Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/40578479/
+    type: paper
+    lang: en
+    published: '2025-06-25'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: elderly
+    title: Short-Course Radiation plus Temozolomide in Elderly Patients with Glioblastoma
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/28296618/
+    type: paper
+    lang: en
+    published: '2017-03-16'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: eortc26101
+    title: Lomustine and Bevacizumab in Progressive Glioblastoma
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/29141164/
+    type: paper
+    lang: en
+    published: '2017-11-16'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: intrago
+    title: 'Dose escalation with intraoperative radiotherapy in newly diagnosed glioblastoma (INTRAGO-II): an open-label, multicentre, randomised, controlled, phase 3 trial'
+    publisher: The Lancet Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/42372746/
+    type: paper
+    lang: en
+    published: 2026-07
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: ef14
+    title: 'Effect of Tumor-Treating Fields Plus Maintenance Temozolomide vs Maintenance Temozolomide Alone on Survival in Patients With Glioblastoma: A Randomized Clinical Trial'
+    publisher: JAMA
+    url: https://pubmed.ncbi.nlm.nih.gov/29260225/
+    type: paper
+    lang: en
+    published: '2017-12-19'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: tfda-device
+    title: 醫療器材許可證資料集
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.fda.gov.tw/data/opendata/export/68/csv
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+    note: 愛普盾腫瘤電場治療裝置：衛部醫器輸字第 036258 號。貝努中子放射照射系統：衛部醫器製字第 008196 號
+  - key: nhi-tmz
+    title: 藥品給付規定 9.25 Temozolomide
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.25
+    type: law
+    lang: zh-TW
+    published: '2022-09-01'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文；條文最新修訂為 2022-09-01
+  - key: nhi-bev
+    title: 藥品給付規定 9.37 Bevacizumab
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.37
+    type: law
+    lang: zh-TW
+    published: '2025-10-01'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文；膠質母細胞瘤的條文自 2012-05-01 起沒有修訂
+  - key: nhi-gliadel
+    title: 藥品給付規定 9.35 carmustine 植入劑
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.35
+    type: law
+    lang: zh-TW
+    published: '2011-02-01'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文；條文最新修訂為 2011-02-01
+  - key: bn007
+    title: 'Dual Immune Check Point Blockade in MGMT-Unmethylated Newly Diagnosed Glioblastoma: NRG Oncology BN007, a Randomized Phase II/III Clinical Trial'
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/40779733/
+    type: paper
+    lang: en
+    published: '2025-08-08'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: giant
+    title: Trial of Glioblastoma Immunotherapy Advancement With Nivolumab and Relatlimab (GIANT)（NCT06816927）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06816927
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: trident
+    title: Early TTFields Use Is Safe, Feasible, But Provides No OS Advantage in Newly Diagnosed Glioblastoma
+    publisher: OncLive
+    url: https://www.onclive.com/view/early-ttfields-use-is-safe-feasible-but-provides-no-os-advantage-in-newly-diagnosed-glioblastoma
+    type: news
+    lang: en
+    published: '2026-06-19'
+    accessed: '2026-12-25'
+    note: 轉述 Novocure 公布的 TRIDENT 三期試驗主要結果
+  - key: ef41
+    title: 'EF-41/KEYNOTE D58: Phase 3 Study of Optune Concomitant With Temozolomide Plus Pembrolizumab in Newly Diagnosed Glioblastoma（NCT06556563）'
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06556563
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: cart-egfr
+    title: 'Intracerebroventricular bivalent CAR T cells targeting EGFR and IL-13Rα2 in recurrent glioblastoma: a phase 1 trial'
+    publisher: Nature Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/40451950/
+    type: paper
+    lang: en
+    published: '2025-06-01'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: cart-b7h3
+    title: 'Intracranial delivery of B7-H3-targeting CAR-T cells for recurrent glioblastoma: a phase 1 trial'
+    publisher: Nature Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/42562965/
+    type: paper
+    lang: en
+    published: '2026-08-06'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: fus
+    title: 'Microbubble-enhanced transcranial focused ultrasound with temozolomide for patients with high-grade glioma (BT008NA): a multicentre, open-label, phase 1/2 trial'
+    publisher: The Lancet Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/41308679/
+    type: paper
+    lang: en
+    published: 2025-12
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: navifus
+    title: A Prospective Pivotal Study to Evaluate the Efficacy and Safety of Bevacizumab With or Without Microbubble-mediated Focused Ultrasound in Recurrent Glioblastoma（NCT06496971）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06496971
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: agile
+    title: 'Evaluation of Regorafenib in Newly Diagnosed and Recurrent Glioblastoma: GBM AGILE Phase II/III Bayesian Randomized Platform Trial'
+    publisher: Journal of Clinical Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/41980234/
+    type: paper
+    lang: en
+    published: '2026-04-14'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: gliofocus
+    title: A Study Comparing Niraparib With Temozolomide in Adult Participants With Newly-diagnosed, MGMT Unmethylated Glioblastoma（NCT06388733）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06388733
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: bnct-jp
+    title: 'Extended follow-up of recurrent glioblastoma patients treated with boron neutron capture therapy (BNCT): Long-term survival from a Phase II trial (JG002)'
+    publisher: Applied Radiation and Isotopes
+    url: https://pubmed.ncbi.nlm.nih.gov/40865370/
+    type: paper
+    lang: en
+    published: '2025-08-22'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: bnct-psm
+    title: 'Boron neutron capture therapy plus bevacizumab versus bevacizumab alone in recurrent glioblastoma: A propensity score-matched analysis'
+    publisher: Neuro-Oncology Advances
+    url: https://pubmed.ncbi.nlm.nih.gov/42137821/
+    type: paper
+    lang: en
+    published: '2026-01-23'
+    accessed: '2026-12-25'
+    note: 以 NCBI E-utilities 讀取摘要
+  - key: bnct-tw
+    title: A Study of the Boron Neutron Capture Therapy (BNCT) Using B10 L-BPA in Malignant Brain Tumors（NCT07003139）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07003139
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-12
+  checkedBy: cancer-checker-12
+  checkedOn: '2026-12-25'
+  notes: 補上美國全體病人的存活中位數、CAR-T 只有 1 人算有效、健保對 carmustine 薄片的限制；標明 TRIDENT 是廠商初步結果、BNCT 配對研究來自台灣。

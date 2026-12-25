@@ -1,0 +1,174 @@
+---
+/** 首頁主視覺：透明的人體，周圍是本站會講到的東西（抗體、DNA、T 細胞、病毒載體…），加上六個入口。 */
+import OrganPicture from '../anatomy/OrganPicture.astro';
+import SegmentArt from '../plates/SegmentArt.astro';
+import type { SegmentId } from '../../lib/collections';
+import { molUrl, MOLECULES, type MoleculeId } from '../plates/library';
+interface Door {
+  href: string;
+  title: string;
+  text: string;
+  /** a library picture (organ id or molecule id) or a segment drawing */
+  organ?: string;
+  mol?: MoleculeId;
+  seg?: SegmentId;
+}
+interface Props {
+  /** the title in phrases: a line only breaks between them */
+  title: readonly string[];
+  lede: string;
+  doors: readonly Door[];
+}
+const { title, lede, doors } = Astro.props;
+const things: { mol?: MoleculeId; organ?: string; x: number; y: number; w: number; r: number; d: number }[] = [
+  { organ: 'helix', x: 78, y: 12, w: 62, r: -68, d: 0 },
+  { mol: 'antibody', x: 8, y: 13, w: 21, r: 12, d: 1.2 },
+  { organ: 'cell-t', x: 3, y: 58, w: 25, r: 0, d: 2.1 },
+  { mol: 'aav', x: 88, y: 55, w: 19, r: 0, d: 0.6 },
+  { mol: 'glp1-receptor', x: 91, y: 82, w: 13, r: 18, d: 1.7 },
+  { organ: 'cell-red', x: 14, y: 88, w: 15, r: -14, d: 2.8 },
+  { mol: 'hemoglobin', x: 20, y: 36, w: 9, r: 0, d: 3.1 },
+  { organ: 'virus', x: 74, y: 93, w: 12, r: 0, d: 1.4 },
+];
+---
+
+<section class="hh">
+  <div class="container hh__in">
+    <div class="hh__text">
+      <h1>{title.map((t) => <span>{t}</span>)}</h1>
+      <p>{lede}</p>
+      <nav aria-label="從這裡開始">
+        <ul>
+          {doors.map((d) => (
+            <li>
+              <a href={d.href}>
+                <i aria-hidden="true">{d.organ ? <OrganPicture id={d.organ} alt="" eager /> : d.mol ? <img src={molUrl(d.mol)} alt="" /> : <SegmentArt id={d.seg!} />}</i>
+                <span><b>{d.title}</b><small>{d.text}</small></span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    </div>
+    <div class="hh__art" aria-hidden="true">
+      <div class="hh__body"><OrganPicture id="hero-body" alt="" eager /></div>
+      {things.map((t) => (
+        <div class="hh__x" style={`left:${t.x}%;top:${t.y}%;width:${t.w}%;--r:${t.r}deg;--d:${-t.d}s`}>
+          {t.mol ? <img src={molUrl(t.mol)} width={Math.round(MOLECULES[t.mol].w * 30)} height={Math.round(MOLECULES[t.mol].h * 30)} alt="" decoding="async" /> : <OrganPicture id={t.organ!} alt="" eager />}
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .hh {
+    overflow: hidden;
+    background: var(--plate-bg);
+  }
+  .hh__in {
+    display: grid;
+    gap: var(--space-6);
+    padding-block: var(--space-7) 0;
+  }
+  h1 {
+    font-size: clamp(2.1rem, 1.3rem + 3.2vw, 3.8rem);
+    line-height: 1.25;
+    letter-spacing: 0;
+    text-wrap: balance;
+  }
+  .hh__text > p {
+    max-inline-size: 32em;
+    margin-block: var(--space-4) var(--space-6);
+    font-size: var(--fs-l);
+    line-height: 1.8;
+  }
+  ul {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-2) var(--space-5);
+    margin: 0 0 var(--space-5);
+    padding: 0;
+    list-style: none;
+  }
+  li a {
+    display: grid;
+    grid-template-columns: 3.4rem 1fr;
+    gap: var(--space-3);
+    align-items: center;
+    block-size: 100%;
+    padding-block: var(--space-2);
+    color: var(--c-fg);
+    text-decoration: none;
+    line-height: 1.5;
+  }
+  li i {
+    display: grid;
+    place-items: center;
+    block-size: 3.4rem;
+  }
+  li i :global(img) {
+    max-inline-size: 3.4rem;
+    max-block-size: 3.4rem;
+    inline-size: auto;
+    block-size: auto;
+  }
+  li i :global(svg) {
+    inline-size: 3.8rem;
+  }
+  li b {
+    display: block;
+    font-size: var(--fs-l);
+  }
+  li a:hover b {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  li small {
+    display: block;
+    font-size: var(--fs-s);
+    color: color-mix(in oklab, var(--c-fg) 80%, var(--plate-bg));
+  }
+  h1 span {
+    display: inline-block;
+  }
+  .hh__art {
+    position: relative;
+    inline-size: min(100%, 36rem);
+    margin-inline: auto;
+    aspect-ratio: 1 / 1.08;
+  }
+  .hh__body {
+    position: absolute;
+    inset: 0 14% auto;
+  }
+  .hh__x {
+    position: absolute;
+    translate: -50% -50%;
+    rotate: var(--r);
+  }
+  .hh__x img {
+    inline-size: 100%;
+    block-size: auto;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .hh__x {
+      animation: hh-float 9s ease-in-out var(--d) infinite alternate;
+    }
+  }
+  @keyframes hh-float {
+    from {
+      transform: translateY(-1.5%) rotate(-2deg);
+    }
+    to {
+      transform: translateY(5%) rotate(3deg);
+    }
+  }
+  @media (min-width: 62rem) {
+    .hh__in {
+      grid-template-columns: 1.05fr 1fr;
+      align-items: center;
+      padding-block-start: var(--space-5);
+    }
+  }
+</style>

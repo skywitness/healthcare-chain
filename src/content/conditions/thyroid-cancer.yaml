@@ -1,0 +1,524 @@
+kind: cancer
+nameZh: 甲狀腺癌
+nameEn: Thyroid cancer
+aliases: [甲狀腺乳突癌, 甲狀腺濾泡癌, 甲狀腺髓質癌, 甲狀腺未分化癌]
+group: endocrine
+depth: full
+codes: { icd10: [C73], orpha: [] }
+spot: m-head-thyroid
+picture: thyroid
+oneLiner: 長在脖子前方甲狀腺的癌症，多數長得慢、可以治好
+summary: 甲狀腺癌是台灣女性發生率第 4 高的癌症。2023 年有 6,045 人診斷，超過九成是乳突癌，多數長得慢，當年因此死亡的是 225 人。近年的方向是少做一點：很小的腫瘤可以先追蹤，不少低風險的人只切半邊就好，也不必例行加做放射性碘。少見的髓質癌和未分化癌治法不同，要驗基因，找有沒有對應的藥。
+mechanism:
+  text: 甲狀腺裡有兩種細胞。濾泡細胞吸收碘，做出調節新陳代謝的荷爾蒙；C 細胞分泌降血鈣素，幫忙調節血液裡的鈣。多數甲狀腺癌來自濾泡細胞，常見的推手是 BRAF 和 RAS 基因突變。癌細胞如果再累積 TP53、TERT 等變化，可能變成長得很快的低分化癌或未分化癌，後者對放射性碘沒有反應。
+  src: [pdq-thy, nci-thy-what, landa]
+types:
+  - name: 乳突癌
+    nameEn: Papillary
+    text: 最常見。台灣 2023 年占男性病人的 91.6%、女性的 93.1%。容易跑到頸部的淋巴結，但多數預後很好。
+    src: [hpa, pdq-thy]
+  - name: 濾泡癌
+    nameEn: Follicular
+    text: 台灣 2023 年有 268 人。比較會順著血液跑到肺和骨頭，預後略差於乳突癌。
+    src: [hpa, pdq-thy]
+  - name: 嗜酸性細胞癌（舊稱 Hürthle 細胞癌）
+    nameEn: Oncocytic (Hürthle cell)
+    text: 以前歸在濾泡癌，現在認為是另一種腫瘤。它有哪些關鍵基因、適合什麼藥，還在研究。
+    src: [nci-thy-res]
+  - name: 髓質癌
+    nameEn: Medullary
+    text: 來自 C 細胞，台灣 2023 年有 48 人。大約四分之一和遺傳有關。放射性碘對它沒有用。
+    src: [hpa, pdq-thy]
+  - name: 未分化癌
+    nameEn: Anaplastic
+    text: 台灣 2023 年有 52 人。多半發生在年紀較大的人，長得很快，常侵犯氣管等周圍組織。
+    src: [hpa, pdq-thy]
+causes:
+  - text: 嬰幼兒或兒童時期頭頸部接受過放射線，或接觸過核爆、核災的放射性落塵，風險較高，最早在接觸後 5 年就可能發病。
+    src: [nci-thy-risk, pdq-thy]
+  - text: 女性、25 到 65 歲、有甲狀腺腫大病史，或家人得過甲狀腺疾病或甲狀腺癌的人，風險較高。
+    src: [nci-thy-risk]
+  - text: 髓質癌約四分之一來自遺傳的 RET 變異，父母可以傳給孩子。家人驗出同樣的變異時，有些人會選擇在發病前先切除甲狀腺。
+    src: [pdq-thy, nci-thy-risk]
+  - text: 檢查做得多，也會讓數字上升。台灣女性的年齡標準化發生率，從 1995–1999 年的每 10 萬人 7.37 人，升到 2015–2019 年的 20.53 人。研究者推測主因是過度診斷，也就是找出一輩子都不會惹麻煩的小腫瘤；另一組台灣學者認為，還要查清楚有沒有其他原因。
+    src: [tw-female, tw-trend, nci-thy-res]
+signs:
+  - text: 早期常常沒有症狀，有時是健康檢查才發現。腫瘤變大後，可能出現脖子腫塊、呼吸或吞嚥困難、吞嚥時疼痛，或聲音沙啞。這些情況也可能是其他疾病造成的。
+    src: [nci-thy-sx]
+  - text: 甲狀腺結節很常見，多數不是癌症，只有少數會診斷為甲狀腺癌。
+    src: [nci-thy-what]
+detection:
+  - text: 美國預防服務工作小組在 2017 年建議，沒有症狀的一般成人不要做甲狀腺癌篩檢。用超音波或觸診全面篩檢，容易過度診斷和過度治療，壞處大於好處。這項建議不適用於已經有脖子腫塊或聲音沙啞的人，也不適用於照過放射線、有相關遺傳疾病，或父母、手足、子女得過甲狀腺癌的人。
+    src: [uspstf]
+  - text: 發現結節後，先用超音波看大小和性質，再用細針抽取細胞，在顯微鏡下檢查。
+    src: [nci-thy-dx, nci-thy-what]
+  - text: 最多有三分之一的細針檢查看不出是不是癌。以前常要切掉半邊甲狀腺才知道答案，現在有基因檢測可以幫忙判斷，減少不必要的手術。
+    src: [nci-thy-res]
+  - text: 髓質癌會分泌降血鈣素，抽血可以用來診斷和追蹤。確診的人都要驗遺傳的 RET 變異，驗到了，家人也要接受檢查。
+    src: [pdq-thy]
+numbers:
+  - label: 台灣一年新診斷人數
+    value: 6,045 人
+    asOf: "2023"
+    src: registry
+    basis: official
+    note: 男性 1,507 人，女性 4,538 人；診斷年齡中位數 50 歲
+  - label: 台灣年齡標準化發生率
+    value: 每 10 萬人 18.91 人
+    asOf: "2023"
+    src: registry
+    basis: official
+    note: 1979 年是每 10 萬人 1.06 人。檢查變多是上升的可能原因之一
+  - label: 台灣一年死亡人數
+    value: 225 人
+    asOf: "2023"
+    src: hpa
+    basis: official
+    note: 男性 81 人，女性 144 人
+  - label: 美國 5 年相對存活率
+    value: 局限在甲狀腺 99.9%，擴散到附近淋巴結 98.1%，遠端轉移 48.3%
+    asOf: "2022"
+    src: seer-thy
+    basis: official
+    note: 美國 SEER 資料，2016–2022 年診斷的病人，不是台灣數字。全部期別合計 98.3%
+  - label: 美國未分化癌 5 年相對存活率
+    value: 10%
+    asOf: "2021"
+    src: acs-thy
+    basis: official
+    note: 2015–2021 年診斷，全部期別合計。同一時期髓質癌是 93%
+care:
+  - when: 1 公分以下的低風險乳突癌
+    text: 可以先不開刀，定期做超音波，長大或擴散時再處理。日本隈病院讓 3,222 位病人這樣追蹤，10 年內腫瘤長大 3 公釐以上的占 4.7%，出現淋巴結轉移的占 1.0%，沒有人死於甲狀腺癌。美國甲狀腺學會 2025 年的指引也把它列為正式選項，條件包括沒有轉移，也不靠近氣管或喉返神經。
+    src: [kuma, ata-review]
+  - when: 還沒有遠端轉移
+    text: 以手術為主。2025 年的美國指引建議，2 公分以下、還沒擴散的先切半邊；2 到 4 公分、風險低的，部分人也可以只切半邊。超過 4 公分、已經長到甲狀腺外，或頸部淋巴結看得出轉移的，建議全部切除。低風險的人手術後不建議例行加做放射性碘。
+    src: [ata-review]
+  - when: 有轉移，還會吸收碘
+    text: 先切除整個甲狀腺，再服用放射性碘，讓它進到散在各處的癌細胞裡放出輻射。最常見的轉移位置是肺和骨頭。這時多半無法完全治好，但常能明顯減輕病情。
+    src: [pdq-thy]
+  - when: 放射性碘無效
+    text: 繼續用甲狀腺素，壓低會刺激腫瘤的促甲狀腺激素（TSH）。腫瘤持續惡化時，先用 lenvatinib 或 sorafenib，再惡化可用 cabozantinib。這時也要驗 RET、NTRK 等基因融合，找出能用對應標靶藥的人。
+    src: [pdq-thy, cosmic, nci-thy-res]
+  - when: 髓質癌
+    text: 切除整個甲狀腺，並清除頸部淋巴結。無法手術或轉移時，美國的做法是帶有 RET 突變的人先用 selpercatinib，其他人用 vandetanib 或 cabozantinib。有些轉移病人長時間沒有症狀，可以先觀察。
+    src: [pdq-thy, nci-thy-res]
+  - when: 未分化癌
+    text: 病情變化很快，診斷時就要驗 BRAF 基因。約四分之一到四成的病人有 V600E 突變（各研究的比例不同），可以用 dabrafenib 加 trametinib。少數還局限在頸部的人可以開刀，其他人用放射治療和化學治療控制。
+    src: [pdq-thy, nci-thy-what, atc-lenpem]
+treatments:
+  - kind: surgery
+    title: 甲狀腺切除手術
+    text: 分成切半邊和全部切除。切半邊的併發症較少，但約 5% 到 10% 的人會在留下的甲狀腺復發。全部切除的人要終身補充甲狀腺素，好處是之後可以做放射性碘治療，也比較容易用抽血追蹤。
+    src: [pdq-thy]
+  - kind: radiation
+    title: 放射性碘（碘-131）
+    text: 甲狀腺細胞會吸收碘，所以把帶有放射性的碘吃下去，就能集中殺死殘留的甲狀腺細胞和癌細胞。長期可能造成唾液腺發炎，或唾液腺和淚腺功能受損。台灣一項觀察性研究比對 16,967 對病人，發現做過的人之後得唾液腺癌和白血病的風險較高，都是沒做過的人的 2.8 倍左右。
+    src: [pdq-thy, tw-rai]
+  - kind: hormone
+    title: 甲狀腺素
+    text: 除了補充身體需要的荷爾蒙，也壓低 TSH，減少它對癌細胞的刺激。壓得太低可能造成心房顫動和骨質疏鬆，所以 2025 年的美國指引改為低風險的人維持在正常範圍就好。
+    src: [pdq-thy, ata-review]
+  - kind: targeted
+    title: 多靶點標靶藥
+    text: 用在放射性碘無效、持續惡化的人，同時擋住好幾種促進腫瘤生長的蛋白質。392 人的 SELECT 試驗中，用 lenvatinib 的人病情沒有惡化的時間中位數是 18.3 個月，安慰劑是 3.6 個月；整體存活時間沒有顯著差別。用藥組有 75.9% 發生嚴重副作用（第 3 級以上），安慰劑組是 9.9%；最常見的副作用是高血壓和腹瀉。Sorafenib、lenvatinib 和 cabozantinib 在台灣都已核准。
+    src: [pdq-thy, nci-thy-res, tfda]
+  - kind: targeted
+    title: RET 抑制劑
+    text: Selpercatinib 專門擋 RET。291 位帶有 RET 突變的髓質癌病人參加的三期試驗中，一年時病情沒有惡化的比例是 86.8%，用 cabozantinib 或 vandetanib 的是 65.7%；因副作用停藥的分別是 4.7% 和 26.8%。帶有 RET 融合、碘無效的甲狀腺癌也可以用。台灣已核准這兩種用途。
+    src: [libretto531, fda-list, tfda]
+  - kind: targeted
+    title: NTRK 抑制劑
+    text: 極少數腫瘤的 NTRK 基因和別的基因接在一起，可以用 larotrectinib。24 位分化型甲狀腺癌病人中，79% 的人腫瘤明顯縮小，但這些試驗沒有對照組。副作用多屬輕度到中度。台灣已核准用於有 NTRK 融合、沒有其他合適療法的實體腫瘤。
+    src: [laro-dtc, tfda]
+  - kind: targeted
+    title: BRAF 加 MEK 抑制劑
+    text: Dabrafenib 加 trametinib 在 2018 年獲美國核准，用於帶有 BRAF V600E 突變的未分化癌。最初的試驗只有 16 位病人，69% 的人腫瘤明顯縮小，沒有對照組。發燒是常見的副作用。台灣核准的是 BRAF V600E 實體腫瘤，限治療後惡化、沒有其他合適選擇的人。
+    src: [pdq-thy, nci-thy-res, dabtram-dtc, tfda]
+  - kind: device
+    title: 熱消融
+    text: 在超音波引導下把細針插進腫瘤加熱，不用切除甲狀腺。2025 年的美國指引允許部分 1 公分以下的低風險乳突癌考慮這種做法。缺點是比較難確定腫瘤完全清除，也沒有組織可以化驗。
+    src: [ata-review, nci-thy-res]
+taiwan:
+  - text: 健保有條件給付碘無效的分化型甲狀腺癌用藥：sorafenib、lenvatinib，以及 2025 年 8 月起的 cabozantinib（用過前面這類藥又惡化的人）。髓質癌給付 vandetanib，碘無效又有 NTRK 融合的給付 larotrectinib。這些藥都要事前審查。
+    src: [nhi-sora, nhi-lenva, nhi-cabo, nhi-vande, nhi-laro]
+  - text: Selpercatinib 和 pralsetinib 在台灣已核准（pralsetinib 只限有 RET 融合、碘無效的甲狀腺癌，不含髓質癌），但健保署 2026-11-23 版的抗癌藥給付規定沒有列出這兩種藥。Dabrafenib 加 trametinib 目前只給付黑色素瘤和非小細胞肺癌，不包括甲狀腺癌。
+    src: [tfda, nhi-list, nhi-dab]
+research:
+  - title: 低風險的人可以少做多少
+    stage: phase3
+    text: 英國 IoN 試驗把 504 位低風險病人隨機分組，全部切除後不加放射性碘的人，5 年沒有復發的比例是 97.9%，有加的是 96.3%，證明不加並不比較差。義大利追蹤 260 位先不開刀的病人，最長 10 年，約 5% 惡化，沒有人因此死亡；但有 18.5% 的人在沒有惡化時就退出追蹤，研究者認為要把追蹤的意義說得更清楚。
+    src: [ion, pisa]
+  - title: BRAF 突變、放射性碘無效的分化型癌
+    stage: phase3
+    text: 2026 年發表的三期試驗有 153 人，台灣也有 2 個試驗點。用 dabrafenib 加 trametinib 的人，病情沒有惡化的時間中位數是 12.8 個月，安慰劑是 3.7 個月；發生嚴重不良事件的分別是 43% 和 25%，最常見的副作用是發燒。整體存活時間還看不出顯著差別。2026 年 5 月版的美國仿單沒有單獨列出這種病，只有一項加速核准涵蓋治療後惡化、沒有其他合適選擇的 BRAF V600E 實體腫瘤。
+    src: [dabtram-dtc, nct-dabtram, label-dab]
+  - title: 讓癌細胞重新吸收碘
+    stage: phase2
+    text: 先短期使用 BRAF 或 MEK 抑制劑，讓失去吸碘能力的癌細胞恢復，再做放射性碘，叫做再分化治療。合併 15 個小型研究，約 51% 的人恢復吸碘。法國 132 人的回顧研究中，22.7% 的人腫瘤明顯縮小，所有病灶都恢復吸碘的人控制得較久。能不能延長生命，還沒有對照試驗證明。
+    src: [redif-meta, redif-fr]
+  - title: 未分化癌加上免疫治療
+    stage: phase2
+    text: 沒有 BRAF 突變的人，選擇一直很少。25 位已轉移的病人使用 lenvatinib 加 pembrolizumab，整體存活時間中位數是 13 個月，36% 的人腫瘤明顯縮小。有 BRAF 突變的人，一項 71 人的回顧研究中，標靶藥再加 pembrolizumab 的整體存活時間中位數是 17 個月，只用標靶藥的是 9 個月；約三分之一的人出現肝炎、腸炎等免疫副作用。兩項都來自同一家美國醫院，也不是隨機分組，還要大型試驗確認。
+    src: [atc-lenpem, atc-dtp]
+  - title: 針對 TSH 受體的 CAR-T 細胞
+    stage: lab
+    text: 分化型甲狀腺癌的表面有促甲狀腺激素（TSH）受體，其他正常組織幾乎沒有。中國的團隊把 TSH 裝在免疫細胞上，讓它去找癌細胞。2025 年發表的動物實驗中，兩種模型的腫瘤都完全消失。這還是小鼠的結果，能不能用在人身上，要等臨床試驗。
+    src: [tsh-cart]
+genes:
+  - symbol: BRAF
+    text: 傳遞生長訊號。V600E 突變讓它一直開著，在乳突癌和未分化癌都有，是標靶藥的靶點。
+    src: [pdq-thy, nci-thy-res]
+  - symbol: RET
+    text: 細胞表面的生長訊號開關。遺傳的變異會造成髓質癌，後天的基因重排則常見於乳突癌。
+    src: [ml-ret, pdq-thy]
+  - symbol: NRAS
+    text: 屬於 RAS 家族。RAS 和 BRAF 突變是低分化癌的主要推手。
+    src: [landa]
+  - symbol: TERT
+    text: 啟動子突變在乳突癌少見，在晚期、惡性度高的甲狀腺癌很常見。
+    src: [landa]
+  - symbol: TP53
+    text: 平時阻止受損的細胞分裂。在未分化癌比低分化癌更常突變。
+    src: [landa]
+  - symbol: NTRK1
+    text: 和其他基因接在一起時，會不斷送出生長訊號，可用 larotrectinib 這類藥。
+    src: [nci-thy-res, laro-dtc]
+registry: 甲狀腺
+trials: { cond: thyroid cancer }
+companies: [eli-lilly, novartis, eisai]
+related: [parathyroid-cancer, pheochromocytoma, neuroendocrine-tumor, laryngeal-cancer]
+glossary: [hormone, mutation, targeted-therapy, kinase-inhibitor, radiopharmaceutical, progression-free-survival, control-group, placebo]
+sources:
+  - key: pdq-thy
+    title: "Thyroid Cancer Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq"
+    type: government
+    lang: en
+    published: "2025-05-09"
+    accessed: "2026-12-25"
+  - key: nci-thy-what
+    title: "What Is Thyroid Cancer?"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/thyroid/what-is-thyroid-cancer"
+    type: government
+    lang: en
+    published: "2025-02-12"
+    accessed: "2026-12-25"
+  - key: landa
+    title: "Genomic and transcriptomic hallmarks of poorly differentiated and anaplastic thyroid cancers"
+    publisher: "Journal of Clinical Investigation（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26878173/"
+    type: paper
+    lang: en
+    published: "2016-03-01"
+    accessed: "2026-12-25"
+  - key: hpa
+    title: "112 年癌症登記報告"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=269&pid=19733"
+    type: government
+    lang: zh-TW
+    published: "2025-12"
+    accessed: "2026-12-25"
+  - key: nci-thy-res
+    title: "Advances in Thyroid Cancer Research"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/thyroid/research"
+    type: government
+    lang: en
+    published: "2024-09-15"
+    accessed: "2026-12-25"
+  - key: nci-thy-risk
+    title: "Thyroid Cancer Causes & Risk Factors"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/thyroid/causes-risk-factors"
+    type: government
+    lang: en
+    published: "2025-02-12"
+    accessed: "2026-12-25"
+  - key: tw-female
+    title: "Secular Increasing Trends in Female Thyroid Cancer Incidence in Taiwan"
+    publisher: "Life（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39063564/"
+    type: paper
+    lang: en
+    published: "2024-06-26"
+    accessed: "2026-12-25"
+  - key: tw-trend
+    title: "Trends in thyroid cancer burden in Taiwan over two decades"
+    publisher: "Cancer Causes & Control（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37043112/"
+    type: paper
+    lang: en
+    published: "2023-06"
+    accessed: "2026-12-25"
+  - key: nci-thy-sx
+    title: "Thyroid Cancer Symptoms"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/thyroid/symptoms"
+    type: government
+    lang: en
+    published: "2025-02-12"
+    accessed: "2026-12-25"
+  - key: uspstf
+    title: "Thyroid Cancer: Screening（USPSTF 建議聲明）"
+    publisher: "美國預防服務工作小組（USPSTF）"
+    url: "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/thyroid-cancer-screening"
+    type: government
+    lang: en
+    published: "2017-05-09"
+    accessed: "2026-12-25"
+  - key: nci-thy-dx
+    title: "Thyroid Cancer Diagnosis & Prognosis"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/thyroid/diagnosis-prognosis"
+    type: government
+    lang: en
+    published: "2025-02-12"
+    accessed: "2026-12-25"
+  - key: registry
+    title: "衛生福利部國民健康署癌症登記資料"
+    publisher: "衛生福利部國民健康署"
+    url: "https://data.gov.tw/dataset/6399"
+    type: dataset
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: seer-thy
+    title: "Cancer Stat Facts: Thyroid Cancer"
+    publisher: "美國國家癌症研究所 SEER 計畫"
+    url: "https://seer.cancer.gov/statfacts/html/thyro.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: acs-thy
+    title: "Thyroid Cancer Survival Rates, by Type and Stage"
+    publisher: "美國癌症協會（ACS），引用 SEER 資料"
+    url: "https://www.cancer.org/cancer/types/thyroid-cancer/detection-diagnosis-staging/survival-rates.html"
+    type: association
+    lang: en
+    published: "2025-06-30"
+    accessed: "2026-12-25"
+  - key: kuma
+    title: "Long-Term Outcomes of Active Surveillance and Immediate Surgery for Adult Patients with Low-Risk Papillary Thyroid Microcarcinoma: 30-Year Experience"
+    publisher: "Thyroid（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37166389/"
+    type: paper
+    lang: en
+    published: "2023-07"
+    accessed: "2026-12-25"
+  - key: ata-review
+    title: "Managing differentiated thyroid cancer in adult patients: Review of the 2025 American Thyroid Association guidelines"
+    publisher: "Cleveland Clinic Journal of Medicine"
+    url: "https://www.ccjm.org/content/93/11/661"
+    type: paper
+    lang: en
+    published: "2026-11-02"
+    accessed: "2026-12-25"
+  - key: cosmic
+    title: "Cabozantinib for radioiodine-refractory differentiated thyroid cancer (COSMIC-311)"
+    publisher: "The Lancet Oncology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34237250/"
+    type: paper
+    lang: en
+    published: "2021-08"
+    accessed: "2026-12-25"
+  - key: tw-rai
+    title: "Second primary malignancy risk following radioactive iodine therapy for thyroid cancer: a population-based matched cohort study in Taiwan"
+    publisher: "European Journal of Endocrinology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42811622/"
+    type: paper
+    lang: en
+    published: "2026-10-05"
+    accessed: "2026-12-25"
+  - key: libretto531
+    title: "Phase 3 Trial of Selpercatinib in Advanced RET-Mutant Medullary Thyroid Cancer"
+    publisher: "New England Journal of Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37870969/"
+    type: paper
+    lang: en
+    published: "2023-11-16"
+    accessed: "2026-12-25"
+  - key: fda-list
+    title: "Oncology (Cancer)/Hematologic Malignancies Approval Notifications"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancer-hematologic-malignancies-approval-notifications"
+    type: regulator
+    lang: en
+    published: "2026-12-21"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: laro-dtc
+    title: "Larotrectinib in TRK fusion differentiated thyroid carcinoma: updated trial data"
+    publisher: "Endocrine-Related Cancer（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42454511/"
+    type: paper
+    lang: en
+    published: "2026-08-01"
+    accessed: "2026-12-25"
+  - key: dabtram-dtc
+    title: "Efficacy and safety of dabrafenib plus trametinib in adults with differentiated thyroid cancer: a randomised, double-blind, placebo-controlled, phase 3 trial"
+    publisher: "The Lancet Oncology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42442381/"
+    type: paper
+    lang: en
+    published: "2026-08"
+    accessed: "2026-12-25"
+  - key: nhi-sora
+    title: "藥品給付規定 9.34 Sorafenib（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/9.34"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: nhi-lenva
+    title: "藥品給付規定 9.63 Lenvatinib（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/9.63"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: nhi-cabo
+    title: "藥品給付規定 9.74 Cabozantinib（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/9.74"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: nhi-vande
+    title: "藥品給付規定 9.86 Vandetanib（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/9.86"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: nhi-laro
+    title: "藥品給付規定 9.95 Larotrectinib（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/9.95"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: nhi-list
+    title: "藥品給付規定第 9 節抗癌瘤藥物：條文目錄（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/ch/9"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "用目錄確認有沒有列出某個藥"
+  - key: nhi-dab
+    title: "藥品給付規定 9.91 Dabrafenib 與 Trametinib（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/9.91"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: ion
+    title: "Thyroidectomy with or without postoperative radioiodine for patients with low-risk differentiated thyroid cancer in the UK (IoN)"
+    publisher: "The Lancet（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40543520/"
+    type: paper
+    lang: en
+    published: "2025-07-05"
+    accessed: "2026-12-25"
+  - key: pisa
+    title: "Active surveillance for a small low-risk papillary thyroid cancer: a 10-year prospective, observational study"
+    publisher: "BMJ Oncology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42825257/"
+    type: paper
+    lang: en
+    published: "2026-09-24"
+    accessed: "2026-12-25"
+  - key: nct-dabtram
+    title: "Dabrafenib 加 trametinib 用於碘無效甲狀腺癌的三期試驗（NCT04940052）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT04940052"
+    type: registry
+    lang: en
+    published: "2026-09-21"
+    accessed: "2026-12-25"
+  - key: label-dab
+    title: "openFDA：Tafinlar（dabrafenib）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22TAFINLAR%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-05-20"
+    accessed: "2026-12-25"
+  - key: redif-meta
+    title: "Efficacy of redifferentiation therapy in radioactive iodine refractory thyroid cancer: a systematic review and meta-analysis"
+    publisher: "European Journal of Nuclear Medicine and Molecular Imaging（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42557384/"
+    type: paper
+    lang: en
+    published: "2026-11"
+    accessed: "2026-12-25"
+  - key: redif-fr
+    title: "Redifferentiation of Refractory Thyroid Cancer of Follicular Origin: National French Experience of the ENDOCAN-TUTHYREF Network"
+    publisher: "Thyroid（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43115079/"
+    type: paper
+    lang: en
+    published: "2026-12-01"
+    accessed: "2026-12-25"
+  - key: atc-lenpem
+    title: "Lenvatinib plus pembrolizumab for the treatment of patients with non-BRAF mutated anaplastic thyroid cancer: A single center, phase 2 clinical trial"
+    publisher: "European Journal of Cancer（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42673705/"
+    type: paper
+    lang: en
+    published: "2026-10-05"
+    accessed: "2026-12-25"
+  - key: atc-dtp
+    title: "Checkpoint Inhibition in Addition to Dabrafenib/Trametinib for BRAF(V600E)-Mutated Anaplastic Thyroid Carcinoma"
+    publisher: "Thyroid（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38226606/"
+    type: paper
+    lang: en
+    published: "2024-03"
+    accessed: "2026-12-25"
+  - key: tsh-cart
+    title: "TSH Ligand-Based CAR-T Cell Effectively Eradicates TSHR-Positive Thyroid Cancer with Favorable Safety Profile"
+    publisher: "Advanced Science（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40985353/"
+    type: paper
+    lang: en
+    published: "2025-12"
+    accessed: "2026-12-25"
+  - key: ml-ret
+    title: "RET gene"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/genetics/gene/ret/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: cancer-writer-15
+  checkedBy: cancer-checker-15
+  checkedOn: "2026-12-25"
+  notes: 補上手術範圍的淋巴結條件、BRAF 突變比例的差異、美國加速核准涵蓋範圍與 pralsetinib 的台灣適應症限制，改順數字比較的句子

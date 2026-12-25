@@ -1,0 +1,229 @@
+kind: cancer
+nameZh: 闌尾癌
+nameEn: Appendix cancer (appendiceal cancer)
+aliases: [闌尾腫瘤, 闌尾腺癌, 闌尾黏液性腫瘤, appendiceal cancer]
+group: digestive
+depth: short
+codes:
+  icd10: [C18.1]
+spot: m-torso-large-intestine
+picture: appendix
+oneLiner: 長在闌尾的少見癌症，常在切除闌尾後才意外發現
+summary: 闌尾是連在大腸開頭的一小段管子，俗稱的「盲腸炎」其實就是闌尾發炎。闌尾癌很少見，很多人是因為疑似闌尾炎開刀，送檢後才知道。它包含好幾種差別很大的腫瘤：有的切掉闌尾就夠了，有的會漏出黏液、布滿腹腔，需要大範圍手術。要先分清楚是哪一種，才能決定怎麼治療。
+mechanism:
+  text: 闌尾內壁的細胞會製造黏液。長了腫瘤後，黏液愈積愈多，可能把闌尾撐破，流進腹腔，帶著腫瘤細胞到處附著，形成「腹膜偽黏液瘤」。這種擴散主要留在腹腔裡，較少經由淋巴跑到遠處。腫瘤常見的突變是 KRAS 和 GNAS。
+  src: [nci, genomics]
+types:
+  - name: 神經內分泌瘤
+    nameEn: Appendiceal neuroendocrine tumor
+    text: 最常見的一種。約八成發現時不到 1 公分，通常切除闌尾就足夠。
+    src: [nci, review]
+  - name: 黏液性腫瘤
+    nameEn: Mucinous neoplasm (LAMN/HAMN)
+    text: 分低惡性度和高惡性度，會產生大量黏液，可能造成腹膜偽黏液瘤。
+    src: [nci]
+  - name: 腺癌
+    nameEn: Adenocarcinoma
+    text: 會經由淋巴和血液轉移，手術範圍較大，治療多半參考大腸癌。
+    src: [review]
+  - name: 杯狀細胞腺癌
+    nameEn: Goblet cell adenocarcinoma
+    text: 同時有黏液細胞和神經內分泌細胞的特徵，惡性度比神經內分泌瘤高，依腺癌的方式治療。
+    src: [goblet, review]
+causes:
+  - text: 原因還不清楚，目前也沒有發現它會在家族中遺傳。美國的研究發現，愈晚出生的世代，闌尾腺癌的發生率愈高：1985 年前後出生的人，是 1945 年前後出生者的 4.6 倍，原因仍待研究。
+    src: [nci, cohort]
+signs:
+  - text: 早期多半沒有症狀。腫瘤變大後，可能腹痛、腹脹、肚子變大、摸到腫塊、噁心，或吃一點就飽。有些人的表現就像闌尾炎。
+    src: [nci]
+detection:
+  - text: 很多人是切除闌尾後，由病理檢查發現；也有人是因為別的原因做影像檢查時看到。確診後會用電腦斷層或磁振造影看腹腔，必要時用腹腔鏡查看並取樣。
+    src: [nci]
+numbers:
+  - label: 美國每年發生率
+    value: 每 100 萬人約 1 到 2 人
+    asOf: "2026"
+    src: nci
+    basis: official
+    note: 這是過去的估計，近年研究顯示正在增加。查不到台灣的單獨數字
+  - label: 美國神經內分泌瘤等低惡性度腫瘤 5 年存活率
+    value: 67% 到 97%
+    asOf: "2026"
+    src: nci
+    basis: official
+    note: NCI 沒有寫明統計年份，並提醒病人很少，數字可能不太準。已擴散的闌尾癌會低很多
+  - label: 腹膜偽黏液瘤手術後存活率
+    value: 5 年約 80%，10 年約 55%
+    asOf: "2025"
+    src: consensus
+    basis: study
+    note: 各國觀察性研究，對象是可以接受減積手術加腹腔溫熱化療的病人，不是全部病人
+care:
+  - when: 只在闌尾
+    text: 小的神經內分泌瘤，通常切除闌尾就夠。腺癌和杯狀細胞腺癌容易跑到淋巴結，要再切除右側大腸和附近的淋巴結。
+    src: [review]
+  - when: 擴散到腹腔，仍可手術
+    text: 先把看得到的腫瘤盡量切乾淨，再用加熱的化療藥沖洗腹腔。2025 年五個國際學會把它列為腹膜偽黏液瘤的標準治療，但也說明證據多來自觀察性研究，可信度很低。
+    src: [consensus]
+  - when: 化療的角色
+    text: 第三期以上的腺癌，常比照大腸癌做化療，但沒有隨機試驗證明有效。美國一項 439 人的回顧研究，看不出手術後化療能減少復發。無法手術的低惡性度黏液腺癌，24 人的隨機試驗中，實際用過化療的 18 人，沒有一個腫瘤明顯縮小。
+    src: [review, adjuvant, crossover]
+treatments:
+  - kind: surgery
+    title: 切除闌尾或右側大腸
+    text: 範圍依腫瘤的種類、大小和有沒有擴散決定。
+    src: [review]
+  - kind: surgery
+    title: 減積手術加腹腔溫熱化療
+    text: 簡稱 CRS 和 HIPEC。一項登錄研究分析 1,924 名腹膜偽黏液瘤病人，加做溫熱化療的 5 年存活率是 57.8%，只做手術的是 46.2%。這不是隨機試驗；使用 mitomycin 的人，嚴重併發症較多。
+    src: [hipec]
+  - kind: chemo
+    title: 全身化療
+    text: 借用大腸癌的藥物組合，主要用於已經轉移或無法手術的腺癌。
+    src: [nci, review]
+taiwan:
+  - text: 健保有條件給付腹腔溫熱化療的耗材，腹膜偽黏液瘤是列出的疾病之一。病人要先通過事前審查、沒有腹膜以外的轉移，而且預期手術能把腫瘤切到幾乎不剩。國健署公開的癌症登記分類沒有單獨列出闌尾癌。
+    src: [nhi-device, registry]
+research:
+  - title: 免疫藥加抑制血管生成的藥
+    stage: phase2
+    text: 一項二期試驗讓 16 名無法手術的病人使用 atezolizumab 加 bevacizumab。1 人的腫瘤明顯縮小，15 人維持穩定，病情沒有惡化的時間中位數是 18.3 個月。試驗沒有隨機對照組，人數也很少，還要更大的試驗確認。台灣沒有核准這項用途。
+    src: [atezobev, tfda]
+  - title: 用噴霧把化療藥送進腹腔
+    stage: phase3
+    text: 加壓腹腔內氣霧化療（PIPAC）把藥變成細霧，讓它較均勻地附著在腹膜上。美國的 IMPACT 三期試驗預計從 2027 年 1 月起收 129 名無法手術的闌尾癌或大腸癌腹膜轉移病人，比較標準化療加不加 PIPAC，看能不能活得更久。
+    src: [impact]
+genes:
+  - symbol: KRAS
+    text: 控制細胞分裂，在低惡性度的黏液性腫瘤常有突變。
+    src: [genomics]
+  - symbol: GNAS
+    text: 在黏液性腫瘤常有突變，比大腸癌更常見，是闌尾癌的特徵之一。
+    src: [genomics]
+  - symbol: TP53
+    text: 較常出現在高惡性度的類型，整體比大腸癌少見。
+    src: [genomics]
+trials:
+  cond: '"appendiceal cancer"'
+related: [neuroendocrine-tumor, colorectal-cancer, small-intestine-cancer]
+glossary: [chemotherapy, clinical-trial, mutation, control-group]
+sources:
+  - key: nci
+    title: Appendiceal Cancer
+    publisher: 美國國家癌症研究所（NCI）罕見腫瘤計畫
+    url: https://www.cancer.gov/pediatric-adult-rare-tumor/rare-tumors/rare-digestive-system-tumors/appendiceal-cancer
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: review
+    title: Neoplasms of the Appendix
+    publisher: Deutsches Ärzteblatt International（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/37282595/
+    type: paper
+    lang: en
+    published: "2023-08-07"
+    accessed: "2026-12-25"
+  - key: goblet
+    title: "Goblet cell tumors of the appendix: A review"
+    publisher: Annals of Diagnostic Pathology（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/31675676/
+    type: paper
+    lang: en
+    published: "2019-12"
+    accessed: "2026-12-25"
+  - key: cohort
+    title: Birth Cohort Effects in Appendiceal Adenocarcinoma Incidence Across the United States
+    publisher: Annals of Internal Medicine（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/40489784/
+    type: paper
+    lang: en
+    published: "2025-07"
+    accessed: "2026-12-25"
+  - key: genomics
+    title: "The Genomic Topography of Appendiceal Cancers: Our Current Understanding, Clinical Perspectives, and Future Directions"
+    publisher: Cancers（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/41097802/
+    type: paper
+    lang: en
+    published: "2025-10-09"
+    accessed: "2026-12-25"
+  - key: consensus
+    title: "Multisocietal Consensus on the use of Cytoreductive Surgery and HIPEC for the Treatment of Pseudomyxoma Peritonei"
+    publisher: Journal of Surgical Oncology（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/40817850/
+    type: paper
+    lang: en
+    published: "2025-10"
+    accessed: "2026-12-25"
+  - key: hipec
+    title: The Role of Hyperthermic Intraperitoneal Chemotherapy in Pseudomyxoma Peritonei After Cytoreductive Surgery
+    publisher: JAMA Surgery（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/33502455/
+    type: paper
+    lang: en
+    published: "2021-03-01"
+    accessed: "2026-12-25"
+  - key: adjuvant
+    title: Risk of Relapse and Efficacy of Adjuvant Chemotherapy in Localized Appendiceal Adenocarcinoma
+    publisher: JAMA Surgery（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/42714885/
+    type: paper
+    lang: en
+    published: "2026-11-01"
+    accessed: "2026-12-25"
+  - key: crossover
+    title: "Efficacy of Systemic Chemotherapy in Patients With Low-grade Mucinous Appendiceal Adenocarcinoma: A Randomized Crossover Trial"
+    publisher: JAMA Network Open（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/37261831/
+    type: paper
+    lang: en
+    published: "2023-06-01"
+    accessed: "2026-12-25"
+  - key: atezobev
+    title: Efficacy and Safety of Atezolizumab and Bevacizumab in Appendiceal Adenocarcinoma
+    publisher: Cancer Research Communications（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/38709066/
+    type: paper
+    lang: en
+    published: "2024-05-29"
+    accessed: "2026-12-25"
+  - key: impact
+    title: PIPAC With Mitomycin for the Treatment of Unresectable Appendix or Colorectal Cancer With Peritoneal Metastases, The IMPACT Trial（NCT07271355）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07271355
+    type: registry
+    lang: en
+    published: "2026-11-05"
+    accessed: "2026-12-25"
+  - key: nhi-device
+    title: 全民健康保險藥物給付項目及支付標準附件七：特殊材料給付規定（T301-1 腹腔內溫熱化療）
+    publisher: 衛生福利部（全國法規資料庫）
+    url: https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000423553&lan=C
+    type: law
+    lang: zh-TW
+    published: "2026-08-24"
+    accessed: "2026-12-25"
+    note: 收錄 2026 年 1 月公告內容，之後的異動以健保署公告為準
+  - key: registry
+    title: 衛生福利部國民健康署癌症登記資料
+    publisher: 衛生福利部國民健康署
+    url: https://data.gov.tw/dataset/6399
+    type: dataset
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: cancer-writer-4
+  checkedBy: cancer-checker-4
+  checkedOn: "2026-12-25"
+  notes: 改正隨機試驗實際用藥人數、盲腸的說法；補低惡性度腫瘤的 5 年存活率

@@ -1,0 +1,203 @@
+kind: cancer
+nameZh: 皮膚 T 細胞淋巴瘤
+nameEn: Cutaneous T-cell lymphoma
+aliases: [CTCL, 蕈狀肉芽腫, Sézary 症候群]
+group: blood-lymph
+depth: short
+codes:
+  icd10: [C84.0, C84.1, C86.6]
+  orpha: [171901, 2584, 3162]
+spot: m-head-skin
+oneLiner: 看起來像濕疹、其實是淋巴球跑進皮膚的淋巴癌
+summary: 這是 T 淋巴球癌變後跑進皮膚的淋巴瘤，最常見的一型叫蕈狀肉芽腫，和黴菌無關。它通常進展很慢，早期像久治不癒的濕疹，常要多次切片才能確診。病灶很少的最早期（IA 期）病人，治療後壽命和一般人差不多。早期以照光、外用藥和局部放射線為主。晚期難以治癒，要靠全身性藥物控制。台灣 2026 年 10 月起，健保開始給付新的抗體藥 mogamulizumab。
+mechanism:
+  text: 癌變的是 T 淋巴球，不是皮膚細胞。這些 T 細胞從血液移到皮膚後聚在一起，形成紅斑和斑塊，嚴重時長成腫瘤。
+  src: [ghr, pdq-patient]
+types:
+  - name: 蕈狀肉芽腫
+    nameEn: Mycosis fungoides
+    text: 最常見。通常依序出現紅斑、斑塊和腫瘤，但很多人停在前面的階段。約兩成的人會從第一、二期進展到第三、四期。
+    src: [pdq-hp, ghr]
+  - name: Sézary 症候群
+    nameEn: Sézary syndrome
+    text: 血液裡有大量癌細胞，全身皮膚發紅、很癢，淋巴結也會腫大。進展快，存活時間中位數約 4 年。
+    src: [pdq-hp]
+  - name: 原發性皮膚退行分化型大細胞淋巴瘤
+    nameEn: Primary cutaneous anaplastic large cell lymphoma
+    text: 帶有 CD30，多半是一顆或幾顆皮膚腫塊，有時會自己消退。只長在一處時，通常照放射線。
+    src: [pdq-hp]
+causes:
+  - text: 原因還不清楚，多半不會遺傳。癌細胞裡常有染色體片段增加或缺失，但還不確定是不是起因。最常見的蕈狀肉芽腫多發生在 50 歲以上，男性接近女性的兩倍。
+    src: [ghr]
+signs:
+  - text: 常見的是脫屑、可能會癢的粉紅或紅色斑塊，多半長在下腹、大腿上段、臀部和胸部這類不常曬太陽的地方，會時好時壞，拖上好幾個月到好幾年。少數人之後長出腫塊或潰瘍，也容易感染。
+    src: [ghr, pdq-patient]
+detection:
+  - text: 靠皮膚切片確診。早期很像濕疹，症狀可能反覆 2 到 10 年才確定，常要多次切片，並檢查 T 細胞是不是都來自同一個祖先。懷疑 Sézary 症候群時，還要抽血計算癌細胞。
+    src: [pdq-hp, pdq-patient]
+numbers:
+  - label: 台灣一項研究中，蕈狀肉芽腫占侵犯皮膚的淋巴瘤
+    value: 41.7%（221 例中的 92 例）
+    asOf: '2023'
+    src: tw-skin
+    basis: study
+    note: 醫院病例的回溯研究，不是全國發生率。原發的皮膚 T 細胞型有 86% 診斷時屬低期別
+  - label: 最早期（IA 期）的存活時間中位數
+    value: 20 年以上
+    asOf: '2025'
+    src: pdq-hp
+    basis: official
+    note: 美國 NCI 整理的研究，不是台灣數字。第三、四期約 5 年
+care:
+  - when: 早期（第一、二期）
+    text: 以處理皮膚為主，包括照光、外用類固醇或化療藥、只照到皮膚深度的電子線放射。很多人皮膚可以完全清乾淨，但常會再長。一項 103 人的隨機試驗發現，一開始就合併多種化療的人沒有活得更久，副作用卻多很多。
+    src: [pdq-hp]
+  - when: 晚期、Sézary 症候群或復發
+    text: 加上全身性藥物，例如 mogamulizumab、brentuximab vedotin、干擾素或單一化療藥，目標是控制症狀、延長緩解。少數條件合適的人做異體幹細胞移植，5 年整體存活率約 30% 至 50%，但復發仍多。
+    src: [pdq-hp]
+treatments:
+  - kind: other
+    title: 照光與外用藥
+    text: 用光敏藥後照紫外線 A（PUVA），或直接照窄頻紫外線 B。一項整理 778 名早期病人的分析中，皮膚完全清除的比例分別是 73.8% 和 62.2%，副作用差不多。外用的化療藥 chlormethine 凝膠，台灣 2024 年底核准用於 IA 和 IB 期。
+    src: [pdq-hp, tfda]
+  - kind: immuno
+    title: Mogamulizumab
+    text: 認得 T 細胞上 CCR4 的抗體，對血液受侵犯的人似乎特別有效。和口服藥 vorinostat 比較的試驗有 372 人，追蹤中位數 17 個月，病情沒有惡化的時間中位數是 7.7 個月對 3.1 個月；兩組都有 41% 的人出現第 3 至 4 級的不良事件。台灣 2025 年核准給用過全身性治療的人。
+    src: [mavoric, pdq-hp, tfda]
+  - kind: adc
+    title: Brentuximab vedotin
+    text: 把化療藥送進帶有 CD30 的癌細胞。131 人的試驗中，追蹤中位數 22.9 個月，病灶明顯縮小且維持 4 個月以上的比例是 56.3%，用口服 methotrexate 或 bexarotene 的是 12.5%；67% 的人出現手腳麻痛的神經病變。台灣已核准給用過全身性治療、CD30 陽性的人。
+    src: [alcanza, tfda]
+taiwan:
+  - text: 健保給付 mogamulizumab（2026 年 10 月起）和 brentuximab vedotin，條件是照光和至少一種注射型化療都用過，而且是第 IIB 期以上的蕈狀肉芽腫或 Sézary 症候群。brentuximab vedotin 還要求 CD30 陽性的癌細胞超過 10%，也涵蓋皮膚退行分化型大細胞淋巴瘤。兩種只能擇一，要事先審查。
+    src: [nhi-moga, nhi-bv]
+  - text: 美國可用的 bexarotene、romidepsin，以及美國 2024 年核准的 denileukin diftitox-cxdl（把毒素送進癌細胞的藥），在台灣都沒有有效的許可證；vorinostat 曾核准，2018 年由藥廠註銷。
+    src: [tfda, pdq-hp, review2026]
+research:
+  - title: 針對 Sézary 症候群的抗體 lacutamab
+    stage: phase2
+    text: 它認得癌細胞上的 KIR3DL2。二期試驗沒有對照組，43% 的 Sézary 病人病灶明顯縮小，效果持續時間中位數 25.6 個月。美國 2025 年給它突破性療法資格，但還沒有核准：三期試驗預計 2027 年初收第一位病人，藥廠計畫同年下半年向美國申請加速核准。
+    src: [review2026, innate]
+  - title: 照可見光的外用藥失敗了
+    stage: phase3
+    text: 合成的 hypericin 塗上後照可見光，不用紫外線。第一個三期試驗 6 週後病灶明顯改善的比例是 16%，安慰劑 4%，美國和歐洲都要求再做一次。第二個試驗 FLASH2 延長到 18 週，2026 年 4 月期中分析認為成功機會太低，監測委員會建議停止。
+    src: [flash2]
+genes:
+  - symbol: CCR4
+    text: T 細胞表面的受體，是 mogamulizumab 的靶點。
+    src: [mavoric]
+  - symbol: TNFRSF8
+    text: 做出 CD30。有 CD30 的人才適合 brentuximab vedotin。
+    src: [alcanza, hgnc-cd30]
+trials:
+  cond: AREA[Condition]("Cutaneous T-cell Lymphoma" OR "Mycosis Fungoides" OR "Sezary Syndrome")
+companies: [takeda]
+related: [t-cell-nk-cell-lymphoma, hodgkin-lymphoma, melanoma]
+glossary: [monoclonal-antibody, adc, targeted-therapy, placebo, progression-free-survival, accelerated-approval, breakthrough-therapy, nhi-taiwan]
+sources:
+  - key: pdq-hp
+    title: Mycosis Fungoides and Other Cutaneous T-Cell Lymphomas Treatment (PDQ®)–Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/lymphoma/hp/mycosis-fungoides-treatment-pdq
+    type: government
+    published: '2025-02-19'
+    accessed: '2026-12-25'
+  - key: pdq-patient
+    title: Mycosis Fungoides (Including Sézary Syndrome) Treatment (PDQ®)–Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/lymphoma/patient/mycosis-fungoides-treatment-pdq
+    type: government
+    published: '2025-02-12'
+    accessed: '2026-12-25'
+  - key: ghr
+    title: Mycosis fungoides
+    publisher: MedlinePlus Genetics（美國國家醫學圖書館）
+    url: https://medlineplus.gov/genetics/condition/mycosis-fungoides/
+    type: government
+    accessed: '2026-12-25'
+  - key: tw-skin
+    title: Distribution and clinical features of lymphomas involving skin in Taiwan
+    publisher: Kaohsiung Journal of Medical Sciences
+    url: https://pubmed.ncbi.nlm.nih.gov/36794661/
+    type: paper
+    published: 2023-05
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: mavoric
+    title: "Mogamulizumab versus vorinostat in previously treated cutaneous T-cell lymphoma (MAVORIC): an international, open-label, randomised, controlled phase 3 trial"
+    publisher: The Lancet Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/30100375/
+    type: paper
+    published: 2018-09
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: alcanza
+    title: "Brentuximab vedotin or physician's choice in CD30-positive cutaneous T-cell lymphoma (ALCANZA): an international, open-label, randomised, phase 3, multicentre trial"
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/28600132/
+    type: paper
+    published: '2017-08-05'
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: hgnc-cd30
+    title: HGNC：TNFRSF8（TNF receptor superfamily member 8，舊名 CD30）
+    publisher: HUGO Gene Nomenclature Committee
+    url: https://rest.genenames.org/fetch/symbol/TNFRSF8
+    type: dataset
+    accessed: '2026-12-25'
+  - key: review2026
+    title: "Emerging Therapeutic Strategies in Cutaneous T-Cell Lymphoma: A Comprehensive Review of Clinical Trials"
+    publisher: American Journal of Clinical Dermatology
+    url: https://pubmed.ncbi.nlm.nih.gov/41920459/
+    type: paper
+    published: 2026-05
+    accessed: '2026-12-25'
+    note: 讀的是 PubMed 摘要
+  - key: innate
+    title: Innate Pharma Reports Third Quarter 2026 Business and Financial Update
+    publisher: Innate Pharma（BioSpace 轉載）
+    url: https://www.biospace.com/press-releases/innate-pharma-reports-third-quarter-2026-business-and-financial-update
+    type: press-release
+    published: 2026-11
+    accessed: '2026-12-25'
+  - key: flash2
+    title: DMC Recommends Halting Phase 3 Confirmatory Study of HyBryte in CTCL Due to Futility
+    publisher: OncLive
+    url: https://www.onclive.com/view/dmc-recommends-halting-phase-3-confirmatory-study-of-hybryte-in-ctcl-due-to-futility
+    type: news
+    published: '2026-04-28'
+    accessed: '2026-12-25'
+  - key: nhi-moga
+    title: 藥品給付規定 9.139 Mogamulizumab（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.139
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+  - key: nhi-bv
+    title: 藥品給付規定 9.56 Brentuximab vedotin（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.56
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 只引用逐字轉載的條文
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: cancer-writer-9
+  checkedBy: cancer-checker-9
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源。更正「早期病人壽命和一般人相同」只限 IA 期、區分不良事件等級、補追蹤時間與對照藥名、縮小試驗查詢範圍，並為精簡篇幅移除一則研究。
