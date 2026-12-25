@@ -10,6 +10,7 @@ import RegistryTrend from '../charts/RegistryTrend.astro';
 import DrugChip from '../content/DrugChip.astro';
 import Src from './Src.astro';
 import Plate from '../plates/Plate.astro';
+import { hasPlate } from '../plates/registry';
 import CompanyRows from '../company/CompanyRows.astro';
 import { registerSources } from '../content/page-state';
 import { safeCollection, safeEntries, readData } from '../../lib/collections';
@@ -78,7 +79,7 @@ const stage = (id: string) => STAGES.findIndex((s) => s.id === id);
           {d.types.map((t) => <div><dt>{t.name}{t.nameEn && <span lang="en">{t.nameEn}</span>}</dt><dd>{t.text}<Src k={t.src} /></dd></div>)}
         </dl>
       )}
-      {d.plates.map((id) => <Plate id={id} />)}
+      {d.plates.filter(hasPlate).map((id) => <Plate id={id} />)}
     </section>
 
     {(d.numbers.length > 0 || d.registry) && (

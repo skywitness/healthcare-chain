@@ -79,6 +79,9 @@ for (const f of files) {
     if (/^#\s/m.test(e.body)) err(f, 'body must start at ## (H1 comes from the title)');
     if (/\]\(\/(?!\/)/.test(e.body)) err(f, 'use <LearnLink>, <CompanyChip>… instead of raw internal links');
   }
+  // drawings and scenes named by the page must exist (while some are still being drawn, --partial and --only just warn)
+  for (const id of [...(d.plates ?? []), ...tag(e.body, 'Plate', 'id')]) if (!existsSync(`src/components/plates/art/${id}.astro`) || !existsSync(`src/components/plates/meta/${id}.json`)) (partial || only ? warn : err)(f, `drawing "${id}" does not exist yet`);
+  for (const id of d.scenes ?? []) if (!existsSync(`src/three/scenes/${id}/index.ts`)) (partial || only ? warn : err)(f, `scene "${id}" does not exist yet`);
   // editorial
   const ed = d.editorial;
   if (ed.status === 'fact-checked' && (!ed.checkedBy || !ed.checkedOn)) err(f, 'fact-checked needs checkedBy and checkedOn');
