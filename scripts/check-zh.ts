@@ -9,7 +9,7 @@ import { DATA_FILES, listContentFiles } from './lib/registry';
 
 const s2t = OpenCC.Converter({ from: 'cn', to: 'tw' });
 // Valid Traditional characters that OpenCC's per-character cn→tw map would rewrite (上游、占比、干擾、里程碑、征服、凶手、雇主、斗山…).
-const ALLOW = new Set(['台', '只', '才', '于', '干', '里', '面', '系', '准', '游', '占', '征', '范', '裏', '涌', '凶', '雇', '咨', '斗',
+const ALLOW = new Set(['台', '只', '才', '于', '干', '里', '面', '系', '准', '游', '占', '征', '范', '裏', '涌', '凶', '雇', '咨', '斗', '杰', '岳', '郁',
   // 醫藥用字：胜肽、症狀、羥基…（「痒」不在內，台灣寫「癢」）
   '胜', '症', '羥', '啶', '苷',
   // 公司名：衛采（Eisai）

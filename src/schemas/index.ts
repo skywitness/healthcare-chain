@@ -90,7 +90,8 @@ export function makeSchemas(ref: Ref) {
       name: z.string(),
       nameZh: z.string(),
       aliases: z.array(z.string()).default([]),
-      website: z.url(),
+      /** 官方網站；網站失效或疑似遭入侵時留空，不把讀者帶過去 */
+      website: z.url().optional(),
       hq: z.strictObject({ cityZh: z.string(), country: z.string().length(2) }),
       region: Region,
       founded: z.number().int().min(1600).max(2026).optional(),

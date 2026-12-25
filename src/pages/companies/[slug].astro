@@ -25,7 +25,7 @@ const facts = [
   ...(d.founded ? [{ label: '成立', value: `${d.founded} 年` }] : []),
   { label: '型態', value: OWNERSHIP_LABELS[d.ownership]! },
   ...d.listings.map((l) => ({ label: '代號', value: l.ticker, note: EXCHANGE_LABELS[l.exchange] })),
-  { label: '網站', value: hostOf(d.website), href: d.website },
+  ...(d.website ? [{ label: '網站', value: hostOf(d.website), href: d.website }] : []),
 ];
 const fin = d.financials;
 const years = fin ? [...fin.years].sort((a, b) => a.end.localeCompare(b.end)) : [];

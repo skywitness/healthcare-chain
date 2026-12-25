@@ -1,11 +1,13 @@
 // ClinicalTrials.gov API v2 → src/data/trials/<disease>.json
 //   npx tsx scripts/harvest/trials.ts [disease…]
+// strict: search the condition field only. The registry expands "Parkinson" to "PD", which also hits "PD-1" cancer trials;
+// the other diseases have no such clash, and the strict search would drop relevant trials there.
 // Lists active phase 3 trials, largest enrolment first. Completion dates are the sponsor's estimates.
 import { TrialSnapshotFile } from '../../src/schemas/trials';
 import { getJson, save, today } from './lib';
 
 const API = 'https://clinicaltrials.gov/api/v2/studies';
-const DISEASES: Record<string, { intr: string; cond: string }> = {
+const DISEASES: Record<string, { intr: string; cond: string; strict?: boolean }> = {
   'obesity-diabetes': {
     intr: 'semaglutide OR tirzepatide OR orforglipron OR retatrutide OR survodutide OR maridebart OR cagrilintide OR "GLP-1"',
     cond: 'obesity OR overweight OR "type 2 diabetes"',
@@ -19,6 +21,7 @@ const DISEASES: Record<string, { intr: string; cond: string }> = {
     cond: '"rheumatoid arthritis" OR psoriasis OR "psoriatic arthritis" OR "Crohn disease" OR "ulcerative colitis" OR "lupus" OR "atopic dermatitis" OR "myasthenia gravis"',
   },
   'brain-nerve': {
+    strict: true,
     intr: 'AREA[InterventionType]DRUG OR AREA[InterventionType]BIOLOGICAL OR AREA[InterventionType]GENETIC',
     cond: '"Alzheimer disease" OR "Parkinson disease" OR "amyotrophic lateral sclerosis" OR "multiple sclerosis" OR migraine',
   },
@@ -43,7 +46,7 @@ interface Study {
 const { dataTimestamp } = await getJson<{ dataTimestamp: string }>('https://clinicaltrials.gov/api/v2/version');
 async function run(id: string) {
   const q = DISEASES[id]!;
-  const base = new URLSearchParams({ 'query.intr': q.intr, 'query.cond': q.cond, 'filter.overallStatus': ACTIVE, 'filter.advanced': 'AREA[Phase]PHASE3', pageSize: '200', countTotal: 'true' });
+  const base = new URLSearchParams({ 'query.intr': q.intr, 'query.cond': q.strict ? `AREA[Condition](${q.cond})` : q.cond, 'filter.overallStatus': ACTIVE, 'filter.advanced': 'AREA[Phase]PHASE3', pageSize: '200', countTotal: 'true' });
   base.set('fields', 'NCTId,BriefTitle,OverallStatus,PrimaryCompletionDate,LeadSponsorName,Phase,EnrollmentCount,LocationCountry');
   const all: Study[] = [];
   let total = 0, token: string | undefined;

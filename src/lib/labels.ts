@@ -11,7 +11,7 @@ export const RELATION_LABELS: Record<string, string> = {
 };
 export const COUNTRY_LABELS: Record<string, string> = {
   TW: '台灣', US: '美國', CN: '中國', HK: '香港', JP: '日本', KR: '韓國', NL: '荷蘭', DE: '德國', FR: '法國', GB: '英國',
-  CH: '瑞士', SE: '瑞典', DK: '丹麥', IE: '愛爾蘭', IT: '義大利', ES: '西班牙', BE: '比利時', IL: '以色列', IN: '印度', AU: '澳洲', SG: '新加坡',
+  CH: '瑞士', SE: '瑞典', DK: '丹麥', IE: '愛爾蘭', IT: '義大利', ES: '西班牙', BE: '比利時', IL: '以色列', IN: '印度', AU: '澳洲', SG: '新加坡', MY: '馬來西亞',
 };
 export const EXCHANGE_LABELS: Record<string, string> = {
   TWSE: '證交所上市', TPEx: '櫃買中心上櫃', NASDAQ: '那斯達克', NYSE: '紐約證交所', TSE: '東京證交所', KRX: '韓國證交所', KOSDAQ: 'KOSDAQ',
