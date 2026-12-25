@@ -1,0 +1,454 @@
+kind: disease
+nameZh: 結核病
+nameEn: Tuberculosis
+aliases:
+- 肺結核
+- 肺癆
+- TB
+- 潛伏結核感染
+group: infection
+depth: full
+codes:
+  icd10:
+  - A15-A19
+spot: m-torso-lungs
+picture: lungs
+oneLiner: 結核菌引起的慢性傳染病，多半侵犯肺部，規則服藥大多能治好
+summary: 結核病由結核菌引起，隨空氣傳播，多半侵犯肺部。大部分感染的人不會發病，細菌會在體內潛伏，等免疫力變差時才活躍。2025 年台灣有 5,728 人確診，發生率比 2005 年低 66%，三分之二是 65 歲以上。它可以治好，但要同時吃好幾種藥，連續好幾個月，中斷容易養出抗藥性細菌。預防的重點是找出潛伏感染的人，提早治療。
+mechanism:
+  text: 結核菌被吸進肺部深處後，免疫細胞會把它圍起來，形成肉芽組織關住它。細菌沒有死，只是動不了，這就是潛伏感染：沒有症狀，也不會傳染。一輩子裡有 5% 到 10% 的人會發病，大約一半發生在感染後的前 5 年。年老、生病或用了壓低免疫力的藥，圍牆鬆動，細菌就會再度繁殖，破壞組織。
+  src:
+  - cdc-intro
+  - ltbi-qa
+types:
+- name: 潛伏結核感染
+  nameEn: Latent tuberculosis infection
+  text: 體內有結核菌但沒有發病，沒有症狀，也不會傳給別人。提早治療可以大幅降低日後發病的機會。
+  src:
+  - ltbi-qa
+- name: 肺結核
+  nameEn: Pulmonary tuberculosis
+  text: 最常見。痰裡驗得到細菌的人會傳染，抹片陽性的傳染力最強；開始規則服藥約兩週後，傳染力就大幅下降。
+  src:
+  - cdc-intro
+  - tb-qa
+- name: 肺外結核
+  nameEn: Extrapulmonary tuberculosis
+  text: 細菌跑到淋巴結、骨骼、腦膜、腎臟等處。台灣以淋巴和骨骼比較常見。只有肺外結核的人不會傳染。
+  src:
+  - cdc-intro
+  - tb-qa
+- name: 多重抗藥性結核病
+  nameEn: Multidrug-resistant tuberculosis
+  text: 對最重要的兩種藥 isoniazid 和 rifampicin 都有抗藥性，要改用其他藥。2025 年台灣有 63 例，列為第二類法定傳染病。
+  src:
+  - tmtc
+  - nidss-mdr
+causes:
+- text: 有傳染性的病人咳嗽、說話、唱歌時，把細菌帶進空氣，別人吸進肺裡才會感染。衣服、餐具和食物不會傳染。
+  src:
+  - tb-qa
+  - cdc-intro
+- text: 要長時間密切接觸才容易感染，所以家人和室友的風險最高。和傳染性病人親密接觸的家人，約 30% 會被感染。
+  src:
+  - cdc-intro
+- text: 感染後比較容易發病的人：長者、糖尿病、洗腎、塵肺症、營養不良、長期用類固醇或免疫抑制藥物，以及愛滋病毒感染者。抽菸和過量飲酒也會提高風險。
+  src:
+  - cdc-intro
+  - tb-qa
+  - who
+- text: 抗藥性多半是藥沒有規則吃，讓抗藥的細菌存活下來。被這種病人傳染的人，一發病就是抗藥性結核病。
+  src:
+  - tb-qa
+  - who
+signs:
+- text: 常見表現是咳嗽超過兩週、咳痰或咳血、胸痛、發燒、夜間盜汗、食慾變差、體重減輕和疲倦。早期往往不明顯，時好時壞。
+  src:
+  - mar24
+  - ltbi-qa
+  - cdc-intro
+- text: 有些人已經發病卻沒有任何症狀，仍然可能傳染給別人。
+  src:
+  - who
+detection:
+- text: 懷疑結核病時，照胸部 X 光並驗痰。驗痰包括抹片、培養和快速的核酸檢測，能確認是不是結核菌、有沒有傳染力，也能查出是否抗藥。世界衛生組織建議以快速檢測當第一步。
+  src:
+  - tb-qa
+  - cdc-intro
+  - who
+- text: 潛伏感染要另外檢查。台灣對 2 歲以上的人用抽血（丙型干擾素釋放試驗），更小的孩子多用皮膚測驗。陽性只代表感染過，要再排除已經發病。
+  src:
+  - cdc-intro
+  - ltbi-qa
+- text: 台灣會為病人的密切接觸者安排檢查，也鼓勵照護機構住民、洗腎、慢性阻塞性肺病和血糖控制不好的人接受潛伏感染檢驗。2024 年共檢驗 115,547 人，13,791 人接受潛伏感染治療。
+  src:
+  - mar24
+  - mar2025
+  - ltbi-qa
+- text: 咳不出痰的人很難檢查。2026 年發表的研究用棉棒刮舌頭取樣，在 1,380 人中找出約 80% 的病人，用痰則是 86%，很少把沒病的人誤判成有病。研究者希望這種檢測能在診間附近就做。
+  src:
+  - minidock
+numbers:
+- label: 台灣結核病確定病例
+  value: 5,728 例
+  asOf: '2025'
+  src: cdc-intro
+  basis: official
+  note: 本國籍病人，每 10 萬人 24.5 例，65 歲以上占 65.6%；2026 年截至 12 月 25 日是 4,786 例
+- label: 台灣一年死於結核病
+  value: 385 人
+  asOf: '2025'
+  src: cdc-intro
+  basis: official
+  note: 2024 年是 427 人
+- label: 台灣多重抗藥性病人的治療成功率
+  value: 87%
+  asOf: '2025'
+  src: tmtc
+  basis: official
+  note: 2007 年是 59%；全球平均 71%
+- label: 全球一年新發病與死亡人數
+  value: 1,060 萬人發病、113 萬人死亡
+  asOf: '2025'
+  src: who
+  basis: estimate
+  note: 死亡人數是單一病原體造成的傳染病中最多的
+care:
+- when: 潛伏感染，還沒發病
+  text: 先照 X 光排除已經發病，再用藥做預防性治療，完整做完能減少約九成的發病機會。台灣從 2016 年起引進短程處方，常用的組合含 rifapentine，由關懷員陪同服藥。
+  src:
+  - mar24
+  - ltbi-qa
+  - dots-116
+  - ltbi-116
+- when: 一般結核病
+  text: 同時使用好幾種藥，連續吃好幾個月。少吃幾種或自己減量，細菌就容易變得抗藥。症狀消失不等於治好，提早停藥容易復發。出現發黃、視力模糊、手腳麻或起疹子要立刻回診。
+  src:
+  - tb-qa
+  - who
+- when: 多重抗藥性結核病
+  text: 轉給專責的醫療團隊，依藥物敏感性選藥。台灣已導入全口服的短程處方，把原本約兩年的療程縮短許多。病人的藥物由公費提供。
+  src:
+  - tmtc
+- when: 同時有其他疾病
+  text: 結核藥會和很多藥互相影響，例如會讓口服避孕藥失效。糖尿病、洗腎或感染愛滋病毒的人，要讓醫師知道所有病史和用藥；血糖控制好，治療效果也比較好。
+  src:
+  - tb-qa
+treatments:
+- kind: drug
+  title: 第一線的四種藥
+  text: isoniazid、rifampicin、pyrazinamide 和 ethambutol 一起使用，台灣也有把它們做成一顆的複方。主要副作用是肝功能異常、皮疹、腸胃不適、手腳麻木和視力變化，所以治療期間要定期回診。
+  src:
+  - who
+  - tb-qa
+  - tfda
+- kind: drug
+  title: 縮短療程的新組合
+  text: 一項 2,516 人的試驗用 rifapentine 加 moxifloxacin 取代部分舊藥，把一般結核病的療程縮短三分之一，一年時沒有達到「存活而且沒有結核病」的比例是 15.5%，標準療程 14.6%，達到不輸的標準，第三級以上（較嚴重）的不良事件也相近（18.8% 對 19.3%）。rifapentine 在台灣的許可證只用於潛伏感染，2025 年 10 月已由藥廠自請註銷。
+  src:
+  - study31
+  - tfda
+- kind: drug
+  title: 抗藥性結核的 BPaLM 處方
+  text: 由 bedaquiline、pretomanid、linezolid 和 moxifloxacin 組成，全部口服。TB-PRACTECAL 試驗中，結果不好（死亡、治療失敗、中斷或復發）的比例是 11%，舊療程 48%；第三級以上或嚴重的不良事件是 19% 對 59%。這項試驗能評估的只有 128 人，而且提早停止收案。bedaquiline 台灣已核准，pretomanid 還查不到許可證。
+  src:
+  - practecal
+  - who
+  - tfda
+- kind: drug
+  title: 潛伏感染的短程處方
+  text: 用 rifapentine 加 isoniazid，在台灣納入政府的潛伏感染治療計畫。台灣的隨機試驗收了 490 位沒有愛滋病毒感染的人，比較兩種吃法，完成率是 82.9% 和 84.5%，全身性藥物反應是 12.7% 和 10.9%，差不多。常見反應是蕁麻疹和類似流感的不適。
+  src:
+  - hp-tw
+  - ltbi-116
+- kind: vaccine
+  title: 卡介苗
+  text: 能防止幼兒得到嚴重類型的結核病，例如結核性腦膜炎，減少死亡。長大後再打一次有沒有用還不清楚，目前的試驗沒有看到保護效果。台灣的嬰兒在出生滿 5 到 8 個月接種。
+  src:
+  - who
+  - cdc-intro
+  - bcg-meta
+- kind: supportive
+  title: 都治計畫（關懷服藥）
+  text: 受過訓練的關懷員每天看著病人把藥吃下去，同時注意副作用、協助申請補助。也可以用手機視訊進行。它讓病人撐完整個療程，減少抗藥性細菌。
+  src:
+  - tb-qa
+  - dots-116
+taiwan:
+- text: 結核病是第三類法定傳染病，多重抗藥性結核病是第二類。確診病人看結核門診免繳健保部分負擔；沒有健保的人，診療費由疾病管制署全額補助。
+  src:
+  - tb-qa
+  - nidss
+  - tmtc
+- text: 《傳染病防治法》規定，不能拒絕傳染病人上學、工作、安養或居住。傳染性病人在開始服藥的前兩週盡量在家休養，之後就能恢復正常生活。
+  src:
+  - tb-qa
+- text: 移工確診肺結核後，簽署同意書並由雇主提出申請，就可以留在台灣治療並保有工作。2026 年起，外籍的抗藥性結核病人也能留台接受專責團隊照顧。
+  src:
+  - tb-qa
+  - tmtc
+research:
+- title: 給成人用的新疫苗 M72/AS01E
+  stage: phase3
+  text: 卡介苗主要保護幼兒，成人還缺少好用的疫苗。M72/AS01E 在二期試驗（3,575 位已感染的成人）中，3 年內把發病率從每 100 人年 0.6 例降到 0.3 例，保護力約 50%，但誤差範圍很大；嚴重不良事件和安慰劑組相近。三期試驗在印尼與非洲四國收了 20,080 人，和安慰劑比較，主要資料預計 2028 年 4 月收完。
+  src:
+  - m72-2b
+  - m72-p3
+- title: 全新機制的藥物組合
+  stage: phase2
+  text: PARADIGM4TB 試驗收了 401 人，拿 10 種四藥組合和標準治療比較，挑出兩組值得繼續的，分別含新藥 ganfeborole 和 BTZ-043，目標是縮短療程。含 BTZ-043 的一組清除細菌的速度比標準治療快約兩成；另一組的差距還不明確，第三級以上的不良事件也較多（38% 對 24%）。有一種組合因傷肝而停止。
+  src:
+  - paradigm
+- title: 更安全的 sorfequiline
+  stage: phase2
+  text: 它和 bedaquiline 同類，希望效果更好、更安全。二期試驗把三種劑量各搭配 pretomanid 和 linezolid，讓一般結核病人使用，在喬治亞、南非、坦尚尼亞、烏干達和菲律賓進行，目的是挑出適合做三期試驗的劑量。
+  src:
+  - sorfequiline
+- title: 再打一次卡介苗，沒有用
+  stage: phase2
+  text: 有人希望青少年補打卡介苗能擋住感染。1,836 位青少年的試驗追蹤約 30 個月，持續感染的有 62 人，安慰劑組 59 人，沒有保護效果，打針處的紅腫潰瘍則比較多。
+  src:
+  - bcg-revac
+genes:
+- symbol: TYK2
+  text: 影響免疫細胞對付結核菌的訊號。兩份基因都是 P1104A 版本的人很少，但在歐洲裔的研究中，他們得結核病的機會明顯較高（勝算比約 5）。
+  src:
+  - tyk2
+- symbol: NAT2
+  text: 決定身體分解 isoniazid 的快慢。分解慢的人比較容易傷肝，一項 140 人的研究中是 51.2% 對 25.2%。
+  src:
+  - nat2
+trials:
+  cond: Tuberculosis
+companies:
+- johnson-johnson
+related:
+- hiv
+- pneumonia
+- bronchiectasis
+- pneumoconiosis
+- antibiotic-resistance
+- pleural-effusion
+- type-2-diabetes
+- kidney-failure
+glossary:
+- vaccine
+- non-inferiority
+- sensitivity-specificity
+- placebo
+- small-molecule
+- tfda
+- nhi-taiwan
+sources:
+- key: cdc-intro
+  title: 疾病介紹（結核病）
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Category/Page/7j5JlWAmqm3nCFYLzQt0hA
+  type: government
+  lang: zh-TW
+  published: '2026-12-21'
+  accessed: '2026-12-25'
+- key: ltbi-qa
+  title: 接觸者檢查及潛伏結核感染評估與治療
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Category/QAPage/uw1IOseqbnBZMT7JcNufqQ
+  type: government
+  lang: zh-TW
+  published: '2022-11-22'
+  accessed: '2026-12-25'
+- key: tb-qa
+  title: 結核病問與答
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Category/QAPage/KTA0yM341JAjby0kdpRBjw
+  type: government
+  lang: zh-TW
+  published: '2022-03-02'
+  accessed: '2026-12-25'
+- key: tmtc
+  title: 抗藥性結核病醫療照護團隊成立20年，守護病人完成治療，疾管署感恩夥伴攜手傳承
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Bulletin/Detail/hd4_ix90nJCRgCxoaz4gaw?typeid=9
+  type: government
+  lang: zh-TW
+  published: '2026-09-15'
+  accessed: '2026-12-25'
+- key: nidss-mdr
+  title: 傳染病統計資料查詢系統：多重抗藥性結核病
+  publisher: 衛生福利部疾病管制署
+  url: https://nidss.cdc.gov.tw/nndss/disease?id=010m
+  type: dataset
+  lang: zh-TW
+  published: '2026-12-25'
+  accessed: '2026-12-25'
+  note: 以「年」為單位查詢 2016 到 2026 年，2026 年資料截至 12 月 25 日。
+- key: who
+  title: Tuberculosis
+  publisher: 世界衛生組織（WHO）
+  url: https://www.who.int/news-room/fact-sheets/detail/tuberculosis
+  type: government
+  lang: en
+  published: '2026-11-12'
+  accessed: '2026-12-25'
+- key: mar24
+  title: 「消除結核 社區同行」 群策群力響應世界結核病日
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Bulletin/Detail/l0T0gw3bDOoMAYmR1ORaVw?typeid=9
+  type: government
+  lang: zh-TW
+  published: '2026-03-24'
+  accessed: '2026-12-25'
+- key: mar2025
+  title: 為一同響應世界結核病日，疾管署舉辦「舉手一起篩，結核說掰掰」記者會，呼籲民眾重視潛伏結核感染的檢驗及治療
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Bulletin/Detail/4CoNZUkgRKzUDBEU8RwLug?typeid=9
+  type: government
+  lang: zh-TW
+  published: '2025-03-24'
+  accessed: '2026-12-25'
+- key: minidock
+  title: Pulmonary Tuberculosis Detection with MiniDock MTB Using Swab Samples
+  publisher: The New England Journal of Medicine
+  url: https://pubmed.ncbi.nlm.nih.gov/42054680/
+  type: paper
+  lang: en
+  published: '2026-04-30'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: dots-116
+  title: 116 年都治計畫作業手冊
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Uploads/b63b76f9-f0c5-491c-9af0-2a3d95776187.pdf
+  type: government
+  lang: zh-TW
+  accessed: '2026-12-25'
+- key: ltbi-116
+  title: 116 年維持治療個案潛伏結核感染（LTBI）檢驗與治療計畫
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Uploads/8de08903-e95f-4f07-b090-ac230893c4a4.pdf
+  type: government
+  lang: zh-TW
+  accessed: '2026-12-25'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: 查抗結核藥：四合一複方與 bedaquiline 有許可證；rifapentine 許可證已於 2025-10-07 自請註銷，pretomanid 查無資料。
+- key: study31
+  title: Four-Month Rifapentine Regimens with or without Moxifloxacin for Tuberculosis
+  publisher: The New England Journal of Medicine
+  url: https://pubmed.ncbi.nlm.nih.gov/33951360/
+  type: paper
+  lang: en
+  published: '2021-05-06'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: practecal
+  title: A 24-Week, All-Oral Regimen for Rifampin-Resistant Tuberculosis
+  publisher: The New England Journal of Medicine
+  url: https://pubmed.ncbi.nlm.nih.gov/36546625/
+  type: paper
+  lang: en
+  published: '2022-12-22'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: hp-tw
+  title: 'One-month daily and three-month weekly rifapentine plus isoniazid are comparable in completion rate and safety for latent tuberculosis infection in non-HIV Population: a randomized controlled trial'
+  publisher: Clinical Microbiology and Infection
+  url: https://pubmed.ncbi.nlm.nih.gov/38996972/
+  type: paper
+  lang: en
+  published: '2024-07-10'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: bcg-meta
+  title: 'Efficacy, immunogenicity, and safety of BCG revaccination against Mycobacterium tuberculosis: A systematic review and meta-analysis'
+  publisher: Human Vaccines & Immunotherapeutics
+  url: https://pubmed.ncbi.nlm.nih.gov/41689765/
+  type: paper
+  lang: en
+  published: '2026-02-14'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: nidss
+  title: 傳染病統計資料查詢系統：結核病
+  publisher: 衛生福利部疾病管制署
+  url: https://nidss.cdc.gov.tw/nndss/disease?id=010
+  type: dataset
+  lang: zh-TW
+  published: '2026-12-25'
+  accessed: '2026-12-25'
+  note: 以「年」為單位查詢 2016 到 2026 年，2026 年資料截至 12 月 25 日。
+- key: m72-2b
+  title: Final Analysis of a Trial of M72/AS01E Vaccine to Prevent Tuberculosis
+  publisher: The New England Journal of Medicine
+  url: https://pubmed.ncbi.nlm.nih.gov/31661198/
+  type: paper
+  lang: en
+  published: '2019-10-29'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: m72-p3
+  title: Study to Assess Efficacy and Safety of M72/AS01E-4 Mycobacterium Tuberculosis (Mtb) Vaccine in Adolescents and Adults（NCT06062238）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT06062238
+  type: registry
+  lang: en
+  published: '2026-08-28'
+  accessed: '2026-12-25'
+- key: paradigm
+  title: Assessing Multiple Treatment Regimens for Tuberculosis
+  publisher: The New England Journal of Medicine
+  url: https://pubmed.ncbi.nlm.nih.gov/43056221/
+  type: paper
+  lang: en
+  published: '2026-11-19'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: sorfequiline
+  title: Protocol for a phase 2, partially blinded, randomized trial assessing the safety and efficacy of sorfequiline or bedaquiline in combination with pretomanid and linezolid in adult participants with newly diagnosed, drug-sensitive, smear-positive pulmonary tuberculosis (NC-009)
+  publisher: Trials
+  url: https://pubmed.ncbi.nlm.nih.gov/41495827/
+  type: paper
+  lang: en
+  published: '2026-01-06'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: bcg-revac
+  title: BCG Revaccination for the Prevention of Mycobacterium tuberculosis Infection
+  publisher: The New England Journal of Medicine
+  url: https://pubmed.ncbi.nlm.nih.gov/40334156/
+  type: paper
+  lang: en
+  published: '2025-05-08'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: tyk2
+  title: Homozygosity for TYK2 P1104A underlies tuberculosis in about 1% of patients in a cohort of European ancestry
+  publisher: Proceedings of the National Academy of Sciences of the United States of America
+  url: https://pubmed.ncbi.nlm.nih.gov/31068474/
+  type: paper
+  lang: en
+  published: '2019-05-08'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: nat2
+  title: NAT2 and CYP2E1 polymorphisms and susceptibility to first-line anti-tuberculosis drug-induced hepatitis
+  publisher: The International Journal of Tuberculosis and Lung Disease
+  url: https://pubmed.ncbi.nlm.nih.gov/20392357/
+  type: paper
+  lang: en
+  published: 2010-05
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-13
+  checkedBy: disease-checker-c
+  checkedOn: '2026-12-25'
+  notes: 補上 rifapentine 台灣許可證 2025 年 10 月已註銷、統計只計本國籍、移工留台治療的條件；把「嚴重不良事件」改回論文用的第三級以上不良事件；重查疾管署統計系統。

@@ -1,0 +1,164 @@
+kind: disease
+nameZh: 遺傳性心律不整（Brugada 與長 QT 症候群）
+nameEn: Brugada syndrome and long QT syndrome
+aliases: ["布魯格達氏症候群", "長 QT 症候群", "LQTS", "BrS"]
+group: heart-vessel
+depth: short
+codes: { icd10: ["I45.81", "I49.8"] }
+spot: m-torso-heart
+picture: heart
+oneLiner: "心臟外觀正常，電路卻天生不穩，可能突然昏倒"
+summary: "這類病人的心臟結構看起來沒問題，毛病在心肌細胞的離子通道。平常可能毫無感覺，某些時刻卻會出現危險的心律不整，甚至猝死。Brugada 症候群在亞洲較常見，多在休息或睡眠時發作。確診後，家人也需要檢查。"
+mechanism:
+  text: "心跳靠鈉、鉀、鈣等離子進出心肌細胞來推動，離子通道就是它們的門。基因變化讓門開關失常，心室的電流變得混亂，心臟就無法有效送血。"
+  src: [nhlbi-lqts, mlg-brs]
+types:
+  - name: Brugada 症候群
+    nameEn: Brugada syndrome
+    text: "估計每 1 萬人有 5 人，男性是女性的 8 到 10 倍，猝死多發生在 40 歲左右。亞洲人口中較多，東南亞早年記載的「不明原因夜間猝死症候群」，後來確認是同一種病。"
+    src: [mlg-brs]
+  - name: 長 QT 症候群
+    nameEn: Long QT syndrome
+    text: "心肌充電的時間太長。遺傳型約每 2,000 人有 1 人，多從小開始，情緒激動、運動或睡眠時都可能發作。"
+    src: [mlg-rws, nhlbi-lqts]
+causes:
+  - text: "多半是顯性遺傳，父母一方有，孩子有一半機會。有些藥物，以及血鉀、血鈣異常，也會引發類似問題或讓它更嚴重。"
+    src: [mlg-brs, mlg-rws, nhlbi-lqts]
+signs:
+  - text: "可能出現昏倒、抽搐或睡眠中發出喘氣聲，也有人完全沒有症狀。長 QT 病人約每 10 人有 1 人，第一次表現就是心臟停止。不明原因昏倒，尤其家族有人年輕猝死，需要就醫檢查。"
+    src: [nhlbi-lqts, mlg-brs]
+detection:
+  - text: "主要靠心電圖。圖形可能時有時無，所以要重複做，或戴連續記錄器。基因檢測有助於找出類型和篩檢家人，但驗不到變化不代表沒有病。"
+    src: [nhlbi-lqts, mlg-brs]
+numbers:
+  - label: 台灣 Brugada 病人驗到 SCN5A 突變的比例
+    value: "約 8%"
+    asOf: "2010"
+    src: scn5a-tw
+    basis: study
+    note: "47 位病人中 4 位，白人約 20%～25%。多數病人沒有猝死家族史。"
+treatments:
+  - kind: lifestyle
+    title: 避開誘發因素
+    text: "長 QT 病人要避開會延長 QT 的藥物，有些人也要避免游泳等劇烈活動。哪些要避開，由醫師依類型判斷。"
+    src: [nhlbi-lqts]
+  - kind: drug
+    title: 藥物
+    text: "乙型阻斷劑可避免長 QT 病人的心跳在緊張或運動時變快，降低心律不整的風險，但不能治好病因。Brugada 病人反覆發作時，可能用 quinidine；台灣有這個藥的許可證，核准的是其他心律不整，沒有列出 Brugada 症候群。"
+    src: [nhlbi-lqts, brs-meta, tfda]
+  - kind: device
+    title: 植入式去顫器
+    text: "用手術放進體內，偵測到致命的心律不整時立刻電擊，能預防猝死。通常用在曾經心臟停止或風險高的人。"
+    src: [nhlbi-arr-t, bravo]
+  - kind: device
+    title: Brugada 的導管電燒
+    text: "燒掉右心室表面不穩定的區域。BRAVE 隨機試驗收 52 位有症狀、已裝去顫器的病人，追蹤三年，電燒組發生心室顫動的風險比沒有電燒的對照組低約七成，試驗因此提早結束。併發症是一人心包膜出血，沒有留下長期影響。"
+    src: [brave]
+research:
+  - title: 針對長 QT 病因的口服藥
+    stage: phase2
+    text: "現有藥物多半只能減少發作。THRV-1268 希望直接把延長的 QT 縮短。針對第 2 型和第 3 型病人的二／三期試驗在 2026 年 3 月開始，預計收 84 人，沒有對照組，還沒有結果。"
+    src: [nct-thrv]
+genes:
+  - symbol: SCN5A
+    text: "鈉離子通道。功能減弱和 Brugada 有關，也是長 QT 的原因之一。"
+    src: [mlg-brs, mlg-rws]
+  - symbol: KCNQ1
+    text: "鉀離子通道，是長 QT 最常見的致病基因之一。"
+    src: [mlg-rws]
+  - symbol: KCNH2
+    text: "另一個鉀離子通道，改變時也是長 QT 常見的原因。"
+    src: [mlg-rws]
+trials: { cond: "Brugada Syndrome OR Long QT Syndrome" }
+related: [supraventricular-tachycardia, hypertrophic-cardiomyopathy, epilepsy, atrial-fibrillation]
+glossary: [mutation, protein, randomization]
+sources:
+  - key: nhlbi-lqts
+    title: "Long QT Syndrome"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/long-qt-syndrome"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlg-brs
+    title: "Brugada syndrome: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/brugada-syndrome/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlg-rws
+    title: "Romano-Ward syndrome: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/romano-ward-syndrome/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: scn5a-tw
+    title: "Unique clinical characteristics and SCN5A mutations in patients with Brugada syndrome in Taiwan"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26154754/"
+    type: paper
+    lang: en
+    published: "2013-03-15"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: brs-meta
+    title: "Long-term of epicardial radiofrequency ablation and benefit for recurrent ventricular arrhythmia in Brugada syndrome: A systematic review and meta-analysis"
+    publisher: "Journal of Arrhythmia"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40343202/"
+    type: paper
+    lang: en
+    published: "2025-05-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症。"
+  - key: nhlbi-arr-t
+    title: "Arrhythmias: Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/arrhythmias/treatment"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: bravo
+    title: "Long-Term Outcomes of Brugada Substrate Ablation: A Report from BRAVO"
+    publisher: "Circulation"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36960730/"
+    type: paper
+    lang: en
+    published: "2023-03-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: brave
+    title: "Brugada Syndrome Ablation for the Prevention of Ventricular Fibrillation Episodes (BRAVE)"
+    publisher: "Heart Rhythm"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40294736/"
+    type: paper
+    lang: en
+    published: "2025-04-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-thrv
+    title: "Evaluation of the Efficacy and Safety of THRV-1268 in Participants With Long QT Syndrome Type 2 (LQTS2) and Type 3 (LQTS3)（NCT07277582）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07277582"
+    type: registry
+    lang: en
+    published: "2026-09-21"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-2
+  checkedBy: disease-checker-b
+  checkedOn: '2026-12-25'
+  notes: 逐句核對來源與許可證；乙型阻斷劑效果改保守，註明 quinidine 在台灣的適應症不含 Brugada，補上試驗設計

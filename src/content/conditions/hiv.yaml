@@ -1,0 +1,518 @@
+kind: disease
+nameZh: 愛滋病毒感染
+nameEn: HIV infection
+aliases:
+  - HIV
+  - 愛滋病
+  - AIDS
+  - 後天免疫缺乏症候群
+  - 人類免疫缺乏病毒感染
+group: infection
+depth: full
+codes:
+  icd10:
+    - B20-B24
+  orpha: []
+spot: m-torso-lymph
+picture: lymph
+oneLiner: 病毒攻擊免疫細胞；還不能治癒，但穩定服藥就能正常生活，也不會經由性行為傳染
+summary: 愛滋病毒（HIV）專門攻擊免疫系統的 CD4 細胞。放著不管，多年後身體會擋不住原本不嚴重的感染，這個階段才叫愛滋病。現在的藥能把病毒壓到驗不到，感染者可以工作、結婚、生小孩，也不會經由性行為傳給伴侶。台灣的新通報人數從 2018 年起大致下降，2025 年本國籍是 879 人。預防藥、快篩與長效針劑，是這幾年變化最大的地方。
+mechanism:
+  text: 病毒抓住 CD4 細胞表面的受體鑽進去，把自己的遺傳物質轉成 DNA，插進細胞的染色體，再命令細胞大量製造新病毒。CD4 細胞一批批死去，免疫力就慢慢垮掉。有些被感染的細胞會進入休眠，免疫系統和藥物都找不到它們，這叫「潛伏庫」。只要停藥，它們就可能醒來，病毒又會回升，所以現在的藥要一直吃。
+  src:
+    - life-cycle
+    - reservoir
+types:
+  - name: 急性初期感染
+    nameEn: Acute HIV infection
+    text: 感染後約 2 到 6 週，部分的人出現像感冒的症狀。這時血液裡的病毒很多，傳染力強，但檢驗可能還驗不出來。
+    src:
+      - cdc-intro
+  - name: 隱形期
+    nameEn: Clinical latency
+    text: 沒有症狀的階段，一般長達 5 到 15 年。很多人不知道自己感染，仍可能傳給別人。
+    src:
+      - cdc-intro
+  - name: 愛滋病（發病）
+    nameEn: AIDS
+    text: 免疫力掉得太低，開始出現肺囊蟲肺炎、肺結核、口腔念珠菌等伺機性感染或腫瘤。治療後，免疫力仍有機會回升。
+    src:
+      - cdc-intro
+      - cdc-care
+  - name: HIV-1 與 HIV-2
+    text: 全世界絕大多數是 HIV-1。HIV-2 主要在西非，致病力較低，病程也比較慢。
+    src:
+      - cdc-intro
+causes:
+  - text: 不戴保險套的性行為是台灣最主要的感染途徑。病毒在精液、陰道分泌物和血液裡，經由黏膜或傷口進入身體。
+    src:
+      - cdc-2026sep
+      - who-hiv
+  - text: 共用針頭、針筒或稀釋液，也會直接把帶病毒的血液送進身體。
+    src:
+      - cdc-intro
+  - text: 感染的母親可能在懷孕、生產或哺乳時傳給孩子。台灣的孕婦愛滋篩檢率超過 99%，這類感染已經非常少。
+    src:
+      - cdc-intro
+      - cdc-preg
+  - text: 擁抱、牽手、共用餐具或馬桶、蚊子叮咬，都不會傳染。已有其他性病的人，感染的機會比較高。
+    src:
+      - cdc-uu
+      - who-hiv
+signs:
+  - text: 剛感染的幾週內，可能完全沒感覺，也可能發燒、頭痛、起疹子、喉嚨痛，很像流感。
+    src:
+      - who-hiv
+  - text: 免疫力下降後，常見淋巴結腫大、體重減輕、反覆發燒、腹瀉和咳嗽。這些症狀許多病都有，要靠檢驗才能確定。
+    src:
+      - who-hiv
+detection:
+  - text: 先做快篩或抽血初步篩檢，驗的是抗體或病毒的蛋白質。結果是陽性，還要再做確認檢驗，才算確診。
+    src:
+      - who-hiv
+      - cdc-2026sep
+  - text: 剛感染時驗不出來，這段時間叫空窗期，約 3 到 12 週，依檢驗方法而不同。直接驗病毒核酸，最快可以縮短到 11 天。
+    src:
+      - cdc-intro
+  - text: 疾病管制署建議，有過性行為的人至少篩檢一次；有不安全性行為的人每年至少一次。全台有 104 家醫事機構提供免費匿名篩檢，也可以買試劑自己驗。
+    src:
+      - cdc-2026sep
+  - text: 確診後會追蹤兩個數字：病毒量，看藥有沒有壓住病毒；CD4 細胞數，看免疫力剩多少。
+    src:
+      - cdc-care
+      - who-hiv
+numbers:
+  - label: 台灣新通報感染人數（本國籍）
+    value: 815 人
+    asOf: 2026-11
+    src: hiv-monthly
+    note: 2026 年 1 到 11 月；2025 年全年 879 人，2024 年 1,000 人
+    basis: official
+  - label: 台灣存活的感染者（本國籍）
+    value: 36,972 人
+    asOf: 2026-11
+    src: hiv-monthly
+    note: 1984 年以來累計通報 46,940 人
+    basis: official
+  - label: 台灣的三個 95 目標
+    value: 93%、96%、95%
+    asOf: '2025'
+    src: cdc-aidsday
+    note: 依序是知道自己感染、已知者有在治療、治療者成功壓住病毒的比例；全球平均是 88%、89%、95%
+    basis: official
+  - label: 全球感染者
+    value: 約 4,100 萬人
+    asOf: '2025'
+    src: who-hiv
+    note: 2025 年約 57 萬人死於相關原因
+    basis: estimate
+care:
+  - when: 確診後
+    text: 不必等到免疫力變差，確診就開始用藥，台灣從 2021 年起可以當天開始。第一線是單錠的口服複方藥，會先查有沒有 B 型肝炎。歐美追蹤 20 萬人的研究發現，CD4 細胞數高的人，預期壽命只比一般人少幾年，所以早診斷很重要。
+    src:
+      - tw-40y
+      - cdc-uu
+      - us-guide
+      - life-exp
+  - when: 病毒已經壓住
+    text: 維持穩定服藥並定期回診。病毒量持續低於每毫升 200 copies，就不會經由性行為傳給別人，這個國際共識叫 U=U。中斷服藥會讓病毒回升，還可能產生抗藥性。
+    src:
+      - cdc-uu
+      - cdc-care
+  - when: 每天服藥有困難
+    text: 台灣從 2024 年起提供長效針劑，條件包括病毒已受控制、對針劑成分沒有抗藥性、沒有合併 B 型肝炎，而且醫師要事先申請。
+    src:
+      - cdc-care
+  - when: 多重抗藥性
+    text: 病毒對很多種藥都沒反應時，醫師會重新組合藥物，並加入作用位置不同的新藥。台灣核准的有 lenacapavir，以及中裕新藥的抗體藥 Trogarzo（ibalizumab，2026 年 6 月核發許可證）。
+    src:
+      - tfda
+  - when: 剛有感染風險
+    text: 可能接觸到病毒後，72 小時內開始吃預防藥，可以降低感染機會，愈早愈好。台灣由指定醫院的醫師評估後給藥。
+    src:
+      - pep
+      - cdc-intro
+treatments:
+  - kind: drug
+    title: 單錠口服複方藥
+    text: 把兩、三種藥做成一錠，同時擋住病毒複製的不同步驟，病毒就難以突變逃脫。主力是嵌合酶抑制劑，例如 bictegravir 或 dolutegravir 的複方，台灣都已核准。常見的困擾有頭痛和體重增加。
+    src:
+      - us-guide
+      - isl-053
+      - tfda
+  - kind: drug
+    title: 長效針劑 cabotegravir＋rilpivirine
+    text: 由醫護人員定期注射，取代每天吃藥。美國的 LATITUDE 試驗找了 306 位很難按時服藥的人，48 週時治療失敗的比例，打針組是 22.8%，口服組是 41.2%；兩組不良事件都是四成多。這種藥不能延誤回診，否則治療失敗的風險會升高。
+    src:
+      - latitude
+      - cdc-care
+      - cdc-review
+  - kind: drug
+    title: 衣殼抑制劑 lenacapavir
+    text: 卡住病毒的蛋白質外殼，注射後能在體內留很久。台灣核准給有多重抗藥性的成人，要和其他藥一起用。常見副作用是注射部位反應和噁心。
+    drugs:
+      - lenacapavir
+    src:
+      - tfda
+      - sun-label
+  - kind: drug
+    title: 事前預防藥（PrEP）
+    text: 給還沒感染、但有風險的人。口服藥穩定服用，保護效果可達 90% 以上。長效針劑 cabotegravir 在台灣也核准用於預防。使用前要先確定沒有感染，也擋不住梅毒、淋病等其他性病。
+    src:
+      - cdc-prep
+      - tfda
+  - kind: supportive
+    title: 預防與治療其他感染
+    text: 免疫力低的時候，結核病、隱球菌腦膜炎和嚴重細菌感染最危險，需要另外檢查、預防或治療。B 型肝炎、C 型肝炎和 M 痘遇上 HIV，也會變得更嚴重。
+    src:
+      - who-hiv
+taiwan:
+  - text: 本國籍感染者開始服藥的前 2 年，醫療費用由疾病管制署支付；滿 2 年後改由健保給付，部分負擔仍由疾病管制署支付。
+    src:
+      - cdc-nhi
+  - text: 政府從 2016 年起補助 PrEP，2025 年服務據點增加到 114 家。2023 年公告的對象是感染者的伴侶和 35 歲以下的年輕族群，2026 年又新增女性長效針劑補助。lenacapavir 的預防用途台灣還沒核准。
+    src:
+      - cdc-prep
+      - prep-guide
+      - cdc-aidsday
+      - tfda
+  - text: HIV 感染是第三類法定傳染病，醫師要通報。2026 年前 11 個月的本國籍通報數是 815 人，比前一年同期多 5 人，疾病管制署認為長期仍是下降。
+    src:
+      - nidss-hiv
+      - cdc-aidsday
+research:
+  - title: 一週吃一次的藥
+    stage: phase3
+    text: islatravir 加 lenacapavir 的複方錠，一週一次。三期試驗 ISLEND-1 有 607 位病毒已受控制的人參加，48 週時病毒量仍低於 50 copies 的比例，新藥組 93.4%，每天吃藥組 92.4%，嚴重不良事件為 5.3% 對 4.6%。台灣還沒有核准。
+    src:
+      - islend1
+      - tfda
+  - title: 半年一次的完整治療
+    stage: phase3
+    text: 把 lenacapavir 和兩種廣效中和抗體搭配，一年打兩次，不用再每天吃藥。兩項三期試驗各預計收 850 人，台灣都有試驗點，主要結果預計 2029 年才會出來。台灣的中裕新藥也在美國做兩種抗體組合的二期試驗，每 8 週注射一次。
+    src:
+      - bnab-683
+      - bnab-682
+      - tmb
+  - title: 美國 2026 年核准的兩種新複方
+    stage: new
+    text: doravirine 加 islatravir 在 2026 年 4 月獲美國核准，給病毒已受控制的成人換藥使用。同年 8 月，美國也核准 bictegravir 加 lenacapavir 的複方；試驗對象原本要吃好幾種藥，改成一錠後，病毒控制的效果不輸原本的組合。台灣都還沒有許可證。
+    src:
+      - ajmc-isl
+      - artistry1
+      - len-label
+      - tfda
+  - title: 疫苗：一步一步教出抗體
+    stage: phase1
+    text: 目前還沒有疫苗。難處在於，要能對付千變萬化的病毒株，得先喚醒體內極少數有潛力的 B 細胞，再一步步訓練它做出「廣效」抗體。2025 年發表的一期試驗顯示，第一步在多數受試者身上做得到，但離真正有保護力還很遠。
+    src:
+      - germline
+  - title: 移植後不用吃藥的少數人
+    stage: phase1
+    text: 在這之前，全球公認治癒的只有 6 人，都是為了治療血液癌症而做幹細胞移植。2025 年底發表的新個案，捐贈者並沒有完全缺少 CCR5，病人停藥後仍超過 6 年驗不到病毒。這不是一般感染者能用的治療，但說明缺少 CCR5 不是必要條件，把潛伏庫清乾淨才是重點。
+    src:
+      - seventh
+genes:
+  - symbol: CCR5
+    text: 病毒進入細胞的第二道門。兩份基因都帶 Δ32 缺損的人很難被感染，但這種變化幾乎只出現在歐洲裔。
+    src:
+      - ccr5
+  - symbol: HLA-B
+    text: 幫免疫系統辨認被感染的細胞。帶有 B*57 或 B*27 型的人，不吃藥時體內病毒量通常比較低。
+    src:
+      - elite
+trials:
+  cond: HIV Infections
+companies:
+  - gilead
+  - gsk
+  - merck-msd
+  - taimed
+related:
+  - tuberculosis
+  - syphilis
+  - hepatitis-b
+  - candidiasis
+  - mpox
+  - kaposi-sarcoma
+glossary:
+  - vaccine
+  - immune-system
+  - receptor
+  - antibody
+  - dna
+  - tfda
+sources:
+  - key: life-cycle
+    title: The HIV Life Cycle
+    publisher: 美國國家衛生研究院（NIH）HIVinfo
+    url: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-life-cycle
+    type: government
+    lang: en
+    published: '2025-04-09'
+    accessed: '2026-12-25'
+  - key: reservoir
+    title: What is a Latent HIV Reservoir?
+    publisher: 美國國家衛生研究院（NIH）HIVinfo
+    url: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/what-latent-hiv-reservoir
+    type: government
+    lang: en
+    published: '2025-05-28'
+    accessed: '2026-12-25'
+  - key: pep
+    title: Post-Exposure Prophylaxis (PEP)
+    publisher: 美國國家衛生研究院（NIH）HIVinfo
+    url: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/post-exposure-prophylaxis-pep
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: cdc-intro
+    title: 人類免疫缺乏病毒（愛滋病毒）感染：疾病介紹
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/Page/lehLY2EFku4q7Gqv4bql2w
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: cdc-care
+    title: 病人之治療照護（愛滋病毒感染）
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/Page/tBeiXNvq_PG60N3RQAceFg
+    type: government
+    lang: zh-TW
+    published: '2025-01-08'
+    accessed: '2026-12-25'
+  - key: cdc-2026sep
+    title: 響應9/4世界性健康日，疾管署推出限時2週愛滋自我篩檢「買一送一」活動
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/ListContent/TKG-8nvtp3Y1fHxeMxWJ1Q?uaid=pV1lMPPtP6_G0CP4qTqMIA
+    type: government
+    lang: zh-TW
+    published: '2026-09-04'
+    accessed: '2026-12-25'
+  - key: cdc-aidsday
+    title: 疾管署響應世界愛滋日「為愛應援，勇往直前」
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/ListContent/TKG-8nvtp3Y1fHxeMxWJ1Q?uaid=5C64pm8Y7-YsLCff-Lg1nA
+    type: government
+    lang: zh-TW
+    published: '2026-12-01'
+    accessed: '2026-12-25'
+  - key: cdc-uu
+    title: 「U=U (愛滋病毒量測不到＝傳不出去)」，正確認知消除愛滋污名與歧視
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/ListContent/TKG-8nvtp3Y1fHxeMxWJ1Q?uaid=GD_HGHyQkCsS93iBHICU9g
+    type: government
+    lang: zh-TW
+    published: '2025-01-07'
+    accessed: '2026-12-25'
+  - key: cdc-preg
+    title: 自10月1日起，擴大將人工流產納入孕婦公費愛滋篩檢服務對象
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/ListContent/TKG-8nvtp3Y1fHxeMxWJ1Q?uaid=mbc1TN00tVuX7BcEE7kLfQ
+    type: government
+    lang: zh-TW
+    published: '2024-09-18'
+    accessed: '2026-12-25'
+  - key: cdc-prep
+    title: 公費PrEP計畫擴大服務據點及名額
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/ListContent/TKG-8nvtp3Y1fHxeMxWJ1Q?uaid=jVWtrYy3T_D0ubOnccZE4A
+    type: government
+    lang: zh-TW
+    published: '2023-01-17'
+    accessed: '2026-12-25'
+  - key: prep-guide
+    title: 第三版臺灣愛滋暴露前預防性投藥使用指引（2025-04-01）
+    publisher: 衛生福利部疾病管制署、台灣愛滋病學會
+    url: https://www.cdc.gov.tw/File/Get/s7vFaHCkcllomO4m9c9FMg
+    type: government
+    lang: zh-TW
+    published: '2025-04-01'
+    accessed: '2026-12-25'
+  - key: cdc-nhi
+    title: 愛滋感染者自確診開始服藥二年後之醫療費用回歸健保給付案問答集（民眾篇）
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/Page/eddXqDDDP8g_YPVnZGE45g
+    type: government
+    lang: zh-TW
+    published: '2021-01-26'
+    accessed: '2026-12-25'
+  - key: cdc-review
+    title: 抗人類免疫缺乏病毒處方審查作業（2025-09-16 版）
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/Page/Ql42Jb2sJlw69iwyF5nB0w
+    type: government
+    lang: zh-TW
+    published: '2025-09-16'
+    accessed: '2026-12-25'
+  - key: hiv-monthly
+    title: HIV/AIDS 統計月報表（2026 年 11 月）
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/File/Get/6fEWsP5iQmUBsWvsEkL9MQ
+    type: dataset
+    lang: zh-TW
+    published: '2026-12-01'
+    accessed: '2026-12-25'
+  - key: nidss-hiv
+    title: 傳染病統計資料查詢系統：人類免疫缺乏病毒感染
+    publisher: 衛生福利部疾病管制署
+    url: https://nidss.cdc.gov.tw/nndss/disease?id=044
+    type: dataset
+    lang: zh-TW
+    published: '2026-12-25'
+    accessed: '2026-12-25'
+  - key: who-hiv
+    title: HIV and AIDS
+    publisher: 世界衛生組織（WHO）
+    url: https://www.who.int/news-room/fact-sheets/detail/hiv-aids
+    type: government
+    lang: en
+    published: '2026-07-27'
+    accessed: '2026-12-25'
+  - key: us-guide
+    title: 'Guidelines for the Use of Antiretroviral Agents in Adults and Adolescents With HIV: What to Start'
+    publisher: 美國衛生及公共服務部（HHS）指引小組
+    url: https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-arv/what-start-initial-combination-regimens
+    type: government
+    lang: en
+    published: '2026-09-24'
+    accessed: '2026-12-25'
+  - key: tw-40y
+    title: 'Forty years of HIV infection and AIDS in Taiwan: Reflection on the past and looking toward the future'
+    publisher: Journal of microbiology, immunology, and infection = Wei mian yu gan ran za zhi
+    url: https://pubmed.ncbi.nlm.nih.gov/39562191/
+    type: paper
+    lang: en
+    published: 2025-02
+    accessed: '2026-12-25'
+  - key: life-exp
+    title: 'Life expectancy after 2015 of adults with HIV on long-term antiretroviral therapy in Europe and North America: a collaborative analysis of cohort studies'
+    publisher: The Lancet HIV
+    url: https://pubmed.ncbi.nlm.nih.gov/36958365/
+    type: paper
+    lang: en
+    published: 2023-05
+    accessed: '2026-12-25'
+  - key: isl-053
+    title: 'Fixed-dose daily doravirine (100 mg) with islatravir (0·25 mg) versus bictegravir, emtricitabine, and tenofovir alafenamide for initial HIV-1 therapy: 48-week results of a phase 3, randomised, controlled, double-blind, non-inferiority trial'
+    publisher: The Lancet HIV
+    url: https://pubmed.ncbi.nlm.nih.gov/41763226/
+    type: paper
+    lang: en
+    published: 2026-07
+    accessed: '2026-12-25'
+  - key: latitude
+    title: Cabotegravir plus Rilpivirine for Persons with HIV and Adherence Challenges
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/41707171/
+    type: paper
+    lang: en
+    published: '2026-02-26'
+    accessed: '2026-12-25'
+  - key: len-label
+    title: openFDA：lenacapavir 各產品核准紀錄
+    publisher: 美國食品藥物管理局（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lenacapavir%22&limit=20
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: sun-label
+    title: openFDA：Sunlenca 美國仿單
+    publisher: 美國食品藥物管理局（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.application_number:%22NDA215973%22&limit=1
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: islend1
+    title: Phase 3 Trial of Weekly Oral Islatravir-Lenacapavir for HIV-1 Treatment
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/42525925/
+    type: paper
+    lang: en
+    published: '2026-10-01'
+    accessed: '2026-12-25'
+  - key: bnab-683
+    title: Study of Lenacapavir, Teropavimab, and Zinlirvimab in Virologically Suppressed Adults With HIV-1 on Stable Oral Treatment（NCT07683000）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07683000
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: bnab-682
+    title: Study of Lenacapavir, Teropavimab, and Zinlirvimab Versus Cabotegravir and Rilpivirine in Virologically Suppressed Adults（NCT07682961）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07682961
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: tmb
+    title: A Phase 2b Study of the Combination of TMB-365 and TMB-380 as Maintenance Therapy in HIV-1 Infected Individuals（NCT07215468）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07215468
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: ajmc-isl
+    title: First Non-INSTI, Tenofovir-Free Regimen DOR/ISL Gains FDA Approval for HIV
+    publisher: AJMC
+    url: https://www.ajmc.com/view/first-non-insti-tenofovir-free-regimen-dor-isl-gains-fda-approval-for-hiv
+    type: news
+    lang: en
+    published: '2026-04-22'
+    accessed: '2026-12-25'
+  - key: artistry1
+    title: 'Switch to single-tablet bictegravir-lenacapavir from a complex HIV regimen (ARTISTRY-1): a randomised, open-label, phase 3 clinical trial'
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/41763229/
+    type: paper
+    lang: en
+    published: '2026-03-28'
+    accessed: '2026-12-25'
+  - key: germline
+    title: Precise targeting of HIV broadly neutralizing antibody precursors in humans
+    publisher: Science
+    url: https://pubmed.ncbi.nlm.nih.gov/40373114/
+    type: paper
+    lang: en
+    published: '2025-07-31'
+    accessed: '2026-12-25'
+  - key: seventh
+    title: Sustained HIV-1 remission after heterozygous CCR5Δ32 stem cell transplantation
+    publisher: Nature
+    url: https://pubmed.ncbi.nlm.nih.gov/41326734/
+    type: paper
+    lang: en
+    published: 2026-02
+    accessed: '2026-12-25'
+  - key: ccr5
+    title: Homozygous and heterozygous CCR5-Delta32 genotypes are associated with resistance to HIV infection
+    publisher: Journal of acquired immune deficiency syndromes (1999)
+    url: https://pubmed.ncbi.nlm.nih.gov/11511825/
+    type: paper
+    lang: en
+    published: '2001-08-15'
+    accessed: '2026-12-25'
+  - key: elite
+    title: Genetic determinants of HIV-1 elite control
+    publisher: Current Opinion in HIV and AIDS
+    url: https://pubmed.ncbi.nlm.nih.gov/41607217/
+    type: paper
+    lang: en
+    published: '2026-05-01'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-14
+  checkedBy: disease-checker-c
+  checkedOn: '2026-12-25'
+  notes: 逐句核對並重查 2026 年 11 月統計月報、許可證與兩項三期試驗；修正長效針劑延誤回診的後果（原文是治療失敗風險升高）、一句話說明與預期壽命的用字。

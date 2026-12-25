@@ -1,0 +1,177 @@
+kind: disease
+nameZh: 百日咳
+nameEn: Pertussis (whooping cough)
+aliases: [Whooping cough]
+group: infection
+depth: short
+codes:
+  icd10: [A37]
+spot: m-torso-lungs
+picture: lungs-airways
+oneLiner: 細菌造成的劇烈咳嗽，可能咳上一兩個月，對小嬰兒最危險
+summary: 百日咳由百日咳桿菌引起，一開始像感冒，一兩週後變成一陣一陣停不下來的咳嗽，可以持續一兩個月。青少年和成人多半較輕，卻常把細菌傳給家裡的嬰兒。六個月以下的嬰兒還沒打完疫苗，可能併發肺炎、腦炎，甚至死亡。疫苗、孕期接種和及早用抗生素，是主要的防治方法。
+mechanism:
+  text: 細菌經飛沫進入呼吸道，最初一兩週傳染力最強，症狀卻像一般感冒。等到開始劇烈咳嗽，抗生素已很難減輕症狀，只能減少傳染。
+  src: [cdc-per, ml-per]
+causes:
+  - text: 疫苗和自然感染的免疫力都不會維持一輩子，所以青少年和成人會再度感染。嬰兒的感染來源，多半是照顧者或同住的家人。
+    src: [cdc-per, cdc-per7, cdc-per5]
+signs:
+  - text: 典型表現是連續猛咳，吸氣時發出哮吼聲，咳到臉紅、發紫或嘔吐。小嬰兒的咳嗽未必典型，可能出現呼吸暫停；成人也常沒有哮吼聲。
+    src: [cdc-per5, ml-per, nhs-per]
+  - text: 嬰兒臉色或嘴唇發紫、呼吸暫停，或任何人呼吸困難時，要立即撥 119 或送急診。
+    src: [ml-per, nhs-per]
+detection:
+  - text: 採集鼻咽的檢體送驗。結果出來需要時間，所以醫師常先開始治療。咳嗽超過一週，尤其是咳到吐或有哮吼聲時，疾管署提醒要把百日咳列入考慮。
+    src: [ml-per, cdc-per7]
+numbers:
+  - label: 台灣百日咳確定病例
+    value: 45 例
+    asOf: "2025"
+    src: nd-per
+    basis: official
+    note: 2024 年 34 例，2023 年 0 例；2026 年到 12 月 25 日累計 8 例。
+  - label: 沒打疫苗的嬰兒得到百日咳的致死率
+    value: 約 1%～3%
+    asOf: "2025-07-01"
+    src: cdc-per7
+    basis: official
+treatments:
+  - kind: drug
+    title: 抗生素
+    text: 主要用 azithromycin、erythromycin 這類巨環類抗生素。早期使用可以減輕症狀，晚了仍能縮短傳染期。密切接觸的家人和高風險的人，由醫師評估要不要預防性用藥。
+    src: [cdc-per]
+  - kind: supportive
+    title: 住院照顧
+    text: 病情嚴重或未滿六個月的嬰兒通常需要住院，觀察呼吸，必要時給氧氣和點滴。一般止咳化痰藥多半沒有幫助。
+    src: [nhs-per, ml-per]
+  - kind: vaccine
+    title: 疫苗與孕期接種
+    text: 疾管署建議女性每次懷孕都接種一劑，讓抗體傳給寶寶，保護剛出生、還不能打疫苗的時期。青少年和照顧嬰兒的人也建議追加，減少把細菌帶回家。
+    src: [cdc-per5, cdc-tdap]
+taiwan:
+  - text: 百日咳是第三類法定傳染病。公費疫苗共五劑，在出生滿 2、4、6、18 個月，以及滿 5 歲到入小學前接種。孕婦和成人的追加劑（Tdap），疾管署 2026 年 5 月仍列為自費。
+    src: [nd-per, cdc-sched, cdc-per5, cdc-tdap]
+research:
+  - title: 鼻噴式活疫苗
+    stage: phase2
+    text: 專家認為需要一種既能防病、也能防止感染和傳播的新疫苗。BPZE1 直接噴在鼻子裡，英國讓 53 位健康成人接種疫苗或安慰劑，其中 46 人之後刻意接觸細菌。條件完全符合的人裡，沒有驗到細菌的占 60%，安慰劑組 25%；把有接觸細菌的人都算進來是 58% 對 33%，差別就不顯著。不良事件多半輕微，兩組比例相近。這種疫苗還在試驗中。
+    src: [per-global, bpze1]
+  - title: 追蹤抗藥菌株
+    stage: lab
+    text: 上海的菌株在 2020 年以後，幾乎全部對巨環類抗生素有抗藥性，同一類菌株 2024 年已在日本、法國和美國出現。日本熊本 2025 年有 10 名未接種的嬰兒感染，9 人住進加護病房，其中 6 人確認是抗藥菌株。
+    src: [per-res, per-jp]
+trials:
+  cond: pertussis
+companies: [sanofi, gsk]
+related: [acute-bronchitis, pneumonia, asthma, antibiotic-resistance, influenza]
+glossary: [vaccine, antibody, clinical-trial]
+sources:
+  - key: cdc-per
+    title: "百日咳：疾病介紹"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/nE7gtdlnvDmBx00FwsJd2Q"
+    type: government
+    lang: zh-TW
+    published: "2018-12-12"
+    accessed: "2026-12-25"
+  - key: ml-per
+    title: "Pertussis"
+    publisher: "美國國家醫學圖書館（MedlinePlus）"
+    url: "https://medlineplus.gov/ency/article/001561.htm"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: cdc-per7
+    title: "近期國內百日咳疫情上升，病例數創10年新高，提醒家長按時攜帶孩童接種疫苗"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/4aofbMJZvaPotT6SQTRB6A?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2025-07-01"
+    accessed: "2026-12-25"
+  - key: cdc-per5
+    title: "國內新增1例百日咳確定病例 呼籲家長按時帶孩童接種疫苗 有疑似症狀應儘速就醫"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/Fm6UiIg05xMgRrMAqSYz-g?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2026-05-19"
+    accessed: "2026-12-25"
+  - key: nhs-per
+    title: "Whooping cough"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/whooping-cough/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nd-per
+    title: "傳染病統計資料查詢系統：百日咳"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://nidss.cdc.gov.tw/nndss/disease?id=033"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-25"
+    accessed: "2026-12-25"
+    note: "資料每天更新，數字是 2026-12-25 查到的；各年累計見「同期比較」頁"
+  - key: cdc-tdap
+    title: "減量破傷風白喉非細胞性百日咳混合疫苗（Tdap）"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/MXy9TPGNNXMS_rzotG7xzQ"
+    type: government
+    lang: zh-TW
+    published: "2025-03-05"
+    accessed: "2026-12-25"
+  - key: cdc-sched
+    title: "現行兒童預防接種時程表（116.01 版）"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/TxRW-x3WzvPhvEtxM628GA"
+    type: government
+    lang: zh-TW
+    published: "2026-12-23"
+    accessed: "2026-12-25"
+    note: "PDF 附在頁面上"
+  - key: per-global
+    title: "Global Incidence of Pertussis After the COVID-19 Pandemic"
+    publisher: "JAMA Network Open（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41324955/"
+    type: paper
+    lang: en
+    published: "2025-12-01"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: bpze1
+    title: "Efficacy, immunogenicity, and safety of the live attenuated nasal pertussis vaccine, BPZE1, in the UK: a randomised, placebo-controlled, phase 2b trial"
+    publisher: "The Lancet Microbe（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41344352/"
+    type: paper
+    lang: en
+    published: "2025-12-01"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: per-res
+    title: "Genomic surveillance reveals global spread of macrolide-resistant Bordetella pertussis linked to vaccine changes"
+    publisher: "Journal of Clinical Microbiology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41236009/"
+    type: paper
+    lang: en
+    published: "2025-11-14"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: per-jp
+    title: "Localized Outbreak of Macrolide-Resistant Pertussis in Infants, Japan, March-May 2025"
+    publisher: "Emerging Infectious Diseases（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41612632/"
+    type: paper
+    lang: en
+    published: "2026-01"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-11
+  checkedBy: disease-checker-d
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源，並以疾管署統計系統核對 2023 到 2026 年病例數；補上疫苗試驗的完整數字與自費說明的年份"

@@ -1,0 +1,169 @@
+kind: disease
+nameZh: 梅毒
+nameEn: Syphilis
+group: infection
+depth: short
+codes:
+  icd10: [A50-A53]
+oneLiner: 主要靠性行為傳染的細菌感染，常沒有症狀，青黴素可以治好
+summary: 梅毒由梅毒螺旋菌引起，主要經性行為傳染，也會由孕婦傳給胎兒。它的症狀會自己消失，讓人以為好了，其實細菌還在，多年後可能傷害心臟、血管和腦部。抽血就能篩檢，及早治療可以治癒，但沒有終身免疫，會再感染。台灣近年一年約有一萬例。
+mechanism:
+  text: 細菌從皮膚或黏膜的接觸處進入，先在局部形成潰瘍，幾週後經血液散布到全身。沒有治療時，約三分之一的人最後會進入第三期，傷害多個器官。
+  src: [cdc-syp]
+types:
+  - name: 有症狀的早期（第一、二期）
+    text: 感染後平均約 21 天，接觸的地方出現不痛的硬潰瘍；幾週後全身出疹，手掌和腳底也會有，可能發燒、淋巴結腫大。兩者都會自己消退。
+    src: [cdc-syp]
+  - name: 潛伏期與第三期
+    text: 潛伏期完全沒有症狀，只能靠抽血發現。多年後的第三期，可能侵犯心臟、血管、腦和神經。
+    src: [cdc-syp]
+causes:
+  - text: 主要靠口交、陰道交或肛交時接觸到潰瘍或皮疹。保險套能降低風險，但蓋不到的地方仍可能傳染。和病人性接觸，約有 20%～30% 的機會被傳染。
+    src: [cdc-syp, cdc-csyp]
+signs:
+  - text: 許多人沒有症狀，或沒注意到。皮疹又和其他皮膚病很像，容易誤診。曾有不安全性行為的人，要靠定期篩檢才會發現。
+    src: [who-syp, cdc-syp, cdc-sypqa]
+  - text: 孕婦會經胎盤傳給胎兒，可能造成流產、早產、死產，或讓寶寶留下長期的健康問題。
+    src: [cdc-csyp]
+detection:
+  - text: 抽血要做兩類檢驗，兩種都陽性才能判定感染。快速篩檢約 30 分鐘就有結果，陽性還要再確認。
+    src: [cdc-sypqa, cdc-syp12]
+numbers:
+  - label: 台灣梅毒確定病例
+    value: 9,935 例
+    asOf: "2025"
+    src: cdc-syp3
+    basis: official
+    note: 比 2024 年的 9,737 例略增 2%；15 到 24 歲有 1,892 例，增加 8%。
+  - label: 台灣 2021 到 2025 年先天性梅毒確定病例
+    value: 17 例
+    asOf: "2026-03"
+    src: cdc-csyp
+    basis: official
+    note: 五年累計，統計到 2026 年 3 月底；另有 117 例極可能病例還在追蹤。
+treatments:
+  - kind: drug
+    title: 青黴素
+    text: 注射長效的 benzathine penicillin 是第一線治療，也是唯一能防止傳給胎兒的藥；不適合時，醫師可能用 doxycycline 等第二線藥。治療後要持續抽血追蹤，伴侶也要一起檢查。
+    src: [who-syp, cdc-sypqa]
+  - kind: drug
+    title: 事後預防用藥
+    text: 在不安全性行為後，由醫師評估使用 doxycycline，稱為 doxy-PEP。整合四項試驗、1,727 人的分析顯示（七成是男男性行為者），和沒有預防用藥的人相比，梅毒的風險減少約 77%，但對淋病沒有明顯效果，有 1 起和藥物有關的嚴重不良事件，長期會不會增加抗藥性還不清楚。疾管署提醒，它不能取代保險套和定期篩檢。
+    src: [doxypep, cdc-syp8]
+taiwan:
+  - text: 梅毒是第三類法定傳染病，2026 年到 12 月 25 日已有 9,902 例，接近 2025 年全年。孕婦產檢會在懷孕約 12 週和 32 週各安排一次梅毒篩檢。2026 年起，24 歲以下的民眾或學生，可以在 79 家醫事機構接受免費快速篩檢。
+    src: [nd-syp, cdc-csyp, cdc-syp12]
+research:
+  - title: 早期梅毒需要治療多久
+    stage: phase3
+    text: 2025 年發表的試驗把 249 位早期梅毒病人隨機分組，六個月後血液指標好轉的比例，短療程是 76%，長療程 70%，短療程「不劣於」長療程。多數人有注射處疼痛（76% 和 85%）。受試者 97% 是男性，61% 同時感染愛滋病毒。
+    src: [bpg]
+  - title: 改用口服藥的可能
+    stage: phase3
+    text: 長效青黴素要打針，研究者想找口服的替代品。一項 61 人的試驗比較 cefixime 和青黴素，三個月後指標好轉的占 73% 和 87%，一年後是 93% 和 97%，兩組都沒有嚴重不良事件；試驗沒有遮盲，人數也太少，還要更大的試驗確認。
+    src: [cefix]
+trials:
+  cond: syphilis
+related: [gonorrhea-chlamydia, hiv, herpes-simplex, preterm-birth, uveitis, meningitis-encephalitis]
+glossary: [non-inferiority, clinical-trial]
+sources:
+  - key: cdc-syp
+    title: "梅毒：疾病介紹"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/pzPKSi2S4zCt94DDnwqVNg"
+    type: government
+    lang: zh-TW
+    published: "2026-09-14"
+    accessed: "2026-12-25"
+  - key: cdc-csyp
+    title: "先天性梅毒：疾病介紹"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/EG7Gc0oD_C0DJ5YeuOqc_g"
+    type: government
+    lang: zh-TW
+    published: "2026-09-14"
+    accessed: "2026-12-25"
+  - key: who-syp
+    title: "Syphilis"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/syphilis"
+    type: government
+    lang: en
+    published: "2025-05-29"
+    accessed: "2026-12-25"
+  - key: cdc-sypqa
+    title: "梅毒 Q&A"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/QAPage/mPTPX2RgyJVa3o7Xph_4HQ"
+    type: government
+    lang: zh-TW
+    published: "2024-07-22"
+    accessed: "2026-12-25"
+  - key: cdc-syp12
+    title: "性病匿名聊聊及篩檢服務 陪您一起守護健康"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/dY-gQcW6czX9RR5I2ey1og?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2025-12-30"
+    accessed: "2026-12-25"
+  - key: cdc-syp3
+    title: "疾管署呼籲年輕族群善用「性健康友善資源地圖」 保護隱私並守護自身健康"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/2sLcoKd_P1xnH-HuXY8GCA?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2026-03-10"
+    accessed: "2026-12-25"
+  - key: doxypep
+    title: "Efficacy of postexposure prophylaxis with doxycycline (Doxy-PEP) in reducing sexually transmitted infections: a systematic review and meta-analysis"
+    publisher: "Sexually Transmitted Infections（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39097410/"
+    type: paper
+    lang: en
+    published: "2025-01-29"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: cdc-syp8
+    title: "七夕將至 呼籲浪漫時刻落實安全性行為；如有需求可多利用性傳染病伴侶服務之匿名第三方告知平台"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/63i4Okm5fOHntmVdz0gb1Q?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2026-08-18"
+    accessed: "2026-12-25"
+  - key: nd-syp
+    title: "傳染病統計資料查詢系統：梅毒"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://nidss.cdc.gov.tw/nndss/disease?id=090"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-25"
+    accessed: "2026-12-25"
+    note: "資料每天更新，數字是 2026-12-25 查到的；各年累計見「同期比較」頁"
+  - key: bpg
+    title: "One Dose versus Three Doses of Benzathine Penicillin G in Early Syphilis"
+    publisher: "New England Journal of Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40902161/"
+    type: paper
+    lang: en
+    published: "2025-09-04"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: cefix
+    title: "Cefixime versus benzathine penicillin G for the treatment of early syphilis: a randomized, controlled open label trial"
+    publisher: "Journal of Antimicrobial Chemotherapy（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40795115/"
+    type: paper
+    lang: en
+    published: "2025-10-03"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-11
+  checkedBy: disease-checker-d
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源，並以疾管署統計系統核對病例數；補上事後預防用藥的對照與限制、先天性梅毒的統計期間、試驗對象"

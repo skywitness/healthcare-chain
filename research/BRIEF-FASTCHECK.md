@@ -8,7 +8,8 @@
 3. 要找更多原文時用 `python3 scripts/research/check-sheet.py --grep '<正規式>' <草稿>`，不要印出整份文件。
 4. 台灣許可證查 `research/evidence/tfda-licences.csv`（要看註銷狀態與有效日期）。
 5. NCBI Gene 與 UniProt 的網頁沒有可讀文字，用它們的資料服務查。標示 `NOT SAVED` 的來源才需要自己上網打開。網站拒絕就換來源，不繞過、不重試。網路搜尋額度已用完；論文可用 Europe PMC 或 NCBI 的資料服務，每秒最多一次。
-6. 只有摘要可讀時，內文不能寫得比摘要多。
+6. 原文最後的 Types 寫著 Retracted Publication 的論文已被撤稿，不能當證據：刪掉說法，或寫明已撤稿。
+7. 只有摘要可讀時，內文不能寫得比摘要多。
 
 ## 改什麼
 - 錯的直接改在檔案裡，長度差不多，讀起來卡的句子改順，讓沒有背景的人看得懂。

@@ -1,0 +1,383 @@
+kind: disease
+nameZh: 阿茲海默症
+nameEn: Alzheimer's disease
+aliases: [阿茲海默型失智症, 阿茲海默氏病, 老年失智, AD]
+group: brain-nerve
+depth: full
+codes:
+  icd10: [G30]
+spot: m-head-brain
+picture: brain-inside
+oneLiner: "最常見的失智症，腦中堆積異常蛋白，記憶慢慢退化"
+summary: "阿茲海默症是最常見的失智症。腦中的類澱粉蛋白和 tau 蛋白異常堆積，神經細胞逐漸死亡，從記不住最近的事開始，慢慢影響語言、判斷和生活自理。台灣估計 2024 年有約 35 萬名 65 歲以上的失智者，其中約 57% 屬於這一型。多數用藥只能減輕症狀。兩種清除類澱粉蛋白的抗體可以讓早期病人退化得慢一點，但差距不大，有腦水腫和出血的風險，目前也沒有健保給付。"
+mechanism:
+  text: "症狀出現前十年或更早，腦中就開始變化。類澱粉蛋白結成斑塊，tau 蛋白糾結成團，神經細胞之間的連結中斷，接著死亡。最先受損的是負責形成記憶的海馬迴一帶，之後擴散到管語言、推理和行為的區域，腦組織逐漸萎縮。"
+  src: [nia-ad]
+types:
+  - name: 晚發型
+    nameEn: Late-onset
+    text: "65 歲以後才出現症狀，占大多數。通常是多個基因加上年齡、生活與環境因素共同造成，沒有單一原因。"
+    src: [nia-ad, mg-ad]
+  - name: 早發家族型
+    nameEn: Early-onset familial
+    text: "很少見。APP、PSEN1 或 PSEN2 其中一個基因有致病變化，多半在 65 歲以前發病，每個孩子都有一半機會遺傳到。"
+    src: [nia-ad, mg-ad]
+  - name: 輕度認知障礙階段
+    nameEn: Mild cognitive impairment (MCI)
+    text: "記憶比同齡的人差，但還不影響日常生活。有這種情況的長者比較容易變成阿茲海默症，不過不是每個人都會，有些人還會恢復正常。"
+    src: [nia-ad]
+  - name: 失智階段（輕度到重度）
+    nameEn: Mild to severe dementia
+    text: "輕度時會迷路、算錯錢、重複問問題；中度時可能認不出家人、出現幻覺；重度時無法溝通，完全依賴別人照顧。"
+    src: [nia-ad]
+causes:
+  - text: "年齡是最明顯的因素。台灣調查各類失智症的盛行率，65 到 69 歲是 2.40%，80 到 84 歲是 16.00%，85 歲以上是 23.23%。"
+    src: [tw-dem]
+  - text: "APOE ε4 是最常見的遺傳風險因子。國衛院追蹤 4 千多名 55 歲以上、原本認知良好的人約 6 年，帶有越多份 ε4，認知退化越快，差距多在 70 歲後逐漸拉開。帶有它不代表一定會發病，沒帶也可能發病。"
+    src: [tw-apoe, mg-ad]
+  - text: "高血壓、糖尿病、肥胖、抽菸、過量飲酒、少動、聽力或視力損失、憂鬱、頭部外傷和社交孤立，都會提高失智的風險。這些有機會改變。"
+    src: [who-dem]
+  - text: "唐氏症的人多一條第 21 號染色體，上面正好有製造類澱粉前驅蛋白的 APP 基因。估計一半以上會得阿茲海默症，多在五、六十歲出現症狀。"
+    src: [nia-ad]
+signs:
+  - text: "最早常是記不住最近的事。有些人先出現的是找不到詞、看不準距離，或判斷力變差。"
+    src: [nia-ad]
+  - text: "之後會迷路、重複問問題、管不好錢，做平常的事要花更久，個性也可能改變。很多人在這個階段才確診。"
+    src: [nia-ad]
+  - text: "情緒和行為也會變化，例如焦躁、憂鬱或睡不好。台灣調查中，66.01% 的失智者至少有一項這類症狀，越嚴重越常見。"
+    src: [tw-dem, nia-ad]
+detection:
+  - text: "醫師會問本人和家人日常生活的變化，做記憶與思考測驗，再抽血和做腦部影像，排除中風、腫瘤、藥物副作用、感染或憂鬱等原因。有些原因是可以治療的。"
+    src: [nia-ad]
+  - text: "要確認腦中有沒有類澱粉蛋白，可以做正子攝影，或抽腦脊髓液檢查。使用抗體藥以前必須先確認這一點。"
+    src: [nia-ad, nia-tx, l-leq]
+  - text: "抽血驗 p-tau217 正在改變流程。美國阿茲海默症協會 2025 年的指引只建議專科用在已經有認知問題的人，並提醒很多市售檢驗的準確度不夠。台灣一家記憶門診測試 139 人，和正子攝影或腦脊髓液的結果很接近，但作者說還要在別處驗證。"
+    src: [bbm, ptau-tw]
+numbers:
+  - label: 台灣 65 歲以上社區長者的失智症盛行率
+    value: 7.99%
+    asOf: '2023'
+    src: tw-dem
+    basis: official
+    note: "2020–2023 年全國調查，包含各類失智症；阿茲海默型占其中 56.88%。女性 9.36%，男性 6.35%。"
+  - label: 台灣 65 歲以上失智人數（推估）
+    value: 約 35 萬人
+    asOf: '2024'
+    src: tw-dem
+    basis: official
+    note: "衛福部推估，2041 年近 68 萬人。"
+  - label: 台灣一年以阿茲海默症診斷就醫的人數
+    value: 6 萬 4,709 人
+    asOf: '2025'
+    src: nhistat
+    basis: official
+    note: "只算診斷碼 G30。另有 29 萬 3,965 人以失智症（F01–F03）就醫，兩者可能重複。"
+care:
+  - when: 輕度認知障礙或輕度失智
+    text: "先找出原因並治療可以改善的問題。若確定是阿茲海默症，可以和醫師討論抗體藥。前提是腦中確認有類澱粉蛋白、沒有帶兩份 APOE ε4，而且能定期做磁振造影。"
+    src: [nia-ad, nia-tx, tfda]
+  - when: 輕度到中度失智
+    text: "以 donepezil、rivastigmine 或 galantamine 減輕症狀，醫師會每年重新評估效果，一種因副作用不能用時可能改用另一種。運動、社交和認知活動同樣是照護的一部分。"
+    src: [nia-tx, n-dem, who-dem]
+  - when: 中重度到重度失智
+    text: "使用 memantine，或和 donepezil 併用。重點轉為維持剩下的能力，讓本人舒適，也減輕照顧者的負擔。"
+    src: [nia-tx, n-dem, nia-ad]
+  - when: 焦躁、妄想等行為症狀
+    text: "先用不靠藥物的方法，例如避開讓他緊張的情境、讓身心舒服一點。這些方法不夠時，才在醫師密切觀察下考慮用藥。"
+    src: [who-dem, nia-ad]
+treatments:
+  - kind: drug
+    title: 膽鹼酯酶抑制劑
+    text: "包括 donepezil、rivastigmine、galantamine。它們減少乙醯膽鹼被分解，這是和記憶有關的腦內傳訊物質。可能讓記憶和行為症狀好一點，但疾病仍會繼續，效果會隨時間變弱。常見副作用是噁心、嘔吐和腹瀉。"
+    src: [nia-tx, tfda]
+  - kind: drug
+    title: memantine
+    text: "調節另一種傳訊物質麩胺酸，太多時可能傷害腦細胞。用於中重度以上的病人，讓部分日常能力維持得久一點。可能的副作用有頭暈、頭痛、腹瀉、便秘和意識混亂。"
+    src: [nia-tx, tfda]
+  - kind: drug
+    title: lecanemab（樂意保）
+    text: "清除類澱粉蛋白的抗體。Clarity AD 試驗收 1,795 名早期病人，18 個月後在 0 到 18 分的量表上，用藥組惡化 1.21 分，安慰劑組 1.66 分。用藥組有 21% 出現腦水腫或微出血的影像變化，安慰劑組 9%，少數會致命。"
+    drugs: [lecanemab]
+    src: [l-leq]
+  - kind: drug
+    title: donanemab（欣智樂）
+    text: "也是清除斑塊的抗體，試驗中斑塊清到標準以下的人就不再用藥。TRAILBLAZER-ALZ 2 試驗收 1,736 人，76 週後用藥組在同一份量表惡化 1.72 分，安慰劑組 2.42 分。腦部影像變化為 36% 和 14%。"
+    drugs: [donanemab]
+    src: [l-kis, alz2-lte]
+  - kind: lifestyle
+    title: 運動、飲食與社交
+    text: "美國 US POINTER 試驗收 2,111 名有失智風險但還沒失智的長者，兩年內兩組認知分數都進步，有人帶領的一組每年只多進步一點點（0.029 個標準差）。能不能真的減少失智，還要繼續追蹤。"
+    src: [pointer]
+  - kind: supportive
+    title: 非藥物治療與照顧者支持
+    text: "復健、認知刺激、體能活動和社交參與可以改善生活品質。照顧者的教育、喘息服務和支持團體，也是治療的一部分。"
+    src: [who-dem, nia-ad]
+taiwan:
+  - text: "健保給付症狀用藥，條件是認知測驗分數在規定範圍內，之後每年重新評估，退步太多就停止給付。"
+    src: [n-dem]
+  - text: "樂意保和欣智樂在 2025 年取得許可證，都只限沒有或只有一份 APOE ε4 的早期病人。健保專家會議先後審查兩種藥，都認為長期效益的資料不足，暫不建議給付；2026 年 11 月版的給付規定也沒有這兩種藥。"
+    src: [tfda, udn-ad, n-dem]
+  - text: "「失智照護 3.0」從 2026 年做到 2035 年，對象擴大到全年齡，目標是精準診斷率、服務涵蓋率和相關場域人員的失智識能率都達到八成，也會研議失智用藥的健保給付。"
+    src: [tw-888]
+research:
+  - title: 還沒有症狀就先清除斑塊
+    stage: phase3
+    text: "既然病變在症狀前十年或更早就開始，藥廠想試試提早治療。TRAILBLAZER-ALZ 3 收了 2,996 名腦中有病變但認知正常的人，預計 2027 年 11 月有主要資料；AHEAD 3-45 用 lecanemab，有 1,400 人，預計 2028 年底。"
+    src: [alz3, ahead, nia-ad]
+  - title: 更容易進到大腦的抗體
+    stage: phase3
+    text: "一般抗體很難通過血液和大腦之間的屏障。trontinemab 多接了一段會抓住運鐵蛋白受體的「接駁車」，在猴子身上，進到腦部的量比原本的抗體多 4 到 18 倍。兩項三期試驗共 2,161 名早期病人，其中一項在台灣有據點，預計 2028 年 2 月完成；另一項針對沒有症狀的人，要到 2032 年。"
+    src: [tron-mab, tron1, tron2, tron3]
+  - title: 改攻 tau 蛋白
+    stage: phase2
+    text: "diranersen 是反義寡核苷酸，讓細胞少做 tau 蛋白。2026 年 5 月公布的 CELIA 二期試驗，不同劑量的效果沒有呈現預期的關係，主要指標沒有達標。公司說預先規劃的其他分析看到退化變慢，決定繼續開發。這些是廠商公布的初步結果。"
+    src: [celia]
+  - title: 清除斑塊到底有多大幫助
+    stage: phase3
+    text: "2026 年 Cochrane 整理 17 項試驗、20,342 人，認為這類抗體 18 個月後對認知和失智程度的幫助微乎其微，並會增加腦水腫。分析合併了七種抗體，其中 lecanemab 和 donanemab 各只有一項試驗。廠商追蹤 donanemab 三年的資料則顯示差距逐漸拉大，但對照的是另一個研究的病人，不是隨機分組。"
+    src: [cochrane-ad, alz2-lte]
+  - title: 減重藥成分 semaglutide 沒有效
+    stage: phase3
+    text: "觀察性研究曾發現使用這類藥的人較少失智。兩項試驗共 3,808 名早期病人，口服 semaglutide 或安慰劑兩年，退化速度沒有差別，試驗因此停止。用藥組有不良反應的人較多，是 91.2%，安慰劑組 84.8%。"
+    src: [evoke]
+genes:
+  - symbol: APOE
+    text: "參與血脂運送和有害蛋白的清除。ε4 型提高晚發型的風險，ε2 型可能有一些保護作用。"
+    src: [tw-apoe, nia-ad]
+  - symbol: APP
+    text: "製造類澱粉蛋白的前驅物。特定變化會造成早發家族型；唐氏症因為多一份而風險較高。"
+    src: [nia-ad, mg-ad]
+  - symbol: PSEN1
+    text: "變化後，腦中會產生大量有毒的類澱粉蛋白片段，造成早發家族型。"
+    src: [mg-ad]
+  - symbol: PSEN2
+    text: "和 PSEN1 類似，也是早發家族型的致病基因。"
+    src: [mg-ad]
+  - symbol: MAPT
+    text: "製造 tau 蛋白。diranersen 就是針對它的 mRNA，讓 tau 少做一點。"
+    src: [celia]
+trials:
+  cond: Alzheimer Disease
+companies: [eisai, biogen, eli-lilly, roche, novo-nordisk]
+related: [vascular-dementia, lewy-body-dementia, frontotemporal-dementia, parkinsons-disease, down-syndrome, hearing-loss, depression, delirium]
+glossary: [monoclonal-antibody, biomarker, placebo, control-group, antisense-oligonucleotide, boxed-warning, relative-absolute-risk, nhi-taiwan]
+plates: [neuron-synapse]
+sources:
+  - key: nia-ad
+    title: "Alzheimer's Disease Fact Sheet"
+    publisher: "美國國家老化研究所（NIA）"
+    url: https://www.nia.nih.gov/health/alzheimers-and-dementia/alzheimers-disease-fact-sheet
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mg-ad
+    title: "Alzheimer's disease"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/condition/alzheimers-disease/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw-dem
+    title: "衛生福利部公布最新臺灣社區失智症流行病學調查結果"
+    publisher: "衛生福利部"
+    url: https://www.mohw.gov.tw/cp-16-78102-1.html
+    type: government
+    lang: zh-TW
+    published: '2024-03-21'
+    accessed: '2026-12-25'
+  - key: tw-apoe
+    title: "國衛院發現 APOE ε4基因與老年認知退化加速有關"
+    publisher: "衛生福利部"
+    url: https://www.mohw.gov.tw/cp-16-85781-1.html
+    type: government
+    lang: zh-TW
+    published: '2026-03-16'
+    accessed: '2026-12-25'
+  - key: who-dem
+    title: "Dementia"
+    publisher: "世界衛生組織（WHO）"
+    url: https://www.who.int/news-room/fact-sheets/detail/dementia
+    type: government
+    lang: en
+    published: '2026-10-26'
+    accessed: '2026-12-25'
+  - key: nia-tx
+    title: "How Is Alzheimer's Disease Treated?"
+    publisher: "美國國家老化研究所（NIA）"
+    url: https://www.nia.nih.gov/health/alzheimers-treatment/how-alzheimers-disease-treated
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: bbm
+    title: "Alzheimer's Association Clinical Practice Guideline on the use of blood-based biomarkers in the diagnostic workup of suspected Alzheimer's disease within specialized care settings"
+    publisher: "Alzheimer's & Dementia"
+    url: https://pubmed.ncbi.nlm.nih.gov/40729527/
+    type: paper
+    lang: en
+    published: '2025-07'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: ptau-tw
+    title: "Clinical performance and decision thresholds of an automated plasma p-tau217 assay for amyloid pathology in a Taiwanese memory clinic"
+    publisher: "Journal of Neurology"
+    url: https://pubmed.ncbi.nlm.nih.gov/42905283/
+    type: paper
+    lang: en
+    published: '2026-10-21'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: nhistat
+    title: "114 年度全民健康保險醫療統計年報"
+    publisher: "衛生福利部統計處"
+    url: https://dep.mohw.gov.tw/DOS/lp-5103-113.html
+    type: dataset
+    lang: zh-TW
+    published: '2026-12-18'
+    accessed: '2026-12-25'
+    note: "就診人數由健保申報的診斷碼計算，同一人有多個診斷碼會分別計入，不是確診人數。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: "依成分英文名查有效許可證與適應症；查不到許可證的藥視為台灣未核准。"
+  - key: n-dem
+    title: "藥品給付規定 1.3.3 失智症治療藥品（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: https://nhi.hematology.tw/d/1.3.3
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。"
+  - key: l-leq
+    title: "openFDA：Leqembi 美國仿單"
+    publisher: "美國食品藥物管理局（FDA）（openFDA）"
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LEQEMBI%22&limit=1
+    type: regulator
+    lang: en
+    published: '2026-07-21'
+    accessed: '2026-12-25'
+  - key: l-kis
+    title: "openFDA：Kisunla 美國仿單"
+    publisher: "美國食品藥物管理局（FDA）（openFDA）"
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22KISUNLA%22&limit=1
+    type: regulator
+    lang: en
+    published: '2026-10-13'
+    accessed: '2026-12-25'
+  - key: alz2-lte
+    title: "Donanemab in early symptomatic Alzheimer's disease: results from the TRAILBLAZER-ALZ 2 long-term extension"
+    publisher: "The Journal of Prevention of Alzheimer's Disease"
+    url: https://pubmed.ncbi.nlm.nih.gov/41330788/
+    type: paper
+    lang: en
+    published: '2025-12-01'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: pointer
+    title: "Structured vs Self-Guided Multidomain Lifestyle Interventions for Global Cognitive Function: The US POINTER Randomized Clinical Trial"
+    publisher: "JAMA"
+    url: https://pubmed.ncbi.nlm.nih.gov/40720610/
+    type: paper
+    lang: en
+    published: '2025'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: udn-ad
+    title: "失智藥物藥費破百萬健保暫不給付 專家：未來治療恐受限於經濟條件"
+    publisher: "聯合報（經濟日報網站）"
+    url: https://money.udn.com/money/story/5648/9302550
+    type: news
+    lang: zh-TW
+    published: '2026-02-01'
+    accessed: '2026-12-25'
+  - key: tw-888
+    title: "失智照護3.0全面升級 推動「失智友善臺灣888」"
+    publisher: "衛生福利部"
+    url: https://www.mohw.gov.tw/cp-16-88207-1.html
+    type: government
+    lang: zh-TW
+    published: '2026-10-15'
+    accessed: '2026-12-25'
+  - key: alz3
+    title: "TRAILBLAZER-ALZ 3：donanemab 用於臨床前期阿茲海默症（NCT05026866）"
+    publisher: "ClinicalTrials.gov"
+    url: https://clinicaltrials.gov/study/NCT05026866
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: ahead
+    title: "AHEAD 3-45：lecanemab 用於臨床前期阿茲海默症（NCT04468659）"
+    publisher: "ClinicalTrials.gov"
+    url: https://clinicaltrials.gov/study/NCT04468659
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: tron-mab
+    title: "Delivery of the Brainshuttle amyloid-beta antibody fusion trontinemab to non-human primate brain and projected efficacious dose regimens in humans"
+    publisher: "mAbs"
+    url: https://pubmed.ncbi.nlm.nih.gov/37823690/
+    type: paper
+    lang: en
+    published: '2023-10-12'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tron1
+    title: "A Study of Trontinemab in Participants With Early Symptomatic Alzheimer's Disease（NCT07169578）"
+    publisher: "ClinicalTrials.gov"
+    url: https://clinicaltrials.gov/study/NCT07169578
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: tron2
+    title: "A Clinical Trial of Trontinemab in Participants With Early Symptomatic Alzheimer's Disease（NCT07170150）"
+    publisher: "ClinicalTrials.gov"
+    url: https://clinicaltrials.gov/study/NCT07170150
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: tron3
+    title: "A Study of Trontinemab in Cognitively Unimpaired Individuals at Risk for Progression to Symptomatic Alzheimer's Disease（NCT07717411）"
+    publisher: "ClinicalTrials.gov"
+    url: https://clinicaltrials.gov/study/NCT07717411
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: celia
+    title: "Topline Results from Phase 2 CELIA Study of Diranersen (BIIB080)"
+    publisher: "百健（Biogen，刊於 BioSpace）"
+    url: https://www.biospace.com/press-releases/topline-results-from-phase-2-celia-study-of-diranersen-biib080-first-study-to-show-reduction-in-tau-pathology-and-cognitive-benefit-in-patients-with-early-alzheimers-disease
+    type: press-release
+    lang: en
+    published: '2026-05-14'
+    accessed: '2026-12-25'
+  - key: cochrane-ad
+    title: "Amyloid-beta-targeting monoclonal antibodies for people with mild cognitive impairment or mild dementia due to Alzheimer's disease"
+    publisher: "Cochrane Database of Systematic Reviews"
+    url: https://pubmed.ncbi.nlm.nih.gov/41985900/
+    type: paper
+    lang: en
+    published: '2026-04-16'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: evoke
+    title: "Efficacy and safety of oral semaglutide in early-stage symptomatic Alzheimer's disease (evoke and evoke+): two phase 3, randomised, placebo-controlled trials"
+    publisher: "The Lancet"
+    url: https://pubmed.ncbi.nlm.nih.gov/41865758/
+    type: paper
+    lang: en
+    published: '2026-03-19'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-9
+  checkedBy: disease-checker-e
+  checkedOn: '2026-12-25'
+  notes: 逐句核對來源，並用衛福部年報附表換算就醫人數；更正國衛院研究對象、Cochrane 分析的描述，補上 memantine 與 semaglutide 的副作用

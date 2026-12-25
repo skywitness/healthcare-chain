@@ -1,0 +1,181 @@
+kind: disease
+nameZh: 肺動脈高壓
+nameEn: Pulmonary hypertension
+aliases: ["肺高壓", "肺動脈高血壓", "PAH", "藍嘴唇"]
+group: heart-vessel
+depth: short
+codes: { icd10: ["I27.0", "I27.2"] }
+spot: m-torso-lungs
+picture: chest
+oneLiner: "肺部血管的壓力太高，右邊的心臟越來越吃力"
+summary: "這和手臂量到的高血壓不同，指的是肺動脈的壓力過高。左心疾病、肺病和血塊都可能造成；肺部小動脈本身生病的叫「第一型」，其中特發性和遺傳性的在台灣列為罕見疾病。2026 年 6 月起，健保在嚴格條件下給付新藥 sotatercept。"
+mechanism:
+  text: "右心把血送到肺部換氧氣。肺動脈變窄、變硬或被堵住時，右心要用更大力氣推，久了會撐大、衰竭。"
+  src: [nhlbi-ph-c]
+types:
+  - name: 第一型：肺動脈高血壓（PAH）
+    nameEn: Pulmonary arterial hypertension
+    text: "肺部小動脈的管壁變厚、變窄。全球超過一半的病人找不到原因，其他和基因、結締組織疾病或先天性心臟病有關。"
+    src: [nhlbi-ph, mlg-pah]
+  - name: 第二到第五型
+    nameEn: Groups 2 to 5
+    text: "分別來自左心疾病、肺病或缺氧、肺動脈被舊血塊等堵住，以及不明或多種原因。在美國，最常見的是左心疾病引起的第二型。"
+    src: [nhlbi-ph]
+causes:
+  - text: "心臟衰竭、慢性阻塞性肺病、睡眠呼吸中止、肺部血塊和結締組織疾病都可能引起。吸菸、毒品和遺傳也有關係。女性較常見。"
+    src: [nhlbi-ph-c]
+signs:
+  - text: "一開始只有活動時會喘，之後可能容易累、頭暈昏倒、胸痛、腿或腹部水腫。有些人出現症狀好幾年後才確診。"
+    src: [nhlbi-ph-s]
+detection:
+  - text: "常用心臟超音波估計壓力，再用心導管伸進肺動脈直接測量。還要找出屬於哪一型，因為治療方式不同。"
+    src: [nhlbi-ph-d, nhlbi-ph-t]
+numbers:
+  - label: 台灣累計通報的特發性或遺傳性肺動脈高壓
+    value: "635 人"
+    asOf: "2026-10-31"
+    src: rare-2026
+    basis: official
+    note: "2000 年起的累計數，其中 294 人已過世（統計到 2026 年 6 月）。"
+treatments:
+  - kind: drug
+    title: 擴張肺血管的藥
+    text: "分成三條路線：內皮素受體拮抗劑（如 macitentan）、一氧化氮路線的藥（如 sildenafil 和 riociguat）和前列環素類（如 selexipag、treprostinil）。有些病人會合併使用。這些藥主要給第一型用；在台灣，吸入型 treprostinil 於 2025 年 10 月也核准用於間質性肺病引起的肺高壓。"
+    src: [nhi-pah, tfda]
+  - kind: drug
+    title: sotatercept
+    text: "不是單純擴張血管，而是調節讓血管壁增生的訊號。ZENITH 試驗收 172 位死亡風險高的第一型病人，在原有藥物之外加上它，死亡、肺移植或因惡化住院的比例是 17.4%，安慰劑組 54.7%，試驗因此提早結束。常見副作用是流鼻血和皮膚微血管擴張。台灣 2025 年 11 月先核准用於特發性或遺傳性病人，2026 年 1 月再核准用於第一型成人。"
+    src: [zenith, tfda]
+  - kind: surgery
+    title: 清除肺動脈的舊血塊
+    text: "長期血塊引起的第四型，可以開刀取出血塊；不能開刀的人，可用氣球把血管撐開，或用 riociguat。這類病人也可能需要抗凝血藥。"
+    src: [nhlbi-ph-t, tfda]
+taiwan:
+  - text: "健保從 2026 年 6 月起給付 sotatercept，限特發性或遺傳性、活動明顯受限（功能分級第三或第四級），而且合併用藥後仍控制不好的成人。用藥前要審查。"
+    src: [nhi-pah]
+research:
+  - title: 確診第一年就用 sotatercept
+    stage: phase3
+    text: "HYPERION 試驗收 320 位確診不到一年的病人，都已在用兩到三種藥，中位數追蹤 13.2 個月。加上 sotatercept 後，病情惡化的比例是 10.6%，安慰劑組 36.9%；死亡人數兩組相近（7 人對 6 人）。常見副作用是流鼻血和微血管擴張。台灣健保目前只給付其他藥治療半年或三個月後仍控制不好的人。"
+    src: [hyperion, nhi-pah]
+  - title: 吸入式 seralutinib 結果不明確
+    stage: phase3
+    text: "這個藥想直接在肺部擋住血管增生。2026 年 12 月公布結果的 PROSERA 試驗（390 人）中，24 週後六分鐘步行距離比安慰劑多 13.3 公尺，但信賴區間包含零，不能確定真的有差；病情惡化的風險也沒有明顯降低。台灣還沒有核准。"
+    src: [nct-prosera, tfda]
+genes:
+  - symbol: BMPR2
+    text: "幫忙控制血管壁細胞的生長。它的變化是第一型肺動脈高壓最常見的遺傳原因。"
+    src: [mlg-pah]
+trials: { cond: "Pulmonary Arterial Hypertension" }
+companies: [merck-msd, johnson-johnson, bayer]
+related: [venous-thromboembolism, congenital-heart-disease, heart-failure, copd, systemic-sclerosis]
+glossary: [orphan-drug, confidence-interval, placebo]
+sources:
+  - key: nhlbi-ph-c
+    title: "Pulmonary Hypertension: Causes and Risk Factors"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/pulmonary-hypertension/causes"
+    type: government
+    lang: en
+    published: "2022-03-24"
+    accessed: "2026-12-25"
+  - key: nhlbi-ph
+    title: "Pulmonary Hypertension: What Is Pulmonary Hypertension?"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/pulmonary-hypertension"
+    type: government
+    lang: en
+    published: "2023-05-01"
+    accessed: "2026-12-25"
+  - key: nhi-pah
+    title: "藥品給付規定 2.8.2 肺動脈高血壓治療劑（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/2.8.2"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: nhlbi-ph-s
+    title: "Pulmonary Hypertension: Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/pulmonary-hypertension/symptoms"
+    type: government
+    lang: en
+    published: "2022-03-24"
+    accessed: "2026-12-25"
+  - key: nhlbi-ph-d
+    title: "Pulmonary Hypertension: Diagnosis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/pulmonary-hypertension/diagnosis"
+    type: government
+    lang: en
+    published: "2022-03-24"
+    accessed: "2026-12-25"
+  - key: rare-2026
+    title: "115 年 10 月罕見疾病通報個案統計表"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531"
+    type: government
+    lang: zh-TW
+    published: "2026-11-26"
+    accessed: "2026-12-25"
+    note: "2000 年以來的累計通報數，沒有扣除死亡者；死亡數統計到 2026-06-30。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症。"
+  - key: zenith
+    title: "Sotatercept in Patients with Pulmonary Arterial Hypertension at High Risk for Death（ZENITH）"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40167274/"
+    type: paper
+    lang: en
+    published: "2025-03-31"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhlbi-ph-t
+    title: "Pulmonary Hypertension: Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/pulmonary-hypertension/treatment"
+    type: government
+    lang: en
+    published: "2022-03-24"
+    accessed: "2026-12-25"
+  - key: hyperion
+    title: "Sotatercept for Pulmonary Arterial Hypertension within the First Year after Diagnosis（HYPERION）"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41025556/"
+    type: paper
+    lang: en
+    published: "2025-09-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-prosera
+    title: "Efficacy and Safety of Seralutinib in Adult Subjects With PAH (PROSERA)（NCT05934526，含試驗結果）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05934526"
+    type: registry
+    lang: en
+    published: "2026-12-22"
+    accessed: "2026-12-25"
+  - key: mlg-pah
+    title: "Pulmonary arterial hypertension: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/pulmonary-arterial-hypertension/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-2
+  checkedBy: disease-checker-b
+  checkedOn: '2026-12-25'
+  notes: 逐句核對來源、健保條文、許可證與罕病統計；補上 sotatercept 兩次核准的時間與給付條件，成因與診斷改成原文說法

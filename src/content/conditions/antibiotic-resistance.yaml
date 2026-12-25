@@ -1,0 +1,382 @@
+kind: disease
+nameZh: 抗藥性細菌感染
+nameEn: Antibiotic-resistant bacterial infections
+aliases: [超級細菌, 抗生素抗藥性, AMR, 多重抗藥性細菌, MRSA, CRE]
+group: infection
+depth: full
+codes:
+  icd10: [Z16, U82, U83, U84]
+spot: m-full-vessels
+oneLiner: 細菌學會躲過抗生素，原本好治的感染變得難治
+summary: 有抗藥性的是細菌，不是人的身體。抗生素用得愈多、愈不恰當，存活下來的抗藥性細菌就愈占優勢。2021 年全球約 471 萬人的死亡和它有關。台灣 2024 年的監測顯示，金黃色葡萄球菌約有一半對常用的 oxacillin 有抗藥性，鮑氏不動桿菌約 58% 連後線的 carbapenem 類抗生素都擋得住。治療要靠培養和藥敏試驗選藥，新藥有限，所以預防感染、不亂用抗生素同樣重要。
+mechanism:
+  text: 細菌繁殖時基因會改變，有些改變剛好讓它躲過藥物。抗生素殺死沒有抗藥性的細菌，剩下的就趁機繁殖並傳開。有些抗藥基因還能在細菌之間互相傳遞，所以抗藥性會擴散得很快。
+  src: [mlp, plan]
+types:
+  - name: 抗藥性金黃色葡萄球菌（MRSA）
+    nameEn: Methicillin-resistant Staphylococcus aureus
+    text: 分兩種情況：一種在醫院感染，另一種在社區透過皮膚接觸傳染，例如一起運動、共用毛巾。常造成傷口和皮膚感染。
+    src: [mrsa]
+  - name: 抗碳青黴烯類腸桿菌（CRE）
+    nameEn: Carbapenem-resistant Enterobacterales
+    text: 腸道細菌，包括大腸桿菌和克雷伯氏肺炎桿菌，連 carbapenem 這類後線抗生素也失效。台灣近年持續增加。
+    src: [amr2024, plan]
+  - name: 抗藥性鮑氏不動桿菌（CRAB）
+    nameEn: Carbapenem-resistant Acinetobacter baumannii
+    text: 能在醫院環境表面存活很久，是台灣常見的醫療照護感染菌，能用的藥很少。
+    src: [plan, amr2024]
+  - name: 抗萬古黴素腸球菌（VRE）
+    nameEn: Vancomycin-resistant Enterococci
+    text: 以屎腸球菌影響最大。台灣 2024 年通報的屎腸球菌中，48% 對萬古黴素有抗藥性。
+    src: [amr2024]
+  - name: 多重抗藥性結核病
+    nameEn: Multidrug-resistant tuberculosis
+    text: 對兩種最有力的第一線藥都有抗藥性。仍可以治好，但藥比較貴，副作用也比較大。
+    src: [who]
+causes:
+  - text: 不需要時用抗生素，或用錯種類，是最主要的推力。抗生素對感冒、流感等病毒沒有用。
+    src: [who, mlp]
+  - text: 醫院、家庭和農場的感染管制不足，讓抗藥性細菌有機會傳開；飲用水和衛生設備差的地方更嚴重。
+    src: [who]
+  - text: 動物用藥也算在內。台灣 2023 年從牛、豬、雞分離的大腸桿菌，13.2% 對第三代頭孢子素有抗藥性。
+    src: [plan]
+  - text: 比較容易感染的是住院或開刀的人、長期用抗生素的人、免疫力差的人、早產兒和長輩。
+    src: [mlp]
+signs:
+  - text: 抗藥性本身沒有特別的症狀，表現要看感染在哪裡，例如傷口、泌尿道、肺部或血液。光看症狀，分不出細菌有沒有抗藥性。
+    src: [ast, amr2024]
+  - text: 感染如果控制不住，可能演變成敗血症和器官衰竭，治療時間和住院都會拉長。
+    src: [who, mlp]
+detection:
+  - text: 先採集血液、尿液、痰或傷口的檢體培養細菌，再把細菌和各種抗生素放在一起，看哪些藥能抑制它。這叫藥敏試驗，結果會寫成「敏感」「中間」或「抗藥」。
+    src: [ast]
+  - text: 培養需要時間。重症時醫師會先用涵蓋範圍廣的抗生素，等結果出來再換成較精準的藥。
+    src: [ssc]
+numbers:
+  - label: 台灣金黃色葡萄球菌對 oxacillin 仍然敏感的比例
+    value: 53%
+    asOf: "2024"
+    src: amr2024
+    basis: official
+    note: 不敏感的就是 MRSA；全國 329 家醫院通報的臨床菌株
+  - label: 台灣鮑氏不動桿菌的 carbapenem 抗藥比例
+    value: 58.4%
+    asOf: "2024"
+    src: amr2024
+    basis: official
+    note: 2019 年為 55.1%；地區醫院最高，達 74.6%
+  - label: 台灣克雷伯氏肺炎桿菌的 carbapenem 抗藥比例
+    value: 15.6%
+    asOf: "2024"
+    src: amr2024
+    basis: official
+    note: 2019 年為 12.9%，逐年上升；大腸桿菌為 3.0%
+  - label: 全球和細菌抗藥性有關的死亡
+    value: 約 471 萬人
+    asOf: "2021"
+    src: gbd
+    basis: study
+    note: 其中 114 萬人可直接歸因於抗藥性；研究推估 2050 年分別增加到 822 萬與 191 萬人
+care:
+  - when: 輕微的皮膚感染
+    text: 傷口化膿時，可能需要引流，再視情況用抗生素。
+    src: [mrsa]
+  - when: 重症、還不知道是哪種細菌
+    text: 盡快給藥。如果病人感染抗藥菌的風險高，一開始就選能涵蓋它的藥；風險低就不要，以免白白用掉後線藥。
+    src: [ssc]
+  - when: 確定是抗藥菌
+    text: 依藥敏結果選藥，常需要感染科醫師參與。台灣健保規定，cefiderocol、ceftazidime-avibactam 這類後線抗生素，要經感染科醫師會診才能用。
+    src: [ast, nhi-fdc, nhi-caz]
+  - when: 感染控制住之後
+    text: 用藥時間夠就好，不必愈長愈好。3,608 名血液感染病人的試驗中，用 7 天和 14 天抗生素的 90 天死亡率沒有明顯差別（14.5% 對 16.1%）；這個試驗沒有收金黃色葡萄球菌感染和免疫力嚴重低下的人。
+    src: [balance]
+treatments:
+  - kind: drug
+    title: 加上「護盾破壞者」的抗生素
+    text: 有些細菌會做酵素把抗生素剪斷。新藥把抗生素和酵素抑制劑放在一起，例如 ceftazidime-avibactam（Zavicefta）和 aztreonam-avibactam（Emblaveo），用於某些 CRE 感染。兩種在台灣都已核准，後者是 2025 年 10 月發證。
+    src: [tfda, nhi-caz, revisit]
+  - kind: drug
+    title: 借鐵進門的 cefiderocol
+    text: 細菌需要鐵，這種藥把自己綁在鐵上，跟著被吸進細菌裡。台灣 2024 年核准，用於成人；2026 年 8 月起，健保給付多重抗藥性革蘭氏陰性菌感染，需感染科會診。
+    src: [fdc-label, tfda, nhi-fdc]
+  - kind: drug
+    title: 對付 MRSA 和 VRE 的藥
+    text: 2024 年台灣通報的金黃色葡萄球菌，對 vancomycin 仍然 100% 敏感，所以 MRSA 還有藥可用。屎腸球菌就麻煩得多，約一半已對它有抗藥性；台灣核准 linezolid 用於這類感染。
+    src: [tfda, amr2024]
+  - kind: drug
+    title: 對付 CRAB 的新複方
+    text: sulbactam-durlobactam 的三期試驗中，125 名確認感染 CRAB 的病人，28 天死亡率是 19%，用老藥 colistin 的是 32%；差距還沒大到能排除巧合，但腎臟受損明顯較少（13% 對 38%）。美國已核准，台灣沒有許可證。
+    src: [attack, xacduro, tfda]
+  - kind: supportive
+    title: 感染管制
+    text: 目的是不讓抗藥菌在病人之間傳播。疾管署說，手部衛生是預防醫療照護感染最簡單有效的方法。
+    src: [tcdc-hand, who]
+  - kind: vaccine
+    title: 用疫苗減少感染
+    text: 不生病就不必用抗生素。世界衛生組織把疫苗不足列為抗藥性惡化的原因之一。
+    src: [who, tcdc-waaw]
+taiwan:
+  - text: 台灣用「醫院感染管制與抗藥性監測管理系統」追蹤菌株，2024 年有 329 家醫院通報。多重抗藥性結核病是第二類法定傳染病；CRE、MRSA 不是法定傳染病，但疾管署提供檢測和監測。
+    src: [amr2024, tcdc-list]
+  - text: 2025 到 2029 年的國家級行動計畫由衛福部、農業部和環境部一起執行。目標包括 5 年內抗生素使用量降 5%、住院病人的 MRSA 感染密度降 15%、CRAB 降 10%，並讓 CRE 每年增加不超過 3%。
+    src: [plan, tcdc-eval]
+  - text: 疾管署的口號是「四不一要」：不主動要求抗生素、不自行購買、不吃別人的抗生素、不隨便停藥，要遵照醫師指示使用。
+    src: [tcdc-waaw]
+  - text: 台灣也有自己研發的抗生素。太景的奈諾沙星（nemonoxacin）在台灣核准並有健保給付，用於成人社區型肺炎。
+    src: [tfda, nhi-nemo]
+research:
+  - title: 新藥太少，而且多半不夠新
+    stage: phase2
+    text: 世界衛生組織 2025 年盤點，全球研發中的抗菌藥物從 2023 年的 97 種減到 90 種，只有 15 種算創新，能對付最危險那一級細菌的只有 5 種。2017 年以來上市的 17 種新藥，只有 2 種屬於全新的化學類別。投入早期研發的公司九成不到 50 人，整個領域很脆弱。
+    src: [who-pipe]
+  - title: 近年核准的口服新藥
+    stage: new
+    text: gepotidacin 在 2025 年 3 月獲美國核准，用於 12 歲以上女性的單純性泌尿道感染，12 月再加上淋病；zoliflodacin 同月核准用於淋病。兩種都是卡住細菌複製 DNA 時要用的酵素。兩種在台灣都沒有許可證。
+    src: [fda-gepo, fda-zoli, gepo-label, tfda]
+  - title: 噬菌體：用病毒殺細菌
+    stage: phase2
+    text: 噬菌體是只感染細菌的病毒。AP-SA02 的小型試驗把它加在抗生素上，治療金黃色葡萄球菌血液感染。由獨立委員會判定，第 12 天 24 人中有 20 人有效，安慰劑組 12 人中有 7 人。人數太少，還要更大的試驗確認。
+    src: [phage]
+  - title: 讓 AI 設計抗生素
+    stage: lab
+    text: 研究團隊用生成式 AI 設計全新的分子，合成 24 種，有 7 種能抑制細菌。其中兩種在小鼠身上減少了抗藥性淋病雙球菌和 MRSA。目前只到動物實驗，離人體試驗還遠。
+    src: [ai]
+  - title: 移植腸道菌趕走抗藥菌，沒有成功
+    stage: phase2
+    text: 有些人腸道裡住著抗藥菌，日後容易發病。印度的隨機試驗給 114 名這類病人做一次糞便微菌叢移植或假手術，四週後抗藥菌消失的比例幾乎一樣（31.0% 對 30.4%）。
+    src: [fmt]
+trials:
+  cond: '"Drug Resistance, Bacterial" OR "Multidrug Resistant Infection" OR "Methicillin-resistant Staphylococcus Aureus" OR "Carbapenem-Resistant Enterobacteriaceae Infection"'
+companies: [pfizer, gsk, taigen]
+related: [sepsis, tuberculosis, pneumonia, urinary-tract-infection, clostridioides-difficile, gonorrhea-chlamydia, helicobacter-pylori, cellulitis]
+glossary: [mutation, enzyme, vaccine, control-group, pipeline, non-inferiority]
+sources:
+  - key: who
+    title: "Antimicrobial resistance"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
+    type: government
+    lang: en
+    published: "2026-07-16"
+    accessed: "2026-12-25"
+  - key: mlp
+    title: "Antibiotic Resistance"
+    publisher: "美國國家醫學圖書館 MedlinePlus"
+    url: "https://medlineplus.gov/antibioticresistance.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mrsa
+    title: "MRSA"
+    publisher: "美國國家醫學圖書館 MedlinePlus"
+    url: "https://medlineplus.gov/mrsa.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ast
+    title: "Antibiotic Sensitivity Test"
+    publisher: "美國國家醫學圖書館 MedlinePlus"
+    url: "https://medlineplus.gov/lab-tests/antibiotic-sensitivity-test/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: amr2024
+    title: "臺灣抗生素抗藥性監視年報（2024 年）"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/uploads/files/6c67bbb4-137b-423b-bf24-1a53218e5853.pdf"
+    type: government
+    lang: zh-TW
+    published: "2025-12"
+    accessed: "2026-12-25"
+  - key: plan
+    title: "國家級防疫一體抗生素抗藥性管理行動計畫（114 至 118 年，115 年 3 月 19 日修訂）"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/MPage/eqQgfRWQjc8c5ya8eog2iw"
+    type: government
+    lang: zh-TW
+    published: "2026-03-19"
+    accessed: "2026-12-25"
+  - key: gbd
+    title: "Global burden of bacterial antimicrobial resistance 1990-2021: a systematic analysis with forecasts to 2050"
+    publisher: "The Lancet（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39299261/"
+    type: paper
+    lang: en
+    published: "2024-09-16"
+    accessed: "2026-12-25"
+  - key: ssc
+    title: "Surviving Sepsis Campaign Adult Guidelines 2026"
+    publisher: "美國重症醫學會（SCCM）與歐洲重症醫學會（ESICM）"
+    url: "https://survivingsepsis.org/guidelines-and-resources/surviving-sepsis-campaign-adult-guidelines"
+    type: association
+    lang: en
+    published: "2026-03"
+    accessed: "2026-12-25"
+  - key: nhi-fdc
+    title: "藥品給付規定 10.3.8 Cefiderocol（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/10.3.8"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: nhi-caz
+    title: "藥品給付規定 10.3.6 Ceftazidime+avibactam（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/10.3.6"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: balance
+    title: "Antibiotic Treatment for 7 versus 14 Days in Patients with Bloodstream Infections（BALANCE）"
+    publisher: "New England Journal of Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39565030/"
+    type: paper
+    lang: en
+    published: "2024-11-20"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: revisit
+    title: "Aztreonam-avibactam versus meropenem for the treatment of serious infections caused by Gram-negative bacteria (REVISIT)"
+    publisher: "The Lancet Infectious Diseases（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39389071/"
+    type: paper
+    lang: en
+    published: "2024-10-07"
+    accessed: "2026-12-25"
+  - key: fdc-label
+    title: "openFDA：Fetroja（cefiderocol）美國仿單"
+    publisher: "美國食品藥物管理局（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22FETROJA%22&limit=1"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: attack
+    title: "Efficacy and safety of sulbactam-durlobactam versus colistin for serious infections caused by Acinetobacter baumannii-calcoaceticus complex (ATTACK)"
+    publisher: "The Lancet Infectious Diseases（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37182534/"
+    type: paper
+    lang: en
+    published: "2023-05-11"
+    accessed: "2026-12-25"
+  - key: xacduro
+    title: "openFDA：sulbactam-durlobactam（Xacduro）核准紀錄"
+    publisher: "美國食品藥物管理局（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:%22XACDURO%22&limit=2"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: tcdc-hand
+    title: "響應世界手部衛生日「Action saves lives」活動，疾管署呼籲落實手部衛生，遏制抗生素抗藥性"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/nl5Z7mDzONCL4umNbvy6Zw?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2026-05-04"
+    accessed: "2026-12-25"
+  - key: tcdc-waaw
+    title: "響應世界抗生素週 疾管署舉辦多元活動 歡迎民眾共襄盛舉"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/2zXzowzH8aqg-ZSNRtViAw?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2026-11-17"
+    accessed: "2026-12-25"
+  - key: tcdc-eval
+    title: "我國啟動「國家級防疫一體抗生素抗藥性管理行動計畫外部評核」"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/W70xBVcVMlduu5t2M1dOiA?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2026-09-08"
+    accessed: "2026-12-25"
+  - key: tcdc-list
+    title: "傳染病介紹：法定傳染病分類"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Disease/Index"
+    type: government
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: who-pipe
+    title: "WHO releases new reports on new tests and treatments in development for bacterial infections"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news/item/02-10-2025-who-releases-new-reports-on-new-tests-and-treatments-in-development-for-bacterial-infections"
+    type: government
+    lang: en
+    published: "2025-10-02"
+    accessed: "2026-12-25"
+  - key: fda-gepo
+    title: "openFDA：gepotidacin（Blujepa）核准紀錄"
+    publisher: "美國食品藥物管理局（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22GEPOTIDACIN%22&limit=2"
+    type: regulator
+    lang: en
+    published: "2025-12-11"
+    accessed: "2026-12-25"
+  - key: gepo-label
+    title: "openFDA：Blujepa（gepotidacin）美國仿單"
+    publisher: "美國食品藥物管理局（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22GEPOTIDACIN%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-02-10"
+    accessed: "2026-12-25"
+  - key: fda-zoli
+    title: "openFDA：zoliflodacin（Nuzolvence）核准紀錄"
+    publisher: "美國食品藥物管理局（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22ZOLIFLODACIN%22&limit=2"
+    type: regulator
+    lang: en
+    published: "2025-12-12"
+    accessed: "2026-12-25"
+  - key: phage
+    title: "Study Evaluating Safety, Tolerability, and Efficacy of Intravenous AP-SA02 in Subjects With S. Aureus Bacteremia（含試驗結果）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05184764"
+    type: registry
+    lang: en
+    published: "2026-03-23"
+    accessed: "2026-12-25"
+  - key: ai
+    title: "A generative deep learning approach to de novo antibiotic design"
+    publisher: "Cell（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40816267/"
+    type: paper
+    lang: en
+    published: "2025-08-14"
+    accessed: "2026-12-25"
+  - key: fmt
+    title: "Fecal Microbiota Transplant and Multidrug-Resistant Organism Decolonization in Gastrointestinal Disease: A Randomized Clinical Trial"
+    publisher: "JAMA Internal Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42008253/"
+    type: paper
+    lang: en
+    published: "2026-06-01"
+    accessed: "2026-12-25"
+  - key: nhi-nemo
+    title: "藥品給付規定 10.8.2.4 Nemonoxacin（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/10.8.2.4"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-15
+  checkedBy: disease-checker-d
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源，另開行動計畫與監視年報原文核對台灣數字；改正後線抗生素的健保條件與新藥的適用對象"

@@ -1,0 +1,297 @@
+kind: disease
+nameZh: 敗血症
+nameEn: Sepsis
+aliases: [敗血性休克]
+group: infection
+depth: full
+codes:
+  icd10: [A40, A41, R65.2]
+spot: m-full-vessels
+picture: vessels
+oneLiner: 感染引起全身反應失控，傷到自己的器官，是要搶時間的急症
+summary: 敗血症不是某一種細菌，而是身體對感染的反應失控，反過來傷害自己的器官。最常從肺部、泌尿道或腹部的感染開始，嚴重時血壓掉下來，就是敗血性休克。台灣的健保資料顯示，2012 年每 10 萬名成人約有 772 人次發生，30 天內約兩成三的人死亡。目前沒有專門針對敗血症本身的藥，關鍵是早點認出來、盡快用抗生素、清掉感染的源頭，並撐住器官。
+mechanism:
+  text: 平常身體會放出發炎物質來對付感染，任務結束就收手。敗血症時收不住：發炎擴散到全身，血液裡形成小血塊，血管也變得會滲漏。器官分不到足夠的氧氣和養分，肺、腎、肝就可能接連衰竭。有些人則相反，免疫系統累垮了，擋不住下一次感染。
+  src: [nigms, immunosep]
+types:
+  - name: 敗血症
+    nameEn: Sepsis
+    text: 感染加上器官功能受損，例如喘、尿量變少、意識混亂。
+    src: [who, mlp]
+  - name: 敗血性休克
+    nameEn: Septic shock
+    text: 最嚴重的階段。血壓降到危險的程度，多個器官可能同時衰竭。
+    src: [mlp, nigms]
+  - name: 醫療照護相關敗血症
+    nameEn: Healthcare-associated sepsis
+    text: 住院期間才發生。引起的細菌常有抗藥性，比較難治。世界衛生組織估計，每 1,000 名住院病人約有 15 人發生。
+    src: [who]
+causes:
+  - text: 多數由細菌感染引起，病毒、黴菌和寄生蟲也可能。流感和新冠都可能走到這一步。
+    src: [who, nigms]
+  - text: 台灣的健保資料中，下呼吸道感染（例如肺炎）是最常見的源頭，死亡率也最高；泌尿生殖道感染增加得最快。
+    src: [tw-source]
+  - text: 感染可能從很小的地方開始，例如傷口發炎或手術後感染。有些人甚至不知道自己有感染。
+    src: [mlp]
+  - text: 風險較高的是 65 歲以上、一歲以下、孕婦和剛生產的人，以及有糖尿病、癌症、腎臟病、肝硬化或免疫力差的人。
+    src: [mlp, who]
+signs:
+  - text: 常見表現有發燒或體溫過低、發抖、心跳和呼吸變快、意識混亂、皮膚濕冷、非常疼痛或不舒服，以及尿量變少。
+    src: [who, mlp]
+  - text: 小孩可能呼吸急促、膚色蒼白、昏睡叫不太醒、抽搐或摸起來冰冷；五歲以下還可能吃不下、一直吐或沒有尿。
+    src: [who]
+  - text: 這些表現很多病都會有，所以早期不容易判斷。世界衛生組織把它列為急症：懷疑時要立刻就醫，不要等。
+    src: [who, mlp]
+detection:
+  - text: 醫師先看生命徵象，再抽血找感染和器官受損的跡象，並用 X 光或電腦斷層找感染在哪裡。
+    src: [mlp]
+  - text: 國際指引建議，在給抗生素之前先抽血做細菌培養，並測血中乳酸。乳酸升高可能代表細胞缺氧。
+    src: [ssc, lactate]
+  - text: 指引也強調，敗血症要靠整體臨床判斷，不能只憑一項抽血結果就認定或排除。
+    src: [ssc]
+numbers:
+  - label: 台灣成人敗血症發生率
+    value: 每 10 萬人 772 人次
+    asOf: "2012"
+    src: tw-trend
+    basis: study
+    note: 全國健保資料，2002 年是 638 人次。這是目前查得到涵蓋全國的趨勢資料，年份較舊
+  - label: 台灣成人敗血症病人 30 天內死亡的比例
+    value: 22.8%
+    asOf: "2012"
+    src: tw-trend
+    basis: study
+    note: 2002 年為 27.8%，比例下降；但病人變多，死亡總人數仍增加
+  - label: 台灣以敗血症為主要死因的死亡人數
+    value: 2,262 人
+    asOf: "2025"
+    src: death
+    basis: official
+    note: 排名第 14；2024 年是 2,309 人。只算主要死因歸為敗血症的人，和全球「相關死亡」的計算方式不同，不能直接比較
+  - label: 全球敗血症相關死亡
+    value: 約 2,140 萬人
+    asOf: "2021"
+    src: global
+    basis: study
+    note: 占全球死亡約三成；包含新冠疫情高峰，2021 年約 1.66 億人次發生
+care:
+  - when: 已經休克
+    text: 立刻給抗生素，理想上在認出來的一小時內，同時打點滴。血壓還是拉不起來，就用升壓藥，並送加護病房。
+    src: [ssc]
+  - when: 很可能是敗血症，但沒有休克
+    text: 同樣盡快給抗生素，理想上在一小時內。
+    src: [ssc]
+  - when: 還不確定是不是
+    text: 可以花一小段時間快速檢查。如果仍擔心是感染，從懷疑開始算，三小時內給抗生素。這樣可以避免不必要的用藥。
+    src: [ssc]
+  - when: 找到感染源與細菌之後
+    text: 需要引流或開刀的源頭要盡早處理，最好在六小時內。培養結果出來後，把一開始的廣效抗生素換成剛好對付那種細菌的藥，源頭處理好的人也不必拖長用藥時間。
+    src: [ssc]
+  - when: 出院之後
+    text: 有些人會留下肌肉流失、記憶和思考變差、容易再感染等問題。指引建議出院後追蹤身體、思考和情緒問題，提供心理支持；用過呼吸器超過兩天的人，也建議提供復健。西班牙加泰隆尼亞 2005 到 2019 年的登記資料中，活著出院的人有 42% 在兩年內死亡，年紀大和有慢性病的人風險較高。
+    src: [nigms, ssc, survivors]
+treatments:
+  - kind: drug
+    title: 抗生素等抗感染藥
+    text: 一開始還不知道是哪種細菌，會先用涵蓋範圍廣的藥。細菌如果有抗藥性，第一時間可能用錯藥，死亡風險也較高。病毒或黴菌引起的，則用對應的藥。
+    src: [ssc, who]
+  - kind: supportive
+    title: 輸液
+    text: 血管滲漏讓有效的血量不足，點滴用來補回循環。現在建議用平衡電解質液，不用澱粉類。補太多會積在肺裡，所以要邊給邊評估。
+    src: [ssc, arise]
+  - kind: drug
+    title: 升壓藥
+    text: 點滴不足以維持血壓時使用，讓血管收縮。指引以 norepinephrine 為首選，不夠再加 vasopressin。
+    src: [ssc]
+  - kind: drug
+    title: 類固醇
+    text: 指引有條件地建議用在敗血性休克的病人，但證據等級低。哪些人真的受益、哪些人可能反而變差，還在研究。
+    src: [ssc, cts]
+  - kind: surgery
+    title: 清除感染源
+    text: 例如引流膿瘍或切除被感染破壞的組織。如果找到需要處理的源頭，指引建議及早動手，不要拖。
+    src: [ssc, mlp]
+  - kind: supportive
+    title: 器官支持
+    text: 用氧氣或呼吸器幫肺，用透析幫腎，爭取時間讓器官恢復。台灣 2002 到 2012 年的成人敗血症病人，約 66% 有急性呼吸功能受損，18% 有腎臟受損。
+    src: [mlp, tw-organ]
+taiwan:
+  - text: 敗血症本身不是法定傳染病，但幾種會引起它的感染是，例如侵襲性肺炎鏈球菌和流行性腦脊髓膜炎。
+    src: [tcdc-list]
+  - text: 肺炎鏈球菌會引起敗血症。2026 年 8 月 10 日起，65 歲以上、55 到 64 歲原住民和 19 到 64 歲高風險者，還沒接種完整的可以公費接種一劑 20 價或 21 價疫苗。2026 年到 7 月 27 日，台灣有 156 例侵襲性肺炎鏈球菌感染，19 人死亡。
+    src: [tcdc-pneu]
+research:
+  - title: 依免疫狀態選藥
+    stage: phase2
+    text: 有些病人發炎過頭，有些免疫癱瘓，給同一種藥不一定有用。ImmunoSep 試驗先抽血分類，過頭的用 anakinra 壓下來，癱瘓的用干擾素拉起來。276 人中，器官功能明顯改善的有 35%，安慰劑組 18%；但 28 天死亡率沒有顯著差別，兩種藥還分別有貧血和出血增加的問題。
+    src: [immunosep]
+  - title: 點滴多一點，還是早點用升壓藥
+    stage: phase3
+    text: 2026 年發表的 ARISE FLUIDS 試驗讓 1,000 名急診休克病人隨機採用兩種做法。90 天內活著且不在醫院的天數一樣，都是 76 天；補較多點滴的人，肺水腫比較多（5.0% 對 0.6%）。2026 年的國際指引也認為兩種做法都可以，依病人狀況決定。
+    src: [arise, ssc]
+  - title: 更快知道該用哪種抗生素
+    stage: phase3
+    text: 這項試驗收了血液裡有革蘭氏陰性菌的病人，850 人納入主要分析。快速抗藥性檢測讓醫師提早約 14 小時調整抗生素，但 30 天的整體結果沒有比傳統檢驗好。研究在希臘、印度、以色列、西班牙的醫院進行。檢驗變快，不等於病人一定活得比較好。
+    src: [fast]
+  - title: 用基因活動把敗血症分型
+    stage: lab
+    text: 研究團隊分析上千名病人血液裡的基因活動，整理出三種共通類型。回頭看舊試驗的資料，其中一型的人用類固醇似乎反而較差。這是事後分析，還不能用來決定治療，但說明了為什麼不能一套藥治所有人。
+    src: [cts]
+  - title: 少用幾天抗生素
+    stage: phase3
+    text: 英國 2,760 人的試驗，每天測一種發炎指標（降鈣素原）來決定停藥時機，平均少用約 0.9 天，28 天死亡率沒有明顯增加（20.9% 對 19.4%）。改測另一種指標 CRP 則沒有減少用藥。
+    src: [adapt]
+trials:
+  cond: '"Sepsis" OR "Septic Shock"'
+related: [pneumonia, urinary-tract-infection, antibiotic-resistance, ards, acute-kidney-injury, pneumococcal-disease, meningitis-encephalitis, infective-endocarditis]
+glossary: [immune-system, inflammation, biomarker, placebo, randomization, vaccine]
+plates: [immune-response]
+sources:
+  - key: who
+    title: "Sepsis"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/sepsis"
+    type: government
+    lang: en
+    published: "2024-05-03"
+    accessed: "2026-12-25"
+  - key: mlp
+    title: "Sepsis"
+    publisher: "美國國家醫學圖書館 MedlinePlus"
+    url: "https://medlineplus.gov/sepsis.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nigms
+    title: "Sepsis"
+    publisher: "美國國家一般醫學研究院（NIGMS）"
+    url: "https://nigms.nih.gov/education/fact-sheets/Pages/sepsis"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ssc
+    title: "Surviving Sepsis Campaign Adult Guidelines 2026"
+    publisher: "美國重症醫學會（SCCM）與歐洲重症醫學會（ESICM）"
+    url: "https://survivingsepsis.org/guidelines-and-resources/surviving-sepsis-campaign-adult-guidelines"
+    type: association
+    lang: en
+    published: "2026-03"
+    accessed: "2026-12-25"
+  - key: tw-trend
+    title: "Adult sepsis: A nationwide study of trends and outcomes in a population of 23 million people"
+    publisher: "Journal of Infection（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/28851532/"
+    type: paper
+    lang: en
+    published: "2017-08-26"
+    accessed: "2026-12-25"
+  - key: tw-source
+    title: "Temporal trend and survival impact of infection source among patients with sepsis: a nationwide study（台灣）"
+    publisher: "Critical Care and Resuscitation（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32389104/"
+    type: paper
+    lang: en
+    published: "2020-06"
+    accessed: "2026-12-25"
+  - key: tw-organ
+    title: "National Trends of Organ Dysfunctions in Sepsis: An 11-Year Longitudinal Population-Based Cohort Study（台灣）"
+    publisher: "Journal of Acute Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32995248/"
+    type: paper
+    lang: en
+    published: "2019-12-01"
+    accessed: "2026-12-25"
+  - key: death
+    title: "114 年死因統計結果摘要表"
+    publisher: "衛生福利部統計處"
+    url: "https://www.mohw.gov.tw/dl-100893-0088a286-5aea-4ed6-a74a-b9eb75feb67a.html"
+    type: government
+    lang: zh-TW
+    published: "2026-06"
+    accessed: "2026-12-25"
+  - key: global
+    title: "Global, regional, and national sepsis incidence and mortality, 1990-2021: a systematic analysis"
+    publisher: "The Lancet Global Health（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41135560/"
+    type: paper
+    lang: en
+    published: "2025-10-21"
+    accessed: "2026-12-25"
+  - key: survivors
+    title: "Long-Term Mortality in Sepsis Survivors: A Population-Based Study During 15 Years"
+    publisher: "Critical Care Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42987192/"
+    type: paper
+    lang: en
+    published: "2026-11-05"
+    accessed: "2026-12-25"
+  - key: tcdc-list
+    title: "傳染病介紹：法定傳染病分類"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Disease/Index"
+    type: government
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: tcdc-pneu
+    title: "成人公費肺炎鏈球菌疫苗自2026年8月10日起全面升級為20價或21價新型疫苗 接種「1劑搞定」"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/vwMq9VkXIaV7FHyJgpk-5w?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2026-07-28"
+    accessed: "2026-12-25"
+  - key: immunosep
+    title: "Precision Immunotherapy to Improve Sepsis Outcomes: The ImmunoSep Randomized Clinical Trial"
+    publisher: "JAMA（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41359996/"
+    type: paper
+    lang: en
+    published: "2026-03-03"
+    accessed: "2026-12-25"
+  - key: arise
+    title: "Vasopressors or Fluids in Early Septic Shock（ARISE FLUIDS）"
+    publisher: "New England Journal of Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42274006/"
+    type: paper
+    lang: en
+    published: "2026-06-11"
+    accessed: "2026-12-25"
+  - key: fast
+    title: "Fast Antimicrobial Susceptibility Testing for Gram-Negative Bacteremia: The FAST Randomized Clinical Trial"
+    publisher: "JAMA（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41999287/"
+    type: paper
+    lang: en
+    published: "2026-05-26"
+    accessed: "2026-12-25"
+  - key: cts
+    title: "A consensus blood transcriptomic framework for sepsis"
+    publisher: "Nature Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41028542/"
+    type: paper
+    lang: en
+    published: "2025-09-30"
+    accessed: "2026-12-25"
+  - key: adapt
+    title: "Biomarker-Guided Antibiotic Duration for Hospitalized Patients With Suspected Sepsis: The ADAPT-Sepsis Randomized Clinical Trial"
+    publisher: "JAMA（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39652885/"
+    type: paper
+    lang: en
+    published: "2025-02-25"
+    accessed: "2026-12-25"
+  - key: lactate
+    title: "Lactate Test"
+    publisher: "美國國家醫學圖書館 MedlinePlus"
+    url: "https://medlineplus.gov/lab-tests/lactate-test/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-15
+  checkedBy: disease-checker-d
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源與死因統計原始檔；補上成人、年份與地區等條件，改正復健建議的對象與快速檢測試驗的病人範圍"

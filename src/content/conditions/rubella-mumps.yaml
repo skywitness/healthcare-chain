@@ -1,0 +1,195 @@
+kind: disease
+nameZh: 德國麻疹與腮腺炎
+nameEn: Rubella and mumps
+aliases: [三日疹, 豬頭皮, 流行性腮腺炎]
+group: infection
+depth: short
+codes:
+  icd10: [B06, B26, P35.0]
+spot: m-head-salivary
+oneLiner: 兩種可用同一支疫苗預防的病毒感染，前者會傷害胎兒，後者讓臉頰腫痛
+summary: 德國麻疹和腮腺炎是兩種不同的病毒，都經飛沫傳染，也都由 MMR 疫苗預防。德國麻疹本身很輕微，要擔心的是孕婦在懷孕早期感染，可能造成流產或胎兒先天缺陷。腮腺炎會讓耳朵下方的唾液腺腫痛，少數人併發睪丸炎、腦膜炎或聽力受損。兩種病都沒有專門的藥。
+mechanism:
+  text: 德國麻疹病毒會穿過胎盤，懷孕初期感染的婦女約有九成會傳給胎兒，影響器官的發育。腮腺炎病毒則偏好唾液腺，尤其是耳朵前下方的腮腺，也可能侵犯其他器官。
+  src: [who-rub, cdc-mmr]
+types:
+  - name: 德國麻疹
+    nameEn: Rubella
+    text: 輕微發燒、耳後和頸部淋巴結腫大，加上約三天的疹子，25%～50% 的人沒有明顯疹子。母親懷孕早期感染，寶寶可能有聽力障礙、眼睛和心臟缺陷，稱為先天性德國麻疹症候群。
+    src: [cdc-rub, who-rub]
+  - name: 流行性腮腺炎
+    nameEn: Mumps
+    text: 先疲倦、沒胃口，接著一側或兩側腮腺腫痛。約三分之一的人沒有症狀。
+    src: [cdc-mum]
+causes:
+  - text: 兩者都由病人的飛沫或分泌物傳染。德國麻疹病人在出疹前後七天內有傳染力；腮腺炎在發病前 48 小時到發病後五天最容易傳染。
+    src: [cdc-rub, cdc-mum]
+signs:
+  - text: 成年女性感染德國麻疹後，可能關節痛。腮腺炎會讓人咀嚼和吞嚥疼痛，青春期以後感染的人比較容易併發睪丸炎或卵巢炎。
+    src: [cdc-rub, cdc-mmr, nhs-mum]
+detection:
+  - text: 腮腺炎多半看症狀就能判斷，需要時再抽血確認。德國麻疹很輕微又像感冒，容易忽略；孕婦可以抽血檢查有沒有抗體，沒有抗體的人在產後補打疫苗。
+    src: [ml-mum, cdc-rub, cdc-women]
+numbers:
+  - label: 台灣德國麻疹確定病例
+    value: 0 例
+    asOf: "2026-12-25"
+    src: nd-rub
+    basis: official
+    note: 2021 年到 2026 年每年都是 0 例。
+  - label: 台灣流行性腮腺炎確定病例
+    value: 4 例
+    asOf: "2026-12-25"
+    src: nd-mum
+    basis: official
+    note: 2026 年累計；2024 年 2 例，2025 年 0 例。只計確定病例，通報後沒有採檢或檢驗陰性的不算在內。
+treatments:
+  - kind: supportive
+    title: 支持性治療
+    text: 休息、補充水分、減輕發燒和疼痛。腮腺炎多半兩週內會好。睪丸腫痛要盡快就醫，抽搐時要立即送急診。
+    src: [cdc-rub, nhs-mum, ml-mum]
+  - kind: vaccine
+    title: MMR 疫苗
+    text: 一劑就能讓 95% 以上的人對德國麻疹產生長期免疫。對腮腺炎的保護力較低，一劑約 80%，兩劑約 90%。這是活疫苗，孕婦不能打，接種後四週內要避免懷孕。
+    src: [who-rub, cdc-mum, cdc-mmr]
+taiwan:
+  - text: 德國麻疹是第二類、腮腺炎是第三類法定傳染病。2021 年以來，台灣也沒有先天性德國麻疹症候群的確定病例。幼兒滿 12 個月，以及滿 5 歲到入小學前，各有一劑公費 MMR 疫苗。經檢查沒有德國麻疹抗體的育齡婦女，也可以公費接種一劑。
+    src: [nd-rub, nd-mum, nd-crs, cdc-sched, cdc-women]
+research:
+  - title: 腮腺炎疫苗的保護力會消退
+    stage: phase1
+    text: 美國研究估計，疫苗對腮腺炎的保護平均約 27 年後消失，這能解釋為什麼年輕成人之間會爆發疫情。研究者正在找更持久的做法，兩種從鼻子給的新疫苗已在 60 位健康成人身上做第一期試驗，預計 2027 年底完成。
+    src: [mum-wane, mum-nasal]
+  - title: 微針貼片
+    stage: phase2
+    text: 把麻疹和德國麻疹疫苗做成貼片，不必打針。2024 年發表的甘比亞試驗裡，嬰兒不論用貼片（58 人）或打針（59 人），全部都產生了德國麻疹抗體。局部反應都很輕。
+    src: [mr-patch]
+trials:
+  cond: rubella OR mumps
+companies: [gsk, merck-msd]
+related: [measles, chickenpox, hearing-loss, congenital-heart-disease, miscarriage, meningitis-encephalitis]
+glossary: [vaccine, antibody]
+sources:
+  - key: who-rub
+    title: "Rubella"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/rubella"
+    type: government
+    lang: en
+    published: "2026-07-15"
+    accessed: "2026-12-25"
+  - key: cdc-mmr
+    title: "麻疹腮腺炎德國麻疹混合疫苗簡介"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/1XnG2MJUtxJ6jwPn_wCjEA"
+    type: government
+    lang: zh-TW
+    published: "2025-04-21"
+    accessed: "2026-12-25"
+  - key: cdc-rub
+    title: "德國麻疹：疾病介紹"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/WoiRKxtgg-dIuUTbUmt-aA"
+    type: government
+    lang: zh-TW
+    published: "2018-12-12"
+    accessed: "2026-12-25"
+  - key: cdc-mum
+    title: "流行性腮腺炎：疾病介紹"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/OnLGtaBwDqahd-rABVBWgg"
+    type: government
+    lang: zh-TW
+    published: "2018-12-12"
+    accessed: "2026-12-25"
+  - key: nhs-mum
+    title: "Mumps"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/mumps/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ml-mum
+    title: "Mumps"
+    publisher: "美國國家醫學圖書館（MedlinePlus）"
+    url: "https://medlineplus.gov/ency/article/001557.htm"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: cdc-women
+    title: "育齡婦女 MMR 疫苗實施對象及接種建議"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/OnPyMiYwouZrYhY7noxjKQ"
+    type: government
+    lang: zh-TW
+    published: "2019-02-21"
+    accessed: "2026-12-25"
+  - key: nd-rub
+    title: "傳染病統計資料查詢系統：德國麻疹"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://nidss.cdc.gov.tw/nndss/disease?id=056"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-25"
+    accessed: "2026-12-25"
+    note: "資料每天更新，數字是 2026-12-25 查到的；各年累計見「同期比較」頁"
+  - key: nd-mum
+    title: "傳染病統計資料查詢系統：流行性腮腺炎"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://nidss.cdc.gov.tw/nndss/disease?id=072"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-25"
+    accessed: "2026-12-25"
+    note: "資料每天更新，數字是 2026-12-25 查到的；各年累計見「同期比較」頁"
+  - key: nd-crs
+    title: "傳染病統計資料查詢系統：先天性德國麻疹症候群"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://nidss.cdc.gov.tw/nndss/disease?id=7710"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-25"
+    accessed: "2026-12-25"
+    note: "資料每天更新，數字是 2026-12-25 查到的；各年累計見「同期比較」頁"
+  - key: cdc-sched
+    title: "現行兒童預防接種時程表（116.01 版）"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/TxRW-x3WzvPhvEtxM628GA"
+    type: government
+    lang: zh-TW
+    published: "2026-12-23"
+    accessed: "2026-12-25"
+    note: "PDF 附在頁面上"
+  - key: mum-wane
+    title: "Vaccine waning and mumps re-emergence in the United States"
+    publisher: "Science Translational Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29563321/"
+    type: paper
+    lang: en
+    published: "2018-03-21"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: mum-nasal
+    title: "鼻噴式腮腺炎疫苗一期試驗（NCT06967181）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06967181"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: mr-patch
+    title: "A measles and rubella vaccine microneedle patch in The Gambia: a phase 1/2, double-blind, double-dummy, randomised, active-controlled, age de-escalation trial"
+    publisher: "The Lancet（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38697170/"
+    type: paper
+    lang: en
+    published: "2024-04-29"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-11
+  checkedBy: disease-checker-d
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源，並以疾管署統計系統核對 2021 到 2026 年病例數；改正腮腺炎確定病例的計算說明"

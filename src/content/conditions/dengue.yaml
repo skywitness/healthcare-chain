@@ -1,0 +1,365 @@
+kind: disease
+nameZh: 登革熱
+nameEn: Dengue
+aliases:
+  - 天狗熱
+  - 斷骨熱
+  - 登革出血熱
+  - DENV
+group: infection
+depth: full
+codes:
+  icd10:
+    - A90
+    - A91
+  orpha: []
+spot: m-full-vessels
+picture: vessels
+oneLiner: 斑蚊叮咬傳播的病毒感染；多數會好，第二次感染較容易變成重症
+summary: 登革熱由埃及斑蚊和白線斑蚊傳播，發燒、頭痛、全身痠痛是典型表現。多數人一到兩週就會好，但少數人在退燒前後會因血管滲漏而休克。台灣的病毒大多先由國外移入，再在南部擴散：2023 年有 26,706 例，2026 年截至 12 月 25 日是 306 例。目前沒有專門的抗病毒藥，台灣也還沒有核准的疫苗，防蚊和清積水仍是主要防線。
+mechanism:
+  text: 登革病毒有四型。得過一型之後，下次遇到不同型時，舊抗體如果剛好不多不少，不但擋不住病毒，反而會助長它繁殖，重症的機會因此升高。重症時血管會滲漏，血漿跑到血管外，血壓就掉下來，這是登革熱最危險的地方。
+  src:
+    - cdc-intro
+    - ade
+    - medline
+types:
+  - name: 沒有症狀的感染
+    text: 最常見。多數感染者沒有症狀或只有輕微不適，但仍可能讓叮咬他的蚊子帶上病毒。
+    src:
+      - who
+  - name: 典型登革熱
+    nameEn: Dengue
+    text: 突然高燒、頭痛、後眼窩痛、肌肉和關節痛，加上出疹。通常在被叮後 4 到 7 天發作。
+    src:
+      - cdc-intro
+  - name: 有警示徵象的登革熱
+    nameEn: Dengue with warning signs
+    text: 出現劇烈腹痛、持續嘔吐、黏膜出血、嗜睡或躁動、肝臟腫大等，代表可能快要變重症，需要密切監測。
+    src:
+      - cdc-intro
+  - name: 登革熱重症
+    nameEn: Severe dengue
+    text: 血漿大量滲漏造成休克、嚴重出血，或肝臟、心臟、腦部受損。沒有及時治療，死亡率可超過 20%。
+    src:
+      - cdc-intro
+causes:
+  - text: 被帶病毒的斑蚊叮咬。埃及斑蚊只分布在台灣南部，白線斑蚊全島都有，所以過去千例以上的大流行都發生在南部。
+    src:
+      - vector-tw
+      - cdc-intro
+  - text: 病毒常由旅客從東南亞、南亞帶回，再被本地蚊子傳開。積水的花盆、水桶、廢輪胎，都是斑蚊產卵的地方。
+    src:
+      - cdc-dec22
+      - cdc-intro
+  - text: 重症風險較高的人，包括第二次感染者、長者，以及有糖尿病或中重度慢性腎臟病的人；後三項來自高雄 2015 年大流行的研究。
+    src:
+      - who
+      - kh-2015
+  - text: 氣溫、降雨與都市化都會讓斑蚊的地盤變大。2024 年全球通報超過 1,460 萬例，是歷來最多。
+    src:
+      - who
+signs:
+  - text: 常見的是突發高燒、頭痛、後眼窩痛、肌肉與關節痛、噁心和起疹子，持續 2 到 7 天。
+    src:
+      - who
+      - cdc-intro
+  - text: 退燒不一定代表好轉。重症多在燒退之後出現，要留意腹部劇痛、一直吐、牙齦或鼻子出血、血便、躁動或極度疲倦，有這些情形要立刻就醫。
+    src:
+      - who
+detection:
+  - text: 發病頭 5 天，用 NS1 抗原快篩最合適，約 10 到 20 分鐘知道結果。超過 5 天，可以改驗抗體。
+    src:
+      - cdc-qa
+  - text: 有流行地區旅遊史，或住家附近有病例的人，發病 7 天內符合條件，可以由醫師使用公費快篩。
+    src:
+      - cdc-qa
+  - text: 住院或觀察期間會反覆抽血，看血小板有沒有快速下降、血液有沒有變濃，這兩件事同時發生就是血漿正在滲漏的訊號。
+    src:
+      - cdc-intro
+numbers:
+  - label: 台灣登革熱確定病例
+    value: 306 例
+    asOf: 2026-12
+    src: nidss-den
+    note: 2026 年截至 12 月 25 日，本土 37 例、境外移入 269 例；2025 年全年 293 例
+    basis: official
+  - label: 台灣近十年兩次大流行
+    value: 43,784 例與 26,706 例
+    asOf: '2023'
+    src: nidss-den
+    note: 分別是 2015 年與 2023 年，九成九以上是本土病例
+    basis: official
+  - label: 全球通報病例
+    value: 超過 1,460 萬例
+    asOf: '2024'
+    src: who
+    note: 同年通報超過 1.2 萬人死亡；2000 年只有約 50 萬例
+    basis: official
+care:
+  - when: 沒有警示徵象
+    text: 在家休息、補充水分，用乙醯胺酚退燒止痛。阿斯匹靈和布洛芬等消炎止痛藥會增加出血風險，要避開。發病期間也要防蚊，免得病毒再傳出去。
+    src:
+      - who
+      - medline
+      - cdc-qa
+  - when: 有警示徵象
+    text: 需要就醫，由醫師判斷是否住院，密切追蹤血壓、尿量、血小板和血液濃度，及早發現血漿滲漏。
+    src:
+      - cdc-intro
+      - cdc-qa
+  - when: 重症
+    text: 屬於急症，要立刻住院。治療重點是用點滴把漏掉的水分補回來，必要時輸血、給氧。早發現、早補液，可以大幅降低死亡率。
+    src:
+      - medline
+      - who
+treatments:
+  - kind: supportive
+    title: 補液與症狀治療
+    text: 沒有藥能直接殺死登革病毒，治療靠的是撐過血漿滲漏那幾天。輕症喝水休息，重症用靜脈輸液維持血壓。
+    src:
+      - who
+      - medline
+  - kind: vaccine
+    title: 兩劑活性減毒疫苗 Qdenga
+    text: 不管以前有沒有感染過都能接種，不必先抽血。8 個國家、20,099 位 4 到 16 歲兒童與青少年的三期試驗，追蹤約 4.5 年，預防發病的效果是 61.2%，預防住院是 84.1%；沒得過登革熱的人，對第三型看不到保護。嚴重不良事件的比例和安慰劑組差不多。已在 40 多國核准，台灣未核准。
+    src:
+      - tak003
+      - cdc-intro
+      - vac-review
+      - tfda
+  - kind: vaccine
+    title: 單劑疫苗 Butantan-DV
+    text: 由巴西的 Butantan 研究所開發，在巴西核准使用。16,235 人的三期試驗追蹤 5 年，預防發病的效果是 65.0%，預防重症或有警示徵象的登革熱是 80.5%。最常見的副作用是頭痛。台灣未核准。
+    src:
+      - butantan
+      - vac-review
+  - kind: other
+    title: 清除孳生源
+    text: 斑蚊在積水的容器裡繁殖。每週清洗花瓶和容器、倒掉積水、裝紗窗，再加上政府核可的防蚊劑，是台灣目前最重要的預防方法。
+    src:
+      - cdc-intro
+taiwan:
+  - text: 登革熱是第二類法定傳染病。2026 年截至 12 月 22 日的 36 例本土病例中，31 例在高雄；境外移入以越南、菲律賓和印尼最多。
+    src:
+      - nidss-den
+      - cdc-dec22
+  - text: 食藥署的許可證資料裡沒有任何登革熱疫苗。世界衛生組織只建議高度流行地區的 6 到 16 歲兒童施打 Qdenga。更早的疫苗 Dengvaxia 已經停產，它會讓從沒感染過的人，日後更容易變成重症。
+    src:
+      - tfda
+      - who
+      - vac-review
+      - cdc-intro
+research:
+  - title: 養帶菌的蚊子來擋病毒
+    stage: phase3
+    text: 讓埃及斑蚊帶上一種叫沃爾巴克氏體的細菌，病毒就很難在蚊子體內繁殖。2026 年的統合分析納入 9 項研究、超過 800 萬人，釋放這種蚊子的地區，登革熱發生率大約少 85%。各地效果差很多，要整個地區都覆蓋才明顯。
+    src:
+      - wolbachia
+  - title: 預防用的口服抗病毒藥
+    stage: phase2
+    text: 口服藥 mosnodenvir 在小型試驗中，讓健康人先吃藥再接受減弱的病毒，高劑量組 10 人有 6 人沒被感染，安慰劑組 7 人全部感染。但驗過的 14 位用藥者，體內的病毒全都出現變異，抗藥性是大問題。另一項收了 1,595 人的預防試驗，已因藥廠調整研發優先順序而提前停止。
+    src:
+      - mosno
+      - mosno-stop
+  - title: 對付四型病毒的單株抗體
+    stage: phase2
+    text: 印度的二期試驗找了 250 位剛發燒的病人。使用抗體的人，血液裡的病毒下降得比安慰劑組快，沒有出現和藥物相關的嚴重不良事件。病毒降得快能不能減少重症，還要更大的試驗。
+    src:
+      - mab
+  - title: 新一代單劑疫苗
+    stage: phase3
+    text: V181 和巴西疫苗用的是相同的減毒病毒株。1,364 人的二期試驗中，兩者讓人產生抗體的比例相近，但 V181 對第三、四型的抗體量沒有達到「不輸」的標準。目前在東南亞等地進行三期試驗，預計收 12,000 位 2 到 17 歲的人，2031 年才會有主要結果。
+    src:
+      - v181-p2
+      - v181-p3
+genes:
+  - symbol: MICB
+    text: 幫免疫系統標記被感染的細胞。越南兒童的研究發現，它附近的一種變異會讓休克的機會提高約三成。
+    src:
+      - gwas
+  - symbol: PLCE1
+    text: 同一項越南研究發現，帶有這個基因某種版本的孩子，比較不容易發生登革休克。
+    src:
+      - gwas
+trials:
+  cond: Dengue
+companies:
+  - takeda
+  - merck-msd
+related:
+  - zika-chikungunya
+  - malaria
+  - japanese-encephalitis
+  - leptospirosis
+glossary:
+  - vaccine
+  - antibody
+  - monoclonal-antibody
+  - tfda
+sources:
+  - key: cdc-intro
+    title: 登革熱：疾病介紹
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/Page/e6K1xXr0VJQ7FuxsMtMVhw
+    type: government
+    lang: zh-TW
+    published: '2025-04-21'
+    accessed: '2026-12-25'
+  - key: cdc-qa
+    title: 登革熱 Q&A：就醫治療篇
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/QAPage/IMf7ZouyXJCHiq3c3iwM9Q
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: cdc-dec22
+    title: 防蚊工作不間斷 本土登革熱疫情持續監測
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/ListContent/z3l-ni_hN8XQhdqusEuKQA?uaid=2ajfHFM2xZjRws-dg1OEpA
+    type: government
+    lang: zh-TW
+    published: '2026-12-22'
+    accessed: '2026-12-25'
+  - key: nidss-den
+    title: 傳染病統計資料查詢系統：登革熱
+    publisher: 衛生福利部疾病管制署
+    url: https://nidss.cdc.gov.tw/nndss/disease?id=061
+    type: dataset
+    lang: zh-TW
+    published: '2026-12-25'
+    accessed: '2026-12-25'
+  - key: who
+    title: Dengue
+    publisher: 世界衛生組織（WHO）
+    url: https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue
+    type: government
+    lang: en
+    published: '2025-08-21'
+    accessed: '2026-12-25'
+  - key: medline
+    title: Dengue fever
+    publisher: MedlinePlus（美國國家醫學圖書館）
+    url: https://medlineplus.gov/ency/article/001374.htm
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: ade
+    title: Antibody-dependent enhancement of severe dengue disease in humans
+    publisher: Science
+    url: https://pubmed.ncbi.nlm.nih.gov/29097492/
+    type: paper
+    lang: en
+    published: '2017-11-17'
+    accessed: '2026-12-25'
+  - key: vector-tw
+    title: Discriminable roles of Aedes aegypti and Aedes albopictus in establishment of dengue outbreaks in Taiwan
+    publisher: Acta tropica
+    url: https://pubmed.ncbi.nlm.nih.gov/24161880/
+    type: paper
+    lang: en
+    published: 2014-02
+    accessed: '2026-12-25'
+  - key: kh-2015
+    title: Dengue virus serotype did not contribute to clinical severity or mortality in Taiwan's largest dengue outbreak in 2015
+    publisher: European journal of medical research
+    url: https://pubmed.ncbi.nlm.nih.gov/37932817/
+    type: paper
+    lang: en
+    published: '2023-11-06'
+    accessed: '2026-12-25'
+  - key: tak003
+    title: 'Long-term efficacy and safety of a tetravalent dengue vaccine (TAK-003): 4·5-year results from a phase 3, randomised, double-blind, placebo-controlled trial'
+    publisher: The Lancet Global Health
+    url: https://pubmed.ncbi.nlm.nih.gov/38245116/
+    type: paper
+    lang: en
+    published: 2024-02
+    accessed: '2026-12-25'
+  - key: butantan
+    title: Long-term efficacy and safety of the single-dose tetravalent Butantan dengue vaccine
+    publisher: Nature Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/41781546/
+    type: paper
+    lang: en
+    published: 2026-04
+    accessed: '2026-12-25'
+  - key: vac-review
+    title: 'Dengue and chikungunya vaccines past, present and future: implications for travelers'
+    publisher: Current opinion in infectious diseases
+    url: https://pubmed.ncbi.nlm.nih.gov/42296464/
+    type: paper
+    lang: en
+    published: '2026-10-01'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: wolbachia
+    title: 'Impact of Wolbachia-infected Aedes aegypti on dengue incidence in endemic regions: a systematic review and meta-analysis'
+    publisher: Transactions of the Royal Society of Tropical Medicine and Hygiene
+    url: https://pubmed.ncbi.nlm.nih.gov/42212411/
+    type: paper
+    lang: en
+    published: '2026-09-02'
+    accessed: '2026-12-25'
+  - key: mosno
+    title: Daily Mosnodenvir as Dengue Prophylaxis in a Controlled Human Infection Model
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/41297006/
+    type: paper
+    lang: en
+    published: '2025-11-27'
+    accessed: '2026-12-25'
+  - key: mab
+    title: 'Safety and Preliminary Efficacy of Dengue Monoclonal Antibody in Adult Patients: A Randomized Clinical Trial'
+    publisher: JAMA Network Open
+    url: https://pubmed.ncbi.nlm.nih.gov/42640641/
+    type: paper
+    lang: en
+    published: '2026-08-03'
+    accessed: '2026-12-25'
+  - key: v181-p2
+    title: 'Safety and Immunogenicity of the Live-Attenuated Quadrivalent Dengue Vaccine V181 Compared With Butantan-DV Among Healthy Adults in Brazil: A Randomized, Double-Blind, Phase 2 Trial'
+    publisher: Clinical infectious diseases
+    url: https://pubmed.ncbi.nlm.nih.gov/42383822/
+    type: paper
+    lang: en
+    published: '2026-10-07'
+    accessed: '2026-12-25'
+  - key: mosno-stop
+    title: A Study of JNJ-64281802 for the Prevention of Dengue Infection（NCT05201794）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05201794
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+    note: JNJ-64281802 即 mosnodenvir；登記狀態為提前停止，原因是產品線調整，與安全性無關。
+  - key: v181-p3
+    title: A Study to Evaluate V181 Dengue Vaccine in Healthy Participants 2 to 17 Years of Age (MOBILIZE-1)（NCT07013487）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07013487
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: gwas
+    title: Genome-wide association study identifies susceptibility loci for dengue shock syndrome at MICB and PLCE1
+    publisher: Nature Genetics
+    url: https://pubmed.ncbi.nlm.nih.gov/22001756/
+    type: paper
+    lang: en
+    published: '2011-10-16'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-14
+  checkedBy: disease-checker-c
+  checkedOn: '2026-12-25'
+  notes: 逐句核對並重查疾管署統計系統；補上 mosnodenvir 預防試驗已提前停止、V181 對第三與第四型抗體量未達標準，修正大流行地點的說法。

@@ -1,0 +1,143 @@
+kind: disease
+nameZh: 風濕性心臟病
+nameEn: Rheumatic heart disease
+aliases: ["風濕熱", "風濕性瓣膜病", "RHD"]
+group: heart-vessel
+depth: short
+codes: { icd10: ["I05-I09", "I00-I02"] }
+spot: m-torso-heart
+picture: heart
+oneLiner: "鏈球菌喉嚨痛之後，免疫系統誤傷心臟瓣膜"
+summary: "小時候的鏈球菌喉嚨痛，可能引發風濕熱，免疫系統在發炎過程中傷到心臟瓣膜，留下永久的損傷。及時用抗生素治療鏈球菌喉嚨痛，就能預防。這個病在世界許多地方已經絕跡，但全球仍有約 5,500 萬人受影響，死亡多發生在中低收入國家。"
+mechanism:
+  text: "A 群鏈球菌感染後，有些人的免疫系統在對抗細菌時，也攻擊自己的組織。瓣膜反覆發炎、結疤，就會關不緊或打不開，心臟要更費力。"
+  src: [who-rhd]
+causes:
+  - text: "起因是沒有妥善治療的鏈球菌喉嚨痛，近年研究認為皮膚感染也可能有關。居住擁擠、就醫不便的地方最多。"
+    src: [who-rhd, rhd-primer]
+signs:
+  - text: "風濕熱會發燒、關節輪流疼痛、出現心雜音，少數人有不自主的手腳動作。瓣膜受損後，常見的是喘、疲倦、心跳不規則和水腫。有些女性到懷孕時才發現。"
+    src: [who-rhd]
+detection:
+  - text: "心臟超音波可以看到瓣膜的變化，在還沒有症狀的早期就能找出來。烏干達曾為 10 萬多名兒童和青少年做超音波篩檢，其中 926 人確定有潛伏的病變。"
+    src: [goal]
+numbers:
+  - label: 全球病人數
+    value: "約 5,500 萬人"
+    asOf: "2025-01"
+    src: who-rhd
+    basis: official
+    note: "每年約 36 萬人死亡，絕大多數在中低收入國家。"
+treatments:
+  - kind: drug
+    title: 長期預防用抗生素
+    text: "得過風濕熱的人要長期預防再次感染，避免瓣膜繼續受損。烏干達的 GOAL 試驗分析 818 位病變還在潛伏期的兒童和青少年，打盤尼西林針劑的人兩年內惡化的有 0.8%，沒有用藥的是 8.2%。用藥組有兩人發生和藥物有關的嚴重不良事件，其中一人是輕度過敏性休克。"
+    src: [who-rhd, goal]
+  - kind: drug
+    title: 抗凝血藥
+    text: "合併心房顫動時要預防中風。INVICTUS 試驗（4,531 人）發現，用傳統維生素 K 拮抗劑（warfarin 這一類）的人，中風、心肌梗塞和死亡等事件比用 rivaroxaban 的人少，嚴重出血則沒有明顯差別。"
+    src: [invictus]
+  - kind: surgery
+    title: 修補或更換瓣膜
+    text: "瓣膜的傷害無法用藥復原。嚴重時要開刀修補，或換成人工瓣膜。"
+    src: [who-rhd]
+taiwan:
+  - text: "長期預防常用的針劑 benzathine penicillin G，全球不時缺貨。台灣核准的單方針劑，許可證有效日期到 2026 年 11 月 3 日，在 2026 年 12 月查到的許可證檔裡還沒看到展延；另有一種含這個成分的複方針劑，許可證仍有效。"
+    src: [who-rhd, tfda]
+research:
+  - title: 預防用藥能不能改成口服或停下來
+    stage: phase3
+    text: "長期預防要每個月打針，研究者想知道能不能更簡單。二期的 GOALIE 試驗（1,004 位兒童和青少年）比較口服和針劑盤尼西林，2026 年 10 月完成，結果還沒公布。三期的 GOAL-Stop 從 2026 年 3 月開始，預計收 922 人，看病情輕而穩定的人不再用藥，兩年內會不會比繼續用藥的人更容易惡化。"
+    src: [nct-goalie, nct-goalstop]
+  - title: 鏈球菌疫苗
+    stage: phase1
+    text: "有疫苗擋住 A 群鏈球菌，就能從源頭預防。過去曾擔心疫苗本身會引起風濕熱，所以專家建議早期試驗要一併追蹤心臟。2026 年的回顧指出，已有幾個候選疫苗完成一期試驗，但還沒有任何一個核准上市。"
+    src: [gas-vax, gas-safety]
+trials: { cond: "Rheumatic Heart Disease" }
+related: [atrial-fibrillation, mitral-regurgitation, tonsillitis, infective-endocarditis, heart-failure]
+glossary: [vaccine, immune-system, control-group]
+sources:
+  - key: who-rhd
+    title: "Rheumatic heart disease (Fact sheet)"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease"
+    type: government
+    lang: en
+    published: "2025-01-24"
+    accessed: "2026-12-25"
+  - key: rhd-primer
+    title: "Acute rheumatic fever and rheumatic heart disease"
+    publisher: "Nature Reviews Disease Primers"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41748639/"
+    type: paper
+    lang: en
+    published: "2026-02-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: goal
+    title: "Secondary Antibiotic Prophylaxis for Latent Rheumatic Heart Disease"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34767321/"
+    type: paper
+    lang: en
+    published: "2021-11-13"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: invictus
+    title: "Rivaroxaban in Rheumatic Heart Disease-Associated Atrial Fibrillation"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36036525/"
+    type: paper
+    lang: en
+    published: "2022-08-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症。"
+  - key: nct-goalie
+    title: "GOALIE: Intramuscular vs. Enteral Penicillin Prophylaxis to Prevent Progression of Latent RHD Trial（NCT05693545）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05693545"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: nct-goalstop
+    title: "A Non-Inferiority Trial of Stopping Penicillin in Early Rheumatic Heart Disease: GOAL-Stop（NCT07146048）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07146048"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: gas-vax
+    title: "Group A streptococcus vaccine strategies: virulence targets, resistance constraints and complementary control measures"
+    publisher: "Immunologic Research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42955549/"
+    type: paper
+    lang: en
+    published: "2026-10-29"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: gas-safety
+    title: "Cardiac monitoring safety assessment framework for early phase group a streptococcal vaccine trials"
+    publisher: "Vaccine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40450801/"
+    type: paper
+    lang: en
+    published: "2025-05-31"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-2
+  checkedBy: disease-checker-b
+  checkedOn: '2026-12-25'
+  notes: 逐句核對來源與許可證；更正 benzathine penicillin G 許可證已過有效日期、GOALIE 為二期，補上 GOAL 與 INVICTUS 的條件與安全性

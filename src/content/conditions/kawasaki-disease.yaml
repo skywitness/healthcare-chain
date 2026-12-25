@@ -1,0 +1,150 @@
+kind: disease
+nameZh: 川崎病
+nameEn: Kawasaki disease
+aliases: ["川崎氏症", "黏膜皮膚淋巴結症候群", "KD"]
+group: heart-vessel
+depth: short
+codes: { icd10: ["M30.3"] }
+spot: m-torso-heart
+picture: heart
+oneLiner: "幼兒高燒多日不退，血管發炎，可能傷到冠狀動脈"
+summary: "川崎病是全身血管的急性發炎，主要發生在 5 歲以下的孩子。發炎會自己消退，但沒有治療的孩子，最多約四分之一會出現心臟冠狀動脈擴張或動脈瘤。台灣、日本和韓國等東亞地區特別常見。及早注射免疫球蛋白，能明顯降低動脈瘤的風險。"
+mechanism:
+  text: "免疫系統過度活躍，讓全身的血管發炎，皮膚和黏膜也會紅腫。冠狀動脈的管壁受損後會變薄、鼓起，之後可能變窄，少數人因此心肌梗塞。"
+  src: [mlg-kd, mlp-kd, aha-kd]
+causes:
+  - text: "原因還不清楚。它會在特定地區和季節集中出現，所以研究者懷疑和感染有關。台灣在 2020 年防疫最嚴格的三個月，發生率比預期少了約一半，顯示人與人接觸可能是誘因之一，但應該還有其他因素。"
+    src: [mlg-kd, kd-covid]
+signs:
+  - text: "發燒至少五天，吃退燒藥也不太退。常見的還有眼睛紅但沒有分泌物、嘴唇紅裂、舌頭像草莓、起疹子、手腳紅腫或之後脫皮，以及頸部淋巴結腫大。"
+    src: [mlp-kd, nhi-ivig]
+detection:
+  - text: "沒有單一檢查可以確診。醫師看發燒天數和五項典型表現，並排除其他疾病，也會抽血、驗尿，用心臟超音波看冠狀動脈。有些孩子發燒超過五天，卻沒有出現全部典型表現，也要考慮這個病。"
+    src: [mlp-kd, nhi-ivig]
+numbers:
+  - label: 台灣 5 歲以下兒童一年的發生率
+    value: "每 10 萬人 88.76 人"
+    asOf: "2020"
+    src: kd-tw
+    basis: study
+    note: "2009～2020 年健保資料，期間由 56.13 人上升。男孩和 2 歲以下的孩子較多。"
+  - label: 第一次免疫球蛋白治療無效的比例
+    value: "14.2%"
+    asOf: "2020"
+    src: kd-tw
+    basis: study
+    note: "同一份研究所稱的難治型。"
+treatments:
+  - kind: drug
+    title: 靜脈注射免疫球蛋白
+    text: "濃縮的抗體製劑，需要住院注射，許多孩子一天內就明顯好轉。這是標準治療，及早開始才能減少冠狀動脈受損。"
+    src: [mlp-kd, aha-kd]
+  - kind: drug
+    title: 阿斯匹靈
+    text: "傳統上會一起用高劑量阿斯匹靈消炎。台灣五家醫學中心的試驗（134 人）發現，急性期只用免疫球蛋白、不加高劑量阿斯匹靈，六週後冠狀動脈病變的比例差不多（1.5% 對 2.9%）。研究者認為還需要在其他族群確認。"
+    src: [kd-asa]
+  - kind: drug
+    title: 類固醇與其他抗發炎藥
+    text: "病情較重或已有心臟變化的孩子，會加上類固醇。免疫球蛋白無效時，可能再打一次，或改用其他抗發炎藥。"
+    src: [mlp-kd, kd-tw, aha-kd]
+taiwan:
+  - text: "健保給付免疫球蛋白治療川崎病，條件是符合診斷標準：發燒五天以上，加上五項表現中至少四項；或只有三項，但超音波已看到冠狀動脈病變。施打的醫院限區域醫院以上的教學醫院，或有小兒心臟醫師和小兒心臟超音波的醫院。"
+    src: [nhi-ivig]
+research:
+  - title: 擋住 IL-1 的抗體
+    stage: phase3
+    text: "最多約兩成的孩子對免疫球蛋白反應不好，冠狀動脈受傷的風險也較高。中國的復旦大學附屬兒科醫院在 2026 年 11 月開始二／三期隨機試驗，把抗 IL-1β 抗體 firsekibart 加進第一線治療，預計收 90 人，和標準治療比較一個月時的冠狀動脈病變。還沒有結果。"
+    src: [kd-review, nct-firse]
+genes:
+  - symbol: ITPKC
+    text: "幫 T 細胞的活動踩煞車。有一種變異和川崎病風險較高有關，但應該還有其他基因和因素參與。"
+    src: [mlg-kd]
+trials: { cond: "Kawasaki Disease" }
+related: [coronary-artery-disease, vasculitis, myocarditis-pericarditis]
+glossary: [antibody, inflammation, non-inferiority, nhi-taiwan]
+sources:
+  - key: mlg-kd
+    title: "Kawasaki disease: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/kawasaki-disease/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlp-kd
+    title: "Kawasaki disease: MedlinePlus Medical Encyclopedia"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/ency/article/000989.htm"
+    type: government
+    lang: en
+    published: "2025-04-01"
+    accessed: "2026-12-25"
+  - key: aha-kd
+    title: "Update on Diagnosis and Management of Kawasaki Disease: A Scientific Statement From the American Heart Association"
+    publisher: "Circulation"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39534969/"
+    type: paper
+    lang: en
+    published: "2024-11-13"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: kd-covid
+    title: "Declining Incidence of Kawasaki Disease During the COVID-19 Pandemic: A Time Series Analysis"
+    publisher: "The Pediatric Infectious Disease Journal"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38916916/"
+    type: paper
+    lang: en
+    published: "2024-06-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhi-ivig
+    title: "藥品給付規定 8.1.3 高單位免疫球蛋白（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/8.1.3"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: kd-tw
+    title: "Epidemiological trends and healthcare burden of Kawasaki disease in children under 5 years in Taiwan"
+    publisher: "Scientific Reports"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41254069/"
+    type: paper
+    lang: en
+    published: "2025-11-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: kd-asa
+    title: "Intravenous Immunoglobulin Alone for Coronary Artery Lesion Treatment of Kawasaki Disease: A Randomized Clinical Trial"
+    publisher: "JAMA Network Open"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40178858/"
+    type: paper
+    lang: en
+    published: "2025-04-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: kd-review
+    title: "Kawasaki Disease Vasculitis: From Diagnosis to New Concepts in Pathophysiology and Therapeutic Approaches"
+    publisher: "Annual Review of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41160750/"
+    type: paper
+    lang: en
+    published: "2025-10-29"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-firse
+    title: "Efficacy and Safety of Immunoglobulin Plus Firsekibart in Patients With Kawasaki Disease（NCT07686770）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07686770"
+    type: registry
+    lang: en
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-2
+  checkedBy: disease-checker-b
+  checkedOn: '2026-12-25'
+  notes: 逐句核對來源與健保條文；冠狀動脈風險改為「最多約四分之一」，診斷與試驗設計改成原文說法，補上給付醫院條件

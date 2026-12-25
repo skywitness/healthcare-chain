@@ -1,0 +1,158 @@
+kind: disease
+nameZh: 單純疱疹
+nameEn: Herpes simplex
+aliases: [唇疱疹, 生殖器疱疹, HSV]
+group: infection
+depth: short
+codes:
+  icd10: [B00, A60]
+spot: m-head-mouth
+picture: mouth-throat
+oneLiner: 很普遍的病毒，躲在神經裡，偶爾在嘴唇或生殖器冒出水疱
+summary: 單純疱疹病毒感染後會終身留在神經細胞裡，平常沒事，生病、壓力大或曬太陽時可能再發作。第一型多半在嘴巴周圍，第二型多半在生殖器。多數人沒有症狀，甚至不知道自己帶有病毒。抗病毒藥能讓發作變短、變少，但不能清除病毒。
+mechanism:
+  text: 病毒從皮膚或黏膜進入，沿著神經躲進神經細胞，進入休眠。受到刺激時又回到皮膚表面，形成水疱。皮膚看起來正常時，也可能傳染給別人。
+  src: [who-hsv, ml-hsv]
+types:
+  - name: 第一型（HSV-1）
+    text: 多在兒童時期經由口腔接觸感染，引起唇疱疹，也可能經口交造成生殖器疱疹。
+    src: [who-hsv]
+  - name: 第二型（HSV-2）
+    text: 經由性接觸傳染，是生殖器疱疹反覆發作的主要原因，也會讓感染愛滋病毒的風險增加約三倍。
+    src: [who-hsv]
+causes:
+  - text: 靠皮膚或黏膜直接接觸傳染，有水疱或潰瘍時傳染力最強。保險套能降低風險，但蓋不到的地方仍可能傳染。
+    src: [who-hsv]
+signs:
+  - text: 發作前常先刺痛、發癢或灼熱，接著出現疼痛的水疱，破掉後結痂，多半一到兩週會好。第一次發作通常最嚴重，可能發燒和淋巴結腫大。
+    src: [who-hsv, ml-hsv]
+  - text: 少數情況很嚴重，包括腦炎、角膜炎，以及新生兒在生產時感染。孕婦在懷孕後期第一次感染，傳給寶寶的風險最高。
+    src: [who-hsv]
+detection:
+  - text: 醫師多半看外觀就能判斷，不確定時採集水疱檢體，檢驗病毒的基因。
+    src: [ml-hsv, hsv-rev]
+numbers:
+  - label: 台灣人帶有第一型抗體的比例
+    value: 63.2%
+    asOf: "2007"
+    src: hsv-tw
+    basis: study
+    note: 全國血清調查。30 歲以上高達 95.0%；第二型全年齡是 7.7%。
+  - label: 全球未滿 50 歲感染第一型的人
+    value: 約 38 億人
+    asOf: "2020"
+    src: who-hsv
+    basis: official
+    note: 約占這個年齡層的 64%。
+treatments:
+  - kind: drug
+    title: 抗病毒藥
+    text: acyclovir、valacyclovir 和 famciclovir 阻止病毒複製，愈早用效果愈好，可以縮短發作。發作頻繁或很痛的人，醫師可能開長期的抑制治療，減少復發和傳染。
+    src: [who-hsv, ml-hsv]
+  - kind: drug
+    title: 嚴重感染用針劑
+    text: 台灣的 acyclovir 針劑許可證，用途包括新生兒單純疱疹感染，以及預防骨髓移植和白血病病人的感染。
+    src: [tfda]
+  - kind: lifestyle
+    title: 減少發作和傳染
+    text: 曬太陽會引發唇疱疹的人，可以防曬。有症狀時避免親吻、口交和性行為，也不要共用沾到口水的物品。
+    src: [who-hsv]
+taiwan:
+  - text: 單純疱疹不在法定傳染病清單裡，所以沒有全國通報的病例數。
+    src: [nd-list]
+research:
+  - title: 抗藥病毒的新藥 pritelivir
+    stage: new
+    text: 它擋住病毒複製時解開 DNA 的酵素，和舊藥的作用點不同。美國 2026 年 10 月 9 日核准，給免疫力低下、舊藥無效的成人。沒有遮盲的三期試驗收了 101 人，28 天內傷口完全癒合的占 63%，用其他治療的占 34%，常見副作用是頭痛。台灣未核准。
+    src: [hovilpri, hovilpri-ap, tfda]
+  - title: 作用更久的藥，以及疫苗
+    stage: phase2
+    text: 藥廠想做出不必天天吃的藥。GS-1179 在 2026 年 11 月開始二期試驗，和 valacyclovir 比較，預計收 300 位生殖器疱疹反覆發作的人。疫苗則屢次失敗，新的研究認為，只引起中和抗體還不夠，也需要細胞免疫。
+    src: [gs1179, hsv-rev]
+trials:
+  cond: AREA[Condition]("herpes simplex" OR "genital herpes" OR "herpes labialis") AND NOT AREA[Condition](zoster)
+companies: [gsk, gilead]
+related: [shingles, chickenpox, hiv, keratitis, meningitis-encephalitis, oral-ulcer, syphilis]
+glossary: [enzyme, antibody, vaccine]
+sources:
+  - key: who-hsv
+    title: "Herpes simplex virus"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/herpes-simplex-virus"
+    type: government
+    lang: en
+    published: "2025-05-30"
+    accessed: "2026-12-25"
+  - key: ml-hsv
+    title: "Herpes - oral"
+    publisher: "美國國家醫學圖書館（MedlinePlus）"
+    url: "https://medlineplus.gov/ency/article/000606.htm"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: hsv-rev
+    title: "Developments in genital herpes: progress in prevention and treatment"
+    publisher: "Current Opinion in Infectious Diseases（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41344864/"
+    type: paper
+    lang: en
+    published: "2025-12-03"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: hsv-tw
+    title: "Seroprevalence of Herpes Simplex Virus Type 1 and 2 in Taiwan and Risk Factor Analysis, 2007"
+    publisher: "PLoS One（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26252011/"
+    type: paper
+    lang: en
+    published: "2015-08-07"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查未註銷、未過期的許可證與適應症"
+  - key: nd-list
+    title: "傳染病統計資料查詢系統：法定傳染病分類清單"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://nidss.cdc.gov.tw/nndss/disease?id=055"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-25"
+    accessed: "2026-12-25"
+    note: "查詢選單列出第一類到第五類法定傳染病"
+  - key: hovilpri
+    title: "openFDA：Hovilpri（pritelivir）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22HOVILPRI%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-10-09"
+    accessed: "2026-12-25"
+  - key: hovilpri-ap
+    title: "openFDA：Hovilpri（pritelivir）核准紀錄"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA221154%22"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: gs1179
+    title: "GS-1179 與 valacyclovir 的比較試驗（NCT07912996）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07912996"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-11
+  checkedBy: disease-checker-d
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源，並以美國仿單、試驗登錄與食藥署許可證核對新藥資料；內容相符，只小幅改順文字"

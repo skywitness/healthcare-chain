@@ -1,0 +1,171 @@
+kind: disease
+nameZh: 水痘
+nameEn: Chickenpox (varicella)
+aliases: [Varicella]
+group: infection
+depth: short
+codes:
+  icd10: [B01]
+spot: m-head-skin
+oneLiner: 很容易傳染的病毒感染，全身冒出會癢的水疱，兒童多半自己會好
+summary: 水痘由水痘帶狀疱疹病毒引起，經空氣、飛沫或接觸水疱傳染，傳染力很強。多數人會自己痊癒，皮疹結痂到好通常要兩到四週；但嬰兒、孕婦、成人和免疫力低的人可能併發肺炎或腦炎。病好了以後，病毒會留在體內休眠，多年後可能變成帶狀疱疹。疫苗已讓台灣的水痘大幅減少。
+mechanism:
+  text: 病毒進入身體後，大約過兩週才出疹。紅疹很快變成水疱，再結成痂皮。從出疹前一到兩天，到所有水疱結痂為止，都會傳染給別人。
+  src: [cdc-vzv, ml-cp]
+causes:
+  - text: 病原是水痘帶狀疱疹病毒。同住的家人如果沒有免疫力，85%～90% 會被傳染。接觸帶狀疱疹病人的水疱，也可能得水痘。
+    src: [cdc-vzv]
+signs:
+  - text: 出疹前可能先發燒、疲倦、沒胃口。疹子從臉、頭皮和軀幹開始，又癢又一批一批冒出來。打過疫苗的人仍可能得到，但水疱通常較少，也好得較快。
+    src: [cdc-vzv, ml-cp]
+  - text: 併發症包括細菌感染的蜂窩性組織炎、肺炎、腦炎和敗血症。未滿一歲的嬰兒、孕婦、成人和免疫力低的人風險較高。
+    src: [cdc-vzv]
+detection:
+  - text: 醫師多半看疹子的樣子和接觸史就能判斷，需要時再採檢確認。
+    src: [ml-cp]
+numbers:
+  - label: 台灣水痘併發症確定病例
+    value: 66 例
+    asOf: "2025"
+    src: nd-vzv
+    basis: official
+    note: 2024 年 37 例；2026 年到 12 月 25 日累計 59 例，其中 2 人死亡。只計併發重症，不含一般水痘。
+  - label: 台灣水痘發生率的變化
+    value: 每千人年 4.71 例降到 0.81 例
+    asOf: "2014"
+    src: vzv-tw
+    basis: study
+    note: 「每千人年」指追蹤 1,000 人一年會有幾人得病。2004 年開始公費接種，數字比較 2004 和 2014 年。
+treatments:
+  - kind: supportive
+    title: 減輕不舒服
+    text: 健康的兒童以止癢、剪短指甲避免抓破為主。美國衛教提醒，水痘病人不要用阿斯匹靈，因為和嚴重的雷氏症候群有關；也不要用 ibuprofen，因為可能讓後續的細菌感染變嚴重。發燒要用什麼藥，先問醫師或藥師。
+    src: [ml-cp]
+  - kind: drug
+    title: 抗病毒藥
+    text: acyclovir 在出疹後很早使用，可以縮短病程、減輕症狀，但能不能減少少見的嚴重併發症還不確定。健康的兒童不一定需要，青少年、成人和有皮膚或肺部疾病的人比較可能用到。
+    src: [acv91, ml-cp]
+  - kind: vaccine
+    title: 水痘疫苗
+    text: 是減毒的活疫苗。2025 年整合 66 份研究的分析估計，打一劑的保護力約 79%，兩劑約 94%。孕婦和嚴重免疫不全的人不能接種。
+    src: [vzv-ve, cdc-vacc]
+taiwan:
+  - text: 政府從 2004 年起，提供滿 12 個月的幼兒公費接種一劑，2027 年 1 月版的時程表仍是一劑；滿 4 到 6 歲可以自費打第二劑。水痘併發症屬於第四類法定傳染病，一般水痘從 2014 年起不必逐例通報。
+    src: [cdc-vacc, cdc-sched, cdc-vzvqa, cdc-vzv, nd-vzv]
+research:
+  - title: 英國改變做法，加入常規接種
+    stage: new
+    text: 英國過去沒有全面接種，其中一個考量，是水痘病毒持續流行會不會減少年長者得帶狀疱疹。新的證據改變了建議，2026 年 1 月起，英格蘭、威爾斯和北愛爾蘭的幼兒接種兩劑四合一疫苗，同時預防麻疹、腮腺炎、德國麻疹和水痘。
+    src: [uk-cp]
+  - title: 新的四合一疫苗
+    stage: phase2
+    text: 美國等國家只有一種四合一疫苗，多一種可以讓供應更穩定。2026 年發表的二期試驗，在四個國家讓 4 到 6 歲的兒童接種新疫苗或現有疫苗，兩組的免疫反應和副作用相近，下一步要在更多兒童身上確認。
+    src: [mmrv]
+trials:
+  cond: AREA[Condition](chickenpox OR varicella) AND NOT AREA[Condition](zoster OR shingles)
+companies: [gsk, merck-msd, tty-biopharm]
+related: [shingles, measles, rubella-mumps, herpes-simplex, pneumonia, meningitis-encephalitis]
+glossary: [vaccine, immune-system]
+sources:
+  - key: cdc-vzv
+    title: "水痘併發症：疾病介紹"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/m2anWUpEIF-iJ4gcRqDwqg"
+    type: government
+    lang: zh-TW
+    published: "2018-12-12"
+    accessed: "2026-12-25"
+  - key: ml-cp
+    title: "Chickenpox"
+    publisher: "美國國家醫學圖書館（MedlinePlus）"
+    url: "https://medlineplus.gov/ency/article/001592.htm"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nd-vzv
+    title: "傳染病統計資料查詢系統：水痘併發症"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://nidss.cdc.gov.tw/nndss/disease?id=052VC"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-25"
+    accessed: "2026-12-25"
+    note: "資料每天更新，數字是 2026-12-25 查到的；各年累計見「同期比較」頁"
+  - key: vzv-tw
+    title: "Epidemiology of Breakthrough Varicella after the Implementation of a Universal Varicella Vaccination Program in Taiwan, 2004-2014"
+    publisher: "Scientific Reports（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30464186/"
+    type: paper
+    lang: en
+    published: "2018-11-21"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: acv91
+    title: "A controlled trial of acyclovir for chickenpox in normal children"
+    publisher: "New England Journal of Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/1944438/"
+    type: paper
+    lang: en
+    published: "1991-11-28"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: vzv-ve
+    title: "Varicella Vaccine Effectiveness and Duration of Protection: A Systematic Review and Meta-Analysis"
+    publisher: "Journal of Korean Medical Science（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41250651/"
+    type: paper
+    lang: en
+    published: "2025-11-17"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: cdc-vacc
+    title: "水痘疫苗簡介"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/3un9_HOLlYs3sIjoM6s3iA"
+    type: government
+    lang: zh-TW
+    published: "2018-12-15"
+    accessed: "2026-12-25"
+  - key: cdc-sched
+    title: "現行兒童預防接種時程表（116.01 版）"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/TxRW-x3WzvPhvEtxM628GA"
+    type: government
+    lang: zh-TW
+    published: "2026-12-23"
+    accessed: "2026-12-25"
+    note: "PDF 附在頁面上"
+  - key: cdc-vzvqa
+    title: "水痘併發症 Q&A"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/QAPage/VBmoYSGEF6C0KRK2SCt9Bw"
+    type: government
+    lang: zh-TW
+    published: "2019-07-23"
+    accessed: "2026-12-25"
+  - key: uk-cp
+    title: "UK has implemented routine vaccination for children against chickenpox"
+    publisher: "Drug and Therapeutics Bulletin（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42009519/"
+    type: paper
+    lang: en
+    published: "2026-05-28"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: mmrv
+    title: "Immunogenicity and safety of an investigational quadrivalent measles, mumps, rubella, and varicella vaccine in children aged 4-6 years: A phase II, randomized, multi-country trial"
+    publisher: "Human Vaccines & Immunotherapeutics（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42189573/"
+    type: paper
+    lang: en
+    published: "2026-05-26"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-11
+  checkedBy: disease-checker-d
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源，並以疾管署統計系統與 2027 年 1 月版接種時程表核對台灣數字；改正痊癒時間，補上避免使用的止痛藥"

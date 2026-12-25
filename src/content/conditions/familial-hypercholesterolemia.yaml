@@ -1,0 +1,243 @@
+kind: disease
+nameZh: 家族性高膽固醇血症
+nameEn: Familial hypercholesterolemia
+aliases: ["FH", "異合子家族性高膽固醇血症（HeFH）", "同合子家族性高膽固醇血症（HoFH）"]
+group: heart-vessel
+depth: short
+codes: { icd10: ["E78.0"] }
+spot: m-full-vessels
+picture: vessels
+oneLiner: "天生難以清除壞膽固醇，年輕時就可能心肌梗塞"
+summary: "這是遺傳病，不只是飲食造成的。肝臟回收壞膽固醇（LDL）的能力從出生就不足，所以血管受損得早。多數國家約每 200 到 250 人有 1 人。抽血就能發現，一人確診後，家人也值得檢查。"
+mechanism:
+  text: "肝細胞表面有 LDL 受體，把血液裡的 LDL 接走。這個病多半是受體的基因有變化，受體變少或抓不牢，膽固醇就留在血液裡，堆進動脈、肌腱和皮膚。"
+  src: [mlg-fh]
+types:
+  - name: 異合子型
+    nameEn: Heterozygous (HeFH)
+    text: "從父母其中一方得到有變化的基因，另一份正常。大多數病人屬於這一型。"
+    src: [mlg-fh]
+  - name: 同合子型
+    nameEn: Homozygous (HoFH)
+    text: "兩份基因都有變化，膽固醇更高，通常在兒童時期就出現。台灣列為罕見疾病。"
+    src: [mlg-fh, rare-2026]
+causes:
+  - text: "顯性遺傳：父母一方有這個病，每個孩子有一半的機會得到。最常見的是 LDLR 基因的變化，APOB 和 PCSK9 較少見。少數人屬於隱性遺傳，父母膽固醇通常正常。"
+    src: [mlg-fh]
+signs:
+  - text: "腳跟和手部的肌腱可能長出黃色瘤，皮膚可能出現黃色的脂肪沉積，角膜外圍可能有灰白色的環。多數膽固醇過高的人沒有感覺，抽血才會發現。"
+    src: [mlg-fh, nhlbi-chol-s]
+detection:
+  - text: "看膽固醇數值、肌腱黃色瘤、早發心血管疾病和家族史，依台灣的診斷標準評分，也可以驗基因。健保的血脂規定寫明，高風險的人若有這些狀況，應該篩檢這個病。"
+    src: [nhi-lipid, nhi-pcsk9]
+numbers:
+  - label: 台灣一家醫學中心驗出帶有致病變異的比例
+    value: "1.13%"
+    asOf: "2021"
+    src: fh-tw
+    basis: study
+    note: "對象是 2019～2021 年到院的人，不是一般民眾，不能直接當成全台灣的比例。"
+  - label: 台灣累計通報的同合子型病人
+    value: "67 人"
+    asOf: "2026-10-31"
+    src: rare-2026
+    basis: official
+    note: "2000 年起的累計數，未扣除已過世的 6 人。"
+treatments:
+  - kind: drug
+    title: statin 加 ezetimibe
+    text: "statin 是降膽固醇最常用的藥，能減少肝臟製造膽固醇；ezetimibe 減少腸道吸收，常在 statin 不夠時加上。LDL 達 190 mg/dL 的人，健保列為高風險，生活調整和用藥同時開始。"
+    drugs: [atorvastatin]
+    src: [nhlbi-chol-t, nhi-lipid]
+  - kind: drug
+    title: 擋住 PCSK9 的針劑
+    text: "PCSK9 會讓 LDL 受體變少，擋住它就能多回收 LDL。evolocumab 在台灣核准用於 10 歲以上異合子型，也核准用於同合子型，但受體完全沒有功能的人除外。inclisiran 核准用於 12 歲以上的異合子型。"
+    drugs: [evolocumab, inclisiran]
+    src: [tfda, mlg-pcsk9]
+  - kind: drug
+    title: 不靠 LDL 受體的藥
+    text: "受體完全失效的人要走別條路，有些人用機器把血液裡的 LDL 濾掉。美國核准 evinacumab（擋住 ANGPTL3，用於 1 歲以上）和 lomitapide（用於 2 歲以上，有肝毒性的加框警語）治療同合子型。兩者目前在台灣都沒有有效許可證。"
+    src: [nhlbi-chol-t, evinacumab, fda-evkeeza, evkeeza-label, juxtapid, tfda]
+taiwan:
+  - text: "健保給付 evolocumab 治療同合子型：statin 加 ezetimibe 合併治療半年後，LDL 仍高於 130 mg/dL，並符合基因或臨床條件，用藥前要審查。inclisiran 從 2026 年 12 月起也有健保給付，但只限重大心血管事件（例如心肌梗塞）發生後一年內、用藥後仍未達標的人。"
+    src: [nhi-pcsk9]
+research:
+  - title: 青少年使用 inclisiran
+    stage: phase3
+    text: "ORION-16 收 141 位 12 到 17 歲的異合子型病人，約一年後 LDL 比安慰劑多降 28.5 個百分點；注射部位反應較多（16% 對 6%），都屬輕微。同合子型的 ORION-13 只有 13 人，多降 33.3 個百分點，而且沒有收受體完全失效的人。"
+    src: [orion16, orion13]
+  - title: 體內基因編輯
+    stage: phase1
+    text: "VERVE-102 只打一次，目標是把肝臟的 PCSK9 基因長久關掉。2026 年發表的一期試驗有 35 人，沒有對照組，收異合子型病人和很早就有冠心病的人。最高劑量組 LDL 平均降 62%，副作用有輸注反應和短暫的肝指數上升。能不能減少心肌梗塞還不知道。"
+    src: [verve]
+genes:
+  - symbol: LDLR
+    text: "做出 LDL 受體，是最常見的病因。台灣同合子型病人裡，IVS2+4A>T 是常見的變異之一。"
+    src: [mlg-fh, hofh-tw]
+  - symbol: APOB
+    text: "LDL 上讓受體辨認的蛋白質。台灣的登錄裡，p.R3527W 是常見的變異之一。"
+    src: [mlg-apob, hofh-tw]
+  - symbol: PCSK9
+    text: "會讓 LDL 受體被分解。作用過強的變異使受體減少，也會造成這個病，但較少見。"
+    src: [mlg-fh, mlg-pcsk9]
+trials: { cond: "Familial Hypercholesterolemia" }
+companies: [amgen, novartis, regeneron, eli-lilly]
+related: [hyperlipidemia, coronary-artery-disease, stroke]
+glossary: [mutation, sirna, gene-editing, control-group]
+sources:
+  - key: mlg-fh
+    title: "Familial hypercholesterolemia: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/familial-hypercholesterolemia/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: rare-2026
+    title: "115 年 10 月罕見疾病通報個案統計表"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531"
+    type: government
+    lang: zh-TW
+    published: "2026-11-26"
+    accessed: "2026-12-25"
+    note: "2000 年以來的累計通報數，沒有扣除死亡者；死亡數統計到 2026-06-30。"
+  - key: nhlbi-chol-s
+    title: "Blood Cholesterol: Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/blood-cholesterol/symptoms"
+    type: government
+    lang: en
+    published: "2024-04-18"
+    accessed: "2026-12-25"
+  - key: nhi-lipid
+    title: "藥品給付規定 2.6.1 降血脂藥物給付規定表（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/2.6.1"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: nhi-pcsk9
+    title: "藥品給付規定 2.6.4 PCSK9 血脂調節劑（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/2.6.4"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: fh-tw
+    title: "Prevalence of genetically defined familial hypercholesterolemia and the impact on acute myocardial infarction in Taiwanese population: A hospital-based study"
+    publisher: "Frontiers in Cardiovascular Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36172582/"
+    type: paper
+    lang: en
+    published: "2022-09-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhlbi-chol-t
+    title: "Blood Cholesterol: Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/blood-cholesterol/treatment"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症。"
+  - key: evinacumab
+    title: "Evinacumab for Pediatric Patients With Homozygous Familial Hypercholesterolemia"
+    publisher: "Circulation"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37860863/"
+    type: paper
+    lang: en
+    published: "2023-10-20"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: fda-evkeeza
+    title: "openFDA：Evkeeza（evinacumab）核准紀錄（BLA761181）"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:BLA761181"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: evkeeza-label
+    title: "EVKEEZA (evinacumab-dgnb) prescribing information"
+    publisher: "美國食品藥物管理局（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?limit=1&search=%22evinacumab%22"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: juxtapid
+    title: "openFDA：Juxtapid（lomitapide）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?limit=1&search=openfda.brand_name:JUXTAPID"
+    type: regulator
+    lang: en
+    published: "2026-03-30"
+    accessed: "2026-12-25"
+  - key: orion16
+    title: "Efficacy and safety of inclisiran in adolescents with heterozygous familial hypercholesterolaemia (ORION-16)"
+    publisher: "The Lancet Diabetes & Endocrinology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41616799/"
+    type: paper
+    lang: en
+    published: "2026-01-27"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: orion13
+    title: "Efficacy and Safety of Inclisiran in Adolescents With Genetically Confirmed Homozygous Familial Hypercholesterolemia: ORION-13"
+    publisher: "Circulation"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40391436/"
+    type: paper
+    lang: en
+    published: "2025-05-20"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: verve
+    title: "In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42187087/"
+    type: paper
+    lang: en
+    published: "2026-05-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: hofh-tw
+    title: "A nationwide genetic and phenotypic spectrum of 63 probands of homozygous familial hypercholesterolemia in Taiwan"
+    publisher: "Journal of Clinical Lipidology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41688326/"
+    type: paper
+    lang: en
+    published: "2026-01-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: mlg-apob
+    title: "APOB gene: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/gene/apob/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlg-pcsk9
+    title: "PCSK9 gene: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/gene/pcsk9/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-2
+  checkedBy: disease-checker-b
+  checkedOn: '2026-12-25'
+  notes: 逐句核對來源、健保條文與許可證；補上 evinacumab 年齡與機轉來源、inclisiran 健保新規定，治療順序與徵象改成原文說法

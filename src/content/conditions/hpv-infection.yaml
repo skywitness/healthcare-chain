@@ -1,0 +1,359 @@
+kind: disease
+nameZh: 人類乳突病毒感染
+nameEn: Human papillomavirus (HPV) infection
+aliases: [HPV 感染, 菜花, 生殖器疣, 尖形濕疣]
+group: infection
+depth: full
+codes:
+  icd10: [B97.7, A63.0]
+spot: f-torso-uterus
+picture: female-pelvis
+oneLiner: 非常普遍的病毒，多半自己消失，少數長年留著會變成癌症
+summary: 人類乳突病毒（HPV）有兩百多型，大多數有性經驗的人一生中都會感染。九成左右會被免疫系統清掉，自己完全不知道。低危險型會長菜花；高危險型如果多年清不掉，可能讓子宮頸、口咽、肛門等處的細胞變成癌症。目前沒有藥能直接清除病毒，要靠疫苗預防，並用篩檢提早找出病變。台灣從 2025 年 9 月起，國中男女生都能公費接種疫苗。
+mechanism:
+  text: 病毒感染皮膚或黏膜表層的細胞。高危險型會做出兩種蛋白質 E6 和 E7，讓細胞裡負責踩煞車的 p53 和 Rb 失去作用，細胞就停不下來。免疫系統通常能發現並清除這些細胞。清不掉時，約 5 到 10 年可能變成癌前病變，約 20 年可能變成癌症。
+  src: [nci, e6e7]
+types:
+  - name: 低危險型
+    nameEn: Low-risk HPV
+    text: 常見的是第 6、11 型，會引起生殖器疣（菜花），偶爾在喉嚨或呼吸道長出乳突瘤，很少變成癌症。
+    src: [nci, hpa-qa]
+  - name: 高危險型
+    nameEn: High-risk HPV
+    text: 共 12 型，第 16 和 18 型造成最多癌症。台灣常見的還有第 52、58 型。感染本身沒有症狀。
+    src: [nci, hpa-2025]
+  - name: 持續性感染
+    nameEn: Persistent infection
+    text: 超過一年還沒清除，國健署稱為持續性感染。真正增加癌症風險的是這一種，不是感染過就會得癌症。
+    src: [hpa-qa]
+causes:
+  - text: 主要經由性行為和親密的皮膚接觸傳染，包括陰道性交、肛交和口交。保險套能降低機會，但蓋不住所有皮膚，擋不了全部。
+    src: [nci, who]
+  - text: 免疫力較差的人比較難清除病毒，例如愛滋病毒感染者、器官移植後或因自體免疫疾病使用免疫抑制劑的人。
+    src: [nci, who]
+  - text: 吸菸會讓感染更容易持續下去。台灣的研究也發現，男女吸菸都和口腔裡驗得到 HPV 有關。
+    src: [nci, pillot]
+  - text: 感染的型別很重要。第 16、18 型特別容易停留並造成病變。
+    src: [nci]
+signs:
+  - text: 多數人沒有任何感覺，也不知道自己什麼時候感染的。
+    src: [who, hpa-qa]
+  - text: 低危險型可能長出粗糙的小突起，位置在陰道、陰莖或肛門附近，偶爾在喉嚨，可能會癢、痛或流血。
+    src: [who]
+  - text: 高危險型要到癌前病變之後才可能有表現，而且早期病變大多也沒有症狀，所以才需要定期篩檢。
+    src: [nci, who]
+detection:
+  - text: 子宮頸癌是目前唯一有標準篩檢方法的 HPV 癌症。HPV 檢測找病毒，抹片找已經改變的細胞，兩種都是用小刷子在子宮頸取樣。
+    src: [nci, hpa-qa]
+  - text: 台灣 25 歲以上女性有公費抹片，2025 年起 35、45、65 歲女性多一次公費 HPV 檢測。
+    src: [hpa-wccd]
+  - text: 口咽、陰莖、陰道和外陰的癌症沒有標準篩檢。肛門抹片有時用在風險高的族群，例如愛滋病毒感染者。
+    src: [nci]
+  - text: 陽性不等於癌症。醫師會再看子宮頸細胞有沒有異常，需要時做進一步檢查，只處理真的有病變的地方。
+    src: [who, hpa-qa]
+numbers:
+  - label: 台灣抹片正常女性的高危險型 HPV 陽性率
+    value: 4.2%
+    asOf: "2023"
+    src: tjog
+    basis: study
+    note: 新北市 7,129 名 30 歲以上女性，2022 到 2023 年；30 到 44 歲最高，之後隨年齡下降
+  - label: 台灣成人口腔驗出 HPV 的比例
+    value: 男性 2.1%、女性 1.6%
+    asOf: 2022-10
+    src: pillot
+    basis: study
+    note: 6 家醫學中心耳鼻喉科的 2,545 人，20 到 60 歲，不含打過疫苗的人
+  - label: 全球男性生殖器 HPV 感染率
+    value: 任何型 31%、高危險型 21%
+    asOf: "2022"
+    src: men-global
+    basis: study
+    note: 35 國、44,769 名 15 歲以上男性的彙整
+  - label: 台灣國中男生疫苗第一劑接種率
+    value: 約 79%
+    asOf: 2026-03-23
+    src: udn-hpv
+    basis: media
+    note: 開放男生接種的第一年，報導引用國健署統計；女生維持在九成以上
+care:
+  - when: 只驗到病毒、沒有病變
+    text: 不需要治療，也沒有藥可以治。追蹤的目的是看病毒有沒有自己消失、細胞有沒有改變。
+    src: [who, hpa-qa]
+  - when: 長了生殖器疣
+    text: 可以用藥膏，或冷凍、燒灼、手術去除。治療除掉的是看得見的疣，不是病毒本身。
+    src: [who, tfda]
+  - when: 低度病變
+    text: 多半隨著病毒清除而消失，通常只追蹤。
+    src: [nci, hpa-qa]
+  - when: 高度癌前病變
+    text: 要處理，才能避免變成癌症。子宮頸最常用電圈切除，或用手術刀做錐狀切除；肛門、外陰等處用手術或外用藥。
+    src: [nci]
+  - when: 已經是癌症
+    text: 依癌症的位置和期別治療，方式和病毒感染本身不同。愈早發現，治療效果愈好。
+    src: [who]
+treatments:
+  - kind: vaccine
+    title: 九價 HPV 疫苗
+    text: 用病毒的空殼讓免疫系統先認識 9 種型別，裡面沒有病毒基因，不會造成感染。台灣核准 9 到 45 歲男女使用。它預防新的感染，不能治療已有的感染或病變。丹麥推動接種後，2020 到 2022 年 15 到 19 歲女性的生殖器疣，比 2005 到 2007 年開打前少 95%；男生還沒列入計畫時，年輕男性就已經跟著減少。常見反應是注射處疼痛、紅腫。
+    drugs: [hpv-vaccine]
+    src: [tfda, denmark, hpa-qa, japan-men]
+  - kind: drug
+    title: 生殖器疣的外用藥
+    text: imiquimod 讓局部的免疫細胞動起來，podophyllotoxin 讓看得見的疣組織壞死。台灣都有核准的乳膏，用在外生殖器和肛門周圍的疣。
+    src: [tfda, imiq, podo]
+  - kind: surgery
+    title: 冷凍、燒灼或切除
+    text: 把疣或癌前病變直接去掉，方法包括冷凍、加熱和手術。
+    src: [who]
+  - kind: surgery
+    title: 電圈切除與錐狀切除
+    text: 切下子宮頸表面帶有病變的一圈組織，送去化驗並同時治療。用在中度和高度的子宮頸癌前病變。
+    src: [nci]
+  - kind: gene
+    title: 呼吸道乳突瘤的免疫治療
+    text: 第 6、11 型偶爾讓呼吸道一再長出乳突瘤，過去只能反覆開刀。zopapogene imadenovec 用不會複製的腺病毒，教免疫細胞攻擊帶有這兩型病毒的細胞。美國 2025 年 8 月核准給成人；35 名病人中 18 人一年內不必再開刀，但試驗沒有對照組。常見副作用是注射處反應、疲倦、發冷和發燒。台灣沒有核准。
+    src: [fda-rrp, papz-label, tfda]
+taiwan:
+  - text: 公費九價疫苗從 2025 年 9 月起由國中女生擴大到男生，在學校集中接種。2026 年下半年輪到 114 學年度入學的國二學生打第一劑。
+    src: [hpa-2025, hpa-qa]
+  - text: 疾管署的法定傳染病名單裡沒有 HPV 感染，所以沒有每年通報的人數，感染率要靠研究估計。
+    src: [tcdc-list]
+  - text: 台灣感染症醫學會的成人接種建議認為，45 歲以前的男女都適合接種，用來預防生殖器疣和相關癌症。全國公費計畫只涵蓋國中生，其他人多半要自費。
+    src: [adult-tw, hpa-qa]
+research:
+  - title: 疫苗能不能擋住口腔感染
+    stage: phase3
+    text: 口咽癌沒有篩檢方法，更需要疫苗。但九價疫苗在美國的口咽癌用途是加速核准，依據是它能防止肛門與生殖器感染，還要用試驗補證明。這項試驗收了 6,033 名 20 到 45 歲男性，比較疫苗和安慰劑，看口腔的持續感染，台灣有 4 個試驗點。主要資料在 2026 年 11 月收完，截至 12 月 22 日的登記資料還沒有公布結果。
+    src: [v503-049, gard-label]
+  - title: 亞洲男性的直接證據
+    stage: phase3
+    text: 過去男性的保護力多半從女性資料推估。日本把 1,059 名 16 到 26 歲男性隨機分成疫苗組和安慰劑組，第 6、11、16、18 型造成的持續感染減少約 92%，另外五型減少約 73%。注射處反應較多（70% 對 31%），沒有疫苗引起的嚴重不良事件。
+    src: [japan-men]
+  - title: 不開刀的治療性疫苗
+    stage: phase2
+    text: 切除子宮頸病變可能影響日後懷孕，所以研究者想用疫苗讓病變自己退掉。PepCan 的二期試驗並不成功：81 位高度病變的女性中，病變完全消失的比例是 30.8%，只打佐劑的那組是 47.6%，兩組沒有顯著差別。另一種 DNA 疫苗 PVX4 正在做二期試驗，預計收 138 人和安慰劑比較，10 個試驗點中有 9 個在台灣。
+    src: [pepcan, pvx4]
+  - title: 切除病變後補打疫苗，能不能防復發
+    stage: phase3
+    text: 2025 年的 Cochrane 回顧整理 13 項研究、21,453 名女性，發現錐狀切除前後接種可能減少中度以上病變再出現。但只有兩項是隨機試驗，證據品質低，對更嚴重的病變和子宮頸癌有沒有幫助還不清楚，需要用九價疫苗做更大的試驗。
+    src: [cochrane]
+genes:
+  - symbol: TP53
+    text: 做出 p53，細胞受損時叫停。病毒的 E6 會把它拆掉。
+    src: [e6e7]
+  - symbol: RB1
+    text: 做出 Rb，管住細胞分裂的開關。病毒的 E7 讓它失效。
+    src: [e6e7]
+  - symbol: PIK3CA
+    text: HPV 引起的癌症裡常見這個基因突變，讓生長訊號一直開著。它是細胞癌變途中累積的，不是遺傳來的。
+    src: [somatic]
+trials:
+  cond: '"Papillomavirus Infections" OR "Human Papillomavirus Infection"'
+companies: [merck-msd]
+related: [cervical-cancer, oropharyngeal-cancer, anal-cancer, vulvar-vaginal-cancer, penile-cancer, warts, hiv]
+glossary: [vaccine, immune-system, placebo, control-group, accelerated-approval, mutation]
+sources:
+  - key: nci
+    title: "HPV and Cancer"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/about-cancer/causes-prevention/risk/infectious-agents/hpv-and-cancer"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: who
+    title: "Human papillomavirus and cancer"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/human-papilloma-virus-and-cancer"
+    type: government
+    lang: en
+    published: "2024-03-05"
+    accessed: "2026-12-25"
+  - key: hpa-qa
+    title: "HPV 專欄：QA"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=1799"
+    type: government
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: hpa-2025
+    title: "男孩女孩齊接種 HPV遠離我 公費人類乳突病毒（HPV）疫苗擴大施打"
+    publisher: "衛生福利部（國民健康署）"
+    url: "https://www.mohw.gov.tw/cp-16-83470-1.html"
+    type: government
+    lang: zh-TW
+    published: "2025-08-12"
+    accessed: "2026-12-25"
+  - key: hpa-wccd
+    title: "首次世界消除子宮頸癌日 台灣以行動實踐女性健康承諾"
+    publisher: "衛生福利部（國民健康署）"
+    url: "https://mohw.gov.tw/cp-16-84534-1.html"
+    type: government
+    lang: zh-TW
+    published: "2025-11-17"
+    accessed: "2026-12-25"
+  - key: e6e7
+    title: "Novel therapeutic strategies for targeting E6 and E7 oncoproteins in cervical cancer"
+    publisher: "Critical Reviews in Oncology/Hematology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40216282/"
+    type: paper
+    lang: en
+    published: "2025-04-09"
+    accessed: "2026-12-25"
+  - key: somatic
+    title: "Somatic Host Cell Alterations in HPV Carcinogenesis"
+    publisher: "Viruses（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/28771191/"
+    type: paper
+    lang: en
+    published: "2017-08-03"
+    accessed: "2026-12-25"
+  - key: pillot
+    title: "Prevalence of oral human papILLOmavirus infection among adult men and women in Taiwan (PILLOT)"
+    publisher: "Oral Oncology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40460605/"
+    type: paper
+    lang: en
+    published: "2025-06-02"
+    accessed: "2026-12-25"
+  - key: tjog
+    title: "Genotype-specific prevalence of high-risk human papillomavirus among cytologically normal women in Taiwan"
+    publisher: "Taiwanese Journal of Obstetrics and Gynecology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41813384/"
+    type: paper
+    lang: en
+    published: "2026-03"
+    accessed: "2026-12-25"
+  - key: men-global
+    title: "Global and regional estimates of genital human papillomavirus prevalence among men: a systematic review and meta-analysis"
+    publisher: "The Lancet Global Health（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37591583/"
+    type: paper
+    lang: en
+    published: "2023-09"
+    accessed: "2026-12-25"
+  - key: udn-hpv
+    title: "HPV疫苗 國中男生接種率追八趕九"
+    publisher: "聯合報"
+    url: "https://udn.com/news/story/7266/9396331"
+    type: news
+    lang: zh-TW
+    published: "2026-03-23"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: denmark
+    title: "A 20-year study of incidence trends of anogenital warts in Denmark: population impact of human papillomavirus vaccination"
+    publisher: "Preventive Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41707772/"
+    type: paper
+    lang: en
+    published: "2026-02-16"
+    accessed: "2026-12-25"
+  - key: imiq
+    title: "Imiquimod Topical"
+    publisher: "美國國家醫學圖書館 MedlinePlus"
+    url: "https://medlineplus.gov/druginfo/meds/a698010.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: podo
+    title: "openFDA：podofilox 外用藥美國仿單"
+    publisher: "美國食品藥物管理局（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22PODOFILOX%22&limit=1"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: fda-rrp
+    title: "FDA Approves First Immunotherapy for Recurrent Respiratory Papillomatosis"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://www.fda.gov/news-events/press-announcements/fda-approves-first-immunotherapy-recurrent-respiratory-papillomatosis"
+    type: regulator
+    lang: en
+    published: "2025-08-14"
+    accessed: "2026-12-25"
+  - key: papz-label
+    title: "openFDA：Papzimeos（zopapogene imadenovec）美國仿單"
+    publisher: "美國食品藥物管理局（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22PAPZIMEOS%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2025-08-12"
+    accessed: "2026-12-25"
+  - key: tcdc-list
+    title: "傳染病介紹：法定傳染病分類"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Disease/Index"
+    type: government
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: adult-tw
+    title: "Recommendations and guidance for human papillomavirus (HPV) vaccination for adults in Taiwan"
+    publisher: "Journal of Microbiology, Immunology and Infection（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40189439/"
+    type: paper
+    lang: en
+    published: "2025-03-28"
+    accessed: "2026-12-25"
+  - key: v503-049
+    title: "Efficacy Against Oral Persistent Infection, Immunogenicity and Safety of the 9-valent HPV Vaccine in Men Aged 20-45 Years（V503-049）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT04199689"
+    type: registry
+    lang: en
+    published: "2026-12-22"
+    accessed: "2026-12-25"
+  - key: gard-label
+    title: "GARDASIL 9 Package Insert"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://www.fda.gov/media/90064/download"
+    type: regulator
+    lang: en
+    published: "2025-03"
+    accessed: "2026-12-25"
+  - key: japan-men
+    title: "Efficacy, immunogenicity, and safety of the 9-valent human papillomavirus vaccine in males aged 16-26 years in Japan: a randomised, double-blind, placebo-controlled trial"
+    publisher: "The Lancet Infectious Diseases（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42546724/"
+    type: paper
+    lang: en
+    published: "2026-08-03"
+    accessed: "2026-12-25"
+  - key: pepcan
+    title: "A Randomized Double-Blind Phase 2 Trial of PepCan or Candida in Women with High-Grade Cervical Intraepithelial Neoplasia (CIN2/3)"
+    publisher: "ImmunoTargets and Therapy（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43208463/"
+    type: paper
+    lang: en
+    published: "2026-12-13"
+    accessed: "2026-12-25"
+  - key: pvx4
+    title: "PVX4 for the Treatment of Human Papilloma Virus (HPV)16+ Cervical Dysplasia"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07454915"
+    type: registry
+    lang: en
+    published: "2026-05-06"
+    accessed: "2026-12-25"
+  - key: cochrane
+    title: "Human papillomavirus (HPV) vaccination in women with conisation"
+    publisher: "Cochrane Database of Systematic Reviews（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40919695/"
+    type: paper
+    lang: en
+    published: "2025-09-08"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-15
+  checkedBy: disease-checker-c
+  checkedOn: '2026-12-25'
+  notes: 逐句核對並重查試驗登記、許可證與國健署資料；補上丹麥比較年份、PepCan 人數與口腔感染試驗的資料截止日，修正自費接種的說法。

@@ -1,0 +1,461 @@
+kind: disease
+nameZh: 腦中風
+nameEn: Stroke
+aliases: [中風, 腦血管意外, 腦梗塞, 腦溢血, 小中風]
+group: brain-nerve
+depth: full
+codes:
+  icd10: [I60-I63, G45]
+spot: m-head-brain
+picture: brain
+oneLiner: "腦血管堵住或破裂，腦細胞在幾分鐘內開始死亡"
+summary: "腦中風分兩大類：血管堵住，或血管破裂出血。兩種都會讓腦細胞很快死亡，留下手腳無力、說話困難等後遺症。2025 年台灣有 12,425 人死於腦血管疾病，是第四大死因。血管堵住時可以打溶栓藥，或用導管把血栓拿出來，兩種方法都有時間限制，所以症狀一出現就要撥打 119。好消息是，大部分中風和高血壓、少動、抽菸這類可以改變的因素有關。"
+mechanism:
+  text: "大腦靠血液不斷送來氧氣和養分。血管被血塊或硬化的斑塊堵住，那一區的腦細胞幾分鐘內就開始死亡。血管破裂時，流出的血會擠壓周圍的腦組織。受傷的位置不同，影響也不同，可能是手腳、說話、視力或吞嚥。"
+  src: [st-what, st-cause, st-sym]
+types:
+  - name: 缺血性中風
+    nameEn: Ischemic stroke
+    text: "血管被堵住，美國資料中約占 87%。血塊可能在腦血管原地形成，也可能從心臟或頸動脈漂過來。"
+    src: [st-cause]
+  - name: 腦內出血
+    nameEn: Intracerebral hemorrhage
+    text: "腦裡的血管破裂，高血壓會讓血管更容易破。台灣的發生率在 2004 到 2011 年間下降了 26%。"
+    src: [st-cause, st-tw]
+  - name: 蜘蛛網膜下腔出血
+    nameEn: Subarachnoid hemorrhage
+    text: "血流進腦和外層薄膜之間，例如腦動脈瘤破裂時。約占全部中風的 3%（美國資料）。"
+    src: [st-cause]
+  - name: 暫時性腦缺血（小中風）
+    nameEn: Transient ischemic attack (TIA)
+    text: "堵住之後又自己通了，症狀通常不到一小時就消失，但之後可能真的中風，要盡快找原因。2025 年台灣約 15.9 萬人因此就醫。"
+    src: [st-cause, nhistat]
+causes:
+  - text: "跨國研究比較了 1.3 萬多名中風病人，和人數相當、年齡性別相近但沒有中風的人，十項可以改變的因素合起來約占風險的九成。其中高血壓最重要，約占 48%，其他包括少動、血脂異常、飲食、腰圍、壓力、抽菸、心臟病、喝酒和糖尿病。"
+    src: [interstroke]
+  - text: "國健署的資料：有高血壓、高血糖、高血脂的人，中風風險分別是沒有三高者的 2.84 倍、2.86 倍和 2.37 倍。"
+    src: [hpa-st]
+  - text: "心房顫動會讓血液在心臟裡結塊，漂到腦部就堵住血管。頸動脈硬化也是常見原因。"
+    src: [st-cause]
+  - text: "台灣約每 100 人有 1 人帶有 NOTCH3 基因的 R544C 變化。台灣人體生物資料庫的研究發現，帶有的人得過中風的勝算約是沒有的人的 2.5 倍，有高血壓或糖尿病的人又更高。不過 1,080 位帶有者中，得過中風的只有 16 人。"
+    src: [notch-tw]
+signs:
+  - text: "國健署的口訣是「微笑、舉手、說你好」：臉歪一邊、有一隻手垂下來，或說話不清楚。任何一項突然出現，就撥打 119，並記下發作時間。"
+    src: [st-2026]
+  - text: "其他突然出現的表現包括看不清楚、走路不穩、頭暈、意識混亂，以及劇烈頭痛。"
+    src: [st-sym, st-what]
+  - text: "等救護車時不要放血，也不要自行餵水或餵藥，包括阿斯匹靈和舌下片。放血可能因疼痛讓血壓升高，餵食則可能嗆到，引起吸入性肺炎。"
+    src: [st-2026]
+detection:
+  - text: "到急診後先做腦部電腦斷層，有時做磁振造影，分辨是堵住還是出血。這一步決定能不能用溶栓藥，因為出血的人不能用。"
+    src: [st-dx, tfda, n-tpa]
+  - text: "接著找原因：心電圖看有沒有心房顫動，血管影像和聽診看頸動脈有沒有狹窄，抽血檢查血糖、血小板和凝血功能。"
+    src: [st-dx]
+  - text: "國健署列出八個危險因子：高血壓、糖尿病、膽固醇過高、心房顫動、運動量不足、體重過重、吸菸和家族史。符合三項就屬於高危險群。"
+    src: [st-2026]
+numbers:
+  - label: 台灣一年死於腦血管疾病的人數
+    value: 12,425 人
+    asOf: '2025'
+    src: death
+    basis: official
+    note: "第四大死因。男性 7,218 人，女性 5,207 人。"
+  - label: 台灣一年因腦血管疾病住院的人數
+    value: 10 萬 2,384 人
+    asOf: '2025'
+    src: nhistat
+    basis: official
+    note: "診斷碼 I60–I69，包含中風後遺症與其他腦血管疾病，不全是剛發作的中風。"
+  - label: 台灣第一次中風的發生率
+    value: 每 10 萬人每年 210 人
+    asOf: '2011'
+    src: st-tw
+    basis: study
+    note: "年齡標準化。2004 年是 251 人，八年下降 16%。"
+care:
+  - when: 血管堵住，發作 4.5 小時內
+    text: "檢查排除出血後，符合條件的人盡快打溶栓藥，越早用恢復機會越大。大血管堵住的人，還要評估能不能接著用導管取栓。"
+    src: [st-tx, n-tpa, st-evt]
+  - when: 大血管堵住，24 小時內
+    text: "用導管把血栓取出。以前腦部受損範圍太大的人常被排除。2026 年整理六項試驗、1,886 人的資料發現，這群人取栓後 90 天內死亡 31.1%，只用藥物的是 37.3%，失能程度也較輕。"
+    src: [atlas]
+  - when: 腦出血
+    text: "先降血壓、停掉抗凝血藥並處理它的作用。INTERACT3 在十國 121 家醫院進行，納入 7,036 人；一小時內照一套降血壓、控制血糖、退燒和處理抗凝血藥作用的流程照顧，6 個月後恢復較好；發生嚴重不良事件的有 16.0%，一般照護是 20.1%。"
+    src: [st-tx, interact3]
+  - when: 預防再次中風
+    text: "依原因用藥。動脈硬化多用抗血小板藥，心房顫動用抗凝血藥。整理四項試驗、5,441 人的資料顯示，心房顫動病人在中風後 4 天內開始用新型抗凝血藥，30 天內再中風或腦出血的比例是 2.1%，晚一點開始的是 3.0%。"
+    src: [st-rec, fxi-rev, catalyst]
+  - when: 急性期過後
+    text: "復健由物理、職能和語言治療師一起進行，目標是恢復動作、說話和日常自理。恢復期從幾週到幾年都有，有些人會留下長期失能。"
+    src: [st-rec]
+treatments:
+  - kind: drug
+    title: 靜脈溶栓藥
+    text: "alteplase 和 tenecteplase 會溶解血栓。tenecteplase 打一針就完成，不必再滴注一小時。加拿大 AcT 試驗收 1,600 人，三個月後幾乎沒有失能的比例是 36.9%，alteplase 是 34.8%；造成症狀的腦出血分別是 3.4% 和 3.2%。"
+    src: [act, tfda]
+  - kind: device
+    title: 動脈取栓
+    text: "導管從大腿血管進去，伸到腦部，用支架網住血栓或直接吸出來。目前主要用在大血管。530 人的 ESCAPE-MeVO 試驗測試較小的血管，恢復沒有比較好，90 天死亡率反而較高（13.3% 對 8.4%）。"
+    src: [st-tx, st-evt, mevo]
+  - kind: drug
+    title: 抗血小板藥與抗凝血藥
+    text: "阿斯匹靈、clopidogrel 讓血小板不容易黏在一起。心房顫動的人改用 apixaban 這類抗凝血藥，防止心臟裡長血塊。共同的風險是出血。"
+    drugs: [apixaban]
+    src: [st-tx, st-cause, tfda]
+  - kind: surgery
+    title: 頸動脈手術或支架
+    text: "中風如果來自頸動脈狹窄，可以開刀清掉斑塊，或放支架把血管撐開。"
+    src: [st-tx]
+  - kind: surgery
+    title: 腦出血的微創手術
+    text: "過去的試驗大多看不出開刀清血塊能讓病人恢復得更好。ENRICH 試驗收 300 人，在 24 小時內用微創手術清出血塊，半年後功能較好；30 天內死亡 9.3%，只用藥物的是 18.0%。手術組有 3.3% 再出血並惡化。好處集中在比較表層的腦葉出血，深部出血沒有看到。"
+    src: [enrich]
+  - kind: lifestyle
+    title: 控制三高與戒菸
+    text: "把血壓、血糖、血脂控制好，加上戒菸、規律運動、少鹽多蔬果和少喝酒，是預防第一次和再次中風的基本做法。"
+    src: [hpa-st, st-2026, st-rec]
+taiwan:
+  - text: "健保從 2023 年 10 月起，把溶栓藥的時限由發作 3 小時內放寬到 4.5 小時內；11 月起，取栓由 8 小時內放寬到 24 小時內。放寬前一年約有 2,000 人次取栓。"
+    src: [st-tpa, st-evt]
+  - text: "tenecteplase 在 2026 年 3 月取得急性缺血性中風的許可證。健保的中風溶栓給付條文最近一次修訂在 2023 年 10 月，舉例的仍是 alteplase（Actilyse）。"
+    src: [tfda, n-tpa]
+  - text: "2009 年起的醫院緊急醫療能力分級把中風列入評鑑。到 2014 年，靜脈溶栓的使用率從 3.0% 升到 4.5%，及時施打的比例從 26.0% 升到 60.1%。"
+    src: [hecal]
+research:
+  - title: 少出血的抗血栓藥 asundexian
+    stage: new
+    text: "這種口服藥只擋第十一凝血因子。OCEANIC-STROKE 試驗有 12,327 人，在抗血小板藥之外再加它或安慰劑，再發生缺血性中風的比例是 6.2% 和 8.4%，嚴重出血是 1.9% 和 1.7%。美國在 2026 年 11 月核准，用於剛發生輕到中度中風（不是心臟血塊引起）或高風險小中風的成人；台灣還沒有許可證。它在心房顫動的試驗輸給 apixaban，不能互相取代。"
+    src: [oceanic, fda26, fxi-rev, tfda]
+  - title: 同類藥 milvexian 等待結果
+    stage: phase3
+    text: "LIBREXIA-STROKE 試驗收了 12,523 人，台灣也參加，同樣是在抗血小板藥之外加上它或安慰劑。登錄資料顯示 2026 年 10 月完成主要資料收集，登錄網站上還沒有結果。它能回答 asundexian 的好處是不是整類藥都有。"
+    src: [librexia, fxi-rev]
+  - title: 把溶栓時限延長到 24 小時
+    stage: phase3
+    text: "四項試驗、1,278 人的整合分析顯示，發作 4.5 到 24 小時之間使用 tenecteplase，恢復到幾乎沒有失能的機會較高，症狀性腦出血沒有明顯增加。幫助主要出現在沒辦法做取栓的情況；能取栓的人看不出差別。"
+    src: [tnk24]
+  - title: 刺激迷走神經，加強手臂復健
+    stage: phase3
+    text: "VNS-REHAB 試驗收 108 名中風至少 9 個月、手臂仍無力的人，都植入刺激器，一半真的通電。療程結束 90 天後，明顯進步的比例是 47% 和 24%。2026 年發表的追蹤顯示，49 人在兩年後仍維持進步，但這時已經沒有對照組。美國在 2021 年核准了這種刺激器。"
+    src: [vns, vns2, fda-vns]
+genes:
+  - symbol: NOTCH3
+    text: "變化會造成小血管病變 CADASIL，反覆小中風，後來可能失智。台灣病人七成以上帶的是同一個變化 R544C。"
+    src: [mg-cadasil, notch-st]
+  - symbol: RNF213
+    text: "和毛毛樣腦血管疾病有關。腦底的動脈慢慢變窄，長出脆弱的新血管，可能堵塞也可能出血，亞洲人較多。"
+    src: [mg-moya]
+  - symbol: COL4A1
+    text: "負責血管壁的膠原蛋白。變化會讓全身的血管變脆弱，造成中風和眼睛異常。"
+    src: [mg-col4]
+trials:
+  cond: Stroke
+companies: [bayer, boehringer-ingelheim, medtronic, stryker, bristol-myers-squibb, johnson-johnson]
+related: [atrial-fibrillation, hypertension, brain-aneurysm, vascular-dementia, hyperlipidemia, type-2-diabetes, coronary-artery-disease, sleep-apnea]
+glossary: [placebo, control-group, ct-mri, real-world-evidence, relative-absolute-risk, nhi-taiwan, tfda, gene]
+plates: [artery-plaque]
+sources:
+  - key: st-what
+    title: "What Is a Stroke?"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: https://www.nhlbi.nih.gov/health/stroke
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: st-cause
+    title: "Stroke Causes and Risk Factors"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: https://www.nhlbi.nih.gov/health/stroke/causes
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: st-sym
+    title: "Stroke Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: https://www.nhlbi.nih.gov/health/stroke/symptoms
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: st-tw
+    title: "Incidence, subtypes, sex differences and trends of stroke in Taiwan"
+    publisher: "PLoS ONE"
+    url: https://pubmed.ncbi.nlm.nih.gov/36383604/
+    type: paper
+    lang: en
+    published: '2022-11-16'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: nhistat
+    title: "114 年度全民健康保險醫療統計年報"
+    publisher: "衛生福利部統計處"
+    url: https://dep.mohw.gov.tw/DOS/lp-5103-113.html
+    type: dataset
+    lang: zh-TW
+    published: '2026-12-18'
+    accessed: '2026-12-25'
+    note: "就診人數由健保申報的診斷碼計算，同一人有多個診斷碼會分別計入，不是確診人數。"
+  - key: interstroke
+    title: "Global and regional effects of potentially modifiable risk factors associated with acute stroke in 32 countries (INTERSTROKE): a case-control study"
+    publisher: "The Lancet"
+    url: https://pubmed.ncbi.nlm.nih.gov/27431356/
+    type: paper
+    lang: en
+    published: '2016-07-16'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: hpa-st
+    title: "腦血管疾病"
+    publisher: "衛生福利部國民健康署"
+    url: https://www.hpa.gov.tw/Pages/List.aspx?nodeid=213
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: notch-tw
+    title: "Modifiable vascular risk factors contribute to stroke in 1080 NOTCH3 R544C carriers in Taiwan Biobank"
+    publisher: "International Journal of Stroke"
+    url: https://pubmed.ncbi.nlm.nih.gov/37485895/
+    type: paper
+    lang: en
+    published: '2023-08-11'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: st-2026
+    title: "預防中風關鍵5招 辨識徵兆分秒必爭"
+    publisher: "衛生福利部"
+    url: https://www.mohw.gov.tw/cp-16-88307-1.html
+    type: government
+    lang: zh-TW
+    published: '2026-10-28'
+    accessed: '2026-12-25'
+  - key: st-dx
+    title: "Stroke Diagnosis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: https://www.nhlbi.nih.gov/health/stroke/diagnosis
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: "依成分英文名查有效許可證與適應症；查不到許可證的藥視為台灣未核准。"
+  - key: n-tpa
+    title: "藥品給付規定 2.1.2.2 rt-PA（急性缺血性腦中風）（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: https://nhi.hematology.tw/d/2.1.2.2
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。"
+  - key: death
+    title: "114 年死因統計年報"
+    publisher: "衛生福利部統計處"
+    url: https://dep.mohw.gov.tw/DOS/lp-5069-113.html
+    type: dataset
+    lang: zh-TW
+    published: '2026-08-31'
+    accessed: '2026-12-25'
+  - key: st-tx
+    title: "Stroke Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: https://www.nhlbi.nih.gov/health/stroke/treatment
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: st-evt
+    title: "再爭取搶救生命黃金時間 健保自112年11月1日 放寬急性缺血性腦中風取栓術執行時間"
+    publisher: "衛生福利部"
+    url: https://www.mohw.gov.tw/cp-16-76421-1.html
+    type: government
+    lang: zh-TW
+    published: '2023-10-26'
+    accessed: '2026-12-25'
+  - key: atlas
+    title: "Endovascular thrombectomy for patients with large-core ischaemic stroke presenting up to 24 h after onset (ATLAS): a systematic review and individual patient data meta-analysis"
+    publisher: "The Lancet"
+    url: https://pubmed.ncbi.nlm.nih.gov/42107392/
+    type: paper
+    lang: en
+    published: '2026-05-07'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: interact3
+    title: "The third Intensive Care Bundle with Blood Pressure Reduction in Acute Cerebral Haemorrhage Trial (INTERACT3)"
+    publisher: "The Lancet"
+    url: https://pubmed.ncbi.nlm.nih.gov/37245517/
+    type: paper
+    lang: en
+    published: '2023-05-25'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: st-rec
+    title: "Stroke Recovery"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: https://www.nhlbi.nih.gov/health/stroke/recovery
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: catalyst
+    title: "Collaboration on the optimal timing of anticoagulation after ischaemic stroke and atrial fibrillation (CATALYST)"
+    publisher: "The Lancet"
+    url: https://pubmed.ncbi.nlm.nih.gov/40570866/
+    type: paper
+    lang: en
+    published: '2025-06-23'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: act
+    title: "Intravenous tenecteplase compared with alteplase for acute ischaemic stroke in Canada (AcT)"
+    publisher: "The Lancet"
+    url: https://pubmed.ncbi.nlm.nih.gov/35779553/
+    type: paper
+    lang: en
+    published: '2022-06-29'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: mevo
+    title: "Endovascular Treatment of Stroke Due to Medium-Vessel Occlusion"
+    publisher: "The New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/39908448/
+    type: paper
+    lang: en
+    published: '2025-02-05'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: enrich
+    title: "Trial of Early Minimally Invasive Removal of Intracerebral Hemorrhage"
+    publisher: "The New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/38598795/
+    type: paper
+    lang: en
+    published: '2024-04-11'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: st-tpa
+    title: "掌握腦中風治療先機-健保署自112年10月1日起放寬血栓溶解劑及處置之執行時間 1年約1,600人受惠"
+    publisher: "衛生福利部"
+    url: https://www.mohw.gov.tw/cp-16-76091-1.html
+    type: government
+    lang: zh-TW
+    published: '2023-09-26'
+    accessed: '2026-12-25'
+  - key: hecal
+    title: "Nationwide \"Hospital Emergent Capability Accreditation by Level-Stroke\" Improves Stroke Treatment in Taiwan"
+    publisher: "Journal of Stroke"
+    url: https://pubmed.ncbi.nlm.nih.gov/28592784/
+    type: paper
+    lang: en
+    published: '2017-05-31'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: oceanic
+    title: "Asundexian for Secondary Stroke Prevention"
+    publisher: "The New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/41985132/
+    type: paper
+    lang: en
+    published: '2026-04-16'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: fda26
+    title: "Novel Drug Approvals for 2026"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+    type: regulator
+    lang: en
+    published: '2026-12-21'
+    accessed: '2026-12-25'
+  - key: fxi-rev
+    title: "FXIa inhibitors and secondary stroke prevention"
+    publisher: "Current Opinion in Neurology"
+    url: https://pubmed.ncbi.nlm.nih.gov/42929312/
+    type: paper
+    lang: en
+    published: '2026-10-27'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: librexia
+    title: "LIBREXIA-STROKE：milvexian 用於中風後預防再發（NCT05702034）"
+    publisher: "ClinicalTrials.gov"
+    url: https://clinicaltrials.gov/study/NCT05702034
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: tnk24
+    title: "Tenecteplase for Acute Ischemic Stroke at 4.5 to 24 Hours: A Meta-Analysis of Randomized Controlled Trials"
+    publisher: "Stroke"
+    url: https://pubmed.ncbi.nlm.nih.gov/41078125/
+    type: paper
+    lang: en
+    published: '2025-10-13'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: vns
+    title: "Vagus nerve stimulation paired with rehabilitation for upper limb motor function after ischaemic stroke (VNS-REHAB)"
+    publisher: "The Lancet"
+    url: https://pubmed.ncbi.nlm.nih.gov/33894832/
+    type: paper
+    lang: en
+    published: '2021-04-24'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: fda-vns
+    title: "openFDA：Vivistim Paired VNS System 上市前核准（P210007）"
+    publisher: "美國 FDA（openFDA）"
+    url: https://api.fda.gov/device/pma.json?search=pma_number:P210007
+    type: regulator
+    lang: en
+    published: '2021-08-27'
+    accessed: '2026-12-25'
+  - key: vns2
+    title: "Two-Year Retention of Benefits After Paired Vagus Nerve Stimulation in Stroke: Follow-Up of the VNS-REHAB Randomized Clinical Trial"
+    publisher: "Neurology"
+    url: https://pubmed.ncbi.nlm.nih.gov/42447422/
+    type: paper
+    lang: en
+    published: '2026-07-14'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: mg-cadasil
+    title: "Cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy（CADASIL）"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/condition/cerebral-autosomal-dominant-arteriopathy-with-subcortical-infarcts-and-leukoencephalopathy/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: notch-st
+    title: "Prevalence and clinical characteristics of stroke patients with p.R544C NOTCH3 mutation in Taiwan"
+    publisher: "Annals of Clinical and Translational Neurology"
+    url: https://pubmed.ncbi.nlm.nih.gov/30656190/
+    type: paper
+    lang: en
+    published: '2018-11-20'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: mg-moya
+    title: "Moyamoya disease"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/condition/moyamoya-disease/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mg-col4
+    title: "COL4A1 gene"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/gene/col4a1/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-9
+  checkedBy: disease-checker-b
+  checkedOn: '2026-12-25'
+  notes: 逐句核對來源，並開啟衛福部附表核對死亡與就醫人數；更正健保溶栓條文日期與 asundexian 適應症，補上 NOTCH3 實際中風人數與迷走神經刺激器核准狀態

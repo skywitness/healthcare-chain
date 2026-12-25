@@ -1,0 +1,320 @@
+kind: disease
+nameZh: 先天性心臟病
+nameEn: Congenital heart disease
+aliases: ["先天性心臟缺損", "心室中隔缺損", "心房中隔缺損", "法洛氏四重症", "CHD"]
+group: heart-vessel
+depth: full
+codes: { icd10: ["Q20-Q28"] }
+spot: m-torso-heart
+picture: heart
+oneLiner: "心臟或大血管在出生前就沒有長好"
+summary: "這是最常見的一類先天缺陷，台灣每 1,000 個活產約有 13 個。輕的可能只是一個小洞，會自己關起來；重的在出生後不久就要手術。現在多數孩子能長大，成人病人越來越多，所以長期追蹤變得很重要。"
+mechanism:
+  text: "胎兒的心臟要分隔成四個腔室，再接上大血管。過程中若有一步出錯，就可能留下洞、瓣膜太窄或血管接錯位置。結果可能是含氧和缺氧的血混在一起，全身得不到足夠的氧，或讓心臟和肺臟負擔太重。"
+  src: [mlg-cchd, nhlbi-chd-y]
+types:
+  - name: 心室中隔缺損
+    nameEn: Ventricular septal defect
+    text: "左右心室之間有洞。這是台灣最常見的先天性心臟病。洞大的話，心臟和肺臟要更費力，肺部也可能積水。"
+    src: [nhlbi-chd-y, bd-tw]
+  - name: 心房中隔缺損
+    nameEn: Atrial septal defect
+    text: "左右心房之間有洞，有些會隨著長大自己關起來。"
+    src: [nhlbi-chd-y]
+  - name: 開放性動脈導管
+    nameEn: Patent ductus arteriosus
+    text: "胎兒時期連接主動脈和肺動脈的血管，出生後沒有關好。早產兒可用藥物幫助關閉。"
+    src: [nhlbi-chd-y, nhlbi-chd-t]
+  - name: 肺動脈瓣狹窄
+    nameEn: Pulmonary stenosis
+    text: "血液流向肺部的瓣膜太窄或太硬。許多孩子不需要治療。"
+    src: [nhlbi-chd-y]
+  - name: 法洛氏四重症
+    nameEn: Tetralogy of Fallot
+    text: "最常見的複雜型，同時有四個問題，包括肺動脈狹窄和很大的心室中隔缺損。血氧偏低，一歲以內就需要手術。"
+    src: [nhlbi-chd-y]
+  - name: 單一心室類
+    nameEn: Single-ventricle defects
+    text: "心臟只剩一個心室能好好送血，例如左心發育不全症候群。這是嚴重的一群，多半出生後不久就要手術，台灣早年的存活率也偏低。"
+    src: [mlg-cchd, chd-surv]
+causes:
+  - text: "多數找不到明確原因。基因變化可能來自父母，也可能是孩子身上新發生的。"
+    src: [nhlbi-chd-c]
+  - text: "有些和染色體或基因疾病一起出現，例如唐氏症、透納氏症和 22q11.2 缺失症候群。"
+    src: [mlg-cchd]
+  - text: "媽媽有糖尿病、苯酮尿症，懷孕時感染德國麻疹，或孕期吸菸、吸到二手菸，風險會上升。懷孕初期使用部分降血壓藥，或治療青春痘的 A 酸，也有關係。"
+    src: [nhlbi-chd-c]
+  - text: "父母或兄姊有先天性心臟病，下一個孩子有先天性心臟病的機會也比較高。不過多數病人家裡沒有人得過。"
+    src: [nhlbi-chd-c, mlg-cchd]
+signs:
+  - text: "新生兒常見的是嘴唇和皮膚發青、呼吸快、容易累。醫師可能聽到心雜音，也就是血流通過時多出來的聲音。"
+    src: [nhlbi-chd-s]
+  - text: "輕微的人可能完全沒有不舒服，直到成年才檢查出來；運動時容易喘是可能的表現。"
+    src: [nhlbi-chd-s, nhlbi-chd-d]
+detection:
+  - text: "產前可用胎兒心臟超音波檢查，部分問題在出生前就能看到。出生後最常用的也是心臟超音波，利用聲波成像，不會痛。"
+    src: [nhlbi-chd-d]
+  - text: "新生兒可用血氧機夾在右手和一隻腳上，找出外表看不出來的嚴重型。台北市 2013 到 2014 年試辦，篩檢 6,296 名新生兒，16 人異常，其中 5 人確診，有 2 人全靠這項檢查發現。"
+    src: [cchd-tpe]
+  - text: "需要時再做心導管量壓力、磁振造影看結構，或做基因檢查。"
+    src: [nhlbi-chd-d]
+numbers:
+  - label: 台灣活產嬰兒的發生率
+    value: "每 1,000 人 13.08 人"
+    asOf: "2006"
+    src: chd-prev
+    basis: study
+    note: "健保資料庫中 2000～2006 年出生的嬰兒。嚴重型在男嬰是每 1,000 人 1.51 人，女嬰 1.32 人。"
+  - label: 台灣嚴重型病童的五年存活率
+    value: "76.4%"
+    asOf: "2010"
+    src: chd-surv
+    basis: study
+    note: "2000～2010 年確診、未滿 6 歲的病童；輕症是 97.5%。左心發育不全症候群只有 19.7%。年代較早，現在可能不同。"
+  - label: 台灣 18～59 歲成人的盛行率
+    value: "每 10 萬人 217 人"
+    asOf: "2014"
+    src: achd-tw
+    basis: study
+    note: "2000 年是 140.53 人，逐年增加；2014 年有 11.7% 屬於嚴重型。"
+care:
+  - when: 小洞或輕微狹窄
+    text: "先定期追蹤，有些會隨著長大自己改善，不需要治療。"
+    src: [nhlbi-chd-t]
+  - when: 中等大小的缺損
+    text: "如果沒有自己關閉，適合的人可以做心導管治療，從鼠蹊部或頸部的血管放入細管，在心臟裡修補，不用打開胸腔。"
+    src: [nhlbi-chd-t]
+  - when: 嚴重或複雜型
+    text: "出生後不久或一歲以內手術。太小或太虛弱的嬰兒，先做一次暫時性的分流手術增加血氧，等情況穩定再完整修補。"
+    src: [nhlbi-chd-t, nhlbi-chd-y]
+  - when: 長大以後
+    text: "修補好不等於痊癒。台灣的研究發現，嚴重型成人到 50 歲約四成發生過心跳過快的心律不整，死亡風險約是一般人口的 3.2 倍，所以需要持續由熟悉這個病的醫師追蹤。美國心臟學會等團體也更新了成人病人的照護指引（2025 年版）。"
+    src: [achd-tw, achd-gl]
+treatments:
+  - kind: surgery
+    title: 開心手術
+    text: "補洞、修復或更換瓣膜、拓寬太窄的血管，或把接錯的血管改接回來。"
+    src: [nhlbi-chd-t]
+  - kind: device
+    title: 心導管治療
+    text: "從血管放入細管，修補心房中隔缺損或動脈導管，也能撐開太窄的瓣膜和血管。可能的風險有出血、感染和血管受傷。"
+    src: [nhlbi-chd-t]
+  - kind: device
+    title: 經導管肺動脈瓣
+    text: "有些人開刀修補後，肺動脈瓣會漏血。現在部分病人可以從血管放入新瓣膜，不必再開胸。Alterra 加 SAPIEN 3 系統放在 118 位病人身上，三年後 97.3% 不需要再處理瓣膜，死亡率估計為 3.5%。這項研究沒有對照組。"
+    src: [alterra, harmony]
+  - kind: drug
+    title: 藥物治療
+    text: "早產兒的動脈導管沒有關上時，indomethacin 或 ibuprofen 能讓它收縮關閉。先天性心臟病引起肺動脈高壓的人，則可能用到擴張肺血管的藥。"
+    src: [nhlbi-chd-t, nhi-pah]
+  - kind: transplant
+    title: 心臟移植
+    text: "手術無法修復，或手術後心臟仍然衰竭時，才考慮移植。有些人需要機械幫浦（心室輔助器）支撐心臟。"
+    src: [nhlbi-chd-t]
+taiwan:
+  - text: "先天性心臟病引起的肺動脈高壓，健保在符合條件時給付 bosentan、sildenafil 和 tadalafil，主要條件是活動能力已明顯受限（世界衛生組織功能分級第三級，後兩種藥也包含第四級）。這是 2025 年 6 月修訂的條文。"
+    src: [nhi-pah]
+  - text: "2005 到 2014 年台灣登記的 203 萬次出生裡，心臟血管異常是最常見的先天缺陷，其中又以心室中隔缺損最多。"
+    src: [bd-tw]
+research:
+  - title: 會跟著長大的瓣膜
+    stage: phase1
+    text: "小孩換人工瓣膜，長大後就不合用，只能一再手術。「部分心臟移植」改用捐贈心臟上的活瓣膜。美國一家醫院發表前 19 位病人（中位數 97 天大），瓣膜都能運作，也隨孩子長大。病人仍要吃抗排斥藥，追蹤時間的中位數只有 26 週，也沒有對照組。"
+    src: [partial-ht]
+  - title: 用自己的心臟細胞輔助單一心室
+    stage: phase3
+    text: "APOLLON 試驗在手術後，把病童自己的心臟幹細胞（JRM-001）打進冠狀動脈，和只接受一般照護的病童比較，看心室收縮能不能變好。試驗從 2016 年開始，預計收 40 人，到 2026 年 10 月仍在收案。"
+    src: [nct-apollon]
+  - title: 組織工程血管
+    stage: phase2
+    text: "單一心室的孩子最後常要接一段人工血管，把下半身的血直接送到肺部。美國全國兒童醫院在測試第二代的組織工程血管，希望減少變窄等問題。試驗預計收 24 人，沒有對照組，主要結果要等到 2029 年。"
+    src: [nct-tevg]
+genes:
+  - symbol: TBX1
+    text: "位在 22q11.2 區段。少了一份，很可能就是 22q11.2 缺失症候群出現心臟缺損、顎裂和血鈣偏低的原因。"
+    src: [mlg-22q]
+  - symbol: NOTCH1
+    text: "參與出生前心臟的發育，和部分嚴重的先天性心臟病有關。"
+    src: [mlg-cchd]
+  - symbol: JAG1
+    text: "和部分嚴重型有關。它的變化也是阿拉吉歐症候群的主要原因，這個病會同時影響肝臟和心臟。"
+    src: [mlg-cchd, mlg-alagille]
+trials: { cond: "Congenital Heart Disease" }
+companies: [medtronic, edwards-lifesciences, abbott]
+related: [pulmonary-hypertension, heart-failure, down-syndrome, infective-endocarditis, inherited-arrhythmia]
+glossary: [control-group, clinical-trial, cell-therapy, nhi-taiwan]
+sources:
+  - key: nhlbi-chd-c
+    title: "Congenital Heart Defects: Causes and Risk Factors"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/congenital-heart-defects/causes"
+    type: government
+    lang: en
+    published: "2022-03-24"
+    accessed: "2026-12-25"
+  - key: nhlbi-chd-y
+    title: "Congenital Heart Defects: Types"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/congenital-heart-defects/types"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: bd-tw
+    title: "Birth defects in Taiwan: A 10-year nationwide population-based, cohort study"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31477483/"
+    type: paper
+    lang: en
+    published: "2019-08-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhlbi-chd-t
+    title: "Congenital Heart Defects: Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/congenital-heart-defects/treatment"
+    type: government
+    lang: en
+    published: "2022-03-24"
+    accessed: "2026-12-25"
+  - key: mlg-cchd
+    title: "Critical congenital heart disease: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/critical-congenital-heart-disease/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: chd-prev
+    title: "Prevalence of congenital heart disease at live birth in Taiwan"
+    publisher: "The Journal of Pediatrics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20138303/"
+    type: paper
+    lang: en
+    published: "2010"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: mlg-alagille
+    title: "Alagille syndrome: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/alagille-syndrome/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: chd-surv
+    title: "National database study of survival of pediatric congenital heart disease patients in Taiwan"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/25678178/"
+    type: paper
+    lang: en
+    published: "2012-11-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhlbi-chd-s
+    title: "Congenital Heart Defects: Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/congenital-heart-defects/symptoms"
+    type: government
+    lang: en
+    published: "2022-03-24"
+    accessed: "2026-12-25"
+  - key: nhlbi-chd-d
+    title: "Congenital Heart Defects: Diagnosis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/congenital-heart-defects/diagnosis"
+    type: government
+    lang: en
+    published: "2022-03-24"
+    accessed: "2026-12-25"
+  - key: cchd-tpe
+    title: "Development of a Newborn Screening Program for Critical Congenital Heart Disease (CCHD) in Taipei"
+    publisher: "PLoS ONE"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27073996/"
+    type: paper
+    lang: en
+    published: "2016-04-13"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: achd-tw
+    title: "Adult Congenital Heart Disease in a Nationwide Population 2000-2014: Epidemiological Trends, Arrhythmia, and Standardized Mortality Ratio"
+    publisher: "Journal of the American Heart Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29437602/"
+    type: paper
+    lang: en
+    published: "2018-02-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: achd-gl
+    title: "2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease"
+    publisher: "Journal of the American College of Cardiology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41411480/"
+    type: paper
+    lang: en
+    published: "2025-12-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: alterra
+    title: "Transcatheter Pulmonary Valve Implantation With the Alterra Adaptive Prestent and SAPIEN 3 Transcatheter Heart Valve: 3-Year Pooled Outcomes of the ALTERRA Trials"
+    publisher: "Circulation: Cardiovascular Interventions"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41657206/"
+    type: paper
+    lang: en
+    published: "2026-02-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: harmony
+    title: "Midterm Outcomes in a Pooled Cohort of Harmony Transcatheter Pulmonary Valve Recipients"
+    publisher: "Circulation: Cardiovascular Interventions"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40665900/"
+    type: paper
+    lang: en
+    published: "2025-07-16"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhi-pah
+    title: "藥品給付規定 2.8.2 肺動脈高血壓治療劑（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/2.8.2"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: partial-ht
+    title: "Partial Heart Transplant for Congenital Heart Disease"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40864436/"
+    type: paper
+    lang: en
+    published: "2025-09-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-apollon
+    title: "Cardiac Stem/Progenitor Cell Infusion in Univentricular Physiology (APOLLON Trial)（NCT02781922）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT02781922"
+    type: registry
+    lang: en
+    published: "2026-10-19"
+    accessed: "2026-12-25"
+  - key: nct-tevg
+    title: "Two-Year Study of the Safety and Efficacy of the Second-Generation Tissue Engineered Vascular Grafts（NCT04467671）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT04467671"
+    type: registry
+    lang: en
+    published: "2026-11-10"
+    accessed: "2026-12-25"
+  - key: mlg-22q
+    title: "22q11.2 deletion syndrome: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/22q112-deletion-syndrome/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-2
+  checkedBy: disease-checker-b
+  checkedOn: '2026-12-25'
+  notes: 逐句核對來源；發生率改引 2010 年原始研究並更正年份與嚴重型數字，健保條件、試驗對照組與基因說法改準

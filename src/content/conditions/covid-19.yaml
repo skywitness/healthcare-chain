@@ -1,0 +1,451 @@
+kind: disease
+nameZh: 新冠肺炎
+nameEn: COVID-19
+aliases:
+- 新冠
+- COVID-19
+- 嚴重特殊傳染性肺炎
+- 新冠併發重症
+- 長新冠
+group: infection
+depth: full
+codes:
+  icd10:
+  - U07.1
+  - U07.2
+  - U09.9
+spot: m-torso-lungs
+picture: lungs-airways
+oneLiner: 新冠病毒引起的呼吸道感染，多數是輕症，長者仍可能變成重症
+summary: 新冠肺炎由 SARS-CoV-2 病毒引起。現在多數人打過疫苗或感染過，再感染時多半是輕症，但病毒還在變、還在流行。2025 年台灣有 1,718 例新冠併發重症；2026 年 10 月起的這一季，重症多半是長者和慢性病人，而且幾乎都沒打當季疫苗。高風險的人可以儘早用抗病毒藥，需要氧氣的重症則用類固醇。估計約 6% 的感染者會留下長新冠，目前沒有專門的藥。
+mechanism:
+  text: 病毒表面的棘蛋白像鑰匙，先抓住細胞上的 ACE2，再由細胞的酵素 TMPRSS2 剪一刀，病毒才能鑽進去複製。多數人不需要特別治療就會好。少數人的感染往下走到肺部，造成肺炎和呼吸衰竭，還可能引起敗血症、血栓和多重器官衰竭。
+  src:
+  - ace2
+  - who
+types:
+- name: 輕症
+  nameEn: Mild COVID-19
+  text: 只有發燒、咳嗽、喉嚨痛、鼻塞、頭痛或肌肉痠痛，沒有肺炎。長者和免疫力差的人症狀可能不典型。
+  src:
+  - tw-guide
+- name: 新冠併發重症
+  nameEn: Severe COVID-19
+  text: 出現肺炎，血氧下降，需要氧氣、呼吸器或住進加護病房。台灣現在只要求通報這一類。
+  src:
+  - tw-guide
+  - cdc-intro
+- name: 長新冠
+  nameEn: Post COVID-19 condition
+  text: 感染後 3 個月內出現、持續至少 2 個月的症狀，例如疲倦、喘、關節痛、睡不好、注意力變差。輕症的人也可能發生。
+  src:
+  - who-long
+- name: 兒童多系統發炎症候群
+  nameEn: Multisystem inflammatory syndrome in children
+  text: 很少見。孩子感染幾週後出現全身性的嚴重發炎，需要住院。
+  src:
+  - who
+causes:
+- text: 感染者呼吸、說話、咳嗽時會放出大小不一的飛沫。小顆粒能在通風差的室內飄浮數分鐘到數小時，所以密閉、人多、待得久的地方風險最高。
+  src:
+  - cdc-intro
+- text: 病毒不斷出現新的變異株。2026 年 12 月全球以 XFG 和 PJ.2.1 為主。世界衛生組織評估，PJ.2.1 帶來的額外風險低，沒有證據顯示它讓病情更重，現行疫苗預期仍有保護力。
+  src:
+  - dec22
+  - pj21
+- text: 年紀大、有糖尿病、心臟、肺、肝、腎或神經疾病、嚴重肥胖、懷孕，或免疫功能不全的人，比較容易變成重症。
+  src:
+  - who
+signs:
+- text: 目前最常見的是發燒、發冷和喉嚨痛。也可能咳嗽、流鼻水、頭痛、肌肉痠痛、疲倦、拉肚子，或嗅覺和味覺改變。
+  src:
+  - who
+- text: 世界衛生組織列出需要立即就醫的表現：休息時也喘不過氣、胸口持續疼痛或壓迫感、意識混亂或昏睡、皮膚濕冷蒼白或發紫。
+  src:
+  - who
+detection:
+- text: 台灣的藥局、超商和超市買得到家用抗原快篩，疾病管制署說有疑似症狀時可以自己篩檢。有重症風險的人出現症狀應儘速就醫，才來得及用抗病毒藥。
+  src:
+  - jul25
+- text: RT-PCR 是急性期檢驗的首選。康復後仍可能驗到病毒的基因片段，不一定代表還會傳染。
+  src:
+  - cdc-intro
+  - tw-guide
+- text: 病情較重的人要量血氧、拍胸部 X 光，看有沒有肺炎，再決定要不要給氧氣或住院。
+  src:
+  - tw-guide
+numbers:
+- label: 台灣新冠併發重症確定病例
+  value: 1,718 例
+  asOf: '2025'
+  src: nidss
+  basis: official
+  note: 依發病日計算。2026 年截至 12 月 25 日是 839 例
+- label: 台灣本季本土重症中，沒打當季疫苗的比例
+  value: 97.9%
+  asOf: '2026-12-21'
+  src: dec22
+  basis: official
+  note: 2026 年 10 月 1 日起共 95 例重症、19 例死亡，65.3% 是 65 歲以上，86.3% 有慢性病
+- label: 感染後留下長新冠的比例
+  value: 約 6%
+  asOf: 2025-02
+  src: who-long
+  basis: estimate
+  note: 世界衛生組織引用的全球估計，多半來自疫情頭兩年；現在的機率看起來比較低
+- label: 全球通報死亡人數
+  value: 超過 710 萬人
+  asOf: 2026-12
+  src: who
+  basis: official
+  note: 2019 年 12 月以來累計，實際數字應該更高
+care:
+- when: 輕症、沒有重症風險
+  text: 多數人不需要特別治療就會好，以休息、喝水、緩解發燒和喉嚨痛為主，並避免傳給高風險的人。
+  src:
+  - who
+- when: 還不需要氧氣，但有重症風險
+  text: 台灣的指引建議在發病初期使用 Paxlovid 或靜脈注射的 remdesivir。兩種都不能用時，才考慮 ensitrelvir。這些藥要在發病後幾天內開始，而且 Paxlovid 會和很多藥互相影響，要先核對正在吃的藥。
+  src:
+  - tw-guide
+- when: 重症、需要氧氣
+  text: 以類固醇 dexamethasone 為主，壓住過度的發炎；依病情加上 baricitinib 或 tocilizumab，還沒插管的人可以再加 remdesivir。同時預防血栓、給氧氣或呼吸器。
+  src:
+  - tw-guide
+- when: 長新冠
+  text: 沒有專門的藥，先排除其他疾病，再針對症狀處理，並安排復健、調整活動量。世界衛生組織說，多數人的症狀在 4 到 9 個月間慢慢改善，約 15% 的人滿一年還有症狀。
+  src:
+  - who-long
+treatments:
+- kind: drug
+  title: Paxlovid（倍拉維）
+  text: 卡住病毒複製要用的蛋白酶。上市前的試驗收 2,113 位沒打過疫苗的高風險病人，28 天內住院或死亡是 0.9%，安慰劑組 6.5%。但 2026 年發表的兩項試驗（3,516 人和 716 人）收的多半是打過疫苗的人，住院或死亡都在 1% 上下，用藥組和一般照護組看不出差別。常見副作用是味覺改變和腹瀉。
+  drugs:
+  - nirmatrelvir-ritonavir
+  src:
+  - paxlovid-label
+  - panoramic
+- kind: drug
+  title: remdesivir（韋如意）
+  text: 靜脈注射，干擾病毒複製基因。台灣核准用於得到肺炎、需要氧氣的病人，以及還不需要氧氣但容易惡化的高風險病人。它對已經插管的人沒有明顯效果。
+  src:
+  - tw-guide
+  - tfda
+- kind: drug
+  title: 類固醇 dexamethasone
+  text: 用了幾十年的類固醇，這裡用來壓住重症的發炎。RECOVERY 試驗（6,425 人）中，插管病人 28 天死亡率是 29.3%，一般治療組 41.4%；只用氧氣的是 23.3% 對 26.2%。不需要氧氣的人沒有得到好處。常見副作用是血糖升高和水腫。
+  src:
+  - recovery
+  - tw-guide
+- kind: vaccine
+  title: 新冠疫苗
+  text: 2026 年秋冬的疫苗對應 XFG 變異株，台灣公費供應莫德納的 mRNA 疫苗和 Novavax 的蛋白質疫苗。美國 2025–2026 年的資料中，當季疫苗降低成人住院的效果是 55%。常見反應是手臂痛、疲倦、發燒；心肌炎很少見，年輕男性的風險較高。
+  drugs:
+  - tozinameran
+  src:
+  - aug25
+  - ve2526
+  - cdc-consent
+  - comirnaty-label
+- kind: vaccine
+  title: 新世代 mRNA 疫苗
+  text: 莫德納的 mNEXSPIKE 只帶棘蛋白的關鍵片段，抗原劑量是前一代的五分之一。11,454 人的三期試驗中，確診的比例是 9.9%，前一代疫苗 10.8%，達到不輸的標準，手臂痛比較少。2026 年秋冬起，台灣 12 歲以上的公費單劑型改用這一種。
+  src:
+  - nextcove
+  - cdc-consent
+  - aug25
+taiwan:
+- text: 2026 年度公費新冠疫苗的對象包括 65 歲以上、55 歲以上原住民、長照機構住民、孕婦、滿 6 個月以上的高風險慢性病人、醫事人員等；11 月 2 日起加入 50 到 64 歲的一般成人。幼兒改成只提供給從未接種過的滿 6 個月至未滿 6 歲孩子。截至 12 月 21 日，接種逾 197 萬人次。
+  src:
+  - cdc-target
+  - dec22
+- text: Paxlovid、remdesivir 和 ensitrelvir 由政府公費提供，給有重症風險的病人，由醫師評估開立。2026 年 7 月時，Paxlovid 的庫存有 16.9 萬人份。
+  src:
+  - jul25
+  - tw-guide
+- text: 新冠併發重症是第四類法定傳染病。輕症從 2023 年 3 月 20 日起不用通報，所以現在的統計看的是重症人數和就診人次，不是全部感染人數。
+  src:
+  - cdc-intro
+research:
+- title: 家人確診後吃藥預防
+  stage: new
+  text: ensitrelvir（Xocova）的三期試驗收了 2,041 位確診者的家人，在 72 小時內開始用藥。10 天內得到新冠的比例是 2.9%，安慰劑組 9.0%，不良事件相近，兩組都沒有人因新冠住院或死亡。台灣 2026 年 11 月 11 日發給許可證，用於 12 歲以上密切接觸者的預防；治療用途不在這張許可證的適應症內。
+  src:
+  - scorpio-pep
+  - tfda
+- title: 用抗病毒藥治長新冠，沒有成功
+  stage: phase2
+  text: 有一種看法認為，長新冠是病毒躲在身體裡沒清乾淨。RECOVER-VITAL 試驗讓 964 位病人用較長時間的 Paxlovid 或安慰劑，認知、自律神經和運動耐受三組都沒有比較好。研究者認為要換別的方向。
+  src:
+  - recover-vital
+- title: 長新冠的腦霧，訓練和電刺激沒有幫助
+  stage: phase2
+  text: 腦霧指的是記憶和專注力變差。RECOVER-NEURO 試驗收了 328 位病人，比較線上認知訓練、加上復健課程，以及加上腦部微弱電刺激。十週後，每一組都進步一些，但沒有一種贏過對照組。這項試驗沒有發現和治療有關的嚴重不良事件。
+  src:
+  - recover-neuro
+- title: 新的口服抗病毒藥沒有縮短病程
+  stage: phase3
+  text: obeldesivir 的三期試驗收 1,955 位低風險病人，病毒量下降較多，但症狀緩解時間是 5.9 天對 6.0 天，沒有差別。受試者有 99.6% 體內已經有抗體。
+  src:
+  - oaktree
+genes:
+- symbol: ACE2
+  text: 做出細胞表面的 ACE2，正是新冠病毒進入細胞時抓住的「門把」。
+  src:
+  - ace2
+- symbol: TMPRSS2
+  text: 做出剪開棘蛋白的酵素。沒有這一刀，病毒比較難進入細胞，因此被當成藥物的目標研究。
+  src:
+  - ace2
+- symbol: LZTFL1
+  text: 位在 3 號染色體 3p21.31。帶有風險版本的人，呼吸衰竭的風險約 2 倍，可能和肺部細胞的反應有關。
+  src:
+  - lztfl1
+- symbol: HLA-B
+  text: 幫免疫系統辨認外來物。帶有 HLA-B*15:01 的人，感染後比較可能完全沒有症狀。
+  src:
+  - hla-b
+trials:
+  cond: COVID-19
+companies:
+- pfizer
+- moderna
+- biontech
+- gilead
+related:
+- influenza
+- pneumonia
+- ards
+- rsv
+- sepsis
+- myocarditis-pericarditis
+- venous-thromboembolism
+glossary:
+- mrna
+- vaccine
+- pcr
+- non-inferiority
+- placebo
+- control-group
+- tfda
+sources:
+- key: ace2
+  title: SARS-CoV-2 Cell Entry Depends on ACE2 and TMPRSS2 and Is Blocked by a Clinically Proven Protease Inhibitor
+  publisher: Cell
+  url: https://pubmed.ncbi.nlm.nih.gov/32142651/
+  type: paper
+  lang: en
+  published: '2020-03-05'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: who
+  title: Coronavirus disease (COVID-19)
+  publisher: 世界衛生組織（WHO）
+  url: https://www.who.int/news-room/fact-sheets/detail/coronavirus-disease-(covid-19)
+  type: government
+  lang: en
+  published: '2026-12-16'
+  accessed: '2026-12-25'
+- key: tw-guide
+  title: 新型冠狀病毒 SARS-CoV-2 感染臨床處置指引第三十版（1150913 起適用）
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/File/Get/yTEOEFAZpoFOmMaDXwoIhg
+  type: government
+  lang: zh-TW
+  published: '2026-09-13'
+  accessed: '2026-12-25'
+- key: cdc-intro
+  title: 疾病介紹（新冠併發重症）
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Category/Page/vleOMKqwuEbIMgqaTeXG8A
+  type: government
+  lang: zh-TW
+  published: '2020-04-27'
+  accessed: '2026-12-25'
+- key: who-long
+  title: Post COVID-19 condition (long COVID)
+  publisher: 世界衛生組織（WHO）
+  url: https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition-(long-covid)
+  type: government
+  lang: en
+  published: '2025-02-26'
+  accessed: '2026-12-25'
+- key: dec22
+  title: 出生年份為民國66年者 明年1月1日起可符合接種公費流感及新冠疫苗接種對象 已規劃歲末年終出遊且符合資格民眾亦請把握機會儘速接種
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Bulletin/Detail/Eh-eMo-_KXyj2EcEUY_kwA?typeid=9
+  type: government
+  lang: zh-TW
+  published: '2026-12-22'
+  accessed: '2026-12-25'
+- key: pj21
+  title: 世界衛生組織發布新冠病毒PJ.2.1變異株風險評估 呼籲民眾尤其是重症高風險族群 儘早接種新冠疫苗
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Bulletin/Detail/i5qc-f6mx-KOijFl_1AZnQ?typeid=9
+  type: government
+  lang: zh-TW
+  published: '2026-12-04'
+  accessed: '2026-12-25'
+- key: jul25
+  title: 新冠疫苗擴大全民接種延長至9月28日 尚有約44萬劑提供全民免費接種
+  publisher: 衛生福利部疾病管制署
+  url: https://www.mohw.gov.tw/cp-16-87261-1.html
+  type: government
+  lang: zh-TW
+  published: '2026-07-25'
+  accessed: '2026-12-25'
+- key: nidss
+  title: 傳染病統計資料查詢系統：新冠併發重症
+  publisher: 衛生福利部疾病管制署
+  url: https://nidss.cdc.gov.tw/nndss/disease?id=19SC
+  type: dataset
+  lang: zh-TW
+  published: '2026-12-25'
+  accessed: '2026-12-25'
+  note: 以「年」為單位查詢 2016 到 2026 年，2026 年資料截至 12 月 25 日。
+- key: paxlovid-label
+  title: openFDA：Paxlovid 美國仿單
+  publisher: 美國食品藥物管理局（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22PAXLOVID%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: panoramic
+  title: Oral Nirmatrelvir-Ritonavir for Covid-19 in Higher-Risk Outpatients
+  publisher: The New England Journal of Medicine
+  url: https://pubmed.ncbi.nlm.nih.gov/42019019/
+  type: paper
+  lang: en
+  published: '2026-04-23'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: 查 nirmatrelvir、remdesivir、ensitrelvir 的有效許可證與適應症。
+- key: recovery
+  title: Dexamethasone in Hospitalized Patients with Covid-19
+  publisher: The New England Journal of Medicine
+  url: https://pubmed.ncbi.nlm.nih.gov/32678530/
+  type: paper
+  lang: en
+  published: '2020-07-17'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: aug25
+  title: 115年秋冬公費首度導入加強型流感及新世代新冠疫苗 疫苗株全更新精準防護 疾管署呼籲流感新冠同時打「左流右新 護肺顧心」
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Bulletin/Detail/PdJqXvsZjg1Q5TA301JYpg?typeid=9
+  type: government
+  lang: zh-TW
+  published: '2026-08-25'
+  accessed: '2026-12-25'
+- key: ve2526
+  title: Interim Estimated Effectiveness of 2025-2026 COVID-19 Vaccines in Adults Using a Test-Negative Design
+  publisher: JAMA Network Open
+  url: https://pubmed.ncbi.nlm.nih.gov/42334917/
+  type: paper
+  lang: en
+  published: '2026-06-01'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: cdc-consent
+  title: 莫德納 XFG COVID-19 疫苗接種須知暨接種評估及意願書（中文版）
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/File/Get/2pK4mhmEfCRFsxW_3TsDkQ
+  type: government
+  lang: zh-TW
+  published: '2026-07-07'
+  accessed: '2026-12-25'
+- key: comirnaty-label
+  title: COMIRNATY Package Insert（2026–2027 年配方）
+  publisher: 美國食品藥物管理局（FDA）
+  url: https://www.fda.gov/media/151707/download
+  type: regulator
+  lang: en
+  published: 2026-08
+  accessed: '2026-12-25'
+- key: nextcove
+  title: 'Efficacy, immunogenicity, and safety of a next-generation mRNA-1283 COVID-19 vaccine compared with the mRNA-1273 vaccine (NextCOVE): results from a phase 3, randomised, observer-blind, active-controlled trial'
+  publisher: The Lancet Infectious Diseases
+  url: https://pubmed.ncbi.nlm.nih.gov/40639387/
+  type: paper
+  lang: en
+  published: '2025-07-07'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: cdc-target
+  title: 115-116年度COVID-19疫苗接種計畫實施對象(公費對象)
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Category/Page/2Fx-68M6m7mn8dDmLi_SwQ
+  type: government
+  lang: zh-TW
+  published: '2026-08-03'
+  accessed: '2026-12-25'
+- key: scorpio-pep
+  title: Ensitrelvir for Covid-19 Postexposure Prophylaxis in Household Contacts
+  publisher: The New England Journal of Medicine
+  url: https://pubmed.ncbi.nlm.nih.gov/42127390/
+  type: paper
+  lang: en
+  published: '2026-05-14'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: recover-vital
+  title: 'Nirmatrelvir-ritonavir targeting viral persistence in post-COVID-19 condition (long COVID) in the USA (RECOVER-VITAL): a randomised, double-blind, placebo-controlled, phase 2 trial'
+  publisher: The Lancet Infectious Diseases
+  url: https://pubmed.ncbi.nlm.nih.gov/42673984/
+  type: paper
+  lang: en
+  published: '2026-08-31'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: recover-neuro
+  title: 'Evaluation of Interventions for Cognitive Symptoms in Long COVID: A Randomized Clinical Trial'
+  publisher: JAMA Neurology
+  url: https://pubmed.ncbi.nlm.nih.gov/41212544/
+  type: paper
+  lang: en
+  published: '2026-01-01'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: oaktree
+  title: 'Efficacy and safety of obeldesivir in low-risk, non-hospitalised patients with COVID-19 (OAKTREE): a phase 3, randomised, double-blind, placebo-controlled study'
+  publisher: The Lancet Infectious Diseases
+  url: https://pubmed.ncbi.nlm.nih.gov/40675167/
+  type: paper
+  lang: en
+  published: '2025-07-14'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: lztfl1
+  title: Identification of LZTFL1 as a candidate effector gene at a COVID-19 risk locus
+  publisher: Nature Genetics
+  url: https://pubmed.ncbi.nlm.nih.gov/34737427/
+  type: paper
+  lang: en
+  published: '2021-11-04'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: hla-b
+  title: A common allele of HLA is associated with asymptomatic SARS-CoV-2 infection
+  publisher: Nature
+  url: https://pubmed.ncbi.nlm.nih.gov/37468623/
+  type: paper
+  lang: en
+  published: '2023-07-19'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-13
+  checkedBy: disease-checker-c
+  checkedOn: '2026-12-25'
+  notes: 刪去已遭期刊撤回的 fluvoxamine 試驗（2026 年 10 月撤回並重刊），改寫腦霧試驗；釐清重症族群的季別與 Paxlovid 新試驗的對照組；重查疾管署統計系統、處置指引第三十版與許可證。

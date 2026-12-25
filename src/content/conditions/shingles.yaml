@@ -1,0 +1,361 @@
+kind: disease
+nameZh: 帶狀疱疹
+nameEn: Shingles (herpes zoster)
+aliases:
+  - 皮蛇
+  - Herpes zoster
+  - 疱疹後神經痛
+  - 水痘帶狀疱疹病毒
+group: infection
+depth: full
+codes:
+  icd10:
+    - B02
+  orpha: []
+spot: m-full-nerves
+oneLiner: 小時候的水痘病毒在神經裡醒來，讓皮膚起水泡，常伴隨劇烈疼痛
+summary: 帶狀疱疹俗稱皮蛇。得過水痘的人，病毒會一輩子躲在神經節裡，等免疫力下降時再跑出來，沿著一條神經長出成片水泡，又痛又灼熱。年紀愈大愈容易得，2011 到 2020 年的健保資料顯示，台灣成人每千人每年約 7 到 8 人發作。皮疹出現 3 天內用抗病毒藥效果最好。最麻煩的後遺症是皮疹好了還持續疼痛。疫苗可以預防，但在台灣要自費，部分縣市有補助。
+mechanism:
+  text: 水痘痊癒後，病毒沒有離開身體，而是躲進脊髓旁的感覺神經節休眠。平常免疫細胞會看住它；年老、生病或用免疫抑制藥時，看守變弱，病毒就沿著神經往外跑到皮膚。所以疹子只長在身體一側，呈帶狀，剛好是那條神經管轄的範圍。神經受到刺激而變得過度敏感，才會痛得像電擊或火燒。
+  src:
+    - cdc-vac
+    - medline
+    - phn-review
+types:
+  - name: 一般帶狀疱疹
+    text: 水泡集中在軀幹或臉的一側，排成一條，通常 7 到 10 天結痂。疼痛往往比疹子早幾天出現。
+    src:
+      - medline
+  - name: 眼部帶狀疱疹
+    nameEn: Herpes zoster ophthalmicus
+    text: 病毒走三叉神經到額頭和眼睛周圍，可能引起角膜炎、虹膜炎，嚴重時失明。
+    src:
+      - cdc-vac
+      - zeds
+  - name: 耳部帶狀疱疹
+    text: 長在耳朵附近時，可能影響聽力、平衡，並讓同側的臉歪掉，可能是暫時的，也可能留下來。
+    src:
+      - medline
+  - name: 疱疹後神經痛
+    nameEn: Postherpetic neuralgia
+    text: 最常見的併發症。皮疹好了，原來的位置還一直痛，可能拖幾個月甚至幾年。約 5% 到 30% 以上的病人會遇到。
+    src:
+      - phn-review
+      - medline
+      - cdc-vac
+causes:
+  - text: 只有得過水痘的人才會發作。帶狀疱疹不會直接傳染給別人，但沒得過水痘的人碰到水泡液，可能會得水痘。
+    src:
+      - medline
+  - text: 年齡是最大的風險，50 歲以後明顯增加。長者，以及有免疫問題或慢性病的人，也比較容易出現併發症。
+    src:
+      - cdc-vac
+      - tw-burden
+  - text: 免疫力較弱的人風險高，包括 HIV 感染、癌症、糖尿病、慢性腎臟病、類風濕性關節炎，以及使用類固醇或免疫抑制藥的人。
+    src:
+      - cdc-vac
+      - medline
+  - text: 得過一次不代表不會再得，有些人會復發。
+    src:
+      - cdc-vac
+signs:
+  - text: 先是單側皮膚灼熱、刺痛或發癢，幾天後長出成片水泡。有些人還會發燒、頭痛、畏寒或腸胃不舒服。
+    src:
+      - medline
+  - text: 疹子長在額頭、眼睛或耳朵附近時，可能傷到視力或聽力，要儘快看醫師。
+    src:
+      - medline
+      - cdc-vac
+detection:
+  - text: 多數時候，醫師問病史、看皮疹的樣子和分布就能診斷。
+    src:
+      - medline
+  - text: 需要確認時，可以刮一點皮疹組織或採水泡液，送實驗室驗病毒。
+    src:
+      - medline
+  - text: 眼睛周圍有疹子的人，需要眼科檢查角膜和眼內有沒有發炎。
+    src:
+      - zeds
+      - cdc-vac
+numbers:
+  - label: 台灣成人帶狀疱疹發生率
+    value: 每千人每年 7.82 人
+    asOf: '2020'
+    src: tw-burden
+    note: 健保資料，18 歲以上；2011 年是 7.15 人
+    basis: study
+  - label: 全球 50 歲以上病例
+    value: 約 1,490 萬例
+    asOf: '2020'
+    src: phn-review
+    note: 估計 2030 年會增加到 1,910 萬例
+    basis: estimate
+  - label: 重組疫苗接種後約 11 年的保護力
+    value: 82.0%
+    asOf: '2025'
+    src: zoe-ltfu
+    note: 50 歲以上接種者，第 11 年當年的數字；對照組用早期試驗的安慰劑組推算
+    basis: study
+care:
+  - when: 皮疹剛出現
+    text: 儘快用口服抗病毒藥，最好在出疹 3 天內開始，可以縮短病程、減輕疼痛，也可能降低留下神經痛的機會。同時用止痛藥，保持患部乾淨並蓋住。
+    src:
+      - medline
+  - when: 侵犯眼睛
+    text: 要由眼科一起治療。北美和紐西蘭的 ZEDS 試驗讓 527 人在急性期後再吃一年低劑量抗病毒藥，12 個月時眼睛再發炎的比例是 28% 對 33%，沒有達到統計上的差別；到 18 個月才看得出差異（32% 對 40%）。
+    src:
+      - zeds
+  - when: 免疫力很低
+    text: 病毒可能擴散到全身或侵犯肺、腦，要提早就醫，必要時改用注射的抗病毒藥。
+    src:
+      - medline
+      - nhi-hz
+  - when: 皮疹好了還在痛
+    text: 改用治療神經痛的藥，例如 gabapentin 類、部分抗憂鬱藥或止痛貼片。效果不好時，再考慮肉毒桿菌素注射或神經刺激。
+    src:
+      - phn-review
+treatments:
+  - kind: drug
+    title: 口服抗病毒藥
+    text: acyclovir、valaciclovir 和 famciclovir 擋住病毒複製。出疹 3 天內開始效果最好，這也是健保的給付條件之一。它們能縮短發作，但不能把病毒從神經裡趕走。
+    src:
+      - medline
+      - nhi-hz
+  - kind: vaccine
+    title: 重組蛋白疫苗 Shingrix
+    text: 不含活病毒，免疫力低的人也能打。50 歲以上的三期試驗有 15,411 人，平均追蹤 3.2 年，疫苗組 6 人發病，安慰劑組 210 人，保護力 97.2%；70 歲以上約 90%。注射處疼痛、疲倦和發燒等短期反應很常見，較嚴重的反應有 17.0%（安慰劑組 3.2%），嚴重不良事件兩組相近。台灣已核准給 50 歲以上，以及 18 歲以上的高風險成人。
+    src:
+      - zoe50
+      - zoe70
+      - tfda
+  - kind: drug
+    title: 神經痛用藥
+    text: gabapentin 類藥物、三環抗憂鬱藥、duloxetine，以及含 lidocaine 或高濃度辣椒素的貼片，都列在疱疹後神經痛的第一線。目的是讓過度敏感的神經安靜下來，不是殺病毒。
+    src:
+      - phn-review
+  - kind: other
+    title: 介入性止痛
+    text: 藥物無效時，可以考慮肉毒桿菌素注射、脈衝式射頻或短期脊髓電刺激，屬於第二線。
+    src:
+      - phn-review
+taiwan:
+  - text: 疾病管制署建議 50 歲以上成人，以及 18 歲以上免疫功能低下的人接種重組蛋白疫苗，由醫師評估後自費施打。疫苗還沒納入全國公費，2025 年底估計光是 65 歲以上全打就要約 900 億元，成本效益評估預計 2026 年底完成。
+    src:
+      - cdc-vac
+      - udn-zoster
+  - text: 部分縣市自己出錢補助弱勢長者。例如屏東縣從 2026 年 11 月起，把補助年齡降到 50 歲，對象要設籍屏東、是低收或中低收入戶，而且有帶狀疱疹病史、重大傷病或免疫力較低。
+    src:
+      - cna-pt
+  - text: 健保給付口服抗病毒藥有條件，例如出疹三日內而且長在頭頸部或生殖器周圍、可能危及眼角膜，或病人免疫機能不全。
+    src:
+      - nhi-hz
+research:
+  - title: 疫苗能撐多久？能不能延後失智？
+    stage: phase3
+    text: 早期試驗的參加者已追到第 11 年，保護力仍約八成；延伸試驗要追到第 15 年，台灣也有試驗點。另外，威爾斯和加拿大比較生日只差一點點、能打和不能打疫苗的兩群人，發現能打的人失智診斷較少，威爾斯換算成打疫苗的人是 7 年少約 20%。這是觀察資料，用的是舊的活性減毒疫苗；2026 年的回顧認為證據確定性很低，還不能把疫苗當成預防失智的方法。
+    src:
+      - zoe-ltfu
+      - zoster101
+      - wales
+      - canada
+      - dem-review
+  - title: mRNA 疫苗
+    stage: phase3
+    text: 中國開發的 mRNA 帶狀疱疹疫苗正在進行三期試驗，預計收 18,000 位 40 歲以上的人，和安慰劑比較，2027 年才會有主要結果。在這之前，還不知道它能不能比現有疫苗更好。
+    src:
+      - mrna-hz
+  - title: 新機制的抗病毒藥
+    stage: phase3
+    text: amenamevir 攻擊病毒複製時用的另一個酵素。日本的三期試驗有 751 人，第 4 天停止長新水泡的比例是 81.1%，valaciclovir 組是 75.1%，效果不輸舊藥。台灣沒有許可證。
+    src:
+      - amena
+      - tfda
+genes:
+  - symbol: HCP5
+    text: 位在第 6 號染色體的免疫基因區。兩項歐美大型研究都發現，這一區的差異會影響誰比較容易得帶狀疱疹。
+    src:
+      - hcp5
+      - hla-hz
+trials:
+  cond: Herpes Zoster
+companies:
+  - gsk
+related:
+  - chickenpox
+  - herpes-simplex
+  - bells-palsy
+  - trigeminal-neuralgia
+  - alzheimers-disease
+  - keratitis
+glossary:
+  - vaccine
+  - immune-system
+  - mrna
+  - tfda
+  - nhi-taiwan
+sources:
+  - key: cdc-vac
+    title: 帶狀疱疹疫苗 (Zoster Vaccine)
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/Page/WzNj0ONng_AdPtlJc4XDhA
+    type: government
+    lang: zh-TW
+    published: '2023-06-14'
+    accessed: '2026-12-25'
+  - key: medline
+    title: Shingles
+    publisher: MedlinePlus（美國國家醫學圖書館）
+    url: https://medlineplus.gov/shingles.html
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: phn-review
+    title: 'Postherpetic Neuralgia: Mechanisms, Risk Factors, and Stratified Management-A Narrative Review'
+    publisher: CNS neuroscience & therapeutics
+    url: https://pubmed.ncbi.nlm.nih.gov/42377991/
+    type: paper
+    lang: en
+    published: 2026-07
+    accessed: '2026-12-25'
+  - key: tw-burden
+    title: 'Burden of herpes zoster in adults by age, sex, and underlying conditions in Taiwan: A retrospective cohort study, 2011-2020'
+    publisher: Human vaccines & immunotherapeutics
+    url: https://pubmed.ncbi.nlm.nih.gov/41211976/
+    type: paper
+    lang: en
+    published: 2025-12
+    accessed: '2026-12-25'
+  - key: zeds
+    title: 'Low-Dose Valacyclovir in Herpes Zoster Ophthalmicus: The Zoster Eye Disease Randomized Clinical Trial'
+    publisher: JAMA Ophthalmology
+    url: https://pubmed.ncbi.nlm.nih.gov/40048183/
+    type: paper
+    lang: en
+    published: '2025-04-01'
+    accessed: '2026-12-25'
+  - key: zoe50
+    title: Efficacy of an adjuvanted herpes zoster subunit vaccine in older adults
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/25916341/
+    type: paper
+    lang: en
+    published: '2015-05-28'
+    accessed: '2026-12-25'
+  - key: zoe70
+    title: Efficacy of the Herpes Zoster Subunit Vaccine in Adults 70 Years of Age or Older
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/27626517/
+    type: paper
+    lang: en
+    published: '2016-09-15'
+    accessed: '2026-12-25'
+  - key: zoe-ltfu
+    title: 'Final analysis of the ZOE-LTFU trial to 11 years post-vaccination: efficacy of the adjuvanted recombinant zoster vaccine against herpes zoster and related complications'
+    publisher: EClinicalMedicine
+    url: https://pubmed.ncbi.nlm.nih.gov/40630610/
+    type: paper
+    lang: en
+    published: 2025-05
+    accessed: '2026-12-25'
+  - key: zoster101
+    title: A Study on the Long-term Efficacy, Safety and Persistence of Immune Response of a Vaccine Against Herpes Zoster in Older Adults（NCT05371080）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05371080
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: wales
+    title: A natural experiment on the effect of herpes zoster vaccination on dementia
+    publisher: Nature
+    url: https://pubmed.ncbi.nlm.nih.gov/40175543/
+    type: paper
+    lang: en
+    published: 2025-05
+    accessed: '2026-12-25'
+  - key: canada
+    title: 'Herpes zoster vaccination and incident dementia in Canada: an analysis of natural experiments'
+    publisher: The Lancet Neurology
+    url: https://pubmed.ncbi.nlm.nih.gov/41579903/
+    type: paper
+    lang: en
+    published: 2026-02
+    accessed: '2026-12-25'
+  - key: dem-review
+    title: 'Herpes Zoster Vaccination and Dementia Risk: A Systematic Review of Natural Experiments and Cohort Evidence'
+    publisher: Vaccines
+    url: https://pubmed.ncbi.nlm.nih.gov/43083809/
+    type: paper
+    lang: en
+    published: '2026-11-13'
+    accessed: '2026-12-25'
+  - key: mrna-hz
+    title: Phase III Clinical Trial of Lyophilized Herpes Zoster mRNA Vaccine in Adults Aged 40 Years or Above（NCT07817108）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07817108
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: amena
+    title: 'Amenamevir, a novel helicase-primase inhibitor, for treatment of herpes zoster: A randomized, double-blind, valaciclovir-controlled phase 3 study'
+    publisher: The Journal of dermatology
+    url: https://pubmed.ncbi.nlm.nih.gov/28681394/
+    type: paper
+    lang: en
+    published: 2017-11
+    accessed: '2026-12-25'
+  - key: hla-hz
+    title: 'Unraveling the Immune Signature of Herpes Zoster: Insights Into the Pathophysiology and Human Leukocyte Antigen Risk Profile'
+    publisher: The Journal of infectious diseases
+    url: https://pubmed.ncbi.nlm.nih.gov/38195164/
+    type: paper
+    lang: en
+    published: '2024-09-23'
+    accessed: '2026-12-25'
+  - key: hcp5
+    title: Genetic variation in the HLA region is associated with susceptibility to herpes zoster
+    publisher: Genes and immunity
+    url: https://pubmed.ncbi.nlm.nih.gov/25297839/
+    type: paper
+    lang: en
+    published: '2015'
+    accessed: '2026-12-25'
+  - key: nhi-hz
+    title: 藥品給付規定 10.7.1.1 全身性抗疱疹病毒劑（健保署條文逐字轉載）
+    publisher: 事審救星（轉載衛生福利部中央健康保險署公告）
+    url: https://nhi.hematology.tw/d/10.7.1.1
+    type: other
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: udn-zoster
+    title: 帶狀皰疹疫苗納公費？疾管署評估經費恐破900億元
+    publisher: 聯合新聞網
+    url: https://udn.com/news/story/7266/9235204
+    type: news
+    lang: zh-TW
+    published: '2025-12-30'
+    accessed: '2026-12-25'
+  - key: cna-pt
+    title: 屏東擴大公費帶狀疱疹疫苗補助　下修至50歲
+    publisher: 中央社
+    url: https://cna.com.tw/news/aloc/202611090153.aspx
+    type: news
+    lang: zh-TW
+    published: '2026-11-09'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-14
+  checkedBy: disease-checker-c
+  checkedOn: '2026-12-25'
+  notes: 逐句核對論文摘要、健保條文與許可證；補清楚屏東縣補助條件與發生率年份，修順疫苗建議等處用字。

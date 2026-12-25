@@ -1,0 +1,146 @@
+kind: disease
+nameZh: 肺炎鏈球菌感染
+nameEn: Pneumococcal disease
+aliases: [肺炎球菌, 肺鏈, 侵襲性肺炎鏈球菌感染症, IPD]
+group: infection
+depth: short
+codes:
+  icd10: [J13, A40.3, G00.1]
+spot: m-torso-lungs
+picture: lungs
+oneLiner: 平常住在鼻咽的細菌，趁身體虛弱時引起肺炎、敗血症或腦膜炎
+summary: 肺炎鏈球菌常常躲在健康人的鼻子和喉嚨裡，不造成問題。當免疫力下降，或剛得過流感等呼吸道感染，它就可能跑進肺、血液或腦膜，造成重症。5 歲以下幼兒和 65 歲以上長者風險最高。疫苗是主要的預防方法，台灣 2026 年起把成人公費疫苗全面換成打一劑的新疫苗。
+mechanism:
+  text: 這種細菌外面包著一層多醣做的「莢膜」，它致病的能力主要來自這層莢膜。莢膜有 90 多種型別，大約 30 種會讓人生病。疫苗就是教身體認出常見型別的莢膜，所以疫苗名稱裡的「20 價」「21 價」，指的是涵蓋幾種型別。
+  src: [cdc-ipd, tw-guide-pcv]
+types:
+  - name: 非侵襲性感染
+    text: 細菌留在呼吸道，引起中耳炎、鼻竇炎或一般肺炎。
+    src: [tw-guide-pcv, cdc-ipd]
+  - name: 侵襲性感染（IPD）
+    nameEn: Invasive pneumococcal disease
+    text: 細菌進入血液、腦脊髓液等處，以肺炎、菌血症、敗血症和腦膜炎最常見，是法定傳染病。
+    src: [cdc-ipd, tw-guide-pcv]
+causes:
+  - text: 經由飛沫或接觸口鼻分泌物傳染，通常要長時間或密切接觸。年紀很小或很大、有慢性病、免疫力差、脾臟功能不全的人容易變成重症。
+    src: [cdc-ipd, cdc-pcv]
+signs:
+  - text: 肺炎會發燒、畏寒、咳嗽、胸痛、呼吸急促；腦膜炎會頭痛、頸部僵硬、嘔吐、意識不清或抽搐。孩子得病後，可能留下聽力受損或癲癇等後遺症。
+    src: [cdc-ipd]
+detection:
+  - text: 從血液、腦脊髓液或痰液培養出細菌，再測試對哪些抗生素有效。
+    src: [cdc-ipd, tw-ccpd]
+numbers:
+  - label: 台灣侵襲性感染確定病例
+    value: 239 例，其中 30 人死亡
+    asOf: "2026-11-09"
+    src: cdc-ipd-nov
+    basis: official
+    note: 2026 年 1 月到 11 月 9 日；約一半是 65 歲以上。2025 年同期是 297 例，全年 349 例。疾管署統計系統到 12 月 25 日累計 278 例
+  - label: 65 歲以上長者完成接種的比例
+    value: 40.9%
+    asOf: "2026-11-09"
+    src: cdc-ipd-nov
+    basis: official
+    note: 換成一劑新疫苗前是 32%
+treatments:
+  - kind: vaccine
+    title: 結合型疫苗
+    text: 幼兒公費施打 13 價疫苗。成人用的 20 價和 21 價疫苗涵蓋更多型別。2,356 名 50 歲以上成人的試驗比較兩者：對共同的 10 種型別，21 價的抗體反應不輸 20 價；對只有 21 價才有的 11 種型別，有 10 種明顯較高。接種後不適的比例是 58% 對 66%。
+    src: [cdc-ipd-nov, v116]
+  - kind: drug
+    title: 抗生素
+    text: 肺炎病情較輕時可用青黴素類；嚴重時用第三代頭孢子素或 vancomycin，腦膜炎則兩種併用，等檢驗結果出來再調整。台灣長庚體系的研究發現，2024 年非 13 價疫苗型別的菌株有 59.7% 對青黴素敏感性不足。
+    src: [cdc-ipd, tw-ccpd]
+taiwan:
+  - text: 公費對象是 65 歲以上長者、55–64 歲原住民，以及 19–64 歲高風險者（例如脾臟功能缺損、免疫不全、器官移植），可選 20 價或 21 價疫苗。5 歲以下幼兒常規接種 13 價疫苗。
+    src: [cdc-ipd-nov, cdc-pcv]
+  - text: 侵襲性感染是第四類法定傳染病。疫苗壓下常見型別後，其他型別會補上來：2019–2024 年台灣四家長庚醫院的菌株，13 價疫苗只涵蓋 24.8%，20 價 36.4%，21 價 78.2%。
+    src: [nidss-ipd, tw-ccpd]
+research:
+  - title: 涵蓋 31 種型別的疫苗
+    stage: phase3
+    text: VAX-31 比現有疫苗多涵蓋約 10 種型別。美國一項 4,049 人的三期試驗，主要讓 50 歲以上成人分別接種 VAX-31、21 價或 20 價疫苗，比較一個月後的抗體。試驗在 2026 年 9 月完成主要資料收集，登錄網站上還沒有結果。它量的是抗體，不是直接看少了多少人生病。
+    src: [vax31]
+trials:
+  cond: '"pneumococcal infection" OR "pneumococcal disease"'
+companies: [pfizer, merck-msd]
+related: [pneumonia, meningitis-encephalitis, sepsis, otitis-media, influenza, antibiotic-resistance]
+glossary: [vaccine, non-inferiority, surrogate-endpoint]
+sources:
+  - key: cdc-ipd
+    title: "侵襲性肺炎鏈球菌感染症：疾病介紹"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/MEYvHLbHiWOcLfQKKF6dpw"
+    type: government
+    lang: zh-TW
+    published: "2018-12-12"
+    accessed: "2026-12-25"
+  - key: tw-guide-pcv
+    title: "Recommendations and guidance for pneumococcal vaccination for adults in Taiwan"
+    publisher: "Journal of Microbiology, Immunology and Infection"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41991405/"
+    type: paper
+    lang: en
+    published: "2026-04-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: cdc-pcv
+    title: "成人公費肺炎鏈球菌疫苗自2026年8月10日起全面升級為20價或21價新型疫苗 接種「1劑搞定」"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/vwMq9VkXIaV7FHyJgpk-5w?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2026-07-28"
+    accessed: "2026-12-25"
+  - key: tw-ccpd
+    title: "Post-COVID-19 epidemiology of pneumococcal disease in Taiwan: escalating serotype replacement and antimicrobial resistance in all ages"
+    publisher: "Biomedical Journal"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42214469/"
+    type: paper
+    lang: en
+    published: "2026-05-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: cdc-ipd-nov
+    title: "長者公費肺炎鏈球菌疫苗政策奏效 今年個案數和死亡雙創新低 「世界肺炎日」籲6成未接種長者儘速接種"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/WbcJELHHghLEXDcmoH9ixQ?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2026-11-10"
+    accessed: "2026-12-25"
+  - key: v116
+    title: "Safety, tolerability, and immunogenicity of an adult pneumococcal conjugate vaccine, V116 (STRIDE-3): a randomised, double-blind, active comparator controlled, international phase 3 trial"
+    publisher: "The Lancet Infectious Diseases"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38964361/"
+    type: paper
+    lang: en
+    published: "2024-07-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nidss-ipd
+    title: "傳染病統計資料查詢系統：侵襲性肺炎鏈球菌感染症確定病例"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://nidss.cdc.gov.tw/nndss/disease?id=0412"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-25"
+    accessed: "2026-12-25"
+    note: "查詢條件：全國、按年、2015–2026 年；當年數字會再更新"
+  - key: vax31
+    title: "Safety, Tolerability, and Immunogenicity of VAX-31 in Adults ≥50 Years With Immunobridging to Adults 18-49（NCT07284654）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07284654"
+    type: registry
+    lang: en
+    published: "2026-10-16"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-12
+  checkedBy: disease-checker-d
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源，並以疾管署統計系統核對病例數；補上 2025 全年與 2026 年累計病例，改正抗生素使用情況與疫苗試驗結果的說法"

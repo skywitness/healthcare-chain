@@ -1,0 +1,363 @@
+kind: disease
+nameZh: 呼吸道融合病毒感染
+nameEn: Respiratory syncytial virus (RSV) infection
+aliases: [RSV, 呼吸道細胞融合病毒, 呼吸道合胞病毒]
+group: infection
+depth: full
+codes:
+  icd10: [B97.4, J12.1, J20.5, J21.0]
+spot: m-torso-lungs
+picture: lungs-airways
+oneLiner: 多半像感冒，但會讓小嬰兒和長輩的下呼吸道嚴重發炎
+summary: 呼吸道融合病毒（RSV）很常見，幾乎每個孩子兩歲前都感染過，之後還會重複感染。大多數人像感冒，一兩週自己好；六個月以下的嬰兒、長輩和有心肺疾病的人可能變成細支氣管炎或肺炎。目前沒有好用的抗病毒藥，治療以支持照護為主。2023 年以後的進步在預防：嬰兒可以打長效抗體，長輩和孕婦可以打疫苗。這些在台灣都已核准，但大多要自費。
+mechanism:
+  text: 病毒表面有一種「融合蛋白」，幫它鑽進呼吸道細胞。多數感染停在鼻子和喉嚨；如果往下走到肺部最細的氣道，就會發炎，讓人喘不過氣、血中氧氣不足，六個月以下的嬰兒最容易這樣。新的疫苗和長效抗體 nirsevimab，瞄準的就是這個蛋白還沒變形之前的樣子。
+  src: [who, mlp, vrbpac]
+types:
+  - name: 上呼吸道感染
+    nameEn: Upper respiratory tract infection
+    text: 流鼻水、喉嚨痛、發燒，和一般感冒很難分辨。大多數感染停在這個階段。
+    src: [who]
+  - name: 細支氣管炎
+    nameEn: Bronchiolitis
+    text: 肺部最細的氣道發炎，是嬰幼兒住院的常見原因。
+    src: [mlp, tw-infant-rec]
+  - name: 肺炎
+    nameEn: Pneumonia
+    text: 感染進到肺部。長輩和免疫力差的人也會發生，還可能讓原有的心臟病或肺病惡化。
+    src: [mlp, who]
+causes:
+  - text: 經由咳嗽、打噴嚏的飛沫傳染，也會透過親吻，或摸到沾有病毒的東西再摸口鼻而感染。
+    src: [mlp]
+  - text: 病人通常有 3 到 8 天會傳染給別人；嬰兒和免疫力差的人可能長達 4 週。
+    src: [mlp]
+  - text: 嬰兒，尤其是六個月以下的，最容易變成重症。早產、先天性心臟病和慢性肺病會再提高風險。
+    src: [who, mlp]
+  - text: 台大醫院 2008 到 2018 年有 1,985 人次因 RSV 住院，3.3% 需要插管使用呼吸器。未滿一個半月，或有心血管疾病、先天或遺傳疾病的孩子風險較高。
+    src: [ntuh]
+  - text: 成人方面，65 歲以上、有慢性心臟病或肺病、免疫力差的人比較容易重症。
+    src: [mlp]
+signs:
+  - text: 感染後約 4 到 7 天開始流鼻水、喉嚨痛、咳嗽、發燒、胃口變差，接著可能出現喘鳴聲。
+    src: [who, mlp]
+  - text: 很小的嬰兒可能沒有這些表現，只有躁動、活動力變差和呼吸費力。
+    src: [mlp]
+  - text: 往下呼吸道走時，會呼吸急促、喘不過氣，嚴重時血中氧氣不足。疾管署提醒，呼吸困難、發紺或意識改變等危險徵兆要立即就醫。
+    src: [who, tcdc-news]
+detection:
+  - text: 症狀和其他急性呼吸道病毒感染很像，光看症狀很難分辨。要確定是 RSV，得用鼻腔檢體化驗，最準的是核酸檢測（PCR）。
+    src: [mlp, tw-adult-review]
+  - text: 症狀輕的人通常不必驗。多半是病情重、需要住院，才會驗病毒、照胸部 X 光，並看血中氧氣。
+    src: [mlp]
+  - text: 台灣專家指出，長輩很少接受 RSV 檢驗，一來健保給付有限制，二來驗出來也沒有專門的藥，所以病例被低估。
+    src: [tw-older]
+numbers:
+  - label: 台灣未滿一歲嬰兒每年因 RSV 住院的比例
+    value: 約 0.95% 到 1.71%
+    asOf: "2020"
+    src: tw-nhi
+    basis: study
+    note: 健保資料，2009 年最低、2020 年最高；一到五歲明顯較低
+  - label: 全球五歲以下因 RSV 死亡人數
+    value: 每年約 10 萬人
+    asOf: 2025-12-19
+    src: who
+    basis: official
+    note: 世界衛生組織的估計，97% 發生在中低收入國家；住院約 360 萬人次
+  - label: 台灣流行的季節
+    value: 全年都有，多數年份有 2 到 3 波
+    asOf: "2020"
+    src: tw-nhi
+    basis: study
+    note: 五歲以下住院資料；和溫帶國家集中在秋冬不同
+care:
+  - when: 輕症
+    text: 多半一到兩週自己好。重點是補充水分、讓孩子舒服，退燒止痛藥由醫師或藥師建議。美國衛教提醒不要給兒童阿斯匹靈，四歲以下也不要給咳嗽藥。
+    src: [mlp]
+  - when: 住院的嬰幼兒
+    text: 以支持照護為主：抽吸鼻腔分泌物、打點滴補水、給氧氣。最嚴重時用呼吸器幫忙呼吸，等身體自己清除病毒。
+    src: [who, mlp]
+  - when: 長輩與慢性病人
+    text: 同樣是支持照護，並處理被感染帶動惡化的心臟病和肺病。
+    src: [who, tw-adult-review]
+  - when: 還沒感染的高風險者
+    text: 靠預防。嬰兒有兩條路：媽媽懷孕後期打疫苗，把抗體傳給胎兒；或寶寶出生後直接打長效抗體。長輩則打疫苗。
+    src: [who, tcdc-vac, tcdc-mab]
+treatments:
+  - kind: supportive
+    title: 氧氣、水分與呼吸支持
+    text: 目前的標準做法，讓身體有時間自己清除病毒。舊的抗病毒藥 ribavirin 吸入劑在美國仍核准用於重症嬰兒，但使用麻煩，還可能危及胎兒，所以很少用；在台灣的吸入劑許可證都已註銷。
+    src: [who, vrbpac, tfda]
+  - kind: drug
+    title: 嬰兒長效抗體 nirsevimab
+    text: 直接給寶寶現成的抗體，能撐過一個流行季。它不是疫苗，也不能治療已經發生的感染。整理 17 項真實世界研究，因 RSV 住院減少約 81%。台灣核准用於一歲以下嬰兒，以及一到兩歲的重症高風險幼兒，目前自費。常見反應是皮疹和注射處疼痛。
+    src: [tfda, thorax, tcdc-mab]
+  - kind: drug
+    title: 每月一次的抗體 palivizumab
+    text: 較早的抗體，效果短，流行季要每月注射。台灣健保只給付未滿 36 週出生的早產兒、35 週以下早產又合併慢性肺病的嬰兒，以及有嚴重先天性心臟病的一歲以下嬰兒。
+    src: [nhi-pali, tcdc-mab]
+  - kind: vaccine
+    title: 孕婦疫苗
+    text: Abrysvo 在懷孕後期接種，保護寶寶到出生後約六個月。18 國、約 7,400 名孕婦的試驗中，寶寶出生 90 天內的重症比安慰劑組少 82%，180 天內少 69%，兩組的不良事件比例相近。2026 年的整理沒有發現早產增加。台灣已核准，自費。
+    src: [matisse, jama-2026, tfda]
+  - kind: vaccine
+    title: 長輩疫苗
+    text: 台灣核准三種：Arexvy 用於 50 歲以上，Abrysvo 和 mRNA 疫苗 mResvia 用於 60 歲以上；三種也都可用於年滿 18 歲、重症風險較高的成人。常見反應是注射處疼痛、頭痛和肌肉痛。英國 75 到 79 歲長者接種 Abrysvo 後，每百萬劑約多 23 例格林－巴利症候群（一種少見的神經發炎），美國仿單也加了警語。
+    src: [tfda, tcdc-vac, gbs-uk, fda-gbs]
+taiwan:
+  - text: RSV 不是法定傳染病，疾管署用實驗室監測掌握流行情形。2026 年 12 月，它和流感、腺病毒等同時在社區流行。
+    src: [tcdc-list, tcdc-news]
+  - text: 疾管署把 RSV 疫苗和 nirsevimab 列為自費項目。建議有需要的對象包括 75 歲以上、60 到 74 歲的高危險群、懷孕 28 到 36 週的孕婦，以及一歲以下嬰兒。
+    src: [tcdc-vac, tcdc-mab]
+  - text: 健保從 2010 年 12 月開始給付高風險嬰兒的 palivizumab，規定最近一次在 2025 年 6 月修訂。台大醫院的資料顯示，給付後重症的比例下降。
+    src: [nhi-pali, ntuh]
+research:
+  - title: 第二種嬰兒長效抗體
+    stage: new
+    text: clesrovimab 打一次就能撐過一個流行季。3,614 名健康嬰兒的三期試驗中，因 RSV 住院比安慰劑組少 84%，需要就醫的下呼吸道感染少 60%，嚴重不良事件比例相近。美國 2025 年 6 月、歐盟 2026 年 4 月核准，台灣還沒有。
+    src: [clever, mmwr-cles, ema-enf, tfda]
+  - title: 口服抗病毒藥
+    stage: phase3
+    text: ziresovir 擋住病毒進入細胞。中國的三期試驗中，244 名住院嬰幼兒用藥兩天後，症狀分數比安慰劑組多降 0.8 分（滿分 12 分），副作用以腹瀉較多。另一種藥 zelicapavir 讓病毒無法複製，2026 年底正在美國收案，預計 860 名高風險成人，屬於二／三期試驗。兩種都還沒在台灣核准。
+    src: [ziresovir, zires-mech, zelicapavir, tfda]
+  - title: 長輩疫苗能不能減少住院
+    stage: new
+    text: 核准前的試驗證明能少生病，但能不能少住院，資料有限。丹麥把 131,379 名 60 歲以上民眾隨機分組，一個冬天下來，接種 Abrysvo 的一組有 3 人因 RSV 住院，沒接種的一組 18 人，少了 83%；嚴重不良事件比例相近。兩組住院的實際人數都很少。保護力過一年後會不會下降，研究結果還不一致。
+    src: [dan-rsv, jama-2026]
+  - title: 給嬰兒直接打疫苗曾經踩煞車
+    stage: phase1
+    text: 1960 年代的舊疫苗反而讓孩子病得更重。2024 年，兩種 mRNA 疫苗在 5 到 8 個月大的嬰兒身上也出現警訊：低劑量組 40 人有 5 人重症，安慰劑組 20 人有 1 人，試驗因此暫停。原因還沒查清楚，所以目前嬰兒靠抗體，不靠疫苗。
+    src: [vrbpac]
+  - title: 抗體的保護能延續多久
+    stage: new
+    text: 西班牙加利西亞追蹤 12,492 名嬰兒，94% 打了 nirsevimab。和往年相比，RSV 住院在第一個流行季少 86%，第二季還少 55%，沒有出現「把病延後」的現象。這是和歷史資料比較，不是隨機試驗，經費來自藥廠。
+    src: [galicia]
+trials:
+  cond: '"Respiratory Syncytial Virus Infections" OR "Respiratory Syncytial Virus"'
+companies: [pfizer, gsk, moderna, sanofi, astrazeneca, merck-msd]
+related: [pneumonia, acute-bronchitis, asthma, influenza, covid-19, preterm-birth, congenital-heart-disease, guillain-barre-syndrome]
+glossary: [vaccine, antibody, monoclonal-antibody, mrna, pcr, placebo, real-world-evidence, side-effect]
+sources:
+  - key: who
+    title: "Respiratory syncytial virus (RSV)"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/respiratory-syncytial-virus-(rsv)"
+    type: government
+    lang: en
+    published: "2025-12-19"
+    accessed: "2026-12-25"
+  - key: mlp
+    title: "Respiratory Syncytial Virus Infections"
+    publisher: "美國國家醫學圖書館 MedlinePlus"
+    url: "https://medlineplus.gov/respiratorysyncytialvirusinfections.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: vrbpac
+    title: "VRBPAC Briefing Document: Considerations for Respiratory Syncytial Virus (RSV) Vaccine Safety in Pediatric Populations"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://www.fda.gov/media/184301/download"
+    type: regulator
+    lang: en
+    published: "2024-12-12"
+    accessed: "2026-12-25"
+  - key: tw-infant-rec
+    title: "Recommendation for immune prophylaxis of respiratory syncytial virus infection in children（台灣）"
+    publisher: "Journal of Microbiology, Immunology and Infection（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40032543/"
+    type: paper
+    lang: en
+    published: "2025-02-26"
+    accessed: "2026-12-25"
+  - key: ntuh
+    title: "Risk Factors for Severe Respiratory Syncytial Virus Infection in Hospitalized Children（台大醫院）"
+    publisher: "Pediatric Infectious Disease Journal（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38295229/"
+    type: paper
+    lang: en
+    published: "2024-01-31"
+    accessed: "2026-12-25"
+  - key: tcdc-news
+    title: "網傳「感染新病毒」 疾管署澄清未偵測到新病毒 目前為多種呼吸道病原體同時流行"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/BQQpLHWTQB_13rCLMndqIw?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2026-12-10"
+    accessed: "2026-12-25"
+  - key: tw-adult-review
+    title: "Respiratory syncytial virus infection in adults: Clinical manifestations, outcomes, and vaccines"
+    publisher: "Journal of the Chinese Medical Association（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42311194/"
+    type: paper
+    lang: en
+    published: "2026-06-19"
+    accessed: "2026-12-25"
+  - key: tw-older
+    title: "Burden of respiratory syncytial virus in older adults in Taiwan: An expert perspective on knowledge gaps"
+    publisher: "Journal of Microbiology, Immunology and Infection（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38839543/"
+    type: paper
+    lang: en
+    published: "2024-05-30"
+    accessed: "2026-12-25"
+  - key: tw-nhi
+    title: "Respiratory Syncytial Virus Outbreak in Infants and Young Children during COVID-19 Pandemic in Taiwan"
+    publisher: "Children (Basel)（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37189878/"
+    type: paper
+    lang: en
+    published: "2023-03-28"
+    accessed: "2026-12-25"
+  - key: tcdc-vac
+    title: "呼吸道細胞融合病毒疫苗（RSV Vaccine）"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/HMYG9wwEPFHjjpE8D6R31Q"
+    type: government
+    lang: zh-TW
+    published: "2026-01-16"
+    accessed: "2026-12-25"
+  - key: tcdc-mab
+    title: "呼吸道細胞融合病毒單株抗體（RSV Monoclonal Antibody）"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/9GHyEWeyrfP65vjWpVjYYA"
+    type: government
+    lang: zh-TW
+    published: "2026-01-16"
+    accessed: "2026-12-25"
+  - key: tcdc-list
+    title: "傳染病介紹：法定傳染病分類"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Disease/Index"
+    type: government
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: thorax
+    title: "Real-world effectiveness and safety of nirsevimab, RSV maternal vaccine and RSV vaccines for older adults: a living systematic review and meta-analysis"
+    publisher: "Thorax（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40930981/"
+    type: paper
+    lang: en
+    published: "2025-10-15"
+    accessed: "2026-12-25"
+  - key: nhi-pali
+    title: "藥品給付規定 8.2.8 Palivizumab（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/8.2.8"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: matisse
+    title: "Bivalent Prefusion F Vaccine in Pregnancy to Prevent RSV Illness in Infants"
+    publisher: "New England Journal of Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37018474/"
+    type: paper
+    lang: en
+    published: "2023-04-05"
+    accessed: "2026-12-25"
+  - key: jama-2026
+    title: "RSV Immunization Effectiveness and Safety for the 2026-2027 Respiratory Season"
+    publisher: "JAMA（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42684247/"
+    type: paper
+    lang: en
+    published: "2026-12-01"
+    accessed: "2026-12-25"
+  - key: gbs-uk
+    title: "Assessing the risk of Guillain-Barré syndrome in older adults after bivalent RSV pre-F vaccination in England"
+    publisher: "Nature Communications（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41381510/"
+    type: paper
+    lang: en
+    published: "2025-12-11"
+    accessed: "2026-12-25"
+  - key: fda-gbs
+    title: "FDA Requires Guillain-Barré Syndrome (GBS) Warning in the Prescribing Information for RSV Vaccines Abrysvo and Arexvy"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://www.fda.gov/safety/medical-product-safety-information/fda-requires-guillain-barre-syndrome-gbs-warning-prescribing-information-rsv-vaccines-abrysvo-and"
+    type: regulator
+    lang: en
+    published: "2025-01-07"
+    accessed: "2026-12-25"
+  - key: clever
+    title: "Clesrovimab for Prevention of RSV Disease in Healthy Infants"
+    publisher: "New England Journal of Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40961446/"
+    type: paper
+    lang: en
+    published: "2025-09-17"
+    accessed: "2026-12-25"
+  - key: ema-enf
+    title: "Enflonsia"
+    publisher: "歐洲藥品管理局（EMA）"
+    url: "https://www.ema.europa.eu/en/medicines/human/EPAR/enflonsia"
+    type: regulator
+    lang: en
+    published: "2026-04-22"
+    accessed: "2026-12-25"
+  - key: ziresovir
+    title: "Ziresovir in Hospitalized Infants with Respiratory Syncytial Virus Infection"
+    publisher: "New England Journal of Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39321361/"
+    type: paper
+    lang: en
+    published: "2024-09-26"
+    accessed: "2026-12-25"
+  - key: zelicapavir
+    title: "A Study to Investigate the Efficacy and Safety of Zelicapavir Compared With Placebo in Adults With RSV Who Are at High Risk for Severe Disease"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07908381"
+    type: registry
+    lang: en
+    published: "2026-12-04"
+    accessed: "2026-12-25"
+  - key: dan-rsv
+    title: "RSV Prefusion F Vaccine for Prevention of Hospitalization in Older Adults"
+    publisher: "New England Journal of Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40888695/"
+    type: paper
+    lang: en
+    published: "2025-08-30"
+    accessed: "2026-12-25"
+  - key: galicia
+    title: "Impact of universal nirsevimab prophylaxis in infants on hospital and primary care outcomes across two respiratory syncytial virus seasons in Galicia, Spain (NIRSE-GAL)"
+    publisher: "The Lancet Infectious Diseases（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41539320/"
+    type: paper
+    lang: en
+    published: "2026-01-12"
+    accessed: "2026-12-25"
+  - key: mmwr-cles
+    title: "Use of Clesrovimab for Prevention of Severe RSV-Associated Lower Respiratory Tract Infections in Infants: Recommendations of the ACIP, United States, 2025"
+    publisher: "MMWR（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40880502/"
+    type: paper
+    lang: en
+    published: "2025-08-28"
+    accessed: "2026-12-25"
+  - key: zires-mech
+    title: "Molecular mechanism of ziresovir targeting the fusion glycoprotein of respiratory syncytial virus"
+    publisher: "PLoS Pathogens（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41576151/"
+    type: paper
+    lang: en
+    published: "2026-01-23"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-15
+  checkedBy: disease-checker-d
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源；改正三種長輩疫苗在台灣核准的年齡、健保給付的早產週數，刪去來源沒有的氣道說明，補上安全性結果"

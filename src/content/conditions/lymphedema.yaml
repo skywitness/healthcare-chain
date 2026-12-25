@@ -1,0 +1,148 @@
+kind: disease
+nameZh: 淋巴水腫
+nameEn: Lymphedema
+aliases: ["淋巴腫", "乳癌術後淋巴水腫", "象皮病"]
+group: heart-vessel
+depth: short
+codes: { icd10: ["I89.0", "I97.2", "Q82.0"] }
+spot: m-torso-lymph
+picture: lymph
+oneLiner: "淋巴液排不掉，手或腳長期腫脹"
+summary: "淋巴管負責回收組織裡多餘的液體。淋巴結被切除或淋巴管受傷後，液體積在手或腳，造成持續腫脹。常見的情況是癌症手術或放射治療之後，尤其是乳癌。它多半需要終身照顧，壓力治療和復健是基礎，手術只用在部分病人。"
+mechanism:
+  text: "含有蛋白質的淋巴液留在組織裡，會引來免疫細胞發炎。時間久了，組織變硬、脂肪堆積，腫脹就更難消，也更容易感染。"
+  src: [pdq-lymph]
+types:
+  - name: 次發性
+    nameEn: Secondary lymphedema
+    text: "由手術、放射治療、腫瘤、外傷或感染造成。寄生蟲引起的淋巴絲蟲病也是原因之一。"
+    src: [mlp-lymph]
+  - name: 原發性
+    nameEn: Primary lymphedema
+    text: "天生淋巴管發育不全，較少見，例如 Milroy 病。"
+    src: [mlp-lymph, mlg-milroy]
+causes:
+  - text: "切除的淋巴結越多、淋巴結接受過放射治療、體重過重和傷口感染，風險越高。只做前哨淋巴結切片的人，比做腋下淋巴結廓清的人少見。"
+    src: [pdq-lymph]
+signs:
+  - text: "手或腳持續腫脹、沉重。早期的腫脹會自己消退，之後組織逐漸變硬、變粗。患部容易發生蜂窩性組織炎，也就是皮膚的細菌感染，需要盡快就醫。"
+    src: [mlp-lymph, pdq-lymph, lymph-tw]
+detection:
+  - text: "醫師比較兩側的粗細，摸組織的軟硬，問抬高後會不會消。需要時用淋巴管攝影、電腦斷層或磁振造影，也要排除深部靜脈栓塞、腫瘤和感染等其他原因。"
+    src: [mlp-lymph, pdq-lymph]
+numbers:
+  - label: 台灣乳癌術後出現淋巴水腫的比例
+    value: "5.4%"
+    asOf: "2014"
+    src: lymph-tw
+    basis: study
+    note: "2004～2014 年健保資料，100,301 位病人，發生時間中位數 1.3 年。健保資料只算到有就醫診斷的人；美國國家癌症研究所引用的系統性回顧，乳癌病人約 21%。"
+  - label: 有淋巴水腫者發生蜂窩性組織炎的比例
+    value: "12.7%"
+    asOf: "2014"
+    src: lymph-tw
+    basis: study
+    note: "同一份研究，平均追蹤約 4.8 年；沒有淋巴水腫的人是 2.7%。"
+treatments:
+  - kind: supportive
+    title: 綜合退腫治療
+    text: "包括繃帶或壓力衣、徒手淋巴引流、運動和皮膚照護，由醫師和治療師指導。它是目前的標準治療，能減輕腫脹，但不一定擋得住病情變重，通常要長期維持。"
+    src: [mlp-lymph, lymph-trial]
+  - kind: surgery
+    title: 淋巴顯微手術
+    text: "把淋巴管接到旁邊的小靜脈，或移植帶血管的淋巴結，讓淋巴液重新流動。較適合早期病人，術後仍要復健。加上手術會不會比只做綜合退腫治療更好，要看國際隨機試驗 LYMPH，預計收 280 人，結果還沒公布。"
+    src: [mlp-lymph, pdq-lymph, lymph-trial]
+  - kind: surgery
+    title: 抽脂或切除組織
+    text: "長期水腫後，脂肪增生會讓手腳一直粗大，這時可以考慮抽掉多餘的脂肪，有些人還要切除多出來的皮膚。手術後仍要穿壓力衣。"
+    src: [mlp-lymph, pdq-lymph]
+research:
+  - title: 切除淋巴結時當場重建
+    stage: phase3
+    text: "癌症手術切除淋巴結的同時，就把斷掉的淋巴管接到靜脈。2026 年的分析合併 17 項、2,261 人的研究，做了重建的人 12.5% 出現水腫，沒做的是 24.2%。不過多數研究不是隨機分組，效果可能被高估。美國一項 180 人的隨機試驗還在追蹤。"
+    src: [ilr-meta, nct-ilr]
+  - title: 用 mRNA 修復淋巴管
+    stage: phase1
+    text: "現有治療能控制症狀，但不能治好淋巴水腫。法國土魯斯大學醫院從 2026 年 11 月開始小型的一／二期試驗，注射 mRNA 製劑，希望恢復淋巴管內壁和周圍脂肪組織的功能。預計只收 9 人，沒有對照組，先看安不安全。"
+    src: [nct-mrna]
+genes:
+  - symbol: FLT4
+    text: "做出淋巴管生長需要的受體 VEGFR-3。它的變化會造成部分 Milroy 病，出生時或嬰兒期小腿和腳就水腫。"
+    src: [mlg-milroy]
+trials: { cond: "Lymphedema" }
+related: [breast-cancer, cervical-cancer, varicose-veins, cellulitis, parasitic-worms]
+glossary: [mrna, randomization, clinical-trial]
+sources:
+  - key: pdq-lymph
+    title: "Lymphedema (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/about-cancer/treatment/side-effects/lymphedema/lymphedema-hp-pdq"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlp-lymph
+    title: "Lymphatic obstruction: MedlinePlus Medical Encyclopedia"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/ency/article/001117.htm"
+    type: government
+    lang: en
+    published: "2025-01-01"
+    accessed: "2026-12-25"
+  - key: mlg-milroy
+    title: "Milroy disease: MedlinePlus Genetics"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/milroy-disease/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: lymph-tw
+    title: "Breast cancer-related lymphedema correlated with incidence of cellulitis and mortality"
+    publisher: "Journal of Surgical Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35960614/"
+    type: paper
+    lang: en
+    published: "2022-08-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: lymph-trial
+    title: "The LYMPH trial: comparing microsurgical with conservative treatment for chronic breast cancer-associated lymphoedema"
+    publisher: "BMJ Open"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39961719/"
+    type: paper
+    lang: en
+    published: "2025-02-17"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ilr-meta
+    title: "Prophylactic Immediate Lymphatic Reconstruction for the Prevention of Secondary Lymphedema: A Systematic Review and Meta-Analysis of Comparative Studies"
+    publisher: "Microsurgery"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42803604/"
+    type: paper
+    lang: en
+    published: "2026-10"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-ilr
+    title: "Does Immediate Lymphatic Reconstruction Decrease the Risk of Lymphedema After Axillary Lymph Node Dissection（NCT04241341）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT04241341"
+    type: registry
+    lang: en
+    published: "2026-02-27"
+    accessed: "2026-12-25"
+  - key: nct-mrna
+    title: "mRNA Therapy to Restore Lymphatic Flow in Secondary Lymphedema（NCT07793656）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07793656"
+    type: registry
+    lang: en
+    published: "2026-12-04"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-2
+  checkedBy: disease-checker-b
+  checkedOn: '2026-12-25'
+  notes: 逐句核對來源；刪掉「皮膚緊繃」與「抬高後會消」，抽脂與顯微手術的對象、試驗設計改成原文說法

@@ -1,0 +1,375 @@
+kind: disease
+nameZh: 巴金森氏症
+nameEn: Parkinson's disease
+aliases: [帕金森氏症, 帕金森病, 巴金森病, PD]
+group: brain-nerve
+depth: full
+codes:
+  icd10: [G20]
+spot: m-head-brain
+picture: brain-inside
+oneLiner: "腦中製造多巴胺的細胞變少，動作變慢、僵硬或發抖"
+summary: "巴金森氏症是腦中製造多巴胺的神經細胞慢慢死亡的疾病。多巴胺負責讓動作順暢，症狀出現時，多數人的這些細胞已經少了六到八成，甚至更多。典型表現是動作變慢、身體僵硬、靜止時手抖，也常有便秘、睡眠和情緒問題。左多巴能明顯改善動作，藥效變得不穩時，還有加藥、深層腦部刺激等選擇。目前沒有任何治療證實能讓疾病停下來，這也是研究最想突破的地方。"
+mechanism:
+  text: "大腦深處的黑質有一群細胞製造多巴胺，這種傳訊物質讓動作平順而有目的。細胞受損死亡後，多巴胺不夠，動作就變得困難。多數病人的腦細胞裡有「路易氏體」，是一種叫 α-突觸核蛋白的蛋白質結成的團塊，為什麼會形成還不清楚。製造正腎上腺素的細胞也會受損，可能因此出現疲倦和血壓不穩。"
+  src: [nin-pd]
+types:
+  - name: 一般型（多半原因不明）
+    nameEn: Sporadic Parkinson's disease
+    text: "占大多數，沒有明顯家族史，平均六十幾歲發病。"
+    src: [nin-pd, mg-park]
+  - name: 早發型
+    nameEn: Early-onset
+    text: "50 歲以前發病，只占一小部分，其中有些和 PRKN、PINK1 等基因的變化有關。"
+    src: [nin-pd]
+  - name: 巴金森氏症失智症
+    nameEn: Parkinson's disease dementia
+    text: "部分病人後來會出現思考和記憶問題。台灣社區調查的失智者中，這一型占 7.12%。"
+    src: [nin-pd, tw-dem]
+  - name: 非典型巴金森症候群
+    nameEn: Atypical parkinsonism
+    text: "看起來很像但不是同一種病，包括多發性系統退化症、進行性上眼神經核麻痺和路易氏體失智症，對左多巴的反應通常不好。"
+    src: [nin-pd]
+causes:
+  - text: "多數人找不到單一原因，研究者認為是基因和環境一起作用。年紀越大風險越高，男性比女性多。"
+    src: [nin-pd]
+  - text: "接觸過某些農藥或汙染物的人風險較高，例如務農的人。"
+    src: [nin-pd]
+  - text: "近親有這個病的人比較容易得病。GBA1 的變化是最常見的遺傳風險因子，LRRK2、SNCA、PRKN 的變化則可能直接造成家族型。"
+    src: [nin-pd, mg-park]
+  - text: "2026 年一項研究比較了 2,245 名台灣病人和 2,147 名對照者，確認 LRRK2 基因的 G2385R 和 R1628P 兩種變化會提高風險。只用歐洲人資料算出的遺傳風險分數，在台灣預測力較差，加入東亞常見的變化後略為提高。"
+    src: [pd-gwas]
+signs:
+  - text: "四個主要的動作症狀：靜止時發抖、肌肉僵硬、動作變慢，以及姿勢不穩容易跌倒。常從身體一側開始，有些人從頭到尾都不發抖。"
+    src: [nin-pd]
+  - text: "走路時身體前傾、手不太擺動、步伐小而拖，有時腳像黏在地上。臉部表情也可能變少。"
+    src: [nin-pd]
+  - text: "和動作無關的症狀也很常見，例如便秘、憂鬱、疲倦、站起來頭暈，以及睡夢中揮手踢腿。有些在動作變差之前就出現。"
+    src: [nin-pd]
+detection:
+  - text: "沒有單一檢查能確診。醫師主要靠病史和神經學檢查，再用抽血和磁振造影排除別的疾病。多巴胺轉運體掃描能看出多巴胺細胞是否減少，但分不出是不是非典型的那幾種。"
+    src: [nin-pd]
+  - text: "新的檢查可以在腦脊髓液或皮膚裡找異常的 α-突觸核蛋白。國際世代研究 1,123 人的資料顯示，腦脊髓液檢查能認出 87.7% 的病人，健康的人有 96.3% 判為陰性。它能幫忙確認，卻不能區分巴金森氏症和路易氏體失智症。"
+    src: [saa, nin-pd]
+numbers:
+  - label: 台灣的病人數
+    value: 41,606 人
+    asOf: '2011'
+    src: pd-tw
+    basis: study
+    note: "由神經科醫師診斷而且有用藥的健保病人。2004 年是 19,302 人；年齡標準化盛行率平均每年上升 7.9%。"
+  - label: 台灣一年死於這個病的人數
+    value: 1,740 人
+    asOf: '2025'
+    src: death
+    basis: official
+    note: "死因分類 G20–G21，包含續發性巴金森症候群。"
+  - label: 全球病人數（推估 2050 年）
+    value: 2,520 萬人
+    asOf: '2025'
+    src: pd-2050
+    basis: estimate
+    note: "比 2021 年多 112%，主要原因是人口老化。東亞預計最多，約 1,090 萬人。"
+care:
+  - when: 剛開始、症狀輕
+    text: "依症狀影響生活的程度決定要不要用藥。醫師可能先用單胺氧化酶 B 抑制劑或多巴胺促效劑，也可能直接用左多巴。運動也是照護的一部分。"
+    src: [nin-pd]
+  - when: 動作影響日常生活
+    text: "左多巴是主力，多數人初期反應很好。試驗中提早 40 週開始用，沒有讓疾病本身變慢。"
+    src: [nin-pd, leap]
+  - when: 藥效變短、忽好忽壞
+    text: "病程長了，藥效可能撐不到下一次吃藥，或出現不自主扭動。醫師會調整左多巴的分次方式，或加上延長藥效的藥。"
+    src: [nin-pd, n-pd]
+  - when: 藥物控制不住
+    text: "評估深層腦部刺激。它對動作症狀有幫助，對說話、平衡、走路突然卡住、憂鬱和失智則沒有改善。"
+    src: [nin-pd, dbs-nhi]
+treatments:
+  - kind: drug
+    title: 左多巴加 carbidopa
+    text: "多巴胺進不了大腦，左多巴可以，進去後再變成多巴胺；carbidopa 防止它在路上被分解。LEAP 試驗讓 445 名早期病人提早或延後 40 週開始用，80 週時兩組分數沒有差別，代表它減輕症狀，但沒有改變病程。常見副作用是噁心、低血壓和不自主動作。"
+    drugs: [levodopa-carbidopa]
+    src: [nin-pd, leap]
+  - kind: drug
+    title: 多巴胺促效劑
+    text: "pramipexole、ropinirole、rotigotine 和 apomorphine 直接模仿多巴胺的作用，有口服、貼片和注射。少數人會出現難以克制的賭博、購物等衝動，用藥期間要由醫師追蹤。"
+    src: [nin-pd, n-pd, tfda]
+  - kind: drug
+    title: 延長藥效的藥
+    text: "rasagiline、safinamide 減慢多巴胺在腦中被分解；entacapone、opicapone 讓左多巴撐得久一點。後三種多半搭配左多巴使用。"
+    src: [nin-pd, n-pd, tfda]
+  - kind: device
+    title: 深層腦部刺激
+    text: "在腦中控制動作的位置放電極，由胸前皮膚下的電池供電，調整不正常的訊號。它不能治好疾病，手術也有風險，通常在藥物效果變差或副作用太大時考慮。"
+    src: [nin-pd, dbs-nhi]
+  - kind: device
+    title: 聚焦超音波
+    text: "從頭顱外聚焦超音波，燒掉腦中一個小點，不必開顱放電極。94 人的試驗只處理症狀較重的一側，3 個月時動作或不自主扭動改善達標的比例是 69%，假手術組 32%。副作用包括說話不清、走路不穩、味覺喪失和臉部無力，而且燒掉後不能復原。"
+    src: [fus, nin-pd]
+  - kind: supportive
+    title: 運動與復健
+    text: "走路、跳舞、游泳等活動能改善平衡、肌力和靈活度。物理、職能和語言治療處理走路、日常動作、說話與吞嚥的問題。"
+    src: [nin-pd]
+taiwan:
+  - text: "深層腦部刺激的刺激器、導線和定位耗材，從 2022 年 6 月起全部納入健保。一套約 65.6 萬點，每年約 300 人受惠。"
+    src: [dbs-nhi]
+  - text: "健保給付左多巴、促效劑和延長藥效的多種藥物。部分有條件，例如緩釋型左多巴限藥效會波動、用過其他組合仍無效，或沒有其他積極治療可用的人。"
+    src: [n-pd]
+  - text: "新藥 tavapadon 和日本的細胞產品 Amchepry，在台灣都沒有許可證。"
+    src: [tfda]
+research:
+  - title: 新型口服藥 tavapadon
+    stage: new
+    text: "它只刺激 D1/D5 這類多巴胺受體，想避開舊藥的一些副作用。TEMPO-1 試驗收 529 名早期病人，26 週後動作與日常活動分數改善約 10 分，安慰劑組惡化 1.8 分；四分之一的人會噁心。另一項試驗收 507 名已經用左多巴、藥效會波動的人，每天動作順暢的時間比安慰劑組多 1.1 小時。美國在 2026 年 9 月核准。"
+    src: [tempo1, tempo3, fda26]
+  - title: 用幹細胞補回多巴胺細胞
+    stage: phase3
+    text: "京都大學把 iPS 細胞做成的前驅細胞移植到 7 人腦中，納入療效分析的 6 人裡有 4 人動作分數改善，但沒有對照組。日本據此在 2026 年 3 月給予附條件、期限 7 年的核准，廠商還要補做研究。另一種用胚胎幹細胞做的 bemdaneprocel 正在進行 102 人的三期試驗。"
+    src: [ips, amch, pmda, bemda1, bemda]
+  - title: 清除 α-突觸核蛋白的抗體
+    stage: phase3
+    text: "prasinezumab 想減慢病程。PADOVA 二期試驗收 586 人，一半的人動作惡化的時間，安慰劑組是 49.7 週，用藥組是 61.1 週，差距沒有達到統計標準，主要指標失敗。羅氏認為仍有跡象，開始收 900 人的三期試驗，台灣也有據點，預計 2029 年 6 月有主要資料。"
+    src: [padova, paraiso]
+  - title: 會自己調整強度的腦部刺激
+    stage: new
+    text: "傳統刺激器的強度固定。新的裝置讀取病人的腦部訊號，即時調高或調低。68 人的試驗中，多數人的動作控制不輸原本的固定刺激，不過這項試驗沒有隨機分組，評估標準也在事後調整過。美國在 2025 年 2 月核准美敦力的這項功能。"
+    src: [adbs, ajmc]
+genes:
+  - symbol: SNCA
+    text: "製造 α-突觸核蛋白，是第一個和這個病連上的基因。"
+    src: [nin-pd]
+  - symbol: LRRK2
+    text: "協助細胞內的運輸和回收。功能失常時，細胞較難清掉多餘的 α-突觸核蛋白。台灣常見的風險變化是 G2385R 和 R1628P。"
+    src: [nin-pd, pd-gwas]
+  - symbol: GBA1
+    text: "細胞回收系統需要的酵素。變化是最常見的遺傳風險因子，也會造成高雪氏症。"
+    src: [nin-pd]
+  - symbol: PRKN
+    text: "幫細胞清掉壞掉的粒線體。變化和早發型有關。"
+    src: [nin-pd]
+  - symbol: PINK1
+    text: "偵測粒線體是否受損，和 PRKN 的蛋白合作。變化也和早發型有關。"
+    src: [nin-pd]
+trials:
+  cond: Parkinson Disease
+companies: [abbvie, roche, bayer, medtronic, abbott, boston-scientific]
+related: [lewy-body-dementia, essential-tremor, alzheimers-disease, depression, dystonia, constipation, insomnia, gaucher-disease]
+glossary: [placebo, control-group, cell-therapy, receptor, monoclonal-antibody, biomarker, nhi-taiwan, endpoint]
+plates: [neuron-synapse]
+sources:
+  - key: nin-pd
+    title: "Parkinson's Disease"
+    publisher: "美國國家神經疾病與中風研究所（NINDS）"
+    url: https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mg-park
+    title: "Parkinson's disease"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/condition/parkinsons-disease/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw-dem
+    title: "衛生福利部公布最新臺灣社區失智症流行病學調查結果"
+    publisher: "衛生福利部"
+    url: https://www.mohw.gov.tw/cp-16-78102-1.html
+    type: government
+    lang: zh-TW
+    published: '2024-03-21'
+    accessed: '2026-12-25'
+  - key: pd-gwas
+    title: "Genome-wide association and population-tailored polygenic risk for Parkinson's disease in Taiwan"
+    publisher: "npj Parkinson's Disease"
+    url: https://pubmed.ncbi.nlm.nih.gov/42168222/
+    type: paper
+    lang: en
+    published: '2026-05-22'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: saa
+    title: "Assessment of heterogeneity among participants in the Parkinson's Progression Markers Initiative cohort using α-synuclein seed amplification: a cross-sectional study"
+    publisher: "The Lancet Neurology"
+    url: https://pubmed.ncbi.nlm.nih.gov/37059509/
+    type: paper
+    lang: en
+    published: '2023-05'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: pd-tw
+    title: "Time trends in the prevalence and incidence of Parkinson's disease in Taiwan: A nationwide, population-based study"
+    publisher: "Journal of the Formosan Medical Association"
+    url: https://pubmed.ncbi.nlm.nih.gov/26123636/
+    type: paper
+    lang: en
+    published: '2015-06-27'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: death
+    title: "114 年死因統計年報"
+    publisher: "衛生福利部統計處"
+    url: https://dep.mohw.gov.tw/DOS/lp-5069-113.html
+    type: dataset
+    lang: zh-TW
+    published: '2026-08-31'
+    accessed: '2026-12-25'
+  - key: pd-2050
+    title: "Projections for prevalence of Parkinson's disease and its driving factors in 195 countries and territories to 2050"
+    publisher: "BMJ"
+    url: https://pubmed.ncbi.nlm.nih.gov/40044233/
+    type: paper
+    lang: en
+    published: '2025-03-05'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: leap
+    title: "Randomized Delayed-Start Trial of Levodopa in Parkinson's Disease"
+    publisher: "The New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/30673543/
+    type: paper
+    lang: en
+    published: '2019-01-24'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: n-pd
+    title: "藥品給付規定 1.3.4 帕金森氏症治療藥品（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: https://nhi.hematology.tw/d/1.3.4
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。"
+  - key: dbs-nhi
+    title: "完善提供病人照護！自111年6月1日起巴金森氏症病人執行深腦刺激術所需之全套醫材，皆納入健保"
+    publisher: "衛生福利部"
+    url: https://www.mohw.gov.tw/cp-16-69775-1.html
+    type: government
+    lang: zh-TW
+    published: '2022-05-31'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: "依成分英文名查有效許可證與適應症；查不到許可證的藥視為台灣未核准。"
+  - key: fus
+    title: "Trial of Globus Pallidus Focused Ultrasound Ablation in Parkinson's Disease"
+    publisher: "The New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/36812432/
+    type: paper
+    lang: en
+    published: '2023-02-23'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tempo1
+    title: "Fixed-Dose Tavapadon for Early Parkinson Disease: A Randomized Clinical Trial"
+    publisher: "JAMA Neurology"
+    url: https://pubmed.ncbi.nlm.nih.gov/41860533/
+    type: paper
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tempo3
+    title: "Tavapadon as Adjunctive Treatment for Parkinson Disease: The TEMPO-3 Randomized Clinical Trial"
+    publisher: "JAMA Neurology"
+    url: https://pubmed.ncbi.nlm.nih.gov/41860544/
+    type: paper
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: fda26
+    title: "Novel Drug Approvals for 2026"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+    type: regulator
+    lang: en
+    published: '2026-12-21'
+    accessed: '2026-12-25'
+  - key: ips
+    title: "Phase I/II trial of iPS-cell-derived dopaminergic cells for Parkinson's disease"
+    publisher: "Nature"
+    url: https://pubmed.ncbi.nlm.nih.gov/40240591/
+    type: paper
+    lang: en
+    published: '2025-04-16'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: amch
+    title: "Announcement on the Approval of the iPS Cell-Derived Dopaminergic Neural Progenitor Cell Product AMCHEPRY in Japan"
+    publisher: "住友製藥（Sumitomo Pharma）"
+    url: https://www.sumitomo-pharma.com/news/20260306.html
+    type: press-release
+    lang: en
+    published: '2026-03-06'
+    accessed: '2026-12-25'
+  - key: pmda
+    title: "AMCHEPRY 審查報告（英文版）"
+    publisher: "日本醫藥品醫療機器綜合機構（PMDA）"
+    url: https://www.pmda.go.jp/files/000281617.pdf
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: bemda1
+    title: "Phase I trial of hES cell-derived dopaminergic neurons for Parkinson's disease"
+    publisher: "Nature"
+    url: https://pubmed.ncbi.nlm.nih.gov/40240592/
+    type: paper
+    lang: en
+    published: '2025-04-16'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: bemda
+    title: "Bemdaneprocel 用於巴金森氏症的三期試驗（NCT06944522）"
+    publisher: "ClinicalTrials.gov"
+    url: https://clinicaltrials.gov/study/NCT06944522
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: padova
+    title: "Efficacy and safety of intravenous prasinezumab in individuals with early-stage Parkinson's disease on stable symptomatic monotherapy (PADOVA)"
+    publisher: "The Lancet"
+    url: https://pubmed.ncbi.nlm.nih.gov/42208564/
+    type: paper
+    lang: en
+    published: '2026-05-30'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: paraiso
+    title: "PARAISO：prasinezumab 用於早期巴金森氏症（NCT07174310）"
+    publisher: "ClinicalTrials.gov"
+    url: https://clinicaltrials.gov/study/NCT07174310
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: adbs
+    title: "Long-Term Personalized Adaptive Deep Brain Stimulation in Parkinson Disease: A Nonrandomized Clinical Trial"
+    publisher: "JAMA Neurology"
+    url: https://pubmed.ncbi.nlm.nih.gov/40982287/
+    type: paper
+    lang: en
+    published: '2025'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: ajmc
+    title: "Adaptive Deep Brain Stimulation Technology Receives FDA Approval for Parkinson Disease"
+    publisher: "AJMC"
+    url: https://www.ajmc.com/view/adaptive-deep-brain-stimulation-technology-receives-fda-approval-for-parkinson-disease
+    type: news
+    lang: en
+    published: '2025-02-26'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-9
+  checkedBy: disease-checker-e
+  checkedOn: '2026-12-25'
+  notes: 逐句核對來源，並開啟衛福部死因附表與試驗登錄核對數字；改清楚 LEAP、超音波、tavapadon 與 PADOVA 的試驗條件和結果

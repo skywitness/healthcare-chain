@@ -1,0 +1,521 @@
+kind: disease
+nameZh: 流感
+nameEn: Influenza
+aliases:
+- 流行性感冒
+- 季節性流感
+- A 型流感
+- B 型流感
+- flu
+group: infection
+depth: full
+codes:
+  icd10:
+  - J10-J11
+spot: m-torso-lungs
+picture: lungs-airways
+oneLiner: 流感病毒感染呼吸道，來得又快又猛，高風險的人可能變成重症
+summary: 流感由 A 型或 B 型流感病毒引起，台灣的高峰多在 12 月到隔年 3 月。它比一般感冒嚴重，多數健康成人約一週康復，但長者、幼兒、孕婦和慢性病人可能併發肺炎或心肌炎。2025 年台灣有 2,290 例流感併發重症。病毒不斷改變，所以疫苗每年都要更新。抗病毒藥愈早用愈好。第一支 mRNA 流感疫苗 2026 年 8 月在美國核准，台灣還沒有許可證。
+mechanism:
+  text: 流感病毒表面有兩種蛋白質。血球凝集素（H）像鉤子，抓住呼吸道的細胞，讓病毒鑽進去複製；神經胺酸酶（N）像剪刀，剪開連結，把新病毒放出去感染下一個細胞。H1N1、H3N2 這些名字，指的就是這兩種蛋白質的版本。它們常常小幅改變，去年練出來的抗體今年就不一定認得，所以流感年年流行。
+  src:
+  - hana
+  - primer
+  - who
+types:
+- name: A 型流感
+  nameEn: Influenza A
+  text: 目前在人類之間流行的是 H1N1 和 H3N2。A 型也會感染禽鳥和豬，不同病毒的基因混合後可能變成新的病毒，歷來的流感大流行都是 A 型引起的。
+  src:
+  - cdc-intro
+  - who
+- name: B 型流感
+  nameEn: Influenza B
+  text: 也會造成每年的季節流行，但目前沒有引起大流行的紀錄。
+  src:
+  - cdc-intro
+  - who
+- name: 流感併發重症
+  nameEn: Severe complicated influenza
+  text: 出現類流感症狀後兩週內，因為肺炎、腦炎、心肌炎或嚴重細菌感染等併發症，需要住進加護病房或死亡的情況，醫師要通報。
+  src:
+  - cdc-intro
+causes:
+- text: 病毒主要跟著咳嗽、打噴嚏的飛沫傳播，在密閉空間特別容易傳開。手摸到沾有病毒的東西，再碰嘴巴、鼻子或眼睛，也會感染。
+  src:
+  - cdc-intro
+- text: 成人在發病前 1 到 2 天就開始排出病毒，發病後 24 到 72 小時最多。兒童排病毒的時間更長，有的可達 21 天，所以學校這類人多的地方傳得特別快。
+  src:
+  - cdc-intro
+  - who
+- text: 病毒變得比疫苗快時，保護力會打折。2025 到 2026 年這一季流行的 H3N2 變成新的 K 分支，和疫苗株不太像，美國的期中估計是疫苗能降低 27% 的住院風險，仍然有用，但不算高。
+  src:
+  - k-clade
+- text: 65 歲以上、嬰幼兒、孕婦、免疫功能不全、肥胖（BMI 30 以上），或有氣喘、心臟、肺、肝、腎疾病和糖尿病的人，比較容易出現嚴重併發症。
+  src:
+  - cdc-intro
+signs:
+- text: 常見表現是突然發燒、咳嗽、頭痛、肌肉痠痛、疲倦、流鼻水和喉嚨痛。約 10% 的人還會噁心、嘔吐或拉肚子。
+  src:
+  - cdc-intro
+- text: 多數健康成人約一週內好轉，但咳嗽和全身不舒服可能拖超過兩週。
+  src:
+  - cdc-intro
+  - who
+- text: 疾病管制署提醒要儘速就醫的危險徵兆：呼吸困難或急促、嘴唇發紫、血痰、胸痛、意識改變、低血壓。
+  src:
+  - dec22
+  - cdc-intro
+detection:
+- text: 流行期間，醫師多半看症狀就能判斷。但新冠、呼吸道融合病毒等也會有類似表現，單看症狀不一定分得出來。
+  src:
+  - who
+  - cdc-intro
+- text: 快篩當場就有結果，但不如 RT-PCR 靈敏，陰性不代表沒有流感。所以疾病管制署說，快篩結果不該是用不用藥的唯一依據。
+  src:
+  - who
+  - cdc-intro
+- text: 要確定診斷，要用鼻咽等呼吸道檢體做 RT-PCR 或病毒培養。要算成流感併發重症，也必須驗到病毒。
+  src:
+  - who
+  - primer
+  - cdc-intro
+numbers:
+- label: 台灣流感併發重症確定病例
+  value: 2,290 例
+  asOf: '2025'
+  src: nidss
+  basis: official
+  note: 依發病日計算。2026 年截至 12 月 25 日已有 2,569 例，是 2016 年以來最多的一年
+- label: 台灣本流感季的重症死亡
+  value: 259 人
+  asOf: '2026-12-21'
+  src: dec22
+  basis: official
+  note: 從 2026 年 10 月 1 日起算，同期重症 1,044 例，其中 69.0% 是 65 歲以上，91.0% 沒有打本季疫苗
+- label: 疫苗降低台灣長者流感死亡的效果
+  value: 71.9%
+  asOf: 2025-02
+  src: ve-paper
+  basis: study
+  note: 65 歲以上、2024–2025 流感季前段的資料，看確診後 30 天內的死亡；對住院是 58.2%，對門診就醫是 44.8%。這是觀察研究，不是隨機試驗
+- label: 全球一年死於流感相關呼吸道疾病
+  value: 29 萬到 65 萬人
+  asOf: 2025-02
+  src: who
+  basis: estimate
+  note: 世界衛生組織估計，每年約 10 億人次感染，其中 300 萬到 500 萬人次是重症
+care:
+- when: 一般健康的人
+  text: 多數人會自己好。重點是休息、喝足夠的水、緩解發燒和疼痛，並待在家裡避免傳給別人。流感是病毒，抗生素沒有用；世界衛生組織強烈反對輕症病人用抗生素。
+  src:
+  - who
+  - who-guide
+- when: 還沒變重、但風險高的人
+  text: 長者、孕婦、幼兒和慢性病人，要儘早由醫師評估抗病毒藥，發病 48 小時內開始效果最好，不必等檢驗結果。世界衛生組織的指引對這類病人有條件地建議 baloxavir；台灣的公費藥則是 oseltamivir。
+  src:
+  - cdc-intro
+  - who-guide
+  - antiviral-nov
+- when: 重症或住院
+  text: 世界衛生組織有條件地建議 oseltamivir。超過 48 小時才用仍可能有好處。但證據不多：8 項試驗、1,424 人的分析顯示住院天數可能少約 1.6 天，對死亡率的影響還不清楚。指引也不建議例行加用類固醇。
+  src:
+  - who-guide
+  - cdc-intro
+  - severe-nma
+treatments:
+- kind: drug
+  title: 神經胺酸酶抑制劑
+  text: 卡住病毒的「剪刀」，讓新病毒放不出去。包括口服的 oseltamivir（克流感）、吸入的 zanamivir 和靜脈注射的 peramivir，台灣都已核准。限制也要知道：整合 15 項試驗、6,166 位門診病人，oseltamivir 沒有明顯減少住院，噁心和嘔吐則比較多。
+  src:
+  - cdc-intro
+  - hana
+  - tfda
+  - oselta-meta
+- kind: drug
+  title: baloxavir（紓伏效）
+  text: 口服藥，讓病毒排出量很快下降。台灣核准給 5 歲以上、體重 20 公斤以上的人，用來治療流感，或在接觸病人後預防。三期試驗收了 1,457 位病人和 2,681 位家人，病人用藥後，5 天內傳給家人的比例是 9.5%，安慰劑組 13.4%；傳染後出現症狀的差距則不顯著。用藥組有 7.2% 出現抗藥病毒。
+  src:
+  - centerstone
+  - tfda
+- kind: vaccine
+  title: 標準型流感疫苗
+  text: 不活化疫苗，2026–2027 年的配方對應兩種 A 型和一種 B 型病毒。接種後約兩週產生保護力，之後慢慢下降，所以每年都要打。常見反應是手臂痛和紅腫，少數人會短暫發燒或肌肉痠痛。
+  src:
+  - cdc-intro
+  - vaccine-page
+  - aug25
+- kind: vaccine
+  title: 加強型流感疫苗
+  text: 把抗原加到 4 倍，或加入佐劑，主要給免疫反應較弱的長者。丹麥 332,438 人的試驗中，流感或肺炎住院是 0.68% 對 0.73%，沒有達到顯著差異；和西班牙的試驗合併成 466,320 人後，0.56% 對 0.62%，差距才顯著。打針處的疼痛和疲倦可能略多。台灣已有高劑量和加佐劑兩種許可證。
+  src:
+  - dec15
+  - danflu
+  - flunity
+  - tfda
+- kind: vaccine
+  title: 鼻噴式流感疫苗
+  text: 把減弱的活病毒噴進鼻子，不用打針。台灣 2025 年 3 月核准，用於 2 歲以上、未滿 18 歲。2026 年度的公費流感疫苗全部是注射的不活化疫苗，不包含這一種。
+  src:
+  - tfda
+  - aug25
+taiwan:
+- text: 2026 年度公費流感疫苗從 10 月 1 日開打，對象包括 65 歲以上、滿 6 個月的幼兒到高中職學生、孕婦、慢性病人和醫事人員等；11 月 2 日起加入 50 到 64 歲的一般成人。加強型疫苗原本優先給長照機構的住民，2027 年 1 月 5 日起擴大到全國 65 歲以上、本季還沒打的人。
+  src:
+  - sep29
+  - dec15
+- text: 流感抗病毒藥沒有納入健保，由政府公費提供。未滿 5 歲、65 歲以上、孕婦與產後兩週內、肥胖、重大傷病、免疫不全或有特定慢性病的類流感病人，以及住院病人，經醫師評估符合條件就能用，不需要先快篩。
+  src:
+  - antiviral-nov
+  - antiviral-list
+- text: 流感併發重症是第四類法定傳染病，一般流感不用通報。
+  src:
+  - cdc-intro
+research:
+- title: 第一支 mRNA 流感疫苗上市
+  stage: new
+  text: 莫德納的 mRNA-1010 在 2026 年 8 月 5 日獲美國核准，用於 50 歲以上，其中 65 歲以上是加速核准，還要補做試驗；歐洲藥品管理局的委員會 12 月 10 日也建議核准。三期試驗有 40,703 人，確診流感的比例是 2.0%，標準型疫苗組 2.8%。手臂痛（65.8% 對 29.8%）和疲倦比較多。和長者常用的加強型疫苗相比，目前只有抗體資料。台灣未核准。
+  src:
+  - mrna1010
+  - mflusiva-review
+  - fda-mflusiva
+  - ema-mflusiva
+  - tfda
+- title: 流感和新冠合成一針
+  stage: new
+  text: mCombriax 在 2026 年 4 月獲歐盟核准，用於 50 歲以上，一針同時預防流感和新冠。依據是 8,015 人的三期試驗，產生的抗體不輸分開打兩針；試驗看的是抗體，沒有比較誰比較少生病。接種後的不適略多。台灣未核准。
+  src:
+  - ema-mcombriax
+  - mrna1083
+  - tfda
+- title: B 型流感是 mRNA 疫苗的難關
+  stage: phase3
+  text: 輝瑞的 mRNA 流感疫苗在 18,476 位 18 到 64 歲成人的試驗中，比標準型疫苗多減少 34.5% 的流感病例，但試驗期間的病例幾乎都是 A 型。對 B 型的抗體反應沒有達到標準，發燒也比較多（5.6% 對 1.7%）。
+  src:
+  - modrna
+- title: 不靠免疫力的長效預防藥
+  stage: phase3
+  text: MK-1406（CD388）把抗流感藥 zanamivir 接在抗體的尾巴上，讓它在體內停留很久，目標是打疫苗效果差的高風險族群。小型的人體挑戰試驗中，它降低了感染率和病毒量。三期試驗正在收 1 萬名高風險的青少年和成人，和安慰劑比較，主要資料預計 2027 年 7 月收完。
+  src:
+  - cd388-2a
+  - cd388-p3
+genes:
+- symbol: IFITM3
+  text: 幫細胞擋住病毒。整合 12 項研究，帶有 rs12252 的 C 版本的人，重症流感的風險較高（勝算比約 1.7），東亞族群也看得到這個關聯。
+  src:
+  - ifitm3
+- symbol: IRF7
+  text: 啟動干擾素這道防線。極少數原本健康的孩子得到危及生命的流感肺炎，就是這個基因失去功能；GATA2、IRF9、TLR3 也有類似案例。
+  src:
+  - flu-genes
+trials:
+  cond: Influenza
+companies:
+- moderna
+- roche
+- sanofi
+- adimmune
+- medigen-vaccine
+- merck-msd
+related:
+- covid-19
+- pneumonia
+- rsv
+- avian-influenza
+- acute-bronchitis
+- myocarditis-pericarditis
+- sepsis
+glossary:
+- vaccine
+- mrna
+- antibody
+- pcr
+- sensitivity-specificity
+- accelerated-approval
+- placebo
+- tfda
+sources:
+- key: hana
+  title: 'Influenza Hemagglutinin and Neuraminidase: Yin⁻Yang Proteins Coevolving to Thwart Immunity'
+  publisher: Viruses
+  url: https://pubmed.ncbi.nlm.nih.gov/31014029/
+  type: paper
+  lang: en
+  published: '2019-04-16'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: primer
+  title: Influenza
+  publisher: Nature Reviews Disease Primers
+  url: https://pubmed.ncbi.nlm.nih.gov/42562831/
+  type: paper
+  lang: en
+  published: '2026-08-06'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: who
+  title: Influenza (seasonal)
+  publisher: 世界衛生組織（WHO）
+  url: https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)
+  type: government
+  lang: en
+  published: '2025-02-28'
+  accessed: '2026-12-25'
+- key: cdc-intro
+  title: 疾病介紹（流感併發重症）
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Category/Page/HMC9qDI4FA-gDrbcnFlXgg
+  type: government
+  lang: zh-TW
+  published: '2023-12-26'
+  accessed: '2026-12-25'
+- key: k-clade
+  title: Influenza Activity and Estimated Vaccine Effectiveness During the 2025-2026 Influenza Season
+  publisher: JAMA Network Open
+  url: https://pubmed.ncbi.nlm.nih.gov/42307948/
+  type: paper
+  lang: en
+  published: '2026-06-01'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: dec22
+  title: 出生年份為民國66年者 明年1月1日起可符合接種公費流感及新冠疫苗接種對象 已規劃歲末年終出遊且符合資格民眾亦請把握機會儘速接種
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Bulletin/Detail/Eh-eMo-_KXyj2EcEUY_kwA?typeid=9
+  type: government
+  lang: zh-TW
+  published: '2026-12-22'
+  accessed: '2026-12-25'
+- key: nidss
+  title: 傳染病統計資料查詢系統：流感併發重症
+  publisher: 衛生福利部疾病管制署
+  url: https://nidss.cdc.gov.tw/nndss/disease?id=487a
+  type: dataset
+  lang: zh-TW
+  published: '2026-12-25'
+  accessed: '2026-12-25'
+  note: 以「年」為單位查詢 2016 到 2026 年，2026 年資料截至 12 月 25 日。
+- key: ve-paper
+  title: 'Influenza vaccine effectiveness against influenza-related medical visits, hospitalization and death among adults aged 65 years and older in Taiwan: interim 2024-2025 season result using standard-dose inactivated influenza vaccine'
+  publisher: Vaccine
+  url: https://pubmed.ncbi.nlm.nih.gov/42810173/
+  type: paper
+  lang: en
+  published: '2026-09-29'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: who-guide
+  title: Summary of WHO clinical practice guidelines for influenza
+  publisher: BMJ
+  url: https://pubmed.ncbi.nlm.nih.gov/41760115/
+  type: paper
+  lang: en
+  published: '2026-02-27'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: antiviral-nov
+  title: 公費流感抗病毒藥劑擴大使用條件措施 將於115年11月30日截止
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Bulletin/Detail/UJ-XBiGAKejUCA3OUvYpVQ?typeid=9
+  type: government
+  lang: zh-TW
+  published: '2026-11-25'
+  accessed: '2026-12-25'
+- key: severe-nma
+  title: 'Antivirals for treatment of severe influenza: a systematic review and network meta-analysis of randomised controlled trials'
+  publisher: Lancet
+  url: https://pubmed.ncbi.nlm.nih.gov/39181595/
+  type: paper
+  lang: en
+  published: '2024-08-24'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: 查 oseltamivir、zanamivir、peramivir、baloxavir 與流感疫苗的有效許可證；沒有查到 mRNA 流感疫苗。
+- key: oselta-meta
+  title: 'Evaluation of Oseltamivir Used to Prevent Hospitalization in Outpatients With Influenza: A Systematic Review and Meta-Analysis'
+  publisher: JAMA Internal Medicine
+  url: https://pubmed.ncbi.nlm.nih.gov/37306992/
+  type: paper
+  lang: en
+  published: '2024-01-01'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: centerstone
+  title: Efficacy of Baloxavir Treatment in Preventing Transmission of Influenza
+  publisher: The New England Journal of Medicine
+  url: https://pubmed.ncbi.nlm.nih.gov/40267424/
+  type: paper
+  lang: en
+  published: '2025-04-24'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: vaccine-page
+  title: 流感疫苗簡介
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Category/Page/yaQGBK5nX3xWxVdzsXaW3A
+  type: government
+  lang: zh-TW
+  published: '2026-08-21'
+  accessed: '2026-12-25'
+- key: aug25
+  title: 115年秋冬公費首度導入加強型流感及新世代新冠疫苗 疫苗株全更新精準防護 疾管署呼籲流感新冠同時打「左流右新 護肺顧心」
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Bulletin/Detail/PdJqXvsZjg1Q5TA301JYpg?typeid=9
+  type: government
+  lang: zh-TW
+  published: '2026-08-25'
+  accessed: '2026-12-25'
+- key: dec15
+  title: 2027年1月5日起擴大加強型流感疫苗公費對象至全國 65 歲以上尚未接種本季流感疫苗之長者
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Bulletin/Detail/7t54VluuhAlJqFJ-da9PUQ?typeid=9
+  type: government
+  lang: zh-TW
+  published: '2026-12-15'
+  accessed: '2026-12-25'
+- key: danflu
+  title: High-Dose Influenza Vaccine Effectiveness against Hospitalization in Older Adults
+  publisher: The New England Journal of Medicine
+  url: https://pubmed.ncbi.nlm.nih.gov/40888720/
+  type: paper
+  lang: en
+  published: '2025-08-30'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: flunity
+  title: 'Effectiveness of high-dose influenza vaccine against hospitalisations in older adults (FLUNITY-HD): an individual-level pooled analysis'
+  publisher: Lancet
+  url: https://pubmed.ncbi.nlm.nih.gov/41115437/
+  type: paper
+  lang: en
+  published: '2025-10-17'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: sep29
+  title: 2026年度公費流感及新冠疫苗第一階段將於10月1日開打 接種左流右新疫苗還可獲得1350健康幣
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Bulletin/Detail/PkxM8mKEAbKUXcS81xFuxQ?typeid=9
+  type: government
+  lang: zh-TW
+  published: '2026-09-29'
+  accessed: '2026-12-25'
+- key: antiviral-list
+  title: 公費流感抗病毒藥劑使用對象一覽表（自 115 年 12 月 1 日起）
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/File/Get/9X4_d1m56Fbw9mh7QbB_4g
+  type: government
+  lang: zh-TW
+  published: '2026-12-01'
+  accessed: '2026-12-25'
+- key: mrna1010
+  title: Efficacy and Safety of an mRNA Seasonal Influenza Vaccine in Adults
+  publisher: The New England Journal of Medicine
+  url: https://pubmed.ncbi.nlm.nih.gov/42090792/
+  type: paper
+  lang: en
+  published: '2026-05-07'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: mflusiva-review
+  title: 'mRNA influenza vaccines come of age: the five-year journey of mRNA-1010 (mFLUSIVA) from first-in-human trials to FDA licensure and beyond'
+  publisher: Frontiers in Immunology
+  url: https://pubmed.ncbi.nlm.nih.gov/43163221/
+  type: paper
+  lang: en
+  published: '2026-11-25'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: fda-mflusiva
+  title: MFLUSIVA
+  publisher: 美國食品藥物管理局（FDA）
+  url: https://www.fda.gov/vaccines-blood-biologics/vaccines/mflusiva
+  type: regulator
+  lang: en
+  published: '2026-09-02'
+  accessed: '2026-12-25'
+- key: ema-mflusiva
+  title: mFlusiva
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/mflusiva
+  type: regulator
+  lang: en
+  published: '2026-12-11'
+  accessed: '2026-12-25'
+  note: 2026 年 12 月 10 日人用藥品委員會（CHMP）的正面意見。
+- key: ema-mcombriax
+  title: mCombriax
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/mcombriax
+  type: regulator
+  lang: en
+  published: '2026-04-30'
+  accessed: '2026-12-25'
+- key: mrna1083
+  title: 'Immunogenicity and Safety of Influenza and COVID-19 Multicomponent Vaccine in Adults ≥50 Years: A Randomized Clinical Trial'
+  publisher: JAMA
+  url: https://pubmed.ncbi.nlm.nih.gov/40332892/
+  type: paper
+  lang: en
+  published: '2025-06-10'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: modrna
+  title: Efficacy, Immunogenicity, and Safety of Modified mRNA Influenza Vaccine
+  publisher: The New England Journal of Medicine
+  url: https://pubmed.ncbi.nlm.nih.gov/41259756/
+  type: paper
+  lang: en
+  published: '2025-11-20'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: cd388-2a
+  title: 'Prophylactic Efficacy of CD388, a Novel Drug-Fc Conjugate, in a Human Influenza A/H3N2 Virus Challenge Model: A Randomized, Controlled Phase 2a Study'
+  publisher: Clinical Infectious Diseases
+  url: https://pubmed.ncbi.nlm.nih.gov/41060047/
+  type: paper
+  lang: en
+  published: '2025-12-24'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: cd388-p3
+  title: A Study to Evaluate the Safety and Efficacy of MK-1406/CD388 for Prevention of Influenza（NCT07159763）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT07159763
+  type: registry
+  lang: en
+  published: '2026-12-15'
+  accessed: '2026-12-25'
+- key: ifitm3
+  title: 'Association between IFITM3 rs12252 polymorphism and influenza susceptibility and severity: A meta-analysis'
+  publisher: Gene
+  url: https://pubmed.ncbi.nlm.nih.gov/29940276/
+  type: paper
+  lang: en
+  published: '2018-06-22'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: flu-genes
+  title: Human genetics of life-threatening influenza pneumonitis
+  publisher: Human Genetics
+  url: https://pubmed.ncbi.nlm.nih.gov/32025908/
+  type: paper
+  lang: en
+  published: '2020-02-05'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-13
+  checkedBy: disease-checker-c
+  checkedOn: '2026-12-25'
+  notes: 逐句核對，並重查疾管署統計系統與公費藥劑一覽表；補上 baloxavir 的體重條件，改寫輝瑞試驗的 B 型流感說明與疫苗效果的期中估計。

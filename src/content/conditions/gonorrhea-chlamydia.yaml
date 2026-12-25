@@ -1,0 +1,223 @@
+kind: disease
+nameZh: 淋病與披衣菌感染
+nameEn: Gonorrhea and chlamydia
+aliases: [淋病, 披衣菌, 砂眼披衣菌感染]
+group: infection
+depth: short
+codes:
+  icd10: [A54, A55-A56]
+oneLiner: 兩種常見的細菌性性傳染病，很多人沒有症狀，可用抗生素治好
+summary: 淋病和披衣菌感染都是細菌造成的性傳染病。很多人沒有感覺，女性尤其如此，容易在不知情時傳給伴侶，拖久了可能不孕。兩者都能用抗生素治好，但淋病雙球菌的抗藥性愈來愈強，2025 年底美國才有新的口服藥可用。
+mechanism:
+  text: 細菌經由性接觸附著在尿道、子宮頸、直腸或喉嚨的黏膜上，引起發炎。在女性身上可能往上擴散到子宮和輸卵管，造成不孕或子宮外孕。淋病雙球菌的表面抗原變化很大，身體難以記住，所以得過還會再得。
+  src: [cdc-gono, who-chla]
+types:
+  - name: 淋病
+    nameEn: Gonorrhea
+    text: 由淋病雙球菌引起。男性多在感染後 2 到 7 天出現症狀，女性常不明顯。
+    src: [cdc-gono]
+  - name: 披衣菌感染
+    nameEn: Chlamydia
+    text: 由砂眼披衣菌引起，很多人沒有症狀，或症狀很輕微。
+    src: [who-chla]
+causes:
+  - text: 主要經由沒有戴保險套的陰道、肛門或口腔性行為傳染。媽媽也可能在生產時傳給新生兒，引起眼睛感染。
+    src: [cdc-gono, who-chla]
+signs:
+  - text: 男性常見尿道流膿、排尿刺痛、睪丸疼痛；女性可能分泌物變多、性行為後出血或下腹痛。直腸和喉嚨感染大多沒有症狀。
+    src: [cdc-gono, who-chla, who-gono]
+detection:
+  - text: 用尿液，或陰道、喉嚨、肛門的拭子做核酸檢測。因為常合併其他性傳染病，會一起檢查愛滋病毒和梅毒，伴侶也要受檢。
+    src: [who-chla, who-gono]
+numbers:
+  - label: 台灣淋病確定病例
+    value: 6,417 例
+    asOf: "2025"
+    src: nidss-gono
+    basis: official
+    note: 2024 年是 7,607 例；2026 年到 12 月 25 日累計 5,153 例。披衣菌感染不是法定傳染病，沒有同樣的通報數字
+  - label: 台灣淋病雙球菌對頭孢曲松敏感性下降的比例
+    value: 1.8%
+    asOf: "2024"
+    src: cdc-gono
+    basis: official
+    note: 2023 年是 2.3%；頭孢曲松（ceftriaxone）是目前的第一線藥
+treatments:
+  - kind: drug
+    title: 淋病：頭孢曲松注射
+    text: ceftriaxone 是目前的第一線藥物。青黴素和 ciprofloxacin 已經不適用，台灣 2024 年的抗藥比例分別是 73.6% 和 97.3%。
+    src: [cdc-gono]
+  - kind: drug
+    title: 披衣菌：口服抗生素
+    text: 使用 doxycycline 或 azithromycin。台灣 2021 到 2023 年的研究追蹤感染愛滋病毒或使用預防藥的族群（多為男男性行為者），服用 doxycycline 的披衣菌感染者有 91.1% 清除細菌，其餘驗到不同型別，是再次感染。
+    src: [who-chla, tw-chla]
+  - kind: drug
+    title: 淋病的新口服藥
+    text: 2025 年 12 月，美國核准 zoliflodacin，也讓 gepotidacin 用於沒有其他合適選擇的淋病患者。zoliflodacin 的三期試驗有 930 人，細菌清除率 90.9%，傳統的注射加口服組 96.2%，達到事先設定的「不比較差」標準；常見副作用是頭痛和白血球減少。台灣都還沒核准。
+    src: [zoli, a-zoli, a-blujepa, l-blujepa, tfda]
+  - kind: other
+    title: 伴侶一起治療
+    text: 只有一個人治療，細菌會在兩人之間傳來傳去。疾管署 2026 年 7 月設了匿名平台，可以寄電子郵件提醒伴侶去檢查。
+    src: [cdc-qixi]
+taiwan:
+  - text: 淋病是第三類法定傳染病。2025 年 7 月起，14 家醫院提供性傳染病匿名諮詢；免費快速篩檢目前針對愛滋病毒，以及 24 歲以下民眾或學生的梅毒。
+    src: [nidss-gono, cdc-sti25]
+  - text: 事後服用 doxycycline 的預防方式對披衣菌和梅毒有幫助，對淋病的效果有限。台灣的淋病雙球菌有 78.8% 對同類藥物抗藥，疾管署不建議拿它來預防淋病。
+    src: [who-gono, cdc-gono]
+research:
+  - title: 用腦膜炎疫苗預防淋病，試驗失敗
+    stage: phase3
+    text: 兩種細菌是近親，觀察研究曾看到 B 型腦膜炎疫苗能減少淋病。但 2026 年發表的安慰劑對照試驗，把 654 名高風險的男男性行為者隨機分組，追蹤 2 年，兩組感染率幾乎一樣；合併四項試驗、1,397 人的分析也沒有看到明顯保護力。
+    src: [menb-nejm, menb-meta, menb-rct]
+  - title: 披衣菌疫苗
+    stage: phase1
+    text: 候選疫苗 CTH522 同時針對砂眼和生殖道感染。英國的一期試驗有 65 人，接種組全部產生抗體，沒有嚴重不良事件。能不能真的防止感染還不知道。
+    src: [chla-vax, who-chla]
+trials:
+  cond: 'gonorrhea OR "chlamydia infection"'
+related: [syphilis, hiv, pelvic-inflammatory-disease, infertility, antibiotic-resistance, mpox]
+glossary: [placebo, non-inferiority, pcr, phase-3]
+sources:
+  - key: cdc-gono
+    title: "淋病：疾病介紹"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/oENrYytXCrwUl6SijsDFcw"
+    type: government
+    lang: zh-TW
+    published: "2026-04-10"
+    accessed: "2026-12-25"
+  - key: who-chla
+    title: "Chlamydia"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/chlamydia"
+    type: government
+    lang: en
+    published: "2025-11-21"
+    accessed: "2026-12-25"
+  - key: who-gono
+    title: "Gonorrhoea (Neisseria gonorrhoeae infection)"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/gonorrhoea-(neisseria-gonorrhoeae-infection)"
+    type: government
+    lang: en
+    published: "2026-11-19"
+    accessed: "2026-12-25"
+  - key: nidss-gono
+    title: "傳染病統計資料查詢系統：淋病確定病例"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://nidss.cdc.gov.tw/nndss/disease?id=098"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-25"
+    accessed: "2026-12-25"
+    note: "查詢條件：全國、按年、2015–2026 年；當年數字會再更新"
+  - key: tw-chla
+    title: "Chlamydia trachomatis infection among at-risk populations in Taiwan: Emergence of genovariant L2b and treatment response to antimicrobials"
+    publisher: "Journal of Microbiology, Immunology and Infection"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39948011/"
+    type: paper
+    lang: en
+    published: "2025-02-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: zoli
+    title: "Zoliflodacin versus ceftriaxone plus azithromycin for treatment of uncomplicated urogenital gonorrhoea: an international, randomised, controlled, open-label, phase 3, non-inferiority clinical trial"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41391465/"
+    type: paper
+    lang: en
+    published: "2025-12-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: a-zoli
+    title: "Drugs@FDA：NDA219491 NUZOLVENCE（zoliflodacin）"
+    publisher: "美國食品藥物管理局（FDA），openFDA"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:NDA219491"
+    type: regulator
+    lang: en
+    published: "2025-12-12"
+    accessed: "2026-12-25"
+  - key: a-blujepa
+    title: "Drugs@FDA：NDA218230 BLUJEPA（gepotidacin），2025-12-11 新增淋病適應症"
+    publisher: "美國食品藥物管理局（FDA），openFDA"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:NDA218230"
+    type: regulator
+    lang: en
+    published: "2025-12-11"
+    accessed: "2026-12-25"
+  - key: l-blujepa
+    title: "BLUJEPA（gepotidacin）藥品標示"
+    publisher: "openFDA（美國 FDA 藥品標示）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22BLUJEPA%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-02-10"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: cdc-qixi
+    title: "七夕將至 呼籲浪漫時刻落實安全性行為；如有需求可多利用性傳染病伴侶服務之匿名第三方告知平台"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/63i4Okm5fOHntmVdz0gb1Q?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2026-08-18"
+    accessed: "2026-12-25"
+  - key: cdc-sti25
+    title: "性病匿名聊聊及篩檢服務 陪您一起守護健康"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/dY-gQcW6czX9RR5I2ey1og?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2025-12-30"
+    accessed: "2026-12-25"
+  - key: menb-nejm
+    title: "Meningococcal B Vaccine to Prevent Neisseria gonorrhoeae Infection"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42418797/"
+    type: paper
+    lang: en
+    published: "2026-07-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: menb-meta
+    title: "Randomised trials of meningococcal B (4CMenB) vaccination for the prevention of gonorrhoea"
+    publisher: "Sexually Transmitted Infections"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42855296/"
+    type: paper
+    lang: en
+    published: "2026-12-21"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: menb-rct
+    title: "Efficacy of the meningococcal vaccine against Neisseria gonorrhoeae: a randomised clinical trial (MenGO)"
+    publisher: "npj Vaccines"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42020414/"
+    type: paper
+    lang: en
+    published: "2026-04-22"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: chla-vax
+    title: "An investigation of trachoma vaccine regimens by the chlamydia vaccine CTH522 administered with cationic liposomes in healthy adults (CHLM-02): a phase 1, double-blind trial"
+    publisher: "The Lancet Infectious Diseases"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38615673/"
+    type: paper
+    lang: en
+    published: "2024-04-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-12
+  checkedBy: disease-checker-d
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源，並以疾管署統計系統核對病例數；改正篩檢服務的範圍、試驗與研究對象，補上 2026 年病例數"

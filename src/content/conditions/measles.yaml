@@ -1,0 +1,152 @@
+kind: disease
+nameZh: 麻疹
+nameEn: Measles
+aliases: [Rubeola]
+group: infection
+depth: short
+codes:
+  icd10: [B05]
+spot: m-torso-lungs
+picture: lungs-airways
+oneLiner: 靠空氣就能傳染的病毒，先高燒咳嗽再出疹，疫苗能預防
+summary: 麻疹是傳染力最強的疾病之一，一個病人最多可能傳染 18 人。它先引起高燒、咳嗽、流鼻水和眼睛發紅，幾天後全身出疹，嚴重時會併發肺炎或腦炎。沒有專門的治療藥，但兩劑疫苗就能預防。台灣已經沒有本土持續流行，現在的病例是境外移入，或由境外病例引起的小規模傳播。
+mechanism:
+  text: 病毒先感染呼吸道，再擴散到全身。它還會削弱免疫系統，讓身體「忘記」怎麼對抗以前遇過的病原，所以病好以後的一段時間，仍容易受其他感染。
+  src: [who-mea]
+causes:
+  - text: 經由空氣、飛沫或接觸鼻咽分泌物傳染，病毒在空氣中或物體表面可存活約兩小時。出疹前四天到出疹後四天都會傳染。沒打過疫苗、也沒得過的人都可能感染。
+    src: [who-mea, cdc-mea]
+signs:
+  - text: 接觸病毒後約 7 到 14 天發病。先有高燒、咳嗽、鼻炎和結膜炎，口腔內側可能出現柯氏斑點，之後疹子從臉部往下蔓延到軀幹和四肢。
+    src: [who-mea, cdc-mea]
+  - text: 併發症有中耳炎、肺炎、嚴重腹瀉和腦炎，5 歲以下和 30 歲以上的人較常見。孕婦感染可能導致流產或早產。
+    src: [who-mea, cdc-mea]
+detection:
+  - text: 早期症狀和感冒很像，容易漏診，所以旅遊史和接觸史很重要。疾管署的做法是，醫師懷疑時就通報並採檢，衛生單位同時追蹤接觸者。
+    src: [cdc-mea12]
+numbers:
+  - label: 台灣麻疹確定病例
+    value: 53 例
+    asOf: "2025"
+    src: nd-mea
+    basis: official
+    note: 2024 年 32 例；2026 年到 12 月 25 日累計 12 例。
+  - label: 全球一年死於麻疹的人數
+    value: 約 7.2 萬人
+    asOf: "2025"
+    src: who-mea
+    basis: official
+    note: 2000 年約 77 萬人。多數是未完整接種的 5 歲以下兒童。
+treatments:
+  - kind: supportive
+    title: 支持性治療
+    text: 補充水分和營養、減輕不適。世界衛生組織建議，疑似麻疹的 5 歲以下兒童由醫師給予維生素 A，可以減少眼睛受損等併發症。合併肺炎、耳朵或眼睛感染時，醫師可能使用抗生素。
+    src: [who-mea]
+  - kind: vaccine
+    title: MMR 疫苗
+    text: 同時預防麻疹、腮腺炎和德國麻疹的減毒活疫苗，對麻疹的保護力超過 95%。少數人在接種後 5 到 12 天會發燒或出疹。孕婦和嚴重免疫不全的人不能接種。
+    src: [cdc-mea, cdc-mmr]
+taiwan:
+  - text: 麻疹是第二類法定傳染病，2026 年到 12 月 8 日的 12 例中，9 例是境外移入。幼兒滿 12 個月，以及滿 5 歲到入小學前，各有一劑公費 MMR 疫苗，2009 到 2024 年第一劑的接種率都超過 97%。2002 到 2020 年間的三次全國調查顯示，青少年和年輕成人的抗體逐漸變少，但由境外病例引起的傳播仍然有限。
+    src: [nd-mea, cdc-mea12, cdc-sched, mea-tw]
+research:
+  - title: 像貼布一樣的疫苗
+    stage: phase2
+    text: 微針貼片不必打針，有望提高資源不足地區的接種率。2024 年發表的甘比亞試驗中，每組約 60 名嬰兒，貼片讓 93% 產生麻疹抗體，打針是 90%；最常見的反應是貼的地方變硬或變色，沒有相關的嚴重不良事件。
+    src: [mr-patch]
+  - title: 給高風險病人的抗體藥
+    stage: lab
+    text: 目前沒有核准的藥能治療重症高風險的麻疹病人。2026 年的研究從感染過的人身上找到幾種抗體，能抓住病毒的 F 蛋白，在小鼠和棉鼠身上可以預防，也能在感染後抑制病毒。還沒有在人體測試。
+    src: [mea-ab]
+trials:
+  cond: measles
+companies: [gsk, merck-msd]
+related: [rubella-mumps, chickenpox, pneumonia, meningitis-encephalitis, otitis-media, miscarriage]
+glossary: [vaccine, antibody, immune-system]
+plates: [immune-response]
+sources:
+  - key: who-mea
+    title: "Measles"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/measles"
+    type: government
+    lang: en
+    published: "2026-11-27"
+    accessed: "2026-12-25"
+  - key: cdc-mea
+    title: "麻疹：疾病介紹"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/73T9QxZDqlVYayLyfrBN5Q"
+    type: government
+    lang: zh-TW
+    published: "2018-12-12"
+    accessed: "2026-12-25"
+  - key: cdc-mea12
+    title: "國內新增1例越南麻疹境外移入確定病例 請民眾出國若前往流行地區注意加強防護"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/H1wzmulr3Pfo7h1sg3i4bg?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2026-12-08"
+    accessed: "2026-12-25"
+  - key: nd-mea
+    title: "傳染病統計資料查詢系統：麻疹"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://nidss.cdc.gov.tw/nndss/disease?id=055"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-25"
+    accessed: "2026-12-25"
+    note: "資料每天更新，數字是 2026-12-25 查到的；各年累計見「同期比較」頁"
+  - key: cdc-mmr
+    title: "麻疹腮腺炎德國麻疹混合疫苗簡介"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/1XnG2MJUtxJ6jwPn_wCjEA"
+    type: government
+    lang: zh-TW
+    published: "2025-04-21"
+    accessed: "2026-12-25"
+  - key: cdc-sched
+    title: "現行兒童預防接種時程表（116.01 版）"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/TxRW-x3WzvPhvEtxM628GA"
+    type: government
+    lang: zh-TW
+    published: "2026-12-23"
+    accessed: "2026-12-25"
+    note: "PDF 附在頁面上"
+  - key: mea-tw
+    title: "Taiwan's Strategy Toward Measles Elimination"
+    publisher: "Vaccines（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42042837/"
+    type: paper
+    lang: en
+    published: "2026-04-17"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: mr-patch
+    title: "A measles and rubella vaccine microneedle patch in The Gambia: a phase 1/2, double-blind, double-dummy, randomised, active-controlled, age de-escalation trial"
+    publisher: "The Lancet（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38697170/"
+    type: paper
+    lang: en
+    published: "2024-04-29"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: mea-ab
+    title: "Potently neutralizing and protective human monoclonal antibodies against the measles fusion protein trimer"
+    publisher: "Cell Reports Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42805178/"
+    type: paper
+    lang: en
+    published: "2026-09-28"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-11
+  checkedBy: disease-checker-d
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源，並以疾管署統計系統核對 2024 到 2026 年病例數；改清楚境外移入與本土傳播的說法"
