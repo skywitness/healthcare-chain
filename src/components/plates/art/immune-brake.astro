@@ -1,0 +1,128 @@
+---
+/**
+ * 癌細胞怎麼踩住免疫煞車: a T cell pressed against a cancer cell, both cut open (scripts/illustrations/shapes/immune-cells.mjs).
+ * Steps 1–3 dive into the contact zone, where the two membranes and the real molecules stand at one scale
+ * (immune-synapse.mjs, 2.4 drawing units per nanometre); step 4 comes back out; step 5 moves on to the glass body.
+ */
+import type { ImageMetadata } from 'astro';
+import Stage, { type StageLabel } from '../Stage.astro';
+import { times } from '../draw';
+import { organ, seeded } from '../library';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+const pics = import.meta.glob<{ default: ImageMetadata }>('../../../assets/anatomy/ib-*.avif', { eager: true });
+type Rect = readonly [x: number, y: number, w: number, h: number];
+const photo = (id: string, [x, y, w, h]: Rect, cls = '', attr = '') =>
+  (['light', 'dark'] as const).map((t) => `<image href="${pics[`../../../assets/anatomy/${id}-${t}.avif`]!.default.src}" x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="none" class="only-${t} ${cls}" ${attr}/>`).join('');
+const f = (n: number) => +n.toFixed(2);
+const rnd = seeded(31);
+
+/* ── the contact zone: tiles share one scale; at(tile, px, py) turns a pixel of the 1800 × 1056 picture into drawing units ── */
+const TILE = { recognise: [463, 298.1, 120, 70.4], brake: [467.8, 340.6, 110.4, 64.77], antibody: [453.6, 325.7, 134.4, 78.84] } as const satisfies Record<string, Rect>;
+const px = (t: keyof typeof TILE, x: number, y: number): [number, number] => [f(TILE[t][0] + (x / 1800) * TILE[t][2]), f(TILE[t][1] + (y / 1056) * TILE[t][3])];
+const P = (t: keyof typeof TILE, L: [number, number][]) => L.map((q) => px(t, ...q).join(' ')).join('L');
+const nano = (id: string, t: keyof typeof TILE, step: number) => {
+  const [x, y, w, h] = TILE[t];
+  return `<g class="ib__n ib__n${step}"><rect x="${x}" y="${y}" width="${w * 0.4}" height="${h}" class="ib__bed-t"/><rect x="${x + w * 0.4}" y="${y}" width="${w * 0.6}" height="${h}" class="ib__bed-c"/>${photo(id, TILE[t])}`;
+};
+const recognise = `${nano('ib-recognise', 'recognise', 1)}<path d="M${P('recognise', [[430, 520], [330, 540], [170, 530]])}" class="ib__go flow"/><path d="M${P('recognise', [[205, 505], [165, 530], [205, 555]])}" class="ib__tip"/></g>`;
+const brake = `${nano('ib-brake', 'brake', 2)}<circle cx="521.9" cy="365.2" r="8.6" class="ib__lock"/><circle cx="520.6" cy="385" r="8.6" class="ib__lock ib__lock1"/><path d="M${P('brake', [[590, 110], [430, 150], [330, 150]])}" class="ib__go flow"/><path d="M${P('brake', [[255, 330], [268, 215]])}" class="ib__stop"/><path d="M${P('brake', [[218, 196], [326, 214]])}" class="ib__bar"/></g>`;
+const antibody = `${nano('ib-antibody', 'antibody', 3)}<path d="M${P('antibody', [[250, 330], [180, 440], [115, 575]])}" class="ib__go flow"/><path d="M${P('antibody', [[92, 520], [112, 580], [160, 545]])}" class="ib__tip"/></g>`;
+
+/* ── the tissue around the two cells ── */
+const far = `${organ('vessel-back', 520, 330, 1900, '', 'ib__far')}<g transform="translate(2940 0) scale(-1 1)">${organ('vessel-back', 520, 330, 1900, '', 'ib__far')}</g><rect x="-440" y="-480" width="3400" height="1640" class="ib__veil"/>${photo('ib-nest', [530, -230, 760, 1140], 'ib__nest')}`;
+const guests = `<g class="ib__bob">${photo('ib-tcell', [-6, 520, 190, 190])}</g><g class="ib__bob ib__late">${photo('ib-tcell', [92, 10, 118, 118])}</g>`;
+const CELLS: Rect = [40, -40, 1160, 740];
+const cells = `${photo('ib-cells', CELLS, 'ib__calm')}${photo('ib-attack', CELLS, 'ib__fight')}<circle cx="521" cy="350" r="58" class="ib__ring" data-show="0"/>`;
+// step 4: the toxic grains keep crossing
+const shots = `<g data-show="4">${times(18, (i) => { const y = 276 + 148 * rnd(); return `<circle cx="516" cy="${f(y)}" r="${f(1.7 + 1.2 * rnd())}" class="ib__shot" style="--dx:${f(36 + 84 * rnd())}px;--dy:${f((rnd() - 0.5) * 66)}px;animation-delay:${f(-i * 0.21)}s"/>`; })}</g>`;
+
+/* ── step 5: the same brake is missing in healthy organs ── */
+const BX = 1510, BW = 522, by = (mm: number) => f(((1634 - mm) / 892) * 675), bx = (mm: number) => f(BX + ((mm + 345) / 690) * BW);
+const tc = (x: number, y: number, w: number, c = '') => `<g class="ib__bob ${c}">${photo('ib-tcell', [f(x - w / 2), f(y - w / 2), w, w])}</g>`;
+const LX = 2236, LY = 356, LR = 196;
+const gut = `<g class="ib__gut"><path d="M${bx(108)} ${by(985)}L${LX - 150} ${LY - 126}V${LY + 126}Z" class="ib__cone"/><circle cx="${LX}" cy="${LY}" r="${LR + 7}" class="ib__rim"/><g clip-path="url(#ib-lens)"><circle cx="${LX}" cy="${LY}" r="${LR}" class="ib__dish"/>${organ('tissue-a', LX + 330, LY + 80, 1240)}${tc(LX - 118, LY - 6, 62)}${tc(LX - 30, LY + 8, 66, 'ib__late')}${tc(LX + 66, LY - 4, 60)}${tc(LX + 130, LY + 58, 66, 'ib__late')}${tc(LX - 78, LY + 86, 70)}${tc(LX + 18, LY + 106, 74)}</g></g>`;
+const body = `<g>${photo('ib-body', [BX, 0, BW, 675])}${gut}
+${tc(bx(-86), by(1290), 40)}${tc(bx(-104), by(1215), 34, 'ib__late')}${tc(bx(94), by(1300), 38)}${tc(bx(40), by(1402), 26, 'ib__late')}${tc(bx(-34), by(1424), 24)}${tc(bx(-112), by(1110), 36)}${tc(bx(-30), by(1062), 30, 'ib__late')}${tc(bx(112), by(930), 38)}${tc(bx(-118), by(900), 34, 'ib__late')}${tc(bx(20), by(1004), 30)}${tc(1396, 560, 150, 'ib__late')}${tc(1450, 90, 84)}</g>`;
+const defs = `<defs><clipPath id="ib-lens"><circle cx="${LX}" cy="${LY}" r="${LR}"/></clipPath></defs>`;
+
+const L = (t: keyof typeof TILE, at: [number, number], to: [number, number] | undefined, rest: Omit<StageLabel, 'at' | 'to' | 'atNarrow'> & { n?: [number, number] }): StageLabel => {
+  const { n, ...r } = rest; return { ...r, at: px(t, ...at), to: to && px(t, ...to), look: 'chip', atNarrow: n && px(t, ...n) };
+};
+const labels: StageLabel[] = [
+  { at: [262, 104], to: [306, 194], t: 'T 細胞', s: '免疫系統的殺手', side: 'c', look: 'chip', show: '0', atNarrow: [330, 70] },
+  { at: [1010, 88], to: [958, 160], t: '癌細胞', side: 'r', look: 'chip', show: '0', atNarrow: [820, -50] },
+  { at: [512, 548], to: [521, 408], t: '接觸面', s: '兩顆細胞在這裡互相確認', side: 'b', look: 'chip', show: '0', w: 13, atNarrow: [500, 610] },
+  { at: [250, 556], to: [287, 488], t: '毒素顆粒', s: '裝好了，還沒送出去', side: 'b', look: 'chip', show: '0', w: 11, narrow: '' },
+
+  L('recognise', [360, 230], [840, 470], { t: 'T 細胞受體', s: '像探針，一個一個摸', side: 'c', show: '1', w: 11, n: [640, 190] }),
+  L('recognise', [1360, 230], [962, 442], { t: '癌細胞的蛋白質碎片', s: '夾在展示架上，像身分證', side: 'r', show: '1', w: 13, n: [830, 790] }),
+  L('recognise', [1420, 700], [1078, 370], { t: '展示架（HLA）', side: 'r', show: '1', w: 12, narrow: '' }),
+  L('recognise', [330, 830], [250, 540], { t: '「可以攻擊」的訊號', side: 'c', show: '1', w: 13, narrow: '' }),
+
+  L('brake', [1400, 690], [800, 430], { t: 'PD-1', s: 'T 細胞的煞車踏板', side: 'r', show: '2', w: 11, n: [560, 820] }),
+  L('brake', [1400, 250], [1000, 372], { t: 'PD-L1', s: '癌細胞伸出來踩煞車', side: 'r', show: '2', w: 11, n: [860, 170] }),
+  L('brake', [420, 915], [230, 760], { t: 'SHP2', s: '被煞車叫來，切斷攻擊訊號', side: 'c', show: '2', w: 16, narrow: '' }),
+
+  L('antibody', [1360, 720], [1030, 710], { t: '抗體', s: '先占住 PD-1，別人就碰不到', side: 'r', show: '3', w: 13, n: [980, 830] }),
+  L('antibody', [1360, 290], [1010, 380], { t: 'PD-L1 撲了空', side: 'r', show: '3', w: 11, n: [960, 200] }),
+  L('antibody', [420, 800], [850, 520], { t: '煞車踏板被蓋住', side: 'c', show: '3', w: 11, narrow: '' }),
+  L('antibody', [330, 100], [340, 230], { t: '攻擊訊號恢復', side: 'c', show: '3', w: 11, narrow: '' }),
+
+  { at: [340, 452], to: [462, 390], t: '毒素顆粒全部靠過來', s: '對準接觸面，一起放出去', side: 'b', look: 'chip', show: '4', w: 13, atNarrow: [446, 112] },
+  { at: [610, 112], to: [533, 300], t: '癌細胞的膜被打洞', side: 'c', look: 'chip', show: '4', w: 12, atNarrow: [600, 540] },
+  { at: [968, 190], to: [866, 300], t: '細胞核碎裂', s: '癌細胞自己拆掉自己', side: 'r', look: 'chip', show: '4', w: 11.5, atNarrow: [676, 190] },
+
+  { at: [1486, 268], to: [bx(-70), by(1230)], t: '肺', s: '肺炎 3.4%', side: 'l', look: 'chip', show: '5', atNarrow: [1690, 240] },
+  { at: [1486, 128], to: [bx(-22), by(1404)], t: '甲狀腺', s: '功能低下 8%', side: 'l', look: 'chip', show: '5', atNarrow: [1712, 90] },
+  { at: [1486, 408], to: [bx(-80), by(1090)], t: '肝臟', s: '肝炎 0.7%', side: 'l', look: 'chip', show: '5', atNarrow: [1690, 382] },
+  { at: [LX, 576], t: '大腸壁', s: '腸炎 1.7%。T 細胞也攻擊正常細胞', side: 'b', look: 'chip', show: '5', w: 18, atNarrow: [2064, 244] },
+];
+---
+
+<Stage
+  id="immune-brake"
+  cams={[[0, 0, 1200], [469, 303, 108], [473, 344.9, 100], [457, 329.5, 126], [240, 72, 860], [1330, 0, 1200]]}
+  camsNarrow={[[170, -135, 940], [493, 300.3, 66], [495.5, 342, 62], [488, 328, 74], [330, 84, 530], [1530, -10, 700]]}
+  labels={labels}
+>
+  <Fragment set:html={defs + far + guests + cells + shots + recognise + brake + antibody + body} />
+</Stage>
+
+<style is:inline>
+  .stage--immune-brake { background: var(--plate-bg); }
+  .ib__far { opacity: 0.66; }
+  .ib__far.only-dark { opacity: 0.5; }
+  .ib__veil { fill: color-mix(in oklab, var(--hue-pharma) 12%, var(--plate-bg)); opacity: 0.5; }
+  .ib__nest { opacity: 0.62; }
+  .ib__nest.only-dark { opacity: 0.8; }
+  .ib__fight, .ib__n { opacity: 0; visibility: hidden; }
+  bm-plate[data-step='4'] .ib__fight { opacity: 1; visibility: visible; }
+  bm-plate[data-step='4'] .ib__calm { opacity: 0; }
+  bm-plate[data-step='1'] .ib__n1, bm-plate[data-step='2'] .ib__n2, bm-plate[data-step='3'] .ib__n3 { opacity: 1; visibility: visible; }
+  .ib__bed-t { fill: color-mix(in oklab, var(--hue-biotech) 20%, var(--plate-bg)); }
+  .ib__bed-c { fill: color-mix(in oklab, var(--hue-pharma) 20%, var(--plate-bg)); }
+  .ib__ring { fill: none; stroke: var(--art-glow); stroke-width: 4; }
+  .art .ib__go { stroke: var(--hue-medical-devices); stroke-width: 1.5; stroke-dasharray: 3 2.4; }
+  .ib__tip { fill: none; stroke: var(--hue-medical-devices); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+  .art .ib__stop { stroke: var(--art-hot); stroke-width: 1.5; stroke-dasharray: 3 2.4; }
+  .ib__bar { stroke: var(--art-hot); stroke-width: 2; stroke-linecap: round; }
+  .ib__lock { fill: none; stroke: var(--art-glow); stroke-width: 0.9; }
+  .ib__lock1 { opacity: 0.55; }
+  .ib__shot { fill: var(--art-glow); stroke: var(--art-ink); stroke-width: 0.4; transform: translate(var(--dx), var(--dy)); }
+  .ib__cone { fill: color-mix(in oklab, var(--art-glow) 22%, transparent); }
+  .ib__rim { fill: var(--room-base); stroke: var(--art-glow); stroke-width: 4; }
+  .ib__dish { fill: color-mix(in oklab, var(--hue-pharma) 10%, var(--plate-bg)); }
+  @container plate (max-width: 44rem) { .ib__gut { transform: translate(248px, 202px) scale(0.8); } .ib__cone { display: none; } }
+  @media (prefers-reduced-motion: no-preference) {
+    .ib__fight, .ib__calm, .ib__n { transition: opacity 0.7s ease 0.15s, visibility 0s linear 0.15s; }
+    .ib__bob { animation: ib-bob 7s ease-in-out infinite alternate; }
+    .ib__late { animation-delay: -3.6s; }
+    .ib__lock { animation: plate-pulse 1.8s ease-in-out infinite; }
+    .ib__shot { animation: ib-shot 3.8s linear infinite; }
+  }
+  @keyframes ib-bob { from { transform: translate(-3px, 3px); } to { transform: translate(3px, -4px); } }
+  @keyframes ib-shot { from { transform: translate(0, 0); opacity: 1; } 80% { opacity: 1; } to { transform: translate(var(--dx), var(--dy)); opacity: 0; } }
+</style>

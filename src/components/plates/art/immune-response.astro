@@ -1,0 +1,133 @@
+---
+/**
+ * 病毒來了，身體怎麼反應: one continuous cross-section from the airway lining (upper left) through loose tissue and a lymph
+ * vessel to a lymph node, and on to the muscle of the upper arm (x > 1250, only seen in the vaccine step).
+ * Everything solid is one 3D scene sculpted in scripts/illustrations/shapes/immune-{kit,airway,node,arm}.mjs and photographed by
+ * immune-shots.mjs: once as a whole and once more, sharper and in the state of that moment, for the steps.
+ * SVG adds what moves: drifting viruses, the messenger cell on its way, signals and paths.
+ */
+import type { ImageMetadata } from 'astro';
+import Stage, { type StageLabel } from '../Stage.astro';
+import { organ } from '../library';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+const pics = import.meta.glob<{ default: ImageMetadata }>('../../../assets/anatomy/ir-*.avif', { eager: true });
+/** a photograph of the scene on its own rectangle of the drawing */
+const photo = (id: string, [x, y, w, h]: readonly number[], cls = '') =>
+  (['light', 'dark'] as const).map((t) => `<image href="${pics[`../../../assets/anatomy/${id}-${t}.avif`]!.default.src}" x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="none" class="only-${t} ${cls}"/>`).join('');
+const tile = (n: string, id: string, r: readonly number[]) => photo(id, r, `ir__t ${n.split(' ').map((k) => `ir__t${k}`).join(' ')}`);
+const scene = photo('ir-all', [-20, -125, 1240, 930]) + tile('7', 'ir-vaccine', [740, -60, 1080, 760]) + tile('6', 'ir-memory', [290, -40, 910, 700]) + tile('2', 'ir-alarm', [-20, 60, 690, 480]) + tile('1', 'ir-enter', [20, 24, 460, 340]) + tile('4', 'ir-node', [735, 215, 540, 420]) + tile('5', 'ir-clear', [370, -90, 420, 360]);
+
+// viruses adrift in the airway: x, y, width, which of three slow paths
+const drift = ([[48, 74, 40, 0], [96, 34, 46, 1], [182, 34, 48, 2], [250, 26, 34, 0], [318, 58, 46, 1], [372, 24, 40, 2], [20, 28, 36, 2], [246, -58, 42, 1], [350, -62, 38, 0]] as const).map(([x, y, w, k]) => `<g class="ir__d ir__d${k}">${organ('ir-virus', x, y, w)}</g>`).join('');
+const way = 'M424 398C470 408 530 394 590 362C650 328 690 292 760 280C800 274 830 292 858 316';
+const walker = `<g data-show="0 3"><path d="${way}" class="flow ir__way"/>${[0, 1, 2].map((i) => `<g class="ir__walk ir__walk${i}">${organ('ir-messenger', 0, 0, 58)}</g>`).join('')}</g>`;
+// step 1: in, copied, out
+const head = (x: number, y: number, a: number) => `<path d="M-5 -4.200L2.500 0L-5 4.200" transform="translate(${x} ${y}) rotate(${a})" class="ir__head"/>`;
+const go = (d: string, h: readonly [number, number, number], on: string) => `<g data-show="${on}" class="ir__go"><path d="${d}" class="flow"/>${head(...h)}</g>`;
+const inside = go('M127 124Q122 140 130 150', [131, 151, 50], '1') + go('M241 176Q250 164 240 152', [239, 151, -128], '1') + go('M226 132L228 118', [228, 117, -82], '1');
+// step 2: the alarm spreads from the infected cell
+const waves = `<g data-show="2">${[0, 1, 2].map((i) => `<ellipse cx="194" cy="232" rx="196" ry="150" class="ir__wave ir__wave${i}"/>`).join('')}</g>`;
+// step 4: what was shown → chosen cells → antibodies leave
+const drill = `<g data-show="4" class="ir__go"><path d="M989 520V562Q986 588 962 600" class="flow"/>${head(959, 601, 158)}</g><g data-show="4">${[[988, 358], [955, 412]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="14.500" class="ir__ring"/>`).join('')}</g>`;
+// step 6: memory cells wait
+const keep = `<g data-show="6">${([[318, 262, 31], [516, 206, 33], [664, 86, 31], [520, 296, 30], [330, 356, 28], [610, 184, 29]] as const).map(([x, y, r], i) => `<circle cx="${x}" cy="${y}" r="${r}" class="ir__ring ir__ring${i % 3}"/>`).join('')}</g>`;
+// step 7: from the muscle to the node
+const home = `<g data-show="7" class="ir__go"><path d="M1470 300Q1440 266 1404 258" class="flow"/>${head(1402, 257.500, -170)}<path d="M1352 296Q1368 330 1362 366" class="flow"/>${head(1361.500, 368, 98)}<path d="M1300 336Q1240 306 1172 316" class="flow"/>${head(1170, 316.500, 172)}</g>`;
+
+const C = 'chip' as const;
+const labels: StageLabel[] = [
+  // overview
+  { at: [40, 148], t: '呼吸道表面', side: 'r', look: C, show: '0', narrow: '' },
+  { at: [300, 336], to: [240, 262], t: '被病毒占領的細胞', side: 'b', look: C, show: '0', w: 12, atNarrow: [244, 400] },
+  { at: [690, 40], to: [598, 100], t: '殺手 T 細胞出手', side: 'r', look: C, show: '0', w: 11, atNarrow: [770, 60] },
+  { at: [640, 452], to: [610, 372], t: '樹突細胞去報信', s: '走淋巴管', side: 'b', look: C, show: '0', w: 11, atNarrow: [610, 470] },
+  { at: [985, 236], to: [985, 262], t: '淋巴結', s: '練兵的地方', side: 't', look: C, show: '0', w: 9, atNarrow: [930, 246] },
+  { at: [400, 640], to: [430, 524], t: '抗體跟著血液回到現場', side: 'c', look: C, show: '0', w: 14, narrow: '' },
+  // entering
+  { at: [84, 84], to: [130, 113], t: '棘蛋白', s: '抓住 ACE2', side: 'c', look: C, show: '1', w: 8, atNarrow: [104, 74] },
+  { at: [92, 196], to: [138, 196], t: '病毒的 RNA', side: 'c', look: C, show: '1', w: 8, atNarrow: [108, 190] },
+  { at: [200, 272], to: [178, 212], t: '核糖體', s: '照著做病毒蛋白質', side: 'r', look: C, show: '1', w: 11, atNarrow: [190, 286] },
+  { at: [92, 256], to: [140, 240], t: '複製室', s: '抄出更多 RNA', side: 'c', look: C, show: '1', w: 8, narrow: '' },
+  { at: [312, 180], to: [252, 184], t: '組裝', s: '包成新的病毒', side: 'r', look: C, show: '1', w: 9, atNarrow: [262, 212] },
+  { at: [306, 88], to: [260, 82], t: '放出去', side: 'r', look: C, show: '1', w: 8, atNarrow: [270, 66] },
+  // alarm
+  { at: [300, 150], to: [272, 196], t: '干擾素', s: '叫鄰居先防備', side: 'r', look: C, show: '2', w: 9, atNarrow: [302, 146] },
+  { at: [330, 346], to: [262, 350], t: '巨噬細胞', s: '吞掉病毒', side: 'r', look: C, show: '2', w: 8, atNarrow: [300, 340] },
+  { at: [78, 306], to: [86, 350], t: '嗜中性球', s: '從血管趕來', side: 't', look: C, show: '2', w: 8, atNarrow: [92, 318] },
+  { at: [500, 440], to: [396, 452], t: '鑽出血管壁', side: 'r', look: C, show: '2', w: 9, atNarrow: [352, 500] },
+  // travel
+  { at: [352, 212], to: [411, 226], t: '伸手抓碎片', side: 'c', look: C, show: '3', w: 8, atNarrow: [476, 214] },
+  { at: [384, 352], to: [424, 304], t: '樹突細胞', side: 'b', look: C, show: '3', w: 8, atNarrow: [412, 366] },
+  { at: [600, 470], to: [604, 380], t: '淋巴管', s: '單向的小路，有活門', side: 'b', look: C, show: '3', w: 11, atNarrow: [600, 480] },
+  { at: [880, 210], to: [872, 282], t: '最近的淋巴結', side: 't', look: C, show: '3', w: 10, atNarrow: [760, 216] },
+  // node
+  { at: [1130, 262], to: [994, 384], t: '樹突細胞', s: '秀出病毒碎片', side: 'r', look: C, show: '4', w: 9, atNarrow: [1080, 262] },
+  { at: [772, 414], to: [945, 414], t: '認得的 T 細胞', s: '開始大量分裂', side: 'r', look: C, show: '4', w: 9, atNarrow: [806, 392] },
+  { at: [800, 270], to: [890, 340], t: 'B 細胞', s: '越練抓得越緊', side: 'r', look: C, show: '4', w: 9, atNarrow: [806, 270] },
+  { at: [1160, 480], to: [1056, 452], t: '漿細胞', s: '做抗體的工廠', side: 'r', look: C, show: '4', w: 8, atNarrow: [1062, 540] },
+  { at: [880, 500], to: [966, 508], t: '抗體', side: 'l', look: C, show: '4', w: 6, atNarrow: [880, 540] },
+  // clearing
+  { at: [392, 58], to: [440, 30], t: '抗體蓋住棘蛋白', s: '病毒抓不到細胞', side: 'r', look: C, show: '5', w: 10, atNarrow: [410, 84] },
+  { at: [500, 190], to: [532, 172], t: '殺手 T 細胞', side: 'l', look: C, show: '5', w: 9, atNarrow: [500, 204] },
+  { at: [604, 188], to: [566, 136], t: '打進毒素', side: 'r', look: C, show: '5', w: 7, atNarrow: [596, 200] },
+  { at: [680, 60], to: [620, 92], t: '受感染的細胞瓦解', side: 'r', look: C, show: '5', w: 11, atNarrow: [560, -30] },
+  // memory
+  { at: [470, 78], to: [400, 40], t: '同一種病毒再來', s: '馬上被抗體蓋住', side: 'r', look: C, show: '6', w: 11, atNarrow: [420, 96] },
+  { at: [560, 330], to: [530, 228], t: '守在呼吸道的記憶細胞', side: 'b', look: C, show: '6', w: 10, atNarrow: [600, 340] },
+  { at: [1020, 236], to: [1010, 300], t: '淋巴結也留了一些', side: 't', look: C, show: '6', w: 13, atNarrow: [830, 250] },
+  { at: [420, 424], to: [470, 510], t: '血液裡還有抗體', side: 't', look: C, show: '6', w: 11, atNarrow: [560, 600] },
+  // vaccine
+  { at: [1590, 96], to: [1640, 190], t: '打在上臂肌肉', side: 't', look: C, show: '7', w: 10, narrow: '' },
+  { at: [1560, 420], to: [1508, 312], t: '脂質奈米粒', s: '裡面是棘蛋白的指示', side: 'b', look: C, show: '7', w: 12, atNarrow: [1490, 420] },
+  { at: [1330, 150], to: [1350, 226], t: '樹突細胞', s: '帶著棘蛋白，沒有病毒', side: 't', look: C, show: '7', w: 12, atNarrow: [1320, 160] },
+  { at: [985, 226], to: [985, 262], t: '同一套流程', s: '練兵，留下記憶', side: 't', look: C, show: '7', w: 9, atNarrow: [1060, 226] },
+];
+---
+
+<Stage
+  id="immune-response"
+  cams={[[0, 0, 1200], [44, 50, 430], [0, 118, 620], [330, 150, 640], [745, 246, 490], [371, -30, 418], [300, 10, 880], [770, 10, 1030]]}
+  camsNarrow={[[118, -118, 920], [74, 46, 250], [30, 126, 400], [376, 176, 440], [800, 240, 354], [400, -54, 278], [300, 6, 640], [984, 40, 640]]}
+  labels={labels}
+>
+  <Fragment set:html={scene + `<g data-show="0 1 2 3">${drift}</g>` + waves + walker + inside + drill + keep + home} />
+</Stage>
+
+<style is:inline>
+  .stage--immune-response { background: var(--plate-bg); }
+  .ir__t { opacity: 0; visibility: hidden; }
+  bm-plate[data-step='1'] .ir__t1, bm-plate[data-step='2'] .ir__t2, bm-plate[data-step='4'] .ir__t4, bm-plate[data-step='5'] .ir__t5, bm-plate[data-step='6'] .ir__t6, bm-plate[data-step='7'] .ir__t7 { opacity: 1; visibility: visible; }
+  .art .ir__way { stroke-width: 2.4; stroke-dasharray: 2 7; }
+  .art .ir__go .flow { stroke-width: 2.6; stroke-dasharray: 5 5; }
+  bm-plate[data-step='1'] .art .ir__go .flow { stroke-width: 1.5; stroke-dasharray: 3 3; }
+  .ir__head { fill: none; stroke: var(--art-glow); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+  bm-plate[data-step='1'] .ir__head { stroke-width: 1.7; }
+  .ir__ring { fill: none; stroke: var(--art-glow); stroke-width: 2.6; }
+  .ir__wave { fill: none; stroke: var(--art-glow); stroke-width: 2.4; opacity: 0; transform-box: fill-box; transform-origin: center; }
+  .ir__wave0 { opacity: 0.55; transform: scale(0.62); }
+  .ir__walk { offset-path: path('M424 398C470 408 530 394 590 362C650 328 690 292 760 280C800 274 830 292 858 316'); offset-rotate: 0deg; offset-distance: 38%; }
+  .ir__walk1 { offset-distance: 74%; }
+  .ir__walk2 { offset-distance: 6%; }
+  @supports not (offset-path: path('M0 0L9 9')) { .ir__walk { display: none; } }
+  @media (prefers-reduced-motion: no-preference) {
+    .ir__t { transition: opacity 0.45s ease 0.35s, visibility 0s 0.35s; }
+    .ir__d0 { animation: ir-drift 11s ease-in-out infinite alternate; }
+    .ir__d1 { animation: ir-drift 14s ease-in-out -5s infinite alternate-reverse; }
+    .ir__d2 { animation: ir-drift 9s ease-in-out -3s infinite alternate; }
+    .ir__walk { animation: ir-walk 27s linear infinite; }
+    .ir__walk1 { animation-delay: -9s; }
+    .ir__walk2 { animation-delay: -18s; }
+    .ir__wave { animation: ir-wave 4.8s ease-out infinite; }
+    .ir__wave1 { animation-delay: -1.6s; }
+    .ir__wave2 { animation-delay: -3.2s; }
+    .ir__ring { animation: plate-pulse 2.8s ease-in-out infinite; }
+    .ir__ring1 { animation-delay: -0.9s; }
+    .ir__ring2 { animation-delay: -1.8s; }
+  }
+  @keyframes ir-drift { from { transform: translate(-7px, 3px) rotate(-9deg); } to { transform: translate(8px, -5px) rotate(10deg); } }
+  @keyframes ir-walk { from { offset-distance: 2%; opacity: 0; } 6% { opacity: 1; } 92% { opacity: 1; } to { offset-distance: 99%; opacity: 0; } }
+  @keyframes ir-wave { from { transform: scale(0.3); opacity: 0; } 25% { opacity: 0.75; } to { transform: scale(1.06); opacity: 0; } }
+</style>

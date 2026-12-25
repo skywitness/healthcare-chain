@@ -1,0 +1,161 @@
+---
+/** 基因頁：在哪裡、做什麼、變了會怎樣、相關病症、藥、檢測、台灣、故事。 */
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import MedicalNotice from '../../components/shared/MedicalNotice.astro';
+import Ideogram from '../../components/gene/Ideogram.astro';
+import Src from '../../components/condition/Src.astro';
+import DrugChip from '../../components/content/DrugChip.astro';
+import { registerSources } from '../../components/content/page-state';
+import { MOLECULES, molUrl, type MoleculeId } from '../../components/plates/library';
+import { safeCollection } from '../../lib/collections';
+import { GENE_GROUPS } from '../../lib/conditions';
+import { conditionHref, sectionHref, topicHref } from '../../lib/paths';
+export async function getStaticPaths() {
+  return (await safeCollection('genes')).map((entry) => ({ params: { symbol: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const d = entry.data;
+registerSources(Astro, d.sources);
+const cond = new Map((await safeCollection('conditions')).map((c) => [c.id, c]));
+const topics = (await safeCollection('gene-topics')).filter((t) => t.data.genes.some((g) => g.id === entry.id));
+const mol = d.molecule && d.molecule in MOLECULES ? (d.molecule as MoleculeId) : undefined;
+// other pages that mention the gene
+const more = [...cond.values()].filter((c) => c.data.genes.some((g) => g.symbol === d.symbol) && !d.conditions.some((x) => x.condition?.id === c.id));
+const heads = [['does', '正常時做什麼'], ['changes', '改變了會怎樣'], ['conditions', '和哪些病有關'], ...(d.medicines.length ? [['medicines', '針對它的藥與治療']] : []), ...(d.testing ? [['testing', '什麼時候會檢測']] : []), ...(d.taiwan ? [['taiwan', '在台灣']] : []), ['story', '發現的故事']].map(([slug, text]) => ({ depth: 2, slug: slug!, text: text! }));
+---
+
+<ArticleLayout
+  title={`${d.symbol} 基因`}
+  kicker={GENE_GROUPS[d.group]}
+  subtitle={d.oneLiner}
+  description={`${d.symbol}（${d.nameEn}）：${d.oneLiner}。${d.does.text}`.slice(0, 155)}
+  accent="var(--hue-research-tools)"
+  headings={heads}
+  sources={d.sources}
+  lastVerified={d.lastVerified}
+  updated={d.asOf}
+  breadcrumbs={[{ label: '基因', href: sectionHref('genes') }, { label: d.symbol }]}
+  section="genes"
+  searchType="基因"
+>
+  <div slot="hero" class="gp__top">
+    <div class:list={['gp__art', { 'gp__art--mol': mol }]}>
+      <Ideogram location={d.location} symbol={d.symbol} />
+      {mol && <figure class="gp__mol"><img src={molUrl(mol)} alt={MOLECULES[mol].title} width={Math.round(MOLECULES[mol].w * 40)} height={Math.round(MOLECULES[mol].h * 40)} /><figcaption>{MOLECULES[mol].title}。依<a href={MOLECULES[mol].source} rel="noopener noreferrer">真實座標</a>繪製</figcaption></figure>}
+    </div>
+    <dl class="gp__id">
+      <div><dt>英文全名</dt><dd lang="en">{d.nameEn}</dd></div>
+      {d.nameZh && <div><dt>中文</dt><dd>{d.nameZh}</dd></div>}
+      <div><dt>位置</dt><dd>{d.location}</dd></div>
+      <div><dt>做出來的東西</dt><dd>{d.product}{d.aminoAcids && `，${d.aminoAcids.toLocaleString('zh-TW')} 個胺基酸`}</dd></div>
+      {d.aliases.length > 0 && <div><dt>別名</dt><dd>{d.aliases.join('、')}</dd></div>}
+      <div><dt>編號</dt><dd><a href={`https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/${d.hgnc}`} rel="noopener noreferrer">{d.hgnc}</a></dd></div>
+    </dl>
+    <MedicalNotice />
+  </div>
+  <div class="gp not-prose">
+    <section><h2 id="does">正常時做什麼</h2><p>{d.does.text}<Src k={d.does.src} /></p></section>
+    <section><h2 id="changes">改變了會怎樣</h2><p>{d.changes.text}<Src k={d.changes.src} /></p></section>
+    <section>
+      <h2 id="conditions">和哪些病有關</h2>
+      <dl class="gp__list">{d.conditions.map((c) => { const e = c.condition && cond.get(c.condition.id); return <div><dt>{e ? <a href={conditionHref(e)}>{c.name}</a> : c.name}</dt><dd>{c.text}<Src k={c.src} /></dd></div>; })}</dl>
+      {more.length > 0 && <p class="gp__more">本站其他提到 {d.symbol} 的病症：{more.map((c, i) => <>{i > 0 && '、'}<a href={conditionHref(c)}>{c.data.nameZh}</a></>)}</p>}
+    </section>
+    {d.medicines.length > 0 && (
+      <section><h2 id="medicines">針對它的藥與治療</h2><dl class="gp__list">{d.medicines.map((x) => <div><dt>{x.drug ? <DrugChip id={x.drug.id} /> : x.name}</dt><dd>{x.text}<Src k={x.src} /></dd></div>)}</dl></section>
+    )}
+    {d.testing && <section><h2 id="testing">什麼時候會檢測</h2><p>{d.testing.text}<Src k={d.testing.src} /></p></section>}
+    {d.taiwan && <section class="gp__tw"><h2 id="taiwan">在台灣</h2><p>{d.taiwan.text}<Src k={d.taiwan.src} /></p></section>}
+    <section><h2 id="story">發現的故事</h2><p>{d.story.text}<Src k={d.story.src} /></p></section>
+    {topics.length > 0 && <p class="gp__more">相關主題：{topics.map((t, i) => <>{i > 0 && '、'}<a href={topicHref(t.id)}>{t.data.title}</a></>)}</p>}
+    {d.group === 'drug-response' && <p class="gp__more">想看基因怎麼影響更多藥物，可以看姊妹站<a href="https://skywitness.github.io/pharmacogenomics/">藥物基因體學導覽</a>。</p>}
+  </div>
+</ArticleLayout>
+
+<style>
+  .gp__top {
+    display: grid;
+    gap: var(--space-5);
+  }
+  .gp__art {
+    display: grid;
+    gap: var(--space-5);
+    align-items: center;
+    padding: var(--space-5);
+    border-radius: var(--radius-l);
+    background: var(--plate-bg);
+  }
+  @media (min-width: 56rem) {
+    .gp__art--mol {
+      grid-template-columns: 3fr 2fr;
+    }
+  }
+  .gp__mol {
+    margin: 0;
+    text-align: center;
+    font-size: var(--fs-xs);
+    color: var(--c-fg-muted);
+  }
+  .gp__mol img {
+    inline-size: auto;
+    max-inline-size: 100%;
+    max-block-size: 17rem;
+    block-size: auto;
+    margin-inline: auto;
+  }
+  .gp__id {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+    gap: var(--space-4) var(--space-6);
+    margin: 0;
+  }
+  .gp__id dt {
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+  .gp__id dd {
+    margin: 0;
+    line-height: 1.6;
+  }
+  .gp section {
+    margin-block-end: var(--space-7);
+  }
+  .gp h2 {
+    margin-block: 0 var(--space-3);
+    font-size: var(--fs-2xl);
+  }
+  .gp p,
+  .gp dd {
+    max-inline-size: 42em;
+    line-height: 1.9;
+  }
+  .gp__list {
+    margin: 0;
+  }
+  .gp__list > div {
+    display: grid;
+    gap: 0.2rem var(--space-5);
+    padding-block: var(--space-3);
+    border-block-start: 1px solid var(--c-border);
+  }
+  .gp__list dt {
+    font-weight: var(--fw-bold);
+    line-height: 1.7;
+  }
+  .gp__list dd {
+    margin: 0;
+  }
+  @media (min-width: 40rem) {
+    .gp__list > div {
+      grid-template-columns: 11em 1fr;
+    }
+  }
+  .gp__more {
+    font-size: var(--fs-s);
+  }
+  .gp__tw {
+    padding: var(--space-5);
+    border-radius: var(--radius-l);
+    background: color-mix(in oklab, var(--hue-research-tools) 8%, var(--c-bg));
+  }
+</style>

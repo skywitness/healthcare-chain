@@ -1,0 +1,123 @@
+---
+/**
+ * RNA 當成藥: one cell, cut open. Everything solid is one 3D scene sculpted in scripts/illustrations/shapes/rnaworld.mjs
+ * (real coordinates for the ribosome, Argonaute2, RNase H1, U1 snRNP, nuclear pore, RNA polymerase II, spike, nucleosomes),
+ * photographed once as a whole and once more per step, always in the drawing's own coordinates. The last step pulls the
+ * camera back to the body.
+ */
+import type { ImageMetadata } from 'astro';
+import Stage, { type StageLabel } from '../Stage.astro';
+import { seeded } from '../library';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+const pics = import.meta.glob<{ default: ImageMetadata }>('../../../assets/anatomy/rna-*.avif', { eager: true });
+/** a photograph of the scene on its own rectangle of the drawing */
+const photo = (id: string, [x, y, w, h]: readonly number[], cls = '') =>
+  (['light', 'dark'] as const).map((t) => `<image href="${pics[`../../../assets/anatomy/${id}-${t}.avif`]!.default.src}" x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="none" class="only-${t} ${cls}"/>`).join('');
+const rnd = seeded(41);
+// inside of the cell: a tinted ground under the membrane, and a crowd of faint proteins behind everything
+const front = (x: number) => 196 - 40 * Math.exp(-(((x - 690) / 430) ** 2)) + 52 * Math.max(0, (110 - x) / 230) ** 2 + 30 * Math.max(0, (x - 980) / 260) ** 2;
+const edge = Array.from({ length: 33 }, (_, i) => `L${-40 + i * 40} ${front(-40 + i * 40).toFixed(0)}`).join('');
+const blob = (id: string, r: number) => {
+  let d = '';
+  const n = 11, p = Array.from({ length: n }, (_, i) => { const a = (i / n) * 6.283, q = r * (0.78 + rnd() * 0.44); return [q * Math.cos(a), q * Math.sin(a)] as const; });
+  p.forEach((a, i) => { const b = p[(i + 1) % n]!; const m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; d += `${i ? '' : `M${((p[n - 1]![0] + a[0]) / 2).toFixed(1)} ${((p[n - 1]![1] + a[1]) / 2).toFixed(1)}`}Q${a[0].toFixed(1)} ${a[1].toFixed(1)} ${m[0]!.toFixed(1)} ${m[1]!.toFixed(1)}`; });
+  return `<symbol id="${id}" overflow="visible"><path d="${d}Z"/></symbol>`;
+};
+const crowd = (n: number, cls: string, s0: number, s1: number) => `<g class="${cls}">${Array.from({ length: n }, () => {
+  const x = -30 + rnd() * 1260, y = front(x) + 34 + rnd() * (830 - front(x)), s = s0 + rnd() * (s1 - s0);
+  return `<use href="#rm-b${Math.floor(rnd() * 4)}" transform="translate(${x.toFixed(0)} ${y.toFixed(0)}) scale(${s.toFixed(2)})"/>`;
+}).join('')}</g>`;
+const ground = `<defs>${[0, 1, 2, 3].map((i) => blob(`rm-b${i}`, 10)).join('')}<clipPath id="rm-in"><rect x="-40" y="-215" width="1280" height="1070" rx="26"/></clipPath></defs>
+<g clip-path="url(#rm-in)"><rect x="-40" y="-215" width="1280" height="1070" class="rm__out"/><path d="M-40 855${edge}L1240 855Z" class="rm__cyt"/>${crowd(150, 'rm__far', 0.5, 1.1)}${crowd(80, 'rm__near', 0.9, 1.9)}</g>`;
+const WHOLE = [-40, -170, 1280, 1015] as const;
+const scene = `<g clip-path="url(#rm-in)">${photo('rna-cell', WHOLE, 'rm__env')}</g>`
+  + photo('rna-vaccine', [-25, 65, 870, 500], 'rm__t rm__t1') + photo('rna-sirna', [322, 10, 696, 450], 'rm__t rm__t2') + photo('rna-smn2-a', [728, 290, 482, 440], 'rm__t rm__t3') + photo('rna-smn2-b', [728, 290, 482, 440], 'rm__t rm__t4') + photo('rna-tofersen', [478, 480, 330, 260], 'rm__t rm__t5');
+/** a moving dotted path with an arrow head */
+const go = (d: string, on: string, head: readonly [number, number, number]) => `<g data-show="${on}" class="rm__go"><path d="${d}" class="flow"/><path d="M-6 -5L3 0L-6 5" transform="translate(${head[0]} ${head[1]}) rotate(${head[2]})" class="rm__head"/></g>`;
+const spark = (x: number, y: number, on: string, r = 15) => `<g data-show="${on}" transform="translate(${x} ${y})"><circle r="${r}" class="rm__ring"/><circle r="${r}" class="rm__ring rm__ring2 pulse"/></g>`;
+// splicing: a pale band leads from every piece that is kept to its place in the finished RNA
+const band = (a: number, b: number, c: number, d: number, on: string, cls = '') => `<path data-show="${on}" d="M${a} 482L${b} 482L${d} 604L${c} 604Z" class="rm__band ${cls}"/>`;
+const splice = band(768, 830, 866, 946, '3') + band(1090, 1160, 949, 1029, '3') + band(768, 830, 822, 902, '4') + band(880, 950, 905, 983, '4', 'rm__band--7') + band(1090, 1160, 986, 1066, '4')
+  + '<path data-show="3" d="M903 496l24 24M927 496l-24 24" class="rm__x"/>';
+const flows = splice + go('M184 146Q172 208 134 240', '1', [128, 244, 140]) + go('M168 296Q196 314 214 328', '1', [218, 331, 36])
+  + go('M585 168Q592 196 574 208', '2', [570, 211, 140]) + go('M655 322Q664 340 652 352', '2', [649, 356, 130]) + spark(633, 384, '2', 14) + spark(630, 598, '5', 9);
+const body = `<g class="rm__body">${photo('rna-body', [-742, -152, 740, 1066])}<path d="M-172 262L-40 -190V830L-172 300Z" class="rm__cone"/><rect x="-40" y="-215" width="1280" height="1070" rx="26" class="rm__frame"/></g>`;
+
+const C = 'chip' as const;
+const labels: StageLabel[] = [
+  { at: [86, 6], to: [150, 46], t: 'mRNA 疫苗', s: '送一份新指示進來', side: 'c', look: C, show: '0', w: 12, atNarrow: [292, -128] },
+  { at: [650, -10], to: [566, 26], t: 'siRNA', s: '剪掉一份指示', side: 'c', look: C, show: '0', w: 9, atNarrow: [602, -128] },
+  { at: [985, -8], to: [893, 40], t: '反義寡核苷酸', s: '改寫或清掉指示', side: 'c', look: C, show: '0', w: 12, atNarrow: [922, -128] },
+  { at: [150, 590], to: [312, 512], t: '核糖體', s: '照 mRNA 做蛋白質', side: 'c', look: C, show: '0', w: 10, atNarrow: [300, 706] },
+  { at: [1030, 262], t: '細胞核：DNA 抄成 RNA', side: 'c', look: C, show: '0', w: 14, atNarrow: [905, 706] },
+  // vaccine
+  { at: [22, 396], to: [92, 326], t: '脂質奈米粒', s: '包著 mRNA，被細胞吞進來', side: 'r', look: C, show: '1', w: 8, atNarrow: [18, 404] },
+  { at: [404, 318], to: [330, 396], t: '小泡被撐開', s: 'mRNA 跑進細胞質', side: 'r', look: C, show: '1', w: 11, atNarrow: [268, 224] },
+  { at: [252, 516], to: [320, 488], t: '核糖體', s: '照指示做出棘蛋白', side: 'l', look: C, show: '1', w: 10, atNarrow: [262, 490] },
+  { at: [470, 150], to: [390, 116], t: '棘蛋白', s: '出現在細胞表面', side: 'r', look: C, show: '1', w: 11, narrow: '' },
+  // siRNA
+  { at: [690, 172], to: [612, 112], t: '三個醣', s: '肝細胞的受體認得', side: 'r', look: C, show: '2', w: 11, atNarrow: [668, 172] },
+  { at: [690, 356], to: [640, 386], t: 'Argonaute2', s: '拿其中一股比對', side: 'r', look: C, show: '2', w: 11, atNarrow: [446, 336] },
+  { at: [342, 418], to: [552, 438], t: '被剪斷的 mRNA', side: 'r', look: C, show: '2', w: 11, narrow: '' },
+  { at: [348, 330], to: [480, 350], t: '核糖體', s: '收不到指示', side: 'r', look: C, show: '2', w: 7, narrow: '' },
+  // SMN2, skipped
+  { at: [898, 450], t: '第 7 段', side: 't', look: C, show: '3 4', w: 6 },
+  { at: [1058, 545], to: [1008, 502], t: '煞車', s: 'hnRNP A1', side: 'r', look: C, show: '3', w: 10, atNarrow: [1050, 555] },
+  { at: [752, 545], to: [872, 556], t: 'U1', s: '不容易站上接點', side: 'r', look: C, show: '3', w: 9, atNarrow: [780, 545] },
+  { at: [1044, 610], t: '第 7 段不見了', side: 'r', look: C, show: '3', w: 9, atNarrow: [950, 660] },
+  // SMN2, repaired
+  { at: [998, 518], to: [998, 486], t: 'nusinersen', s: '蓋住煞車的位置', side: 'b', look: C, show: '4', w: 9 },
+  { at: [994, 412], to: [970, 428], t: 'U1 站上接點', side: 'r', look: C, show: '4', w: 8 },
+  { at: [1150, 566], to: [1106, 562], t: '煞車被擠開', side: 'r', look: C, show: '4', w: 8, narrow: '' },
+  { at: [1074, 612], t: '第 7 段留下來了', side: 'r', look: C, show: '4', w: 10, atNarrow: [960, 660] },
+  // tofersen
+  { at: [560, 540], to: [622, 566], t: 'RNase H1', s: '細胞自己的剪刀', side: 'l', look: C, show: '5', w: 10, atNarrow: [622, 512] },
+  { at: [664, 646], to: [656, 614], t: 'tofersen', s: '黏在 mRNA 上', side: 'b', look: C, show: '5', w: 8, atNarrow: [668, 650] },
+  { at: [716, 566], to: [706, 602], t: 'SOD1 的 mRNA', side: 't', look: C, show: '5', w: 12, narrow: '' },
+  { at: [516, 640], to: [540, 658], t: '剪下來的一段', side: 't', look: C, show: '5', w: 10, atNarrow: [560, 640] },
+  // body
+  { at: [-118, 236], to: [-170, 262], t: '上臂', s: 'mRNA 疫苗', side: 'r', look: C, show: '6', w: 9, atNarrow: [-330, 150] },
+  { at: [-735, 560], to: [-500, 520], t: '肝臟', s: 'inclisiran、vutrisiran', side: 'r', look: C, show: '6', w: 13, atNarrow: [-728, 440] },
+  { at: [-300, 700], to: [-368, 690], t: '脊椎腔', s: 'nusinersen、tofersen', side: 'r', look: C, show: '6', w: 13, atNarrow: [-300, 606] },
+];
+---
+
+<Stage
+  id="rna-medicines"
+  cams={[[0, -42, 1200], [-15, 72, 850], [326, 68, 690], [738, 385, 462], [738, 385, 462], [492, 510, 300], [-745, -212, 1990]]}
+  camsNarrow={[[110, -205, 990], [0, 95, 450], [440, 30, 420], [768, 300, 402], [768, 300, 402], [508, 478, 240], [-760, -80, 830]]}
+  labels={labels}
+>
+  <Fragment set:html={ground + body + scene + flows} />
+</Stage>
+
+<style is:inline>
+  .stage--rna-medicines { background: var(--plate-bg); }
+  .rm__out { fill: color-mix(in oklab, var(--hue-api-materials) 5%, var(--plate-bg)); }
+  .rm__cyt { fill: color-mix(in oklab, var(--hue-pharma) 9%, var(--plate-bg)); }
+  .rm__far { fill: color-mix(in oklab, var(--hue-research-tools) 13%, var(--plate-bg)); opacity: 0.55; }
+  .rm__near { fill: color-mix(in oklab, var(--hue-pharma) 17%, var(--plate-bg)); opacity: 0.6; }
+  .rm__t { opacity: 0; visibility: hidden; }
+  bm-plate[data-step='1'] .rm__t1, bm-plate[data-step='2'] .rm__t2, bm-plate[data-step='3'] .rm__t3, bm-plate[data-step='4'] .rm__t4, bm-plate[data-step='5'] .rm__t5 { opacity: 1; visibility: visible; }
+  bm-plate:is([data-step='1'], [data-step='2'], [data-step='3'], [data-step='4'], [data-step='5']) .rm__env { opacity: 0; }
+  .rm__body { opacity: 0; }
+  bm-plate[data-step='6'] .rm__body { opacity: 1; }
+  .rm__cone { fill: color-mix(in oklab, var(--art-glow) 26%, transparent); }
+  .rm__frame { fill: none; stroke: color-mix(in oklab, var(--c-fg) 30%, var(--plate-bg)); stroke-width: 3; }
+  .rm__band { fill: var(--art-paper); opacity: 0.3; }
+  .rm__band--7 { fill: var(--art-glow); opacity: 0.45; }
+  .rm__x { fill: none; stroke: var(--art-glow); stroke-width: 5; stroke-linecap: round; }
+  .rm__go .flow { stroke-width: 3; stroke-dasharray: 5 6; }
+  .rm__head { fill: none; stroke: var(--art-glow); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  .rm__ring { fill: none; stroke: var(--art-glow); stroke-width: 2; }
+  .rm__ring2 { stroke-width: 6; opacity: 0.35; }
+  @media (prefers-reduced-motion: no-preference) {
+    .rm__t { transition: opacity 0.45s ease 0.35s, visibility 0s 0.35s; }
+    .rm__env { transition: opacity 0.4s ease; }
+    bm-plate:is([data-step='1'], [data-step='2'], [data-step='3'], [data-step='4'], [data-step='5']) .rm__env { transition-delay: 0.8s; }
+    .rm__body { transition: opacity 0.6s ease 0.2s; }
+  }
+</style>

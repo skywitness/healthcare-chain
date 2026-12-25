@@ -1,0 +1,178 @@
+---
+/**
+ * 23 對染色體上的基因: the 24 human chromosomes, sculpted from the UCSC hg38 cytoband table and all at the same scale, float
+ * inside a dividing cell. Every step brings the chromosomes of one theme to the front, larger, and rings their genes.
+ * One chromosome is a <g> whose own units are megabases counted from the centromere (y down), so a gene is drawn at
+ * (position − centromere) and stays exact in every arrangement. Pictures: scripts/illustrations/shapes/chromosomes.mjs, mito.mjs.
+ * Labels: a `show` list with the extra token "n" exists only in the phone arrangement, `narrow: ''` only in the wide one.
+ */
+import Stage, { type StageLabel } from '../Stage.astro';
+import { mol, organ } from '../library';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+// length and centromere in megabases (UCSC hg38 cytoBand)
+const CH: Record<string, [len: number, cen: number]> = { '1': [249.0, 123.4], '2': [242.2, 93.9], '3': [198.3, 90.9], '4': [190.2, 50.0], '5': [181.5, 48.8], '6': [170.8, 59.8], '7': [159.3, 60.1], '8': [145.1, 45.2], '9': [138.4, 43.0], '10': [133.8, 39.8], '11': [135.1, 53.4], '12': [133.3, 35.5], '13': [114.4, 17.7], '14': [107.0, 17.2], '15': [102.0, 19.0], '16': [90.3, 36.8], '17': [83.3, 25.1], '18': [80.4, 18.5], '19': [58.6, 26.2], '20': [64.4, 28.1], '21': [46.7, 12.0], '22': [50.8, 15.0], X: [156.0, 61.0], Y: [57.2, 10.4] };
+const ORDER = [...Array.from({ length: 22 }, (_, i) => `${i + 1}`), 'X', 'Y'];
+// the three sheets: ids, slot width 28, top of the picture above the centromere, height
+const SHEETS = { a: { ids: ['1', '2', '3', '4', '5', '6'], top: 127, h: 279 }, b: { ids: ['7', '8', '9', '10', '11', '12', 'X', 'Y'], top: 64, h: 167 }, c: { ids: ORDER.slice(12, 22), top: 40, h: 140 } } as const;
+const sheetOf = (id: string) => (Object.keys(SHEETS) as (keyof typeof SHEETS)[]).find((k) => (SHEETS[k].ids as readonly string[]).includes(id))!;
+
+// gene → chromosome, middle of the gene in megabases (Ensembl, GRCh38), steps
+const G: Record<string, [chr: string, mb: number, steps: string]> = {
+  APC: ['5', 112.78, '1'], EGFR: ['7', 55.12, '1'], BRAF: ['7', 140.82, '1'], MYC: ['8', 127.74, '1'], KRAS: ['12', 25.27, '1'], BRCA2: ['13', 32.36, '1'], RB1: ['13', 48.45, '1'], TP53: ['17', 7.67, '1'], ERBB2: ['17', 39.71, '1'], BRCA1: ['17', 43.11, '1'],
+  HTT: ['4', 3.14, '2'], SMN1: ['5', 70.94, '2'], SLC25A13: ['7', 96.22, '2'], CFTR: ['7', 117.57, '2'], PAH: ['12', 102.9, '2'], GJB2: ['13', 20.19, '2'], FBN1: ['15', 48.53, '2'], HEXA: ['15', 72.36, '2'], LDLR: ['19', 11.11, '2'],
+  'HLA-B': ['6', 31.36, '3'], TPMT: ['6', 18.14, '3'], CYP2C9: ['10', 94.96, '3'], SLCO1B1: ['12', 21.21, '3'], ALDH2: ['12', 111.79, '3'], NUDT15: ['13', 48.05, '3'], VKORC1: ['16', 31.09, '3'], CYP2D6: ['22', 42.13, '3'],
+  HFE: ['6', 26.09, '4'], JAK2: ['9', 5.06, '4'], ABL1: ['9', 130.8, '4'], ABO: ['9', 133.25, '4'], HBB: ['11', 5.23, '4'], HBA1: ['16', 0.18, '4'], BCR: ['22', 23.25, '4'],
+  SHOX: ['X', 0.64, '5'], SHOXY: ['Y', 0.64, '5'], DMD: ['X', 32.22, '5'], XIST: ['X', 73.84, '5'], F9: ['X', 139.55, '5'], FMR1: ['X', 147.93, '5'], F8: ['X', 154.7, '5'], SRY: ['Y', 2.79, '5'], DAZ1: ['Y', 23.16, '5'],
+};
+type Put = [x: number, y: number, k: number];
+type Plan = Record<string, Put>;
+const row = (ids: string[], x0: number, dx: number, y: number, k: number): Plan => Object.fromEntries(ids.map((id, i) => [id, [x0 + dx * i, y, k]]));
+const WIDE: Plan[] = [
+  row(ORDER, 52, 47.7, 300, 1.94),
+  { '5': [78, 226, 3], '7': [268, 226, 3], '8': [456, 226, 3], '12': [640, 226, 3], '13': [828, 226, 3], '17': [1010, 226, 3] },
+  { '4': [70, 220, 2.9], '5': [174, 220, 2.9], '7': [350, 220, 2.9], '12': [640, 220, 2.9], '13': [806, 220, 2.9], '15': [926, 220, 2.9], '19': [1106, 220, 2.9] },
+  { '6': [76, 226, 3], '10': [268, 226, 3], '12': [566, 226, 3], '13': [732, 226, 3], '16': [906, 250, 3], '22': [1056, 330, 3] },
+  { '6': [78, 226, 3], '9': [262, 226, 3], '22': [488, 450, 3], '11': [694, 226, 3], '16': [1046, 226, 3] },
+  { X: [150, 252, 3.6], Y: [650, 69.500, 3.6] },
+  {},
+];
+const NARROW: Plan[] = [
+  { ...row(ORDER.slice(0, 12), 38, 47.6, 224, 1.62), ...row(ORDER.slice(12), 38, 47.6, 596, 1.6) },
+  { '5': [50, 140, 2], '7': [246, 140, 2], '8': [450, 140, 2], '12': [50, 536, 2], '13': [230, 536, 2], '17': [420, 540, 2] },
+  { '4': [50, 140, 1.9], '5': [224, 140, 1.9], '7': [410, 140, 1.9], '12': [50, 556, 1.9], '13': [204, 556, 1.9], '15': [332, 556, 1.9], '19': [484, 478, 1.9] },
+  { '6': [50, 150, 2], '10': [250, 150, 2], '12': [450, 150, 2], '13': [50, 528, 2], '16': [236, 528, 2], '22': [430, 500, 2] },
+  { '6': [50, 150, 2], '9': [230, 150, 2], '22': [450, 296, 2], '11': [50, 560, 2], '16': [500, 540, 2] },
+  { X: [78, 262, 3.9], Y: [396, 80, 3.9] },
+  {},
+];
+const f = (n: number) => +n.toFixed(2);
+const img = (Object.keys(SHEETS) as (keyof typeof SHEETS)[]).map((k) => { const s = SHEETS[k], w = s.ids.length * 28; return `<g id="cm-${k}" transform="translate(${w / 2} ${s.h / 2 - s.top})">${organ(`karyotype-${k}`, 0, 0, w)}</g>`; }).join('');
+const ring = (steps: string, y: number) => `<g data-show="0 ${steps}" transform="translate(0 ${f(y)})"><use href="#cm-ring" class="cm__r0"/><use href="#cm-ring" class="cm__r1"/></g>`;
+const chromosome = (id: string) => {
+  const [len, cen] = CH[id]!, s = SHEETS[sheetOf(id)], i = (s.ids as readonly string[]).indexOf(id), y = -cen - 1.6, h = len + 3.2;
+  return `<g class="cm__c cm__c${id}"><svg x="-14" y="${f(y)}" width="28" height="${f(h)}" viewBox="${i * 28} ${f(y)} 28 ${f(h)}"><use href="#cm-${sheetOf(id)}"/></svg>${Object.values(G).filter((g) => g[0] === id).map((g) => ring(g[2], g[1] - cen)).join('')}</g>`;
+};
+// chromosomes that belong to a step lie on top of the others; the rest fade back
+const rule = (sel: string, [x, y, k]: Put) => `${sel}{--x:${x}px;--y:${y}px;--k:${k}}`;
+const plans = (P: Plan[]) => P.map((p, s) => Object.entries(p).map(([id, v]) => rule(s ? `bm-plate[data-step='${s}'] .cm__c${id}` : `.cm__c${id}`, v)).join('')).join('');
+const css = plans(WIDE) + WIDE.map((p, s) => (s ? `bm-plate[data-step='${s}'] .cm__c${Object.keys(p).map((id) => `:not(.cm__c${id})`).join('')}{opacity:var(--cm-back)}` : '')).join('') + `@container plate (max-width:44rem){${plans(NARROW)}}`;
+
+const flow = (d: string, show: string) => `<g data-show="${show}"><path d="${d}" class="cm__flow cm__flow0"/><path d="${d}" class="cm__flow"/></g>`;
+const HB = 12, big = (id: string, x: number, y: number, k: number) => chromosome(id).replace(/^<g class="[^"]*">/, `<g transform="translate(${x} ${y}) scale(${k})">`).replace(/<g data-show.*$/, '</g>');
+// the mitochondrial ring: 187 model units across 520 drawing units, seen from 22 degrees above
+const RX = 784, RY = 338, onRing = (bp: number, q = 80): [number, number] => { const a = (bp / 16569) * 2 * Math.PI, m = 520 / 187; return [f(RX + q * m * Math.sin(a)), f(RY - q * m * Math.cos(a) * 0.927)]; };
+const toN = (bp: number): [number, number] => { const [x, y] = onRing(bp, 71); return [f(x - RX + 300), f(y - RY + 480)]; };
+const art = `<defs>${img}<path id="cm-ring" d="M-12.400 -.5Q-9 1 -6 .9T0 0Q3 1 6 .9T12.400 -.5"/></defs>
+<g class="cm__room">${organ('dividing-cell', 600, 337.5, 1200)}</g>
+<g class="cm__helix" data-show="0"><path d="M936 431C940 462 880 452 872 484S900 536 930 548" class="cm__thread"/>${organ('helix', 1022, 566, 226, 'transform="rotate(9 1022 566)"')}</g>
+${ORDER.map(chromosome).join('')}
+<g class="cm__w">
+${mol('egfr-osimertinib', 362, 330, HB, 'data-show="1"')}${mol('kras-sotorasib', 734, 316, HB, 'data-show="1"')}${mol('p53-dna', 950, 548, HB, 'data-show="1"')}${mol('her2-trastuzumab', 1104, 546, HB, 'data-show="1"')}
+${flow('M305 213C318 236 340 262 352 292', '1')}${flow('M677 197C692 226 716 262 728 288', '1')}${flow('M974 176C956 200 962 400 950 492', '1')}${flow('M1047 270C1056 290 1054 380 1062 404S1094 450 1100 488', '1')}
+${mol('cftr', 498, 508, HB, 'data-show="2"')}${flow('M386 387C430 396 478 420 492 454', '2')}
+${mol('cyp2c9-warfarin', 430, 512, 21, 'data-show="3"')}${mol('warfarin', 498, 366, 21, 'data-show="3"')}${flow('M305 391C350 392 396 412 412 440', '3')}${flow('M494 380C484 404 462 420 448 446', '3')}
+<g data-show="4"><g class="cm__far">${organ('cell-red', 846, 506, 100)}${organ('cell-red-side', 1160, 430, 80)}</g>${organ('cell-red-side', 938, 604, 122)}${organ('cell-red', 1100, 560, 190)}</g>
+${mol('hemoglobin', 868, 220, 23, 'data-show="4"')}${flow('M731 82C776 82 816 100 836 140', '4')}${flow('M1009 116C968 112 924 116 902 142', '4')}${flow('M872 372C884 410 960 450 1030 500', '4')}
+${flow('M299 485C360 452 404 452 451 471', '4')}${flow('M451 480C404 510 350 520 299 494', '4')}
+${mol('sry-dna', 972, 330, 38, 'data-show="5"')}${flow('M694 42C820 44 930 90 950 226', '5')}
+<g data-show="5">${big('X', 458, 440, 1.55)}${big('X', 502, 440, 1.55)}${big('X', 642, 440, 1.55)}${big('Y', 686, 440, 1.55)}</g>
+</g>
+<g class="cm__n">
+${mol('p53-dna', 390, 706, 10, 'data-show="1"')}${mol('her2-trastuzumab', 520, 700, 10, 'data-show="1"')}${flow('M396 505C382 550 388 630 388 666', '1')}${flow('M444 568C470 600 510 620 516 654', '1')}
+${mol('cftr', 508, 690, 11, 'data-show="2"')}
+${mol('cyp2c9-warfarin', 470, 690, 18, 'data-show="3"')}${flow('M274 262C330 300 350 420 352 480S390 620 420 640', '3')}
+<g data-show="4">${organ('cell-red', 350, 724, 124)}${organ('cell-red-side', 214, 750, 90)}</g>${mol('hemoglobin', 270, 560, 20, 'data-show="4"')}${flow('M74 464C130 460 180 480 204 510', '4')}${flow('M476 467C420 452 360 470 330 506', '4')}${flow('M254 324C300 296 360 290 424 308', '4')}${flow('M424 318C370 334 310 344 254 332', '4')}
+${mol('sry-dna', 446, 520, 32, 'data-show="5"')}${flow('M444 52C560 90 570 300 500 430', '5')}
+</g>
+<g class="cm__pair">${flow('M199 32C330 8 470 8 601 32', '5')}</g>
+<g class="cm__lens" data-show="6"><path d="M228 216L${onRing(15900, 91).join(' ')}M228 242L${onRing(9500, 91).join(' ')}"/></g>
+<g class="cm__mito">${organ('mitochondrion-open', 0, 0, 380)}</g>
+<g class="cm__ring">${organ('mtdna-ring', 0, 0, 520)}</g>`;
+
+const bottom = (p: Put, id: string) => p[1] + (CH[id]![0] - CH[id]![1]) * p[2] + 5;
+const names = (P: Plan[], n: boolean): StageLabel[] => P.flatMap((p, s) => Object.entries(p).map(([id, v]) => ({ at: [v[0], bottom(v, id)] as const, t: s ? (/\d/.test(id) ? `${id} 號` : id) : id, side: 'b' as const, show: n ? `${s} n` : `${s}`, narrow: n ? undefined : '' })));
+type Tag = [gene: string, name: string, s?: string, dx?: number, dy?: number, side?: StageLabel['side'], w?: number];
+const tags = (P: Plan[], step: number, n: boolean, list: Tag[]): StageLabel[] => list.map(([gene, t, s, dx = 12, dy = 0, side = 'r', w = 6]) => {
+  const [id, mb] = G[gene]!, [x, y, k] = P[step]![id]!, gy = y + (mb - CH[id]![1]) * k, edge = 12.2 * k * (side === 'l' ? -1 : 1);
+  return { at: [x + (side === 't' ? 0 : edge) + dx, gy + dy], to: [x + (side === 't' ? edge * 0.9 : edge), gy], t, s, side, w, show: n ? `${step} n` : `${step}`, narrow: n ? undefined : '' };
+});
+const genes = Object.keys(G).length - 1 + 3; // SHOX is on X and on Y; three genes on the mitochondrial ring
+const labels: StageLabel[] = [
+  ...names(WIDE, false), ...names(NARROW, true),
+  { at: [1040, 82], t: '粒線體', s: '另有一小圈 DNA', side: 'r', show: '0', w: 8, narrow: '' },
+  { at: [1022, 604], t: '拉開來是一條 DNA', side: 'b', show: '0', w: 14, narrow: '' },
+  { at: [474, 606], to: [455, 477], t: `橘黃色的環：${genes} 個有名的基因`, s: '環的位置就是基因真正的位置', side: 'r', show: '0', w: 16, narrow: '' },
+  ...tags(WIDE, 1, false, [['APC', 'APC', '大腸癌常見突變', 12, 0, 'r', 5.6], ['EGFR', 'EGFR', '肺癌標靶藥的靶點', 14, -52, 'r', 6], ['BRAF', 'BRAF', '黑色素瘤常見突變', 12, 0, 'r', 5.6], ['MYC', 'MYC', '催促細胞分裂', 12, 0, 'r', 6.2], ['KRAS', 'KRAS', '胰臟癌常見突變', 14, -52, 'r', 6], ['BRCA2', 'BRCA2', '修補 DNA', 14, -18], ['RB1', 'RB1', '視網膜母細胞瘤', 14, 28, 'r', 4.3], ['TP53', 'TP53', '最常突變的抑癌基因', 16, -30, 'r', 7], ['ERBB2', 'ERBB2', '做出 HER2', 16, -16, 'r', 7], ['BRCA1', 'BRCA1', '修補 DNA', 16, 36, 'r', 7]]),
+  { at: [950, 598], t: 'p53 蛋白質', s: '抓著 DNA', side: 'b', show: '1', narrow: '' }, { at: [1100, 602], t: 'HER2 與抗體藥', side: 'b', show: '1', narrow: '' },
+  ...tags(WIDE, 2, false, [['HTT', 'HTT', '亨丁頓舞蹈症', 34, -16, 't', 8], ['SMN1', 'SMN1', '脊髓性肌肉萎縮症', 12, 0, 'r', 5], ['SLC25A13', 'SLC25A13', '希特林蛋白缺乏症', 14, -14, 'r', 9], ['CFTR', 'CFTR', '囊腫纖維症', 14, 6, 'r', 9], ['PAH', 'PAH', '苯酮尿症', 12, 0, 'r', 5], ['GJB2', 'GJB2', '先天性聽損', 6, -78, 't', 7], ['FBN1', 'FBN1', '馬凡氏症', 12, 0, 'r', 6], ['HEXA', 'HEXA', '戴薩克斯症', 12, 0, 'r', 6], ['LDLR', 'LDLR', '家族性高膽固醇血症', 0, -48, 't', 10]]),
+  { at: [498, 562], t: 'CFTR 蛋白質', s: '細胞膜上的鹽分通道', side: 'b', show: '2', w: 11, narrow: '' },
+  ...tags(WIDE, 3, false, [['TPMT', 'TPMT', '', 14, -14], ['HLA-B', 'HLA-B', '有些型別會對特定藥物嚴重過敏', 14, 4, 'r', 6], ['CYP2C9', 'CYP2C9', '分解 warfarin', 14, -40, 'r', 9], ['SLCO1B1', 'SLCO1B1', '把降血脂藥送進肝臟', 12, 0, 'r', 5.8], ['ALDH2', 'ALDH2', '喝酒臉紅', 12, 0, 'r', 6], ['NUDT15', 'NUDT15', '影響化療藥的耐受', 12, 0, 'r', 4.6], ['VKORC1', 'VKORC1', 'warfarin 的靶點', 12, 0, 'r', 4.6], ['CYP2D6', 'CYP2D6', '分解許多常用藥', 10, 0, 'r', 5]]),
+  { at: [430, 582], t: 'CYP2C9 酵素', s: '縫隙裡的粉紅色就是藥', side: 'b', show: '3', w: 14, narrow: '' }, { at: [520, 356], t: 'warfarin', side: 'l', show: '3', narrow: '' },
+  ...tags(WIDE, 4, false, [['HFE', 'HFE', '鐵質吸收過多', 12, 0, 'r', 5], ['JAK2', 'JAK2', '紅血球過度增生', 12, 0, 'r', 8], ['ABL1', 'ABL1', '', 14, -34], ['ABO', 'ABO', '決定 ABO 血型', 14, 40, 'r', 9], ['BCR', 'BCR', '和 ABL1 接錯，會引起白血病', 14, 0, 'r', 5.8], ['HBB', 'HBB', 'β 鏈', 14, -34], ['HBA1', 'HBA1', 'α 鏈', -14, -40, 'l', 8]]),
+  { at: [868, 316], t: '血紅素', s: '兩條 α 鏈、兩條 β 鏈', side: 'b', show: '4', w: 12, narrow: '' },
+  ...tags(WIDE, 5, false, [['SHOX', 'SHOX', '影響身高', 16, 36, 'r', 9], ['DMD', 'DMD', '裘馨氏肌肉失養症', 16, 0, 'r', 12], ['XIST', 'XIST', '讓第二條 X 安靜下來', 16, 0, 'r', 12], ['F9', 'F9', 'B 型血友病', 16, -44, 'r', 9], ['FMR1', 'FMR1', 'X 染色體脆折症', 16, -20, 'r', 12], ['F8', 'F8', 'A 型血友病', 16, 10, 'r', 9], ['SRY', 'SRY', '啟動睪丸發育', 16, 22, 'r', 8], ['DAZ1', 'DAZ1', '製造精子', 16, 18, 'r', 8]]),
+  { at: [410, 26], t: '配對區', s: 'X 和 Y 只剩兩端還會交換片段', side: 'b', show: '5', w: 15, narrow: '' },
+  { at: [480, 592], t: '女性多半是 XX', side: 'b', show: '5', w: 12, narrow: '' }, { at: [664, 592], t: '男性多半是 XY', side: 'b', show: '5', w: 12, narrow: '' },
+  { at: [972, 426], t: 'SRY 蛋白質', s: '抓住 DNA，把它折彎', side: 'b', show: '5', w: 12, narrow: '' },
+  ...tags(NARROW, 1, true, [['APC', 'APC', '大腸癌', 8], ['EGFR', 'EGFR', '肺癌', 8], ['BRAF', 'BRAF', '黑色素瘤', 8], ['MYC', 'MYC', '', 8], ['KRAS', 'KRAS', '胰臟癌', 8], ['BRCA2', 'BRCA2', '', 8, -8], ['RB1', 'RB1', '', 8, 12], ['TP53', 'TP53', '抑癌基因', 10, -12], ['ERBB2', 'ERBB2', '', 10, -6], ['BRCA1', 'BRCA1', '', 10, 22]]),
+  { at: [386, 744], t: 'p53', side: 'b', show: '1 n' }, { at: [520, 744], t: 'HER2', side: 'b', show: '1 n' },
+  ...tags(NARROW, 2, true, [['HTT', 'HTT', '亨丁頓舞蹈症', 10, -14, 'r', 7], ['SMN1', 'SMN1', '脊髓性肌肉萎縮症', 8, 0, 'r', 5.4], ['SLC25A13', 'SLC25A13', '希特林蛋白缺乏症', 8, -36, 'r', 6], ['CFTR', 'CFTR', '囊腫纖維症', 8, 20, 'r', 7], ['PAH', 'PAH', '苯酮尿症', 8], ['GJB2', 'GJB2', '先天性聽損', 8, -44, 'r', 5.6], ['FBN1', 'FBN1', '馬凡氏症', 8, -10], ['HEXA', 'HEXA', '', 8, 10], ['LDLR', 'LDLR', '', 8]]),
+  { at: [508, 734], t: 'CFTR 蛋白質', side: 'b', show: '2 n' },
+  ...tags(NARROW, 3, true, [['TPMT', 'TPMT', '', 8, -8], ['HLA-B', 'HLA-B', '藥物過敏', 8, 8], ['CYP2C9', 'CYP2C9', '', 8, -10], ['SLCO1B1', 'SLCO1B1', '', 8], ['ALDH2', 'ALDH2', '喝酒臉紅', 8], ['NUDT15', 'NUDT15', '化療藥耐受', 8], ['VKORC1', 'VKORC1', '', 8], ['CYP2D6', 'CYP2D6', '', 8]]),
+  { at: [470, 748], t: 'CYP2C9 抓著藥', side: 'b', show: '3 n' },
+  ...tags(NARROW, 4, true, [['HFE', 'HFE', '鐵質過多', 8], ['JAK2', 'JAK2', '紅血球增生', 8], ['ABL1', 'ABL1', '', 8, -20], ['ABO', 'ABO', '血型', 8, 26], ['BCR', 'BCR', '白血病', 8], ['HBB', 'HBB', 'β 鏈', 8, -22], ['HBA1', 'HBA1', 'α 鏈', -6, -26, 'l']]),
+  { at: [270, 624], t: '血紅素', side: 'b', show: '4 n' },
+  ...tags(NARROW, 5, true, [['SHOX', 'SHOX', '身高', 10, 20], ['DMD', 'DMD', '裘馨氏肌肉失養症', 10, 0, 'r', 9], ['XIST', 'XIST', '讓第二條 X 安靜', 10, 0, 'r', 9], ['F9', 'F9', 'B 型血友病', 10, -46, 'r', 8], ['FMR1', 'FMR1', 'X 染色體脆折症', 10, -18, 'r', 8], ['F8', 'F8', 'A 型血友病', 10, 18, 'r', 8], ['SRY', 'SRY', '啟動睪丸發育', 10, 6, 'r', 5], ['DAZ1', 'DAZ1', '製造精子', 10, 34, 'r', 5]]),
+  { at: [446, 600], t: 'SRY 抓著 DNA', side: 'b', show: '5 n' },
+  { at: [RX, 338], t: '16,569 個字母', s: '37 個基因：13 個做蛋白質，24 個做 RNA', side: 'c', look: 'big', show: '6', w: 11, narrow: '' },
+  { at: [272, 484], t: '16,569 個字母', s: '37 個基因', side: 'c', look: 'big', show: '6 n' }, { at: [300, 196], t: '一個粒線體', side: 'b', show: '6 n' },
+  { at: [398, 344], to: toN(1125), t: 'MT-RNR1', s: '藥物性聽損', side: 'b', show: '6 n' }, { at: [470, 548], to: toN(3267), t: 'MT-TL1', s: 'MELAS', side: 'l', show: '6 n' }, { at: [192, 584], to: toN(11449), t: 'MT-ND4', s: '視神經病變', side: 'r', show: '6 n' },
+  { at: [1000, 96], to: onRing(1125, 90), t: 'MT-RNR1', s: '有些變化碰到特定抗生素會聽損', side: 'r', show: '6', w: 9, narrow: '' },
+  { at: [1064, 290], to: onRing(3267, 90), t: 'MT-TL1', s: '中風樣發作（MELAS）', side: 'r', show: '6', w: 6.6, narrow: '' },
+  { at: [500, 520], to: onRing(11449, 90), t: 'MT-ND4', s: '雷伯氏視神經病變', side: 'l', show: '6', w: 9, narrow: '' },
+  { at: [650, 40], to: onRing(16300, 90), t: '控制區', s: '複製從這裡開始', side: 'l', show: '6', w: 9, narrow: '' },
+  { at: [215, 352], t: '一個粒線體', s: '每個都有好幾圈一樣的 DNA', side: 'b', show: '6', w: 13, narrow: '' },
+];
+---
+
+<Stage id="chromosome-map" narrowAspect={[3, 4]} cams={WIDE.map(() => [0, 0, 1200] as const)} camsNarrow={WIDE.map(() => [0, 0, 600] as const)} labels={labels}>
+  <Fragment set:html={art} />
+</Stage>
+<style is:inline set:html={css} />
+<style is:inline>
+  .stage--chromosome-map { background: var(--plate-bg); --cm-back: 0.1; }
+  .cm__room { opacity: 0.6; }
+  bm-plate:not([data-step='0']) .cm__room { opacity: 0.38; }
+  .cm__room .only-dark { opacity: 0.45; }
+  .stage--chromosome-map .stage__lab b { white-space: nowrap; }
+  .stage--chromosome-map .stage__lab { text-shadow: 0 0 3px var(--plate-bg), 0 0 6px var(--plate-bg), 0 0 9px var(--plate-bg); }
+  .cm__c { transform: translate(var(--x), var(--y)) scale(var(--k)); }
+  .cm__r0, .cm__r1 { fill: none; stroke-linecap: round; }
+  .cm__r0 { stroke: var(--art-ink); stroke-width: 3.6; }
+  .cm__r1 { stroke: var(--art-glow); stroke-width: 2.3; }
+  .cm__thread { fill: none; stroke: var(--hue-research-tools); stroke-width: 3; stroke-linecap: round; }
+  .cm__flow { fill: none; stroke: var(--art-glow); stroke-width: 4.4; stroke-linecap: round; stroke-dasharray: 0.1 9; }
+  .cm__flow0 { stroke: var(--art-ink); stroke-width: 7; }
+  .cm__mito { transform: translate(836px, 118px); }
+  bm-plate:not([data-step='0'], [data-step='6']) .cm__mito { transform: translate(1500px, -60px); opacity: 0; }
+  bm-plate[data-step='6'] .cm__mito { transform: translate(215px, 252px); opacity: 1; }
+  .cm__ring { transform: translate(228px, 229px) scale(0.05); opacity: 0; }
+  bm-plate[data-step='6'] .cm__ring { transform: translate(784px, 338px); opacity: 1; }
+  .cm__lens path { fill: none; stroke: var(--c-fg); stroke-width: 1.8; stroke-dasharray: 6 5; opacity: 0.55; }
+  .cm__far { opacity: 0.55; }
+  @container plate (min-width: 44.001rem) { .stage--chromosome-map [data-show~='n'], .cm__n { display: none; } }
+  @container plate (max-width: 44rem) {
+    .cm__w, .cm__helix, .cm__pair, .cm__lens { display: none; }
+    .cm__room { transform: translate(-100px, -60px) scale(1.4) rotate(0.001deg); }
+    .cm__mito { transform: translate(430px, 64px) scale(0.62); }
+    bm-plate[data-step='6'] .cm__mito { transform: translate(300px, 112px) scale(0.86); }
+    bm-plate[data-step='6'] .cm__ring { transform: translate(300px, 480px); }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .cm__c, .cm__mito, .cm__ring, .cm__room { transition: transform 1s cubic-bezier(0.65, 0, 0.35, 1), opacity 0.6s ease; }
+    .cm__flow { animation: plate-flow 2.4s linear infinite; }
+  }
+</style>

@@ -2,10 +2,12 @@
 /** 連到基因主題：<TopicLink id="crispr-cas" /> */
 import { getEntry } from 'astro:content';
 import { topicHref } from '../../lib/paths';
+/** names of pages that are registered but not published yet: shown as plain text */
+import names from '../../data/names.json';
 interface Props {
   id: string;
 }
 const e = await getEntry('gene-topics', Astro.props.id);
 ---
 
-{e ? <a href={topicHref(e.id)}>{Astro.slots.has('default') ? <slot /> : e.data.title}</a> : Astro.slots.has('default') ? <slot /> : <span>{Astro.props.id}</span>}
+{e ? <a href={topicHref(e.id)}>{Astro.slots.has('default') ? <slot /> : e.data.title}</a> : Astro.slots.has('default') ? <slot /> : <span>{(names.topics as Record<string, string>)[Astro.props.id] ?? Astro.props.id}</span>}

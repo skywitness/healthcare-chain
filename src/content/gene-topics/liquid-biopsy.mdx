@@ -1,0 +1,406 @@
+---
+title: 液態切片
+titleEn: Liquid biopsy
+part: tech
+order: 27
+tagline: 抽一管血，找腫瘤掉進血液裡的 DNA
+description: 腫瘤會把 DNA 碎片掉進血液。這頁說明怎麼找到它、為什麼用在選藥最成熟、用來判斷手術後要不要化療還有失敗的試驗，以及 2026 年 12 月美國核准的多癌血液篩檢能做到什麼、做不到什麼。
+keyFacts:
+- label: Galleri 能找出的癌症比例
+  value: 31.6%–35.0%
+  asOf: '2026-12-15'
+  src: fda-galleri
+  basis: official
+  note: 兩項大型研究裡，12 個月內診斷出的癌症有多少被驗出；偽陽性率 0.15%–0.26%
+- label: 加做 Galleri，晚期癌症有沒有變少
+  value: 沒有（發生率比 1.03）
+  asOf: '2026-09-22'
+  src: nhs-galleri
+  basis: study
+  note: 英國 14 萬 2,250 人的隨機試驗，第三、四期癌症合計，兩組差別不顯著
+- label: 抽血篩大腸癌的靈敏度
+  value: 83.1%
+  asOf: 2024-03
+  src: eclipse
+  basis: study
+  note: Shield 檢測；對大腸癌前病變只有 13.2%
+- label: 血液裡的突變，多少其實來自血球
+  value: 53.2%
+  asOf: 2019-11
+  src: ch-2019
+  basis: study
+  note: 124 名轉移癌病人；沒有癌症的人是 81.6%
+milestones:
+- year: '2014'
+  text: 研究 640 名病人：多種晚期癌症有 75% 以上的人，血液裡驗得到腫瘤 DNA；四種早期癌症約一半到七成。
+  src:
+  - bettegowda
+- year: 2016-06
+  text: 美國核准羅氏的 cobas 檢測可以用血漿驗 EGFR 突變。
+  src:
+  - fda-cobas
+- year: 2020-08
+  text: 美國核准 Guardant360 CDx 和 FoundationOne Liquid CDx，一次驗很多個基因。
+  src:
+  - nci-liquid
+- year: 2024-07
+  text: 美國核准 Shield，用抽血篩檢大腸癌。
+  src:
+  - fda-shield
+- year: 2025-10
+  text: IMvigor011 試驗證明，用抽血挑出的膀胱癌病人，術後用免疫藥活得比較久。
+  src:
+  - imvigor011
+- year: 2026-05
+  text: 美國同一天核准 Signatera CDx 和免疫藥 atezolizumab，用在術後血液仍驗到腫瘤 DNA 的膀胱癌。
+  src:
+  - fda-signatera
+  - fda-atezo
+- year: 2026-09
+  text: 美國加速核准 camizestrant，用抽血抓到抗藥突變就換藥，不等腫瘤變大。
+  src:
+  - fda-cami
+- year: 2026-12
+  text: 美國核准第一個多癌血液檢測 Galleri，對象是 50 歲以上的人。
+  src:
+  - fda-galleri
+players:
+- company: guardant-health
+  name: Guardant Health
+  text: 選藥用的 Guardant360，和篩檢大腸癌的 Shield。
+  src:
+  - gh-liquid
+  - fda-shield
+- company: natera
+  name: Natera
+  text: Signatera 先讀病人自己的腫瘤，再替他訂做一套抽血檢測。
+  src:
+  - fda-signatera
+- company: grail
+  name: GRAIL
+  text: 多癌檢測 Galleri 的公司，核准當天把美國自費價從 949 美元降到 799 美元。
+  src:
+  - grail
+- company: roche
+  name: 羅氏（Roche）
+  text: cobas 血漿 EGFR 檢測；旗下的免疫藥 atezolizumab 和 Signatera CDx 搭配使用。
+  src:
+  - fda-cobas
+  - fda-signatera
+- name: Foundation Medicine
+  text: FoundationOne Liquid CDx，一次檢查 300 多個基因。
+  src:
+  - nci-liquid
+genes:
+- egfr
+- kras
+- esr1
+- pik3ca
+drugs:
+- osimertinib
+- ribociclib
+conditions:
+- non-small-cell-lung-cancer
+- breast-cancer
+- bladder-cancer
+- colorectal-cancer
+related:
+- cancer-genomics
+- panel-exome-genome
+- epigenetics
+- prenatal-newborn-screening
+- sanger-short-read
+plates: []
+glossary:
+- liquid-biopsy
+- dna
+- mutation
+- ngs
+- companion-diagnostic
+- targeted-therapy
+- false-positive
+- accelerated-approval
+- overall-survival
+sources:
+- key: medl-ctdna
+  title: What is circulating tumor DNA and how is it used to diagnose and manage cancer?
+  publisher: 美國國家醫學圖書館 MedlinePlus Genetics
+  url: https://medlineplus.gov/genetics/understanding/testing/circulatingtumordna/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: bettegowda
+  title: Detection of circulating tumor DNA in early- and late-stage human malignancies
+  publisher: Science Translational Medicine（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/24553385
+  type: paper
+  lang: en
+  published: 2014-02
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: ch-2019
+  title: High-intensity sequencing reveals the sources of plasma circulating cell-free DNA variants
+  publisher: Nature Medicine（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/31768066
+  type: paper
+  lang: en
+  published: '2019-11-25'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: fda-cobas
+  title: openFDA：cobas EGFR Mutation Test v2 上市前核准（P150047）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/device/pma.json?search=pma_number:P150047&limit=20
+  type: regulator
+  lang: en
+  published: '2016-06-01'
+  accessed: '2026-12-25'
+- key: nci-liquid
+  title: FDA Approves Blood Tests That Can Help Guide Cancer Treatment
+  publisher: 美國國家癌症研究所（NCI）
+  url: https://www.cancer.gov/news-events/cancer-currents-blog/2020/fda-guardant-360-foundation-one-cancer-liquid-biopsy
+  type: government
+  lang: en
+  published: '2020'
+  accessed: '2026-12-25'
+- key: gh-liquid
+  title: FDA Approves New Guardant360 Liquid CDx
+  publisher: Guardant Health
+  url: https://investors.guardanthealth.com/press-releases/press-releases/2026/FDA-Approves-New-Guardant360-Liquid-CDx-the-Largest-FDA-Approved-Liquid-Biopsy-Panel-with-a-100x-Expanded-Footprint/default.aspx
+  type: press-release
+  lang: en
+  published: '2026-05-20'
+  accessed: '2026-12-25'
+- key: serena6
+  title: First-Line Camizestrant for Emerging ESR1-Mutated Advanced Breast Cancer
+  publisher: The New England Journal of Medicine（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/40454637
+  type: paper
+  lang: en
+  published: '2025-06-01'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: fda-cami
+  title: FDA grants accelerated approval to camizestrant with a CDK4/6 inhibitor for ESR1-Mutated HR-positive, HER2-negative locally advanced or metastatic breast cancer
+  publisher: 美國 FDA
+  url: https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-camizestrant-cdk46-inhibitor-esr1-mutated-hr-positive-her2-negative
+  type: regulator
+  lang: en
+  published: '2026-09-04'
+  accessed: '2026-12-25'
+- key: tfda-licences
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: camizestrant：衛部藥輸字第029260號，2026-11-27 發證；atezolizumab（癌自禦）的適應症沒有膀胱癌
+- key: nhi-list
+  title: 藥品給付規定第 9 節抗癌瘤藥物：條文目錄（健保署 2026-11-23 版）
+  publisher: 健保藥品給付規定（逐字轉載健保署公告）
+  url: https://nhi.hematology.tw/ch/9
+  type: other
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+- key: imvigor011
+  title: ctDNA-Guided Adjuvant Atezolizumab in Muscle-Invasive Bladder Cancer
+  publisher: The New England Journal of Medicine（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/41124204
+  type: paper
+  lang: en
+  published: '2025-10-20'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: fda-signatera
+  title: openFDA：Signatera CDx 上市前核准（P260004）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/device/pma.json?search=pma_number:P260004
+  type: regulator
+  lang: en
+  published: '2026-05-15'
+  accessed: '2026-12-25'
+- key: fda-atezo
+  title: FDA approves atezolizumab for adjuvant treatment of muscle invasive bladder cancer patients with molecular residual disease
+  publisher: 美國 FDA
+  url: https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-atezolizumab-adjuvant-treatment-muscle-invasive-bladder-cancer-patients-molecular
+  type: regulator
+  lang: en
+  published: '2026-05-15'
+  accessed: '2026-12-25'
+- key: dynamic5
+  title: 'Circulating tumor DNA analysis guiding adjuvant therapy in stage II colon cancer: 5-year outcomes of the randomized DYNAMIC trial'
+  publisher: Nature Medicine（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/40055522
+  type: paper
+  lang: en
+  published: '2025-03-07'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: dynamic2022
+  title: Circulating Tumor DNA Analysis Guiding Adjuvant Therapy in Stage II Colon Cancer
+  publisher: The New England Journal of Medicine（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/35657320
+  type: paper
+  lang: en
+  published: '2022-06-04'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: dynamic3
+  title: 'Circulating tumor DNA-guided adjuvant therapy in locally advanced colon cancer: the randomized phase 2/3 DYNAMIC-III trial'
+  publisher: Nature Medicine（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/41115959
+  type: paper
+  lang: en
+  published: '2025-10-20'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: eclipse
+  title: A Cell-free DNA Blood-Based Test for Colorectal Cancer Screening
+  publisher: The New England Journal of Medicine（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/38477985
+  type: paper
+  lang: en
+  published: 2024-03
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: fda-shield
+  title: openFDA：Shield 上市前核准（P230009）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/device/pma.json?search=pma_number:P230009&limit=100
+  type: regulator
+  lang: en
+  published: '2024-07-26'
+  accessed: '2026-12-25'
+- key: fda-simplescreen
+  title: openFDA：SimpleScreen CRC 上市前核准（P250029）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/device/pma.json?search=pma_number:P250029
+  type: regulator
+  lang: en
+  published: '2026-07-24'
+  accessed: '2026-12-25'
+- key: fda-galleri
+  title: First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older
+  publisher: 美國 FDA
+  url: https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older
+  type: regulator
+  lang: en
+  published: '2026-12-15'
+  accessed: '2026-12-25'
+- key: fda-panel
+  title: '24 Hour Summary: Molecular and Clinical Genetics Panel Meeting, September 23, 2026'
+  publisher: 美國 FDA
+  url: https://www.fda.gov/media/195032/download
+  type: regulator
+  lang: en
+  published: 2026-09
+  accessed: '2026-12-25'
+- key: nhs-galleri
+  title: Effect of Screening with Multicancer Early-Detection Test on Late-Stage Cancer Diagnosis
+  publisher: The New England Journal of Medicine（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/42776074
+  type: paper
+  lang: en
+  published: '2026-09-22'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: onclive
+  title: FDA Approves Galleri for Multi-Cancer Detection in Adults Ages 50 Years and Older
+  publisher: OncLive
+  url: https://www.onclive.com/view/fda-approves-galleri-for-multi-cancer-detection-in-adults-ages-50-years-and-older
+  type: news
+  lang: en
+  published: '2026-12-15'
+  accessed: '2026-12-25'
+- key: grail
+  title: FDA Approves GRAIL’s Galleri as the First and Only Approved Multi-Cancer Detection Test
+  publisher: GRAIL
+  url: https://grail.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test/
+  type: press-release
+  lang: en
+  published: '2026-12-15'
+  accessed: '2026-12-25'
+- key: tfda-devices
+  title: 醫療器材許可證資料集
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.fda.gov.tw/data/opendata/export/68/csv
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: cobas EGFR Mutation Test v2：衛部醫器輸字第028935號，可驗血漿；以 Galleri、GRAIL、Shield、Guardant、Signatera、Natera 搜尋，沒有符合的許可證
+- key: cna-ngs
+  title: 健保NGS擴大適用癌別9月上路　擬再增液態切片
+  publisher: 中央社
+  url: https://www.cna.com.tw/news/ahel/202609130190.aspx
+  type: news
+  lang: zh-TW
+  published: '2026-09-13'
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: gene-writer-6
+  checkedBy: gene-checker-6
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源；更正「美國只核准兩種篩檢」，補上 2026 年 7 月核准的 SimpleScreen CRC、atezolizumab 膀胱癌核准與台灣醫材許可證現況
+---
+
+## 先說結論
+
+<Term id="liquid-biopsy">液態切片</Term>是抽血找腫瘤的痕跡，不必開刀或用針取組織。它的證據強弱，要看拿來做什麼：
+
+- **幫晚期病人選藥**：最成熟，美國 2016 年就開始核准。<Cite k="fda-cobas" />
+- **追蹤抗藥、找手術後殘留的癌細胞**：2026 年這兩種用途都在美國取得核准，<Cite k="fda-cami" /><Cite k="fda-signatera" />但也有試驗沒有達標。<Cite k="dynamic3" />
+- **替沒有症狀的人篩檢**：美國已經核准抽血篩大腸癌和篩多種癌症的檢測。篩多種癌症的那一種，還沒有證據能讓人活得更久。<Cite k="fda-panel" />
+
+抽血沒驗到，不等於沒有癌症。這句話在每一種用途都成立。<Cite k="nci-liquid" /><Cite k="fda-galleri" />
+
+## 怎麼從一管血裡找到腫瘤
+
+細胞死掉以後會碎開，<Term id="dna">DNA</Term> 碎片進到血液，每段通常不到 200 個字母。腫瘤細胞也一樣，它掉出來的碎片叫循環腫瘤 DNA（ctDNA）。量有多少，和癌症的種類、位置、期別有關。<Cite k="medl-ctdna" />難處在於，血液裡大部分碎片都來自正常細胞。
+
+<FlowSteps title="從抽血到報告" steps={[{ title: "抽血", detail: "分離出血漿，取出裡面的 DNA 碎片" }, { title: "找記號", detail: "找突變，或找癌細胞特有的甲基化圖案" }, { title: "扣掉雜訊", detail: "排除來自血球的突變" }, { title: "判讀", detail: "有沒有腫瘤訊號、可能來自哪裡、對應哪種藥" }]} />
+
+找記號有兩種策略。一種是撒網：用<Term id="ngs">次世代定序</Term>一次看幾十到幾百個和癌症有關的基因。另一種是先讀病人自己的腫瘤，記下它獨有的<Term id="mutation">突變</Term>，再訂做一套檢測，只在血液裡找這幾個。Signatera 用的就是第二種。<Cite k="fda-signatera" />
+
+最常見的雜訊來自血球。造血細胞本身也會累積突變，不代表身上有腫瘤。有研究同時驗血漿和白血球，發現轉移癌病人血漿裡的突變，有 53.2% 看起來來自血球；沒有癌症的人更高，是 81.6%。<Cite k="ch-2019" />
+
+## 用途一：選藥，和提早發現抗藥
+
+晚期病人如果不方便再取一次腫瘤，可以抽血找<Term id="targeted-therapy">標靶藥</Term>對應的突變。例如<ConditionLink id="non-small-cell-lung-cancer">肺癌</ConditionLink>帶有 <GeneLink id="egfr">EGFR</GeneLink> 突變，可能適合 <DrugChip id="osimertinib" />，Guardant360 CDx 就是它的<Term id="companion-diagnostic">伴隨式診斷</Term>之一。<Cite k="nci-liquid" />在轉移性大腸癌，抽血驗 <GeneLink id="kras">KRAS</GeneLink> 突變能找出 87.2%。反過來說，每 100 個有突變的人會漏掉大約 13 個。<Cite k="bettegowda" />
+
+2026 年多了一種用法：還沒惡化就先換藥。SERENA-6 試驗的對象，是荷爾蒙受體陽性、HER2 陰性的晚期<ConditionLink id="breast-cancer">乳癌</ConditionLink>病人。3,256 人在第一線治療期間，每兩三個月抽血一次，看有沒有出現 <GeneLink id="esr1">ESR1</GeneLink> 抗藥突變。驗到突變、影像上還沒惡化的 315 人隨機分組。兩組都繼續吃原本的標靶藥（CDK4/6 抑制劑）。把搭配的荷爾蒙藥換成 camizestrant 的人，疾病沒有惡化的時間中位數是 16.0 個月，沒換的是 9.2 個月。<Cite k="serena6" />美國 9 月給予<Term id="accelerated-approval">加速核准</Term>，仿單有加框警語，也就是最嚴重等級的警示，提醒和某些藥併用可能心律不整；能不能延長<Term id="overall-survival">存活</Term>還不知道。<Cite k="fda-cami" />台灣在 2026 年 11 月 27 日核發許可證，條件同樣是治療中驗到 ESR1 突變。<Cite k="tfda-licences" />健保 2026-11-23 版的抗癌藥規定裡，還沒有列入這個藥。<Cite k="nhi-list" />
+
+## 用途二：手術後，還有沒有癌細胞
+
+腫瘤切掉了，影像也看不到，血液裡卻驗到腫瘤 DNA，代表可能還有殘留。
+
+最有力的證據來自<ConditionLink id="bladder-cancer">膀胱癌</ConditionLink>。IMvigor011 試驗在術後持續抽血，驗到陽性的 250 人，隨機接受免疫藥 atezolizumab 或安慰劑。用藥組的存活時間中位數是 32.8 個月，安慰劑組 21.1 個月；嚴重（第三、四級）不良事件的比例是 28% 和 22%。一直陰性的人不用藥。<Cite k="imvigor011" />美國在 2026 年 5 月核准這種用法，並核准用 Signatera CDx 挑出適合的病人。<Cite k="fda-atezo" />台灣的 atezolizumab 許可證上，目前沒有膀胱癌這一項。<Cite k="tfda-licences" />
+
+<ConditionLink id="colorectal-cancer">大腸癌</ConditionLink>的結果就不一致，兩項試驗做的都是結腸癌。
+
+- **第二期：成功。** 455 人的試驗裡，照抽血結果決定要不要化療，用化療的人是 15%，照傳統做法是 28%。<Cite k="dynamic2022" />五年沒有復發的比例是 88%，照傳統做法是 87%。<Cite k="dynamic5" />
+- **第三期：沒有達標。** 968 人的試驗裡，陰性的人減輕化療，三年沒有復發的比例是 85.3%，照標準治療的是 88.1%，沒辦法證明一樣好。陽性的人加強化療，也沒有比較好。<Cite k="dynamic3" />
+
+抽血能預測誰容易復發，這一點很清楚。知道以後該怎麼治療，要一種癌、一個期別分開證明。
+
+## 用途三：替健康的人篩檢
+
+美國 2024 年核准抽血篩檢大腸癌的 Shield，<Cite k="fda-shield" />2026 年 7 月又核准 Freenome 公司的 SimpleScreen CRC。<Cite k="fda-simplescreen" />兩種都給 45 歲以上、風險一般的人用，陽性要再做大腸鏡。Shield 能找出 83.1% 的大腸癌，但對癌前病變只有 13.2%；沒有癌症、也沒有嚴重癌前病變的人，有 10.4% 會驗出陽性。<Cite k="eclipse" />換句話說，它比較會找已經形成的癌症，很難在變成癌症以前就攔下來。
+
+2026 年 12 月 15 日，美國核准第一個多癌檢測 Galleri，看的是 DNA 上的<TopicLink id="epigenetics">甲基化</TopicLink>圖案，還會猜腫瘤在哪裡。它很少誤報，<Term id="false-positive">偽陽性</Term>率只有 0.15%–0.26%，但是漏掉的多：兩項大型研究裡，只找出 35.0% 和 31.6% 的癌症，而且愈早期愈難驗到。<Cite k="fda-galleri" />
+
+更重要的是，早點驗到有沒有好處。英國把 14 萬 2,250 人隨機分成兩組，每年抽血，最多三次，只有一組真的拿去檢驗。主要目標是減少 12 種癌症的第三、四期，結果兩組沒有明顯差別（發生率比 1.03）。單看第四期少了 14%，但剛好在統計的邊界上。<Cite k="nhs-galleri" />美國 FDA 的專家會議表決有效性，6 票贊成、4 票反對，反對的理由包括沒有長期結果。<Cite k="fda-panel" />核准的條件是再做一項 3 萬 5,000 人、為期三年的研究。<Cite k="onclive" />
+
+它是加做的檢查，不能取代原本的篩檢。結果陽性，要再做檢查才知道是不是癌症。<Cite k="fda-galleri" />
+
+## 台灣，和接下來要看的事
+
+健保從 2024 年 5 月給付癌症的次世代定序，2026 年 9 月擴大到更多乳癌和婦科癌病人。抽血驗的部分，健保署說「朝擴大方向研擬」。<Cite k="cna-ngs" />食藥署的醫材許可證資料裡，查得到能驗血漿的 cobas EGFR 檢測，查不到 Galleri、Shield 和 Signatera。<Cite k="tfda-devices" />
+
+還沒有答案的問題有三個：早期腫瘤掉出來的 DNA 太少，技術能不能再進步；驗到訊號卻找不到腫瘤的人，該追蹤多久；多癌篩檢能不能真的減少死亡。最後一題，美國的專家會議也要求繼續收集長期資料。<Cite k="fda-panel" />

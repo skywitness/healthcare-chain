@@ -2,10 +2,12 @@
 /** 連到基因頁：<GeneLink id="tp53" /> */
 import { getEntry } from 'astro:content';
 import { geneHref } from '../../lib/paths';
+/** names of pages that are registered but not published yet: shown as plain text */
+import names from '../../data/names.json';
 interface Props {
   id: string;
 }
 const e = await getEntry('genes', Astro.props.id);
 ---
 
-{e ? <a href={geneHref(e.id)}>{Astro.slots.has('default') ? <slot /> : e.data.symbol}</a> : Astro.slots.has('default') ? <slot /> : <span>{Astro.props.id}</span>}
+{e ? <a href={geneHref(e.id)}>{Astro.slots.has('default') ? <slot /> : e.data.symbol}</a> : Astro.slots.has('default') ? <slot /> : <span>{(names.genes as Record<string, string>)[Astro.props.id] ?? Astro.props.id}</span>}

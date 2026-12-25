@@ -1,0 +1,116 @@
+---
+/**
+ * 表觀遺傳: the same stretch of DNA in a nerve cell (upper row) and in a liver cell (lower row), from atomic coordinates and at
+ * one scale (0.8 drawing units per Å, 1,200 units = 150 nm); a third stretch, in a cancer cell, lies below the frame and is only
+ * visited in the last step. The cells are sculpted and far smaller than life next to the DNA. Models:
+ * scripts/illustrations/shapes/{chromatin,two-cells}.mjs, views/chromatin.json.
+ */
+import Stage, { type StageLabel } from '../Stage.astro';
+import { organ } from '../library';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+// close-ups: corners in ångström as in views/chromatin.json (x to the right, y up)
+const U = (x: number) => 600 + x * 0.8, V = (y: number) => 337.5 - y * 0.8;
+const SHOTS = [
+  ['chromatin-bead', 1, 342, 138, 684, 362],
+  ['chromatin-open', 2, -492, 84, 68, 412],
+  ['chromatin-closed', 3, -716, -470, 4, -34],
+] as const;
+const holes = SHOTS.map(([, s, a, b, c, d]) => `<clipPath id="ep-hole-${s}"><path clip-rule="evenodd" d="M-300 -600H1500V1300H-300ZM${U(a) + 1} ${V(d) + 1}H${U(c) - 1}V${V(b) - 1}H${U(a) + 1}z"/></clipPath>`).join('');
+const pic = (id: string, a: number, b: number, c: number, d: number) => organ(id, U((a + c) / 2), V((b + d) / 2), (c - a) * 0.8);
+const close = SHOTS.map(([id, s, a, b, c, d]) => `<g data-show="${s}">${pic(id, a, b, c, d)}</g>`).join('');
+const back = `<g class="ep__back">${[[180, 60], [1180, 60], [180, 1060], [1180, 1060]].map(([x, y]) => organ('nucleus-back', x!, y!, 1000)).join('')}</g>`;
+// light from a nucleus opens onto its stretch of chromatin and fades out
+const beam = (id: string, x: number, y: number, X: number, Y: number, half: number) => { const l = Math.hypot(X - x, Y - y), nx = -(Y - y) / l, ny = (X - x) / l, r = 11; return `<linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="${x}" y1="${y}" x2="${X}" y2="${Y}"><stop offset="0" class="ep__b0"/><stop offset="1" class="ep__b1"/></linearGradient><path d="M${(x + nx * r).toFixed(1)} ${(y + ny * r).toFixed(1)}L${(X + nx * half).toFixed(1)} ${(Y + ny * half).toFixed(1)}L${(X - nx * half).toFixed(1)} ${(Y - ny * half).toFixed(1)}L${(x - nx * r).toFixed(1)} ${(y - ny * r).toFixed(1)}Z" fill="url(#${id})"/>`; };
+const wide = `<g class="ep__wide">${beam('ep-b1', 108, 128, 430, 176, 150)}${beam('ep-b2', 1116, 574, 790, 512, 150)}${organ('nerve-open', 107, 190, 430)}${organ('liver-open', 1122, 575, 370)}</g>`;
+// phones: the same two stretches in a square, 1.265 units per Å
+const phone = `<g class="ep__phone">${beam('ep-b3', 284, 6, 440, 190, 130)}${beam('ep-b4', 934, 705, 790, 520, 130)}${organ('nerve-open', 283, 46, 280)}${organ('liver-open', 939, 705, 290)}${organ('chromatin-tall', 600, 337, 860)}</g>`;
+const run = (d: string) => `<path d="${d}" class="ep__run0"/><path d="${d}" class="ep__run"/>`;
+const ring = (x: number, y: number, r: number, on: string) => `<circle cx="${x}" cy="${y}" r="${r}" class="ep__ring" data-show="${on}"/>`;
+// step 4: the same gene in both rows, and what it is for
+const genes = `<g data-show="4"><g class="ep__wide"><path d="M455 256V390M800 296V418" class="ep__same"/>${run('M572 56C586 50 594 47 602 46')}${run('M598 26C500 10 320 8 176 36')}${run('M858 398C880 392 890 396 902 402')}${run('M968 452C1000 462 1024 474 1044 492')}${organ('proteins-synapsin', 626, 62, 92)}${organ('proteins-albumin', 934, 424, 96)}</g><g class="ep__pnine"><path d="M396 318V330M770 318V330" class="ep__same"/>${organ('proteins-synapsin', 566, 96, 120)}${organ('proteins-albumin', 986, 448, 120)}</g></g>`;
+const cancer = `<g data-show="5">${beam('ep-b5', 572, 736, 620, 872, 110)}${pic('chromatin-cancer', -352, -926, 502, -356)}${organ('cell-cancer', 572, 712, 150)}
+<path d="M800 716L748 664M806 752L742 748" class="ep__lens"/><circle cx="716" cy="706" r="47" class="ep__glass"/><clipPath id="ep-round"><circle cx="716" cy="706" r="46"/></clipPath><g clip-path="url(#ep-round)">${organ('hdac-pocket', 710, 706, 106)}</g><circle cx="716" cy="706" r="47" class="ep__lens"/></g>`;
+const marks = ring(292, 224, 10, '2') + ring(287, 545, 8, '3') + ring(623, 864, 9, '5');
+
+const chip = { look: 'chip' } as const;
+const labels: StageLabel[] = [
+  // 'p' = phones only
+  { ...chip, at: [100, 272], t: '神經細胞', side: 'c', show: '0 4', narrow: '' },
+  { ...chip, at: [1112, 470], t: '肝細胞', side: 'c', show: '0 4', narrow: '' },
+  { ...chip, at: [455, 292], t: '翻開：讀得到', side: 'c', show: '0', narrow: '' },
+  { ...chip, at: [800, 324], t: '收起：讀不到', side: 'c', show: '0', narrow: '' },
+  { ...chip, at: [630, 366], t: '上下是同一段 DNA', side: 'c', show: '0', narrow: '', w: 14 },
+  { ...chip, at: [452, -56], t: '神經細胞', side: 'c', show: '0 4 p' },
+  { ...chip, at: [716, 732], t: '肝細胞', side: 'c', show: '0 4 p' },
+  { ...chip, at: [424, 324], t: '翻開：讀得到', side: 'c', show: '0 p' },
+  { ...chip, at: [752, 324], t: '收起：讀不到', side: 'c', show: '0 p' },
+  // 1 the spool
+  { ...chip, at: [1066, 78], to: [1040, 88], t: 'DNA', s: '147 對字繞在上面', side: 'r', show: '1', w: 10, atNarrow: [934, 66] },
+  { ...chip, at: [950, 184], to: [981, 148], t: '組蛋白', s: '8 個拼成一個線軸', side: 'b', show: '1', w: 10, atNarrow: [968, 196] },
+  { ...chip, at: [1078, 184], to: [1065, 153], t: '露在外面的尾巴', s: '標記就貼在這裡', side: 'b', show: '1', w: 11, atNarrow: [1056, 190] },
+  // 2 the open page
+  { ...chip, at: [300, 66], to: [316, 112], t: '貼乙醯基的酵素', side: 't', show: '2', w: 10, atNarrow: [324, 60] },
+  { ...chip, at: [328, 244], to: [293, 224], t: '乙醯基', s: '讓尾巴鬆手', side: 'r', show: '2', w: 9, atNarrow: [312, 286] },
+  { ...chip, at: [482, 246], to: [466, 206], t: 'RNA 聚合酶', s: '沿著 DNA 抄寫', side: 'b', show: '2', w: 9, atNarrow: [480, 276] },
+  { ...chip, at: [598, 88], to: [563, 62], t: '抄好的 RNA', side: 'b', show: '2', w: 9, atNarrow: [544, 104] },
+  // 3 the closed page
+  { ...chip, at: [150, 396], to: [112, 400], t: '拿掉乙醯基的酵素', s: 'HDAC', side: 'r', show: '3', w: 12, atNarrow: [146, 378] },
+  { ...chip, at: [118, 606], to: [122, 552], t: '貼甲基的酵素', s: 'DNMT', side: 'b', show: '3', w: 9, atNarrow: [142, 622] },
+  { ...chip, at: [236, 606], to: [287, 546], t: '甲基標記', s: '叫基因安靜', side: 'b', show: '3', w: 9, atNarrow: [262, 652] },
+  { ...chip, at: [440, 634], to: [440, 606], t: '緊緊疊在一起', s: '抄寫機器擠不進來', side: 'b', show: '3', w: 12, atNarrow: [390, 668] },
+  // 4 two cells
+  { ...chip, at: [455, 326], t: '神經用的基因 SYN1', s: '上面翻開，下面收起', side: 'c', show: '4', w: 13, narrow: '' },
+  { ...chip, at: [800, 356], t: '肝臟用的基因 ALB', s: '上面收起，下面翻開', side: 'c', show: '4', w: 13, narrow: '' },
+  { ...chip, at: [640, 106], t: '突觸蛋白', side: 'b', show: '4', narrow: '' },
+  { ...chip, at: [1006, 392], t: '白蛋白', side: 'c', show: '4', narrow: '' },
+  { ...chip, at: [404, 326], t: '神經用的基因', s: '上開下收', side: 'c', show: '4 p' },
+  { ...chip, at: [764, 326], t: '肝臟用的基因', s: '上收下開', side: 'c', show: '4 p' },
+  // 5 cancer and drugs
+  { ...chip, at: [566, 806], t: '癌細胞', s: '煞車基因被貼上太多標記', side: 'c', show: '5', w: 9, atNarrow: [578, 806] },
+  { ...chip, at: [556, 914], to: [618, 868], t: '假字卡住酵素', s: 'decitabine 等藥', side: 'c', show: '5', w: 11, atNarrow: [588, 956] },
+  { ...chip, at: [848, 690], t: '塞住 HDAC', s: 'vorinostat 等藥', side: 'r', show: '5', w: 11, atNarrow: [816, 666] },
+  { ...chip, at: [876, 924], to: [876, 888], t: '基因可能再讀到', side: 'b', show: '5', w: 12, atNarrow: [838, 950] },
+];
+---
+
+<Stage
+  id="epigenetics"
+  cams={[[0, 0, 1200], [880, 62, 262], [214, 24, 440], [36, 372, 556], [0, 0, 1200], [444, 636, 560]]}
+  camsNarrow={[[170, -93, 860], [925, 50, 178], [262, 6, 340], [70, 346, 400], [170, -93, 860], [500, 576, 470]]}
+  labels={labels}
+>
+  <Fragment set:html={`<defs>${holes}</defs>${back}${wide}${phone}<g class="ep__all">${organ('chromatin-two-cells', 600, 337.5, 1219.2)}</g>${close}${genes}${cancer}${marks}`} />
+</Stage>
+
+<style is:inline>
+  .stage--epigenetics { background: var(--plate-bg); }
+  .ep__back { opacity: 0.16; filter: blur(2px) saturate(0.8); }
+  .ep__b0 { stop-color: var(--hue-research-tools); stop-opacity: 0.42; }
+  .ep__b1 { stop-color: var(--hue-research-tools); stop-opacity: 0; }
+  bm-plate:is([data-step='3'], [data-step='5']) .ep__wide { display: none; }
+  .ep__same { fill: none; stroke: var(--art-glow); stroke-width: 5; stroke-linecap: round; stroke-dasharray: 0.1 11; }
+  .ep__lens { fill: none; stroke: var(--c-fg); stroke-width: 1.6; }
+  .ep__glass { fill: color-mix(in oklab, var(--hue-api-materials) 10%, var(--plate-bg)); }
+  .ep__ring { fill: none; stroke: var(--art-glow); stroke-width: 2.2; transform-box: fill-box; transform-origin: center; }
+  .ep__run, .ep__run0 { fill: none; stroke-linecap: round; stroke-dasharray: 0.1 9; stroke-width: 4; stroke: var(--art-glow); }
+  .ep__run0 { stroke-width: 6; stroke: var(--art-ink); }
+  bm-plate[data-step='1'] .ep__all { clip-path: url(#ep-hole-1); }
+  bm-plate[data-step='2'] .ep__all { clip-path: url(#ep-hole-2); }
+  bm-plate[data-step='3'] .ep__all { clip-path: url(#ep-hole-3); }
+  .ep__phone, .ep__pnine, .stage--epigenetics [data-show~='p'] { display: none; }
+  @container plate (max-width: 44rem) {
+    .ep__wide { display: none; }
+    bm-plate:is([data-step='0'], [data-step='4']) .ep__all { display: none; }
+    bm-plate:is([data-step='0'], [data-step='4']) .ep__phone, .ep__pnine { display: revert; }
+    bm-plate[data-step='0'] .stage--epigenetics [data-show~='p'][data-show~='0'], bm-plate[data-step='4'] .stage--epigenetics [data-show~='p'][data-show~='4'] { display: revert; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .ep__ring { animation: ep-ring 2.2s ease-in-out infinite; }
+    .ep__run, .ep__run0 { animation: ep-run 1.2s linear infinite; }
+  }
+  @keyframes ep-ring { 50% { transform: scale(1.22); opacity: 0.45; } }
+  @keyframes ep-run { to { stroke-dashoffset: -18.2; } }
+</style>

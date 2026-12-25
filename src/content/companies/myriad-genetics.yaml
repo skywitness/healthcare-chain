@@ -1,0 +1,56 @@
+depth: brief
+name: Myriad Genetics, Inc.
+nameZh: Myriad Genetics
+aliases: [MYGN, Myriad]
+website: https://myriad.com
+hq: { cityZh: 猶他州鹽湖城, country: US }
+region: US
+founded: 1991
+ownership: listed
+listings:
+  - { exchange: NASDAQ, ticker: MYGN }
+primarySegment: diagnostics-imaging
+segments: [diagnostics-imaging]
+role: 以 BRCA 乳癌基因檢測起家的美國公司，做遺傳癌症風險、癌症用藥與精神科用藥的基因檢測
+summary: Myriad 說自己推出了第一個評估遺傳性乳癌與卵巢癌風險的基因檢測。它曾憑 BRCA 基因的專利授權，要求別的實驗室停做同類檢測；2013 年美國最高法院判定天然 DNA 不能申請專利。公司現在把重心放在癌症檢測，2026 年 10 月同意以 2.1 億美元把持續萎縮的產前檢測事業賣給美國大型檢驗公司 Labcorp，預計 2027 年初前完成。2026 年前三季營收 5.94 億美元，年減 3%，仍在虧損。
+products:
+  - name: MyRisk
+    category: 遺傳癌症風險檢測
+    description: 分析 63 個和 11 種常見癌症有關的基因，看有沒有遺傳性的癌症風險。
+    src: myrisk
+  - name: MyChoice CDx
+    category: 伴隨式診斷
+    description: 檢查卵巢腫瘤的 BRCA 基因與 DNA 修復缺陷，協助醫師判斷病人是否適合 PARP 抑制劑這類標靶藥，已獲美國 FDA 核准。
+    src: mychoice
+  - name: Precise MRD
+    category: 殘留癌細胞檢測
+    description: 依病人的腫瘤訂做，抽血追蹤癌症有沒有殘留或復發。2026 年 3 月在美國先開放乳癌，6 月擴大到大腸直腸癌與腎癌。
+    src: mrd
+  - name: GeneSight
+    category: 藥物基因檢測
+    description: 分析基因如何影響身體對憂鬱、焦慮與注意力不足過動症用藥的反應，結果供醫師參考。
+    src: genesight
+facts:
+  - { label: 2026 年前三季營收, value: 5.94 億美元, asOf: "2026-09-30", src: q3-2026, note: "年減 3%；癌症檢測占 3.58 億；同期淨損 1.21 億", basis: company }
+  - { label: BRCA 專利官司, value: 2013 年判定天然 DNA 不能申請專利, asOf: "2013-06-13", src: brca, note: 美國最高法院一致判決；只留編碼區段的人工合成 cDNA 仍可申請, basis: official }
+  - { label: 起家產品, value: BRACAnalysis, asOf: "2026", src: about, note: 公司說這是第一個上市的遺傳性乳癌與卵巢癌風險基因檢測, basis: company }
+timeline:
+  - { date: "2026-03-02", title: 殘留癌細胞檢測 Precise MRD 開始在美國供部分社區醫師使用, kind: product, src: mrd-launch }
+  - { date: "2026-03-10", title: 美國 FDA 核准 MyChoice CDx 作為 Zejula 的伴隨式診斷, detail: 這項檢測原本只列為輔助參考，改列後用來找出適合用這個藥的卵巢癌病人。, kind: approval, src: [fda-pma, mychoice] }
+  - { date: "2026-10-19", title: 簽約出售產前檢測事業給 Labcorp, detail: "2.1 億美元現金，另加存貨價值，還要主管機關同意，預計 2027 年初前完成。", kind: deal, src: [q3-2026, labcorp] }
+relationships:
+  - { company: gsk, type: partner, note: MyChoice CDx 是 GSK 卵巢癌藥 Zejula 的伴隨式診斷, src: mychoice }
+sources:
+  - { key: q3-2026, title: "Myriad Genetics Reports Third Quarter 2026 Financial Results", publisher: Myriad Genetics, url: "https://investor.myriad.com/news-releases/news-release-detail/27666/", type: press-release, lang: en, published: "2026-11-04", accessed: "2026-12-25" }
+  - { key: labcorp, title: "Myriad Genetics and Labcorp Announce Definitive Agreement for Myriad to Sell Prenatal Health Testing Business to Labcorp", publisher: Labcorp, url: "https://www.labcorp.com/education-events/press-releases/myriad-genetics-and-labcorp-announce-definitive-agreement-myriad", type: press-release, lang: en, published: "2026-10-20", accessed: "2026-12-25" }
+  - { key: fda-pma, title: "PMA P190014/S011：MyChoice CDx（openFDA）", publisher: 美國食品藥物管理局（FDA）, url: "https://api.fda.gov/device/pma.json?search=pma_number:P190014+AND+supplement_number:S011", type: regulator, lang: en, published: "2026-03-10", accessed: "2026-12-25" }
+  - { key: mychoice, title: "Myriad Genetics Receives FDA Approval of the MyChoice CDx Test as the Companion Diagnostic for Zejula", publisher: Myriad Genetics, url: "https://investor.myriad.com/news-releases/news-release-detail/27106/", type: press-release, lang: en, published: "2026-03-17", accessed: "2026-12-25" }
+  - { key: mrd, title: "Myriad Genetics Expands Availability of Precise MRD for Colorectal, Renal and Breast Cancers", publisher: Myriad Genetics, url: "https://investor.myriad.com/news-releases/news-release-detail/27436/", type: press-release, lang: en, published: "2026-06-23", accessed: "2026-12-25" }
+  - { key: mrd-launch, title: "Myriad Commercially Launches Precise MRD with Select Community Oncologists", publisher: Myriad Genetics, url: "https://investor.myriad.com/news-releases/news-release-detail/27031/", type: press-release, lang: en, published: "2026-03-02", accessed: "2026-12-25" }
+  - { key: about, title: "About Myriad", publisher: Myriad Genetics, url: "https://myriad.com/about-myriad/", type: company-site, lang: en, accessed: "2026-12-25" }
+  - { key: myrisk, title: "MyRisk Hereditary Cancer Test", publisher: Myriad Genetics, url: "https://myriad.com/genetic-tests/myrisk-hereditary-cancer-risk-test/", type: company-site, lang: en, accessed: "2026-12-25" }
+  - { key: genesight, title: "GeneSight Psychotropic Test", publisher: Myriad Genetics, url: "https://myriad.com/genetic-tests/genesight-psychotropic-test/", type: company-site, lang: en, accessed: "2026-12-25" }
+  - { key: brca, title: "Intellectual Property and Genomics", publisher: 美國國家人類基因體研究所（NHGRI）, url: "https://www.genome.gov/about-genomics/policy-issues/Intellectual-Property", type: government, lang: en, accessed: "2026-12-25" }
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: extra-writer-7, checkedBy: extra-checker-7, checkedOn: "2026-12-25", notes: "補上公司簡介來源；說明 FDA 核准是從輔助參考改列為伴隨式診斷；數字核對無誤" }

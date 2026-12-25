@@ -1,0 +1,44 @@
+depth: brief
+name: Allogene Therapeutics, Inc.
+nameZh: Allogene
+aliases: [ALLO]
+website: https://allogene.com
+hq: { cityZh: 美國加州南舊金山, country: US }
+region: US
+ownership: listed
+listings:
+  - { exchange: NASDAQ, ticker: ALLO }
+primarySegment: biotech
+segments: [biotech]
+role: 開發現成 CAR-T 的公司，用別人捐的細胞預先做好，不必等病人自己的細胞加工
+summary: 傳統的 CAR-T 用病人自己的 T 細胞，要一個一個製作。Allogene 改用捐贈者的細胞先做好備用，希望一般社區的癌症診所也能用。主力 cema-cel 的試驗做法很特別：大 B 細胞淋巴瘤病人做完第一線治療後，先檢測體內有沒有殘存的癌細胞，驗出來的人再隨機分到用藥組或觀察組，看能不能減少復發。預計 2027 年底收滿病人。公司還沒有產品上市，2025 年沒有營收。
+products:
+  - name: cema-cel（cemacabtagene ansegedleucel）
+    category: 異體 CAR-T（樞紐二期）
+    description: 用於大 B 細胞淋巴瘤。期中分析 24 人，第 45 天檢測時已經驗不到殘存癌細胞的，用藥組 12 人中有 7 人，只觀察的 12 人中有 2 人；沒有和治療相關的嚴重不良事件。能不能減少復發還沒有答案。各國都還沒核准。
+    src: rmat
+  - name: ALLO-329
+    category: 異體 CAR-T（一期）
+    description: 同時針對 CD19 與 CD70，用於硬皮症、肌炎與紅斑性狼瘡等自體免疫疾病。2026 年 11 月首次公布 18 人的資料，沒有對照組，其中 4 人出現輕至中度的細胞激素釋放症候群，6 人有嚴重不良事件。各國都還沒核准。
+    src: allo329
+  - name: ALLO-316
+    category: 異體 CAR-T（一期）
+    description: 針對 CD70，用於晚期或已轉移的透明細胞腎細胞癌。一期試驗已停止收新病人，沒有對照組。各國都還沒核准。
+    src: allo316
+facts:
+  - { label: 2025 年研發費用, value: 1.50 億美元, asOf: "2025-12-31", src: sec-facts, basis: company }
+  - { label: 帳上現金與投資, value: 3.889 億美元, asOf: "2026-09-30", src: q3-2026, basis: company }
+timeline:
+  - { date: "2026-07-29", title: 公司宣布 cema-cel 獲 FDA 再生醫學先進療法認定, detail: 這項認定讓公司能更頻繁地和 FDA 討論，不等於核准。, kind: milestone, src: rmat }
+  - { date: "2026-11-09", title: 首次公布 ALLO-329 治療自體免疫疾病的人體資料, kind: trial, src: allo329 }
+relationships:
+  - { company: natera, type: supplier, note: cema-cel 的試驗用 Natera 的檢測找出還有殘存癌細胞的病人, src: rmat }
+sources:
+  - { key: q3-2026, title: "Allogene Therapeutics Reports Third Quarter 2026 Financial Results and Business Update", publisher: Allogene（BioSpace 轉載新聞稿）, url: "https://www.biospace.com/press-releases/allogene-therapeutics-reports-third-quarter-2026-financial-results-and-business-update", type: press-release, lang: en, published: "2026-11-05", accessed: "2026-12-25" }
+  - { key: rmat, title: "Allogene Therapeutics Receives FDA Regenerative Medicine Advanced Therapy (RMAT) Designation for Cemacabtagene Ansegedleucel (Cema-Cel) as First-Line Consolidation Therapy for Large B-Cell Lymphoma", publisher: Allogene（GlobeNewswire，刊於 Finviz）, url: "https://finviz.com/news/374158/allogene-therapeutics-receives-fda-regenerative-medicine-advanced-therapy-rmat-designation-for-cemacabtagene-ansegedleucel-cema-cel-as-first-line-consolidation-therapy-for-large-b-cell-lymphoma", type: press-release, lang: en, published: "2026-07-29", accessed: "2026-12-25" }
+  - { key: allo329, title: "Allogene Therapeutics Reports First Clinical Data from Phase 1 RESOLUTION Study of ALLO-329 in Autoimmune Disease", publisher: Allogene（GlobeNewswire，刊於 Finviz）, url: "https://finviz.com/news/419005/allogene-therapeutics-reports-first-clinical-data-from-phase-1-resolution-study-of-allo-329-in-autoimmune-disease", type: press-release, lang: en, published: "2026-11-09", accessed: "2026-12-25" }
+  - { key: allo316, title: "Safety and Efficacy of ALLO-316 in Subjects With Advanced or Metastatic Clear Cell Renal Cell Carcinoma（TRAVERSE，NCT04696731）", publisher: ClinicalTrials.gov, url: "https://clinicaltrials.gov/study/NCT04696731", type: registry, lang: en, published: "2026-11-24", accessed: "2026-12-25" }
+  - { key: sec-facts, title: "Allogene Therapeutics：年報 XBRL 數據（companyfacts）", publisher: 美國證券交易委員會（SEC）, url: "https://data.sec.gov/api/xbrl/companyfacts/CIK0001737287.json", type: filing, lang: en, accessed: "2026-12-25" }
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: extra-writer-6, checkedBy: extra-checker-6, checkedOn: "2026-12-25", notes: "ALLO-316 改寫成試驗登錄的現況，寫清楚 cema-cel 試驗收哪些病人" }

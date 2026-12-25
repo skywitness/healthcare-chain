@@ -1,0 +1,66 @@
+---
+/** 基因產業地圖：由各主題頁的「誰在做」整理而成，依工作分區。 */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/ui/PageHero.astro';
+import CompanyChip from '../../components/content/CompanyChip.astro';
+import { safeCollection } from '../../lib/collections';
+import { sectionHref, topicHref } from '../../lib/paths';
+const T = new Map((await safeCollection('gene-topics')).map((t) => [t.id, t]));
+const ZONES: { title: string; note: string; topics: string[] }[] = [
+  { title: '讀基因', note: '定序儀、晶片與試劑。機器賣一次，試劑一直賣。', topics: ['sanger-short-read', 'long-read', 'microarray-gwas', 'pcr', 'single-cell-spatial'] },
+  { title: '寫 DNA 與工具', note: '合成 DNA、酵素、細胞與軟體。', topics: ['dna-synthesis', 'synthetic-biology', 'bioinformatics', 'ai-genomics'] },
+  { title: '用基因做檢查', note: '產前、新生兒、癌症與一般人的檢測服務。', topics: ['panel-exome-genome', 'prenatal-newborn-screening', 'liquid-biopsy', 'consumer-genetic-tests', 'pharmacogenomics'] },
+  { title: '改基因', note: '用 CRISPR 等工具剪輯、改字或調整開關。', topics: ['crispr-cas', 'base-prime-editing', 'epigenome-editing', 'xenotransplantation'] },
+  { title: '基因與 RNA 做成藥', note: '補上基因、關掉基因，或借細胞自己做蛋白質。', topics: ['gene-therapy', 'mrna-technology', 'sirna-aso', 'car-t-engineering', 'recombinant-protein'] },
+  { title: '運送與製造', note: '病毒載體、脂質奈米粒與代工廠。', topics: ['aav-vectors', 'lipid-nanoparticles'] },
+];
+const zones = ZONES.map((z) => {
+  const seen = new Set<string>(), rows: { name: string; company?: string; text: string; topic: string }[] = [];
+  for (const id of z.topics) for (const p of T.get(id)?.data.players ?? []) { const k = p.company?.id ?? p.name; if (seen.has(k)) continue; seen.add(k); rows.push({ name: p.name, ...(p.company ? { company: p.company.id } : {}), text: p.text, topic: id }); }
+  return { ...z, rows };
+}).filter((z) => z.rows.length);
+---
+
+<BaseLayout title="基因產業地圖" description="讀基因、寫 DNA、做檢測、改基因、把基因做成藥、運送與製造：基因產業的公司各站在哪個位置。" breadcrumbs={[{ label: '基因', href: sectionHref('genes') }, { label: '產業地圖' }]} section="genes">
+  <PageHero title="基因產業地圖" lede="從讀基因到把基因做成藥，誰站在哪個位置。不含股價與投資評價。" accent="var(--hue-research-tools)" />
+  <div class="container">
+    {zones.map((z) => (
+      <section class="gz">
+        <h2>{z.title}</h2>
+        <p class="gz__note">{z.note}相關主題：{z.topics.filter((t) => T.has(t)).map((t, i) => <>{i > 0 && '、'}<a href={topicHref(t)}>{T.get(t)!.data.title}</a></>)}</p>
+        <dl>{z.rows.map((r) => <div><dt>{r.company ? <CompanyChip id={r.company} /> : r.name}</dt><dd>{r.text}<a href={`${topicHref(r.topic)}#players`} class="gz__src">來源</a></dd></div>)}</dl>
+      </section>
+    ))}
+  </div>
+</BaseLayout>
+
+<style>
+  .gz {
+    margin-block-start: var(--space-8);
+  }
+  .gz__note {
+    margin-block: var(--space-2) var(--space-4);
+    line-height: 1.8;
+  }
+  dl {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+    gap: 0 var(--space-6);
+    margin: 0;
+  }
+  dl > div {
+    padding-block: var(--space-3);
+    border-block-start: 1px solid var(--c-border);
+    line-height: 1.7;
+  }
+  dt {
+    font-weight: var(--fw-bold);
+  }
+  dd {
+    margin: 0;
+  }
+  .gz__src {
+    margin-inline-start: 0.6em;
+    font-size: var(--fs-s);
+  }
+</style>

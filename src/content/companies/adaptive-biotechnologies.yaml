@@ -1,0 +1,42 @@
+depth: brief
+name: Adaptive Biotechnologies Corporation
+nameZh: Adaptive Biotechnologies
+aliases: [ADPT, clonoSEQ]
+website: https://www.adaptivebiotech.com
+hq: { cityZh: 西雅圖, country: US }
+region: US
+founded: 2009
+ownership: listed
+listings:
+  - { exchange: NASDAQ, ticker: ADPT }
+primarySegment: diagnostics-imaging
+segments: [diagnostics-imaging, drug-discovery]
+role: 用基因定序追蹤血癌治療後還剩多少癌細胞的美國檢驗公司，主力產品是 clonoSEQ
+summary: 血癌治療後，身體裡可能還有極少量癌細胞，叫做微量殘留病灶（MRD），復發可能就從這裡來。clonoSEQ 先找出每個病人癌細胞獨有的 DNA 序列，之後再用定序追蹤它還剩多少。2025 年公司營收 2.77 億美元，MRD 檢測占 2.12 億。另一塊業務用免疫細胞受體（免疫細胞辨認目標的感應器）的資料幫忙找新藥，公司 2026 年 6 月宣布打算把它分出去，專心做檢測。
+products:
+  - name: clonoSEQ
+    category: 血癌微量殘留病灶檢測
+    description: 美國 FDA 許可用骨髓檢體檢測多發性骨髓瘤和 B 細胞急性淋巴性白血病，用血液或骨髓檢測慢性淋巴性白血病。其他用途屬於實驗室自行開發的檢測。
+    src: clonoseq
+  - name: 免疫醫學平台（Immune Medicine）
+    category: 免疫受體資料與藥物探索
+    description: 蒐集超過 600 萬組 T 細胞受體和抗原的配對資料，用來找自體免疫疾病的致病原因。這塊業務正準備分割。
+    src: separation
+facts:
+  - { label: clonoSEQ 2026 年第三季檢測量, value: "39,587 件", asOf: "2026-09-30", src: q3-2026, note: 比前一年同期多 46%, basis: company }
+  - { label: 2025 年 MRD 業務營收, value: 2.12 億美元, asOf: "2025-12-31", src: fy2025, note: 公司總營收 2.77 億美元, basis: company }
+  - { label: clonoSEQ 台灣醫材許可證, value: 查無, asOf: "2026-12-25", src: tfda-devices, basis: official }
+timeline:
+  - { date: "2026-06-15", title: 宣布要把免疫醫學業務和 MRD 檢測業務分開, detail: 公司說 2026 年底前會選定分割方式，也說不保證一定有結果。, kind: other, src: separation }
+  - { date: "2026-11-04", title: 公布第三季淨利 280 萬美元，MRD 檢測營收年增 28%, detail: "總營收 8,390 萬美元，比前一年同期少 11%，因為和 Genentech 的合約不再帶來收入。", kind: milestone, src: q3-2026 }
+relationships:
+  - { company: pfizer, type: partner, note: 2025 年簽了兩份非獨家的免疫受體資料授權, src: fy2025 }
+sources:
+  - { key: q3-2026, title: "Adaptive Biotechnologies Reports Third Quarter 2026 Financial Results", publisher: Adaptive Biotechnologies（BioSpace 轉載新聞稿）, url: "https://www.biospace.com/press-releases/adaptive-biotechnologies-reports-third-quarter-2026-financial-results", type: press-release, lang: en, published: "2026-11-04", accessed: "2026-12-25" }
+  - { key: fy2025, title: "Adaptive Biotechnologies Reports Fourth Quarter and Full Year 2025 Financial Results", publisher: Adaptive Biotechnologies（BioSpace 轉載新聞稿）, url: "https://www.biospace.com/press-releases/adaptive-biotechnologies-reports-fourth-quarter-and-full-year-2025-financial-results", type: press-release, lang: en, published: "2026-02-05", accessed: "2026-12-25" }
+  - { key: separation, title: "Adaptive Biotechnologies Announces Plan to Separate Its MRD and Immune Medicine Businesses", publisher: Adaptive Biotechnologies（BioSpace 轉載新聞稿）, url: "https://www.biospace.com/press-releases/adaptive-biotechnologies-announces-plan-to-separate-its-mrd-and-immune-medicine-businesses", type: press-release, lang: en, published: "2026-06-15", accessed: "2026-12-25" }
+  - { key: clonoseq, title: "About clonoSEQ（產品說明與 FDA 許可用途）", publisher: Adaptive Biotechnologies, url: "https://www.clonoseq.com/about-clonoseq/", type: company-site, lang: en, accessed: "2026-12-25" }
+  - { key: tfda-devices, title: 醫療器材許可證資料集, publisher: 衛生福利部食品藥物管理署, url: "https://data.fda.gov.tw/data/opendata/export/68/csv", type: dataset, lang: zh-TW, accessed: "2026-12-25", note: 以 clonoSEQ 與 Adaptive Biotech 搜尋所有欄位，沒有符合的許可證 }
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: extra-writer-8, checkedBy: extra-checker-8, checkedOn: "2026-12-25", notes: "業務分割改為打算進行，並解釋免疫細胞受體" }

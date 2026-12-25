@@ -3,7 +3,7 @@
  * Units: nanometres. Atoms come from molsurf.mjs (RCSB PDB); `fit()` lays one structure over another by their shared residues,
  * `dock()` gives a mesh for one chain set, `wall()` a patch of lipid membrane whose sheet is x = f(y, z).
  */
-import { noise, seeded, surface, tube } from './sculpt.mjs';
+import { capsule, fbm, noise, seeded, smax, surface, tube } from './sculpt.mjs';
 import { blob } from './molsurf.mjs';
 import { balls, merge } from './worldkit.mjs';
 
@@ -74,5 +74,15 @@ export const layers = (m, limits) => { const B = limits.length + 1, I = Array.fr
 export function pane([y0, y1], [z0, z1], f, st = 1) {
   const A = Math.round((y1 - y0) / st) + 1, B = Math.round((z1 - z0) / st) + 1, P = [], N = [], I = []; for (let j = 0; j < B; j++) for (let i = 0; i < A; i++) { const y = y0 + i * st, z = z0 + j * st; P.push(f(y, z), y, z); N.push(...unit([-1, (f(y + 0.5, z) - f(y - 0.5, z)), f(y, z + 0.5) - f(y, z - 0.5)])); }
   for (let j = 0; j < B - 1; j++) for (let i = 0; i < A - 1; i++) { const a = j * A + i; I.push(a, a + A, a + 1, a + 1, a + A, a + A + 1); } return { P, N, I };
+}
+/** mitochondrion cut open lengthwise (half length 24, facing +z): { shell, folds } */
+export function mitochondrion(st = 1) {
+  const o = (a, b, c) => capsule(a, b, c, [-15, 0, 0], [15, 2, 0], 10.5) - 0.5 * noise(a * 0.2, b * 0.2, c * 0.2), lo = [-29, -14, -14], hi = [29, 16, 4];
+  return { shell: surface((a, b, c) => smax(Math.abs(o(a, b, c)) - 0.9, c - 1, 0.5), lo, hi, st * 0.85), folds: surface((a, b, c) => { const w = Math.abs((((a + 60 + 1.1 * Math.sin(b * 0.7)) % 5) + 5) % 5 - 2.5) - 0.95, side = Math.floor((a + 60) / 5) % 2 ? b - 6 : -b - 4; return smax(smax(o(a, b, c) + 1.4, w, 0.5), Math.max(side, c - 0.4), 0.5); }, lo, hi, st * 0.7) };
+}
+/** nucleus cut open (plane z = c[2] + front): { wall, chromatin, core }; r = three half axes */
+export function openNucleus(c, r, seed, { st = 2, front = 20, lump = 0.12, th = 4, core = [[-0.2, 0.1, 0.26]] } = {}) {
+  const m = Math.min(...r), q = (x, y, z) => { const a = (x - c[0]) / r[0], b = (y - c[1]) / r[1], e = (z - c[2]) / r[2]; return (Math.hypot(a, b, e) - 1 - lump * fbm(a * 1.5 + seed, b * 1.5, e * 1.5, 2)) * m; }, B = [c.map((v, i) => v - r[i] * 1.25), [c[0] + r[0] * 1.25, c[1] + r[1] * 1.25, c[2] + front + 6]], f = 11 / m, grain = (a, b, e) => { const u = 0.8 * a + 0.6 * b, v = 0.5 * b - 0.4 * a + 0.77 * e, w = 0.62 * e - 0.45 * b + 0.6 * a, k = 0.9 * noise(u * 0.7, v * 0.7, w * 0.7 + 3); return fbm(u + k, v - k, w + k, 2) * 1.5; };
+  return { wall: surface((x, y, z) => { const d = q(x, y, z); return smax(Math.abs(d + th / 2) - th / 2, z - c[2] - front, 1.5); }, ...B, st), chromatin: surface((x, y, z) => { const d = q(x, y, z); if (d > 4) return d; const edge = 0.42 * Math.max(0, 1 + (d + th) / 22); return smax(smax(d + th, z - c[2] - front + 5 + 5 * noise(x * f * 0.4, y * f * 0.4, seed), 2), -(grain(x * f, y * f, z * f + seed) + 0.1 + edge) * m * 0.2, 3); }, ...B, st), core: surface((x, y, z) => { let d = 99; for (const [a, b, s] of core) d = Math.min(d, Math.hypot(x - c[0] - a * r[0], y - c[1] - b * r[1], z - c[2] - front + 9) - s * m); return smax(d + 0.06 * m * noise(x * 0.1, y * 0.1, z * 0.1), z - c[2] - front + 1, 2); }, ...B, st) };
 }
 export { noise, surface };

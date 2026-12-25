@@ -73,7 +73,7 @@ const thin = { r: 2, len: 6.5, base: 1.1 }, thick = { r: 4.3, len: 11, base: 1.8
 X('pre-intron', pre.tail, thin); X('pre-exon', pre.e8, thick); X('pre-intron', pre.i7, thin); X('pre-site', pre.site, { ...thin, r: 2.6 }); X('pre-seven', pre.e7, thick); X('pre-intron', pre.i6, thin); X('pre-exon', pre.e6, thick);
 // brake proteins hnRNP A1: on the site without the drug (A), pushed away with it (B)
 mol(M, 'hnrnp', 'brakeA', [972, 486, 24], [40, 0, 200], 9.4, ['protein']); mol(M, 'hnrnp', 'brakeA', [1016, 486, 26], [20, 70, 30], 9.4, ['protein']); mol(M, 'hnrnp', 'brakeB', [1092, 560, 30], [40, 0, 200], 9.4, ['protein']); mol(M, 'hnrnp', 'brakeB', [1140, 530, 10], [20, 70, 30], 9.4, ['protein']);
-mol(M, 'u1', 'u1A', [900, 556, -30], [0, 30, 60], 7.4, ['protein', 'rna']); mol(M, 'u1', 'u1B', [934, 428, 0], [0, 200, -30], 7.4, ['protein', 'rna']);
+mol(M, 'u1', 'u1A', [900, 556, -30], [0, 30, 60], 7.4, ['protein', 'rna']); mol(M, 'u1', 'u1B', [956, 440, -6], [0, 200, -30], 7.4, ['protein', 'rna']);
 { const s = strand(curve([[1038, 479, 24], [1010, 481, 26], [980, 481, 26], [952, 481, 26]]), { r: 4.4, gap: 5.6, len: 7, base: 1.7, start: 20, twist: -5 }); add('nus', s.backbone); add('nus-b', ...s.bases); }
 // what comes out: exons joined, 7 skipped (A) or kept (B)
 const PY = 612, run = (x0, x1) => [0, 1, 2, 3].map((i) => [x0 + ((x1 - x0) * i) / 3, PY + [0, -2, 2, 0][i], 24]); X('outA-exon', run(866, 946), thick); X('outA-exon', run(949, 1029), thick);

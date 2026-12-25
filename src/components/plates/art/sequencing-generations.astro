@@ -1,0 +1,173 @@
+---
+/**
+ * 讀 DNA 的方法一代一代換: the ground is NHGRI's cost-per-genome curve (every quarter 2001–2022, logarithmic height),
+ * the machines stand on it, and below each machine is what happens inside it. Pictures: shapes/sequencers.mjs and
+ * shapes/sequencing-molecules.mjs (polymerases, pore and helicase from RCSB PDB coordinates).
+ */
+import Stage, { type StageLabel } from '../Stage.astro';
+import { ci, times } from '../draw';
+import { organ, seeded } from '../library';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+// [year, month, US dollars per human genome], NHGRI Sequencing Cost Data Table, May 2022
+const COST: [number, number, number][] = [[2001,9,95263072],[2002,3,70175437],[2002,9,61448422],[2003,3,53751684],[2003,10,40157554],[2004,1,28780376],[2004,4,20442576],[2004,7,19934346],[2004,10,18519312],[2005,1,17534970],[2005,4,16159699],[2005,7,16180224],[2005,10,13801124],[2006,1,12585659],[2006,4,11732535],[2006,7,11455315],[2006,10,10474556],[2007,1,9408739],[2007,4,9047003],[2007,7,8927342],[2007,10,7147571],[2008,1,3063820],[2008,4,1352982],[2008,7,752080],[2008,10,342502],[2009,1,232735],[2009,4,154714],[2009,7,108065],[2009,10,70333],[2010,1,46774],[2010,4,31512],[2010,7,31125],[2010,10,29092],[2011,1,20963],[2011,4,16712],[2011,7,10497],[2011,10,7743],[2012,1,7666],[2012,4,5901],[2012,7,5985],[2012,10,6618],[2013,1,5671],[2013,4,5550],[2013,7,5550],[2013,10,5096],[2014,1,4008],[2014,4,4920],[2014,7,4905],[2014,10,5731],[2015,1,3970],[2015,4,4211],[2015,7,1363],[2015,10,1245],[2016,5,1176],[2016,8,1508],[2016,11,1356],[2017,2,1015],[2017,5,1333],[2017,8,1134],[2017,11,1844],[2018,2,1232],[2018,5,1463],[2018,8,1467],[2018,11,1392],[2019,2,993],[2019,5,606],[2019,8,942],[2019,11,695],[2020,2,645],[2020,5,702],[2020,8,689],[2020,11,512],[2021,2,851],[2021,5,454],[2021,8,562],[2021,11,552],[2022,2,525],[2022,5,525]];
+const X = (y: number, m = 1) => 62 + (y + (m - 1) / 12 - 2001.667) * 71.5, Y = (c: number) => 200 + (7.979 - Math.log10(c)) * 56;
+const n1 = (v: number) => v.toFixed(1), rnd = seeded(31);
+const pts = COST.map(([y, m, c]) => [X(y, m), Y(c)] as const);
+const DX = 44, DY = -30; // depth of the ground
+const line = (dx = 0, dy = 0) => `${n1(-60 + dx)} ${n1(pts[0]![1] + dy)}L` + pts.map(([x, y]) => `${n1(x + dx)} ${n1(y + dy)}`).join('L') + `L${1700 + dx} ${n1(pts.at(-1)![1] + dy)}`;
+const back = [...pts].reverse().map(([x, y]) => `${n1(x + DX)} ${n1(y + DY)}`).join('L');
+const top = `<path d="M${line()}L${1700 + DX} ${n1(pts.at(-1)![1] + DY)}L${back}L-60 ${n1(pts[0]![1] + DY)}Z" class="sg__turf"/>`;
+// strata: smoothed copies of the surface, flatter the deeper they are
+const at = (x: number) => { const i = pts.findIndex((p) => p[0] > x); if (i <= 0) return i < 0 ? pts.at(-1)![1] : pts[0]![1]; const [a, b] = [pts[i - 1]!, pts[i]!]; return a[1] + ((x - a[0]) / (b[0] - a[0])) * (b[1] - a[1]); };
+const layer = (d: number, k: number, ph: number) => { const s: string[] = []; for (let x = -40; x <= 1640; x += 40) { let m = 0; for (let q = -3; q <= 3; q++) m += at(x + q * 34 * (1 + d / 260)) / 7; const mean = 360; s.push(`${x} ${n1(mean + (m - mean) * k + d + 7 * Math.sin(x / 90 + ph) + 4 * Math.sin(x / 37 + ph * 2))}`); } return `M${s.join('L')}L1640 1040L-40 1040Z`; };
+const earth = `<path d="M${line()}L1700 1040L-60 1040Z" class="sg__e0"/>` + [[70, 0.92, 0], [170, 0.75, 1.7], [290, 0.55, 3.1], [420, 0.35, 4.4], [540, 0.2, 5.5]].map(([d, k, p], i) => `<path d="${layer(d!, k!, p!)}" class="sg__e${i + 1}"/>`).join('') +
+  times(150, () => { const x = rnd() * 1600, y = at(x) + 24 + rnd() * (980 - at(x)), r = 1.5 + rnd() * 5; return `<ellipse cx="${n1(x)}" cy="${n1(y)}" rx="${n1(r * 1.6)}" ry="${n1(r)}" transform="rotate(${n1(rnd() * 60 - 30)} ${n1(x)} ${n1(y)})" class="${rnd() > 0.5 ? 'sg__peb' : 'sg__peb2'}"/>`; });
+// the price lines in the sky, one per factor of ten
+const decades = [1e7, 1e6, 1e5, 1e4, 1e3].map((c) => { const y = Y(c), i = pts.findIndex((p) => p[1] >= y); return `<path d="M${n1(pts[i]![0] + DX)} ${n1(y)}H1600" class="sg__dec"/>`; }).join('');
+const MO = (t: number) => 95263072 / 2 ** ((t - 2001.667) / 2);
+const moore = `<path d="M${X(2001, 9)} ${n1(Y(MO(2001.667)))}L${n1(X(2021, 11))} ${n1(Y(MO(2021.833)))}" class="sg__moore"/>`;
+const studs = pts.map(([x, y]) => ci(+n1(x), +n1(y), 3.4, 'sg__stud')).join('');
+const shade = (x: number, y: number, w: number) => `<ellipse cx="${x}" cy="${y}" rx="${w}" ry="${n1(w * 0.2)}" class="sg__shade"/>`;
+const mach = (id: string, x: number, y: number, w: number, h: number) => shade(x, y - 6, w * 0.46) + organ(id, x, y - h / 2 + h * 0.04, w, '', 'sg__mach');
+const machines = `<g data-on="1 6">${mach('machine-capillary', 404, 240, 128, 115)}${mach('machine-capillary', 266, 220, 144, 130)}${mach('machine-capillary', 112, 204, 166, 149)}</g>
+<g data-on="2 6">${mach('machine-short-read', 702, 392, 212, 236)}</g><g data-on="3 6">${mach('machine-nanopore', 1074, 474, 280, 168)}</g><g data-on="4 6">${mach('machine-smrt', 1398, 502, 204, 255)}</g>`;
+
+const L4: Record<string, string> = { A: '#56ad48', T: '#ef5f5f', C: '#3d86e6', G: '#efa22e' };
+const let_ = (c: string, x: number, y: number, s: number, extra = '') => `<text x="${n1(x)}" y="${n1(y)}" font-size="${s}" fill="${L4[c]}" class="sg__let"${extra}>${c}</text>`;
+// ── Sanger ──
+const SEQ = 'GATTACAGCTTG', PX = 214, PW = 20.4, base = 850;
+const peak = (i: number) => { const h = 52 + 26 * Math.abs(Math.sin(i * 2.3 + 1)), x = PX + i * PW, c = SEQ[i]!; return `<path d="M${n1(x - 15)} ${base}C${n1(x - 6)} ${base} ${n1(x - 5)} ${n1(base - h)} ${n1(x)} ${n1(base - h)}S${n1(x + 6)} ${base} ${n1(x + 15)} ${base}Z" fill="${L4[c]}" class="sg__peak" style="--i:${i}"/>` + let_(c, x, base + 21, 17); };
+const sanger = `<g data-on="1">${times(9, (i) => `<path d="M${96 + i * 3} 212C${96 + i * 3} 300 ${88 + i * 5} 330 ${88 + i * 5} 452" class="sg__cap"/>`)}
+<path d="M340 440C380 470 372 480 352 500" class="flow sg__fl"/><path d="M218 596C196 590 190 560 160 552" class="flow sg__fl"/>
+${organ('mol-taq', 322, 420, 128)}${organ('seq-ladder', 330, 590, 232)}
+${organ('seq-capillary', 108, 634, 104)}
+<path d="M24 786H188" class="sg__laser0"/><path d="M24 786H188" class="sg__laser"/><path d="M172 776h17v20h-17z" class="sg__eye"/>
+<rect x="188" y="756" width="268" height="132" rx="12" class="sg__pane"/><path d="M200 ${base}H444" class="sg__axis"/>${times(12, peak)}</g>`;
+// ── short reads ──
+const dots = (seed: number) => { const r = seeded(seed); return Array.from({ length: 26 }, (_, i) => [11 + (i % 6) * 15.5 + ((Math.floor(i / 6) % 2) * 7.7), 12 + Math.floor(i / 6) * 17.5, r()] as const); };
+const WATCH = 'TGCA', photo = (k: number) => { const x = 752 + k * 16, y = 470 + k * 66; const d = dots(100 + k * 7); return `<g transform="translate(${x} ${y})" class="sg__shot" style="--i:${k}"><path d="M0 0L110 -16V82L0 98Z" class="sg__film"/><g transform="matrix(1 -.145 0 1 3 2)">${d.map(([a, b, v], i) => (i === 14 ? ci(+n1(a), +n1(b), 5.4, 'sg__spot') .replace('/>', ` fill="${L4[WATCH[k]!]}"/>`) + ci(+n1(a), +n1(b), 9.5, 'sg__ring') : v > 0.16 ? `<circle cx="${n1(a)}" cy="${n1(b)}" r="4.3" fill="${L4['ATCG'[Math.floor(v * 997) % 4]!]}"/>` : '')).join('')}</g></g>` + let_(WATCH[k]!, x + 128, y + 50, 24); };
+const short = `<g data-on="2">${organ('seq-lawn', 652, 852, 430)}
+<path d="M610 838L470 716L656 706Z" class="sg__cone"/>${ci(610, 838, 13, 'sg__ring')}
+${organ('seq-copy', 562, 588, 246)}${times(4, (i) => photo(3 - i))}
+<path d="M640 610C700 610 712 560 744 548" class="flow sg__fl"/></g>`;
+// ── nanopore ──
+const steps = [18, 46, 30, 58, 22, 40, 12, 50, 34, 20, 54, 28, 44, 16], TS = 'GATCCATGACTTAG', tx = (i: number) => 922 + i * 24;
+const trace = (cls: string) => `<path d="M${steps.map((h, i) => `${i ? 'V' : `${tx(0)} `}${948 - h}H${tx(i + 1)}`).join('').replace(/^(\d+) V?(\d+)/, '$1 $2')}" class="${cls}"/>`;
+const pore = `<g data-on="3"><rect x="906" y="880" width="366" height="98" rx="12" class="sg__pane"/>${trace('sg__cur')}${times(14, (i) => let_(TS[i]!, tx(i) + 12, 970, 14))}
+<g mask="url(#sg-soft)">${organ('seq-pore', 1089, 692, 380)}</g>
+${times(16, (i) => { const x = 940 + ((i * 97) % 300), y = 560 + ((i * 53) % 110); return Math.abs(x - 1089) < 70 ? '' : ci(x, y, 3.2, 'sg__ion').replace('/>', ` style="--i:${i % 5}"/>`); })}
+<path d="M1120 836C1150 850 1160 858 1160 878" class="flow sg__fl"/></g>`;
+// ── single molecule ──
+const PULSE: [string, number, number][] = [['G', 1300, 34], ['A', 1330, 46], ['C', 1362, 30], ['T', 1388, 40], ['T', 1420, 36], ['A', 1452, 44], ['G', 1484, 32], ['C', 1512, 42], ['A', 1544, 36]];
+const well = `<g data-on="4">${organ('seq-wells', 1428, 802, 320)}
+<path d="M1452 902L1424 852H1482Z" class="sg__light"/>${organ('seq-bell', 1444, 790, 100)}
+<rect x="1284" y="900" width="292" height="80" rx="12" class="sg__pane"/><path d="M1294 956H1566" class="sg__axis"/>${PULSE.map(([c, x, h], i) => `<path d="M${x} 956V${956 - h}h${12 + (i % 3) * 3}V956Z" fill="${L4[c]}" class="sg__peak" style="--i:${i}"/>${let_(c, x + 7, 973, 13)}`).join('')}</g>`;
+// ── why long reads matter: toy blocks with a repeated stretch ──
+const bx = 620, bw = 860, U = (bw / 640) * 24, bk = (i: number) => bx + (i - 11.5) * U, one = (x: number, y: number, r: number) => `<g transform="rotate(${r} ${x} ${y})">${ci(x, y, 38, 'sg__q')}${organ('seq-blocks-one', x, y, 107)}</g>`;
+const repeat = `<g data-show="5">${organ('seq-blocks-ref', bx, 580, bw)}${organ('seq-blocks-short', bx, 690, bw)}
+${[[bk(8.5), 762, -7], [bk(11), 780, 6], [bk(13.5), 756, -4], [bk(16), 776, 8]].map(([x, y, r], i) => `<path d="M${n1(x!)} ${y! - 36}L${n1(bk([8.5, 14.5, 10.5, 12.5][i]!))} 616M${n1(x!)} ${y! - 36}L${n1(bk([12.5, 9.5, 15.5, 8.5][i]!))} 616" class="sg__maybe"/>${one(x!, y!, r!)}`).join('')}${organ('seq-blocks-long', bx, 888, bw)}</g>`;
+// ── what the money buys ──
+const money = `<g data-show="6">${organ('seq-solo', 150, 800, 100)}${organ('seq-crowd', 930, 718, 840)}</g>`;
+const defs = `<defs><linearGradient id="sg-fade" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#000"/><stop offset=".08" stop-color="#fff"/><stop offset=".92" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient><mask id="sg-soft" maskUnits="userSpaceOnUse" x="890" y="500" width="400" height="400"><rect x="890" y="500" width="400" height="400" fill="url(#sg-fade)"/></mask></defs>`;
+const art = `${defs}<g class="sg__sky">${decades}<g data-show="6">${moore}</g></g>${top}${earth}<path d="M${line()}" class="sg__edge"/><g class="sg__studs">${studs}</g><g class="sg__under">${sanger}${short}${pore}${well}</g>${machines}${repeat}${money}`;
+
+const labels: StageLabel[] = [
+  { at: [486, 128], t: '桑格法', s: '1977 年', look: 'big', show: '0', narrow: '', w: 9 },
+  { at: [824, 236], t: '短片段定序', s: '2005 年起', look: 'big', show: '0', w: 11, narrow: '0', atNarrow: [816, 116] },
+  { at: [1176, 292], t: '長片段定序', s: '奈米孔、單分子', look: 'big', show: '0', w: 10, side: 'c', narrow: '0', atNarrow: [1186, 280] },
+  // Sanger
+  { at: [470, 424], to: [388, 424], t: '聚合酶抄寫 DNA', s: '遇到特製的「停止字母」就停', show: '1', w: 11, narrow: '' },
+  { at: [470, 556], to: [396, 547], t: '停在每一個位置', s: '末端的顏色代表最後一個字母', show: '1', w: 8.6, narrow: '1', atNarrow: [400, 420] },
+  { at: [236, 718], to: [146, 712], t: '短的跑得快', s: '在細管裡依長度排隊', show: '1', w: 12, narrow: '' },
+  { at: [464, 806], t: '照順序讀出顏色', s: '一種顏色一個字母', show: '1', w: 12, narrow: '1', atNarrow: [204, 912] },
+  // short reads
+  { at: [448, 590], to: [506, 580], t: '一次加一個字母', s: '聚合酶每接上一個，就發一次光', side: 'l', show: '2', w: 9, narrow: '' },
+  { at: [908, 520], t: '每一輪拍一張照', s: '一種顏色一個字母', show: '2', w: 12, narrow: '2', atNarrow: [656, 412] },
+  { at: [906, 846], to: [830, 826], t: '同時讀上百萬個', s: '每個小洞是一叢片段', show: '2', w: 11, narrow: '2', atNarrow: [712, 938] },
+  // pore
+  { at: [1024, 652], to: [1058, 652], t: '馬達蛋白', s: '拆開雙股，控制速度', side: 'l', show: '3', w: 6.5, narrow: '3' },
+  { at: [1186, 646], to: [1152, 704], t: '奈米孔', s: '細菌的 CsgG 蛋白，插在膜上', show: '3', w: 9, narrow: '3' },
+  { at: [1286, 920], to: [1262, 926], t: '電流高低變化', s: '不同字母擋住的電流不一樣', show: '3', w: 10, narrow: '' },
+  // well
+  { at: [1262, 716], to: [1400, 752], t: '頭尾相接的 DNA', s: '繞圈重複讀', side: 'l', show: '4', w: 6.2, narrow: '4', atNarrow: [1346, 650] },
+  { at: [1262, 808], to: [1438, 838], t: '聚合酶在洞底', s: '光只照到這裡', side: 'l', show: '4', w: 9, narrow: '4', atNarrow: [1464, 650] },
+  { at: [1262, 928], to: [1288, 930], t: '每接一個字母閃一次光', side: 'l', show: '4', w: 7, narrow: '' },
+  // repeats
+  { at: [bk(12.5), 524], t: '重複的段落', s: '中間九塊一模一樣', side: 'c', show: '5', w: 18, atNarrow: [bx + 30, 500] },
+  { at: [934, 756], to: [bk(17.3), 776], t: '短片段：不知道放哪', s: '每個位置都對得上', show: '5', w: 7, narrow: '' },
+  { at: [bx + 20, 922], t: '長片段：跨過整段', s: '兩端認得出來', side: 'b', show: '5', w: 22, narrow: '5' },
+  // cost
+  { at: [150, 300], to: [62, 203], t: '9,526 萬美元', s: '2001 年 9 月，讀一個人的基因體', show: '6', side: 'b', look: 'chip', w: 9, narrow: '' },
+  { at: [1470, 566], to: [1540, 498], t: '525 美元', s: '2022 年讀一個基因體', show: '0 6', side: 'b', look: 'chip', w: 12, narrow: '' },
+  { at: [556, 112], to: [512, 283], t: '2008 年 1 月起急降', s: '改用短片段定序', show: '6', w: 14, narrow: '6', side: 't', atNarrow: [626, 150] },
+  { at: [1120, 262], to: [1090, 316], t: '只照摩爾定律降', s: '每兩年減半', show: '6', side: 't', w: 12, narrow: '6', atNarrow: [1080, 240] },
+  { at: [1596, 254], t: '1,000 萬', side: 'l', show: '6', narrow: '' },
+  { at: [1596, 310], t: '100 萬', side: 'l', show: '6', narrow: '' },
+  { at: [1596, 366], t: '10 萬', side: 'l', show: '6', narrow: '' },
+  { at: [1596, 422], t: '1 萬', side: 'l', show: '6', narrow: '' },
+  { at: [150, 880], t: '2001 年 1 個人', s: '花掉 9,526 萬美元', show: '6', side: 'b', w: 10, narrow: '' },
+  { at: [930, 880], t: '2022 年約 18 萬人', s: '花同樣的錢', show: '6', side: 'b', w: 24, atNarrow: [930, 834] },
+];
+---
+
+<Stage
+  id="sequencing-generations"
+  w={1600}
+  h={1000}
+  cams={[[0, 0, 1600], [0, 352, 880], [296, 416, 880], [820, 492, 800], [1130, 684, 480], [190, 468, 850], [0, 0, 1600]]}
+camsNarrow={[[372, 50, 950], [10, 398, 580], [436, 392, 600], [898, 512, 480], [1250, 616, 366], [372, 440, 560], [440, 30, 965]]}
+  labels={labels}
+>
+  <Fragment set:html={art} />
+</Stage>
+
+<style is:inline>
+  .stage--sequencing-generations { background: linear-gradient(color-mix(in oklab, var(--hue-clinical-cro) 9%, var(--plate-bg)), var(--plate-bg) 46%); --dim: 0.1; }
+  .sg__e0 { fill: color-mix(in oklab, var(--hue-research-tools) 15%, var(--plate-bg)); }
+  .sg__e1 { fill: color-mix(in oklab, var(--hue-research-tools) 12%, var(--plate-bg)); }
+  .sg__e2 { fill: color-mix(in oklab, var(--hue-pharma) 10%, var(--plate-bg)); }
+  .sg__e3 { fill: color-mix(in oklab, var(--hue-research-tools) 11%, var(--plate-bg)); }
+  .sg__e4 { fill: color-mix(in oklab, var(--hue-drug-discovery) 15%, var(--plate-bg)); }
+  .sg__e5 { fill: color-mix(in oklab, var(--hue-research-tools) 20%, var(--plate-bg)); }
+  .sg__peb { fill: color-mix(in oklab, var(--hue-research-tools) 24%, var(--plate-bg)); opacity: 0.6; }
+  .sg__peb2 { fill: color-mix(in oklab, var(--hue-pharma) 7%, var(--plate-bg)); opacity: 0.7; }
+  .sg__turf { fill: color-mix(in oklab, var(--hue-medical-devices) 34%, var(--plate-bg)); stroke: color-mix(in oklab, var(--hue-medical-devices) 50%, var(--plate-bg)); stroke-width: 1; stroke-linejoin: round; }
+  .sg__edge { fill: none; stroke: var(--hue-medical-devices); stroke-width: 4; stroke-linejoin: round; }
+  .sg__stud { fill: var(--plate-bg); stroke: var(--hue-medical-devices); stroke-width: 1.6; }
+  bm-plate[data-step='6'] .sg__stud { fill: var(--art-glow); stroke: color-mix(in oklab, var(--art-glow) 60%, var(--art-ink)); }
+  .sg__dec { stroke: var(--c-fg-muted); stroke-width: 1; opacity: 0.22; }
+  .sg__moore { stroke: var(--hue-pharma); stroke-width: 3; stroke-dasharray: 9 7; fill: none; }
+  .sg__shade { fill: var(--art-ink); opacity: 0.16; }
+  .sg__mach.only-dark { filter: brightness(0.8); }
+  .sg__let { font-weight: 800; text-anchor: middle; font-family: inherit; }
+  .sg__cap { fill: none; stroke: color-mix(in oklab, var(--hue-payers) 80%, var(--art-ink)); stroke-width: 1.7; }
+  .art .sg__fl { stroke-width: 3.4; stroke-dasharray: 5 6; }
+  .sg__laser0 { stroke: var(--art-cold); stroke-width: 13; opacity: 0.3; }
+  .sg__laser { stroke: #35d6e8; stroke-width: 4; }
+  .sg__eye { fill: var(--art-metal); }
+  .sg__pane { fill: color-mix(in oklab, var(--plate-bg) 86%, transparent); }
+  .sg__axis { stroke: var(--c-fg-muted); stroke-width: 1.4; opacity: 0.6; }
+  .sg__under { transition: opacity 0.5s ease; }
+  .sg__peak { opacity: 0.9; }
+  .sg__film { fill: color-mix(in oklab, var(--art-night) 88%, var(--hue-research-tools)); stroke: var(--art-metal); stroke-width: 2; }
+  .sg__ring { fill: none; stroke: var(--art-glow); stroke-width: 2.6; }
+  .sg__cone { fill: var(--art-glow); opacity: 0.2; }
+  .sg__cur { fill: none; stroke: var(--hue-research-tools); stroke-width: 3; stroke-linejoin: round; }
+  .sg__ion { fill: var(--art-cold); }
+  .sg__light { fill: var(--art-glow); opacity: 0.55; }
+  .sg__q { fill: color-mix(in oklab, var(--art-glow) 30%, transparent); }
+  .sg__maybe { stroke: var(--hue-pharma); stroke-width: 1.8; stroke-dasharray: 4 5; fill: none; opacity: 0.75; }
+  bm-plate:is([data-step='5'], [data-step='6']) .sg__under { opacity: 0; }
+  @media (prefers-reduced-motion: no-preference) {
+    .sg__peak { animation: sg-peak 6s calc(var(--i) * 0.35s) ease-out infinite; transform-box: fill-box; transform-origin: 50% 100%; }
+    .sg__laser0 { animation: plate-pulse 1.2s ease-in-out infinite; }
+    .sg__ion { animation: sg-ion 3s calc(var(--i) * -0.6s) linear infinite; }
+    .sg__cur { stroke-dasharray: 900; animation: sg-draw 7s linear infinite; }
+  }
+  @keyframes sg-peak { 0% { transform: scaleY(0.2); } 9%, 100% { transform: none; } }
+  @keyframes sg-ion { from { transform: translateY(-14px); opacity: 0; } 50% { opacity: 1; } to { transform: translateY(26px); opacity: 0; } }
+  @keyframes sg-draw { from { stroke-dashoffset: 900; } 34%, to { stroke-dashoffset: 0; } }
+</style>

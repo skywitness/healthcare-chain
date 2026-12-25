@@ -1,0 +1,108 @@
+---
+/**
+ * 把基因送進細胞的路: the body, a bag of cells outside it, and one target cell cut open, joined by the ways a gene can take.
+ * Everything solid is one 3D scene sculpted in scripts/illustrations/shapes/deliveryworld.mjs (AAV2 shell, VSV-G, nuclear pore,
+ * ribosome, antibody and nucleosomes from real coordinates), photographed as a whole and once more for every step.
+ */
+import type { ImageMetadata } from 'astro';
+import Stage, { type StageLabel } from '../Stage.astro';
+import { seeded } from '../library';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+const pics = import.meta.glob<{ default: ImageMetadata }>('../../../assets/anatomy/gd-*.avif', { eager: true });
+/** a photograph of the scene on its own rectangle of the drawing */
+const photo = (id: string, [x, y, w, h]: readonly number[], cls = '') =>
+  (['light', 'dark'] as const).map((t) => `<image href="${pics[`../../../assets/anatomy/${id}-${t}.avif`]!.default.src}" x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="none" class="only-${t} ${cls}"/>`).join('');
+const rnd = seeded(23);
+// very faint tissue behind everything: cells around jittered points, each cut out by the lines half way to its neighbours
+const seeds: [number, number][] = [];
+for (let j = 0; j < 14; j++) for (let i = 0; i < 17; i++) seeds.push([-110 + i * 88 + (j % 2) * 44 + (rnd() - 0.5) * 44, -190 + j * 82 + (rnd() - 0.5) * 40]);
+const cells = seeds.map(([x, y], n) => {
+  let poly: [number, number][] = [[x - 90, y - 90], [x + 90, y - 90], [x + 90, y + 90], [x - 90, y + 90]];
+  seeds.forEach(([u, v], k) => {
+    if (k === n || Math.hypot(u - x, v - y) > 190) return;
+    const mx = (x + u) / 2, my = (y + v) / 2, dx = u - x, dy = v - y, side = (p: readonly number[]) => (p[0]! - mx) * dx + (p[1]! - my) * dy, next: [number, number][] = [];
+    poly.forEach((p, i) => { const q = poly[(i + 1) % poly.length]!, a = side(p), c = side(q); if (a <= 0) next.push(p); if (a < 0 !== c < 0) { const t = a / (a - c); next.push([p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t]); } });
+    poly = next;
+  });
+  const shrink = 0.86, at = (p: readonly number[]) => [x + (p[0]! - x) * shrink, y + (p[1]! - y) * shrink] as const, P = poly.map(at), mid = (a: readonly number[], c: readonly number[]) => `${((a[0]! + c[0]!) / 2).toFixed(0)} ${((a[1]! + c[1]!) / 2).toFixed(0)}`;
+  return `<path d="M${mid(P.at(-1)!, P[0]!)}${P.map((p, i) => `Q${p[0].toFixed(0)} ${p[1].toFixed(0)} ${mid(p, P[(i + 1) % P.length]!)}`).join('')}Z"/><circle cx="${(x + (rnd() - 0.5) * 16).toFixed(0)}" cy="${(y + (rnd() - 0.5) * 16).toFixed(0)}" r="${(9 + rnd() * 5).toFixed(0)}"/>`;
+}).join('');
+const ground = `<g class="gd__tissue">${cells}</g>`;
+const BODY = [-40, 6, 470, 697] as const;
+const body = `<defs><linearGradient id="gd-g" x1="0" y1="600" x2="0" y2="700" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="gd-m" maskUnits="userSpaceOnUse" x="-60" y="-40" width="520" height="760"><rect x="-60" y="-40" width="520" height="760" fill="url(#gd-g)"/></mask></defs><g mask="url(#gd-m)">${photo('gd-body', BODY)}</g>`;
+const tile = (n: number, id: string, r: readonly number[]) => photo(id, r, `gd__t gd__t${n}`);
+// from the places in the body to their close-ups
+const to = (d: string) => `<path d="${d}" class="gd__lead"/>`;
+const leads = `<g data-show="2" class="gd__leads">${to('M216 104C330 20 420 60 560 150') + to('M218 116C380 330 700 260 846 190') + to('M330 312C400 330 420 350 470 372') + to('M176 448C420 560 760 560 934 470') + to('M195 530C330 640 460 650 606 612')}</g>`;
+const go = (d: string, on: string, head: readonly [number, number, number]) => `<g data-show="${on}" class="gd__go"><path d="${d}" class="flow"/><path d="M-6 -5L3 0L-6 5" transform="translate(${head[0]} ${head[1]}) rotate(${head[2]})" class="gd__head"/></g>`;
+const scene = photo('gd-whole', [225, 5, 1045, 685], 'gd__env') + tile(1, 'gd-vehicles', [365, -5, 495, 290]) + tile(3, 'gd-cell', [600, 165, 660, 500]) + tile(4, 'gd-lab', [218, 432, 540, 258]) + tile(5, 'gd-size', [440, 184, 170, 156]) + tile(6, 'gd-immune', [455, 190, 306, 250])
+  + body + leads + tile(2, 'gd-organs', [440, 0, 790, 690])
+  + go('M656 262Q672 246 684 252', '3', [687, 254, 30]) + go('M734 262L742 262', '3', [745, 262, 0]) + go('M866 336L884 344', '3', [886, 345, 22]) + go('M926 364L950 374', '3', [953, 375, 24]);
+const C = 'chip' as const;
+const labels: StageLabel[] = [
+  { at: [590, 10], t: '三種載體', side: 'b', look: C, show: '0', w: 8, atNarrow: [600, -40] },
+  { at: [492, 440], to: [492, 402], t: '走法一：體內', s: '直接打進身體', side: 'c', look: C, show: '0', w: 11 },
+  { at: [330, 604], to: [322, 654], t: '走法二：體外', s: '改好細胞再送回', side: 'c', look: C, show: '0', w: 13, atNarrow: [290, 690] },
+  { at: [1080, 118], to: [1060, 262], t: '目的地：細胞核', side: 'c', look: C, show: '0', w: 12, narrow: '' },
+  // vehicles
+  { at: [388, 22], to: [446, 70], t: '慢病毒', s: '約 80–120 奈米', side: 'r', look: C, show: '1', w: 9, atNarrow: [420, -24] },
+  { at: [744, 22], to: [722, 66], t: '脂質奈米粒', s: '約 80–100 奈米', side: 'r', look: C, show: '1', w: 10, atNarrow: [600, -24] },
+  { at: [502, 246], to: [488, 246], t: 'AAV', s: '約 25 奈米', side: 'r', look: C, show: '1', w: 8, atNarrow: [502, 240] },
+  // where in the body
+  { at: [470, 252], to: [566, 150], t: '腦', s: '開刀送進殼核', side: 'r', look: C, show: '2', w: 9 },
+  { at: [1000, 276], to: [1000, 204], t: '眼睛', s: '注射到視網膜下方', side: 'c', look: C, show: '2', w: 11, atNarrow: [980, 290] },
+  { at: [470, 484], to: [560, 420], t: '肌肉', s: '從靜脈打入', side: 'r', look: C, show: '2', w: 9 },
+  { at: [1010, 556], to: [1010, 480], t: '肝臟', s: '從靜脈打入', side: 'c', look: C, show: '2', w: 9, atNarrow: [1062, 520] },
+  { at: [800, 640], to: [640, 612], t: '運動神經', s: '打進靜脈或脊椎腔', side: 'r', look: C, show: '2', w: 11, atNarrow: [800, 614] },
+  // into the nucleus
+  { at: [634, 226], to: [694, 256], t: '停靠', s: '抓住受體', side: 'r', look: C, show: '3', w: 7, atNarrow: [664, 214] },
+  { at: [776, 386], to: [828, 340], t: '小泡', s: '吞進來，再逃出去', side: 'r', look: C, show: '3', w: 12, atNarrow: [680, 392] },
+  { at: [884, 280], to: [906, 338], t: '穿過核孔', side: 'r', look: C, show: '3', w: 7, atNarrow: [850, 226] },
+  { at: [1096, 436], to: [1078, 422], t: 'DNA 圍成一圈', s: '留在染色體旁邊', side: 'r', look: C, show: '3', w: 11, atNarrow: [975, 466] },
+  { at: [700, 470], to: [806, 494], t: '照著做蛋白質', side: 'r', look: C, show: '3', w: 10, atNarrow: [690, 560] },
+  // outside the body
+  { at: [240, 690], to: [344, 666], t: '取出造血幹細胞', side: 'r', look: C, show: '4', w: 11, narrow: '' },
+  { at: [400, 456], to: [440, 468], t: '輸回身體', side: 't', look: C, show: '4', w: 8, narrow: '' },
+  { at: [618, 494], to: [606, 538], t: '慢病毒', s: '帶著基因進細胞', side: 'r', look: C, show: '4', w: 10, atNarrow: [622, 494] },
+  { at: [660, 690], to: [674, 606], t: '基因插進染色體', side: 'c', look: C, show: '4', w: 11, atNarrow: [640, 705] },
+  { at: [503, 700], to: [503, 640], t: '病人自己的細胞', side: 'c', look: C, show: '4', w: 10, narrow: '4', atNarrow: [500, 700] },
+  // size
+  { at: [474, 225], t: 'AAV 的外殼', side: 't', look: C, show: '5', w: 9 },
+  { at: [512, 238], t: 'SMN 基因 0.9 kb', side: 'r', look: C, show: '5', w: 14, atNarrow: [515, 227] },
+  { at: [540, 247.5], t: '容量 4.7 kb', side: 'r', look: C, show: '5', w: 14, atNarrow: [544, 248] },
+  { at: [545, 259], t: 'dystrophin 基因', s: '11.2 kb，放不下', side: 'b', look: C, show: '5', w: 14, atNarrow: [540, 260] },
+  // immunity
+  { at: [514, 232], to: [512, 296], t: '抗體黏住外殼', s: '載體到不了細胞', side: 'r', look: C, show: '6', w: 10, atNarrow: [506, 224] },
+  { at: [606, 230], to: [640, 266], t: '沒被擋住的', s: '才能停靠', side: 'r', look: C, show: '6', w: 9, atNarrow: [612, 224] },
+];
+---
+
+<Stage
+  id="gene-delivery"
+  cams={[[0, 8, 1200], [372, -2, 480], [-40, 0, 1232], [628, 207, 616], [226, 438, 520], [450, 207, 140], [492, 210, 256]]}
+  camsNarrow={[[-40, -90, 850], [402, -66, 344], [446, 0, 700], [656, 176, 480], [424, 440, 320], [446, 186, 142], [500, 206, 226]]}
+  labels={labels}
+>
+  <Fragment set:html={ground + scene} />
+</Stage>
+
+<style is:inline>
+  .stage--gene-delivery { background: var(--plate-bg); }
+  .gd__tissue path { fill: color-mix(in oklab, var(--hue-pharma) 5%, var(--plate-bg)); }
+  .gd__tissue circle { fill: color-mix(in oklab, var(--hue-research-tools) 9%, var(--plate-bg)); }
+  .gd__lead { fill: none; stroke: var(--art-glow); stroke-width: 3; stroke-dasharray: 2 8; stroke-linecap: round; }
+  .gd__go .flow { stroke-width: 2.4; stroke-dasharray: 4 4; }
+  .gd__head { fill: none; stroke: var(--art-glow); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+  .gd__t { opacity: 0; visibility: hidden; }
+  bm-plate[data-step='1'] .gd__t1, bm-plate[data-step='2'] .gd__t2, bm-plate[data-step='3'] .gd__t3, bm-plate[data-step='4'] .gd__t4, bm-plate[data-step='5'] .gd__t5, bm-plate[data-step='6'] .gd__t6 { opacity: 1; visibility: visible; }
+  bm-plate:not([data-step='0']) .gd__env { opacity: 0; }
+  @media (prefers-reduced-motion: no-preference) {
+    .gd__t { transition: opacity 0.45s ease 0.35s, visibility 0s 0.35s; }
+    .gd__env { transition: opacity 0.4s ease; }
+    bm-plate:not([data-step='0']) .gd__env { transition-delay: 0.8s; }
+    bm-plate[data-step='2'] .gd__env { transition-delay: 0.1s; }
+  }
+</style>

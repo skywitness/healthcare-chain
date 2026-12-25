@@ -1,0 +1,387 @@
+---
+title: 表觀基因體編輯與基因開關
+titleEn: Epigenome editing
+part: tech
+order: 31
+tagline: 不改 DNA 的字母，只改「要不要讀」的記號
+description: 表觀基因體編輯把工具帶到指定的基因旁，加上或擦掉化學記號，讓基因長期關閉或打開，不剪斷 DNA。這頁說明它怎麼做、2026 年人體試驗走到哪裡，以及還沒解決的問題。
+keyFacts:
+- label: 人體試驗觀察到的最長時間
+  value: 17 個月
+  asOf: "2026-05-30"
+  src: tune-easl
+  basis: company
+  note: B 型肝炎試驗藥 TUNE-401，用藥一次後，數項病毒指標仍受到壓制
+- label: 猴子血中 PCSK9 蛋白的降幅
+  value: 約 90%
+  asOf: "2025-02-10"
+  src: monkey-2025
+  basis: study
+  note: 單次給藥，低密度膽固醇同時下降約 70%；這是動物實驗
+- label: 細胞實驗中記號能傳下去的次數
+  value: 超過 450 次細胞分裂
+  asOf: "2021-04-29"
+  src: crisproff-2021
+  basis: study
+  note: 使用 CRISPRoff 這個工具
+milestones:
+- year: "2013"
+  text: 研究者讓 Cas9 失去剪刀功能，只保留找位置的能力，發現它停在基因上就能擋住讀取。
+  src:
+  - qi-2013
+- year: "2016"
+  text: 研究者把幾種「關閉工具」短暫送進細胞，工具消失後，基因仍然保持關閉。
+  src:
+  - amabile-2016
+- year: "2021"
+  text: CRISPRoff 把關閉工具做成一個蛋白質，能長期關掉細胞裡大多數的基因。
+  src:
+  - crisproff-2021
+- year: "2022"
+  text: OTX-2002 開始收案，是第一個用在人體的表觀基因體編輯療法，對象是肝癌等腫瘤。
+  src:
+  - ct-otx
+  - review-cmls
+- year: "2024"
+  text: 一次給藥讓小鼠血中的 PCSK9 蛋白減少將近一半，維持近一年。
+  src:
+  - cappelluti-2024
+- year: "2026-05"
+  text: TUNE-401 公布 21 位慢性 B 型肝炎受試者的早期結果。
+  src:
+  - ajmc-hbv
+- year: "2026-06"
+  text: 鋅指蛋白技術的老牌公司 Sangamo 聲請破產保護，旗下的疼痛試驗後來暫停。
+  src:
+  - sangamo-gen
+  - ct-st503
+players:
+- name: Tune Therapeutics
+  text: 美國公司，用 TUNE-401 關閉 B 型肝炎病毒的基因，計畫進入二期。
+  src:
+  - tune-easl
+- name: nChroma Bio
+  text: 美國公司，CRMA-1001 同樣針對 B 型肝炎，在香港、紐西蘭與英國做試驗，已收 9 人。
+  src:
+  - ct-crma
+- name: Epicrispr Biotechnologies
+  text: 美國公司，用 EPI-321 關閉肌肉失養症的致病基因 DUX4。
+  src:
+  - gen-epi
+  - pharmaletter-epi
+- name: Encoded Therapeutics
+  text: 美國公司，ETX101 走相反方向，把 SCN1A 基因開大聲，用於 Dravet 症候群這種嚴重的兒童癲癇。
+  src:
+  - etx-practical
+- name: Scribe Therapeutics
+  text: 美國公司，STX-1150 用來關閉 PCSK9 基因，和澳洲 Monash 大學合作，2026 年 6 月開始一期試驗。
+  src:
+  - ct-stx
+genes:
+- pcsk9
+- scn1a
+- myc
+conditions:
+- hepatitis-b
+- hyperlipidemia
+- epilepsy
+- liver-cancer
+related:
+- epigenetics
+- crispr-cas
+- base-prime-editing
+- lipid-nanoparticles
+- aav-vectors
+- sirna-aso
+plates:
+- epigenetics
+glossary:
+- dna
+- gene
+- gene-editing
+- aav-vector
+- rna
+- protein
+- mrna
+- control-group
+sources:
+- key: fda-list
+  title: Approved Cellular and Gene Therapy Products
+  publisher: 美國 FDA
+  url: https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products
+  type: regulator
+  lang: en
+  published: "2026-12-22"
+  accessed: "2026-12-25"
+- key: tfda-licences
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: 用成分英文名查詢；註銷日期看「註銷日期」欄，製造廠看「製造商名稱」與「製程」欄。
+- key: ct-tune
+  title: Phase 1b, Open-label Study of Tune-401 in Adults With Chronic Hepatitis B（NCT06671093）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT06671093
+  type: registry
+  lang: en
+  published: "2026-01-06"
+  accessed: "2026-12-25"
+- key: ct-crma
+  title: CRMA-1001 in Adults With Chronic Hepatitis B（NCT07200193）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT07200193
+  type: registry
+  lang: en
+  published: "2026-11-18"
+  accessed: "2026-12-25"
+- key: ct-stx
+  title: A Study of STX-1150 in Participants With Elevated LDL-C（NCT07428473）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT07428473
+  type: registry
+  lang: en
+  published: "2026-12-21"
+  accessed: "2026-12-25"
+- key: ct-st503
+  title: Safety and Tolerability Study of ST-503（NCT06980948）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT06980948
+  type: registry
+  lang: en
+  published: "2026-11-03"
+  accessed: "2026-12-25"
+- key: ct-otx
+  title: A Phase 1/2 Study to Evaluate OTX-2002（NCT05497453）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT05497453
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: nhgri-epi
+  title: Epigenomics Fact Sheet
+  publisher: 美國國家人類基因體研究所（NHGRI）
+  url: https://www.genome.gov/about-genomics/fact-sheets/Epigenomics-Fact-Sheet
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: hpa-hbv
+  title: 世界肝炎日：一次抽血掌握肝臟健康
+  publisher: 衛生福利部國民健康署
+  url: https://www.mohw.gov.tw/cp-16-87266-1.html
+  type: government
+  lang: zh-TW
+  published: "2026-07-28"
+  accessed: "2026-12-25"
+- key: qi-2013
+  title: Repurposing CRISPR as an RNA-guided platform for sequence-specific control of gene expression
+  publisher: Cell
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3664290/
+  type: paper
+  lang: en
+  published: "2013-02-28"
+  accessed: "2026-12-25"
+  note: 以 NCBI 官方 API（E-utilities）讀取全文。
+- key: amabile-2016
+  title: Inheritable Silencing of Endogenous Genes by Hit-and-Run Targeted Epigenetic Editing
+  publisher: Cell
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5039111/
+  type: paper
+  lang: en
+  published: "2016-09-22"
+  accessed: "2026-12-25"
+  note: 以 NCBI 官方 API（E-utilities）讀取全文。
+- key: crisproff-2021
+  title: Genome-wide programmable transcriptional memory by CRISPR-based epigenome editing
+  publisher: Cell
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8376083/
+  type: paper
+  lang: en
+  published: "2021-04-29"
+  accessed: "2026-12-25"
+  note: 以 NCBI 官方 API（E-utilities）讀取全文。
+- key: cappelluti-2024
+  title: Durable and efficient gene silencing in vivo by hit-and-run epigenome editing
+  publisher: Nature
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10937395/
+  type: paper
+  lang: en
+  published: "2024-03"
+  accessed: "2026-12-25"
+  note: 以 NCBI 官方 API（E-utilities）讀取全文。
+- key: monkey-2025
+  title: A potent epigenetic editor targeting human PCSK9 for durable reduction of low-density lipoprotein cholesterol levels
+  publisher: Nature Medicine（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/39930141/
+  type: paper
+  lang: en
+  published: "2025-02-10"
+  accessed: "2026-12-25"
+  note: 只讀到摘要。
+- key: review-molther
+  title: "Epigenome editing based treatment: Progresses and challenges"
+  publisher: Molecular Therapy
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12925790/
+  type: paper
+  lang: en
+  published: "2026-01-07"
+  accessed: "2026-12-25"
+  note: 以 NCBI 官方 API（E-utilities）讀取全文。
+- key: review-cmls
+  title: Advances and clinical potential of epigenome editing
+  publisher: Cellular and Molecular Life Sciences
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13582704/
+  type: paper
+  lang: en
+  published: "2026-06-27"
+  accessed: "2026-12-25"
+  note: 以 NCBI 官方 API（E-utilities）讀取全文。
+- key: tune-easl
+  title: Tune Therapeutics Presents Positive Phase 1b/2a Proof of Concept Data on TUNE-401 at EASL 2026
+  publisher: Tune Therapeutics
+  url: https://tunetx.com/tune-therapeutics-presents-positive-phase-1b-2a-proof-of-concept-data-on-tune-401-a-first-in-class-epigenetic-silencer-for-patients-with-hepatitis-b-at-easl-2026/
+  type: press-release
+  lang: en
+  published: "2026-05-30"
+  accessed: "2026-12-25"
+- key: ajmc-hbv
+  title: First Clinical Evidence of Gene Editing, Epigenetic Silencing of HBV cccDNA
+  publisher: AJMC
+  url: https://www.ajmc.com/view/first-clinical-evidence-of-gene-editing-epigenetic-silencing-of-hbv-cccdna
+  type: news
+  lang: en
+  published: "2026-06-05"
+  accessed: "2026-12-25"
+- key: singularity-hbv
+  title: Epigenetic Editing Could Wipe Out Chronic Hepatitis B Infections
+  publisher: Singularity Hub
+  url: https://singularityhub.com/2026/10/06/epigenetic-editing-could-wipe-out-lingering-hepatitis-b/
+  type: news
+  lang: en
+  published: "2026-10-06"
+  accessed: "2026-12-25"
+- key: pharmaletter-epi
+  title: Epicrispr reports muscle gains in early FSHD trial
+  publisher: The Pharma Letter
+  url: https://www.thepharmaletter.com/biotech-news/epicrispr-reports-muscle-gains-in-early-fshd-trial
+  type: news
+  lang: en
+  published: "2026-10-06"
+  accessed: "2026-12-25"
+  note: 只讀到免費公開的前兩段。
+- key: neurolive-epi
+  title: Gene-Silencing Therapy EPI-321 Shows Early Evidence of Increased Muscle Volume in Phase 1/2 FSHD Study
+  publisher: NeurologyLive
+  url: https://www.neurologylive.com/view/gene-silencing-therapy-epi-321-shows-early-evidence-increased-muscle-volume-phase-1-2-fshd-study
+  type: news
+  lang: en
+  published: "2026-07-02"
+  accessed: "2026-12-25"
+- key: gen-epi
+  title: Epigenetic Editors Make Their Marks in the Clinic
+  publisher: Genetic Engineering & Biotechnology News
+  url: https://www.genengnews.com/topics/genome-editing/epigenetic-editors-make-their-marks-in-the-clinic/
+  type: news
+  lang: en
+  published: "2025-08-01"
+  accessed: "2026-12-25"
+- key: etx-neurolive
+  title: Gene Therapy ETX101 Shows Deepening Seizure Reductions at 1 Year in Dravet Syndrome
+  publisher: NeurologyLive
+  url: https://www.neurologylive.com/view/gene-therapy-etx101-shows-deepening-seizure-reductions-1-year-dravet-syndrome
+  type: news
+  lang: en
+  published: "2026-12-07"
+  accessed: "2026-12-25"
+- key: etx-practical
+  title: POLARIS Trials Show Sustained Seizure Reductions With ETX101
+  publisher: Practical Neurology
+  url: https://practicalneurology.com/meeting-coverage/aes-2026/polaris-trials-show-sustained-seizure-reductions-with-etx101/86998/
+  type: news
+  lang: en
+  published: "2026-12"
+  accessed: "2026-12-25"
+- key: neurolive-2026
+  title: "NeurologyLive Year in Review 2026: A Progress Report on Gene Therapy in Neurology"
+  publisher: NeurologyLive
+  url: https://www.neurologylive.com/view/neurologylive-year-in-review-2026-a-progress-report-on-gene-therapy-in-neurology
+  type: news
+  lang: en
+  published: "2026-12-22"
+  accessed: "2026-12-25"
+- key: sangamo-gen
+  title: Gene Editing Pioneer Sangamo Files for Chapter 11 Bankruptcy; Agrees to Sell Assets
+  publisher: Genetic Engineering & Biotechnology News
+  url: https://www.genengnews.com/topics/genome-editing/gene-editing-pioneer-sangamo-files-for-chapter-11-bankruptcy-agrees-to-sell-assets/
+  type: news
+  lang: en
+  published: "2026-06-23"
+  accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: gene-writer-7
+  checkedBy: gene-checker-7
+  checkedOn: "2026-12-25"
+  notes: 逐一打開來源核對；補上 54% 降幅只來自 3 人、ETX101 改用最新的副作用人數（8 人肝指數上升、3 人血小板變少）與低劑量組結果，改正停藥與篩檢統計的說法，並補病症連結。
+---
+
+## 先說結論
+
+肝細胞和腦細胞的 <Term id="dna">DNA</Term> 幾乎一樣，差別在哪些<Term id="gene">基因</Term>打開、哪些關上。控制開關的一種方法，是在 DNA 和周邊蛋白質貼上化學記號，整套記號叫表觀基因體。<Cite k="nhgri-epi" />（背景知識見<TopicLink id="epigenetics" />。）表觀基因體編輯，就是到指定的基因旁邊加上或擦掉這種記號。DNA 的字母一個都不改。
+
+這項技術已經用在人身上，但都還在早期試驗。美國 FDA 的細胞與基因治療核准清單裡沒有這類產品，<Cite k="fda-list" />台灣的藥品許可證資料裡也沒有。<Cite k="tfda-licences" />
+
+<Callout type="analogy" title="食譜上的便利貼">
+把 DNA 想成一本食譜。<Term id="gene-editing">基因編輯</Term>是改掉食譜上的字。表觀基因體編輯是貼一張便利貼，寫著「這頁不要煮」。便利貼可以撕掉，影印食譜時也會跟著印過去。但它可能掉下來，也可能貼錯頁。
+</Callout>
+
+## 它想解決什麼問題
+
+第一個問題是「剪斷」的風險。常見的 CRISPR 工具會剪開 DNA，可能傷到細胞。只改記號就不必剪。<Cite k="crisproff-2021" />B 型肝炎是很好的例子。病毒會在肝細胞裡留下一種環狀 DNA，還有一些片段插進人的染色體。用剪刀去清除，可能連帶傷到人自己的基因體。<Cite k="singularity-hbv" />
+
+第二個問題是基因太大。有些病需要補一份基因，但那個基因裝不進常用的<Term id="aav-vector">病毒載體</Term>。換個做法，把細胞裡原有的、功能相近的基因打開，就不用搬運整個基因。<Cite k="gen-epi" />
+
+## 一步一步怎麼做
+
+<FlowSteps title="一次用藥，留下長期的記號" steps={[{ title: "找到位置", detail: "會認路的蛋白質停在目標基因旁" }, { title: "寫下記號", detail: "同行的酵素加上或擦掉化學記號" }, { title: "工具離開", detail: "送進去的 mRNA 被分解，工具消失" }, { title: "細胞照抄", detail: "細胞分裂時，記號有機會一起傳下去" }]} />
+
+**認路的部分有三種。** 最常見的是「不會剪的 Cas9」，寫成 dCas9，由一小段 <Term id="rna">RNA</Term> 帶路。另外兩種是鋅指蛋白和 TALE，靠<Term id="protein">蛋白質</Term>本身辨認 DNA 序列。<Cite k="review-molther" />
+
+**寫記號的部分決定開或關。** CRISPRoff 裡有三個零件：DNMT3A 和 DNMT3L 在 DNA 上加甲基，KRAB 讓那一段 DNA 收得更緊，合起來把基因關掉。要重新打開，可以用帶有 TET1 的工具擦掉甲基。<Cite k="review-molther" /><Cite k="review-cmls" />
+
+這裡要分清楚兩種「關」。早期的 CRISPRi 是派人站在基因門口擋著，人走了，門就開了，效果可以回復。<Cite k="qi-2013" />後來的做法是在門上貼封條，人走了，封條還在。2016 年的細胞實驗發現，工具只要短暫出現，就能讓一部分細胞的基因長期關閉。<Cite k="amabile-2016" />
+
+**怎麼送進去，看要去哪裡。** 要去肝臟，多半把 <Term id="mrna">mRNA</Term> 包在脂質奈米粒裡（見<TopicLink id="lipid-nanoparticles" />）。要去肌肉或腦，常用 AAV 病毒。但 dCas9 的基因約 4.2 kb，再加上寫記號的零件，就超過 AAV 約 4.7 kb 的容量（kb 是一千個 DNA 字母）。<Cite k="review-molther" />所以 EPI-321 改用只有一般大小一半的 Cas12f。<Cite k="gen-epi" />
+
+## 2026 年底，人體試驗走到哪裡
+
+| 試驗藥 | 做什麼 | 目前知道的結果 | 限制 |
+|---|---|---|---|
+| TUNE-401 | 關閉 B 型肝炎病毒的基因 | 21 人用藥。其中一個劑量組（3 人）用藥一次、20 週後，病毒表面抗原平均下降 54%<Cite k="ajmc-hbv" /> | 每組只有 2 到 7 人，沒有安慰劑組，受試者同時服用抗病毒藥<Cite k="ct-tune" /> |
+| EPI-321 | 關閉面肩胛肱肌失養症的 DUX4 | 公司公布，前 6 人在半年時，肌肉體積和力量增加<Cite k="pharmaletter-epi" /> | 人數很少，受試者和醫師都知道用了藥，沒有對照組可比<Cite k="neurolive-epi" /> |
+| ETX101 | 把 SCN1A 開大聲，用於 Dravet 症候群（嚴重的兒童癲癇） | 第 5 到 52 週，最高劑量組 9 人的癲癇次數中位數下降 60.8%；兩個低劑量組改善較少或沒有改善<Cite k="etx-neurolive" /> | 沒有<Term id="control-group">對照組</Term>，各組人數少<Cite k="etx-practical" /> |
+| STX-1150 | 關閉 PCSK9，降低膽固醇 | 一期收案中，最多收 64 人<Cite k="ct-stx" /> | 還沒有結果 |
+
+副作用也要一起看。TUNE-401 最常見的是輸注反應，也就是打點滴時或打完後的不適，有 2 人達到第三級（嚴重）。肝指數會短暫升高，3 人達到第三級。多數反應在兩週內消退。<Cite k="ajmc-hbv" />ETX101 的 21 人裡，有 8 人肝指數上升，其中 3 人用類固醇後才恢復；另有 3 人血小板短暫變少。<Cite k="etx-neurolive" />
+
+ETX101 和其他幾種不同。它送進去的是一份基因，讓細胞自己製造「開大聲」的蛋白質，<Cite k="neurolive-2026" />不是改記號。不過兩者的目標一樣，都是調整基因的音量，不換掉基因。
+
+也有走不下去的。最早進入人體的 OTX-2002，想壓低肝癌裡的 <GeneLink id="myc">MYC</GeneLink> 基因。收了 24 人，單獨用藥的階段做完後，公司就決定終止。台大醫院和成大醫院都是試驗地點。<Cite k="ct-otx" />Sangamo 研究鋅指蛋白超過 30 年，2026 年 6 月聲請破產保護。<Cite k="sangamo-gen" />它用來關閉疼痛基因的 ST-503 試驗已經暫停，正在找新的接手公司。<Cite k="ct-st503" />
+
+## 還不知道的事
+
+- **記號能撐多久。** 小鼠將近一年，<Cite k="cappelluti-2024" />人體目前最長 17 個月。<Cite k="tune-easl" />更久以後會不會淡掉，還沒有答案。
+- **會不會寫錯地方。** 記號可能影響隔壁的基因，也可能改變遠處的調控，需要對整個基因體做檢查。<Cite k="review-cmls" />
+- **能不能擦掉。** 理論上可以。研究者在小鼠身上，用另一個工具把關掉的 PCSK9 重新打開。<Cite k="monkey-2025" />這是動物的結果。
+- **關掉多少才夠。** B 型肝炎現在的藥一停，病毒幾乎都會回來。<Cite k="tune-easl" />新做法壓低了指標，但病人能不能真的停藥，現在還不知道。<Cite k="singularity-hbv" />
+
+## 和台灣的關係
+
+依國健署的成人健檢統計，40 到 79 歲民眾的 B 型肝炎陽性率，2011 年是 15.6%，2026 年降到 8.5%。<Cite k="hpa-hbv" />每十多人還是有一人帶著病毒，所以「直接關掉病毒」的做法，和台灣關係很近。
+
+不過 TUNE-401 的試驗地點在香港、紐西蘭和摩爾多瓦，<Cite k="ct-tune" />CRMA-1001 在香港、紐西蘭和英國，<Cite k="ct-crma" />都沒有台灣。台灣也還沒有核准任何一種。

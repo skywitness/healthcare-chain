@@ -1,0 +1,429 @@
+---
+title: CRISPR 基因剪輯
+titleEn: CRISPR gene editing
+part: tech
+order: 29
+tagline: 用一小段 RNA 帶路，在指定的位置剪斷 DNA
+description: CRISPR 原本是細菌對付病毒的方法，後來變成能在指定位置剪斷 DNA 的工具。這頁說明它怎麼找位置、剪完之後發生什麼事、2026 年底有哪些病人用得到、出過什麼嚴重問題，以及專利和價格。
+keyFacts:
+- label: 開始 Casgevy 治療流程的病人
+  value: 超過 750 人
+  asOf: '2026-09-30'
+  src: crsp-q3
+  basis: company
+  note: 全球累計；Casgevy 是第一個核准上市的 CRISPR 藥
+- label: 體內剪輯藥 lonvo-z 的三期結果
+  value: 發作減少 87%
+  asOf: '2026-06-13'
+  src: haelo
+  basis: study
+  note: 遺傳性血管性水腫，80 人，用藥後第 5 到 28 週和安慰劑組比較；美國審查中
+- label: Casgevy 在美國的上市定價
+  value: 220 萬美元
+  asOf: '2024'
+  src: exacel-price
+  basis: study
+  note: 不含住院和化療等費用
+- label: ClinicalTrials.gov 上和 CRISPR 有關的研究
+  value: 154 件
+  asOf: '2026-12-25'
+  src: ctgov
+  basis: official
+  note: 以 CRISPR 為關鍵字查詢，包含觀察性研究與已結束的研究
+- label: 台灣核准的 CRISPR 藥
+  value: 0 種
+  asOf: 2026-12
+  src: tfda-licences
+  basis: official
+milestones:
+- year: '1987'
+  text: 研究人員在大腸桿菌的 DNA 裡，看到五段很像的重複序列，中間隔著不同的內容。
+  src:
+  - nobel-adv
+- year: '2007'
+  text: 實驗證明 CRISPR 是細菌的免疫系統：存下病毒的片段，就能抵抗同一種病毒。
+  src:
+  - barrangou
+- year: '2012'
+  text: Charpentier 和 Doudna 的團隊把它簡化，能指定要剪哪裡。
+  src:
+  - jinek
+- year: '2013'
+  text: 在人類和小鼠的細胞裡成功剪輯。
+  src:
+  - cong2013
+- year: '2020'
+  text: Charpentier 和 Doudna 獲得諾貝爾化學獎。
+  src:
+  - nobel-press
+- year: 2023-12
+  text: 美國核准 Casgevy，用於鐮刀型貧血症。
+  src:
+  - casgevy-fda
+- year: 2026-06
+  text: 體內 CRISPR 藥 lonvo-z 的三期試驗結果發表，發作次數比安慰劑組少 87%。
+  src:
+  - haelo
+- year: 2026-09
+  text: 美國受理 lonvo-z 的上市申請，預定 2027 年 3 月 10 日前決定。
+  src:
+  - lonvo-bla
+players:
+- company: crispr-therapeutics
+  name: CRISPR Therapeutics
+  text: 和福泰共同開發 Casgevy；下一批藥直接在肝臟裡剪，例如降血脂的 CTX310。
+  src:
+  - crsp-q3
+- company: vertex
+  name: 福泰製藥（Vertex）
+  text: 負責 Casgevy 的生產與銷售；這個藥 2026 年第三季營收 9,900 萬美元。
+  src:
+  - crsp-q3
+- company: intellia
+  name: Intellia Therapeutics
+  text: 把剪輯工具直接送進體內：lonvo-z 送審中，nex-z 在三期試驗。
+  src:
+  - ntla-q3
+- company: regeneron
+  name: 再生元（Regeneron）
+  text: 和 Intellia 合作開發 nex-z。
+  src:
+  - ntla-q3
+- company: illumina
+  name: Illumina
+  text: 用 CRISPR 逐一開關基因，做成細胞反應圖譜，提供給藥廠和 AI 模型使用。
+  src:
+  - ilmn-atlas
+genes:
+- bcl11a
+- hbb
+- ttr
+- pcsk9
+drugs:
+- exagamglogene-autotemcel
+conditions:
+- sickle-cell-disease
+- thalassemia
+- hereditary-angioedema
+- attr-amyloidosis
+related:
+- base-prime-editing
+- gene-ethics
+- lipid-nanoparticles
+- gene-patents-business
+- functional-genomics
+- gene-therapy-price
+plates:
+- gene-editing-tools
+glossary:
+- gene-editing
+- dna
+- rna
+- protein
+- enzyme
+- control-group
+- placebo
+- clinical-trial
+sources:
+- key: nobel-press
+  title: 'The Nobel Prize in Chemistry 2020: Press release'
+  publisher: 諾貝爾獎官網
+  url: https://www.nobelprize.org/prizes/chemistry/2020/press-release/
+  type: association
+  lang: en
+  published: '2020-10-07'
+  accessed: '2026-12-25'
+- key: nobel-pop
+  title: 'Genetic scissors: a tool for rewriting the code of life（Popular information）'
+  publisher: 諾貝爾獎官網
+  url: https://www.nobelprize.org/prizes/chemistry/2020/popular-information/
+  type: association
+  lang: en
+  published: '2020-10-07'
+  accessed: '2026-12-25'
+- key: nobel-adv
+  title: A tool for genome editing（Scientific background）
+  publisher: 瑞典皇家科學院
+  url: https://www.nobelprize.org/uploads/2020/10/advanced-chemistryprize2020.pdf
+  type: association
+  lang: en
+  published: '2020-10-07'
+  accessed: '2026-12-25'
+- key: medl-editing
+  title: What are genome editing and CRISPR-Cas9?
+  publisher: 美國國家醫學圖書館 MedlinePlus Genetics
+  url: https://medlineplus.gov/genetics/understanding/genomicresearch/genomeediting/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: barrangou
+  title: CRISPR provides acquired resistance against viruses in prokaryotes
+  publisher: Science（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/17379808
+  type: paper
+  lang: en
+  published: 2007-03
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: jinek
+  title: A programmable dual-RNA-guided DNA endonuclease in adaptive bacterial immunity
+  publisher: Science（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/22745249
+  type: paper
+  lang: en
+  published: '2012-06-28'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: cong2013
+  title: Multiplex genome engineering using CRISPR/Cas systems
+  publisher: Science（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/23287718
+  type: paper
+  lang: en
+  published: '2013-01-03'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: komor
+  title: Programmable editing of a target base in genomic DNA without double-stranded DNA cleavage
+  publisher: Nature（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/27096365
+  type: paper
+  lang: en
+  published: '2016-04-20'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: large-del
+  title: Repair of double-strand breaks induced by CRISPR-Cas9 leads to large deletions and complex rearrangements
+  publisher: Nature Biotechnology（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/30010673
+  type: paper
+  lang: en
+  published: '2018-07-16'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: casgevy-fda
+  title: CASGEVY
+  publisher: 美國 FDA
+  url: https://www.fda.gov/vaccines-blood-biologics/casgevy
+  type: regulator
+  lang: en
+  published: '2026-07-02'
+  accessed: '2026-12-25'
+- key: casgevy-label
+  title: Casgevy 美國仿單（2026 年 7 月版）
+  publisher: 美國 FDA
+  url: https://www.fda.gov/media/174615/download
+  type: regulator
+  lang: en
+  published: 2026-07
+  accessed: '2026-12-25'
+- key: haelo
+  title: Lonvoguran Ziclumeran — In Vivo CRISPR Gene Editing in Hereditary Angioedema
+  publisher: The New England Journal of Medicine（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/42294842
+  type: paper
+  lang: en
+  published: '2026-06-13'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: lonvo-bla
+  title: Lonvo-z BLA Accepted, Granted FDA Priority Review for HAE
+  publisher: HCPLive
+  url: https://www.hcplive.com/view/lonvo-z-bla-accepted-fda-priority-review-hae
+  type: news
+  lang: en
+  published: '2026-09-08'
+  accessed: '2026-12-25'
+- key: ntla-q3
+  title: Intellia Therapeutics Announces Third Quarter 2026 Financial Results and Business Updates
+  publisher: Intellia Therapeutics（Finviz 刊登的新聞稿）
+  url: https://finviz.com/news/416921/intellia-therapeutics-announces-third-quarter-2026-financial-results-and-business-updates
+  type: press-release
+  lang: en
+  published: '2026-11-05'
+  accessed: '2026-12-25'
+- key: nexz-cm
+  title: CRISPR-Cas9 Gene Editing with Nexiguran Ziclumeran for ATTR Cardiomyopathy
+  publisher: The New England Journal of Medicine（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/39555828
+  type: paper
+  lang: en
+  published: '2024-11-16'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: ctx310
+  title: Phase 1 Trial of CRISPR-Cas9 Gene Editing Targeting ANGPTL3
+  publisher: The New England Journal of Medicine（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/41211945
+  type: paper
+  lang: en
+  published: '2025-11-08'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: nexz-hold
+  title: FDA Lifts One of Two Clinical Holds on Intellia’s ATTR Gene Editing Program
+  publisher: BioSpace
+  url: https://www.biospace.com/fda/fda-lifts-one-of-two-clinical-holds-on-intellias-attr-gene-editing-program
+  type: news
+  lang: en
+  published: '2026-01-27'
+  accessed: '2026-12-25'
+- key: nexz-death
+  title: Patient Dies After Receiving Intellia’s CRISPR Gene Therapy Candidate
+  publisher: BioSpace
+  url: https://www.biospace.com/drug-development/patient-dies-after-receiving-intellias-crispr-gene-therapy-candidate
+  type: news
+  lang: en
+  published: '2025-11-07'
+  accessed: '2026-12-25'
+- key: nexz-lift
+  title: Intellia Therapeutics Announces FDA Lift of Clinical Hold on MAGNITUDE Phase 3 Clinical Trial in ATTR-CM
+  publisher: Intellia Therapeutics（Finviz 刊登的新聞稿）
+  url: https://finviz.com/news/326694/intellia-therapeutics-announces-fda-lift-of-clinical-hold-on-magnitude-phase-3-clinical-trial-in-attr-cm
+  type: press-release
+  lang: en
+  published: '2026-03-02'
+  accessed: '2026-12-25'
+- key: hla-news
+  title: Intellia finds genetic suspect for liver safety signals with ATTR gene therapy
+  publisher: BioSpace
+  url: https://www.biospace.com/drug-development/intellia-finds-genetic-suspect-for-liver-safety-signals-with-attr-gene-therapy
+  type: news
+  lang: en
+  published: '2026-08-07'
+  accessed: '2026-12-25'
+- key: nexz-hla
+  title: HLA-C*05:01 is Significantly Associated with Transaminase Elevations Following Dosing with Nexiguran Ziclumeran
+  publisher: Journal of the American College of Cardiology（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/43219019
+  type: paper
+  lang: en
+  published: '2026-12-07'
+  accessed: '2026-12-25'
+  note: Europe PMC 上只有書目資料，沒有摘要
+- key: magnitude
+  title: 'MAGNITUDE: A Phase 3 Study of NTLA-2001 in Participants With ATTR-CM（NCT06128629）'
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT06128629
+  type: registry
+  lang: en
+  published: '2026-11-04'
+  accessed: '2026-12-25'
+- key: magnitude2
+  title: A Phase 3 Study of NTLA-2001 in ATTRv-PN（NCT06672237）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT06672237
+  type: registry
+  lang: en
+  published: '2026-11-05'
+  accessed: '2026-12-25'
+- key: ctgov
+  title: 以 CRISPR 為關鍵字的查詢結果
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/api/v2/studies?query.term=CRISPR&countTotal=true
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: crsp-q3
+  title: CRISPR Therapeutics Provides Business Update and Reports Third Quarter 2026 Financial Results
+  publisher: CRISPR Therapeutics（BioSpace 刊登的新聞稿）
+  url: https://www.biospace.com/press-releases/crispr-therapeutics-provides-business-update-and-reports-third-quarter-2026-financial-results
+  type: press-release
+  lang: en
+  published: '2026-11-02'
+  accessed: '2026-12-25'
+- key: ptab
+  title: The PTAB Reaffirms Priority Decision for CRISPR IP
+  publisher: Morrison Foerster
+  url: https://www.mofo.com/resources/insights/260407-the-ptab-reaffirms-priority-decision-for-crispr-ip
+  type: other
+  lang: en
+  published: '2026-04-07'
+  accessed: '2026-12-25'
+- key: exacel-price
+  title: 'A budget impact analysis of gene therapy for sickle cell disease: an updated analysis'
+  publisher: Blood Advances（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/39024506
+  type: paper
+  lang: en
+  published: 2024-09
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取全文；全文引用的上市定價為 220 萬美元
+- key: ilmn-atlas
+  title: Illumina introduces Billion Cell Atlas to accelerate AI and drug discovery
+  publisher: Illumina
+  url: https://www.illumina.com/company/news-center/press-releases/2026/fda84c92-b4b3-4691-a402-35555abe8605.html
+  type: press-release
+  lang: en
+  published: '2026-01-13'
+  accessed: '2026-12-25'
+- key: tfda-licences
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: gene-writer-6
+  checkedBy: gene-checker-6
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源；補上 nex-z 死亡案例的死因說法與兩次解禁、Casgevy 不良反應比例與放寬到 2 歲、CTX310 試驗的死亡案例
+---
+
+## 先說結論
+
+CRISPR 是一套能在指定位置剪斷 <Term id="dna">DNA</Term> 的工具，這種技術叫<Term id="gene-editing">基因剪輯</Term>。它比舊方法便宜、容易改，所以普及得很快。<Cite k="medl-editing" />
+
+要記住的是：它負責剪，不負責接。剪斷以後怎麼接回去，由細胞自己決定。因此它很擅長關掉一個基因，<Cite k="nobel-adv" />卻不擅長把錯字改對。<Cite k="komor" />要改字母，得看<TopicLink id="base-prime-editing" />。
+
+到 2026 年底，美國有一種 CRISPR 藥上市，另一種叫 lonvo-z 的正在審查。<Cite k="casgevy-fda" /><Cite k="lonvo-bla" />台灣還沒有核准任何一種。<Cite k="tfda-licences" />
+
+## 它原本是細菌的通緝名單
+
+細菌也會被病毒感染。細菌會剪下一小段病毒的 DNA，存進自己的 DNA 裡，像一張通緝照片。下次同一種病毒再來，細菌就照著照片抄出一段 <Term id="rna">RNA</Term>，帶著 Cas9 這類<Term id="enzyme">酵素</Term>去找病毒的 DNA，把它剪斷。<Cite k="medl-editing" />
+
+2012 年，Charpentier 和 Doudna 的團隊發現，把帶路的兩段 RNA 接成一段，再換上自己想要的序列，就能叫 Cas9 去剪任何指定的位置。<Cite k="jinek" /><Cite k="nobel-pop" />半年後，另一個團隊證明它在人類的細胞裡也能用。<Cite k="cong2013" />
+
+以前的工具每換一個目標，就要重新設計一個<Term id="protein">蛋白質</Term>，又慢又難。CRISPR 只要換一段 RNA。<Cite k="nobel-adv" />這是它普及的原因。
+
+## 一步一步怎麼剪
+
+<FlowSteps title="Cas9 怎麼找到位置" steps={[{ title: "設計導引 RNA", detail: "序列和要剪的地方互相配對" }, { title: "先找記號", detail: "Cas9 在 DNA 上找一個叫 PAM 的短記號，最常用的是「某字母＋GG」" }, { title: "核對序列", detail: "打開雙股，看導引 RNA 對不對得上" }, { title: "剪斷", detail: "兩股一起剪斷" }, { title: "細胞修補", detail: "接回去的時候，基因就被改變了" }]} />
+
+旁邊沒有 PAM 的地方就不能剪，這是它的先天限制。所以研究人員一直在找別種 Cas 酵素，或改造 Cas9，讓它認得不同的記號。
+
+剪斷之後，細胞有兩種修法：<Cite k="nobel-adv" />
+
+- **直接接起來。** 接的時候常常多幾個或少幾個字母，整個基因因此讀不通，等於被關掉。
+- **照範本補。** 如果同時送進一段寫好的 DNA，細胞可能照著它修，就能換成新的內容。但是細胞不一定照做，用來改正單一個錯字時效率不高。<Cite k="komor" />
+
+做研究常用第一種：把基因一個一個關掉，看細胞會怎樣。Illumina 正在建的圖譜，就要測試全部約 2 萬個基因。<Cite k="ilmn-atlas" />它也用來改良作物。<Cite k="nobel-pop" />
+
+## 走進病人身上
+
+**拿到體外剪。** <DrugChip id="exagamglogene-autotemcel" />（Casgevy）取出病人自己的造血幹細胞，剪壞 <GeneLink id="bcl11a">BCL11A</GeneLink> 的一段開關，讓紅血球重新製造胎兒型血紅素，用來治療<ConditionLink id="sickle-cell-disease">鐮刀型貧血症</ConditionLink>和需要輸血的<ConditionLink id="thalassemia">乙型海洋性貧血</ConditionLink>。鐮刀型貧血症的試驗沒有<Term id="control-group">對照組</Term>，追蹤夠久的 31 人裡，29 人至少連續 12 個月沒有嚴重的疼痛發作。輸回細胞以前，要先用高劑量化療清空骨髓；44 名病人裡，45% 出現嚴重的不良反應。<Cite k="casgevy-label" />2026 年 7 月，美國把年齡從 12 歲以上放寬到 2 歲以上。<Cite k="crsp-q3" />
+
+**直接在體內剪。** 工具包在<TopicLink id="lipid-nanoparticles">脂質奈米粒</TopicLink>裡，打進血管，送到肝臟。走得最快的是 lonvo-z，用來治療<ConditionLink id="hereditary-angioedema">遺傳性血管性水腫</ConditionLink>，這種病會反覆突然腫脹，嚴重時有生命危險。80 人隨機分組，用藥後第 5 到 28 週，用藥組平均每月發作 0.26 次，<Term id="placebo">安慰劑</Term>組 2.10 次，少了 87%。常見副作用是輸注反應、頭痛和疲倦，用藥組沒有嚴重不良事件。<Cite k="haelo" />美國預定在 2027 年 3 月 10 日前決定要不要核准。<Cite k="lonvo-bla" />
+
+體內剪輯也開始用在比較常見的病。CTX310 關掉肝臟裡和血脂有關的 ANGPTL3 基因，公司說，一期試驗最高劑量組的低密度膽固醇平均少了 53%，效果維持一年。<Cite k="crsp-q3" />這個試驗第一次發表時只有 15 人，沒有安慰劑組，3 人出現輸注反應，最低劑量組有 1 人在用藥 179 天後猝死；離證明能減少心臟病還很遠。<Cite k="ctx310" />
+
+## 出過什麼問題
+
+- **在體內，剪了就收不回來。** 另一個藥 nex-z 用來關掉肝臟的 <GeneLink id="ttr">TTR</GeneLink> 基因。早期試驗 36 人，血中的 TTR 蛋白一年後仍少了約九成。<Cite k="nexz-cm" />但 2025 年 10 月，三期試驗有一人出現危及生命的肝損傷，美國 FDA 暫停了兩項試驗；<Cite k="nexz-hold" />這個人隔月死亡，公司引述主治醫師，說死因和病人原有的其他疾病有關。<Cite k="nexz-death" />加強肝臟監測、排除部分高風險的病人以後，兩項試驗在 2026 年 1 月和 3 月先後解禁。<Cite k="nexz-lift" />公司後來發現，肝指數升得最高的 5 個人都帶有同一種免疫基因型，但帶有它的人多數沒事。<Cite k="hla-news" /><Cite k="nexz-hla" />
+- **剪錯地方。** 導引 RNA 只要有一小段關鍵序列對得上，就可能剪到長得像的位置，稱為脫靶。<Cite k="nobel-adv" />Casgevy 的仿單也寫明，不能排除這種風險。<Cite k="casgevy-label" />
+- **剪對地方，也可能掉一大塊。** 2018 年的研究用長片段定序檢查小鼠和人類的細胞，發現切口附近常常少掉幾千個字母。只檢查緊鄰切口的地方，會看不到這種傷害。<Cite k="large-del" />
+- **送不到。** 上面的例子不是血球就是肝臟。要送進腦和肌肉這類器官難得多，方法還在發展。<Cite k="nobel-pop" />
+- **會不會傳給下一代。** 上面的治療只改身體的細胞，不會遺傳。<Cite k="medl-editing" />改胚胎是另一回事，見<TopicLink id="gene-ethics" />。
+
+## 專利、價格和台灣
+
+**誰發明的，還在吵。** 諾貝爾獎頒給 Charpentier 和 Doudna。<Cite k="nobel-press" />但美國專利局在 2026 年 3 月再次認定，最先把它用在動植物這類有細胞核的細胞的，是 Broad 研究所的團隊，爭議中的 13 項專利因此保住優先權。<Cite k="ptab" />想拿來做藥的公司，要先弄清楚該向誰付錢，見<TopicLink id="gene-patents-business" />。
+
+**很貴。** Casgevy 在美國的上市定價是 220 萬美元。<Cite k="exacel-price" />到 2026 年第三季，全球有 750 多人開始治療流程。<Cite k="crsp-q3" />
+
+**在台灣。** 沒有已核准的 CRISPR 藥，<Cite k="tfda-licences" />但有<Term id="clinical-trial">臨床試驗</Term>。nex-z 的兩項三期試驗，在台大醫院、台北榮總、亞東醫院和林口長庚設有試驗點。<Cite k="magnitude" /><Cite k="magnitude2" />相關法規見<LearnLink id="taiwan-regenerative-policy" />。

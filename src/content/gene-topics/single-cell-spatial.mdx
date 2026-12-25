@@ -1,0 +1,336 @@
+---
+title: 單細胞與空間體學技術
+titleEn: Single-cell and spatial technologies
+part: tech
+order: 28
+tagline: 一個一個細胞看，還要知道它住在哪裡
+description: 傳統定序量的是一整塊組織的平均值。單細胞技術把細胞分開讀，空間體學保留細胞的位置。這頁說明兩種做法、找到了什麼、結果為什麼會騙人、做一次要多少錢，以及為什麼還沒進到一般醫院。
+keyFacts:
+- label: 人體細胞圖譜的成員
+  value: 3,900 多人
+  asOf: 2026-12
+  src: hca-home
+  basis: company
+  note: 超過 100 個國家；目標是畫出人體每一種細胞
+- label: 一次實驗讀到的細胞（2015 年）
+  value: 44,808 個
+  asOf: 2015-05
+  src: dropseq
+  basis: study
+  note: 小鼠視網膜，分成 39 群細胞
+- label: Illumina 細胞圖譜的目標
+  value: 10 億個細胞
+  asOf: '2026-01-13'
+  src: ilmn-atlas
+  basis: company
+  note: 記錄每個基因被改動後細胞的反應，三年內要到 50 億個
+- label: 做一個單細胞樣本的費用
+  value: 385–2,180 瑞士法郎
+  asOf: '2026-09-09'
+  src: epfl
+  basis: official
+  note: 瑞士洛桑聯邦理工學院的校內價，不含定序；一次做愈多樣本愈便宜
+milestones:
+- year: '2009'
+  text: 研究人員用次世代定序，讀出單一個小鼠胚胎細胞的 mRNA。
+  src:
+  - tang2009
+- year: '2015'
+  text: Drop-seq 用微小液滴把細胞分開貼條碼，一次讀數千個細胞。
+  src:
+  - dropseq
+- year: '2015'
+  text: MERFISH 直接在細胞裡拍照，看見 100 到 1,000 種 RNA 的位置。
+  src:
+  - merfish
+- year: '2016'
+  text: 「空間轉錄體學」發表：把組織切片放在有位置條碼的玻片上定序。
+  src:
+  - stahl2016
+- year: '2016'
+  text: 人體細胞圖譜聯盟成立。
+  src:
+  - hca-home
+- year: '2018'
+  text: 在呼吸道找到一種罕見的新細胞，它是 CFTR 活性的主要來源之一。
+  src:
+  - ionocyte
+- year: '2020'
+  text: 期刊 Nature Methods 把空間轉錄體學選為年度方法。
+  src:
+  - moty2020
+- year: 2026-09
+  text: 10x Genomics 開始出貨 Atera；公司說它能在切片上一個一個細胞看，並測量全部基因的活動。
+  src:
+  - atera-ship
+players:
+- company: tenx-genomics
+  name: 10x Genomics
+  text: 賣單細胞與空間分析的儀器和試劑；2026 年前三季營收 4.53 億美元，耗材占 3.95 億。
+  src:
+  - txg-q3
+- company: illumina
+  name: Illumina
+  text: 和阿斯特捷利康、默沙東、禮來合作，建立 10 億個細胞的反應圖譜。
+  src:
+  - ilmn-atlas
+- name: Human Cell Atlas
+  text: 國際聯盟，由 18 個器官與組織小組分工，資料公開。
+  src:
+  - hca-home
+  - hca-about
+- name: 中央研究院生醫轉譯研究中心
+  text: 台灣的共用設施之一，有單細胞與空間組學分析平台，提供代操作服務。
+  src:
+  - sinica-core
+  - geneonline
+genes:
+- cftr
+drugs: []
+conditions:
+- cystic-fibrosis
+related:
+- transcriptomics-single-cell
+- functional-genomics
+- sanger-short-read
+- proteomics-multiomics
+- ai-genomics
+- crispr-cas
+plates: []
+glossary:
+- rna
+- gene
+- sequencing
+- protein
+sources:
+- key: tang2009
+  title: mRNA-Seq whole-transcriptome analysis of a single cell
+  publisher: Nature Methods（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/19349980
+  type: paper
+  lang: en
+  published: '2009-04-06'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: dropseq
+  title: Highly Parallel Genome-wide Expression Profiling of Individual Cells Using Nanoliter Droplets
+  publisher: Cell（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/26000488
+  type: paper
+  lang: en
+  published: 2015-05
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: stahl2016
+  title: Visualization and analysis of gene expression in tissue sections by spatial transcriptomics
+  publisher: Science（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/27365449
+  type: paper
+  lang: en
+  published: '2016-07-01'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: merfish
+  title: Spatially resolved, highly multiplexed RNA profiling in single cells
+  publisher: Science（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/25858977
+  type: paper
+  lang: en
+  published: '2015-04-09'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: moty2020
+  title: 'Method of the Year 2020: spatially resolved transcriptomics'
+  publisher: Nature Methods（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/33408396
+  type: paper
+  lang: en
+  published: 2021-01
+  accessed: '2026-12-25'
+  note: 書目資料取自 Europe PMC
+- key: ionocyte
+  title: A single-cell atlas of the airway epithelium reveals the CFTR-rich pulmonary ionocyte
+  publisher: Nature（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/30069046
+  type: paper
+  lang: en
+  published: 2018-08
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: perturbseq
+  title: 'Perturb-Seq: Dissecting Molecular Circuits with Scalable Single-Cell RNA Profiling of Pooled Genetic Screens'
+  publisher: Cell（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/27984732
+  type: paper
+  lang: en
+  published: 2016-12
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: hca-home
+  title: Human Cell Atlas
+  publisher: Human Cell Atlas
+  url: https://www.humancellatlas.org/
+  type: association
+  lang: en
+  accessed: '2026-12-25'
+- key: hca-about
+  title: About the Human Cell Atlas
+  publisher: Human Cell Atlas
+  url: https://www.humancellatlas.org/learn-more/about-the-human-cell-atlas/
+  type: association
+  lang: en
+  accessed: '2026-12-25'
+- key: ilmn-atlas
+  title: Illumina introduces Billion Cell Atlas to accelerate AI and drug discovery
+  publisher: Illumina
+  url: https://www.illumina.com/company/news-center/press-releases/2026/fda84c92-b4b3-4691-a402-35555abe8605.html
+  type: press-release
+  lang: en
+  published: '2026-01-13'
+  accessed: '2026-12-25'
+- key: atera
+  title: 10x Genomics Introduces Atera, a New Platform to Redefine How Biology is Measured and Understood
+  publisher: 10x Genomics
+  url: https://investors.10xgenomics.com/news/news-details/2026/10x-Genomics-Introduces-Atera-a-New-Platform-to-Redefine-How-Biology-is-Measured-and-Understood/default.aspx
+  type: press-release
+  lang: en
+  published: '2026-04-18'
+  accessed: '2026-12-25'
+- key: atera-ship
+  title: 10x Genomics Begins Global Shipments of Atera
+  publisher: 10x Genomics
+  url: https://investors.10xgenomics.com/news/news-details/2026/10x-Genomics-Begins-Global-Shipments-of-Atera-Putting-Unprecedented-Spatial-Biology-Capabilities-in-Researchers-Hands/default.aspx
+  type: press-release
+  lang: en
+  published: '2026-09-29'
+  accessed: '2026-12-25'
+- key: txg-q3
+  title: 10x Genomics Reports Third Quarter 2026 Financial Results
+  publisher: 10x Genomics
+  url: https://investors.10xgenomics.com/news/news-details/2026/10x-Genomics-Reports-Third-Quarter-2026-Financial-Results/default.aspx
+  type: press-release
+  lang: en
+  published: '2026-11-05'
+  accessed: '2026-12-25'
+- key: pitfalls
+  title: Pitfalls in analysis and interpretation of single-cell RNA-seq data in cancer
+  publisher: Neuro-Oncology Advances
+  url: https://europepmc.org/article/PMC/PMC12946769
+  type: paper
+  lang: en
+  published: '2026-02-27'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取全文
+- key: segment2026
+  title: Benchmarking segmentation methods for spatial transcriptomics
+  publisher: Nature Methods（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/42919952
+  type: paper
+  lang: en
+  published: '2026-10-23'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: mrna-protein
+  title: On the Dependency of Cellular Protein Levels on mRNA Abundance
+  publisher: Cell（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/27104977
+  type: paper
+  lang: en
+  published: 2016-04
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: roadmap
+  title: A clinical road map for single-cell omics
+  publisher: Cell（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/40645168
+  type: paper
+  lang: en
+  published: 2025-07
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要
+- key: epfl
+  title: GECF price list, 09 September 2026
+  publisher: 瑞士洛桑聯邦理工學院（EPFL）基因表現核心設施
+  url: https://www.epfl.ch/research/facilities/gene-expression-core-facility/wp-content/uploads/2026/09/GECF-price-list-for-EPFL-users-09-September-2026.pdf
+  type: other
+  lang: en
+  published: '2026-09-09'
+  accessed: '2026-12-25'
+- key: sinica-core
+  title: 細胞與組織影像轉譯核心
+  publisher: 中央研究院生醫轉譯研究中心
+  url: https://biotrec.sinica.edu.tw/posts/cti
+  type: government
+  lang: zh-TW
+  accessed: '2026-12-25'
+- key: geneonline
+  title: 專家揭開單細胞面紗，佐以空間組學使一切更加立體
+  publisher: GeneOnline News
+  url: https://geneonline.news/conference-single-cell-sequencing-and-spatial-biology-knowledge/
+  type: news
+  lang: zh-TW
+  published: '2025-11-26'
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: gene-writer-6
+  checkedBy: gene-checker-6
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源；更正 Perturb-seq 的說明，39 種細胞改為 39 群，廠商說法標明是公司說的
+---
+
+## 先說結論
+
+你身上每個細胞的 DNA 幾乎一樣，細胞之間的差別，在於哪些<Term id="gene">基因</Term>正在工作。基因工作時會抄出 <Term id="rna">RNA</Term>，所以讀 RNA 就知道這個細胞在忙什麼。<Cite k="hca-about" />
+
+以前的做法是把一塊組織磨碎，一起讀，得到的是平均值。
+
+<Callout type="analogy" title="果汁、水果盤和水果塔">
+把一塊組織磨碎來測，像喝一杯綜合果汁，只知道大概有哪些味道。單細胞技術像水果盤，每一塊都看得出是什麼。空間體學像一個水果塔，還知道哪一塊排在哪裡、旁邊是誰。
+</Callout>
+
+這兩類技術已經改變研究的方式。但是在醫院，醫師還沒有例行用它們來替病人做決定。<Cite k="roadmap" />
+
+## 單細胞：先拆開，再貼條碼
+
+<FlowSteps title="讀出每個細胞的 RNA" steps={[{ title: "打散組織", detail: "把組織拆成一顆一顆的細胞" }, { title: "一滴裝一個", detail: "細胞和帶條碼的小珠子一起進到微小液滴" }, { title: "貼條碼", detail: "同一個細胞的 RNA 都貼上同一組條碼" }, { title: "一起定序", detail: "全部混在一起讀，省時間也省錢" }, { title: "電腦分群", detail: "照條碼還原每個細胞，把相似的歸成一類" }]} />
+
+關鍵是條碼。2009 年的研究，一次只讀得了一個小鼠胚胎細胞。<Cite k="tang2009" />2015 年的 Drop-seq 把細胞分別裝進奈升大小的液滴，總共讀了 44,808 個小鼠視網膜細胞，分成 39 群。<Cite k="dropseq" />因為每段 RNA 都帶著條碼，就算混在一起<Term id="sequencing">定序</Term>，也知道是誰的。
+
+現在的實驗室還能加讀別的東西，例如細胞裡哪些 DNA 是打開、可以使用的，也能在同一個細胞裡把這件事和 RNA 一起讀出來。<Cite k="epfl" />
+
+## 空間體學：把地址留下來
+
+細胞打散以後，就不知道原本住在哪裡。可是位置有時候就是答案，例如想知道免疫細胞有沒有鑽進腫瘤，就不能只看打散的細胞。空間體學直接在組織切片上測量，做法有兩條路：
+
+- **玻片上的位置條碼。** 玻片事先印好格子，每一格的條碼不同。把切片放上去，RNA 就近貼上那一格的條碼，再拿去定序。2016 年發表時用小鼠的腦和人的乳癌示範。<Cite k="stahl2016" />
+- **直接拍照。** 用會發光的探針一輪一輪地標記 RNA，再用顯微鏡看。2015 年的 MERFISH 能在幾百個細胞裡同時看 100 到 1,000 種 RNA。<Cite k="merfish" />
+
+兩條路一直要做取捨：能看全部基因的，往往看不清楚單一細胞；<Cite k="geneonline" />看得清楚的，通常只能看事先挑好的基因。10x Genomics 說，2026 年 4 月發表的 Atera 能同時做到兩件事，<Cite k="atera" />9 月開始出貨。<Cite k="atera-ship" />這是廠商自己的說法，還需要獨立的研究來比較。
+
+## 已經找到什麼
+
+**以前不知道的細胞。** <ConditionLink id="cystic-fibrosis">囊狀纖維化症</ConditionLink>是 <GeneLink id="cftr">CFTR</GeneLink> 基因出問題引起的。2018 年，研究人員逐一檢查呼吸道的細胞，發現一種很稀少的新細胞，取名「肺離子細胞」。它數量少，卻是呼吸道裡 CFTR 活性的主要來源之一。<Cite k="ionocyte" />用平均值看，這種細胞會被淹沒。
+
+**一張人體的地圖。** 人體細胞圖譜（Human Cell Atlas）在 2016 年成立，有 3,900 多名成員。<Cite k="hca-home" />第一版草圖由 18 個器官與組織的地圖組成，肺、神經系統、眼睛和類器官的初版已經公開，其他還在整理。<Cite k="hca-about" />
+
+**動一個基因，看細胞怎麼反應。** 把<TopicLink id="crispr-cas">CRISPR</TopicLink> 和單細胞定序合在一起，可以在一大批細胞裡各關掉不同的基因，再看每個細胞起了什麼變化。2016 年的研究分析了 20 萬個細胞。<Cite k="perturbseq" />2026 年 1 月，<CompanyChip id="illumina" />宣布要做 10 億個，涵蓋 200 多種細胞株，和三家藥廠合作，用來找藥物的靶點、訓練 AI 模型。<Cite k="ilmn-atlas" />
+
+## 為什麼不能太快相信
+
+- **有些細胞會漏掉。** 不少細胞撐不過開刀和打散的過程，神經細胞和一部分白血球特別容易損失。最後讀到的比例，不一定是組織裡真正的比例。<Cite k="pitfalls" />
+- **兩個黏在一起。** 一滴裡裝了兩個細胞，看起來就像一種新細胞。軟體能抓出一部分，但會漏掉。<Cite k="pitfalls" />
+- **細胞的邊界畫在哪裡。** 空間體學要用電腦判斷哪些 RNA 屬於同一個細胞。2026 年有人比較 11 種畫法，換一種方法，後面的結論就可能跟著變。<Cite k="segment2026" />
+- **RNA 不是<Term id="protein">蛋白質</Term>。** 抄了 RNA，不代表做出等量的蛋白質，<Cite k="mrna-protein" />所以要搭配<TopicLink id="proteomics-multiomics">其他方法</TopicLink>。
+
+要進到醫院，得先證明換一家實驗室也能做出同樣的結果，而且報告能指出該怎麼治療。2025 年的一篇回顧認為，這些實驗、運算和觀念上的關卡都還沒跨過。<Cite k="roadmap" />
+
+## 花多少錢，台灣有誰在做
+
+以瑞士洛桑聯邦理工學院 2026 年 9 月的校內價目表為例，最常見的單細胞實驗，每個樣本 2,180 瑞士法郎；換成能多個樣本一起處理的試劑，一次做 96 個，每個降到 385 瑞士法郎。兩者都不含定序。<Cite k="epfl" />
+
+這門生意像印表機和墨水。10x Genomics 在 2026 年前三季的 4.53 億美元營收裡，耗材占 3.95 億，儀器只有 0.26 億。<Cite k="txg-q3" />
+
+在台灣，研究人員不必自己買機器。中央研究院生醫轉譯研究中心設有單細胞與空間組學分析平台，<Cite k="sinica-core" />也開放代操作和客製化分析。<Cite k="geneonline" />

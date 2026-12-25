@@ -1,0 +1,224 @@
+---
+title: 重組蛋白與基因工程藥
+titleEn: Recombinant DNA medicines
+part: tech
+order: 38
+tagline: 把人的基因放進細菌或倉鼠細胞，請它們代工做藥
+description: 胰島素、抗體、凝血因子和許多疫苗，都是把基因放進細胞、讓細胞代工做出來的蛋白質。這一頁說明重組 DNA 的四個步驟、為什麼有的用細菌有的用倉鼠細胞、成本花在哪裡，以及水稻白蛋白、AI 抗體等 2025–2026 年的進展。
+keyFacts:
+  - { label: 用 CHO 倉鼠細胞生產的已核准重組蛋白, value: 超過 70%, asOf: "2026-05", src: rpd-2026, basis: study }
+  - { label: 全球抗體類藥物的年產量, value: 約 30 公噸, asOf: "2020", src: mabs-cost, basis: study, note: "2020 年的估計，含抗體衍生產品" }
+  - { label: 美國 2025 年核准的新藥中屬於生物藥的, value: 46 種中的 12 種, asOf: "2025-12-31", src: cder-2025, basis: official, note: "只算 FDA 藥品中心（CDER）審查的新藥；同年另外核准 18 個生物相似藥" }
+  - { label: 1923 年純化 1 磅胰島素需要的胰臟, value: 約 1 萬磅, asOf: "1923", src: nsf, basis: official, note: "約 4,500 公斤的動物胰臟" }
+milestones:
+  - { year: "1973", text: Cohen、Boyer 等人把兩種來源的 DNA 接在一起，放進大腸桿菌後仍有作用，重組 DNA 技術成形。, src: [cohen-1973] }
+  - { year: "1977", text: 大腸桿菌第一次照著人工合成的基因，做出哺乳動物的荷爾蒙：體抑素。, src: [riggs-2021] }
+  - { year: "1979", text: 論文發表，大腸桿菌做出人類胰島素的兩條鏈，再於試管裡接合。, src: [goeddel-1979] }
+  - { year: "1982", text: 美國在 10 月核准人類胰島素 Humulin，是第一個重組 DNA 做成的藥。, src: [riggs-2021, nsf] }
+  - { year: "2025", text: 中國在 7 月核准從水稻種子提煉的重組人血清白蛋白，開發者所屬的武漢大學稱為全球第一個。, src: [rice-albumin] }
+  - { year: "2026", text: 借助 AI 平台開發的抗體 GB-0895 進行兩項重度氣喘的三期試驗，到 8 月已在 33 國取得試驗許可。, src: [generate-q2] }
+players:
+  - { company: eli-lilly, name: 禮來（Eli Lilly）, text: 1982 年推出 Humulin，把重組胰島素做到商業規模。, src: [riggs-2021] }
+  - { company: roche, name: 基因泰克（Genentech，現屬羅氏）, text: 旗下的基因泰克（Genentech）1976 年成立，和希望之城醫學中心合作，最早做出重組人類胰島素。, src: [nsf] }
+  - { company: pharmaessentia, name: 藥華醫藥, text: 台灣公司，用大腸桿菌生產長效干擾素，成品許可證登記在台灣製造。, src: [besremi-label, tfda] }
+  - { company: eirgenix, name: 台康生技, text: 台灣公司，替客戶開發和生產蛋白質藥，也有自己的乳癌生物相似藥益康平。, src: [tfda, eirgenix-tn] }
+  - { name: Generate:Biomedicines, text: 結合電腦設計和大量實驗來開發蛋白質藥的美國公司，氣喘抗體 GB-0895 在三期試驗。, src: [generate-q2] }
+genes: [ins, f8, erbb2, tnf]
+drugs: [insulin-glargine, trastuzumab, adalimumab, ropeginterferon-alfa-2b]
+conditions: [type-1-diabetes, hemophilia, breast-cancer]
+related: [molecular-genetics, dna-synthesis, synthetic-biology, ai-genomics, gene-history, gene-drive-gmo]
+plates: [biologics-plant]
+glossary: [gene, protein, biologic, plasmid, insulin, antibody, cell-line, bioreactor, purification, biosimilar, vaccine]
+sources:
+  - key: rpd-2026
+    title: "Recombinant Protein Drugs: A 2025 Update"
+    publisher: BioDrugs
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13337611/
+    type: paper
+    lang: en
+    published: "2026-05-13"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文
+  - key: riggs-2021
+    title: "Making, Cloning, and the Expression of Human Insulin Genes in Bacteria: The Path to Humulin"
+    publisher: Endocrine Reviews
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8152450/
+    type: paper
+    lang: en
+    published: "2021"
+    accessed: "2026-12-25"
+    note: 當事人 Arthur Riggs 的回顧；以 NCBI 官方 API（E-utilities）讀取全文
+  - key: nsf
+    title: "Biotech Pioneers: rDNA and Insulin"
+    publisher: 美國國家科學基金會（NSF）
+    url: https://nsf.gov/impacts/rdna-insulin
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: cohen-1973
+    title: Construction of biologically functional bacterial plasmids in vitro
+    publisher: PNAS
+    url: https://pubmed.ncbi.nlm.nih.gov/4594039/
+    type: paper
+    lang: en
+    published: "1973-11"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: goeddel-1979
+    title: Expression in Escherichia coli of chemically synthesized genes for human insulin
+    publisher: PNAS
+    url: https://pubmed.ncbi.nlm.nih.gov/85300/
+    type: paper
+    lang: en
+    published: "1979-01"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: mabs-cost
+    title: Cost and supply considerations for antibody therapeutics
+    publisher: mAbs
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12952249/
+    type: paper
+    lang: en
+    published: "2025-01"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文
+  - key: cder-2025
+    title: "Advancing Health Through Innovation: New Drug Therapy Approvals 2025"
+    publisher: 美國 FDA 藥品評估與研究中心（CDER）
+    url: https://www.fda.gov/media/190705/download
+    type: regulator
+    lang: en
+    published: "2026-01"
+    accessed: "2026-12-25"
+  - key: raps-biosimilar
+    title: FDA official urges sponsors to use alternatives to clinical efficacy studies for biosimilars
+    publisher: RAPS Regulatory Focus
+    url: https://www.raps.org/resource/fda-official-urges-sponsors-to-use-alternatives-to-clinical-efficacy-studies-for-biosimilars.html
+    type: news
+    lang: en
+    published: "2026-11-04"
+    accessed: "2026-12-25"
+  - key: rice-albumin
+    title: World's first 'rice-derived' albumin drug approved in China
+    publisher: 武漢大學
+    url: https://en.whu.edu.cn/info/4541/55541.htm
+    type: other
+    lang: en
+    published: "2025-07-23"
+    accessed: "2026-12-25"
+  - key: generate-q2
+    title: Generate Biomedicines Inc. Reports Second Quarter 2026 Financial Results and Provides Business Update
+    publisher: Generate:Biomedicines（刊於 BioSpace）
+    url: https://www.biospace.com/press-releases/generate-biomedicines-inc-reports-second-quarter-2026-financial-results-and-provides-business-update
+    type: press-release
+    lang: en
+    published: "2026-08-06"
+    accessed: "2026-12-25"
+  - key: besremi-label
+    title: openFDA：Besremi（ropeginterferon alfa-2b）美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22BESREMI%22&limit=1
+    type: regulator
+    lang: en
+    published: "2026-08-25"
+    accessed: "2026-12-25"
+  - key: nci-targeted
+    title: Targeted Therapy to Treat Cancer
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: lantus-label
+    title: openFDA：Lantus（insulin glargine）美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LANTUS%22&limit=1
+    type: regulator
+    lang: en
+    published: "2023-07-22"
+    accessed: "2026-12-25"
+  - key: advate-label
+    title: openFDA：Advate（重組第八凝血因子）美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ADVATE%22&limit=1
+    type: regulator
+    lang: en
+    published: "2025-04-03"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: 製造廠與製程取自許可證欄位
+  - key: eirgenix-tn
+    title: 亞洲生技大會台康生物藥開發平台吸睛，劉理成談 CDMO 該往何方
+    publisher: 科技新報
+    url: https://technews.tw/2026/09/11/eirgenix-cdmo/
+    type: news
+    lang: zh-TW
+    published: "2026-09-11"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: gene-writer-8
+  checkedBy: gene-checker-8
+  checkedOn: "2026-12-25"
+  notes: 逐一打開來源核對；刪去微生物槽和動物細胞槽的不當比較，改正糖鏈、廠房成本占比與水稻白蛋白的說法，公司說明改成對得上公司名稱。
+---
+
+## 從一萬磅胰臟到一槽細菌
+
+1982 年以前，糖尿病人用的<Term id="insulin">胰島素</Term>來自牛和豬的胰臟。<Cite k="riggs-2021" />量有限，和人的胰島素也不完全一樣，有些人會出現不良反應。1923 年，要一萬磅胰臟才能純化出一磅胰島素。<Cite k="nsf" />其他<Term id="protein">蛋白質</Term>藥也類似，要從動物或人的組織裡提煉，會碰到安全、供應和倫理問題。<Cite k="rpd-2026" />
+
+重組 DNA 換了一個想法。細胞本來就會照<Term id="gene">基因</Term>做蛋白質，而且幾乎所有生物讀的是同一套密碼。所以把人的胰島素基因放進細菌，細菌就會做出人的胰島素。<Cite k="nsf" />細菌成了工廠，基因是訂單。
+
+1979 年 1 月，美國的研究團隊發表論文：他們用化學方法合成胰島素兩條鏈的基因，分別放進大腸桿菌，再把做出來的兩條鏈在試管裡接起來。<Cite k="goeddel-1979" />1982 年 10 月，禮來的 Humulin 在美國核准，是第一個用重組 DNA 做成的藥。<Cite k="riggs-2021" />成員之一回憶，團隊 1976 年先拿比較小的體抑素來試，向美國國家衛生研究院申請經費卻沒通過，審查意見說這看起來像「學術練習」。<Cite k="riggs-2021" />
+
+## 一步一步怎麼做
+
+<FlowSteps title="把基因變成藥" steps={[{ title: "取得基因", detail: "用酵素剪下來，或直接合成" }, { title: "裝進載體", detail: "接到一圈叫質體的 DNA 上" }, { title: "送進宿主細胞", detail: "細菌、酵母菌或哺乳動物細胞" }, { title: "挑出好細胞", detail: "產量高又穩定的留下來，冷凍保存" }, { title: "大量培養", detail: "在大槽裡讓細胞製造蛋白質" }, { title: "純化", detail: "把蛋白質抓出來，去掉雜質" }]} caption="依 1973 與 1979 年的論文及 2026 年回顧整理" />
+
+關鍵的第二步，是 1973 年 Cohen 與 Boyer 等人做到的：用酵素把兩個來源的 DNA 切開、接成一個新的<Term id="plasmid">質體</Term>，放進大腸桿菌，兩邊的功能都還在。<Cite k="cohen-1973" />後面養細胞、純化和檢驗的細節，請看這一頁的工廠圖和<LearnLink id="biologics-manufacturing" />。
+
+## 選哪一種細胞當工廠
+
+宿主不同，做出來的東西也不同。最大的差別是「糖」。很多人類蛋白質做好之後，表面還要裝上糖鏈。糖鏈裝得和人不一樣，藥在身體裡停留的時間可能改變，也可能引起免疫反應。<Cite k="rpd-2026" />
+
+| 宿主 | 優點 | 限制 | 例子 |
+|---|---|---|---|
+| 大腸桿菌 | 長得快、便宜 | 不會裝糖鏈，蛋白質常要重新摺疊 | 胰島素、生長激素 |
+| 酵母菌 | 好養、好放大 | 裝的糖和人不一樣 | B 型肝炎<Term id="vaccine">疫苗</Term>、HPV 疫苗 |
+| CHO 倉鼠卵巢細胞 | 糖鏈和人的相近 | 貴、長得慢、怕汙染 | 抗體藥 |
+
+表格依 2026 年的回顧整理。<Cite k="rpd-2026" />CHO 細胞做出超過七成的已核准重組蛋白。<Cite k="rpd-2026" />實際的藥也照這個邏輯分工：<DrugChip id="insulin-glargine" />用大腸桿菌，<Cite k="lantus-label" />治療 A 型血友病的重組第八凝血因子則用 CHO 細胞。<Cite k="advate-label" />
+
+宿主還在變多。2025 年 7 月，中國核准一種用水稻種子生產的人血清白蛋白，開發公司的創辦人是武漢大學教授，校方稱它是全球第一個。這種蛋白質過去要從血漿分離。<Cite k="rice-albumin" />校方也說成本會低很多，這要看上市後的實際供應和價格才知道。
+
+## 改寫蛋白質：從照抄到設計
+
+早期的目標是「和人體的一樣」。後來發現，改一點可能更好用。
+
+- **換幾個零件。** insulin glargine 和人類胰島素只差三個地方：換掉一個胺基酸，再多接兩個，就變成長效型。<Cite k="lantus-label" />
+- **接上別的東西。** 藥華醫藥的<DrugChip id="ropeginterferon-alfa-2b" />用大腸桿菌做干擾素，再接上一條高分子鏈，<Cite k="besremi-label" />這類修飾能讓蛋白質在體內留久一點。<Cite k="rpd-2026" />
+- **重新組合。** 把兩種抗體拼在一起、把毒藥接在抗體上，或把抗體碎片裝到 T 細胞表面，都是同一個思路的延伸。後者就是<TopicLink id="car-t-engineering">基因改造的免疫細胞</TopicLink>。
+- **用電腦設計。** GB-0895 是借助 AI 平台開發的氣喘抗體，兩項三期試驗正在收病人，到 2026 年 8 月已取得 33 國的試驗許可。<Cite k="generate-q2" />它還在試驗中，三期的療效結果尚未公布。
+
+## 為什麼還是這麼貴
+
+不完全是因為難做。一篇 2025 年的回顧指出，抗體的製造成本已從每公克數千美元，降到幾十到幾百美元；售價換算起來，低的也約在每公克 2,000 美元。<Cite k="mabs-cost" />中間的差額，要用來回收研發投入，也包含利潤。在製造成本裡，最重的是蓋廠：一項研究估計，做出抗體原料藥的成本，約 59% 花在廠房和設備。<Cite k="mabs-cost" />
+
+專利到期後，別家公司可以做<Term id="biosimilar">生物相似藥</Term>。它不叫學名藥，因為活細胞做的蛋白質無法保證每個分子都相同，只能證明高度相似。美國 2025 年核准了 18 個；<Cite k="cder-2025" />FDA 也在同年 10 月提議，多數情況用精密分析取代大型療效比較試驗，希望省下時間和經費。<Cite k="raps-biosimilar" />
+
+## 做不到什麼，台灣在哪裡
+
+重組蛋白有幾個天生的限制。它怕熱、容易結塊，結塊後效果變差，也更容易引起免疫反應。<Cite k="rpd-2026" />體積也是問題：小分子藥小到能鑽進細胞，抗體則主要去抓細胞表面的目標。<Cite k="nci-targeted" />病因藏在細胞裡面時，常要改用小分子藥、<TopicLink id="sirna-aso">RNA 藥</TopicLink>或<TopicLink id="gene-therapy">基因治療</TopicLink>。
+
+台灣有自己的產品。百斯瑞明 2020 年取得許可證，登記在台灣製造；台康的乳癌生物相似藥益康平在 2023 年取得許可證，也是國產。<Cite k="tfda" />台康也替別人代工：預定 2026 年 9 月啟用的竹北新廠用微生物生產，新增約 1,500 公升的產能，汐止舊廠的微生物產能約 150 公升。<Cite k="eirgenix-tn" />
+
+看到「基因工程藥」這個詞不用緊張。它的意思是藥由改造過的細胞製造，不是病人的基因會被改變。

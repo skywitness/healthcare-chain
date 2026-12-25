@@ -1,0 +1,280 @@
+---
+title: DNA 合成與基因組裝
+titleEn: DNA synthesis
+part: tech
+order: 39
+tagline: 定序是讀 DNA，合成是寫 DNA。從訂購一小段，到寫出一整套基因體
+description: 不用任何生物當樣本，只靠電腦上的序列檔，就能把 DNA 一個字母一個字母做出來。這一頁說明化學合成為什麼寫不長、怎麼把短片段拼成基因和基因體、每個字母多少錢、合成人類染色體走到哪裡，以及各國怎麼防止有人訂購危險的序列。
+keyFacts:
+  - { label: 化學合成一次能寫的長度, value: 約 200–300 個字母, asOf: "2026-09", src: tdt-2026, basis: study, note: "更長的要用短片段拼接" }
+  - { label: 基因合成的公開報價中位數, value: 每個字母 0.11 美元, asOf: "2026-08-24", src: price-2026, basis: estimate, note: "比價網站整理四家廠商的起跳價，最低 0.07 美元；不含複雜序列加價與載體費用" }
+  - { label: 合成酵母菌計畫的進度, value: 16 條染色體都已做出, asOf: "2026-07", src: yeast-2026, basis: study, note: "合併到同一個細胞的，約占整套基因體三分之一" }
+  - { label: Twist Bioscience 2026 會計年度營收, value: 4.59 億美元, asOf: "2026-09-30", src: twist-sec, basis: company, note: "比前一年度增加 22%" }
+milestones:
+  - { year: "1979", text: Khorana 發表完整做法，用化學合成的短片段接出 207 個鹼基對的基因，放進細菌後有功能。, src: [khorana-1979] }
+  - { year: "1981", text: 亞磷醯胺法問世，成為之後四十多年 DNA 合成的標準化學反應。, src: [tdt-2026] }
+  - { year: "2009", text: Gibson 等人發表只要一個反應、一個溫度的拼接法，能組出幾十萬個字母長的 DNA。, src: [gibson-2009] }
+  - { year: "2010", text: 研究團隊用電腦序列做出 108 萬個鹼基對的細菌基因體，移入另一種細菌後能自行繁殖。, src: [syn1-2010] }
+  - { year: "2025", text: 英國團隊重寫大腸桿菌的 400 萬個鹼基對，只用 57 種密碼子也能活。英國惠康基金會宣布出資開發人類基因體的合成技術。, src: [syn57-2025, synhg-2025] }
+  - { year: "2026", text: 8 月，AI 設計的完整噬菌體（感染細菌的病毒）基因體登上《科學》期刊，合成後有 16 個能感染細菌。, src: [phage-2026] }
+  - { year: "2026", text: 11 月 5 日，美國發布新的合成核酸篩查政策，規範拿聯邦經費的人向誰買 DNA。, src: [nstm6] }
+players:
+  - { company: twist-bioscience, name: Twist Bioscience, text: 在晶片上大量平行合成 DNA 的美國公司，2026 會計年度營收 4.59 億美元。, src: [twist-sec] }
+  - { company: danaher, name: Integrated DNA Technologies（丹納赫旗下）, text: 旗下的 Integrated DNA Technologies（IDT）替實驗室製造客製化的 DNA 與 RNA 片段。, src: [danaher-ar] }
+  - { company: genomics-bio, name: 基龍米克斯, text: 台灣公司，從研究用的少量核酸合成，做到臨床試驗用的核酸原料。, src: [gmx-cdmo] }
+  - { name: 英國 MRC 分子生物學實驗室, text: 做出 Syn57，也是合成人類基因體計畫 SynHG 的成員。, src: [syn57-2025, lmb-2025] }
+  - { name: IBBIS, text: 設在日內瓦的國際組織，和合成廠商一起改進危險序列的篩查工具。, src: [screen-2025] }
+genes: []
+drugs: []
+related: [sanger-short-read, synthetic-biology, pcr, mrna-technology, ai-genomics, gene-ethics]
+plates: []
+glossary: [dna, gene, enzyme, plasmid, pcr, mrna, sequencing]
+sources:
+  - key: tdt-2026
+    title: Semi-rational engineering of terminal deoxynucleotidyl transferase for high-efficiency enzymatic de novo DNA synthesis
+    publisher: Synthetic and Systems Biotechnology
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13050093/
+    type: paper
+    lang: en
+    published: "2026-09"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文
+  - key: errors-2026
+    title: Synthetic Errors During Solid-Phase Phosphoramidite Synthesis of Oligonucleotides
+    publisher: Molecules
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13707584/
+    type: paper
+    lang: en
+    published: "2026-10-10"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文
+  - key: khorana-1979
+    title: Total synthesis of a gene
+    publisher: Science
+    url: https://pubmed.ncbi.nlm.nih.gov/366749/
+    type: paper
+    lang: en
+    published: "1979-02-16"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: gibson-2009
+    title: Enzymatic assembly of DNA molecules up to several hundred kilobases
+    publisher: Nature Methods
+    url: https://pubmed.ncbi.nlm.nih.gov/19363495/
+    type: paper
+    lang: en
+    published: "2009-05"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: syn1-2010
+    title: Creation of a bacterial cell controlled by a chemically synthesized genome
+    publisher: Science
+    url: https://pubmed.ncbi.nlm.nih.gov/20488990/
+    type: paper
+    lang: en
+    published: "2010-07-02"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: syn57-2025
+    title: Escherichia coli with a 57-codon genetic code
+    publisher: Science
+    url: https://pubmed.ncbi.nlm.nih.gov/40743368/
+    type: paper
+    lang: en
+    published: "2025-10-23"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: yeast-2026
+    title: One Yeast, Sixteen Synthetic Chromosomes, Infinite Possibilities
+    publisher: Yeast
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13340996/
+    type: paper
+    lang: en
+    published: "2026-07"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文
+  - key: synhg-2025
+    title: New project to pioneer the principles of human genome synthesis
+    publisher: Wellcome
+    url: https://wellcome.org/news/new-project-pioneer-principles-human-genome-synthesis
+    type: press-release
+    lang: en
+    published: "2025-06-26"
+    accessed: "2026-12-25"
+  - key: lmb-2025
+    title: Transplant of human chromosomes marks first step in genome synthesis project
+    publisher: MRC Laboratory of Molecular Biology
+    url: https://mrclmb.ac.uk/news-events/articles/transplant-of-human-chromosomes-marks-first-step-in-genome-synthesis-project/
+    type: other
+    lang: en
+    published: "2025-12-05"
+    accessed: "2026-12-25"
+  - key: phage-2026
+    title: Generative design of bacteriophages with genome language models
+    publisher: Science
+    url: https://pubmed.ncbi.nlm.nih.gov/42561074/
+    type: paper
+    lang: en
+    published: "2026-08-06"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: eds-vaccine
+    title: Novel enzymatic DNA produced from a text file achieves comparable immune responses as plasmid vaccine
+    publisher: npj Vaccines
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12800232/
+    type: paper
+    lang: en
+    published: "2025-12-13"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文
+  - key: price-2026
+    title: Gene synthesis price, compared on published per-base rates
+    publisher: BioBricks Synthesis Price Index
+    url: https://biobricks.org/gene-synthesis-price/
+    type: other
+    lang: en
+    published: "2026-08-24"
+    accessed: "2026-12-25"
+    note: 比價網站，數字取自各廠商公開頁面
+  - key: nhgri-guide
+    title: A Brief Guide to Genomics
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/about-genomics/fact-sheets/A-Brief-Guide-to-Genomics
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhgri-cost
+    title: The Cost of Sequencing a Human Genome
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/about-genomics/fact-sheets/Sequencing-Human-Genome-cost
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: twist-sec
+    title: Twist Bioscience Corporation：年報 XBRL 數據（companyfacts）
+    publisher: 美國證券交易委員會（SEC）
+    url: https://data.sec.gov/api/xbrl/companyfacts/CIK0001581280.json
+    type: filing
+    lang: en
+    published: "2026-11-16"
+    accessed: "2026-12-25"
+  - key: danaher-ar
+    title: Danaher 2024 Annual Report
+    publisher: Danaher（德國聯邦議院遊說登記資料庫存檔）
+    url: https://www.lobbyregister.bundestag.de/media/ed/1e/726738/Danaher-2024-Annual-Report.pdf
+    type: annual-report
+    lang: en
+    published: "2025"
+    accessed: "2026-12-25"
+  - key: gmx-cdmo
+    title: 委託開發與製造服務
+    publisher: 基龍米克斯
+    url: https://www.genomics.com.tw/tw/product/product8?cate=cate3
+    type: company-site
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: screen-2025
+    title: Strengthening nucleic acid biosecurity screening against generative protein design tools
+    publisher: Science
+    url: https://pubmed.ncbi.nlm.nih.gov/41037625/
+    type: paper
+    lang: en
+    published: "2025-10-02"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: nstm6
+    title: National Policy for Nucleic Acid Synthesis Screening（NSTM-6）
+    publisher: 美國白宮
+    url: https://www.whitehouse.gov/wp-content/uploads/2026/11/NSTM-6-NASS-Policy.pdf
+    type: government
+    lang: en
+    published: "2026-11-05"
+    accessed: "2026-12-25"
+  - key: hr3029
+    title: H.R. 3029, Nucleic Acid Standards for Biosecurity Act（Referred in Senate）
+    publisher: 美國國會（GovInfo）
+    url: https://www.govinfo.gov/content/pkg/BILLS-119hr3029rfs/html/BILLS-119hr3029rfs.htm
+    type: law
+    lang: en
+    published: "2026-07-21"
+    accessed: "2026-12-25"
+  - key: sipri-2026
+    title: "Combating new bioweapon risks: A Q&A with Dr Miranda Smith on the European Biotech Act"
+    publisher: 斯德哥爾摩國際和平研究所（SIPRI）
+    url: https://www.sipri.org/node/7967
+    type: association
+    lang: en
+    published: "2026-09-16"
+    accessed: "2026-12-25"
+  - key: ep-oeil
+    title: European Biotech Act 立法程序檔（2025/0406(COD)）
+    publisher: 歐洲議會立法觀察站
+    url: https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0406(COD)
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: gene-writer-8
+  checkedBy: gene-checker-8
+  checkedOn: "2026-12-25"
+  notes: 逐一打開來源核對；更新歐盟《生技法》的進度，標明哪些數字是本站自己推算，刪去來源沒有的說法，並改順句子。
+---
+
+## 讀完 DNA 之後，是寫 DNA
+
+<Term id="sequencing">定序</Term>是把 <Term id="dna">DNA</Term> 讀成電腦檔案，DNA 合成則反過來：輸入一串 A、T、C、G，機器把實體的分子做出來。這個過程不需要任何生物當樣本。
+
+它平常看不見，實驗室卻天天在用。做 <TopicLink id="pcr">PCR</TopicLink> 要先訂購兩小段引子（標出起點和終點的短 DNA），拼接基因和基因編輯也都靠它。<Cite k="tdt-2026" />要讓細胞生產新的<TopicLink id="recombinant-protein">重組蛋白</TopicLink>，得先有寫好的基因。<TopicLink id="mrna-technology">mRNA</TopicLink> 疫苗的模板、<TopicLink id="car-t-engineering">CAR-T</TopicLink> 的受體基因，也常從一段合成 DNA 開始。實驗室不必再向別人要細菌或組織，把序列檔寄給廠商，就能收到一小管做好的 DNA。
+
+## 一個字母一個字母接
+
+現在的標準做法叫亞磷醯胺法，1981 年問世。<Cite k="tdt-2026" />第一個字母先固定在小珠子上，接著重複同一個循環：打開末端的保護、接上下一個字母、把沒接成的封起來、固定新的鍵。<Cite k="errors-2026" />每跑一圈，就多一個字母。
+
+它最大的限制是寫不長。假設每一步有 99.5% 接成功，寫 25 個字母，最後完整的約占 88.7%。<Cite k="errors-2026" />我們用同一個公式算到 200 個字母，完整的只剩約 37%。其餘是缺字的半成品，長度又很接近，很難分乾淨。所以這個方法一次大多寫到 200 到 300 個字母。<Cite k="tdt-2026" />一個完整的基因常比這長得多，所以才需要下一步。
+
+它還會用到有毒的溶劑，產生危險廢棄物。<Cite k="tdt-2026" />新的做法改用一種叫 TdT 的<Term id="enzyme">酵素</Term>，在水溶液裡接字母，有機會寫得更長也更乾淨。2025 年底有團隊示範，從一份文字檔開始，全程用酵素做出 DNA 疫苗，在小鼠身上引起的免疫反應，和傳統<Term id="plasmid">質體</Term>疫苗相近。<Cite k="eds-vaccine" />這還是研究階段，目前的 DNA 合成仍以化學法為主。<Cite k="tdt-2026" />
+
+## 把短的拼成長的
+
+長的 DNA 靠拼接。先把目標切成很多短片段，讓相鄰的兩段在末端有一小截相同的字母，它們就會自己找到對方，再用酵素補滿、黏牢。<Cite k="gibson-2009" />
+
+1979 年，Khorana 就用這個想法，接出一個 207 個鹼基對、放進細菌真的有作用的<Term id="gene">基因</Term>。<Cite k="khorana-1979" />2009 年的 Gibson 拼接法把它變簡單：三種酵素放在同一管、同一個溫度，就能把多個片段一次接好，長度可達幾十萬個字母。<Cite k="gibson-2009" />拼好的 DNA 通常會放進細菌大量複製，再用定序挑出沒有錯字的那一份。
+
+## 能不能寫出一整套基因體
+
+可以，但目前只到細菌、病毒和一部分酵母菌。
+
+| 做了什麼 | 多大 | 現在的狀態 |
+|---|---|---|
+| 細菌 JCVI-syn1.0（2010） | 108 萬個鹼基對 | 能自行繁殖<Cite k="syn1-2010" /> |
+| 大腸桿菌 Syn57（2025） | 約 400 萬個鹼基對 | 整套重寫，省下 7 種密碼子<Cite k="syn57-2025" /> |
+| 酵母菌 Sc2.0 | 16 條染色體 | 每條都做出來了，合併到同一個細胞的約三分之一<Cite k="yeast-2026" /> |
+| 人類 SynHG | 先做一條染色體的方法 | 2025 年底完成第一個技術步驟<Cite k="lmb-2025" /> |
+
+重寫不是照抄。Syn57 的設計者把某幾種密碼子全部換成意思相同的另一種，細菌仍然活著。<Cite k="syn57-2025" />空出來的密碼子，以後有機會指派新用途。
+
+SynHG 碰的是人類基因體。惠康基金會在 2025 年 6 月宣布出資 1,000 萬英鎊，為期五年，開發合成人類基因體的工具。<Cite k="synhg-2025" />同年 12 月，團隊把人類染色體搬進小鼠幹細胞，再搬回人類細胞，過程中沒有損壞。他們自己也說，離做出人工染色體還有很多工作。計畫裡另有一組人，專門研究倫理和社會影響。<Cite k="lmb-2025" />
+
+設計的一端也在變。2026 年 8 月，有團隊讓 AI 寫出噬菌體的完整基因體，合成後測試，得到 16 個有作用的噬菌體；噬菌體是只感染細菌的病毒。<Cite k="phage-2026" />詳情見 <TopicLink id="ai-genomics">AI 與基因體</TopicLink>。
+
+## 花多少錢，誰在做
+
+2026 年 8 月，一個比價網站整理四家廠商的公開報價，基因合成的中位數是每個字母 0.11 美元，最低 0.07 美元。<Cite k="price-2026" />照最低價算，1,000 個字母的基因約 70 美元。這只是起跳價，難合成的序列和其他服務通常要加價。
+
+寫比讀貴得多。人類基因體約有 30 億個字母，<Cite k="nhgri-guide" />我們用最低的起跳價粗算，光是把字母做出來就要約 2 億美元，還沒算把基因拼成染色體和除錯。反過來，讀一個人的基因體，2015 年底就已經低於 1,500 美元。<Cite k="nhgri-cost" />所以合成大型基因體，仍然是少數團隊花好幾年才能完成的事。
+
+## 寫得出來，要不要先查
+
+只要有序列檔，就能訂購 DNA，危險病原的序列又大多公開。因此合成廠商成了最後一道關卡：接單時比對序列，並確認買家的身分。這件事長期靠自願。一項估計說，全世界只有約 15% 的供應商會篩查訂單。<Cite k="sipri-2026" />
+
+AI 讓舊的比對方式出現漏洞。2025 年 10 月，微軟和多家合成廠商發表測試：AI 改寫過的蛋白質序列，有些騙得過篩查工具；他們修補之後，偵測率大幅提高。<Cite k="screen-2025" />
+
+規則正在成形，但還不完整。
+
+- **美國**：2026 年 11 月 5 日的新政策規定，拿聯邦研究經費的人，在 250 天的過渡期後，只能向合格供應商買合成核酸。供應商要篩查 50 個字母以上的訂單、查核客戶，紀錄保存至少八年。<Cite k="nstm6" />它管不到沒有拿聯邦經費的買家。眾議院在 2026 年 7 月 20 日通過發展篩查標準的法案，送到參議院。<Cite k="hr3029" />
+- **歐盟**：2025 年 12 月提出的《生技法》草案，要求在歐盟銷售的供應商和桌上型合成機都要有篩查。原本的目標是 2026 年 12 月在議會表決。<Cite k="sipri-2026" />到 12 月 25 日，議會網站仍列為等待委員會決定，全體會議的暫定日期是 2027 年 3 月 8 日。<Cite k="ep-oeil" />
+
+還沒解決的，是怎麼讓各國的標準一致。只要有一個地方不查，其他地方查得再嚴也有缺口。

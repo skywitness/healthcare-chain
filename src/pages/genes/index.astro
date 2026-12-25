@@ -1,0 +1,91 @@
+---
+/** 基因：從人體到一個字母的尺度圖、學術領域、技術、社會、基因清單、產業。 */
+import type { CollectionEntry } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/ui/PageHero.astro';
+import MedicalNotice from '../../components/shared/MedicalNotice.astro';
+import OrganPicture from '../../components/anatomy/OrganPicture.astro';
+import FilterBar from '../../components/shared/FilterBar.astro';
+import Plate from '../../components/plates/Plate.astro';
+import { safeCollection } from '../../lib/collections';
+import { GENE_GROUPS, TOPIC_PARTS } from '../../lib/conditions';
+import { geneHref, topicHref, withBase } from '../../lib/paths';
+const topics = (await safeCollection('gene-topics')).sort((a, b) => a.data.order - b.data.order);
+const genes = (await safeCollection('genes')).sort((a, b) => a.data.symbol.localeCompare(b.data.symbol, 'en'));
+const parts = (['field', 'tech', 'society'] as const).map((p) => ({ p, list: topics.filter((t) => t.data.part === p) })).filter((x) => x.list.length);
+const NOTE = { field: '研究基因的學問分成許多領域，每一個問的問題都不一樣。', tech: '讀基因、改基因、把基因送進細胞、用基因做藥，各靠哪些技術。', society: '法律、價格、隱私、倫理，還有台灣現在做到哪裡。' };
+const q = (g: CollectionEntry<'genes'>) => [g.data.symbol, g.data.nameEn, g.data.nameZh, ...g.data.aliases, ...g.data.conditions.map((c) => c.name)].join(' ').toLowerCase();
+---
+
+<BaseLayout title="基因" description={`基因是什麼、怎麼研究、怎麼讀、怎麼改、怎麼變成藥：${topics.length} 篇主題${genes.length ? `、${genes.length} 個重要基因` : ''}，加上產業、倫理、法規與台灣的現況。`} breadcrumbs={[{ label: '基因' }]} section="genes">
+  <PageHero title="基因" lede={`基因是什麼、怎麼讀、怎麼改、怎麼變成藥。${topics.length} 篇主題${genes.length ? `，${genes.length} 個重要基因` : ''}。`} accent="var(--hue-research-tools)">
+    <div slot="art" class="gi__art"><OrganPicture id="helix-wave" alt="" eager /></div>
+  </PageHero>
+  <div class="container">
+    <MedicalNotice />
+    <Plate id="scale-journey" />
+    {parts.map(({ p, list }) => (
+      <section class="gi">
+        <h2 id={p}>{TOPIC_PARTS[p]}</h2>
+        <p class="gi__note">{NOTE[p]}</p>
+        <ul class="gi__topics">{list.map((t) => <li><a href={topicHref(t.id)}><b>{t.data.title}</b><span>{t.data.tagline}</span></a></li>)}</ul>
+      </section>
+    ))}
+    <section class="gi">
+      <h2 id="industry">產業</h2>
+      <p class="gi__note">做定序儀、合成 DNA、做載體、做基因藥、做檢測的公司，整理在<a href={withBase('/genes/industry/')}>基因產業地圖</a>。</p>
+    </section>
+    {genes.length > 0 && <section class="gi">
+      <h2 id="genes">重要的基因</h2>
+      <p class="gi__note">人體約有兩萬個製造蛋白質的基因，這裡選出和疾病、藥物或台灣人關係最大的 {genes.length} 個。</p>
+      <FilterBar unit="個" total={genes.length} placeholder="搜尋基因或疾病，例如：BRCA1、海洋性貧血" groups={[{ key: 'sys', label: '主題', options: Object.entries(GENE_GROUPS).filter(([g]) => genes.some((x) => x.data.group === g)).map(([value, label]) => ({ value, label })) }]}>
+        <ul class="gi__genes">{genes.map((g) => <li data-item data-q={q(g)} data-sys={g.data.group}><a href={geneHref(g.id)}><b>{g.data.symbol}</b><span>{g.data.oneLiner}</span></a></li>)}</ul>
+      </FilterBar>
+    </section>}
+  </div>
+</BaseLayout>
+
+<style>
+  .gi__art {
+    inline-size: min(100%, 34rem);
+    align-self: center;
+  }
+  .gi {
+    margin-block-start: var(--space-8);
+  }
+  .gi__note {
+    max-inline-size: 42em;
+    margin-block: var(--space-2) var(--space-4);
+    line-height: 1.8;
+  }
+  ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+    gap: 0 var(--space-6);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .gi__genes {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  }
+  li {
+    border-block-start: 1px solid var(--c-border);
+  }
+  li a {
+    display: block;
+    padding-block: var(--space-3);
+    color: var(--c-fg);
+    text-decoration: none;
+    line-height: 1.6;
+  }
+  li a:hover b {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  li span {
+    display: block;
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+</style>

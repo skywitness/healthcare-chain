@@ -1,0 +1,56 @@
+depth: brief
+name: Pacific Biosciences of California, Inc.
+nameZh: PacBio
+aliases: [Pacific Biosciences, PACB]
+website: https://www.pacb.com
+hq: { cityZh: 加州門洛帕克, country: US }
+region: US
+founded: 2000
+ownership: listed
+listings:
+  - { exchange: NASDAQ, ticker: PACB }
+primarySegment: research-tools
+segments: [research-tools]
+role: 專做長讀長定序儀的美國公司，一次能讀上萬個 DNA 字母，用來看清楚複雜的基因變異
+summary: PacBio 的定序儀一次最多能讀約 2.5 萬個 DNA 字母，公司說準確度達 99.9%，適合看重複序列、大片段增減這類用短片段不容易拼清楚的地方。它原本也發展一次只讀一兩百個字母的短讀長技術，2026 年 1 月把相關專利與資產賣給因美納，淨得 4,810 萬美元，專心做長讀長。8 月換了執行長，並重整行銷與研發部門。2025 年營收 1.6 億美元，仍在虧損。
+products:
+  - name: Revio
+    category: 高通量長讀長定序儀
+    description: 給大型計畫用的機器，公司說一年約可做 2,500 個人類全基因體，同時讀出甲基化，也就是 DNA 上影響基因開關的化學標記。
+    src: revio
+  - name: Vega
+    category: 桌上型長讀長定序儀
+    description: 給實驗室放在桌上用的機器。2026 年第三季出貨 35 台，九成以上賣給新客戶。
+    src: q3-2026
+  - name: SPRQ-Nx 試劑
+    category: 定序試劑與晶片
+    description: 讓同一片定序晶片可以重複使用。2026 年 5 月全球出貨後，用 Revio 定序一個人類基因體的試劑牌價降到 345 美元。
+    src: sprq-nx
+  - name: Sequel II CNDx
+    category: 臨床用長讀長定序儀
+    description: 和貝瑞基因（Berry Genomics）合作，在中國取得第三類醫療器材註冊證，最先用在海洋性貧血檢測。這張證只適用於中國。
+    src: berry
+facts:
+  - { label: 2025 年營收, value: 1.60 億美元, asOf: "2025-12-31", src: sec-facts, basis: company }
+  - { label: 2026 年前三季淨損, value: "9,086 萬美元", asOf: "2026-09-30", src: sec-facts, note: 同期營收 1.167 億美元, basis: company }
+  - { label: 單次讀取長度, value: 最長約 2.5 萬個鹼基, asOf: "2026", src: hifi, note: 公司公布的準確度是 99.9%, basis: company }
+timeline:
+  - { date: "2025-11-04", title: 公布與貝瑞基因合作的臨床用長讀長定序儀在中國獲准, kind: approval, src: berry }
+  - { date: "2026-01-30", title: 完成出售短讀長定序資產給因美納, detail: "淨得 4,810 萬美元現金，並取回部分專利的非專屬授權。", kind: deal, src: short-read }
+  - { date: "2026-08-05", title: Mark Van Oene 接任執行長，同日公布重整行銷與研發部門, kind: other, src: [ceo, q2-2026] }
+relationships:
+  - { company: illumina, type: competitor, note: 定序儀同業，2026 年 1 月買下 PacBio 的短讀長資產, src: short-read }
+  - { company: oxford-nanopore, type: competitor, note: 同樣做一次讀很長一段的定序（長讀長） }
+sources:
+  - { key: q3-2026, title: "PacBio Announces Third Quarter 2026 Financial Results", publisher: PacBio, url: "https://www.pacb.com/press_releases/pacbio-announces-third-quarter-2026-financial-results/", type: press-release, lang: en, published: "2026-11-04", accessed: "2026-12-25" }
+  - { key: q2-2026, title: "PacBio Announces Second Quarter 2026 Financial Results", publisher: PacBio, url: "https://www.pacb.com/press_releases/pacbio-announces-second-quarter-2026-financial-results/", type: press-release, lang: en, published: "2026-08-05", accessed: "2026-12-25" }
+  - { key: ceo, title: "PacBio Appoints Mark Van Oene as President and Chief Executive Officer", publisher: PacBio, url: "https://www.pacb.com/press_releases/pacbio-appoints-mark-van-oene-as-president-and-chief-executive-officer/", type: press-release, lang: en, published: "2026-08-05", accessed: "2026-12-25" }
+  - { key: short-read, title: "PacBio Completes Sale of Short-Read Sequencing Assets", publisher: PacBio, url: "https://www.pacb.com/press_releases/pacbio-completes-sale-of-short-read-sequencing-assets/", type: press-release, lang: en, published: "2026-02-02", accessed: "2026-12-25" }
+  - { key: sprq-nx, title: "PacBio SPRQ-Nx Chemistry Now Shipping Worldwide", publisher: PacBio, url: "https://www.pacb.com/press_releases/pacbio-sprq-nx-chemistry-now-shipping-worldwide-enabling-sub-300-hifi-genomes-for-large-scale-projects-and-ai-enhanced-sequencing/", type: press-release, lang: en, published: "2026-05-26", accessed: "2026-12-25" }
+  - { key: berry, title: "PacBio Supports Berry Genomics in Achieving First Regulatory Approval for Clinical Long-Read Sequencing in China", publisher: PacBio, url: "https://www.pacb.com/press_releases/pacbio-supports-berry-genomics-in-achieving-first-regulatory-approval-for-clinical-long-read-sequencing-in-china/", type: press-release, lang: en, published: "2025-11-04", accessed: "2026-12-25" }
+  - { key: revio, title: "Revio long-read sequencing system", publisher: PacBio, url: "https://www.pacb.com/revio/", type: company-site, lang: en, accessed: "2026-12-25" }
+  - { key: hifi, title: "HiFi Sequencing", publisher: PacBio, url: "https://www.pacb.com/technology/hifi-sequencing/", type: company-site, lang: en, accessed: "2026-12-25" }
+  - { key: sec-facts, title: "Pacific Biosciences：財報 XBRL 數據（companyfacts）", publisher: 美國證券交易委員會（SEC）, url: "https://data.sec.gov/api/xbrl/companyfacts/CIK0001299130.json", type: filing, lang: en, accessed: "2026-12-25" }
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: extra-writer-7, checkedBy: extra-checker-7, checkedOn: "2026-12-25", notes: "修正短讀長資產的說法（原本就在發展，不是只想做）；補上甲基化與長讀長的說明；數字全部核對無誤" }

@@ -1,0 +1,13 @@
+---
+/** <Plate> for article bodies: leaves out a drawing that is not finished yet. */
+import Plate from './Plate.astro';
+import { hasPlate } from './registry';
+import type { PlateId } from '../../schemas/common';
+interface Props {
+  id: PlateId;
+  caption?: string | undefined;
+  step?: number | undefined;
+}
+---
+
+{hasPlate(Astro.props.id) && <Plate {...Astro.props} />}

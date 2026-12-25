@@ -1,0 +1,284 @@
+---
+title: 基因改造的免疫細胞
+titleEn: Engineered immune cells
+part: tech
+order: 37
+tagline: 替免疫細胞裝上新的眼睛，讓它認出原本看不見的敵人
+description: CAR-T、TCR-T 都是把新基因放進免疫細胞，再讓細胞去找癌症。這一頁說明一個 CAR 有哪些零件、六個製造步驟、血癌的成績和分母、2026 年第一個實體腫瘤核准、自體免疫疾病的死亡事件，以及直接在體內改造的新做法。
+keyFacts:
+  - { label: 從抽血到輸回病人, value: 約 3–5 週, asOf: "2025-02-26", src: nci, basis: official, note: "美國國家癌症研究所的說明" }
+  - { label: 台灣核准的 CAR-T, value: 2 款, asOf: "2026-12-22", src: tfda, basis: official, note: "祈萊亞（2021 年）與悅卡達（2026 年）" }
+  - { label: 台灣健保核定的單次藥費, value: 約 819 萬元, asOf: "2026-10-01", src: udn-2026, basis: media, note: "兩款價格相同，只給付特定條件的血癌與淋巴瘤病人" }
+  - { label: 基因改造 T 細胞受試者的續發癌症, value: 2.3%, asOf: "2026-12-04", src: stt-2026, basis: study, note: "38 項用病毒載體改造 T 細胞的試驗，783 人中有 18 人；分析沒有找到載體插入造成癌症的證據" }
+milestones:
+  - { year: "1989", text: 以色列魏茲曼研究所的團隊把抗體的辨識端接到 T 細胞受體上，讓 T 細胞改認指定的目標。這是 CAR 的前身。, src: [eshhar-1989] }
+  - { year: "2017", text: 美國核准第一個 CAR-T 藥 Kymriah，用於兒童急性淋巴性白血病。, src: [nci] }
+  - { year: "2021", text: 台灣在 9 月 30 日核准 Kymriah（祈萊亞）。2023 年 11 月起納入健保。, src: [tfda, cna-2023] }
+  - { year: "2024", text: 美國食藥署要求 CAR-T 的加框警語加上 T 細胞癌症的風險；8 月加速核准 Tecelra，是第一個用於實體腫瘤的基因改造 T 細胞藥。, src: [fda-tcell, tecelra] }
+  - { year: "2025", text: 美國取消 CAR-T 的特別管制計畫。FDA 認為不靠它也能確保好處大於風險，也想減輕醫院的負擔。, src: [fda-rems] }
+  - { year: "2026", text: 中國在 6 月核准胃癌 CAR-T 藥 satri-cel，是全球第一個用於實體腫瘤的 CAR-T。, src: [satri-onclive] }
+  - { year: "2026", text: 諾華試驗用於自體免疫疾病的 rap-cel 有三人死亡，八項試驗在 8 月暫停。, src: [rapcel] }
+players:
+  - { company: novartis, name: 諾華（Novartis）, text: 第一個 CAR-T 藥 Kymriah 的公司。新一代的 rap-cel 用在自體免疫疾病的試驗，2026 年 8 月因三人死亡而暫停。, src: [nci, kymriah-pi, rapcel] }
+  - { company: gilead, name: 吉立亞（Gilead，旗下 Kite）, text: 旗下的 Kite 專做細胞治療。2026 年 12 月，骨髓瘤 CAR-T 藥 Zenddmya 拿到美國加速核准，定價 61.8 萬美元。, src: [zenddmya] }
+  - { company: johnson-johnson, name: 嬌生與傳奇生物, text: 和傳奇生物（Legend Biotech）一起推出骨髓瘤 CAR-T 藥 Carvykti，2026 年前九個月全球銷售 19 億美元。, src: [zenddmya] }
+  - { company: eli-lilly, name: 禮來（Eli Lilly）, text: 2026 年接連宣布收購 Orna 和 Kelonia，押注直接在體內製造 CAR-T。, src: [invivo-biospace] }
+  - { name: 科濟藥業（CARsgen）, text: 開發 satri-cel，2026 年 6 月在中國核准用於胃癌。, src: [satri-onclive] }
+  - { company: pell-bmt, name: 沛爾生醫, text: 台灣公司。CAR-T 候選藥 PL001 用於 B 細胞淋巴癌，還沒有核准；公司 2026 年 11 月說，預計 2027 年上半年取得台灣藥證。, src: [pell-ct, pell-tn] }
+  - { company: ever-supreme, name: 長聖, text: 台灣公司。用捐贈者的 γδ T 細胞做 CAR-T，試驗對象是實體腫瘤。, src: [ever-ct] }
+genes: [cd19, hla-a, pdcd1]
+drugs: [tisagenlecleucel, axicabtagene-ciloleucel, ciltacabtagene-autoleucel]
+conditions: [acute-lymphoblastic-leukemia, diffuse-large-b-cell-lymphoma, multiple-myeloma, gastric-cancer, lupus]
+related: [crispr-cas, gene-therapy, immunogenetics, lipid-nanoparticles, gene-regulation, gene-therapy-price]
+plates: [car-t-journey]
+glossary: [cell-therapy, car-t, antibody, accelerated-approval, boxed-warning, control-group, progression-free-survival, gene-editing, regenerative-medicine-act, nhi-taiwan]
+sources:
+  - key: nci
+    title: "CAR T Cells: Engineering Immune Cells to Treat Cancer"
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/about-cancer/treatment/research/car-t-cells
+    type: government
+    lang: en
+    published: "2025-02-26"
+    accessed: "2026-12-25"
+  - key: car-review
+    title: A Comprehensive Evaluation of CAR-T Cell Gene Therapy, Tracing its Revolutionary Clinical Breakthroughs and Advancements Towards Next-Generation Engineering
+    publisher: Expert Reviews in Molecular Medicine
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13255537/
+    type: paper
+    lang: en
+    published: "2026-05-15"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文
+  - key: stt-2026
+    title: "In vivo chimeric antigen receptor T-cell therapy: engineering platforms and clinical translation"
+    publisher: Signal Transduction and Targeted Therapy
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13834235/
+    type: paper
+    lang: en
+    published: "2026-12-04"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文
+  - key: eshhar-1989
+    title: Expression of immunoglobulin-T-cell receptor chimeric molecules as functional receptors with antibody-type specificity
+    publisher: PNAS
+    url: https://pubmed.ncbi.nlm.nih.gov/2513569/
+    type: paper
+    lang: en
+    published: "1989-12"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: kymriah-pi
+    title: Kymriah 歐盟產品資訊（SmPC）
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/documents/product-information/kymriah-epar-product-information_en.pdf
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: fda-tcell
+    title: FDA Requires Boxed Warning for T cell Malignancies Following Treatment with BCMA-Directed or CD19-Directed Autologous CAR T cell Immunotherapies
+    publisher: 美國 FDA
+    url: https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-requires-boxed-warning-t-cell-malignancies-following-treatment-bcma-directed-or-cd19-directed
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: fda-rems
+    title: FDA Eliminates Risk Evaluation and Mitigation Strategies (REMS) for Autologous CAR T cell Immunotherapies
+    publisher: 美國 FDA
+    url: https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-eliminates-risk-evaluation-and-mitigation-strategies-rems-autologous-chimeric-antigen-receptor
+    type: regulator
+    lang: en
+    published: "2025-06-26"
+    accessed: "2026-12-25"
+  - key: aacr-tcr
+    title: New Approvals for Engineered T-cell Receptor Therapy for Rare Soft Tissue Cancer
+    publisher: 美國癌症研究學會（AACR）
+    url: https://www.aacr.org/patients-caregivers/progress-against-cancer/new-approvals-for-engineered-t-cell-receptor-therapy-for-rare-soft-tissue-cancer/
+    type: association
+    lang: en
+    published: "2026"
+    accessed: "2026-12-25"
+  - key: tecelra
+    title: FDA Grants Full Approval of Afami-Cel in Synovial Sarcoma, Expands Indication to 12 and Older
+    publisher: Targeted Oncology
+    url: https://www.targetedonc.com/view/fda-grants-full-approval-of-afami-cel-in-synovial-sarcoma-expands-indication-to-12-and-older
+    type: news
+    lang: en
+    published: "2026-06-23"
+    accessed: "2026-12-25"
+  - key: satri-onclive
+    title: China’s NMPA Approves First CAR T-Cell Therapy for CLDN18.2+, HER2– Advanced Gastric/GEJ Adenocarcinoma
+    publisher: OncLive
+    url: https://www.onclive.com/view/china-s-nmpa-approves-first-car-t-cell-therapy-for-cldn18--2-her2-advanced-gastric-gej-adenocarcinoma
+    type: news
+    lang: en
+    published: "2026-06-22"
+    accessed: "2026-12-25"
+  - key: satri-lancet
+    title: "Claudin-18 isoform 2-specific CAR T-cell therapy (satri-cel) versus treatment of physician's choice (CT041-ST-01): a randomised, open-label, phase 2 trial"
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/40460847/
+    type: paper
+    lang: en
+    published: "2025-06-07"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: rapcel
+    title: Novartis halts CAR-T trials after patient deaths
+    publisher: pharmaphorum
+    url: https://pharmaphorum.com/news/novartis-halts-car-t-trials-after-patient-deaths
+    type: news
+    lang: en
+    published: "2026-09"
+    accessed: "2026-12-25"
+  - key: rapcel-ct
+    title: ClinicalTrials.gov API：rapcabtagene autoleucel 的所有試驗
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/api/v2/studies?query.intr=rapcabtagene&pageSize=50
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: mivcel
+    title: FDA Accepts BLA, Grants Priority Review for Miv-Cel CAR T-Cell Therapy in Stiff Person Syndrome
+    publisher: NeurologyLive
+    url: https://www.neurologylive.com/view/fda-accepts-bla-grants-priority-review-miv-cel-car-t-cell-therapy-stiff-person-syndrome
+    type: news
+    lang: en
+    published: "2026-12-15"
+    accessed: "2026-12-25"
+  - key: esot01
+    title: Extended follow-up of in vivo BCMA CAR-T therapy in relapsed/refractory multiple myeloma
+    publisher: Nature Medicine
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13768183/
+    type: paper
+    lang: en
+    published: "2026-10-06"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文
+  - key: invivo-biospace
+    title: Lilly, AbbVie climb aboard in vivo CAR T train—but safety remains a hurdle
+    publisher: BioSpace
+    url: https://biospace.com/drug-development/lilly-abbvie-climb-aboard-in-vivo-car-t-train-but-safety-remains-a-hurdle
+    type: news
+    lang: en
+    published: "2026-07-27"
+    accessed: "2026-12-25"
+  - key: zenddmya
+    title: Gilead Gets FDA Nod for Multiple Myeloma Cell Therapy From $7.8B Arcellx Acquisition
+    publisher: MedCity News
+    url: https://medcitynews.com/2026/12/gilead-sciences-multiple-myeloma-car-t-cell-therapy-fda-approval-anito-cel-zenddmya-bcma-gild/
+    type: news
+    lang: en
+    published: "2026-12-22"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: 只算未註銷的許可證，用成分與品名的英文查詢
+  - key: cna-2023
+    title: CAR-T細胞治療819萬 11月起納健保暫時性支付每年估百人受惠
+    publisher: 中央社
+    url: https://www.cna.com.tw/news/ahel/202311020093.aspx
+    type: news
+    lang: zh-TW
+    published: "2023-11-02"
+    accessed: "2026-12-25"
+  - key: udn-2026
+    title: 衛福部10月新制！打疫苗拿健康幣 國保欠費利息放寬 健保6款藥增給付
+    publisher: 聯合新聞網
+    url: https://udn.com/news/story/7266/9785441
+    type: news
+    lang: zh-TW
+    published: "2026-09-30"
+    accessed: "2026-12-25"
+  - key: pell-udn
+    title: 沛爾癌藥 拚2026年底取藥證
+    publisher: 聯合新聞網
+    url: https://udn.com/news/story/7252/9568113
+    type: news
+    lang: zh-TW
+    published: "2026-06-16"
+    accessed: "2026-12-25"
+  - key: pell-tn
+    title: 川普法案神助攻！沛爾逆轉失智、抗癌新藥「免等藥證」獲美放行
+    publisher: 科技新報
+    url: https://finance.technews.tw/2026/11/12/right-to-try/
+    type: news
+    lang: zh-TW
+    published: "2026-11-12"
+    accessed: "2026-12-25"
+    note: 只引用公司對台灣藥證時程的說法；美國《嘗試權法案》供藥不等於 FDA 核准
+  - key: pell-ct
+    title: Phase 1/2 Study of CD19 CAR-T (PL001) for Relapsed or Refractory B-cell Lymphoma（NCT05326243）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05326243
+    type: registry
+    lang: en
+    published: "2026-10"
+    accessed: "2026-12-25"
+  - key: ever-ct
+    title: A Safety And Efficacy Study Of Allogeneic CAR Gamma-Delta T Cells in Subjects With Relapsed/Refractory Solid Tumors（NCT06150885）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06150885
+    type: registry
+    lang: en
+    published: "2026-09-09"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: gene-writer-8
+  checkedBy: gene-checker-8
+  checkedOn: "2026-12-25"
+  notes: 逐一打開來源核對；改正取消特別管制的理由、第二代設計與不良事件分級的說法，補 miv-cel 副作用、rap-cel 與沛爾 PL001 的最新進度，並改順句子。
+---
+
+## 為什麼要替免疫細胞改基因
+
+T 細胞是身體裡殺死感染細胞和病變細胞的主力。<Cite k="nci" />它靠表面的受體認敵人，每個 T 細胞只認得一種樣子。癌細胞是從自己的細胞變來的，常常不會被認出來。
+
+這項技術的想法很直接：既然認不出來，就給它一個新的受體。做法是把一段設計好的基因送進 T 細胞，細胞照著基因做出受體，裝在自己的表面。這種受體的外面是一段<Term id="antibody">抗體</Term>碎片，負責抓住癌細胞；裡面接著訊號零件，負責下令「開始攻擊、開始增殖」。「嵌合」就是拼接，所以它叫嵌合抗原受體，英文縮寫 CAR。<Cite k="nci" />改造好的細胞就是 <Term id="car-t">CAR-T</Term>。
+
+研究者花了二十幾年才把訊號調對。1990 年代的第一代只有一個啟動開關，細胞在試管裡會殺，進到體內卻活不久。第二代加上一個「續航」訊號，細胞才能大量增加、長期存在。目前核准的產品，用的多半是第二代設計。<Cite k="car-review" />
+
+## 一步一步怎麼做
+
+<FlowSteps title="一位病人的 CAR-T" steps={[{ title: "抽血取細胞", detail: "從病人的血液分離出 T 細胞" }, { title: "送進新基因", detail: "多半用改造過的病毒當運送工具" }, { title: "養大", detail: "增加到數億個" }, { title: "檢驗", detail: "每一批只給一個人，也要單獨檢驗" }, { title: "騰出空間", detail: "先用藥減少病人原有的淋巴球" }, { title: "輸回去", detail: "細胞在體內繼續增加，尋找目標" }]} caption="依美國國家癌症研究所的說明與 2026 年兩篇回顧整理" />
+
+從抽血到輸回，大約要 3 到 5 週。<Cite k="nci" />病情惡化快的人可能等不到。一人一批也很難靠大量生產降低成本，上市產品的治療費用常超過 40 萬美元，<Cite k="stt-2026" />2026 年 12 月在美國核准的 Zenddmya 定價 61.8 萬美元。<Cite k="zenddmya" />
+
+另一種做法叫 **TCR-T**。CAR 只能抓細胞表面的東西，可是很多癌症的標記藏在細胞裡面。TCR-T 改用天然型式的 T 細胞受體，去認細胞內蛋白質的碎片，前提是那個碎片有被病人的 HLA 分子擺到表面。<Cite k="car-review" />所以用藥前要先驗 HLA 型別。美國核准的 Tecelra 就屬於這一類，用於罕見的軟組織癌症「滑膜肉瘤」。病人要帶有特定幾種 <GeneLink id="hla-a">HLA-A</GeneLink> 型別，腫瘤也要有 MAGE-A4 這個標記，才能使用。<Cite k="aacr-tcr" />它在 2026 年 6 月由<Term id="accelerated-approval">加速核准</Term>轉為正式核准。<Cite k="tecelra" />台灣沒有它的許可證。<Cite k="tfda" />
+
+## 做得到什麼：血癌的成績，要看兩個分母
+
+CAR-T 在血癌最成功，因為 B 細胞血癌有個好目標，就是細胞表面的 <GeneLink id="cd19">CD19</GeneLink>。<Cite k="car-review" />正常的 B 細胞也有它，所以會一起被清掉，感染也是常見的副作用。<Cite k="nci" />
+
+第一個產品<DrugChip id="tisagenlecleucel" />的關鍵試驗沒有<Term id="control-group">對照組</Term>。真正輸注的 79 位兒童和年輕病人裡，82.3% 在三個月內達到緩解。但一開始收了 97 人，用 97 人當分母是 67.0%。<Cite k="kymriah-pi" />兩個數字都對。差別在有 18 個人沒有等到輸注：有的細胞做不出來，有的在等待期間過世或出現其他問題。<Cite k="kymriah-pi" />
+
+代價也不小。最受注意的是細胞激素釋放症候群：大量 T 細胞同時啟動，引發高燒和血壓驟降，嚴重時會致命。還有一種影響神經，會讓人意識混亂、說話困難。<Cite k="nci" />醫界處理這些副作用愈來愈有把握。<Cite k="car-review" />美國原本規定只有通過認證的醫院才能使用，2025 年 6 月取消了這套特別管制。<Cite k="fda-rems" />長期的罕見風險是 T 細胞自己變成癌症。美國要求寫進<Term id="boxed-warning">加框警語</Term>，病人要終身追蹤。<Cite k="fda-tcell" />
+
+## 實體腫瘤：第一個核准，疾病多控制約一個半月
+
+肺癌、胃癌這類長成團塊的腫瘤難得多。同一顆腫瘤裡的細胞長得不一樣，適合的標記也常出現在正常細胞上，腫瘤周圍還會壓制 T 細胞。<Cite k="nci" />
+
+2026 年 6 月，中國核准 satri-cel，用於至少兩線治療失敗、CLDN18.2 陽性而 HER2 陰性的<ConditionLink id="gastric-cancer">胃癌</ConditionLink>，是全球第一個用於實體腫瘤的 CAR-T。<Cite k="satri-onclive" />依據是 156 人的隨機試驗：<Term id="progression-free-survival">疾病沒有惡化的時間</Term>，中位數是 3.25 個月；由醫師選用一般藥物的對照組是 1.77 個月。三級以上（算嚴重）的不良事件，比例是 99% 和 63%。用了 satri-cel 的人有 95% 出現細胞激素釋放症候群。<Cite k="satri-lancet" />它證明了實體腫瘤不是完全打不動，同時也顯示距離血癌的成績還很遠。台灣沒有許可證。<Cite k="tfda" />
+
+## 換一種病：自體免疫，和 2026 年的警訊
+
+有些自體免疫疾病由 B 細胞製造的抗體造成，而 CAR-T 正好能清掉 B 細胞。走得最前面的是 miv-cel，用於僵人症（stiff person syndrome），這種罕見病會讓肌肉持續僵硬。試驗只有 26 人，沒有對照組。治療 16 週後，走 7.6 公尺（25 英尺）花的時間，中位數縮短 45.6%；92.3% 的人出現細胞激素釋放症候群，都是較輕的第一到二級。美國 FDA 已受理申請，預定 2027 年 6 月 15 日前決定。如果通過，它會是第一個核准用於自體免疫疾病的 CAR-T。<Cite k="mivcel" />
+
+同一年也出現壞消息。諾華的 rap-cel 用在紅斑性狼瘡、多發性硬化症等疾病，有三人因改造細胞暴增、引發全身發炎而死亡，公司在 8 月 24 日暫停八項試驗的收案和用藥。<Cite k="rapcel" />到 12 月 25 日，試驗登錄網站上，它的自體免疫試驗仍標為不再收案。<Cite k="rapcel-ct" />會用 CAR-T 的血癌病人多半已經試過其他治療；自體免疫疾病的病人常常還有別的藥可選，能接受的風險也就不一樣。
+
+## 下一步與台灣：能不能直接在體內改造
+
+如果把「送基因」這一步搬進身體，就能省下抽血、工廠和等待。做法是用認得 T 細胞的病毒或<TopicLink id="lipid-nanoparticles">脂質奈米粒</TopicLink>，注射後在體內把 T 細胞變成 CAR-T。<Cite k="stt-2026" />藥廠很有興趣，禮來在 2026 年就宣布收購兩家相關公司。<Cite k="invivo-biospace" />
+
+早期結果要冷靜看。中國團隊最早治療的四位多發性骨髓瘤病人，三個月內全部有反應；追蹤到 15 個月，只有一人維持緩解，另外三人復發後過世。作者認為改造後的細胞在體內撐得不夠久。原公司被阿斯特捷利康收購後，這項試驗已經停止。<Cite k="esot01" />回顧文章也提醒，成本會不會真的下降，還沒有臨床證據。<Cite k="stt-2026" />
+
+**台灣的情況。** 台灣核准了兩款 CAR-T：祈萊亞和<DrugChip id="axicabtagene-ciloleucel" />。<Cite k="tfda" />兩款都由<Term id="nhi-taiwan">健保</Term>有條件給付，單次藥費約 819 萬元。<Cite k="cna-2023" /><Cite k="udn-2026" />兩家台灣公司的產品還在試驗：沛爾的 PL001 走<Term id="regenerative-medicine-act">再生醫療製劑條例</Term>，爭取「有附款許可」，也就是附帶條件、有期限的許可，<Cite k="pell-udn" />試驗是單組、沒有對照；<Cite k="pell-ct" />長聖則用捐贈者的 γδ T 細胞挑戰實體腫瘤，同樣是單組試驗。<Cite k="ever-ct" />

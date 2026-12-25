@@ -33,6 +33,9 @@ export const night = (hex, table = {}) => {
   return hexOf([L2, a * s + (1 - t) * 0.012, b * s - (1 - t) * 0.03]);
 };
 
+/** pale and grey parts of a machine in amber, for the pictures that single out one kind of equipment */
+const gold = (hex) => { const [l, a, b] = oklab(hex); return Math.hypot(a, b) < 0.075 && l > 0.6 ? hexOf([0.6 + (l - 0.6) * 0.72, 0.028 - (l - 0.6) * 0.05, 0.128]) : null; };
+
 export const world = (file) => {
   const L = new Map(), T = []; let tags = [];
   const tf = (m) => { for (let i = T.length - 1; i >= 0; i--) m = place(m, T[i][0], T[i][1], T[i][2]); return m; };
@@ -41,6 +44,8 @@ export const world = (file) => {
     add: (color, ...ms) => put('solid', color, undefined, ms),
     /** ground and floors: seen from above they keep their colour without the even light */
     flat: (color, ...ms) => put('flat', color, undefined, ms),
+    /** hills: evenly lit by day, so that slopes stay green instead of turning violet */
+    land: (color, ...ms) => put('land', color, undefined, ms),
     glass: (color, opacity, ...ms) => put('glass', color, opacity, ms),
     glow: (color, ...ms) => put('glow', color, undefined, ms),
     in: (at, turn, s, fn) => { T.push([at, typeof turn === 'number' ? [0, turn, 0] : turn, s]); fn(); T.pop(); return w; },
@@ -48,11 +53,12 @@ export const world = (file) => {
     /** entries for views/<file>.json: a light picture and its "-night" twin; rect = the part of the drawing it covers, width = pixels.
      *  show(tags) decides which parts take part, dark = { '#light colour': '#night colour' }. In the light picture pale surfaces are lit
      *  evenly (look "glow"), so that white rooms stay white instead of turning violet in the shade. */
-    view: (id, cam, rect, width, { show = () => true, lines = 1, dark = {}, look, pad = 0.06 } = {}) => {
-      const parts = [...L.values()].filter((p) => show(p.tags)), px = Math.round(width * pad), q = (px * rect[2]) / width, big = [rect[0] - q, rect[1] - q, rect[2] + 2 * q, rect[3] + 2 * q], base = { w: width + 2 * px, h: Math.round(((width + 2 * px) * big[3]) / big[2]), pad: px, az: cam.az, el: cam.el, box: cam.view(big), lines };
-      const row = (p, c, lk = p.look) => ({ id: `${file}/${p.id}`, color: c, ...(lk === 'solid' || lk === 'flat' ? {} : { look: lk }), ...(p.opacity === undefined ? {} : { opacity: p.opacity }), ...(look?.(p.tags) ?? {}) });
-      const day = (p) => { if (p.look !== 'solid') return row(p, p.color); const [l, A, B] = oklab(p.color); return l > 0.885 && Math.hypot(A, B) < 0.085 ? row(p, hexOf([l * 0.945, A * 1.05, B * 1.05]), 'glow') : row(p, p.color); };
-      return [{ id, ...base, parts: parts.map(day) }, { id: `${id}-night`, ...base, parts: parts.map((p) => row(p, p.look === 'glow' ? (dark[p.color] ?? p.color) : night(p.color, dark))) }];
+    view: (id, cam, rect, width, { show = () => true, lines = 1, dark = {}, look, pad = 0.06, plain, accent } = {}) => {
+      // plain(tags): these parts turn into an uncoloured plaster model, so that the others stand out
+      const parts = [...L.values()].filter((p) => show(p.tags)).map((p) => (plain?.(p.tags) ? { ...p, look: p.look === 'glow' ? 'solid' : p.look, plaster: true } : accent && p.look === 'solid' && gold(p.color) ? { ...p, gold: true } : p)), px = Math.round(width * pad), q = (px * rect[2]) / width, big = [rect[0] - q, rect[1] - q, rect[2] + 2 * q, rect[3] + 2 * q], base = { w: width + 2 * px, h: Math.round(((width + 2 * px) * big[3]) / big[2]), pad: px, az: cam.az, el: cam.el, box: cam.view(big), lines };
+      const row = (p, c, lk = p.look) => ({ id: `${file}/${p.id}`, color: c, ...(lk === 'solid' || lk === 'flat' || lk === 'land' ? {} : { look: lk }), ...(p.opacity === undefined ? {} : { opacity: p.opacity }), ...(look?.(p.tags) ?? {}) });
+      const day = (p) => { if (p.gold) return row(p, gold(p.color)); if (p.plaster) { const [l] = oklab(p.color), c = hexOf([0.72 + 0.2 * l, 0.008, -0.014]); return row(p, c, p.look === 'solid' && l > 0.6 ? 'glow' : p.look); } if (p.look === 'land') { const [l, A, B] = oklab(p.color); return row(p, hexOf([l * 0.885, A * 1.12, B * 1.12]), 'glow'); } if (p.look !== 'solid') return row(p, p.color); const [l, A, B] = oklab(p.color); return l > 0.885 && Math.hypot(A, B) < 0.085 ? row(p, hexOf([l * 0.945, A * 1.05, B * 1.05]), 'glow') : row(p, p.color); };
+      return [{ id, ...base, parts: parts.map(day) }, { id: `${id}-night`, ...base, parts: parts.map((p) => (p.gold ? row(p, gold(p.color)) : p.plaster ? row(p, hexOf([0.2 + 0.16 * oklab(p.color)[0], 0.012, -0.045])) : row(p, p.look === 'glow' ? (dark[p.color] ?? p.color) : night(p.color, dark)))) }];
     },
     save: async (views) => { const parts = Object.fromEntries([...L.values()].map((p) => [p.id, merge(...p.ms)])); let n = 0; for (const m of Object.values(parts)) n += m.I.length / 3; const log = console.log; console.log = () => {}; await write(file, parts); console.log = log; console.log(`${file}: ${L.size} parts, ${Math.round(n / 1000)}k triangles`); writeFileSync(`scripts/illustrations/anatomy/views/${file}.json`, '[\n' + views.flat().map((v) => ' ' + JSON.stringify(v)).join(',\n') + '\n]\n'); },
   };
@@ -99,7 +105,7 @@ export const wheel = (w, x, y, z, r, t, ax = 'z') => { const rot = ax === 'z' ? 
 /** car along +x, about 420 long */
 export const car = (w, c = '#5f8fe0') => { w.add(c, box(0, 26, 0, 420, 52, 172, 16)); w.add(c, place(prism([[-150, 0], [120, 0], [70, 56], [-104, 56]], 150), [0, 76, 0])); w.add('#3f4a78', place(prism([[-128, 6], [96, 6], [60, 48], [-94, 48]], 153), [0, 76, 0]), place(prism([[112, 6], [122, 6], [80, 48], [70, 48]], 138), [0, 76, 0])); w.glow('#ffe9a8', box(208, 48, 58, 5, 12, 28, 2), box(208, 48, -58, 5, 12, 28, 2)); w.glow('#ff8a8a', box(-208, 48, 58, 5, 12, 28, 2), box(-208, 48, -58, 5, 12, 28, 2)); for (const x of [130, -128]) for (const z of [-78, 78]) wheel(w, x, 34, z, 34, 24); };
 /** office block with rows of windows: a × d footprint, n floors */
-export const block = (w, a, d, n, { c = '#f6f1fb', win = '#8fc4ea', roof = '#cfc4e6', f = 130, lit = 0 } = {}) => { const h = n * f + 30; w.add(c, box(0, 0, 0, a, h, d, 2)); w.add(roof, box(0, h, 0, a + 14, 12, d + 14, 2)); const r = seeded(9 + n + Math.round(a)); for (let i = 0; i < n; i++) for (const [L, turn, off] of [[a, 0, d / 2], [d, 90, a / 2]]) { const m = Math.max(2, Math.round(L / 95)), g = (L - 40) / m; for (let k = 0; k < m; k++) { const on = r() < lit; w.in([turn ? off : -L / 2 + 20 + g * (k + 0.5), 30 + i * f + 18, turn ? L / 2 - 20 - g * (k + 0.5) : off], turn, 1, () => (on ? w.glow('#ffe3a0', box(0, 0, 0, g * 0.68, f * 0.58, 4, 0)) : w.add(win, box(0, 0, 0, g * 0.68, f * 0.58, 4, 0)))); } } return h; };
+export const block = (w, a, d, n, { c = '#f6f1fb', win = '#8fc4ea', roof = '#cfc4e6', f = 130, lit = 0, sun = '#ffe3a0' } = {}) => { const h = n * f + 30; w.add(c, box(0, 0, 0, a, h, d, 2)); w.add(roof, box(0, h, 0, a + 14, 12, d + 14, 2)); const r = seeded(9 + n + Math.round(a)); for (let i = 0; i < n; i++) for (const [L, turn, off] of [[a, 0, d / 2], [d, 90, a / 2]]) { const m = Math.max(2, Math.round(L / 95)), g = (L - 40) / m; for (let k = 0; k < m; k++) { const on = r() < lit; w.in([turn ? off : -L / 2 + 20 + g * (k + 0.5), 30 + i * f + 18, turn ? L / 2 - 20 - g * (k + 0.5) : off], turn, 1, () => (on ? w.glow(sun, box(0, 0, 0, g * 0.68, f * 0.58, 4, 0)) : w.add(win, box(0, 0, 0, g * 0.68, f * 0.58, 4, 0)))); } } return h; };
 /** box truck along +x (cab in front at +x), 640 long, 240 wide; side = colour of the band */
 export function truck(w, { side = '#1fb0b4', cab = '#f7f4fd', fridge = true } = {}) {
   w.add('#565078', box(0, 34, 0, 640, 22, 200, 4)); w.add('#f4f1fb', box(-88, 56, 0, 440, 236, 238, 10)); w.add(side, box(-88, 96, 0, 441.5, 34, 239.5, 3), box(-88, 138, 0, 441.5, 10, 239.5, 3));
@@ -124,6 +130,13 @@ export const H = (r, t = 3) => merge(box(-r * 0.62, -r, 0, r * 0.42, r * 2, t, r
 
 /* ── furniture and machines used in several places ── */
 export const W = { white: '#f3f0fb', pale: '#e3def1', steel: '#b6aecb', dark: '#5b5480', ink: '#3b3158', screen: '#2c2550', glass: '#bfe0f2', wood: '#d9b48f' };
+/** cut a mesh along the lines f(x, y, z) = each level: returns the bands from low to high, with smooth edges */
+export function strata(m, f, levels) {
+  const out = Array.from({ length: levels.length + 1 }, () => ({ P: [], N: [], I: [] })); const V = m.P.length / 3, F = new Float32Array(V); for (let i = 0; i < V; i++) F[i] = f(m.P[i * 3], m.P[i * 3 + 1], m.P[i * 3 + 2]);
+  const vert = (i) => [m.P[i * 3], m.P[i * 3 + 1], m.P[i * 3 + 2], m.N[i * 3], m.N[i * 3 + 1], m.N[i * 3 + 2], F[i]], cut = (poly, lv, up) => { const o = []; poly.forEach((a, i) => { const b = poly[(i + 1) % poly.length], ia = up ? a[6] >= lv : a[6] < lv, ib = up ? b[6] >= lv : b[6] < lv; if (ia) o.push(a); if (ia !== ib) { const t = (lv - a[6]) / (b[6] - a[6]); o.push(a.map((v, k) => v + (b[k] - v) * t)); } }); return o; };
+  for (let i = 0; i < m.I.length; i += 3) { let poly = [vert(m.I[i]), vert(m.I[i + 1]), vert(m.I[i + 2])]; for (let b = 0; b <= levels.length && poly.length > 2; b++) { const part = b < levels.length ? cut(poly, levels[b], false) : poly; if (b < levels.length) poly = cut(poly, levels[b], true); if (part.length > 2) { const o = out[b], k = o.P.length / 3; for (const v of part) { o.P.push(v[0], v[1], v[2]); o.N.push(v[3], v[4], v[5]); } for (let q = 1; q < part.length - 1; q++) o.I.push(k, k + q, k + q + 1); } } }
+  return out;
+}
 /** soft shadow on the floor under a w × d footprint */
 export const shade = (w, x, z, a, b, turn = 0, o = 0.1) => w.in([x, 0.6, z], turn, 1, () => w.glass('#3a1f4d', o, box(a * 0.05, 0, b * 0.05, a * 1.08, 0.4, b * 1.08, 0.2)));
 export const screen = (w, x, y, z, a, b, turn = 0, tilt = -8, c = '#4fd0d6', kind = 0) => w.in([x, y, z], [tilt, turn, 0], 1, () => {

@@ -1,0 +1,274 @@
+---
+title: siRNA 與反義寡核苷酸
+titleEn: siRNA and antisense oligonucleotides
+part: tech
+order: 36
+tagline: 不改 DNA，只攔下抄本，讓細胞少做或換個方式做某種蛋白質
+description: 兩種用短短一段核酸做成的藥：siRNA 讓抄本被剪斷，反義寡核苷酸可以剪斷，也可以改寫抄本的讀法。這一頁說明它們怎麼做、為什麼多半用在肝臟、2026 年成功與失敗的大型試驗，以及為一個人訂做一種藥的嘗試。
+keyFacts:
+  - { label: 美國累計核准的寡核苷酸藥, value: 24 種, asOf: "2025-12-31", src: tides-2025, basis: study, note: "1998 年以來，涵蓋 16 種用途，也包含少數靠形狀抓住蛋白質的適體" }
+  - { label: 一條 siRNA 的長度, value: 約 21 個字母, asOf: "2026-10", src: crm-2026, basis: study, note: "雙股；反義寡核苷酸是單股，約 15–30 個字母" }
+  - { label: 台灣有效許可證, value: siRNA 5 種、反義寡核苷酸 4 種, asOf: "2026-12-22", src: tfda, basis: official, note: "依成分計算；同一成分有兩張許可證仍算一種" }
+  - { label: 艾拉倫 2025 年營收, value: 37.1 億美元, asOf: "2025-12-31", src: alnylam-2025, basis: company, note: "2024 年為 22.5 億美元" }
+milestones:
+  - { year: "1978", text: Zamecnik 與 Stephenson 用一段 13 個字母的 DNA，壓住了細胞裡的病毒複製，反義藥物的想法由此開始。, src: [zamecnik-1978] }
+  - { year: "1998", text: 第一個反義藥 fomivirsen 在美國核准，用於眼睛的巨細胞病毒感染，後來因銷售不佳下市。同一年 Fire 與 Mello 發表 RNA 干擾。, src: [crm-2026, nobel-2006] }
+  - { year: "2006", text: Fire 與 Mello 因發現 RNA 干擾得到諾貝爾生理醫學獎。, src: [nobel-2006] }
+  - { year: "2016", text: 美國在 12 月核准 nusinersen，用於脊髓性肌肉萎縮症。, src: [spinraza-fda] }
+  - { year: "2018", text: 第一個 siRNA 藥 patisiran 核准，包在脂質奈米粒裡送進肝臟。, src: [crm-2026] }
+  - { year: "2024", text: Ambros 與 Ruvkun 因發現微小 RNA 得到諾貝爾獎，那是細胞自己用來調節基因的短 RNA。, src: [nobel-2024] }
+  - { year: "2026", text: 降膽固醇的 siRNA 藥 inclisiran 達到減少心血管事件的目標；降低 Lp(a) 的反義藥 pelacarsen 沒有達到。, src: [orion4, horizon] }
+players:
+  - { company: alnylam, name: 艾拉倫（Alnylam）, text: 專做 siRNA。2025 年營收 37.1 億美元，比前一年多 65%。, src: [alnylam-2025] }
+  - { company: ionis, name: Ionis, text: 長年專做反義寡核苷酸。Dawnzera（2025 年 8 月）和 Zanvastro（2026 年 9 月）先後在美國核准。, src: [fda-dawnzera, fda-zanvastro] }
+  - { company: novartis, name: 諾華（Novartis）, text: 銷售 inclisiran，也開發 pelacarsen，並以約 120 億美元買下用抗體送 siRNA 的 Avidity。, src: [orion4, avidity] }
+  - { company: arrowhead, name: Arrowhead, text: 自有的 siRNA 藥 plozasiran（Redemplo）2025 年 11 月在美國核准。, src: [fda-redemplo] }
+  - { name: n-Lorem 基金會, text: 為極罕見突變的病人訂做反義寡核苷酸的非營利組織，2026 年 3 月時有超過 45 人正在使用。, src: [nlorem] }
+genes: [smn1, pcsk9, ttr, sod1, lpa]
+drugs: [inclisiran, vutrisiran, nusinersen, tofersen]
+conditions: [spinal-muscular-atrophy, attr-amyloidosis, hyperlipidemia, als, hepatitis-b]
+related: [mrna-technology, lipid-nanoparticles, molecular-genetics, gene-therapy, epigenome-editing, gene-therapy-price]
+plates: [rna-medicines]
+glossary: [rna, rna-drug, sirna, antisense-oligonucleotide, enzyme, placebo, endpoint, boxed-warning, nhi-taiwan]
+sources:
+  - key: crm-2026
+    title: "Therapeutic oligonucleotides as genetic medicines: The current state and future perspective"
+    publisher: Cell Reports Medicine
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13710550/
+    type: paper
+    lang: en
+    published: "2026-10-20"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文
+  - key: tides-2025
+    title: 2025 FDA TIDES (Peptides and Oligonucleotides) Harvest
+    publisher: Pharmaceuticals
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12943124/
+    type: paper
+    lang: en
+    published: "2026-01-30"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文
+  - key: zamecnik-1978
+    title: Inhibition of Rous sarcoma virus replication and cell transformation by a specific oligodeoxynucleotide
+    publisher: PNAS
+    url: https://pubmed.ncbi.nlm.nih.gov/75545/
+    type: paper
+    lang: en
+    published: "1978-01"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: nobel-2006
+    title: "Press release: The Nobel Prize in Physiology or Medicine 2006"
+    publisher: NobelPrize.org
+    url: https://www.nobelprize.org/prizes/medicine/2006/press-release/
+    type: association
+    lang: en
+    published: "2006-10-02"
+    accessed: "2026-12-25"
+  - key: nobel-2024
+    title: "Press release: The Nobel Prize in Physiology or Medicine 2024"
+    publisher: NobelPrize.org
+    url: https://www.nobelprize.org/prizes/medicine/2024/press-release/
+    type: association
+    lang: en
+    published: "2024-10-07"
+    accessed: "2026-12-25"
+  - key: leqvio-label
+    title: openFDA：Leqvio（inclisiran）美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LEQVIO%22&limit=1
+    type: regulator
+    lang: en
+    published: "2026-08-19"
+    accessed: "2026-12-25"
+  - key: orion4
+    title: Inclisiran Reduces Cardiovascular Events in ORION-4 Outcomes Trial
+    publisher: HCPLive
+    url: https://www.hcplive.com/view/inclisiran-reduces-cardiovascular-events-orion-4-outcomes-trial
+    type: news
+    lang: en
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: horizon
+    title: "Lp(a) HORIZON: Pelacarsen vs. Placebo in Patients With High Lp(a)"
+    publisher: 美國心臟病學會（ACC）
+    url: https://www.acc.org/latest-in-cardiology/articles/2026/11/06/14/37/sat-10am-lpa-aha-2026
+    type: association
+    lang: en
+    published: "2026-11-07"
+    accessed: "2026-12-25"
+  - key: spinraza-label
+    title: openFDA：Spinraza（nusinersen）美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22SPINRAZA%22&limit=1
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: spinraza-fda
+    title: openFDA：Spinraza 核准紀錄（NDA209531）
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA209531%22&limit=1
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: qfitlia-label
+    title: openFDA：Qfitlia（fitusiran）美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22QFITLIA%22&limit=1
+    type: regulator
+    lang: en
+    published: "2025-09-16"
+    accessed: "2026-12-25"
+  - key: fda-dawnzera
+    title: openFDA：Dawnzera（donidalorsen）核准紀錄（NDA219407）
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA219407%22&limit=1
+    type: regulator
+    lang: en
+    published: "2025-08-21"
+    accessed: "2026-12-25"
+  - key: fda-zanvastro
+    title: openFDA：Zanvastro（zilganersen）美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ZANVASTRO%22&limit=1
+    type: regulator
+    lang: en
+    published: "2026-09-14"
+    accessed: "2026-12-25"
+    note: 核准日 2026-09-03 見核准紀錄 NDA220210
+  - key: fda-redemplo
+    title: openFDA：Redemplo（plozasiran）核准紀錄（NDA219947）
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA219947%22&limit=1
+    type: regulator
+    lang: en
+    published: "2025-11-18"
+    accessed: "2026-12-25"
+  - key: avidity
+    title: Novartis faces $1.9B hit from Avidity fail but maintains confidence in $12B buy
+    publisher: BioSpace
+    url: https://biospace.com/business/novartis-faces-1-9b-hit-from-avidity-fail-but-maintains-confidence-in-12b-buy
+    type: news
+    lang: en
+    published: "2026-10-27"
+    accessed: "2026-12-25"
+  - key: alnylam-2025
+    title: Alnylam Pharmaceuticals Reports Fourth Quarter and Full Year 2025 Financial Results
+    publisher: Alnylam
+    url: https://investors.alnylam.com/press-release/2026/alnylam-pharmaceuticals-reports-fourth-quarter-and-full-year-2025-financial-results-and-highlights-recent-period-progress
+    type: press-release
+    lang: en
+    published: "2026-02-12"
+    accessed: "2026-12-25"
+  - key: nlorem
+    title: n-Lorem Publishes Commentary Offering Insight into Potential Commercialization Strategies for Nano-rare Medicines
+    publisher: n-Lorem Foundation
+    url: https://www.nlorem.org/n-lorem-publishes-commentary-offering-insight-into-potential-commercialization-strategies-for-nano-rare-medicines/
+    type: press-release
+    lang: en
+    published: "2026-03"
+    accessed: "2026-12-25"
+  - key: fda-pmf
+    title: FDA Launches Framework for Accelerating Development of Individualized Therapies for Ultra-Rare Diseases
+    publisher: 美國 FDA
+    url: https://www.fda.gov/news-events/press-announcements/fda-launches-framework-accelerating-development-individualized-therapies-ultra-rare-diseases
+    type: regulator
+    lang: en
+    published: "2026-02-23"
+    accessed: "2026-12-25"
+  - key: ocean-ct
+    title: OCEAN(a)-Outcomes（olpasiran，NCT05581303）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05581303
+    type: registry
+    lang: en
+    published: "2026-10-27"
+    accessed: "2026-12-25"
+  - key: acclaim-ct
+    title: ACCLAIM-Lp(a)（lepodisiran，NCT06292013）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06292013
+    type: registry
+    lang: en
+    published: "2026-12-08"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: 只算未註銷的許可證，用成分英文名查詢
+  - key: nhi-inclisiran
+    title: 藥品給付規定 2.6.4.3 Inclisiran（2026-12-01 生效）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/2.6.4.3
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: 只引用逐字轉載的條文
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: gene-writer-8
+  checkedBy: gene-checker-8
+  checkedOn: "2026-12-25"
+  notes: 逐一打開來源核對；補上試驗的追蹤時間與副作用、del-desiran 的主要指標說法、LPA 與 Lp(a) 的關係，並補公司與病症連結。
+---
+
+## 在蛋白質做出來之前，先攔下抄本
+
+細胞做蛋白質分兩步：先把 DNA 上的基因抄成一份 <Term id="rna">RNA</Term>，再照著抄本做。<Cite k="nobel-2006" />傳統的藥大多等蛋白質做好了，才去堵住它。可是有些蛋白質表面光滑，沒有藥可以卡進去的縫；有些病則是蛋白質根本做錯了。
+
+這一類 <Term id="rna-drug">RNA 藥物</Term>換了一個地方下手：對付抄本。只要知道抄本上的字母順序，就能設計一小段字母互補的核酸去黏住它，連小分子藥抓不到的目標也有機會處理。<Cite k="crm-2026" />DNA 沒有被改動，所以藥效會慢慢退掉，需要重複使用。這和<TopicLink id="gene-therapy">基因治療</TopicLink>、<TopicLink id="crispr-cas">CRISPR</TopicLink> 不同。
+
+## 兩種核酸，三種做法
+
+| | siRNA | 反義寡核苷酸（ASO） |
+|---|---|---|
+| 長相 | 雙股，約 21 個字母 | 單股，約 15–30 個字母 |
+| 找誰幫忙 | 細胞裡叫 RISC 的蛋白質複合體 | RNase H 這種<Term id="enzyme">酵素</Term>，或不靠酵素 |
+| 結果 | 抄本被剪斷，蛋白質變少 | 抄本被剪斷，或讀法被改變 |
+
+表格依 2026 年的一篇回顧整理。<Cite k="crm-2026" />
+
+**<Term id="sirna">siRNA</Term>** 進到細胞後，兩股分開，其中一股被裝進 RISC 當作「通緝照」。RISC 拿著它去比對，遇到完全相符的抄本就剪一刀。<Cite k="crm-2026" />剪完以後，同一個複合體還能再去找下一份。<Cite k="crm-2026" />這是細胞本來就有的機制，叫 RNA 干擾，植物、動物和人都有，原本的用途包括對付病毒。<Cite k="nobel-2006" />
+
+**<Term id="antisense-oligonucleotide">反義寡核苷酸</Term>** 有兩條路。第一條是黏上抄本，引來 RNase H 把抄本剪斷。第二條不剪，只是占住位置。抄本做好後，細胞會剪掉不要的段落、把其餘接起來，叫做剪接；藥擋在那裡，剪接就會接出另一個版本。<Cite k="crm-2026" />第二條路是 siRNA 做不到的，它能把做壞的蛋白質救回來。
+
+天然的核酸在血液裡很快就被分解，所以這些藥都經過化學改造，讓酵素比較難切。<Cite k="crm-2026" />
+
+## 最難的是送到對的細胞
+
+設計序列相對容易，難的是送達。目前最成熟的地址是肝臟。做法是在藥的尾端接上一種叫 GalNAc 的糖。肝細胞表面有很多專門抓這種糖的受體，抓到就整個吞進去。和沒有接糖的版本相比，送進人類肝細胞的效率最多可以高 30 倍。<Cite k="crm-2026" />所以致病蛋白由肝臟製造的病先受惠，例如 <GeneLink id="pcsk9">PCSK9</GeneLink> 造成的膽固醇過高、<GeneLink id="ttr">TTR</GeneLink> 造成的類澱粉沉積。
+
+腦和脊髓外面有一道屏障，這類藥很難從血管進去。現在的辦法是從腰椎把藥直接打進腦脊髓液。這種做法有負擔：要反覆做腰椎穿刺，也可能引發穿刺後的不適或無菌性腦膜炎。<Cite k="crm-2026" />
+
+肌肉是下一個目標。研究者把 siRNA 接在抗體上，讓抗體認肌肉細胞的受體。2026 年 9 月，這條路上的試驗中藥物 del-desiran，在一項 159 人、<Term id="placebo">安慰劑</Term>對照的三期試驗中，沒有達到改善手部功能的主要目標；受試者是強直性肌肉失養症病人。諾華打算再做一項關鍵試驗，也先認列了 19 億美元的減損。<Cite k="avidity" />
+
+## 成績單：抄本少了，病人不一定變好
+
+**救回蛋白質的例子。** <DrugChip id="nusinersen" />用在脊髓性肌肉萎縮症，病因是 <GeneLink id="smn1">SMN1</GeneLink> 壞掉。它改變備用基因 SMN2 的抄本接法，讓細胞做出更多完整的蛋白質。<Cite k="crm-2026" />在一項 121 位嬰兒、用假處置當對照的試驗裡，治療約 6 到 13 個月後，51% 的用藥嬰兒動作發展有進步，對照組是 0%；死亡或需要長期用呼吸器的是 39% 和 68%。常見副作用是下呼吸道感染和便秘。<Cite k="spinraza-label" />
+
+**降膽固醇成功的例子。** <DrugChip id="inclisiran" />單次注射後，壞膽固醇（LDL）降低的效果可以維持 180 天。<Cite k="leqvio-label" />2026 年 11 月，諾華宣布 ORION-4 試驗達標：16,124 位已有動脈硬化疾病的人，用藥組的心血管事件比安慰劑組少。公司還沒公布少了多少，也沒有給出副作用的詳細數字，完整結果預計 2027 年上半年發表。<Cite k="orion4" />
+
+**抄本降了卻沒用的例子。** 試驗中的反義藥 pelacarsen，攔的是 <GeneLink id="lpa">LPA</GeneLink> 基因的抄本，用來降低 Lp(a)，一種和心臟病有關的血脂。治療一年後，它讓 Lp(a) 降低 78.4%。可是約 8,300 人追蹤約五年，用藥組和安慰劑組都有大約 12% 的人發生心血管事件，人數是 503 對 511。用藥組因副作用而無法繼續的人還比較多，也有罕見的過敏反應。<Cite k="horizon" />同一年一成一敗，提醒了一件事：檢驗數字變好，不等於病人少生病。所以要看試驗的<Term id="endpoint">終點指標</Term>量的是哪一種。另外兩個目標相同的 siRNA 藥還在做大型試驗，預計 2028 年和 2029 年完成。<Cite k="ocean-ct" /><Cite k="acclaim-ct" />
+
+不動 DNA 不等於沒有風險，讓一種蛋白質長期變少，本身就可能出事。fitusiran 讓抗凝血酶變少，用來預防血友病出血，美國仿單的<Term id="boxed-warning">加框警語</Term>就列了嚴重血栓和膽囊疾病。<Cite k="qfitlia-label" />
+
+## 為一個人做一種藥
+
+這類藥有個特點：化學骨架固定以後，換一段序列就是一種新藥，在身體裡的分布和安全性大多由骨架決定。<Cite k="crm-2026" />第一個有名的例子是 milasen：波士頓兒童醫院的團隊替一位罹患罕見腦部疾病（Batten disease）的病童，做了一種專屬的反義寡核苷酸，用藥後癲癇發作的次數和時間都減少。<Cite k="crm-2026" />一個病人的觀察不能證明療效，但它說明這件事做得到。
+
+後來有非營利組織接著做。n-Lorem 基金會說，到 2026 年 3 月已收到超過 400 份申請，有 45 位以上病人正在使用。<Cite k="nlorem" />難題是每一種藥只有幾個人用，沒辦法做大型試驗。美國 FDA 在 2026 年 2 月提出草案，打算在作用機制清楚時，讓廠商用少數病人的資料申請核准，明文提到反義寡核苷酸和基因編輯。<Cite k="fda-pmf" />
+
+## 台灣用得到哪些，接下來看什麼
+
+依成分計算，台灣的有效許可證有五種 siRNA：patisiran、givosiran、inclisiran、vutrisiran、fitusiran；四種反義寡核苷酸：nusinersen、eplontersen、tofersen，以及 2026 年 11 月才發證、用於慢性 B 型肝炎的 bepirovirsen。<Cite k="tfda" /><Term id="nhi-taiwan">健保</Term>各有條件，例如 inclisiran 從 2026 年 12 月 1 日起給付，限發生重大心血管事件後一年內、LDL 仍偏高的成人，而且要事前審查。<Cite k="nhi-inclisiran" />美國 2026 年 9 月核准、治療亞歷山大病的 zilganersen，<Cite k="fda-zanvastro" />台灣還沒有許可證。<Cite k="tfda" />
+
+接下來有三件事值得追：能不能不打脊椎就送進腦部，送進肌肉能不能真的改善病人，以及 Lp(a) 的另外兩項試驗會不會翻案。看到這類新聞，先問藥送到哪個器官，再問試驗量的是血液數值，還是病人的生活。

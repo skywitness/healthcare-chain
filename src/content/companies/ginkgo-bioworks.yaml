@@ -1,0 +1,49 @@
+depth: brief
+name: Ginkgo Bioworks Holdings, Inc.
+nameZh: Ginkgo Bioworks
+aliases: [Ginkgo]
+website: https://www.ginkgo.bio
+hq: { cityZh: 波士頓, country: US }
+region: US
+founded: 2008
+ownership: listed
+listings:
+  - { exchange: NYSE, ticker: DNA }
+primarySegment: research-tools
+segments: [research-tools, drug-discovery]
+role: 蓋機器人實驗室的美國公司，把自動化設備賣給藥廠與國家實驗室，也接單代做實驗
+summary: Ginkgo 以替客戶改造細胞起家，現在把重心放在「自動化實驗室」：機器手臂和軌道把儀器串在一起，科學家在網頁上送出實驗，由機器動手做。2026 年 4 月它把生物安全監測事業脫手，9 月接下諾和諾德在美國研發據點的自動化實驗室訂單。營收正在縮水，2026 年前三季 6,734 萬美元，比前一年同期少 37%，淨損 1.70 億美元。
+products:
+  - name: 自動化實驗室（RAC 與 Catalyst）
+    category: 實驗室自動化設備
+    description: 可以任意拼接的機器手臂推車（RAC）加上控制軟體（Catalyst），在客戶的據點蓋一座機器人實驗室。
+    src: novo
+  - name: Ginkgo Cloud Lab
+    category: 遠端代做實驗
+    description: 研究人員從瀏覽器送出實驗步驟，由波士頓的自動化實驗室 Nebula 執行，可用的儀器超過 70 台。
+    src: cloud-lab
+  - name: Ginkgo Datapoints
+    category: 實驗資料服務
+    description: 替藥廠與 AI 新藥公司測試候選的小分子和抗體適不適合做成藥，產出可以訓練 AI 的資料。
+    src: tunelab
+facts:
+  - { label: 2026 年前三季營收, value: "6,734 萬美元", asOf: "2026-09-30", src: sec-facts, note: "前一年同期 1.07 億美元，兩期都不含已脫手的生物安全事業", basis: company }
+  - { label: 2026 年前三季淨損, value: 1.70 億美元, asOf: "2026-09-30", src: sec-facts, note: 前一年同期是 2.32 億美元；包含已脫手的生物安全事業, basis: company }
+  - { label: 太平洋西北國家實驗室合約, value: "4,700 萬美元", asOf: "2026-02-26", src: fy2025, note: 替這座美國國家實驗室蓋一座有 97 台儀器的自動化實驗室, basis: company }
+timeline:
+  - { date: "2026-03-02", title: 推出 Cloud Lab，開放外部研究人員遠端使用自動化實驗室, kind: product, src: cloud-lab }
+  - { date: "2026-04-03", title: 完成脫手生物安全監測事業, detail: 賣給一群投資人，換得這項事業的少數股權，自己專注在自動化實驗室。, kind: deal, src: [q1-2026, fy2025] }
+  - { date: "2026-09-15", title: 獲選替諾和諾德在美國麻州的新研發據點蓋自動化實驗室, kind: deal, src: novo }
+relationships:
+  - { company: novo-nordisk, type: customer, note: 購買自動化實驗室，放在麻州沃爾瑟姆（Waltham）的新研發據點, src: novo }
+  - { company: eli-lilly, type: partner, note: 替禮來的 AI 新藥平台 TuneLab 的成員公司提供實驗資料, src: tunelab }
+sources:
+  - { key: sec-facts, title: "Ginkgo Bioworks：財報 XBRL 數據（companyfacts）", publisher: 美國證券交易委員會（SEC）, url: "https://data.sec.gov/api/xbrl/companyfacts/CIK0001830214.json", type: filing, lang: en, accessed: "2026-12-25" }
+  - { key: novo, title: "Ginkgo Bioworks to Build an Autonomous Lab at Novo's New U.S. R&D Site in Waltham", publisher: Ginkgo Bioworks, url: "https://s28.q4cdn.com/823357996/files/doc_news/2026/Sep/15/Ginkgo-Novo-Announcement.pdf", type: press-release, lang: en, published: "2026-09-15", accessed: "2026-12-25" }
+  - { key: q1-2026, title: "Ginkgo Bioworks Reports First Quarter 2026 Financial Results, Completes Divestiture of Biosecurity", publisher: Ginkgo Bioworks（PR Newswire）, url: "https://www.prnewswire.com/news-releases/ginkgo-bioworks-reports-first-quarter-2026-financial-results-completes-divestiture-of-biosecurity-and-continues-to-scale-autonomous-lab-302766171.html", type: press-release, lang: en, published: "2026-05-07", accessed: "2026-12-25" }
+  - { key: fy2025, title: "Ginkgo Bioworks Reports Fourth Quarter and Full Year 2025 Financial Results", publisher: Ginkgo Bioworks（PR Newswire）, url: "https://www.prnewswire.com/news-releases/ginkgo-bioworks-reports-fourth-quarter-and-full-year-2025-financial-results-announces-focus-on-autonomous-labs-offerings-and-divestiture-of-its-non-core-biosecurity-business-302699023.html", type: press-release, lang: en, published: "2026-02-26", accessed: "2026-12-25" }
+  - { key: cloud-lab, title: "Ginkgo Bioworks Launches Ginkgo Cloud Lab, Powered by Autonomous Lab Infrastructure", publisher: Ginkgo Bioworks（PR Newswire）, url: "https://www.prnewswire.com/news-releases/ginkgo-bioworks-launches-ginkgo-cloud-lab-powered-by-autonomous-lab-infrastructure-302700458.html", type: press-release, lang: en, published: "2026-03-02", accessed: "2026-12-25" }
+  - { key: tunelab, title: "Ginkgo Datapoints Announces Partnership with TuneLab", publisher: Ginkgo Bioworks（Finviz 轉載 Business Wire）, url: "https://finviz.com/news/392729/ginkgo-datapoints-announces-partnership-with-tunelab-to-close-the-gap-between-ai-models-and-lab-data", type: press-release, lang: en, published: "2026-09-16", accessed: "2026-12-25" }
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: extra-writer-7, checkedBy: extra-checker-7, checkedOn: "2026-12-25", notes: "補上國家實驗室合約與淨損範圍的說明；改順成藥特性等難懂的句子；數字核對無誤" }

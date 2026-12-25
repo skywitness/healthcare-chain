@@ -1,0 +1,260 @@
+---
+title: AI 與基因體：讀懂與設計序列
+titleEn: AI in genomics
+part: tech
+order: 40
+tagline: 讓電腦猜一個字母改了會怎樣，也讓它試著寫出新的序列
+description: 每個人的 DNA 都有很多和別人不同的字母，多數不知道有沒有影響。這一頁說明 AI 怎麼判讀這些變異、AlphaGenome 與 Evo 2 等 2026 年的新模型能做什麼、哪些測試顯示它還不行、醫師現在怎麼用，以及 AI 設計的噬菌體和基因編輯工具。
+keyFacts:
+  - { label: AlphaMissense 給出判斷的錯義變異, value: 89%, asOf: "2023-09", src: alphamissense, basis: study, note: "分成可能有害或可能無害；其餘 11% 無法判斷" }
+  - { label: AlphaGenome 一次能讀的長度, value: 100 萬個字母, asOf: "2026-01-28", src: alphagenome, basis: study, note: "26 項變異預測測試中，25 項追平或勝過當時最好的模型" }
+  - { label: Evo 2 的訓練資料, value: 9 兆個鹼基對, asOf: "2026-03-04", src: evo2, basis: study, note: "涵蓋各類生物，刻意排除會感染真核生物的病毒" }
+  - { label: AI 設計的噬菌體基因體，真的能用的, value: 285 個中的 16 個, asOf: "2026-08", src: ieee-phage, basis: study, note: "AI 篩出 302 個候選，其中 17 個無法合成" }
+milestones:
+  - { year: "2018", text: Google 的 DeepVariant 用影像辨識的方法，從定序資料找出變異，表現勝過當時的工具。, src: [deepvariant] }
+  - { year: "2019", text: Illumina 團隊的 SpliceAI 從序列預測剪接，估計罕病致病變異約 9–11% 屬於這一類。, src: [spliceai] }
+  - { year: "2023", text: AlphaMissense 替人類蛋白質所有可能的單一胺基酸替換打分數，並公開資料庫。, src: [alphamissense] }
+  - { year: "2024", text: 諾貝爾化學獎頒給蛋白質設計（Baker）與結構預測（Hassabis、Jumper）。, src: [nobel-2024c] }
+  - { year: "2025", text: 語言模型設計的基因編輯工具 OpenCRISPR-1 在人類細胞成功編輯，並公開給大家使用。, src: [opencrispr] }
+  - { year: "2026", text: 1 月 AlphaGenome、3 月 Evo 2 先後登上《自然》期刊。, src: [alphagenome, evo2] }
+  - { year: "2026", text: 8 月，AI 設計的完整噬菌體基因體登上《科學》期刊。, src: [phage-2026] }
+players:
+  - { name: Google DeepMind, text: AlphaFold、AlphaMissense 和 AlphaGenome 的開發者。, src: [nobel-2024c, alphamissense, alphagenome-blog] }
+  - { name: Arc Institute 與史丹佛大學, text: Evo 2 的開發團隊，模型、程式和資料全部公開。, src: [evo2] }
+  - { company: illumina, name: Illumina, text: 定序儀公司，內部的 AI 實驗室做出 SpliceAI。, src: [spliceai] }
+  - { name: Profluent, text: 美國公司，用語言模型設計蛋白質，公開了基因編輯工具 OpenCRISPR-1。, src: [opencrispr] }
+  - { name: 中央研究院（TPMI）, text: 結合 16 家醫學中心，收集超過 56 萬人的基因與病歷，用來建立適合台灣人的風險模型。, src: [tpmi] }
+genes: [brca1, brca2]
+drugs: []
+related: [bioinformatics, panel-exome-genome, quantitative-genetics, crispr-cas, dna-synthesis, taiwan-genomics]
+plates: []
+glossary: [dna, gene, mutation, protein, sequencing, structure-prediction, gene-editing, rna]
+sources:
+  - key: deepvariant
+    title: A universal SNP and small-indel variant caller using deep neural networks
+    publisher: Nature Biotechnology
+    url: https://pubmed.ncbi.nlm.nih.gov/30247488/
+    type: paper
+    lang: en
+    published: "2018-11"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: spliceai
+    title: Predicting Splicing from Primary Sequence with Deep Learning
+    publisher: Cell
+    url: https://pubmed.ncbi.nlm.nih.gov/30661751/
+    type: paper
+    lang: en
+    published: "2019-01"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: alphamissense
+    title: Accurate proteome-wide missense variant effect prediction with AlphaMissense
+    publisher: Science
+    url: https://pubmed.ncbi.nlm.nih.gov/37733863/
+    type: paper
+    lang: en
+    published: "2023-09-22"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: calib-2025
+    title: Calibration of additional computational tools expands ClinGen recommendation options for variant classification with PP3/BP4 criteria
+    publisher: Genetics in Medicine
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12208618/
+    type: paper
+    lang: en
+    published: "2025-06"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文
+  - key: nmd-2026
+    title: AlphaMissense prediction for the evaluation of missense variants in the diagnostic setting of neuromuscular disorders
+    publisher: Journal of Neuromuscular Diseases
+    url: https://pubmed.ncbi.nlm.nih.gov/40910438/
+    type: paper
+    lang: en
+    published: "2026-07"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: popeve
+    title: Proteome-wide model for human disease genetics
+    publisher: Nature Genetics
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12695638/
+    type: paper
+    lang: en
+    published: "2025-11-24"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文
+  - key: alphagenome
+    title: Advancing regulatory variant effect prediction with AlphaGenome
+    publisher: Nature
+    url: https://pubmed.ncbi.nlm.nih.gov/41606153/
+    type: paper
+    lang: en
+    published: "2026-01-28"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: alphagenome-blog
+    title: "AlphaGenome: AI for better understanding the genome"
+    publisher: Google DeepMind
+    url: https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/
+    type: company-site
+    lang: en
+    published: "2025-06-25"
+    accessed: "2026-12-25"
+  - key: evo2
+    title: Genome modelling and design across all domains of life with Evo 2
+    publisher: Nature
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13128491/
+    type: paper
+    lang: en
+    published: "2026-03-04"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文
+  - key: linear-2025
+    title: Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines
+    publisher: Nature Methods
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12328236/
+    type: paper
+    lang: en
+    published: "2025-08-04"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文
+  - key: chatbot-2026
+    title: Benchmarking generative AI tools for literature retrieval and summarization in genomic variant interpretation
+    publisher: Genome Biology
+    url: https://pubmed.ncbi.nlm.nih.gov/43053088/
+    type: paper
+    lang: en
+    published: "2026-08-22"
+    accessed: "2026-12-25"
+    note: 讀取摘要；一位作者參與開發排名第一的 VarChat
+  - key: phage-2026
+    title: Generative design of bacteriophages with genome language models
+    publisher: Science
+    url: https://pubmed.ncbi.nlm.nih.gov/42561074/
+    type: paper
+    lang: en
+    published: "2026-08-06"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: ieee-phage
+    title: AI Can Now Design Functional Viruses. Should We Worry?
+    publisher: IEEE Spectrum
+    url: https://spectrum.ieee.org/ai-designed-virus
+    type: news
+    lang: en
+    published: "2026-08-12"
+    accessed: "2026-12-25"
+  - key: opencrispr
+    title: Design of highly functional genome editors by modelling CRISPR–Cas sequences
+    publisher: Nature
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12422970/
+    type: paper
+    lang: en
+    published: "2025-07-30"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文
+  - key: nobel-2024c
+    title: "Press release: The Nobel Prize in Chemistry 2024"
+    publisher: NobelPrize.org
+    url: https://www.nobelprize.org/prizes/chemistry/2024/press-release/
+    type: association
+    lang: en
+    published: "2024-10-09"
+    accessed: "2026-12-25"
+  - key: screen-2025
+    title: Strengthening nucleic acid biosecurity screening against generative protein design tools
+    publisher: Science
+    url: https://pubmed.ncbi.nlm.nih.gov/41037625/
+    type: paper
+    lang: en
+    published: "2025-10-02"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: sipri-2026
+    title: "Combating new bioweapon risks: A Q&A with Dr Miranda Smith on the European Biotech Act"
+    publisher: 斯德哥爾摩國際和平研究所（SIPRI）
+    url: https://www.sipri.org/node/7967
+    type: association
+    lang: en
+    published: "2026-09-16"
+    accessed: "2026-12-25"
+  - key: tpmi
+    title: The Taiwan Precision Medicine Initiative provides a cohort for large-scale studies
+    publisher: Nature
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12675286/
+    type: paper
+    lang: en
+    published: "2025-10-15"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文
+  - key: tpmi-prs
+    title: Population-specific polygenic risk scores for people of Han Chinese ancestry
+    publisher: Nature
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12675292/
+    type: paper
+    lang: en
+    published: "2025-10-15"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: gene-writer-8
+  checkedBy: gene-checker-8
+  checkedOn: "2026-12-25"
+  notes: 逐一打開來源核對，數字都對得上；改正聊天機器人測試與基因編輯工具的說法，並改順難讀的句子。
+---
+
+## 讀得出來，不等於讀得懂
+
+現在<Term id="sequencing">定序</Term>一個人的 <Term id="dna">DNA</Term> 已經不難，難的是下一步。報告上會列出很多和參考序列不同的字母，其中大多數沒有人知道有沒有影響。替一位罕見病兒童找病因，等於要從幾百萬個不同裡挑出真正造成疾病的那一個。有些研究裡，做完定序的病童只有約四分之一得到答案。<Cite k="popeve" />
+
+靠實驗一個一個測太慢，所以研究者讓電腦先猜。AI 在基因體研究裡主要做三件事：把原始訊號讀準，判斷一個改變有沒有害，以及寫出新的序列。
+
+## 先把訊號讀準，再猜有沒有害
+
+**讀準。** 定序儀吐出的是大量短片段，裡面有錯字。DeepVariant 的做法很有趣：把重疊在一起的片段畫成一張圖，再用辨識照片的那種神經網路去看，判斷這裡是真的變異，還是機器讀錯。2018 年發表時，它勝過當時最好的工具。<Cite k="deepvariant" />
+
+**猜有沒有害。** 想法來自演化。如果一個位置幾億年來在各種生物身上都沒變過，改掉它多半會出事。模型讀過大量序列後，會學到哪些寫法「常見」，哪些「很怪」。<Cite k="popeve" />
+
+**改到蛋白質的變異。** AlphaMissense 針對只換掉一個胺基酸的變異（叫錯義變異）打分數，把其中 89% 分成可能有害或可能無害。<Cite k="alphamissense" />哈佛等團隊的 popEVE 再加上人群資料，讓不同基因的分數可以互相比較。它在一批嚴重發育障礙的病童中，指出 123 個新的候選致病基因。<Cite k="popeve" />候選的意思是還要驗證。
+
+**改到開關的變異。** 人類 DNA 大部分不做<Term id="protein">蛋白質</Term>，有些負責控制基因什麼時候開、開多大。2026 年 1 月發表的 AlphaGenome 一次讀 100 萬個字母，預測基因表現、剪接和 DNA 摺疊等數千種訊號會怎麼變。26 項變異預測測試中，它有 25 項追平或勝過當時最好的模型。<Cite k="alphagenome" />
+
+**各種生物都讀的模型。** 2026 年 3 月發表的 Evo 2，用各類生物的 9 兆個鹼基對訓練，不用另外教，就能分辨 <GeneLink id="brca1">BRCA1</GeneLink> 哪些變異會讓基因失去功能。<Cite k="evo2" />
+
+## 醫師現在怎麼用：當線索，不當判決
+
+判斷一個變異會不會致病，醫學界有一套計分規則，要把家族資料、實驗結果、人群頻率和電腦預測一起算。電腦預測以前只能算最弱的一級證據。2025 年，負責校準的研究團隊檢查三個新工具，認為分數夠極端時，可以算到「強」的等級，不過有時只有少數變異達得到。<Cite k="calib-2025" />
+
+同一份研究也潑了冷水：照開發者自己建議的門檻來用，AlphaMissense 連最弱的一級都達不到；和舊工具相比，新工具的進步「頂多是小幅」。<Cite k="calib-2025" />
+
+放到真實門診更看得出差距。維也納等地的團隊用它判讀神經肌肉疾病病人的 66 個變異。已判定會致病的 45 個，它答對 69%；另外 21 個意義不明的，它也把 62% 說成有害。兩群的分數沒有明顯差別，<Cite k="nmd-2026" />所以光看分數，醫師還是不知道該相信哪一個。
+
+也有人直接問聊天機器人。2026 年 8 月發表的一項測試，請專家在不知道是哪個工具的情況下，替五種工具整理 40 個變異的結果打分數。工具之間差異很大，表現也明顯受文獻多寡影響。作者認為要有專家核對，才能用在研究和醫療。<Cite k="chatbot-2026" />
+
+## 哪些事還做不到
+
+- **預測一個人會怎樣。** DeepMind 說明，AlphaGenome 沒有針對個人基因體設計或驗證，只供研究，不能直接用在臨床；距離 10 萬個字母以外的遠方開關，也還抓不準。<Cite k="alphagenome-blog" />
+- **預測改動基因的後果。** 2025 年有研究比較七種深度學習模型，看誰能猜中改動一兩個基因後，細胞會怎麼變。沒有一個贏過簡單的做法，例如把兩個基因各自的影響直接相加。<Cite k="linear-2025" />
+- **對每個人一樣準。** 多數疾病風險模型的資料來自歐洲裔，用在其他族群會變差。台灣精準醫療計畫收集超過 56 萬人的資料，<Cite k="tpmi" />就是為了補這個洞。2025 年發表的結果顯示，用漢人資料可以建立自己的風險分數，在英國和美國的東亞裔身上也看到一致的結果。<Cite k="tpmi-prs" />
+
+這些限制不表示 AI 沒有用，而是提醒：新模型要和簡單的方法比，也要在真正的病人身上比。
+
+## 反過來，讓它寫新的序列
+
+會判斷「什麼寫法合理」，反過來就能寫。
+
+**基因編輯工具。** Profluent 的模型讀了超過 100 萬組 CRISPR 系統，寫出自然界沒有的剪刀。其中 OpenCRISPR-1 和常用的 Cas9 相差約 400 個胺基酸，在人類細胞裡剪得準不準、有沒有效，和 Cas9 相當或更好。<Cite k="opencrispr" />它目前是研究工具，不是治療。相關技術見 <TopicLink id="crispr-cas">CRISPR</TopicLink>。
+
+**整套基因體。** 2026 年 8 月，史丹佛等團隊讓模型寫出噬菌體的完整基因體。噬菌體是專門感染細菌的病毒，基因體很小，約 5,400 個字母、11 個基因。AI 給了 302 個候選，285 個合成得出來，16 個真的能感染並殺死細菌。<Cite k="ieee-phage" />把它們混在一起，可以很快克服大腸桿菌的抗性，<Cite k="phage-2026" />未來或許能對付抗藥性細菌，目前只在實驗室裡做過。不過另一組研究者分析，這 16 個和原本的範本平均約 97% 相同。<Cite k="ieee-phage" />離「從零創造生命」還差得遠。
+
+寫好的序列要變成實物，得靠 <TopicLink id="dna-synthesis">DNA 合成</TopicLink>。設計很快，驗證很花錢：研究者估計，光是合成這批候選的 DNA，照市價要 10 萬到 20 萬美元。<Cite k="ieee-phage" />
+
+## 開放，還是上鎖
+
+同一個模型能設計治療用的噬菌體，也有人擔心被用來設計有害的東西。Evo 2 的團隊選擇全部公開，但訓練時拿掉會感染人類和其他真核生物的病毒。測試顯示，模型對這類病毒的預測確實變差。他們也承認，別人之後再加資料訓練，可能繞過這道限制。<Cite k="evo2" />
+
+再好的設計，也要變成實體的 DNA 才有作用，所以研究者把合成廠商看成最重要的關卡，並修補篩查工具，讓它認得出 AI 改寫過的序列。<Cite k="screen-2025" />至於模型本身要不要管，還沒有定論。歐盟的《生技法》草案打算成立顧問小組，把有風險的模型轉給人工智慧法的專家小組處理。<Cite k="sipri-2026" />

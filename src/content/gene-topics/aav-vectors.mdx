@@ -1,0 +1,456 @@
+---
+title: AAV 與病毒載體製造
+titleEn: AAV and viral vector manufacturing
+part: tech
+order: 33
+tagline: 把病毒掏空、裝進基因，再大量做出來
+description: AAV 是體內基因治療最常用的運輸工具，外殼只有 25 奈米，裝得下約 4,700 個 DNA 字母。這頁說明病毒載體有哪幾種、工廠怎麼做、為什麼貴、審查常卡在哪裡，以及台灣的製造現況。
+keyFacts:
+- label: AAV 的直徑
+  value: 25 奈米
+  asOf: "2020"
+  src: aav-immune
+  basis: study
+- label: AAV 裝得下的長度
+  value: 約 4,700 個 DNA 字母
+  asOf: "2020"
+  src: aav-immune
+  basis: study
+  note: 寫成 4.7 kb
+- label: 空殼的比例
+  value: 有時超過 90%
+  asOf: "2025"
+  src: aav-empty
+  basis: study
+  note: 指剛做出來、還沒純化時，沒裝到基因的外殼
+- label: 高劑量產品一批能做的份數
+  value: 可能只有 10 份
+  asOf: "2023-11-15"
+  src: capacity-2023
+  basis: estimate
+  note: 業界專欄依當時的產量推估，其他產品約數百份
+- label: 美國核准過的 AAV 基因治療
+  value: 11 種
+  asOf: "2026-12-22"
+  src: fda-list
+  basis: official
+  note: 本站依 FDA 清單上的學名計算；Zolgensma 和 Itvisma 是同一種載體、兩種打法，分開算
+milestones:
+- year: "1965"
+  text: 研究者在腺病毒樣本裡發現一種小顆粒，要和腺病毒一起才能繁殖。這就是 AAV。
+  src:
+  - aav-1965
+- year: "2017"
+  text: 美國核准 Luxturna，把 AAV 打進眼睛，治療一種遺傳性視網膜疾病。
+  src:
+  - fda-luxturna
+- year: "2019"
+  text: 美國核准 Zolgensma，把 AAV 打進血管，治療脊髓性肌肉萎縮症。
+  src:
+  - fda-zolgensma
+- year: "2025-07"
+  text: FDA 退回 UX111 的申請，提出的問題之一是製造與品質管制。
+  src:
+  - fayuvi-history
+- year: "2025-10"
+  text: OXB 以 450 萬美元買下美國一座 FDA 核可過的病毒載體工廠。
+  src:
+  - oxb-durham
+- year: "2026-04"
+  text: 美國加速核准 Otarmeni，治療一種遺傳性聽損，用兩顆 AAV 分裝一個基因。
+  src:
+  - fda-otarmeni
+- year: "2026-09"
+  text: UX111 補件後獲得美國核准，商品名 Fayuvi。
+  src:
+  - fayuvi-history
+- year: "2026-11"
+  text: FDA 公布 AAV 載體插進致癌基因附近的案例，正在調查。
+  src:
+  - fda-zolgensma
+players:
+- company: novartis
+  name: 諾華
+  text: Zolgensma 由集團自己在美國的工廠生產原料藥與成品。
+  src:
+  - tfda-licences
+- name: OXB（Oxford Biomedica）
+  text: 英國的病毒載體代工廠，做慢病毒、AAV 和腺病毒，2026 年上半年營收 7,980 萬英鎊。
+  src:
+  - oxb-h1
+- name: Genezen
+  text: 美國代工廠，替 CSL 生產 B 型血友病的 Hemgenix。
+  src:
+  - genezen-2026
+  - tfda-licences
+- company: sartorius
+  name: 賽多利斯
+  text: 供應病毒載體工廠的設備和耗材。
+  src:
+  - sartorius-aav
+- name: 啟弘生技
+  text: 2016 年從生物技術開發中心獨立出來，提供病毒載體代工與安全性檢測。
+  src:
+  - tfbs-2026
+- name: 台灣生物醫藥製造公司（TBMC）
+  text: 竹北廠 2026 年啟用，可配置 200 公升的病毒載體或生物藥產能。
+  src:
+  - tbmc-2026
+genes:
+- smn1
+- rpe65
+- ddc
+- f9
+- dmd
+drugs:
+- onasemnogene-abeparvovec
+- eladocagene-exuparvovec
+conditions:
+- spinal-muscular-atrophy
+- aadc-deficiency
+- hemophilia
+- retinitis-pigmentosa
+- duchenne-muscular-dystrophy
+- hearing-loss
+- mucopolysaccharidosis
+related:
+- gene-therapy
+- lipid-nanoparticles
+- car-t-engineering
+- gene-therapy-price
+- gene-regulation
+- crispr-cas
+plates:
+- gene-delivery
+glossary:
+- gene-therapy
+- aav-vector
+- gene
+- dna
+- plasmid
+- cell-line
+- bioreactor
+- purification
+- cdmo
+sources:
+- key: fda-list
+  title: Approved Cellular and Gene Therapy Products
+  publisher: 美國 FDA
+  url: https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products
+  type: regulator
+  lang: en
+  published: "2026-12-22"
+  accessed: "2026-12-25"
+- key: tfda-licences
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: 用成分英文名查詢；註銷日期看「註銷日期」欄，製造廠看「製造商名稱」與「製程」欄。
+- key: fda-zolgensma
+  title: FDA Investigating Serious Risk of Malignancy Linked to Zolgensma Gene Therapy
+  publisher: 美國 FDA
+  url: https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-investigating-serious-risk-malignancy-linked-zolgensma-gene-therapy
+  type: regulator
+  lang: en
+  published: "2026-11-06"
+  accessed: "2026-12-25"
+- key: fda-genglycos
+  title: FDA Approves First Therapy for Patients aged 8 years and older with Glycogen Storage Disease Type Ia
+  publisher: 美國 FDA
+  url: https://www.fda.gov/news-events/press-announcements/fda-approves-first-therapy-patients-aged-8-years-and-older-glycogen-storage-disease-type-ia
+  type: regulator
+  lang: en
+  published: "2026-08-19"
+  accessed: "2026-12-25"
+- key: fda-otarmeni
+  title: FDA Approves First-Ever Gene Therapy for Treatment of Genetic Hearing Loss Under National Priority Voucher Program
+  publisher: 美國 FDA
+  url: https://www.fda.gov/news-events/press-announcements/fda-approves-first-ever-gene-therapy-treatment-genetic-hearing-loss-under-national-priority-voucher
+  type: regulator
+  lang: en
+  published: "2026-04-23"
+  accessed: "2026-12-25"
+- key: fda-luxturna
+  title: LUXTURNA
+  publisher: 美國 FDA
+  url: https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/luxturna
+  type: regulator
+  lang: en
+  published: "2022-06-09"
+  accessed: "2026-12-25"
+- key: vyjuvek-label
+  title: openFDA：Vyjuvek 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22VYJUVEK%22&limit=1
+  type: regulator
+  lang: en
+  accessed: "2026-12-25"
+- key: papzimeos-label
+  title: openFDA：Papzimeos 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22PAPZIMEOS%22&limit=1
+  type: regulator
+  lang: en
+  accessed: "2026-12-25"
+- key: mohw-aadc
+  title: 守護最脆弱的生命 健保通過AADC基因療法新藥
+  publisher: 衛生福利部中央健康保險署
+  url: https://www.mohw.gov.tw/cp-7175-83566-1.html
+  type: government
+  lang: zh-TW
+  published: "2025-08-21"
+  accessed: "2026-12-25"
+- key: kj-2025
+  title: Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease
+  publisher: New England Journal of Medicine
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12713542/
+  type: paper
+  lang: en
+  published: "2025-06-12"
+  accessed: "2026-12-25"
+  note: 以 NCBI 官方 API（E-utilities）讀取全文。
+- key: aav-immune
+  title: Human Immune Responses to Adeno-Associated Virus (AAV) Vectors
+  publisher: Frontiers in Immunology
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7181373/
+  type: paper
+  lang: en
+  published: "2020"
+  accessed: "2026-12-25"
+  note: 以 NCBI 官方 API（E-utilities）讀取全文。
+- key: aav-255
+  title: "rAAV immunogenicity, toxicity, and durability in 255 clinical trials: A meta-analysis"
+  publisher: Frontiers in Immunology
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9647052/
+  type: paper
+  lang: en
+  published: "2022-10-27"
+  accessed: "2026-12-25"
+  note: 以 NCBI 官方 API（E-utilities）讀取全文。
+- key: aav-lethal
+  title: Lethal immunotoxicity in high-dose systemic AAV therapy
+  publisher: Molecular Therapy（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/37822079/
+  type: paper
+  lang: en
+  published: "2023-11-01"
+  accessed: "2026-12-25"
+  note: 只讀到摘要。
+- key: aav-making
+  title: "Advancing AAV vector manufacturing: challenges, innovations, and future directions for gene therapy"
+  publisher: Frontiers in Molecular Medicine
+  url: https://www.frontiersin.org/journals/molecular-medicine/articles/10.3389/fmmed.2025.1709095/full
+  type: paper
+  lang: en
+  published: "2025"
+  accessed: "2026-12-25"
+- key: lenti-2021
+  title: Lentiviral Vector Bioprocessing
+  publisher: Viruses
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7916122/
+  type: paper
+  lang: en
+  published: "2021-02-09"
+  accessed: "2026-12-25"
+  note: 以 NCBI 官方 API（E-utilities）讀取全文。
+- key: lnp-review
+  title: "Overcoming hepatic tropism: Precision engineering of lipid nanoparticles for extrahepatic RNA delivery"
+  publisher: Materials Today Bio
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13528380/
+  type: paper
+  lang: en
+  published: "2026-08-18"
+  accessed: "2026-12-25"
+  note: 以 NCBI 官方 API（E-utilities）讀取全文。
+- key: mrna-making
+  title: "Enabling mRNA Therapeutics: Current Landscape and Challenges in Manufacturing"
+  publisher: Biomolecules
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10604719/
+  type: paper
+  lang: en
+  published: "2023-10-09"
+  accessed: "2026-12-25"
+  note: 以 NCBI 官方 API（E-utilities）讀取全文。
+- key: fayuvi-history
+  title: FDA Approves UX111, First Gene Therapy for Pediatric Sanfilippo Syndrome Type A
+  publisher: NeurologyLive
+  url: https://www.neurologylive.com/view/fda-approves-ux111-first-gene-therapy-sanfilippo-syndrome-type-a
+  type: news
+  lang: en
+  published: "2026-09-17"
+  accessed: "2026-12-25"
+- key: capacity-2023
+  title: Building AAV Manufacturing Capacity For Large Patient Diseases
+  publisher: Bioprocess Online
+  url: https://www.bioprocessonline.com/doc/building-aav-manufacturing-capacity-for-large-patient-diseases-0001
+  type: news
+  lang: en
+  published: "2023-11-15"
+  accessed: "2026-12-25"
+  note: 業界人士專欄。
+- key: aav-empty
+  title: Chronologically distributed transfection improves AAV2 and AAV2/8 capsid filling and reveals assembly schedule divergence
+  publisher: Molecular Therapy Methods & Clinical Development
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12554105/
+  type: paper
+  lang: en
+  published: "2025"
+  accessed: "2026-12-25"
+  note: 以 NCBI 官方 API（E-utilities）讀取全文。
+- key: sartorius-aav
+  title: "A Roadmap for the Future of AAV Manufacturing: Safe, Scalable, and Cost-Effective"
+  publisher: Sartorius
+  url: https://www.sartorius.com/en/knowledge/science-snippets/article-a-roadmap-for-the-future-of-aav-manufacturing-safe-scalable-and-cost-effective--1809482
+  type: company-site
+  lang: en
+  published: "2026-04-12"
+  accessed: "2026-12-25"
+- key: oxb-h1
+  title: Interim results for the six months ended 30 June 2026
+  publisher: Oxford Biomedica（OXB）
+  url: https://www.investegate.co.uk/announcement/rns/oxford-biomedica--oxb/interim-results/9783229
+  type: filing
+  lang: en
+  published: "2026-09-22"
+  accessed: "2026-12-25"
+- key: oxb-durham
+  title: Oxford Biomedica Acquires Viral Vector Facility in North Carolina for $4.5M
+  publisher: PharmaSource
+  url: https://pharmasource.global/content/news/cdmo-news/oxford-biomedica-acquires-viral-vector-facility-in-north-carolina-for-4-5m/
+  type: news
+  lang: en
+  published: "2025-10-07"
+  accessed: "2026-12-25"
+- key: genezen-2026
+  title: Viral Vector CDMO Genezen Joins Franklin Biolabs in Gene Therapy Pact
+  publisher: BioPharm International
+  url: https://www.biopharminternational.com/view/viral-vector-cdmo-genezen-franklin-biolabs-gene-therapy-pact
+  type: news
+  lang: en
+  published: "2026-12-09"
+  accessed: "2026-12-25"
+- key: tfbs-2026
+  title: 啟弘十週年與日本新加坡結盟，布網亞太基因治療市場
+  publisher: GeneOnline News 基因線上
+  url: https://geneonline.news/tfbs-bioscience-apac-strategy-on-gene-therapy-conference-007-oct-2026/
+  type: news
+  lang: zh-TW
+  published: "2026-10-15"
+  accessed: "2026-12-25"
+- key: tbmc-2026
+  title: 生醫國家隊 TBMC 竹北廠正式啟用 年產1,300萬劑mRNA疫苗
+  publisher: 經濟日報（聯合新聞網）
+  url: https://udn.com/news/story/7241/9406815
+  type: news
+  lang: zh-TW
+  published: "2026-03-27"
+  accessed: "2026-12-25"
+- key: otof-2019
+  title: Dual AAV-mediated gene therapy restores hearing in a DFNB9 mouse model
+  publisher: Proceedings of the National Academy of Sciences
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6410774/
+  type: paper
+  lang: en
+  published: "2019-03-05"
+  accessed: "2026-12-25"
+  note: 以 NCBI 官方 API（E-utilities）讀取全文。
+- key: aav-1965
+  title: Adenovirus-associated defective virus particles
+  publisher: Science（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/14325163/
+  type: paper
+  lang: en
+  published: "1965-08-13"
+  accessed: "2026-12-25"
+  note: 只讀到摘要。
+- key: vectors-2021
+  title: Viral vector platforms within the gene therapy landscape
+  publisher: Signal Transduction and Targeted Therapy
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7868676/
+  type: paper
+  lang: en
+  published: "2021-02-08"
+  accessed: "2026-12-25"
+  note: 以 NCBI 官方 API（E-utilities）讀取全文。
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: gene-writer-7
+  checkedBy: gene-checker-7
+  checkedOn: "2026-12-25"
+  notes: 逐一打開來源核對；補 Otarmeni 加速核准、兩個研發中療法的插入致癌案例、OXB 毛利率下降的原因，統一「單純疱疹」用字，並改順比喻與句子。
+---
+
+## 先說結論
+
+體內<Term id="gene-therapy">基因治療</Term>最常用的運輸工具，是一種叫 <Term id="aav-vector">AAV</Term>（腺相關病毒）的小病毒。把病毒自己的基因拿掉，換上治療用的<Term id="gene">基因</Term>，它就變成送貨車。美國核准過的 AAV 產品有 11 種，<Cite k="fda-list" />但它有三個難處：裝得少、做得慢、用量大時身體會激烈反應。所以工廠的製程，和藥本身的設計一樣重要。
+
+<Callout type="analogy" title="只收小包裹的快遞">
+AAV 像一種只收小包裹的快遞，不同車型熟悉不同的地區。它的箱子很小，而且工廠剛做出來的箱子，有很多是空的。收件人的警衛如果認得這家快遞，還會把它擋在門外。
+</Callout>
+
+## 先認識這顆病毒
+
+AAV 只有 25 奈米大，外殼裡是一條單股 <Term id="dna">DNA</Term>，長度約 4.7 kb（kb 是一千個 DNA 字母）。它自己不能繁殖，要靠腺病毒等病毒幫忙。<Cite k="aav-immune" />外殼有很多型，偏好的組織不同，<Cite k="aav-immune" />所以產品會依照目的地選外殼。例如 Fayuvi 用 AAV9，治療的是腦部退化的病；<Cite k="fayuvi-history" />Genglycos 用 AAV8，送到肝臟。<Cite k="fda-genglycos" />
+
+基因太長怎麼辦？聽力基因 OTOF 約 6 kb，一顆裝不下。研究者把它切成前後兩半，裝進兩顆 AAV，進到細胞後再接起來。<Cite k="otof-2019" />2026 年核准的 Otarmeni 就是用兩個載體一起送。<Cite k="fda-otarmeni" />
+
+AAV 不是唯一的選擇：
+
+| 載體 | 裝得下多少 | 會插進染色體嗎 | 用在哪裡 |
+|---|---|---|---|
+| AAV | 約 4.7 kb<Cite k="aav-immune" /> | 大多不會<Cite k="aav-255" /> | 直接送進眼睛、肝臟、神經、肌肉 |
+| 慢病毒 | 最多約 11 kb | 會<Cite k="lenti-2021" /> | 在體外改造造血幹細胞和 T 細胞 |
+| 腺病毒 | 最多約 36 kb | 不會<Cite k="vectors-2021" /> | 刻意激起免疫反應，例如治療反覆長出的呼吸道乳突瘤的 Papzimeos<Cite k="papzimeos-label" /> |
+
+也有人改造單純疱疹病毒，例如塗在皮膚傷口上、治療一種遺傳性水疱症（泡泡龍）的 Vyjuvek。<Cite k="vyjuvek-label" />慢病毒的用途見<TopicLink id="car-t-engineering" />，不用病毒的方法見<TopicLink id="lipid-nanoparticles" />。
+
+## 工廠裡一步一步怎麼做
+
+<FlowSteps title="一批 AAV 的製造流程" steps={[{ title: "備質體", detail: "養細菌，做出三種環狀 DNA" }, { title: "養細胞", detail: "放大到生物反應器" }, { title: "轉染", detail: "把質體送進細胞，等兩三天" }, { title: "收成", detail: "打破細胞，放出病毒顆粒" }, { title: "純化", detail: "去掉雜質和空殼" }, { title: "檢驗分裝", detail: "測安全、強度與純度" }]} caption="依 2025 年製程回顧論文整理" />
+
+三種<Term id="plasmid">質體</Term>各帶一樣東西：治療用的基因、做外殼的指令，還有幫忙繁殖的零件。最常用的工廠是人類的 HEK293 <Term id="cell-line">細胞株</Term>，在<Term id="bioreactor">生物反應器</Term>裡養大，再把質體送進去。<Cite k="aav-making" />2022 年一份整理 255 項試驗的研究發現，有公布做法的試驗裡，63% 用這種方法，18% 改用昆蟲細胞。<Cite k="aav-255" />
+
+## 最難的三件事
+
+**空殼。** 細胞做出來的外殼，很多沒有裝到基因，有時超過九成。空殼沒有治療作用，卻會占掉產能、刺激免疫反應，還會和裝了基因的外殼搶細胞的入口。<Cite k="aav-empty" />空殼和實殼差在密度和表面電荷，要用超高速離心或離子交換層析慢慢分開，所以<Term id="purification">純化</Term>很費工。<Cite k="aav-making" />
+
+**產量。** 有些全身給藥的療法，病人體內平均每個細胞要分到約 200 顆載體。2023 年一篇業界專欄推算，當時一批只能做幾百份，高劑量的產品可能只有 10 份。<Cite k="capacity-2023" />病人少、每批份數少，成本就很難分攤。
+
+**每次都要一樣。** 三種質體進到每個細胞的比例不一定相同，批次之間會有差別。<Cite k="aav-making" />主管機關要看到每一批都合格。前面提到的 Fayuvi（當時代號 UX111）就是例子：FDA 在 2025 年 7 月退回申請，理由包括製造和品質管制，也要求更多長期資料。公司 2026 年 1 月重新送件，9 月才獲准，比原訂的審查期限晚了 13 個月。<Cite k="fayuvi-history" />
+
+## 用得多，風險也跟著來
+
+高劑量全身給藥後，曾有人因肝、腎、心或肺衰竭而死亡，身體對載體的免疫反應是重要原因。<Cite k="aav-lethal" />上面那份 255 項試驗的研究，在 8 項試驗裡找到 11 例死亡。作者提醒，多數案例還不清楚是不是載體造成。<Cite k="aav-255" />
+
+另一個風險是插入。FDA 在 2026 年 11 月指出，Zolgensma 有兩例腫瘤，證實載體 DNA 插在致癌基因 GLI1 旁邊或裡面；另外兩個研發中的 AAV 療法，也各有一例載體插入後引發腫瘤的報告。<Cite k="fda-zolgensma" />
+
+抗體也會擋路。三到六成的人本來就有能中和 AAV 的抗體。<Cite k="aav-immune" />台灣核准 Hemgenix 時，就規定病人對 AAV5 的抗體要低於一定濃度。<Cite k="tfda-licences" />
+
+## 誰在做，台灣在哪裡
+
+代工廠的日子不一定好過。OXB 在 2025 年 10 月買下美國北卡羅來納州一座商業規模、通過 FDA 審查的工廠，只花了 450 萬美元。<Cite k="oxb-durham" />這座廠 2026 年已經上線。OXB 同年上半年營收成長 9%，但毛利率從 43% 降到 37%，公司說和產品、客戶的組合有關。<Cite k="oxb-h1" />
+
+台灣目前有四種 AAV 基因治療的有效許可證，原料藥和成品的製造廠都在國外：<Cite k="tfda-licences" />
+
+| 產品 | 用途 | 原料藥製造廠 |
+|---|---|---|
+| Zolgensma | 脊髓性肌肉萎縮症 | 諾華旗下的美國工廠 |
+| Luxturna | RPE65 基因造成的視網膜疾病 | Spark（美國） |
+| Upstaza | AADC 缺乏症 | MassBiologics（美國） |
+| Hemgenix | B 型血友病 | Genezen（美國） |
+
+Upstaza 的研發有台大醫院參與，<Cite k="mohw-aadc" />生產卻在美國。前面提到的 Fayuvi、Genglycos 和 Otarmeni，台灣都還沒有核准。<Cite k="tfda-licences" />
+
+本地的代工廠正在補這一段。啟弘生技 2026 年 10 月和日本 ONODERA GT Pharma 簽約，替對方的 AAV 產品做<Term id="cdmo">委託開發與製造</Term>，對象包括巴金森氏症和漸凍症。<Cite k="tfbs-2026" />TBMC 的竹北廠在 2026 年 3 月啟用，可以依需求配置 200 公升的病毒載體產能。<Cite k="tbmc-2026" />這些都還在代工與研發階段，不等於有台灣製造的 AAV 藥上市。
+
+## 下一步
+
+- **每個細胞多做一點。** 把三種質體併成一種，產量約可增加 2 到 4 倍；建立自己就會生產載體的細胞株，可以少用甚至不用質體。<Cite k="aav-making" />
+- **每個病人少用一點。** 改良外殼，讓它更會找到目標組織。用的顆粒少了，安全風險和製造壓力會一起下降。<Cite k="sartorius-aav" />
+- **不用病毒。** 有些工作可以交給脂質奈米粒，由它送 mRNA。mRNA 在試管裡合成，不必靠細胞生產，<Cite k="mrna-making" />也有同一個病人用過兩次的例子。<Cite k="kj-2025" />代價是它主要跑到肝臟，要去別的地方還很難。<Cite k="lnp-review" />
