@@ -1,78 +1,177 @@
 ---
 /**
- * GLP-1 怎麼作用: a torso with the gut that releases GLP-1 and the three places it acts on, plus a bar that compares how
- * long the natural hormone and a modified drug last. Organs are simplified shapes, not anatomy.
+ * GLP-1 藥怎麼作用. In the middle the glass body; round it four magnifiers that show the scenes of steps 1–4 small. A step moves into its
+ * scene, which lies exactly where its magnifier was. Steps 5–7 are molecules true to scale. Every scene is drawn in its own 1200 × 675
+ * frame. Models: shapes/glp1-{organs,tissue,mol}.mjs, cameras and colours: shapes/glp1-views.mjs → views/glp1-action.json.
  */
+import type { ImageMetadata } from 'astro';
+import Stage, { type StageLabel } from '../Stage.astro';
+import { seeded } from '../library';
+
 interface Props {
   height?: 'normal' | 'hero' | undefined;
 }
-const cards = [
-  { on: '1', n: 1, hue: 'providers', title: '小腸：放出訊號', text: '吃進食物後，小腸的細胞把 GLP-1 放進血液。' },
-  { on: '2', n: 2, hue: 'cdmo', title: '胰臟：調整血糖', text: '血糖偏高時，讓胰島素多一點、升糖素少一點。' },
-  { on: '3', n: 3, hue: 'pharma', title: '胃：慢一點排空', text: '食物在胃裡留得比較久，血糖上升得比較慢。' },
-  { on: '3', n: 4, hue: 'research-tools', title: '大腦：吃飽了', text: '作用在管食慾的區域，讓人比較早覺得飽。' },
+const pics = import.meta.glob<{ default: ImageMetadata }>('../../../assets/anatomy/gl-*.avif', { eager: true });
+type Pt = readonly [number, number];
+type Box = readonly [number, number, number, number];
+type Cam = readonly [number, number, number];
+type Spot = readonly [number, number, number];
+const f = (n: number) => +n.toFixed(1);
+const photo = (id: string, [x, y, w, h]: Box) => (['light', 'dark'] as const).map((t) => `<image href="${pics[`../../../assets/anatomy/gl-${id}-${t}.avif`]!.default.src}" x="${f(x)}" y="${f(y)}" width="${f(w)}" height="${f(h)}" class="only-${t}"/>`).join('');
+
+/* ── where the scenes lie: x, y, scale of a 1200 × 675 frame ── */
+const GUT: Spot = [-15, 345, 0.38], ISLET: Spot = [13, 42, 0.32], STOMACH: Spot = [779, 348, 0.385], BRAIN: Spot = [767, 38, 0.34], DOCK: Spot = [150, 100, 0.1], LAST: Spot = [540, 220, 0.1], NEW: Spot = [170, 110, 0.1];
+const cam = ([a, b, s]: Spot, x = 0, y = 0, w = 1200): Cam => [f(a + x * s), f(b + y * s), f(w * s)];
+const CAMS: Cam[] = [[0, 0, 1200], cam(GUT), cam(ISLET), cam(STOMACH), cam(BRAIN), cam(DOCK), cam(LAST), cam(NEW), [70, 105, 1010]];
+const NARROW: Cam[] = [[262, 0, 676], cam(GUT, 196, 10, 720), cam(ISLET, 220, -40, 760), cam(STOMACH, 205, -112, 896), cam(BRAIN, 160, -80, 840), cam(DOCK, 290, -90, 720), cam(LAST, 20, -160, 1080), cam(NEW, 0, -150, 980), [262, 0, 676]];
+const c = (i: number, x: number, y: number): Pt => { const [a, b, s] = CAMS[i]!; return [f(a + (s * x) / 100), f(b + (s * 0.5625 * y) / 100)]; };
+const m = (i: number, x: number, y: number): Pt => { const [a, b, s] = NARROW[i]!; return [f(a + (s * x) / 100), f(b + (s * y) / 100)]; };
+const inn = ([x, y, s]: Spot, a: number, b: number): Pt => [f(x + a * s), f(y + b * s)];
+
+/* ── pieces ── */
+const TALL: Box = [0, -112.5, 1200, 900], SQUARE: Box = [0, -262.5, 1200, 1200], ALL = 'x="-900" y="-900" width="3000" height="2500"';
+const dive = (step: number, [x, y, s]: Spot, body: string) => `<g class="gl__t gl__s${step}"><g transform="translate(${x} ${y}) scale(${s})">${body}</g></g>`;
+/** where something goes: dashed line with a head */
+const go = (p: Pt[], cls = '', head = 13) => {
+  const b = p.at(-1)!, a = p.at(-2)!, d = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, [u, v] = [(b[0] - a[0]) / d, (b[1] - a[1]) / d], q = (s: number) => `${f(b[0] - head * (u - s * v * 0.62))} ${f(b[1] - head * (v + s * u * 0.62))}`;
+  const line = `M${p[0]!.join(' ')}${p.slice(1).map((z, i) => { const o = p[i - 1] ?? p[i]!, s = p[i]!, t = p[i + 2] ?? z; return `C${[s[0] + (z[0] - o[0]) / 6, s[1] + (z[1] - o[1]) / 6, z[0] - (t[0] - s[0]) / 6, z[1] - (t[1] - s[1]) / 6, ...z].map(Math.round).join(' ')}`; }).join('')}`, tip = `M${q(1)}L${b.join(' ')}L${q(-1)}`;
+  return `<g class="gl__move ${cls}"><path d="${line}${tip}" class="gl__case"/><path d="${line}" class="flow gl__go"/><path d="${tip}" class="gl__tip"/></g>`;
+};
+let n = 0;
+/** a round magnifier round 0, 0; one place for the wide frame, one (with a scale) for phones; the cone starts at `from` */
+const lens = (r: number, wide: Pt, phone: Pt, ps: number, from: Pt | undefined, body: string) => {
+  const id = `gl-l${n++}`, cone = (q: Pt, k: number, w: string) => { if (!from) return ''; const dx = q[0] - from[0], dy = q[1] - from[1], d = Math.hypot(dx, dy), R = r * k * 0.97; return `<path d="M${from.join(' ')}L${f(q[0] - (dy / d) * R)} ${f(q[1] + (dx / d) * R)}L${f(q[0] + (dy / d) * R)} ${f(q[1] - (dx / d) * R)}Z" class="gl__cone ${w}"/>`; };
+  return `${cone(wide, 1, 'gl__wide')}${cone(phone, ps, 'gl__slim')}<g class="gl__lens" style="--x:${wide[0]}px;--y:${wide[1]}px;--nx:${phone[0]}px;--ny:${phone[1]}px;--s:${ps}"><clipPath id="${id}"><circle r="${r}"/></clipPath><circle r="${r}" class="gl__rim"/><g clip-path="url(#${id})">${body}</g></g>`;
+};
+/** what a magnifier of the overview shows: the scene itself, lying where the step will find it */
+const small = (id: string, [x, y, s]: Spot, at: Pt, [a, b, w, h]: Box = TALL) => photo(id, [x + a * s - at[0], y + b * s - at[1], w * s, h * s]);
+
+/* ── overview ── */
+const BODY: Box = [355, 0, 490, 676.5], A: Record<'gut' | 'islet' | 'stomach' | 'brain', Pt> = { gut: [190, 470], islet: [205, 150], stomach: [1010, 478], brain: [985, 150] };
+const body = photo('body', BODY), ring = (x: number, y: number, r: number) => `<circle cx="${x}" cy="${y}" r="${r}" class="gl__ring"/>`;
+const first = `<g class="gl__t gl__s0">${body}${lens(165, A.gut, [364, 568], 0.6, [560, 590], small('gut', GUT, A.gut))}${lens(135, A.islet, [364, 112], 0.72, [580, 490], small('islet', ISLET, A.islet))}${lens(165, A.stomach, [838, 568], 0.6, [664, 440], small('stomach', STOMACH, A.stomach))}${lens(140, A.brain, [836, 112], 0.7, [640, 72], small('brain', BRAIN, A.brain))}
+${go([[604, 566], [626, 520], [616, 420], [598, 330], [592, 220], [600, 118]], '', 12)}${go([[590, 566], [574, 538], [580, 502]], '', 10)}${go([[624, 566], [664, 530], [668, 470]], '', 10)}</g>`;
+
+/* ── 1 gut · 2 pancreas · 3 stomach · 4 brain ── */
+const gut = dive(1, GUT, `<rect ${ALL} class="gl__lumen"/>${photo('gut', TALL)}${go([[826, 200], [806, 300], [762, 378]], 'gl__eat', 16)}${go([[552, 470], [545, 560], [548, 660]], '', 16)}`);
+const islet = dive(2, ISLET, `${photo('islet', TALL)}<path d="M600 -112V244M600 424V788" class="gl__split"/>${go([[60, 392], [220, 398], [400, 372], [520, 340]], 'gl__blood', 16)}`);
+const stomach = dive(3, STOMACH, `<rect ${ALL} class="gl__room"/>${photo('stomach', TALL)}<path d="M744 296C800 286 960 292 1030 302" class="gl__case gl__wideline"/><path d="M744 296C800 286 960 292 1030 302" class="gl__level"/>${go([[882, 96], [882, 270]], 'gl__down', 18)}${go([[560, 414], [500, 376], [420, 336], [346, 372]], '', 14)}`);
+const brain = dive(4, BRAIN, `<rect ${ALL} class="gl__room"/>${photo('brain', TALL)}<circle cx="693" cy="610" r="34" class="gl__ring"/>${go([[560, 840], [590, 740], [654, 648]], 'gl__blood', 16)}${go([[690, 566], [672, 480], [640, 412], [592, 374]], 'gl__nerve', 16)}`);
+
+/* ── 5 · on the receptor ── */
+const water = '<path d="M-900 400H2100V1600H-900Z" class="gl__cell"/>';
+const dock = dive(5, DOCK, `<rect ${ALL} class="gl__plasma"/>${water}${photo('dock', TALL)}${go([[420, -60], [500, 40], [572, 130]], 'gl__drug', 18)}${go([[470, 512], [446, 580], [396, 636]], '', 18)}`);
+
+/* ── 6 · minutes and days ── */
+const rnd = seeded(5), POT: ReadonlyArray<Pt> = Array.from({ length: 32 }, (_, i) => [Math.round(((i % 8) - 3.5) * 11.4 + 5 * (rnd() - 0.5)), Math.round((Math.floor(i / 8) - 1.5) * 19 + 8 * (rnd() - 0.5))] as Pt).map((p) => [p, rnd()] as const).sort((a, b) => a[1] - b[1]).map(([p]) => p);
+const dots = (L: ReadonlyArray<Pt>, cls: string) => `<path d="${L.map((p) => `M${p.join(' ')}h.01`).join('')}" class="${cls}"/>`;
+const pots = [16, 8, 4, 2].map((k, i) => `<g transform="translate(${i * 150} 0)"><rect x="-54" y="-49" width="108" height="98" rx="20" class="gl__pot"/>${dots(POT.slice(0, k), 'gl__blue')}${i ? '<path d="M-86 -9l10 9l-10 9" class="gl__next"/>' : dots(POT.slice(16), 'gl__gold')}</g>`).join('');
+const last = dive(6, LAST, `<rect ${ALL} class="gl__plasma"/>${photo('last', SQUARE)}<g class="gl__snip"><path d="M268 338L302 250M296 338L262 250"/><circle cx="258" cy="236" r="14"/><circle cx="306" cy="236" r="14"/></g><g class="gl__lens" style="--x:380px;--y:602px;--nx:330px;--ny:838px;--s:1.12"><rect x="-74" y="-64" width="598" height="128" rx="28" class="gl__tray"/>${pots}</g>`);
+
+/* ── 7 · more switches, or a tablet ── */
+const more = dive(7, NEW, `<rect ${ALL} class="gl__plasma"/><path d="M-900 330H2100V1600H-900Z" class="gl__cell"/>${photo('new', SQUARE)}${lens(150, [1040, 440], [790, 672], 0.98, undefined, `<circle r="150" class="gl__deep"/>${photo('pill', [-150, -150, 300, 300])}`)}${lens(78, [1040, 128], [580, 742], 0.9, undefined, photo('tablet', [-66, -48, 132, 96]))}<g class="gl__wide">${go([[1040, 216], [1040, 280]], 'gl__drug', 15)}</g>`);
+
+/* ── 8 · side effects ── */
+const round = (id: string, r: number) => photo(id, [-r, -r, r * 2, r * 2]);
+const harm = `<g class="gl__t gl__s8">${body}${lens(100, [222, 240], [356, 122], 0.84, [586, 204], round('thyroid', 101))}${lens(112, [222, 512], [362, 520], 0.8, [572, 486], round('bile', 113))}${lens(122, [946, 330], [838, 296], 0.72, [664, 440], photo('stomach', [-196, -150, 400, 300]))}${ring(600, 204, 24)}${ring(586, 486, 38)}${ring(640, 440, 46)}</g>`;
+
+const lab = (on: number, t: string, s: string, place: Pt, to?: Pt, phone?: Pt | '', w?: number): StageLabel => ({ t, ...(s && { s }), at: c(on, ...place), ...(to && { to }), ...(phone ? { atNarrow: m(on, ...phone) } : phone === '' ? { narrow: '' } : {}), side: 'c', look: 'chip', show: `${on}`, ...(w && { w }) });
+const labels: StageLabel[] = [
+  lab(0, '腸道', '吃飯後放出 GLP-1', [16, 93], undefined, [17, 65]),
+  lab(0, '胰臟', '調整血糖', [17, 5], undefined, [15, 35]),
+  lab(0, '胃', '慢一點排空', [84, 95], undefined, [85, 65]),
+  lab(0, '大腦', '覺得飽了', [82, 5], undefined, [85, 35]),
+
+  lab(1, '腸道裡的養分', '糖、脂肪、蛋白質的碎片', [84, 12], undefined, [78, 7], 14),
+  lab(1, 'L 細胞', '頂端碰到養分，底部放出荷爾蒙', [77, 52], inn(GUT, 700, 420), [79, 62], 9),
+  lab(1, 'GLP-1', '走進血管', [30, 74], inn(GUT, 552, 520), [36, 78]),
+  lab(1, '絨毛', '縱向剖開', [9, 22], inn(GUT, 190, 230), ''),
+
+  lab(2, '血糖高', '白色六角形是葡萄糖', [25, 8], undefined, [25, 7], 12),
+  lab(2, '血糖不高', '胰島素留在細胞裡', [76, 8], undefined, [76, 7], 12),
+  lab(2, 'β 細胞', '放出胰島素', [15, 91], inn(ISLET, 280, 480), [17, 90]),
+  lab(2, 'α 細胞', '升糖素放得少', [41, 91], inn(ISLET, 455, 545), [44, 92]),
+  lab(2, 'GLP-1', '兩邊一樣多', [59, 34], inn(ISLET, 690, 300), [66, 34]),
+
+  lab(3, '有 GLP-1 的訊號', '飯後還留著不少食物', [89, 9], inn(STOMACH, 1000, 84), [79, 9], 13),
+  lab(3, '平常', '這時會剩比較少', [58, 37], inn(STOMACH, 744, 296), [33, 25]),
+  lab(3, '出口', '一次只放一點過去', [31, 25], inn(STOMACH, 484, 380), [18, 40]),
+  lab(3, '十二指腸', '接著是小腸', [10, 78], inn(STOMACH, 262, 520), [16, 90]),
+
+  lab(4, '下視丘', '管餓和飽', [27, 57], inn(BRAIN, 540, 330), [22, 56]),
+  lab(4, '腦幹後側', '血管壁比較鬆', [78, 90], inn(BRAIN, 716, 616), [84, 93]),
+  lab(4, '血液送到這裡', '', [40, 95], undefined, [36, 91]),
+  lab(4, '神經再往上傳', '', [40, 78], inn(BRAIN, 660, 452), [26, 74]),
+
+  lab(5, '司美格魯肽', '頭端插進受體', [35, 26], inn(DOCK, 610, 230), [22, 20]),
+  lab(5, 'GLP-1 受體', '前面切開一個窗', [72, 14], inn(DOCK, 700, 60), [80, 12]),
+  lab(5, '脂肪酸', '不碰開關', [20, 46], inn(DOCK, 400, 250), [14, 36]),
+  lab(5, 'G 蛋白', '在細胞裡接手傳話', [62, 92], inn(DOCK, 560, 610), [62, 94], 12),
+
+  lab(6, 'DPP-4 酵素', '剪掉天然 GLP-1 的頭', [12, 8], inn(LAST, 200, 300), [22, 6], 13),
+  lab(6, '天然的 GLP-1', '1–2 分鐘少一半', [42, 62], inn(LAST, 430, 350), [44, 62]),
+  lab(6, '司美格魯肽', '頭端改過，不容易剪', [71, 8], inn(LAST, 810, 140), [77, 8], 13),
+  lab(6, '白蛋白', '抓住脂肪酸', [92, 80], inn(LAST, 1010, 440), [86, 70]),
+  lab(6, '每隔一週看一次', '藍色是藥，黃色是天然的', [86, 93], undefined, [50, 81], 14),
+
+  lab(7, 'GIP 受體', '', [10, 9], inn(NEW, 180, 160), [14, 9]),
+  lab(7, 'GLP-1 受體', '', [36, 7], inn(NEW, 500, 100), [46, 9]),
+  lab(7, '升糖素受體', '', [66, 8], inn(NEW, 860, 120), [82, 9]),
+  lab(7, '藍色：三合一的藥', '還在試驗', [23, 92], undefined, [20, 74], 12),
+  lab(7, '小分子', '卡在受體深處，可做成藥錠', [85.5, 94], undefined, [24, 92], 14),
+
+  lab(8, '噁心、嘔吐、腹瀉、便秘', '很常見', [86, 66], undefined, [76, 63], 14),
+  lab(8, '甲狀腺髓質癌', '本人或家人得過就不能用', [15, 47], undefined, [21, 34], 13),
+  lab(8, '胰臟炎、膽囊疾病', '少見但嚴重', [15, 94], undefined, [20, 94], 12),
+  lab(8, '懷孕', '不適合用', [86, 80], undefined, [84, 78]),
+  lab(8, '停藥以後', '體重常常回升', [86, 93], undefined, [82, 93]),
 ];
-const dot = (x: number, y: number, n: number) => `<circle cx="${x}" cy="${y}" r="11" class="n"/><text x="${x}" y="${y + 4.5}" text-anchor="middle" class="g1__n">${n}</text>`;
-const k = (hue: string, on: string, s: string) => `<g data-on="${on}" style="--k: var(--hue-${hue})">${s}</g>`;
-const body =
-  `<path d="M150 14c-27 0 -42 20 -42 45c0 19 7 34 19 43v14c-34 8 -72 15 -80 52c-7 34 -9 92 -9 172h224c0 -80 -2 -138 -9 -172c-8 -37 -46 -44 -80 -52v-14c12 -9 19 -24 19 -43c0 -25 -15 -45 -42 -45z" class="g1__body"/>` +
-  k('research-tools', '3', `<path d="M124 52c-4 -16 10 -27 24 -25c13 -5 31 4 30 20c5 12 -5 24 -18 23c-6 5 -14 4 -18 0c-12 2 -21 -7 -18 -18z" class="a"/><path d="M133 48c6 -6 11 3 17 -2M152 58c5 -5 11 0 16 -5M150 29v39" class="sp"/>${dot(194, 34, 4)}`) +
-  `<path d="M96 262c-18 -40 -6 -110 36 -130c12 -8 16 -22 16 -58" class="flow" data-on="1 3"/><path d="M104 250c8 -14 26 -22 48 -24" class="flow" data-on="1 2"/>` +
-  k('pharma', '3', `<path d="M160 142c4 14 -2 24 -16 28c-20 6 -26 24 -12 36c16 14 58 8 70 -18c10 -22 0 -44 -18 -44c-10 0 -12 8 -14 -4z" class="a"/><path d="M148 188c14 8 32 2 40 -14" class="sp"/>${dot(222, 160, 3)}`) +
-  k('cdmo', '2', `<path d="M118 226c10 -12 26 -4 38 -8c18 -6 40 -8 50 0c8 8 -4 18 -20 18c-16 0 -28 8 -44 8c-14 0 -32 -6 -24 -18z" class="a"/>${Array.from({ length: 8 }, (_, i) => `<circle cx="${128 + i * 9.5}" cy="${(230 - (i % 2) * 5).toFixed(0)}" r="2.6" class="p"/>`).join('')}${dot(228, 226, 2)}`) +
-  k('providers', '1', `<path d="M92 262h112a11 11 0 0 1 0 22h-104a9 9 0 0 0 0 18h104a11 11 0 0 1 0 22h-116" class="g1__gut"/>${[104, 132, 160, 188].map((x, i) => `<circle cx="${x}" cy="${i % 2 ? 293 : 262}" r="4" class="g pulse"/>`).join('')}${dot(64, 293, 1)}`);
 ---
 
-<div class="g1">
-  <svg class="art g1__fig" viewBox="20 6 260 334" aria-hidden="true" focusable="false" set:html={body} />
-  <ol class="g1__cards">
-    {
-      cards.map((c) => (
-        <li data-on={c.on} style={`--k: var(--hue-${c.hue})`}>
-          <i aria-hidden="true">{c.n}</i>
-          <p>
-            <b>{c.title}</b>
-            {c.text}
-          </p>
-        </li>
-      ))
-    }
-  </ol>
-  <div class="g1__last" data-on="4">
-    <p class="g1__h">在血液裡能撐多久（半衰期：濃度減半的時間）</p>
-    <dl>
-      <div><dt>身體自己的 GLP-1</dt><dd><i style="inline-size: 0.4rem" />約 1.5 分鐘</dd></div>
-      <div><dt>司美格魯肽（改過結構）</dt><dd><i style="inline-size: 100%" />約 1 週</dd></div>
-    </dl>
-    <p class="g1__note">身體自己的 GLP-1 以直接打進血管測量。兩者差數千倍，長條只是示意。</p>
-  </div>
-</div>
+<Stage id="glp1-action" cams={CAMS} camsNarrow={NARROW} labels={labels}>
+  <Fragment set:html={first + gut + islet + stomach + brain + dock + last + more + harm} />
+</Stage>
 
 <style is:inline>
-  .g1 { display: grid; grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); gap: clamp(1rem, 3cqi, 2.5rem); align-items: center; padding: clamp(0.9rem, 2.6cqi, 2rem); }
-  .g1__fig { inline-size: 100%; block-size: auto; grid-row: 1 / span 2; }
-  .g1__body { fill: color-mix(in oklab, var(--hue-pharma) 16%, var(--art-paper)); }
-  .g1__gut { fill: none; stroke: var(--ka); stroke-width: 15; stroke-linecap: round; }
-  .g1__n { fill: var(--art-paper); font: 700 13px/1 system-ui, sans-serif; }
-  .g1__cards { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; margin: 0; padding: 0; list-style: none; }
-  .g1__cards li { display: flex; gap: 0.7rem; padding: 0.8rem 0.9rem; border-radius: var(--radius-m); background: color-mix(in oklab, var(--k) 16%, var(--room-base)); font-size: var(--fs-s); line-height: 1.65; }
-  .g1__cards i { flex: none; display: grid; place-items: center; inline-size: 1.6rem; block-size: 1.6rem; border-radius: 50%; background: var(--art-ink); color: var(--art-paper); font-style: normal; font-weight: var(--fw-bold); }
-  .g1__cards p { margin: 0; }
-  .g1__cards b { display: block; font-size: var(--fs-m); }
-  .g1__last { padding: 0.9rem 1rem; border-radius: var(--radius-m); background: var(--room-base); font-size: var(--fs-s); }
-  .g1__last p, .g1__last dl { margin: 0; }
-  .g1__h { font-weight: var(--fw-bold); }
-  .g1__last dl > div { display: grid; grid-template-columns: 11.5em minmax(0, 1fr); align-items: center; gap: 0.8rem; padding-block: 0.3rem; }
-  .g1__last dd { display: grid; grid-template-columns: minmax(0, 1fr) 6em; align-items: center; gap: 0.6rem; margin: 0; font-weight: var(--fw-semibold); }
-  .g1__last dd i { block-size: 0.8rem; border-radius: 0.4rem; background: var(--hue-api-materials); }
-  .g1__note { color: var(--c-fg-muted); }
+  .stage--glp1-action { background: var(--plate-bg); }
+  .gl__t { opacity: 0; visibility: hidden; }
+  bm-plate:is([data-step='0'], :not([data-step])) .gl__s0, bm-plate[data-step='1'] .gl__s1, bm-plate[data-step='2'] .gl__s2, bm-plate[data-step='3'] .gl__s3, bm-plate[data-step='4'] .gl__s4, bm-plate[data-step='5'] .gl__s5, bm-plate[data-step='6'] .gl__s6, bm-plate[data-step='7'] .gl__s7, bm-plate[data-step='8'] .gl__s8 { opacity: 1; visibility: visible; }
+  .gl__room { fill: color-mix(in oklab, var(--hue-biotech) 8%, var(--plate-bg)); }
+  .gl__lumen { fill: color-mix(in oklab, var(--hue-pharma) 14%, var(--plate-bg)); }
+  .gl__plasma { fill: color-mix(in oklab, var(--hue-pharma) 11%, var(--plate-bg)); }
+  .gl__cell { fill: color-mix(in oklab, var(--hue-cdmo) 20%, var(--plate-bg)); }
+  .gl__deep { fill: color-mix(in oklab, var(--hue-pharma) 60%, var(--art-night)); }
+  .art :is(.gl__go, .gl__tip, .gl__case, .gl__ring, .gl__level, .gl__split, .gl__next, .gl__snip *, .gl__blue, .gl__gold) { fill: none; stroke: var(--art-glow); stroke-linecap: round; stroke-linejoin: round; }
+  .art .gl__go, .art .gl__tip { stroke-width: 5; }
+  .art .gl__go { stroke-dasharray: 12 10; }
+  .art .gl__case { stroke: var(--art-night); stroke-width: 10; opacity: 0.5; }
+  .art .gl__drug :is(.gl__go, .gl__tip) { stroke: color-mix(in oklab, var(--hue-api-materials) 80%, var(--art-lamp)); }
+  .art :is(.gl__down, .gl__nerve) :is(.gl__go, .gl__tip), .art .gl__level { stroke: var(--art-lamp); }
+  .art .gl__snip * { stroke: var(--hue-pharma); }
+  .art .gl__level { stroke-width: 7; stroke-dasharray: 16 14; }
+  .art .gl__wideline { stroke-width: 14; }
+  .art .gl__split { stroke: var(--art-lamp); stroke-width: 5; stroke-dasharray: 2 14; }
+  .art .gl__ring { stroke-width: 4; vector-effect: non-scaling-stroke; }
+  .gl__cone { fill: color-mix(in oklab, var(--art-glow) 26%, transparent); }
+  .gl__slim { display: none; }
+  .gl__rim { fill: var(--plate-bg); stroke: var(--art-glow); stroke-width: 8; }
+  .gl__lens { transform: translate(var(--x), var(--y)); }
+  .art .gl__snip * { stroke-width: 8; }
+  .gl__tray { fill: color-mix(in oklab, var(--plate-bg) 82%, transparent); }
+  .gl__pot { fill: color-mix(in oklab, var(--hue-biotech) 24%, var(--art-night)); stroke: var(--art-glow); stroke-width: 3; }
+  .art .gl__blue { stroke: color-mix(in oklab, var(--hue-api-materials) 70%, var(--art-lamp)); stroke-width: 9; }
+  .art .gl__gold { stroke-width: 9; }
+  .art .gl__next { stroke-width: 6; }
   @container plate (max-width: 44rem) {
-    .g1 { grid-template-columns: 1fr; }
-    .g1__fig { grid-row: auto; max-inline-size: 15rem; margin-inline: auto; }
-    .g1__last dl > div { grid-template-columns: 1fr; gap: 0; }
-    .g1__last dd { grid-template-columns: minmax(0, 1fr) 5.5em; }
+    .stage--glp1-action .stage__lab { max-inline-size: var(--lw, 10em); }
+    .gl__lens { transform: translate(var(--nx), var(--ny)) scale(var(--s)); }
+    .gl__wide { display: none; }
+    .gl__slim { display: inline; }
   }
-  @container plate (max-width: 34rem) {
-    .g1__cards { grid-template-columns: 1fr; }
+  @media (prefers-reduced-motion: no-preference) {
+    .gl__t { transition: opacity 0.7s ease 0.15s, visibility 0s linear 0.15s; }
+    :is(.gl__ring, .gl__snip) { animation: gl-beat 1.8s ease-in-out infinite; }
+    bm-plate[data-paused] :is(.gl__ring, .gl__snip) { animation-play-state: paused; }
   }
+  @keyframes gl-beat { 50% { opacity: 0.55; } }
 </style>
