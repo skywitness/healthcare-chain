@@ -1,42 +1,66 @@
 {
   "id": "drug-sizes",
-  "title": "藥物種類大小比較",
-  "description": "一把每格放大 10 倍的尺，從 0.1 奈米到 100 微米，上面由小到大排著六種藥。小分子藥例如阿斯匹靈，不到 1 奈米。胜肽藥例如司美格魯肽，接上受體時約 4 到 5 奈米長。抗體例如pembrolizumab，約 10 到 15 奈米。基因治療常用的 AAV 病毒載體約 25 奈米。包著 mRNA 的脂質奈米粒約 80 到 100 奈米。細胞治療用的 T 細胞約 10 微米，比小分子藥大一萬倍以上。愈大的藥通常愈難做，也愈難做成吃的。",
+  "title": "藥有多大",
+  "description": "把各種藥照同一個比例放在同一個細胞的表面。背景是血液裡原本就有的蛋白質，下方是一片細胞膜，每一顆粉紅小球是一個脂質分子的頭。阿斯匹靈這種小分子不到 1 奈米，在圖上只是一個小點，用黃圈標出來。司美格魯肽這種胜肽約 4 到 5 奈米，有一個正被 GLP-1 受體抓住。抗體 pembrolizumab 約 10 到 15 奈米，像一個 Y 字，有一個黏在它的靶點 PD-1 上。AAV 病毒載體的外殼約 25 奈米，表面有許多小突起，其中一顆剖開，看得到裡面的 DNA。脂質奈米粒約 80 到 100 奈米，占了大半個畫面，剖開後看得到 mRNA 繞在脂質圍成的水道裡。最後整個場景縮成一個小點，旁邊出現一顆約 10 微米、剖開的 T 細胞，周圍是紅血球和血小板。蛋白質由公開的原子座標畫成；脂質奈米粒與細胞是依文獻尺寸做的模型，裡面的排列是示意，mRNA 畫粗了一些。",
   "steps": [
     {
       "id": "overview",
       "title": "總覽",
-      "caption": "同樣叫「藥」，大小可以差一萬倍以上。大小決定了怎麼製造、怎麼進到身體，也決定了成本。"
+      "caption": "同樣叫「藥」，大小差很多。這裡全部照同一個比例畫：黃圈裡的阿斯匹靈只是小點，右邊的脂質奈米粒大到畫不完。下面那片粉紅色是一個細胞的表面。"
     },
     {
       "id": "small",
       "title": "小分子與胜肽",
-      "caption": "小分子可以用化學合成，多半能做成藥錠。胜肽由一串胺基酸組成，在胃腸裡容易被分解，所以多半用注射。"
+      "caption": "阿斯匹靈只有 21 個原子，和細胞膜上一顆脂質的頭差不多大，可以用化學合成，多半能做成藥錠。司美格魯肽由 31 個胺基酸串成，在胃腸裡容易被分解，所以多半用注射。"
     },
     {
       "id": "antibody",
       "title": "抗體",
-      "caption": "抗體是很大的蛋白質，要靠活細胞生產，再一步步純化，幾乎都要注射。"
+      "caption": "抗體由四條蛋白質鏈組成，有上萬個原子，沒辦法用化學方法一步步拼，要靠活細胞生產，再一步步純化。它夠大，才能整塊蓋住靶點。"
     },
     {
       "id": "carriers",
       "title": "載體",
-      "caption": "基因或 mRNA 本身很脆弱，要裝進病毒外殼或脂質奈米粒裡，才能送進細胞。"
+      "caption": "基因和 mRNA 很脆弱，直接打進身體很快就被分解，也進不了細胞。所以要裝進病毒外殼或脂質奈米粒裡。外殼多大，就決定了能裝多長的基因。"
     },
     {
       "id": "cells",
       "title": "細胞",
-      "caption": "細胞治療把活細胞當成藥。常見做法是取出病人自己的細胞，改造後再輸回去，每一批都是為一個人做的。"
+      "caption": "把比例縮小一百多倍，剛才整個畫面只剩一個小點，才放得下一顆 T 細胞。細胞治療把活細胞當成藥，常見做法是取出病人自己的細胞，改造後再輸回去。"
     }
   ],
   "sources": [
     {
-      "label": "RCSB PDB：阿斯匹靈座標",
-      "url": "https://files.rcsb.org/ligands/download/AIN_ideal.sdf"
+      "label": "阿斯匹靈座標（RCSB PDB：AIN）",
+      "url": "https://www.rcsb.org/ligand/AIN"
     },
     {
-      "label": "RCSB PDB 7KI0：司美格魯肽與受體",
+      "label": "司美格魯肽與 GLP-1 受體（RCSB PDB：7KI0）",
       "url": "https://www.rcsb.org/structure/7KI0"
+    },
+    {
+      "label": "pembrolizumab（RCSB PDB：5DK3）",
+      "url": "https://www.rcsb.org/structure/5DK3"
+    },
+    {
+      "label": "PD-1 與 pembrolizumab（RCSB PDB：5GGS）",
+      "url": "https://www.rcsb.org/structure/5GGS"
+    },
+    {
+      "label": "AAV2 外殼（RCSB PDB：1LP3）",
+      "url": "https://www.rcsb.org/structure/1LP3"
+    },
+    {
+      "label": "血液裡的白蛋白（RCSB PDB：1E7I）",
+      "url": "https://www.rcsb.org/structure/1E7I"
+    },
+    {
+      "label": "血液裡的纖維蛋白原（RCSB PDB：3GHG）",
+      "url": "https://www.rcsb.org/structure/3GHG"
+    },
+    {
+      "label": "肌動蛋白絲（RCSB PDB：6DJO）",
+      "url": "https://www.rcsb.org/structure/6DJO"
     },
     {
       "label": "抗體尺寸（PMC10085254）",
