@@ -1,0 +1,199 @@
+kind: disease
+nameZh: 玫瑰斑
+nameEn: Rosacea
+aliases: [酒糟, 酒糟性皮膚炎, 酒渣鼻]
+group: skin
+depth: short
+codes:
+  icd10: [L71]
+spot: m-head-skin
+oneLiner: "臉頰和鼻子容易泛紅發燙，久了紅退不掉，還會冒疹子"
+summary: "玫瑰斑又叫酒糟，是臉部的慢性發炎。一開始臉頰、鼻子一陣一陣泛紅，之後可能一直紅著，長出小血管絲或像青春痘的紅疹。名字裡有「酒」，但酒只是可能的誘因之一；它不會傳染，也不是不愛乾淨造成的。目前無法根除，不過避開誘因加上治療，症狀可以控制。"
+mechanism:
+  text: "原因很複雜，還沒完全弄清楚，遺傳和環境都有份。已知病人臉上的血管太容易擴張，免疫系統也過度反應，所以皮膚泛紅、發炎。病人臉上的蠕形蟎蟲（住在毛囊裡的小蟲）比較多，不過這類研究分不出牠是原因還是結果。"
+  src: [mlp, demodex]
+types:
+  - name: "皮膚型"
+    text: "有人以泛紅和血管絲為主，有人以紅疹和膿疱為主。也有人多年後皮膚變厚，鼻子變大變圓。"
+    src: [nhs, mlp]
+  - name: "眼睛型"
+    text: "眼睛乾、有異物感、怕光、眼皮發炎。整合 11 項研究、約 12 萬名皮膚有玫瑰斑的人，約一成被診斷出眼睛型；另一批研究只問有沒有眼睛症狀，比例是 44%。"
+    src: [nhs, ocular]
+causes:
+  - text: "多半在成年到中年確診。膚色淺的人和女性比較常見；男性較少，但症狀可能比較重。膚色深的人泛紅不容易看出來，相關研究也少。"
+    src: [nhs, mlp]
+  - text: "日曬、太熱或太冷、熱飲、辣的食物、酒、有氧運動和壓力，都可能讓症狀變重。"
+    src: [nhs, mlp]
+signs:
+  - text: "臉頰、鼻子、額頭、下巴泛紅發燙，用水或保養品時會刺痛；之後可能有血管絲、紅疹和眼睛不適。"
+    src: [nhs]
+  - text: "眼睛痛、紅、怕光或看不清楚，可能是角膜發炎，要盡快就醫。"
+    src: [nhs]
+detection:
+  - text: "醫師主要看臉上的變化：反覆泛紅、血管絲、紅疹和膿疱。它容易和青春痘、接觸性皮膚炎、脂漏性皮膚炎、紅斑性狼瘡混淆，眼睛有沒有受影響也要一起看。"
+    src: [guide, nhs]
+numbers:
+  - label: "全球成人盛行率"
+    value: "約 5.5%"
+    asOf: "2018"
+    src: prev
+    basis: study
+    note: "整合 32 項研究、約 2,652 萬人。用問卷算出來的比例偏高，醫療登記資料偏低；多數研究來自歐美，亞洲只有 4 個族群。沒有查到台灣的盛行率。"
+care:
+  - when: "以泛紅為主"
+    text: "找出並避開自己的誘因、做好防曬。brimonidine 凝膠會收縮血管，暫時減輕泛紅；雷射和脈衝光主要用來處理血管絲。"
+    src: [nhs, guide, review]
+  - when: "有紅疹或膿疱"
+    text: "先用外用藥。嚴重或外用藥無效時，德國與瑞士 2022 年的指引首選低劑量口服 doxycycline，其次才是口服異維 A 酸（isotretinoin）；台灣核准 isotretinoin 的用途是嚴重痤瘡。"
+    src: [guide, tfda]
+treatments:
+  - kind: drug
+    title: "外用藥"
+    text: "台灣核准用於玫瑰斑的有 metronidazole 凝膠、ivermectin 乳膏，以及減輕臉部泛紅的 brimonidine 凝膠。ivermectin 的兩項試驗共 1,371 人，12 週後皮膚清除或幾乎清除的是 38.4% 和 40.1%，不含藥的乳膏是 11.6% 和 18.8%；約 1% 或更少的人皮膚灼熱或刺激。brimonidine 則可能反而讓臉更紅（4%，不含藥的凝膠是 1%）。"
+    src: [tfda, soolantra, mirvaso]
+  - kind: drug
+    title: "口服抗生素"
+    text: "四環素類用來壓下紅疹和膿疱。台灣有 doxycycline 和 minocycline，口服劑型核准的用途是細菌等感染，沒有列玫瑰斑。"
+    src: [review, tfda]
+  - kind: device
+    title: "雷射與手術"
+    text: "雷射和脈衝光對血管絲和泛紅有幫助，但整合分析認為證據力只有低到中等。有時也會用手術治療。"
+    src: [review, topic]
+research:
+  - title: "低劑量的口服 minocycline"
+    stage: practice
+    text: "DFD-29 是低劑量緩釋膠囊，美國 2024 年 11 月核准。兩項三期試驗共 653 名中重度成人，用藥 16 週，醫師評估治療成功的比例比安慰劑多約 33 和 34 個百分點，也比 doxycycline 多 18 和 28 個百分點；最常見的不良事件是鼻咽炎，和安慰劑差不多。台灣沒有這個劑型。"
+    src: [dfd, dfd-fda, tfda]
+  - title: "換一條路：擋住 BTK"
+    stage: phase2
+    text: "remibrutinib 是擋住免疫訊號 BTK 的口服藥，台灣 2026 年 10 月核准用於慢性自發性蕁麻疹。它對玫瑰斑有沒有用還不知道，二期試驗正在收約 100 名有紅疹和膿疱的成人，看 16 週後疹子減少多少，預計 2027 年底有結果。"
+    src: [remi, tfda]
+trials:
+  cond: "Rosacea"
+related: [seborrheic-dermatitis, acne, contact-dermatitis, dry-eye, keratitis, lupus]
+glossary: [inflammation, placebo, phase-2, phase-3, tfda]
+sources:
+  - key: nhs
+    title: "Rosacea"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/rosacea/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlp
+    title: "Rosacea（MedlinePlus Genetics）"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/rosacea/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: topic
+    title: "Rosacea（健康主題）"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/rosacea.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: guide
+    title: "S2k guideline: Rosacea"
+    publisher: "Journal der Deutschen Dermatologischen Gesellschaft"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35929658/"
+    type: paper
+    lang: en
+    published: "2022-08-05"
+    accessed: "2026-12-25"
+    note: "德國與瑞士皮膚科學會等的指引，只讀摘要"
+  - key: review
+    title: "Interventions for rosacea based on the phenotype approach: an updated systematic review including GRADE assessments"
+    publisher: "The British Journal of Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30585305/"
+    type: paper
+    lang: en
+    published: "2019-03-10"
+    accessed: "2026-12-25"
+    note: "整合 152 項試驗，只讀摘要"
+  - key: demodex
+    title: "Role of Demodex mite infestation in rosacea: A systematic review and meta-analysis"
+    publisher: "Journal of the American Academy of Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/28711190/"
+    type: paper
+    lang: en
+    published: "2017-07-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ocular
+    title: "Prevalence of ocular manifestations in cutaneous rosacea: systematic review and meta-analysis"
+    publisher: "Canadian Journal of Ophthalmology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40373823/"
+    type: paper
+    lang: en
+    published: "2025-06-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: prev
+    title: "Incidence and prevalence of rosacea: a systematic review and meta-analysis"
+    publisher: "British Journal of Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29478264/"
+    type: paper
+    lang: en
+    published: "2018-05-31"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: mirvaso
+    title: "Mirvaso（brimonidine 凝膠）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22MIRVASO%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2024-10-24"
+    accessed: "2026-12-25"
+  - key: soolantra
+    title: "Soolantra（ivermectin 乳膏）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22SOOLANTRA%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2024-10-24"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名與適應症查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+  - key: dfd
+    title: "Efficacy, Safety, and Tolerability of Oral DFD-29, a Low-Dose Formulation of Minocycline, in Rosacea: Two Phase 3 Randomized Clinical Trials"
+    publisher: "JAMA Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40042869/"
+    type: paper
+    lang: en
+    published: "2025-05-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: dfd-fda
+    title: "openFDA：Emrosi（minocycline 緩釋膠囊）核准紀錄（NDA219015）"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA219015%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2024-11-01"
+    accessed: "2026-12-25"
+  - key: remi
+    title: "A Study to Investigate the Efficacy, Safety and Tolerability of Remibrutinib (LOU064) in Adult Patients With Papulopustular Rosacea（NCT07681271）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07681271"
+    type: registry
+    lang: en
+    published: "2026-12-10"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-23
+  checkedBy: disease-checker-w
+  checkedOn: "2026-12-25"
+  notes: "來源由醫學百科換成 MedlinePlus Genetics、2022 年指引與整合分析，逐句重核；更正好發年齡與雷射用途，補上 isotretinoin 在台灣的核准用途與 brimonidine 副作用"

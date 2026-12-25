@@ -1,0 +1,190 @@
+kind: disease
+nameZh: 化膿性汗腺炎
+nameEn: Hidradenitis suppurativa
+aliases: [HS, 反轉性痤瘡]
+group: skin
+depth: short
+codes:
+  icd10: [L73.2]
+spot: m-head-skin
+oneLiner: "腋下、鼠蹊、臀部反覆長出疼痛的腫塊，流膿留疤"
+summary: "化膿性汗腺炎會在腋下、鼠蹊、臀部等有毛囊和大汗腺的地方，反覆長出疼痛腫塊，破掉流膿後留下疤痕，嚴重時皮膚下會形成一條條流膿的「隧道」。它不是不愛乾淨，也不會傳染。它容易被當成青春痘或毛髮倒插；早一點認出來並治療，有助於避免惡化。"
+mechanism:
+  text: "名字說的是汗腺，其實問題從毛囊開始。角質堵住毛囊，細菌困在裡面，毛囊發炎、破裂，再牽連到旁邊的皮膚。為什麼會堵住、為什麼一再復發，還不清楚。"
+  src: [mlg]
+causes:
+  - text: "抽菸和肥胖都和這個病關係密切，也會讓症狀更重。台灣兩家醫學中心比較 512 名病人和 1,536 名對照，肥胖、抽菸和糖尿病都比較多。"
+    src: [nhs, tw2]
+  - text: "約三分之一的病人有家族病史。少數家族帶有 NCSTN、PSEN1 或 PSENEN 基因的變化。"
+    src: [nhs, mlg]
+signs:
+  - text: "先是黑頭、膿疱和豌豆大的硬塊，之後破裂流膿，附近又長新的。常見部位是腋下、鼠蹊、臀部、肛門周圍和乳房下方，多半在青春期前後開始。"
+    src: [nhs]
+detection:
+  - text: "沒有專用的檢查。醫師看病灶的樣子、位置和復發的經過來診斷，有時採樣確認有沒有細菌感染。嚴重程度分成三期（Hurley 分期），第三期最重。"
+    src: [nhs, tw2]
+numbers:
+  - label: "台灣 14 年期間盛行率"
+    value: "每 10 萬人 185.6 人"
+    asOf: "2013"
+    src: tw1
+    basis: study
+    note: "2000–2013 年健保資料，只算有就醫診斷的人。最常在 15–24 歲發病，男性略多，和英國女性較多的情況不同。"
+  - label: "英國估計的盛行率"
+    value: "約每 100 人有 1 人"
+    asOf: "2026"
+    src: nhs
+    basis: official
+    note: "英國國民保健署的說明，年份是查閱年份。"
+care:
+  - when: "輕度"
+    text: "以外用或口服抗生素減輕發炎，配合抗菌清潔。抽菸或體重過重的人，處理這兩件事對症狀有幫助。"
+    src: [nhs]
+  - when: "中重度"
+    text: "口服藥效果不夠時，由皮膚科醫師評估生物製劑。藥物控制不了或反覆發作的部位，可能需要手術。"
+    src: [nhs, tda]
+treatments:
+  - kind: drug
+    title: "抗生素與維生素 A 酸類藥"
+    text: "抗生素用在這裡主要是減輕發炎，常用四環素類，嚴重時可能併用 clindamycin 和 rifampicin。acitretin 對部分人有幫助，但會傷害胎兒，懷孕的人不能用。"
+    src: [nhs]
+  - kind: targeted
+    title: "生物製劑"
+    text: "台灣核准 adalimumab（擋 TNF）和 secukinumab（擋 IL-17A）給傳統治療效果不好的中重度病人。兩項三期試驗共 633 人用 adalimumab 或安慰劑，12 週時發炎病灶減半的是 41.8% 和 58.9%，安慰劑是 26.0% 和 27.6%，嚴重不良事件相近。"
+    drugs: [adalimumab, secukinumab]
+    src: [tfda, pioneer]
+  - kind: surgery
+    title: "手術"
+    text: "藥物控制不了時，可以把整塊病灶切除。台大醫院回顧 136 名病人的 284 次完整切除，31% 之後復發，約 36% 有傷口裂開、疤痕增生或感染等併發症。"
+    src: [nhs, excision]
+taiwan:
+  - text: "健保給付 secukinumab，2026 年 12 月 1 日起再加上一款 adalimumab 生物相似藥。條件是成人、Hurley 第二期以上、至少 5 處發炎病灶、影響兩個以上部位，而且用過兩種以上的傳統全身性藥物、治療至少 3 個月仍不夠好；用藥前要先送審。"
+    src: [nhi]
+research:
+  - title: "同時擋住 IL-17A 和 IL-17F"
+    stage: practice
+    text: "bimekizumab 在美國 2024 年 11 月核准用於中重度成人。兩項三期試驗共 1,014 人，16 週時發炎病灶減半的是 48% 和 52%，安慰劑是 29% 和 32%；常見副作用是上呼吸道感染和口腔念珠菌感染。台灣核准了這個藥，但用途是乾癬和幾種關節炎，沒有化膿性汗腺炎。"
+    src: [bimzelx, bimzelx-fda, tfda]
+  - title: "口服藥 povorcitinib"
+    stage: phase3
+    text: "擋住 JAK1 的口服藥。兩項三期試驗共 1,227 名中重度成人，12 週時發炎病灶減半的是 40% 到 42%，安慰劑是 30% 和 29%，差距約一成；嚴重不良事件和安慰劑相近。最常見的不良事件是長痘子（17% 到 20%）。台灣未核准。"
+    src: [stophs, tfda]
+genes:
+  - symbol: NCSTN
+    text: "和 PSEN1、PSENEN 一起組成 γ-分泌酶。少數家族型病人帶有這些基因的變化，影響毛囊細胞的成熟。"
+    src: [mlg]
+trials:
+  cond: "Hidradenitis Suppurativa"
+related: [acne, crohns-disease, obesity, psoriasis, type-2-diabetes]
+glossary: [biologic, biosimilar, inflammation, placebo, nhi-taiwan]
+sources:
+  - key: nhs
+    title: "Hidradenitis suppurativa (HS)"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/hidradenitis-suppurativa/"
+    type: government
+    lang: en
+    published: "2023-03-17"
+    accessed: "2026-12-25"
+  - key: mlg
+    title: "Hidradenitis suppurativa"
+    publisher: "MedlinePlus Genetics，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/hidradenitis-suppurativa/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: tw1
+    title: "Epidemiology of hidradenitis suppurativa in Taiwan: A 14-year nationwide population-based study"
+    publisher: "The Journal of Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33626195/"
+    type: paper
+    lang: en
+    published: "2021-02-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw2
+    title: "Ethnic Differences in Hidradenitis Suppurativa: Comorbidities, Lesion Distribution, and Disease Severity in a Taiwanese Population"
+    publisher: "Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41248121/"
+    type: paper
+    lang: en
+    published: "2025-11-17"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tda
+    title: "Taiwanese Dermatological Association (TDA) consensus recommendations for the definition, classification, diagnosis, and management of hidradenitis suppurativa"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38160191/"
+    type: paper
+    lang: en
+    published: "2023-12-30"
+    accessed: "2026-12-25"
+    note: "台灣皮膚科醫學會共識；讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名與適應症查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+  - key: pioneer
+    title: "Two Phase 3 Trials of Adalimumab for Hidradenitis Suppurativa"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27518661/"
+    type: paper
+    lang: en
+    published: "2016-08-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: excision
+    title: "Surgical outcomes of hidradenitis suppurativa: evaluating factors influencing recurrence and complications after 284 complete excisions"
+    publisher: "Clinical and Experimental Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38946350/"
+    type: paper
+    lang: en
+    published: "2024-11-22"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhi
+    title: "藥品給付規定 8.2.4.14 化膿性汗腺炎（健保署 2026-11-23 版）"
+    publisher: "中央健康保險署條文（成大醫院血液科網站逐字轉載）"
+    url: "https://nhi.hematology.tw/d/8.2.4.14"
+    type: law
+    lang: zh-TW
+    published: "2026-12-01"
+    accessed: "2026-12-25"
+  - key: bimzelx
+    title: "Bimzelx（bimekizumab）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22BIMZELX%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-11-05"
+    accessed: "2026-12-25"
+  - key: bimzelx-fda
+    title: "openFDA：Bimzelx 核准紀錄（BLA761151）"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22BLA761151%22&limit=1"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+    note: "2024-11-19 為適應症補充核准。"
+  - key: stophs
+    title: "Povorcitinib for hidradenitis suppurativa: the randomized, double-blind, placebo-controlled STOP-HS1 and STOP-HS2 phase 3 trials"
+    publisher: "Nature Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42493571/"
+    type: paper
+    lang: en
+    published: "2026-07-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。2026 年 11 月有作者更正，摘要沒有列出更正內容。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-23
+  checkedBy: disease-checker-w
+  checkedOn: "2026-12-25"
+  notes: "逐條核對 NHS、健保條文 115/12/1 版、食藥署許可證與各試驗摘要；補上健保要求兩種以上傳統藥物與事前審查、bimekizumab 試驗人數與 povorcitinib 安全性"

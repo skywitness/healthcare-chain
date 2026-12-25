@@ -1,0 +1,205 @@
+kind: disease
+nameZh: 疣（病毒疣）
+nameEn: Warts
+aliases: [尋常疣, 足底疣, 魚鱗刺]
+group: skin
+depth: short
+codes:
+  icd10: [B07, A63.0]
+spot: m-head-skin
+oneLiner: "感染人類乳突病毒，皮膚長出粗粗硬硬的小突起"
+summary: "疣是皮膚感染人類乳突病毒（HPV）後長出的小突起，摸起來粗硬，手和腳最常見。它會傳染，但通常無害，多半會自己消失，只是可能要幾個月到好幾年；大人的疣比小孩的更難自己好。想治療時，水楊酸和冷凍是最常用的方法，不過都不保證見效，也可能復發。長在生殖器的疣（菜花）處理方式不同。"
+mechanism:
+  text: "HPV 有 200 多型，不同型別造成不同的疣。病毒靠皮膚接觸或沾到病毒的物品傳染，皮膚潮濕或有傷口時更容易傳開。從接觸到長出疣，可能隔好幾個月。"
+  src: [nhs, guide]
+types:
+  - name: "手腳的疣"
+    text: "尋常疣最常見，多長在手指、指關節和膝蓋。足底疣長在腳底，硬皮下有小黑點，踩到會痛。扁平疣又平又圓，可能一次長很多顆，常出現在刮毛的部位。"
+    src: [nhs, mlp, guide]
+  - name: "生殖器疣（菜花）"
+    text: "靠性接觸傳染，要由醫師治療。疣去掉之後，病毒可能還在體內，所以會復發，也可能傳給別人。詳細說明在人類乳突病毒感染的頁面。"
+    src: [genital]
+causes:
+  - text: "碰到別人的疣，或共用毛巾、襪子、鞋子都可能傳染，光腳走在公共場所也是。皮膚潮濕或有傷口時更容易傳開；摳、咬會讓它散到身體其他地方。"
+    src: [nhs]
+signs:
+  - text: "一個或一群硬而粗糙的小突起，顏色和皮膚接近或較深，有時會癢或痛。會流血、變樣子，或長在臉和生殖器的，要給醫師看。"
+    src: [nhs]
+detection:
+  - text: "皮膚鏡（放大鏡）有助於醫師判斷。需要知道是哪一型病毒時，才擦拭表面或取一點組織做 HPV 檢測。"
+    src: [guide]
+numbers:
+  - label: "澎湖馬公國小學童手部長疣的比例"
+    value: "2.8%"
+    asOf: "2005"
+    src: penghu
+    basis: study
+    note: "皮膚科醫師檢查 3,273 名 6–11 歲學童，沒有檢查腳和生殖器。"
+  - label: "台東國小學童長疣的比例"
+    value: "尋常疣 5.1%、足底疣 1.8%"
+    asOf: "1998"
+    src: taitung
+    basis: study
+    note: "檢查 3,029 名學童，偏鄉比市區多。資料較舊，不代表現在的情況。"
+care:
+  - when: "不痛不礙事"
+    text: "可以先觀察。覺得痛、一直復發或造成困擾時，再治療。"
+    src: [nhs, mlp]
+  - when: "反覆不好"
+    text: "醫師可以用更強的藥、冷凍、雷射或手術刮除，也有指引建議在難治的疣裡注射藥物或刺激免疫的抗原。疣去掉後仍常復發。"
+    src: [nhs, guide]
+treatments:
+  - kind: drug
+    title: "水楊酸"
+    text: "一層一層軟化、去掉厚皮。Cochrane 整理的試驗裡，疣消失的機會是安慰劑的 1.56 倍，手的效果比腳好，可能刺激皮膚，不適合用在臉上。台灣有多款指示藥。"
+    src: [cochrane, nhs, tfda]
+  - kind: other
+    title: "冷凍治療"
+    text: "用液態氮把疣凍壞，通常要好幾次。2026 年整理的 31 項足底疣試驗、2,313 人裡，冷凍和其他方法的完全消失率、復發率都沒有明顯差別；更早的 Cochrane 整理也看不出冷凍明顯勝過安慰劑。常見問題是痛和起水疱。"
+    src: [nhs, plantar, cochrane, guide]
+  - kind: drug
+    title: "生殖器疣的處方藥"
+    text: "台灣核准 imiquimod（刺激局部免疫）、podophyllotoxin 和茶多酚（Polyphenon E）藥膏，用於生殖器外部和肛門周圍的疣，都要醫師處方。"
+    src: [tfda]
+taiwan:
+  - text: "公費九價 HPV 疫苗 2025 年 9 月起由國中女生擴大到國中男生，涵蓋會造成生殖器疣的第 6、11 型。疫苗不能治療已經長出來的疣。"
+    src: [hpa, tfda]
+research:
+  - title: "讓疣起水疱的 cantharidin"
+    stage: phase3
+    text: "cantharidin 塗上後讓表皮起水疱。它在美國已核准治傳染性軟疣，治尋常疣還在試驗：第一項三期試驗收了 302 人，另一項在美國和日本收案，都和不含藥的溶液比較，看第 84 天疣是否全部消失，還沒有結果。台灣沒有這個成分的藥。"
+    src: [cove2, cove3, ycanth, tfda]
+  - title: "一氧化氮泡腳液"
+    stage: phase2
+    text: "2026 年發表的小型試驗讓 20 名足底疣病人用會放出一氧化氮的溶液或安慰劑泡腳，第 35 天疣完全消失的只有 6% 和 8%，安慰劑是 0%；85% 的人有短暫的輕微刺激。人數太少，還看不出有沒有用。"
+    src: [nors]
+trials:
+  cond: "Warts"
+related: [hpv-infection, tinea, scabies]
+glossary: [placebo, control-group, vaccine, phase-2, phase-3]
+sources:
+  - key: nhs
+    title: "Warts and verrucas"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/warts-and-verrucas/"
+    type: government
+    lang: en
+    published: "2023-07-25"
+    accessed: "2026-12-25"
+  - key: mlp
+    title: "Warts（健康主題）"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/warts.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: genital
+    title: "Genital Warts（健康主題）"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genitalwarts.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: guide
+    title: "Clinical guideline for the diagnosis and treatment of cutaneous warts (2022)"
+    publisher: "Journal of Evidence-Based Medicine"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9825897/"
+    type: paper
+    lang: en
+    published: "2022-09-18"
+    accessed: "2026-12-25"
+    note: "中國專家用國際證據分級方法制定的指引，全文公開"
+  - key: penghu
+    title: "Prevalence of skin diseases among schoolchildren in Magong, Penghu, Taiwan: a community-based clinical survey"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/18218574/"
+    type: paper
+    lang: en
+    published: "2008-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: taitung
+    title: "Survey of infectious skin diseases and skin infestations among primary school students of Taitung County, eastern Taiwan"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/10770027/"
+    type: paper
+    lang: en
+    published: "2000-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: cochrane
+    title: "Topical treatments for cutaneous warts"
+    publisher: "Cochrane Database of Systematic Reviews"
+    url: "https://pubmed.ncbi.nlm.nih.gov/22972052/"
+    type: paper
+    lang: en
+    published: "2012-09-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: plantar
+    title: "Comparative Efficacy and Safety of Non-Cryotherapy Treatments Versus Cryotherapy for Plantar Warts: A Systematic Review and Meta-Analysis of Randomized Controlled Trials"
+    publisher: "Journal of Clinical Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42795844/"
+    type: paper
+    lang: en
+    published: "2026-09-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名與適應症查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+  - key: hpa
+    title: "男孩女孩齊接種 HPV遠離我 公費人類乳突病毒（HPV）疫苗擴大施打"
+    publisher: "衛生福利部（國民健康署）"
+    url: "https://www.mohw.gov.tw/cp-16-83470-1.html"
+    type: government
+    lang: zh-TW
+    published: "2025-08-12"
+    accessed: "2026-12-25"
+  - key: cove2
+    title: "Cantharidin Application in Patients With Common Warts（COVE-2，NCT07246590）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07246590"
+    type: registry
+    lang: en
+    published: "2026-10-23"
+    accessed: "2026-12-25"
+  - key: cove3
+    title: "Cantharidin Application in Patients With Common Warts（COVE-3，NCT07637734）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07637734"
+    type: registry
+    lang: en
+    published: "2026-09-03"
+    accessed: "2026-12-25"
+  - key: ycanth
+    title: "Ycanth（cantharidin）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22YCANTH%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-12-15"
+    accessed: "2026-12-25"
+  - key: nors
+    title: "Efficacy and safety of a topical nitric oxide-releasing solution (NORS) as a noninvasive treatment for plantar warts (verrucae plantaris)"
+    publisher: "The Journal of Dermatological Treatment"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41493215/"
+    type: paper
+    lang: en
+    published: "2026-01-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-23
+  checkedBy: disease-checker-w
+  checkedOn: "2026-12-25"
+  notes: "來源由醫學百科換成 MedlinePlus 健康主題、NHS 與 2022 年指引，逐句重核；刪掉「兩年內消失」，HPV 型別改為 200 多型，補上冷凍治療和安慰劑比較的結果"

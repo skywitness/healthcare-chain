@@ -1,0 +1,176 @@
+kind: disease
+nameZh: 疥瘡
+nameEn: Scabies
+aliases: [疥蟎感染, 挪威疥（結痂型疥瘡）]
+group: skin
+depth: short
+codes:
+  icd10: [B86]
+spot: m-head-skin
+oneLiner: "微小的疥蟎鑽進皮膚，全身發癢，晚上特別癢"
+summary: "疥瘡是疥蟎鑽進皮膚表層產卵引起的，特徵是全身劇癢，晚上更嚴重。它靠長時間的皮膚接觸傳染，誰都可能得，和衛生習慣無關。第一次感染要過幾週才會癢，這段時間就能傳給家人，所以同住的人要一起治療。藥物能殺死疥蟎，但癢可能還會持續幾週。"
+mechanism:
+  text: "雌疥蟎在皮膚表層挖隧道產卵，蟲卵 3 到 4 天孵化。感染後 4 到 6 週，身體開始對疥蟎和牠的糞便過敏，這才癢起來。一般病人身上只有 10 到 15 隻。"
+  src: [who]
+types:
+  - name: "一般疥瘡"
+    text: "最常見。疹子多在手指縫、手腕、腋下、腰、鼠蹊和臀部。"
+    src: [nhs, who]
+  - name: "結痂型（挪威疥）"
+    text: "發生在免疫力差、年長、失能的人。身上有大量疥蟎和厚痂，不一定會癢，傳染力很強，嚴重時會危及生命。"
+    src: [who, cdc]
+causes:
+  - text: "靠皮膚接觸傳染，包括性接觸；一般疥瘡很少經由衣物床單傳染，結痂型就可能。寵物不會傳給人。安養機構、宿舍等同住的地方容易群聚。"
+    src: [who, nhs]
+  - text: "台灣一項研究分析 52 名病人，和沒有疥瘡的人相比，臥床、住在護理之家和裝有管路的人，感染機會明顯較高。"
+    src: [tw-risk]
+signs:
+  - text: "晚上特別癢，有小紅疹，有時看得到細細的線狀隧道。小嬰兒和長者也可能長在頭、手掌和腳底。抓破皮可能引起細菌感染，嚴重時會影響腎臟。"
+    src: [who, nhs]
+detection:
+  - text: "醫師看疹子的樣子和位置，通常就能診斷。必要時用皮膚鏡看，或刮一點皮屑在顯微鏡下檢查。"
+    src: [who]
+numbers:
+  - label: "全球同一時間感染疥瘡的人數"
+    value: "超過 2 億人"
+    asOf: "2026"
+    src: who
+    basis: official
+    note: "世界衛生組織估計，年份是查閱年份。每年累計超過 4 億人，多在炎熱、擁擠、資源少的地方。"
+care:
+  - when: "一般疥瘡"
+    text: "全身擦藥或吃口服藥，隔一段時間再治療一次，殺死後來孵出的蟲。同住的人就算不癢也要同時治療，衣物和床單用熱水洗、烘乾。"
+    src: [who, nhs]
+  - when: "結痂型"
+    text: "外用藥和口服藥一起用，而且要盡快治療，避免造成群聚。"
+    src: [who, cdc]
+treatments:
+  - kind: drug
+    title: "permethrin 乳膏"
+    text: "擦遍全身，殺死疥蟎。台灣 2023 年 10 月核准一款乳膏，要醫師處方。一項整合分析估計，用這個藥約有一成的人治療失敗，而且比例逐年增加；原因還不清楚，沒有研究真的檢測抗藥性。"
+    src: [who, tfda, failure]
+  - kind: drug
+    title: "口服 ivermectin"
+    text: "較嚴重或結痂型的病人常用。台灣核准用於確診的疥瘡。孕婦和體重不到 15 公斤的兒童不能用。"
+    src: [who, tfda]
+  - kind: drug
+    title: "其他外用藥"
+    text: "苯甲酸苄酯（benzyl benzoate）、硫磺和 crotamiton 在台灣也有核准用於疥瘡的外用藥。"
+    src: [who, tfda]
+taiwan:
+  - text: "疾管署把疥瘡列在「其他傳染病」，不是法定傳染病，因此沒有法定通報的病例數。"
+    src: [cdc-list]
+  - text: "健保給付 permethrin 外用藥，半年內要用第三次時，須由皮膚科醫師確診。口服 ivermectin 的條件較嚴：要顯微鏡檢查陽性並附照片；2024 年 4 月起，住宿型長照機構的住民可以不必等鏡檢陽性，但仍要附照片。"
+    src: [nhi-per, nhi]
+research:
+  - title: "擦藥和吃藥，哪個好"
+    stage: practice
+    text: "法國 28 家醫院的試驗把 289 個家庭、1,075 人隨機分組，兩種藥都用兩次。第 28 天全家都治好的，permethrin 乳膏是 88.5%，口服 ivermectin 是 71.8%。皮膚不良事件是 15.6% 和 11.9%。2026 年 1 月發表，結論是乳膏較好。評估的醫師不知道病人用哪種藥，病人自己知道。"
+    src: [bmj]
+  - title: "嚴重疥瘡加重口服藥，沒有更好"
+    stage: practice
+    text: "2026 年 5 月發表的試驗讓 132 名嚴重疥瘡的成人都擦 permethrin，再隨機搭配高劑量或標準劑量的 ivermectin。第 28 天治好的分別是 75% 和 82%，高劑量沒有比較有效。兩組都沒有發現安全問題。"
+    src: [nejm]
+trials:
+  cond: "Scabies"
+related: [atopic-dermatitis, contact-dermatitis, tinea, cellulitis, psoriasis]
+glossary: [side-effect, randomization, control-group, nhi-taiwan, tfda]
+sources:
+  - key: who
+    title: "Scabies（Fact sheet）"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/scabies"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhs
+    title: "Scabies"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/scabies/"
+    type: government
+    lang: en
+    published: "2023-11-21"
+    accessed: "2026-12-25"
+  - key: cdc
+    title: "疥瘡感染症"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Disease/SubIndex/WEvUvZalpojC48AvqLMfBQ"
+    type: government
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: cdc-list
+    title: "傳染病介紹（法定傳染病分類）"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Disease/Index"
+    type: government
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: tw-risk
+    title: "Risk factors for scabies in Taiwan"
+    publisher: "Journal of Microbiology, Immunology and Infection"
+    url: "https://pubmed.ncbi.nlm.nih.gov/22444547/"
+    type: paper
+    lang: en
+    published: "2012-03-21"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: failure
+    title: "Failure of scabies treatment: a systematic review and meta-analysis"
+    publisher: "British Journal of Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37625798/"
+    type: paper
+    lang: en
+    published: "2024-01-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名與適應症查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+  - key: nhi-per
+    title: "藥品給付規定 13.15 Permethrin 外用製劑（健保署 2026-11-23 版）"
+    publisher: "中央健康保險署條文（成大醫院血液科網站逐字轉載）"
+    url: "https://nhi.hematology.tw/d/13.15"
+    type: law
+    lang: zh-TW
+    published: "2024-12-01"
+    accessed: "2026-12-25"
+  - key: nhi
+    title: "藥品給付規定 13.16 Ivermectin（健保署 2026-11-23 版）"
+    publisher: "中央健康保險署條文（成大醫院血液科網站逐字轉載）"
+    url: "https://nhi.hematology.tw/d/13.16"
+    type: law
+    lang: zh-TW
+    published: "2024-04-01"
+    accessed: "2026-12-25"
+  - key: bmj
+    title: "Oral ivermectin versus 5% permethrin cream to treat children and adults with classic scabies: multicentre, assessor blinded, cluster randomised clinical trial"
+    publisher: "The BMJ"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41494769/"
+    type: paper
+    lang: en
+    published: "2026-01-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。2026 年 4 月更正了圖 1 的人數，主要結果不變。"
+  - key: nejm
+    title: "Combined Oral Ivermectin and 5% Permethrin Cream to Treat Severe Scabies"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42090793/"
+    type: paper
+    lang: en
+    published: "2026-05-07"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-23
+  checkedBy: disease-checker-w
+  checkedOn: "2026-12-25"
+  notes: "逐條核對世界衛生組織、NHS、疾管署、健保條文與試驗摘要；補上健保也給付 permethrin 及住宿型長照機構仍要附照片，更正「一家醫院」等來源沒有的說法"

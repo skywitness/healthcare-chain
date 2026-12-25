@@ -1,0 +1,207 @@
+kind: disease
+nameZh: 雄性禿
+nameEn: Androgenetic alopecia
+aliases: [雄激素性落髮, 雄激素性禿髮, 女性型落髮]
+group: skin
+depth: short
+codes:
+  icd10: [L64]
+spot: m-head-skin
+oneLiner: "受基因和雄性素影響，頭髮一年年變細、變少"
+summary: "雄性禿是最常見的掉髮原因，和基因、雄性素有關，男女都會發生。男性多從兩側髮際線和頭頂開始變稀，女性多是頭頂中線變寬。毛囊會慢慢縮小，長出的頭髮一次比一次細短。它不一定要治療；想治療時，藥物對部分人有效，但停藥後效果會消失。"
+mechanism:
+  text: "雄性素中的雙氫睪固酮（DHT）會縮短頭髮的生長期。毛囊慢慢縮小，長出的頭髮越來越細短，新髮補上的速度也變慢。女性除了雄性素，還有其他尚未弄清楚的因素。"
+  src: [mlg, pipeline]
+types:
+  - name: "男性型"
+    text: "髮際線往後退成 M 形，頭頂變稀，可能發展成禿頭。"
+    src: [mlg]
+  - name: "女性型"
+    text: "頭頂變稀、髮線變寬，前額髮際線通常不退，很少全禿。停經後較常見。"
+    src: [mlg]
+causes:
+  - text: "十幾歲就可能開始，年紀越大越常見。研究懷疑好幾個基因有份，目前確認有關的是雄性素受體 AR。"
+    src: [mlg]
+  - text: "台南調查 740 名 40 歲以上男性，扣除年齡和家族史後，吸菸的人中重度雄性禿較多。這是相關，不能證明因果。台灣男性各年齡的比例低於白人。"
+    src: [tainan]
+signs:
+  - text: "頭髮在幾年間慢慢變細變少。生病、壓力、癌症治療、體重下降或缺鐵也會掉髮，但那多半是暫時的，和雄性禿不同。"
+    src: [mlg, nhs]
+detection:
+  - text: "醫師看掉髮的位置和樣子，通常就能判斷原因。甲狀腺疾病、糖尿病、紅斑性狼瘡和某些藥物也會造成掉髮，要一併考慮。"
+    src: [nhs, topic]
+numbers:
+  - label: "台灣 30 歲以上女性的盛行率"
+    value: "11.8%"
+    asOf: "2012"
+    src: twf
+    basis: study
+    note: "社區調查 26,226 人，指達到一定程度的女性型落髮，年紀越大越多。年份是論文發表年。"
+  - label: "50 歲以上男性有某種程度掉髮的比例"
+    value: "超過一半"
+    asOf: "2026"
+    src: mlg
+    basis: official
+    note: "美國國家醫學圖書館的說明，年份是查閱年份。"
+care:
+  - when: "想治療的人"
+    text: "主要是外用 minoxidil，男性還可以由醫師評估 finasteride，女性不能用 finasteride。兩種藥都不是人人有效，停了效果就消失。"
+    src: [nhs]
+  - when: "掉髮範圍大"
+    text: "有人選擇植髮，把後腦的頭髮移到稀疏的地方；這是手術，不是藥物治療。"
+    src: [nhs]
+treatments:
+  - kind: drug
+    title: "外用 minoxidil"
+    text: "男女都能用，是目前主要的治療之一，但不是每個人都有效。台灣核准的外用劑是指示藥；口服錠只核准用於嚴重高血壓，拿來治掉髮在台灣未核准。"
+    src: [nhs, tfda]
+  - kind: drug
+    title: "口服 finasteride"
+    text: "減少體內的 DHT，只用於男性。兩項試驗共 1,553 名頭頂稀疏的男性，12 個月後頭髮比原來少的是 14%，安慰劑是 58%。少數人性慾降低或勃起困難。歐洲藥品管理局 2025 年確認錠劑可能引起自殺念頭，頻率不明，情緒有變化要盡快就醫。台灣已核准。"
+    src: [propecia, ema, tfda]
+research:
+  - title: "把 finasteride 做成噴劑"
+    stage: new
+    text: "直接噴在頭皮上，歐洲藥品管理局的審查沒有找到噴劑和自殺念頭有關的證據。中國三期試驗收 270 名男性，24 週後目標區域的頭髮數比安慰劑明顯增加，耐受性良好；試驗時間短，沒有和口服藥比較。台灣 2025 年 9 月核准一款噴劑，用於 18 到 41 歲、輕度到中度的男性。"
+    src: [spray, ema, tfda]
+  - title: "在頭皮上擋住雄性素"
+    stage: phase3
+    text: "clascoterone 外用液讓 DHT 無法接上毛囊的受體。兩項三期試驗共 1,465 名男性已經做完。藥廠在 2025 年 12 月宣布頭髮數都比不含藥的液體明顯增加，但兩項試驗的幅度差很多，完整結果還沒有在期刊發表，要保守看待。同成分的乳膏在美國核准用來治青春痘；治雄性禿還沒有核准，台灣也沒有這個成分的藥。"
+    src: [scalp1, scalp2, clasc, winlevi, winlevi-label, tfda]
+genes:
+  - symbol: AR
+    text: "雄性素受體基因。有些變化讓受體更容易被雄性素啟動，和雄性禿有關。"
+    src: [mlg]
+trials:
+  cond: "Androgenetic Alopecia"
+related: [alopecia-areata, seborrheic-dermatitis, acne, polycystic-ovary-syndrome]
+glossary: [hormone, receptor, placebo, phase-3, tfda]
+sources:
+  - key: mlg
+    title: "Androgenetic alopecia"
+    publisher: "MedlinePlus Genetics，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/androgenetic-alopecia/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhs
+    title: "Hair loss"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/hair-loss/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: topic
+    title: "Hair Loss（健康主題）"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/hairloss.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: pipeline
+    title: "Emerging pharmacotherapies for androgenetic alopecia"
+    publisher: "Expert Opinion on Pharmacotherapy"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42290527/"
+    type: paper
+    lang: en
+    published: "2026-06-17"
+    accessed: "2026-12-25"
+    note: "只讀摘要"
+  - key: tainan
+    title: "Association of androgenetic alopecia with smoking and its prevalence among Asian men: a community-based survey"
+    publisher: "Archives of Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/18025364/"
+    type: paper
+    lang: en
+    published: "2007-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: twf
+    title: "Factors associated with female pattern hair loss and its prevalence in Taiwanese women: a community-based survey"
+    publisher: "Journal of the American Academy of Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/23182061/"
+    type: paper
+    lang: en
+    published: "2012-11-20"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+  - key: propecia
+    title: "Propecia（finasteride 1 毫克）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22PROPECIA%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2024-10-14"
+    accessed: "2026-12-25"
+  - key: ema
+    title: "Finasteride- and dutasteride-containing medicinal products：referral"
+    publisher: "歐洲藥品管理局（EMA）"
+    url: "https://www.ema.europa.eu/en/medicines/human/referrals/finasteride-dutasteride-containing-medicinal-products"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: spray
+    title: "Efficacy and safety of topical finasteride spray solution in the treatment of Chinese men with androgenetic alopecia: A phase III, multicenter, randomized, double-blind, placebo-controlled study"
+    publisher: "Chinese Medical Journal"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40090937/"
+    type: paper
+    lang: en
+    published: "2025-03-17"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: scalp1
+    title: "A Study to Evaluate the Efficacy and Safety of Clascoterone Solution in Treatment of Male Pattern Hair Loss（NCT05910450）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05910450"
+    type: registry
+    lang: en
+    published: "2026-06-08"
+    accessed: "2026-12-25"
+  - key: scalp2
+    title: "A Study to Evaluate the Efficacy and Safety of Clascoterone Solution in Treatment of Male Pattern Hair Loss, SCALP2（NCT05914805）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05914805"
+    type: registry
+    lang: en
+    published: "2025-12-22"
+    accessed: "2026-12-25"
+  - key: clasc
+    title: "Clascoterone in the Treatment of Acne Vulgaris: A Narrative Review"
+    publisher: "Pharmaceuticals"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13516472/"
+    type: paper
+    lang: en
+    published: "2026-08-18"
+    accessed: "2026-12-25"
+    note: "整理藥廠 2025 年 12 月公布的三期結果，並提醒尚未經同儕審查"
+  - key: winlevi
+    title: "openFDA：clascoterone 核准紀錄（Winlevi 乳膏，NDA213433）"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22CLASCOTERONE%22&limit=5"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: winlevi-label
+    title: "Winlevi（clascoterone 乳膏）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22WINLEVI%22&limit=1"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-23
+  checkedBy: disease-checker-w
+  checkedOn: "2026-12-25"
+  notes: "來源由醫學百科換成 NHS、MedlinePlus 健康主題與論文，逐句重核；補上 clascoterone 三期已由藥廠宣布達標但未經同儕審查，刪掉植髮次數與費用等沒有來源的說法"

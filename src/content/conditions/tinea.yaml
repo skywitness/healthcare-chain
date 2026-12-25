@@ -1,0 +1,250 @@
+kind: disease
+nameZh: 癬（香港腳與灰指甲）
+nameEn: Tinea (athlete's foot, ringworm and onychomycosis)
+aliases: [足癬, 甲癬, 體癬, 股癬, 頭癬]
+group: skin
+depth: short
+codes:
+  icd10: [B35]
+spot: m-head-skin
+oneLiner: "黴菌長在皮膚、頭髮或指甲上，發癢脫屑、指甲變厚"
+summary: "癬是黴菌感染，長在腳上叫香港腳，長在指甲上叫灰指甲，長在身體常是一圈一圈的紅疹。它會傳染，通常不會自己好。皮膚上的癬多半擦藥就能控制；灰指甲比較難，要等健康的新指甲慢慢長出來，常要好幾個月，而且容易復發。香港腳不處理，也可能傳到指甲。"
+mechanism:
+  text: "最常見的元凶是皮癬菌這類黴菌，灰指甲也可能來自念珠菌等其他黴菌。腳長期悶熱潮濕時特別容易得。指甲的構造讓擦的藥不容易發揮作用，所以比皮膚難治。"
+  src: [nail, tw-path, nhs-nail, cochrane]
+types:
+  - name: "香港腳（足癬）"
+    text: "腳趾縫發白、脫皮、很癢，也可能裂開、起水疱，或長在腳底和腳側。"
+    src: [nhs-foot]
+  - name: "灰指甲（甲癬）"
+    text: "多在腳趾甲，從邊緣開始變白、變黃、變厚、變脆，整片可能翹起來。"
+    src: [nhs-nail]
+  - name: "體癬、股癬與頭癬"
+    text: "身上的多呈環狀紅疹。長在鼠蹊部會又癢又灼熱。長在頭皮會一塊塊掉髮，多見於兒童，通常要用口服藥。"
+    src: [nhs-ring, topic]
+causes:
+  - text: "接觸病人、有癬的貓狗，或共用毛巾、鞋襪、床單都可能傳染，淋浴間的濕地板也會。長時間穿悶熱的鞋、腳容易流汗的人較容易得。"
+    src: [nhs-ring, nhs-foot, nhs-nail, topic]
+  - text: "年紀大、糖尿病、腳部血液循環不好、免疫力差或指甲受過傷的人，比較容易有灰指甲；家人有灰指甲也會增加機會。"
+    src: [nail]
+signs:
+  - text: "發癢、脫屑、環狀紅疹或指甲變色變厚。腳或小腿變得又紅又熱又痛，可能是更嚴重的感染，要盡快就醫；有糖尿病的人腳部感染更要小心。"
+    src: [nhs-foot]
+detection:
+  - text: "刮一點皮屑或剪下指甲，在顯微鏡下找黴菌，也可以送培養或驗黴菌的基因。灰指甲開始用抗黴菌藥之前，應該先檢驗確認。"
+    src: [nhs-foot, guide, nail]
+  - text: "台灣一家醫院 2001 年檢查 182 名灰指甲病人，55.5% 是皮癬菌，36.3% 是念珠菌。菌種不同，適合的藥也不同。"
+    src: [tw-path]
+numbers:
+  - label: "台灣糖尿病人有灰指甲的比例"
+    value: "30.8%"
+    asOf: "2008"
+    src: tw-dm
+    basis: study
+    note: "1,245 名糖尿病人，男性較多。年份是論文發表年。"
+  - label: "台東國小學童有香港腳的比例"
+    value: "4.1%"
+    asOf: "1998"
+    src: taitung
+    basis: study
+    note: "皮膚科醫師檢查 3,029 名學童，偏鄉較多。資料較舊。"
+care:
+  - when: "皮膚上的癬"
+    text: "以外用抗黴菌藥為主，疹子看起來好了也要照說明擦完。頭癬、範圍大或擦藥無效時，由醫師開口服藥。"
+    src: [nhs-ring, nhs-foot]
+  - when: "灰指甲"
+    text: "輕度到中度可以用擦在指甲上的藥。較嚴重時吃口服藥，可能要抽血看肝功能；有肝病或腎病的人不能吃。感染很嚴重的指甲有時需要拔除。"
+    src: [nhs-nail, guide]
+treatments:
+  - kind: drug
+    title: "外用抗黴菌藥"
+    text: "terbinafine、ketoconazole、ciclopirox 等外用藥用於皮膚上的癬；在台灣，terbinafine 和 ciclopirox 多是指示藥，ketoconazole 乳膏要醫師處方。輕度灰指甲有 amorolfine 指甲油劑；efinaconazole 指甲液的台灣許可證 2022 年已由廠商註銷。"
+    src: [tfda]
+  - kind: drug
+    title: "口服抗黴菌藥"
+    text: "terbinafine 和 itraconazole 用於灰指甲。Cochrane 整理 8 項、1,006 人的試驗，terbinafine 讓指甲外觀恢復的機會是安慰劑的 6 倍，效果可能也比 itraconazole 這類藥好；不良反應有腸胃不適和頭痛，傷肝很少見。即使用了 terbinafine，腳趾甲完全恢復的約 38%，黴菌驗不到的約 70%。"
+    src: [cochrane, nail, tfda]
+taiwan:
+  - text: "健保有條件給付甲癬的口服 terbinafine、itraconazole，以及 amorolfine 指甲油劑。口服藥治療結束後，手指甲 6 個月內、腳趾甲 12 個月內不能重複給付；指甲油劑每年限一瓶，而且只給付處方藥。"
+    src: [nhi-ter, nhi-itr, nhi-amo]
+research:
+  - title: "對常用藥有抗藥性的新癬菌"
+    stage: practice
+    text: "Trichophyton indotineae 會造成大片、難治的癬。2026 年發表的多國研究分析 90 株，70% 對 terbinafine 有抗藥性，而且已經跨洲傳播。台灣也在 2025 年報告一個家庭群聚，延長口服 itraconazole 的時間後成功控制；這篇報告沒有公開摘要，人數和細節不清楚。"
+    src: [lancet, tw-indo]
+  - title: "擦在指甲上的 terbinafine"
+    stage: phase3
+    text: "把藥直接擦在指甲上，避開口服藥的全身副作用。10% terbinafine 溶液（MOB-015）的三期試驗裡，一年後黴菌驗不到的有 69.9%，不含藥的溶液是 27.7%；但指甲也完全長好的只有 4.5% 和 0%。藥廠出資、2026 年發表的分析檢驗了北美三期試驗留下的 506 株黴菌，只有 3.2% 對藥較不敏感。另一項約 350 人的三期試驗原訂 2025 年初結束，登錄網站上還沒有結果。台灣沒有這種指甲劑型。"
+    src: [mob, ter-topical, mob2, tfda]
+trials:
+  cond: "Onychomycosis"
+related: [candidiasis, contact-dermatitis, cellulitis, type-2-diabetes, warts, scabies]
+glossary: [placebo, phase-3, prescription-drug, nhi-taiwan, tfda]
+sources:
+  - key: nhs-foot
+    title: "Athlete's foot"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/athletes-foot/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhs-nail
+    title: "Fungal nail infection"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/fungal-nail-infection/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhs-ring
+    title: "Ringworm"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/ringworm/"
+    type: government
+    lang: en
+    published: "2023-08-03"
+    accessed: "2026-12-25"
+  - key: topic
+    title: "Tinea Infections（健康主題）"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/tineainfections.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: guide
+    title: "S1 Guideline onychomycosis"
+    publisher: "Journal der Deutschen Dermatologischen Gesellschaft"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37212291/"
+    type: paper
+    lang: en
+    published: "2023-05-22"
+    accessed: "2026-12-25"
+    note: "德國指引，只讀摘要"
+  - key: nail
+    title: "Updated Perspectives on the Diagnosis and Management of Onychomycosis"
+    publisher: "Clinical, Cosmetic and Investigational Dermatology"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9484770/"
+    type: paper
+    lang: en
+    published: "2022-09-15"
+    accessed: "2026-12-25"
+    note: "綜論，全文公開"
+  - key: cochrane
+    title: "Oral antifungal medication for toenail onychomycosis"
+    publisher: "Cochrane Database of Systematic Reviews"
+    url: "https://pubmed.ncbi.nlm.nih.gov/28707751/"
+    type: paper
+    lang: en
+    published: "2017-07-14"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-path
+    title: "Onychomycosis in Taiwan"
+    publisher: "International Journal of Clinical Practice"
+    url: "https://pubmed.ncbi.nlm.nih.gov/16033611/"
+    type: paper
+    lang: en
+    published: "2005-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-dm
+    title: "Metabolic syndrome associated with toenail onychomycosis in Taiwanese with diabetes mellitus"
+    publisher: "International Journal of Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/18412863/"
+    type: paper
+    lang: en
+    published: "2008-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: taitung
+    title: "Survey of infectious skin diseases and skin infestations among primary school students of Taitung County, eastern Taiwan"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/10770027/"
+    type: paper
+    lang: en
+    published: "2000-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+  - key: nhi-ter
+    title: "藥品給付規定 10.6.4 Terbinafine（健保署 2026-11-23 版）"
+    publisher: "中央健康保險署條文（成大醫院血液科網站逐字轉載）"
+    url: "https://nhi.hematology.tw/d/10.6.4"
+    type: law
+    lang: zh-TW
+    published: "2009-08-01"
+    accessed: "2026-12-25"
+  - key: nhi-itr
+    title: "藥品給付規定 10.6.3.1 Itraconazole 膠囊劑（健保署 2026-11-23 版）"
+    publisher: "中央健康保險署條文（成大醫院血液科網站逐字轉載）"
+    url: "https://nhi.hematology.tw/d/10.6.3.1"
+    type: law
+    lang: zh-TW
+    published: "2015-01-01"
+    accessed: "2026-12-25"
+  - key: nhi-amo
+    title: "藥品給付規定 13.12 Amorolfine（健保署 2026-11-23 版）"
+    publisher: "中央健康保險署條文（成大醫院血液科網站逐字轉載）"
+    url: "https://nhi.hematology.tw/d/13.12"
+    type: law
+    lang: zh-TW
+    published: "2010-04-01"
+    accessed: "2026-12-25"
+  - key: lancet
+    title: "Emerging terbinafine-resistant Trichophyton indotineae between 2018 and 2023: a multinational genomic epidemiology study"
+    publisher: "The Lancet Microbe"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41581521/"
+    type: paper
+    lang: en
+    published: "2026-01-22"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-indo
+    title: "Emergence of terbinafine-resistant Trichophyton indotineae dermatophytosis in a familial cluster in Taiwan: Successful management with prolonged oral itraconazole"
+    publisher: "Journal of Microbiology, Immunology and Infection"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40675915/"
+    type: paper
+    lang: en
+    published: "2025-07-10"
+    accessed: "2026-12-25"
+    note: "PubMed 沒有摘要，只引用標題寫明的內容。"
+  - key: mob
+    title: "Efficacy and safety of topical terbinafine 10% solution (MOB-015) in the treatment of mild to moderate distal subungual onychomycosis: A randomized, multicenter, double-blind, vehicle-controlled phase 3 study"
+    publisher: "Journal of the American Academy of Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32585278/"
+    type: paper
+    lang: en
+    published: "2020-06-22"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: mob2
+    title: "A Multi-center, Double-blind, Randomized, Vehicle-controlled Study of Efficacy and Safety of Topical MOB015B（NCT05279846）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05279846"
+    type: registry
+    lang: en
+    published: "2024-06-26"
+    accessed: "2026-12-25"
+  - key: ter-topical
+    title: "In Vitro Terbinafine Susceptibility of Dermatophytes and Mycological Cure Outcomes from a Multicenter Phase III Onychomycosis Trial"
+    publisher: "Journal of Fungi"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13706075/"
+    type: paper
+    lang: en
+    published: "2026-10-02"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-23
+  checkedBy: disease-checker-w
+  checkedOn: "2026-12-25"
+  notes: "來源由醫學百科換成 MedlinePlus 健康主題、德國指引與綜論，逐句重核；更正 ketoconazole 乳膏為處方藥、健保間隔與限處方藥的條件，補上腳趾甲治癒率與另一項未公布結果的三期試驗"

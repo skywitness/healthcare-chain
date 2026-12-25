@@ -1,0 +1,197 @@
+kind: disease
+nameZh: 白斑
+nameEn: Vitiligo
+aliases: [白斑症, 白癜風, 尋常性白斑]
+group: skin
+depth: short
+codes:
+  icd10: [L80]
+spot: m-head-skin
+oneLiner: "免疫系統破壞色素細胞，皮膚出現一塊塊白斑"
+summary: "白斑是皮膚失去色素，出現一塊塊白色斑塊。它不痛、不會傳染，但長在臉和手上時很顯眼，可能影響自信和人際往來。最常見的一型是免疫系統打錯對象，把製造色素的細胞當成敵人。現在的治療可以讓部分人的顏色長回來，不過往往要花很久，也不是每個人都有效。"
+mechanism:
+  text: "皮膚的顏色來自黑色素細胞做的黑色素。白斑病人的免疫系統攻擊並破壞這些細胞，那塊皮膚就變白，毛髮也可能跟著變白。目前找到超過 30 個和發病風險有關的基因變化，但為什麼會開始攻擊，還不完全清楚。"
+  src: [nhs, mlp]
+types:
+  - name: "非節段型"
+    text: "約占九成，被認為是自體免疫疾病。白斑多半左右對稱，常在手背、手肘、膝蓋和眼睛、嘴巴周圍。"
+    src: [nhs]
+  - name: "節段型"
+    text: "只長在身體的某一區，兒童較多，通常比較早開始。原因可能和皮膚神經末梢放出的物質有關。"
+    src: [nhs]
+causes:
+  - text: "家人有白斑或其他自體免疫疾病的人，機會比較高。曬傷、割傷、壓力大，都可能是引發的導火線。"
+    src: [nhs]
+  - text: "白斑病人比較常合併其他自體免疫疾病。台灣健保資料比較 14,883 名病人和 59,532 名對照，圓禿、甲狀腺疾病、乾癬和紅斑性狼瘡都較多。"
+    src: [tw]
+signs:
+  - text: "先是一塊顏色變淡，慢慢變成全白。皮膚不會乾或痛，偶爾會癢。會擴大到多大，目前無法預測。"
+    src: [nhs]
+detection:
+  - text: "醫師看皮膚就能診斷，有時用伍氏燈（一種紫外線燈）照，白斑會更明顯。也可能抽血檢查甲狀腺等合併的自體免疫疾病。"
+    src: [nhs]
+numbers:
+  - label: "全球一般人口的終生盛行率"
+    value: "約 0.36%"
+    asOf: "2022"
+    src: prev
+    basis: study
+    note: "整合各國研究的模型估計，約 2,850 萬人；成人 0.67%，兒童 0.24%。"
+  - label: "台灣盛行率（健保就醫資料）"
+    value: "0.064%"
+    asOf: "2011"
+    src: tw
+    basis: study
+    note: "1996–2011 年的資料，只算有就醫診斷的人；好發年齡是 40–59 歲。"
+care:
+  - when: "範圍小"
+    text: "以外用藥為主；膚色很淺或只有一小塊時，也可能不用治療。沒有色素的皮膚很容易曬傷，所以防曬是照顧的基本功。"
+    src: [nhs-tx]
+  - when: "範圍大"
+    text: "外用藥沒效或範圍大時，可以做照光治療。連續 12 個月沒有新的白斑，也沒有擴大的成人，才會考慮植皮。"
+    src: [nhs-tx]
+treatments:
+  - kind: drug
+    title: "ruxolitinib 乳膏"
+    text: "擋住 JAK 這條免疫訊號。兩項三期試驗共 674 名 12 歲以上病人，24 週時臉部白斑改善至少 75% 的是 29.8% 和 30.9%，不含藥的乳膏是 7.4% 和 11.4%；常見副作用是擦藥處長痘子和發癢。台灣 2026 年 3 月核准，用於臉部有病灶的 12 歲以上非節段型病人。"
+    src: [truev, tfda]
+  - kind: drug
+    title: "其他外用藥"
+    text: "可以用類固醇藥膏，台灣有幾款（如 fluocinonide）的核准用途列有白斑。tacrolimus 和 pimecrolimus 是不含類固醇的免疫抑制藥膏，國外也拿來治療白斑，但在台灣只核准用於異位性皮膚炎。"
+    src: [nhs-tx, tfda]
+  - kind: other
+    title: "照光治療"
+    text: "在醫院用控制好的紫外線照皮膚，有時配合讓皮膚對光敏感的藥；台灣有這類藥（methoxsalen）核准用於白斑。配合藥物的 UVA 照光可能增加皮膚癌的風險，UVB 的風險較低。"
+    src: [nhs-tx, tfda]
+taiwan:
+  - text: "健保署 2026 年 11 月 23 日更新的藥品給付規定裡，搜尋「白斑」沒有任何條文；ruxolitinib 只列了口服的血液疾病用藥，沒有這款乳膏。"
+    src: [nhi, nhi-ruxo]
+research:
+  - title: "第一個口服藥：upadacitinib"
+    stage: new
+    text: "美國 2026 年 11 月核准這款口服 JAK 抑制劑用於 12 歲以上的非節段型白斑。兩項三期試驗共 614 人，48 週時臉部改善至少 75% 的是 25% 和 23%，安慰劑是 6% 和 7%。試驗期間沒有通報心血管重大事件或血栓，但這類藥的美國仿單有嚴重感染、癌症、心血管事件和血栓的加框警語。這個用途台灣未核准。"
+    src: [vitiup, rinvoq, rinvoq-fda, tfda]
+  - title: "另一個口服藥：povorcitinib"
+    stage: phase3
+    text: "只擋 JAK1 的口服藥。兩項三期試驗共 916 名中重度成人，52 週時臉部改善至少 75% 的都是 18.9%，安慰劑是 6.8% 和 3.1%。長痘子的人較多，約 11%，安慰劑約 2–3%。台灣未核准。"
+    src: [stopv, tfda]
+trials:
+  cond: "Vitiligo"
+related: [alopecia-areata, psoriasis, atopic-dermatitis, hyperthyroidism, hypothyroidism, lupus]
+glossary: [immune-system, placebo, phase-3, boxed-warning, nhi-taiwan]
+sources:
+  - key: nhs
+    title: "Vitiligo"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/vitiligo/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhs-tx
+    title: "Vitiligo：Treatment"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/vitiligo/treatment/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlp
+    title: "Vitiligo（MedlinePlus Genetics）"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/condition/vitiligo/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: tw
+    title: "Comorbidity profiles in association with vitiligo: a nationwide population-based study in Taiwan"
+    publisher: "Journal of the European Academy of Dermatology and Venereology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/25510261/"
+    type: paper
+    lang: en
+    published: "2014-12-16"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: prev
+    title: "Estimating the burden of vitiligo: a systematic review and modelling study"
+    publisher: "The Lancet Public Health"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38552651/"
+    type: paper
+    lang: en
+    published: "2024-03-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: truev
+    title: "Two Phase 3, Randomized, Controlled Trials of Ruxolitinib Cream for Vitiligo"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36260792/"
+    type: paper
+    lang: en
+    published: "2022-10-20"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+  - key: nhi
+    title: "藥品給付規定全文搜尋「白斑」，0 筆（健保署 2026-11-23 版）"
+    publisher: "中央健康保險署條文（成大醫院血液科網站逐字轉載）"
+    url: "https://nhi.hematology.tw/search?q=%E7%99%BD%E6%96%91"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: nhi-ruxo
+    title: "藥品給付規定全文搜尋「ruxolitinib」（健保署 2026-11-23 版）"
+    publisher: "中央健康保險署條文（成大醫院血液科網站逐字轉載）"
+    url: "https://nhi.hematology.tw/search?q=ruxolitinib"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: vitiup
+    title: "Efficacy and safety of upadacitinib in adults and adolescents for treatment of non-segmental vitiligo (Viti-Up): results of two phase 3 randomised controlled studies"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42594914/"
+    type: paper
+    lang: en
+    published: "2026-08-15"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: rinvoq-fda
+    title: "openFDA：Rinvoq 核准紀錄（NDA211675）"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA211675%22"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+    note: "2026-11-23 為適應症補充核准。"
+  - key: rinvoq
+    title: "Rinvoq（upadacitinib）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22RINVOQ%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-11-19"
+    accessed: "2026-12-25"
+  - key: stopv
+    title: "Povorcitinib for nonsegmental vitiligo: two randomized, controlled, phase 3 STOP-V trials"
+    publisher: "Nature Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42972109/"
+    type: paper
+    lang: en
+    published: "2026-11-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-23
+  checkedBy: disease-checker-w
+  checkedOn: "2026-12-25"
+  notes: "來源由醫學百科換成 MedlinePlus Genetics 與 NHS，逐句重核；自行開啟健保搜尋確認 0 筆，補上風險基因、照光風險的差別與 upadacitinib 試驗期間的安全性"
