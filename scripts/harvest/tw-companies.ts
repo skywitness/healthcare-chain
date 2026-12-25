@@ -47,7 +47,8 @@ async function licences(url: string): Promise<Map<string, Set<string>>> {
 const CITY: [RegExp, string][] = [
   [/[台臺]北[市巿]|Taipei City(?<!New Taipei City)/i, '臺北市'], [/新北[市巿]|New Taipei/i, '新北市'], [/桃園|Taoyuan/i, '桃園市'], [/新竹縣|Hsinchu County|Zhubei|Jhubei|Hukou/i, '新竹縣'], [/新竹|Hsinchu/i, '新竹市'],
   [/苗栗|Miaoli/i, '苗栗縣'], [/台中|臺中|Taichung/i, '臺中市'], [/彰化|Changhua/i, '彰化縣'], [/南投|Nantou/i, '南投縣'], [/雲林|Yunlin/i, '雲林縣'], [/嘉義|Chiayi/i, '嘉義縣市'], [/台南|臺南|Tainan/i, '臺南市'],
-  [/高雄|Kaohsiung/i, '高雄市'], [/屏東|Pingtung/i, '屏東縣'], [/宜蘭|Yilan|I-?lan/i, '宜蘭縣'], [/花蓮|Hualien/i, '花蓮縣'], [/基隆|Keelung/i, '基隆市'], [/Taipei/i, '臺北市'],
+  [/高雄|Kaohsiung/i, '高雄市'], [/屏東|Pingtung/i, '屏東縣'], [/宜蘭|Yilan|I-?lan/i, '宜蘭縣'], [/花蓮|Hualien/i, '花蓮縣'], [/基隆|Keelung/i, '基隆市'], [/[台臺]東|Taitung/i, '臺東縣'],
+  [/澎湖|Penghu/i, '澎湖縣'], [/金門|Kinmen/i, '金門縣'], [/連江|馬祖|Lienchiang|Matsu/i, '連江縣'], [/Taipei/i, '臺北市'],
 ];
 const iso = (s: string) => (/^\d{8}$/.test(s) ? `${s.slice(0, 4)}-${s.slice(4, 6)}-${s.slice(6)}` : rocDate(s));
 const num = (s: string | undefined) => (s === undefined || s === '' ? null : Number(s));

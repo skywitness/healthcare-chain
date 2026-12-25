@@ -1,18 +1,87 @@
 {
   "id": "taiwan-map",
   "title": "台灣生技地圖",
-  "description": "一張台灣本島與澎湖的地圖，用圓圈標出上市櫃生技醫療公司的登記地址，圓圈愈大代表家數愈多。公司最集中在臺北市與新北市，其次是桃園到苗栗一帶，再來是臺中與臺南。圖旁列出各區與各縣市的家數，數字由證交所與櫃買中心的開放資料產生。",
+  "description": "一張從南方上空往北看的台灣立體地圖。本島和澎湖躺在海裡，中央山脈從北到南隆起，西部是平原和城市，東部山海相接；金門和馬祖放在左上角的小框，位置移近過。每個縣市有一根琥珀色柱子，由一片一片圓盤疊成，一片代表一家上市櫃生技醫療公司，每十片有一條粗線，登記地址在哪個縣市就疊在哪裡，和工廠位置無關；圖下的文字列出各區與各縣市的家數，每個月隨開放資料更新。按步驟時，鏡頭依序降到雙北、桃竹苗、中部、南部和東部，可以看到科學園區與工廠：南港有螺旋狀 DNA 和藥瓶，新竹有血糖機和抗體，臺中有手術器械和疫苗瓶，虎尾有藥錠，南部有反應槽、注射器和植入物，宜蘭有眼藥水、藥膏和小鼠。誇大與示意的地方：山的高度放大到水平距離的五倍；房屋、樹、船、列車、風力發電機和園區都比真實大很多，園區只畫出那裡做的東西，不是建築的真實外觀；相鄰的園區稍微移開，避免重疊；高速鐵路的路線簡化過；海底的明暗依水深資料畫成，海裡其他陸地沒有畫。",
   "steps": [
-    { "id": "overview", "title": "總覽", "caption": "台灣上市櫃的生技醫療公司，一半以上登記在雙北。圖上標的是公司登記地址，不是工廠位置。" },
-    { "id": "taipei", "title": "雙北", "caption": "很多新藥公司、通路商和集團總部登記在這裡。" },
-    { "id": "hsinchu", "title": "桃竹苗", "caption": "新竹科學園區與竹北生醫園區聚集了醫材、檢測和生物藥公司。" },
-    { "id": "central", "title": "中部", "caption": "有做手術器械和血糖機的醫材廠，也有疫苗廠和細胞治療公司。" },
-    { "id": "south", "title": "南部", "caption": "南部科學園區有原料藥、醫美植入劑和 X 光感測板公司，高雄有玻尿酸醫材廠和連鎖中醫診所。" },
-    { "id": "east", "title": "東部", "caption": "家數少，以宜蘭的製藥廠為主。" }
+    {
+      "id": "overview",
+      "title": "總覽",
+      "caption": "台灣的生技醫療公司大多登記在西部，雙北最多。每根柱子立在一個縣市，一片圓盤就是一家上市櫃公司。位置看的是公司登記地址，工廠可能開在別的縣市。"
+    },
+    {
+      "id": "taipei",
+      "title": "雙北",
+      "caption": "很多新藥公司、通路商和集團總部登記在這裡。南港有國家生技研究園區，把研究單位、新創公司和食藥署放在一起；內湖有多家公司的總部，汐止有工廠生產快篩試劑。"
+    },
+    {
+      "id": "hsinchu",
+      "title": "桃竹苗",
+      "caption": "新竹科學園區有工廠做血糖機和試片，竹北生醫園區聚集了醫材和生物藥公司。竹南的工廠用細胞培養生產抗體藥的原料，桃園則有原料藥廠，供應藥的有效成分。"
+    },
+    {
+      "id": "central",
+      "title": "中部",
+      "caption": "臺中有公司替國際大廠做內視鏡手術器械，潭子有流感和破傷風疫苗廠，雲林虎尾有藥廠專做慢慢釋放的藥錠。南投的公司則研發給農作物用的生長調節劑。"
+    },
+    {
+      "id": "south",
+      "title": "南部",
+      "caption": "南部科學園區的臺南園區有原料藥廠，也有公司用膠原蛋白做皮膚植入劑，新營有學名藥廠。高雄園區在路竹一帶，醫療器材是那裡的主要產業之一。"
+    },
+    {
+      "id": "east",
+      "title": "東部",
+      "caption": "中央山脈的東側平地少，登記在這裡的公司也少。宜蘭有製藥廠生產眼科、皮膚科等學名藥，也有公司繁殖不帶特定病菌的大鼠和小鼠，供藥物研究使用。"
+    }
   ],
   "sources": [
-    { "label": "證交所上市公司基本資料", "url": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L" },
-    { "label": "櫃買中心上櫃公司基本資料", "url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O" },
-    { "label": "內政部縣市界線", "url": "https://data.gov.tw/dataset/7442" }
+    {
+      "label": "證交所上市公司基本資料",
+      "url": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L"
+    },
+    {
+      "label": "櫃買中心上櫃公司基本資料",
+      "url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O"
+    },
+    {
+      "label": "內政部縣市界線（政府資料開放授權條款），經 taiwan-atlas 整理",
+      "url": "https://data.gov.tw/dataset/7442"
+    },
+    {
+      "label": "地形與水深：AWS Terrain Tiles（SRTM、GMTED2010，美國地質調查局；ETOPO1，美國海洋暨大氣總署）",
+      "url": "https://registry.opendata.aws/terrain-tiles/"
+    },
+    {
+      "label": "土地覆蓋：© ESA WorldCover 2021，含經處理的 Copernicus Sentinel 資料（CC BY 4.0）",
+      "url": "https://esa-worldcover.org/en"
+    },
+    {
+      "label": "園區位置與河流：© OpenStreetMap 貢獻者（ODbL）",
+      "url": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "label": "國家生技研究園區：園區簡介",
+      "url": "https://nbrp.sinica.edu.tw/pages/98"
+    },
+    {
+      "label": "新竹科學園區管理局",
+      "url": "https://www.sipa.gov.tw/"
+    },
+    {
+      "label": "中部科學園區管理局：園區簡介",
+      "url": "https://www.ctsp.gov.tw/chinese/03-Intro/02-intro.aspx?v=1&fr=1028&no=1030"
+    },
+    {
+      "label": "南部科學園區管理局：臺南園區簡介",
+      "url": "https://www.stsp.gov.tw/web/WEB/Jsp/Page/cindex.jsp?frontTarget=DEFAULT&thisRootID=376"
+    },
+    {
+      "label": "南部科學園區管理局：高雄園區簡介",
+      "url": "https://www.stsp.gov.tw/web/WEB/Jsp/Page/cindex.jsp?frontTarget=DEFAULT&thisRootID=377"
+    },
+    {
+      "label": "各公司生產內容：本站公司頁（引用各公司年報與官網）",
+      "url": "https://skywitness.github.io/healthcare-chain/companies/"
+    }
   ]
 }

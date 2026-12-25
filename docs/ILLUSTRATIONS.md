@@ -38,4 +38,4 @@
 `src/three/scenes/<id>/`（`index.ts`＋`meta.json`），引擎在 `src/three/core/`（搬自姊妹站）。先顯示靜態海報，讀者捲到附近才載入。範例：`body-atlas`。截圖用 `shot.mjs scene <id>`。
 
 ## 舊元件
-`segment-art.ts`（14 張環節插畫，200 × 122）與 `draw.ts` 的人物、植物、建築仍可用在產業類圖解。`taiwan-map` 的家數讀 `src/data/tw-companies.json`，輪廓在 `taiwan-outline.json`。`hospital-devices` 的等級查自食藥署醫療器材許可證資料。
+`segment-art.ts`（14 張環節插畫，200 × 122）與 `draw.ts` 的人物、植物、建築仍可用在產業類圖解。`taiwan-map` 的家數讀 `src/data/tw-companies.json`；底圖由 `scripts/illustrations/shapes/taiwan.mjs` 產生，再用 `taiwan-shots.mjs --kb 128` 轉檔（先設 `TW_DATA`）。`hospital-devices` 的等級查自食藥署醫療器材許可證資料。
