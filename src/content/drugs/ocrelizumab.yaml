@@ -1,0 +1,154 @@
+inn: ocrelizumab
+nameZh: ocrelizumab
+brands:
+- name: Ocrevus
+- name: Ocrevus Zunovo
+  note: 美國的皮下注射劑型
+modality: antibody
+target: CD20
+tagline: 清除 B 細胞的抗體，用於多發性硬化症，包括原本少有藥可用的原發進展型
+mechanism: 多發性硬化症是免疫系統攻擊腦和脊髓裡包住神經的髓鞘，神經訊號因此中斷。ocrelizumab 會抓住 B 細胞表面的 CD20，讓身體清掉這些免疫細胞，減少攻擊。確切的作用方式目前還不完全清楚。
+developers:
+- company: roche
+  name: 羅氏
+  role: 開發與銷售，美國由旗下基因泰克負責
+diseases:
+- 復發型多發性硬化症
+- 原發進展型多發性硬化症
+diseasePages:
+- brain-nerve
+approvals:
+- market: US
+  status: approved
+  date: '2017-03-28'
+  indication: 成人的復發型與原發進展型多發性硬化症。皮下注射劑型在 2024-09-13 核准；2026 年 5 月起增加 10 歲以上的復發緩解型病童。
+  src: fda-approval
+- market: EU
+  status: approved
+  date: '2018-01-08'
+  indication: 有疾病活動的成人復發型多發性硬化症，以及早期、影像上有發炎跡象的成人原發進展型多發性硬化症。
+  src: ema
+- market: JP
+  status: not-approved
+  indication: 日本未核准。PMDA 的核准清單查到 2026 年 12 月 18 日，沒有這個藥。
+  src: pmda-2026
+- market: CN
+  status: approved
+  date: '2025-03'
+  dateNote: 公司在 2025-03-31 公布獲批
+  indication: 成人的復發型與原發進展型多發性硬化症
+  src: cn-news
+- market: TW
+  status: not-approved
+  indication: 台灣未核准。食藥署的許可證資料中沒有這個藥。
+  src: tfda
+trials:
+- name: OPERA I
+  nct: NCT01247324
+  phase: 三期
+  enrolled: 821
+  duration: 96 週
+  population: 復發型多發性硬化症成人病人
+  comparator: 注射型干擾素（Rebif），雙盲
+  result: 平均每人每年復發 0.156 次，干擾素組是 0.292 次，相對少 46%。整個試驗期間沒有復發的人，用藥組占 83%，干擾素組占 71%。
+  src: label
+- name: OPERA II
+  nct: NCT01412333
+  phase: 三期
+  enrolled: 835
+  duration: 96 週
+  population: 復發型多發性硬化症成人病人
+  comparator: 注射型干擾素（Rebif），雙盲
+  result: 平均每人每年復發 0.155 次，干擾素組是 0.290 次，相對少 47%。把兩個試驗合起來看，失能確定惡化的人，用藥組占 9.8%，干擾素組占 15.2%。
+  src: label
+- name: ORATORIO
+  nct: NCT01194570
+  phase: 三期
+  enrolled: 732
+  duration: 至少 120 週
+  population: 原發進展型多發性硬化症成人病人
+  comparator: 安慰劑，雙盲
+  result: 失能確定惡化的人，用藥組占 32.9%，安慰劑組占 39.3%，風險約少 24%。差距比復發型的試驗小。事後的探索性分析中，女性病人在兩組的惡化比例相近。
+  src: label
+sideEffects:
+  common: 上呼吸道感染與輸注反應最常見。復發型試驗中，34% 的人有輸注反應，干擾素組為 10%。原發進展型試驗還多了皮膚和下呼吸道感染。
+  serious: 可能發生嚴重感染、B 型肝炎復發、罕見的腦部病毒感染（PML）、免疫引起的腸炎與肝損傷。對照試驗中癌症也比較多，乳癌在用藥女性是 781 人中 6 人，對照組 668 人中沒有。
+  src: label
+reimbursement:
+  taiwan: 台灣沒有許可證，2026 年 1 月的健保品項表也沒有這個藥。
+  src: nhi
+chainNotes:
+- 美國和歐盟都已經有皮下注射劑型。美國的皮下劑型沒有重做大型療效試驗，而是用試驗證明進到體內的藥量和靜脈輸注相當。
+- 2025 年 4 月，羅氏公布高劑量試驗沒有達到主要目標，加大劑量沒有讓失能惡化得更慢。
+- 中國在 2025 年 3 月核准，2026 年 1 月起列入國家醫保目錄；日本和台灣都沒有核准。同一個藥，各市場上市的時間可以差很多年。
+glossary:
+- monoclonal-antibody
+- immune-system
+- control-group
+- endpoint
+- formulation
+sources:
+- key: label
+  title: openFDA：Ocrevus 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22OCREVUS%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+  note: 皮下注射劑型的仿單與核准紀錄為 BLA761371（2024-09-13）
+- key: fda-approval
+  title: openFDA：Ocrevus 核准紀錄（BLA761053）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22BLA761053%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+  note: 高劑量試驗（MUSETTE）的結果見羅氏 2025-04-02 新聞稿：https://www.roche.com/media/releases/med-cor-2025-04-02
+- key: ema
+  title: Ocrevus | European Medicines Agency
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/ocrevus
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: pmda-2026
+  title: 2026年度承認品目一覧（新医薬品）
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/files/000283984.pdf
+  type: regulator
+  lang: ja
+  accessed: '2026-12-25'
+  note: 更早的核准見英文清單（2004 年 4 月至 2026 年 6 月）：https://www.pmda.go.jp/files/000283995.pdf
+- key: cn-news
+  title: 罗氏制药罗可适在华获批用于治疗复发型和原发进展型多发性硬化症
+  publisher: 智通財經（老虎證券轉載）
+  url: https://www.itiger.com/news/2523942971
+  type: news
+  lang: zh-CN
+  published: '2025-03-31'
+  accessed: '2026-12-25'
+  note: 列入醫保目錄（2026-01-01 起）見國家醫保目錄 2025 年版第 308 項：https://ybj.sh.gov.cn/cmsres/7d/7d35775ee6eb4f82a941eb808190da94/aaf2ae7d166f3c2bc6da66ee98a55f23.pdf
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: '2026-12'
+  accessed: '2026-12-24'
+- key: nhi
+  title: 全民健康保險藥物給付項目及支付標準（附件二品項表、附件六給付規定）
+  publisher: 全國法規資料庫
+  url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060035
+  type: law
+  lang: zh-TW
+  published: '2026-08-24'
+  accessed: '2026-12-25'
+  note: 附件二與附件六是 2026 年 1 月的公告內容
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: writer-drug-5
+  checkedBy: checker-drug-5
+  checkedOn: "2026-12-25"

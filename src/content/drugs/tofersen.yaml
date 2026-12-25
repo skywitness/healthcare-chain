@@ -1,0 +1,147 @@
+inn: tofersen
+nameZh: tofersen
+brands:
+- name: Qalsody
+  nameZh: 克索脊
+modality: rna
+target: SOD1 的傳訊 RNA
+tagline: 只給約 2% 漸凍症病人用的 RNA 藥，靠血液指標先獲核准，臨床效果仍待確認
+mechanism: 約 2% 的漸凍症（ALS）和 SOD1 基因突變有關，突變會做出有毒的 SOD1 蛋白，傷害控制肌肉的神經細胞。tofersen 是一小段人工合成的反義寡核苷酸，會黏住 SOD1 的傳訊 RNA 並讓它被分解，SOD1 蛋白就做得少。藥要打進脊椎腔，才能到達神經系統。
+developers:
+- company: biogen
+  name: 百健
+  role: 開發與銷售
+diseases:
+- SOD1 基因突變的漸凍症（ALS）
+diseasePages:
+- brain-nerve
+- rare-diseases
+approvals:
+- market: US
+  status: conditional
+  date: '2023-04-25'
+  dateNote: 加速核准，依據是血液中的神經損傷指標下降，公司還要用試驗確認臨床好處
+  indication: SOD1 基因突變的成人漸凍症病人。
+  src: fda-approval
+- market: EU
+  status: approved
+  date: '2024-05-29'
+  dateNote: 「例外情況」核准：病人太少，無法取得完整資料
+  indication: SOD1 基因突變的成人漸凍症病人
+  src: ema
+- market: JP
+  status: approved
+  date: '2024-12-27'
+  indication: 減慢 SOD1 基因突變漸凍症病人的功能退化
+  src: pmda-list
+- market: CN
+  status: conditional
+  date: '2024-09'
+  dateNote: 附條件批准；公司在 2024-10-08 對外公布
+  indication: SOD1 基因突變的成人漸凍症病人
+  src: yicai
+- market: TW
+  status: approved
+  date: '2025-12-19'
+  dateNote: 罕見疾病用藥許可證
+  indication: SOD1 基因突變相關的成人肌萎縮性側索硬化症（漸凍症）
+  src: tfda
+trials:
+- name: VALOR（C 部分）
+  nct: NCT02623699
+  phase: 三期
+  enrolled: 108
+  duration: 28 週
+  population: 有 SOD1 突變並已出現無力症狀的漸凍症成人
+  comparator: 安慰劑，雙盲
+  result: 主要目標沒有達到。在病程較快的 60 人中，用藥組的功能量表只比安慰劑組少退步 1.2 分，差距沒有統計意義。血液中的神經損傷指標（NfL）則有差別：用藥組降到原本的 0.45 倍，安慰劑組是 1.12 倍。
+  src: label
+- name: VALOR 的延伸追蹤
+  phase: 開放式延伸試驗
+  enrolled: 108
+  duration: 最終分析在第 148 週
+  population: VALOR 的 108 人都納入分析。做完 VALOR 可以選擇加入，原本用安慰劑的人改用藥；走完延伸試驗的有 46 人
+  comparator: 沒有安慰劑組，比較早開始和晚約半年開始用藥的人
+  result: 早開始用藥的人，功能退化、死亡或需要長期用呼吸器的情形都有較少的傾向，但差距都沒有統計意義。仿單提醒，這類沒有對照的資料要小心解讀。
+  src: label
+sideEffects:
+  common: 疼痛最常見（用藥組 42%，安慰劑組 22%），其他有疲倦、關節痛、肌肉痛，以及腦脊髓液中白血球增加。
+  serious: 臨床試驗中有 8 人出現脊髓炎或神經根炎，4 人出現顱內壓升高或視神經乳頭水腫，也有無菌性腦膜炎的案例。
+  src: label
+reimbursement:
+  taiwan: 2025 年 12 月才取得許可證。2026 年 1 月的健保品項表沒有這個藥，本站也沒有查到之後納入給付的公告。
+  src: nhi
+chainNotes:
+- 這個藥要先做基因檢測才知道適不適用。能不能找到病人，取決於漸凍症病人有沒有常規做 SOD1 檢測。
+- 它是用替代指標換取提早核准的例子：主要試驗沒有證明病人功能變好，FDA 依血液指標先放行，再要求公司補資料。
+- 台灣許可證列出的成品製造廠，是百健在美國北卡羅來納州的工廠。
+glossary:
+- antisense-oligonucleotide
+- accelerated-approval
+- surrogate-endpoint
+- biomarker
+- mutation
+- orphan-drug
+sources:
+- key: label
+  title: openFDA：Qalsody 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22QALSODY%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: fda-approval
+  title: openFDA：Qalsody 核准紀錄（NDA215887）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA215887%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: ema
+  title: Qalsody | European Medicines Agency
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/qalsody
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+  note: SOD1 突變占所有漸凍症病人約 2%，見此頁說明
+- key: pmda-list
+  title: List of Approved Drugs, April 2004 to June 2026
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/files/000283995.pdf
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: yicai
+  title: China Gives Conditional Approval for Biogen’s ALS Jab
+  publisher: 第一財經（Yicai Global）
+  url: https://www.yicaiglobal.com/news/china-grants-conditional-approval-to-biogens-als-injection
+  type: news
+  lang: en
+  published: '2024-10-09'
+  accessed: '2026-12-25'
+  note: 獲批月份（2024 年 9 月）見新華網 2025-06-10 報導：https://www.news.cn/health/20250610/252e332fa8854cffbf9804123d7b0a63/c.html
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: '2026-12'
+  accessed: '2026-12-24'
+- key: nhi
+  title: 全民健康保險藥物給付項目及支付標準（附件二品項表、附件六給付規定）
+  publisher: 全國法規資料庫
+  url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060035
+  type: law
+  lang: zh-TW
+  published: '2026-08-24'
+  accessed: '2026-12-25'
+  note: 附件二與附件六是 2026 年 1 月的公告內容
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: writer-drug-5
+  checkedBy: checker-drug-5
+  checkedOn: "2026-12-25"

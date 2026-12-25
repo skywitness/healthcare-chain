@@ -1,0 +1,123 @@
+inn: suzetrigine
+nameZh: suzetrigine
+brands:
+- name: Journavx
+modality: small-molecule
+target: NaV1.8 鈉離子通道
+tagline: 不走鴉片類路線的口服止痛藥，用於急性疼痛，目前只在美國核准
+mechanism: 受傷時，痛的訊號由周邊神經傳到脊髓和大腦。NaV1.8 是痛覺神經上的一種鈉離子通道，像傳訊號的開關。suzetrigine 專門關掉這個開關，讓痛的訊號傳不出去。它作用在周邊神經，和作用在鴉片受體的止痛藥不同。
+developers:
+- company: vertex
+  name: 福泰製藥（Vertex）
+  role: 開發與銷售
+diseases:
+- 中度到重度急性疼痛
+diseasePages:
+- brain-nerve
+approvals:
+- market: US
+  status: approved
+  date: '2025-01-30'
+  indication: 成人的中度到重度急性疼痛，包括手術後疼痛。
+  src: fda-approval
+- market: EU
+  status: not-approved
+  indication: 公司 2026 年第三季公告只列出美國核准。
+  src: vertex-q3
+- market: JP
+  status: not-approved
+  indication: 日本未核准。PMDA 的核准清單查到 2026 年 12 月 18 日，沒有這個藥。
+  src: pmda-2026
+- market: CN
+  status: not-approved
+  indication: 公司 2026 年第三季公告只列出美國核准。
+  src: vertex-q3
+- market: TW
+  status: not-approved
+  indication: 台灣未核准。食藥署的許可證資料中沒有這個藥。
+  src: tfda
+trials:
+- name: 腹部整形手術後疼痛試驗
+  nct: NCT05558410
+  phase: 三期
+  enrolled: 1118
+  duration: 48 小時
+  population: 腹部整形手術後有中度到重度疼痛的成人
+  comparator: 安慰劑，以及鴉片類複方止痛藥（hydrocodone 加乙醯胺酚），雙盲
+  result: 48 小時的止痛總分（越高越好）：用藥組 118.4，安慰劑組 70.1，鴉片類複方組 111.8。明顯優於安慰劑；和鴉片類複方相比沒有明顯差別。
+  src: label
+- name: 拇趾外翻手術後疼痛試驗
+  nct: NCT05553366
+  phase: 三期
+  enrolled: 1073
+  duration: 48 小時
+  population: 拇趾外翻手術後有中度到重度疼痛的成人
+  comparator: 安慰劑，以及鴉片類複方止痛藥（hydrocodone 加乙醯胺酚），雙盲
+  result: 48 小時的止痛總分：用藥組 99.9，安慰劑組 70.6，鴉片類複方組 120.1。優於安慰劑，但止痛分數明顯比鴉片類複方低。疼痛明顯減輕的時間中位數為 240 分鐘，安慰劑組為 480 分鐘。
+  src: label
+sideEffects:
+  common: 搔癢、肌肉痙攣、肌酸激酶上升與皮疹，發生率都在 1% 到 2% 左右。噁心或嘔吐的比例比鴉片類複方組低，在腹部手術的試驗中是 20.3% 對 33.5%。
+  serious: 兩個試驗合計，因不良事件停藥的比例是 0.6%，和鴉片類複方組相同，安慰劑組是 0.2%。這個藥會和許多藥物互相影響，不能和強效的 CYP3A 抑制劑併用，也可能降低部分荷爾蒙避孕藥的效果。中重度肝功能不全的人風險較高。
+  src: label
+reimbursement:
+  taiwan: 台灣未核准，沒有健保給付。
+  src: tfda
+chainNotes:
+- 兩個主要試驗的對照組都包含鴉片類止痛藥。結果是贏過安慰劑，沒有贏過鴉片類複方；它的價值在於提供另一種作用方式。
+- 公司公布 2026 年第三季在美國開出超過 75 萬張處方，單季營收 5,800 萬美元。處方量成長比營收快。
+- 用在糖尿病神經痛的兩個三期試驗還在收案，屬於試驗中的用途，公司預計 2027 年年中公布結果。
+- 加拿大衛生部在 2026 年 5 月受理這個藥的上市申請，還在審查；本站沒有查到核准的消息。
+glossary:
+- small-molecule
+- target
+- placebo
+- control-group
+- receptor
+sources:
+- key: label
+  title: openFDA：Journavx 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22JOURNAVX%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+  note: 噁心或嘔吐的比例見這兩個試驗的論文（Anesthesiology）：https://pmc.ncbi.nlm.nih.gov/articles/PMC12061372/
+- key: fda-approval
+  title: openFDA：Journavx 核准紀錄（NDA219209）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA219209%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: pmda-2026
+  title: 2026年度承認品目一覧（新医薬品）
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/files/000283984.pdf
+  type: regulator
+  lang: ja
+  accessed: '2026-12-25'
+  note: 更早的核准見英文清單（2004 年 4 月至 2026 年 6 月）：https://www.pmda.go.jp/files/000283995.pdf
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: '2026-12'
+  accessed: '2026-12-24'
+- key: vertex-q3
+  title: Vertex Reports Third Quarter 2026 Financial Results
+  publisher: 福泰製藥（BioSpace 刊登的新聞稿）
+  url: https://biospace.com/press-releases/vertex-reports-third-quarter-2026-financial-results
+  type: press-release
+  lang: en
+  published: '2026-11-02'
+  accessed: '2026-12-25'
+  note: 加拿大受理審查見該公司 2026-05-21 新聞稿：https://www.biospace.com/press-releases/vertex-announces-new-drug-submission-for-suzetrigine-has-been-accepted-for-review-by-health-canada-for-the-treatment-of-moderate-to-severe-acute-pain-in-adults
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: writer-drug-5
+  checkedBy: checker-drug-5
+  checkedOn: "2026-12-25"

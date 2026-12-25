@@ -1,0 +1,145 @@
+inn: emicizumab
+nameZh: emicizumab
+brands:
+- name: Hemlibra
+  nameZh: 血甯博
+modality: antibody
+target: 第九凝血因子（活化）與第十凝血因子
+tagline: 一手抓一個凝血因子的雙特異性抗體，代替 A 型血友病人缺少的第八因子
+mechanism: A 型血友病人缺少第八凝血因子，血不容易止住。第八因子平常的工作，是把第九和第十因子拉在一起，讓凝血反應繼續往下走。emicizumab 是雙特異性抗體，兩隻手分別抓住這兩個因子，代替第八因子把它們湊在一起。它長得和第八因子不同，所以體內已有第八因子抗體的病人也能用。
+developers:
+- company: chugai
+  name: 中外製藥
+  role: 發明與生產，日本與台灣銷售
+- company: roche
+  name: 羅氏
+  role: 取得授權，共同開發並在其他地區銷售
+diseases:
+- A 型血友病
+diseasePages:
+- rare-diseases
+approvals:
+- market: US
+  status: approved
+  date: '2017-11-16'
+  indication: 先核准用於有第八因子抗體的 A 型血友病人，2018-10-04 擴大到沒有抗體的病人。用於平常預防出血。
+  src: fda-approval
+- market: EU
+  status: approved
+  date: '2018-02-23'
+  indication: 預防 A 型血友病出血：有第八因子抗體的病人，或沒有抗體但屬於重度、或是出血嚴重的中度病人
+  src: ema
+- market: JP
+  status: approved
+  date: '2018-03-23'
+  indication: 先天性第八因子缺乏的病人。2018-12-21 擴大到沒有抗體的病人，2022-06-20 增加後天性 A 型血友病。
+  src: pmda-list
+- market: CN
+  status: approved
+  date: '2018-11-30'
+  indication: 核准時用於有第八因子抗體的 A 型血友病人，預防出血
+  src: nmpa-news
+- market: TW
+  status: approved
+  date: '2018-08-28'
+  indication: A 型血友病人的常規預防性治療，有沒有第八因子抗體都適用
+  src: tfda
+trials:
+- name: HAVEN 3
+  nct: NCT02847637
+  phase: 三期
+  enrolled: 152
+  duration: 至少 24 週
+  population: 12 歲以上、沒有第八因子抗體的 A 型血友病人
+  comparator: 不做預防性治療；其中 89 人隨機分組，沒有遮盲。另外 63 人原本就在做預防治療，都改用這個藥，其中部分人和自己過去的紀錄比
+  result: 需要治療的出血，兩個用藥組換算成每年 1.5 次與 1.3 次，沒有預防治療的組是 38.2 次，約少 96% 到 97%。用藥組有 56% 到 60% 的人完全沒有需要治療的出血，對照組沒有人做到。
+  src: label
+- name: HAVEN 1
+  nct: NCT02622321
+  phase: 三期
+  enrolled: 109
+  duration: 至少 24 週
+  population: 12 歲以上、有第八因子抗體的 A 型血友病人
+  comparator: 不做預防性治療；其中 53 人隨機分組，沒有遮盲
+  result: 需要治療的出血，用藥組換算成每年 2.9 次，沒有預防治療的組是 23.3 次，約少 87%。完全沒有需要治療出血的人，用藥組占 63%，對照組占 6%。
+  src: label
+sideEffects:
+  common: 注射部位反應（22%）、頭痛（15%）和關節痛（15%）。
+  serious: 美國仿單有加框警語：和另一種止血藥「活化凝血酶原複合濃縮劑」（aPCC）大量併用時，曾發生血栓性微血管病變和血栓。
+  src: label
+reimbursement:
+  taiwan: 健保有條件給付。2019 年先給付有第八因子抗體的病人；2023 年 7 月擴大到嚴重、沒有抗體而且符合特定條件的病人；2026 年 3 月再取消其中的年齡與出血次數等條件。截至 2026 年 3 月，納入健保血友病照護網的 A 型血友病人有 866 名。
+  src: mohw-hemophilia
+chainNotes:
+- 傳統治療是從靜脈補充第八因子，這個藥改成皮下注射。凝血因子產品的廠商因此多了一個不同類型的對手。
+- 它由日本中外製藥的研究人員發明，再授權給羅氏推向全球。三位發明人在 2026 年獲得拉斯克臨床醫學研究獎。
+- 台灣許可證列出的工廠包括中外製藥在東京和宇都宮的廠，以及韓國的三星生物，後者是代工廠。
+glossary:
+- bispecific-antibody
+- monoclonal-antibody
+- boxed-warning
+- licensing
+- cdmo
+sources:
+- key: label
+  title: openFDA：Hemlibra 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22HEMLIBRA%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: fda-approval
+  title: openFDA：Hemlibra 核准紀錄（BLA761083）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22BLA761083%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: ema
+  title: Hemlibra | European Medicines Agency
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/hemlibra
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: pmda-list
+  title: List of Approved Drugs, April 2004 to June 2026
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/files/000283995.pdf
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+  note: 發明與授權經過、拉斯克獎見中外製藥 2026-09-10 新聞稿（Business Wire India 刊登）：https://www.uniindia.com/business-wire-india/three-chugai-researchers-behind-the-discovery-of-hemlibra-for-hemophilia-a-receive-prestigious-us-la/174737
+- key: nmpa-news
+  title: 用于罕见病治疗的艾美赛珠单抗注射液获批上市
+  publisher: 中國國家藥品監督管理局（看看新聞網轉載）
+  url: https://www.kankanews.com/detail/DgwMkRxLPyW
+  type: news
+  lang: zh-CN
+  published: '2018-12-04'
+  accessed: '2026-12-25'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: '2026-12'
+  accessed: '2026-12-24'
+  note: 製造廠與製程欄位見許可證衛部菌疫輸字第001086號
+- key: mohw-hemophilia
+  title: 持續完善血友病照護網絡 提升病友生活品質與治療可近性
+  publisher: 衛生福利部中央健康保險署
+  url: https://www.mohw.gov.tw/cp-2704-86168-1.html
+  type: government
+  lang: zh-TW
+  published: '2026-04-17'
+  accessed: '2026-12-25'
+  note: 給付規定第 4.2.7 節的修訂前後對照（2026 年 3 月 1 日生效）：https://www.rootlaw.com.tw/Attach/S-Doc/01611502130016-002.pdf
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: writer-drug-5
+  checkedBy: checker-drug-5
+  checkedOn: "2026-12-25"

@@ -1,0 +1,131 @@
+inn: elexacaftor / tezacaftor / ivacaftor
+nameZh: elexacaftor／tezacaftor／ivacaftor
+brands:
+- name: Trikafta
+  note: 美國商品名
+- name: Kaftrio
+  note: 歐盟商品名，搭配另外的 ivacaftor 使用
+modality: small-molecule
+target: CFTR 氯離子通道
+tagline: 囊狀纖維化症的三合一口服藥，修正壞掉的氯離子通道，在亞洲很少用得到
+mechanism: 囊狀纖維化症病人的 CFTR 基因有突變，細胞表面的氯離子通道數量不足或打不開，痰液和分泌物因此變得濃稠，反覆感染並傷害肺部。這三個成分分工合作：elexacaftor 和 tezacaftor 幫通道蛋白折好並送到細胞表面，ivacaftor 讓通道打開久一點。它修正的是蛋白，沒有改變基因，不是把基因修好。
+developers:
+- company: vertex
+  name: 福泰製藥（Vertex）
+  role: 開發與銷售
+diseases:
+- 囊狀纖維化症
+diseasePages:
+- rare-diseases
+approvals:
+- market: US
+  status: approved
+  date: '2019-10-21'
+  indication: 現在用於 2 歲以上、CFTR 基因至少有一個會做出蛋白、或對藥有反應的突變的病人。適用的突變在 2026-03-27 擴大。
+  src: fda-approval
+- market: EU
+  status: approved
+  date: '2020-08-21'
+  indication: 2 歲以上、CFTR 基因至少有一個非第一類突變的病人，和 ivacaftor 併用
+  src: ema
+- market: JP
+  status: not-approved
+  indication: 日本未核准，PMDA 的核准清單查到 2026 年 12 月 18 日，沒有這個藥。日本登錄的病人約 60 人。厚生勞動省把它列入公開徵求開發廠商的清單，到 2026 年 10 月還沒有廠商表示要開發。
+  src: mhlw-cf
+- market: CN
+  status: unknown
+  indication: 沒有查到官方的核准資料。
+- market: TW
+  status: not-approved
+  indication: 台灣未核准。食藥署的許可證資料中沒有這個藥。
+  src: tfda
+trials:
+- name: VX17-445-102
+  nct: NCT03525444
+  phase: 三期
+  enrolled: 403
+  duration: 24 週
+  population: 12 歲以上，有一個 F508del 突變、另一個突變對舊藥沒有反應的病人
+  comparator: 安慰劑，雙盲
+  result: 肺功能（第一秒用力呼氣量占預測值的比例）：第 4 週時，用藥組比安慰劑組多 13.8 個百分點，到 24 週仍多 14.3 個百分點。肺部急性惡化的次數，用藥組 41 次，安慰劑組 113 次，約少 63%。
+  src: label
+- name: VX17-445-103
+  nct: NCT03525548
+  phase: 三期
+  enrolled: 107
+  duration: 4 週
+  population: 12 歲以上，兩個都是 F508del 突變的病人
+  comparator: 同公司的前一代藥（tezacaftor／ivacaftor），雙盲
+  result: 第 4 週時，用藥組的肺功能比前一代藥多進步 10.0 個百分點。這個試驗只看 4 週。
+  src: label
+sideEffects:
+  common: 頭痛、上呼吸道感染、腹痛、腹瀉、皮疹，以及肝指數和肌酸激酶上升。
+  serious: 美國仿單有加框警語：可能造成嚴重肝損傷，曾有人因肝衰竭需要換肝或死亡，沒有肝病史的人也發生過。上市後還有顱內壓升高、憂鬱和自殺想法的通報。
+  src: label
+reimbursement:
+  taiwan: 台灣未核准，沒有健保給付。台北榮總在 2026 年 1 月說明，全台通報的囊狀纖維化症病例只有 18 例，醫師推估還有數十到上百人沒有被診斷出來。
+  src: nownews
+chainNotes:
+- 囊狀纖維化症在歐美白人較常見，東亞很少。病人集中在哪裡，藥廠就先在哪裡申請，這個藥在歐美都已核准，在日本和台灣還沒有。
+- 福泰製藥一代接一代推出新組合：第二個主要試驗的對照組，就是同公司的前一代藥；下一代的 Alyftrek 也已經上市。
+- 能不能用藥要看突變類型，所以基因檢測是用藥的前提。
+glossary:
+- small-molecule
+- mutation
+- orphan-drug
+- boxed-warning
+- protein
+sources:
+- key: label
+  title: openFDA：Trikafta 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22TRIKAFTA%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: fda-approval
+  title: openFDA：Trikafta 核准紀錄（NDA212273）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA212273%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: ema
+  title: Kaftrio | European Medicines Agency
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/kaftrio
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: mhlw-cf
+  title: 未承認薬・適応外薬の要望（elexacaftor / ivacaftor / tezacaftor）
+  publisher: 日本厚生勞動省
+  url: https://www.mhlw.go.jp/content/11120000/R7-14.pdf
+  type: government
+  lang: ja
+  accessed: '2026-12-25'
+  note: 徵求開發廠商的清單（2026-10-06 更新）：https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139149_00003.html。PMDA 核准清單，2004 年 4 月至 2026 年 6 月見 https://www.pmda.go.jp/files/000283995.pdf，2026 年度見 https://www.pmda.go.jp/files/000283984.pdf
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: '2026-12'
+  accessed: '2026-12-24'
+- key: nownews
+  title: 濃痰咳不出！北榮揪出罕見囊性纖維化
+  publisher: NOWnews 今日新聞
+  url: https://www.nownews.com/news/6781444
+  type: news
+  lang: zh-TW
+  published: '2026-01-30'
+  accessed: '2026-12-25'
+  note: 歐美白人與東亞發生率的差別也見此篇。Alyftrek 的銷售見福泰製藥 2026 年第三季公告：https://biospace.com/press-releases/vertex-reports-third-quarter-2026-financial-results
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: writer-drug-5
+  checkedBy: checker-drug-5
+  checkedOn: "2026-12-25"

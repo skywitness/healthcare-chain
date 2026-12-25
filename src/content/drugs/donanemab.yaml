@@ -1,0 +1,142 @@
+inn: donanemab
+nameZh: donanemab
+brands:
+- name: Kisunla
+  nameZh: 欣智樂
+modality: antibody
+target: 類澱粉蛋白 β（已沉積在斑塊裡的焦麩胺酸型）
+tagline: 清除腦中類澱粉斑塊的抗體，用於早期阿茲海默症，作用是減慢退化，不是恢復記憶
+mechanism: 阿茲海默症病人的腦中會堆積類澱粉蛋白 β，形成斑塊。donanemab 只認斑塊裡一種變了形的類澱粉蛋白，抓住之後讓身體把斑塊清掉。它不能修復已經受損的腦細胞，試驗看到的是退化速度變慢。
+developers:
+- company: eli-lilly
+  name: 禮來
+  role: 開發與銷售
+diseases:
+- 早期阿茲海默症
+diseasePages:
+- brain-nerve
+approvals:
+- market: US
+  status: approved
+  date: '2024-07-02'
+  indication: 用於阿茲海默症，限輕度認知障礙或輕度失智階段開始使用。
+  src: fda-approval
+- market: EU
+  status: approved
+  date: '2025-09-24'
+  indication: 用於早期阿茲海默症，限腦中確認有類澱粉蛋白，而且沒有或只有一個 ApoE ε4 基因的成人。
+  src: ema
+- market: JP
+  status: approved
+  date: '2024-09-24'
+  indication: 減慢阿茲海默症引起的輕度認知障礙與輕度失智的惡化
+  src: pmda-list
+- market: CN
+  status: approved
+  date: '2024-12'
+  dateNote: 公司在 2024-12-18 公布獲批
+  indication: 成人因阿茲海默症引起的輕度認知障礙與輕度失智
+  src: xinhua
+- market: TW
+  status: approved
+  date: '2025-04-07'
+  indication: 阿茲海默症引起的輕度認知障礙與輕度失智；限沒有或只有一個 ApoE ε4 基因的病人
+  src: tfda
+trials:
+- name: TRAILBLAZER-ALZ 2
+  nct: NCT04437511
+  phase: 三期
+  enrolled: 1736
+  duration: 76 週（約 18 個月）
+  population: 腦中有類澱粉蛋白的輕度認知障礙或輕度失智病人
+  comparator: 安慰劑，雙盲
+  result: 兩組的症狀都變差。用臨床失智量表（CDR-SB，分數越高越嚴重）評估，安慰劑組惡化 2.42 分，用藥組惡化 1.72 分，差 0.70 分，約少 29%。主要指標 iADRS 的總分是 144 分，用藥組退步 10.2 分，安慰劑組退步 13.1 分，相差 2.92 分。量表分數的差距，不等於病人或家屬感受得到的差別。
+  src: label
+- name: TRAILBLAZER-ALZ 6
+  nct: NCT05738486
+  phase: 三期
+  enrolled: 842
+  duration: 到第 52 週的結果
+  population: 條件和前一個試驗相近的早期阿茲海默症病人；人數是仿單列出、至少用過一次藥的人
+  comparator: 沒有安慰劑組，比較不同的起始療程
+  result: 想知道調整起始療程能不能減少副作用。原本的療程有 24.9% 的人出現腦水腫型的影像變化，調整後的療程是 16.2%。兩種療程清除斑塊的效果相近。
+  src: label
+sideEffects:
+  common: 輸注反應、頭痛，以及腦部水腫或微小出血的影像變化（ARIA）。
+  serious: 美國仿單有加框警語：ARIA 可能嚴重甚至致命。TRAILBLAZER-ALZ 2 中，用藥組有 36% 出現 ARIA，安慰劑組為 14%；直徑超過 1 公分的腦出血分別為 0.5% 與 0.2%。有兩個 ApoE ε4 基因的人風險更高，用藥組有 55% 出現 ARIA。
+  src: label
+reimbursement:
+  taiwan: 沒有健保給付。2025 年 7 月健保署長說明，專家會議認為追蹤時間不夠長、長期效益不明，加上藥費高，不建議納入。2026 年 2 月的報導指出，健保的專家諮詢會議決議，欣智樂和同類的樂意保都暫不建議給付。
+  src: udn
+chainNotes:
+- 試驗用正子影像（PET）看斑塊清掉多少，達標的人就改打安慰劑；到第 76 週，69% 的人已經達標。用藥前後要做 PET、MRI 和基因檢測，影像設備與判讀人力會影響這個藥能不能普及。
+- 歐盟和台灣都排除有兩個 ApoE ε4 基因的人，美國沒有排除，但在加框警語中提醒風險。同一份試驗資料，各國主管機關畫的線不一樣。
+- 健保先看長期效益和成本再決定是否給付，已經取得許可證的藥也可能只能自費。
+glossary:
+- monoclonal-antibody
+- ct-mri
+- endpoint
+- boxed-warning
+- nhi-taiwan
+sources:
+- key: label
+  title: openFDA：Kisunla 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22KISUNLA%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+  note: 兩組各自的 iADRS 變化見 ClinicalTrials.gov 的結果頁：https://clinicaltrials.gov/study/NCT04437511
+- key: fda-approval
+  title: openFDA：Kisunla 核准紀錄（BLA761248）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22BLA761248%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: ema
+  title: Kisunla | European Medicines Agency
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/kisunla
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: pmda-list
+  title: List of Approved Drugs, April 2004 to June 2026
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/files/000283995.pdf
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: xinhua
+  title: 礼来阿尔茨海默病疗法记能达（多奈单抗注射液）在中国获批
+  publisher: 新華網
+  url: https://www.xinhuanet.com/digital/20241218/539ccc3e3ee443bd8d27c8ece5ccc307/c.html
+  type: news
+  lang: zh-CN
+  published: '2024-12-18'
+  accessed: '2026-12-25'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: '2026-12'
+  accessed: '2026-12-24'
+- key: udn
+  title: 失智藥物藥費破百萬健保暫不給付 專家：未來治療恐受限於經濟條件
+  publisher: 聯合報（經濟日報網站）
+  url: https://money.udn.com/money/story/5648/9302550
+  type: news
+  lang: zh-TW
+  published: '2026-02-01'
+  accessed: '2026-12-25'
+  note: 2025 年 7 月健保署長的說明，見中央社報導（科技新報轉載）：https://technews.tw/2025/07/31/leqembi-kisunla/
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: writer-drug-5
+  checkedBy: checker-drug-5
+  checkedOn: "2026-12-25"
