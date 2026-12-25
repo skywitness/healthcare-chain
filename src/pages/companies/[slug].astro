@@ -145,7 +145,7 @@ const relTypes = [...new Set(rel.map((r) => r.type))];
         <li>
           <p class="tl__date">{partialDateZh(t.date)}<span>{TIMELINE_KIND[t.kind]}</span></p>
           <div>
-            <p class="tl__title">{t.title}<Cite k={t.src} /></p>
+            <p class="tl__title">{t.title}{[t.src].flat().map((k) => <Cite k={k} />)}</p>
             {t.detail && <p class="tl__detail">{t.detail}</p>}
             {(t.upfront || t.milestones) && <p class="tl__detail">{t.upfront && <>頭期款：{t.upfront}</>}{t.upfront && t.milestones && '；'}{t.milestones && <>里程碑金上限：{t.milestones}</>}</p>}
           </div>

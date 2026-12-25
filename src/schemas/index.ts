@@ -144,7 +144,8 @@ export function makeSchemas(ref: Ref) {
             /** 授權案：頭期款與里程碑金上限分開寫 */
             upfront: z.string().optional(),
             milestones: z.string().optional(),
-            src: z.string(),
+            /** 一個或多個來源；第一個用在「近期大事」 */
+            src: z.union([z.string(), z.array(z.string()).min(1)]),
           }),
         )
         .max(10)

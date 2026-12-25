@@ -48,7 +48,7 @@ export function getIndustryEvents(): Promise<IndustryEvent[]> {
       for (const { id, data: d } of entries) {
         const segment = d.primarySegment.id;
         for (const t of d.timeline) {
-          const source = d.sources.find((x) => x.key === t.src);
+          const source = d.sources.find((x) => x.key === [t.src].flat()[0]);
           if (!source || t.date.length !== 10 || t.date > d.lastVerified) continue;
           out.push({
             company: id,
