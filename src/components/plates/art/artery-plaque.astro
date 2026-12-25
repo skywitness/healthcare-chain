@@ -1,0 +1,151 @@
+---
+/**
+ * 動脈怎麼塞住: the real heart (scripts/illustrations/shapes/coronary-heart.mjs) and, in front of it, one coronary artery cut open
+ * along its length (artery-wall.mjs). All artery pictures are photographed by one camera, so they lie exactly on top of each other;
+ * the plaque is whole (ap-plaque), torn and closed by a clot (ap-whole, ap-clot) or pressed aside by a stent (ap-stent).
+ * The last step moves on to the surface of a liver cell with real molecules (ldl-receptor.mjs).
+ * Pictures and sizes: views/artery-plaque.json, packed with `artery-wall.mjs pack`.
+ */
+import type { ImageMetadata } from 'astro';
+import Stage, { type StageLabel } from '../Stage.astro';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+const pics = import.meta.glob<{ default: ImageMetadata }>('../../../assets/anatomy/ap-*.avif', { eager: true });
+type Rect = readonly [x: number, y: number, w: number, h: number];
+const f = (n: number) => +n.toFixed(1);
+const photo = (id: string, [x, y, w, h]: Rect, cls = '') =>
+  (['light', 'dark'] as const).map((t) => `<image href="${pics[`../../../assets/anatomy/ap-${id}-${t}.avif`]!.default.src}" x="${f(x)}" y="${f(y)}" width="${f(w)}" height="${f(h)}" preserveAspectRatio="none" class="only-${t} ${cls}"/>`).join('');
+
+/* ── the artery: B() turns the picture plane of the studio camera (its units, world zero in the middle, y up) into drawing units;
+   a view's `box` is centred on a point of the world, so each picture's place in this plane is worked out from it ── */
+const K = 0.75, B = (x: number, y: number): [number, number] => [f(815 + K * x), f(291.5 - K * y)];
+const tile = (id: string, [x0, y0, x1, y1]: Rect, cls = '') => photo(id, [...B(x0, y1), (x1 - x0) * K, (y1 - y0) * K], cls);
+const cam = (x: number, y: number, w: number): [number, number, number] => [...B(x, y), f(w * K)];
+const D = (...p: [number, number][]) => p.map((q) => B(...q).join(' ')); // for path data
+const [WHOLE, CLOSE]: [Rect, Rect] = [[-604, -524, 636, 436], [-59.6, -312.6, 660.4, 147.4]];
+const artery = `<g class="ap__artery">${tile('whole', WHOLE)}${tile('healthy', [-604, -172, 16, 268], 'ap__t ap__t1')}${tile('streak', [-310.1, -147.3, 19.9, 2.7], 'ap__t ap__t2')}${tile('plaque', CLOSE, 'ap__t ap__t4')}${tile('clot', CLOSE, 'ap__t ap__t5')}${tile('stent', CLOSE, 'ap__t ap__t7')}</g>`;
+
+/* ── the heart, in its own group: on phones it moves above the artery ── */
+const HEART: Rect = [-24, 66, 440, 572], hx = (x: number) => HEART[0] + (x / 1000) * HEART[2], hy = (y: number) => HEART[1] + (y / 1300) * HEART[3];
+const SPOT: [number, number] = [f(hx(566)), f(hy(790))], LENS: [number, number, number] = [586, 432, 182];
+const lead = (d: string, to: string, cls: string, show: string) => `<g class="${cls}"><g data-show="${show}"><path d="M${d}L${to}" class="ap__lead"/><path d="M${to}h.01" class="ap__dot"/></g></g>`;
+const lens = `<g class="ap__lens" data-show="6"><circle cx="${LENS[0]}" cy="${LENS[1]}" r="${LENS[2] + 6}" class="ap__rim"/><g clip-path="url(#ap-lens)">${photo('muscle', [LENS[0] - LENS[2], LENS[1] - LENS[2], LENS[2] * 2, LENS[2] * 2])}</g></g>`;
+const chest = `<g class="ap__heart ap__body" mask="url(#ap-fade)">${photo('chest', [-226, -130, 792, 752.4], 'ap__chest')}</g>`;
+const heart = `<g class="ap__heart ap__body">${photo('heart', HEART)}${photo('heart-pale', [hx(330), hy(780), (550 / 1000) * HEART[2], (510 / 1300) * HEART[3]], 'ap__t ap__t6')}
+<path d="M322 512L${LENS[0] - 150} ${LENS[1] - 116}V${LENS[1] + 116}Z" class="ap__cone ap__wide" data-show="6"/>${lens}
+${lead('60 612', '56 552', 'ap__wide', '0')}${lead('420 330', `${SPOT[0] + 18} ${SPOT[1] - 6}`, 'ap__slim', '0')}${lead('128 372', `${SPOT[0] - 18} ${SPOT[1] - 4}`, '', '6')}${lead('190 606', '252 548', '', '6')}
+<circle cx="${SPOT[0]}" cy="${SPOT[1]}" r="19" class="ap__ring" data-show="0 6"/></g>`;
+const cone = `<g data-show="0"><path d="M${SPOT[0] + 10} ${SPOT[1] - 17}L406 98C380 150 364 310 388 372L${SPOT[0] + 8} ${SPOT[1] + 18}Z" class="ap__cone ap__wide"/><path d="M506 -78L386 128Q450 92 516 118L533 -78Z" class="ap__cone ap__slim"/></g>`;
+
+/* ── movement ── */
+const go = (d: string, tip: string, show: string, cls = '') => `<g data-show="${show}" class="${cls}"><path d="${d}" class="flow ap__go"/><path d="${tip}" class="ap__tip"/></g>`;
+const stream = (p: string[], tip: string[], show: string) => go(`M${p[0]}C${p.slice(1).join(' ')}`, `M${tip.join('L')}`, show, 'ap__blood');
+const flows = [
+  stream(D([-292.8, 112.3], [-234.8, 104.3], [-174.8, 95.3], [-84.8, 81.3]), D([-98.8, 93.3], [-82.8, 81.3], [-100.8, 71.3]), '1'),
+  go(`M${D([-167.1, -20.3])}Q${D([-167.1, -35.3], [-170.6, -46.3]).join(' ')}`, `M${D([-174.1, -41.9], [-171.1, -47.1], [-165.9, -44.3]).join('L')}`, '2', 'ap__fine'),
+  go(`M${D([-56.1, -83.3])}C${D([-50.1, -94.3], [-34.1, -99.3], [-19.1, -93.3]).join(' ')}`, `M${D([-24.1, -88.8], [-18.1, -92.9], [-23.5, -97.7]).join('L')}`, '3', 'ap__fine'),
+  stream(D([-15.6, 30.4], [74.4, 20.4], [114.4, 38.4], [214.4, 26.4], [314.4, 12.4], [374.4, -39.6], [504.4, -83.6]), D([488.4, -69.6], [506.4, -84.6], [484.4, -92.6]), '4'),
+  stream(D([-17.6, 0.4], [10.4, -1.6], [34.4, -5.6], [60.4, -9.6]), D([64.4, 14.4], [64.4, -33.6]), '5'),
+  stream(D([-35.6, 22.4], [144.4, -3.6], [324.4, -31.6], [520.4, -67.6]), D([504.4, -52.6], [522.4, -67.6], [501.4, -77.6]), '7'),
+].join('');
+
+/* ── the liver cell ── */
+const LX = 1560, P = (x: number, y: number): [number, number] => [f(LX + (x / 1600) * 1200), f((y / 900) * 675)];
+const Q = (s: string) => s.replace(/(-?\d+),(-?\d+)/g, (_, a, b) => P(+a, +b).join(' '));
+const liver = `<rect x="1300" y="-300" width="1800" height="520" class="ap__plasma"/><rect x="1300" y="220" width="1800" height="800" class="ap__cell"/>${photo('liver', [LX, 0, 1200, 675])}
+<g data-show="8"><path d="${Q('M930,590C985,560 1000,520 1040,520')}" class="flow ap__go ap__save"/><path d="${Q('M1130,440C1150,400 1160,370 1150,320')}" class="flow ap__go ap__save"/><path d="${Q('M1128,344L1150,316L1172,344')}" class="ap__tip ap__save"/>
+<path d="${Q('M150,372C120,420 118,460 136,520')}" class="flow ap__go ap__loss"/><path d="${Q('M112,500L138,526L156,494')}" class="ap__tip ap__loss"/></g>`;
+const defs = `<defs><clipPath id="ap-lens"><circle cx="${LENS[0]}" cy="${LENS[1]}" r="${LENS[2]}"/></clipPath><radialGradient id="ap-haze"><stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient><mask id="ap-fade" maskUnits="userSpaceOnUse" x="-240" y="-140" width="830" height="780"><ellipse cx="170" cy="246" rx="400" ry="382" fill="url(#ap-haze)"/></mask></defs>`;
+
+const labels: StageLabel[] = [
+  { at: [84, 634], t: '冠狀動脈', s: '替心臟肌肉送血', side: 'c', look: 'chip', show: '0', atNarrow: [760, -170] },
+  { at: [478, 446], to: B(-354.5, -114.7), t: '健康的血管', side: 'b', look: 'chip', show: '0', atNarrow: [470, 436] },
+  { at: [672, 62], to: B(-174.5, -82.7), t: '膽固醇鑽進管壁', side: 't', look: 'chip', show: '0', narrow: '' },
+  { at: [944, 470], to: B(245.5, -84.7), t: '斑塊', s: '塞滿脂肪和結晶', side: 'b', look: 'chip', show: '0', atNarrow: [930, 430] },
+  { at: [1094, 106], to: B(315.5, 75.3), t: '血塊', s: '把血流堵死', side: 't', look: 'chip', show: '0', atNarrow: [1010, 40] },
+
+  { at: B(-124.8, 228.3), to: B(-206.8, 169.3), t: '肌肉層', s: '讓血管收縮、放鬆', side: 'c', look: 'chip', show: '1', atNarrow: B(-276.8, 230.3) },
+  { at: B(-174.8, 42.3), to: B(-228.8, 142.9), t: '內皮', s: '最裡面那一層細胞', side: 'b', look: 'chip', show: '1', atNarrow: B(-264.8, 58.3) },
+  { at: B(-394.8, -13.7), t: '外膜', s: '上面有細小的血管', side: 'c', look: 'chip', show: '1', atNarrow: B(-404.8, -89.7) },
+
+  { at: B(-156.1, -28.3), to: B(-169.5, -52.3), t: 'LDL', s: '載著膽固醇的顆粒', side: 'r', look: 'chip', show: '2', atNarrow: B(-158.5, -22.3) },
+  { at: B(-210.1, -101.3), to: B(-182.1, -71.3), t: '鑽進管壁', side: 'b', look: 'chip', show: '2', atNarrow: B(-210.1, -109.3) },
+  { at: B(-132.1, -101.3), to: B(-154.1, -68.3), t: '變質的 LDL', s: '引來發炎', side: 'b', look: 'chip', show: '2', atNarrow: B(-156.1, -103.3) },
+  { at: B(-240.1, -83.3), to: B(-228.1, -65.3), t: '單核球', s: '免疫細胞', side: 'b', look: 'chip', show: '2', narrow: '' },
+
+  { at: B(-130.1, -25.3), to: B(-94.1, -32.3), t: '單核球', s: '正擠進管壁', side: 'l', look: 'chip', show: '3', atNarrow: B(-82.1, -97.3) },
+  { at: B(-84.1, -94.3), to: B(-69.1, -74.3), t: '巨噬細胞', s: '拚命吞 LDL', side: 'b', look: 'chip', show: '3', atNarrow: B(-48.1, -115.3) },
+  { at: B(-18.1, -29.3), to: B(-26.1, -67.3), t: '泡沫細胞', s: '吞到塞滿脂肪', side: 't', look: 'chip', show: '3', atNarrow: B(-16.1, -27.3) },
+
+  { at: B(94.4, 56.4), to: B(134.4, -13.6), t: '纖維帽', s: '蓋住斑塊的薄殼', side: 't', look: 'chip', show: '4', atNarrow: B(144.4, 64.4) },
+  { at: B(394.4, 50.4), to: B(304.4, 0.4), t: '血只剩窄窄的通道', side: 'r', look: 'chip', show: '4', w: 9, narrow: '' },
+  { at: B(84.4, -179.6), to: B(144.4, -109.6), t: '脂肪核心', s: '死細胞和膽固醇', side: 'b', look: 'chip', show: '4', w: 12, atNarrow: B(134.4, -205.6) },
+  { at: B(240.4, -185.6), to: B(232.4, -151.6), t: '鈣', side: 'b', look: 'chip', show: '4', narrow: '' },
+  { at: B(354.4, -179.6), to: B(266.4, -99.6), t: '膽固醇結晶', side: 'b', look: 'chip', show: '4', atNarrow: B(328.4, -205.6) },
+
+  { at: B(74.4, -89.6), to: B(114.4, -33.6), t: '破口', s: '裡面的東西碰到血', side: 'b', look: 'chip', show: '5', w: 12, atNarrow: B(154.4, -189.6) },
+  { at: B(154.4, 98.4), to: B(160.4, 34.4), t: '血小板', side: 't', look: 'chip', show: '5', atNarrow: B(134.4, 100.4) },
+  { at: B(402.4, 82.4), to: B(378.4, 34.4), t: '纖維蛋白', s: '像網子，纏住血球', side: 'c', look: 'chip', show: '5', atNarrow: B(354.4, 98.4) },
+  { at: B(434.4, -39.6), t: '血過不去', side: 'c', look: 'chip', show: '5', narrow: '' },
+
+  { at: [104, 360], t: '堵在這裡', side: 'c', look: 'chip', show: '6', atNarrow: [420, -118] },
+  { at: [160, 618], t: '缺氧的心肌', s: '在堵住的下游', side: 'c', look: 'chip', show: '6', atNarrow: [450, 84] },
+  { at: [500, 330], t: '還有血', side: 'c', look: 'chip', show: '6', narrow: '' },
+  { at: [668, 530], t: '血送不到', side: 'c', look: 'chip', show: '6', narrow: '' },
+
+  { at: B(294.4, 90.4), to: B(254.4, 48.4), t: '支架', s: '金屬網狀的小管子', side: 't', look: 'chip', show: '7', atNarrow: B(224.4, 100.4) },
+  { at: B(144.4, -185.6), to: B(164.4, -115.6), t: '斑塊被壓扁', s: '還留在管壁裡', side: 'b', look: 'chip', show: '7', atNarrow: B(204.4, -199.6) },
+  { at: B(444.4, 0.4), t: '血流恢復', side: 'c', look: 'chip', show: '7', narrow: '' },
+
+  { at: P(628, 64), to: P(822, 292), t: 'LDL 受體', s: '把 LDL 拉進肝細胞', side: 'c', look: 'chip', show: '8', w: 12, atNarrow: P(890, 392) },
+  { at: P(330, 330), to: P(230, 230), t: 'PCSK9', s: '害受體被拆掉', side: 'r', look: 'chip', show: '8', narrow: '' },
+  { at: P(1370, 330), to: P(1372, 200), t: 'PCSK9 抗體', s: '先抓走 PCSK9', side: 'b', look: 'chip', show: '8', atNarrow: P(1390, 330) },
+  { at: P(1270, 850), to: P(1392, 690), t: 'statin', s: '卡住做膽固醇的酵素', side: 'c', look: 'chip', show: '8', w: 12, atNarrow: P(1250, 830) },
+  { at: P(1240, 520), to: P(1160, 512), t: '受體回到表面', s: '再去撈 LDL', side: 'r', look: 'chip', show: '8', w: 9, narrow: '' },
+];
+---
+
+<Stage
+  id="artery-plaque"
+  cams={[[0, 0, 1200], cam(-586.8, 266.3, 600), cam(-276.1, -17.3, 186), cam(-164.1, -9.3, 180), cam(-40.6, 110.4, 590), cam(24.4, 115.4, 500), [-44, 205, 830], cam(-45.6, 125.4, 600), [LX, 0, 1200]]}
+  camsNarrow={[[340, -332, 830], cam(-574.8, 260.3, 400), cam(-240.1, -13.3, 116), cam(-118.1, -11.3, 132), cam(39.4, 100.4, 380), cam(64.4, 120.4, 380), [319.8, -231, 420], cam(24.4, 135.4, 400), [2085, 0, 675]]}
+  labels={labels}
+>
+  <Fragment set:html={defs + chest + artery + heart + cone + flows + liver} />
+</Stage>
+
+<style is:inline>
+  .stage--artery-plaque { background: var(--plate-bg); }
+  .ap__chest { opacity: 0.5; }
+  .ap__chest.only-dark { opacity: 0.42; }
+  .ap__t { opacity: 0; visibility: hidden; }
+  bm-plate[data-step='1'] .ap__t1, bm-plate:is([data-step='2'], [data-step='3']) .ap__t2, bm-plate[data-step='4'] .ap__t4, bm-plate[data-step='5'] .ap__t5, bm-plate[data-step='6'] .ap__t6, bm-plate[data-step='7'] .ap__t7 { opacity: 1; visibility: visible; }
+  bm-plate[data-step='6'] .ap__artery, bm-plate:is([data-step='1'], [data-step='2'], [data-step='3'], [data-step='4'], [data-step='5'], [data-step='7']) .ap__body { opacity: 0; }
+  .ap__ring { fill: none; stroke: var(--art-glow); stroke-width: 4; }
+  .ap__cone { fill: color-mix(in oklab, var(--art-glow) 26%, transparent); }
+  .ap__slim { display: none; }
+  .ap__lead { fill: none; stroke: var(--c-fg); stroke-width: 1.6px; vector-effect: non-scaling-stroke; }
+  .ap__dot { stroke: var(--art-glow); stroke-width: 9px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+  .ap__rim { fill: var(--room-base); stroke: var(--art-glow); stroke-width: 4; }
+  .art .ap__go { stroke: var(--art-glow); stroke-width: 4; stroke-dasharray: 12 10; stroke-linecap: round; fill: none; }
+  .ap__tip { fill: none; stroke: var(--art-glow); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+  .art .ap__blood .ap__go, .ap__blood .ap__tip { stroke: var(--art-lamp); }
+  .art .ap__fine .ap__go, .ap__fine .ap__tip { stroke-width: 1.4; }
+  .art .ap__fine .ap__go { stroke-dasharray: 3 2.5; }
+  .art .ap__save, .ap__save { stroke: var(--hue-medical-devices); }
+  .art .ap__loss, .ap__loss { stroke: var(--art-hot); }
+  .ap__plasma { fill: color-mix(in oklab, var(--hue-generics-biosimilars) 12%, var(--plate-bg)); }
+  .ap__cell { fill: color-mix(in oklab, var(--hue-payers) 9%, var(--plate-bg)); }
+  @container plate (max-width: 44rem) {
+    .ap__heart { transform: translate(361.8px, -371.2px) scale(0.7); }
+    .ap__lens { transform: translate(-2px, 364px) scale(0.703); }
+    .ap__wide { display: none; }
+    .ap__slim { display: inline; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .ap__t, .ap__artery, .ap__body { transition: opacity 0.7s ease 0.15s, visibility 0s linear 0.15s; }
+    .ap__ring { animation: plate-pulse 1.8s ease-in-out infinite; }
+  }
+</style>

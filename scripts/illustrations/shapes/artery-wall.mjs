@@ -1,10 +1,16 @@
 /**
  * A coronary artery cut open along its length, lying in fat on the heart muscle (artery-plaque). One world for every step:
- * healthy on the left, a fatty streak, then a plaque that is whole (`ok`), torn and closed by a clot (`torn`), or pressed
+ * healthy on the left, a fatty streak, then a plaque that is whole (`ok`; `well` is the same vessel without any of it), torn and closed by a clot (`torn`), or pressed
  * aside by a stent (`stent`). Units are drawing units; `s` runs along the vessel from its left end. Cells are drawn far too
  * large next to the wall (a real coronary artery is 3–4 mm wide, a red cell 7–8 µm).
- *   node scripts/illustrations/shapes/artery-wall.mjs [base|ok|torn|stent|block …]  → shapes/artery-<name>.glb
+ *   node scripts/illustrations/shapes/artery-wall.mjs [base|well|ok|torn|stent|block …]  → shapes/artery-<name>.glb
+ *   node scripts/illustrations/shapes/artery-wall.mjs pack [ap-whole ap-clot …]      → photographs the views in views/artery-plaque.json,
+ *     closes hairline cracks between the layers and saves src/assets/anatomy/<id>-light.avif, <id>-dark.avif at the sizes in PACK
+ *     (--png: reuse the pictures already in $SCENEPACK_TMP, default .astro/scenepack)
  */
+import { execFileSync } from 'node:child_process';
+import { mkdirSync, statSync } from 'node:fs';
+import { createRequire } from 'node:module';
 import { tube, write } from './sculpt.mjs';
 import { balls, merge } from './worldkit.mjs';
 import { place } from './sculpt.mjs';
@@ -14,9 +20,11 @@ const keep = (m, ...f) => cutAlong({ ...m, S: m.S ?? [] }, ...f), PI = Math.PI;
 export const X0 = -590, LONG = 1560, OPEN = 150, BLOCK = 235; // left end, length, where the window and the tissue block begin
 /** plaque amount 0…1 and fatty streak */
 const G = (s) => step01(590, 780, s) * (1 - step01(930, 1110, s)), F = (s) => step01(385, 470, s) * (1 - step01(600, 740, s));
-const PRESS = { ok: 1, torn: 1, stent: 0.2, base: 1 };
+const PRESS = { well: 0, ok: 1, torn: 1, stent: 0.2, base: 1 };
 /** the wall at s: lumen, inner elastic layer, muscle layer, outer layer → circles [centre y, radius] */
-const wall = (s, st) => { const g = G(s), q = g * PRESS[st], f = F(s) * (1 - g); const rl = 118 - 78 * q - 21 * f - (st === 'stent' ? 4 * g : 0), b = st === 'stent' ? 26 * g : 14 * g; return { g, f, L: [118 - 6 * q - rl, rl], I: [-b, 124 + b], M: [-b * 0.6, 164 + b * 0.6], A: [-b * 0.5, 190 + b * 0.5] }; };
+const wall = (s, st) => { const well = st === 'well' ? 0 : 1, g = G(s) * well, q = g * PRESS[st], f = F(s) * (1 - g) * well; const rl = 118 - 78 * q - 31 * f - (st === 'stent' ? 4 * g : 0), b = st === 'stent' ? 26 * g : 14 * g; return { g, f, L: [118 - 6 * q - rl, rl], I: [-b, 124 + b], M: [-b * 0.6, 164 + b * 0.6], A: [-b * 0.5, 190 + b * 0.5] }; };
+/** roughness of the outside of the vessel at angle f */
+const rough = (s, f) => 3.6 * fbm(s * 0.012, f * 9, 3, 3) + 1.5 * Math.sin(f * 60 + 5 * noise(s * 0.012, f * 5, 7));
 const capT = (s) => 16 - 8 * bump(s, 742, 30), TEAR = 742, tear = (s, y = 0) => Math.abs(s - TEAR - 3 * noise(y * 0.1, 2, 5)) - 21 - 4 * noise(s * 0.05, y * 0.12, 9);
 const smax = (a, b, k) => { const h = Math.max(k - Math.abs(a - b), 0) / k; return Math.max(a, b) + (h * h * k) / 4; };
 const rnd0 = seeded(4711);
@@ -38,7 +46,7 @@ const ldl = (L, R = 6) => [merge(...L.map(([x, y, z], i) => place(LDL.core, [x, 
 
 /** everything of the cut wall between s0 and s1 in state st */
 function slice(st, s0, s1, parts) {
-  const at = (x, y) => { const s = x - X0, w = wall(s, st), a = Math.abs(y - w.L[0]) - w.L[1], i = Math.abs(y - w.I[0]) - w.I[1], m = Math.abs(y - w.M[0]) - w.M[1], o = Math.abs(y - w.A[0]) - w.A[1] - 3 * noise(x * 0.02, Math.sign(y) * 9, 3), low = y < w.L[0]; const e = cobble(s, (low ? -PI / 2 : PI / 2) * Math.max(w.L[1], 60)); return { s, w, a, i, m, o, low, e }; };
+  const at = (x, y) => { const s = x - X0, w = wall(s, st), a = Math.abs(y - w.L[0]) - w.L[1], i = Math.abs(y - w.I[0]) - w.I[1], m = Math.abs(y - w.M[0]) - w.M[1], o = Math.abs(y - w.A[0]) - w.A[1] - rough(s, y < w.L[0] ? -PI / 2 : PI / 2) - 1, low = y < w.L[0]; const e = cobble(s, (low ? -PI / 2 : PI / 2) * Math.max(w.L[1], 60)); return { s, w, a, i, m, o, low, e }; };
   // the soft core of the plaque: under the cap, above the elastic layer
   const core = (q, y) => { if (!q.low || q.w.g < 0.12) return 40; const k = PRESS[st] < 1 ? 0.45 : 1, n = 5 * noise(q.s * 0.03, y * 0.03, 8) + 2.4 * noise(q.s * 0.09, y * 0.09, 4); return smax(smax(capT(q.s) * (0.4 + 0.6 * k) - q.a, 15 * k + q.i, 8), smax(676 - q.s, q.s - 1000, 8), 12) + n * k; };
   const gone = (q, y) => (st === 'torn' && q.low ? Math.max(tear(q.s, y), q.a - capT(q.s) - 5) : 9);
@@ -52,9 +60,9 @@ function slice(st, s0, s1, parts) {
     else z = -3 + 2.6 * fbm(x * 0.016 + 3, (q.m + 40 * (q.low ? 1 : 0)) * 0.2, 3, 3) - 0.05 * Math.max(0, q.m) + 0.9 * Math.sin(q.m * 0.9 + 4 * noise(x * 0.01, y * 0.04, 1));
     return z;
   };
-  const S = sheet((x, y) => { const s = x - X0, w = wall(s, st), ny = 3 * Math.sin(s * 0.23); void ny; void w; return [x, y, Z(x, y)]; }, (x, y) => { const q = at(x, y), wv = 1.6 * Math.sin(q.s * 0.34) * (q.low ? 1 : -1); return [q.a + q.e, q.i + wv + 4, q.i + wv - 1.2, q.m, q.o, core(q, y), gone(q, y), q.a]; }, [W(s0), W(s1)], [-222, 200], 1.15);
+  const S = sheet((x, y) => { const s = x - X0, w = wall(s, st), ny = 3 * Math.sin(s * 0.23); void ny; void w; return [x, y, Z(x, y)]; }, (x, y) => { const q = at(x, y), wv = 1.6 * Math.sin(q.s * 0.34) * (q.low ? 1 : -1); return [q.a + q.e, q.i + wv + 4, q.i + wv - 1.2, q.m, q.o, core(q, y), gone(q, y), q.a - 4 - 9 * (1 - step01(9, 17, q.a - q.i))]; }, [W(s0), W(s1)], [-222, 200], 1.15);
   const k = (...f) => cutAlong(S, ...f), here = (s) => -s(6);
-  parts['cut-lining'] = k((s) => -s(0), (s) => s(7) - 4, here); parts['cut-intima'] = k((s) => 4 - s(7), (s) => s(1), (s) => -s(5), here); parts['cut-core'] = k((s) => s(5), (s) => s(1));
+  parts['cut-lining'] = k((s) => -s(0), (s) => s(7), (s) => s(1), here); parts['cut-intima'] = k((s) => -s(7), (s) => s(1), (s) => -s(5), here); parts['cut-core'] = k((s) => s(5), (s) => s(1));
   parts['cut-elastic'] = k((s) => -s(1), (s) => s(2)); parts['cut-media'] = k((s) => -s(2), (s) => s(3)); parts['cut-outer'] = k((s) => -s(3), (s) => s(4));
   // nuclei of the round-cut muscle cells and of the lining
   const N = [], E = [], small = nucleus(5.2, 2.9, 3.4, 3, 0.05, 2), flat = nucleus(9.5, 2.7, 5, 4, 0.04, 3);
@@ -86,15 +94,30 @@ function filling(st, parts) {
 /** red cells drifting between s0 and s1 */
 function stream(s0, s1, n, st, seed, deep = 0.92) { const r = seeded(seed), O = [], own = []; for (let i = 0; i < 6000 && O.length < n; i++) { const s = s0 + (s1 - s0) * r(), [c, R] = wall(s, st).L, a = 2 * PI * r(), q = (R - 19) * Math.sqrt(r()), y = c + q * Math.sin(a), z = Math.min(6, q * Math.cos(a)) * deep; if (R < 24 || own.some((o) => Math.hypot(o[0] - s, o[1] - y, (o[2] - z) * 0.8) < 25)) continue; own.push([s, y, z]); O.push(place(RBC, [W(s), y, z], [360 * r(), 0, 360 * r()])); } return merge(...O); }
 
+/* ── pictures: [KB per file, what is see-through: 'none' (the scene fills the frame), 'around' (only from the edge inwards) or 'keep', width, crop] ── */
+const PACK = { 'ap-whole': [104, 'around'], 'ap-healthy': [76, 'around'], 'ap-streak': [116, 'none'], 'ap-plaque': [80, 'none'], 'ap-clot': [90, 'none'], 'ap-stent': [80, 'none'], 'ap-muscle': [42, 'none'], 'ap-liver': [98, 'keep'], 'ap-heart': [48, 'keep'], 'ap-heart-pale': [20, 'keep', 0, [330, 780, 550, 510]], 'ap-chest': [26, 'keep', 800] };
+/** cracks of a pixel or two between the layers show the page behind: fill them with the colour of tissue */
+function seal({ data: D, info: { width: w, height: h } }, mode, flesh) { const out = new Uint8Array(w * h); if (mode === 'around') { const Q = [], ask = (i) => { if (!out[i] && D[i * 4 + 3] < 12) { out[i] = 1; Q.push(i); } }; for (let x = 0; x < w; x++) { ask(x); ask((h - 1) * w + x); } for (let y = 0; y < h; y++) { ask(y * w); ask(y * w + w - 1); } while (Q.length) { const i = Q.pop(), x = i % w; if (x) ask(i - 1); if (x < w - 1) ask(i + 1); if (i >= w) ask(i - w); if (i < w * (h - 1)) ask(i + w); } } for (let i = 0; i < w * h; i++) { const a = D[i * 4 + 3]; if (a === 255 || out[i]) continue; const x = i % w; if (mode === 'around' && [-2, -1, 1, 2].some((d) => (x + d >= 0 && x + d < w && out[i + d]) || out[i + d * w])) continue; for (let k = 0; k < 3; k++) D[i * 4 + k] = (D[i * 4 + k] * a + flesh[k] * (255 - a)) / 255; D[i * 4 + 3] = 255; } return D; }
+async function pack(args) {
+  const sharp = createRequire(import.meta.url)('sharp'), ids = args.filter((a) => !a.startsWith('--')), list = ids.length ? ids : Object.keys(PACK), tmp = process.env.SCENEPACK_TMP ?? '.astro/scenepack'; mkdirSync(tmp, { recursive: true });
+  if (!args.includes('--png')) execFileSync('node', ['scripts/illustrations/anatomy/render.mjs', ...list, '--png', '--out', tmp], { stdio: ['ignore', 'ignore', 'inherit'] });
+  for (const id of list) for (const theme of ['light', 'dark']) {
+    const [kb, mode, width, crop] = PACK[id]; let raw = await sharp(`${tmp}/${id}-${theme}.png`).ensureAlpha().raw().toBuffer({ resolveWithObject: true }); if (mode !== 'keep') seal(raw, mode, theme === 'light' ? [226, 158, 148] : [128, 78, 84]);
+    let im = sharp(raw.data, { raw: raw.info }); if (crop) im = im.extract({ left: crop[0], top: crop[1], width: crop[2], height: crop[3] }); if (width) im = im.resize(width); if (mode === 'none') im = im.removeAlpha(); const png = await im.png({ compressionLevel: 1 }).toBuffer(), file = `src/assets/anatomy/${id}-${theme}.avif`;
+    let lo = 18, hi = 66; while (hi - lo > 2) { const q = Math.round((lo + hi) / 2); (await sharp(png).avif({ quality: q, effort: 2 }).toBuffer()).length <= kb * 1024 ? (lo = q) : (hi = q); } await sharp(png).avif({ quality: lo, effort: 5 }).toFile(file); console.log(`${id}-${theme} q${lo} ${Math.round(statSync(file).size / 1024)} KB`);
+  }
+}
+
 const want = process.argv.slice(2), go = (n) => !want.length || want.includes(n);
-if (process.argv[1].endsWith('artery-wall.mjs')) {
+if (process.argv[1].endsWith('artery-wall.mjs') && want[0] === 'pack') await pack(want.slice(1));
+else if (process.argv[1].endsWith('artery-wall.mjs')) {
 if (go('base')) {
   const P = {};
   // the closed front of the first piece, its outside, and the cut end
-  const outer = (s, f) => 190 + 7 * G(s) * step01(0, -1, Math.sin(f)) + 3.6 * fbm(s * 0.012, f * 9, 3, 3) + 1.5 * Math.sin(f * 60 + 5 * noise(s * 0.012, f * 5, 7));
-  P.outside = merge(sheet((s, f) => { const R = outer(s, f); return [W(s), R * Math.sin(f), R * Math.cos(f)]; }, null, [0, OPEN], [-PI / 2, PI / 2], 1.6, PI / 260), sheet((s, f) => { const R = outer(s, f); return [W(s), R * Math.sin(f), R * Math.cos(f)]; }, null, [0, LONG], [PI / 2, (3 * PI) / 2], 2.6, PI / 130));
+  const outer = (s, f) => 190 + 7 * G(s) * step01(0, -1, Math.sin(f)) + rough(s, f);
+  P.outside = merge(sheet((s, f) => { const R = outer(s, f); return [W(s), R * Math.sin(f), R * Math.cos(f)]; }, null, [0, OPEN], [-PI / 2 - 0.05, PI / 2 + 0.05], 1.6, PI / 260), sheet((s, f) => { const R = outer(s, f); return [W(s), R * Math.sin(f), R * Math.cos(f)]; }, null, [0, LONG], [PI / 2, (3 * PI) / 2], 2.6, PI / 130));
   P['lining-front'] = sheet((s, f) => { const q = 118 - cobble(s, f * 118); return [W(s), q * Math.sin(f), -q * Math.cos(f)]; }, null, [0, OPEN], [PI / 2, (3 * PI) / 2], 1.8, PI / 200);
-  const ring = sheet((f, q) => { let z = 0; const i = q - 124; if (i < 0) z = 1; else if (i < 4) z = 3; else if (i < 40) { z = 1.6 * Math.sin(i * 0.68 + 1.4 * noise(f * 9, i * 0.05, 3)) + 2 * noise(f * 26, i * 0.4, 5); } else z = 2.8 * fbm(f * 6, i * 0.2, 4, 3) + 0.8 * Math.sin(i * 0.9 + 3 * noise(f * 8, i * 0.05, 1)); return [W(0) - z, q * Math.sin(f), q * Math.cos(f)]; }, (f, q) => [q - 124, q - 128.5 - 1.5 * Math.sin(f * 90), q - 164, q - outer(0, f)], [0, 2 * PI], [118, 200], PI / 420, 1.1, true);
+  const ring = sheet((f, q) => { let z = 0; const i = q - 124; if (i < 0) z = 1; else if (i < 4) z = 3; else if (i < 40) { z = 1.6 * Math.sin(i * 0.68 + 1.4 * noise(f * 9, i * 0.05, 3)) + 2 * noise(f * 26, i * 0.4, 5); } else z = 2.8 * fbm(f * 6, i * 0.2, 4, 3) + 0.8 * Math.sin(i * 0.9 + 3 * noise(f * 8, i * 0.05, 1)); return [W(0) - z, q * Math.sin(f), q * Math.cos(f)]; }, (f, q) => [q - 124, q - 128.5 - 1.5 * Math.sin(f * 90), q - 164, q - outer(0, f)], [0, 2 * PI], [111, 200], PI / 420, 1.1, true);
   P['end-intima'] = cutAlong(ring, (s) => s(0)); P['end-elastic'] = cutAlong(ring, (s) => -s(0), (s) => s(1)); P['end-media'] = cutAlong(ring, (s) => -s(1), (s) => s(2)); P['end-outer'] = cutAlong(ring, (s) => -s(2), (s) => s(3));
   { const N = [], n = nucleus(1.6, 1.9, 7, 5, 0.03, 2); for (let r = 0; r < 4; r++) for (let k = 0; k < 40 + 4 * r; k++) { const f = ((k + (r % 2) / 2) / (40 + 4 * r)) * 2 * PI, q = 133 + 9 * r; N.push(place(n, [W(0) - 2.6, q * Math.sin(f), q * Math.cos(f)], [(-f * 180) / PI, 0, 0])); } P['end-nuclei'] = merge(...N); }
   // little vessels that feed the wall itself
@@ -102,13 +125,13 @@ if (go('base')) {
   // the streak: LDL gets in, monocytes follow, foam cells form
   const y = (s, d) => { const w = wall(s, 'base'); return w.L[0] - w.L[1] - d; };
   const r = seeded(21), fr = [], ox = []; for (let i = 0; i < 900 && fr.length < 46; i++) { const s = 235 + 330 * r(), z = -70 * r() ** 1.6 + 4, d = -(12 + 70 * r() ** 1.5), p = [W(s), y(s, d) + 0.3 * -z * 0.6, z]; if (fr.every((q) => Math.hypot(q[0] - p[0], q[1] - p[1], q[2] - p[2]) > 17)) fr.push(p); }
-  fr.push([W(418), y(418, 2), 4], [W(424), y(424, -9), 5], [W(414), y(414, 13), 3]); for (const [s, d] of [[404, 18], [432, 12], [447, 24], [440, 34], [470, 12], [521, 12], [552, 15], [566, 26], [590, 14], [486, 34], [420, 28], [575, 40]]) ox.push([W(s), y(s, d), 2]);
+  fr.push([W(418), y(418, 2), 4], [W(424), y(424, -9), 5], [W(414), y(414, 13), 3]); for (const [s, d] of [[433, 13], [446, 24], [455, 10], [476, 32], [480, 12], [519, 29], [523, 11], [552, 12], [566, 31], [592, 30], [609, 13]]) ox.push([W(s), y(s, d), 2]);
   [P.ldl, P['ldl-belt']] = ldl(fr, 5.6); [P['ldl-ox'], P['ldl-ox-belt']] = ldl(ox, 5.6);
   P.monocyte = merge(place(lumpyCell(20, 12, 6, 5, 0.06), [W(330), y(330, -26), -14]), place(lumpyCell(19, 19, 6, 6, 0.06), [W(392), y(392, -23), -30]), place(lumpyCell(20, 25, 6, 8, 0.05), [W(300), y(300, -104), -40]));
   { // one squeezes through the lining, one is already inside with arms out
-    const s = 498, a = y(s, 0), m = ball((x, u, z) => { const w = 1 - 0.52 * Math.exp(-((u + 0.02) ** 2) / 0.05), n = 1 + 0.12 * noise(x * 2.2, u * 2.2, z * 2.2); return [x * 17 * w * n, u * 31 * n, z * 14 * w * n]; }, 6); P.through = place(m, [W(s), a - 1, 3], [0, 0, -14]); P['through-nucleus'] = merge(place(nucleus(8, 8, 6, 9, 0.12), [W(s) - 3, a - 15, 12]), place(nucleus(7, 7, 5, 11, 0.12), [W(s) + 4, a + 12, 11])); }
-  const M = [], MN = []; for (const [s, d, R, k] of [[455, 31, 11, 3], [534, 32, 12.5, 7]]) { M.push(place(lumpyCell(R, k, 6, 9, 0.07), [W(s), y(s, d), 0])); MN.push(place(nucleus(5, 4, 3.4, k, 0.1, 3), [W(s), y(s, d), R * 0.95])); } P.macrophage = merge(...M); P['macrophage-nuclei'] = merge(...MN);
-  const Fo = [], Fn = []; [[562, 22, 13], [588, 36, 13], [588, 14, 11.5], [560, 45, 8.5]].forEach(([s, d, R], i) => { Fo.push(place(foam(R, i + 3), [W(s), y(s, d), -1], [0, 0, 80 * i])); Fn.push(place(nucleus(R * 0.4, R * 0.3, R * 0.3, i, 0.08, 3), [W(s) - 1, y(s, d) + 1, R * 0.86], [0, 0, 50 * i])); }); P.foam = merge(...Fo); P['foam-nuclei'] = merge(...Fn);
+    const s = 498, a = y(s, 0), m = ball((x, u, z) => { const w = 1 - 0.52 * Math.exp(-((u + 0.02) ** 2) / 0.05), n = 1 + 0.12 * noise(x * 2.2, u * 2.2, z * 2.2); return [x * 17 * w * n, u * 31 * n, z * 14 * w * n]; }, 6); P.through = place(m, [W(s), a - 1, 3], [0, 0, -14]); P['through-nucleus'] = place(ball((x, u, z) => { const w = 1 - 0.5 * Math.exp(-((u + 0.12) ** 2) / 0.06), n = 1 + 0.1 * noise(x * 2 + 4, u * 2.4, z * 2); return [x * 7.6 * w * n, u * 16 * n, z * 6 * w * n]; }, 5), [W(s) - 1.6, a - 2, 10.6], [0, 0, -14]); }
+  const M = [], MN = []; for (const [s, d, R, k] of [[463, 22, 10.5, 3], [539, 22, 12.5, 7]]) { M.push(place(lumpyCell(R, k, 6, 9, 0.07), [W(s), y(s, d), 0])); MN.push(place(nucleus(5, 4, 3.4, k, 0.1, 3), [W(s), y(s, d), R * 0.95])); } P.macrophage = merge(...M); P['macrophage-nuclei'] = merge(...MN);
+  const Fo = [], Fn = []; [[566, 15, 11], [584, 27, 11.5], [591, 9, 8.5], [560, 33, 7.5]].forEach(([s, d, R], i) => { Fo.push(place(foam(R, i + 3), [W(s), y(s, d), -1], [0, 0, 80 * i])); Fn.push(place(nucleus(R * 0.4, R * 0.3, R * 0.3, i, 0.08, 3), [W(s) - 1, y(s, d) + 1, R * 0.86], [0, 0, 50 * i])); }); P.foam = merge(...Fo); P['foam-nuclei'] = merge(...Fn);
   P.red = stream(-10, 640, 74, 'base', 33); P['red-far'] = stream(1010, LONG, 58, 'ok', 91);
   await write('artery-base', P);
 }
@@ -125,8 +148,8 @@ if (go('block')) { // the ground the vessel lies in: fat under the outer skin of
   { const seeds = []; for (let j = 0; j < 20; j++) for (let i = -1; i < 8; i++) seeds.push([-236 + 36 * i + (j % 2) * 18 + 8 * (r() - 0.5), LOW + 34 * j + 8 * (r() - 0.5)]); const v = voronoi(seeds, 40); P['muscle-end'] = sheet((z, y) => { const c = v(z, y); return [W(B0) - 6 * (1 - Math.exp(-Math.max(c.e, 0) / 3)) - 0.7 * noise(z * 0.5, y * 0.5, 2), y, z]; }, null, [-240, 2], [LOW, TOP], 1.6, 1.6); P['end-dots'] = merge(...seeds.filter((q) => q[0] > -238 && q[0] < -6 && q[1] < TOP - 6).map(([z, y], i) => place(nucleus(3, 5, 5.6, i, 0.06, 2), [W(B0) - 6, y, z]))); }
   // branches: one leaves before the narrow place, one after it
   const br = (L) => merge(...L.map((p) => tube(p.map(([s, y, z, q]) => [W(s), y, z, q]), 18, 8)));
-  P['branch-near'] = br([[[322, -172, -34, 24], [336, -222, 2, 24], [352, -290, 16, 21], [400, -380, 14, 17], [470, -470, 11, 13], [560, -560, 8, 9], [640, -680, 6, 6]], [[352, -300, 14, 14], [330, -390, 11, 11], [345, -500, 9, 8], [320, -640, 6, 6]], [[405, -390, 12, 11], [500, -400, 9, 9], [610, -430, 8, 6.5], [720, -420, 6, 5]], [[480, -480, 9, 8], [470, -580, 7, 6.5], [500, -720, 5, 5]]]);
-  P['branch-far'] = br([[[1146, -176, -34, 24], [1156, -228, 2, 24], [1168, -300, 16, 21], [1130, -390, 14, 17], [1070, -480, 11, 13], [1010, -590, 8, 9], [980, -720, 6, 6]], [[1160, -320, 14, 14], [1230, -400, 11, 11], [1320, -450, 9, 8], [1440, -520, 6, 6]], [[1130, -390, 12, 11], [1040, -400, 9, 9], [960, -440, 7, 6], [900, -520, 5, 4.5]], [[1230, -400, 10, 9], [1250, -520, 8, 7], [1300, -640, 6, 5.5], [1290, -800, 5, 4.5]]]);
+  P['branch-near'] = br([[[330, -184, -36, 22], [334, -199, -10, 24], [338, -224, 2, 24], [352, -290, 16, 21], [400, -380, 14, 17], [470, -470, 11, 13], [560, -560, 8, 9], [640, -680, 6, 6]], [[352, -300, 14, 14], [330, -390, 11, 11], [345, -500, 9, 8], [320, -640, 6, 6]], [[405, -390, 12, 11], [500, -400, 9, 9], [610, -430, 8, 6.5], [720, -420, 6, 5]], [[480, -480, 9, 8], [470, -580, 7, 6.5], [500, -720, 5, 5]]]);
+  P['branch-far'] = br([[[1150, -186, -36, 22], [1154, -201, -10, 24], [1158, -228, 2, 24], [1168, -300, 16, 21], [1130, -390, 14, 17], [1070, -480, 11, 13], [1010, -590, 8, 9], [980, -720, 6, 6]], [[1160, -320, 14, 14], [1230, -400, 11, 11], [1320, -450, 9, 8], [1440, -520, 6, 6]], [[1130, -390, 12, 11], [1040, -400, 9, 9], [960, -440, 7, 6], [900, -520, 5, 4.5]], [[1230, -400, 10, 9], [1250, -520, 8, 7], [1300, -640, 6, 5.5], [1290, -800, 5, 4.5]]]);
   const near = [], farC = []; for (let i = 0; i < 74; i++) { const k = Math.floor(r() * (rows - 1)), s = B0 + 10 + (LONG - B0 - 260) * r(), l = 130 + 170 * r(), m = Math.ceil(l / 26), p = []; for (let j = 0; j <= m; j++) { const q = s + (l * j) / m; p.push([W(q), (yk(k, q) + yk(k + 1, q)) / 2 + 2.4 * Math.sin(q * 0.05 + i), -3 + 1.5 * Math.sin(q * 0.04 + i), 4.2 + 0.5 * Math.sin(q * 0.05)]); } (dead(s + l / 2, yk(k, s)) > 0 ? farC : near).push(tube(p, 10, 4)); } P.capillaries = merge(...near); P['capillaries-far'] = merge(...farC);
   // fat: packed round cells, in front of the muscle and over the vessel
   const F = [], FN = [], own = []; const put = (n, y0, y1, z0, z1, front) => { for (let i = 0; i < n; i++) { const s = B0 - 4 + (LONG - B0) * r(), y = y0 + (y1 - y0) * r(), z = z0 + (z1 - z0) * r(), R = 17 + 9 * r(); if (Math.hypot(y, z) < 190 + R * 0.72 && !(front && z > -8 && Math.abs(y) > 186 + R * 0.6)) continue; if (Math.hypot(s - (y < 0 ? (s < 700 ? 336 : 1156) : -999), (z - 10) * 0.2) < 30 + R * 0.7 && y < 0) continue; if (own.some((o) => Math.hypot(o[0] - s, o[1] - y, o[2] - z) < 0.84 * (o[3] + R))) continue; own.push([s, y, z, R]); F.push(place(ball((a, b, c) => R * (1 + 0.05 * noise(a * 1.7 + i, b * 1.7, c * 1.7)), 4), [W(s), y, z])); if (i % 3 === 0) FN.push(place(nucleus(5, 2.4, 3, i, 0.04, 2), [W(s) + R * 0.5, y + R * 0.62, z + R * 0.6], [0, 0, -38])); } };
@@ -135,6 +158,7 @@ if (go('block')) { // the ground the vessel lies in: fat under the outer skin of
   P.skin = merge(sheet((x, z) => { const s = x - X0; return [x, 349 + 5 * fbm(s * 0.02, z * 0.02, 7, 3) + 2 * noise(s * 0.05, z * 0.05, 2) - 0.0006 * z * z * 0.4, z]; }, null, [W(B0 - 14), W(LONG)], [-250, 14], 3, 3, true), tube(Array.from({ length: 60 }, (_, i) => { const s = B0 - 14 + ((LONG - B0 + 14) * i) / 59; return [W(s), 347 + 5 * fbm(s * 0.02, 0.28, 7, 3) + 2 * noise(s * 0.05, 0.7, 2), 13, 4.4]; }), 12, 4));
   await write('artery-block', P);
 }
+if (go('well')) { const P = {}; slice('well', 0, 700, P); delete P['cut-core']; await write('artery-well', P); }
 for (const st of ['ok', 'torn', 'stent']) if (go(st)) {
   const P = {}; slice(st, 0, LONG, P); filling(st, P);
   if (st === 'ok') P.red = stream(640, 1010, 13, st, 5, 0.6);
