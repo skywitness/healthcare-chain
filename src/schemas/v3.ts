@@ -22,7 +22,7 @@ export const DISEASE_GROUPS = [
   'women', 'men', 'pregnancy-newborn', 'genetic-rare', 'allergy', 'injury-poison',
 ] as const;
 export const TREATMENT_KINDS = ['surgery', 'radiation', 'chemo', 'hormone', 'targeted', 'immuno', 'adc', 'cell', 'gene', 'radioligand', 'transplant', 'device', 'drug', 'vaccine', 'lifestyle', 'supportive', 'watch', 'other'] as const;
-export const RESEARCH_STAGES = ['lab', 'phase1', 'phase2', 'phase3', 'review', 'new'] as const;
+export const RESEARCH_STAGES = ['lab', 'phase1', 'phase2', 'phase3', 'review', 'new', 'clinical', 'practice'] as const;
 
 const Keys = z.array(z.string()).min(1);
 /** 有來源的一句或一小段 */

@@ -1,0 +1,178 @@
+kind: disease
+nameZh: 尿崩症
+nameEn: Diabetes insipidus (arginine vasopressin deficiency or resistance)
+aliases: [抗利尿激素缺乏, 抗利尿激素阻抗, 中樞性尿崩症, 腎因性尿崩症]
+group: metabolic-hormone
+depth: short
+codes:
+  icd10: [E23.2, N25.1]
+  orpha: []
+spot: m-head-pituitary
+picture: pituitary
+oneLiner: 身體留不住水，整天大量排尿又口渴；和血糖無關，不是糖尿病
+summary: 尿崩症是身體缺少抗利尿激素，或腎臟對它沒有反應，水分一直從尿液流失。嚴重時一天可排出近 19 公升很淡的尿，還會一直口渴、半夜起床。它和糖尿病只是英文名字相近，血糖是正常的。為了避免混淆，國際學會 2022 年把它改名為「精胺酸血管加壓素缺乏症」與「精胺酸血管加壓素阻抗症」。
+mechanism:
+  text: 下視丘製造抗利尿激素（血管加壓素），存在腦下垂體，身體缺水時放出來，叫腎臟把水收回去。荷爾蒙不夠，或腎臟聽不到指令，尿液就無法濃縮。
+  src: [niddk-di, mg-avpd]
+types:
+  - name: 中樞性（缺乏型）
+    nameEn: AVP deficiency
+    text: 荷爾蒙不足，常因手術、腫瘤、頭部外傷或發炎傷到下視丘或腦下垂體。
+    src: [niddk-di, avp-name]
+  - name: 腎因性（阻抗型）
+    nameEn: AVP resistance
+    text: 荷爾蒙夠，但腎臟沒有反應，可能是某些治療雙相情緒障礙症的藥、血鈣過高、血鉀過低或遺傳造成。
+    src: [niddk-di, avp-name]
+causes:
+  - text: 多數是後天造成，遺傳的比較少。台大醫院 30 年間的 62 名中樞性尿崩症兒童中，約六成有腦部病灶，最常見的是生殖細胞瘤和蘭格罕細胞組織球增生症，所以要長期追蹤影像。
+    src: [mg-avpd, tw-cdi]
+signs:
+  - text: 大量顏色很淡的尿、一直口渴、夜尿。兒童可能長得慢。
+    src: [niddk-di, tw-cdi]
+detection:
+  - text: 先驗尿液濃度、血鈉和血糖。傳統用限水試驗分辨類型，由醫護人員全程監測。較新的做法是打高濃度食鹽水後驗 copeptin 這個指標，用來分辨中樞性尿崩症和單純喝水過多，在 158 名成人的試驗中準確度 95.6%。
+    src: [niddk-di, cargox]
+  - text: 確診中樞性後會做腦部磁振造影，找有沒有腫瘤或發炎。
+    src: [niddk-di]
+numbers:
+  - label: 全球估計的盛行率
+    value: 約每 25,000 人有 1 人
+    asOf: '2026'
+    src: niddk-di
+    note: 國際估計，沒有查到台灣的全國數字
+    basis: estimate
+care:
+  - when: 中樞性
+    text: 補充人造的抗利尿激素，並治療背後的原因。補過頭會讓血鈉過低，需要留意。
+    src: [avp-review, niddk-di]
+  - when: 腎因性
+    text: 先處理原因，例如更換藥物或矯正血鈣、血鉀。必要時用噻嗪類利尿劑和少鹽飲食減少尿量。
+    src: [niddk-di]
+treatments:
+  - kind: hormone
+    title: desmopressin
+    text: 人造的抗利尿激素，有口服和注射等劑型，能很快減少尿量和口渴。主要風險是水留太多、血鈉過低。台灣核准用於中樞性尿崩症。
+    src: [avp-review, niddk-di, tfda]
+  - kind: supportive
+    title: 隨時補充水分
+    text: 中樞性和腎因性的人都要能隨時喝到水，否則可能很快脫水。嚴重脫水要立即就醫。
+    src: [niddk-di]
+research:
+  - title: 舊藥 fluconazole 沒有幫助
+    stage: phase2
+    text: 實驗室研究曾認為，這種抗黴菌藥能讓腎臟留住更多水。2026 年發表的研究讓 5 名帶有 AVPR2 變化的男性用藥 14 天，尿量和尿液濃度都沒有改善；人數很少，也沒有對照組。遺傳性的阻抗型目前還沒有能治好的藥。
+    src: [fluco]
+  - title: 病人可能也缺少催產素
+    stage: phase1
+    text: 製造催產素的細胞就在製造抗利尿激素的細胞旁邊。瑞士研究用藥物刺激 15 名中樞性病人和 15 名健康人分泌催產素，病人只上升一點點，顯示可能也缺催產素。美國的 40 人小型試驗正在測試鼻噴催產素對焦慮和社交情緒功能的影響，還沒有結果。
+    src: [mdma-oxt, avp-review, oxt-trial]
+genes:
+  - symbol: AVPR2
+    text: 腎臟上接收抗利尿激素的受體。遺傳性阻抗型約九成是它的變化，基因在 X 染色體上，所以男性較容易發病，女性症狀通常較輕或沒有。
+    src: [mg-avpr]
+  - symbol: AQP2
+    text: 腎臟的水通道，讓水回到身體。其餘約一成的遺傳性阻抗型和它有關。
+    src: [mg-avpr]
+trials:
+  cond: arginine vasopressin deficiency
+related: [pituitary-tumor, intracranial-germ-cell-tumor, langerhans-cell-histiocytosis, bedwetting, chronic-kidney-disease]
+glossary: [hormone, receptor, animal-model]
+sources:
+  - key: niddk-di
+    title: "Diabetes Insipidus"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/kidney-disease/diabetes-insipidus
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mg-avpd
+    title: "Arginine vasopressin deficiency"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/condition/arginine-vasopressin-deficiency/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: avp-name
+    title: "Changing the name of diabetes insipidus: a position statement of The Working Group for Renaming Diabetes Insipidus"
+    publisher: "Endocrine Journal"
+    url: https://pubmed.ncbi.nlm.nih.gov/36244744/
+    type: paper
+    lang: en
+    published: '2022-10-14'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tw-cdi
+    title: "Clinical characteristics of central diabetes insipidus in Taiwanese children"
+    publisher: "Journal of the Formosan Medical Association"
+    url: https://pubmed.ncbi.nlm.nih.gov/23916565/
+    type: paper
+    lang: en
+    published: '2013-08-02'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: cargox
+    title: "Arginine or Hypertonic Saline–Stimulated Copeptin to Diagnose AVP Deficiency"
+    publisher: "New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/37966286/
+    type: paper
+    lang: en
+    published: '2023-11-16'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: avp-review
+    title: "Arginine vasopressin deficiency: diagnosis, management and the relevance of oxytocin deficiency"
+    publisher: "Nature Reviews Endocrinology"
+    url: https://pubmed.ncbi.nlm.nih.gov/38693275/
+    type: paper
+    lang: en
+    published: '2024-05-01'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+  - key: fluco
+    title: "Impact of fluconazole in vasopressin 2 receptor-related congenital arginine vasopressin resistance"
+    publisher: "Kidney International"
+    url: https://pubmed.ncbi.nlm.nih.gov/42785711/
+    type: paper
+    lang: en
+    published: '2026-09-24'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: mdma-oxt
+    title: "Oxytocin in response to MDMA provocation test in patients with arginine vasopressin deficiency"
+    publisher: "The Lancet Diabetes & Endocrinology"
+    url: https://pubmed.ncbi.nlm.nih.gov/37192642/
+    type: paper
+    lang: en
+    published: '2023-05-13'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: oxt-trial
+    title: "Effects of Intranasal Oxytocin in Patients With Arginine-vasopressin Deficiency（NCT04789148）"
+    publisher: "ClinicalTrials.gov"
+    url: https://clinicaltrials.gov/study/NCT04789148
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: mg-avpr
+    title: "Arginine vasopressin resistance"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/condition/arginine-vasopressin-resistance/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-6
+  checkedBy: disease-checker-k
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源、試驗登錄與許可證；補上 copeptin 試驗的對象與用途、fluconazole 試驗沒有對照組，改正補水與性聯遺傳的說法

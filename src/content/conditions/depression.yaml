@@ -1,0 +1,401 @@
+kind: disease
+nameZh: 憂鬱症
+nameEn: Depression (major depressive disorder)
+aliases: [重鬱症, 鬱症]
+group: mental
+depth: full
+codes:
+  icd10: [F32, F33]
+spot: m-head-brain
+picture: brain-inside
+oneLiner: 情緒低落或對事情失去興趣，持續兩週以上並影響生活，可以治療
+summary: 憂鬱症不只是心情不好，也不是不夠堅強。情緒低落或對原本喜歡的事失去興趣，幾乎天天如此、持續至少兩週，而且影響到生活，就可能是憂鬱症。心理治療、抗憂鬱藥和腦刺激治療都有幫助，多數病人能從治療得到幫助。對一般藥物反應不好的人，近年也有作用較快的新選擇。
+mechanism:
+  text: 憂鬱症來自社會、心理和身體因素的交互作用，沒有單一原因。2025 年一項包含 68 萬多名病人的基因研究，找到 697 個相關的基因變化，集中在神經細胞互相傳訊的地方。不過用這些基因變化合起來預測，在歐洲血統的人身上最多也只能解釋約 5.8% 的差異。
+  src: [who-dep, gwas-mdd]
+types:
+  - name: 重鬱症
+    nameEn: Major depression
+    text: 情緒低落或失去興趣，大部分時間如此，持續至少兩週，並妨礙日常生活。
+    src: [nimh-dep]
+  - name: 持續性憂鬱症
+    nameEn: Persistent depressive disorder
+    text: 症狀比較輕，但拖得很久，通常至少兩年。
+    src: [nimh-dep]
+  - name: 季節性情緒障礙
+    nameEn: Seasonal affective disorder
+    text: 多半在秋末冬初開始，到了春夏就好轉。
+    src: [nimh-dep]
+  - name: 合併精神病症狀的憂鬱症
+    text: 比較嚴重的一種，會同時出現妄想或幻覺。
+    src: [nimh-dep]
+  - name: 難治型憂鬱症
+    nameEn: Treatment-resistant depression
+    text: 至少試過兩種抗憂鬱藥，仍然沒有好轉。
+    src: [nimh-dep]
+causes:
+  - text: 遺傳、生理、環境和心理因素都有關係，任何年齡、性別和背景的人都可能得到。
+    src: [nimh-dep]
+  - text: 遭受虐待、重大失落或失業等壓力事件的人，風險比較高。
+    src: [who-dep]
+  - text: 女性得病的比例約是男性的 1.5 倍。懷孕、產後和更年期前後的身體變化，也可能引發憂鬱。
+    src: [who-dep, nimh-dep]
+  - text: 糖尿病、癌症、心臟病和慢性疼痛常和憂鬱症一起出現，互相加重。有些藥物的副作用也會造成類似症狀。
+    src: [nimh-dep]
+signs:
+  - text: 常見的表現有持續悲傷或空虛、對事情提不起興趣、疲倦、難以專心、睡不好或睡太多、食慾改變、覺得自己沒有價值，也可能是查不出原因的身體疼痛。每個人的組合不同，不會全部出現。
+    src: [nimh-dep]
+  - text: 年齡不同，樣子也不同。孩子可能變得煩躁、不肯上學；長者未必說自己難過，反而可能是沒有情緒；有些男性表現出來的是生氣。
+    src: [nimh-dep]
+  - text: 如果出現不想活下去的念頭，請告訴身邊信任的人，並馬上尋求專業協助。安心專線 1925 全天有人接聽，有立即危險時請撥 119 或到急診。
+    src: [mohw-1925, who-dep]
+detection:
+  - text: 診斷靠會談。醫師會問症狀從什麼時候開始、持續多久、多常出現，以及有沒有影響上班、上學和平常的活動。
+    src: [nimh-dep]
+  - text: 身體檢查和抽血用來排除其他原因，例如甲狀腺疾病、病毒感染或藥物引起的類似症狀。
+    src: [nimh-dep]
+  - text: 醫師也要確認過去有沒有情緒過度高昂的時期。如果其實是雙相情緒障礙症，只用抗憂鬱藥可能引發躁期。
+    src: [nimh-bd]
+numbers:
+  - label: 台灣一年因情緒障礙症就醫的人數
+    value: 72 萬 1,460 人
+    asOf: "2025"
+    src: nhi-year
+    basis: official
+    note: 健保診斷碼 F30–F39，包含憂鬱症和雙相情緒障礙症；就醫人數不等於盛行率。
+  - label: 台灣成人一生中得過重鬱症的比例
+    value: 1.2%
+    asOf: "2005"
+    src: tw-mdd
+    basis: study
+    note: 2003–2005 年全國調查 10,135 人。符合診斷的人只有三分之一求助。
+  - label: 全球成人受憂鬱症影響的比例
+    value: 5.2%
+    asOf: "2023"
+    src: who-dep
+    basis: official
+    note: 女性 6.2%，男性 4.1%；全部年齡合計約 3.22 億人。
+care:
+  - when: 輕度
+    text: 世界衛生組織把心理治療列為第一步，輕度憂鬱症不需要抗憂鬱藥。運動也可能有幫助：2026 年的考科藍回顧認為，效果可能和心理治療、藥物差不多，但這個結論來自少數小型試驗。
+    src: [who-dep, exer]
+  - when: 中度到重度
+    text: 通常一開始就會用藥，也可以同時做心理治療。抗憂鬱藥多半要 4 到 8 週才見效，睡眠、食慾和專注力常比心情先改善，所以不宜太早下定論。要停藥或換藥，都要先和醫師討論。
+    src: [who-dep, nimh-dep]
+  - when: 兩種藥都沒有效果
+    text: 可以合併另一類藥物、改用作用較快的 esketamine，或考慮腦刺激治療。找到合適的組合，常需要一段嘗試的時間。
+    src: [nimh-dep]
+  - when: 兒童與青少年
+    text: 世界衛生組織指出，抗憂鬱藥不應用來治療兒童，在青少年也不是第一線，使用要格外謹慎。未滿 25 歲的人剛開始用藥時，少數會出現更多自殺念頭，家人和醫師要密切留意。
+    src: [who-dep, nimh-dep]
+treatments:
+  - kind: other
+    title: 心理治療
+    text: 認知行為治療幫人看見並調整讓自己更低落的想法和行為，人際治療則處理關係衝突和生活變動。面對面或透過視訊進行都可以有效。
+    src: [nimh-dep]
+  - kind: drug
+    title: 抗憂鬱藥
+    text: 改變大腦使用血清素等傳訊物質的方式。一份研究整合 522 項試驗、116,477 位成人，21 種藥都比安慰劑好，彼此差別較小，證據可信度從中等到很低。常見副作用是腸胃不適、頭痛和性功能障礙，多半較輕，會隨時間減少。
+    src: [cipriani, nimh-med]
+  - kind: drug
+    title: 作用較快的 esketamine
+    text: 這是鼻噴劑，阻斷大腦的 NMDA 受體。台灣在 2022 年核准「速開朗」用於成人難治型憂鬱症。223 人的試驗裡，兩組都加上新的抗憂鬱藥，4 週後量表（0 到 60 分）分別改善 19.8 分和 15.8 分。用藥後可能嗜睡或有解離感，必須留在醫療院所觀察。
+    src: [tfda, spravato]
+  - kind: drug
+    title: 加上非典型抗精神病藥
+    text: 單用抗憂鬱藥效果不夠時的一種做法。台灣核准 brexpiprazole 作為成人重鬱症的輔助治療。lumateperone 在 2025 年 11 月獲美國核准同類用途，台灣未核准。
+    src: [tfda, nimh-dep, caplyta, caplyta-l]
+  - kind: device
+    title: 腦刺激治療
+    text: 電痙攣治療（ECT）用電流刺激腦部，通常留給其他治療無效，或病情已危及生命的人。經顱磁刺激（TMS）改用磁場，不需要全身麻醉。
+    src: [nimh-dep, nimh-bd]
+  - kind: lifestyle
+    title: 生活上的自我照顧
+    text: 維持固定的睡眠和飲食、適度活動、少喝酒，並和信任的人保持聯絡，都有助於控制症狀。重大決定可以等好一點再做。
+    src: [who-dep, nimh-dep]
+taiwan:
+  - text: 想找人談，可以撥衛福部「1925（依舊愛我）安心專線」，24 小時免付費。15 到 45 歲的民眾，每人每年另有 3 次免費心理諮商。
+    src: [mohw-1925, mohw-res]
+  - text: 健保給付 SSRI、SNRI 等常用抗憂鬱藥。用於重度或難治型病人的電痙攣治療，2026 年的支付從 1,718 點調高到 6,839 點。
+    src: [nhi-psy, nhi-ect]
+  - text: 速開朗雖有許可證，但在 2026 年 1 月的健保藥品品項表上查不到，之後是否納入要以健保署公告為準。
+    src: [nhi-price, tfda]
+research:
+  - title: 裸蓋菇素加上心理支持
+    stage: review
+    text: 兩項三期試驗收了 258 位和 572 位難治型病人。公司公布，6 週後憂鬱量表（0 到 60 分）比對照組多降 3.6 分和 3.8 分，常見副作用有噁心、頭痛、焦慮和幻視。美國 FDA 在 2026 年 12 月受理審查，還沒有核准。德國另一項 144 人的二期試驗則沒有達到主要目標：6 週時分數減半以上的人占 17%，安慰劑組 10.6%；用藥當天出現自殺念頭的回報也較多，4% 比 1%～2%。台灣未核准。
+    src: [comp1, comp2, comp-p3, comp-26w, comp-nda, episode]
+  - title: 停留時間較短的迷幻藥鼻噴劑
+    stage: phase2
+    text: 裸蓋菇素用藥後要觀察的時間較長，研究者想找更短效的替代品。2026 年 12 月發表的試驗，讓 193 位難治型病人分成三組，只用一次 mebufotenin 鼻噴劑。第 29 天，最高劑量組在 0 到 60 分的量表上改善 11.1 分，極低劑量的對照組 5.5 分；出現不良事件的比例是 85% 和 73%，幾乎都是輕到中度。台灣未核准。
+    src: [mebu]
+  - title: 希望更快見效的磁刺激
+    stage: phase2
+    text: 史丹佛大學開發了一套高劑量的磁刺激做法，希望縮短見效的時間。2026 年發表的第二次隨機試驗有 48 位難治型病人，一個月後症狀緩解的占 50%，假刺激組是 20.8%。人數不多，效果能維持多久還要再看。
+    src: [snt]
+  - title: 專為睡不好的憂鬱症設計
+    stage: phase3
+    text: seltorexant 擋住讓人保持清醒的食慾素訊號，對象是用了抗憂鬱藥仍有失眠的人。二期試驗和 quetiapine 相比，半年內停藥的比例沒有明顯差別（41.2% 和 47.1%），不良事件較少（65.4% 和 80.8%）。788 人的三期試驗還在進行。台灣未核准。
+    src: [selt2, selt3]
+genes:
+  - symbol: CYP2C19
+    text: 影響身體分解多種抗憂鬱藥的速度，國際指引列為用藥前可以參考的基因。
+    src: [cpic]
+  - symbol: CYP2D6
+    text: 同樣影響抗憂鬱藥的分解。它反映的是藥物代謝，不能用來診斷憂鬱症。
+    src: [cpic]
+  - symbol: SLC6A4
+    text: 做出回收血清素的蛋白質。指引認為，現有證據還不支持用它來挑選抗憂鬱藥。
+    src: [cpic]
+trials:
+  cond: Major Depressive Disorder
+companies: [johnson-johnson]
+related: [bipolar-disorder, postpartum-depression, anxiety-disorders, insomnia, ptsd, hypothyroidism]
+glossary: [placebo, control-group, randomization, receptor, side-effect]
+plates: [neuron-synapse]
+sources:
+  - key: who-dep
+    title: "Depressive disorder (depression)"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/depression"
+    type: government
+    lang: en
+    published: "2026-09-11"
+    accessed: "2026-12-25"
+  - key: gwas-mdd
+    title: "Trans-ancestry genome-wide study of depression identifies 697 associations implicating cell types and pharmacotherapies"
+    publisher: "Cell（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39814019/"
+    type: paper
+    lang: en
+    published: "2025-01-14"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: nimh-dep
+    title: "Depression"
+    publisher: "美國國家精神衛生研究院（NIMH）"
+    url: "https://www.nimh.nih.gov/health/publications/depression"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mohw-1925
+    title: "1925安心專線（依舊愛我）"
+    publisher: "衛生福利部心理健康司"
+    url: "https://dep.mohw.gov.tw/DOMHAOH/cp-4906-54077-107.html"
+    type: government
+    lang: zh-TW
+    published: "2025-08-28"
+    accessed: "2026-12-25"
+  - key: nimh-bd
+    title: "Bipolar Disorder"
+    publisher: "美國國家精神衛生研究院（NIMH）"
+    url: "https://www.nimh.nih.gov/health/publications/bipolar-disorder"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhi-year
+    title: "114 年度全民健康保險醫療統計年報（門、住診合計人數統計）"
+    publisher: "衛生福利部統計處"
+    url: "https://dep.mohw.gov.tw/DOS/lp-5103-113.html"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+    note: "表 4；就診人數由健保申報的診斷碼計算，同一人可能計入不只一類"
+  - key: tw-mdd
+    title: "Low prevalence of major depressive disorder in Taiwanese adults: possible explanations and implications"
+    publisher: "Psychological Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/22051196/"
+    type: paper
+    lang: en
+    published: "2011-11-04"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: exer
+    title: "Exercise for depression"
+    publisher: "Cochrane Database of Systematic Reviews（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41500513/"
+    type: paper
+    lang: en
+    published: "2026-01-08"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: cipriani
+    title: "Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder"
+    publisher: "The Lancet（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29477251/"
+    type: paper
+    lang: en
+    published: "2018-02-21"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: nimh-med
+    title: "Mental Health Medications"
+    publisher: "美國國家精神衛生研究院（NIMH）"
+    url: "https://www.nimh.nih.gov/health/topics/mental-health-medications"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查未註銷、未過期的許可證與適應症"
+  - key: spravato
+    title: "openFDA：Spravato（esketamine）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22SPRAVATO%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-09-22"
+    accessed: "2026-12-25"
+  - key: caplyta
+    title: "openFDA：Caplyta（lumateperone）核准紀錄"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA209500%22"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: caplyta-l
+    title: "openFDA：Caplyta（lumateperone）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22CAPLYTA%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2025-12-15"
+    accessed: "2026-12-25"
+  - key: mohw-res
+    title: "衛福部心理健康資源彙整表"
+    publisher: "衛生福利部心理健康司"
+    url: "https://dep.mohw.gov.tw/DOMHAOH/cp-328-88642-107.html"
+    type: government
+    lang: zh-TW
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+  - key: nhi-psy
+    title: "藥品給付規定 1.2 精神治療劑（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/1.2"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: nhi-ect
+    title: "健保署落實不同工不同酬：精神醫療、胸腔重症再挹注4.7億元"
+    publisher: "衛生福利部中央健康保險署"
+    url: "https://www.mohw.gov.tw/cp-16-87462-1.html"
+    type: government
+    lang: zh-TW
+    published: "2026-08-17"
+    accessed: "2026-12-25"
+  - key: nhi-price
+    title: "全民健康保險藥物給付項目及支付標準附件二：藥品給付項目暨支付標準表（2026 年 1 月）"
+    publisher: "衛生福利部（全國法規資料庫）"
+    url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060035"
+    type: law
+    lang: zh-TW
+    published: "2026-08-24"
+    accessed: "2026-12-25"
+  - key: comp-nda
+    title: "Compass Pathways Announces FDA Acceptance of COMP360 New Drug Application for Treatment-Resistant Depression"
+    publisher: "Compass Pathways"
+    url: "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression/default.aspx"
+    type: press-release
+    lang: en
+    published: "2026-12-23"
+    accessed: "2026-12-25"
+  - key: comp-p3
+    title: "Compass Pathways Successfully Achieves Primary Endpoint in Second Phase 3 Trial Evaluating COMP360 Psilocybin for Treatment-Resistant Depression"
+    publisher: "Compass Pathways"
+    url: "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Successfully-Achieves-Primary-Endpoint-in-Second-Phase-3-Trial-Evaluating-COMP360-Psilocybin-for-Treatment-Resistant-Depression/default.aspx"
+    type: press-release
+    lang: en
+    published: "2026-02-17"
+    accessed: "2026-12-25"
+  - key: comp-26w
+    title: "Compass Pathways Announces Six-Month Data from Second Phase 3 Trial Confirming Rapid and Durable Profile"
+    publisher: "Compass Pathways"
+    url: "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-Six-Month-Data-from-Second-Phase-3-Trial-Confirming-Rapid-and-Durable-Profile/default.aspx"
+    type: press-release
+    lang: en
+    published: "2026-07-07"
+    accessed: "2026-12-25"
+  - key: comp1
+    title: "COMP360 裸蓋菇素三期試驗之一（NCT05624268）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05624268"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: comp2
+    title: "COMP360 裸蓋菇素三期試驗之二（NCT05711940）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05711940"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: episode
+    title: "Efficacy and Safety of Psilocybin in Treatment-Resistant Major Depression: The EPISODE Randomized Clinical Trial"
+    publisher: "JAMA Psychiatry（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41848690/"
+    type: paper
+    lang: en
+    published: "2026-05-01"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: mebu
+    title: "Single Intranasal Administration of the Psychedelic Mebufotenin for Treatment-Resistant Depression: A Randomized Clinical Trial"
+    publisher: "JAMA（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42931733/"
+    type: paper
+    lang: en
+    published: "2026-12-08"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: snt
+    title: "Stanford neuromodulation therapy for treatment-resistant depression: a randomized controlled trial confirming efficacy"
+    publisher: "World Psychiatry（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41536095/"
+    type: paper
+    lang: en
+    published: "2026-02"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: selt2
+    title: "Safety, tolerability, and preliminary efficacy of seltorexant versus quetiapine extended release as adjunctive therapy in major depressive disorder"
+    publisher: "International Journal of Neuropsychopharmacology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41795948/"
+    type: paper
+    lang: en
+    published: "2026-04-06"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: selt3
+    title: "seltorexant 用於合併失眠症狀的重鬱症三期試驗（NCT06559306）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06559306"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: cpic
+    title: "CPIC Guideline for CYP2D6, CYP2C19, CYP2B6, SLC6A4, and HTR2A Genotypes and Serotonin Reuptake Inhibitor Antidepressants"
+    publisher: "Clinical Pharmacology & Therapeutics（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37032427/"
+    type: paper
+    lang: en
+    published: "2023-05-30"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-11
+  checkedBy: disease-checker-k
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源、統計年報原檔、許可證與試驗登錄；裸蓋菇素更新為三期結果已公布、美國 2026 年 12 月受理審查

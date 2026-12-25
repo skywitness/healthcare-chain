@@ -13,10 +13,11 @@
 
 ## 改什麼
 - 錯的直接改在檔案裡，長度差不多，讀起來卡的句子改順，讓沒有背景的人看得懂。
+- 研究項目的 `stage`：`new` 只給近兩年由主管機關核准的（頁面會顯示「新核准」）；新指引、真實世界資料、已在用的做法用 `practice`；檢驗、手術、照護等沒有藥物分期的研究用 `clinical`。
 - 名稱統一：囊狀纖維化症、海洋性貧血、中節、基因體、攝護腺、疱（面皰除外）、退行分化型大細胞淋巴瘤、骨髓增生不良症候群、慢性淋巴球性白血病。病名以 `src/data/names.json` 為準。
 - 一個檔案全部核對完，才把 `editorial` 改成 `fact-checked`，寫上你的代號、日期與一句話說明，並更新 `lastVerified`。做完一個再做下一個。
 
 ## 收尾
-- 對你的檔案跑 `npx tsx scripts/validate-data.ts --partial`、`check-zh.ts`、`check-content-rules.ts`，不能有錯誤。
+- 對你的檔案跑 `npx tsx scripts/validate-data.ts --only <你的檔案…>`（`--partial` 只檢查 `src/content/`，不會看草稿）、`check-zh.ts`、`check-content-rules.ts`，不能有錯誤。
 - 不提交、不推送、不改程式或別人的檔案、不開其他代理、不留下還在跑的程式。暫存檔放 scratchpad 裡自己的資料夾。不要用 sed 改中文。
 - 回報要短：主要更正（每項一行）、無法核對的說法。

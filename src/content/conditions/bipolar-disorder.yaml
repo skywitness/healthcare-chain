@@ -1,0 +1,346 @@
+kind: disease
+nameZh: 雙相情緒障礙症
+nameEn: Bipolar disorder
+aliases: [躁鬱症, 雙極性疾患]
+group: mental
+depth: full
+codes:
+  icd10: [F31]
+spot: m-head-brain
+picture: brain-inside
+oneLiner: 情緒和精力在過度高昂與極度低落之間擺盪，中間常有平穩的時期
+summary: 雙相情緒障礙症過去常叫躁鬱症。病人有時精力異常旺盛、情緒高昂或易怒，有時又陷入低落，兩次發作之間多半能回到平常的狀態。它和憂鬱症的治療不同，只用抗憂鬱藥可能引發躁期，所以分辨很重要。鋰鹽等情緒穩定劑、抗精神病藥，加上心理治療和規律作息，可以減少發作。
+mechanism:
+  text: 確切原因還不清楚。研究推估遺傳的影響占 60%～80%，但牽涉很多基因，沒有哪一個能單獨造成。2025 年分析約 15.8 萬名病人，找到 298 個相關的基因位置，線索指向大腦裡負責抑制訊號的神經細胞等幾類細胞。
+  src: [gwas-bd, nimh-bd]
+types:
+  - name: 第一型
+    nameEn: Bipolar I disorder
+    text: 至少有過一次躁期，持續七天以上，或嚴重到需要住院。多數人也會經歷鬱期。
+    src: [nimh-bd]
+  - name: 第二型
+    nameEn: Bipolar II disorder
+    text: 有鬱期和比較輕的「輕躁期」，沒有完整的躁期。病人多半因為憂鬱才求助，輕躁期很容易被忽略。
+    src: [who-bd, nimh-bd]
+  - name: 循環性情緒障礙
+    nameEn: Cyclothymic disorder
+    text: 輕躁和憂鬱的症狀反覆出現，但強度或時間還達不到一次完整的發作。
+    src: [nimh-bd]
+  - name: 快速循環
+    nameEn: Rapid cycling
+    text: 一年內發作四次以上。這是病程的特徵，不是另一種病。
+    src: [nimh-bd]
+causes:
+  - text: 父母或兄弟姊妹有這個病的人，風險比較高，但不是每個人都會得病。即使是同卵雙胞胎，也可能只有一人發病。
+    src: [nimh-bd]
+  - text: 有遺傳體質的人，在創傷或重大壓力事件之後，比較可能發病。喪親、暴力或關係破裂也可能引發新的發作。
+    src: [nimh-bd, who-bd]
+  - text: 酒精和毒品會影響發病的時間和病程。
+    src: [who-bd]
+  - text: 多半在青春期後段到成年早期開始，兒童比較少見。
+    src: [nimh-bd]
+signs:
+  - text: 躁期常見的表現是異常興奮或易怒、話多而快、想法跳來跳去、睡得很少卻不覺得累，也可能衝動花錢或冒險。輕躁期較輕，本人甚至覺得狀態很好，往往是家人先發現不對。
+    src: [nimh-bd, who-bd]
+  - text: 鬱期的表現和憂鬱症相似，包括情緒低落、失去興趣、疲倦和難以專心。嚴重發作時，有些人會出現妄想或幻覺。
+    src: [nimh-bd, who-bd]
+  - text: 病人的自殺風險比一般人高。出現不想活下去的念頭時，請立刻尋求協助，可撥安心專線 1925，有立即危險時撥 119 或到急診。
+    src: [who-bd, mohw-1925]
+detection:
+  - text: 診斷要看一生中發作的輕重、長短和次數，以及家族史，不能只看眼前的症狀。
+    src: [nimh-bd]
+  - text: 身體檢查和檢驗用來排除其他原因。甲狀腺疾病、某些處方藥和毒品，都可能造成類似的情緒變化。
+    src: [nimh-bd]
+  - text: 誤診並不少見。只因鬱期求助的人可能被當成憂鬱症，有妄想或幻覺的人可能被當成思覺失調症，有些人過了好幾年才確診。
+    src: [nimh-bd]
+numbers:
+  - label: 台灣曾被診斷的人數
+    value: 167,515 人
+    asOf: "2017"
+    src: tw-bd
+    basis: study
+    note: 2003–2017 年健保資料累計，不是同一年的病人數。
+  - label: 台灣病人的死亡率和一般人口相比
+    value: 2.39 倍
+    asOf: "2010"
+    src: tw-smr
+    basis: study
+    note: 2010 年的病人追蹤三年；2005 年那一批是 2.65 倍。包含身體疾病和自殺。
+  - label: 全球病人數
+    value: 約 3,600 萬人
+    asOf: "2023"
+    src: who-bd
+    basis: official
+    note: 大約每 226 人中有 1 人。
+care:
+  - when: 躁期
+    text: 用情緒穩定劑（如鋰鹽、valproate）或抗精神病藥，先讓情緒和行為穩定下來。世界衛生組織指出，躁期不應使用抗憂鬱藥。
+    src: [who-bd]
+  - when: 鬱期
+    text: 常用情緒穩定劑或非典型抗精神病藥。抗憂鬱藥可以搭配，但不單獨使用，以免引發躁期。2025 年一份整合 13 項試驗、1,362 位病人的分析，多數資料來自搭配使用，沒有發現哪一種抗憂鬱藥明顯增加轉為躁期的風險，不過證據的可信度偏低。
+    src: [nimh-bd, switch]
+  - when: 症狀消失以後
+    text: 緩解後通常仍要繼續用藥，多次發作的人更需要長期治療來預防復發。記錄情緒變化，也能幫助自己和醫師提早看出徵兆。
+    src: [who-bd, nimh-bd]
+  - when: 懷孕、哺乳或可能懷孕
+    text: 世界衛生組織指出，這些女性不應使用 valproate；鋰鹽和 carbamazepine 也要盡量避免。有懷孕計畫時，要提早和醫師討論用藥。
+    src: [who-bd]
+treatments:
+  - kind: drug
+    title: 鋰鹽
+    text: 使用多年的情緒穩定劑，能減少發作，也可能降低自殺風險。用藥期間要抽血追蹤濃度、腎臟和甲狀腺功能。香港的病人資料顯示，和其他藥相比，用鋰鹽的人甲狀腺功能低下的風險約為 2 倍，慢性腎臟病約 1.35 倍，但末期腎臟病沒有增加。
+    src: [nimh-bd, nimh-med, li-hk]
+  - kind: drug
+    title: 抗癲癇藥類的情緒穩定劑
+    text: valproate 和 carbamazepine 原本是抗癲癇藥，對躁和鬱的症狀混在一起或快速循環的人，有時比鋰鹽合適。在台灣，valproate 的許可證也包含躁病。carbamazepine 用藥前要考慮基因檢測，因為約 7.7% 的台灣受試者帶有容易引發嚴重皮膚反應的 HLA-B*15:02。
+    src: [nimh-med, who-bd, tfda, hla]
+  - kind: drug
+    title: 非典型抗精神病藥
+    text: 可用在躁期、鬱期和預防復發。例如 lurasidone，台灣核准用於第一型的鬱期，對象是成人和 10 到 17 歲的青少年。這類藥可能引起想睡、不自主動作和體重增加，要定期追蹤。
+    src: [tfda, who-bd]
+  - kind: other
+    title: 心理治療與家庭衛教
+    text: 要和藥物一起進行。人際與社會節律治療協助病人維持固定作息，家庭治療教家人看懂徵兆、減少衝突，認知行為治療則能處理憂鬱和失眠。
+    src: [nimh-bd, who-bd]
+  - kind: device
+    title: 電痙攣治療與磁刺激
+    text: 電痙攣治療用在藥物和心理治療無效，或必須很快見效的重症。經顱磁刺激的效果沒有那麼強，但不需要全身麻醉，主要用於鬱期。
+    src: [nimh-bd]
+  - kind: lifestyle
+    title: 規律作息
+    text: 固定的睡眠和用餐時間、適度運動、減少壓力，並避開酒精和毒品，都能幫助情緒維持平穩。
+    src: [who-bd, nimh-bd]
+taiwan:
+  - text: 需要有人聽你說時，衛福部 1925（依舊愛我）安心專線 24 小時免付費。各縣市的社區心理衛生中心也能提供諮詢和轉介。
+    src: [mohw-1925, mohw-res]
+  - text: 情感性疾患慢性化以後，由精神科專科醫師開立診斷書，可以申請健保重大傷病證明。第一次的有效期是兩年，期滿再申請通過後為永久。
+    src: [nhi-cat]
+  - text: 健保規定，第二代抗精神病藥裡只有 quetiapine 緩釋劑型和 lurasidone 可以給付在鬱期。
+    src: [nhi-psy]
+research:
+  - title: 鬱期治不好時的 ketamine
+    stage: phase2
+    text: 加拿大的 Ket-BD 試驗收了 68 位難治型鬱期病人，在原本的藥之外，加上靜脈 ketamine 或作為對照的鎮靜藥 midazolam。兩週後，ketamine 組在 0 到 60 分的憂鬱量表上多改善 7.3 分。兩組都沒有人轉成躁期，但各有 1 人出現輕微的混合症狀。參加的人不多，效果能維持多久還不知道。台灣沒有核准這個用途。
+    src: [ket-bd, tfda]
+  - title: 改走膽鹼受體的藥治療躁期
+    stage: phase3
+    text: 多數抗精神病藥靠阻斷多巴胺。xanomeline 加 trospium 走另一條路，2024 年已獲美國核准用於思覺失調症。BALSAM-1 和 BALSAM-2 兩項試驗各預計收 274 人，看它能不能緩解第一型的躁期，2026 年秋天的登錄資料仍在收案。
+    src: [sz-nrdd, balsam1, balsam2, cobenfy-ap]
+  - title: 新核准的 milsaperidone
+    stage: new
+    text: 美國在 2026 年 2 月 20 日核准，用於成人第一型的躁期或混合發作，以及思覺失調症。它是舊藥 iloperidone 在體內產生的活性成分，核准主要靠兩者在血中的表現相當，所以不是全新的作用方式。要留意姿勢性低血壓、心電圖變化、嗜睡和體重增加。台灣未核准。
+    src: [bysanti, bysanti2, tfda]
+  - title: 從罕見基因找鋰鹽的線索
+    stage: lab
+    text: 2025 年的研究比對冰島和英國的基因體資料，發現 AKAP11 和 HECTD2 失去功能的人比較容易得病。這兩個基因的產物都會接觸 GSK3β，正好是鋰鹽會抑制的蛋白質，為開發新藥提供方向。
+    src: [akap11]
+genes:
+  - symbol: AKAP11
+    text: 失去功能的罕見變化會提高風險，也和思覺失調症有關。它的產物會接觸鋰鹽作用的蛋白質。
+    src: [akap11]
+  - symbol: HECTD2
+    text: 2025 年才確認和雙相情緒障礙症有關，同樣連到鋰鹽的作用路徑。
+    src: [akap11]
+  - symbol: HLA-B
+    text: 和用藥安全有關，不是病因。帶有 HLA-B*15:02 的人用 carbamazepine，較容易出現危險的皮膚反應。
+    src: [hla]
+trials:
+  cond: Bipolar Disorder
+companies: [bristol-myers-squibb, johnson-johnson]
+related: [depression, schizophrenia, anxiety-disorders, adhd, postpartum-depression, hypothyroidism]
+glossary: [gene, mutation, receptor, clinical-trial, control-group]
+plates: [neuron-synapse]
+sources:
+  - key: gwas-bd
+    title: "Genomics yields biological and phenotypic insights into bipolar disorder"
+    publisher: "Nature（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39843750/"
+    type: paper
+    lang: en
+    published: "2025-01-22"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: nimh-bd
+    title: "Bipolar Disorder"
+    publisher: "美國國家精神衛生研究院（NIMH）"
+    url: "https://www.nimh.nih.gov/health/publications/bipolar-disorder"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: who-bd
+    title: "Bipolar disorder"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder"
+    type: government
+    lang: en
+    published: "2026-09-11"
+    accessed: "2026-12-25"
+  - key: mohw-1925
+    title: "1925安心專線（依舊愛我）"
+    publisher: "衛生福利部心理健康司"
+    url: "https://dep.mohw.gov.tw/DOMHAOH/cp-4906-54077-107.html"
+    type: government
+    lang: zh-TW
+    published: "2025-08-28"
+    accessed: "2026-12-25"
+  - key: tw-bd
+    title: "Cause-specific mortality and comorbid neurodevelopmental disorder in 167,515 patients with bipolar disorder: An entire population longitudinal study"
+    publisher: "Journal of Affective Disorders（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38065473/"
+    type: paper
+    lang: en
+    published: "2023-12-06"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: tw-smr
+    title: "Excess mortality and shortened life expectancy in people with major mental illnesses in Taiwan"
+    publisher: "Epidemiology and Psychiatric Sciences（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32792024/"
+    type: paper
+    lang: en
+    published: "2020-08-14"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: switch
+    title: "Switch to mania after acute antidepressant treatment for bipolar depression: a systematic review and network meta-analysis of randomised controlled trials"
+    publisher: "EClinicalMedicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40823496/"
+    type: paper
+    lang: en
+    published: "2025-08-07"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: nimh-med
+    title: "Mental Health Medications"
+    publisher: "美國國家精神衛生研究院（NIMH）"
+    url: "https://www.nimh.nih.gov/health/topics/mental-health-medications"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: li-hk
+    title: "Lithium for Bipolar Disorder and Risk of Thyroid Dysfunction and Chronic Kidney Disease"
+    publisher: "JAMA Network Open（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39932712/"
+    type: paper
+    lang: en
+    published: "2025-02-03"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查未註銷、未過期的許可證與適應症"
+  - key: hla
+    title: "Carbamazepine-induced toxic effects and HLA-B*1502 screening in Taiwan"
+    publisher: "New England Journal of Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/21428768/"
+    type: paper
+    lang: en
+    published: "2011-03-24"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: mohw-res
+    title: "衛福部心理健康資源彙整表"
+    publisher: "衛生福利部心理健康司"
+    url: "https://dep.mohw.gov.tw/DOMHAOH/cp-328-88642-107.html"
+    type: government
+    lang: zh-TW
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+  - key: nhi-cat
+    title: "全民健康保險保險對象免自行負擔費用辦法 附表一：重大傷病項目及其證明有效期限"
+    publisher: "衛生福利部（全國法規資料庫）"
+    url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060015"
+    type: law
+    lang: zh-TW
+    published: "2024-09-16"
+    accessed: "2026-12-25"
+    note: "附表一 PDF 附在法規頁面"
+  - key: nhi-psy
+    title: "藥品給付規定 1.2 精神治療劑（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/1.2"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: ket-bd
+    title: "Serial Ketamine Infusions for Treatment-Resistant Bipolar Depression: A Randomized Clinical Trial"
+    publisher: "JAMA Psychiatry（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42684694/"
+    type: paper
+    lang: en
+    published: "2026-12-01"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: sz-nrdd
+    title: "Novel drug treatments for schizophrenia"
+    publisher: "Nature Reviews Drug Discovery（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41507454/"
+    type: paper
+    lang: en
+    published: "2026-01-08"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: balsam1
+    title: "BALSAM-1：xanomeline 加 trospium 治療第一型雙相的躁期（NCT06951698）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06951698"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: balsam2
+    title: "BALSAM-2：xanomeline 加 trospium 治療第一型雙相的躁期（NCT06951711）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06951711"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: cobenfy-ap
+    title: "openFDA：Cobenfy（xanomeline 加 trospium）核准紀錄"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA216158%22"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: bysanti
+    title: "Milsaperidone: First Approval"
+    publisher: "Clinical Drug Investigation（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42213400/"
+    type: paper
+    lang: en
+    published: "2026-05-29"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: bysanti2
+    title: "Clinical Evaluation of Bysanti: A New Atypical Antipsychotic for Schizophrenia and Bipolar I Disorder"
+    publisher: "The Annals of Pharmacotherapy（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42522602/"
+    type: paper
+    lang: en
+    published: "2026-07-29"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: akap11
+    title: "Rare loss-of-function variants in HECTD2 and AKAP11 confer risk of bipolar disorder"
+    publisher: "Nature Genetics（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40133559/"
+    type: paper
+    lang: en
+    published: "2025-03-25"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-11
+  checkedBy: disease-checker-k
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源、許可證、重大傷病附表與試驗登錄；改正鋰鹽對甲狀腺與腎臟風險的幅度，補上 ketamine 試驗的混合症狀與轉躁分析的人數

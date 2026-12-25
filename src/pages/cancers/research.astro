@@ -10,7 +10,7 @@ import { conditionHref, sectionHref } from '../../lib/paths';
 const all = (await safeCollection('conditions')).filter((e) => e.data.kind === 'cancer');
 const rows = all.flatMap((e) => e.data.research.map((r) => ({ e, r })));
 const by = [...STAGES].reverse().map((s) => ({ s, list: rows.filter((x) => x.r.stage === s.id) })).filter((x) => x.list.length);
-const NOTE: Record<string, string> = { new: '近兩年剛在某些國家核准，不代表台灣已經能用。', review: '試驗做完，正在等主管機關決定。', phase3: '和現有治療正面比較，人數最多。這一關仍然有不少會失敗。', phase2: '看有沒有效的初步訊號。', phase1: '第一次用在人身上，主要看安不安全。', lab: '還在細胞和動物身上。' };
+const NOTE: Record<string, string> = { new: '近兩年剛在某些國家核准，不代表台灣已經能用。', review: '試驗做完，正在等主管機關決定。', phase3: '和現有治療正面比較，人數最多。這一關仍然有不少會失敗。', phase2: '看有沒有效的初步訊號。', phase1: '第一次用在人身上，主要看安不安全。', lab: '還在細胞和動物身上。', practice: '醫院已經在用，持續累積資料或更新指引。', clinical: '在病人身上研究，但不是藥物的分期試驗，例如檢驗、手術或照護方式。' };
 ---
 
 <BaseLayout title="癌症研究走到哪裡" description={`${rows.length} 個正在研究的癌症治療與檢測方向，依新核准、審查中、第三期、第二期、第一期、實驗室排列。`} breadcrumbs={[{ label: '癌症', href: sectionHref('cancers') }, { label: '研究走到哪裡' }]} section="cancers">

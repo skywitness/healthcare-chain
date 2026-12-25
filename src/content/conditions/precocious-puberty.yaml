@@ -1,0 +1,179 @@
+kind: disease
+nameZh: 性早熟
+nameEn: Precocious puberty
+aliases: [中樞性性早熟, 早發性青春期]
+group: metabolic-hormone
+depth: short
+codes:
+  icd10: [E30.1, E22.8]
+  orpha: []
+spot: m-head-pituitary
+picture: pituitary
+oneLiner: 女孩 8 歲前、男孩 9 歲前就開始青春期，骨頭提早成熟，可能影響身高
+summary: 性早熟是青春期來得太早，女孩在 8 歲以前、男孩在 9 歲以前就出現第二性徵。台灣因此就醫的孩子大幅增加，2013 年一年新增約 7,500 名女孩和 740 名男孩。孩子會先長得快，之後太早停止，成年身高可能較矮。多數找不到原因，但要排除腦部或腺體的問題。不是每個人都需要治療。
+mechanism:
+  text: 青春期由下視丘啟動。它開始一陣陣釋放 GnRH，腦下垂體接著分泌 LH 和 FSH，卵巢或睪丸就製造性荷爾蒙。性荷爾蒙讓孩子快速長高，也讓骨頭加快成熟，長高的時間就變短。
+  src: [nichd-pp-causes, mg-cpp, nichd-pp-tx]
+types:
+  - name: 中樞性
+    nameEn: Central precocious puberty
+    text: 大腦提早啟動青春期，是最常見的一種，女孩遠多於男孩，通常找不到原因。
+    src: [nichd-pp-causes]
+  - name: 周邊性
+    nameEn: Peripheral precocious puberty
+    text: 大腦還沒啟動，是卵巢、睪丸或腎上腺自己製造性荷爾蒙，也可能是接觸到含荷爾蒙的藥品或乳膏。
+    src: [nichd-pp-causes]
+causes:
+  - text: 中樞性的已知原因包括腦瘤、腦部感染或放射治療。周邊性則可能是腺體腫瘤、先天性腎上腺增生症或嚴重的甲狀腺功能低下。
+    src: [nichd-pp-causes]
+signs:
+  - text: 和一般青春期相同，只是太早：女孩乳房發育、長陰毛、突然長高、月經；男孩睪丸變大、長陰毛、聲音變低。
+    src: [nichd-pp-sym]
+detection:
+  - text: 醫師會看發育階段和生長曲線，照手部 X 光看骨齡，抽血驗荷爾蒙。GnRH 刺激試驗可以分辨是不是大腦啟動的，必要時加做影像檢查。
+    src: [nichd-pp-dx]
+numbers:
+  - label: 台灣女孩的就醫盛行率
+    value: 每萬人約 111 人
+    asOf: '2013'
+    src: tw-pp
+    note: 健保資料，0–10 歲女孩；2000 年是 13.6 人。0–11 歲男孩是每萬人 7.0 人。這是因此看診的人，不等於都需要治療
+    basis: study
+care:
+  - when: 只是稍微提早
+    text: 不是每個孩子都需要治療，尤其是只比正常年齡早一點點的。
+    src: [nichd-pp-tx]
+  - when: 進展快或年紀很小
+    text: 中樞性的會考慮用藥暫停青春期，保住成年身高，也減少心理壓力。
+    src: [nichd-pp-tx]
+treatments:
+  - kind: hormone
+    title: GnRH 類似物
+    text: 壓低腦下垂體分泌的 LH 和 FSH，讓青春期暫停，等到比較接近正常的年齡再繼續。台灣有 leuprorelin 和 triptorelin 核准用於中樞性性早熟。
+    src: [nichd-pp-tx, tfda]
+  - kind: other
+    title: 治療背後的疾病
+    text: 如果是腫瘤、腎上腺疾病或接觸荷爾蒙藥品引起，把原因處理好，青春期往往就會停止進展。
+    src: [nichd-pp-tx, nichd-pp-causes]
+taiwan:
+  - text: 健保給付中樞性的針劑，條件包括女孩 7 歲以下、男孩 8 歲以下開始發育、刺激試驗達標、骨齡至少超前兩年，並看預估的成年身高，要事前審查。腦部疾病引起的，不受骨齡和身高條件限制。
+    src: [nhi-gnrh]
+research:
+  - title: 半年一針的長效劑型
+    stage: new
+    text: 間隔愈長，孩子愈少挨針。66 名中國兒童的三期試驗用半年一次的 triptorelin，6 個月時全部壓低 LH，12 個月時 98.5% 維持；約兩成有藥物相關反應，都不嚴重。試驗沒有對照組。台灣已核准這種劑型，但健保條文規定的仍是每三到四週打一次的針劑。
+    src: [trip-6m, tfda, nhi-gnrh]
+  - title: 要不要再加生長激素
+    stage: phase3
+    text: 2026 年發表的分析合併 70 項研究、5,266 名兒童。隨機試驗裡，加打生長激素的孩子預估成年身高多約 3.5 公分。但各研究的做法差異很大，看的多是預估值，證據還不夠確定。
+    src: [gnrh-gh]
+genes:
+  - symbol: MKRN3
+    text: 平常踩住青春期的煞車。變化時煞車失靈，是中樞性性早熟已知基因裡最常見的，只有遺傳自父親的那一份會起作用。
+    src: [mg-cpp]
+  - symbol: DLK1
+    text: 這個基因出問題會讓青春期提早。14 號染色體的印記異常（Temple 症候群）也是原因之一。
+    src: [cpp-genes]
+trials:
+  cond: precocious puberty
+companies: [takeda]
+related: [growth-hormone-deficiency, pituitary-tumor, congenital-adrenal-hyperplasia, hypothyroidism, intracranial-germ-cell-tumor]
+glossary: [hormone, control-group, phase-3, nhi-taiwan]
+sources:
+  - key: nichd-pp-causes
+    title: "What causes normal puberty, precocious puberty, & delayed puberty?"
+    publisher: "美國國家兒童健康與人類發展研究所（NICHD）"
+    url: https://www.nichd.nih.gov/health/topics/puberty/conditioninfo/causes
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mg-cpp
+    title: "Central precocious puberty"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/condition/central-precocious-puberty/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nichd-pp-tx
+    title: "What are common treatments for problems of puberty?"
+    publisher: "美國國家兒童健康與人類發展研究所（NICHD）"
+    url: https://www.nichd.nih.gov/health/topics/puberty/conditioninfo/treatments
+    type: government
+    lang: en
+    published: '2021-06-21'
+    accessed: '2026-12-25'
+  - key: nichd-pp-sym
+    title: "What are the symptoms of puberty, precocious puberty, & delayed puberty?"
+    publisher: "美國國家兒童健康與人類發展研究所（NICHD）"
+    url: https://www.nichd.nih.gov/health/topics/puberty/conditioninfo/symptoms
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nichd-pp-dx
+    title: "How do healthcare providers diagnose precocious puberty & delayed puberty?"
+    publisher: "美國國家兒童健康與人類發展研究所（NICHD）"
+    url: https://www.nichd.nih.gov/health/topics/puberty/conditioninfo/diagnosed
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw-pp
+    title: "The Age Distribution among Children Seeking Medical Treatment for Precocious Puberty in Taiwan"
+    publisher: "International Journal of Environmental Research and Public Health"
+    url: https://pubmed.ncbi.nlm.nih.gov/32957428/
+    type: paper
+    lang: en
+    published: '2020-09-17'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+  - key: nhi-gnrh
+    title: "藥品給付規定 5.5.1 Gn-RH analogue（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: https://nhi.hematology.tw/d/5.5.1
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。"
+  - key: trip-6m
+    title: "A Phase 3, Open-Label, Single-Arm Trial of the Efficacy and Safety of Triptorelin 6-Month Formulation in Chinese Children with Central Precocious Puberty"
+    publisher: "Advances in Therapy"
+    url: https://pubmed.ncbi.nlm.nih.gov/39412628/
+    type: paper
+    lang: en
+    published: '2024-10-16'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: gnrh-gh
+    title: "Comparative Efficacy of GnRHa Monotherapy vs Combination Therapy for Central Precocious Puberty"
+    publisher: "Journal of Clinical Endocrinology & Metabolism"
+    url: https://pubmed.ncbi.nlm.nih.gov/41222075/
+    type: paper
+    lang: en
+    published: '2026-01-21'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: cpp-genes
+    title: "Comprehensive Study on Central Precocious Puberty: Molecular and Clinical Analyses in 90 Patients"
+    publisher: "Journal of Clinical Endocrinology & Metabolism"
+    url: https://pubmed.ncbi.nlm.nih.gov/39324648/
+    type: paper
+    lang: en
+    published: '2025'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-6
+  checkedBy: disease-checker-k
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源、健保條文與許可證；補上健保的骨齡條件與例外、半年劑型尚不在條文規定內，改正 MKRN3 與 DLK1 的寫法

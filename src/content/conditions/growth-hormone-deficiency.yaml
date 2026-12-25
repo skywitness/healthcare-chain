@@ -1,0 +1,148 @@
+kind: disease
+nameZh: 生長激素缺乏症
+nameEn: Growth hormone deficiency
+aliases: [生長荷爾蒙缺乏症, GHD, 腦下垂體性矮小症]
+group: metabolic-hormone
+depth: short
+codes:
+  icd10: [E23.0]
+  orpha: []
+spot: m-head-pituitary
+picture: pituitary
+oneLiner: 腦下垂體分泌的生長激素不夠，孩子長得明顯比同齡慢
+summary: 生長激素由腦下垂體分泌，不夠時孩子每年長高的速度會變慢，身材比例正常，但看起來比實際年齡小。長得慢還有很多別的原因，要先排除，再做刺激試驗才能確定。治療是長期補充生長激素，愈早開始，愈有機會接近正常身高。每週打一次的新劑型在台灣也已經核准。
+mechanism:
+  text: 生長激素讓身體製造 IGF-1 等生長因子，促進骨頭生長。腦下垂體或指揮它的下視丘出問題時，生長激素減少，成長就慢下來，有時還會同時缺少其他荷爾蒙。
+  src: [mlp-ghd, mg-ghd]
+causes:
+  - text: 大多數找不到原因。有些是天生的，可能和顏面、頭顱的先天異常一起出現；有些是腦部受傷或其他疾病造成。
+    src: [mlp-ghd]
+signs:
+  - text: 通常在 2、3 歲以後看得出長得慢，比同齡同性別的孩子矮很多，臉看起來較小，身材可能圓潤，智力多半正常。年紀大一點，青春期可能延後。
+    src: [mlp-ghd]
+detection:
+  - text: 先看生長曲線，再照手部 X 光看骨齡，抽血驗 IGF-1。確診要做刺激試驗，花幾個小時看生長激素會不會上升。也會用磁振造影檢查腦下垂體。
+    src: [mlp-ghd]
+numbers:
+  - label: 全球估計的發生率（單純缺乏生長激素）
+    value: 約 4,000 到 10,000 人中有 1 人
+    asOf: '2026'
+    src: mg-ghd
+    note: 國際估計，沒有查到台灣的全國數字
+    basis: estimate
+care:
+  - when: 兒童
+    text: 打生長激素通常要持續好幾年，並定期量身高、看骨齡。第一年長得最快，之後逐漸變慢，也不是每個孩子都有效。
+    src: [mlp-ghd]
+  - when: 成人
+    text: 補充的目的是取代缺少的荷爾蒙，不是長高。台灣部分藥品也核准用於成人。
+    src: [tfda]
+treatments:
+  - kind: hormone
+    title: 每日型生長激素
+    text: 用了多年的標準治療，在家皮下注射。嚴重副作用少見。
+    src: [mlp-ghd]
+  - kind: hormone
+    title: 每週型生長激素
+    text: somatrogon 和 somapacitan 把每天一針減成每週一針。三期試驗讓 224 名兒童分兩組用 12 個月，雙方都知道用的是哪一種；somatrogon 組平均長高 10.10 公分，每日型 9.78 公分，效果不輸每日型，副作用比例相近。兩種藥在台灣都已核准用於兒童。
+    src: [somatrogon, tfda]
+taiwan:
+  - text: 健保給付 somatropin 這類生長激素給生長激素缺乏症的孩子，條件包括至少兩項刺激試驗都偏低、長高速度一年少於 4 公分；原因不明的還要身高低於第 3 百分位、骨齡明顯落後。新生兒反覆低血糖另有規定。男孩骨齡到 16 歲、女孩到 14 歲為止。
+    src: [nhi-gh]
+  - text: 透納氏症、SHOX 缺乏症和努南氏症也在給付範圍，但各有條件。單純想長高不在條文列出的對象內。
+    src: [nhi-gh]
+research:
+  - title: 長效型的長期安全性
+    stage: practice
+    text: 國際學會 2026 年的共識指出，長效型已經有超過 8,000 人、最長 7 年的資料，短中期效果和每日型相近，沒有新的重大安全問題。但資料仍比每日型少，癌症康復者的安全性也還不清楚。
+    src: [lagh, real4]
+  - title: 用吃的刺激身體自己分泌
+    stage: phase3
+    text: LUM-201 不是生長激素，而是讓腦下垂體釋放更多自己的生長激素。三期試驗正在收 150 名沒有治療過的兒童，和安慰劑做雙盲比較，預計 2027 年 12 月得到主要結果。
+    src: [lum-201]
+genes:
+  - symbol: GH1
+    text: 製造生長激素的基因。變化會讓身體做不出正常的生長激素，屬於天生的類型。
+    src: [mg-ghd]
+  - symbol: GHRHR
+    text: 接收下視丘「釋放生長激素」指令的受體。壞掉時腦下垂體收不到指令。
+    src: [mg-ghd]
+trials:
+  cond: growth hormone deficiency
+companies: [novo-nordisk, pfizer]
+related: [acromegaly, pituitary-tumor, turner-klinefelter, prader-willi-angelman, precocious-puberty]
+glossary: [hormone, receptor, non-inferiority, phase-3, nhi-taiwan]
+sources:
+  - key: mlp-ghd
+    title: "Growth hormone deficiency - children"
+    publisher: "MedlinePlus（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/ency/article/001176.htm
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mg-ghd
+    title: "Isolated growth hormone deficiency"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/condition/isolated-growth-hormone-deficiency/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+  - key: somatrogon
+    title: "Efficacy and Safety of Weekly Somatrogon vs Daily Somatropin in Children With Growth Hormone Deficiency: A Phase 3 Study"
+    publisher: "Journal of Clinical Endocrinology & Metabolism"
+    url: https://pubmed.ncbi.nlm.nih.gov/35405011/
+    type: paper
+    lang: en
+    published: '2022'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: nhi-gh
+    title: "藥品給付規定 5.4.1.1 生長激素（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: https://nhi.hematology.tw/d/5.4.1.1
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。"
+  - key: lagh
+    title: "Long-acting growth hormone: an updated Growth Hormone Research Society consensus statement"
+    publisher: "European Journal of Endocrinology"
+    url: https://pubmed.ncbi.nlm.nih.gov/42676236/
+    type: paper
+    lang: en
+    published: '2026-08-28'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: real4
+    title: "Efficacy, safety, and IGF-I of weekly somapacitan in children with growth hormone deficiency: 3-year results from REAL4"
+    publisher: "European Journal of Endocrinology"
+    url: https://pubmed.ncbi.nlm.nih.gov/40400262/
+    type: paper
+    lang: en
+    published: '2025'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: lum-201
+    title: "Phase 3 Study of LUM-201 in Children With Growth Hormone Deficiency（NCT06948214）"
+    publisher: "ClinicalTrials.gov"
+    url: https://clinicaltrials.gov/study/NCT06948214
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-6
+  checkedBy: disease-checker-k
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源、健保條文與許可證；補上 somatrogon 試驗沒有遮盲、健保條文的對象與新生兒例外

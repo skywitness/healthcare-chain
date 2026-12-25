@@ -1,0 +1,321 @@
+kind: disease
+nameZh: 焦慮症與恐慌症
+nameEn: Anxiety disorders and panic disorder
+aliases: [廣泛性焦慮症, 泛焦慮症, 社交焦慮症, 恐慌發作, 焦慮疾患, GAD]
+group: mental
+depth: full
+codes:
+  icd10: [F40-F41]
+spot: m-head-brain
+picture: brain
+oneLiner: 擔心或害怕強到停不下來、影響生活，有方法可以治療
+summary: 每個人都會焦慮，它是保護自己的反應。焦慮症的差別在於擔心或害怕太強、難以控制、持續好幾個月，讓人避開工作、上課或社交。恐慌症則是沒有預警的強烈恐懼，加上心跳加快、喘不過氣，常被誤以為是心臟病。這是全球最常見的一類精神疾病，但只有大約四分之一的人接受治療。認知行為治療和抗憂鬱劑是目前主要的做法。
+mechanism:
+  text: 害怕和警覺原本是求生的反應，研究者認為焦慮症是大腦「偵測威脅」的迴路失去平衡。恐慌症的腦影像研究發現，負責恐懼反應的杏仁核和腦幹比較敏感。恐慌發作有點像警報器誤響：明明沒有危險，心跳和恐懼卻照樣啟動。
+  src: [gwas-anx, panic-brain, nimh-panic]
+types:
+  - name: 廣泛性焦慮症
+    nameEn: Generalized anxiety disorder
+    text: 對工作、健康、家人等日常事情過度擔心，大多數日子都難以控制，持續至少 6 個月，常合併疲倦、肌肉緊繃或睡不好。
+    src: [nimh-gad]
+  - name: 恐慌症
+    nameEn: Panic disorder
+    text: 反覆出現沒有預警的恐慌發作，而且至少一個月一直擔心再發作，或因此改變生活。只發作過一次，不算恐慌症。
+    src: [nimh-panic]
+  - name: 社交焦慮症
+    nameEn: Social anxiety disorder
+    text: 害怕被別人打量或評價，例如上台說話、面試、在別人面前吃東西。通常從兒童或青少年時期開始。
+    src: [nimh-social]
+  - name: 特定畏懼症與懼曠症
+    nameEn: Specific phobia and agoraphobia
+    text: 特定畏懼症是對某樣東西或情境有強烈的恐懼。懼曠症是害怕待在難以離開或求助的地方，有時會跟著恐慌症一起出現。
+    src: [who-anx, nimh-panic]
+  - name: 分離焦慮症與選擇性緘默症
+    nameEn: Separation anxiety disorder and selective mutism
+    text: 前者是過度害怕和親近的人分開。後者平常能說話，在某些社交場合卻一直說不出口，主要見於兒童。
+    src: [who-anx]
+causes:
+  - text: 通常不是單一原因，而是心理、社會和生理因素互相影響。經歷過虐待、重大失落或其他創傷的人比較容易得病，但任何人都可能發生。
+    src: [who-anx]
+  - text: 家族裡有人得病，風險會提高。雙胞胎研究估計，遺傳大約占三到五成，由許多影響很小的基因累積而成，沒有單一的「焦慮基因」。
+    src: [gwas-anx]
+  - text: 女性比男性多，症狀常從兒童或青少年時期開始，一路延續到成年。
+    src: [who-anx]
+  - text: 身體健康也有關係。心血管疾病等慢性病的患者，可能因為應付病情的壓力而出現焦慮症。
+    src: [who-anx]
+signs:
+  - text: 廣泛性焦慮症常見的表現有：停不下來的擔心、坐立不安、容易煩躁、難以專心、疲倦、睡不好，也可能頭痛、肚子痛或冒汗。壓力大的時候常會加重。
+    src: [nimh-gad]
+  - text: 恐慌發作時會突然非常害怕，加上心跳加快、冒汗、發抖、喘不過氣、胸痛或手麻，持續幾分鐘到一小時，有時更久。發作本身不會致命，但和其他疾病的症狀很像，需要醫師分辨。
+    src: [nimh-panic]
+  - text: 焦慮症會提高憂鬱症、物質使用障礙，以及出現自殺想法的風險。
+    src: [who-anx]
+detection:
+  - text: 診斷靠面談。醫師會問症狀何時開始、多久發生一次、對生活影響多大。目前沒有抽血或腦部影像能確診焦慮症。
+    src: [nimh-gad, gwas-anx]
+  - text: 醫師可能先做身體檢查，確認症狀不是由其他疾病造成。
+    src: [nimh-panic, nimh-gad]
+  - text: 很多人同時有憂鬱症、其他焦慮症、慢性疼痛或喝酒過量等問題，評估時會一起考慮，因為會影響怎麼治療。
+    src: [nimh-gad, nimh-panic]
+numbers:
+  - label: 台灣國小和國中學生曾有焦慮症的比例
+    value: 15.2%
+    asOf: "2019"
+    src: tnescmd
+    basis: study
+    note: 全國代表性調查，面談 4,816 名三、五、七年級學生；最近 6 個月內有症狀的是 12.0%
+  - label: 台灣一年內因焦慮相關疾患就醫的人數
+    value: 約 157.7 萬人
+    asOf: "2025"
+    src: nhi-stat
+    basis: official
+    note: 健保門診、急診和住院合計。這一類（F40–F48）還包含壓力、解離和身體症狀疾患，不只焦慮症
+  - label: 全球有焦慮症的人數
+    value: 4.7 億人
+    asOf: "2023"
+    src: who-anx
+    basis: official
+    note: 約占全球人口 5.8%
+  - label: 全球需要治療的人之中，真的接受治療的比例
+    value: 27.6%
+    asOf: "2026-09"
+    src: who-anx
+    basis: official
+care:
+  - when: 症狀較輕
+    text: 英國指引採用「階梯式照護」：先從干擾最少又有效的做法開始，例如了解這個病、有人引導的自助課程，或由專業人員帶領的團體課程。效果不夠，再往上一階。
+    src: [nice-gad]
+  - when: 明顯影響生活
+    text: 可以選一對一的認知行為治療等心理治療，也可以選藥物，兩者都是主要做法，依個人需要和意願決定。心理治療和藥物都需要一段時間才看得出效果。
+    src: [nice-gad, nimh-gad]
+  - when: 恐慌症
+    text: 用心理治療、藥物，或兩者合併。心理治療會練習用不同方式看待心跳加快等身體感覺，讓發作慢慢變少。
+    src: [nimh-panic]
+  - when: 第一種治療效果不好
+    text: 做過完整心理治療仍不理想，下一步是藥物治療；先用藥但效果不好的人，則考慮心理治療或其他藥物。病情複雜時，轉由專科團隊處理。
+    src: [nice-gad]
+treatments:
+  - kind: other
+    title: 認知行為治療（CBT）
+    text: 找出讓焦慮變嚴重的想法和行為，練習新的反應方式。2025 年一份分析整理 375 項試驗、32,968 人，和還在排隊等治療的人或一般照護等對照相比，CBT 對恐慌症、社交焦慮症和廣泛性焦慮症有中等到較大的效果，對特定畏懼症效果更大。和一般照護相比時，差距會縮小。
+    src: [cbt-meta, nimh-gad]
+  - kind: other
+    title: 暴露治療
+    text: CBT 裡常用的一種做法。在專業人員陪同下，一步一步接觸害怕的情境；恐慌症還會練習面對發作時的身體感覺，讓大腦重新學到「這不危險」。
+    src: [nimh-panic, who-anx]
+  - kind: drug
+    title: SSRI 與 SNRI 類抗憂鬱劑
+    text: 原本用來治療憂鬱症，也能減輕焦慮，通常要幾週才見效。常見副作用是頭痛、噁心和睡不好，多半不嚴重。台灣核准 escitalopram、paroxetine、venlafaxine、duloxetine 等藥用於不同類型的焦慮症，各藥的適應症不完全一樣。
+    src: [nimh-gad, tfda]
+  - kind: drug
+    title: 苯二氮平類鎮靜藥
+    text: 例如 alprazolam、lorazepam，能很快壓下焦慮。但身體會逐漸習慣，需要的量愈來愈多，也可能產生依賴，所以只適合短期使用。世界衛生組織一般不建議拿它來治療焦慮症。
+    src: [nimh-gad, who-anx, tfda]
+  - kind: drug
+    title: 其他藥物
+    text: buspirone 不屬於鎮靜藥，成癮的可能性較低，台灣核准用於焦慮狀態。pregabalin 在英國指引裡，是廣泛性焦慮症病人無法耐受 SSRI 或 SNRI 時的選擇，但台灣核准的用途是神經痛、癲癇輔助和纖維肌痛等，不含焦慮症。
+    src: [nimh-gad, nice-gad, tfda]
+  - kind: lifestyle
+    title: 放鬆練習與生活作息
+    text: 放鬆技巧、正念、運動和充足睡眠能幫助減輕症狀，但不能取代治療。
+    src: [who-anx, nimh-panic]
+taiwan:
+  - text: 想找人談，或出現不想活下去的念頭時，可以撥衛福部 1925（依舊愛我）安心專線，24 小時免付費。有立即危險時請撥 119 或到急診。
+    src: [mohw-mind]
+  - text: 衛福部的「15–45 歲青壯世代心理健康支持方案」提供每人每年 3 次免費心理諮商（2026 年 12 月資料）。各縣市的社區心理衛生中心也有專業人員可以諮商或協助轉介。
+    src: [mohw-mind]
+  - text: 衛福部委託國家衛生研究院設立「臺灣心理健康及成癮政策轉譯研究中心」，2026 年 12 月揭牌。中心已設計好全國性的心理健康調查，要了解民眾的情緒困擾和照護需求。
+    src: [mohw-tmap]
+research:
+  - title: LSD 口溶錠：兩項三期試驗達標
+    stage: phase3
+    text: DT120 是迷幻藥 LSD 做成的口溶錠，試驗中只服用一次。Definium 公布的兩項三期試驗共收 459 名廣泛性焦慮症患者，12 週後，焦慮量表分數比安慰劑多降 5.4 和 5.1 分。二期試驗中，服藥的人常出現視覺改變和噁心。三期是公司公布的初步結果，還沒有完整發表；受試者也容易猜到自己吃的是真藥。預計 2027 年上半年向美國申請，台灣未核准。
+    src: [dt120-q3, mm120, dt120-rev]
+  - title: 用手機 app 做暴露治療
+    stage: phase2
+    text: 讓病人自己在手機上練習面對恐慌，行得通嗎？2025 年一項試驗把 111 名恐慌症患者分成三組，5 週後，暴露治療 app 組的症狀比還沒治療的等待組輕，但和一般冥想 app 沒有明顯差別，所以還不能說是哪個部分有用。
+    src: [app-panic]
+  - title: 焦慮症的基因地圖
+    stage: lab
+    text: 2026 年一項研究比較 12 萬多名歐洲裔患者和約 73 萬名對照者，找到 58 個和焦慮症有關的基因位置，其中 51 個在另一批人身上得到驗證。結果指向 GABA 訊號，也就是苯二氮平類鎮靜藥作用的系統，可以當作後續研究的線索。這些位置個別影響很小，不能用來預測誰會得病。
+    src: [gwas-anx]
+genes:
+  - symbol: GABBR1
+    text: 做出接收 GABA 訊號的受體。2026 年的大型研究把它列為候選基因之一，單獨影響很小。
+    src: [gwas-anx, up-gabbr1]
+  - symbol: SORCS3
+    text: 參與調節神經細胞之間的訊號傳遞，位在 2026 年找到的 58 個風險位置之一。
+    src: [gwas-anx, up-sorcs3]
+trials:
+  cond: '"generalized anxiety disorder" OR "panic disorder" OR "social anxiety disorder"'
+related: [depression, insomnia, ptsd, ocd, alcohol-use-disorder]
+glossary: [placebo, side-effect, phase-3, control-group]
+plates: [neuron-synapse]
+sources:
+  - key: gwas-anx
+    title: "Genome-wide association study of major anxiety disorders in 122,341 European-ancestry cases identifies 58 loci and highlights GABAergic signaling"
+    publisher: "Nature Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41634414/"
+    type: paper
+    lang: en
+    published: "2026-02-03"
+    accessed: "2026-12-25"
+    note: "讀取的是 PMC 全文（PMC12900644）。"
+  - key: panic-brain
+    title: "Neurocircuitry and Neuroanatomy in Panic Disorder: A Systematic Review"
+    publisher: "Alpha Psychiatry"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40110375/"
+    type: paper
+    lang: en
+    published: "2025-02-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nimh-panic
+    title: "Panic Disorder: What You Need to Know"
+    publisher: "美國國家精神衛生研究院（NIMH）"
+    url: "https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms"
+    type: government
+    lang: en
+    published: "2025"
+    accessed: "2026-12-25"
+  - key: nimh-gad
+    title: "Generalized Anxiety Disorder: What You Need to Know"
+    publisher: "美國國家精神衛生研究院（NIMH）"
+    url: "https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad"
+    type: government
+    lang: en
+    published: "2025"
+    accessed: "2026-12-25"
+  - key: nimh-social
+    title: "Social Anxiety Disorder: What You Need to Know"
+    publisher: "美國國家精神衛生研究院（NIMH）"
+    url: "https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness"
+    type: government
+    lang: en
+    published: "2025"
+    accessed: "2026-12-25"
+  - key: who-anx
+    title: "Anxiety disorders"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders"
+    type: government
+    lang: en
+    published: "2026-09-15"
+    accessed: "2026-12-25"
+  - key: tnescmd
+    title: "Prevalence of DSM-5 mental disorders in a nationally representative sample of children in Taiwan: methodology and main findings"
+    publisher: "Epidemiology and Psychiatric Sciences"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30696515/"
+    type: paper
+    lang: en
+    published: "2019-01-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PMC 全文（PMC8061245）。"
+  - key: nhi-stat
+    title: "114 年度全民健康保險醫療統計年報（門、住診合計就診統計）"
+    publisher: "衛生福利部統計處"
+    url: "https://dep.mohw.gov.tw/DOS/lp-5103-113.html"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+    note: "就診人數由健保申報的診斷碼計算，不是流行病學調查的盛行率"
+  - key: nice-gad
+    title: "Generalised anxiety disorder and panic disorder in adults: management（CG113）"
+    publisher: "英國國家健康暨照顧卓越研究院（NICE）"
+    url: "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations"
+    type: government
+    lang: en
+    published: "2020-06-15"
+    accessed: "2026-12-25"
+  - key: cbt-meta
+    title: "Cognitive Behavior Therapy for Mental Disorders in Adults: A Unified Series of Meta-Analyses"
+    publisher: "JAMA Psychiatry"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40238104/"
+    type: paper
+    lang: en
+    published: "2025-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: mohw-mind
+    title: "衛福部心理健康資源彙整表"
+    publisher: "衛生福利部心理健康司"
+    url: "https://dep.mohw.gov.tw/DOMHAOH/cp-328-88642-107.html"
+    type: government
+    lang: zh-TW
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+  - key: mohw-tmap
+    title: "臺灣心理健康及成癮政策轉譯研究中心揭牌 實證研究強化服務、照護更符民眾需求"
+    publisher: "衛生福利部"
+    url: "https://www.mohw.gov.tw/cp-16-88832-1.html"
+    type: government
+    lang: zh-TW
+    published: "2026-12-22"
+    accessed: "2026-12-25"
+  - key: dt120-q3
+    title: "Definium Therapeutics Reports Third Quarter 2026 Financial Results and Recent Highlights"
+    publisher: "Definium Therapeutics"
+    url: "https://ir.definiumtx.com/news-events/press-releases/detail/259/definium-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights"
+    type: press-release
+    lang: en
+    published: "2026-11-09"
+    accessed: "2026-12-25"
+    note: "公司公布的初步結果，尚未經同儕審查"
+  - key: mm120
+    title: "Single Treatment With MM120 (Lysergide) in Generalized Anxiety Disorder: A Randomized Clinical Trial"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40906494/"
+    type: paper
+    lang: en
+    published: "2025-10-21"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: dt120-rev
+    title: "DT120 (MM120): a single-dose orally disintegrating formulation of lysergide tartrate for generalized anxiety disorder"
+    publisher: "Expert Review of Neurotherapeutics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42848417/"
+    type: paper
+    lang: en
+    published: "2026-10-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: app-panic
+    title: "Mobile App-Guided Exposure Therapy for Panic Disorder With and Without Agoraphobia: Randomized Controlled Trial"
+    publisher: "Journal of Medical Internet Research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41259714/"
+    type: paper
+    lang: en
+    published: "2025-11-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: up-gabbr1
+    title: "GABBR1 — Gamma-aminobutyric acid type B receptor subunit 1"
+    publisher: "UniProt"
+    url: "https://www.uniprot.org/uniprotkb/Q9UBS5/entry"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+  - key: up-sorcs3
+    title: "SORCS3 — VPS10 domain-containing receptor SorCS3"
+    publisher: "UniProt"
+    url: "https://www.uniprot.org/uniprotkb/Q9UPU3/entry"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-12
+  checkedBy: disease-checker-k
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源、統計年報原檔、論文全文與許可證；補上 1925 專線，改清楚 pregabalin 的使用條件與認知行為治療的效果大小

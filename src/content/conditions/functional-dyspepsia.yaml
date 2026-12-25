@@ -1,0 +1,151 @@
+kind: disease
+nameZh: 功能性消化不良
+nameEn: Functional dyspepsia
+aliases: ["消化不良", "非潰瘍性消化不良"]
+group: digestive
+depth: short
+codes: { icd10: ["K30"] }
+spot: m-torso-stomach
+picture: esophagus-stomach
+oneLiner: "上腹長期悶痛、吃一點就飽，胃鏡卻找不到病灶"
+summary: "功能性消化不良是上腹部反覆疼痛、灼熱，或吃一點就飽、飯後脹得難受，但胃鏡等檢查找不到潰瘍或腫瘤。它和大腸激躁症一樣，屬於腸腦互動的問題，兩者常同時出現。驗出幽門螺旋桿菌的人會先除菌。2026 年的醫學回顧指出，還沒有專門為它核准的藥，治療以抑制胃酸、調節神經和飲食調整為主。"
+mechanism:
+  text: "它可能是好幾種狀況的總稱：胃在進食時不能好好放鬆裝下食物，小腸最前段輕微發炎或對胃酸太敏感，或把胃正常的蠕動感覺成疼痛。每個人的主因不同，同一種藥不會對每個人都有效。"
+  src: [niddk, nejm-fd]
+causes:
+  - text: "多數人找不到明確原因。焦慮和憂鬱、遺傳、某些食物都可能有關。幽門螺旋桿菌、消化性潰瘍，以及某些止痛藥、鐵劑、抗生素和 GLP-1 類藥物也會引起消化不良，要先排除。"
+    src: [niddk]
+signs:
+  - text: "上腹疼痛、灼熱或悶脹，吃一點就飽，飯後不舒服，也可能脹氣、噁心、打嗝。官方衛教提醒，吞嚥困難、吐血、黑便、不明原因體重減輕、頻繁嘔吐，可能代表更嚴重的問題，需要立刻就醫。"
+    src: [niddk]
+detection:
+  - text: "醫師會先問症狀和用藥，檢查幽門螺旋桿菌（吹氣、糞便或切片）。有警訊或家人得過癌症的人，可能要做胃鏡排除潰瘍和胃癌。找不到其他原因，才會診斷為功能性消化不良。"
+    src: [niddk]
+numbers:
+  - label: 台灣健檢民眾的盛行率
+    value: "11.8%"
+    asOf: "2005"
+    src: tw-fd
+    basis: study
+    note: "2,865 名自費健檢民眾，用羅馬準則第二版，並以胃鏡排除其他疾病。標準不同，比例會差很多。"
+  - label: 15 國網路調查的盛行率
+    value: "8.1%"
+    asOf: "2026"
+    src: rome5
+    basis: study
+    note: "28,771 位成人，用羅馬準則第五版。"
+treatments:
+  - kind: drug
+    title: 除菌
+    text: "驗出幽門螺旋桿菌的人，用不只一種抗生素搭配其他藥清除細菌。這種細菌也是胃癌的主要風險因子。"
+    src: [niddk, mohw-hp]
+  - kind: drug
+    title: 抑制胃酸與促進蠕動
+    text: "氫離子幫浦抑制劑和 H2 阻斷劑減少胃酸，itopride、acotiamide 等藥促進胃的活動。整理 71 項試驗、19,243 人的結果，這幾類藥都比安慰劑有效，但有些試驗品質偏低。"
+    src: [fd-nma, niddk]
+  - kind: drug
+    title: 調節神經的藥
+    text: "低劑量的三環抗憂鬱藥用來緩解疼痛，試驗多半收其他藥無效的人，效果排在前面，副作用也比安慰劑多。醫師也可能建議心理治療和放鬆練習。"
+    src: [fd-nma, niddk, nejm-fd]
+taiwan:
+  - text: "台灣從 2026 年起，45 到 74 歲的民眾可以做一次公費的糞便抗原檢查，找出幽門螺旋桿菌。上述分析中有效的 itopride 和 acotiamide，在台灣都沒有許可證；低劑量三環抗憂鬱藥也沒有核准用於消化不良。"
+    src: [mohw-hp, tfda]
+research:
+  - title: 依基因選藥，結果不如預期
+    stage: phase3
+    text: "一項試驗（69 人、12 週）先驗 CYP2D6 基因挑選病人，再給 nortriptyline 或安慰劑。2026 年公布的結果，有反應的比例是 45% 對 58%，沒有比較好。相信自己拿到真藥的人，改善的比例較高（77% 對 36%），顯示期待可能影響很大。"
+    src: [nortrip]
+  - title: 亞洲專家更新共識
+    stage: phase2
+    text: "亞洲專家在 2026 年發表第二版共識，共 32 條。他們認為益生菌和新型抑制胃酸藥 P-CAB 的研究還太少，不能下定論。另一個方向是十二指腸的輕微發炎，也許能分出一群需要不同治療的病人。"
+    src: [asia-fd, nejm-fd]
+trials: { cond: "Functional Dyspepsia" }
+related: [helicobacter-pylori, peptic-ulcer, gerd, irritable-bowel-syndrome, gastric-cancer, anxiety-disorders]
+glossary: [placebo, control-group, gene]
+sources:
+  - key: niddk
+    title: "Indigestion (Dyspepsia)"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/indigestion-dyspepsia/all-content"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nejm-fd
+    title: "Functional Dyspepsia"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41499733/"
+    type: paper
+    lang: en
+    published: "2026-01-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-fd
+    title: "Prevalence and health/social impacts of functional dyspepsia in Taiwan: a study based on the Rome criteria questionnaire survey assisted by endoscopic exclusion among a physical check-up population"
+    publisher: "Scandinavian Journal of Gastroenterology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/16028434/"
+    type: paper
+    lang: en
+    published: "2005-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: rome5
+    title: "Rome V global epidemiology and validation survey: prevalence of disorders of gut-brain interaction and comparison with the Rome IV global epidemiology study"
+    publisher: "Gut"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42613194/"
+    type: paper
+    lang: en
+    published: "2026-09-07"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: mohw-hp
+    title: "預防胃癌再升級 115年起全面推動公費「胃幽門螺旋桿菌」檢測"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.mohw.gov.tw/cp-16-85266-1.html"
+    type: government
+    lang: zh-TW
+    published: "2026-01-27"
+    accessed: "2026-12-25"
+  - key: fd-nma
+    title: "Systematic review and network meta-analysis: efficacy of drugs for functional dyspepsia"
+    publisher: "Alimentary Pharmacology & Therapeutics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32936964/"
+    type: paper
+    lang: en
+    published: "2020-09-16"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "查 acotiamide，沒有許可證。"
+  - key: nortrip
+    title: "Tailored Treatment of Functional Dyspepsia With Nortriptyline: A Multicenter, Double-Blind, Placebo-Controlled Trial"
+    publisher: "Clinical Gastroenterology and Hepatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41616902/"
+    type: paper
+    lang: en
+    published: "2026-01-29"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: asia-fd
+    title: "Second Asian Consensus Report on Functional Dyspepsia (2025): Updated Recommendations"
+    publisher: "Journal of Gastroenterology and Hepatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41656163/"
+    type: paper
+    lang: en
+    published: "2026-02-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-3
+  checkedBy: disease-checker-j
+  checkedOn: "2026-12-25"
+  notes: "逐句比對 NIDDK 頁面、NEJM 回顧、試驗摘要與許可證；補上 itopride 與三環抗憂鬱藥在台灣的核准狀況，改正「美國沒有核准藥」的說法"

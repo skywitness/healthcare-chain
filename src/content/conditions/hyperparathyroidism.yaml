@@ -1,0 +1,142 @@
+kind: disease
+nameZh: 副甲狀腺功能亢進
+nameEn: Hyperparathyroidism
+aliases: [副甲狀腺機能亢進症, PHPT]
+group: metabolic-hormone
+depth: short
+codes:
+  icd10: [E21.0, E21.1, N25.8]
+  orpha: []
+spot: m-head-thyroid
+picture: thyroid
+oneLiner: 管理血鈣的四顆小腺體分泌過多，把鈣從骨頭搬進血液，傷骨也傷腎
+summary: 副甲狀腺是甲狀腺旁邊四顆豌豆大小的腺體，專門控制血鈣。原發性是腺體自己長了良性腫瘤，血鈣偏高，可能造成骨質疏鬆和腎結石；另一種是腎衰竭等疾病逼它過度工作。原發性靠手術幾乎都能治好，很輕微的人也可以先觀察。
+mechanism:
+  text: 血鈣太低時，副甲狀腺素會讓骨頭釋放鈣、腸道多吸收鈣、腎臟少排出鈣。腺體過度活躍時，這套動作停不下來：骨頭流失鈣而變脆弱，多餘的鈣經過腎臟，容易形成結石。
+  src: [niddk-phpt]
+types:
+  - name: 原發性
+    nameEn: Primary hyperparathyroidism
+    text: 腺體本身出問題，血鈣和副甲狀腺素都偏高。約八成是單一顆良性腺瘤，其他是多顆腺體變大，極少數是癌。
+    src: [niddk-phpt]
+  - name: 次發性
+    nameEn: Secondary hyperparathyroidism
+    text: 其他問題引起，例如慢性腎臟病或維生素 D 嚴重不足。缺維生素 D 引起的，補足後可以恢復。
+    src: [niddk-phpt, niddk-mbd]
+causes:
+  - text: 多數原發性找不到原因，好發在 50 到 60 歲，女性是男性的三到四倍。少數和遺傳有關，例如第一型多發性內分泌腫瘤。
+    src: [niddk-phpt]
+signs:
+  - text: 多數人沒有症狀，是抽血時意外發現血鈣偏高。有症狀時常是疲倦、肌肉無力、情緒低落、骨頭關節痠痛；嚴重時可能噁心、便秘、意識混亂、口渴多尿。
+    src: [niddk-phpt]
+detection:
+  - text: 抽血同時看血鈣和副甲狀腺素。確診後會檢查骨密度、腎結石和維生素 D。
+    src: [niddk-phpt]
+numbers:
+  - label: 美國每年新診斷的原發性病人
+    value: 約 10 萬人
+    asOf: '2026'
+    src: niddk-phpt
+    note: 美國的估計，沒有查到台灣的全國數字
+    basis: estimate
+care:
+  - when: 原發性
+    text: 有骨質疏鬆、骨折或腎結石的人通常建議手術。輕微的人也可以定期追蹤：北歐 191 人的隨機試驗中，手術組和觀察組十年內的死亡、骨折和腎結石都沒有明顯差別。
+    src: [niddk-phpt, siph]
+  - when: 腎臟病引起的次發性
+    text: 控制鈣、磷和維生素 D 失衡，並用藥降低副甲狀腺素；都無效時才切除腺體。
+    src: [niddk-mbd, tfda]
+treatments:
+  - kind: surgery
+    title: 副甲狀腺切除
+    text: 原發性唯一能確實治好的方法。先用影像找出是哪一顆，再從小傷口取出。約百分之一的人聲帶神經受傷而聲音沙啞，多半會恢復。
+    src: [niddk-phpt]
+  - kind: drug
+    title: 擬鈣劑
+    text: 讓腺體以為血鈣已經夠了，減少分泌。cinacalcet、evocalcet 和針劑 etelcalcetide 在台灣都核准給透析病人的次發性亢進。美國醫師也用 cinacalcet 處理不能手術的原發性病人，但它不會改善骨密度。
+    src: [tfda, niddk-phpt]
+research:
+  - title: 更準的正子影像
+    stage: phase3
+    text: 手術前找不到是哪一顆，就得開比較大的傷口。APACH2 隨機試驗有 57 人，先做氟-18 膽鹼正子掃描的人，85% 能直接接受微創手術並在一個月後血鈣正常，先做傳統核醫掃描的人是 56%。
+    src: [apach2]
+  - title: 不開刀的熱消融
+    stage: phase2
+    text: 把針插進腺體加熱，給不能或不願手術的人。一項 34 人的前瞻性研究追蹤一年，約八成的人血鈣恢復正常，但血鈣和副甲狀腺素都正常的只有一半；原本荷爾蒙愈高，效果愈差。有人出現短暫的聲音改變或血鈣過低。這項研究沒有對照組。
+    src: [phpt-rfa]
+genes:
+  - symbol: MEN1
+    text: 抑制腫瘤的基因。天生變化會讓多顆副甲狀腺過度活躍，也容易長其他內分泌腫瘤。
+    src: [mg-fihp, niddk-phpt]
+  - symbol: CASR
+    text: 腺體表面的鈣感測器。變化時，血鈣要更高才會停止分泌。
+    src: [mg-fihp]
+trials:
+  cond: hyperparathyroidism
+related: [parathyroid-cancer, osteoporosis, kidney-stones, kidney-failure, chronic-kidney-disease]
+glossary: [hormone, receptor, control-group]
+sources:
+  - key: niddk-phpt
+    title: "Primary Hyperparathyroidism"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/endocrine-diseases/primary-hyperparathyroidism
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: niddk-mbd
+    title: "Mineral & Bone Disorder in Chronic Kidney Disease"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/kidney-disease/mineral-bone-disorder
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: siph
+    title: "Mortality and Morbidity in Mild Primary Hyperparathyroidism: Results From a 10-Year Prospective Randomized Controlled Trial of Parathyroidectomy Versus Observation"
+    publisher: "Annals of Internal Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/35436153/
+    type: paper
+    lang: en
+    published: '2022-04-19'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+  - key: apach2
+    title: "First-line [18F]F-choline PET/CT in primary hyperparathyroidism: a cost-effectiveness study from the diagnostic randomized APACH2 trial"
+    publisher: "European Journal of Nuclear Medicine and Molecular Imaging"
+    url: https://pubmed.ncbi.nlm.nih.gov/41491031/
+    type: paper
+    lang: en
+    published: '2026-01-06'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: phpt-rfa
+    title: "Radiofrequency ablation for patients with primary hyperparathyroidism: a multicenter non-randomized open-label single-arm prospective clinical trial"
+    publisher: "European Radiology"
+    url: https://pubmed.ncbi.nlm.nih.gov/40715823/
+    type: paper
+    lang: en
+    published: '2025-07-25'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: mg-fihp
+    title: "Familial isolated hyperparathyroidism"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/condition/familial-isolated-hyperparathyroidism/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-6
+  checkedBy: disease-checker-k
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源與許可證；熱消融補上血鈣恢復比例與副作用，其餘數字與摘要相符

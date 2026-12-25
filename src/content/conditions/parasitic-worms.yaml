@@ -1,0 +1,245 @@
+kind: disease
+nameZh: 腸道寄生蟲感染
+nameEn: Intestinal worm infections
+aliases:
+  - 蟯蟲
+  - 蛔蟲
+  - 鉤蟲
+  - 鞭蟲
+  - 絛蟲
+  - 中華肝吸蟲
+  - 腸道蠕蟲感染
+group: infection
+depth: short
+codes:
+  icd10:
+    - B65-B83
+  orpha: []
+spot: m-torso-large-intestine
+picture: colon
+oneLiner: 蟲卵或幼蟲進到腸道或膽管寄生；台灣現在少見，藥物多半能清除
+summary: 腸道寄生蟲主要是蛔蟲、鉤蟲、鞭蟲、蟯蟲、絛蟲和肝吸蟲這類「看得到的蟲」。全球約 15 億人感染經由土壤傳播的蟲，多在衛生條件差的地方。台灣的蟯蟲感染持續減少，台北學齡前兒童只有約 0.2%。多數人症狀輕微，口服驅蟲藥就能處理。要特別小心的是生吃淡水魚蝦得到的肝吸蟲，牠能在膽管住上二十年，和膽管癌有關。
+mechanism:
+  text: 蟲卵或幼蟲跟著沒洗乾淨的菜、沒煮熟的魚肉或手指進到嘴裡；鉤蟲比較特別，會從光腳踩到的泥土鑽進皮膚。成蟲住在腸子裡搶營養、吸血，數量多時會造成貧血、營養不良，甚至塞住腸子而需要手術。肝吸蟲則住在膽管，長年刺激讓膽管變厚、發炎，可能引發癌變。
+  src:
+    - cdc-parasite
+    - who-sth
+    - cdc-fluke
+types:
+  - name: 蟯蟲
+    nameEn: Pinworm
+    text: 台灣最常見於幼童。母蟲晚上爬到肛門產卵，讓人癢到睡不好。蟲卵沾在手指、床單上，很容易全家一起感染。
+    src:
+      - cdc-pinworm
+      - medline-pin
+      - cdc-parasite
+  - name: 蛔蟲、鉤蟲、鞭蟲
+    nameEn: Soil-transmitted helminths
+    text: 蟲卵在土壤裡成熟，再傳給人。蟲少時沒感覺，蟲多時腹痛、腹瀉；鉤蟲會造成慢性失血和貧血。
+    src:
+      - who-sth
+  - name: 中華肝吸蟲
+    nameEn: Clonorchis sinensis
+    text: 吃生的或沒煮熟的淡水魚蝦感染，海水魚的生魚片不會傳染這種蟲。可在人體存活 20 到 25 年。
+    src:
+      - cdc-fluke
+causes:
+  - text: 生食、喝沒煮開的水、飯前便後不洗手，或用新鮮糞便施肥。到衛生條件差的地區旅行、光腳走在泥土上，也會增加風險。
+    src:
+      - cdc-parasite
+      - who-sth
+signs:
+  - text: 多數人沒有明顯症狀。可能出現腹部不適、腹瀉、體重減輕、貧血，或在糞便裡看到蟲。蟯蟲則是肛門奇癢，孩子可能因此睡不好、煩躁。
+    src:
+      - cdc-parasite
+      - cdc-pinworm
+detection:
+  - text: 多數靠顯微鏡檢查糞便裡的蟲卵。蟲卵不是天天排出，驗一次沒有不代表沒感染。蟯蟲則是用透明膠紙貼肛門周圍，再看有沒有蟲卵。
+    src:
+      - cdc-parasite
+      - cdc-pinworm
+      - fluke-review
+numbers:
+  - label: 台北學齡前兒童蟯蟲感染率
+    value: 0.21%
+    asOf: '2018'
+    src: tp-pinworm
+    note: 檢查 44,163 名兒童，論文發表年份為 2018 年
+    basis: study
+  - label: 台中一家醫學中心糞便檢體的寄生蟲陽性率
+    value: 0.9%
+    asOf: '2023'
+    src: tcvgh
+    note: 2012 到 2023 年平均；驗到的多半是單細胞的人芽囊原蟲，不是蠕蟲
+    basis: study
+care:
+  - when: 蟯蟲
+    text: 通常要治療兩次，因為第一次用藥殺死成蟲，但可能還有蟲卵留下。同住家人通常一起治療，並換洗床單、剪短指甲。
+    src:
+      - cdc-pinworm
+      - medline-pin
+treatments:
+  - kind: drug
+    title: mebendazole 等驅蟲藥
+    text: 用於蟯蟲、蛔蟲、鉤蟲和鞭蟲，台灣有多張許可證，副作用少而輕。世界衛生組織推薦給流行地區大規模投藥的，是它和同類的 albendazole；後者目前在台灣沒有許可證。
+    src:
+      - who-sth
+      - tfda
+  - kind: drug
+    title: praziquantel（吸蟲用藥）
+    text: 對付肝吸蟲、肺吸蟲和血吸蟲的主要藥物，台灣有核准。綜合 26 項試驗的分析估計，世界衛生組織建議的用法治療中華肝吸蟲，治癒率超過九成。
+    src:
+      - tfda
+      - fluke-nma
+  - kind: drug
+    title: ivermectin（糞小桿線蟲）
+    text: 糞小桿線蟲對一般驅蟲藥沒反應，要用 ivermectin。這種蟲在免疫力低的人身上可能大量繁殖而致命。
+    src:
+      - who-sth
+      - tfda
+taiwan:
+  - text: 一般腸道蠕蟲感染不是法定傳染病。疾病管制署建議幼兒園和國小定期檢查寄生蟲。
+    src:
+      - cdc-list
+      - cdc-parasite
+research:
+  - title: 一顆藥同時對付難纏的鞭蟲
+    stage: phase3
+    text: 鞭蟲對現有藥物反應差。衣索比亞、肯亞和莫三比克的二／三期試驗收了 1,001 名學童，albendazole 加 ivermectin 的複方，單次用藥對鞭蟲的治癒率是 82.9%，單用 albendazole 只有 35.9%；副作用較多一些（20% 對 14%），以短暫的腸胃不適為主。歐洲藥品管理局 2025 年 1 月對這個複方給出正面意見，供歐盟以外的國家使用。台灣沒有核准。
+    src:
+      - alive
+      - ema-iva
+      - tfda
+  - title: 新機制的驅蟲藥 emodepside
+    stage: phase2
+    text: 大規模投藥多年，專家擔心蟲子產生抗藥性。坦尚尼亞的二期試驗有 293 人，emodepside 對鉤蟲的治癒率是 96.6%，albendazole 是 81.2%；但約四成的人用藥後一天內視力模糊。
+    src:
+      - emodepside
+trials:
+  cond: Helminthiasis OR Ascariasis OR Enterobiasis OR Clonorchiasis OR Hookworm Infections
+related:
+  - iron-deficiency-anemia
+  - bile-duct-cancer
+  - gastroenteritis
+  - typhoid-cholera
+  - intestinal-obstruction
+glossary:
+  - tfda
+sources:
+  - key: cdc-parasite
+    title: 常見腸道寄生蟲病：疾病介紹
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/Page/Me6Xt-LEM_1T9I7QX5K_Ag
+    type: government
+    lang: zh-TW
+    published: '2018-12-22'
+    accessed: '2026-12-25'
+  - key: cdc-pinworm
+    title: 蟯蟲症 Q&A
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/QAPage/7Ny-Dc8CQmvcMHFSFuBSsw
+    type: government
+    lang: zh-TW
+    published: '2019-01-04'
+    accessed: '2026-12-25'
+  - key: cdc-fluke
+    title: 中華肝吸蟲感染症：疾病介紹
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/Page/cB2H8oo48NseIM4O_5FZRA
+    type: government
+    lang: zh-TW
+    published: '2019-01-17'
+    accessed: '2026-12-25'
+  - key: cdc-list
+    title: 傳染病介紹（法定傳染病分類清單）
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Disease/Index
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: who-sth
+    title: Soil-transmitted helminth infections
+    publisher: 世界衛生組織（WHO）
+    url: https://www.who.int/news-room/fact-sheets/detail/soil-transmitted-helminth-infections
+    type: government
+    lang: en
+    published: '2023-01-18'
+    accessed: '2026-12-25'
+  - key: medline-pin
+    title: Pinworms
+    publisher: MedlinePlus（美國國家醫學圖書館）
+    url: https://medlineplus.gov/pinworms.html
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tp-pinworm
+    title: Enterobius vermicularis infection and its risk factors among pre-school children in Taipei, Taiwan
+    publisher: Journal of microbiology, immunology, and infection = Wei mian yu gan ran za zhi
+    url: https://pubmed.ncbi.nlm.nih.gov/28690027/
+    type: paper
+    lang: en
+    published: 2018-08
+    accessed: '2026-12-25'
+  - key: fluke-review
+    title: 'Clonorchiasis and opisthorchiasis: epidemiology, transmission, clinical features, morbidity, diagnosis, treatment, and control'
+    publisher: Clinical microbiology reviews
+    url: https://pubmed.ncbi.nlm.nih.gov/38169283/
+    type: paper
+    lang: en
+    published: '2024-03-14'
+    accessed: '2026-12-25'
+  - key: fluke-nma
+    title: 'Efficacy of drugs against clonorchiasis and opisthorchiasis: a systematic review and network meta-analysis'
+    publisher: The Lancet Microbe
+    url: https://pubmed.ncbi.nlm.nih.gov/35697047/
+    type: paper
+    lang: en
+    published: 2022-08
+    accessed: '2026-12-25'
+  - key: alive
+    title: 'Albendazole-ivermectin co-formulation for the treatment of Trichuris trichiura and other soil-transmitted helminths: a randomised phase 2/3 trial'
+    publisher: The Lancet Infectious Diseases
+    url: https://pubmed.ncbi.nlm.nih.gov/39805305/
+    type: paper
+    lang: en
+    published: 2025-05
+    accessed: '2026-12-25'
+  - key: emodepside
+    title: 'Efficacy and safety of emodepside compared with albendazole in adolescents and adults with hookworm infection in Pemba Island, Tanzania: a double-blind, superiority, phase 2b, randomised controlled trial'
+    publisher: The Lancet
+    url: https://pubmed.ncbi.nlm.nih.gov/39153818/
+    type: paper
+    lang: en
+    published: '2024-08-17'
+    accessed: '2026-12-25'
+  - key: ema-iva
+    title: Ivermectin/Albendazole - opinion on medicine for use outside EU
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/opinion-medicine-use-outside-EU/human/ivermectin-albendazole
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: tcvgh
+    title: 'Epidemiology and clinical characteristics of intestinal parasites among patients of a medical center in central Taiwan: a retrospective study of Blastocystis infection'
+    publisher: Tropical medicine and health
+    url: https://pubmed.ncbi.nlm.nih.gov/42144662/
+    type: paper
+    lang: en
+    published: '2026-05-17'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-14
+  checkedBy: disease-checker-i
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源與許可證；補上複方試驗的副作用比較、歐洲意見的日期與台灣未核准，去掉自我診斷語氣

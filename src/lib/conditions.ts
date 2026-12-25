@@ -29,8 +29,10 @@ export const TREATMENTS: Record<string, { label: string; /** 24 × 24 line drawi
   watch: { label: '追蹤觀察', icon: 'M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z' },
   other: { label: '其他', icon: 'M5 12h.01M12 12h.01M19 12h.01' },
 };
+/** six rungs on the way to patients (`at`), plus two for work that has no drug-trial phase */
+export const RUNGS = 6;
 export const STAGES = [
-  { id: 'lab', label: '實驗室' }, { id: 'phase1', label: '第一期' }, { id: 'phase2', label: '第二期' }, { id: 'phase3', label: '第三期' }, { id: 'review', label: '審查中' }, { id: 'new', label: '新核准' },
+  { id: 'lab', label: '實驗室', at: 0 }, { id: 'phase1', label: '第一期', at: 1 }, { id: 'phase2', label: '第二期', at: 2 }, { id: 'phase3', label: '第三期', at: 3 }, { id: 'clinical', label: '臨床研究', at: 3 }, { id: 'review', label: '審查中', at: 4 }, { id: 'practice', label: '已在使用', at: 5 }, { id: 'new', label: '新核准', at: 5 },
 ] as const;
 export const GENE_GROUPS: Record<string, string> = {
   cancer: '癌症', inherited: '遺傳疾病', metabolism: '代謝', brain: '腦與神經', blood: '血液', immune: '免疫', 'drug-response': '藥物反應', heart: '心臟與血管', development: '發育', infection: '感染', tool: '基因工程工具',

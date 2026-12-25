@@ -1,0 +1,399 @@
+kind: disease
+nameZh: 大腸瘜肉
+nameEn: Colon polyps
+aliases:
+  - 大腸息肉
+  - 腺瘤
+  - colorectal polyps
+group: digestive
+depth: full
+codes:
+  icd10:
+    - K63.5
+    - D12
+  orpha: []
+spot: m-torso-large-intestine
+picture: colon
+oneLiner: 大腸內壁長出的小突起，多數無害，少數會慢慢變成大腸癌
+summary: 瘜肉是大腸內壁多長出來的組織。大多數不是癌，也沒有感覺，但大腸癌多半是從其中一種「腺瘤」慢慢變來的，所以發現後通常直接切除。台灣自 2025 年起，45 到 74 歲的人每兩年可以做一次公費糞便潛血檢查，陽性再做大腸鏡。切除後要多久追蹤，要看瘜肉的大小、數目和類型。
+mechanism:
+  text: 大腸內壁的細胞不停汰舊換新。控制生長的基因出錯後，細胞該停不停，就堆成一個小突起，也就是腺瘤。以遺傳性的例子來說，負責煞車的 APC 蛋白失效，瘜肉就會大量長出。之後再累積其他基因變化，少數腺瘤會變成癌。另一條路線是鋸齒狀病變，常從 BRAF 基因的變化開始，估計和 15% 到 30% 的大腸癌有關。
+  src:
+    - mlp-fap
+    - pdq-crc-screen
+    - serrated
+types:
+  - name: 腺瘤
+    nameEn: Adenoma
+    text: 最需要在意的一種，屬於癌前病變。多半是管狀構造；含絨毛狀構造，或長到 1 公分以上的，變成癌的風險比較高。
+    src:
+      - mlp-polyp
+  - name: 增生性瘜肉
+    nameEn: Hyperplastic polyp
+    text: 通常是良性，幾乎不會變成癌。
+    src:
+      - mlp-polyp
+  - name: 廣基鋸齒狀病變
+    nameEn: Sessile serrated lesion
+    text: 外形扁平，顯微鏡下像鋸齒。它不是癌，但時間久了可能變成癌，通常會切除。1 公分以上或細胞已經變異的，風險較高。
+    src:
+      - mlp-polyp
+      - serrated
+  - name: 遺傳性瘜肉症
+    nameEn: Familial adenomatous polyposis
+    text: 典型的家族性腺瘤性瘜肉症會長出數百到數千顆瘜肉。不切除大腸的話，通常在 40 歲左右得到大腸癌，50 歲前至少 9 成的人會得到。它約占所有大腸癌的 0.5%。
+    src:
+      - mlp-fap
+causes:
+  - text: 年紀愈大愈常見。美國資料指出，50 歲以上的人約 30% 有腺瘤；用高解析度內視鏡連 1、2 毫米的都算，可以高到 50%。
+    src:
+      - pdq-crc-screen
+  - text: 家人有瘜肉或大腸癌的人、男性，以及有潰瘍性結腸炎或克隆氏症的人，機會較高。
+    src:
+      - niddk-polyp
+  - text: 肥胖和吸菸會增加機會。多吃蔬果、少吃紅肉與加工肉品、運動、不喝酒，可能降低機會，但沒有保證能預防的方法。
+    src:
+      - niddk-polyp
+signs:
+  - text: 多數人完全沒有感覺，所以不能靠症狀判斷自己有沒有瘜肉。
+    src:
+      - niddk-polyp
+  - text: 少數瘜肉會出血，表現是糞便帶血、糞便變黑，或慢慢流血造成缺鐵性貧血而容易疲倦。痔瘡等其他問題也會有同樣的表現。
+    src:
+      - niddk-polyp
+      - hpa-crc-2026
+detection:
+  - text: 台灣的公費篩檢是「糞便潛血檢查」，驗糞便裡有沒有肉眼看不到的血。對象是 45 到 74 歲的人，以及 40 到 44 歲、父母、子女或兄弟姊妹得過大腸癌的人，每 2 年一次。
+    src:
+      - hpa-crc-2026
+  - text: 陽性不等於得癌，也可能是痔瘡或瘜肉，但要做大腸鏡查清楚。國民健康署的資料說，超過 6 個月沒做大腸鏡，罹癌風險增加 30%；一直沒做，大腸癌死亡風險增加 64%。
+    src:
+      - hpa-crc-2026
+  - text: 大腸鏡能直接看到瘜肉並當場切除，取下的組織再送化驗，才知道是哪一種。糞便潛血檢查會漏掉不出血的瘜肉：風險較高的腺瘤，它大約只能抓到 4 成。
+    src:
+      - niddk-polyp
+      - pdq-crc-screen
+numbers:
+  - label: 台灣一年受檢人數
+    value: 超過 167 萬人
+    asOf: 2026-03
+    src: hpa-crc-2026
+    note: 公費篩檢放寬到 45 歲後第一年，比前一年同期多 3 成
+    basis: official
+  - label: 定期篩檢減少的大腸癌死亡
+    value: 40%
+    asOf: 2026-03
+    src: hpa-crc-2026
+    note: 國民健康署引用的研究，晚期大腸癌也減少 34%
+    basis: official
+  - label: 提早到 40 多歲開始篩檢
+    value: 大腸癌發生率少 21%
+    asOf: 2025-08
+    src: fit-early
+    note: 台灣 263,125 人的追蹤研究，和 50 歲才開始篩檢的人相比；不是隨機試驗
+    basis: study
+  - label: 大腸鏡造成嚴重出血
+    value: 每 1,000 次檢查 0.8 次
+    asOf: '2026'
+    src: pdq-crc-screen
+    note: 整理 60 項篩檢研究的平均，穿孔是每 1,000 次 0.07 次
+    basis: study
+care:
+  - when: 發現瘜肉當下
+    text: 大多數在做大腸鏡時就能直接切掉，不必開刀。切下的組織要化驗，看是哪一種、有沒有癌細胞。
+    src:
+      - niddk-polyp
+      - mlp-polyp
+  - when: 切除 1 到 2 顆小腺瘤後
+    text: 美國 2020 年共識認為，不到 1 公分的腺瘤只有 1、2 顆、而且切乾淨的人風險低，下次大腸鏡可以隔 7 到 10 年。實際間隔由醫師依腸道清潔程度、健康狀況和家族史決定。
+    src:
+      - usmstf
+      - mlp-polyp
+  - when: 較大或較多顆的腺瘤
+    text: 1 公分以上、帶絨毛構造、細胞變異嚴重，或一次有好幾顆，都屬於風險較高，目前指引多半建議 3 年後追蹤。2026 年歐洲大型試驗的期中結果顯示，隔 5 年才做，大腸癌並沒有比較多，但 10 年的結果還沒出來。
+    src:
+      - epos2
+      - usmstf
+  - when: 遺傳性瘜肉症
+    text: 通常從 10 到 15 歲就開始定期做大腸鏡。瘜肉多到切不完時，預防性切除大腸是能有效降低癌症風險的做法，手術後仍要終身檢查剩下的直腸或小腸儲存袋。
+    src:
+      - pdq-crc-gen
+treatments:
+  - kind: surgery
+    title: 冷圈套切除
+    text: 用金屬線圈套住瘜肉直接勒斷，不通電。台灣 6 家醫院、4,270 人的隨機試驗比較 0.4 到 1 公分的瘜肉：不通電的延遲性出血是 0.4%，通電的是 1.5%，切乾淨的比例沒有差別。
+    src:
+      - csp-tw
+  - kind: surgery
+    title: 通電的內視鏡切除
+    text: 線圈通電加熱來切，是較早就有的做法。切完可能延遲幾天才出血，所以醫師會交代要注意腹痛、發燒和持續血便。
+    src:
+      - csp-tw
+      - niddk-polyp
+  - kind: surgery
+    title: 切除大腸
+    text: 用在遺傳性瘜肉症，或瘜肉已含有癌、內視鏡切不乾淨的情況。多數家族性瘜肉症病人能保留肛門，不必長期使用造口。
+    src:
+      - pdq-crc-gen
+  - kind: drug
+    title: 阿斯匹靈
+    text: 整理 8 項隨機試驗的分析顯示，切過腺瘤的人服用低劑量阿斯匹靈，再長出腺瘤的風險是安慰劑組的 0.7 倍。但它會增加腸胃道與腦部出血，不是每個人都適合。預防瘜肉不是台灣核准的用途。
+    src:
+      - aspirin-adenoma
+      - pdq-crc-prev
+      - tfda
+  - kind: watch
+    title: 定期追蹤
+    text: 長過腺瘤的人比較容易再長，所以要依醫師排定的時間做大腸鏡。檢查本身也有少見的風險，例如出血和腸穿孔，所以不是愈密集愈好。
+    src:
+      - niddk-polyp
+      - pdq-crc-screen
+taiwan:
+  - text: 公費糞便潛血檢查原本從 50 歲開始，2025 年 1 月起提前到 45 歲，有家族史的人提前到 40 歲。第一年因放寬而新增的受檢者有 30.8 萬人，占全部的 18.4%。
+    src:
+      - hpa-crc-2026
+      - hpa-crc-2025
+      - fit-early
+  - text: 台灣大腸癌 2023 年發生人數居十大癌症第 2 位。第 0 到 1 期的 5 年存活率超過 9 成，第 4 期只有 16%，這也是篩檢的理由。
+    src:
+      - hpa-crc-2026
+research:
+  - title: 切完瘜肉多久再檢查
+    stage: phase3
+    text: 歐洲八國的 EPoS II 試驗把 10,799 位高風險腺瘤病人分成 3 年或 5 年後做大腸鏡。2026 年 9 月公布的期中結果：5 年內大腸癌發生率為 0.82% 和 0.77%，5 年組並不比較差。最終要看 10 年結果，預計 2028 年底後才有。
+    src:
+      - epos2
+      - epos-ct
+  - title: AI 幫忙找瘜肉
+    stage: phase3
+    text: 電腦即時圈出可疑影像。2026 年西班牙 4,824 次追蹤大腸鏡的隨機試驗發現，腺瘤發現率沒有增加（58.8% 對 57.4%），只有原本發現率較低的醫師受惠。波蘭的研究則看到，醫師習慣 AI 後，沒有 AI 時的發現率從 28.4% 降到 22.4%，但這是觀察性研究。
+    src:
+      - cade-surv
+      - ai-deskill
+  - title: 抽血篩檢
+    stage: phase3
+    text: 驗血液裡的 DNA 碎片。美國 ECLIPSE 研究中，它能抓到 83.1% 的大腸癌，但風險較高的癌前病變只抓到 13.2%，等於少了「先切除、不得癌」的機會。它的好處是方便，但驗出陽性後仍要做大腸鏡。
+    src:
+      - pdq-crc-screen
+      - blood-crc
+  - title: 用藥壓住遺傳性瘜肉症
+    stage: phase3
+    text: 目標是延後或減少手術。eRapa 是包覆型的 rapamycin，30 人的二期試驗看到瘜肉有減少的趨勢，輕度不良事件常見，正在做 168 人的三期試驗。另一種藥 REC-4881，藥廠 Recursion 公布二期試驗的瘜肉總量減少幅度中位數為 47%，但二期沒有安慰劑組，三期預計 2027 年下半年開始。
+    src:
+      - erapa-p2
+      - erapa-p3
+      - rec4881
+genes:
+  - symbol: APC
+    text: 細胞生長的煞車。天生帶有變異會造成家族性腺瘤性瘜肉症。
+    src:
+      - mlp-fap
+  - symbol: MUTYH
+    text: 負責修補 DNA。父母兩邊都遺傳到變異時，會造成另一種瘜肉症。
+    src:
+      - pdq-crc-gen
+  - symbol: BRAF
+    text: 促進細胞生長，常在鋸齒狀病變中出現變化。
+    src:
+      - pdq-crc-screen
+  - symbol: KRAS
+    text: 促進細胞生長，抽血篩檢會一起找 APC 和 KRAS 的變化。
+    src:
+      - pdq-crc-screen
+trials:
+  cond: Colorectal Adenoma
+companies:
+  - recursion
+related:
+  - colorectal-cancer
+  - ulcerative-colitis
+  - crohns-disease
+  - hemorrhoids
+  - iron-deficiency-anemia
+  - diverticular-disease
+glossary:
+  - screening
+  - gene
+  - mutation
+  - false-positive
+  - sensitivity-specificity
+  - placebo
+plates:
+  - cancer-origin
+sources:
+  - key: mlp-fap
+    title: Familial adenomatous polyposis
+    publisher: MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/condition/familial-adenomatous-polyposis/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: pdq-crc-screen
+    title: Colorectal Cancer Screening (PDQ) – Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/colorectal/hp/colorectal-screening-pdq
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: serrated
+    title: 'Serrated polyps in the colorectum: clinical significance and future directions'
+    publisher: BMJ Open Gastroenterology
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12682197/
+    type: paper
+    lang: en
+    published: '2025-12-03'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: mlp-polyp
+    title: Colorectal polyps
+    publisher: MedlinePlus 醫學百科
+    url: https://medlineplus.gov/ency/article/000266.htm
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: niddk-polyp
+    title: Colon Polyps
+    publisher: 美國國家糖尿病、消化與腎臟疾病研究院（NIDDK）
+    url: https://www.niddk.nih.gov/health-information/digestive-diseases/colon-polyps/all-content
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: hpa-crc-2026
+    title: 別等晚期才驚慌！篩檢響應「大腸癌防治月」
+    publisher: 衛生福利部國民健康署
+    url: https://www.mohw.gov.tw/cp-16-85816-1.html
+    type: government
+    lang: zh-TW
+    published: '2026-03-18'
+    accessed: '2026-12-25'
+  - key: fit-early
+    title: Long-Term Effectiveness Associated With Fecal Immunochemical Testing for Early-Age Screening
+    publisher: JAMA Oncology
+    url: https://pubmed.ncbi.nlm.nih.gov/40504543/
+    type: paper
+    lang: en
+    published: 2025-08
+    accessed: '2026-12-25'
+  - key: usmstf
+    title: 'Recommendations for Follow-Up After Colonoscopy and Polypectomy: A Consensus Update by the US Multi-Society Task Force on Colorectal Cancer'
+    publisher: Gastroenterology
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7672705/
+    type: paper
+    lang: en
+    published: 2020-03
+    accessed: '2026-12-25'
+  - key: epos2
+    title: Colonoscopy Intervals and Colorectal Cancer Incidence after Adenoma Removal
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/42748427/
+    type: paper
+    lang: en
+    published: '2026-09-17'
+    accessed: '2026-12-25'
+  - key: pdq-crc-gen
+    title: Genetics of Colorectal Cancer (PDQ) – Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/colorectal/hp/colorectal-genetics-pdq
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: csp-tw
+    title: 'Cold Versus Hot Snare Polypectomy for Small Colorectal Polyps: A Pragmatic Randomized Controlled Trial'
+    publisher: Annals of Internal Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/36802753/
+    type: paper
+    lang: en
+    published: 2023-03
+    accessed: '2026-12-25'
+  - key: aspirin-adenoma
+    title: 'Oral aspirin for preventing colorectal adenoma recurrence: A systematic review and network meta-analysis of randomized controlled trials'
+    publisher: PLOS ONE
+    url: https://pubmed.ncbi.nlm.nih.gov/38483854/
+    type: paper
+    lang: en
+    published: '2024'
+    accessed: '2026-12-25'
+  - key: pdq-crc-prev
+    title: Colorectal Cancer Prevention (PDQ) – Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/colorectal/hp/colorectal-prevention-pdq
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: hpa-crc-2025
+    title: 中秋「腸」健人安康 定期篩檢可降40%死亡率
+    publisher: 衛生福利部國民健康署
+    url: https://www.mohw.gov.tw/cp-16-84205-1.html
+    type: government
+    lang: zh-TW
+    published: '2025-10-14'
+    accessed: '2026-12-25'
+  - key: epos-ct
+    title: European Polyp Surveillance Trial（NCT02319928）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT02319928
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: cade-surv
+    title: 'Computer-aided detection in surveillance colonoscopy: a population-based randomized trial'
+    publisher: Endoscopy
+    url: https://pubmed.ncbi.nlm.nih.gov/42365851/
+    type: paper
+    lang: en
+    published: 2026-10
+    accessed: '2026-12-25'
+  - key: ai-deskill
+    title: 'Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy: a multicentre, observational study'
+    publisher: Lancet Gastroenterology & Hepatology
+    url: https://pubmed.ncbi.nlm.nih.gov/40816301/
+    type: paper
+    lang: en
+    published: 2025-10
+    accessed: '2026-12-25'
+  - key: blood-crc
+    title: Novel Blood-Based Tests for Colorectal Cancer Screening
+    publisher: Gastrointestinal Endoscopy Clinics of North America
+    url: https://pubmed.ncbi.nlm.nih.gov/42692772/
+    type: paper
+    lang: en
+    published: 2026-10
+    accessed: '2026-12-25'
+  - key: erapa-p2
+    title: Phase II Trial of Encapsulated Rapamycin to Reduce Polyp Burden Associated with Familial Adenomatous Polyposis
+    publisher: Clinical Cancer Research
+    url: https://pubmed.ncbi.nlm.nih.gov/42048421/
+    type: paper
+    lang: en
+    published: '2026-08-03'
+    accessed: '2026-12-25'
+  - key: erapa-p3
+    title: Phase 3 Trial of eRapa in Patients With Familial Adenomatous Polyposis（NCT06950385）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06950385
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: rec4881
+    title: Recursion Announces Alignment with FDA on Registrational Phase 3 Trial Design for REC-4881 in Familial Adenomatous Polyposis
+    publisher: Recursion（Finviz 轉載新聞稿）
+    url: https://finviz.com/news/424428/recursion-announces-alignment-with-fda-on-registrational-phase-3-trial-design-for-rec-4881-in-familial-adenomatous-polyposis
+    type: press-release
+    lang: en
+    published: '2026-11-18'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-5
+  checkedBy: disease-checker-j
+  checkedOn: "2026-12-25"
+  notes: "逐句比對國健署新聞稿、PDQ、指引與試驗摘要；美國癌症協會頁面打不開，改用 MedlinePlus；改正腺瘤風險、追蹤間隔與血液篩檢的說法"

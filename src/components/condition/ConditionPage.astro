@@ -14,7 +14,7 @@ import { hasPlate } from '../plates/registry';
 import CompanyRows from '../company/CompanyRows.astro';
 import { registerSources } from '../content/page-state';
 import { safeCollection, safeEntries, readData } from '../../lib/collections';
-import { groupLabel, STAGES, TREATMENTS } from '../../lib/conditions';
+import { groupLabel, RUNGS, STAGES, TREATMENTS } from '../../lib/conditions';
 import { conditionHref, geneHref, sectionHref } from '../../lib/paths';
 import type { ConditionTrials } from '../../schemas/condition-trials';
 
@@ -37,7 +37,7 @@ const heads = [
   ...(d.taiwan.length ? [['taiwan', '在台灣']] : []), ...(d.research.length ? [['research', '正在研究什麼']] : []), ...(d.genes.length ? [['genes', '相關的基因']] : []), ...(trials ? [['trials', '進行中的試驗']] : []),
   ...(companies.length ? [['companies', '相關公司']] : []),
 ].map(([slug, text]) => ({ depth: 2, slug: slug!, text: text! }));
-const stage = (id: string) => STAGES.findIndex((s) => s.id === id);
+const stage = (id: string) => STAGES.find((s) => s.id === id)!;
 ---
 
 <ArticleLayout
@@ -138,10 +138,10 @@ const stage = (id: string) => STAGES.findIndex((s) => s.id === id);
         <h2 id="research">正在研究什麼</h2>
         <p class="cd__aside">越往右越接近能用的治療。走到第三期仍然可能失敗。</p>
         <div class="cd__rs">
-          {[...d.research].sort((a, b) => stage(b.stage) - stage(a.stage)).map((r) => (
+          {[...d.research].sort((a, b) => stage(b.stage).at - stage(a.stage).at).map((r) => (
             <article>
-              <ol class="cd__track" aria-label={`目前階段：${STAGES[stage(r.stage)]!.label}`}>
-                {STAGES.map((s, i) => <li class:list={[{ on: i <= stage(r.stage), now: i === stage(r.stage) }]}>{i === stage(r.stage) && <span>{s.label}</span>}</li>)}
+              <ol class="cd__track" aria-label={`目前階段：${stage(r.stage).label}`}>
+                {Array.from({ length: RUNGS }, (_, i) => <li class:list={[{ on: i <= stage(r.stage).at, now: i === stage(r.stage).at }]}>{i === stage(r.stage).at && <span>{stage(r.stage).label}</span>}</li>)}
               </ol>
               <h3>{r.title}</h3>
               <p>{r.text}<Src k={r.src} /></p>

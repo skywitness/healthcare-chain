@@ -1,0 +1,355 @@
+kind: disease
+nameZh: 思覺失調症
+nameEn: Schizophrenia
+aliases: [精神分裂症（舊稱）]
+group: mental
+depth: full
+codes:
+  icd10: [F20]
+spot: m-head-brain
+picture: brain-inside
+oneLiner: 對現實的感受、思考和動力出現變化，及早治療有助恢復生活
+summary: 思覺失調症會改變一個人對現實的感受，例如聽到別人聽不到的聲音，或堅信沒有根據的事，也可能讓人提不起勁、難以專心。它多半在十幾歲到二十幾歲開始，和「多重人格」是不同的狀況。世界衛生組織估計，至少三分之一的人能完全恢復。穩定用藥加上心理社會支持，是目前的治療主軸。
+mechanism:
+  text: 研究沒有找到單一原因，一般認為是基因和環境共同影響。2022 年一項包含 7.6 萬多名病人的研究，找到 287 個相關的基因位置，集中在神經細胞之間的接點「突觸」。目前的藥，多半是調整多巴胺這種傳訊物質。
+  src: [who-sz, gwas-sz, sz-nrdd]
+types:
+  - name: 精神病症狀
+    nameEn: Psychotic symptoms
+    text: 幻覺、妄想和思考混亂。有些人時好時壞，有些人會慢慢穩定下來。
+    src: [nimh-sz]
+  - name: 負性症狀
+    nameEn: Negative symptoms
+    text: 失去動力和興趣、表情變少、不想和人來往。常被誤認為憂鬱症。
+    src: [nimh-sz]
+  - name: 認知症狀
+    nameEn: Cognitive symptoms
+    text: 注意力、記憶和做決定的能力變差。它對日常生活能力的影響很大。
+    src: [nimh-sz]
+causes:
+  - text: 家人有這個病，風險會比較高，但不代表其他家人一定會得。牽涉的基因很多，沒有單一基因能造成它。
+    src: [nimh-sz]
+  - text: 環境因素可能包括貧困、長期處在壓力或危險中，以及出生前接觸病毒或營養不足。
+    src: [nimh-sz]
+  - text: 大量使用大麻和較高的發病風險有關。
+    src: [who-sz]
+  - text: 多半在青春期後段到二十多歲開始，男性發病通常比女性早。未滿 13 歲的兒童很少見。
+    src: [who-sz, ml-sz]
+signs:
+  - text: 第一次明顯發作之前，常先有一段思考、情緒和人際互動的緩慢變化。之後可能出現幻覺、妄想或說話難以理解。聽到聲音是常見的幻覺。
+    src: [nimh-sz]
+  - text: 多數病人沒有暴力傾向。整體來說，他們被別人傷害的機會，比沒有生病的人高。
+    src: [nimh-sz]
+detection:
+  - text: 沒有抽血或影像檢查可以直接確診。精神科醫師會和本人及家人會談，了解症狀、功能變化、成長過程和家族史。
+    src: [ml-sz]
+  - text: 腦部影像和抽血用來排除其他疾病，醫師也會了解是否使用藥物或毒品。
+    src: [ml-sz]
+numbers:
+  - label: 台灣一年因思覺失調症等精神病症就醫的人數
+    value: 15 萬 2,101 人
+    asOf: "2025"
+    src: nhi-year
+    basis: official
+    note: 健保診斷碼 F20–F29，包含妄想症等其他非情緒性的精神病症。
+  - label: 全球病人數
+    value: 約 2,700 萬人
+    asOf: "2023"
+    src: who-sz
+    basis: official
+    note: 大約每 300 人中有 1 人。
+  - label: 台灣病人平均損失的壽命
+    value: 約 15 年
+    asOf: "2010"
+    src: tw-smr
+    basis: study
+    note: 2005 和 2010 年兩批病人的估計，和同年全國平均壽命相比；男女相近。
+care:
+  - when: 第一次發作
+    text: 越早開始治療，對恢復越有利。美國推行「整合專科照護」，由一個團隊同時處理用藥、心理治療和個案管理，並協助回到學校或職場。
+    src: [nimh-sz]
+  - when: 急性發作
+    text: 以抗精神病藥減輕幻覺和妄想，必要時為了安全而住院。各種藥的效果差距屬於小到中等，副作用卻很不一樣，選藥時兩者都要考慮。
+    src: [ml-sz, sz-nma]
+  - when: 症狀穩定後
+    text: 多數人需要長期用藥來避免復發。不想每天吃藥或容易忘記的人，可以和醫師討論長效針劑。同時搭配心理社會治療，復發和住院會比較少。
+    src: [ml-sz, nimh-sz, nhri-lai]
+  - when: 一般藥物沒有效果
+    text: 醫師會考慮 clozapine。它的效果在整合分析裡排在前面，但 1%～2% 的人會出現危險的副作用，所以必須定期抽血。台灣健保也規定要追蹤白血球，並限精神科專科醫師使用。
+    src: [nimh-sz, sz-nma, nhi-psy]
+treatments:
+  - kind: drug
+    title: 抗精神病藥
+    text: 主要靠調整多巴胺訊號來減輕幻覺和妄想。常見副作用是體重增加、口乾、坐立不安和嗜睡；長期使用可能出現無法控制的重複動作（遲發性運動障礙）。
+    src: [nimh-sz, ml-sz]
+  - kind: drug
+    title: 長效針劑
+    text: 把藥做成慢慢釋放的針，不必每天吃。台灣追蹤 5 萬 6,211 位首次住院的病人，和沒有打長效針的人相比，打了又沒有太早中斷的人，再住院風險低 12%；太早中斷的人反而高 25%。這是觀察研究，不能證明全是藥的作用。
+    src: [lai-tw, nhri-lai]
+  - kind: drug
+    title: clozapine
+    text: 台灣核准給其他藥物治療無效的病人，也用來降低反覆出現的自殺行為。用藥期間要持續監測血液。
+    src: [tfda, nimh-sz]
+  - kind: drug
+    title: 改走膽鹼受體的新藥
+    text: 過去約 70 年核准的藥，主要都靠阻斷多巴胺受體。Cobenfy（xanomeline 加 trospium）改為活化膽鹼受體，2024 年 9 月獲美國核准。兩項五週試驗之一有 236 人，症狀量表（30 到 210 分，愈高愈嚴重）改善 21.2 分，安慰劑組 11.6 分；常見噁心、消化不良和便秘。台灣未核准。
+    src: [sz-nrdd, cobenfy, cobenfy-ap, tfda]
+  - kind: other
+    title: 心理社會治療
+    text: 包括認知行為治療、社交技巧訓練、認知復健和支持性就業，也有給家人的衛教課程。目標是完成學業、維持工作和人際關係，不只是消除症狀。
+    src: [nimh-sz, who-sz]
+taiwan:
+  - text: 衛福部 1925（依舊愛我）安心專線 24 小時免付費，病人和家屬都可以打。各縣市的社區心理衛生中心也提供諮詢和轉介。
+    src: [mohw-1925, mohw-res]
+  - text: 病情慢性化的病人，可由精神科專科醫師開立診斷書申請健保重大傷病，證明永久有效。健保另有照護方案，約 7.9 萬人受惠，2026 年 8 月起加強出院後的訪視和長效針劑評估。
+    src: [nhi-cat, nhi-ect]
+  - text: 2026 年 8 月 1 日起，是否強制住院改由法院決定。法庭由一位法官和兩位參審員組成，參審員分別是精神科醫師和病人權益團體的代表。
+    src: [court]
+research:
+  - title: 更專一的膽鹼受體藥
+    stage: phase3
+    text: Cobenfy 之後，研究者想做出只作用在 M4 這一種膽鹼受體的藥。進度較快的是 direclidine，一項三期試驗預計收 284 位住院病人，和安慰劑比較五週後的症狀，登錄資料預計 2027 年 10 月完成主要評估。
+    src: [sz-cns, direc]
+  - title: 改善動力的手機軟體
+    stage: new
+    text: Motivista 是處方軟體，2026 年 7 月 30 日通過美國 FDA 的 510(k) 審查，搭配門診和抗精神病藥，用來改善負性症狀。457 人的試驗中，16 週後動力與愉悅感的評分改善 6.8 分，對照軟體 4.2 分，沒有和軟體有關的嚴重不良事件。差距不大，而且只看 16 週。
+    src: [convoke, motivista]
+  - title: 改善記憶和思考的藥沒有成功
+    stage: phase3
+    text: iclepertin 是為了改善認知而設計的藥。三項三期試驗共 1,835 人，26 週後和安慰劑沒有差別，不良事件的比例也相近（66% 和 69%），開發已經停止。目前還沒有專門治療這類症狀的藥。
+    src: [connex, sz-cns]
+  - title: 處理藥物造成的體重和血糖問題
+    stage: phase3
+    text: 丹麥的 HISTORI 試驗讓 154 位合併肥胖和糖尿病前期的病人，使用 semaglutide 或安慰劑 30 週。用藥組體重比安慰劑組多減 9.2 公斤，血糖也較好，精神症狀沒有變差，但腸胃不適較多。參加的人不多，時間也只有 30 週。
+    src: [histori]
+genes:
+  - symbol: GRIN2A
+    text: 做出接收興奮訊號的麩胺酸受體的一部分。常見和罕見的變化都和這個病有關。
+    src: [gwas-sz]
+  - symbol: SP4
+    text: 控制其他基因開關的蛋白質，罕見的破壞性變化在病人中比較多。
+    src: [gwas-sz]
+trials:
+  cond: Schizophrenia
+companies: [bristol-myers-squibb, johnson-johnson, boehringer-ingelheim, teva]
+related: [bipolar-disorder, depression, autism, delirium, alzheimers-disease]
+glossary: [receptor, placebo, control-group, real-world-evidence, samd, formulation]
+plates: [neuron-synapse]
+sources:
+  - key: who-sz
+    title: "Schizophrenia"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/schizophrenia"
+    type: government
+    lang: en
+    published: "2026-09-11"
+    accessed: "2026-12-25"
+  - key: gwas-sz
+    title: "Mapping genomic loci implicates genes and synaptic biology in schizophrenia"
+    publisher: "Nature（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35396580/"
+    type: paper
+    lang: en
+    published: "2022-04-08"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: sz-nrdd
+    title: "Novel drug treatments for schizophrenia"
+    publisher: "Nature Reviews Drug Discovery（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41507454/"
+    type: paper
+    lang: en
+    published: "2026-01-08"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: nimh-sz
+    title: "Schizophrenia"
+    publisher: "美國國家精神衛生研究院（NIMH）"
+    url: "https://www.nimh.nih.gov/health/publications/schizophrenia"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ml-sz
+    title: "Schizophrenia"
+    publisher: "美國國家醫學圖書館（MedlinePlus）"
+    url: "https://medlineplus.gov/ency/article/000928.htm"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhi-year
+    title: "114 年度全民健康保險醫療統計年報（門、住診合計人數統計）"
+    publisher: "衛生福利部統計處"
+    url: "https://dep.mohw.gov.tw/DOS/lp-5103-113.html"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+    note: "表 4；就診人數由健保申報的診斷碼計算，同一人可能計入不只一類"
+  - key: tw-smr
+    title: "Excess mortality and shortened life expectancy in people with major mental illnesses in Taiwan"
+    publisher: "Epidemiology and Psychiatric Sciences（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32792024/"
+    type: paper
+    lang: en
+    published: "2020-08-14"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: sz-nma
+    title: "Comparative efficacy and tolerability of antidopaminergic and muscarinic antipsychotics for acute schizophrenia: a network meta-analysis"
+    publisher: "The Lancet（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41763745/"
+    type: paper
+    lang: en
+    published: "2026-02-28"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: nhri-lai
+    title: "首次住院若接受長效針劑治療並避免早期中斷 有助降低思覺失調症患者再住院風險"
+    publisher: "國家衛生研究院（衛生福利部刊登）"
+    url: "https://www.mohw.gov.tw/cp-16-79596-1.html"
+    type: government
+    lang: zh-TW
+    published: "2024-08-09"
+    accessed: "2026-12-25"
+  - key: nhi-psy
+    title: "藥品給付規定 1.2 精神治療劑（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/1.2"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: lai-tw
+    title: "In-Hospital Use of Long-Acting Injectable Antipsychotics and Readmission Risk in Patients With First-Admission Schizophrenia in Taiwan"
+    publisher: "JAMA Network Open（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38884998/"
+    type: paper
+    lang: en
+    published: "2024-06-03"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查未註銷、未過期的許可證與適應症"
+  - key: cobenfy
+    title: "openFDA：Cobenfy（xanomeline 加 trospium）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22COBENFY%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-11-25"
+    accessed: "2026-12-25"
+  - key: cobenfy-ap
+    title: "openFDA：Cobenfy（xanomeline 加 trospium）核准紀錄"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA216158%22"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: mohw-1925
+    title: "1925安心專線（依舊愛我）"
+    publisher: "衛生福利部心理健康司"
+    url: "https://dep.mohw.gov.tw/DOMHAOH/cp-4906-54077-107.html"
+    type: government
+    lang: zh-TW
+    published: "2025-08-28"
+    accessed: "2026-12-25"
+  - key: mohw-res
+    title: "衛福部心理健康資源彙整表"
+    publisher: "衛生福利部心理健康司"
+    url: "https://dep.mohw.gov.tw/DOMHAOH/cp-328-88642-107.html"
+    type: government
+    lang: zh-TW
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+  - key: nhi-cat
+    title: "全民健康保險保險對象免自行負擔費用辦法 附表一：重大傷病項目及其證明有效期限"
+    publisher: "衛生福利部（全國法規資料庫）"
+    url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060015"
+    type: law
+    lang: zh-TW
+    published: "2024-09-16"
+    accessed: "2026-12-25"
+    note: "附表一 PDF 附在法規頁面"
+  - key: nhi-ect
+    title: "健保署落實不同工不同酬：精神醫療、胸腔重症再挹注4.7億元"
+    publisher: "衛生福利部中央健康保險署"
+    url: "https://www.mohw.gov.tw/cp-16-87462-1.html"
+    type: government
+    lang: zh-TW
+    published: "2026-08-17"
+    accessed: "2026-12-25"
+  - key: court
+    title: "精神衛生法新制 法院裁定強制住院治療8/1施行"
+    publisher: "衛生福利部心理健康司"
+    url: "https://www.mohw.gov.tw/cp-16-87291-1.html"
+    type: government
+    lang: zh-TW
+    published: "2026-07-30"
+    accessed: "2026-12-25"
+  - key: sz-cns
+    title: "New Pharmacological Treatment Approaches for Schizophrenia: Navigating the Post-iclepertin Landscape"
+    publisher: "CNS Drugs（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41609993/"
+    type: paper
+    lang: en
+    published: "2026-01-29"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: direc
+    title: "direclidine 用於思覺失調症的三期試驗（NCT06963034）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06963034"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: convoke
+    title: "A Digital Therapeutic Intervention for Negative Symptoms of Schizophrenia: A Randomized Clinical Trial"
+    publisher: "JAMA Network Open（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42789268/"
+    type: paper
+    lang: en
+    published: "2026-09-01"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: motivista
+    title: "510(k) K254038：Motivista（CT-155）決定書與摘要"
+    publisher: "美國 FDA"
+    url: "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K254038.pdf"
+    type: regulator
+    lang: en
+    published: "2026-07-30"
+    accessed: "2026-12-25"
+  - key: connex
+    title: "Efficacy and safety of iclepertin for cognitive impairment associated with schizophrenia (CONNEX programme)"
+    publisher: "The Lancet Psychiatry（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41233083/"
+    type: paper
+    lang: en
+    published: "2025-12"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: histori
+    title: "Semaglutide Treatment of Antipsychotic-Treated Patients With Schizophrenia, Prediabetes, and Obesity: The HISTORI Randomized Clinical Trial"
+    publisher: "JAMA Psychiatry（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40900607/"
+    type: paper
+    lang: en
+    published: "2025-11-01"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-11
+  checkedBy: disease-checker-k
+  checkedOn: '2026-12-25'
+  notes: 逐條核對來源、統計年報原檔、重大傷病附表、許可證與試驗登錄；補清楚長效針劑與 semaglutide 試驗的比較對象，其餘相符

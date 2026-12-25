@@ -10,9 +10,10 @@ def get(url, data=None):
     for k in range(8):
         try: return urllib.request.urlopen(urllib.request.Request(url, data=data, headers=UA), timeout=90, context=CTX).read().decode('utf-8', 'replace')
         except urllib.error.HTTPError as e:
-            if e.code != 429: raise
-            time.sleep(15)
-    raise SystemExit('PubMed keeps answering "too many requests"')
+            if e.code != 429 and e.code < 500: raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError): pass
+        time.sleep(10)
+    raise SystemExit('PubMed does not answer: nothing was concluded, run this again later')
 files = [f for p in ('src/content/**/*.*', 'research/staging/content/**/*.*', 'src/components/plates/meta/*.json') for f in glob.glob(str(R / p), recursive=True) if os.path.isfile(f)]
 pmid, pmc, doi = (collections.defaultdict(set) for _ in range(3))
 for f in files:
@@ -32,14 +33,19 @@ def convert(ids, prefix, table):
 for args in ((pmc, 'PMC', pmc), (doi, '', doi)):
     try: convert(*args)
     except Exception as e: print('could not convert', args[1] or 'DOI', 'numbers:', str(e)[:120])
-ids, bad, seen = sorted(pmid), [], 0
+# papers looked at in the last 14 days are not asked for again
+STORE, DAY = R / 'research/evidence/retractions.json', 86400
+done = json.loads(STORE.read_text()) if STORE.exists() else {}
+fresh = {k for k, v in done.items() if time.time() - v < 14 * DAY}
+ids, bad, seen = sorted(set(pmid) - fresh), [], 0
 for i in range(0, len(ids), 200):
     x = get('https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi', urllib.parse.urlencode({'db': 'pubmed', 'retmode': 'xml', 'id': ','.join(ids[i:i + 200])}).encode())
     for a in re.findall(r'<PubmedArticle>.*?</PubmedArticle>|<PubmedBookArticle>.*?</PubmedBookArticle>', x, re.S):
         p = re.search(r'<PMID[^>]*>(\d+)', a).group(1); seen += 1; types = re.findall(r'<PublicationType[^>]*>(.*?)<', a); refs = re.findall(r'RefType="(\w+)"', a)
         why = 'RETRACTED' if 'Retracted Publication' in types or 'RetractionIn' in refs else 'expression of concern' if 'ExpressionOfConcernIn' in refs else ''
+        if not why: done[p] = int(time.time())
         if why: bad.append((why, p, re.sub('<[^>]+>', '', (re.search(r'<ArticleTitle[^>]*>(.*?)</ArticleTitle>', a, re.S) or [None, ''])[1])[:110], sorted(pmid[p])))
-    time.sleep(1.5)
+    STORE.parent.mkdir(parents=True, exist_ok=True); STORE.write_text(json.dumps(done)); time.sleep(1.5)
 for w, p, t, f in sorted(bad, reverse=True): print(f'✗ {w}  PMID {p}  {t}\n    ' + '\n    '.join(f))
-print(f'{len(ids)} papers · {seen} found in PubMed · {sum(b[0] == "RETRACTED" for b in bad)} retracted · {sum(b[0] != "RETRACTED" for b in bad)} with an expression of concern')
+print(f'{len(pmid)} papers · {len(pmid) - len(ids)} checked in the last 14 days · {seen} of {len(ids)} looked up now · {sum(b[0] == "RETRACTED" for b in bad)} retracted · {sum(b[0] != "RETRACTED" for b in bad)} with an expression of concern')
 sys.exit(any(b[0] == 'RETRACTED' for b in bad))

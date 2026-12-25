@@ -1,0 +1,168 @@
+kind: disease
+nameZh: 大腸激躁症
+nameEn: Irritable bowel syndrome (IBS)
+aliases: ["腸躁症", "IBS"]
+group: digestive
+depth: short
+codes: { icd10: ["K58"] }
+spot: m-torso-large-intestine
+picture: colon
+oneLiner: "反覆肚子痛加上腹瀉或便秘，腸子卻查不出傷口"
+summary: "大腸激躁症是「腸腦互動」出問題的病：腸子看起來正常，但特別敏感，蠕動也不規律，所以反覆肚子痛，伴隨腹瀉、便秘或兩者交替。它不會傷害腸道，也不會演變成其他疾病，但很影響生活。治療靠飲食調整、減輕症狀的藥和心理治療，常要試幾種才知道哪一種適合。"
+mechanism:
+  text: "腸子和大腦會不停互傳訊號。配合失調時，腸子變得過度敏感，容易覺得痛和脹；肌肉收縮的節奏也改變，食物走得太快就拉肚子，太慢就便秘。"
+  src: [niddk]
+types:
+  - name: 便秘型、腹瀉型與混合型
+    nameEn: IBS-C, IBS-D, IBS-M
+    text: "依異常那幾天的大便形狀區分。有些藥只適合某一型，用在另一型反而更糟。"
+    src: [niddk]
+causes:
+  - text: "沒有單一原因。嚴重的腸道感染、腸道細菌改變、對某些食物敏感、童年的重大壓力，以及焦慮和憂鬱，都和它有關。家人有病史的機會較高，女性約是男性的兩倍。"
+    src: [niddk]
+signs:
+  - text: "主要是反覆腹痛，常和排便有關，排便後可能減輕或加重，伴隨大便次數或形狀改變。也常有脹氣、排不乾淨的感覺。女性在月經期間症狀常較多。"
+    src: [niddk]
+detection:
+  - text: "醫師主要靠症狀的模式診斷。美國指引建議，腹瀉型的人抽血排除乳糜瀉、驗糞便排除發炎性腸道疾病。有貧血、血便、體重減輕，或家人有大腸癌時，可能要做大腸鏡。"
+    src: [niddk, acg]
+numbers:
+  - label: 台灣健檢民眾的盛行率
+    value: "6.4% 或 0.5%"
+    asOf: "2026"
+    src: tw-rome
+    basis: study
+    note: "一家醫院的 2,688 名健檢民眾；用羅馬準則第三版是 6.4%，用較嚴的第四版只剩 0.5%。研究者認為第四版可能不完全適合亞洲人。"
+treatments:
+  - kind: lifestyle
+    title: 飲食調整
+    text: "低 FODMAP 飲食先減少容易發酵產氣的醣類，再一樣一樣加回來。2025 年整理 28 項試驗、2,338 人，它比照原本習慣吃有效，也是研究最多的一種。限制很多，通常會請營養師協助。"
+    src: [diet-nma, niddk]
+  - kind: drug
+    title: 減輕症狀的藥
+    text: "依類型選解痙攣藥、止瀉藥或緩解便秘的藥。無效時，可能用低劑量的三環抗憂鬱藥止痛：ATLANTIS 試驗（463 人、6 個月）中，amitriptyline 組的症狀比安慰劑組輕，差距不大，13% 的人因副作用停藥，安慰劑組 9%。台灣沒有核准這個用途。"
+    src: [niddk, atlantis, tfda]
+  - kind: other
+    title: 心理治療
+    text: "認知行為治療和針對腸道的催眠治療，目的是調整大腦和腸子的互動。2025 年整理 67 項試驗、7,441 人，結果比排隊等候治療的人好，但證據的可信度偏低。"
+    src: [cbt-nma]
+taiwan:
+  - text: "美國常用的 rifaximin、linaclotide、eluxadoline，在台灣都沒有許可證。健保的益生菌只給付放射或化學治療引起的腹瀉，不包含大腸激躁症。"
+    src: [niddk, tfda, nhi-73]
+research:
+  - title: 糞便微菌叢移植沒有效果
+    stage: phase3
+    text: "想法是把健康人的腸道細菌移植給病人。挪威的 REFIT2 三期試驗（448 人）2026 年公布結果：90 天後症狀明顯改善的人，移植組 40%，移植自己糞便的對照組 38%，沒有差別。"
+    src: [refit2]
+  - title: 針對腹痛的新藥
+    stage: phase2
+    text: "GSK 的 camlipixant 二期試驗 2026 年開始，預計收 420 位腹瀉型和混合型病人，看能不能減輕腹痛。另一個作用在鴉片受體的 ORP-101，320 名腹瀉型病人的二期試驗沒有達到主要目標。"
+    src: [nct-camli, orp101]
+trials: { cond: "Irritable Bowel Syndrome" }
+companies: [gsk]
+related: [functional-dyspepsia, constipation, celiac-disease, lactose-intolerance, crohns-disease, ulcerative-colitis, anxiety-disorders, fibromyalgia]
+glossary: [placebo, phase-2, phase-3, receptor]
+sources:
+  - key: niddk
+    title: "Irritable Bowel Syndrome (IBS)"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/all-content"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: acg
+    title: "ACG Clinical Guideline: Management of Irritable Bowel Syndrome"
+    publisher: "The American Journal of Gastroenterology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33315591/"
+    type: paper
+    lang: en
+    published: "2021-01-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-rome
+    title: "Prevalence and clinical characteristics of irritable bowel syndrome in Taiwan: Rome III versus Rome IV criteria"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42595602/"
+    type: paper
+    lang: en
+    published: "2026-08-13"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: diet-nma
+    title: "Efficacy of dietary interventions in irritable bowel syndrome: a systematic review and network meta-analysis"
+    publisher: "The Lancet Gastroenterology & Hepatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40258374/"
+    type: paper
+    lang: en
+    published: "2025-04-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: atlantis
+    title: "Amitriptyline at Low-Dose and Titrated for Irritable Bowel Syndrome as Second-Line Treatment in primary care (ATLANTIS): a randomised, double-blind, placebo-controlled, phase 3 trial"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37858323/"
+    type: paper
+    lang: en
+    published: "2023-10-16"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: cbt-nma
+    title: "Efficacy of behavioural therapies for irritable bowel syndrome: a systematic review and network meta-analysis"
+    publisher: "The Lancet Gastroenterology & Hepatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41077057/"
+    type: paper
+    lang: en
+    published: "2025-10-10"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "查 rifaximin、linaclotide、eluxadoline，沒有未註銷的許可證。"
+  - key: nhi-73
+    title: "藥品給付規定 7.3 其他（7.3.2 益生菌類藥物，健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/7.3"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: refit2
+    title: "Faecal microbiota transplantation in irritable bowel syndrome (REFIT2): a randomised, double-blind, placebo-controlled, phase 3 trial"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42785338/"
+    type: paper
+    lang: en
+    published: "2026-09-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nct-camli
+    title: "A Study to Investigate Abdominal Symptoms With Camlipixant Compared With Placebo in Adults With Irritable Bowel Syndrome - Diarrhea (IBS-D) and Irritable Bowel Syndrome - Mixed (IBS-M)（NCT07519395）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07519395"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: orp101
+    title: "ORP-101 in Irritable Bowel Syndrome With Diarrhea: A Phase II Randomized, Controlled Trial"
+    publisher: "Clinical Gastroenterology and Hepatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41887552/"
+    type: paper
+    lang: en
+    published: "2026-03-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-3
+  checkedBy: disease-checker-j
+  checkedOn: "2026-12-25"
+  notes: "逐句比對 NIDDK 頁面、試驗摘要、許可證與健保條文；註明盛行率來自單一醫院健檢，補上三環抗憂鬱藥在台灣的核准範圍"
