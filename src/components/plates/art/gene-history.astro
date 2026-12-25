@@ -1,0 +1,128 @@
+---
+/**
+ * 基因學的一百六十年: one long double helix winds through three terraces, from a monastery garden to 2026. Sixteen
+ * places, each a sculpted scene (shapes/gene-history.mjs); eight steps visit them two by two.
+ */
+import Stage, { type StageLabel } from '../Stage.astro';
+import { ci, r, times } from '../draw';
+import { organ, seeded } from '../library';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+const n1 = (v: number) => v.toFixed(1), rnd = seeded(47);
+// ── places: id, middle of the floor x, y, units per centimetre, step ──
+const P: [string, number, number, number, number][] = [
+  ['1865', 140, 266, 0.98, 1], ['1869', 425, 318, 0.96, 1], ['1911', 712, 262, 0.98, 2], ['1944', 1000, 318, 1, 2], ['1953', 1296, 272, 1.04, 3],
+  ['1966', 1420, 618, 1.04, 3], ['1973', 1130, 630, 1.04, 4], ['1977', 830, 582, 1.02, 4], ['1983', 525, 632, 1.04, 5], ['2003', 218, 590, 1.04, 5],
+  ['2005', 176, 912, 1.06, 6], ['2012', 425, 944, 1.02, 6], ['2017', 700, 904, 1.08, 7], ['2023', 975, 946, 1.06, 7], ['2025', 1242, 908, 1.08, 8], ['2026', 1476, 938, 1.02, 8],
+];
+const cz = Math.cos((16 * Math.PI) / 180);
+const place = ([id, x, y, k, s]: (typeof P)[number]) => `<g data-on="${s}"><ellipse cx="${x}" cy="${y - 4}" rx="${n1(112 * k)}" ry="${n1(24 * k)}" class="gh__shade"/>${organ(`gh-${id}`, x, y - 81 * cz * k, 236 * k, '', 'gh__obj')}</g>`;
+// ── land ──
+const ridge = (y: number, amp: number, wave: number, seed: number, cls: string, to = 1060) => { const q = seeded(seed), a = q() * 6, b = q() * 6; let d = `M-40 ${to}V${y}`; for (let x = -40; x <= 1640; x += 20) d += `L${x} ${Math.round(y + amp * Math.sin(x / wave + a) + amp * 0.45 * Math.sin((x / wave) * 2.3 + b))}`; return `<path d="${d}V${to}Z" class="${cls}"/>`; };
+const edge = (y: number, seed: number) => { const q = seeded(seed), a = q() * 6, b = q() * 6; return (x: number) => y + 7 * Math.sin(x / 210 + a) + 3.15 * Math.sin((x / 210) * 2.3 + b); };
+// the upper field ends at a bright lip, then a low stone wall, then the next field
+const terrace = (y: number, seed: number, k: string) => { const f = edge(y, seed); return `<g transform="translate(0 -27)">${ridge(y, 7, 210, seed, `${k}l`)}</g><g transform="translate(0 -22)">${ridge(y, 7, 210, seed, `${k}w`)}</g><path d="${times(58, (i) => { const x = i * 28 + (i % 2) * 5, row = i % 2, w = 18 + ((i * 7) % 9); return `M${x} ${Math.round(f(x + 9) - 19 + row * 9)}h${w}v7h-${w}zM${x + 15} ${Math.round(f(x + 22) - 10 - row * 9)}h13v7h-13z`; })}" class="gh__stone"/>` + ridge(y, 7, 210, seed, k); };
+const cloud = (x: number, y: number, s: number) => `<g transform="translate(${x} ${y}) scale(${s})" class="gh__cloud"><ellipse cx="0" cy="0" rx="34" ry="9"/><ellipse cx="-10" cy="-7" rx="15" ry="10"/><ellipse cx="10" cy="-10" rx="18" ry="13"/></g>`;
+const tree = (x: number, y: number, s: number, k: number) => (k === 0 ? r(+n1(x - 1.6 * s), +n1(y - 10 * s), +n1(3.2 * s), +n1(10 * s), 'gh__trunk') + ci(+n1(x), +n1(y - 17 * s), +n1(10 * s), 'gh__t1') + ci(+n1(x - 3 * s), +n1(y - 20 * s), +n1(5.5 * s), 'gh__t2') : k === 1 ? r(+n1(x - 1.4 * s), +n1(y - 8 * s), +n1(2.8 * s), +n1(8 * s), 'gh__trunk') + `<path d="M${n1(x)} ${n1(y - 40 * s)}L${n1(x + 9 * s)} ${n1(y - 7 * s)}H${n1(x - 9 * s)}Z" class="gh__t1"/><path d="M${n1(x)} ${n1(y - 40 * s)}L${n1(x - 9 * s)} ${n1(y - 7 * s)}H${n1(x - 1 * s)}Z" class="gh__t2"/>` : `<ellipse cx="${n1(x)}" cy="${n1(y - 6 * s)}" rx="${n1(11 * s)}" ry="${n1(8 * s)}" class="gh__t1"/><ellipse cx="${n1(x - 4 * s)}" cy="${n1(y - 8 * s)}" rx="${n1(5 * s)}" ry="${n1(4 * s)}" class="gh__t2"/>`);
+const windows = (x: number, y: number, c: number, q: number, dx: number, dy: number, w = 4, h = 6) => `<path d="${times(c * q, (i) => `M${+(x + (i % c) * dx).toFixed(1)} ${+(y + Math.floor(i / c) * dy).toFixed(1)}h${w}v${h}h-${w}z`)}" class="gh__win"/>`;
+// skyline of row 1: abbey church and castle, then a big city, then a college chapel
+const abbey = `<g class="gh__far1"><path d="M8 176V132h54v-22l10 -26 10 26v22h70v44z"/><path d="M60 110h24v-3h-24zM152 176v-30l16 -10 16 10v30z"/></g>${windows(18, 142, 3, 1, 14, 0, 6, 15)}${windows(92, 142, 4, 1, 14, 0, 6, 15)}${ci(72, 122, 4, 'gh__win')}`;
+const castle = `<path d="M236 186L300 140H520L580 188Z" class="gh__far2"/><g class="gh__far1"><path d="M292 146V96h22v-12h16v12h120v-24h26v24h24v50z"/><path d="M288 96l15 -20 15 20zM447 72l16 -22 16 22z"/></g>${windows(330, 108, 7, 2, 16, 18)}${windows(457, 82, 1, 1, 0, 0, 7, 9)}`;
+const city = `<g class="gh__far1">${[[590, 62], [622, 94], [648, 48], [684, 116], [712, 78], [744, 128], [770, 60], [802, 104], [838, 70], [866, 122], [900, 56], [930, 88]].map(([x, h]) => r(x!, 184 - h!, 26, h!, 'gh__b')).join('')}<path d="M691 68l6 -22 6 22zM751 56l6 -26 6 26zM873 62h12v-10h-12z"/></g>${[[594, 128, 3, 6], [626, 96, 3, 9], [688, 74, 3, 11], [748, 62, 3, 12], [806, 86, 3, 10], [870, 68, 3, 12], [934, 102, 3, 8]].map(([x, y, c, q]) => windows(x!, y!, c!, q!, 7, 9, 3.4, 4.6)).join('')}`;
+const chapel = `<g class="gh__far1"><path d="M1090 184v-74h120v74z"/>${[1084, 1204].map((x) => `<path d="M${x} 184V82l5 -16 5 16V184z"/>`).join('')}${times(7, (i) => `<path d="M${1100 + i * 15} 110v-12l3 -7 3 7v12z"/>`)}<path d="M1400 184v-60l34 -22 34 22v60zM1480 184v-44h110v44z"/></g>${times(6, (i) => `<path d="M${1102 + i * 17} 176v-42q5 -9 10 0v42z" class="gh__win"/>`)}${windows(1490, 150, 6, 1, 16, 0, 7, 10)}`;
+// row 2 and 3: laboratories and a hospital behind the terraces
+const labs = `<g class="gh__far3">${[[360, 74, 60], [690, 90, 44], [990, 100, 56], [1250, 60, 70]].map(([x, w, h]) => r(x!, 474 - h!, w!, h!, 'gh__b', 3)).join('')}<path d="M706 430l12 -26 12 26z"/></g>${[[368, 424, 6, 3], [698, 438, 7, 2], [998, 428, 8, 3], [1257, 412, 5, 4]].map(([x, y, c, q]) => windows(x!, y!, c!, q!, 11, 14, 6, 6)).join('')}`;
+const modern = `<g class="gh__far4">${[[300, 34, 92], [340, 46, 66], [560, 52, 84], [566, 16, 100], [838, 58, 74], [1090, 40, 96], [1350, 62, 78], [1556, 50, 96]].map(([x, w, h]) => r(x!, 792 - h!, w!, h!, 'gh__b', 3)).join('')}</g>${[[306, 708, 2, 5], [346, 734, 3, 3], [566, 718, 3, 4], [845, 726, 4, 4], [1096, 706, 3, 5], [1358, 724, 4, 4], [1562, 706, 3, 5]].map(([x, y, c, q]) => windows(x!, y!, c!, q!, 12, 14, 7, 6)).join('')}${r(1112, 680, 24, 20, 'gh__sign', 3)}<path d="M1119 684v12M1129 684v12M1119 690h10" class="gh__h"/>`;
+const trees = ([[256, 226, 1.1, 1], [280, 232, 0.9, 1], [566, 226, 1, 0], [588, 232, 0.8, 0], [846, 222, 1, 2], [872, 226, 1.2, 0], [1146, 232, 1.1, 0], [1176, 228, 0.9, 2], [1436, 240, 1.1, 0], [1466, 246, 1.3, 1], [1500, 252, 1, 0], [18, 240, 1.2, 0], [676, 512, 1.2, 0], [968, 520, 1.1, 2], [1276, 520, 1.3, 0], [372, 520, 1.2, 1], [396, 524, 1, 1], [56, 540, 1.4, 0], [1556, 500, 1.4, 0], [304, 822, 1.2, 2], [562, 826, 1.3, 0], [836, 822, 1.2, 1], [1110, 826, 1.3, 2], [1362, 818, 1.2, 0], [44, 800, 1.3, 0]] as const).map(([x, y, s, k]) => tree(x, y, s, k)).join('');
+const tufts = times(90, () => { const row = Math.floor(rnd() * 3), x = rnd() * 1600, y = [244, 560, 860][row]! + rnd() * [112, 116, 134][row]!; return `M${Math.round(x)} ${Math.round(y)}l-2 -6m2 6v-8m0 8l2.500 -6`; });
+// ── the road ──
+const ROAD = 'M-60 292C-20 293 80 294 140 298C240 304 325 350 425 350C525 350 612 294 712 294C812 294 900 350 1000 350C1100 350 1210 306 1300 304C1370 303 1425 310 1470 330C1515 350 1555 380 1572 410C1590 442 1597 485 1590 520C1583 555 1562 598 1530 620C1498 642 1470 643 1400 650C1330 657 1225 668 1130 662C1035 656 930 614 830 614C730 614 630 663 525 664C420 665 278 626 205 622C132 618 115 624 84 640C53 656 33 688 22 720C11 752 10 797 18 830C26 863 43 896 70 916C97 936 121 938 180 948C239 958 338 980 425 978C512 976 608 938 700 938C792 938 883 980 975 980C1067 980 1166 941 1250 940C1334 939 1410 972 1480 974C1550 976 1620 965 1680 960';
+const road = `<path d="${ROAD}" class="gh__road0"/><path d="${ROAD}" class="gh__road1"/>`;
+const rib = (i: number, [x0, y0, x1]: [number, number, number]) => organ(`gh-road-${i}`, (x0 + x1) / 2, y0 + (([320, 168, 314][i - 1]!) / 2), x1 - x0);
+const helix = `<g class="gh__helix">${rib(1, [-20, 260, 1620])}${rib(2, [0, 548, 1620])}${rib(3, [-20, 690, 1620])}</g><path d="${ROAD}" class="gh__glow"/>${times(5, (i) => `<circle r="7" class="gh__walk" style="--i:${i}"/>`)}`;
+const art = `${cloud(250, 40, 1.1)}${cloud(560, 28, 0.8)}${cloud(1010, 44, 1)}${cloud(1500, 60, 1.3)}${ridge(150, 16, 260, 5, 'gh__m1')}${ridge(178, 9, 150, 11, 'gh__m2')}${abbey}${castle}${city}${chapel}${ridge(204, 6, 190, 3, 'gh__g1')}${terrace(470, 9, 'gh__g2')}${terrace(788, 21, 'gh__g3')}${labs}${modern}<path d="${tufts}" class="gh__tuft"/>${trees}${road}${helix}${P.slice().sort((a, b) => a[2] - b[2]).map(place).join('')}`;
+
+const T: Record<string, [string, string]> = {
+  1865: ['豌豆告訴我們的事', '遺傳是一份一份傳下去的'], 1869: ['第一次取出 DNA', '來自繃帶上的白血球'], 1911: ['基因在染色體上', '從果蠅看出來的'], 1944: ['DNA 才是遺傳物質', '讓粗糙的細菌變光滑'],
+  1953: ['雙螺旋', 'X 光片與金屬模型'], 1966: ['密碼解開了', '三個字母對應一個胺基酸'], 1973: ['剪下來、貼進去', '青蛙的基因放進細菌'], 1977: ['讀出字母', '桑格定序'],
+  1983: ['PCR', '一份變兩份、兩份變四份'], 2003: ['人類基因體計畫完成', '約 30 億個字母'], 2005: ['短片段定序機上市', '讀基因開始變便宜'], 2012: ['CRISPR-Cas9', '可以指定位置的剪刀'],
+  2017: ['改造自己的 T 細胞', '美國核准第一個 CAR-T'], 2023: ['第一個 CRISPR 藥', '用在鐮刀型貧血等疾病'], 2025: ['只為一個寶寶做的藥', '鹼基編輯，六個月做好'], 2026: ['下一個病人', '同一套做法，換一段引導'],
+};
+// where the explaining label goes on wide screens and on phones
+const AT: Record<string, [number, number, number, number]> = {
+  1865: [140, 62, 140, 60], 1869: [425, 356, 400, 366], 1911: [712, 56, 712, 58], 1944: [1000, 356, 1000, 362], 1953: [1090, 130, 1206, 66], 1966: [1230, 470, 1240, 596],
+  1973: [1130, 664, 1130, 668], 1977: [830, 380, 830, 384], 1983: [525, 666, 525, 672], 2003: [218, 384, 218, 384], 2005: [190, 690, 176, 712], 2012: [425, 742, 470, 742],
+  2017: [752, 700, 700, 716], 2023: [975, 748, 975, 754], 2025: [1240, 680, 1242, 706], 2026: [1476, 738, 1476, 752],
+};
+const labels: StageLabel[] = P.flatMap(([id, x, y, , s]): StageLabel[] => [
+  { at: [x, Math.min(y + 34, 948)], t: id, side: 'b', look: 'chip', show: '0', atNarrow: [x, Math.min(y + 34, 912)], narrow: x < 880 ? '0' : '' },
+  { at: [AT[id]![0], AT[id]![1]], atNarrow: [AT[id]![2], AT[id]![3]], t: `${id} ${T[id]![0]}`, s: T[id]![1], side: 'c', look: 'chip', show: String(s), w: 15 },
+]);
+// phone framing: the place on one side, its label on the other
+const RIGHT = new Set(['1911', '1944', '1953', '1977', '1983', '2003', '1865', '1869', '2005', '2012', '2017', '1973']);
+const times8 = <V,>(f: (s: number) => V) => Array.from({ length: 8 }, (_, i) => f(i + 1));
+const near = (n: number) => [[0, 0, 400], ...times8((s) => { const [id, x, y] = P.filter((p) => p[4] === s)[n]!; return [RIGHT.has(id) ? x - 134 : x - 270, y - 206, 404] as const; })] as [number, number, number][];
+const side = (n: number): StageLabel[] => P.filter((_, i) => i % 2 === n).map(([id, x, y, , s]) => ({ at: [RIGHT.has(id) ? x + 122 : x - 122, y - 120], t: `${id} ${T[id]![0]}`, s: T[id]![1], side: RIGHT.has(id) ? 'r' : 'l', look: 'chip', show: String(s), w: 9 }));
+---
+
+<Stage
+  id="gene-history"
+  w={1600}
+  h={1000}
+  cams={[[0, 0, 1600], [0, 20, 640], [536, 20, 640], [700, 74, 900], [660, 346, 640], [40, 346, 660], [0, 640, 576], [520, 632, 590], [1024, 640, 576]]}
+  camsNarrow={[[0, 60, 940]]}
+  labels={labels}
+>
+  <g id="gh-land" set:html={art} />
+</Stage>
+{/* phones: the two places of a step one above the other, each with its own camera on the same drawing */}
+{[0, 1].map((n) => (
+  <Stage id={`gene-history-${n}`} class="gh-phone" w={1600} h={1000} narrowAspect={[1, 0.63]} cams={near(n)} labels={side(n)}>
+    <use href="#gh-land" />
+  </Stage>
+))}
+
+<style is:inline>
+  .stage--gene-history, .gh-phone { background: linear-gradient(color-mix(in oklab, var(--hue-clinical-cro) 20%, var(--plate-bg)), color-mix(in oklab, var(--hue-payers) 9%, var(--plate-bg)) 22%); --dim: 0.28; }
+  .gh-phone { display: none; }
+  @container plate (max-width: 44rem) {
+    bm-plate:not([data-step='0']) .stage--gene-history { display: none; }
+    bm-plate:not([data-step='0']) .gh-phone { display: block; }
+    bm-plate:not([data-step='0']) .gh-phone + .gh-phone { margin-block-start: 6px; }
+  }
+  .gh__m1 { fill: color-mix(in oklab, var(--hue-clinical-cro) 22%, var(--plate-bg)); }
+  .gh__m2 { fill: color-mix(in oklab, var(--hue-medical-devices) 24%, var(--plate-bg)); }
+  .gh__g1 { fill: color-mix(in oklab, var(--art-leaf) 34%, var(--plate-bg)); }
+  .gh__g2 { fill: color-mix(in oklab, var(--hue-research-tools) 22%, var(--plate-bg)); }
+  .gh__g2w { fill: color-mix(in oklab, var(--hue-research-tools) 52%, var(--plate-bg)); }
+  .gh__g2l { fill: color-mix(in oklab, var(--art-leaf) 66%, var(--plate-bg)); }
+  .gh__g3 { fill: color-mix(in oklab, var(--hue-cdmo) 22%, var(--plate-bg)); }
+  .gh__g3w { fill: color-mix(in oklab, var(--hue-cdmo) 48%, var(--plate-bg)); }
+  .gh__g3l { fill: color-mix(in oklab, var(--hue-research-tools) 40%, var(--art-paper)); }
+  .gh__far1 path, .gh__far1 .gh__b { fill: color-mix(in oklab, var(--hue-research-tools) 30%, var(--plate-bg)); }
+  .gh__far2 { fill: color-mix(in oklab, var(--art-leaf) 44%, var(--plate-bg)); }
+  .gh__far3 path, .gh__far3 .gh__b { fill: color-mix(in oklab, var(--hue-research-tools) 34%, var(--plate-bg)); }
+  .gh__far4 .gh__b { fill: color-mix(in oklab, var(--hue-cdmo) 36%, var(--plate-bg)); }
+  .gh__win { fill: color-mix(in oklab, var(--art-lamp) 70%, var(--plate-bg)); opacity: 0.85; }
+  .gh__sign { fill: var(--hue-clinical-cro); }
+  .gh__h { stroke: #fff; stroke-width: 3; stroke-linecap: round; fill: none; }
+  .gh__stone { fill: var(--art-paper); opacity: 0.2; }
+  .gh__cloud { fill: color-mix(in oklab, var(--art-paper) 45%, var(--plate-bg)); opacity: 0.7; }
+  .gh__trunk { fill: color-mix(in oklab, var(--hue-payers) 40%, var(--art-ink)); }
+  .gh__t1 { fill: color-mix(in oklab, var(--art-leaf) 82%, var(--art-ink)); }
+  .gh__t2 { fill: color-mix(in oklab, var(--art-leaf) 88%, var(--art-paper)); }
+  .gh__tuft { stroke: var(--art-leaf); stroke-width: 1.3; opacity: 0.5; fill: none; stroke-linecap: round; }
+  .gh__shade { fill: var(--art-ink); opacity: 0.13; }
+  .gh__obj.only-dark { filter: brightness(0.86); }
+  .gh__road0, .gh__road1, .gh__glow { fill: none; stroke-linecap: round; }
+  .gh__road0 { stroke: color-mix(in oklab, var(--hue-research-tools) 40%, var(--plate-bg)); stroke-width: 47; }
+  .gh__road1 { stroke: color-mix(in oklab, var(--art-paper) 74%, var(--plate-bg)); stroke-width: 41; }
+  .gh__glow { stroke: var(--art-glow); stroke-width: 2; stroke-dasharray: 2 12; opacity: 0; }
+  .gh__walk { fill: var(--art-glow); stroke: #fff; stroke-width: 2; offset-path: path('M-60 292C-20 293 80 294 140 298C240 304 325 350 425 350C525 350 612 294 712 294C812 294 900 350 1000 350C1100 350 1210 306 1300 304C1370 303 1425 310 1470 330C1515 350 1555 380 1572 410C1590 442 1597 485 1590 520C1583 555 1562 598 1530 620C1498 642 1470 643 1400 650C1330 657 1225 668 1130 662C1035 656 930 614 830 614C730 614 630 663 525 664C420 665 278 626 205 622C132 618 115 624 84 640C53 656 33 688 22 720C11 752 10 797 18 830C26 863 43 896 70 916C97 936 121 938 180 948C239 958 338 980 425 978C512 976 608 938 700 938C792 938 883 980 975 980C1067 980 1166 941 1250 940C1334 939 1410 972 1480 974C1550 976 1620 965 1680 960'); offset-distance: calc(8% + var(--i) * 20%); }
+  @media (prefers-reduced-motion: no-preference) {
+    .gh__walk { animation: gh-walk 60s calc(var(--i) * -12s) linear infinite; }
+  }
+  @keyframes gh-walk { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+</style>

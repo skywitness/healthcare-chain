@@ -28,7 +28,7 @@ try {
     const url = await p.evaluate((x) => window.shoot(x).url, { ...v, w: s(v.w), h: s(v.h), parts, theme });
     const im = await sharp(Buffer.from(url.split(',')[1], 'base64')).extract({ left: pad, top: pad, width: s(v.w) - 2 * pad, height: s(v.h) - 2 * pad }).png().toBuffer();
     if (dir) { await sharp(im).flatten({ background: theme === 'light' ? '#f8edf3' : '#12131f' }).png().toFile(join(dir, `${id}-${theme}.png`)); console.log(id, theme); continue; }
-    const at = (quality, effort) => sharp(im).avif({ quality, effort }).toBuffer(); let lo = 24, hi = 64, o; while (hi - lo > 3) { const q = Math.round((lo + hi) / 2); (await at(q, 2)).length <= max ? (lo = q) : (hi = q); } for (; (o = await at(lo, 4)).length > max + 6000 && lo > 12; lo -= 2);
-    const f = `src/assets/anatomy/${id}-${theme}.avif`; writeFileSync(`${f}.tmp`, o); renameSync(`${f}.tmp`, f); console.log(`${id}-${theme} q${lo} ${Math.round(o.length / 1024)} KB ${s(v.w) - 2 * pad}×${s(v.h) - 2 * pad}`);
+    const at = (quality, effort) => sharp(im).avif({ quality, effort }).toBuffer(); let q = 60, o = await at(q, 3); while (o.length > max && q > 14) { q = Math.max(14, Math.min(q - 3, Math.round(q - 26 * Math.log2(o.length / max)))); o = await at(q, 3); }
+    const f = `src/assets/anatomy/${id}-${theme}.avif`; writeFileSync(`${f}.tmp`, o); renameSync(`${f}.tmp`, f); console.log(`${id}-${theme} q${q} ${Math.round(o.length / 1024)} KB ${s(v.w) - 2 * pad}×${s(v.h) - 2 * pad}`);
   }
 } finally { await b.close(); srv.close(); }

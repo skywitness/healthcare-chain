@@ -1,56 +1,187 @@
 ---
-/** 基因定序流程: six stages from a blood sample to a report. */
-import { ci, pa, person, r, times } from '../draw';
+/**
+ * 一管血怎麼變成基因報告: a hospital and its laboratory cut open. The sample goes round clockwise, upstairs from left to
+ * right and downstairs back to the patient. Round windows show the same thing enlarged. People, furniture and machines:
+ * shapes/sequencing-lab.mjs, all photographed with one camera, 1.22 drawing units per centimetre.
+ */
+import Stage, { type StageLabel } from '../Stage.astro';
+import { ci, r, times } from '../draw';
+import { organ, seeded } from '../library';
 
 interface Props {
   height?: 'normal' | 'hero' | undefined;
 }
-const BASE = ['a', 'g', 'b', 'd'];
-const helix = (x: number, y: number, n: number, w = 11, step = 8) =>
-  times(n, (i) => { const s = Math.sin(i * 0.75) * w; return `<path d="M${(x - s).toFixed(1)} ${y + i * step}L${(x + s).toFixed(1)} ${y + i * step}" class="sn"/>${ci(Number((x - s).toFixed(1)), y + i * step, 3.4, 'a')}${ci(Number((x + s).toFixed(1)), y + i * step, 3.4, 'g')}`; });
-const read = (x: number, y: number, n: number, seed: number, mark = -1) => times(n, (i) => r(x + i * 8, y, 7, 8, i === mark ? 'hotc' : BASE[(i * 3 + seed) % 4]!, 1));
-const stages = [
-  { on: '1', hue: 'pharma', name: '取樣', text: '抽血、刮口腔黏膜，或取一小塊腫瘤。', svg: person(44, 120, { top: 'b', arm: 'out' }) + r(84, 40, 26, 74, 'p', 12) + r(84, 66, 26, 48, 'hotc', 12) + r(80, 32, 34, 12, 'a', 3) + pa('M128 76h34M152 66l12 10l-12 10', 'sm') },
-  { on: '1', hue: 'biotech', name: '取出 DNA', text: '把細胞打開，去掉蛋白質，只留 DNA。', svg: pa('M22 74c0 -26 22 -40 46 -40s44 14 44 40s-20 40 -44 40s-46 -14 -46 -40z', 'c') + ci(66, 76, 20, 'b') + helix(66, 62, 4, 9, 9) + pa('M116 76h22', 'sm') + helix(162, 18, 12, 14, 8.5) },
-  { on: '1', hue: 'research-tools', name: '剪短、貼標籤', text: '剪成小段，兩端接上標籤，機器才認得。', svg: times(6, (i) => { const x = 16 + (i % 2) * 92, y = 26 + Math.floor(i / 2) * 30; return r(x, y, 12, 12, 'n', 3) + read(x + 14, y + 2, 6, i) + r(x + 64, y, 12, 12, 'n', 3); }) },
-  { on: '2', hue: 'clinical-cro', name: '機器讀字母', text: '同時讀上億個小段，一個字母一個字母地讀。', svg: r(24, 18, 152, 98, 'b', 10) + r(36, 30, 84, 54, 'night', 4) + times(6, (j) => times(11, (i) => ci(43 + i * 7, 36 + j * 8.5, 2.2, ['a', 'g', 'p', 'c'][(i * 5 + j * 3) % 4]!))) + r(130, 30, 36, 24, 'p', 3) + r(130, 60, 36, 6, 'd', 2) + r(130, 71, 24, 6, 'd', 2) + r(36, 94, 128, 10, 'd', 3) + ci(158, 99, 3, 'g') },
-  { on: '3', hue: 'drug-discovery', name: '電腦拼回去', text: '把小段和標準序列對齊，拼成完整的樣子。', svg: read(12, 100, 22, 0) + read(20, 84, 9, 1) + read(68, 70, 10, 3) + read(36, 56, 8, 3) + read(116, 84, 8, 1) + read(108, 56, 9, 0) + read(12, 42, 7, 0) + read(76, 42, 9, 0) + r(12, 112, 176, 4, 'n') },
-  { on: '3', hue: 'medical-devices', name: '找出不同', text: '標出和標準不一樣的位置，再判斷有沒有意義。', svg: r(16, 12, 104, 106, 'p', 5) + read(26, 26, 10, 0, 6) + read(26, 40, 10, 0, 6) + read(26, 54, 10, 0) + r(26, 74, 70, 5, 'c', 2) + r(26, 84, 84, 5, 'c', 2) + r(26, 94, 52, 5, 'c', 2) + ci(150, 58, 26, 'c') + pa('M150 58m-26 0a26 26 0 1 0 52 0a26 26 0 1 0 -52 0M169 77l18 20', 'sq__lens') + times(3, (i) => r(137 + i * 9, 53, 8, 10, i === 1 ? 'hotc' : 'b', 1)) },
+const K = 1.22, rnd = seeded(23), n1 = (v: number) => v.toFixed(1);
+/** a room picture: the middle of its floor at x, y */
+const room = (id: string, x: number, y: number, low = 0) => organ(id, x, y - (110.4 - low) * K, 410 * K, '', 'sf__obj');
+const F1 = 440, F2 = 902; // floor lines upstairs and downstairs
+const L4: Record<string, string> = { A: '#56ad48', T: '#ef5f5f', C: '#3d86e6', G: '#efa22e' };
+// ── building ──
+const wallX = [40, 545, 1052, 1560] as const;
+const rooms = ([[0, 70, F1, 'w1'], [1, 70, F1, 'w2'], [2, 70, F1, 'w3'], [2, 512, F2, 'w4'], [1, 512, F2, 'w5'], [0, 512, F2, 'w1']] as const).map(([c, y, f, k]) => {
+  const x = wallX[c]!, w = wallX[c + 1]! - x, base = f - 21;
+  return r(x, y, w, base - y, `sf__${k}`) + r(x, y, w, 16, 'sf__shadow') + r(x, base - 9, w, 9, 'sf__skirt') + r(x, base, w, 54, c === 0 ? 'sf__wood' : 'sf__tile') + times(Math.floor(w / 42), (i) => `<path d="M${x + 42 * (i + 1)} ${base}v54" class="sf__joint"/>`) + `<path d="M${x} ${base + 20}h${w}" class="sf__joint"/>`;
+}).join('');
+const slab = r(28, 473, 1544, 39, 'sf__slab') + r(28, 473, 1544, 7, 'sf__slab2') + r(28, 935, 1544, 16, 'sf__slab') + r(28, 48, 1544, 22, 'sf__slab') + r(28, 48, 12, 903, 'sf__slab') + r(1560, 48, 12, 903, 'sf__slab') +
+  [545, 1052].map((x) => r(x - 5, 70, 10, 374, 'sf__part') + r(x - 5, 512, 10, 394, 'sf__part')).join('');
+const win = (x: number, y: number, w: number, h: number, s: number) => { const q = seeded(s); let sky = ''; for (let X = x + 2; X < x + w - 6;) { const bw = 13 + q() * 20, bh = h * (0.18 + q() * 0.42); sky += r(+n1(X), +n1(y + h - bh), +n1(Math.min(bw, x + w - X)), +n1(bh), q() > 0.5 ? 'sf__city' : 'sf__city2'); X += bw + 1; } return r(x - 6, y - 6, w + 12, h + 12, 'sf__frame', 4) + r(x, y, w, h, 'sf__sky') + sky + times(2, (i) => r(+n1(x + (w / 3) * (i + 1) - 2), y, 4, h, 'sf__frame')) + r(x - 10, y + h + 6, w + 20, 6, 'sf__frame', 2); };
+const shelf = (x: number, y: number, w: number, s: number) => { const q = seeded(s); let o = ''; const hue = ['#b9a5e8', '#9fd3ee', '#f3c9a0', '#c9e6da', '#f3b8cc', '#d9d2ea']; for (let X = x + 5; X < x + w - 12;) { const bw = 9 + q() * 8, bh = 17 + q() * 17; o += `<rect x="${n1(X)}" y="${n1(y - bh)}" width="${n1(bw)}" height="${n1(bh)}" rx="2.5" fill="${hue[Math.floor(q() * 6)]}" class="sf__jar"/>` + r(+n1(X + bw * 0.25), +n1(y - bh - 4), +n1(bw * 0.5), 5, 'sf__cap', 1); X += bw + 3.5; } return o + r(x, y, w, 5, 'sf__frame', 1); };
+const lamp = (x: number) => (y: number) => r(x - 62, y, 124, 7, 'sf__lamp', 3);
+const lamps = [292, 700, 1130, 1330].map((x) => lamp(x)(70)).join('') + [180, 1420].map((x) => lamp(x)(512)).join('');
+const poster = `<g>${r(90, 124, 72, 100, 'sf__frame', 4)}${r(95, 129, 62, 90, 'sf__paper', 2)}${organ('heart', 126, 170, 44)}${r(104, 206, 44, 4, 'sf__ink', 2)}</g>`;
+const clock = `${ci(792, 122, 23, 'sf__frame')}${ci(792, 122, 19, 'sf__paper')}<path d="M792 122V109M792 122l9 6" class="sf__hand"/>`;
+// roof, street
+const roof = `${times(17, (i) => { const x = i * 98 + rnd() * 30, h = 14 + rnd() * 34; return r(+n1(x), +n1(48 - h), +n1(56 + rnd() * 40), +n1(h), 'sf__far'); })}<g>${r(150, 12, 46, 36, 'sf__sign', 6)}<path d="M164 20v20M182 20v20M164 30h18" class="sf__h"/></g>
+${[640, 720].map((x) => r(x, 22, 60, 26, 'sf__ac', 4) + ci(x + 18, 35, 9, 'sf__ac2') + ci(x + 42, 35, 9, 'sf__ac2')).join('')}<path d="M1250 48V20h70v28M1262 20V8h12v12M1300 48V14h60v34" class="sf__duct"/>`;
+const street = `${r(-60, 951, 1720, 80, 'sf__lawn')}${r(-60, 978, 1720, 40, 'sf__road')}${times(26, (i) => { const x = i * 64 + rnd() * 30 - 10, s = 9 + rnd() * 13; return `<ellipse cx="${n1(x)}" cy="${n1(960 - s * 0.2)}" rx="${n1(s * 1.5)}" ry="${n1(s)}" class="${i % 3 ? 'sf__bush' : 'sf__bush2'}"/>`; })}`;
+// ── the way of the sample: air tube upstairs, lift down, data cable back ──
+const PIPE = 'M64 318V104Q64 92 76 92H1574Q1586 92 1586 104V604Q1586 616 1574 616H1548', CABLE = 'M1100 790C1070 790 1066 526 1034 526H566C530 526 520 540 520 566';
+const pipe = `<path d="${PIPE}" class="sf__pipe0"/><path d="${PIPE}" class="sf__pipe1"/><path d="${PIPE}" class="sf__pipe2"/>${r(46, 312, 38, 54, 'sf__station', 6)}${r(53, 324, 24, 24, 'sf__night', 3)}${r(1536, 594, 34, 46, 'sf__station', 6)}
+<g class="sf__caps">${r(-15, -7, 30, 14, 'sf__capsule', 7)}${r(-5, -7, 10, 14, 'sf__blood')}</g>`;
+const cable = `<path d="${CABLE}" class="sf__cable"/><path d="${CABLE}" class="flow sf__data"/>`;
+// ── round windows ──
+const lens = (id: string, x: number, y: number, R: number, from: [number, number], tint: string, inner: string) => { const dx = x - from[0], dy = y - from[1], D = Math.hypot(dx, dy), a = Math.atan2(dy, dx), b = Math.acos(Math.min(1, R / D)); const p = (s: number) => `${n1(x + R * Math.cos(a + Math.PI + s * b))} ${n1(y + R * Math.sin(a + Math.PI + s * b))}`; return `<path d="M${from[0]} ${from[1]}L${p(1)}L${p(-1)}Z" class="sf__beam"/><clipPath id="sf-${id}"><circle cx="${x}" cy="${y}" r="${R}"/></clipPath>${ci(x, y, R + 9, 'sf__rim0')}${ci(x, y, R + 6, 'sf__rim')}${ci(x, y, R, `sf__glass ${tint}`)}<g clip-path="url(#sf-${id})">${inner}</g><path d="M${n1(x - R * 0.8)} ${n1(y - R * 0.34)}A${R * 0.87} ${R * 0.87} 0 0 1 ${n1(x - R * 0.3)} ${n1(y - R * 0.82)}" class="sf__shine"/>`; };
+const src = (x: number, y: number, R: number, L: readonly [number, number, number]) => { const dx = L[0] - x, dy = L[1] - y, D = Math.hypot(dx, dy); return `${ci(x, y, R, 'sf__src')}` + (D > L[2] && L !== B1 ? `<path d="M${n1(x + (dx / D) * R)} ${n1(y + (dy / D) * R)}L${n1(L[0] - (dx / D) * (L[2] + 8))} ${n1(L[1] - (dy / D) * (L[2] + 8))}" class="sf__link"/>` : ''); };
+const B1 = [444, 214, 114] as const, B2 = [932, 212, 114] as const, B3 = [1452, 206, 108] as const, B4 = [1176, 646, 116] as const;
+const blood = (() => { const q = seeded(9); let o = ''; const put: [number, number, number][] = [[-30, -22, 34], [58, 40, 30]]; for (let i = 0; i < 400 && put.length < 30; i++) { const a = q() * 6.28, d = 112 * Math.sqrt(q()), x = d * Math.cos(a), y = d * Math.sin(a), s = 15; if (put.every(([X, Y, S]) => Math.hypot(X - x, Y - y) > (S + s) * 0.8)) put.push([x, y, s]); }
+  put.slice(2).forEach(([x, y], i) => { const X = B1[0] + x, Y = B1[1] + y; o += i % 7 === 6 ? organ('cell-platelet', X, Y, 17) : organ(i % 3 ? 'cell-red' : 'cell-red-side', X, Y, 36, `transform="rotate(${Math.round(q() * 180)} ${n1(X)} ${n1(Y)})"`); });
+  return o + organ('cell-t', B1[0] - 30, B1[1] - 22, 78) + organ('cell-t', B1[0] + 58, B1[1] + 40, 66) + ci(B1[0] - 30, B1[1] - 22, 41, 'sf__mark'); })();
+const lawn = organ('seq-lawn', B4[0] + 6, B4[1] + 34, 330) + `<g class="sf__flash"><path d="M${B4[0] - 116} ${B4[1] - 116}h232v60l-60 40h-110l-62 -30z" class="sf__ray"/></g>`;
+// ── wall screen: reads against the reference. Real letters: the start of the beta-globin gene (HBB), position c.20 ──
+const REF = 'ATGGTGCATCTGACTCCTGAGGAGAAGTCT', HIT = 19, SX = 596, SY = 538, CW = 13.6, RH = 16.4;
+const reads: [number, number, boolean][] = [[0, 13, false], [15, 14, true], [2, 20, false], [23, 7, false], [7, 16, true], [0, 6, false], [10, 15, false], [26, 4, false], [4, 18, true], [13, 16, true], [0, 12, false], [17, 13, false], [6, 17, false]];
+const rowOf = [0, 0, 1, 1, 2, 2, 3, 3, 4, 5, 5, 6, 7];
+const cell = (c: string, i: number, y: number, k: string) => `<text x="${n1(SX + 9 + (i + 0.5) * CW)}" y="${n1(y)}" fill="${k}" class="sf__let">${c}</text>`;
+const screen = `<g>${r(SX - 10, SY - 10, 446, 212, 'sf__bezel', 8)}${r(SX, SY, 426, 192, 'sf__night', 3)}${r(SX + 9 + HIT * CW - 1, SY + 6, CW + 2, 180, 'sf__col', 3)}
+${[...REF].map((c, i) => r(+n1(SX + 9 + i * CW + 0.6), SY + 11, CW - 1.2, 16, 'sf__box', 2).replace('/>', ` style="fill:${L4[c]}"/>`) + cell(c, i, SY + 23.5, '#fff')).join('')}
+${reads.map(([s, n, alt], q) => { const y = SY + 38 + rowOf[q]! * (RH + 2); return `<g class="sf__read" style="--i:${q}">${r(+n1(SX + 9 + s * CW), +n1(y), +n1(n * CW - 2), RH, 'sf__bar', 4)}${[...REF.slice(s, s + n)].map((c, i) => (s + i === HIT ? cell(alt ? 'T' : 'A', HIT, y + 12.4, L4[alt ? 'T' : 'A']!) : cell(c, s + i, y + 12.4, 'var(--sf-dim)'))).join('')}</g>`; }).join('')}</g>`;
+// ── report board: a family tree and the five-level scale ──
+const BX = 330, BY = 540, ped = (x: number, y: number, k: 'm' | 'f', half = false) => (k === 'm' ? r(x - 9, y - 9, 18, 18, 'sf__ped') + (half ? r(x - 9, y - 9, 9, 18, 'sf__pedh') : '') : ci(x, y, 10, 'sf__ped') + (half ? `<path d="M${x} ${y - 10}a10 10 0 0 0 0 20z" class="sf__pedh"/>` : ''));
+const board = `<g>${r(BX - 8, BY - 8, 196, 176, 'sf__bezel', 8)}${r(BX, BY, 180, 160, 'sf__paper', 3)}${r(BX + 12, BY + 12, 62, 7, 'sf__ink', 3)}${r(BX + 12, BY + 25, 96, 4, 'sf__ink2', 2)}
+<path d="M${BX + 56} ${BY + 50}h48M${BX + 80} ${BY + 50}v24M${BX + 40} ${BY + 74}h80M${BX + 40} ${BY + 74}v14M${BX + 80} ${BY + 74}v14M${BX + 120} ${BY + 74}v14" class="sf__pedl"/>
+${ped(BX + 48, BY + 50, 'm', true)}${ped(BX + 112, BY + 50, 'f')}${ped(BX + 40, BY + 96, 'f', true)}${ped(BX + 80, BY + 96, 'm')}${ped(BX + 120, BY + 96, 'm', true)}<path d="M${BX + 20} ${BY + 116}l9 -9M${BX + 29} ${BY + 107}l-7 1.500M${BX + 29} ${BY + 107}l-1.500 7" class="sf__pedl"/>
+${['#c92f4c', '#e58a5a', '#a79ec0', '#7fbfa0', '#3f9f6a'].map((c, i) => `<rect x="${BX + 12 + i * 32}" y="${BY + 128}" width="29" height="15" rx="4" fill="${c}"/>`).join('')}<path d="M${BX + 58.5} ${BY + 126}l-6 -9h12z" class="sf__ptr"/></g>`;
+const art = `${roof}${rooms}${slab}
+${win(192, 124, 92, 116, 3)}${poster}${win(66, 560, 214, 150, 8)}${shelf(570, 168, 150, 5)}${shelf(570, 224, 150, 6)}${clock}${shelf(1080, 168, 150, 11)}${win(1342, 548, 150, 116, 14)}${lamps}
+<g data-on="1">${lens('b', B1[0], B1[1], B1[2], [327, 336], 'sf__t1', blood)}${room('flow-draw', 292, F1)}${src(300, 338, 15, B1)}</g>
+<g data-on="2">${lens('d', B2[0], B2[1], B2[2], [852, 318], 'sf__t2', organ('flow-lysis', B2[0], B2[1], 222))}${room('flow-extraction-room', 800, F1)}${src(851, 336, 32, B2)}</g>
+<g data-on="3">${lens('l', B3[0], B3[1], B3[2], [1428, 296], 'sf__t2', `<g class="sf__drift">${organ('flow-fragments', B3[0], B3[1], 212)}</g>`)}${room('flow-library-room', 1306, F1)}${src(1430, 300, 24, B3)}</g>
+<g data-on="4">${lens('f', B4[0], B4[1], B4[2], [1162, 794], 'sf__t3', lawn)}${room('flow-sequencer-room', 1306, F2)}${src(1174, 790, 26, B4)}</g>
+<g data-on="5">${screen}${room('flow-compute-room', 800, F2, 19.4)}</g>
+<g data-on="6">${board}${room('flow-consult-room', 292, F2)}</g>
+${pipe}${cable}${street}`;
+
+const labels: StageLabel[] = [
+  { at: [292, 455], t: '1 抽血', side: 'b', look: 'chip', show: '0', narrow: '' },
+  { at: [800, 455], t: '2 取出 DNA', side: 'b', look: 'chip', show: '0', narrow: '0' },
+  { at: [1306, 455], t: '3 剪短、貼標籤', side: 'b', look: 'chip', show: '0', narrow: '0' },
+  { at: [1306, 916], t: '4 上機讀取', side: 'b', look: 'chip', show: '0', narrow: '0' },
+  { at: [800, 916], t: '5 比對、找不同', side: 'b', look: 'chip', show: '0', narrow: '0' },
+  { at: [292, 916], t: '6 說明報告', side: 'b', look: 'chip', show: '0', narrow: '' },
+  { at: [586, 236], to: [451, 196], t: '白血球', s: '有細胞核，DNA 在裡面', look: 'chip', show: '1', w: 11, narrow: '1', atNarrow: [166, 126] },
+  { at: [586, 324], to: [519, 286], t: '紅血球', s: '沒有細胞核，拿不到 DNA', look: 'chip', show: '1', w: 11, narrow: '' },
+  { at: [92, 268], to: [64, 268], t: '氣送管', s: '把血送進實驗室', look: 'chip', show: '1', w: 9, narrow: '' },
+  { at: [792, 140], to: [846, 176], t: '打破的白血球', s: 'DNA 從細胞核流出來', side: 'l', look: 'chip', show: '2', w: 10, narrow: '2', atNarrow: [800, 128] },
+  { at: [1070, 196], to: [1018, 188], t: '磁珠', s: 'DNA 黏在上面，用磁鐵吸住，把雜質洗掉', look: 'chip', show: '2', w: 10, narrow: '' },
+  { at: [768, 426], to: [851, 368], t: '磁鐵架', s: '管子放上去，磁珠就貼到管壁', side: 'c', look: 'chip', show: '2', w: 14, narrow: '2', atNarrow: [852, 450] },
+  { at: [1322, 142], to: [1364, 160], t: '接頭', s: '讓片段黏得上玻璃片', side: 'l', look: 'chip', show: '3', w: 10, narrow: '3', atNarrow: [1330, 128] },
+  { at: [1322, 214], to: [1450, 194], t: '這個人的條碼', s: '很多人的樣本可以一起讀', side: 'l', look: 'chip', show: '3', w: 11, narrow: '3', atNarrow: [1312, 206] },
+  { at: [1196, 410], t: '自動加液機', s: '同時處理許多樣本', side: 'c', look: 'chip', show: '3', w: 12, narrow: '' },
+  { at: [1318, 636], to: [1262, 632], t: '玻璃片', s: '每個小洞是一叢相同的片段', look: 'chip', show: '4', w: 9, narrow: '4', atNarrow: [1322, 560] },
+  { at: [1174, 886], t: '定序儀', s: '一輪接一個字母，拍一張照', side: 'c', look: 'chip', show: '4', w: 14, narrow: '4', atNarrow: [1190, 912] },
+  { at: [1050, 554], to: [1008, 556], t: '標準序列', s: '拿來比對的參考答案', look: 'chip', show: '5', w: 11, narrow: '' },
+  { at: [1050, 626], to: [1012, 632], t: '讀到的片段', s: '對到最吻合的位置', look: 'chip', show: '5', w: 11, narrow: '' },
+  { at: [1050, 698], to: [872, 722], t: '這一格不一樣', s: '一半是 A，一半是 T：兩份基因有一份變了', look: 'chip', show: '5', w: 11, narrow: '5', atNarrow: [838, 772] },
+  { at: [566, 596], to: [462, 600], t: '家族圖', s: '誰帶有同一個變異', look: 'chip', show: '6', w: 10, narrow: '' },
+  { at: [306, 640], to: [340, 672], t: '五個等級', s: '從致病到良性，中間是「意義未明」', side: 'l', look: 'chip', show: '6', w: 11, narrow: '6' },
+  { at: [566, 776], to: [440, 776], t: '醫師與遺傳諮詢師', s: '說明結果對自己和家人的意思', look: 'chip', show: '6', w: 11, narrow: '6', atNarrow: [338, 866] },
 ];
 ---
 
-<ol class="sq">
-  {
-    stages.map((s, i) => (
-      <li data-on={s.on} style={`--k: var(--hue-${s.hue})`}>
-        <svg class="art" viewBox="0 0 200 122" aria-hidden="true" focusable="false" style={`--k: var(--hue-${s.hue})`} set:html={s.svg} />
-        <p>
-          <b>
-            {i + 1}. {s.name}
-          </b>
-          {s.text}
-        </p>
-      </li>
-    ))
-  }
-</ol>
+<Stage
+  id="sequencing-flow"
+  w={1600}
+  h={1000}
+  cams={[[0, 0, 1600], [30, 74, 660], [520, 74, 660], [930, 74, 660], [900, 508, 690], [500, 500, 760], [30, 508, 700]]}
+  camsNarrow={[[560, 0, 1000], [150, 84, 410], [640, 84, 420], [1150, 80, 416], [1046, 516, 440], [586, 510, 448], [76, 520, 440]]}
+  labels={labels}
+>
+  <Fragment set:html={art} />
+</Stage>
 
 <style is:inline>
-  .sq { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem 1.6rem; margin: 0; padding: clamp(0.9rem, 2.4cqi, 1.8rem); list-style: none; }
-  .sq li { position: relative; }
-  .sq svg { display: block; inline-size: 100%; block-size: auto; padding: 0.8rem; border-radius: var(--radius-m); background: color-mix(in oklab, var(--k) 14%, var(--room-base)); }
-  .sq p { margin: 0.6rem 0 0; font-size: var(--fs-s); line-height: 1.6; }
-  .sq b { display: block; font-size: var(--fs-m); }
-  .sq .hotc { fill: var(--art-hot); }
-  .sq .sq__lens { fill: none; stroke: var(--art-ink); stroke-width: 6; stroke-linecap: round; }
-  .sq li:not(:nth-child(3n))::after { content: ''; position: absolute; inset-inline-end: -1.2rem; inset-block-start: 25%; border: 0.55rem solid transparent; border-inline-start: 0.8rem solid var(--c-border-strong); border-inline-end: 0; }
-  @container plate (max-width: 42rem) {
-    .sq { grid-template-columns: 1fr 1fr; gap: 1rem; }
-    .sq li::after { display: none; }
+  .stage--sequencing-flow { background: linear-gradient(color-mix(in oklab, var(--hue-clinical-cro) 16%, var(--plate-bg)), var(--plate-bg)); --dim: 0.4; --sf-dim: color-mix(in oklab, var(--art-paper) 74%, transparent); }
+  .sf__far { fill: color-mix(in oklab, var(--hue-clinical-cro) 24%, var(--plate-bg)); }
+  .sf__w1 { fill: color-mix(in oklab, var(--hue-pharma) 9%, var(--room-base, var(--plate-bg))); }
+  .sf__w2 { fill: color-mix(in oklab, var(--hue-research-tools) 12%, var(--room-base, var(--plate-bg))); }
+  .sf__w3 { fill: color-mix(in oklab, var(--hue-cdmo) 11%, var(--room-base, var(--plate-bg))); }
+  .sf__w4 { fill: color-mix(in oklab, var(--hue-clinical-cro) 13%, var(--room-base, var(--plate-bg))); }
+  .sf__w5 { fill: color-mix(in oklab, var(--hue-drug-discovery) 17%, var(--room-base, var(--plate-bg))); }
+  .sf__shadow { fill: var(--art-ink); opacity: 0.07; }
+  .sf__skirt { fill: color-mix(in oklab, var(--hue-research-tools) 30%, var(--plate-bg)); }
+  .sf__wood { fill: color-mix(in oklab, var(--hue-payers) 26%, var(--plate-bg)); }
+  .sf__tile { fill: color-mix(in oklab, var(--hue-research-tools) 20%, var(--plate-bg)); }
+  .sf__joint { fill: none; stroke: var(--art-ink); stroke-width: 1; opacity: 0.12; }
+  .sf__slab { fill: color-mix(in oklab, var(--art-ink) 76%, var(--hue-research-tools)); }
+  .sf__slab2 { fill: color-mix(in oklab, var(--hue-research-tools) 60%, var(--art-ink)); }
+  .sf__part { fill: color-mix(in oklab, var(--hue-research-tools) 45%, var(--art-ink)); }
+  .sf__frame { fill: color-mix(in oklab, var(--hue-research-tools) 26%, var(--art-metal)); }
+  .sf__paper { fill: color-mix(in oklab, var(--art-paper) 94%, var(--hue-research-tools)); }
+  .sf__sky { fill: color-mix(in oklab, var(--hue-clinical-cro) 26%, var(--plate-bg)); }
+  .sf__city { fill: color-mix(in oklab, var(--hue-clinical-cro) 44%, var(--plate-bg)); }
+  .sf__city2 { fill: color-mix(in oklab, var(--hue-research-tools) 40%, var(--plate-bg)); }
+  .sf__jar { opacity: 0.92; }
+  .sf__cap { fill: var(--art-ink); opacity: 0.6; }
+  .sf__lamp { fill: var(--art-lamp); }
+  .sf__ink { fill: #4b3a6b; }
+  .sf__ink2 { fill: #a79ec0; }
+  .sf__hand { stroke: #4b3a6b; stroke-width: 2.6; stroke-linecap: round; fill: none; }
+  .sf__sign { fill: var(--hue-clinical-cro); }
+  .sf__h { stroke: #fff; stroke-width: 6; stroke-linecap: round; fill: none; }
+  .sf__ac { fill: var(--art-metal); }
+  .sf__ac2 { fill: color-mix(in oklab, var(--art-metal) 55%, var(--art-ink)); }
+  .sf__duct { fill: color-mix(in oklab, var(--art-metal) 80%, var(--plate-bg)); }
+  .sf__lawn { fill: color-mix(in oklab, var(--art-leaf) 48%, var(--plate-bg)); }
+  .sf__road { fill: color-mix(in oklab, var(--hue-research-tools) 24%, var(--plate-bg)); }
+  .sf__bush { fill: color-mix(in oklab, var(--art-leaf) 78%, var(--plate-bg)); }
+  .sf__bush2 { fill: color-mix(in oklab, var(--art-leaf) 60%, var(--art-ink)); }
+  .sf__obj.only-dark { filter: brightness(0.84); }
+  .sf__pipe0, .sf__pipe1, .sf__pipe2 { fill: none; stroke-linejoin: round; }
+  .sf__pipe0 { stroke: color-mix(in oklab, var(--hue-clinical-cro) 45%, var(--art-ink)); stroke-width: 21; opacity: 0.55; }
+  .sf__pipe1 { stroke: color-mix(in oklab, var(--hue-clinical-cro) 26%, var(--room-base, var(--plate-bg))); stroke-width: 17; }
+  .sf__pipe2 { stroke: #fff; stroke-width: 3; opacity: 0.55; transform: translate(-3px, -4px); }
+  .sf__station { fill: var(--art-metal); }
+  .sf__night { fill: var(--art-night); }
+  .sf__capsule { fill: var(--art-glow); }
+  .sf__blood { fill: #c92f4c; }
+  .sf__caps { offset-path: path('M64 318V104Q64 92 76 92H1574Q1586 92 1586 104V604Q1586 616 1574 616H1548'); offset-distance: 34%; }
+  .sf__cable { fill: none; stroke: var(--art-ink); stroke-width: 7; opacity: 0.5; }
+  .art .sf__data { stroke-width: 3.4; stroke-dasharray: 6 7; }
+  .sf__beam { fill: var(--art-glow); opacity: 0.26; }
+  .sf__src { fill: none; stroke: var(--art-glow); stroke-width: 3; }
+  .sf__link { stroke: var(--art-glow); stroke-width: 3; fill: none; }
+  .sf__rim0 { fill: var(--art-ink); opacity: 0.5; }
+  .sf__rim { fill: color-mix(in oklab, var(--art-metal) 60%, var(--art-paper)); }
+  .sf__t1 { fill: color-mix(in oklab, var(--hue-payers) 20%, var(--plate-bg)); }
+  .sf__t2 { fill: color-mix(in oklab, var(--hue-research-tools) 9%, var(--plate-bg)); }
+  .sf__t3 { fill: color-mix(in oklab, var(--art-night) 82%, var(--hue-drug-discovery)); }
+  .sf__shine { fill: none; stroke: #fff; stroke-width: 6; stroke-linecap: round; opacity: 0.6; }
+  .sf__mark { fill: none; stroke: var(--art-glow); stroke-width: 3; }
+  .sf__ray { fill: var(--art-glow); opacity: 0.16; }
+  .sf__bezel { fill: color-mix(in oklab, var(--art-ink) 84%, var(--hue-research-tools)); }
+  .sf__let { font-size: 11px; font-weight: 700; text-anchor: middle; }
+  .sf__bar { fill: color-mix(in oklab, var(--hue-research-tools) 42%, var(--art-night)); }
+  .sf__col { fill: var(--art-glow); opacity: 0.34; }
+  .sf__ped { fill: #fff; stroke: #4b3a6b; stroke-width: 2; }
+  .sf__pedh { fill: #8763e0; }
+  .sf__pedl { stroke: #4b3a6b; stroke-width: 2; fill: none; }
+  .sf__ptr { fill: #4b3a6b; }
+  @media (prefers-reduced-motion: no-preference) {
+    .sf__caps { animation: sf-ride 14s linear infinite; }
+    .sf__flash { animation: sf-flash 1.6s steps(1) infinite; }
+    .sf__drift { animation: sf-drift 7s ease-in-out infinite alternate; }
   }
-  @container plate (max-width: 26rem) {
-    .sq { grid-template-columns: 1fr; }
-    .sq li { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 0.8rem; align-items: center; }
-    .sq p { margin: 0; }
-  }
+  @keyframes sf-ride { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+  @keyframes sf-flash { 50% { opacity: 0; } }
+  @keyframes sf-drift { from { transform: translateY(-4px); } to { transform: translateY(5px); } }
 </style>

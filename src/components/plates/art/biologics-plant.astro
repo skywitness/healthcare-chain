@@ -1,68 +1,146 @@
 ---
 /**
- * 生物藥工廠剖面: eight rooms in process order. Four on the upper floor (growing cells), four below (purifying, filling,
- * testing). Rooms stack into a list on narrow screens.
+ * 抗體藥怎麼生產: an antibody factory with its roof off, sculpted in scripts/illustrations/shapes/plant.mjs (centimetres; the
+ * camera there and the drawing units here are the same). One batch follows the yellow line from the cell bank to the cold
+ * truck. The whole site is one picture; each step lays a sharper photograph of its rooms on top. The round close-ups are
+ * drawn at molecular scale with the real antibody (PDB 5DK3) and a real parvovirus shell (AAV2, PDB 1LP3).
  */
-import { ci, pa, person, r, times } from '../draw';
+import type { ImageMetadata } from 'astro';
+import Stage, { type StageLabel } from '../Stage.astro';
+import { mol, organ, seeded } from '../library';
 
 interface Props {
   height?: 'normal' | 'hero' | undefined;
 }
-const tank = (x: number, w: number, h: number, liquid: string) =>
-  r(x, 116 - h, w, h, 'p', w * 0.28) + r(x, 116 - h * 0.66, w, h * 0.66, liquid, w * 0.22) + pa(`M${x + w / 2} ${112 - h}v${h * 0.7}M${x + w * 0.28} ${116 - h * 0.34}h${w * 0.44}`, 'sm') + r(x + w * 0.32, 110 - h, w * 0.36, 7, 'n', 2) + times(4, (i) => ci(x + w * (0.25 + 0.17 * i), 116 - h * (0.18 + 0.1 * (i % 3)), 2, 'p')) + r(x + 4, 114, 4, 6, 'n') + r(x + w - 8, 114, 4, 6, 'n');
-const vial = (x: number, y: number, c = 'b') => r(x, y - 20, 12, 20, 'p', 2) + r(x, y - 12, 12, 12, c, 2) + r(x + 2, y - 25, 8, 6, 'd', 1);
-const rooms = [
-  { on: '1', hue: 'research-tools', name: '細胞庫', text: '同一株細胞分裝冷凍，每一批都從這裡開始。',
-    svg: r(22, 48, 54, 72, 'b', 8) + r(18, 40, 62, 12, 'd', 5) + `<g class="puff">${ci(34, 36, 7, 'fog')}${ci(50, 30, 9, 'fog')}${ci(66, 35, 7, 'fog')}</g>` + times(5, (i) => r(98 + i * 15, 70, 9, 22, 'p', 3) + r(98 + i * 15, 80, 9, 12, i % 2 ? 'a' : 'b', 3) + r(97 + i * 15, 66, 11, 6, 'd', 2)) + r(90, 92, 88, 6, 'n', 2) + r(98, 98, 5, 22, 'n') + r(166, 98, 5, 22, 'n') },
-  { on: '1', hue: 'biotech', name: '放大培養', text: '細胞從小瓶養到大瓶，一次換大一點的容器。',
-    svg: times(3, (i) => { const s = [0.55, 0.8, 1.15][i]!, x = [34, 82, 148][i]!; return `<g transform="translate(${x} 104) scale(${s})">${pa('M-8 -62h16v18l22 38a5 5 0 0 1 -4 6h-52a5 5 0 0 1 -4 -6l22 -38z', 'p')}${pa('M-17 -28h34l13 22a5 5 0 0 1 -4 6h-52a5 5 0 0 1 -4 -6z', 'a')}${ci(-6, -14, 3, 'p')}${ci(8, -10, 2.4, 'p')}</g>`; }) + r(8, 104, 184, 6, 'd', 2) + r(18, 110, 5, 10, 'n') + r(176, 110, 5, 10, 'n') },
-  { on: '1', hue: 'cdmo', name: '生物反應器', text: '在大槽裡控制溫度、氧氣和養分，讓細胞製造蛋白質。',
-    svg: tank(20, 74, 96, 'a') + tank(112, 46, 66, 'b') + pa('M94 34h41v16', 'sm') + person(180, 120, { top: 'p', arm: 'up', hair: 1 }) },
-  { on: '2', hue: 'api-materials', name: '離心與過濾', text: '把細胞和碎屑分開，只留下含有藥的液體。',
-    svg: r(24, 60, 66, 56, 'b', 8) + r(20, 52, 74, 12, 'd', 5) + `<g class="spin fast" style="transform-origin:57px 90px">${pa('M57 72v36M39 90h36', 'sp')}</g>` + ci(57, 90, 5, 'n') + pa('M94 84h30', 'sm') + r(124, 46, 20, 70, 'p', 6) + times(5, (i) => r(127, 54 + i * 12, 14, 5, 'a', 1)) + r(154, 46, 20, 70, 'p', 6) + times(5, (i) => r(157, 54 + i * 12, 14, 5, 'a', 1)) + r(118, 114, 62, 6, 'n', 2) },
-  { on: '2', hue: 'clinical-cro', name: '層析純化', text: '液體流過填滿樹脂的管柱，抗體被抓住，雜質流走。',
-    svg: times(3, (i) => { const x = 22 + i * 58; return r(x, 26, 36, 84, 'p', 4) + r(x + 3, 48, 30, 56, ['a', 'b', 'c'][i]!, 2) + times(12, (j) => ci(x + 8 + (j % 4) * 7, 54 + Math.floor(j / 4) * 16, 2.4, 'p')) + r(x - 2, 20, 40, 8, 'd', 2) + r(x - 2, 108, 40, 8, 'd', 2); }) + pa('M58 114h18M116 114h18', 'flow') + r(14, 116, 172, 4, 'm') },
-  { on: '2', hue: 'drug-discovery', name: '去除病毒', text: '用低酸鹼值和極細的濾膜，把可能混進來的病毒去掉。',
-    svg: r(18, 40, 50, 76, 'p', 10) + r(18, 62, 50, 54, 'b', 8) + `<text x="43" y="94" text-anchor="middle" class="bp__t">pH</text>` + pa('M68 84h28', 'sm') + r(96, 34, 44, 82, 'd', 6) + times(7, (i) => pa(`M102 ${44 + i * 10}h32`, 'sp')) + times(5, (i) => `<g transform="translate(${[84, 78, 90, 80, 88][i]} ${[50, 62, 40, 34, 70][i]})">${ci(0, 0, 4, 'g')}</g>`) + pa('M140 84h18', 'sm') + r(158, 62, 26, 54, 'p', 6) + r(158, 78, 26, 38, 'c', 6) },
-  { on: '3', hue: 'pharma', name: '無菌充填', text: '在無菌環境裡裝進小瓶或針筒，這一步最怕汙染。',
-    svg: r(8, 14, 184, 86, 'c', 6) + pa('M100 14v18', 'sm') + r(86, 30, 28, 14, 'd', 3) + r(96, 44, 8, 12, 'm', 1) + r(12, 92, 176, 8, 'n', 3) + times(6, (i) => vial(20 + i * 28, 92, i < 3 ? 'c' : 'a')) + times(8, (i) => ci(22 + i * 22, 96, 2.4, 'm')) + r(22, 100, 5, 20, 'n') + r(173, 100, 5, 20, 'n') },
-  { on: '4', hue: 'medical-devices', name: '檢驗與放行', text: '每一批都要驗過含量、純度和無菌，合格才能出廠。',
-    svg: r(10, 88, 116, 6, 'd', 1) + r(16, 94, 4, 26, 'n') + r(114, 94, 4, 26, 'n') + r(18, 40, 62, 46, 'n', 4) + r(21, 43, 56, 40, 'night', 2) + pa('M26 78c8 0 9 -28 14 -28s5 28 12 28s6 -14 10 -14s4 14 10 14', 'scan') + vial(92, 88, 'a') + vial(108, 88, 'b') + person(146, 120, { top: 'p', arm: 'out', skin: 2, flip: true }) + r(158, 34, 34, 44, 'p', 3) + r(163, 42, 20, 3, 'c', 1) + r(163, 49, 24, 3, 'c', 1) + pa('M165 64l6 6l12 -13', 'bp__ok') },
+const W = 1200, H = 675;
+const pics = import.meta.glob<{ default: ImageMetadata }>('../../../assets/anatomy/plant-*.avif', { eager: true });
+/** picture id, the rectangle of the drawing it covers, the steps in which it is there */
+const LAYERS: [string, [number, number, number, number], string?, string?][] = [
+  ['plant-all', [-20, -130, 1240, 960]],
+  ['plant-1', [250, 38, 345, 265], '1'],
+  ['plant-2', [525, 55, 430, 300], '2'],
+  ['plant-3', [715, 235, 480, 345], '3'],
+  ['plant-4', [535, 305, 370, 290], '4'],
+  ['plant-5', [285, 245, 380, 280], '5'],
+  ['plant-6', [-30, 175, 500, 345], '6'],
+  ['plant-truck', [-60, 330, 260, 210], undefined, 'fab__truck'],
+];
+const shots = LAYERS.flatMap(([id, [x, y, w, h], show, cls]) => (['light', 'dark'] as const).map((t) => ({ src: pics[`../../../assets/anatomy/${id}-${t}.avif`]!.default.src, t, show, cls, style: `left:${(x / W) * 100}%;top:${(y / H) * 100}%;width:${(w / W) * 100}%;height:${(h / H) * 100}%` })));
+
+const f = (n: number) => +n.toFixed(1);
+// yellow line: the parts of it that nobody stands in front of
+const FLOW = ['M275 187L317 205L374 219L443 240L490 254', 'M507 238L584 259L700 290L815 323L897 346', 'M962 350L1037 368L1097 385L1117 390L1008 498', 'M942 481L867 460L830 451', 'M713 438L669 427L633 417L610 409'];
+const flow = FLOW.map((d) => `<path d="${d}" class="fab__line flow"/>`).join('');
+const rnd = seeded(9);
+const bubbles = `<g data-show="2">${Array.from({ length: 16 }, (_, i) => `<circle cx="${f(704 + rnd() * 44)}" cy="246" r="${f(0.8 + rnd() * 0.9)}" class="fab__bub" style="animation-delay:-${f(rnd() * 5)}s;animation-duration:${f(3.6 + rnd() * 2.4)}s"/>`).join('')}</g>`;
+
+/** round close-up: centre, radius, what it looks at, and its contents */
+const lens = (step: string, cx: number, cy: number, r: number, from: readonly [number, number, number], bg: string, inner: string) => {
+  const [x, y, q] = from, d = Math.hypot(cx - x, cy - y), a = Math.atan2(cy - y, cx - x), o = Math.acos((r - q) / d), P = (X: number, Y: number, R: number, s: number) => `${f(X - R * Math.cos(a + s * o) * 1)} ${f(Y - R * Math.sin(a + s * o))}`;
+  const id = `fab-l${step}`;
+  return `<g data-show="${step}"><path d="M${P(x, y, q, 1)}L${P(cx, cy, r, 1)}L${P(cx, cy, r, -1)}L${P(x, y, q, -1)}Z" class="fab__cone"/><circle cx="${x}" cy="${y}" r="${q}" class="fab__eye"/><clipPath id="${id}"><circle cx="${cx}" cy="${cy}" r="${r}"/></clipPath><circle cx="${cx}" cy="${cy}" r="${r}" class="${bg}"/><g clip-path="url(#${id})">${inner}</g><circle cx="${cx}" cy="${cy}" r="${r}" class="fab__ring"/></g>`;
+};
+const spin = (x: number, y: number, a: number) => `transform="rotate(${a} ${f(x)} ${f(y)})"`;
+// step 2: one cell lets its antibodies go (the antibodies are drawn far too large next to the cell)
+const L2 = [884, 226, 62] as const;
+const out: [number, number, number, string][] = [[844, 184, -40, '0'], [928, 192, 50, '1.1'], [934, 254, 120, '2.3'], [842, 268, -140, '3.1'], [886, 176, 5, '1.8'], [890, 279, 175, '.6']];
+const cell = organ('cell-cutaway', L2[0], L2[1], 84) + out.map(([x, y, a, d]) => `<g class="fab__out" style="--dx:${f((x - L2[0]) * 0.16)}px;--dy:${f((y - L2[1]) * 0.16)}px;animation-delay:-${d}s">${mol('antibody', x, y, 1.35, spin(x, y, a))}</g>`).join('');
+// step 3: protein A beads hold the antibody by its stem (Fc, the all-violet part of the picture, points up and right in the file), everything else is washed past
+const L3 = [1108, 446, 68] as const;
+const beads: [number, number, number][] = [[1058, 486, 34], [1158, 478, 32], [1106, 392, 27]];
+const grip = beads.flatMap(([bx, by, br], k) => Array.from({ length: 9 }, (_, i) => { const a = (i / 9) * 360 + k * 17, t = (a * Math.PI) / 180, x = bx + (br + 12.6) * Math.sin(t), y = by - (br + 12.6) * Math.cos(t); return Math.hypot(x - L3[0], y - L3[1]) < L3[2] + 8 ? `<path d="M${f(bx + (br - 1) * Math.sin(t))} ${f(by - (br - 1) * Math.cos(t))}L${f(bx + (br + 3) * Math.sin(t))} ${f(by - (br + 3) * Math.cos(t))}" class="fab__prota"/>${mol('antibody', x, y, 1.25, spin(x, y, a + 137))}` : ''; })).join('');
+const waste = `<g class="fab__waste">${Array.from({ length: 26 }, (_, i) => { const x = 1046 + rnd() * 124, y = 380 + i * 5.2 + rnd() * 5; return beads.some(([a, b, c]) => Math.hypot(a - x, b - y) < c + 20) ? '' : `<circle cx="${f(x)}" cy="${f(y)}" r="${f(1.8 + rnd() * 2.2)}" class="fab__w${i % 3}"/>`; }).join('')}</g>`;
+const affinity = waste + beads.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" class="fab__bead"/><circle cx="${f(x - r * 0.25)}" cy="${f(y - r * 0.28)}" r="${f(r * 0.62)}" class="fab__bead2"/>`).join('') + grip;
+// step 4: the virus filter, 1.15 units per nanometre: pores about 20 nm wide, antibody about 15 nm, parvovirus 18–24 nm, retrovirus 80–110 nm
+const L4 = [752, 480, 50] as const, K4 = 1.05;
+const pores = [712, 740, 768, 796], wall = pores.slice(0, -1).map((x, i) => [x + 9.5, pores[i + 1]! - 9.5] as const);
+const nano = organ('virus', 724, 446, 95 * K4 * 0.78) + mol('aav', 768, 472, K4 * 0.78) + mol('aav', 786, 452, K4 * 0.78) + `<path d="${[[690, 702.5] as const, ...wall, [805.5, 815] as const].map(([a, b]) => `M${a} 486Q${a - 2} 482 ${a + 4} 482H${b - 4}Q${b + 2} 482 ${b} 486V516Q${b + 2} 520 ${b - 4} 520H${a + 4}Q${a - 2} 520 ${a} 516Z`).join('')}" class="fab__mem"/>` + ([[740, 0, 0], [796, 1.2, 160], [740, 1.9, 40]] as const).map(([x, d, a]) => `<g class="fab__pass" style="animation-delay:-${d}s">${mol('antibody', x, 488, K4 * 0.92, spin(x, 488, a))}</g>`).join('');
+
+const labels: StageLabel[] = [
+  { at: [392, 22], t: '1 細胞庫與放大培養', side: 'c', look: 'chip', show: '0', w: 14, atNarrow: [330, 40] },
+  { at: [640, 62], t: '2 生物反應器', side: 'c', look: 'chip', show: '0', atNarrow: [712, 66] },
+  { at: [1046, 262], t: '3 收成', side: 'c', look: 'chip', show: '0', atNarrow: [1040, 250] },
+  { at: [945, 592], t: '4 抓住抗體', side: 'c', look: 'chip', show: '0', atNarrow: [1000, 620] },
+  { at: [612, 502], t: '5 去除病毒', side: 'c', look: 'chip', show: '0', atNarrow: [660, 530] },
+  { at: [392, 446], t: '6 無菌充填', side: 'c', look: 'chip', show: '0', atNarrow: [390, 440] },
+  { at: [150, 316], t: '7 檢驗與出貨', side: 'c', look: 'chip', show: '0', atNarrow: [220, 316] },
+
+  { at: [330, 158], to: [345, 98], t: '細胞庫', s: '同一株細胞分裝冷凍，每批都從這裡拿一管', side: 'b', look: 'chip', show: '1', w: 10, narrow: '1', atNarrow: [342, 146] },
+  { at: [470, 176], to: [452, 114], t: '搖瓶與搖擺袋', s: '輕輕搖，讓細胞吸到氧氣', side: 'b', look: 'chip', show: '1', w: 9, narrow: '' },
+  { at: [352, 216], t: '愈養愈大桶', s: '細胞變多，就換到更大的槽', side: 'c', look: 'chip', show: '1', w: 13, narrow: '1', atNarrow: [420, 268] },
+
+  { at: [636, 104], to: [712, 176], t: '剖開的反應器', s: '控制溫度、氧氣、酸鹼度和養分', side: 'l', look: 'chip', show: '2', w: 9, narrow: '2', atNarrow: [700, 88] },
+  { at: [884, 300], t: '細胞放出抗體', s: '示意，抗體畫得比實際大很多', side: 'c', look: 'chip', show: '2', w: 14, atNarrow: [850, 298] },
+  { at: [612, 276], t: '電腦全程監控', side: 'c', look: 'chip', show: '2', narrow: '' },
+
+  { at: [905, 268], to: [962, 300], t: '離心機', s: '細胞較重，被甩到外圈', side: 'l', look: 'chip', show: '3', w: 8, narrow: '3', atNarrow: [880, 262] },
+  { at: [1098, 300], to: [1052, 322], t: '濾板', s: '擋下細胞碎屑', side: 't', look: 'chip', show: '3', w: 8, narrow: '' },
+  { at: [838, 492], to: [892, 474], t: '層析管柱', side: 'l', look: 'chip', show: '3', narrow: '' },
+  { at: [1036, 372], t: '樹脂抓住抗體的尾端', s: '雜質流走，抗體留下來', side: 'c', look: 'chip', show: '3', w: 11, atNarrow: [1050, 360] },
+
+  { at: [742, 340], to: [712, 384], t: '酸液槽', s: '低酸鹼值讓有外膜的病毒失去活性', side: 't', look: 'chip', show: '4', w: 9, narrow: '4', atNarrow: [728, 366] },
+  { at: [574, 330], to: [604, 362], t: '病毒過濾器', side: 't', look: 'chip', show: '4', narrow: '4', atNarrow: [622, 350] },
+  { at: [838, 500], t: '膜上的小孔', s: '抗體約 15 奈米，過得去；病毒卡在上面', side: 'c', look: 'chip', show: '4', w: 8, atNarrow: [656, 514] },
+
+  { at: [560, 300], to: [520, 336], t: '灌注針', s: '把藥液裝進玻璃小瓶', side: 't', look: 'chip', show: '5', w: 8, narrow: '5', atNarrow: [520, 292] },
+  { at: [452, 285], to: [440, 322], t: '壓上瓶塞', side: 't', look: 'chip', show: '5', narrow: '' },
+  { at: [330, 300], to: [396, 334], t: '從手套孔操作', s: '人不直接碰到產品', side: 'b', look: 'chip', show: '5', w: 8, narrow: '5', atNarrow: [390, 392] },
+  { at: [500, 424], t: '隧道烘箱', s: '空瓶先用高溫滅菌', side: 'c', look: 'chip', show: '5', w: 9, narrow: '' },
+
+  { at: [318, 218], to: [262, 238], t: '逐批檢驗', s: '純度、效力、有沒有細菌', side: 'r', look: 'chip', show: '6', w: 9, narrow: '6', atNarrow: [290, 224] },
+  { at: [70, 226], to: [120, 300], t: '冷藏倉庫', side: 't', look: 'chip', show: '6', narrow: '' },
+  { at: [176, 440], to: [120, 420], t: '冷藏車', s: '多數抗體藥要保持 2–8°C', side: 'r', look: 'chip', show: '6', w: 11, atNarrow: [170, 452] },
 ];
 ---
 
-<ol class="bp">
-  {
-    rooms.map((x, i) => (
-      <li data-on={x.on} style={`--k: var(--hue-${x.hue})`}>
-        <svg class="art" viewBox="0 0 200 122" aria-hidden="true" focusable="false" style={`--k: var(--hue-${x.hue})`} set:html={x.svg} />
-        <p>
-          <b>
-            <i>{i + 1}</i>
-            {x.name}
-          </b>
-          {x.text}
-        </p>
-      </li>
-    ))
-  }
-</ol>
+<div class="fab">
+  <div class="stage stage--biologics-plant fab__under" aria-hidden="true">
+    <div class="stage__cam">
+      {shots.map((s) => <img src={s.src} alt="" loading="lazy" decoding="async" class:list={[`only-${s.t}`, 'fab__pic', s.cls]} data-show={s.show} style={s.style} />)}
+    </div>
+  </div>
+  <Stage
+    id="biologics-plant"
+    class="fab__top"
+    narrowAspect={[1, 0.88]}
+    cams={[[0, 0, 1200], [256, 46, 330], [530, 72, 424], [722, 254, 464], [540, 316, 356], [290, 264, 368], [-20, 196, 470]]}
+    camsNarrow={[[60, -120, 1080], [288, 52, 280], [640, 80, 312], [845, 248, 335], [565, 322, 268], [345, 280, 262], [-14, 206, 350]]}
+    labels={labels}
+  >
+    <Fragment set:html={flow + bubbles + lens('2', ...L2, [728, 214, 9], 'fab__l2', cell) + lens('3', ...L3, [926, 474, 9], 'fab__l3', affinity) + lens('4', ...L4, [622, 392, 9], 'fab__l4', nano)} />
+  </Stage>
+</div>
 
 <style is:inline>
-  .bp { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.5rem; margin: 0; padding: clamp(0.6rem, 1.6cqi, 1.1rem); list-style: none; background: color-mix(in oklab, var(--art-ink) 72%, var(--plate-bg)); }
-  .bp li { display: flex; flex-direction: column; background: var(--plate-bg); }
-  .bp svg { display: block; inline-size: 100%; block-size: auto; padding: 0.8rem 0.6rem 0; background: color-mix(in oklab, var(--k) 15%, var(--room-base)); border-block-end: 4px solid color-mix(in oklab, var(--k) 60%, var(--art-ink)); }
-  .bp p { margin: 0; padding: 0.7rem 0.8rem 0.9rem; font-size: var(--fs-s); line-height: 1.6; }
-  .bp b { display: flex; align-items: center; gap: 0.5rem; margin-block-end: 0.2rem; font-size: var(--fs-m); }
-  .bp b i { display: grid; place-items: center; inline-size: 1.5rem; block-size: 1.5rem; border-radius: 50%; background: var(--art-ink); color: var(--art-paper); font-size: 0.85rem; font-style: normal; }
-  .bp .bp__t { fill: var(--art-ink); font: 700 17px/1 system-ui, sans-serif; }
-  .bp .bp__ok { fill: none; stroke: var(--ka); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
-  @container plate (max-width: 52rem) {
-    .bp { grid-template-columns: 1fr 1fr; }
+  .fab { position: relative; background: var(--plate-bg); }
+  .fab__top { position: absolute; inset: 0; }
+  .fab__pic { position: absolute; max-width: none; }
+  .fab__line { stroke: #fff8df !important; stroke-width: 1.5 !important; stroke-dasharray: 4 7 !important; }
+  .fab__bub { fill: #fff; opacity: 0; }
+  .fab__cone { fill: color-mix(in oklab, var(--art-glow) 26%, transparent); }
+  .fab__eye { fill: none; stroke: var(--art-glow); stroke-width: 1.6; }
+  .fab__ring { fill: none; stroke: var(--art-glow); stroke-width: 2.6; }
+  .fab__l2 { fill: color-mix(in oklab, #ffcf87 42%, var(--room-base)); }
+  .fab__l3 { fill: color-mix(in oklab, var(--hue-research-tools) 16%, var(--room-base)); }
+  .fab__l4 { fill: color-mix(in oklab, var(--hue-pharma) 12%, var(--room-base)); }
+  .fab__bead { fill: color-mix(in oklab, var(--hue-research-tools) 40%, var(--room-base)); stroke: var(--art-ink); stroke-width: 0.6; }
+  .fab__bead2 { fill: color-mix(in oklab, var(--hue-research-tools) 24%, var(--room-base)); }
+  .fab__prota { stroke: var(--art-glow); stroke-width: 3.4; stroke-linecap: round; }
+  .fab__w0 { fill: var(--hue-generics-biosimilars); }
+  .fab__w1 { fill: var(--hue-diagnostics-imaging); }
+  .fab__w2 { fill: var(--art-metal); }
+  .fab__mem { fill: color-mix(in oklab, var(--hue-pharma) 34%, var(--room-base)); stroke: var(--art-ink); stroke-width: 0.6; }
+  @media (prefers-reduced-motion: no-preference) {
+    .fab__truck { transition: translate 2.6s cubic-bezier(0.5, 0, 0.6, 1) 0.6s; }
+    .fab__bub { animation: fab-up 4s linear infinite; }
+    .fab__out { animation: fab-out 3.4s ease-in-out infinite alternate; }
+    .fab__waste { animation: fab-wash 5s linear infinite; }
+    .fab__pass { animation: fab-pass 3.6s linear infinite; }
   }
-  @container plate (max-width: 26rem) {
-    .bp { grid-template-columns: 1fr; }
-    .bp li { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); }
-    .bp svg { block-size: 100%; border-block-end: 0; border-inline-end: 4px solid color-mix(in oklab, var(--k) 60%, var(--art-ink)); }
-  }
+  bm-plate[data-step='6'] .fab__truck { translate: -13% 16%; }
+  bm-plate[data-paused] .fab * { animation-play-state: paused; }
+  @keyframes fab-up { 0% { opacity: 0; transform: translateY(0); } 12%, 85% { opacity: 0.9; } 100% { opacity: 0; transform: translateY(-88px); } }
+  @keyframes fab-out { to { transform: translate(var(--dx), var(--dy)); } }
+  @keyframes fab-wash { from { transform: translateY(-16px); opacity: 0; } 20%, 80% { opacity: 1; } to { transform: translateY(20px); opacity: 0; } }
+  @keyframes fab-pass { from { transform: translateY(-52px); } to { transform: translateY(62px); } }
 </style>

@@ -1,0 +1,107 @@
+// A hospital cut open like a doll's house (hospital-devices): three floors of rooms with their equipment, a town behind it.
+// Equipment carries its Taiwanese device class as a tag (c1, c2, c3), so each class can be photographed on its own.
+//   node scripts/illustrations/shapes/hospital.mjs   → shapes/hospital.glb and views/hospital.json, then placepack.mjs hosp-all …
+import { ball, bench, block, bottle, box, bush, camera, car, conifer, egg, flask, H, lathe, merge, microscope, patient, pipe, place, plate, prism, rod, screen, seeded, shade, someone, stool, tree, tube, turned, W, world } from './placekit.mjs';
+import { aed, ambulance, anaesthesia, analyser, bed, bloodTubes, cArm, centrifuge, ctMachine, defibrillator, dialysisMachine, drip, helicopter, hose, monitor, mriMachine, opLight, pot, recliner, screens, surgeonConsole, surgicalRobot, ultrasound, ventilator, walker, wheelchair } from './medkit.mjs';
+
+export const CAM = camera({ W: 1200, H: 675, az: 17, el: 17, k: 0.412, c: [70, 560, 0] });
+const w = world('hospital'), r = seeded(3), T = (t, f) => w.tag(t, f); const c1 = (f) => T('c1', f), c2 = (f) => T('c2', f), c3 = (f) => T('c3', f);
+const S0 = '#a9a3c4', X0 = -1300, X1 = 1300, Z0 = -260, Z1 = 260, F = 370, IN = 344;
+
+/* ── town behind, street in front ── */
+w.flat('#dcefd9', box(0, -44, -3200, 11000, 40, 9000, 0));
+w.flat('#ebe6f3', box(0, -4, 560, 9000, 2.5, 330, 0), box(-2050, -4, -3000, 260, 2, 8000, 0), box(0, -4, -1150, 9000, 2, 230, 0), box(0, -4, -2750, 9000, 2, 230, 0), box(1980, -4, -3000, 260, 2, 8000, 0)); w.flat('#f6f2fb', box(0, -4, 330, 5000, 5, 150, 0)); w.flat('#ffffff', ...Array.from({ length: 34 }, (_, i) => box(-3600 + i * 220, -2, 560, 100, 1.4, 9, 0)));
+{ const C = ['#f7eff6', '#f0f1fb', '#fbf3ec', '#eef6f6', '#f6f0fa'], R = ['#e2d6ee', '#cfdcf2', '#f0dccb', '#cfe6e2', '#ecd3e2']; let i = 0; for (const z of [-1700, -2250, -3300, -3900, -4600, -5300]) for (let x = -3300; x < 3500; x += 420) { i++; if (Math.abs(x + 2050) < 330 || Math.abs(x - 1980) < 330) continue; const n = 2 + Math.floor(r() * 4), q = r(); if (q < 0.16) { tree(w, x, z, 1.9, i, -4); tree(w, x + 160, z + 60, 1.6, i + 1, -4); continue; } w.in([x + 30 * r(), -4, z], 0, 1, () => { const h = block(w, 270 + 70 * r(), 230, n, { c: C[i % 5], roof: R[i % 5], win: '#bcd9f0', lit: 0.12, f: 96 }); if (i % 3 === 0) w.add('#e9e3f5', box(-40, h + 12, 0, 90, 44, 70, 3)); }); } }
+for (let i = 0; i < 26; i++) { const x = -3200 + i * 260; if (Math.abs(x + 2050) > 190 && Math.abs(x - 1980) > 190) tree(w, x, -930 + 60 * r(), 1.15 + 0.35 * r(), i, -4); if (Math.abs(x + 2050) > 190 && Math.abs(x - 1980) > 190) tree(w, x + 90, -1380, 1.2 + 0.3 * r(), i + 2, -4); }
+for (const [x, z, s, k] of [[-1650, 40, 1.35, 0], [-1560, -420, 1.5, 1], [-1800, -330, 1.3, 2], [-1840, 190, 1.05, 3], [1760, -420, 1.4, 1], [1580, -620, 1.5, 0], [2340, -160, 1.4, 2]]) tree(w, x, z, s, k, -4); for (const [x, z, s] of [[-1720, -640, 1.4], [1880, -700, 1.4]]) conifer(w, x, z, s, 1, -4);
+for (let i = 0; i < 21; i++) if (i < 14 || i > 19) bush(w, -1290 + i * 98, 296 + 8 * r(), 0.42 + 0.12 * r(), i, 0, i % 4 === 2 ? '#f2a9c0' : '#7cc79a');
+w.in([-900, -2, 640], 0, 1, () => car(w, '#ffc94d')); w.in([-1880, -2, 490], 180, 1, () => car(w, '#5f8fe0'));
+
+/* ── the building ── */
+const WALL = ['#f4faf9', '#fdf7f0', '#f7f5fd'];
+w.add('#cfc6e4', box(0, -20, 0, 2660, 20, 580, 4));
+for (const f of [0, 1, 2]) { const y = f * F; w.add(WALL[f], box(0, y, Z0 - 8, 2600, F, 16, 0), box(X0 - 8, y, 0, 16, F, 536, 0)); if (f) { w.add('#fbf9ff', box(0, y - 26, 0, 2632, 26, 536, 0)); w.add('#8f82c4', box(0, y - 20, Z1 + 9, 2632, 10, 3, 0)); } }
+const floor = (x0, x1, f, c) => w.flat(c, box((x0 + x1) / 2, f * F, 0, x1 - x0, 1.6, 520, 0)); const part = (x, f, c = '#f4f0fb') => { w.add(c, box(x, f * F, -20, 14, IN, 480, 0)); w.add('#b9addb', box(x, f * F, 221, 16, IN, 4, 0)); };
+floor(X0, -330, 2, '#c9e9e6'); floor(-330, 480, 2, '#d3dcfa'); floor(480, X1, 2, '#f8d9e4'); floor(X0, -450, 1, '#fbe7c8'); floor(-450, 430, 1, '#d2e9f8'); floor(430, X1, 1, '#e4dafa'); floor(X0, -520, 0, '#d8ecd6'); floor(-520, 260, 0, '#d9d6f8'); floor(260, X1, 0, '#f6eee4');
+for (const [x, f] of [[-330, 2], [480, 2], [-450, 1], [430, 1], [-520, 0], [260, 0]]) part(x, f); w.add('#fbf9ff', box(X1 + 8, 0, -150, 16, 3 * F, 236, 0)); 
+w.add('#fbf9ff', box(0, 3 * F - 26, 0, 2632, 30, 536, 0)); w.add('#8f82c4', box(0, 3 * F - 20, Z1 + 9, 2632, 10, 3, 0)); w.flat('#d9e6f2', box(0, 3 * F + 4, 0, 2600, 2, 510, 0)); w.add('#efeaf8', box(0, 3 * F + 4, Z0, 2632, 46, 14, 0), box(X0, 3 * F + 4, 0, 14, 46, 536, 0)); w.add('#fbf9ff', box(0, 3 * F + 4, Z1, 2632, 14, 14, 0));
+const win = (x, f, a = 150, b = 130, y = 120) => { w.add('#b9dcf3', box(x, f * F + y, Z0 + 1, a, b, 4, 0)); w.add('#ffffff', box(x, f * F + y - 7, Z0 + 4, a + 14, 7, 8, 0), box(x, f * F + y + b, Z0 + 3, a + 14, 6, 6, 0), box(x - a / 2 - 3, f * F + y, Z0 + 3, 6, b, 6, 0), box(x + a / 2 + 3, f * F + y, Z0 + 3, 6, b, 6, 0), box(x, f * F + y, Z0 + 3, 5, b, 5, 0)); };
+const lamp = (x, f, a = 150) => w.glow('#fff6d6', box(x, f * F + IN - 5, -20, a, 5, 34, 1));
+for (const [x, f] of [[-1130, 1], [-640, 1], [-300, 1], [-10, 1], [280, 1], [1160, 2]]) win(x, f); for (const [x, f] of [[-1060, 2], [-560, 2], [80, 2], [890, 2], [-1080, 1], [-680, 1], [-180, 1], [200, 1], [660, 1], [1080, 1], [-900, 0], [-130, 0], [520, 0], [1050, 0]]) lamp(x, f);
+const stripe = (x0, x1, f, c) => w.add(c, box((x0 + x1) / 2, f * F + 92, Z0 + 1, x1 - x0, 9, 3, 0)); stripe(X0, -330, 2, '#7fcfc6'); stripe(-330, 480, 2, '#9db1f0'); stripe(480, X1, 2, '#f0a9c0'); stripe(X0, -450, 1, '#f3c98a'); stripe(-450, 430, 1, '#8fc7ea'); stripe(430, X1, 1, '#bda6f0');
+
+/* ── roof ── */
+const RY = 3 * F + 6; w.flat('#7f8fc4', turned([[215, 0], [215, 4]], [-840, RY, 0], [0, 0, 0], 60)); w.flat('#ffffff', turned([[200, 4], [200, 5]], [-840, RY, 0], [0, 0, 0], 60)); w.flat('#7f8fc4', turned([[190, 5], [190, 6]], [-840, RY, 0], [0, 0, 0], 60)); w.flat('#ffffff', place(H(70, 2), [-840, RY + 7, 30], [-90, 0, 0])); w.in([-820, RY + 6, -20], 24, 0.92, () => helicopter(w));
+for (const [x, z] of [[-240, -110], [40, -110]]) { w.add('#e3def1', box(x, RY, z, 190, 84, 130, 5)); w.add(W.dark, turned([[46, 84], [46, 87]], [x - 42, RY, z], [0, 0, 0], 28), turned([[46, 84], [46, 87]], [x + 48, RY, z], [0, 0, 0], 28)); w.add('#a9b9e2', ...[0, 1, 2, 3].map((i) => box(x, RY + 16 + i * 15, z + 66, 160, 6, 3, 1))); }
+for (let i = 0; i < 5; i++) w.add('#4f6fc0', place(box(0, 0, 0, 120, 4, 150, 1), [420 + i * 150, RY + 30, -90], [-24, 0, 0])); w.add('#8fcf9c', box(700, RY, 150, 900, 22, 90, 4)); for (let i = 0; i < 12; i++) bush(w, 300 + i * 74, 150, 0.34 + 0.1 * r(), i, RY + 14, i % 3 === 1 ? '#f2a9c0' : '#7cc79a');
+w.in([X1 + 10, 2 * F + 60, -150], 90, 1, () => { w.add('#5f6ce8', box(0, 0, 9, 150, 150, 12, 10)); w.add('#ffffff', place(H(50, 4), [0, 76, 17])); });
+
+/* ── top floor: operating theatre ── */
+const at = (x, f, z, turn, fn) => w.in([x, f * F + 1.6, z], turn, 1, fn);
+at(-700, 2, 10, 0, () => {
+  shade(w, 0, 0, 260, 150); c1(() => { w.add('#565078', box(0, 0, 0, 60, 14, 66, 4), box(0, 12, 0, 26, 52, 34, 4)); w.add('#3f4a78', box(0, 64, 0, 212, 12, 56, 4)); });
+  w.in([0, 76, 0], 0, 1, () => { patient(w, { open: true }); w.add('#4fb7b0', place(surfaceDrape(), [18, 0, 0])); w.add('#f0c4a0', egg([-4, 21, 0], [15, 5, 12])); }); c2(() => surgicalRobot(w, [-4, 100, 0]));
+});
+function surfaceDrape() { return merge(egg([4, 4, 0], [62, 17, 27]), egg([60, 3, 0], [44, 13, 23]), box(16, -22, 0, 150, 26, 62, 9)); }
+at(-1140, 2, 70, 22, () => { c2(() => surgeonConsole(w)); });
+at(-1118, 2, 128, 202, () => { stool(w, 0, -2); }); someone(w, [-1118, 2 * F + 1.6, 128], 202, { kind: 'scrubs', sit: true, hold: 'desk', i: 0, lean: 9, c: { cap: '#35b3a4' }, detail: 0.8 });
+at(-930, 2, -120, 25, () => c2(() => anaesthesia(w))); { const y = 2 * F; c2(() => { hose(w, [[-885, y + 72, -100], [-860, y + 96, -80], [-820, y + 110, -40], [-782, y + 96, 2]]); hose(w, [[-880, y + 66, -96], [-850, y + 82, -70], [-815, y + 100, -34], [-780, y + 92, 5]]); }); w.add('#bfe0f2', egg([-776, y + 90, 2], [7, 8, 8])); }
+someone(w, [-1012, 2 * F + 1.6, -60], 105, { kind: 'scrubs', hold: 'work', i: 1, hair: 'bun', c: { cap: '#5f8fe0' }, detail: 0.8 }); someone(w, [-600, 2 * F + 1.6, 92], 196, { kind: 'scrubs', hold: 'work', i: 2, c: { cap: '#35b3a4' }, detail: 0.8 });
+c2(() => { opLight(w, 2 * F + IN - 2, [-800, 2 * F + 262, 40], [-845, -40]); opLight(w, 2 * F + IN - 2, [-560, 2 * F + 268, 30], [-520, -50]); });
+at(-430, 2, -70, -24, () => { w.add('#e9e4f6', box(0, 0, 0, 62, 70, 50, 4)); w.add('#c3cbea', box(0, 14, 25, 52, 18, 2, 1), box(0, 40, 25, 52, 18, 2, 1)); w.add('#a9a3c4', rod([0, 70, -8], [0, 116, -8], 3)); w.add(W.ink, box(0, 112, -4, 86, 56, 5, 2)); w.add('#7a2f45', box(0, 116, -1, 79, 48, 1, 0)); w.glow('#f7a08f', egg([-14, 138, 0], [18, 12, 1]), egg([16, 146, 0], [15, 11, 1])); w.glow('#dfe6f5', rod([30, 120, 1], [6, 138, 1], 1.6), rod([-34, 122, 1], [-8, 134, 1], 1.6)); });
+at(-505, 2, 118, 0, () => { shade(w, 0, 0, 90, 60); w.add('#a9a3c4', ...[[-36, -20], [36, -20], [-36, 20], [36, 20]].map(([a, b]) => rod([a, 4, b], [a, 80, b], 1.7)), box(0, 80, 0, 84, 3, 50, 1)); w.add('#4fb7b0', box(0, 82, 0, 80, 2, 46, 0.6)); w.add('#e6e3f2', ...Array.from({ length: 9 }, (_, i) => box(-30 + i * 7.5, 84, -4 + (i % 2) * 5, 2, 1.4, 22 - (i % 3) * 4, 0.6))); w.add('#cfd9ee', turned([[8, 84], [10, 91]], [30, 0, 12], [0, 0, 0], 16)); });
+
+/* ── catheter laboratory ── */
+at(20, 2, 20, 0, () => { shade(w, 0, 0, 280, 130); w.add('#d3cbe8', box(96, 0, 0, 56, 70, 48, 6)); c1(() => { w.add('#3f4a78', box(8, 86, 0, 236, 7, 46, 3)); }); w.in([-4, 93, 0], 0, 1, () => patient(w, { blanket: '#7fa9e6' })); c2(() => cArm(w)); });
+at(95, 2, -140, 0, () => c2(() => { w.in([0, 0, 0], 0, 1, () => { w.add('#a9a3c4', rod([0, 270, -6], [0, IN, -6], 4)); w.add('#e9e4f6', box(0, 170, -10, 196, 104, 10, 4)); w.add('#16132b', box(0, 176, -4, 186, 92, 2, 1)); const V = (pts, q) => w.glow('#ffd9b8', tube(pts.map(([x, y]) => [x, y, -2, q]), 6, 5)); V([[-70, 262], [-62, 240], [-66, 214], [-52, 186]], 2.4); V([[-62, 240], [-42, 226], [-28, 200], [-24, 182]], 1.9); V([[-42, 226], [-30, 230], [-14, 216]], 1.4); V([[-66, 214], [-80, 200], [-82, 184]], 1.4); w.glow('#59e0a4', tube(Array.from({ length: 13 }, (_, i) => [18 + i * 6, 250 + [0, 0, 8, -5, 0, 0][i % 6], -2, 0.9]), 5, 2)); w.glow('#8fd6ff', tube(Array.from({ length: 13 }, (_, i) => [18 + i * 6, 226 + 5 * Math.sin(i * 1.2), -2, 0.9]), 5, 2)); w.glow('#ffd86b', box(36, 188, -3, 40, 10, 1, 0)); }); }));
+someone(w, [-62, 2 * F + 1.6, 122], 172, { kind: 'scrubs', hold: 'work', i: 3, c: { top: '#5f6ce8', legs: '#35b3a4', cap: '#5f6ce8' }, detail: 0.8 }); someone(w, [66, 2 * F + 1.6, 118], 188, { kind: 'scrubs', hold: 'work', i: 4, hair: 'bun', c: { top: '#8763e0', legs: '#35b3a4', cap: '#8763e0' }, detail: 0.8 });
+at(330, 2, -60, -30, () => { w.add(W.white, box(0, 0, 0, 90, 84, 60, 4)); screen(w, -14, 84, -8, 56, 40, 0, -6, '#59e0a4', 0); w.add(W.steel, box(20, 88, 14, 44, 2, 20, 1)); w.add('#e9654f', ...[0, 1, 2].map((i) => box(8 + i * 12, 90, 14, 8, 3, 16, 1))); });
+at(-240, 2, -150, 20, () => { w.add(W.white, box(0, 0, 0, 96, 190, 44, 4)); w.add('#c3cbea', box(-24, 12, 22, 42, 168, 2, 1), box(24, 12, 22, 42, 168, 2, 1)); });
+
+/* ── intensive care ── */
+at(860, 2, -20, 0, () => { shade(w, 0, 0, 240, 120); c1(() => bed(w)); w.in([0, 62, 0], 0, 1, () => { patient(w, { blanket: '#f3b7c9' }); w.add('#bfe0f2', egg([-78, 17, 8], [6, 6, 7])); }); });
+at(700, 2, -110, 30, () => c2(() => ventilator(w))); { const y = 2 * F; c2(() => { hose(w, [[688, y + 82, -94], [700, y + 74, -60], [740, y + 96, -30], [776, y + 86, -14]]); hose(w, [[708, y + 82, -92], [722, y + 82, -56], [752, y + 104, -28], [780, y + 88, -10]]); }); }
+at(1010, 2, -190, 0, () => c2(() => monitor(w, 170, 74, 0))); at(985, 2, -100, 0, () => { drip(w, 0, 0, { tag: T }); drip(w, 46, 14, { tag: T, bag: '#ffe3a8' }); });
+at(1190, 2, 60, -35, () => { shade(w, 0, 0, 70, 60); c3(() => defibrillator(w)); }); someone(w, [900, 2 * F + 1.6, 88], 188, { kind: 'scrubs', hold: 'work', i: 6, hair: 'bun', c: { top: '#e07ba3', legs: '#e07ba3' }, detail: 0.8 }); someone(w, [1080, 2 * F + 1.6, 30], -110, { kind: 'coat', hold: 'tablet', i: 5, c: { top: '#5f8fe0' }, detail: 0.8 });
+w.add('#e9e4f6', box(720, 2 * F + 212, Z0 + 14, 420, 26, 16, 3)); w.add('#1fb0b4', ...[0, 1, 2, 3].map((i) => turned([[6, 0], [6, 4]], [600 + i * 34, 2 * F + 224, Z0 + 23], [90, 0, 0], 14)));
+
+/* ── middle floor: ward ── */
+for (const [x, b, s] of [[-1110, '#a9c8f2', 0], [-790, '#a5dcc4', 1]]) { at(x, 1, -60, 0, () => { shade(w, 0, 0, 230, 110); c1(() => bed(w)); w.in([0, 62, 0], 0, 1, () => patient(w, { blanket: b, hair: s ? '#c9c3cf' : '#4a3027' })); }); }
+at(-980, 1, -140, 0, () => drip(w, 0, 0, { tag: T })); w.add('#f3dcc0', box(-968, F + 1.6, -190, 48, 62, 44, 3)); pot(w, -968, -190, 0.6, F + 64); w.add('#bfe3d6', ...Array.from({ length: 9 }, (_, i) => turned([[7, 0], [7, 210]], [-955 + (i % 2) * 5, F + 90, -10 + i * 13 - 170], [0, 0, 0], 8))); w.add(W.steel, rod([-953, F + 302, -200], [-953, F + 302, -30], 2));
+at(-655, 1, 60, -40, () => { c1(() => walker(w)); }); someone(w, [-672, F + 1.6, 40], 50, { kind: 'plain', hold: 'desk', i: 7, hair: 'short', c: { top: '#a5dcc4', legs: '#a5dcc4', hair: '#c9c3cf' }, detail: 0.8 });
+someone(w, [-1020, F + 1.6, 60], 200, { kind: 'scrubs', hold: 'tablet', i: 2, hair: 'bun', c: { top: '#7fa9e6', legs: '#7fa9e6' }, detail: 0.8 }); at(-1218, 1, 110, 60, () => c1(() => wheelchair(w)));
+at(-520, 1, -110, 0, () => c2(() => { w.add(S0, rod([0, 6, 0], [0, 120, 0], 2.2), ...[0, 72, 144, 216, 288].map((a) => rod([0, 9, 0], [24 * Math.cos(a / 57.3), 6, 24 * Math.sin(a / 57.3)], 1.8)), box(0, 84, 8, 30, 14, 20, 2)); screen(w, 0, 120, 2, 38, 30, 0, -6, '#ffd86b', 2); hose(w, [[0, 96, 18], [14, 70, 24], [4, 54, 26], [8, 86, 20]], 1.4, '#3f3a68'); }));
+
+
+/* ── dialysis ── */
+for (const [i, x] of [-320, -30, 260].entries()) { at(x, 1, -70, 0, () => { recliner(w, ['#7fa9e6', '#8fd0c4', '#c3aef0'][i]); }); someone(w, [x, F + 1.6, -72], 0, { kind: 'plain', sit: true, hold: 'lap', i: i + 2, lean: -5, hair: ['short', 'bob', 'short'][i], c: { top: ['#f3b7c9', '#ffd79a', '#bcd9f5'][i], hair: ['#c9c3cf', '#4a3027', '#8a8494'][i] }, detail: 0.8 });
+  at(x + 98, 1, -100, 0, () => { c2(() => dialysisMachine(w)); const q = (o, c) => w.add(c, tube([[-70, 66 + o * 3, 34, 1.7], [-48, 48 + o * 8, 46, 1.7], [-18, 60 + o * 10, 34, 1.7], [-6, 78, 22, 1.7]], 8, 8)); q(0, '#d9364f'); q(1, '#3f6fd6'); }); }
+someone(w, [112, F + 1.6, 78], 190, { kind: 'scrubs', hold: 'tablet', i: 4, hair: 'bob', c: { top: '#1fb0b4', legs: '#1fb0b4' }, detail: 0.8 });
+w.add('#c9d9ee', box(-400, F + 230, Z0 + 16, 60, 40, 24, 4)); pipe(w, '#8fc7ea', [[-440, F + 40, Z0 + 10], [420, F + 40, Z0 + 10]], 4);
+
+/* ── laboratory ── */
+at(690, 1, -60, 0, () => { c1(() => analyser(w)); c2(() => { bloodTubes(w, 40, 79, 40, 10, 1); bloodTubes(w, 100, 79, 40, 8, 1); }); });
+w.in([0, F + 1.6, 0], 0, 1, () => { bench(w, 1080, -180, 400, 74); microscope(w, 960, 91, -170, 0, 1.25); w.in([1062, 91, -178], 0, 1, () => c1(() => centrifuge(w))); screen(w, 1160, 91, -186, 62, 46, 0, -6, '#8fd6ff', 1); c2(() => bloodTubes(w, 1235, 91, -165, 8, 3)); bench(w, 1100, 60, 300, 70, 180); flask(w, 1010, 91, 56, '#c9a7f2', 1.4); flask(w, 1042, 91, 62, '#8fc7f2', 1.4); for (const [i, c] of ['#e0567c', '#ffcf87', '#59b98a', '#5f8fe0'].entries()) bottle(w, 1090 + i * 17, 91, 50, c, 1.1); w.in([1210, 91, 60], 180, 1, () => microscope(w, 0, 0, 0, 0, 1.25)); w.add('#e9e4f6', box(480, 0, -190, 78, 206, 70, 5)); w.glass('#bfe0f2', 0.4, box(480, 20, -154, 62, 170, 2, 1)); w.add('#8fc7f2', ...[40, 84, 128].map((y) => box(480, y, -158, 58, 26, 4, 1))); });
+someone(w, [850, F + 1.6, 40], 205, { kind: 'coat', hold: 'work', i: 1, hair: 'bun', c: { top: '#8763e0' }, detail: 0.8 }); someone(w, [965, F + 1.6, -98], 180, { kind: 'coat', hold: 'work', i: 4, c: { top: '#1fb0b4' }, detail: 0.8 });
+
+/* ── ground floor: imaging ── */
+at(-880, 0, -80, 34, () => c2(() => ctMachine(w))); at(-1180, 0, 90, 60, () => { bench(w, 0, 0, 150, 56); screen(w, -26, 91, -6, 54, 40, 0, -6, '#8fd6ff', 1); screen(w, 32, 91, -6, 54, 40, 0, -6, '#59e0a4', 2); }); someone(w, [-1130, 1.6, 122], 235, { kind: 'coat', hold: 'work', i: 0, c: { top: '#56ad48' }, detail: 0.8 });
+w.add('#ffd24d', place(prism([[0, 0], [40, 0], [20, 35]], 3), [-1210, 200, Z0 + 4])); w.add('#3b3158', place(turned([[4, 0], [4, 1]], [0, 0, 0], [90, 0, 0], 12), [-1190, 211, Z0 + 6.5]), ...[90, 210, 330].map((a) => place(prism([[-3.4, 5], [3.4, 5], [6, 11], [-6, 11]], 1), [-1190, 211, Z0 + 7], [0, 0, a - 90]))); // radiation sign
+w.add('#f0c48f', ...Array.from({ length: 7 }, (_, i) => box(-502 + i * 0, 60 + i * 34, -200 + i * 0, 4, 20, 90, 0))); at(-130, 0, -70, 34, () => c2(() => mriMachine(w))); someone(w, [120, 1.6, 100], 205, { kind: 'scrubs', hold: 'tablet', i: 3, hair: 'bob', c: { top: '#8763e0', legs: '#8763e0' }, detail: 0.8 }); w.add('#5f6ce8', place(box(0, 0, 0, 46, 46, 3, 6), [170, 190, Z0 + 4])); w.add('#ffffff', place(tube(Array.from({ length: 13 }, (_, i) => [13 * Math.cos((i / 12) * Math.PI), 13 * Math.sin((i / 12) * Math.PI), 0, 4]), 8, 3), [170, 214, Z0 + 7]), box(157, 200, Z0 + 7, 8, 14, 3, 0), box(183, 200, Z0 + 7, 8, 14, 3, 0)); // magnet sign
+w.add('#8fd0f0', box(-130, 150, Z0 + 2, 300, 130, 3, 2)); w.add('#eaf6fd', egg([-200, 230, Z0 + 5], [40, 13, 3]), egg([-70, 252, Z0 + 5], [34, 10, 3]), egg([-20, 210, Z0 + 5], [26, 8, 3])); 
+
+/* ── clinic and lobby ── */
+at(470, 0, -110, 0, () => { shade(w, 0, 0, 200, 90); c1(() => { w.add('#c3aef0', box(0, 56, 0, 190, 12, 64, 5)); w.add(W.steel, ...[-80, 80].flatMap((x) => [-24, 24].map((z) => rod([x, 0, z], [x, 56, z], 2.4)))); }); w.in([0, 68, 0], 0, 1, () => patient(w, { blanket: '#f7d9e4', hair: '#4a3027' })); }); at(420, 0, 20, -38, () => c2(() => ultrasound(w))); someone(w, [530, 1.6, -10], 196, { kind: 'coat', hold: 'work', i: 5, c: { top: '#e07ba3' }, detail: 0.8 });
+w.add('#f4f0fb', box(690, 0, -130, 10, 190, 250, 0)); at(980, 0, -150, 0, () => { w.add('#fbf6ff', box(0, 0, 0, 260, 104, 60, 6)); w.add('#e0a96d', box(0, 104, 4, 276, 7, 74, 3)); w.add('#8763e0', box(0, 40, 31, 262, 10, 2, 0)); screen(w, 60, 111, -4, 46, 34, 180, -4); }); someone(w, [950, 1.6, -205], 0, { kind: 'scrubs', hold: 'work', i: 6, hair: 'bob', c: { top: '#8763e0', legs: '#8763e0' }, detail: 0.8 });
+w.in([770, 130, Z0 + 10], 0, 1, () => c3(() => aed(w))); at(840, 0, 90, 60, () => c1(() => wheelchair(w))); someone(w, [842, 7, 92], 60, { kind: 'plain', sit: true, hold: 'lap', i: 8, hair: 'short', c: { top: '#ffd79a', hair: '#c9c3cf' }, detail: 0.8 }); someone(w, [768, 1.6, 48], 60, { kind: 'plain', hold: 'push', i: 9, hair: 'long', c: { top: '#e9654f' }, detail: 0.8 });
+someone(w, [1050, 1.6, -40], 190, { kind: 'plain', hold: 'rest', i: 1, hair: 'bob', c: { top: '#35b3a4' }, detail: 0.8 }); pot(w, 1230, -200, 1.4, 1.6); pot(w, 725, 150, 1, 1.6); w.add('#7fa9e6', box(1190, 1.6, 0, 60, 40, 150, 6), box(1216, 1.6, 0, 14, 82, 150, 6));
+w.in([850, 262, Z1 - 6], 0, 1, () => {}); w.add('#ffffff', box(1500, 236, 60, 380, 18, 420, 4)); w.add('#5f6ce8', box(1500, 254, 60, 384, 6, 424, 2)); w.add(W.steel, rod([1668, 0, 240], [1668, 236, 240], 7), rod([1668, 0, -120], [1668, 236, -120], 7));
+w.in([1500, 0, 110], -90, 1, () => ambulance(w));
+
+const only = (...t) => (tags) => tags.some((x) => t.includes(x));
+const dark = { '#dcefd9': '#17242a', '#ebe6f3': '#2c2946', '#f6f2fb': '#3a3557', '#ffffff': '#a9a3cf', '#f7eff6': '#2f2a49', '#f0f1fb': '#2a2c4e', '#fbf3ec': '#352b46', '#eef6f6': '#283350', '#f6f0fa': '#302a4e', '#e2d6ee': '#3b3560', '#cfdcf2': '#334067', '#f0dccb': '#443552', '#cfe6e2': '#2e4458', '#ecd3e2': '#453458', '#bcd9f0': '#3c4a78',
+  '#f4faf9': '#46667a', '#fdf7f0': '#5c5272', '#f7f5fd': '#4a5688', '#fbf9ff': '#7c74ac', '#f4f0fb': '#635c92', '#cfc6e4': '#4a4470', '#c9e9e6': '#1f6a70', '#d3dcfa': '#38489a', '#f8d9e4': '#8a3f68', '#fbe7c8': '#83603c', '#d2e9f8': '#28608f', '#e4dafa': '#5b429a', '#d8ecd6': '#35704f', '#d9d6f8': '#4a3f96', '#f6eee4': '#6f5a5c', '#d9e6f2': '#3b4a72', '#efeaf8': '#5b548a', '#f4f1fb': '#bdb8e0', '#e9e4f6': '#8f88bd', '#f6f3fc': '#d9d6f2' };
+export const RECT = { all: [-20, -120, 1240, 920], c1: [20, 260, 1080, 330], c3: [425, 90, 730, 330], or: [40, 45, 460, 300], img: [40, 415, 680, 270], dia: [330, 215, 480, 320] };
+const S2 = (id, rect, px, o = {}) => w.view(id, CAM, rect, px, { dark, ...o });
+await w.save([S2('hosp-all', RECT.all, 2200, { lines: 0.85 }), S2('hosp-c1', RECT.c1, 1800, { show: only('c1') }), S2('hosp-c2', RECT.all, 2200, { show: only('c2'), lines: 0.85 }), S2('hosp-c3', RECT.c3, 1500, { show: only('c3') }), S2('hosp-floor', RECT.c1, 1900), S2('hosp-heart', RECT.c3, 1800), S2('hosp-or', RECT.or, 1700), S2('hosp-img', RECT.img, 1800), S2('hosp-dia', RECT.dia, 1700)]);
+for (const [n, p] of Object.entries({ or: [-700, 860, 10], cath: [20, 860, 20], icu: [860, 830, -20], ward: [-900, 440, -60], dia: [0, 460, -70], lab: [800, 460, -60], ct: [-880, 110, -80], mri: [-130, 110, -70], clinic: [470, 80, -110], lobby: [980, 100, -100], aed: [770, 150, -250], defib: [1190, 830, 60], amb: [1500, 120, 110], topL: [-1300, 1110, -260], topR: [1300, 1110, 260], botL: [-1300, 0, 260], botR: [1300, 0, 260] })) console.log(n, CAM.to(...p).map(Math.round).join(','));

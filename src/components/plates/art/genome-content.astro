@@ -1,0 +1,202 @@
+---
+/**
+ * 31 億個字母裡有什麼: the whole human genome as one string of 3,117 beads (1 bead = 1 million letters, T2T-CHM13v2.0),
+ * coiled in an opened nucleus and sorted by content, so every ring has its true share. From the nucleus one real gene
+ * (CFTR, 188,641 letters) is pulled out at a larger scale. Later steps recolour the string, lay it out as the 24
+ * chromosomes, and zoom out until other species' genomes, coiled at the same scale, come into view.
+ * Sculpted parts: scripts/illustrations/shapes/genome.mjs and species.mjs. The spiral and the path of the gene are the
+ * same formulas as there. Labels: a `show` list with the extra token "n" exists only on phones, `narrow: ''` only wide.
+ */
+import Stage, { type StageLabel } from '../Stage.astro';
+import { organ, seeded } from '../library';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+const f = (n: number) => +n.toFixed(1), TAU = Math.PI * 2;
+// ── the coil ──
+const Q = 8.8, CX = 341, CY = 333; // bead spacing, middle of the coil
+const radius = (mb: number) => Q * Math.sqrt(mb / Math.PI);
+const bead = (k: number): [number, number] => { const r = radius(k + 0.5), a = Math.sqrt(2 * TAU * (k + 0.5)); return [CX + r * Math.cos(a), CY + r * Math.sin(a)]; };
+const coil = (from: number, to: number) => {
+  const a = Math.sqrt(2 * TAU * (from + 0.5)), b = Math.sqrt(2 * TAU * (to - 0.5)), n = Math.ceil((b - a) / 1.65), p = (t: number) => [CX + (Q * t / TAU) * Math.cos(t), CY + (Q * t / TAU) * Math.sin(t)] as const;
+  let d = `M${p(a).map(f).join(' ')}`;
+  for (let i = 1; i <= n; i++) { const t = a + ((b - a) * i) / n, r = f((Q * (t - (b - a) / n / 2)) / TAU); d += `A${r} ${r} 0 0 1 ${p(t).map(f).join(' ')}`; }
+  return d;
+};
+const layers = (id: string) => ['0', '1', '2', '3'].map((l) => `<use href="#${id}" class="gc__l${l}"/>`).join('');
+const run = (id: string, cls: string, from: number, to: number) => `<g class="gc__b gc__b--${cls}"><path id="${id}" d="${coil(from, to)}"/>${layers(id)}</g>`;
+// shares of 3,117 beads. By gene (ENCODE 2012): coding 1.22%, all exons 2.94%, protein genes 39.54%.
+// By origin (RepeatMasker on T2T-CHM13v2.0): LINE 20.71, SINE 12.91, LTR 8.73, DNA 3.50, other repeats 8.60, the rest 45.55%.
+const few = (id: string, cls: string, from: number, to: number) => `<g class="gc__b gc__b--${cls} gc__b--dots"><path id="${id}" d="${Array.from({ length: to - from }, (_, i) => `M${bead(from + i).map(f).join(' ')}h.01`).join('')}"/>${layers(id)}</g>`;
+const CORE = 92, heart = few('gc-code', 'code', 0, 38) + few('gc-utr', 'utr', 38, CORE), byGene = run('gc-int', 'int', CORE, 1232) + run('gc-far', 'far', 1232, 3117);
+const byOrigin = run('gc-uni', 'int', CORE, 1420) + run('gc-sat', 'sat', 1420, 1688) + run('gc-dna', 'dna', 1688, 1797) + run('gc-ltr', 'ltr', 1797, 2069) + run('gc-sin', 'sin', 2069, 2471) + run('gc-lin', 'lin', 2471, 3117);
+const rnd = seeded(41), lamps = Array.from({ length: 246 }, () => bead(40 + Math.floor(rnd() * 3070))).map(([x, y]) => `M${Math.round(x)} ${Math.round(y)}h.01`).join('');
+
+// ── the gene: eight passes joined by half circles, letters to scale along the path ──
+const GENE = 188641, P: [number, number][] = [];
+for (let i = 0; i < 8; i++) {
+  const s = i % 2 ? -1 : 1;
+  for (let t = 0; t < 200; t++) { const u = t / 200; P.push([s > 0 ? 748 + 394 * u : 1142 - 394 * u, 52 + 78 * i + 8 * Math.sin(TAU * u) * Math.sin(Math.PI * u)]); }
+  if (i < 7) for (let t = 0; t < 60; t++) { const a = (t / 60) * Math.PI; P.push([(s > 0 ? 1142 : 748) + s * 39 * Math.sin(a), 52 + 78 * i + 39 - 39 * Math.cos(a)]); }
+}
+P.push([748, 598]);
+const S = [0]; P.forEach((p, i) => { if (i) S.push(S[i - 1]! + Math.hypot(p[0] - P[i - 1]![0], p[1] - P[i - 1]![1])); });
+const LEN = S.at(-1)!, geneAt = (bp: number): [number, number] => { const s = (bp / GENE) * LEN; let i = S.findIndex((v) => v >= s); i = Math.max(1, i); const t = (s - S[i - 1]!) / (S[i]! - S[i - 1]!); return [f(P[i - 1]![0] + (P[i]![0] - P[i - 1]![0]) * t), f(P[i - 1]![1] + (P[i]![1] - P[i - 1]![1]) * t)]; };
+const track = 'M' + P.filter((_, i) => i % 6 === 0 || i === P.length - 1).map((p) => p.map(f).join(' ')).join('L');
+// exons of NM_000492.4 and the ENCODE candidate switches inside the gene, counted from its first letter
+const EXONS = [[0, 123], [24228, 24339], [29009, 29118], [50874, 51090], [54251, 54341], [55223, 55387], [56523, 56649], [60075, 60322], [61991, 62084], [68616, 68799], [79439, 79631], [107714, 107809], [110328, 110415], [111909, 112633], [114905, 115034], [122801, 122839], [123507, 123758], [126649, 126729], [130494, 130645], [131556, 131784], [134588, 134689], [147497, 147746], [162413, 162569], [172817, 172907], [184663, 184836], [185434, 185540], [186883, 188641]] as const;
+const SWITCHES = [[0, 13], [1002, 1307], [5194, 5544], [9950, 10232], [15097, 15571], [25372, 25718], [29742, 29951], [42153, 42323], [50936, 51137], [55211, 55382], [57841, 58098], [63720, 64034], [84062, 84407], [92831, 93424], [102243, 102591], [108442, 109051], [110806, 111021], [112081, 112309], [114101, 114388], [117763, 118105], [120375, 120660], [136656, 137003], [138575, 138767], [150483, 150817], [151146, 151473], [165447, 166027], [166312, 166660], [168257, 168525], [173325, 173647], [176814, 177154], [179531, 179734], [181372, 181650], [182891, 183141], [185397, 185737], [186055, 186400]] as const;
+/** a veil over everything but the listed stretches */
+const veil = (keep: readonly (readonly [number, number])[], show: string) => { let last = 0; const d: number[] = []; for (const [a, b] of keep) { d.push(f(((a - last) / GENE) * LEN), f(((b - a) / GENE) * LEN)); last = b; } return `<use href="#gc-track" class="gc__veil" data-show="${show}" style="stroke-dasharray:${d.join(' ')} 9999"/>`; };
+const lampAt = ([a, b]: readonly [number, number]) => { const [x, y] = geneAt((a + b) / 2); return `M${x} ${y - 21}h.01`; };
+const start = geneAt(0), far = geneAt(110914);
+const arc = (d: string, cls = '') => `<path d="${d}" class="gc__flow0 ${cls}"/><path d="${d}" class="gc__flow ${cls}"/>`;
+
+// ── the 24 chromosomes, four beads a row, first letter at the top; new since 2022: UCSC hgUnique, bins at least half new ──
+const CHR: [id: string, beads: number, fresh: [number, number][]][] = [['1', 248, [[122, 141]]], ['2', 243, [[89, 89], [91, 94]]], ['3', 201, [[91, 95]]], ['4', 194, [[49, 54]]], ['5', 182, [[47, 50]]], ['6', 172, [[58, 60]]], ['7', 161, [[58, 58], [60, 63]]], ['8', 146, [[44, 45], [86, 86]]], ['9', 151, [[41, 41], [45, 46], [48, 77]]], ['10', 135, [[40, 42]]], ['11', 135, [[51, 53]]], ['12', 133, [[35, 36]]], ['13', 114, [[0, 17]]], ['14', 101, [[0, 12]]], ['15', 100, [[0, 17]]], ['16', 96, [[34, 34], [36, 37], [40, 51]]], ['17', 84, [[22, 27]]], ['18', 81, [[16, 20]]], ['19', 62, [[25, 29]]], ['20', 66, [[26, 29], [32, 32]]], ['21', 45, [[0, 8], [10, 10]]], ['22', 51, [[0, 15]]], ['X', 154, [[58, 60]]], ['Y', 62, [[9, 9], [12, 12], [27, 61]]]];
+const CEN: Record<string, number> = { '1': 124, '2': 94, '3': 94, '4': 52, '5': 48, '6': 60, '7': 62, '8': 45, '9': 46, '10': 41, '11': 53, '12': 36, '13': 17, '14': 11, '15': 17, '16': 37, '17': 26, '18': 18, '19': 28, '20': 28, '21': 11, '22': 14, X: 59, Y: 11 };
+const FLOOR = 1378, colX = (i: number) => 27 + i * 49;
+/** beads per row: two at both tips and at the centromere, four elsewhere */
+const plan = (id: string, n: number) => { const R: number[] = [2]; let k = 2, pinched = false; while (k < n) { const w = !pinched && k + 4 > CEN[id]! ? 2 : Math.min(4, n - k); if (w === 2 && !pinched && k + 4 > CEN[id]!) pinched = true; R.push(w); k += w; } return R; };
+const column = (i: number) => {
+  const [id, n, fresh] = CHR[i]!, R = plan(id, n), y0 = FLOOR - R.length * Q, spot: string[] = [];
+  let d = '', k = 0;
+  R.forEach((w, r) => { const x = f(colX(i) + ((4 - w) / 2) * Q), y = f(y0 + r * Q); d += `M${x} ${y}h${w > 1 ? f((w - 1) * Q + 0.1) : 0.01}`; for (let c = 0; c < w; c++, k++) if (fresh.some(([a, b]) => k >= a && k <= b)) spot.push(`M${f(x + c * Q)} ${y}h.01`); });
+  return `<g class="gc__b gc__b--int"><path id="gc-c${i}" d="${d}"/>${layers(`gc-c${i}`)}</g><g class="gc__b gc__b--new" style="--i:${i}"><path id="gc-n${i}" d="${spot.join('')}"/>${layers(`gc-n${i}`)}</g>`;
+};
+// the five chromosomes whose whole short arm was missing, sculpted (sheet of chromosome-map, 28 megabases a slot)
+const ACX = (i: number) => 642 + i * 69;
+const ACRO = ([[0, 114.4, 17.7], [1, 107, 17.2], [2, 102, 19], [8, 46.7, 12], [9, 50.8, 15]] as const).map(([slot, len, cen], i) => `<g transform="translate(${ACX(i)} ${f(796 + cen * 2.4)}) scale(2.4)"><svg x="-14" y="${f(-cen - 1.6)}" width="28" height="${f(len + 3.2)}" viewBox="${slot * 28} ${f(-cen - 1.6)} 28 ${f(len + 3.2)}"><g transform="translate(140 30)">${organ('karyotype-c', 0, 0, 280)}</g></svg><rect x="-14.500" y="${f(-cen - 3)}" width="29" height="${f(cen + 3)}" rx="7" class="gc__arm"/></g>`).join('');
+const cols = (a: number, b: number, cls: string) => `<g class="gc__cols ${cls}">${Array.from({ length: b - a }, (_, i) => column(a + i)).join('')}</g>`;
+
+// ── other species at the scale of the coil (NCBI assemblies; the fork fern was weighed, not read) ──
+const disc = (x: number, y: number, mb: number, pitch: number) => { const r = f(radius(mb)); return `<g class="gc__disc"><circle cx="${x}" cy="${y}" r="${r}" class="gc__d0"/>${pitch ? `<circle cx="${x}" cy="${y}" r="${r}" fill="url(#gc-groove)"/><circle cx="${x}" cy="${y}" r="${r}" fill="url(#gc-light)"/>` : ''}</g>`; };
+const smalls = (x: number, y: number, dy: number, dx: number, z: number, cls: string) => `<g class="${cls}">${disc(x, y, 143.7, 0)}${organ('species-fly', x + dx, y, 520 * z)}${disc(x, y + dy, 12.07, 0)}${organ('species-yeast', x + dx, y + dy, 300 * z)}${disc(x, y + 2 * dy, 4.64, 0)}${organ('bacterium', x + dx, y + 2 * dy, 470 * z)}</g>`;
+const world = `<g class="gc__world"><defs><radialGradient id="gc-groove" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="58" spreadMethod="repeat"><stop offset="0" class="gc__g1"/><stop offset=".5" class="gc__g2"/><stop offset="1" class="gc__g1"/></radialGradient><radialGradient id="gc-light" cx=".34" cy=".28" r=".85"><stop offset="0" class="gc__h1"/><stop offset=".55" class="gc__h2"/><stop offset="1" class="gc__h3"/></radialGradient></defs>
+<g class="gc__lung"><g transform="translate(-1583 338)">${disc(0, 0, 87219, 1)}${organ('species-lungfish', 0, 40, 2420)}</g></g>
+<g class="gc__fern"><g transform="translate(2796 338)">${disc(0, 0, 160450, 1)}${organ('species-fern', -40, -220, 2300)}</g></g>
+<g class="gc__wheat"><g transform="translate(180 -1170)">${disc(0, 0, 14567, 1)}${organ('species-wheat', 40, 0, 500)}</g></g>
+${smalls(-170, 1020, 480, 330, 1, 'gc__small-w')}${smalls(-2150, 1450, 900, 640, 1.9, 'gc__small-n')}</g>`;
+
+const er = [0, 1, 2, 3].map((i) => { const r = 338 + i * 13, a = 1.05 + i * 0.05, b = 5.2 - i * 0.12; let d = ''; for (let k = 0; k <= 60; k++) { const t = 0.35 + a + ((b - a) * k) / 60, q = r + 4 * Math.sin(t * 9 + i); d += `${k ? 'L' : 'M'}${f(345 + q * Math.cos(t))} ${f(338 + q * Math.sin(t))}`; } return `<path d="${d}"/>`; }).join('');
+const dots = Array.from({ length: 150 }, () => { const x = rnd() * 1200, y = rnd() * 675; return Math.hypot(x - 345, y - 338) > 340 && Math.hypot(x - 345, y - 338) < 420 ? `M${f(x)} ${f(y)}h.01` : ''; }).join('');
+const art = `<g class="gc__home"><g class="gc__er">${er}<path d="${dots}" class="gc__ribo"/></g>
+<g class="gc__shell">${organ('nucleus-open', 345, 338, 670)}</g>
+<g data-show="0 1 2 4 5 6">${byGene}</g><g data-show="3">${byOrigin}</g>
+${heart}<g data-show="1">${organ('genome-core', CX, CY, f(260 * Q / 8.955))}</g>
+<g data-show="4" class="gc__lamps"><path d="${lamps}" class="gc__lamp0"/><path d="${lamps}" class="gc__lamp"/></g>
+<g class="gc__gene">${organ('gene-cftr', 920, 333.5, 570)}<defs><path id="gc-track" d="${track}"/></defs>${veil(EXONS, '2')}${veil(SWITCHES, '4')}
+<g data-show="4"><path d="${SWITCHES.map(lampAt).join('')}" class="gc__sw0"/><path d="${SWITCHES.map(lampAt).join('')}" class="gc__sw"/>${arc(`M${far[0]} ${far[1] - 24}C${far[0] - 10} 250 640 330 676 200S716 96 ${start[0] - 6} 78`)}</g>
+<g data-show="3">${arc('M722 172C650 190 664 300 720 316S846 330 884 340', 'gc__rna')}${arc('M960 506C960 452 1040 430 1100 400', 'gc__rna')}</g></g>
+<g class="gc__floor">${cols(0, 8, 'gc__cols-a')}${cols(8, 16, 'gc__cols-b')}${cols(16, 24, 'gc__cols-c')}<g class="gc__acro">${ACRO}</g></g></g>${world}`;
+
+const chrNames = (n: boolean): StageLabel[] => CHR.map(([id], i) => ({ at: [colX(i) + 13.2 - (n && i > 15 ? 392 : 0), FLOOR - 2 - (n && i > 15 ? 394 : 0)] as const, t: id, side: 'b' as const, show: n ? '5 n' : '5', narrow: n ? undefined : '' }));
+const labels: StageLabel[] = [
+  { at: [341, 574], t: '一顆珠子＝100 萬個字母', s: '3,117 顆就是全部', side: 'c', look: 'chip', show: '0', w: 15, narrow: '' },
+  { at: [341, 584], t: '一顆珠子＝100 萬個字母', side: 'c', look: 'chip', show: '0 n', w: 15 },
+  { at: [341, 104], t: '蛋白質基因之外 60%', side: 'c', look: 'chip', show: '0', w: 14 },
+  { at: [341, 196], t: '內含子 37%', side: 'c', look: 'chip', show: '0', w: 10 },
+  { at: [341, 392], to: [341, 346], t: '蛋白質的指令 1.2%', s: '只有中間這 38 顆', side: 'b', look: 'chip', show: '0', w: 13, narrow: '' },
+  { at: [341, 392], to: [341, 346], t: '蛋白質的指令 1.2%', side: 'b', look: 'chip', show: '0 n', w: 13 },
+  { at: [945, 652], t: '抽一段放大看：CFTR 基因', side: 'c', look: 'chip', show: '0', w: 16, narrow: '' },
+  { at: [402, 308], to: [366, 322], t: '蛋白質的指令 1.2%', s: '38 顆珠子', side: 'r', look: 'chip', show: '1', w: 13, narrow: '' },
+  { at: [286, 366], to: [306, 354], t: '外顯子的其他部分 1.7%', s: '抄成 RNA，但不翻譯', side: 'l', look: 'chip', show: '1', w: 11.5, narrow: '' },
+  { at: [341, 270], to: [341, 312], t: '蛋白質的指令 1.2%', side: 't', look: 'chip', show: '1 n', w: 13 },
+  { at: [341, 394], to: [341, 374], t: '外顯子的其他部分 1.7%', side: 'b', look: 'chip', show: '1 n', w: 16 },
+  { at: [1010, 90], to: geneAt(24284), t: '外顯子', s: '留下來的段落，共 27 段', side: 'l', look: 'chip', show: '2', w: 14, narrow: '' },
+  { at: [900, 247], t: '內含子', s: '剪掉的段落，占 97%', side: 'c', look: 'chip', show: '2', w: 14, narrow: '' },
+  { at: [1020, 91], to: geneAt(24284), t: '外顯子：留下 27 段', side: 'l', look: 'chip', show: '2 n', w: 14 },
+  { at: [930, 247], t: '內含子：剪掉的 97%', side: 'c', look: 'chip', show: '2 n', w: 14 },
+  { at: [341, 230], t: '重複序列 54%', s: '一半以上', side: 'c', look: 'chip', show: '3', w: 10 },
+  { at: [268, 420], to: [150, 512], t: 'LINE 21%', s: '長型跳躍元素', side: 'c', look: 'chip', show: '3', w: 8, narrow: '' },
+  { at: [414, 420], to: [508, 500], t: 'SINE 13%', s: '短型跳躍元素', side: 'c', look: 'chip', show: '3', w: 8, narrow: '' },
+  { at: [262, 420], to: [150, 512], t: 'LINE 21%', side: 'c', look: 'chip', show: '3 n', w: 8 },
+  { at: [420, 420], to: [508, 500], t: 'SINE 13%', side: 'c', look: 'chip', show: '3 n', w: 8 },
+  { at: [905, 325], t: '抄成 RNA，再貼到別處', side: 'c', look: 'chip', show: '3', w: 15, narrow: '' },
+  { at: [796, 88], to: [752, 70], t: '啟動子：基因的總開關', side: 'r', look: 'chip', show: '4', w: 14, atNarrow: [790, 90] },
+  { at: [far[0] + 12, 318], to: [far[0], far[1] - 22], t: '增強子：11 萬個字母外', side: 'r', look: 'chip', show: '4', w: 14, narrow: '' },
+  { at: [900, 440], to: [far[0], far[1] - 22], t: '增強子', s: '在 11 萬個字母以外', side: 'b', look: 'chip', show: '4 n', w: 12 },
+  ...chrNames(false), ...chrNames(true),
+  { at: [972, 808], t: '最後補完的 8%', s: '幾乎都是重複序列，舊機器拼不起來', side: 'r', look: 'big', show: '5', w: 11, narrow: '' },
+  { at: [972, 960], to: [935, 824], t: '五條染色體的短臂', s: '2022 年以前整段空白', side: 'r', show: '5', w: 12, narrow: '' },
+  ...([[114.4, '13'], [107, '14'], [102, '15'], [46.7, '21'], [50.8, '22']] as const).map(([len, t], i): StageLabel => ({ at: [ACX(i), 800 + len * 2.4], t, side: 'b', show: '5', narrow: '' })),
+  { at: [40, 676], t: '最後補完的 8%', s: '幾乎都是重複序列', side: 'r', look: 'big', show: '5 n', w: 13 },
+  { at: [341, -20], t: '人', s: '31 億', side: 't', show: '6', w: 8, narrow: '' },
+  { at: [700, -80], t: '人', s: '31 億', side: 'r', show: '6 n', w: 8 },
+  { at: [2796, 1880], t: '叉蕨 1,604 億', s: '目前已知最大，人的 50 多倍', side: 'c', look: 'chip', show: '6', w: 16, atNarrow: [2050, 3420] },
+  { at: [-1583, 960], t: '南美肺魚 872 億', side: 'c', look: 'chip', show: '6', w: 12, atNarrow: [-990, -260] },
+  { at: [810, -1200], t: '小麥', s: '146 億', side: 'r', show: '6', w: 8, narrow: '' },
+  { at: [2100, -520], t: '小麥 146 億', side: 'b', show: '6 n', w: 10 },
+  ...([['果蠅', '1.4 億'], ['酵母菌', '1,207 萬'], ['大腸桿菌', '464 萬']] as const).flatMap(([t, n], i): StageLabel[] => [{ at: [430, 1000 + 480 * i], t, s: n, side: 'r', show: '6', w: 12, narrow: '' }, { at: [-960, 1420 + 900 * i], t, s: n, side: 'r', show: '6 n', w: 6 }]),
+];
+const wide = [[0, 0, 1200], [233, 272, 216], [600, -6, 600], [0, 0, 1200], [480, -10, 720], [0, 744, 1200], [-3159, -1927, 8054]] as const;
+const narrow = [[10, 3, 670], [246, 238, 190], [640, 0, 560], [10, 3, 670], [630, -10, 580], [0, 626, 806], [-2500, -2480, 6600]] as const;
+---
+
+<Stage id="genome-content" cams={wide} camsNarrow={narrow} labels={labels}>
+  <Fragment set:html={art} />
+</Stage>
+<style is:inline>
+  .stage--genome-content { background: var(--plate-bg); }
+  .stage--genome-content .stage__lab b { text-wrap: balance; }
+  .gc__b path[id] { fill: none; stroke: none; }
+  .gc__l0, .gc__l1, .gc__l2, .gc__l3 { fill: none; stroke-linecap: round; stroke-dasharray: 0 8.8; }
+  .gc__b path[id] { stroke: inherit; }
+  .gc__b { --k: var(--hue-research-tools); }
+  .gc__l0 { stroke: color-mix(in oklab, var(--k) 45%, var(--art-ink)); stroke-width: 8.8; transform: translate(0.7px, 0.9px); }
+  .gc__l1 { stroke: var(--k); stroke-width: 7.9; }
+  .gc__l2 { stroke: color-mix(in oklab, var(--k) 62%, #fff); stroke-width: 4.2; transform: translate(-1.1px, -1.3px); }
+  .gc__l3 { stroke: #fff; stroke-width: 1.5; transform: translate(-1.6px, -1.9px); opacity: 0.85; }
+  .gc__b--int { --k: color-mix(in oklab, var(--hue-research-tools) 78%, #fff); }
+  .gc__b--far { --k: color-mix(in oklab, var(--hue-drug-discovery) 24%, color-mix(in oklab, var(--art-metal) 40%, var(--art-paper))); }
+  .gc__b--code { --k: var(--art-glow); }
+  .gc__b--utr { --k: var(--hue-payers); }
+  .gc__b--lin { --k: var(--hue-cdmo); }
+  .gc__b--sin { --k: var(--hue-generics-biosimilars); }
+  .gc__b--ltr { --k: var(--hue-diagnostics-imaging); }
+  .gc__b--dna { --k: var(--hue-clinical-cro); }
+  .gc__b--sat { --k: #e58fbe; }
+  .gc__b--new { --k: var(--art-glow); }
+  :is(.gc__b--new, .gc__b--dots) use { stroke-dasharray: none; }
+  .gc__lamp0, .gc__lamp, .gc__sw0, .gc__sw { fill: none; stroke-linecap: round; }
+  .gc__lamp0 { stroke: var(--art-ink); stroke-width: 8.6; }
+  .gc__lamp { stroke: var(--art-glow); stroke-width: 6; }
+  .gc__sw0 { stroke: var(--art-ink); stroke-width: 12; }
+  .gc__sw { stroke: var(--art-glow); stroke-width: 8.5; }
+  .gc__veil { fill: none; stroke: var(--plate-bg); stroke-width: 40; opacity: 0.62; }
+  .gc__flow, .gc__flow0 { fill: none; stroke-linecap: round; stroke-dasharray: 0.1 9; stroke: var(--art-glow); stroke-width: 4.6; }
+  .gc__flow0 { stroke: var(--art-ink); stroke-width: 7.2; }
+  .gc__flow.gc__rna { stroke: var(--hue-payers); }
+  .gc__er path { fill: none; stroke: color-mix(in oklab, var(--hue-api-materials) 34%, var(--plate-bg)); stroke-width: 5; stroke-linecap: round; }
+  .gc__er .gc__ribo { stroke: color-mix(in oklab, var(--hue-research-tools) 40%, var(--plate-bg)); stroke-width: 5; }
+  .gc__world { opacity: 0; visibility: hidden; }
+  bm-plate[data-step='6'] .gc__world { opacity: 1; visibility: visible; }
+  bm-plate[data-step='6'] :is(.gc__gene, .gc__floor, .gc__er) { opacity: 0; }
+  .gc__d0 { fill: color-mix(in oklab, var(--hue-research-tools) 58%, var(--plate-bg)); stroke: color-mix(in oklab, var(--hue-research-tools) 60%, var(--art-ink)); stroke-width: 14; }
+  .gc__g1 { stop-color: var(--art-ink); stop-opacity: 0.3; }
+  .gc__g2 { stop-color: #fff; stop-opacity: 0.18; }
+  .gc__h1 { stop-color: #fff; stop-opacity: 0.42; }
+  .gc__h2 { stop-color: #fff; stop-opacity: 0; }
+  .gc__h3 { stop-color: var(--art-ink); stop-opacity: 0.4; }
+  .gc__arm { fill: none; stroke: var(--art-glow); stroke-width: 1.8; stroke-dasharray: 3.2 2.4; }
+  .gc__small-n { display: none; }
+  @container plate (min-width: 44.001rem) { .stage--genome-content [data-show~='n'] { display: none; } }
+  @container plate (max-width: 44rem) {
+    bm-plate[data-step='5'] .gc__home > :not(.gc__floor) { opacity: 0; }
+    .stage--genome-content .stage__lab { max-inline-size: var(--lw, 10em); }
+    .gc__cols-c { transform: translate(-392px, -394px); }
+    .gc__lung { transform: translate(593px, -1335px); }
+    .gc__fern { transform: translate(-746px, 1705px); }
+    .gc__wheat { transform: translate(1920px, 0); }
+    .gc__small-w, .gc__acro { display: none; }
+    .gc__small-n { display: inline; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .gc__world { transition: opacity 0.7s ease 0.25s, visibility 0s linear 0.25s; }
+    .gc__gene, .gc__floor, .gc__er { transition: opacity 0.4s ease; }
+    .gc__flow, .gc__flow0 { animation: plate-flow 2.4s linear infinite; }
+    bm-plate[data-step='5'] :is(.gc__b--new, .gc__arm) { animation: gc-fill 0.5s ease calc(0.5s + var(--i) * 45ms) both; }
+  }
+  @keyframes gc-fill { from { opacity: 0; } }
+</style>

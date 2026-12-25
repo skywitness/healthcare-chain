@@ -1,0 +1,127 @@
+---
+/**
+ * 癌細胞怎麼搬家: one long scene through a cut-open vessel, sculpted in scripts/illustrations/shapes/vessel.mjs and photographed
+ * in layers (vessel-back, vessel-a, vessel-b, vessel-entry, vessel-exit, ctc-*; 1 sculpting unit = 0.5 µm = 3.33 drawing units).
+ * The camera follows the blood from the tumour (upper left) to the liver (lower right), then slides on to three glass bodies
+ * (meta-body with organs on top). SVG adds the moving blood, the signals and the paths in the bodies.
+ */
+import Stage, { type StageLabel } from '../Stage.astro';
+import { times } from '../draw';
+import { organ, seeded, spot } from '../library';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+const K = 1200 / 360, C = Math.cos((16 * Math.PI) / 180), X = (x: number) => x * K, Y = (s: number) => (101.25 - s) * K;
+const f = (n: number) => +n.toFixed(1);
+const layer = (id: string, x0: number, x1: number, s0: number, s1: number, cls = '', attr = '') => organ(id, X((x0 + x1) / 2), Y((s0 + s1) / 2), (x1 - x0) * K, attr, cls);
+const ease = (a: number, b: number, v: number) => { const t = Math.max(0, Math.min(1, (v - a) / (b - a))); return t * t * (3 - 2 * t); };
+/** middle of the vessel, same curve as CY() in vessel.mjs */
+const cy = (x: number) => -13 + 25 * ease(95, 270, x) + 1.6 * Math.sin(x * 0.045);
+const at = (x: number, lane = 0): [number, number] => [f(X(x)), f(Y(cy(x) * C + 3 - lane * 20))]; // lane −1…1 from the upper wall to the lower one
+const line = (a: number, b: number, lane = 0, n = 16) => `M${Array.from({ length: n + 1 }, (_, i) => at(a + ((b - a) * i) / n, lane).join(' ')).join('L')}`;
+const rnd = seeded(23);
+const lumen = (() => { const xs = Array.from({ length: 41 }, (_, i) => -14 + i * 9.8); return `M${xs.map((x) => `${f(X(x))} ${f(Y((cy(x) + 27.2) * C))}`).join('L')}L${xs.reverse().map((x) => `${f(X(x))} ${f(Y((cy(x) - 27.2) * C))}`).join('L')}Z`; })();
+const kinds = ['rbc-a', 'rbc-b', 'rbc-c', 'rbc-d', 'rbc-b', 'rbc-a', 'rbc-d'];
+// every red cell and platelet rides on the middle line of the vessel; --d is its place, --y its lane
+const rider = (id: string, w: number, d: number, lane: number, cls: string) => `<g class="mt__ride ${cls}" style="--d:${f(d)}">${organ(id, 0, f(lane * 62), w)}</g>`;
+const N = 24, lanes = [-0.78, 0.5, -0.1, 0.86, -0.5, 0.2, 0.7, -0.3];
+const blood = times(N, (i) => rider(kinds[(i * 3) % 7]!, 54 + (i % 3) * 4, (i / N) * 100 + 1.6 * rnd(), lanes[i % 8]!, ''));
+const plates = times(9, (i) => rider('cell-platelet', 21, (i / 9) * 100 + 5 * rnd(), lanes[(i * 3 + 2) % 8]!, 'mt__fast'));
+const loner = rider('ctc-single', 98, 79, 0.08, '');
+const P = { clump: at(121, 0.05), fight: at(187, -0.02) };
+const near = (list: [number, number, number][], [x, y]: [number, number]) => list.map(([dx, dy, w], i) => `<g class="mt__bob mt__b${i % 3}">${organ('cell-t', x + dx, y + dy, w)}</g>`).join('');
+const defs = `<defs><clipPath id="mt-l"><rect x="-80" y="-200" width="${f(X(181) + 80.4)}" height="1100"/></clipPath><clipPath id="mt-r"><rect x="${f(X(181))}" y="-200" width="760" height="1100"/></clipPath><clipPath id="mt-m"><rect x="1262" y="-200" width="1300" height="1500"/></clipPath><clipPath id="mt-lumen"><path d="${lumen}"/></clipPath>
+<linearGradient id="mt-fog" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--plate-bg)" stop-opacity=".9"/><stop offset=".6" stop-color="var(--plate-bg)" stop-opacity=".62"/><stop offset="1" stop-color="var(--plate-bg)" stop-opacity="0"/></linearGradient></defs>`;
+const back = layer('vessel-back', -20, 380, -150, 150, 'mt__back') + '<rect class="only-dark mt__tint" x="-70" y="-170" width="1340" height="1010"/>';
+const front = `<g clip-path="url(#mt-l)">${layer('vessel-a', -14, 190, -150, 150)}</g><g clip-path="url(#mt-r)">${layer('vessel-b', 172, 376, -150, 150)}</g>`;
+const flow = `<g clip-path="url(#mt-lumen)">${blood}${loner}${plates}${layer('vessel-entry', 36, 84, -14, 30)}${layer('vessel-exit', 216, 264, -34, 10)}</g>`;
+const travellers = `<g class="mt__bob mt__b2">${organ('rbc-b', 268, 398, 58)}</g><g class="mt__bob mt__b1"><g transform="rotate(-18 ${P.clump[0]} ${P.clump[1]})">${organ('ctc-clump', P.clump[0], P.clump[1], 172)}</g></g>
+<g class="mt__fight">${organ('ctc-dying', P.fight[0], P.fight[1], 112)}</g>${near([[-62, -34, 54], [60, -40, 56], [30, 62, 52]], P.fight)}`;
+// step 3: toxic granules from the immune cells
+const shots = `<g data-show="0 3">${times(21, (i) => { const [dx, dy] = [[-62, -34], [60, -40], [30, 62]][i % 3]!, t = 0.42 + 0.34 * rnd(), j = 9 * (rnd() - 0.5); return `<circle cx="${f(P.fight[0] + dx! * (1 - t) + j * 0.7)}" cy="${f(P.fight[1] + dy! * (1 - t) + j)}" r="${f(1.6 + rnd())}" class="mt__dot mt__b${i % 3}"/>`; })}</g>`;
+const go = `<g data-show="4"><path d="M856 352q22 36 2 80" class="flow mt__arrow"/><path d="M850 422l7 13 12 -8" class="mt__head"/></g>`;
+/* ── the bodies: 1 mm = 0.7 units, head at the top of the frame ── */
+const M = 0.7, W = 600 * M, H = (W * 1745) / 600, BY = 24, B = { colon: 1500, lung: 1890, prostate: 2280 };
+const b = (cx: number, x: number, y: number) => `${f(cx + x * M)} ${f(BY + (1655 - y) * M)}`;
+const body = (id: string, cx: number) => spot(id, cx, BY + H / 2 - 3, W);
+const site = AN('meta-prostate-site', B.prostate);
+function AN(id: string, cx: number) { return spot(id, cx, BY + H / 2 - 3, W).replace(/<image[^>]*meta-body[^>]*>/g, ''); }
+const ways = `<g class="mt__ways">
+<path d="M${b(B.colon, -98, 900)}C${b(B.colon, -60, 960)} ${b(B.colon, -30, 1000)} ${b(B.colon, -30, 1080)}" class="flow"/><path d="M${b(B.colon, 5, 1130)}C${b(B.colon, 20, 1180)} ${b(B.colon, 20, 1190)} ${b(B.colon, 20, 1200)}S${b(B.colon, -30, 1260)} ${b(B.colon, -72, 1250)}" class="flow"/><path d="M${b(B.colon, 20, 1205)}Q${b(B.colon, 40, 1270)} ${b(B.colon, 80, 1262)}" class="flow"/>
+<path d="M${b(B.lung, -60, 1230)}Q${b(B.lung, -6, 1200)} ${b(B.lung, 4, 1240)}T${b(B.lung, 14, 1500)}" class="flow"/><path d="M${b(B.lung, 20, 1230)}Q${b(B.lung, 0, 1180)} ${b(B.lung, 0, 1120)}T${b(B.lung, 0, 860)}" class="flow"/><path d="M${b(B.lung, 0, 1160)}Q${b(B.lung, -20, 1130)} ${b(B.lung, -56, 1110)}" class="flow"/>
+<path d="M${b(B.prostate, 0, 790)}V${f(BY + (1655 - 1230) * M)}" class="flow"/><path d="M${b(B.prostate, 4, 788)}Q${b(B.prostate, 50, 860)} ${b(B.prostate, 100, 890)}" class="flow"/><path d="M${b(B.prostate, -4, 788)}Q${b(B.prostate, -50, 860)} ${b(B.prostate, -100, 890)}" class="flow"/></g>
+<circle cx="${f(B.prostate)}" cy="${f(BY + (1655 - 782) * M)}" r="19" class="mt__ring"/>`;
+const map = `<g><g clip-path="url(#mt-m)">${organ('vessel-back', 1890, 560, 1760, '', 'mt__far')}</g><rect class="only-dark mt__tint" x="1260" y="-100" width="1260" height="1400"/>${body('meta-colon', B.colon)}${body('meta-lung', B.lung)}${body('meta-prostate', B.prostate)}${site}${ways}</g>`;
+const labels: StageLabel[] = [
+  { at: [250, 60], to: [214, 88], t: '原來的腫瘤', s: '癌細胞越長越多', side: 'r', show: '0', look: 'chip', narrow: '' },
+  { at: [418, 560], to: [402, 436], t: '跟著血液走', s: '一團，或單獨一顆', side: 'b', show: '0', look: 'chip', atNarrow: [390, 580] },
+  { at: [630, 172], to: [622, 262], t: '免疫細胞攻擊', s: '大部分撐不過去', side: 't', show: '0', look: 'chip', atNarrow: [500, -20] },
+  { at: [1010, 166], to: [1040, 540], t: '在新器官落腳', s: '這裡以肝臟為例', side: 't', show: '0', look: 'chip', atNarrow: [950, 60] },
+
+  { at: [372, 128], to: [292, 176], t: '腫瘤', s: '細胞容易脫隊', side: 'r', show: '1', look: 'chip', w: 12, atNarrow: [300, 112] },
+  { at: [92, 384], to: [176, 344], t: '擠過血管壁', side: 'b', show: '1', look: 'chip', atNarrow: [110, 424] },
+  { at: [470, 262], to: [428, 306], t: '進到血液裡', side: 'r', show: '1', look: 'chip', narrow: '' },
+
+  { at: [292, 256], to: [366, 336], t: '抱成一團', s: '比單獨走容易成功', side: 't', show: '2', look: 'chip', w: 12, atNarrow: [330, 288] },
+  { at: [500, 214], to: [441, 347], t: '血小板', s: '黏在外面，像一層掩護', side: 'r', show: '2', look: 'chip', w: 12, atNarrow: [432, 494] },
+  { at: [226, 432], to: [258, 408], t: '紅血球', side: 'c', show: '2', look: 'chip', atNarrow: [276, 470] },
+
+  { at: [740, 180], to: [692, 262], t: 'T 細胞、自然殺手細胞', s: '貼上去，把毒素打進癌細胞', side: 'r', show: '3', look: 'chip', w: 14, atNarrow: [560, 180] },
+  { at: [496, 372], to: [590, 330], t: '癌細胞碎裂', s: '大部分死在路上', side: 'b', show: '3', look: 'chip', w: 9, atNarrow: [560, 446] },
+
+  { at: [884, 262], to: [834, 326], t: '卡在細小的血管', s: '再從血管壁鑽出去', side: 'r', show: '4', look: 'chip', w: 10, atNarrow: [856, 246] },
+  { at: [1040, 462], to: [986, 440], t: '肝細胞', side: 'r', show: '4', look: 'chip', atNarrow: [930, 540] },
+
+  { at: [606, 548], to: [702, 636], t: '安靜的癌細胞', s: '可能好幾年不動', side: 'r', show: '5', look: 'chip', w: 9, atNarrow: [696, 730] },
+  { at: [1050, 684], to: [1050, 646], t: '長成新的腫瘤', side: 'b', show: '5', look: 'chip', atNarrow: [1050, 742] },
+  { at: [1010, 388], to: [1124, 452], t: '長出新的小血管', s: '送來養分', side: 'b', show: '5', look: 'chip', w: 9, atNarrow: [960, 408] },
+
+  { at: [B.colon + 52, 322], t: '肺', side: 'c', show: '6', look: 'chip', narrow: '' },
+  { at: [B.colon - 26, 400], t: '肝', side: 'c', show: '6', look: 'chip', narrow: '' },
+  { at: [B.prostate - 62, 556], t: '骨頭', side: 'c', show: '6', look: 'chip', narrow: '' },
+  { at: [B.prostate + 66, 650], to: [B.prostate + 14, 639], t: '攝護腺', side: 'r', show: '6', look: 'chip', narrow: '' },
+  ...([['大腸癌', '肝、肺、腹膜', B.colon], ['肺癌', '腦、骨頭、肝、腎上腺', B.lung], ['攝護腺癌', '骨頭、肺、肝、腎上腺', B.prostate]] as const).flatMap(([t, s, cx]) => [
+    { at: [cx + 118, 50] as const, t, side: 'c' as const, show: '6', look: 'big' as const, w: 9, atNarrow: [cx, -38] as const },
+    { at: [cx + 118, 70] as const, t: s, side: 'b' as const, show: '6', w: 6.4, narrow: '' },
+  ]),
+];
+---
+
+<Stage
+  id="metastasis"
+  cams={[[0, 0, 1200], [0, 96, 590], [190, 190, 480], [420, 164, 470], [610, 210, 520], [600, 380, 600], [1290, 0, 1200]]}
+  camsNarrow={[[180, -160, 1000], [40, 90, 380], [230, 220, 340], [450, 160, 350], [670, 220, 360], [690, 400, 440], [1290, -84, 1200]]}
+  labels={labels}
+>
+  <Fragment set:html={defs + back + front + flow + travellers + shots + go + map} />
+</Stage>
+
+<style is:inline set:html={`.mt__ride{offset-path:path("${line(-22, 384)}")}`} />
+<style is:inline>
+  .stage--metastasis { background: var(--plate-bg); }
+  .mt__back.only-dark { opacity: 0.5; }
+  .mt__far { opacity: 0.32; }
+  .mt__far.only-dark { opacity: 0.26; }
+  .mt__tint { fill: var(--hue-research-tools); opacity: 0.1; }
+  .mt__ride { offset-distance: calc(var(--d) * 1%); offset-rotate: 0deg; }
+  @supports not (offset-path: path('M0 0L9 9')) { .mt__ride { display: none; } }
+  .mt__dot { fill: var(--art-glow); stroke: var(--art-ink); stroke-width: 0.4; }
+  .mt__ring { fill: none; stroke: var(--hue-pharma); stroke-width: 3; }
+  .mt__head { fill: none; stroke: var(--art-glow); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  .art .mt__arrow { stroke-width: 3; stroke-dasharray: 6 6; }
+  .art .mt__ways .flow { stroke: var(--art-ink); stroke-width: 3; stroke-dasharray: 5 6; }
+  @media (prefers-reduced-motion: no-preference) {
+    .mt__ride { animation: mt-ride 46s linear calc(var(--d) * -0.46s) infinite; }
+    .mt__fast { animation-duration: 34s; animation-delay: calc(var(--d) * -0.34s); }
+    .mt__bob { animation: mt-bob 7s ease-in-out infinite alternate; }
+    .mt__fight { animation: mt-fight 5s ease-in-out infinite alternate; }
+    .mt__dot { animation: plate-pulse 2.1s ease-in-out infinite; }
+    .mt__b1 { animation-delay: -1.4s; }
+    .mt__b2 { animation-delay: -2.8s; }
+    bm-plate[data-paused] :is(.mt__ride, .mt__bob, .mt__fight, .mt__dot) { animation-play-state: paused; }
+  }
+  @keyframes mt-ride { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+  @keyframes mt-bob { from { transform: translate(-3px, 2px); } to { transform: translate(4px, -3px); } }
+  @keyframes mt-fight { from { opacity: 1; } to { opacity: 0.72; } }
+</style>

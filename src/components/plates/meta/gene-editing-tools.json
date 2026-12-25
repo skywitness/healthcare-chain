@@ -1,0 +1,120 @@
+{
+  "id": "gene-editing-tools",
+  "title": "剪刀、修正液、文書軟體：基因編輯工具",
+  "description": "一條 DNA 上排著四種改基因的工具，全部照同一個比例畫，1 奈米對 1 奈米。第一種是剪刀：淡紫色的 Cas9 蛋白帶著橘色的嚮導 RNA，先認出 DNA 上的入口記號，掀開雙股，逐字配對，再把兩股都剪斷。旁邊畫著斷掉的 DNA，兩端各套著一個修補蛋白；細胞可能直接黏回，常多幾個字或少幾個字，也可能照著附上的範本抄。第二種是修正液，也就是鹼基編輯器：Cas9 接上綠色的換字酵素，把一個 A 改成 G，只劃開一股。第三種像文書軟體的搜尋與取代，叫先導編輯器：Cas9 接上藍綠色的反轉錄酶，照加長的嚮導 RNA 寫出新的 DNA。第四種像便利貼，叫表觀基因體編輯：剪不動的 Cas9 牽著橄欖綠的酵素，在 DNA 上貼甲基標記，一個字都不改。最後一處是找錯地方：20 個字裡有 3 個對不上，Cas9 還是抓住了。蛋白質、RNA 與機器抓著的 DNA 都由公開的原子座標畫成；機器之間的 DNA、沒有拍到的小段單股、連接兩個蛋白的細鏈，以及把它們排在同一條 DNA 上，都是示意。貼標記的工具還有一個抑制基因的小零件，圖中省略。",
+  "steps": [
+    {
+      "id": "overview",
+      "title": "總覽",
+      "caption": "四種改基因的工具排在同一條 DNA 上。它們找位置的方法都一樣：淡紫色的 Cas9 蛋白，帶著一小段橘色的嚮導 RNA。差別在於找到之後做什麼：剪斷、換字、改寫，或只貼上標記。"
+    },
+    {
+      "id": "find",
+      "title": "找到位置",
+      "caption": "Cas9 沿著 DNA 找一個短短的入口記號，也就是兩個相連的 G。找到了才掀開雙股，讓嚮導 RNA 的約 20 個字逐一配對。換一段 RNA 就能換一個地方，這是它好用的原因；附近沒有入口記號，它就停不下來。"
+    },
+    {
+      "id": "cut",
+      "title": "剪斷與修補",
+      "caption": "對上之後，Cas9 在離入口記號 3 個字的地方剪斷兩股，接下來靠細胞自己修。直接黏回常多幾個字或少幾個字，適合用來關掉基因。要換成指定的字得附上範本，而且多半只在會分裂的細胞裡行得通。剪斷也可能讓附近一大段 DNA 不見。"
+    },
+    {
+      "id": "base",
+      "title": "換一個字",
+      "caption": "鹼基編輯器不把 DNA 剪斷，而是把掀開的那一股送進綠色的酵素，在裡面換字。常見的兩型只會做 A 變 G、C 變 T（以及另一股的對應改變），不能插入或刪掉一段。旁邊有同樣的字時，也可能一起被改到。"
+    },
+    {
+      "id": "prime",
+      "title": "搜尋並改寫",
+      "caption": "先導編輯器的嚮導 RNA 比較長：前段找位置，後段寫著要換成什麼。反轉錄酶照著稿子，直接在 DNA 上寫出新的字。12 種換字都做得到，也能插入或刪除一小段。難處是整組工具太大，常用的 AAV 病毒載體一個裝不下，成功率也隨位置和細胞而變。"
+    },
+    {
+      "id": "epigenome",
+      "title": "貼上標記",
+      "caption": "這個 Cas9 剪不動 DNA，只負責找位置。跟著它來的酵素在基因開頭貼上甲基標記，細胞就把這個基因收起來不讀。字一個都沒改，之後還能把標記拿掉。實驗室裡的人類細胞分裂約 450 次後，基因仍然關著；用在人身上還在早期試驗。"
+    },
+    {
+      "id": "off-target",
+      "title": "找錯地方",
+      "caption": "人的基因體約有 30 億個字，總有幾處和目標長得很像。這裡 20 個字有 3 個對不上，Cas9 還是抓住，也可能剪下去，弄壞不相干的基因。所以上人體之前要先找出可能剪錯的地方逐一檢查，美國 FDA 也建議追蹤受試者最長 15 年。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cas9 抓著 DNA（RCSB PDB：5F9R）",
+      "url": "https://www.rcsb.org/structure/5F9R"
+    },
+    {
+      "label": "鹼基編輯器 ABE8e（RCSB PDB：6VPC）",
+      "url": "https://www.rcsb.org/structure/6VPC"
+    },
+    {
+      "label": "先導編輯器（RCSB PDB：8WUV）",
+      "url": "https://www.rcsb.org/structure/8WUV"
+    },
+    {
+      "label": "Cas9 抓住錯誤位置（RCSB PDB：7QQX）",
+      "url": "https://www.rcsb.org/structure/7QQX"
+    },
+    {
+      "label": "修補蛋白 Ku（RCSB PDB：1JEY）",
+      "url": "https://www.rcsb.org/structure/1JEY"
+    },
+    {
+      "label": "DNMT3A 與 DNMT3L（RCSB PDB：5YX2）",
+      "url": "https://www.rcsb.org/structure/5YX2"
+    },
+    {
+      "label": "核小體（RCSB PDB：1KX5）",
+      "url": "https://www.rcsb.org/structure/1KX5"
+    },
+    {
+      "label": "六個核小體的纖維（RCSB PDB：6HKT）",
+      "url": "https://www.rcsb.org/structure/6HKT"
+    },
+    {
+      "label": "Cas9 怎麼找到並剪斷 DNA（Science 2012）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22745249/"
+    },
+    {
+      "label": "切口位置與兩種修補（PMC7171402）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7171402/"
+    },
+    {
+      "label": "剪斷造成大段缺失（Nat Biotechnol 2018）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30010673/"
+    },
+    {
+      "label": "鹼基編輯（Nature 2017）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29160308/"
+    },
+    {
+      "label": "先導編輯（Nature 2019）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6907074/"
+    },
+    {
+      "label": "先導編輯器超過 AAV 容量（Nat Biotechnol 2024）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10869272/"
+    },
+    {
+      "label": "表觀基因體編輯 CRISPRoff（Cell 2021）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8376083/"
+    },
+    {
+      "label": "表觀基因體編輯的早期試驗（NCT06671093）",
+      "url": "https://clinicaltrials.gov/study/NCT06671093"
+    },
+    {
+      "label": "脫靶的結構（Cell 2022）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36306733/"
+    },
+    {
+      "label": "人類基因體的長度（NHGRI）",
+      "url": "https://www.genome.gov/genetics-glossary/Base-Pair"
+    },
+    {
+      "label": "FDA 基因編輯產品指引（2024）",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/human-gene-therapy-products-incorporating-human-genome-editing"
+    }
+  ]
+}

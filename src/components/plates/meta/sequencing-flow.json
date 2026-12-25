@@ -1,12 +1,80 @@
 {
   "id": "sequencing-flow",
-  "title": "基因定序流程",
-  "description": "六個步驟。第一，取樣：抽血、刮口腔黏膜，或取一小塊腫瘤。第二，取出 DNA：把細胞打開，去掉蛋白質。第三，剪短並貼標籤：剪成小段，兩端接上標籤。第四，機器讀字母：同時讀上億個小段。第五，電腦拼回去：把小段和標準序列對齊。第六，找出不同：標出和標準不一樣的位置，再判斷有沒有意義。人類基因體約有 30 億個字母。",
+  "title": "一管血怎麼變成基因報告",
+  "description": "一棟剖開的醫院和實驗室，樣本順時針走一圈。樓上由左到右：第一間抽血，圓窗裡放大的是血液，紅血球沒有細胞核，DNA 要從白血球裡拿。血管放進氣送管，送到第二間：把白血球打破，讓 DNA 黏在磁珠上，用磁鐵吸住，把蛋白質等雜質洗掉。第三間把 DNA 剪成小段，兩端裝上接頭，再加上每個人自己的條碼，這一步叫建庫。樓下由右到左：第四間把片段放進定序儀，片段在玻璃片上長成一叢一叢，機器一輪接一個發光的字母、拍一張照。第五間由電腦把讀到的片段對到標準序列，同一個位置通常會重複讀到幾十次，找出和標準不一樣的地方；圖中的字母是血紅素基因 HBB 開頭的真實序列，有一格一半讀到 A、一半讀到 T，表示兩份基因裡有一份不同。第六間，醫師和遺傳諮詢師向病人和家人說明報告：變異分成致病、可能致病、意義未明、可能良性、良性五個等級，也會畫家族圖。房間大小、機器外形和圓窗裡的數量是示意。",
   "steps": [
-    { "id": "overview", "title": "總覽", "caption": "人的基因體約有 30 億個字母（鹼基對）。目前常用的做法是剪成小段、同時讀，再用電腦拼回去。" },
-    { "id": "prepare", "title": "準備樣本", "caption": "取樣、取出 DNA、剪短、貼標籤。這一段靠試劑，也是耗材公司的主要生意。" },
-    { "id": "read", "title": "上機讀取", "caption": "定序儀一次讀大量小段。儀器賣出去之後，每跑一次都要買新的試劑。" },
-    { "id": "analyse", "title": "拼接與判讀", "caption": "找到不同的地方不難，難的是判斷它和疾病有沒有關係。很多差異目前還不知道意義。" }
+    {
+      "id": "overview",
+      "title": "總覽",
+      "caption": "一管血要走過六個房間，才會變成一份報告。樓上從左到右是處理樣本，樓下從右到左是讀取和解讀，最後回到病人手上。圓窗是把眼前的東西放大來看。"
+    },
+    {
+      "id": "draw",
+      "title": "抽血",
+      "caption": "血液裡最多的是紅血球，但它成熟時已經把細胞核丟掉，裡面沒有這份 DNA。要讀基因，靠的是數量少得多的白血球。除了抽血，也可以用口水、口腔黏膜，或手術切下來的組織。"
+    },
+    {
+      "id": "extract",
+      "title": "取出 DNA",
+      "caption": "先把細胞打破，DNA 就流出來，同時混著蛋白質和其他雜質。常見的做法是加入小磁珠，讓 DNA 黏在上面，再用磁鐵把磁珠吸在管壁，把其他東西沖掉。DNA 乾不乾淨，會影響後面讀得準不準。"
+    },
+    {
+      "id": "library",
+      "title": "剪短貼標籤",
+      "caption": "人的 DNA 太長，常用的機器一次只能讀一小段，所以先剪短，兩端裝上接頭，再加一段每個人不同的條碼。圈起來的機器反覆加熱、降溫，把片段複製成很多份。這樣幾十個人的樣本可以混在一起上機，讀完再用條碼分開，成本才降得下來。"
+    },
+    {
+      "id": "read",
+      "title": "上機讀取",
+      "caption": "片段黏在玻璃片上，各自複製成一叢。機器一輪接一個會發光的字母，拍一張照，重複一百多輪，每一叢的顏色順序就是一段序列。一次可以同時讀非常多叢，這是它便宜的原因。"
+    },
+    {
+      "id": "align",
+      "title": "拼回去",
+      "caption": "電腦把每個片段對到標準序列上最吻合的位置。同一格會重複讀到很多次，讀錯的就看得出來。這裡有一格一半是 A、一半是 T：我們從爸爸和媽媽各拿到一份基因，其中一份在這裡不一樣。"
+    },
+    {
+      "id": "explain",
+      "title": "說明報告",
+      "caption": "找到不同不難，難的是判斷有沒有意義。實驗室把變異分成五個等級，中間的「意義未明」表示目前證據不夠，不能拿來做決定。醫師和遺傳諮詢師會說明結果代表什麼、不代表什麼，也談家人要不要檢查。"
+    }
   ],
-  "sources": [{ "label": "美國國家人類基因體研究所：DNA 定序", "url": "https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet" }]
+  "sources": [
+    {
+      "label": "NHGRI：DNA 定序",
+      "url": "https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet"
+    },
+    {
+      "label": "NHGRI：定序成本與重複讀取的次數",
+      "url": "https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Costs-Data"
+    },
+    {
+      "label": "OpenStax：紅血球成熟時失去細胞核",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes"
+    },
+    {
+      "label": "用磁珠萃取 DNA（BOMB 平台，PMC6343928）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6343928/"
+    },
+    {
+      "label": "Illumina：建庫、接頭與條碼",
+      "url": "https://www.illumina.com/techniques/sequencing/ngs-library-prep.html"
+    },
+    {
+      "label": "Illumina：邊合成邊定序的化學",
+      "url": "https://www.illumina.com/science/technology/next-generation-sequencing/sequencing-technology.html"
+    },
+    {
+      "label": "HBB 基因序列（NCBI NM_000518.5）",
+      "url": "https://www.ncbi.nlm.nih.gov/nuccore/NM_000518.5"
+    },
+    {
+      "label": "變異五級判讀準則（ACMG，PMC4544753）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4544753/"
+    },
+    {
+      "label": "MedlinePlus：遺傳諮詢",
+      "url": "https://medlineplus.gov/genetics/understanding/consult/consultation/"
+    }
+  ]
 }

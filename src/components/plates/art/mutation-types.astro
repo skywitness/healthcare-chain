@@ -1,0 +1,144 @@
+---
+/**
+ * 基因的錯字: one DNA strand that recedes from single letters (left) to whole chromosomes (right), above the opened envelope of
+ * the nucleus; below it the protein each stretch makes. All parts come from scripts/illustrations/shapes/mutation-types.mjs,
+ * which works in the units of this drawing (with y upwards), so `put()` only needs the window of each picture.
+ */
+import Stage, { type StageLabel } from '../Stage.astro';
+import { organ, seeded } from '../library';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+const BOX: Record<string, readonly [number, number, number, number]> = {
+  'mt-strand-1': [-20, -300, 330, -40], 'mt-strand-2': [310, -230, 660, -20], 'mt-strand-3': [590, -310, 940, -20], 'mt-letter-ok': [110, -240, 230, -100], 'mt-letter-bad': [110, -240, 230, -100], 'mt-lost': [305, -85, 392, -10], 'mt-beads': [225, -260, 650, -90], 'mt-chromatin': [870, -270, 1100, -20], 'mt-cut': [850, -290, 1010, -150], 'mt-nine-main': [1046, -262, 1126, -14], 'mt-nine-tip': [1046, -275, 1126, -240], 'mt-two-main': [1120, -172, 1200, -112], 'mt-two-tail': [1120, -222, 1200, -150], 'mt-wall': [-60, -675, 1260, -240],
+};
+const put = (id: string, attr = '', cls = '') => { const [a, b, c, d] = BOX[id]!; return organ(id, (a + c) / 2, -(b + d) / 2, c - a, attr, cls); };
+const rnd = seeded(12);
+const defs = `<defs>
+<linearGradient id="mt-g1" gradientUnits="userSpaceOnUse" x1="313" x2="328" y1="0" y2="0"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="mt-m1" maskUnits="userSpaceOnUse" x="-60" y="0" width="400" height="400"><rect x="-60" y="0" width="400" height="400" fill="url(#mt-g1)"/></mask>
+<linearGradient id="mt-g2" gradientUnits="userSpaceOnUse" x1="640" x2="656" y1="0" y2="0"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="mt-m2" maskUnits="userSpaceOnUse" x="290" y="0" width="380" height="400"><rect x="290" y="0" width="380" height="400" fill="url(#mt-g2)"/></mask>
+<linearGradient id="mt-g3" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="370" y2="490"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="mt-g4" gradientUnits="userSpaceOnUse" x1="594" x2="616" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient><mask id="mt-m4" maskUnits="userSpaceOnUse" x="580" y="0" width="380" height="400"><rect x="580" y="0" width="380" height="400" fill="url(#mt-g4)"/></mask><mask id="mt-m3" maskUnits="userSpaceOnUse" x="-20" y="240" width="1240" height="440"><rect x="-20" y="240" width="1240" height="440" fill="url(#mt-g3)"/></mask></defs>`;
+const room = `<rect x="-200" y="-260" width="1600" height="1500" class="mt__cyt"/><path d="M-200 -260H1400V352Q1000 350 800 330T300 328T-200 322z" class="mt__nuc"/>`;
+const rot = (g: string, a: number, x: number, y: number) => `<g transform="rotate(${a} ${x} ${y})">${g}</g>`;
+const ring = (x: number, y: number, r: number, on: string) => `<circle cx="${x}" cy="${y}" r="${r}" class="mt__ring" data-show="0 ${on}"/>`;
+const g = (on: string, inner: string, cls = '') => `<g data-on="${on}"${cls ? ` class="${cls}"` : ''}>${inner}</g>`;
+// five messages leave through five pores
+const rna = [165, 442, 700, 920, 1118].map((x, i) => g(String(i + 1), rot(organ('cd-cargo', x, 352, 150), 90, x, 352))).join('');
+const crowd = Array.from({ length: 34 }, () => { const x = -40 + rnd() * 1280, y = 420 + rnd() * 720, w = 16 + rnd() * 26; return rot(organ('cd-four', x, y, w), Math.round(rnd() * 360), Math.round(x), Math.round(y)); }).join('');
+// a product glides next to its stretch of DNA when its step comes up; --px, --py, --ps are set per step in the style sheet
+const product = (n: number, inner: string) => `<g data-on="${n}"><g class="mt__p mt__p${n}">${inner}</g></g>`;
+const art = defs + room +
+  `<g class="mt__far">${organ('cd-chromatin', 420, 120, 560)}${organ('cd-chromatin', 900, 170, 520)}</g>` +
+  `<g mask="url(#mt-m3)">${put('mt-wall')}</g><g class="mt__crowd">${crowd}</g>` + rna +
+  g('4', put('mt-chromatin') + put('mt-cut', '', 'mt__cut')) +
+  g('5', `<g class="mt__tail">${put('mt-two-tail')}</g><g class="mt__tip">${put('mt-nine-tip')}</g>${put('mt-nine-main')}${put('mt-two-main')}`) +
+  g('3', `<g mask="url(#mt-m4)">${put('mt-strand-3')}</g>`) + `<path d="M668 192C690 222 756 214 780 148" class="mt__short" data-show="3"/><path d="M1138 136C1112 62 1000 34 936 74" class="mt__flow0" data-show="5"/><path d="M1138 136C1112 62 1000 34 936 74M936 74l15 -2M936 74l5 -14" class="flow mt__flow" data-show="5"/>` +
+  g('2', `<g mask="url(#mt-m2)">${put('mt-strand-2')}</g>`) + g('1 2', `<g mask="url(#mt-m1)">${put('mt-strand-1')}${put('mt-letter-bad', '', 'mt__bad')}<g data-show="1">${put('mt-letter-ok', '', 'mt__ok')}</g></g>`) +
+  g('2', put('mt-beads', '', 'mt__beads') + put('mt-lost', '', 'mt__lost')) +
+  ring(172, 166, 34, '1') + ring(339, 110, 21, '2') + ring(969, 54, 19, '4') + ring(1086, 251, 27, '5') + ring(1160, 161, 27, '5') +
+  product(1, `<g class="mt__cells">${organ('cell-red', 398, 436, 80)}${rot(organ('mt-fibres', 184, 518, 392) + organ('mt-cell', 184, 518, 392, '', 'mt__cell'), -15, 184, 518)}</g><g class="mt__fibre">${rot(organ('mt-fibre', 232, 598, 310), -9, 232, 598)}</g>`) +
+  product(2, organ('mt-beta-gone', 474, 552, 188, '', 'mt__gone') + organ('mt-beta', 474, 552, 188)) +
+  product(3, organ('mt-huntingtin', 715, 545, 330)) +
+  product(4, organ('mt-hb-alpha', 942, 572, 168, '', 'mt__gone mt__alpha') + organ('mt-hb-beta', 942, 572, 168)) +
+  product(5, organ('mt-abl', 1112, 535, 205));
+// phones show the products elsewhere, so their labels have places of their own (and stay off the wide picture)
+const phone = (at: [number, number], show: string, t: string, s?: string, side: StageLabel['side'] = 'r', w = 10): StageLabel => ({ at: [-900, at[1]], atNarrow: at, show, t, s, side, w, look: 'chip' });
+const labels: StageLabel[] = [
+  phone([214, 436], '1', '血紅素黏成長條', undefined, 'b'),
+  phone([446, 356], '2', '只做出一小段', '淡色的部分沒有做出來', 'l'),
+  phone([806, 190], '3', 'CAG 重複 42 次', '正常是 10 到 35 次'),
+  phone([574, 372], '3', '亨丁頓蛋白', '尾巴跟著變長'),
+  phone([888, 26], '5', 'ABL 激酶', '和 BCR 黏在一起，一直開著'),
+  phone([888, 254], '5', '藍色是 imatinib'),
+  phone([1046, 308], '5', '9 號染色體', undefined, 'l'),
+  { at: [214, 276], to: [190, 196], t: '換一個字', s: 'A 換成 T', look: 'chip', show: '0', atNarrow: [14, -138] },
+  { at: [400, 58], to: [354, 98], t: '少幾個字', s: '少了 4 個', look: 'chip', show: '0', atNarrow: [216, 344] },
+  { at: [596, 268], to: [660, 226], t: '重複太多', s: '多了 24 組', side: 'l', look: 'chip', show: '0', atNarrow: [752, -138] },
+  { at: [868, 30], to: [954, 50], t: '整段不見', s: '約 2 萬個字母', side: 'l', look: 'chip', show: '0', atNarrow: [1040, 344] },
+  { at: [1026, 322], to: [1070, 262], t: '染色體對調', s: '上千萬個字母', side: 'b', look: 'chip', show: '0', atNarrow: [990, -176] },
+  { at: [30, 312], to: [160, 196], t: 'A 換成 T', s: 'GAG 變成 GTG，麩胺酸變成纈胺酸', look: 'chip', show: '1', w: 10, atNarrow: [252, 236] },
+  { at: [462, 106], to: [420, 180], t: '紅血球被撐彎', s: '旁邊是正常的圓盤形', look: 'chip', show: '1', narrow: '' },
+  { at: [296, 338], to: [324, 304], t: '血紅素黏成長條', s: '黃點是換掉的胺基酸', side: 'l', look: 'chip', show: '1', narrow: '' },
+  { at: [400, 60], to: [352, 98], t: '這裡少了 4 個字', s: '後面三個一組全部移位', look: 'chip', show: '2', w: 12, atNarrow: [400, 48] },
+  { at: [430, 222], to: [452, 180], t: '接下來 18 個全錯', s: '一顆珠子是一個胺基酸', side: 'b', look: 'chip', show: '2', w: 12, atNarrow: [446, 214] },
+  { at: [640, 172], to: [614, 128], t: '提早停工', s: '在第 59 個位置', look: 'chip', show: '2', narrow: '' },
+  { at: [296, 246], to: [270, 216], t: '前面還是對的', look: 'chip', show: '2', narrow: '' },
+  { at: [592, 290], to: [622, 282], t: '只做出一小段', s: '淡色的部分沒有做出來', side: 'l', look: 'chip', show: '2', w: 12, narrow: '' },
+  { at: [650, 254], to: [668, 230], t: 'CAG 重複 42 次', s: '金色是多出來的 24 次', side: 'l', look: 'chip', show: '3', w: 10.500, narrow: '' },
+  { at: [722, 222], t: '正常長度', s: '10 到 35 次', side: 'b', look: 'chip', show: '3', narrow: '' },
+  { at: [932, 40], to: [900, 84], t: '亨丁頓蛋白', s: '尾巴跟著變長', look: 'chip', show: '3', narrow: '' },
+  { at: [1012, 14], to: [984, 48], t: '斷口接起來', s: '中間整段不見', look: 'chip', show: '4', atNarrow: [1010, 18] },
+  { at: [1012, 278], to: [984, 218], t: '掉出去的一段', s: '帶著兩個 α 鏈基因', look: 'chip', show: '4', atNarrow: [812, 318] },
+  { at: [772, 256], t: '血紅素少了 α 鏈', s: '淡色是缺少的部分', side: 'b', look: 'chip', show: '4', w: 12, atNarrow: [1100, 338] },
+  { at: [1036, 276], to: [1066, 272], t: '9 號染色體', s: '尾端換成 22 號的', side: 'l', look: 'chip', show: '5', w: 12, narrow: '' },
+  { at: [1194, 212], to: [1160, 180], t: '費城染色體', s: '22 號接上 9 號的一小段', side: 'l', look: 'chip', show: '5', w: 7, atNarrow: [1204, 216] },
+  { at: [664, 54], to: [806, 108], t: 'ABL 激酶', s: '和 BCR 黏在一起，一直開著', look: 'chip', show: '5', w: 8, narrow: '' },
+  { at: [664, 248], to: [820, 150], t: '藍色是 imatinib', s: '剛好卡住激酶的口袋', look: 'chip', show: '5', w: 11, narrow: '' },
+];
+---
+
+<Stage
+  id="mutation-types"
+  cams={[[0, 0, 1200], [-4, 62, 580], [226, 24, 540], [562, 14, 572], [640, -10, 560], [650, 0, 550]]}
+  camsNarrow={[[0, -190, 1200], [-20, 20, 450], [236, 20, 410], [560, 10, 440], [800, -10, 400], [880, 0, 330]]}
+  labels={labels}
+>
+  <Fragment set:html={art} />
+</Stage>
+
+<style is:inline>
+  .stage--mutation-types { background: var(--plate-bg); --dim: 0.18; }
+  .mt__cyt { fill: color-mix(in oklab, var(--hue-pharma) 7%, var(--plate-bg)); }
+  .mt__nuc { fill: color-mix(in oklab, var(--hue-research-tools) 14%, var(--plate-bg)); }
+  .mt__far { opacity: 0.16; }
+  .mt__crowd { opacity: 0.16; }
+  .mt__cell { opacity: 0.42; }
+  .mt__gone { opacity: 0.26; }
+  .mt__ring { fill: none; stroke: var(--art-glow); stroke-width: 3; }
+  .mt__flow0 { fill: none; stroke: var(--plate-bg); stroke-width: 8; stroke-linecap: round; opacity: 0.75; }
+  .art .mt__flow { stroke-width: 3; stroke-dasharray: 5 6; }
+  .mt__short { fill: none; stroke: var(--c-fg); stroke-width: 2.4; stroke-dasharray: 3 5; stroke-linecap: round; }
+  /* the swap of chromosomes 9 and 22, 1.75 units per megabase */
+  .mt__tail { transform: translate(-74px, 89.9px); }
+  .mt__tip { transform: translate(74px, -89.9px); }
+  .mt__p { transform-box: view-box; transform-origin: var(--ox) var(--oy); transform: translate(var(--px, 0px), var(--py, 0px)) scale(var(--ps, 1)); }
+  .mt__p1 { --ox: 200px; --oy: 550px; }
+  .mt__p2 { --ox: 474px; --oy: 552px; }
+  .mt__p3 { --ox: 715px; --oy: 545px; }
+  .mt__p4 { --ox: 942px; --oy: 572px; }
+  .mt__p5 { --ox: 1112px; --oy: 535px; }
+  bm-plate[data-step='1'] .mt__p1 { --px: 196px; --py: -304px; --ps: 0.74; }
+  bm-plate[data-step='2'] .mt__p2 { --px: 206px; --py: -282px; --ps: 0.75; }
+  bm-plate[data-step='3'] .mt__p3 { --px: 270px; --py: -372px; --ps: 0.88; }
+  bm-plate[data-step='4'] .mt__p4 { --px: -170px; --py: -408px; --ps: 0.95; }
+  bm-plate[data-step='5'] .mt__p5 { --px: -262px; --py: -376px; }
+  @container plate (max-width: 44rem) {
+    bm-plate[data-step='0'] .mt__p1 { --px: 40px; --py: 50px; --ps: 1.12; }
+    bm-plate[data-step='0'] .mt__p2 { --px: 6px; --py: 320px; --ps: 1.5; }
+    bm-plate[data-step='0'] .mt__p3 { --px: 20px; --py: 56px; --ps: 1.1; }
+    bm-plate[data-step='0'] .mt__p4 { --px: -70px; --py: 304px; --ps: 1.5; }
+    bm-plate[data-step='0'] .mt__p5 { --px: -28px; --py: 60px; --ps: 1.1; }
+    bm-plate[data-step='1'] .mt__p1 { --px: 14px; --py: -184px; --ps: 0.86; }
+    bm-plate[data-step='2'] .mt__p2 { --px: 70px; --py: -198px; --ps: 0.92; }
+    bm-plate[data-step='3'] .mt__p3 { --px: 100px; --py: -168px; --ps: 0.76; }
+    bm-plate[data-step='4'] .mt__p4 { --px: 160px; --py: -308px; --ps: 0.8; }
+    bm-plate[data-step='5'] .mt__p5 { --px: -156px; --py: -376px; --ps: 0.72; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .mt__p { transition: transform 0.9s cubic-bezier(0.65, 0, 0.35, 1); }
+    bm-plate[data-step='1'] .mt__bad { animation: mt-in 0.5s 0.6s both; }
+    bm-plate[data-step='2'] .mt__lost { animation: mt-lost 0.9s 0.2s both ease-out; }
+    bm-plate[data-step='2'] .mt__beads { animation: mt-in 0.8s 0.3s both; }
+    bm-plate[data-step='4'] .mt__cut { animation: mt-cut 1s 0.1s both ease-in-out; }
+    bm-plate[data-step='5'] .mt__tail { animation: mt-tail 1s 0.1s both ease-in-out; }
+    bm-plate[data-step='5'] .mt__tip { animation: mt-tail 1s 0.1s both ease-in-out; }
+  }
+  .mt__ok { opacity: 0; }
+  @media (prefers-reduced-motion: no-preference) { bm-plate[data-step='1'] .mt__ok { animation: mt-out 0.5s 0.6s both; } }
+  @keyframes mt-in { from { opacity: 0; } }
+  @keyframes mt-out { from { opacity: 1; } to { opacity: 0; } }
+  @keyframes mt-lost { from { transform: translate(-8px, 62px); } }
+  @keyframes mt-cut { from { transform: translate(36px, -150px); } }
+  @keyframes mt-tail { from { transform: none; } }
+</style>

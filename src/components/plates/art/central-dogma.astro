@@ -1,0 +1,100 @@
+---
+/**
+ * 基因怎麼變成蛋白質: one scene inside a cell, from the DNA in the nucleus (left) to finished hemoglobin (lower right).
+ * Every machine is sculpted from real coordinates (scripts/illustrations/shapes/central-dogma.mjs); polymerase, spliceosome
+ * and ribosomes share one scale, 10 drawing units per nanometre. The nuclear pore is drawn smaller, the proteins at the end larger.
+ */
+import Stage, { type StageLabel } from '../Stage.astro';
+import { organ, seeded } from '../library';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+// window of every picture in its own nanometres: [x0, y0, x1, y1]; `at` puts the point (0, 0) of that window on x, y
+const BOX: Record<string, readonly [number, number, number, number]> = {
+  'cd-polymerase': [-24, -13, 14, 41], 'cd-splice': [-18, -23, 22, 17], 'cd-ribosome': [-22, -28, 24, 18], 'cd-pore': [-92, -240, 145, 240], 'cd-pore-near': [-92, -78, 64, 78], 'cd-cargo': [-33, -9, 32, 9], 'cd-half': [-1.5, -3.6, 17.5, 6], 'cd-chromatin': [-62, -82, 62, 82],
+};
+const at = (id: string, x: number, y: number, k: number, attr = '', cls = '') => { const [a, b, c, d] = BOX[id]!; return organ(id, x + ((a + c) / 2) * k, y - ((b + d) / 2) * k, (c - a) * k, attr, cls); };
+const K = 10;
+const rnd = seeded(23);
+const turned = (g: string, a: number, x: number, y: number) => `<g transform="rotate(${a} ${x} ${y})">${g}</g>`;
+const room = '<rect x="-200" y="-260" width="1600" height="1200" class="cd__cyt"/><path d="M-200 -260H592Q716 330 592 940H-200z" class="cd__nuc"/>';
+// loose letters on their way into the polymerase (its active site is at 200, 215)
+const letters = ([[78, 268, 'a', 20], [58, 312, 'g', 200], [112, 322, 'u', 80], [30, 262, 'c', 130], [150, 338, 'c', -40], [22, 338, 'u', 10], [90, 356, 'g', 300]] as const).map(([x, y, l, a], i) => `<g class="cd__drift" style="--dx:${((192 - x) * 0.82).toFixed(0)}px;--dy:${((218 - y) * 0.82).toFixed(0)}px;--i:${i}">${turned(organ(`cd-nt-${l}`, x, y, 21), a, x, y)}</g>`).join('');
+const trna = (x: number, y: number, a: number, w: number, cls: string) => `<g class="${cls}">${turned(organ('cd-trna', x, y, w), a, x, y)}</g>`;
+// the cytoplasm of a cell that makes hemoglobin is crowded with it
+const crowd = Array.from({ length: 30 }, () => { const x = 700 + rnd() * 520, y = -120 + rnd() * 960, w = 18 + rnd() * 26; return turned(organ('cd-four', x, y, w), Math.round(rnd() * 360), Math.round(x), Math.round(y)); }).join('');
+const defs = `<defs><linearGradient id="cd-fade" gradientUnits="userSpaceOnUse" x1="690" x2="905" y1="0" y2="0"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="cd-m" maskUnits="userSpaceOnUse" x="380" y="-200" width="640" height="1100"><rect x="380" y="-200" width="640" height="1100" fill="url(#cd-fade)"/></mask><radialGradient id="cd-lens"><stop offset=".78" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="cd-m2" maskUnits="userSpaceOnUse" x="420" y="150" width="360" height="360"><ellipse cx="598" cy="330" rx="166" ry="166" fill="url(#cd-lens)"/></mask></defs>`;
+const flow = (d: string) => `<path d="${d}" class="cd__flow0"/><path d="${d}" class="flow cd__flow"/>`;
+const art = defs + room +
+  `<g class="cd__far">${at('cd-chromatin', 250, 330, 5.4)}</g><g class="cd__crowd">${crowd}</g>` +
+  `<g mask="url(#cd-m)">${at('cd-pore', 628, 330, 2.2)}</g><g mask="url(#cd-m2)" data-show="3">${at('cd-pore-near', 628, 330, 2.2)}</g>` +
+  organ('cd-whole', 1140, 196, 236) +
+  at('cd-splice', 280, 455, K) + `<circle cx="271" cy="471" r="15" class="cd__ring" data-show="2"/>` + at('cd-polymerase', 200, 215, K) + letters +
+  `<g class="cd__cargo">${at('cd-cargo', 640, 333, 4.7)}</g>` +
+  trna(1068, 366, 205, 84, 'cd__arrive') + at('cd-ribosome', 905, 215, K) + trna(748, 452, 24, 84, 'cd__float') + `<ellipse cx="926" cy="205" rx="21" ry="13" class="cd__ring" data-show="4" transform="rotate(-14 926 205)"/>` +
+  `<g data-show="0 5">${flow('M872 470C840 500 800 508 776 540')}${flow('M912 598Q920 592 930 594')}${flow('M1018 596Q1024 590 1030 588')}</g>` +
+  `<g class="cd__s1">${at('cd-half', 706, 612, 12)}</g><g class="cd__s2">${organ('cd-one', 976, 604, 100)}</g><g class="cd__s3">${organ('cd-four', 1096, 572, 170)}</g>`;
+const labels: StageLabel[] = [
+  { at: [352, 96], to: [246, 190], t: '1 抄寫', s: 'DNA 抄成 RNA', look: 'chip', show: '0', atNarrow: [330, 40] },
+  { at: [16, 572], to: [196, 520], t: '2 剪接', s: '剪掉用不到的片段', look: 'chip', show: '0', w: 9, atNarrow: [142, 668] },
+  { at: [640, 500], t: '3 出核', s: '穿過核孔', side: 'b', look: 'chip', show: '0', atNarrow: [640, 540] },
+  { at: [1000, 44], to: [890, 130], t: '4 翻譯', s: '三個字換一個胺基酸', look: 'chip', show: '0', w: 11, atNarrow: [790, -76] },
+  { at: [1000, 462], to: [1070, 510], t: '5 摺疊', s: '成為血紅素', look: 'chip', show: '0', atNarrow: [900, 720] },
+  { at: [318, 246], to: [266, 238], t: 'RNA 聚合酶', s: '沿著 DNA 往左走', look: 'chip', show: '1', atNarrow: [248, 300] },
+  { at: [118, 128], to: [178, 176], t: 'DNA', s: '兩股在這裡暫時打開', side: 'l', look: 'chip', show: '1', w: 7, atNarrow: [168, 118] },
+  { at: [330, 150], to: [276, 211], t: '新的 RNA', s: '照著 DNA 一個字一個字接', look: 'chip', show: '1', w: 7.500, atNarrow: [262, 130] },
+  { at: [38, 232], to: [60, 268], t: '散在四周的字母', s: 'A、U、G、C 四種', look: 'chip', show: '1', narrow: '' },
+  { at: [126, 398], to: [168, 434], t: '剪接體', s: '由 RNA 和數十種蛋白質組成', look: 'chip', show: '2', w: 7.500, side: 'l', narrow: '' },
+  { at: [-900, 404], t: '剪接體', s: '由 RNA 和數十種蛋白質組成', look: 'chip', show: '2', w: 9, atNarrow: [326, 398] }, // the phone's own place for the same label
+  { at: [132, 520], to: [262, 480], t: '外顯子', s: '留下來，接在一起', side: 'l', look: 'chip', show: '2', w: 6, atNarrow: [228, 580] },
+  { at: [476, 580], to: [452, 590], t: '內含子', s: '剪下來，之後會分解', look: 'chip', show: '2', w: 7, atNarrow: [404, 606] },
+  { at: [500, 350], to: [466, 418], t: '帽子', s: '加在 RNA 開頭的記號', look: 'chip', show: '2', w: 7, narrow: '' },
+  { at: [800, 210], to: [712, 252], t: '核孔', s: '直徑約 120 奈米', look: 'chip', show: '3', atNarrow: [676, 182] },
+  { at: [784, 392], to: [690, 334], t: 'mRNA', s: '有蛋白質一路護送', look: 'chip', show: '3', atNarrow: [672, 446] },
+  { at: [476, 224], to: [618, 292], t: '中間的細絲', s: '擋住沒有通行證的大分子', side: 'l', look: 'chip', show: '3', w: 8, atNarrow: [586, 200] },
+  { at: [462, 432], to: [500, 358], t: '尾巴全是 A', s: '讓 mRNA 不容易被分解', side: 'l', look: 'chip', show: '3', w: 8, atNarrow: [560, 442] },
+  { at: [776, 262], to: [890, 232], t: 'tRNA', s: '一端對字，一端帶著胺基酸', side: 'l', look: 'chip', show: '4', w: 7.500, atNarrow: [850, 330] },
+  { at: [1006, 116], to: [932, 198], t: 'GAG', s: '三個字代表麩胺酸', look: 'chip', show: '4', atNarrow: [950, 82] },
+  { at: [1046, 306], to: [1000, 300], t: '核糖體', s: '大小兩半合在一起工作', look: 'chip', show: '4', w: 8, atNarrow: [976, 282] },
+  { at: [1006, 398], to: [884, 366], t: '新的蛋白質鏈', s: '從隧道裡往外長', look: 'chip', show: '4', atNarrow: [926, 398] },
+  { at: [806, 660], t: '先捲成螺旋', s: '每顆珠子是一個胺基酸', side: 'b', look: 'chip', show: '5', w: 12, atNarrow: [792, 672] },
+  { at: [976, 530], to: [976, 560], t: '再收成一團', s: '中間夾著含鐵的血基質', side: 't', look: 'chip', show: '5', w: 7, atNarrow: [966, 540] },
+  { at: [1096, 658], t: '四條湊成血紅素', s: '兩條 α、兩條 β', side: 'b', look: 'chip', show: '5', w: 11, atNarrow: [1094, 672] },
+];
+---
+
+<Stage
+  id="central-dogma"
+  cams={[[0, 0, 1200], [30, 106, 400], [30, 308, 620], [350, 172, 560], [630, 84, 600], [668, 420, 560]]}
+  camsNarrow={[[132, -190, 1040], [66, 82, 300], [130, 304, 390], [450, 158, 352], [716, 46, 390], [676, 268, 520]]}
+  labels={labels}
+>
+  <Fragment set:html={art} />
+</Stage>
+
+<style is:inline>
+  .stage--central-dogma { background: var(--plate-bg); }
+  .cd__cyt { fill: color-mix(in oklab, var(--hue-pharma) 7%, var(--plate-bg)); }
+  .cd__nuc { fill: color-mix(in oklab, var(--hue-research-tools) 14%, var(--plate-bg)); }
+  .cd__far { opacity: 0.3; }
+  .cd__crowd { opacity: 0.2; }
+  .cd__ring { fill: none; stroke: var(--art-glow); stroke-width: 3; }
+  .cd__flow0 { fill: none; stroke: var(--plate-bg); stroke-width: 7; stroke-linecap: round; opacity: 0.7; }
+  .art .cd__flow { stroke-width: 3; stroke-dasharray: 5 6; }
+  @media (prefers-reduced-motion: no-preference) {
+    .cd__drift { animation: cd-drift 6s calc(var(--i) * -0.86s) ease-in infinite; }
+    .cd__float { animation: cd-float 7s ease-in-out infinite alternate; }
+    bm-plate[data-step='3'] .cd__cargo { animation: cd-through 8s linear infinite; }
+    bm-plate[data-step='4'] .cd__arrive { animation: cd-arrive 5s ease-in-out infinite; }
+    bm-plate[data-step='5'] .cd__s1 { animation: cd-in 0.4s 0.1s both; }
+    bm-plate[data-step='5'] .cd__s2 { animation: cd-in 0.4s 0.4s both; }
+    bm-plate[data-step='5'] .cd__s3 { animation: cd-in 0.4s 0.7s both; }
+    bm-plate[data-paused] :is(.cd__drift, .cd__float, .cd__cargo, .cd__arrive) { animation-play-state: paused; }
+  }
+  @keyframes cd-drift { 0% { opacity: 0; } 18% { opacity: 1; } 86% { opacity: 1; } 100% { transform: translate(var(--dx), var(--dy)); opacity: 0; } }
+  @keyframes cd-float { to { transform: translate(8px, -12px); } }
+  @keyframes cd-through { 0% { transform: translateX(-58px); opacity: 0; } 12%, 88% { opacity: 1; } 100% { transform: translateX(46px); opacity: 0; } }
+  @keyframes cd-arrive { 0% { transform: translate(24px, 26px); opacity: 0; } 20% { opacity: 1; } 75%, 100% { transform: translate(-96px, -112px); } 88% { opacity: 1; } 100% { opacity: 0; } }
+  @keyframes cd-in { from { opacity: 0; } }
+</style>

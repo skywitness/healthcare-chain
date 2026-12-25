@@ -1,0 +1,124 @@
+{
+  "id": "chromosome-map",
+  "title": "23 對染色體上的基因",
+  "description": "場景是一顆正在分裂的細胞。22 條一般染色體加上 X 與 Y，全部依照同一個比例，由長到短排開，粉紅色的著絲點對齊在同一條線上。深淺紫色條紋是染色後看得到的帶紋，藍綠色是高度重複的區段，位置都來自公開的人類基因體資料。每條都畫成分裂前已經複製好的樣子，所以有左右兩股。橘黃色的環標出 45 個有名的基因，位置是真的，環的粗細與染色體的寬度是示意。每一步把同一主題的染色體拉到前面放大：癌症（5、7、8、12、13、17 號）、遺傳疾病（4、5、7、12、13、15、19 號）、藥物反應（6、10、12、13、16、22 號）、血液（6、9、11、16、22 號），以及 X 與 Y。旁邊的蛋白質由公開的原子座標畫成，它們和染色體不是同一個比例。最後一步放大粒線體自己的一小圈 DNA：16,569 個字母、37 個基因，各段的位置與長度是真的，圈的粗細與纏繞圈數是示意。",
+  "steps": [
+    {
+      "id": "overview",
+      "title": "總覽",
+      "caption": "細胞分裂時，DNA 會打包成 23 對染色體。這裡各取一條，照同一個比例排開：1 號最長，有 2 億 4,900 萬個字母；21 號最短，只有 4,670 萬個。深淺條紋是真實的帶紋，粉紅色的細腰是分裂時被拉住的地方。"
+    },
+    {
+      "id": "cancer",
+      "title": "癌症",
+      "caption": "癌症多半是一顆細胞累積了好幾處基因變化。有些基因像油門，例如 EGFR、KRAS、MYC，壞掉時會一直催；有些像煞車，例如 TP53、APC、RB1，壞掉時停不下來。許多標靶藥就是對準油門設計的。"
+    },
+    {
+      "id": "inherited",
+      "title": "遺傳疾病",
+      "caption": "有些病只要一個基因壞掉就會發生。CFTR 做的是細胞膜上的鹽分通道，通道故障會讓黏液變得又濃又稠，就是囊狀纖維化症。SLC25A13 變異造成的希特林蛋白缺乏症，在東亞比較常見。知道基因在哪裡，才能做檢驗。"
+    },
+    {
+      "id": "drugs",
+      "title": "藥物反應",
+      "caption": "同一種藥，每個人的反應可能差很多，部分原因寫在這些基因裡。CYP2C9 酵素負責分解抗凝血藥 warfarin，酵素慢的人，藥會在身體裡待得比較久。帶有某些 HLA-B 型別的人，碰到特定藥物可能出現嚴重皮膚過敏，所以有些藥會先驗基因。"
+    },
+    {
+      "id": "blood",
+      "title": "血液",
+      "caption": "血紅素要兩條染色體合作才做得出來：α 鏈的說明書在 16 號，β 鏈在 11 號。β 鏈的基因壞掉，會造成鐮刀型貧血或乙型地中海貧血。9 號的 ABL1 和 22 號的 BCR 如果斷裂後接錯，就會變成一直催血球增生的開關，引起慢性骨髓性白血病。"
+    },
+    {
+      "id": "sex",
+      "title": "性染色體",
+      "caption": "X 有 1 億 5,600 萬個字母，Y 只有 5,700 萬個。多數男性只有一條 X，上面的 F8 或 DMD 壞掉時沒有另一份可以補，所以血友病和裘馨氏肌肉失養症多半發生在男孩身上。Y 上的 SRY 會在胚胎早期啟動睪丸發育。"
+    },
+    {
+      "id": "mito",
+      "title": "粒線體",
+      "caption": "粒線體是細胞的發電廠，自己另外帶著一小圈 DNA，長度只有 1 號染色體的一萬五千分之一，而且只從媽媽那裡傳下來。橘色和米色的段落做 RNA，其他顏色的段落做發電用的蛋白質；灰色是控制區。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "染色體帶紋與長度：UCSC hg38 cytoBand",
+      "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/cytoBand.txt.gz"
+    },
+    {
+      "label": "基因座標：Ensembl，GRCh38",
+      "url": "https://www.ensembl.org/Homo_sapiens/Info/Index"
+    },
+    {
+      "label": "染色體長度：NCBI，GRCh38.p14",
+      "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.40/"
+    },
+    {
+      "label": "基因與疾病：MedlinePlus Genetics（美國國家醫學圖書館）",
+      "url": "https://medlineplus.gov/genetics/gene/"
+    },
+    {
+      "label": "TP53 是癌症中最常改變的基因：MedlinePlus Genetics",
+      "url": "https://medlineplus.gov/genetics/gene/tp53/"
+    },
+    {
+      "label": "希特林蛋白缺乏症：MedlinePlus Genetics",
+      "url": "https://medlineplus.gov/genetics/gene/slc25a13/"
+    },
+    {
+      "label": "藥物基因指引：CPIC",
+      "url": "https://cpicpgx.org/guidelines/"
+    },
+    {
+      "label": "HLA-B 與藥物過敏：MedlinePlus Genetics",
+      "url": "https://medlineplus.gov/genetics/gene/hla-b/"
+    },
+    {
+      "label": "X 染色體：MedlinePlus Genetics",
+      "url": "https://medlineplus.gov/genetics/chromosome/x/"
+    },
+    {
+      "label": "Y 染色體：MedlinePlus Genetics",
+      "url": "https://medlineplus.gov/genetics/chromosome/y/"
+    },
+    {
+      "label": "粒線體 DNA 序列與基因位置：NCBI NC_012920.1",
+      "url": "https://www.ncbi.nlm.nih.gov/nuccore/NC_012920.1"
+    },
+    {
+      "label": "粒線體 DNA：MedlinePlus Genetics",
+      "url": "https://medlineplus.gov/genetics/chromosome/mitochondrial-dna/"
+    },
+    {
+      "label": "p53 抓著 DNA（RCSB PDB：1TUP）",
+      "url": "https://www.rcsb.org/structure/1TUP"
+    },
+    {
+      "label": "HER2 與 trastuzumab（RCSB PDB：1N8Z）",
+      "url": "https://www.rcsb.org/structure/1N8Z"
+    },
+    {
+      "label": "EGFR 與 osimertinib（RCSB PDB：4ZAU）",
+      "url": "https://www.rcsb.org/structure/4ZAU"
+    },
+    {
+      "label": "KRAS 與 sotorasib（RCSB PDB：6OIM）",
+      "url": "https://www.rcsb.org/structure/6OIM"
+    },
+    {
+      "label": "CFTR（RCSB PDB：7SVD）",
+      "url": "https://www.rcsb.org/structure/7SVD"
+    },
+    {
+      "label": "CYP2C9 與 warfarin（RCSB PDB：1OG5）",
+      "url": "https://www.rcsb.org/structure/1OG5"
+    },
+    {
+      "label": "血紅素（RCSB PDB：1A3N）",
+      "url": "https://www.rcsb.org/structure/1A3N"
+    },
+    {
+      "label": "SRY 與 DNA（RCSB PDB：1J46）",
+      "url": "https://www.rcsb.org/structure/1J46"
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+---
+/**
+ * 台灣 45 年的癌症變化: every value comes from src/data/cancer-registry.json (rates per 100,000, WHO 2000 world standard population).
+ * Lines are drawn in data units (x = year, y = −rate) and placed with translateY + scaleY, so between steps the same line
+ * slides and stretches to the axis of that step; the axis always starts at 0. The bench holds what changed the curves, each at
+ * its own year. Props are sculpted (scripts/illustrations/shapes/screening.mjs); organs come from the library.
+ */
+import Stage, { type StageLabel } from '../Stage.astro';
+import { times } from '../draw';
+import { mol, organ, seeded } from '../library';
+import registry from '../../../data/cancer-registry.json';
+import anatomy from '../../../assets/anatomy/index.json';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+type Sex = 'f' | 'm';
+type Rates = { rate: (number | null)[] };
+const SITES = registry.sites as unknown as Record<string, Record<Sex, Rates>>;
+const Y0 = registry.first, Y1 = registry.last, N = Y1 - Y0 + 1, X0 = 120, DX = 23;
+const X = (year: number) => X0 + (year - Y0) * DX;
+const n = (v: number) => +v.toFixed(2);
+const SITE = { breast: '女性乳房', lung: '肺、支氣管及氣管', crc: '結直腸', thyroid: '甲狀腺', corpus: '子宮體', liver: '肝及肝內膽管', cervix: '子宮頸', prostate: '攝護腺', oral: '口腔、口咽及下咽' } as const;
+type Key = keyof typeof SITE;
+const rates = (k: Key, s: Sex) => SITES[SITE[k]]![s].rate.map((v) => v ?? 0);
+const at = (k: Key, s: Sex, year: number) => rates(k, s)[year - Y0]!;
+const peak = (k: Key, s: Sex) => { const r = rates(k, s), v = Math.max(...r); return { v, year: Y0 + r.indexOf(v) }; };
+const f1 = (v: number) => (Math.round(v * 10 + 1e-9) / 10).toFixed(1);
+
+/* step n (1–6): one cancer on its own axis, 0 to max; the plot is 584 units high (720 on phones) */
+const BASE = 716, H = 584, HN = 720;
+const STORY: { k: Key; sexes: Sex[]; max: number; step: number }[] = [
+  { k: 'cervix', sexes: ['f'], max: 40, step: 10 },
+  { k: 'liver', sexes: ['m', 'f'], max: 60, step: 20 },
+  { k: 'crc', sexes: ['m', 'f'], max: 60, step: 20 },
+  { k: 'thyroid', sexes: ['f', 'm'], max: 30, step: 10 },
+  { k: 'lung', sexes: ['m', 'f'], max: 50, step: 10 },
+  { k: 'oral', sexes: ['m', 'f'], max: 50, step: 10 },
+];
+const y = (i: number, v: number) => BASE - (v / STORY[i - 1]!.max) * H, yn = (i: number, v: number) => BASE - (v / STORY[i - 1]!.max) * HN;
+/* overview: women above (0–100), men below (0–60), same scale */
+const OV = { f: { b: 440, k: 3.78 }, m: { b: BASE, k: 3.78 } }, OVN = { f: { b: 256, k: 6.3 }, m: { b: BASE, k: 6.3 } };
+
+const series = (k: Key, s: Sex) => {
+  const r = rates(k, s), story = STORY.findIndex((q) => q.k === k) + 1, pts = r.map((v, i) => `${X0 + i * DX} ${n(-v)}`), rel = r.slice(1).map((v, i) => { const d = n(r[i]! - v); return `l${DX}${d < 0 ? '' : ' '}${d}`; }).join(''), top = peak(k, s);
+  const dot = (year: number, c: string) => `<path d="M${X(year)} ${n(-at(k, s, year))}h.01" class="ct__dot ${c}"/>`;
+  return `<g class="ct__s ct__s--${s} ct__s--${k}${story ? ` ct__s${story}` : ' ct__ctx'}"><path d="M${X0} 0V${n(-r[0]!)}${rel}V0Z" class="ct__area"/>${story ? `<path d="${r.map((v, i) => `M${X0 + i * DX} 0V${n(-v)}`).join('')}" class="ct__stick"/>` : ''}<path d="M${pts[0]}${rel}" class="ct__line"/>${story ? `<path d="${pts.map((p) => `M${p}h.01`).join('')}" class="ct__pt"/>${dot(top.year, 'ct__dot--top ct__dot--ring')}${dot(top.year, 'ct__dot--top')}` : ''}${dot(Y1, 'ct__dot--ring')}${dot(Y1, '')}</g>`;
+};
+const lines = [
+  ...(['breast', 'corpus', 'crc', 'lung', 'thyroid', 'liver', 'cervix', 'oral'] as const).map((k) => series(k, 'f')),
+  ...(['prostate', 'crc', 'lung', 'oral', 'liver', 'thyroid'] as const).map((k) => series(k, 'm')),
+].join('');
+const decades = [1980, 1990, 2000, 2010, 2020];
+const grid = (max: number, step: number, cls: string, show: string) => `<g class="ct__g ${cls}" data-show="${show}"><path d="${times(Math.floor(max / step), (i) => `M${X0 - 8} ${-(i + 1) * step}H${X(Y1)}`)}" class="ct__grid"/><path d="${decades.map((d) => `M${X(d)} 0V${-max}`).join('')}" class="ct__dec"/><path d="M${X0 - 8} 0H${X(Y1)}" class="ct__axis"/></g>`;
+const grids = grid(100, 50, 'ct__g--f', '0') + grid(60, 50, 'ct__g--m', '0') + STORY.map((q, i) => grid(q.max, q.step, `ct__g${i + 1}`, String(i + 1))).join('');
+/* what happened, and when: a dashed line through the chart, the thing itself on the bench */
+const EVENTS = [
+  { id: 'vaccine', year: 1984.5, w: 92, on: '0 2', pic: 'prop-vaccine' },
+  { id: 'slide', year: 1995.5, w: 128, on: '0 1', pic: 'prop-slide' },
+  { id: 'fit', year: 2004, w: 40, on: '0 3', pic: 'prop-fit' },
+  { id: 'ct', year: 2022.5, w: 104, on: '0 5', pic: 'prop-ct' },
+];
+const marks = ([[1, 1995.5], [2, 1984.5], [2, 2003.8], [3, 2004], [5, 2022.5]] as const).map(([i, year]) => `<g data-show="${i}">${year === 2003.8 ? '' : `<path d="M${n(X(year))} ${BASE}V${BASE + 40}" class="ct__event"/>`}<g class="ct__g ct__g${i}"><path d="M${n(X(year))} 0V${-STORY[i - 1]!.max}" class="ct__event"/></g></g>`).join('');
+const hover = STORY.map((q, i) => `<g class="ct__g ct__g${i + 1} ct__hit" data-show="${i + 1}" style="--m:${q.max}">${times(N, (j) => `<rect x="${Math.round(X0 + (j - 0.5) * DX)}"><title>${Y0 + j}：${q.sexes.map((s) => `${s === 'f' ? '女' : '男'} ${rates(q.k, s)[j]}`).join('、')}</title></rect>`)}</g>`).join('');
+
+const A = anatomy as unknown as Record<string, { w: number; h: number; x: number; y: number }>;
+const stand = (id: string, x: number, base: number, w: number, attr = '') => `<ellipse cx="${x + w * 0.04}" cy="${base - 2}" rx="${w * 0.42}" ry="${n(w * 0.06)}" class="ct__sh"/>${organ(id, x, n(base - (w * A[id]!.h) / A[id]!.w / 2), w, attr)}`;
+/* the place: a tiled wall, a light box with the chart on it, a long bench in front */
+const tiles = `<defs><pattern id="ct-tile" width="96" height="96" patternUnits="userSpaceOnUse"><path d="M0 .5H96M.5 0V96" class="ct__tile"/></pattern></defs><path d="M-900 -1100H2500V2000H-900Z" class="ct__bg"/><path d="M-900 -1100H2500V820H-900Z" fill="url(#ct-tile)"/>`;
+const box = (x0: number, y0: number, x1: number, y1: number, cls: string) => `<g class="${cls}"><rect x="${x0 + 8}" y="${y0 + 14}" width="${x1 - x0}" height="${y1 - y0}" rx="22" class="ct__sh"/><rect x="${x0}" y="${y0}" width="${x1 - x0}" height="${y1 - y0}" rx="22" class="ct__frame"/><rect x="${x0 + 11}" y="${y0 + 11}" width="${x1 - x0 - 22}" height="${y1 - y0 - 22}" rx="13" class="ct__glass"/>${[0.12, 0.37, 0.63, 0.88].map((t) => `<rect x="${n(x0 + (x1 - x0) * t - 26)}" y="${y0 - 5}" width="52" height="16" rx="5" class="ct__clip"/>`).join('')}</g>`;
+const room = tiles + box(30, 22, 1572, 760, 'ct__wide') + box(-60, -440, 1610, 760, 'ct__slim');
+const rnd = seeded(23);
+const crowd = ['crowd-grandpa-u', 'crowd-woman-u', 'crowd-man-a', 'crowd-grandma-u', 'crowd-woman-u', 'crowd-man-u'];
+const people = `<g data-show="0">${times(11, (i) => stand(crowd[(i * 5 + 2) % 6]!, 1236 + i * 31 + rnd() * 6, 806 + (i % 2) * 20, 48))}</g>`;
+const bench = `<path d="M-900 790H2500V838H-900Z" class="ct__top"/><path d="M-900 838H2500V1100H-900Z" class="ct__front"/><path d="M-900 838H2500" class="ct__edge"/>`;
+const shelf = `${bench}${EVENTS.map((e) => `<g data-on="${e.on}" class="ct__prop">${stand(e.pic, X(e.year), 826, e.w)}</g>`).join('')}${people}`;
+
+/* overview, right: the glass bodies with the organs these lines belong to */
+const body = (base: string, x: number, cy: number, w: number, on: string[], marksAt: [number, number, string][]) => {
+  const b = A[base]!, h = (w * b.h) / b.w, L = x - w / 2, T = cy - h / 2;
+  return `<g data-show="0" class="ct__wide">${organ(base, x, cy, w)}${on.map((id) => { const o = A[`on-${id}`]!; return organ2(`on-${id}`, L + o.x * w, T + o.y * h, o.w * w, o.h * h); }).join('')}${marksAt.map(([px, py, k]) => `<circle cx="${n(L + px * w)}" cy="${n(T + py * h)}" r="6" class="ct__key ct__key--${k}"/>`).join('')}</g>`;
+};
+const U = import.meta.glob<{ default: ImageMetadata }>('../../../assets/anatomy/on-*.webp', { eager: true });
+const organ2 = (id: string, x: number, yy: number, w: number, h: number) => (['light', 'dark'] as const).map((t) => `<image href="${U[`../../../assets/anatomy/${id}-${t}.webp`]!.default.src}" x="${n(x)}" y="${n(yy)}" width="${n(w)}" height="${n(h)}" class="only-${t}"/>`).join('');
+const bodies = body('body-f-torso', 1446, 246, 250, ['f-torso-breast', 'f-torso-uterus'], [[0.36, 0.3, 'breast'], [0.5, 0.83, 'cervix']]) + body('body-m-torso', 1446, 590, 168, ['m-torso-lungs', 'm-torso-liver', 'm-torso-large-intestine', 'm-torso-prostate'], [[0.36, 0.33, 'lung'], [0.4, 0.55, 'liver'], [0.33, 0.74, 'crc'], [0.5, 0.93, 'prostate']]);
+
+/* steps, right: the organ above (amber ring = where the cancer starts), the thing that changed the curve below */
+const ring = (x: number, yy: number, r: number) => `<circle cx="${x}" cy="${yy}" r="${r}" class="ct__ring"/>`;
+const lump = (x: number, yy: number, r: number) => `<circle cx="${x}" cy="${yy}" r="${r}" class="ct__lump"/><circle cx="${n(x - r * 0.3)}" cy="${n(yy - r * 0.35)}" r="${n(r * 0.3)}" class="ct__shine"/>`;
+const hero = (i: number, org: string, obj: string) => `<g data-show="${i}"><g class="ct__org">${org}</g><g class="ct__obj">${obj}</g></g>`;
+const fan = `<path d="M1386 498L1330 330A130 130 0 0 1 1452 330L1414 498Z" class="ct__fan"/><path d="M1384 468q16 -8 32 0M1376 440q24 -12 48 0M1366 410q34 -16 68 0M1356 380q44 -20 88 0" class="ct__wave"/>`;
+const heroes = [
+  hero(1, organ('uterus', 1400, 262, 330) + ring(1400, 318, 34), stand('prop-slide', 1396, 826, 320)),
+  hero(2, organ('liver', 1420, 250, 280) + lump(1372, 232, 14) + ring(1372, 232, 27), mol('hbv-capsid', 1352, 640, 4) + mol('hbv-capsid', 1452, 548, 2.1) + mol('hbv-capsid', 1516, 604, 1.3) + stand('prop-vaccine', 1480, 830, 196)),
+  hero(3, organ('colon', 1418, 268, 290) + lump(1493, 305, 11) + ring(1493, 305, 25), stand('prop-fit', 1400, 830, 122)),
+  hero(4, organ('thyroid', 1400, 226, 300) + fan + `<g transform="translate(1400 508) rotate(142) translate(97 -96)">${organ('prop-probe', 0, 0, 280)}</g>` + lump(1352, 302, 7) + ring(1352, 302, 20), ''),
+  hero(5, organ('lungs', 1412, 262, 320) + lump(1365, 216, 9) + ring(1365, 216, 23), stand('prop-ct', 1400, 830, 330)),
+  hero(6, `<clipPath id="ct-mouth"><circle cx="1416" cy="246" r="134"/></clipPath><circle cx="1416" cy="246" r="134" class="ct__lens"/><g clip-path="url(#ct-mouth)">${organ('mouth-quid', 1440, 238, 370)}</g><circle cx="1416" cy="246" r="134" class="ct__rim"/>`, stand('prop-betel', 1400, 826, 300)),
+].join('');
+/* overview: short connectors from a line's end to its name, coloured like the line */
+const names: [Key, Sex, string, number, number | null][] = [
+  ['breast', 'f', '乳房', 95, -318], ['lung', 'f', '肺', 276, -20], ['crc', 'f', '大腸', 306, null], ['thyroid', 'f', '甲狀腺', 336, 72], ['corpus', 'f', '子宮體', 366, null], ['liver', 'f', '肝', 396, null], ['cervix', 'f', '子宮頸', 426, 206],
+  ['crc', 'm', '大腸', 500, 402], ['lung', 'm', '肺', 530, null], ['prostate', 'm', '攝護腺', 560, null], ['oral', 'm', '口腔', 590, 478], ['liver', 'm', '肝', 620, 554],
+];
+const joins = `<g data-show="0" class="ct__wide">${names.map(([k, s, , ly]) => `<path d="M${X(Y1) + 7} ${n(OV[s].b - at(k, s, Y1) * OV[s].k)}L${X(Y1) + 30} ${ly}h8" class="ct__join ct__key--${k}"/>`).join('')}</g>`;
+
+const art = `${room}${grids}${shelf}${marks}${lines}${joins}${bodies}${heroes}${hover}`;
+
+/* ───────── labels ───────── */
+const tick = (x: number, yy: number, t: string, side: 'l' | 'b', show: string, yN = yy): StageLabel => ({ at: [x, yy], atNarrow: [x, yN], t, side, show, w: 3.01 });
+const ticks: StageLabel[] = [
+  ...[0, 50, 100].map((v) => ({ ...tick(X0 - 8, OV.f.b - v * OV.f.k, String(v), 'l', '0', OVN.f.b - v * OVN.f.k), ...(v === 100 ? { narrow: '' } : {}) })),
+  ...[0, 50].map((v) => tick(X0 - 8, OV.m.b - v * OV.m.k, String(v), 'l', '0', OVN.m.b - v * OVN.m.k)),
+  ...[1979, 1990, 2000, 2010, 2023].flatMap((d) => [tick(X(d), OV.f.b + 7, String(d), 'b', '0', OVN.f.b + 8), tick(X(d), BASE + 7, String(d), 'b', '0 1 2 3 4 5 6', BASE + 8)]),
+  ...STORY.flatMap((q, i) => times(Math.floor(q.max / q.step) + 1, (j) => `${j * q.step} `).trim().split(' ').map((v) => tick(X0 - 8, y(i + 1, +v), v, 'l', String(i + 1), yn(i + 1, +v)))),
+];
+const end = (i: number, s: Sex, dy = 0, dyN = dy): StageLabel => { const v = at(STORY[i - 1]!.k, s, Y1); return { at: [X(Y1) + 16, y(i, v) + dy], atNarrow: [X(Y1) + 36, yn(i, v) + dyN], t: `${s === 'f' ? '女性' : '男性'} ${f1(v)}`, side: 'r', show: String(i), w: 9 }; };
+const top = (i: number, s: Sex, side: 't' | 'l' | 'r' = 't', dx = 0, dxN = dx): StageLabel => { const p = peak(STORY[i - 1]!.k, s); return { at: [X(p.year) + dx, y(i, p.v) - 10], atNarrow: [X(p.year) + dxN, yn(i, p.v) - 16], t: `${p.year} 年 ${f1(p.v)}`, side, show: String(i), w: 12 }; };
+const title = (i: number, t: string, s = '每 10 萬人的新病例'): StageLabel => ({ at: [70, 58], atNarrow: [40, -196], t, s, side: 'r', look: 'big', show: String(i), w: 30 });
+const what = (i: number, x: number, t: string, s: string, narrowX = x, w = 9): StageLabel => ({ at: [x, 834], atNarrow: [narrowX, 838], t, s, side: 'b', show: `0 ${i}`, narrow: String(i), w });
+const labels: StageLabel[] = [
+  ...ticks,
+  { at: [X0 + 4, 74], atNarrow: [X0 + 6, -340], t: '女性', side: 'r', look: 'big', show: '0', w: 12 },
+  { at: [X0 + 4, 508], atNarrow: [X0 + 6, 404], t: '男性', side: 'r', look: 'big', show: '0', w: 12 },
+  ...names.map(([k, s, t, ly, lyN]): StageLabel => ({ at: [X(Y1) + 36, ly], ...(lyN === null ? { narrow: '' } : { atNarrow: [X(Y1) + 18, lyN] as const }), t: `${t} ${f1(at(k, s, Y1))}`, side: 'r', show: '0', w: 10 })),
+  what(2, X(1984.5), '1984 年', '新生兒打 B 肝疫苗', 330),
+  what(1, X(1995.5), '1995 年', '每年一次免費抹片'),
+  what(3, X(2004), '2004 年', '糞便潛血檢查'),
+  what(5, X(2022.5), '2022 年', '肺部低劑量電腦斷層', 1100, 10),
+  { at: [1396, 834], atNarrow: [772, 838], t: '每年、每 10 萬人裡', s: '有幾個人新得這種癌', side: 'b', show: '0', w: 14 },
+  // 1 cervix
+  title(1, '子宮頸癌'), top(1, 'f', 'r', 8), end(1, 'f'),
+  { at: [1400, 372], t: '子宮頸', side: 'b', show: '1', w: 14, narrow: '' },
+  { at: [1396, 834], t: '抹片', s: '橘色的是有變化的細胞', side: 'b', show: '1', w: 20, narrow: '' },
+  // 2 liver
+  title(2, '肝癌'), top(2, 'm', 't', 0, 130), end(2, 'm'), end(2, 'f'),
+  { at: [X(2003.8) + 4, y(2, 9)], atNarrow: [X(2003.8) + 6, yn(2, 9)], t: '2003 年', s: '健保給付抗病毒藥', side: 'r', show: '2', w: 10 },
+  { at: [1310, 834], t: 'B 肝病毒', s: '長期發炎會變成肝癌', side: 'b', show: '2', w: 12, narrow: '' },
+  // 3 colorectal
+  title(3, '大腸癌'), top(3, 'm', 't', 0, 20), end(3, 'm'), end(3, 'f'),
+  { at: [1400, 834], t: '採樣管', s: '驗糞便裡看不見的血', side: 'b', show: '3', w: 14, narrow: '' },
+  // 4 thyroid
+  title(4, '甲狀腺癌'), end(4, 'f'), end(4, 'm'),
+  { at: [1400, 834], atNarrow: [772, 838], t: '超音波', s: '小結節也看得見', side: 'b', show: '4', w: 14 },
+  // 5 lung
+  title(5, '肺癌'), end(5, 'm', -8), end(5, 'f', 8),
+  { at: [X(2005), y(5, 21.7) + 22], atNarrow: [X(2005), yn(5, 21.7) + 28], t: `2005 年 ${f1(at('lung', 'f', 2005))}`, side: 'b', show: '5', w: 10 },
+  { at: [1400, 834], t: '低劑量電腦斷層', s: '找得到很小的肺結節', side: 'b', show: '5', w: 14, narrow: '' },
+  // 6 oral
+  title(6, '口腔癌'), top(6, 'm', 't', -20), end(6, 'm'), end(6, 'f'),
+  { at: [1400, 834], atNarrow: [772, 838], t: '檳榔', s: '七成男性患者有嚼', side: 'b', show: '6', w: 14 },
+];
+const CN: [number, number, number] = [20, -470, 1508];
+---
+
+<Stage id="cancer-taiwan-trends" w={1600} h={900} cams={Array.from({ length: 7 }, () => [0, 10, 1600] as const)} camsNarrow={Array.from({ length: 7 }, () => CN)} labels={labels}>
+  <Fragment set:html={art} />
+</Stage>
+
+<style is:inline set:html={`
+${STORY.map((q, i) => { const j = i + 1, S = `bm-plate[data-step='${j}']`; return `.ct__g${j}{--b:${BASE}px;--k:${H / q.max}}${S} .ct__s:not(.ct__s${j}){opacity:0}${S} .ct__s${j}{--b:${BASE}px;--k:${H / q.max}}`; }).join('')}
+@container plate (max-width:44rem){bm-plate .ct__s--f,bm-plate .ct__g--f{--b:${OVN.f.b}px;--k:${OVN.f.k}}bm-plate .ct__s--m,bm-plate .ct__g--m{--b:${OVN.m.b}px;--k:${OVN.m.k}}${STORY.map((q, i) => `bm-plate .ct__g${i + 1},bm-plate[data-step='${i + 1}'] .ct__s${i + 1}{--b:${BASE}px;--k:${HN / q.max}}`).join('')}}
+`} />
+<style is:inline>
+  .stage--cancer-taiwan-trends { background: var(--plate-bg); --film: var(--room-base); }
+  .ct__s, .ct__g { transform: translateY(var(--b)) scaleY(var(--k)); }
+  .ct__s--f, .ct__g--f { --b: 440px; --k: 3.78; }
+  .ct__s--m, .ct__g--m { --b: 716px; --k: 3.78; }
+  .ct__s path, .ct__g path, .ct__join { vector-effect: non-scaling-stroke; }
+  .ct__s { --c: var(--art-metal); }
+  .ct__s--lung, .ct__key--lung { --c: var(--chart-1); }
+  .ct__s--crc, .ct__key--crc { --c: var(--chart-2); }
+  .ct__s--thyroid, .ct__key--thyroid { --c: var(--chart-3); }
+  .ct__s--oral, .ct__key--oral { --c: var(--chart-4); }
+  .ct__s--cervix, .ct__key--cervix { --c: var(--chart-5); }
+  .ct__s--liver, .ct__key--liver { --c: var(--chart-7); }
+  .ct__key--breast, .ct__key--corpus, .ct__key--prostate, .ct__ctx { --c: var(--art-metal); }
+  bm-plate:not([data-step='0']) .ct__s--m { --c2: color-mix(in oklab, var(--c) 62%, var(--c-fg)); }
+  .ct__area { fill: var(--c2, var(--c)); opacity: 0.055; }
+  .ct__line { fill: none; stroke: var(--c2, var(--c)); stroke-width: 2.4px; stroke-linejoin: round; stroke-linecap: round; }
+  .ct__stick { fill: none; stroke: var(--c2, var(--c)); stroke-width: 1px; opacity: 0; }
+  .ct__pt { fill: none; stroke: var(--c2, var(--c)); stroke-width: 5px; stroke-linecap: round; opacity: 0; }
+  .ct__dot { fill: none; stroke: var(--c2, var(--c)); stroke-width: 9px; stroke-linecap: round; }
+  .ct__s--m .ct__dot { stroke-linecap: square; stroke-width: 8px; }
+  .ct__dot.ct__dot--ring { stroke: var(--film); stroke-width: 14px; }
+  .ct__dot--top { opacity: 0; }
+  bm-plate:not([data-step='0']) .ct__s :is(.ct__pt, .ct__dot--top) { opacity: 1; }
+  bm-plate:not([data-step='0']) .ct__s .ct__stick { opacity: 0.3; }
+  bm-plate:not([data-step='0']) .ct__s .ct__area { opacity: 0.16; }
+  bm-plate:not([data-step='0']) .ct__s .ct__line { stroke-width: 3px; }
+  .ct__s--oral.ct__s--f, .ct__s--thyroid.ct__s--m { opacity: 0; }
+  bm-plate[data-step='6'] .ct__s--oral.ct__s--f, bm-plate[data-step='4'] .ct__s--thyroid.ct__s--m { opacity: 1; }
+  .ct__grid { fill: none; stroke: var(--chart-grid); stroke-width: 1px; }
+  .ct__dec { fill: none; stroke: var(--chart-grid); stroke-width: 1px; opacity: 0.6; }
+  .ct__axis { fill: none; stroke: var(--chart-axis); stroke-width: 1.4px; }
+  .ct__event { fill: none; stroke: var(--c-fg-muted); stroke-width: 1.5px; stroke-dasharray: 6 4; }
+  .ct__hit rect { y: calc(var(--m) * -1px); width: 23px; height: calc(var(--m) * 1px); fill: transparent; }
+  .ct__hit rect:hover { fill: var(--art-glow); opacity: 0.28; }
+  .ct__bg { fill: color-mix(in oklab, var(--hue-research-tools) 13%, var(--plate-bg)); }
+  .ct__tile { fill: none; stroke: color-mix(in oklab, var(--hue-research-tools) 24%, var(--plate-bg)); stroke-width: 1.5; }
+  .ct__frame { fill: var(--art-metal); }
+  .ct__glass { fill: var(--film); }
+  .ct__clip { fill: color-mix(in oklab, var(--art-metal) 60%, var(--art-ink)); }
+  .ct__slim { display: none; }
+  .ct__edge { fill: none; stroke: color-mix(in oklab, var(--hue-research-tools) 40%, var(--room-base)); stroke-width: 2; }
+  .ct__lens { fill: color-mix(in oklab, var(--hue-api-materials) 6%, var(--room-base)); }
+  .ct__rim { fill: none; stroke: var(--art-metal); stroke-width: 7; }
+  .ct__ring { fill: none; stroke: var(--art-glow); stroke-width: 5; }
+  .ct__lump { fill: var(--hue-pharma); stroke: var(--art-ink); stroke-width: 1.2; }
+  .ct__shine { fill: var(--art-paper); opacity: 0.7; }
+  .ct__top { fill: color-mix(in oklab, var(--hue-research-tools) 26%, var(--room-base)); }
+  .ct__front { fill: color-mix(in oklab, var(--hue-research-tools) 8%, var(--room-base)); }
+  .ct__sh { fill: var(--art-ink); opacity: 0.18; }
+  .ct__key { fill: var(--c); stroke: var(--film); stroke-width: 2.5; }
+  .ct__join { fill: none; stroke: var(--c); stroke-width: 1.4px; }
+  .ct__fan { fill: var(--hue-cdmo); opacity: 0.22; }
+  .ct__wave { fill: none; stroke: var(--hue-cdmo); stroke-width: 3; stroke-linecap: round; }
+  .ct__prop { --dim: 0.28; }
+  .stage--cancer-taiwan-trends [style*='lw:3.01em'] b { font-weight: var(--fw-regular); font-size: 0.92em; color: var(--chart-label); font-variant-numeric: tabular-nums; }
+  @container plate (max-width: 44rem) {
+    .ct__wide { display: none; }
+    .ct__slim { display: inline; }
+    .ct__org { transform: translate(-560px, -532px); }
+    .ct__obj { transform: translate(-130px, -940px); }
+    .stage--cancer-taiwan-trends [style*='lw:3.01em'] b { font-size: 0.86em; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .ct__s { transition: transform 0.9s cubic-bezier(0.65, 0, 0.35, 1), opacity 0.5s ease; }
+    .ct__wave { animation: plate-pulse 1.8s ease-in-out infinite; }
+  }
+</style>

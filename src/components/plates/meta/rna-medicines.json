@@ -1,0 +1,132 @@
+{
+  "id": "rna-medicines",
+  "title": "RNA 當成藥",
+  "description": "一顆剖開的細胞，左上方是細胞外，右下方是細胞核。細胞核裡，RNA 聚合酶把 DNA 抄成 RNA，修剪後的 mRNA 穿過核孔，到細胞質讓核糖體照著做蛋白質。第一條路是 mRNA 疫苗：脂質奈米粒被細胞吞進小泡，放出 mRNA，四個核糖體照著它做出新冠病毒的棘蛋白，出現在細胞表面。第二條路是 siRNA：雙股 RNA 靠一端的三個醣抓住肝細胞的受體，進入細胞後，其中一股裝進 Argonaute2，剪斷字母相配的 mRNA。第三條路在細胞核裡：SMN2 的 RNA 在修剪時常漏掉第 7 段；nusinersen 蓋住旁邊的煞車位置，第 7 段就留下來。第四條路是 tofersen：它黏上 SOD1 的 mRNA，讓 RNase H1 把 mRNA 剪斷。最後鏡頭拉遠到人體：疫苗打在上臂，inclisiran 和 vutrisiran 作用在肝臟，nusinersen 和 tofersen 打進脊椎腔。核糖體、核孔、RNA 聚合酶、Argonaute2、RNase H1、棘蛋白等依公開的原子座標塑形。各物件的大小比例、細胞膜的厚度與 RNA 的長度是示意；四條路畫在同一顆細胞裡，是為了方便比較，實際上發生在不同的細胞。",
+  "steps": [
+    {
+      "id": "overview",
+      "title": "總覽",
+      "caption": "細胞做蛋白質，靠的是抄下來的指示：細胞核裡的 DNA 先抄成 RNA，修剪成 mRNA，再送出去給核糖體照著做。RNA 藥就在這條路上動手：送一份新指示進來、剪掉一份指示，或改變修剪的方式。"
+    },
+    {
+      "id": "vaccine",
+      "title": "mRNA 疫苗",
+      "caption": "mRNA 很容易被分解，所以包在脂質奈米粒裡。細胞把奈米粒吞進小泡，脂質撐開包膜，mRNA 就跑進細胞質。核糖體照著它做出新冠病毒的棘蛋白，讓免疫系統先練習。tozinameran 就是這樣的疫苗；它的 mRNA 不會進細胞核，用完就被分解。"
+    },
+    {
+      "id": "sirna",
+      "title": "siRNA：剪掉指示",
+      "caption": "inclisiran 和 vutrisiran 的一端接著三個醣，肝細胞表面的受體會抓住它，帶進細胞。其中一股裝進 Argonaute2，當成比對用的樣本；遇到字母相配的 mRNA 就剪斷，再去找下一份。核糖體收不到指示，那種蛋白質就變少。inclisiran 對準 PCSK9，vutrisiran 對準 TTR。"
+    },
+    {
+      "id": "smn2-skip",
+      "title": "SMN2 漏掉一段",
+      "caption": "脊髓性肌肉萎縮症病人的 SMN1 基因壞了，只能靠很像的備用基因 SMN2。但 SMN2 的 RNA 在修剪時，常把第 7 段一起剪掉。紅色的蛋白質像煞車，貼在第 7 段後面，讓負責標記接點的 U1 不容易站上去。少了這一段，做出來的 SMN 蛋白短一截，不穩定，也只剩部分功能。"
+    },
+    {
+      "id": "smn2-fixed",
+      "title": "nusinersen 蓋住煞車",
+      "caption": "nusinersen 是一小段單股的反義寡核苷酸，字母剛好和煞車的位置互補。它黏上去，紅色蛋白就沒有地方貼；U1 站上接點，第 7 段留了下來，細胞能做出更多完整的 SMN 蛋白。它改變的是 RNA 的修剪，沒有動到 DNA。"
+    },
+    {
+      "id": "tofersen",
+      "title": "tofersen 找來剪刀",
+      "caption": "tofersen 也是單股，但中間 10 個字母是 DNA。它黏上 SOD1 的 mRNA 後，細胞裡的 RNase H1 認得這種 DNA 配 RNA 的雙股，就把 mRNA 那一股剪斷，SOD1 蛋白跟著減少。這種藥只對帶有 SOD1 基因突變的漸凍症病人有意義。"
+    },
+    {
+      "id": "delivery",
+      "title": "送到對的細胞",
+      "caption": "前面畫在同一顆細胞裡，是為了方便比較；實際上，每種藥進的細胞不同。疫苗打在上臂。inclisiran 和 vutrisiran 打在皮下，靠醣的標記進到肝細胞。nusinersen 和 tofersen 不容易從血液進到脊髓，要打進脊椎腔。送得到哪裡，決定了 RNA 藥能處理哪些病。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "人類核孔複合體（RCSB PDB：7R5J）",
+      "url": "https://www.rcsb.org/structure/7R5J"
+    },
+    {
+      "label": "RNA 聚合酶 II（RCSB PDB：5FLM）",
+      "url": "https://www.rcsb.org/structure/5FLM"
+    },
+    {
+      "label": "核小體（RCSB PDB：1KX5）",
+      "url": "https://www.rcsb.org/structure/1KX5"
+    },
+    {
+      "label": "核糖體（RCSB PDB：5LZS）",
+      "url": "https://www.rcsb.org/structure/5LZS"
+    },
+    {
+      "label": "新冠病毒棘蛋白（RCSB PDB：6VSB）",
+      "url": "https://www.rcsb.org/structure/6VSB"
+    },
+    {
+      "label": "Argonaute2 與配對的 RNA（RCSB PDB：9CMP）",
+      "url": "https://www.rcsb.org/structure/9CMP"
+    },
+    {
+      "label": "肝細胞的醣受體（RCSB PDB：9G76）",
+      "url": "https://www.rcsb.org/structure/9G76"
+    },
+    {
+      "label": "hnRNP A1（RCSB PDB：5MPG）",
+      "url": "https://www.rcsb.org/structure/5MPG"
+    },
+    {
+      "label": "U1 snRNP（RCSB PDB：4PJO）",
+      "url": "https://www.rcsb.org/structure/4PJO"
+    },
+    {
+      "label": "RNase H1 抓著反義寡核苷酸與 RNA（RCSB PDB：8SWB）",
+      "url": "https://www.rcsb.org/structure/8SWB"
+    },
+    {
+      "label": "BodyParts3D，© 日本生命科學資料庫中心（CC BY 4.0）",
+      "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/"
+    },
+    {
+      "label": "Human Reference Atlas，HuBMAP（CC BY 4.0）",
+      "url": "https://humanatlas.io/3d-reference-library"
+    },
+    {
+      "label": "Comirnaty 美國仿單（美國 FDA）",
+      "url": "https://www.fda.gov/media/151707/download"
+    },
+    {
+      "label": "mRNA 疫苗不進細胞核（MedlinePlus）",
+      "url": "https://medlineplus.gov/genetics/understanding/therapy/mrnavaccines/"
+    },
+    {
+      "label": "脂質奈米粒與逃出小泡（Vaccines 2026，PMC13808064）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808064/"
+    },
+    {
+      "label": "Leqvio 美國仿單（openFDA）",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LEQVIO%22&limit=1"
+    },
+    {
+      "label": "Amvuttra 美國仿單（openFDA）",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22AMVUTTRA%22&limit=1"
+    },
+    {
+      "label": "Spinraza 美國仿單（openFDA）",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22SPINRAZA%22&limit=1"
+    },
+    {
+      "label": "Qalsody 美國仿單（openFDA）",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22QALSODY%22&limit=1"
+    },
+    {
+      "label": "hnRNP A1 與 SMN2 第 7 段（eLife 2017，PMC5503513）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5503513/"
+    },
+    {
+      "label": "缺第 7 段的 SMN 蛋白較不穩定（PMC11289892）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11289892/"
+    },
+    {
+      "label": "反義寡核苷酸與 RNase H1（Pharmaceutics 2026，PMC13118739）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13118739/"
+    }
+  ]
+}
