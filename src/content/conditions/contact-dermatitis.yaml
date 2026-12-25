@@ -1,0 +1,141 @@
+kind: disease
+nameZh: 接觸性皮膚炎
+nameEn: Contact dermatitis
+aliases: [過敏性接觸性皮膚炎, 刺激性接觸性皮膚炎]
+group: skin
+depth: short
+codes:
+  icd10: [L23, L24, L25]
+spot: m-head-skin
+oneLiner: "皮膚碰到刺激物或過敏原後，又紅又癢、起水疱或乾裂"
+summary: "皮膚直接碰到某種東西後發炎，就是接觸性皮膚炎。大多數是「刺激性」，清潔劑、溶劑這類東西直接傷了皮膚；少數是「過敏性」，免疫系統對鎳、香料、染髮劑等產生過敏。找出原因並避開，通常兩三週會好。過敏一旦形成，多半會跟著一輩子。"
+mechanism:
+  text: "刺激性的，是化學物質直接傷害皮膚，碰得多、碰得久，誰都可能發生。過敏性的，是免疫系統先「記住」某種物質，之後再碰到才發作，所以第一次使用沒事，不代表不會過敏。疹子常在接觸後 24 到 48 小時才出現。"
+  src: [mlp]
+types:
+  - name: "刺激性接觸性皮膚炎"
+    text: "最常見。肥皂、清潔劑、水泥、溶劑、長時間悶濕都可能引起。有異位性皮膚炎的人較容易發生。"
+    src: [mlp]
+  - name: "過敏性接觸性皮膚炎"
+    text: "常見過敏原有鎳等金屬、香料、防腐劑、染髮劑、橡膠和黏膠。有些東西要再照到陽光才會發作。"
+    src: [mlp]
+causes:
+  - text: "南台灣一家醫學中心 2019–2023 年替 57 名病人做貼膚試驗，最常見的過敏原是鈷（24.6%）、綜合香料（19.3%）、秘魯香脂（17.5%）和鎳（15.8%）。美髮業和手部濕疹的關聯較明顯。人數少，不能代表全台灣。"
+    src: [tw]
+signs:
+  - text: "接觸的部位發紅、很癢，可能起水疱、滲水、結痂，久了變厚、脫屑。刺激性的多半乾、裂、灼痛。最常長在手上；染髮劑和化妝品則長在頭、臉、脖子。"
+    src: [mlp]
+detection:
+  - text: "醫師會問工作、保養品、飾品和最近換過的東西。反覆發作時做貼膚試驗：把可能的過敏原貼在皮膚上，兩天後撕掉，再過約兩天看反應，要回診幾次。"
+    src: [mlp]
+numbers:
+  - label: "一般人對至少一種常見接觸物過敏的比例"
+    value: "約 20.1%"
+    asOf: "2017"
+    src: prev
+    basis: study
+    note: "整理 28 項研究、20,107 人；女性 27.9%、男性 13.2%，最多的是鎳（11.4%）。測出過敏不等於正在發病。"
+care:
+  - when: "剛發作"
+    text: "先用大量清水沖掉殘留物，停止接觸，再用保濕劑修復皮膚。"
+    src: [mlp]
+  - when: "範圍大或反覆發作"
+    text: "短期使用外用類固醇，嚴重時由醫師開口服類固醇。做貼膚試驗找原因，工作引起的可能要調整工作內容。"
+    src: [mlp]
+treatments:
+  - kind: lifestyle
+    title: "避開原因與保護皮膚"
+    text: "這是最重要的一步。常擦保濕劑，用溫和的清潔用品代替肥皂。"
+    src: [mlp, nhs]
+  - kind: drug
+    title: "外用抗發炎藥"
+    text: "類固醇藥膏最常用，只適合短期；長期使用會讓皮膚更容易受刺激。醫師也可能開 tacrolimus 或 pimecrolimus 這類不含類固醇的藥膏。"
+    src: [mlp]
+research:
+  - title: "慢性手部濕疹的非類固醇藥膏"
+    stage: new
+    text: "接觸性皮膚炎最常長在手上，久了可能變成慢性手部濕疹。delgocitinib 藥膏阻斷 JAK 發炎訊號，兩項三期試驗共 960 名中重度成人，16 週後清除或幾乎清除的比例是 20% 和 29%，不含藥的乳膏是 10% 和 7%，不良事件相近。美國 2025 年 7 月核准給類固醇藥膏無效或不適用的成人。台灣未核准。"
+    src: [delta, fda25, tfda]
+  - title: "藥膏對上口服藥"
+    stage: phase3
+    text: "DELTA FORCE 試驗讓 513 名嚴重手部濕疹病人隨機用 delgocitinib 藥膏或口服 alitretinoin。12 週時藥膏組的嚴重度分數改善較多，頭痛也少很多（4% 對 32%）。兩種藥在台灣都沒有許可證。"
+    src: [force, tfda]
+trials:
+  cond: "Contact Dermatitis"
+related: [atopic-dermatitis, urticaria, seborrheic-dermatitis, drug-allergy, psoriasis]
+glossary: [immune-system, inflammation, side-effect, phase-3, tfda]
+sources:
+  - key: mlp
+    title: "Contact dermatitis（Medical Encyclopedia）"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/ency/article/000869.htm"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw
+    title: "Clinical Characteristics and Patch Test Results in 57 Patients with Contact Dermatitis in Southern Taiwan"
+    publisher: "Journal of Clinical Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40217742/"
+    type: paper
+    lang: en
+    published: "2025-03-27"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: prev
+    title: "Prevalence of contact allergy in the general population: A systematic review and meta-analysis"
+    publisher: "Contact Dermatitis"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30370565/"
+    type: paper
+    lang: en
+    published: "2018-10-29"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhs
+    title: "Contact dermatitis"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/contact-dermatitis/"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: delta
+    title: "Efficacy and safety of delgocitinib cream in adults with moderate to severe chronic hand eczema (DELTA 1 and DELTA 2): results from multicentre, randomised, controlled, double-blind, phase 3 trials"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39033766/"
+    type: paper
+    lang: en
+    published: "2024-07-18"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: fda25
+    title: "Novel Drug Approvals 2025"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: '2026-12-25'
+    note: "依成分英文名查有效許可證與適應症；查不到許可證的藥視為台灣未核准。"
+  - key: force
+    title: "Efficacy and safety of topical delgocitinib cream versus oral alitretinoin capsules in adults with severe chronic hand eczema (DELTA FORCE): a 24-week, randomised, head-to-head, phase 3 trial"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40252681/"
+    type: paper
+    lang: en
+    published: "2025-04-16"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-17
+  checkedBy: disease-checker-r
+  checkedOn: "2026-12-25"
+  notes: 逐條核對來源，統一水疱用字，補清楚療效指標與台灣許可證現況

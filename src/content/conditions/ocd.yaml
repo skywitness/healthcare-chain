@@ -1,0 +1,171 @@
+kind: disease
+nameZh: 強迫症
+nameEn: Obsessive-compulsive disorder (OCD)
+aliases: [OCD, 強迫性疾患]
+group: mental
+depth: short
+codes:
+  icd10: [F42]
+spot: m-head-brain
+picture: brain-inside
+oneLiner: "停不下來的念頭和重複動作，每天花掉很多時間、帶來痛苦"
+summary: "強迫症讓人反覆出現不想要的念頭，並用重複的動作來壓下不安，例如一直洗手、檢查門鎖。許多人知道這樣過頭，但就是停不下來。這和愛乾淨、做事講究不同：它通常每天占去一小時以上，並且影響生活。「暴露不反應治療」和血清素類藥物都有清楚的證據，2026 年的分析顯示，心理治療的效果不輸藥物。"
+mechanism:
+  text: "腦部影像研究發現，病人負責控制行為和情緒的額葉，以及深處的神經核，和一般人有差異。確切原因還不清楚，但這不是意志力不足，病人就算知道過頭，也很難自己停下來。"
+  src: [nimh]
+causes:
+- text: "基因有影響：父母或兄弟姊妹有強迫症的人，風險較高。2025 年分析 5 萬多名病人的研究找到 30 個相關的基因位置，沒有任何單一基因能決定誰會得病。"
+  src: [nimh, gwas]
+- text: "童年創傷可能和症狀有關。少數兒童在鏈球菌感染後突然出現強迫症狀，需要另外評估。"
+  src: [nimh]
+signs:
+- text: "強迫意念常見的主題有怕髒、怕忘記或弄丟東西、怕自己失控，或一定要對稱；強迫行為包括清洗、反覆檢查、數數、排列和默念。壓力大時會加重，主題也會隨時間改變。"
+  src: [nimh]
+detection:
+- text: "由精神科醫師或臨床心理師會談診斷，看念頭和動作是否每天花超過一小時、能不能控制、對生活影響多大。有些人怕被評價而不敢說出念頭的內容，診斷因此更不容易。"
+  src: [nimh]
+numbers:
+- label: "台灣一年內因強迫症就醫的比例"
+  value: "每 10 萬人約 65 人"
+  asOf: "2008"
+  src: tw
+  basis: study
+  note: "2000 到 2008 年健保資料。這只算有就醫的人，社區調查的比例更高。約半數病人同時有其他精神疾病，最常見的是憂鬱症。"
+care:
+- when: 剛開始治療
+  text: "以認知行為治療或血清素類藥物起頭，嚴重的人常兩者並用。整合 23 項試驗、1,381 人的分析中，症狀明顯改善的比例，心理治療為 64%，藥物 40%，兩者合併 73%；不過從症狀分數看，合併治療並沒有明顯勝過只做心理治療。"
+  src: [combo, nimh]
+treatments:
+- kind: other
+  title: 暴露不反應治療（ERP）
+  text: "在安全的環境裡，逐步接觸引發不安的情境，同時練習不做強迫行為。例如摸過髒東西後先不洗手。一開始會緊張，有人因此中斷，但多數人練習後症狀減少。"
+  src: [nimh]
+- kind: drug
+  title: 血清素類抗憂鬱藥
+  text: "例如 fluvoxamine、sertraline、paroxetine，台灣都核准用於強迫症。通常要 8 到 12 週才看得出效果，常見副作用有噁心、頭痛和睡不好。2026 年的統合分析發現，老藥 clomipramine 的效果估計最大，但因副作用停藥的人也較多。"
+  src: [nimh, tfda, nma]
+- kind: device
+  title: 腦部刺激
+  text: "藥物和心理治療都無效時才考慮。整合 42 項有假刺激對照的試驗，部分磁刺激和微電流刺激能降低症狀分數，但哪一種做法最好還不清楚。深層腦部刺激要開刀，只用在最嚴重的人。"
+  src: [nibs, dbs]
+taiwan:
+- text: "情緒撐不住，或出現不想活的念頭時，可以撥衛福部「1925（依舊愛我）安心專線」，24 小時免付費。立即有危險請撥 119。"
+  src: [mohw-1925]
+research:
+- title: 把療程濃縮成四天
+  stage: clinical
+  text: "「卑爾根四日治療」把暴露練習集中在四天完成。2026 年一項 119 人的隨機試驗，拿它和八週、沒有治療師帶領的網路課程比較，三個月後症狀明顯改善的比例為 61%，對照組 25%。這是單一中心的研究，追蹤也只有三個月。"
+  src: [b4dt]
+- title: 裸蓋菇素，證據還很少
+  stage: phase2
+  text: "服用後一天到一週，強迫症狀下降得很快。但 2026 年的回顧只找到 4 項研究、71 人，換一種較保守的統計方法就失去顯著性，也缺少長期資料。副作用多半短暫，但有一件嚴重不良事件。台灣沒有核准這類藥物。"
+  src: [psilo, tfda]
+trials:
+  cond: 'AREA[Condition]("obsessive-compulsive disorder" OR "obsessive compulsive disorder")'
+related: [anxiety-disorders, depression, tourette-syndrome, eating-disorders, autism]
+glossary: [placebo, control-group, side-effect]
+sources:
+- key: nimh
+  title: "Obsessive-Compulsive Disorder: When Unwanted Thoughts or Repetitive Behaviors Take Over"
+  publisher: "美國國家精神衛生研究院（NIMH）"
+  url: "https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: gwas
+  title: "Genome-wide analyses identify 30 loci associated with obsessive-compulsive disorder"
+  publisher: "Nature genetics"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40360802/"
+  type: paper
+  lang: en
+  published: "2025-05-13"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw
+  title: "Prevalence, incidence, and comorbidity of clinically diagnosed obsessive-compulsive disorder in Taiwan: a national population-based study"
+  publisher: "Psychiatry research"
+  url: "https://pubmed.ncbi.nlm.nih.gov/25169892/"
+  type: paper
+  lang: en
+  published: "2014-08-15"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: combo
+  title: "Combination of cognitive behavioral therapy and antidepressant medication versus the monotherapies for obsessive compulsive disorder: A systematic review and meta-analysis"
+  publisher: "Clinical psychology review"
+  url: "https://pubmed.ncbi.nlm.nih.gov/43111172/"
+  type: paper
+  lang: en
+  published: "2026-11-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nma
+  title: "Comparative efficacy and tolerability of pharmacological interventions for the acute treatment of obsessive-compulsive disorder across the lifespan: a systematic review and network meta-analysis"
+  publisher: "The lancet. Psychiatry"
+  url: "https://pubmed.ncbi.nlm.nih.gov/43014332/"
+  type: paper
+  lang: en
+  published: "2026-11-11"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nibs
+  title: "The efficacy of non-invasive brain stimulation interventions in obsessive-compulsive disorder management: A network meta-analysis of randomized controlled trials"
+  publisher: "Psychiatry research"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42612477/"
+  type: paper
+  lang: en
+  published: "2026-08-12"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: dbs
+  title: "What is the most efficacious target in deep brain stimulation for obsessive-compulsive disorder? A systematic review and meta-analysis"
+  publisher: "Journal of neurology, neurosurgery, and psychiatry"
+  url: "https://pubmed.ncbi.nlm.nih.gov/43025894/"
+  type: paper
+  lang: en
+  published: "2026-12-22"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: b4dt
+  title: "Concentrated Exposure Therapy vs Internet-Based Cognitive Behavioral Therapy for Obsessive-Compulsive Disorder: A Randomized Clinical Trial"
+  publisher: "JAMA network open"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42895747/"
+  type: paper
+  lang: en
+  published: "2026-10-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: psilo
+  title: "Psilocybin for obsessive-compulsive disorder: a systematic review and exploratory meta-analysis"
+  publisher: "European neuropsychopharmacology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/43181125/"
+  type: paper
+  lang: en
+  published: "2026-12-13"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mohw-1925
+  title: "「馬」上心安！「1925安心專線」春節服務不中斷"
+  publisher: "衛生福利部心理健康司"
+  url: "https://www.mohw.gov.tw/cp-16-85357-1.html"
+  type: government
+  lang: zh-TW
+  published: "2026-02-06"
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證與適應症；查不到有效許可證的藥視為台灣未核准。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-10
+  checkedBy: disease-checker-r
+  checkedOn: "2026-12-25"
+  notes: 補上合併治療未勝過單做心理治療、裸蓋菇素的嚴重不良事件，症狀主題改成與來源一致，研究分類改為臨床研究

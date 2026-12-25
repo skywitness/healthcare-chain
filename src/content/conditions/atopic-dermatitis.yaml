@@ -1,0 +1,350 @@
+kind: disease
+nameZh: 異位性皮膚炎
+nameEn: "Atopic dermatitis"
+aliases: ["異位性濕疹", "AD"]
+group: skin
+depth: full
+codes: { icd10: ["L20"] }
+spot: m-head-skin
+oneLiner: "皮膚屏障變弱又發炎，乾癢紅疹反覆發作"
+summary: "異位性皮膚炎是反覆發作的慢性濕疹，皮膚又乾又癢，越抓越嚴重。多半從嬰幼兒開始，不少孩子長大後會好轉，也有人到成年才發病。它不會傳染。目前沒有辦法斷根，但保濕、外用藥和近年的新藥，能讓多數病人的症狀控制下來。台北學童有濕疹症狀的比例，22 年間增加了好幾倍。"
+mechanism:
+  text: "皮膚最外層像一道牆，負責鎖住水分、擋住外來物。病人的這道牆比較不密，水分跑掉，過敏原和細菌也容易進來，免疫系統就跟著發炎。發炎會癢，抓了又把牆弄得更破，於是一再發作。"
+  src: [ad-mlg, ad-nhs]
+types:
+  - name: "嬰兒期"
+    nameEn: "Infantile"
+    text: "疹子常在臉、頭皮、手和腳。小嬰兒還不會抓，會用磨蹭止癢，後腦杓的頭髮可能因此變少。"
+    src: [ad-mlg, ad-dn]
+  - name: "兒童期"
+    nameEn: "Childhood"
+    text: "會走路後，疹子多移到手肘內側、膝蓋後面和脖子前側。常抓的地方會變厚變粗。到了學齡期，許多孩子會好轉。"
+    src: [ad-mlg, ad-dn]
+  - name: "青少年與成人"
+    nameEn: "Adolescent and adult"
+    text: "常見於手腕、腳踝、眼皮和手肘膝蓋彎曲處。小時候已經好了的人，也可能因為工作或家事常碰刺激物，又在手上發作。"
+    src: [ad-mlg, ad-dn]
+  - name: "成年才發病"
+    nameEn: "Adult-onset"
+    text: "有些人到成年才第一次得到。台灣皮膚科醫學會的共識指出，這類病人占相當的比例。"
+    src: [ad-tda]
+causes:
+  - text: "遺傳有影響。爸媽有異位性皮膚炎、氣喘或過敏性鼻炎，孩子就比較容易得。目前關聯最強的是 FLG 基因：病人有 20%～30% 帶有變化，沒有這個病的人約 8%～10%。帶有變化不代表一定會發病。"
+    src: [ad-mlg]
+  - text: "光靠基因解釋不了全部。台灣的學者回顧近幾十年的資料，認為病人增加得這麼快，環境因素可能也有份。"
+    src: [ad-review]
+  - text: "肥皂、清潔劑、某些布料、寵物、塵蟎、花粉、悶熱、皮膚感染和壓力，都可能讓病情變差。它們是誘發因素，不是病因。"
+    src: [ad-nhs]
+  - text: "這個病常和其他過敏一起出現。最多有六成病人之後會有氣喘或過敏性鼻炎，最多三成有食物過敏，但不是每個人都會依序得到。"
+    src: [ad-mlg]
+signs:
+  - text: "主要表現是皮膚乾、很癢，紅疹時好時壞。急性期可能滲水、結痂或起小水疱；拖久了皮膚會變厚、脫屑、裂開。"
+    src: [ad-dn, ad-mlg]
+  - text: "癢可能嚴重到睡不好，影響白天的生活。"
+    src: [ad-mlg]
+  - text: "濕疹突然惡化、起水疱、流膿、腫痛或發燒，可能是細菌感染，或單純疱疹病毒擴散造成的疱疹性濕疹，要盡快就醫。"
+    src: [ad-nhs]
+detection:
+  - text: "醫師看疹子的樣子、位置和過去的情況就能診斷，多半不必做檢查。"
+    src: [ad-dn]
+  - text: "要先分辨脂漏性皮膚炎、乾癬、接觸性皮膚炎等長得像的病。治療一直沒效時，會考慮做貼膚試驗，找出有沒有同時對某種東西接觸過敏。"
+    src: [ad-dn]
+  - text: "嚴重度常用 EASI 或 SCORAD 評分，把範圍和發炎程度換成數字。台灣健保也用 EASI 決定能不能申請新藥。"
+    src: [ad-dn, nhi-ad]
+numbers:
+  - label: "台北 6～7 歲兒童目前有濕疹症狀的比例"
+    value: "15.7%"
+    asOf: "2017"
+    src: ad-tw22
+    basis: study
+    note: "學校問卷調查，不是醫師確診。1995 年是 3.5%；13～14 歲青少年從 1.4% 增加到 9.6%。"
+  - label: "台灣健保資料中的病人數"
+    value: "377,423 人"
+    asOf: "2015"
+    src: ad-claims
+    basis: study
+    note: "2 歲以上、當年有診斷碼的人，排除同時有自體免疫疾病者。84.5% 歸為輕度，3.6% 歸為重度。"
+  - label: "一年的社會經濟負擔（估計）"
+    value: "新台幣 379 億元"
+    asOf: "2018"
+    src: ad-cost
+    basis: estimate
+    note: "包含健保費用、自付費用和工作損失，由 200 名病人的問卷推估。"
+care:
+  - when: "不論輕重都要做"
+    text: "保濕是基礎，症狀好了也要繼續。清潔時用溫和的產品代替肥皂，避開會讓自己發癢的布料、清潔劑和悶熱環境。"
+    src: [ad-nhs]
+  - when: "輕度到中度"
+    text: "發作時擦外用類固醇，把發炎壓下來。不適合或效果不夠的人，可改用不含類固醇的抗發炎藥膏。"
+    src: [ad-nhs, tfda]
+  - when: "中度到重度"
+    text: "擦藥控制不了，就加上照光、口服免疫抑制劑、生物製劑或 JAK 抑制劑。美國皮膚科醫學會 2026 年的兒童指引，強力建議的全身用藥有好幾種，其中台灣已核准的有 dupilumab、lebrikizumab、upadacitinib、abrocitinib 和 baricitinib，適用年齡各不相同。"
+    src: [ad-aadp, tfda]
+  - when: "兒童不建議的做法"
+    text: "同一份指引強力反對用口服或注射的全身性類固醇治療兒童，也不建議常規用外用抗菌藥，或用 PUVA 照光。"
+    src: [ad-aadp]
+treatments:
+  - kind: supportive
+    title: "保濕劑"
+    text: "補上流失的油脂和水分，讓皮膚屏障恢復，單獨使用或搭配任何藥物都可以。沾到保濕劑的衣物比較容易燃燒，要遠離火源。"
+    src: [ad-nhs]
+  - kind: drug
+    title: "外用類固醇"
+    text: "發作時最常用，直接壓下皮膚的發炎。強度分好幾級，醫師會依部位和年齡挑選。使用不當可能讓皮膚變薄。"
+    src: [ad-nhs, nhi-ad]
+  - kind: drug
+    title: "非類固醇抗發炎藥膏"
+    text: "tacrolimus 和 pimecrolimus 抑制皮膚裡的免疫反應，台灣核准當第二線；crisaborole 核准用於輕度到中度。要用哪一種，由醫師依年齡、部位和病情判斷。"
+    src: [tfda]
+  - kind: device
+    title: "照光治療"
+    text: "用紫外線照射皮膚，常用的是窄頻 UVB，要固定回醫療院所。光敏感、紅斑性狼瘡或皮膚癌病人不適合。"
+    src: [ad-aadp, nhi-ad]
+  - kind: drug
+    title: "口服免疫抑制劑"
+    text: "methotrexate、azathioprine 和 cyclosporin 全面壓低免疫反應。用藥期間要追蹤肝功能、腎功能、血壓和白血球。"
+    src: [ad-aadp, nhi-ad]
+  - kind: targeted
+    title: "生物製劑"
+    text: "抗體藥只擋 IL-4、IL-13 這條發炎訊號。SOLO 1 試驗 671 名成人用 dupilumab 16 週，皮膚清除或幾乎清除的有 38%，安慰劑組 10%；注射部位反應和結膜炎比較多。台灣核准 dupilumab（6 個月以上）和 lebrikizumab（12 歲以上）。"
+    drugs: [dupilumab]
+    src: [ad-solo, label-dupixent, tfda]
+  - kind: targeted
+    title: "口服 JAK 抑制劑"
+    text: "擋住細胞內傳遞發炎訊號的 JAK 酵素。673 名成人直接比較 16 週，病灶改善七成五以上的，upadacitinib 有 72.4%，dupilumab 有 62.6%，但前者較多人長痘痘。美國仿單警告嚴重感染、癌症、心血管事件和血栓。台灣核准 upadacitinib、abrocitinib 和 baricitinib。"
+    drugs: [upadacitinib]
+    src: [ad-headsup, label-rinvoq, tfda]
+taiwan:
+  - text: "健保對 12 歲以上中重度病人給付 dupilumab、upadacitinib、abrocitinib 和 lebrikizumab。要先照光並試過兩種免疫抑制劑無效，或因醫療因素不能使用；EASI 至少 16 分、紅腫面積達體表 30%，並通過事前審查（2026-11-23 版）。"
+    src: [nhi-ad]
+  - text: "6 到 11 歲的兒童，健保只給付 dupilumab，條件是外用藥加一種免疫抑制劑治療無效（2026-11-23 版）。"
+    src: [nhi-ad]
+  - text: "美國指引列出的 tralokinumab、nemolizumab、roflumilast 藥膏和 tapinarof 藥膏，在台灣查不到許可證。ruxolitinib 乳膏在台灣只核准用於白斑。"
+    src: [ad-aadp, tfda]
+research:
+  - title: "打得更久才需要一針的抗體"
+    stage: phase2
+    text: "zumilokibart 擋住 IL-13，在體內停留較久，目標是拉長打針的間隔。二期試驗 346 名成人治療 16 週，中劑量組有 65.9% 的人病灶改善七成五以上，安慰劑組 23.4%；非感染性結膜炎較多，中劑量組 5.9%，安慰劑組沒有。三期預計 2026 年下半年開始，台灣未核准。"
+    src: [ad-zumi]
+  - title: "OX40 路線接連喊停"
+    stage: phase3
+    text: "擋住 OX40 訊號，可以減少活化的 T 細胞，曾被寄予厚望。rocatinlimab 兩項三期試驗共約 1,500 人，都比安慰劑有效；但 2026 年 3 月因發現卡波西氏肉瘤病例，所有試驗停止。同年 7 月，賽諾菲也不再送審 amlitelimab，認為它和現有治療相比沒有明顯進步。"
+    src: [ad-rocket, ad-roca-stop, ad-amli-stop]
+  - title: "從出生就保濕，能不能預防"
+    stage: clinical
+    text: "美國試驗找了 1,247 名新生兒，一組從 9 週大以前開始每天全身擦保濕劑，一組不擦。到 2 歲時，發病比例是 36.1% 對 43.0%。美國皮膚科醫學會 2026 年的指引有條件地建議保濕，但不建議靠提早吃副食品、益生菌或維生素 D 來預防。"
+    src: [ad-cascade, ad-prev]
+  - title: "台灣公司的抗體藥 FB825"
+    stage: phase2
+    text: "合一生技的 FB825 正在台灣和美國做二期試驗，和安慰劑比較，預計收 114 名中重度的成人，主要結果預計 2027 年 5 月完成。目前還沒有療效數字，台灣未核准。"
+    src: [ad-fb825]
+genes:
+  - symbol: FLG
+    text: "做出絲聚蛋白的原料，讓皮膚鎖水、擋住外來物。變短以後，皮膚屏障會變差。"
+    src: [ad-mlg]
+  - symbol: CARD11
+    text: "極少數病人由它的單一基因變化造成，常合併免疫功能不足和反覆感染。"
+    src: [ad-mlg]
+  - symbol: IL4R
+    text: "做出 IL-4 和 IL-13 共用的受體，是 dupilumab 的靶點。"
+    src: [label-dupixent]
+trials: { cond: "Atopic Dermatitis" }
+companies: [sanofi, regeneron, eli-lilly, abbvie, pfizer, oneness-biotech]
+related: [asthma, allergic-rhinitis, food-allergy, contact-dermatitis, seborrheic-dermatitis, psoriasis, herpes-simplex, alopecia-areata]
+glossary: [biologic, monoclonal-antibody, placebo, control-group, inflammation, boxed-warning, prior-authorization]
+plates: [immune-response]
+sources:
+  - key: ad-mlg
+    title: "Atopic dermatitis"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/genetics/condition/atopic-dermatitis/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ad-nhs
+    title: "Atopic eczema"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/atopic-eczema/"
+    type: government
+    lang: en
+    published: "2024-09-06"
+    accessed: "2026-12-25"
+  - key: ad-dn
+    title: "Atopic dermatitis"
+    publisher: "DermNet"
+    url: "https://dermnetnz.org/topics/atopic-dermatitis"
+    type: association
+    lang: en
+    published: "2023-05"
+    accessed: "2026-12-25"
+  - key: ad-tda
+    title: "Taiwanese Dermatological Association consensus for the management of atopic dermatitis: A 2024 update"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43064617/"
+    type: paper
+    lang: en
+    published: "2026-11-20"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）。"
+  - key: ad-review
+    title: "Childhood Atopic Dermatitis in Taiwan"
+    publisher: "Pediatrics and Neonatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26510770/"
+    type: paper
+    lang: en
+    published: "2015-09-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）。"
+  - key: nhi-ad
+    title: "藥品給付規定 13.17 Dupilumab、upadacitinib、abrocitinib、lebrikizumab（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/13.17"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: ad-tw22
+    title: "Divergent 22-year trends in allergic diseases, severity, and multimorbidity among schoolchildren in Taiwan"
+    publisher: "Allergology International"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43161143/"
+    type: paper
+    lang: en
+    published: "2026-12-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）。"
+  - key: ad-claims
+    title: "Patient Characteristics, Treatment Patterns, Healthcare Resource Utilization, and Costs of Targeted Therapy-Eligible Atopic Dermatitis Patients in Taiwan-A Real-World Study"
+    publisher: "Dermatology and Therapy"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36155881/"
+    type: paper
+    lang: en
+    published: "2022-09-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）。"
+  - key: ad-cost
+    title: "Economic Burden of Atopic Dermatitis in Taiwan"
+    publisher: "Acta Dermato-Venereologica"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36789754/"
+    type: paper
+    lang: en
+    published: "2023-02-14"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名與適應症查有效的許可證。"
+  - key: ad-aadp
+    title: "Guidelines of care for the management of atopic dermatitis in pediatric patients"
+    publisher: "Journal of the American Academy of Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41949508/"
+    type: paper
+    lang: en
+    published: "2026-04-07"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）。"
+  - key: ad-solo
+    title: "Two Phase 3 Trials of Dupilumab versus Placebo in Atopic Dermatitis"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27690741/"
+    type: paper
+    lang: en
+    published: "2016-09-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）。"
+  - key: label-dupixent
+    title: "openFDA：Dupixent 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22DUPIXENT%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-04-22"
+    accessed: "2026-12-25"
+  - key: ad-headsup
+    title: "Heads Up（NCT03738397）試驗結果"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT03738397"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: label-rinvoq
+    title: "openFDA：Rinvoq 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22RINVOQ%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-11-19"
+    accessed: "2026-12-25"
+  - key: ad-zumi
+    title: "Late-Breaking Zumilokibart Meets Primary End Point in Phase 2 Atopic Dermatitis Trial"
+    publisher: "Dermatology Times"
+    url: "https://www.dermatologytimes.com/view/late-breaking-zumilokibart-meets-primary-end-point-in-phase-2-atopic-dermatitis-trial"
+    type: news
+    lang: en
+    published: "2026-09"
+    accessed: "2026-12-25"
+  - key: ad-rocket
+    title: "Efficacy and safety of rocatinlimab for the treatment of moderate-to-severe atopic dermatitis in ROCKET-IGNITE and ROCKET-HORIZON"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41314226/"
+    type: paper
+    lang: en
+    published: "2025-11-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）。"
+  - key: ad-roca-stop
+    title: "Kyowa Kirin Announces Discontinuation of Rocatinlimab Clinical Trials"
+    publisher: "協和麒麟（Kyowa Kirin）"
+    url: "https://www.kkna.kyowakirin.com/media-center/kyowa-kirin-announces-discontinuation-of-rocatinlimab-clinical-trials"
+    type: press-release
+    lang: en
+    published: "2026-03-03"
+    accessed: "2026-12-25"
+  - key: ad-amli-stop
+    title: "Sanofi announces decision not to submit amlitelimab in atopic dermatitis for global regulatory reviews"
+    publisher: "賽諾菲（Sanofi）"
+    url: "https://www.sanofi.com/en/media-room/press-releases/2026/2026-07-24-05-30-00-3332696"
+    type: press-release
+    lang: en
+    published: "2026-07-24"
+    accessed: "2026-12-25"
+  - key: ad-cascade
+    title: "Emollients to Prevent Pediatric Eczema: A Randomized Clinical Trial"
+    publisher: "JAMA Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40699587/"
+    type: paper
+    lang: en
+    published: "2025-07-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）。"
+  - key: ad-prev
+    title: "Guidelines of care for the primary prevention of atopic dermatitis and awareness of comorbid conditions in pediatric atopic dermatitis"
+    publisher: "Journal of the American Academy of Dermatology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41949509/"
+    type: paper
+    lang: en
+    published: "2026-04-07"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）。"
+  - key: ad-fb825
+    title: "FB825 異位性皮膚炎二期試驗（NCT06397911）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06397911"
+    type: registry
+    lang: en
+    published: "2026-06-15"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-19
+  checkedBy: disease-checker-r
+  checkedOn: "2026-12-25"
+  notes: 更正一筆連到別篇論文的來源網址、改寫不通順的藥膏說明，並補上台灣核准現況與適用年齡差異

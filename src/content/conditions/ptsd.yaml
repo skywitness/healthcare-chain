@@ -1,0 +1,175 @@
+kind: disease
+nameZh: 創傷後壓力症
+nameEn: Post-traumatic stress disorder (PTSD)
+aliases: [創傷後壓力症候群, 創傷後壓力疾患, PTSD]
+group: mental
+depth: short
+codes:
+  icd10: [F43.1]
+spot: m-head-brain
+picture: brain-inside
+oneLiner: "重大創傷過後一個月以上，身心仍像危險還在，難以平靜"
+summary: "經歷車禍、災難、暴力或性侵害之後，害怕和失眠是正常反應，多數人會慢慢恢復。如果超過一個月還反覆重現當時的情景、處處避開、整天緊繃，並且影響生活，就可能是創傷後壓力症。有效的治療以處理創傷記憶的心理治療為主，藥物為輔。新藥研究很熱，但曾被看好的 MDMA 輔助治療，2024 年遭美國退件。"
+mechanism:
+  text: "害怕是身體面對危險的保護機制。在這個疾病裡，腦中負責偵測威脅的杏仁核過度活躍，安全了也不容易關掉警報，所以一句話、一個地點就能讓身體回到當時的緊張狀態。"
+  src: [nimh, tms]
+causes:
+- text: "任何年齡都可能發生，親身經歷、目擊，或得知親近的人出事都可能引發。小時候受過創傷、事後缺少支持、本來就有心理疾病的人風險較高；有人陪伴和支持則能降低風險。"
+  src: [nimh]
+- text: "體質也有影響。2024 年一項約 15 萬名病人的基因研究找到 95 個相關位置，牽涉壓力、免疫和恐懼反應。"
+  src: [gwas]
+signs:
+- text: "主要分四類：不由自主地重現當時的畫面或作惡夢；避開相關的人事地物；容易受驚、暴躁、睡不好；以及自責、麻木、和人疏離。幼兒可能尿床、黏人或在遊戲中重演事件。"
+  src: [nimh]
+detection:
+- text: "由精神科醫師或心理師會談診斷，症狀要持續一個月以上並影響生活。多半在事件後三個月內出現，也可能更晚。憂鬱、焦慮和酒精問題常一起發生，需要同時評估。"
+  src: [nimh]
+numbers:
+- label: "九二一地震後三年，仍有或新出現創傷後壓力症的比例"
+  value: "4.4%"
+  asOf: "2002"
+  src: quake
+  basis: study
+  note: "追蹤 1,756 名災民。震後半年符合診斷的 418 人中，三年後還有 9.1% 符合；原本沒有的人中有 3.0% 後來出現。4.4% 是由這兩組人數換算。"
+care:
+- when: 確定診斷後
+  text: "多數治療指引把針對創傷的心理治療列為第一線，心理治療一般進行 6 到 12 週，有的更久。如果當事人仍身處危險，例如家庭暴力，要先處理安全。"
+  src: [psytx, nimh]
+treatments:
+- kind: other
+  title: 創傷焦點心理治療
+  text: "包括延長暴露、認知處理治療和眼動減敏（EMDR）。在安全的環境裡逐步面對記憶，重新整理「都是我的錯」這類想法。過程會不舒服，由受過訓練的治療師帶領。"
+  src: [psytx, nimh]
+- kind: drug
+  title: 抗憂鬱藥
+  text: "sertraline 和 paroxetine 能減輕焦慮、悲傷和麻木，但整體效果有限。台灣兩種藥都有許可證把這個病列為適應症。藥物可以和心理治療一起用。"
+  src: [nimh, invest, tfda]
+taiwan:
+- text: "台灣 28,777 名病人的健保研究發現，他們自殺死亡的風險明顯高於年齡、性別相同的人，所以治療時也要關心這件事。需要有人傾聽時，可以撥衛福部「1925（依舊愛我）安心專線」，24 小時免付費；有立即危險請撥 119。"
+  src: [tw-mort, mohw-1925]
+research:
+- title: MDMA 輔助治療被退件
+  stage: phase3
+  text: "三期試驗有 104 人，搭配心理治療後，症狀分數平均下降 23.7 分，安慰劑加心理治療下降 14.8 分；嚴重程度較高的副作用，用藥組有 5 人、安慰劑組 2 人。美國 FDA 在 2024 年 8 月拒絕核准，理由是療效和安全性的證據都不夠，例如沒有記錄受試者覺得「愉快」的反應，因此無法評估濫用風險。台灣也沒有核准。"
+  src: [mdma, crl, tfda]
+- title: 不靠迷幻感的速效藥
+  stage: phase2
+  text: "TSND-201 能快速釋放血清素等傳導物質，但不直接作用在引發幻覺的受體。2026 年發表的二期試驗有 65 人，第 64 天的症狀分數比安慰劑組多降 9.6 分，常見副作用有頭痛、噁心和血壓上升。接下來要用更大的試驗確認。"
+  src: [tsnd]
+trials:
+  cond: 'AREA[Condition]("post-traumatic stress disorder" OR PTSD)'
+related: [anxiety-disorders, depression, insomnia, alcohol-use-disorder, traumatic-brain-injury]
+glossary: [placebo, complete-response-letter, phase-2, phase-3, side-effect]
+sources:
+- key: nimh
+  title: "Post-Traumatic Stress Disorder"
+  publisher: "美國國家精神衛生研究院（NIMH）"
+  url: "https://www.nimh.nih.gov/health/publications/post-traumatic-stress-disorder-ptsd"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: tms
+  title: "Personalized fMRI-Guided TMS Targeting the Threat Neurocircuitry in PTSD: A Randomized Clinical Trial"
+  publisher: "The American journal of psychiatry"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41922982/"
+  type: paper
+  lang: en
+  published: "2026-04-02"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: gwas
+  title: "Genome-wide association analyses identify 95 risk loci and provide insights into the neurobiology of post-traumatic stress disorder"
+  publisher: "Nature genetics"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38637617/"
+  type: paper
+  lang: en
+  published: "2024-04-18"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: quake
+  title: "A three-year follow-up study of the psychosocial predictors of delayed and unresolved post-traumatic stress disorder in Taiwan Chi-Chi earthquake survivors"
+  publisher: "Psychiatry and clinical neurosciences"
+  url: "https://pubmed.ncbi.nlm.nih.gov/20602724/"
+  type: paper
+  lang: en
+  published: "2010"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: psytx
+  title: "An Update on Psychotherapy for the Treatment of PTSD"
+  publisher: "The American journal of psychiatry"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40308104/"
+  type: paper
+  lang: en
+  published: "2025"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: invest
+  title: "Investigational drugs in PTSD"
+  publisher: "Neuropsychopharmacology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41792251/"
+  type: paper
+  lang: en
+  published: "2026-03-06"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-mort
+  title: "Post-traumatic stress disorder and risk of all-cause and cause-specific mortality: a nationwide population and sibling-controlled cohort study in Taiwan"
+  publisher: "Epidemiology and psychiatric sciences"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41772820/"
+  type: paper
+  lang: en
+  published: "2026-03-03"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mdma
+  title: "MDMA-assisted therapy for moderate to severe PTSD: a randomized, placebo-controlled phase 3 trial"
+  publisher: "Nature medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37709999/"
+  type: paper
+  lang: en
+  published: "2023-09-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: crl
+  title: "openFDA：FDA 對 midomafetamine 的完整回覆函（NDA 215455）"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/transparency/crl.json?search=text:midomafetamine&limit=3"
+  type: regulator
+  lang: en
+  published: "2024-08-08"
+  accessed: "2026-12-25"
+- key: tsnd
+  title: "Efficacy and Safety of the Neuroplastogen TSND-201 for the Treatment of PTSD: A Randomized Clinical Trial"
+  publisher: "JAMA psychiatry"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41706459/"
+  type: paper
+  lang: en
+  published: "2026"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mohw-1925
+  title: "「馬」上心安！「1925安心專線」春節服務不中斷"
+  publisher: "衛生福利部心理健康司"
+  url: "https://www.mohw.gov.tw/cp-16-85357-1.html"
+  type: government
+  lang: zh-TW
+  published: "2026-02-06"
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證與適應症；查不到有效許可證的藥視為台灣未核准。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-10
+  checkedBy: disease-checker-r
+  checkedOn: "2026-12-25"
+  notes: 更正台灣適應症範圍（兩種藥都有）、研究期別標示，補上 MDMA 試驗的副作用人數

@@ -1,0 +1,129 @@
+kind: disease
+nameZh: 網路遊戲成癮
+nameEn: Gaming disorder
+aliases: [遊戲障礙症, 網路遊戲障礙症]
+group: mental
+depth: short
+codes: {}
+spot: m-head-brain
+picture: brain-inside
+oneLiner: 玩遊戲失去控制，壓過其他生活，明知有害仍停不下來
+summary: 玩得久不等於成癮。世界衛生組織把「遊戲障礙症」列入第 11 版國際疾病分類，重點是無法控制、把遊戲看得比其他事重要，而且已經造成後果仍繼續玩，嚴重影響家庭、學業或工作。它只發生在一小部分玩家身上，心理治療是主要的治療方式。
+mechanism:
+  text: 遊戲給的回饋又快又明確。有衝動控制、情緒困擾或人際困難的人，容易在遊戲裡得到現實中缺少的成就感和支持，現實問題因此更難處理，形成惡性循環。大腦怎麼改變還在研究。
+  src: [gd-guide, gd-eeg]
+causes:
+  - text: 最常一起出現的是注意力不足過動症，其次還有憂鬱、社交焦慮和廣泛性焦慮。哪一個先發生，常常分不清楚。
+    src: [gd-guide]
+  - text: 國際研究估計，男性的比例約是女性的 2.5 倍。
+    src: [gd-global]
+signs:
+  - text: 主要表現是停不下來、放棄原本的興趣和日常活動，即使成績、工作或人際關係變差，還是繼續玩，甚至玩得更多。
+    src: [who-gd]
+detection:
+  - text: 世界衛生組織的診斷原則是：行為已嚴重影響生活，而且通常持續至少 12 個月。台灣的指引也提醒，一般玩家可能有短暫的影響，影響要是長期、反覆的才比較符合診斷，避免過度診斷。
+    src: [who-gd, gd-guide]
+  - text: 自填量表只能初步篩檢，最後要由專業人員會談確認，並找出一起出現的過動、憂鬱或焦慮。
+    src: [gd-guide, gd-tw]
+numbers:
+  - label: 台灣玩網路遊戲的學生中，符合條件的比例
+    value: 3.1%
+    asOf: "2018"
+    src: gd-tw
+    basis: study
+    note: 調查 8,110 位小四到高中、有玩網路遊戲的學生，分母不是全部學生。
+  - label: 全球估計比例
+    value: 1.96%
+    asOf: "2019"
+    src: gd-global
+    basis: study
+    note: 只看抽樣較嚴謹的研究；全部 53 份研究合併是 3.05%。用哪種量表，會大幅影響結果。
+treatments:
+  - kind: other
+    title: 認知行為治療
+    text: 台灣的臨床參考指引建議作為第一線治療。它協助當事人看清楚什麼情況會想玩、用其他方式處理壓力，並重新安排生活。常結合提高改變動機的會談。
+    src: [gd-guide]
+  - kind: other
+    title: 家庭一起參與
+    text: 指引把改善親子溝通和家庭關係列為治療的一部分。對憂鬱的人，遊戲可能是重要的情緒支持，要先處理情緒，再談限制。
+    src: [gd-guide]
+  - kind: drug
+    title: 治療一起出現的疾病
+    text: 藥物主要用在合併過動症或憂鬱症的人，要由專科醫師診斷後處方。指引認為，藥物最好搭配認知行為治療。
+    src: [gd-guide]
+taiwan:
+  - text: 健保從 2021 年 7 月起，增加遊戲障礙症的暫行診斷碼，但只能填在次要診斷。衛福部也委託專家編寫了評估與治療的參考指引。
+    src: [gd-guide]
+research:
+  - title: 在學校提早介入
+    stage: clinical
+    text: 德國 PROTECT 試驗在 44 所中學比較認知行為課程和媒體素養課程，共 1,793 位學生。一年後，全體學生沒有明顯差別；但原本風險就高的 205 人裡，上認知行為課程的人症狀較輕。作者因此主張，這類課程應該優先給高風險的學生。
+    src: [gd-prev]
+  - title: 用腦波協助辨識
+    stage: clinical
+    text: 台灣的國衛院、清大等團隊比較 42 位網路成癮和 50 位沒有成癮的大學生，用腦波加上機器學習分辨兩組，準確率約 86%。人數很少，還不能用來診斷。
+    src: [gd-eeg]
+trials:
+  cond: AREA[Condition]("gaming disorder" OR "game addiction" OR "gaming addiction")
+related: [adhd, depression, anxiety-disorders, autism, insomnia]
+glossary: [control-group]
+sources:
+  - key: gd-guide
+    title: "臺灣網路成癮評估、診斷、治療及介入模式之臨床參考指引（113 年）"
+    publisher: "衛生福利部心理健康司"
+    url: "https://dep.mohw.gov.tw/DOMHAOH/cp-7596-88479-107.html"
+    type: government
+    lang: zh-TW
+    published: "2024-12"
+    accessed: "2026-12-25"
+    note: "PDF 附在頁面上；引用第一章診斷與第二章治療"
+  - key: gd-eeg
+    title: "腦波解碼網癮 機器學習助攻精準識別"
+    publisher: "國家衛生研究院（衛生福利部刊登）"
+    url: "https://www.mohw.gov.tw/cp-16-84855-1.html"
+    type: government
+    lang: zh-TW
+    published: "2025-12-18"
+    accessed: "2026-12-25"
+  - key: gd-global
+    title: "Global prevalence of gaming disorder: A systematic review and meta-analysis"
+    publisher: "Australian & New Zealand Journal of Psychiatry（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33028074/"
+    type: paper
+    lang: en
+    published: "2020-10-07"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: who-gd
+    title: "Gaming disorder"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: gd-tw
+    title: "Chinese adaptation of the Ten-Item Internet Gaming Disorder Test and prevalence estimate of Internet gaming disorder among adolescents in Taiwan"
+    publisher: "Journal of Behavioral Addictions（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30264599/"
+    type: paper
+    lang: en
+    published: "2018-09-28"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: gd-prev
+    title: "Cognitive Behavioral Therapy vs Media Literacy for Prevention of Gaming Disorder and Unspecified Internet Use Disorder: A Randomized Clinical Trial"
+    publisher: "JAMA Network Open（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42696283/"
+    type: paper
+    lang: en
+    published: "2026-09-01"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-11
+  checkedBy: disease-checker-r
+  checkedOn: "2026-12-25"
+  notes: 對照指引 PDF 原文與論文摘要逐條核對，研究分類改為臨床研究，補清楚診斷要看長期影響

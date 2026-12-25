@@ -1,0 +1,201 @@
+kind: disease
+nameZh: 酒精使用障礙症
+nameEn: Alcohol use disorder (AUD)
+aliases: [酒癮, 酒精成癮, 酒精依賴]
+group: mental
+depth: short
+codes:
+  icd10: [F10]
+spot: m-head-brain
+picture: brain-inside
+oneLiner: "明知傷身、傷感情，還是控制不了喝酒，是可以治療的病"
+summary: "酒精使用障礙症就是俗稱的酒癮。長期喝酒改變了大腦，讓人很難靠決心停下來，即使健康、工作和家庭已經出問題。它不是個性軟弱，心理治療和藥物都有證據，很多人能恢復，復發也是過程中常見的事。喝很多很久的人突然停酒可能有生命危險，要在醫療協助下進行。台灣的公費方案一年可補助最高 4 萬元的治療費。"
+mechanism:
+  text: "酒精會影響大腦的獎賞、壓力和自我控制。反覆大量飲酒後，大腦適應了酒精的存在，不喝就會不舒服，於是越來越需要它。這些變化會持續很久，所以停酒後遇到壓力或熟悉的場景，仍然容易再喝。"
+  src: [brain, niaaa]
+causes:
+- text: "遺傳約占風險的六成，其餘和環境有關，例如很早就開始喝酒、家人的飲酒習慣、童年創傷，以及憂鬱、創傷後壓力症等疾病。"
+  src: [niaaa]
+- text: "很多東亞人喝一點就臉紅，是因為 ALDH2 基因變化，酒精代謝出的乙醛容易堆積。台灣研究比較 600 名酒癮患者和 599 名健康人，發現帶有這個變化的人較少得到酒癮，但不代表不會。"
+  src: [flush, aldh]
+signs:
+- text: "常見的狀況有：喝得比打算的多、想少喝卻做不到、酒量越來越大、因喝酒耽誤工作或家庭，以及不喝就手抖、冒汗、心跳加快或睡不著。"
+  src: [niaaa]
+detection:
+- text: "醫師依過去一年符合幾項標準來判斷，11 項中有 2 到 3 項為輕度、4 到 5 項為中度、6 項以上為重度，也會評估突然停酒的風險。"
+  src: [niaaa]
+numbers:
+- label: "台灣一年內接受酒癮治療補助的人數"
+  value: "4,595 人"
+  asOf: "2025"
+  src: aud-stat
+  basis: official
+  note: "2020 年是 2,581 人。男性約占八成。這只是使用補助方案的人數，不等於病人總數。"
+- label: "台灣女性的有害飲酒比例"
+  value: "1.72%"
+  asOf: "2018"
+  src: tw-survey
+  basis: study
+  note: "全國調查，2014 年是 1.32%；同一時期男性下降，18 到 29 歲女性上升最明顯。"
+care:
+- when: 決定停酒時
+  text: "長期大量飲酒的人突然停酒，可能出現抽搐或幻覺，甚至危及生命。醫師可以用藥物讓過程更安全、比較不痛苦。"
+  src: [niaaa]
+- when: 停酒之後
+  text: "心理治療和藥物一起用，幫助辨認誘因、處理壓力，也治療同時存在的憂鬱或焦慮。再喝不等於失敗，而是要調整治療的訊號。"
+  src: [niaaa]
+treatments:
+- kind: other
+  title: 心理治療與互助團體
+  text: "專業人員幫助病人建立改變的動機，學會應付壓力和想喝的念頭，也可以邀家人一起參與。互助團體提供同伴支持，可以和藥物一起進行。"
+  src: [niaaa]
+- kind: drug
+  title: naltrexone 與 acamprosate
+  text: "前者降低想喝的衝動，後者減輕停酒後的不適。整合 118 項試驗、20,976 人的分析估計，每 11 人使用 acamprosate、或每 18 人使用 naltrexone，就多 1 人維持不喝酒。常見副作用是腹瀉、噁心。兩種在台灣都有許可證。"
+  src: [treat, jama, tfda]
+taiwan:
+- text: "衛福部的酒癮治療費用補助方案，2026 年和 2027 年都是每人每年最多補助 4 萬元，其中藥費最多 2 萬元，涵蓋門診、藥物、心理和家族治療。要到參與方案的治療機構才能使用。"
+  src: [aud-plan, aud-plan115]
+- text: "本人或家人需要有人傾聽時，可以撥衛福部「1925（依舊愛我）安心專線」，24 小時免付費；有立即危險請撥 119。"
+  src: [mohw-1925]
+research:
+- title: GLP-1 藥物能不能減少喝酒
+  stage: phase2
+  text: "GLP-1 藥物可能也降低對酒的渴望。2026 年一項 50 名求助者的八週試驗，口服 semaglutide 沒有達到主要目標（實驗室中看到酒的渴望），每天平均喝的量也沒有差別，但大量飲酒的天數減少。人數少、時間短，還要更大的試驗，這也還不是核准的用途。"
+  src: [sema, sema25]
+trials:
+  cond: 'AREA[Condition]("alcohol use disorder" OR "alcohol dependence" OR alcoholism)'
+genes:
+- symbol: ALDH2
+  text: "負責分解酒精代謝出的乙醛。變化讓人喝酒臉紅、心跳加快，也降低得到酒癮的機會。"
+  src: [flush, aldh]
+related: [alcohol-related-liver-disease, cirrhosis, depression, ptsd, opioid-use-disorder, epilepsy]
+glossary: [glp-1, placebo, phase-2, side-effect]
+sources:
+- key: niaaa
+  title: "Understanding Alcohol Use Disorder"
+  publisher: "美國國家酒精濫用與酒精中毒研究所（NIAAA）"
+  url: "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-alcohol-use-disorder"
+  type: government
+  lang: en
+  published: "2025-01"
+  accessed: "2026-12-25"
+- key: brain
+  title: "Neuroscience: The Brain in Addiction and Recovery"
+  publisher: "美國國家酒精濫用與酒精中毒研究所（NIAAA）"
+  url: "https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: treat
+  title: "Treatment for Alcohol Problems: Finding and Getting Help"
+  publisher: "美國國家酒精濫用與酒精中毒研究所（NIAAA）"
+  url: "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/treatment-alcohol-problems-finding-and-getting-help"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: flush
+  title: "ALDH2*2 but not ADH1B*2 is a causative variant gene allele for Asian alcohol flushing after a low-dose challenge: correlation of the pharmacokinetic and pharmacodynamic findings"
+  publisher: "Pharmacogenetics and genomics"
+  url: "https://pubmed.ncbi.nlm.nih.gov/25365528/"
+  type: paper
+  lang: en
+  published: "2014"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: aldh
+  title: "The role of alcohol metabolizing gene in patients with alcohol use disorder and heroin use disorder in the Taiwan Han Chinese population"
+  publisher: "Progress in neuro-psychopharmacology & biological psychiatry"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42134567/"
+  type: paper
+  lang: en
+  published: "2026-05-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: aud-stat
+  title: "酒癮治療費用補助方案執行成果統計（至 114 年）"
+  publisher: "衛生福利部心理健康司"
+  url: "https://dep.mohw.gov.tw/DOMHAOH/cp-4100-88693-107.html"
+  type: government
+  lang: zh-TW
+  published: "2026-12-04"
+  accessed: "2026-12-25"
+- key: tw-survey
+  title: "Men's decrease and women's increase in harmful alcohol use from the 2014 to 2018 national surveys in Taiwan: A harbinger for an emerging national trend in East Asia?"
+  publisher: "The International journal on drug policy"
+  url: "https://pubmed.ncbi.nlm.nih.gov/34503897/"
+  type: paper
+  lang: en
+  published: "2021-09-06"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: jama
+  title: "Pharmacotherapy for Alcohol Use Disorder: A Systematic Review and Meta-Analysis"
+  publisher: "JAMA"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37934220/"
+  type: paper
+  lang: en
+  published: "2023"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: aud-plan
+  title: "116 年度「酒癮治療費用補助方案」說明書"
+  publisher: "衛生福利部心理健康司"
+  url: "https://dep.mohw.gov.tw/DOMHAOH/cp-4100-87866-107.html"
+  type: government
+  lang: zh-TW
+  published: "2026-09-09"
+  accessed: "2026-12-25"
+  note: "116 年度即 2027 年 1 月 1 日至 12 月 31 日。"
+- key: aud-plan115
+  title: "115 年度「酒癮治療費用補助方案」說明書"
+  publisher: "衛生福利部心理健康司"
+  url: "https://dep.mohw.gov.tw/DOMHAOH/cp-4100-84400-107.html"
+  type: government
+  lang: zh-TW
+  published: "2025-11-04"
+  accessed: "2026-12-25"
+  note: "115 年度即 2026 年。"
+- key: sema
+  title: "Oral Semaglutide for Alcohol Use Disorder: A Randomized Clinical Trial"
+  publisher: "The American journal of psychiatry"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42522065/"
+  type: paper
+  lang: en
+  published: "2026-07-29"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: sema25
+  title: "Once-Weekly Semaglutide in Adults With Alcohol Use Disorder: A Randomized Clinical Trial"
+  publisher: "JAMA psychiatry"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39937469/"
+  type: paper
+  lang: en
+  published: "2025"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mohw-1925
+  title: "「馬」上心安！「1925安心專線」春節服務不中斷"
+  publisher: "衛生福利部心理健康司"
+  url: "https://www.mohw.gov.tw/cp-16-85357-1.html"
+  type: government
+  lang: zh-TW
+  published: "2026-02-06"
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證與適應症；查不到有效許可證的藥視為台灣未核准。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-10
+  checkedBy: disease-checker-r
+  checkedOn: "2026-12-25"
+  notes: 逐條核對來源、補助方案說明書與統計附件，更正 ALDH2 研究的人數說法，刪去帶貶義的別名

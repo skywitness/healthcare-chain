@@ -1,0 +1,161 @@
+kind: disease
+nameZh: 譫妄
+nameEn: Delirium
+aliases: [急性混亂狀態]
+group: mental
+depth: short
+codes:
+  icd10: [F05]
+spot: m-head-brain
+picture: brain
+oneLiner: 幾小時到幾天內突然意識混亂、時好時壞，多半是身體出了狀況
+summary: 譫妄是突然發生的混亂，注意力和清醒程度時好時壞，常見於住院的長者。它通常是警訊，表示身體有感染、脫水、藥物反應等問題。找出原因並處理，多數人會恢復，但可能要幾週。它和慢慢變差的失智症不同，兩者也可能同時存在。
+mechanism:
+  text: 疾病、缺氧、藥物或體內化學物質失衡，都可能讓大腦暫時無法正常運作。年紀大、原本就有認知問題或病情嚴重的人，比較禁不起這些變化。
+  src: [ml-del2, nice-del, del-prev]
+types:
+  - name: 活動過少型
+    nameEn: Hypoactive delirium
+    text: 看起來想睡、反應慢、退縮，最容易被漏掉。
+    src: [ml-del, nice-del]
+  - name: 活動過多型
+    nameEn: Hyperactive delirium
+    text: 躁動、坐立不安。也有人在兩種狀態之間變來變去，稱為混合型。
+    src: [ml-del]
+causes:
+  - text: 常見的誘因有感染、脫水、電解質失衡、手術和麻醉、住加護病房、鎮靜劑或鴉片類止痛藥，以及突然停酒或停藥。
+    src: [ml-del]
+  - text: 一項整合 35 份研究的分析發現，衰弱、認知障礙、曾經跌倒和身體受到約束的長者，比較容易發生。
+    src: [del-prev]
+signs:
+  - text: 在幾小時或幾天內開始，早上可能比較清楚，晚上變差。常見的有搞不清時間地點、說話沒有條理、記不住剛發生的事、情緒突然改變，也可能看到不存在的東西。
+    src: [ml-del, ml-del2]
+  - text: 意識突然改變時，應盡快就醫找原因。家人提供的訊息很重要。澳洲的研究發現，曾有譫妄的住院長者，後來新診斷失智症的風險約是沒有譫妄者的 3 倍；研究者認為可能有因果關係，但這類回顧研究還無法確定。
+    src: [ml-del2, nice-del, del-dem]
+detection:
+  - text: 醫護人員會用簡短的量表評估，例如英國指引建議一般病房用 4AT，加護病房用 CAM-ICU。之後再靠抽血、驗尿或影像找出背後的原因。分不清是譫妄還是失智時，先當作譫妄處理。
+    src: [nice-del, ml-del2]
+numbers:
+  - label: 內科住院長者出現譫妄的比例
+    value: 23.6%
+    asOf: "2024"
+    src: del-prev
+    basis: study
+    note: 全球 35 份研究、12,097 人的合併估計。
+  - label: 台北一家醫學中心腹部手術後的譫妄比例
+    value: 15.1%
+    asOf: "2012"
+    src: mhelp
+    basis: study
+    note: 65 歲以上、接受一般照護的 179 人；加上預防措施的一組是 6.6%。
+treatments:
+  - kind: other
+    title: 找出原因並處理
+    text: 治療感染、補充水分、矯正電解質、檢查並減少可能惹禍的藥。這是最重要的一步。
+    src: [ml-del, ml-del2]
+  - kind: supportive
+    title: 不用藥的照護與預防
+    text: 讓病人戴上眼鏡和助聽器，看得到時鐘，白天多活動，晚上少打擾，並有家人陪伴。台灣一項 377 人的試驗，每天由護理師陪手術後的長者說話定向、協助進食和下床活動，發生譫妄的占 6.6%，一般照護組是 15.1%。
+    src: [nice-del, mhelp]
+  - kind: drug
+    title: 短期用藥
+    text: 只有在病人非常痛苦，或可能傷到自己和別人，而安撫沒有用時，才考慮短期使用抗精神病藥。美國 2025 年的加護病房指引檢視證據後，沒有辦法就是否用它治療譫妄提出建議。
+    src: [nice-del, icu-del]
+research:
+  - title: 手術前後用藥預防
+    stage: phase3
+    text: 2026 年一份整合分析認為，鎮靜藥 dexmedetomidine 能減少手術後的譫妄，但較常出現低血壓和心跳變慢；其他藥物的證據較弱。多數藥物並沒有縮短住院或降低死亡率。
+    src: [del-drug]
+  - title: 用微弱電流刺激大腦來預防
+    stage: clinical
+    text: 德國的 MODEST 試驗讓 225 位 65 歲以上的病人，在剛做完手術時接受微弱電流或假的刺激。2026 年發表的結果，整體上沒有減少譫妄；手術時間較長的人似乎有幫助，但還要另外做試驗確認。
+    src: [modest]
+trials:
+  cond: Delirium
+related: [alzheimers-disease, lewy-body-dementia, vascular-dementia, sepsis, hip-fracture, alcohol-use-disorder]
+glossary: [side-effect, control-group]
+sources:
+  - key: ml-del2
+    title: "Delirium (Medical Encyclopedia)"
+    publisher: "美國國家醫學圖書館（MedlinePlus）"
+    url: "https://medlineplus.gov/ency/article/000740.htm"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nice-del
+    title: "Delirium: prevention, diagnosis and management in hospital and long-term care (CG103)"
+    publisher: "英國國家健康與照護卓越研究院（NICE）"
+    url: "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations"
+    type: government
+    lang: en
+    published: "2023-01-18"
+    accessed: "2026-12-25"
+  - key: del-prev
+    title: "Global incidence and prevalence of delirium and its risk factors in medically hospitalized older patients: A systematic review and meta-analysis"
+    publisher: "International Journal of Nursing Studies（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39602991/"
+    type: paper
+    lang: en
+    published: "2024-11-15"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: ml-del
+    title: "Delirium"
+    publisher: "美國國家醫學圖書館（MedlinePlus）"
+    url: "https://medlineplus.gov/delirium.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: del-dem
+    title: "Delirium and incident dementia in hospital patients in New South Wales, Australia: retrospective cohort study"
+    publisher: "BMJ（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38537951/"
+    type: paper
+    lang: en
+    published: "2024-03-27"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: mhelp
+    title: "Effect of a Modified Hospital Elder Life Program on Delirium and Length of Hospital Stay in Patients Undergoing Abdominal Surgery（台北）"
+    publisher: "JAMA Surgery（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/28538964/"
+    type: paper
+    lang: en
+    published: "2017-09-01"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: icu-del
+    title: "A Focused Update to the Clinical Practice Guidelines for the Prevention and Management of Pain, Anxiety, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU"
+    publisher: "Critical Care Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39982143/"
+    type: paper
+    lang: en
+    published: "2025-02-21"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: del-drug
+    title: "Effectiveness of drug interventions to prevent delirium after surgery for older adults: systematic review and network meta-analysis"
+    publisher: "BMJ（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41690769/"
+    type: paper
+    lang: en
+    published: "2026-02-12"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: modest
+    title: "Transcranial Electrical Stimulation and Delirium Among Postoperative Patients: A Randomized Clinical Trial"
+    publisher: "JAMA Network Open（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42611517/"
+    type: paper
+    lang: en
+    published: "2026-08-03"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-11
+  checkedBy: disease-checker-r
+  checkedOn: "2026-12-25"
+  notes: 更正失智風險研究與加護病房指引的說法，電刺激研究改歸臨床研究

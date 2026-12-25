@@ -1,0 +1,199 @@
+kind: disease
+nameZh: 飲食障礙症
+nameEn: Eating disorders
+aliases: [飲食失調, 厭食症, 暴食症, 進食障礙]
+group: mental
+depth: short
+codes:
+  icd10: [F50]
+spot: m-head-brain
+picture: brain-inside
+oneLiner: "對食物、體重或身形的困擾失去控制，傷害身體也傷害生活"
+summary: "飲食障礙症是會傷害全身器官的精神疾病，不是任性，也不是單純想減肥。常見的有厭食症、暴食症和嗜食症，各種體重、年齡和性別的人都可能發生，外表不一定看得出來。厭食症的死亡率在精神疾病中特別高，但及早治療可以恢復。青少年以家庭一起參與的治療為主，成人以心理治療和營養重建為主，藥物的角色有限。"
+mechanism:
+  text: "確切原因還不清楚。研究認為，情緒、大腦的獎賞反應和身體的代謝互相影響。長期吃得太少，心臟、骨骼、荷爾蒙和腦部都會受損；反覆用傷身的方式抵銷進食，則會讓電解質失衡，傷害牙齒和腸胃。"
+  src: [nimh, reward, gwas]
+types:
+- name: 厭食症
+  nameEn: Anorexia nervosa
+  text: "嚴格限制進食，非常害怕變胖。就算已經瘦到危險，仍可能覺得自己太重。"
+  src: [nimh]
+- name: 暴食症
+  nameEn: Bulimia nervosa
+  text: "反覆大量進食，之後用傷害身體的方式想抵銷熱量，體重常在一般範圍。"
+  src: [nimh]
+- name: 嗜食症
+  nameEn: Binge-eating disorder
+  text: "反覆失控地大量進食，事後覺得羞愧，但沒有抵銷的行為。"
+  src: [nimh]
+- name: 迴避／節制型攝食症
+  nameEn: ARFID
+  text: "因為怕噎到、怕吐，或受不了食物的口感而吃得很少，和體重或身材焦慮無關。"
+  src: [nimh]
+causes:
+- text: "遺傳、生理、心理和社會壓力共同造成。厭食症的基因研究找到 8 個相關位置，部分和代謝有關，顯示它不只是心理問題。"
+  src: [nimh, gwas]
+signs:
+- text: "身邊的人可能注意到：避開別人獨自吃飯、吃完後很自責、非常怕胖、對自己的身材看法失真。身體則可能疲倦、便秘、血壓偏低、青春期延後或牙齒受損。"
+  src: [nimh]
+detection:
+- text: "由醫師或心理專業人員了解飲食、情緒和對身材的想法，並檢查身體有沒有受到影響，也留意常一起出現的憂鬱和焦慮。有些人不覺得問題嚴重，家人的鼓勵和支持能幫助他們求助。"
+  src: [nimh]
+numbers:
+- label: "台灣 11 到 34 歲，一年內因飲食障礙就醫的比例"
+  value: "每 10 萬人 20.87 人"
+  asOf: "2012"
+  src: tw-epi
+  basis: study
+  note: "2001 到 2012 年平均，女性約為男性的 11 倍。比西方國家低，但十年間幾乎加倍，男性也在增加。"
+- label: "台灣厭食症與暴食症病人的死亡率"
+  value: "每千人年 5.42 與 2.90 人"
+  asOf: "2017"
+  src: tw-mort
+  basis: study
+  note: "2002 到 2017 年追蹤 2,143 名厭食症和 13,590 名暴食症病人，厭食症的死亡風險高於沒有這個病的對照者，診斷初期最高，之後明顯下降。"
+care:
+- when: 身體狀況不穩
+  text: "病情嚴重時可能需要住院，在監測下恢復營養、處理身體的併發症。穩定之後，再以門診的營養諮商和心理治療為主。"
+  src: [nimh, guide]
+treatments:
+- kind: other
+  title: 家庭治療
+  text: "用於青少年厭食症，由父母先負責讓孩子恢復進食，再逐步交還自主。121 人的隨機試驗拿它和以青少年為主的個人治療比較，治療結束時差距不顯著，再過一年，完全緩解的比例是 49% 對 23%，家庭治療較好。"
+  src: [fbt]
+- kind: other
+  title: 認知行為治療
+  text: "調整對食物和身材的想法，建立規律飲食，是暴食症和嗜食症的主要治療，搭配營養諮商。"
+  src: [guide, nimh]
+- kind: drug
+  title: 藥物
+  text: "fluoxetine 在台灣核准用於暴食症。美國核准 lisdexamfetamine 用於成人的中重度嗜食症，台灣沒有許可證。厭食症在美國還沒有核准的藥物。"
+  src: [tfda, vyvanse, nimh, guide]
+taiwan:
+- text: "需要有人傾聽時，可以撥衛福部「1925（依舊愛我）安心專線」，24 小時免付費；有立即危險請撥 119。"
+  src: [mohw-1925]
+research:
+- title: GLP-1 藥物能不能減少嗜食
+  stage: phase2
+  text: "GLP-1 藥物能增加飽足感，也可能降低對食物的渴望。2026 年的回顧整理 12 項小型研究，嗜食行為都有減少，但多數不到 75 人，追蹤也短；副作用以腸胃不適為主。還需要更大的隨機試驗。"
+  src: [glp1]
+- title: 裸蓋菇素輔助治療厭食症
+  stage: phase1
+  text: "2026 年發表的先導研究有 21 名成年女性，在談話治療中搭配裸蓋菇素，半年後症狀分數改善，但每個人的差異很大，也沒有獨立的對照組。常見副作用是頭痛、噁心和頭暈，有一人發生嚴重不良事件。"
+  src: [psilo]
+trials:
+  cond: 'AREA[Condition]("eating disorder" OR "anorexia nervosa" OR "bulimia nervosa" OR "binge eating disorder")'
+related: [depression, anxiety-disorders, ocd, obesity]
+glossary: [glp-1, control-group, side-effect]
+sources:
+- key: nimh
+  title: "Eating Disorders: What You Need to Know"
+  publisher: "美國國家精神衛生研究院（NIMH）"
+  url: "https://www.nimh.nih.gov/health/publications/eating-disorders"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: reward
+  title: "Pharmacodynamic Biomarker of Opioid Antagonism in Eating Disorders: A Randomized Controlled Trial"
+  publisher: "Journal of the American Academy of Child and Adolescent Psychiatry"
+  url: "https://pubmed.ncbi.nlm.nih.gov/43186920/"
+  type: paper
+  lang: en
+  published: "2026-12-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: gwas
+  title: "Genome-wide association study identifies eight risk loci and implicates metabo-psychiatric origins for anorexia nervosa"
+  publisher: "Nature genetics"
+  url: "https://pubmed.ncbi.nlm.nih.gov/31308545/"
+  type: paper
+  lang: en
+  published: "2019-07-15"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-mort
+  title: "Mortality in anorexia nervosa and bulimia nervosa: A population-based cohort study in Taiwan, 2002-2017"
+  publisher: "The International journal of eating disorders"
+  url: "https://pubmed.ncbi.nlm.nih.gov/36916458/"
+  type: paper
+  lang: en
+  published: "2023-03-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-epi
+  title: "National population-based data on the incidence, prevalence, and psychiatric comorbidity of eating disorders in Taiwanese adolescents and young adults"
+  publisher: "The International journal of eating disorders"
+  url: "https://pubmed.ncbi.nlm.nih.gov/30488563/"
+  type: paper
+  lang: en
+  published: "2018-11-28"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: guide
+  title: "Brazilian Psychiatric Association guidelines for the treatment of eating disorders"
+  publisher: "Revista brasileira de psiquiatria (Sao Paulo, Brazil"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42758807/"
+  type: paper
+  lang: en
+  published: "2026-09-18"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: fbt
+  title: "Randomized clinical trial comparing family-based treatment with adolescent-focused individual therapy for adolescents with anorexia nervosa"
+  publisher: "Archives of general psychiatry"
+  url: "https://pubmed.ncbi.nlm.nih.gov/20921118/"
+  type: paper
+  lang: en
+  published: "2010"
+  accessed: "2026-12-25"
+  note: "緩解比例見 PMC 全文（PMC3038846）表 2。"
+- key: vyvanse
+  title: "openFDA：Vyvanse（lisdexamfetamine）美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22VYVANSE%22&limit=1"
+  type: regulator
+  lang: en
+  accessed: "2026-12-25"
+- key: glp1
+  title: "Incretin-Based Therapies for the Treatment of Binge Eating-A Systematic Review"
+  publisher: "Pharmacotherapy"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41947645/"
+  type: paper
+  lang: en
+  published: "2026"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: psilo
+  title: "Psilocybin therapy for adult females with anorexia nervosa: pilot study"
+  publisher: "The British journal of psychiatry"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42414058/"
+  type: paper
+  lang: en
+  published: "2026-07-08"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mohw-1925
+  title: "「馬」上心安！「1925安心專線」春節服務不中斷"
+  publisher: "衛生福利部心理健康司"
+  url: "https://www.mohw.gov.tw/cp-16-85357-1.html"
+  type: government
+  lang: zh-TW
+  published: "2026-02-06"
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證與適應症；查不到有效許可證的藥視為台灣未核准。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-10
+  checkedBy: disease-checker-r
+  checkedOn: "2026-12-25"
+  notes: 刪去不必要的行為細節，補清楚家庭治療的比較對象與對照者說法，更正「沒有核准藥物」的適用國家

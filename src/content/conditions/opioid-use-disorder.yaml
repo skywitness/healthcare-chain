@@ -1,0 +1,194 @@
+kind: disease
+nameZh: 鴉片類物質使用障礙症
+nameEn: Opioid use disorder (OUD)
+aliases: [鴉片類藥物成癮, 海洛因成癮, 嗎啡成癮, 藥癮]
+group: mental
+depth: short
+codes:
+  icd10: [F11]
+spot: m-head-brain
+picture: brain-inside
+oneLiner: "對海洛因、嗎啡這類物質失去控制，是可治療的慢性病"
+summary: "鴉片類物質包括海洛因，也包括嗎啡、吩坦尼等合法的止痛藥。長期使用後，大腦會依賴它，停用時非常難受，因此很難單靠意志力戒掉。最怕的是過量，呼吸會變慢甚至停止。美沙冬和丁基原啡因的維持治療能穩定生活，也明顯降低死亡率。2026 年 11 月，台灣有 6,100 人接受美沙冬治療，藥費由政府負擔。"
+mechanism:
+  text: "鴉片類物質接上腦中的鴉片受體，帶來止痛和強烈的愉快感。反覆使用後，身體習慣它的存在，少了就會出現噁心、抽筋、心悸、疼痛和失眠。它也會抑制腦中管呼吸的區域，這是過量致死的主要原因。"
+  src: [ghr, nida, who]
+causes:
+- text: "遺傳、心理和環境共同造成，沒有單一原因。很多病人家裡也有人有成癮問題。沒有醫療監督、長期使用這類止痛藥，也可能走到依賴。"
+  src: [ghr, who]
+signs:
+- text: "常見的狀況是用得比打算的多、強烈渴求、明知有害仍停不下來，以及停用時出現戒斷症狀。"
+  src: [nida]
+- text: "瞳孔縮得像針尖、叫不醒、呼吸很慢或停止，三者一起出現時可能是過量，要立即撥 119。"
+  src: [who]
+detection:
+- text: "醫師依使用的情形、控制能力、生活影響和戒斷症狀來診斷，兩項以上就符合標準。必要時也會檢查 B 型、C 型肝炎和愛滋病毒，及早治療。"
+  src: [nida, plan]
+numbers:
+- label: "台灣一個月內接受美沙冬維持治療的人數"
+  value: "6,100 人"
+  asOf: "2026-11"
+  src: mmt
+  basis: official
+  note: "另有 483 人使用丁基原啡因。全台有 124 處治療機構和 30 處美沙冬給藥點。"
+- label: "台灣一年內接受藥癮治療補助、以海洛因為主的人數"
+  value: "8,970 人"
+  asOf: "2025"
+  src: planstat
+  basis: official
+  note: "同年使用補助的共 17,005 人，包含安非他命等其他藥物。"
+care:
+- when: 穩定下來
+  text: "維持治療通常是長期的，再搭配心理和社會支持。整合 36 項追蹤研究、約 75 萬人的分析發現，用藥期間的死亡風險不到沒用藥時的一半；停藥後的前四週則是治療期間的 6 倍，所以停藥需要和醫療團隊仔細計畫。"
+  src: [oat, nida]
+treatments:
+- kind: drug
+  title: 美沙冬
+  text: "同樣作用在鴉片受體，但起效慢、停留久，能減少渴求和戒斷，不會帶來強烈的快感。台灣由指定的治療機構和給藥點提供。剛開始的四週死亡和過量的風險較高，需要密切觀察。"
+  src: [nida, oat, plan, tfda]
+- kind: drug
+  title: 丁基原啡因
+  text: "只部分啟動鴉片受體，還能擋住其他鴉片類物質。台灣核准的是加了 naloxone 的舌下錠。它和美沙冬減少使用的效果相近，美沙冬可能讓人留在治療裡更久。"
+  src: [nida, tfda]
+- kind: drug
+  title: naloxone（過量解毒劑）
+  text: "能逆轉過量的作用，讓呼吸恢復，及時使用可以救命。有些國家不必處方就能取得，台灣核准的是注射劑。"
+  src: [who, tfda]
+taiwan:
+- text: "健保不給付藥癮治療，改由衛福部的補助方案支付一部分。2027 年度，成人每年的治療補助最多 3 萬 5,000 元，未滿 18 歲最多 4 萬元。美沙冬的藥費另外由政府全額負擔，丁基原啡因則補助一部分。"
+  src: [nhi51, plan]
+- text: "依毒品危害防制條例，在被發現之前主動到指定醫療機構求治的人，醫療機構不必把他送交法院或檢察機關。心情撐不住時，可以撥衛福部「1925（依舊愛我）安心專線」，24 小時免付費。"
+  src: [law21, mohw-1925]
+research:
+- title: 在維持治療上加 GLP-1 藥物
+  stage: phase2
+  text: "動物實驗中，GLP-1 藥物能減少大鼠尋找吩坦尼的行為。兩項人體試驗正在收案，分別測試 semaglutide（200 人）和 tirzepatide（310 人），都和安慰劑比較，加在原本的治療上。結果最快 2027 年才會知道。"
+  src: [rat, sema, tirz]
+genes:
+- symbol: OPRM1
+  text: "做出最主要的鴉片受體。常見的變化會影響身體對這類藥物的反應，在部分族群也和成癮風險有關。"
+  src: [ghr]
+trials:
+  cond: 'AREA[Condition]("opioid use disorder" OR "opioid dependence" OR "opioid addiction")'
+related: [hepatitis-c, hiv, alcohol-use-disorder, depression, ptsd]
+glossary: [receptor, glp-1, placebo, phase-2]
+sources:
+- key: nida
+  title: "Medications for Opioid Use Disorder"
+  publisher: "美國國家藥物濫用研究所（NIDA）"
+  url: "https://nida.nih.gov/research-topics/medications-opioid-use-disorder"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: who
+  title: "Opioid overdose"
+  publisher: "世界衛生組織（WHO）"
+  url: "https://www.who.int/news-room/fact-sheets/detail/opioid-overdose"
+  type: government
+  lang: en
+  published: "2025-08-29"
+  accessed: "2026-12-25"
+- key: ghr
+  title: "Opioid addiction"
+  publisher: "MedlinePlus Genetics"
+  url: "https://medlineplus.gov/genetics/condition/opioid-addiction/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mmt
+  title: "115 年度維持治療執行進度（11 月）"
+  publisher: "衛生福利部心理健康司"
+  url: "https://dep.mohw.gov.tw/DOMHAOH/cp-4223-85445-107.html"
+  type: government
+  lang: zh-TW
+  published: "2026-12-18"
+  accessed: "2026-12-25"
+  note: "人數為附件「11511.ods」合計欄，以身分證字號歸人。"
+- key: planstat
+  title: "藥癮治療費用補助方案執行成果統計（至 114 年）"
+  publisher: "衛生福利部心理健康司"
+  url: "https://dep.mohw.gov.tw/DOMHAOH/cp-4097-78144-107.html"
+  type: government
+  lang: zh-TW
+  published: "2026-04-09"
+  accessed: "2026-12-25"
+- key: plan
+  title: "116 年度「藥癮治療費用補助方案」說明書"
+  publisher: "衛生福利部心理健康司"
+  url: "https://dep.mohw.gov.tw/DOMHAOH/cp-509-88568-107.html"
+  type: government
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "116 年度即 2027 年 1 月 1 日至 12 月 31 日。"
+- key: oat
+  title: "Association of Opioid Agonist Treatment With All-Cause Mortality and Specific Causes of Death Among People With Opioid Dependence: A Systematic Review and Meta-analysis"
+  publisher: "JAMA psychiatry"
+  url: "https://pubmed.ncbi.nlm.nih.gov/34076676/"
+  type: paper
+  lang: en
+  published: "2021"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi51
+  title: "全民健康保險法第 51 條"
+  publisher: "全國法規資料庫"
+  url: "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0060001&flno=51"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: law21
+  title: "毒品危害防制條例第 21 條"
+  publisher: "全國法規資料庫"
+  url: "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000008&flno=21"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: rat
+  title: "Acute glucagon-like peptide-1 receptor agonist, semaglutide, attenuates cue-, drug-, and stress-induced fentanyl seeking in male Sprague-Dawley rats"
+  publisher: "Behavioural pharmacology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42228850/"
+  type: paper
+  lang: en
+  published: "2026-06-02"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: sema
+  title: "GLP-1R Agonist Treatment for Opioid Use Disorder（NCT06548490）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT06548490"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: tirz
+  title: "Evaluation of Tirzepatide as an Adjunct to Buprenorphine for the Treatment of Opioid Use Disorder（NCT06651177）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT06651177"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: mohw-1925
+  title: "「馬」上心安！「1925安心專線」春節服務不中斷"
+  publisher: "衛生福利部心理健康司"
+  url: "https://www.mohw.gov.tw/cp-16-85357-1.html"
+  type: government
+  lang: zh-TW
+  published: "2026-02-06"
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證與適應症；查不到有效許可證的藥視為台灣未核准。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-10
+  checkedBy: disease-checker-r
+  checkedOn: "2026-12-25"
+  notes: 核對衛福部統計附件與補助說明書原檔，依條文更正自行求治的規定，刪去使用方式的描述

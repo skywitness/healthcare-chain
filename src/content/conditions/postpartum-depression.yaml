@@ -1,0 +1,171 @@
+kind: disease
+nameZh: 產後憂鬱症
+nameEn: Postpartum depression
+aliases: [產後憂鬱, 周產期憂鬱症]
+group: mental
+depth: short
+codes:
+  icd10: [F53.0]
+spot: m-head-brain
+picture: brain-inside
+oneLiner: 生產後持續兩週以上的低落、焦慮或極度疲倦，可以治療，不是媽媽的錯
+summary: 很多媽媽在產後頭兩週會情緒起伏、容易掉淚，這叫「產後情緒低落」，多半會自己好轉。如果情況嚴重，或超過兩週還沒改善，就可能是產後憂鬱症，通常需要治療才會好。它和媽媽做了什麼、沒做什麼都沒有關係，心理治療和藥物都有效。
+mechanism:
+  text: 懷孕和生產前後荷爾蒙快速變化，再加上照顧新生兒的體力與情緒負擔和生活壓力，都可能促成憂鬱。基因也有影響，沒有單一原因。
+  src: [nimh-ppd]
+causes:
+  - text: 自己或家人曾有憂鬱症或雙相情緒障礙症，或上一次懷孕時曾經憂鬱的人，風險較高。
+    src: [nimh-ppd]
+  - text: 台灣的出生資料也顯示，有過敏疾病的媽媽產後一年內診斷憂鬱症的比例略高，其中以氣喘最明顯。
+    src: [ppd-tw]
+signs:
+  - text: 常見的有持續悲傷、焦慮、易怒、有罪惡感、寶寶睡了自己仍睡不著、難以和寶寶建立感情，以及一直懷疑自己照顧不好孩子。多數在產後 4 到 8 週內開始。
+    src: [nimh-ppd]
+  - text: 如果出現幻覺、妄想、極度亢奮或混亂，可能是少見的「產後精神病」。這是急症，要立即就醫。有傷害自己或寶寶的念頭時，也要馬上求助。
+    src: [nimh-ppd]
+detection:
+  - text: 台灣從 2025 年 5 月起，公費提供兩次產後健康照護，內容包括用愛丁堡憂鬱量表自我評估，再由醫師說明結果，判斷要不要轉介。
+    src: [ppd-care]
+numbers:
+  - label: 台灣產後一年內被診斷憂鬱症的比例
+    value: 0.55%
+    asOf: "2020"
+    src: ppd-tw
+    basis: study
+    note: 2011–2020 年健保資料中沒有過敏疾病的媽媽；有過敏疾病的是 0.69%。這是就醫後診斷的比例，不是實際發生率。
+  - label: 全球孕期和產後女性經歷憂鬱症的比例
+    value: 超過 10%
+    asOf: "2026"
+    src: who-dep
+    basis: official
+    note: 世界衛生組織 2026 年 9 月更新的說明，引用的是整合分析。
+treatments:
+  - kind: other
+    title: 心理治療
+    text: 認知行為治療和人際治療都有效，可以單獨做，也可以和藥物一起。
+    src: [nimh-ppd]
+  - kind: drug
+    title: 抗憂鬱藥
+    text: 通常要 4 到 8 週見效。懷孕或哺乳的人要告訴醫師，由醫師衡量好處和寶寶可能接觸到的藥量。
+    src: [nimh-ppd]
+  - kind: drug
+    title: 作用較快的 zuranolone
+    text: 調整大腦 GABA 受體的口服藥，2023 年獲美國核准。196 名重度患者的試驗中，第 15 天憂鬱量表改善 15.6 分，安慰劑組 11.6 分；常見嗜睡和頭暈，會影響開車。它還沒有和一般抗憂鬱藥直接比較過。台灣未核准。
+    src: [skylark, zur-l, zur-ap, zur-coch, tfda]
+taiwan:
+  - text: 需要有人聽你說時，可以撥衛福部 1925（依舊愛我）安心專線，24 小時免付費。孕產婦關懷專線是 0800-870-870。
+    src: [mohw-1925, ppd-care]
+research:
+  - title: zuranolone 擴大到青少年
+    stage: new
+    text: 美國在 2026 年 11 月 13 日把用途擴大到 15 歲以上。考科藍 2025 年的回顧認為，它可能有效，但會增加不良事件，而且納入的試驗都由藥廠出資。
+    src: [zur-ap, zur-l, zur-coch]
+  - title: 剖腹產時用藥預防
+    stage: phase3
+    text: 2026 年發表的試驗，讓 322 位第一次生產的媽媽在剖腹產前後使用 esketamine 或安慰劑。三個月內產後憂鬱的比例是 11.6% 和 20.9%，但主要差在產後第 7 天，滿一個月後就沒有明顯差別；用藥時約一成的人頭暈，約一成出現幻覺。目前不是標準做法。
+    src: [esk-ppd]
+trials:
+  cond: Postpartum Depression
+companies: [biogen]
+related: [depression, bipolar-disorder, anxiety-disorders, insomnia]
+glossary: [placebo, hormone, receptor]
+sources:
+  - key: nimh-ppd
+    title: "Perinatal Depression"
+    publisher: "美國國家精神衛生研究院（NIMH）"
+    url: "https://www.nimh.nih.gov/health/publications/perinatal-depression"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ppd-tw
+    title: "Risk of postpartum depression in women with allergic disorders: A nationwide cohort study involving 1,017,507 women"
+    publisher: "Journal of Affective Disorders（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39521068/"
+    type: paper
+    lang: en
+    published: "2024-11-07"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: ppd-care
+    title: "產後健康照護服務方案5/1上路 用心呵護孕產健康"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.mohw.gov.tw/cp-16-82435-1.html"
+    type: government
+    lang: zh-TW
+    published: "2025-05-09"
+    accessed: "2026-12-25"
+  - key: who-dep
+    title: "Depressive disorder (depression)"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/depression"
+    type: government
+    lang: en
+    published: "2026-09-11"
+    accessed: "2026-12-25"
+  - key: skylark
+    title: "Zuranolone for the Treatment of Postpartum Depression"
+    publisher: "American Journal of Psychiatry（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37491938/"
+    type: paper
+    lang: en
+    published: "2023-07-26"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: zur-l
+    title: "openFDA：Zurzuvae（zuranolone）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ZURZUVAE%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-11-19"
+    accessed: "2026-12-25"
+  - key: zur-ap
+    title: "openFDA：Zurzuvae（zuranolone）核准紀錄"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA217369%22"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: zur-coch
+    title: "Brexanolone, zuranolone and related neurosteroid GABA(A) receptor positive allosteric modulators for postnatal depression"
+    publisher: "Cochrane Database of Systematic Reviews（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40562419/"
+    type: paper
+    lang: en
+    published: "2025-06-26"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查未註銷、未過期的許可證與適應症"
+  - key: mohw-1925
+    title: "1925安心專線（依舊愛我）"
+    publisher: "衛生福利部心理健康司"
+    url: "https://dep.mohw.gov.tw/DOMHAOH/cp-4906-54077-107.html"
+    type: government
+    lang: zh-TW
+    published: "2025-08-28"
+    accessed: "2026-12-25"
+  - key: esk-ppd
+    title: "Prophylactic esketamine to reduce postpartum depression in primiparae: A multicentre, double-blind, randomised clinical trial"
+    publisher: "European Journal of Anaesthesiology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41607308/"
+    type: paper
+    lang: en
+    published: "2026-01-28"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-11
+  checkedBy: disease-checker-r
+  checkedOn: "2026-12-25"
+  notes: 逐條核對來源與 FDA 核准紀錄，補上試驗對象為重度患者與追蹤期間，刪去來源沒有的睡眠不足

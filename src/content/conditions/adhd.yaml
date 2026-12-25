@@ -1,0 +1,374 @@
+kind: disease
+nameZh: 注意力不足過動症
+nameEn: Attention-deficit/hyperactivity disorder (ADHD)
+aliases: [ADHD, 過動症, 過動兒, 注意力缺失過動症]
+group: mental
+depth: full
+codes:
+  icd10: [F90]
+spot: m-head-brain
+picture: brain
+oneLiner: 專心、靜下來和控制衝動比別人困難，從小開始，有些人延續到成年
+summary: 注意力不足過動症是神經發展上的差異，從兒童時期開始。主要表現是不專心、過動和衝動，有人只有其中一種。每個人偶爾都會這樣，但這群人的狀況很頻繁，在家裡、學校或職場都看得到，而且影響生活。大約三分之二的人到成年後仍有症狀。了解這個病、調整環境、訓練家長的做法，加上必要時用藥，是目前的主要處理方式。
+mechanism:
+  text: 相關的基因大多參與大腦發育，或神經細胞之間的訊號傳遞。研究發現，患者腦中的多巴胺常常偏低，這種訊號和思考、動機、行為和動作控制有關；部分腦區發育的方式也和一般人不太一樣。確切的機制還不清楚。
+  src: [mg-adhd]
+types:
+  - name: 不專注為主
+    nameEn: Predominantly inattentive
+    text: 難以專心、做事沒條理、健忘、常掉東西、容易分心。
+    src: [nimh-adhd, ml-adhd, nimh-adhd-adult]
+  - name: 過動與衝動為主
+    nameEn: Predominantly hyperactive-impulsive
+    text: 坐不住、動個不停、話很多，常插話，難以等待輪到自己。
+    src: [nimh-adhd, ml-adhd]
+  - name: 混合型
+    nameEn: Combined
+    text: 同時有不專注、過動和衝動。大多數人三方面都有一些困難。
+    src: [mg-adhd, nimh-adhd-adult]
+causes:
+  - text: 遺傳影響很大。父母、子女或手足有這個病的人，得病風險大約是一般人的 9 倍。目前找到的基因變化有幾十個，單獨影響都很小，要很多個加在一起才有差別。
+    src: [mg-adhd]
+  - text: 懷孕和生產時的併發症，以及接觸鉛等重金屬，可能提高風險。
+    src: [mg-adhd]
+  - text: 少數人是由一個罕見的基因變化或染色體異常引起，通常還會合併其他身體狀況。
+    src: [mg-adhd]
+  - text: 孕期吃乙醯胺酚（普拿疼的成分）會不會造成影響，近年爭議很大。台灣研究分析 209 萬名新生兒，整體比較時看得到關聯，改成比較同一個媽媽的孩子，關聯就消失了；不過研究者說這種比法也有偏差，還不能下定論。2026 年的總整理認為，目前證據不支持明確的因果關係。
+    src: [tw-apap, apap-umb]
+signs:
+  - text: 不專注的表現包括粗心、常漏掉細節、聽人說話像沒聽進去、做事虎頭蛇尾、常弄丟東西、健忘。
+    src: [ml-adhd]
+  - text: 過動和衝動的表現包括扭來扭去、該坐著時離開座位、話很多、搶著說話、難以等待。
+    src: [ml-adhd, mg-adhd]
+  - text: 成年後，坐不住的情形通常會減輕，不專心則比較容易留下來，變成時間管理差、常忘東忘西、難以完成大型工作。睡眠問題也很常見，最多有七成的成人患者受影響。
+    src: [nimh-adhd-adult]
+detection:
+  - text: 由受過訓練的精神科或小兒科等專業人員診斷。要看發展史、面談內容，以及家長、老師等不同人的觀察。症狀必須出現在兩個以上的場合，而且造成困擾。量表可以幫忙，但不能只靠量表診斷。
+    src: [nice-adhd]
+  - text: 成人也可以診斷，但必須在 12 歲以前就有症狀，所以醫師會問小時候的情形，或參考當時的成績單和家人的描述。
+    src: [nimh-adhd-adult]
+  - text: 女生比較容易被漏掉。台灣健保資料顯示，20 歲以下確診者男生約為女生的 4 倍；到了成人，女性反而和男性差不多或更多。
+    src: [tw-adhd-sex, nimh-adhd-adult]
+numbers:
+  - label: 台灣國小和國中學生曾有注意力不足過動症的比例
+    value: 10.1%
+    asOf: "2019"
+    src: tnescmd
+    basis: study
+    note: 全國代表性調查，面談 4,816 名三、五、七年級學生；最近 6 個月內符合診斷的是 8.7%
+  - label: 台灣兒童在健保紀錄中被診斷的比例
+    value: 5.6%
+    asOf: "2026-05"
+    src: tw-apap
+    basis: study
+    note: 2004–2015 年出生的約 208 萬名兒童。比面談調查低，可能有人符合診斷卻沒有就醫
+  - label: 全球盛行率（兒童／成人）
+    value: 約 5%／約 2.5%
+    asOf: "2026-01"
+    src: adhd-rare
+    basis: study
+  - label: 成年後症狀消失的比例
+    value: 約三分之一
+    asOf: "2026-12"
+    src: mg-adhd
+    basis: official
+care:
+  - when: 未滿 5 歲
+    text: 先教家長怎麼和孩子互動、安排生活，通常是團體課程。英國指引不建議在沒有專科第二意見的情況下，讓這個年紀的孩子用藥。
+    src: [nice-adhd]
+  - when: 5 歲以上的兒童與青少年
+    text: 先讓家長和學校了解這個病，調整環境，例如換座位、減少噪音、把工作切成小段。做了這些之後仍有明顯困擾，才考慮用藥。用藥有幫助但還有社交、情緒或自我控制的困難，可以再加上認知行為治療。
+    src: [nice-adhd]
+  - when: 成人
+    text: 同樣先調整環境，仍有明顯困擾時以藥物為主。不想用藥、無法配合或藥物效果不好的人，可以接受以注意力不足過動症為主題的心理治療；兩者也可以一起進行。
+    src: [nice-adhd]
+  - when: 用藥前後
+    text: 用藥前要評估心臟病史、血壓、心跳、身高和體重，之後定期追蹤。2025 年一份分析整理 102 項試驗，活化劑和多數非活化劑都會讓血壓、心跳小幅上升，所以不論用哪一種都要量。
+    src: [nice-adhd, adhd-cv]
+treatments:
+  - kind: drug
+    title: Methylphenidate（中樞神經活化劑）
+    text: 減少多巴胺和正腎上腺素被神經細胞回收，讓訊號留得比較久。英國指引列為兒童和青少年的第一線藥物，台灣有短效和長效劑型。瑞典 2025 年分析 14.8 萬名新確診者，開始用藥的人兩年內自殺行為、物質濫用和交通事故較少；這是觀察研究，不能證明全是藥的效果。
+    src: [l-concerta, nice-adhd, tfda, adhd-sweden]
+  - kind: drug
+    title: Atomoxetine（非活化劑）
+    text: 作用在正腎上腺素，台灣已核准。2025 年的分析顯示，它和活化劑都能在約 12 週內減輕成人的核心症狀，但中途停用的人比安慰劑組多。美國標示有警語：兒童與青少年服用初期要留意自殺想法。
+    src: [l-strattera, tfda, adhd-nma]
+  - kind: drug
+    title: 國外有、台灣還沒有的藥
+    text: 美國核准的 viloxazine 和 centanafadine，以及英國指引提到的 lisdexamfetamine 和 guanfacine，在台灣都沒有有效的藥品許可證（2026 年 12 月）。Viloxazine 和 guanfacine 早年曾以其他用途在台灣核准，都已註銷。
+    src: [l-qelbree, l-simtriyo, nice-adhd, tfda]
+  - kind: other
+    title: 家長訓練與學校配合
+    text: 教家長用清楚的規則、鼓勵和一致的做法；學校則調整座位、作業和提醒方式。這是年幼孩子的首選，也是其他年齡的基礎。
+    src: [nice-adhd]
+  - kind: other
+    title: 認知行為治療等心理治療
+    text: 練習安排時間、拆解工作、控制衝動。2025 年一份分析整理了藥物和非藥物治療共 113 項試驗、14,887 名成人，其中認知行為治療和正念在臨床人員評分上優於安慰劑或對照，但患者自己的評分沒有看到同樣差別。
+    src: [adhd-nma, nice-adhd]
+taiwan:
+  - text: 健保給付長效 methylphenidate 和 atomoxetine 給 6 到 18 歲的患者；已經用藥半年以上、滿 18 歲仍需要的人可以繼續。依 2025 年 10 月修訂的規定，19 歲以上、未滿 41 歲才第一次確診的人，要先通過事前審查，由精神科醫師開立，並先使用 atomoxetine。
+    src: [nhi-adhd]
+  - text: 台灣每年新確診的比率從 2000 年的每萬人 7.9 人升到 2011 年的 13.9 人，19 到 30 歲的增幅最大。研究者認為，需要治療卻沒就醫的人變少，可能是原因之一。
+    src: [tw-adhd-ir]
+research:
+  - title: 新藥 centanafadine 在美國核准
+    stage: new
+    text: 同時減少三種神經訊號（正腎上腺素、多巴胺、血清素）被回收，2026 年 7 月在美國核准給 6 歲以上兒童和成人。一項 459 名青少年的試驗中，6 週後較高劑量組的症狀分數降 18.5 分，安慰劑組降 14.2 分，較低劑量組沒有達標。常見副作用是食慾下降、噁心、頭痛和起疹。標示有自殺想法和濫用的警語。台灣未核准。
+    src: [a-simtriyo, l-simtriyo, cent-teen]
+  - title: 額頭貼片電刺激，結果互相矛盾
+    stage: phase2
+    text: 睡覺時在額頭貼電極、刺激三叉神經的裝置，2019 年憑 62 人的小試驗在美國放行。2026 年規模較大的驗證試驗收 150 人，4 週後和假刺激沒有差別。同年另一項 218 人的研究則說，臨床人員評分有改善，但主要症狀量表差距不明顯，而且還沒經過同儕審查。
+    src: [tns-neg, tns-pos]
+  - title: 影響較大的罕見基因
+    stage: clinical
+    text: 研究團隊比較 8,895 名患者和 53,780 名對照者的基因，找到 MAP1A、ANO8、ANK2 三個基因。帶有破壞性變化的人，得病的機會估計是一般人的 5 到 15 倍，但這種變化很少見。這些基因和神經細胞的骨架與連接有關，有助於了解病因，還不能用來篩檢。
+    src: [adhd-rare]
+genes:
+  - symbol: MAP1A
+    text: 做出撐住神經細胞骨架的蛋白質。罕見的破壞性變化會明顯提高風險。
+    src: [adhd-rare]
+  - symbol: ANK2
+    text: 幫忙把細胞表面的通道固定在正確位置，是 2025 年底找到的三個罕見風險基因之一。
+    src: [adhd-rare, up-ank2]
+  - symbol: SORCS3
+    text: 常見和罕見的變化都指向這個基因，它參與神經細胞之間的訊號調節。
+    src: [adhd-gwas, up-sorcs3]
+trials:
+  cond: '"attention deficit hyperactivity disorder"'
+related: [autism, tourette-syndrome, anxiety-disorders, depression, insomnia]
+glossary: [placebo, side-effect, gene, boxed-warning, nhi-taiwan]
+plates: [neuron-synapse]
+sources:
+  - key: mg-adhd
+    title: "Attention-deficit/hyperactivity disorder（MedlinePlus Genetics）"
+    publisher: "MedlinePlus（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/genetics/condition/attention-deficit-hyperactivity-disorder/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nimh-adhd
+    title: "Attention-Deficit/Hyperactivity Disorder (ADHD)"
+    publisher: "美國國家精神衛生研究院（NIMH）"
+    url: "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd"
+    type: government
+    lang: en
+    published: "2026-08"
+    accessed: "2026-12-25"
+  - key: ml-adhd
+    title: "Attention deficit hyperactivity disorder"
+    publisher: "MedlinePlus（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/ency/article/001551.htm"
+    type: government
+    lang: en
+    published: "2026-05-15"
+    accessed: "2026-12-25"
+  - key: nimh-adhd-adult
+    title: "ADHD in Adults: 4 Things to Know"
+    publisher: "美國國家精神衛生研究院（NIMH）"
+    url: "https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: tw-apap
+    title: "Maternal Acetaminophen Use and Child Neurodevelopment"
+    publisher: "JAMA Pediatrics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41801232/"
+    type: paper
+    lang: en
+    published: "2026-05-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: apap-umb
+    title: "Prenatal exposure to paracetamol and the risk of autism and attention-deficit/hyperactivity disorder: An umbrella review and meta-meta-analysis"
+    publisher: "Developmental Medicine and Child Neurology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42773841/"
+    type: paper
+    lang: en
+    published: "2026-09-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nice-adhd
+    title: "Attention deficit hyperactivity disorder: diagnosis and management（NG87）"
+    publisher: "英國國家健康暨照顧卓越研究院（NICE）"
+    url: "https://www.nice.org.uk/guidance/ng87/chapter/Recommendations"
+    type: government
+    lang: en
+    published: "2026-11-24"
+    accessed: "2026-12-25"
+  - key: tw-adhd-sex
+    title: "Gender ratios of administrative prevalence and incidence of attention-deficit/hyperactivity disorder (ADHD) across the lifespan: A nationwide population-based study in Taiwan"
+    publisher: "Psychiatry Research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27525828/"
+    type: paper
+    lang: en
+    published: "2016-10-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tnescmd
+    title: "Prevalence of DSM-5 mental disorders in a nationally representative sample of children in Taiwan: methodology and main findings"
+    publisher: "Epidemiology and Psychiatric Sciences"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30696515/"
+    type: paper
+    lang: en
+    published: "2019-01-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PMC 全文（PMC8061245）。"
+  - key: adhd-rare
+    title: "Rare genetic variants confer a high risk of ADHD and implicate neuronal biology"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41224997/"
+    type: paper
+    lang: en
+    published: "2025-11-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: adhd-cv
+    title: "Comparative cardiovascular safety of medications for attention-deficit hyperactivity disorder in children, adolescents, and adults: a systematic review and network meta-analysis"
+    publisher: "The Lancet Psychiatry"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40203844/"
+    type: paper
+    lang: en
+    published: "2025-04-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: l-concerta
+    title: "CONCERTA（methylphenidate）藥品標示"
+    publisher: "openFDA（美國 FDA 藥品標示）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22CONCERTA%22&limit=1"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: adhd-sweden
+    title: "ADHD drug treatment and risk of suicidal behaviours, substance misuse, accidental injuries, transport accidents, and criminality: emulation of target trials"
+    publisher: "BMJ"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40803836/"
+    type: paper
+    lang: en
+    published: "2025-08-13"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: l-strattera
+    title: "STRATTERA（atomoxetine）藥品標示"
+    publisher: "openFDA（美國 FDA 藥品標示）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22STRATTERA%22&limit=1"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: adhd-nma
+    title: "Comparative efficacy and acceptability of pharmacological, psychological, and neurostimulatory interventions for ADHD in adults: a systematic review and component network meta-analysis"
+    publisher: "The Lancet Psychiatry"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39701638/"
+    type: paper
+    lang: en
+    published: "2025-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: l-qelbree
+    title: "QELBREE（viloxazine）藥品標示"
+    publisher: "openFDA（美國 FDA 藥品標示）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22QELBREE%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-10-05"
+    accessed: "2026-12-25"
+  - key: l-simtriyo
+    title: "SIMTRIYO（centanafadine）藥品標示"
+    publisher: "openFDA（美國 FDA 藥品標示）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22SIMTRIYO%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-10-16"
+    accessed: "2026-12-25"
+  - key: nhi-adhd
+    title: "藥品給付規定 1.3.5 Methylphenidate HCl 緩釋劑型、atomoxetine HCl（114/10/1 修訂）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/1.3.5"
+    type: law
+    lang: zh-TW
+    published: "2025-10-01"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: tw-adhd-ir
+    title: "Trends in incidence rates of diagnosed attention-deficit/hyperactivity disorder (ADHD) over 12 years in Taiwan: A nationwide population-based study"
+    publisher: "Psychiatry Research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31981938/"
+    type: paper
+    lang: en
+    published: "2020-01-14"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: a-simtriyo
+    title: "Drugs@FDA：NDA218145 SIMTRIYO（centanafadine）"
+    publisher: "美國食品藥物管理局（FDA），openFDA"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:NDA218145"
+    type: regulator
+    lang: en
+    published: "2026-07-24"
+    accessed: "2026-12-25"
+  - key: cent-teen
+    title: "Centanafadine for Attention-Deficit/Hyperactivity Disorder in Adolescents: A Randomized Clinical Trial"
+    publisher: "Journal of the American Academy of Child and Adolescent Psychiatry"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40619095/"
+    type: paper
+    lang: en
+    published: "2025-07-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tns-neg
+    title: "External trigeminal nerve stimulation in youth with ADHD: a randomized, sham-controlled, phase 2b trial"
+    publisher: "Nature Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41545587/"
+    type: paper
+    lang: en
+    published: "2026-01-16"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tns-pos
+    title: "Clinical Efficacy of Trigeminal Nerve Stimulation in Pediatric ADHD: A Double-Blind Randomized Controlled Trial"
+    publisher: "Research Square（預印本）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42990756/"
+    type: paper
+    lang: en
+    published: "2026-10-30"
+    accessed: "2026-12-25"
+    note: "預印本，尚未經同儕審查；讀取的是 PubMed 摘要。"
+  - key: up-ank2
+    title: "ANK2 — Ankyrin-2"
+    publisher: "UniProt"
+    url: "https://www.uniprot.org/uniprotkb/Q01484/entry"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+  - key: adhd-gwas
+    title: "Genome-wide analyses of ADHD identify 27 risk loci, refine the genetic architecture and implicate several cognitive domains"
+    publisher: "Nature Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36702997/"
+    type: paper
+    lang: en
+    published: "2023-01-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: up-sorcs3
+    title: "SORCS3 — VPS10 domain-containing receptor SorCS3"
+    publisher: "UniProt"
+    url: "https://www.uniprot.org/uniprotkb/Q9UPU3/entry"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-12
+  checkedBy: disease-checker-r
+  checkedOn: "2026-12-25"
+  notes: 更正台灣許可證現況（兩種藥曾核准、已註銷）、補上兄弟姊妹比較法的限制與新藥低劑量未達標、刪掉來源沒有的「容易被忽略」

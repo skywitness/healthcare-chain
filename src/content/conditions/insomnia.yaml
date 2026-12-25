@@ -1,0 +1,368 @@
+kind: disease
+nameZh: 失眠
+nameEn: Insomnia disorder
+aliases: [失眠症, 慢性失眠, 睡不著, 淺眠]
+group: mental
+depth: full
+codes:
+  icd10: [F51.0, G47.0]
+spot: m-head-brain
+picture: brain
+oneLiner: 有時間也有地方睡，卻睡不著、睡不久或太早醒，白天也受影響
+summary: 失眠是指有足夠的時間和合適的環境，卻睡不著、半夜一直醒，或太早醒來，隔天疲倦、心情差、難以專心。每週至少三晚、持續三個月以上，稱為慢性失眠。成人大約每 6 到 10 人就有 1 人。各國指引的第一線治療不是安眠藥，而是失眠的認知行為治療。近年也有作用在「清醒訊號」的新型安眠藥，2026 年台灣又多了一種。
+mechanism:
+  text: 失眠的人，大腦和身體在該休息時仍處於「過度清醒」的狀態，睡眠時的腦波也比較活躍。擔心睡不著、一直看時鐘，會讓人更清醒，形成惡性循環。大腦裡有一種叫食慾素（orexin）的訊號負責維持清醒，新型安眠藥就是擋住它。
+  src: [hyper, nhlbi-cause, l-quviviq]
+types:
+  - name: 短期失眠
+    nameEn: Short-term insomnia
+    text: 因為壓力、作息或環境改變而睡不好，持續幾天到幾週。
+    src: [nhlbi]
+  - name: 慢性失眠
+    nameEn: Chronic insomnia
+    text: 每週至少三晚睡不好，持續三個月以上，而且無法完全用其他健康問題解釋。
+    src: [nhlbi]
+  - name: 入睡困難
+    text: 躺很久才睡著，年輕的成人比較常見。
+    src: [nhlbi-sx]
+  - name: 睡眠維持困難與早醒
+    text: 半夜常醒來，或太早醒來後就睡不回去。這是最常見的表現，年長者尤其多。
+    src: [nhlbi-sx]
+causes:
+  - text: 常見的誘因是工作、課業、金錢或家庭的壓力，親人過世，以及作息變動、時差或輪班。
+    src: [nhlbi-cause]
+  - text: 咖啡因、尼古丁、酒精，睡前看螢幕，臥室太亮、太吵或溫度不合適，都會干擾睡眠。
+    src: [nhlbi-cause]
+  - text: 年紀愈大愈容易失眠，女性比男性多。懷孕和更年期的荷爾蒙變化也會影響睡眠。
+    src: [nhlbi-cause]
+  - text: 失眠會在家族中出現。一項 236 萬人的研究找到 554 個相關的基因位置，每一個影響都很小，很多和神經細胞之間的訊號傳遞有關。
+    src: [nhlbi-cause, gwas-ins]
+signs:
+  - text: 夜裡的表現有：躺很久睡不著、睡睡醒醒、太早醒，或睡了仍覺得沒休息到。
+    src: [nhlbi-sx]
+  - text: 白天的表現有：疲倦想睡、難以專心、記性變差、容易煩躁、焦慮或情緒低落。
+    src: [nhlbi-sx, nhlbi]
+  - text: 長期失眠會提高憂鬱症等精神疾病的風險，也和高血壓、冠狀動脈疾病、糖尿病有關。
+    src: [nrdp-ins, nhlbi]
+detection:
+  - text: 主要靠面談。醫師會問睡眠習慣、壓力、用藥、咖啡和飲酒，並請病人寫一到兩週的睡眠日記。目前沒有單一的檢查數值可以診斷失眠。
+    src: [nhlbi-dx, nrdp-ins]
+  - text: 懷疑睡眠呼吸中止症、腿部異常抽動，或治療一直沒效果時，才需要到睡眠中心做整夜的睡眠檢查。
+    src: [eu-ins]
+  - text: 必要時會抽血，看看有沒有甲狀腺等會影響睡眠的問題。
+    src: [nhlbi-dx]
+numbers:
+  - label: 成人失眠症的盛行率
+    value: 10%–16%
+    asOf: "2026-04"
+    src: nrdp-ins
+    basis: study
+    note: 國際回顧文章整理的範圍
+  - label: 台灣工作者的慢性失眠比例（輪班／固定白班）
+    value: 23.3%／10.7%
+    asOf: "2019-03"
+    src: tssm19
+    basis: study
+    note: 台灣睡眠醫學學會的網路調查，輪班和白班各 300 人
+  - label: 台灣成人自述有失眠困擾的比例
+    value: 超過 25%
+    asOf: "2005"
+    src: tw-ins05
+    basis: study
+    note: 2005 年政府調查，36,743 名成人。只問有沒有症狀，不等於診斷為失眠症；年代較早
+  - label: 台灣開始使用苯二氮平類或 Z 藥的人，後來變成長期使用的比例
+    value: 3.8%
+    asOf: "2019"
+    src: tw-bzd
+    basis: study
+    note: 健保資料，2000–2019 年 896,163 名新使用者，以停藥不超過 90 天為連續使用；改用較寬的 365 天定義則是 14.7%
+care:
+  - when: 剛開始睡不好
+    text: 先找出誘因，恢復固定的起床時間，少睡午覺，睡前不喝咖啡和酒，保持臥室涼爽、安靜、黑暗。
+    src: [nhlbi-tx, nhlbi]
+  - when: 慢性失眠
+    text: 歐洲 2023 年指引建議，各年齡的成人都先做失眠的認知行為治療，同時有其他疾病的人也一樣。可以面對面進行，也可以用網路或 app。
+    src: [eu-ins]
+  - when: 認知行為治療效果不夠
+    text: 可以加上安眠藥，以短期使用為主。少數人需要用得比較久，要由醫師和病人一起衡量好處和風險。
+    src: [eu-ins]
+  - when: 合併其他疾病
+    text: 睡眠呼吸中止症、憂鬱症、焦慮症等都可能和失眠同時存在，要一起評估和治療。
+    src: [eu-ins, nhlbi-dx]
+treatments:
+  - kind: other
+    title: 失眠的認知行為治療（CBT-I）
+    text: 由受過訓練的人員帶領，包含幾個部分：睡意來了才上床、躺著睡不著就先離開床、依實際睡眠時間調整躺床時間、放鬆練習，以及處理「今晚一定睡不著」這類擔心。台灣睡眠醫學學會設有專業人員認證。
+    src: [nhlbi-tx, tssm-home]
+  - kind: drug
+    title: 食慾素受體拮抗劑
+    text: 擋住維持清醒的訊號，降低大腦的清醒程度。台灣有 lemborexant（2021 年核准）和 daridorexant（2026 年 3 月核准）。後者的三期試驗有 930 人，用藥 3 個月後，較高劑量組半夜醒著的時間比安慰劑組多減少 18 分鐘，入睡快 12 分鐘。隔天可能想睡、影響開車，也可能出現睡眠麻痺或夢遊。
+    src: [dari, l-quviviq, tfda]
+  - kind: drug
+    title: Z 藥與苯二氮平類安眠藥
+    text: zolpidem、zopiclone、eszopiclone 等藥和傳統的苯二氮平類作用在同一類受體，在台灣核准多年。少數人會在半睡半醒中走動、吃東西或開車，自己卻不記得。指引建議以短期使用為主。
+    src: [nhlbi-tx, eu-ins, tfda]
+  - kind: drug
+    title: 褪黑激素相關藥物
+    text: 台灣核准長效褪黑激素用於 55 歲以上、睡眠品質差的人短期使用，ramelteon 用於入睡困難。歐洲指引認可前者用於年長者，但不推薦速效褪黑激素和 ramelteon。
+    src: [tfda, eu-ins]
+  - kind: drug
+    title: 不推薦用來治失眠的藥
+    text: 歐洲指引不推薦用抗組織胺、抗精神病藥和草藥來治療失眠。
+    src: [eu-ins]
+  - kind: lifestyle
+    title: 調整生活作息
+    text: 每天固定時間起床和睡覺、白天運動、晚餐不要太晚、睡前放下手機。單靠這些不一定能治好慢性失眠，但它們是其他治療的基礎。
+    src: [nhlbi-tx]
+taiwan:
+  - text: 健保給付 zolpidem 等 Z 藥，但規定醫師要先評估失眠原因、提供睡眠衛教，原則上不併用多種安眠藥。非精神科、神經科醫師連續開立有期限，需要長期使用時，必要時轉給專科醫師評估。
+    src: [nhi-z]
+  - text: 台灣一項 20 年的健保資料研究發現，超過七成的人是在非精神科第一次拿到苯二氮平類或 Z 藥。多數人只短期使用，年長、男性和共病較多的人比較容易變成長期使用。
+    src: [tw-bzd]
+research:
+  - title: 治好失眠，能不能預防憂鬱
+    stage: clinical
+    text: 2025 年發表的試驗找了 708 名 15 到 25 歲、有失眠和輕微憂鬱症狀的華人青年，一半用 app 做失眠的認知行為治療，一半看健康衛教。一年內新得憂鬱症的比例是 10% 對 18%，沒有通報不良事件。這表示處理失眠可能是預防憂鬱的切入點。
+    src: [app-ins]
+  - title: 安眠藥能不能減少阿茲海默相關蛋白
+    stage: phase2
+    text: 類澱粉蛋白和 tau 蛋白是阿茲海默症的標誌。美國一項預計收 201 人的試驗讓受試者服用 lemborexant 或安慰劑半年，看血液中的這兩種蛋白會不會下降，預計 2030 年才有主要資料。目前還不知道能不能預防失智。
+    src: [lem-ad]
+  - title: 給憂鬱又失眠的人的藥
+    stage: phase3
+    text: seltorexant 只擋住兩種食慾素受體的其中一種。2025 年發表的試驗有 364 名失眠者，較高的兩個劑量第一晚入睡都比安慰劑快。嬌生另有一項 600 人的三期試驗正在收案，對象是合併失眠的重鬱症患者，台灣也有試驗點，預計 2028 年有主要資料。
+    src: [selto-ins, selto-mdd]
+  - title: 日本的新藥 vornorexant
+    stage: new
+    text: 同樣是食慾素受體拮抗劑，已在日本核准。2026 年發表的日本三期試驗有 596 人，兩週後自覺入睡時間比安慰劑組多縮短約 10 分鐘，想睡的副作用約 3%（安慰劑 1.5%）。只比較了兩週，看不出長期效果。台灣未核准。
+    src: [vorno, vorno-ddi, tfda]
+genes:
+  - symbol: HCRTR1
+    text: 做出第一型食慾素受體，接收維持清醒的訊號，是新型安眠藥的作用位置。
+    src: [up-hcrtr1, l-quviviq]
+  - symbol: HCRTR2
+    text: 做出第二型食慾素受體。新型安眠藥同時擋住這兩型受體。
+    src: [up-hcrtr2, l-quviviq]
+trials:
+  cond: '"insomnia"'
+companies: [eisai, johnson-johnson]
+related: [sleep-apnea, depression, anxiety-disorders, restless-legs-syndrome, narcolepsy]
+glossary: [placebo, receptor, side-effect, phase-3, nhi-taiwan]
+sources:
+  - key: hyper
+    title: "Hyperarousal in insomnia disorder: Current evidence and potential mechanisms"
+    publisher: "Journal of Sleep Research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37183177/"
+    type: paper
+    lang: en
+    published: "2023-05-14"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhlbi-cause
+    title: "Insomnia: Causes and Risk Factors"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/insomnia/causes"
+    type: government
+    lang: en
+    published: "2022-03-24"
+    accessed: "2026-12-25"
+  - key: l-quviviq
+    title: "QUVIVIQ（daridorexant）藥品標示"
+    publisher: "openFDA（美國 FDA 藥品標示）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22QUVIVIQ%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-12-09"
+    accessed: "2026-12-25"
+  - key: nhlbi
+    title: "What Is Insomnia?"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/insomnia"
+    type: government
+    lang: en
+    published: "2022-03-24"
+    accessed: "2026-12-25"
+  - key: nhlbi-sx
+    title: "Insomnia: Symptoms"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/insomnia/symptoms"
+    type: government
+    lang: en
+    published: "2022-03-24"
+    accessed: "2026-12-25"
+  - key: gwas-ins
+    title: "Genome-wide meta-analysis of insomnia prioritizes genes associated with metabolic and psychiatric pathways"
+    publisher: "Nature Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35835914/"
+    type: paper
+    lang: en
+    published: "2022-07-14"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nrdp-ins
+    title: "Insomnia disorder"
+    publisher: "Nature Reviews Disease Primers"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41957444/"
+    type: paper
+    lang: en
+    published: "2026-04-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhlbi-dx
+    title: "Insomnia: Diagnosis"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/insomnia/diagnosis"
+    type: government
+    lang: en
+    published: "2022-03-24"
+    accessed: "2026-12-25"
+  - key: eu-ins
+    title: "The European Insomnia Guideline: An update on the diagnosis and treatment of insomnia 2023"
+    publisher: "Journal of Sleep Research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38016484/"
+    type: paper
+    lang: en
+    published: "2023-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tssm19
+    title: "2019 年台灣睡眠醫學學會年度調查：輪班工作者慢性失眠盛行率及睡眠問題大調查"
+    publisher: "台灣睡眠醫學學會"
+    url: "https://www.tssm.org.tw/file/1563864454.pdf"
+    type: association
+    lang: zh-TW
+    published: "2019-03-30"
+    accessed: "2026-12-25"
+  - key: tw-ins05
+    title: "Insomnia: prevalence and its impact on excessive daytime sleepiness and psychological well-being in the adult Taiwanese population"
+    publisher: "Quality of Life Research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/18752042/"
+    type: paper
+    lang: en
+    published: "2008-08-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-bzd
+    title: "Long-term use of Benzodiazepines and Z-drugs: A register-based cohort study in Taiwan"
+    publisher: "Drug and Alcohol Dependence"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41690188/"
+    type: paper
+    lang: en
+    published: "2026-02-10"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhlbi-tx
+    title: "Insomnia: Treatment"
+    publisher: "美國國家心肺血液研究所（NHLBI）"
+    url: "https://www.nhlbi.nih.gov/health/insomnia/treatment"
+    type: government
+    lang: en
+    published: "2022-03-24"
+    accessed: "2026-12-25"
+  - key: tssm-home
+    title: "失眠認知行為治療專業人員認證（學會網站）"
+    publisher: "台灣睡眠醫學學會"
+    url: "https://www.tssm.org.tw/wake.php?key=wake01"
+    type: association
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: dari
+    title: "Safety and efficacy of daridorexant in patients with insomnia disorder: results from two multicentre, randomised, double-blind, placebo-controlled, phase 3 trials"
+    publisher: "The Lancet Neurology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35065036/"
+    type: paper
+    lang: en
+    published: "2022-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: nhi-z
+    title: "藥品給付規定 1.2.3 Zaleplon、zolpidem、zopiclone 及 eszopiclone"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/1.2.3"
+    type: law
+    lang: zh-TW
+    published: "2013-11-01"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文；站方核對的版本為 115.11.23 版"
+  - key: app-ins
+    title: "Effectiveness of app-based cognitive behavioral therapy for insomnia on preventing major depressive disorder in youth with insomnia and subclinical depression: A randomized clinical trial"
+    publisher: "PLoS Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39836656/"
+    type: paper
+    lang: en
+    published: "2025-01-21"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: lem-ad
+    title: "DORA and LP in Alzheimer’s Disease Biomarkers（NCT06274528）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06274528"
+    type: registry
+    lang: en
+    published: "2026-12-15"
+    accessed: "2026-12-25"
+  - key: selto-ins
+    title: "Efficacy and Safety of Seltorexant in Insomnia Disorder: A Randomized Clinical Trial"
+    publisher: "JAMA Psychiatry"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40802194/"
+    type: paper
+    lang: en
+    published: "2025-08-13"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: selto-mdd
+    title: "A Study of Seltorexant as Monotherapy in Adults and Elderly Participants With Major Depressive Disorder（NCT07573176）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07573176"
+    type: registry
+    lang: en
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+  - key: vorno
+    title: "Efficacy and safety of vornorexant in Japanese patients with insomnia: a randomized, placebo-controlled phase 3 pivotal study"
+    publisher: "Sleep"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41001841/"
+    type: paper
+    lang: en
+    published: "2026-03-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: vorno-ddi
+    title: "In vitro assessments for pharmacokinetic drug-drug interaction potential of vornorexant"
+    publisher: "Xenobiotica"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42693680/"
+    type: paper
+    lang: en
+    published: "2026-09-14"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: up-hcrtr1
+    title: "HCRTR1 — Orexin/Hypocretin receptor type 1"
+    publisher: "UniProt"
+    url: "https://www.uniprot.org/uniprotkb/O43613/entry"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+  - key: up-hcrtr2
+    title: "HCRTR2 — Orexin receptor type 2"
+    publisher: "UniProt"
+    url: "https://www.uniprot.org/uniprotkb/O43614/entry"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-12
+  checkedBy: disease-checker-r
+  checkedOn: "2026-12-25"
+  notes: 更正 vornorexant 已在日本核准、app 治療研究的分類與草藥等的指引說法，其餘逐條核對來源與許可證
