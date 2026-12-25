@@ -1,0 +1,411 @@
+kind: disease
+nameZh: 骨質疏鬆症
+nameEn: Osteoporosis
+aliases: [骨鬆, 骨質疏鬆]
+group: bone-muscle
+depth: full
+codes:
+  icd10: [M80, M81]
+spot: m-full-bones
+picture: spine
+oneLiner: "骨頭拆得比補得快，變得又薄又脆，輕輕跌倒就可能骨折"
+summary: "骨質疏鬆症平常沒有感覺，很多人是跌倒骨折以後才發現。它在停經後的女性最常見，但男性也會得。台灣 50 歲以上的人髖部骨折後，約 15% 在一年內過世，所以治療的目標不是讓檢查數字好看，而是不要骨折。現在的藥能明顯減少骨折，健保也逐步放寬，讓還沒骨折的高風險病人能用。"
+mechanism:
+  text: "骨頭是活的組織，一輩子都在拆舊補新。年輕時拆和補差不多；年紀大了，或停經後女性荷爾蒙減少，拆的速度就超過補的速度。骨頭裡的礦物質愈來愈少，內部結構也變差，承受不了平常的力道，跌一下就斷。"
+  src: [mlp-op, mlp-op-ency]
+types:
+- name: "停經後骨質疏鬆"
+  nameEn: Postmenopausal osteoporosis
+  text: "最常見的一種。停經後雌激素減少，骨頭流失得比較快。FREEDOM、ARCH 等大型試驗的對象都是這群人。"
+  src: [mlp-op, mlp-op-ency, l-prolia, l-evenity]
+- name: "男性骨質疏鬆"
+  nameEn: Osteoporosis in men
+  text: "男性隨年紀增加、睪固酮下降，骨頭也會變弱。能不能靠例行篩檢減少男性骨折，目前證據還不夠。"
+  src: [mlp-op-ency, uspstf]
+- name: "疾病或藥物引起"
+  nameEn: Secondary osteoporosis
+  text: "長期使用類固醇、某些抗癲癇藥，以及乳癌或攝護腺癌的荷爾蒙治療都可能造成。類風濕性關節炎、克隆氏症也會提高風險。"
+  src: [mlp-op-ency]
+- name: "骨質疏少"
+  nameEn: Osteopenia
+  text: "骨密度偏低，但還沒到骨質疏鬆。骨密度分數（T 值）介於 -1 和 -2.5 之間，之後有可能變成骨質疏鬆。"
+  src: [mlp-bd, nhi-561]
+causes:
+- text: "年紀和停經是最大的兩個因素。女性比男性常見，父母有骨質疏鬆或髖部骨折過，自己的風險也比較高。"
+  src: [mlp-op]
+- text: "基因影響不小。一項 42 萬多人的研究用超音波估計腳跟的骨密度，找到 518 個有關的位置，合起來可以解釋大約兩成的差異。"
+  src: [gwas-bmd]
+- text: "鈣、維生素 D 或蛋白質吃得不夠，抽菸、長期大量喝酒，都會讓骨頭變弱。"
+  src: [mlp-op]
+- text: "類固醇連續使用超過 3 個月、類風濕性關節炎、使用胰島素的糖尿病，都是健保認定的骨折高風險因子。"
+  src: [mlp-op-ency, nhi-561]
+signs:
+- text: "早期沒有症狀。最常骨折的地方是脊椎、髖部和手腕。"
+  src: [mlp-op, mlp-op-ency]
+- text: "脊椎可能在沒有受傷的情況下被壓扁，突然或慢慢出現背痛。時間久了會變矮、駝背。"
+  src: [mlp-op-ency]
+detection:
+- text: "標準檢查是雙能量 X 光骨密度檢查（DXA），輻射量低，通常量脊椎和髖部。結果和健康年輕人比較，換算成 T 值：-2.5 以下就算骨質疏鬆。"
+  src: [mlp-op-ency, mlp-bd]
+- text: "健保給付 DXA 給 50 歲以上、停經後婦女、非外傷骨折、內分泌失調，或接受特定乳癌、攝護腺癌治療等高風險的人，兩次要間隔 2 年以上，一生最多 3 次。"
+  src: [mohw-bone]
+- text: "美國預防醫學工作小組 2025 年建議，65 歲以上女性都做篩檢；較年輕的停經後女性先評估風險。男性的證據仍不足。"
+  src: [uspstf, mlp-op]
+- text: "確診後，醫師可能再抽血、驗尿，看看是不是別的疾病造成骨頭流失。"
+  src: [mlp-op-ency]
+numbers:
+- label: "台灣 50 歲以上有骨質疏鬆的比例"
+  value: "女性 38.3%、男性 23.9%"
+  asOf: "2008"
+  src: nahsit-bmd
+  basis: study
+  note: "2005–2008 年全國營養調查，實際量測 236 人的腰椎、股骨頸或前臂，任一處達標就算；人數不多，是較早的資料"
+- label: "髖部骨折後一年內死亡的比例"
+  value: "約 15%"
+  asOf: "2019"
+  src: jfma-op
+  basis: study
+  note: "台灣健保資料，50 歲以上，2008–2019 年大致持平；脊椎骨折約 6%"
+- label: "髖部骨折發生率的變化"
+  value: "下降 34%"
+  asOf: "2019"
+  src: jfma-op
+  basis: study
+  note: "台灣 50 歲以上，2008 年到 2019 年"
+- label: "台灣因股骨骨折住院的人數"
+  value: "37,601 人"
+  asOf: "2025"
+  src: nhi-yearbook
+  basis: official
+  note: "診斷碼 S72，各年齡都算，不全是骨質疏鬆造成；女性 23,252 人"
+care:
+- when: "所有人的基礎"
+  text: "戒菸、少喝酒，吃足夠的鈣、維生素 D 和蛋白質，做走路這類負重運動，加上肌力和平衡訓練，同時把家裡容易絆倒的地方改好。"
+  src: [mlp-op, mlp-op-ency]
+- when: "確診骨質疏鬆"
+  text: "美國內科醫師學會建議，先用雙磷酸鹽類藥物；不能用或有副作用的人，再考慮 denosumab。對停經後女性來說，雙磷酸鹽減少骨折的證據等級高。"
+  src: [acp]
+- when: "骨折風險非常高"
+  text: "美國內科醫師學會建議，骨折風險非常高的女性，可以先用促進長骨的 romosozumab 或 teriparatide，之後再接著用雙磷酸鹽。"
+  src: [acp]
+- when: "只有骨質疏少"
+  text: "要不要用藥得看個人的骨折風險，不是每個人都需要。"
+  src: [acp]
+treatments:
+- kind: drug
+  title: "雙磷酸鹽"
+  text: "例如 alendronate、zoledronate，讓拆骨頭的細胞慢下來，有口服也有點滴。少數人發生過顎骨壞死，或大腿骨出現不典型的骨折，拔牙或大腿痛時要告訴醫師。"
+  src: [mlp-op-ency, l-fosamax, nhi-561]
+- kind: targeted
+  title: "denosumab"
+  text: "這是單株抗體，擋住 RANKL 這個叫細胞去拆骨頭的訊號。FREEDOM 試驗 7,808 名停經後女性用 3 年，新的脊椎骨折 2.3%，安慰劑組 7.2%。嚴重腎臟病的人可能血鈣過低；停藥後曾有人發生多處脊椎骨折，仿單說，停用時要換另一種藥接上。"
+  drugs: [denosumab]
+  src: [l-prolia]
+- kind: targeted
+  title: "romosozumab"
+  text: "擋住抑制長骨頭的蛋白質 sclerostin，又長骨、又少拆。ARCH 試驗 4,093 人，先用它再換 alendronate，24 個月內新的脊椎骨折 4.1%，全程用 alendronate 的是 8.0%；但第一年重大心血管事件較多（2.0% 對 1.1%）。一年內有過心肌梗塞或中風的人不應開始使用。"
+  src: [l-evenity]
+- kind: drug
+  title: "副甲狀腺素類藥物"
+  text: "teriparatide 模仿身體的副甲狀腺素，刺激新骨頭生長，用在骨折風險高的人。骨肉瘤風險較高的人應避免。同類的 abaloparatide 在美國已核准，台灣未核准。"
+  src: [mlp-op-ency, l-forteo, l-tymlos, tfda]
+- kind: hormone
+  title: "選擇性雌激素受體調節劑"
+  text: "raloxifene 在骨頭上模仿雌激素的作用，台灣核准用來預防和治療停經後骨質疏鬆。美國仿單警告它會增加靜脈血栓的風險。"
+  src: [l-evista, tfda]
+- kind: lifestyle
+  title: "運動與預防跌倒"
+  text: "世界衛生組織引用的回顧研究顯示，訓練平衡和肌力能讓跌倒次數減少約 23%；原本就容易跌倒的人，改善居家環境可以減少 38%。"
+  src: [who-falls]
+- kind: surgery
+  title: "脊椎壓迫性骨折的手術"
+  text: "疼痛嚴重、影響行動的人，有一種手術是把材料灌進被壓扁的椎體，撐回高度。不過 2018 年的考科藍回顧發現，單純灌骨水泥和假手術相比，疼痛和活動能力沒有重要差別，例行使用的證據不足。"
+  src: [mlp-op-ency, cochrane-vp]
+taiwan:
+- text: "健保原本主要付給已經骨折的骨鬆病人。2025 年 3 月起，還沒骨折、但有類風濕性關節炎、使用胰島素或長期用類固醇的人也納入，能用的藥是 denosumab 和部分 alendronate；手腕或上臂骨折過的骨鬆病人也開始給付。"
+  src: [nhi-561, pts-bone]
+- text: "romosozumab 自 2026 年 8 月起可以當第一線使用，但限停經後女性，T 值要在 -3.0 以下，而且兩年內骨折兩處以上，或用過其他骨鬆藥（包括受不了副作用的人）仍有新的骨折。"
+  src: [nhi-563, mohw-bone]
+- text: "台灣核准的骨鬆藥有雙磷酸鹽、denosumab、romosozumab、teriparatide 和 raloxifene。2025 年起，又有幾款和原廠保骼麗同成分的 denosumab 取得許可證。"
+  src: [tfda]
+research:
+- title: "五年打一次，預防脊椎骨折"
+  stage: clinical
+  text: "紐西蘭的試驗找了 1,054 名 50 到 60 歲、骨密度還沒到骨鬆的停經後女性，追蹤 10 年。開始時和第 5 年各打一次 zoledronate 的人，有 6.3% 出現新的脊椎骨折，全程打安慰劑的人是 11.1%。只在開始打一次的人是 6.6%，但和安慰劑的差距沒有通過統計門檻。台灣核准這個藥預防停經後骨鬆，但健保只給付已經骨折的人。"
+  src: [zol5y, tfda, nhi-561]
+- title: "吃鈣片能防骨折嗎"
+  stage: practice
+  text: "2026 年的分析整理 69 項試驗、15 萬多名沒有用骨鬆藥的成人，發現補充鈣、維生素 D 或兩者一起吃，對預防骨折和跌倒幾乎沒有幫助。多數參加者本來就不是高風險，所以住機構的長者或高風險病人能不能受益，還不確定。"
+  src: [bmj-ca]
+- title: "新藥試驗的門檻降低"
+  stage: practice
+  text: "過去的新藥要證明能減少骨折，得收很多人、追蹤好幾年。美國 FDA 在 2025 年 12 月 19 日同意，停經後骨鬆女性的三期試驗，可以改看兩年後髖部骨密度增加多少，當作替代的療效指標。這有機會讓新藥更快問世。"
+  src: [fda-bmd]
+- title: "romosozumab 用短一點就好？"
+  stage: clinical
+  text: "這個藥促進長骨的效果幾個月後會變弱。美國一項 50 人的試驗，一組用 3 個月再換 denosumab，一組用滿 12 個月，一年後髖部骨密度增加 5.7% 和 6.0%，沒有比較差。人數很少，也沒有比較骨折次數。"
+  src: [lida]
+- title: "同時擋住兩個煞車"
+  stage: phase2
+  text: "AGA2118 是新的皮下注射抗體，由 Angitia 公司開發。二期試驗收了 379 名骨密度低的停經後女性，和安慰劑比較 12 個月的腰椎骨密度，預計 2026 年底收集完主要資料，還沒有公布結果。"
+  src: [artemis]
+genes:
+- symbol: LRP5
+  text: "幫忙傳遞長骨頭的訊號。功能壞掉的人從小就骨鬆；一般的變化也可能影響成年後的風險。"
+  src: [mg-lrp5]
+- symbol: SOST
+  text: "做出 sclerostin，負責踩住長骨頭的煞車。天生缺少它的人骨頭特別厚，romosozumab 就是擋住它。"
+  src: [mg-sost, l-evenity]
+trials:
+  cond: "Osteoporosis"
+companies: [amgen, lotus, sandoz, celltrion, eli-lilly]
+related: [hip-fracture, menopause, sarcopenia, osteoarthritis, rheumatoid-arthritis, hyperparathyroidism, osteogenesis-imperfecta, osteonecrosis]
+glossary: [monoclonal-antibody, biosimilar, boxed-warning, placebo, control-group, surrogate-endpoint, non-inferiority, nhi-taiwan]
+sources:
+- key: mlp-op
+  title: "Osteoporosis（Health Topics）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/osteoporosis.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp-op-ency
+  title: "Osteoporosis（Medical Encyclopedia）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/ency/article/000360.htm"
+  type: government
+  lang: en
+  published: "2025-01-28"
+  accessed: "2026-12-25"
+- key: mlp-bd
+  title: "Bone Density Scan（Medical Tests）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/lab-tests/bone-density-scan/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: uspstf
+  title: "Osteoporosis to Prevent Fractures: Screening"
+  publisher: "美國預防醫學工作小組（USPSTF）"
+  url: "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening"
+  type: government
+  lang: en
+  published: "2025-01-14"
+  accessed: "2026-12-25"
+- key: gwas-bmd
+  title: "An atlas of genetic influences on osteoporosis in humans and mice"
+  publisher: "Nature genetics"
+  url: "https://pubmed.ncbi.nlm.nih.gov/30598549/"
+  type: paper
+  lang: en
+  published: "2018-12-31"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-561
+  title: "藥品給付規定 5.6.1 抗骨質再吸收劑（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/5.6.1"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: nhi-563
+  title: "藥品給付規定 5.6.3 Romosozumab（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/5.6.3"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: mohw-bone
+  title: "響應世界更年期日及世界骨鬆日，健保雙重保障守護女性健康"
+  publisher: "衛生福利部中央健康保險署"
+  url: "https://www.mohw.gov.tw/cp-16-88224-1.html"
+  type: government
+  lang: zh-TW
+  published: "2026-10-18"
+  accessed: "2026-12-25"
+- key: pts-bone
+  title: "健保擴大骨鬆藥品給付 首納高風險族群"
+  publisher: "公視新聞網"
+  url: "https://news.pts.org.tw/article/750061"
+  type: news
+  lang: zh-TW
+  published: "2025-05-07"
+  accessed: "2026-12-25"
+- key: nahsit-bmd
+  title: "Bone mineral density in adults in Taiwan: results of the Nutrition and Health Survey in Taiwan 2005-2008 (NAHSIT 2005-2008)"
+  publisher: "Asia Pacific journal of clinical nutrition"
+  url: "https://pubmed.ncbi.nlm.nih.gov/21669597/"
+  type: paper
+  lang: en
+  published: "2011"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: jfma-op
+  title: "Epidemiology and clinical impact of osteoporosis in Taiwan: A 12-year trend of a nationwide population-based study"
+  publisher: "Journal of the Formosan Medical Association"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37208247/"
+  type: paper
+  lang: en
+  published: "2023-05-17"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-yearbook
+  title: "114 年度全民健康保險醫療統計年報"
+  publisher: "衛生福利部統計處"
+  url: "https://www.mohw.gov.tw/dl-104065-aac9899b-82c8-4867-aa00-b61e749c302f.html"
+  type: government
+  lang: zh-TW
+  published: "2026-12-18"
+  accessed: "2026-12-25"
+  note: "ZIP 檔。住院人數見「十」表 4。"
+- key: acp
+  title: "Pharmacologic Treatment of Primary Osteoporosis or Low Bone Mass to Prevent Fractures in Adults: A Living Clinical Guideline From the American College of Physicians"
+  publisher: "Annals of internal medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/36592456/"
+  type: paper
+  lang: en
+  published: "2023-01-03"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: l-fosamax
+  title: "Fosamax Plus D（alendronate） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22FOSAMAX%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-02-03"
+  accessed: "2026-12-25"
+- key: l-prolia
+  title: "Prolia（denosumab） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22PROLIA%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-06-26"
+  accessed: "2026-12-25"
+- key: l-evenity
+  title: "Evenity（romosozumab） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22EVENITY%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-07-16"
+  accessed: "2026-12-25"
+- key: l-forteo
+  title: "Forteo（teriparatide） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22FORTEO%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-08-03"
+  accessed: "2026-12-25"
+- key: l-tymlos
+  title: "Tymlos（abaloparatide） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22TYMLOS%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-08-11"
+  accessed: "2026-12-25"
+- key: l-evista
+  title: "Evista（raloxifene） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22EVISTA%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-02-11"
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證的適應症；查不到許可證的藥視為台灣未核准。"
+- key: who-falls
+  title: "Falls"
+  publisher: "世界衛生組織（WHO）"
+  url: "https://www.who.int/news-room/fact-sheets/detail/falls"
+  type: government
+  lang: en
+  published: "2026-10-21"
+  accessed: "2026-12-25"
+- key: cochrane-vp
+  title: "Percutaneous vertebroplasty for osteoporotic vertebral compression fracture"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/30399208/"
+  type: paper
+  lang: en
+  published: "2018-11-06"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: zol5y
+  title: "Fracture Prevention with Infrequent Zoledronate in Women 50 to 60 Years of Age"
+  publisher: "New England Journal of Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39813642/"
+  type: paper
+  lang: en
+  published: "2025-01-16"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: bmj-ca
+  title: "Calcium, vitamin D, or combined supplementation to prevent fractures and falls: systematic review and meta-analysis"
+  publisher: "BMJ"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42161415/"
+  type: paper
+  lang: en
+  published: "2026-05-20"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: fda-bmd
+  title: "FDA Qualifies Total Hip Bone Mineral Density (BMD) as Surrogate Endpoint for Osteoporosis Drug Development"
+  publisher: "美國 FDA"
+  url: "https://www.fda.gov/drugs/drug-safety-and-availability/fda-qualifies-total-hip-bone-mineral-density-bmd-surrogate-endpoint-osteoporosis-drug-development"
+  type: regulator
+  lang: en
+  published: "2025-12-19"
+  accessed: "2026-12-25"
+- key: lida
+  title: "3 months vs 12 months of romosozumab for postmenopausal osteoporosis (LIDA): an open-label, non-inferiority, randomised controlled trial"
+  publisher: "The lancet. Diabetes & endocrinology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41621431/"
+  type: paper
+  lang: en
+  published: "2026-01-29"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: artemis
+  title: "A Trial Evaluating Efficacy of AGA2118 in PostMenopausal Women wIth Low Bone MasS (ARTEMIS)（NCT06577935）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT06577935"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: mg-lrp5
+  title: "LRP5 gene: MedlinePlus Genetics"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/gene/lrp5/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mg-sost
+  title: "SOST gene: MedlinePlus Genetics"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/gene/sost/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-20
+  checkedBy: disease-checker-t
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、健保給付規定與食藥署許可證；補上椎體灌骨水泥效果有限的考科藍回顧，以及 zoledronate 只打一次的結果"

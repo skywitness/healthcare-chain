@@ -1,0 +1,351 @@
+kind: disease
+nameZh: 椎間盤突出
+nameEn: Herniated disc
+aliases: [椎間盤突出症, 腰椎間盤突出, 頸椎間盤突出, HIVD]
+group: bone-muscle
+depth: full
+codes:
+  icd10: [M50, M51]
+spot: m-torso-spine
+picture: spine
+oneLiner: "脊椎骨之間的軟墊破了或凸出來，壓到神經，痛到手或腳"
+summary: "脊椎骨之間有像軟墊的椎間盤。它破裂或凸出來，壓到旁邊的神經，就會從腰痛到腿，或從脖子痛到手，也可能麻木無力。多數人幾週到幾個月會好轉，不必開刀，很多凸出來的部分還會自己縮回去。影像看到凸出，不等於它就是疼痛的原因；但大小便失控或腿突然無力，要立刻就醫。"
+mechanism:
+  text: "椎間盤外圈堅韌，裡面是果凍狀的物質，負責緩衝壓力，讓脊椎可以彎曲。年紀大了，椎間盤逐漸退化。外圈破了，裡面的東西跑出來，會壓迫、刺激旁邊的神經根，引起發炎。神經通到哪裡，就痛到哪裡，所以腰椎的問題會痛到腿。"
+  src: [mlp-disc, mlp-disc-ency]
+types:
+- name: "腰椎間盤突出"
+  nameEn: Lumbar disc herniation
+  text: "最常見。壓到往腿走的神經，會從臀部一路痛到小腿或腳底，就是常說的坐骨神經痛，通常只有一側。"
+  src: [mlp-disc-ency, nhs-disc]
+- name: "頸椎間盤突出"
+  nameEn: Cervical disc herniation
+  text: "第二常見。動脖子會痛，疼痛可能傳到肩胛骨、手臂和手指，手也可能麻。"
+  src: [mlp-disc-ency]
+- name: "胸椎間盤突出"
+  nameEn: Thoracic disc herniation
+  text: "發生在上背到中背，很少見。"
+  src: [mlp-disc-ency]
+- name: "膨出、突出與脫落"
+  nameEn: Bulge, protrusion, extrusion, sequestration
+  text: "依凸出的程度來分。只是鼓起來的叫膨出，碎片整塊掉出來的叫脫落。脫落的反而最容易被身體吸收（約 88%），只是膨出的大約只有 13%。"
+  src: [resorb]
+causes:
+- text: "椎間盤會隨年紀退化。這種改變很普遍：沒有任何症狀的人裡，20 歲約 37%、80 歲約 96% 在影像上已經看得到退化。"
+  src: [mlp-disc, asymp]
+- text: "用錯姿勢搬重物、反覆彎腰扭轉、長時間坐著或開車，都可能誘發。體重過重和缺乏活動也有關係，抽菸會傷害椎間盤。"
+  src: [mlp-disc-ency, nhs-disc]
+- text: "台灣的健保資料中，有糖尿病的人之後得到腰椎間盤突出的風險約是沒有糖尿病者的 2.3 倍。這是觀察性研究，不能證明是糖尿病造成的。"
+  src: [tw-dm]
+- text: "體質也有影響。2024 年一項跨三個歐洲生物資料庫的分析，新找到 41 個有關的基因位置，附近的基因和發炎、椎間盤結構、神經傳導有關。"
+  src: [gwas-ldh]
+signs:
+- text: "常見的是單側的疼痛，加上麻、刺或無力。咳嗽、打噴嚏、用力解便時可能更痛。"
+  src: [mlp-disc-ency, nhs-disc]
+- text: "不是每個人都有感覺。許多人椎間盤凸出來了，卻一輩子都不知道。"
+  src: [nhs-disc]
+- text: "臀部或會陰麻木、尿不出來、大小便失控、單腳或雙腳失去感覺，可能是大片神經被壓住，要立刻去急診。"
+  src: [nhs-disc]
+detection:
+- text: "醫師先問診，再檢查反射、力氣和感覺。躺著或坐著把腿伸直抬高時，如果腿痛起來，就很像是腰椎間盤突出。"
+  src: [mlp-disc-ency]
+- text: "一開始通常不需要影像檢查。治療後沒有改善，或考慮打針、開刀時，再做磁振造影（MRI），看清楚哪條神經被壓到。"
+  src: [nhs-disc, mlp-disc-ency]
+- text: "只照 X 光看不出椎間盤突出，它主要用來排除別的問題。影像結果一定要和症狀對照，因為沒有症狀的人裡，也有三到四成看得到突出。"
+  src: [mlp-disc-ency, asymp]
+numbers:
+- label: "台灣因椎間盤疾病就醫的人數"
+  value: "737,217 人"
+  asOf: "2025"
+  src: nhi-yearbook
+  basis: official
+  note: "健保診斷碼 M50–M51，包含突出和其他退化；女性 406,478 人。醫療費用約 51.5 億元"
+- label: "台灣因椎間盤疾病住院的人數"
+  value: "35,966 人"
+  asOf: "2025"
+  src: nhi-yearbook
+  basis: official
+  note: "約占就醫人數的 5%；男性 18,611 人，女性 17,355 人"
+- label: "不開刀，凸出的椎間盤會縮小的比例"
+  value: "約 70%"
+  asOf: "2023"
+  src: resorb
+  basis: study
+  note: "整理 31 項研究、2,233 名腰椎病人，摘要列出的國家沒有台灣；多半在 6 個月內縮小"
+care:
+- when: "剛發作，沒有無力"
+  text: "先短暫休息、用止痛藥，再慢慢恢復活動。英國國民保健署提醒，早點開始散步、游泳這類和緩運動，會好得比較快。"
+  src: [nhs-disc, mlp-disc-ency]
+- when: "拖了幾週仍然很痛"
+  text: "加上物理治療，必要時考慮在神經旁邊打類固醇。一項試驗找了 283 名已經痛了 6 到 12 週的人，比較提早開刀和繼續保守治療、必要時再開刀：提早開刀的人腿痛退得快，但一年後兩組都有 95% 的人覺得恢復了。"
+  src: [mlp-disc-ency, peul]
+- when: "痛了四個月以上"
+  text: "一項 128 人的試驗，坐骨神經痛已經 4 到 12 個月的人，開刀後六個月的腿痛是 2.8 分，先不開刀的人是 5.2 分（滿分 10）。拖得愈久，手術的好處愈明顯。"
+  src: [bailey, ao]
+- when: "手腳已經明顯無力"
+  text: "AO Spine 2026 年的臨床建議指出，中度到重度無力的人，目標是在 3 天內解除壓迫，神經完全恢復的機會比較大。"
+  src: [ao]
+treatments:
+- kind: lifestyle
+  title: "運動與物理治療"
+  text: "治療師會教怎麼搬東西、走路和訓練核心肌肉。2026 年的分析整理 13 項試驗，運動能減輕疼痛，不過各試驗的差異很大。"
+  src: [mlp-disc-ency, ex-ldh]
+- kind: drug
+  title: "止痛藥"
+  text: "常用非類固醇消炎止痛藥。考科藍回顧整理 10 項試驗、1,651 人，發現它對坐骨神經痛的止痛效果和安慰劑差不多，但整體改善稍好，副作用也比較多；證據品質很低。"
+  src: [mlp-disc-ency, nsaid]
+- kind: drug
+  title: "硬膜外類固醇注射"
+  text: "把類固醇打在神經根旁邊，減輕發炎。美國神經學會整理 90 項試驗，認為它可能在 3 個月內減輕疼痛，長期能不能止痛則證據不足。它不能解決壓迫本身，疼痛可能再回來。對痛超過三個月的人，另一份國際指引反對使用，兩邊的說法見下方研究。"
+  src: [aan, mlp-disc-ency, bmj-spine]
+- kind: surgery
+  title: "椎間盤切除手術"
+  text: "切掉壓住神經的部分，可以用顯微鏡或內視鏡。2026 年整理 17 項試驗、2,238 人，兩種方法減輕腿痛的效果相當；內視鏡的傷口感染較少、較快回去上班，但 X 光輻射比較多。"
+  src: [mlp-disc-ency, endo]
+- kind: drug
+  title: "注射酵素溶解椎間盤"
+  text: "condoliase 是一種酵素，直接打進椎間盤，分解裡面吸水的成分，想減輕對神經的壓迫。日本 2018 年核准，台灣和美國都還沒核准。"
+  src: [condo, crl, tfda]
+taiwan:
+- text: "2025 年台灣有 73.7 萬人因椎間盤疾病用健保就醫，共看了 389 萬次，平均一個人一年超過五次。"
+  src: [nhi-yearbook]
+research:
+- title: "不開刀的溶解針，美國二度退件"
+  stage: phase3
+  text: "condoliase 在美國的三期試驗收了 352 人，第 13 週腿痛分數（滿分 100）降 41.7 分，假注射組降 34.2 分；到第 52 週，差距已經沒有達到統計上的差別，不良事件也比較多。美國 FDA 在 2025 年 3 月和 2026 年 9 月兩次都沒有核准，後一次的信裡寫明，製造工廠的缺失還沒解決。"
+  src: [condo, crl]
+- title: "慢性脊椎痛，還要打針嗎"
+  stage: practice
+  text: "2025 年 BMJ 刊出的國際指引，強力反對替痛了三個月以上的脊椎病人做硬膜外注射和神經射頻治療，包括痛到手腳的人；這份指引不適用剛發作的疼痛。同一年美國神經學會的回顧則認為，神經根疼痛的人打了以後，三個月內多半能減輕一些，長期止痛則證據不足。兩份文件看的病人和期間不同，專家之間還沒有共識。"
+  src: [bmj-spine, aan]
+- title: "頸椎突出，開刀和復健怎麼選"
+  stage: clinical
+  text: "挪威的試驗收了 89 名頸椎間盤突出、手臂嚴重疼痛的病人，一半開刀，一半接受復健和認知行為支持。一年後，開刀組的頸部失能分數（滿分 100）多改善 7.4 分，但研究者認為要差 15 分，病人才會明顯有感。兩組都沒有嚴重不良事件。"
+  src: [cerv]
+genes:
+- symbol: ACAN
+  text: "做出聚集蛋白聚醣，能抓住水分，讓軟骨和椎間盤有彈性。它的變化和椎間盤退化有關。"
+  src: [mg-acan, mlg-ivd]
+- symbol: COL9A2
+  text: "做出第九型膠原蛋白的一部分。某些變化會讓椎間盤的結構變差，提高退化的風險。"
+  src: [mg-col9a2, mlg-ivd]
+- symbol: COL9A3
+  text: "同樣負責第九型膠原蛋白，也和椎間盤退化有關。"
+  src: [mg-col9a3, mlg-ivd]
+trials:
+  cond: "Intervertebral Disc Displacement"
+companies: [wiltrom, medtronic]
+related: [low-back-pain, spinal-stenosis, spinal-cord-injury, peripheral-neuropathy, scoliosis, osteoporosis, carpal-tunnel-syndrome]
+glossary: [enzyme, inflammation, placebo, control-group, randomization, ct-mri, complete-response-letter, nhi-taiwan]
+sources:
+- key: mlp-disc
+  title: "Herniated Disk（Health Topics）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/herniateddisk.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp-disc-ency
+  title: "Herniated disk（Medical Encyclopedia）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/ency/article/000442.htm"
+  type: government
+  lang: en
+  published: "2026-09-05"
+  accessed: "2026-12-25"
+- key: nhs-disc
+  title: "Slipped disc"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/slipped-disc/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: resorb
+  title: "Incidence of Spontaneous Resorption of Lumbar Disc Herniation: A Meta-analysis"
+  publisher: "Clinical spine surgery"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37559207/"
+  type: paper
+  lang: en
+  published: "2023-07-31"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: asymp
+  title: "Systematic literature review of imaging features of spinal degeneration in asymptomatic populations"
+  publisher: "AJNR. American journal of neuroradiology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/25430861/"
+  type: paper
+  lang: en
+  published: "2014-11-27"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-dm
+  title: "Strong association of lumbar disk herniation with diabetes mellitus: a 12-year nationwide retrospective cohort study"
+  publisher: "Frontiers in endocrinology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38027195/"
+  type: paper
+  lang: en
+  published: "2023-11-02"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: gwas-ldh
+  title: "Genome-wide meta-analysis conducted in three large biobanks expands the genetic landscape of lumbar disc herniations"
+  publisher: "Nature communications"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39511132/"
+  type: paper
+  lang: en
+  published: "2024-11-07"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-yearbook
+  title: "114 年度全民健康保險醫療統計年報"
+  publisher: "衛生福利部統計處"
+  url: "https://www.mohw.gov.tw/dl-104065-aac9899b-82c8-4867-aa00-b61e749c302f.html"
+  type: government
+  lang: zh-TW
+  published: "2026-12-18"
+  accessed: "2026-12-25"
+  note: "ZIP 檔。就醫人數、人次與費用見「一」表 4、表 7、表 13；住院人數見「十」表 4。"
+- key: peul
+  title: "Surgery versus prolonged conservative treatment for sciatica"
+  publisher: "New England Journal of Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/17538084/"
+  type: paper
+  lang: en
+  published: "2007-05-31"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: bailey
+  title: "Surgery versus Conservative Care for Persistent Sciatica Lasting 4 to 12 Months"
+  publisher: "New England Journal of Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/32187469/"
+  type: paper
+  lang: en
+  published: "2020-03-19"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ao
+  title: "AO Spine Clinical Practice Recommendations: When to Operate in Lumbar Disc Herniation"
+  publisher: "Global spine journal"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42770238/"
+  type: paper
+  lang: en
+  published: "2026-09-22"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ex-ldh
+  title: "Effects of Physical Exercise on Pain in Patients With Lumbar Disc Herniation: A Systematic Review and Meta-Analysis of Randomised Controlled Trials"
+  publisher: "Musculoskeletal care"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42215311/"
+  type: paper
+  lang: en
+  published: "2026-06"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nsaid
+  title: "Nonsteroidal Anti-inflammatory Drugs for Sciatica: An Updated Cochrane Review"
+  publisher: "Spine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/28399072/"
+  type: paper
+  lang: en
+  published: "2017-04-15"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: aan
+  title: "Epidural Steroids for Cervical and Lumbar Radicular Pain and Spinal Stenosis Systematic Review Summary: Report of the AAN Guidelines Subcommittee"
+  publisher: "Neurology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39938000/"
+  type: paper
+  lang: en
+  published: "2025-02-12"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: endo
+  title: "Full Endoscopic versus Microscopic Lumbar Discectomy for Lumbar Disc Herniation: A Meta-analysis of Randomized-controlled Trials"
+  publisher: "Spine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42308350/"
+  type: paper
+  lang: en
+  published: "2026-06-18"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: condo
+  title: "A phase 3, randomized, double-blind, sham-controlled trial of SI-6603 (condoliase) in patients with radicular leg pain associated with lumbar disc herniation"
+  publisher: "The spine journal"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39168360/"
+  type: paper
+  lang: en
+  published: "2024-08-19"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: crl
+  title: "openFDA：condoliase（SI-6603，BLA 761393）的完整回覆信"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/transparency/crl.json?search=condoliase&limit=2"
+  type: regulator
+  lang: en
+  published: "2026-09-09"
+  accessed: "2026-12-25"
+  note: "信中提到前一封信的日期是 2025-03-11。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證的適應症；查不到許可證的藥視為台灣未核准。"
+- key: bmj-spine
+  title: "Commonly used interventional procedures for non-cancer chronic spine pain: a clinical practice guideline"
+  publisher: "BMJ"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39971339/"
+  type: paper
+  lang: en
+  published: "2025-02-19"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: cerv
+  title: "Surgical versus Nonsurgical Treatment for Cervical Radiculopathy"
+  publisher: "NEJM evidence"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40130970/"
+  type: paper
+  lang: en
+  published: "2025-03-25"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mg-acan
+  title: "ACAN gene: MedlinePlus Genetics"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/gene/acan/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mg-col9a2
+  title: "COL9A2 gene: MedlinePlus Genetics"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/gene/col9a2/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mg-col9a3
+  title: "COL9A3 gene: MedlinePlus Genetics"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/gene/col9a3/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlg-ivd
+  title: "Intervertebral disc disease: MedlinePlus Genetics"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/condition/intervertebral-disc-disease/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-20
+  checkedBy: disease-checker-t
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、健保統計年報與 FDA 退件信；condoliase 二度退件後改標三期，並把脊椎類固醇注射的正反證據寫清楚"

@@ -1,0 +1,383 @@
+kind: disease
+nameZh: 乾癬
+nameEn: Psoriasis
+aliases: [牛皮癬, 銀屑病]
+group: skin
+depth: full
+codes:
+  icd10: [L40]
+spot: m-head-skin
+oneLiner: "免疫系統讓皮膚長得太快，長出紅色、有銀白鱗屑的斑塊"
+summary: "乾癬是免疫系統出錯造成的慢性病，不會傳染。皮膚細胞長得太快，來不及脫落，堆成又紅又厚、蓋著銀白色鱗屑的斑塊，常見在頭皮、手肘和膝蓋。它時好時壞，也和關節炎、心臟病有關。目前沒有辦法斷根，但針對 IL-17、IL-23 等訊號的新藥，能讓不少中重度病人的皮膚幾乎完全乾淨。"
+mechanism:
+  text: "皮膚細胞從深層長到表面，平常大約要一個月。乾癬病人的免疫細胞放出過多 TNF-α、IL-17、IL-23 等發炎訊號，催著皮膚細胞加速生長，幾天到兩週就推到表面。舊細胞還沒脫落，新的又來，堆成厚厚的鱗屑，底下的皮膚則發紅、發炎。"
+  src: [mlp-pso, mlp-pso-ency, dn-pso]
+types:
+- name: "斑塊型乾癬"
+  nameEn: Plaque psoriasis
+  text: "最常見。邊界清楚的紅色斑塊，上面有銀白色鱗屑，多半左右對稱。"
+  src: [mlp-pso-ency, dn-pso]
+- name: "滴狀乾癬"
+  nameEn: Guttate psoriasis
+  text: "突然冒出許多小紅點，常在鏈球菌喉嚨感染之後出現，兒童較多。"
+  src: [mlp-pso-ency, dn-pso]
+- name: "皺褶處乾癬"
+  nameEn: Inverse psoriasis
+  text: "長在腋下、鼠蹊部、乳房下方，表面常濕亮，不像其他地方有乾乾的鱗屑。"
+  src: [mlp-pso-ency, nhs-pso, dn-pso]
+- name: "膿疱性乾癬"
+  nameEn: Pustular psoriasis
+  text: "紅腫的皮膚上冒出膿疱，原因是發炎失控。全身型很罕見，會大面積發作並發燒，可能有生命危險。"
+  src: [mlp-pso-ency, mlg-gpp]
+- name: "紅皮症型乾癬"
+  nameEn: Erythrodermic psoriasis
+  text: "全身大部分皮膚發紅脫屑，體溫調節和電解質會失衡，也可能影響心臟，要立刻就醫。"
+  src: [dn-pso, mlp-pso-ency]
+causes:
+- text: "體質是重要因素，約三分之一的病人有家人也得病。2025 年的大型分析找到 109 個和乾癬有關的基因位置，其中 46 個是新發現的。"
+  src: [dn-pso, gwas-pso]
+- text: "感染會引發，尤其是鏈球菌喉嚨痛。皮膚割傷、曬傷、抓傷的地方，也可能長出新的斑塊。"
+  src: [dn-pso, mlp-pso-ency]
+- text: "有些藥會讓它惡化，例如鋰鹽、某些降血壓藥（乙型阻斷劑）和抗瘧疾藥。突然停用口服類固醇或強效的類固醇藥膏，也可能反彈。"
+  src: [dn-pso, mlp-pso-ency]
+- text: "壓力、肥胖、抽菸和過量喝酒可能讓它惡化。病人也比較容易有代謝症候群，慢性發炎是可能的共同原因。"
+  src: [mlp-pso-ency, dn-pso]
+signs:
+- text: "紅色斑塊加上銀白色鱗屑，會癢，有時會痛、會裂開，最常見於頭皮、手肘、膝蓋和下背。指甲可能出現小凹點或變厚。"
+  src: [nhs-pso, dn-pso, mlp-pso-ency]
+- text: "關節反覆疼痛、腫脹、僵硬，可能是乾癬性關節炎，要告訴醫師。"
+  src: [nhs-pso]
+- text: "皮膚突然大片發紅、冒出相連的膿疱，或同時發燒、發冷、心跳很快，要立刻就醫。"
+  src: [nhs-pso]
+detection:
+- text: "醫師通常看皮膚就能診斷。看起來像其他皮膚病時，會取一小塊皮膚用顯微鏡檢查。"
+  src: [mlp-pso-ency, mlp-pso]
+- text: "嚴重度常用 PASI 評分，把範圍、紅的程度、厚度和脫屑換算成分數，愈高愈嚴重。健保用它決定能不能用生物製劑；試驗裡的「PASI 90」是指比治療前改善九成以上。"
+  src: [dn-pasi, nhi-bio, cochrane-pso]
+- text: "台灣皮膚科與心臟科醫學會 2022 年的共識建議，替乾癬病人主動檢查心血管風險，因為長期發炎也會影響血管。"
+  src: [tda]
+numbers:
+- label: "台灣乾癬的盛行率"
+  value: "0.86%"
+  asOf: "2017"
+  src: tw-pso
+  basis: study
+  note: "健保資料，由皮膚科或風濕科醫師診斷；2006 年是 0.18%。每年新發生的比例沒有明顯變化"
+- label: "台灣乾癬病人的死亡風險"
+  value: "比一般人高 16%"
+  asOf: "2017"
+  src: tw-pso
+  basis: study
+  note: "和年齡、性別相同的人比較；兩邊的死亡率都逐年下降"
+- label: "台灣兒童與青少年乾癬的盛行率"
+  value: "0.07%"
+  asOf: "2013"
+  src: tw-kid
+  basis: study
+  note: "18 歲以下，健保資料；2000 年是 0.03%"
+care:
+- when: "輕度"
+  text: "以擦藥為主，例如類固醇、維生素 D 衍生物藥膏，加上保濕。頭皮可以用含煤焦油或水楊酸的洗髮精。"
+  src: [mlp-pso-ency, nhs-pso]
+- when: "中度到重度"
+  text: "可以照光，或用影響全身免疫反應的藥，包括 methotrexate、cyclosporin、acitretin，以及較新的口服藥和生物製劑。"
+  src: [mlp-pso-ency, nhi-bio]
+- when: "效果很好，想減少用藥"
+  text: "德國和法國的 GUIDE 試驗，挑出用 guselkumab 後皮膚完全乾淨的 297 人，一半把打針間隔拉長一倍。68 週時，兩組都有約 92% 的人維持在很輕微的程度（PASI 低於 3 分）。這只適用於早期就達到完全清除的人，要由醫師決定。"
+  src: [guide]
+- when: "同時有關節炎或其他病"
+  text: "選藥要一起考慮關節、腸道、心血管和懷孕計畫。例如 IL-17 類藥物的仿單提醒，它可能讓發炎性腸道疾病發作或惡化。"
+  src: [l-cos, tda, nhi-bio]
+treatments:
+- kind: drug
+  title: "擦的藥"
+  text: "類固醇壓下發炎，維生素 D 衍生物（例如 calcipotriol）讓皮膚細胞長得慢一點，兩種也做成複方。這是多數輕度病人的主要治療。"
+  src: [mlp-pso-ency, tfda]
+- kind: device
+  title: "照光治療"
+  text: "用紫外線 B，或先用藥讓皮膚對光敏感再照紫外線 A，抑制皮膚的免疫反應。要固定回醫療院所照射。"
+  src: [mlp-pso-ency, nhi-bio]
+- kind: drug
+  title: "傳統口服藥"
+  text: "methotrexate、cyclosporin 廣泛壓低免疫反應，acitretin 是維生素 A 衍生物。用藥期間要注意肝、腎功能和血脂；acitretin 不適合可能懷孕的女性。"
+  src: [mlp-pso-ency, nhi-bio]
+- kind: targeted
+  title: "IL-17 與 IL-23 抗體"
+  text: "VOYAGE 1 試驗 837 人，第 16 週達到 PASI 90 的，guselkumab 73%，adalimumab 50%，安慰劑 3%；鼻咽炎在各組差不多。考科藍 2025 年整理 204 項試驗，IL-17 類在短期內清除皮膚的比例最高，但長期比較的資料不足。"
+  drugs: [secukinumab, guselkumab, risankizumab]
+  src: [voyage, cochrane-pso]
+- kind: targeted
+  title: "TNF-α 與 IL-12/23 抑制劑"
+  text: "這些藥有的也用在關節炎或腸道發炎。健保規定，用生物製劑前要先篩檢潛伏的結核感染。etanercept、adalimumab 和 ustekinumab 在台灣都有生物相似藥。"
+  drugs: [adalimumab, etanercept, ustekinumab, infliximab]
+  src: [nhi-bio, mohw-dec, tfda]
+- kind: targeted
+  title: "新一代口服藥"
+  text: "deucravacitinib 擋住細胞裡的 TYK2 訊號，apremilast 降低發炎物質，兩者台灣都已核准。它們不用打針，但清除皮膚的比例通常低於較新的生物製劑。"
+  src: [tfda, cochrane-pso]
+taiwan:
+- text: "健保給付生物製劑的條件：病灶持續至少 6 個月，PASI 至少 10 分，照光和兩種以上的全身性治療都無效或不能用，並通過事前審查（2026-11-23 版）。"
+  src: [nhi-bio]
+- text: "2026 年 12 月起取消「用滿 6 個月要換回免疫抑制劑」的限制，並新增兩年的減量療程。原則上用滿 2 年、病情穩定就先停藥觀察；改用特定生物相似藥的人，可以先慢慢減量。"
+  src: [mohw-dec, nhi-bio]
+- text: "apremilast 和 deucravacitinib 健保給付給傳統全身性治療反應不好，或不能使用的中重度成人病人。罕見的全身型膿疱性乾癬，則有專用的抗體 spesolimab，健保限帶有 IL36RN 變化的中重度發作。"
+  src: [nhi-oral, nhi-gpp, tfda]
+research:
+- title: "吃的 IL-23 藥"
+  stage: new
+  text: "icotrokinra 是口服的胜肽，直接擋住 IL-23 受體，2026 年 3 月獲美國核准，9 月取得歐盟許可。ICONIC-ADVANCE 兩項試驗共 1,505 人，第 16 週達到 PASI 90 的有 55% 和 57%，安慰劑組 4% 和 1%，不良事件和安慰劑相近，也勝過另一種口服藥 deucravacitinib。台灣未核准。"
+  src: [icotro, fda-2026, ema-icotyde, tfda]
+- title: "更專一的 TYK2 藥，送審中"
+  stage: review
+  text: "武田的 zasocitinib 是口服藥。公司說兩項三期試驗中，約七成的人在第 16 週皮膚清除或幾乎清除；達到 PASI 90 的有 61% 和 52%，安慰劑組 5% 和 4%。其中一項有台灣醫院參與。美國 FDA 給予優先審查，預計 2027 年第一季決定，歐盟也在審查。台灣未核准。"
+  src: [takeda, zaso-ct, tfda]
+- title: "減重針加上乾癬針"
+  stage: phase3
+  text: "六成到七成八的乾癬病人體重過重或肥胖。美國的試驗把 274 名這樣的病人分成兩組，都打 ixekizumab，一組再加上減重藥 tirzepatide。第 36 週，皮膚完全清除的比例是 40.6% 對 29.0%，體重減少一成以上的是 69.2% 對 9.1%；加藥組的腸胃不適較多。病人知道自己用什麼藥。"
+  src: [together]
+- title: "停藥後能不能不再發"
+  stage: phase3
+  text: "GUIDE 試驗還想知道，發病早期就用抗體，能不能減少皮膚裡「記得」發炎的免疫細胞，讓停藥後的平靜期更長。目前公布的是拉長間隔的結果，這類免疫細胞在兩組都維持在低點；停藥後的結果還在研究。"
+  src: [guide]
+genes:
+- symbol: HLA-C
+  text: "帶有 HLA-C*06:02 型的人，較容易在年輕時發病，也較常是滴狀乾癬。"
+  src: [dn-pso]
+- symbol: IL23R
+  text: "做出 IL-23 的受體。有一種變化能降低風險，也有些變化會提高風險。它是 icotrokinra 的靶點。"
+  src: [mg-il23r, icotro]
+- symbol: IL36RN
+  text: "負責踩住 IL-36 發炎訊號的煞車。煞車失靈，是全身型膿疱性乾癬最常見的遺傳風險。"
+  src: [mlg-gpp]
+- symbol: CARD14
+  text: "開啟皮膚發炎訊號的蛋白。變得太活躍時，會提高膿疱性乾癬的風險。"
+  src: [mlg-gpp]
+trials:
+  cond: "Psoriasis"
+companies: [johnson-johnson, novartis, eli-lilly, abbvie, takeda, bristol-myers-squibb, amgen]
+related: [psoriatic-arthritis, atopic-dermatitis, seborrheic-dermatitis, crohns-disease, metabolic-syndrome, coronary-artery-disease, obesity, uveitis]
+glossary: [biologic, monoclonal-antibody, biosimilar, peptide, placebo, priority-review, prior-authorization, inflammation]
+plates: [immune-response]
+sources:
+- key: mlp-pso
+  title: "Psoriasis（Health Topics）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/psoriasis.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp-pso-ency
+  title: "Psoriasis（Medical Encyclopedia）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/ency/article/000434.htm"
+  type: government
+  lang: en
+  published: "2026-08-26"
+  accessed: "2026-12-25"
+- key: nhs-pso
+  title: "Psoriasis"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/psoriasis/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: dn-pso
+  title: "Psoriasis"
+  publisher: "DermNet"
+  url: "https://dermnetnz.org/topics/psoriasis"
+  type: association
+  lang: en
+  published: "2023-10"
+  accessed: "2026-12-25"
+- key: dn-pasi
+  title: "PASI score"
+  publisher: "DermNet"
+  url: "https://dermnetnz.org/topics/pasi-score"
+  type: association
+  lang: en
+  published: "2024-07"
+  accessed: "2026-12-25"
+- key: mlg-gpp
+  title: "Generalized pustular psoriasis: MedlinePlus Genetics"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/condition/generalized-pustular-psoriasis/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: gwas-pso
+  title: "GWAS meta-analysis of psoriasis identifies new susceptibility alleles impacting disease mechanisms and therapeutic targets"
+  publisher: "Nature communications"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40021644/"
+  type: paper
+  lang: en
+  published: "2025-02-28"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-bio
+  title: "藥品給付規定 8.2.4.6.1 生物製劑用於乾癬治療（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/8.2.4.6.1"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: nhi-oral
+  title: "藥品給付規定 8.2.16 Apremilast、deucravacitinib（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/8.2.16"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: nhi-gpp
+  title: "藥品給付規定 8.2.4.6.2 Spesolimab（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/8.2.4.6.2"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: cochrane-pso
+  title: "Systemic pharmacological treatments for chronic plaque psoriasis: a network meta-analysis"
+  publisher: "The Cochrane database of systematic reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40767824/"
+  type: paper
+  lang: en
+  published: "2025-08-06"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tda
+  title: "2022 Taiwanese Dermatological Association (TDA), Taiwanese Association for Psoriasis and Skin Immunology (TAPSI), and Taiwan Society of cardiology (TSOC) joint consensus recommendations for the management of psoriatic disease with attention to cardiovascular comorbidities"
+  publisher: "Journal of the Formosan Medical Association"
+  url: "https://pubmed.ncbi.nlm.nih.gov/36347733/"
+  type: paper
+  lang: en
+  published: "2022-11-05"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-pso
+  title: "Incidence, Prevalence, and Mortality of People with Psoriasis and Psoriatic Arthritis in Taiwan: A Nationwide Cohort Study"
+  publisher: "Acta dermato-venereologica"
+  url: "https://pubmed.ncbi.nlm.nih.gov/36065746/"
+  type: paper
+  lang: en
+  published: "2022-11-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-kid
+  title: "The epidemiology of pediatric psoriasis: A nationwide cohort study in Taiwan"
+  publisher: "The Journal of dermatology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37870277/"
+  type: paper
+  lang: en
+  published: "2023-10-23"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: guide
+  title: "Noninferiority of 16-Week vs 8-Week Guselkumab Dosing in Super Responders for Maintaining Control of Psoriasis: The GUIDE Randomized Clinical Trial"
+  publisher: "JAMA dermatology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39083288/"
+  type: paper
+  lang: en
+  published: "2024-09-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: l-cos
+  title: "Cosentyx（secukinumab） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22COSENTYX%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-11-16"
+  accessed: "2026-12-25"
+- key: voyage
+  title: "VOYAGE 1（NCT02207231）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT02207231"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證的適應症；查不到許可證的藥視為台灣未核准。"
+- key: mohw-dec
+  title: "健保放寬自體免疫疾病等多項藥品規定 再提升治療可近性"
+  publisher: "衛生福利部"
+  url: "https://www.mohw.gov.tw/cp-16-88633-1.html"
+  type: government
+  lang: zh-TW
+  published: "2026-11-30"
+  accessed: "2026-12-25"
+- key: icotro
+  title: "Once-daily oral icotrokinra versus placebo and once-daily oral deucravacitinib in participants with moderate-to-severe plaque psoriasis (ICONIC-ADVANCE 1 & 2): two phase 3, randomised, placebo-controlled and active-comparator-controlled trials"
+  publisher: "The Lancet"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40976249/"
+  type: paper
+  lang: en
+  published: "2025-09-18"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: fda-2026
+  title: "Novel Drug Approvals 2026"
+  publisher: "美國 FDA"
+  url: "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+  type: regulator
+  lang: en
+  published: "2026-12-18"
+  accessed: "2026-12-25"
+- key: ema-icotyde
+  title: "Icotyde（icotrokinra）EPAR"
+  publisher: "歐洲藥品管理局（EMA）"
+  url: "https://www.ema.europa.eu/en/medicines/human/EPAR/icotyde"
+  type: regulator
+  lang: en
+  published: "2026-09-22"
+  accessed: "2026-12-25"
+- key: takeda
+  title: "U.S. FDA Accepts New Drug Application Under Priority Review for Takeda’s Zasocitinib"
+  publisher: "武田（Takeda）"
+  url: "https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/"
+  type: press-release
+  lang: en
+  published: "2026-09-14"
+  accessed: "2026-12-25"
+- key: zaso-ct
+  title: "Zasocitinib（TAK-279）乾癬三期試驗（NCT06088043）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT06088043"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: together
+  title: "Ixekizumab With or Without Tirzepatide in Adults With Psoriasis and Overweight or Obesity: A Phase 3b Randomized Clinical Trial"
+  publisher: "JAMA dermatology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42139049/"
+  type: paper
+  lang: en
+  published: "2026-07-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mg-il23r
+  title: "IL23R gene: MedlinePlus Genetics"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/gene/il23r/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-20
+  checkedBy: disease-checker-t
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、健保條文、食藥署許可證與試驗登錄結果；更正 TNF 類藥物的歸類與 GUIDE 試驗分期，補上 zasocitinib 對照組數字與 ustekinumab 生物相似藥"

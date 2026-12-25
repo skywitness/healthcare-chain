@@ -1,0 +1,372 @@
+kind: disease
+nameZh: 退化性關節炎
+nameEn: Osteoarthritis
+aliases: [骨關節炎, 膝關節退化, OA]
+group: bone-muscle
+depth: full
+codes:
+  icd10: [M15-M19]
+spot: m-full-knee
+picture: knee
+oneLiner: "關節裡的軟骨慢慢磨損，整個關節跟著變形、疼痛、僵硬"
+summary: "退化性關節炎是最常見的關節炎，膝蓋最多，其次是髖部和手。骨頭末端的軟骨變薄變粗，關節會痛、會卡，早上起床特別僵。目前沒有藥能把軟骨長回來，但運動、減重和消炎藥可以減輕疼痛，嚴重時還能換人工關節。2025 年台灣有 91 萬多人因為膝蓋的這個病就醫。"
+mechanism:
+  text: "健康的關節裡，骨頭末端包著一層光滑的軟骨，像軟墊一樣讓骨頭順順滑動。這層軟骨磨薄、變粗之後，骨頭可能直接互相摩擦，旁邊還會長出多餘的骨頭，叫做骨刺。關節周圍的韌帶和肌肉也會變弱、變僵，所以這是整個關節的病，不只是軟骨。"
+  src: [mlp-oa, mlp-oa-ency, who-oa]
+types:
+- name: "膝關節炎"
+  nameEn: Knee osteoarthritis
+  text: "最常見的位置。世界衛生組織估計，2019 年全球有 3.65 億人。台灣因它就醫的人，女性約是男性的兩倍。"
+  src: [who-oa, nhi-yearbook]
+- name: "髖關節炎"
+  nameEn: Hip osteoarthritis
+  text: "發生在大腿骨和骨盆相接的地方。2025 年台灣有 79,406 人因此就醫。"
+  src: [who-oa, nhi-yearbook]
+- name: "手部關節炎"
+  nameEn: Hand osteoarthritis
+  text: "多半影響手上的小關節。大拇指根部的關節發病時，美國指引強力建議使用護具。"
+  src: [who-oa, acr-oa]
+- name: "別的問題引起的關節炎"
+  nameEn: Secondary osteoarthritis
+  text: "關節骨折、韌帶受傷、痛風、類風濕性關節炎、血友病造成的關節出血，或骨頭缺血壞死，都可能讓關節提早退化。"
+  src: [mlp-oa-ency]
+causes:
+- text: "年紀愈大愈常見。全球的病人有 73% 超過 55 歲，60% 是女性。"
+  src: [who-oa]
+- text: "體重過重會提高膝蓋和髖部的風險。原因不只是壓力變大，肥胖帶來的代謝異常和全身發炎也有份。"
+  src: [who-oa]
+- text: "關節受過傷，或工作時每天跪著、蹲著超過一小時，常搬重物、爬樓梯，風險都比較高。"
+  src: [mlp-oa-ency]
+- text: "這個病有家族傾向。2025 年一項將近 200 萬人的基因分析，找到 962 個和它有關的位置，超過一半是新發現的。"
+  src: [mlp-oa-ency, gwas-oa]
+signs:
+- text: "主要是關節痛和僵硬，走路、上下樓梯等用到關節的時候更痛，休息會好一些。動的時候可能聽到或感覺到摩擦聲。"
+  src: [mlp-oa-ency]
+- text: "早上起床會僵，通常 30 分鐘內就鬆開。病情變重以後，休息時也會痛，甚至半夜痛醒。"
+  src: [mlp-oa-ency]
+- text: "影像和感覺不一定一致。有些人的 X 光已經看得出退化，卻完全沒有症狀。"
+  src: [mlp-oa-ency]
+detection:
+- text: "英國指引認為，45 歲以上、活動時關節痛、早上不僵或僵不超過 30 分鐘的人，醫師問診和檢查就能診斷，不必例行照影像。"
+  src: [nice-oa]
+- text: "X 光可以看到關節間隙變窄、骨頭末端磨損和骨刺。症狀不典型，或懷疑是別的病時，才更需要影像。"
+  src: [mlp-oa-ency, nice-oa]
+- text: "抽血無法診斷退化性關節炎，主要用來排除類風濕性關節炎或痛風。"
+  src: [mlp-oa-ency]
+numbers:
+- label: "台灣因膝關節炎就醫的人數"
+  value: "914,290 人"
+  asOf: "2025"
+  src: nhi-yearbook
+  basis: official
+  note: "健保診斷碼 M17。女性 610,233 人，男性 304,057 人；醫療費用約 71.1 億元"
+- label: "台灣因膝關節炎住院的人數"
+  value: "37,332 人"
+  asOf: "2025"
+  src: nhi-yearbook
+  basis: official
+  note: "女性 26,431 人，男性 10,901 人；住院醫療費用約 34.7 億元"
+- label: "全球退化性關節炎人數"
+  value: "約 5.28 億人"
+  asOf: "2019"
+  src: who-oa
+  basis: official
+  note: "世界衛生組織的估計，比 1990 年增加 113%"
+care:
+- when: "所有病人"
+  text: "英國指引把運動列為核心：練肌力、加上一般有氧運動，依個人情況調整。剛開始動，關節可能更痛，但持續做，疼痛會減少、活動力會變好。體重過重的人再加上減重。"
+  src: [nice-oa]
+- when: "需要用藥時"
+  text: "英國指引說，膝蓋痛先選擦的消炎止痛藥，效果不夠或不適合再考慮吃的，並加上保護胃的藥，留意腎臟、肝臟和心血管風險。藥是用來配合運動的，原則是用量低、時間短。"
+  src: [nice-oa]
+- when: "其他藥效果不好"
+  text: "醫師可能考慮在關節裡打類固醇，但只能緩解 2 到 10 週。英國指引不建議玻尿酸注射、葡萄糖胺，也不建議強效鴉片類止痛藥。"
+  src: [nice-oa]
+- when: "嚴重影響生活"
+  text: "非手術治療都不夠時，可以考慮換人工關節。英國指引提醒，不應該只因為年紀、體重或其他疾病，就不轉介病人評估手術。"
+  src: [nice-oa]
+treatments:
+- kind: lifestyle
+  title: "運動與復健"
+  text: "2025 年的分析整理 217 項試驗、15,684 人，和對照組比，有氧運動對膝蓋疼痛、功能和行走的幫助最一致，證據屬中等可信度，成果評估到 24 週左右。練肌力也能改善功能。"
+  src: [bmj-ex]
+- kind: lifestyle
+  title: "減重"
+  text: "體重過重的人減輕體重，疼痛會下降、行動會變好。英國指引說，減多少都有幫助，減掉一成比減掉 5% 更好。"
+  src: [nice-oa]
+- kind: drug
+  title: "消炎止痛藥"
+  text: "非類固醇消炎止痛藥有擦的和吃的，能減輕疼痛，不能讓軟骨長回來。吃的藥可能傷胃，也可能影響腎臟、肝臟和心血管。台灣核准 celecoxib 和 etoricoxib 等藥用於骨關節炎。"
+  src: [nice-oa, tfda]
+- kind: drug
+  title: "關節內注射"
+  text: "類固醇可以短期止痛。玻尿酸是當潤滑劑用的，衛福部的衛教文章提到磨損較輕時醫師可能會打；但世界衛生組織說，多數指引認為它沒有效果。"
+  src: [nice-oa, mohw-knee, who-oa]
+- kind: device
+  title: "護膝與手杖"
+  text: "英國 466 人的試驗，在運動指導之外加上依磨損位置挑選的護膝。六個月時，滿分 100 的膝蓋評分多進步約 3.4 分，屬於小幅改善，之後效果逐漸變小。英國指引不建議每個人都用護膝，只在關節不穩或受力異常等情況考慮；髖部或膝蓋退化的人可以考慮手杖。"
+  src: [prop-oa, nice-oa]
+- kind: drug
+  title: "減重針"
+  text: "STEP 9 試驗收了 407 名肥胖又有膝關節炎的人。68 週後，用 semaglutide 的人疼痛分數（滿分 100）降 41.7 分，安慰劑組降 27.5 分；因不良事件停止用藥的有 6.7% 和 3.0%，腸胃問題最多。台灣核准的用途不包括膝關節炎。"
+  drugs: [semaglutide]
+  src: [step9, tfda]
+- kind: surgery
+  title: "人工關節與其他手術"
+  text: "醫師把磨壞的表面削掉，裝上金屬零件和耐磨塑膠墊片。多數嚴重的病人換了之後疼痛減少、活動恢復，但仍有感染的風險。另一種做法是截骨，調整骨頭的角度，減輕關節承受的壓力。關節鏡沖洗和清創則不建議做。"
+  src: [mohw-knee, who-oa, mlp-oa-ency, nice-oa]
+taiwan:
+- text: "人工膝關節手術有健保給付。2017 年有 2 萬 6 千多件全膝置換，超過 70 歲的人占 58%。選自費材料的人，換的多半是塑膠墊片，當時一片約 2 到 3 萬元。"
+  src: [udn-knee]
+- text: "健保給付 celecoxib、etoricoxib 這類口服消炎藥時，骨關節炎是列明的適用對象之一，部分成分另有年齡和藥價的限制（2026-11-23 版）。"
+  src: [nhi-nsaid]
+- text: "衛福部說，很多人吃葡萄糖胺想補軟骨，但效果並不明顯。"
+  src: [mohw-knee]
+research:
+- title: "減重效果更強的新針劑"
+  stage: phase3
+  text: "retatrutide 同時作用在 GIP、GLP-1 和升糖素三種激素的受體。兩項三期試驗共 1,019 名肥胖或過重的膝關節炎病人。其中一項在第 68 週，滿分 10 的疼痛分數降 3.7 到 4.0 分，安慰劑組降 2.1 分；體重少 20% 以上，安慰劑組少 4.6%。嚴重不良事件比安慰劑組多，腸胃不適最常見。台灣未核准。"
+  src: [triumph-oa, tfda]
+- title: "換膝用機器手臂，沒有比較好"
+  stage: clinical
+  text: "英國 10 家醫院把 339 名要換全膝關節的病人隨機分成兩組，一組用 Mako 機器手臂輔助，一組用傳統器械，病人不知道自己是哪一種。12 個月後，兩組的膝蓋評分幾乎相同（49.2 對 50.2），安全性也相近，機器手臂的花費比較高。長期結果還在追蹤。"
+  src: [racer]
+- title: "修復軟骨的細胞基因治療失利"
+  stage: phase3
+  text: "南韓 Kolon TissueGene 的 TG-C 把細胞打進膝關節。2026 年公布的兩項美國三期試驗都沒有達標：第二項的疼痛分數降 38.8 分，打安慰劑的人也降 36.4 分。公司說會繼續和美國 FDA 討論。它在台灣沒有許可證。"
+  src: [tgc-1, tgc-2, tfda]
+- title: "幹細胞注射，證據還很弱"
+  stage: phase3
+  text: "2025 年的考科藍回顧整理 25 項試驗、1,341 人，認為幹細胞和安慰劑注射相比，疼痛和功能可能只改善一點，安全性也還不確定。向榮生技的 ELIXCYTE 在台灣做三期，登錄 165 人；公司 2026 年 12 月先申請附條件的許可，目前還沒核准。"
+  src: [cochrane-sc, elix-ct, elix-ap]
+- title: "不碰軟骨、只擋疼痛訊號"
+  stage: phase2
+  text: "LEVI-04 攔住一種叫 NT-3 的神經蛋白質，想減少疼痛。二期試驗 518 人，第 17 週時，最高劑量組的疼痛分數（滿分 10）比安慰劑組多降 0.79 分，不良事件沒有比較多，也沒有看到關節快速惡化。台灣未核准。"
+  src: [levi, tfda]
+genes:
+- symbol: GDF5
+  text: "和關節發育有關。基因開頭一個常見的變化會稍微提高風險，日本人的資料比歐洲人明顯。"
+  src: [gdf5, gwas-oa]
+- symbol: COL2A1
+  text: "做出第二型膠原蛋白，是軟骨的主要材料。罕見的變化會造成骨骼發育異常，有些人關節很早就出問題。"
+  src: [mg-col2a1, gwas-oa]
+- symbol: ALDH1A2
+  text: "負責製造視黃酸，影響許多基因的開關。2025 年的大型基因分析中，它的證據最多。"
+  src: [gwas-oa]
+trials:
+  cond: "Osteoarthritis"
+companies: [united-orthopedic, unicocell, stryker, eli-lilly, novo-nordisk]
+related: [rheumatoid-arthritis, gout, obesity, osteonecrosis, sarcopenia, osteoporosis, low-back-pain, spinal-stenosis]
+glossary: [inflammation, placebo, control-group, randomization, phase-3, cell-therapy, surgical-robot, nhi-taiwan]
+plates: [glp1-action]
+sources:
+- key: mlp-oa
+  title: "Osteoarthritis（Health Topics）"
+  publisher: MedlinePlus，美國國家醫學圖書館（NLM）
+  url: "https://medlineplus.gov/osteoarthritis.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp-oa-ency
+  title: "Osteoarthritis（Medical Encyclopedia）"
+  publisher: MedlinePlus，美國國家醫學圖書館（NLM）
+  url: "https://medlineplus.gov/ency/article/000423.htm"
+  type: government
+  lang: en
+  published: "2026-04-09"
+  accessed: "2026-12-25"
+- key: who-oa
+  title: "Osteoarthritis"
+  publisher: 世界衛生組織（WHO）
+  url: "https://www.who.int/news-room/fact-sheets/detail/osteoarthritis"
+  type: government
+  lang: en
+  published: "2023-07-14"
+  accessed: "2026-12-25"
+- key: nhi-yearbook
+  title: "114 年度全民健康保險醫療統計年報"
+  publisher: 衛生福利部統計處
+  url: "https://www.mohw.gov.tw/dl-104065-aac9899b-82c8-4867-aa00-b61e749c302f.html"
+  type: government
+  lang: zh-TW
+  published: "2026-12-18"
+  accessed: "2026-12-25"
+  note: "ZIP 檔。就醫人數與費用見「一」表 4、表 13；住院人數與費用見「十」表 4、表 17。"
+- key: nice-oa
+  title: "Osteoarthritis in over 16s: diagnosis and management（NG226）"
+  publisher: 英國 NICE
+  url: "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+  type: government
+  lang: en
+  published: "2022-10-19"
+  accessed: "2026-12-25"
+- key: acr-oa
+  title: "2019 American College of Rheumatology/Arthritis Foundation Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee"
+  publisher: Arthritis Care & Research
+  url: "https://pubmed.ncbi.nlm.nih.gov/31908149/"
+  type: paper
+  lang: en
+  published: "2020-01-06"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: gwas-oa
+  title: "Translational genomics of osteoarthritis in 1,962,069 individuals"
+  publisher: Nature
+  url: "https://pubmed.ncbi.nlm.nih.gov/40205036/"
+  type: paper
+  lang: en
+  published: "2025-04-09"
+  accessed: "2026-12-25"
+  note: "基因的說明讀自 PubMed Central 全文 PMC12119359。"
+- key: bmj-ex
+  title: "Comparative efficacy and safety of exercise modalities in knee osteoarthritis: systematic review and network meta-analysis"
+  publisher: BMJ
+  url: "https://pubmed.ncbi.nlm.nih.gov/41093618/"
+  type: paper
+  lang: en
+  published: "2025-10-15"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: prop-oa
+  title: "Provision of knee bracing for knee osteoarthritis (PROP OA): multicentre, parallel group, superiority, statistician blinded, randomised controlled trial"
+  publisher: BMJ
+  url: "https://pubmed.ncbi.nlm.nih.gov/41587822/"
+  type: paper
+  lang: en
+  published: "2026-01-26"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: step9
+  title: "Once-Weekly Semaglutide in Persons with Obesity and Knee Osteoarthritis"
+  publisher: New England Journal of Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/39476339/"
+  type: paper
+  lang: en
+  published: "2024-10-31"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: 衛生福利部食品藥物管理署
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證的適應症；查不到許可證的藥視為台灣未核准。"
+- key: mohw-knee
+  title: "健保給付人工膝關節，讓您的「腳頭烏」不再疼痛"
+  publisher: 衛生福利部
+  url: "https://www.mohw.gov.tw/cp-16-23964-1.html"
+  type: government
+  lang: zh-TW
+  published: "2012-10-31"
+  accessed: "2026-12-25"
+- key: udn-knee
+  title: "換膝關節必知！健保或自費 關鍵在塑膠墊片"
+  publisher: 聯合報（元氣網）
+  url: "https://health.udn.com/health/story/5967/3616574"
+  type: news
+  lang: zh-TW
+  published: "2019-01-27"
+  accessed: "2026-12-25"
+- key: nhi-nsaid
+  title: "藥品給付規定 1.1.5 非類固醇抗發炎劑口服製劑（健保署 2026-11-23 版）"
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: "https://nhi.hematology.tw/d/1.1.5"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: triumph-oa
+  title: "Retatrutide Once Weekly in Adults with Knee Osteoarthritis Pain and Obesity"
+  publisher: New England Journal of Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/43001755/"
+  type: paper
+  lang: en
+  published: "2026-11-08"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: racer
+  title: "Robotic-arm-assisted versus conventional total knee replacement (RACER-Knee): a pragmatic, multicentre, participant-masked and assessor-masked, superiority, randomised controlled trial"
+  publisher: The Lancet
+  url: "https://pubmed.ncbi.nlm.nih.gov/42624811/"
+  type: paper
+  lang: en
+  published: "2026-08-20"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tgc-1
+  title: "Kolon TissueGene: \"TG-C U.S. Phase 3 Not a Failure... Investigating Unusually Strong Placebo Response\""
+  publisher: The Asia Business Daily（亞洲經濟）
+  url: "https://view.asiae.co.kr/en/article/2026072112341477309"
+  type: news
+  lang: en
+  published: "2026-07-21"
+  accessed: "2026-12-25"
+- key: tgc-2
+  title: "Kolon sees potential in TG-C despite second US Phase 3 failure, weighs next steps"
+  publisher: MoneyToday
+  url: "https://www.mt.co.kr/en/thebio/2026/12/08/2026120811113337092"
+  type: news
+  lang: en
+  published: "2026-12-08"
+  accessed: "2026-12-25"
+- key: cochrane-sc
+  title: "Stem cell injections for osteoarthritis of the knee"
+  publisher: Cochrane Database of Systematic Reviews
+  url: "https://pubmed.ncbi.nlm.nih.gov/40169165/"
+  type: paper
+  lang: en
+  published: "2025-04-02"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: elix-ct
+  title: "Efficacy and Safety of ELIXCYTE Intra-articular Injection in Subject With Knee Osteoarthritis（NCT05526001）"
+  publisher: ClinicalTrials.gov
+  url: "https://clinicaltrials.gov/study/NCT05526001"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: elix-ap
+  title: "向榮生技：向衛生福利部提交 ELIXCYTE-OA 附加附款申請"
+  publisher: GeneOnline（轉載公開資訊觀測站重大訊息）
+  url: "https://geneonline.news/%E5%90%91%E6%A6%AE%E7%94%9F%E6%8A%80-6794-%E6%9C%AC%E5%85%AC%E5%8F%B8%E5%90%91%E8%A1%9B%E7%94%9F%E7%A6%8F%E5%88%A9%E9%83%A8%E6%8F%90%E4%BA%A4elixcyte-oa%E9%99%84%E5%8A%A0%E9%99%84%E6%AC%BE/"
+  type: filing
+  lang: zh-TW
+  published: "2026-12-17"
+  accessed: "2026-12-25"
+- key: levi
+  title: "Efficacy and safety of LEVI-04 in patients with osteoarthritis of the knee: a randomised, double-blind, placebo-controlled, phase 2 trial"
+  publisher: The Lancet
+  url: "https://pubmed.ncbi.nlm.nih.gov/41905364/"
+  type: paper
+  lang: en
+  published: "2026-03-28"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: gdf5
+  title: "A meta-analysis of European and Asian cohorts reveals a global role of a functional SNP in the 5' UTR of GDF5 with osteoarthritis susceptibility"
+  publisher: Human Molecular Genetics
+  url: "https://pubmed.ncbi.nlm.nih.gov/18299287/"
+  type: paper
+  lang: en
+  published: "2008-02-24"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mg-col2a1
+  title: "COL2A1 gene: MedlinePlus Genetics"
+  publisher: 美國國家醫學圖書館（NLM）
+  url: "https://medlineplus.gov/genetics/gene/col2a1/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-20
+  checkedBy: disease-checker-t
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、健保統計年報與食藥署許可證；補上英國指引對護膝的保留態度，更正運動試驗的追蹤時間"

@@ -1,0 +1,349 @@
+kind: disease
+nameZh: 蕁麻疹
+nameEn: Urticaria
+aliases: [風疹塊, 膨疹, CSU]
+group: skin
+depth: full
+codes:
+  icd10: [L50]
+spot: m-head-skin
+oneLiner: "皮膚突然冒出又紅又癢的浮腫塊，來得快，退得也快"
+summary: "蕁麻疹是皮膚裡的肥大細胞放出組織胺，讓皮膚冒出又紅又癢的浮腫塊。單一塊通常 24 小時內會消失，但可能在別處又冒出來。大約五分之一的人一生會遇過一次急性的，多半幾天到幾週就好。如果反覆超過六週，就是慢性蕁麻疹，常常找不到原因。喉嚨腫起來或呼吸困難是急症，要立刻撥 119。"
+mechanism:
+  text: "皮膚裡有一種叫肥大細胞的免疫細胞，裡面裝滿組織胺。它被觸動時會把組織胺和其他物質放出來，讓小血管擴張、液體滲進皮膚，於是鼓起一塊一塊的膨疹，同時刺激神經發癢。發生在皮膚深層時，眼皮、嘴唇或手腳會整個腫起來，叫做血管性水腫。"
+  src: [dn-urt, dn-csu, mlp-ency]
+types:
+- name: "急性蕁麻疹"
+  nameEn: Acute urticaria
+  text: "持續不到六週。兒童最常見的原因是感染，其他還有食物、藥物；成人常找不到原因。"
+  src: [dn-urt, dn-csu]
+- name: "慢性自發性蕁麻疹"
+  nameEn: Chronic spontaneous urticaria
+  text: "大多數日子都發作，超過六週，沒有明確的誘因。約占慢性蕁麻疹的三分之二，許多病人和自體免疫有關。"
+  src: [dn-csu]
+- name: "慢性誘發性蕁麻疹"
+  nameEn: Chronic inducible urticaria
+  text: "由固定的刺激引起，例如摩擦、寒冷、日曬、流汗或重壓。輕輕一抓就浮起一條線的「皮膚劃紋症」也是其中一種。"
+  src: [dn-urt, mlp-ency]
+causes:
+- text: "急性的常見誘因是病毒感染、食物（蛋、牛奶、花生、海鮮）和藥物，例如抗生素、阿斯匹靈和消炎止痛藥。"
+  src: [dn-urt]
+- text: "慢性自發性的多半不是過敏。約一半接受檢查的病人，體內有抗體會攻擊 IgE 或它的受體，直接觸動肥大細胞。"
+  src: [dn-urt, dn-csu]
+- text: "慢性病人比較常同時有甲狀腺疾病、風濕免疫疾病。台灣的健保研究也看到相同的關聯，精神疾病也比一般人多。"
+  src: [tw-cu, dn-csu]
+- text: "體質有影響。一項基因研究比較 679 名病人和 4,446 名對照者，找到兩個相關的基因位置，其中最強的在免疫基因 HLA-DQA1。"
+  src: [gwas-csu]
+signs:
+- text: "皮膚浮起一塊塊淡紅或膚色的腫塊，很癢，大小從幾公釐到幾公分，會變形、連成一片。每一塊通常 24 小時內退掉。"
+  src: [dn-urt, mlp-ency]
+- text: "最多四成病人同時有血管性水腫，常見在眼皮、嘴唇、手腳，可能要三天才消。"
+  src: [dn-csu]
+- text: "嘴唇、舌頭或喉嚨突然腫起來、呼吸困難、暈倒，可能是過敏性休克，要立刻撥 119。"
+  src: [nhs-hives, mlp-ency]
+detection:
+- text: "醫師主要靠看疹子和詢問經過來診斷：每一塊持續多久、什麼情況會冒出來、最近吃了什麼藥、有沒有發燒或關節痛。"
+  src: [dn-csu, mlp-ency]
+- text: "多數人不必做過敏原檢查，因為幫助不大。慢性的先驗血球和發炎指數就好，台灣皮膚科醫學會 2021 年的共識再加上 D-dimer 這項血液檢查。"
+  src: [mlp-ency, dn-csu, tda]
+- text: "懷疑是誘發性的，會在診間試著引發，例如劃過皮膚或放冰塊。單一塊超過 24 小時不退時，要考慮其他病，例如血管發炎，必要時做皮膚切片。"
+  src: [dn-urt, dn-csu]
+numbers:
+- label: "台灣慢性蕁麻疹的盛行率"
+  value: "0.69%–0.79%"
+  asOf: "2012"
+  src: tw-cu
+  basis: study
+  note: "2009–2012 年健保資料，一年內看診至少兩次並用抗組織胺的人"
+- label: "亞洲慢性蕁麻疹的盛行率"
+  value: "1.4%"
+  asOf: "2019"
+  src: cu-global
+  basis: study
+  note: "整理各國人口研究；歐洲 0.5%，北美 0.1%，各研究差異很大"
+- label: "一生中得過急性蕁麻疹的比例"
+  value: "約五分之一"
+  asOf: "2021"
+  src: dn-urt
+  basis: study
+  note: "DermNet 的整理，包含兒童和成人"
+care:
+- when: "急性、症狀輕"
+  text: "很多人幾天就好。找到可能的誘因就避開，癢得厲害時用抗組織胺。英國國民保健署建議，兩天沒有改善、反覆發作或合併發燒，要去看醫師。"
+  src: [nhs-hives, mlp-ency]
+- when: "急性、很嚴重"
+  text: "醫師可能短期加上口服類固醇。12 項試驗、944 人的分析發現，抗組織胺效果有限的人，加上類固醇後多約 15% 的人改善，但副作用也多約 15%；本來用抗組織胺就會好的人，幾乎沒有額外好處。"
+  src: [steroid]
+- when: "慢性"
+  text: "台灣皮膚科醫學會的共識分四步：先用標準劑量的第二代抗組織胺，不夠再由醫師加量，接著是 omalizumab，最後才是 cyclosporin。目標是完全沒有症狀。"
+  src: [tda, dn-csu]
+treatments:
+- kind: drug
+  title: "第二代抗組織胺"
+  text: "擋住組織胺，比較不會想睡，是所有類型的第一選擇。2026 年整理 211 項試驗、22,187 人，第二代的效果比第一代好、副作用少；加量可能多一點效果，但嗜睡也會增加。"
+  src: [ah-nma, dn-urt]
+- kind: targeted
+  title: "omalizumab"
+  text: "抗體抓住 IgE，讓肥大細胞安靜下來。三期試驗收了 319 名抗組織胺控制不住的人，第 12 週搔癢分數（滿分 21）最高劑量組平均降 9.4 分，安慰劑組降 3.6 分。少數人會過敏性休克，要在醫療院所開始使用。"
+  drugs: [omalizumab]
+  src: [oma-ct, l-xolair]
+- kind: targeted
+  title: "remibrutinib（口服）"
+  text: "擋住肥大細胞裡的 BTK 酵素，讓它少放組織胺。兩項三期試驗共 925 人，第 12 週完全沒有症狀的有 28% 到 31%，安慰劑組 7% 到 11%。皮膚或黏膜出血較多，約 9%，安慰劑組 2%，例如瘀青、流鼻血。台灣 2026 年 10 月核准。"
+  src: [remix, l-rhap, tfda]
+- kind: targeted
+  title: "dupilumab"
+  text: "擋住 IL-4 和 IL-13 訊號。其中一項三期試驗有 151 人，都沒用過抗 IgE 藥，24 週後症狀分數（滿分 42）降 15.9 分，安慰劑組降 11.2 分，不良事件比例相近。台灣核准用於 12 歲以上、抗組織胺控制不好的人。"
+  drugs: [dupilumab]
+  src: [cupid, dn-urt, tfda]
+- kind: drug
+  title: "cyclosporin"
+  text: "壓低免疫反應，也能讓肥大細胞少放一點組織胺。它的副作用風險較高，不當成常規治療，只留給前面的藥都沒效的人。"
+  src: [tda, dn-csu]
+taiwan:
+- text: "omalizumab、dupilumab 和 remibrutinib 在台灣都已核准用於慢性自發性蕁麻疹，但 2026 年 11 月版的健保藥品給付規定裡，三種都沒有列出這個用途。"
+  src: [tfda, nhi-urt, nhi-xolair, nhi-remi]
+- text: "omalizumab 的生物相似藥休敏樂 2026 年 3 月在台灣取得許可證，適應症也包含慢性自發性蕁麻疹。"
+  src: [tfda]
+research:
+- title: "皮膚一抓就腫，也有藥了"
+  stage: new
+  text: "美國 2026 年 10 月擴大 remibrutinib 的用途，納入抗組織胺控制不住的皮膚劃紋症。試驗收了 115 人，第 12 週劃皮膚後完全不起疹的有 29.3%，安慰劑組 14.0%。台灣的適應症目前只有慢性自發性蕁麻疹。"
+  src: [l-rhap, tfda]
+- title: "直接減少肥大細胞"
+  stage: phase3
+  text: "barzolvolimab 擋住肥大細胞存活要靠的 KIT 訊號。兩項三期試驗共 1,939 人，其中一項有台灣醫院。公司 2026 年 9 月公布，第 12 週完全沒有症狀的有 42% 到 46%，安慰劑組 9% 到 13%。三期的副作用細節還沒公布，二期較常見的是髮色改變和嗜中性球（一種白血球）減少。預計 2027 年送件，台灣未核准。"
+  src: [barz, embarq1, tfda]
+- title: "更強的抗 IgE 抗體，卻沒有更好"
+  stage: phase3
+  text: "ligelizumab 抓 IgE 的力道比 omalizumab 強，二期看起來很有希望。兩項三期試驗共 2,057 人，第 12 週它比安慰劑好，但沒有勝過 omalizumab。這提醒我們，二期的好消息不一定會在三期重現。"
+  src: [pearl]
+- title: "台灣研發的抗 IgE 抗體"
+  stage: phase2
+  text: "聯合生物製藥的 UB-221 不只抓住 IgE，還能減少身體製造 IgE。第一次用在病人身上的試驗裡，打一針後症狀減輕，血中的 IgE 也快速下降，不過論文摘要沒有寫人數和對照組。後續的二期試驗在登錄網站上原定 2023 年底完成，狀態已變成「不明」，沒有公布結果。"
+  src: [ub221, ub221-ct]
+genes:
+- symbol: HLA-DQA1
+  text: "幫免疫系統分辨敵我的基因。其中一種變化和慢性自發性蕁麻疹的風險有關。"
+  src: [gwas-csu]
+- symbol: BTK
+  text: "肥大細胞內傳遞活化訊號的酵素，remibrutinib 就是擋住它。"
+  src: [remix, l-rhap]
+- symbol: KIT
+  text: "肥大細胞活化和存活需要的受體，是 barzolvolimab 的靶點。"
+  src: [barz]
+trials:
+  cond: "Urticaria"
+companies: [novartis, sanofi, regeneron, celltrion]
+related: [anaphylaxis, hereditary-angioedema, food-allergy, drug-allergy, atopic-dermatitis, contact-dermatitis, lupus, hypothyroidism]
+glossary: [antibody, enzyme, biosimilar, placebo, boxed-warning, phase-3, receptor, nhi-taiwan]
+plates: [immune-response]
+sources:
+- key: dn-urt
+  title: "Urticaria – an overview"
+  publisher: "DermNet"
+  url: "https://dermnetnz.org/topics/urticaria-an-overview"
+  type: association
+  lang: en
+  published: "2021-04"
+  accessed: "2026-12-25"
+- key: dn-csu
+  title: "Chronic spontaneous urticaria"
+  publisher: "DermNet"
+  url: "https://dermnetnz.org/topics/chronic-spontaneous-urticaria"
+  type: association
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp-ency
+  title: "Hives（Medical Encyclopedia）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/ency/article/000845.htm"
+  type: government
+  lang: en
+  published: "2025-04-01"
+  accessed: "2026-12-25"
+- key: nhs-hives
+  title: "Hives"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/hives/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: tw-cu
+  title: "Epidemiology and comorbidities of patients with chronic urticaria in Taiwan‏: A nationwide population-based study"
+  publisher: "Journal of dermatological science"
+  url: "https://pubmed.ncbi.nlm.nih.gov/28743610/"
+  type: paper
+  lang: en
+  published: "2017-07-15"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: gwas-csu
+  title: "A genome-wide association study of chronic spontaneous urticaria risk and heterogeneity"
+  publisher: "The Journal of allergy and clinical immunology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/36343773/"
+  type: paper
+  lang: en
+  published: "2022-11-04"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tda
+  title: "Taiwanese dermatological association consensus for the definition, classification, diagnosis, and management of urticaria: A 2021 update"
+  publisher: "Journal of the Formosan Medical Association"
+  url: "https://pubmed.ncbi.nlm.nih.gov/35219557/"
+  type: paper
+  lang: en
+  published: "2022-02-24"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: cu-global
+  title: "Prevalence of chronic urticaria in children and adults across the globe: Systematic review with meta-analysis"
+  publisher: "Allergy"
+  url: "https://pubmed.ncbi.nlm.nih.gov/31494963/"
+  type: paper
+  lang: en
+  published: "2019-10-11"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: steroid
+  title: "Efficacy and Safety of Systemic Corticosteroids for Urticaria: A Systematic Review and Meta-Analysis of Randomized Clinical Trials"
+  publisher: "The journal of allergy and clinical immunology. In practice"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38642709/"
+  type: paper
+  lang: en
+  published: "2024-04-18"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ah-nma
+  title: "Comparative efficacy and safety of antihistamines, increased antihistamine dosing (updosing), and antihistamine adjuncts for chronic urticaria: Systematic review, dose-response, and network meta-analysis of randomized trials"
+  publisher: "The Journal of allergy and clinical immunology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42887704/"
+  type: paper
+  lang: en
+  published: "2026-10-17"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: oma-ct
+  title: "Omalizumab 用於慢性自發性蕁麻疹的三期試驗結果（NCT01287117）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT01287117"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: l-xolair
+  title: "Xolair（omalizumab） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22XOLAIR%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-11-13"
+  accessed: "2026-12-25"
+- key: remix
+  title: "Remibrutinib in Chronic Spontaneous Urticaria"
+  publisher: "New England Journal of Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40043237/"
+  type: paper
+  lang: en
+  published: "2025-03-06"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: l-rhap
+  title: "Rhapsido（remibrutinib） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22RHAPSIDO%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-11-16"
+  accessed: "2026-12-25"
+- key: cupid
+  title: "Dupilumab in Patients With Chronic Spontaneous Urticaria: Phase 3 LIBERTY-CSU CUPID Randomized Clinical Trials"
+  publisher: "JAMA dermatology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41706458/"
+  type: paper
+  lang: en
+  published: "2026-04-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證的適應症；查不到許可證的藥視為台灣未核准。"
+- key: nhi-urt
+  title: "藥品給付規定全文搜尋「蕁麻疹」（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/search?q=%E8%95%81%E9%BA%BB%E7%96%B9"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "搜尋結果只有 canakinumab 的罕見疾病條文，以及異位性皮膚炎條文裡的照光限制。"
+- key: nhi-xolair
+  title: "藥品給付規定 6.2.6 Omalizumab（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/6.2.6"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: nhi-remi
+  title: "藥品給付規定全文搜尋「remibrutinib」，0 筆（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/search?q=remibrutinib"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+- key: barz
+  title: "Barzolvolimab Achieves All Phase 3 End Points in Chronic Spontaneous Urticaria"
+  publisher: "Dermatology Times"
+  url: "https://www.dermatologytimes.com/view/barzolvolimab-achieves-all-phase-3-end-points-in-chronic-spontaneous-urticaria"
+  type: news
+  lang: en
+  published: "2026-09-22"
+  accessed: "2026-12-25"
+- key: embarq1
+  title: "EMBARQ-CSU1（NCT06445023）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT06445023"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: pearl
+  title: "Efficacy and safety of ligelizumab in adults and adolescents with chronic spontaneous urticaria: results of two phase 3 randomised controlled trials"
+  publisher: "The Lancet"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38008109/"
+  type: paper
+  lang: en
+  published: "2023-11-23"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ub221
+  title: "IgE-neutralizing UB-221 mAb, distinct from omalizumab and ligelizumab, exhibits CD23-mediated IgE downregulation and relieves urticaria symptoms"
+  publisher: "The Journal of clinical investigation"
+  url: "https://pubmed.ncbi.nlm.nih.gov/35912861/"
+  type: paper
+  lang: en
+  published: "2022-08-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ub221-ct
+  title: "UB-221 用於慢性自發性蕁麻疹的二期試驗（NCT05298215）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT05298215"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-20
+  checkedBy: disease-checker-t
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、食藥署許可證與健保條文，並打開未存檔的 remibrutinib 查詢頁（0 筆）；補上出血率的對照組數字與類固醇分析的適用對象"

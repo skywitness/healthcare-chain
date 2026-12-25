@@ -1,0 +1,404 @@
+kind: disease
+nameZh: 青春痘
+nameEn: Acne
+aliases: [痤瘡, 尋常性痤瘡, 粉刺]
+group: skin
+depth: full
+codes:
+  icd10: [L70]
+spot: m-head-skin
+oneLiner: "毛孔被皮脂和老廢細胞塞住，引起發炎，長出粉刺和痘痘"
+summary: "青春痘是毛孔塞住後發炎的皮膚病，正式名稱叫痤瘡。青少年最多，成年後才長的也不少，尤其是女性。它不是沒洗乾淨造成的。多數人擦藥就能控制，需要幾週才看得到效果。嚴重的不只留疤，也會影響心情，現在有口服 A 酸等藥可以治療，但口服 A 酸會造成胎兒畸形，懷孕時絕對不能用。"
+mechanism:
+  text: "每個毛孔底下有一根毛和一個皮脂腺。青春期的荷爾蒙讓皮脂變多，和脫落的皮膚細胞混在一起，把毛孔塞住，就成了粉刺。皮膚上的細菌困在裡面，免疫系統出來對付它，便發炎變成紅腫的痘痘。發炎很嚴重時，可能留下疤痕。"
+  src: [mlp-ency, stt]
+types:
+- name: "粉刺"
+  nameEn: Comedonal acne
+  text: "還沒發炎。塞子頂端是白色的叫白頭粉刺，顏色深的叫黑頭粉刺，黑色不是髒東西。"
+  src: [mlp-ency, mlp-acne, nhs-acne]
+- name: "發炎性痘痘"
+  nameEn: Papules and pustules
+  text: "紅色的小丘疹，或頂端有白色、黃色膿液的膿疱。通常兩週內會消。"
+  src: [nhs-acne, mlp-ency, dn-acne]
+- name: "結節囊腫型"
+  nameEn: Nodulocystic acne
+  text: "皮膚深處又大又硬、會痛的腫塊，可能連成一片，可能拖上幾個月，也容易留疤。"
+  src: [mlp-ency, nhs-acne, dn-acne]
+- name: "成年女性痤瘡"
+  nameEn: Adult female acne
+  text: "主要由荷爾蒙引起，月經週期也會影響。治療時會考慮調節荷爾蒙的藥。"
+  src: [fasce, mlp-ency]
+causes:
+- text: "荷爾蒙變化讓皮脂變多，例如青春期、月經、懷孕。壓力不會直接長痘，但可能讓它惡化。"
+  src: [mlp-ency, mlp-acne]
+- text: "體質的影響很大。2022 年分析 2 萬多名歐洲裔病人，新找到 29 個相關的基因位置，已知總數達到 46 個。"
+  src: [gwas-acne]
+- text: "類固醇、睪固酮、某些抗癲癇藥，以及部分含藥的子宮內避孕器會引發或加重。油膩的化妝品和髮品也會塞住毛孔。"
+  src: [mlp-ency]
+- text: "巧克力和油炸食物沒有明確關係。一項整理 34 篇研究的回顧認為，升糖指數高的飲食有小幅但明確的影響，乳製品的結果則不一致。"
+  src: [mlp-ency, diet]
+- text: "皮膚髒不是原因。用力搓洗反而會刺激皮膚，讓痘痘更嚴重。"
+  src: [mlp-acne, nhs-acne]
+signs:
+- text: "最常長在臉、胸口和背部，會有粉刺、紅腫的痘子，皮膚也可能比較油。"
+  src: [nhs-acne, dn-acne]
+- text: "消退後可能留下紅色或褐色的印子，膚色較深的人褐色印子留得更久，嚴重時會有凹洞或凸起的疤。"
+  src: [dn-acne, nhs-acne]
+- text: "它可能帶來焦慮、憂鬱和自信低落。心情受到影響，也是醫師考慮積極治療的理由。"
+  src: [nhs-acne, aad]
+detection:
+- text: "醫師看皮膚就能診斷，多半不用檢查。依痘痘的種類、數量和範圍，分成輕度、中度和重度。"
+  src: [mlp-ency, dn-acne]
+- text: "女性如果同時月經不規則、臉上或身上的毛變多，可能是多囊性卵巢症候群，醫師會一併評估荷爾蒙。"
+  src: [mlp-pcos]
+numbers:
+- label: "澎湖馬公 6–11 歲學童有青春痘的比例"
+  value: "17.3%"
+  asOf: "2005"
+  src: penghu
+  basis: study
+  note: "皮膚科醫師親自檢查 3,273 名學童；最小的 7 歲就有，多半是粉刺"
+- label: "台灣一項健保研究找到的病人數"
+  value: "185,491 人"
+  asOf: "2013"
+  src: tw-gi
+  basis: study
+  note: "1997–2013 年的就醫紀錄。青少年最多，各年齡層都是女性較多。沒就醫的人不在內"
+- label: "一生中得過青春痘的比例"
+  value: "最多約 85%"
+  asOf: "2025"
+  src: deni2
+  basis: study
+  note: "論文作者引用的估計，不是台灣的數字"
+care:
+- when: "輕度"
+  text: "先用擦的藥，常把兩種以上作用不同的藥搭配使用。清潔用溫和的產品，不要擠、不要用力搓。"
+  src: [aad, dn-acne, mlp-ency]
+- when: "中度"
+  text: "擦藥之外，可能短期加上口服抗生素。美國皮膚科醫學會提醒，抗生素要和擦的藥一起用，並限制使用時間，減少細菌產生抗藥性。成年女性也可以考慮調節荷爾蒙的藥。"
+  src: [aad]
+- when: "嚴重、會留疤或影響心情"
+  text: "口服 A 酸是強力建議的選擇。擦藥和口服抗生素都沒效的人，同樣適用。"
+  src: [aad]
+treatments:
+- kind: drug
+  title: "過氧化苯（BPO）"
+  text: "殺死毛孔裡的細菌，也讓塞住的角質鬆開。美國 FDA 2025 年檢驗 95 款這類產品，九成以上驗不到會致癌的苯，或含量極低，只有少數被回收。它會漂白毛巾和衣服。"
+  src: [mlp-ency, fda-bpo]
+- kind: drug
+  title: "外用 A 酸"
+  text: "維生素 A 的衍生物，疏通毛孔，讓痘痘不容易在皮膚底下成形，例如 adapalene、tretinoin 和 trifarotene，台灣都已核准。剛開始用可能乾燥、脫皮、發紅。"
+  src: [aad, mlp-ency, mlp-adap, mlp-tret, tfda]
+- kind: drug
+  title: "抗生素"
+  text: "擦的有 clindamycin，吃的以 doxycycline 為主，壓低細菌和發炎。細菌對擦的抗生素已經普遍出現抗藥性，所以要搭配過氧化苯等其他藥。"
+  src: [aad, mlp-ency, resist]
+- kind: drug
+  title: "口服 A 酸（isotretinoin）"
+  text: "台灣核准給傳統治療無效的嚴重痤瘡。它會減少皮膚裡引發痘痘的物質，常見副作用是嘴唇、眼睛和皮膚乾燥，要定期抽血。懷孕時使用會造成嚴重的胎兒畸形，治療前後都要避孕。"
+  src: [aad, mlp-ency, mlp-iso, tfda]
+- kind: hormone
+  title: "調節荷爾蒙的藥"
+  text: "部分避孕藥，以及擋住雄性素的 spironolactone，用在成年女性。後者在台灣核准的用途是利尿和高血壓等，沒有青春痘；美國指引屬於有條件的建議。"
+  src: [aad, tfda]
+- kind: device
+  title: "雷射與光照"
+  text: "波長 1726 奈米的雷射是較新的做法。美國 FDA 2022 年准許 AviClear 上市，台灣在 2024 年 10 月和 2025 年 12 月，分別核准 AviClear 和 Accure 兩台儀器。標準治療仍是擦藥和口服藥，雷射用在控制不好或不想吃藥的人。"
+  src: [k510, laser, dev]
+taiwan:
+- text: "口服 A 酸由皮膚科專科醫師開立才有健保。病人要簽同意書，附上傳統治療無效的紀錄或照片，並經過事前審查。同意書寫明，女性服藥期間和停藥後一段時間內絕對不能懷孕。"
+  src: [nhi-iso, nhi-form]
+- text: "很多人擔心口服 A 酸會引起憂鬱。台灣用健保資料追蹤 29,943 名青春痘病人，沒有發現用藥的人比較容易得精神疾病；但這項研究沒有分析自殺念頭。"
+  src: [tw-iso]
+research:
+- title: "減少皮脂的新口服藥"
+  stage: phase3
+  text: "denifanstat 擋住製造脂肪酸的酵素 FASN，從源頭減少皮脂。中國的二期試驗 179 人，12 週後痘痘總數減少 53% 到 61%，安慰劑組減少 34%；但醫師評估明顯改善的比例，和安慰劑沒有統計差別。中國的 480 人三期在 2025 年完成，登錄網站還沒有附上結果；美國的三期 2026 年 10 月開始，預計收 800 人。台灣未核准。"
+  src: [deni2, deni-cn, deni-us, tfda]
+- title: "青春痘疫苗"
+  stage: phase1
+  text: "賽諾菲用 mRNA 技術做疫苗。這類疫苗想訓練免疫系統，對付和青春痘有關的細菌。第一、二期合併的試驗預計收 800 名 18 到 45 歲的中重度病人，2028 年才會收集完主要資料；青少年的試驗也已開始。目前沒有療效數字。"
+  src: [vax, vax-teen, stt]
+- title: "少用抗生素的替代方案"
+  stage: practice
+  text: "英國的 SAFA 試驗收了 410 名成年女性，用 spironolactone 24 週後，82% 的人說有改善，安慰劑組 63%；頭痛較多，20% 對 12%。另一項 133 人的試驗和抗生素 doxycycline 比，6 個月時它的治療成功率較高，不過抗生素只用前 3 個月。它有機會取代部分口服抗生素，但在台灣屬於仿單以外的使用。"
+  src: [safa, fasce, tfda]
+- title: "口服 A 酸和自殺風險"
+  stage: clinical
+  text: "2024 年的分析整理 25 項研究、162 萬多人。用藥的人一年內，各種自殺相關事件都低於 0.5%，憂鬱約 3.8%；和沒用藥的人比，整體的精神疾病風險沒有比較高，用藥 2 到 4 年後嘗試自殺的比例還略低。這些多半是觀察性研究；仿單仍要求留意情緒變化。"
+  src: [iso-meta, mlp-iso]
+genes:
+- symbol: FASN
+  text: "做出合成脂肪酸的酵素，皮脂需要它。這是 denifanstat 的靶點。"
+  src: [deni2]
+- symbol: AR
+  text: "雄性素受體。雄性素透過它讓皮脂腺多出油，spironolactone 就是擋住這條路。"
+  src: [fasce]
+trials:
+  cond: "Acne Vulgaris"
+companies: [sanofi]
+related: [rosacea, polycystic-ovary-syndrome, hidradenitis-suppurativa, seborrheic-dermatitis, keloid, depression, atopic-dermatitis]
+glossary: [hormone, enzyme, mrna, vaccine, placebo, side-effect, pathway-510k, prior-authorization]
+sources:
+- key: mlp-acne
+  title: "Acne（Health Topics）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/acne.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp-ency
+  title: "Acne（Medical Encyclopedia）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/ency/article/000873.htm"
+  type: government
+  lang: en
+  published: "2025-08-02"
+  accessed: "2026-12-25"
+- key: stt
+  title: "Acne: epidemiology, risk factors, pathogenesis, management and cutting-edge research"
+  publisher: "Signal transduction and targeted therapy"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42864314/"
+  type: paper
+  lang: en
+  published: "2026-10-13"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhs-acne
+  title: "Acne"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/acne/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: dn-acne
+  title: "Acne vulgaris"
+  publisher: "DermNet"
+  url: "https://dermnetnz.org/topics/acne-vulgaris"
+  type: association
+  lang: en
+  accessed: "2026-12-25"
+- key: fasce
+  title: "Efficacy of Spironolactone Compared with Doxycycline in Moderate Acne in Adult Females: Results of the Multicentre, Controlled, Randomized, Double-blind Prospective and Parallel Female Acne Spironolactone vs doxyCycline Efficacy (FASCE) Study"
+  publisher: "Acta dermato-venereologica"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38380975/"
+  type: paper
+  lang: en
+  published: "2024-02-21"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: gwas-acne
+  title: "Genome-wide association meta-analysis identifies 29 new acne susceptibility loci"
+  publisher: "Nature communications"
+  url: "https://pubmed.ncbi.nlm.nih.gov/35132056/"
+  type: paper
+  lang: en
+  published: "2022-02-07"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: diet
+  title: "Diet and acne: A systematic review"
+  publisher: "JAAD international"
+  url: "https://pubmed.ncbi.nlm.nih.gov/35373155/"
+  type: paper
+  lang: en
+  published: "2022-03-29"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: aad
+  title: "Guidelines of care for the management of acne vulgaris"
+  publisher: "Journal of the American Academy of Dermatology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38300170/"
+  type: paper
+  lang: en
+  published: "2024-01-30"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mlp-pcos
+  title: "Polycystic Ovary Syndrome（Health Topics）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/polycysticovarysyndrome.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp-adap
+  title: "Adapalene（Drug Information）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/druginfo/meds/a604001.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp-tret
+  title: "Tretinoin Topical（Drug Information）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/druginfo/meds/a682437.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: dev
+  title: "醫療器材許可證資料集"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.fda.gov.tw/data/opendata/export/68/csv"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12-17"
+  accessed: "2026-12-25"
+  note: "依英文品名查：AviClear 為衛部醫器輸字第 037345 號，Accure 為第 038575 號。"
+- key: penghu
+  title: "Prevalence of skin diseases among schoolchildren in Magong, Penghu, Taiwan: a community-based clinical survey"
+  publisher: "Journal of the Formosan Medical Association"
+  url: "https://pubmed.ncbi.nlm.nih.gov/18218574/"
+  type: paper
+  lang: en
+  published: "2008-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-gi
+  title: "Gastrointestinal comorbidities in patients with acne vulgaris: A population-based retrospective study"
+  publisher: "JAAD international"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39629098/"
+  type: paper
+  lang: en
+  published: "2024-09-27"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: deni2
+  title: "Denifanstat for moderate-to-severe acne: A Phase 2, randomized, double-blind, placebo-controlled trial"
+  publisher: "Journal of the European Academy of Dermatology and Venereology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41186280/"
+  type: paper
+  lang: en
+  published: "2025-11-04"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: fda-bpo
+  title: "Limited number of voluntary recalls initiated after FDA testing of acne products for benzene; findings show a small number of products with elevated levels of benzene contamination"
+  publisher: "美國 FDA"
+  url: "https://www.fda.gov/drugs/drug-alerts-and-statements/limited-number-voluntary-recalls-initiated-after-fda-testing-acne-products-benzene-findings-show"
+  type: regulator
+  lang: en
+  published: "2025-03-11"
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證的適應症；查不到許可證的藥視為台灣未核准。"
+- key: resist
+  title: "Antibiotic resistance in acne: changes, consequences and concerns"
+  publisher: "Journal of the European Academy of Dermatology and Venereology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/32474948/"
+  type: paper
+  lang: en
+  published: "2020-06-26"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mlp-iso
+  title: "Isotretinoin（Drug Information）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/druginfo/meds/a681043.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: k510
+  title: "openFDA 510(k)：AviClear Laser System（K213461）"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/device/510k.json?search=device_name:aviclear&limit=3"
+  type: regulator
+  lang: en
+  published: "2022-03-24"
+  accessed: "2026-12-25"
+- key: laser
+  title: "Light and laser-based therapy in treatment of acne vulgaris: A clinical review"
+  publisher: "Journal of the American Academy of Dermatology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40550334/"
+  type: paper
+  lang: en
+  published: "2025-06-21"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-iso
+  title: "藥品給付規定 13.4 Isotretinoin 口服製劑（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/13.4"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: nhi-form
+  title: "藥品給付規定附表十 患者服用 Isotretinoin 口服製劑同意書（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/search?q=%E7%97%A4%E7%98%A1"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+- key: tw-iso
+  title: "Risk of psychiatric disorders in patients taking isotretinoin: A nationwide, population-based, cohort study in Taiwan"
+  publisher: "Journal of affective disorders"
+  url: "https://pubmed.ncbi.nlm.nih.gov/34628248/"
+  type: paper
+  lang: en
+  published: "2021-09-22"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: deni-cn
+  title: "A Study to Evaluate the Safety and Efficacy of ASC40 (Denifanstat) Tablets in the Treatment of Patients With Moderate to Severe Acne Vulgaris（NCT06192264）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT06192264"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: deni-us
+  title: "Phase 3 Study of Denifanstat in Participants With Moderate to Severe Acne (AURORA)（NCT07863193）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT07863193"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: vax
+  title: "Study to Evaluate Safety, Efficacy and Immunogenicity of Acne mRNA Vaccine in Adults With Moderate to Severe Acne（NCT06316297）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT06316297"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: vax-teen
+  title: "Safety of the Acne mRNA Vaccine in Adolescents 12 to 17 Years of Age With Moderate to Severe Acne（NCT07756957）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT07756957"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: safa
+  title: "Effectiveness of spironolactone for women with acne vulgaris (SAFA) in England and Wales: pragmatic, multicentre, phase 3, double blind, randomised controlled trial"
+  publisher: "BMJ"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37192767/"
+  type: paper
+  lang: en
+  published: "2023-05-16"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: iso-meta
+  title: "Risk of Suicide and Psychiatric Disorders Among Isotretinoin Users: A Meta-Analysis"
+  publisher: "JAMA dermatology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38019562/"
+  type: paper
+  lang: en
+  published: "2024-01-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-20
+  checkedBy: disease-checker-t
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、食藥署藥品與醫材許可證及試驗登錄；改掉沒有來源的家族傾向說法，補上 spironolactone 的副作用與試驗設計限制"

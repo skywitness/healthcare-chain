@@ -1,0 +1,311 @@
+kind: disease
+nameZh: 肌少症
+nameEn: Sarcopenia
+aliases: [肌肉減少症, 骨骼肌減少症]
+group: bone-muscle
+depth: full
+codes:
+  icd10: [M62.84]
+spot: m-full-muscles
+picture: muscles
+oneLiner: "年紀大了，肌肉量和力氣一起流失，走路、起身都變吃力"
+summary: "人老了肌肉變少很正常，但肌肉量和力氣都掉到標準以下，就叫肌少症。它會讓人容易跌倒、失能和住院，死亡風險也比較高。亞洲研究估計，60 歲以上約六分之一的人有這個問題。全世界還沒有核准用來治療它的藥，證據最多的做法是阻力訓練加上足夠的蛋白質。亞洲的新共識也把檢查年齡提早到 50 歲。"
+mechanism:
+  text: "肌肉量和力氣大約在 30 到 35 歲最高。之後肌肉的表現慢慢下降，女性 65 歲、男性 70 歲以後掉得更快。老化的肌肉裡，肌纖維縮小、補充變慢，部分被脂肪和纖維組織取代。神經系統也在老化，肌肉收縮的能力變差，所以不只變瘦，力氣也變小。"
+  src: [nia, mlp-aging]
+types:
+- name: "可能肌少症"
+  nameEn: Possible sarcopenia
+  text: "握力等檢查已經偏弱，但還沒量肌肉量。這是給基層診所和社區用的提醒，讓人及早開始運動和補充營養。"
+  src: [awgs-note]
+- name: "確診肌少症"
+  nameEn: Sarcopenia
+  text: "肌肉量少和力氣弱兩項都符合。2025 年起，亞洲標準不再把走路速度當成診斷條件，也取消了「嚴重肌少症」這一級。"
+  src: [awgs-note, awgs-2025]
+- name: "中年肌少症"
+  nameEn: Sarcopenia in midlife
+  text: "2025 年亞洲共識第一次替 50 到 64 歲訂出標準。歐洲專家也指出，它不只發生在老人身上。"
+  src: [awgs-note, ewgsop]
+causes:
+- text: "老化是主因。亞洲共識說，肌肉量大約從 50 歲起減少得更快；流失的速度和幅度也受基因影響。"
+  src: [awgs-note, mlp-aging]
+- text: "心臟衰竭、慢性阻塞性肺病、糖尿病、慢性腎臟病，都會讓肌肉流失得更快，亞洲共識建議替這些病人主動檢查。"
+  src: [awgs-note]
+- text: "減重太快也會掉肌肉。美國一項試驗裡，肥胖的人用 semaglutide 26 週，瘦體組織（肌肉等非脂肪的部分）平均減少 6.6%。"
+  src: [courage]
+- text: "25 萬多名 60 歲以上歐洲人的基因分析，找到 15 個和肌肉無力有關的位置，有些和關節炎、自體免疫疾病共用。"
+  src: [gwas-weak]
+signs:
+- text: "常見的情況是走路變慢、從椅子站起來或爬樓梯變吃力，拿東西沒力，也容易累。"
+  src: [nia, mlp-aging]
+- text: "平衡變差，跌倒和受傷的機會跟著增加。體重莫名變輕、反覆跌倒，也是需要評估的訊號。"
+  src: [mlp-aging, awgs-note]
+detection:
+- text: "社區初步篩檢會量小腿圍，男性小於 34 公分、女性小於 33 公分算偏低，也可以用簡短的問卷。2025 年的共識還加進簡單的「指環測試」。"
+  src: [awgs-note, nahsit]
+- text: "篩檢有疑慮，再用握力器量握力。65 歲以上的標準是男性低於 28 公斤、女性低於 18 公斤算力氣不足。"
+  src: [awgs-note]
+- text: "最後用雙能量 X 光（DXA）或生物電阻法量四肢的肌肉量。力氣和肌肉量都偏低，才算確診。"
+  src: [awgs-note]
+numbers:
+- label: "亞洲 60 歲以上有肌少症的比例"
+  value: "16.5%"
+  asOf: "2023"
+  src: asia-meta
+  basis: study
+  note: "整理 140 項研究，住在社區的長者；另有 28.7% 屬於可能肌少症"
+- label: "宜蘭員山 65 歲以上有肌少症的比例"
+  value: "8.5%"
+  asOf: "2011"
+  src: ilas
+  basis: study
+  note: "宜蘭長期追蹤研究的 731 名社區長者，2011 年起收案，用 2019 年的亞洲標準判斷。追蹤 11 年，有肌少症的人死亡風險約是沒有者的 1.6 倍"
+- label: "台灣 80 歲以上小腿圍偏低的比例"
+  value: "男性 37.4%、女性 47.4%"
+  asOf: "2025"
+  src: nahsit
+  basis: official
+  note: "2021–2025 年國民營養健康調查，這是篩檢指標，不等於確診；65–69 歲是男性 14.6%、女性 27.5%"
+- label: "北台灣日照中心長者有肌少症的比例"
+  value: "50.9%"
+  asOf: "2021"
+  src: daycare
+  basis: study
+  note: "173 名 65 歲以上使用者"
+care:
+- when: "還沒生病的中年人"
+  text: "亞洲共識把重點從「治病」改成「顧肌肉」，鼓勵從中年就開始規律運動和定期評估，而不是等到走不動才處理。"
+  src: [awgs-2025, awgs-note]
+- when: "力氣變弱或已經確診"
+  text: "阻力訓練加上足夠的蛋白質是治療的核心，再搭配有氧運動。做什麼、做多重，要依每個人的身體狀況調整。"
+  src: [awgs-note]
+- when: "又虛弱又有肌少症"
+  text: "歐洲 SPRINTT 試驗替 1,519 名 70 歲以上的人安排運動和營養諮詢，和只上健康課的人比。行動能力較差的 1,205 人中，平均追蹤約兩年，走不了 400 公尺的比例是 46.8% 對 52.7%。嚴重不良事件是 39.2% 和 36.0%，差別不大。"
+  src: [sprintt]
+treatments:
+- kind: lifestyle
+  title: "阻力訓練"
+  text: "用彈力帶、啞鈴或自己的體重，讓肌肉對抗阻力。研究顯示它能改善握力、走路速度和生活品質。許多長者仍能靠運動增加肌力。"
+  src: [awgs-note, nia]
+- kind: lifestyle
+  title: "蛋白質與營養"
+  text: "2025 年的分析整理 35 項試驗、2,331 名病人，運動加營養補充對握力和肌肉量的改善，比只做一項更大；只補充蛋白質，握力和走路速度稍有進步，肌肉量則沒有明顯增加。整體證據的可信度偏低。"
+  src: [nma-sarc]
+- kind: supportive
+  title: "胺基酸與其他補充品"
+  text: "支鏈胺基酸和 HMB（一種胺基酸的代謝物）可以在必要時搭配運動使用，但證據可信度低。維生素 D、魚油和益生菌的證據也都偏低。"
+  src: [awgs-note]
+- kind: supportive
+  title: "處理背後的疾病"
+  text: "找出讓肌肉流失的原因，例如心臟衰竭、糖尿病、慢性腎臟病或吃得太少，一起治療。"
+  src: [awgs-note]
+- kind: other
+  title: "藥物：還沒有核准的選擇"
+  text: "全世界都還沒有核准治療肌少症的藥。模仿雄性素、或擋住肌肉生長抑制素的候選藥，早期試驗能增加肌肉量，但力氣和行動能力的改善都沒有超過運動。"
+  src: [awgs-note]
+taiwan:
+- text: "到 2026 年 12 月，台灣的藥品許可證裡，沒有任何一張的適應症寫到肌少症。"
+  src: [tfda]
+- text: "已經失能、符合長照資格的人，可以申請長照的專業服務，由專業人員短期指導日常活動的訓練和營養，目標是恢復自己生活的能力。"
+  src: [ltc-pro]
+research:
+- title: "減重時保住肌肉"
+  stage: phase2
+  text: "COURAGE 試驗收了 975 名用 semaglutide 減重的肥胖者，加打擋住肌肉生長抑制素的抗體 trevogrumab。26 週時，只用減重針的人瘦體組織少 6.6%，加打的人流失得比較少，差距約 3 個百分點。再加第二種抗體效果更好，但嚴重不良事件和停止用藥的人明顯較多（各占 9% 和 32%）。力氣和行動能力有沒有變好，還不知道。台灣未核准。"
+  src: [courage, tfda]
+- title: "讓老化的肌肉回春？"
+  stage: phase2
+  text: "老鼠研究發現，老化的肌肉裡有一種叫 15-PGDH 的酵素過多，擋住它，肌肉量和力氣都會增加。針對它的口服藥 MF-300 準備進行二期試驗，預計收 225 名 65 歲以上的病人，和安慰劑比較起立坐下的速度，2028 年才會收集完主要資料。"
+  src: [pgdh, mf300]
+- title: "台灣的中藥試驗"
+  stage: phase2
+  text: "三軍總醫院正在比較一種標準化的中藥配方和 HMB 營養補充錠，預計收 90 名剛開始衰弱的 65 歲以上長者，看 12 週後的握力變化；登錄的對象是「衰弱前期」，不等於肌少症。登錄資料顯示已停止收案，還沒有公布結果。"
+  src: [tcm]
+- title: "檢查年齡提早到 50 歲"
+  stage: practice
+  text: "2025 年 11 月的亞洲共識第一次把 50 到 64 歲納入，並簡化成「肌肉量少加上力氣弱」兩個條件。好處是早一點發現，難處是目前的基層醫療還沒有替中年人篩檢的現成流程。"
+  src: [awgs-2025, awgs-note]
+genes:
+- symbol: MSTN
+  text: "做出肌肉生長抑制素，防止肌肉長得太大。天生缺少它的人肌肉特別多，是新藥想擋住的對象。"
+  src: [mg-mstn, courage]
+- symbol: GDF5
+  text: "和關節炎有關的基因。歐洲長者的研究發現，它附近的變化也和肌肉無力有關。"
+  src: [gwas-weak]
+trials:
+  cond: "Sarcopenia"
+companies: [regeneron, eli-lilly]
+related: [osteoporosis, osteoarthritis, hip-fracture, chronic-kidney-disease, heart-failure, copd, obesity, type-2-diabetes]
+glossary: [placebo, control-group, phase-2, monoclonal-antibody, animal-model, enzyme, glp-1, indication]
+plates: [glp1-action]
+sources:
+- key: nia
+  title: "How can strength training build healthier bodies as we age?"
+  publisher: "美國國家老化研究所（NIA）"
+  url: "https://www.nia.nih.gov/news/how-can-strength-training-build-healthier-bodies-we-age"
+  type: government
+  lang: en
+  published: "2022-06-30"
+  accessed: "2026-12-25"
+- key: mlp-aging
+  title: "Aging changes in the bones - muscles - joints（Medical Encyclopedia）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/ency/article/004015.htm"
+  type: government
+  lang: en
+  published: "2024-07-15"
+  accessed: "2026-12-25"
+- key: awgs-2025
+  title: "A focus shift from sarcopenia to muscle health in the Asian Working Group for Sarcopenia 2025 Consensus Update"
+  publisher: "Nature aging"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41188603/"
+  type: paper
+  lang: en
+  published: "2025-11-04"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: awgs-note
+  title: "Interpretation of A Focus Shift From Sarcopenia to Muscle Health in the Asian Working Group for Sarcopenia 2025 Consensus Update"
+  publisher: "Aging Medicine（PubMed Central）"
+  url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13163934/"
+  type: paper
+  lang: en
+  published: "2026-04-30"
+  accessed: "2026-12-25"
+  note: "全文經 NCBI 的 PMC 開放文獻 API 讀取。"
+- key: ewgsop
+  title: "Sarcopenia: revised European consensus on definition and diagnosis"
+  publisher: "Age and ageing"
+  url: "https://pubmed.ncbi.nlm.nih.gov/30312372/"
+  type: paper
+  lang: en
+  published: "2019-01-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: courage
+  title: "Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial"
+  publisher: "The Lancet"
+  url: "https://pubmed.ncbi.nlm.nih.gov/43014326/"
+  type: paper
+  lang: en
+  published: "2026-11-11"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: gwas-weak
+  title: "Genome-wide meta-analysis of muscle weakness identifies 15 susceptibility loci in older men and women"
+  publisher: "Nature communications"
+  url: "https://pubmed.ncbi.nlm.nih.gov/33510174/"
+  type: paper
+  lang: en
+  published: "2021-01-28"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nahsit
+  title: "國民營養健康調查（110–114 年第三波總報告）"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=3999&pid=20557"
+  type: government
+  lang: zh-TW
+  published: "2026-12-02"
+  accessed: "2026-12-25"
+  note: "小腿圍見第 118 頁與表 3.5.5。"
+- key: asia-meta
+  title: "The Evolving Landscape of Sarcopenia in Asia: A Systematic review and meta-analysis following the 2019 Asian working group for sarcopenia (AWGS) diagnostic criteria"
+  publisher: "Archives of gerontology and geriatrics"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39232423/"
+  type: paper
+  lang: en
+  published: "2024-07-31"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ilas
+  title: "Long-Term Mortality Risk in Older Adults with Sarcopenia: An 11-Year Prospective Cohort Study Comparing AWGS 2014 and AWGS 2019 Guidelines for Enhanced Clinical Utility and Accurate Risk Prediction"
+  publisher: "The journal of nutrition, health & aging"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37498098/"
+  type: paper
+  lang: en
+  published: "2023"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要；收案地點宜蘭縣員山鄉見 PubMed Central 全文 PMC12929957。"
+- key: daycare
+  title: "Prevalence and Risk Factors of Sarcopenia among Older Adults Aged ≥65 Years Admitted to Daycare Centers of Taiwan: Using AWGS 2019 Guidelines"
+  publisher: "International journal of environmental research and public health"
+  url: "https://pubmed.ncbi.nlm.nih.gov/34444047/"
+  type: paper
+  lang: en
+  published: "2021-08-05"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: sprintt
+  title: "Multicomponent intervention to prevent mobility disability in frail older adults: randomised controlled trial (SPRINTT project)"
+  publisher: "BMJ"
+  url: "https://pubmed.ncbi.nlm.nih.gov/35545258/"
+  type: paper
+  lang: en
+  published: "2022-05-11"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nma-sarc
+  title: "Exercise and nutrition strategies for sarcopenia in older adults: evidence from a network meta-analysis based on EWGSOP and AWGS criteria"
+  publisher: "Frontiers in nutrition"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41178939/"
+  type: paper
+  lang: en
+  published: "2025-10-16"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證的適應症；查不到許可證的藥視為台灣未核准。"
+- key: ltc-pro
+  title: "專業服務（長照復能項目與給付）"
+  publisher: "衛生福利部長照專區"
+  url: "https://1966.gov.tw/LTC/cp-6451-70123-207.html"
+  type: government
+  lang: zh-TW
+  published: "2026-11-16"
+  accessed: "2026-12-25"
+- key: pgdh
+  title: "Inhibition of prostaglandin-degrading enzyme 15-PGDH rejuvenates aged muscle mass and strength"
+  publisher: "Science"
+  url: "https://pubmed.ncbi.nlm.nih.gov/33303683/"
+  type: paper
+  lang: en
+  published: "2020-12-10"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mf300
+  title: "MF-300 for Treatment of Age-Related Sarcopenia（NCT07921420）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT07921420"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: tcm
+  title: "TCM Formula vs. HMB in Pre-Frail Elders: Muscle Strength and Bone Status（NCT07597850）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT07597850"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: mg-mstn
+  title: "MSTN gene: MedlinePlus Genetics"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/gene/mstn/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-20
+  checkedBy: disease-checker-t
+  checkedOn: "2026-12-25"
+  notes: "逐條核對亞洲共識、國民營養調查與試驗登錄；釐清肌肉量與力氣開始加速下降的年齡，補上 COURAGE 的副作用比例"
