@@ -1,0 +1,168 @@
+kind: disease
+nameZh: 乳糖不耐症
+nameEn: Lactose intolerance
+aliases: [乳糖不耐, 乳糖消化不良, 喝牛奶拉肚子]
+group: digestive
+depth: short
+codes:
+  icd10: [E73]
+spot: m-torso-small-intestine
+picture: intestines
+oneLiner: 小腸分解乳糖的酵素不夠，喝牛奶後脹氣、腹痛或拉肚子
+summary: 牛奶裡的乳糖要靠小腸的「乳糖酶」分解。多數東亞人長大後乳糖酶會自然減少，喝多了可能不舒服。這是常見的體質，不是過敏。多數人仍能喝一些牛奶，優格、起司和無乳糖牛奶通常也比較好適應。少碰乳製品的人，要留意鈣質夠不夠。
+mechanism:
+  text: 沒有分解的乳糖流進大腸，被細菌分解，產生氣體和水分，有些人就會脹氣、腹痛和腹瀉。同樣是乳糖酶少，有人有症狀、有人沒有，和喝的量、腸道細菌都有關。
+  src: [lac-causes, lac-facts, lac-review]
+types:
+  - name: 原發性
+    nameEn: Lactase nonpersistence
+    text: 最常見。乳糖酶隨年齡減少，症狀多半在兒童後期到成年初期才出現。
+    src: [lac-causes]
+  - name: 續發性與先天性
+    nameEn: Secondary and congenital lactase deficiency
+    text: 感染、克隆氏症或乳糜瀉傷到小腸，乳糖酶會變少，原因治好後可能又能喝牛奶。先天性的極少見，嬰兒喝奶就嚴重腹瀉，可能脫水。
+    src: [lac-causes, mlg-lac]
+causes:
+  - text: 主要由基因決定。靠近乳糖酶基因的一段調控序列，決定長大後還會不會繼續製造乳糖酶；北歐人多半會，東亞人多半不會。
+    src: [mlg-lac]
+signs:
+  - text: 喝牛奶或吃乳製品後 30 分鐘到幾小時內，出現脹氣、放屁、腹痛、腹瀉、噁心或肚子咕嚕叫，也有人會吐。吃得愈多，通常愈明顯。
+    src: [lac-causes, mlg-lac]
+detection:
+  - text: 醫師可能請病人先停喝牛奶、停吃乳製品一段時間，看症狀有沒有消失。需要確認時做氫氣呼氣檢查：喝下含乳糖的液體，再測呼出的氫氣。它和牛奶過敏不同，過敏是免疫反應，可能危及生命。
+    src: [lac-dx, lac-causes]
+numbers:
+  - label: 東亞族群成年後乳糖酶減少的比例
+    value: 70% 到 100%
+    asOf: "2026"
+    src: mlg-lac
+    basis: estimate
+    note: 有這種體質不等於會有症狀；這是東亞族群的整體估計，不是台灣的調查
+treatments:
+  - kind: lifestyle
+    title: 調整吃法
+    text: 2025 年的回顧指出，多數人採用低乳糖飲食就受得了，不必完全不碰乳製品。把分量分散在一天裡，或選擇優格、起司，比較不會不舒服。每個人能承受的量不同。
+    src: [lac-manage, lac-spread, mlg-lac]
+  - kind: other
+    title: 無乳糖牛奶與乳糖酶
+    text: 無乳糖牛奶是先把乳糖分解好。也有乳糖酶錠劑或滴劑，幫忙分解食物裡的乳糖。官方衛教提醒使用前先問醫師，幼兒、孕婦和哺乳中的婦女可能不適合。
+    src: [lac-tx, lac-a2]
+  - kind: supportive
+    title: 補足鈣質
+    text: 少喝牛奶的人，要留意鈣和維生素 D 夠不夠。長期缺鈣會讓骨頭變弱，也就是骨質疏鬆。
+    src: [lac-facts]
+research:
+  - title: 讓腸道細菌適應乳糖
+    stage: phase3
+    text: 慢慢增加乳糖，可能讓大腸裡能分解乳糖、又不太產氣的雙歧桿菌變多。一項 377 人的隨機試驗改用半乳寡糖（RP-G28）增加雙歧桿菌，30 天後症狀明顯減輕的人有 40%，安慰劑組 26%。後續 557 人的三期試驗在 2019 年收完資料，登錄網頁上至今沒有公布結果，所以效果還不能確定。
+    src: [lac-review, gos, gos-p3]
+  - title: A2 牛奶比較好嗎
+    stage: clinical
+    text: 有些研究認為，只含 A2 蛋白的牛奶比較不會引起腸胃不適。2025 年一項小型試驗找了 36 名自認喝牛奶會不舒服的人，發現乳糖不耐的人喝進的乳糖愈多，症狀愈多；去掉乳糖的一般牛奶，反而比 A2 牛奶好適應。
+    src: [lac-a2]
+genes:
+  - symbol: LCT
+    text: 製造乳糖酶的基因。多數人在嬰兒期之後，它的活性就逐漸降低。
+    src: [mlg-lac]
+  - symbol: MCM6
+    text: 裡面有一段控制 LCT 的開關。某些變異讓開關一直開著，成年後仍能消化乳糖。
+    src: [mlg-lac]
+trials:
+  cond: '"lactose intolerance"'
+related: [irritable-bowel-syndrome, celiac-disease, gastroenteritis, food-allergy, osteoporosis]
+glossary: [enzyme, placebo, gene]
+sources:
+  - key: lac-causes
+    title: "Symptoms & Causes of Lactose Intolerance"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/symptoms-causes"
+    type: government
+    lang: en
+    published: "2018-02"
+    accessed: "2026-12-25"
+  - key: lac-facts
+    title: "Definition & Facts for Lactose Intolerance"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/definition-facts"
+    type: government
+    lang: en
+    published: "2018-02"
+    accessed: "2026-12-25"
+  - key: lac-review
+    title: "Lactose, Lactose Maldigestion, and Lactose Intolerance: Definitions, Misunderstandings, Mechanisms, and Public Health Implications"
+    publisher: "Advances in Nutrition（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42946056/"
+    type: paper
+    lang: en
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: mlg-lac
+    title: "Lactose intolerance"
+    publisher: "美國國家醫學圖書館 MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/condition/lactose-intolerance/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: lac-dx
+    title: "Diagnosis of Lactose Intolerance"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/diagnosis"
+    type: government
+    lang: en
+    published: "2018-02"
+    accessed: "2026-12-25"
+  - key: lac-manage
+    title: "Lactose Intolerance and Malabsorption Revisited: Exploring the Impact and Solutions"
+    publisher: "GE Portuguese Journal of Gastroenterology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40432984/"
+    type: paper
+    lang: en
+    published: "2025-10"
+    accessed: "2026-12-25"
+  - key: lac-spread
+    title: "Lactose nutrition in lactase nonpersisters"
+    publisher: "Asia Pacific Journal of Clinical Nutrition（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26715080/"
+    type: paper
+    lang: en
+    published: "2015"
+    accessed: "2026-12-25"
+  - key: lac-tx
+    title: "Treatment for Lactose Intolerance"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/treatment"
+    type: government
+    lang: en
+    published: "2018-02"
+    accessed: "2026-12-25"
+  - key: lac-a2
+    title: "Tolerance of protein-hydrolyzed lactose-free A1 milk and A2 milk: a randomized crossover trial"
+    publisher: "Journal of Dairy Science（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40614809/"
+    type: paper
+    lang: en
+    published: "2025-09"
+    accessed: "2026-12-25"
+  - key: gos
+    title: "Galacto-Oligosaccharide RP-G28 Improves Multiple Clinical Outcomes in Lactose-Intolerant Patients"
+    publisher: "Nutrients（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32290344/"
+    type: paper
+    lang: en
+    published: "2020-04-10"
+    accessed: "2026-12-25"
+  - key: gos-p3
+    title: "Evaluation of the Efficacy, Durability, Safety, and Tolerability of RP-G28 in Patients With Lactose Intolerance（NCT03597516）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT03597516"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-4
+  checkedBy: disease-checker-l
+  checkedOn: "2026-12-25"
+  notes: 補上半乳寡糖三期試驗已完成但沒有公布結果，拿掉每日乳糖克數，A2 牛奶試驗的對象與結論照原文改寫

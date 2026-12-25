@@ -1,0 +1,178 @@
+kind: disease
+nameZh: 肛裂與肛門廔管
+nameEn: Anal fissure and anal fistula
+aliases: [肛裂, 肛門廔管, 肛門膿瘍, 痔廔]
+group: digestive
+depth: short
+codes:
+  icd10: [K60-K61]
+spot: m-torso-large-intestine
+picture: rectum
+oneLiner: 肛裂是肛門黏膜的裂口；廔管是感染後留下、通到皮膚的小通道
+summary: 這兩種病都會讓肛門疼痛，但原因不同。肛裂是肛門黏膜裂開，排便時會劇痛，常和硬便有關，多半會自己癒合。肛門廔管則是膿瘍之後留下的小通道，會流膿，很少自己好，通常要開刀。手術的難題是清除廔管的同時，不傷到控制排便的肌肉。
+mechanism:
+  text: 肛裂時，肛門的括約肌繃得太緊、局部血流變少，傷口就不容易長好；怕痛而忍著不排便，大便會更硬，肛裂也更嚴重。廔管則多半從肛門旁的膿瘍開始，腺體堵塞是膿瘍常見的原因。膿排出去以後，可能留下一條通到皮膚的小通道。
+  src: [mlp-fissure, mlp-abscess, nhs-fistula]
+types:
+  - name: 肛裂
+    nameEn: Anal fissure
+    text: 肛門黏膜的小裂口，大多在肛門前後的正中線上。多半會自己癒合；一直不好的慢性肛裂，才需要藥膏、打針或手術。
+    src: [mlp-fissure, anorectal]
+  - name: 肛門廔管
+    nameEn: Anal fistula
+    text: 直腸末端和肛門附近皮膚之間的小通道，多半是膿瘍沒有完全長好留下的。
+    src: [nhs-fistula]
+causes:
+  - text: 肛裂常見的原因是又大又硬的大便，也可能是長期腹瀉或生產造成。有時找不到明確原因。
+    src: [mlp-fissure, nhs-fissure]
+  - text: 廔管多半來自肛門膿瘍。克隆氏症、結核病、憩室炎和化膿性汗腺炎也會引起，肛門附近的手術也可能留下廔管。
+    src: [nhs-fistula]
+signs:
+  - text: 肛裂的表現是排便時劇痛，之後可能灼痛好幾個小時，衛生紙上有鮮紅的血。
+    src: [nhs-fissure]
+  - text: 廔管的表現是肛門附近流出有異味的分泌物、皮膚發炎、持續抽痛，排便時可能帶膿或血；合併膿瘍時會紅腫和發燒。
+    src: [nhs-fistula]
+detection:
+  - text: 肛裂多半看診就能判斷。廔管除了指診，可能還要用肛門鏡、超音波或磁振造影檢查，確認診斷並決定治療方式。克隆氏症也會引起這兩種病，所以醫師會問有沒有腸道方面的問題。
+    src: [nhs-fistula, nhs-fissure, mlp-fissure]
+numbers:
+  - label: 台灣一年因肛門及直腸疾病就醫的人數
+    value: 約 19.1 萬人
+    asOf: "2025"
+    src: nhi-stat
+    basis: official
+    note: 健保診斷碼 K60–K62，包含肛裂、廔管、膿瘍和其他肛門直腸疾病，不含痔瘡
+  - label: 急性肛裂完全癒合的比例
+    value: 70.5%
+    asOf: "2026"
+    src: fissure-623
+    basis: study
+    note: 國外單一中心回顧 2016 年就診的 623 名病人，追蹤時間中位數 41 個月；28.9% 的人後來再發
+treatments:
+  - kind: lifestyle
+    title: 讓大便變軟
+    text: 多吃纖維、多喝水、用軟便藥，加上溫水坐浴，是肛裂的第一步。
+    src: [mlp-fissure, nhs-fissure]
+  - kind: drug
+    title: 放鬆括約肌的藥
+    text: 把鈣離子阻斷劑或硝化甘油做成藥膏塗在裂口，讓肌肉放鬆；沒有效時，再考慮注射肉毒桿菌素。整合 22 項隨機試驗、1,770 人的分析發現，鈣離子阻斷劑 nifedipine 的癒合率最高，硝化甘油的副作用最多。食藥署許可證資料中，沒有查到這些藥核准用於肛裂。
+    src: [mlp-fissure, fissure-nma, anorectal, tfda]
+  - kind: surgery
+    title: 肛裂手術
+    text: 切開一小部分內括約肌，減輕張力，讓裂口長好。用在其他方法無效的慢性肛裂。
+    src: [anorectal, mlp-fissure]
+  - kind: surgery
+    title: 廔管手術
+    text: 一種做法是把整條廔管切開，讓它癒合成平的疤。另一種是先放一條手術線幾個星期，幫助癒合，再做下一步手術。各種做法的好處和風險不同，選擇時要考慮會不會影響控制排便。
+    src: [nhs-fistula, fistula-nma]
+research:
+  - title: 複雜廔管用哪種手術
+    stage: clinical
+    text: 2025 年整合 16 項隨機試驗的分析發現，幾種主要手術的失敗率差不多。用栓子填塞、注射纖維蛋白膠或高濃度血小板血漿的失敗率較高；用線慢慢割開的做法，術後大便失禁的風險較高。目前還沒有公認最好的方式。
+    src: [fistula-nma]
+  - title: 幹細胞療法沒有通過驗證
+    stage: phase3
+    text: 針對克隆氏症的複雜廔管，568 人的三期試驗比較幹細胞製劑 darvadstrocel 和安慰劑，第 24 週達到綜合緩解（外開口閉合，也沒有較大的膿瘍）的比例是 48.8% 和 46.3%，沒有顯著差別。
+    src: [admire2]
+trials:
+  cond: '"anal fissure" OR "anal fistula" OR "perianal fistula"'
+related: [hemorrhoids, crohns-disease, constipation, hidradenitis-suppurativa]
+glossary: [randomization, placebo]
+sources:
+  - key: mlp-fissure
+    title: "Anal fissure"
+    publisher: "美國國家醫學圖書館 MedlinePlus"
+    url: "https://medlineplus.gov/ency/article/001130.htm"
+    type: government
+    lang: en
+    published: "2026-04-11"
+    accessed: "2026-12-25"
+  - key: mlp-abscess
+    title: "Anorectal abscess"
+    publisher: "美國國家醫學圖書館 MedlinePlus"
+    url: "https://medlineplus.gov/ency/article/001519.htm"
+    type: government
+    lang: en
+    published: "2026-04-11"
+    accessed: "2026-12-25"
+  - key: nhs-fistula
+    title: "Anal fistula"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/anal-fistula/"
+    type: government
+    lang: en
+    published: "2023-02-21"
+    accessed: "2026-12-25"
+  - key: anorectal
+    title: "An Evidence-Based Practical Review on Common Benign Anorectal Disorders"
+    publisher: "Gastroenterology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41236452/"
+    type: paper
+    lang: en
+    published: "2026-01"
+    accessed: "2026-12-25"
+  - key: nhs-fissure
+    title: "Anal fissure"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/anal-fissure/"
+    type: government
+    lang: en
+    published: "2025-06-26"
+    accessed: "2026-12-25"
+  - key: nhi-stat
+    title: "114 年度全民健康保險醫療統計年報（門、住診合計就診統計）"
+    publisher: "衛生福利部統計處"
+    url: "https://dep.mohw.gov.tw/DOS/lp-5103-113.html"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+    note: "就診人數由健保申報的診斷碼計算，同一人有多個診斷碼會分別計入，不是確診人數"
+  - key: fissure-623
+    title: "Therapy and long-term outcomes of acute anal fissure: a high-volume referral centre experience with 623 patients"
+    publisher: "Techniques in Coloproctology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41493654/"
+    type: paper
+    lang: en
+    published: "2026-01-06"
+    accessed: "2026-12-25"
+  - key: fissure-nma
+    title: "Diltiazem, glyceryl trinitrate, nifedipine, minoxidil, and lidocaine for anal fissure: network meta-analysis"
+    publisher: "International Journal of Surgery（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39878173/"
+    type: paper
+    lang: en
+    published: "2025-04"
+    accessed: "2026-12-25"
+  - key: fistula-nma
+    title: "Systematic review and network meta-analysis of cryptoglandular complex anal fistula treatment"
+    publisher: "Updates in Surgery（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40442569/"
+    type: paper
+    lang: en
+    published: "2025-08"
+    accessed: "2026-12-25"
+  - key: admire2
+    title: "Darvadstrocel in Patients With Crohn's Disease With Complex Perianal Fistulas: The ADMIRE CD II Phase 3 Randomized Trial"
+    publisher: "Gastroenterology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41790076/"
+    type: paper
+    lang: en
+    published: "2026-06"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-4
+  checkedBy: disease-checker-l
+  checkedOn: "2026-12-25"
+  notes: 廔管成因、檢查和手術的說法改成原文支撐的範圍，補上肛裂藥物的台灣核准情況，手術比較研究改標為臨床研究

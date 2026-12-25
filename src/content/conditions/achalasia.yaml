@@ -1,0 +1,150 @@
+kind: disease
+nameZh: 食道弛緩不能
+nameEn: Achalasia
+aliases: [賁門失弛緩症, 食道失弛緩症, 賁門痙攣]
+group: digestive
+depth: short
+codes:
+  icd10: [K22.0]
+  orpha: [930]
+spot: m-torso-esophagus
+picture: esophagus-stomach
+oneLiner: 食道下端的閥門打不開，食物和水卡在食道裡下不去
+summary: 吞東西時，食道會一段一段收縮，把食物往下推，下端的閥門同時放鬆。食道弛緩不能的病人，這兩個動作都失靈，連喝水都可能卡住。它很少見，從出現症狀到確診，國外統計平均要 4 到 5 年。目前無法治癒，但用手術或氣球打開閥門之後，多數人的吞嚥會明顯改善。
+mechanism:
+  text: 控制食道肌肉的神經受損，閥門（下食道括約肌）吞嚥時不放鬆，食道也不再正常蠕動。食物積在食道裡，可能倒流到喉嚨，嗆進肺部；時間久了，食道會愈撐愈大。
+  src: [mlp-ach, nhs-ach, ach-review]
+types:
+  - name: 第一型與第二型
+    nameEn: Type I and type II
+    text: 第一型的食道失去正常蠕動，也沒有壓力升高。第二型最常見，占 50% 到 70%，吞嚥時整條食道壓力一起升高，治療效果最好。
+    src: [ach-review]
+  - name: 第三型
+    nameEn: Type III
+    text: 最少見，約占 5%。食道下段會提早收縮或痙攣，內視鏡手術的效果通常比腹腔鏡手術好。
+    src: [ach-review]
+causes:
+  - text: 神經為什麼受損，還不完全清楚。可能和病毒感染或自體免疫有關，少數和遺傳有關。食道癌或胃上段的癌也會造成類似症狀，診斷時要排除。
+    src: [nhs-ach, mlp-ach]
+signs:
+  - text: 主要是吞嚥困難，固體和液體都會卡住，多半在幾年間慢慢加重。還可能有未消化的食物倒流、胸痛、火燒心、嗆咳和體重下降。
+    src: [nhs-ach, mlp-ach]
+detection:
+  - text: 確診靠高解析度食道壓力檢查，從鼻子放細管，量吞嚥時各段的壓力。也會做胃鏡排除癌症，並喝鋇劑照 X 光看食物排空的速度。
+    src: [ach-review, nhs-ach]
+numbers:
+  - label: 台灣每年新診斷的比例
+    value: 每 10 萬人 1.64 人
+    asOf: "2013"
+    src: ach-tw
+    basis: study
+    note: 2001 到 2013 年的健保資料，平均診斷年齡 51.8 歲
+  - label: 追蹤期間得到食道癌的比例
+    value: 3.39%
+    asOf: "2013"
+    src: ach-tw
+    basis: study
+    note: 同一份台灣資料，206 名病人中有 7 人；沒有和一般人比較
+treatments:
+  - kind: surgery
+    title: 經口內視鏡肌肉切開術（POEM）
+    text: 從嘴巴伸入內視鏡，在食道壁裡切開繃緊的肌肉。台灣三家醫學中心回顧 92 名病人，術後三個月有 95.7% 達到治療目標；近六成在手術中出現不良事件，多數輕微，沒有人因此需要再處理。這份資料沒有對照組。缺點是比較容易發生胃食道逆流。
+    src: [poem-tw, poem5, mlp-ach]
+  - kind: surgery
+    title: 腹腔鏡肌肉切開術
+    text: 又叫 Heller 手術，從腹部的小傷口切開閥門的肌肉，常同時做胃底摺疊，減少逆流。
+    src: [nhs-ach, poem5]
+  - kind: device
+    title: 氣球擴張
+    text: 用氣球把閥門撐開。多數人吞嚥會改善，但可能要做好幾次，也有少數人會食道破裂，需要緊急手術。
+    src: [nhs-ach]
+  - kind: drug
+    title: 肉毒桿菌素注射
+    text: 讓閥門的肌肉放鬆，效果平均維持 3 到 6 個月，多半用在身體狀況不能接受其他治療的人。台灣現有的肉毒桿菌素許可證，沒有把這個病列入適應症。口服的肌肉鬆弛藥只有短期作用，而且不是人人有效。
+    src: [ach-review, nhs-ach, tfda]
+research:
+  - title: 內視鏡和腹腔鏡手術的五年比較
+    stage: clinical
+    text: 歐洲 241 人的隨機試驗追蹤五年，症狀控制良好的比例，POEM 是 75.0%，Heller 手術是 70.8%，結果相當。在有測酸鹼值的 81 人裡，胃酸逆流超標的比例，POEM 組是 62%，Heller 組是 31%，逆流是 POEM 的主要缺點。
+    src: [poem5]
+  - title: 用電腦輔助判讀胃鏡
+    stage: clinical
+    text: 做胃鏡時，兩到五成的食道弛緩不能會被漏掉。2025 年一項研究讓 27 個中心的 83 名醫師判讀 50 段影片，有電腦輔助時，抓到的比例從 74.2% 提高到 91.2%，沒看過這個病的醫師進步最多。這是看影片的測試，還不是實際看診的結果。
+    src: [ach-cad]
+trials:
+  cond: '"achalasia"'
+related: [gerd, eosinophilic-esophagitis, esophageal-cancer]
+glossary: [randomization, non-inferiority, sensitivity-specificity]
+sources:
+  - key: mlp-ach
+    title: "Achalasia"
+    publisher: "美國國家醫學圖書館 MedlinePlus"
+    url: "https://medlineplus.gov/ency/article/000267.htm"
+    type: government
+    lang: en
+    published: "2025-10-20"
+    accessed: "2026-12-25"
+  - key: nhs-ach
+    title: "Achalasia"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/achalasia/"
+    type: government
+    lang: en
+    published: "2023-12-05"
+    accessed: "2026-12-25"
+  - key: ach-review
+    title: "Modern treatment for achalasia: endoscopic and surgical therapies"
+    publisher: "British Journal of Surgery（PMC 全文）"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13177705/"
+    type: paper
+    lang: en
+    published: "2026-05-07"
+    accessed: "2026-12-25"
+  - key: ach-tw
+    title: "Epidemiology and practice patterns of achalasia in Taiwan: A nationwide population-based cohort study"
+    publisher: "Journal of the Chinese Medical Association（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39915913/"
+    type: paper
+    lang: en
+    published: "2025-05"
+    accessed: "2026-12-25"
+  - key: poem-tw
+    title: "Clinical efficacy and safety of peroral endoscopic myotomy for esophageal achalasia: A multicenter study in Taiwan"
+    publisher: "Journal of the Formosan Medical Association（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34753630/"
+    type: paper
+    lang: en
+    published: "2022-06"
+    accessed: "2026-12-25"
+  - key: poem5
+    title: "Per-oral endoscopic myotomy versus laparoscopic Heller's myotomy plus Dor fundoplication: 5-year follow-up of a randomised trial"
+    publisher: "The Lancet Gastroenterology & Hepatology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40112837/"
+    type: paper
+    lang: en
+    published: "2025-05"
+    accessed: "2026-12-25"
+  - key: ach-cad
+    title: "Computer-aided detection for esophageal achalasia"
+    publisher: "Digestive Endoscopy（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40506418/"
+    type: paper
+    lang: en
+    published: "2025-08"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-4
+  checkedBy: disease-checker-l
+  checkedOn: "2026-12-25"
+  notes: 補上內視鏡手術的不良事件與沒有對照組的限制、肉毒桿菌素在台灣未核准用於此病，手術與判讀研究改標為臨床研究

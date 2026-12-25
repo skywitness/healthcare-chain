@@ -1,0 +1,148 @@
+kind: disease
+nameZh: 憩室症與憩室炎
+nameEn: Diverticular disease (diverticulosis and diverticulitis)
+aliases: [大腸憩室, 憩室炎, 憩室出血]
+group: digestive
+depth: short
+codes:
+  icd10: [K57]
+spot: m-torso-large-intestine
+picture: colon
+oneLiner: 大腸壁鼓出小囊袋，多數人沒事，少數會發炎或出血
+summary: 憩室是大腸壁較弱的地方往外鼓出的小囊袋，年紀愈大愈常見。多數人一輩子沒有症狀。少數人的憩室會發炎，叫做憩室炎；也有人會從憩室出血，量可能很大。治療觀念這幾年有改變：輕微的憩室炎不一定要用抗生素。
+mechanism:
+  text: 腸壁有些地方比較薄弱，內層從那裡往外鼓，形成口袋。真正的原因還不清楚，研究者懷疑和糞便或細菌卡在裡面、腸道菌相改變等有關。發炎嚴重時會化膿或穿孔；憩室壁裡的小血管破掉，就會出血。
+  src: [div-facts, div-causes]
+types:
+  - name: 憩室症
+    nameEn: Diverticulosis
+    text: 只有囊袋，沒有發炎，有時是做大腸鏡或其他檢查時意外發現。
+    src: [div-facts, div-dx]
+  - name: 憩室炎
+    nameEn: Diverticulitis
+    text: 囊袋發炎。分成單純的，以及合併膿瘍、穿孔、阻塞或廔管的複雜型。
+    src: [div-facts]
+causes:
+  - text: 年紀愈大愈常見。纖維吃得少、紅肉吃得多、少運動、肥胖、吸菸，以及使用非類固醇消炎止痛藥或類固醇，可能提高憩室炎或併發症的風險。基因也可能有影響。
+    src: [div-facts, div-causes]
+  - text: 台灣的健檢研究發現，60 歲以上、大量飲酒和有腺瘤性瘜肉的人，比較容易有憩室。
+    src: [div-tw]
+signs:
+  - text: 憩室炎常是突然或逐漸加重的腹痛，可能合併發燒、噁心、便秘或腹瀉。美國的衛教寫多半痛在左下腹；亞洲人的憩室較常長在右側大腸，台灣的健檢研究也是右側較多。
+    src: [div-causes, div-tw]
+detection:
+  - text: 懷疑憩室炎時，用電腦斷層確認，第一次發作和嚴重時尤其重要。美國指引建議，複雜型的人康復後做大腸鏡，排除大腸癌。
+    src: [acg-div]
+numbers:
+  - label: 台灣健檢民眾有大腸憩室的比例
+    value: 13.5%
+    asOf: "2011"
+    src: div-tw
+    basis: study
+    note: 2009 到 2011 年，1,899 名沒有症狀的人做大腸鏡的結果
+  - label: 台灣一年因腸憩室疾病住院的人數
+    value: 13,474 人
+    asOf: "2025"
+    src: nhi-stat
+    basis: official
+    note: 健保診斷碼 K57；同年門診、急診和住院合計約 4.5 萬人就醫
+treatments:
+  - kind: supportive
+    title: 休息、流質飲食和止痛
+    text: 沒有併發症的憩室炎，醫師可能讓病人在家休養，先短期吃清流質讓腸道休息，好轉後慢慢恢復飲食。病情嚴重或有併發症的人通常要住院。
+    src: [div-tx]
+  - kind: drug
+    title: 抗生素
+    text: 隨機試驗顯示好處很小或沒有好處，所以美國 2026 年指引不建議對低風險的單純憩室炎一律使用。體弱、免疫力差、有高風險徵象，或已經有併發症的人，仍然需要。
+    src: [acg-div, div-tx]
+  - kind: surgery
+    title: 引流或手術
+    text: 較大的膿瘍要引流。穿孔、腹膜炎、阻塞或廔管通常要開刀。出血有時會自己停；沒有停時，可以用大腸鏡、血管攝影或手術止血。
+    src: [div-tx]
+  - kind: lifestyle
+    title: 減少再發
+    text: 均衡飲食、規律運動、維持健康體重、不吸菸、不大量喝酒，可能減少再發。指引特別說明，不必刻意避開堅果、種子、玉米或爆米花。
+    src: [acg-div]
+research:
+  - title: 反覆發作要不要先切掉一段大腸
+    stage: clinical
+    text: 芬蘭 LASER 試驗把 90 名反覆發作、持續疼痛或複雜型的病人，分成手術和保守治療。四年內，手術組有 16% 的人再發，保守治療組有 92%，但兩組的生活品質沒有顯著差別，嚴重的術後併發症也差不多（約一成）。保守治療組有 32% 的人後來還是開刀。研究者認為，生活品質很差的人可能比較適合先手術。
+    src: [laser]
+trials:
+  cond: '"diverticulitis" OR "diverticular disease" OR diverticulosis'
+related: [appendicitis, colon-polyps, irritable-bowel-syndrome, constipation, colorectal-cancer]
+glossary: [ct-mri, randomization]
+sources:
+  - key: div-facts
+    title: "Definition & Facts for Diverticular Disease"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/diverticulosis-diverticulitis/definition-facts"
+    type: government
+    lang: en
+    published: "2021-08"
+    accessed: "2026-12-25"
+  - key: div-causes
+    title: "Symptoms & Causes of Diverticular Disease"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/diverticulosis-diverticulitis/symptoms-causes"
+    type: government
+    lang: en
+    published: "2021-08"
+    accessed: "2026-12-25"
+  - key: div-dx
+    title: "Diagnosis of Diverticular Disease"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/diverticulosis-diverticulitis/diagnosis"
+    type: government
+    lang: en
+    published: "2021-08"
+    accessed: "2026-12-25"
+  - key: div-tw
+    title: "Prevalence and risk factors of asymptomatic colorectal diverticulosis in Taiwan"
+    publisher: "BMC Gastroenterology（PMC 全文）"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4383068/"
+    type: paper
+    lang: en
+    published: "2015-04-01"
+    accessed: "2026-12-25"
+  - key: acg-div
+    title: "ACG Clinical Guideline: Colonic Diverticulitis"
+    publisher: "The American Journal of Gastroenterology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42390126/"
+    type: paper
+    lang: en
+    published: "2026-07"
+    accessed: "2026-12-25"
+  - key: nhi-stat
+    title: "114 年度全民健康保險醫療統計年報（門、住診合計就診統計）"
+    publisher: "衛生福利部統計處"
+    url: "https://dep.mohw.gov.tw/DOS/lp-5103-113.html"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+    note: "就診人數由健保申報的診斷碼計算，同一人有多個診斷碼會分別計入，不是確診人數"
+  - key: div-tx
+    title: "Treatment for Diverticular Disease"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/diverticulosis-diverticulitis/treatment"
+    type: government
+    lang: en
+    published: "2021-08"
+    accessed: "2026-12-25"
+  - key: laser
+    title: "Sigmoid Resection vs Conservative Treatment After Diverticulitis: Prespecified 4-Year Analysis of the LASER Randomized Clinical Trial"
+    publisher: "JAMA Surgery（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40202724/"
+    type: paper
+    lang: en
+    published: "2025-06"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-4
+  checkedBy: disease-checker-l
+  checkedOn: "2026-12-25"
+  notes: 成因改寫為尚未確定，左右側位置改用美國衛教與台灣研究的說法，補上手術併發症比例，手術研究改標為臨床研究

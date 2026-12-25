@@ -1,0 +1,181 @@
+kind: disease
+nameZh: 闌尾炎
+nameEn: Appendicitis
+aliases: [盲腸炎, 急性闌尾炎]
+group: digestive
+depth: short
+codes:
+  icd10: [K35-K37]
+spot: m-torso-large-intestine
+picture: appendix
+oneLiner: 大腸開頭的小管子「闌尾」發炎，拖太久可能破裂，需要緊急處理
+summary: 闌尾是連在大腸開頭、像手指一樣的小管子，在右下腹。它發炎就是闌尾炎，民間常叫「盲腸炎」。十幾歲到二十幾歲的人最常見。標準治療是開刀切除；沒有破裂的成人，也可以先用抗生素，但約四成的人十年內會再發。
+mechanism:
+  text: 闌尾的開口被硬掉的糞便、增生組織或腫塊堵住，裡面就會發炎、腫脹。沒有及時處理，闌尾可能破掉，感染擴散到腹腔，引起腹膜炎，或形成一包膿（膿瘍）。
+  src: [app-causes, app-facts]
+types:
+  - name: 單純性闌尾炎
+    nameEn: Uncomplicated appendicitis
+    text: 發炎但沒有破裂或膿瘍。
+    src: [app-meta, wses-app]
+  - name: 複雜性闌尾炎
+    nameEn: Complicated appendicitis
+    text: 已經破裂或形成膿瘍，可能引起腹膜炎，沒有儘快治療會危及生命。
+    src: [app-facts, app-tx]
+causes:
+  - text: 很多時候找不到明確原因。可能的原因有糞便堵塞、感染造成組織腫大，以及發炎性腸道疾病。
+    src: [app-causes]
+  - text: 台灣用全民健保資料分析發現，一等親（父母、子女、手足）得過闌尾炎的人，風險是一般人的 1.67 倍。
+    src: [app-family]
+signs:
+  - text: 典型的表現是從肚臍附近開始痛，再移到右下腹，幾小時內愈來愈痛，走動、咳嗽或深呼吸時更明顯，也可能沒有胃口、噁心、嘔吐或發燒。有些人沒有這些典型症狀，尤其是兒童。
+    src: [app-causes]
+  - text: 這是急症。官方衛教指出，懷疑是闌尾炎時要立刻就醫。
+    src: [app-causes]
+detection:
+  - text: 醫師會按壓腹部、驗血驗尿，再用影像確認。兒童、年輕人和孕婦先做超音波，需要時再做磁振造影或電腦斷層。女性還要驗孕，並排除婦科疾病。
+    src: [app-dx]
+numbers:
+  - label: 台灣一年因闌尾疾病住院的人數
+    value: 17,772 人
+    asOf: "2025"
+    src: nhi-stat
+    basis: official
+    note: 健保診斷碼 K35–K38，平均住院 4.2 天
+  - label: 台灣一年死於闌尾疾病的人數
+    value: 27 人
+    asOf: "2025"
+    src: death
+    basis: official
+treatments:
+  - kind: surgery
+    title: 切除闌尾
+    text: 仍是標準做法，多半用腹腔鏡，傷口小、恢復較快。2025 年版國際指引指出，沒有破裂的病人把手術延到 24 小時內做，不會增加不良結果。切掉闌尾、恢復之後，飲食和生活不必改變。
+    src: [wses-app, app-tx]
+  - kind: drug
+    title: 只用抗生素
+    text: 用在部分沒有破裂的病人。整合 6 項成人試驗、2,101 人的資料，約三分之二的人一年內不必開刀，併發症比例是 5.4%，開刀組是 8.3%，差別不顯著。如果影像看到闌尾裡有結石，抗生素組的併發症就比較多（15.0% 對 6.3%），約一半的人一年內還是要開刀。
+    src: [app-meta, wses-app]
+  - kind: other
+    title: 處理破裂和膿瘍
+    text: 腹膜炎通常要馬上開刀，清洗腹腔並切除闌尾；膿瘍通常要把膿引流出來。
+    src: [app-tx]
+research:
+  - title: 抗生素的十年追蹤
+    stage: clinical
+    text: 芬蘭 APPAC 試驗把 530 名成人隨機分成開刀和抗生素兩組。十年後，抗生素組有 44.3% 的人終究切除了闌尾；累計併發症的比例，抗生素組是 8.5%，開刀組是 27.4%。不過當年開刀組用的是傳統開腹手術，現在的標準是腹腔鏡，不能直接套用。
+    src: [appac10, wses-app]
+  - title: 用內視鏡疏通闌尾
+    stage: clinical
+    text: 不切除闌尾，而是用內視鏡從闌尾開口沖洗，或放支架引流。2025 年整合 23 項隨機試驗、比較三種做法的分析認為，它的併發症比開刀少，復發比只用抗生素少，但仍比開刀多，還需要更多試驗確認。
+    src: [erat-desc, erat]
+trials:
+  cond: '"appendicitis"'
+related: [appendix-cancer, crohns-disease, diverticular-disease, intestinal-obstruction, ectopic-pregnancy]
+glossary: [ct-mri, randomization, clinical-trial]
+sources:
+  - key: app-causes
+    title: "Symptoms & Causes of Appendicitis"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/appendicitis/symptoms-causes"
+    type: government
+    lang: en
+    published: "2021-07"
+    accessed: "2026-12-25"
+  - key: app-facts
+    title: "Definition & Facts for Appendicitis"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/appendicitis/definition-facts"
+    type: government
+    lang: en
+    published: "2021-07"
+    accessed: "2026-12-25"
+  - key: app-meta
+    title: "Antibiotic treatment versus appendicectomy for acute appendicitis in adults: an individual patient data meta-analysis"
+    publisher: "The Lancet Gastroenterology & Hepatology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39827891/"
+    type: paper
+    lang: en
+    published: "2025-03"
+    accessed: "2026-12-25"
+  - key: wses-app
+    title: "Diagnosis and Treatment of Acute Appendicitis: 2025 Edition of the WSES Jerusalem Guidelines"
+    publisher: "JAMA Surgery（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41604201/"
+    type: paper
+    lang: en
+    published: "2026-03-01"
+    accessed: "2026-12-25"
+  - key: app-family
+    title: "Familial Risk of Appendicitis: A Nationwide Population Study（台灣）"
+    publisher: "The Journal of Pediatrics（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30195556/"
+    type: paper
+    lang: en
+    published: "2018-12"
+    accessed: "2026-12-25"
+  - key: app-dx
+    title: "Diagnosis of Appendicitis"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/appendicitis/diagnosis"
+    type: government
+    lang: en
+    published: "2021-07"
+    accessed: "2026-12-25"
+  - key: nhi-stat
+    title: "114 年度全民健康保險醫療統計年報（門、住診合計就診統計）"
+    publisher: "衛生福利部統計處"
+    url: "https://dep.mohw.gov.tw/DOS/lp-5103-113.html"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+    note: "就診人數由健保申報的診斷碼計算，同一人有多個診斷碼會分別計入，不是確診人數"
+  - key: death
+    title: "114 年死因統計年報"
+    publisher: "衛生福利部統計處"
+    url: "https://dep.mohw.gov.tw/DOS/lp-5069-113.html"
+    type: dataset
+    lang: zh-TW
+    published: "2026-08-31"
+    accessed: "2026-12-25"
+  - key: app-tx
+    title: "Treatment for Appendicitis"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/appendicitis/treatment"
+    type: government
+    lang: en
+    published: "2021-07"
+    accessed: "2026-12-25"
+  - key: appac10
+    title: "Antibiotic Therapy for Uncomplicated Acute Appendicitis: Ten-Year Follow-Up of the APPAC Randomized Clinical Trial"
+    publisher: "JAMA（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41563747/"
+    type: paper
+    lang: en
+    published: "2026-03-24"
+    accessed: "2026-12-25"
+  - key: erat-desc
+    title: "Endoscopic retrograde appendicitis therapy in adults with uncomplicated acute appendicitis: a systematic review and meta-analysis"
+    publisher: "iGIE（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41646074/"
+    type: paper
+    lang: en
+    published: "2023-12"
+    accessed: "2026-12-25"
+  - key: erat
+    title: "Appendectomy, endoscopic retrograde appendicitis therapy, and antibiotic treatment for acute uncomplicated appendicitis: network meta-analysis"
+    publisher: "BMC Surgery（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41044518/"
+    type: paper
+    lang: en
+    published: "2025-10-03"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-4
+  checkedBy: disease-checker-l
+  checkedOn: "2026-12-25"
+  notes: 改正腹痛轉移的時間說法，補上抗生素與開刀的併發症對照數字，手術研究改標為臨床研究

@@ -1,0 +1,173 @@
+kind: disease
+nameZh: 腸阻塞
+nameEn: Intestinal obstruction
+aliases: [腸打結, 腸沾黏, 麻痺性腸阻塞, 腸扭轉]
+group: digestive
+depth: short
+codes:
+  icd10: [K56]
+spot: m-torso-small-intestine
+picture: intestines
+oneLiner: 腸子堵住或不動，食物和氣體過不去，拖久了腸子可能壞死
+summary: 腸阻塞是腸子的內容物過不去。原因可能是被外力堵住，也可能是腸子暫時不蠕動。小腸最常見的原因是以前開刀留下的沾黏，腫瘤和疝氣也會造成。沾黏造成的阻塞，超過一半的人不開刀就會通，靠的是禁食、打點滴和放鼻胃管；如果腸子的血流中斷，就要立刻開刀。
+mechanism:
+  text: 食物、液體和氣體過不去，腸子愈脹愈大，引起絞痛和嘔吐，身體也可能脫水。如果腸子的血流中斷，腸壁可能壞死、穿孔，引發腹膜炎。疝氣、腸扭轉和腸套疊造成的阻塞，壞死的風險較高。
+  src: [mlp-obs, adh-niddk]
+types:
+  - name: 機械性阻塞
+    nameEn: Mechanical obstruction
+    text: 有東西擋住：沾黏、疝氣、腫瘤、腸扭轉、腸套疊或硬掉的糞便。
+    src: [mlp-obs]
+  - name: 麻痺性腸阻塞
+    nameEn: Paralytic ileus
+    text: 沒有東西擋住，是腸子不蠕動。常見於腹部手術後、感染、血鉀過低，或使用鴉片類止痛藥。
+    src: [mlp-obs]
+causes:
+  - text: 沾黏是小腸阻塞最常見的原因。做過開腹手術的人，九成以上會有沾黏，但大多數沒有症狀。腹腔鏡手術留下的沾黏比傳統開腹手術少。
+    src: [adh-niddk]
+  - text: 肚子沒有開過刀的人也會發生。2026 年整理 855 名這類病人的研究，發現約 36% 仍是沾黏，約 12% 是惡性腫瘤；約四分之三的人不開刀就好轉。
+    src: [sbo-virgin]
+signs:
+  - text: 肚子絞痛、脹大、嘔吐，沒有排氣也沒有排便。官方衛教指出，腸阻塞可能危及生命，有完全阻塞的症狀要立即就醫。
+    src: [mlp-obs, adh-niddk]
+detection:
+  - text: 電腦斷層是主要的檢查，能看出堵在哪裡、有多嚴重、腸子有沒有缺血。也會抽血看脫水和電解質。
+    src: [asbo-review, mlp-obs]
+numbers:
+  - label: 台灣一年因腸阻塞住院的人數
+    value: 37,190 人
+    asOf: "2025"
+    src: nhi-stat
+    basis: official
+    note: 健保診斷碼 K56，包含麻痺性腸阻塞，不含疝氣造成的；平均住院 8.7 天
+  - label: 台灣一年死於腸阻塞的人數
+    value: 366 人
+    asOf: "2025"
+    src: death
+    basis: official
+    note: 不含疝氣造成的；其中 313 人在 65 歲以上
+treatments:
+  - kind: supportive
+    title: 先讓腸子休息
+    text: 禁食、打點滴補充水分和電解質，從鼻子放管子到胃裡，抽出積氣和液體。國際 982 人的觀察研究中，沾黏性小腸阻塞有 57% 不開刀就通了。
+    src: [mlp-obs, snapsbo]
+  - kind: surgery
+    title: 手術
+    text: 有缺血、穿孔或腹膜炎的跡象，或保守治療無效時，要開刀剪開沾黏、復位扭轉或切除壞死的腸段。拖延會增加切除腸子和死亡的風險。
+    src: [asbo-review, mlp-obs]
+  - kind: device
+    title: 大腸支架
+    text: 癌症堵住大腸、又沒有穿孔時，可以用內視鏡放金屬支架撐開，作為正式手術前的過渡，或用來緩解症狀。健保有條件給付。
+    src: [nhi-device, colon-stent]
+research:
+  - title: 腹腔鏡剪沾黏，長期有比較好嗎
+    stage: clinical
+    text: 芬蘭和義大利的 LASSO 試驗把 104 人隨機分組，比較腹腔鏡和開腹手術。腹腔鏡短期恢復較快，但五年內再次阻塞的比例，腹腔鏡組是 12.5%，開腹組是 9.7%，沒有顯著差別，切口疝氣和生活品質也相近。人數不多，只有 7 人再次阻塞。
+    src: [lasso]
+  - title: 防沾黏材料
+    stage: clinical
+    text: 手術時在腹腔放防沾黏材料，能不能減少日後阻塞？2026 年整合 26 項研究（12 項是隨機試驗）的分析發現，手術 30 天後才發生的阻塞，沒用的人是 9.9%，用了的人是 7.6%，併發症沒有增加。不過各產品效果不同，有的看不出好處。
+    src: [barrier]
+trials:
+  cond: '"small bowel obstruction" OR "large bowel obstruction" OR "intestinal obstruction"'
+related: [hernia, colorectal-cancer, crohns-disease, constipation, appendicitis]
+glossary: [ct-mri, randomization]
+sources:
+  - key: mlp-obs
+    title: "Intestinal obstruction and Ileus"
+    publisher: "美國國家醫學圖書館 MedlinePlus"
+    url: "https://medlineplus.gov/ency/article/000260.htm"
+    type: government
+    lang: en
+    published: "2026-04-27"
+    accessed: "2026-12-25"
+  - key: adh-niddk
+    title: "Abdominal Adhesions"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/abdominal-adhesions"
+    type: government
+    lang: en
+    published: "2019-06"
+    accessed: "2026-12-25"
+  - key: sbo-virgin
+    title: "Outcomes of Small Bowel Obstruction in Patients With No Prior Surgery: A Systematic Review"
+    publisher: "The Journal of Surgical Research（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41690004/"
+    type: paper
+    lang: en
+    published: "2026-03"
+    accessed: "2026-12-25"
+  - key: asbo-review
+    title: "Contemporary diagnosis and management of patients with adhesive small bowel obstruction"
+    publisher: "Trauma Surgery & Acute Care Open（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42094749/"
+    type: paper
+    lang: en
+    published: "2026-04-30"
+    accessed: "2026-12-25"
+  - key: nhi-stat
+    title: "114 年度全民健康保險醫療統計年報（門、住診合計就診統計）"
+    publisher: "衛生福利部統計處"
+    url: "https://dep.mohw.gov.tw/DOS/lp-5103-113.html"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+    note: "就診人數由健保申報的診斷碼計算，同一人有多個診斷碼會分別計入，不是確診人數"
+  - key: death
+    title: "114 年死因統計年報"
+    publisher: "衛生福利部統計處"
+    url: "https://dep.mohw.gov.tw/DOS/lp-5069-113.html"
+    type: dataset
+    lang: zh-TW
+    published: "2026-08-31"
+    accessed: "2026-12-25"
+  - key: snapsbo
+    title: "Small bowel obstruction outcomes according to compliance with the WSES Bologna guidelines（SnapSBO）"
+    publisher: "British Journal of Surgery（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40246692/"
+    type: paper
+    lang: en
+    published: "2025-03-28"
+    accessed: "2026-12-25"
+  - key: nhi-device
+    title: "全民健康保險藥物給付項目及支付標準附件七：特殊材料給付規定"
+    publisher: "衛生福利部（全國法規資料庫）"
+    url: "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000423553&lan=C"
+    type: law
+    lang: zh-TW
+    published: "2026-08-24"
+    accessed: "2026-12-25"
+    note: "收錄 2026 年 1 月公告內容，之後的異動以健保署公告為準"
+  - key: colon-stent
+    title: "Self-expandable metal stents for obstructing colonic and extracolonic cancer: ESGE Guideline, Update 2020"
+    publisher: "Endoscopy（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32259849/"
+    type: paper
+    lang: en
+    published: "2020-05"
+    accessed: "2026-12-25"
+  - key: lasso
+    title: "Long-Term Outcomes After Laparoscopic vs Open Adhesiolysis for Small Bowel Obstruction: The LASSO Randomized Clinical Trial"
+    publisher: "JAMA Surgery（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41706492/"
+    type: paper
+    lang: en
+    published: "2026-04-01"
+    accessed: "2026-12-25"
+  - key: barrier
+    title: "Efficacy of Prophylactic Agents in Preventing Adhesive Small Bowel Obstruction: A Systematic Review and Meta-Analysis"
+    publisher: "Journal of the American College of Surgeons（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40905541/"
+    type: paper
+    lang: en
+    published: "2026-02-01"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-4
+  checkedBy: disease-checker-l
+  checkedOn: "2026-12-25"
+  notes: 補上沒開過刀病人的成因比例與保守治療結果，支架適用條件照歐洲指引改寫，手術與材料研究改標為臨床研究

@@ -1,0 +1,150 @@
+kind: disease
+nameZh: 痔瘡
+nameEn: Hemorrhoids
+aliases: [內痔, 外痔, 混合痔, piles]
+group: digestive
+depth: short
+codes:
+  icd10: [K64]
+spot: m-torso-large-intestine
+picture: rectum
+oneLiner: 肛門和直腸下段的靜脈腫脹發炎，會流血、癢或脫出來
+summary: 痔瘡是肛門周圍或直腸下段的靜脈腫起來。長在裡面的叫內痔，多半是出血、不太痛；長在外面的叫外痔，容易癢或痛。多數人調整飲食和排便習慣就會改善，嚴重時才需要結紮或手術。便血也可能來自大腸癌等疾病，不能都當成痔瘡。
+mechanism:
+  text: 排便用力、久坐馬桶或懷孕，都會讓肛門和直腸下段的靜脈腫脹、發炎。年紀大了，支撐的組織變鬆，腫起來的部分也可能滑出肛門。
+  src: [hem-causes, hem-facts]
+types:
+  - name: 內痔
+    nameEn: Internal hemorrhoids
+    text: 長在肛門內側和直腸下段。典型表現是排便後有鮮紅的血；沒有脫出時通常不痛。
+    src: [hem-causes]
+  - name: 外痔
+    nameEn: External hemorrhoids
+    text: 長在肛門外的皮膚下，可能癢或痛。裡面形成血塊時，會出現又硬又痛的腫塊。
+    src: [hem-causes, hem-facts]
+causes:
+  - text: 長期便秘或腹瀉、排便用力、久坐馬桶、纖維吃得少、經常搬重物、懷孕，以及年紀增長，都會增加機會。
+    src: [hem-causes]
+signs:
+  - text: 常見的是排便後流鮮血、肛門癢、腫塊或有東西脫出。排便時像刀割一樣的劇痛，比較可能是肛裂，不是痔瘡。
+    src: [hem-causes, aga-hem]
+detection:
+  - text: 醫師問診、看肛門外觀、做肛門指診，再用肛門鏡看內側。便血也可能來自腸炎或大腸直腸癌，醫師會視情況再檢查腸道。
+    src: [hem-dx, hem-causes, aga-hem]
+numbers:
+  - label: 全球成人痔瘡盛行率
+    value: 約 17%
+    asOf: "2026"
+    src: hem-global
+    basis: study
+    note: 整合 76 份報告的粗略估計。各國差異很大，從法國的 5.4% 到土耳其的 27.4%，不能直接套用到台灣
+treatments:
+  - kind: lifestyle
+    title: 改變飲食和排便習慣
+    text: 多吃纖維、多喝水、不用力、不久坐馬桶，是第一步。溫水坐浴很常被建議，但研究證據有限。藥膏可能暫時減輕輕微的癢、痛和腫，但證據也不多；含類固醇的不宜長期使用。
+    src: [aga-hem, hem-tx]
+  - kind: device
+    title: 門診處置
+    text: 橡皮筋結紮把內痔的血流綁斷，讓它自己脫落；也可以用紅外線或注射硬化劑讓它縮小。美國腸胃科醫學會 2026 年的專家建議，一到三級的痔瘡先試結紮或紅外線，再考慮開刀。這些處置有很小的機會引起嚴重的骨盆感染。
+    src: [aga-hem, hem-tx]
+  - kind: surgery
+    title: 痔瘡切除手術
+    text: 用在較大的外痔、脫出又治不好的內痔，以及最嚴重的第四級內痔。復發少，缺點是術後比較痛。
+    src: [hem-tx, hem-thd, aga-hem]
+taiwan:
+  - text: 台灣 2009 到 2018 年約 161 萬次生產的健保資料顯示，有痔瘡的孕婦多半只用藥膏處理，懷孕期間需要處置或開刀的只有 1.8%。以前有痔瘡或懷多胞胎的人，懷孕時比較容易發生。
+    src: [hem-preg]
+research:
+  - title: 比較不痛的手術，效果夠不夠
+    stage: clinical
+    text: 從肛門內阻斷痔瘡血流、不切除組織的手術（THD）比較不痛。2025 年一項隨機試驗，讓 50 名第三級痔瘡病人接受這種手術或傳統切除。一年後，症狀沒有明顯改善的比例，THD 是 61%，傳統切除是 8%，8 次重新開刀也都在 THD 組。傳統切除則比較痛，較晚回去上班。
+    src: [hem-thd]
+  - title: 術後冰敷還是溫水坐浴
+    stage: clinical
+    text: 台灣義大醫院 166 人的隨機試驗中，痔瘡手術後冰敷的人，和溫水坐浴的人相比，前 16 小時疼痛較輕，隔天腫脹較少，用的嗎啡也較少。這是單一醫院的短期結果，還需要更多研究。
+    src: [hem-ice]
+trials:
+  cond: '"hemorrhoids"'
+related: [anal-fissure-fistula, constipation, colorectal-cancer, colon-polyps, iron-deficiency-anemia]
+glossary: [randomization, control-group]
+sources:
+  - key: hem-causes
+    title: "Symptoms & Causes of Hemorrhoids"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids/symptoms-causes"
+    type: government
+    lang: en
+    published: "2016-10"
+    accessed: "2026-12-25"
+  - key: hem-facts
+    title: "Definition & Facts of Hemorrhoids"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids/definition-facts"
+    type: government
+    lang: en
+    published: "2016-10"
+    accessed: "2026-12-25"
+  - key: aga-hem
+    title: "AGA Clinical Practice Update on Diagnosis and Treatment of Hemorrhoids: Expert Review"
+    publisher: "Clinical Gastroenterology and Hepatology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42067175/"
+    type: paper
+    lang: en
+    published: "2026-07"
+    accessed: "2026-12-25"
+  - key: hem-dx
+    title: "Diagnosis of Hemorrhoids"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids/diagnosis"
+    type: government
+    lang: en
+    published: "2016-10"
+    accessed: "2026-12-25"
+  - key: hem-global
+    title: "The global prevalence of hemorrhoids: a systematic review and meta-analysis"
+    publisher: "BMC Gastroenterology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43155541/"
+    type: paper
+    lang: en
+    published: "2026-09-19"
+    accessed: "2026-12-25"
+  - key: hem-tx
+    title: "Treatment of Hemorrhoids"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids/treatment"
+    type: government
+    lang: en
+    published: "2016-10"
+    accessed: "2026-12-25"
+  - key: hem-thd
+    title: "Open excisional haemorrhoidectomy versus transanal haemorrhoidal dearterialization for grade III haemorrhoids"
+    publisher: "British Journal of Surgery（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41553737/"
+    type: paper
+    lang: en
+    published: "2025-12-24"
+    accessed: "2026-12-25"
+  - key: hem-preg
+    title: "Prevalence, Characteristics, and Treatment of Hemorrhoids During Pregnancy: A Nationwide Population-Based Cohort Study in Taiwan"
+    publisher: "Journal of Women’s Health（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37582215/"
+    type: paper
+    lang: en
+    published: "2023-12"
+    accessed: "2026-12-25"
+  - key: hem-ice
+    title: "Ice Packing Versus Warm Sitz Baths for Post-hemorrhoidectomy Pain Management: A Randomized Controlled Trial（台灣義大醫院）"
+    publisher: "Diseases of the Colon and Rectum（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40145987/"
+    type: paper
+    lang: en
+    published: "2025-07"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-4
+  checkedBy: disease-checker-l
+  checkedOn: "2026-12-25"
+  notes: 盛行率改寫為粗略估計並註明國家，門診處置與手術適用級別照 2026 年專家建議改寫，手術研究改標為臨床研究

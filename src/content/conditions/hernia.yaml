@@ -1,0 +1,168 @@
+kind: disease
+nameZh: 疝氣
+nameEn: Hernia
+aliases: [脫腸, 腹股溝疝氣, 鼠蹊部疝氣, 墜腸]
+group: digestive
+depth: short
+codes:
+  icd10: [K40-K46]
+spot: m-torso-small-intestine
+picture: intestines
+oneLiner: 腸子或脂肪從腹壁較弱的地方鼓出來，形成一個包
+summary: 疝氣是肚子裡的東西從腹壁的薄弱處擠出來，民間叫「脫腸」。最常見的位置是鼠蹊部，男性遠多於女性，嬰幼兒和長者都會發生。手術是唯一能永久修好的方法，成人多半會用人工網膜補強。腸子如果卡住、血流中斷，會有生命危險，要立刻開刀。
+mechanism:
+  text: 腹壁有天生沒有閉合的通道，或隨年紀變弱的地方。咳嗽、用力排便或搬重物時，肚子裡的壓力上升，脂肪或小腸就從那裡擠出來。卡住推不回去叫嵌頓；血流被掐住叫絞窄，腸子可能壞死。
+  src: [her-niddk, mlp-hernia]
+types:
+  - name: 鼠蹊部的疝氣
+    nameEn: Inguinal and femoral hernia
+    text: 腹股溝疝氣從鼠蹊部鼓出，男性可能一路掉到陰囊。股疝氣在大腿上端、比鼠蹊部低一點，女性比男性多。
+    src: [mlp-hernia]
+  - name: 其他位置
+    nameEn: Umbilical, incisional and hiatal hernia
+    text: 臍疝氣在肚臍周圍，幼兒的有機會自己長好。切口疝氣從以前開刀的疤痕鼓出。裂孔疝氣是胃的上端從橫膈擠進胸腔，外表看不到，可能引起火燒心和胃酸逆流。
+    src: [mlp-hernia, nhs-hernia]
+causes:
+  - text: 男性、家族有人得過、早產兒，風險較高。讓肚子壓力變大的情況，例如長期咳嗽、便秘、搬重物、排尿用力或體重過重，也可能促成疝氣。
+    src: [her-niddk, mlp-hernia]
+signs:
+  - text: 鼠蹊部或肚子上鼓出一個包，用力或咳嗽時變大，躺下時變小，可能覺得重、痛或灼熱。也有人除了鼓包以外沒有感覺。
+    src: [her-niddk, nhs-hernia, mlp-hernia]
+  - text: 如果包突然變大、推不回去、劇痛、發紅，或合併發燒、嘔吐、不能排氣，可能是嵌頓或絞窄。官方衛教指出要立即就醫。
+    src: [her-niddk, mlp-hernia]
+detection:
+  - text: 醫師多半用看和摸就能診斷，會請病人站立或咳嗽。看不清楚時再做超音波或電腦斷層。
+    src: [her-niddk]
+numbers:
+  - label: 台灣一年因腹股溝疝氣住院的人數
+    value: 32,473 人
+    asOf: "2025"
+    src: nhi-stat
+    basis: official
+    note: 健保診斷碼 K40，男性占 92%；同年門診、急診和住院合計約 6.8 萬人就醫
+  - label: 台灣兒童 15 歲前得到腹股溝疝氣的比例
+    value: 男孩 6.62%，女孩 0.74%
+    asOf: "2016"
+    src: hernia-kids
+    basis: study
+    note: 追蹤 1997 到 2005 年出生的 79,794 名兒童
+treatments:
+  - kind: surgery
+    title: 手術修補
+    text: 把鼓出的東西放回去，補起破洞。成人多半加上人工網膜，復發率比較低；兒童通常只要縫合。可以開一個較大的傷口做，也可以用腹腔鏡，後者恢復可能較快。術後可能遇到的問題是慢性疼痛和復發。
+    src: [groin-primer, her-niddk]
+  - kind: watch
+    title: 先觀察
+    text: 男性如果幾乎沒有症狀，可以和醫師討論先觀察。2025 年整理 12 項研究發現，觀察大致安全，但約一半的人五年內還是因為疼痛等原因開刀，到第 12 年超過九成。
+    src: [hernia-ww, her-niddk]
+  - kind: surgery
+    title: 緊急手術
+    text: 嵌頓推不回去或絞窄時，要緊急開刀，壞死的腸子得切除。
+    src: [her-niddk, mlp-hernia]
+taiwan:
+  - text: 健保對部分疝氣材料有條件給付，例如減少沾黏的人工網膜和腹腔鏡用的網膜固定釘，限特定手術種類。可吸收的生物網膜用在腹股溝疝氣時，限以前補的網膜曾排斥或感染的人，以及 60 歲以上又復發的人。以上是 2026 年 8 月的規定。
+    src: [nhi-device]
+research:
+  - title: 可吸收的生物網膜比較好嗎
+    stage: clinical
+    text: 研究者希望用會被身體吸收的網膜減少術後疼痛。德國試驗讓 491 名兩側都有疝氣的人，一邊用生物網膜，一邊用合成網膜。六個月時疼痛沒有差別，兩年內復發的比例，生物網膜是 11.2%，合成網膜是 2.5%；生物網膜那一側也比較常積水腫（33.4% 對 21.6%）。
+    src: [biolap]
+  - title: 機器手臂手術值得嗎
+    stage: clinical
+    text: 瑞士 182 人的隨機試驗中，機器手臂和一般腹腔鏡相比，術後 24 小時的疼痛和併發症都差不多。機器手臂讓外科醫師比較省力，但單側手術時間多約 16 分鐘，費用也較高。
+    src: [roger]
+trials:
+  cond: '"inguinal hernia" OR "umbilical hernia" OR "incisional hernia" OR "femoral hernia"'
+related: [intestinal-obstruction, gerd, constipation, benign-prostatic-hyperplasia]
+glossary: [surgical-robot, randomization]
+sources:
+  - key: her-niddk
+    title: "Inguinal Hernia"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/inguinal-hernia"
+    type: government
+    lang: en
+    published: "2019-09"
+    accessed: "2026-12-25"
+  - key: mlp-hernia
+    title: "Hernia"
+    publisher: "美國國家醫學圖書館 MedlinePlus"
+    url: "https://medlineplus.gov/ency/article/000960.htm"
+    type: government
+    lang: en
+    published: "2026-07-06"
+    accessed: "2026-12-25"
+  - key: groin-primer
+    title: "Groin hernia"
+    publisher: "Nature Reviews Disease Primers（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40610521/"
+    type: paper
+    lang: en
+    published: "2025-07-03"
+    accessed: "2026-12-25"
+  - key: nhs-hernia
+    title: "Hernia"
+    publisher: "英國國民保健署（NHS）"
+    url: "https://www.nhs.uk/conditions/hernia/"
+    type: government
+    lang: en
+    published: "2026-05-19"
+    accessed: "2026-12-25"
+  - key: nhi-stat
+    title: "114 年度全民健康保險醫療統計年報（門、住診合計就診統計）"
+    publisher: "衛生福利部統計處"
+    url: "https://dep.mohw.gov.tw/DOS/lp-5103-113.html"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+    note: "就診人數由健保申報的診斷碼計算，同一人有多個診斷碼會分別計入，不是確診人數"
+  - key: hernia-kids
+    title: "The incidence of inguinal hernia and associated risk factors of incarceration in pediatric inguinal hernia: a nation-wide study（台灣）"
+    publisher: "Hernia（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26621139/"
+    type: paper
+    lang: en
+    published: "2016-08"
+    accessed: "2026-12-25"
+  - key: hernia-ww
+    title: "Watchful waiting vs. early repair for asymptomatic and mildly symptomatic inguinal hernia: a systematic review"
+    publisher: "Hernia（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41284063/"
+    type: paper
+    lang: en
+    published: "2025-11-24"
+    accessed: "2026-12-25"
+  - key: nhi-device
+    title: "全民健康保險藥物給付項目及支付標準附件七：特殊材料給付規定"
+    publisher: "衛生福利部（全國法規資料庫）"
+    url: "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000423553&lan=C"
+    type: law
+    lang: zh-TW
+    published: "2026-08-24"
+    accessed: "2026-12-25"
+    note: "收錄 2026 年 1 月公告內容，之後的異動以健保署公告為準"
+  - key: biolap
+    title: "Biological vs Synthetic Mesh in Laparoendoscopic Inguinal Hernia Repair: The BIOLAP Randomized Clinical Trial"
+    publisher: "JAMA Surgery（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41060645/"
+    type: paper
+    lang: en
+    published: "2025-12-01"
+    accessed: "2026-12-25"
+  - key: roger
+    title: "Robotic versus laparoscopic minimally invasive inguinal hernia repair: randomized clinical trial (ROGER)"
+    publisher: "British Journal of Surgery（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41511872/"
+    type: paper
+    lang: en
+    published: "2025-12-24"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-4
+  checkedBy: disease-checker-l
+  checkedOn: "2026-12-25"
+  notes: 體重與疝氣的關係、股疝氣位置改成原文說法，補上生物網膜的健保條件與積液副作用，手術研究改標為臨床研究

@@ -1,0 +1,231 @@
+kind: disease
+nameZh: 嗜伊紅性食道炎
+nameEn: Eosinophilic esophagitis
+aliases:
+  - 嗜酸性食道炎
+  - EoE
+group: digestive
+depth: short
+codes:
+  icd10:
+    - K20.0
+spot: m-torso-esophagus
+picture: esophagus-stomach
+oneLiner: 食道因類似過敏的免疫反應長期發炎，吞東西會卡住或疼痛
+summary: 這是一種和過敏有關的慢性食道炎。嗜伊紅性白血球是參與過敏反應的一種白血球，它在食道堆積後會造成發炎，久了食道會結疤、變窄。有些人一直以為自己是胃食道逆流，其實是這個病。治療有制酸藥、吞服的類固醇、避開引發的食物和生物製劑，目標是控制發炎，也避免食道變窄。目前無法治癒，需要長期追蹤。
+mechanism:
+  text: 食道碰到某些食物或環境中的過敏原後，表層細胞放出警報訊號，引發過敏型的發炎，嗜伊紅性白血球跟著堆積。發炎拖久了，食道壁會結疤、出現環狀皺褶並變窄，食物就容易卡住。
+  src:
+    - mlp-eoe
+    - hcp-tezp
+    - hcp-remodel
+causes:
+  - text: 確切原因不明，一般認為是免疫系統對食物，或塵蟎、花粉、黴菌等環境物質的過敏反應，基因也有影響。
+    src:
+      - mlp-eoe
+  - text: 有過敏性鼻炎、氣喘、異位性皮膚炎或食物過敏的人較常見，男性多於女性。
+    src:
+      - mlp-eoe
+      - cchmc-eoe
+signs:
+  - text: 大人常見食物卡在食道、胸痛、火燒心，或吃藥不會好的胃食道逆流。小孩的表現不同：台灣的病童中，10 歲以上的都有腹痛，10 歲以下較多是胃口差和腹脹，有些長得比較慢。
+    src:
+      - mlp-eoe
+      - eoe-tw
+detection:
+  - text: 一定要做上消化道內視鏡並夾取幾塊食道組織，在顯微鏡下看到大量嗜伊紅性白血球，才能確診。不過其他疾病也會讓這種細胞變多，醫師要和症狀、內視鏡所見一起判斷。內視鏡外觀正常也不能排除。
+    src:
+      - mlp-eoe
+      - cchmc-eoe
+numbers:
+  - label: 全球盛行率（綜合估計）
+    value: 每 10 萬人約 40 人
+    asOf: 2022-12
+    src: eoe-global
+    note: 合併 20 項研究的估計；2017 到 2022 年的研究估計更高，約 74 人
+    basis: study
+  - label: 台灣單一醫學中心的病童數
+    value: 49 人
+    asOf: 2023-12
+    src: eoe-tw
+    note: 林口長庚兒童醫院 2005 到 2023 年的紀錄；台灣還沒有全國統計
+    basis: study
+care:
+  - when: 剛確診
+    text: 制酸藥、吞服的局部類固醇、避開特定食物和生物製劑，都是美國 2025 年指引建議的治療。怎麼選要看年齡等因素，有些人會用不只一種。指引建議治療後除了看症狀，也用內視鏡和切片確認發炎有沒有消退。
+    src:
+      - acg-eoe
+      - mlp-eoe
+  - when: 食道已經變窄
+    text: 可以用內視鏡把狹窄處撐開，讓吞嚥容易一點。美國指引提醒，發炎和狹窄兩方面都要評估和控制。
+    src:
+      - acg-eoe
+      - mlp-eoe
+treatments:
+  - kind: drug
+    title: 制酸藥與吞服的類固醇
+    text: 氫離子幫浦抑制劑除了抑制胃酸，也能減少部分病人的發炎，林口長庚的病童約九成先用它。類固醇做成吸入器噴進嘴裡再吞下，或做成液體喝下，在食道局部消炎。食藥署許可證資料中，這兩類藥都沒有查到以嗜伊紅性食道炎為適應症。
+    src:
+      - mlp-eoe
+      - acg-eoe
+      - eoe-tw
+      - tfda
+  - kind: lifestyle
+    title: 飲食排除
+    text: 停吃較常引發的食物，再逐一加回來找出元兇，過程要由醫療團隊帶領並重複做內視鏡。整理 43 項研究、2,825 人的結果，只排除一類食物約 46% 的人切片恢復到標準內，排除六類約 64%。這些數字沒有和對照組比較，兒童的效果比成人好。
+    src:
+      - eoe-diet
+      - mlp-eoe
+      - cchmc-eoe
+  - kind: targeted
+    title: 生物製劑 dupilumab
+    text: 擋住 IL-4 與 IL-13 這兩個過敏訊號。台灣已核准用於 1 歲以上、體重 15 公斤以上的病人。69 名成人的隨機試驗顯示，24 週後食道能撐開的直徑比安慰劑組多約 1.3 毫米，好處集中在原本食道較窄的人，沒有發現新的安全問題。
+    drugs:
+      - dupilumab
+    src:
+      - tfda
+      - hcp-remodel
+taiwan:
+  - text: dupilumab 是台灣目前唯一把嗜伊紅性食道炎列入適應症的藥。健保對它的給付規定（2026 年 11 月 23 日版）列的是異位性皮膚炎和嚴重氣喘，沒有列出這個病。
+    src:
+      - tfda
+      - nhi-dupi
+      - nhi-dupi-ad
+research:
+  - title: 攔住更上游的警報訊號
+    stage: phase3
+    text: tezepelumab 擋住食道表層放出的 TSLP。365 人的 CROSSING 試驗 2026 年 10 月在學會公布：第 24 週切片達到緩解的比例為 65% 到 69%，安慰劑組 3.5%，吞嚥症狀也改善較多。52 週內嚴重不良事件為 3.3% 到 4.9%，安慰劑組 3.3%，其中一例嚴重過敏反應可能和藥物有關。它在台灣已核准用於嚴重氣喘和慢性鼻竇炎合併鼻息肉，還沒核准用於這個病。
+    src:
+      - hcp-tezp
+      - tfda
+  - title: 新型制酸藥 vonoprazan
+    stage: phase2
+    text: 2026 年 11 月由藥廠公布的 95 人二期試驗中，第 12 週有 37.5% 的人切片改善，安慰劑組 6.8%，吞嚥困難的天數也減少，沒有出現嚴重不良事件。藥廠計畫和美國 FDA 討論三期試驗。它在台灣核准用於糜爛性食道炎，還沒核准用於這個病。
+    src:
+      - hcp-vono
+      - tfda
+genes:
+  - symbol: TSLP
+    text: 做出食道表層的警報訊號，它的變異和這個病有關，也是 tezepelumab 的靶點。
+    src:
+      - hcp-tezp
+trials:
+  cond: Eosinophilic Esophagitis
+companies:
+  - sanofi
+  - regeneron
+  - astrazeneca
+  - amgen
+related:
+  - gerd
+  - food-allergy
+  - asthma
+  - atopic-dermatitis
+  - allergic-rhinitis
+glossary:
+  - biologic
+  - inflammation
+  - placebo
+  - immune-system
+sources:
+  - key: mlp-eoe
+    title: Eosinophilic Esophagitis
+    publisher: MedlinePlus
+    url: https://medlineplus.gov/eosinophilicesophagitis.html
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: hcp-tezp
+    title: Tezepelumab Meets Co-Primary End Points in Phase 3 CROSSING Trial in EoE
+    publisher: HCPLive
+    url: https://www.hcplive.com/view/tezepelumab-meets-co-primary-end-points-in-phase-3-crossing-trial-in-eoe
+    type: news
+    lang: en
+    published: '2026-10-14'
+    accessed: '2026-12-25'
+  - key: hcp-remodel
+    title: 'Dupilumab Improves Esophageal Distensibility in EoE: REMODEL Trial'
+    publisher: HCPLive
+    url: https://www.hcplive.com/view/dupilumab-improves-esophageal-distensibility-in-eoe-remodel-trial
+    type: news
+    lang: en
+    published: '2026-10-12'
+    accessed: '2026-12-25'
+  - key: cchmc-eoe
+    title: Eosinophilic Esophagitis (EoE)
+    publisher: Cincinnati Children's Hospital Medical Center
+    url: https://www.cincinnatichildrens.org/health/e/eosinophilic-esophagitis
+    type: other
+    lang: en
+    accessed: '2026-12-25'
+  - key: eoe-tw
+    title: 'Pediatric eosinophilic esophagitis in a tertiary center in Taiwan: A cohort study'
+    publisher: Pediatrics & Neonatology
+    url: https://pubmed.ncbi.nlm.nih.gov/42156272/
+    type: paper
+    lang: en
+    published: 2026-11
+    accessed: '2026-12-25'
+  - key: eoe-global
+    title: 'Global Incidence and Prevalence of Eosinophilic Esophagitis, 1976-2022: A Systematic Review and Meta-analysis'
+    publisher: Clinical Gastroenterology and Hepatology
+    url: https://pubmed.ncbi.nlm.nih.gov/37331411/
+    type: paper
+    lang: en
+    published: 2023-12
+    accessed: '2026-12-25'
+  - key: acg-eoe
+    title: 'ACG Clinical Guideline: Diagnosis and Management of Eosinophilic Esophagitis'
+    publisher: American Journal of Gastroenterology
+    url: https://pubmed.ncbi.nlm.nih.gov/39745304/
+    type: paper
+    lang: en
+    published: '2025-01-01'
+    accessed: '2026-12-25'
+  - key: eoe-diet
+    title: 'Efficacy of Dietary Therapy for Eosinophilic Esophagitis in Children and Adults: An Updated Systematic Review and Meta-Analysis'
+    publisher: Nutrients
+    url: https://pubmed.ncbi.nlm.nih.gov/39064673/
+    type: paper
+    lang: en
+    published: '2024-07-11'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: hcp-vono
+    title: Vonoprazan Meets Primary Endpoint in Phase 2 Eosinophilic Esophagitis Trial
+    publisher: HCPLive
+    url: https://www.hcplive.com/view/vonoprazan-meets-primary-endpoint-in-phase-2-eosinophilic-esophagitis-trial
+    type: news
+    lang: en
+    published: '2026-11-30'
+    accessed: '2026-12-25'
+  - key: nhi-dupi
+    title: 藥品給付規定 6.2.9 Dupilumab（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/6.2.9
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: nhi-dupi-ad
+    title: 藥品給付規定 13.17 異位性皮膚炎用藥（含 dupilumab）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/13.17
+    type: law
+    lang: zh-TW
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-5
+  checkedBy: disease-checker-l
+  checkedOn: "2026-12-25"
+  notes: 補上台灣核准與健保情況、切片以外的診斷條件、飲食研究沒有對照組，並註明兩項新試驗是學會或藥廠公布的初步結果

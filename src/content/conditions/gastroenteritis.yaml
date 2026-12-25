@@ -1,0 +1,167 @@
+kind: disease
+nameZh: 急性腸胃炎
+nameEn: Acute gastroenteritis
+aliases: [病毒性腸胃炎, 腸胃型感冒, 拉肚子, stomach flu]
+group: digestive
+depth: short
+codes:
+  icd10: [A08-A09]
+spot: m-torso-small-intestine
+picture: intestines
+oneLiner: 腸道突然受到感染，引起水瀉、嘔吐和肚子痛，多半一週內好轉
+summary: 急性腸胃炎多半由病毒引起，諾羅病毒最常見。俗稱「腸胃型感冒」，但和流感病毒無關，流感疫苗也防不了。多數人一週內會自己好，治療重點是補充水分和電解質。嬰幼兒、長者和免疫力差的人容易脫水，要特別小心。
+mechanism:
+  text: 病毒侵入腸道的細胞，讓腸道大量流失水分和電解質，所以會水瀉和嘔吐。真正危險的是脫水：缺水嚴重又沒有處理，可能造成器官受損、休克，甚至死亡。
+  src: [vge-facts]
+types:
+  - name: 病毒性
+    nameEn: Viral gastroenteritis
+    text: 最常見。諾羅病毒任何年齡都會得，少量病毒就能致病，潛伏期約 10 到 50 小時。輪狀病毒是 5 歲以下幼兒腸胃炎的主要原因之一，嚴重時要住院。
+    src: [cdc-noro, vge-causes, cdc-rota]
+  - name: 細菌、寄生蟲與毒素
+    nameEn: Bacterial and other causes
+    text: 細菌、寄生蟲和化學物質也會引起腸胃炎；因為吃到受汙染的食物或飲水而發病，就叫食物中毒。腹瀉帶血或發燒，可能是細菌或寄生蟲感染的跡象。
+    src: [vge-causes, vge-tx]
+causes:
+  - text: 病毒隨糞便和嘔吐物排出，再經由手、食物、飲水或物品表面進到嘴巴。嘔吐時的飛沫也會傳染。沒有症狀的人也可能帶有病毒。
+    src: [cdc-noro, vge-causes]
+signs:
+  - text: 常見水瀉、嘔吐、噁心、肚子絞痛，有時發燒、頭痛或肌肉痠痛。
+    src: [cdc-noro, vge-causes]
+  - text: 官方衛教提醒要儘速就醫的情況：脫水（尿量很少、非常口渴、頭暈、嬰兒哭沒有眼淚）、經常嘔吐、高燒、劇烈腹痛、黑便或血便。嬰兒只要發燒就要就醫。
+    src: [vge-causes]
+detection:
+  - text: 症狀輕、很快就好的，醫師多半看症狀就能判斷，不必檢查。需要排除其他疾病時，才會驗糞便等檢體。群聚感染也會驗病原，找出原因。
+    src: [vge-dx, cdc-noro]
+numbers:
+  - label: 台灣一週內因腹瀉就診的人次
+    value: 171,756 人次
+    asOf: 2026-02-14
+    src: cdc-noro
+    basis: official
+    note: 2026 年第 6 週（2 月 8 日到 14 日）的門診和急診，包含各種原因的腹瀉
+  - label: 腹瀉群聚案中驗出諾羅病毒的比例
+    value: 83.8%
+    asOf: 2026-02-21
+    src: cdc-noro
+    basis: official
+    note: 2026 年第 4 到第 7 週，37 起驗出病原的案件中有 31 起
+treatments:
+  - kind: supportive
+    title: 補充水分和電解質
+    text: 多數成人靠喝水、果汁或湯就能補回來。兒童、長者、免疫力差和腹瀉嚴重的人，適合用口服電解質液；脫水嚴重時要到醫院治療。研究顯示限制飲食沒有幫助，食慾恢復後多半就能正常吃東西。
+    src: [vge-tx]
+  - kind: drug
+    title: 緩解症狀的藥
+    text: 吐得厲害時，醫師可能開止吐藥。成藥止瀉藥對嬰幼兒可能不安全，有血便或發燒的人也不該自行使用。抗生素對病毒沒有用。
+    src: [vge-tx]
+  - kind: vaccine
+    title: 輪狀病毒疫苗
+    text: 口服疫苗，台灣核准兩種廠牌。疾管署指出，兩種疫苗預防嚴重輪狀病毒腸胃炎的效果都在 90% 以上，不良反應的比例和安慰劑組相近。
+    src: [cdc-rota, tfda]
+taiwan:
+  - text: 輪狀病毒疫苗從 2027 年 1 月 1 日起改為公費，對象是 2026 年 6 月 1 日以後出生的幼兒，最大接種年齡是 8 個月。在這之前多半要自費，但已有 16 個縣市自行採購或補助。
+    src: [cdc-rota, cdc-rota-dec]
+research:
+  - title: 諾羅病毒的 mRNA 疫苗
+    stage: phase3
+    text: 莫德納的 mRNA-1403 還沒有核准。三期試驗收了 37,864 名成人，隨機接種疫苗或安慰劑，看能不能預防諾羅病毒引起的中度到重度腸胃炎。主要資料預計 2027 年 2 月收完，目前還沒有結果。
+    src: [noro-mrna]
+  - title: 嬰兒的諾羅疫苗失敗
+    stage: phase2
+    text: 2026 年發表的二期試驗讓 3,084 名 5 個月大的嬰兒接種另一種疫苗或安慰劑，保護力估計只有 13%，統計上和沒有保護分不出來，試驗提前結束。疫苗沒有造成嚴重不良事件。研究者推測，沒有接觸過病毒的嬰兒，打疫苗後產生的抗體能對付的病毒株太少。
+    src: [noro-infant]
+trials:
+  cond: '"acute gastroenteritis" OR norovirus OR rotavirus'
+companies: [moderna]
+related: [norovirus-rotavirus, food-poisoning, clostridioides-difficile, appendicitis]
+glossary: [vaccine, mrna, placebo]
+sources:
+  - key: vge-facts
+    title: "Definition & Facts for Viral Gastroenteritis"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/viral-gastroenteritis/definition-facts"
+    type: government
+    lang: en
+    published: "2018-05"
+    accessed: "2026-12-25"
+  - key: cdc-noro
+    title: "國內腹瀉疫情近期呈緩升趨勢 籲請民眾落實手部清潔及飲食衛生 共同防範諾羅病毒"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/GO_yogqgb36L3ygPCvR7Rw?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2026-02-24"
+    accessed: "2026-12-25"
+  - key: vge-causes
+    title: "Symptoms & Causes of Viral Gastroenteritis"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/viral-gastroenteritis/symptoms-causes"
+    type: government
+    lang: en
+    published: "2018-05"
+    accessed: "2026-12-25"
+  - key: cdc-rota
+    title: "輪狀病毒疫苗將於明(2027)年1月1日納入幼兒公費疫苗接種 併同提供2劑型及3劑型疫苗"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/AKJEJRXb3ze37t3ziTbrEQ?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2026-06-30"
+    accessed: "2026-12-25"
+  - key: vge-tx
+    title: "Treatment of Viral Gastroenteritis"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/viral-gastroenteritis/treatment"
+    type: government
+    lang: en
+    published: "2018-05"
+    accessed: "2026-12-25"
+  - key: vge-dx
+    title: "Diagnosis of Viral Gastroenteritis"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/viral-gastroenteritis/diagnosis"
+    type: government
+    lang: en
+    published: "2018-05"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: cdc-rota-dec
+    title: "因應部分醫療院所自費3劑型輪狀病毒疫苗短缺 疾管署已調度疫苗因應自費接種幼兒銜接接種需求"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/PQSB8Huiq6rq40NEpLD2Xg?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2026-12-03"
+    accessed: "2026-12-25"
+  - key: noro-mrna
+    title: "A Study to Investigate the Safety and Efficacy of mRNA-1403（Nova 301，NCT06592794）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06592794"
+    type: registry
+    lang: en
+    published: "2026-05-13"
+    accessed: "2026-12-25"
+  - key: noro-infant
+    title: "Phase 2b trial of GI.1/GII.4c norovirus vaccination in infants shows pre-exposure drives GII.4 antibody breadth"
+    publisher: "Nature Communications（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43149577/"
+    type: paper
+    lang: en
+    published: "2026-12-07"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-4
+  checkedBy: disease-checker-l
+  checkedOn: "2026-12-25"
+  notes: 把食物中毒的定義、檢驗時機、脫水處置改成原文說法，補上 16 縣市補助，並說明嬰兒疫苗的 13% 在統計上不算有效
