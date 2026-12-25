@@ -1,0 +1,140 @@
+kind: disease
+nameZh: 斜視與弱視
+nameEn: Strabismus and amblyopia
+aliases: [鬥雞眼, 懶惰眼, 斜眼]
+group: eye
+depth: short
+codes:
+  icd10: [H49, H50, H53.0]
+spot: m-head-eyes
+picture: eye-socket
+oneLiner: "兩眼沒對準同一點，或大腦沒學會用其中一隻眼"
+summary: "斜視是兩眼沒有對準同一個方向。弱視是小時候視力發育出了問題，大腦漸漸只用看得清楚的那隻眼。兩種常一起出現，但不是同一件事。孩子自己通常不會說看不清楚，所以要靠檢查發現。越早治療，視力越容易追上來；大人才開始治療，效果通常比較差。"
+mechanism:
+  text: "看東西靠眼睛和大腦合作。一隻眼睛歪斜或看得模糊時，兩眼送來的影像對不起來，孩子的大腦會學著忽略比較差的那一眼。久了，那隻眼睛的視力就發展不好，也比較難判斷遠近。"
+  src: [mlp-strab, nei-amb]
+types:
+- name: "斜視"
+  text: "轉動眼球的六條肌肉沒有配合好，一眼可能往內、往外、往上或往下偏，可能一直偏，也可能時好時壞。"
+  src: [mlp-strab, nei-amb]
+- name: "弱視"
+  text: "最常由斜視引起，兩眼度數差很多、先天性白內障等讓影像模糊的問題也會造成。"
+  src: [mlp-amb, nei-amb]
+causes:
+- text: "多數孩子的斜視找不到原因，超過一半在出生時或出生後不久就有。家人有斜視，或本身有遠視，風險比較高。"
+  src: [mlp-strab]
+- text: "早產、出生體重較輕、發展遲緩，或家人有弱視的孩子，比較容易弱視。大人才出現的斜視，可能來自中風、糖尿病或頭部外傷。"
+  src: [nei-amb, mlp-strab]
+signs:
+- text: "弱視很難看出來。有的孩子會瞇眼、閉一隻眼、歪頭，或抓不準距離。斜視的人可能看到兩個影像，但孩子常常不會察覺。"
+  src: [nei-amb, mlp-strab]
+detection:
+- text: "檢查包括看光點落在兩眼的位置、輪流遮住一眼看眼球會不會移動、驗光和看眼底。美國國家眼科研究所建議，3 到 5 歲之間至少檢查一次視力。"
+  src: [mlp-strab, nei-amb]
+numbers:
+- label: "台灣幼兒園大班篩檢疑似弱視的比例"
+  value: "14.4%"
+  asOf: "2026-11"
+  src: hpa-13
+  basis: official
+  note: "114 學年度 7 個縣市、14,993 名兒童；是篩檢的疑似結果，不是確診"
+- label: "台灣兒童因斜視、弱視就醫的比例"
+  value: "0.67%、1.33%"
+  asOf: "2019"
+  src: tw-kids
+  basis: study
+  note: "健保資料，18 歲以下、沒有身心障礙的對照組兒童；有身心障礙的兒童是 3.90%、4.95%"
+care:
+- when: "發現之後"
+  text: "先用眼鏡矯正度數，或處理白內障等原因；接著訓練比較弱的眼睛。5 歲前治療的孩子，視力幾乎都能接近正常；10 歲以後才開始，通常只能恢復一部分。"
+  src: [mlp-amb, nei-amb]
+treatments:
+- kind: device
+  title: "眼鏡與遮眼"
+  text: "把看得清楚的那一眼遮起來，逼大腦使用弱的那一眼。遮多久由醫師決定。"
+  src: [nei-amb, mlp-amb]
+- kind: drug
+  title: "阿托品眼藥水"
+  text: "點在好的那一眼，讓它暫時看近處變模糊，效果和遮眼相近，有些孩子比較能接受。"
+  src: [nei-amb]
+- kind: surgery
+  title: "眼肌手術"
+  text: "調整眼球肌肉的鬆緊，把眼睛拉正。手術改善的是位置，不會治好弱視，所以弱視要另外治療，手術後可能還是要戴眼鏡。"
+  src: [mlp-strab]
+taiwan:
+- text: "國健署的學齡前視力篩檢試辦計畫，115 學年度有 13 個縣市參加，預計服務 3 萬 5,000 多名大班兒童，由眼科醫師檢查斜視、弱視和散瞳後的度數。"
+  src: [hpa-13]
+research:
+- title: "看影片也能訓練弱視"
+  stage: clinical
+  text: "新的裝置會追蹤眼球，讓兩眼看到不同的畫面，逼兩眼一起合作。2026 年一項試驗在中國、以色列和美國收 197 名 4 到 8 歲的孩子，16 週後視力進步的程度不比遮眼差，立體感的進步兩組也差不多。另一篇整合 11 項試驗的分析也提醒，早期的遊戲型訓練還不如遮眼。"
+  src: [curesight, amb-meta]
+trials:
+  cond: "Amblyopia"
+related: [myopia, cataract, retinoblastoma, cerebral-palsy, down-syndrome, thyroid-eye-disease]
+glossary: [randomization, control-group, non-inferiority]
+sources:
+  - key: mlp-strab
+    title: 'Strabismus（Medical Encyclopedia）'
+    publisher: 'MedlinePlus，美國國家醫學圖書館（NLM）'
+    url: 'https://medlineplus.gov/ency/article/001004.htm'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nei-amb
+    title: 'Amblyopia (Lazy Eye)'
+    publisher: '美國國家眼科研究所（NEI）'
+    url: 'https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/amblyopia-lazy-eye'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mlp-amb
+    title: 'Amblyopia（Medical Encyclopedia）'
+    publisher: 'MedlinePlus，美國國家醫學圖書館（NLM）'
+    url: 'https://medlineplus.gov/ency/article/001014.htm'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: hpa-13
+    title: '國民健康署擴大學齡前視力篩檢至13縣市 預計提供3.5萬名大班學童篩檢服務'
+    publisher: '衛生福利部國民健康署'
+    url: 'https://www.mohw.gov.tw/cp-2704-88628-1.html'
+    type: government
+    lang: zh-TW
+    published: '2026-11-30'
+    accessed: '2026-12-25'
+  - key: tw-kids
+    title: 'Trends in the prevalence of common ocular conditions and comparison of ophthalmic outpatient utilisation related to these conditions in children with and without various types of disabilities: analysis of nationwide population-based data from Taiwan, 2014-2019'
+    publisher: 'BMJ Open'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/37832987/'
+    type: paper
+    lang: en
+    published: '2023-10-13'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: curesight
+    title: 'A multinational randomized clinical trial of an eye-tracking-based binocular amblyopia treatment in children aged 4-9 years'
+    publisher: 'Scientific Reports'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42426115/'
+    type: paper
+    lang: en
+    published: '2026-07-09'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: amb-meta
+    title: 'Alternative therapies versus patching for childhood amblyopia: a modality-stratified meta-analysis'
+    publisher: 'Strabismus'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42885917/'
+    type: paper
+    lang: en
+    published: '2026-10-16'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-22
+  checkedBy: disease-checker-v
+  checkedOn: "2026-12-25"
+  notes: "逐句核對衛教頁、國健署新聞與試驗摘要；改正成人複視的說法與立體感結果的寫法"

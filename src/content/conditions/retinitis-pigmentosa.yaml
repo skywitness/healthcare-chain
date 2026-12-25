@@ -1,0 +1,214 @@
+kind: disease
+nameZh: 色素性視網膜病變
+nameEn: Retinitis pigmentosa
+aliases: [視網膜色素變性, 夜盲症, RP]
+group: eye
+depth: short
+codes:
+  icd10: [H35.52]
+  orpha: [791]
+spot: m-head-eyes
+picture: eye-socket
+oneLiner: "感光細胞慢慢消失的遺傳病，先夜盲，再來視野變窄"
+summary: "色素性視網膜病變是一群遺傳病，視網膜上的感光細胞會慢慢壞掉。多半從晚上看不清楚開始，接著視野從旁邊往中間縮，像從管子裡看東西。每個人惡化的速度不同。目前沒有能治好它的方法；少數由 RPE65 基因造成的病人，有核准的基因治療可以用。"
+mechanism:
+  text: "視網膜有兩種感光細胞：桿細胞負責暗處，錐細胞負責亮處、顏色和細節。基因出錯時，桿細胞通常先壞，所以先出現夜盲；錐細胞後來也跟著減少，白天的視力才受影響。"
+  src: [mlg-rp]
+types:
+- name: "只影響眼睛"
+  text: "占七到八成。多半由單一基因造成，可能是顯性、隱性或性聯遺傳。"
+  src: [mlg-rp]
+- name: "合併其他器官"
+  text: "占兩到三成。最常見的是尤塞氏症候群，除了視網膜病變，聽力也從小就不好。"
+  src: [mlg-rp]
+causes:
+- text: "已知超過 130 個基因可能造成，常見的有 RHO、USH2A 和 RPGR。五到八成的病人能驗出原因。家裡沒有人得過也可能發病，只影響眼睛的類型裡，這種情況占四到五成。"
+  src: [mlg-rp]
+signs:
+- text: "最早常是暗處看不清楚，多半從兒童或青少年期開始。之後視野變窄、怕強光、分不清顏色，後來影響看書和認臉。多數病人最後會失去大部分視力，但快慢差很多。"
+  src: [nei-rp, mlg-rp]
+detection:
+- text: "醫師散瞳看眼底、測視野，再用視網膜電圖量視網膜對光的反應。基因檢測能找出是哪一型，幫忙推估之後會怎麼變化。"
+  src: [nei-rp]
+numbers:
+- label: "台灣遺傳性視網膜失養症的盛行率"
+  value: "每 10 萬人 40.5 人"
+  asOf: "2013"
+  src: tw-hrd
+  basis: study
+  note: "2000–2013 年健保資料；其中 74% 是色素性視網膜病變"
+care:
+- when: "定期追蹤"
+  text: "這種病人比較容易有白內障和黃斑部水腫，定期檢查可以早點發現並治療，讓病人善用剩下的視力。"
+  src: [nei-rp]
+treatments:
+- kind: gene
+  title: "voretigene neparvovec"
+  text: "動手術把正常的 RPE65 基因送到視網膜下，只適用兩份 RPE65 都壞、還有足夠存活細胞的人。三期試驗收 31 人，一年後治療組在暗處繞過障礙物的能力比沒治療的人進步。2026 年的整合分析估計，約 45% 的眼睛後來出現視網膜局部萎縮。台灣 2022 年核准。"
+  src: [russell, vn-meta, tfda]
+- kind: supportive
+  title: "低視力輔具與訓練"
+  text: "放大、照明等輔具，加上生活和行動訓練，幫病人善用剩下的視力，是大多數人主要的治療。"
+  src: [nei-rp]
+- kind: other
+  title: "維生素 A"
+  text: "對常見的類型可能減慢惡化，但吃太多會傷肝，所以要先和眼科醫師討論利弊。"
+  src: [nei-rp]
+taiwan:
+- text: "台灣一項研究替 312 個遺傳性視網膜病變家庭驗基因，57% 找到原因。RPE65 不在最常見的 12 個基因裡，用得到上面那種基因治療的人很少，健保的眼科用藥規定也沒有列它。"
+  src: [tw-ird, nhi-eye]
+research:
+- title: "性聯型的基因治療，成績有爭議"
+  stage: review
+  text: "bota-vec 補的是 RPGR 基因。三期試驗收 95 人，和晚一年才治療的人比。2025 年公布，主要指標（靠視力走動的測試）沒有達標，視網膜敏感度等其他指標則比對照組好。公司 2026 年 12 月 2 日宣布向歐洲送件，能不能核准還不知道。先接受治療的 62 人裡，約一半眼睛發炎，4 人出現和手術有關的嚴重不良事件。台灣未核准。"
+  src: [meira, meira-bota, lumeos-miss, rpgr-sr, tfda]
+- title: "跳過出錯的一小段 RNA"
+  stage: phase2
+  text: "ultevursen 讓細胞做蛋白質時跳過 USH2A 的第 13 號外顯子。這裡正好是台灣的熱點：一項研究整理台灣的 USH2A 病人，最常見的變化就在這一段，21% 的人有。二期試驗收 81 人，和假注射比較，還沒有結果，台灣未核准。"
+  src: [ct-luna, tw-ush2a, tfda]
+genes:
+- symbol: USH2A
+  text: "隱性遺傳型最常見的原因，也會造成尤塞氏症候群。"
+  src: [mlg-rp]
+- symbol: RHO
+  text: "做出桿細胞的感光蛋白，是顯性遺傳型最常見的原因。"
+  src: [mlg-rp]
+- symbol: RPGR
+  text: "性聯遺傳型最常見的原因，男性通常較嚴重。"
+  src: [mlg-rp, meira-bota]
+- symbol: RPE65
+  text: "少見的原因，但已經有核准的基因治療。"
+  src: [tw-ird, tfda]
+trials:
+  cond: "Retinitis Pigmentosa"
+companies: [novartis]
+related: [leber-optic-neuropathy, macular-degeneration, retinal-detachment, cataract, hearing-loss]
+glossary: [gene-therapy, gene, mutation, antisense-oligonucleotide, nhi-taiwan]
+plates: [gene-delivery]
+sources:
+  - key: mlg-rp
+    title: 'Retinitis pigmentosa'
+    publisher: '美國國家醫學圖書館（MedlinePlus Genetics）'
+    url: 'https://medlineplus.gov/genetics/condition/retinitis-pigmentosa/'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nei-rp
+    title: 'Retinitis Pigmentosa'
+    publisher: '美國國家眼科研究所（NEI）'
+    url: 'https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/retinitis-pigmentosa'
+    type: government
+    lang: en
+    published: '2025-08-06'
+    accessed: '2026-12-25'
+  - key: tw-hrd
+    title: 'Prevalence and associated relating factors in patients with hereditary retinal dystrophy: a nationwide population-based study in Taiwan'
+    publisher: 'BMJ Open'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/35396285/'
+    type: paper
+    lang: en
+    published: '2022-04-08'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: russell
+    title: 'Efficacy and safety of voretigene neparvovec (AAV2-hRPE65v2) in patients with RPE65-mediated inherited retinal dystrophy: a randomised, controlled, open-label, phase 3 trial'
+    publisher: 'The Lancet'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/28712537/'
+    type: paper
+    lang: en
+    published: '2017-07-14'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: vn-meta
+    title: 'Real World Efficacy and Safety of Voretigene Neparvovec in patients with RPE65-mediated Retinal Dystrophy: A Systematic Review and Meta-analysis'
+    publisher: 'American Journal of Ophthalmology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/43110401/'
+    type: paper
+    lang: en
+    published: '2026-11-29'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: tfda
+    title: '全部藥品許可證資料集（資料集 9122）'
+    publisher: '衛生福利部食品藥物管理署'
+    url: 'https://data.gov.tw/dataset/9122'
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: '依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。'
+  - key: tw-ird
+    title: 'Genetic characteristics and epidemiology of inherited retinal degeneration in Taiwan'
+    publisher: 'npj Genomic Medicine'
+    url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7896090/'
+    type: paper
+    lang: en
+    published: '2021-02-19'
+    accessed: '2026-12-25'
+    note: '讀取的是全文。'
+  - key: nhi-eye
+    title: '藥品給付規定第 14 節 眼科製劑（健保署 2026-11-23 版）'
+    publisher: '衛生福利部中央健康保險署條文，成大醫院血液科網站轉載'
+    url: 'https://nhi.hematology.tw/ch/14'
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: meira
+    title: 'MeiraGTx 首頁新聞列表：bota-vec 向歐洲藥品管理局送件（2026-12-02）'
+    publisher: 'MeiraGTx'
+    url: 'https://meiragtx.com/'
+    type: company-site
+    lang: en
+    published: '2026-12-02'
+    accessed: '2026-12-25'
+  - key: meira-bota
+    title: 'Bota-vec for the Treatment of X-Linked Retinitis Pigmentosa'
+    publisher: 'MeiraGTx'
+    url: 'https://meiragtx.com/bota-vec-for-xlrp/'
+    type: company-site
+    lang: en
+    accessed: '2026-12-25'
+    note: '公司說法；文中寫明各項好處只達到「名目上」的統計顯著。'
+  - key: lumeos-miss
+    title: 'Precision Medicine in Inherited Retinal Disease: Advances, Challenges, and Future Directions'
+    publisher: 'Journal of Personalized Medicine'
+    url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13302137/'
+    type: paper
+    lang: en
+    published: '2026-05-28'
+    accessed: '2026-12-25'
+    note: '讀取的是全文。'
+  - key: rpgr-sr
+    title: 'Functional Outcomes and Ocular Safety of Subretinal AAV-RPGR Gene Therapy for RPGR-Associated X-Linked Retinitis Pigmentosa: A Systematic Review and Meta-Analysis'
+    publisher: 'Journal of Clinical Medicine'
+    url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13513658/'
+    type: paper
+    lang: en
+    published: '2026-08-07'
+    accessed: '2026-12-25'
+    note: '讀取的是全文。'
+  - key: ct-luna
+    title: 'LUNA：ultevursen 用於 USH2A 第 13 號外顯子變化的二期試驗（NCT06627179）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT06627179'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw-ush2a
+    title: 'High prevalence of exon-13 variants in USH2A-related retinal dystrophies in Taiwanese population'
+    publisher: 'Orphanet Journal of Rare Diseases'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/38879497/'
+    type: paper
+    lang: en
+    published: '2024-06-15'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-22
+  checkedBy: disease-checker-v
+  checkedOn: "2026-12-25"
+  notes: "逐句核對來源與許可證；補上 bota-vec 三期的對照組與沒達標的主要指標，修正尤塞氏症候群與 USH2A 熱點的說法"

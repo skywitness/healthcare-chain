@@ -1,0 +1,149 @@
+kind: disease
+nameZh: 飛蚊症
+nameEn: Vitreous floaters
+aliases: [玻璃體混濁, 飛蚊, 玻璃體飄浮物]
+group: eye
+depth: short
+codes:
+  icd10: [H43.39]
+spot: m-head-eyes
+picture: eye-socket
+oneLiner: "眼前有黑點或細絲飄來飄去，多半是老化，少數是警訊"
+summary: "飛蚊症是眼前出現會飄動的黑點、細絲或蜘蛛網，看白紙或藍天時最明顯。它多半是眼球裡的膠狀物老化，不必治療。但如果突然冒出很多飛蚊，又有閃光或黑影，可能是視網膜裂開或剝離，要馬上看眼科或去急診。"
+mechanism:
+  text: "眼球裡裝滿透明的膠狀物，叫玻璃體。年紀大了，裡面的細纖維會黏成一團，把影子投在後方的視網膜上，看起來就像蚊子在飛。眼睛轉動時影子跟著動，想盯著它看，它就飄走。"
+  src: [nei-flo]
+types:
+- name: "老化造成的"
+  text: "最常見，時有時無，通常不影響視力。"
+  src: [nei-flo]
+- name: "別的眼病造成的"
+  text: "例如眼睛發炎、感染、出血、外傷，或視網膜裂孔和剝離。要先處理背後的病。"
+  src: [nei-flo]
+causes:
+- text: "幾乎每個人年紀大了都會有。高度近視、糖尿病和開過白內障手術的人比較容易出現。"
+  src: [nei-flo]
+signs:
+- text: "黑點、細線或彎曲的影子在眼前飄，看亮的背景時更清楚。"
+  src: [nei-flo]
+- text: "突然增加很多飛蚊、看到閃光，或旁邊、中央出現像布幕的黑影，可能是視網膜裂孔或剝離，要立刻看眼科或去急診。"
+  src: [nei-flo]
+detection:
+- text: "醫師點散瞳藥水後檢查眼底，確認視網膜有沒有破洞。有時會輕壓眼皮，檢查比較邊緣的地方。"
+  src: [nei-flo]
+numbers:
+- label: "一般人說自己看得到飛蚊的比例"
+  value: "76%"
+  asOf: "2013"
+  src: flo-app
+  basis: study
+  note: "603 名手機使用者填問卷，不是台灣資料；33% 說會影響視力"
+care:
+- when: "老化造成、不太困擾"
+  text: "通常不用治療，但要記得哪些變化必須馬上就醫：突然變多、閃光、黑影。"
+  src: [nei-flo]
+treatments:
+- kind: surgery
+  title: "玻璃體切除術"
+  text: "飛蚊嚴重到影響生活時才考慮，把玻璃體連同混濁一起取出。一項美國研究有 289 隻眼睛動這種手術，看東西的對比變清楚，但 2.4% 後來視網膜剝離，約三分之一後來需要開白內障。這項研究沒有隨機分組，所以不能直接說明手術比不處理好；動手術前要和醫師談清楚風險。"
+  src: [nei-flo, flo-lrv]
+- kind: device
+  title: "雷射打散"
+  text: "用 YAG 雷射把混濁打碎，不必開刀。美國一項 52 人的試驗，只收玻璃體脫離後出現環狀飛蚊的人。6 個月後，雷射組自覺症狀改善 54%，假雷射組 9%，視力沒有差別。試驗規模小，也還沒有和手術直接比較的隨機試驗。"
+  src: [yag-sham, yag-coch]
+taiwan:
+- text: "飛蚊背後最要緊的是排除視網膜剝離。健保資料推算，台灣 2000 到 2012 年每 10 萬人每年約有 16.4 人新發生裂孔性視網膜剝離，50 到 69 歲最多。"
+  src: [tw-rrd]
+research:
+- title: "雷射的證據還不夠紮實"
+  stage: clinical
+  text: "2026 年的整合分析收 15 項研究、718 隻眼睛，雷射後的生活品質分數進步，常見的問題是暫時模糊和視網膜出血，沒有人永久失去視力。但其中只有兩項是隨機試驗，作者認為還需要更大的試驗，和手術直接比較。"
+  src: [yag-meta]
+- title: "用問卷量「有多困擾」"
+  stage: clinical
+  text: "視力表看不出飛蚊的影響。2025 年美國團隊發表 23 題的問卷，分數和超音波看到的混濁程度、對比敏感度都相符，之後可用來挑選適合治療的人，也能比較不同療法。"
+  src: [vffq]
+trials:
+  cond: "Vitreous Floaters"
+related: [retinal-detachment, myopia, uveitis, diabetic-retinopathy, cataract]
+glossary: [placebo, randomization, control-group]
+sources:
+  - key: nei-flo
+    title: 'Floaters'
+    publisher: '美國國家眼科研究所（NEI）'
+    url: 'https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/floaters'
+    type: government
+    lang: en
+    published: '2024-12-04'
+    accessed: '2026-12-25'
+  - key: flo-app
+    title: 'Prevalence of vitreous floaters in a community sample of smartphone users'
+    publisher: 'International Journal of Ophthalmology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/23826541/'
+    type: paper
+    lang: en
+    published: '2013-06-18'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: flo-lrv
+    title: 'Clinical Management of Vision Degrading Myodesopsia from Vitreous Floaters: Observation vs. Limited Refractive Vitrectomy'
+    publisher: 'Ophthalmology. Retina'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/40381842/'
+    type: paper
+    lang: en
+    published: '2025-05-15'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: yag-sham
+    title: 'YAG Laser Vitreolysis vs Sham YAG Vitreolysis for Symptomatic Vitreous Floaters: A Randomized Clinical Trial'
+    publisher: 'JAMA Ophthalmology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/28727887/'
+    type: paper
+    lang: en
+    published: '2017-09-01'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: yag-coch
+    title: 'Nd:YAG laser vitreolysis versus pars plana vitrectomy for vitreous floaters'
+    publisher: 'The Cochrane Database of Systematic Reviews'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/28570745/'
+    type: paper
+    lang: en
+    published: '2017-06-01'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: tw-rrd
+    title: 'Epidemiology and clinical characteristics of rhegmatogenous retinal detachment in Taiwan'
+    publisher: 'The British Journal of Ophthalmology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/26659711/'
+    type: paper
+    lang: en
+    published: '2015-12-11'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: yag-meta
+    title: 'Neodymium-Doped Yttrium-Aluminum-Garnet Laser Vitreolysis for Primary Symptomatic Vitreous Floaters: A Systematic Review and Meta-Analysis'
+    publisher: 'Ophthalmology. Retina'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42537719/'
+    type: paper
+    lang: en
+    published: '2026-07-31'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: vffq
+    title: 'Vitreous Floaters Functional Questionnaire for Vision-Degrading Myodesopsia From Vitreous Floaters'
+    publisher: 'JAMA Ophthalmology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/41037289/'
+    type: paper
+    lang: en
+    published: '2025-11-01'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-22
+  checkedBy: disease-checker-v
+  checkedOn: "2026-12-25"
+  notes: "逐句核對衛教頁與論文摘要；補上雷射試驗只收環狀飛蚊的病人、手術研究沒有隨機分組的限制"

@@ -1,0 +1,196 @@
+kind: disease
+nameZh: 葡萄膜炎
+nameEn: Uveitis
+aliases: [虹彩炎, 色素膜炎, 虹彩睫狀體炎]
+group: eye
+depth: short
+codes:
+  icd10: [H20, H30, H44.11]
+spot: m-head-eyes
+picture: eye-socket
+oneLiner: "眼球中層發炎，眼睛紅痛怕光，拖久了可能傷視力"
+summary: "葡萄膜是眼球的中間層，包括虹膜、睫狀體和脈絡膜。它發炎時，眼睛會紅、痛、怕光、看不清楚。原因可能是感染，也可能是免疫系統攻擊自己，很多人找不到原因。前面發炎的多半較輕，後面發炎的比較容易留下視力損害。有這些症狀要儘快看眼科。"
+mechanism:
+  text: "發炎原本是免疫系統在對付感染。有時它卻攻擊健康的眼睛組織，讓葡萄膜腫脹發炎，視網膜等旁邊的構造也常受影響，於是看東西模糊、有飄浮的小黑點。"
+  src: [nei-uv, mlp-uv]
+types:
+- name: "前葡萄膜炎"
+  text: "發炎在虹膜附近，也叫虹彩炎。最常見，通常較輕，治療後多半幾天到幾週會退，但常復發。"
+  src: [nei-uv, mlp-uv]
+- name: "中段、後段和全葡萄膜炎"
+  text: "發炎在玻璃體、脈絡膜或整個葡萄膜。後面的發炎可能持續幾個月到幾年，即使治療也可能留下永久的視力損害。"
+  src: [nei-uv, mlp-uv]
+causes:
+- text: "免疫方面，常和僵直性脊椎炎、貝西氏症、乾癬、全身性紅斑狼瘡等疾病一起出現。"
+  src: [nei-uv]
+- text: "感染方面，疱疹病毒、巨細胞病毒、梅毒和弓形蟲都可能引起。20 到 60 歲的人最常見，抽菸會增加風險。"
+  src: [nei-uv, tw-uv]
+signs:
+- text: "常突然開始：眼睛紅、痛、怕光、視力模糊，或看到飄動的小黑點。可能一眼，也可能兩眼。"
+  src: [nei-uv]
+detection:
+- text: "醫師會散瞳檢查眼球裡面，並詢問其他病史，再視情況抽血，找出是感染還是免疫疾病。懷疑巨細胞病毒時，會用 PCR 檢驗確認。"
+  src: [nei-uv, tw-cmv]
+numbers:
+- label: "台灣新病人中，前葡萄膜炎的比例"
+  value: "64.3%"
+  asOf: "2023"
+  src: tw-uv
+  basis: study
+  note: "15 家轉診醫院，2022 年 7 月到 2023 年 6 月共 1,654 人"
+- label: "台灣新病人中，確認是感染造成的比例"
+  value: "23.5%"
+  asOf: "2023"
+  src: tw-uv
+  basis: study
+  note: "同一項研究；非感染性 43.6%，32.9% 分不出原因"
+care:
+- when: "先分清原因"
+  text: "感染造成的要先對付病原，免疫造成的才以壓住發炎為主。兩種的藥不同，所以檢查很重要。"
+  src: [mlp-uv, tw-cmv]
+treatments:
+- kind: drug
+  title: "類固醇"
+  text: "最常用眼藥水，也有口服、眼睛周圍注射和眼內植入劑。它能壓住發炎、保護視力，但會增加白內障和青光眼的風險，所以要定期檢查。"
+  src: [nei-uv]
+- kind: drug
+  title: "抗病毒藥或抗生素"
+  text: "用在感染造成的病人。例如巨細胞病毒引起的，以抗病毒藥為主。"
+  src: [mlp-uv, tw-cmv]
+- kind: immuno
+  title: "免疫抑制劑與 adalimumab"
+  text: "用在較嚴重的非感染性病人，減少對口服類固醇的依賴。227 人的試驗中，6 個月後能把類固醇降到低劑量又不發炎的，adalimumab 組 69%，傳統免疫抑制劑組 54%。adalimumab 會增加嚴重感染的風險，包括結核病。"
+  drugs: [adalimumab]
+  src: [advise, l-humira]
+taiwan:
+- text: "台灣核准 adalimumab 用於類固醇效果不好或不適合用類固醇的成人（非感染性的中段、後段和全葡萄膜炎），以及傳統治療效果不好的 2 歲以上兒童（慢性前葡萄膜炎）。健保原本只給付 2 到 17 歲，2026 年 12 月 1 日起擴大到 18 歲以上，但限一個廠牌，而且要傳統治療失敗並通過事前審查。"
+  src: [tfda, nhi-uve]
+research:
+- title: "打進眼球的 IL-6 抗體"
+  stage: phase3
+  text: "vamikibart 對付葡萄膜炎造成的黃斑部水腫，兩項三期試驗共 501 人，都有台灣醫院參加。研討會摘要的初步結果是，第 16 週視力明顯進步的人在用藥組有 24% 到 43%，假注射組是 6% 和 13%。但兩項試驗裡，高低劑量哪個比較好剛好相反，完整報告還沒發表。台灣未核准。"
+  src: [ct-meer, ct-sand, uv-rev, tfda]
+- title: "口服的 brepocitinib"
+  stage: phase3
+  text: "它擋住 TYK2 和 JAK1 兩個發炎訊號。公司 2026 年 10 月宣布兩項三期試驗結果正面，試驗共收 371 人，和安慰劑比較，但目前只有公司的說法，還沒有經同儕審查的完整報告。公司也說它 2026 年 8 月已在美國核准用於皮肌炎，不是葡萄膜炎。台灣未核准。"
+  src: [priov, ct-clar, uv-rev, tfda]
+trials:
+  cond: "Uveitis"
+companies: [abbvie, roche]
+related: [behcets-disease, ankylosing-spondylitis, juvenile-arthritis, sarcoidosis, floaters, glaucoma, cytomegalovirus]
+glossary: [inflammation, immune-system, pcr, prior-authorization, control-group]
+plates: [immune-response]
+sources:
+  - key: nei-uv
+    title: 'Uveitis'
+    publisher: '美國國家眼科研究所（NEI）'
+    url: 'https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/uveitis'
+    type: government
+    lang: en
+    published: '2024-12-04'
+    accessed: '2026-12-25'
+  - key: mlp-uv
+    title: 'Uveitis（Medical Encyclopedia）'
+    publisher: 'MedlinePlus，美國國家醫學圖書館（NLM）'
+    url: 'https://medlineplus.gov/ency/article/001005.htm'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw-uv
+    title: 'Epidemiology and disease patterns of uveitis in Taiwan: A nationwide multicenter analysis'
+    publisher: 'Journal of the Formosan Medical Association'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42218084/'
+    type: paper
+    lang: en
+    published: '2026-05-30'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: tw-cmv
+    title: 'Cytomegalovirus Uveitis: Taiwan expert consensus'
+    publisher: 'Journal of the Formosan Medical Association'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/37003913/'
+    type: paper
+    lang: en
+    published: '2023-03-30'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: advise
+    title: 'Adalimumab versus Conventional Immunosuppression for Uveitis (ADVISE) Trial'
+    publisher: 'Ophthalmology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/41077357/'
+    type: paper
+    lang: en
+    published: '2025-10-11'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: l-humira
+    title: 'Humira（adalimumab） 美國仿單'
+    publisher: '美國 FDA（openFDA）'
+    url: 'https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22HUMIRA%22&limit=1'
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: tfda
+    title: '全部藥品許可證資料集（資料集 9122）'
+    publisher: '衛生福利部食品藥物管理署'
+    url: 'https://data.gov.tw/dataset/9122'
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: '依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。'
+  - key: nhi-uve
+    title: '藥品給付規定 8.2.4.10 Adalimumab：葡萄膜炎（健保署 2026-11-23 版）'
+    publisher: '衛生福利部中央健康保險署條文，成大醫院血液科網站轉載'
+    url: 'https://nhi.hematology.tw/d/8.2.4.10'
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: ct-meer
+    title: 'MEERKAT：vamikibart 用於葡萄膜炎造成的黃斑部水腫（NCT05642312）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT05642312'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: ct-sand
+    title: 'SANDCAT：vamikibart 用於葡萄膜炎造成的黃斑部水腫（NCT05642325）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT05642325'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: uv-rev
+    title: 'A phenotype- and target-guided reassessment framework for biologic treatment in noninfectious uveitis'
+    publisher: 'Frontiers in Immunology'
+    url: 'https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1884990/full'
+    type: paper
+    lang: en
+    published: '2026-12-04'
+    accessed: '2026-12-25'
+    note: '讀取的是全文。'
+  - key: priov
+    title: 'Roivant and Priovant Announce Positive Results in CLARITY-1 and CLARITY-2 Phase 3 Trials for Brepocitinib in Non-Infectious Uveitis（新聞列表）'
+    publisher: 'Priovant Therapeutics'
+    url: 'https://priovanttx.com/news'
+    type: press-release
+    lang: en
+    published: '2026-10-21'
+    accessed: '2026-12-25'
+    note: '只讀到新聞列表的標題。'
+  - key: ct-clar
+    title: 'CLARITY：brepocitinib 用於非感染性、非前段葡萄膜炎（NCT06431373）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT06431373'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-22
+  checkedBy: disease-checker-v
+  checkedOn: "2026-12-25"
+  notes: "逐句核對來源、許可證適應症與 2026-12-01 健保條文；補上兒童適應症，標明 vamikibart 數字出自研討會摘要、brepocitinib 結果只有公司說法"

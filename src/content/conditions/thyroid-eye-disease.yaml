@@ -1,0 +1,208 @@
+kind: disease
+nameZh: 甲狀腺眼疾
+nameEn: Thyroid eye disease
+aliases: [甲狀腺眼病, 葛瑞夫茲氏眼病變, 突眼症, TED]
+group: eye
+depth: short
+codes:
+  icd10: [H06.2, E05.0]
+spot: m-head-eyes
+picture: eye-socket
+oneLiner: "免疫系統攻擊眼窩組織，讓眼睛凸出、乾澀、看成兩個"
+summary: "甲狀腺眼疾是免疫系統攻擊眼睛周圍的肌肉和組織，讓眼睛凸出、眼皮浮腫、看東西變成兩個。它多半和葛瑞夫茲氏病（最常見的甲狀腺功能亢進）一起出現，約三分之一的病人會有。多數是輕微的，症狀通常持續一到兩年，之後常會自己消退。少數嚴重的會壓迫視神經，影響視力。抽菸會讓它更嚴重。"
+mechanism:
+  text: "葛瑞夫茲氏病人的免疫系統除了攻擊甲狀腺，有時也攻擊眼窩裡的肌肉和其他組織。眼球後方腫起來，就把眼球往前推；帶動眼球的肌肉受影響，轉動不順，便看成兩個影像。"
+  src: [nei-ged, niddk-gd]
+types:
+- name: "輕度"
+  text: "多數人屬於這型，眼睛乾、有異物感、眼皮浮腫，常會自己好轉。"
+  src: [nei-ged, niddk-gd]
+- name: "威脅視力的重度"
+  text: "很少見。腫脹壓到視神經，可能造成視力喪失，需要更積極的治療。"
+  src: [nei-ged]
+causes:
+- text: "真正的原因還不清楚，可能是遺傳體質加上病毒等外來刺激。甲狀腺指數正常的人也可能得。"
+  src: [niddk-gd, nei-ged]
+- text: "抽菸會讓病情惡化。美國國家眼科研究所說，戒菸是病人最重要的生活改變。"
+  src: [nei-ged]
+signs:
+- text: "眼睛凸出最典型，也常見乾澀、眼紅、眼皮往上縮或閉不緊、眼睛痛或有壓迫感、眼球不好轉動、看成兩個影像。多半兩眼都有。"
+  src: [nei-ged]
+detection:
+- text: "眼科醫師檢查眼睛和眼皮，量眼球凸出多少；還沒查過甲狀腺的人，要抽血檢查甲狀腺功能。"
+  src: [nei-ged, tw-exo]
+numbers:
+- label: "葛瑞夫茲氏病人出現眼睛問題的比例"
+  value: "約三分之一"
+  asOf: "2024"
+  src: nei-ged
+  basis: official
+  note: "美國國家眼科研究所的說明"
+- label: "台灣葛瑞夫茲氏病人眼球凸出超過正常上限的比例"
+  value: "48.5%"
+  asOf: "2006"
+  src: tw-exo
+  basis: study
+  note: "163 名成人病人；同時量了 419 名健康人，台灣人的正常上限是 18.6 毫米"
+care:
+- when: "輕度"
+  text: "以人工淚液、太陽眼鏡、戒菸和控制甲狀腺為主，看成兩個影像時可用特殊的稜鏡眼鏡。"
+  src: [nei-ged]
+treatments:
+- kind: drug
+  title: "類固醇"
+  text: "眼窩腫得厲害時，醫師會用類固醇消腫，有時也用 rituximab 等其他免疫藥物。"
+  src: [nei-ged]
+- kind: targeted
+  title: "擋住 IGF-1 受體的抗體"
+  text: "teprotumumab 的兩項試驗共 171 人，24 週後眼球凸出減少 2 毫米以上的有 71% 和 83%，安慰劑組 20% 和 10%。整理實際使用經驗，約 17% 的病人血糖升高、18% 聽力受影響。台灣 2025 年 8 月核准。同類的 veligrotug 在美國 2026 年 6 月核准，台灣未核准。"
+  src: [l-tepezza, tep-meta, fda-lumvoa, tfda]
+- kind: surgery
+  title: "眼窩減壓與眼皮手術"
+  text: "影響視力時，動手術把眼窩的空間變大，減輕視神經的壓力，讓眼球退回去。眼皮縮得太高也能用手術調整。"
+  src: [nei-ged]
+- kind: radiation
+  title: "放射線治療"
+  text: "部分病人用放射線照射眼窩，減少肌肉和組織的腫脹。"
+  src: [nei-ged]
+taiwan:
+- text: "teprotumumab（適目達）在台灣核准用於甲狀腺眼病，不限發作多久。2026 年 11 月版的健保藥品給付規定裡查不到它。"
+  src: [tfda, nhi-tep]
+research:
+- title: "皮下注射的 IL-6 抗體，美國剛核准"
+  stage: new
+  text: "satralizumab 原本治療泛視神經脊髓炎，2026 年 10 月在美國增加甲狀腺眼疾的用途。兩項三期試驗共 258 人，24 週後，發炎還在活動期的病人裡，眼球凸出減少 2 毫米以上的有 49% 和 53%，安慰劑組 31% 和 23%，其中一項的差距沒有達到統計顯著。副作用有上呼吸道感染和肝指數上升，各約 5%。台灣未核准這個用途。"
+  src: [satrago, l-ensp, fda-ensp, tfda]
+- title: "清除抗體的藥，在眼睛上失敗了"
+  stage: phase3
+  text: "efgartigimod 能減少血中的自體抗體。它的兩項甲狀腺眼疾三期試驗在 2026 年提前停止，因為期中分析判斷不太可能達到預期效果，不是安全問題。同一個藥用在葛瑞夫茲氏病的試驗還在進行。"
+  src: [ct-efg1, ct-efg2, ct-efgg]
+trials:
+  cond: "Thyroid Associated Ophthalmopathy"
+companies: [amgen, roche, argenx]
+related: [hyperthyroidism, dry-eye, hypothyroidism, strabismus-amblyopia, myasthenia-gravis]
+glossary: [monoclonal-antibody, placebo, receptor, p-value]
+sources:
+  - key: nei-ged
+    title: 'Graves’ Eye Disease'
+    publisher: '美國國家眼科研究所（NEI）'
+    url: 'https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/graves-eye-disease'
+    type: government
+    lang: en
+    published: '2024-11-26'
+    accessed: '2026-12-25'
+  - key: niddk-gd
+    title: 'Graves'' Disease'
+    publisher: '美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/endocrine-diseases/graves-disease'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw-exo
+    title: 'Exophthalmos of patients with Graves'' disease in Chinese of Taiwan'
+    publisher: 'Eye'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/15905866/'
+    type: paper
+    lang: en
+    published: '2006-05'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: l-tepezza
+    title: 'Tepezza（teprotumumab） 美國仿單'
+    publisher: '美國 FDA（openFDA）'
+    url: 'https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22TEPEZZA%22&limit=1'
+    type: regulator
+    lang: en
+    published: '2026-09-28'
+    accessed: '2026-12-25'
+  - key: tep-meta
+    title: 'Teprotumumab for Thyroid Eye Disease: A Systematic Review and Meta-Analysis of Randomized Controlled Trials and Real-World Studies'
+    publisher: 'American Journal of Ophthalmology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42810657/'
+    type: paper
+    lang: en
+    published: '2026-09-29'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: fda-lumvoa
+    title: 'openFDA：Lumvoa（veligrotug）核准紀錄（BLA761530）'
+    publisher: '美國 FDA（openFDA）'
+    url: 'https://api.fda.gov/drug/drugsfda.json?search=application_number:%22BLA761530%22&limit=1'
+    type: regulator
+    lang: en
+    published: '2026-06-26'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: '全部藥品許可證資料集（資料集 9122）'
+    publisher: '衛生福利部食品藥物管理署'
+    url: 'https://data.gov.tw/dataset/9122'
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: '依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。'
+  - key: nhi-tep
+    title: '藥品給付規定全文搜尋「teprotumumab」，0 筆（健保署 2026-11-23 版）'
+    publisher: '衛生福利部中央健康保險署條文，成大醫院血液科網站轉載'
+    url: 'https://nhi.hematology.tw/search?q=teprotumumab'
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: satrago
+    title: 'Efficacy and Safety of Satralizumab for Thyroid Eye Disease: Week 24 Results from the Phase III SatraGO-1 and SatraGO-2 Randomized Trials'
+    publisher: 'Ophthalmology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42705581/'
+    type: paper
+    lang: en
+    published: '2026-09-07'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: l-ensp
+    title: 'Enspryng（satralizumab） 美國仿單'
+    publisher: '美國 FDA（openFDA）'
+    url: 'https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ENSPRYNG%22&limit=1'
+    type: regulator
+    lang: en
+    published: '2026-10-23'
+    accessed: '2026-12-25'
+  - key: fda-ensp
+    title: 'openFDA：Enspryng（satralizumab）核准紀錄（BLA761149）'
+    publisher: '美國 FDA（openFDA）'
+    url: 'https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:%22ENSPRYNG%22&limit=1'
+    type: regulator
+    lang: en
+    published: '2026-10-15'
+    accessed: '2026-12-25'
+    note: '新用途的核准日期 2026-10-15。'
+  - key: ct-efg1
+    title: 'efgartigimod 用於甲狀腺眼疾的三期試驗（NCT06307626）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT06307626'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+    note: '2026 年提前停止，登錄頁寫明原因。'
+  - key: ct-efg2
+    title: 'efgartigimod 用於甲狀腺眼疾的另一項三期試驗（NCT06307613）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT06307613'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+    note: '2026 年提前停止。'
+  - key: ct-efgg
+    title: 'efgartigimod 用於葛瑞夫茲氏病的三期試驗（NCT07596849）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT07596849'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-22
+  checkedBy: disease-checker-v
+  checkedOn: "2026-12-25"
+  notes: "逐句核對來源、美國仿單與核准紀錄、食藥署許可證，並重新查詢健保給付規定（teprotumumab 0 筆）；把療效指標寫明是眼球凸出減少 2 毫米以上"

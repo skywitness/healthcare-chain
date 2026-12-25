@@ -1,0 +1,171 @@
+kind: disease
+nameZh: 角膜炎
+nameEn: Keratitis
+aliases: [角膜潰瘍, 角膜感染]
+group: eye
+depth: short
+codes:
+  icd10: [H16]
+spot: m-head-eyes
+picture: eye-socket
+oneLiner: "眼睛最前面的透明角膜發炎，多半和感染有關"
+summary: "角膜是眼睛最前面的透明層，幫忙聚焦。它受感染或受傷發炎時，眼睛會很痛、流淚、怕光、看不清楚。最常見的原因是和隱形眼鏡有關的感染。角膜一旦破洞或結疤，視力可能回不來，所以是要儘快看眼科的病。治療看病原而定，不同的菌要用不同的藥。"
+mechanism:
+  text: "角膜表面有刮傷或太乾燥時，細菌、病毒、黴菌或寄生蟲就容易趁機侵入，形成像傷口一樣的潰瘍。角膜要透明才看得清楚，發炎和留下的疤會擋住光線。"
+  src: [mlp-ulcer, nei-cor]
+types:
+- name: "細菌性"
+  text: "常和戴隱形眼鏡有關，戴著過夜風險更高。臺大醫院 2007 到 2016 年的住院病人裡，最常見的菌是綠膿桿菌。"
+  src: [mlp-ulcer, tw-mk]
+- name: "疱疹病毒性"
+  text: "單純疱疹病毒引起，可能反覆發作，壓力、日曬或抵抗力變差都可能引發。"
+  src: [mlp-ulcer]
+- name: "黴菌性和棘阿米巴"
+  text: "黴菌多半在植物刮傷眼睛後感染。棘阿米巴是單細胞的寄生蟲，主要感染戴隱形眼鏡的人，很少見，沒有治療可能失去視力。"
+  src: [mlp-ulcer, ema-akan]
+causes:
+- text: "戴著隱形眼鏡過夜、用水沖洗或存放鏡片，都會提高感染的機會。"
+  src: [mlp-ulcer, nei-cl]
+- text: "眼睛刮傷、異物、嚴重乾眼、眼皮閉不緊，也可能引起。台灣黴菌性角膜炎最常見的危險因子是外傷。"
+  src: [mlp-ulcer, tw-fk]
+signs:
+- text: "眼睛很痛、紅、流淚、怕光、視力模糊，角膜上可能出現白點。美國國家眼科研究所提醒，有劇烈眼痛或視力改變時，要馬上看眼科或去急診。"
+  src: [mlp-ulcer, nei-cor]
+detection:
+- text: "醫師用裂隙燈放大檢查，滴螢光染劑看破皮的範圍，並刮一點檢體化驗，找出是哪一種病原。"
+  src: [mlp-ulcer, nei-cor]
+numbers:
+- label: "細菌培養中綠膿桿菌的比例"
+  value: "35.2%"
+  asOf: "2016"
+  src: tw-mk
+  basis: study
+  note: "臺大醫院 2007–2016 年住院的感染性角膜炎病人"
+- label: "黴菌性角膜炎最後視力達 0.5 以上的比例"
+  value: "24.6%"
+  asOf: "2018"
+  src: tw-fk
+  basis: study
+  note: "長庚醫院 2015–2018 年 65 名病人；一成四需要手術"
+care:
+- when: "懷疑感染"
+  text: "要儘快治療，避免角膜結疤。還不確定病原時，醫師會先用能對付多種細菌的抗生素眼藥水，化驗結果出來再換。"
+  src: [mlp-ulcer]
+treatments:
+- kind: drug
+  title: "針對病原的眼藥水"
+  text: "細菌用抗生素，疱疹用抗病毒藥，黴菌用抗黴菌藥。台灣核准的抗黴菌眼藥水是 natamycin。2026 年 Cochrane 回顧發現，它比 voriconazole 眼藥水更能減少角膜穿孔或需要移植的情況，證據中等。"
+  src: [mlp-ulcer, tfda, coch-fk]
+- kind: surgery
+  title: "角膜移植"
+  text: "潰瘍很嚴重、藥物控制不住，或結疤影響視力時，用捐贈的角膜換掉受損的部分。"
+  src: [mlp-ulcer, nei-cor]
+taiwan:
+- text: "臺大醫院比較前後二十年的住院病人，戴隱形眼鏡一直是最常見的危險因子；因外傷引起的減少，60 歲以上和有慢性病的病人增加。"
+  src: [tw-mk]
+research:
+- title: "棘阿米巴終於有核准的藥"
+  stage: practice
+  text: "polihexanide（Akantior）2024 年 8 月在歐盟核准，是歐盟第一個核准用於這種感染的藥。三期試驗收 135 人，一年內用藥治好的比例和原本的兩種藥合用差不多，都約 87%。常見眼痛和眼紅，少數人角膜穿孔。台灣未核准。"
+  src: [ema-akan, odak, tfda]
+- title: "用綠光殺菌，沒有比較好"
+  stage: phase3
+  text: "研究者把染劑 rose bengal 滴在角膜上再照綠光，希望殺死難治的病原。印度和巴西的試驗收 330 人，2026 年公布 12 個月結果：和假照光比較，視力、疤痕大小、穿孔或需要移植的比例都沒有差別。"
+  src: [reagir]
+trials:
+  cond: "Infectious Keratitis"
+related: [dry-eye, conjunctivitis, herpes-simplex, shingles, myopia, bells-palsy]
+glossary: [inflammation, placebo, control-group]
+sources:
+  - key: mlp-ulcer
+    title: 'Corneal ulcers and infections（Medical Encyclopedia）'
+    publisher: 'MedlinePlus，美國國家醫學圖書館（NLM）'
+    url: 'https://medlineplus.gov/ency/article/001032.htm'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nei-cor
+    title: 'Corneal Conditions'
+    publisher: '美國國家眼科研究所（NEI）'
+    url: 'https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/corneal-conditions'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw-mk
+    title: 'Microbial Keratitis in Taiwan: A 20-Year Update'
+    publisher: 'American Journal of Ophthalmology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/30951687/'
+    type: paper
+    lang: en
+    published: '2019-04-03'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: ema-akan
+    title: 'Akantior（polihexanide）EPAR'
+    publisher: '歐洲藥品管理局（EMA）'
+    url: 'https://www.ema.europa.eu/en/medicines/human/EPAR/akantior'
+    type: regulator
+    lang: en
+    published: '2024-10-29'
+    accessed: '2026-12-25'
+    note: '歐盟上市許可日期 2024-08-22。'
+  - key: nei-cl
+    title: 'Contact Lenses'
+    publisher: '美國國家眼科研究所（NEI）'
+    url: 'https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/contact-lenses'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw-fk
+    title: 'Filamentous Fungal Keratitis in Taiwan: Based on Molecular Diagnosis'
+    publisher: 'Translational Vision Science & Technology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/32855878/'
+    type: paper
+    lang: en
+    published: '2020-07-21'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: tfda
+    title: '全部藥品許可證資料集（資料集 9122）'
+    publisher: '衛生福利部食品藥物管理署'
+    url: 'https://data.gov.tw/dataset/9122'
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: '依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。'
+  - key: coch-fk
+    title: 'Medical interventions for fungal keratitis'
+    publisher: 'The Cochrane Database of Systematic Reviews'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/43137564/'
+    type: paper
+    lang: en
+    published: '2026-12-04'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: odak
+    title: 'The Orphan Drug for Acanthamoeba Keratitis (ODAK) Trial: PHMB 0.08% (Polihexanide) and Placebo versus PHMB 0.02% and Propamidine 0.1'
+    publisher: 'Ophthalmology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/37802392/'
+    type: paper
+    lang: en
+    published: '2023-10-05'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: reagir
+    title: 'Rose Bengal Electromagnetic Activation With Green Light for Infection Reduction: Follow-Up of a Randomized Clinical Trial'
+    publisher: 'JAMA Ophthalmology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42348235/'
+    type: paper
+    lang: en
+    published: '2026-08-01'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-22
+  checkedBy: disease-checker-v
+  checkedOn: "2026-12-25"
+  notes: "逐句核對來源與許可證；把單一醫院的統計寫明是臺大醫院，標明 Akantior 是歐盟第一個核准的棘阿米巴用藥"

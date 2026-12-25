@@ -1,0 +1,346 @@
+kind: disease
+nameZh: 藥物過敏與史蒂芬斯－強生症候群
+nameEn: Drug allergy and Stevens-Johnson syndrome
+aliases: [藥物過敏, 藥品過敏, 史蒂文斯－強生症候群, SJS, 毒性表皮溶解症, TEN, 藥疹]
+group: allergy
+depth: full
+codes:
+  icd10: [T88.7, L51.1, L51.2, Z88]
+spot: m-head-skin
+oneLiner: "免疫系統對藥物反應過度，多半起疹，少數會有生命危險"
+summary: "藥物過敏是免疫系統把藥當成敵人。多數人只是起疹子、發癢，少數人會過敏性休克，或得到史蒂芬斯－強生症候群：皮膚和黏膜起水疱、大片脫皮，可能致命。用藥後出現「疹、破、痛、紅、腫、燒」要立刻回診；呼吸困難或皮膚起水疱脫落，要撥 119 或去急診。台灣針對兩種高風險的藥，健保給付用藥前的基因檢測。"
+mechanism:
+  text: "有些藥會讓身體做出 IgE 抗體，再次用藥時馬上放出組織胺，起疹、腫或休克。史蒂芬斯－強生症候群走另一條路：藥物讓一群 T 細胞和自然殺手細胞活化，放出顆粒溶解素（granulysin），殺死皮膚和黏膜的細胞，於是起水疱、像燙傷一樣脫皮。為什麼只有少數人這樣，還沒完全弄清楚。"
+  src: [mlp-drug, mlg-sjs]
+types:
+- name: "立即型過敏"
+  nameEn: Immediate reaction
+  text: "用藥後很快出現蕁麻疹、嘴唇或舌頭腫、喘，嚴重時是過敏性休克。青黴素類抗生素是常見原因。"
+  src: [mlp-drug]
+- name: "一般藥疹"
+  nameEn: Drug rash
+  text: "最常見，皮膚起疹、發癢，可能當天或過一段時間才出現，多數不嚴重。"
+  src: [mlp-drug]
+- name: "史蒂芬斯－強生症候群與毒性表皮溶解症"
+  nameEn: SJS/TEN
+  text: "同一種病的輕重兩端。前者約 10% 的病人死亡，後者最高到 50%。口腔、眼睛和生殖器的黏膜常一起受損。"
+  src: [mlg-sjs]
+- name: "藥物過敏症候群"
+  nameEn: DRESS
+  text: "通常在開始用藥後 2 到 8 週才發作，除了疹子還會發燒、淋巴結腫大，甚至傷到內臟。停藥後仍可能拖好幾週。"
+  src: [dn-dress]
+- name: "不是過敏的副作用"
+  text: "吃藥後噁心、拉肚子多半是藥的副作用。阿斯匹靈也可能不經過免疫系統，就引起蕁麻疹或氣喘。"
+  src: [mlp-drug]
+causes:
+- text: "常引起嚴重皮膚反應的藥有：抗癲癇藥（carbamazepine、phenytoin、lamotrigine）、降尿酸藥 allopurinol、磺胺類抗生素，和一部分消炎止痛藥。"
+  src: [mlg-sjs, mohw-drug]
+- text: "體質很關鍵。帶有 HLA-B*15:02 的人用 carbamazepine、帶有 HLA-B*58:01 的人用 allopurinol，風險明顯較高。不過，多數帶有風險型別的人用了藥也不會發病。"
+  src: [hla-1502, hla-5801, mlg-sjs]
+- text: "少數史蒂芬斯－強生症候群和感染有關，例如黴漿菌肺炎，也有一些病人一直找不到原因。"
+  src: [mlg-sjs]
+signs:
+- text: "食藥署整理的六個前兆是：皮膚紅「疹」、口腔潰「破」、喉嚨疼「痛」、眼睛變「紅」、嘴唇「腫」脹、身體發「燒」。可能用藥幾天內出現，也可能兩三個月後才出現。"
+  src: [mohw-drug]
+- text: "史蒂芬斯－強生症候群常從發燒、像感冒開始，幾天內皮膚起水疱、脫落、很痛，多半先出現在臉和胸口。這時要撥 119 或去急診，它需要立刻住院治療。"
+  src: [mlg-sjs, nhs-sjs]
+- text: "用藥後突然喘、聲音沙啞、頭暈或昏倒，可能是過敏性休克，要立刻撥 119 或送急診。"
+  src: [mlp-drug, mlp-ana]
+detection:
+- text: "最重要的線索是時間：什麼時候開始吃哪些藥、什麼時候出現症狀。就醫時帶著處方或藥袋，能幫醫師找出可疑的藥。"
+  src: [mohw-drug, mlp-drug]
+- text: "青黴素類可以用皮膚測試協助確認，其他多數藥物沒有可靠的皮膚或血液檢查。有時醫師會安排在醫療院所少量用藥並觀察，這種測試不能自己在家做。"
+  src: [mlp-drug, palace]
+- text: "用藥前的基因檢測，是預防而不是診斷。新病人要用 carbamazepine 前，可驗 HLA-B*15:02；要用 allopurinol 前，可驗 HLA-B*58:01。"
+  src: [mohw-drug, nhi-cbz]
+numbers:
+- label: "台灣新發生的史蒂芬斯－強生症候群與毒性表皮溶解症"
+  value: "6,552 人"
+  asOf: "2019"
+  src: tw-sjs
+  basis: study
+  note: "2008–2019 年健保資料合計，發生率逐年下降"
+- label: "藥害救濟給付中，皮膚及皮下組織疾患的占比"
+  value: "66%"
+  asOf: "2026-11"
+  src: tdrf
+  basis: official
+  note: "1999 年到 2026 年 11 月累計 2,686 件給付，其中 1,779 件是皮膚反應"
+- label: "台灣受試者帶有 HLA-B*15:02 的比例"
+  value: "7.7%"
+  asOf: "2011"
+  src: hla-1502
+  basis: study
+  note: "23 家醫院、4,877 人；發表年"
+- label: "台灣受試者帶有 HLA-B*58:01 的比例"
+  value: "19.6%"
+  asOf: "2015"
+  src: hla-5801
+  basis: study
+  note: "15 家醫學中心、2,926 名漢人；發表年"
+care:
+- when: "懷疑藥物過敏"
+  text: "儘快回診，把正在吃的藥都告訴醫師，由醫師判斷哪一種該停、要換什麼藥。輕微的疹子和癢，醫師會用抗組織胺或類固醇緩解。"
+  src: [mohw-drug, mlp-drug]
+- when: "過敏性休克"
+  text: "立刻撥 119 或送急診。治療以注射腎上腺素為主；就算好轉也要留在醫院觀察，因為幾小時後可能再發作。"
+  src: [mlp-drug, mlp-ana]
+- when: "史蒂芬斯－強生症候群"
+  text: "一定要住院，嚴重的要住加護病房。重點是儘快停掉可疑的藥、照顧傷口、補充水分、止痛並預防感染，同時請眼科一起保護眼睛。皮膚通常要兩三週才長好。"
+  src: [nhs-sjs, mlg-sjs, tw-eye]
+- when: "康復之後"
+  text: "以後不能再用同一種藥，相似的藥也要避開。食藥署建議把過敏的藥登記在過敏紀錄卡，每次就醫主動出示。皮膚和眼睛的後遺症可能需要長期追蹤。"
+  src: [mohw-drug, mlp-drug, mlg-sjs]
+treatments:
+- kind: supportive
+  title: "支持性照護"
+  text: "史蒂芬斯－強生症候群治療的基礎，做法像照顧燒燙傷。2025 年整理 43 項研究的分析認為，沒有清楚的證據顯示哪一種免疫藥物比好的支持性照護更有效。"
+  src: [en-meta, nhs-sjs]
+- kind: drug
+  title: "腎上腺素"
+  text: "治療過敏性休克的藥，能放鬆氣管、收縮血管，讓呼吸和血壓穩定下來。"
+  src: [mlp-drug, mlp-epi]
+- kind: drug
+  title: "抗組織胺與類固醇"
+  text: "抗組織胺減輕癢和疹子，較明顯的反應會加上外用或口服類固醇。"
+  src: [mlp-drug]
+- kind: targeted
+  title: "etanercept"
+  text: "擋住發炎訊號 TNF。台灣的隨機試驗收了 96 名史蒂芬斯－強生症候群病人，中重度的人皮膚長好的時間中位數是 14 天，類固醇組 19 天；腸胃道出血 2.6%，類固醇組 18.2%。2025 年的整合分析裡，只有它的死亡率低於單用支持性照護，但結果不精確，還不能下定論。台灣也未核准這個用途。"
+  drugs: [etanercept]
+  src: [tnf-rct, en-meta, tfda]
+- kind: immuno
+  title: "藥物減敏"
+  text: "一定要用某種藥、又沒有替代品時，過敏專科醫師會從極小的量開始，讓身體暫時能接受。過程有風險，只能在醫療院所做。"
+  src: [mlp-drug]
+- kind: surgery
+  title: "羊膜移植保護眼睛"
+  text: "眼睛受損嚴重時，把羊膜蓋在眼球表面保護傷口。長庚醫院 119 名急性期看過眼科的病人，46% 有嚴重的眼睛併發症；發病 7 天內就做羊膜移植的人，之後的眼睛後遺症比較輕。這是病歷回顧，不是隨機試驗。"
+  src: [tw-eye]
+taiwan:
+- text: "健保給付兩項用藥前的基因檢測，各終身一次：carbamazepine 驗 HLA-B*15:02，allopurinol 驗 HLA-B*58:01。給付規定也寫明，HLA-B*15:02 陽性的人不能開 carbamazepine。"
+  src: [mohw-drug, nhi-cbz]
+- text: "台灣做過兩項大型研究，驗證先驗基因再用藥的效果，分別收 4,877 人和 2,926 人，驗出風險型別的人避開這種藥，其他人用藥。carbamazepine 那項沒有人得史蒂芬斯－強生症候群，allopurinol 那項沒有人發生嚴重皮膚反應；照過去的發生率，原本約有 10 人和 7 人。兩項都是和歷史資料相比，沒有隨機對照組。"
+  src: [hla-1502, hla-5801]
+- text: "正當使用合法的藥卻造成死亡、障礙或嚴重疾病，可以向藥害救濟基金會申請救濟。累計給付最多的可疑藥品是 allopurinol（286 件），carbamazepine 有 148 件。"
+  src: [tdrf, mohw-drug]
+research:
+- title: "JAK 抑制劑也許能救皮膚"
+  stage: clinical
+  text: "2024 年的研究分析病人的皮膚，發現 JAK 這條發炎訊號特別活躍，7 名毒性表皮溶解症病人用了 JAK 抑制劑後恢復。長庚醫院接著讓 20 名病人使用 tofacitinib，皮膚長好的時間中位數是 10 天，沒有人死亡，3 人肝功能異常。這項試驗沒有對照組，還不能確定是藥的功勞，台灣也未核准這個用途。"
+  src: [jaki, ct-tofa, tfda]
+- title: "為什麼這種病很難做試驗"
+  stage: phase3
+  text: "美國原本想用雙盲試驗比較 etanercept 和支持性照護，2023 年開始，2025 年結束時只收到 2 個人，登錄頁沒有說明原因。美國國家醫學圖書館的資料寫，這種病每年每百萬人約 1 到 2 人得，要湊到足夠的病人很不容易，所以到現在仍缺少有力的證據。"
+  src: [ct-nat, mlg-sjs, en-meta]
+- title: "其實沒過敏的「青黴素過敏」"
+  stage: practice
+  text: "約 10% 的病人說自己對青黴素過敏，但多數不是真的，卻因此用到更廣效的抗生素。一項 382 人的試驗發現，低風險的人在醫療院所直接吃藥測試，不比先做皮膚測試危險，兩組各只有 1 人在一小時內過敏。這要由醫師評估，不能自己在家試。"
+  src: [pen-rev, palace]
+- title: "康復後，心血管也要注意"
+  stage: clinical
+  text: "台灣 2025 年發表的全國研究追蹤一萬多名史蒂芬斯－強生症候群的倖存者，腦中風和缺血性心臟病的風險，約是年齡、性別和共病相近的人的 1.6 倍，第一年的心血管死亡風險最高。原因還不清楚，這種研究也不能證明因果。"
+  src: [tw-sjs-cv]
+genes:
+- symbol: HLA-B
+  text: "幫免疫系統分辨敵我的基因。15:02 和 58:01 兩種型別，分別和 carbamazepine、allopurinol 的嚴重反應有關。"
+  src: [hla-1502, hla-5801, mlg-sjs]
+- symbol: GNLY
+  text: "做出顆粒溶解素，是 T 細胞和自然殺手細胞用來殺死皮膚細胞的物質。"
+  src: [mlg-sjs]
+- symbol: TNF
+  text: "發炎訊號，病人水疱和血液裡的量偏高，是 etanercept 的靶點。"
+  src: [tnf-rct]
+trials:
+  cond: "Stevens-Johnson Syndrome"
+related: [anaphylaxis, urticaria, gout, epilepsy, trigeminal-neuralgia, burns, dry-eye, contact-dermatitis]
+glossary: [antibody, drug-injury-relief, control-group, side-effect, nhi-taiwan, non-inferiority, immune-system]
+plates: [immune-response]
+sources:
+  - key: mlp-drug
+    title: 'Drug allergies（Medical Encyclopedia）'
+    publisher: 'MedlinePlus，美國國家醫學圖書館（NLM）'
+    url: 'https://medlineplus.gov/ency/article/000819.htm'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mlg-sjs
+    title: 'Stevens-Johnson syndrome/toxic epidermal necrolysis'
+    publisher: '美國國家醫學圖書館（MedlinePlus Genetics）'
+    url: 'https://medlineplus.gov/genetics/condition/stevens-johnson-syndrome-toxic-epidermal-necrolysis/'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: dn-dress
+    title: 'Drug hypersensitivity syndrome'
+    publisher: 'DermNet'
+    url: 'https://dermnetnz.org/topics/drug-hypersensitivity-syndrome'
+    type: association
+    lang: en
+    accessed: '2026-12-25'
+  - key: mohw-drug
+    title: '「疹、破、痛、紅、腫、燒」—認識藥品過敏的前兆'
+    publisher: '衛生福利部食品藥物管理署'
+    url: 'https://www.mohw.gov.tw/cp-16-80885-1.html'
+    type: government
+    lang: zh-TW
+    published: '2024-12-18'
+    accessed: '2026-12-25'
+  - key: hla-1502
+    title: 'Carbamazepine-induced toxic effects and HLA-B*1502 screening in Taiwan'
+    publisher: 'The New England Journal of Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/21428768/'
+    type: paper
+    lang: en
+    published: '2011-03-24'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: hla-5801
+    title: 'Use of HLA-B*58:01 genotyping to prevent allopurinol induced severe cutaneous adverse reactions in Taiwan: national prospective cohort study'
+    publisher: 'BMJ'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/26399967/'
+    type: paper
+    lang: en
+    published: '2015-09-23'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: nhs-sjs
+    title: 'Stevens-Johnson syndrome'
+    publisher: '英國國民保健署（NHS）'
+    url: 'https://www.nhs.uk/conditions/stevens-johnson-syndrome/'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mlp-ana
+    title: 'Anaphylaxis'
+    publisher: 'MedlinePlus，美國國家醫學圖書館（NLM）'
+    url: 'https://medlineplus.gov/anaphylaxis.html'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: palace
+    title: 'Efficacy of a Clinical Decision Rule to Enable Direct Oral Challenge in Patients With Low-Risk Penicillin Allergy: The PALACE Randomized Clinical Trial'
+    publisher: 'JAMA Internal Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/37459086/'
+    type: paper
+    lang: en
+    published: '2023-09-01'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: nhi-cbz
+    title: '藥品給付規定 1.3.2.6 Carbamazepine（健保署 2026-11-23 版）'
+    publisher: '衛生福利部中央健康保險署條文，成大醫院血液科網站轉載'
+    url: 'https://nhi.hematology.tw/d/1.3.2.6'
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: tw-sjs
+    title: 'Lifetime risk, life expectancy, loss-of-life expectancy and lifetime healthcare expenditure for Stevens-Johnson syndrome/toxic epidermal necrolysis in Taiwan: follow-up of a nationwide cohort from 2008 to 2019'
+    publisher: 'The British Journal of Dermatology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/37427802/'
+    type: paper
+    lang: en
+    published: '2023-10-25'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: tdrf
+    title: '歷年（88年至115年11月）藥害救濟統計資料'
+    publisher: '財團法人藥害救濟基金會'
+    url: 'https://www.tdrf.org.tw/wp-content/uploads/2026/12/2026Nov-TDRF-monthly-report1-406.pdf'
+    type: government
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+  - key: tw-eye
+    title: 'Clinical Aspects of Stevens-Johnson Syndrome/Toxic Epidermal Necrolysis With Severe Ocular Complications in Taiwan'
+    publisher: 'Frontiers in Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/34055837/'
+    type: paper
+    lang: en
+    published: '2021-05-12'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: en-meta
+    title: 'Systemic immunomodulating therapies for epidermal necrolysis (Stevens-Johnson syndrome/toxic epidermal necrolysis): A systematic review and meta-analysis'
+    publisher: 'Journal der Deutschen Dermatologischen Gesellschaft'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/40905522/'
+    type: paper
+    lang: en
+    published: '2025-09-04'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: mlp-epi
+    title: 'Epinephrine Injection'
+    publisher: 'MedlinePlus，美國國家醫學圖書館（NLM）'
+    url: 'https://medlineplus.gov/druginfo/meds/a603002.html'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tnf-rct
+    title: 'Randomized, controlled trial of TNF-α antagonist in CTL-mediated severe cutaneous adverse reactions'
+    publisher: 'The Journal of Clinical Investigation'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/29400697/'
+    type: paper
+    lang: en
+    published: '2018-02-05'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: tfda
+    title: '全部藥品許可證資料集（資料集 9122）'
+    publisher: '衛生福利部食品藥物管理署'
+    url: 'https://data.gov.tw/dataset/9122'
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: '依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。'
+  - key: jaki
+    title: 'Spatial proteomics identifies JAKi as treatment for a lethal skin disease'
+    publisher: 'Nature'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/39415009/'
+    type: paper
+    lang: en
+    published: '2024-10-16'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: ct-tofa
+    title: 'tofacitinib 用於史蒂芬斯－強生症候群的試驗（林口長庚，含結果）（NCT06474078）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT06474078'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: ct-nat
+    title: 'NATIENS：etanercept 與支持性照護比較的三期試驗（NCT02987257）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT02987257'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: pen-rev
+    title: 'Penicillin Allergy Delabeling: Bridging the Evidence-Practice Gap in Antimicrobial Stewardship'
+    publisher: 'Journal of General Internal Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42711510/'
+    type: paper
+    lang: en
+    published: '2026-09-08'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: tw-sjs-cv
+    title: 'Risk of Cardiovascular Morbidity and Mortality in Stevens-Johnson Syndrome/Toxic Epidermal Necrolysis Survivors'
+    publisher: 'JAMA Dermatology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/39969876/'
+    type: paper
+    lang: en
+    published: '2025-04-01'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-22
+  checkedBy: disease-checker-v
+  checkedOn: "2026-12-25"
+  notes: "逐句核對來源、試驗登錄、健保條文、藥害救濟月報與許可證；分開寫兩項基因篩檢研究的結果，補上 etanercept 死亡率分析的限制"

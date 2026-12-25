@@ -1,0 +1,358 @@
+kind: disease
+nameZh: 過敏性鼻炎
+nameEn: Allergic rhinitis
+aliases: [鼻過敏, 花粉熱, 花粉症, 乾草熱]
+group: allergy
+depth: full
+codes:
+  icd10: [J30]
+spot: m-head-nose
+oneLiner: "鼻子把塵蟎、花粉當成敵人，一直打噴嚏、流鼻水、鼻塞"
+summary: "過敏性鼻炎是免疫系統對塵蟎、花粉、黴菌或動物皮屑反應過度，讓鼻子癢、打噴嚏、流鼻水、鼻塞。它不是感冒，不會傳染，卻會影響睡眠、上課和工作。台北 2026 年發表的調查裡，大約一半的學童和青少年過去一年有鼻炎症狀。治療以類固醇鼻噴劑為主，塵蟎過敏的人還可以考慮減敏治療。"
+mechanism:
+  text: "第一次接觸塵蟎或花粉時，免疫系統會做出專門對付它的 IgE 抗體。之後再吸到，身體就放出組織胺等物質，很快讓鼻子發癢、打噴嚏、流鼻水；鼻黏膜腫起來，之後才出現鼻塞。"
+  src: [mlg-asthma, mlp-allergy, mlp-ar]
+types:
+- name: "常年性"
+  nameEn: Perennial
+  text: "一年到頭都有症狀，常見的過敏原是塵蟎、黴菌和寵物。台灣過敏的孩子以塵蟎為主。"
+  src: [afp-ar, mlp-ar, tw-mast]
+- name: "季節性（花粉熱）"
+  nameEn: Seasonal
+  text: "固定在某些季節發作，由樹木、草和雜草的花粉引起。靠風吹散的花粉才會造成，漂亮的花靠昆蟲傳粉，通常不是原因。"
+  src: [mlp-ar, afp-ar]
+- name: "非過敏性鼻炎"
+  nameEn: Non-allergic rhinitis
+  text: "症狀很像，但由感冒、冷熱變化或溼度引起，驗不到過敏原，治療方向也不同。"
+  src: [nhs-ar]
+causes:
+- text: "過敏原主要是塵蟎、花粉、黴菌、貓狗皮屑，職場上的木屑、麵粉和乳膠也可能引起。"
+  src: [nhs-ar, mlp-ar]
+- text: "體質會遺傳。爸媽都有過敏時，孩子得到的機會更高。歐洲血統的大型研究找到 41 個相關的基因位置，多半和免疫系統有關。"
+  src: [mlp-ar, gwas-ar]
+- text: "環境也有影響。台北的調查發現，交通等環境因素和小時候的接觸，與醫師診斷的過敏性鼻炎有關。這種研究只能看出關聯，不能證明是原因。"
+  src: [gan-ar]
+- text: "它常和其他過敏一起出現。有些孩子先有異位性皮膚炎，再來是食物過敏、鼻炎，最後是氣喘，但不是每個人都會走完這條路。"
+  src: [mlg-asthma]
+signs:
+- text: "剛接觸過敏原時，鼻子、眼睛和喉嚨發癢，打噴嚏、流清鼻水、流眼淚。"
+  src: [mlp-ar]
+- text: "接著是鼻塞、咳嗽、耳朵悶、嗅覺變差、黑眼圈、疲倦和煩躁。鼻塞嚴重時會睡不好，影響白天的表現。"
+  src: [mlp-ar, nhs-ar]
+- text: "如果同時喘、呼吸有咻咻聲，可能合併氣喘，要請醫師檢查。美國的資料顯示，大約每 10 位鼻過敏的人有 1 位會得氣喘。"
+  src: [afp-ar, mlp-allergy]
+detection:
+- text: "醫師主要靠問診和看鼻腔來診斷：症狀在什麼季節、什麼地方出現，家裡有沒有寵物。過敏的鼻黏膜通常蒼白、腫脹，鼻水是清的。"
+  src: [afp-ar, mlp-ar]
+- text: "用藥效果不好、診斷不確定，或準備做減敏治療時，才需要驗過敏原。方法有皮膚測試，和抽血驗 IgE 抗體。"
+  src: [afp-ar, mlp-ar]
+- text: "抽血驗到抗體，不代表一定會發病，數字高低也看不出會多嚴重，所以報告要和實際症狀一起看。"
+  src: [mlp-ige, afp-ar]
+numbers:
+- label: "台北 13–14 歲學生過去一年有鼻炎症狀的比例"
+  value: "52.1%"
+  asOf: "2026-11"
+  src: gan-ar
+  basis: study
+  note: "論文發表年月；問卷調查 3,474 人，指沒有感冒時的鼻子症狀，不是醫師確診"
+- label: "台北 6–7 歲學童過去一年有鼻炎症狀的比例"
+  value: "47.2%"
+  asOf: "2026-11"
+  src: gan-ar
+  basis: study
+  note: "同一項調查，3,036 人；比 1995 年和 2001 年的調查都高"
+- label: "台灣 8 年間因過敏性鼻炎就醫的人口比例"
+  value: "26.3%"
+  asOf: "2007"
+  src: tw-atopy
+  basis: study
+  note: "2000–2007 年健保資料，約 100 萬人的抽樣，兒童和青少年比例更高"
+care:
+- when: "找出並減少過敏原"
+  text: "寢具常用熱水洗、家裡保持乾燥通風、寵物不進臥室，都可以減少接觸。不過每種做法的效果不一，例如 2023 年一篇美國的整理認為，高效濾網（HEPA）對減輕過敏症狀沒有幫助。"
+  src: [nhs-ar, afp-ar]
+- when: "症狀輕、偶爾發作"
+  text: "用生理食鹽水沖洗鼻腔，或在需要時用第二代抗組織胺。沖鼻的水要用蒸餾水或煮沸放涼的水。"
+  src: [mlp-ar, mlp-hayfever]
+- when: "常發作或影響睡眠、上課"
+  text: "類固醇鼻噴劑是第一線。2025 年發表的國際指引進一步傾向建議，類固醇加抗組織胺的複方鼻噴劑優先於只用其中一種。口服藥裡，抗組織胺優先於白三烯素抑制劑。"
+  src: [afp-ar, aria-1, aria-2]
+- when: "藥物控制不好、過敏原明確"
+  text: "可以和醫師討論減敏治療。它是唯一可能改變過敏體質的治療，但要持續好幾年才看得出長期效果。"
+  src: [slit-rev, afp-ar]
+treatments:
+- kind: drug
+  title: "類固醇鼻噴劑"
+  text: "直接在鼻黏膜消炎，對鼻塞也有效，持續使用效果最好，一般對成人和兒童都安全。"
+  src: [mlp-ar, afp-ar]
+- kind: drug
+  title: "抗組織胺"
+  text: "擋住組織胺，減少癢、噴嚏和流鼻水，有口服、鼻噴和眼藥水。2026 年整理 74 項成人試驗的分析發現，各種第二代藥的效果和安全性差別不大，但多數比較的證據品質偏低。有些藥會讓人想睡，用了不要開車。"
+  src: [oah-nma, mlp-ar]
+- kind: drug
+  title: "複方鼻噴劑"
+  text: "一瓶同時有類固醇和抗組織胺（fluticasone 加 azelastine）。台灣核准用於 6 歲以上兒童和成人的中度到重度過敏性鼻炎。"
+  src: [aria-1, tfda]
+- kind: drug
+  title: "去鼻塞劑"
+  text: "讓鼻黏膜的血管收縮，很快就通，但只適合短期用。連續用太多天，鼻塞反而會更嚴重。"
+  src: [mlp-ar, nhs-ar]
+- kind: drug
+  title: "白三烯素抑制劑"
+  text: "口服藥，擋住另一種引起症狀的物質。有些人會焦慮或憂鬱，效果也不比抗組織胺好，所以新指引把它排在後面。"
+  src: [mlp-ar, aria-2]
+- kind: immuno
+  title: "減敏治療"
+  text: "給身體少量的過敏原，讓它慢慢習慣，有打針和舌下錠兩種。塵蟎舌下錠在 5 到 11 歲孩子的三期試驗收 1,460 人，約一年後，症狀和用藥的總分比安慰劑組少 22%。副作用較多，多半輕到中度，2.5% 的人因此停藥。"
+  src: [mlp-ar, mt12]
+- kind: surgery
+  title: "鼻後神經手術"
+  text: "藥物都沒效的少數人，可以切斷或用射頻處理鼻腔後方的神經，減少流鼻水。一項 174 人的隨機試驗比較兩種做法，兩年後都有約 85% 的人明顯改善，但試驗沒有不治療的對照組。"
+  src: [pnn]
+taiwan:
+- text: "塵蟎舌下錠「阿克立」在台灣 2018 年核准，用於 5 到 65 歲、由塵蟎引起的過敏性鼻炎。"
+  src: [tfda]
+- text: "抗組織胺和類固醇鼻噴劑有很多種許可證，部分鼻噴劑列為指示藥，但許可證寫明要「已經醫師診斷」的人才適用。2026 年 11 月版的健保藥品給付規定，查不到專門針對過敏性鼻炎的條文。"
+  src: [tfda, nhi-ar]
+- text: "一項比較 217 名日本孩子和 166 名台灣孩子的研究發現，兩地的過敏原不一樣。同一套檢驗裡，以塵蟎為主的類型在台灣占一半，在日本只有 6.9%。日本孩子常對多種吸入性過敏原過敏，柳杉花粉是其中之一。"
+  src: [tw-mast]
+research:
+- title: "生物製劑開始用在鼻過敏"
+  stage: new
+  text: "stapokibart 是擋住 IL-4 和 IL-13 訊號的抗體，2025 年 2 月在中國核准用於季節性過敏性鼻炎。三期試驗收了 108 名嗜伊紅性白血球（一種和過敏有關的白血球）偏高的成人，把它加在原本的治療上，2 週內每天鼻症狀的總分比安慰劑組多降 1.3 分，副作用比例相近。日本則核准 omalizumab 用於嚴重的花粉症。兩者在台灣都未核准用於鼻過敏。"
+  src: [stapo, stapo-app, bio-ar, tfda]
+- title: "常年性鼻炎也在試抗體"
+  stage: phase3
+  text: "lebrikizumab 擋住 IL-13，原本用於異位性皮膚炎。它的三期試驗約收 450 名常年性過敏性鼻炎的成人，加在類固醇鼻噴劑上和安慰劑比較，還沒有結果。台灣未核准這個用途。"
+  src: [ct-leb, tfda]
+- title: "直接攔截貓過敏原"
+  stage: phase3
+  text: "兩種抗體會先抓住貓過敏原 Fel d 1，讓它碰不到免疫系統。第一次三期試驗收 446 人，因為療效不足在 2023 年停止。研發公司改成先看眼睛的過敏症狀，2026 年 7 月開始新的三期試驗，預計收 570 人。這個例子說明，想法合理不代表一定有效。"
+  src: [ct-cat1, ct-cat2]
+- title: "更新的國際指引"
+  stage: practice
+  text: "ARIA 2024–2025 版納入手機 App 收集的病人紀錄，重新比較各種鼻噴劑和口服藥。它建議先用鼻噴劑而不是口服藥，並且不建議在抗組織胺之外再加白三烯素抑制劑。"
+  src: [aria-1, aria-2]
+trials:
+  cond: "Allergic Rhinitis"
+companies: [eli-lilly, regeneron]
+related: [asthma, atopic-dermatitis, conjunctivitis, sinusitis-nasal-polyps, food-allergy, sleep-apnea, urticaria, eosinophilic-esophagitis]
+glossary: [antibody, placebo, control-group, phase-3, immune-system, tfda, nhi-taiwan]
+plates: [immune-response]
+sources:
+  - key: mlg-asthma
+    title: 'Allergic asthma（IgE 抗體與過敏進行曲）'
+    publisher: '美國國家醫學圖書館（MedlinePlus Genetics）'
+    url: 'https://medlineplus.gov/genetics/condition/allergic-asthma/'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mlp-allergy
+    title: 'Allergies（Medical Encyclopedia）'
+    publisher: 'MedlinePlus，美國國家醫學圖書館（NLM）'
+    url: 'https://medlineplus.gov/ency/article/000812.htm'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mlp-ar
+    title: 'Allergic rhinitis（Medical Encyclopedia）'
+    publisher: 'MedlinePlus，美國國家醫學圖書館（NLM）'
+    url: 'https://medlineplus.gov/ency/article/000813.htm'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: afp-ar
+    title: 'Allergic Rhinitis: Rapid Evidence Review'
+    publisher: 'American Family Physician'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/37192071/'
+    type: paper
+    lang: en
+    published: '2023-05'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: tw-mast
+    title: 'Distinct regional allergen sensitization patterns in pediatric populations: A comparative latent class analysis of multiple antigen simultaneous test-derived sensitization profiles in Japan and Taiwan'
+    publisher: 'Asia Pacific Allergy'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/41346459/'
+    type: paper
+    lang: en
+    published: '2025-12-02'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: nhs-ar
+    title: 'Allergic rhinitis'
+    publisher: '英國國民保健署（NHS）'
+    url: 'https://www.nhs.uk/conditions/allergic-rhinitis/'
+    type: government
+    lang: en
+    published: '2026-01-08'
+    accessed: '2026-12-25'
+  - key: gwas-ar
+    title: 'Genome-wide association and HLA fine-mapping studies identify risk loci and genetic pathways underlying allergic rhinitis'
+    publisher: 'Nature Genetics'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/30013184/'
+    type: paper
+    lang: en
+    published: '2018-07-16'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: gan-ar
+    title: 'Prevalence, severity, and associated factors of allergic rhinitis among children and adolescents in Taiwan: A Global Asthma Network Phase I study'
+    publisher: 'Pediatrics and Neonatology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/43154977/'
+    type: paper
+    lang: en
+    published: '2026-11-21'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: mlp-ige
+    title: 'Allergy Blood Test'
+    publisher: 'MedlinePlus，美國國家醫學圖書館（NLM）'
+    url: 'https://medlineplus.gov/lab-tests/allergy-blood-test/'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw-atopy
+    title: 'Prevalence of atopic dermatitis, allergic rhinitis and asthma in Taiwan: a national study 2000 to 2007'
+    publisher: 'Acta Dermato-Venereologica'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/21057741/'
+    type: paper
+    lang: en
+    published: '2010-11'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: mlp-hayfever
+    title: 'Hay Fever'
+    publisher: 'MedlinePlus，美國國家醫學圖書館（NLM）'
+    url: 'https://medlineplus.gov/hayfever.html'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: aria-1
+    title: 'Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines-2024-2025 Revision: Part I-Guidelines on Intranasal Treatments'
+    publisher: 'Allergy'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/41324154/'
+    type: paper
+    lang: en
+    published: '2025-12-01'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: aria-2
+    title: 'Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines-2024-2025 Revision: Part II-Guidelines on Oral and Ocular Treatments'
+    publisher: 'Allergy'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/41877472/'
+    type: paper
+    lang: en
+    published: '2026-03-24'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: slit-rev
+    title: 'Sublingual allergen immunotherapy: evidence from randomized trials, real-world studies and meta-analyses'
+    publisher: 'Frontiers in Allergy'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42807698/'
+    type: paper
+    lang: en
+    published: '2026-09-14'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: oah-nma
+    title: 'Efficacy and Safety of Oral Antihistamines for Allergic Rhinitis: Network Meta-Analysis'
+    publisher: 'The Journal of Allergy and Clinical Immunology: In Practice'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/41707943/'
+    type: paper
+    lang: en
+    published: '2026-02-16'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: tfda
+    title: '全部藥品許可證資料集（資料集 9122）'
+    publisher: '衛生福利部食品藥物管理署'
+    url: 'https://data.gov.tw/dataset/9122'
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: '依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。'
+  - key: mt12
+    title: 'Efficacy and safety of SQ house dust mite sublingual immunotherapy-tablet (12 SQ-HDM) in children with allergic rhinitis/rhinoconjunctivitis with or without asthma (MT-12): a randomised, double-blind, placebo-controlled, phase III trial'
+    publisher: 'The Lancet Regional Health – Europe'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/39678704/'
+    type: paper
+    lang: en
+    published: '2024-11-26'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: pnn
+    title: 'Endoscopic Posterior Nasal Neurectomy Versus Radiofrequency Ablation in Refractory Allergic Rhinitis: A 2-Year Randomized Controlled Trial of Clinical Outcomes and Immunomodulatory Responses'
+    publisher: 'International Forum of Allergy & Rhinology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/41782494/'
+    type: paper
+    lang: en
+    published: '2026-03-05'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: nhi-ar
+    title: '藥品給付規定全文搜尋「過敏性鼻炎」，0 筆（健保署 2026-11-23 版）'
+    publisher: '衛生福利部中央健康保險署條文，成大醫院血液科網站轉載'
+    url: 'https://nhi.hematology.tw/search?q=%E9%81%8E%E6%95%8F%E6%80%A7%E9%BC%BB%E7%82%8E'
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: stapo
+    title: 'Stapokibart for moderate-to-severe seasonal allergic rhinitis: a randomized phase 3 trial'
+    publisher: 'Nature Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/40186079/'
+    type: paper
+    lang: en
+    published: '2025-04-04'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: stapo-app
+    title: 'Stapokibart: First Approval'
+    publisher: 'Drugs'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/40095376/'
+    type: paper
+    lang: en
+    published: '2025-03-17'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: bio-ar
+    title: 'Chinese Position Paper on Biologic Therapy for Allergic Rhinitis'
+    publisher: 'Allergy'
+    url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13139808/'
+    type: paper
+    lang: en
+    published: '2026-03-23'
+    accessed: '2026-12-25'
+    note: '讀取的是全文。'
+  - key: ct-leb
+    title: 'PREPARED-1：lebrikizumab 用於常年性過敏性鼻炎（NCT06339008）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT06339008'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: ct-cat1
+    title: 'REGN1908-1909 用於貓過敏的三期試驗（NCT04981717）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT04981717'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+    note: '因療效不足提前停止。'
+  - key: ct-cat2
+    title: '貓過敏原抗體用於貓過敏結膜炎的三期試驗（NCT07675811）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT07675811'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-22
+  checkedBy: disease-checker-v
+  checkedOn: "2026-12-25"
+  notes: "逐句核對來源、許可證適應症與健保給付規定（過敏性鼻炎 0 筆）；依指引摘要改寫複方鼻噴劑的建議，補上抗組織胺比較的證據品質"

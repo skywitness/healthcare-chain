@@ -1,0 +1,218 @@
+kind: disease
+nameZh: 雷伯氏遺傳性視神經病變
+nameEn: Leber hereditary optic neuropathy
+aliases: [LHON, 雷伯氏視神經病變, 萊伯遺傳性視神經病變]
+group: eye
+depth: short
+codes:
+  icd10: [H47.22]
+  orpha: [104]
+spot: m-head-eyes
+picture: eye-socket
+oneLiner: "粒線體基因出錯，年輕人的中央視力在幾週內快速變差"
+summary: "這是從媽媽那邊傳下來的眼病，和細胞裡製造能量的粒線體有關。多半在十幾到二十幾歲發病，一眼先看不清楚，幾週到幾個月後另一眼也跟著變差，通常不會痛。男性發病的機會是女性的四到五倍。帶有這種基因變化的人，多數一輩子都不會發病。台灣列為罕見疾病，有一種口服藥有健保給付。"
+mechanism:
+  text: "粒線體是細胞的發電廠，有自己的一小段 DNA。LHON 病人的這段 DNA 出錯，發電的零件做不好，把影像從眼睛送到大腦的視神經細胞就受傷、死亡。為什麼偏偏傷到視神經，還不清楚。"
+  src: [mlg-lhon]
+types:
+- name: "典型 LHON"
+  text: "只影響視力，中央視力和辨色力變差，占大多數。"
+  src: [mlg-lhon]
+- name: "LHON plus"
+  text: "少數家族還會有顫抖、動作障礙、心臟傳導異常，或類似多發性硬化症的症狀。"
+  src: [mlg-lhon]
+causes:
+- text: "粒線體只由卵子傳給下一代，所以媽媽會把變化傳給每個孩子，爸爸不會傳。大約六成的家庭，媽媽那邊有人也曾失去視力。"
+  src: [mlg-lhon, gr-lhon]
+- text: "帶有變化的男性超過一半、女性超過 85% 不會發病。一項 402 人的研究發現，抽菸和發病明顯有關，雖然各研究的結果不完全一致，學界仍強烈建議帶有變化的人不要抽菸、少喝酒。"
+  src: [mlg-lhon, lhon-smoke, gr-lhon]
+signs:
+- text: "正中央看不清楚、顏色變淡，影響看書和認臉，通常不痛。可能一眼先開始，也可能兩眼同時。少數人之後視力會慢慢恢復一些，多數人的損害是永久的。"
+  src: [mlg-lhon, gr-lhon]
+detection:
+- text: "醫師看眼底和視野，再抽血驗粒線體 DNA。三個最常見的變化是 m.11778G>A、m.3460G>A 和 m.14484T>C，有症狀又驗到其中一個，就能確診。"
+  src: [gr-lhon, nhi-ide, tw-hon]
+numbers:
+- label: "台灣通報的 LHON 病人"
+  value: "32 人"
+  asOf: "2026-10"
+  src: hpa-rare
+  basis: official
+  note: "國健署罕見疾病通報累計個案數"
+- label: "英格蘭東北部和芬蘭的盛行率"
+  value: "每 3 萬到 5 萬人 1 人"
+  asOf: "2026"
+  src: mlg-lhon
+  basis: official
+  note: "多數國家沒有可靠的數字"
+care:
+- when: "已經發病"
+  text: "以放大鏡等輔具、生活和工作的復健為主。idebenone 對部分病人有幫助，發病一年內開始治療的人比較明顯。"
+  src: [gr-lhon]
+treatments:
+- kind: drug
+  title: "idebenone（口服）"
+  text: "幫助粒線體供應能量。85 人、24 週的試驗中，主要指標沒有比安慰劑好，但兩眼視力差距大的人似乎有幫助。後來 199 人的研究和過去沒治療的病人比，結果較好，但沒有隨機分組。常見鼻咽炎、咳嗽和腹瀉。歐盟以特殊情況核准，台灣 2025 年 6 月核准。"
+  src: [rhodos, leros, ema-raxone, tfda]
+- kind: supportive
+  title: "視覺輔具與復健"
+  text: "放大輔具、職能復健和社會福利資源，幫病人維持讀書、工作和生活。"
+  src: [gr-lhon]
+taiwan:
+- text: "idebenone（利柏瑞）從 2025 年 6 月起有健保給付，限 12 歲以上、經國健署認定、驗到致病基因變化，而且視力和視野檢查已有異常的病人。最近發病的那隻眼睛要在一年內，並先通過事前審查。"
+  src: [nhi-ide, tfda]
+research:
+- title: "打進眼球的基因治療"
+  stage: phase3
+  text: "lenadogene nolparvovec 用病毒載體把正常的 ND4 基因送進眼睛。三期試驗收 98 人，台灣也有參加。每個人先發病的眼睛打藥，另一眼隨機打藥或安慰劑。1.5 年時，主要指標沒有達標：另一眼打藥或打安慰劑，視力變化沒有顯著差別。2026 年 12 月發表的五年結果，雙眼打藥的人 75% 至少一眼明顯恢復，只打一眼的是 60%，但兩組都有打藥，沒有完全沒治療的人可以比。約四分之三的眼睛會發炎，多半輕微。台灣未核准。"
+  src: [reflect, reflect5, ct-reflect, len-safe, tfda]
+- title: "中國的 ND4 基因治療"
+  stage: phase3
+  text: "NR082 用類似的方法，三期試驗在中國收了 95 人，全都發病超過 6 個月，和假注射比較，還沒有公布結果。台灣未核准。"
+  src: [ct-nr082, tfda]
+genes:
+- symbol: MT-ND4
+  text: "m.11778G>A 就在這個粒線體基因上，是全球最常見的致病變化。"
+  src: [reflect]
+- symbol: MT-ND1
+  text: "另一個常見的致病位置，幫粒線體把食物變成能量。"
+  src: [mlg-lhon]
+trials:
+  cond: "Leber Hereditary Optic Neuropathy"
+related: [mitochondrial-disease, retinitis-pigmentosa, multiple-sclerosis, nmosd, glaucoma]
+glossary: [gene-therapy, dna, mutation, placebo, prior-authorization]
+plates: [inheritance]
+sources:
+  - key: mlg-lhon
+    title: 'Leber hereditary optic neuropathy'
+    publisher: '美國國家醫學圖書館（MedlinePlus Genetics）'
+    url: 'https://medlineplus.gov/genetics/condition/leber-hereditary-optic-neuropathy/'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: gr-lhon
+    title: 'Leber Hereditary Optic Neuropathy（GeneReviews）'
+    publisher: '華盛頓大學 GeneReviews，美國國家醫學圖書館收錄'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/20301353/'
+    type: paper
+    lang: en
+    accessed: '2026-12-25'
+    note: '讀取的是章節摘要。'
+  - key: lhon-smoke
+    title: 'Gene-environment interactions in Leber hereditary optic neuropathy'
+    publisher: 'Brain'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/19525327/'
+    type: paper
+    lang: en
+    published: '2009-06-12'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: nhi-ide
+    title: '藥品給付規定 14.9.8 Idebenone（健保署 2026-11-23 版）'
+    publisher: '衛生福利部中央健康保險署條文，成大醫院血液科網站轉載'
+    url: 'https://nhi.hematology.tw/d/14.9.8'
+    type: law
+    lang: zh-TW
+    published: '2025-06-01'
+    accessed: '2026-12-25'
+  - key: tw-hon
+    title: 'Genetic Spectrum and Characteristics of Hereditary Optic Neuropathy in Taiwan'
+    publisher: 'Genes'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/34573359/'
+    type: paper
+    lang: en
+    published: '2021-08-31'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: hpa-rare
+    title: '115 年 10 月罕見疾病通報個案統計表'
+    publisher: '衛生福利部國民健康署'
+    url: 'https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531'
+    type: government
+    lang: zh-TW
+    published: '2026-11-30'
+    accessed: '2026-12-25'
+    note: '個案數至 2026-10-31，死亡數至 2026-06-30。'
+  - key: rhodos
+    title: 'A randomized placebo-controlled trial of idebenone in Leber''s hereditary optic neuropathy'
+    publisher: 'Brain'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/21788663/'
+    type: paper
+    lang: en
+    published: '2011-07-25'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: leros
+    title: 'Therapeutic benefit of idebenone in patients with Leber hereditary optic neuropathy: The LEROS nonrandomized controlled trial'
+    publisher: 'Cell Reports Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/38428428/'
+    type: paper
+    lang: en
+    published: '2024-02-29'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: ema-raxone
+    title: 'Raxone（idebenone）EPAR'
+    publisher: '歐洲藥品管理局（EMA）'
+    url: 'https://www.ema.europa.eu/en/medicines/human/EPAR/raxone'
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: tfda
+    title: '全部藥品許可證資料集（資料集 9122）'
+    publisher: '衛生福利部食品藥物管理署'
+    url: 'https://data.gov.tw/dataset/9122'
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: '依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。'
+  - key: reflect
+    title: 'Randomized trial of bilateral gene therapy injection for m.11778G>A MT-ND4 Leber optic neuropathy'
+    publisher: 'Brain'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/36350566/'
+    type: paper
+    lang: en
+    published: '2023-04-19'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: reflect5
+    title: 'Five-year benefit of bilateral lenadogene nolparvovec gene therapy for Leber hereditary optic neuropathy'
+    publisher: 'Brain'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/43193120/'
+    type: paper
+    lang: en
+    published: '2026-12-15'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: ct-reflect
+    title: 'REFLECT：lenadogene nolparvovec 雙眼注射的三期試驗（NCT03293524）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT03293524'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: len-safe
+    title: 'Safety of Lenadogene Nolparvovec Gene Therapy Over 5 Years in 189 Patients With Leber Hereditary Optic Neuropathy'
+    publisher: 'American Journal of Ophthalmology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/36496192/'
+    type: paper
+    lang: en
+    published: '2022-12-08'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: ct-nr082
+    title: 'NR082（rAAV2-ND4）用於 LHON 的三期試驗（NCT07406854）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT07406854'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-22
+  checkedBy: disease-checker-v
+  checkedOn: "2026-12-25"
+  notes: "逐句核對來源、健保條文與國健署罕見疾病統計表原檔（32 人）；補上發病一年內的給付條件與基因治療三期沒有達到主要指標"

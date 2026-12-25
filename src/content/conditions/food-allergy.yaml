@@ -1,0 +1,408 @@
+kind: disease
+nameZh: 食物過敏
+nameEn: Food allergy
+aliases: [海鮮過敏, 花生過敏]
+group: allergy
+depth: full
+codes:
+  icd10: [T78.0, T78.1, Z91.01]
+spot: m-head-mouth
+oneLiner: "免疫系統把食物當成敵人，輕則起疹子，重則危及生命"
+summary: "食物過敏是免疫系統誤把某種食物當成敵人，吃下去幾分鐘到兩小時內就可能起疹子、嘴唇腫、嘔吐，嚴重時會呼吸困難、血壓下降。它和喝牛奶拉肚子這類「食物不耐」不同。台灣最常見的是蝦、蟹等海鮮，盛行率也在上升。目前沒有方法能完全治好，重點是避開、看標示，並知道嚴重反應要立刻撥 119。"
+mechanism:
+  text: "身體第一次碰到某種食物的蛋白質時，做出專門對付它的 IgE 抗體，這些抗體停在肥大細胞上等著。下次再吃到，肥大細胞就放出組織胺等物質，皮膚、腸胃、氣管和血管同時起反應。這也是為什麼只吃一點點，也可能引起全身症狀。"
+  src: [mlg-asthma, mlp-food2, l-xolair]
+types:
+- name: "IgE 型"
+  text: "最典型，吃完很快發作，可能引起全身的嚴重過敏反應。"
+  src: [fa-peds, mlp-food]
+- name: "非 IgE 型與混合型"
+  text: "由免疫細胞直接引起，或兩種機制一起作用，有些人隔很久才出現症狀。例如嗜伊紅性食道炎，就可能和食物引起的過敏發炎有關。"
+  src: [fa-peds, nhs-food, mlp-eoe]
+- name: "口腔過敏症候群"
+  nameEn: Oral allergy syndrome
+  text: "對花粉過敏的人，吃到蛋白質長得像花粉的生鮮蔬果時，嘴巴和喉嚨會癢。煮熟後通常不會發作，很少引起嚴重反應。"
+  src: [mlp-food2, nhs-food]
+- name: "食物不耐（不是過敏）"
+  nameEn: Food intolerance
+  text: "例如乳糖不耐症，吃了脹氣、肚子痛或拉肚子。它和免疫系統無關，不會引起過敏性休克。"
+  src: [mlp-food, mlp-food2]
+causes:
+- text: "任何食物都可能引起。世界各地常見的有牛奶、蛋、花生、堅果、魚、甲殼類、小麥、大豆和芝麻。台灣以蝦、蟹最多，芒果也很常見。"
+  src: [mlp-food, tw-fa12]
+- text: "嬰兒時期有溼疹（異位性皮膚炎）的孩子風險最高。2026 年整理 190 項研究的分析，一歲前有溼疹的孩子，發生食物過敏的勝算約是其他孩子的 3.9 倍。"
+  src: [fa-risk]
+- text: "家人有食物過敏、太晚接觸某些食物也有關聯，例如滿一歲後才第一次吃花生。這些是統計上的關聯，不代表一定會發生。"
+  src: [fa-risk]
+- text: "台灣一項收 166 名孩子的研究發現，對塵蟎有過敏抗體的孩子，常常也有對螃蟹的抗體。但有抗體不等於吃了一定會發作。"
+  src: [tw-mast, mlp-ige]
+signs:
+- text: "通常在吃完幾分鐘到兩小時內出現：起疹子、皮膚發紅、嘴巴癢、嘴唇或眼皮腫、肚子絞痛、嘔吐、腹瀉、咳嗽。同一個人每次的反應可能不一樣。"
+  src: [mlp-food, mlp-food2]
+- text: "突然喘不過氣、喉嚨緊、說話沙啞、頭暈或昏倒，是過敏性休克的警訊，可能很快危及生命。要立刻撥 119 或送急診；症狀好轉也要去，因為幾小時後可能再發作。"
+  src: [mlp-food, mlp-ana, nhs-food]
+detection:
+- text: "最重要的是問清楚經過：吃了什麼、多久後發作、有什麼症狀。皮膚測試和抽血驗 IgE 是輔助，陽性不等於真的過敏，數字也看不出會多嚴重。"
+  src: [fa-peds, mlp-ige]
+- text: "最準確的是「食物激發試驗」：在醫療人員看著的情況下，從很少的量開始吃。它可能引發嚴重反應，只能在醫療院所做。"
+  src: [mlp-food, mlp-food2]
+- text: "不要在家自己試吃，或把懷疑的食物重新加回來測試。過度忌口也有代價，孩子可能營養不夠、心理壓力大，所以要先確定真的過敏。"
+  src: [mlp-food2, fa-peds]
+numbers:
+- label: "台北兒童與青少年的食物過敏盛行率"
+  value: "10.4%"
+  asOf: "2017"
+  src: tw-fa17
+  basis: study
+  note: "2004 年是 7.7%。問卷自填，兩個年齡層的學生和家長共 16,200 份"
+- label: "台北成人（學生家長）的食物過敏盛行率"
+  value: "12.5%"
+  asOf: "2017"
+  src: tw-fa17
+  basis: study
+  note: "2004 年是 6.4%。同一份問卷；有症狀的人裡，10% 曾經喘或呼吸急促，2.1% 曾昏倒或休克"
+- label: "台灣全國的食物過敏盛行率"
+  value: "6.95%"
+  asOf: "2012"
+  src: tw-fa12
+  basis: study
+  note: "全國問卷 30,018 人，再由醫師依描述篩選，所以比自填的數字低；發表年"
+care:
+- when: "平時"
+  text: "避開確定過敏的食物，買東西看標示，外食時先問清楚。孩子的過敏要讓學校和照顧的人知道，並和醫師寫好緊急時的處理計畫。"
+  src: [mlp-food2, mlp-ana]
+- when: "只有皮膚癢、起疹"
+  text: "醫師可能開抗組織胺減輕症狀。它不能阻止嚴重反應，所以要注意有沒有變嚴重，特別是呼吸。"
+  src: [mlp-food, mlp-food2]
+- when: "嚴重過敏反應"
+  text: "立刻撥 119。醫師開過腎上腺素注射筆的人，要照教過的方式馬上使用，不要等看看會不會好；用完仍然要送急診觀察。"
+  src: [mlp-ana, mlp-food2]
+- when: "孩子長大後"
+  text: "有些孩子會慢慢不再過敏，但能不能重新吃，要由醫師評估和安排測試。成人也可能突然開始過敏。"
+  src: [mlp-food, mlp-food2]
+treatments:
+- kind: lifestyle
+  title: "避開過敏的食物"
+  text: "目前唯一能確實預防反應的方法。要連加工食品裡的成分一起留意，台灣的包裝食品必須標示 11 類過敏原。"
+  src: [mlp-food, label-tw]
+- kind: drug
+  title: "腎上腺素"
+  text: "治療嚴重過敏反應的藥，能放鬆氣管、收縮血管。有風險的病人可由醫師開立自動注射筆，隨身帶著。美國 2024 年 8 月核准鼻噴劑型 neffy，台灣未核准。"
+  src: [mlp-epi, mlp-ana, tfda, fda-neffy]
+- kind: targeted
+  title: "omalizumab"
+  text: "抓住 IgE，提高引發反應的門檻。177 名兒童和青少年用藥 16 到 20 週後，67% 能吃下 600 毫克花生蛋白而沒有明顯反應，安慰劑組 7%。常見注射部位反應和發燒，少數人會過敏性休克。它不能取代忌口，也不能急救。美國 2024 年核准，台灣未核准這個用途。"
+  drugs: [omalizumab]
+  src: [ct-outm, l-xolair, fda-xolair, tfda]
+- kind: immuno
+  title: "口服減敏"
+  text: "在醫療監督下，從極少量開始吃過敏的食物，再慢慢加量，讓身體適應。過程中常有過敏反應，2026 年一項美國試驗裡，37% 的人因此用過腎上腺素。花生減敏產品 Palforzia 2020 年在美國核准，現在已退出美國市場。台灣沒有核准的食物減敏產品，自己嘗試很危險。"
+  src: [fda-palf, palf-out, outm2, mlp-food2, tfda]
+taiwan:
+- text: "2020 年 7 月起，包裝食品要標示 11 類過敏原：甲殼類、芒果、花生、牛奶或羊奶、蛋、堅果、芝麻、含麩質的穀物、大豆、魚類，以及使用亞硫酸鹽的食品。食藥署參考台灣人過敏的調查，把芒果也列進去。"
+  src: [label-tw]
+- text: "台灣有成人和兒童用的腎上腺素自動注射筆（艾筆）許可證。許可證寫明，它只用於緊急處理，不能取代後續的醫療。"
+  src: [tfda]
+- text: "omalizumab 在台灣核准用於氣喘和慢性蕁麻疹等，沒有食物過敏；健保的給付條文也只列出嚴重的過敏性氣喘。"
+  src: [tfda, nhi-xolair]
+research:
+- title: "早點吃，反而比較不過敏"
+  stage: practice
+  text: "過去叫嬰兒避開花生，2015 年的 LEAP 試驗推翻了這個想法。640 名高風險嬰兒中，原本測試陰性的，持續吃花生的孩子到 5 歲只有 1.9% 過敏，避開的有 13.7%。美國改了指引後，一項病歷研究顯示，3 歲以下孩子的花生過敏從 0.79% 降到 0.45%。這是預防的研究，不是治療；有嚴重溼疹或可能已經過敏的嬰兒要先給兒科醫師評估，不要自己在家試。"
+  src: [leap, us-decline]
+- title: "打針比口服減敏更撐得住"
+  stage: phase3
+  text: "2026 年一項試驗收 117 名對花生和至少兩種食物過敏的人，隨機分兩組。兩組前 16 週都打 omalizumab，之後一組繼續打，另一組只靠口服減敏（第 8 週開始吃）。能吃下三種食物達標的，omalizumab 組 36%，口服減敏組 19%。差別主要來自口服組有一半的人沒做完；他們 31% 出現嚴重不良事件，omalizumab 組沒有。"
+  src: [outm2]
+- title: "貼在背上的花生貼片"
+  stage: review
+  text: "把極少量花生蛋白貼在皮膚上，讓身體慢慢習慣。三期試驗收 654 名 4 到 7 歲的孩子，一年後耐受量明顯提高的有 46.6%，安慰劑貼片 14.8%。多數人貼的地方會紅、會癢。美國 2026 年 11 月受理審查，預計 2027 年 9 月決定，台灣未核准。"
+  src: [ct-vitesse, dbv-bla, tfda]
+- title: "口服藥 remibrutinib"
+  stage: phase3
+  text: "它擋住肥大細胞裡的 BTK 酵素，台灣 2026 年 10 月核准用於慢性蕁麻疹，用於食物過敏則未核准。二期試驗收 76 名花生過敏的成人，吃藥一個月後，最高劑量組 86.7% 能吃下 600 毫克花生蛋白，安慰劑組沒有人做到，沒有出現嚴重不良事件。這個試驗人數少、時間短；三期在 2026 年 8 月開始，預計收 576 人。"
+  src: [ct-remi2, ct-remi3, tfda]
+- title: "更強的抗 IgE 抗體停了"
+  stage: phase3
+  text: "ligelizumab 的花生過敏三期試驗，因為期中資料看起來達不到目標而提前停止。後來分析已經收進來的人，較高劑量組 44.7% 達標，安慰劑組 4.3%，不過接續的長期試驗也由公司決定終止。"
+  src: [lige-pn, ct-lige]
+genes:
+- symbol: FLG
+  text: "負責讓皮膚鎖水、擋住外來物。帶有變異的孩子皮膚屏障較差，食物過敏的勝算約 1.9 倍。"
+  src: [fa-risk, mlg-ad]
+- symbol: BTK
+  text: "肥大細胞裡傳遞活化訊號的酵素，是 remibrutinib 的靶點。"
+  src: [ct-remi2, l-rhap]
+trials:
+  cond: "Food Allergy"
+companies: [novartis, roche]
+related: [anaphylaxis, atopic-dermatitis, allergic-rhinitis, urticaria, eosinophilic-esophagitis, asthma, lactose-intolerance, celiac-disease]
+glossary: [antibody, placebo, control-group, phase-3, boxed-warning, nhi-taiwan, enzyme]
+plates: [immune-response]
+sources:
+  - key: mlg-asthma
+    title: 'Allergic asthma（IgE 抗體與過敏進行曲）'
+    publisher: '美國國家醫學圖書館（MedlinePlus Genetics）'
+    url: 'https://medlineplus.gov/genetics/condition/allergic-asthma/'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mlp-food2
+    title: 'Food allergy（Medical Encyclopedia）'
+    publisher: 'MedlinePlus，美國國家醫學圖書館（NLM）'
+    url: 'https://medlineplus.gov/ency/article/000817.htm'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: l-xolair
+    title: 'Xolair（omalizumab） 美國仿單'
+    publisher: '美國 FDA（openFDA）'
+    url: 'https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22XOLAIR%22&limit=1'
+    type: regulator
+    lang: en
+    published: '2026-11-13'
+    accessed: '2026-12-25'
+  - key: fa-peds
+    title: 'Clinical Manifestations of Pediatric Food Allergy: a Contemporary Review'
+    publisher: 'Clinical Reviews in Allergy & Immunology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/34519995/'
+    type: paper
+    lang: en
+    published: '2021-09-14'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: mlp-food
+    title: 'Food Allergy'
+    publisher: 'MedlinePlus，美國國家醫學圖書館（NLM）'
+    url: 'https://medlineplus.gov/foodallergy.html'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nhs-food
+    title: 'Food allergy'
+    publisher: '英國國民保健署（NHS）'
+    url: 'https://www.nhs.uk/conditions/food-allergy/'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mlp-eoe
+    title: 'Eosinophilic Esophagitis'
+    publisher: 'MedlinePlus，美國國家醫學圖書館（NLM）'
+    url: 'https://medlineplus.gov/eosinophilicesophagitis.html'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw-fa12
+    title: 'Prevalence of food allergy in Taiwan: a questionnaire-based survey'
+    publisher: 'Internal Medicine Journal'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/22530688/'
+    type: paper
+    lang: en
+    published: '2012-12'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: fa-risk
+    title: 'Risk Factors for the Development of Food Allergy in Infants and Children: A Systematic Review and Meta-Analysis'
+    publisher: 'JAMA Pediatrics'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/41661638/'
+    type: paper
+    lang: en
+    published: '2026-05-01'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: tw-mast
+    title: 'Distinct regional allergen sensitization patterns in pediatric populations: A comparative latent class analysis of multiple antigen simultaneous test-derived sensitization profiles in Japan and Taiwan'
+    publisher: 'Asia Pacific Allergy'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/41346459/'
+    type: paper
+    lang: en
+    published: '2025-12-02'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: mlp-ige
+    title: 'Allergy Blood Test'
+    publisher: 'MedlinePlus，美國國家醫學圖書館（NLM）'
+    url: 'https://medlineplus.gov/lab-tests/allergy-blood-test/'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mlp-ana
+    title: 'Anaphylaxis'
+    publisher: 'MedlinePlus，美國國家醫學圖書館（NLM）'
+    url: 'https://medlineplus.gov/anaphylaxis.html'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw-fa17
+    title: 'Rising prevalence of food allergies in Taiwan: An epidemiological study'
+    publisher: 'Journal of Microbiology, Immunology and Infection'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/37169610/'
+    type: paper
+    lang: en
+    published: '2023-04-29'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: label-tw
+    title: '109年7月食品4項新制一次看懂，免挨罰！'
+    publisher: '衛生福利部食品藥物管理署'
+    url: 'https://www.mohw.gov.tw/cp-16-54509-1.html'
+    type: government
+    lang: zh-TW
+    published: '2020-06-18'
+    accessed: '2026-12-25'
+  - key: mlp-epi
+    title: 'Epinephrine Injection'
+    publisher: 'MedlinePlus，美國國家醫學圖書館（NLM）'
+    url: 'https://medlineplus.gov/druginfo/meds/a603002.html'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tfda
+    title: '全部藥品許可證資料集（資料集 9122）'
+    publisher: '衛生福利部食品藥物管理署'
+    url: 'https://data.gov.tw/dataset/9122'
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: '依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。'
+  - key: fda-neffy
+    title: 'openFDA：neffy 核准紀錄（NDA214697）'
+    publisher: '美國 FDA（openFDA）'
+    url: 'https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:%22NEFFY%22'
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: ct-outm
+    title: 'OUtMATCH：omalizumab 用於多種食物過敏的三期試驗（NCT03881696）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT03881696'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: fda-xolair
+    title: 'openFDA：Xolair 核准紀錄（BLA103976）'
+    publisher: '美國 FDA（openFDA）'
+    url: 'https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:%22XOLAIR%22'
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: fda-palf
+    title: 'PALFORZIA'
+    publisher: '美國 FDA'
+    url: 'https://www.fda.gov/vaccines-blood-biologics/allergenics/palforzia'
+    type: regulator
+    lang: en
+    published: '2024-08-01'
+    accessed: '2026-12-25'
+  - key: palf-out
+    title: 'PALFORZIA 官方網站：已退出美國市場'
+    publisher: 'PALFORZIA 官方網站'
+    url: 'https://www.palforzia.com/'
+    type: company-site
+    lang: en
+    accessed: '2026-12-25'
+  - key: outm2
+    title: 'Treatment of Multifood Allergy With Omalizumab or Multiallergen Oral Immunotherapy: A Randomized Clinical Trial'
+    publisher: 'JAMA Pediatrics'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42507431/'
+    type: paper
+    lang: en
+    published: '2026-10-01'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: nhi-xolair
+    title: '藥品給付規定 6.2.6 Omalizumab（健保署 2026-11-23 版）'
+    publisher: '衛生福利部中央健康保險署條文，成大醫院血液科網站轉載'
+    url: 'https://nhi.hematology.tw/d/6.2.6'
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+  - key: leap
+    title: 'Randomized trial of peanut consumption in infants at risk for peanut allergy'
+    publisher: 'The New England Journal of Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/25705822/'
+    type: paper
+    lang: en
+    published: '2015-02-23'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: us-decline
+    title: 'Guidelines for Early Food Introduction and Patterns of Food Allergy'
+    publisher: 'Pediatrics'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/41110838/'
+    type: paper
+    lang: en
+    published: '2025-11-01'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: ct-vitesse
+    title: 'VITESSE：花生貼片用於 4–7 歲兒童的三期試驗（含結果）（NCT05741476）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT05741476'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: dbv-bla
+    title: 'DBV Technologies Announces FDA Acceptance of Biologics License Application for the VIASKIN Peanut Patch in Children Aged 4 through 7 Years'
+    publisher: 'DBV Technologies'
+    url: 'https://dbv-technologies.com/press_releases/dbv-technologies-announces-fda-acceptance-of-biologics-license-application-for-the-viaskin-peanut-patch-in-children-aged-4-through-7-years/'
+    type: press-release
+    lang: en
+    published: '2026-11-30'
+    accessed: '2026-12-25'
+  - key: ct-remi2
+    title: 'remibrutinib 用於花生過敏成人的二期試驗（含結果）（NCT05432388）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT05432388'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: ct-remi3
+    title: 'remibrutinib 用於食物過敏的三期試驗（NCT07768371）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT07768371'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: lige-pn
+    title: 'Efficacy and Safety of Ligelizumab in Individuals With Confirmed Peanut Allergy'
+    publisher: 'Allergy'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/41555809/'
+    type: paper
+    lang: en
+    published: '2026-01-20'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要。'
+  - key: ct-lige
+    title: 'ligelizumab 用於食物過敏的長期延伸試驗（NCT05678959）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT05678959'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+    note: '由公司決定提前終止。'
+  - key: mlg-ad
+    title: 'Atopic dermatitis'
+    publisher: '美國國家醫學圖書館（MedlinePlus Genetics）'
+    url: 'https://medlineplus.gov/genetics/condition/atopic-dermatitis/'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: l-rhap
+    title: 'Rhapsido（remibrutinib） 美國仿單'
+    publisher: '美國 FDA（openFDA）'
+    url: 'https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22RHAPSIDO%22&limit=1'
+    type: regulator
+    lang: en
+    published: '2026-11-16'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-22
+  checkedBy: disease-checker-v
+  checkedOn: "2026-12-25"
+  notes: "逐句核對來源、試驗登錄結果、美國核准紀錄與食藥署許可證；補上 OUtMATCH 兩組都先用過 omalizumab、remibrutinib 在台灣的核准用途，並寫明不要在家自行試吃"
