@@ -6,7 +6,7 @@ import DrugLife from '../components/home/DrugLife.astro';
 import Plate from '../components/plates/Plate.astro';
 import SegmentArt from '../components/plates/SegmentArt.astro';
 import EventList from '../components/updates/EventList.astro';
-import { articles, safeCollection, TRACKS, type SegmentId } from '../lib/collections';
+import { articles, byOrder, safeCollection, TRACKS, type SegmentId } from '../lib/collections';
 import { diseaseHref, learnHref, sectionHref } from '../lib/paths';
 import { SITE_DESCRIPTION, SITE_NAME, websiteJsonLd } from '../lib/seo';
 import { getRecentEvents, MAJOR_KINDS } from '../lib/updates';
@@ -15,7 +15,7 @@ const [learn, companies, drugs, diseases, glossary] = await Promise.all([article
 const starters = learn.filter((a) => a.data.level === 1).slice(0, 6);
 const events = await getRecentEvents(120, 9, MAJOR_KINDS);
 const tw = companies.filter((c) => c.data.region === 'TW').length;
-const topic = diseases[0];
+const [topic, ...topics] = byOrder(diseases);
 ---
 
 <BaseLayout title={SITE_NAME} description={SITE_DESCRIPTION} jsonLd={websiteJsonLd(Astro.site)} section="home">
@@ -71,6 +71,7 @@ const topic = diseases[0];
             <Button href={diseaseHref(topic.id)} variant="primary">
               看這個專題
             </Button>
+            {topics.length > 0 && <p class="topic__more">其他專題：{topics.map((t, i) => <>{i > 0 && '、'}<a href={diseaseHref(t.id)}>{t.data.title}</a></>)}</p>}
           </div>
           <dl>
             {topic.data.keyFacts.slice(0, 3).map((f) => (
@@ -200,6 +201,10 @@ const topic = diseases[0];
     justify-items: start;
     gap: var(--space-4);
     max-width: 38rem;
+  }
+  .topic__more {
+    margin: 0;
+    line-height: 1.9;
   }
   .topic dl {
     display: grid;

@@ -7,10 +7,11 @@ import DrugChip from '../../components/content/DrugChip.astro';
 import SegmentChip from '../../components/content/SegmentChip.astro';
 import FactList from '../../components/shared/FactList.astro';
 import { registerSources } from '../../components/content/page-state';
-import { REGION_LABELS, safeCollection, segmentMeta } from '../../lib/collections';
+import { readData, REGION_LABELS, safeCollection, safeEntry, segmentMeta } from '../../lib/collections';
 import { amountZh, COUNTRY_LABELS, CURRENCY_LABELS, EXCHANGE_LABELS, hostOf, OWNERSHIP_LABELS, partialDateZh, RELATION_LABELS, TIMELINE_KIND } from '../../lib/labels';
 import { sectionHref } from '../../lib/paths';
 import { organizationJsonLd } from '../../lib/seo';
+import type { TwCompanies, TwRevenue } from '../../schemas/taiwan';
 
 export async function getStaticPaths() {
   return (await safeCollection('companies')).map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
@@ -32,7 +33,18 @@ const max = Math.max(1, ...years.map((y) => Math.max(y.revenue, y.rnd ?? 0)));
 const timeline = [...d.timeline].sort((a, b) => b.date.localeCompare(a.date));
 // companies that name this one, so links work in both directions
 const back = (await safeCollection('companies')).flatMap((c) => c.data.relationships.filter((r) => r.company.id === entry.id && !d.relationships.some((x) => x.company.id === c.id)).map((r) => ({ id: c.id, type: { supplier: 'customer', customer: 'supplier', parent: 'subsidiary' }[r.type as string] ?? r.type })));
-const rel = [...d.relationships.map((r) => ({ id: r.company.id, type: r.type as string, note: r.note, src: r.src })), ...back.map((b) => ({ ...b, note: undefined, src: undefined }))];
+const allRel = [...d.relationships.map((r) => ({ id: r.company.id, type: r.type as string, note: r.note, src: r.src })), ...back.map((b) => ({ ...b, note: undefined, src: undefined }))];
+// links only to pages that exist
+const known = new Set((await safeCollection('companies')).map((c) => c.id));
+const drugPages = new Set((await Promise.all(d.products.map((p) => (p.drug ? safeEntry('drugs', p.drug.id) : undefined)))).flatMap((e) => (e ? [e.id] : [])));
+const brief = d.depth === 'brief';
+// official open data for the 160 companies in Taiwan's biotech and medical industry class
+const code = d.listings.find((l) => l.exchange === 'TWSE' || l.exchange === 'TPEx')?.ticker;
+const twData = code ? readData<TwCompanies>('tw-companies.json') : undefined;
+const twRow = twData?.rows.find((r) => r.code === code);
+const twRev = code ? readData<TwRevenue>('tw-revenue.json') : undefined;
+const month = twRev?.rows.find((r) => r.code === code);
+const rel = allRel.filter((r) => known.has(r.id));
 const relTypes = [...new Set(rel.map((r) => r.type))];
 ---
 
@@ -69,13 +81,26 @@ const relTypes = [...new Set(rel.map((r) => r.type))];
       {d.products.map((p) => (
         <div>
           <dt>{p.nameZh ?? p.name}{p.nameZh && p.nameZh !== p.name && <span lang="en">{p.name}</span>}<small>{p.category}</small></dt>
-          <dd>{p.description}{p.src && <Cite k={p.src} />}{p.drug && <span class="prod__drug">藥物頁：<DrugChip id={p.drug.id} /></span>}</dd>
+          <dd>{p.description}{p.src && <Cite k={p.src} />}{p.drug && drugPages.has(p.drug.id) && <span class="prod__drug">藥物頁：<DrugChip id={p.drug.id} /></span>}</dd>
         </div>
       ))}
     </dl>
   </section>
 
-  <section class="co">
+  {twRow && (
+    <section class="co">
+      <h2 id="open-data">官方開放資料</h2>
+      <dl class="od">
+        {month && twRev && <div><dt>{twRev.month.replace('-', ' 年 ')} 月營收</dt><dd><b>{amountZh(month.revenue)}新台幣</b>{month.yoy !== null && <small>和去年同月比 {month.yoy > 0 ? '+' : ''}{month.yoy.toFixed(1)}%</small>}</dd></div>}
+        {twRow.income && <div><dt>{twRow.income.year} 年{twRow.income.season === 4 ? '全年' : `前 ${twRow.income.season} 季`}營收</dt><dd><b>{amountZh(twRow.income.revenue)}新台幣</b>{twRow.income.grossMargin !== null && <small>毛利率 {twRow.income.grossMargin.toFixed(1)}%</small>}</dd></div>}
+        <div><dt>有效藥品許可證</dt><dd><b>{twRow.drugLicences.toLocaleString('zh-TW')} 張</b></dd></div>
+        <div><dt>有效醫療器材許可證</dt><dd><b>{twRow.deviceLicences.toLocaleString('zh-TW')} 張</b></dd></div>
+      </dl>
+      <p class="co__note">營收與毛利率取自{twRow.market === 'TWSE' ? '證交所' : '櫃買中心'}開放資料，許可證取自食藥署開放資料，抓取日 {twData!.fetched}。許可證只算公司本身的統一編號，不含子公司。單月營收受出貨時間影響。</p>
+    </section>
+  )}
+
+  {!brief && <section class="co">
     <h2 id="financials">公司公布的財務數字</h2>
     {fin ? (
       <>
@@ -97,7 +122,7 @@ const relTypes = [...new Set(rel.map((r) => r.type))];
         <p class="co__note">{[fin.fiscalYearNote, '「—」表示公司未單獨列出，或本站的資料來源沒有這一項。長條以同一比例表示。本站不提供股價、評等或投資建議。'].filter(Boolean).join(' ')}</p>
       </>
     ) : <p>{d.financialsNote}</p>}
-  </section>
+  </section>}
 
   {rel.length > 0 && (
     <section class="co">
@@ -113,8 +138,8 @@ const relTypes = [...new Set(rel.map((r) => r.type))];
     </section>
   )}
 
-  <section class="co">
-    <h2 id="timeline">大事記</h2>
+  {timeline.length > 0 && <section class="co">
+    <h2 id="timeline">{brief ? '近期大事' : '大事記'}</h2>
     <ol class="tl" role="list">
       {timeline.map((t) => (
         <li>
@@ -127,7 +152,9 @@ const relTypes = [...new Set(rel.map((r) => r.type))];
         </li>
       ))}
     </ol>
-  </section>
+  </section>}
+
+  {brief && <p class="co__note">這是簡短檔案。完整檔案另有營運說明、多年財務數字與大事記。</p>}
 </ProfileLayout>
 
 <style>
@@ -141,6 +168,27 @@ const relTypes = [...new Set(rel.map((r) => r.type))];
   .co > p {
     max-width: 42em;
     line-height: 1.9;
+  }
+  .od {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+    gap: var(--space-4) var(--space-6);
+    margin: 0;
+  }
+  .od dt {
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
+  }
+  .od dd {
+    margin: 0;
+  }
+  .od b {
+    font-size: var(--fs-l);
+  }
+  .od small {
+    display: block;
+    font-size: var(--fs-s);
+    color: var(--c-fg-muted);
   }
   .co__note {
     margin-block-start: var(--space-3);

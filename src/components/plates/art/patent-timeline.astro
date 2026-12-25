@@ -1,0 +1,71 @@
+---
+/**
+ * 專利時間線: years counted from the patent application. The approval year (12) is an example; the legal periods come
+ * from src/content/policy/patents.yaml. Bars are positioned with --a (start) and --z (end) in years.
+ */
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+const END = 28, OK = 12;
+const rows = [
+  { on: '1 2', name: '研發與審查', bars: [{ a: 0, z: OK, hue: 'clinical-cro', text: '試驗與審查，還不能賣' }] },
+  { on: '1 3', name: '專利', bars: [{ a: 0, z: 20, hue: 'research-tools', text: '專利 20 年' }, { a: 20, z: 25, hue: 'research-tools', text: '延長，最多 5 年', short: '延長', dash: true }] },
+  { on: '4', name: '資料保護：台灣', bars: [{ a: OK, z: OK + 5, hue: 'cdmo', text: '5 年' }] },
+  { on: '4', name: '資料保護：美國化學藥', bars: [{ a: OK, z: OK + 5, hue: 'medical-devices', text: '5 年' }] },
+  { on: '4', name: '資料保護：美國生物藥', bars: [{ a: OK, z: OK + 12, hue: 'diagnostics-imaging', text: '12 年' }] },
+  { on: '5', name: '誰在賣', bars: [{ a: OK, z: 25, hue: 'pharma', text: '只有原廠' }, { a: 25, z: END, hue: 'generics-biosimilars', text: '學名藥', short: '別家' }] },
+];
+const ticks = [0, 5, 10, 15, 20, 25];
+---
+
+<div class="pt" style={`--end: ${END}`}>
+  <div class="pt__grid">
+    <p class="pt__mark" data-on="1 2 3 4 5" style={`--a: ${OK}`}><b>核准上市</b><span>假設在第 {OK} 年</span></p>
+    <dl class="pt__rows">
+      {
+        rows.map((x) => (
+          <div data-on={x.on}>
+            <dt>{x.name}</dt>
+            <dd>
+              {x.bars.map((b) => (
+                <span class:list={['pt__bar', { pt__dash: 'dash' in b && b.dash }]} style={`--a: ${b.a}; --z: ${b.z}; --k: var(--hue-${b.hue})`}><span class:list={['short' in b && b.short && 'pt__long']}>{b.text}</span>{'short' in b && b.short && <span class="pt__short" aria-hidden="true">{b.short}</span>}</span>
+              ))}
+            </dd>
+          </div>
+        ))
+      }
+    </dl>
+    <ol class="pt__axis" aria-hidden="true">
+      {ticks.map((t) => <li style={`--a: ${t}`}>{t === 0 ? '申請專利' : `${t} 年`}</li>)}
+    </ol>
+  </div>
+  <p class="pt__note">這是簡化的例子。每種藥花的時間不同，也常有好幾件專利；延長與資料保護都有條件。</p>
+</div>
+
+<style is:inline>
+  .pt { padding: clamp(0.9rem, 2.6cqi, 2rem); }
+  .pt__grid { --w: 11.5rem; position: relative; padding-block-start: 3.4rem; }
+  .pt__mark { position: absolute; z-index: 1; inset-block: 0 2rem; inset-inline-start: calc(var(--w) + (100% - var(--w)) * var(--a) / var(--end)); margin: 0; padding-inline-start: 0.6rem; border-inline-start: 3px solid var(--art-glow); font-size: var(--fs-s); line-height: 1.45; pointer-events: none; }
+  .pt__mark span { display: block; color: var(--c-fg-muted); }
+  .pt__rows { display: grid; gap: 0.45rem; margin: 0; }
+  .pt__rows > div { display: grid; grid-template-columns: var(--w) minmax(0, 1fr); align-items: center; }
+  .pt__rows dt { padding-inline-end: 0.8rem; font-size: var(--fs-s); font-weight: var(--fw-semibold); line-height: 1.4; }
+  .pt__rows dd { position: relative; block-size: 2.7rem; margin: 0; }
+  .pt__bar { position: absolute; inset-block: 0; inset-inline-start: calc(100% * var(--a) / var(--end)); inline-size: calc(100% * (var(--z) - var(--a)) / var(--end)); display: flex; align-items: center; justify-content: center; overflow: hidden; padding-inline: 0.3rem; border-radius: 0.4rem; background: color-mix(in oklab, var(--k) 34%, var(--room-base)); font-size: var(--fs-s); line-height: 1.25; text-align: center; }
+  .pt__short { display: none; }
+  .pt__dash { border: 2px dashed color-mix(in oklab, var(--k) 70%, var(--art-ink)); background: color-mix(in oklab, var(--k) 12%, var(--room-base)); }
+  .pt__axis { position: relative; block-size: 2rem; margin: 0.6rem 0 0 var(--w); padding: 0; list-style: none; border-block-start: 3px solid var(--c-border-strong); }
+  .pt__axis li { position: absolute; inset-inline-start: calc(100% * var(--a) / var(--end)); padding-block-start: 0.35rem; translate: -50% 0; font-size: var(--fs-xs); color: var(--c-fg-muted); white-space: nowrap; }
+  .pt__axis li:first-child { translate: 0 0; }
+  .pt__note { margin: 0.8rem 0 0; font-size: var(--fs-s); color: var(--c-fg-muted); }
+  @container plate (max-width: 40rem) {
+    .pt__grid { --w: 0rem; }
+    .pt__rows > div { grid-template-columns: 1fr; }
+    .pt__rows dt { position: relative; z-index: 2; inline-size: fit-content; background: var(--plate-bg); }
+    .pt__bar { font-size: 0.8rem; }
+    .pt__axis li { font-size: 0.75rem; }
+    .pt__axis li:nth-child(2) { display: none; }
+    .pt__short { display: inline; }
+    .pt__long { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); }
+  }
+</style>

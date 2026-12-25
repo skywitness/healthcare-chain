@@ -1,0 +1,43 @@
+name: Refresh Taiwan data
+
+# 上市櫃公司每月 10 日前公布上月營收；12 日更新，檢查通過才提交並部署。
+on:
+  schedule:
+    - cron: '23 1 12 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: refresh-taiwan
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run harvest:tw
+      - run: npm run validate
+      - run: npm run build
+        env:
+          BASE_PATH: /healthcare-chain/
+          SITE_URL: https://skywitness.github.io
+      - name: Commit and deploy when the data changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git diff --quiet -- src/data && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add src/data
+          git commit -m "更新台灣上市櫃生技醫療公司資料"
+          git push
+          # a push made with this token does not start other workflows
+          gh workflow run deploy.yml --ref main

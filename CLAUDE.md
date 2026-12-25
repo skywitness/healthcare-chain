@@ -14,7 +14,7 @@
 - 新內容先寫在 `research/staging/`，通過檢查再搬進 `src/content/`。新 id 先登記在 `src/data/ids.yaml`。
 - 公司頁只放公司公布的營收、毛利率、研發費用，不放股價、評等、目標價。
 - 色碼只寫在 `src/styles/tokens.css`。圖解規範見 `docs/ILLUSTRATIONS.md`。
-- `src/data/trials/*.json` 與 `src/data/tw-revenue.json` 由 `npm run harvest` 產生，不手改。
+- `src/data/trials/*.json` 與 `src/data/tw-*.json` 由 `npm run harvest` 產生，不手改。台灣資料每月 12 日由 `.github/workflows/refresh-taiwan.yml` 自動更新（`npm run harvest:tw`）。
 
 ## 指令
 

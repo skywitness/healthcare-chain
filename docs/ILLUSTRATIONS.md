@@ -16,3 +16,5 @@
 ## 圖解（plate）
 `art/<id>.astro` 畫圖，`meta/<id>.json` 放標題、完整文字說明、導覽步驟與來源。用 `data-on="1 2"` 標出哪些步驟保持明亮。樣式寫在 `<style is:inline>`，選擇器帶自己的前綴。圖裡的數字一定要在 `sources` 列來源。
 文字優先用 HTML 排版，手機（容器小於 44rem）要能換行重排。直排文字用「一字寬＋換行」，不用 `writing-mode`。
+
+`taiwan-map` 的家數讀 `src/data/tw-companies.json`，輪廓在 `taiwan-outline.json`（內政部縣市界線，經 taiwan-atlas 簡化）。`hospital-devices` 的等級查自食藥署醫療器材許可證資料。

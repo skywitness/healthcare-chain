@@ -8,7 +8,8 @@ import { LAYERS, REGION_LABELS, safeCollection, SEGMENTS } from '../../lib/colle
 import { segmentHref } from '../../lib/paths';
 
 const all = await safeCollection('companies');
-const groups = SEGMENTS.map((s) => ({ s, list: all.filter((c) => c.data.primarySegment.id === s.id).sort((a, b) => Number(b.data.region === 'TW') - Number(a.data.region === 'TW') || a.data.name.localeCompare(b.data.name)) })).filter((g) => g.list.length);
+const groups = SEGMENTS.map((s) => ({ s, list: all.filter((c) => c.data.primarySegment.id === s.id).sort((a, b) => Number(b.data.depth === 'full') - Number(a.data.depth === 'full') || Number(b.data.region === 'TW') - Number(a.data.region === 'TW') || a.data.name.localeCompare(b.data.name)) })).filter((g) => g.list.length);
+const full = all.filter((c) => c.data.depth === 'full').length;
 const n = (r: string) => all.filter((c) => c.data.region === r).length;
 const regions = Object.keys(REGION_LABELS).filter(n).sort((a, b) => n(b) - n(a)).map((r) => ({ value: r, label: `${REGION_LABELS[r]} ${n(r)}` }));
 ---
@@ -18,7 +19,7 @@ const regions = Object.keys(REGION_LABELS).filter(n).sort((a, b) => n(b) - n(a))
     <SegmentArt slot="art" id="pharma" />
   </PageHero>
   <div class="container">
-    <FilterBar unit="家" total={all.length} placeholder="搜尋公司名稱、代號或產品類型" groups={[{ key: 'layer', label: '層', options: LAYERS.map((l) => ({ value: l.id, label: l.title })) }, { key: 'region', label: '地區', options: regions }]}>
+    <FilterBar unit="家" total={all.length} placeholder="搜尋公司名稱、代號或產品類型" groups={[{ key: 'depth', label: '檔案', options: [{ value: 'full', label: `完整 ${full}` }, { value: 'brief', label: `簡短 ${all.length - full}` }] }, { key: 'layer', label: '層', options: LAYERS.map((l) => ({ value: l.id, label: l.title })) }, { key: 'region', label: '地區', options: regions }]}>
       {
         groups.map(({ s, list }) => (
           <section class="cg" data-group aria-labelledby={`g-${s.id}`}>

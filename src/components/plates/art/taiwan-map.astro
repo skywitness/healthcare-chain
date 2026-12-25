@@ -1,0 +1,89 @@
+---
+/**
+ * 台灣生技地圖: listed biotech and medical companies by the city of their registered address, from
+ * src/data/tw-companies.json (generated). Bubble area is proportional to the number of companies.
+ */
+import outline from '../taiwan-outline.json';
+import { readData } from '../../../lib/collections';
+import type { TwCompanies } from '../../../schemas/taiwan';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+const data = readData<TwCompanies>('tw-companies.json')!;
+const REGIONS = [
+  { on: '1', name: '雙北', hue: 'pharma', cities: ['臺北市', '新北市'], note: '總部最集中，尤其是南港、內湖和汐止。' },
+  { on: '2', name: '桃竹苗', hue: 'research-tools', cities: ['桃園市', '新竹縣', '新竹市', '苗栗縣'], note: '新竹科學園區與竹北生醫園區，還有竹南科學園區。' },
+  { on: '3', name: '中部', hue: 'cdmo', cities: ['臺中市', '彰化縣', '南投縣', '雲林縣'], note: '有手術器械、血糖機等醫材廠，也有疫苗廠。' },
+  { on: '4', name: '南部', hue: 'providers', cities: ['嘉義縣市', '臺南市', '高雄市', '屏東縣'], note: '臺南的南部科學園區有原料藥廠和醫材廠。' },
+  { on: '5', name: '東部', hue: 'medical-devices', cities: ['宜蘭縣', '花蓮縣', '臺東縣', '基隆市'], note: '' },
+];
+const count = (c: string) => data.rows.filter((r) => r.city === c).length;
+/** label position nudges, so the northern bubbles do not collide */
+const AT: Record<string, [number, number]> = { 臺北市: [318, 24], 新北市: [352, 78], 桃園市: [262, 58], 新竹市: [206, 82], 新竹縣: [258, 124], 苗栗縣: [208, 150] };
+const spot = (c: string) => { const o = (outline.counties as Record<string, { x: number; y: number }>)[c.replaceAll('臺', '台').replace('嘉義縣市', '嘉義縣')]!; return AT[c] ?? [o.x, o.y]; };
+const regions = REGIONS.map((r) => ({ ...r, cities: r.cities.map((c) => ({ c, n: count(c) })).filter((x) => x.n), total: r.cities.reduce((s, c) => s + count(c), 0) })).filter((r) => r.total);
+const regionOf = (county: string) => REGIONS.find((r) => r.cities.some((c) => c.replaceAll('臺', '台').slice(0, 2) === county.slice(0, 2)));
+const abroad = data.rows.filter((r) => !r.city).length;
+---
+
+<div class="tm">
+  <svg class="tm__map" viewBox={`-14 -30 ${outline.width + 42} ${outline.height + 44}`} aria-hidden="true" focusable="false">
+    {Object.entries(outline.counties).map(([name, c]) => <path d={c.d} class="tm__land" data-on={regionOf(name)?.on} />)}
+    {
+      regions.map((r) => (
+        <g data-on={r.on} style={`--k: var(--hue-${r.hue})`}>
+          {r.cities.map(({ c, n }) => {
+            const [x, y] = spot(c);
+            const rad = Math.max(10, Math.sqrt(n) * 5.6);
+            return (
+              <>
+                <circle cx={x} cy={y} r={rad.toFixed(1)} class="tm__dot" />
+                <text x={x} y={y + 5} text-anchor="middle" class="tm__n">{n}</text>
+              </>
+            );
+          })}
+        </g>
+      ))
+    }
+  </svg>
+  <div>
+    <dl class="tm__list">
+      {
+        regions.map((r) => (
+          <div data-on={r.on} style={`--k: var(--hue-${r.hue})`}>
+            <dt>
+              {r.name}
+              <b>{r.total} 家</b>
+            </dt>
+            <dd>
+              {r.cities.map(({ c, n }) => `${c} ${n}`).join('、')}
+              {r.note && <span>{r.note}</span>}
+            </dd>
+          </div>
+        ))
+      }
+    </dl>
+    <p class="tm__note">
+      證交所與櫃買中心生技醫療業共 {data.rows.length} 家，依公司登記地址統計，不是工廠位置。{abroad > 0 && `另有 ${abroad} 家登記在海外，沒有畫出來。`}抓取日 {data.fetched}。圓圈面積代表家數；未畫金門、馬祖。
+    </p>
+  </div>
+</div>
+
+<style is:inline>
+  .tm { display: grid; grid-template-columns: minmax(0, 24rem) minmax(0, 1fr); gap: clamp(1rem, 4cqi, 3rem); align-items: center; padding: clamp(0.9rem, 2.6cqi, 2rem); }
+  .tm__map { inline-size: 100%; block-size: auto; }
+  .tm__land { fill: color-mix(in oklab, var(--hue-cdmo) 22%, var(--room-base)); stroke: var(--plate-bg); stroke-width: 2.5; stroke-linejoin: round; }
+  .tm__dot { fill: var(--k); fill-opacity: 0.92; stroke: var(--art-paper); stroke-width: 2; }
+  .tm__n { fill: var(--art-ink); font: 700 15px/1 system-ui, sans-serif; }
+  .tm__list { display: grid; gap: 0.6rem; margin: 0; }
+  .tm__list > div { padding: 0.7rem 1rem; border-radius: var(--radius-m); background: color-mix(in oklab, var(--k) 16%, var(--room-base)); }
+  .tm__list dt { display: flex; justify-content: space-between; font-weight: var(--fw-bold); }
+  .tm__list dd { margin: 0; font-size: var(--fs-s); line-height: 1.65; }
+  .tm__list dd span { display: block; color: var(--c-fg-muted); }
+  .tm__note { margin: 0.8rem 0 0; font-size: var(--fs-s); color: var(--c-fg-muted); }
+  @container plate (max-width: 44rem) {
+    .tm { grid-template-columns: 1fr; }
+    .tm__map { max-inline-size: 20rem; margin-inline: auto; }
+  }
+</style>

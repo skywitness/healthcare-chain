@@ -19,9 +19,12 @@
     "og": "tsx scripts/make-og.mjs",
     "harvest": "NODE_USE_ENV_PROXY=1 tsx scripts/harvest/index.ts",
     "verify": "npm run check && npm run validate && npm run lint:zh && npm run lint:content",
-    "verify:dist": "npm run links && npm run budgets"
+    "verify:dist": "npm run links && npm run budgets",
+    "harvest:tw": "NODE_USE_ENV_PROXY=1 tsx scripts/harvest/taiwan.ts"
   },
-  "engines": { "node": ">=22.12.0" },
+  "engines": {
+    "node": ">=22.12.0"
+  },
   "dependencies": {
     "@astrojs/mdx": "^8.0.3",
     "@astrojs/sitemap": "^3.7.4",

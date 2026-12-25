@@ -1,0 +1,78 @@
+---
+/**
+ * GLP-1 怎麼作用: a torso with the gut that releases GLP-1 and the three places it acts on, plus a bar that compares how
+ * long the natural hormone and a modified drug last. Organs are simplified shapes, not anatomy.
+ */
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+const cards = [
+  { on: '1', n: 1, hue: 'providers', title: '小腸：放出訊號', text: '吃進食物後，小腸的細胞把 GLP-1 放進血液。' },
+  { on: '2', n: 2, hue: 'cdmo', title: '胰臟：調整血糖', text: '血糖偏高時，讓胰島素多一點、升糖素少一點。' },
+  { on: '3', n: 3, hue: 'pharma', title: '胃：慢一點排空', text: '食物在胃裡留得比較久，血糖上升得比較慢。' },
+  { on: '3', n: 4, hue: 'research-tools', title: '大腦：吃飽了', text: '作用在管食慾的區域，讓人比較早覺得飽。' },
+];
+const dot = (x: number, y: number, n: number) => `<circle cx="${x}" cy="${y}" r="11" class="n"/><text x="${x}" y="${y + 4.5}" text-anchor="middle" class="g1__n">${n}</text>`;
+const k = (hue: string, on: string, s: string) => `<g data-on="${on}" style="--k: var(--hue-${hue})">${s}</g>`;
+const body =
+  `<path d="M150 14c-27 0 -42 20 -42 45c0 19 7 34 19 43v14c-34 8 -72 15 -80 52c-7 34 -9 92 -9 172h224c0 -80 -2 -138 -9 -172c-8 -37 -46 -44 -80 -52v-14c12 -9 19 -24 19 -43c0 -25 -15 -45 -42 -45z" class="g1__body"/>` +
+  k('research-tools', '3', `<path d="M124 52c-4 -16 10 -27 24 -25c13 -5 31 4 30 20c5 12 -5 24 -18 23c-6 5 -14 4 -18 0c-12 2 -21 -7 -18 -18z" class="a"/><path d="M133 48c6 -6 11 3 17 -2M152 58c5 -5 11 0 16 -5M150 29v39" class="sp"/>${dot(194, 34, 4)}`) +
+  `<path d="M96 262c-18 -40 -6 -110 36 -130c12 -8 16 -22 16 -58" class="flow" data-on="1 3"/><path d="M104 250c8 -14 26 -22 48 -24" class="flow" data-on="1 2"/>` +
+  k('pharma', '3', `<path d="M160 142c4 14 -2 24 -16 28c-20 6 -26 24 -12 36c16 14 58 8 70 -18c10 -22 0 -44 -18 -44c-10 0 -12 8 -14 -4z" class="a"/><path d="M148 188c14 8 32 2 40 -14" class="sp"/>${dot(222, 160, 3)}`) +
+  k('cdmo', '2', `<path d="M118 226c10 -12 26 -4 38 -8c18 -6 40 -8 50 0c8 8 -4 18 -20 18c-16 0 -28 8 -44 8c-14 0 -32 -6 -24 -18z" class="a"/>${Array.from({ length: 8 }, (_, i) => `<circle cx="${128 + i * 9.5}" cy="${(230 - (i % 2) * 5).toFixed(0)}" r="2.6" class="p"/>`).join('')}${dot(228, 226, 2)}`) +
+  k('providers', '1', `<path d="M92 262h112a11 11 0 0 1 0 22h-104a9 9 0 0 0 0 18h104a11 11 0 0 1 0 22h-116" class="g1__gut"/>${[104, 132, 160, 188].map((x, i) => `<circle cx="${x}" cy="${i % 2 ? 293 : 262}" r="4" class="g pulse"/>`).join('')}${dot(64, 293, 1)}`);
+---
+
+<div class="g1">
+  <svg class="art g1__fig" viewBox="20 6 260 334" aria-hidden="true" focusable="false" set:html={body} />
+  <ol class="g1__cards">
+    {
+      cards.map((c) => (
+        <li data-on={c.on} style={`--k: var(--hue-${c.hue})`}>
+          <i aria-hidden="true">{c.n}</i>
+          <p>
+            <b>{c.title}</b>
+            {c.text}
+          </p>
+        </li>
+      ))
+    }
+  </ol>
+  <div class="g1__last" data-on="4">
+    <p class="g1__h">在血液裡能撐多久（半衰期：濃度減半的時間）</p>
+    <dl>
+      <div><dt>身體自己的 GLP-1</dt><dd><i style="inline-size: 0.4rem" />約 1.5 分鐘</dd></div>
+      <div><dt>司美格魯肽（改過結構）</dt><dd><i style="inline-size: 100%" />約 1 週</dd></div>
+    </dl>
+    <p class="g1__note">身體自己的 GLP-1 以直接打進血管測量。兩者差數千倍，長條只是示意。</p>
+  </div>
+</div>
+
+<style is:inline>
+  .g1 { display: grid; grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); gap: clamp(1rem, 3cqi, 2.5rem); align-items: center; padding: clamp(0.9rem, 2.6cqi, 2rem); }
+  .g1__fig { inline-size: 100%; block-size: auto; grid-row: 1 / span 2; }
+  .g1__body { fill: color-mix(in oklab, var(--hue-pharma) 16%, var(--art-paper)); }
+  .g1__gut { fill: none; stroke: var(--ka); stroke-width: 15; stroke-linecap: round; }
+  .g1__n { fill: var(--art-paper); font: 700 13px/1 system-ui, sans-serif; }
+  .g1__cards { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; margin: 0; padding: 0; list-style: none; }
+  .g1__cards li { display: flex; gap: 0.7rem; padding: 0.8rem 0.9rem; border-radius: var(--radius-m); background: color-mix(in oklab, var(--k) 16%, var(--room-base)); font-size: var(--fs-s); line-height: 1.65; }
+  .g1__cards i { flex: none; display: grid; place-items: center; inline-size: 1.6rem; block-size: 1.6rem; border-radius: 50%; background: var(--art-ink); color: var(--art-paper); font-style: normal; font-weight: var(--fw-bold); }
+  .g1__cards p { margin: 0; }
+  .g1__cards b { display: block; font-size: var(--fs-m); }
+  .g1__last { padding: 0.9rem 1rem; border-radius: var(--radius-m); background: var(--room-base); font-size: var(--fs-s); }
+  .g1__last p, .g1__last dl { margin: 0; }
+  .g1__h { font-weight: var(--fw-bold); }
+  .g1__last dl > div { display: grid; grid-template-columns: 11.5em minmax(0, 1fr); align-items: center; gap: 0.8rem; padding-block: 0.3rem; }
+  .g1__last dd { display: grid; grid-template-columns: minmax(0, 1fr) 6em; align-items: center; gap: 0.6rem; margin: 0; font-weight: var(--fw-semibold); }
+  .g1__last dd i { block-size: 0.8rem; border-radius: 0.4rem; background: var(--hue-api-materials); }
+  .g1__note { color: var(--c-fg-muted); }
+  @container plate (max-width: 44rem) {
+    .g1 { grid-template-columns: 1fr; }
+    .g1__fig { grid-row: auto; max-inline-size: 15rem; margin-inline: auto; }
+    .g1__last dl > div { grid-template-columns: 1fr; gap: 0; }
+    .g1__last dd { grid-template-columns: minmax(0, 1fr) 5.5em; }
+  }
+  @container plate (max-width: 34rem) {
+    .g1__cards { grid-template-columns: 1fr; }
+  }
+</style>

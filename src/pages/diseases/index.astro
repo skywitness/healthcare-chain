@@ -3,11 +3,10 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../../components/ui/PageHero.astro';
 import MedicalNotice from '../../components/shared/MedicalNotice.astro';
 import SegmentArt from '../../components/plates/SegmentArt.astro';
-import { safeCollection } from '../../lib/collections';
+import { byOrder, safeCollection } from '../../lib/collections';
 import { diseaseHref } from '../../lib/paths';
 
-const list = await safeCollection('diseases');
-const later = ['癌症（標靶、免疫、ADC、細胞治療）', '自體免疫', '腦與神經（阿茲海默症、帕金森氏症）', '罕見疾病與基因治療'];
+const list = byOrder(await safeCollection('diseases'));
 ---
 
 <BaseLayout title="疾病專題" description="同一條產業鏈，換成從疾病看：疾病怎麼發生、藥怎麼作用、有哪些藥、誰在做、誰付錢。" breadcrumbs={[{ label: '疾病專題' }]}>
@@ -23,8 +22,6 @@ const later = ['癌症（標靶、免疫、ADC、細胞治療）', '自體免疫
         <dl>{e.data.keyFacts.slice(0, 3).map((f) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}</dl>
       </a>
     ))}
-    <h2 class="later">接下來會做的專題</h2>
-    <ul>{later.map((x) => <li>{x}</li>)}</ul>
   </div>
 </BaseLayout>
 
@@ -59,9 +56,5 @@ const later = ['癌症（標靶、免疫、ADC、細胞治療）', '自體免疫
     margin: 0;
     font-size: var(--fs-l);
     font-weight: var(--fw-bold);
-  }
-  .later {
-    margin-block: var(--space-7) var(--space-3);
-    font-size: var(--fs-l);
   }
 </style>

@@ -25,7 +25,10 @@ export const LAYER_IDS = ['explore', 'develop', 'medicines', 'devices', 'care'] 
 export type LayerId = (typeof LAYER_IDS)[number];
 
 /** 2D 圖解：每個都有 src/components/plates/art/<id>.astro 與 src/components/plates/meta/<id>.json */
-export const PLATE_IDS = ['chain-panorama', 'trial-funnel', 'drug-sizes', 'money-flow'] as const;
+export const PLATE_IDS = [
+  'chain-panorama', 'trial-funnel', 'drug-sizes', 'money-flow',
+  'glp1-action', 'adc-structure', 'biologics-plant', 'hospital-devices', 'sequencing-flow', 'patent-timeline', 'taiwan-map',
+] as const;
 export type PlateId = (typeof PLATE_IDS)[number];
 
 export const GLOSSARY_CATEGORIES = [

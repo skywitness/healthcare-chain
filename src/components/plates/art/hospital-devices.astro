@@ -1,0 +1,78 @@
+---
+/**
+ * 醫院裡的醫材: six rooms and the Taiwanese risk class of the devices in them. Classes are looked up in TFDA's licence
+ * dataset (meta/hospital-devices.json lists the source).
+ */
+import { ci, pa, person, plant, r, times } from '../draw';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+const bed = (x: number) => r(x, 88, 92, 6, 'm', 2) + r(x + 3, 94, 5, 26, 'n') + r(x + 84, 94, 5, 26, 'n') + r(x, 70, 5, 24, 'm', 1) + r(x + 6, 80, 20, 8, 'p', 3) + pa(`M${x + 10} 81c2 -10 14 -10 16 0z`, 'k2') + pa(`M${x + 26} 88c4 -15 44 -13 60 0z`, 'a');
+const rooms = [
+  { hue: 'providers', name: '病房', items: [['1', '電動病床'], ['1', '手動輪椅'], ['2', '輸液幫浦']],
+    svg: bed(14) + pa('M126 20v100M118 120h16M116 22h20', 'sm') + r(118, 24, 12, 18, 'c', 4) + r(120, 56, 16, 22, 'a', 2) + r(122, 59, 12, 7, 'night', 1) + pa('M124 42v14M120 70c-10 6 -16 8 -22 14', 'sa') + ci(168, 106, 13, 'n') + ci(168, 106, 9, 'c') + ci(190, 114, 5, 'n') + pa('M154 66v26h30v18M154 78h26', 'sm') },
+  { hue: 'medical-devices', name: '手術室', items: [['2', '手術燈'], ['2', '內視鏡'], ['2', '呼吸器']],
+    svg: pa('M100 0v14', 'sm') + pa('M70 26c8 -16 52 -16 60 0z', 'm') + ci(86, 26, 4, 'g') + ci(100, 26, 4, 'g') + ci(114, 26, 4, 'g') + pa('M78 30l-14 52h72l-14 -52z', 'halo') + r(48, 88, 104, 7, 'c', 3) + r(92, 95, 16, 20, 'm') + r(78, 114, 44, 6, 'n', 2) + pa('M62 88c4 -10 16 -10 20 0z', 'k1') + pa('M80 88c10 -14 52 -12 64 0z', 'b') + person(30, 120, { top: 'a', arm: 'out' }) + r(160, 42, 32, 24, 'n', 3) + r(163, 45, 26, 18, 'night', 2) + ci(176, 54, 6, 'hotc') + r(174, 66, 4, 54, 'm') + r(162, 86, 28, 20, 'a', 3) },
+  { hue: 'diagnostics-imaging', name: '影像室', items: [['2', '電腦斷層'], ['2', '磁振造影'], ['2', '超音波']],
+    svg: pa('M22 120v-48a40 40 0 0 1 80 0v48z', 'b') + ci(62, 72, 29, 'd') + ci(62, 72, 23, 'night') + `<g class="spin" style="transform-origin:62px 72px">${pa('M62 46v9M62 89v9M36 72h9M79 72h9', 'scan')}</g>` + r(52, 86, 92, 7, 'c', 3) + r(112, 93, 12, 27, 'm') + pa('M56 86c3 -9 14 -9 17 0z', 'k3') + pa('M72 86c12 -12 48 -10 60 0z', 'a') + r(158, 46, 34, 28, 'n', 3) + r(161, 49, 28, 22, 'night', 2) + pa('M175 54l10 14h-20z', 'c') + r(168, 74, 14, 46, 'a', 3) },
+  { hue: 'research-tools', name: '檢驗科', items: [['1', '生化分析儀'], ['2', '採血管'], ['2', '血糖機']],
+    svg: r(8, 88, 184, 6, 'd', 1) + r(16, 94, 4, 26, 'n') + r(180, 94, 4, 26, 'n') + r(18, 36, 80, 52, 'b', 6) + r(25, 43, 30, 20, 'night', 2) + times(4, (i) => r(28 + i * 6, 59 - (i * 5) % 13, 4, 2 + ((i * 5) % 13), 'g')) + r(62, 48, 28, 5, 'p', 1) + r(62, 57, 28, 5, 'p', 1) + r(25, 70, 66, 11, 'd', 2) + times(5, (i) => r(108 + i * 11, 62, 7, 26, 'p', 3) + r(108 + i * 11, 72, 7, 16, 'hotc', 3) + r(107 + i * 11, 58, 9, 6, i % 2 ? 'a' : 'g', 2)) + r(170, 66, 17, 22, 'n', 4) + r(173, 69, 11, 9, 'p', 1) },
+  { hue: 'pharma', name: '身體裡', items: [['3', '心臟支架'], ['3', '心律調節器'], ['2', '人工髖關節']],
+    svg: pa('M100 8c-11 0 -17 8 -17 18c0 8 3 13 7 17v6c-20 4 -36 8 -40 26c-2 14 -2 28 -2 47h104c0 -19 0 -33 -2 -47c-4 -18 -20 -22 -40 -26v-6c4 -4 7 -9 7 -17c0 -10 -6 -18 -17 -18z', 'c') + pa('M112 66c-8 -8 -18 0 -12 10c4 8 12 12 14 14c4 -4 14 -10 14 -20c0 -10 -12 -12 -16 -4z', 'a') + r(74, 58, 17, 13, 'm', 5) + pa('M90 68c8 6 14 6 20 8', 'sm') + `<g transform="translate(172 34)">${r(-22, -9, 44, 18, 'p', 8)}${times(5, (i) => pa(`M${-18 + i * 8} -7l5 7l-5 7M${-13 + i * 8} -7l-5 7l5 7`, 'sn'))}</g>` + pa('M150 40c-14 8 -20 18 -26 26', 'flow') + `<g transform="translate(24 84)">${ci(0, -16, 9, 'm')}${pa('M-4 -10l-6 34h9l6 -30z', 'm')}</g>` },
+  { hue: 'digital-health', name: '回到家', items: [['2', '電子體溫計'], ['2', '日戴隱形眼鏡'], ['3', '整合型連續血糖監測']],
+    svg: pa('M8 58l64 -48l64 48z', 'd') + r(18, 58, 108, 62, 'c') + r(30, 70, 26, 22, 'p', 2) + pa('M43 70v22M30 81h26', 'sa') + person(88, 120, { top: 'a', skin: 2 }) + ci(95, 100, 3, 'g') + r(150, 44, 34, 60, 'n', 6) + r(154, 50, 26, 44, 'night', 2) + pa('M157 82c6 0 6 -16 11 -16s5 10 9 10', 'scan') + pa('M98 98c18 -8 30 -20 50 -24', 'flow') + plant(190, 120) },
+];
+const LABEL: Record<string, string> = { '1': '第一等級', '2': '第二等級', '3': '第三等級' };
+---
+
+<div class="hd">
+  <ul class="hd__key" aria-hidden="true">
+    <li data-c="1">第一等級：低風險</li>
+    <li data-c="2">第二等級：中風險</li>
+    <li data-c="3">第三等級：高風險</li>
+  </ul>
+  <ul class="hd__rooms">
+    {
+      rooms.map((x) => (
+        <li style={`--k: var(--hue-${x.hue})`}>
+          <svg class="art" viewBox="0 0 200 122" aria-hidden="true" focusable="false" style={`--k: var(--hue-${x.hue})`} set:html={x.svg} />
+          <h4>{x.name}</h4>
+          <ul>
+            {x.items.map(([c, name]) => (
+              <li data-on={c} data-c={c}>
+                {name}
+                <span class="sr-only">，{LABEL[c!]}</span>
+              </li>
+            ))}
+          </ul>
+        </li>
+      ))
+    }
+  </ul>
+</div>
+
+<style is:inline>
+  .hd { padding: clamp(0.8rem, 2cqi, 1.4rem); }
+  .hd ul { margin: 0; padding: 0; list-style: none; }
+  .hd__key { display: flex; flex-wrap: wrap; gap: 0.3rem 1.4rem; margin-block-end: 0.9rem !important; font-size: var(--fs-s); }
+  .hd [data-c] { display: flex; align-items: center; gap: 0.5rem; }
+  .hd [data-c]::before { content: attr(data-c); flex: none; display: grid; place-items: center; inline-size: 1.4rem; block-size: 1.4rem; font-size: 0.8rem; font-weight: var(--fw-bold); }
+  .hd [data-c='1']::before { border-radius: 50%; background: color-mix(in oklab, var(--hue-medical-devices) 30%, var(--room-base)); }
+  .hd [data-c='2']::before { border-radius: 0.3rem; background: var(--art-glow); color: var(--art-ink); }
+  .hd [data-c='3']::before { border-radius: 0.3rem; background: color-mix(in oklab, var(--hue-pharma) 62%, var(--art-ink)); color: var(--art-paper); }
+  .hd__rooms { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.7rem; }
+  .hd__rooms > li { overflow: hidden; border-radius: var(--radius-m); background: color-mix(in oklab, var(--k) 13%, var(--room-base)); }
+  .hd__rooms svg { display: block; inline-size: 100%; block-size: auto; padding: 0.7rem 0.6rem 0; border-block-end: 4px solid color-mix(in oklab, var(--k) 55%, var(--art-ink)); }
+  .hd__rooms h4 { margin: 0; padding: 0.6rem 0.9rem 0.1rem; font-size: var(--fs-m); }
+  .hd__rooms ul { padding: 0.1rem 0.9rem 0.9rem; font-size: var(--fs-s); line-height: 1.9; }
+  .hd .hotc { fill: var(--art-hot); }
+  @container plate (max-width: 48rem) {
+    .hd__rooms { grid-template-columns: 1fr 1fr; }
+  }
+  @container plate (max-width: 30rem) {
+    .hd__rooms { grid-template-columns: 1fr; }
+    .hd__rooms > li { display: grid; grid-template-columns: 9rem minmax(0, 1fr); grid-template-rows: auto 1fr; }
+    .hd__rooms svg { grid-row: 1 / span 2; align-self: center; border: 0; padding: 0.5rem 0 0.5rem 0.6rem; }
+  }
+</style>

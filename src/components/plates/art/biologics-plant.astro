@@ -1,0 +1,68 @@
+---
+/**
+ * 生物藥工廠剖面: eight rooms in process order. Four on the upper floor (growing cells), four below (purifying, filling,
+ * testing). Rooms stack into a list on narrow screens.
+ */
+import { ci, pa, person, r, times } from '../draw';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+const tank = (x: number, w: number, h: number, liquid: string) =>
+  r(x, 116 - h, w, h, 'p', w * 0.28) + r(x, 116 - h * 0.66, w, h * 0.66, liquid, w * 0.22) + pa(`M${x + w / 2} ${112 - h}v${h * 0.7}M${x + w * 0.28} ${116 - h * 0.34}h${w * 0.44}`, 'sm') + r(x + w * 0.32, 110 - h, w * 0.36, 7, 'n', 2) + times(4, (i) => ci(x + w * (0.25 + 0.17 * i), 116 - h * (0.18 + 0.1 * (i % 3)), 2, 'p')) + r(x + 4, 114, 4, 6, 'n') + r(x + w - 8, 114, 4, 6, 'n');
+const vial = (x: number, y: number, c = 'b') => r(x, y - 20, 12, 20, 'p', 2) + r(x, y - 12, 12, 12, c, 2) + r(x + 2, y - 25, 8, 6, 'd', 1);
+const rooms = [
+  { on: '1', hue: 'research-tools', name: '細胞庫', text: '同一株細胞分裝冷凍，每一批都從這裡開始。',
+    svg: r(22, 48, 54, 72, 'b', 8) + r(18, 40, 62, 12, 'd', 5) + `<g class="puff">${ci(34, 36, 7, 'fog')}${ci(50, 30, 9, 'fog')}${ci(66, 35, 7, 'fog')}</g>` + times(5, (i) => r(98 + i * 15, 70, 9, 22, 'p', 3) + r(98 + i * 15, 80, 9, 12, i % 2 ? 'a' : 'b', 3) + r(97 + i * 15, 66, 11, 6, 'd', 2)) + r(90, 92, 88, 6, 'n', 2) + r(98, 98, 5, 22, 'n') + r(166, 98, 5, 22, 'n') },
+  { on: '1', hue: 'biotech', name: '放大培養', text: '細胞從小瓶養到大瓶，一次換大一點的容器。',
+    svg: times(3, (i) => { const s = [0.55, 0.8, 1.15][i]!, x = [34, 82, 148][i]!; return `<g transform="translate(${x} 104) scale(${s})">${pa('M-8 -62h16v18l22 38a5 5 0 0 1 -4 6h-52a5 5 0 0 1 -4 -6l22 -38z', 'p')}${pa('M-17 -28h34l13 22a5 5 0 0 1 -4 6h-52a5 5 0 0 1 -4 -6z', 'a')}${ci(-6, -14, 3, 'p')}${ci(8, -10, 2.4, 'p')}</g>`; }) + r(8, 104, 184, 6, 'd', 2) + r(18, 110, 5, 10, 'n') + r(176, 110, 5, 10, 'n') },
+  { on: '1', hue: 'cdmo', name: '生物反應器', text: '在大槽裡控制溫度、氧氣和養分，讓細胞製造蛋白質。',
+    svg: tank(20, 74, 96, 'a') + tank(112, 46, 66, 'b') + pa('M94 34h41v16', 'sm') + person(180, 120, { top: 'p', arm: 'up', hair: 1 }) },
+  { on: '2', hue: 'api-materials', name: '離心與過濾', text: '把細胞和碎屑分開，只留下含有藥的液體。',
+    svg: r(24, 60, 66, 56, 'b', 8) + r(20, 52, 74, 12, 'd', 5) + `<g class="spin fast" style="transform-origin:57px 90px">${pa('M57 72v36M39 90h36', 'sp')}</g>` + ci(57, 90, 5, 'n') + pa('M94 84h30', 'sm') + r(124, 46, 20, 70, 'p', 6) + times(5, (i) => r(127, 54 + i * 12, 14, 5, 'a', 1)) + r(154, 46, 20, 70, 'p', 6) + times(5, (i) => r(157, 54 + i * 12, 14, 5, 'a', 1)) + r(118, 114, 62, 6, 'n', 2) },
+  { on: '2', hue: 'clinical-cro', name: '層析純化', text: '液體流過填滿樹脂的管柱，抗體被抓住，雜質流走。',
+    svg: times(3, (i) => { const x = 22 + i * 58; return r(x, 26, 36, 84, 'p', 4) + r(x + 3, 48, 30, 56, ['a', 'b', 'c'][i]!, 2) + times(12, (j) => ci(x + 8 + (j % 4) * 7, 54 + Math.floor(j / 4) * 16, 2.4, 'p')) + r(x - 2, 20, 40, 8, 'd', 2) + r(x - 2, 108, 40, 8, 'd', 2); }) + pa('M58 114h18M116 114h18', 'flow') + r(14, 116, 172, 4, 'm') },
+  { on: '2', hue: 'drug-discovery', name: '去除病毒', text: '用低酸鹼值和極細的濾膜，把可能混進來的病毒去掉。',
+    svg: r(18, 40, 50, 76, 'p', 10) + r(18, 62, 50, 54, 'b', 8) + `<text x="43" y="94" text-anchor="middle" class="bp__t">pH</text>` + pa('M68 84h28', 'sm') + r(96, 34, 44, 82, 'd', 6) + times(7, (i) => pa(`M102 ${44 + i * 10}h32`, 'sp')) + times(5, (i) => `<g transform="translate(${[84, 78, 90, 80, 88][i]} ${[50, 62, 40, 34, 70][i]})">${ci(0, 0, 4, 'g')}</g>`) + pa('M140 84h18', 'sm') + r(158, 62, 26, 54, 'p', 6) + r(158, 78, 26, 38, 'c', 6) },
+  { on: '3', hue: 'pharma', name: '無菌充填', text: '在無菌環境裡裝進小瓶或針筒，這一步最怕污染。',
+    svg: r(8, 14, 184, 86, 'c', 6) + pa('M100 14v18', 'sm') + r(86, 30, 28, 14, 'd', 3) + r(96, 44, 8, 12, 'm', 1) + r(12, 92, 176, 8, 'n', 3) + times(6, (i) => vial(20 + i * 28, 92, i < 3 ? 'c' : 'a')) + times(8, (i) => ci(22 + i * 22, 96, 2.4, 'm')) + r(22, 100, 5, 20, 'n') + r(173, 100, 5, 20, 'n') },
+  { on: '4', hue: 'medical-devices', name: '檢驗與放行', text: '每一批都要驗過含量、純度和無菌，合格才能出廠。',
+    svg: r(10, 88, 116, 6, 'd', 1) + r(16, 94, 4, 26, 'n') + r(114, 94, 4, 26, 'n') + r(18, 40, 62, 46, 'n', 4) + r(21, 43, 56, 40, 'night', 2) + pa('M26 78c8 0 9 -28 14 -28s5 28 12 28s6 -14 10 -14s4 14 10 14', 'scan') + vial(92, 88, 'a') + vial(108, 88, 'b') + person(146, 120, { top: 'p', arm: 'out', skin: 2, flip: true }) + r(158, 34, 34, 44, 'p', 3) + r(163, 42, 20, 3, 'c', 1) + r(163, 49, 24, 3, 'c', 1) + pa('M165 64l6 6l12 -13', 'bp__ok') },
+];
+---
+
+<ol class="bp">
+  {
+    rooms.map((x, i) => (
+      <li data-on={x.on} style={`--k: var(--hue-${x.hue})`}>
+        <svg class="art" viewBox="0 0 200 122" aria-hidden="true" focusable="false" style={`--k: var(--hue-${x.hue})`} set:html={x.svg} />
+        <p>
+          <b>
+            <i>{i + 1}</i>
+            {x.name}
+          </b>
+          {x.text}
+        </p>
+      </li>
+    ))
+  }
+</ol>
+
+<style is:inline>
+  .bp { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.5rem; margin: 0; padding: clamp(0.6rem, 1.6cqi, 1.1rem); list-style: none; background: color-mix(in oklab, var(--art-ink) 72%, var(--plate-bg)); }
+  .bp li { display: flex; flex-direction: column; background: var(--plate-bg); }
+  .bp svg { display: block; inline-size: 100%; block-size: auto; padding: 0.8rem 0.6rem 0; background: color-mix(in oklab, var(--k) 15%, var(--room-base)); border-block-end: 4px solid color-mix(in oklab, var(--k) 60%, var(--art-ink)); }
+  .bp p { margin: 0; padding: 0.7rem 0.8rem 0.9rem; font-size: var(--fs-s); line-height: 1.6; }
+  .bp b { display: flex; align-items: center; gap: 0.5rem; margin-block-end: 0.2rem; font-size: var(--fs-m); }
+  .bp b i { display: grid; place-items: center; inline-size: 1.5rem; block-size: 1.5rem; border-radius: 50%; background: var(--art-ink); color: var(--art-paper); font-size: 0.85rem; font-style: normal; }
+  .bp .bp__t { fill: var(--art-ink); font: 700 17px/1 system-ui, sans-serif; }
+  .bp .bp__ok { fill: none; stroke: var(--ka); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+  @container plate (max-width: 52rem) {
+    .bp { grid-template-columns: 1fr 1fr; }
+  }
+  @container plate (max-width: 26rem) {
+    .bp { grid-template-columns: 1fr; }
+    .bp li { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); }
+    .bp svg { block-size: 100%; border-block-end: 0; border-inline-end: 4px solid color-mix(in oklab, var(--k) 60%, var(--art-ink)); }
+  }
+</style>

@@ -1,0 +1,56 @@
+---
+/** 基因定序流程: six stages from a blood sample to a report. */
+import { ci, pa, person, r, times } from '../draw';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+const BASE = ['a', 'g', 'b', 'd'];
+const helix = (x: number, y: number, n: number, w = 11, step = 8) =>
+  times(n, (i) => { const s = Math.sin(i * 0.75) * w; return `<path d="M${(x - s).toFixed(1)} ${y + i * step}L${(x + s).toFixed(1)} ${y + i * step}" class="sn"/>${ci(Number((x - s).toFixed(1)), y + i * step, 3.4, 'a')}${ci(Number((x + s).toFixed(1)), y + i * step, 3.4, 'g')}`; });
+const read = (x: number, y: number, n: number, seed: number, mark = -1) => times(n, (i) => r(x + i * 8, y, 7, 8, i === mark ? 'hotc' : BASE[(i * 3 + seed) % 4]!, 1));
+const stages = [
+  { on: '1', hue: 'pharma', name: '取樣', text: '抽血、刮口腔黏膜，或取一小塊腫瘤。', svg: person(44, 120, { top: 'b', arm: 'out' }) + r(84, 40, 26, 74, 'p', 12) + r(84, 66, 26, 48, 'hotc', 12) + r(80, 32, 34, 12, 'a', 3) + pa('M128 76h34M152 66l12 10l-12 10', 'sm') },
+  { on: '1', hue: 'biotech', name: '取出 DNA', text: '把細胞打開，去掉蛋白質，只留 DNA。', svg: pa('M22 74c0 -26 22 -40 46 -40s44 14 44 40s-20 40 -44 40s-46 -14 -46 -40z', 'c') + ci(66, 76, 20, 'b') + helix(66, 62, 4, 9, 9) + pa('M116 76h22', 'sm') + helix(162, 18, 12, 14, 8.5) },
+  { on: '1', hue: 'research-tools', name: '剪短、貼標籤', text: '剪成小段，兩端接上標籤，機器才認得。', svg: times(6, (i) => { const x = 16 + (i % 2) * 92, y = 26 + Math.floor(i / 2) * 30; return r(x, y, 12, 12, 'n', 3) + read(x + 14, y + 2, 6, i) + r(x + 64, y, 12, 12, 'n', 3); }) },
+  { on: '2', hue: 'clinical-cro', name: '機器讀字母', text: '同時讀上億個小段，一個字母一個字母地讀。', svg: r(24, 18, 152, 98, 'b', 10) + r(36, 30, 84, 54, 'night', 4) + times(6, (j) => times(11, (i) => ci(43 + i * 7, 36 + j * 8.5, 2.2, ['a', 'g', 'p', 'c'][(i * 5 + j * 3) % 4]!))) + r(130, 30, 36, 24, 'p', 3) + r(130, 60, 36, 6, 'd', 2) + r(130, 71, 24, 6, 'd', 2) + r(36, 94, 128, 10, 'd', 3) + ci(158, 99, 3, 'g') },
+  { on: '3', hue: 'drug-discovery', name: '電腦拼回去', text: '把小段和標準序列對齊，拼成完整的樣子。', svg: read(12, 100, 22, 0) + read(20, 84, 9, 1) + read(68, 70, 10, 3) + read(36, 56, 8, 3) + read(116, 84, 8, 1) + read(108, 56, 9, 0) + read(12, 42, 7, 0) + read(76, 42, 9, 0) + r(12, 112, 176, 4, 'n') },
+  { on: '3', hue: 'medical-devices', name: '找出不同', text: '標出和標準不一樣的位置，再判斷有沒有意義。', svg: r(16, 12, 104, 106, 'p', 5) + read(26, 26, 10, 0, 6) + read(26, 40, 10, 0, 6) + read(26, 54, 10, 0) + r(26, 74, 70, 5, 'c', 2) + r(26, 84, 84, 5, 'c', 2) + r(26, 94, 52, 5, 'c', 2) + ci(150, 58, 26, 'c') + pa('M150 58m-26 0a26 26 0 1 0 52 0a26 26 0 1 0 -52 0M169 77l18 20', 'sq__lens') + times(3, (i) => r(137 + i * 9, 53, 8, 10, i === 1 ? 'hotc' : 'b', 1)) },
+];
+---
+
+<ol class="sq">
+  {
+    stages.map((s, i) => (
+      <li data-on={s.on} style={`--k: var(--hue-${s.hue})`}>
+        <svg class="art" viewBox="0 0 200 122" aria-hidden="true" focusable="false" style={`--k: var(--hue-${s.hue})`} set:html={s.svg} />
+        <p>
+          <b>
+            {i + 1}. {s.name}
+          </b>
+          {s.text}
+        </p>
+      </li>
+    ))
+  }
+</ol>
+
+<style is:inline>
+  .sq { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem 1.6rem; margin: 0; padding: clamp(0.9rem, 2.4cqi, 1.8rem); list-style: none; }
+  .sq li { position: relative; }
+  .sq svg { display: block; inline-size: 100%; block-size: auto; padding: 0.8rem; border-radius: var(--radius-m); background: color-mix(in oklab, var(--k) 14%, var(--room-base)); }
+  .sq p { margin: 0.6rem 0 0; font-size: var(--fs-s); line-height: 1.6; }
+  .sq b { display: block; font-size: var(--fs-m); }
+  .sq .hotc { fill: var(--art-hot); }
+  .sq .sq__lens { fill: none; stroke: var(--art-ink); stroke-width: 6; stroke-linecap: round; }
+  .sq li:not(:nth-child(3n))::after { content: ''; position: absolute; inset-inline-end: -1.2rem; inset-block-start: 25%; border: 0.55rem solid transparent; border-inline-start: 0.8rem solid var(--c-border-strong); border-inline-end: 0; }
+  @container plate (max-width: 42rem) {
+    .sq { grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .sq li::after { display: none; }
+  }
+  @container plate (max-width: 26rem) {
+    .sq { grid-template-columns: 1fr; }
+    .sq li { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 0.8rem; align-items: center; }
+    .sq p { margin: 0; }
+  }
+</style>

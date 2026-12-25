@@ -10,6 +10,22 @@ const DISEASES: Record<string, { intr: string; cond: string }> = {
     intr: 'semaglutide OR tirzepatide OR orforglipron OR retatrutide OR survodutide OR maridebart OR cagrilintide OR "GLP-1"',
     cond: 'obesity OR overweight OR "type 2 diabetes"',
   },
+  cancer: {
+    intr: '"antibody-drug conjugate" OR deruxtecan OR vedotin OR govitecan OR tirumotecan OR bispecific OR ivonescimab OR amivantamab OR teclistamab OR tarlatamab OR "CAR-T" OR autoleucel OR "chimeric antigen receptor"',
+    cond: 'cancer OR neoplasm OR carcinoma OR lymphoma OR myeloma OR leukemia',
+  },
+  autoimmune: {
+    intr: 'biological OR monoclonal antibody OR "JAK inhibitor" OR upadacitinib OR icotrokinra OR dupilumab OR risankizumab OR guselkumab OR efgartigimod OR obexelimab OR tulisokibart OR duvakitug OR amlitelimab',
+    cond: '"rheumatoid arthritis" OR psoriasis OR "psoriatic arthritis" OR "Crohn disease" OR "ulcerative colitis" OR "lupus" OR "atopic dermatitis" OR "myasthenia gravis"',
+  },
+  'brain-nerve': {
+    intr: 'AREA[InterventionType]DRUG OR AREA[InterventionType]BIOLOGICAL OR AREA[InterventionType]GENETIC',
+    cond: '"Alzheimer disease" OR "Parkinson disease" OR "amyotrophic lateral sclerosis" OR "multiple sclerosis" OR migraine',
+  },
+  'rare-diseases': {
+    intr: 'AREA[InterventionType]GENETIC OR "gene therapy" OR antisense OR siRNA OR "gene editing"',
+    cond: '"spinal muscular atrophy" OR "Duchenne" OR hemophilia OR "sickle cell" OR thalassemia OR "cystic fibrosis" OR amyloidosis OR "retinal dystrophy" OR "lysosomal storage" OR "rare diseases" OR "angioedema" OR "Huntington disease"',
+  },
 };
 const ACTIVE = 'RECRUITING|ACTIVE_NOT_RECRUITING|NOT_YET_RECRUITING|ENROLLING_BY_INVITATION';
 const STATUS: Record<string, string> = { RECRUITING: '招募中', ACTIVE_NOT_RECRUITING: '進行中，已停止招募', NOT_YET_RECRUITING: '尚未招募', ENROLLING_BY_INVITATION: '限受邀者參加' };

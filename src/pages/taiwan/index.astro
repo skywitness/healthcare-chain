@@ -2,6 +2,7 @@
 /** 台灣：強項、公司、再生醫療雙法、上市櫃月營收。 */
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../../components/ui/PageHero.astro';
+import Plate from '../../components/plates/Plate.astro';
 import SegmentArt from '../../components/plates/SegmentArt.astro';
 import CompanyRows from '../../components/company/CompanyRows.astro';
 import FactList from '../../components/shared/FactList.astro';
@@ -10,7 +11,7 @@ import Cite from '../../components/content/Cite.astro';
 import DataAsOf from '../../components/ui/DataAsOf.astro';
 import { registerSources } from '../../components/content/page-state';
 import { LAYERS, readData, safeCollection, SEGMENTS, segmentMeta } from '../../lib/collections';
-import { companyHref, segmentHref } from '../../lib/paths';
+import { companyHref, sectionHref, segmentHref } from '../../lib/paths';
 import { TaiwanFile, type TwRevenue } from '../../schemas/taiwan';
 
 const tw = TaiwanFile.parse(readData('taiwan.yaml'));
@@ -38,7 +39,8 @@ const max = top[0]?.revenue ?? 1;
 
     <section class="tws" aria-labelledby="map">
       <h2 id="map">公司分布</h2>
-      <p class="tws__p">每一格是一個環節，數字是本站收錄的台灣公司家數。空白不代表台灣沒有公司，只代表本站還沒收錄。</p>
+      <Plate id="taiwan-map" />
+      <p class="tws__p">下面每一格是一個環節，數字是主要業務在這個環節的台灣公司家數，以公司的主要角色計算。未上市櫃的公司多半沒有收錄。</p>
       <div class="twm">
         {LAYERS.map((l) => (
           <div class="twm__layer"><h3>{l.title}</h3>
@@ -73,7 +75,7 @@ const max = top[0]?.revenue ?? 1;
       </section>
     )}
 
-    <section class="tws" aria-labelledby="companies"><h2 id="companies">收錄的台灣公司</h2><CompanyRows companies={SEGMENTS.flatMap((s) => by(s.id))} showSegment /></section>
+    <section class="tws" aria-labelledby="companies"><h2 id="companies">完整檔案的台灣公司</h2><CompanyRows companies={SEGMENTS.flatMap((s) => by(s.id)).filter((c) => c.data.depth === 'full')} showSegment /><p class="tws__p tws__all"><a href={`${sectionHref('companies')}?region=TW`}>看全部 {list.length} 家台灣公司</a></p></section>
     <SourcesList sources={tw.sources} />
   </div>
 </BaseLayout>
@@ -88,6 +90,9 @@ const max = top[0]?.revenue ?? 1;
   .tws__p {
     max-width: 44em;
     margin-block-end: var(--space-4);
+  }
+  .tws__all {
+    margin-block-start: var(--space-4);
   }
   .tws__cols {
     display: grid;

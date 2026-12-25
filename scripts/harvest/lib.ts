@@ -3,14 +3,24 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 
 export const today = () => new Date().toISOString().slice(0, 10);
-export async function getJson<T>(url: string, tries = 4): Promise<T> {
+/** Retries on network errors, 429 and 5xx; any other refusal is final. */
+export async function get(url: string, tries = 4): Promise<Response> {
   for (let i = 1; ; i++) {
-    const res = await fetch(url, { headers: { Accept: 'application/json' }, signal: AbortSignal.timeout(60_000) });
-    if (res.ok) return (await res.json()) as T;
-    if (i >= tries || !(res.status === 429 || res.status >= 500)) throw new Error(`HTTP ${res.status} ${url}`);
+    let why: string;
+    try {
+      const res = await fetch(url, { headers: { Accept: '*/*' }, signal: AbortSignal.timeout(90_000) });
+      if (res.ok) return res;
+      why = `HTTP ${res.status} ${url}`;
+      if (!(res.status === 429 || res.status >= 500)) throw Object.assign(new Error(why), { final: true });
+    } catch (e) {
+      if ((e as { final?: boolean }).final) throw e;
+      why = `${(e as Error).message} ${url}`;
+    }
+    if (i >= tries) throw new Error(why);
     await new Promise((r) => setTimeout(r, 1500 * 2 ** (i - 1)));
   }
 }
+export const getJson = async <T>(url: string, tries = 4): Promise<T> => (await (await get(url, tries)).json()) as T;
 export function save(path: string, data: unknown) {
   mkdirSync(dirname(path), { recursive: true });
   writeFileSync(path, JSON.stringify(data, null, 1) + '\n');

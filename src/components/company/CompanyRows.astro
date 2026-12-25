@@ -20,6 +20,7 @@ const { companies, showSegment = false } = Astro.props;
           data-item
           data-layer={s.layer}
           data-region={d.region}
+          data-depth={d.depth}
           data-q={[d.nameZh, d.name, ...d.aliases, d.role, s.title, ...d.listings.map((l) => l.ticker)].join(' ')}
           style={`--k: var(--hue-${s.id})`}
         >

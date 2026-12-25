@@ -1,5 +1,6 @@
 // Content validator.
 //   npx tsx scripts/validate-data.ts                 every content file; references checked against files and src/data/ids.yaml
+//   npx tsx scripts/validate-data.ts --partial       same, but ids that are registered and not yet published only warn
 //   npx tsx scripts/validate-data.ts --only a b c    only the given files (staging paths work too)
 // ids.yaml is the register of every planned id, so writers can work in parallel; the full run also requires each
 // registered id to exist.
@@ -9,13 +10,13 @@ import { parse } from 'yaml';
 import { DrugLifeFile } from '../src/schemas/drug-life';
 import { makeSchemas, SEGMENT_IDS } from '../src/schemas/index';
 import { plateMeta } from '../src/schemas/plate';
-import { TaiwanFile, TwRevenueFile } from '../src/schemas/taiwan';
+import { TaiwanFile, TwCompaniesFile, TwRevenueFile } from '../src/schemas/taiwan';
 import { TrialSnapshotFile } from '../src/schemas/trials';
 import { UpdatesFile } from '../src/schemas/updates';
 import { collectionOf, idOf, listContentFiles, readEntry, type Coll } from './lib/registry';
 
 const argv = process.argv.slice(2);
-const only = argv.includes('--only');
+const only = argv.includes('--only'), partial = argv.includes('--partial');
 const files = only ? argv.filter((a) => !a.startsWith('--')).map((p) => p.replace(/\\/g, '/')) : listContentFiles();
 const ids = parse(readFileSync('src/data/ids.yaml', 'utf8')) as Record<string, string[]>;
 const reg = new Map<string, Set<string>>(Object.entries(ids).map(([k, v]) => [k, new Set(v)]));
@@ -93,9 +94,9 @@ for (const f of files) {
 if (!only) {
   for (const [c, set] of reg) {
     const have = new Set(listContentFiles().filter((f) => collectionOf(f) === c).map(idOf));
-    for (const id of set) if (!have.has(id)) err(`src/content/${c}/${id}`, 'registered in ids.yaml but missing');
+    for (const id of set) if (!have.has(id)) (partial ? warn : err)(`src/content/${c}/${id}`, 'registered in ids.yaml but missing');
   }
-  const data: [string, z.ZodType<any, any>][] = [['src/data/drug-life.yaml', DrugLifeFile], ['src/data/taiwan.yaml', TaiwanFile], ['src/data/updates.yaml', UpdatesFile], ['src/data/tw-revenue.json', TwRevenueFile]];
+  const data: [string, z.ZodType<any, any>][] = [['src/data/drug-life.yaml', DrugLifeFile], ['src/data/taiwan.yaml', TaiwanFile], ['src/data/updates.yaml', UpdatesFile], ['src/data/tw-revenue.json', TwRevenueFile], ['src/data/tw-companies.json', TwCompaniesFile]];
   for (const f of readdirSync('src/data/trials')) data.push([`src/data/trials/${f}`, TrialSnapshotFile]);
   for (const f of readdirSync('src/components/plates/meta')) data.push([`src/components/plates/meta/${f}`, plateMeta]);
   for (const [f, s] of data) {

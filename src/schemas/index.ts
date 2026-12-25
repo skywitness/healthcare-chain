@@ -85,6 +85,8 @@ export function makeSchemas(ref: Ref) {
 
   const company = z
     .strictObject({
+      /** full = 完整檔案（故事、財務、大事記）；brief = 簡短檔案（角色、簡介、產品） */
+      depth: z.enum(['full', 'brief']).default('full'),
       name: z.string(),
       nameZh: z.string(),
       aliases: z.array(z.string()).default([]),
@@ -110,7 +112,7 @@ export function makeSchemas(ref: Ref) {
             src: z.string().optional(),
           }),
         )
-        .min(2)
+        .min(1)
         .max(8),
       facts: z.array(Fact).max(6).default([]),
       financials: Financials.optional(),
@@ -129,8 +131,8 @@ export function makeSchemas(ref: Ref) {
       /** 2–4 段說明：怎麼賺錢、在鏈上的位置、值得觀察的事。每段至少一個來源。 */
       story: z
         .array(z.strictObject({ heading: z.string().min(4).max(24), text: z.string().min(60).max(420), src: z.array(z.string()).min(1) }))
-        .min(2)
-        .max(4),
+        .max(4)
+        .default([]),
       timeline: z
         .array(
           z.strictObject({
@@ -144,15 +146,24 @@ export function makeSchemas(ref: Ref) {
             src: z.string(),
           }),
         )
-        .min(3)
-        .max(10),
+        .max(10)
+        .default([]),
       ...meta,
-      sources: z.array(Source).min(3),
+      sources: z.array(Source).min(2),
     })
     .superRefine((c, ctx) => {
       const add = (path: string, message: string) => ctx.addIssue({ code: 'custom', path: [path], message });
       if (c.ownership === 'listed' && c.listings.length === 0) add('listings', 'listed company needs ≥1 listing');
       if (!c.segments.some((s) => s.id === c.primarySegment.id)) add('segments', 'segments must include primarySegment');
+      if (c.depth === 'brief') {
+        if (c.story.length) add('story', 'brief profiles have no story; put it in summary or use depth: full');
+        if (c.timeline.length > 4) add('timeline', 'brief profiles list at most 4 events');
+        return;
+      }
+      if (c.story.length < 2) add('story', 'needs 2–4 sections');
+      if (c.timeline.length < 3) add('timeline', 'needs 3–10 events');
+      if (c.products.length < 2) add('products', 'needs 2–8 products');
+      if (c.sources.length < 3) add('sources', 'needs ≥3 sources');
       if (!c.financials && !c.financialsNote) add('financialsNote', 'say why there are no financials');
     });
 

@@ -1,0 +1,94 @@
+---
+/**
+ * ADC 結構: an antibody with linkers and payloads, three labelled parts, and the four steps inside a cancer cell.
+ */
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+/** antibody: two arms, stem and hinge; `s` scales it */
+const ab = (x: number, y: number, s: number, rot = 0, load = true) => {
+  const pay = [[-28, -47], [-10, -17], [28, -47], [10, -17], [-13, 26], [13, 26], [-13, 58], [13, 58]] as const;
+  return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})"><g data-on="1 4" style="--k: var(--hue-biotech)"><path d="M-6 84v-84l-46 -78M6 84v-84l46 -78" class="ad__ab"/><path d="M-72 -62l-16 -28M72 -62l16 -28" class="ad__ab ad__light"/><path d="M-56 -84l-10 -14M56 -84l10 -14" class="ad__tip"/></g>${
+    load ? pay.map(([px, py]) => { const d = px < 0 ? -1 : 1; return `<g data-on="2 4"><path d="M${px} ${py}h${d * 17}" class="ad__link"/></g><g data-on="3 4" style="--k: var(--hue-digital-health)"><path d="M${px + d * 26} ${py - 9}l8 4.500v9l-8 4.500l-8 -4.500v-9z" class="a"/></g>`; }).join('') : ''
+  }</g>`;
+};
+const mol = (x: number, y: number, c = 'a') => `<path d="M${x} ${y - 6}l5.200 3v6l-5.200 3l-5.200 -3v-6z" class="${c}"/>`;
+const cell = (inner: string, dead = false) =>
+  `<path d="${dead ? 'M22 62c6 -14 24 -10 34 -20c12 -8 22 6 38 0c16 -2 14 18 30 24c10 10 -6 20 0 32c2 14 -20 8 -32 16c-14 8 -24 -6 -40 0c-16 2 -12 -14 -26 -20c-12 -8 -8 -22 -4 -32z' : 'M20 74c0 -30 28 -44 58 -44s60 14 60 44s-26 46 -58 46s-60 -14 -60 -46z'}" class="c"/><ellipse cx="82" cy="84" rx="24" ry="19" class="${dead ? 'm' : 'b'}"/>${inner}`;
+const rec = (x: number, y: number) => `<path d="M${x} ${y}v-9M${x} ${y - 9}l-5 -6M${x} ${y - 9}l5 -6" class="sa"/>`;
+const small = (x: number, y: number, rot = 0) => `<g transform="translate(${x} ${y}) rotate(${rot}) scale(.2)"><path d="M-6 84v-84l-46 -78M6 84v-84l46 -78" class="ad__ab"/></g>`;
+const scenes = [
+  { title: '認出癌細胞', text: '抗體黏上癌細胞表面特別多的靶點。', svg: cell(rec(56, 34) + rec(82, 31) + rec(108, 34)) + small(82, 6, 180) },
+  { title: '被吞進去', text: '細胞把靶點連同抗體一起包進來。', svg: cell('<circle cx="60" cy="60" r="17" class="p"/>' + small(60, 60, 20)) },
+  { title: '放出藥物', text: '進到細胞裡，連接子斷開，化療藥跑出來。', svg: cell(mol(48, 58) + mol(66, 50) + mol(102, 56) + mol(56, 96) + mol(112, 88)) },
+  { title: '細胞死亡', text: '有些藥還會漏到隔壁，殺死旁邊的癌細胞，也可能傷到正常細胞。', svg: cell(mol(140, 60) + mol(150, 84) + mol(44, 72), true) },
+];
+const parts = [
+  { on: '1', hue: 'biotech', name: '抗體', what: '認路。黏住癌細胞表面的靶點，例如 HER2。' },
+  { on: '2', hue: 'clinical-cro', name: '連接子', what: '綁住藥物。在血液裡要牢，進到細胞裡要能斷。' },
+  { on: '3', hue: 'digital-health', name: '藥物載荷', what: '毒性很強的化療藥。單獨打進血液，身體受不了。' },
+];
+---
+
+<div class="ad">
+  <svg class="art ad__fig" viewBox="0 0 260 240" aria-hidden="true" focusable="false" style="--k: var(--hue-biotech)" set:html={ab(130, 118, 1.05)} />
+  <dl class="ad__parts">
+    {
+      parts.map((p) => (
+        <div data-on={p.on} style={`--k: var(--hue-${p.hue})`}>
+          <dt>{p.name}</dt>
+          <dd>{p.what}</dd>
+        </div>
+      ))
+    }
+    <p>圖上畫了 8 個藥物。Enhertu 每個抗體平均約 8 個，其他產品數量不同。</p>
+  </dl>
+  <ol class="ad__steps" data-on="4">
+    {
+      scenes.map((s, i) => (
+        <li>
+          <svg class="art" viewBox="8 -14 152 140" aria-hidden="true" focusable="false" style="--k: var(--hue-pharma)" set:html={s.svg} />
+          <p>
+            <b>
+              {i + 1}. {s.title}
+            </b>
+            {s.text}
+          </p>
+        </li>
+      ))
+    }
+  </ol>
+</div>
+
+<style is:inline>
+  .ad { display: grid; grid-template-columns: minmax(0, 19rem) minmax(0, 1fr); gap: clamp(1rem, 3cqi, 2.4rem); align-items: center; padding: clamp(0.9rem, 2.6cqi, 2rem); }
+  .ad__fig { inline-size: 100%; block-size: auto; }
+  .ad__ab { fill: none; stroke: var(--ka, var(--hue-biotech)); stroke-width: 13; stroke-linecap: round; stroke-linejoin: round; }
+  .ad__light { stroke: var(--kb); }
+  .ad__tip { fill: none; stroke: var(--art-glow); stroke-width: 9; stroke-linecap: round; }
+  .ad__link { stroke: var(--hue-clinical-cro); stroke-width: 5; stroke-dasharray: 5 3; }
+  .ad__steps .ad__ab { stroke: var(--hue-biotech); stroke-width: 16; }
+  .ad__steps .a { fill: var(--hue-digital-health); }
+  .ad__parts { display: grid; gap: 0.7rem; margin: 0; }
+  .ad__parts > div { padding: 0.75rem 1rem; border-radius: var(--radius-m); background: color-mix(in oklab, var(--k) 17%, var(--room-base)); }
+  .ad__parts dt { font-weight: var(--fw-bold); }
+  .ad__parts dd { margin: 0; font-size: var(--fs-s); line-height: 1.65; }
+  .ad__parts > p { margin: 0; font-size: var(--fs-s); color: var(--c-fg-muted); }
+  .ad__steps { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.8rem; margin: 0; padding: 0; list-style: none; }
+  .ad__steps li { padding: 0.7rem; border-radius: var(--radius-m); background: var(--room-base); }
+  .ad__steps svg { inline-size: 100%; block-size: auto; max-block-size: 9rem; }
+  .ad__steps p { margin: 0.4rem 0 0; font-size: var(--fs-s); line-height: 1.6; }
+  .ad__steps b { display: block; font-size: var(--fs-m); }
+  @container plate (max-width: 52rem) {
+    .ad__steps { grid-template-columns: 1fr 1fr; }
+  }
+  @container plate (max-width: 40rem) {
+    .ad { grid-template-columns: 1fr; }
+    .ad__fig { max-inline-size: 15rem; margin-inline: auto; }
+  }
+  @container plate (max-width: 26rem) {
+    .ad__steps { grid-template-columns: 1fr; }
+    .ad__steps li { display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: 0.7rem; align-items: center; }
+    .ad__steps p { margin: 0; }
+  }
+</style>
