@@ -1,0 +1,212 @@
+kind: disease
+nameZh: 糖尿病腎病變
+nameEn: Diabetic kidney disease
+aliases: [糖尿病腎臟病, 糖尿病性腎病, DKD]
+group: kidney-urinary
+depth: short
+codes:
+  icd10: [E10.2, E11.2, N08.3]
+spot: m-torso-kidneys
+picture: kidneys
+oneLiner: 血糖長年偏高傷到腎臟的過濾網；台灣新開始洗腎的人，將近一半有糖尿病
+summary: 糖尿病會慢慢損壞腎臟裡過濾血液的小血管。早期沒有感覺，尿液裡先出現少量白蛋白，之後過濾功能逐年下降。台灣 2023 年新開始透析的人，45.2% 有糖尿病。除了控制血糖和血壓，近年已有三類新藥證明能減緩惡化，關鍵是早點驗尿、早點發現。
+mechanism:
+  text: 腎臟的過濾單位是一團細小的血管。長期高血糖和高血壓讓血管受傷，過濾網出現漏洞，原本該留在血裡的白蛋白漏進尿液，廢物也開始在身體裡堆積。
+  src: [niddk]
+causes:
+  - text: 糖尿病病史愈久、血糖和血壓愈高，風險愈大。
+    src: [niddk]
+  - text: 抽菸、吃太鹹、不活動、體重過重、有心臟病，或家人有腎衰竭，也會提高機會。
+    src: [niddk]
+signs:
+  - text: 多數人沒有症狀。唯一能早知道的方法，是定期檢查腎臟。
+    src: [niddk]
+detection:
+  - text: 驗尿中白蛋白，再抽血估算過濾率（eGFR）。美國國家衛生研究院建議，第二型糖尿病人，以及得病超過 5 年的第一型病人，每年檢查一次。
+    src: [niddk]
+numbers:
+  - label: 台灣新開始透析的人，患有糖尿病的比例
+    value: 45.2%
+    asOf: '2023'
+    src: tsn25
+    basis: official
+    note: 12,257 人中有 5,538 人，看的是有沒有糖尿病，不代表腎臟都是糖尿病弄壞的。
+  - label: 台灣糖尿病人合併腎病變的比例
+    value: 17.92%
+    asOf: '2014'
+    src: tw-dkd
+    note: 2005 年是 10.49%，用健保申報資料推算。
+    basis: study
+care:
+  - when: 尿中已有白蛋白
+    text: 血糖、血壓都要控制，並使用能保護腎臟的 ACEI 或 ARB 類降血壓藥。台灣 2024 年的跨學會指引，也把保護心臟與腎臟的新藥納入。
+    src: [niddk, tw-guide]
+treatments:
+  - kind: drug
+    title: SGLT2 抑制劑
+    text: 讓多餘的糖從尿排出，也降低腎臟過濾網的壓力。EMPA-KIDNEY 試驗收 6,609 名慢性腎臟病人（不一定有糖尿病），中位追蹤 2 年，腎臟病惡化或心血管死亡的比例是 13.1%，安慰劑組 16.9%。要留意生殖道感染。
+    drugs: [empagliflozin]
+    src: [empakidney, empareg, label-jardiance, tfda]
+  - kind: drug
+    title: finerenone（可申達）
+    text: 擋住會讓腎臟發炎、結疤的荷爾蒙訊號。5,734 人的試驗中位追蹤 2.6 年，腎臟明顯惡化的比例是 17.8%，安慰劑組 21.1%；主要風險是血鉀過高。台灣核准用於第二型糖尿病相關的慢性腎臟病。
+    drugs: [finerenone]
+    src: [fidelio, label-kerendia, tfda]
+  - kind: drug
+    title: 司美格魯肽（胰妥讚）
+    text: FLOW 試驗收 3,533 名第二型糖尿病合併腎臟病的人，中位追蹤 3.4 年，重大腎臟事件或心血管死亡的風險比安慰劑組低 24%。常見副作用是噁心、腹瀉。台灣的許可證已列入這項用途。
+    drugs: [semaglutide]
+    src: [flow, label-ozempic, tfda]
+taiwan:
+  - text: SGLT2 抑制劑從 2025 年 3 月起，健保有條件給付慢性腎臟病，限參加健保腎臟照護方案、腎功能和蛋白尿在規定範圍內的人，第一型糖尿病不給付。到 2026 年底，沒有查到 finerenone 的健保給付。
+    src: [nhi-216, nhi]
+research:
+  - title: 一開始就兩種藥一起用
+    stage: phase2
+    text: CONFIDENCE 試驗讓病人同時開始用 finerenone 和 empagliflozin，半年後尿中白蛋白比單用 finerenone 多降 29%，比單用 empagliflozin 多降 32%。這是替代指標，能不能減少洗腎還不知道。
+    src: [confidence]
+  - title: 從源頭減少醛固酮
+    stage: phase3
+    text: vicadrostat 阻斷身體製造醛固酮，這種荷爾蒙太多會傷腎。它加上 empagliflozin 的三期試驗收了 8,371 名慢性腎臟病人，台灣也有參加，預計 2026 年底收集完主要資料。
+    src: [ct-vica]
+trials:
+  cond: Diabetic Kidney Disease
+related: [chronic-kidney-disease, kidney-failure, type-2-diabetes, type-1-diabetes, hypertension, diabetic-retinopathy]
+glossary: [placebo, surrogate-endpoint, hormone, glp-1, phase-3, nhi-taiwan]
+plates: [kidney-filter]
+sources:
+  - key: niddk
+    title: 'Diabetic Kidney Disease'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tsn25
+    title: '2025 台灣腎病年報（全文）'
+    publisher: '台灣腎臟醫學會'
+    url: 'https://www.tsn.org.tw/twrds/20261218/342db34c-895f-46d1-857b-e4cbf0e423b8/342db34c-895f-46d1-857b-e4cbf0e423b8.pdf'
+    type: association
+    lang: zh-TW
+    published: '2026-12-18'
+    accessed: '2026-12-25'
+  - key: tw-dkd
+    title: 'Diabetes-related kidney, eye, and foot disease in Taiwan: An analysis of nationwide data from 2005 to 2014'
+    publisher: 'Journal of the Formosan Medical Association'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/31477486/'
+    type: paper
+    lang: en
+    published: '2019-08-30'
+    accessed: '2026-12-25'
+  - key: tw-guide
+    title: '2024 Taiwan clinical practice guideline for diabetic kidney disease: an executive summary'
+    publisher: 'Journal of the Formosan Medical Association'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/40841287/'
+    type: paper
+    lang: en
+    published: '2025-08-21'
+    accessed: '2026-12-25'
+  - key: empakidney
+    title: 'Empagliflozin in Patients with Chronic Kidney Disease（EMPA-KIDNEY）'
+    publisher: 'New England Journal of Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/36331190/'
+    type: paper
+    lang: en
+    published: '2022-11-04'
+    accessed: '2026-12-25'
+  - key: empareg
+    title: 'Empagliflozin, Cardiovascular Outcomes, and Mortality in Type 2 Diabetes（EMPA-REG OUTCOME）'
+    publisher: 'New England Journal of Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/26378978/'
+    type: paper
+    lang: en
+    published: '2015-09-17'
+    accessed: '2026-12-25'
+  - key: fidelio
+    title: 'Effect of Finerenone on Chronic Kidney Disease Outcomes in Type 2 Diabetes（FIDELIO-DKD）'
+    publisher: 'New England Journal of Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/33264825/'
+    type: paper
+    lang: en
+    published: '2020-10-23'
+    accessed: '2026-12-25'
+  - key: flow
+    title: 'Effects of Semaglutide on Chronic Kidney Disease in Patients with Type 2 Diabetes（FLOW）'
+    publisher: 'New England Journal of Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/38785209/'
+    type: paper
+    lang: en
+    published: '2024-05-24'
+    accessed: '2026-12-25'
+  - key: label-ozempic
+    title: 'openFDA：Ozempic 美國仿單'
+    publisher: '美國 FDA（openFDA）'
+    url: 'https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22OZEMPIC%22&limit=1'
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: label-jardiance
+    title: 'Jardiance 美國仿單（2025 年版）'
+    publisher: '美國 FDA'
+    url: 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/204629s063lbl.pdf'
+    type: regulator
+    lang: en
+    published: '2025'
+    accessed: '2026-12-25'
+  - key: label-kerendia
+    title: 'Kerendia 美國仿單（2026 年 9 月版）'
+    publisher: '美國 FDA'
+    url: 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215341s011lbl.pdf'
+    type: regulator
+    lang: en
+    published: '2026-09-16'
+    accessed: '2026-12-25'
+  - key: confidence
+    title: 'Finerenone with Empagliflozin in Chronic Kidney Disease and Type 2 Diabetes（CONFIDENCE）'
+    publisher: 'New England Journal of Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/40470996/'
+    type: paper
+    lang: en
+    published: '2025-06-05'
+    accessed: '2026-12-25'
+  - key: ct-vica
+    title: 'BI 690517 (vicadrostat) in Combination With Empagliflozin in Patients With CKD（NCT06531824）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT06531824'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: tfda
+    title: '全部藥品許可證資料集（資料集 9122）'
+    publisher: '衛生福利部食品藥物管理署'
+    url: 'https://data.gov.tw/dataset/9122'
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+  - key: nhi-216
+    title: '藥品給付規定 2.16 Dapagliflozin（如 Forxiga）、Empagliflozin（如 Jardiance）（2025-03-01 起）'
+    publisher: '健保署條文，成大醫院血液科網站逐字轉載'
+    url: 'https://nhi.hematology.tw/d/2.16'
+    type: law
+    lang: zh-TW
+    published: '2025-03-01'
+    accessed: '2026-12-25'
+    note: '只引用網頁逐字轉載的健保署條文。'
+  - key: nhi
+    title: '全民健康保險藥物給付項目及支付標準（附件二品項表、附件六給付規定）'
+    publisher: '全國法規資料庫'
+    url: 'https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060035'
+    type: law
+    lang: zh-TW
+    published: '2026-08-24'
+    accessed: '2026-12-25'
+    note: '附件二與附件六是 2026 年 1 月的公告內容'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-7
+  checkedBy: disease-checker-o
+  checkedOn: "2026-12-25"
+  notes: "逐條核對；更正「洗腎主因是糖尿病」的說法（年報統計的是合併糖尿病的比例），CONFIDENCE 改為二期，補上追蹤時間。"

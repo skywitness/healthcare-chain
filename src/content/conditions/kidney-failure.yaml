@@ -1,0 +1,363 @@
+kind: disease
+nameZh: 末期腎臟病與透析
+nameEn: Kidney failure (end-stage kidney disease)
+aliases: [尿毒症, 洗腎, 末期腎衰竭, ESRD, ESKD]
+group: kidney-urinary
+depth: full
+codes:
+  icd10: [N18.6, Z99.2]
+spot: m-torso-kidneys
+picture: kidneys
+oneLiner: "腎臟幾乎停止工作，要靠透析或換腎代替它的功能"
+summary: "腎臟功能剩不到正常的 15%，廢物和水分會堆在身體裡，就需要透析（俗稱洗腎）或腎臟移植。台灣 2023 年有將近 9 萬人長期透析，那一年新增約 1 萬 2,300 人，將近一半有糖尿病。扣除人口老化的影響，新增的比例從 2018 年起逐年下降。透析能延長生命，但只能代替一部分腎臟功能；適合換腎的人，換腎後通常活得比較久。"
+mechanism:
+  text: "腎臟不只濾掉廢物，也負責排水、平衡鈉和鉀這些電解質，還會製造荷爾蒙來調節血壓、造血和維持骨骼。功能剩不到 15% 時，這些工作全部受影響，人會水腫、疲倦，血壓也會升高。"
+  src: [nk-fail]
+types:
+- name: "長期、不會恢復的腎衰竭"
+  nameEn: End-stage kidney disease
+  text: "慢性腎臟病一路惡化到最後，需要終身透析或換腎。這是一般說的「末期腎臟病」。"
+  src: [nk-fail, nk-igan]
+- name: "急性腎衰竭後的透析"
+  nameEn: Dialysis-requiring acute kidney injury
+  text: "突然的傷害讓腎臟暫時停擺，有機會恢復。台灣 2022 年第一次透析的人（不分急性或慢性），三個月內約 48% 進入長期透析，約 32% 過世，其餘的人存活而且沒有進入長期透析。"
+  src: [nk-igan, twrds-all]
+causes:
+- text: "糖尿病長期傷害腎臟的過濾器，和末期腎臟病關係最密切。台灣 2023 年新開始透析的人，有 45% 患有糖尿病。"
+  src: [nk-cause, twrds-1]
+- text: "高血壓會慢慢弄壞腎臟血管，也是常見的主因。"
+  src: [nk-cause]
+- text: "腎絲球發炎也可能走到這一步。例如美國的資料顯示，A 型免疫球蛋白腎病變的病人，約五分之一在診斷後 10 年內腎衰竭。"
+  src: [nk-igan]
+- text: "年紀愈大風險愈高。台灣新透析病人的平均年齡是 68 歲，男性比女性多。"
+  src: [twrds-1]
+signs:
+- text: "常見的表現有腳和腳踝水腫、皮膚癢、疲倦、睡不好、噁心、食慾變差、體重減輕、尿量很少、抽筋，以及注意力變差。這些變化來得很慢，容易被忽略。"
+  src: [nk-fail]
+- text: "心臟病是另一個重大威脅，因為腎臟病和心臟病有共同的原因，也會互相加重。"
+  src: [nk-fail]
+detection:
+- text: "抽血換算出的腎絲球過濾率（eGFR）低於 15，就算腎衰竭。"
+  src: [nk-test]
+- text: "不是一到 15 就馬上透析。許多人在過濾率降到 5 到 10 之間才開始，要看症狀、營養和身體狀況，由醫師和病人一起決定。"
+  src: [nk-choose]
+- text: "多數人在開始透析前，已經在看腎臟科。台灣 2023 年新透析的人，89% 前一年看過腎臟科，不過也有 30% 在那一年住過加護病房。"
+  src: [twrds-1]
+numbers:
+- label: "台灣一年新開始長期透析的人數"
+  value: "12,257 人"
+  asOf: "2023"
+  src: twrds-all
+  basis: official
+  note: "每百萬人口 523 人；扣除年齡結構的影響後是 277 人，2019 年為 309 人"
+- label: "台灣正在長期透析的人數"
+  value: "89,551 人"
+  asOf: "2023"
+  src: twrds-1
+  basis: official
+  note: "每百萬人口 3,824 人；48% 有糖尿病"
+- label: "台灣透析病人的五年存活率"
+  value: "55.0%"
+  asOf: "2018"
+  src: twrds-1
+  basis: official
+  note: "2013–2018 年開始透析的病人；血液透析 53.4%，腹膜透析 69.0%，兩組病人的年齡和病情不同，不能直接比較"
+- label: "台灣一年在國內完成的腎臟移植"
+  value: "412 例"
+  asOf: "2023"
+  src: twrds-5
+  basis: official
+  note: "近五年最多；同年等待換腎的人約占透析病人的 9.7%"
+- label: "末期腎臟病占健保總支出的比例"
+  value: "8.0%"
+  asOf: "2023"
+  src: twrds-8
+  basis: official
+  note: "約 704 億點"
+care:
+- when: "還沒開始透析"
+  text: "在腎功能還夠用的時候，先了解血液透析、腹膜透析、換腎和保守治療的差別。選血液透析的人要先做手術建立血管通路，選腹膜透析的人要先在肚子裝管子。"
+  src: [nk-choose, nk-pd]
+- when: "適合換腎"
+  text: "換腎後的腎臟工作得比透析好，但要經過評估、找到合適的捐贈者，之後長期吃抗排斥藥。有親屬願意捐腎的人，不必在名單上等待。"
+  src: [nk-tx]
+- when: "需要長期透析"
+  text: "血液透析多半在院所做，通常每週三次、每次約四小時。腹膜透析可以在家自己做，每天換藥水，也可以在睡覺時用機器進行。台灣 2023 年底正在透析的人，92.6% 做血液透析，7.4% 做腹膜透析。"
+  src: [nk-hd, nk-pd, twrds-all]
+- when: "年長、體弱或有其他重病"
+  text: "可以選擇不透析，把重點放在減輕症狀和生活品質。2025 年的系統性回顧整理 24 項研究，共 2 萬 6 千多名 65 歲以上的病人。透析組的死亡率較低，但證據品質很差，沒辦法確定差多少，生活品質也看不出明顯差別。"
+  src: [nk-cons, cochck]
+treatments:
+- kind: device
+  title: "血液透析"
+  text: "把血引到體外的過濾器，洗掉廢物和多餘的水再送回身體。手臂上要先做好血管通路，才能反覆下針。過程中可能血壓下降或抽筋。"
+  src: [nk-hd, nk-choose]
+- kind: device
+  title: "血液透析過濾術"
+  text: "同樣把血引到體外清洗，另外用「對流」的方式多帶走一些廢物。整合 5 項隨機試驗、4,153 人的分析顯示，追蹤約 30 個月，死亡率是 23.3%，一般血液透析是 27.0%。"
+  src: [hdf]
+- kind: device
+  title: "腹膜透析"
+  text: "把透析液灌進肚子，靠腹膜當過濾器，幾小時後再放掉。好處是時間有彈性、可以在家做；要自己注意清潔，因為可能發生腹膜炎。"
+  src: [nk-pd, twrds-all]
+- kind: transplant
+  title: "腎臟移植"
+  text: "把一顆健康的腎臟放進身體，來源可以是過世的捐贈者或活體親屬。整合多項觀察性研究的分析發現，和留在等待名單上繼續透析的人相比，換腎者的死亡風險低約 55%，不過部分族群看不出明顯好處。換腎不是治癒，抗排斥藥要一直吃。"
+  src: [bmjtx, nk-tx]
+- kind: drug
+  title: "處理併發症的藥"
+  text: "貧血可以用紅血球生成素和鐵劑；台灣也核准口服藥 vadadustat，用於透析病人因慢性腎臟病造成的貧血。血磷太高時，可能要在用餐時搭配磷結合劑，減少身體吸收食物裡的磷。"
+  src: [nhi-epo, tfda, kdigoan, nk-fail]
+- kind: supportive
+  title: "保守治療"
+  text: "不透析也不換腎，由醫療團隊控制噁心、食慾差、貧血等症狀，並提早談好後續的照顧方式。"
+  src: [nk-cons]
+taiwan:
+- text: "健保全額給付透析。衛福部長說，這也是透析人數不會馬上下降的原因之一，因為照護品質好、病人活得久。"
+  src: [now-2025]
+- text: "器官來源遠遠不夠。2023 年等待換腎的病人中，能換到的不到 5%。2019 到 2023 年，國內換的腎臟超過一半來自過世的捐贈者。"
+  src: [twrds-5]
+- text: "健保署近年推動在家透析，包括腹膜透析和居家血液透析，並提高支付點數。"
+  src: [mm-2026]
+research:
+- title: "基因改造豬腎"
+  stage: phase1
+  text: "研究人員拿掉豬腎上容易引起排斥的成分，再加入人類的基因。美國一名病人 2025 年 1 月換上豬腎，271 天不必透析。後來豬腎的小血管受損、失去功能而取出，82 天後順利換上人腎，沒有發現豬的病原體傳染。2026 年 9 月發表的這份報告只有一個人。另一家公司正在進行預計收 50 人的試驗，主要資料預計 2028 年 10 月收集完。"
+  src: [xeno, t-xeno]
+- title: "魚油減少透析病人的心血管事件"
+  stage: clinical
+  text: "加拿大和澳洲的 PISCES 試驗把 1,228 名血液透析病人隨機分成魚油組和玉米油組，追蹤 3.5 年。每千人每天發生的嚴重心血管事件是 0.31 次對 0.61 次，不良事件差不多。受試者都是血液透析病人，不能套用到一般人。"
+  src: [pisces]
+- title: "Spironolactone 沒有幫助"
+  stage: phase3
+  text: "spironolactone 是用了很久的醛固酮阻斷藥，研究者想知道透析病人能不能也受益。ACHIEVE 試驗收 2,538 人，心血管死亡或因心臟衰竭住院的比例，和安慰劑組沒有差別，試驗因此提前結束。"
+  src: [achieve]
+- title: "換腎後停掉抗排斥藥"
+  stage: phase3
+  text: "MDR-101 把捐贈者的造血細胞一起輸給受贈者，讓免疫系統接受新腎臟。三期試驗收了 30 名換上手足腎臟的病人。用這種療法的 20 人中，15 人停掉所有抗排斥藥超過兩年，沒有人死亡或失去移植腎；也有 4 人後來又恢復用藥。這項試驗只收組織配對完全相合的手足，人數也很少。"
+  src: [mdr]
+trials:
+  cond: "\"End Stage Renal Disease\" OR \"End Stage Kidney Disease\" OR \"Kidney Failure, Chronic\""
+companies: [fresenius-medical-care, excelsior-medical]
+related: [chronic-kidney-disease, diabetic-kidney-disease, iga-nephropathy, polycystic-kidney-disease, acute-kidney-injury, hypertension, type-2-diabetes, restless-legs-syndrome]
+glossary: [hormone, clinical-trial, placebo, control-group, gene-editing, nhi-taiwan, tfda]
+plates: [kidney-filter]
+sources:
+- key: nk-fail
+  title: "What is Kidney Failure?"
+  publisher: 美國國家糖尿病、消化道與腎臟疾病研究所（NIDDK）
+  url: "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/what-is-kidney-failure"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nk-igan
+  title: "IgA Nephropathy"
+  publisher: 美國國家糖尿病、消化道與腎臟疾病研究所（NIDDK）
+  url: "https://www.niddk.nih.gov/health-information/kidney-disease/iga-nephropathy"
+  type: government
+  lang: en
+  published: "2022-09"
+  accessed: "2026-12-25"
+- key: twrds-all
+  title: "2025 台灣腎病年報（全文）"
+  publisher: 台灣腎臟醫學會、國家衛生研究院
+  url: "https://www.tsn.org.tw/twrds/20261218/342db34c-895f-46d1-857b-e4cbf0e423b8/342db34c-895f-46d1-857b-e4cbf0e423b8.pdf"
+  type: association
+  lang: zh-TW
+  published: "2026-12-18"
+  accessed: "2026-12-25"
+  note: "摘要見第 6–9 頁。"
+- key: nk-cause
+  title: "Causes of Chronic Kidney Disease in Adults"
+  publisher: 美國國家糖尿病、消化道與腎臟疾病研究所（NIDDK）
+  url: "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/causes"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: twrds-1
+  title: "2025 台灣腎病年報 第一章：2023 年台灣透析現況概述"
+  publisher: 台灣腎臟醫學會、國家衛生研究院
+  url: "https://www.tsn.org.tw/twrds/20261030/c2e90ab1-3303-4070-91fb-5300bab1b9ff/c2e90ab1-3303-4070-91fb-5300bab1b9ff.pdf"
+  type: association
+  lang: zh-TW
+  published: "2026-10-30"
+  accessed: "2026-12-25"
+- key: nk-test
+  title: "Chronic Kidney Disease Tests & Diagnosis"
+  publisher: 美國國家糖尿病、消化道與腎臟疾病研究所（NIDDK）
+  url: "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/tests-diagnosis"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nk-choose
+  title: "Choosing a Treatment for Kidney Failure"
+  publisher: 美國國家糖尿病、消化道與腎臟疾病研究所（NIDDK）
+  url: "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/choosing-treatment"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: twrds-5
+  title: "2025 台灣腎病年報 第五章：移植"
+  publisher: 台灣腎臟醫學會、國家衛生研究院
+  url: "https://www.tsn.org.tw/twrds/20261030/553e9ebd-e007-459f-94f0-023bc0ef72c4/553e9ebd-e007-459f-94f0-023bc0ef72c4.pdf"
+  type: association
+  lang: zh-TW
+  published: "2026-10-30"
+  accessed: "2026-12-25"
+- key: twrds-8
+  title: "2025 台灣腎病年報 第八章：醫療點數"
+  publisher: 台灣腎臟醫學會、國家衛生研究院
+  url: "https://www.tsn.org.tw/twrds/20261030/fb2196b2-97c7-4f0c-b250-567ef4369205/fb2196b2-97c7-4f0c-b250-567ef4369205.pdf"
+  type: association
+  lang: zh-TW
+  published: "2026-10-30"
+  accessed: "2026-12-25"
+- key: nk-pd
+  title: "Peritoneal Dialysis"
+  publisher: 美國國家糖尿病、消化道與腎臟疾病研究所（NIDDK）
+  url: "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/peritoneal-dialysis"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nk-tx
+  title: "Kidney Transplant"
+  publisher: 美國國家糖尿病、消化道與腎臟疾病研究所（NIDDK）
+  url: "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/kidney-transplant"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nk-hd
+  title: "Hemodialysis"
+  publisher: 美國國家糖尿病、消化道與腎臟疾病研究所（NIDDK）
+  url: "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/hemodialysis"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mm-2026
+  title: "2026 腎病年報出爐！首納透析前數據 腎友高血壓「7 成未達標」醫揭後果"
+  publisher: 健康醫療網，鏡週刊轉載
+  url: "https://www.mirrormedia.mg/external/healthnews_70611"
+  type: news
+  lang: zh-TW
+  published: "2026-12-05"
+  accessed: "2026-12-25"
+- key: nk-cons
+  title: "Conservative Management for Kidney Failure"
+  publisher: 美國國家糖尿病、消化道與腎臟疾病研究所（NIDDK）
+  url: "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/conservative-management"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: cochck
+  title: "Conservative kidney management versus dialysis for stage 5 chronic kidney disease in older people"
+  publisher: Cochrane Database of Systematic Reviews
+  url: "https://pubmed.ncbi.nlm.nih.gov/41363177/"
+  type: paper
+  lang: en
+  published: "2025-12-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: hdf
+  title: "Haemodiafiltration versus haemodialysis for kidney failure: an individual patient data meta-analysis of randomised controlled trials"
+  publisher: The Lancet
+  url: "https://pubmed.ncbi.nlm.nih.gov/39489903/"
+  type: paper
+  lang: en
+  published: "2024-10-25"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: bmjtx
+  title: "Survival for waitlisted kidney failure patients receiving transplantation versus remaining on waiting list: systematic review and meta-analysis"
+  publisher: BMJ
+  url: "https://pubmed.ncbi.nlm.nih.gov/35232772/"
+  type: paper
+  lang: en
+  published: "2022-03-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-epo
+  title: "藥品給付規定 4.1.1 紅血球生成素（健保署 2026-11-23 版）"
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: "https://nhi.hematology.tw/d/4.1.1"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: 衛生福利部食品藥物管理署
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證的適應症；查不到許可證的藥視為台灣未核准。"
+- key: kdigoan
+  title: "Evaluation and Management of Anemia in Chronic Kidney Disease: Synopsis of the Kidney Disease: Improving Global Outcomes 2026 Clinical Practice Guideline"
+  publisher: Annals of Internal Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/42735412/"
+  type: paper
+  lang: en
+  published: "2026-09-15"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: now-2025
+  title: "台灣洗腎人口仍高 石崇良揭「3 原因」恐不降反升"
+  publisher: NOWnews 今日新聞
+  url: "https://www.nownews.com/news/6761654"
+  type: news
+  lang: zh-TW
+  published: "2025-12-05"
+  accessed: "2026-12-25"
+- key: xeno
+  title: "Porcine kidney xenotransplantation as a bridge to allotransplantation: a first-in-human study"
+  publisher: The Lancet
+  url: "https://pubmed.ncbi.nlm.nih.gov/42692038/"
+  type: paper
+  lang: en
+  published: "2026-09-03"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: t-xeno
+  title: "10 GE Xenokidney in Patients With ESRD（NCT06878560）"
+  publisher: ClinicalTrials.gov
+  url: "https://clinicaltrials.gov/study/NCT06878560"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: pisces
+  title: "Fish-Oil Supplementation and Cardiovascular Events in Patients Receiving Hemodialysis"
+  publisher: New England Journal of Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/41201837/"
+  type: paper
+  lang: en
+  published: "2025-11-07"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: achieve
+  title: "Spironolactone versus placebo in patients undergoing maintenance dialysis (ACHIEVE): an international, parallel-group, randomised controlled trial"
+  publisher: The Lancet
+  url: "https://pubmed.ncbi.nlm.nih.gov/40818850/"
+  type: paper
+  lang: en
+  published: "2025"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mdr
+  title: "Induction of immune tolerance in living related human leukocyte antigen-matched kidney transplantation: A phase 3 randomized clinical trial"
+  publisher: American Journal of Transplantation
+  url: "https://pubmed.ncbi.nlm.nih.gov/39922283/"
+  type: paper
+  lang: en
+  published: "2025-02-06"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-8
+  checkedBy: disease-checker-o
+  checkedOn: "2026-12-25"
+  notes: "逐條核對台灣腎病年報與論文摘要；透析方式比例改用 2023 年官方數字，刪去來源沒有的說法，補上換腎與免疫耐受試驗的限制。"

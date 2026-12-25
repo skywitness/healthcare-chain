@@ -1,0 +1,139 @@
+kind: disease
+nameZh: 急性腎損傷
+nameEn: Acute kidney injury
+aliases: [急性腎衰竭, 急性腎功能衰竭, AKI]
+group: kidney-urinary
+depth: short
+codes:
+  icd10: [N17]
+spot: m-torso-kidneys
+picture: kidneys
+oneLiner: 腎臟在幾小時到幾天內突然失靈，常發生在重病、脫水或手術後，有機會恢復
+summary: 急性腎損傷是腎功能突然下降，廢物和水分排不出去。它多半發生在已經生病的人身上：嚴重感染、大量失血、脫水、大手術，或用了傷腎的藥。和慢性腎臟病不同，找到原因並及早處理，腎臟有機會恢復；但嚴重時要暫時洗腎，也可能危及生命。台灣的研究還發現，天氣愈熱，因急性腎損傷住院的人愈多。
+mechanism:
+  text: 腎臟需要大量血液流過才能工作。血壓太低或脫水時血流不足，腎臟細胞受損；毒素和發炎也會直接傷害它；結石等堵住出口，尿液排不出去，同樣會讓腎臟停擺。鉀離子、酸和多餘的水分堆積，嚴重時會危及生命。
+  src: [mlp, nice]
+causes:
+  - text: 敗血症等嚴重感染、脫水、失血、低血壓、心臟衰竭和大手術，是常見的誘因。65 歲以上、有慢性腎臟病或糖尿病的人特別容易發生。
+    src: [nice, nhs]
+  - text: 某些藥物會傷腎，包括非類固醇消炎止痛藥、部分抗生素、降血壓藥，以及檢查用的含碘顯影劑。
+    src: [nice, mlp]
+signs:
+  - text: 輕微時常常沒有感覺。可能尿量明顯變少、腳腫、噁心嘔吐、很疲倦、意識混亂或呼吸困難。尿量突然變少又不舒服，要儘快就醫。
+    src: [nhs]
+detection:
+  - text: 抽血看肌酸酐有沒有比平常高，並記錄尿量。很多人是住院時抽血才發現。懷疑阻塞時會做超音波。
+    src: [nhs, nice, mlp]
+numbers:
+  - label: 台灣第一次因急性腎損傷住院的紀錄
+    value: 474,949 筆
+    asOf: '2019'
+    src: tw-heat
+    note: 2008 到 2019 年合計，健保資料。
+    basis: study
+  - label: 台灣需要透析的急性腎損傷住院病人
+    value: 40,849 人
+    asOf: '2022'
+    src: tw-akd
+    note: 2015 年 7 月到 2022 年 6 月合計，全國健保資料。
+    basis: study
+care:
+  - when: 剛發生
+    text: 先處理原因：補水、治療感染、把血壓拉回來、解除阻塞，並檢討正在用的藥。英國指引不建議常規使用利尿劑，除非水分過多。
+    src: [nice, nhs]
+  - when: 藥物處理沒有效
+    text: 高血鉀、酸中毒、肺積水或尿毒症狀壓不下來時，用透析暫時代替腎臟。
+    src: [nice]
+treatments:
+  - kind: supportive
+    title: 找出並移除原因
+    text: 治療重點是讓腎臟有時間恢復：維持血壓與水分平衡，停掉或調整傷腎的藥，限制水分、鹽和鉀的攝取。英國指引不建議用低劑量 dopamine 治療。
+    src: [nice, mlp]
+  - kind: device
+    title: 暫時透析
+    text: 分成每次幾小時的血液透析，和 24 小時慢慢進行的連續性治療。2026 年法國發表一項 554 人的重症試驗：先用血液透析的一組，90 天死亡率是 63.1%，先用連續性治療的一組是 53.5%，試驗因此提前停止。
+    src: [nejm-icraki, nice]
+taiwan:
+  - text: 天氣熱是台灣要留意的誘因。2026 年發表的分析顯示，日均溫接近 30°C 以上時，每升高 1°C，因急性腎損傷首次住院的勝算增加約 14%，影響在當天最明顯。作者主張把護腎納入防熱計畫。
+    src: [tw-heat]
+research:
+  - title: 心臟手術前用藥預防
+    stage: clinical
+    text: 荷蘭的試驗讓 784 名要做心臟手術的人，在手術前一天到術後兩天用糖尿病藥 dapagliflozin 或安慰劑。一週內發生急性腎損傷的比例是 28% 對 52%。97% 的受試者是白人，也只看了術後一週，長期結果還不清楚。台灣的許可證沒有列入這項用途。
+    src: [jama-dapa, tfda]
+
+trials:
+  cond: Acute Kidney Injury
+related: [chronic-kidney-disease, kidney-failure, sepsis, heat-illness, heart-failure, kidney-stones]
+glossary: [placebo, contrast-agent, side-effect, inflammation, phase-3]
+plates: [kidney-filter]
+sources:
+  - key: nice
+    title: 'Acute kidney injury: prevention, detection and management（NG148）'
+    publisher: '英國國家健康與照顧卓越研究院（NICE）'
+    url: 'https://www.nice.org.uk/guidance/ng148/chapter/Recommendations'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nhs
+    title: 'Acute kidney injury (AKI)'
+    publisher: '英國國民保健署（NHS）'
+    url: 'https://www.nhs.uk/conditions/acute-kidney-injury/'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mlp
+    title: 'Acute kidney failure'
+    publisher: 'MedlinePlus（美國國家醫學圖書館）'
+    url: 'https://medlineplus.gov/ency/article/000501.htm'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw-heat
+    title: 'Association between ambient temperature and first recorded hospitalizations for acute kidney injury in Taiwan: a nationwide case-crossover study'
+    publisher: 'Environmental Health'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/43229209/'
+    type: paper
+    lang: en
+    published: '2026-09-30'
+    accessed: '2026-12-25'
+  - key: tw-akd
+    title: 'Comparison of Acute Kidney Disease Staging in Patients With Dialysis-requiring Acute Kidney Injury: A National Cohort Study From Taiwan'
+    publisher: 'Kidney Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/41209171/'
+    type: paper
+    lang: en
+    published: '2025-09-19'
+    accessed: '2026-12-25'
+  - key: nejm-icraki
+    title: 'Intermittent or Continuous Renal-Replacement Therapy in Acute Kidney Injury（ICRAKI）'
+    publisher: 'New England Journal of Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42873070/'
+    type: paper
+    lang: en
+    published: '2026-10-14'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: '全部藥品許可證資料集（資料集 9122）'
+    publisher: '衛生福利部食品藥物管理署'
+    url: 'https://data.gov.tw/dataset/9122'
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+  - key: jama-dapa
+    title: 'Dapagliflozin and Acute Kidney Injury Following Cardiac Surgery: A Randomized Clinical Trial'
+    publisher: 'JAMA'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42530910/'
+    type: paper
+    lang: en
+    published: '2026-09'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-7
+  checkedBy: disease-checker-o
+  checkedOn: "2026-12-25"
+  notes: "逐條核對；數字標明是多年合計，寫清楚兩種透析的比較方向，dapagliflozin 試驗改標「臨床研究」並補上台灣許可證依據。"

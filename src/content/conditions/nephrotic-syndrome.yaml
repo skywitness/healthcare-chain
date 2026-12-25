@@ -1,0 +1,187 @@
+kind: disease
+nameZh: 腎病症候群
+nameEn: Nephrotic syndrome
+aliases: [腎病綜合症, 微小病變, 膜性腎病變, 局部節段性腎絲球硬化]
+group: kidney-urinary
+depth: short
+codes:
+  icd10: [N04]
+spot: m-torso-kidneys
+picture: kidneys
+oneLiner: 腎臟過濾網漏掉太多蛋白質，全身水腫、尿液起泡，兒童和成人都會發生
+summary: 腎病症候群是一組狀況，不是單一疾病：大量蛋白尿、血中白蛋白太低、水腫、血脂升高。兒童以「微小病變」為主，成人常要做腎臟切片才能找到原因。治療先消水腫、減少蛋白尿，再壓制免疫系統，但不少人會反覆復發。美國 2026 年核准一種抗體藥，用於兒童期發病、容易復發的病人，以及膜性腎病變，台灣還沒有核准這兩項用途。
+mechanism:
+  text: 腎臟由上百萬個小小的過濾單位組成，平常會把蛋白質擋在血液裡。過濾網受傷或發炎時，白蛋白大量漏進尿液。血裡的蛋白不夠，身體就積水浮腫。抗體也跟著流失，所以容易感染；血液也比較容易凝成血塊。
+  src: [niddk]
+types:
+  - name: 微小病變
+    nameEn: Minimal change disease
+    text: 兒童最主要的原因。變化小到要用電子顯微鏡才看得見，所以叫這個名字。
+    src: [niddk, niddk-gd]
+  - name: 膜性腎病變
+    nameEn: Membranous nephropathy
+    text: 抗體堆積在過濾網的基底膜上，讓它變厚、發炎，是成人常見的原因。
+    src: [niddk, niddk-gd, tw-mn]
+  - name: 局部節段性腎絲球硬化
+    nameEn: FSGS
+    text: 一部分過濾單位結疤，比較容易走向腎衰竭。
+    src: [niddk, tw-ins]
+causes:
+  - text: 只傷腎臟的疾病，以上面三種最多。
+    src: [niddk]
+  - text: 全身疾病或外來因素也會引起，例如糖尿病、紅斑性狼瘡、B 型與 C 型肝炎、某些止痛消炎藥和遺傳變化。
+    src: [niddk]
+signs:
+  - text: 眼皮、腳踝、小腿或腹部浮腫，尿液泡沫多，體重因積水上升，容易疲倦、沒胃口。
+    src: [niddk]
+detection:
+  - text: 先驗尿看蛋白質流失多少，再抽血看白蛋白和血脂。成人常需要超音波和腎臟切片，才能分辨是哪一種。
+    src: [niddk]
+numbers:
+  - label: 台灣兒童每年新發生率
+    value: 每 10 萬名兒童 3.36 人
+    asOf: '2008'
+    src: tw-ins
+    note: 1996 年是 9.91 人。研究追蹤的 4,083 名病童中，3.6% 後來變成末期腎臟病。
+    basis: study
+care:
+  - when: 剛發病
+    text: 用利尿劑消水腫，用 ACEI 或 ARB 減少蛋白尿並降血壓，飲食限鹽，再依原因決定要不要壓制免疫。也建議接種肺炎鏈球菌和流感疫苗。
+    src: [niddk]
+treatments:
+  - kind: drug
+    title: 類固醇與免疫抑制劑
+    text: 讓攻擊腎臟的免疫反應安靜下來。有人會緩解後又復發，而類固醇用久了傷骨頭，所以一直在找替代方法。環孢靈在台灣核准用於類固醇無效或停不掉類固醇的病人。
+    src: [niddk, tw-bone, tfda]
+  - kind: immuno
+    title: 清除 B 細胞的抗體藥
+    text: rituximab 用來減少復發。日本一項試驗收 72 名常復發或離不開類固醇的成人，約一年後沒有復發的比例是 87%，安慰劑組 38%；用藥組約四成出現輸注反應。同類的 obinutuzumab，美國 2026 年 9 月核准用於兒童期發病、常復發或離不開類固醇的病人，11 月再核准膜性腎病變；仿單警告可能有嚴重感染。台灣沒有核准這些用途。
+    drugs: [rituximab]
+    src: [jama-rtx, fda-gaz-ped, fda-gaz-mn, label-gazyva, tfda]
+taiwan:
+  - text: rituximab 和 obinutuzumab 在台灣有許可證，但適應症沒有列入腎病症候群；obinutuzumab 有列狼瘡性腎炎。
+    src: [tfda]
+research:
+  - title: obinutuzumab 對膜性腎病變
+    stage: new
+    text: 142 名成人的三期試驗中，104 週後完全緩解的比例是 37%，用 tacrolimus 的對照組是 6%；嚴重不良事件是 17% 對 14%。美國在 2026 年 11 月核准這項用途。台灣也參加另一種抗體藥 felzartamab 的三期試驗。
+    src: [nejm-majesty, fda-gaz-mn, ct-felza]
+  - title: 保護結疤型的過濾細胞
+    stage: phase2
+    text: BI 764198 是口服藥，阻擋可能讓過濾細胞流失的 TRPC6 通道。62 名 FSGS 病人參加 12 週的試驗，蛋白尿減少至少四分之一的比例，用藥組 35%，安慰劑組 7%。人數少、時間短，還要更大的試驗。
+    src: [lancet-trpc6]
+trials:
+  cond: Nephrotic Syndrome
+related: [chronic-kidney-disease, kidney-failure, iga-nephropathy, lupus, diabetic-kidney-disease, hepatitis-b]
+glossary: [immune-system, antibody, placebo, monoclonal-antibody, phase-2, phase-3]
+plates: [kidney-filter]
+sources:
+  - key: niddk
+    title: 'Nephrotic Syndrome in Adults'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/kidney-disease/nephrotic-syndrome-adults'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: niddk-gd
+    title: 'Glomerular Disease'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/kidney-disease/glomerular-disease'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw-bone
+    title: 'Do patients with nephrotic syndrome have an increased risk of osteoporosis? A nationwide population-based retrospective cohort study in Taiwan'
+    publisher: 'BMJ Open'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/38719315/'
+    type: paper
+    lang: en
+    published: '2024-05-06'
+    accessed: '2026-12-25'
+  - key: tw-ins
+    title: 'Epidemiology and predictors of end-stage renal disease in Taiwanese children with idiopathic nephrotic syndrome'
+    publisher: 'Journal of Epidemiology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/22971550/'
+    type: paper
+    lang: en
+    published: '2012-09-08'
+    accessed: '2026-12-25'
+  - key: tw-mn
+    title: 'Association of phospholipase A2 receptor 1 polymorphisms with idiopathic membranous nephropathy in Chinese patients in Taiwan'
+    publisher: 'Journal of Biomedical Science'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/20937089/'
+    type: paper
+    lang: en
+    published: '2010-10-11'
+    accessed: '2026-12-25'
+  - key: jama-rtx
+    title: 'Rituximab for Relapsing Nephrotic Syndrome in Adults: A Randomized Clinical Trial'
+    publisher: 'JAMA'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/41191364/'
+    type: paper
+    lang: en
+    published: '2025'
+    accessed: '2026-12-25'
+  - key: fda-gaz-ped
+    title: 'Gazyva 補充申請核准函（BLA 125486/S-043）'
+    publisher: '美國 FDA'
+    url: 'https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125486Orig1s043ltr.pdf'
+    type: regulator
+    lang: en
+    published: '2026-09-25'
+    accessed: '2026-12-25'
+  - key: fda-gaz-mn
+    title: 'Gazyva 補充申請核准函（BLA 125486/S-044）'
+    publisher: '美國 FDA'
+    url: 'https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125486Orig1s044ltr.pdf'
+    type: regulator
+    lang: en
+    published: '2026-11-13'
+    accessed: '2026-12-25'
+  - key: label-gazyva
+    title: 'Gazyva 美國仿單（2026 年 9 月版）'
+    publisher: '美國 FDA'
+    url: 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/125486s043lbl.pdf'
+    type: regulator
+    lang: en
+    published: '2026-09-25'
+    accessed: '2026-12-25'
+  - key: nejm-majesty
+    title: 'Obinutuzumab or Tacrolimus in Primary Membranous Nephropathy（MAJESTY）'
+    publisher: 'New England Journal of Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42246654/'
+    type: paper
+    lang: en
+    published: '2026-06-05'
+    accessed: '2026-12-25'
+  - key: lancet-trpc6
+    title: 'TRPC6 inhibition for the treatment of focal segmental glomerulosclerosis（BI 764198）'
+    publisher: 'The Lancet'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/41616795/'
+    type: paper
+    lang: en
+    published: '2026-01-27'
+    accessed: '2026-12-25'
+  - key: ct-felza
+    title: 'Felzartamab in Adults With Primary Membranous Nephropathy（NCT06962800）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT06962800'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: tfda
+    title: '全部藥品許可證資料集（資料集 9122）'
+    publisher: '衛生福利部食品藥物管理署'
+    url: 'https://data.gov.tw/dataset/9122'
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-7
+  checkedBy: disease-checker-o
+  checkedOn: "2026-12-25"
+  notes: "逐條核對試驗摘要、美國核准函與台灣許可證；補上病人條件、輸注反應與嚴重不良事件，統一過濾單位的說法。"

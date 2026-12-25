@@ -1,0 +1,461 @@
+kind: disease
+nameZh: 慢性腎臟病
+nameEn: Chronic kidney disease (CKD)
+aliases: [慢性腎病, 腎功能不全, 慢性腎衰竭, CKD]
+group: kidney-urinary
+depth: full
+codes:
+  icd10: [N18]
+spot: m-torso-kidneys
+picture: kidneys
+oneLiner: "腎臟過濾血液的能力慢慢變差，早期通常沒有感覺"
+summary: "腎臟每天過濾血液、排掉廢物和多餘的水。糖尿病、高血壓或其他疾病長期傷害腎臟，過濾能力就會一點一點變差，嚴重之後多半無法恢復。2017 到 2020 年的全國調查發現，台灣每 10 個成人約有 1 人有慢性腎臟病，其中只有 8% 知道自己生病。早期通常沒有症狀，要靠抽血和驗尿才會發現。近幾年有好幾種藥證實能讓惡化變慢，所以早點發現很重要。"
+mechanism:
+  text: "腎臟裡有許多微小的過濾器，由細小的血管組成。血糖或血壓長期太高，會把過濾器弄壞。壞掉的過濾器攔不住蛋白質，蛋白質就漏進尿裡；廢物和水分則留在身體裡，讓血壓更高，又回頭再傷腎臟。"
+  src: [nk-cause]
+types:
+- name: "第 1、2 期"
+  nameEn: Stage G1–G2
+  text: "過濾率在 60 以上，看起來還正常或只略降，但尿裡已經有蛋白質等受損跡象。台灣成人約 2.8% 屬於這兩期。"
+  src: [nahsit, nahckd]
+- name: "第 3 期（3a、3b）"
+  nameEn: Stage G3a–G3b
+  text: "過濾率 30 到 59。這是台灣最常見的一期，約占成人的 6.5%。"
+  src: [nahsit, nahckd]
+- name: "第 4 期"
+  nameEn: Stage G4
+  text: "過濾率 15 到 29，功能明顯不足。官方衛教建議，在真正需要之前就先了解透析、換腎等選擇。"
+  src: [nahsit, nk-choose]
+- name: "第 5 期"
+  nameEn: Stage G5
+  text: "過濾率低於 15，也就是腎衰竭。多數人需要透析或換腎。"
+  src: [nahsit, nk-test]
+causes:
+- text: "糖尿病是最常見的原因之一。血糖長期太高會傷害腎臟的過濾器，讓蛋白質漏到尿裡。"
+  src: [nk-cause]
+- text: "高血壓會弄壞腎臟的血管，而腎臟壞了又會讓血壓更高，兩者互相拖累。"
+  src: [nk-cause]
+- text: "其他原因包括腎絲球發炎（例如 A 型免疫球蛋白腎病變）、紅斑性狼瘡、多囊腎等遺傳病，以及急性腎損傷之後沒有完全恢復。"
+  src: [nk-cause]
+- text: "有些藥會傷腎。非類固醇消炎止痛藥就是常見的例子，有腎臟病、糖尿病或高血壓的人風險更高。含馬兜鈴酸的中草藥也會提高腎臟病的風險，台灣從 2003 年起禁用。"
+  src: [nk-manage, aa, aaban]
+- text: "2017 到 2020 年的全國調查發現，年長、男性、三酸甘油酯過高、痛風或高尿酸、活動量少，以及社經地位較低的人，比較容易有慢性腎臟病。大約每 8 名病人有 1 名找不到明確原因。"
+  src: [nahckd]
+signs:
+- text: "早期通常沒有感覺。等到出現疲倦、浮腫、尿量改變、食慾變差，腎功能可能已經下降一段時間了。"
+  src: [hpa-kidney]
+- text: "除了走向腎衰竭，慢性腎臟病也會增加心臟病和中風的機會，還可能造成貧血、骨骼問題和營養不良。"
+  src: [nk-what]
+detection:
+- text: "要做兩項檢查。抽血驗肌酸酐，換算成「腎絲球過濾率」（eGFR，每分鐘過濾多少毫升血液），看腎臟濾得多快；低於 60 就可能有腎臟病。驗尿看有沒有白蛋白，看過濾器有沒有破。"
+  src: [nk-test]
+- text: "國健署的成人預防保健服務包含這類檢查：30 到 39 歲每 5 年一次、40 到 64 歲每 3 年一次、65 歲以上每年一次。"
+  src: [hpa-kidney]
+- text: "有些病人的病因藏在基因裡。一項研究替 3,315 名慢性腎臟病人定序，9.3% 找到明確的遺傳疾病；原本病因不明的人，也有 17% 因此得到答案。"
+  src: [exome]
+- text: "有高血壓、高血糖、高血脂、心血管疾病、體重過重、抽菸，或長期使用非類固醇消炎藥的人，國健署建議定期檢查腎功能。"
+  src: [hpa-kidney]
+numbers:
+- label: "台灣 20 歲以上成人有慢性腎臟病的比例"
+  value: "10.0%"
+  asOf: "2020"
+  src: nahckd
+  basis: study
+  note: "2017–2020 年抽樣調查，推估約 191 萬人；東部 13.9% 最高，北部 8.0% 最低"
+- label: "台灣病人知道自己有慢性腎臟病的比例"
+  value: "8%"
+  asOf: "2020"
+  src: nahckd
+  basis: study
+- label: "台灣 65 歲以上長者屬於腎臟病高風險或極高風險的比例"
+  value: "6.1%"
+  asOf: "2025"
+  src: nahsit
+  basis: official
+  note: "2021–2025 年調查，綜合過濾率和蛋白尿判定；另有 7.5% 屬於中度風險"
+- label: "台灣因慢性腎臟病就醫的人數"
+  value: "77.1 萬人"
+  asOf: "2024"
+  src: udn-ckd
+  basis: media
+  note: "厚生基金會在記者會引用的數字"
+care:
+- when: "風險低、尿蛋白少"
+  text: "重點是控制源頭：把血壓和血糖降到醫師設定的目標、少吃鹽、維持體重、規律運動、不抽菸，並定期追蹤過濾率和尿蛋白。"
+  src: [nk-manage]
+- when: "有蛋白尿或正在惡化"
+  text: "ACEI 或 ARB 這類降血壓藥是基礎，能減慢腎臟變差，沒有高血壓的人也可能用到。接著可以加上 SGLT2 抑制劑；台灣健保也規定，要先穩定使用前一類藥，才能加上這一種。"
+  src: [nk-manage, empak, nhi-sglt2]
+- when: "合併第二型糖尿病"
+  text: "除了前面兩類藥，還可以考慮 finerenone 或 semaglutide。兩者都有大型試驗證實能減少腎臟惡化，也都在台灣核准用於這群病人。"
+  src: [infinity, flow, tfda]
+- when: "第 4、5 期"
+  text: "要處理貧血、骨骼和酸鹼失衡等併發症，同時提早了解血液透析、腹膜透析、換腎和保守治療。愈早談，準備愈充分。"
+  src: [nk-what, nk-choose]
+treatments:
+- kind: lifestyle
+  title: "保護腎臟的生活習慣"
+  text: "減鹽、控制體重、規律運動、睡眠充足和戒菸，都是官方衛教列出的基本做法。買止痛藥或感冒藥前，也要先問藥師是否傷腎。"
+  src: [nk-manage]
+- kind: drug
+  title: "ACEI 與 ARB"
+  text: "本來是降血壓藥，也能減少尿蛋白、延緩腎衰竭，藥名多以 -pril 或 -sartan 結尾。"
+  src: [nk-manage, nk-igan]
+- kind: drug
+  title: "SGLT2 抑制劑"
+  text: "讓多餘的糖和鹽從尿液排出，可能也會減輕過濾器裡的壓力。EMPA-KIDNEY 試驗收 6,609 人，不限有沒有糖尿病，2 年後腎臟惡化或心血管死亡的比例，empagliflozin 組 13.1%，安慰劑組 16.9%，嚴重不良事件相近。仿單提醒要注意泌尿生殖道感染和酮酸中毒。"
+  drugs: [empagliflozin]
+  src: [empak, l-jar]
+- kind: drug
+  title: "Finerenone"
+  text: "擋住醛固酮這種荷爾蒙的受體。受體長期太活躍，會傷害腎臟和心臟。整合三項試驗共 14,574 人，每千人每年發生嚴重腎臟惡化的次數，用藥組 22.3，安慰劑組 28.8。高血鉀比較常見。台灣核准用於第二型糖尿病相關的慢性腎臟病。"
+  drugs: [finerenone]
+  src: [infinity, t-find, tfda]
+- kind: drug
+  title: "Semaglutide"
+  text: "FLOW 試驗收 3,533 名合併第二型糖尿病的病人，追蹤約 3.4 年。發生腎衰竭、過濾率減半或因腎臟、心血管死亡的人，用藥組 331 人，安慰劑組 410 人，風險低 24%。嚴重不良事件用藥組較少。台灣已核准這項用途。"
+  drugs: [semaglutide]
+  src: [flow, tfda]
+- kind: supportive
+  title: "處理貧血"
+  text: "腎臟變差後，造血的訊號會不足。2026 年的國際指引建議先檢查並補足鐵質、排除其他原因，需要時以紅血球生成素類藥物為第一線。"
+  src: [kdigoan, nk-fail]
+taiwan:
+- text: "健保從 2025 年 3 月起給付 dapagliflozin 和 empagliflozin 用於慢性腎臟病。病人要加入腎臟病照護計畫，先穩定使用 ACEI 或 ARB，而且過濾率和尿蛋白在規定範圍內；第一型糖尿病、多囊腎等情況不給付。"
+  src: [nhi-sglt2]
+- text: "到 2026 年底，沒有查到 finerenone 的健保給付：2026 年 1 月的藥品項目表和 2026 年 11 月版的給付規定都沒有列出它。"
+  src: [nhi-items, nhi-ch2]
+- text: "健保有「初期慢性腎臟病」和「末期腎臟病前期」等照護計畫，2024 年共收案 60 多萬人。健保署說，病人惡化到末期的平均時間，已從 1.8 年延長到 2025 年的 2.8 年。"
+  src: [mm-2026]
+research:
+- title: "沒有糖尿病的人也能用 finerenone 嗎"
+  stage: phase3
+  text: "FIND-CKD 試驗收 1,584 名沒有糖尿病的慢性腎臟病人，台灣也有參與。32 個月內，用藥組的過濾率平均每年下降 3.3，安慰劑組下降 4.0。高血鉀的比例是 17.0% 對 13.3%。結果在 2026 年 6 月發表。台灣目前核准的腎臟用途，仍限第二型糖尿病相關的慢性腎臟病。"
+  src: [findckd, t-find, tfda]
+- title: "一開始就用兩種藥"
+  stage: phase2
+  text: "過去很少有資料支持兩種藥同時開始。CONFIDENCE 試驗收合併第二型糖尿病的腎臟病人，讓一組同時開始 finerenone 和 empagliflozin。180 天後，這組的尿白蛋白比單用其中一種多降約三成，沒有出現預料之外的副作用。試驗主要看尿白蛋白，還不能直接說會少洗腎。"
+  src: [confidence, t-conf]
+- title: "從源頭減少醛固酮"
+  stage: phase3
+  text: "finerenone 擋的是受體，新藥則直接減少身體製造醛固酮。vicadrostat 加 empagliflozin 的 EASi-KIDNEY 有 8,371 人參加，預計 2026 年底收集完主要資料。baxdrostat 加 dapagliflozin 的試驗有 2,554 人，要到 2028 年。兩項在台灣都有試驗點。baxdrostat 2026 年 5 月在美國核准，但用途是高血壓。"
+  src: [t-easi, t-bax, fda-2026]
+- title: "同時擋住內皮素"
+  stage: phase3
+  text: "zibotentan 擋住內皮素的受體；同類的藥在 A 型免疫球蛋白腎病變已證實能減少蛋白尿。ZENITH 試驗收了 1,835 名蛋白尿很多的病人，包括台灣，比較 zibotentan 加 dapagliflozin 和單用 dapagliflozin 對過濾率的影響，預計 2027 年 2 月收集完主要資料。"
+  src: [t-zen, align]
+genes:
+- symbol: PKD1
+  text: "發生變化時會引起多囊腎：腎臟長出許多裝著液體的囊腫，逐漸失去功能。"
+  src: [mg-pkd1]
+- symbol: COL4A5
+  text: "負責腎臟過濾膜裡的膠原蛋白。發生變化會造成亞伯氏症候群，影響腎臟、聽力和眼睛。"
+  src: [mg-col4a5]
+- symbol: UMOD
+  text: "只在腎臟製造的蛋白質。發生變化會引起一種顯性遺傳的腎小管疾病。"
+  src: [mg-umod]
+trials:
+  cond: "Chronic Kidney Disease"
+companies: [bayer, boehringer-ingelheim, astrazeneca, novo-nordisk]
+related: [kidney-failure, diabetic-kidney-disease, iga-nephropathy, polycystic-kidney-disease, hypertension, type-2-diabetes, gout, acute-kidney-injury]
+glossary: [receptor, placebo, control-group, phase-3, surrogate-endpoint, side-effect, nhi-taiwan, tfda]
+plates: [kidney-filter]
+sources:
+- key: nk-cause
+  title: "Causes of Chronic Kidney Disease in Adults"
+  publisher: 美國國家糖尿病、消化道與腎臟疾病研究所（NIDDK）
+  url: "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/causes"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nahsit
+  title: "國民營養健康調查（110–114 年第三波總報告）"
+  publisher: 衛生福利部國民健康署
+  url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=3999&pid=20557"
+  type: government
+  lang: zh-TW
+  published: "2026-12-02"
+  accessed: "2026-12-25"
+  note: "腎功能見第 145–150 頁，尿酸見第 151–152 頁。"
+- key: nahckd
+  title: "National Prevalence, Regional Distribution, and Risk Factors for CKD in Taiwan"
+  publisher: Clinical Journal of the American Society of Nephrology
+  url: "https://pubmed.ncbi.nlm.nih.gov/41105475/"
+  type: paper
+  lang: en
+  published: "2025-10-17"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nk-choose
+  title: "Choosing a Treatment for Kidney Failure"
+  publisher: 美國國家糖尿病、消化道與腎臟疾病研究所（NIDDK）
+  url: "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/choosing-treatment"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nk-test
+  title: "Chronic Kidney Disease Tests & Diagnosis"
+  publisher: 美國國家糖尿病、消化道與腎臟疾病研究所（NIDDK）
+  url: "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/tests-diagnosis"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nk-manage
+  title: "Managing Chronic Kidney Disease"
+  publisher: 美國國家糖尿病、消化道與腎臟疾病研究所（NIDDK）
+  url: "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/managing"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: aa
+  title: "Increased risks of chronic kidney disease associated with prescribed Chinese herbal products suspected to contain aristolochic acid"
+  publisher: Nephrology
+  url: "https://pubmed.ncbi.nlm.nih.gov/19076288/"
+  type: paper
+  lang: en
+  published: "2009"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: aaban
+  title: "Reduction in the Incidence of Urological Cancers after the Ban on Chinese Herbal Products Containing Aristolochic Acid: An Interrupted Time-Series Analysis"
+  publisher: Scientific Reports
+  url: "https://pubmed.ncbi.nlm.nih.gov/31882686/"
+  type: paper
+  lang: en
+  published: "2019-12-27"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: hpa-kidney
+  title: "沒痛沒症狀，腎臟就沒事？"
+  publisher: 衛生福利部國民健康署
+  url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=19977"
+  type: government
+  lang: zh-TW
+  published: "2026-12-01"
+  accessed: "2026-12-25"
+- key: nk-what
+  title: "What Is Chronic Kidney Disease in Adults?"
+  publisher: 美國國家糖尿病、消化道與腎臟疾病研究所（NIDDK）
+  url: "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/what-is-chronic-kidney-disease"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: exome
+  title: "Diagnostic Utility of Exome Sequencing for Kidney Disease"
+  publisher: New England Journal of Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/30586318/"
+  type: paper
+  lang: en
+  published: "2018-12-26"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: udn-ckd
+  title: "擺脫「洗腎王國」惡名 立院厚生會籲：設國家級腎病專案辦公室"
+  publisher: 聯合新聞網
+  url: "https://udn.com/news/story/7266/9542803"
+  type: news
+  lang: zh-TW
+  published: "2026-06-03"
+  accessed: "2026-12-25"
+- key: empak
+  title: "Empagliflozin in Patients with Chronic Kidney Disease"
+  publisher: New England Journal of Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/36331190/"
+  type: paper
+  lang: en
+  published: "2022-11-04"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-sglt2
+  title: "藥品給付規定 2.16 Dapagliflozin、empagliflozin（健保署 2026-11-23 版）"
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: "https://nhi.hematology.tw/d/2.16"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: infinity
+  title: "Efficacy and safety of finerenone in patients with chronic kidney disease: an individual participant data pooled analysis (INFINITY)"
+  publisher: The Lancet
+  url: "https://pubmed.ncbi.nlm.nih.gov/42248158/"
+  type: paper
+  lang: en
+  published: "2026-06-05"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: flow
+  title: "Effects of Semaglutide on Chronic Kidney Disease in Patients with Type 2 Diabetes"
+  publisher: New England Journal of Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/38785209/"
+  type: paper
+  lang: en
+  published: "2024-05-24"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: 衛生福利部食品藥物管理署
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證的適應症；查不到許可證的藥視為台灣未核准。"
+- key: nk-igan
+  title: "IgA Nephropathy"
+  publisher: 美國國家糖尿病、消化道與腎臟疾病研究所（NIDDK）
+  url: "https://www.niddk.nih.gov/health-information/kidney-disease/iga-nephropathy"
+  type: government
+  lang: en
+  published: "2022-09"
+  accessed: "2026-12-25"
+- key: l-jar
+  title: "Jardiance 美國仿單（2025 年 10 月版）"
+  publisher: 美國 FDA
+  url: "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/204629s063lbl.pdf"
+  type: regulator
+  lang: en
+  published: "2025-10-27"
+  accessed: "2026-12-25"
+- key: t-find
+  title: "Finerenone in Non-diabetic Chronic Kidney Disease（FIND-CKD）（NCT05047263）"
+  publisher: ClinicalTrials.gov
+  url: "https://clinicaltrials.gov/study/NCT05047263"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: kdigoan
+  title: "Evaluation and Management of Anemia in Chronic Kidney Disease: Synopsis of the Kidney Disease: Improving Global Outcomes 2026 Clinical Practice Guideline"
+  publisher: Annals of Internal Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/42735412/"
+  type: paper
+  lang: en
+  published: "2026-09-15"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nk-fail
+  title: "What is Kidney Failure?"
+  publisher: 美國國家糖尿病、消化道與腎臟疾病研究所（NIDDK）
+  url: "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/what-is-kidney-failure"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nhi-items
+  title: "全民健康保險藥物給付項目及支付標準（附件二 藥品項目表、附件六 藥品給付規定）"
+  publisher: 全國法規資料庫
+  url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060035"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+  note: "下載附件二與附件六全文，用商品名與成分名查詢。"
+- key: nhi-ch2
+  title: "藥品給付規定 第 2 節 心臟血管及腎臟藥物（健保署 2026-11-23 版）"
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: "https://nhi.hematology.tw/ch/2"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: mm-2026
+  title: "2026 腎病年報出爐！首納透析前數據 腎友高血壓「7 成未達標」醫揭後果"
+  publisher: 健康醫療網，鏡週刊轉載
+  url: "https://www.mirrormedia.mg/external/healthnews_70611"
+  type: news
+  lang: zh-TW
+  published: "2026-12-05"
+  accessed: "2026-12-25"
+- key: findckd
+  title: "Finerenone in Persons with Chronic Kidney Disease without Diabetes"
+  publisher: New England Journal of Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/42246672/"
+  type: paper
+  lang: en
+  published: "2026-06-04"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: confidence
+  title: "Finerenone with Empagliflozin in Chronic Kidney Disease and Type 2 Diabetes"
+  publisher: New England Journal of Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/40470996/"
+  type: paper
+  lang: en
+  published: "2025-06-05"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: t-conf
+  title: "CONFIDENCE：finerenone 加 empagliflozin（NCT05254002）"
+  publisher: ClinicalTrials.gov
+  url: "https://clinicaltrials.gov/study/NCT05254002"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: t-easi
+  title: "EASi-KIDNEY：BI 690517（vicadrostat）加 empagliflozin（NCT06531824）"
+  publisher: ClinicalTrials.gov
+  url: "https://clinicaltrials.gov/study/NCT06531824"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: t-bax
+  title: "Baxdrostat 加 dapagliflozin 用於慢性腎臟病合併高血壓（NCT06268873）"
+  publisher: ClinicalTrials.gov
+  url: "https://clinicaltrials.gov/study/NCT06268873"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: fda-2026
+  title: "Novel Drug Approvals 2026"
+  publisher: 美國 FDA
+  url: "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+  type: regulator
+  lang: en
+  published: "2026-12-18"
+  accessed: "2026-12-25"
+  note: "清單更新到 2026-12-18 核准的藥。"
+- key: t-zen
+  title: "ZENITH High Proteinuria：zibotentan 加 dapagliflozin（NCT06087835）"
+  publisher: ClinicalTrials.gov
+  url: "https://clinicaltrials.gov/study/NCT06087835"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: align
+  title: "Atrasentan in patients with IgA nephropathy (ALIGN): final 2·5-year results from a randomised, double-blind, placebo-controlled, phase 3 trial"
+  publisher: The Lancet
+  url: "https://pubmed.ncbi.nlm.nih.gov/42242268/"
+  type: paper
+  lang: en
+  published: "2026-06-04"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mg-pkd1
+  title: "PKD1 gene: MedlinePlus Genetics"
+  publisher: 美國國家醫學圖書館（NLM）
+  url: "https://medlineplus.gov/genetics/gene/pkd1/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mg-col4a5
+  title: "COL4A5 gene: MedlinePlus Genetics"
+  publisher: 美國國家醫學圖書館（NLM）
+  url: "https://medlineplus.gov/genetics/gene/col4a5/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mg-umod
+  title: "UMOD gene: MedlinePlus Genetics"
+  publisher: 美國國家醫學圖書館（NLM）
+  url: "https://medlineplus.gov/genetics/gene/umod/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-8
+  checkedBy: disease-checker-o
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源與許可證、試驗登記；補上調查年份與 CONFIDENCE 的收案對象，修正 finerenone 適應症與給付的寫法。"

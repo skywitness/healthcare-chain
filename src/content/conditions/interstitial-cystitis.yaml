@@ -1,0 +1,172 @@
+kind: disease
+nameZh: 間質性膀胱炎
+nameEn: Interstitial cystitis
+aliases: [膀胱疼痛症候群, 間質性膀胱炎／膀胱疼痛症候群, IC/BPS]
+group: kidney-urinary
+depth: short
+codes:
+  icd10: [N30.1]
+spot: m-torso-bladder
+picture: female-pelvis
+oneLiner: 膀胱一脹就痛、尿完暫時緩解，驗尿卻找不到細菌的慢性膀胱疼痛
+summary: 間質性膀胱炎名字裡有「炎」，驗尿卻找不到細菌感染。它的特徵是膀胱脹的時候痛，尿完會好一點，症狀時好時壞。原因還不清楚，也沒有一種治療對所有人都有效，通常要從生活調整開始，一樣一樣試。確診之前，要先排除感染等症狀相似的疾病。
+mechanism:
+  text: 病人的膀胱常見長期發炎，內壁的保護功能也變差。有些人的膀胱壁看得到病灶，叫漢納氏病灶；沒有病灶的人，疼痛更可能和中樞神經變得過度敏感有關，腸道等其他器官也常一起不舒服。
+  src: [tw-multi, niddk-sym]
+types:
+  - name: 有漢納氏病灶
+    nameEn: With Hunner lesions
+    text: 膀胱鏡看得到病灶，用電燒處理後，很多人疼痛會減輕，有時要做不只一次。
+    src: [niddk-tx, tw-multi]
+  - name: 沒有漢納氏病灶
+    nameEn: Without Hunner lesions
+    text: 膀胱鏡下看不到病灶，疼痛常牽涉到神經系統過度敏感，治療要同時照顧身體和心理。
+    src: [tw-multi]
+causes:
+  - text: 確切原因不明。女性較多，常同時有纖維肌痛症、大腸激躁症、偏頭痛、過敏或自體免疫疾病。
+    src: [niddk-sym, niddk-def]
+  - text: 壓力、月經、憋尿、久站、尿道感染，以及咖啡、酒、柑橘、番茄和辣的食物，可能讓症狀突然加重。每個人的誘因不同。
+    src: [niddk-sym, niddk-diet]
+signs:
+  - text: 下腹或骨盆悶痛、壓迫感，膀胱愈滿愈痛；頻尿、急尿、夜裡一直起來，也可能性交疼痛。症狀可能自己消失，幾週或幾年後又回來。
+    src: [niddk-sym, niddk-def]
+detection:
+  - text: 沒有單一檢查可以確診。醫師先用驗尿和細菌培養排除感染，再視情況做膀胱鏡，同時找有沒有漢納氏病灶。
+    src: [niddk-dx, niddk-tx]
+numbers:
+  - label: 台灣就醫資料中的盛行率
+    value: 每 10 萬人 40.2 人
+    asOf: '2013'
+    src: tw-rate
+    note: 2002 年是 21.8 人；2003 年的資料中，女性約為男性的三倍。只算到有就醫並得到診斷的人。
+    basis: study
+care:
+  - when: 剛開始治療
+    text: 先避開自己的誘因、減壓、做膀胱訓練，並由物理治療師放鬆緊繃的骨盆底肌。這種病不適合自己練凱格爾運動，因為肌肉常常已經太緊。
+    src: [niddk-tx, niddk-diet]
+treatments:
+  - kind: drug
+    title: 口服藥
+    text: 可用止痛藥等藥物。pentosan 在台灣核准用於緩解膀胱疼痛，但美國仿單警告，長期使用可能讓視網膜色素改變、看東西模糊，用藥前要了解眼睛病史。
+    src: [niddk-tx, tfda, label-elmiron]
+  - kind: drug
+    title: 膀胱灌注玻尿酸
+    text: 把玻尿酸灌進膀胱，補充內壁保護層的成分。台灣從 2008 年起用於其他治療無效的人。一篇回顧整理八項研究共 428 人，都看到症狀改善，但部分疼痛和頻尿仍在，膀胱鏡下的異常多半沒有好轉。
+    src: [tw-ha]
+  - kind: device
+    title: 膀胱撐開、電燒與肉毒桿菌素
+    text: 在麻醉下撐開膀胱，效果短暫；有病灶的人可以電燒。肉毒桿菌素注射在 2026 年的分析中，減輕疼痛的證據最清楚，但副作用也比安慰劑多，而且台灣沒有核准這項用途。
+    src: [niddk-tx, nma-2026, tfda]
+research:
+  - title: 用自己的血小板修復膀胱
+    stage: clinical
+    text: 抽病人的血，濃縮含有生長因子的血小板，打進膀胱。2026 年一篇整理八項研究的分析看到疼痛和症狀減輕，效果維持到六個月，副作用少。作者認為還要更大、設計更好的隨機試驗，才能確認長期效果。
+    src: [prp-2026]
+trials:
+  cond: Interstitial Cystitis
+related: [urinary-tract-infection, overactive-bladder, fibromyalgia, irritable-bowel-syndrome, endometriosis]
+glossary: [inflammation, immune-system, placebo, control-group]
+sources:
+  - key: niddk-def
+    title: 'Definition & Facts of Interstitial Cystitis'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/urologic-diseases/interstitial-cystitis-bladder-pain-syndrome/definition-facts'
+    type: government
+    lang: en
+    published: '2024-07'
+    accessed: '2026-12-25'
+  - key: niddk-sym
+    title: 'Symptoms & Causes of Interstitial Cystitis'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/urologic-diseases/interstitial-cystitis-bladder-pain-syndrome/symptoms-causes'
+    type: government
+    lang: en
+    published: '2024-07'
+    accessed: '2026-12-25'
+  - key: niddk-dx
+    title: 'Diagnosis of Interstitial Cystitis'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/urologic-diseases/interstitial-cystitis-bladder-pain-syndrome/diagnosis'
+    type: government
+    lang: en
+    published: '2024-07'
+    accessed: '2026-12-25'
+  - key: niddk-tx
+    title: 'Treatment of Interstitial Cystitis'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/urologic-diseases/interstitial-cystitis-bladder-pain-syndrome/treatment'
+    type: government
+    lang: en
+    published: '2024-07'
+    accessed: '2026-12-25'
+  - key: niddk-diet
+    title: 'Eating, Diet, & Nutrition for Interstitial Cystitis'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/urologic-diseases/interstitial-cystitis-bladder-pain-syndrome/eating-diet-nutrition'
+    type: government
+    lang: en
+    published: '2024-07'
+    accessed: '2026-12-25'
+  - key: tw-multi
+    title: 'Multimodal therapies and strategies for the treatment of interstitial cystitis/bladder pain syndrome in Taiwan'
+    publisher: 'Lower Urinary Tract Symptoms'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/37987028/'
+    type: paper
+    lang: en
+    published: '2023-11-21'
+    accessed: '2026-12-25'
+  - key: tw-rate
+    title: 'Morbidity rate and medical utilization in interstitial cystitis/painful bladder syndrome'
+    publisher: 'International Urogynecology Journal'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/29532129/'
+    type: paper
+    lang: en
+    published: '2018-03-12'
+    accessed: '2026-12-25'
+  - key: tw-ha
+    title: 'The use of intravesical hyaluronic acid for the treatment of refractory interstitial cystitis/bladder pain syndrome in Taiwan: A review of the literature'
+    publisher: 'Taiwanese Journal of Obstetrics and Gynecology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/41213788/'
+    type: paper
+    lang: en
+    published: '2025-11'
+    accessed: '2026-12-25'
+  - key: label-elmiron
+    title: 'openFDA：Elmiron（pentosan polysulfate sodium）美國仿單'
+    publisher: '美國 FDA（openFDA）'
+    url: 'https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ELMIRON%22&limit=1'
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: nma-2026
+    title: 'Comparative efficacy and safety of intravesical instillations and suburothelial injections for IC/BPS: a systematic review and network meta-analysis'
+    publisher: 'Frontiers in Surgery'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/43168945/'
+    type: paper
+    lang: en
+    published: '2026-11-26'
+    accessed: '2026-12-25'
+  - key: prp-2026
+    title: 'Efficacy of Platelet-Rich Plasma in Interstitial Cystitis/Bladder Pain Syndrome: A Systematic Review and Meta-Analysis'
+    publisher: 'International Urogynecology Journal'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/41920327/'
+    type: paper
+    lang: en
+    published: '2026-04-01'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: '全部藥品許可證資料集（資料集 9122）'
+    publisher: '衛生福利部食品藥物管理署'
+    url: 'https://data.gov.tw/dataset/9122'
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-7
+  checkedBy: disease-checker-o
+  checkedOn: "2026-12-25"
+  notes: "逐條核對論文摘要、美國仿單與台灣許可證；修正性別比例的資料年份、血小板研究的階段與效果期間，寫明台灣未核准的用途。"

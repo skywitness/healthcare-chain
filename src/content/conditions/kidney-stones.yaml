@@ -1,0 +1,396 @@
+kind: disease
+nameZh: 泌尿道結石
+nameEn: Kidney stones (urolithiasis)
+aliases: [腎結石, 尿路結石, 輸尿管結石, 尿石症, 膀胱結石]
+group: kidney-urinary
+depth: full
+codes:
+  icd10: [N20-N23]
+spot: m-torso-kidneys
+picture: kidneys
+oneLiner: "尿裡的礦物質結成硬塊，卡在輸尿管時會引發劇痛"
+summary: "尿液太濃時，鈣、草酸、尿酸等成分會結晶，慢慢長成石頭。小結石常常自己排掉，大一點的會卡住尿流，引起劇痛，拖久了可能感染或傷到腎功能。台灣 2025 年有 47 萬多人因此就醫，男性約是女性的兩倍。現在多半不必開大刀，可以等它排出，也可以用震波或內視鏡處理。比較難的是預防：健保資料估計，五年內約三分之一的人會再長。"
+mechanism:
+  text: "腎臟把廢物溶在尿裡排掉。尿量太少，或尿裡的鈣、草酸、磷太多，這些成分就會析出成結晶，越長越大。像沙粒的小石頭可能不知不覺就排掉；大一點的卡在途中，擋住尿流，才會出現劇痛和出血。"
+  src: [ks-def, ks-cause]
+types:
+  - name: 鈣結石
+    nameEn: Calcium stones
+    text: "最常見，主要是草酸鈣，其次是磷酸鈣。飲食裡正常量的鈣不會讓草酸鈣結石變多。"
+    src: [ks-def]
+  - name: 尿酸結石
+    nameEn: Uric acid stones
+    text: "尿液太酸時容易形成，吃很多肉、內臟和海鮮會讓尿酸增加。這一型在 X 光片上看不到，但可以用藥讓尿變鹼，把石頭溶掉。"
+    src: [ks-def, eau-g]
+  - name: 感染性結石（鳥糞石）
+    nameEn: Struvite stones
+    text: "泌尿道感染之後形成，可能突然出現，而且長得很快。"
+    src: [ks-def]
+  - name: 胱胺酸結石
+    nameEn: Cystine stones
+    text: "來自遺傳病「胱胺酸尿症」。腎臟無法把胱胺酸收回血液，它就留在尿裡結晶。"
+    src: [ks-def, mg-cys]
+causes:
+  - text: "水喝得少，尿就濃，結晶容易形成。天氣熱也有關：南部一家醫院 2012 到 2018 年的紀錄顯示，平均氣溫越高的月份，接受結石治療的人越多。"
+    src: [ks-def, ks-climate]
+  - text: "吃太鹹會讓更多鈣跑進尿裡，動物性蛋白質吃太多和體重過重也會增加機會。"
+    src: [ks-eat, eau-m]
+  - text: "結石會在家族裡聚集。台灣一項全國問卷收到 4,588 份有效回覆，父母都得過結石的人，自己得結石的勝算約是一般人的 10 倍。"
+    src: [ks-tw02]
+  - text: "痛風、副甲狀腺亢進、慢性腸道發炎或做過腸胃手術的人比較容易長。台灣人體生物資料庫 11.9 萬人中，沒有痛風和高尿酸的人 5.4% 得過腎結石，單有痛風的人是 17.0%。"
+    src: [ks-def, ks-twb]
+  - text: "長期使用某些藥物也有關，例如利尿劑、含鈣的制酸劑和抗癲癇藥 topiramate。"
+    src: [ks-def]
+signs:
+  - text: "背部、側腰、下腹或鼠蹊劇烈刺痛，一陣一陣地來，可能伴隨血尿、噁心嘔吐、小便疼痛或一直想上廁所。"
+    src: [ks-cause]
+  - text: "痛的同時發燒，或完全尿不出來，屬於急症。尿路堵住又感染時，要盡快引流，否則可能變成敗血症。"
+    src: [eau-g, ks-cause]
+detection:
+  - text: "通常先做沒有輻射的超音波。不打顯影劑的電腦斷層更準，能看出石頭的位置、大小和密度，已經是診斷急性腰痛的標準做法。"
+    src: [eau-g]
+  - text: "驗尿可以看有沒有血、結晶和感染，抽血看容易形成結石的成分是否偏高。"
+    src: [ks-dx]
+  - text: "排出或取出的石頭要送去化驗。知道成分，才知道下次怎麼預防。反覆發作的人還會收集 24 小時的尿液分析。"
+    src: [eau-g, ks-tx]
+  - text: "歐洲指引建議，兒童、25 歲以下，或懷疑有遺傳疾病的成人，可以考慮做基因檢測。"
+    src: [eau-g]
+numbers:
+  - label: 台灣一年因尿路結石就醫的人數
+    value: 47 萬 2,208 人
+    asOf: '2025'
+    src: nhistat
+    basis: official
+    note: "診斷碼 N20–N23，門診、急診與住院合計。男性 312,778 人，女性 159,430 人。"
+  - label: 其中掛過急診的人數
+    value: 6 萬 7,365 人
+    asOf: '2025'
+    src: nhistat
+    basis: official
+  - label: 台灣五年內再發的比例
+    value: 34.71%
+    asOf: '2010'
+    src: ks-tw13
+    basis: study
+    note: "取自 100 萬名健保投保人 1997–2010 年的就醫紀錄；男性的再發率比女性高。"
+care:
+  - when: 小結石、疼痛控制得住
+    text: "先觀察並定期追蹤，等它自己排出。英國、愛爾蘭、澳洲和紐西蘭的醫院追蹤了 2,518 名輸尿管結石病人：不到 5 毫米的有 89% 自己排出，超過 7 毫米的只有 29%。"
+    src: [mimic, eau-g]
+  - when: 急性劇痛
+    text: "歐洲指引把非類固醇消炎止痛藥列為首選，效果比鴉片類止痛藥好，但要考慮病人的心血管風險。藥物止不住痛時，要引流或直接取石。"
+    src: [eau-g]
+  - when: 石頭太大或排不出來
+    text: "輸尿管結石可以選震波或輸尿管鏡。震波併發症較少，輸尿管鏡一次清乾淨的機會較高。腎臟裡超過 2 公分的石頭，首選經皮取石。"
+    src: [eau-g]
+  - when: 尿路堵住又感染
+    text: "先放導管把尿引流出來，同時開始用抗生素。石頭等感染控制住再處理。"
+    src: [eau-g]
+  - when: 預防再發
+    text: "依石頭成分和尿液檢查調整飲食或用藥。2026 年一篇整理 31 項研究的回顧認為，多喝水、鈣正常而少鹽少肉的飲食、thiazide 類利尿劑、鹼化劑和 allopurinol 可能減少再發，但證據力都偏低。"
+    src: [ks-prev, eau-m]
+treatments:
+  - kind: drug
+    title: 幫助排石的藥
+    text: "tamsulosin 這類 α 阻斷劑本來是攝護腺肥大用藥。歐洲指引把它列為 5 到 10 毫米下段輸尿管結石的選項之一，不過幾項大型隨機試驗看到的幫助很有限。用在結石屬於仿單外使用，台灣許可證的適應症也只有攝護腺肥大。"
+    src: [eau-g, tfda]
+  - kind: device
+    title: 體外震波碎石
+    text: "從體外把震波對準石頭，震成小塊後隨尿排出，不必開刀，做完通常可以回家。石頭太硬、太大或位置不好時，效果會打折扣，可能要再做一次。"
+    src: [ks-tx, eau-g]
+  - kind: surgery
+    title: 輸尿管鏡與軟式腎臟鏡
+    text: "把細長的內視鏡從尿道伸進去，找到石頭後夾出或用雷射打碎，多半當天能回家。併發症約 4% 到 25%，大多輕微，嚴重感染最高約 5%。手術後有時會暫時放一條軟管，幫助尿液流通。"
+    src: [ks-tx, eau-g]
+  - kind: surgery
+    title: 經皮腎臟取石
+    text: "從背部開一個小洞直接進入腎臟，把石頭打碎取出，適合較大的石頭，通常要住院幾天。近 1.2 萬名病人的資料中，發燒約 10.8%，需要輸血約 7%。"
+    src: [ks-tx, eau-g]
+  - kind: drug
+    title: 預防用藥
+    text: "檸檬酸鉀讓尿液變鹼，台灣核准用於尿酸結石和尿中檸檬酸偏低的草酸鈣結石。allopurinol 用於尿酸偏高的人。感染性結石則要用抗生素。"
+    src: [ks-tx, eau-m, tfda]
+  - kind: lifestyle
+    title: 喝水與飲食
+    text: "官方衛教把喝足夠的水列為第一項，檸檬、柳橙這類含檸檬酸的果汁也可能有幫助。腎衰竭的人要先問醫師能喝多少。鈣不必刻意少吃，適量的鈣反而會在腸道擋住草酸。"
+    src: [ks-tx, ks-eat]
+  - kind: drug
+    title: lumasiran：罕見遺傳型專用
+    text: "原發性高草酸尿症第一型的肝臟會做出太多草酸。ILLUMINATE-A 試驗收 39 人，前 6 個月和安慰劑比較，之後全部用藥；到第 60 個月，尿中草酸約少 54%。最常見的副作用是注射部位反應。台灣沒有這個藥的許可證。"
+    src: [illum, tfda]
+taiwan:
+  - text: "北部一家醫學中心分析 496 名病人的石頭：尿酸結石在男性、年紀大和有痛風的人身上比較常見。"
+    src: [ks-comp]
+  - text: "南部一家醫院的紀錄顯示，2012 到 2018 年間結石處置的總數增加，其中體外震波的占比卻從 74.0% 降到 49.4%。"
+    src: [ks-climate]
+research:
+  - title: 督促喝水，還不夠
+    stage: clinical
+    text: "美國 PUSH 試驗收 1,658 名得過結石、尿量又偏低的人，分成兩組：一組有喝水目標、獎金和教練，另一組照指引接受一般照護。兩年內再發的比例是 19% 和 20%，沒有差別。介入組的尿量有增加，但幅度不大。這項試驗比的是督促方法，不是喝水和不喝水。"
+    src: [push]
+  - title: 用了多年的 thiazide 受到質疑
+    stage: phase3
+    text: "NOSTONE 試驗收 416 名反覆長鈣結石的人，追蹤約 3 年。用藥的三組有 59%、56% 和 49% 的人再發，安慰劑組是 59%，差距沒有統計意義，低血鉀、痛風和新發糖尿病反而較多。瑞士同一家醫院接著在測試另外兩種同類藥。"
+    src: [nostone, indapa]
+  - title: 糖尿病藥能不能防結石
+    stage: phase3
+    text: "empagliflozin 在 53 名沒有糖尿病的結石病人身上，讓尿裡磷酸鈣或尿酸的飽和程度降低約三成，但每種藥只用兩週，也還沒看再發率。400 人的三期試驗正在歐洲收案，預計 2030 年完成。"
+    src: [empa-ks, empa-ks3]
+  - title: 清醒時就能做的超音波碎石
+    stage: clinical
+    text: "美國團隊用短脈衝超音波打碎小結石，再把碎片推出去，不必麻醉。20 人、31 顆石頭中，71% 沒有留下超過 2 毫米的碎片。這是沒有對照組的小型試驗，對象是 2 到 7 毫米、還沒有症狀的石頭。"
+    src: [bwl]
+  - title: 會吸碎石的軟式內視鏡
+    stage: clinical
+    text: "傳統上 2 到 3 公分的腎結石要從背部開洞。五國 720 人的試驗改用帶吸力的彎曲鞘管，從尿道進去邊打邊吸，剛做完時清乾淨的比例不輸小孔徑的經皮取石，住院少 2.5 天，輸血也較少，但手術時間長了約 29 分鐘。"
+    src: [fans]
+genes:
+  - symbol: SLC3A1
+    text: "和 SLC7A9 一起組成回收胱胺酸的蛋白質。兩者之一出問題會造成胱胺酸尿症，這是瑞士 787 名結石病人中最常見的單基因病因。"
+    src: [mg-cys, ks-gene]
+  - symbol: SLC7A9
+    text: "胱胺酸尿症的另一個致病基因，父母雙方的基因都有變化才會發病。"
+    src: [mg-cys]
+  - symbol: AGXT
+    text: "發生變化會造成原發性高草酸尿症第一型，草酸過多，反覆結石，可能走到腎衰竭。"
+    src: [mg-ph, ks-gene]
+  - symbol: CYP24A1
+    text: "參與分解維生素 D。出問題時血鈣偏高，容易長含鈣的結石。"
+    src: [eau-g, ks-gene]
+trials:
+  cond: Kidney Stones
+companies: [alnylam]
+related: [gout, hyperparathyroidism, urinary-tract-infection, chronic-kidney-disease, acute-kidney-injury, obesity]
+glossary: [placebo, control-group, sirna, side-effect, tfda, phase-3]
+sources:
+  - key: ks-def
+    title: "Definition & Facts for Kidney Stones"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/definition-facts
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: ks-cause
+    title: "Symptoms & Causes of Kidney Stones"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/symptoms-causes
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: eau-g
+    title: "EAU Guidelines on Urolithiasis 2026：Guidelines"
+    publisher: "歐洲泌尿科醫學會（EAU）"
+    url: https://uroweb.org/guidelines/urolithiasis/chapter/guidelines
+    type: association
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: mg-cys
+    title: "Cystinuria"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/condition/cystinuria/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: ks-climate
+    title: "The influence of climatic factors in the seasonal fluctuation of urolithiasis and the trend of stone disease management in the southern Taiwan"
+    publisher: "Urolithiasis"
+    url: https://pubmed.ncbi.nlm.nih.gov/36939922/
+    type: paper
+    lang: en
+    published: '2023-03-20'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: ks-eat
+    title: "Eating, Diet, & Nutrition for Kidney Stones"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: eau-m
+    title: "EAU Guidelines on Urolithiasis 2026：Metabolic Evaluation and Recurrence Prevention"
+    publisher: "歐洲泌尿科醫學會（EAU）"
+    url: https://uroweb.org/guidelines/urolithiasis/chapter/metabolic-evaluation-and-recurrence-prevention
+    type: association
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: ks-tw02
+    title: "Epidemiological studies on the prevalence of upper urinary calculi in Taiwan"
+    publisher: "Urologia Internationalis"
+    url: https://pubmed.ncbi.nlm.nih.gov/11919463/
+    type: paper
+    lang: en
+    published: '2002'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: ks-twb
+    title: "Sex-Specific Associations Between Hyperuricemia and Kidney Stone Disease in a Large Taiwanese Cohort"
+    publisher: "International Journal of Medical Sciences"
+    url: https://pubmed.ncbi.nlm.nih.gov/41399372/
+    type: paper
+    lang: en
+    published: '2026-01-01'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: ks-dx
+    title: "Diagnosis of Kidney Stones"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/diagnosis
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: ks-tx
+    title: "Treatment for Kidney Stones"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/treatment
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nhistat
+    title: "114 年度全民健康保險醫療統計年報"
+    publisher: "衛生福利部統計處"
+    url: https://dep.mohw.gov.tw/DOS/lp-5103-113.html
+    type: dataset
+    lang: zh-TW
+    published: '2026-12-18'
+    accessed: '2026-12-25'
+    note: "就診人數由健保申報的診斷碼計算，同一人有多個診斷碼會分別計入，不是確診人數。"
+  - key: ks-tw13
+    title: "Epidemiology of upper urinary tract stone disease in a Taiwanese population: a nationwide, population based study"
+    publisher: "The Journal of Urology"
+    url: https://pubmed.ncbi.nlm.nih.gov/23313204/
+    type: paper
+    lang: en
+    published: '2013-01-09'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: mimic
+    title: "Factors associated with spontaneous stone passage in a contemporary cohort of patients presenting with acute ureteric colic (MIMIC)"
+    publisher: "BJU International"
+    url: https://pubmed.ncbi.nlm.nih.gov/31001912/
+    type: paper
+    lang: en
+    published: '2019-05-14'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: ks-prev
+    title: "Prevention of Recurrent Nephrolithiasis in Adults and Children: A Systematic Review"
+    publisher: "Annals of Internal Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/41871357/
+    type: paper
+    lang: en
+    published: '2026-03-24'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: "依成分英文名查有效許可證與適應症；查不到許可證的藥視為台灣未核准。"
+  - key: illum
+    title: "Final Results of the ILLUMINATE-A Phase 3 Clinical Trial of Lumasiran for Primary Hyperoxaluria 1"
+    publisher: "Clinical Journal of the American Society of Nephrology"
+    url: https://pubmed.ncbi.nlm.nih.gov/41343248/
+    type: paper
+    lang: en
+    published: '2025-12-04'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: ks-comp
+    title: "Urinary stone analysis and clinical characteristics of 496 patients in Taiwan"
+    publisher: "Scientific Reports"
+    url: https://pubmed.ncbi.nlm.nih.gov/38898140/
+    type: paper
+    lang: en
+    published: '2024-06-19'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: push
+    title: "Prevention of urinary stones with hydration: a randomised clinical trial of an adherence intervention"
+    publisher: "The Lancet"
+    url: https://pubmed.ncbi.nlm.nih.gov/41864748/
+    type: paper
+    lang: en
+    published: '2026-03-21'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: nostone
+    title: "Hydrochlorothiazide and Prevention of Kidney-Stone Recurrence"
+    publisher: "The New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/36856614/
+    type: paper
+    lang: en
+    published: '2023-03-02'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: indapa
+    title: "Indapamide and Chlorthalidone to Reduce Urine Supersaturation for Kidney Stone Prevention（NCT06111885）"
+    publisher: "ClinicalTrials.gov"
+    url: https://clinicaltrials.gov/study/NCT06111885
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: empa-ks
+    title: "Empagliflozin in nondiabetic individuals with calcium and uric acid kidney stones: a randomized phase 2 trial"
+    publisher: "Nature Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/39747681/
+    type: paper
+    lang: en
+    published: '2025-01-02'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: empa-ks3
+    title: "Trial to Assess the Efficacy of EMPAgliflozin and Personalized Dietary Counseling for Kidney STONE Prevention（NCT06653738）"
+    publisher: "ClinicalTrials.gov"
+    url: https://clinicaltrials.gov/study/NCT06653738
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: bwl
+    title: "Facilitated Clearance of Small, Asymptomatic Renal Stones With Burst Wave Lithotripsy and Ultrasonic Propulsion"
+    publisher: "The Journal of Urology"
+    url: https://pubmed.ncbi.nlm.nih.gov/40096677/
+    type: paper
+    lang: en
+    published: '2025-03-17'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: fans
+    title: "Flexible Ureteroscopy with a Flexible and Navigable Suction Ureteral Access Sheath Versus Mini-Percutaneous Nephrolithotomy for Treatment of 2-3 cm Renal Stones"
+    publisher: "European Urology"
+    url: https://pubmed.ncbi.nlm.nih.gov/40533283/
+    type: paper
+    lang: en
+    published: '2025-06-17'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: ks-gene
+    title: "Prevalence and characteristics of genetic disease in adult kidney stone formers"
+    publisher: "Nephrology Dialysis Transplantation"
+    url: https://pubmed.ncbi.nlm.nih.gov/38544324/
+    type: paper
+    lang: en
+    published: '2024'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: mg-ph
+    title: "Primary hyperoxaluria"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/condition/primary-hyperoxaluria/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-9
+  checkedBy: disease-checker-o
+  checkedOn: "2026-12-25"
+  notes: "逐條核對健保統計、歐洲指引與論文摘要；非藥物試驗改標「臨床研究」，釐清比較對象與再發率的寫法。"

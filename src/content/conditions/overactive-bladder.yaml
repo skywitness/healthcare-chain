@@ -1,0 +1,191 @@
+kind: disease
+nameZh: 膀胱過動症
+nameEn: Overactive bladder
+aliases: [OAB, 膀胱過度活動症, 急尿症候群]
+group: kidney-urinary
+depth: short
+codes:
+  icd10: [N32.8]
+spot: m-torso-bladder
+oneLiner: 膀胱還沒滿就搶著收縮，讓人突然很想尿、跑廁所，有時來不及
+summary: 膀胱過動症的核心是「急」：尿意突然來，很難忍，常伴隨頻尿、夜尿，有些人會漏尿。它會打亂睡眠、工作和外出。一項調查發現，40 歲以上的台灣人約 16% 有這種情況，年紀愈大愈常見，很多人卻沒有就醫。治療從膀胱訓練開始，再加上藥物，無效時還有肉毒桿菌素和神經調節。
+mechanism:
+  text: 膀胱裝滿時，神經會通知大腦，等到方便時才放行。膀胱過動時，神經和膀胱肌肉配合失常，肌肉在不該收縮的時候收縮，於是尿不多也急著要尿。
+  src: [niddk-inc-def, niddk-inc-sym]
+causes:
+  - text: 年紀增加、停經、中風、巴金森氏症、多發性硬化症、糖尿病和攝護腺肥大，都可能影響控制膀胱的神經或肌肉。
+    src: [niddk-inc-sym, niddk-inc-def]
+  - text: 咖啡因、酒精、便秘和體重過重會讓症狀加重。
+    src: [niddk-inc-tx, niddk-inc-sym]
+signs:
+  - text: 突然而且強烈的尿意、一天上廁所八次以上、晚上起來尿，有時來不及到廁所就漏。聽到水聲、碰到水或身處寒冷的地方，也可能誘發。如果有血尿、排尿疼痛或尿不出來，可能是別的疾病，要儘快檢查。
+    src: [niddk-inc-sym, niddk-inc-def]
+detection:
+  - text: 醫師會問症狀，請病人記錄幾天的喝水量和排尿時間，並驗尿排除感染。症狀複雜或治療無效時，再做尿路動力學檢查。
+    src: [niddk-inc-dx, nice-ui]
+numbers:
+  - label: 台灣 40 歲以上的盛行率
+    value: 15.8%
+    asOf: '2015'
+    src: luts-oab
+    note: 中國、台灣、南韓的網路調查，共 8,284 人；三地合計是 20.8%。
+    basis: study
+  - label: 台灣開始用藥的人數
+    value: 1,954,544 人
+    asOf: '2018'
+    src: tw-persist
+    note: 2012 到 2018 年合計，健保資料。多數人用不久：mirabegron 中位 56 天，抗膽鹼藥 14 天。
+    basis: study
+care:
+  - when: 第一步
+    text: 減少咖啡因、調整喝水的時間、控制體重，並做至少六週的膀胱訓練，把兩次如廁的間隔慢慢拉長。
+    src: [nice-ui, niddk-inc-tx]
+  - when: 年長者選藥
+    text: 抗膽鹼藥會不會增加失智，還沒有定論。2026 年一項整理 13 份觀察性研究的分析看到風險較高；同年另一項 83 萬人的研究卻發現，用 β3 類藥物的人失智並沒有比較少，過去看到的差異可能來自病人本身的狀況。
+    src: [meta-ach, jamano-oab]
+treatments:
+  - kind: drug
+    title: 放鬆膀胱的口服藥
+    text: 抗膽鹼藥減少膀胱不當收縮，但可能口乾、便秘。mirabegron 和 vibegron 走另一條路，刺激 β3 受體讓膀胱放鬆。vibegron 的 12 週試驗中，每天排尿減少 1.8 次，安慰劑組 1.3 次；要留意尿不出來。這兩類藥在台灣都有許可證。
+    src: [niddk-inc-tx, nice-ui, label-gemtesa, tfda]
+  - kind: drug
+    title: 膀胱注射肉毒桿菌素
+    text: 把藥打進膀胱，讓它放鬆、裝得下更多尿。可能要重複注射，有些人打完會暫時尿不出來，要願意自己導尿。台灣核准用於口服藥無效或受不了副作用的成人。
+    src: [niddk-inc-tx, nice-ui, tfda]
+  - kind: device
+    title: 神經調節
+    text: 用微弱電流調整控制膀胱的神經。可以在小腿的神經旁扎針刺激，或刺激脊椎底部的薦神經，多半留給藥物無效的人。
+    src: [nice-ui]
+taiwan:
+  - text: 健保給付部分口服藥，要有頻尿、急尿或急迫性尿失禁的紀錄。肉毒桿菌素要事前審查，限每週漏尿超過 14 次、至少一種抗膽鹼藥無效的成人。
+    src: [nhi-163, nhi-botox]
+research:
+
+  - title: 不用打針的肉毒桿菌素
+    stage: phase2
+    text: 研究人員想把藥灌進膀胱，搭配專用的送藥裝置，省去在膀胱壁打針。對照安慰劑的二期試驗預計收 210 名女性，2027 年 9 月完成主要評估，還沒有結果。
+    src: [ct-relieve]
+trials:
+  cond: Overactive Bladder
+related: [urinary-incontinence, urinary-tract-infection, benign-prostatic-hyperplasia, interstitial-cystitis, parkinsons-disease, bedwetting]
+glossary: [receptor, placebo, side-effect, real-world-evidence, phase-2]
+sources:
+  - key: niddk-inc-def
+    title: 'Definition & Facts for Bladder Control Problems (Urinary Incontinence)'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/definition-facts'
+    type: government
+    lang: en
+    published: '2021-07'
+    accessed: '2026-12-25'
+  - key: niddk-inc-sym
+    title: 'Symptoms & Causes of Bladder Control Problems (Urinary Incontinence)'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/symptoms-causes'
+    type: government
+    lang: en
+    published: '2021-07'
+    accessed: '2026-12-25'
+  - key: niddk-inc-dx
+    title: 'Diagnosis of Bladder Control Problems (Urinary Incontinence)'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/diagnosis'
+    type: government
+    lang: en
+    published: '2021-07'
+    accessed: '2026-12-25'
+  - key: niddk-inc-tx
+    title: 'Treatments for Bladder Control Problems (Urinary Incontinence)'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/treatment'
+    type: government
+    lang: en
+    published: '2021-07'
+    accessed: '2026-12-25'
+  - key: nice-ui
+    title: 'Urinary incontinence and pelvic organ prolapse in women: management（NG123）'
+    publisher: '英國國家健康與照顧卓越研究院（NICE）'
+    url: 'https://www.nice.org.uk/guidance/ng123/chapter/Recommendations'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: luts-oab
+    title: 'Prevalence of overactive bladder in China, Taiwan and South Korea: Results from a cross-sectional, population-based study'
+    publisher: 'Lower Urinary Tract Symptoms'
+    url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7379992/'
+    type: paper
+    lang: en
+    published: '2017-10-02'
+    accessed: '2026-12-25'
+  - key: tw-persist
+    title: 'Treatment Persistence and Adherence with Overactive Bladder Medications in Taiwan: A Retrospective Database Analysis'
+    publisher: 'European Urology Open Science'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42058870/'
+    type: paper
+    lang: en
+    published: '2026-04-21'
+    accessed: '2026-12-25'
+  - key: label-gemtesa
+    title: 'openFDA：Gemtesa（vibegron）美國仿單'
+    publisher: '美國 FDA（openFDA）'
+    url: 'https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22GEMTESA%22&limit=1'
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: nhi-163
+    title: '藥品給付規定 1.6.3 Tolterodine、Solifenacin、Mirabegron（2015-02-01 起）'
+    publisher: '健保署條文，成大醫院血液科網站逐字轉載'
+    url: 'https://nhi.hematology.tw/d/1.6.3'
+    type: law
+    lang: zh-TW
+    published: '2015-02-01'
+    accessed: '2026-12-25'
+    note: '只引用網頁逐字轉載的健保署條文。'
+  - key: nhi-botox
+    title: '藥品給付規定 1.6.2.1 Botox（最新修訂 2026-02-01）'
+    publisher: '健保署條文，成大醫院血液科網站逐字轉載'
+    url: 'https://nhi.hematology.tw/d/1.6.2.1'
+    type: law
+    lang: zh-TW
+    published: '2026-02-01'
+    accessed: '2026-12-25'
+    note: '只引用網頁逐字轉載的健保署條文。'
+  - key: meta-ach
+    title: 'Nonlinear dose-response relationship between cumulative anticholinergic use and the risk of dementia in adults with overactive bladder'
+    publisher: 'Age and Ageing'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42979920/'
+    type: paper
+    lang: en
+    published: '2026-08'
+    accessed: '2026-12-25'
+  - key: jamano-oab
+    title: 'Drug Therapies and Incidence of Dementia Among Adults With Overactive Bladder'
+    publisher: 'JAMA Network Open'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42993548/'
+    type: paper
+    lang: en
+    published: '2026-11-02'
+    accessed: '2026-12-25'
+  - key: ct-relieve
+    title: 'RELIEVE：NT 201 Intravesical Administration Using Vibe System（NCT07553065）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT07553065'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: tfda
+    title: '全部藥品許可證資料集（資料集 9122）'
+    publisher: '衛生福利部食品藥物管理署'
+    url: 'https://data.gov.tw/dataset/9122'
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-7
+  checkedBy: disease-checker-o
+  checkedOn: "2026-12-25"
+  notes: "逐條核對健保條文、許可證與論文；台灣盛行率改連到可查到 15.8% 的全文，釐清失智研究的比較對象。"

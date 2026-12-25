@@ -1,0 +1,201 @@
+kind: disease
+nameZh: 多囊腎
+nameEn: Polycystic kidney disease
+aliases: [多囊性腎臟病, 自體顯性多囊性腎臟病, ADPKD, PKD]
+group: kidney-urinary
+depth: short
+codes:
+  icd10: [Q61.1, Q61.2, Q61.3]
+  orpha: [730, 731]
+spot: m-torso-kidneys
+picture: kidneys
+oneLiner: 基因變化讓腎臟長出許多裝滿液體的水泡，慢慢變大、失去功能，多半由父母一方遺傳
+summary: 多囊腎是最常見的遺傳性腎臟病。腎臟裡的水泡一年一年變大，擠壓正常組織，常在 30 到 50 歲之間才發現。美國的資料是一半以上的病人在 70 歲前走到腎衰竭。tolvaptan 能減慢惡化，台灣健保預計 2027 年 1 月起放寬給付。針對基因源頭的新藥正在做臨床試驗。
+mechanism:
+  text: 腎臟由很多細小的管子組成。PKD1 或 PKD2 基因有變化時，管壁細胞長不對，鼓出一個個裝滿液體的水泡。水泡愈長愈大，正常的組織被擠掉，血壓也跟著升高。肝臟也常長水泡，少數人腦部血管會鼓出動脈瘤。
+  src: [niddk, mlg]
+types:
+  - name: 自體顯性多囊腎
+    nameEn: ADPKD
+    text: 最常見，父母一方帶有變化，每個孩子就有一半機會得到。通常成年後才出現症狀。
+    src: [niddk, mlg]
+  - name: 自體隱性多囊腎
+    nameEn: ARPKD
+    text: 罕見，要從父母雙方各得到一份 PKHD1 變化才會發病，常在出生前後就發現，肺和肝也可能受影響。
+    src: [niddk-ar, mlg]
+causes:
+  - text: 多數是遺傳來的，約一成是新發生的變化，家族中沒有人得過。PKD1 變化的人通常比較早發病、惡化也較快，PKD2 較慢。
+    src: [niddk, mlg]
+signs:
+  - text: 水泡小的時候沒有感覺。變大後可能腰背或側腹疼痛、血尿、頭痛，也容易高血壓、尿路感染和腎結石。突然的劇烈頭痛要馬上就醫，可能是腦動脈瘤破裂。
+    src: [niddk]
+detection:
+  - text: 用超音波、電腦斷層或磁振造影看水泡數量，配合年齡和家族史判斷，必要時驗基因。家人要不要檢查，尤其是還沒成年的孩子，台灣的專家共識提醒要先做好諮詢。
+    src: [niddk, tw-consensus]
+numbers:
+  - label: 台灣家庭中，由同一個 PKD2 變化造成的比例
+    value: 17.8%
+    asOf: '2022'
+    src: tw-pkd2
+    note: 920 個家庭中有 164 個帶有 p.Arg803*，推測來自約 300 年前的共同祖先。
+    basis: study
+  - label: 台灣透析病人中合併多囊腎的人數
+    value: 1,597 人
+    asOf: '2023'
+    src: tsn25
+    note: 占全部透析病人的 1.8%。
+    basis: official
+care:
+  - when: 所有病人
+    text: 嚴格控制血壓、少吃鹽，並定期量腎臟大小和功能，看惡化得多快。走到腎衰竭時，可以透析或腎臟移植。
+    src: [tw-consensus, niddk]
+treatments:
+  - kind: drug
+    title: tolvaptan（佳腎康）
+    text: 阻擋抗利尿激素，減慢水泡長大。1,445 人的三年試驗中，和惡化有關的事件比安慰劑組少 13.5%。15.4% 的人因副作用停藥，安慰劑組 5.0%，最常見的原因是排尿太多。曾有人嚴重肝損傷，用藥期間要定期抽血。台灣核准用於惡化快速的顯性多囊腎成人。
+    src: [label-jyn, tfda]
+  - kind: supportive
+    title: 控制血壓與併發症
+    text: 控制血壓可以減慢惡化。疼痛要先找原因，自己買止痛藥可能傷腎；水泡太大時可以手術縮小，但不會延後腎衰竭。
+    src: [niddk, tw-consensus]
+taiwan:
+  - text: 健保給付 tolvaptan 要事前審查。目前初次使用限第 3 期慢性腎臟病、18 到 50 歲、惡化快速的顯性多囊腎病人。健保署公告的修訂預計 2027 年 1 月 1 日生效，初次使用的年齡上限提高到 55 歲，也不再限第 3 期，改看腎絲球過濾率。
+    src: [nhi-jinarc]
+research:
+  - title: 讓身體多做一點 PKD 蛋白質
+    stage: phase3
+    text: farabursen 是一小段人工合成的核酸，擋住會壓低產量的 miR-17，補上不足的蛋白質。三期試驗 2026 年 12 月開始收人，預計 966 人，看腎臟體積和腎功能，主要資料預計 2030 年收集完。
+    src: [ct-fara, jasn-mir, natcomm-fara]
+  - title: 修正有缺陷的蛋白質
+    stage: phase2
+    text: VX-407 是口服小分子，只適合帶有特定 PKD1 變化的病人，最多約一成。26 人、沒有對照組的二期試驗已收滿，追蹤一年，還沒有結果。
+    src: [vertex-q3, ct-vx407]
+genes:
+  - symbol: PKD1
+    text: 最常見的原因。台灣有病因變化的 634 個家庭中，364 個變化在這裡。
+    src: [tw-pkd2, niddk]
+  - symbol: PKD2
+    text: 病程通常較慢。美國約占六到七分之一，台灣因祖先效應而比較多。
+    src: [tw-pkd2, niddk]
+trials:
+  cond: Polycystic Kidney Disease
+related: [chronic-kidney-disease, kidney-failure, hypertension, brain-aneurysm, kidney-stones, urinary-tract-infection]
+glossary: [gene, mutation, protein, rna-drug, small-molecule, placebo, phase-3]
+plates: [kidney-filter]
+sources:
+  - key: niddk
+    title: 'Autosomal Dominant Polycystic Kidney Disease'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/kidney-disease/polycystic-kidney-disease/autosomal-dominant-pkd'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: niddk-ar
+    title: 'Autosomal Recessive Polycystic Kidney Disease'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/kidney-disease/polycystic-kidney-disease/autosomal-recessive-pkd'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mlg
+    title: 'Polycystic kidney disease'
+    publisher: 'MedlinePlus Genetics（美國國家醫學圖書館）'
+    url: 'https://medlineplus.gov/genetics/condition/polycystic-kidney-disease/'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw-consensus
+    title: 'The screening, diagnosis, and management of patients with ADPKD: A national consensus statement from Taiwan'
+    publisher: 'Nephrology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/38462235/'
+    type: paper
+    lang: en
+    published: '2024-03-10'
+    accessed: '2026-12-25'
+  - key: tw-pkd2
+    title: 'PKD2 founder mutation is the most common mutation of polycystic kidney disease in Taiwan'
+    publisher: 'npj Genomic Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/35778421/'
+    type: paper
+    lang: en
+    published: '2022-07-01'
+    accessed: '2026-12-25'
+  - key: label-jyn
+    title: 'openFDA：Jynarque（tolvaptan）美國仿單'
+    publisher: '美國 FDA（openFDA）'
+    url: 'https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22JYNARQUE%22&limit=1'
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: nhi-jinarc
+    title: '藥品給付規定 2.13.2 Tolvaptan（如 Jinarc），附 2027-01-01 生效的修訂'
+    publisher: '健保署條文，成大醫院血液科網站逐字轉載'
+    url: 'https://nhi.hematology.tw/d/2.13.2'
+    type: law
+    lang: zh-TW
+    published: '2026-12-15'
+    accessed: '2026-12-25'
+    note: '只引用網頁逐字轉載的健保署條文。'
+  - key: ct-fara
+    title: 'Farabursen in Autosomal Dominant Polycystic Kidney Disease（NCT07981012）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT07981012'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: jasn-mir
+    title: 'The Dosage Logic of PKD1: RNA Regulation and Therapeutic Derepression'
+    publisher: 'Journal of the American Society of Nephrology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42931824/'
+    type: paper
+    lang: en
+    published: '2026-10-26'
+    accessed: '2026-12-25'
+  - key: natcomm-fara
+    title: 'The nucleobase guanine at the 3''-terminus of oligonucleotide RGLS4326 drives off-target AMPAR inhibition and CNS toxicity'
+    publisher: 'Nature Communications'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/41315228/'
+    type: paper
+    lang: en
+    published: '2025-11-28'
+    accessed: '2026-12-25'
+    note: '說明 RGLS8429（farabursen）的由來'
+  - key: vertex-q3
+    title: 'Vertex Reports Third Quarter 2026 Financial Results'
+    publisher: 'Vertex Pharmaceuticals（BioSpace 刊登）'
+    url: 'https://www.biospace.com/press-releases/vertex-reports-third-quarter-2026-financial-results'
+    type: press-release
+    lang: en
+    published: '2026-11-02'
+    accessed: '2026-12-25'
+  - key: ct-vx407
+    title: 'VX-407 in Participants With ADPKD（AGLOW，NCT07161037）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT07161037'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: tsn25
+    title: '2025 台灣腎病年報（全文）'
+    publisher: '台灣腎臟醫學會'
+    url: 'https://www.tsn.org.tw/twrds/20261218/342db34c-895f-46d1-857b-e4cbf0e423b8/342db34c-895f-46d1-857b-e4cbf0e423b8.pdf'
+    type: association
+    lang: zh-TW
+    published: '2026-12-18'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: '全部藥品許可證資料集（資料集 9122）'
+    publisher: '衛生福利部食品藥物管理署'
+    url: 'https://data.gov.tw/dataset/9122'
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-7
+  checkedBy: disease-checker-o
+  checkedOn: "2026-12-25"
+  notes: "逐條核對；釐清 tolvaptan 停藥原因、健保條件限初次使用與修訂的生效日，補上試驗起始時間。"

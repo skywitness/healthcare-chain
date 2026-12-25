@@ -1,0 +1,415 @@
+kind: disease
+nameZh: A 型免疫球蛋白腎病變
+nameEn: IgA nephropathy (IgAN)
+aliases: [IgA 腎病變, A 型免疫球蛋白腎炎, 伯格氏病, IgAN]
+group: kidney-urinary
+depth: full
+codes:
+  icd10: [N02]
+  orpha:
+  - 34145
+spot: m-torso-kidneys
+picture: kidneys
+oneLiner: "免疫系統做出的異常抗體卡在腎臟過濾器上，慢慢把它弄壞"
+summary: "這是台灣切片檢查最常發現的原發性腎絲球腎炎，常在 10 到 40 歲之間出現。身體製造出異常的 A 型抗體，沉積在腎臟的過濾器上，引起發炎和結疤，讓血液和蛋白質漏進尿裡。有些人一直穩定，有些人在十幾年內走到腎衰竭。過去只能控制血壓和蛋白尿，2021 年以後，陸續有專為這種病設計的新藥，其中兩種已在台灣核准。"
+mechanism:
+  text: "IgA 是一種抗體，原本用來對抗病菌。這種病的 IgA 結構不正常，會和其他抗體黏成一團，卡在腎絲球裡，引起發炎，再啟動免疫系統的「補體」，把過濾器進一步弄傷。腸道的免疫組織和促進 B 細胞的訊號（APRIL、BAFF）都和這種異常抗體有關。"
+  src: [nk-igan, nefig, ravu, pove]
+types:
+- name: "只有血尿或少量蛋白尿"
+  text: "尿裡有血但腎功能正常，可能多年沒有感覺。蛋白尿少不代表完全沒有風險，仍要追蹤。"
+  src: [nk-igan, radar]
+- name: "持續蛋白尿、腎功能下降"
+  text: "每天漏出的蛋白質愈多，腎功能下降得愈快。大部分新藥都是針對這一群人。"
+  src: [radar, kdigoiga]
+- name: "急進型"
+  nameEn: Rapidly progressive
+  text: "少數人的腎功能在短時間內急速惡化，處理方式和一般情況不同。"
+  src: [kdigoiga]
+- name: "IgA 血管炎"
+  nameEn: IgA vasculitis
+  text: "和 IgA 腎病變關係密切的疾病。家人有 IgA 血管炎，得 IgA 腎病變的機會也比較高。國際指引把兩者寫在同一份文件裡。"
+  src: [kdigoiga, nk-igan]
+causes:
+- text: "確切原因還不清楚，基因和環境可能都有影響。有些人是在感冒或喉嚨痛之後，才第一次看到症狀。"
+  src: [nk-igan]
+- text: "東亞人和歐洲白人、男性、10 到 40 歲的人比較常見，家人有這種病也會提高風險。"
+  src: [nk-igan]
+- text: "乳糜瀉、肝炎、肝硬化和愛滋病毒感染的人也比較容易發生。"
+  src: [nk-igan]
+- text: "2023 年一項跨國研究比較 1 萬多名病人和 2 萬 8 千多名健康人，找到 30 個相關的基因位置，多半和免疫、發炎有關，合起來約解釋一成的風險。"
+  src: [gwasiga]
+signs:
+- text: "常見的表現是尿液變成粉紅色或可樂色、尿液起泡，以及腳或腳踝水腫。症狀可能好幾年、甚至幾十年後才出現。"
+  src: [nk-igan]
+- text: "長期下來可能出現高血壓、慢性腎臟病或腎病症候群，嚴重時需要透析或換腎。"
+  src: [nk-igan]
+detection:
+- text: "通常先從尿液和血液檢查發現異常：尿裡有血或蛋白質，或腎功能變差。"
+  src: [nk-igan]
+- text: "確診要做腎臟切片，用針取一小塊腎臟組織，看過濾器上有沒有 IgA 沉積，也能看出損傷程度，幫助判斷預後。"
+  src: [nk-igan]
+- text: "2025 年的國際指引建議放寬做切片的條件，也就是更早確診、更早處理。"
+  src: [kdigoiga]
+numbers:
+- label: "台灣原發性腎絲球腎炎切片中，屬於 IgA 腎病變的比例"
+  value: "26.0%"
+  asOf: "2016"
+  src: biopsy
+  basis: study
+  note: "2014–2016 年 17 家醫學中心，是最常見的一種；切片登錄不能代表全國發生率"
+- label: "英國病人從診斷到腎衰竭或死亡的中位時間"
+  value: "11.4 年"
+  asOf: "2023"
+  src: radar
+  basis: study
+  note: "2,299 名成人和 140 名兒童，都有較多蛋白尿或腎功能下降，所以比一般病人嚴重"
+- label: "美國病人診斷後 10 年內腎衰竭的比例"
+  value: "約五分之一"
+  asOf: "2022"
+  src: nk-igan
+  basis: official
+care:
+- when: "所有病人"
+  text: "控制血壓、少吃鹽、不抽菸，並使用 ACEI 或 ARB 降低尿蛋白。國際指引的目標是把每天的尿蛋白降到 0.5 克以下，能低於 0.3 克更好，同時讓腎功能保持穩定。"
+  src: [nk-igan, kdigoiga]
+- when: "腎功能可能惡化"
+  text: "2025 年指引的新觀念是兩條路同時走：一邊減少異常抗體，例如用在腸道釋放的類固醇，或較低劑量的口服類固醇；一邊保護已經受傷的腎臟，例如 SGLT2 抑制劑，或同時擋住內皮素和血管收縮素的藥。"
+  src: [kdigoiga]
+- when: "腎衰竭"
+  text: "需要透析或換腎。換腎後，這種病可能在新的腎臟復發。"
+  src: [nk-igan, mdr]
+treatments:
+- kind: drug
+  title: "護腎的基礎藥物"
+  text: "ACEI 或 ARB 能降血壓、減少蛋白尿，是最先使用的藥。SGLT2 抑制劑也列在 2025 年的指引裡。"
+  src: [nk-igan, kdigoiga]
+- kind: drug
+  title: "在腸道釋放的類固醇（Nefecon）"
+  text: "budesonide 做成膠囊，到腸道才釋放，作用在腸黏膜的免疫組織。三期試驗收 364 人，2 年平均下來，過濾率比開始時低 2.5，安慰劑組低 7.5。水腫（17% 對 4%）、血壓上升、痤瘡較常見。台灣 2024 年 10 月核准。"
+  src: [nefig, tfda]
+- kind: drug
+  title: "擋住內皮素受體"
+  text: "atrasentan（穩腎優）2026 年 6 月在台灣核准，用來減少蛋白尿。ALIGN 試驗的主要族群 340 人，2.5 年後過濾率下降 7.5，安慰劑組 9.9，差距剛好沒有達到統計標準。sparsentan 同時擋住內皮素和血管收縮素，美國已正式核准，但有肝毒性和傷害胎兒的警語，台灣未核准。"
+  src: [align, tfda, l-fil]
+- kind: drug
+  title: "擋住 APRIL 的針劑"
+  text: "APRIL 是促使 B 細胞製造異常 IgA 的訊號。sibeprenlimab 只擋 APRIL，atacicept 還會擋住另一種訊號 BAFF。兩者先後在 2025 年 11 月和 2026 年 7 月獲得美國加速核准，依據是蛋白尿減少。兩年的腎功能結果都在 2026 年 10 月發表。台灣都還沒核准。"
+  src: [l-voy, l-tru, fda-2026, a-voy, tfda]
+- kind: drug
+  title: "擋住補體的藥"
+  text: "補體是免疫系統裡放大發炎的一組蛋白質。口服的 iptacopan 和靜脈注射的 ravulizumab 都已在美國核准用於這種病，兩者會增加嚴重細菌感染的風險，要先打疫苗。這兩種藥在台灣已上市，但核准的是其他疾病，不含 IgA 腎病變。"
+  drugs: [ravulizumab]
+  src: [l-fab, l-ult, tfda]
+- kind: transplant
+  title: "透析與腎臟移植"
+  text: "走到腎衰竭時，和其他腎臟病一樣，由透析或移植來的腎臟代替原本的功能。"
+  src: [nk-igan, mdr]
+taiwan:
+- text: "台灣目前核准兩種專用藥：耐賦康（Nefecon，2024 年 10 月）和穩腎優（atrasentan，2026 年 6 月），都限病情可能惡化的成人。"
+  src: [tfda]
+- text: "到 2026 年底，沒有查到耐賦康的健保給付：2026 年 1 月的藥品項目表和 2026 年 11 月版的給付規定都沒有列出它。"
+  src: [nhi-items, nhi-ch2]
+research:
+- title: "擋住 APRIL 能不能保住腎功能"
+  stage: new
+  text: "sibeprenlimab 的三期試驗收 510 人，追蹤 2 年。過濾率平均每年增加 0.3，安慰劑組每年下降 4.2；腎功能明顯惡化的有 1 人對 28 人，嚴重感染也沒有比較多。atacicept 的試驗有 428 人，每年下降 0.6 對 5.6。兩項都在 2026 年 10 月發表。"
+  src: [sibe, atac]
+- title: "Iptacopan 拿到正式核准"
+  stage: new
+  text: "477 人的三期試驗中，2 年內腎功能明顯惡化的比例是 21.4%，安慰劑組 33.5%；嚴重感染較多（6.7% 對 2.1%）。2026 年 7 月美國把它的用途改為「減慢腎功能下降」，不再只是減少蛋白尿。台灣未核准這項用途。"
+  src: [appl, a-fab, l-fab, tfda]
+- title: "Ravulizumab 用於 IgA 腎病變"
+  stage: new
+  text: "期中分析 352 人，34 週後蛋白尿減少 46.6%，安慰劑組 5.6%，沒有人發生腦膜炎雙球菌感染。美國 2026 年 10 月給予加速核准，還要看後續的腎功能結果。台灣參與了這項試驗，但還沒核准這項用途。"
+  src: [ravu, a-ult, l-ult, t-ican, tfda]
+- title: "同時擋住 APRIL 和 BAFF"
+  stage: phase3
+  text: "povetacicept 的試驗中，前 199 人在 36 週後蛋白尿減少 52%，安慰劑組 4%，不良事件相近；台灣有試驗點，預計 2028 年收集完主要資料。中國的 telitacicept 三期試驗（318 人、39 週）也看到蛋白尿減少 58.9%，安慰劑組 8.8%，不過不良事件較多（89.3% 對 78.6%）。兩種藥在台灣都未核准。"
+  src: [pove, t-pove, teli, tfda]
+genes:
+- symbol: TNFRSF13B
+  text: "做出 B 細胞表面的受體 TACI，接收 APRIL 和 BAFF 的訊號。它是 2023 年新找到的風險位置之一。"
+  src: [gwasiga, mg-taci, pove]
+- symbol: FCAR
+  text: "做出能和 IgA 結合的受體，也是 2023 年新找到的風險位置之一。"
+  src: [gwasiga, hgnc-fcar]
+- symbol: HLA-DQB1
+  text: "免疫系統辨認敵我的基因。台灣 2026 年的研究比較 157 名病人和 1,570 人，發現病人較常帶有 DQB1*04:01。"
+  src: [hlaiga]
+trials:
+  cond: "IgA Nephropathy"
+companies: [novartis, vertex, astrazeneca]
+related: [chronic-kidney-disease, kidney-failure, nephrotic-syndrome, vasculitis, hypertension]
+glossary: [antibody, immune-system, receptor, accelerated-approval, surrogate-endpoint, placebo, phase-3, tfda]
+plates: [kidney-filter]
+sources:
+- key: nk-igan
+  title: "IgA Nephropathy"
+  publisher: 美國國家糖尿病、消化道與腎臟疾病研究所（NIDDK）
+  url: "https://www.niddk.nih.gov/health-information/kidney-disease/iga-nephropathy"
+  type: government
+  lang: en
+  published: "2022-09"
+  accessed: "2026-12-25"
+- key: nefig
+  title: "Efficacy and safety of a targeted-release formulation of budesonide in patients with primary IgA nephropathy (NefIgArd): 2-year results from a randomised phase 3 trial"
+  publisher: The Lancet
+  url: "https://pubmed.ncbi.nlm.nih.gov/37591292/"
+  type: paper
+  lang: en
+  published: "2023-08-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ravu
+  title: "Ravulizumab in IgA Nephropathy - Interim Analysis of a Phase 3 Trial"
+  publisher: New England Journal of Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/42912700/"
+  type: paper
+  lang: en
+  published: "2026-10-23"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: pove
+  title: "Interim Analysis of a Phase 3 Trial of Povetacicept in IgA Nephropathy"
+  publisher: New England Journal of Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/42912669/"
+  type: paper
+  lang: en
+  published: "2026-10-23"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: radar
+  title: "Long-Term Outcomes in IgA Nephropathy"
+  publisher: Clinical Journal of the American Society of Nephrology
+  url: "https://pubmed.ncbi.nlm.nih.gov/37055195/"
+  type: paper
+  lang: en
+  published: "2023-04-13"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: kdigoiga
+  title: "Executive summary of the KDIGO 2025 Clinical Practice Guideline for the Management of Immunoglobulin A Nephropathy (IgAN) and Immunoglobulin A Vasculitis (IgAV)"
+  publisher: Kidney International
+  url: "https://pubmed.ncbi.nlm.nih.gov/40975525/"
+  type: paper
+  lang: en
+  published: "2025"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: gwasiga
+  title: "Genome-wide association analyses define pathogenic signaling pathways and prioritize drug targets for IgA nephropathy"
+  publisher: Nature Genetics
+  url: "https://pubmed.ncbi.nlm.nih.gov/37337107/"
+  type: paper
+  lang: en
+  published: "2023-06-19"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: biopsy
+  title: "Distribution of glomerular diseases in Taiwan: preliminary report of National Renal Biopsy Registry-publication on behalf of Taiwan Society of Nephrology"
+  publisher: BMC Nephrology
+  url: "https://pubmed.ncbi.nlm.nih.gov/29320993/"
+  type: paper
+  lang: en
+  published: "2018-01-10"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mdr
+  title: "Induction of immune tolerance in living related human leukocyte antigen-matched kidney transplantation: A phase 3 randomized clinical trial"
+  publisher: American Journal of Transplantation
+  url: "https://pubmed.ncbi.nlm.nih.gov/39922283/"
+  type: paper
+  lang: en
+  published: "2025-02-06"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: 衛生福利部食品藥物管理署
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證的適應症；查不到許可證的藥視為台灣未核准。"
+- key: align
+  title: "Atrasentan in patients with IgA nephropathy (ALIGN): final 2·5-year results from a randomised, double-blind, placebo-controlled, phase 3 trial"
+  publisher: The Lancet
+  url: "https://pubmed.ncbi.nlm.nih.gov/42242268/"
+  type: paper
+  lang: en
+  published: "2026-06-04"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: l-fil
+  title: "Filspari（sparsentan）美國仿單"
+  publisher: 美國 FDA（openFDA）
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:FILSPARI"
+  type: regulator
+  lang: en
+  published: "2026-04-09"
+  accessed: "2026-12-25"
+- key: l-voy
+  title: "Voyxact（sibeprenlimab）美國仿單"
+  publisher: 美國 FDA（openFDA）
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VOYXACT"
+  type: regulator
+  lang: en
+  published: "2026-03-17"
+  accessed: "2026-12-25"
+- key: l-tru
+  title: "Trutakna（atacicept）美國仿單"
+  publisher: 美國 FDA（openFDA）
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:TRUTAKNA"
+  type: regulator
+  lang: en
+  published: "2026-08-05"
+  accessed: "2026-12-25"
+- key: fda-2026
+  title: "Novel Drug Approvals 2026"
+  publisher: 美國 FDA
+  url: "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+  type: regulator
+  lang: en
+  published: "2026-12-18"
+  accessed: "2026-12-25"
+  note: "清單更新到 2026-12-18 核准的藥。"
+- key: a-voy
+  title: "openFDA：Voyxact 核准紀錄（BLA761434）"
+  publisher: 美國 FDA（openFDA）
+  url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22BLA761434%22"
+  type: regulator
+  lang: en
+  accessed: "2026-12-25"
+- key: l-fab
+  title: "Fabhalta（iptacopan）美國仿單"
+  publisher: 美國 FDA（openFDA）
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:FABHALTA"
+  type: regulator
+  lang: en
+  published: "2026-12-08"
+  accessed: "2026-12-25"
+- key: l-ult
+  title: "Ultomiris（ravulizumab）美國仿單"
+  publisher: 美國 FDA（openFDA）
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:ULTOMIRIS"
+  type: regulator
+  lang: en
+  published: "2026-10-29"
+  accessed: "2026-12-25"
+- key: nhi-items
+  title: "全民健康保險藥物給付項目及支付標準（附件二 藥品項目表、附件六 藥品給付規定）"
+  publisher: 全國法規資料庫
+  url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060035"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+  note: "下載附件二與附件六全文，用商品名與成分名查詢。"
+- key: nhi-ch2
+  title: "藥品給付規定 第 2 節 心臟血管及腎臟藥物（健保署 2026-11-23 版）"
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: "https://nhi.hematology.tw/ch/2"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: sibe
+  title: "Sibeprenlimab in IgA Nephropathy - Final Phase 3 Trial Analysis"
+  publisher: New England Journal of Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/42911185/"
+  type: paper
+  lang: en
+  published: "2026-10-22"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: atac
+  title: "Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis"
+  publisher: New England Journal of Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/42911181/"
+  type: paper
+  lang: en
+  published: "2026-10-22"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: appl
+  title: "Iptacopan in IgA Nephropathy - Final 24-Month Data"
+  publisher: New England Journal of Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/41910396/"
+  type: paper
+  lang: en
+  published: "2026-03-29"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: a-fab
+  title: "openFDA：Fabhalta 核准紀錄（NDA218276）"
+  publisher: 美國 FDA（openFDA）
+  url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA218276%22"
+  type: regulator
+  lang: en
+  accessed: "2026-12-25"
+  note: "IgA 腎病變：2024-08-07 首次核准，2026-07-16 再次核准增補。"
+- key: a-ult
+  title: "openFDA：Ultomiris 核准紀錄（BLA761108）"
+  publisher: 美國 FDA（openFDA）
+  url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22BLA761108%22"
+  type: regulator
+  lang: en
+  accessed: "2026-12-25"
+  note: "2026-10-21 核准增補。"
+- key: t-ican
+  title: "I CAN：ravulizumab 用於 IgA 腎病變（NCT06291376）"
+  publisher: ClinicalTrials.gov
+  url: "https://clinicaltrials.gov/study/NCT06291376"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: t-pove
+  title: "RAINIER：povetacicept 用於 IgA 腎病變（NCT06564142）"
+  publisher: ClinicalTrials.gov
+  url: "https://clinicaltrials.gov/study/NCT06564142"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: teli
+  title: "Telitacicept for IgA Nephropathy - Interim Analysis of a Phase 3 Trial"
+  publisher: New England Journal of Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/42127391/"
+  type: paper
+  lang: en
+  published: "2026"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mg-taci
+  title: "TNFRSF13B gene: MedlinePlus Genetics"
+  publisher: 美國國家醫學圖書館（NLM）
+  url: "https://medlineplus.gov/genetics/gene/tnfrsf13b/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: hgnc-fcar
+  title: "Symbol report for FCAR（Fc alpha receptor）"
+  publisher: HUGO 基因命名委員會（HGNC）
+  url: "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:3608"
+  type: dataset
+  lang: en
+  accessed: "2026-12-25"
+  note: "經 rest.genenames.org 讀取。"
+- key: hlaiga
+  title: "Association Between HLA Alleles and IgA Nephropathy in a Taiwanese Population"
+  publisher: International Journal of Molecular Sciences
+  url: "https://pubmed.ncbi.nlm.nih.gov/41596442/"
+  type: paper
+  lang: en
+  published: "2026-01-13"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-8
+  checkedBy: disease-checker-o
+  checkedOn: "2026-12-25"
+  notes: "逐條核對試驗摘要、美國仿單與台灣許可證；更正 atacicept 的作用對象與 KDIGO 指引用藥，補上 sparsentan 警語和 telitacicept 不良事件。"

@@ -1,0 +1,172 @@
+kind: disease
+nameZh: 尿失禁
+nameEn: Urinary incontinence
+aliases: [漏尿, 應力性尿失禁, 急迫性尿失禁, 混合型尿失禁]
+group: kidney-urinary
+depth: short
+codes:
+  icd10: [N39.3, N39.4, R32]
+spot: m-torso-bladder
+picture: female-pelvis
+oneLiner: 不由自主地漏尿，咳嗽、大笑或突然尿急時都可能發生，很多情況能改善
+summary: 尿失禁很常見，但不是老化的必然結果，而是控制排尿的肌肉、神經或出口出了問題。最常見的有兩種：用力時漏的「應力性」，和來不及到廁所的「急迫性」，處理方法不一樣。很多人不好意思說，其實骨盆底肌訓練、藥物和手術都可能改善。先弄清楚是哪一型，是治療的第一步。
+mechanism:
+  text: 骨盆底的肌肉像吊床，托住膀胱並夾緊尿道。懷孕、生產或停經後吊床變鬆，咳嗽時壓力一來就關不緊。另一種情況是膀胱自己亂收縮，或神經訊號出錯。尿排不乾淨、膀胱太滿，也會溢出來。
+  src: [niddk-inc-def, niddk-inc-sym]
+types:
+  - name: 應力性尿失禁
+    nameEn: Stress incontinence
+    text: 咳嗽、打噴嚏、大笑、跑跳或提重物時漏尿。女性在懷孕、生產後常見，男性多半在攝護腺手術後。
+    src: [niddk-inc-def, niddk-inc-sym]
+  - name: 急迫性尿失禁
+    nameEn: Urgency incontinence
+    text: 突然很想尿，來不及到廁所就漏，常和膀胱過動症一起出現。兩型都有的叫混合型。
+    src: [niddk-inc-def]
+  - name: 溢流性與功能性尿失禁
+    nameEn: Overflow / functional
+    text: 前者是膀胱排不乾淨、太滿而溢出；後者是行動不便或失智，來不及或不知道要去廁所。
+    src: [niddk-inc-def]
+causes:
+  - text: 女性、年紀增加、懷孕生產、停經、肥胖、抽菸、長期咳嗽和便秘，都會提高機會。男性多和攝護腺問題或手術有關。
+    src: [niddk-inc-def, niddk-inc-sym, niddk-inc-tx]
+  - text: 尿道感染、某些藥物、酒精或咖啡因也可能造成漏尿，通常是暫時的。
+    src: [niddk-inc-def, niddk-inc-sym]
+signs:
+  - text: 漏尿發生的時機是最重要的線索：用力時、尿急時、睡覺時，或完全沒有感覺。尿不出來、血尿或排尿疼痛時，要儘快就醫。
+    src: [niddk-inc-sym]
+detection:
+  - text: 醫師會問病史、做身體檢查，請病人在膀胱脹滿時咳嗽看會不會漏，並驗尿、記錄排尿日記。尿路動力學檢查留給診斷不清楚或準備手術的複雜情況。
+    src: [niddk-inc-dx, nice-ui]
+numbers:
+  - label: 台灣 20 歲以上女性自述有尿失禁或相關症狀的比例
+    value: 53.7%
+    asOf: '2003'
+    src: tw-ui
+    note: 社區抽樣訪問 1,253 人。應力性 18.0%、膀胱過動 18.6%、混合型 17.1%；改用國際尿控學會的標準判定，分別只有 4.3%、2.4%、1.8%。年代較早。
+    basis: study
+care:
+  - when: 應力性或混合型
+    text: 先做有專人指導的骨盆底肌訓練，至少三個月。有效就持續，無效再考慮手術。過重的人減重、戒菸和改善便秘也有幫助。
+    src: [nice-ui, niddk-inc-tx]
+treatments:
+  - kind: lifestyle
+    title: 骨盆底肌與膀胱訓練
+    text: 練習收緊托住膀胱的肌肉，又叫凱格爾運動。不確定有沒有做對，可以請物理治療師指導，或用生物回饋確認。急迫性的人則練習延長兩次如廁的間隔。
+    src: [niddk-inc-tx, nice-ui]
+  - kind: drug
+    title: 藥物
+    text: 放鬆膀胱的藥用在急迫性。應力性很少靠藥物，duloxetine 在英國指引不列為首選，台灣也沒有核准這項用途。
+    src: [niddk-inc-tx, nice-ui, tfda]
+  - kind: surgery
+    title: 尿道吊帶與其他手術
+    text: 用網帶或自己的筋膜在尿道下方做一條支撐帶。台灣一家教學醫院 1,961 名接受中段尿道吊帶的女性中，五年內有 4.7% 需要再次手術或尿不出來。網帶是永久植入物，不一定能完全取出。尿道旁注射填充劑也是選項。
+    src: [tw-sling, nice-ui]
+taiwan:
+  - text: 健保給付的膀胱放鬆藥，明文排除單純的應力性尿失禁。
+    src: [nhi-163]
+research:
+  - title: 減重藥能不能減少漏尿
+    stage: phase3
+    text: 體重愈重，愈容易漏尿。兩項三期試驗正在測試：口服的 orforglipron 收約 1,000 名、berobenatide 預計收 900 名，都是有應力性尿失禁又過重或肥胖的女性，看一年後漏尿次數有沒有減少。主要資料要到 2028 年才收集完。
+    src: [ct-orfo, ct-bero, niddk-inc-tx]
+trials:
+  cond: Urinary Incontinence
+related: [overactive-bladder, pelvic-organ-prolapse, benign-prostatic-hyperplasia, obesity, menopause, bedwetting]
+glossary: [placebo, phase-3, glp-1]
+sources:
+  - key: niddk-inc-def
+    title: 'Definition & Facts for Bladder Control Problems (Urinary Incontinence)'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/definition-facts'
+    type: government
+    lang: en
+    published: '2021-07'
+    accessed: '2026-12-25'
+  - key: niddk-inc-sym
+    title: 'Symptoms & Causes of Bladder Control Problems (Urinary Incontinence)'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/symptoms-causes'
+    type: government
+    lang: en
+    published: '2021-07'
+    accessed: '2026-12-25'
+  - key: niddk-inc-dx
+    title: 'Diagnosis of Bladder Control Problems (Urinary Incontinence)'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/diagnosis'
+    type: government
+    lang: en
+    published: '2021-07'
+    accessed: '2026-12-25'
+  - key: niddk-inc-tx
+    title: 'Treatments for Bladder Control Problems (Urinary Incontinence)'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/treatment'
+    type: government
+    lang: en
+    published: '2021-07'
+    accessed: '2026-12-25'
+  - key: nice-ui
+    title: 'Urinary incontinence and pelvic organ prolapse in women: management（NG123）'
+    publisher: '英國國家健康與照顧卓越研究院（NICE）'
+    url: 'https://www.nice.org.uk/guidance/ng123/chapter/Recommendations'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw-ui
+    title: 'Prevalence and correlation of urinary incontinence and overactive bladder in Taiwanese women'
+    publisher: 'Neurourology and Urodynamics'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/12579627/'
+    type: paper
+    lang: en
+    published: '2003'
+    accessed: '2026-12-25'
+  - key: tw-sling
+    title: 'Risk factors for 5-year complications after midurethral sling surgery for stress urinary incontinence: a retrospective cohort study from Taiwan'
+    publisher: 'Scientific Reports'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/38052921/'
+    type: paper
+    lang: en
+    published: '2023-12-05'
+    accessed: '2026-12-25'
+  - key: nhi-163
+    title: '藥品給付規定 1.6.3 Tolterodine、Solifenacin、Mirabegron（2015-02-01 起）'
+    publisher: '健保署條文，成大醫院血液科網站逐字轉載'
+    url: 'https://nhi.hematology.tw/d/1.6.3'
+    type: law
+    lang: zh-TW
+    published: '2015-02-01'
+    accessed: '2026-12-25'
+    note: '只引用網頁逐字轉載的健保署條文。'
+  - key: ct-orfo
+    title: 'Orforglipron in Female Participants With Stress Urinary Incontinence Who Have Obesity or Overweight（NCT07202884）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT07202884'
+    type: registry
+    lang: en
+    published: '2025'
+    accessed: '2026-12-25'
+  - key: ct-bero
+    title: 'Berobenatide in Adult Female Participants With Stress Urinary Incontinence（VESPER-SUI，NCT07932925）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT07932925'
+    type: registry
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: '全部藥品許可證資料集（資料集 9122）'
+    publisher: '衛生福利部食品藥物管理署'
+    url: 'https://data.gov.tw/dataset/9122'
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-7
+  checkedBy: disease-checker-o
+  checkedOn: "2026-12-25"
+  notes: "逐條核對；台灣盛行率註明是自述並補上國際標準的判定結果，吊帶手術資料註明為單一醫院，修正試驗時程的寫法。"

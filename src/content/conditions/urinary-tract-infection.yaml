@@ -1,0 +1,187 @@
+kind: disease
+nameZh: 泌尿道感染
+nameEn: Urinary tract infection
+aliases: [尿道感染, 膀胱炎, 腎盂腎炎, UTI]
+group: kidney-urinary
+depth: short
+codes:
+  icd10: [N39.0, N30, N10]
+spot: m-torso-bladder
+picture: kidneys
+oneLiner: 細菌從尿道往上跑，在膀胱甚至腎臟繁殖，造成頻尿、灼熱和疼痛
+summary: 泌尿道感染多半是腸道細菌從尿道跑進膀胱。女性的尿道短，約一半的人一生會得一次，其中四分之一會反覆發作。停在膀胱時通常不嚴重，細菌跑到腎臟就會發燒、腰痛，需要儘快治療。抗生素有效，但抗藥菌愈來愈多。美國在 2025 和 2026 年核准了兩種新的口服抗生素，台灣還沒有核准。
+mechanism:
+  text: 平常排尿會把細菌沖走。細菌若在膀胱裡繁殖，就引起發炎，讓人一直想尿、尿時灼熱。如果往上到腎臟，就成為腎盂腎炎，沒有治療可能造成永久損傷。
+  src: [niddk-def, niddk-sym]
+types:
+  - name: 下泌尿道感染（膀胱炎）
+    nameEn: Cystitis
+    text: 最常見，症狀集中在排尿，通常不會發燒。
+    src: [niddk-def, niddk-sym]
+  - name: 上泌尿道感染（腎盂腎炎）
+    nameEn: Pyelonephritis
+    text: 感染到腎臟，可能發燒、發冷、噁心，側腹或背部疼痛，要儘快治療。
+    src: [niddk-sym]
+causes:
+  - text: 絕大多數是細菌，黴菌很少見。性行為、停經、曾經感染過、放尿管、尿排不乾淨、結石、攝護腺肥大、糖尿病或免疫力差，都會提高機會。
+    src: [niddk-def, niddk-sym]
+signs:
+  - text: 排尿灼熱、頻尿、突然很想尿卻尿不多、下腹不舒服，尿液混濁、有血或味道重。出現發燒、發冷、嘔吐或腰痛時，要立即就醫。
+    src: [niddk-sym]
+detection:
+  - text: 驗尿看有沒有白血球和血，必要時做細菌培養，幾天後才知道是哪種菌、怕哪種藥。反覆感染時，可能要做影像或膀胱鏡找原因。
+    src: [niddk-dx]
+numbers:
+  - label: 女性一生中得過膀胱感染的比例
+    value: 約一半
+    asOf: '2024'
+    src: niddk-def
+    note: 美國資料。其中約四分之一會反覆發作。50 歲以下的男性很少得。
+    basis: official
+  - label: 台灣腸桿菌對 ceftriaxone 有抗藥性的比例
+    value: 28.2%
+    asOf: '2019'
+    src: tw-smart
+    note: 2009 到 2019 年，腹腔與泌尿道感染的監測菌株。ceftriaxone 是常用的針劑抗生素。
+    basis: study
+care:
+  - when: 膀胱炎
+    text: 依感染的細菌和過敏史選口服抗生素。英國指引讓醫師對沒有懷孕的女性先開備用處方，兩天內沒有好轉或變嚴重才使用；男性和孕婦則直接開始用藥。
+    src: [niddk-tx, nice-low]
+  - when: 反覆感染
+    text: 先調整生活習慣。停經後的女性可以用陰道雌激素；再不行，才考慮預防性抗生素，或能減少細菌生長的 methenamine。這個藥在台灣只查得到注射劑的許可證，沒有口服的。
+    src: [nice-rec, niddk-tx, tfda]
+treatments:
+  - kind: drug
+    title: 抗生素
+    text: 主要治療。nitrofurantoin 等老藥在台灣仍有許可證。感染到腎臟而且病得重時，可能要打針。沒有按照指示用完，細菌可能產生抗藥性。
+    src: [niddk-tx, tfda]
+  - kind: lifestyle
+    title: 降低再發的習慣
+    text: 喝足夠的水、不憋尿、排尿時排乾淨、如廁後由前往後擦，都是官方衛教的建議。殺精劑和子宮帽會提高風險，可以和醫師討論換別的避孕方法。
+    src: [niddk-tx]
+research:
+  - title: 新的口服抗生素
+    stage: new
+    text: 美國 2025 年 3 月核准 gepotidacin 用於女性單純膀胱炎，兩項試驗中症狀消失而且細菌清除的比例是 52% 和 59%，用老藥 nitrofurantoin 的對照組是 47% 和 44%，但腹瀉較多（16% 對 3%）。2026 年 6 月又核准 tebipenem，1,690 人的試驗證明它不輸打針的 imipenem，用於口服藥選擇很少或沒有的複雜感染成人。兩種在台灣都沒有許可證。
+    src: [label-blujepa, label-utebzi, tfda]
+  - title: 疫苗：有失敗，也有新嘗試
+    stage: phase3
+    text: ExPEC9V 想預防大腸桿菌引起的嚴重感染，收了 17,797 名 60 歲以上的人，台灣也參加，期中分析看不到足夠效果而提前終止。含四種細菌成分的舌下疫苗 MV140，在 40 名女性的回顧研究中看到復發減少，但沒有對照組，還要更嚴謹的試驗。
+    src: [ct-expec, mv140-review, mv140-anz]
+trials:
+  cond: Urinary Tract Infections
+related: [antibiotic-resistance, sepsis, kidney-stones, interstitial-cystitis, overactive-bladder, benign-prostatic-hyperplasia]
+glossary: [vaccine, inflammation, interim-analysis, non-inferiority, phase-3]
+sources:
+  - key: niddk-def
+    title: 'Definition & Facts of Bladder Infection in Adults'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-infection-uti-in-adults/definition-facts'
+    type: government
+    lang: en
+    published: '2024-04'
+    accessed: '2026-12-25'
+  - key: niddk-sym
+    title: 'Symptoms & Causes of Bladder Infection in Adults'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-infection-uti-in-adults/symptoms-causes'
+    type: government
+    lang: en
+    published: '2024-04'
+    accessed: '2026-12-25'
+  - key: niddk-dx
+    title: 'Diagnosis of Bladder Infection in Adults'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-infection-uti-in-adults/diagnosis'
+    type: government
+    lang: en
+    published: '2024-04'
+    accessed: '2026-12-25'
+  - key: niddk-tx
+    title: 'Treatment for Bladder Infection in Adults'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-infection-uti-in-adults/treatment'
+    type: government
+    lang: en
+    published: '2024-04'
+    accessed: '2026-12-25'
+  - key: nice-low
+    title: 'Urinary tract infection (lower): antimicrobial prescribing（NG109）'
+    publisher: '英國國家健康與照顧卓越研究院（NICE）'
+    url: 'https://www.nice.org.uk/guidance/ng109/chapter/Recommendations'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nice-rec
+    title: 'Urinary tract infection (recurrent): antimicrobial prescribing（NG112）'
+    publisher: '英國國家健康與照顧卓越研究院（NICE）'
+    url: 'https://www.nice.org.uk/guidance/ng112/chapter/Recommendations'
+    type: government
+    lang: en
+    published: '2024-12'
+    accessed: '2026-12-25'
+  - key: tw-smart
+    title: 'Longitudinal molecular epidemiology of ceftriaxone-resistant Enterobacterales in intra-abdominal and urinary tract infections: SMART surveillance in Taiwan (2009–2019)'
+    publisher: 'Journal of Microbiology, Immunology and Infection'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/40912987/'
+    type: paper
+    lang: en
+    published: '2025-08-27'
+    accessed: '2026-12-25'
+  - key: label-blujepa
+    title: 'Blujepa（gepotidacin）美國仿單（2025 年 12 月版）'
+    publisher: '美國 FDA'
+    url: 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/218230s001lbl.pdf'
+    type: regulator
+    lang: en
+    published: '2025-12-11'
+    accessed: '2026-12-25'
+    note: '首次核准日 2025-03-25 見 openFDA 的 NDA218230 紀錄'
+  - key: label-utebzi
+    title: 'Utebzi（tebipenem pivoxil）美國仿單（2026 年 6 月版）'
+    publisher: '美國 FDA'
+    url: 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215960Origs000lbl.pdf'
+    type: regulator
+    lang: en
+    published: '2026-06-17'
+    accessed: '2026-12-25'
+  - key: ct-expec
+    title: 'ExPEC9V Vaccination in Adults Aged 60 Years and Older（NCT04899336）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT04899336'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: mv140-review
+    title: 'Sublingual MV140 vaccine: a promising noninvasive approach for recurrent urinary tract infections in women'
+    publisher: 'Future Microbiology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/40357538/'
+    type: paper
+    lang: en
+    published: '2025-05-13'
+    accessed: '2026-12-25'
+  - key: mv140-anz
+    title: 'Effectiveness of Uromune (MV140) Vaccine in Women With Recurrent Urinary Tract Infections'
+    publisher: 'Australian and New Zealand Journal of Obstetrics and Gynaecology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/43075871/'
+    type: paper
+    lang: en
+    published: '2026-12'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: '全部藥品許可證資料集（資料集 9122）'
+    publisher: '衛生福利部食品藥物管理署'
+    url: 'https://data.gov.tw/dataset/9122'
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-7
+  checkedBy: disease-checker-o
+  checkedOn: "2026-12-25"
+  notes: "逐條核對美國仿單、英國指引與台灣許可證；更正英國備用處方的說法與 tebipenem 的適用對象，補上 methenamine 在台灣的許可狀態。"

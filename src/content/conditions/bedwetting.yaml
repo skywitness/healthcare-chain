@@ -1,0 +1,181 @@
+kind: disease
+nameZh: 兒童夜尿
+nameEn: Bedwetting
+aliases: [尿床, 夜尿症, 夜間遺尿, 原發性夜尿症]
+group: kidney-urinary
+depth: short
+codes:
+  icd10: [N39.4, F98.0]
+spot: m-torso-bladder
+oneLiner: 五歲以後睡覺時仍常常尿床，多半是發育較慢加上遺傳，不是孩子故意的
+summary: 五、六歲的孩子偶爾尿床很普遍，多數會隨著長大自己好。如果五歲後還是每週尿床，持續好幾個月，或原本乾爽的孩子又開始尿床，就值得看醫師。尿床幾乎從來不是懶惰或故意，責罵沒有用。常用的方法是調整作息、尿濕警報器，和減少夜間尿量的藥。
+mechanism:
+  text: 孩子睡覺時尿床，常是三件事湊在一起：夜裡做的尿太多、膀胱裝不了那麼多、睡得太熟叫不醒。人體晚上會分泌抗利尿激素，讓腎臟少做一點尿；有些孩子分泌得不夠，尿量就超過膀胱能裝的。
+  src: [niddk-sym]
+causes:
+  - text: 遺傳影響很大。父母一方小時候尿床，孩子約三分之一會尿床；雙方都有，約十分之七。
+    src: [niddk-def]
+  - text: 便秘、尿道感染、糖尿病或睡眠呼吸中止也可能引起。乾爽半年以上又開始尿床的孩子，更要找原因。
+    src: [niddk-def, niddk-sym]
+signs:
+  - text: 五歲以上，從來沒有整夜乾爽，或每週尿床兩、三次並持續三個月以上。如果同時有發燒、排尿疼痛、血尿、尿流很細，或一直很渴、變瘦，要儘快就醫。
+    src: [niddk-sym, nhs-t1]
+detection:
+  - text: 醫師會問家族史、排便和喝水情形，請家長記錄幾天的喝水與排尿，再驗尿。多數孩子不需要影像檢查。
+    src: [niddk-dx]
+numbers:
+  - label: 台灣國小學童的盛行率
+    value: 5.5%
+    asOf: '2002'
+    src: tw-prev
+    note: 桃園 10 所國小、7,225 名學童的問卷。年代較早。
+    basis: study
+  - label: 會尿床的孩子比例（美國資料）
+    value: 5 歲約 1/6，7 歲 1/10
+    asOf: '2017'
+    src: niddk-def
+    note: 到 15 歲剩下 1% 到 2%。
+    basis: official
+care:
+  - when: 先從生活調整
+    text: 官方衛教常見的做法有：白天喝足夠的水、固定上廁所，晚上少喝，睡前尿兩次，避開含咖啡因和氣泡的飲料，並治療便秘。獎勵的對象是有照計畫做，而不是有沒有尿床，因為孩子控制不了。
+    src: [niddk-tx]
+treatments:
+  - kind: device
+    title: 尿濕警報器
+    text: 感應器夾在內褲或床單上，一濕就響，讓孩子慢慢學會在膀胱滿時醒來。通常要持續用三到四個月，家長要一起起床幫忙。調整作息沒有效時，英國指引把它列為首選；很多孩子用過之後就不再尿床。
+    src: [niddk-tx, nice]
+  - kind: drug
+    title: desmopressin（去胺加壓素）
+    text: 模仿抗利尿激素，讓晚上少做一點尿。外宿時也能用，但停藥後常會再尿床。台灣專家共識把口溶錠列為首選藥物，許可證限 6 歲或 7 歲以上。服藥後喝太多水，可能讓血液裡的鈉過低，這很少見但可能致命，所以晚上要限制喝水。
+    src: [niddk-tx, tw-consensus, tfda, nice, label-ddavp]
+taiwan:
+  - text: 彰化一家醫學中心回顧 125 名用 desmopressin 治療的重度尿床兒童，三個月後 77.6% 有改善，但停藥後三個月內有 48.8% 復發。健保給付的膀胱過動症藥物，明文排除小兒夜尿。
+    src: [tw-desmo, nhi-163]
+research:
+  - title: 合併用藥能不能更好
+    stage: phase3
+    text: 2026 年一篇整理隨機試驗的分析發現，對白天沒有症狀的孩子，desmopressin 加上某些放鬆膀胱的藥，完全不尿床的比例高於單用 desmopressin，副作用沒有明顯增加；警報器和 desmopressin 單用時效果相近，但後者較容易復發。證據品質只有低到中等。另有一項 151 人的三期試驗，正在測試 mirabegron 對白天也有症狀的孩子有沒有用。
+    src: [nma-ne, ct-mira]
+trials:
+  cond: Nocturnal Enuresis
+related: [overactive-bladder, urinary-incontinence, constipation, urinary-tract-infection, sleep-apnea, type-1-diabetes]
+glossary: [hormone, side-effect, prescription-drug]
+sources:
+  - key: niddk-def
+    title: 'Definition & Facts for Bladder Control Problems & Bedwetting in Children'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems-bedwetting-children/definition-facts'
+    type: government
+    lang: en
+    published: '2017-09'
+    accessed: '2026-12-25'
+  - key: niddk-sym
+    title: 'Symptoms & Causes of Bladder Control Problems & Bedwetting in Children'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems-bedwetting-children/symptoms-causes'
+    type: government
+    lang: en
+    published: '2017-09'
+    accessed: '2026-12-25'
+  - key: niddk-dx
+    title: 'Diagnosis of Bladder Control Problems & Bedwetting in Children'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems-bedwetting-children/diagnosis'
+    type: government
+    lang: en
+    published: '2017-09'
+    accessed: '2026-12-25'
+  - key: niddk-tx
+    title: 'Treatment of Bladder Control Problems & Bedwetting in Children'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems-bedwetting-children/treatment'
+    type: government
+    lang: en
+    published: '2017-09'
+    accessed: '2026-12-25'
+  - key: nhs-t1
+    title: 'Symptoms of type 1 diabetes and how it''s diagnosed'
+    publisher: '英國國民保健署（NHS）'
+    url: 'https://www.nhs.uk/conditions/type-1-diabetes/symptoms/'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nice
+    title: 'Bedwetting in under 19s（CG111）'
+    publisher: '英國國家健康與照顧卓越研究院（NICE）'
+    url: 'https://www.nice.org.uk/guidance/cg111/chapter/Recommendations'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw-prev
+    title: 'Prevalence of nocturnal enuresis and associated familial factors in primary school children in Taiwan'
+    publisher: 'The Journal of Urology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/12187256/'
+    type: paper
+    lang: en
+    published: '2002-09'
+    accessed: '2026-12-25'
+  - key: tw-consensus
+    title: 'Management of nocturnal enuresis in Taiwan: Consensus statements of the Taiwan enuresis expert committee'
+    publisher: 'Journal of the Formosan Medical Association'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/29779924/'
+    type: paper
+    lang: en
+    published: '2018-05-18'
+    accessed: '2026-12-25'
+  - key: tw-desmo
+    title: 'Experience of Medical Treatment With Desmopressin and Imipramine in Children With Severe Primary Nocturnal Enuresis in Taiwan'
+    publisher: 'Research and Reports in Urology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/31803634/'
+    type: paper
+    lang: en
+    published: '2019-10-31'
+    accessed: '2026-12-25'
+  - key: nhi-163
+    title: '藥品給付規定 1.6.3 Tolterodine、Solifenacin、Mirabegron（2015-02-01 起）'
+    publisher: '健保署條文，成大醫院血液科網站逐字轉載'
+    url: 'https://nhi.hematology.tw/d/1.6.3'
+    type: law
+    lang: zh-TW
+    published: '2015-02-01'
+    accessed: '2026-12-25'
+    note: '只引用網頁逐字轉載的健保署條文。'
+  - key: label-ddavp
+    title: 'openFDA：DDAVP（desmopressin acetate）錠劑美國仿單'
+    publisher: '美國 FDA（openFDA）'
+    url: 'https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22DDAVP%22+AND+openfda.route:ORAL&limit=1'
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: ct-mira
+    title: 'Efficacy of Mirabegron for Treatment of Non-monosymptomatic Nocturnal Enuresis in Children（NCT07398261）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT07398261'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nma-ne
+    title: 'Efficacy and safety of first-line therapies and first-line-based combination therapies for monosymptomatic nocturnal enuresis in children: a network meta-analysis'
+    publisher: 'Pediatric Nephrology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/41902910/'
+    type: paper
+    lang: en
+    published: '2026-03-28'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: '全部藥品許可證資料集（資料集 9122）'
+    publisher: '衛生福利部食品藥物管理署'
+    url: 'https://data.gov.tw/dataset/9122'
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-7
+  checkedBy: disease-checker-o
+  checkedOn: "2026-12-25"
+  notes: "逐條核對；補上台灣用藥研究的藥名、人數與改善比例，釐清警報器的使用順序與合併用藥研究的對象。"
