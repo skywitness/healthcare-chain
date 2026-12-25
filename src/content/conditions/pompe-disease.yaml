@@ -1,0 +1,394 @@
+kind: disease
+nameZh: 龐貝氏症
+nameEn: Pompe disease
+aliases: [第二型肝醣儲積症, GSD II, 酸性 α-葡萄糖苷酶缺乏症]
+group: genetic-rare
+depth: full
+codes:
+  icd10: [E74.02]
+  orpha: [365]
+spot: m-full-muscles
+picture: muscles
+oneLiner: "肝醣拆不掉，堆在肌肉和心臟裡，力氣慢慢變小"
+summary: "這是一種遺傳病。細胞的回收站少了一種拆解肝醣的酵素，肝醣愈積愈多，肌肉受傷最重。嬰兒型在出生幾週內就會影響心臟和呼吸，沒有治療多半活不過兩歲；晚發型從兒童到老年都可能開始，先是腿沒力，後來影響呼吸。補充酵素的藥改變了嬰兒型的命運，愈早開始愈好。台灣做了全世界第一個大規模的新生兒篩檢研究，早期治療的孩子現在已經長成青少年。"
+mechanism:
+  text: "肝醣是身體儲存糖的形式。GAA 基因做出的酵素，在細胞的回收站「溶小體」裡把肝醣拆成葡萄糖。酵素不夠，肝醣就撐滿溶小體，傷害心肌、四肢和負責呼吸的肌肉。"
+  src: [mg, ml-gaa]
+types:
+  - name: "典型嬰兒型"
+    nameEn: Classic infantile-onset Pompe disease
+    text: "幾個月大以前發病，全身軟、吃奶困難、心臟肥大、呼吸吃力。沒有治療時，多半在兩歲前因心肺衰竭過世。"
+    src: [mg, gr]
+  - name: "非典型嬰兒型"
+    nameEn: Non-classic infantile-onset
+    text: "一歲左右發病，翻身、坐起來比較慢，肌肉逐漸無力。心臟可能變大，但通常不會衰竭，主要的危險是呼吸。"
+    src: [mg]
+  - name: "晚發型"
+    nameEn: Late-onset Pompe disease
+    text: "從兒童到六十幾歲都可能開始，很少影響心臟。大腿和軀幹先沒力，慢慢影響走路和呼吸，也常有脊椎側彎。"
+    src: [gr, mg]
+  - name: "假性缺乏（不是病）"
+    nameEn: Pseudodeficiency
+    text: "有些人的基因變化會讓驗出來的酵素偏低，人卻沒有病。台灣早期篩檢中，酵素偏低的嬰兒約三分之一屬於這種，要靠基因檢查分清楚。"
+    src: [tw-pseudo]
+causes:
+  - text: "兩份 GAA 基因都有致病變異才會得病。父母通常各帶一份，自己沒有症狀，每次懷孕孩子有 25% 的機會得病。"
+    src: [mg, gr]
+  - text: "酵素剩下多少，影響發病早晚。幾乎完全沒有的是嬰兒型，還剩一些的多半是晚發型。"
+    src: [ml-gaa, mg]
+  - text: "有些孩子的身體完全不會做這種酵素（醫界叫 CRIM 陰性），會把補進去的酵素當成外來物，產生大量抗體，讓藥失效。治療一開始就要同時壓低免疫反應。"
+    src: [gr, crim]
+signs:
+  - text: "嬰兒：全身軟、沒力氣、吃奶費力、體重上不來、呼吸吃力，心臟變大。"
+    src: [gr, mg]
+  - text: "兒童與成人：大腿和軀幹先沒力，走路愈來愈吃力，有些人後來需要輪椅。負責呼吸的肌肉也會變弱，嚴重時呼吸衰竭。"
+    src: [gr, mg]
+detection:
+  - text: "先驗血液裡的酵素活性，偏低再驗 GAA 基因。兩份基因都有致病變異才能確診，也可以排除假性缺乏。"
+    src: [gr, tw-pseudo]
+  - text: "嬰兒型要盡快檢查心臟，同時查 CRIM，最好在第一次用藥前就知道結果。"
+    src: [gr]
+  - text: "新生兒篩檢可以在症狀出現前找到病人。它在台灣屬於自費項目，不在國健署的公費清單裡。臺北榮總 2024 年提醒，約有二到三成的家長為了先買保險，延後一到三個月才做自費篩檢，可能錯過最好的治療時機。"
+    src: [vgh]
+  - text: "確診的人，兄弟姊妹不論年紀都應該檢查。"
+    src: [gr]
+numbers:
+  - label: "台灣新生兒篩檢的發生率"
+    value: "每 10 萬名約 5.5 人"
+    asOf: "2018"
+    src: tw-lsd
+    basis: study
+    note: "2005 到 2018 年篩檢 994,975 名新生兒，找到 55 人，含嬰兒型和晚發型。"
+  - label: "其中屬於晚發型、還沒有心臟問題的人"
+    value: "39 人"
+    asOf: "2020-12"
+    src: tw-lopd
+    basis: study
+    note: "追蹤最長 15 年，8 人（21%）因為指數升高、心臟或發展受影響而開始治療。"
+  - label: "美國的盛行率"
+    value: "約每 40,000 人有 1 人"
+    asOf: "2026"
+    src: mg
+    basis: official
+care:
+  - when: "嬰兒型"
+    text: "確診後盡快補充酵素。台灣一組 10 名典型嬰兒型的孩子，篩檢發現後中位數 16 天大就開始治療，追蹤約五年後都能自己走，也都不需要呼吸器。但兩歲以後，骨盆附近的肌肉慢慢變弱，口齒不清和眼皮下垂也常見。"
+    src: [gr, tw-iopd]
+  - when: "晚發型，已有症狀"
+    text: "開始補充酵素，目標是保住走路和呼吸能力，並定期測肺功能和步行距離。復健、輔具和夜間呼吸器可以一起用。"
+    src: [gr, lots]
+  - when: "篩檢發現的晚發型，還沒發病"
+    text: "不一定要馬上用藥。先定期檢查肌肉指數、心臟和發展，出現變化再治療。什麼時候開始最好，全球都還在累積資料。"
+    src: [tw-lopd, lopd-rev]
+  - when: "長大後的追蹤"
+    text: "定期檢查肺功能、心臟和骨密度，肺功能和心臟至少每年一次。早期治療的孩子也要做睡眠檢查，因為睡眠時的呼吸問題可能比動作退步更早出現。"
+    src: [gr, tw-sleep]
+treatments:
+  - kind: drug
+    title: "alglucosidase alfa（Myozyme）"
+    text: "第一個補充酵素的藥，靜脈輸注。18 名六個月以下的嬰兒全部活到 18 個月大，是和過去沒治療的孩子比；11 人有輕到中度的輸注反應。90 名晚發型病人用藥 78 週，走路比安慰劑組多約 28 公尺，肺功能好 3.4 個百分點。台灣的許可證限嬰兒型。"
+    src: [kish, lots, tfda]
+  - kind: drug
+    title: "avalglucosidase alfa（貝瑞酶）"
+    text: "改造過、比較容易進入肌肉的酵素。100 名沒治療過的晚發型病人隨機分組 49 週，肺功能不比舊藥差，差距 2.43 個百分點，但不能證明更好。美國仿單有嚴重過敏和心肺衰竭的加框警語。台灣 2022 年核准給六個月以上病人，美國則是一歲以上晚發型。"
+    src: [comet, label-nex, tfda]
+  - kind: drug
+    title: "cipaglucosidase alfa 合併療法"
+    text: "酵素搭配口服的穩定劑 miglustat。123 名晚發型成人的試驗，一年後步行距離只比舊藥多 13.6 公尺，沒有達到統計上的優勢，仿單同樣有嚴重過敏的加框警語。美國 2023 年核准給原本治療沒有改善的成人，2026 年 12 月擴大到 12 歲以上。台灣未核准。"
+    src: [propel, label-pom, biomarin, tfda]
+  - kind: immuno
+    title: "壓低免疫反應"
+    text: "CRIM 陰性的孩子，在開始酵素治療時就一起用免疫調節藥物，減少抗體。一份 41 人的研究分析其中 20 人，出生四週內就這樣治療的 5 個孩子，心臟、動作和肺功能都比晚治療的好。人數很少，也不是隨機分組。"
+    src: [gr, crim]
+  - kind: supportive
+    title: "呼吸、餵食與脊椎"
+    text: "依需要使用正壓呼吸器，吞嚥不安全時考慮胃造口。脊椎側彎、骨質疏鬆和聽力也要一起處理。手術麻醉的風險比較高，非必要不做，做之前要讓醫療團隊知道有這個病。"
+    src: [gr]
+taiwan:
+  - text: "alglucosidase alfa 健保給付一歲前發病的嬰兒型；avalglucosidase alfa 給付六個月以上的嬰兒型和晚發型。都要事前審查，每年重新申請，兩種藥不能一起用。"
+    src: [nhi-nex, nhi33]
+  - text: "2005 年 10 月，台灣的團隊開始用新生兒的血點驗這種酵素，一年半驗了 132,538 人，確診 4 人。篩檢找到的寶寶不到一個月大就確診，同期沒篩檢的要等到 3 到 6 個月大。"
+    src: [tw-nbs]
+  - text: "16 名早治療的嬰兒型病人，2026 年發表時年齡中位數 16 歲。11 人出現睡眠呼吸中止，7 人夜間需要呼吸協助。他們活下來了，也讓醫師看見這個病的下一階段。"
+    src: [tw-sleep]
+research:
+  - title: "一次性的基因治療（嬰兒型）"
+    stage: phase1
+    text: "中國的團隊用 AAV9 病毒送進 GAA 基因。第一項試驗的 4 名嬰兒，1 人退出試驗後過世，另外 3 人一年內心臟和動作都有改善。另一項試驗的 6 名孩子原本就在用酵素，停掉後一年內都不需要長期呼吸器，但肺功能和心臟沒有再進步。人數很少，也都沒有對照組。"
+    src: [aav25, aav26]
+  - title: "晚發型的基因治療"
+    stage: phase1
+    text: "幾家公司正在成人身上試驗，用病毒送進基因，讓身體自己做酵素。其中 AT845 有一名受試者用藥後出現感覺神經受損，治療一年後仍沒有完全恢復。新的試驗 AB-1009 在 2026 年開始，收 12 人。目前都還沒有核准的藥。"
+    src: [at845, ab1009, lopdgt]
+  - title: "從源頭少做一點肝醣"
+    stage: phase2
+    text: "MZE001 是口服藥，抑制肌肉裡製造肝醣的酵素。88 名健康人的早期試驗裡，用藥十天後，肌肉的肝醣減少。鹽野義的 S-606001 也針對同一個酵素，二期試驗在 2025 年底開始，把它加在酵素治療上，收 45 名晚發型成人，結果還沒出來。"
+    src: [gys, gys2]
+  - title: "什麼時候該開始治療"
+    stage: clinical
+    text: "篩檢會找到許多幾十年後才可能發病的人。2026 年整理台灣和美國的長期資料發現，兩地常見的變異不同，台灣沒有看到美國最常見的那一種。有些變異可能只影響體力，不一定造成疾病。太早治療增加負擔，太晚又可能來不及，這正是研究要回答的問題。"
+    src: [lopd-rev, tw-lopd]
+genes:
+  - symbol: GAA
+    text: "做出在溶小體裡拆解肝醣的酵素。兩份都壞掉就會得病。"
+    src: [ml-gaa, mg]
+trials:
+  cond: '"Pompe disease"'
+companies: [sanofi, biomarin, astellas]
+related: [glycogen-storage-disease, fabry-disease, gaucher-disease, mucopolysaccharidosis, spinal-muscular-atrophy, sleep-apnea]
+glossary: [enzyme, gene-therapy, aav-vector, non-inferiority, control-group, placebo, boxed-warning, false-positive, orphan-drug, tfda, nhi-taiwan]
+plates: [inheritance, gene-delivery]
+sources:
+  - key: mg
+    title: "Pompe disease"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/genetics/condition/pompe-disease/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ml-gaa
+    title: "GAA gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/gaa/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: gr
+    title: "Pompe Disease（GeneReviews）"
+    publisher: "華盛頓大學 GeneReviews，美國國家醫學圖書館收錄"
+    url: "https://europepmc.org/article/MED/20301438"
+    type: paper
+    lang: en
+    published: "2026-12-17"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。"
+  - key: tw-pseudo
+    title: "Genetic heterozygosity and pseudodeficiency in the Pompe disease newborn screening pilot program"
+    publisher: "Molecular Genetics and Metabolism"
+    url: "https://europepmc.org/article/MED/20080426"
+    type: paper
+    lang: en
+    published: "2009-12-28"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要。"
+  - key: crim
+    title: "Transforming the clinical outcome in CRIM-negative infantile Pompe disease identified via newborn screening: the benefits of early treatment with enzyme replacement therapy and immune tolerance induction"
+    publisher: "Genetics in Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33495531/"
+    type: paper
+    lang: en
+    published: "2021-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: vgh
+    title: "臺北榮總新聞稿：新生兒篩檢與龐貝氏症（2024-12-09）"
+    publisher: "臺北榮民總醫院"
+    url: "https://www.vghtpe.gov.tw/vghtpe/files/report/1131209.pdf"
+    type: government
+    lang: zh-TW
+    published: "2024-12-09"
+    accessed: "2026-12-25"
+  - key: tw-lsd
+    title: "Curated incidence of lysosomal storage diseases from the Taiwan Biobank"
+    publisher: "npj Genomic Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37741878/"
+    type: paper
+    lang: en
+    published: "2023-09-23"
+    accessed: "2026-12-25"
+    note: "全文經 NCBI 的 PMC 資料服務（PMC10517920）讀取。"
+  - key: tw-lopd
+    title: "Outcome of Later-Onset Pompe Disease Identified Through Newborn Screening"
+    publisher: "The Journal of Pediatrics"
+    url: "https://europepmc.org/article/MED/34995642"
+    type: paper
+    lang: en
+    published: "2022-01-04"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要。"
+  - key: tw-iopd
+    title: "Long-term prognosis of patients with infantile-onset Pompe disease diagnosed by newborn screening and treated since birth"
+    publisher: "The Journal of Pediatrics"
+    url: "https://europepmc.org/article/MED/25466677"
+    type: paper
+    lang: en
+    published: "2014-11-04"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要。"
+  - key: tw-nbs
+    title: "Early detection of Pompe disease by newborn screening is feasible: results from the Taiwan screening program"
+    publisher: "Pediatrics"
+    url: "https://europepmc.org/article/MED/18519449"
+    type: paper
+    lang: en
+    published: "2008-06-02"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要。"
+  - key: tw-sleep
+    title: "Nocturnal sleep abnormalities occur before motor function deterioration in early-treated patients with infantile-onset Pompe disease: a two-decade newborn screening cohort study"
+    publisher: "Neuromuscular Disorders"
+    url: "https://europepmc.org/article/MED/42766946"
+    type: paper
+    lang: en
+    published: "2026-09-12"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要。"
+  - key: lopd-rev
+    title: "Lessons from late-onset Pompe disease identified by Newborn screening: A systematic review"
+    publisher: "Molecular Genetics and Metabolism"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41719911/"
+    type: paper
+    lang: en
+    published: "2026-02-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: lots
+    title: "A randomized study of alglucosidase alfa in late-onset Pompe's disease"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20393176/"
+    type: paper
+    lang: en
+    published: "2010-04-15"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: kish
+    title: "Recombinant human acid [alpha]-glucosidase: major clinical benefits in infantile-onset Pompe disease"
+    publisher: "Neurology"
+    url: "https://europepmc.org/article/MED/17151339"
+    type: paper
+    lang: en
+    published: "2006-12-06"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要。"
+  - key: comet
+    title: "Safety and efficacy of avalglucosidase alfa versus alglucosidase alfa in patients with late-onset Pompe disease (COMET): a phase 3, randomised, multicentre trial"
+    publisher: "The Lancet Neurology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34800399/"
+    type: paper
+    lang: en
+    published: "2021-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: label-nex
+    title: "openFDA：Nexviazyme（avalglucosidase alfa）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22NEXVIAZYME%22&limit=1"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: propel
+    title: "Safety and efficacy of cipaglucosidase alfa plus miglustat versus alglucosidase alfa plus placebo in late-onset Pompe disease (PROPEL): an international, randomised, double-blind, parallel-group, phase 3 trial"
+    publisher: "The Lancet Neurology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34800400/"
+    type: paper
+    lang: en
+    published: "2021-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: label-pom
+    title: "openFDA：Pombiliti（cipaglucosidase alfa）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22POMBILITI%22&limit=1"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: biomarin
+    title: "POMBILITI + OPFOLDA Receive U.S. FDA Approval to Expand Treatment to Adolescents 12 Years of Age and Older With Late-Onset Pompe Disease"
+    publisher: "BioMarin（新聞稿，刊於 Finviz）"
+    url: "https://finviz.com/news/432890/biomarins-pombiliti-cipaglucosidase-alfa-atga-opfolda-miglustat-receive-us-food-and-drug-administration-approval-to-expand-treatment-to-adolescents-12-years-of-age-and-older-with-late-onset-pompe-disease"
+    type: press-release
+    lang: en
+    published: "2026-12-11"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "製造廠與製程欄位見許可證衛部罕藥輸字第000057號"
+  - key: nhi-nex
+    title: "藥品給付規定 3.3.26 Alfa-avalglucosidase（Nexviazyme）（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/3.3.26"
+    type: law
+    lang: zh-TW
+    published: "2023-04-01"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: nhi33
+    title: "藥品給付規定 3.3 酵素與罕病藥品（含 3.3.21 alpha-glucosidase）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/3.3"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: aav25
+    title: "AAV9-Mediated Gene Therapy for Infantile-Onset Pompe's Disease"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40561529/"
+    type: paper
+    lang: en
+    published: "2025-06-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: aav26
+    title: "AAV9-mediated GAA gene therapy following enzyme replacement therapy discontinuation in children with infantile-onset Pompe disease"
+    publisher: "eClinicalMedicine"
+    url: "https://europepmc.org/article/MED/42541184"
+    type: paper
+    lang: en
+    published: "2026-07-23"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要。"
+  - key: at845
+    title: "Sensory neuronopathy secondary to gene therapy with AT845 for Pompe disease"
+    publisher: "Neuromuscular Disorders"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42142433/"
+    type: paper
+    lang: en
+    published: "2026-04-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ab1009
+    title: "A Study to Evaluate Safety, Tolerability, and Efficacy of AB-1009 Gene Therapy in Adult Participants With Late-Onset Pompe Disease（NCT07282847）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07282847"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: lopdgt
+    title: "Gene Transfer Study in Patients With Late Onset Pompe Disease（NCT04174105）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT04174105"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: gys
+    title: "First-in-Human Evaluation of Safety, Pharmacokinetics and Muscle Glycogen Lowering of a Novel Glycogen Synthase 1 Inhibitor for the Treatment of Pompe Disease"
+    publisher: "Clinical Pharmacology & Therapeutics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39439155/"
+    type: paper
+    lang: en
+    published: "2024-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: gys2
+    title: "Study of S-606001 as an Add-on to Enzyme Replacement Therapy in Participants With Late-onset Pompe Disease（NCT07123155）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07123155"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-30
+  checkedBy: disease-checker-ee
+  checkedOn: '2026-12-25'
+  notes: "逐句比對來源與許可證、健保條文；寫明 CRIM 研究早治療組只有 5 人，補上合併療法的加框警語，修正追蹤頻率與兩項中國基因治療試驗的關係。"

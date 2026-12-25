@@ -1,0 +1,358 @@
+kind: disease
+nameZh: 苯酮尿症
+nameEn: Phenylketonuria
+aliases: [PKU, 苯丙酮尿症, 苯丙胺酸羥化酶缺乏症, 高苯丙胺酸血症]
+group: genetic-rare
+depth: full
+codes:
+  icd10: [E70.0]
+  orpha: [716]
+spot: m-torso-liver
+picture: liver
+oneLiner: "身體分解不了蛋白質裡的苯丙胺酸，堆積起來會傷害腦"
+summary: "這是一種遺傳的代謝病。食物裡的蛋白質都含有苯丙胺酸，病人的肝臟缺少處理它的酵素，血液裡就愈積愈多，最怕它的是發育中的大腦。台灣從 1985 年開始做新生兒篩檢，出生幾天就能發現。從那時起控制飲食，多數孩子的智力可以正常發展。它是要管一輩子的病：長大後、懷孕時都要繼續控制。除了飲食，現在也有幾種藥能幫一部分病人降低苯丙胺酸。"
+mechanism:
+  text: "PAH 基因做出的酵素，負責在肝臟把苯丙胺酸變成酪胺酸，過程需要輔助分子 BH4 幫忙。酵素壞了，苯丙胺酸就堆在血液和組織裡。腦的神經細胞特別敏感，濃度長期太高會造成無法復原的傷害。"
+  src: [mg, ml-pah]
+types:
+  - name: "典型苯酮尿症"
+    nameEn: Classic PKU
+    text: "酵素幾乎沒有功能，是最嚴重的一型。寶寶出生時看起來正常，沒有治療的話，幾個月後就會出現腦部傷害。"
+    src: [mg]
+  - name: "較輕的類型"
+    nameEn: Variant PKU、non-PKU hyperphenylalaninemia
+    text: "酵素還剩一些功能，傷腦的風險比較低。很輕微的人不一定需要治療。"
+    src: [mg]
+  - name: "BH4 缺乏症"
+    nameEn: Tetrahydrobiopterin deficiency
+    text: "苯丙胺酸同樣偏高，但問題出在輔助分子 BH4，腦內的神經傳導物質也會不足，用藥不同，所以要分清楚。其中 PTPS 缺乏在台灣約每 116,000 人有 1 人。"
+    src: [pku-tw, gr]
+  - name: "母親苯酮尿症症候群"
+    nameEn: Maternal PKU syndrome
+    text: "媽媽懷孕時苯丙胺酸太高，胎兒就算沒有這個病，也可能有心臟缺陷、小頭和智能障礙。懷孕前後控制好就能減少傷害。"
+    src: [gr, mg]
+causes:
+  - text: "兩份 PAH 基因都有變異才會得病。父母通常各帶一份，自己沒有症狀，也不知道。"
+    src: [gr, mg]
+  - text: "目前知道的變異約有 3,500 種，多半只換掉一個胺基酸，讓酵素折不好、不穩定。剩下多少功能，大致決定病情輕重，也影響對藥物有沒有反應。"
+    src: [sepia-rev, mg]
+  - text: "台灣最常見的變異是 R241C，占 23.2%，其次是 R408Q，占 12.0%。這兩種都比較輕，也比較可能對 BH4 有反應，和許多國家最常見的 R408W 不同。"
+    src: [pah-tw, pku-tw, ml-pah]
+signs:
+  - text: "剛出生時看不出來，所以靠篩檢發現。沒有治療時，幾個月後會發展變慢，之後可能有癲癇、行為問題和永久的智能障礙。皮膚和頭髮顏色可能比家人淺，也常有濕疹，身上可能有像老鼠的特殊氣味。"
+    src: [mg]
+  - text: "從出生就治療的人，智力多半接近正常，但仍可能有專注、計畫能力或精細動作方面的困難，焦慮和憂鬱也比較常見。血中濃度降下來後，有些情況會改善。"
+    src: [gr]
+detection:
+  - text: "新生兒篩檢：出生滿 48 小時後採幾滴腳跟血，測苯丙胺酸。台灣約 99% 的新生兒都有接受篩檢。結果偏高不等於確診，要盡快回醫院複檢。"
+    src: [nbs24, pku-tw]
+  - text: "確診會做血漿胺基酸分析，再驗 PAH 基因。基因結果可以幫忙判斷輕重、選擇治療，也能告訴家人誰是帶因者。"
+    src: [gr]
+  - text: "同時要排除 BH4 缺乏症，因為兩者的治療不同。"
+    src: [pku-tw, gr]
+numbers:
+  - label: "台灣累計通報的病人"
+    value: "326 人"
+    asOf: "2026-10"
+    src: hpa
+    basis: official
+    note: "國健署罕見疾病通報統計的歷年累計。"
+  - label: "台灣需要治療的高苯丙胺酸血症"
+    value: "約每 58,000 名新生兒有 1 人"
+    asOf: "2016"
+    src: pku-tw
+    basis: study
+    note: "篩檢中心到 2016 年底、超過 300 萬名新生兒的經驗，發表形式是會議摘要。"
+  - label: "台灣病人治療後的平均智商"
+    value: "98"
+    asOf: "2016"
+    src: pku-tw
+    basis: study
+    note: "使用特殊奶粉或 BH4 治療的 PAH 缺乏病人，多數智力在正常範圍。"
+  - label: "美國的發生率"
+    value: "約每 25,000 名新生兒有 1 人"
+    asOf: "2026"
+    src: mg
+    basis: official
+care:
+  - when: "新生兒確診"
+    text: "盡早改用低苯丙胺酸的特殊奶粉，由醫師和營養師依抽血結果調整。目的是保護正在發育的腦。"
+    src: [gr, mg, tw-diet]
+  - when: "兒童與青少年"
+    text: "每天限制天然蛋白質，用不含苯丙胺酸的特殊食品補足營養。22 名台灣病人和同齡的健康人相比，身高、體重和肌肉量沒有差別，表示照顧得好，可以兼顧控制和成長。"
+    src: [gr, tw-diet]
+  - when: "成年"
+    text: "現在的建議是終身治療。濃度長期偏高的大人，也可能出現專注力、情緒或動作方面的問題。從小兒科轉到成人科的銜接很重要。"
+    src: [gr]
+  - when: "準備懷孕和懷孕期間"
+    text: "懷孕前三個月就要先把濃度降到安全範圍，整個孕期都要密切追蹤，減少對胎兒的影響。"
+    src: [gr]
+treatments:
+  - kind: lifestyle
+    title: "低苯丙胺酸飲食"
+    text: "治療的基礎。肉、魚、蛋、奶、豆腐和堅果這類高蛋白食物要限制，改吃計算過份量的蔬果和特製食品。每個人能吃的量不同。含阿斯巴甜的飲料、食物和藥也會變成苯丙胺酸，要避開或計算進去。"
+    src: [mg, gr]
+  - kind: supportive
+    title: "特殊營養食品"
+    text: "用不含苯丙胺酸的胺基酸粉，或改良自乳清的蛋白，補足身體需要的蛋白質、維生素和礦物質。限制飲食又不補足，可能營養不良、長不高。"
+    src: [gr]
+  - kind: drug
+    title: "沙丙蝶呤（BH4）"
+    text: "口服的 BH4，讓還有一點功能的酵素做得更好。只有一部分人有效，要先試用、看血中濃度有沒有降。台灣 2017 年以罕見疾病藥物核准，用於有反應的苯酮尿症，也用於 BH4 缺乏症。"
+    src: [tfda, gr]
+  - kind: drug
+    title: "sepiapterin（Sephience）"
+    text: "BH4 的前身，在體內變成 BH4，也幫忙穩住酵素。98 名有反應的病人隨機分組，6 週後血中濃度降 63%，安慰劑組沒有降；副作用 59% 對 33%，多半輕微，美國仿單提醒可能增加出血風險。美國、歐盟 2025 年核准，台灣未核准。"
+    src: [apheni, sepia-rev, label-sep, ema-sep, tfda]
+  - kind: drug
+    title: "pegvaliase（苯能清）"
+    text: "皮下注射的替代酵素，直接分解苯丙胺酸。86 名有反應的成人改成隨機分組 8 週，繼續用的人濃度維持不變，換成安慰劑的人回到治療前。美國仿單有加框警語：285 人中 10% 發生過嚴重過敏反應，要隨身帶腎上腺素。台灣 2022 年核准，限 16 歲以上、控制不好的病人。"
+    src: [label-pal, tfda]
+taiwan:
+  - text: "苯酮尿症是公告的罕見疾病，也屬於重大傷病，就醫免部分負擔。政府另外補助確診檢驗、營養諮詢和特殊營養食品，有專責的物流中心供應。2025 年共有 404 名各種罕病的病友領用特殊營養食品。"
+    src: [hpa-rare, hpa]
+  - text: "健保規定，新生兒篩檢苯酮尿症陽性、血中濃度偏高的寶寶，還在等罕病認定時，就可以由小兒遺傳等專科醫師先開沙丙蝶呤，不必等到全部確認。"
+    src: [nhi33]
+research:
+  - title: "sepiapterin 和 BH4 誰比較有效"
+    stage: phase3
+    text: "2026 年發表的 AMPLIPHY 試驗讓 62 名 2 歲以上、對 sepiapterin 有反應的病人輪流用兩種藥，各 4 週。用 sepiapterin 時，濃度下降的幅度比沙丙蝶呤多 70%。病人知道自己用哪種藥，而且一開始就挑出對 sepiapterin 有反應的人。兩者都沒有新的安全問題。"
+    src: [ampli]
+  - title: "放寬飲食的可能"
+    stage: phase3
+    text: "sepiapterin 的延伸試驗裡，102 名控制良好的病人在 26 週內，平均能吃的苯丙胺酸變成原來的兩倍多，血中濃度仍受監測。這項研究沒有對照組，還在追蹤。"
+    src: [apheni-ext]
+  - title: "讓多餘的苯丙胺酸從尿液排掉"
+    stage: phase3
+    text: "腎臟平常會用 SLC6A19 這個運輸蛋白，把苯丙胺酸收回血液。口服藥 repinatrabit（JNT-517）擋住它，讓苯丙胺酸從尿液排走，不管哪一種變異都可能用得上。早期試驗的健康人沒有明顯的安全問題，三期試驗收 120 人，用安慰劑對照，預計 2028 年完成。"
+    src: [slc, jnt3, jntname]
+  - title: "修正基因的一個字母"
+    stage: phase1
+    text: "BEAM-304 用鹼基編輯，把 R408W 這種變異改回來，只打一次。一、二期試驗預計 2027 年 1 月開始，收 86 名 12 到 65 歲的病人。R408W 在許多族群最常見，台灣最常見的變異卻是別的，所以這個藥不一定適用多數台灣病人。"
+    src: [beam, ml-pah, pah-tw]
+  - title: "把基因送進肝臟"
+    stage: phase1
+    text: "幾種 AAV 基因治療正在早期試驗，把好的 PAH 基因送進肝臟，希望病人不必再限制飲食。其中 SAR444836 的試驗收 32 名成人，已停止收人、繼續追蹤，登記資料還沒有公布結果。這條路還沒有任何藥核准。"
+    src: [aav, ngene]
+genes:
+  - symbol: PAH
+    text: "做出把苯丙胺酸變成酪胺酸的酵素，在第 12 號染色體上。兩份都有變異就會得病。"
+    src: [ml-pah, mg]
+  - symbol: PTS
+    text: "製造 BH4 需要的基因之一。壞掉會造成 PTPS 缺乏症，苯丙胺酸也會偏高，但治療不同。"
+    src: [pku-tw, pts]
+trials:
+  cond: '"phenylketonuria"'
+companies: [biomarin, beam-therapeutics, sanofi]
+related: [aadc-deficiency, glycogen-storage-disease, epilepsy]
+glossary: [enzyme, gene-editing, gene-therapy, aav-vector, placebo, control-group, phase-3, boxed-warning, orphan-drug, tfda, nhi-taiwan]
+plates: [inheritance]
+sources:
+  - key: mg
+    title: "Phenylketonuria"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/genetics/condition/phenylketonuria/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ml-pah
+    title: "MedlinePlus Genetics：PAH 基因"
+    publisher: "美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/genetics/gene/pah/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: gr
+    title: "GeneReviews：Phenylalanine Hydroxylase Deficiency（摘要）"
+    publisher: "GeneReviews（Europe PMC 收錄）"
+    url: "https://europepmc.org/article/MED/20301677"
+    type: paper
+    lang: en
+    published: "2025-11-20"
+    accessed: "2026-12-25"
+  - key: pku-tw
+    title: "Diagnosis and treatment of phenylketonuria in Taiwan — experience from a national newborn screening confirmatory center"
+    publisher: "Annals of Translational Medicine"
+    url: "https://europepmc.org/article/PMC/PMC5641728"
+    type: paper
+    lang: en
+    published: "2017-09"
+    accessed: "2026-12-25"
+    note: "會議摘要，內容經 Europe PMC 資料服務（PMC5641728）讀取。"
+  - key: pah-tw
+    title: "The mutation spectrum of the phenylalanine hydroxylase (PAH) gene and associated haplotypes reveal ethnic heterogeneity in the Taiwanese population"
+    publisher: "Journal of Human Genetics"
+    url: "https://europepmc.org/article/MED/24401910"
+    type: paper
+    lang: en
+    published: "2014-01-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: sepia-rev
+    title: "Sepiapterin: A Distinct, Dual Mechanism of Action that Leads to Potential Treatment Benefits Across the Spectrum of Phenylketonuria Disease Severities"
+    publisher: "Advances in Therapy"
+    url: "https://europepmc.org/article/MED/42250073"
+    type: paper
+    lang: en
+    published: "2026-06-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nbs24
+    title: "出生48小時新生兒篩檢黃金期 及早發現及早治療，寶貝健康最安心!"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.mohw.gov.tw/cp-6652-78477-1.html"
+    type: government
+    lang: zh-TW
+    published: "2024-04-24"
+    accessed: "2026-12-25"
+  - key: tw-diet
+    title: "Dietary intake and nutritional status of patients with phenylketonuria in Taiwan"
+    publisher: "Scientific Reports"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32883979/"
+    type: paper
+    lang: en
+    published: "2020-09-03"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: hpa
+    title: "115 年 10 月罕見疾病通報個案統計表"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531"
+    type: government
+    lang: zh-TW
+    published: "2026-11-30"
+    accessed: "2026-12-25"
+    note: "個案數是 2000 年 2 月以來的累計，到 2026-10-31，沒有扣除死亡者"
+  - key: hpa-rare
+    title: "政府相挺　打造罕病家庭安心的依靠"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.mohw.gov.tw/cp-2704-85658-1.html"
+    type: government
+    lang: zh-TW
+    published: "2026-02-26"
+    accessed: "2026-12-25"
+  - key: nhi33
+    title: "藥品給付規定 3.3 酵素與罕病藥品（含 3.3.19 先天性代謝異常之罕見疾病藥品）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/3.3"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "製造廠與製程欄位見許可證衛部罕藥輸字第000057號"
+  - key: apheni
+    title: "Effects of oral sepiapterin on blood Phe concentration in a broad range of patients with phenylketonuria (APHENITY)"
+    publisher: "The Lancet"
+    url: "https://europepmc.org/article/MED/39368841"
+    type: paper
+    lang: en
+    published: "2024-10"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: label-sep
+    title: "openFDA：Sephience（sepiapterin）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22SEPHIENCE%22&limit=1"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: ema-sep
+    title: "Sephience"
+    publisher: "歐洲藥品管理局（EMA）"
+    url: "https://www.ema.europa.eu/en/medicines/human/EPAR/sephience"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: label-pal
+    title: "openFDA：Palynziq（pegvaliase） 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22PALYNZIQ%22&limit=1"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: ampli
+    title: "Efficacy and safety of sepiapterin versus sapropterin in patients with phenylketonuria: Results from the Phase 3, randomized, crossover, open-label, active-controlled AMPLIPHY trial"
+    publisher: "Metabolism: Clinical and Experimental"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41616812/"
+    type: paper
+    lang: en
+    published: "2026-01-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: apheni-ext
+    title: "Effect of long-term sepiapterin treatment on dietary phenylalanine tolerance in patients with phenylketonuria: Interim results from the phase 3 APHENITY Extension Study"
+    publisher: "Genetics in Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41537382/"
+    type: paper
+    lang: en
+    published: "2026-01-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: slc
+    title: "SLC6A19 inhibition facilitates urinary neutral amino acid excretion and lowers plasma phenylalanine"
+    publisher: "JCI Insight"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39513367/"
+    type: paper
+    lang: en
+    published: "2024-11-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: jnt3
+    title: "A Study of JNT-517 in Participants With Phenylketonuria（NCT06971731）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06971731"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: jntname
+    title: "Repinatrabit（JNT-517）用於肝或腎功能不佳成人的藥物動力學試驗（NCT07713758）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07713758"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: beam
+    title: "ClinicalTrials.gov：BEAM-304 用於苯酮尿症（NCT07993401）"
+    publisher: "美國國家醫學圖書館（ClinicalTrials.gov）"
+    url: "https://clinicaltrials.gov/study/NCT07993401"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: aav
+    title: "SAR444836 AAV 基因治療用於苯酮尿症成人（NCT05972629）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05972629"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: ngene
+    title: "AAV Gene Therapy Clinical Study in Adult Classic PKU（PHEdom，NCT06332807）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06332807"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: pts
+    title: "PTS gene"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/genetics/gene/pts/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-30
+  checkedBy: disease-checker-ee
+  checkedOn: '2026-12-25'
+  notes: "逐句比對來源與許可證、健保條文；PTPS 缺乏不寫成最常見，R408W 的分布改依來源，刪去飲食攝取的毫克數字。"

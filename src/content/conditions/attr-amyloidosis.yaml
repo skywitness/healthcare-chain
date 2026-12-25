@@ -1,0 +1,344 @@
+kind: disease
+nameZh: 轉甲狀腺素蛋白類澱粉沉積症
+nameEn: Transthyretin amyloidosis
+aliases: [ATTR 類澱粉沉積症, 家族性澱粉樣多發性神經病變, FAP, 轉甲狀腺素蛋白類澱粉沉著症]
+group: genetic-rare
+depth: full
+codes:
+  icd10: [E85.1, E85.82]
+  orpha: [271861, 330001]
+spot: m-torso-heart
+picture: heart
+oneLiner: "血中一種蛋白質變形，堆在神經和心臟，手腳麻、心臟變硬"
+summary: "轉甲狀腺素蛋白（TTR）平常在血裡搬運甲狀腺素和維生素 A。它散開、變形後，會串成纖維堆在神經和心臟。遺傳型常從腳麻開始，台灣病人平均 58 歲發病；另一種和基因無關，多見於年長男性，主要讓心臟變硬。過去很容易當成一般的神經病變或心臟衰竭。現在有兩類藥能減緩惡化：一類穩住蛋白，一類讓肝臟少做蛋白。已經堆積的纖維還很難清除，所以早期發現很重要。"
+mechanism:
+  text: "TTR 主要由肝臟製造，要四個抱成一團才穩定。基因變異或年紀大都可能讓它散開，散掉的 TTR 變形、串成不容易分解的類澱粉纖維，堆在組織裡。堆在神經，感覺和自律神經就受傷；堆在心臟，心肌變硬，慢慢走向心臟衰竭。"
+  src: [ml-ttr, mg, tafa]
+types:
+  - name: "遺傳型，以神經病變為主"
+    nameEn: ATTRv with polyneuropathy
+    text: "從父母之一得到致病變異。先是雙腳麻、感覺變差，再來無力，也會影響腸胃、血壓和排尿。台灣過去叫家族性澱粉樣多發性神經病變。"
+    src: [gr, mg, hpa]
+  - name: "遺傳型，以心臟為主"
+    nameEn: ATTRv cardiomyopathy
+    text: "心肌變厚變硬、心律不整、心臟衰竭。非洲裔美國人中約 3% 到 3.9% 帶有一種容易影響心臟的變異。"
+    src: [mg, ml-ttr]
+  - name: "野生型（和遺傳無關）"
+    nameEn: ATTRwt
+    text: "TTR 基因正常，但隨年紀增長也會堆積，主要影響心臟。大型心臟試驗的病人（也包含少數遺傳型）平均約 76 歲，九成是男性。"
+    src: [ml-ttr, cardio]
+  - name: "腦膜與眼睛型"
+    nameEn: Leptomeningeal, oculoleptomeningeal
+    text: "很少見，堆在腦膜上，可能造成腦出血、癲癇、失智或動作不協調，也常影響眼睛。"
+    src: [mg, gr]
+causes:
+  - text: "遺傳型是體染色體顯性遺傳：只要從父母之一得到一份變異就可能發病。病人的每個孩子有 50% 的機會得到它，但帶有變異不一定會發病，發病年齡差很多。"
+    src: [gr, tw-rev]
+  - text: "台灣最常見的變異是 A97S（新寫法 p.Ala117Ser）。57 個家族中占 91.2%，而且共用同一段 DNA，很可能來自同一位祖先。歐美常見的則是另一種。"
+    src: [tw19, tw-rev]
+  - text: "野生型的原因還不清楚，多見於年長的人。估計 80 歲以上的人有 10% 到 25% 有這種堆積。"
+    src: [ml-ttr]
+signs:
+  - text: "神經：雙腳先麻、刺、對冷熱不敏感，之後往上延伸並出現無力。手麻可能是腕隧道症候群，它也可以是這個病較早的表現。"
+    src: [gr, mg]
+  - text: "自律神經：站起來頭暈、便秘和腹瀉交替、噁心、排尿困難、性功能障礙。"
+    src: [gr]
+  - text: "心臟：喘、腳腫、疲倦、心律不整。台灣的研究中，最多八成的遺傳型病人心臟也受影響，有些還沒有症狀。"
+    src: [mg, tw19]
+detection:
+  - text: "神經傳導檢查、心電圖和心臟超音波可以看出神經或心臟受影響。再用特殊的核醫心臟掃描，看類澱粉有沒有堆在心臟。"
+    src: [gr, nhi217, ai]
+  - text: "同時要排除另一種類澱粉沉積症，也就是由輕鏈蛋白造成的 AL 型。健保規定要先排除它，才給付心臟型 TTR 的藥。"
+    src: [nhi217, ai]
+  - text: "確診是 TTR 造成後，再驗 TTR 基因，分辨是遺傳型還是野生型。找到變異時，家人可以選擇只驗那個位置，及早追蹤。"
+    src: [gr]
+numbers:
+  - label: "台灣累計通報的家族性神經病變病人"
+    value: "442 人"
+    asOf: "2026-10"
+    src: hpa
+    basis: official
+    note: "國健署「家族性澱粉樣多發性神經病變」的歷年累計，包含已過世的人，不含野生型。"
+  - label: "台灣遺傳型病人的平均發病年齡"
+    value: "58.2 歲"
+    asOf: "2019"
+    src: tw19
+    basis: study
+    note: "79 名病人。男性平均 56.6 歲，女性 61.8 歲。"
+  - label: "心臟型病人 30 個月內的死亡比例"
+    value: "用 tafamidis 29.5%，安慰劑 42.9%"
+    asOf: "2018"
+    src: tafa
+    basis: study
+    note: "441 人的三期試驗，兩種劑量合併計算。"
+care:
+  - when: "遺傳型神經病變"
+    text: "第一線是減少或穩住 TTR 的藥，目標是在神經受損前開始，所以早期診斷很重要。同時處理神經痛、站立頭暈、腸胃症狀，並預防足部燙傷和傷口。肝臟移植現在只在少數情況下考慮。"
+    src: [gr]
+  - when: "心臟型"
+    text: "用穩定 TTR 或減少 TTR 的藥減緩惡化，再依心臟衰竭和心律不整的情況治療。心臟傳導變慢時，可能需要裝心律調節器。"
+    src: [tafa, meta, gr]
+  - when: "帶有變異、還沒有症狀"
+    text: "不一定要用藥，重點是定期追蹤：每年做神經、心臟、腎臟和眼睛檢查。追蹤的時間由專科醫師安排。"
+    src: [gr, tw-rev]
+treatments:
+  - kind: drug
+    title: "tafamidis（維萬心）"
+    text: "口服的穩定劑，把四個抱在一起的 TTR 黏牢。441 名心臟型病人的試驗，30 個月後死亡率 29.5%，安慰劑組 42.9%，因心血管問題住院也比較少；副作用和安慰劑相近。它減緩惡化，不會清掉已經堆積的纖維。台灣 2020 年核准用於成人心臟型。"
+    src: [tafa, cora, tfda]
+  - kind: drug
+    title: "acoramidis（Attruby）"
+    text: "也是口服的穩定劑，抓得更牢。611 名心臟型病人試驗 30 個月，死亡率 19%，安慰劑組 26%；因心血管問題住院 27% 對 43%。腹瀉和上腹痛比較多，多半輕微。美國已核准，台灣未核准。"
+    src: [label-att, tfda]
+  - kind: targeted
+    title: "vutrisiran（恩賦翠、安步達）"
+    text: "siRNA 藥，讓肝臟少做 TTR，皮下注射。HELIOS-B 試驗 654 名心臟型病人，最長 36 個月，死亡加上反覆心血管事件比安慰劑組少 28%。血中維生素 A 會下降，仿單建議補充。台灣 2025 年核准用於神經病變，2026 年 8 月再核准用於心臟型。"
+    drugs: [vutrisiran]
+    src: [label-amv, tfda]
+  - kind: targeted
+    title: "patisiran 與 eplontersen"
+    text: "同樣讓肝臟少做 TTR，在台灣核准用於第一、二期的神經病變。patisiran 是靜脈輸注的 siRNA：台灣有 18 人參加全球試驗（8 人用藥、10 人用安慰劑），18 個月後神經評分比安慰劑組好 26.5 分。eplontersen 是反義寡核苷酸，皮下注射，2025 年核准。"
+    src: [pati-tw, cardio, tfda]
+  - kind: transplant
+    title: "肝臟移植"
+    text: "換掉製造變異 TTR 的肝臟，用在遺傳型。現在藥物是第一線治療，移植只在少數情況下考慮。"
+    src: [gr]
+  - kind: supportive
+    title: "心臟、神經與眼睛的照護"
+    text: "神經痛用藥、腕隧道手術、足踝支架和物理治療可以幫助行動。玻璃體混濁影響視力時可以手術。腳感覺不到冷熱，所以要避免熱水袋這類容易低溫燙傷的東西。"
+    src: [gr]
+taiwan:
+  - text: "tafamidis 從 2024 年 2 月起有健保，限核醫掃描和心臟切片都確認、有心臟衰竭症狀但左心室射出率還有 40% 以上的心臟型，要事前審查，最多給付 45 個月。心臟型用 vutrisiran 雖然已核准，到 2026 年 11 月的規定還沒有列入給付。"
+    src: [nhi217, nhi166]
+  - text: "神經病變可以用健保的 patisiran 或 vutrisiran，兩種選一種。vutrisiran 限第一、二期，patisiran 限第二期，開始治療時都要未滿 76 歲。要專案審查，首次核准 9 個月，之後每半年重新申請。"
+    src: [nhi166]
+research:
+  - title: "少做 TTR，對心臟有多大幫助"
+    stage: phase3
+    text: "兩個大型試驗結果不同。vutrisiran 成功，但 1,432 人、140 週的 eplontersen 試驗沒有達到目標，心血管死亡與事件只少 11%，統計上不能排除是巧合。2026 年把兩個試驗合起來分析 2,086 人，這類藥整體減少 19% 的死亡與心血管事件，但原本就在用穩定劑的人看不出額外好處。"
+    src: [cardio, meta]
+  - title: "用 CRISPR 關掉 TTR"
+    stage: phase3
+    text: "nex-z 只輸注一次，直接關掉肝臟的 TTR 基因。36 名神經病變病人兩年後，血中 TTR 仍少 92%，沒有對照組，期間 1 人死於心臟的類澱粉病變。2025 年秋天，三期試驗有一名病人肝臟嚴重受損後過世，美國 FDA 一度喊停，2026 年 3 月解除。公司說，肝指數升最高的五人都帶有同一種 HLA 基因型，但帶這一型的人多數沒有異常。還沒有核准。"
+    src: [nexz, hla, magn]
+  - title: "清除已經堆積的纖維"
+    stage: phase3
+    text: "現有的藥只能減少新的堆積。抗體藥想幫免疫系統把舊的清掉。coramitug 的二期試驗有 104 人，高劑量一年後心臟壓力指標 NT-proBNP 比安慰劑組低 48%，但走路距離沒有差別。它和另一種抗體 ALXN2220 都在做一千多人的三期試驗，最快 2027 年底才有結果。"
+    src: [cora, cora3, alx]
+  - title: "用 AI 從心電圖和超音波找病人"
+    stage: clinical
+    text: "這個病常被漏掉。美國的團隊讓 AI 讀心電圖、心臟超音波和過去的骨科診斷，挑出可疑的人再做核醫掃描。2026 年發表的試驗裡，50 人因此接受檢查，24 人（48%）確診；過去一般做法檢查的人，只有 15.3% 確診。這只在一個醫療體系做過，沒有隨機分組。"
+    src: [ai]
+  - title: "發病前就開始治療"
+    stage: phase3
+    text: "ACT-EARLY 試驗要收 587 名帶有致病變異、還沒有發病的人，隨機用 acoramidis 或安慰劑，看能不能延後甚至避免發病。2025 年開始，預計 2031 年完成。"
+    src: [early]
+genes:
+  - symbol: TTR
+    text: "做出搬運甲狀腺素和維生素 A 的蛋白質。一份有致病變異就可能發病；沒有變異的人年紀大也可能堆積。"
+    src: [ml-ttr, mg]
+trials:
+  cond: "transthyretin amyloidosis"
+companies: [pfizer, alnylam, astrazeneca, ionis, intellia, novo-nordisk]
+related: [heart-failure, peripheral-neuropathy, carpal-tunnel-syndrome, atrial-fibrillation, hypertrophic-cardiomyopathy, als]
+glossary: [protein, sirna, antisense-oligonucleotide, gene-editing, small-molecule, monoclonal-antibody, placebo, control-group, phase-3, orphan-drug, prior-authorization, tfda, nhi-taiwan]
+plates: [rna-medicines, gene-editing-tools]
+sources:
+  - key: mg
+    title: "Transthyretin amyloidosis"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/genetics/condition/transthyretin-amyloidosis/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ml-ttr
+    title: "TTR gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/ttr/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: gr
+    title: "Hereditary Transthyretin Amyloidosis（GeneReviews）"
+    publisher: "華盛頓大學 GeneReviews，美國國家醫學圖書館收錄"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20301373/"
+    type: paper
+    lang: en
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 上的章節摘要。"
+  - key: tw19
+    title: "Clinical and genetic profiles of hereditary transthyretin amyloidosis in Taiwan"
+    publisher: "Annals of Clinical and Translational Neurology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31139689/"
+    type: paper
+    lang: en
+    published: "2019-04-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-rev
+    title: "Updates on hereditary transthyretin amyloidosis polyneuropathy"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41571506/"
+    type: paper
+    lang: en
+    published: "2026-01-21"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: hpa
+    title: "115 年 10 月罕見疾病通報個案統計表"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531"
+    type: government
+    lang: zh-TW
+    published: "2026-11-30"
+    accessed: "2026-12-25"
+  - key: tafa
+    title: "Tafamidis Treatment for Patients with Transthyretin Amyloid Cardiomyopathy"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30145929/"
+    type: paper
+    lang: en
+    published: "2018-08-27"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: label-att
+    title: "openFDA：Attruby 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ATTRUBY%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-06-29"
+    accessed: "2026-12-25"
+  - key: label-amv
+    title: "openFDA：Amvuttra 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22AMVUTTRA%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2025-11-06"
+    accessed: "2026-12-25"
+  - key: pati-tw
+    title: "Patisiran, an RNAi therapeutic for hereditary transthyretin-mediated amyloidosis: Sub-analysis in Taiwanese patients from the APOLLO study"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38548524/"
+    type: paper
+    lang: en
+    published: "2024-03-27"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "製造廠與製程欄位見許可證衛部罕藥輸字第000057號"
+  - key: nhi217
+    title: "藥品給付規定 2.17 Tafamidis（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/2.17"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: nhi166
+    title: "藥品給付規定 1.6.6 Patisiran、vutrisiran（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/1.6.6"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: cardio
+    title: "Eplontersen for Transthyretin Amyloid Cardiomyopathy"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42663301/"
+    type: paper
+    lang: en
+    published: "2026-08-28"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: meta
+    title: "Gene Silencer Therapy in Transthyretin Amyloid Cardiomyopathy: A Meta-Analysis of Outcomes Trials"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42669065/"
+    type: paper
+    lang: en
+    published: "2026-11-24"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nexz
+    title: "Nexiguran Ziclumeran Gene Editing in Hereditary ATTR with Polyneuropathy"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41002250/"
+    type: paper
+    lang: en
+    published: "2025-09-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: hla
+    title: "Intellia finds genetic suspect for liver safety signals with ATTR gene therapy"
+    publisher: "BioSpace"
+    url: "https://biospace.com/drug-development/intellia-finds-genetic-suspect-for-liver-safety-signals-with-attr-gene-therapy"
+    type: news
+    lang: en
+    published: "2026-08-07"
+    accessed: "2026-12-25"
+  - key: magn
+    title: "MAGNITUDE: A Phase 3 Study of NTLA-2001 in Participants With Transthyretin Amyloidosis With Cardiomyopathy（NCT06128629）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06128629"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: cora
+    title: "Coramitug, a Humanized Monoclonal Antibody for the Treatment of Transthyretin Amyloid Cardiomyopathy: A Phase 2, Randomized, Multicenter, Double-Blind, Placebo-Controlled Trial"
+    publisher: "Circulation"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41212997/"
+    type: paper
+    lang: en
+    published: "2025-11-10"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: cora3
+    title: "CLEOPATTRA: A Research Study to Look at the Effects of Treatment With Coramitug in People With ATTR-CM（NCT07207811）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07207811"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: alx
+    title: "Study of ALXN2220 Versus Placebo in Adults With ATTR-CM（NCT06183931）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06183931"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: ai
+    title: "Detecting Transthyretin Cardiac Amyloidosis With Artificial Intelligence: A Nonrandomized Clinical Trial"
+    publisher: "JAMA Cardiology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41213043/"
+    type: paper
+    lang: en
+    published: "2026-02-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: early
+    title: "Acoramidis Transthyretin Amyloidosis Prevention Trial in the Young（ACT-EARLY，NCT06563895）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06563895"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-30
+  checkedBy: disease-checker-ee
+  checkedOn: '2026-12-25'
+  notes: "逐句比對來源與許可證、健保條文；更正健保條件（patisiran 限第二期、tafamidis 須切片確認），補上 nex-z 早期試驗的死亡與合併分析中穩定劑使用者的結果。"
