@@ -1,0 +1,162 @@
+symbol: ESR1
+nameEn: "estrogen receptor 1"
+nameZh: "雌激素受體 1 基因"
+aliases: ["ESR", "ERα", "NR3A1"]
+hgnc: "HGNC:3467"
+location: 6q25.1-q25.2
+product: "雌激素受體 α（ERα）"
+aminoAcids: 595
+group: cancer
+oneLiner: "接收雌激素、再去開關其他基因的蛋白質"
+does:
+  text: "雌激素進到細胞裡，和 ESR1 做出的受體結合。受體這時才會兩兩成對，抓住 DNA 上的特定位置，把一批基因打開或關掉，讓乳房、子宮等組織生長。骨頭要長成熟、維持骨質密度，也需要它。"
+  src: [uniprot-esr1, lasker-er]
+changes:
+  text: "約七成乳癌做得出雌激素受體，靠雌激素生長，所以治療方法是減少雌激素或擋住受體。用芳香環酶抑制劑把雌激素降到很低之後，有些癌細胞會換掉受體上的一個胺基酸，最常見在第 537、538 位，沒有雌激素也一直開著。這種突變多半是在治療過程中才慢慢變多：剛診斷就轉移的人，開始第一線治療時只有約 2% 驗得到。"
+  src: [toy-2013, esr1-assay, esr1-rwe]
+conditions:
+  - condition: breast-cancer
+    name: 乳癌
+    text: "ESR1 突變隨著治療越來越常見。美國的病歷研究看的是轉移性、受體陽性的乳癌，開始第二線治療時約三成驗得到，第三線約四成。"
+    src: [esr1-rwe]
+  - name: 雌激素抗性
+    text: "極罕見的天生變化。血中雌激素很高，身體卻沒反應：青春期不抽高，成年後還繼續長高，骨頭成熟得慢，也容易骨質疏鬆。"
+    src: [uniprot-esr1]
+medicines:
+  - name: tamoxifen 與 fulvestrant
+    text: "兩種較早的抗雌激素藥。1970 年代的研究就發現，受體多的乳癌用 tamoxifen 比較可能有效。台灣都核准用於乳癌。"
+    src: [lasker-er, tfda]
+  - name: camizestrant
+    text: "第一線治療期間抽血驗到 ESR1 突變、腫瘤還沒惡化時就先換藥，和 CDK4/6 抑制劑一起用。SERENA-6 試驗 315 人，沒有惡化的時間中位數是 16 個月，續用原來的藥 9.2 個月；加框警語提醒心律風險。美國 2026 年 9 月加速核准，台灣同年 11 月核准，健保未列入。"
+    src: [fda-cami, tfda, nhi-list]
+  - name: imlunestrant
+    text: "口服，給用過荷爾蒙治療後惡化、帶 ESR1 突變的晚期乳癌。EMBER-3 試驗中 256 位帶突變的病人，沒有惡化的時間中位數 5.5 個月，標準荷爾蒙藥 3.8 個月；常見貧血和肌肉骨骼痛。台灣 2026 年 5 月核准。"
+    src: [fda-imlu, tfda]
+  - name: vepdegestrant
+    text: "把受體送去分解的新型藥。270 位帶突變的病人，沒有惡化的時間中位數 5 個月，fulvestrant 組 2.1 個月；要留意心律。美國 2026 年 5 月核准，台灣沒有許可證。"
+    src: [fda-vepdeg, tfda]
+  - name: giredestrant
+    text: "美國 2026 年 11 月核准兩種用途：和 everolimus 併用，治療帶 ESR1 突變的晚期乳癌；單獨用於有中高復發風險的早期乳癌術後，不要求 ESR1 突變。術後治療的 4,170 人試驗裡，三年沒有侵襲性復發或死亡的比例是 92.4%，標準治療 89.6%；常見肌肉骨骼痛，也可能心跳變慢。台灣沒有許可證。"
+    src: [fda-gired, fda-onc, tfda]
+testing:
+  text: "受體本身在乳癌確診時就會檢查，用來判斷荷爾蒙治療有沒有用。ESR1 突變則是在轉移後復發或惡化時驗，文獻建議抽血找腫瘤 DNA，因為驗血比驗腫瘤組織更容易找到。限制是市面上的檢測有二十種左右，涵蓋的突變位置和靈敏度都不一樣；送驗的 DNA 太少，也可能驗不到。"
+  src: [lasker-er, esr1-rwe, esr1-assay]
+taiwan:
+  text: "2026 年是轉折點。食藥署在 5 月核准 imlunestrant，11 月核准 camizestrant，兩種都要先驗出 ESR1 突變，這項檢測因此開始影響用藥。健保署 2026-11-23 版的抗癌藥給付規定還沒有列出它們，列出的 fulvestrant 不以 ESR1 突變為條件。elacestrant、vepdegestrant 和 giredestrant 都沒有台灣許可證。"
+  src: [tfda, nhi-list, nhi-fulv]
+story:
+  text: "1950 年代，多數人以為雌激素進了細胞，是被酵素消耗掉才起作用。芝加哥大學的詹森（Elwood Jensen）替雌激素裝上放射性標記，打進幼鼠，結果多數組織不到 15 分鐘就開始把它排掉，只有子宮等生殖組織緊抓不放，而且它原封不動。一定有東西抓住它，那就是受體。後來驗受體，成了乳癌選藥的標準步驟。"
+  src: [lasker-er]
+sources:
+  - key: uniprot-esr1
+    title: "UniProt P03372：ESR1_HUMAN"
+    publisher: "UniProt"
+    url: "https://www.uniprot.org/uniprotkb/P03372/entry"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+    note: "以 UniProt 官方 API（rest.uniprot.org）讀取。"
+  - key: lasker-er
+    title: "Nuclear hormone receptors for regulating genes"
+    publisher: "Lasker Foundation"
+    url: "https://laskerfoundation.org/winners/nuclear-hormone-receptors/"
+    type: association
+    lang: en
+    published: "2004"
+    accessed: "2026-12-25"
+  - key: toy-2013
+    title: "ESR1 ligand-binding domain mutations in hormone-resistant breast cancer"
+    publisher: "Nature Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/24185512/"
+    type: paper
+    lang: en
+    published: "2013-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: esr1-assay
+    title: "ESR1 ctDNA testing: literature review and comparison of assays for ESR1 mutation detection in advanced hormone receptor-positive breast cancer"
+    publisher: "Expert Review of Molecular Diagnostics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41186491/"
+    type: paper
+    lang: en
+    published: "2025-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: esr1-rwe
+    title: "Bridging Biomarker Testing to Biomarker-Driven Targeted Therapy: Real-World ESR1 Mutation Testing Patterns and Prevalence in ER+, HER2- Metastatic Breast Cancer"
+    publisher: "Molecular Diagnosis & Therapy"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42709321/"
+    type: paper
+    lang: en
+    published: "2026-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: fda-cami
+    title: "FDA grants accelerated approval to camizestrant with a CDK4/6 inhibitor for ESR1-mutated HR-positive, HER2-negative locally advanced or metastatic breast cancer"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-camizestrant-cdk46-inhibitor-esr1-mutated-hr-positive-her2-negative"
+    type: regulator
+    lang: en
+    published: "2026-09-04"
+    accessed: "2026-12-25"
+  - key: nhi-list
+    title: "藥品給付規定第 9 節抗癌瘤藥物：條文目錄（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/ch/9"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只用來確認條文目錄有沒有列出某個成分。"
+  - key: fda-imlu
+    title: "FDA approves imlunestrant for ER-positive, HER2-negative, ESR1-mutated advanced or metastatic breast cancer"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-approves-imlunestrant-er-positive-her2-negative-esr1-mutated-advanced-or-metastatic-breast"
+    type: regulator
+    lang: en
+    published: "2025-09-25"
+    accessed: "2026-12-25"
+  - key: fda-vepdeg
+    title: "FDA approves vepdegestrant for ER-positive, HER2-negative, ESR1-mutated advanced or metastatic breast cancer"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-approves-vepdegestrant-er-positive-her2-negative-esr1-mutated-advanced-or-metastatic-breast"
+    type: regulator
+    lang: en
+    published: "2026-05-01"
+    accessed: "2026-12-25"
+  - key: fda-gired
+    title: "FDA approves giredestrant for adjuvant treatment of ER-positive, HER2-negative, Stage I, II, and III breast cancer at intermediate to high risk of recurrence"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-approves-giredestrant-adjuvant-treatment-er-positive-her2-negative-stage-i-ii-and-iii-breast"
+    type: regulator
+    lang: en
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+  - key: fda-onc
+    title: "Oncology / Hematologic Malignancies Approval Notifications"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: "https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancer-hematologic-malignancies-approval-notifications"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhi-fulv
+    title: "藥品給付規定 9.130 Fulvestrant（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.130"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-12, checkedBy: gene-checker-c, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔與健保條文；更正檢測方式（實際上並非多半抽血）、突變出現時機、camizestrant 的使用條件與 giredestrant 的核准範圍。" }

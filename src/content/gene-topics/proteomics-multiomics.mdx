@@ -1,0 +1,402 @@
+---
+title: 蛋白質體學與多體學
+titleEn: Proteomics and multi-omics
+part: field
+order: 13
+tagline: 基因是菜單，蛋白質才是端上桌的菜
+description: 身體裡真正做事的多半是蛋白質。蛋白質體學一次測量幾千種蛋白質，多體學再把基因、RNA 和蛋白質的資料疊在一起看。這一頁講怎麼量、藥廠為什麼投入、阿茲海默症抽血檢測走到哪裡，以及預測和原因為什麼不一樣。
+keyFacts:
+  - label: 已經實際偵測到的人類蛋白質
+    value: 93.6%
+    asOf: 2026-01
+    src: hpp2025
+    basis: study
+    note: 國際人類蛋白質體計畫 2025 年報告，全部列入 19,435 個
+  - label: 英國人體生物資料庫的蛋白質計畫
+    value: 60 萬份血液樣本
+    asOf: 2025-01
+    src: ukb-launch
+    basis: official
+    note: 每份最多量 5,400 種蛋白質，由 14 家藥廠出資，原訂 2026 年起分批開放資料
+  - label: 血液裡蛋白質濃度的差距
+    value: 超過 100 億倍
+    asOf: 2002-11
+    src: plasma
+    basis: study
+    note: 最多的白蛋白，和臨床上量得到的最稀少蛋白質相比
+  - label: Illumina 收購 SomaLogic
+    value: 3.5 億美元
+    asOf: '2026-01-30'
+    src: somalogic
+    basis: company
+    note: 現金頭款；另有最高 7,500 萬美元的績效款
+milestones:
+  - year: '2014'
+    text: 用質譜做出的人類蛋白質體草圖發表，涵蓋組織、細胞株和體液。
+    src:
+      - draft2014
+  - year: '2020'
+    text: 台灣團隊發表東亞不吸菸肺癌的蛋白基因體研究，把 DNA、蛋白質和磷酸化資料放在一起分析。
+    src:
+      - tw-lung2020
+  - year: '2021'
+    text: AlphaFold 只靠胺基酸順序，就能把許多蛋白質的立體形狀預測到接近實驗的準確度。
+    src:
+      - alphafold
+  - year: '2023'
+    text: 英國人體生物資料庫公布 54,219 人、2,923 種血液蛋白質的分析。
+    src:
+      - ukbppp
+  - year: '2024'
+    text: Thermo Fisher 以約 31 億美元買下蛋白質檢測公司 Olink。
+    src:
+      - olink
+  - year: '2025'
+    text: 美國 FDA 許可第一個用來協助診斷阿茲海默症的抽血檢測上市，量兩種蛋白質的比值。
+    src:
+      - fda-lumipulse
+  - year: '2026'
+    text: 美國許可只看 p-tau217 一種蛋白質的阿茲海默症抽血檢測上市，是同類的第四個。
+    src:
+      - alz-elecsys
+players:
+  - company: thermo-fisher
+    name: Thermo Fisher Scientific
+    text: 質譜儀大廠，2024 年 7 月再買下用抗體測蛋白質的 Olink，交易價值約 31 億美元。
+    src:
+      - olink
+  - company: illumina
+    name: Illumina
+    text: 2026 年 1 月買下 SomaLogic，讓客戶用同一套定序儀器讀基因和蛋白質。
+    src:
+      - somalogic
+  - company: roche
+    name: 羅氏（Roche）
+    text: Elecsys pTau217 抽血檢測 2026 年 8 月取得美國許可，用於有認知障礙症狀的人。
+    src:
+      - alz-elecsys
+  - name: 中央研究院「台灣癌症登月計畫」
+    text: 2016 年起和美國國家癌症研究所合作，分析台灣肺癌病人的基因與蛋白質。
+    src:
+      - cna-lung
+  - name: 台灣人體生物資料庫
+    text: 已有超過 20 萬人參與，中研院 2026 年 8 月表示下一步要做大規模的血漿蛋白質檢測。
+    src:
+      - twb
+      - udn-twb
+  - name: 國際人類蛋白質體組織（HUPO）
+    text: 每年清點人類蛋白質：哪些已經看到，哪些已經知道功能。
+    src:
+      - hpp2025
+genes:
+  - egfr
+  - pcsk9
+drugs: []
+conditions:
+  - non-small-cell-lung-cancer
+related:
+  - transcriptomics-single-cell
+  - functional-genomics
+  - genomics
+  - taiwan-genomics
+  - ai-genomics
+  - cancer-genomics
+plates: []
+glossary:
+  - gene
+  - protein
+  - target
+sources:
+  - key: ebi
+    title: What is proteomics?
+    publisher: 歐洲生物資訊研究所（EMBL-EBI）
+    url: https://www.ebi.ac.uk/training/online/courses/proteomics-an-introduction/what-is-proteomics/
+    type: other
+    lang: en
+    accessed: '2026-12-25'
+  - key: mrna-protein
+    title: On the Dependency of Cellular Protein Levels on mRNA Abundance
+    publisher: Cell（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/27104977
+    type: paper
+    lang: en
+    published: 2016-04
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: hpp2025
+    title: The 2025 Report on the Human Proteome from the HUPO Human Proteome Project
+    publisher: Journal of Proteome Research（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/41490290
+    type: paper
+    lang: en
+    published: '2026-01-05'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: proteoform
+    title: How many human proteoforms are there?
+    publisher: Nature Chemical Biology（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/29443976
+    type: paper
+    lang: en
+    published: 2018-02
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: ms-tutorial
+    title: A Tutorial Review of Labeling Methods in Mass Spectrometry-Based Quantitative Proteomics
+    publisher: ACS Measurement Science Au
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11342459/
+    type: paper
+    lang: en
+    published: '2024-04-15'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取全文
+  - key: affinity
+    title: 'From proteome definition to modern proteomics: Mass spectrometry and emerging affinity-based platforms including SomaScan, Olink PEA, and Nautilus Voyager'
+    publisher: Biochimica et Biophysica Acta（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/42772536
+    type: paper
+    lang: en
+    published: '2026-09-23'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: plasma
+    title: 'The human plasma proteome: history, character, and diagnostic prospects'
+    publisher: Molecular & Cellular Proteomics（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/12488461
+    type: paper
+    lang: en
+    published: 2002-11
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: platforms
+    title: Large-scale plasma proteomics comparisons through genetics and disease associations
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/37794188
+    type: paper
+    lang: en
+    published: '2023-10-04'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: draft2014
+    title: Mass-spectrometry-based draft of the human proteome
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/24870543
+    type: paper
+    lang: en
+    published: 2014-05
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: alphafold
+    title: Highly accurate protein structure prediction with AlphaFold
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/34265844
+    type: paper
+    lang: en
+    published: '2021-07-15'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: ipop
+    title: Personal omics profiling reveals dynamic molecular and medical phenotypes
+    publisher: Cell（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/22424236
+    type: paper
+    lang: en
+    published: 2012-03
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: ukbppp
+    title: Plasma proteomic associations with genetics and health in the UK Biobank
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/37794186
+    type: paper
+    lang: en
+    published: '2023-10-04'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: ukb-launch
+    title: UK Biobank launches the world's largest protein study to unlock new medical breakthroughs
+    publisher: 倫敦瑪麗王后大學（Queen Mary University of London）
+    url: https://www.qmul.ac.uk/news/latest-news/2025/medicine-and-dentistry/fmd/uk-biobank-launches-the-worlds-largest-protein-study-to-unlock-new-medical-breakthroughs.html
+    type: press-release
+    lang: en
+    published: '2025-01-10'
+    accessed: '2026-12-25'
+  - key: pancancer
+    title: Pan-cancer proteogenomics expands the landscape of therapeutic targets
+    publisher: Cell（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/38917788
+    type: paper
+    lang: en
+    published: '2024-06-24'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: tw-lung2020
+    title: Proteogenomics of Non-smoking Lung Cancer in East Asia Delineates Molecular Signatures of Pathogenesis and Progression
+    publisher: Cell（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/32649875
+    type: paper
+    lang: en
+    published: 2020-07
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: lung2025
+    title: Integrative analysis of lung adenocarcinoma across diverse ethnicities and exposures
+    publisher: Cancer Cell（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/40749670
+    type: paper
+    lang: en
+    published: '2025-07-31'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: cna-lung
+    title: 癌症登月計畫揭關鍵機轉 助辨識肺腺癌高復發族群
+    publisher: 中央社
+    url: https://www.cna.com.tw/news/ahel/202508200066.aspx
+    type: news
+    lang: zh-TW
+    published: '2025-08-20'
+    accessed: '2026-12-25'
+  - key: olink
+    title: Thermo Fisher Scientific Completes Acquisition of Olink
+    publisher: Technology Networks（轉載公司新聞稿）
+    url: https://www.technologynetworks.com/proteomics/product-news/thermo-fisher-scientific-completes-acquisition-of-olink-388617
+    type: news
+    lang: en
+    published: '2024-07-11'
+    accessed: '2026-12-25'
+  - key: somalogic
+    title: Illumina completes acquisition of SomaLogic
+    publisher: Illumina
+    url: https://www.illumina.com/company/news-center/press-releases/2026/b7bf54f5-b534-47b4-a629-02ade3b10178.html
+    type: press-release
+    lang: en
+    published: '2026-01-30'
+    accessed: '2026-12-25'
+  - key: fda-lumipulse
+    title: FDA Clears First Blood Test Used in Diagnosing Alzheimer's Disease
+    publisher: 美國 FDA
+    url: https://www.fda.gov/news-events/press-announcements/fda-clears-first-blood-test-used-diagnosing-alzheimers-disease
+    type: regulator
+    lang: en
+    published: '2025-05-16'
+    accessed: '2026-12-25'
+  - key: alz-elecsys
+    title: Statement on FDA Clearance of Elecsys pTau217 Blood Test for Alzheimer's Diagnosis
+    publisher: 美國阿茲海默症協會（Alzheimer's Association）
+    url: https://www.alz.org/news/2026/fda-clearance-elecsys-ptau217-blood-test-alzheimers
+    type: association
+    lang: en
+    published: '2026-08-24'
+    accessed: '2026-12-25'
+  - key: tvbs-ptau
+    title: 提早發現罹患阿茲海默症有望 「疾病修飾治療」抽血初步篩檢
+    publisher: TVBS 健康 2.0
+    url: https://health.tvbs.com.tw/medical/365840
+    type: news
+    lang: zh-TW
+    published: '2026-09-08'
+    accessed: '2026-12-25'
+  - key: lung14
+    title: Blood Protein Test Predicts Lung Cancer Years before Diagnosis
+    publisher: Cancer Discovery（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/42299102
+    type: paper
+    lang: en
+    published: 2026-08
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: lung14-critique
+    title: 'The 14-protein lung cancer signature: questions of prediction, specificity, and causality'
+    publisher: medRxiv 預印本（Europe PMC 摘要）
+    url: https://doi.org/10.64898/2026.09.08.26362484
+    type: paper
+    lang: en
+    published: '2026-09-09'
+    accessed: '2026-12-25'
+    note: 預印本，還沒有經過同儕審查；透過 Europe PMC 官方 API 讀取摘要
+  - key: biomarker-path
+    title: 'Protein biomarker discovery and validation: the long and uncertain path to clinical utility'
+    publisher: Nature Biotechnology（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/16900146
+    type: paper
+    lang: en
+    published: 2006-08
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: twb
+    title: 臺灣人體生物資料庫
+    publisher: 中央研究院生醫轉譯研究中心
+    url: https://biotrec.sinica.edu.tw/pages/2094
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: udn-twb
+    title: 癌症預測下一步：不只看基因，蛋白質如何成為評估罹癌風險的新希望？
+    publisher: 元氣網（聯合報系）
+    url: https://health.udn.com/health/story/125071/9881459
+    type: news
+    lang: zh-TW
+    published: '2026-11-16'
+    accessed: '2026-12-25'
+  - key: miprochip
+    title: 'MiProChip: A Scalable Microfluidic Platform for Multiplexed Single-Cell Proteomics via Isobaric Labeling'
+    publisher: Analytical Chemistry（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/41740022
+    type: paper
+    lang: en
+    published: '2026-02-25'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: gene-writer-3
+  checkedBy: gene-topic-checker-7
+  checkedOn: "2026-12-25"
+  notes: 逐句對照來源；替血液濃度差距、抗癌藥靶點數和蛋白質清點補上年份，並改順台灣資料庫一段。
+---
+
+## 量了 RNA，為什麼還要量蛋白質
+
+<Term id="gene">基因</Term>寫的是做法，做出來的<Term id="protein">蛋白質</Term>才負責搬氧氣、傳訊號、分解食物。照理說，RNA 多，蛋白質就應該多。實際量下去常常對不上：蛋白質做得快或慢、壞得快或慢、細胞當下有沒有材料，都會影響最後的量。只看 RNA，很多時候推不出蛋白質有多少。<Cite k="mrna-protein" />
+
+蛋白質做好以後還會被加工，例如掛上一個磷酸，就可能從休息變成開工。這些改變在 DNA 和 RNA 上都看不到。<Cite k="ebi" />剪接方式、基因差異和加工方式再互相搭配，同一個基因能做出許多不同版本的蛋白質，總數到底有多少，科學家還在討論。<Cite k="proteoform" />
+
+<Callout type="analogy" title="菜單和桌上的菜">
+基因體是餐廳的整本菜單，RNA 是送進廚房的點菜單，蛋白質是端上桌的菜。點了菜不一定馬上做，做好的菜會放涼，也會加上不同的醬。想知道客人吃了什麼，得去看桌子。
+</Callout>
+
+## 怎麼一次量幾千種蛋白質
+
+DNA 可以複製很多份再讀，蛋白質不行。更麻煩的是濃度懸殊：2002 年的一篇綜述指出，血液裡最多的白蛋白，和臨床上量得到最稀少的蛋白質，差了超過 100 億倍，少的很容易被多的蓋過去。<Cite k="plasma" />目前有兩條路。
+
+<Compare left={{ title: "質譜", items: ["先把蛋白質切成小段的胜肽", "儀器替每一段秤重，再比對資料庫，回推是哪個蛋白質", "不必先決定要找誰，也看得到加工痕跡"] }} right={{ title: "親和試劑", items: ["用會黏住特定蛋白質的抗體或核酸片段去抓", "訊號可以接到定序儀上讀，適合大量樣本", "只能量事先做好試劑的蛋白質"] }} versus="或" caption="依質譜教學論文與 2026 年平台綜述整理" />
+
+質譜至今仍是這個領域的基礎；要測量幾萬人的血液時，親和試劑比較快。<Cite k="ms-tutorial" /><Cite k="affinity" />兩大親和平台是 Olink 和 SomaScan，2024 年以來都換了東家：<CompanyChip id="thermo-fisher" />買下 Olink，<Cite k="olink" /><CompanyChip id="illumina" />買下做 SomaScan 的 SomaLogic。<Cite k="somalogic" />
+
+要小心的是，兩個平台測同一批人，結果的相關程度不高，有些結論會因為用了哪個平台而改變。<Cite k="platforms" />看到「某蛋白質和某疾病有關」的新聞，可以先問用哪個平台測、有沒有換一種方法確認。
+
+## 多體學：把幾層資料疊起來看
+
+每一層資料只看到一部分，把基因體、轉錄體、蛋白質體和代謝物放在一起，就叫多體學。2012 年有一個很早的例子：研究人員連續 14 個月替同一個人做各種檢測，過程中看出他有第二型糖尿病的風險。<Cite k="ipop" />
+
+**用基因找藥物靶點。** 有些人天生某種蛋白質就偏高或偏低。如果這種差異也讓他們比較不容易生病，這個蛋白質就可能是好的<Term id="target">靶點</Term>。英國人體生物資料庫量了 54,219 人的 2,923 種血液蛋白質，找到 14,287 個和蛋白質濃度有關的基因位置，並用 <GeneLink id="pcsk9" /> 這類已知靶點示範怎麼用。<Cite k="ukbppp" />下一階段擴大到 60 萬份樣本，由 14 家藥廠出資。<Cite k="ukb-launch" />
+
+**看懂癌症。** 2024 年的一篇論文指出，美國核准的抗癌藥，瞄準的蛋白質不到 200 種。這項研究把 10 種癌症、1,043 位病人的基因和蛋白質資料合起來，評估了 2,863 種可能下手的蛋白質。<Cite k="pancancer" />這類把基因和蛋白質一起看的研究，叫蛋白基因體學。
+
+## 已經進醫院的，和還沒準備好的
+
+**阿茲海默症的抽血檢測。** 這是目前最受注意的例子。2025 年 5 月，美國 FDA 許可一項量兩種血液蛋白質比值的檢測上市，用在 55 歲以上、已經有認知症狀的人。在 499 份樣本裡，結果陽性的人有 91.7% 經正子掃描或脊髓液確認腦中有類澱粉斑塊，陰性的人有 97.3% 確認沒有，另有不到兩成的人測不出明確答案。FDA 說明它不能拿來做一般篩檢，也不能單獨當作診斷。<Cite k="fda-lumipulse" />2026 年 8 月，只看 p-tau217 一種蛋白質的檢測也獲得許可。<Cite k="alz-elecsys" />台灣的情況不同，2026 年 9 月的報導指出，國內核准的是較早的 p-tau181。<Cite k="tvbs-ptau" />
+
+**預測得到，不代表找到原因。** 2026 年 6 月有研究提出，血液裡 14 種蛋白質的組合，能在確診五年多以前找出肺癌風險高的人。<Cite k="udn-twb" /><Cite k="lung14" />三個月後，另一組研究人員重新分析，認為這些訊號大多可以用抽菸來解釋，不是肺癌特有的，在原有的風險因素之外增加的預測力也很小。<Cite k="lung14-critique" />這份質疑還是預印本，沒有經過審查，爭論尚未結束。
+
+從發現到能用，路很長。2006 年就有人指出，蛋白質體學對臨床檢驗的貢獻令人失望，缺的是把發現一步步驗證到底的流程。<Cite k="biomarker-path" />
+
+## 台灣在做什麼
+
+台灣最完整的成果在<ConditionLink id="non-small-cell-lung-cancer" />。2020 年，台灣團隊分析早期、多數為女性且不吸菸的肺腺癌病人，把 DNA、蛋白質和磷酸化的資料合起來，整理出這群病人的特徵。<Cite k="tw-lung2020" />2025 年的跨國研究擴大到 406 位病人，<Cite k="lung2025" />其中有一型在臨床上是第一期，分子特徵卻像晚期，復發風險高。<Cite k="cna-lung" />目前這還是研究分類，不是醫院的常規檢查。
+
+中研院院長 2026 年 8 月表示，台灣人體生物資料庫會在 20 萬人的基因資料上，再啟動大規模的血漿蛋白質檢測。<Cite k="udn-twb" />這些人抽血時多半還沒生病，等多年後有人生病，再回頭比對當年的血液，就能看出哪些蛋白質先變了。
+
+還有兩個難題沒有解決。依 2025 年的清點，人類蛋白質裡仍有大約 6% 還沒被確實偵測到，功能證據達到最高等級的不到三成。<Cite k="hpp2025" />另一個是單一細胞裡的蛋白質太少，很難量。中研院化學所 2026 年發表一種晶片，在單個細胞裡量到約 1,700 到 2,800 種，<Cite k="miprochip" />離全部還有一段距離。

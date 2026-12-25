@@ -1,0 +1,294 @@
+---
+title: 多基因與常見疾病的遺傳學
+titleEn: Quantitative and statistical genetics
+part: field
+order: 6
+tagline: 心臟病、糖尿病和身高，是成千上萬個小影響加起來的結果
+description: 心臟病、糖尿病、身高這類性狀受很多基因和環境一起影響。這一頁說明科學家怎麼計算遺傳率、怎麼找出相關的基因、多基因風險分數能做到什麼，以及它在台灣和在胚胎篩選上的限制。
+keyFacts:
+  - { label: "身高研究用到的人數", value: "540 萬人", asOf: "2022-10-12", src: height, note: "找到 12,111 個和身高有關的常見變異", basis: study }
+  - { label: "17,804 項性狀的平均遺傳率", value: "49%", asOf: "2015-05-18", src: twin-meta, note: "彙整 2,748 篇雙胞胎研究", basis: study }
+  - { label: "全基因體定序能解釋的遺傳率", value: "約 88%", asOf: "2025-11-12", src: wgs-heritability, note: "34 項性狀的平均；資料來自英國 34 萬多名歐洲血統者，以家族研究的估計值為 100%", basis: study }
+  - { label: "GWAS 目錄收錄的關聯", value: "約 121 萬筆", asOf: "2026-12-08", src: gwas-catalog, note: "來自 7,931 篇論文", basis: official }
+  - { label: "台灣精準醫療計畫參與者", value: "565,390 人", asOf: "2025-10-15", src: tpmi-cohort, note: "中央研究院與 16 個醫學中心合作", basis: study }
+milestones:
+  - { year: "1918", text: "費雪（R. A. Fisher）的論文把孟德爾遺傳和生物統計兩派的看法接在一起，成為數量遺傳學的基石。", src: [fisher] }
+  - { year: "2007", text: "英國一項研究一次比較 7 種常見病各約 2,000 名病人和 3,000 名對照者，找到 24 個關聯訊號。", src: [wtccc] }
+  - { year: "2009", text: "學界正式討論「遺失的遺傳率」：找到的變異只解釋了一小部分的家族聚集。", src: [missing-2009] }
+  - { year: "2022", text: "540 萬人的身高研究發表，歐洲血統的常見變異幾乎找齊。", src: [height] }
+  - { year: "2025", text: "台灣精準醫療計畫發表漢人專用的多基因風險分數；英國的定序資料則補上大部分遺失的遺傳率。", src: [tpmi-prs, wgs-heritability] }
+  - { year: "2025", text: "美國 WISDOM 試驗發表，依基因等風險安排乳癌篩檢，較晚期的乳癌沒有比每年篩檢多。", src: [wisdom] }
+players:
+  - { name: "GWAS 目錄（EMBL-EBI 與 NHGRI）", text: "2008 年成立的公開資料庫，由專人整理全世界的關聯研究結果。", src: [gwas-about] }
+  - { name: "英國人體生物資料庫（UK Biobank）", text: "已完成 490,640 名參與者的全基因體定序，開放研究者申請使用。", src: [ukb-wgs] }
+  - { name: "台灣精準醫療計畫（TPMI）", text: "中央研究院主持，收集 56 萬多人的基因資料與電子病歷，建立漢人的疾病風險模型。", src: [tpmi-cohort, tpmi-prs] }
+  - { name: "台灣人體生物資料庫（Taiwan Biobank）", text: "追蹤 20 到 70 歲的一般民眾，2022 年發表時已有超過 15 萬人。", src: [twb] }
+genes: [pcsk9, fto]
+drugs: [evolocumab, inclisiran]
+conditions: [breast-cancer, prostate-cancer]
+related: [microarray-gwas, population-genetics, classical-genetics, taiwan-genomics, consumer-genetic-tests, gene-ethics]
+plates: []
+glossary: [dna, mutation, target, control-group, randomization]
+sources:
+  - key: mlp-complex
+    title: "What are complex or multifactorial disorders?"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/understanding/mutationsanddisorders/complexdisorders/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlp-heritability
+    title: "What is heritability?"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/understanding/inheritance/heritability/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: twin-meta
+    title: "Meta-analysis of the heritability of human traits based on fifty years of twin studies"
+    publisher: "Nature Genetics（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/25985137"
+    type: paper
+    lang: en
+    published: "2015-05-18"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: wtccc
+    title: "Genome-wide association study of 14,000 cases of seven common diseases and 3,000 shared controls"
+    publisher: "Nature（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/17554300"
+    type: paper
+    lang: en
+    published: "2007-06-01"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: height
+    title: "A saturated map of common genetic variants associated with human height"
+    publisher: "Nature（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/36224396"
+    type: paper
+    lang: en
+    published: "2022-10-12"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: fto
+    title: "FTO Obesity Variant Circuitry and Adipocyte Browning in Humans"
+    publisher: "The New England Journal of Medicine（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/26287746"
+    type: paper
+    lang: en
+    published: "2015-08-19"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: missing-2009
+    title: "Finding the missing heritability of complex diseases"
+    publisher: "Nature（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/19812666"
+    type: paper
+    lang: en
+    published: "2009-10"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: wgs-heritability
+    title: "Estimation and mapping of the missing heritability of human phenotypes"
+    publisher: "Nature（Europe PMC 全文）"
+    url: "https://europepmc.org/article/MED/41225014"
+    type: paper
+    lang: en
+    published: "2025-11-12"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要；期刊在 2026-12-01 另刊作者更正（MED 43155133），更正內容撰稿時無法讀取"
+  - key: drug-support
+    title: "Refining the impact of genetic evidence on clinical success"
+    publisher: "Nature（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/38632401"
+    type: paper
+    lang: en
+    published: "2024-04-17"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: pcsk9-2006
+    title: "Sequence variations in PCSK9, low LDL, and protection against coronary heart disease"
+    publisher: "The New England Journal of Medicine（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/16554528"
+    type: paper
+    lang: en
+    published: "2006-03"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: hdl-mr
+    title: "Plasma HDL cholesterol and risk of myocardial infarction: a mendelian randomisation study"
+    publisher: "The Lancet（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/22607825"
+    type: paper
+    lang: en
+    published: "2012-05-17"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: nhgri-prs
+    title: "Polygenic Risk Scores"
+    publisher: "美國國家人類基因體研究所（NHGRI）"
+    url: "https://www.genome.gov/Health/Genomics-and-Medicine/Polygenic-risk-scores"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: barcode1
+    title: "Assessment of a Polygenic Risk Score in Screening for Prostate Cancer"
+    publisher: "The New England Journal of Medicine（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/40214032"
+    type: paper
+    lang: en
+    published: "2025-04"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: wisdom
+    title: "Risk-Based vs Annual Breast Cancer Screening: The WISDOM Randomized Clinical Trial"
+    publisher: "JAMA（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/41385349"
+    type: paper
+    lang: en
+    published: "2025-12-12"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: lifestyle
+    title: "Genetic Risk, Adherence to a Healthy Lifestyle, and Coronary Disease"
+    publisher: "The New England Journal of Medicine（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/27959714"
+    type: paper
+    lang: en
+    published: "2016-11-13"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: tpmi-prs
+    title: "Population-specific polygenic risk scores for people of Han Chinese ancestry"
+    publisher: "Nature（Europe PMC 全文）"
+    url: "https://europepmc.org/article/MED/41094136"
+    type: paper
+    lang: en
+    published: "2025-10-15"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取全文"
+  - key: asrm
+    title: "Use of preimplantation genetic testing for polygenic disorders (PGT-P): an Ethics Committee Opinion (2026)"
+    publisher: "美國生殖醫學會（ASRM）"
+    url: "https://www.asrm.org/practice-guidance/ethics-opinions/use-of-preimplantation-genetic-testing-for-polygenic-disorders-pgt-p-an-ethics-committee-opinion-2026/"
+    type: association
+    lang: en
+    published: "2026"
+    accessed: "2026-12-25"
+  - key: gwas-catalog
+    title: "GWAS Catalog"
+    publisher: "EMBL-EBI、美國國家人類基因體研究所（NHGRI）"
+    url: "https://www.ebi.ac.uk/gwas/"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+    note: "首頁的數字由官方統計 API（/gwas/api/search/stats）提供：2026-12-08，studies 7931、associations 1213683"
+  - key: tpmi-cohort
+    title: "The Taiwan Precision Medicine Initiative provides a cohort for large-scale studies"
+    publisher: "Nature（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/41092961"
+    type: paper
+    lang: en
+    published: "2025-10-15"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: fisher
+    title: "From R.A. Fisher's 1918 Paper to GWAS a Century Later"
+    publisher: "Genetics（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/30967441"
+    type: paper
+    lang: en
+    published: "2019-04"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: gwas-about
+    title: "About the GWAS Catalog"
+    publisher: "EMBL-EBI"
+    url: "https://www.ebi.ac.uk/gwas/docs/about/"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+  - key: ukb-wgs
+    title: "Whole-genome sequencing of 490,640 UK Biobank participants"
+    publisher: "Nature（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/40770095"
+    type: paper
+    lang: en
+    published: "2025-08-06"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: twb
+    title: "Taiwan Biobank: A rich biomedical research database of the Taiwanese population"
+    publisher: "Cell Genomics（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/36776991"
+    type: paper
+    lang: en
+    published: "2022-10-12"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: gene-writer-2
+  checkedBy: gene-topic-checker-6
+  checkedOn: '2026-12-25'
+  notes: 逐條核對 24 個來源，GWAS 目錄的數字用官方統計介面重查；費雪論文只讀到摘要，改寫成摘要支持的說法，並補上 PCSK9 與胚胎篩選數字的比較對象。
+---
+
+## 大多數常見病，找不到單一的元凶
+
+囊狀纖維化症這類病，追得到單一基因。心臟病、第二型糖尿病和肥胖不一樣，它們受很多基因影響，再加上運動、飲食、汙染這些環境因素。這叫多因子疾病，常在家族裡聚集，卻看不出清楚的遺傳規律。<Cite k="mlp-complex" />
+
+研究這類性狀的學問叫數量遺傳學，也叫統計遺傳學。它想知道：人和人之間的差異，有多少可以用基因的差異來解釋？是哪些基因？<Cite k="mlp-heritability" />
+
+<Callout type="analogy" title="開關和拔河">
+單基因疾病像一個開關，撥錯一格就有事。多基因性狀像一場幾千人的拔河，每個人只出一點力。只看其中一個人，猜不出誰會贏；要把所有人的力氣加起來，才看得出方向。場地濕不濕、風大不大，也會影響結果。
+</Callout>
+
+## 遺傳率：最常被誤會的數字
+
+遺傳率是 0 到 1 之間的數字，說的是一群人之間的差異，有多少比例能用基因的差異解釋。傳統的做法是看雙胞胎：同卵的 <Term id="dna">DNA</Term> 幾乎一樣，異卵平均只有一半相同。如果某個性狀在同卵雙胞胎身上明顯更像，基因的影響就比較大。<Cite k="mlp-heritability" />2015 年有人把 2,748 篇雙胞胎研究合起來算，17,804 項性狀的平均遺傳率是 49%。<Cite k="twin-meta" />
+
+這個數字有三個常見的誤解：<Cite k="mlp-heritability" />
+
+- 遺傳率 0.7，不是說一個人的性狀有 70% 由基因決定，而是一群人的差異有 70% 來自基因。
+- 它只適用於當時那群人和那個環境。環境變了，數字也會變。
+- 遺傳率高，不代表改不了。髮色的遺傳率很高，染一下就變了。
+
+## 怎麼找出那些基因
+
+主要的工具是<TopicLink id="microarray-gwas">全基因體關聯研究（GWAS）</TopicLink>。它比較病人和沒生病的人，看 DNA 上哪些常見的差異在病人身上比較多。2007 年英國的研究，每種病各用約 2,000 名病人，7 種病總共找到 24 個訊號。<Cite k="wtccc" />每個變異的影響都很小，人數要多才看得到。到了 2022 年，身高研究用了 540 萬人，找到 12,111 個變異。<Cite k="height" />
+
+找到訊號，不等於找到基因。肥胖最強的訊號落在 <GeneLink id="fto">FTO</GeneLink> 這一區，2015 年的研究卻發現，其中一個變異真正影響的是另外兩個基因 IRX3 和 IRX5，讓脂肪前驅細胞變成儲存能量、而不是消耗能量的那一種。<Cite k="fto" />
+
+還有一個困擾學界多年的問題。早期找到的變異，只能解釋一小部分的家族聚集，這個落差叫「遺失的遺傳率」。<Cite k="missing-2009" />2025 年 11 月的研究讀了英國 347,630 人的整套基因體，34 項性狀平均起來，能解釋家族研究估計值的約 88%：68% 來自常見變異，20% 來自罕見變異。換句話說，大部分並沒有遺失，只是以前的工具看不到。這份資料只有歐洲血統的人。<Cite k="wgs-heritability" />
+
+## 這些知識用在哪裡
+
+**找藥的方向。** 有人類遺傳證據支持的藥物機制，從臨床試驗走到核准的機會，是沒有證據者的 2.6 倍。<Cite k="drug-support" />最有名的例子是 <GeneLink id="pcsk9">PCSK9</GeneLink>。2006 年的研究發現，天生帶有這個基因失效<Term id="mutation">突變</Term>的美國非裔受試者，和沒有突變的人相比，壞膽固醇平均低 28%，15 年間的冠心病風險低 88%。<Cite k="pcsk9-2006" />以它為<Term id="target">靶點</Term>的 <DrugChip id="evolocumab" /> 和 <DrugChip id="inclisiran" />，現在在台灣都有藥品許可證。<Cite k="tfda" />
+
+**分辨因果。** 每個人拿到哪個版本的基因，在受孕時就隨機決定了，很像天然的抽籤分組。研究者利用這一點，檢查某個指標是不是真的會致病，方法叫孟德爾隨機分派。例如「好膽固醇」高的人心臟病較少，但天生帶有變異、好膽固醇較高的人，心肌梗塞並沒有比較少。這表示光是把它拉高，未必能保護心臟。<Cite k="hdl-mr" />
+
+**估計風險。** 把一個人身上許多變異的影響加總，就是多基因風險分數（PRS）。它只表示相關，不表示因果。<Cite k="nhgri-prs" />近兩年有兩個較大的試驗：
+
+- 英國 BARCODE1 替 6,393 名 55 到 69 歲的男性算分數，邀請最高的 10% 做磁振造影和切片。468 人完成檢查，187 人（40%）發現<ConditionLink id="prostate-cancer">攝護腺癌</ConditionLink>，其中 103 人達到需要治療的程度。研究沒有隨機<Term id="control-group">對照組</Term>，看不出能不能減少死亡。<Cite k="barcode1" />
+- 美國 WISDOM 把 28,372 名 40 到 74 歲女性<Term id="randomization">隨機分組</Term>，一組依基因、風險分數和其他資料決定<ConditionLink id="breast-cancer">乳癌</ConditionLink>篩檢的頻率，一組每年做乳房攝影。中位追蹤 5.1 年，第 IIB 期以上的乳癌每 10 萬人年是 30.0 比 48.0，統計上只能說「沒有比較差」。原本希望減少的切片，也沒有減少。<Cite k="wisdom" />
+
+分數高不等於註定生病。一項合併多個世代的研究裡，冠心病遺傳風險最高的一群人，生活習慣良好的，風險比習慣不好的低 46%。這是觀察到的關聯，不是試驗結果。<Cite k="lifestyle" />
+
+## 台灣的進度，和還做不到的事
+
+**分數換了族群就不準。** 用身高研究的變異來預測，歐洲血統的人能解釋約 40% 的差異，其他族群只有約 10% 到 20%。<Cite k="height" />所以台灣需要自己的資料。2025 年 10 月，台灣精準醫療計畫用自己收集的資料，發表了漢人專用的風險模型。準確度差別很大：以 0.5 是亂猜、1 是完全分得開來看，僵直性脊椎炎有 0.812，第二型糖尿病只有 0.640。參與者來自醫院，也不能完全代表一般民眾。<Cite k="tpmi-prs" />
+
+**用來挑胚胎，專業學會不同意。** 有人想替試管嬰兒的胚胎算風險分數，選分數低的植入。美國生殖醫學會在 2026 年的意見書說，這項技術還沒有得到驗證，現在不應該當成臨床服務提供。意見書舉例，歐洲血統父母的胚胎，第一型糖尿病的風險看起來能降低 35%，換算成實際機率只差 0.12 個百分點。<Cite k="asrm" />
+
+**還沒解開的部分。** 很多變異影響哪個基因、在哪種細胞作用，還要一個一個去查。<Cite k="fto" />罕見變異的遺傳率約有 79% 落在不製造蛋白質的區域，更難解讀。<Cite k="wgs-heritability" />自己花錢做的風險檢測該怎麼看，見<TopicLink id="consumer-genetic-tests">自費基因檢測</TopicLink>。

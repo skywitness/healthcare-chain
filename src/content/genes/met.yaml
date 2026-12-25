@@ -1,0 +1,163 @@
+symbol: MET
+nameEn: "MET proto-oncogene, receptor tyrosine kinase"
+nameZh: "MET 原致癌基因"
+aliases: ["HGFR", "c-Met", "RCCP2", "DFNB97"]
+hgnc: "HGNC:7029"
+location: 7q31.2
+product: "MET，肝細胞生長因子（HGF）的受體"
+aminoAcids: 1390
+group: cancer
+oneLiner: "收到修復訊號，就叫細胞生長和搬家的開關"
+does:
+  text: "MET 是肝細胞生長因子的受體。訊號接上後，它叫細胞分裂、散開、移動，也幫細胞活下來。胎兒的神經、肌肉、血管和腎臟成形時要用到它；長大以後，傷口癒合、器官受傷後再生也靠它。用完之後，蛋白質上有一個標籤，讓細胞知道該把它收回去分解。"
+  src: [uniprot-met, met-review]
+changes:
+  text: "癌細胞有三種把 MET 開太久的辦法。一是漏掉第 14 外顯子，回收的標籤不見了，受體賴在細胞表面不走；二是把基因多複製好幾份；三是做出太多 MET 蛋白質。三種可以單獨出現，也要用不同方法檢查。另外有少數家族天生帶有讓 MET 一直活化的變異，容易長出腎臟癌。"
+  src: [met-review, pdq-nsclc, schmidt-1997]
+conditions:
+  - condition: non-small-cell-lung-cancer
+    name: 非小細胞肺癌
+    text: "美國國家癌症研究所整理的比例，3% 到 4% 的病人漏掉第 14 外顯子。用 EGFR 標靶藥後惡化的人，有些是癌細胞改走 MET 這條路。"
+    src: [pdq-nsclc, saffron]
+  - condition: kidney-cancer
+    name: 遺傳性乳突狀腎細胞癌
+    text: "天生的 MET 變異造成，兩側腎臟可能長出好幾顆腫瘤。帶有變異的人不一定都會發病。"
+    src: [schmidt-1997]
+  - condition: hearing-loss
+    name: 先天性聽損（DFNB97 型）
+    text: "很罕見，父母各給一份有變異的 MET，孩子在學會說話前就有感音性聽損。"
+    src: [uniprot-met]
+medicines:
+  - name: tepotinib
+    text: "給漏掉第 14 外顯子的轉移性肺癌。99 位病人的試驗沒有對照組，46% 腫瘤明顯縮小，常見周邊水腫。台灣已核准，健保 2023 年 7 月起有條件給付。"
+    src: [pdq-nsclc, tfda, nhi-tepo]
+  - name: capmatinib
+    text: "用途相同。160 位病人的試驗沒有對照組，第一次治療的人有 68% 腫瘤明顯縮小，治療過的 44%；最常見的副作用也是水腫。台灣已核准，健保沒有列入。"
+    src: [pdq-nsclc, tfda, nhi-list]
+  - drug: amivantamab
+    name: amivantamab
+    text: "一隻手抓 EGFR、另一隻手抓 MET 的雙特異性抗體。台灣核准的是帶特定 EGFR 突變的晚期肺癌，不是單獨因為 MET。"
+    src: [pdq-nsclc, tfda]
+  - name: telisotuzumab vedotin
+    text: "把化療藥接在 MET 抗體上，給 MET 蛋白質特別多的肺癌。84 位治療過的病人有 35% 腫瘤明顯縮小，沒有對照組，常見周邊神經病變和疲倦。美國 2025 年 5 月加速核准，台灣沒有許可證。"
+    src: [fda-teliso, tfda]
+  - name: savolitinib 加 osimertinib（試驗中）
+    text: "給用過 osimertinib 又惡化、而且 MET 過多的肺癌。SAFFRON 試驗 338 人，一年存活率 70%，化療組 53%；嚴重副作用兩組相近，常見水腫。台灣沒有 savolitinib 的許可證。"
+    src: [saffron, tfda]
+testing:
+  text: "肺癌確診時會驗第 14 外顯子有沒有漏掉，腫瘤組織或血液都可以。EGFR 標靶藥失效後，也可能再驗基因份數和蛋白質多寡。難處在於沒有統一的標準：SAFFRON 試驗要九成以上的癌細胞染色很深才算過多，telisotuzumab vedotin 只要五成。同樣叫「MET 過多」，換一種藥，指的就不是同一件事。"
+  src: [pdq-nsclc, saffron, fda-teliso]
+taiwan:
+  text: "嘉義長庚醫院檢查 196 份肺癌檢體，只有 2 份漏掉第 14 外顯子，3 份有基因擴增，都在 1% 上下。前者比美國國家癌症研究所整理的 3% 到 4% 低。兩位漏掉第 14 外顯子的病人年紀都偏大，也沒有其他驅動突變。研究還發現，這兩種變化都不會讓蛋白質變多，所以要直接驗基因，不能只靠染色。"
+  src: [tw-met, pdq-nsclc]
+story:
+  text: "MET 是先被當成壞人，才找到正職。1984 年，研究者從一株用化學藥品處理過的骨肉瘤細胞裡，找到一個能讓細胞癌化的新基因。當時只知道它在第 7 號染色體上，和已知的致癌基因都不一樣。直到 1991 年，另一組人追蹤肝臟再生的訊號 HGF，看它到底接在哪裡，答案正是 MET。原來癌細胞借用的，是身體修復自己的工具。"
+  src: [cooper-1984, bottaro-1991]
+sources:
+  - key: uniprot-met
+    title: "UniProt P08581：MET_HUMAN"
+    publisher: "UniProt"
+    url: "https://www.uniprot.org/uniprotkb/P08581/entry"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+    note: "以 UniProt 官方 API（rest.uniprot.org）讀取。"
+  - key: met-review
+    title: "The expanding role of the receptor tyrosine kinase MET as a therapeutic target in non-small cell lung cancer"
+    publisher: "Cell Reports Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40020676/"
+    type: paper
+    lang: en
+    published: "2025-03"
+    accessed: "2026-12-25"
+    note: "以 Europe PMC 官方 API 讀取全文。"
+  - key: pdq-nsclc
+    title: "Non-Small Cell Lung Cancer Treatment (PDQ®)–Health Professional Version"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: schmidt-1997
+    title: "Germline and somatic mutations in the tyrosine kinase domain of the MET proto-oncogene in papillary renal carcinomas"
+    publisher: "Nature Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/9140397/"
+    type: paper
+    lang: en
+    published: "1997-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: saffron
+    title: "Osimertinib-Savolitinib in Advanced NSCLC after Progression during EGFR-TKI Therapy"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42929693/"
+    type: paper
+    lang: en
+    published: "2026-10"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: nhi-tepo
+    title: "藥品給付規定 9.101 Tepotinib（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.101"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: nhi-list
+    title: "藥品給付規定第 9 節抗癌瘤藥物：條文目錄（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/ch/9"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只用來確認條文目錄有沒有列出某個成分。"
+  - key: fda-teliso
+    title: "FDA grants accelerated approval to telisotuzumab vedotin-tllv for NSCLC with high c-Met protein overexpression"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-telisotuzumab-vedotin-tllv-nsclc-high-c-met-protein-overexpression"
+    type: regulator
+    lang: en
+    published: "2025-05-14"
+    accessed: "2026-12-25"
+  - key: tw-met
+    title: "MET exon 14 skipping mutations and gene amplification in a Taiwanese lung cancer population"
+    publisher: "PLoS One"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31369639/"
+    type: paper
+    lang: en
+    published: "2019-08"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: cooper-1984
+    title: "Molecular cloning of a new transforming gene from a chemically transformed human cell line"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/6590967/"
+    type: paper
+    lang: en
+    published: "1984-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: bottaro-1991
+    title: "Identification of the hepatocyte growth factor receptor as the c-met proto-oncogene product"
+    publisher: "Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/1846706/"
+    type: paper
+    lang: en
+    published: "1991-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-12, checkedBy: gene-checker-c, checkedOn: "2026-12-25", notes: "逐句比對來源與許可證檔；改掉「帶有變異就會得腎臟癌」的說法、發現故事裡沒有來源的一句，並寫明國外比例的出處。" }

@@ -1,0 +1,154 @@
+symbol: HBA1
+nameEn: "hemoglobin subunit alpha 1"
+nameZh: "α 球蛋白基因 1"
+aliases: ["HBA-T3"]
+hgnc: "HGNC:4823"
+location: 16p13.3
+product: "α 球蛋白，胎兒和成人血紅素都要用到"
+aminoAcids: 142
+group: blood
+oneLiner: "做出血紅素的另一半，從胎兒時期就不能少"
+does:
+  text: "HBA1 和隔壁的 HBA2 幾乎一模一樣，都做 α 球蛋白。每個人從爸爸和媽媽各拿到一組，合起來一共四份。血紅素的四條蛋白質裡有兩條是 α 球蛋白，胎兒型和成人型都一樣，所以孩子還在子宮裡的時候，就得靠這些基因運送氧氣。"
+  src: [ml-hba1]
+changes:
+  text: "甲型海洋性貧血多半是整段基因不見了，而不是寫錯字。四份少一份，通常沒有感覺；少兩份，紅血球偏小、顏色偏淡；少三份是血紅素 H 病，有輕到中度貧血；四份全沒有，胎兒做不出能用的血紅素。基因還在、內容卻寫錯的情形比較少見，影響往往比缺一份更重。"
+  src: [ml-hba1]
+conditions:
+  - condition: thalassemia
+    name: 甲型海洋性貧血（巴氏水腫胎）
+    text: "四份都失去時，胎兒會嚴重貧血、全身水腫、心臟衰竭，沒有治療多半在出生前後死亡。媽媽也可能出現高血壓、子癲前症和產後出血。"
+    src: [gr-alpha, hpa-thal]
+  - condition: thalassemia
+    name: 血紅素 H 病
+    text: "少了三份。多數人平時狀況不錯，但感染或某些氧化性藥物會讓紅血球突然大量破裂。就算不輸血，鐵也會慢慢累積，需要長期追蹤。"
+    src: [gr-alpha]
+  - name: ATR-16 症候群
+    text: "第 16 號染色體短臂缺了一大段，HBA1、HBA2 和附近許多基因一起不見。除了帶因者程度的貧血，智能、語言和外觀也會受影響，輕重看缺多長。"
+    src: [ml-hba1]
+medicines:
+  - name: "mitapivat（Aqvesme）"
+    text: "甲型海洋性貧血第一個核准的口服藥。194 位不必定期輸血的甲型或乙型成人，24 週後血紅素明顯上升的占 42%，安慰劑組 2%；常見頭痛、失眠和噁心。美國 2025 年 12 月核准，加框警語是肝損傷，要定期抽血。台灣沒有許可證。"
+    src: [energize, label-aqvesme, fda-aqvesme, tfda]
+  - name: 子宮內輸血
+    text: "胎兒還在子宮裡就輸血，出生後再定期輸血，部分水腫胎因此活下來。國際登錄的 69 位存活者中，39 人活過 5 歲；但約四成體重、五成身高嚴重落後，兩成有明顯的發展遲緩，多數要終身輸血。"
+    src: [bart-registry, gr-alpha]
+  - name: 胎兒期造血幹細胞移植
+    text: "在子宮內輸血時，一起把母親的造血幹細胞輸給胎兒。美國的一期試驗顯示安全、耐受性也好，但收了 6 人以後，期中資料看不出效果，試驗提前結束。"
+    src: [ct-iuhct]
+testing:
+  text: "懷孕初期抽血看紅血球大小，偏小的人和伴侶再進一步確認。這個方法抓得到最危險的組合，卻會漏掉缺得少的人：台灣一項 1,901 人的研究改用定序，發現 33.8% 的甲型帶因者紅血球並不小。夫妻都在同一條染色體上缺了兩份時，每一胎有四分之一的機會是水腫胎，可以做產前或胚胎著床前的基因檢測。"
+  src: [mohw-thal, tw-ngs, gr-alpha]
+taiwan:
+  text: "甲型比乙型常見得多。國健署 2017 年的資料指出，國人海洋性貧血帶因率約 6%，以甲型為主；2019 到 2022 年的一項定序研究，測到甲型帶因者 7.8%。其中 52.7% 是東南亞型（SEA）缺失，一次就少掉同一條染色體上的兩份，夫妻都有的話最要小心。2016 年政府補助 371 位海洋性貧血高風險的孕婦做產前診斷，甲乙型合計有 72 個胎兒確診為重型。"
+  src: [mohw-thal, tw-ngs, gr-alpha]
+story:
+  text: "1976 年，簡悅威（Yuet Wai Kan）的團隊遇到一位孕婦，肚子裡的孩子可能是最重的甲型海洋性貧血。他們培養羊水裡的胎兒細胞，用帶有放射性的探針去數 DNA 裡還剩幾份 α 球蛋白基因，判斷胎兒只是帶因者，出生後的臍帶血也證實了。這是早期直接看 DNA 做產前診斷的例子，不必等胎兒出現水腫才知道答案。"
+  src: [kan1976]
+molecule: hemoglobin
+sources:
+  - key: ml-hba1
+    title: "HBA1 gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/hba1/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: gr-alpha
+    title: "Alpha-Thalassemia（GeneReviews）"
+    publisher: "華盛頓大學 GeneReviews，美國國家醫學圖書館收錄"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20301608/"
+    type: paper
+    lang: en
+    published: "2026-04-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 上的章節摘要；日期是章節最近的更新日。"
+  - key: hpa-thal
+    title: "孕婦海洋性貧血篩檢（產前遺傳診斷服務附件）"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/ashx/GetFile.ashx?lang=c&type=1&sid=93e2d519aedd4051b1fa8726433e5ab9"
+    type: government
+    lang: zh-TW
+    published: "2015-10-12"
+    accessed: "2026-12-25"
+    note: "附件為 ODT 檔。"
+  - key: energize
+    title: "Mitapivat in adults with non-transfusion-dependent α-thalassaemia or β-thalassaemia (ENERGIZE)"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40544857/"
+    type: paper
+    lang: en
+    published: "2025-06-19"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: label-aqvesme
+    title: "openFDA：Aqvesme（mitapivat） 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?limit=1&search=openfda.brand_name:%22AQVESME%22"
+    type: regulator
+    lang: en
+    published: "2026-08-27"
+    accessed: "2026-12-25"
+  - key: fda-aqvesme
+    title: "openFDA：mitapivat 核准紀錄（NDA216196）"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA216196%22"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+    note: "海洋性貧血用途的補充申請於 2025-12-23 核准。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到有效的一筆。"
+  - key: bart-registry
+    title: "An international registry of survivors with Hb Bart's hydrops fetalis syndrome"
+    publisher: "Blood"
+    url: "https://pubmed.ncbi.nlm.nih.gov/28057638/"
+    type: paper
+    lang: en
+    published: "2017-01-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ct-iuhct
+    title: "In Utero Hematopoietic Stem Cell Transplantation for Alpha-thalassemia Major（NCT02986698）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT02986698"
+    type: registry
+    lang: en
+    published: "2025-01-27"
+    accessed: "2026-12-25"
+  - key: mohw-thal
+    title: "帶因夫妻孕期接受檢查，防治重型海洋性貧血兒"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.mohw.gov.tw/cp-2704-12164-1.html"
+    type: government
+    lang: zh-TW
+    published: "2017-05-08"
+    accessed: "2026-12-25"
+  - key: tw-ngs
+    title: "Enhancing thalassemia carrier detection: Advancing genetic screening strategies in prenatal care"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40544106/"
+    type: paper
+    lang: en
+    published: "2025-06-20"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: kan1976
+    title: "Prenatal diagnosis of alpha-thalassemia. Clinical application of molecular hybridization"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/980019/"
+    type: paper
+    lang: en
+    published: "1976-11-18"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-15, checkedBy: gene-checker-e, checkedOn: "2026-12-25", notes: "逐句比對摘要、國健署文件（含 ODT 附件原文）、試驗登錄、美國仿單與許可證檔；內容與來源相符，沒有需要更正的地方。" }

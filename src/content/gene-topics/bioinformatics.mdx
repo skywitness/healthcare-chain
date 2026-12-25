@@ -1,0 +1,387 @@
+---
+title: 生物資訊學與基因資料庫
+titleEn: Bioinformatics and databases
+part: field
+order: 17
+tagline: 把一堆零碎的字母，變成看得懂的答案
+description: 定序儀只給出零碎的 DNA 字母，拼起來、找出差異、查出意義，都靠電腦和公開資料庫。這頁說明生物資訊學怎麼做、有哪些資料庫、為什麼會判讀錯誤、AI 改變了什麼，以及台灣自己的資料。
+keyFacts:
+  - label: GenBank 收錄的 DNA 與 RNA 字母
+    value: 約 67.7 兆個
+    asOf: "2026-12-15"
+    src: genbank
+    basis: official
+    note: 第 275 版；傳統紀錄加上整批交存的定序計畫
+  - label: ClinVar 登記的人類基因變化
+    value: 約 472 萬筆
+    asOf: "2026-12-23"
+    src: clinvar-info
+    basis: official
+    note: 其中約 244 萬筆至少有一個單位判為「意義不明」
+  - label: gnomAD 第 4 版彙整的人數
+    value: 807,162 人
+    asOf: 2023-11
+    src: gnomad-v4
+    basis: official
+  - label: EMBL-EBI 資料庫平均每天收到的網路請求
+    value: 1.21 億次
+    asOf: 2026-12
+    src: ebi-about
+    basis: official
+  - label: 台灣人體生物資料庫的參與者
+    value: 203,147 人
+    asOf: "2026-09-30"
+    src: twb
+    basis: official
+milestones:
+  - year: "1970"
+    text: Needleman 和 Wunsch 發表比對兩個蛋白質序列的通用方法。
+    src: [nw1970]
+  - year: "1982"
+    text: GenBank 有紀錄的最早一版只有 606 筆序列、約 68 萬個字母。
+    src: [genbank]
+  - year: "1990"
+    text: 序列搜尋工具 BLAST 發表，比當時同樣靈敏的工具快十倍左右。
+    src: [blast1990]
+  - year: "2022"
+    text: 第一份沒有缺口的人類基因體發表（不含 Y 染色體），補上過去缺少的 8%。
+    src: [t2t]
+  - year: "2023"
+    text: 人類泛基因體草圖發表，參考版本從一條序列變成 47 個人。
+    src: [pangenome]
+  - year: "2024"
+    text: AlphaFold 的兩位開發者因為預測蛋白質結構，分得諾貝爾化學獎的一半。
+    src: [nobel-2024]
+  - year: 2026-01
+    text: AlphaGenome 發表，能一次讀 100 萬個字母，預測變化對基因開關的影響。
+    src: [alphagenome]
+players:
+  - name: 美國國家生物技術資訊中心（NCBI）
+    text: 維護 GenBank、ClinVar 和 BLAST，都免費開放。
+    src: [genbank, clinvar-info, blast-home]
+  - name: 歐洲生物資訊研究所（EMBL-EBI）
+    text: 維護歐洲的核酸庫、AlphaFold 資料庫等，資料免費取用。
+    src: [ebi-2025, afdb]
+  - name: Google DeepMind
+    text: 開發 AlphaFold 和 AlphaGenome。
+    src: [afdb, nobel-2024]
+  - company: illumina
+    name: Illumina
+    text: 除了賣定序儀，也賣分析定序資料的軟體 DRAGEN。
+    src: [dragen]
+  - name: 台灣人體生物資料庫
+    text: 長期追蹤台灣人的健康資料與檢體，供研究申請使用。
+    src: [twb]
+  - name: 中央研究院（台灣精準醫療計畫）
+    text: 和 16 家大型醫院合作，把 56 萬多人的基因資料和病歷放在同一個平台。
+    src: [tpmi]
+  - name: 國家衛生研究院
+    text: 用 2,561 人的全基因體定序，做出台灣人的參考資料組。
+    src: [nhri-rp1]
+related: [genomics, panel-exome-genome, ai-genomics, genetic-privacy, taiwan-genomics, sanger-short-read]
+glossary: [dna, sequencing, protein, mutation, structure-prediction]
+sources:
+  - key: nhgri-def
+    title: Bioinformatics（Talking Glossary of Genomic and Genetic Terms）
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/genetics-glossary/Bioinformatics
+    type: government
+    lang: en
+    published: "2026-12-10"
+    accessed: "2026-12-25"
+  - key: genbank
+    title: "NCBI-GenBank Flat File Release 275.0 — Distribution Release Notes"
+    publisher: 美國國家生物技術資訊中心（NCBI）
+    url: https://ftp.ncbi.nih.gov/genbank/gbrel.txt
+    type: dataset
+    lang: en
+    published: "2026-12-15"
+    accessed: "2026-12-25"
+    note: 傳統紀錄 9,988,035,330,566 個鹼基，整批交存的紀錄 57,753,470,381,215 個；歷年數字在 2.2.8 節
+  - key: insdc
+    title: International Nucleotide Sequence Database Collaboration
+    publisher: INSDC
+    url: https://www.insdc.org/
+    type: association
+    lang: en
+    published: "2026-12-16"
+    accessed: "2026-12-25"
+  - key: koboldt
+    title: Best practices for variant calling in clinical sequencing
+    publisher: Genome Medicine（Europe PMC）
+    url: https://europepmc.org/article/MED/33106175
+    type: paper
+    lang: en
+    published: "2020-10-26"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取全文
+  - key: t2t
+    title: The complete sequence of a human genome
+    publisher: Science（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/35357919
+    type: paper
+    lang: en
+    published: "2022-03-31"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: pangenome
+    title: A draft human pangenome reference
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/37165242
+    type: paper
+    lang: en
+    published: "2023-05-10"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: nw1970
+    title: A general method applicable to the search for similarities in the amino acid sequence of two proteins
+    publisher: Journal of Molecular Biology（Europe PMC 書目）
+    url: https://europepmc.org/article/MED/5420325
+    type: paper
+    lang: en
+    published: "1970-03"
+    accessed: "2026-12-25"
+  - key: blast1990
+    title: Basic local alignment search tool
+    publisher: Journal of Molecular Biology（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/2231712
+    type: paper
+    lang: en
+    published: "1990-10"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: blast-home
+    title: "BLAST: Basic Local Alignment Search Tool"
+    publisher: 美國國家生物技術資訊中心（NCBI）
+    url: https://blast.ncbi.nlm.nih.gov/Blast.cgi
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: uniprot
+    title: "UniProtKB 查詢結果（2026_04 版）"
+    publisher: UniProt
+    url: https://rest.uniprot.org/uniprotkb/search?query=reviewed:true&size=1&format=json
+    type: dataset
+    lang: en
+    published: "2026-11-04"
+    accessed: "2026-12-25"
+    note: 回應標頭 x-total-results；全部 154,222,205 筆，經專家審核 576,073 筆
+  - key: pdb
+    title: Current Entry IDs（RCSB PDB Data API）
+    publisher: RCSB Protein Data Bank
+    url: https://data.rcsb.org/rest/v1/holdings/current/entry_ids
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+    note: 讀取當天共 265,176 個結構
+  - key: afdb
+    title: AlphaFold Protein Structure Database
+    publisher: EMBL-EBI 與 Google DeepMind
+    url: https://alphafold.ebi.ac.uk/
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+  - key: clinvar-info
+    title: ClinVar 資料庫統計（E-utilities einfo）
+    publisher: 美國國家生物技術資訊中心（NCBI）
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/einfo.fcgi?db=clinvar
+    type: dataset
+    lang: en
+    published: "2026-12-23"
+    accessed: "2026-12-25"
+    note: 全部 4,721,551 筆；用 esearch 查詢 "clinsig vus"[Properties] 得 2,435,973 筆
+  - key: gnomad-v4
+    title: gnomAD v4.0
+    publisher: Broad Institute（gnomAD）
+    url: https://gnomad.broadinstitute.org/news/2023-11-gnomad-v4-0
+    type: dataset
+    lang: en
+    published: "2023-11"
+    accessed: "2026-12-25"
+  - key: nar-2026
+    title: The 2026 Nucleic Acids Research database issue and the online molecular biology database collection
+    publisher: Nucleic Acids Research（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/41431842
+    type: paper
+    lang: en
+    published: "2026-01"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: ebi-about
+    title: "What is EMBL-EBI?"
+    publisher: EMBL-EBI
+    url: https://www.ebi.ac.uk/about/
+    type: company-site
+    lang: en
+    accessed: "2026-12-25"
+  - key: ebi-2025
+    title: EMBL's European Bioinformatics Institute (EMBL-EBI) in 2025
+    publisher: Nucleic Acids Research（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/41233952
+    type: paper
+    lang: en
+    published: "2026-01"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: manrai
+    title: Genetic Misdiagnoses and the Potential for Health Disparities
+    publisher: The New England Journal of Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/27532831
+    type: paper
+    lang: en
+    published: "2016-08"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: solve-rd
+    title: Genomic reanalysis of a pan-European rare-disease resource yields new diagnoses
+    publisher: Nature Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/39825153
+    type: paper
+    lang: en
+    published: "2025-01-17"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: gene-names
+    title: "Gene name errors: Lessons not learned"
+    publisher: PLoS Computational Biology（Europe PMC）
+    url: https://europepmc.org/article/MED/34329294
+    type: paper
+    lang: en
+    published: "2021-07-30"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取全文
+  - key: nobel-2024
+    title: "Press release: The Nobel Prize in Chemistry 2024"
+    publisher: NobelPrize.org
+    url: https://www.nobelprize.org/prizes/chemistry/2024/press-release/
+    type: other
+    lang: en
+    published: "2024-10-09"
+    accessed: "2026-12-25"
+  - key: alphagenome
+    title: Advancing regulatory variant effect prediction with AlphaGenome
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/41606153
+    type: paper
+    lang: en
+    published: "2026-01-28"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: nih-2025
+    title: "NOT-OD-25-083: Implementation Update: Enhancing Security Measures for NIH Controlled-Access Data"
+    publisher: 美國國家衛生研究院（NIH）
+    url: https://grants.nih.gov/grants/guide/notice-files/NOT-OD-25-083.html
+    type: government
+    lang: en
+    published: "2025-04"
+    accessed: "2026-12-25"
+  - key: nih-proposal
+    title: "Federal Register 2025-23246：NIH 受控資料政策提案"
+    publisher: 美國國家衛生研究院（NIH）／Federal Register
+    url: https://www.govinfo.gov/content/pkg/FR-2025-12-18/html/2025-23246.htm
+    type: government
+    lang: en
+    published: "2025-12-18"
+    accessed: "2026-12-25"
+  - key: dragen
+    title: DRAGEN secondary analysis
+    publisher: Illumina
+    url: https://www.illumina.com/products/by-type/informatics-products/dragen-secondary-analysis.html
+    type: company-site
+    lang: en
+    accessed: "2026-12-25"
+  - key: twb
+    title: 臺灣人體生物資料庫（首頁收案數）
+    publisher: 臺灣人體生物資料庫
+    url: https://www.twbiobank.org.tw/
+    type: government
+    lang: zh-TW
+    published: "2026-09-30"
+    accessed: "2026-12-25"
+  - key: tpmi
+    title: The Taiwan Precision Medicine Initiative provides a cohort for large-scale studies
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/41092961
+    type: paper
+    lang: en
+    published: "2025-10-15"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: nhri-rp1
+    title: "A population-specific genomic reference panel for Taiwan: NHRI-RP-1"
+    publisher: Journal of Biomedical Science（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/42576224
+    type: paper
+    lang: en
+    published: "2026-08-11"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: gene-writer-4
+  checkedBy: gene-topic-checker-7
+  checkedOn: "2026-12-25"
+  notes: 逐句對照來源，並重新查詢 GenBank、ClinVar、UniProt、PDB 的筆數；更正諾貝爾獎的歸屬，補上重新分析的家庭數。
+---
+
+## 先說結論
+
+<Term id="sequencing">定序</Term>儀給的是一大堆短短的字母，不是答案。生物資訊學用電腦收集、保存和分析這些資料，再查出它們的意思。<Cite k="nhgri-def" />
+
+這門學問靠的是共享。各國的研究者把序列交到公開的資料庫，誰都能查。1982 年底，GenBank 只有 606 筆、約 68 萬個字母。到 2026 年 12 月，已經約有 67.7 兆個。<Cite k="genbank" />
+
+讀出來很快，讀懂很慢。ClinVar 登記了約 472 萬筆人類基因變化，超過一半有人判為「意義不明」。<Cite k="clinvar-info" />
+
+## 從碎片到一份差異清單
+
+臨床上常見的流程是這樣：<Cite k="koboldt" />
+
+<FlowSteps title="一個人的定序資料怎麼處理" steps={[{ title: "收進原始資料", detail: "大量的短序列，每個字母都附有品質分數" }, { title: "對照參考版本", detail: "替每一段找到它在基因體上的位置" }, { title: "去掉重複", detail: "同一段 DNA 被讀到很多次，只算一次" }, { title: "找出差異", detail: "用兩三種程式一起找，比較不會漏" }, { title: "過濾和複查", detail: "刪掉看起來像誤判的，重要的換一種方法再驗" }]} />
+
+<Callout type="analogy" title="像對照兩版說明書">
+手上有一本被撕碎的說明書，旁邊有一本完整的標準版。先看每張碎紙屬於哪一頁，再把拼好的內容和標準版逐字比對，記下不一樣的地方。這時你只知道哪裡不同，還不知道那個不同要不要緊。
+</Callout>
+
+標準版本身也在改進。舊的人類參考序列缺了 8%，直到 2022 年才有第一份沒有缺口的版本（還不含 Y 染色體），共 30.55 億個字母。<Cite k="t2t" />但一個人的序列代表不了所有人，所以 2023 年又做出「泛基因體」，把 47 個人的序列放在一起。用它來分析短片段資料，小變化的錯誤少了 34%。<Cite k="pangenome" />
+
+## 查資料庫
+
+### 拿一段序列，問它像誰
+
+另一個基本工作是找相似。拿到一段陌生的 <Term id="dna">DNA</Term> 或<Term id="protein">蛋白質</Term>序列，丟進資料庫，看它像哪些已知的序列。BLAST 就是做這件事的工具，它還會算出這種相似有多少機會只是巧合。<Cite k="blast-home" />
+
+相似常代表同一個祖先，也常代表功能接近，可以用來推測陌生基因在做什麼。<Cite k="blast-home" />這只是推測，要靠實驗證實。
+
+### 幾個常用的資料庫
+
+- **序列。** 美國的 GenBank、歐洲的 ENA、日本的 DDBJ 屬於同一個國際合作。韓國的 KOBIC 在 2026 年 12 月以準會員加入。<Cite k="insdc" />
+- **蛋白質。** UniProt 收了約 1.54 億筆，其中專家逐筆審核過的只有 57.6 萬筆，其他由電腦自動註解。<Cite k="uniprot" />
+- **立體結構。** PDB 有 26.5 萬個用實驗測出來的結構；<Cite k="pdb" />AlphaFold 資料庫有超過 2.6 億個 AI 預測的結構。<Cite k="afdb" />
+- **疾病與變化。** ClinVar 收各實驗室對<Term id="mutation">基因變化</Term>的判讀。<Cite k="clinvar-info" />
+- **一般人的變化。** gnomAD 彙整了 80 多萬人的資料，<Cite k="gnomad-v4" />用來看一個變化常不常見。很多健康的人都有的變化，不太可能單獨造成罕見的重病。<Cite k="manrai" />
+
+2026 年初，一份期刊整理的目錄列出 2,173 個分子生物學資料庫。一年之內就有 319 個失效的網址被移除。<Cite k="nar-2026" />資料庫要有人出錢維護，不然會消失。
+
+## 為什麼會判讀錯
+
+**參考的人不夠多樣。** gnomAD 第 4 版新增了約 13.8 萬名非歐洲裔，但因為加入大量英國的資料，歐洲裔的比例反而更高。<Cite k="gnomad-v4" />多樣性不足的後果很實際：2016 年的研究發現，有些病人拿到「帶有肥厚型心肌病變致病變化」的報告，後來證實那些變化無害。受影響的人都是非洲裔，或族群不明。<Cite k="manrai" />
+
+**知識會更新，報告不會自己更新。** 歐洲的 Solve-RD 計畫重新分析 6,004 個家庭、6,447 位原本找不到病因的人，506 個家庭（8.4%）因此得到診斷。多數是因為基因或變化的意義後來才被弄清楚。<Cite k="solve-rd" />
+
+**連試算表都會出錯。** Excel 會把 SEPT1、MARCH1 這類基因名稱改成日期。有研究檢查 2014 到 2020 年附有基因清單的論文，30.9% 有這種錯誤。命名委員會後來決定改基因的名字，例如 SEPT1 改叫 SEPTIN1。<Cite k="gene-names" />
+
+## AI，以及資料該多開放
+
+AlphaFold 用胺基酸序列<Term id="structure-prediction">預測蛋白質的形狀</Term>，兩位開發者分得 2024 年諾貝爾化學獎的一半。<Cite k="nobel-2024" />開發時的關鍵之一，是 EMBL-EBI 保存的公開資料。<Cite k="ebi-about" />
+
+2026 年 1 月發表的 AlphaGenome，一次讀 100 萬個字母，預測改掉一個字母會怎樣影響基因的開關。在 26 項比較裡，25 項不輸最好的同類工具。<Cite k="alphagenome" />它給的是預測，不是診斷。詳見<TopicLink id="ai-genomics" />。
+
+公開資料推動了這些進步，但人的基因資料牽涉隱私，有一部分要申請、審查身分後才能使用。2025 年 4 月起，美國國家衛生研究院禁止中國（含香港、澳門）、俄羅斯、伊朗、北韓、古巴和委內瑞拉的機構使用它的受控資料庫。<Cite k="nih-2025" />同年 12 月又提出更完整的受控資料政策，公開徵求意見。<Cite k="nih-proposal" />隱私的問題見<TopicLink id="genetic-privacy" />。
+
+## 台灣自己的資料
+
+漢人約占全球人口兩成，在基因研究裡卻一直偏少。台灣精準醫療計畫因此收了 565,390 人，把基因資料和病歷連起來。<Cite k="tpmi" />台灣人體生物資料庫到 2026 年 9 月有 203,147 人參與。<Cite k="twb" />
+
+國家衛生研究院在 2026 年發表用 2,561 人做的參考資料組。拿它來推算台灣人的罕見變化，比用全球的資料準。<Cite k="nhri-rp1" />這些資料怎麼用在醫療上，見<TopicLink id="taiwan-genomics" />。

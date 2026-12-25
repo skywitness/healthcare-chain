@@ -1,0 +1,170 @@
+symbol: TERT
+nameEn: telomerase reverse transcriptase
+nameZh: 端粒酶反轉錄酶基因
+aliases:
+  - hTERT
+  - EST2
+  - TRT
+hgnc: HGNC:11730
+location: 5p15.33
+product: 端粒酶反轉錄酶（端粒酶裡負責動手的蛋白質）
+aminoAcids: 1132
+group: cancer
+oneLiner: 補長染色體末端的保護帽，讓細胞能繼續分裂
+does:
+  text: 染色體兩端有一段重複的 DNA，叫做端粒，像鞋帶頭的塑膠套，防止染色體黏在一起或磨壞。細胞每分裂一次，端粒就短一點，太短時細胞就停止分裂或死亡。TERT 和 TERC 兩個基因合作做出端粒酶，把端粒補回去。它在骨髓、肺和腸道內壁這些常更新的細胞裡很活躍，在多數細胞裡幾乎測不到。
+  src:
+    - ml-tert
+changes:
+  text: 兩個方向都會出問題。天生的變異讓端粒酶變弱，端粒太早用完，常更新的骨髓和肺最先受影響。癌細胞則相反，常在 TERT 的啟動子（控制開關的一小段 DNA）出現後天突變，讓它一直開著，細胞就能無限分裂。
+  src:
+    - ml-tert
+    - huang
+conditions:
+  - condition: melanoma
+    name: 黑色素瘤
+    text: 2013 年的研究在 70 個黑色素瘤裡，找到 50 個（71%）有啟動子突變。也有家族是天生帶著啟動子變異，好幾個人都得病。
+    src:
+      - huang
+      - horn
+  - condition: liver-cancer
+    name: 肝癌
+    text: 啟動子突變是肝癌常見的後天變化。各國差很多，美國的三項研究從 37% 到 71% 都有，台灣約 29%，也和感染哪一種肝炎病毒有關。
+    src:
+      - hcc-review
+  - condition: pulmonary-fibrosis
+    name: 特發性肺纖維化
+    text: 肺組織慢慢變硬、結疤的病。一項研究檢查 73 個有多人得病的家族，8% 帶有 TERT 或 TERC 的變異，端粒也比較短。
+    src:
+      - ipf
+  - name: 先天性角化不全症
+    text: 指甲變形、皮膚色素不均、口腔出現白斑，骨髓也可能造不出血。TERT 是已知的 16 個致病基因之一。
+    src:
+      - gr-dc
+      - ml-tert
+  - condition: aplastic-anemia
+    name: 再生不良性貧血
+    text: 有些病人沒有其他外觀特徵，只有骨髓造血不足，檢查後才發現是 TERT 變異。
+    src:
+      - ml-tert
+medicines:
+  - name: imetelstat（Rytelo）
+    text: 擋住端粒酶的核酸藥，用於較低風險、靠輸血維持的骨髓增生不良症候群成人，美國 2024 年 6 月核准，歐盟 2025 年 3 月核准。178 人的三期試驗中，連續 8 週以上不必輸血的比例是 40%，安慰劑 15%。血小板和白血球常會下降。台灣未核准。
+    src:
+      - label-ryt
+      - fda-onc
+      - ema-ryt
+      - tfda
+  - name: imetelstat 用於骨髓纖維化
+    text: 三期試驗已收滿 327 人，對象是用過 JAK 抑制劑沒有效的中高風險病人，和現有最佳治療比較，預計 2028 年才有主要結果。
+    src:
+      - ct-mf
+testing:
+  text: 懷疑天生端粒異常時，會抽血量淋巴球的端粒長度，和同年齡的人比較，也用基因檢測找原因；符合診斷條件的人約八成找得到致病變異。端粒本來就會隨細胞分裂變短，所以長度要看是不是比同年齡的人短很多。
+  src:
+    - gr-dc
+    - ml-tert
+taiwan:
+  text: 台灣一項 195 名肝癌病人的研究，57 人（29.2%）的腫瘤有 TERT 啟動子突變，比歐洲、日本和美國低，和中國、韓國相近。C 型肝炎相關的肝癌有 48% 帶有突變，B 型肝炎相關的只有 22%。
+  src:
+    - hcc-review
+story:
+  text: 1984 年聖誕節，研究生葛雷德（Carol Greider）在細胞萃取液裡看到酵素活動的訊號，後來證明就是會把端粒補長的端粒酶。她和布雷克本（Elizabeth Blackburn）、索斯達克（Jack Szostak）因此得到 2009 年諾貝爾獎。2013 年又有意外，科學家發現黑色素瘤最常見的突變之一不在蛋白質編碼區，而在 TERT 的開關上。
+  src:
+    - nobel
+    - huang
+sources:
+  - key: ml-tert
+    title: MedlinePlus Genetics：TERT 基因
+    publisher: 美國國家醫學圖書館（NLM）
+    url: https://medlineplus.gov/genetics/gene/tert/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: huang
+    title: Highly recurrent TERT promoter mutations in human melanoma
+    publisher: Science
+    url: https://europepmc.org/article/MED/23348506
+    type: paper
+    lang: en
+    published: '2013-01-24'
+    accessed: '2026-12-25'
+  - key: horn
+    title: TERT promoter mutations in familial and sporadic melanoma
+    publisher: Science
+    url: https://europepmc.org/article/MED/23348503
+    type: paper
+    lang: en
+    published: '2013-01-24'
+    accessed: '2026-12-25'
+  - key: hcc-review
+    title: 'Geographic and Viral Etiology Patterns of TERT Promoter and CTNNB1 Exon 3 Mutations in Hepatocellular Carcinoma: A Comprehensive Review'
+    publisher: International Journal of Molecular Sciences
+    url: https://europepmc.org/article/MED/40243493
+    type: paper
+    lang: en
+    published: '2025-03-22'
+    accessed: '2026-12-25'
+  - key: ipf
+    title: Telomerase mutations in families with idiopathic pulmonary fibrosis
+    publisher: New England Journal of Medicine
+    url: https://europepmc.org/article/MED/17392301
+    type: paper
+    lang: en
+    published: 2007-03
+    accessed: '2026-12-25'
+  - key: gr-dc
+    title: GeneReviews：Dyskeratosis Congenita and Related Telomere Biology Disorders（摘要）
+    publisher: GeneReviews（Europe PMC 收錄）
+    url: https://europepmc.org/article/MED/20301779
+    type: paper
+    lang: en
+    published: '2023-01-19'
+    accessed: '2026-12-25'
+  - key: label-ryt
+    title: openFDA：Rytelo（imetelstat） 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22RYTELO%22&limit=1
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: fda-onc
+    title: Oncology / Hematologic Malignancies Approval Notifications
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancer-hematologic-malignancies-approval-notifications
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: ema-ryt
+    title: Rytelo EPAR
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/medicines/human/EPAR/rytelo
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+    note: 以成分英文名查詢，資料下載於 2026-12-22
+  - key: ct-mf
+    title: ClinicalTrials.gov：imetelstat 對照現有最佳治療用於骨髓纖維化（NCT04576156）
+    publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+    url: https://clinicaltrials.gov/study/NCT04576156
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nobel
+    title: The Nobel Prize in Physiology or Medicine 2009：新聞稿
+    publisher: 諾貝爾獎官網
+    url: https://www.nobelprize.org/prizes/medicine/2009/press-release/
+    type: association
+    lang: en
+    published: '2009-10-05'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-13, checkedBy: gene-checker-c, checkedOn: "2026-12-25", notes: "逐句比對來源、回顧論文全文與許可證檔；統一骨髓增生不良症候群譯名，補上美國肝癌研究的實際範圍，檢測一段改成來源寫到的內容。" }

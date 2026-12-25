@@ -1,0 +1,163 @@
+symbol: DDC
+nameEn: "dopa decarboxylase"
+nameZh: "多巴脫羧酶基因"
+aliases: ["AADC", "芳香族 L-胺基酸類脫羧基酶"]
+hgnc: "HGNC:2719"
+location: "7p12.2-p12.1"
+product: "芳香族 L-胺基酸類脫羧基酶（AADC），合成神經傳導物質的酵素"
+aminoAcids: 480
+group: inherited
+oneLiner: "做出合成多巴胺和血清素最後一步的酵素"
+does:
+  text: "多巴胺和血清素是神經細胞互相傳話用的化學訊號，合成都要兩步，最後一步都靠 DDC 做出的 AADC 酵素：把左旋多巴變成多巴胺，把 5-羥基色胺酸變成血清素。多巴胺還會再被改造成正腎上腺素和腎上腺素，所以這一個酵素管到四種訊號。"
+  src: [ml-ddc]
+changes:
+  text: "兩份 DDC 都壞，四種訊號一起缺。孩子多半在六個月大以前就全身軟、抬不起頭，眼睛會一陣一陣不由自主往上翻，還會多汗、體溫不穩、睡不好。智力和動作的發展都受影響。只帶一份變化的父母通常沒有症狀。"
+  src: [gr-aadc, mlc-aadc]
+conditions:
+  - condition: aadc-deficiency
+    name: "芳香族 L-胺基酸類脫羧基酶缺乏症"
+    text: "全世界文獻只報告過約 350 人，台灣、日本和中國比較多。最初的症狀並不特別，多是吃奶困難、全身軟和發展遲緩，容易和其他病混淆。真正有癲癇的不到 5%。"
+    src: [mlc-aadc, gr-aadc]
+  - condition: parkinsons-disease
+    name: "巴金森氏症"
+    text: "不是 DDC 壞掉造成，但治療要靠它。病人吃下去的左旋多巴，得由腦中的 AADC 酵素變成多巴胺，才會有效果。"
+    src: [label-sinemet, ml-ddc]
+medicines:
+  - drug: eladocagene-exuparvovec
+    name: "eladocagene exuparvovec（Upstaza、Kebilidi）"
+    text: "台大醫院參與研發的基因治療，開腦部手術把正常的 DDC 送進大腦深處的殼核。美國試驗 13 位病童，48 週時可評估的 12 人有 8 人學會新的大動作；拿來比較的 43 位過去沒治療的病童，沒有人做到。可能出現不自主動作，以及腦部手術的併發症。台灣 2024 年核准。"
+    src: [label-kebilidi, mohw-aadc, tfda]
+  - drug: levodopa-carbidopa
+    name: "carbidopa（和左旋多巴合用）"
+    text: "故意擋住腦以外的 AADC。左旋多巴才不會在路上就變成多巴胺，可以多送一些進腦，噁心嘔吐也比較少。它進不了腦，不影響腦裡的酵素。"
+    src: [label-sinemet]
+  - name: "口服藥物"
+    text: "多巴胺促效劑、單胺氧化酶抑制劑和維生素 B6 用來補一點不足的訊號。對多數重度病人只能稍微改善症狀，改變不了早逝的結果。"
+    src: [gr-aadc, hwu-2012]
+testing:
+  text: "兩條路可以確診：驗出兩份 DDC 都有致病變化；或者脊髓液、血液裡的神經傳導物質比例不對，加上血漿的 AADC 酵素明顯偏低。台灣也有新生兒篩檢，估計約每 3 萬 2 千到 4 萬 3 千名新生兒有 1 人。腦部磁振造影多半正常，所以影像看不出問題，不能排除這個病。"
+  src: [gr-aadc, tw-aadc-2023]
+taiwan:
+  text: "台大醫院 2000 到 2023 年看過 77 位病人，85% 的壞基因是同一個變化 c.714+4A>T，由共同的祖先傳下來；94% 的病人是重度。健保 2025 年 12 月起給付基因治療，每人一次、支付價 9,999 萬元，限 18 個月以上、未滿 6 歲，用過藥仍控制不住的重度病童。"
+  src: [tw-aadc-2023, mohw-aadc, nhi-upstaza]
+story:
+  text: "2012 年，胡務亮醫師帶領的台大團隊發表第一批結果：四位 4 到 6 歲的病童接受基因治療後，三人能在支撐下坐，一人能站。後來的報告累積到 26 位，每一位都有進步，效果維持超過五年，而且年紀愈小接受治療，進步愈多。這個療法 2022 年先在歐盟核准，2024 年 4 月輪到台灣，同年 11 月美國也以加速核准放行。這個病在台灣特別多，第一批基因治療的成果也出自台灣的醫院。"
+  src: [hwu-2012, tai-2022, label-kebilidi, fda-kebilidi, ema-upstaza, tfda]
+sources:
+  - key: ml-ddc
+    title: "DDC gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/ddc/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlc-aadc
+    title: "Aromatic l-amino acid decarboxylase deficiency"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/condition/aromatic-l-amino-acid-decarboxylase-deficiency/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: gr-aadc
+    title: "Aromatic L-Amino Acid Decarboxylase Deficiency（GeneReviews）"
+    publisher: "華盛頓大學 GeneReviews，美國國家醫學圖書館收錄"
+    url: "https://europepmc.org/article/MED/37824694"
+    type: paper
+    lang: en
+    published: "2025-01-23"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。"
+  - key: hwu-2012
+    title: "Gene therapy for aromatic L-amino acid decarboxylase deficiency"
+    publisher: "Science Translational Medicine"
+    url: "https://europepmc.org/article/MED/22593174"
+    type: paper
+    lang: en
+    published: "2012-05"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要。"
+  - key: tai-2022
+    title: "Long-term efficacy and safety of eladocagene exuparvovec in patients with AADC deficiency"
+    publisher: "Molecular Therapy"
+    url: "https://europepmc.org/article/MED/34763085"
+    type: paper
+    lang: en
+    published: "2021-11-08"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要。"
+  - key: tw-aadc-2023
+    title: "Aromatic l-amino acid decarboxylase deficiency in Taiwan"
+    publisher: "JIMD Reports"
+    url: "https://europepmc.org/article/MED/37701332"
+    type: paper
+    lang: en
+    published: "2023-08-02"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要。"
+  - key: label-kebilidi
+    title: "openFDA：KEBILIDI 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22KEBILIDI%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-11-24"
+    accessed: "2026-12-25"
+    note: "美國 2024 年 11 月 13 日加速核准，見 https://www.fda.gov/vaccines-blood-biologics/kebilidi 。"
+  - key: label-sinemet
+    title: "openFDA：SINEMET 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22SINEMET%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-08-01"
+    accessed: "2026-12-25"
+  - key: fda-kebilidi
+    title: "KEBILIDI"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/vaccines-blood-biologics/kebilidi"
+    type: regulator
+    lang: en
+    published: "2024-12-13"
+    accessed: "2026-12-25"
+  - key: ema-upstaza
+    title: "Upstaza | European Medicines Agency"
+    publisher: "歐洲藥品管理局（EMA）"
+    url: "https://www.ema.europa.eu/en/medicines/human/EPAR/upstaza"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證，發證日 2024-04-25。"
+  - key: nhi-upstaza
+    title: "藥品給付規定 1.6.8 Eladocagene exuparvovec（Upstaza）（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/d/1.6.8"
+    type: law
+    lang: zh-TW
+    published: "2025-12-01"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: mohw-aadc
+    title: "守護最脆弱的生命 健保通過AADC基因療法新藥"
+    publisher: "衛生福利部中央健康保險署"
+    url: "https://www.mohw.gov.tw/cp-16-83566-1.html"
+    type: government
+    lang: zh-TW
+    published: "2025-08-21"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: gene-writer-14
+  checkedBy: gene-checker-d
+  checkedOn: "2026-12-25"
+  notes: "逐句比對來源；把「台大醫院團隊研發」改成衛福部寫的「參與研發」，補上美國核准日期的來源，健保條文與許可證核對無誤。"

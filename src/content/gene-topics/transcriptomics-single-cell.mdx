@@ -1,0 +1,404 @@
+---
+title: 轉錄體學與單細胞研究
+titleEn: Transcriptomics and single-cell biology
+part: field
+order: 12
+tagline: 同一套基因，每個細胞讀的頁數不一樣
+description: 神經細胞和皮膚細胞的 DNA 幾乎相同，差別在讀了哪些基因。轉錄體學把正在被讀的基因數出來，單細胞技術再細到一個一個細胞分開數。這一頁講怎麼做、已經看見什麼、醫院用到哪裡，以及哪些東西它看不到。
+keyFacts:
+  - label: 成人大腦分得出的細胞類群
+    value: 461 群
+    asOf: 2023-10
+    src: brain
+    basis: study
+    note: 再細分為 3,313 個亞群；來自 3 位捐贈者、300 多萬個細胞核
+  - label: GTEx 計畫分析的組織
+    value: 49 種
+    asOf: 2020-09
+    src: gtex
+    basis: study
+    note: 838 位過世捐贈者、15,201 份 RNA 定序樣本
+  - label: 人類細胞圖譜的成員
+    value: 3,900 多人
+    asOf: 2026-12
+    src: hca
+    basis: official
+    note: 來自 100 多個國家
+  - label: 10x Genomics 2026 年前三季營收
+    value: 4.53 億美元
+    asOf: '2026-09-30'
+    src: tenx-q3
+    basis: company
+    note: 販售單細胞與空間分析的儀器和試劑
+milestones:
+  - year: '1995'
+    text: 基因晶片發表，第一次示範同時測量 45 個植物基因的活動。
+    src:
+      - array1995
+  - year: '2008'
+    text: 用定序直接數 RNA 的方法（RNA-seq）用在小鼠組織，還能找到沒人登記過的轉錄片段。
+    src:
+      - rnaseq2008
+  - year: '2009'
+    text: 第一次對單一個小鼠胚胎細胞做完整的 RNA 定序。
+    src:
+      - sc2009
+  - year: '2015'
+    text: Drop-seq 把細胞一個個包進油裡的小水滴，一次分析 44,808 個小鼠視網膜細胞。
+    src:
+      - dropseq
+  - year: '2016'
+    text: 人類細胞圖譜（Human Cell Atlas）計畫成立，目標是登記人體所有的細胞種類。
+    src:
+      - hca
+  - year: '2018'
+    text: 21 個基因的活動量檢測，在上萬人參加的乳癌試驗裡證實能找出不必加化療的人。
+    src:
+      - tailorx
+  - year: '2025'
+    text: 亞洲免疫多樣性圖譜發表，涵蓋 5 個亞洲國家、619 位捐贈者。
+    src:
+      - aida
+  - year: '2026'
+    text: 人體多器官單細胞圖譜 Tabula Sapiens 2.0 發表，細胞數比第一版多一倍。
+    src:
+      - tabula2
+players:
+  - company: tenx-genomics
+    name: 10x Genomics
+    text: 販售單細胞與空間分析的儀器和試劑，2026 年前三季營收 4.53 億美元，其中 3.95 億來自要一直補買的耗材。
+    src:
+      - tenx-q3
+  - company: qiagen
+    name: QIAGEN
+    text: 2025 年 12 月完成收購單細胞公司 Parse Biosciences。Parse 的做法是分批混合、重複貼標籤，不需要專用儀器來包水滴。
+    src:
+      - qiagen-q4
+      - qiagen-parse
+  - company: abbott
+    name: 亞培（Abbott）
+    text: 2026 年 3 月併購 Exact Sciences，拿到乳癌的 21 基因檢測 Oncotype DX。
+    src:
+      - abbott-exact
+  - name: 人類細胞圖譜（HCA）
+    text: 國際合作計畫，第一版圖譜由 18 個器官與系統的地圖組成，肺、神經系統、眼睛等部分已經公開。
+    src:
+      - hca-about
+  - name: 陳與祖克柏基金會（CZ CELLxGENE）
+    text: 免費的單細胞資料平台，2025 年初的論文說已收錄超過 9,300 萬個細胞。
+    src:
+      - cellxgene
+  - name: 中央研究院細胞與組織影像轉譯核心設施
+    text: 提供單細胞與空間轉錄體的實驗服務，設備包括 BD Rhapsody 單細胞分析儀。
+    src:
+      - sinica-sc
+genes:
+  - cftr
+drugs: []
+conditions:
+  - breast-cancer
+related:
+  - single-cell-spatial
+  - functional-genomics
+  - proteomics-multiomics
+  - developmental-genetics
+  - molecular-genetics
+  - bioinformatics
+plates: []
+glossary:
+  - gene
+  - rna
+  - ngs
+  - protein
+sources:
+  - key: nhgri-tx
+    title: Transcriptome Fact Sheet
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/about-genomics/fact-sheets/Transcriptome-Fact-Sheet
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: array1995
+    title: Quantitative monitoring of gene expression patterns with a complementary DNA microarray
+    publisher: Science（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/7569999
+    type: paper
+    lang: en
+    published: 1995-10
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: rnaseq2008
+    title: Mapping and quantifying mammalian transcriptomes by RNA-Seq
+    publisher: Nature Methods（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/18516045
+    type: paper
+    lang: en
+    published: '2008-05-30'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: gtex
+    title: The GTEx Consortium atlas of genetic regulatory effects across human tissues
+    publisher: Science（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/32913098
+    type: paper
+    lang: en
+    published: 2020-09
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: sc2009
+    title: mRNA-Seq whole-transcriptome analysis of a single cell
+    publisher: Nature Methods（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/19349980
+    type: paper
+    lang: en
+    published: '2009-04-06'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: dropseq
+    title: Highly Parallel Genome-wide Expression Profiling of Individual Cells Using Nanoliter Droplets
+    publisher: Cell（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/26000488
+    type: paper
+    lang: en
+    published: 2015-05
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: tutorial
+    title: 'Current best practices in single-cell RNA-seq analysis: a tutorial'
+    publisher: Molecular Systems Biology
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6582955/
+    type: paper
+    lang: en
+    published: '2019-06-19'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取全文
+  - key: challenges
+    title: Eleven grand challenges in single-cell data science
+    publisher: Genome Biology
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7007675/
+    type: paper
+    lang: en
+    published: '2020-02-07'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取全文
+  - key: brain
+    title: Transcriptomic diversity of cell types across the adult human brain
+    publisher: Science（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/37824663
+    type: paper
+    lang: en
+    published: '2023-10-13'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: ionocyte
+    title: A revised airway epithelial hierarchy includes CFTR-expressing ionocytes
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/30069044
+    type: paper
+    lang: en
+    published: '2018-08-01'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: secretory
+    title: Secretory Cells Dominate Airway CFTR Expression and Function in Human Airway Superficial Epithelia
+    publisher: American Journal of Respiratory and Critical Care Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/33321047
+    type: paper
+    lang: en
+    published: '2021-05-01'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: aida
+    title: Asian diversity in human immune cells
+    publisher: Cell（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/40112801
+    type: paper
+    lang: en
+    published: '2025-03-19'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: tabula2
+    title: 'Tabula Sapiens 2.0: A comprehensive transcriptomic atlas of human cell types'
+    publisher: Cell（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/42685689
+    type: paper
+    lang: en
+    published: '2026-09-02'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: tailorx
+    title: Adjuvant Chemotherapy Guided by a 21-Gene Expression Assay in Breast Cancer
+    publisher: The New England Journal of Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/29860917
+    type: paper
+    lang: en
+    published: '2018-06-03'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: rna-dx
+    title: 'Bridging the functional gap by synergy of exome/genome and RNA sequencing: A systematic semi-quantitative review'
+    publisher: Genetics in Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/42417141
+    type: paper
+    lang: en
+    published: '2026-07-08'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: rna-dx-2017
+    title: Genetic diagnosis of Mendelian disorders via RNA sequencing
+    publisher: Nature Communications（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/28604674
+    type: paper
+    lang: en
+    published: '2017-06-12'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: msk
+    title: 'Medicalising the Human Cell Atlas for musculoskeletal disease: towards a translational roadmap'
+    publisher: Annals of the Rheumatic Diseases（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/42934004
+    type: paper
+    lang: en
+    published: '2026-10-26'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: velocity
+    title: RNA velocity of single cells
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/30089906
+    type: paper
+    lang: en
+    published: '2018-08-08'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: mrna-protein
+    title: On the Dependency of Cellular Protein Levels on mRNA Abundance
+    publisher: Cell（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/27104977
+    type: paper
+    lang: en
+    published: 2016-04
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: cellxgene
+    title: 'CZ CELLxGENE Discover: a single-cell data platform for scalable exploration, analysis and modeling of aggregated data'
+    publisher: Nucleic Acids Research（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/39607691
+    type: paper
+    lang: en
+    published: 2025-01
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: hca
+    title: Human Cell Atlas
+    publisher: Human Cell Atlas
+    url: https://www.humancellatlas.org/
+    type: association
+    lang: en
+    accessed: '2026-12-25'
+  - key: hca-about
+    title: About the Human Cell Atlas
+    publisher: Human Cell Atlas
+    url: https://www.humancellatlas.org/learn-more/about-the-human-cell-atlas/
+    type: association
+    lang: en
+    accessed: '2026-12-25'
+  - key: tenx-q3
+    title: 10x Genomics Reports Third Quarter 2026 Financial Results
+    publisher: 10x Genomics
+    url: https://investors.10xgenomics.com/news/news-details/2026/10x-Genomics-Reports-Third-Quarter-2026-Financial-Results/default.aspx
+    type: press-release
+    lang: en
+    published: '2026-11-05'
+    accessed: '2026-12-25'
+  - key: qiagen-q4
+    title: QIAGEN Q4 and FY 2025 Results Call Script
+    publisher: QIAGEN
+    url: https://s28.q4cdn.com/125951340/files/doc_financials/2025/q4/20260205_QIAGEN-Q4-FY-2025-RESULTS-TRANSCRIPT.pdf
+    type: ir-presentation
+    lang: en
+    published: '2026-02-05'
+    accessed: '2026-12-25'
+  - key: qiagen-parse
+    title: QIAGEN to acquire Parse Biosciences
+    publisher: QIAGEN
+    url: https://corporate.qiagen.com/English/newsroom/press-releases/press-release-details/2025/QIAGEN-to-acquire-Parse-Biosciences-expanding-its-Sample-technologies-portfolio-into-highly-scalable-single-cell-solutions/default.aspx
+    type: press-release
+    lang: en
+    published: '2025-11-04'
+    accessed: '2026-12-25'
+  - key: abbott-exact
+    title: Abbott Completes Acquisition of Exact Sciences
+    publisher: 亞培（Abbott）／PR Newswire
+    url: https://www.prnewswire.com/news-releases/abbott-completes-acquisition-of-exact-sciences-302722046.html
+    type: press-release
+    lang: en
+    published: '2026-03-23'
+    accessed: '2026-12-25'
+  - key: sinica-sc
+    title: 單細胞及空間組學分析平台
+    publisher: 中央研究院生醫轉譯研究中心細胞與組織影像轉譯核心設施
+    url: https://cti.biotrec.sinica.edu.tw/facility/List?bid=3
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: gene-writer-3
+  checkedBy: gene-topic-checker-7
+  checkedOn: "2026-12-25"
+  notes: 逐句對照來源；補上 2021 年人類呼吸道研究，更正 CFTR 主要來自離子細胞的舊說法，並更正亞洲圖譜細胞數與 RNA 定序增加的診斷率。
+---
+
+## 同一本書，每個細胞翻開的頁不同
+
+人體幾乎每個細胞都有同一套<Term id="gene">基因</Term>，可是神經細胞和肝細胞長得完全不一樣。差別在於它們使用的基因不同。<Cite k="nhgri-tx" />
+
+基因要發揮作用，得先抄成 <Term id="rna">RNA</Term>。一個細胞在某個時刻所有的 RNA，合起來叫轉錄體。把轉錄體讀出來、數清楚，就知道這個細胞正在用哪些基因、用得多還是少。<Cite k="nhgri-tx" />這就是轉錄體學。它和看 DNA 最大的不同是：DNA 大致不變，轉錄體會隨時間、部位和健康狀況改變。
+
+## 把 RNA 數出來
+
+早期的工具是基因晶片，1995 年第一次示範時，同時量了 45 個植物基因。<Cite k="array1995" />晶片只能量事先選好的基因。2008 年前後出現的 RNA 定序（RNA-seq）改成直接讀：把 RNA 打成小段，用<Term id="ngs">次世代定序</Term>讀出來，再數每個基因被讀到幾次。它量得到的範圍很寬，也能發現還沒登記過的片段。<Cite k="rnaseq2008" />
+
+傳統做法是把整塊組織磨碎一起量，得到的是所有細胞的平均值。用這個方法，美國的 GTEx 計畫分析了 838 位過世捐贈者的 49 種組織，發現幾乎每個基因的活動量，都會受到附近 DNA 差異的影響。<Cite k="gtex" />
+
+<Callout type="analogy" title="果汁和水果盤">
+把一籃水果全部打成果汁，喝一口知道大概有哪些水果，卻不知道每顆長什麼樣子，也喝不出混在裡面的一顆藍莓。單細胞技術像是把水果一顆一顆擺在盤子上。數量少的細胞，在平均值裡會被蓋過去，分開看才找得到。
+</Callout>
+
+## 單細胞定序怎麼做
+
+<FlowSteps title="一次單細胞 RNA 定序" steps={[{ title: "打散組織", detail: "用酵素把組織分解成一個個細胞" }, { title: "分開裝", detail: "每個細胞包進一顆小水滴，或放進一個小孔" }, { title: "貼條碼", detail: "同一個細胞的 RNA 都貼上相同的條碼" }, { title: "一起定序", detail: "混在一起讀，再靠條碼分回各個細胞" }, { title: "分群", detail: "電腦把用同一批基因的細胞歸在一起" }]} caption="依 Drop-seq 論文與單細胞分析教學論文整理" />
+
+條碼是關鍵。2015 年的 Drop-seq 用油裡的小水滴裝細胞，一次分析了 44,808 個小鼠視網膜細胞，分出 39 群。<Cite k="dropseq" />市面上常見的儀器商是<CompanyChip id="tenx-genomics" />，營收大多來自每次實驗都要用掉的耗材。<Cite k="tenx-q3" />
+
+打散組織會失去位置資訊，不知道誰原本住在誰旁邊。空間轉錄體就是為了補上這一塊，做法請看<TopicLink id="single-cell-spatial" />。
+
+## 已經看見什麼
+
+**細胞的種類比教科書多。** 研究人員從 3 位捐贈者的大腦取了 300 多萬個細胞核，分出 461 群、3,313 個亞群，連負責支援神經元的膠細胞，在不同腦區也不一樣。<Cite k="brain" />
+
+**找出治療該送到哪種細胞。** 囊狀纖維化症來自 <GeneLink id="cftr" /> 基因的變化。2018 年，研究人員逐一檢查小鼠氣管的細胞，發現一種以前不知道的稀有細胞，叫離子細胞，當時認為 CFTR 的 RNA 主要來自它。<Cite k="ionocyte" />2021 年另一組人改查人的大小呼吸道，結論不同：離子細胞單顆的量最高，但數量太少，整體主要靠分泌細胞。作者因此建議，治療要以分泌細胞為重點。<Cite k="secretory" />
+
+**補上亞洲人的資料。** 亞洲免疫多樣性圖譜分析了 5 個亞洲國家、619 位捐贈者血液裡的約 127 萬個免疫細胞。結果顯示，年齡、性別和亞洲內部的族群差異都會影響免疫細胞的組成，有些影響基因活動的變異在亞洲以外的資料裡很少見。<Cite k="aida" />
+
+這些地圖大多公開。人類細胞圖譜的第一版由 18 個器官和系統的地圖組成，肺、神經系統和眼睛等部分已經上線，其餘陸續加入。<Cite k="hca-about" />
+
+## 醫院裡用到哪裡
+
+**乳癌要不要加化療。** 有一種檢測量腫瘤裡 21 個基因的 RNA，算出復發分數。一項試驗讓 6,711 位分數落在中間的早期<ConditionLink id="breast-cancer" />病人隨機分組，她們都是荷爾蒙受體陽性、HER2 陰性，而且沒有轉移到腋下淋巴結。九年後，沒有復發或新癌症且仍存活的比例，只用荷爾蒙治療的是 83.3%，加上化療的是 84.3%，差別不大。例外是一部分 50 歲以下的人，加化療有些好處。<Cite k="tailorx" />
+
+**罕見疾病找原因。** 有些 DNA 變化會讓 RNA 剪接錯誤，單看 DNA 不一定認得出來。一篇 2026 年的回顧整理了 200 篇研究，DNA 定序沒有找到答案的人再加做 RNA 定序，靠確認原本存疑的變化多找到約 5.4%，靠發現新的變化再多約 3.3%。<Cite k="rna-dx" />較早的一項研究，48 位粒線體疾病病人裡，有 5 位是這樣找到原因的。<Cite k="rna-dx-2017" />
+
+單細胞技術目前主要還在研究室。2026 年一篇討論骨骼肌肉疾病的文章說得直接：細胞圖譜最大的期待，是變成醫師能拿來做決定的資訊，而這件事還在前面。<Cite k="msk" />
+
+## 它看不到的東西
+
+- **量到零，不代表沒有。** 單細胞資料裡有大量的零。有些基因真的沒在用，有些是量太少、技術沒抓到，兩種很難分。<Cite k="challenges" />
+- **裝錯的細胞。** 一顆水滴可能裝進兩個細胞，也可能是空的，細胞也可能已經破了，分析前要先挑掉。<Cite k="tutorial" />
+- **只是一張快照。** 取 RNA 時要先打破細胞，<Cite k="tutorial" />同一個細胞沒辦法隔天再量。研究人員改用推算，從還沒加工完的 RNA 估計細胞接下來幾小時的變化方向。<Cite k="velocity" />
+- **RNA 多，蛋白質不一定多。** 很多情況下，光看 RNA 的量推不出<Term id="protein">蛋白質</Term>的量。<Cite k="mrna-protein" />要看真正做事的分子，請接著看<TopicLink id="proteomics-multiomics" />。
+
+台灣的研究人員可以找核心設施代做。例如中央研究院在國家生技研究園區的平台，就提供單細胞和空間轉錄體的實驗服務。<Cite k="sinica-sc" />

@@ -1,0 +1,397 @@
+---
+title: 免疫遺傳學
+titleEn: Immunogenetics
+part: field
+order: 16
+tagline: 為什麼每個人的免疫系統都不一樣
+description: 免疫遺傳學研究基因怎麼讓身體分辨自己和外來的東西。這頁說明 HLA 是什麼、抗體的種類為什麼遠多於基因，以及這些差異怎麼影響移植、藥物過敏、自體免疫疾病和癌症治療，也看台灣的檢測給付與骨髓資料庫。
+keyFacts:
+  - label: 登記在案的 HLA 基因版本
+    value: 46,146 種
+    asOf: 2026-10
+    src: hla-stats
+    basis: official
+    note: IPD-IMGT/HLA 資料庫 3.66 版
+  - label: 一個人身上不同的初始 T 細胞
+    value: 至少 1 億種
+    asOf: 2026-07
+    src: tcr-diversity
+    basis: study
+    note: 依 T 細胞受體的序列計算，是估計的下限
+  - label: 台灣試驗中帶有 HLA-B*15:02 的人
+    value: 7.7%
+    asOf: 2011-03
+    src: cbz-trial
+    basis: study
+    note: 23 家醫院、4,877 位受試者
+  - label: 慈濟骨髓資料庫累積的捐贈者資料
+    value: 近 49 萬人
+    asOf: 2025-07
+    src: udn-tzuchi
+    basis: media
+milestones:
+  - year: "1976"
+    text: 利根川進證明 B 細胞在發育時會搬動自己的基因，組合出不同的抗體。
+    src: [nobel-1987]
+  - year: "1980"
+    text: Benacerraf、Dausset 和 Snell 因為發現決定組織相容性的基因，獲得諾貝爾獎。
+    src: [nobel-1980]
+  - year: "1996"
+    text: Doherty 和 Zinkernagel 因為解開免疫系統怎麼認出受病毒感染的細胞，獲得諾貝爾獎。
+    src: [nobel-1996]
+  - year: "2004"
+    text: 研究發現，漢人用癲癇藥 carbamazepine 引起的嚴重皮膚反應，和 HLA-B*15:02 高度相關。
+    src: [cbz-2004]
+  - year: 2010-06
+    text: 台灣健保開始給付用藥前的 HLA-B*15:02 檢測。
+    src: [mohw-2010]
+  - year: 2024-08
+    text: 美國加速核准 afamitresgene autoleucel，用於化療過、無法手術切除或已轉移的成人滑膜肉瘤；病人要先驗 HLA 版本。
+    src: [fda-tecelra]
+  - year: 2025-10
+    text: 諾貝爾獎頒給調節 T 細胞與 FOXP3 基因的發現者。
+    src: [nobel-2025]
+players:
+  - name: 慈濟骨髓幹細胞中心
+    text: 1993 年建立骨髓資料庫，2025 年完成第 7,000 例非親屬造血幹細胞捐贈。
+    src: [udn-tzuchi]
+  - name: 歐洲生物資訊研究所（EMBL-EBI）
+    text: 提供 IPD-IMGT/HLA 資料庫，收錄國際命名委員會認可的 HLA 序列。
+    src: [hla-home]
+  - name: 美國骨髓捐贈計畫（NMDP）
+    text: 經營美國的捐贈者登記庫，贊助放寬 HLA 配對條件的 ACCESS 試驗。
+    src: [gragert, access]
+  - name: Immunocore
+    text: 出資進行 tebentafusp 的三期試驗，這個藥只用在帶有 HLA-A*02:01 的病人。
+    src: [tebe]
+  - company: moderna
+    name: Moderna
+    text: 和默沙東合作，依每位病人的腫瘤突變製作 mRNA，訓練 T 細胞。
+    src: [interpath-topline]
+genes: [hla-a, hla-b, foxp3]
+drugs: [pembrolizumab]
+conditions: [uveal-melanoma, melanoma, soft-tissue-sarcoma]
+related: [pharmacogenomics, population-genetics, medical-genetics, car-t-engineering, mrna-technology, taiwan-genomics]
+plates: [immune-response]
+glossary: [immune-system, gene, protein, antibody, dna, side-effect, mrna, control-group, accelerated-approval]
+sources:
+  - key: hla-stats
+    title: "Statistics — Numbers of HLA Alleles"
+    publisher: IPD-IMGT/HLA Database（EMBL-EBI）
+    url: https://www.ebi.ac.uk/ipd/imgt/hla/about/statistics/
+    type: dataset
+    lang: en
+    published: "2026-10"
+    accessed: "2026-12-25"
+    note: 3.66 版（2026 年 10 月）；HLA 第一型 31,311 種、第二型 14,835 種
+  - key: hla-home
+    title: Welcome to IPD-IMGT/HLA
+    publisher: IPD-IMGT/HLA Database（EMBL-EBI）
+    url: https://www.ebi.ac.uk/ipd/imgt/hla/
+    type: dataset
+    lang: en
+    published: "2026-10"
+    accessed: "2026-12-25"
+  - key: nobel-1980
+    title: "Press release: The Nobel Prize in Physiology or Medicine 1980"
+    publisher: NobelPrize.org
+    url: https://www.nobelprize.org/prizes/medicine/1980/press-release/
+    type: other
+    lang: en
+    published: "1980-10-10"
+    accessed: "2026-12-25"
+  - key: nobel-1987
+    title: "Press release: The Nobel Prize in Physiology or Medicine 1987"
+    publisher: NobelPrize.org
+    url: https://www.nobelprize.org/prizes/medicine/1987/press-release/
+    type: other
+    lang: en
+    published: "1987"
+    accessed: "2026-12-25"
+  - key: nobel-1996
+    title: "Press release: The Nobel Prize in Physiology or Medicine 1996"
+    publisher: NobelPrize.org
+    url: https://www.nobelprize.org/prizes/medicine/1996/press-release/
+    type: other
+    lang: en
+    published: "1996"
+    accessed: "2026-12-25"
+  - key: nobel-2025
+    title: "Press release: The Nobel Prize in Physiology or Medicine 2025"
+    publisher: NobelPrize.org
+    url: https://www.nobelprize.org/prizes/medicine/2025/press-release/
+    type: other
+    lang: en
+    published: "2025-10-06"
+    accessed: "2026-12-25"
+  - key: medl-hlab
+    title: HLA-B gene
+    publisher: MedlinePlus Genetics（美國國家醫學圖書館）
+    url: https://medlineplus.gov/genetics/gene/hla-b/
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: medl-celiac
+    title: Celiac disease
+    publisher: MedlinePlus Genetics（美國國家醫學圖書館）
+    url: https://medlineplus.gov/genetics/condition/celiac-disease/
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: medl-bmt
+    title: Bone marrow transplant
+    publisher: MedlinePlus（美國國家醫學圖書館）
+    url: https://medlineplus.gov/ency/article/003009.htm
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: hla-b1501
+    title: A common allele of HLA is associated with asymptomatic SARS-CoV-2 infection
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/37468623
+    type: paper
+    lang: en
+    published: "2023-07-19"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: tcr-diversity
+    title: Diversity, Equality, and Inclusion in the naïve T Cell Receptor Repertoire
+    publisher: Immunological Reviews（Europe PMC）
+    url: https://europepmc.org/article/MED/42385225
+    type: paper
+    lang: en
+    published: "2026-07"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取全文
+  - key: tcr-germline
+    title: A multi-ethnic reference map of T cell receptor germline diversity reveals evidence of natural selection on alpha chain genes
+    publisher: Nature Communications（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/42251052
+    type: paper
+    lang: en
+    published: "2026-06-06"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: gragert
+    title: HLA match likelihoods for hematopoietic stem-cell grafts in the U.S. registry
+    publisher: The New England Journal of Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/25054717
+    type: paper
+    lang: en
+    published: "2014-07"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: access
+    title: Cyclophosphamide-Based Strategy Enables Safe Transplant From Broadly Mismatched Donors
+    publisher: The ASCO Post
+    url: https://ascopost.com/articles/2025/12-december/cyclophosphamide-based-strategy-enables-safe-transplant-from-broadly-mismatched-donors/
+    type: news
+    lang: en
+    published: "2025-12"
+    accessed: "2026-12-25"
+  - key: access-aabb
+    title: PBSC Transplants from Mismatched Unrelated Donors Show Outcomes Similar to Closer Matches
+    publisher: AABB
+    url: https://www.aabb.org/news-resources/news/article/2025/12/16/pbsc-transplants-from-mismatched-unrelated-donors-show-outcomes-similar-to-closer-matches
+    type: association
+    lang: en
+    published: "2025-12-16"
+    accessed: "2026-12-25"
+  - key: access-jco
+    title: Post-Transplant Cyclophosphamide-Based Graft-Versus-Host Disease Prophylaxis After Mismatched Unrelated Donor Peripheral Blood Stem Cell Transplantation
+    publisher: Journal of Clinical Oncology（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/40523209
+    type: paper
+    lang: en
+    published: "2025-06-16"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: primate-mhc
+    title: Ancient trans-species polymorphism at the Major Histocompatibility Complex in primates
+    publisher: eLife（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/40937493
+    type: paper
+    lang: en
+    published: "2025-09-12"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: cbz-2004
+    title: "Medical genetics: a marker for Stevens-Johnson syndrome"
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/15057820
+    type: paper
+    lang: en
+    published: "2004-04"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: cbz-trial
+    title: Carbamazepine-induced toxic effects and HLA-B*1502 screening in Taiwan
+    publisher: The New England Journal of Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/21428768
+    type: paper
+    lang: en
+    published: "2011-03"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: mohw-2010
+    title: 含Carbamazepine成分藥品的臨床效益仍高於風險，高危險族群宜進行HLA-B＊1502基因檢測
+    publisher: 衛生福利部
+    url: https://www.mohw.gov.tw/cp-3161-26506-1.html
+    type: government
+    lang: zh-TW
+    published: "2010-05-20"
+    accessed: "2026-12-25"
+  - key: mohw-2024
+    title: 「疹、破、痛、紅、腫、燒」—認識藥品過敏的前兆
+    publisher: 衛生福利部食品藥物管理署
+    url: https://www.mohw.gov.tw/cp-16-80885-1.html
+    type: government
+    lang: zh-TW
+    published: "2024-12-18"
+    accessed: "2026-12-25"
+  - key: as-review
+    title: "Mechanistic Insights from Human Studies in Axial Spondyloarthritis: A T Cell Story"
+    publisher: Current Rheumatology Reports（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/41784664
+    type: paper
+    lang: en
+    published: "2026-03-05"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: tebe
+    title: Overall Survival Benefit with Tebentafusp in Metastatic Uveal Melanoma
+    publisher: The New England Journal of Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/34551229
+    type: paper
+    lang: en
+    published: "2021-09"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: fda-tecelra
+    title: FDA grants accelerated approval to afamitresgene autoleucel for unresectable or metastatic synovial sarcoma
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-afamitresgene-autoleucel-unresectable-or-metastatic-synovial-sarcoma
+    type: regulator
+    lang: en
+    published: "2024-08-02"
+    accessed: "2026-12-25"
+  - key: tfda-licences
+    title: 藥品許可證資料集
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    accessed: "2026-12-25"
+    note: 以英文成分名查詢，沒有 tebentafusp 與 afamitresgene autoleucel 的許可證
+  - key: interpath-topline
+    title: INTerpath-001 Trial of mRNA-Based Individualized Neoantigen Therapy Meets Primary and Key Secondary Endpoints in Patients With High-Risk Resected Melanoma
+    publisher: The ASCO Post
+    url: https://ascopost.com/articles/2026/08-august/interpath-001-trial-of-mrna-based-individualized-neoantigen-therapy-meets-primary-and-key-secondary-endpoints-in-patients-with-high-risk-resected-melanoma/
+    type: news
+    lang: en
+    published: "2026-08-21"
+    accessed: "2026-12-25"
+  - key: interpath-esmo
+    title: Adjuvant Intismeran Autogene Plus Pembrolizumab Improves RFS and DMFS in Melanoma
+    publisher: OncLive
+    url: https://www.onclive.com/view/adjuvant-intismeran-autogene-plus-pembrolizumab-improves-rfs-and-dmfs-in-melanoma
+    type: news
+    lang: en
+    published: "2026-10-24"
+    accessed: "2026-12-25"
+  - key: nexz-hla
+    title: "HLA-C*05:01 is Significantly Associated with Transaminase Elevations Following Dosing with Nexiguran Ziclumeran: An Opportunity for Precision Medicine"
+    publisher: Journal of the American College of Cardiology（Europe PMC 書目）
+    url: https://europepmc.org/article/MED/43219019
+    type: paper
+    lang: en
+    published: "2026-12-07"
+    accessed: "2026-12-25"
+    note: 沒有公開摘要，只引用標題所述的結論
+  - key: udn-tzuchi
+    title: 圖表看時事／慈濟骨髓資料庫32年累積49萬捐贈者 圖解幹細胞用途、成功移植案例
+    publisher: 聯合新聞網
+    url: https://udn.com/news/story/6904/8943257
+    type: news
+    lang: zh-TW
+    published: "2025-08-16"
+    accessed: "2026-12-25"
+  - key: cna-tzuchi
+    title: 從0到7000的髓緣之愛 從台灣到全球的生命奇蹟
+    publisher: 中央社訊息平台（花蓮慈濟醫院新聞稿）
+    url: https://www.cna.com.tw/postwrite/chi/409644
+    type: press-release
+    lang: zh-TW
+    published: "2025-08-14"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: gene-writer-4
+  checkedBy: gene-topic-checker-6
+  checkedOn: '2026-12-25'
+  notes: 逐條核對 30 個來源與食藥署許可證檔；補上健保檢測說明的日期、兩種癌症療法的適用病人與查證日期、高風險黑色素瘤試驗的分組寫法，刪去來源沒有寫的「第一種」。nexiguran ziclumeran 的論文只讀到標題。
+---
+
+## 先說結論
+
+同一種病毒，有人發燒一週，有人沒感覺。同一顆藥，多數人沒事，少數人起了要命的皮膚反應。這些差別有一部分寫在<Term id="immune-system">免疫系統</Term>的<Term id="gene">基因</Term>裡。免疫遺傳學研究的，就是這些基因怎麼讓身體分辨自己和外來的東西。<Cite k="medl-hlab" />
+
+其中最重要的一組叫 HLA，位在第六號染色體的一小段。1980 年，科學家認得的版本加起來大約六十多種，兩個沒有血緣的人就已經很難剛好全部一樣。<Cite k="nobel-1980" />到 2026 年 10 月，登記在案的版本有 46,146 種。<Cite k="hla-stats" />
+
+## HLA：細胞門口的展示架
+
+幾乎每個細胞的表面都有 HLA <Term id="protein">蛋白質</Term>。它把細胞裡面的蛋白質碎片端到外面，讓免疫細胞檢查。碎片是自己的，就沒事；是病毒的，這個細胞就會被要求自我毀滅。<Cite k="medl-hlab" />
+
+<Callout type="analogy" title="像店門口的展示架">
+每家店都要把店裡的貨擺一點在門口。巡邏的人看到平常的貨就走過去，看到可疑的貨就把店關掉。HLA 就是那個架子。每個人的架子形狀不同，放得上去的東西也不同，所以同一種病毒，有些人的架子把它擺得很清楚，有些人的架子擺不好。
+</Callout>
+
+T 細胞要同時認出「外來的碎片」和「自己的 HLA」，才會動手。這個原則的發現者得到 1996 年的諾貝爾獎。<Cite k="nobel-1996" />
+
+架子不同，結果就不同。一項研究發現，帶有 HLA-B\*15:01 的人感染新冠病毒，比較常完全沒有症狀。他們有些 T 細胞以前遇過普通感冒的冠狀病毒，剛好也認得新冠病毒上很像的一段。<Cite k="hla-b1501" />
+
+版本多是好事，它讓免疫系統能對付各式各樣的外來病原。<Cite k="medl-hlab" />有些版本的家族非常古老，人類和其他靈長類動物身上都找得到。<Cite k="primate-mhc" />
+
+## 基因有限，怎麼做出上億種武器
+
+身體能做出的<Term id="antibody">抗體</Term>種類，遠多於基因的數目。答案是洗牌。以抗體的長鏈為例，B 細胞長大時會從三群基因片段（稱為 V、D、J）各抽一個，把中間的 <Term id="dna">DNA</Term> 剪掉，接成一個新的基因。每個 B 細胞抽到的組合不同，做的抗體也不同。<Cite k="nobel-1987" />
+
+T 細胞的受體也是這樣洗出來的。2026 年的一篇回顧估計，一個人身上至少有一億種不同的初始 T 細胞。<Cite k="tcr-diversity" />
+
+隨機洗牌有代價：有些細胞會認錯人，攻擊自己。身體有一種專門踩煞車的細胞，叫調節 T 細胞，由 <GeneLink id="foxp3">FOXP3</GeneLink> 基因控制。這個基因壞掉的人，會得到一種嚴重的自體免疫疾病 IPEX。<Cite k="nobel-2025" />
+
+## 和醫療的關係
+
+### 移植要配對
+
+骨髓移植配的就是這組基因。兄弟姊妹最可能適合，找不到就要靠志願者的登記庫。<Cite k="medl-bmt" />機會並不平均：2014 年用美國登記庫做的估計，歐洲裔白人有 75% 找得到最理想的捐贈者，中南美洲黑人後裔只有 16%。不過多數病人仍找得到堪用的捐贈者。<Cite k="gragert" />
+
+條件正在放寬。傳統上最理想的非親屬捐贈者，八個 HLA 指標要全部相同。<Cite k="access-aabb" />ACCESS 試驗讓 268 位成人接受配得不完全的移植，移植後用一種化療藥壓住捐贈者細胞的攻擊。對到七個指標的人，一年存活率 79%；只對到四到六個的人，是 86%。捐贈者的細胞反過來攻擊病人的急性反應（二到四級），分別發生在 39% 和 34% 的人身上。<Cite k="access" />這是沒有隨機分組的二期試驗，<Cite k="access-jco" />不能解讀成配得越差越好，只能說差距沒有想像中大。
+
+### 用藥前先驗
+
+有些藥會讓特定 HLA 版本的人發生嚴重的皮膚<Term id="side-effect">副作用</Term>，最有名的是癲癇藥 carbamazepine 和 <GeneLink id="hla-b">HLA-B</GeneLink>\*15:02。<Cite k="cbz-2004" />台灣 23 家醫院找來 4,877 人先驗基因，7.7% 帶有這個版本，請他們不要用這個藥。其餘的人用藥後，沒有人發生這種反應；依過去的發生率，本來會有大約 10 人。<Cite k="cbz-trial" />
+
+依食藥署 2024 年 12 月的說明，台灣健保各給付終身一次的檢測：用 carbamazepine 的人驗 HLA-B\*15:02，用降尿酸藥 allopurinol 的人驗 HLA-B\*58:01。<Cite k="mohw-2024" />更多例子見<TopicLink id="pharmacogenomics" />。
+
+### 帶有風險版本，多半不會生病
+
+HLA-B27 和僵直性脊椎炎關係很深，但帶有它的人只有 1% 到 5% 發病。<Cite k="medl-hlab" />乳糜瀉也一樣：約三成的人帶有相關版本，其中只有 3% 得病。<Cite k="medl-celiac" />驗到這些版本，不等於得病。
+
+### 癌症治療挑人
+
+T 細胞只認特定架子上的碎片，所以有些新藥只能用在特定 HLA 的人。Tebentafusp 用於轉移的<ConditionLink id="uveal-melanoma">眼球黑色素瘤</ConditionLink>，病人要帶有 <GeneLink id="hla-a">HLA-A</GeneLink>\*02:01。三期試驗 378 人，用藥組一年存活率 73%，<Term id="control-group">對照組</Term>由醫師從另外三種藥選一種，是 59%；常見副作用是皮疹、發燒和搔癢。<Cite k="tebe" />用於成人滑膜肉瘤的 afamitresgene autoleucel 也有類似限制。美國是依 44 名病人中 43.2% 腫瘤縮小的結果，給予<Term id="accelerated-approval">加速核准</Term>。<Cite k="fda-tecelra" />到 2026 年 12 月，兩種在台灣都查不到許可證。<Cite k="tfda-licences" />
+
+另一種做法是替每個人量身訂做。Intismeran 先讀出病人腫瘤的突變，再做成 <Term id="mrna">mRNA</Term>，讓身體自己端出這些碎片。<Cite k="interpath-topline" />三期試驗有 1,137 位手術後、復發風險高的<ConditionLink id="melanoma">黑色素瘤</ConditionLink>病人（第 IIB 到 IV 期）。只用 <DrugChip id="pembrolizumab" /> 的人，兩年時存活且沒有復發的占 70.0%；再加上 intismeran 的占 82.2%。第三級以上的不良事件分別是 20.3% 和 23.6%。整體存活率還看不出差別。<Cite k="interpath-esmo" />它目前仍是試驗中的治療。
+
+## 還不知道什麼
+
+- **為什麼多數帶有 HLA-B27 的人沒事？** 近年在病人發炎的關節裡，找到一群特定的 T 細胞，同時認得細菌和自己的碎片。針對這群細胞的藥也開始有初步效果。<Cite k="as-review" />
+- **其他免疫基因差多少？** T 細胞受體的基因很難讀，2026 年才有研究用 2,719 人的長片段定序，畫出比較完整的地圖。<Cite k="tcr-germline" />
+- **新療法會碰到誰的免疫系統？** 2026 年 12 月有論文指出，一種體內 CRISPR 藥用藥後肝指數上升，和 HLA-C\*05:01 有關。<Cite k="nexz-hla" />以後的新藥，可能也要先看免疫基因。
+
+## 台灣的情況
+
+慈濟在 1993 年成立骨髓資料庫，到 2025 年 7 月累積近 49 萬人的資料。<Cite k="udn-tzuchi" />健保署長在同年 8 月表示，前一年約有 1,300 人接受骨髓或周邊血幹細胞移植，平均每人的費用約一百多萬元。<Cite k="cna-tzuchi" />

@@ -1,0 +1,170 @@
+symbol: AR
+nameEn: "androgen receptor"
+nameZh: "雄性素受體基因"
+aliases: ["NR3C4", "DHTR", "SBMA"]
+hgnc: "HGNC:644"
+location: Xq12
+product: "雄性素受體"
+aminoAcids: 920
+group: cancer
+oneLiner: "接收睪固酮訊號、再去開關其他基因的蛋白質"
+does:
+  text: "睪固酮這類雄性素進入細胞後，要靠 AR 做的受體接住，再一起抓上 DNA，把某些基因打開或關掉。男性在出生前和青春期的性別發育靠它；毛髮生長和性慾，則是男女都用得到。這個基因在 X 染色體上，男性只有一份，壞了就沒有備份。"
+  src: [ml-ar]
+changes:
+  text: "變化的方式決定結果。受體失靈，身體聽不見雄性素，影響性別發育。基因裡有一段 CAG 三個字母不斷重複，一般人不到 10 次到約 36 次；再拉長，男性成年後會慢慢失去運動神經細胞。攝護腺癌則是反過來利用它：癌細胞靠受體生長，治療後還可能改造受體來抗藥。"
+  src: [ml-ar, arv7]
+conditions:
+  - condition: prostate-cancer
+    name: 攝護腺癌
+    text: "攝護腺癌早期要靠雄性素才能生長，所以治療的主軸是降低雄性素，或擋住它的受體。多數腫瘤最後會變得不受控制，在雄性素極低時也繼續長。"
+    src: [nci-hormone]
+  - name: 甘迺迪氏症（脊髓延髓性肌肉萎縮症）
+    text: "CAG 重複太長造成，男性發病，手腳和吞嚥的肌肉逐年無力萎縮，也常有乳房變大和生育力下降。"
+    src: [gr-sbma, ml-ar]
+  - name: 雄性素不敏感症候群
+    text: "染色體是 46,XY，但身體對雄性素沒有反應或反應弱。完全型的外觀是女性；部分型和輕微型介於兩者之間，或外觀為男性。"
+    src: [gr-ais]
+  - condition: androgenetic-alopecia
+    name: 雄性禿
+    text: "AR 的某些變異和較高的風險有關，尤其是很早就掉髮的男性。確切的原因還不清楚。"
+    src: [ml-ar]
+medicines:
+  - drug: enzalutamide
+    name: enzalutamide
+    text: "擋住受體的口服藥。台灣核准用於好幾種階段的攝護腺癌，包括已轉移的，以及壓低雄性素後仍惡化的。"
+    src: [tfda]
+  - name: apalutamide、darolutamide
+    text: "同一類的藥，台灣都核准用於轉移性、對雄性素去除治療仍有反應的攝護腺癌，以及還沒轉移、但壓低雄性素後仍惡化（去勢抗性）的攝護腺癌。"
+    src: [tfda]
+  - name: BMS-986365（試驗中）
+    text: "不只擋住受體，還把它分解掉，想克服抗藥。三期試驗收 960 位去勢治療和一種新型荷爾蒙藥都失效的轉移性攝護腺癌病人，台灣有試驗點，主要結果預計 2027 年才有。"
+    src: [recharge, ct-bms]
+  - name: leuprorelin 用於甘迺迪氏症
+    text: "降低雄性素，減少異常受體堆積。日本核准用於這個病的吞嚥困難，但兩項關鍵隨機試驗在 48 週時都沒有證明功能改善，較長期的觀察研究才看到退化變慢。常見熱潮紅和骨密度下降。台灣的許可證沒有這項用途。"
+    src: [sbma-review, tfda]
+  - name: 外用 clascoterone
+    text: "塗在頭皮上的受體阻斷劑。1,465 人參加的兩項雄性禿三期試驗已完成，藥廠說頭髮數量增加得比安慰劑多、安全性相近，計畫 2027 年向美國申請。台灣沒有許可證。"
+    src: [gen-cosmo, tfda]
+testing:
+  text: "懷疑甘迺迪氏症時，抽血數 CAG 重複幾次，超過 35 次就能確診；懷疑雄性素不敏感，則是讀整個基因。攝護腺癌方面，有研究在血裡的癌細胞找到一種缺角的受體 AR-V7，62 人的研究中，帶有它的人用 enzalutamide 或 abiraterone 後，攝護腺特異抗原（PSA）都沒有明顯下降，但這項研究規模很小。"
+  src: [gr-sbma, gr-ais, arv7]
+taiwan:
+  text: "甘迺迪氏症是公告的罕見疾病，2000 年以來累計通報 156 人，其中 22 人已過世（個案統計到 2026 年 10 月）。攝護腺癌方面，健保規定 abiraterone、apalutamide、darolutamide、enzalutamide 這幾種新型荷爾蒙藥，一輩子只給付其中一種，除非嚴重不耐受，不能互換。"
+  src: [hpa-rare, nhi-enza]
+story:
+  text: "1991 年，賓州大學的團隊注意到甘迺迪氏症的病人可能有對雄性素反應不良的跡象，便去查 AR。35 位沒有血緣關係的病人，基因裡的 CAG 重複全都變長了，75 位對照者一個都沒有。他們再追 15 個家族，變長的重複總是跟著疾病一起往下傳。不是換掉一個字母，而是同樣三個字母「口吃」太多次，也會致病。"
+  src: [laspada-1991]
+sources:
+  - key: ml-ar
+    title: "AR gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/ar/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: arv7
+    title: "AR-V7 and resistance to enzalutamide and abiraterone in prostate cancer"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/25184630/"
+    type: paper
+    lang: en
+    published: "2014-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nci-hormone
+    title: "Hormone Therapy for Prostate Cancer Fact Sheet"
+    publisher: "美國國家癌症研究所（NCI）"
+    url: "https://www.cancer.gov/types/prostate/prostate-hormone-therapy-fact-sheet"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: gr-sbma
+    title: "Spinal and Bulbar Muscular Atrophy"
+    publisher: "GeneReviews（University of Washington）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20301508/"
+    type: paper
+    lang: en
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 上的章節摘要。"
+  - key: gr-ais
+    title: "Androgen Insensitivity Syndrome"
+    publisher: "GeneReviews（University of Washington）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20301602/"
+    type: paper
+    lang: en
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 上的章節摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: recharge
+    title: "rechARge: a randomized phase III trial of the androgen receptor ligand-directed degrader, BMS-986365, vs investigator's choice in patients with mCRPC"
+    publisher: "Future Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40455815/"
+    type: paper
+    lang: en
+    published: "2025-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ct-bms
+    title: "A Study to Compare the Efficacy and Safety of BMS-986365 Versus the Investigator's Choice of Therapy in Participants With Metastatic Castration-resistant Prostate Cancer（NCT06764485）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06764485"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+    note: "以 ClinicalTrials.gov 官方 API 讀取。"
+  - key: sbma-review
+    title: "Leuprorelin Acetate for Spinal and Bulbar Muscular Atrophy: A Systematic Review of Clinical Efficacy, Long-Term Outcomes, and Safety Considerations"
+    publisher: "Muscle & Nerve"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42992452/"
+    type: paper
+    lang: en
+    published: "2026-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: gen-cosmo
+    title: "Cosmo Pharma Eyes 2027 NDA for Baldness Candidate After Positive Phase III 12-Month Data"
+    publisher: "Genetic Engineering & Biotechnology News"
+    url: "https://www.genengnews.com/topics/translational-medicine/cosmo-pharma-eyes-2027-nda-for-baldness-candidate-after-positive-phase-iii-12-month-data/"
+    type: news
+    lang: en
+    published: "2026-04-21"
+    accessed: "2026-12-25"
+  - key: hpa-rare
+    title: "115 年 10 月罕見疾病通報個案統計表"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531"
+    type: government
+    lang: zh-TW
+    published: "2026-11"
+    accessed: "2026-12-25"
+    note: "個案數累計自 2000 年 2 月至 2026-10-31，死亡數至 2026-06-30；見神經系統類第 09、17 項。"
+  - key: nhi-enza
+    title: "藥品給付規定 9.54 Enzalutamide（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.54"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: laspada-1991
+    title: "Androgen receptor gene mutations in X-linked spinal and bulbar muscular atrophy"
+    publisher: "Nature"
+    url: "https://pubmed.ncbi.nlm.nih.gov/2062380/"
+    type: paper
+    lang: en
+    published: "1991-07"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-12, checkedBy: gene-checker-c, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔、健保條文與罕見疾病統計表；更正 apalutamide 與 darolutamide 的台灣適應症、AR-V7 研究的指標與發現故事的說法。" }

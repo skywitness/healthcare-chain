@@ -1,0 +1,176 @@
+symbol: CFTR
+nameEn: CF transmembrane conductance regulator
+nameZh: 囊狀纖維化穿膜傳導調節因子基因
+aliases:
+  - ABCC7
+  - CF
+  - MRP7
+hgnc: HGNC:1884
+location: 7q31.2
+product: CFTR 氯離子通道蛋白
+aminoAcids: 1480
+group: inherited
+oneLiner: 細胞膜上的鹽分閘門，讓黏液保持稀薄好流動
+does:
+  text: CFTR 是細胞膜上的一道閘門，讓氯離子進出。氯離子走到哪裡，水就跟到哪裡，黏液因此保持稀薄，能潤滑和保護呼吸道、腸胃道和生殖道。製造汗水、唾液、眼淚和消化液的細胞也用到它。
+  src:
+    - ml-cftr
+changes:
+  text: 兩份都出錯時，閘門太少或打不開，黏液變得又濃又黏，堵住肺和胰臟的管道。已知的致病變異超過 1,000 種，最常見的 F508del 少了一個胺基酸，蛋白質做出來沒多久就被分解，到不了細胞膜。只有一份出錯的人是帶因者，不會得囊狀纖維化症。
+  src:
+    - ml-cftr
+    - mc-cf
+conditions:
+  - condition: cystic-fibrosis
+    name: 囊狀纖維化症
+    text: 全身性的隱性遺傳病，影響肺、胰臟、肝膽、腸和汗腺，肺病是主要的死因。用 CFTR 調節劑治療後，住院和換肺都明顯減少。
+    src:
+      - gr-cf
+  - name: 先天性雙側輸精管缺失
+    text: 輸精管在出生前就被黏液堵住而退化，造成男性不孕。病人的變異多半比較輕，身體其他地方可能都正常。
+    src:
+      - ml-cftr
+  - condition: bronchiectasis
+    name: 支氣管擴張症
+    text: CFTR 變異可能是其中一部分病人的背景因素，但還要加上其他基因和環境的影響。
+    src:
+      - ml-cftr
+  - condition: pancreatitis
+    name: 胰臟炎
+    text: 有些反覆發作、找不到原因的胰臟炎病人帶有 CFTR 變異。它是風險因子，不是唯一的原因。
+    src:
+      - ml-cftr
+medicines:
+  - drug: elexacaftor-tezacaftor-ivacaftor
+    name: 三合一調節劑（Trikafta）
+    text: 兩個成分幫蛋白質折好、送到細胞膜，一個讓閘門開久一點。在 403 名 12 歲以上病人的三期試驗中，24 週期間肺功能比安慰劑組多 14.3 個百分點；美國仿單有嚴重肝損傷的加框警語。它修的是蛋白質，不是基因。台灣未核准。
+    src:
+      - label-tri
+      - tfda
+  - name: vanzacaftor 三合一（Alyftrek）
+    text: 同一家公司的下一代藥。美國 2024 年 12 月、歐盟 2025 年 6 月核准，歐盟用於 6 歲以上、至少有一個變異還能做出蛋白質的病人。台灣未核准。
+    src:
+      - fda-aly
+      - ema-aly
+      - tfda
+  - name: 吸入式 mRNA 與基因治療
+    text: 主要給不能用調節劑的病人。ReCode 和 Arcturus 的吸入式 mRNA、4D Molecular 的 AAV 基因治療都還在二期試驗。百靈佳殷格翰的基因治療試驗只收了 5 人，已經提前終止。
+    src:
+      - ct-list
+testing:
+  text: 確診要兩種證據：典型症狀、家族史或新生兒篩檢異常，加上汗水氯離子過高或找到兩份致病變異。歐美的篩檢套組是照白人常見的變異設計，對華人很容易漏掉，一項中國研究發現只涵蓋四成的致病變異。
+  src:
+    - gr-cf
+    - cf-cn
+taiwan:
+  text: 到 2026 年 10 月底，台灣累計通報 25 名病人。華人的盛行率估計約每 12 萬 8,000 人有 1 人，遠低於美國白人新生兒的每 2,500 到 3,500 人有 1 人，變異種類也不同，直接搬用國外的檢測套組會漏掉不少人。
+  src:
+    - hpa
+    - cf-cn
+    - mc-cf
+story:
+  text: 1989 年，徐立之（Lap-Chee Tsui）等人在第 7 號染色體找到這個基因，發現約 70% 的致病變異都是同一種：少了三個 DNA 字母，剛好少掉一個胺基酸。其餘三成則是五花八門的變異。2012 年 1 月，直接作用在 CFTR 蛋白上的藥 ivacaftor 在美國核准，離找到基因已經 22 年。
+  src:
+    - kerem
+    - fda-kal
+molecule: cftr
+sources:
+  - key: ml-cftr
+    title: MedlinePlus Genetics：CFTR 基因
+    publisher: 美國國家醫學圖書館（NLM）
+    url: https://medlineplus.gov/genetics/gene/cftr/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mc-cf
+    title: MedlinePlus Genetics：Cystic fibrosis
+    publisher: 美國國家醫學圖書館（NLM）
+    url: https://medlineplus.gov/genetics/condition/cystic-fibrosis/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: gr-cf
+    title: GeneReviews：Cystic Fibrosis（摘要）
+    publisher: GeneReviews（Europe PMC 收錄）
+    url: https://europepmc.org/article/MED/20301428
+    type: paper
+    lang: en
+    published: '2026-10-01'
+    accessed: '2026-12-25'
+  - key: label-tri
+    title: openFDA：Trikafta（elexacaftor／tezacaftor／ivacaftor） 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22TRIKAFTA%22&limit=1
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+    note: 以成分英文名查詢，資料下載於 2026-12-22
+  - key: fda-aly
+    title: openFDA：Alyftrek 核准紀錄（NDA218730）
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA218730%22&limit=1
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: ema-aly
+    title: Alyftrek EPAR
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/medicines/human/EPAR/alyftrek
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: ct-list
+    title: ClinicalTrials.gov：囊狀纖維化症的 mRNA 與基因治療試驗查詢
+    publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+    url: https://clinicaltrials.gov/search?cond=cystic%20fibrosis&term=mRNA%20OR%20gene%20therapy%20OR%20AAV
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+    note: 查詢日 2026-12-25；NCT06237335、NCT06747858、NCT05248230、NCT06515002
+  - key: cf-cn
+    title: Systematic estimation of cystic fibrosis prevalence in Chinese and genetic spectrum comparison to Caucasians
+    publisher: Orphanet Journal of Rare Diseases
+    url: https://europepmc.org/article/MED/35313924
+    type: paper
+    lang: en
+    published: '2022-03-21'
+    accessed: '2026-12-25'
+  - key: hpa
+    title: 115 年 10 月罕見疾病通報個案統計表
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531
+    type: government
+    lang: zh-TW
+    published: '2026-11-30'
+    accessed: '2026-12-25'
+    note: 個案數是 2000 年 2 月以來的累計，到 2026-10-31，沒有扣除死亡者
+  - key: kerem
+    title: 'Identification of the cystic fibrosis gene: genetic analysis'
+    publisher: Science
+    url: https://europepmc.org/article/MED/2570460
+    type: paper
+    lang: en
+    published: 1989-09
+    accessed: '2026-12-25'
+  - key: fda-kal
+    title: openFDA：Kalydeco 核准紀錄（NDA203188）
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA203188%22&limit=1
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: gene-writer-13
+  checkedBy: gene-checker-d
+  checkedOn: "2026-12-25"
+  notes: "逐句比對來源；通報數核對國健署統計表原檔，試驗狀態核對 ClinicalTrials.gov；刪去來源沒有的「第一個」「用藥經驗」等說法，補上試驗年齡。"

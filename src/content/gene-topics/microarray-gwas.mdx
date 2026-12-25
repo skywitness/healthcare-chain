@@ -1,0 +1,346 @@
+---
+title: 基因晶片與全基因體關聯研究
+titleEn: Microarrays and GWAS
+part: tech
+order: 24
+tagline: 不讀整本書，只檢查幾十萬個最常不一樣的地方
+description: 基因晶片一次檢查幾十萬個事先選好的位置，便宜，適合大量的人。這頁說明晶片怎麼讀、怎麼用它找疾病基因、一個統計訊號怎麼變成治療，以及為什麼用它找罕見突變常常出錯。
+keyFacts:
+  - label: GWAS 目錄收錄的關聯
+    value: 約 121 萬筆
+    asOf: "2026-12-08"
+    src: gwas-catalog
+    basis: official
+    note: 來自 7,931 篇論文；同一個位置可能重複出現
+  - label: 晶片說「有」的極罕見變異，定序確認是真的
+    value: 16%
+    asOf: "2021-02-15"
+    src: snp-chip-bmj
+    basis: study
+    note: 頻率低於 10 萬分之一的變異；常見變異則超過 99% 正確
+  - label: 台灣精準醫療計畫招募人數
+    value: 565,390 人
+    asOf: "2025-10-15"
+    src: tpmi
+    basis: study
+    note: 用為漢人設計的晶片
+  - label: 晶片找出兒童發展遲緩等問題的原因
+    value: 15%–20%
+    asOf: 2010-05
+    src: cma-2010
+    basis: study
+    note: 整理 33 項研究、21,698 名病人；傳統染色體檢查約 3%
+milestones:
+  - year: "1995"
+    text: 研究者發表用玻璃片做的晶片，一次量阿拉伯芥 45 個基因的活動。
+    src: [schena-1995]
+  - year: "2005"
+    text: 只用 96 名病人和 50 名對照，找到和老年性黃斑部病變密切相關的基因 CFH。
+    src: [klein-2005]
+  - year: "2007"
+    text: 英國用晶片比對七種常見疾病，每種約 2,000 名病人，找到 24 個訊號。
+    src: [wtccc-2007]
+  - year: "2008"
+    text: 薩丁尼亞島 4,305 人的研究發現，BCL11A 和胎兒型血紅素的多寡有關。
+    src: [bcl11a-2008]
+  - year: "2010"
+    text: 專家共識建議，用晶片取代傳統染色體檢查，作為發展遲緩兒童的第一線檢驗。
+    src: [cma-2010]
+  - year: 2023-12
+    text: 美國核准 Casgevy 用於 12 歲以上、反覆發生血管阻塞危象的鐮刀型貧血病人；它剪的正是控制 BCL11A 的一段 DNA。
+    src: [fda-casgevy, frangoul-2021]
+  - year: 2025-08
+    text: 英國生物資料庫完成 490,640 人的全基因體定序，找到的變異是晶片推估的 18.8 倍。
+    src: [ukb-wgs]
+  - year: 2025-10
+    text: 台灣精準醫療計畫發表兩篇論文，建立 105 種疾病的風險模型。
+    src: [cna-tpmi, tpmi]
+players:
+  - company: illumina
+    name: 因美納（Illumina）
+    text: 用塗上探針的微小矽珠做晶片，一片可檢查一個人幾十萬到幾百萬個位置。
+    src: [illumina-array]
+  - company: thermo-fisher
+    name: 賽默飛
+    text: 台灣精準醫療計畫的兩代客製晶片，用的是它的 Axiom 平台。
+    src: [tpmi]
+  - name: 中央研究院
+    text: 主持台灣精準醫療計畫，和全台 16 家醫學中心合作。
+    src: [tpmi]
+  - name: GWAS 目錄（EMBL-EBI 與 NHGRI）
+    text: 歐洲和美國的公共機構一起維護，免費收錄全球已發表的關聯研究。
+    src: [gwas-about]
+  - company: welgene
+    name: 威健生技
+    text: 台灣的晶片實驗服務公司，使用安捷倫的晶片。
+    src: [welgene-array]
+  - company: gga
+    name: 訊聯基因
+    text: 提供 SNP 羊水晶片等產前檢測。
+    src: [gga]
+genes: [bcl11a, brca1, brca2, hbb]
+drugs: [exagamglogene-autotemcel]
+conditions: [macular-degeneration, sickle-cell-disease, thalassemia]
+related: [quantitative-genetics, sanger-short-read, panel-exome-genome, crispr-cas, taiwan-genomics, consumer-genetic-tests]
+plates: []
+glossary: [dna, sequencing, mutation, gene, false-positive, gene-editing, p-value]
+sources:
+  - key: nhgri-array
+    title: DNA Microarray Technology Fact Sheet
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/about-genomics/fact-sheets/DNA-Microarray-Technology
+    type: government
+    lang: en
+    published: "2020-08-15"
+    accessed: "2026-12-25"
+  - key: illumina-array
+    title: Illumina Microarray Technology
+    publisher: Illumina
+    url: https://www.illumina.com/science/technology/microarray.html
+    type: company-site
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhgri-gwas
+    title: Genome-Wide Association Studies Fact Sheet
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/about-genomics/fact-sheets/Genome-Wide-Association-Studies-Fact-Sheet
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: gwas-catalog
+    title: GWAS Catalog 收錄統計
+    publisher: EMBL-EBI 與 NHGRI
+    url: https://www.ebi.ac.uk/gwas/api/search/stats
+    type: dataset
+    lang: en
+    published: "2026-12-08"
+    accessed: "2026-12-25"
+    note: 首頁 https://www.ebi.ac.uk/gwas/ 顯示的數字由這支官方 API 提供
+  - key: gwas-about
+    title: About the GWAS Catalog
+    publisher: EMBL-EBI 與 NHGRI
+    url: https://www.ebi.ac.uk/gwas/docs/about/
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+  - key: gwas-home
+    title: GWAS Catalog 首頁
+    publisher: EMBL-EBI 與 NHGRI
+    url: https://www.ebi.ac.uk/gwas/
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+  - key: schena-1995
+    title: Quantitative monitoring of gene expression patterns with a complementary DNA microarray
+    publisher: Science（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/7569999
+    type: paper
+    lang: en
+    published: 1995-10
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: klein-2005
+    title: Complement factor H polymorphism in age-related macular degeneration
+    publisher: Science（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/15761122
+    type: paper
+    lang: en
+    published: "2005-03-10"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: wtccc-2007
+    title: Genome-wide association study of 14,000 cases of seven common diseases and 3,000 shared controls
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/17554300
+    type: paper
+    lang: en
+    published: 2007-06
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: bcl11a-2008
+    title: Genome-wide association study shows BCL11A associated with persistent fetal hemoglobin and amelioration of the phenotype of beta-thalassemia
+    publisher: Proceedings of the National Academy of Sciences（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/18245381
+    type: paper
+    lang: en
+    published: 2008-02
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: bcl11a-2009
+    title: Developmental and species-divergent globin switching are driven by BCL11A
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/19657335
+    type: paper
+    lang: en
+    published: "2009-08-05"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: frangoul-2021
+    title: CRISPR-Cas9 Gene Editing for Sickle Cell Disease and β-Thalassemia
+    publisher: The New England Journal of Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/33283989
+    type: paper
+    lang: en
+    published: "2020-12-05"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: fda-casgevy
+    title: FDA Approves First Gene Therapies to Treat Patients with Sickle Cell Disease
+    publisher: 美國 FDA
+    url: https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease
+    type: regulator
+    lang: en
+    published: "2023-12-08"
+    accessed: "2026-12-25"
+  - key: tfda-licence
+    title: 藥品許可證資料集
+    publisher: 衛生福利部食品藥物管理署（政府資料開放平臺）
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    accessed: "2026-12-25"
+    note: 以 exagamglogene、Casgevy 查詢，沒有許可證紀錄
+  - key: cma-2010
+    title: "Consensus statement: chromosomal microarray is a first-tier clinical diagnostic test for individuals with developmental disabilities or congenital anomalies"
+    publisher: American Journal of Human Genetics（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/20466091
+    type: paper
+    lang: en
+    published: 2010-05
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: acmg-2021
+    title: "Exome and genome sequencing for pediatric patients with congenital anomalies or intellectual disability: an evidence-based clinical guideline of the ACMG"
+    publisher: Genetics in Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/34211152
+    type: paper
+    lang: en
+    published: 2021-07
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: snp-chip-bmj
+    title: "Use of SNP chips to detect rare pathogenic variants: retrospective, population based diagnostic evaluation"
+    publisher: BMJ（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/33589468
+    type: paper
+    lang: en
+    published: "2021-02-15"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: diversity-2022
+    title: A roadmap to increase diversity in genomic studies
+    publisher: Nature Medicine
+    url: https://europepmc.org/article/MED/35145307
+    type: paper
+    lang: en
+    published: "2022-02-10"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取全文
+  - key: tpmi
+    title: The Taiwan Precision Medicine Initiative provides a cohort for large-scale studies
+    publisher: Nature
+    url: https://europepmc.org/article/MED/41092961
+    type: paper
+    lang: en
+    published: "2025-10-15"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取全文
+  - key: tpmi-prs
+    title: Population-specific polygenic risk scores for people of Han Chinese ancestry
+    publisher: Nature
+    url: https://europepmc.org/article/MED/41094136
+    type: paper
+    lang: en
+    published: "2025-10-15"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取全文
+  - key: cna-tpmi
+    title: 台灣精準醫療計畫 2研究成果登Nature期刊
+    publisher: 中央社
+    url: https://www.cna.com.tw/news/ahel/202510220351.aspx
+    type: news
+    lang: zh-TW
+    published: "2025-10-22"
+    accessed: "2026-12-25"
+  - key: sinica-slides
+    title: 台灣精準醫療計畫記者會簡報
+    publisher: 中央研究院
+    url: https://file.apps.sinica.edu.tw/filepool/asweb/file/2025/2210Dh6acfRxabsXxIp4Qhk5/Slides.pdf
+    type: government
+    lang: zh-TW
+    published: "2025-10-22"
+    accessed: "2026-12-25"
+  - key: ukb-wgs
+    title: Whole-genome sequencing of 490,640 UK Biobank participants
+    publisher: Nature
+    url: https://europepmc.org/article/MED/40770095
+    type: paper
+    lang: en
+    published: "2025-08-06"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取全文
+  - key: welgene-array
+    title: 威健的 Microarray 生物晶片服務
+    publisher: 威健股份有限公司
+    url: https://www.welgene.com.tw/service/microarray/microarray_overview
+    type: company-site
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: gga
+    title: 孕期檢測
+    publisher: 訊聯基因
+    url: https://www.gga.asia/tc/testing/Prenatal_Stage/list_detail2/31
+    type: company-site
+    lang: zh-TW
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: gene-writer-5
+  checkedBy: gene-topic-checker-6
+  checkedOn: '2026-12-25'
+  notes: 逐條核對 24 個來源（GWAS 目錄用官方統計介面重查）；補上 Casgevy 的美國核准對象與查證日期，改正風險模型比較的來源，刪去業者頁面沒寫的產前晶片用途，改寫 BCL11A 背景。威健網頁憑證過期無法重開，沿用本站已查核公司頁的內容。
+---
+
+## 只看最常不一樣的地方
+
+人和人的 <Term id="dna">DNA</Term> 大部分相同。如果只想知道差異，不一定要把 30 億個字母全部<Term id="sequencing">定序</Term>，可以只檢查常常不一樣的那些位置。基因晶片做的就是這件事：在一小片玻璃或矽片上，一次檢查幾十萬到幾百萬個位置。<Cite k="illumina-array" />
+
+<FlowSteps title="晶片怎麼讀" steps={[{ title: "準備探針", detail: "每個小點上固定一段已知的短 DNA" }, { title: "倒上樣本", detail: "把受檢者的 DNA 切短，流過晶片" }, { title: "互相配對", detail: "字母對得上的片段會黏住" }, { title: "看顏色", detail: "接上發光的標記，顏色代表那個位置是哪個字母" }]} />
+
+<Callout type="analogy" title="對答案，不是讀文章">
+定序像把整篇文章讀完。晶片像拿一張答案卡，只核對第 5 題、第 18 題、第 42 題寫了什麼。又快又便宜，可是沒有列進題目的地方，寫錯了也不會知道。
+</Callout>
+
+便宜是它最大的優點，所以需要很多人的研究到現在還在用。<Cite k="nhgri-array" />台灣精準醫療計畫收了五十多萬人，中央研究院說每位參與者的研究花費是新台幣 1,800 元。<Cite k="sinica-slides" />
+
+## 從幾十萬個位置，找出和疾病有關的那幾個
+
+全基因體關聯研究（GWAS）的想法很直接：找一群病人和一群沒生病的人，用晶片檢查同樣的位置。如果某個字母在病人身上明顯比較多，那附近可能就有相關的<Term id="gene">基因</Term>。<Cite k="nhgri-gwas" />
+
+因為一次比幾十萬個位置，光靠運氣也會出現很多「看起來有差」的地方，所以門檻訂得很嚴：如果其實沒有關聯，出現這麼大差異的機率（<Term id="p-value">p 值</Term>）必須低於兩千萬分之一，才算找到。<Cite k="gwas-home" />
+
+早期的代表是 2005 年的<ConditionLink id="macular-degeneration">老年性黃斑部病變</ConditionLink>研究。只比了 96 名病人和 50 名對照，就找到 CFH 這個基因。<Cite k="klein-2005" />它和調節發炎有關，在那之前很少人想到這種眼病和發炎的關係這麼大。<Cite k="nhgri-gwas" />
+
+這麼幸運的例子不多。大部分的變異影響都很小，要很多人才看得到。英國 2007 年的研究每種病用了約 2,000 名病人，七種病合計只找到 24 個訊號。<Cite k="wtccc-2007" />找到訊號也只是開始：晶片上的位置常常只是真正原因的「鄰居」，還要靠定序和實驗才知道是誰。<Cite k="nhgri-gwas" />把很多小影響加起來估計風險的做法，見<TopicLink id="quantitative-genetics">多基因與常見疾病的遺傳學</TopicLink>。
+
+## 一個訊號，十五年後變成治療
+
+<ConditionLink id="sickle-cell-disease">鐮刀型貧血</ConditionLink>和 β 型<ConditionLink id="thalassemia">海洋性貧血</ConditionLink>，問題都在成人血紅素。醫師早就知道，體內胎兒型血紅素較多的病人，症狀比較輕；但同一種病為什麼輕重差這麼多，當時還不清楚。<Cite k="bcl11a-2008" />
+
+2008 年，研究者檢查薩丁尼亞島 4,305 人的 36 萬個位置，訊號指向 <GeneLink id="bcl11a">BCL11A</GeneLink> 基因。<Cite k="bcl11a-2008" />隔年的老鼠實驗證實，少了它，胎兒型血紅素的基因就關不掉。<Cite k="bcl11a-2009" />後來的<Term id="gene-editing">基因編輯</Term>療法 <DrugChip id="exagamglogene-autotemcel" /> 剪的就是控制這個基因的一段 DNA，<Cite k="frangoul-2021" />2023 年 12 月在美國核准，用於 12 歲以上、反覆發生血管阻塞危象的鐮刀型貧血病人。<Cite k="fda-casgevy" />到 2026 年 12 月，台灣還查不到它的藥品許可證。<Cite k="tfda-licence" />
+
+## 醫院裡的晶片，和它常出錯的地方
+
+晶片也能看染色體有沒有少一段或多一段。孩子發展遲緩或有多種先天異常時，傳統的染色體檢查約 3% 找到原因，晶片有 15% 到 20%，所以 2010 年的國際專家共識建議把它當第一線檢驗。<Cite k="cma-2010" />不過 2021 年美國醫學遺傳學暨基因體學學會（ACMG）強烈建議，這類孩子可以把外顯子體或全基因體定序當作第一線或第二線檢驗。<Cite k="acmg-2021" />
+
+要特別小心的是拿晶片找**罕見**的致病<Term id="mutation">突變</Term>。英國用近 5 萬人的資料，拿定序當標準來檢查晶片：常見變異的正確率超過 99%；頻率不到 10 萬分之一的變異，晶片說「有」的，只有 16% 是真的。<GeneLink id="brca1">BRCA1</GeneLink> 和 <GeneLink id="brca2">BRCA2</GeneLink> 的致病變異更低，只有 4.2%。<Cite k="snp-chip-bmj" />原因不難懂：很少人有的東西，稍微看錯幾次，<Term id="false-positive">偽陽性</Term>就比真的還多。所以自費基因檢測如果報告罕見突變，要用臨床等級的方法再驗，見<TopicLink id="consumer-genetic-tests">自費基因檢測</TopicLink>。
+
+## 台灣的晶片，和它的下一步
+
+到 2021 年為止，全球基因體研究的對象有 86.3% 是歐洲血統，東亞只有 5.9%。<Cite k="diversity-2022" />晶片上的題目是照誰出的，答案就對誰比較準。
+
+台灣的做法是自己出題。台灣精準醫療計畫請廠商做了兩代專為漢人設計的晶片，和 16 家醫學中心招募 565,390 人，並連結他們的病歷。<Cite k="tpmi" />2025 年 10 月發表的成果包括 105 種疾病的風險模型，<Cite k="cna-tpmi" />用在漢人身上，整體比用歐洲血統資料做的模型準。<Cite k="tpmi-prs" />也有自己的發現：一個和甲狀腺癌有關的變異，在計畫參與者身上的頻率是 5.65%，歐洲血統的人只有 0.01%，這可能就是以前沒有發現它的原因。<Cite k="tpmi-prs" />團隊也承認，頻率低於 0.1% 的變異，晶片很難測得準。<Cite k="tpmi" />
+
+晶片會不會被定序取代？英國生物資料庫替 49 萬人做了全基因體定序，找到的變異是晶片加上推估的 18.8 倍。但對常見變異來說，新增的發現並不多，好處主要在罕見變異。<Cite k="ukb-wgs" />晶片目前通常還是比較便宜，所以人數很多的研究仍然會用它。<Cite k="nhgri-array" />

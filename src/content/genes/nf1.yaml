@@ -1,0 +1,170 @@
+symbol: NF1
+nameEn: neurofibromin 1
+nameZh: 神經纖維瘤蛋白 1 基因
+hgnc: HGNC:7765
+location: 17q11.2
+product: 神經纖維瘤蛋白（neurofibromin）
+aminoAcids: 2839
+group: cancer
+oneLiner: 替 RAS 生長訊號關燈，避免細胞長過頭
+does:
+  text: 細胞裡有一個叫 RAS 的開關，打開時會催細胞生長分裂。NF1 做出的蛋白質負責把它關掉，所以屬於抑癌蛋白。很多細胞都有它，包括神經細胞，以及包在神經外面的許旺細胞。它是不是還有別的工作，目前仍在研究。
+  src:
+    - ml-nf1
+changes:
+  text: 天生有一份 NF1 失去作用，就會得第一型神經纖維瘤病。約一半病人是新發生的變異，父母都沒有。帶有致病變異的人幾乎都會出現某些特徵，但輕重差很多，同一家人也不一樣。許旺細胞裡的另一份也壞掉時，RAS 關不起來，才會長出良性的神經纖維瘤。
+  src:
+    - gr-nf1
+    - ml-nf1
+conditions:
+  - condition: neurofibromatosis
+    name: 第一型神經纖維瘤病
+    text: 全球約每 3,000 到 4,000 人有 1 人。常見的表現是多處咖啡牛奶斑、皮膚皺摺處的雀斑和皮膚神經纖維瘤，也可能有學習困難。
+    src:
+      - mc-nf1
+      - gr-nf1
+  - name: 叢狀神經纖維瘤
+    text: 約一半病人有，沿著神經擴散，多半長在體內而沒有被發現。它可能造成疼痛或壓迫附近的器官，開刀容易傷到神經。
+    src:
+      - gr-nf1
+  - condition: soft-tissue-sarcoma
+    name: 惡性周邊神經鞘瘤
+    text: 叢狀神經纖維瘤可能轉成這種惡性腫瘤，比較少見，但後果嚴重。能完全切除時，手術是首選。
+    src:
+      - gr-nf1
+      - nf1-tw
+  - condition: low-grade-glioma
+    name: 視神經膠質瘤
+    text: 多半沒有症狀而且穩定，通常不必治療，但病童每年要做眼科檢查。
+    src:
+      - gr-nf1
+  - condition: breast-cancer
+    name: 乳癌
+    text: 醫學參考資料 GeneReviews 建議女性病人從 30 歲開始每年做乳房攝影，30 到 50 歲之間再考慮每年加做磁振造影。
+    src:
+      - gr-nf1
+medicines:
+  - name: selumetinib（Koselugo）
+    text: 擋住 RAS 下游 MEK 的口服藥，台灣 2021 年 12 月核准用於 3 歲以上、有症狀又無法開刀的叢狀神經纖維瘤。成人三期試驗 KOMET（145 人）中，第 16 個療程週期前腫瘤明顯縮小的比例是 20%，安慰劑組 5%。常見副作用是皮疹和腹瀉。
+    src:
+      - tfda
+      - komet
+      - label-kos
+  - name: mirdametinib（Gomekli）
+    text: 另一種 MEK 抑制劑，美國 2025 年 2 月核准用於 2 歲以上、無法完全切除的病人。沒有對照組的二期試驗 ReNeu 中，52% 的兒童和 41% 的成人腫瘤明顯縮小，皮膚副作用常見。台灣未核准。
+    src:
+      - fda-onc
+      - reneu
+      - tfda
+testing:
+  text: 多數病人看外觀特徵就能診斷。孩子還小、只有一項特徵時，基因檢測可以幫忙確認。已知的致病變異超過 1,000 種，多半是一家人獨有。同一家人的變異相同，症狀輕重仍可能差很多，所以檢測結果不能預告將來會多嚴重。
+  src:
+    - gr-nf1
+    - ml-nf1
+taiwan:
+  text: 健保從 2025 年 2 月起給付 selumetinib，對象是 3 歲以上、未滿 18 歲，腫瘤無法切除而且症狀嚴重的病人，要事前審查；成人不在給付範圍。台灣兒童神經醫學會同一年發表診斷與治療共識，強調及早發現、持續追蹤，並由跨科團隊一起評估每種治療的好處和風險。
+  src:
+    - nhi
+    - nf1-tw
+story:
+  text: 1990 年，研究者比對 NF1 的序列，發現其中一段很像「關掉 RAS」的蛋白質，就把這一段放進酵母菌，結果真的壓住了過度活躍的 RAS。這提供了一個解釋：少了 NF1，RAS 就關不起來。三十年後的 2020 年，在同一條訊號線下游動手的 selumetinib 在美國核准，用來治療叢狀神經纖維瘤。
+  src:
+    - ballester
+    - selu-first
+sources:
+  - key: ml-nf1
+    title: MedlinePlus Genetics：NF1 基因
+    publisher: 美國國家醫學圖書館（NLM）
+    url: https://medlineplus.gov/genetics/gene/nf1/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: gr-nf1
+    title: GeneReviews：Neurofibromatosis 1（摘要）
+    publisher: GeneReviews（Europe PMC 收錄）
+    url: https://europepmc.org/article/MED/20301288
+    type: paper
+    lang: en
+    published: '2025-04-03'
+    accessed: '2026-12-25'
+  - key: mc-nf1
+    title: MedlinePlus Genetics：Neurofibromatosis type 1
+    publisher: 美國國家醫學圖書館（NLM）
+    url: https://medlineplus.gov/genetics/condition/neurofibromatosis-type-1/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nf1-tw
+    title: A consensus on the diagnosis and management of neurofibromatosis type 1 in Taiwan
+    publisher: Journal of the Formosan Medical Association
+    url: https://europepmc.org/article/MED/40849244
+    type: paper
+    lang: en
+    published: '2025-08-22'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+    note: 以成分英文名查詢，資料下載於 2026-12-22
+  - key: komet
+    title: Efficacy and safety of selumetinib in adults with NF1 and symptomatic, inoperable plexiform neurofibromas (KOMET)
+    publisher: The Lancet
+    url: https://europepmc.org/article/MED/40473450
+    type: paper
+    lang: en
+    published: '2025-06-02'
+    accessed: '2026-12-25'
+  - key: label-kos
+    title: openFDA：Koselugo（selumetinib） 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22KOSELUGO%22&limit=1
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: fda-onc
+    title: Oncology / Hematologic Malignancies Approval Notifications
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancer-hematologic-malignancies-approval-notifications
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: reneu
+    title: 'Managing skin-related adverse events during mirdametinib treatment for NF1-PNs: expert guidance from the ReNeu trial'
+    publisher: Frontiers in Oncology
+    url: https://europepmc.org/article/MED/42827732
+    type: paper
+    lang: en
+    published: '2026-09-18'
+    accessed: '2026-12-25'
+  - key: nhi
+    title: 藥品給付規定 9.116 Selumetinib（114/2/1）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.116
+    type: law
+    lang: zh-TW
+    published: '2025-02-01'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明
+  - key: ballester
+    title: The NF1 locus encodes a protein functionally related to mammalian GAP and yeast IRA proteins
+    publisher: Cell
+    url: https://europepmc.org/article/MED/2121371
+    type: paper
+    lang: en
+    published: 1990-11
+    accessed: '2026-12-25'
+  - key: selu-first
+    title: 'Selumetinib: First Approval'
+    publisher: Drugs
+    url: https://europepmc.org/article/MED/32504375
+    type: paper
+    lang: en
+    published: 2020-06
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-13, checkedBy: gene-checker-c, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔與健保條文；刪去發現故事裡沒有來源的一句，其餘內容相符。" }

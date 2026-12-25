@@ -1,0 +1,156 @@
+symbol: SLC25A13
+nameEn: "solute carrier family 25 member 13"
+nameZh: "希特林蛋白基因"
+aliases: ["citrin", "ARALAR2", "希特林"]
+hgnc: "HGNC:10983"
+location: "7q21.3"
+product: "希特林（citrin），粒線體內膜上交換胺基酸的運輸蛋白"
+aminoAcids: 675
+group: inherited
+oneLiner: "肝細胞粒線體的一扇交換門，和處理糖與氨有關"
+does:
+  text: "粒線體是細胞的發電廠，東西進出要走專用的門。SLC25A13 做出的希特林就是其中一扇：送一個麩胺酸進去，換一個天門冬胺酸出來。換出來的天門冬胺酸有兩個去處，一是協助肝細胞使用和製造糖，二是參加尿素循環，把蛋白質代謝後的氨變成尿素排掉。"
+  src: [ml-slc25a13]
+changes:
+  text: "兩份 SLC25A13 都壞，交換停擺，肝臟處理糖的路和處理氨的路都不順。同一組變化在不同年紀長得不一樣：嬰兒是黃疸和膽汁不通，多半一歲前好轉；兒童期可能長不好、容易累；少數人到 20 至 50 歲，突然因為血氨太高而意識混亂。只有一部分的人會走到最後一步。"
+  src: [ml-slc25a13, gr-citrin, citrin-global-2024]
+conditions:
+  - condition: citrin-deficiency
+    name: "新生兒肝內膽汁滯留症（NICCD）"
+    text: "出生後幾個月黃疸不退、肝腫大、體重長得慢，血糖也可能偏低。大多能靠換配方奶和補脂溶性維生素改善，極少數需要換肝。"
+    src: [gr-citrin]
+  - condition: citrin-deficiency
+    name: "兒童期表現"
+    text: "特別愛吃蛋白質和油脂多的食物，討厭澱粉和甜食。這不只是挑食，而是這個病很典型的線索。有些孩子會長得慢、容易累、低血糖或血脂偏高。"
+    src: [gr-citrin, ml-slc25a13]
+  - condition: citrin-deficiency
+    name: "成人型（第二型瓜胺酸血症）"
+    text: "多在 20 到 50 歲突然發作：行為怪異、意識混亂、抽搐，甚至昏迷。喝酒、吃太多糖、某些藥物或手術都可能引發。"
+    src: [gr-citrin]
+medicines:
+  - name: "飲食治療"
+    text: "目前最重要的治療。嬰兒用無乳糖、含中鏈脂肪的配方奶；大一點以後，吃高蛋白、高脂肪、低碳水化合物的飲食。含大量葡萄糖、果糖或甘油的點滴可能造成腦水腫，醫療人員會避開。"
+    src: [gr-citrin]
+  - name: "KRRO-121（早期試驗）"
+    text: "不修補希特林，而是用 RNA 編輯，讓肝臟另一個酵素更穩定，換條路清除氨。2026 年 9 月開始收案，10 月公布第一組健康受試者已經用藥；病人預計 2027 年才加入，登錄的對象包含希特林缺乏。"
+    src: [korro-2026, ct-krro]
+  - name: "mRNA 療法（動物階段）"
+    text: "2019 年的小鼠研究，把希特林的 mRNA 包在脂質奈米粒裡打進血液，血氨下降，老鼠也比較不排斥糖水。還沒有進入人體試驗的紀錄。"
+    src: [mrna-2019, ct-krro]
+testing:
+  text: "新生兒篩檢看血裡的瓜胺酸，但不少寶寶出生時數字正常，會漏掉。台灣一個篩檢中心從 2018 年起，多加一道基因檢查，看 11 個常見的變化。改用這個方法以前，55 萬多名新生兒篩出 5 人，事後發現漏了 12 人；改用以後，近 20 萬人篩出 11 人，沒有發現漏網的。確診靠兩份基因都有變化。"
+  src: [tw-nbs-2022, gr-citrin]
+taiwan:
+  text: "這個病在東亞特別常見。台灣一般人裡，兩項研究分別估計每 28 人或每 39 人有 1 人帶因，最多的變化是少了四個字母的 c.851_854del。篩檢算出來的病人約每 1 萬 8 千名新生兒 1 人。2019 年 10 月起，國健署把第二型瓜胺酸血症列入全國性的新生兒篩檢。"
+  src: [citrin-global-2024, tw-hrm-2010, tw-wgs-2023, tw-nbs-2022, nbs-2019]
+story:
+  text: "日本醫師早就知道有一種怪病，成人忽然瓜胺酸和血氨飆高，肝臟裡的一個酵素變少，但那個酵素的基因卻完好無缺。1999 年，研究團隊收集 118 個家庭，在第 7 號染色體上找到真正出錯的基因，把它做的蛋白質取名 citrin。後來才發現，有些黃疸的嬰兒壞的也是同一個基因：一個基因，隔了幾十年用兩種樣子出現。"
+  src: [kobayashi-1999, ml-slc25a13, tw-niccd-2006]
+sources:
+  - key: ml-slc25a13
+    title: "SLC25A13 gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/slc25a13/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: gr-citrin
+    title: "Citrin Deficiency（GeneReviews）"
+    publisher: "華盛頓大學 GeneReviews，美國國家醫學圖書館收錄"
+    url: "https://europepmc.org/article/MED/20301360"
+    type: paper
+    lang: en
+    published: "2025-03-20"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。"
+  - key: citrin-global-2024
+    title: "Clinical landscape of citrin deficiency: A global perspective on a multifaceted condition"
+    publisher: "Journal of Inherited Metabolic Disease"
+    url: "https://europepmc.org/article/MED/38503330"
+    type: paper
+    lang: en
+    published: "2024-03-19"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要。"
+  - key: kobayashi-1999
+    title: "The gene mutated in adult-onset type II citrullinaemia encodes a putative mitochondrial carrier protein"
+    publisher: "Nature Genetics"
+    url: "https://europepmc.org/article/MED/10369257"
+    type: paper
+    lang: en
+    published: "1999-06"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要。"
+  - key: mrna-2019
+    title: "mRNA Therapy Improves Metabolic and Behavioral Abnormalities in a Murine Model of Citrin Deficiency"
+    publisher: "Molecular Therapy"
+    url: "https://europepmc.org/article/MED/31056400"
+    type: paper
+    lang: en
+    published: "2019-04-23"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要。"
+  - key: korro-2026
+    title: "Korro Announces First Cohort Dosed in Phase 1/2 Clinical Trial (ANCHOR) for KRRO-121"
+    publisher: "Korro Bio（新聞稿，刊於 Finviz）"
+    url: "https://finviz.com/news/398871/korro-announces-first-cohort-dosed-in-phase-12-clinical-trial-anchor-for-krro-121"
+    type: press-release
+    lang: en
+    published: "2026-10-05"
+    accessed: "2026-12-25"
+  - key: ct-krro
+    title: "Phase 1/2 Study of KRRO-121 in Healthy Volunteers and Patients With UCD（NCT07773246）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07773246"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+    note: "另用 citrin deficiency 查詢登錄的試驗，沒有 mRNA 或基因治療。"
+  - key: tw-niccd-2006
+    title: "Hepatic steatosis and neonatal intrahepatic cholestasis caused by citrin deficiency (NICCD) in Taiwanese infants"
+    publisher: "The Journal of Pediatrics"
+    url: "https://europepmc.org/article/MED/16737877"
+    type: paper
+    lang: en
+    published: "2006-05"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要。"
+  - key: tw-hrm-2010
+    title: "High resolution melting analysis for the detection of SLC25A13 gene mutations in Taiwan"
+    publisher: "Clinica Chimica Acta"
+    url: "https://europepmc.org/article/MED/21134364"
+    type: paper
+    lang: en
+    published: "2010-12-03"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要。"
+  - key: tw-nbs-2022
+    title: "Improved diagnosis of citrin deficiency by newborn screening using a molecular second-tier test"
+    publisher: "Molecular Genetics and Metabolism"
+    url: "https://europepmc.org/article/MED/35798653"
+    type: paper
+    lang: en
+    published: "2022-06-29"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要。"
+  - key: tw-wgs-2023
+    title: "Complete genomic profiles of 1496 Taiwanese reveal curated medical insights"
+    publisher: "Journal of Advanced Research"
+    url: "https://europepmc.org/article/PMC/PMC11675050"
+    type: paper
+    lang: en
+    published: "2023-12-29"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取全文。"
+  - key: nbs-2019
+    title: "守護範圍全面擴大！新生兒篩檢項目翻倍增（附件 1：21 項篩檢項目）"
+    publisher: "衛生福利部國民健康署"
+    url: "https://mohw.gov.tw/cp-2704-49488-1.html"
+    type: government
+    lang: zh-TW
+    published: "2019-10"
+    accessed: "2026-12-25"
+    note: "21 項名單在附件：https://www.mohw.gov.tw/dl-56443-fae4021c-85ec-4a63-8b45-e7b127dfe165.html ；2026 年 7 月起只再增加脊髓性肌肉萎縮症一項，見 https://www.mohw.gov.tw/cp-16-87007-1.html"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-14, checkedBy: gene-checker-e, checkedOn: "2026-12-25", notes: "逐句比對來源；更正 KRRO-121 試驗的開始時間與對象，「公費篩檢」改成來源寫的「全國性」篩檢。" }

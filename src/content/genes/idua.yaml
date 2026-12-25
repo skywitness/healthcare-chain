@@ -1,0 +1,153 @@
+symbol: IDUA
+nameEn: "alpha-L-iduronidase"
+nameZh: "α-L-艾杜糖醛酸酶基因"
+aliases: ["MPS1", "MPSI"]
+hgnc: "HGNC:5391"
+location: 4p16.3
+product: "α-L-艾杜糖醛酸酶，拆解長鏈醣的酵素"
+aminoAcids: 653
+group: inherited
+oneLiner: "細胞回收站裡的酵素，負責拆掉用過的長鏈醣"
+does:
+  text: "細胞裡有個叫溶小體的回收站，把用過的大分子拆開再利用。IDUA 做出的酵素就守在那裡，負責拆硫酸乙醯肝素和硫酸皮膚素。這兩種都是很長的醣鏈，合稱黏多醣，病名「黏多醣症」指的就是它們。酵素借用水分子把鏈子上的一個環節切開，整條鏈才拆得下去。"
+  src: [ml-idua]
+changes:
+  text: "已知超過 100 種變化會讓酵素變弱或完全消失，最常見的是只改掉一個 DNA 字母。黏多醣拆不掉，堆在溶小體裡，器官就跟著變大。兩份基因都壞掉才會發病；只壞一份的人是帶因者，沒有症狀。完全做不出酵素的人會是重症，其他變化則多半看不出會偏輕還是偏重。"
+  src: [ml-idua, gr-mps1]
+conditions:
+  - condition: mucopolysaccharidosis
+    name: 黏多醣症第一型（重症，Hurler 症候群）
+    text: "寶寶出生時看起來正常，一歲前後陸續出現疝氣、脊椎彎曲、角膜混濁，心肺和智能也慢慢受影響。沒有治療的話，多半活不過十歲。"
+    src: [gr-mps1]
+  - condition: mucopolysaccharidosis
+    name: 黏多醣症第一型（較輕，Hurler-Scheie 與 Scheie 症候群）
+    text: "通常 3 到 10 歲才開始有症狀，以關節、心臟瓣膜、聽力和角膜的問題為主，輕重差很多：較重的可能在十幾到二十幾歲過世，也有人壽命接近一般人。三個症候群的界線其實重疊，現在多半只分重症和較輕兩類。"
+    src: [gr-mps1]
+medicines:
+  - name: "laronidase（艾德酶，Aldurazyme）"
+    text: "用點滴補充缺少的酵素，台灣 2006 年就有罕藥許可證。它能改善肝臟腫大、行動和呼吸，但核准的範圍是大腦以外的症狀，智能退化要靠別的方法。美國仿單的加框警語提醒可能發生嚴重過敏反應。"
+    src: [gr-mps1, tfda, label-aldurazyme]
+  - name: 造血幹細胞移植
+    text: "重症兒童目前的標準治療，用的是別人捐贈的細胞。它能延長生命，也能讓智能退化慢下來，越早做、孩子受損越少，結果越好。對骨骼、角膜和心臟的幫助較小，移植本身也有併發症和死亡風險。"
+    src: [gr-mps1]
+  - name: "OTL-203（自體幹細胞基因療法）"
+    text: "取出孩子自己的造血幹細胞，放進正常的 IDUA 再輸回去。第一批 8 位重症兒童沒有對照組，追蹤其中 7 位的髖關節，嚴重發育不良的從 14 個中的 11 個，四年後變成 12 個中的 1 個。和移植比較的三期試驗收了 41 人，預計 2027 年完成主要評估。台灣沒有核准。"
+    src: [otl-hip, ct-otl, tfda]
+  - name: "RGX-111（病毒載體基因療法）"
+    text: "用病毒把 IDUA 直接送進腦部周圍的腦脊髓液。2026 年發表了一名孩子治療後五年多仍持續進步的紀錄；但另一位四年前接受治療的受試者長出腦室腫瘤，美國 FDA 已下令暫停試驗。"
+    src: [rgx-paper, ct-rgx]
+testing:
+  text: "確診要看血液裡的酵素活性很低，加上黏多醣偏高，或是兩份基因都找到致病變化。新生兒篩檢用乾血片測酵素，但第一次偏低不等於生病：台灣的計畫把 437 名寶寶轉去進一步檢查，最後各型合計確診 31 人。知道是哪一種變化，也能幫忙判斷輕重，決定要不要走移植這條路。"
+  src: [gr-mps1, tw-nbs2026]
+taiwan:
+  text: "台灣從 2015 年 8 月開始大規模篩檢新生兒的黏多醣症。到 2025 年 3 月，838,585 名寶寶驗過第一型，找到 7 人，約每 10 萬名活產嬰兒 0.83 人，確診時都還沒有症狀。各型合計的平均診斷年齡，也從 4.3 歲提早到 0.2 歲。這項檢查不在政府公告補助的 22 項新生兒篩檢裡。"
+  src: [tw-nbs2026, hpa-nbs, hpa-plan]
+story:
+  text: "1968 年，研究者把兩種病人的皮膚細胞放在同一個培養皿裡：一種來自黏多醣症第一型（Hurler），一種來自第二型（Hunter）。分開養時，兩邊都堆滿黏多醣；混在一起，兩邊都恢復正常。混進健康人的細胞，效果也一樣。原來細胞會把東西放到培養液裡，別的細胞撿回去就能用；兩種病缺的東西不同，正好互補。今天從外面補酵素能有效，靠的就是細胞這種互通有無的本事。"
+  src: [fratantoni1968]
+sources:
+  - key: ml-idua
+    title: "IDUA gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/idua/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: gr-mps1
+    title: "Mucopolysaccharidosis Type I（GeneReviews）"
+    publisher: "華盛頓大學 GeneReviews，美國國家醫學圖書館收錄"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20301341/"
+    type: paper
+    lang: en
+    published: "2025-12-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 上的章節摘要；日期是章節最近的更新日。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到有效的一筆。"
+  - key: label-aldurazyme
+    title: "openFDA：Aldurazyme（laronidase） 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?limit=1&search=openfda.brand_name:%22ALDURAZYME%22"
+    type: regulator
+    lang: en
+    published: "2026-09-11"
+    accessed: "2026-12-25"
+  - key: otl-hip
+    title: "How Does Hematopoietic Stem Cell Gene Therapy Affect Hip Dysplasia in Mucopolysaccharidosis Type I Hurler Syndrome? Radiological Outcomes at a Minimum 4-year Follow-up"
+    publisher: "Clinical Orthopaedics and Related Research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42975428/"
+    type: paper
+    lang: en
+    published: "2026-11-03"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ct-otl
+    title: "HURCULES：OTL-203 與異體造血幹細胞移植的比較（NCT06149403）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06149403"
+    type: registry
+    lang: en
+    published: "2026-12-21"
+    accessed: "2026-12-25"
+  - key: rgx-paper
+    title: "First-in-human intracisternal dosing of RGX-111 in severe MPS I is well tolerated and generates sustained neurodevelopment without HSCT"
+    publisher: "Molecular Therapy"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41966056/"
+    type: paper
+    lang: en
+    published: "2026-04-10"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ct-rgx
+    title: "RGX-111 Gene Therapy in Patients With MPS I（NCT03580083）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT03580083"
+    type: registry
+    lang: en
+    published: "2026-03-12"
+    accessed: "2026-12-25"
+  - key: tw-nbs2026
+    title: "Nationwide newborn screening for mucopolysaccharidoses in Taiwan: Impact, early diagnosis, and clinical advances over the past decade"
+    publisher: "Genetics in Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42104851/"
+    type: paper
+    lang: en
+    published: "2026-05-07"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: hpa-nbs
+    title: "新生兒先天性代謝異常疾病篩檢歷年成果表（更新至 113 年）"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4083&pid=401"
+    type: government
+    lang: zh-TW
+    published: "2026-01-12"
+    accessed: "2026-12-25"
+    note: "數字在附件試算表。"
+  - key: hpa-plan
+    title: "「生育保健之遺傳相關檢驗補助精進方案」懶人包"
+    publisher: "衛生福利部國民健康署"
+    url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4083&pid=20156"
+    type: government
+    lang: zh-TW
+    published: "2026-06-25"
+    accessed: "2026-12-25"
+  - key: fratantoni1968
+    title: "Hurler and Hunter syndromes: mutual correction of the defect in cultured fibroblasts"
+    publisher: "Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/4236721/"
+    type: paper
+    lang: en
+    published: "1968-11-01"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-15, checkedBy: gene-checker-e, checkedOn: "2026-12-25", notes: "逐句比對來源、試驗登錄與國健署公告；補上較輕型也可能早逝，寫清楚髖關節追蹤的是 7 位孩子。" }

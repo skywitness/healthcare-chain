@@ -1,0 +1,337 @@
+---
+title: 合成生物學
+titleEn: Synthetic biology
+part: field
+order: 18
+tagline: 把 DNA 當成可以設計的程式，讓細胞照著做
+description: 合成生物學先想好要什麼功能，再設計和合成 DNA，放進細胞。這頁說明它怎麼做、現在能重寫多大的基因體、用在哪些產品、公司為什麼不好賺錢，以及濫用風險和 2026 年的新規範。
+keyFacts:
+  - label: 2016 年人造最小細菌的基因數
+    value: 473 個
+    asOf: 2016-03
+    src: syn3
+    basis: study
+    note: 其中 149 個當時還不知道做什麼用
+  - label: 重寫後的大腸桿菌 Syn57 使用的密碼
+    value: 57 組
+    asOf: 2025-10
+    src: syn57
+    basis: study
+    note: 幾乎所有生物都用 64 組
+  - label: AI 設計基因體後，實驗證實能用的噬菌體
+    value: 16 種
+    asOf: 2026-08
+    src: phage
+    basis: study
+  - label: 合成人類基因體計畫（SynHG）的經費
+    value: 1,000 萬英鎊
+    asOf: 2025-06
+    src: synhg
+    basis: official
+    note: 五年，由惠康基金會出資
+  - label: 美國新政策要篩檢的訂單長度
+    value: 50 個字母以上
+    asOf: "2026-11-05"
+    src: nstm6
+    basis: official
+    note: 只約束使用聯邦經費的買家
+milestones:
+  - year: "2000"
+    text: 兩篇論文在大腸桿菌裡做出人工的「開關」和「時鐘」。
+    src: [toggle, repressilator]
+  - year: "2010"
+    text: 一整套由化學合成的 108 萬字母基因體，成功控制一個細菌細胞。
+    src: [syn1]
+  - year: "2013"
+    text: 改造過的酵母能大量製造抗瘧疾藥青蒿素的前一步原料。
+    src: [artemisinin]
+  - year: 2024-12
+    text: 一群科學家在《科學》期刊警告「鏡像生命」的風險，呼籲公開討論。
+    src: [mirror-2024]
+  - year: 2025-10
+    text: 發表只用 57 組密碼的大腸桿菌 Syn57，整套 400 萬字母的基因體都是合成的。
+    src: [syn57]
+  - year: 2025-12
+    text: SynHG 主持人的團隊把人類染色體搬進小鼠細胞再搬回來，完成合成人類染色體的前置步驟。
+    src: [chr-transfer]
+  - year: 2026-08
+    text: 第一次用 AI 設計出完整、能感染細菌的噬菌體基因體。
+    src: [phage]
+  - year: 2026-11
+    text: 美國公布核酸合成篩檢的國家政策 NSTM-6。
+    src: [nstm6]
+players:
+  - name: Sc2.0 國際團隊
+    text: 從 2006 年開始重寫酵母的基因體，16 條染色體都已有合成版本。
+    src: [synxvi, yeast-review]
+  - name: SynHG 計畫
+    text: 劍橋、肯特、曼徹斯特、牛津和帝國學院合作，目標是發展合成人類基因體的方法。
+    src: [synhg]
+  - name: 中央研究院
+    text: 設計自然界沒有的固碳循環，放進植物後長得更快。
+    src: [mcg-sinica]
+  - name: Ginkgo Bioworks
+    text: 原本做細胞工程，2026 年轉向賣自動化實驗室。
+    src: [ginkgo-quartr, ginkgo]
+  - company: novo-nordisk
+    name: 諾和諾德（Novo Nordisk）
+    text: 2026 年第三季向 Ginkgo 買下第一套給大藥廠的自動化實驗室。
+    src: [ginkgo]
+related: [dna-synthesis, crispr-cas, recombinant-protein, gene-drive-gmo, gene-regulation, ai-genomics]
+glossary: [dna, gene, enzyme]
+sources:
+  - key: nhgri-synbio
+    title: Synthetic Biology
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/about-genomics/policy-issues/Synthetic-Biology
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: toggle
+    title: Construction of a genetic toggle switch in Escherichia coli
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/10659857
+    type: paper
+    lang: en
+    published: "2000-01"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: repressilator
+    title: A synthetic oscillatory network of transcriptional regulators
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/10659856
+    type: paper
+    lang: en
+    published: "2000-01"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: syn1
+    title: Creation of a bacterial cell controlled by a chemically synthesized genome
+    publisher: Science（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/20488990
+    type: paper
+    lang: en
+    published: "2010-05-20"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: syn3
+    title: Design and synthesis of a minimal bacterial genome
+    publisher: Science（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/27013737
+    type: paper
+    lang: en
+    published: "2016-03"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: synxvi
+    title: Construction and iterative redesign of synXVI a 903 kb synthetic Saccharomyces cerevisiae chromosome
+    publisher: Nature Communications（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/39833175
+    type: paper
+    lang: en
+    published: "2025-01-20"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: yeast-review
+    title: One Yeast, Sixteen Synthetic Chromosomes, Infinite Possibilities
+    publisher: Yeast（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/42152749
+    type: paper
+    lang: en
+    published: "2026-05-19"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: syn57
+    title: Escherichia coli with a 57-codon genetic code
+    publisher: Science（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/40743368
+    type: paper
+    lang: en
+    published: "2025-10-23"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: recoding-limits
+    title: Probing the limits of genetic recoding using multi-omics-guided evolution
+    publisher: Nature Communications（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/42331836
+    type: paper
+    lang: en
+    published: "2026-06-22"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: phage
+    title: Generative design of bacteriophages with genome language models
+    publisher: Science（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/42561074
+    type: paper
+    lang: en
+    published: "2026-08-06"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: synhg
+    title: New project to pioneer the principles of human genome synthesis
+    publisher: 惠康基金會（Wellcome）
+    url: https://wellcome.org/news/new-project-pioneer-principles-human-genome-synthesis
+    type: press-release
+    lang: en
+    published: "2025-06"
+    accessed: "2026-12-25"
+  - key: chr-transfer
+    title: High-fidelity human chromosome transfer and elimination
+    publisher: Science（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/41343641
+    type: paper
+    lang: en
+    published: "2025-12-04"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: artemisinin
+    title: High-level semi-synthetic production of the potent antimalarial artemisinin
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/23575629
+    type: paper
+    lang: en
+    published: "2013-04-10"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: bacteria-tx
+    title: Genetic principles enabling the creation of bacteria-based therapeutics
+    publisher: Genetics（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/42752821
+    type: paper
+    lang: en
+    published: "2026-11"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: mcg-paper
+    title: Dual-cycle CO2 fixation enhances growth and lipid synthesis in Arabidopsis thaliana
+    publisher: Science（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/40934316
+    type: paper
+    lang: en
+    published: "2025-09-11"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: mcg-sinica
+    title: 中央研究院新聞稿（英文版）：雙固碳系統研究發表於 Science
+    publisher: 中央研究院
+    url: https://www.sinica.edu.tw/en/news_content/55/3304
+    type: press-release
+    lang: en
+    published: "2025-09-16"
+    accessed: "2026-12-25"
+  - key: ginkgo
+    title: Ginkgo Bioworks Misses On EPS, But A Revenue Beat, Narrowing Losses And A Novo Lab Sale Advance Its Autonomous-Lab Pivot
+    publisher: Earnings Whispers（Finviz 轉載）
+    url: https://finviz.com/news/418032/ginkgo-bioworks-misses-on-eps-but-a-revenue-beat-narrowing-losses-and-a-novo-lab-sale-advance-its-autonomous-lab-pivot
+    type: news
+    lang: en
+    published: "2026-11-05"
+    accessed: "2026-12-25"
+  - key: ginkgo-quartr
+    title: Ginkgo Bioworks (DNA) Q3 2026 earnings summary
+    publisher: Quartr
+    url: https://quartr.com/events/ginkgo-bioworks-holdings-inc-dna-q3-2026_33CNuDIi
+    type: analyst
+    lang: en
+    published: "2026-11-05"
+    accessed: "2026-12-25"
+  - key: nstm6
+    title: National Policy for Nucleic Acid Synthesis Screening（NSTM-6）
+    publisher: 美國白宮
+    url: https://www.whitehouse.gov/wp-content/uploads/2026/11/NSTM-6-NASS-Policy.pdf
+    type: government
+    lang: en
+    published: "2026-11-05"
+    accessed: "2026-12-25"
+  - key: eu-biotech-act
+    title: "European Biotech Act — Procedure file 2025/0406(COD)"
+    publisher: 歐洲議會立法觀測站
+    url: https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0406(COD)
+    type: government
+    lang: en
+    published: "2026"
+    accessed: "2026-12-25"
+  - key: sipri
+    title: "Combating new bioweapon risks: Q&A with Dr Miranda Smith on the European Biotech Act"
+    publisher: 斯德哥爾摩國際和平研究所（SIPRI）
+    url: https://sipri.org/commentary/topical-backgrounder/2026/combating-new-bioweapon-risks-qa-dr-miranda-smith-european-biotech-act
+    type: other
+    lang: en
+    published: "2026"
+    accessed: "2026-12-25"
+  - key: mirror-2024
+    title: Confronting risks of mirror life
+    publisher: Science（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/39666824
+    type: paper
+    lang: en
+    published: "2024-12-12"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: mirror-primer
+    title: "Microbial Primer: Mirror bacteria"
+    publisher: Microbiology（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/42853607
+    type: paper
+    lang: en
+    published: "2026-10"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: gene-writer-4
+  checkedBy: gene-topic-checker-7
+  checkedOn: "2026-12-25"
+  notes: 逐句對照來源；更正最小細菌是基因體最小而非基因數最少、密碼改寫的修復對象、染色體搬移的研究團隊，以及 Ginkgo 的業務描述。
+---
+
+## 先說結論
+
+合成生物學是重新設計生物，讓它有新的本領，例如做出某種藥、香料，或感應環境裡的東西。<Cite k="nhgri-synbio" />
+
+它和基因編輯很像，差別在做法。編輯多半是在原來的 <Term id="dna">DNA</Term> 上改幾個字；合成生物學常常是把一長段寫好的 DNA 接起來，整段放進細胞。<Cite k="nhgri-synbio" />
+
+到 2026 年，人類已經能重寫細菌的整套基因體，<Cite k="syn57" />酵母的每一條染色體也都有了合成版本。<Cite k="yeast-review" />但寫得出來，不等於看得懂，<Cite k="syn3" />也不等於賺得到錢。<Cite k="ginkgo" />
+
+## 怎麼做：設計、製造、測試、學習
+
+這個領域的工作方式像工程：反覆繞圈子，每繞一圈就改一次設計。<Cite k="yeast-review" />
+
+<FlowSteps title="一圈四步" steps={[{ title: "設計", detail: "決定要什麼功能，選用哪些基因和開關" }, { title: "製造", detail: "合成 DNA，接起來，放進細胞" }, { title: "測試", detail: "看細胞活不活、產量多少" }, { title: "學習", detail: "找出失敗的原因，改設計再來一次" }]} />
+
+2000 年有兩篇論文示範了這種想法。一篇在大腸桿菌裡做出「開關」，用化學物質或溫度撥一下，細胞就停在開或關的狀態，像一個記憶單元。<Cite k="toggle" />另一篇做出「時鐘」，讓細菌每隔幾小時亮一次。<Cite k="repressilator" />
+
+不過那個時鐘走得不準，每個細胞的節奏都不太一樣，原因可能是零件本身就會隨機波動。<Cite k="repressilator" />細胞不是電路板，這正是困難的地方。
+
+## 重寫整套基因體
+
+- **細菌。** 2010 年，研究人員把合成的 108 萬字母基因體放進細菌，細胞就由它控制，還能自己繁殖。<Cite k="syn1" />2016 年再刪到只剩 473 個<Term id="gene">基因</Term>，整套基因體比自然界任何能自己繁殖的細胞都小。當時其中有 149 個，沒人知道在做什麼。<Cite k="syn3" />
+- **酵母。** 國際團隊從 2006 年做起，<Cite k="synxvi" />現在 16 條染色體都有了合成版本，下一步是做出整套都是合成的酵母細胞。<Cite k="yeast-review" />
+- **改掉密碼本身。** 生物用 64 組三個字母的密碼做蛋白質，其中很多重複。Syn57 是只用 57 組的大腸桿菌。<Cite k="syn57" />空出來的密碼可以指定給自然界沒有的原料，也可能讓病毒看不懂、無法感染。代價是細胞常會長得比較差。2026 年，另一個團隊在改寫了一部分的大腸桿菌上，用演化的方法很快把生長狀況補回來。<Cite k="recoding-limits" />
+- **讓 AI 來寫。** 2026 年 8 月，研究人員用 AI 設計整套噬菌體（專門感染細菌的病毒）基因體，實驗後有 16 種能用。把這些噬菌體混在一起，能很快克服大腸桿菌對原版噬菌體的抗性。<Cite k="phage" />這是實驗室結果，還不是治療。
+- **人類。** SynHG 計畫有五年、1,000 萬英鎊，先發展方法。主辦單位自己說，要可靠地做出完整的人類基因體，可能要幾十年。<Cite k="synhg" />2025 年底，主持人的團隊發表一個前置步驟：把人類染色體搬進小鼠細胞，再搬回人類細胞。<Cite k="chr-transfer" />
+
+## 用在哪裡，生意好不好做
+
+**藥的原料。** 抗瘧疾藥青蒿素原本要從植物取得，供應和價格常常大起大落。2013 年，研究人員把植物的<Term id="enzyme">酵素</Term>放進酵母，讓酵母做出前一步的原料，產量從每公升 1.6 公克提高到 25 公克，再用化學方法完成最後一步。<Cite k="artemisinin" />
+
+**作物。** 中央研究院設計了一條自然界沒有的固碳路線，稱為 McG 循環，放進實驗植物阿拉伯芥。植物長得更快、油脂更多，種子產量變成三倍。<Cite k="mcg-paper" />研究團隊也說清楚：這是基礎研究，還不能解決碳排放或糧食問題。下一步要試水稻、番茄和蘭花。<Cite k="mcg-sinica" />
+
+**活的藥。** 有人把細菌改造成能在體內辨認位置、就地放藥。已有產品進入或接近臨床試驗，但細菌可能失控、突變或失去功能，這些問題都還要解決。<Cite k="bacteria-tx" />
+
+**生意難做。** 美國上市公司 Ginkgo Bioworks 原本做細胞工程，2026 年起把投資轉向自動化實驗室，也賣掉了生物安全部門。<Cite k="ginkgo-quartr" />2026 年第三季營收 2,770 萬美元，比前一年同期少 6%，其中一部分還是一次性的會計調整。第一家買下它整套自動化實驗室的大藥廠是<CompanyChip id="novo-nordisk" />。<Cite k="ginkgo" />
+
+## 風險與規範
+
+**有人拿來做壞事怎麼辦？** 合成的 DNA 是向廠商訂購的，所以重點是賣方要先檢查訂單。美國在 2026 年 11 月公布新政策：50 個字母以上的訂單都要篩檢，賣方也要查證買家是誰。使用聯邦經費的單位，250 天內要改向合格的廠商購買；其他買家只是鼓勵。<Cite k="nstm6" />
+
+歐盟在 2025 年 12 月提出《生技法》草案，想對所有在歐盟市場賣這類產品的廠商訂出有約束力的規定。<Cite k="sipri" />到 2026 年底，草案還在歐洲議會的委員會，大會審議預定在 2027 年 3 月。<Cite k="eu-biotech-act" />
+
+**鏡像生命。** 生物的分子像左右手，有固定的方向。理論上可以做出方向完全相反的細菌。這種細菌目前不存在，但有科學家擔心，它可能躲過免疫系統和天敵，變成很難控制的病原或入侵生物。<Cite k="mirror-primer" />2024 年底，一群科學家在期刊上提出警告，呼籲大家公開討論該怎麼辦。<Cite k="mirror-2024" />
+
+## 還不知道什麼
+
+最小的細菌都還有很多基因看不懂，設計複雜的生物就更難預測。合成的基因體放大以後，常要一輪一輪找錯。<Cite k="syn3" /><Cite k="synxvi" />另外，合成整套基因體也帶來倫理問題：人可以把生物改到什麼程度，做出來的治療誰用得到，改造過的生物放進環境會怎樣。<Cite k="nhgri-synbio" />相關討論見<TopicLink id="gene-ethics" />；DNA 怎麼合成，見<TopicLink id="dna-synthesis" />。

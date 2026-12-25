@@ -1,0 +1,139 @@
+symbol: RPE65
+nameEn: "retinoid isomerohydrolase RPE65"
+nameZh: "視網膜色素上皮 65 kDa 蛋白基因"
+aliases: ["LCA2", "RP20", "視黃醇異構酶"]
+hgnc: "HGNC:10294"
+location: "1p31.3"
+product: "視黃醇異構水解酶，替眼睛回收維生素 A 的酵素"
+aminoAcids: 533
+group: inherited
+oneLiner: "替眼睛的感光原料補貨的回收酵素"
+does:
+  text: "看見光的第一步，是一種維生素 A 做成的感光原料被光照到，形狀改變。變形後的原料不能再用，要送到隔壁的視網膜色素上皮細胞恢復原狀，才能回去接下一道光。RPE65 就是恢復這一步的關鍵酵素。"
+  src: [ml-rpe65]
+changes:
+  text: "兩份 RPE65 都壞，感光原料補不回來，感光細胞就算還活著也接不到光。變形的原料又堆在色素上皮細胞裡，感光細胞慢慢受傷、消失。變化愈嚴重，視力愈早出問題：最重的在一歲以內，較輕的到兒童或青少年期才明顯。只帶一份變化的人不會得這種病。"
+  src: [ml-rpe65, gr-rpe65]
+conditions:
+  - name: "萊伯氏先天性黑矇症第二型"
+    text: "嬰兒期就看不清楚的遺傳病，每 10 萬名新生兒約有 2 到 3 人得萊伯氏先天性黑矇症，其中最多一成是 RPE65 造成。視力在十歲前還算穩定，十幾歲起再往下掉。"
+    src: [mlc-lca, ml-rpe65, gr-rpe65]
+  - condition: retinitis-pigmentosa
+    name: "色素性視網膜病變"
+    text: "RPE65 還剩一點作用時，發病比較晚，表現得像青少年型的色素性視網膜病變。"
+    src: [gr-rpe65]
+medicines:
+  - name: "voretigene neparvovec（Luxturna）"
+    text: "這類眼病第一個核准的基因治療，動手術把正常的 RPE65 送到視網膜下。31 人的試驗，一年後治療組在昏暗處繞過障礙物的能力明顯進步，65% 的人能在最暗的一級光線下走完，沒有治療的對照組一個也沒有。美國 2017 年核准，台灣 2022 年核准。"
+    src: [russell-2017, meta-2026, fda-luxturna, tfda]
+  - name: "核准以後才看清楚的事"
+    text: "2026 年美國追蹤 87 位病人，中位數 3.7 年，27% 出現視網膜局部萎縮，多半輕微，視力和感光的進步三年後還在。同年一篇整合 511 隻眼睛的分析，估計萎縮的比例更高，約 45%；對光的敏感度變好，視力表上則是兒童第一年進步較多，之後這個優勢就看不出來。"
+    src: [pass-2026, meta-2026]
+testing:
+  text: "這是少數「驗完基因就可能有藥」的眼病，所以報告要驗得很確實：兩份 RPE65 都要有致病的變化，而且真的分別在兩份上。光有基因還不夠，醫師要確認視網膜還有足夠的活細胞，因為基因治療只能救還活著的細胞，已經消失的長不回來。"
+  src: [gr-rpe65, fda-luxturna, tfda]
+taiwan:
+  text: "台灣有兩張 Luxturna 許可證，都在 2022 年發出：一張給萊伯氏先天性黑矇症，走罕見疾病藥物的路；另一張給其他 RPE65 造成的視網膜病變。健保署 2026-11-23 版的眼科用藥給付規定裡，沒有這個藥。病人很少：312 個遺傳性視網膜病變家庭的研究裡，最多的是 ABCA4（27 家），RPE65 不在前十二名。"
+  src: [tfda, nhi-eye, tw-ird-2021]
+story:
+  text: "2001 年，一群天生幾乎看不見的狗幫了大忙。牠們和病人一樣，兩份 RPE65 都壞。研究團隊用 AAV 把正常的基因送到牠們的視網膜下，狗恢復了視覺。在這以前，這類眼病的基因治療只在小型囓齒動物身上成功過。接著進入人體試驗，16 年後變成美國核准的藥。從狗到人，用的是同一個想法：缺哪個基因，就把哪個基因送回去。"
+  src: [acland-2001, russell-2017, fda-luxturna]
+sources:
+  - key: ml-rpe65
+    title: "RPE65 gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/rpe65/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlc-lca
+    title: "Leber congenital amaurosis"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/condition/leber-congenital-amaurosis/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: gr-rpe65
+    title: "Autosomal Recessive RPE65-Related Retinal Degeneration（GeneReviews）"
+    publisher: "華盛頓大學 GeneReviews，美國國家醫學圖書館收錄"
+    url: "https://europepmc.org/article/MED/31725251"
+    type: paper
+    lang: en
+    published: "2026-01-08"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。"
+  - key: acland-2001
+    title: "Gene therapy restores vision in a canine model of childhood blindness"
+    publisher: "Nature Genetics"
+    url: "https://europepmc.org/article/MED/11326284"
+    type: paper
+    lang: en
+    published: "2001-05"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要。"
+  - key: russell-2017
+    title: "Efficacy and safety of voretigene neparvovec (AAV2-hRPE65v2) in patients with RPE65-mediated inherited retinal dystrophy: a randomised, controlled, open-label, phase 3 trial"
+    publisher: "The Lancet"
+    url: "https://europepmc.org/article/MED/28712537"
+    type: paper
+    lang: en
+    published: "2017-07-14"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要。"
+  - key: pass-2026
+    title: "Interim Results from a Multicenter Observational Safety Study of Patients Treated with Voretigene Neparvovec-Rzyl in the United States"
+    publisher: "Ophthalmology"
+    url: "https://europepmc.org/article/MED/42486371"
+    type: paper
+    lang: en
+    published: "2026-07-22"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要。"
+  - key: meta-2026
+    title: "Real World Efficacy and Safety of Voretigene Neparvovec in patients with RPE65-mediated Retinal Dystrophy: A Systematic Review and Meta-analysis"
+    publisher: "American Journal of Ophthalmology"
+    url: "https://europepmc.org/article/MED/43110401"
+    type: paper
+    lang: en
+    published: "2026-11-29"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要。"
+  - key: tw-ird-2021
+    title: "Genetic characteristics and epidemiology of inherited retinal degeneration in Taiwan"
+    publisher: "npj Genomic Medicine"
+    url: "https://europepmc.org/article/PMC/PMC7896090"
+    type: paper
+    lang: en
+    published: "2021-02-19"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取全文。"
+  - key: fda-luxturna
+    title: "LUXTURNA"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/luxturna"
+    type: regulator
+    lang: en
+    published: "2022-06-09"
+    accessed: "2026-12-25"
+    note: "核准函日期 2017-12-19；仿單見 openFDA。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證，發證日 2022-09-15 與 2022-12-19。"
+  - key: nhi-eye
+    title: "藥品給付規定第 14 節 眼科製劑（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+    url: "https://nhi.hematology.tw/ch/14"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "逐條查閱第 14 節目錄，並在其他各節查 Luxturna，沒有結果。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-14, checkedBy: gene-checker-e, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證與健保條文；補上整合分析的視網膜萎縮比例約 45%，並改正兩篇 2026 年研究的結論寫法。" }

@@ -1,0 +1,177 @@
+symbol: BCL2
+nameEn: BCL2 apoptosis regulator
+aliases:
+  - Bcl-2
+  - PPP1R50
+hgnc: HGNC:990
+location: 18q21.33
+product: Bcl-2 蛋白質（細胞凋亡的調節者）
+aminoAcids: 239
+group: cancer
+oneLiner: 擋住細胞的自我淘汰程式，讓細胞活得比較久
+does:
+  text: 細胞有一套自我淘汰的程式，叫做細胞凋亡。Bcl-2 蛋白守在細胞的發電廠粒線體上，不讓啟動凋亡的物質漏出來，細胞就能繼續活著，在血球和神經細胞都看得到這種作用。它還會壓住細胞自噬，也就是細胞拆解自己零件回收利用的過程。
+  src:
+    - up-bcl2
+changes:
+  text: 最有名的變化發生在濾泡性淋巴瘤：第 14 和第 18 號染色體互換片段，把 BCL2 搬到抗體基因旁邊，那裡在 B 細胞裡一直很活躍，Bcl-2 就做得太多。細胞該死不死，慢慢累積，再加上其他變化才變成癌症。當年的研究在正常的 B 細胞和 T 細胞裡都找不到這種變化。
+  src:
+    - tsujimoto
+    - vaux
+    - fl-neg
+conditions:
+  - condition: follicular-lymphoma
+    name: 濾泡性淋巴瘤
+    text: 國外約 85% 到 90% 的病人有 BCL2 重排，是診斷的重要線索。沒有重排也可能是這種淋巴瘤，要靠其他特徵判斷。
+    src:
+      - fl-neg
+  - condition: chronic-lymphocytic-leukemia
+    name: 慢性淋巴球性白血病
+    text: 不管有沒有用過其他藥，BCL2 抑制劑都是美國核准的選擇之一。它常和別的標靶藥或抗體一起用，治療一段固定時間後停藥。
+    src:
+      - amplify
+      - label-ven
+  - condition: acute-myeloid-leukemia
+    name: 急性骨髓性白血病
+    text: 年紀大或有其他疾病、不適合高強度化療的病人，可以用 BCL2 抑制劑搭配較溫和的藥。
+    src:
+      - viale
+      - label-ven
+  - condition: mantle-cell-lymphoma
+    name: 被套細胞淋巴瘤
+    text: 其他治療失敗後，新一代 BCL2 抑制劑 sonrotoclax 在美國是後線選擇之一。
+    src:
+      - fda-onc
+medicines:
+  - name: venetoclax（唯可來）
+    text: 直接擋住 Bcl-2 的口服藥，台灣 2018 年核准，用於慢性淋巴球性白血病和急性骨髓性白血病。三期試驗 VIALE-A（431 人）中，加上它的病人存活期中位數 14.7 個月，對照組 9.6 個月。要防範腫瘤溶解症候群和感染。
+    src:
+      - viale
+      - label-ven
+      - tfda
+  - name: venetoclax 加 acalabrutinib
+    text: 兩種口服藥一起用、固定時間後停藥的組合，美國 2026 年 2 月核准用於慢性淋巴球性白血病。三期試驗 AMPLIFY（867 位沒治療過、也沒有 17p 缺失的病人）中，三年後沒有惡化的比例是 76.5%，化學免疫治療組 66.5%；常見嗜中性白血球低下。台灣的適應症還沒有這個組合。
+    src:
+      - fda-onc
+      - amplify
+      - tfda
+  - name: sonrotoclax（百悅達、Beqalzi）
+    text: 百濟神州（BeOne）的新一代藥。中國 2026 年 1 月有條件核准，用於慢性淋巴球性白血病和被套細胞淋巴瘤；美國 2026 年 5 月以加速核准用於後者。台灣未核准。
+    src:
+      - sonro
+      - fda-onc
+      - tfda
+testing:
+  text: 懷疑是濾泡性淋巴瘤時，病理科會染 Bcl-2 蛋白，也可以用螢光探針檢查 BCL2 是否搬家。染色陽性不代表基因有重排，兩種檢查看的東西不同。
+  src:
+    - fl-tw
+    - fl-neg
+taiwan:
+  text: 台灣 93 名濾泡性淋巴瘤病人中，只有 47% 有 BCL2 重排，研究者回顧文獻後認為是全世界最低的地區之一。健保給付 venetoclax 用於兩種情況：帶有 17p 缺失、治療過又惡化的慢性淋巴球性白血病，以及無法接受高強度化療的新診斷急性骨髓性白血病。
+  src:
+    - fl-tw
+    - nhi
+story:
+  text: 1984 年，研究者從帶有第 14、18 號染色體互換的白血病細胞裡找到這個基因，取名 bcl-2，但不知道它怎麼致癌。1988 年，另一組人把它放進要靠生長因子才能活的血球細胞株，再拿走生長因子，結果細胞停止分裂，卻沒有死。原來它不是踩油門，而是拆掉自毀裝置。三十年後的 2018 年，直接擋住它的 venetoclax 在台灣拿到許可證。
+  src:
+    - tsujimoto
+    - vaux
+    - tfda
+sources:
+  - key: up-bcl2
+    title: UniProt：BCL2（P10415）
+    publisher: UniProt
+    url: https://rest.uniprot.org/uniprotkb/P10415
+    type: dataset
+    lang: en
+    accessed: '2026-12-25'
+  - key: tsujimoto
+    title: Cloning of the chromosome breakpoint of neoplastic B cells with the t(14;18) chromosome translocation
+    publisher: Science
+    url: https://europepmc.org/article/MED/6093263
+    type: paper
+    lang: en
+    published: 1984-11
+    accessed: '2026-12-25'
+  - key: vaux
+    title: Bcl-2 gene promotes haemopoietic cell survival and cooperates with c-myc to immortalize pre-B cells
+    publisher: Nature
+    url: https://europepmc.org/article/MED/3262202
+    type: paper
+    lang: en
+    published: 1988-09
+    accessed: '2026-12-25'
+  - key: fl-neg
+    title: 'Transformation of t(14;18)-negative follicular lymphoma to plasmablastic lymphoma: a case report with analysis of genetic evolution'
+    publisher: Diagnostic Pathology
+    url: https://europepmc.org/article/MED/38909266
+    type: paper
+    lang: en
+    published: '2024-06-22'
+    accessed: '2026-12-25'
+  - key: amplify
+    title: Fixed-Duration Acalabrutinib Combinations in Untreated Chronic Lymphocytic Leukemia
+    publisher: New England Journal of Medicine
+    url: https://europepmc.org/article/MED/39976417
+    type: paper
+    lang: en
+    published: '2025-02-05'
+    accessed: '2026-12-25'
+  - key: label-ven
+    title: openFDA：Venclexta（venetoclax） 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22VENCLEXTA%22&limit=1
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: viale
+    title: Azacitidine and Venetoclax in Previously Untreated Acute Myeloid Leukemia
+    publisher: New England Journal of Medicine
+    url: https://europepmc.org/article/MED/32786187
+    type: paper
+    lang: en
+    published: 2020-08
+    accessed: '2026-12-25'
+  - key: fda-onc
+    title: Oncology / Hematologic Malignancies Approval Notifications
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancer-hematologic-malignancies-approval-notifications
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+    note: 以成分英文名查詢，資料下載於 2026-12-22
+  - key: sonro
+    title: 'Sonrotoclax: First Approval'
+    publisher: Drugs
+    url: https://europepmc.org/article/MED/42047966
+    type: paper
+    lang: en
+    published: '2026-04-28'
+    accessed: '2026-12-25'
+  - key: fl-tw
+    title: 'Follicular lymphoma in Taiwan: a low frequency of t(14;18), with grade 3A tumours more closely related to grade 3B than to low-grade tumours'
+    publisher: Histopathology
+    url: https://europepmc.org/article/MED/23631722
+    type: paper
+    lang: en
+    published: '2013-04-30'
+    accessed: '2026-12-25'
+  - key: nhi
+    title: 藥品給付規定 9.71 Venetoclax（114/10/1）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.71
+    type: law
+    lang: zh-TW
+    published: '2025-10-01'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-13, checkedBy: gene-checker-c, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔與健保條文；統一慢性淋巴球性白血病譯名，補上 AMPLIFY 的病人條件與副作用，更正 1988 年實驗用的細胞。" }

@@ -1,0 +1,167 @@
+symbol: NRAS
+nameEn: NRAS proto-oncogene, GTPase
+aliases:
+  - N-ras
+hgnc: HGNC:7989
+location: 1p13.2
+product: N-Ras 蛋白質（會水解 GTP 的訊號開關）
+aminoAcids: 189
+group: cancer
+oneLiner: RAS 家族的訊號開關，卡在「開」就會一直催生長
+does:
+  text: N-Ras 像一個電燈開關，抓到 GTP 這種小分子時打開，把它分解成 GDP 後就關上。開著的時候，它把細胞外面的生長訊號一路傳到細胞核，告訴細胞要分裂還是要成熟。它有兩個很像的親戚 KRAS 和 HRAS，三個基因合稱 RAS 家族。
+  src:
+    - ml-nras
+changes:
+  text: 常見的是只換掉一個胺基酸，例如第 61 個位置，結果 N-Ras 關不掉，細胞就一直分裂。這種變化多半是後天的，只在腫瘤細胞裡，不會傳給孩子。少數人天生帶有較輕微的變異，會得努南氏症候群；目前沒看到這些人因此更容易得癌。
+  src:
+    - ml-nras
+conditions:
+  - condition: melanoma
+    name: 黑色素瘤
+    text: 美國癌症基因體圖譜計畫分析 333 個皮膚黑色素瘤，28% 屬於 RAS 突變型，是僅次於 BRAF 型的第二大群。美國目前核准的標靶藥只對 BRAF 型有效，這一群還沒有專用的藥。
+    src:
+      - pdq-mel
+  - condition: colorectal-cancer
+    name: 大腸直腸癌
+    text: 轉移後選藥一定要看它。NRAS 或 KRAS 任一個有突變，抗 EGFR 的抗體藥就沒有幫助，甚至可能更差。
+    src:
+      - prime
+  - condition: acute-lymphoblastic-leukemia
+    name: 急性淋巴性白血病
+    text: 台灣 530 名 B 細胞型的病童中，10.8% 的白血病細胞有 NRAS 突變，和 KRAS 的 10.2% 差不多。
+    src:
+      - all-tw
+  - name: 巨大先天性黑色素痣
+    text: 胚胎發育時，某個色素細胞的 NRAS 發生突變，孩子出生就有大片黑痣，日後得黑色素瘤的風險較高。
+    src:
+      - ml-nras
+medicines:
+  - name: cetuximab、panitumumab（反向指標）
+    text: 不是針對 NRAS 的藥，而是大腸直腸癌用藥前要先驗 RAS。台灣的適應症大多限 RAS 沒有突變的腫瘤（例外是 panitumumab 和 sotorasib 併用，用於 KRAS G12C 突變）；健保給付 cetuximab 也要求附上 All-RAS 檢測報告。
+    src:
+      - tfda
+      - nhi
+  - name: tunlametinib
+    text: 擋住下游 MEK 的口服藥，中國 2024 年 3 月有條件核准，用於 PD-1 抗體治療失敗的 NRAS 突變晚期黑色素瘤。核准依據的是替代指標，還要後續試驗證實療效。台灣未核准。
+    src:
+      - tunla-first
+      - tfda
+  - name: binimetinib
+    text: 402 人的三期試驗 NEMO 比較它和化療，疾病沒有惡化的時間中位數是 2.8 個月，化療組 1.5 個月，差距很小；常見的嚴重副作用是肌酸激酶上升。台灣許可證只限 BRAF V600 突變，不包括 NRAS。
+    src:
+      - nemo
+      - tfda
+  - name: daraxonrasib（Rasonque）
+    text: 能擋住整個 RAS 家族「開啟」狀態的口服藥，美國 2026 年 8 月核准，用於治療過或不適合多種藥物化療的轉移性胰臟癌。用在 NRAS 突變的黑色素瘤還在研究，2026 年的論文只報告 2 名病人，一人腫瘤縮小，另一人惡化。台灣未核准。
+    src:
+      - fda-onc
+      - darax-mel
+      - tfda
+taiwan:
+  text: 台灣 119 個皮膚黑色素瘤的研究中，NRAS 突變占 10.1%，BRAF 突變占 14.3%，作者認為兩者在台灣都不多見。有 NRAS 突變的人比較常已經轉移到淋巴結，但存活時間沒有明顯差別。
+  src:
+    - mel-tw
+story:
+  text: 1983 年初，研究者把神經母細胞瘤的 DNA 放進小鼠細胞，小鼠細胞開始亂長。他們找出肇事的那一段，發現它和先前在膀胱癌、肺癌、大腸癌找到的兩個致癌基因不同，但可能是同一個家族。這就是後來的 NRAS，N 代表神經母細胞瘤（neuroblastoma）。
+  src:
+    - shimizu
+    - ml-nras
+sources:
+  - key: ml-nras
+    title: MedlinePlus Genetics：NRAS 基因
+    publisher: 美國國家醫學圖書館（NLM）
+    url: https://medlineplus.gov/genetics/gene/nras/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: pdq-mel
+    title: Melanoma Treatment (PDQ) – Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/skin/hp/melanoma-treatment-pdq
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: prime
+    title: Panitumumab-FOLFOX4 treatment and RAS mutations in colorectal cancer
+    publisher: New England Journal of Medicine
+    url: https://europepmc.org/article/MED/24024839
+    type: paper
+    lang: en
+    published: 2013-09
+    accessed: '2026-12-25'
+  - key: all-tw
+    title: Mutational status of NRAS, KRAS, and PTPN11 genes is associated with genetic/cytogenetic features in children with B-precursor acute lymphoblastic leukemia
+    publisher: Pediatric Blood & Cancer
+    url: https://europepmc.org/article/MED/28853218
+    type: paper
+    lang: en
+    published: '2017-08-29'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+    note: 以成分英文名查詢，資料下載於 2026-12-22
+  - key: nhi
+    title: 藥品給付規定 9.27 Cetuximab（115/5/1）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/9.27
+    type: law
+    lang: zh-TW
+    published: '2026-05-01'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明
+  - key: tunla-first
+    title: 'Tunlametinib: First Approval'
+    publisher: Drugs
+    url: https://europepmc.org/article/MED/39034326
+    type: paper
+    lang: en
+    published: '2024-07-22'
+    accessed: '2026-12-25'
+  - key: nemo
+    title: Binimetinib versus dacarbazine in patients with advanced NRAS-mutant melanoma (NEMO)
+    publisher: The Lancet Oncology
+    url: https://europepmc.org/article/MED/28284557
+    type: paper
+    lang: en
+    published: '2017-03-09'
+    accessed: '2026-12-25'
+  - key: fda-onc
+    title: Oncology / Hematologic Malignancies Approval Notifications
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancer-hematologic-malignancies-approval-notifications
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: darax-mel
+    title: Genetic Drivers of Sensitivity or Resistance to RAS(ON) Multiselective Inhibitors in NRAS-Mutated Melanoma
+    publisher: Cancer Research
+    url: https://europepmc.org/article/MED/42171647
+    type: paper
+    lang: en
+    published: 2026-08
+    accessed: '2026-12-25'
+  - key: mel-tw
+    title: Prevalence of BRAF and NRAS mutations in cutaneous melanoma patients in Taiwan
+    publisher: Journal of the Formosan Medical Association
+    url: https://europepmc.org/article/MED/25767048
+    type: paper
+    lang: en
+    published: '2015-03-10'
+    accessed: '2026-12-25'
+  - key: shimizu
+    title: Isolation and preliminary characterization of the transforming gene of a human neuroblastoma cell line
+    publisher: PNAS
+    url: https://europepmc.org/article/MED/6300838
+    type: paper
+    lang: en
+    published: 1983-01
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-13, checkedBy: gene-checker-c, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔與健保條文；補上抗 EGFR 藥在台灣的 KRAS G12C 例外，寫清楚 daraxonrasib 的美國核准條件。" }

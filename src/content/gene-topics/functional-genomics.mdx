@@ -1,0 +1,448 @@
+---
+title: 功能基因體學
+titleEn: Functional genomics
+part: field
+order: 11
+tagline: 把基因一個一個關掉，看細胞少了什麼
+description: 定序告訴我們基因的字母怎麼排，功能基因體學要回答每個基因在做什麼。這一頁講怎麼關掉基因、怎麼一次試兩萬個，以及這些實驗如何幫忙找新藥靶點、看懂檢測報告上意義不明的變化。
+keyFacts:
+  - label: 功能證據達到最高等級的人類蛋白質
+    value: 5,562 個
+    asOf: 2026-01
+    src: hpp2025
+    basis: study
+    note: 國際人類蛋白質體計畫 2025 年報告，全部列入 19,435 個
+  - label: 做過剔除小鼠分析的基因
+    value: 9,802 個
+    asOf: 2026-11
+    src: impc
+    basis: official
+    note: 國際小鼠表型分析聯盟第 25 版資料
+  - label: 一項篩選研究測量的細胞數
+    value: 2,200 萬個
+    asOf: 2026-08
+    src: tcell
+    basis: study
+    note: 4 位捐贈者的 T 細胞，逐一調降所有有在運作的基因
+  - label: 人類基因體裡可能的調控片段
+    value: 237 萬段
+    asOf: 2026-01
+    src: ccre
+    basis: study
+    note: ENCODE 登錄的「候選」片段，不是每一段都確認有作用
+milestones:
+  - year: '1989'
+    text: 第一批用胚胎幹細胞做出的基因剔除小鼠發表，研究人員從此能在整隻動物身上測試單一基因。
+    src:
+      - nobel2007
+  - year: '1998'
+    text: Andrew Fire 與 Craig Mello 發表 RNA 干擾：雙股 RNA 能讓指定的基因安靜下來。
+    src:
+      - nobel2006
+  - year: '2003'
+    text: 美國啟動 ENCODE 計畫，開始替人類基因體裡有功能的片段編目錄。
+    src:
+      - encode
+  - year: '2013'
+    text: 用 73,000 條嚮導 RNA 在人類細胞做全基因體 CRISPR 篩選的方法發表。
+    src:
+      - crispr-screen
+  - year: '2016'
+    text: Perturb-seq 把 CRISPR 和單細胞 RNA 定序合在一起，能看到關掉一個基因後整個細胞的反應。
+    src:
+      - perturb2016
+  - year: '2018'
+    text: BRCA1 將近 4,000 種單一字母的改變，逐一做出來測過功能。
+    src:
+      - brca1-2018
+  - year: '2026'
+    text: 2,200 萬個人類 T 細胞的全基因體篩選發表，是藥廠與研究機構擴大規模的例子之一。
+    src:
+      - tcell
+players:
+  - company: illumina
+    name: Illumina
+    text: 2026 年 1 月推出 Billion Cell Atlas，要在兩百多種細胞株上逐一改變基因；7 月公布已定序超過 3.5 億個細胞。
+    src:
+      - bca
+      - bca-july
+  - company: novartis
+    name: 諾華（Novartis）
+    text: 開發針對 WRN 的藥 HRO761，用在 DNA 修補有缺陷的癌症，一期試驗收了 123 人，已不再收新病人，試驗仍在進行。
+    src:
+      - wrn-hro
+  - name: Broad 研究所 DepMap
+    text: 收集 2,000 多種癌症細胞模型，公開每一種癌細胞少了哪個基因就活不下去的資料。
+    src:
+      - depmap
+  - name: 國際小鼠表型分析聯盟（IMPC）
+    text: 各國實驗室用同一套流程做剔除小鼠，把結果放在網路上供人查詢。
+    src:
+      - impc
+      - impc-paper
+  - name: Arc 研究所
+    text: 2025 年起舉辦「虛擬細胞」比賽，看電腦能不能預測關掉一個基因後細胞的反應。
+    src:
+      - vcc
+  - name: 中央研究院 RNA 技術平台與基因操控核心設施
+    text: 備有人類與小鼠全基因體的 RNA 干擾和 CRISPR 試劑庫，提供國內學界和業界做篩選。
+    src:
+      - sinica-rnai
+genes:
+  - bcl11a
+  - brca1
+  - brca2
+drugs:
+  - olaparib
+  - exagamglogene-autotemcel
+conditions:
+  - breast-cancer
+  - colorectal-cancer
+related:
+  - crispr-cas
+  - transcriptomics-single-cell
+  - proteomics-multiomics
+  - panel-exome-genome
+  - ai-genomics
+  - sirna-aso
+plates: []
+glossary:
+  - gene
+  - protein
+  - mrna
+  - gene-editing
+sources:
+  - key: ebi
+    title: What is functional genomics?
+    publisher: 歐洲生物資訊研究所（EMBL-EBI）
+    url: https://www.ebi.ac.uk/training/online/courses/functional-genomics-i-introduction-and-design/what-is-functional-genomics/
+    type: other
+    lang: en
+    accessed: '2026-12-25'
+  - key: hpp2025
+    title: The 2025 Report on the Human Proteome from the HUPO Human Proteome Project
+    publisher: Journal of Proteome Research（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/41490290
+    type: paper
+    lang: en
+    published: '2026-01-05'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: unknome
+    title: 'Functional unknomics: Systematic screening of conserved genes of unknown function'
+    publisher: PLoS Biology
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10409296/
+    type: paper
+    lang: en
+    published: '2023-08-08'
+    accessed: '2026-12-25'
+    note: 透過 NCBI 官方 API 讀取全文
+  - key: nhgri-ko
+    title: Knockout Mice Fact Sheet
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/about-genomics/fact-sheets/Knockout-Mice-Fact-Sheet
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: impc
+    title: IMPC Data Release 25.0 Notes
+    publisher: 國際小鼠表型分析聯盟（IMPC）
+    url: https://www.mousephenotype.org/data/release
+    type: dataset
+    lang: en
+    published: '2026-11-16'
+    accessed: '2026-12-25'
+  - key: impc-paper
+    title: 'International Mouse Phenotyping Consortium Portal: facilitating investigation of gene function and providing insights into human disease'
+    publisher: Nucleic Acids Research（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/41231752
+    type: paper
+    lang: en
+    published: 2026-01
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: impc2016
+    title: High-throughput discovery of novel developmental phenotypes
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/27626380
+    type: paper
+    lang: en
+    published: '2016-09-14'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: nobel2006
+    title: 'The Nobel Prize in Physiology or Medicine 2006: Press release'
+    publisher: 諾貝爾獎官方網站
+    url: https://www.nobelprize.org/prizes/medicine/2006/press-release/
+    type: press-release
+    lang: en
+    published: '2006-10-02'
+    accessed: '2026-12-25'
+  - key: nobel2007
+    title: 'The Nobel Prize in Physiology or Medicine 2007: Press release'
+    publisher: 諾貝爾獎官方網站
+    url: https://www.nobelprize.org/prizes/medicine/2007/press-release/
+    type: press-release
+    lang: en
+    published: '2007'
+    accessed: '2026-12-25'
+  - key: encode
+    title: The Encyclopedia of DNA Elements (ENCODE)
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/Funded-Programs-Projects/ENCODE-Project-ENCyclopedia-Of-DNA-Elements
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: crispr-screen
+    title: Genetic screens in human cells using the CRISPR-Cas9 system
+    publisher: Science（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/24336569
+    type: paper
+    lang: en
+    published: '2013-12-12'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: perturb2016
+    title: 'Perturb-Seq: Dissecting Molecular Circuits with Scalable Single-Cell RNA Profiling of Pooled Genetic Screens'
+    publisher: Cell（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/27984732
+    type: paper
+    lang: en
+    published: '2016-12-01'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: perturb2022
+    title: Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq
+    publisher: Cell（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/35688146
+    type: paper
+    lang: en
+    published: '2022-06-09'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: tcell
+    title: Genome-scale perturb-seq in primary human CD4+ T cells maps context-specific regulators of T cell programs and human immune traits
+    publisher: Cell（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/42664972
+    type: paper
+    lang: en
+    published: '2026-08-28'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: bca
+    title: Illumina introduces Billion Cell Atlas to accelerate AI and drug discovery
+    publisher: Illumina
+    url: https://www.illumina.com/company/news-center/press-releases/2026/fda84c92-b4b3-4691-a402-35555abe8605.html
+    type: press-release
+    lang: en
+    published: '2026-01-13'
+    accessed: '2026-12-25'
+  - key: bca-july
+    title: Illumina expands Billion Cell Atlas program with new AI drug developers
+    publisher: Illumina
+    url: https://www.illumina.com/company/news-center/press-releases/2026/27191.html
+    type: press-release
+    lang: en
+    published: '2026-07-16'
+    accessed: '2026-12-25'
+  - key: parp2005
+    title: Specific killing of BRCA2-deficient tumours with inhibitors of poly(ADP-ribose) polymerase
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/15829966
+    type: paper
+    lang: en
+    published: 2005-04
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+    note: 以成分英文名查詢
+  - key: wrn2019
+    title: WRN helicase is a synthetic lethal target in microsatellite unstable cancers
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/30971823
+    type: paper
+    lang: en
+    published: '2019-04-10'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: wrn-hro
+    title: Study of HRO761 Alone or in Combination in Cancer Patients With Specific DNA Alterations（NCT05838768）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05838768
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+    note: 透過 ClinicalTrials.gov 官方 API 讀取
+  - key: wrn-trial
+    title: A Study to Evaluate the Efficacy of VVD-133214 in Combination With Pembrolizumab Compared With Pembrolizumab Alone（NCT07811193）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07811193
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+    note: 透過 ClinicalTrials.gov 官方 API 讀取
+  - key: bcl11a-enhancer
+    title: BCL11A enhancer dissection by Cas9-mediated in situ saturating mutagenesis
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/26375006
+    type: paper
+    lang: en
+    published: '2015-09-16'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: casgevy
+    title: CASGEVY 美國仿單
+    publisher: 美國 FDA
+    url: https://www.fda.gov/media/174615/download
+    type: regulator
+    lang: en
+    published: 2026-07
+    accessed: '2026-12-25'
+  - key: brca1-2018
+    title: Accurate classification of BRCA1 variants with saturation genome editing
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/30209399
+    type: paper
+    lang: en
+    published: '2018-09-12'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: brca2-2025
+    title: Functional evaluation and clinical classification of BRCA2 variants
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/39779857
+    type: paper
+    lang: en
+    published: '2025-01-08'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: brca1-2026
+    title: Saturation genome editing of BRCA1 across cell types improves interpretation of variant pathogenicity
+    publisher: Nature Genetics（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/43015421
+    type: paper
+    lang: en
+    published: '2026-11-11'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: genetic-support
+    title: Refining the impact of genetic evidence on clinical success
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/38632401
+    type: paper
+    lang: en
+    published: '2024-04-17'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: ccre
+    title: An expanded registry of candidate cis-regulatory elements
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/41501460
+    type: paper
+    lang: en
+    published: '2026-01-07'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: igvf
+    title: Deciphering the impact of genomic variation on function
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/39232149
+    type: paper
+    lang: en
+    published: '2024-09-04'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: dl2025
+    title: Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines
+    publisher: Nature Methods（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/40759747
+    type: paper
+    lang: en
+    published: '2025-08-04'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: vcc
+    title: 'The 2026 Virtual Cell Challenge: predicting perturbation responses in cell contexts a model has never seen'
+    publisher: Arc Institute
+    url: https://arcinstitute.org/news/virtual-cell-challenge-2026
+    type: association
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: depmap
+    title: DepMap Portal
+    publisher: Broad Institute
+    url: https://depmap.org/portal/
+    type: dataset
+    lang: en
+    accessed: '2026-12-25'
+    note: 2026 年第三季版本
+  - key: sinica-rnai
+    title: RNA 技術平台與基因操控核心設施
+    publisher: 中央研究院生醫轉譯研究中心
+    url: https://biotrec.sinica.edu.tw/pages/2093
+    type: government
+    lang: zh-TW
+    published: '2026-07-02'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: gene-writer-3
+  checkedBy: gene-topic-checker-7
+  checkedOn: "2026-12-25"
+  notes: 逐句對照來源與食藥署許可證檔；補上調控片段已有九成以上測過活性、2.6 倍的計算起點，並改正 WRN 試驗狀態與虛擬細胞比賽的說法。
+---
+
+## 有了基因清單，還不知道每個基因在做什麼
+
+把人的 DNA 全部讀完，得到的是一份清單：哪裡有<Term id="gene">基因</Term>，字母怎麼排。功能基因體學要在清單旁邊補上說明：這些基因，還有基因和基因之間的 DNA，在身體裡負責什麼，怎麼合起來造成我們看得到的特徵。它通常一次看整個基因體，再縮小到少數幾個值得細查的基因。<Cite k="ebi" />
+
+這份說明還缺很多。國際人類蛋白質體計畫 2025 年的報告列出 19,435 個人類<Term id="protein">蛋白質</Term>，功能證據達到最高等級的只有 5,562 個。<Cite k="hpp2025" />研究也習慣集中在已經有名的蛋白質上，冷門的就一直冷門。有一個團隊反過來，挑出 260 個人和果蠅都有、但沒人懂的基因，在果蠅身上逐一調降。有些基因一調降，果蠅就活不成；其他的影響到生育、發育、活動能力或對壓力的抵抗力。<Cite k="unknome" />
+
+<Callout type="analogy" title="讓員工輪流請假">
+一家公司有兩萬名員工，你只有名冊，沒有職稱。想知道誰負責什麼，可以讓每個人輪流請一天假，看公司哪裡出問題。功能基因體學就是這樣做：一次關掉一個基因，看細胞或動物少了什麼。有時候請假的人有同事代班，表面上看不出來，要兩個人同時請假才會出事。
+</Callout>
+
+## 關掉一個基因的三種方法
+
+**剔除小鼠。** 讓小鼠的某個基因永久失效，再看整隻動物有什麼變化。人和小鼠有很多相同的基因，所以小鼠的變化能當作線索。<Cite k="nhgri-ko" />國際小鼠表型分析聯盟用同一套流程一個一個做，到 2026 年 11 月已分析 9,802 個基因。<Cite k="impc" />它較早的報告就發現，先做的 1,751 個基因裡，有 410 個少了會致命。另一個意外是，就算小鼠的遺傳背景相同，同一種剔除造成的影響也常常不一樣。<Cite k="impc2016" />
+
+**RNA 干擾。** DNA 不動，改成破壞基因抄出來的<Term id="mrna">訊息 RNA</Term>，細胞就做不出那個蛋白質。這個現象 1998 年發表，2006 年獲得諾貝爾獎。<Cite k="nobel2006" />用同樣原理做成的藥，請看<TopicLink id="sirna-aso" />。
+
+**CRISPR。** 用<Term id="gene-editing">基因編輯</Term>工具剪斷指定的基因，讓它失效。<Cite k="crispr-screen" />另一種用法叫 CRISPR 干擾，只壓低基因的活動。<Cite k="perturb2022" />原理請看<TopicLink id="crispr-cas" />。
+
+## 一次試兩萬個基因：大規模篩選
+
+<FlowSteps title="CRISPR 篩選怎麼做" steps={[{ title: "做一套嚮導", detail: "替每個基因設計幾條嚮導 RNA，合起來有數萬條" }, { title: "放進細胞", detail: "用病毒送進一大群細胞，不同細胞關掉不同基因" }, { title: "加上考驗", detail: "例如加入藥物，或讓細胞繼續生長" }, { title: "數標籤", detail: "用定序數出哪些嚮導變多、哪些不見" }]} caption="依 2013 年 Science 論文整理" />
+
+這個方法 2013 年發表時，用了 73,000 條嚮導。研究人員加入一種有毒的藥，看哪些細胞活下來。結果活下來的細胞，缺的正是早就知道和這種藥有關的那組 DNA 修補基因，代表篩選抓得到對的答案。反過來找「一關掉細胞就長不下去」的基因，就能列出細胞少不了的基因。<Cite k="crispr-screen" />
+
+早期的篩選多半只看細胞死活。2016 年出現的 Perturb-seq 把 CRISPR 和單細胞 RNA 定序合在一起，關掉一個基因以後，細胞裡其他基因怎麼跟著變，都看得到。這篇論文分析了 20 萬個細胞。<Cite k="perturb2016" />2022 年的研究超過 250 萬個，<Cite k="perturb2022" />2026 年 8 月的研究用了 4 位捐贈者的 2,200 萬個 T 細胞。它發現同樣的 T 細胞，休息時和受到刺激時，發號施令的基因差很多。<Cite k="tcell" />單細胞定序怎麼做，請看<TopicLink id="transcriptomics-single-cell" />。
+
+藥廠也投入了。<CompanyChip id="illumina" />2026 年 1 月和三家大藥廠一起推出 10 億個細胞的計畫，<Cite k="bca" />到 7 月已定序超過 3.5 億個。<Cite k="bca-july" />在台灣，中央研究院的核心設施備有人類和小鼠全基因體的 RNA 干擾與 CRISPR 試劑庫，學界和業界都能申請使用。<Cite k="sinica-rnai" />
+
+## 怎麼變成藥，怎麼幫忙看檢測報告
+
+**找出癌細胞的弱點。** 兩個基因，少一個沒事，兩個都少細胞就死，這叫合成致死。<Cite k="wrn2019" />2005 年的實驗發現，<GeneLink id="brca2" /> 壞掉的細胞特別怕 PARP 這個酵素被擋住。<Cite k="parp2005" /><DrugChip id="olaparib" />就是擋住 PARP 的藥，2018 年 6 月在台灣取得許可證。<Cite k="tfda" />2019 年，研究人員又從大規模篩選的資料裡找到一組：DNA 修補有缺陷、「微衛星不穩定」的癌細胞，少不了 WRN 這個基因。<Cite k="wrn2019" />七年過去，針對 WRN 的藥還在人體試驗，其中一項<ConditionLink id="colorectal-cancer" />二期試驗 2026 年 9 月才開始。<Cite k="wrn-trial" />
+
+**找出可以調的開關。** 2015 年，研究人員用 CRISPR 沿著 <GeneLink id="bcl11a" /> 的一段調控 DNA 一點一點剪，找出其中的要害，並確認從這裡下手可以讓細胞重新製造胎兒型血紅素。<Cite k="bcl11a-enhancer" />治療鐮刀型貧血的 <DrugChip id="exagamglogene-autotemcel" />，剪的就是這個基因在紅血球裡用的調控區。<Cite k="casgevy" />它在台灣還沒有核准。<Cite k="tfda" />
+
+**看懂報告上的問號。** 基因檢測常找到沒人見過的變化，不知道有沒有害。2018 年，研究人員把 <GeneLink id="brca1" /> 重要區段將近 4,000 種單一字母的改變都做出來測，結果和已知的致病判斷幾乎完全一致。<Cite k="brca1-2018" />2025 年用同樣的方法測 BRCA2 的 6,959 種變化，再套進臨床分類標準，91% 可以歸到「致病或可能致病」，或「無害或可能無害」。<Cite k="brca2-2025" />
+
+這些工作值得做，還有一個理由：2024 年的一篇分析估計，有遺傳證據支持的藥物構想，進入臨床試驗後走到核准的機會，約是沒有遺傳證據的 2.6 倍。<Cite k="genetic-support" />
+
+## 還沒解決的問題
+
+**培養皿裡的細胞不等於人。** 2026 年 11 月發表的研究，把 BRCA1 的變化放進兩種細胞來測。在實驗室常用的 HAP1 細胞裡判為失效的變化，有將近一半在乳房上皮細胞裡看起來正常。研究人員再追查，這些變化是壞了一部分，帶來的癌症風險介於中間。<Cite k="brca1-2026" />只看一種細胞，可能把人嚇得太過，也可能說得太輕。
+
+**調控片段還要一一對上用途。** ENCODE 計畫在 2026 年 1 月登錄了 237 萬段可能控制基因開關的 DNA。九成以上已經用各種實驗測過活性，<Cite k="ccre" />但哪一段在哪種細胞裡管哪個基因、改了一個字母會怎樣，要靠後續的大型計畫繼續測。<Cite k="igvf" />
+
+**電腦還不太會預測。** 很多團隊想做「虛擬細胞」：輸入要關掉的基因，電腦就說出細胞的反應。2025 年的一項比較測了五個大型基礎模型和兩個深度學習模型，沒有一個贏過很簡單的計算方式。<Cite k="dl2025" />Arc 研究所 2026 年的比賽把題目改得更接近實際需要，要求預測六種模型從沒看過的細胞株。<Cite k="vcc" />做得好的話，有些實驗就不必做；目前還是得靠實驗確認。

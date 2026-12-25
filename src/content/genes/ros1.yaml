@@ -1,0 +1,160 @@
+symbol: ROS1
+nameEn: "ROS proto-oncogene 1, receptor tyrosine kinase"
+nameZh: "ROS1 原致癌基因"
+aliases: ["MCF3", "ROS", "c-ros-1"]
+hgnc: "HGNC:10261"
+location: 6q22.1
+product: "ROS1，體型很大的受體酪胺酸激酶"
+aminoAcids: 2347
+group: cancer
+oneLiner: "幫精子在副睪成熟的開關，接錯時會變成肺癌"
+does:
+  text: "ROS1 平常很低調，只在少數上皮細胞出現，最清楚的例子是副睪，也就是精子離開睪丸後待著成熟的管子。睪丸送出一種叫 NELL2 的蛋白質，接上 ROS1，副睪的細胞才會發育好。沒有 Ros1 的公鼠做得出精子，在體內卻沒辦法讓卵受精。這些主要是老鼠的研究，它在成人身上還做什麼，所知不多。"
+  src: [ros1-mouse, nell2-2020]
+changes:
+  text: "癌症裡的問題是錯接。ROS1 的後半段斷下來，黏到 CD74 等其他基因上，拼成一個不用等訊號就一直開著的融合蛋白。這種融合是在腫瘤細胞裡找到的。用藥一段時間後，激酶還可能再換掉一個胺基酸，最常被提到的是 G2032R，會讓早期的藥抓不住。"
+  src: [tw-ros1, ros1-review, fig-ros1]
+conditions:
+  - condition: non-small-cell-lung-cancer
+    name: 非小細胞肺癌
+    text: "非鱗狀型的肺癌裡約 2% 有 ROS1 融合。診斷時常已經轉移，也容易跑到腦部。"
+    src: [ros1-review]
+  - condition: glioblastoma
+    name: 膠質母細胞瘤
+    text: "2003 年在一株腦瘤細胞裡找到，第 6 號染色體少掉一小段，讓 ROS1 和旁邊的 FIG 基因接在一起。"
+    src: [fig-ros1]
+medicines:
+  - name: crizotinib
+    text: "第一代的 ROS1 藥，台灣核准用於 ROS1 陽性的晚期非小細胞肺癌，健保有條件給付。"
+    src: [tfda, nhi-crizo]
+  - name: entrectinib
+    text: "同時擋 ROS1 和 TRK。台灣核准用於局部晚期或轉移的 ROS1 陽性肺癌，健保給付，但和 crizotinib 只能選一種。"
+    src: [tfda, nhi-crizo]
+  - name: repotrectinib
+    text: "較新一代，對 G2032R 也有作用。台灣 2025 年核准用於晚期肺癌。健保從 2026 年 2 月起給付，限用過 crizotinib 或 entrectinib 又惡化的人。"
+    src: [ros1-review, tfda, nhi-repo]
+  - name: taletrectinib
+    text: "美國 2025 年 6 月核准，台灣沒有許可證。中國 103 位沒用過 ROS1 藥的病人，90% 腫瘤明顯縮小，沒有惡化的時間中位數 49.6 個月。試驗沒有對照組，仿單提醒肝毒性、肺部發炎和心律異常。"
+    src: [trust-1, fda-tale, tfda]
+  - name: zidesamtinib
+    text: "給前面的 ROS1 藥失效的人。117 位病人中 44% 腫瘤明顯縮小，沒有對照組；要留意中樞神經症狀、肺部發炎和骨折。美國 2026 年 7 月核准，台灣沒有許可證。"
+    src: [fda-zide, tfda]
+testing:
+  text: "晚期非小細胞肺癌要選藥時會驗 ROS1。可以先用免疫染色篩檢，再用讀 RNA 的次世代定序確認，這是找融合基因最靈敏的方法。健保規定申請 ROS1 藥要附檢測報告。用藥後惡化時，重新採樣能看出是哪一種抗藥變化。"
+  src: [ros1-review, nhi-crizo]
+taiwan:
+  text: "台大醫院團隊驗了 492 位肺腺癌病人，12 位（2.4%）有 ROS1 融合，年齡中位數 45 歲，比其他肺癌病人年輕很多。人數太少，還看不出它對存活的影響。如果照這個比例，每 40 位肺腺癌病人裡大約有 1 位，只驗 EGFR 就會漏掉這群人。"
+  src: [tw-ros1]
+story:
+  text: "ROS1 當了很多年的「孤兒」：看得出是受體，卻不知道誰會來接它。2007 年，美國 Cell Signaling Technology 公司的團隊不看基因，改去清點 150 多個肺癌檢體裡有哪些激酶正在工作，撈出了 ROS1 融合，它才成為藥物的目標。真正的配體要到 2020 年才揭曉，是大阪大學團隊從不孕的公鼠身上追到的 NELL2。"
+  src: [rikova-2007, nell2-2020]
+sources:
+  - key: ros1-mouse
+    title: "The c-ros tyrosine kinase receptor controls regionalization and differentiation of epithelial cells in the epididymis"
+    publisher: "Genes & Development"
+    url: "https://pubmed.ncbi.nlm.nih.gov/8675006/"
+    type: paper
+    lang: en
+    published: "1996-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: nell2-2020
+    title: "NELL2-mediated lumicrine signaling through OVCH2 is required for male fertility"
+    publisher: "Science"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32499443/"
+    type: paper
+    lang: en
+    published: "2020-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-ros1
+    title: "Clinical and the prognostic characteristics of lung adenocarcinoma patients with ROS1 fusion in comparison with other driver mutations in East Asian populations"
+    publisher: "Journal of Thoracic Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/25157770/"
+    type: paper
+    lang: en
+    published: "2014-08"
+    accessed: "2026-12-25"
+    note: "台大醫院團隊的研究；讀取的是摘要。"
+  - key: ros1-review
+    title: "ROS1-positive non-small cell lung cancer: from genomics to treatment decisions"
+    publisher: "Frontiers in Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41704605/"
+    type: paper
+    lang: en
+    published: "2026"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: fig-ros1
+    title: "Fusion of FIG to the receptor tyrosine kinase ROS in a glioblastoma with an interstitial del(6)(q21q21)"
+    publisher: "Genes, Chromosomes & Cancer"
+    url: "https://pubmed.ncbi.nlm.nih.gov/12661006/"
+    type: paper
+    lang: en
+    published: "2003-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症；寫「沒有許可證」的藥，資料集裡查不到。"
+  - key: nhi-crizo
+    title: "藥品給付規定 9.50 Crizotinib（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.50"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: nhi-repo
+    title: "藥品給付規定 9.131 Repotrectinib（健保署 2026-11-23 版）"
+    publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/9.131"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文。"
+  - key: trust-1
+    title: "Long-Term Efficacy and Safety of Taletrectinib in Patients With ROS1+ Non-Small Cell Lung Cancer: Results From the Phase II TRUST-I Study"
+    publisher: "Journal of Clinical Oncology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42013573/"
+    type: paper
+    lang: en
+    published: "2026-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: fda-tale
+    title: "FDA approves taletrectinib for ROS1-positive non-small cell lung cancer"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-approves-taletrectinib-ros1-positive-non-small-cell-lung-cancer"
+    type: regulator
+    lang: en
+    published: "2025-06-11"
+    accessed: "2026-12-25"
+  - key: fda-zide
+    title: "FDA approves zidesamtinib for ROS1-positive non-small cell lung cancer"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/fda-approves-zidesamtinib-ros1-positive-non-small-cell-lung-cancer"
+    type: regulator
+    lang: en
+    published: "2026-07-22"
+    accessed: "2026-12-25"
+  - key: rikova-2007
+    title: "Global survey of phosphotyrosine signaling identifies oncogenic kinases in lung cancer"
+    publisher: "Cell"
+    url: "https://pubmed.ncbi.nlm.nih.gov/18083107/"
+    type: paper
+    lang: en
+    published: "2007-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-12, checkedBy: gene-checker-c, checkedOn: "2026-12-25", notes: "逐句比對來源、許可證檔與健保條文；刪去來源沒有寫的遺傳與罕見程度說法，檢測一段改成文獻寫到的範圍。" }

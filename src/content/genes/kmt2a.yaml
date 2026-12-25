@@ -1,0 +1,173 @@
+symbol: KMT2A
+nameEn: lysine methyltransferase 2A
+nameZh: 離胺酸甲基轉移酶 2A 基因
+aliases:
+  - MLL
+  - MLL1
+  - HRX
+  - ALL-1
+hgnc: HGNC:7132
+location: 11q23.3
+product: 組蛋白甲基轉移酶 2A（舊稱 MLL）
+aminoAcids: 3969
+group: cancer
+oneLiner: 在 DNA 的包裝上做記號，讓造血需要的基因打開
+does:
+  text: DNA 平常纏在一種叫組蛋白的線軸上。KMT2A 會在線軸的特定位置加上小小的化學記號，表示「這裡的基因可以讀」。它是一大群蛋白質合作的核心，胚胎早期發育和製造血球都少不了它。它改的是包裝，不是 DNA 本身的字母，這類調控叫做表觀遺傳。
+  src:
+    - up-kmt2a
+changes:
+  text: 在白血病裡，這個基因常被切斷，再和別的基因黏在一起，做出不正常的融合蛋白，已知的夥伴超過 100 種。嬰兒、兒童和成人的急性白血病都有這種情形。天生有一份 KMT2A 壞掉則是另一回事，會造成發展遲緩的 Wiedemann-Steiner 症候群。
+  src:
+    - recomb
+    - gr-wss
+conditions:
+  - condition: acute-lymphoblastic-leukemia
+    name: 急性淋巴性白血病
+    text: 未滿 1 歲就發病的寶寶，最多八成帶有 KMT2A 重排，滿 1 歲後就少見得多。這一型的白血球常很高，也比較容易侵犯中樞神經、比較難治。
+    src:
+      - pdq-all
+  - condition: acute-myeloid-leukemia
+    name: 急性骨髓性白血病
+    text: 重排在兒童比成人多見。台灣 105 名病童的研究裡，14 人屬於這一型，是第二常見的基因型。
+    src:
+      - aml-tw
+  - name: Wiedemann-Steiner 症候群
+    text: 罕見的先天疾病，表現有發展遲緩、智能障礙、長睫毛和濃眉等臉部特徵，約六成的人手肘多毛。治療以支持照護為主。
+    src:
+      - gr-wss
+medicines:
+  - name: revumenib（Revuforj）
+    text: menin 抑制劑，拆散 KMT2A 和幫手 menin 的合作，在實驗室裡能壓住白血病細胞生長。美國 2024 年 11 月核准用於復發或難治、帶有 KMT2A 易位的 1 歲以上病人。沒有對照組的試驗中，104 人有 21% 達到緩解；可能引發致命的分化症候群和心律不整。台灣未核准。
+    src:
+      - fda-onc
+      - label-rev
+      - tfda
+  - name: ziftomenib、bleximenib
+    text: 同類藥，都在三期試驗中和新診斷病人的治療併用，台灣都有試驗點。ziftomenib 的試驗預計收 1,300 人，包含 KMT2A 重排。它 2025 年 11 月已在美國核准，但只用於 NPM1 突變的復發或難治病人。兩種藥在台灣都沒有許可證。
+    src:
+      - ct-zifto
+      - ct-blexi
+      - tfda
+      - fda-onc
+  - name: blinatumomab（百利妥）
+    text: 不是針對 KMT2A，而是把 T 細胞拉到癌細胞旁邊的抗體。30 名帶有重排的嬰兒在化療中加入一個療程，四年後沒有復發也沒有死亡的比例是 83%，過去只用化療的同類嬰兒是 44%。這是和過去病人比較，不是隨機試驗。它在台灣核准用於 B 細胞型。
+    src:
+      - blina
+      - tfda
+testing:
+  text: 用 menin 抑制劑之前，要先用檢測確認有 KMT2A 易位。最常見的七種夥伴加上基因內重複，占所有變化的九成以上，剩下的非常零散，檢測涵蓋得不夠廣就可能漏掉。每個病人的斷點序列都不同，所以也能拿來追蹤治療後還剩下多少癌細胞。
+  src:
+    - recomb
+    - label-rev
+taiwan:
+  text: 台灣一家醫學中心在 1995 到 2007 年治療的 45 名白血病嬰兒中，急性淋巴性白血病有 77% 帶有這個基因的異常，急性骨髓性白血病是 31%；當時五年後沒有復發也沒有死亡的比例分別只有 18% 和 12%，所以研究者呼籲開發更有效的療法。
+  src:
+    - infant-tw
+story:
+  text: 1992 年，研究者追查第 11 號染色體在白血病裡反覆斷裂的地方，發現嬰兒病人的斷點多半擠在同一個基因裡很短的一段。這個基因很像果蠅的 trithorax，一個調控身體發育的基因。它在文獻裡留下 MLL、HRX、ALL-1 一串舊名，現在的正式名稱是 KMT2A。
+  src:
+    - djabali
+    - up-kmt2a
+sources:
+  - key: up-kmt2a
+    title: UniProt：KMT2A（Q03164）
+    publisher: UniProt
+    url: https://rest.uniprot.org/uniprotkb/Q03164
+    type: dataset
+    lang: en
+    accessed: '2026-12-25'
+  - key: recomb
+    title: The KMT2A recombinome of acute leukemias in 2023
+    publisher: Leukemia
+    url: https://europepmc.org/article/MED/37019990
+    type: paper
+    lang: en
+    published: '2023-04-05'
+    accessed: '2026-12-25'
+  - key: gr-wss
+    title: GeneReviews：Wiedemann-Steiner Syndrome（摘要）
+    publisher: GeneReviews（Europe PMC 收錄）
+    url: https://europepmc.org/article/MED/35617449
+    type: paper
+    lang: en
+    published: '2022-05-26'
+    accessed: '2026-12-25'
+  - key: pdq-all
+    title: Childhood Acute Lymphoblastic Leukemia Treatment (PDQ) – Health Professional Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/types/leukemia/hp/child-all-treatment-pdq
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: aml-tw
+    title: Genetic landscape of pediatric acute myeloid leukemia in Taiwan
+    publisher: Scientific Reports
+    url: https://europepmc.org/article/MED/41495268
+    type: paper
+    lang: en
+    published: '2026-01-07'
+    accessed: '2026-12-25'
+  - key: fda-onc
+    title: Oncology / Hematologic Malignancies Approval Notifications
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancer-hematologic-malignancies-approval-notifications
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: label-rev
+    title: openFDA：Revuforj（revumenib） 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22REVUFORJ%22&limit=1
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+    note: 以成分英文名查詢，資料下載於 2026-12-22
+  - key: ct-zifto
+    title: ClinicalTrials.gov：ziftomenib 併用第一線治療急性骨髓性白血病（NCT07007312）
+    publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+    url: https://clinicaltrials.gov/study/NCT07007312
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: ct-blexi
+    title: ClinicalTrials.gov：bleximenib 併用 venetoclax 與 azacitidine 治療新診斷急性骨髓性白血病（NCT06852222）
+    publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+    url: https://clinicaltrials.gov/study/NCT06852222
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: blina
+    title: 'Sustained Benefit of Blinatumomab in Infants With KMT2A-Rearranged ALL: Long-Term Outcomes, Toxicity, and Pharmacokinetics'
+    publisher: Journal of Clinical Oncology
+    url: https://europepmc.org/article/MED/41505662
+    type: paper
+    lang: en
+    published: '2026-01-08'
+    accessed: '2026-12-25'
+  - key: infant-tw
+    title: Clinical features, molecular diagnosis, and treatment outcome of infants with leukemia in Taiwan
+    publisher: Pediatric Blood & Cancer
+    url: https://europepmc.org/article/MED/20979094
+    type: paper
+    lang: en
+    published: 2010-12
+    accessed: '2026-12-25'
+  - key: djabali
+    title: A trithorax-like gene is interrupted by chromosome 11q23 translocations in acute leukaemias
+    publisher: Nature Genetics
+    url: https://europepmc.org/article/MED/1303259
+    type: paper
+    lang: en
+    published: 1992-10
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-13, checkedBy: gene-checker-c, checkedOn: "2026-12-25", notes: "逐句比對來源、台灣研究全文、試驗登錄、仿單與許可證檔；補上 bleximenib 的試驗來源與台灣現況，更正 blinatumomab 試驗的指標，刪去舊名由來的無來源說法。" }

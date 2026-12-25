@@ -1,0 +1,179 @@
+symbol: SMN1
+nameEn: survival of motor neuron 1, telomeric
+nameZh: 運動神經元存活基因 1
+aliases:
+  - SMA
+  - SMNT
+  - BCD541
+hgnc: HGNC:11117
+location: 5q13.2
+product: SMN 蛋白質（運動神經元存活蛋白）
+aminoAcids: 294
+group: inherited
+oneLiner: 做出讓運動神經活下去的蛋白質，壞了會肌肉無力
+does:
+  text: 脊髓裡的運動神經負責把大腦的命令傳給肌肉。SMN 蛋白參與組裝剪接 RNA 的工具，全身細胞都用得到，運動神經特別需要它。人還有一個幾乎一樣的備份基因 SMN2，但它做出來的多半是短一截、很快就被分解的蛋白，只有一小部分能用。
+  src:
+    - ml-smn1
+changes:
+  text: 兩份 SMN1 都壞掉就會得脊髓性肌肉萎縮症，約 95% 的病人是兩份都缺了一段。病情輕重和 SMN2 的套數有關，套數越多通常越輕、越晚發病，但不能完全準確預測。只壞一份的人是帶因者，沒有症狀。
+  src:
+    - ml-smn1
+    - gr-sma
+conditions:
+  - condition: spinal-muscular-atrophy
+    name: 脊髓性肌肉萎縮症（SMA）
+    text: 運動神經逐漸死亡，肌肉越來越無力，發病時間從出生前到成年都有。嚴重的嬰兒會影響吞嚥和呼吸。已經死掉的神經救不回來，所以越早治療越好。
+    src:
+      - gr-sma
+medicines:
+  - drug: nusinersen
+    name: nusinersen（脊瑞拉）
+    text: 打進脊椎腔的反義寡核苷酸，改變 SMN2 的剪接，讓備份基因多做一點完整的蛋白。台灣 2019 年核准，健保有條件給付。
+    src:
+      - gr-sma
+      - tfda
+      - nhi164
+  - drug: risdiplam
+    name: risdiplam（服脊立）
+    text: 口服的小分子，作用在同一個環節，也是讓 SMN2 做出更多完整的蛋白。台灣 2021 年核准口服溶液，2025 年再核准錠劑，健保有條件給付。
+    src:
+      - gr-sma
+      - tfda
+      - nhi164
+  - drug: onasemnogene-abeparvovec
+    name: onasemnogene abeparvovec（諾健生）
+    text: 用 AAV9 病毒送進一份正常 SMN1 的基因治療，台灣 2020 年核准用於 2 歲以下。美國 FDA 2026 年 11 月公告正在調查腫瘤風險，其中兩例的腫瘤裡，證實病毒帶的 DNA 插進致癌基因 GLI1 或緊鄰它的位置。美國仿單另有嚴重肝損傷的加框警語。
+    src:
+      - gr-sma
+      - tfda
+      - fda-zol
+  - name: apitegromab（Isembyld）
+    text: 不碰 SMN 基因，而是擋住抑制肌肉生長的肌肉抑制素，搭配前兩種藥使用。美國 2026 年 9 月核准用於 2 歲以上。三期試驗裡，2 到 12 歲的病童用核准劑量的有 53 人、用安慰劑的有 50 人，一年後動作量表相差 2.2 分；骨折的比例是 9% 對 2%。台灣未核准。
+    src:
+      - fda-2026
+      - label-ise
+      - tfda
+testing:
+  text: 檢查的重點是數清楚 SMN1 和 SMN2 各有幾套，因為兩個基因長得幾乎一樣，要用專門的方法。帶因篩檢約有 6% 的帶因者驗不出來，因為它抓的是最常見的整段缺失，其他少見的變異會漏掉。所以篩檢正常只表示機會很低，不是零。
+  src:
+    - carrier
+taiwan:
+  text: 台灣約每 48 人有 1 人帶因，2005 到 2009 年替 10 萬 7,611 名孕婦篩檢，找出 47 對雙方都帶因的夫妻。2026 年 7 月起，SMA 列入公費新生兒篩檢。到 2026 年 10 月底累計通報 595 名病人。健保只給付新生兒篩檢確診或 18 歲以下發病的人，基因治療限 6 個月以下。
+  src:
+    - carrier
+    - nbs-2026
+    - hpa
+    - nhi164
+    - nhi167
+story:
+  text: 1995 年，法國的研究團隊在第 5 號染色體找到這個基因，229 名病人中有 226 人的這個基因整個不見或中間斷掉。同一區裡還有一個非常相像的基因，九成五的健康人也有，就是 SMN2。這個看似多餘的備份後來成了用藥的入口，現在有兩種藥都是設法讓它多做一點有用的蛋白質。
+  src:
+    - lefebvre
+    - gr-sma
+sources:
+  - key: ml-smn1
+    title: MedlinePlus Genetics：SMN1 基因
+    publisher: 美國國家醫學圖書館（NLM）
+    url: https://medlineplus.gov/genetics/gene/smn1/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: gr-sma
+    title: GeneReviews：Spinal Muscular Atrophy（摘要）
+    publisher: GeneReviews（Europe PMC 收錄）
+    url: https://europepmc.org/article/MED/20301526
+    type: paper
+    lang: en
+    published: '2026-02-12'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+    note: 以成分英文名查詢，資料下載於 2026-12-22
+  - key: nhi164
+    title: 藥品給付規定 1.6.4 Nusinersen、risdiplam（115/6/1）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/1.6.4
+    type: law
+    lang: zh-TW
+    published: '2026-06-01'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明
+  - key: fda-zol
+    title: FDA Investigating Serious Risk of Malignancy Linked to Zolgensma Gene Therapy
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-investigating-serious-risk-malignancy-linked-zolgensma-gene-therapy
+    type: regulator
+    lang: en
+    published: '2026-11-06'
+    accessed: '2026-12-25'
+  - key: fda-2026
+    title: Novel Drug Approvals 2026
+    publisher: 美國食品藥物管理局（FDA）
+    url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+    type: regulator
+    lang: en
+    published: '2026-12-21'
+    accessed: '2026-12-25'
+  - key: label-ise
+    title: openFDA：Isembyld（apitegromab） 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ISEMBYLD%22&limit=1
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: carrier
+    title: Carrier screening for spinal muscular atrophy (SMA) in 107,611 pregnant women during the period 2005-2009
+    publisher: PLoS One
+    url: https://europepmc.org/article/MED/21364876
+    type: paper
+    lang: en
+    published: '2011-02-25'
+    accessed: '2026-12-25'
+  - key: nbs-2026
+    title: 從懷孕到出生升級守護！新生兒 SMA 篩檢納公費 產前遺傳診斷補助調升
+    publisher: 衛生福利部
+    url: https://mohw.gov.tw/cp-2704-87007-1.html
+    type: government
+    lang: zh-TW
+    published: '2026-06-26'
+    accessed: '2026-12-25'
+  - key: hpa
+    title: 115 年 10 月罕見疾病通報個案統計表
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531
+    type: government
+    lang: zh-TW
+    published: '2026-11-30'
+    accessed: '2026-12-25'
+    note: 個案數是 2000 年 2 月以來的累計，到 2026-10-31，沒有扣除死亡者
+  - key: nhi167
+    title: 藥品給付規定 1.6.7 Onasemnogene abeparvovec（113/4/1）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/d/1.6.7
+    type: law
+    lang: zh-TW
+    published: '2024-04-01'
+    accessed: '2026-12-25'
+    note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明
+  - key: lefebvre
+    title: Identification and characterization of a spinal muscular atrophy-determining gene
+    publisher: Cell
+    url: https://europepmc.org/article/MED/7813012
+    type: paper
+    lang: en
+    published: 1995-01
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: gene-writer-13
+  checkedBy: gene-checker-d
+  checkedOn: "2026-12-25"
+  notes: "逐句比對來源；更正 GLI1 插入位置的寫法、補上肝損傷警語與試驗人數、對照組骨折比例，許可證與健保條文核對無誤。"

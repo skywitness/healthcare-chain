@@ -1,0 +1,175 @@
+symbol: ATM
+nameEn: ATM serine/threonine kinase
+nameZh: ATM 蛋白激酶基因
+aliases:
+  - ATA
+  - TEL1
+  - TELO1
+hgnc: HGNC:795
+location: 11q22.3
+product: ATM 蛋白激酶，發現 DNA 斷裂時發出訊號的酵素
+aminoAcids: 3056
+group: cancer
+oneLiner: DNA 斷掉時負責拉警報，叫細胞先停下來修理
+does:
+  text: ATM 蛋白主要待在細胞核裡。DNA 雙股斷掉時，它會啟動負責接合的修補酵素，也幫忙控制細胞生長和分裂的速度。斷裂可能來自放射線或有毒化學物，染色體在細胞分裂時交換片段，也會自然產生斷裂。神經和免疫系統的正常發育同樣需要它。
+  src:
+    - ml-atm
+changes:
+  text: 兩份 ATM 都失去作用，才會得共濟失調微血管擴張症候群（A-T），這種病人的細胞對放射線特別敏感。只有一份出錯的人叫帶因者，得乳癌、胰臟癌和攝護腺癌的風險中度上升。風險會隨家族史等因素高低不同，帶有變異不等於會得癌。
+  src:
+    - ml-atm
+    - acmg
+conditions:
+  - name: 共濟失調微血管擴張症候群（A-T）
+    text: 罕見的隱性遺傳病，父母各傳下一份變異才會發病。小腦負責協調動作，那裡的神經細胞會逐漸死亡，所以孩子從幼年起動作越來越不協調，也比較容易得到癌症。
+    src:
+      - ml-atm
+  - condition: breast-cancer
+    name: 乳癌
+    text: 一項超過 11 萬名女性的研究，把 ATM 列為五個和乳癌關聯最明確的基因之一。會讓蛋白質提早中斷的變異，和雌激素受體陽性乳癌的關聯較強。
+    src:
+      - bcac
+  - condition: prostate-cancer
+    name: 攝護腺癌
+    text: 三期試驗 TALAPRO-3 收的都是 DNA 修補基因有變異的轉移性病人，其中 28% 是 ATM 變異，僅次於 BRCA2 的 30%。
+    src:
+      - label-tal
+  - condition: pancreatic-cancer
+    name: 胰臟癌
+    text: 帶因者的風險中度上升。美國醫學遺傳學會建議看家族史決定要不要定期檢查胰臟，最好在臨床試驗中進行。
+    src:
+      - acmg
+medicines:
+  - name: levacetylleucine（Aqneursa）
+    text: 改造過的胺基酸口服藥，2026 年 9 月在美國核准用於 A-T 的動作失調。三期試驗有 73 人，用藥和安慰劑各 12 週輪流比較，用藥時失調量表平均改善 1.92 分，安慰劑是 0.14 分。較常見的副作用有跌倒和皮膚撕裂傷。台灣未核准。
+    src:
+      - fda-aqn
+      - label-aqn
+      - at-trial
+      - tfda
+  - drug: olaparib
+    name: olaparib
+    text: PARP 抑制劑，讓修補能力已經變差的癌細胞更難修好 DNA。有些國家的攝護腺癌用途包含 ATM 變異，台灣許可證的攝護腺癌用途則沒有列出 ATM。美國醫學遺傳學會認為，用在 ATM 變異的證據目前還薄弱。
+    src:
+      - acmg
+      - tfda
+  - name: talazoparib（Talzenna）
+    text: 同類藥，和 enzalutamide 併用於轉移性攝護腺癌。美國 2026 年的仿單限定 ATM 等修補基因有變異的人，已經包含還沒對荷爾蒙治療產生抗性的階段。台灣核准用於去勢療法無效的病人，沒有限定基因。
+    src:
+      - label-tal
+      - tfda
+  - name: ATM 抑制劑
+    text: 反過來擋住 ATM，讓腫瘤更怕放射線。美國梅奧診所正在用 WSD0628 搭配放射治療，對象是復發的高惡性度腦瘤，還在一期試驗。
+    src:
+      - ct-wsd
+testing:
+  text: 驗出單一致病變異時，美國醫學遺傳學會建議依個人風險加強乳房檢查，一般不建議預防性切除乳房。帶因者如果已經得癌，要不要做放射治療也不該受這個結果影響。這和 A-T 病人不同，後者兩份都出錯，細胞對放射線特別敏感。
+  src:
+    - acmg
+    - ml-atm
+taiwan:
+  text: 國民健康署統計，到 2026 年 10 月底累計通報 19 名 A-T 病人。台灣一項 527 名胰臟癌病人的研究中，1.9% 帶有遺傳性的 ATM 致病變異，排在 BRCA2 和 ATR 之後。
+  src:
+    - hpa
+    - pdac-tw
+story:
+  text: 研究者原本把 A-T 病人的細胞分成四組，懷疑是四個不同的基因出錯。1995 年在第 11 號染色體找到 ATM，才發現四組病人的變異全在這同一個基因上。論文當時就提到，只帶一份變異的人得癌風險較高，找到基因後才有辦法把他們認出來。
+  src:
+    - savitsky
+sources:
+  - key: ml-atm
+    title: MedlinePlus Genetics：ATM 基因
+    publisher: 美國國家醫學圖書館（NLM）
+    url: https://medlineplus.gov/genetics/gene/atm/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: acmg
+    title: 'Management of individuals with heterozygous germline pathogenic variants in ATM: A clinical practice resource of the ACMG'
+    publisher: Genetics in Medicine
+    url: https://europepmc.org/article/MED/39636577
+    type: paper
+    lang: en
+    published: '2024-12-05'
+    accessed: '2026-12-25'
+  - key: bcac
+    title: Breast Cancer Risk Genes — Association Analysis in More than 113,000 Women
+    publisher: New England Journal of Medicine
+    url: https://pubmed.ncbi.nlm.nih.gov/33471991/
+    type: paper
+    lang: en
+    published: 2021-02
+    accessed: '2026-12-25'
+  - key: label-tal
+    title: openFDA：Talzenna（talazoparib） 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22TALZENNA%22&limit=1
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: fda-aqn
+    title: openFDA：Aqneursa 核准紀錄（NDA219132）
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA219132%22&limit=1
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: label-aqn
+    title: openFDA：Aqneursa（levacetylleucine） 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22AQNEURSA%22&limit=1
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: at-trial
+    title: 'Safety and efficacy of levacetylleucine in ataxia-telangiectasia: a phase 3, randomised, double-blind, placebo-controlled crossover trial'
+    publisher: The Lancet Neurology
+    url: https://europepmc.org/article/MED/42309084
+    type: paper
+    lang: en
+    published: 2026-07
+    accessed: '2026-12-25'
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+    note: 以成分英文名查詢，資料下載於 2026-12-22
+  - key: ct-wsd
+    title: ClinicalTrials.gov：ATM 抑制劑 WSD0628 併用放射治療（NCT05917145）
+    publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+    url: https://clinicaltrials.gov/study/NCT05917145
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: hpa
+    title: 115 年 10 月罕見疾病通報個案統計表
+    publisher: 衛生福利部國民健康署
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531
+    type: government
+    lang: zh-TW
+    published: '2026-11-30'
+    accessed: '2026-12-25'
+    note: 個案數是 2000 年 2 月以來的累計，到 2026-10-31，沒有扣除死亡者
+  - key: pdac-tw
+    title: 'Germline mutations of homologous recombination genes and clinical outcomes in pancreatic cancer: a multicenter study in Taiwan'
+    publisher: Journal of Biomedical Science
+    url: https://europepmc.org/article/MED/38350919
+    type: paper
+    lang: en
+    published: '2024-02-13'
+    accessed: '2026-12-25'
+  - key: savitsky
+    title: A single ataxia telangiectasia gene with a product similar to PI-3 kinase
+    publisher: Science
+    url: https://europepmc.org/article/MED/7792600
+    type: paper
+    lang: en
+    published: 1995-06
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-13, checkedBy: gene-checker-c, checkedOn: "2026-12-25", notes: "逐句比對來源、仿單、許可證檔與罕見疾病統計表；更正台灣 olaparib 許可證的範圍（並非所有單一療法都限 BRCA）。" }

@@ -1,0 +1,138 @@
+symbol: ATP7B
+nameEn: "ATPase copper transporting beta"
+nameZh: "銅離子運輸 ATP 酶 β 基因"
+aliases: ["WND", "WD", "威爾森氏症蛋白"]
+hgnc: "HGNC:870"
+location: "13q14.3"
+product: "銅離子運輸 ATP 酶 2，肝細胞裡搬運銅的幫浦"
+aminoAcids: 1465
+group: inherited
+oneLiner: "肝細胞裡的銅搬運工，也負責把多的銅排掉"
+does:
+  text: "銅是一把雙面刃：許多酵素少不了它，太多又有毒。ATP7B 在肝細胞裡管銅的去向。平常把銅裝到血漿銅藍蛋白上，隨血液送到全身；肝裡的銅太多時，它會換個位置，把多餘的銅送進膽汁，排出體外。"
+  src: [ml-atp7b]
+changes:
+  text: "兩份 ATP7B 都壞，銅排不出去，慢慢堆在肝臟和腦裡，堆到有毒。已知的變化超過 250 種，讓蛋白質完全做不出來的，症狀通常比只換掉一個胺基酸的嚴重。只帶一份變化的人是帶因者，一般沒有症狀。"
+  src: [ml-atp7b, mlc-wilson]
+conditions:
+  - condition: wilson-disease
+    name: "威爾森氏症"
+    text: "約每 3 萬人有 1 人，從 3 歲到 70 多歲都可能發病。有人先出現肝炎、黃疸或急性肝衰竭，有人先是手抖、說話不清楚、動作僵硬，也有人先是情緒或個性改變。很多人的角膜邊緣會有一圈綠褐色的環。"
+    src: [mlc-wilson, gr-wilson]
+  - condition: cirrhosis
+    name: "肝硬化"
+    text: "銅長期傷肝的結果。台灣健保資料裡的 66 位病人，27 位（41%）有肝硬化，3 位因肝衰竭換肝。"
+    src: [tw-wilson-2017]
+  - condition: hemolytic-anemia
+    name: "溶血性貧血"
+    text: "銅也會傷到紅血球，讓它提早破裂，是威爾森氏症可能的表現之一。"
+    src: [gr-wilson]
+medicines:
+  - name: "排銅藥（penicillamine、trientine）"
+    text: "抓住體內的銅，從尿液帶走，是一開始的主要治療，之後要終身控制。兩種在台灣都有許可證，用途寫明威爾森氏症。"
+    src: [gr-wilson, tfda]
+  - name: "鋅"
+    text: "讓腸道少吸收食物裡的銅，多半在排銅告一段落後接手維持。台灣有兩個品牌的鋅膠囊，許可證都寫明病人要先用過排銅藥。"
+    src: [gr-wilson, tfda]
+  - name: "UX701（基因治療，已停止開發）"
+    text: "用 AAV9 病毒載體做的一次性基因治療。公司說有些病人看得到作用、安全性也可以接受，但達不到「多數人指標改善、又能停掉原本的藥」這個門檻，Ultragenyx 在 2026 年 11 月宣布停止開發。"
+    src: [ultragenyx-2026]
+  - name: "肝臟移植"
+    text: "換上能正常排銅的肝。用於急性肝衰竭，或藥物治療無效的人。"
+    src: [gr-wilson]
+testing:
+  text: "先驗血液和尿液：血漿銅藍蛋白偏低、血中的銅偏低、24 小時尿液的銅偏高，再加上 ATP7B 基因檢查，用國際評分表合起來判斷。確診以後，同父母的兄弟姊妹每人有四分之一的機會也是病人，所以家人沒有症狀也值得查，因為傷害還沒發生時就能開始治療。"
+  src: [gr-wilson]
+taiwan:
+  text: "台灣病人最常見的變化是 R778L，29 位病人的研究裡占了壞基因的 43%。亞洲病人約三分之一帶有它，北歐和東歐常見的則是另一個變化 H1069Q。2000 到 2011 年的健保資料推估，每 10 萬人約有 1.8 位接受治療的病人。分析 1,496 位民眾全基因體的研究則發現，約每 50 人有 1 人是帶因者。"
+  src: [tw-wilson-2006, ml-atp7b, tw-wilson-2017, tw-wgs-2023]
+story:
+  text: "1993 年，研究人員在第 13 號染色體上找威爾森氏症的基因，發現一段序列和另一個基因很像，那個基因壞掉會得門克斯氏症。兩個基因都做搬運銅的幫浦，病卻像鏡子的兩面：門克斯氏症是銅送不出腸道，腦子缺銅；威爾森氏症是銅排不出肝臟，全身太多銅。長得像的基因，成了找到答案的線索。"
+  src: [bull-1993, mlc-menkes, ml-atp7b]
+sources:
+  - key: ml-atp7b
+    title: "ATP7B gene"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/gene/atp7b/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlc-wilson
+    title: "Wilson disease"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/condition/wilson-disease/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlc-menkes
+    title: "Menkes syndrome"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/condition/menkes-syndrome/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: gr-wilson
+    title: "Wilson Disease（GeneReviews）"
+    publisher: "華盛頓大學 GeneReviews，美國國家醫學圖書館收錄"
+    url: "https://europepmc.org/article/MED/20301685"
+    type: paper
+    lang: en
+    published: "2023-01-12"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。"
+  - key: bull-1993
+    title: "The Wilson disease gene is a putative copper transporting P-type ATPase similar to the Menkes gene"
+    publisher: "Nature Genetics"
+    url: "https://europepmc.org/article/MED/8298639"
+    type: paper
+    lang: en
+    published: "1993-12"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要。"
+  - key: tw-wilson-2006
+    title: "Mutation analysis of Taiwanese Wilson disease patients"
+    publisher: "Biochemical and Biophysical Research Communications"
+    url: "https://europepmc.org/article/MED/16696937"
+    type: paper
+    lang: en
+    published: "2006-05-03"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要。"
+  - key: tw-wilson-2017
+    title: "Modality of treatment and potential outcome of Wilson disease in Taiwan: A population-based longitudinal study"
+    publisher: "Journal of the Formosan Medical Association"
+    url: "https://europepmc.org/article/MED/28578978"
+    type: paper
+    lang: en
+    published: "2017-06"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要。"
+  - key: tw-wgs-2023
+    title: "Complete genomic profiles of 1496 Taiwanese reveal curated medical insights"
+    publisher: "Journal of Advanced Research"
+    url: "https://europepmc.org/article/PMC/PMC11675050"
+    type: paper
+    lang: en
+    published: "2023-12-29"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取全文。"
+  - key: ultragenyx-2026
+    title: "Ultragenyx Reports Third Quarter 2026 Financial Results"
+    publisher: "Ultragenyx（新聞稿，刊於 Finviz）"
+    url: "https://finviz.com/news/414661/ultragenyx-reports-third-quarter-2026-financial-results-announces-substantial-expense-reductions-and-reaffirms-profitability-in-2027"
+    type: press-release
+    lang: en
+    published: "2026-11-03"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查有效許可證的適應症：penicillamine（派頓）、trientine（解銅）、鋅（鋅卡、威爾鋅）。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: gene-writer-14, checkedBy: gene-checker-e, checkedOn: "2026-12-25", notes: "逐句比對 GeneReviews、MedlinePlus、台灣研究與許可證檔；數字與許可證相符，只刪掉來源沒寫的「剛被找到」等說法。" }

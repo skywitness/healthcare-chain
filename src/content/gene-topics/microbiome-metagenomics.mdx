@@ -1,0 +1,419 @@
+---
+title: 微生物體與總體基因體學
+titleEn: Microbiome and metagenomics
+part: field
+order: 14
+tagline: 不用先養活，直接讀一整群微生物的基因
+description: 身上、土裡、海裡的微生物，大多數在實驗室養不活。總體基因體學把整份樣本的 DNA 一起讀出來。這一頁講怎麼讀、腸道菌研究哪些已經變成治療、哪些被推翻，以及台灣對微菌叢植入的規定和自費檢測的限制。
+keyFacts:
+  - label: 人體內的細菌數量
+    value: 約 38 兆個
+    asOf: 2016-08
+    src: cells
+    basis: study
+    note: 以 70 公斤男性估算，和人體細胞約 30 兆個差不多，總重約 0.2 公斤
+  - label: 腸道菌裡還沒被培養過的物種
+    value: 超過 70%
+    asOf: 2020-07
+    src: uhgg
+    basis: study
+    note: 4,644 種腸道原核生物的基因體目錄
+  - label: 口服微菌產品 Vowst：8 週內復發的比例
+    value: 12.4%，安慰劑 39.8%
+    asOf: 2023-04
+    src: vowst
+    basis: official
+    note: 美國與加拿大的試驗，用藥 89 人、安慰劑 93 人；台灣沒有核准
+  - label: 台灣全年齡腸道微菌資料庫
+    value: 1,005 人
+    asOf: 2026-07
+    src: tvbs-fmt
+    basis: media
+    note: 長庚醫療體系，0 到 93 歲
+milestones:
+  - year: '2004'
+    text: 把馬尾藻海的海水整份定序，找到 120 多萬個以前不知道的基因。
+    src:
+      - sargasso
+  - year: '2010'
+    text: 124 位歐洲人的糞便定序，列出 330 萬個腸道微生物基因，約是人類基因數的 150 倍。
+    src:
+      - metahit
+  - year: '2013'
+    text: 微菌叢植入治療復發性困難梭菌感染的隨機試驗發表，效果明顯，提早停止。
+    src:
+      - fmt2013
+  - year: '2018'
+    text: 台灣修正管理辦法，9 月起醫院可以對復發或難治的困難梭菌感染做微菌叢植入。
+    src:
+      - tw-fmt-paper
+  - year: '2020'
+    text: 研究人員把一位武漢病人的肺部沖洗液整份定序，找到引起新冠肺炎的新病毒。
+    src:
+      - sarscov2
+  - year: '2022'
+    text: 美國 FDA 核准第一個糞便微菌產品 Rebyota，2023 年再核准口服的 Vowst。
+    src:
+      - rebyota
+      - vowst
+  - year: '2024'
+    text: 一篇宣稱能靠血液和組織裡的細菌辨認癌症的《自然》論文撤回。
+    src:
+      - retraction
+  - year: '2026'
+    text: 歐盟拒絕核准用於移植物抗宿主病的微菌產品 Xervyteg，試驗沒有對照組是主要問題之一。
+    src:
+      - xervyteg
+players:
+  - name: Ferring Pharmaceuticals
+    text: Rebyota 的製造商。這個糞便微菌產品 2022 年 11 月在美國核准，用來預防困難梭菌感染復發。
+    src:
+      - rebyota
+  - name: Seres Therapeutics
+    text: 開發口服的 Vowst，以捐贈者的糞便為原料，2023 年 4 月取得美國核准。
+    src:
+      - vowst
+  - name: Vedanta Biosciences
+    text: 不用糞便，改用 8 種培養出來的細菌做成膠囊 VE303，三期試驗正在收案。
+    src:
+      - ve303-ph2
+      - ve303-ph3
+  - name: MaaT Pharma
+    text: 法國公司，混合多位捐贈者的微菌產品 Xervyteg 在 2026 年遭歐盟拒絕核准。
+    src:
+      - xervyteg
+  - name: 長庚醫療體系微菌治療中心
+    text: 做過 430 多例微菌叢植入，2026 年 7 月公布台灣第一個涵蓋各年齡層的腸道微菌資料庫。
+    src:
+      - tvbs-fmt
+  - name: 加州大學舊金山分校
+    text: 2016 年起提供腦脊髓液的總體基因體檢測，用來找不明原因的腦部感染。
+    src:
+      - ucsf
+genes: []
+drugs: []
+conditions:
+  - melanoma
+  - non-small-cell-lung-cancer
+related:
+  - sanger-short-read
+  - bioinformatics
+  - long-read
+  - immunogenetics
+  - synthetic-biology
+  - consumer-genetic-tests
+plates: []
+glossary:
+  - dna
+  - clinical-trial
+  - control-group
+  - sensitivity-specificity
+sources:
+  - key: nhgri-meta
+    title: Metagenomics（基因體學詞彙）
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/genetics-glossary/Metagenomics
+    type: government
+    lang: en
+    published: '2026-12-10'
+    accessed: '2026-12-25'
+  - key: shotgun
+    title: Shotgun metagenomics, from sampling to analysis
+    publisher: Nature Biotechnology（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/28898207
+    type: paper
+    lang: en
+    published: 2017-09
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: sargasso
+    title: Environmental genome shotgun sequencing of the Sargasso Sea
+    publisher: Science（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/15001713
+    type: paper
+    lang: en
+    published: 2004-03
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: uhgg
+    title: A unified catalog of 204,938 reference genomes from the human gut microbiome
+    publisher: Nature Biotechnology（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/32690973
+    type: paper
+    lang: en
+    published: '2020-07-20'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: cells
+    title: Revised Estimates for the Number of Human and Bacteria Cells in the Body
+    publisher: PLoS Biology（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/27541692
+    type: paper
+    lang: en
+    published: '2016-08-19'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: metahit
+    title: A human gut microbial gene catalogue established by metagenomic sequencing
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/20203603
+    type: paper
+    lang: en
+    published: 2010-03
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: hmp
+    title: Structure, function and diversity of the healthy human microbiome
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/22699609
+    type: paper
+    lang: en
+    published: '2012-06-13'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: consensus
+    title: International consensus statement on microbiome testing in clinical practice
+    publisher: The Lancet Gastroenterology & Hepatology
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12343204/
+    type: paper
+    lang: en
+    published: '2024-12-05'
+    accessed: '2026-12-25'
+    note: 讀取 PMC 全文
+  - key: fmt2013
+    title: Duodenal infusion of donor feces for recurrent Clostridium difficile
+    publisher: The New England Journal of Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/23323867
+    type: paper
+    lang: en
+    published: '2013-01-16'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: norway
+    title: 'Fecal Microbiota Transplantation Versus Vancomycin for Primary Clostridioides difficile Infection: A Randomized Controlled Trial'
+    publisher: Annals of Internal Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/40523286
+    type: paper
+    lang: en
+    published: '2025-06-17'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: rebyota
+    title: REBYOTA
+    publisher: 美國 FDA
+    url: https://www.fda.gov/vaccines-blood-biologics/vaccines/rebyota
+    type: regulator
+    lang: en
+    published: '2022-12-19'
+    accessed: '2026-12-25'
+  - key: vowst
+    title: FDA Approves First Orally Administered Fecal Microbiota Product for the Prevention of Recurrence of Clostridioides difficile Infection
+    publisher: 美國 FDA
+    url: https://www.fda.gov/news-events/press-announcements/fda-approves-first-orally-administered-fecal-microbiota-product-prevention-recurrence-clostridioides
+    type: regulator
+    lang: en
+    published: '2023-04-26'
+    accessed: '2026-12-25'
+  - key: aga
+    title: AGA Clinical Practice Guideline on Fecal Microbiota-Based Therapies for Select Gastrointestinal Diseases
+    publisher: Gastroenterology（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/38395525
+    type: paper
+    lang: en
+    published: 2024-03
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: fda-fmt-alert
+    title: 'Fecal Microbiota for Transplantation: Safety Communication - Risk of Serious Adverse Reactions Due to Transmission of Multi-Drug Resistant Organisms'
+    publisher: 美國 FDA
+    url: https://www.fda.gov/safety/medical-product-safety-information/fecal-microbiota-transplantation-safety-communication-risk-serious-adverse-reactions-due
+    type: regulator
+    lang: en
+    published: '2019-06-18'
+    accessed: '2026-12-25'
+  - key: xervyteg
+    title: Xervyteg（EPAR）
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/medicines/human/EPAR/xervyteg
+    type: regulator
+    lang: en
+    published: '2026-12-11'
+    accessed: '2026-12-25'
+  - key: ve303-ph2
+    title: 'VE303, a Defined Bacterial Consortium, for Prevention of Recurrent Clostridioides difficile Infection: A Randomized Clinical Trial'
+    publisher: JAMA（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/37060545
+    type: paper
+    lang: en
+    published: 2023-04
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: ve303-ph3
+    title: VE303 for Prevention of Recurrent Clostridioides Difficile Infection（NCT06237452）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06237452
+    type: registry
+    lang: en
+    published: '2026-12-22'
+    accessed: '2026-12-25'
+    note: 透過 ClinicalTrials.gov 官方 API 讀取
+  - key: luminate
+    title: 'Fecal microbiota transplantation plus immunotherapy in non-small cell lung cancer and melanoma: the phase 2 FMT-LUMINate trial'
+    publisher: Nature Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/41606121
+    type: paper
+    lang: en
+    published: '2026-01-28'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: tw-rule
+    title: 特定醫療技術檢查檢驗醫療儀器施行或使用管理辦法（附表一：微菌叢植入治療）
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020075
+    type: law
+    lang: zh-TW
+    published: '2025-12-31'
+    accessed: '2026-12-25'
+  - key: tw-fmt-paper
+    title: 'Fecal microbiota transplantation for Clostridium difficile infection in Taiwan: Establishment and implementation'
+    publisher: Journal of Microbiology, Immunology and Infection（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/31607571
+    type: paper
+    lang: en
+    published: '2019-09-30'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    accessed: '2026-12-25'
+    note: 以成分英文名查詢，沒有糞便微菌產品
+  - key: tvbs-fmt
+    title: 移植糞便竟能救命消滅超級細菌！長庚首創全年齡資料庫 最養菌靠3種飲食
+    publisher: TVBS 健康 2.0
+    url: https://health.tvbs.com.tw/nutrition/364501
+    type: news
+    lang: zh-TW
+    published: '2026-07-17'
+    accessed: '2026-12-25'
+  - key: cancer-errors
+    title: Major data analysis errors invalidate cancer microbiome findings
+    publisher: mBio
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10653788/
+    type: paper
+    lang: en
+    published: '2023-10-09'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取全文
+  - key: retraction
+    title: 'Retraction Note: Microbiome analyses of blood and tissues suggest cancer diagnostic approach'
+    publisher: Nature（Europe PMC 紀錄）
+    url: https://europepmc.org/article/MED/38926587
+    type: paper
+    lang: en
+    published: 2024-07
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取撤回紀錄
+  - key: nccih
+    title: 'Probiotics: Usefulness and Safety'
+    publisher: 美國國家輔助與整合健康中心（NCCIH）
+    url: https://www.nccih.nih.gov/health/probiotics-usefulness-and-safety
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: ucsf
+    title: Seven-year performance of a clinical metagenomic next-generation sequencing test for diagnosis of central nervous system infections
+    publisher: Nature Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/39533109
+    type: paper
+    lang: en
+    published: '2024-11-12'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: sarscov2
+    title: A new coronavirus associated with human respiratory disease in China
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/32015508
+    type: paper
+    lang: en
+    published: '2020-02-03'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: asgard
+    title: Complex archaea that bridge the gap between prokaryotes and eukaryotes
+    publisher: Nature
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4444528/
+    type: paper
+    lang: en
+    published: '2015-05-06'
+    accessed: '2026-12-25'
+    note: 透過 Europe PMC 官方 API 讀取全文
+  - key: sweden
+    title: Nationwide metagenomic characterization of shared and catchment-specific wastewater resistomes in Sweden
+    publisher: medRxiv 預印本（Europe PMC 摘要）
+    url: https://doi.org/10.64898/2026.12.09.26370027
+    type: paper
+    lang: en
+    published: '2026-12-10'
+    accessed: '2026-12-25'
+    note: 預印本，還沒有經過同儕審查；透過 Europe PMC 官方 API 讀取摘要
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: gene-writer-3
+  checkedBy: gene-topic-checker-6
+  checkedOn: '2026-12-25'
+  notes: 逐條核對 29 個來源，另讀管理辦法附表一與瑞典預印本摘要；改正癌症細菌論文與敏感度的說法、專家共識的語氣、Vowst 試驗地點，補上挪威試驗的容許差距與許可證查證日期。
+---
+
+## 大多數微生物，實驗室養不活
+
+研究細菌的老方法是先把它養大。問題是很多微生物離開原來的環境就長不起來。<Cite k="shotgun" />就算是人類腸道，2020 年發表的目錄收了 4,644 個物種，也有七成以上還沒有培養成功的紀錄。<Cite k="uhgg" />
+
+總體基因體學換了一個做法：不養，直接把整份樣本裡所有生物的 <Term id="dna">DNA</Term> 一起取出來讀。樣本可以是糞便、皮膚、泥土或海水。<Cite k="nhgri-meta" />住在同一個地方的微生物，合起來叫微生物體，也常稱為微菌叢。
+
+<Callout type="analogy" title="十盒拼圖倒進同一個箱子">
+美國國家人類基因體研究所的比喻是：把十盒拼圖全部倒進同一個箱子，不知道哪一片屬於哪一盒，還要把每一盒都拼回去。這就是電腦要做的事。拼圖的盒數越多，而且沒有完成圖可以對照，就越難拼。
+</Callout>
+
+## 兩種讀法
+
+<Compare left={{ title: "只讀一個條碼基因", items: ["讀 16S rRNA 這類每種細菌都有、但略有不同的基因", "需要的樣本少，費用低", "通常只能認到「屬」，看不出細菌會做什麼"] }} right={{ title: "全部都讀", items: ["把樣本裡所有 DNA 打碎來讀", "費用高，容易混進人自己的 DNA", "能分到菌株，也看得到有哪些功能基因"] }} versus="或" caption="依 2024 年國際共識整理" />
+
+兩種方法適合不同的問題，看報導時值得留意用的是哪一種。<Cite k="consensus" />
+
+## 身體裡的三十八兆個住客
+
+一個 70 公斤的男性，身上大約有 38 兆個細菌，和人體自己的細胞數差不多，加起來約 0.2 公斤。過去常聽到「細菌是細胞的十倍」，這個說法已經更正。<Cite k="cells" />基因的數量就差得遠了，腸道微生物的基因約是人類的 150 倍。<Cite k="metahit" />
+
+健康的人彼此也很不一樣。美國的人類微生物體計畫發現，每個人腸道、皮膚等部位的微生物組成差異很大，而且很多差異還找不到解釋。<Cite k="hmp" />所以到現在還沒有一份「標準的健康腸道菌」可以對照。<Cite k="consensus" />
+
+## 真正變成治療的：微菌叢植入
+
+抗生素會打亂腸道菌，有些人因此反覆感染困難梭菌，嚴重腹瀉。<Cite k="vowst" />微菌叢植入是把健康人糞便裡的微生物放進病人腸道。2013 年的隨機試驗裡，16 位接受植入的人有 13 位（81%）在第一次之後就好了，而且十週內沒有復發；只用抗生素 vancomycin 的 13 人裡有 4 位（31%）。<Cite k="fmt2013" />2025 年挪威的試驗改用在第一次感染的人身上，100 人分成兩組。60 天內治好而且沒有復發的比例，植入組 66.7%，vancomycin 組 61.2%，達到「不比抗生素差」的標準（事先容許的差距是 25 個百分點），兩組的不良反應沒有明顯差別。<Cite k="norway" />
+
+美國後來核准了兩個糞便微菌產品，都只用來預防這種感染復發。<Cite k="rebyota" /><Cite k="vowst" />口服的 Vowst 常見副作用是腹脹、疲倦、便秘、畏寒和腹瀉。<Cite k="vowst" />
+
+其他用途就沒有這麼順利。美國胃腸病學會 2024 年的指引建議，發炎性腸道疾病和腸躁症，除非參加<Term id="clinical-trial">臨床試驗</Term>，否則不要做。<Cite k="aga" />歐盟在 2026 年 12 月正式拒絕 Xervyteg，它想治療的是造血幹細胞移植後的移植物抗宿主病。主要試驗有 67 人，但沒有<Term id="control-group">對照組</Term>，分不出好轉是不是產品的功勞。<Cite k="xervyteg" />癌症方面，2026 年的一項二期試驗在免疫治療前先做植入，20 位<ConditionLink id="non-small-cell-lung-cancer" />病人有 16 位腫瘤縮小，20 位<ConditionLink id="melanoma" />病人有 15 位。這項試驗同樣沒有對照組，而且黑色素瘤那一組有 65% 出現第三級以上的不良反應。<Cite k="luminate" />
+
+風險也是真的。2019 年，美國兩位免疫力低下的人植入後感染抗藥性大腸桿菌，其中一人死亡，捐贈的糞便事前沒有驗過這種細菌。<Cite k="fda-fmt-alert" />下一代產品因此想擺脫捐贈者，例如 VE303 只用 8 種培養出來的細菌，<Cite k="ve303-ph2" />三期試驗預計收 852 人，主要結果預計 2027 年 6 月才會有。<Cite k="ve303-ph3" />
+
+**台灣的規定。** 微菌叢植入在台灣是管制的醫療技術，只能用在復發或常規治療無效的困難梭菌感染，第一次感染的人不在範圍內。醫院必須是醫學中心或有教學資格的區域醫院，有合格的醫師和操作環境，並取得捐贈者與病人的書面同意。<Cite k="tw-rule" />到 2026 年 12 月，食藥署的許可證資料裡沒有任何糞便微菌產品。<Cite k="tfda" />
+
+## 驗腸道菌，能知道什麼
+
+2024 年底，一組國際專家用投票達成共識：目前的證據不足以支持在一般看診時驗腸道菌。他們不鼓勵報告列出「厚壁菌門與擬桿菌門的比例」，也不鼓勵檢驗單位附上治療建議；「失衡指數」和健康參考值，證據也還不夠。<Cite k="consensus" />台灣醫院提供的腸道菌檢測同樣是自費，健保不給付。<Cite k="tvbs-fmt" />益生菌的情況類似，在大多數用途上，還不知道哪些菌株有用、對誰有用。<Cite k="nccih" />
+
+這個領域也付過學費。2020 年有論文說，33 種癌症各有自己的微生物特徵，其中許多抽血就能分辨。2023 年重新分析發現，多數「細菌」其實是被電腦認錯的人類 DNA，十多篇後續研究也受到牽連。<Cite k="cancer-errors" />原論文在 2024 年撤回。<Cite k="retraction" />教訓很實際：樣本裡的細菌很少時，一點點汙染或比對錯誤就會變成假的發現。
+
+## 從病床到海洋
+
+**找不出來的感染。** 一般檢驗要先猜是哪種病原體，再去驗。把樣本裡的基因全部讀出來，就不必先猜。加州大學舊金山分校七年檢驗了 4,828 份腦脊髓液，14.4% 找到病原體。在有詳細病歷的 220 個感染診斷裡，48 個只有這個方法找到。它的<Term id="sensitivity-specificity">敏感度</Term>是 63%，也就是真正有感染的人有三分之一以上驗不出來，所以沒找到不代表沒有感染。<Cite k="ucsf" />2020 年初，研究人員也是這樣從一位肺炎病人的檢體裡找到新型冠狀病毒。<Cite k="sarscov2" />
+
+**汙水和海水。** 瑞典 2026 年 12 月公布的一份預印本，定序了全國 16 座汙水處理廠的進水，用來追蹤抗藥基因的分布。<Cite k="sweden" />2015 年，科學家從海底沉積物讀到一群沒人看過的古菌，帶有許多過去以為只有複雜生物才有的基因，為「我們的細胞從哪裡來」提供線索。<Cite k="asgard" />
+
+還沒解決的，是分辨因果。病人的腸道菌和健康人不同，可能是病因，也可能是生病、吃藥或飲食改變的結果。要回答這個問題，得靠有對照組的試驗，光比較兩群人的菌相不夠。
