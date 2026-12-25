@@ -1,0 +1,371 @@
+kind: disease
+nameZh: 不孕症
+nameEn: Infertility
+aliases: [不孕, 不育（指男性時）]
+group: women
+depth: full
+codes:
+  icd10: [N97, N46]
+spot: f-torso-uterus
+picture: female-pelvis
+oneLiner: "規律性生活、沒有避孕，滿一年還沒懷孕；原因可能在女方、男方或雙方"
+summary: "不孕症是男性和女性都可能有的疾病。世界衛生組織估計，全球大約每 6 人就有 1 人一生中會遇到。原因有時在女方，有時在男方，有時兩邊都有，也常常找不到，所以檢查要兩個人一起做。能做的事由簡到繁：等待、調整時機、用藥或手術、人工授精、試管嬰兒。台灣的健保不給付試管嬰兒，由國健署補助，2026 年 9 月起額度再提高。"
+mechanism:
+  text: "懷孕要好幾件事都順利：卵巢排出成熟的卵子、有足夠而且游得動的精子、輸卵管暢通讓兩者相遇、胚胎在子宮內膜著床。任何一關出問題，都可能不孕。女性的卵子數量和品質隨年齡下降，男性的精子品質也會慢慢變差。"
+  src: [who-infertility, nichd-male, hpa-dec]
+types:
+- name: "排卵的問題"
+  text: "卵子沒有定期排出。多囊性卵巢症候群最常見，也可能是卵巢功能提早衰退，或腦下垂體的荷爾蒙出問題。"
+  src: [who-infertility, who-pcos]
+- name: "輸卵管或子宮的問題"
+  text: "感染或手術後沾黏會塞住輸卵管；子宮內膜異位症、部分肌瘤和子宮構造異常也會影響。"
+  src: [who-infertility]
+- name: "男性因素"
+  text: "精子太少、游不動、形狀異常，或管道堵住出不來。完全沒有精子叫無精症。"
+  src: [who-infertility, nichd-male]
+- name: "原因不明"
+  text: "基本檢查都正常，還是沒有懷孕。英國 NHS 說，大約四分之一的情況找不到原因。"
+  src: [nhs-inf-causes, who-inf-gl]
+causes:
+- text: "年齡影響最大。台灣人工生殖的資料顯示，妻子 35 歲以後，懷孕率和活產率都隨年齡下降。"
+  src: [hpa-art]
+- text: "披衣菌、淋病這類性傳染病沒有治療，會傷到輸卵管或睪丸，是可以預防的原因。"
+  src: [who-infertility, nichd-male]
+- text: "精子過少最常見的原因是精索靜脈曲張，也就是陰囊裡的靜脈擴張。腮腺炎引起的睪丸發炎、隱睪、染色體異常也會影響精子。"
+  src: [nichd-male, who-inf-gl]
+- text: "抽菸、大量喝酒、肥胖、化療和環境毒物，對雙方都有影響。女性體重太輕會影響排卵；男性使用健身用的類固醇，會讓精子變少。"
+  src: [who-infertility, nhs-inf]
+signs:
+- text: "多數人沒有別的症狀，就是一直沒有懷孕。有些人月經不規律、嚴重經痛，或有勃起、射精的困難。"
+  src: [who-infertility, nichd-male]
+- text: "國健署建議，女性未滿 35 歲試了 1 年、35 歲以上試了 6 個月還沒懷孕，雙方一起就醫檢查。"
+  src: [hpa-dec]
+detection:
+- text: "女方查有沒有排卵、卵巢還剩多少卵子（抽血驗 AMH 或用超音波數濾泡），再看輸卵管通不通，常用 X 光或超音波搭配顯影劑。"
+  src: [who-inf-gl]
+- text: "男方驗精液，看數量、活動力和形狀。世界衛生組織建議，結果不正常時，隔 11 週以上再驗一次。"
+  src: [who-inf-gl]
+- text: "兩邊的檢查都正常，又試了 12 個月以上，才診斷為原因不明。"
+  src: [who-inf-gl]
+numbers:
+- label: "台灣一年因不孕就醫的人數"
+  value: "女性 52,953 人、男性 14,016 人"
+  asOf: "2025"
+  src: nhi-yearbook
+  basis: official
+  note: "健保門診、急診和住院，診斷碼 N97 與 N46；自費做試管嬰兒的不一定在內"
+- label: "台灣一年的人工生殖治療週期"
+  value: "58,557 週期"
+  asOf: "2023"
+  src: hpa-art
+  basis: official
+  note: "101 家機構通報，共 11,658 名嬰兒出生。不含夫妻間的人工授精"
+- label: "每次取卵週期最後有活產的比例"
+  value: "32.0%"
+  asOf: "2023"
+  src: hpa-art
+  basis: official
+  note: "台灣，包含後來植入的冷凍胚胎；妻子未滿 38 歲是 49.7%"
+- label: "台灣人工生殖個案的原因"
+  value: "多種因素 36.3%、卵巢 34.2%、男性 7.7%"
+  asOf: "2023"
+  src: hpa-art
+  basis: official
+  note: "男女都有問題的，歸在多種因素"
+care:
+- when: "原因不明"
+  text: "世界衛生組織建議先等待觀察，通常 3 到 6 個月；沒有懷孕，再用口服排卵藥搭配人工授精；還是沒有，才做試管嬰兒。"
+  src: [who-inf-gl]
+- when: "不排卵"
+  text: "先治療原因，例如泌乳素過高。多囊性卵巢症候群先用口服藥 letrozole，無效再考慮排卵針。"
+  src: [who-inf-gl, gl-pcos]
+- when: "輸卵管阻塞"
+  text: "未滿 35 歲、程度輕到中等，可以先手術；阻塞嚴重或 35 歲以上，建議直接做試管嬰兒。"
+  src: [who-inf-gl]
+- when: "男性因素"
+  text: "荷爾蒙不足可以用藥，精索靜脈曲張和管道堵塞可以手術。精子很少時，把單一精子直接注射進卵子（ICSI）。"
+  src: [nichd-mtx, who-inf-gl, nichd-art]
+treatments:
+- kind: drug
+  title: "口服排卵藥"
+  text: "讓卵巢自己排卵。台灣的 clomiphene 核准誘導排卵；letrozole 只核准治療乳癌，用來排卵是仿單以外的使用，但國際指引把它列為多囊性卵巢症候群的首選。"
+  src: [tfda, who-inf-gl]
+- kind: hormone
+  title: "排卵針"
+  text: "濾泡刺激素讓多顆卵子一起長大，用在口服藥無效的人和試管嬰兒。主要風險是卵巢過度刺激和多胞胎。台灣也核准部分產品，治療荷爾蒙不足造成精子太少的男性。"
+  src: [tfda, nichd-art, gl-pcos]
+- kind: other
+  title: "人工授精"
+  text: "把處理過的精子直接放進子宮，適合精子數量或活動力偏低、行房有困難，或原因不明的人。"
+  src: [nichd-art, who-inf-gl]
+- kind: other
+  title: "試管嬰兒"
+  text: "取出卵子，在實驗室和精子結合，培養成胚胎再放回子宮。2023 年台灣本國籍的植入週期有 85% 用冷凍胚胎。一次放超過一個胚胎，會增加多胞胎的機會，母親和寶寶的併發症也跟著增加，所以台灣的補助方案限制植入的數量。"
+  src: [nichd-art, hpa-art, nhs-inf, hpa-plan3]
+- kind: surgery
+  title: "手術"
+  text: "女性可以清除異位症病灶、沾黏或疏通輸卵管。男性可以處理精索靜脈曲張，世界衛生組織建議，檢查得出曲張、又沒有要做試管嬰兒的人，治療比等待好。"
+  src: [nhs-inf, who-inf-gl]
+- kind: supportive
+  title: "心理支持"
+  text: "不孕可能帶來壓力、焦慮和憂鬱，也可能影響伴侶關係。世界衛生組織把心理支持列為不孕照護的一部分。"
+  src: [who-inf-news, who-infertility]
+taiwan:
+- text: "健保不給付試管嬰兒。國健署補助已婚、診斷不孕、至少一方有我國國籍、妻子未滿 45 歲的夫妻。2026 年 9 月起，妻子未滿 40 歲，每胎前 3 次每次最高 15 萬元；40 歲到未滿 45 歲是 13 萬元。單純做人工授精不補助。"
+  src: [nhi-act-51, hpa-plan3]
+- text: "接受補助的人，未滿 38 歲一次最多植入 1 個胚胎，38 歲到未滿 45 歲最多 2 個。"
+  src: [hpa-plan3]
+- text: "現行《人工生殖法》只讓夫妻使用，而且妻子要能自己懷孕，也就是不包括代理孕母。行政院 2025 年 12 月通過修正草案，要納入已婚的女同志伴侶和未婚女性；立法院 2026 年 7 月開始審查，代理孕母另外討論，還沒有完成修法。"
+  src: [art-act, art-draft, art-ly]
+research:
+- title: "世界衛生組織第一份不孕指引"
+  stage: practice
+  text: "2025 年 11 月 28 日公布，有 40 項建議，從預防、檢查到治療，強調從簡單、便宜的方法開始，男性和女性都有各自的檢查與治療建議。男性常吃的抗氧化保健品，專家看完證據後不建議、也不反對，因為效果還不清楚。凍卵、捐贈精卵和代理孕母留到以後的版本。"
+  src: [who-inf-news, who-inf-gl]
+- title: "原因不明，直接做試管比較好嗎"
+  stage: clinical
+  text: "FIIX 試驗把 737 對原因不明的伴侶隨機分組。主要分析的 585 對裡，先用藥刺激排卵、做最多 4 次人工授精的，第一階段活產率 31%；先做 1 次試管嬰兒的，55%。但還沒成功的人接著都能再做試管，最後兩組幾乎相同，70% 和 71%。嚴重不良事件是 6 對和 14 對，多和取卵有關。2026 年 10 月發表。"
+  src: [fiix]
+- title: "驗胚胎染色體，會增加活產嗎"
+  stage: clinical
+  text: "450 對因為男方精子嚴重不足而做試管的夫妻隨機分組，驗胚胎染色體（PGT-A）和不驗的，累積活產率是 60.4% 和 60.9%，沒有差別；流產的比例較低，11.1% 對 22.7%。這個結果不能直接套用到年紀較大或反覆流產的人。"
+  src: [pgta-bmj]
+- title: "解凍植入前，讓身體自己排卵"
+  stage: clinical
+  text: "4,376 名會自己排卵的女性分成兩組，植入冷凍胚胎前，一組等自然排卵，一組用荷爾蒙準備內膜。健康活產率差不多，41.6% 和 40.6%；自然排卵的人，子癲前症（2.9% 對 4.6%）和產後大出血比較少，但臨時取消的週期較多。2026 年 1 月發表。"
+  src: [fet-bmj]
+- title: "讓取出的卵子在體外長熟"
+  stage: phase3
+  text: "Fertilo 用改造過的卵巢支持細胞，幫助還沒成熟的卵子在培養皿裡長熟。美國三期試驗預計收 500 人，和現有培養液比較懷孕滿 12 週的人數，主要資料預計 2027 年 5 月收齊。台灣未核准。"
+  src: [ct-fertilo]
+genes:
+- symbol: FMR1
+  text: "帶有「前突變」的女性，約 16% 到 20% 在 40 歲以前卵巢功能就出問題，可能不孕。"
+  src: [mg-fmr1]
+- symbol: CFTR
+  text: "有些男性因為這個基因的變化，天生沒有輸精管，精子出不來。這種情況占男性不孕的 1% 到 2%。"
+  src: [mg-cbavd]
+- symbol: DAZ1
+  text: "位在 Y 染色體上。Y 染色體上製造精子需要的區段如果缺失，會造成男性不孕，約占無精症的 13%。"
+  src: [mg-yinf]
+trials:
+  cond: "Infertility"
+companies: [merck-kgaa, sofiva-genomics, bonraybio, thermo-fisher]
+related: [polycystic-ovary-syndrome, endometriosis, uterine-fibroids, varicocele, premature-ovarian-insufficiency, pelvic-inflammatory-disease, ectopic-pregnancy, miscarriage]
+glossary: [hormone, randomization, control-group, indication, adverse-event, nhi-taiwan]
+sources:
+- key: who-infertility
+  title: "Infertility"
+  publisher: "世界衛生組織（WHO）"
+  url: "https://www.who.int/news-room/fact-sheets/detail/infertility"
+  type: government
+  lang: en
+  published: "2025-11-28"
+  accessed: "2026-12-25"
+- key: nichd-male
+  title: "What are some possible causes of male infertility?"
+  publisher: "美國國家兒童健康與人類發展研究所（NICHD）"
+  url: "https://www.nichd.nih.gov/health/topics/infertility/conditioninfo/causes/causes-male"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: hpa-dec
+  title: "國民健康署不孕症試管嬰兒補助 3.0　把握生育機會圓夢再圓夢"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.mohw.gov.tw/cp-16-88708-1.html"
+  type: government
+  lang: zh-TW
+  published: "2026-12-08"
+  accessed: "2026-12-25"
+- key: who-pcos
+  title: "Polycystic ovary syndrome"
+  publisher: "世界衛生組織（WHO）"
+  url: "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome"
+  type: government
+  lang: en
+  published: "2026-01-22"
+  accessed: "2026-12-25"
+- key: nhs-inf
+  title: "Infertility"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/infertility/"
+  type: government
+  lang: en
+  published: "2023-08-09"
+  accessed: "2026-12-25"
+- key: who-inf-gl
+  title: "Guideline for the prevention, diagnosis and treatment of infertility: summary of recommendations"
+  publisher: "世界衛生組織（WHO）"
+  url: "https://iris.who.int/server/api/core/bitstreams/ad3b700d-2c90-44fc-bd6f-fd93227b6a5a/content"
+  type: government
+  lang: en
+  published: "2025-11-28"
+  accessed: "2026-12-25"
+- key: hpa-art
+  title: "112 年人工生殖施行結果分析報告（雙語版）"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=233&pid=19667"
+  type: government
+  lang: zh-TW
+  published: "2025-12-09"
+  accessed: "2026-12-25"
+  note: "PDF 附件。以 2023 年開始治療的週期統計。"
+- key: nhi-yearbook
+  title: "114 年度全民健康保險醫療統計年報"
+  publisher: "衛生福利部統計處"
+  url: "https://www.mohw.gov.tw/dl-104065-aac9899b-82c8-4867-aa00-b61e749c302f.html"
+  type: government
+  lang: zh-TW
+  published: "2026-12-18"
+  accessed: "2026-12-25"
+  note: "ZIP 檔。門、住診合計人數見「一」表 4，住院人數見「十」表 4。"
+- key: nichd-mtx
+  title: "Fertility Treatments for Males"
+  publisher: "美國國家兒童健康與人類發展研究所（NICHD）"
+  url: "https://www.nichd.nih.gov/health/topics/infertility/conditioninfo/treatments/treatments-men"
+  type: government
+  lang: en
+  published: "2017-01-31"
+  accessed: "2026-12-25"
+- key: nichd-art
+  title: "Assisted Reproductive Technology (ART)"
+  publisher: "美國國家兒童健康與人類發展研究所（NICHD）"
+  url: "https://www.nichd.nih.gov/health/topics/infertility/conditioninfo/treatments/art"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+- key: gl-pcos
+  title: "Recommendations From the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome"
+  publisher: "The Journal of Clinical Endocrinology & Metabolism"
+  url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/"
+  type: paper
+  lang: en
+  published: "2023-09-18"
+  accessed: "2026-12-25"
+- key: who-inf-news
+  title: "WHO issues first global guideline on infertility"
+  publisher: "世界衛生組織（WHO）"
+  url: "https://www.who.int/news/item/28-11-2025-who-issues-first-global-guideline-on-infertility"
+  type: government
+  lang: en
+  published: "2025-11-28"
+  accessed: "2026-12-25"
+- key: nhi-act-51
+  title: "全民健康保險法第 51 條"
+  publisher: "全國法規資料庫"
+  url: "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0060001&flno=51"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: hpa-plan3
+  title: "公告修正「不孕症試管嬰兒補助 3.0 方案」，自 115 年 9 月 1 日起實施"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5002&pid=20300"
+  type: government
+  lang: zh-TW
+  published: "2026-08-27"
+  accessed: "2026-12-25"
+  note: "補助條件、額度與植入胚胎數見附件「不孕症試管嬰兒補助 3.0 方案（115 年 8 月 27 日公告修正版）」。"
+- key: art-act
+  title: "人工生殖法（2018 年 1 月 3 日修正）"
+  publisher: "全國法規資料庫"
+  url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070024"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: art-draft
+  title: "尊重女性生育自主權　政院通過「人工生殖法」修正草案"
+  publisher: "行政院"
+  url: "https://www.ey.gov.tw/Page/9277F759E41CCD91/1290a7ea-18ec-4d09-bbb5-2a6b125e31ef"
+  type: government
+  lang: zh-TW
+  published: "2025-12-11"
+  accessed: "2026-12-25"
+- key: art-ly
+  title: "單身女性、女女同婚想生小孩再等等　「人工生殖法」審查會議突然結束"
+  publisher: "聯合報"
+  url: "https://udn.com/news/story/6656/9631888"
+  type: news
+  lang: zh-TW
+  published: "2026-07-16"
+  accessed: "2026-12-25"
+- key: fiix
+  title: "In Vitro Fertilization or Intrauterine Insemination in Unexplained Infertility"
+  publisher: "New England Journal of Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42950222/"
+  type: paper
+  lang: en
+  published: "2026-10-27"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: pgta-bmj
+  title: "Preimplantation genetic testing for aneuploidy versus no genetic testing in couples undergoing intracytoplasmic sperm injection for severe male infertility: multicentre, open label, randomised controlled trial"
+  publisher: "BMJ"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41436190/"
+  type: paper
+  lang: en
+  published: "2025-12-23"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: fet-bmj
+  title: "Natural ovulation versus programmed regimens before frozen embryo transfer in ovulatory women: multicentre, randomised clinical trial"
+  publisher: "BMJ"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41565309/"
+  type: paper
+  lang: en
+  published: "2026-01-21"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ct-fertilo
+  title: "Fertilo 體外成熟培養三期試驗（NCT06858111）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT06858111"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: mg-fmr1
+  title: "FMR1 gene: MedlinePlus Genetics"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/gene/fmr1/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mg-cbavd
+  title: "Congenital bilateral absence of the vas deferens: MedlinePlus Genetics"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/condition/congenital-bilateral-absence-of-the-vas-deferens/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mg-yinf
+  title: "Y chromosome infertility: MedlinePlus Genetics"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/condition/y-chromosome-infertility/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nhs-inf-causes
+  title: "Causes: Infertility"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/infertility/causes/"
+  type: government
+  lang: en
+  published: "2023-08-09"
+  accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-26
+  checkedBy: disease-checker-aa
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、世界衛生組織指引、國健署補助方案與人工生殖年報、健保年報原始表格；補上 FIIX 的分析人數與原因不明比例的來源，改寫植入胚胎數與心理支持的說法"

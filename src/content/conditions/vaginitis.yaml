@@ -1,0 +1,194 @@
+kind: disease
+nameZh: 陰道炎
+nameEn: Vaginitis
+aliases: [外陰陰道炎, 白帶異常]
+group: women
+depth: short
+codes:
+  icd10: [N76, B37.3, A59.0]
+spot: f-torso-uterus
+picture: female-pelvis
+oneLiner: "陰道發炎，分泌物改變、癢或痛；原因不同，用的藥也不同"
+summary: "陰道炎是陰道的發炎或感染，育齡女性很常見。最常見的是細菌性陰道炎，其次有念珠菌感染和滴蟲感染，停經後荷爾蒙減少、清潔用品刺激也會引起。症狀很像，治療卻不同，所以要先找出原因。沖洗陰道會增加風險。"
+mechanism:
+  text: "健康的陰道以乳酸桿菌為主，抑制其他微生物。抗生素、沖洗、荷爾蒙變化等打亂平衡，別的細菌或黴菌就長得太多；滴蟲則是從外面傳染進來的寄生蟲。"
+  src: [who-bv, mlp-vag, who-tv]
+types:
+- name: "細菌性陰道炎"
+  nameEn: Bacterial vaginosis
+  text: "好菌變少、壞菌變多。分泌物有魚腥味，也可能沒有感覺。"
+  src: [who-bv]
+- name: "念珠菌感染"
+  nameEn: Vaginal candidiasis
+  text: "很癢，白色分泌物像乳酪塊，通常沒有異味。不算性傳染病。"
+  src: [nhs-thrush]
+- name: "滴蟲感染"
+  nameEn: Trichomoniasis
+  text: "性接觸傳染的寄生蟲。分泌物可能像膿，會痛；很多人沒有症狀，男性尤其如此。"
+  src: [who-tv]
+- name: "非感染性"
+  text: "停經前後的乾澀、清潔用品或殺精劑刺激、皮膚病，都可能造成。"
+  src: [nhs-vag, mlp-vag]
+causes:
+- text: "細菌性陰道炎真正的原因還不清楚，和沖洗陰道、沒有戴保險套並有新的或多位性伴侶有關。"
+  src: [who-bv]
+- text: "念珠菌感染常發生在使用抗生素或類固醇、懷孕、血糖控制不好的人。"
+  src: [mlp-vag]
+signs:
+- text: "分泌物的顏色、氣味或濃稠度改變，陰道或外陰癢、痛、紅腫，排尿或性交時疼痛。如果還有下腹痛或忽冷忽熱，要盡快就醫。"
+  src: [nhs-vag]
+detection:
+- text: "醫師會問病史、做內診，取一點分泌物用顯微鏡看，並量酸鹼度，必要時再驗性傳染病。"
+  src: [who-bv, nhs-vag]
+numbers:
+- label: "全球育齡女性有細菌性陰道炎的比例"
+  value: "23%–29%"
+  asOf: "2025"
+  src: who-bv
+  basis: official
+  note: "世界衛生組織引用的整合分析，各地差異大"
+- label: "台灣陰道炎病人驗出性傳染病的比例"
+  value: "披衣菌 10.8%、滴蟲 2.2%、淋病 0.6%"
+  asOf: "2021"
+  src: tw-vag
+  basis: study
+  note: "327 份檢體，年份是論文發表年；不代表一般人口"
+care:
+- when: "細菌性陰道炎或滴蟲"
+  text: "用抗生素。滴蟲會經由性接觸傳染，所以也要告知性伴侶，避免繼續傳染。"
+  src: [who-bv, who-tv]
+- when: "念珠菌"
+  text: "用抗黴菌藥。伴侶沒有症狀就不必治療。反覆發作的人要再就醫，看看有沒有糖尿病等原因。"
+  src: [nhs-thrush, mlp-vag]
+treatments:
+- kind: drug
+  title: "metronidazole 與 clindamycin"
+  text: "對付厭氧菌的抗生素，metronidazole 也能殺滴蟲。台灣有口服錠、陰道錠和陰道凝膠，依產品核准用於滴蟲或細菌性陰道炎；clindamycin 有陰道乳膏，核准用於細菌性陰道炎。"
+  src: [who-bv, tfda]
+- kind: drug
+  title: "抗黴菌藥"
+  text: "例如 clotrimazole，台灣有放進陰道的錠劑和塞劑，核准用於念珠菌等黴菌引起的陰道炎。也有口服的 fluconazole，台灣核准用於念珠菌的局部或全身感染。"
+  src: [nhs-thrush, tfda]
+- kind: hormone
+  title: "局部雌激素或保濕劑"
+  text: "用在停經前後的乾澀和萎縮性陰道炎。"
+  src: [nhs-vag, tfda]
+taiwan:
+- text: "食藥署 2026 年 1 月公告，metronidazole 和 tinidazole 的仿單要加註：柯凱因氏症候群（罕見遺傳病）的病人不能使用，因為曾有這種病人用了全身性 metronidazole 後發生肝衰竭，包括死亡案例。"
+  src: [tfda-metro]
+- text: "oteseconazole 在美國核准用來減少念珠菌反覆感染，限不會再懷孕的女性，台灣沒有許可證。"
+  src: [l-vivjoa, tfda]
+research:
+- title: "治療男伴，能不能減少復發"
+  stage: practice
+  text: "澳洲 164 對伴侶的試驗，在女方治療細菌性陰道炎時，讓一組男伴也口服和外用抗生素。12 週內復發的比例是 35%，只治療女方是 63%，差距明顯，試驗因此提早結束。男性的副作用有噁心、頭痛和嘴裡有金屬味。結果 2025 年 3 月發表。"
+  src: [stepup]
+- title: "把好菌放回去"
+  stage: phase2
+  text: "抗生素停掉後常復發，所以研究者改放乳酸桿菌（L. crispatus）。2026 年公布的分析顯示，LACTIN-V 使用者第 12 週有 30% 變回以這種好菌為主，安慰劑組是 9%；二期試驗中復發減少，但不是每個人都有效，還要更多試驗。"
+  src: [lactinv]
+trials:
+  cond: "Vaginitis"
+related: [candidiasis, gonorrhea-chlamydia, pelvic-inflammatory-disease, menopause, urinary-tract-infection, hpv-infection]
+glossary: [hormone, placebo, control-group, phase-2, side-effect, tfda]
+sources:
+- key: who-bv
+  title: "Bacterial vaginosis"
+  publisher: "世界衛生組織（WHO）"
+  url: "https://www.who.int/news-room/fact-sheets/detail/bacterial-vaginosis"
+  type: government
+  lang: en
+  published: "2025-11-21"
+  accessed: "2026-12-25"
+- key: mlp-vag
+  title: "Vaginitis（Health Topics）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/vaginitis.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: who-tv
+  title: "Trichomoniasis"
+  publisher: "世界衛生組織（WHO）"
+  url: "https://www.who.int/news-room/fact-sheets/detail/trichomoniasis"
+  type: government
+  lang: en
+  published: "2025-11-21"
+  accessed: "2026-12-25"
+- key: nhs-thrush
+  title: "Thrush in men and women"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/thrush-in-men-and-women/"
+  type: government
+  lang: en
+  published: "2023-07-28"
+  accessed: "2026-12-25"
+- key: nhs-vag
+  title: "Vaginitis"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/vaginitis/"
+  type: government
+  lang: en
+  published: "2026-12-01"
+  accessed: "2026-12-25"
+- key: tw-vag
+  title: "Vaginal Microbiota of the Sexually Transmitted Infections Caused by Chlamydia trachomatis and Trichomonas vaginalis in Women with Vaginitis in Taiwan"
+  publisher: "Microorganisms"
+  url: "https://pubmed.ncbi.nlm.nih.gov/34576759/"
+  type: paper
+  lang: en
+  published: "2021-09-02"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+- key: tfda-metro
+  title: "公告含 metronidazole 及其他 nitroimidazole 類成分藥品之臨床效益及風險再評估結果相關事宜"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31368"
+  type: regulator
+  lang: zh-TW
+  published: "2026-01-12"
+  accessed: "2026-12-25"
+  note: "仿單修訂內容見公告附件。"
+- key: l-vivjoa
+  title: "Vivjoa（oteseconazole） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22VIVJOA%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-01-08"
+  accessed: "2026-12-25"
+- key: stepup
+  title: "Male-Partner Treatment to Prevent Recurrence of Bacterial Vaginosis"
+  publisher: "New England Journal of Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40043236/"
+  type: paper
+  lang: en
+  published: "2025-03-06"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: lactinv
+  title: "Vaginal microbiota impacts of a Lactobacillus crispatus live biotherapeutic and predictors of colonization in randomized controlled trial"
+  publisher: "Cell Host & Microbe"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41903526/"
+  type: paper
+  lang: en
+  published: "2026-03-27"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-26
+  checkedBy: disease-checker-aa
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、食藥署公告附件與許可證；補清楚口服抗黴菌藥與陰道凝膠的核准用途、柯凱因氏症候群警語的內容，刪去來源沒有的 LACTIN-V 說法"

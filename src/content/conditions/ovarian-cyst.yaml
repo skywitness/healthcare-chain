@@ -1,0 +1,184 @@
+kind: disease
+nameZh: 卵巢囊腫
+nameEn: Ovarian cyst
+aliases: [卵巢水瘤, 卵巢良性腫瘤]
+group: women
+depth: short
+codes:
+  icd10: [N83.0-N83.2, D27]
+spot: f-torso-ovaries
+picture: ovaries
+oneLiner: "卵巢上裝著液體的小囊，很常見，多半幾個月內自己消失"
+summary: "卵巢囊腫是卵巢裡或表面裝著液體的小囊。多數和排卵有關，沒有症狀，幾個月內自己消失，常在做超音波時意外發現。少數是良性腫瘤，或由子宮內膜異位症造成。囊腫破裂或卵巢扭轉會突然劇痛，屬於急症。癌症很少，停經後的人風險稍高。"
+mechanism:
+  text: "每個月有一顆卵子在濾泡裡長大，再排出來。濾泡沒有破開，或排卵後留下的黃體又積了液體，就形成囊腫。這是月經週期的一部分，通常無害。"
+  src: [owh-cyst, nhs-cyst]
+types:
+- name: "功能性囊腫"
+  nameEn: Functional cysts
+  text: "最常見，包括濾泡囊腫和黃體囊腫，隨月經週期出現又消失。"
+  src: [nhs-cyst, owh-cyst]
+- name: "巧克力囊腫"
+  nameEn: Endometrioma
+  text: "子宮內膜異位症長在卵巢，積了舊血，切開來像液態的巧克力。"
+  src: [vghtc-endo, owh-cyst]
+- name: "畸胎瘤與囊腺瘤"
+  nameEn: Dermoids and cystadenomas
+  text: "良性腫瘤，和月經週期無關。畸胎瘤來自出生時就有的細胞，囊腺瘤裝著水狀液體，可能長得很大。"
+  src: [owh-cyst]
+causes:
+- text: "最常見的原因是荷爾蒙變化，用排卵藥也會增加機會。其他原因有子宮內膜異位症、懷孕初期和嚴重的骨盆腔感染。"
+  src: [owh-cyst]
+- text: "多囊性卵巢症候群是另一種病，問題在荷爾蒙，卵巢上是很多停止發育的小濾泡。"
+  src: [mlp-pcos, mlp-cyst]
+signs:
+- text: "多半沒有感覺。比較大時，單側下腹可能悶脹、疼痛、頻尿或性交疼痛。突然劇痛，加上嘔吐、發燒、頭暈或呼吸急促，可能是破裂或扭轉，要立刻就醫。"
+  src: [owh-cyst, nhs-cyst]
+detection:
+- text: "主要靠陰道或腹部超音波，看大小和裡面是液體還是實心。通常幾週後再照一次，看有沒有消失。"
+  src: [nhs-cyst, owh-cyst]
+- text: "懷疑惡性時會抽血驗 CA-125。子宮內膜異位症、肌瘤、感染甚至月經也會讓它升高，數值高不等於癌症。"
+  src: [nhs-cyst, owh-cyst]
+numbers:
+- label: "台灣一年因卵巢良性腫瘤就醫的人數"
+  value: "121,871 人"
+  asOf: "2025"
+  src: nhi-yearbook
+  basis: official
+  note: "健保診斷碼 D27，不包含功能性囊腫；同年住院 6,452 人"
+care:
+- when: "看起來良性、沒有症狀"
+  text: "多半先觀察，隔一段時間再照超音波，看有沒有變化或消失。"
+  src: [nhs-cyst, iota5]
+- when: "很大、疼痛或懷疑惡性"
+  text: "考慮手術。停經後的人風險稍高，通常會在一年內定期做超音波和抽血。"
+  src: [nhs-cyst, owh-cyst]
+treatments:
+- kind: watch
+  title: "觀察追蹤"
+  text: "IOTA5 研究追蹤 1,919 名超音波看起來良性的人，2 年內 20.2% 的囊腫自己消失；0.4% 後來手術時發現是侵襲性癌症，扭轉 0.4%，破裂 0.2%。"
+  src: [iota5]
+- kind: surgery
+  title: "手術"
+  text: "良性、不大的用腹腔鏡，只拿掉囊腫、保留卵巢；很大或可能是癌症時，才開腹並考慮切除卵巢。以後想懷孕的人，手術前要先討論。"
+  src: [owh-cyst, nhs-cyst]
+- kind: hormone
+  title: "避孕藥"
+  text: "讓卵巢暫停排卵，可能減少新的囊腫。但考科藍回顧整理 8 項試驗、686 人，發現它不會讓已經有的功能性囊腫消失得比較快。"
+  src: [owh-cyst, coc-cyst]
+taiwan:
+- text: "台灣東部一項研究整理 2010 到 2015 年因卵巢或輸卵管扭轉開刀的 42 人，最常見的原因是單純的囊腫，其次是畸胎瘤；最常見的症狀是腹痛。"
+  src: [tw-torsion]
+research:
+- title: "少開刀，安全也省錢"
+  stage: clinical
+  text: "2026 年 10 月發表的分析用 IOTA5 的資料推算，看起來良性的囊腫先觀察，比全部開刀便宜很多。這是用義大利醫療費用算的模型，前提是超音波判讀夠準。"
+  src: [iota5-cost]
+- title: "用 AI 看卵巢超音波"
+  stage: clinical
+  text: "2025 年發表的研究用 8 個國家、3,652 名病人的影像訓練並測試模型，分辨良性和惡性的表現勝過專家。模擬分流時，需要轉給專家的人少了 63%。這是回顧舊影像的研究，還要在門診驗證。"
+  src: [ai-us]
+trials:
+  cond: "Ovarian Cysts AND NOT Polycystic Ovary Syndrome"
+related: [ovarian-cancer, endometriosis, polycystic-ovary-syndrome, pelvic-inflammatory-disease, appendicitis]
+glossary: [hormone, nhi-taiwan, false-positive]
+sources:
+- key: owh-cyst
+  title: "Ovarian cysts"
+  publisher: "美國衛生及公共服務部婦女健康辦公室"
+  url: "https://www.womenshealth.gov/a-z-topics/ovarian-cysts"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nhs-cyst
+  title: "Ovarian cyst"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/ovarian-cyst/"
+  type: government
+  lang: en
+  published: "2023-06-21"
+  accessed: "2026-12-25"
+- key: vghtc-endo
+  title: "子宮內膜異位症是否需要開刀切除卵巢？"
+  publisher: "臺中榮民總醫院"
+  url: "https://www.vghtc.gov.tw/News_Content/1806/3484"
+  type: government
+  lang: zh-TW
+  published: "2026-01-10"
+  accessed: "2026-12-25"
+- key: mlp-pcos
+  title: "Polycystic Ovary Syndrome（Health Topics）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/polycysticovarysyndrome.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp-cyst
+  title: "Ovarian Cysts（Health Topics）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/ovariancysts.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nhi-yearbook
+  title: "114 年度全民健康保險醫療統計年報"
+  publisher: "衛生福利部統計處"
+  url: "https://www.mohw.gov.tw/dl-104065-aac9899b-82c8-4867-aa00-b61e749c302f.html"
+  type: government
+  lang: zh-TW
+  published: "2026-12-18"
+  accessed: "2026-12-25"
+  note: "ZIP 檔。門、住診合計人數見「一」表 4，住院人數見「十」表 4。"
+- key: iota5
+  title: "Risk of complications in patients with conservatively managed ovarian tumours (IOTA5): a 2-year interim analysis of a multicentre, prospective, cohort study"
+  publisher: "The Lancet Oncology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/30737137/"
+  type: paper
+  lang: en
+  published: "2019-02-05"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: coc-cyst
+  title: "Oral contraceptives for functional ovarian cysts"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/24782304/"
+  type: paper
+  lang: en
+  published: "2014-04-29"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-torsion
+  title: "A retrospective study of surgical treatment and outcome among women with adnexal torsion in eastern Taiwan from 2010 to 2015"
+  publisher: "PeerJ"
+  url: "https://pubmed.ncbi.nlm.nih.gov/30533300/"
+  type: paper
+  lang: en
+  published: "2018-12-04"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: iota5-cost
+  title: "Benign-looking adnexal masses on ultrasound: less is more-a cost-effectiveness analysis of the IOTA5 conservative model"
+  publisher: "Human Reproduction Open"
+  url: "https://pubmed.ncbi.nlm.nih.gov/43101831/"
+  type: paper
+  lang: en
+  published: "2026-10-19"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ai-us
+  title: "International multicenter validation of AI-driven ultrasound detection of ovarian cancer"
+  publisher: "Nature Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39747679/"
+  type: paper
+  lang: en
+  published: "2025-01-02"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-26
+  checkedBy: disease-checker-aa
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、IOTA5 與考科藍摘要、健保年報原始表格；分清避孕藥「預防新囊腫」與「治療現有囊腫」的證據，更正扭轉研究的地點與對象"

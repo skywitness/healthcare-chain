@@ -1,0 +1,373 @@
+kind: disease
+nameZh: 子宮肌瘤
+nameEn: Uterine fibroids
+aliases: [子宮平滑肌瘤, 肌瘤, Leiomyoma]
+group: women
+depth: full
+codes:
+  icd10: [D25]
+spot: f-torso-uterus
+picture: uterus
+oneLiner: "長在子宮壁上的良性肌肉瘤，多數沒有症狀，有些人經血過多"
+summary: "子宮肌瘤是子宮肌肉長出來的良性瘤，幾乎都不是癌症。很多人到 50 歲以前長過，多數沒有感覺，也不必治療。會造成困擾的，主要是經血過多、貧血，或肌瘤太大壓到膀胱和腸子。停經後通常會縮小。台灣 2025 年約有 45 萬人因為肌瘤就醫，同年 10 月也核准了第一個用於這種經血過多的口服 GnRH 拮抗劑。"
+mechanism:
+  text: "子宮壁由平滑肌構成。其中一個肌肉細胞出了變化，開始不斷分裂，加上周圍的纖維組織，就長成一顆圓圓的瘤。雌激素和黃體素會讓它長大，所以懷孕時可能長得快，停經後多半停止生長或縮小。"
+  src: [owh-fib, nichd-fib, ul-nature]
+types:
+- name: "黏膜下肌瘤"
+  nameEn: Submucosal
+  text: "往子宮腔裡面長，就在內膜下方。"
+  src: [nichd-fib, owh-fib]
+- name: "肌層內肌瘤"
+  nameEn: Intramural
+  text: "長在子宮的肌肉層裡面。"
+  src: [nichd-fib, owh-fib]
+- name: "漿膜下肌瘤"
+  nameEn: Subserosal
+  text: "往子宮的外側長，凸出在子宮表面。"
+  src: [nichd-fib, owh-fib]
+- name: "有蒂的肌瘤"
+  nameEn: Pedunculated
+  text: "靠一根細柄連在子宮上，像香菇，可能伸進子宮腔，也可能長在外面。"
+  src: [owh-fib, nichd-fib]
+causes:
+- text: "確切的原因還不知道。肌瘤受雌激素和黃體素影響，30 歲以後愈來愈常見，40 多歲到 50 出頭最多。"
+  src: [owh-fib]
+- text: "媽媽或姊妹有肌瘤，自己的風險比較高。研究已找到幾十個相關的基因。"
+  src: [mlp-fib, owh-fib, gwas-fib]
+- text: "體重過重、高血壓、初經早（10 歲以前）、沒有懷孕過的人，風險比較高；懷孕次數愈多、長期用避孕藥的人風險較低。"
+  src: [nhs-fib, mlp-fib]
+- text: "英國 NHS 指出，非裔和亞裔女性比較容易有肌瘤。"
+  src: [nhs-fib]
+signs:
+- text: "多數人沒有症狀。有症狀的人，常見的是經血過多、經痛，久了可能缺鐵、貧血。"
+  src: [owh-fib, nhs-fib]
+- text: "肌瘤大的時候會壓到旁邊的器官，讓人頻尿、排便不順、下腹悶脹、下背痛，或性交時疼痛。"
+  src: [owh-fib, nhs-fib]
+- text: "少數人因此不容易懷孕。懷孕時遇到胎位不正、早產、要剖腹產的機會比較高，不過多數有肌瘤的人懷孕過程正常。"
+  src: [nhs-fib, owh-fib]
+detection:
+- text: "醫師內診可能摸到變大的子宮，再用超音波確認有幾顆、多大、長在哪裡。很多人是產檢或做其他檢查時意外發現的。"
+  src: [nhs-fib, owh-fib]
+- text: "需要看得更清楚時，會加做磁振造影，或用子宮鏡從陰道伸進子宮腔觀察。"
+  src: [owh-fib]
+- text: "目前沒有可靠的檢查能在手術前分辨肌瘤和子宮肉瘤（惡性）。美國 FDA 估計，因為肌瘤開刀的女性裡，每 225 到 580 人約有 1 人其實藏著肉瘤。"
+  src: [fda-morc]
+numbers:
+- label: "台灣一年因子宮肌瘤就醫的人數"
+  value: "450,458 人"
+  asOf: "2025"
+  src: nhi-yearbook
+  basis: official
+  note: "診斷碼 D25，門診、急診和住院合計，看過診就算，不等於有肌瘤的總人數"
+- label: "台灣一年因子宮肌瘤住院的人數"
+  value: "29,701 人"
+  asOf: "2025"
+  src: nhi-yearbook
+  basis: official
+  note: "診斷碼 D25，包含手術和其他原因住院"
+- label: "50 歲以前長過肌瘤的女性"
+  value: "20%–80%"
+  asOf: "2026"
+  src: owh-fib
+  basis: official
+  note: "美國衛生部門的資料，年份是查閱年份。範圍很大，因為很多人沒有症狀、沒有檢查"
+care:
+- when: "沒有症狀"
+  text: "通常不必治療，定期檢查看有沒有變大就可以。"
+  src: [owh-fib, nhs-fib]
+- when: "經血過多"
+  text: "先用藥：止血藥、含荷爾蒙的避孕藥或子宮內投藥系統，有貧血就補鐵。止痛藥可以減輕經痛。"
+  src: [nhs-fib, owh-fib]
+- when: "藥物沒有效、肌瘤太大"
+  text: "考慮手術或栓塞。選哪一種，看肌瘤的大小、數量、位置，還有年齡和以後想不想懷孕。"
+  src: [nhs-fib, owh-fib]
+- when: "以後想懷孕"
+  text: "可以只切掉肌瘤、保留子宮。燒掉子宮內膜的手術會讓人不能再懷孕，栓塞也比較適合以後不打算懷孕的人。"
+  src: [owh-fib, nhs-fib]
+- when: "快要停經"
+  text: "停經後荷爾蒙下降，肌瘤多半會停止生長或縮小，所以年齡也是選擇治療方式的考量之一。"
+  src: [mlp-fib, owh-fib]
+treatments:
+- kind: drug
+  title: "止血藥與避孕藥"
+  text: "傳明酸（tranexamic acid）幫助止血，口服避孕藥讓經血變少。它們改善症狀，不會讓肌瘤消失。"
+  src: [nhs-fib, owh-fib]
+- kind: hormone
+  title: "子宮內投藥系統"
+  text: "放進子宮的小裝置，慢慢釋出黃體素 levonorgestrel，讓內膜變薄、經血變少，也有避孕效果。台灣核准用於經血過多（蜜蕊娜）。"
+  src: [owh-fib, tfda]
+- kind: hormone
+  title: "口服 GnRH 拮抗劑"
+  text: "讓卵巢少做雌激素。台灣核准的是 linzagolix（雅絲媞）。PRIMROSE 1、2 兩項試驗共分析 1,012 人，24 週後經血明顯減少的比例，各用藥組是 56% 到 94%，安慰劑組是 35% 和 29%。單用高劑量時約三分之一的人有熱潮紅，其他組是 3% 到 14%；搭配荷爾蒙，也能減少骨質流失。"
+  src: [tfda, primrose, primrose-ext]
+- kind: hormone
+  title: "GnRH 促效劑針劑"
+  text: "例如 leuprorelin，讓肌瘤暫時縮小、停止出血，主要在手術前使用，方便開刀、改善貧血。停藥後肌瘤常很快長回來，久用會流失骨質。"
+  src: [owh-fib, tfda]
+- kind: surgery
+  title: "肌瘤切除術"
+  text: "只切除肌瘤，保留子宮，可以開腹、用腹腔鏡或子宮鏡做。之後仍可能長出新的肌瘤；如果切得深，生產時可能需要剖腹。"
+  src: [owh-fib]
+- kind: surgery
+  title: "子宮切除術"
+  text: "唯一確定不會再長肌瘤的方法，但之後不能懷孕，恢復要幾週。沒有切除卵巢的人，不會因此馬上進入更年期。"
+  src: [owh-fib]
+- kind: other
+  title: "子宮動脈栓塞"
+  text: "從血管送進小顆粒，堵住肌瘤的血流，讓它縮小。英國 FEMME 試驗把 254 人分成兩組，2 年後的生活品質，切除肌瘤的一組比較好（84.6 分對 80.0 分，滿分 100）；併發症比例是 29% 和 24%。"
+  src: [owh-fib, femme]
+- kind: device
+  title: "聚焦超音波與射頻消融"
+  text: "用超音波或電流的熱破壞肌瘤，傷口小或沒有傷口，恢復快。2025 年《刺胳針》的回顧指出，這些新做法還缺少和標準手術的直接比較，長期資料也不夠。"
+  src: [lancet-fib, tfa]
+taiwan:
+- text: "雅絲媞由健喬信元引進，2025 年 10 月 9 日取得許可證，用於肌瘤造成的經血過多。同類的 relugolix 和 elagolix 複方在美國核准，台灣都沒有許可證。"
+  src: [tfda, l-myfembree, l-oriahnn]
+- text: "GnRH 針劑在台灣核准用於肌瘤手術前，不過健保的給付範圍只列了前列腺癌、中樞性早熟、子宮內膜異位症和停經前乳癌，沒有肌瘤。"
+  src: [tfda, nhi-gnrh]
+- text: "2025 年 1 月起，機械手臂輔助的子宮肌瘤切除，手術費可以比照一般手術向健保申報，但機械手臂的醫材仍由病人自費。"
+  src: [nhi-ras]
+research:
+- title: "口服藥能不能代替針劑"
+  stage: phase3
+  text: "日本把 linzagolix 和針劑 leuprorelin 直接比較，第 6 到 12 週經血降到很少的比例是 89.9% 和 90.8%，不比針劑差，而且起效較快（中位數 6 天對 20 天）。兩組都有超過九成的人出現不良事件，口服藥最常見的是熱潮紅，針劑是不規則出血。結果在 2026 年 9 月發表。"
+  src: [lin-jp]
+- title: "不開刀、用熱燒，恢復比較快"
+  stage: clinical
+  text: "經子宮頸射頻消融不用開刀，從陰道進去把肌瘤燒小。德國的試驗把 144 人隨機分組，恢復正常活動的中位時間是 5.5 天，微創切除肌瘤是 13 天。這項試驗只看短期恢復，還不能回答幾年後會不會復發。"
+  src: [tfa, lancet-fib, owh-fib]
+- title: "小肌瘤要不要為了懷孕先拿掉"
+  stage: clinical
+  text: "英國 HELP Fertility? 試驗想知道，不孕或反覆流產的人，用子宮鏡拿掉小的黏膜下肌瘤和息肉有沒有幫助。原本要收 1,120 人，因為疫情只收到 35 人就提早結束，活產的比例是 3/19 和 3/16，看不出差別。2026 年公布的結論是：還沒有答案。"
+  src: [help-fert]
+- title: "一個退出台灣的老例子"
+  stage: practice
+  text: "ulipristal 曾經用來縮小肌瘤，後來出現嚴重肝損傷，有人需要換肝。歐洲藥品管理局 2020 年限制它只能用在不適合手術或手術無效的人。台灣同成分的肌瘤用藥（恩惜膜、優莉膜）在 2021 到 2023 年間陸續由藥廠自行註銷許可證，現在有效的同成分成品藥都是緊急避孕藥。"
+  src: [ema-upa, tfda]
+- title: "綠茶成分加維生素 D，能防復發嗎"
+  stage: phase2
+  text: "阿拉伯聯合大公國的 FATIMA 試驗，讓切除肌瘤後的 240 人分組吃綠茶萃取物 EGCG 加維生素 D，或安慰劑，看 2 年內會不會復發。預計 2029 年 8 月收齊主要資料，目前沒有結論。"
+  src: [ct-fatima]
+genes:
+- symbol: MED12
+  text: "約 70% 的肌瘤帶有這個基因的突變，是最常見的一種。變化只出現在肌瘤裡，不是天生就有。"
+  src: [med12-sci]
+- symbol: HMGA2
+  text: "染色體斷裂重接後，這個基因的位置改變，是另一條造成肌瘤的路。"
+  src: [ul-nature]
+- symbol: FH
+  text: "天生帶有突變的人，年輕時就會長出很多大顆的肌瘤，得到腎臟癌的機會也比較高。"
+  src: [mg-hlrcc, ul-nature]
+trials:
+  cond: "Uterine Fibroids"
+companies: [synmosa, takeda, bayer, abbvie]
+related: [endometriosis, iron-deficiency-anemia, uterine-sarcoma, infertility, menopause, miscarriage, endometrial-cancer]
+glossary: [hormone, placebo, control-group, non-inferiority, side-effect, nhi-taiwan, tfda]
+sources:
+- key: owh-fib
+  title: "Uterine fibroids"
+  publisher: "美國衛生及公共服務部婦女健康辦公室"
+  url: "https://womenshealth.gov/a-z-topics/uterine-fibroids"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nichd-fib
+  title: "About Uterine Fibroids"
+  publisher: "美國國家兒童健康與人類發展研究所（NICHD）"
+  url: "https://www.nichd.nih.gov/health/topics/uterine/conditioninfo"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: ul-nature
+  title: "Deficient H2A.Z deposition is associated with genesis of uterine leiomyoma"
+  publisher: "Nature"
+  url: "https://pubmed.ncbi.nlm.nih.gov/34349258/"
+  type: paper
+  lang: en
+  published: "2021-08-04"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mlp-fib
+  title: "Uterine Fibroids（Health Topics）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/uterinefibroids.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: gwas-fib
+  title: "Genome-wide meta-analysis identifies novel risk loci for uterine fibroids within and across multiple ancestry groups"
+  publisher: "Nature Communications"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40050615/"
+  type: paper
+  lang: en
+  published: "2025-03-06"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhs-fib
+  title: "Fibroids"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/fibroids/"
+  type: government
+  lang: en
+  published: "2026-03-17"
+  accessed: "2026-12-25"
+- key: fda-morc
+  title: "Laparoscopic Power Morcellators"
+  publisher: "美國 FDA"
+  url: "https://www.fda.gov/medical-devices/surgery-devices/laparoscopic-power-morcellators"
+  type: regulator
+  lang: en
+  published: "2026-08-20"
+  accessed: "2026-12-25"
+- key: nhi-yearbook
+  title: "114 年度全民健康保險醫療統計年報"
+  publisher: "衛生福利部統計處"
+  url: "https://www.mohw.gov.tw/dl-104065-aac9899b-82c8-4867-aa00-b61e749c302f.html"
+  type: government
+  lang: zh-TW
+  published: "2026-12-18"
+  accessed: "2026-12-25"
+  note: "ZIP 檔。門、住診合計人數見「一」表 4，住院人數見「十」表 4。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+- key: primrose
+  title: "Linzagolix with and without hormonal add-back therapy for the treatment of symptomatic uterine fibroids: two randomised, placebo-controlled, phase 3 trials"
+  publisher: "The Lancet（Europe PMC 摘要）"
+  url: "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36116480&format=json&resultType=core"
+  type: paper
+  lang: en
+  published: "2022-09-17"
+  accessed: "2026-12-25"
+- key: primrose-ext
+  title: "Linzagolix with and without hormonal add-back therapy for symptomatic uterine fibroids: PRIMROSE 1 & 2 long-term extension and withdrawal study"
+  publisher: "Fertility and Sterility"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40543832/"
+  type: paper
+  lang: en
+  published: "2025-06-19"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: femme
+  title: "Uterine-Artery Embolization or Myomectomy for Uterine Fibroids"
+  publisher: "New England Journal of Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/32726530/"
+  type: paper
+  lang: en
+  published: "2020-07-30"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: lancet-fib
+  title: "Current treatment for symptomatic uterine fibroids: available evidence and therapeutic dilemmas"
+  publisher: "The Lancet"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40544858/"
+  type: paper
+  lang: en
+  published: "2025-07-05"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfa
+  title: "Recovery After Transcervical Fibroid Ablation Versus Minimally Invasive Myomectomy for Symptomatic Uterine Fibroids: A Randomised Controlled Trial"
+  publisher: "BJOG"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41208417/"
+  type: paper
+  lang: en
+  published: "2025-11-10"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: l-myfembree
+  title: "Myfembree（relugolix、estradiol、norethindrone） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22MYFEMBREE%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-10-27"
+  accessed: "2026-12-25"
+- key: l-oriahnn
+  title: "Oriahnn（elagolix、estradiol、norethindrone） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ORIAHNN%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2025-12-19"
+  accessed: "2026-12-25"
+- key: nhi-gnrh
+  title: "藥品給付規定 5.5.1 Gn-RH analogue（健保署 2026-11-23 版）"
+  publisher: "中央健康保險署條文（成大醫院血液科網站逐字轉載）"
+  url: "https://nhi.hematology.tw/d/5.5.1"
+  type: law
+  lang: zh-TW
+  published: "2024-06-01"
+  accessed: "2026-12-25"
+- key: nhi-ras
+  title: "健保署機械手臂輔助手術項目一覽（製表日期 114.8.7）"
+  publisher: "衛生福利部中央健康保險署"
+  url: "https://www.nhi.gov.tw/ch/dl-88369-73cf1f613c844616935e11c70d186d67-1.pdf"
+  type: government
+  lang: zh-TW
+  published: "2025-08-07"
+  accessed: "2026-12-25"
+- key: lin-jp
+  title: "Linzagolix versus leuprorelin in Japanese women with uterine leiomyomas: a phase 3, randomized, active-controlled, non-inferiority trial"
+  publisher: "Human Reproduction"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42406777/"
+  type: paper
+  lang: en
+  published: "2026-09-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: help-fert
+  title: "Removal of small fibroids and polyps in patients with infertility and recurrent miscarriage: The HELP Fertility? RCT"
+  publisher: "Health Technology Assessment"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41773973/"
+  type: paper
+  lang: en
+  published: "2026-08"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ema-upa
+  title: "Ulipristal acetate 5mg medicinal products - referral"
+  publisher: "歐洲藥品管理局（EMA）"
+  url: "https://www.ema.europa.eu/en/medicines/human/referrals/ulipristal-acetate-5mg-medicinal-products"
+  type: regulator
+  lang: en
+  published: "2021-02-03"
+  accessed: "2026-12-25"
+- key: ct-fatima
+  title: "FATIMA Trial: EGCG and Vitamin D3 for Prevention of Fibroid Recurrence（NCT07647198）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT07647198"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: med12-sci
+  title: "MED12, the mediator complex subunit 12 gene, is mutated at high frequency in uterine leiomyomas"
+  publisher: "Science"
+  url: "https://pubmed.ncbi.nlm.nih.gov/21868628/"
+  type: paper
+  lang: en
+  published: "2011-10-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mg-hlrcc
+  title: "Hereditary leiomyomatosis and renal cell cancer: MedlinePlus Genetics"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/condition/hereditary-leiomyomatosis-and-renal-cell-cancer/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-26
+  checkedBy: disease-checker-aa
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、健保年報原始表格、食藥署許可證與試驗摘要；補上已註銷的恩惜膜，更正不孕的描述、不良事件用詞與停經前的處置說明"

@@ -1,0 +1,337 @@
+kind: disease
+nameZh: 多囊性卵巢症候群
+nameEn: Polycystic ovary syndrome (PCOS)
+aliases: [PCOS, 多囊卵巢, PMOS（2026 年的國際新名）]
+group: women
+depth: full
+codes:
+  icd10: [E28.2]
+spot: f-torso-ovaries
+picture: ovaries
+oneLiner: "雄性素偏高、排卵不規律，影響月經、皮膚、懷孕，也影響血糖"
+summary: "多囊性卵巢症候群是育齡女性最常見的荷爾蒙問題之一，世界衛生組織估計每 10 人就有 1 人以上，其中多達七成不知道自己有。它的名字容易誤會：卵巢上看到的多半是停在半路的小濾泡，不是真正的囊腫，診斷也不一定要看到它們。2026 年 5 月發表的國際共識，把英文名稱從 PCOS 改成 PMOS，強調它牽涉全身的荷爾蒙與代謝；兩個名字講的是同一個病。目前沒有根除的方法，治療看當下最需要解決的問題。"
+mechanism:
+  text: "卵巢製造太多雄性素，干擾卵子成熟，濾泡長到一半停下來，沒有排卵，月經就不規律。很多人同時有胰島素阻抗：身體對胰島素反應變差，血糖容易偏高。這兩件事常一起出現，確切的原因還不清楚。"
+  src: [who-pcos, mlp-pcos]
+types:
+- name: "雄性素偏高型"
+  text: "以下四型是 2025 年分析 11,908 名病人整理出來的，目前還是研究用的分類。這一型懷孕中期流產和血脂異常的風險最高。"
+  src: [pcos-sub]
+- name: "肥胖型"
+  text: "代謝併發症最嚴重，試管嬰兒的活產率最低；但 6 年半後，不再符合診斷的人也最多。"
+  src: [pcos-sub]
+- name: "性荷爾蒙結合球蛋白偏高型"
+  text: "生育結果比較好，得到糖尿病和高血壓的比例最低。"
+  src: [pcos-sub]
+- name: "黃體成長激素與 AMH 偏高型"
+  text: "做試管嬰兒時，卵巢過度刺激的風險最高，狀況也最不容易自己消失。AMH 是小濾泡分泌的荷爾蒙。"
+  src: [pcos-sub, g-amh]
+causes:
+- text: "確切的原因還不知道。家人有同樣的問題或第二型糖尿病，自己的風險比較高。"
+  src: [who-pcos]
+- text: "基因影響是很多個小變化加起來的。2025 年的研究整合中國和歐洲女性的資料，找到 94 個有關的位置，兩邊有很多重疊。"
+  src: [gwas-pcos25]
+- text: "可能和胰島素、雄性素等荷爾蒙的作用失常有關。有肥胖的病人代謝問題比較嚴重，不過體重正常的人也會得到。"
+  src: [nhs-pcos, mlp-pcos, pcos-sub, tw-pcos-gt]
+signs:
+- text: "月經不規律、隔很久才來，或完全不來；臉上和身上毛髮變多、頭頂頭髮變少、長青春痘、皮膚出油。多半從青春期開始。"
+  src: [who-pcos, nhs-pcos]
+- text: "有些人是一直沒有懷孕才發現。它是不排卵最常見的原因，但很多人還是能懷孕。"
+  src: [who-pcos, mlp-pcos]
+- text: "憂鬱、焦慮和疲倦也不少見。長期來看，第二型糖尿病、高血壓、脂肪肝、睡眠呼吸中止和子宮內膜癌的風險都比較高。"
+  src: [who-pcos, nhs-pcos]
+detection:
+- text: "成人要先排除其他原因，再看三項裡有沒有兩項：雄性素偏高（從外表或抽血看）、月經不規律、超音波看到很多小濾泡。前兩項都有時，不必再做超音波。"
+  src: [who-pcos, gl-pcos]
+- text: "2023 年的國際指引新增一個選擇：成人可以抽血驗 AMH，代替超音波。青少年的卵巢本來就有很多濾泡，超音波和 AMH 都不適合用來診斷。"
+  src: [gl-pcos]
+- text: "確診後，指引建議檢查血糖（喝糖水測試最準）、血脂和血壓，也要關心情緒和睡眠。"
+  src: [gl-pcos, who-pcos]
+numbers:
+- label: "育齡女性有多囊性卵巢症候群的比例"
+  value: "10%–13%"
+  asOf: "2026"
+  src: who-pcos
+  basis: official
+  note: "世界衛生組織的全球估計，其中多達 70% 的人不知道自己有"
+- label: "台灣病人罹患子宮內膜癌的機率"
+  value: "每 10 萬人年 226 例"
+  asOf: "2013"
+  src: tw-pcos-ca
+  basis: study
+  note: "健保資料，1998–2013 年確診的 8,155 人；同年齡、沒有這個病的人是 15 例。個案數不多，估計範圍很大"
+- label: "台灣不孕門診病人同時有糖尿病的比例"
+  value: "3.1%"
+  asOf: "2008"
+  src: tw-pcos-gt
+  basis: study
+  note: "台安醫院 356 名病人，另有 7.6% 血糖偏高；其他原因不孕的 974 人是 0.2% 和 2.9%"
+care:
+- when: "每一個人"
+  text: "健康飲食和規律運動是基礎，就算體重沒有下降，對代謝也有幫助。定期追蹤血糖、血脂和血壓。"
+  src: [who-pcos, gl-pcos]
+- when: "月經不規律、毛髮或青春痘困擾"
+  text: "指引建議可以用口服避孕藥，讓月經規律，也減少多餘的毛髮。月經長期不來，內膜可能過度增生，癌變的風險也比較高。"
+  src: [gl-pcos, who-pcos]
+- when: "體重過重或血糖偏高"
+  text: "指引建議可以用 metformin 改善胰島素阻抗。減重藥和減重手術，比照一般人的條件考慮。"
+  src: [gl-pcos]
+- when: "想懷孕"
+  text: "先用口服藥誘導排卵，國際指引的首選是 letrozole。沒有效，再考慮打排卵針或卵巢手術，最後才是試管嬰兒。"
+  src: [gl-pcos]
+treatments:
+- kind: hormone
+  title: "口服避孕藥"
+  text: "讓月經規律，也減少青春痘和多餘的毛髮。指引沒有指定哪一種，偏好雌激素較低的配方。"
+  src: [gl-pcos, who-pcos]
+- kind: drug
+  title: "抗雄性素藥"
+  text: "例如 spironolactone、cyproterone，擋住雄性素的作用，用在多毛或青春痘。懷孕時不能用。台灣有含 cyproterone 的藥核准治療對雄性素敏感的青春痘和多毛症；spironolactone 沒有核准這個用途。"
+  src: [nhs-pcos, gl-pcos, tfda]
+- kind: drug
+  title: "metformin"
+  text: "原本是第二型糖尿病的藥，幫助身體利用胰島素，對血糖和體重有一點幫助，腸胃不適比較常見。台灣核准的用途是糖尿病，用在這裡屬於仿單以外的使用。"
+  drugs: [metformin]
+  src: [gl-pcos, tfda]
+- kind: drug
+  title: "letrozole 與 clomiphene"
+  text: "兩種都是讓卵巢排卵的口服藥。美國 750 人的雙盲試驗，最多 5 個週期後的活產率，letrozole 是 27.5%，clomiphene 是 19.1%；前者較多疲倦、頭暈，後者較多熱潮紅。台灣的 clomiphene 有核准誘導排卵，letrozole 只核准治療乳癌，用來排卵是仿單以外的使用。"
+  src: [letro-nejm, gl-pcos, tfda]
+- kind: surgery
+  title: "腹腔鏡卵巢打洞"
+  text: "用熱或雷射破壞一小部分卵巢組織，幫助恢復排卵。指引列為口服藥無效後的選項。"
+  src: [nhs-pcos, gl-pcos]
+- kind: surgery
+  title: "減重手術"
+  text: "用在同時有肥胖的人。英國 BAMBINI 試驗把 80 名 BMI 35 以上的病人分成兩組，一年內自己排卵的次數，手術組中位數是 6 次，一般治療組 2 次；不良事件也較多，66.7% 對 30.0%。"
+  src: [bambini]
+taiwan:
+- text: "台灣核准的適應症裡，直接寫到多囊性卵巢的是排卵針：幾種含濾泡刺激素的針劑，多半用於吃 clomiphene 沒有反應的人。月經、青春痘和血糖，用的是針對那個問題核准的藥。"
+  src: [tfda]
+- text: "健保不給付試管嬰兒。已婚、診斷不孕、妻子未滿 45 歲的夫妻，可以申請國健署的補助。"
+  src: [nhi-act-51, hpa-plan3]
+research:
+- title: "換一個名字：PCOS 變成 PMOS"
+  stage: practice
+  text: "2026 年 5 月《刺胳針》網路版刊出全球共識，新名稱是 polyendocrine metabolic ovarian syndrome，字面意思是「多種荷爾蒙、代謝與卵巢的症候群」。病還是同一個，只是換名字：舊名讓人誤以為重點是囊腫，也拖慢診斷。56 個學術、醫療和病人團體參與，問卷收到 14,360 份回覆。英國 NHS 的網頁已改用新名；論文說會有過渡期，也要和疾病分類系統銜接。"
+  src: [pmos-name, nhs-pcos]
+- title: "GLP-1 減重藥有沒有用"
+  stage: phase3
+  text: "2026 年 12 月的分析整理 20 項試驗，GLP-1 藥物讓體重平均多減 3.2 公斤，血糖略有改善，噁心增加約一倍，睪固酮沒有明顯變化。自然懷孕的比例看起來較高，但只來自兩項小型試驗，證據不足。美國另有三期試驗在看 semaglutide 能不能恢復排卵，預計收 80 人，沒有安慰劑組。台灣沒有核准這個用途。"
+  src: [glp1-pcos, ct-sema-pcos, tfda]
+- title: "青蒿素能不能降低雄性素"
+  stage: phase2
+  text: "中國的團隊在 2024 年發表，瘧疾藥青蒿素的衍生物會讓卵巢裡製造雄性素的酵素被分解；19 名病人的先導試驗裡，雄性素下降、月經變規律，但沒有對照組。接下來的試驗要收 150 人，和安慰劑比較，2025 年登錄時正在收案。"
+  src: [artem-sci, ct-dha]
+- title: "懷孕時吃肌醇，沒有減少併發症"
+  stage: clinical
+  text: "肌醇是常見的保健食品。荷蘭 464 名有這個病的孕婦隨機分組，妊娠糖尿病、子癲前症或早產的比例，吃肌醇的是 25.0%，安慰劑是 26.8%，沒有差別。國際指引也認為，肌醇對排卵和多毛的幫助有限。"
+  src: [myo-jama, gl-pcos]
+genes:
+- symbol: DENND1A
+  text: "病人卵巢裡，這個基因的一種版本特別多，會推動細胞製造更多雄性素。"
+  src: [dennd1a]
+- symbol: CYP11A1
+  text: "負責製造類固醇荷爾蒙的第一步。實驗中讓它分解，雄性素就下降。"
+  src: [g-cyp11a1, artem-sci]
+- symbol: AMH
+  text: "做出抗穆勒氏管荷爾蒙，血中濃度可以反映小濾泡的多寡。基因研究也把它列為可能的致病基因。"
+  src: [g-amh, gwas-pcos25, gl-pcos]
+trials:
+  cond: "Polycystic Ovary Syndrome"
+related: [infertility, type-2-diabetes, obesity, acne, endometrial-cancer, metabolic-syndrome, gestational-diabetes, sleep-apnea]
+glossary: [hormone, insulin, enzyme, glp-1, placebo, control-group, indication, adverse-event, tfda]
+sources:
+- key: who-pcos
+  title: "Polycystic ovary syndrome"
+  publisher: "世界衛生組織（WHO）"
+  url: "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome"
+  type: government
+  lang: en
+  published: "2026-01-22"
+  accessed: "2026-12-25"
+- key: mlp-pcos
+  title: "Polycystic Ovary Syndrome（Health Topics）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/polycysticovarysyndrome.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: pcos-sub
+  title: "Data-driven subtypes of polycystic ovary syndrome and their association with clinical outcomes"
+  publisher: "Nature Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41162652/"
+  type: paper
+  lang: en
+  published: "2025-10-29"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: g-amh
+  title: "抗穆勒氏管荷爾蒙 AMH（人類）"
+  publisher: "UniProt"
+  url: "https://www.uniprot.org/uniprotkb/P03971/entry"
+  type: dataset
+  lang: en
+  accessed: "2026-12-25"
+  note: "功能說明透過 UniProt 官方 REST 介面讀取。"
+- key: gwas-pcos25
+  title: "Multi-ancestry genome-wide association analyses of polycystic ovary syndrome"
+  publisher: "Nature Genetics"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41188533/"
+  type: paper
+  lang: en
+  published: "2025-11-04"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhs-pcos
+  title: "Polyendocrine metabolic ovarian syndrome (PMOS)"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/polycystic-ovary-syndrome-pcos/"
+  type: government
+  lang: en
+  published: "2026-06-30"
+  accessed: "2026-12-25"
+- key: tw-pcos-gt
+  title: "Prevalence of insulin resistance and determination of risk factors for glucose intolerance in polycystic ovary syndrome: a cross-sectional study of Chinese infertility patients"
+  publisher: "Fertility and Sterility"
+  url: "https://pubmed.ncbi.nlm.nih.gov/18565519/"
+  type: paper
+  lang: en
+  published: "2008-06-18"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: gl-pcos
+  title: "Recommendations From the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome"
+  publisher: "The Journal of Clinical Endocrinology & Metabolism"
+  url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/"
+  type: paper
+  lang: en
+  published: "2023-09-18"
+  accessed: "2026-12-25"
+- key: tw-pcos-ca
+  title: "Association between polycystic ovarian syndrome and endometrial, ovarian, and breast cancer: A population-based cohort study in Taiwan"
+  publisher: "Medicine (Baltimore)"
+  url: "https://pubmed.ncbi.nlm.nih.gov/30278576/"
+  type: paper
+  lang: en
+  published: "2018-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+- key: letro-nejm
+  title: "Letrozole versus clomiphene for infertility in the polycystic ovary syndrome"
+  publisher: "New England Journal of Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/25006718/"
+  type: paper
+  lang: en
+  published: "2014-07-10"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: bambini
+  title: "Bariatric surgery for spontaneous ovulation in women living with polycystic ovary syndrome: the BAMBINI multicentre, open-label, randomised controlled trial"
+  publisher: "The Lancet"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38782004/"
+  type: paper
+  lang: en
+  published: "2024-05-20"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-act-51
+  title: "全民健康保險法第 51 條"
+  publisher: "全國法規資料庫"
+  url: "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0060001&flno=51"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: hpa-plan3
+  title: "公告修正「不孕症試管嬰兒補助 3.0 方案」，自 115 年 9 月 1 日起實施"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5002&pid=20300"
+  type: government
+  lang: zh-TW
+  published: "2026-08-27"
+  accessed: "2026-12-25"
+  note: "補助條件、額度與植入胚胎數見附件「不孕症試管嬰兒補助 3.0 方案（115 年 8 月 27 日公告修正版）」。"
+- key: pmos-name
+  title: "Polyendocrine metabolic ovarian syndrome, the new name for polycystic ovary syndrome: a multistep global consensus process"
+  publisher: "The Lancet"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42119588/"
+  type: paper
+  lang: en
+  published: "2026-05-12"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: glp1-pcos
+  title: "Effects of glucagon-like peptide-1 receptor agonists on metabolic and reproductive outcomes in women with polycystic ovary syndrome: a systematic review and meta-analysis of randomized controlled trials"
+  publisher: "Endocrine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/43231421/"
+  type: paper
+  lang: en
+  published: "2026-12-23"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ct-sema-pcos
+  title: "Role of Semaglutide in Restoring Ovulation in Youth and Adults With Polycystic Ovary Syndrome（NCT05819853）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT05819853"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: artem-sci
+  title: "Artemisinins ameliorate polycystic ovarian syndrome by mediating LONP1-CYP11A1 interaction"
+  publisher: "Science"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38870290/"
+  type: paper
+  lang: en
+  published: "2024-06-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ct-dha
+  title: "Dihydroartemisinin for the Treatment of Polycystic Ovary Syndrome（NCT06842524）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT06842524"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: myo-jama
+  title: "Myo-inositol Supplementation to Prevent Pregnancy Complications in Polycystic Ovary Syndrome: A Randomized Clinical Trial"
+  publisher: "JAMA"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40920401/"
+  type: paper
+  lang: en
+  published: "2025-10-07"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: dennd1a
+  title: "Overexpression of a DENND1A isoform produces a polycystic ovary syndrome theca phenotype"
+  publisher: "Proceedings of the National Academy of Sciences"
+  url: "https://pubmed.ncbi.nlm.nih.gov/24706793/"
+  type: paper
+  lang: en
+  published: "2014-04-15"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: g-cyp11a1
+  title: "CYP11A1 酵素（人類）"
+  publisher: "UniProt"
+  url: "https://www.uniprot.org/uniprotkb/P05108/entry"
+  type: dataset
+  lang: en
+  accessed: "2026-12-25"
+  note: "功能說明透過 UniProt 官方 REST 介面讀取。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-26
+  checkedBy: disease-checker-aa
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、2023 年國際指引、食藥署許可證與試驗登錄；確認 PMOS 改名的論文並寫明是同一個病，更正避孕藥定位、病因與基因研究族群的說法"

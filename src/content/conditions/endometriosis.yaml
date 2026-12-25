@@ -1,0 +1,461 @@
+kind: disease
+nameZh: 子宮內膜異位症
+nameEn: Endometriosis
+aliases: [內異症, 巧克力囊腫（長在卵巢時）]
+group: women
+depth: full
+codes:
+  icd10: [N80]
+spot: f-torso-uterus
+picture: female-pelvis
+oneLiner: "像子宮內膜的組織長到子宮外面，引起疼痛、結疤，也可能不容易懷孕"
+summary: "子宮內膜異位症是良性的慢性病，常見表現是嚴重經痛、長期骨盆腔痛和不孕，但也有人沒有症狀。世界衛生組織估計，全球約一成的育齡女性有這個病，從不舒服到確診平均要 4 到 12 年。目前沒有能完全治好的方法，藥物和手術的目標是控制疼痛、減少復發。台灣在 2026 年 11 月核准了第一個口服 GnRH 拮抗劑用於這種疼痛。"
+mechanism:
+  text: "子宮裡面有一層內膜，每個月增厚，再隨月經排出。類似的組織如果長在卵巢、輸卵管或骨盆腔，也會跟著荷爾蒙腫脹、出血，血卻排不出去，於是引起發炎，形成疤痕，還可能讓器官黏在一起。雌激素會助長這些組織。"
+  src: [owh-endo, nhs-endo]
+types:
+- name: "表淺型（腹膜型）"
+  nameEn: Superficial peritoneal endometriosis
+  text: "病灶薄薄一片，長在骨盆腔內側的腹膜上。超音波和磁振造影不容易看到，所以影像正常不能排除。"
+  src: [eshre-endo]
+- name: "卵巢型"
+  nameEn: Endometrioma
+  text: "血積在卵巢裡出不去，形成囊腫。切開時流出的液體像巧克力，所以俗稱巧克力囊腫。"
+  src: [owh-endo, vghtc-endo]
+- name: "深部型"
+  nameEn: Deep endometriosis
+  text: "病灶往組織深處長，可能影響腸子或膀胱，造成排便痛、排尿痛。"
+  src: [eshre-endo, nhs-endo]
+- name: "骨盆腔以外"
+  text: "很少見，例如長在肺或胸腔，經期可能喘或咳血；也有長在腹部手術疤痕上的。"
+  src: [nhs-endo, owh-endo]
+causes:
+- text: "真正的原因還不知道。最常被提到的說法是經血逆流：部分經血沿著輸卵管流進骨盆腔，裡面的組織留了下來。"
+  src: [who-endo, owh-endo]
+- text: "家族影響明顯。媽媽、姊妹或女兒有這個病，自己的風險比較高。"
+  src: [mlp-endo]
+- text: "初經早（11 歲以前）、月經週期短、經血多而且超過 7 天的人，風險較高；懷孕過、餵過母乳的人風險較低。"
+  src: [mlp-endo]
+- text: "免疫系統可能也有關係。患者同時有紅斑性狼瘡、多發性硬化症或發炎性腸道疾病的比例比較高。"
+  src: [who-endo]
+signs:
+- text: "常見的是嚴重經痛、經血過多、經期以外的骨盆腔或下背痛，以及性交、排便、排尿時疼痛。也有人覺得腹脹、噁心、非常疲倦。"
+  src: [who-endo, nhs-endo]
+- text: "有些人是因為一直沒有懷孕，檢查後才發現。疼痛也可能影響情緒、工作和上課。"
+  src: [who-endo]
+detection:
+- text: "醫師先問月經和疼痛的情形，做內診，再用超音波或磁振造影找病灶。經痛、骨盆腔發炎、子宮肌瘤和腸躁症的表現都很像，所以容易拖很久。"
+  src: [nhs-endo, who-endo]
+- text: "過去要做腹腔鏡手術、親眼看到病灶才算確診。歐洲生殖醫學會（ESHRE）2022 年的指引改了做法：影像看不到，或先用藥沒有效的人，才考慮用腹腔鏡診斷。"
+  src: [eshre-endo]
+- text: "抽血驗 CA-125 不能用來診斷這個病，歐洲指引不建議。"
+  src: [eshre-endo]
+numbers:
+- label: "全球育齡女性有子宮內膜異位症的比例"
+  value: "約 10%（1.9 億人）"
+  asOf: "2025"
+  src: who-endo
+  basis: official
+  note: "世界衛生組織的估計。一篇 2025 年的整合分析算出一般人口約 5%，各研究的診斷方式差很多"
+- label: "從出現症狀到確診的平均時間"
+  value: "4 到 12 年"
+  asOf: "2025"
+  src: who-endo
+  basis: official
+  note: "各國研究的範圍，不是台灣的數字"
+- label: "台灣看過婦科的女性中，切片證實有卵巢型的比例"
+  value: "1.54%"
+  asOf: "2015"
+  src: tw-endo-eoc
+  basis: study
+  note: "健保資料庫，239,385 名 20–51 歲女性；如果病歷寫過一次就算，比例是 30.8%。年份是論文發表年"
+- label: "不孕女性中有子宮內膜異位症的比例"
+  value: "38%"
+  asOf: "2025"
+  src: endo-prev
+  basis: study
+  note: "整合分析，各研究合併估計，範圍 25% 到 51%"
+care:
+- when: "以疼痛為主，暫時不想懷孕"
+  text: "先用止痛藥，加上荷爾蒙藥：避孕藥或黃體素是第一線。沒有效或不能用，再考慮 GnRH 類藥物或手術。"
+  src: [jama-endo, who-endo]
+- when: "想懷孕"
+  text: "多數荷爾蒙藥在準備懷孕時不適合用。可以考慮手術清除病灶、人工授精或試管嬰兒，要看年齡、卵巢功能和其他不孕原因。"
+  src: [nhs-endo, who-endo, eshre-endo]
+- when: "開刀以後"
+  text: "疼痛和囊腫可能再回來。歐洲指引建議，不急著懷孕的人，術後長期用荷爾蒙藥，減少復發。"
+  src: [eshre-endo]
+- when: "長期疼痛"
+  text: "除了藥和手術，物理治療和認知行為治療也能幫忙減輕疼痛、改善生活品質。"
+  src: [who-endo]
+- when: "擔心變成癌症"
+  text: "整體癌症風險沒有明顯增加。卵巢癌、乳癌和甲狀腺癌的風險比一般人高一些，其中卵巢癌和卵巢型病灶的關係最明顯，但實際多出來的機會很低。"
+  src: [eshre-endo, endocancer, tw-endo-eoc]
+treatments:
+- kind: drug
+  title: "止痛藥"
+  text: "常用非類固醇消炎藥，例如 ibuprofen、naproxen。能減輕疼痛，不會讓病灶消失。"
+  src: [who-endo, nhs-endo]
+- kind: hormone
+  title: "避孕藥與黃體素"
+  text: "讓月經變少或暫停，病灶就不再每個月出血。黃體素類的 dienogest 在台灣核准用於這個病的骨盆腔疼痛，有原廠也有國產的藥，健保有給付。研究統計，11% 到 19% 的病人用荷爾蒙藥後疼痛沒有減輕；停藥後 12 個月內，25% 到 34% 的人再度疼痛。"
+  src: [jama-endo, tfda, nhi-drug-list]
+- kind: hormone
+  title: "GnRH 促效劑針劑"
+  text: "例如 leuprorelin、triptorelin，讓卵巢暫時停止製造雌激素，像短暫的更年期。副作用有熱潮紅、失眠和骨質流失，所以不能長期用。台灣有核准這個用途。"
+  src: [owh-endo, owh-fib, tfda]
+- kind: hormone
+  title: "口服 GnRH 拮抗劑"
+  text: "擋住腦下垂體的訊號，讓雌激素下降，常搭配少量荷爾蒙補回來。台灣核准的是 linzagolix（雅絲媞），用於曾經用藥或開刀治療過的人。EDELWEISS 3 試驗 486 人，3 個月後經痛改善的比例，搭配荷爾蒙的一組是 72.9%，安慰劑組 23.5%；經期以外的骨盆痛是 47.3% 對 30.9%。少數人有熱潮紅，骨密度流失不到 1%。"
+  src: [tfda, edelweiss3]
+- kind: surgery
+  title: "腹腔鏡手術"
+  text: "清除病灶、囊腫和疤痕沾黏。適合藥物沒有效，或這個病影響懷孕的人。病灶可能再長出來。切除卵巢囊腫可能減少卵巢裡剩下的卵子，手術前要考慮以後的生育計畫。"
+  src: [nhs-endo, jama-endo, eshre-endo]
+- kind: surgery
+  title: "切除子宮"
+  text: "其他治療都無效、也不打算懷孕時，才會考慮，有時連卵巢一起切除。這不等於治好：約 25% 的人之後骨盆腔仍會痛，10% 需要再開刀。"
+  src: [who-endo, jama-endo]
+taiwan:
+- text: "雅絲媞由健喬信元引進。2025 年 10 月先核准用於子宮肌瘤的經血過多，2026 年 11 月增加子宮內膜異位症的疼痛，健喬說台灣是亞洲第一個核准這項用途的市場。"
+  src: [tfda, synmosa-yselty]
+- text: "健保給付 GnRH 針劑的條件很嚴：要有手術和病理證明是第二期以上，而且不適合用其他荷爾蒙藥，事先審查通過才能用，最長 6 個月。"
+  src: [nhi-gnrh]
+- text: "2025 年 1 月起，用機械手臂切除重度的骨盆腔子宮內膜異位症，手術費可以向健保申報，機械手臂的醫材由病人自費。"
+  src: [nhi-ras]
+- text: "同類的口服藥 relugolix 複方在美國核准用於中重度疼痛，elagolix 也在美國上市；兩者在台灣都沒有許可證，屬於台灣未核准。"
+  src: [l-myfembree, label-orilissa, tfda]
+research:
+- title: "驗唾液，能不能少開一次刀"
+  stage: clinical
+  text: "Ziwig 公司的檢驗分析唾液裡的微型 RNA。971 人的試驗裡，整體準確率 96.6%，但參加者有 77% 真的有病，換到一般門診不一定這麼準。英國 NICE 在 2026 年 9 月的草案建議基層醫療先有條件使用 4 年、同時收集證據，並提醒在基層的準確率還不清楚。這還不是定案，最後決定預計 2027 年 1 月 21 日公布。"
+  src: [saliva, nice-saliva, nice-saliva-status]
+- title: "不碰雌激素的抗體藥"
+  stage: phase3
+  text: "HMI-115 擋的是泌乳素受體，不靠壓低雌激素來止痛。142 人的二期試驗中，12 週後病人自評的經痛分數，在較高的兩個劑量組各降約 3.3 分，安慰劑組降 2.3 分，登錄網站沒有列出統計檢定，所以還不能說有效；出現不良事件的比例，用藥各組也比安慰劑組高。三期試驗 2026 年在中國收案，預計收 540 人，和安慰劑比較。台灣未核准。"
+  src: [hmi-prlr, ct-hmi2, ct-hmi3]
+- title: "口服藥和針劑比一比"
+  stage: phase3
+  text: "日本正在比較 linzagolix 和針劑 leuprorelin，看 288 名病人 12 週後的骨盆腔疼痛，口服藥是不是不比針劑差，主要資料預計 2027 年 11 月收齊。另一項延長試驗中，353 名病人用到 12 個月，搭配荷爾蒙的一組仍有 91.0% 的人經痛明顯減輕，但這段期間沒有安慰劑可以對照。"
+  src: [ct-klh, edelweiss6]
+- title: "開刀還是用藥，試驗做不起來"
+  stage: clinical
+  text: "英國的 DIAMOND 試驗想比較深部病灶開刀和用藥，原本要收 400 人，最後只有 18 人願意讓抽籤決定治療，提早結束。丹麥和法國的 EFFORT 試驗也只收到 38 人，開刀和直接做試管嬰兒，活產的比例看不出差別，但人數太少。這兩個問題現在都還沒有答案。"
+  src: [diamond, effort]
+- title: "140 萬人的基因分析"
+  stage: lab
+  text: "2026 年一項研究比對約 140 萬名女性，其中 105,869 人有這個病，找到 80 個和風險有關的基因體區域，多半牽涉荷爾蒙、免疫、發炎和組織重塑。這些線索也指出幾種現有的藥可能有用，不過還要經過試驗。"
+  src: [gwas-endo26]
+genes:
+- symbol: ESR1
+  text: "做出雌激素受體。這個基因附近的常見變化和患病風險有關。"
+  src: [g-esr1, gwas-endo17]
+- symbol: FSHB
+  text: "做出濾泡刺激素的一部分，和卵子成熟有關；附近的變化也和風險有關。"
+  src: [g-fshb, gwas-endo17]
+- symbol: KRAS
+  text: "部分深部病灶帶有這個常見的致癌突變，但這類病灶幾乎不會變成癌症。"
+  src: [endo-kras]
+- symbol: ARID1A
+  text: "46% 的卵巢透明細胞癌有這個突變，研究裡有兩名病人，緊鄰癌症的異位組織也看得到同樣的突變，可能是變成癌症的早期步驟。"
+  src: [endo-arid1a]
+trials:
+  cond: "Endometriosis"
+companies: [synmosa, abbvie, takeda, lotus]
+related: [ovarian-cyst, infertility, uterine-fibroids, dysmenorrhea, ovarian-cancer, pelvic-inflammatory-disease, irritable-bowel-syndrome]
+glossary: [hormone, receptor, placebo, control-group, non-inferiority, sensitivity-specificity, nhi-taiwan, tfda]
+sources:
+- key: owh-endo
+  title: "Endometriosis"
+  publisher: "美國衛生及公共服務部婦女健康辦公室"
+  url: "https://www.womenshealth.gov/a-z-topics/endometriosis"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nhs-endo
+  title: "Endometriosis"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/endometriosis/"
+  type: government
+  lang: en
+  published: "2026-04-29"
+  accessed: "2026-12-25"
+- key: eshre-endo
+  title: "ESHRE guideline: endometriosis"
+  publisher: "Human Reproduction Open"
+  url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8951218/"
+  type: paper
+  lang: en
+  published: "2022-02-26"
+  accessed: "2026-12-25"
+- key: vghtc-endo
+  title: "子宮內膜異位症是否需要開刀切除卵巢？"
+  publisher: "臺中榮民總醫院"
+  url: "https://www.vghtc.gov.tw/News_Content/1806/3484"
+  type: government
+  lang: zh-TW
+  published: "2026-01-10"
+  accessed: "2026-12-25"
+- key: who-endo
+  title: "Endometriosis"
+  publisher: "世界衛生組織（WHO）"
+  url: "https://www.who.int/news-room/fact-sheets/detail/endometriosis"
+  type: government
+  lang: en
+  published: "2025-10-15"
+  accessed: "2026-12-25"
+- key: mlp-endo
+  title: "Endometriosis（Health Topics）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/endometriosis.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: tw-endo-eoc
+  title: "The Risk of Epithelial Ovarian Cancer of Women With Endometriosis May be Varied Greatly if Diagnostic Criteria Are Different: A Nationwide Population-Based Cohort Study"
+  publisher: "Medicine (Baltimore)"
+  url: "https://pubmed.ncbi.nlm.nih.gov/26426652/"
+  type: paper
+  lang: en
+  published: "2015-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: endo-prev
+  title: "Global prevalence of adenomyosis and endometriosis: a systematic review and meta-analysis"
+  publisher: "Reproductive Biology and Endocrinology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41257733/"
+  type: paper
+  lang: en
+  published: "2025-11-19"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: jama-endo
+  title: "Endometriosis: A Review"
+  publisher: "JAMA"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40323608/"
+  type: paper
+  lang: en
+  published: "2025-07-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: endocancer
+  title: "Risk, Prevalence and Survival Outcomes of Ovarian Cancer in Women With Endometriosis: The Endocancer Systematic Review and Meta-Analysis"
+  publisher: "Journal of Minimally Invasive Gynecology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42102910/"
+  type: paper
+  lang: en
+  published: "2026-05-06"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+- key: nhi-drug-list
+  title: "全民健康保險藥品給付項目暨支付標準表（附件二，2026 年 1 月內容）"
+  publisher: "全國法規資料庫"
+  url: "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000423548&lan=C"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: owh-fib
+  title: "Uterine fibroids"
+  publisher: "美國衛生及公共服務部婦女健康辦公室"
+  url: "https://womenshealth.gov/a-z-topics/uterine-fibroids"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: edelweiss3
+  title: "Linzagolix therapy versus a placebo in patients with endometriosis-associated pain: a prospective, randomized, double-blind, Phase 3 study (EDELWEISS 3)"
+  publisher: "Human Reproduction（Europe PMC 摘要）"
+  url: "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38648863&format=json&resultType=core"
+  type: paper
+  lang: en
+  published: "2024-06-01"
+  accessed: "2026-12-25"
+- key: synmosa-yselty
+  title: "健喬新一代口服 GnRH 拮抗劑獲准子宮內膜異位症新適應症"
+  publisher: "健喬信元"
+  url: "https://www.synmosa.com.tw/tw/NewsGallery/ugC_NewsGallery_Detail.asp?hidNewsGalleryCatID=1&hidNewsGalleryID=255"
+  type: press-release
+  lang: zh-TW
+  published: "2026-11-11"
+  accessed: "2026-12-25"
+- key: nhi-gnrh
+  title: "藥品給付規定 5.5.1 Gn-RH analogue（健保署 2026-11-23 版）"
+  publisher: "中央健康保險署條文（成大醫院血液科網站逐字轉載）"
+  url: "https://nhi.hematology.tw/d/5.5.1"
+  type: law
+  lang: zh-TW
+  published: "2024-06-01"
+  accessed: "2026-12-25"
+- key: nhi-ras
+  title: "健保署機械手臂輔助手術項目一覽（製表日期 114.8.7）"
+  publisher: "衛生福利部中央健康保險署"
+  url: "https://www.nhi.gov.tw/ch/dl-88369-73cf1f613c844616935e11c70d186d67-1.pdf"
+  type: government
+  lang: zh-TW
+  published: "2025-08-07"
+  accessed: "2026-12-25"
+- key: l-myfembree
+  title: "Myfembree（relugolix、estradiol、norethindrone） 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22MYFEMBREE%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-10-27"
+  accessed: "2026-12-25"
+- key: label-orilissa
+  title: "openFDA：Orilissa 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ORILISSA%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2025-12-19"
+  accessed: "2026-12-25"
+- key: saliva
+  title: "Validation of a Saliva Micro-RNA Signature for Endometriosis"
+  publisher: "NEJM Evidence"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41147827/"
+  type: paper
+  lang: en
+  published: "2025-10-28"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nice-saliva
+  title: "Technologies for diagnosing endometriosis in primary care: early-use assessment（第二次徵詢文件，2026 年 9 月）"
+  publisher: "英國國家健康暨照護卓越研究院（NICE）"
+  url: "https://www.nice.org.uk/guidance/gid-htg10877/documents/consultation-document-2"
+  type: government
+  lang: en
+  published: "2026-09"
+  accessed: "2026-12-25"
+- key: nice-saliva-status
+  title: "Technologies for diagnosing endometriosis in primary care（GID-HTG10877，進度頁）"
+  publisher: "英國國家健康暨照護卓越研究院（NICE）"
+  url: "https://www.nice.org.uk/guidance/indevelopment/gid-htg10877"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: ct-hmi2
+  title: "A Study to Assess the Efficacy and Safety of HMI-115 in Subjects With Endometriosis-Associated Pain（NCT05101317）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT05101317"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: ct-hmi3
+  title: "Evaluate the Efficacy and Safety of HMI-115 in Women With Moderate to Severe Endometriosis-associated Pain（NCT07318688）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT07318688"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: ct-klh
+  title: "A Clinical Study of KLH-2109 in Patients With Endometriosis（NCT07015268）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT07015268"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: edelweiss6
+  title: "Linzagolix, with and without add-back therapy, in women with endometriosis-associated pain: results from EDELWEISS 6, a double-blind randomized extension and withdrawal study"
+  publisher: "Human Reproduction Open"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42077502/"
+  type: paper
+  lang: en
+  published: "2026-04-08"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: diamond
+  title: "Clinical and cost-effectiveness of medical management versus surgery for deep infiltrating endometriosis: synopsis from the DIAMOND RCT"
+  publisher: "Health Technology Assessment"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41623129/"
+  type: paper
+  lang: en
+  published: "2026-08"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: effort
+  title: "EFFORT study: Surgery vs assisted reproductive technology among women with deep endometriosis - A multicenter randomized controlled trial"
+  publisher: "European Journal of Obstetrics & Gynecology and Reproductive Biology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42617331/"
+  type: paper
+  lang: en
+  published: "2026-08-03"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: gwas-endo26
+  title: "Multi-ancestry genome-wide association and integrated multi-omics analyses of endometriosis and its clinical manifestations"
+  publisher: "Nature Genetics"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42056605/"
+  type: paper
+  lang: en
+  published: "2026-04-29"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: g-esr1
+  title: "雌激素受體 ESR1（人類）"
+  publisher: "UniProt"
+  url: "https://www.uniprot.org/uniprotkb/P03372/entry"
+  type: dataset
+  lang: en
+  accessed: "2026-12-25"
+  note: "功能說明透過 UniProt 官方 REST 介面讀取。"
+- key: gwas-endo17
+  title: "Meta-analysis identifies five novel loci associated with endometriosis highlighting key genes involved in hormone metabolism"
+  publisher: "Nature Communications"
+  url: "https://pubmed.ncbi.nlm.nih.gov/28537267/"
+  type: paper
+  lang: en
+  published: "2017-05-24"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: g-fshb
+  title: "濾泡刺激素 β 次單元 FSHB（人類）"
+  publisher: "UniProt"
+  url: "https://www.uniprot.org/uniprotkb/P01225/entry"
+  type: dataset
+  lang: en
+  accessed: "2026-12-25"
+  note: "功能說明透過 UniProt 官方 REST 介面讀取。"
+- key: endo-kras
+  title: "Cancer-Associated Mutations in Endometriosis without Cancer"
+  publisher: "New England Journal of Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/28489996/"
+  type: paper
+  lang: en
+  published: "2017-05-11"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: endo-arid1a
+  title: "ARID1A mutations in endometriosis-associated ovarian carcinomas"
+  publisher: "New England Journal of Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/20942669/"
+  type: paper
+  lang: en
+  published: "2010-10-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: hmi-prlr
+  title: "Single-cell RNA sequencing identifies the prolactin receptor as a therapeutic target in adenomyosis"
+  publisher: "Signal Transduction and Targeted Therapy"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40804233/"
+  type: paper
+  lang: en
+  published: "2025-08-13"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。只用來說明 HMI-115 是泌乳素受體的單株抗體；論文研究的是子宮肌腺症。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-26
+  checkedBy: disease-checker-aa
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、食藥署許可證與試驗登錄結果；更正 ARID1A 的說法與癌症風險，補上 HMI-115 作用機制的來源，寫明 NICE 檢驗仍是草案"

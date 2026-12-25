@@ -1,0 +1,429 @@
+kind: disease
+nameZh: 更年期
+nameEn: Menopause
+aliases: [停經, 圍停經期]
+group: women
+depth: full
+codes:
+  icd10: [N95]
+spot: f-torso-ovaries
+picture: ovaries
+oneLiner: "卵巢逐漸停止工作、雌激素下降，月經結束，是老化的自然過程"
+summary: "更年期不是病，是卵巢功能慢慢停止、月經結束的過渡期，多半發生在 45 到 55 歲，台灣女性停經年齡的中位數是 50 歲。有人幾乎沒感覺，有人熱潮紅、睡不好，嚴重到影響生活。國健署說，大約三成的人會有不舒服的症狀。荷爾蒙治療的風險和開始的年紀關係很大，美國在 2025 年底開始移除部分警語；不含荷爾蒙的新藥也已經在美國上市，台灣還沒有核准。"
+mechanism:
+  text: "隨著年紀增加，卵巢裡的濾泡慢慢失去功能，不再排卵，做的雌激素和黃體素也愈來愈少，月經從不規律到最後停止。熱潮紅和大腦裡調節體溫的神經有關，新藥擋的就是這些神經的訊號。雌激素減少也會讓骨質流失、膽固醇上升、陰道變乾。"
+  src: [who-menopause, mlp-meno, label-veozah]
+types:
+- name: "圍停經期"
+  nameEn: Perimenopause
+  text: "從月經開始不規律，到最後一次月經後滿一年。可能持續好幾年，這段期間還是有可能懷孕。"
+  src: [who-menopause]
+- name: "自然停經"
+  nameEn: Natural menopause
+  text: "連續 12 個月沒有月經，而且沒有其他原因。"
+  src: [who-menopause]
+- name: "早發性停經"
+  nameEn: Premature menopause
+  text: "40 歲以前就停經，可能和染色體、自體免疫有關，也可能找不到原因。40 到 45 歲之間停經稱為提早停經。"
+  src: [who-menopause, mlp-meno]
+- name: "手術或治療造成"
+  nameEn: Induced menopause
+  text: "切除兩側卵巢，或化療、放射治療傷到卵巢，會讓人突然停經。只切除子宮的人月經會停，但其他更年期的變化之後還是可能出現。"
+  src: [who-menopause, mlp-meno]
+causes:
+- text: "主要原因是年紀。卵巢裡的濾泡失去功能，就不再排卵，荷爾蒙也跟著減少。"
+  src: [who-menopause]
+- text: "停經早晚受基因影響。一項約 20 萬名歐洲裔女性的研究找到 290 個有關的位置，多半和細胞修補 DNA 的能力有關。"
+  src: [anm-nature]
+- text: "抽菸、家族裡有人提早停經、某些疾病，會讓停經提早。"
+  src: [mlp-meno]
+- text: "台灣三期營養調查、4,111 名女性的資料顯示，愈年輕的世代停經愈晚；教育程度較高、生過小孩的人，停經也比較晚。"
+  src: [tw-anm]
+signs:
+- text: "月經變得不規律，量忽多忽少，間隔忽長忽短，通常是最早的變化。"
+  src: [nhs-meno-s, hpa-meno]
+- text: "臉、頸部和胸口突然發熱、流汗、心悸，夜裡可能熱醒。睡不好、情緒低落、焦慮、關節和肌肉痠痛也很常見。"
+  src: [who-menopause, nhs-meno-s]
+- text: "陰道乾澀、性交疼痛、頻尿、容易泌尿道感染。這類症狀可能在停經後繼續。停經後如果又出血，就算量很少，也需要請醫師檢查。"
+  src: [nhs-meno-s, nhs-pmb]
+detection:
+- text: "45 歲以上、有典型症狀的健康女性，看月經變化和症狀就能判斷，不需要抽血。"
+  src: [nice-ng23]
+- text: "40 到 45 歲有症狀，或懷疑 40 歲以前就停經的人，才考慮抽血驗濾泡刺激素（FSH）。正在用避孕藥的人，這項檢查不準。"
+  src: [nice-ng23]
+- text: "停經後骨質疏鬆和心血管疾病的風險上升。健保給付停經後女性做骨密度檢查，兩次間隔 2 年以上，一生最多 3 次。"
+  src: [who-menopause, mohw-bone]
+numbers:
+- label: "台灣女性停經年齡的中位數"
+  value: "50 歲"
+  asOf: "2019"
+  src: tw-anm
+  basis: study
+  note: "年份是論文發表年"
+- label: "台灣 50–54 歲女性已經停經的比例"
+  value: "七成以上"
+  asOf: "2017"
+  src: mohw-meno
+  basis: official
+  note: "106 年國民健康訪問調查；55–59 歲是九成以上"
+- label: "台灣有更年期不適症狀的女性"
+  value: "約三成"
+  asOf: "2026"
+  src: hpa-meno
+  basis: official
+  note: "國健署衛教網頁的說法，年份是查閱年份"
+- label: "症狀通常持續多久"
+  value: "7 到 9 年"
+  asOf: "2026"
+  src: nhs-meno-s
+  basis: official
+  note: "英國 NHS 的說法，有些人更久"
+care:
+- when: "症狀輕微"
+  text: "不一定需要治療。穿方便穿脫的衣服、少喝酒和咖啡、少吃辣，戒菸、規律運動，可能舒服一些，不過這些做法能不能減少熱潮紅，研究證據有限。"
+  src: [mlp-meno, nams23]
+- when: "熱潮紅影響生活，停經不久"
+  text: "荷爾蒙治療的效果最好。北美更年期學會認為，60 歲以下或停經 10 年內、沒有禁忌的人，好處通常大於風險。"
+  src: [nams22]
+- when: "停經超過 10 年或超過 60 歲"
+  text: "這時才開始用全身性的荷爾蒙，心臟病、中風、血栓和失智的風險比較高，要更謹慎評估。"
+  src: [nams22]
+- when: "不能或不想用荷爾蒙"
+  text: "例如得過乳癌或有心血管疾病的人。有證據支持的選擇包括認知行為治療、部分抗憂鬱藥、gabapentin，以及新的 NK 受體拮抗劑。"
+  src: [nams23, nice-ng23]
+- when: "只有陰道乾澀或泌尿症狀"
+  text: "可以在陰道局部用低劑量雌激素，進到血液的量很少；也可以用不含荷爾蒙的保濕劑或潤滑劑。"
+  src: [nice-ng23, nams22]
+treatments:
+- kind: hormone
+  title: "全身性荷爾蒙治療"
+  text: "補充雌激素，有口服錠、貼片和凝膠。還有子宮的人要加黃體素，避免內膜過度增生。美國 WHI 試驗共 27,347 人，追蹤 20 年以上：雌激素加黃體素的一組，每年得乳癌的比例是 0.45%，安慰劑組 0.36%；切除過子宮、只用雌激素的是 0.30% 和 0.37%。台灣有多種核准用於更年期症狀的產品。"
+  src: [nhs-meno-t, whi-bc, tfda]
+- kind: hormone
+  title: "tibolone"
+  text: "另一種合成的荷爾蒙藥。台灣核准用於自然或手術後停經後的潮紅、發汗、情緒低落和性慾降低。"
+  src: [tfda]
+- kind: hormone
+  title: "陰道局部雌激素"
+  text: "乳膏、凝膠或塞劑，專門處理陰道乾澀、疼痛和泌尿症狀。停用後症狀常會回來。台灣核准用於萎縮性陰道炎。"
+  src: [nice-ng23, tfda]
+- kind: drug
+  title: "NK 受體拮抗劑"
+  text: "擋住大腦調節體溫的訊號，不含荷爾蒙。美國核准的是 fezolinetant（Veozah）和 elinzanetant（Lynkuet）。OASIS 1、2 試驗共 796 人，12 週後，Lynkuet 每天比安慰劑多減少約 3 次熱潮紅，常見副作用是頭痛、疲倦和嗜睡。Veozah 有罕見的肝損傷，仿單有加框警語。兩種在台灣都未核准。"
+  src: [label-lynkuet, label-veozah, tfda]
+- kind: drug
+  title: "抗憂鬱藥與 gabapentin"
+  text: "部分抗憂鬱藥能減少熱潮紅，gabapentin 原本治療癲癇，也有類似的效果。北美更年期學會把它們列為建議的選項，但效果最好的仍是荷爾蒙。台灣沒有核准這兩類藥用於熱潮紅，屬於仿單以外的使用。"
+  src: [nams23, nhs-meno-t, tfda]
+- kind: supportive
+  title: "認知行為治療"
+  text: "一種談話治療，學習改變對症狀的想法和反應。北美更年期學會和英國 NICE 都把它列為處理熱潮紅的選項，可以單獨做，也可以搭配荷爾蒙。"
+  src: [nams23, nice-ng23]
+taiwan:
+- text: "荷爾蒙錠劑和凝膠在台灣要由醫師開立，部分產品列在健保的給付品項裡。"
+  src: [tfda, nhi-drug-list]
+- text: "黑升麻萃取物在台灣有一張藥品許可證，寫著用於更年期的熱潮紅、出汗和睡眠障礙。不過北美更年期學會看過研究後，不建議用草藥或保健食品處理熱潮紅，因為證據不足。"
+  src: [tfda, nams23]
+- text: "國健署的更年期網頁提供衛教資料，建議 45 歲以上、覺得不舒服的人，先找家庭醫學科或婦科醫師討論。"
+  src: [hpa-meno]
+research:
+- title: "美國拿掉荷爾蒙的部分警語"
+  stage: practice
+  text: "2025 年 11 月，FDA 宣布移除荷爾蒙產品加框警語裡的心血管疾病、乳癌和失智，理由是當年研究的參加者平均 63 歲，用的配方現在也少見；單用雌激素的子宮內膜癌警語保留。2026 年 2 月第一批 6 個產品完成修改。這是美國的決定，台灣的仿單以食藥署核准的版本為準。"
+  src: [fda-hrt-2025, fda-hrt-2026]
+- title: "Lynkuet 獲美國核准"
+  stage: new
+  text: "elinzanetant 同時擋住 NK1 和 NK3 兩種受體，2025 年 10 月 24 日獲 FDA 核准。628 人的 OASIS-3 試驗用了 52 週，第 12 週時每天比安慰劑多減少 1.6 次熱潮紅，沒有發現肝毒性或內膜增生；和治療有關的不良事件是 30.4%，安慰劑組 14.6%。台灣未核准。"
+  src: [fda-lynkuet, oasis3, tfda]
+- title: "同一種藥，東亞的結果不一致"
+  stage: review
+  text: "fezolinetant 在中國、南韓和台灣的三期試驗收了 301 人，12 週後每天只比安慰劑多減少 0.55 次，沒有統計差別。日本 410 人的試驗則成功，第 8 週多減少 1.7 次和 2.9 次，公司 2026 年 8 月在日本送審。兩項試驗用的劑量和計算方式不完全一樣，差異的原因還不清楚。"
+  src: [moonlight1, ct-moonlight1, starlight2, astellas-japan]
+- title: "用荷爾蒙的人，活得比較短嗎"
+  stage: clinical
+  text: "2026 年發表的丹麥研究追蹤 87 萬多名女性，中位數 14 年。調整其他因素後，用過荷爾蒙的人，死亡率沒有比較高（風險比 0.96）。另一項研究估計，停經 10 年內開始用的人，心血管疾病比較少。兩者都是觀察研究，不能證明是荷爾蒙帶來的好處；後者的作者也說，不該因此用它預防心血管疾病。"
+  src: [dk-mht, cv-mht]
+- title: "亞洲也在開發同類新藥"
+  stage: phase2
+  text: "中國的 GS1-144 也是擋 NK3 受體。276 名中國女性的二期試驗比較三種用法和安慰劑，12 週後，其中兩種每天比安慰劑多減少約 1.4 次熱潮紅，沒有看到肝臟安全問題。人數不多，效果還要更大的試驗確認。"
+  src: [gs1]
+genes:
+- symbol: TACR3
+  text: "做出 NK3 受體，新的熱潮紅藥就是擋住它。這個基因附近的變化和熱潮紅有關。"
+  src: [g-tacr3, tacr3, label-veozah]
+- symbol: FMR1
+  text: "帶有這個基因「前突變」的女性，約 16% 到 20% 在 40 歲以前卵巢功能就出問題。"
+  src: [mg-fmr1]
+trials:
+  cond: "Menopause"
+companies: [astellas, bayer]
+related: [osteoporosis, premature-ovarian-insufficiency, insomnia, coronary-artery-disease, urinary-incontinence, vaginitis, pelvic-organ-prolapse, breast-cancer]
+glossary: [hormone, receptor, boxed-warning, drug-label, placebo, control-group, hazard-ratio, tfda]
+sources:
+- key: who-menopause
+  title: "Menopause"
+  publisher: "世界衛生組織（WHO）"
+  url: "https://www.who.int/news-room/fact-sheets/detail/menopause"
+  type: government
+  lang: en
+  published: "2024-10-16"
+  accessed: "2026-12-25"
+- key: mlp-meno
+  title: "Menopause（Health Topics）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/menopause.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: label-veozah
+  title: "openFDA：Veozah 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22VEOZAH%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-02-26"
+  accessed: "2026-12-25"
+- key: anm-nature
+  title: "Genetic insights into biological mechanisms governing human ovarian ageing"
+  publisher: "Nature"
+  url: "https://pubmed.ncbi.nlm.nih.gov/34349265/"
+  type: paper
+  lang: en
+  published: "2021-08-04"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-anm
+  title: "Secular trends and associated factors of age at natural menopause in Taiwanese women"
+  publisher: "Menopause"
+  url: "https://pubmed.ncbi.nlm.nih.gov/30672884/"
+  type: paper
+  lang: en
+  published: "2019-05"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhs-meno-s
+  title: "Symptoms of menopause and perimenopause"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/menopause/symptoms/"
+  type: government
+  lang: en
+  published: "2026-05-19"
+  accessed: "2026-12-25"
+- key: hpa-meno
+  title: "更年期保健"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=218"
+  type: government
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: nice-ng23
+  title: "Menopause: identification and management（NG23）"
+  publisher: "英國國家健康暨照護卓越研究院（NICE）"
+  url: "https://www.nice.org.uk/guidance/ng23/chapter/recommendations"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mohw-bone
+  title: "響應世界更年期日及世界骨鬆日，健保雙重保障守護女性健康"
+  publisher: "衛生福利部中央健康保險署"
+  url: "https://www.mohw.gov.tw/cp-16-88224-1.html"
+  type: government
+  lang: zh-TW
+  published: "2026-10-18"
+  accessed: "2026-12-25"
+- key: mohw-meno
+  title: "更年期「八十腰」，遠離三高慢性病"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.mohw.gov.tw/cp-16-63765-1.html"
+  type: government
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: nams22
+  title: "The 2022 hormone therapy position statement of The North American Menopause Society"
+  publisher: "Menopause"
+  url: "https://pubmed.ncbi.nlm.nih.gov/35797481/"
+  type: paper
+  lang: en
+  published: "2022-07-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nams23
+  title: "The 2023 nonhormone therapy position statement of The North American Menopause Society"
+  publisher: "Menopause"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37252752/"
+  type: paper
+  lang: en
+  published: "2023-06-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhs-meno-t
+  title: "Treatment for menopause and perimenopause"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/menopause/treatment/"
+  type: government
+  lang: en
+  published: "2026-05-19"
+  accessed: "2026-12-25"
+- key: whi-bc
+  title: "Association of Menopausal Hormone Therapy With Breast Cancer Incidence and Mortality During Long-term Follow-up of the Women's Health Initiative Randomized Clinical Trials"
+  publisher: "JAMA"
+  url: "https://pubmed.ncbi.nlm.nih.gov/32721007/"
+  type: paper
+  lang: en
+  published: "2020-07-28"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+- key: label-lynkuet
+  title: "openFDA：Lynkuet 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LYNKUET%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-06-16"
+  accessed: "2026-12-25"
+- key: nhi-drug-list
+  title: "全民健康保險藥品給付項目暨支付標準表（附件二，2026 年 1 月內容）"
+  publisher: "全國法規資料庫"
+  url: "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000423548&lan=C"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: fda-hrt-2025
+  title: "HHS Advances Women's Health, Removes Misleading FDA Warnings on Hormone Replacement Therapy"
+  publisher: "美國 FDA"
+  url: "https://www.fda.gov/news-events/press-announcements/hhs-advances-womens-health-removes-misleading-fda-warnings-hormone-replacement-therapy"
+  type: regulator
+  lang: en
+  published: "2025-11-10"
+  accessed: "2026-12-25"
+- key: fda-hrt-2026
+  title: "FDA Approves Labeling Changes to Menopausal Hormone Therapy Products"
+  publisher: "美國 FDA"
+  url: "https://www.fda.gov/news-events/press-announcements/fda-approves-labeling-changes-menopausal-hormone-therapy-products"
+  type: regulator
+  lang: en
+  published: "2026-02-12"
+  accessed: "2026-12-25"
+- key: fda-lynkuet
+  title: "openFDA：Lynkuet 核准紀錄（NDA219469）"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:%22LYNKUET%22&limit=2"
+  type: regulator
+  lang: en
+  accessed: "2026-12-25"
+- key: oasis3
+  title: "Elinzanetant for the Treatment of Vasomotor Symptoms Associated With Menopause: A Phase 3 Randomized Clinical Trial"
+  publisher: "JAMA Internal Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40920404/"
+  type: paper
+  lang: en
+  published: "2025-11-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: moonlight1
+  title: "Efficacy and safety of fezolinetant for moderate to severe vasomotor symptoms associated with menopause among women in East Asia: a phase 3 randomized study (MOONLIGHT I)"
+  publisher: "Journal of International Medical Research（Europe PMC 摘要）"
+  url: "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38818888&format=json&resultType=core"
+  type: paper
+  lang: en
+  published: "2024-05"
+  accessed: "2026-12-25"
+- key: ct-moonlight1
+  title: "MOONLIGHT I（NCT04234204）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT04234204"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: starlight2
+  title: "STARLIGHT 2（2693-CL-0310、NCT06206408）試驗結果摘要"
+  publisher: "安斯泰來（Astellas）"
+  url: "https://www.clinicaltrials.astellas.com/study/2693-CL-0310"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+  note: "頁面附科學摘要與白話摘要兩份 PDF"
+- key: astellas-japan
+  title: "Astellas files NDA for fezolinetant in Japan"
+  publisher: "The Pharma Letter"
+  url: "https://www.thepharmaletter.com/pharma-news/astellas-files-nda-for-fezolinetant-in-japan"
+  type: news
+  lang: en
+  published: "2026-08-08"
+  accessed: "2026-12-25"
+- key: dk-mht
+  title: "Menopausal hormone therapy and long term mortality: nationwide, register based cohort study"
+  publisher: "BMJ"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41708152/"
+  type: paper
+  lang: en
+  published: "2026-02-18"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: cv-mht
+  title: "Menopausal Hormone Therapy and Cardiovascular Risk in Midlife Women With Vasomotor Symptoms"
+  publisher: "JAMA Internal Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42709460/"
+  type: paper
+  lang: en
+  published: "2026-11-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: gs1
+  title: "Efficacy and safety of GS1-144, a novel neurokinin 3 receptor antagonist, for moderate-to-severe vasomotor symptoms associated with menopause in Chinese women: a randomized, double-blind, placebo-controlled phase 2 trial"
+  publisher: "Menopause"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41979542/"
+  type: paper
+  lang: en
+  published: "2026-08-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: g-tacr3
+  title: "NK3 受體 TACR3（人類）"
+  publisher: "UniProt"
+  url: "https://www.uniprot.org/uniprotkb/P29371/entry"
+  type: dataset
+  lang: en
+  accessed: "2026-12-25"
+  note: "功能說明透過 UniProt 官方 REST 介面讀取。"
+- key: tacr3
+  title: "Association of genetic variation in the tachykinin receptor 3 locus with hot flashes and night sweats in the Women's Health Initiative Study"
+  publisher: "Menopause"
+  url: "https://pubmed.ncbi.nlm.nih.gov/28231077/"
+  type: paper
+  lang: en
+  published: "2017-03"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mg-fmr1
+  title: "FMR1 gene: MedlinePlus Genetics"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/gene/fmr1/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nhs-pmb
+  title: "Postmenopausal bleeding"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/post-menopausal-bleeding/"
+  type: government
+  lang: en
+  published: "2026-09-24"
+  accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-26
+  checkedBy: disease-checker-aa
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、NICE 指引、食藥署許可證、健保品項表與試驗摘要；更正台灣停經年齡研究的設計與 GS1-144 的組別，補上停經後出血的來源與生活調整的證據限制"
