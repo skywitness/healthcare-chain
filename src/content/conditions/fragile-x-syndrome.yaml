@@ -1,0 +1,188 @@
+kind: disease
+nameZh: X 染色體脆折症
+nameEn: Fragile X syndrome
+aliases: [X 染色體脆折症候群, X 脆折症, FXS]
+group: genetic-rare
+depth: short
+codes:
+  icd10: [Q99.2]
+  orpha: [908]
+spot: m-head-brain
+picture: brain
+oneLiner: 一小段 DNA 重複太多次，關掉了學習和記憶要用的基因
+summary: X 染色體脆折症是最常見的遺傳性智能障礙原因，也是自閉症重要的遺傳原因之一。FMR1 基因開頭有三個字母一再重複，超過 200 次時基因就被關掉。男生受影響通常比女生明顯。目前還沒有針對病因的藥，早期的語言、職能和行為支持能幫助孩子發揮所長。
+mechanism:
+  text: FMR1 做出的蛋白質叫 FMRP，幫神經細胞的接點控制要做多少蛋白質，這是學習和記憶的基礎。基因開頭的 CGG 重複太多次，基因被關掉，FMRP 幾乎做不出來，接點的調節就亂了。顯微鏡下，X 染色體末端看起來像要斷掉，病名就是這樣來的。
+  src: [ml-fmr1, mc-fxs, verkerk]
+causes:
+- text: 重複 55 到 200 次叫前突變，本人智力多半不受影響，但由媽媽傳給孩子時可能再變長。超過 200 次叫全突變，就會造成脆折症。
+  src: [ml-fmr1, gr-fmr1]
+- text: 基因在 X 染色體上。男生只有一條 X，影響通常較大；女生有兩條，一般比較輕。
+  src: [mc-fxs]
+signs:
+- text: 常見的是說話較晚、學習較慢、容易焦慮、好動或分心，有些孩子不喜歡目光接觸。約 50% 到 70% 的人也符合自閉症診斷。
+  src: [nichd-fxs, gr-fmr1]
+- text: 身體方面可能有關節較鬆、反覆中耳炎、斜視和癲癇。帶有前突變的大人，可能在 60 多歲開始手抖、走路不穩；女性約兩成在 40 歲以前卵巢功能衰退。
+  src: [gr-fmr1]
+detection:
+- text: 要用專門數 CGG 次數的基因檢查。一般的外顯子或全基因體定序不能用來找這段重複，結果正常也不能排除。
+  src: [gr-fmr1]
+- text: 家族裡有人驗出變長的 FMR1 時，親屬可以做遺傳諮詢和檢查，懷孕前後也有檢測可以選擇。
+  src: [gr-fmr1]
+numbers:
+- label: 全球估計
+  value: 約每 4,000 名男性、每 8,000 名女性有 1 人
+  asOf: 2026
+  src: mc-fxs
+  basis: official
+- label: 台灣一般孕婦的帶因率
+  value: 約每 1,955 人有 1 人
+  asOf: 2017
+  src: fmr1-tw
+  basis: study
+  note: 沒有家族史的 3,911 名孕婦中 2 人帶因；有家族史或家中有不明原因智能障礙的 725 名女性中有 100 人
+care:
+- when: 兒童期
+  text: 及早開始語言、職能和行為治療，配合個別化的教育計畫。有中耳炎、斜視或癲癇就照一般方式治療。
+  src: [gr-fmr1, nichd-fxs-tx]
+- when: 青少年與成人
+  text: 有智能障礙的人仍然可以學會許多自理技能。成人可能有心臟瓣膜或主動脈的變化，需要留意。
+  src: [gr-fmr1, nichd-fxs-tx]
+treatments:
+- kind: supportive
+  title: 語言、職能與行為治療
+  text: 依孩子的長處和需要安排，讓溝通、自理和情緒調節慢慢進步，是目前照護的核心。
+  src: [gr-fmr1, nichd-fxs-tx]
+- kind: drug
+  title: 處理個別症狀的藥
+  text: 針對焦慮、過動或癲癇等症狀用藥，不是治療病因。到 2026 年，還沒有任何專為脆折症核准的藥。
+  src: [gr-fmr1, review2026]
+taiwan:
+- text: 台灣的帶因率比西方國家低。研究者建議先從有家族史，或家中有不明原因智能障礙的人開始檢查。國健署的罕見疾病通報統計沒有列出這個病，所以沒有全國病人數。
+  src: [fmr1-tw, hpa]
+research:
+- title: zatolmilast 沒有達到主要目標
+  stage: phase3
+  text: zatolmilast 抑制 PDE4D 酵素，想改善思考和記憶。和安慰劑比較的試驗收了 171 名成年男性和 163 名 9 到 17 歲的男生，日本鹽野義公司 2026 年 11 月說明主要指標沒有達標，但有幾項看得到差異，還在和美國 FDA 討論下一步。
+  src: [shionogi, zato-p2, ct-zato, ct-zato2]
+- title: 為什麼試驗一再失敗
+  stage: clinical
+  text: 2026 年一篇回顧整理 23 項試驗、1,469 人，其中 14 項有安慰劑對照，藥的效果中位數很小。很多試驗人數少、量的東西也不一樣，很難比較。研究者認為要先統一評估方法，新藥才看得出真正的效果。
+  src: [review2026]
+genes:
+- symbol: FMR1
+  text: 做出 FMRP，管理神經接點的蛋白質產量。重複超過 200 次就會被關掉。
+  src: [ml-fmr1]
+trials:
+  cond: '"Fragile X Syndrome"'
+related: [autism, adhd, epilepsy, premature-ovarian-insufficiency, down-syndrome]
+glossary: [gene, mutation, dna, placebo, endpoint]
+plates: [mutation-types]
+sources:
+- key: ml-fmr1
+  title: MedlinePlus Genetics：FMR1 基因
+  publisher: 美國國家醫學圖書館（NLM）
+  url: https://medlineplus.gov/genetics/gene/fmr1/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: mc-fxs
+  title: MedlinePlus Genetics：Fragile X syndrome
+  publisher: 美國國家醫學圖書館（NLM）
+  url: https://medlineplus.gov/genetics/condition/fragile-x-syndrome/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: gr-fmr1
+  title: GeneReviews：FMR1 Disorders（摘要）
+  publisher: GeneReviews（Europe PMC 收錄）
+  url: https://europepmc.org/article/MED/20301558
+  type: paper
+  lang: en
+  published: '2024-05-16'
+  accessed: '2026-12-25'
+- key: verkerk
+  title: Identification of a gene (FMR-1) containing a CGG repeat coincident with a breakpoint cluster region exhibiting length variation in fragile X syndrome
+  publisher: Cell
+  url: https://europepmc.org/article/MED/1710175
+  type: paper
+  lang: en
+  published: 1991-05
+  accessed: '2026-12-25'
+- key: fmr1-tw
+  title: A 15-year-long Southern blotting analysis of FMR1 to detect female carriers and for prenatal diagnosis of fragile X syndrome in Taiwan
+  publisher: Clinical Genetics
+  url: https://europepmc.org/article/MED/28139839
+  type: paper
+  lang: en
+  published: 2017-03
+  accessed: '2026-12-25'
+- key: review2026
+  title: 'Clinical Trial Designs for Rare Disorders: A Scoping Review of the Effectiveness of Pharmacologic Interventions in Fragile X Syndrome'
+  publisher: Neurology Genetics
+  url: https://europepmc.org/article/MED/41890791
+  type: paper
+  lang: en
+  published: '2026-03-24'
+  accessed: '2026-12-25'
+- key: shionogi
+  title: R&D Day 2026 逐字稿（FY2026 第二季）
+  publisher: 鹽野義製藥（Shionogi）
+  url: https://www.shionogi.com/content/dam/shionogi/global/investors/ir-library/presentation/2026/2q/E_RandD_transcript.pdf
+  type: ir-presentation
+  lang: en
+  published: '2026-11-18'
+  accessed: '2026-12-25'
+- key: zato-p2
+  title: 'Inhibition of phosphodiesterase-4D in adults with fragile X syndrome: a randomized, placebo-controlled, phase 2 clinical trial'
+  publisher: Nature Medicine（摘要）
+  url: https://europepmc.org/article/MED/33927413
+  type: paper
+  lang: en
+  published: '2021-04-29'
+  accessed: '2026-12-25'
+- key: ct-zato
+  title: ClinicalTrials.gov：zatolmilast 用於成年男性 X 染色體脆折症（NCT05358886）
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT05358886
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: ct-zato2
+  title: ClinicalTrials.gov：zatolmilast 用於青少年男性 X 染色體脆折症（NCT05163808）
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT05163808
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: hpa
+  title: 115 年 10 月罕見疾病通報個案統計表
+  publisher: 衛生福利部國民健康署
+  url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531
+  type: government
+  lang: zh-TW
+  published: '2026-11-30'
+  accessed: '2026-12-25'
+  note: 個案數是 2000 年 2 月以來的累計，到 2026-10-31，沒有扣除死亡者
+- key: nichd-fxs
+  title: What are the symptoms of Fragile X syndrome?
+  publisher: 美國國家兒童健康與人類發展研究所（NICHD）
+  url: https://www.nichd.nih.gov/health/topics/fragilex/conditioninfo/commonsymptoms
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: nichd-fxs-tx
+  title: What are the treatments for Fragile X syndrome?
+  publisher: 美國國家兒童健康與人類發展研究所（NICHD）
+  url: https://www.nichd.nih.gov/health/topics/fragilex/conditioninfo/treatments
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-31
+  checkedBy: disease-checker-ff
+  checkedOn: '2026-12-25'
+  notes: "逐句核對來源與罕病通報表；改掉沒有來源的「最受期待」，把回顧研究的效果改寫成中位數"

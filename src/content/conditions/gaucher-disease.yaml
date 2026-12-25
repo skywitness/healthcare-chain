@@ -1,0 +1,196 @@
+kind: disease
+nameZh: 高雪氏症
+nameEn: Gaucher disease
+aliases: [戈謝病, 葡萄糖腦苷脂酶缺乏症, GD]
+group: genetic-rare
+depth: short
+codes:
+  icd10: [E75.2]
+  orpha: [355]
+spot: m-torso-spleen
+picture: spleen
+oneLiner: 少一種酵素，脂質拆不掉，塞滿脾臟、肝臟和骨髓
+summary: 高雪氏症是隱性遺傳病。細胞少了一種拆解脂質的酵素，脂質越堆越多，脾臟和肝臟變大，血球變少，骨頭也會痛。第一型不傷腦，補充酵素的效果好；第二、三型會影響腦，酵素進不去。2026 年 11 月，美國核准第一個針對第三型神經症狀的藥，台灣還沒有。
+mechanism:
+  text: 細胞裡的回收站叫溶小體，一種叫 GCase 的酵素在那裡拆解舊細胞膜上的脂質。酵素不夠，脂質就塞滿巨噬細胞，也就是負責清掃的細胞。這些細胞擠在脾臟、肝臟和骨髓裡，造成器官腫大和貧血。
+  src: [ml-gba1, mlc-gd]
+types:
+- name: 第一型
+  text: 不直接傷腦。從沒有症狀到嚴重都有，兒童到成年都可能發病，在歐美最常見。
+  src: [gr-gaucher, mlc-gd]
+- name: 第二型
+  text: 兩歲以前就影響腦，惡化很快，多半在 2 到 4 歲過世。
+  src: [gr-gaucher]
+- name: 第三型
+  text: 兒童期開始影響腦，進展較慢，多半能活到二、三十歲。台灣病人裡這一型的比例比國外高。
+  src: [gr-gaucher, tw-gd]
+causes:
+- text: 父母各給一份出錯的 GBA1 基因才會發病。只帶一份的人不會得高雪氏症，但得巴金森氏症的機會比一般人高一些。
+  src: [mlc-gd, ml-gba1]
+signs:
+- text: 肚子因為肝脾腫大而鼓起來，貧血、容易瘀青，骨頭痛或骨折。會影響腦的類型，還可能有眼球轉動異常和癲癇發作。
+  src: [mlc-gd]
+detection:
+- text: 抽血量白血球裡的酵素活性，或驗出兩份 GBA1 都有致病變化，就能確診。
+  src: [gr-gaucher]
+- text: 台灣 2015 年起有新生兒篩檢可以做，但不在國健署的公費項目裡。
+  src: [tw-gd, nbs-2019]
+numbers:
+- label: 台灣累計通報的病人
+  value: 44 人
+  asOf: 2026-10
+  src: hpa
+  basis: official
+  note: 國健署罕見疾病通報的歷年累計，包含已過世的人
+- label: 全球盛行率
+  value: 約每 5 萬到 10 萬人有 1 人
+  asOf: 2026
+  src: mlc-gd
+  basis: official
+  note: 德系猶太人較常見，約每 500 到 1,000 人有 1 人
+care:
+- when: 第一型與第三型
+  text: 定期補充酵素，並追蹤血球、肝脾大小和骨頭。第三型的神經症狀在補充酵素後仍會惡化。
+  src: [gr-gaucher, tw-gd]
+- when: 第二型
+  text: 酵素擋不住腦部的惡化，以減輕症狀和支持照護為主。
+  src: [tw-gd, gr-gaucher]
+treatments:
+- kind: drug
+  title: 酵素補充治療
+  text: 用點滴補進人工製造的酵素，能改善貧血、血小板低、肝脾腫大和骨頭病變，對神經症狀無效。台灣目前有效的許可證是 imiglucerase 和 velaglucerase alfa。
+  src: [nhi-ert, tfda]
+- kind: drug
+  title: 減少原料的口服藥
+  text: 讓身體少製造這種脂質。eliglustat 在台灣用於第一型成人，能不能用要先看 CYP2D6 基因，因為它決定藥分解得多快。miglustat 用於不適合補充酵素的輕、中度第一型成人。
+  src: [tfda, gr-gaucher]
+taiwan:
+- text: 健保給付酵素補充治療，要事前審查，每年重新申請。第二型不給付，velaglucerase alfa 只給付第一型。
+  src: [nhi-ert]
+research:
+- title: 第一個核准用於神經症狀的藥
+  stage: new
+  text: venglustat（Infilbray）是口服藥，美國 2026 年 11 月核准用於體重 15 公斤以上、第三型的神經症狀，它能進到腦裡。試驗收了 43 名 12 歲以上、已穩定補充酵素的病人，52 週後，動作協調與認知的評分比繼續補充酵素的人好。21 名用藥者有 2 人憂鬱，對照組沒有；仿單警告自殺意念，以及兒童的水晶體混濁。台灣未核准。
+  src: [label-infilbray, sanofi-2026, tfda]
+- title: 一次性的基因治療
+  stage: phase3
+  text: FLT201 用病毒載體把改良過、比較耐用的酵素基因送進肝臟，讓身體自己做酵素。三期試驗 2026 年 4 月開始，收 45 名已經穩定用藥的第一型成人，看停掉原本的藥以後能不能維持，沒有對照組，預計 2028 年完成主要評估。
+  src: [flt201-ct, flt201]
+genes:
+- symbol: GBA1
+  text: 做出拆解脂質的酵素 GCase。台灣病人多數至少帶有一份 L483P 變化。
+  src: [ml-gba1, tw-gd]
+trials:
+  cond: '"Gaucher Disease"'
+companies: [sanofi]
+related: [parkinsons-disease, fabry-disease, mucopolysaccharidosis, osteonecrosis]
+glossary: [enzyme, gene-therapy, aav-vector, mutation, orphan-drug]
+plates: [inheritance]
+sources:
+- key: ml-gba1
+  title: GBA1 gene
+  publisher: 美國國家醫學圖書館（MedlinePlus Genetics）
+  url: https://medlineplus.gov/genetics/gene/gba1/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: gr-gaucher
+  title: Gaucher Disease（GeneReviews）
+  publisher: 華盛頓大學 GeneReviews，美國國家醫學圖書館收錄
+  url: https://europepmc.org/article/MED/20301446
+  type: paper
+  lang: en
+  published: '2023-12-07'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。
+- key: nbs-2019
+  title: 守護範圍全面擴大！新生兒篩檢項目翻倍增（附件 1：21 項篩檢項目）
+  publisher: 衛生福利部國民健康署
+  url: https://mohw.gov.tw/cp-2704-49488-1.html
+  type: government
+  lang: zh-TW
+  published: 2019-10
+  accessed: '2026-12-25'
+  note: 21 項名單在附件：https://www.mohw.gov.tw/dl-56443-fae4021c-85ec-4a63-8b45-e7b127dfe165.html ；2026 年 7 月起只再增加脊髓性肌肉萎縮症一項，見 https://www.mohw.gov.tw/cp-16-87007-1.html
+- key: nhi-ert
+  title: 藥品給付規定 3.3.9 Imiglucerase 等高雪氏症酵素療法（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/3.3.9
+  type: law
+  lang: zh-TW
+  published: '2022-05-01'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文。
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: 依成分英文名查有效許可證；venglustat 查無資料。
+- key: label-infilbray
+  title: openFDA：INFILBRAY 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22INFILBRAY%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-11-18'
+  accessed: '2026-12-25'
+  note: 美國核准日 2026-11-18（NDA221144）。
+- key: sanofi-2026
+  title: Sanofi's Infilbray approved in the US as the first medicine to treat neurological manifestations of Type 3 Gaucher disease
+  publisher: 賽諾菲（Sanofi）
+  url: https://www.sanofi.com/en/media-room/press-releases/2026/2026-11-18-22-19-06-3406209
+  type: press-release
+  lang: en
+  published: '2026-11-18'
+  accessed: '2026-12-25'
+- key: hpa
+  title: 115 年 10 月罕見疾病通報個案統計表
+  publisher: 衛生福利部國民健康署
+  url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531
+  type: government
+  lang: zh-TW
+  published: '2026-11-30'
+  accessed: '2026-12-25'
+  note: 個案數是 2000 年 2 月以來的累計，到 2026-10-31，沒有扣除死亡者
+- key: mlc-gd
+  title: Gaucher disease
+  publisher: MedlinePlus Genetics
+  url: https://medlineplus.gov/genetics/condition/gaucher-disease/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: tw-gd
+  title: Changing clinical manifestations of Gaucher disease in Taiwan
+  publisher: Orphanet Journal of Rare Diseases（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/37715271/
+  type: paper
+  lang: en
+  published: '2023-09-15'
+  accessed: '2026-12-25'
+- key: flt201
+  title: FLT201, a novel liver-directed AAV gene therapy candidate for Gaucher disease type 1
+  publisher: Molecular Therapy（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/40340248/
+  type: paper
+  lang: en
+  published: '2025-05-07'
+  accessed: '2026-12-25'
+- key: flt201-ct
+  title: ClinicalTrials.gov：FLT201 用於第一型高雪氏症的三期試驗（NCT07223944）
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT07223944
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-31
+  checkedBy: disease-checker-ff
+  checkedOn: '2026-12-25'
+  notes: "逐句核對來源、openFDA 仿單與核准紀錄、食藥署許可證；venglustat 補上試驗對象為 12 歲以上、已補充酵素者，並改掉「第一個進得了腦」的說法"

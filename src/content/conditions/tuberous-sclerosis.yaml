@@ -1,0 +1,205 @@
+kind: disease
+nameZh: 結節性硬化症
+nameEn: Tuberous sclerosis complex
+aliases: [結節性硬化症候群, TSC]
+group: genetic-rare
+depth: short
+codes:
+  icd10: [Q85.1]
+  orpha: [805]
+spot: m-head-brain
+picture: brain
+oneLiner: 細胞生長的煞車壞了，腦、皮膚和腎臟長出良性小腫瘤
+summary: 結節性硬化症是遺傳病，腦、皮膚、腎臟、心臟和肺會長出多半是良性的腫瘤。影響最大的是腦：多數人在嬰幼兒期開始癲癇，也可能有發展和情緒的困難，但輕重差很多。有一種口服藥能直接壓住這條出錯的生長訊號，讓腦瘤和腎臟腫瘤縮小。
+mechanism:
+  text: TSC1 和 TSC2 做出的兩個蛋白質合在一起，負責壓住叫 mTOR 的生長訊號。其中一個壞掉，mTOR 就一直開著，細胞長得太多，在不同器官形成腫瘤，也讓腦部的神經容易不正常放電。
+  src: [mlc-tsc, tsc-review]
+causes:
+- text: 只要一份基因有變化就會發病。約三分之二的病人是新發生的變化，父母都沒有。病人的每個孩子有一半的機會遺傳到。
+  src: [gr-tsc]
+signs:
+- text: 皮膚常先看得到線索：一片片較白的斑、臉上的紅色小顆粒，或指甲邊的小肉芽。癲癇多在一歲前開始，也可能有自閉症、注意力或學習的困難。
+  src: [gr-tsc, ninds-tsc, tsc-review]
+- text: 有些嬰兒會出現一種叫嬰兒痙攣的癲癇，要及早治療。有些病人的肺會出現病變，以成年女性為主，運動時容易喘。
+  src: [gr-tsc, ninds-tsc]
+detection:
+- text: 靠皮膚檢查、腦部磁振造影、腎臟和心臟的影像綜合判斷，驗到 TSC1 或 TSC2 的致病變化也能確診。
+  src: [gr-tsc, ninds-tsc]
+numbers:
+- label: 台灣累計通報的病人
+  value: 825 人
+  asOf: 2026-10
+  src: hpa
+  basis: official
+  note: 國健署罕見疾病通報的歷年累計，包含已過世的人
+- label: 台灣 6 歲以下兒童的盛行率
+  value: 約每 1 萬 4,600 人有 1 人
+  asOf: 2009
+  src: tw-prev
+  basis: study
+  note: 健保資料；全年齡約每 9 萬 5,000 人有 1 人
+care:
+- when: 確診以後
+  text: 要終身追蹤。25 歲以前每一到三年做腦部磁振造影，腎臟也定期做影像和功能檢查，每年評估行為、情緒和學習。嬰兒即使還沒發作，也要定期做腦波。
+  src: [gr-tsc]
+- when: 癲癇發作
+  text: 嬰兒痙攣常先用 vigabatrin。藥物控制不住時，可以考慮生酮飲食、大麻二酚或手術。
+  src: [gr-tsc, ninds-tsc, tsc-review]
+treatments:
+- kind: targeted
+  title: everolimus（mTOR 抑制劑）
+  text: 口服藥，壓住一直開著的 mTOR。台灣核准用於不適合開刀的一種腦瘤（室管膜下巨細胞星狀細胞瘤），以及成人較大、有出血風險的腎臟血管肌脂肪瘤。
+  src: [tfda, gr-tsc]
+- kind: drug
+  title: 大麻二酚口服液（Epidyolex）
+  text: 加在原本的抗癲癇藥上。224 人的隨機試驗用藥 16 週，發作次數減少約 48%，安慰劑組減少 27%。常見副作用是腹瀉和嗜睡，約兩成的人肝指數上升。台灣核准用於 1 歲以上、現有藥物控制不佳的病人。
+  src: [cbd-trial, tfda]
+- kind: surgery
+  title: 手術與栓塞
+  text: 腦瘤造成危險時要開刀；癲癇來自固定位置時，可以切除那個結節。腎臟腫瘤出血時，用栓塞堵住血管，盡量保留腎臟。
+  src: [gr-tsc]
+taiwan:
+- text: 健保給付 everolimus 用於上述腦瘤和腎臟腫瘤，也給付大麻二酚給 1 歲以上的病人，都有條件限制。健保資料中，1997 到 2010 年取得重大傷病證明的 471 人，14 年累積死亡率約 4%，多數人存活情形不錯，但死亡率仍約是一般人的 5 倍。
+  src: [nhi-evero, nhi-cbd, tw-surv]
+research:
+- title: 還沒發作就先吃藥
+  stage: phase2
+  text: 想法是在腦波剛出現異常、還沒發作時，先用 vigabatrin。56 名嬰兒的二期隨機試驗中，兩歲時的認知和癲癇比例都沒有顯著差別，但嬰兒痙攣較少。2025 年合併三項研究、149 人的分析，看到較少發作的趨勢，仍沒有達到統計顯著。
+  src: [prevent, vgb-meta]
+- title: 把 mTOR 抑制劑提早到嬰兒期
+  stage: phase2
+  text: 美國的試驗讓 64 名嬰兒在癲癇出現以前使用 sirolimus 或安慰劑，看能不能延後或避免發作。收案已經結束，預計 2027 年 6 月完成主要評估。
+  src: [stop2b]
+genes:
+- symbol: TSC1
+  text: 做出 hamartin，和 TSC2 的蛋白質合作壓住 mTOR。
+  src: [mlc-tsc]
+- symbol: TSC2
+  text: 做出 tuberin，壞掉時 mTOR 一直開著。
+  src: [mlc-tsc]
+trials:
+  cond: '"Tuberous Sclerosis"'
+companies: [novartis]
+related: [epilepsy, autism, neurofibromatosis, low-grade-glioma, polycystic-kidney-disease]
+glossary: [gene, targeted-therapy, kinase-inhibitor, placebo, randomization]
+plates: [inheritance]
+sources:
+- key: hpa
+  title: 115 年 10 月罕見疾病通報個案統計表
+  publisher: 衛生福利部國民健康署
+  url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531
+  type: government
+  lang: zh-TW
+  published: '2026-11-30'
+  accessed: '2026-12-25'
+  note: 個案數是 2000 年 2 月以來的累計，到 2026-10-31，沒有扣除死亡者
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  accessed: '2026-12-25'
+  note: 以成分英文名查詢，資料下載於 2026-12-22
+- key: nhi-cbd
+  title: 藥品給付規定 1.3.2.13 Cannabidiol（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/1.3.2.13
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文。
+- key: mlc-tsc
+  title: Tuberous sclerosis complex
+  publisher: MedlinePlus Genetics
+  url: https://medlineplus.gov/genetics/condition/tuberous-sclerosis-complex/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: gr-tsc
+  title: Tuberous Sclerosis Complex（GeneReviews 摘要）
+  publisher: 華盛頓大學 GeneReviews（PubMed 收錄）
+  url: https://pubmed.ncbi.nlm.nih.gov/20301399/
+  type: paper
+  lang: en
+  accessed: '2026-12-25'
+- key: ninds-tsc
+  title: Tuberous Sclerosis Complex
+  publisher: 美國國家神經疾病與中風研究院（NINDS）
+  url: https://www.ninds.nih.gov/health-information/disorders/tuberous-sclerosis-complex
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: tsc-review
+  title: 'Precision treatment in tuberous sclerosis complex: Targeted, pharmacological, and non-pharmacological innovations'
+  publisher: Epilepsia Open（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/43194565/
+  type: paper
+  lang: en
+  published: '2026-12-15'
+  accessed: '2026-12-25'
+- key: tw-prev
+  title: 'Prevalence of tuberous sclerosis complex in Taiwan: a national population-based study'
+  publisher: Neuroepidemiology（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/19887839/
+  type: paper
+  lang: en
+  published: '2009-11-04'
+  accessed: '2026-12-25'
+- key: tw-surv
+  title: A population-based study to estimate survival and standardized mortality of tuberous sclerosis complex (TSC) in Taiwan
+  publisher: Orphanet Journal of Rare Diseases（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/34344419/
+  type: paper
+  lang: en
+  published: '2021-08-03'
+  accessed: '2026-12-25'
+- key: cbd-trial
+  title: 'Add-on Cannabidiol Treatment for Drug-Resistant Seizures in Tuberous Sclerosis Complex: A Placebo-Controlled Randomized Clinical Trial'
+  publisher: JAMA Neurology（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/33346789/
+  type: paper
+  lang: en
+  published: '2021-03-01'
+  accessed: '2026-12-25'
+- key: nhi-evero
+  title: 藥品給付規定 9.36.2 Everolimus（111/2/1）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/9.36.2
+  type: law
+  lang: zh-TW
+  published: '2022-02-01'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文
+- key: prevent
+  title: 'Early Treatment with Vigabatrin Does Not Decrease Focal Seizures or Improve Cognition in Tuberous Sclerosis Complex: The PREVeNT Trial'
+  publisher: Annals of Neurology（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/37638552/
+  type: paper
+  lang: en
+  published: '2023-09-25'
+  accessed: '2026-12-25'
+- key: vgb-meta
+  title: 'Efficacy and safety of vigabatrin as preventive therapy for children with tuberous sclerosis complex: A systematic review and meta-analysis'
+  publisher: Seizure（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/41135308/
+  type: paper
+  lang: en
+  published: '2025-10-11'
+  accessed: '2026-12-25'
+- key: stop2b
+  title: ClinicalTrials.gov：sirolimus 預防癲癇的試驗（NCT05104983）
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT05104983
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-31
+  checkedBy: disease-checker-ff
+  checkedOn: '2026-12-25'
+  notes: "逐句核對來源、罕病通報表、食藥署許可證與健保條文；預防性 vigabatrin 試驗改標為二期，台灣存活資料補上死亡率仍高於一般人"

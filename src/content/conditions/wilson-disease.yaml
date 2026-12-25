@@ -1,0 +1,211 @@
+kind: disease
+nameZh: 威爾森氏症
+nameEn: Wilson disease
+aliases: [威爾遜氏症, 肝豆狀核變性, WD]
+group: genetic-rare
+depth: short
+codes:
+  icd10: [E83.0]
+  orpha: [905]
+spot: m-torso-liver
+picture: liver
+oneLiner: 肝臟排不出多餘的銅，銅堆在肝和腦裡造成傷害
+summary: 威爾森氏症是隱性遺傳病。肝臟少了把銅排進膽汁的幫浦，銅慢慢堆在肝、腦和眼睛，可能先出現肝炎，也可能先手抖或個性改變。它是少數有藥可以長期控制的遺傳病，越早開始治療，傷害越少。治療要持續一輩子，中斷可能引起急性肝衰竭。
+mechanism:
+  text: 食物裡的銅由肝臟處理，多的部分靠 ATP7B 這個幫浦送進膽汁排掉。幫浦壞了，銅就留在肝細胞裡，堆到有毒，再隨血液流到腦、角膜和腎臟。
+  src: [ml-atp7b, mlc-wilson]
+causes:
+- text: 父母各給一份出錯的 ATP7B 才會發病。病人的兄弟姊妹每人有四分之一的機會也是病人，沒有症狀也值得檢查，因為在傷害發生以前就能開始治療。
+  src: [gr-wilson]
+signs:
+- text: 從 3 歲到 70 多歲都可能發病。肝的表現有疲倦、黃疸、腹水；神經的表現有手抖、說話不清、動作僵硬；也可能先出現憂鬱或個性改變。
+  src: [gr-wilson, niddk-sx]
+- text: 很多人的角膜邊緣有一圈綠褐色或金色的環，醫師用特別的儀器才看得清楚。
+  src: [niddk-sx, mlc-wilson]
+detection:
+- text: 抽血看血漿銅藍蛋白和銅是否偏低，收集 24 小時尿液看銅是否偏高，再加上 ATP7B 基因檢測，用國際評分表綜合判斷。
+  src: [gr-wilson]
+numbers:
+- label: 台灣累計通報的病人
+  value: 781 人
+  asOf: 2026-10
+  src: hpa
+  basis: official
+  note: 國健署罕見疾病通報的歷年累計，包含已過世的人
+- label: 台灣接受治療的盛行率
+  value: 每 10 萬人約 1.8 人
+  asOf: 2011
+  src: tw-wilson-2017
+  basis: study
+  note: 2000 到 2011 年健保資料的抽樣，66 人；其中 41% 有肝硬化
+care:
+- when: 剛確診
+  text: 先用排銅藥把堆積的銅帶出去。沒有症狀的人也要治療。
+  src: [gr-wilson, niddk-tx]
+- when: 長期維持
+  text: 繼續用排銅藥或改用鋅，每年至少兩次抽血、一次驗尿看控制得好不好。醫師通常會請病人避開含銅很高的食物，例如肝臟、貝類、香菇、堅果和巧克力。懷孕時也要繼續治療。
+  src: [gr-wilson, niddk-tx]
+treatments:
+- kind: drug
+  title: 排銅藥
+  text: penicillamine 和 trientine 會抓住體內的銅，從尿液排出。penicillamine 比較容易有副作用，例如發燒、皮疹、腎臟或骨髓問題。兩種在台灣都有許可證，用途寫明威爾森氏症。
+  src: [niddk-tx, tfda]
+- kind: drug
+  title: 鋅
+  text: 讓腸道少吸收銅，多半在排銅告一段落後接手，不能和排銅藥同時使用。最常見的副作用是腸胃不舒服。台灣的許可證限用於已經用過排銅藥的人。
+  src: [gr-wilson, niddk-tx, tfda]
+- kind: transplant
+  title: 肝臟移植
+  text: 用於急性肝衰竭或藥物無效的人。新的肝臟能正常排銅。
+  src: [gr-wilson, niddk-tx]
+taiwan:
+- text: 台灣病人最常見的變化是 R778L，29 位病人的研究裡占了出錯基因的 43%。分析 1,496 位民眾全基因體的研究則發現，約每 50 人有 1 人是帶因者。
+  src: [tw-wilson-2006, tw-wgs-2023]
+research:
+- title: 直接改掉錯字的基因編輯
+  stage: phase1
+  text: PM577a 用先導編輯在肝細胞裡修正 H1069Q 這個錯字。據公司公告，2026 年 10 月已治療第一位病人，試驗預計收 42 人。H1069Q 在歐美最常見；台灣和東亞常見的是 R778L，對應的藥還在動物與實驗室階段。
+  src: [prime-first, prime-ct, prime-q3, tw-wilson-2006]
+- title: 用病毒送進正常基因
+  stage: phase1
+  text: UX701 是一次性的基因治療。公司說有些病人看得到作用，但沒有達到「多數人指標改善、又能停掉原本的藥」的門檻，2026 年 11 月宣布停止開發。其他公司的類似療法還在早期試驗。
+  src: [ultragenyx-2026, gc310]
+genes:
+- symbol: ATP7B
+  text: 肝細胞裡搬運和排出銅的幫浦。已知會致病的變化超過 250 種。
+  src: [ml-atp7b]
+trials:
+  cond: '"Wilson Disease"'
+companies: [prime-medicine, ultragenyx]
+related: [cirrhosis, hemolytic-anemia, dystonia, parkinsons-disease, hemochromatosis]
+glossary: [protein, gene, gene-editing, gene-therapy, mutation]
+plates: [inheritance]
+sources:
+- key: ml-atp7b
+  title: ATP7B gene
+  publisher: 美國國家醫學圖書館（MedlinePlus Genetics）
+  url: https://medlineplus.gov/genetics/gene/atp7b/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: mlc-wilson
+  title: Wilson disease
+  publisher: 美國國家醫學圖書館（MedlinePlus Genetics）
+  url: https://medlineplus.gov/genetics/condition/wilson-disease/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: gr-wilson
+  title: Wilson Disease（GeneReviews）
+  publisher: 華盛頓大學 GeneReviews，美國國家醫學圖書館收錄
+  url: https://europepmc.org/article/MED/20301685
+  type: paper
+  lang: en
+  published: '2023-01-12'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。
+- key: tw-wilson-2006
+  title: Mutation analysis of Taiwanese Wilson disease patients
+  publisher: Biochemical and Biophysical Research Communications
+  url: https://europepmc.org/article/MED/16696937
+  type: paper
+  lang: en
+  published: '2006-05-03'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: tw-wilson-2017
+  title: 'Modality of treatment and potential outcome of Wilson disease in Taiwan: A population-based longitudinal study'
+  publisher: Journal of the Formosan Medical Association
+  url: https://europepmc.org/article/MED/28578978
+  type: paper
+  lang: en
+  published: 2017-06
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: ultragenyx-2026
+  title: Ultragenyx Reports Third Quarter 2026 Financial Results
+  publisher: Ultragenyx（新聞稿，刊於 Finviz）
+  url: https://finviz.com/news/414661/ultragenyx-reports-third-quarter-2026-financial-results-announces-substantial-expense-reductions-and-reaffirms-profitability-in-2027
+  type: press-release
+  lang: en
+  published: '2026-11-03'
+  accessed: '2026-12-25'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: 依成分英文名查有效許可證的適應症：penicillamine（派頓）、trientine（解銅）、鋅（鋅卡、威爾鋅）。
+- key: hpa
+  title: 115 年 10 月罕見疾病通報個案統計表
+  publisher: 衛生福利部國民健康署
+  url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531
+  type: government
+  lang: zh-TW
+  published: '2026-11-30'
+  accessed: '2026-12-25'
+  note: 個案數是 2000 年 2 月以來的累計，到 2026-10-31，沒有扣除死亡者
+- key: prime-first
+  title: Prime Medicine Announces First Patient Dosed in Global Phase 1/2 Clinical Trial of PM577a for H1069Q-Mutated Wilson Disease
+  publisher: Prime Medicine（GlobeNewswire，刊於 Finviz）
+  url: https://finviz.com/news/398593/prime-medicine-announces-first-patient-dosed-in-global-phase-12-clinical-trial-of-pm577a-for-h1069q-mutated-wilson-disease
+  type: press-release
+  lang: en
+  published: '2026-10-05'
+  accessed: '2026-12-25'
+- key: prime-q3
+  title: Prime Medicine Reports Third Quarter 2026 Financial Results and Provides Business Updates
+  publisher: Prime Medicine（BioSpace 刊登的新聞稿）
+  url: https://www.biospace.com/press-releases/prime-medicine-reports-third-quarter-2026-financial-results-and-provides-business-updates
+  type: press-release
+  lang: en
+  published: '2026-11-12'
+  accessed: '2026-12-25'
+- key: niddk-sx
+  title: Symptoms & Causes of Wilson Disease
+  publisher: 美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）
+  url: https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/symptoms-causes
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: niddk-tx
+  title: Treatment for Wilson Disease
+  publisher: 美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）
+  url: https://www.niddk.nih.gov/health-information/liver-disease/wilson-disease/treatment
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: tw-wgs-2023
+  title: Complete genomic profiles of 1496 Taiwanese reveal curated medical insights
+  publisher: Journal of Advanced Research（Europe PMC 全文）
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11675050/fullTextXML
+  type: paper
+  lang: en
+  published: '2023-12-29'
+  accessed: '2026-12-25'
+  note: 帶因率 1.98% 出自比較各國帶因率的表格
+- key: prime-ct
+  title: ClinicalTrials.gov：PM577a 用於威爾森氏症（NCT07748403）
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT07748403
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: gc310
+  title: ClinicalTrials.gov：GC310 用於威爾森氏症（NCT07173933）
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT07173933
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-31
+  checkedBy: disease-checker-ff
+  checkedOn: '2026-12-25'
+  notes: "逐句核對來源、罕病通報表與食藥署許可證；先導編輯的進度標為公司公告，停藥風險的說法改得和 NIDDK 一致"

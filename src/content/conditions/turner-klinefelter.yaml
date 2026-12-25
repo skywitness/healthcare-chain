@@ -1,0 +1,233 @@
+kind: disease
+nameZh: 透納氏症與克氏症候群
+nameEn: Turner syndrome and Klinefelter syndrome
+aliases: [透納氏症候群, 特納氏症, '45,X', 柯林菲特氏症, '47,XXY']
+group: genetic-rare
+depth: short
+codes:
+  icd10: [Q96, Q98.0-Q98.4]
+  orpha: [881, 484]
+oneLiner: 性染色體少一條或多一條，多半影響身高、青春期和生育
+summary: 性染色體決定性別發育。女生少了一條 X 染色體的全部或一部分，是透納氏症；男生多了一條 X，是克氏症候群。兩種都不算少見，多半是細胞分裂時的偶然，和父母做了什麼無關。多數人智力在一般範圍。有些人要補充荷爾蒙，並定期追蹤心臟和骨頭。
+mechanism:
+  text: 一般人有兩條性染色體，女生是 XX，男生是 XY。少一條 X 或多一條 X（47,XXY），X 上的基因份量就變了，卵巢或睪丸製造的荷爾蒙偏少，生長和骨骼也受影響。
+  src: [mlc-ts, mlc-ks]
+types:
+- name: 透納氏症
+  nameEn: Turner syndrome
+  text: 只發生在女生。約一半的人每個細胞都少一條 X，其他人是 X 缺一部分，或只有部分細胞改變（鑲嵌型）。
+  src: [mlc-ts]
+- name: 克氏症候群
+  nameEn: Klinefelter syndrome
+  text: 只發生在男生。特徵往往很不明顯，研究者估計最多有六成五的人從來沒有被診斷。
+  src: [mlc-ks]
+causes:
+- text: 絕大多數不是遺傳來的。形成卵子、精子或胚胎早期分裂時，染色體偶然沒有分好。
+  src: [mlc-ts, mlc-ks]
+signs:
+- text: 透納氏症最常見的是個子較矮，約 5 歲起看得出來，青春期常不會自己開始。有些人天生心臟或大血管構造不同，也可能有腎臟或甲狀腺的問題。
+  src: [mlc-ts, nichd-ts]
+- text: 克氏症候群的人通常比家人高一些，睪丸較小、睪固酮偏低，有些人說話或閱讀學得比較慢。很多人到青春期或成年才知道。
+  src: [mlc-ks, nichd-ks]
+detection:
+- text: 抽血做染色體分析就能確診。透納氏症可能在懷孕時的超音波看到心臟或腎臟的變化而發現，也常在童年長得慢時才查出來。
+  src: [nhs-ts, nichd-ks-dx]
+numbers:
+- label: 透納氏症
+  value: 約每 2,000 名女嬰有 1 人
+  asOf: 2026
+  src: mlc-ts
+  basis: official
+  note: 全球估計
+- label: 克氏症候群
+  value: 約每 650 名男嬰有 1 人
+  asOf: 2026
+  src: mlc-ks
+  basis: official
+  note: 最常見的性染色體變化
+- label: 台灣透納氏症者有心血管構造異常的比例
+  value: 27.6%
+  asOf: 2018-12
+  src: tw-heart
+  basis: study
+  note: 105 人的研究中有 29 人
+care:
+- when: 透納氏症
+  text: 追蹤身高、心臟、血壓和甲狀腺，青春期前後決定何時補充雌激素。診斷時心臟沒有異常也要定期檢查，因為主動脈可能慢慢變寬。
+  src: [ts-guide, tw-heart, nichd-ts]
+- when: 克氏症候群
+  text: 語言和學習的協助早點開始比較好，不過任何年紀都能受益。青春期後視需要補充睪固酮，並留意骨質、血糖和血脂。
+  src: [nichd-ks-tx, mlc-ks]
+treatments:
+- kind: hormone
+  title: 生長激素與雌激素
+  text: 用於透納氏症，前者幫助長高，後者帶動青春期、保護骨頭和子宮。瑞典追蹤 583 位小時候用過生長激素的人，平均 20 年，惡性腫瘤整體沒有比一般人多，但腸胃道的惡性腫瘤和幾種良性腫瘤較多；風險高低和用藥多久、多少無關。
+  src: [nhs-ts, swe-2026]
+- kind: hormone
+  title: 睪固酮
+  text: 用於克氏症候群裡睪固酮偏低的人，幫助肌肉、骨質、體毛和專注力，不能恢復生育力。
+  src: [nichd-ks-tx]
+- kind: other
+  title: 生育的選擇
+  text: 透納氏症的人可以考慮用捐贈的卵子做試管嬰兒。克氏症候群可以用顯微手術從睪丸找精子，英國一間醫院 42 人中有 10 人找到。
+  src: [nhs-ts, ks-tese]
+taiwan:
+- text: 健保給付透納氏症女童的生長激素，條件包括滿 6 歲、身高低於第 3 百分位、一年長不到 4 公分、骨齡 14 歲以下，要事前審查。台灣三間醫學中心 107 人的資料中，平均 11 歲開始治療，成年身高約 148 到 149 公分。
+  src: [nhi-gh, tw-gh]
+research:
+- title: 一週一次的生長激素
+  stage: phase3
+  text: 每天打針不容易堅持。49 名透納氏症女童的二期試驗中，每週一次的 lonapegsomatropin 用一年後，一年約長 9.05 公分，每天打的是 9.04 公分，副作用相近。三期試驗正在收人，這種藥在台灣查不到許可證。
+  src: [insights, insights3, tfda]
+- title: 克氏症候群的青少年要不要先存精子
+  stage: clinical
+  text: 丹麥 48 名 21 歲以前留過精液檢體的人，7 人找得到精子。抽血數值預測不了誰會有，研究者認為諮詢要符合年紀，也要說清楚機會有限。
+  src: [ks-dk]
+genes:
+- symbol: SHOX
+  text: 在 X 染色體上，和骨骼生長有關。少一份可能是透納氏症個子較矮的原因。
+  src: [mlc-ts]
+trials:
+  cond: '"Turner Syndrome" OR "Klinefelter Syndrome"'
+related: [growth-hormone-deficiency, premature-ovarian-insufficiency, male-hypogonadism, infertility, congenital-heart-disease]
+glossary: [hormone, gene, dna, control-group]
+plates: [chromosome-map]
+sources:
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: 依成分英文名查有效許可證；lonapegsomatropin 查無資料。
+- key: nhi-gh
+  title: 藥品給付規定 5.4.1.1 生長激素（健保署 2026-11-23 版）
+  publisher: 健保署條文，成大醫院血液科網站逐字轉載
+  url: https://nhi.hematology.tw/d/5.4.1.1
+  type: law
+  lang: zh-TW
+  published: '2026-11-23'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。
+- key: mlc-ts
+  title: Turner syndrome
+  publisher: MedlinePlus Genetics
+  url: https://medlineplus.gov/genetics/condition/turner-syndrome/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: mlc-ks
+  title: Klinefelter syndrome
+  publisher: MedlinePlus Genetics
+  url: https://medlineplus.gov/genetics/condition/klinefelter-syndrome/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: nichd-ts
+  title: What are the symptoms of Turner syndrome?
+  publisher: 美國國家兒童健康與人類發展研究所（NICHD）
+  url: https://www.nichd.nih.gov/health/topics/turner/conditioninfo/symptoms
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: nichd-ks
+  title: What are common symptoms of Klinefelter syndrome (KS)?
+  publisher: 美國國家兒童健康與人類發展研究所（NICHD）
+  url: https://www.nichd.nih.gov/health/topics/klinefelter/conditioninfo/symptoms
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: nichd-ks-dx
+  title: How do health care providers diagnose Klinefelter syndrome (KS)?
+  publisher: 美國國家兒童健康與人類發展研究所（NICHD）
+  url: https://www.nichd.nih.gov/health/topics/klinefelter/conditioninfo/diagnosed
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: nichd-ks-tx
+  title: What are the treatments for symptoms in Klinefelter syndrome (KS)?
+  publisher: 美國國家兒童健康與人類發展研究所（NICHD）
+  url: https://www.nichd.nih.gov/health/topics/klinefelter/conditioninfo/treatments
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: nhs-ts
+  title: Turner syndrome
+  publisher: 英國國民保健署（NHS）
+  url: https://www.nhs.uk/conditions/turner-syndrome/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: ts-guide
+  title: Clinical practice guidelines for the care of girls and women with Turner syndrome
+  publisher: European Journal of Endocrinology（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/38748847/
+  type: paper
+  lang: en
+  published: '2024-06-05'
+  accessed: '2026-12-25'
+- key: tw-heart
+  title: 'Association between cardiovascular anomalies and karyotypes in Turner syndrome patients in Taiwan: A local cohort study'
+  publisher: Pediatrics and Neonatology（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/31672476/
+  type: paper
+  lang: en
+  published: '2019-10-11'
+  accessed: '2026-12-25'
+- key: tw-gh
+  title: 'Growth hormone therapy and chromosomal mosaicism in turner syndrome: 25 years of growth outcomes in Taiwan'
+  publisher: Frontiers in Endocrinology（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/41195213/
+  type: paper
+  lang: en
+  published: '2025-10-21'
+  accessed: '2026-12-25'
+- key: swe-2026
+  title: Long-term risk of neoplasms after childhood growth hormone therapy in patients with Turner syndrome
+  publisher: European Journal of Endocrinology（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/43056224/
+  type: paper
+  lang: en
+  published: '2026-11-13'
+  accessed: '2026-12-25'
+- key: ks-tese
+  title: Surgical sperm retrieval outcomes in Klinefelter syndrome with and without hormone stimulation
+  publisher: Asian Journal of Andrology（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/43188719/
+  type: paper
+  lang: en
+  published: '2026-12-15'
+  accessed: '2026-12-25'
+- key: insights
+  title: 'Efficacy and Safety of Lonapegsomatropin in Children With Turner Syndrome: 52-Week Results From the New InsiGHTS Trial'
+  publisher: Journal of Clinical Endocrinology & Metabolism（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/42929032/
+  type: paper
+  lang: en
+  published: '2026-10-26'
+  accessed: '2026-12-25'
+- key: insights3
+  title: ClinicalTrials.gov：每週一次與每日生長激素比較的三期試驗（NCT07221851）
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT07221851
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: ks-dk
+  title: 'Prevalence of Spermatozoa in the Ejaculate of Adolescents With Klinefelter Syndrome: Implications for Fertility Counseling'
+  publisher: Andrology（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/42670830/
+  type: paper
+  lang: en
+  published: '2026-08-31'
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-31
+  checkedBy: disease-checker-ff
+  checkedOn: '2026-12-25'
+  notes: "逐句核對來源與健保條文；補上瑞典研究裡腸胃道惡性腫瘤較多、週製劑台灣無許可證，修正睪固酮的作用"

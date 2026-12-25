@@ -1,0 +1,184 @@
+kind: disease
+nameZh: 軟骨發育不全症
+nameEn: Achondroplasia
+aliases: [軟骨發育不全, ACH]
+group: genetic-rare
+depth: short
+codes:
+  icd10: [Q77.4]
+  orpha: [15]
+spot: m-full-bones
+oneLiner: 一個基因的煞車踩太緊，手腳的長骨長得比較短
+summary: 軟骨發育不全症是短肢型身材矮小最常見的原因。FGFR3 基因的一個改變，讓骨頭長長的訊號被壓住，手腳較短、頭較大。智力和壽命通常接近一般人。八成的人父母都是一般身高。照護重點是小時候留意呼吸和頸部神經受壓，長大後留意脊椎。也有促進生長的藥，用不用由家庭和醫療團隊討論。
+mechanism:
+  text: 手腳變長，靠的是骨頭兩端的軟骨先長大、再變成硬骨。FGFR3 平常是這個過程的煞車。軟骨發育不全症的人，煞車一直踩著，軟骨變成骨頭的速度慢下來，長骨就比較短。
+  src: [mlc-ach]
+causes:
+- text: 只要一份 FGFR3 有變化就會出現。約八成是新發生的變化，父母身高一般。本人和一般身高的伴侶生孩子，每一胎有一半機會有軟骨發育不全症。
+  src: [gr-ach]
+signs:
+- text: 上臂和大腿較短、頭較大、額頭較突出，腰椎前凸，小腿可能外彎。寶寶肌肉較軟，坐和走會晚一些。中耳炎也比較常見。
+  src: [gr-ach, mlc-ach]
+- text: 嬰幼兒期要留意睡覺時呼吸暫停，這可能是頭頸交接處的神經受到壓迫。成年後可能因為脊椎管狹窄而腿麻、走不遠。
+  src: [mlc-ach, gr-ach]
+detection:
+- text: 多數人從外觀和 X 光就能診斷，不確定時驗 FGFR3 基因。考慮用促進生長的藥之前，也會先做基因檢測確認。
+  src: [gr-ach, nhi-vos]
+numbers:
+- label: 台灣累計通報人數
+  value: 449 人
+  asOf: 2026-10
+  src: hpa
+  basis: official
+  note: 國健署罕見疾病通報的歷年累計，包含已過世的人
+- label: 全球估計
+  value: 約每 1.5 萬到 4 萬名新生兒有 1 人
+  asOf: 2026
+  src: mlc-ach
+  basis: official
+care:
+- when: 嬰幼兒與兒童
+  text: 用專屬的生長曲線追蹤身高和頭圍，檢查神經、睡眠呼吸和聽力。神經受壓時可能需要開刀減壓，中耳炎可以裝通氣管。
+  src: [gr-ach]
+- when: 成人
+  text: 每三到五年回診。脊椎管狹窄有症狀時可以開刀。學校和職場的環境調整，能讓日常活動更方便。
+  src: [gr-ach]
+- when: 考慮促進生長的藥
+  text: 支持的人看重生活品質和獨立活動，有疑慮的人擔心把人的差異當成病。藥目前主要證明的是長高速度，對健康和生活的長期影響還要追蹤。
+  src: [ethics, voso-lancet]
+treatments:
+- kind: targeted
+  title: vosoritide（扶佐高）
+  text: 皮下注射的藥，幫忙鬆開 FGFR3 的煞車，用在生長板還沒閉合的時候。121 名 5 到 17 歲孩子的試驗中，用一年後每年比安慰劑組多長 1.57 公分，兩組的副作用比例相近。能不能增加成年後的身高、長期用有沒有壞處，發表時都還不知道。
+  src: [voso-lancet, gr-ach]
+- kind: surgery
+  title: 處理併發症的手術
+  text: 包括頭頸交接處減壓、扁桃腺與腺樣體切除、矯正小腿彎曲和脊椎手術。也有人選擇肢體延長手術。
+  src: [gr-ach]
+taiwan:
+- text: 扶佐高 2024 年 2 月取得台灣許可證，健保 2025 年 5 月起給付。條件是 2 歲以上、生長板還沒閉合、通過罕見疾病通報、驗到 FGFR3 變化，而且身高低於第 3 百分位，要事前審查。
+  src: [tfda, nhi-vos]
+research:
+- title: 一週打一次的藥
+  stage: new
+  text: navepegritide（Yuviwel）作用和 vosoritide 類似，美國 2026 年 2 月加速核准用於 2 歲以上、生長板未閉合的孩子。84 名 2 到 11 歲孩子的試驗中，一年後每年比安慰劑組多長 1.49 公分，沒有和藥有關的嚴重不良事件；仿單提醒可能血壓偏低。核准依據是長高速度，還要後續試驗證實好處。台灣未核准。
+  src: [yuviwel, yuviwel-appr, approach, tfda]
+- title: 口服藥送審中
+  stage: review
+  text: infigratinib 直接壓低 FGFR3 的訊號。114 名 3 到 17 歲孩子的三期試驗中，口服一年後，每年比安慰劑組多長 1.74 公分，身體比例沒有明顯改變。據公司公告，美國 FDA 正在優先審查，目標日期是 2027 年 2 月 4 日。
+  src: [propel3, bbio]
+genes:
+- symbol: FGFR3
+  text: 骨頭生長的煞車。改變後一直啟動，長骨長得慢。
+  src: [mlc-ach]
+trials:
+  cond: '"Achondroplasia"'
+companies: [biomarin]
+related: [osteogenesis-imperfecta, growth-hormone-deficiency, spinal-stenosis, sleep-apnea, hydrocephalus, otitis-media]
+glossary: [gene, peptide, accelerated-approval, placebo, priority-review]
+plates: [inheritance]
+sources:
+- key: hpa
+  title: 115 年 10 月罕見疾病通報個案統計表
+  publisher: 衛生福利部國民健康署
+  url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531
+  type: government
+  lang: zh-TW
+  published: '2026-11-30'
+  accessed: '2026-12-25'
+  note: 個案數是 2000 年 2 月以來的累計，到 2026-10-31，沒有扣除死亡者
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: 在適應症欄查「成骨不全」，沒有結果；setrusumab 查無資料。
+- key: mlc-ach
+  title: Achondroplasia
+  publisher: MedlinePlus Genetics
+  url: https://medlineplus.gov/genetics/condition/achondroplasia/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: gr-ach
+  title: Achondroplasia（GeneReviews 摘要）
+  publisher: 華盛頓大學 GeneReviews（PubMed 收錄）
+  url: https://pubmed.ncbi.nlm.nih.gov/20301331/
+  type: paper
+  lang: en
+  accessed: '2026-12-25'
+- key: nhi-vos
+  title: 藥品給付規定 5.5.8 Vosoritide（114/5/1）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/5.5.8
+  type: law
+  lang: zh-TW
+  published: '2025-05-01'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文
+- key: voso-lancet
+  title: 'Once-daily, subcutaneous vosoritide therapy in children with achondroplasia: a randomised, double-blind, phase 3, placebo-controlled, multicentre trial'
+  publisher: The Lancet（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/32891212/
+  type: paper
+  lang: en
+  published: '2020-09-05'
+  accessed: '2026-12-25'
+- key: yuviwel
+  title: openFDA：Yuviwel（navepegritide）美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.generic_name:navepegritide&limit=2
+  type: regulator
+  lang: en
+  published: '2026-03-25'
+  accessed: '2026-12-25'
+- key: yuviwel-appr
+  title: openFDA：Yuviwel 核准紀錄（NDA219164）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22YUVIWEL%22&limit=2
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: approach
+  title: 'Once-Weekly Navepegritide in Children With Achondroplasia: The APPROACH Randomized Clinical Trial'
+  publisher: JAMA Pediatrics（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/41247754/
+  type: paper
+  lang: en
+  published: '2026-01-01'
+  accessed: '2026-12-25'
+- key: propel3
+  title: Phase 3 Trial of Oral Infigratinib in Children with Achondroplasia
+  publisher: New England Journal of Medicine（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/42370681/
+  type: paper
+  lang: en
+  published: '2026-06-28'
+  accessed: '2026-12-25'
+- key: bbio
+  title: BridgeBio Announces FDA Acceptance and Priority Review of NDA for Oral Infigratinib for Children with Achondroplasia
+  publisher: BridgeBio（刊於 Finviz）
+  url: https://finviz.com/news/399114/bridgebio-announces-fda-acceptance-and-priority-review-of-nda-for-oral-infigratinib-for-children-with-achondroplasia
+  type: press-release
+  lang: en
+  published: '2026-10-06'
+  accessed: '2026-12-25'
+- key: ethics
+  title: The Ethics of Growth-Promoting Pharmaceuticals for Achondroplasia
+  publisher: The American Journal of Bioethics（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/42714340/
+  type: paper
+  lang: en
+  published: '2026-09-09'
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-31
+  checkedBy: disease-checker-ff
+  checkedOn: '2026-12-25'
+  notes: "逐句核對來源、openFDA 仿單與核准紀錄、食藥署許可證與健保條文；寫明 Yuviwel 加速核准的依據與血壓提醒，infigratinib 審查日期標為公司公告"

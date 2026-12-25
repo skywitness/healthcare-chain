@@ -1,0 +1,175 @@
+kind: disease
+nameZh: 先天結締組織異常（埃勒斯－當洛斯症候群）
+nameEn: Ehlers-Danlos syndromes
+aliases: [鬆皮症, 皮膚彈力過度症, 先天結締組織異常, EDS]
+group: genetic-rare
+depth: short
+codes:
+  icd10: [Q79.6]
+  orpha: [98249]
+spot: m-full-knee
+picture: knee
+oneLiner: 膠原蛋白出問題，關節太鬆、皮膚太脆，少數類型會傷血管
+summary: 埃勒斯－當洛斯症候群是一群遺傳病，膠原蛋白做得不好，關節容易脫位、皮膚容易破。2017 年的國際分類有 13 型。最常見的關節過動型會長期疼痛和疲倦；血管型很少見，動脈和腸子可能突然破裂。台灣公告為罕見疾病的，是血管型（第四型）。
+mechanism:
+  text: 膠原蛋白是把皮膚、韌帶、血管和內臟撐住的纖維。做膠原蛋白或把它加工的基因出錯，纖維就編得鬆或太脆，組織一拉就變形，也容易裂開。關節過動型至今還找不到是哪個基因。
+  src: [mlc-eds, gr-heds]
+types:
+- name: 關節過動型
+  text: 最常見。關節反覆脫位或扭傷、慢性疼痛、疲倦，也常有腸胃不適。
+  src: [gr-heds, mlc-eds]
+- name: 典型
+  text: 皮膚柔軟有彈性但很脆弱，傷口癒合後留下又寬又薄的疤。
+  src: [mlc-eds]
+- name: 血管型（第四型）
+  text: 皮膚薄到看得見血管，容易瘀青。動脈、腸子或懷孕時的子宮可能破裂。
+  src: [gr-veds]
+causes:
+- text: 多數類型只要一份基因有變化就會發病，每個孩子有一半的機會遺傳到。血管型有一半的人是家裡第一個。有些罕見類型要兩份都出錯。
+  src: [gr-veds, mlc-eds]
+signs:
+- text: 常見的有關節特別鬆、容易脫位，皮膚可以拉得很長，容易瘀青、留下較寬的疤，還有長期疼痛。每個人輕重不同。
+  src: [mlc-eds, gr-heds, nhs-eds]
+- text: 確診血管型的人，突然出現原因不明的劇痛，要立刻就醫，並告訴醫護人員自己的診斷。
+  src: [gr-veds]
+detection:
+- text: 多數類型可以用基因檢測確診，血管型要驗到 COL3A1 的變化。關節過動型沒有可以驗的基因，靠關節檢查、皮膚表現和家族史判斷。
+  src: [gr-veds, gr-heds]
+numbers:
+- label: 全球盛行率（各型合計）
+  value: 至少每 5,000 人有 1 人
+  asOf: 2026
+  src: mlc-eds
+  basis: official
+- label: 台灣累計通報的血管型病人
+  value: 28 人
+  asOf: 2026-10
+  src: hpa
+  basis: official
+  note: 國健署罕見疾病通報的歷年累計，只列第四型，包含已過世的人
+care:
+- when: 關節過動型
+  text: 以運動訓練加強肌肉和關節穩定，配合護具、職能治療和疼痛管理。避免高衝擊的動作。
+  src: [gr-heds, nhs-eds]
+- when: 血管型
+  text: 隨身帶著診斷證明，定期量血壓和檢查動脈。避開碰撞和負重運動，沒有急需的手術、血管攝影和大腸鏡也盡量不做。懷孕風險高，要事先和團隊討論。
+  src: [gr-veds]
+treatments:
+- kind: lifestyle
+  title: 物理治療與職能治療
+  text: 慢慢練出核心和四肢的力量，學會保護關節的動作，減少脫位和疼痛。
+  src: [gr-heds, nhs-eds]
+- kind: drug
+  title: 血管型的降血壓藥
+  text: celiprolol 是一種 β 阻斷劑。歐洲 53 人的隨機試驗平均追蹤將近四年，用藥組 20% 發生動脈破裂或剝離，沒用藥的 50%，副作用是疲倦。這項試驗沒有用安慰劑，又提前結束，53 人裡只有 33 人驗到 COL3A1 變化。台灣的許可證資料裡查不到這個藥。
+  src: [bbest, tfda]
+taiwan:
+- text: 國健署的罕見疾病名單只列「先天結締組織異常第四型」，也就是血管型。常見的關節過動型不在內，沒有全國病人數。
+  src: [hpa]
+research:
+- title: 兩種血管藥一起用
+  stage: phase3
+  text: 已經在用 celiprolol 的血管型病人，再加上另一種降血壓藥 irbesartan 或安慰劑。57 人用了兩年，發生動脈事件或影像看到病變惡化的比例是 27.6%，安慰劑組 53.6%。主要副作用是血壓太低。人數少，結果 2025 年公布。
+  src: [arcade]
+- title: 重新訂關節過動型的診斷標準
+  stage: clinical
+  text: 2026 年 12 月，八個中心公布 326 人的比較，找出七類能和一般慢性疼痛區分的特徵，包括脫位、皮膚、口腔牙齒和家族史。這些特徵還要再驗證，才能寫成新的標準。
+  src: [heds-domains]
+genes:
+- symbol: COL3A1
+  text: 做出血管和內臟的第三型膠原蛋白，變化會造成血管型。
+  src: [gr-veds, mlc-eds]
+- symbol: COL1A1
+  text: 只造成少數罕見類型，其中一種會提高大血管破裂的風險。
+  src: [ml-col1a1]
+trials:
+  cond: '"Ehlers-Danlos Syndrome"'
+related: [marfan-syndrome, osteogenesis-imperfecta, aortic-aneurysm-dissection, pneumothorax, tmd]
+glossary: [protein, gene, randomization, placebo]
+sources:
+- key: ml-col1a1
+  title: COL1A1 gene
+  publisher: 美國國家醫學圖書館（MedlinePlus Genetics）
+  url: https://medlineplus.gov/genetics/gene/col1a1/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: 在適應症欄查「成骨不全」，沒有結果；setrusumab 查無資料。
+- key: hpa
+  title: 115 年 10 月罕見疾病通報個案統計表
+  publisher: 衛生福利部國民健康署
+  url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531
+  type: government
+  lang: zh-TW
+  published: '2026-11-30'
+  accessed: '2026-12-25'
+  note: 個案數是 2000 年 2 月以來的累計，到 2026-10-31，沒有扣除死亡者
+- key: mlc-eds
+  title: Ehlers-Danlos syndrome
+  publisher: MedlinePlus Genetics
+  url: https://medlineplus.gov/genetics/condition/ehlers-danlos-syndrome/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: gr-veds
+  title: Vascular Ehlers-Danlos Syndrome（GeneReviews 摘要）
+  publisher: 華盛頓大學 GeneReviews（PubMed 收錄）
+  url: https://pubmed.ncbi.nlm.nih.gov/20301667/
+  type: paper
+  lang: en
+  accessed: '2026-12-25'
+- key: gr-heds
+  title: Hypermobile Ehlers-Danlos Syndrome（GeneReviews 摘要）
+  publisher: 華盛頓大學 GeneReviews（PubMed 收錄）
+  url: https://pubmed.ncbi.nlm.nih.gov/20301456/
+  type: paper
+  lang: en
+  accessed: '2026-12-25'
+- key: nhs-eds
+  title: Ehlers-Danlos syndromes (EDS)
+  publisher: 英國國民保健署（NHS）
+  url: https://www.nhs.uk/conditions/ehlers-danlos-syndromes/
+  type: government
+  lang: en
+  published: '2026-11-05'
+  accessed: '2026-12-25'
+- key: bbest
+  title: Effect of celiprolol on prevention of cardiovascular events in vascular Ehlers-Danlos syndrome
+  publisher: The Lancet（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/20825986/
+  type: paper
+  lang: en
+  published: '2010-10-30'
+  accessed: '2026-12-25'
+- key: arcade
+  title: Efficacy of Irbesartan in Celiprolol-Treated Patients With Vascular Ehlers-Danlos Syndrome
+  publisher: Circulation（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/39906986/
+  type: paper
+  lang: en
+  published: '2025-03-11'
+  accessed: '2026-12-25'
+- key: heds-domains
+  title: 'Derivation of Clinical Phenotypic Domains in Hypermobile Ehlers-Danlos Syndrome and Hypermobility Spectrum Disorders: A Multicenter Case-Control Study to Inform Future Diagnostic Criteria'
+  publisher: American Journal of Medical Genetics Part C（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/43149504/
+  type: paper
+  lang: en
+  published: '2026-12-07'
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-31
+  checkedBy: disease-checker-ff
+  checkedOn: '2026-12-25'
+  notes: "逐句核對來源、罕病通報表與食藥署許可證；補上 celiprolol 試驗沒有安慰劑、提前結束且只有 33 人驗到基因變化"

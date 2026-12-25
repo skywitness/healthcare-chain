@@ -1,0 +1,222 @@
+kind: disease
+nameZh: 神經纖維瘤病
+nameEn: Neurofibromatosis
+aliases: [神經纖維瘤, 多發性神經纖維瘤, NF1, NF2 相關神經鞘瘤病, 神經鞘瘤病]
+group: genetic-rare
+depth: short
+codes:
+  icd10: [Q85.0]
+  orpha: [636, 637]
+spot: m-full-nerves
+oneLiner: 細胞少了生長的煞車，沿著神經長出多半是良性的腫瘤
+summary: 神經纖維瘤病其實是幾種不同的遺傳病。第一型最常見，約每 3,000 到 4,000 人有 1 人，特徵是皮膚的咖啡牛奶斑和神經纖維瘤。過去的第二型現在改稱 NF2 相關神經鞘瘤病，主要影響聽力和平衡。腫瘤多半是良性，但會壓迫神經，少數會惡化。
+mechanism:
+  text: NF1 和 NF2 都是抑癌基因，平常幫細胞的生長踩煞車。天生少了一份，等到包著神經的許旺細胞裡另一份也壞掉，細胞就停不下來，長成腫瘤。NF1 管的是叫 RAS 的生長訊號，現在的藥擋的是它下游的 MEK 蛋白。
+  src: [ml-nf1, mlc-nf2, komet]
+types:
+- name: 第一型（NF1）
+  text: 皮膚有多處咖啡牛奶斑、腋下或鼠蹊雀斑和皮膚神經纖維瘤，約一半的人體內有沿著神經擴散的叢狀神經纖維瘤。
+  src: [gr-nf1]
+- name: NF2 相關神經鞘瘤病
+  text: 舊稱第二型。平均 18 到 24 歲發病，30 歲前幾乎都會兩耳長出聽神經瘤，也可能長腦膜瘤和脊髓腫瘤。
+  src: [gr-nf2]
+causes:
+- text: 兩種都只要一份基因有變化就會發病，約一半的病人是家裡第一個。每個孩子有一半的機會遺傳到。
+  src: [gr-nf1, gr-nf2]
+signs:
+- text: 第一型多半從小就看得到咖啡牛奶斑，也可能有學習困難、脊椎側彎和視神經腫瘤。同一家人輕重也可能差很多。
+  src: [gr-nf1, ml-nf1]
+- text: NF2 相關的常先出現聽力變差、耳鳴和走路不穩；孩子可能先出現單側顏面無力或手腳無力。
+  src: [gr-nf2]
+detection:
+- text: 第一型多半看皮膚和眼睛的特徵就能診斷，孩子還小、特徵不夠時可以驗基因。NF2 相關的要靠腦部磁振造影和基因檢測。
+  src: [gr-nf1, gr-nf2]
+numbers:
+- label: 第一型的全球估計
+  value: 約每 3,000 到 4,000 人有 1 人
+  asOf: 2026
+  src: mc-nf1
+  basis: official
+- label: 台灣累計通報的 NF2 相關病人
+  value: 116 人
+  asOf: 2026-10
+  src: hpa
+  basis: official
+  note: 國健署罕見疾病通報的歷年累計，包含已過世的人；第一型不在通報名單內
+care:
+- when: 第一型
+  text: 每年檢查皮膚、血壓、脊椎和發展，兒童每年看眼科。叢狀神經纖維瘤在青春期到成年可能轉成惡性，要持續追蹤。
+  src: [gr-nf1, nf1-tw]
+- when: NF2 相關
+  text: 從 10 到 12 歲起每年做腦部磁振造影和聽力檢查。治療以手術為主，兒童盡量避免放射治療。
+  src: [gr-nf2]
+treatments:
+- kind: surgery
+  title: 手術
+  text: 切除造成疼痛、壓迫或外觀困擾的腫瘤。叢狀神經纖維瘤和神經纏在一起，開刀容易傷到神經。
+  src: [gr-nf1, gr-nf2]
+- kind: targeted
+  title: MEK 抑制劑
+  text: 用於第一型有症狀又不能開刀的叢狀神經纖維瘤。145 名成人的三期試驗中，selumetinib 組在第 16 個療程週期前有 20% 的人腫瘤明顯縮小，安慰劑組 5%；疼痛和生活品質的差別沒有達到統計顯著。常見副作用是皮疹和腹瀉。台灣核准用於 3 歲以上。
+  src: [komet, label-kos, tfda]
+- kind: targeted
+  title: bevacizumab
+  text: 用在 NF2 相關、長得快的聽神經瘤，有些人聽力改善。證據多半來自沒有對照組的小型研究，台灣的許可證沒有這個用途。
+  src: [gr-nf2, nf2-review, tfda]
+taiwan:
+- text: 健保 2025 年 2 月起給付 selumetinib，對象是 3 歲以上、未滿 18 歲，叢狀神經纖維瘤無法切除而且症狀嚴重的第一型病人，要事前審查。成人不在給付範圍。
+  src: [nhi]
+research:
+- title: 成人也能用的標靶藥
+  stage: new
+  text: 美國 2025 年 2 月核准 mirdametinib 用於 2 歲以上，11 月又把 selumetinib 擴大到成人；兩者都限有症狀、不能完全切除的叢狀神經纖維瘤。mirdametinib 台灣未核准。另一項二期試驗在看，腫瘤長在危險部位但還沒有症狀的孩子，提早用藥能不能避免失明或神經受損。
+  src: [fda-onc, selu-early, tfda]
+- title: NF2 相關的第一批標靶試驗
+  stage: phase2
+  text: 40 名腫瘤還在長的病人使用 brigatinib，約 10 個月後，一成的主要腫瘤明顯縮小，能評估的耳朵有 35% 聽力改善。沒有對照組。這個試驗平台繼續測試別的藥，到 2026 年仍沒有專為這個病核准的藥。
+  src: [brigatinib, intuitt, nf2-review]
+genes:
+- symbol: NF1
+  text: 替 RAS 生長訊號關燈，失去作用就造成第一型。
+  src: [ml-nf1]
+- symbol: NF2
+  text: 做出叫 merlin 的蛋白質，防止許旺細胞長得太多。
+  src: [mlc-nf2]
+trials:
+  cond: '"Neurofibromatosis"'
+companies: [astrazeneca, merck-kgaa]
+related: [soft-tissue-sarcoma, low-grade-glioma, meningioma, hearing-loss, tuberous-sclerosis]
+glossary: [gene, targeted-therapy, kinase-inhibitor, placebo, control-group]
+plates: [inheritance]
+sources:
+- key: ml-nf1
+  title: MedlinePlus Genetics：NF1 基因
+  publisher: 美國國家醫學圖書館（NLM）
+  url: https://medlineplus.gov/genetics/gene/nf1/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: gr-nf1
+  title: GeneReviews：Neurofibromatosis 1（摘要）
+  publisher: GeneReviews（Europe PMC 收錄）
+  url: https://europepmc.org/article/MED/20301288
+  type: paper
+  lang: en
+  published: '2025-04-03'
+  accessed: '2026-12-25'
+- key: mc-nf1
+  title: MedlinePlus Genetics：Neurofibromatosis type 1
+  publisher: 美國國家醫學圖書館（NLM）
+  url: https://medlineplus.gov/genetics/condition/neurofibromatosis-type-1/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: nf1-tw
+  title: A consensus on the diagnosis and management of neurofibromatosis type 1 in Taiwan
+  publisher: Journal of the Formosan Medical Association
+  url: https://europepmc.org/article/MED/40849244
+  type: paper
+  lang: en
+  published: '2025-08-22'
+  accessed: '2026-12-25'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  accessed: '2026-12-25'
+  note: 以成分英文名查詢，資料下載於 2026-12-22
+- key: komet
+  title: Efficacy and safety of selumetinib in adults with NF1 and symptomatic, inoperable plexiform neurofibromas (KOMET)
+  publisher: The Lancet
+  url: https://europepmc.org/article/MED/40473450
+  type: paper
+  lang: en
+  published: '2025-06-02'
+  accessed: '2026-12-25'
+- key: label-kos
+  title: openFDA：Koselugo（selumetinib） 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22KOSELUGO%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: fda-onc
+  title: Oncology / Hematologic Malignancies Approval Notifications
+  publisher: 美國食品藥物管理局（FDA）
+  url: https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancer-hematologic-malignancies-approval-notifications
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: nhi
+  title: 藥品給付規定 9.116 Selumetinib（114/2/1）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/9.116
+  type: law
+  lang: zh-TW
+  published: '2025-02-01'
+  accessed: '2026-12-25'
+  note: 只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明
+- key: hpa
+  title: 115 年 10 月罕見疾病通報個案統計表
+  publisher: 衛生福利部國民健康署
+  url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531
+  type: government
+  lang: zh-TW
+  published: '2026-11-30'
+  accessed: '2026-12-25'
+  note: 個案數是 2000 年 2 月以來的累計，到 2026-10-31，沒有扣除死亡者
+- key: brigatinib
+  title: Brigatinib in NF2-Related Schwannomatosis with Progressive Tumors
+  publisher: New England Journal of Medicine
+  url: https://pubmed.ncbi.nlm.nih.gov/38904277/
+  type: paper
+  lang: en
+  published: '2024-06-27'
+  accessed: '2026-12-25'
+  note: 以 NCBI E-utilities 讀取摘要
+- key: mlc-nf2
+  title: Neurofibromatosis type 2
+  publisher: MedlinePlus Genetics
+  url: https://medlineplus.gov/genetics/condition/neurofibromatosis-type-2/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: gr-nf2
+  title: NF2-Related Schwannomatosis（GeneReviews 摘要）
+  publisher: 華盛頓大學 GeneReviews（PubMed 收錄）
+  url: https://pubmed.ncbi.nlm.nih.gov/20301380/
+  type: paper
+  lang: en
+  accessed: '2026-12-25'
+- key: nf2-review
+  title: 'Medical Therapy for NF2-related Schwannomatosis: A Systematic Review of Current Evidence'
+  publisher: Otology & Neurotology（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/42276040/
+  type: paper
+  lang: en
+  published: '2026-06-11'
+  accessed: '2026-12-25'
+- key: selu-early
+  title: ClinicalTrials.gov：selumetinib 用於還沒有症狀的叢狀神經纖維瘤（NCT06188741）
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT06188741
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: intuitt
+  title: ClinicalTrials.gov：INTUITT-NF2（NCT04374305）
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT04374305
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-31
+  checkedBy: disease-checker-ff
+  checkedOn: '2026-12-25'
+  notes: "逐句核對來源、FDA 核准清單、食藥署許可證與健保條文；補上三期試驗的疼痛與生活品質無顯著差別、mirdametinib 適用條件與台灣未核准"

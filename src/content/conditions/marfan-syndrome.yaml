@@ -1,0 +1,173 @@
+kind: disease
+nameZh: 馬凡氏症候群
+nameEn: Marfan syndrome
+aliases: [馬凡症候群, 馬方氏症候群, MFS]
+group: genetic-rare
+depth: short
+codes:
+  icd10: [Q87.4]
+  orpha: [558]
+spot: m-torso-heart
+picture: heart
+oneLiner: 結締組織少了彈性，骨頭長得長，主動脈容易慢慢變寬
+summary: 馬凡氏症候群是結締組織的遺傳病，影響骨骼、眼睛和心血管。很多人又高又瘦、手指細長，也常近視。最需要留意的是主動脈根部慢慢變寬，嚴重時會突然撕裂。定期做心臟超音波，用藥減慢變寬，在撕裂以前先開刀，壽命可以接近一般人。
+mechanism:
+  text: FBN1 基因做出的原纖維蛋白-1，是血管、韌帶和眼睛細線的鷹架，也負責把生長訊號 TGF-β 鎖住。一份基因有變化，鷹架不夠結實，生長訊號又放得太多，組織容易鬆，骨頭長得太長，主動脈根部慢慢撐大。
+  src: [ml-fbn1, mlc-marfan]
+causes:
+- text: 只要一份 FBN1 有變化就會發病，每個孩子有一半的機會遺傳到。大約四分之一的人是家裡第一個，父母都沒有這個變化。
+  src: [gr-marfan]
+signs:
+- text: 常見的有身材高瘦、手臂張開比身高還長、手指細長、關節鬆、胸骨凹陷或突出、脊椎側彎。超過一半的人近視，約六成水晶體移位。輕重差很多，同一家人也可能不同。
+  src: [mlc-marfan, gr-marfan]
+- text: 胸口或上背突然劇痛，可能是主動脈撕裂，要立刻送急診。
+  src: [nhlbi-aa-sym, gr-marfan]
+detection:
+- text: 要把心臟超音波、眼科檢查、身體特徵和家族史合起來判斷。家裡沒有人確診過時，要有已知會致病的 FBN1 變化，再加上主動脈根部擴大或水晶體移位，才算確診。
+  src: [gr-marfan]
+numbers:
+- label: 台灣的盛行率
+  value: 每 10 萬人 10.2 人
+  asOf: 2012
+  src: tw-nhird
+  basis: study
+  note: 2000 到 2012 年健保資料，共 2,329 人
+- label: 台灣病人發生主動脈剝離的比例
+  value: 約 10%
+  asOf: 2012
+  src: tw-nhird
+  basis: study
+  note: 226 人，平均 36.6 歲發生
+care:
+- when: 平時
+  text: 每年做心臟超音波和眼科檢查，主動脈變寬得快時要更常做。通常一診斷就開始用降低血管壓力的藥。脊椎側彎可能需要穿背架或手術。懷孕前後主動脈較容易變寬或撕裂，要先諮詢並密集追蹤。
+  src: [gr-marfan]
+- when: 主動脈明顯變寬
+  text: 根部接近 5 公分、變寬太快或瓣膜嚴重漏血時，考慮先開刀。台灣的健保資料裡，事先安排的手術早期死亡率是 0%，緊急手術是 8%。
+  src: [gr-marfan, tw-nhird]
+treatments:
+- kind: drug
+  title: β 阻斷劑與血管張力素受體阻斷劑
+  text: 都是降血壓藥，用來減慢主動脈變寬。四項試驗、676 人合起來看，用血管張力素受體阻斷劑三年，變寬的速度約是對照組的一半。它和 β 阻斷劑直接比較時效果差不多。
+  src: [pitcher-2022, gr-marfan]
+- kind: surgery
+  title: 主動脈根部置換
+  text: 把變寬的那一段換成人工血管，可以連瓣膜一起換，也可以保留自己的瓣膜。
+  src: [gr-marfan, root10]
+- kind: surgery
+  title: 眼睛與骨骼的手術
+  text: 水晶體移位影響視力時，可以取出並放入人工水晶體，最好等長大以後再做。嚴重的脊椎側彎可以用手術固定。
+  src: [gr-marfan]
+taiwan:
+- text: 157 個台灣家庭參加的研究，完全符合臨床標準的 47 家中，46 家驗到 FBN1 變化。食藥署核准的這兩類降血壓藥，適應症沒有寫馬凡氏症候群。
+  src: [tw-fbn1-2009, tfda]
+research:
+- title: 藥物有沒有真的減少撕裂
+  stage: phase3
+  text: 2026 年一篇分析合併七項隨機試驗、1,522 人，用血管張力素受體阻斷劑的人，在部分測量上根部變寬稍慢，但看不出主動脈剝離或死亡明顯減少。發生的人數太少，還不能下定論，需要更大、更久的試驗。
+  src: [arb-2026]
+- title: 瓣膜要換還是要留
+  stage: clinical
+  text: 316 名病人追蹤十年，連瓣膜一起換和保留瓣膜的兩組，存活率沒有顯著差別。保留瓣膜的人比較容易漏血，換瓣膜的人比較容易出血，各有代價。這不是隨機分組的試驗，研究者打算追蹤到二十年。
+  src: [root10]
+genes:
+- symbol: FBN1
+  text: 做出原纖維蛋白-1，會造成馬凡氏症候群的變化超過一千種。
+  src: [ml-fbn1]
+trials:
+  cond: '"Marfan Syndrome"'
+related: [aortic-aneurysm-dissection, mitral-regurgitation, ehlers-danlos-syndrome, scoliosis, pneumothorax, retinal-detachment]
+glossary: [gene, protein, mutation, relative-absolute-risk, randomization]
+plates: [inheritance]
+sources:
+- key: ml-fbn1
+  title: FBN1 gene
+  publisher: 美國國家醫學圖書館（MedlinePlus Genetics）
+  url: https://medlineplus.gov/genetics/gene/fbn1/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: mlc-marfan
+  title: Marfan syndrome
+  publisher: 美國國家醫學圖書館（MedlinePlus Genetics）
+  url: https://medlineplus.gov/genetics/condition/marfan-syndrome/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: gr-marfan
+  title: FBN1-Related Marfan Syndrome（GeneReviews）
+  publisher: 華盛頓大學 GeneReviews，美國國家醫學圖書館收錄
+  url: https://europepmc.org/article/MED/20301510
+  type: paper
+  lang: en
+  published: '2022-02-17'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。
+- key: pitcher-2022
+  title: 'Angiotensin receptor blockers and β blockers in Marfan syndrome: an individual patient data meta-analysis of randomised trials'
+  publisher: The Lancet
+  url: https://europepmc.org/article/MED/36049495
+  type: paper
+  lang: en
+  published: '2022-08-29'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: arb-2026
+  title: 'Effects of angiotensin receptor blockers on aortic growth and clinical events in Marfan syndrome: a systematic review and meta-analysis of randomized controlled trials'
+  publisher: Naunyn-Schmiedeberg's Archives of Pharmacology
+  url: https://europepmc.org/article/MED/42993220
+  type: paper
+  lang: en
+  published: '2026-11-06'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: tw-fbn1-2009
+  title: Mutation spectrum of the fibrillin-1 (FBN1) gene in Taiwanese patients with Marfan syndrome
+  publisher: Annals of Human Genetics
+  url: https://europepmc.org/article/MED/19839986
+  type: paper
+  lang: en
+  published: 2009-11
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: 在適應症欄查「馬凡」，沒有結果。
+- key: nhlbi-aa-sym
+  title: Aortic Aneurysm - Symptoms
+  publisher: 美國國家心肺血液研究所（NHLBI）
+  url: https://www.nhlbi.nih.gov/health/aortic-aneurysm/symptoms
+  type: government
+  lang: en
+  published: '2022-03-24'
+  accessed: '2026-12-25'
+- key: tw-nhird
+  title: 'Epidemiological profile of Marfan syndrome in a general population: a national database study'
+  publisher: Mayo Clinic Proceedings（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/24388020/
+  type: paper
+  lang: en
+  published: 2014-01
+  accessed: '2026-12-25'
+- key: root10
+  title: 'Ten-year outcomes of valve-replacing versus valve-sparing aortic root replacement in patients with Marfan syndrome: An observational multicenter study'
+  publisher: Journal of Thoracic and Cardiovascular Surgery（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/42128131/
+  type: paper
+  lang: en
+  published: '2026-05-12'
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-31
+  checkedBy: disease-checker-ff
+  checkedOn: '2026-12-25'
+  notes: "逐句核對來源與食藥署許可證；2026 年合併分析改寫為只有部分測量看得到差異，並補上懷孕前後要追蹤主動脈"
