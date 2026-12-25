@@ -1,0 +1,191 @@
+kind: disease
+nameZh: 腦震盪與外傷性腦傷
+nameEn: Concussion and traumatic brain injury (TBI)
+aliases: [頭部外傷, 腦外傷, 創傷性腦損傷, TBI]
+group: brain-nerve
+depth: short
+codes:
+  icd10: [S06]
+spot: m-head-brain
+picture: skull
+oneLiner: "頭部撞擊或劇烈搖晃傷到腦，從短暫腦震盪到顱內出血都有"
+summary: "頭部受到撞擊或猛烈搖晃，腦在頭骨裡移動受傷，就是外傷性腦傷。最輕的是腦震盪，到醫院的病人九成以上屬於輕度；腦震盪可能幾分鐘就恢復，也可能要幾個月。嚴重時會出血、腫脹，威脅生命。受傷後幾小時到幾天，傷害還可能繼續擴大，所以頭一天的觀察很重要。最好的治療是預防：戴安全帽、繫安全帶、避免跌倒。"
+mechanism:
+  text: "撞擊的當下，血管可能破裂，神經纖維可能被拉斷。接下來的幾小時到幾天，出血擴大、腦部腫脹、頭骨內壓力上升，血流不夠，又讓更多細胞受傷。醫療能做的，主要是減少這第二波傷害。"
+  src: [ninds]
+types:
+- name: 腦震盪
+  nameEn: Concussion
+  text: "輕度腦傷，意識或反應短暫改變，電腦斷層通常看不出異常。恢復需要幾分鐘到幾個月。"
+  src: [ninds, bio]
+- name: 顱內出血與腦挫傷
+  nameEn: Hematoma and contusion
+  text: "血塊壓迫或腦組織瘀傷。硬腦膜下出血常見於跌倒後的長者。"
+  src: [ninds]
+causes:
+- text: "跌倒是最常見的原因，尤其是幼兒和 65 歲以上的人；其次是運動、碰撞、交通事故和暴力。服用抗凝血藥的人，腦出血的風險較高。"
+  src: [ninds]
+signs:
+- text: "常見頭痛、頭暈、噁心、怕光怕吵、想事情變慢、疲倦和情緒起伏。"
+  src: [ninds, kids]
+- text: "受傷後出現抽搐、一直嘔吐、叫不醒、瞳孔大小不一、說話不清、手腳無力，或耳鼻流出清澈的液體，要立即就醫或撥 119。"
+  src: [ninds]
+detection:
+- text: "醫師先評估意識、瞳孔和神經功能，再決定要不要做電腦斷層。約九成的輕度病人斷層沒有異常；磁振造影能看到較細微的變化。"
+  src: [ninds, bio]
+- text: "抽血測 GFAP 和 UCH-L1 兩種腦部蛋白，可以幫忙排除顱內出血。整合 30 項成人研究的分析顯示，兩種一起看時敏感度約 94%，但很多沒有出血的人也會呈陽性。台灣在 2026 年 8 月核准了這樣的檢測試劑。"
+  src: [bio, tfda-dev]
+numbers:
+- label: "台灣因腦傷接受手術的比例"
+  value: "每 10 萬人 7.4 人"
+  asOf: "2010"
+  src: tw-surg
+  basis: study
+  note: "1998 年是 5.0 人。1998 到 2010 年 18,286 名手術病人，一年存活率 67.3%，五年 57.8%。"
+care:
+- when: 腦震盪之後
+  text: "先休息，暫時避開費神的事，再逐步恢復日常活動。還沒恢復就再撞到頭，後果可能嚴重，所以運動員要經醫師同意才能回場。"
+  src: [ninds]
+- when: 中重度
+  text: "維持呼吸、血壓和氧氣，監測顱內壓，需要時動手術。穩定後由復健團隊處理行動、記憶和情緒問題。"
+  src: [ninds]
+treatments:
+- kind: supportive
+  title: 症狀治療與漸進運動
+  text: "依症狀處理頭痛、睡眠和頭暈。118 名青少年運動員的隨機試驗中，受傷 10 天內開始不引發症狀的輕度有氧運動，比伸展操更快恢復，症狀拖過一個月的風險低 48%。"
+  src: [aerobic, ninds]
+- kind: surgery
+  title: 清除血塊與減壓手術
+  text: "取出血塊，或暫時拿掉一塊頭骨讓腦有空間。408 名顱內壓居高不下的病人中，兩年內死亡的比例，手術組為 33.5%，只用內科治療的為 54.0%。但每多救回 21 人，約有 4 人是植物人狀態、9 人嚴重失能、8 人中度失能。"
+  src: [rescue, ninds]
+taiwan:
+- text: "騎機車強制戴安全帽上路後，台北和花蓮的研究發現，交通造成的腦傷比例、受傷的嚴重度和死亡都下降。2017 年起，健保把腦傷納入急性後期照護計畫，協助病人恢復功能、回到社區。"
+  src: [helmet, pac]
+research:
+- title: 用四個面向取代輕中重三級
+  stage: clinical
+  text: "美國國家衛生研究院 2025 年提出新架構，把意識、血液指標、影像和個人背景合起來看。2026 年用歐美 7,061 名病人驗證，和六個月後死亡、失能的關聯比現有兩種預測模型更強，但資料只來自高所得國家。"
+  src: [cbim, cbimval]
+- title: 把細胞植入受傷的腦
+  stage: phase2
+  text: "STEMTRA 試驗把捐贈者的間質幹細胞植入受傷超過一年的腦。61 人中，24 週後的動作分數平均進步 8.3 分，假手術組 2.3 分；到 48 週，日常活動能力的差別沒有達到統計顯著。人數很少，需要更大的試驗。"
+  src: [stemtra]
+trials:
+  cond: 'AREA[Condition]("traumatic brain injury" OR concussion)'
+related: [epilepsy, spinal-cord-injury, hydrocephalus, stroke, migraine, ptsd]
+glossary: [biomarker, sensitivity-specificity, cell-therapy, control-group, ct-mri]
+sources:
+- key: ninds
+  title: "Traumatic Brain Injury (TBI)"
+  publisher: "美國國家神經疾病與中風研究所（NINDS）"
+  url: "https://www.ninds.nih.gov/health-information/disorders/traumatic-brain-injury-tbi"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: bio
+  title: "Diagnostic accuracy of blood biomarkers for excluding head CT abnormalities after mild traumatic brain injury in adults: a systematic review and meta-analysis"
+  publisher: "Critical reviews in clinical laboratory sciences"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42545797/"
+  type: paper
+  lang: en
+  published: "2026-08-03"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: kids
+  title: "Does This Child Have a Concussion?: The Rational Clinical Examination Systematic Review"
+  publisher: "JAMA"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41941197/"
+  type: paper
+  lang: en
+  published: "2026-04-06"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-surg
+  title: "Trends and outcome predictors after traumatic brain injury surgery: a nationwide population-based study in Taiwan"
+  publisher: "Journal of neurosurgery"
+  url: "https://pubmed.ncbi.nlm.nih.gov/25280095/"
+  type: paper
+  lang: en
+  published: "2014-10-03"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: aerobic
+  title: "Early targeted heart rate aerobic exercise versus placebo stretching for sport-related concussion in adolescents: a randomised controlled trial"
+  publisher: "The Lancet. Child & adolescent health"
+  url: "https://pubmed.ncbi.nlm.nih.gov/34600629/"
+  type: paper
+  lang: en
+  published: "2021-10-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: rescue
+  title: "Evaluation of Outcomes Among Patients With Traumatic Intracranial Hypertension Treated With Decompressive Craniectomy vs Standard Medical Care at 24 Months: A Secondary Analysis of the RESCUEicp Randomized Clinical Trial"
+  publisher: "JAMA neurology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/35666526/"
+  type: paper
+  lang: en
+  published: "2022"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: helmet
+  title: "The impact of time, legislation, and geography on the epidemiology of traumatic brain injury"
+  publisher: "Journal of clinical neuroscience"
+  url: "https://pubmed.ncbi.nlm.nih.gov/17646104/"
+  type: paper
+  lang: en
+  published: "2007-07-23"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: pac
+  title: "Post-Acute Care for Traumatic Brain Injury Patients in Taiwan"
+  publisher: "International journal of general medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37168532/"
+  type: paper
+  lang: en
+  published: "2023-05-04"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: cbim
+  title: "A new characterisation of acute traumatic brain injury: the NIH-NINDS TBI Classification and Nomenclature Initiative"
+  publisher: "The Lancet. Neurology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40409315/"
+  type: paper
+  lang: en
+  published: "2025"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: cbimval
+  title: "The CBI-M framework for characterization of traumatic brain injury: Evaluation of performance using data from the CENTER-TBI and TRACK-TBI prospective cohort studies"
+  publisher: "PLoS medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42899481/"
+  type: paper
+  lang: en
+  published: "2026-10-20"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: stemtra
+  title: "Mesenchymal Stromal Cell Implants for Chronic Motor Deficits After Traumatic Brain Injury: Post Hoc Analysis of a Randomized Trial"
+  publisher: "Neurology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39231380/"
+  type: paper
+  lang: en
+  published: "2024-09-04"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda-dev
+  title: "醫療器材許可證資料集"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9576"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依產品英文名查有效許可證。"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-10
+  checkedBy: disease-checker-s
+  checkedOn: '2026-12-25'
+  notes: 改寫腦震盪恢復時間、血液檢測的適用對象與新分類架構的驗證結果，試劑許可證已核對

@@ -1,0 +1,127 @@
+kind: disease
+nameZh: 腰椎狹窄症
+nameEn: Lumbar spinal stenosis
+aliases: [腰椎管狹窄, 椎管狹窄]
+group: bone-muscle
+depth: short
+codes:
+  icd10: [M48.0]
+spot: m-torso-spine
+picture: spine
+oneLiner: "腰部的神經通道變窄，走一段路腿就痠麻，彎腰坐下才舒服"
+summary: "脊椎裡有一條給神經走的通道。年紀大了，椎間盤變扁、關節長骨刺、韌帶變厚，通道就愈來愈窄。典型的情況是走路或站久了，屁股到腿又痠又麻，彎腰或坐下休息就好轉。多數人先用運動和止痛藥控制，走路明顯受影響時再考慮手術減壓。"
+mechanism:
+  text: "椎間盤失去水分變扁，壓力轉到後方的小關節。關節磨損後長出骨刺，旁邊的韌帶也增厚，一起擠壓神經。身體往前彎時通道會稍微變寬，所以推著購物車走反而比較輕鬆。"
+  src: [oi]
+causes:
+  - text: "最常見的原因是脊椎隨年紀退化。50 歲時，多達 95% 的人脊椎都有些磨損，但不是每個人都會狹窄或有症狀。體重較重的人風險也較高。"
+    src: [oi, gwas]
+signs:
+  - text: "屁股到小腿痠痛、灼熱、麻或無力，走路和站直時加重，坐下或前彎時減輕。不一定會腰痛。"
+    src: [oi]
+  - text: "大小便控制不住、會陰部麻木，代表神經被嚴重壓迫。這種情況少見，但屬於急症，要立刻就醫。"
+    src: [oi]
+detection:
+  - text: "醫師多半從走路和姿勢的變化就能懷疑，再用磁振造影（MRI）或電腦斷層確認。"
+    src: [jama]
+numbers:
+  - label: "全球有腰椎狹窄症的人數"
+    value: "約 1.03 億人"
+    asOf: "2022"
+    src: jama
+    basis: study
+    note: "同一篇回顧估計，美國成人約 11% 有症狀，年紀愈大愈多。"
+care:
+  - when: "症狀還能忍受"
+    text: "減少久站久走，配合物理治療和止痛藥。追蹤最多三年、沒有開刀的病人裡，約三分之一好轉，一半沒有變化，一到兩成變差。"
+    src: [jama]
+  - when: "走不遠、腿部無力或保守治療無效"
+    text: "可以考慮減壓手術。腿痛的改善通常比腰痛明顯。"
+    src: [jama, oi]
+treatments:
+  - kind: lifestyle
+    title: "運動與物理治療"
+    text: "伸展、訓練腹部和背部肌肉，幫助控制症狀。它不會讓通道變寬。"
+    src: [oi]
+  - kind: drug
+    title: "止痛藥與硬膜外注射"
+    text: "消炎止痛藥可以減痛，但可能傷胃和腎。也有人把類固醇打進神經周圍。美國神經學會 2025 年整理 90 項試驗，認為它對腰椎狹窄的人可能改善活動能力，但短期疼痛沒有明顯減輕，能不能長期止痛證據不足。"
+    src: [oi, aan]
+  - kind: surgery
+    title: "減壓手術"
+    text: "切掉壓住神經的骨頭和韌帶。脊椎不穩時可能加做融合，用骨釘固定。風險有感染、血栓、神經外膜破裂，症狀也可能再回來。"
+    src: [oi]
+research:
+  - title: "一定要加做融合嗎"
+    stage: clinical
+    text: "挪威 Nordsten-DS 試驗收 267 名同時有椎體滑脫的病人，隨機只做減壓，或減壓加融合。五年後，功能明顯改善的人兩組都是 63%，再開刀的比例是 16% 和 18%。也就是說，只做減壓的結果不比加做融合差。"
+    src: [nordsten]
+  - title: "雙孔內視鏡手術"
+    stage: clinical
+    text: "韓國六家醫院 120 人的試驗比較雙孔內視鏡和顯微手術，一年後的功能分數相當，疼痛和不良事件也沒有重要差別。傷口小不代表結果一定更好。"
+    src: [ube]
+trials:
+  cond: "Lumbar Spinal Stenosis"
+related: [low-back-pain, herniated-disc, osteoarthritis, osteoporosis, peripheral-artery-disease]
+glossary: [ct-mri, randomization, control-group, side-effect]
+sources:
+  - key: oi
+    title: "Lumbar Spinal Stenosis"
+    publisher: "美國骨科醫學會（AAOS）OrthoInfo"
+    url: "https://www.orthoinfo.org/bodypart/back/lumbar-spinal-stenosis/"
+    type: association
+    lang: en
+    accessed: '2026-12-25'
+  - key: jama
+    title: "Diagnosis and Management of Lumbar Spinal Stenosis: A Review"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35503342/"
+    type: paper
+    lang: en
+    published: "2022-05-03"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: gwas
+    title: "Genetic architecture of lumbar spinal stenosis"
+    publisher: "Nature Communications"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41942452/"
+    type: paper
+    lang: en
+    published: "2026-04-06"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: aan
+    title: "Epidural Steroids for Cervical and Lumbar Radicular Pain and Spinal Stenosis Systematic Review Summary: Report of the AAN Guidelines Subcommittee"
+    publisher: "Neurology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39938000/"
+    type: paper
+    lang: en
+    published: "2025-02-12"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: nordsten
+    title: "Decompression alone or with fusion for degenerative lumbar spondylolisthesis (Nordsten-DS): five year follow-up of a randomised, multicentre, non-inferiority trial"
+    publisher: "BMJ (Clinical Research Ed.)"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39111800/"
+    type: paper
+    lang: en
+    published: "2024-08-07"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: ube
+    title: "Is Biportal Endoscopic Laminectomy Equivalent to Microscopic Laminectomy in Patients With Lumbar Spinal Stenosis? A Multicenter, Assessor-blind, Randomized Clinical Trial"
+    publisher: "Clinical Orthopaedics and Related Research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41002072/"
+    type: paper
+    lang: en
+    published: "2025-09-17"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-17
+  checkedBy: disease-checker-s
+  checkedOn: '2026-12-25'
+  notes: 更正兩項手術試驗的階段標示與硬膜外注射的證據，刪除來源沒有的發病年齡與雙腿無力說法

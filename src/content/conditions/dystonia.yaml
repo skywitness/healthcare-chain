@@ -1,0 +1,204 @@
+kind: disease
+nameZh: 肌張力不全症
+nameEn: Dystonia
+aliases: [肌張力障礙, 肌肉張力不全, 斜頸, 書寫痙攣]
+group: brain-nerve
+depth: short
+codes:
+  icd10: [G24]
+spot: m-full-muscles
+picture: brain-inside
+oneLiner: "大腦下錯指令，肌肉不由自主地扭轉、收緊，姿勢歪掉"
+summary: "肌張力不全症是大腦控制動作的訊號出錯，讓肌肉不受控制地收縮，使脖子歪向一邊、眼睛睜不開，或一寫字手就僵住。多數局部型可以靠定期注射肉毒桿菌素改善；全身型或藥物效果不好的人，可以評估深層腦部刺激。有一種少見的遺傳型對左多巴反應很好，所以孩子發病時特別要想到它。"
+mechanism:
+  text: "問題不在肌肉，而在大腦指揮動作的迴路，尤其是深處的基底核和視丘。該放鬆的肌肉同時收緊，身體就被拉成奇怪的姿勢。"
+  src: [ninds]
+types:
+- name: 局部型
+  nameEn: Focal dystonia
+  text: "只影響一個部位，成人最常見。脖子歪斜的頸部型排第一，其次是眼瞼痙攣，也有只在寫字或演奏時才發作的。"
+  src: [ninds]
+- name: 全身型
+  nameEn: Generalized dystonia
+  text: "影響大部分或全身，較常在兒童期開始，先從手腳再擴散。"
+  src: [ninds]
+causes:
+- text: "很多找不到原因，有些和基因有關，也有的是其他疾病或傷害引起，例如腦性麻痺、巴金森氏症、中風、一氧化碳中毒和某些藥物。藥物造成的，停藥後會消失。"
+  src: [ninds]
+- text: "台灣 318 名病人做 72 個基因的檢測，12.6% 找到原因。青少年以前發病的人比例較高，約 24%。最常見的致病基因是 SGCE，其次是 GCH1。"
+  src: [tw]
+signs:
+- text: "常見脖子扭轉、頻繁眨眼、腳掌內翻、寫字時手發抖或僵住、說話費力。疲倦或壓力大時會加重，也可能疼痛。"
+  src: [ninds]
+detection:
+- text: "主要靠神經科醫師看動作的樣子，並用抽血、肌電圖和腦部影像排除其他原因。有家族史或年輕時發病的人，基因檢測比較可能找到答案。"
+  src: [ninds, tw]
+numbers:
+- label: "找不到病因或遺傳造成的肌張力不全症，全球盛行率"
+  value: "每 10 萬人約 31 人"
+  asOf: "2022"
+  src: prev
+  basis: study
+  note: "整合 11 項研究的估計，各地差異很大，可能範圍是 5 到 188 人。其中頸部型約 10 人。"
+care:
+- when: 依範圍決定
+  text: "局部型多半先注射肉毒桿菌素；多個部位或全身型會加上口服藥，效果不夠再評估手術。兒童發病時，要留意是不是對左多巴有反應的類型。"
+  src: [ninds, ghr-drd]
+treatments:
+- kind: drug
+  title: 肉毒桿菌素
+  text: "讓過度收縮的肌肉放鬆，幾天後見效，約維持數個月，要重複注射。整合 9 項試驗、1,144 名頸部型病人的分析證實比安慰劑有效，但吞嚥困難和無力較多。台灣核准用於痙攣性斜頸和眼瞼痙攣。"
+  src: [cochrane, ninds, tfda]
+- kind: drug
+  title: 左多巴
+  text: "多巴反應性肌張力不全症是身體做不出足夠的多巴胺，補充左多巴後症狀通常明顯改善。這一型多在 6 歲左右從腳開始，容易被當成其他動作疾病。"
+  drugs: [levodopa-carbidopa]
+  src: [ghr-drd]
+- kind: device
+  title: 深層腦部刺激
+  text: "把電極植入蒼白球，持續調整異常訊號。40 名病人的試驗中，三個月後動作分數平均改善 15.8 分，只裝電極但沒開電的人改善 1.4 分，最常見的副作用是說話不清，也有人裝置處感染。追蹤 10 年後，約三分之二的人效果穩定，三分之一無效或後來失效。台灣有多款這類器材的許可證，適用範圍以核定的說明書為準。"
+  src: [dbs, dbs10, tfda-dev]
+taiwan:
+- text: "健保給付肉毒桿菌素治療眼瞼痙攣，以及斜頸、書寫痙攣等局部型，限 12 歲以上；局部型要先用其他方法治療六個月無效。全身型不在給付範圍。"
+  src: [nhi-botox]
+research:
+- title: 作用更久的肉毒桿菌素
+  stage: practice
+  text: "daxibotulinumtoxinA 想把作用時間拉長。357 名頸部型病人的試驗中，效果多半維持 22 到 24 週，動作分數改善約 12 分，安慰劑組 4.6 分，約 5% 出現吞嚥困難。美國已核准用於頸部型，台灣還沒有許可證。"
+  src: [daxi, tfda]
+- title: 不開刀的聚焦超音波
+  stage: clinical
+  text: "用超音波在腦中燒出一個小點，切斷異常迴路。10 名頸部型病人半年後分數改善 43%，但有 3 人手部變得不靈活。這項研究沒有對照組，長期效果和安全性還不清楚。"
+  src: [fus]
+genes:
+- symbol: TOR1A
+  text: "多數兒童期開始、單獨出現的類型和它有關。很多帶有變化的人一輩子不發病。"
+  src: [ghr-tor]
+- symbol: GCH1
+  text: "負責製造多巴胺所需的輔助物質。變化時會造成對左多巴有反應的類型。"
+  src: [ghr-drd]
+trials:
+  cond: 'AREA[Condition](dystonia OR blepharospasm)'
+companies: [medtronic, abbott, boston-scientific, abbvie]
+related: [cerebral-palsy, parkinsons-disease, essential-tremor, tourette-syndrome, spinocerebellar-ataxia]
+glossary: [placebo, control-group, sequencing, phase-3, nhi-taiwan]
+sources:
+- key: ninds
+  title: "Dystonia"
+  publisher: "美國國家神經疾病與中風研究所（NINDS）"
+  url: "https://www.ninds.nih.gov/health-information/disorders/dystonia"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: tw
+  title: "A Clinical and Integrated Genetic Study of Isolated and Combined Dystonia in Taiwan"
+  publisher: "The Journal of molecular diagnostics"
+  url: "https://pubmed.ncbi.nlm.nih.gov/35041927/"
+  type: paper
+  lang: en
+  published: "2022-01-15"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: prev
+  title: "The Prevalence of Idiopathic or Inherited Isolated Dystonia: A Systematic Review and Meta-Analysis"
+  publisher: "Movement disorders clinical practice"
+  url: "https://pubmed.ncbi.nlm.nih.gov/36247920/"
+  type: paper
+  lang: en
+  published: "2022-08-24"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: cochrane
+  title: "Botulinum toxin type A therapy for cervical dystonia"
+  publisher: "The Cochrane database of systematic reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/33180963/"
+  type: paper
+  lang: en
+  published: "2020-11-12"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ghr-drd
+  title: "Dopa-responsive dystonia"
+  publisher: "MedlinePlus Genetics"
+  url: "https://medlineplus.gov/genetics/condition/dopa-responsive-dystonia/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: ghr-tor
+  title: "Early-onset isolated dystonia"
+  publisher: "MedlinePlus Genetics"
+  url: "https://medlineplus.gov/genetics/condition/early-onset-isolated-dystonia/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: dbs
+  title: "Pallidal deep-brain stimulation in primary generalized or segmental dystonia"
+  publisher: "The New England journal of medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/17093249/"
+  type: paper
+  lang: en
+  published: "2006"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: dbs10
+  title: "Long-Term Outcomes on Pallidal Neurostimulation for Dystonia: A Controlled, Prospective 10-Year Follow-Up"
+  publisher: "Movement disorders"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39907392/"
+  type: paper
+  lang: en
+  published: "2025-02-05"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-botox
+  title: "藥品給付規定 1.6.2 Botulinum toxin type A（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/1.6.2"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: daxi
+  title: "Efficacy and safety of DaxibotulinumtoxinA for injection in adults with cervical dystonia: Pooled global analysis of ASPEN-1 and ASPEN-1-CN randomized trials"
+  publisher: "Parkinsonism & related disorders"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40961718/"
+  type: paper
+  lang: en
+  published: "2025-09-02"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: fus
+  title: "Focused Ultrasound Pallidothalamic Tractotomy in Cervical Dystonia: A Pilot Study"
+  publisher: "Movement disorders"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39487633/"
+  type: paper
+  lang: en
+  published: "2024-11-02"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證與適應症；查不到有效許可證的藥視為台灣未核准。"
+- key: tfda-dev
+  title: "醫療器材許可證資料集"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9576"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依產品英文名查有效許可證。"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-10
+  checkedBy: disease-checker-s
+  checkedOn: '2026-12-25'
+  notes: 更正兩項研究的階段標示（長效肉毒桿菌素並非近兩年新核准），改寫病因說法，補上植入器材的副作用與台灣許可情形

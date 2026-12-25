@@ -1,0 +1,139 @@
+kind: disease
+nameZh: 骨髓炎
+nameEn: Osteomyelitis
+aliases: [骨頭感染]
+group: bone-muscle
+depth: short
+codes:
+  icd10: [M86]
+spot: m-full-bones
+oneLiner: "細菌或其他病菌感染骨頭，不徹底治療會反覆發作、骨頭壞死"
+summary: "骨髓炎是骨頭被感染，多半是細菌。細菌可能從皮膚傷口、糖尿病足潰瘍往下鑽，也可能隨血液跑進骨頭，或在骨科手術後發生。治療靠抗生素，常常還要開刀清掉壞死的骨頭。急性期好好治療，結果通常不錯；變成慢性後，可能拖上好幾年。"
+mechanism:
+  text: "最常見的元兇是金黃色葡萄球菌。它會結成一層保護膜，躲進骨頭裡極細的小管，甚至藏在細胞內，免疫系統和抗生素都不容易清乾淨。發炎同時破壞骨頭，所以容易復發。"
+  src: [nrm22, sa26]
+causes:
+  - text: "糖尿病、洗腎、血液循環差、免疫力低、骨頭裝有鋼釘或鋼板的人風險較高。大人常發生在腳、脊椎和骨盆，孩子常發生在手腳的長骨。"
+    src: [mlp]
+  - text: "卡介苗是減毒的活菌，極少數幼兒接種後會引發骨炎或骨髓炎。疾管署監測 2008–2011 年出生的孩子，約百萬分之 50，仍建議按時接種。"
+    src: [bcg, bcgnews]
+signs:
+  - text: "骨頭某一處持續痛，局部紅、腫、熱，可能發燒、發冷、流膿。慢性的人症狀時好時壞。"
+    src: [mlp]
+  - text: "接種過卡介苗的幼兒，如果在兩三歲間出現局部腫脹、肢體無力、走路不穩，疾管署提醒儘快看小兒科，並告知接種時間。"
+    src: [bcgnews]
+detection:
+  - text: "驗血看發炎指數、做血液培養，並用 X 光和磁振造影看範圍。取一小塊骨頭化驗，才能知道是哪一種菌、該用哪一種抗生素。"
+    src: [mlp]
+numbers:
+  - label: "複雜骨關節感染治療一年後失敗的比例"
+    value: "約 13–15%"
+    asOf: "2019"
+    src: oviva
+    basis: study
+    note: "英國 OVIVA 試驗 1,054 人；口服組 13.2%、靜脈組 14.6%。"
+care:
+  - when: "急性感染"
+    text: "抗生素通常要用上好幾週，再看發炎指數和症狀決定何時停。"
+    src: [mlp]
+  - when: "有死骨、膿瘍或金屬植入物"
+    text: "需要開刀清創，必要時拿掉鋼板，空洞再補骨。腳部循環差的人可能要先打通血管。嚴重時可能截肢，糖尿病人尤其要小心。"
+    src: [mlp]
+treatments:
+  - kind: drug
+    title: "抗生素"
+    text: "以前認為一定要打針。英國 OVIVA 試驗把 1,054 人隨機分成口服或靜脈組，一年內治療失敗的比例沒有差別，靜脈組的管路併發症較多（9.4% 對 1.0%）。"
+    src: [oviva]
+  - kind: surgery
+    title: "清創手術"
+    text: "切除死骨和膿，填入骨頭或含抗生素的材料。人工關節感染時，可能要先取出，等感染控制後再裝新的。"
+    src: [mlp, solario]
+research:
+  - title: "局部抗生素讓全身用藥變短"
+    stage: clinical
+    text: "SOLARIO 試驗 2026 年發表。500 名骨科感染病人手術時都放入局部抗生素，之後隨機使用全身抗生素 7 天以內，或 4 週以上。一年內治療失敗的比例是 11.1% 和 14.1%，短療程沒有比較差，和治療有關的不適也少很多（17.2% 對 45.2%）。這個結果只適用於已經動過手術、並放了局部抗生素的人。"
+    src: [solario]
+  - title: "糖尿病足要不要先切骨頭化驗"
+    stage: clinical
+    text: "一項 84 人的雙盲試驗比較兩種選抗生素的依據：骨頭切片的培養結果，或潰瘍底部的培養結果。一年後感染消失的比例是 31.4% 和 39.4%，看不出切骨頭比較好。人數少，兩組都有六成以上沒有完全控制，說明這個病仍然難治。"
+    src: [dfo]
+trials:
+  cond: "Osteomyelitis"
+related: [type-2-diabetes, cellulitis, sepsis, antibiotic-resistance, tuberculosis, peripheral-artery-disease]
+glossary: [non-inferiority, randomization, inflammation, vaccine]
+sources:
+  - key: mlp
+    title: "Osteomyelitis（Medical Encyclopedia）"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/ency/article/000437.htm"
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: bcg
+    title: "卡介苗接種敬告家長書"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Uploads/744ca868-b9f7-48cb-bacf-0eb890e2eaee.pdf"
+    type: government
+    lang: zh-TW
+    accessed: '2026-12-25'
+  - key: bcgnews
+    title: "接種卡介苗 有效保護幼童免於感染結核病"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://mohw.gov.tw/cp-16-22856-1.html"
+    type: government
+    lang: zh-TW
+    published: "2013-10-09"
+    accessed: '2026-12-25'
+  - key: oviva
+    title: "Oral versus Intravenous Antibiotics for Bone and Joint Infection"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30699315/"
+    type: paper
+    lang: en
+    published: "2019-01-31"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: solario
+    title: "Short or Long Antibiotic Regimens in Orthopedics"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42748421/"
+    type: paper
+    lang: en
+    published: "2026-09-16"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: dfo
+    title: "Bone Biopsy not Superior to Ulcer Bed Biopsy-guided Antibacterial Therapy on Remission of Diabetic Foot Osteomyelitis: A Randomized Controlled Trial"
+    publisher: "Clinical Infectious Diseases"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41398612/"
+    type: paper
+    lang: en
+    published: "2026-03-17"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: nrm22
+    title: "Skeletal infections: microbial pathogenesis, immunity and clinical management"
+    publisher: "Nature Reviews. Microbiology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35169289/"
+    type: paper
+    lang: en
+    published: "2022-02-15"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: sa26
+    title: "Pathogen persistence, inflammation resolution, and bone repair in Staphylococcus aureus osteomyelitis"
+    publisher: "Frontiers in Immunology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43065745/"
+    type: paper
+    lang: en
+    published: "2026-11-06"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-17
+  checkedBy: disease-checker-s
+  checkedOn: '2026-12-25'
+  notes: 更正兩項治療策略試驗的階段標示與取樣試驗的比較方式，其餘數字與卡介苗資料核對無誤

@@ -1,0 +1,120 @@
+kind: disease
+nameZh: 足底筋膜炎
+nameEn: Plantar fasciitis
+aliases: [足底筋膜症, 腳跟痛]
+group: bone-muscle
+depth: short
+codes:
+  icd10: [M72.2]
+spot: m-full-muscles
+oneLiner: "撐住足弓的筋膜反覆受力受傷，早上下床第一步腳跟最痛"
+summary: "足底筋膜是從腳跟連到腳趾根部的韌帶，走路時吸收衝擊、撐住足弓。受力太多就會受傷，腳跟底部刺痛，早上下床或久坐起身的頭幾步最明顯，走一走會緩和。超過九成的人用伸展、換鞋、減少負擔等簡單方法，十個月內會改善，很少需要開刀。"
+mechanism:
+  text: "站立和跑跳時，筋膜被一次次拉緊。拉力超過它的承受範圍，靠近腳跟的地方就出現細小損傷和發炎。腳跟骨刺常跟著被照出來，但骨刺本身不是疼痛的原因。"
+  src: [oi]
+causes:
+  - text: "久站在硬地上、突然增加運動量、小腿肌肉太緊、扁平足或高足弓、體重過重，都會增加負擔。40 到 60 歲最常見。"
+    src: [oi]
+signs:
+  - text: "腳跟底部痛，起床頭幾步最痛，走幾分鐘後減輕，運動之後（不是當下）又加重。"
+    src: [oi]
+detection:
+  - text: "靠症狀和按壓腳跟前方的痛點就能診斷。X 光只用來排除骨折或關節炎，超音波和磁振造影不必例行做。"
+    src: [oi]
+numbers:
+  - label: "台灣護理師七年間曾被診斷的比例"
+    value: "13.11%"
+    asOf: "2012"
+    src: nurse
+    basis: study
+    note: "2006–2012 年健保資料，護理師 12.7 萬人；醫師是 8.14%。護理師的風險比一般人略高，醫師反而較低。"
+care:
+  - when: "剛開始痛"
+    text: "常見做法是減少跑跳和久站，伸展小腿和足底，改穿有支撐的鞋。一份整理 51 項試驗的實務指引，也把伸展、貼紮和衛教列為第一步。"
+    src: [oi, bpg]
+  - when: "幾個月還沒好"
+    text: "簡單方法做了幾個月仍不夠，再考慮震波、注射或訂做鞋墊。"
+    src: [bpg, oi]
+treatments:
+  - kind: lifestyle
+    title: "伸展、鞋子與鞋墊"
+    text: "拉開小腿和足底，用軟墊減少腳跟的衝擊。夜間護具讓筋膜在睡覺時不縮短，可以減輕早晨疼痛。"
+    src: [oi]
+  - kind: device
+    title: "體外震波"
+    text: "用震波刺激組織修復。研究結果不一致：有的指引列為第二步，但 2026 年一項 84 人的試驗分成震波、雷射和只做居家運動三組，12 週時加做震波沒有比單做運動更好。"
+    src: [bpg, eswt, oi]
+  - kind: drug
+    title: "局部注射"
+    text: "類固醇消炎快，但可能讓筋膜變弱甚至斷裂。一項 180 人的試驗發現，運動之外再打類固醇，並沒有比只做運動好；和只有衛教加腳跟墊相比也只好一點點，沒有達到對病人有意義的程度。自體血小板血漿（PRP）的效果還需要更多研究。"
+    src: [oi, inj]
+research:
+  - title: "哪一種針最持久"
+    stage: clinical
+    text: "2026 年的網狀統合分析比較 63 項試驗、4,170 人：肉毒桿菌短期止痛較好，增生療法較持久，類固醇短期改善功能，PRP 對長期的功能較有幫助，震波各時期都有效果。這種分析把不同試驗放在一起間接比較，還不能說哪一種最好。"
+    src: [nma]
+trials:
+  cond: "Plantar Fasciitis"
+related: [tendinopathy, obesity, ankylosing-spondylitis, osteoarthritis]
+glossary: [inflammation, randomization, control-group]
+sources:
+  - key: oi
+    title: "Plantar Fasciitis and Bone Spurs"
+    publisher: "美國骨科醫學會（AAOS）OrthoInfo"
+    url: "https://www.orthoinfo.org/bodypart/foot-ankle/plantar-fasciitis-and-bone-spurs/"
+    type: association
+    lang: en
+    accessed: '2026-12-25'
+  - key: nurse
+    title: "Plantar fasciitis in physicians and nurses: a nationwide population-based study"
+    publisher: "Industrial Health"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31548445/"
+    type: paper
+    lang: en
+    published: "2019-09-20"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: bpg
+    title: "Management of plantar heel pain: a best practice guide informed by a systematic review, expert clinical reasoning and patient values"
+    publisher: "British Journal of Sports Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33785535/"
+    type: paper
+    lang: en
+    published: "2021-03-30"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: eswt
+    title: "Home Exercise With or Without High-Intensity Laser or Radial Shockwave Therapy for Plantar Fasciitis: A Randomized Controlled Trial"
+    publisher: "Foot & Ankle International"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41664959/"
+    type: paper
+    lang: en
+    published: "2026-02-10"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: inj
+    title: "Does a corticosteroid injection plus exercise or exercise alone add to the effect of patient advice and a heel cup for patients with plantar fasciopathy? A randomised clinical trial"
+    publisher: "British Journal of Sports Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37414460/"
+    type: paper
+    lang: en
+    published: "2023-07-06"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: nma
+    title: "Comparative effectiveness of minimally invasive therapies for plantar fasciitis: a systematic review and network meta-analysis"
+    publisher: "Scientific Reports"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41691098/"
+    type: paper
+    lang: en
+    published: "2026-02-14"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-17
+  checkedBy: disease-checker-s
+  checkedOn: '2026-12-25'
+  notes: 更正類固醇注射試驗的比較對象與結果，統合分析改標臨床研究並補上 PRP 的結果

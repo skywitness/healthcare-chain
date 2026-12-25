@@ -1,0 +1,204 @@
+kind: disease
+nameZh: 脊髓損傷
+nameEn: Spinal cord injury (SCI)
+aliases: [脊椎損傷, 頸髓損傷, 癱瘓, SCI]
+group: brain-nerve
+depth: short
+codes:
+  icd10: [S14, S24, S34]
+spot: m-torso-spine
+picture: spine
+oneLiner: "脊髓受傷，受傷處以下的感覺、動作和排尿排便會出問題"
+summary: "脊髓是大腦和身體之間的主要線路，受傷後，訊號傳不到受傷處以下。傷在脖子可能四肢癱瘓，傷在背部則主要影響雙腿。台灣約四分之三是外傷造成。早期手術減壓和完整的復健能保住更多功能，但還沒有藥物或手術能讓斷掉的神經長回來。電刺激和細胞治療已經有人體試驗，成果仍很初步。"
+mechanism:
+  text: "撞擊當下就會有神經細胞死亡，接下來幾小時到幾天，出血、腫脹和發炎又會擴大傷害。脊髓裡的神經纖維長不回來，一個原因是受傷後身體會產生抑制神經生長的蛋白質。"
+  src: [ninds, rgma]
+types:
+- name: 完全損傷
+  nameEn: Complete injury
+  text: "受傷處以下沒有感覺，也不能控制肌肉。"
+  src: [ninds]
+- name: 不完全損傷
+  nameEn: Incomplete injury
+  text: "還有部分訊號能通過，保留一些感覺或動作。"
+  src: [ninds]
+causes:
+- text: "交通事故和跌倒最常見，其次有運動、工作傷害和暴力。腫瘤、感染、血管疾病和脊椎退化也會傷到脊髓。"
+  src: [ninds, who]
+signs:
+- text: "可能有手腳麻、無力或不能動，頸背疼痛，大小便失控，或呼吸困難。懷疑脊椎受傷時要立刻撥 119，由救護人員固定頸部和背部後再搬運，以免傷害擴大。"
+  src: [ninds]
+detection:
+- text: "急診先檢查感覺、動作和呼吸，再用電腦斷層看骨折，用磁振造影看脊髓、椎間盤和韌帶。"
+  src: [ninds]
+numbers:
+- label: "台灣每年新發生的脊髓損傷"
+  value: "每百萬人 60.4 人"
+  asOf: "2015"
+  src: tw
+  basis: study
+  note: "2005 到 2015 年平均，18 歲以上、13,977 名病人，逐年下降。76% 是外傷造成，64% 傷在頸部。"
+- label: "台灣頸髓損傷病人減少的預期壽命"
+  value: "平均 19.3 年"
+  asOf: "2018"
+  src: twlife
+  basis: study
+  note: "2012 到 2018 年 2,852 名病人和一般人口比較的推估。"
+care:
+- when: 剛受傷
+  text: "固定脊椎、穩定呼吸與血壓，再把壓迫脊髓的骨頭或血塊移開。整合 1,548 名病人的分析發現，24 小時內手術的人，一年後的動作分數平均多約 4 分。"
+  src: [ninds, timing]
+- when: 之後的長期照顧
+  text: "重點是避免併發症：肺炎、褥瘡、血栓、泌尿道感染與結石，以及上段損傷的人可能突然血壓飆高。復健幫助病人用保留的功能重新生活。"
+  src: [ninds, tw]
+treatments:
+- kind: surgery
+  title: 減壓與固定手術
+  text: "移除壓迫並固定不穩的脊椎。越早解除壓力，越有機會保住還活著的神經。"
+  src: [ninds, timing]
+- kind: supportive
+  title: 復健與輔具
+  text: "包括肌力訓練、日常動作練習、輪椅，以及膀胱與排便的處理。練得更久不一定更好：220 人的三期試驗中，每週多 12 小時的密集訓練，10 週後的動作分數和一般復健沒有差別。"
+  src: [ninds, scimt]
+- kind: device
+  title: 皮膚上的脊髓電刺激
+  text: "把電極貼在脖子後方，搭配手部練習。60 名慢性頸髓損傷的人完成試驗，72% 的手部力量和功能都有進步，沒有嚴重的相關不良事件，不過是和自己先前只做復健時相比，沒有另設對照組。美國 2024 年 12 月准許上市，台灣查不到許可證。"
+  src: [arcex, denovo, tfda-dev]
+taiwan:
+- text: "健保給付肉毒桿菌素，用於脊髓病變使膀胱過度收縮造成的尿失禁；2026 年 7 月起也給付注射到脊髓腔的 baclofen，處理口服藥壓不住的嚴重僵硬。兩者都要事前審查。"
+  src: [nhi-botox, nhi-itb]
+research:
+- title: 日本的 iPS 細胞移植
+  stage: phase1
+  text: "研究團隊把 iPS 細胞做成的神經前驅細胞，移植到 4 名受傷不久、頸髓完全損傷的病人。2026 年發表的結果顯示，追蹤 2 到 4 年沒有長出腫瘤，一年後動作分數進步的中位數是 13 分，兩人的損傷分級改善，看起來比登錄資料裡的自然恢復多。但人數太少，也沒有同時的對照組，還不能確定是移植的效果。"
+  src: [ipsc]
+- title: 擋住抑制神經生長的蛋白質
+  stage: phase2
+  text: "RGMa 是受傷後大量出現、阻止神經再生的蛋白質。兩種針對它的抗體已完成人體試驗，其中一種是 elezanumab。到 2026 年 7 月，結果都還沒有公布。"
+  src: [rgma]
+trials:
+  cond: 'AREA[Condition]("spinal cord injury" OR "spinal cord injuries")'
+related: [traumatic-brain-injury, cerebral-palsy, als, urinary-tract-infection, urinary-incontinence]
+glossary: [cell-therapy, control-group, monoclonal-antibody, de-novo, nhi-taiwan]
+sources:
+- key: ninds
+  title: "Spinal Cord Injury"
+  publisher: "美國國家神經疾病與中風研究所（NINDS）"
+  url: "https://www.ninds.nih.gov/health-information/disorders/spinal-cord-injury"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: who
+  title: "Spinal cord injury"
+  publisher: "世界衛生組織（WHO）"
+  url: "https://www.who.int/news-room/fact-sheets/detail/spinal-cord-injury"
+  type: government
+  lang: en
+  published: "2024-04-16"
+  accessed: "2026-12-25"
+- key: rgma
+  title: "Elezanumab for the treatment of spinal cord injury: assessing the clinical development journey to date"
+  publisher: "Expert opinion on investigational drugs"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42412633/"
+  type: paper
+  lang: en
+  published: "2026-07-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw
+  title: "Epidemiology of spinal cord injury and spinal cord injury-induced urinary tract stones in Taiwan: A 2005-2015 population-based cohort study"
+  publisher: "The journal of spinal cord medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38240661/"
+  type: paper
+  lang: en
+  published: "2024-01-19"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: twlife
+  title: "Employment and productivity losses from cervical spinal cord injury: a 7-year nationwide cohort study in Taiwan, 2012-2018"
+  publisher: "Journal of medical economics"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41831219/"
+  type: paper
+  lang: en
+  published: "2026-03-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: timing
+  title: "The influence of timing of surgical decompression for acute spinal cord injury: a pooled analysis of individual patient data"
+  publisher: "The Lancet. Neurology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/33357514/"
+  type: paper
+  lang: en
+  published: "2020-12-21"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: scimt
+  title: "Safety and efficacy of intensive task-specific training in people with recent spinal cord injury: a phase 3, pragmatic, randomised, assessor-blinded, superiority trial"
+  publisher: "The Lancet. Neurology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41722590/"
+  type: paper
+  lang: en
+  published: "2026"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: arcex
+  title: "Non-invasive spinal cord electrical stimulation for arm and hand function in chronic tetraplegia: a safety and efficacy trial"
+  publisher: "Nature medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38769431/"
+  type: paper
+  lang: en
+  published: "2024-05-20"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: denovo
+  title: "openFDA：ARC-EX System（DEN240014）"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/device/510k.json?search=device_name:%22ARC-EX%22&limit=5"
+  type: regulator
+  lang: en
+  published: "2024-12-19"
+  accessed: "2026-12-25"
+- key: nhi-botox
+  title: "藥品給付規定 1.6.2 Botulinum toxin type A（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/1.6.2"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: nhi-itb
+  title: "藥品給付規定 1.6.9 Baclofen 注射劑（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/1.6.9"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: ipsc
+  title: "An iPSC-derived neural progenitor cell therapy for subacute spinal cord injury: a phase 1 trial with long-term follow-up"
+  publisher: "Nature medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42481854/"
+  type: paper
+  lang: en
+  published: "2026-07-21"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda-dev
+  title: "醫療器材許可證資料集"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9576"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依產品英文名查有效許可證。"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-10
+  checkedBy: disease-checker-s
+  checkedOn: '2026-12-25'
+  notes: 補上電刺激試驗的比較方式與幹細胞試驗的限制，更正健保肉毒桿菌素的適用情況

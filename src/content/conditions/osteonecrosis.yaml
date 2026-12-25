@@ -1,0 +1,135 @@
+kind: disease
+nameZh: 股骨頭缺血性壞死
+nameEn: Osteonecrosis of the femoral head
+aliases: [股骨頭壞死, 無菌性壞死, AVN]
+group: bone-muscle
+depth: short
+codes:
+  icd10: [M87]
+spot: m-full-bones
+oneLiner: "大腿骨頂端的血流中斷，骨頭壞死塌陷，最後磨壞髖關節"
+summary: "股骨頭是髖關節裡的那顆「球」，靠細小的血管供血。血流減少後，骨頭慢慢死去、塌陷，關節面跟著壞掉。常見的誘因是長期大量喝酒、使用類固醇和髖部受傷；台灣的研究裡，喝酒是最大宗。塌陷以前可以試著保住關節，塌陷以後多半要換人工髖關節。"
+mechanism:
+  text: "骨頭隨時在新陳代謝，需要穩定的血流。血流中斷的區域失去修復能力，承受體重時就像蛀空的木頭，先出現細裂縫，再整塊塌陷。軟骨失去支撐，最後變成嚴重的關節炎。"
+  src: [oi]
+causes:
+  - text: "台灣一項研究收集 1,153 名動過手術的病人，45.2% 和喝酒有關。喝酒或類固醇引起的病人較年輕，也較常兩邊都發生。"
+    src: [tweti]
+  - text: "長期使用類固醇、髖關節脫臼或骨折、紅斑性狼瘡、鐮刀型貧血、潛水夫病也會提高風險。有些人找不到原因。"
+    src: [oi]
+signs:
+  - text: "先是鼠蹊部或臀部痠痛，站立時加重，活動髖關節也會痛，後期關節愈來愈僵。從開始痛到嚴重，可能是幾個月到一年多。"
+    src: [oi]
+detection:
+  - text: "早期 X 光可能正常，磁振造影（MRI）最準：2026 年的系統性回顧估計敏感度 91%、特異度 96%。一側確診時，也會看另一側有沒有無症狀的早期病變。"
+    src: [arco, oi]
+numbers:
+  - label: "台灣病人做減壓手術後，五年內仍換人工關節的比例"
+    value: "60.6%"
+    asOf: "2019"
+    src: twcd
+    basis: study
+    note: "2009–2018 年 2,918 人的健保資料，平均 46 歲；十年為 66.4%。"
+care:
+  - when: "還沒塌陷"
+    text: "用消炎止痛藥、減少活動、拄拐杖，可以減輕疼痛、延緩惡化。適合的人可以考慮鑽孔減壓，爭取保住自己的關節。"
+    src: [oi]
+  - when: "已經塌陷"
+    text: "這時再鑽孔減壓，通常擋不住繼續塌陷。多數病人換全人工髖關節後能止痛、恢復功能。"
+    src: [oi]
+treatments:
+  - kind: surgery
+    title: "鑽孔減壓與補骨"
+    text: "在股骨頭鑽洞，降低裡面的壓力，讓新血管長進去，常同時補骨。只適合早期。台灣的資料顯示，40 歲以上和有酗酒病史的人，之後換關節的機會較高。"
+    src: [oi, twcd]
+  - kind: surgery
+    title: "全人工髖關節置換"
+    text: "把壞死的股骨頭和磨損的髖臼換成金屬或塑膠的關節面，用在已經塌陷的髖關節。"
+    src: [oi]
+research:
+  - title: "減壓時加入自己的骨髓細胞"
+    stage: clinical
+    text: "2026 年的統合分析整理 10 項試驗、460 人，減壓加骨髓細胞的人疼痛和功能較好，關節保留得較久，影像上的惡化則沒有差別。各試驗人數少、做法不一，骨循環研究的國際組織 ARCO 同年的回顧也看到塌陷較少，但認為證據等級很低。"
+    src: [cell, arco]
+  - title: "骨鬆藥沒能擋住塌陷"
+    stage: clinical
+    text: "一項多中心試驗讓 110 人隨機使用 zoledronate 或不用藥。兩年內用藥組 55 個股骨頭有 29 個塌陷，對照組 55 個有 22 個，換關節的人數也差不多。這個方向目前沒有得到支持。"
+    src: [zol]
+genes:
+  - symbol: COL2A1
+    text: "做出第二型膠原蛋白。少數家族代代相傳的股骨頭壞死，和這個基因的改變有關；一般病人找不到。"
+    src: [col2a1]
+trials:
+  cond: "Osteonecrosis of Femoral Head"
+related: [hip-fracture, osteoarthritis, lupus, alcohol-use-disorder, sickle-cell-disease]
+glossary: [ct-mri, sensitivity-specificity, randomization, control-group]
+sources:
+  - key: oi
+    title: "Osteonecrosis of the Hip"
+    publisher: "美國骨科醫學會（AAOS）OrthoInfo"
+    url: "https://www.orthoinfo.org/bodypart/hip-thigh/osteonecrosis-of-the-hip/"
+    type: association
+    lang: en
+    accessed: '2026-12-25'
+  - key: tweti
+    title: "Etiologies and outcome of osteonecrosis of the femoral head: Etiology and outcome study in a Taiwan population"
+    publisher: "Journal of the Chinese Medical Association"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26387635/"
+    type: paper
+    lang: en
+    published: "2015-09-19"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: arco
+    title: "Diagnosis and Treatment of Nontraumatic Osteonecrosis of the Femoral Head: A Systematic Review and Meta-Analyses for the ARCO Clinical Practice Guideline Development Workgroup"
+    publisher: "Medical Sciences (Basel, Switzerland)"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41892822/"
+    type: paper
+    lang: en
+    published: "2026-02-23"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: twcd
+    title: "The incidence of conversion to hip arthroplasty after core decompression"
+    publisher: "The Bone & Joint Journal"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40020710/"
+    type: paper
+    lang: en
+    published: "2025-03-01"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: cell
+    title: "Bone Marrow-Derived Cell Therapy Plus Core Decompression Enhanced Efficacy Compared With Core Decompression Alone in Treating Osteonecrosis of the Femoral Head: A Systematic Review and Meta-analysis of Randomized Controlled Trials"
+    publisher: "Arthroscopy"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42635134/"
+    type: paper
+    lang: en
+    published: "2026-08-24"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: zol
+    title: "Does Zoledronate Prevent Femoral Head Collapse from Osteonecrosis? A Prospective, Randomized, Open-Label, Multicenter Study"
+    publisher: "The Journal of Bone and Joint Surgery. American Volume"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26178889/"
+    type: paper
+    lang: en
+    published: "2015-07-15"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: col2a1
+    title: "Type II collagen gene variants and inherited osteonecrosis of the femoral head"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/15930420/"
+    type: paper
+    lang: en
+    published: "2005-06-02"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-17
+  checkedBy: disease-checker-s
+  checkedOn: '2026-12-25'
+  notes: 兩項研究改標臨床研究，補上塌陷人數的分母與 ARCO 回顧的結果，其餘台灣數字核對無誤

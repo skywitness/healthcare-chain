@@ -1,0 +1,192 @@
+kind: disease
+nameZh: 妥瑞氏症
+nameEn: Tourette syndrome
+aliases: [妥瑞症, 妥瑞症候群, 抽動症, Tic]
+group: brain-nerve
+depth: short
+codes:
+  icd10: [F95.2]
+spot: m-head-brain
+picture: brain-inside
+oneLiner: "從小出現不由自主的動作和聲音，多數長大後減輕"
+summary: "妥瑞氏症是神經發展的狀況，會不由自主地重複眨眼、甩頭、清喉嚨或發出聲音，稱為「抽動」。它不是故意的。多半在 5 到 10 歲開始，青少年初期最明顯，成年前後多數人會減輕。它不會讓大腦逐漸退化，也不影響壽命。輕微的不必治療；影響生活時，先用行為訓練，需要時再用藥。比較困擾人的，常是同時存在的注意力不足、強迫或焦慮。"
+mechanism:
+  text: "研究指向幾個腦區的運作和一般人不同，包括基底核、額葉和大腦皮質，也牽涉多巴胺、血清素等傳訊物質。很多人在抽動前會先有一股衝動或不舒服的感覺，做出動作後才緩解。"
+  src: [nin-ts]
+causes:
+  - text: "多個基因和環境因素一起造成，真正原因還不清楚。家族裡常見抽動或強迫行為，男生比女生多。興奮或焦慮時會加重，平靜專心時會減輕。"
+    src: [nin-ts]
+signs:
+  - text: "動作抽動如眨眼、聳肩、扮鬼臉；聲音抽動如清喉嚨、吸鼻子、重複別人的話。說髒話其實很少見。種類、位置和頻率會一直變。"
+    src: [nin-ts, mg-ts]
+detection:
+  - text: "不用抽血或照影像。醫師確認動作和聲音兩種抽動都出現過、持續至少一年，而且不是藥物或其他疾病造成，就能診斷。眨眼和吸鼻子常先被當成眼睛或過敏的問題。"
+    src: [nin-ts]
+numbers:
+  - label: 台灣的盛行率（含慢性抽動症）
+    value: 每 10 萬人 84.18 人
+    asOf: '2015'
+    src: ts-tw
+    basis: study
+    note: "健保資料，年齡與性別標準化。2007 年是 37.51 人；男性約為女性的 3.65 倍。"
+care:
+  - when: 輕微、不影響生活
+    text: "不必治療。讓本人、家人和老師了解這不是故意的，本身就是第一步。"
+    src: [nin-ts, ts-psy]
+  - when: 影響上學或社交
+    text: "歐洲指引建議先做行為訓練；沒有效果或做不到時再用藥，也可以一起用。注意力不足、強迫和焦慮要另外評估。"
+    src: [ts-psy, ts-drug, nin-ts]
+treatments:
+  - kind: other
+    title: 行為訓練（CBIT）
+    text: "學會察覺抽動前的衝動，改做另一個動作來抵消。126 名兒童的試驗中，10 週後明顯改善的比例是 52.5%，支持性治療組 18.5%；兩組合計有 4% 的人抽動變嚴重。"
+    src: [ts-cbit]
+  - kind: drug
+    title: aripiprazole 等多巴胺藥物
+    text: "台灣核准 aripiprazole 用於妥瑞氏症，也是歐洲專家的首選藥。121 名兒童和青少年的試驗中，8 週後抽動分數比安慰劑多降 5.5 分；出現副作用的比例是 86.9% 和 65.5%，都屬輕到中度。"
+    src: [ts-drug, ts-ari, tfda]
+  - kind: drug
+    title: clonidine 與 guanfacine
+    text: "原本是降血壓藥，整合 39 項試驗的分析認為，效果比安慰劑好，但不如抗精神病藥；同時有注意力不足過動症的人可以考慮。clonidine 在台灣核准的用途只有高血壓，guanfacine 目前沒有有效的許可證。"
+    src: [ts-drug, ts-nma, tfda]
+taiwan:
+  - text: "健保資料顯示，兒童與青少年每年新診斷的比例，從 2007 年每 10 萬人 19.58 人升到 2015 年的 31.79 人，成人則下降。"
+    src: [ts-tw]
+research:
+  - title: 換一種多巴胺受體：ecopipam
+    stage: phase3
+    text: "現有藥物擋的是 D2 受體，容易變胖或動作異常；ecopipam 改擋 D1。三期試驗先讓 216 人用藥，有效的人再隨機續用或換成安慰劑，續用藥的兒童與青少年，復發的風險約為換成安慰劑者的一半；成人人數太少，還看不出差別。常見副作用是嗜睡、焦慮和頭痛。美國到 2026 年 12 月的新藥核准清單裡還沒有它，台灣也沒有許可證。"
+    src: [ts-eco, ts-eco2, fda26, tfda]
+  - title: 找出影響大的基因
+    stage: lab
+    text: "2026 年 9 月的研究分析 3,964 名強迫症或慢性抽動症的人，找到 36 個影響較大的基因，兩種病有不少重疊。這能幫忙尋找新藥方向，還不能用來診斷。"
+    src: [ts-exome]
+genes:
+  - symbol: SLITRK1
+    text: "影響神經細胞怎麼生長和連結。只在少數病人身上看到變化，關聯還沒有定論。"
+    src: [mg-ts, nin-ts]
+trials:
+  cond: Tourette Syndrome
+related: [adhd, ocd, anxiety-disorders, dystonia, autism]
+glossary: [placebo, control-group, receptor, side-effect]
+sources:
+  - key: nin-ts
+    title: "Tourette Syndrome"
+    publisher: "美國國家神經疾病與中風研究所（NINDS）"
+    url: https://www.ninds.nih.gov/health-information/disorders/tourette-syndrome
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mg-ts
+    title: "Tourette syndrome"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/condition/tourette-syndrome/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: ts-tw
+    title: "Incidence and prevalence of Tourette syndrome and chronic tic disorders in Taiwan: a nationwide population-based study"
+    publisher: "Social Psychiatry and Psychiatric Epidemiology"
+    url: https://pubmed.ncbi.nlm.nih.gov/35467133/
+    type: paper
+    lang: en
+    published: '2022-04-25'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: ts-psy
+    title: "European clinical guidelines for Tourette syndrome and other tic disorders-version 2.0. Part II: psychological interventions"
+    publisher: "European Child & Adolescent Psychiatry"
+    url: https://pubmed.ncbi.nlm.nih.gov/34313861/
+    type: paper
+    lang: en
+    published: '2021-07-27'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: ts-drug
+    title: "European clinical guidelines for Tourette syndrome and other tic disorders-version 2.0. Part III: pharmacological treatment"
+    publisher: "European Child & Adolescent Psychiatry"
+    url: https://pubmed.ncbi.nlm.nih.gov/34757514/
+    type: paper
+    lang: en
+    published: '2021-11-10'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: ts-cbit
+    title: "Behavior therapy for children with Tourette disorder: a randomized controlled trial"
+    publisher: "JAMA"
+    url: https://pubmed.ncbi.nlm.nih.gov/20483969/
+    type: paper
+    lang: en
+    published: '2010-05-19'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: ts-ari
+    title: "Randomized, double-blind, placebo-controlled trial of aripiprazole oral solution in children and adolescents with Tourette's disorder"
+    publisher: "Child and Adolescent Psychiatry and Mental Health"
+    url: https://pubmed.ncbi.nlm.nih.gov/39026306/
+    type: paper
+    lang: en
+    published: '2024-07-18'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: "依成分英文名查有效許可證與適應症；查不到許可證的藥視為台灣未核准。"
+  - key: ts-nma
+    title: "Comparative efficacy, tolerability, and acceptability of pharmacological interventions for the treatment of children, adolescents, and young adults with Tourette's syndrome: a systematic review and network meta-analysis"
+    publisher: "The Lancet Child & Adolescent Health"
+    url: https://pubmed.ncbi.nlm.nih.gov/36528030/
+    type: paper
+    lang: en
+    published: '2022-12-14'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: ts-eco
+    title: "Efficacy and Safety of Ecopipam for Tourette Syndrome: A Phase 3 Randomized Clinical Trial"
+    publisher: "JAMA Neurology"
+    url: https://pubmed.ncbi.nlm.nih.gov/42189524/
+    type: paper
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: ts-eco2
+    title: "Ecopipam for Tourette Syndrome: A Randomized Trial"
+    publisher: "Pediatrics"
+    url: https://pubmed.ncbi.nlm.nih.gov/36628546/
+    type: paper
+    lang: en
+    published: '2023-02-01'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: fda26
+    title: "Novel Drug Approvals for 2026"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+    type: regulator
+    lang: en
+    published: '2026-12-21'
+    accessed: '2026-12-25'
+  - key: ts-exome
+    title: "Whole-exome sequencing in individuals with obsessive-compulsive disorder and chronic tic disorders identifies 36 large-effect risk genes"
+    publisher: "Nature Neuroscience"
+    url: https://pubmed.ncbi.nlm.nih.gov/42680906/
+    type: paper
+    lang: en
+    published: '2026-09-01'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-9
+  checkedBy: disease-checker-s
+  checkedOn: '2026-12-25'
+  notes: 更正行為訓練試驗變差比例的對象與 guanfacine 許可證狀態，補上成人結果不明

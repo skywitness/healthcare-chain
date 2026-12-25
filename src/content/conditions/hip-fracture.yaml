@@ -1,0 +1,167 @@
+kind: disease
+nameZh: 髖部骨折
+nameEn: Hip fracture
+aliases: [股骨頸骨折, 股骨粗隆間骨折, 髖關節骨折]
+group: bone-muscle
+depth: short
+codes:
+  icd10: [S72.0, S72.1, S72.2]
+spot: m-full-bones
+oneLiner: "大腿骨最上端斷裂，多半是骨質疏鬆的長輩輕輕一跌造成"
+summary: "髖部骨折是大腿骨接近髖關節的地方斷掉。長輩多半因為骨質疏鬆，在家裡跌一跤就發生。它不只是骨頭的問題：臥床會帶來肺炎、血栓和壓瘡，國際上約五分之一的人在一年內過世。目前的做法是儘快手術、早點下床，之後治療骨質疏鬆，避免再斷一次。"
+mechanism:
+  text: "骨頭的密度變低後，承受不了跌倒的撞擊，有時甚至先斷才跌倒。斷在股骨頸時，供應股骨頭的血管常一起受傷，骨頭不容易長好。"
+  src: [oi]
+types:
+  - name: "股骨頸骨折"
+    text: "在關節囊裡面，約占三分之一。移位時多半換人工關節。"
+    src: [jama, oi]
+  - name: "粗隆間骨折"
+    text: "在關節囊外面，約占一半，多用骨板或髓內釘固定。"
+    src: [jama, oi]
+causes:
+  - text: "年紀大、骨密度低、曾經骨折、肌力差、視力不好和抽菸都會增加風險。女性停經後骨質流失快，比男性常見。年輕人發生時，多半是車禍或高處墜落。"
+    src: [jama, oi]
+signs:
+  - text: "跌倒後鼠蹊部或大腿上段劇痛，站不起來。受傷的腿看起來較短、往外轉。少數沒有移位的骨折還能勉強走，容易被忽略。"
+    src: [oi]
+detection:
+  - text: "多數照 X 光就能確定。X 光看不出來但仍懷疑時，再做電腦斷層或磁振造影。"
+    src: [oi]
+numbers:
+  - label: "台灣一年因髖部骨折住院的人次"
+    value: "19,841"
+    asOf: "2010"
+    src: tw10
+    basis: study
+    note: "55 歲以上健保資料；1996 年是 12,479。發生率在 2003 年後下降，但人口老化讓總數繼續增加。"
+  - label: "台灣髖部骨折手術後一年內的死亡率"
+    value: "16.8%"
+    asOf: "2009"
+    src: tw17
+    basis: study
+    note: "2000–2009 年手術、60 歲以上 5,442 人的健保資料，不含住院期間死亡的人。"
+care:
+  - when: "剛骨折"
+    text: "大多需要手術。美國骨科醫學會說明，在 24 到 48 小時內開刀可能減少併發症；有心肺疾病或吃抗凝血藥的人，要先把身體調整好。"
+    src: [oi]
+  - when: "手術後"
+    text: "早點下床。26 項研究、近 30 萬人的整理發現，術後 24 到 48 小時內下床的人，死亡和肺炎都較少。這些多是觀察性研究，能早下床的人本來就可能比較健康。"
+    src: [mob]
+treatments:
+  - kind: surgery
+    title: "人工關節或內固定"
+    text: "股骨頸移位的長輩多換半人工髖關節，活動力好的人可考慮全人工關節；粗隆間骨折用骨板或髓內釘固定。英國 1,225 人的試驗發現，半人工關節用骨水泥固定，四個月後生活品質稍好，周圍再骨折也較少（0.5% 對 2.1%）。"
+    src: [oi, cement]
+  - kind: drug
+    title: "治療骨質疏鬆"
+    text: "雙磷酸鹽或 denosumab 等藥物降低再骨折的風險。denosumab 中斷後，脊椎骨折的風險會明顯上升，開始和停止都要由醫師安排。"
+    drugs: [denosumab]
+    src: [jama, nhri]
+  - kind: lifestyle
+    title: "復健與防跌"
+    text: "做物理治療、練肌力，並請醫師檢視會增加跌倒風險的藥物。約四到七成的人能在半年內恢復原本的基本生活能力。"
+    src: [jama]
+taiwan:
+  - text: "國衛院分析 2008–2018 年 33 萬多名髖部骨折病人：長效骨鬆針劑的使用比例從 2% 升到 62%，再骨折風險下降 15%。但台灣的骨鬆性骨折病人只有約三成開始用藥，其中約六成在第二年停藥。"
+    src: [nhri]
+research:
+  - title: "六小時內就開刀"
+    stage: clinical
+    text: "HIP ATTACK 試驗在 17 國收 2,970 人，比較儘快手術（中位數 6 小時）和一般流程（中位數 24 小時）。90 天死亡率 9% 對 10%，主要併發症都是 22%，沒有明顯差別。"
+    src: [attack]
+  - title: "比較不會脫臼的人工關節"
+    stage: clinical
+    text: "2026 年發表的 Duality 試驗在瑞典和英國收 1,600 名 65 歲以上、股骨頸移位骨折要換全人工髖關節的人。改用雙動式髖臼，一年內脫臼的比例是 1.3%，傳統設計是 4.2%。"
+    src: [duality]
+trials:
+  cond: "Hip Fracture"
+related: [osteoporosis, sarcopenia, osteonecrosis, delirium, venous-thromboembolism]
+glossary: [randomization, control-group, real-world-evidence, side-effect]
+sources:
+  - key: oi
+    title: "Hip Fractures"
+    publisher: "美國骨科醫學會（AAOS）OrthoInfo"
+    url: "https://www.orthoinfo.org/bodypart/hip-thigh/hip-fractures/"
+    type: association
+    lang: en
+    accessed: '2026-12-25'
+  - key: jama
+    title: "Hip Fractures: A Review"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42461643/"
+    type: paper
+    lang: en
+    published: "2026-08-11"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw10
+    title: "Trends in hip fracture rates in Taiwan: a nationwide study from 1996 to 2010"
+    publisher: "Osteoporosis International"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27858121/"
+    type: paper
+    lang: en
+    published: "2016-11-17"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw17
+    title: "One-Year Readmission Risk and Mortality after Hip Fracture Surgery: A National Population-Based Study in Taiwan"
+    publisher: "Aging and Disease"
+    url: "https://pubmed.ncbi.nlm.nih.gov/28840055/"
+    type: paper
+    lang: en
+    published: "2017-07-21"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: mob
+    title: "Early mobilization within 24 to 48 h improves postoperative clinical outcomes in older adults with hip fracture: A systematic review and meta-analysis"
+    publisher: "International Journal of Nursing Studies"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42600233/"
+    type: paper
+    lang: en
+    published: "2026-07-31"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: cement
+    title: "Cemented or Uncemented Hemiarthroplasty for Intracapsular Hip Fracture"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35139272/"
+    type: paper
+    lang: en
+    published: "2022-02-10"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: nhri
+    title: "國衛院研究 提升抗骨鬆長效針劑使用率 有效降低再次骨鬆性骨折風險"
+    publisher: "衛生福利部／國家衛生研究院"
+    url: "https://mohw.gov.tw/cp-16-81505-1.html"
+    type: government
+    lang: zh-TW
+    published: "2025-02-13"
+    accessed: '2026-12-25'
+  - key: attack
+    title: "Accelerated surgery versus standard care in hip fracture (HIP ATTACK): an international, randomised, controlled trial"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32050090/"
+    type: paper
+    lang: en
+    published: "2020-02-09"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: duality
+    title: "Dual mobility versus standard cups in total hip replacement for displaced femoral neck fractures (Duality): an international, multicentre, randomised, controlled, superiority trial"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42392114/"
+    type: paper
+    lang: en
+    published: "2026-07-02"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-17
+  checkedBy: disease-checker-s
+  checkedOn: '2026-12-25'
+  notes: 更正兩項手術試驗的階段標示與受試者條件，其餘死亡率、台灣人數與用藥比例核對無誤

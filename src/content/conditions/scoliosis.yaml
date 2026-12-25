@@ -1,0 +1,126 @@
+kind: disease
+nameZh: 脊椎側彎
+nameEn: Scoliosis
+aliases: [脊柱側彎, 青少年原發性脊椎側彎]
+group: bone-muscle
+depth: short
+codes:
+  icd10: [M41]
+spot: m-torso-spine
+picture: spine
+oneLiner: "脊椎往旁邊彎又扭轉，多在青春期發現，多數角度小不必治療"
+summary: "從背後看，脊椎本來應該是一直線。側彎的人會彎成 C 形或 S 形，骨頭同時扭轉。最常見的一型在 10 歲到長大成人之間出現，原因不明，很少會痛。小角度定期追蹤就好；還在長高、角度中等的孩子可以穿背架，不讓它繼續彎；角度很大才需要手術。"
+mechanism:
+  text: "脊椎往側面彎曲，每一節也跟著旋轉，把一側的肋骨或肩胛骨頂出來。醫師用 X 光量彎曲的角度（Cobb 角）。青春期抽高時，角度可能在短時間內變大；長完以後，通常不會再快速惡化。"
+  src: [oi]
+causes:
+  - text: "大多數是「原發性」，意思是找不到確切原因。約三成病人有家族史。背重書包或姿勢不好不會造成側彎。"
+    src: [oi]
+  - text: "少數來自出生時脊椎沒長好，或腦性麻痺、肌肉萎縮症等神經肌肉疾病。"
+    src: [oi]
+signs:
+  - text: "兩邊肩膀不一樣高、一側肩胛骨或肋骨凸出、腰線不對稱、骨盆一高一低。很少會痛。"
+    src: [oi]
+detection:
+  - text: "篩檢時請孩子併腳、膝蓋打直往前彎，從背後看兩側是否一樣高。可疑時照全脊椎 X 光量角度。"
+    src: [oi, taitung]
+numbers:
+  - label: "台東市國小學童有脊椎側彎的比例"
+    value: "1.98%"
+    asOf: "2001"
+    src: taitung
+    basis: study
+    note: "篩檢 5,611 名學童，平均角度只有 8.8 度，超過 5 度就算在內。側彎多在 10 歲以後出現，這項研究沒有包括國中生。"
+care:
+  - when: "角度小於 25 度，或快長完了"
+    text: "定期回診、照 X 光追蹤，確認角度有沒有變大。"
+    src: [oi]
+  - when: "25 到 45 度，還在長高"
+    text: "考慮穿背架。目標是不再惡化，不是把脊椎扳直。"
+    src: [oi]
+  - when: "超過 45 到 50 度"
+    text: "考慮手術，因為很大的彎曲不處理，可能繼續惡化到影響肺功能。"
+    src: [oi]
+treatments:
+  - kind: device
+    title: "背架"
+    text: "在衣服底下撐住軀幹。美國 BRAIST 試驗隨機分組的 116 人中，長大後角度沒有到 50 度的，穿背架組 75%、只觀察組 42%；穿得愈久效果愈好。"
+    src: [braist]
+  - kind: surgery
+    title: "脊椎融合手術"
+    text: "用鋼釘和鋼棒矯正彎曲，讓幾節脊椎長成一塊。這是目前的標準手術，代價是那一段不能再彎。"
+    src: [oi, ais25]
+research:
+  - title: "只在晚上穿背架"
+    stage: clinical
+    text: "瑞典試驗收 135 名 25 到 40 度的孩子。角度沒有增加超過 6 度的比例，夜間背架加運動組 76%、側彎專用體操組 58%、一般運動組 53%。只有夜間背架明顯勝過一般運動；兩年後三組各有 9 人開刀。"
+    src: [night]
+  - title: "不融合的繩索矯正"
+    stage: clinical
+    text: "椎體繩索牽引（VBT）用一條繩子拉住凸側，讓孩子邊長高邊變直，保留活動度。2026 年發表的 74 人追蹤五年以上，平均角度從 48 度降到 26 度，但 66% 疑似斷繩，21.6% 要再開刀。這項研究沒有對照組。"
+    src: [vbt]
+trials:
+  cond: "Scoliosis"
+related: [cerebral-palsy, duchenne-muscular-dystrophy, spinal-muscular-atrophy, marfan-syndrome, neurofibromatosis, low-back-pain]
+glossary: [randomization, control-group]
+sources:
+  - key: oi
+    title: "Idiopathic Scoliosis in Children and Adolescents"
+    publisher: "美國骨科醫學會（AAOS）OrthoInfo"
+    url: "https://www.orthoinfo.org/bodypart/back/idiopathic-scoliosis-in-children-and-adolescents/"
+    type: association
+    lang: en
+    accessed: '2026-12-25'
+  - key: taitung
+    title: "台東市國小學童脊柱側彎之研究"
+    publisher: "Rehabilitation Practice and Science（台灣復健醫學會期刊）"
+    url: "https://rps.researchcommons.org/journal/vol29/iss1/4/"
+    type: paper
+    lang: zh-TW
+    published: "2001"
+    accessed: '2026-12-25'
+    note: "讀取的是期刊網頁的英文摘要。"
+  - key: braist
+    title: "Effects of bracing in adolescents with idiopathic scoliosis"
+    publisher: "The New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/24047455/"
+    type: paper
+    lang: en
+    published: "2013-09-19"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: ais25
+    title: "Adolescent Idiopathic Scoliosis: Advances in Diagnosis and Management"
+    publisher: "Current Reviews in Musculoskeletal Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39738882/"
+    type: paper
+    lang: en
+    published: "2024-12-30"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: night
+    title: "Nighttime Bracing or Exercise in Moderate-Grade Adolescent Idiopathic Scoliosis: A Randomized Clinical Trial"
+    publisher: "JAMA Network Open"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38285447/"
+    type: paper
+    lang: en
+    published: "2024-01-02"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: vbt
+    title: "Outcomes and Complications of Vertebral Body Tethering in Skeletally Immature Patients with Idiopathic Scoliosis"
+    publisher: "The Journal of Bone and Joint Surgery. American Volume"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41875234/"
+    type: paper
+    lang: en
+    published: "2026-03-24"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-17
+  checkedBy: disease-checker-s
+  checkedOn: '2026-12-25'
+  notes: 更正兩項背架與手術研究的階段標示，補上台東篩檢的角度標準與試驗的惡化定義

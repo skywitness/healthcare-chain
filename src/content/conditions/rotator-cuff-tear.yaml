@@ -1,0 +1,132 @@
+kind: disease
+nameZh: 旋轉肌袖撕裂
+nameEn: Rotator cuff tear
+aliases: [旋轉肌袖破裂, 旋轉肌斷裂, 肩袖撕裂]
+group: bone-muscle
+depth: short
+codes:
+  icd10: [M75.1, S46.0]
+spot: m-full-muscles
+picture: muscles
+oneLiner: "肩膀深處帶動手臂的肌腱磨損或斷裂，抬手痛、沒力氣"
+summary: "旋轉肌袖是包住肩關節的四條肌腱，負責抬手和轉動手臂。多數撕裂是年紀大了慢慢磨出來的，少數是跌倒或提重物時扯斷。很多人有撕裂卻不痛，所以影像上看到破損，不代表它就是疼痛的原因。多數病人靠復健就能恢復功能，年輕、活動量大或外傷撕裂的人較常需要手術。"
+mechanism:
+  text: "肌腱像繩子一樣連接肩胛骨的肌肉和上臂骨。反覆摩擦、年紀增加後血液供應變差，繩子先起毛，再局部破，最後可能整條脫離骨頭。"
+  src: [oi]
+types:
+  - name: "部分撕裂"
+    text: "只破一部分厚度，肌腱還連在骨頭上。"
+    src: [oi]
+  - name: "全層撕裂"
+    text: "破了一個洞，嚴重時整條和骨頭分開。"
+    src: [oi]
+causes:
+  - text: "40 歲以後風險增加。長期舉手過頭的工作或運動，例如油漆、木工、網球、棒球投手，較容易磨損。"
+    src: [oi]
+signs:
+  - text: "抬手、放下時痛，壓著那一側睡覺會痛醒，手臂沒力，梳頭、穿衣變困難。突然扯斷時會劇痛，馬上使不出力。"
+    src: [oi]
+detection:
+  - text: "醫師先檢查活動度和力氣，再用超音波或磁振造影看肌腱。結果要和症狀一起判斷：芬蘭 2026 年發表的研究替 602 名 41 到 76 歲的民眾照肩膀磁振造影，98.7% 有肌腱異常，不痛的肩膀也有 96%。"
+    src: [oi, mri]
+numbers:
+  - label: "日本一個村莊居民有全層撕裂的比例"
+    value: "22.1%"
+    asOf: "2013"
+    src: village
+    basis: study
+    note: "664 人接受超音波檢查；50 多歲 10.7%、80 多歲 36.6%。約三分之二的人沒有症狀。"
+care:
+  - when: "慢慢磨損造成"
+    text: "先復健。美國骨科醫學會估計，八成到八成五的病人不開刀就能減痛、改善功能，雖然肌腱本身多半不會自己長回去。"
+    src: [oi]
+  - when: "外傷撕裂、年輕、需要用力舉手"
+    text: "較常建議手術。不開刀時要留意，撕裂可能隨時間變大。"
+    src: [oi]
+treatments:
+  - kind: lifestyle
+    title: "復健運動"
+    text: "練強旁邊的肌肉，讓它們分擔工作，也恢復活動度。"
+    src: [oi]
+  - kind: drug
+    title: "止痛藥與類固醇注射"
+    text: "吃藥和復健還不夠時，可以局部注射。平均約三分之二的人疼痛會減輕，至少維持三個月；長期反覆打有風險。"
+    src: [oi]
+  - kind: surgery
+    title: "肌腱修補手術"
+    text: "把肌腱重新固定回上臂骨。修好的肌腱可能再裂：一項 2025 年發表的試驗，一般修補組兩年後有 35% 再次撕裂。"
+    src: [oi, patch]
+research:
+  - title: "加一片膠原蛋白貼片"
+    stage: clinical
+    text: "西班牙團隊的試驗讓 124 人隨機在縫合處加或不加牛膠原蛋白貼片。兩年後再撕裂的比例是 12.3% 對 35.1%，但疼痛和功能分數沒有差別。"
+    src: [patch]
+  - title: "用骨鬆藥減少再撕裂"
+    stage: phase2
+    text: "80 名沒有骨質疏鬆的人，手術時隨機打一劑 zoledronic acid 或安慰劑。半年後再撕裂的比例是 15% 對 35%。這是單一醫院的小型試驗，還要更大的研究；這種用途在台灣未核准。"
+    src: [zol, tfda]
+trials:
+  cond: "Rotator Cuff Tears"
+related: [frozen-shoulder, tendinopathy, osteoarthritis, osteoporosis]
+glossary: [ct-mri, randomization, placebo, phase-2]
+sources:
+  - key: oi
+    title: "Rotator Cuff Tears"
+    publisher: "美國骨科醫學會（AAOS）OrthoInfo"
+    url: "https://www.orthoinfo.org/bodypart/shoulder/rotator-cuff-tears/"
+    type: association
+    lang: en
+    accessed: '2026-12-25'
+  - key: mri
+    title: "Incidental Rotator Cuff Abnormalities on Magnetic Resonance Imaging"
+    publisher: "JAMA Internal Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41697693/"
+    type: paper
+    lang: en
+    published: "2026-04-01"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: village
+    title: "Prevalence of symptomatic and asymptomatic rotator cuff tears in the general population: From mass-screening in one village"
+    publisher: "Journal of Orthopaedics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/24403741/"
+    type: paper
+    lang: en
+    published: "2013-02-26"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: patch
+    title: "Augmentation of a Posterosuperior Cuff Repair With a Bovine Bioinductive Collagen Implant Shows a Lower Retear Rate but Similar Outcomes Compared With No Augmentation: 2-Year Results of a Randomized Controlled Trial"
+    publisher: "Arthroscopy"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40209829/"
+    type: paper
+    lang: en
+    published: "2025-04-08"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: zol
+    title: "Intraoperative Zoledronic Acid for Arthroscopic Rotator Cuff Repair: Short-Term Results From a Prospective, Randomized, Placebo-Controlled Phase II Trial"
+    publisher: "The American Journal of Sports Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41549490/"
+    type: paper
+    lang: en
+    published: "2026-01-18"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: '2026-12-25'
+    note: "依成分英文名查有效許可證與適應症；查不到許可證的藥視為台灣未核准。"
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-17
+  checkedBy: disease-checker-s
+  checkedOn: '2026-12-25'
+  notes: 補上注射效果的時間與風險，貼片試驗改標臨床研究

@@ -1,0 +1,123 @@
+kind: disease
+nameZh: 水腦症
+nameEn: Hydrocephalus
+aliases: [腦積水, 常壓性水腦症, NPH]
+group: brain-nerve
+depth: short
+codes:
+  icd10: [G91, Q03]
+spot: m-head-brain
+picture: brain-inside
+oneLiner: "腦中的水排不掉，腦室撐大，壓迫到腦組織"
+summary: "腦和脊髓泡在腦脊髓液裡，身體不斷製造，也不斷回收。流動的路被堵住，或回收變慢，水就積在腦室裡，把腦組織往外推。嬰兒會頭圍變大；長者則可能走路像腳黏在地上、記性變差、憋不住尿。主要做法是裝一條引流管，或用內視鏡打開新的通路。對長者來說，手術能讓走路變好已有試驗支持，對記憶的幫助還不確定。"
+mechanism:
+  text: "腦脊髓液在腦室裡產生，流過狹窄的通道，最後回到血液。通道塞住，或表面的回收構造吸收不良，液體就越積越多，腦室擴大，壓力傷到周圍的腦組織。"
+  src: [nin-hyd]
+types:
+  - name: 先天性水腦症
+    nameEn: Congenital hydrocephalus
+    text: "出生時就有，可能來自基因、腦或脊椎的發育問題，或懷孕時的感染。早產兒腦室出血也會造成。"
+    src: [nin-hyd]
+  - name: 常壓性水腦症
+    nameEn: Normal pressure hydrocephalus
+    text: "多見於長者。水積得很慢，腦壓沒有明顯升高，但走路、思考和控制小便會逐漸變差。"
+    src: [nin-hyd]
+causes:
+  - text: "任何年紀都可能因腦出血、頭部外傷、腦膜炎或腦瘤而引起。有些長者的常壓性水腦症找不到原因，醫學上稱為「原因不明」型。"
+    src: [nin-hyd, hyd-tw]
+signs:
+  - text: "嬰兒：頭頂囟門鼓起、眼睛往下看、發育變慢。長者：走路腳抬不起來、健忘、頻尿或失禁。"
+    src: [nin-hyd]
+detection:
+  - text: "胎兒和嬰兒先用超音波，大一點的孩子和成人做磁振造影，急診則用電腦斷層。長者可以先抽掉一些腦脊髓液，看走路有沒有變快，幫忙判斷手術有沒有用。"
+    src: [nin-hyd, hyd-pens]
+numbers:
+  - label: 台灣健保資料中的長者病人
+    value: 2,053 人
+    asOf: '2018'
+    src: hyd-tw
+    basis: study
+    note: "2001–2018 年診斷為原因不明常壓性水腦症、60 歲以上的人。這是研究納入的人數，不是盛行率。"
+care:
+  - when: 確診而且有症狀
+    text: "主要靠手術。裝了引流管的人要定期回診，因為管子可能堵住或感染，堵住時就要更換。頭痛、嘔吐、叫不太醒都是水腦症的表現，出現時要立刻就醫。"
+    src: [nin-hyd]
+treatments:
+  - kind: surgery
+    title: 引流管（分流手術）
+    text: "把一條細管放進腦室，從皮膚下接到腹腔或胸腔，讓多餘的水被身體吸收。"
+    src: [nin-hyd]
+  - kind: surgery
+    title: 內視鏡第三腦室造口
+    text: "在第三腦室底部開一個小洞，讓水繞過堵住的地方，不必在體內留管子。嬰兒有時會同時燒灼製造腦脊髓液的組織。"
+    src: [nin-hyd]
+taiwan:
+  - text: "台灣研究比較有沒有手術的長者，追蹤最長 16 年，裝引流管的人後來得阿茲海默症的較少，整體失智的差別則不明顯。這是觀察性研究，能開刀的人本來就可能比較健康，不能證明手術能預防失智。"
+    src: [hyd-tw]
+research:
+  - title: 引流手術終於通過安慰劑考驗
+    stage: clinical
+    text: "2025 年發表的 PENS 試驗替 99 名長者都裝了可調式引流管，一半打開、一半幾乎關閉。三個月後，打開的一組每秒多走 0.23 公尺，關閉的一組幾乎沒變；認知和漏尿沒有明顯差別。打開組跌倒較少，但硬腦膜下出血較多（12% 對 2%），站起來就頭痛的人也較多。參加者都是事先抽液後走路有進步的人。"
+    src: [hyd-pens]
+  - title: 用藥代替手術還行不通
+    stage: phase2
+    text: "瑞典 50 人的試驗讓等待手術的病人服用 acetazolamide 或安慰劑，走路沒有改善，因副作用停用的人反而較多（36% 對 8%）。"
+    src: [hyd-drain]
+genes:
+  - symbol: L1CAM
+    text: "協助神經細胞彼此黏附。變化會讓腦中通道狹窄，造成男嬰的先天性水腦症。"
+    src: [mg-l1]
+trials:
+  cond: Hydrocephalus
+related: [neural-tube-defects, preterm-birth, brain-aneurysm, traumatic-brain-injury, alzheimers-disease, meningitis-encephalitis]
+glossary: [placebo, control-group, ct-mri, real-world-evidence]
+sources:
+  - key: nin-hyd
+    title: "Hydrocephalus"
+    publisher: "美國國家神經疾病與中風研究所（NINDS）"
+    url: https://www.ninds.nih.gov/health-information/disorders/hydrocephalus
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: hyd-pens
+    title: "A Randomized Trial of Shunting for Idiopathic Normal-Pressure Hydrocephalus"
+    publisher: "The New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/40960253/
+    type: paper
+    lang: en
+    published: '2025-09-16'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: hyd-tw
+    title: "Cerebrospinal fluid shunt surgery reduces the risk of developing dementia and Alzheimer's disease in patients with idiopathic normal pressure hydrocephalus: a nationwide population-based propensity-weighted cohort study"
+    publisher: "Fluids and Barriers of the CNS"
+    url: https://pubmed.ncbi.nlm.nih.gov/38355601/
+    type: paper
+    lang: en
+    published: '2024-02-14'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: hyd-drain
+    title: "Safety, tolerability, and efficacy of acetazolamide in idiopathic normal pressure hydrocephalus (DRAIN) in Sweden"
+    publisher: "The Lancet Neurology"
+    url: https://pubmed.ncbi.nlm.nih.gov/42127932/
+    type: paper
+    lang: en
+    published: '2026-06'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: mg-l1
+    title: "L1 syndrome"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/condition/l1-syndrome/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-9
+  checkedBy: disease-checker-s
+  checkedOn: '2026-12-25'
+  notes: 刪除來源沒有的終身更換次數與誤認為失智，手術試驗改標臨床研究，補上參加條件與副作用

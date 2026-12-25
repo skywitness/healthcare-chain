@@ -1,0 +1,174 @@
+kind: disease
+nameZh: 肌腱炎與腱鞘炎
+nameEn: Tendinopathy and tenosynovitis
+aliases: [媽媽手, 板機指, 網球肘, 肌腱病變]
+group: bone-muscle
+depth: short
+codes:
+  icd10: [M65, M77]
+spot: m-full-muscles
+picture: muscles
+oneLiner: "肌腱或包住它的鞘反覆受力後腫痛、卡住，手和手肘最常見"
+summary: "肌腱是連接肌肉和骨頭的繩子，有些地方外面還包著一層鞘。用得太多、年紀增加或有糖尿病，都可能讓肌腱磨損、鞘變厚。媽媽手、板機指和網球肘是常見的例子。多數人靠休息、護具和運動會好。打類固醇止痛很快，但在網球肘，長期效果反而比較差。"
+mechanism:
+  text: "這不只是發炎，很多病人的肌腱同時在慢慢退化，出現細小裂傷。長在手腕和手指的肌腱要穿過窄窄的通道，肌腱或通道變厚，滑動時就會痛、卡住。"
+  src: [mlp, trig, dq, elbow]
+types:
+  - name: "媽媽手"
+    nameEn: De Quervain tenosynovitis
+    text: "手腕靠大拇指那一側痛，抱小孩、擰東西時加重。懷孕和產後常見，四、五十歲的人也多。"
+    src: [dq]
+  - name: "板機指"
+    nameEn: Trigger finger
+    text: "手指彎下去後卡住，要用力才會彈開。早上起床時最明顯，手掌的手指根部可以摸到痛點。"
+    src: [trig]
+  - name: "網球肘"
+    nameEn: Lateral epicondylitis
+    text: "手肘外側痛，握力變差。不打網球的人也會得，油漆工、水電工、木工和廚師較常見。"
+    src: [elbow]
+causes:
+  - text: "反覆用力握、捏、轉手腕是主要負擔。女性、50 到 59 歲、有糖尿病或類風濕性關節炎的人風險較高，這是台灣健保資料的結果。"
+    src: [twhand, trig]
+signs:
+  - text: "關節旁邊沿著肌腱痛，活動時加重，有時半夜也會痛。"
+    src: [mlp]
+detection:
+  - text: "醫師按壓痛點、請你做特定動作，通常就能診斷。板機指和媽媽手多半不必照 X 光。"
+    src: [mlp, trig, dq]
+numbers:
+  - label: "台灣人得板機指、媽媽手的比例"
+    value: "1.07%、0.49%"
+    asOf: "2014"
+    src: twhand
+    basis: study
+    note: "2010–2014 年健保資料。"
+care:
+  - when: "剛開始"
+    text: "讓受傷的肌腱休息，用護具固定，減少引發疼痛的動作，再慢慢加入伸展和肌力訓練。"
+    src: [mlp]
+  - when: "還是痛或卡住"
+    text: "媽媽手和板機指可以考慮打類固醇，沒有改善再評估開刀鬆解。"
+    src: [dq, trig]
+treatments:
+  - kind: lifestyle
+    title: "護具與漸進運動"
+    text: "護具減少摩擦；運動讓肌腱重新適應受力。30 項試驗整理發現，網球肘病人做運動的結果，除了短期止痛之外都比打類固醇好，但效果不大，證據品質也偏低。"
+    src: [mlp, letex]
+  - kind: drug
+    title: "類固醇注射"
+    text: "打在腱鞘裡消腫。一份 2023 年的整理建議，媽媽手可以先打針再用護具固定幾週，但加上護具多出的好處不大。網球肘則要小心：短期止痛明顯，半年和一年後反而比不打的人差。"
+    src: [dqnma, lancet10]
+  - kind: surgery
+    title: "鬆解手術"
+    text: "切開變窄的鞘，讓肌腱順利滑動。2026 年整理 27 項板機指試驗，經皮鬆解的成功率高於打類固醇，沒有嚴重併發症的報告。"
+    src: [dq, trignma]
+research:
+  - title: "自體血小板注射（PRP）有沒有用"
+    stage: clinical
+    text: "把自己血液裡的血小板濃縮後打進肌腱，結果因部位而異。英國 240 人的試驗在慢性阿基里斯腱病變上比較 PRP 和假注射，半年後的功能分數是 54.4 對 53.4，沒有差別，打針處不適反而較多。肩膀旋轉肌腱的部分，2026 年整理 10 項試驗、591 人，前三個月和類固醇沒有差別，半年後 PRP 略好，差距不大。"
+    src: [prp, prpcuff]
+trials:
+  cond: "Tendinopathy"
+related: [rotator-cuff-tear, carpal-tunnel-syndrome, plantar-fasciitis, rheumatoid-arthritis, type-2-diabetes, frozen-shoulder]
+glossary: [inflammation, randomization, placebo, side-effect]
+sources:
+  - key: mlp
+    title: "Tendinitis（Medical Encyclopedia）"
+    publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+    url: "https://medlineplus.gov/ency/article/001229.htm"
+    type: government
+    lang: en
+    published: "2026-07-22"
+    accessed: '2026-12-25'
+  - key: trig
+    title: "Trigger Finger"
+    publisher: "美國骨科醫學會（AAOS）OrthoInfo"
+    url: "https://www.orthoinfo.org/bodypart/hand-wrist/trigger-finger/"
+    type: association
+    lang: en
+    accessed: '2026-12-25'
+  - key: dq
+    title: "De Quervain's Tenosynovitis"
+    publisher: "美國骨科醫學會（AAOS）OrthoInfo"
+    url: "https://www.orthoinfo.org/bodypart/hand-wrist/de-quervains-tendinosis/"
+    type: association
+    lang: en
+    accessed: '2026-12-25'
+  - key: elbow
+    title: "Tennis Elbow (Lateral Epicondylitis)"
+    publisher: "美國骨科醫學會（AAOS）OrthoInfo"
+    url: "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis/"
+    type: association
+    lang: en
+    accessed: '2026-12-25'
+  - key: twhand
+    title: "Hand tendinopathy risk factors in Taiwan: A population-based cohort study"
+    publisher: "Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30608391/"
+    type: paper
+    lang: en
+    published: "2019-01"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: letex
+    title: "Exercise interventions in lateral elbow tendinopathy have better outcomes than passive interventions, but the effects are small: a systematic review and meta-analysis of 2123 subjects in 30 trials"
+    publisher: "British Journal of Sports Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33148599/"
+    type: paper
+    lang: en
+    published: "2020-11-04"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: dqnma
+    title: "Management of de Quervain Tenosynovitis: A Systematic Review and Network Meta-Analysis"
+    publisher: "JAMA Network Open"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37889490/"
+    type: paper
+    lang: en
+    published: "2023-10-02"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: lancet10
+    title: "Efficacy and safety of corticosteroid injections and other injections for management of tendinopathy: a systematic review of randomised controlled trials"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/20970844/"
+    type: paper
+    lang: en
+    published: "2010-10-21"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: trignma
+    title: "Evidence-based management strategies for adult trigger digits: a systematic review and network meta-analysis of randomized controlled trials"
+    publisher: "Annals of Physical and Rehabilitation Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41691955/"
+    type: paper
+    lang: en
+    published: "2026-02-14"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: prp
+    title: "Effect of Platelet-Rich Plasma Injection vs Sham Injection on Tendon Dysfunction in Patients With Chronic Midportion Achilles Tendinopathy: A Randomized Clinical Trial"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34255009/"
+    type: paper
+    lang: en
+    published: "2021-07-13"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: prpcuff
+    title: "Platelet-rich plasma provides modest but durable functional benefit over corticosteroid for rotator cuff tendinopathy: A systematic review and meta-analysis of randomized controlled trials"
+    publisher: "Knee Surgery, Sports Traumatology, Arthroscopy"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42021740/"
+    type: paper
+    lang: en
+    published: "2026-04-23"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-17
+  checkedBy: disease-checker-s
+  checkedOn: '2026-12-25'
+  notes: 補上 PRP 早期沒有差別與護具好處有限，統合研究改標臨床研究，刪除來源沒有的早上僵硬與注射次數

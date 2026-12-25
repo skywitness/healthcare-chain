@@ -1,0 +1,131 @@
+kind: disease
+nameZh: 五十肩
+nameEn: Frozen shoulder (adhesive capsulitis)
+aliases: [冰凍肩, 沾黏性肩關節囊炎]
+group: bone-muscle
+depth: short
+codes:
+  icd10: [M75.0]
+spot: m-full-bones
+oneLiner: "肩關節外的膜發炎變緊，手臂自己抬不起來，別人幫忙也抬不高"
+summary: "包住肩關節的膜（關節囊）發炎、變厚、變緊，肩膀先痛後僵。40 到 60 歲最多，女性比男性常見，有糖尿病的人風險較高。多數人不用開刀會慢慢好，但可能拖到三年，也有人留下長期的不便。治療的目標是先止痛，再把活動度找回來。"
+mechanism:
+  text: "關節囊本來柔軟有彈性。發炎後變厚，長出沾黏的組織，潤滑的關節液也變少，肩膀就被「鎖住」。為什麼會開始發炎，目前還不清楚。"
+  src: [oi]
+causes:
+  - text: "糖尿病是最明確的危險因子。台灣健保資料比較 7.9 萬名新診斷的糖尿病人和 23.6 萬名對照者，三年內得五十肩的風險高約 32%。甲狀腺疾病也有關聯。"
+    src: [twdm, oi]
+  - text: "手術、骨折後肩膀長時間不動，也可能引發。"
+    src: [oi]
+signs:
+  - text: "疼痛期持續 6 週到 9 個月，愈來愈痛、愈動愈緊。冰凍期約 4 到 6 個月，痛減輕但很僵。解凍期活動度慢慢回來，要 6 個月到 2 年。"
+    src: [oi]
+detection:
+  - text: "不只自己動不了，醫師幫忙轉動肩膀時也一樣轉不開，是五十肩的特徵。診斷主要靠身體檢查；X 光、超音波和磁振造影用來排除其他問題。"
+    src: [oi, kr25]
+numbers:
+  - label: "40 到 60 歲的人得五十肩的比例"
+    value: "最高約 5%"
+    asOf: "2021"
+    src: gwas
+    basis: study
+    note: "英國遺傳研究引用的估計，不是台灣數字。"
+care:
+  - when: "疼痛明顯的早期"
+    text: "止痛藥搭配溫和的活動。關節內類固醇注射是短期內證據最清楚的做法，韓國 2025 年的指引也建議使用。"
+    src: [jama20, kr25]
+  - when: "僵硬拖很久，保守治療沒有進步"
+    text: "可以考慮麻醉下徒手鬆動或關節鏡鬆解，之後仍要持續復健。"
+    src: [oi]
+treatments:
+  - kind: drug
+    title: "關節內類固醇注射"
+    text: "65 項試驗、4,097 人的整理發現，12 週內它比不治療、安慰劑或單做物理治療更能減痛，活動也較好。更久以後，就沒有看到這麼明確的差別。"
+    src: [jama20]
+  - kind: lifestyle
+    title: "復健與居家伸展"
+    text: "在能忍受的範圍內拉開關節囊。和注射一起做，幾個月後的效果可能更好。"
+    src: [oi, jama20]
+  - kind: surgery
+    title: "麻醉下鬆動或關節鏡鬆解"
+    text: "英國 UK FROST 試驗把 503 人分成徒手鬆動、關節鏡鬆解、復健加注射三組。一年後三組的肩膀功能差距都沒有達到研究者認為重要的程度，復健加注射不必麻醉和開刀。"
+    src: [frost]
+research:
+  - title: "撐開關節囊的合併療法"
+    stage: clinical
+    text: "台北新光醫院把 70 名疼痛期的病人分成兩組。一組打兩次含類固醇的藥水撐開關節囊，加上滑囊注射、徒手鬆動和復健；另一組只做復健。半年內前者的疼痛和功能都較好。這種設計無法分辨是哪一項起作用。"
+    src: [skh]
+trials:
+  cond: "Adhesive Capsulitis"
+related: [rotator-cuff-tear, type-2-diabetes, hypothyroidism, hyperthyroidism, tendinopathy]
+glossary: [inflammation, randomization, placebo]
+sources:
+  - key: oi
+    title: "Frozen Shoulder"
+    publisher: "美國骨科醫學會（AAOS）OrthoInfo"
+    url: "https://www.orthoinfo.org/bodypart/shoulder/frozen-shoulder/"
+    type: association
+    lang: en
+    accessed: '2026-12-25'
+  - key: twdm
+    title: "Association of diabetes mellitus with the risk of developing adhesive capsulitis of the shoulder: a longitudinal population-based followup study"
+    publisher: "Arthritis Care & Research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/23281342/"
+    type: paper
+    lang: en
+    published: "2013-07"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: kr25
+    title: "Clinical Practice Guidelines for Diagnosis and Non-Surgical Treatment of Primary Frozen Shoulder"
+    publisher: "Annals of Rehabilitation Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40602400/"
+    type: paper
+    lang: en
+    published: "2025-06-30"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: gwas
+    title: "A genome-wide association study identifies 5 loci associated with frozen shoulder and implicates diabetes as a causal risk factor"
+    publisher: "PLoS Genetics"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34111113/"
+    type: paper
+    lang: en
+    published: "2021-06-10"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: jama20
+    title: "Comparison of Treatments for Frozen Shoulder: A Systematic Review and Meta-analysis"
+    publisher: "JAMA Network Open"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33326025/"
+    type: paper
+    lang: en
+    published: "2020-12-01"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: frost
+    title: "Management of adults with primary frozen shoulder in secondary care (UK FROST): a multicentre, pragmatic, three-arm, superiority randomised clinical trial"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33010843/"
+    type: paper
+    lang: en
+    published: "2020-10-03"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+  - key: skh
+    title: "Efficacy of Combination Therapy (Hydrodilatation and Subdeltoid Bursa Injection With Corticosteroid, Mobilization, and Physical Therapy) vs Physical Therapy Alone for Treating Frozen Shoulder: A Randomized Single-Blind Controlled Trial, Phase I"
+    publisher: "Archives of Physical Medicine and Rehabilitation"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38092231/"
+    type: paper
+    lang: en
+    published: "2023-12-11"
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要。"
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-17
+  checkedBy: disease-checker-s
+  checkedOn: '2026-12-25'
+  notes: 改寫類固醇注射長期效果與診斷特徵的說法，合併療法改標臨床研究

@@ -1,0 +1,177 @@
+kind: disease
+nameZh: 猝睡症
+nameEn: Narcolepsy
+aliases: [嗜睡症, 渴睡症]
+group: brain-nerve
+depth: short
+codes:
+  icd10: [G47.4]
+  orpha: [2073, 83465]
+spot: m-head-brain
+picture: brain-inside
+oneLiner: "大腦管不好清醒與睡眠的開關，白天突然睡著"
+summary: "猝睡症的人晚上有睡，白天還是會突然睡著，有些人大笑或激動時全身會軟掉，但意識清楚。第一型的原因是腦中製造食慾素的細胞死了，這種物質負責維持清醒。它常在 7 到 25 歲開始，容易被誤認為精神疾病，往往多年後才確診。過去的藥只能提神；2026 年美國核准了直接補上食慾素訊號的新藥，台灣還沒有。"
+mechanism:
+  text: "食慾素（又叫下視丘分泌素）像把清醒的開關固定住。少了它，清醒和做夢的睡眠會混在一起：白天突然睡著、剛入睡就做夢，或人醒著，肌肉卻像在做夢時一樣放鬆。"
+  src: [nin-nar]
+types:
+  - name: 第一型
+    nameEn: Narcolepsy type 1
+    text: "食慾素很低，多半有「猝倒」，也就是情緒激動時突然肌肉無力。"
+    src: [nin-nar]
+  - name: 第二型
+    nameEn: Narcolepsy type 2
+    text: "白天嗜睡，但通常沒有猝倒，食慾素正常，症狀較輕。"
+    src: [nin-nar]
+causes:
+  - text: "目前認為是免疫系統誤殺了製造食慾素的細胞。帶有 HLA-DQB1*06:02 基因型的人風險較高，再遇到感染等誘因就可能發病；2009 年 H1N1 流感大流行後，新病人曾明顯增加。"
+    src: [nin-nar]
+signs:
+  - text: "白天難以抵擋的睡意、猝倒、剛睡著或剛醒時身體動不了、逼真的幻覺，以及夜裡睡得斷斷續續。"
+    src: [nin-nar]
+detection:
+  - text: "在睡眠中心過一夜做多項生理檢查，隔天再測白天多快睡著、是否很快進入做夢期。必要時抽腦脊髓液量食慾素。"
+    src: [nin-nar]
+numbers:
+  - label: 台灣確診的比例
+    value: 每 10 萬人約 10 人
+    asOf: '2019'
+    src: nar-tw
+    basis: study
+    note: "2009–2019 年健保資料為 9.98 人，低於其他國家，作者認為可能有不少人沒被診斷。21 到 30 歲增加最多。"
+care:
+  - when: 確診之後
+    text: "用藥加上規律作息，白天安排短暫小睡。開車或操作機器前要特別注意安全，學校和職場也可以調整時間。"
+    src: [nin-nar]
+treatments:
+  - kind: drug
+    title: 維持清醒的藥
+    text: "modafinil 和 pitolisant 是美國睡眠醫學會對成人強烈建議的選項，兩者在台灣都有許可證。pitolisant 在美國也用來減少猝倒。它們改善症狀，不能補回食慾素。"
+    src: [nar-aasm, nin-nar, tfda]
+  - kind: drug
+    title: 控制猝倒的藥
+    text: "部分抗憂鬱藥可以減少猝倒。sodium oxybate 在美國核准用於嗜睡和猝倒，因為有安全疑慮而嚴格管制，台灣沒有許可證。"
+    src: [nin-nar, tfda]
+taiwan:
+  - text: "健保給付 modafinil 和 pitolisant，兩種只能擇一。條件是睡眠檢查符合診斷標準、嗜睡超過三個月、由有睡眠實驗室的醫院專科醫師開立，並經事前審查。"
+    src: [n-mod, n-pit]
+research:
+  - title: 補上食慾素訊號：oveporexton
+    stage: new
+    text: "兩項三期試驗共 273 名第一型病人，用藥 12 週。維持清醒的時間增加 14 到 20 分鐘，安慰劑組沒有進步；猝倒次數減少 79% 到 89%，安慰劑組減少 28% 到 39%。多數用藥者有頻尿和短暫失眠。美國在 2026 年 8 月核准給成人第一型病人，台灣沒有許可證。"
+    src: [nar-ovep, l-orz, fda26, tfda]
+  - title: 一天一次的同類藥 alixorexton
+    stage: phase2
+    text: "92 名第一型病人的試驗中，六週後能保持清醒 24 到 28 分鐘，安慰劑組 2.3 分鐘，頻尿和失眠同樣常見。試驗時間短，還要三期確認。"
+    src: [nar-alix]
+genes:
+  - symbol: HLA-DQB1
+    text: "幫免疫系統分辨敵我。*06:02 型會提高風險，單有它不足以致病。"
+    src: [nin-nar, mg-narc]
+trials:
+  cond: Narcolepsy
+companies: [takeda]
+related: [sleep-apnea, insomnia, restless-legs-syndrome, depression, influenza]
+glossary: [receptor, placebo, control-group, immune-system, nhi-taiwan]
+sources:
+  - key: nin-nar
+    title: "Narcolepsy"
+    publisher: "美國國家神經疾病與中風研究所（NINDS）"
+    url: https://www.ninds.nih.gov/health-information/disorders/narcolepsy
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nar-tw
+    title: "The prevalence, incidence, and impact of narcolepsy and idiopathic hypersomnia in Taiwan"
+    publisher: "Sleep"
+    url: https://pubmed.ncbi.nlm.nih.gov/40390183/
+    type: paper
+    lang: en
+    published: '2025'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: nar-aasm
+    title: "Treatment of central disorders of hypersomnolence: an American Academy of Sleep Medicine clinical practice guideline"
+    publisher: "Journal of Clinical Sleep Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/34743789/
+    type: paper
+    lang: en
+    published: '2021-09-01'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: "依成分英文名查有效許可證與適應症；查不到許可證的藥視為台灣未核准。"
+  - key: n-mod
+    title: "藥品給付規定 1.3.6.1 Modafinil（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: https://nhi.hematology.tw/d/1.3.6.1
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。"
+  - key: n-pit
+    title: "藥品給付規定 1.3.6.2 Pitolisant（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: https://nhi.hematology.tw/d/1.3.6.2
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。"
+  - key: nar-ovep
+    title: "Oveporexton for Narcolepsy Type 1 - Results from Two Phase 3 Trials"
+    publisher: "The New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/42714024/
+    type: paper
+    lang: en
+    published: '2026-09-09'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: l-orz
+    title: "openFDA：Orzeyful 美國仿單"
+    publisher: "美國食品藥物管理局（FDA）（openFDA）"
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ORZEYFUL%22&limit=1
+    type: regulator
+    lang: en
+    published: '2026-11-10'
+    accessed: '2026-12-25'
+  - key: fda26
+    title: "Novel Drug Approvals for 2026"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+    type: regulator
+    lang: en
+    published: '2026-12-21'
+    accessed: '2026-12-25'
+  - key: nar-alix
+    title: "Safety, tolerability, and efficacy of alixorexton, a selective orexin 2 receptor agonist for narcolepsy type 1 (Vibrance-1)"
+    publisher: "The Lancet Neurology"
+    url: https://pubmed.ncbi.nlm.nih.gov/42636845/
+    type: paper
+    lang: en
+    published: '2026-08-24'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: mg-narc
+    title: "Narcolepsy"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/condition/narcolepsy/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-9
+  checkedBy: disease-checker-s
+  checkedOn: '2026-12-25'
+  notes: 刪除來源沒有的「第一個」與多數病人帶有特定基因型的說法，其餘數字、核准日期與許可證核對無誤

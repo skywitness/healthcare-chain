@@ -1,0 +1,161 @@
+kind: disease
+nameZh: 腦動脈瘤
+nameEn: Brain aneurysm
+aliases: [顱內動脈瘤, 腦血管動脈瘤]
+group: brain-nerve
+depth: short
+codes:
+  icd10: [I67.1, I60]
+spot: m-head-brain
+picture: brain
+oneLiner: "腦血管壁變薄鼓成小泡，多數不會破，破了很危險"
+summary: "腦動脈瘤不是腫瘤，而是腦血管上一個變薄、鼓起的小泡。約 3% 的成人有，多半很小、沒有症狀，一輩子也不會破。真的破掉時，血會流進腦部周圍，引發突然而劇烈的頭痛，是會致命的急症。所以發現動脈瘤後，要衡量的是破裂風險和手術風險哪個大：有些人只要定期追蹤、控制血壓和戒菸，有些人需要把它堵起來。"
+mechanism:
+  text: "動脈瘤多半不是天生，而是隨年紀慢慢形成。血流長期衝擊，加上高血壓、抽菸和發炎，血管壁就變弱鼓起。變大的動脈瘤比較容易破。"
+  src: [ane-rev, nin-ane]
+causes:
+  - text: "高血壓和抽菸是最重要而且可以改變的因素。女性較常見，停經後風險更高。"
+    src: [ane-rev, nin-ane]
+  - text: "父母、手足或子女有動脈瘤，或本人有多囊腎、結締組織疾病的人，風險也較高。"
+    src: [nin-ane]
+signs:
+  - text: "沒破時通常沒有感覺；很大的可能壓到神經，造成半邊臉無力等症狀。"
+    src: [nin-ane]
+  - text: "破裂時會突然出現劇烈頭痛，有人形容是一輩子最痛的一次，也可能怕光或昏倒。這是急症，要立刻撥打 119。"
+    src: [nin-ane, st-2026]
+detection:
+  - text: "很多是做其他腦部檢查時意外發現。懷疑破裂時先做電腦斷層看有沒有出血，看不到時再抽腦脊髓液；血管攝影能看清楚位置和形狀。"
+    src: [nin-ane]
+numbers:
+  - label: 成人帶有未破裂腦動脈瘤的比例
+    value: 約 3%
+    asOf: '2025'
+    src: ane-rev
+    basis: study
+    note: "國際估計，不是台灣的統計。高風險族群可能到 10%。"
+care:
+  - when: 沒破、風險低
+    text: "定期做影像追蹤大小，同時控制血壓、戒菸。"
+    src: [nin-ane]
+  - when: 已經破裂
+    text: "用栓塞或開刀把動脈瘤堵住，避免再次出血，並用鈣離子阻斷劑 nimodipine 預防腦血管攣縮造成的缺血。腦中積水時可能要放引流管。"
+    src: [nin-ane, n-nimo]
+treatments:
+  - kind: device
+    title: 線圈栓塞
+    text: "導管從鼠蹊的血管進到腦部，把細小的線圈塞進動脈瘤。ISAT 試驗追蹤 1,644 名動脈瘤破裂的英國病人，10 年後仍存活的比例是栓塞組 83%、開刀組 79%；栓塞後再出血稍多，但很少見。"
+    src: [nin-ane, ane-isat]
+  - kind: surgery
+    title: 開顱夾閉
+    text: "打開頭骨，用小夾子夾住動脈瘤的開口。夾好後通常不會復發，但手術較大，可能傷到血管或造成中風。"
+    src: [nin-ane]
+  - kind: device
+    title: 血流導向支架
+    text: "在血管裡放一段細密的網管，讓血流繞過動脈瘤。常用在大的動脈瘤。"
+    src: [nin-ane]
+taiwan:
+  - text: "nimodipine 在台灣核准用於動脈瘤破裂後的腦血管攣縮，健保給付注射劑，要附電腦斷層報告。"
+    src: [tfda, n-nimo]
+research:
+  - title: 新支架不一定比較好
+    stage: clinical
+    text: "南韓 160 人的試驗比較兩種做法，對象是 7 毫米以上或復發的動脈瘤。一年後完全堵住的比例，傳統栓塞是 96.3%，血流導向支架是 75.0%，併發症差不多。更久以後的效果還要追蹤。"
+    src: [ane-fd]
+  - title: 家人要不要一起篩檢
+    stage: clinical
+    text: "荷蘭替 461 名未破裂病人的父母、手足或子女做檢查，5% 有動脈瘤，但都很小，追蹤約兩年沒有變化，也沒有人需要處理。如果家中只有未破裂的病例，作者不建議例行篩檢；有親人曾經破裂則另當別論。"
+    src: [ane-fdr]
+genes:
+  - symbol: PKD1
+    text: "變化會造成多囊腎，這些病人腦底血管長動脈瘤的機會較高。"
+    src: [mg-pkd]
+trials:
+  cond: Intracranial Aneurysm
+companies: [medtronic, stryker]
+related: [stroke, hypertension, polycystic-kidney-disease, ehlers-danlos-syndrome, hydrocephalus, aortic-aneurysm-dissection]
+glossary: [ct-mri, control-group, relative-absolute-risk]
+sources:
+  - key: ane-rev
+    title: "Epidemiology, pathogenesis, and emerging concepts in unruptured intracranial aneurysms"
+    publisher: "The Lancet Neurology"
+    url: https://pubmed.ncbi.nlm.nih.gov/41109235/
+    type: paper
+    lang: en
+    published: '2025-11'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: nin-ane
+    title: "Cerebral Aneurysms"
+    publisher: "美國國家神經疾病與中風研究所（NINDS）"
+    url: https://www.ninds.nih.gov/health-information/disorders/cerebral-aneurysms
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: st-2026
+    title: "預防中風關鍵5招 辨識徵兆分秒必爭"
+    publisher: "衛生福利部"
+    url: https://www.mohw.gov.tw/cp-16-88307-1.html
+    type: government
+    lang: zh-TW
+    published: '2026-10-28'
+    accessed: '2026-12-25'
+  - key: n-nimo
+    title: "藥品給付規定 2.2.2 Nimodipine 注射劑（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: https://nhi.hematology.tw/d/2.2.2
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。"
+  - key: ane-isat
+    title: "The durability of endovascular coiling versus neurosurgical clipping of ruptured cerebral aneurysms: 18 year follow-up of the UK cohort of the International Subarachnoid Aneurysm Trial (ISAT)"
+    publisher: "The Lancet"
+    url: https://pubmed.ncbi.nlm.nih.gov/25465111/
+    type: paper
+    lang: en
+    published: '2014-10-28'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+    note: "依成分英文名查有效許可證與適應症；查不到許可證的藥視為台灣未核准。"
+  - key: ane-fd
+    title: "Efficacy and safety of flow diverter therapy for unruptured intracranial aneurysms compared to conventional endovascular therapy: a multicentre, randomised, open-label trial in South Korea"
+    publisher: "eClinicalMedicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/42598553/
+    type: paper
+    lang: en
+    published: '2026-08-06'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: ane-fdr
+    title: "Aneurysm Prevalence and Quality of Life During Screening in Relatives of Patients With Unruptured Intracranial Aneurysms: A Prospective Study"
+    publisher: "Neurology"
+    url: https://pubmed.ncbi.nlm.nih.gov/37414571/
+    type: paper
+    lang: en
+    published: '2023-07-06'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: mg-pkd
+    title: "Polycystic kidney disease"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/condition/polycystic-kidney-disease/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-9
+  checkedBy: disease-checker-s
+  checkedOn: '2026-12-25'
+  notes: 更正兩項手術與篩檢研究的階段標示，改寫破裂徵兆與篩檢對象，補上長期效果未知

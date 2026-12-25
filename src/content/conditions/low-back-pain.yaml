@@ -1,0 +1,190 @@
+kind: disease
+nameZh: 下背痛
+nameEn: Low back pain
+aliases: [腰痛, 腰痠背痛, 背痛]
+group: bone-muscle
+depth: short
+codes:
+  icd10: [M54.5]
+spot: m-torso-spine
+picture: spine
+oneLiner: "肋骨下緣到臀部之間的痛，九成找不到單一的病灶"
+summary: "下背痛是全球造成失能最多的毛病，2023 年約有 6.35 億人受影響。約九成是非特異性，也就是查不到特定的疾病或損傷。多數人在四到六週內好轉，躺著不動反而不好。反覆或超過三個月的疼痛，以運動、衛教和心理支持為主，藥物只是輔助。"
+mechanism:
+  text: "下背承受身體大部分的重量，由骨頭、椎間盤、關節、肌肉和神經一起支撐。急性疼痛多半是肌肉或韌帶拉傷。痛久了，睡眠、情緒、工作和社交也會受影響，反過來讓人更難動起來，所以慢性下背痛不只是骨頭或肌肉的問題。"
+  src: [mlp, who]
+types:
+- name: 非特異性
+  nameEn: Non-specific
+  text: "約占九成，找不到特定的病因，但疼痛是真的。"
+  src: [who]
+- name: 特異性
+  nameEn: Specific
+  text: "由骨折、癌症、感染、椎間盤突出，或腎臟、主動脈等其他器官的問題引起，要治療原本的疾病。"
+  src: [who, mlp]
+causes:
+- text: "活動量少、抽菸、肥胖和工作時身體負荷大，都會提高風險。全球失能負擔中約三分之一和工作姿勢、體重過重、抽菸有關。台灣的調查也發現，女性、勞力工作者和骨質疏鬆的人較常下背痛。"
+  src: [who, gbd, tw03]
+signs:
+- text: "可能是悶痛或刺痛，有時傳到臀部和腿。六週內叫急性，超過十二週叫慢性。合併大小便失禁、腿無力、發燒或體重減輕時，可能有嚴重的原因，要盡快就醫。"
+  src: [who, mlp]
+detection:
+- text: "醫師靠問診和身體檢查判斷。沒有危險徵兆時，通常不需要馬上照 X 光或磁振造影，只有結果可能改變治療時才安排。懷疑特定疾病時，也可能抽血。"
+  src: [nice, mlp]
+numbers:
+- label: "台灣因背痛就醫的人數"
+  value: "2,459,715 人"
+  asOf: "2025"
+  src: yearbook
+  basis: official
+  note: "健保門、住診合計，診斷分類為「背痛（M54）」，不只下背。女性 136.8 萬人，男性 109.1 萬人。"
+- label: "台灣成人近三個月有下背痛的比例"
+  value: "25.7%"
+  asOf: "2003"
+  src: tw03
+  basis: study
+  note: "2002 到 2003 年全國訪問調查，24,435 名 20 歲以上成人。之後沒有查到同規模的調查。"
+treatments:
+- kind: lifestyle
+  title: 保持活動與運動
+  text: "頭幾天減少活動即可，不建議長時間臥床，之後逐步恢復日常。慢性疼痛的人，世界衛生組織建議衛教和運動課程。澳洲 701 名剛好轉的人中，由物理治療師指導走路的一組，復發時間中位數是 208 天，沒有介入的一組是 112 天，但腿部的小傷較多。"
+  src: [mlp, who-g, walk]
+- kind: supportive
+  title: 徒手治療與心理治療
+  text: "世界衛生組織對慢性下背痛的建議，還包括脊椎徒手治療、按摩和認知行為治療。針灸方面，美國 800 名平均 73.6 歲的病人中，加做針灸的人半年後失能改善較多，但差距很小。"
+  src: [who-g, acu]
+- kind: drug
+  title: 止痛藥
+  text: "需要時短期用非類固醇消炎藥。鴉片類止痛藥不建議常規使用：澳洲 347 名急性下背或頸部疼痛的人，用了六週後並沒有比安慰劑好，便秘等副作用反而較多。"
+  src: [who-g, opal]
+- kind: surgery
+  title: 手術
+  text: "英國指引不建議替一般下背痛做脊椎融合或人工椎間盤手術。神經被壓迫引起腿痛、影像也相符，而且其他治療無效時，才考慮減壓手術。"
+  src: [nice]
+taiwan:
+- text: "2025 年每 10 萬人中有 10,534 人因背痛用健保就醫，也就是大約一成的人，全年共看了 958 萬次。"
+  src: [yearbook]
+research:
+- title: 護腰有沒有用，結論可能改變
+  stage: clinical
+  text: "世界衛生組織的指引不建議護腰。法國 168 人的試驗發現，痛了一到六個月的人戴軟式護腰 12 週，失能分數比一般照護多降 4.7 分，也少用一些藥。差距不大，而且沒有遮盲，還要更多研究。"
+  src: [belt, who-g]
+- title: 用抗生素治背痛，沒有效
+  stage: clinical
+  text: "有人懷疑部分慢性背痛是椎間盤的細菌感染，因此開抗生素。澳洲讓 170 名慢性背痛合併椎間盤突出的人用抗生素或安慰劑，一年後的疼痛沒有差別，不良事件反而較多（40.0% 對 23.5%）。研究者認為不應該這樣用。"
+  src: [abx]
+trials: { cond: "Low Back Pain" }
+related: [herniated-disc, spinal-stenosis, ankylosing-spondylitis, osteoporosis, kidney-stones, scoliosis]
+glossary: [inflammation, placebo, control-group, randomization]
+sources:
+- key: who
+  title: "Low back pain"
+  publisher: "世界衛生組織（WHO）"
+  url: "https://www.who.int/news-room/fact-sheets/detail/low-back-pain"
+  type: government
+  lang: en
+  published: "2023-06-19"
+  accessed: "2026-12-25"
+- key: who-g
+  title: "WHO releases guidelines on chronic low back pain"
+  publisher: "世界衛生組織（WHO）"
+  url: "https://www.who.int/news/item/07-12-2023-who-releases-guidelines-on-chronic-low-back-pain"
+  type: government
+  lang: en
+  published: "2023-12-07"
+  accessed: "2026-12-25"
+- key: mlp
+  title: "Low back pain - acute: MedlinePlus Medical Encyclopedia"
+  publisher: "美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/ency/article/007425.htm"
+  type: government
+  lang: en
+  published: "2026-06-27"
+  accessed: "2026-12-25"
+- key: nice
+  title: "Low back pain and sciatica in over 16s: assessment and management (NG59)"
+  publisher: "英國國家健康與照顧卓越研究院（NICE）"
+  url: "https://www.nice.org.uk/guidance/ng59/chapter/Recommendations"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: gbd
+  title: "Global, regional, and national burden of low back pain in 204 countries and territories, 1990-2023, and its attributable risk factors: a systematic analysis for the Global Burden of Disease Study 2023"
+  publisher: "The Lancet. Rheumatology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/43148590/"
+  type: paper
+  lang: en
+  published: "2026-12-07"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: yearbook
+  title: "114 年度全民健康保險醫療統計年報（表 1、表 4、表 7，門、住診合計）"
+  publisher: "衛生福利部統計處"
+  url: "https://www.mohw.gov.tw/dl-104065-aac9899b-82c8-4867-aa00-b61e749c302f.html"
+  type: government
+  lang: zh-TW
+  published: "2026-12-18"
+  accessed: "2026-12-25"
+  note: "ZIP 檔。表 1 就診率、表 4 人數、表 7 人次。"
+- key: tw03
+  title: "Low back pain associated with sociodemographic factors, lifestyle and osteoporosis: a population-based study"
+  publisher: "Journal of rehabilitation medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/23052969/"
+  type: paper
+  lang: en
+  published: "2013"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: walk
+  title: "Effectiveness and cost-effectiveness of an individualised, progressive walking and education intervention for the prevention of low back pain recurrence in Australia (WalkBack): a randomised controlled trial"
+  publisher: "Lancet (London, England)"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38908392/"
+  type: paper
+  lang: en
+  published: "2024-06-19"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: acu
+  title: "Acupuncture for Chronic Low Back Pain in Older Adults: A Randomized Clinical Trial"
+  publisher: "JAMA network open"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40938602/"
+  type: paper
+  lang: en
+  published: "2025-09-02"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: opal
+  title: "Opioid analgesia for acute low back pain and neck pain (the OPAL trial): a randomised placebo-controlled trial"
+  publisher: "Lancet (London, England)"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37392748/"
+  type: paper
+  lang: en
+  published: "2023-06-28"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: belt
+  title: "Lumbar Belt for Nonspecific Low Back Pain: A Randomized Clinical Trial"
+  publisher: "JAMA network open"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42616499/"
+  type: paper
+  lang: en
+  published: "2026-08-03"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: abx
+  title: "Efficacy of Antibiotics for Chronic Low Back Pain With Disc Herniation: A Randomized Clinical Trial"
+  publisher: "JAMA network open"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42149593/"
+  type: paper
+  lang: en
+  published: "2026-05-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-16
+  checkedBy: disease-checker-s
+  checkedOn: '2026-12-25'
+  notes: 更正兩項試驗的階段標示與抗生素試驗的對象，護腰建議改寫為世界衛生組織指引；健保就醫人數已核對年報原始表格
