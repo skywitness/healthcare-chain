@@ -1,0 +1,293 @@
+---
+title: 長片段定序
+titleEn: Long-read sequencing
+part: tech
+order: 23
+tagline: 一次讀幾萬個字母，補上短片段拼不起來的地方
+description: 長片段定序一次可以讀一萬到上百萬個字母。這頁說明兩種主要做法、2022 年怎麼靠它讀完整套人類基因體、用在病人身上多找到什麼、台灣團隊做了什麼，以及它還沒普及的原因。
+keyFacts:
+  - label: 靠長片段補上的人類序列
+    value: 近 2 億個字母
+    asOf: "2022-03-31"
+    src: t2t
+    basis: study
+    note: 約占整套基因體的 8%
+  - label: 短片段定序找不到原因，改用長片段後多診斷出
+    value: 7%–17%
+    asOf: "2025-04-14"
+    src: lrs-review
+    basis: study
+    note: 來自兩項各約 100 人的罕見疾病研究
+  - label: 第一線就用長片段，找到病因的比例
+    value: 29%，和短片段一樣
+    asOf: "2026-01-09"
+    src: karolinska
+    basis: study
+    note: 瑞典 100 名有神經疾病的兒童，同時做兩種定序
+  - label: 讀一個人的基因體，定序試劑定價
+    value: 345 美元
+    asOf: "2026-05-26"
+    src: pacbio-price
+    basis: company
+    note: PacBio，平均每個位置讀 20 次；只算定序試劑，不含樣本製備和儀器
+milestones:
+  - year: "2005"
+    text: 牛津奈米孔公司（Oxford Nanopore）成立，發展讓 DNA 穿過小孔來讀取的技術。
+    src: [dna40]
+  - year: "2018"
+    text: 用奈米孔讀出人類基因體，最長一段有 88 萬 2 千個字母。
+    src: [jain-2018]
+  - year: "2019"
+    text: PacBio 的 HiFi 讀法發表：平均 1 萬 3,500 個字母，準確度 99.8%。
+    src: [wenger-2019]
+  - year: 2022-03
+    text: 端粒到端粒聯盟發表第一份沒有缺口的人類基因體。
+    src: [t2t]
+  - year: 2023-08
+    text: 最後一條染色體 Y 也讀完，補上超過 3,000 萬個字母。
+    src: [t2t-y]
+  - year: 2025-05
+    text: 人類泛基因體第二版釋出，由 232 人的基因體組成，主要靠長片段拼成。
+    src: [hprc2]
+  - year: 2026-01
+    text: 瑞典研究顯示，長片段可以當兒童神經疾病的第一線檢測，診斷率和短片段相同。
+    src: [karolinska]
+  - year: 2026-05
+    text: PacBio 推出可重複使用的晶片，每人定序試劑定價降到 345 美元。
+    src: [pacbio-price]
+players:
+  - name: PacBio
+    text: 美國公司，HiFi 讀法以準確見長。2026 年第三季營收 4,060 萬美元，並和 GeneDx 合作做臨床檢測。
+    src: [pacbio-q3]
+  - name: Oxford Nanopore
+    text: 英國公司，奈米孔定序。2026 年上半年營收 1.167 億英鎊，其中臨床用途 1,760 萬英鎊。
+    src: [ont-h1]
+  - company: illumina
+    name: 因美納（Illumina）
+    text: 推出 TruPath Genome，在短片段之外記錄片段的相對位置，重建長距離的結構。
+    src: [trupath]
+  - name: 台大醫院
+    text: 參與亞太人類遺傳學會的 N-Care 計畫，用奈米孔替加護病房的嬰兒做快速定序。
+    src: [ncare]
+  - company: genomics-bio
+    name: 基龍米克斯
+    text: 台灣的定序服務公司，提供桑格到長片段三代技術。
+    src: [gbio]
+genes: [smn1, fmr1, htt, pkd1, ube3a]
+conditions: [hearing-loss, fragile-x-syndrome, huntingtons-disease, spinal-muscular-atrophy, polycystic-kidney-disease, prader-willi-angelman]
+related: [sanger-short-read, panel-exome-genome, genomics, epigenetics, taiwan-genomics]
+plates: [sequencing-generations]
+glossary: [dna, sequencing, enzyme, mutation]
+sources:
+  - key: dna40
+    title: "DNA sequencing at 40: past, present and future"
+    publisher: Nature（NHGRI 存檔）
+    url: https://www.genome.gov/sites/default/files/media/files/2024-10/DNA_sequencing_at_40_past_present_and_future.pdf
+    type: paper
+    lang: en
+    published: "2017-10-19"
+    accessed: "2026-12-25"
+  - key: lrs-review
+    title: The additional diagnostic yield of long-read sequencing in undiagnosed rare diseases
+    publisher: Genome Research
+    url: https://europepmc.org/article/MED/39900460
+    type: paper
+    lang: en
+    published: "2025-04-14"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取全文
+  - key: nhgri-t2t
+    title: Researchers generate the first complete, gapless sequence of a human genome
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/news/news-release/researchers-generate-the-first-complete-gapless-sequence-of-a-human-genome
+    type: government
+    lang: en
+    published: "2022-03-31"
+    accessed: "2026-12-25"
+  - key: t2t
+    title: The complete sequence of a human genome
+    publisher: Science（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/35357919
+    type: paper
+    lang: en
+    published: "2022-03-31"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: t2t-y
+    title: The complete sequence of a human Y chromosome
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/37612512
+    type: paper
+    lang: en
+    published: "2023-08-23"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: jain-2018
+    title: Nanopore sequencing and assembly of a human genome with ultra-long reads
+    publisher: Nature Biotechnology（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/29431738
+    type: paper
+    lang: en
+    published: "2018-01-29"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: wenger-2019
+    title: Accurate circular consensus long-read sequencing improves variant detection and assembly of a human genome
+    publisher: Nature Biotechnology（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/31406327
+    type: paper
+    lang: en
+    published: "2019-08-12"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: ont-tech
+    title: How nanopore sequencing works
+    publisher: Oxford Nanopore Technologies
+    url: https://nanoporetech.com/platform/technology
+    type: company-site
+    lang: en
+    accessed: "2026-12-25"
+  - key: hprc1
+    title: A draft human pangenome reference
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/37165242
+    type: paper
+    lang: en
+    published: "2023-05-10"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: hprc2
+    title: Announcing the Human Pangenome Reference Consortium Data Release 2
+    publisher: Human Pangenome Reference Consortium
+    url: https://www.humanpangenome.org/hprc-data-release-2
+    type: association
+    lang: en
+    published: "2025-05-12"
+    accessed: "2026-12-25"
+  - key: karolinska
+    title: Long-read genome sequencing enhances diagnostics of pediatric neurological disorders
+    publisher: Genome Medicine
+    url: https://europepmc.org/article/MED/41514368
+    type: paper
+    lang: en
+    published: "2026-01-09"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取全文
+  - key: strc-taiwan
+    title: Integrated analysis of STRC variants in hereditary hearing impairment using maker-mediated refinement of long-read sequencing with MLPA validation
+    publisher: Molecular Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/42437880
+    type: paper
+    lang: en
+    published: "2026-07-13"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: ncare
+    title: "N-Care Project: using long-read sequencing for timely genetic diagnosis in critically ill infants across Asia-Pacific"
+    publisher: Oxford Nanopore Technologies（London Calling 2026 會議摘要）
+    url: https://nanoporetech.com/resource-centre/n-care-project-using-long-read-sequencing-for-timely-genetic-diagnosis-in-critically-ill-infants-across-asia-pacific-lc26
+    type: company-site
+    lang: en
+    published: "2026-05-19"
+    accessed: "2026-12-25"
+    note: 會議摘要，不是經同儕審查的論文
+  - key: pacbio-price
+    title: PacBio SPRQ-Nx Chemistry Now Shipping Worldwide, Enabling Sub-$300 HiFi Genomes for Large Scale Projects and AI-Enhanced Sequencing
+    publisher: PacBio
+    url: https://www.pacb.com/press_releases/pacbio-sprq-nx-chemistry-now-shipping-worldwide-enabling-sub-300-hifi-genomes-for-large-scale-projects-and-ai-enhanced-sequencing/
+    type: press-release
+    lang: en
+    published: "2026-05-26"
+    accessed: "2026-12-25"
+  - key: pacbio-revio
+    title: Revio long-read system
+    publisher: PacBio
+    url: https://www.pacb.com/revio/
+    type: company-site
+    lang: en
+    accessed: "2026-12-25"
+  - key: pacbio-q3
+    title: PacBio Announces Third Quarter 2026 Financial Results
+    publisher: PacBio
+    url: https://www.pacb.com/press_releases/pacbio-announces-third-quarter-2026-financial-results/
+    type: press-release
+    lang: en
+    published: "2026-11-04"
+    accessed: "2026-12-25"
+  - key: ont-h1
+    title: Interim results 2026 presentation（2026 年上半年）
+    publisher: Oxford Nanopore Technologies
+    url: https://nanoporetech.com/api/assets/f/196663/x/3eb76db2d2/ont-h1-26-results-presentation-final.pdf
+    type: ir-presentation
+    lang: en
+    published: "2026-08-19"
+    accessed: "2026-12-25"
+  - key: trupath
+    title: Hunting for hidden clues in the human genome's "dark regions"
+    publisher: Illumina
+    url: https://www.illumina.com/company/news-center/feature-articles/hunting-for-hidden-clues-in-the-human-genome-s--dark-regions-.html
+    type: company-site
+    lang: en
+    published: "2026-06-01"
+    accessed: "2026-12-25"
+  - key: gbio
+    title: AI驅動全世代多體學！基米集團秀一站式生醫整合能量
+    publisher: 基龍米克斯
+    url: https://www.genomics.com.tw/tw/news/2026115%E6%96%B0%E8%81%9E%E7%A8%BF?cate=all
+    type: press-release
+    lang: zh-TW
+    published: "2026-11-25"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: gene-writer-5
+  checkedBy: gene-topic-checker-4
+  checkedOn: "2026-12-25"
+  notes: 逐一核對 19 個來源；威健的網站憑證過期、無法核對，刪除該筆；補試劑價格約為短片段 3 倍、單一字母變化的準確度，更正小胖威利症的說明與研究規模，改順文句
+---
+
+## 拼圖切得太碎，有些地方拼不回去
+
+<TopicLink id="sanger-short-read">短片段定序</TopicLink>一次只讀 50 到 300 個字母，再用電腦拼回去。<Cite k="lrs-review" />大部分地方這樣做沒問題，可是人的 <Term id="dna">DNA</Term> 裡有很多重複的段落，也有長得幾乎一樣的基因。片段太短，就分不出它來自哪裡。
+
+<Callout type="analogy" title="整片藍天的拼圖">
+一幅拼圖裡有一大片藍天。如果每塊都很小，全是一樣的藍，根本不知道該放哪裡。如果每塊大到能同時看到藍天、屋頂和樹梢，位置就很清楚。長片段<Term id="sequencing">定序</Term>就是把拼圖切大塊。
+</Callout>
+
+這個領域的主流做法有兩種，一次讀的長度多半超過一萬個字母，最長可以到上百萬個。<Cite k="lrs-review" />
+
+## 兩種讀法
+
+<Compare title="兩種長片段定序" left={{ title: "HiFi（PacBio）", items: ["把 DNA 兩端接成一圈，酵素繞著抄好幾遍", "每接一個字母就發光，拍下來", "多遍比對後改掉錯誤，一段約 1 萬到 3 萬個字母", "準確度高"] }} right={{ title: "奈米孔（Oxford Nanopore）", items: ["讓單股 DNA 穿過膜上的小孔", "不同字母擋住電流的程度不同，由電腦換算", "樣本有多長就能讀多長", "可以邊讀邊看結果，最小的機器像隨身碟"] }} />
+
+HiFi 的特點是準。<Cite k="lrs-review" /><Cite k="wenger-2019" />奈米孔的特點是長、快、機器小。<Cite k="ont-tech" /><Cite k="dna40" />兩種都有一個額外的好處：讀的是原本的 DNA，不必先放大，所以能順便看到上面的甲基化標記，也就是控制基因開關的化學記號。<Cite k="lrs-review" />這些記號見<TopicLink id="epigenetics">表觀遺傳學</TopicLink>。
+
+## 2022 年，讀完最後的 8%
+
+人類基因體計畫在 2003 年宣布完成，其實還缺約 8%，多半在染色體的中節（中間束緊的地方）和兩端附近，那裡的字母重複得很厲害。2022 年，端粒到端粒聯盟同時使用兩種長片段技術，補上了近 2 億個字母，其中預測有 99 個製造蛋白質的基因。<Cite k="t2t" /><Cite k="nhgri-t2t" />2023 年再讀完最麻煩的 Y 染色體。<Cite k="t2t-y" />
+
+這份序列只來自一個細胞株，<Cite k="nhgri-t2t" />代表不了所有人。所以現在的目標改成收集很多人的版本，合起來叫「泛基因體」。2025 年釋出的第二版收了 232 人。<Cite k="hprc2" />電腦有更多版本可以對照，判讀就比較準：光是第一版，就讓短片段定序找小變異時的錯誤少了 34%。<Cite k="hprc1" />
+
+## 用在病人身上，多找到什麼
+
+**重複太多次的字母。** <GeneLink id="htt">HTT</GeneLink> 出錯會造成<ConditionLink id="huntingtons-disease">亨丁頓舞蹈症</ConditionLink>，<GeneLink id="fmr1">FMR1</GeneLink> 出錯會造成<ConditionLink id="fragile-x-syndrome">X 染色體脆折症</ConditionLink>，原因都是同一小段字母重複太多次。短片段跨不過這些重複，長片段可以一次讀完，直接數。<Cite k="lrs-review" />
+
+**長得太像的基因。** <GeneLink id="smn1">SMN1</GeneLink> 和 <GeneLink id="pkd1">PKD1</GeneLink> 都有很像的「分身」，短片段常常分不出讀到的是哪一個。<Cite k="lrs-review" />
+
+**兩個變異在不在同一條染色體上。** 同一個基因裡找到兩個有害的<Term id="mutation">變異</Term>時，如果分別在兩條染色體上，代表兩份基因都壞了；如果在同一條，另一份還是好的。長片段能一次看到兩個，常常不必再抽父母的血來推。<Cite k="lrs-review" />
+
+**開關的記號對不對。** 有些病的問題出在甲基化標記。瑞典的研究裡有一名<ConditionLink id="prader-willi-angelman">小胖威利症</ConditionLink>病人，相關的染色體兩份都來自同一位家長。短片段只看得出這一點，要另外做檢查，才能確認標記異常；長片段一次就兩樣都看到。<Cite k="karolinska" />
+
+那麼，診斷率真的比較高嗎？要看用在誰身上。短片段已經找不到答案的病人，改用長片段能再多診斷 7% 到 17%，數字來自兩項各約 100 人的研究。<Cite k="lrs-review" />如果一開始就直接用，差別不大：瑞典的研究替 100 名有神經疾病的兒童與青少年同時做兩種定序，找到病因的比例都是 29%。長片段的好處在別的地方：有 13 人得到更完整的資訊，研究者估計，後續要補做的檢查可以少一半左右。<Cite k="karolinska" />
+
+台灣也有成果。一項聽損研究收了 100 名做過短片段定序、仍找不到原因的病人，用長片段檢查容易搞混的 STRC 基因，找到 11 人的病因。<Cite k="strc-taiwan" />台大醫院的醫師在 2026 年 5 月報告亞太 N-Care 計畫：對象是住進加護病房、未滿 18 個月的嬰兒，在台灣或泰國的實驗室定序。前 28 人有 14 人找到病因，從收到樣本到出報告平均約 5 天。<Cite k="ncare" />這是會議上的初步結果，人數很少，也沒有對照組。
+
+## 為什麼還沒普及，和下一步
+
+- **貴。** PacBio 在 2026 年 5 月把試劑定價降到每人 345 美元，<Cite k="pacbio-price" />但只算定序試劑，不含樣本製備和儀器。<Cite k="pacbio-revio" />瑞典的研究估計，長片段的試劑價格約是短片段的 3 倍。<Cite k="karolinska" />
+- **挑樣本。** DNA 要夠長、夠完整。瑞典的研究用一般保存的 DNA，半數片段不到 5,000 個字母。他們也說，長片段的手工步驟多，短片段則已經有自動化的流程。<Cite k="karolinska" />
+- **小地方仍會出錯。** 單一字母的變化，兩種做法的準確度分數都在 98% 以上。可是多幾個或少幾個字母的變化就難一些：奈米孔約 70% 到 84%，HiFi 約 85% 到 99%。這是 2025 年整理的數字，技術還在進步。<Cite k="lrs-review" />
+
+接下來要看三件事：價格能不能接近短片段，能不能一次做完現在要分好幾次做的檢查，以及有沒有夠大的研究，證明多看到的東西真的改變了治療。做短片段的公司也在補這個缺口：Illumina 的 TruPath Genome 用原有的機器，多記錄每個片段原本的相對位置，再重建長距離的結構。台北榮總的團隊正在用它研究長年找不到原因的罕病。<Cite k="trupath" />

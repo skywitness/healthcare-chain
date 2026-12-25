@@ -1,0 +1,361 @@
+---
+title: 台灣的基因研究與精準醫療
+titleEn: Genomics in Taiwan
+part: society
+order: 48
+tagline: 兩個大型資料庫、健保給付的基因檢測，和還沒理清的資料規則
+description: 台灣有兩個大型基因資料庫，也把新生兒篩檢、癌症基因檢測和基因治療放進公費或健保。這一頁說明已經做到什麼、在台灣人身上發現什麼、產業靠什麼賺錢，以及資料治理和遺傳諮詢還缺什麼。
+keyFacts:
+  - { label: 臺灣人體生物資料庫的參與者, value: "203,147 人", asOf: "2026-09-30", src: twb, basis: official, note: "其中 108,166 人完成第一輪追蹤" }
+  - { label: 台灣精準醫療計畫（TPMI）的參與者, value: "565,390 人", asOf: "2023-12-28", src: tpmi, basis: study, note: "和 16 家醫學中心合作；2022 年底停止收案" }
+  - { label: 用過健保癌症次世代定序的病人, value: "5,700 人", asOf: "2026-02", src: nhi-ngs-2026, basis: official, note: "2024 年 5 月起給付，62 家醫院申報" }
+  - { label: 公費新生兒篩檢, value: 22 項, asOf: "2026-07-01", src: hpa-nbs, basis: official, note: "這次新增脊髓性肌肉萎縮症" }
+  - { label: 台灣的遺傳諮詢師, value: 86 人, asOf: "2026-05-16", src: udn-gc, basis: media, note: "另有 70 位遺傳醫師" }
+milestones:
+  - { year: "2004", text: 台灣團隊發現 HLA-B*15:02 和一種癲癇藥引起的嚴重皮膚過敏高度相關。, src: [sjs-2004] }
+  - { year: "2010", text: 健保從 6 月 1 日起給付 HLA-B*15:02 檢測。, src: [mohw-1502] }
+  - { year: "2012", text: 臺灣人體生物資料庫成立。, src: [biotrec] }
+  - { year: "2024-05", text: 健保開始給付癌症的次世代基因定序檢測。, src: [nhi-ngs-2024] }
+  - { year: "2025-10", text: TPMI 的兩篇成果登上《自然》期刊。, src: [cna-tpmi] }
+  - { year: "2025-12", text: 台大醫院參與研發的 AADC 缺乏症基因治療開始由健保給付。, src: [cna-aadc] }
+  - { year: "2026-07", text: 公費新生兒篩檢增加到 22 項，納入脊髓性肌肉萎縮症。, src: [hpa-nbs] }
+  - { year: "2026-08", text: 《全民健康保險資料管理條例》施行，民眾可以要求停止健保資料的研究利用。, src: [nhi-data-act, nhi-data-hist] }
+players:
+  - { name: 中央研究院, text: 主持臺灣人體生物資料庫和台灣精準醫療計畫。, src: [biotrec, tpmi] }
+  - { name: 國家衛生研究院, text: "2026 年發表由 2,561 人全基因體組成的台灣參考資料，也和民間成立全基因體定序聯盟。", src: [nhri-rp1, twc] }
+  - { name: 台大醫院, text: 研發 AADC 缺乏症的基因治療，從 2010 年起治療了 34 名病人。, src: [nhi-aadc] }
+  - { company: nhia, name: 健保署, text: 給付癌症基因檢測和兩種基因治療，也推動檢測報告的格式標準化。, src: [nhi-ngs-2026, wantrich] }
+  - { company: sofiva-genomics, name: 慧智基因, text: 做產前、癌症和罕見疾病的基因檢測，合約院所超過 400 家。, src: [sofiva-ar] }
+  - { company: genomics-bio, name: 基龍米克斯, text: 基因定序服務商，也代理國外儀器，並跨進核酸與胜肽的代工。, src: [gmi-ar] }
+genes: [hla-b, notch3, aldh2, slc25a13, ddc, smn1, brca1, brca2]
+drugs: [eladocagene-exuparvovec, onasemnogene-abeparvovec]
+conditions: [spinal-muscular-atrophy]
+related: [quantitative-genetics, pharmacogenomics, prenatal-newborn-screening, panel-exome-genome, genetic-privacy, gene-therapy-price]
+plates: []
+glossary: [gene, sequencing, ngs, laboratory-developed-test, nhi-taiwan, gene-therapy, regenerative-medicine-act]
+sources:
+  - key: twb
+    title: 臺灣人體生物資料庫首頁（收案數統計至 2026 年 9 月 30 日）
+    publisher: 臺灣人體生物資料庫
+    url: https://www.twbiobank.org.tw/
+    type: government
+    lang: zh-TW
+    published: "2026-09-30"
+    accessed: "2026-12-25"
+  - key: biotrec
+    title: 臺灣人體生物資料庫（核心設施介紹）
+    publisher: 中央研究院生醫轉譯研究中心
+    url: https://biotrec.sinica.edu.tw/pages/2094
+    type: government
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: tpmi
+    title: The Taiwan Precision Medicine Initiative provides a cohort for large-scale studies
+    publisher: Nature
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12675286/
+    type: paper
+    lang: en
+    published: "2025-10"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文。
+  - key: tpmi-prs
+    title: Population-specific polygenic risk scores for people of Han Chinese ancestry
+    publisher: Nature
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12675292/
+    type: paper
+    lang: en
+    published: "2025-10"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文。
+  - key: cna-tpmi
+    title: 台灣精準醫療計畫 2研究成果登Nature期刊
+    publisher: 中央社
+    url: https://www.cna.com.tw/news/ahel/202510220351.aspx
+    type: news
+    lang: zh-TW
+    published: "2025-10-22"
+    accessed: "2026-12-25"
+  - key: twreporter-tpmi
+    title: 50 萬筆華人最大基因資料庫 TPMI，如何成為國安危機火藥庫？（2025-01-02 補充監察院調查報告）
+    publisher: 報導者
+    url: https://www.twreporter.org/a/taiwan-precision-medicine-initiative-controversy
+    type: news
+    lang: zh-TW
+    published: "2024-01-29"
+    accessed: "2026-12-25"
+  - key: nhri-rp1
+    title: "A population-specific genomic reference panel for Taiwan: NHRI-RP-1"
+    publisher: Journal of Biomedical Science
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13459345/
+    type: paper
+    lang: en
+    published: "2026-08-11"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文。
+  - key: twc
+    title: 台灣全基因體定序聯盟成立！WGS鎖定5大疾病 助攻精準醫療
+    publisher: TVBS 健康
+    url: https://health.tvbs.com.tw/medical/354518
+    type: news
+    lang: zh-TW
+    published: "2025-04-25"
+    accessed: "2026-12-25"
+  - key: twb-2021
+    title: Genetic profiles of 103,106 individuals in the Taiwan Biobank provide insights into the health and history of Han Chinese
+    publisher: npj Genomic Medicine
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7878858/
+    type: paper
+    lang: en
+    published: "2021-02-11"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文。
+  - key: notch3
+    title: Modifiable vascular risk factors contribute to stroke in 1080 NOTCH3 R544C carriers in Taiwan Biobank
+    publisher: International Journal of Stroke（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/37485895/
+    type: paper
+    lang: en
+    published: "2024-01"
+    accessed: "2026-12-25"
+    note: 只讀到摘要。
+  - key: sjs-2004
+    title: "Medical genetics: a marker for Stevens-Johnson syndrome"
+    publisher: Nature（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/15057820/
+    type: paper
+    lang: en
+    published: "2004-04-01"
+    accessed: "2026-12-25"
+    note: 只讀到摘要。
+  - key: hla-2011
+    title: Carbamazepine-induced toxic effects and HLA-B*1502 screening in Taiwan
+    publisher: New England Journal of Medicine（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/21428768/
+    type: paper
+    lang: en
+    published: "2011-03-24"
+    accessed: "2026-12-25"
+    note: 只讀到摘要。
+  - key: mohw-1502
+    title: 含Carbamazepine成分藥品的臨床效益仍高於風險，高危險族群宜進行HLA-B*1502基因檢測
+    publisher: 衛生福利部（原行政院衛生署）
+    url: https://mohw.gov.tw/cp-3161-26506-1.html
+    type: government
+    lang: zh-TW
+    published: "2010-05-20"
+    accessed: "2026-12-25"
+  - key: hpa-nbs
+    title: 從懷孕到出生升級守護! 新生兒SMA篩檢納公費 產前遺傳診斷補助調升
+    publisher: 衛生福利部國民健康署
+    url: https://mohw.gov.tw/cp-2704-87007-1.html
+    type: government
+    lang: zh-TW
+    published: "2026-06-26"
+    accessed: "2026-12-25"
+  - key: nhi-ngs-2024
+    title: 健保5月1日起給付癌症精準醫療「實體癌/血癌次世代基因定序檢測(NGS)」2萬多名癌友受惠
+    publisher: 衛生福利部中央健康保險署
+    url: https://www.mohw.gov.tw/cp-16-78416-1.html
+    type: government
+    lang: zh-TW
+    published: "2024-04-19"
+    accessed: "2026-12-25"
+  - key: nhi-ngs-2026
+    title: 健保NGS資料收載機制銜接FHIR國際標準 精準醫療邁向數位新里程
+    publisher: 衛生福利部中央健康保險署
+    url: https://mohw.gov.tw/cp-2704-86349-1.html
+    type: government
+    lang: zh-TW
+    published: "2026-05-14"
+    accessed: "2026-12-25"
+  - key: cna-ngs
+    title: 健保NGS擴大適用癌別9月上路 擬再增液態切片
+    publisher: 中央社
+    url: https://www.cna.com.tw/news/ahel/202609130190.aspx
+    type: news
+    lang: zh-TW
+    published: "2026-09-13"
+    accessed: "2026-12-25"
+  - key: nhi-aadc
+    title: 守護最脆弱的生命 健保通過AADC基因療法新藥
+    publisher: 衛生福利部中央健康保險署
+    url: https://www.mohw.gov.tw/cp-7175-83566-1.html
+    type: government
+    lang: zh-TW
+    published: "2025-08-21"
+    accessed: "2026-12-25"
+  - key: cna-aadc
+    title: 罕病「AADC」治療藥一劑1億元納健保 單價刷新紀錄
+    publisher: 中央社
+    url: https://www.cna.com.tw/news/ahel/202511280192.aspx
+    type: news
+    lang: zh-TW
+    published: "2025-11-28"
+    accessed: "2026-12-25"
+  - key: ctee-aadc
+    title: 1針1億！罕病新藥創紀錄 台大揭「20年前沒人看好」內幕
+    publisher: 工商時報
+    url: https://www.ctee.com.tw/news/20251202701693-431401
+    type: news
+    lang: zh-TW
+    published: "2025-12-02"
+    accessed: "2026-12-25"
+  - key: wantrich
+    title: 血友病新藥破億元 叩關健保
+    publisher: 中國時報（旺得富理財網）
+    url: https://wantrich.chinatimes.com/news/20260901900041-420501
+    type: news
+    lang: zh-TW
+    published: "2026-09-01"
+    accessed: "2026-12-25"
+  - key: tier-2026
+    title: 證交所力挺醫用檢測
+    publisher: 經濟日報
+    url: https://money.udn.com/money/story/5607/9656646
+    type: news
+    lang: zh-TW
+    published: "2026-07-29"
+    accessed: "2026-12-25"
+  - key: sofiva-ar
+    title: 一一四年度年報
+    publisher: 慧智基因
+    url: https://www.sofiva.com.tw/Download/DownloadFile?no=DW2026060001&lang=zh-TW
+    type: annual-report
+    lang: zh-TW
+    published: "2026-06"
+    accessed: "2026-12-25"
+  - key: gmi-ar
+    title: 114 年度年報
+    publisher: 基龍米克斯
+    url: https://www.genomics.com.tw/upload/2026_07_22/2_20260722113109wul4opug30.pdf
+    type: annual-report
+    lang: zh-TW
+    published: "2026-07"
+    accessed: "2026-12-25"
+  - key: welgene-guardant
+    title: 因應次世代基因定序檢測納健保！威健引進 Guardant Health 檢測
+    publisher: 科技新報
+    url: https://finance.technews.tw/2024/11/04/guardant-health/
+    type: news
+    lang: zh-TW
+    published: "2024-11-04"
+    accessed: "2026-12-25"
+  - key: kimforest
+    title: 瞄準精準醫療政策利多發酵 金萬林取得賽默飛Ion Torrent Genexus代理權
+    publisher: 中國時報（旺得富理財網）
+    url: https://wantrich.chinatimes.com/news/20251230900286-420101
+    type: news
+    lang: zh-TW
+    published: "2025-12-30"
+    accessed: "2026-12-25"
+  - key: ldt-rule
+    title: 特定醫療技術檢查檢驗醫療儀器施行或使用管理辦法（含附表四）
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020075
+    type: law
+    lang: zh-TW
+    published: "2025-12-31"
+    accessed: "2026-12-25"
+    note: 第 2、7、36 到 40 條
+  - key: biobank-act
+    title: 人體生物資料庫管理條例
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020164
+    type: law
+    lang: zh-TW
+    published: "2021-01-20"
+    accessed: "2026-12-25"
+    note: 第 4、8、15 條
+  - key: nhi-data-act
+    title: 全民健康保險資料管理條例
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060042
+    type: law
+    lang: zh-TW
+    published: "2025-12-19"
+    accessed: "2026-12-25"
+    note: 第 8、15、16、17 條
+  - key: nhi-data-hist
+    title: 全民健康保險資料管理條例沿革
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0060042
+    type: law
+    lang: zh-TW
+    published: "2026-08-06"
+    accessed: "2026-12-25"
+  - key: udn-gc
+    title: 全台僅86人…遺傳諮詢師盼身分制度化 衛福部憂：恐因此排不到諮詢師
+    publisher: 聯合報
+    url: https://udn.com/news/story/7266/9507075
+    type: news
+    lang: zh-TW
+    published: "2026-05-16"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: gene-writer-10
+  checkedBy: gene-topic-checker-3
+  checkedOn: "2026-12-25"
+  notes: 逐一打開來源核對；修正 HLA-B 研究的追蹤期間與說法、NOTCH3 補上和未帶因者的比較、檢體衍生物出境要核准、回饋金限 15 年內，並確認健保給付的基因治療是兩種。
+---
+
+## 先說結論
+
+台灣做基因研究有兩個有利條件：醫院很早就用電子病歷，全民健保又累積了大量資料。<Cite k="twreporter-tpmi" />所以這裡建出了兩個大型基因資料庫，其中一個收了 56 萬人。<Cite k="tpmi" />
+
+成果已經走進診間：新生兒篩檢、癌症用藥檢測，還有一種由台大醫院參與研發的基因治療。跟不上的是制度。資料可以給誰用、報告由誰解釋，都還在補課。
+
+## 為什麼要有台灣人自己的資料
+
+世界上多數的基因研究，用的是歐洲血統的人。拿他們的資料來估台灣人的風險，常常比較不準。<Cite k="tpmi-prs" />所以要自己收。
+
+| 資料庫 | 內容 | 規模 |
+|---|---|---|
+| 臺灣人體生物資料庫 | 一般民眾的問卷、抽血和<Term id="gene">基因</Term>資料，定期回來追蹤 | 203,147 人<Cite k="twb" /> |
+| 台灣精準醫療計畫（TPMI） | 醫院病人的基因資料，連結電子病歷 | 565,390 人<Cite k="tpmi" /> |
+| 國衛院參考資料 NHRI-RP-1 | 把整套基因體都讀過，用來補齊其他資料的空缺 | 2,561 人<Cite k="nhri-rp1" /> |
+| 全基因體定序聯盟（TWC） | 國衛院和民間合作，鎖定心血管病、糖尿病等五類 | 目標 2.5 萬人<Cite k="twc" /> |
+
+前兩個大多用基因晶片，只檢查事先挑好的幾十萬個位置，<Cite k="twb-2021" />太罕見的變化（不到千分之一）常測不準。<Cite k="tpmi" />後兩個用<Term id="sequencing">全基因體定序</Term>，從頭讀到尾，正好補上這個缺口。
+
+## 在台灣人身上發現了什麼
+
+**用藥前先驗基因。** 2004 年，台灣團隊發現，帶有 <GeneLink id="hla-b">HLA-B</GeneLink>\*15:02 這個型別的漢人，用 carbamazepine 這種癲癇藥，比較容易引發危及生命的皮膚反應。<Cite k="sjs-2004" />後來 23 家醫院先替 4,877 人驗基因：陽性的 7.7% 不用這種藥，陰性的人才用。兩個月內，沒有人出現這種嚴重反應；照過去的發生率，大約會有 10 人。這項研究拿歷史數字當對照，沒有隨機分組。<Cite k="hla-2011" />健保從 2010 年起給付這項檢測。<Cite k="mohw-1502" />
+
+**每個人多少都帶一點變化。** 分析臺灣人體生物資料庫的晶片資料後發現：21.2% 的人至少帶有一種隱性遺傳病的變異，自己通常不會發病，但可能傳給孩子；3.1% 帶有容易得癌症的變異；87.3% 帶有會影響某些藥效的變異。<Cite k="twb-2021" />
+
+**帶有，不等於會發病。** 大約每 100 人就有 1 人帶有 <GeneLink id="notch3" /> 的 R544C 變異，它和一種遺傳性腦中風有關。1,080 名帶因者裡，曾經中風的有 16 人，多半同時有高血壓或糖尿病這類問題。不過和條件相近、沒有這個變異的人相比，帶因者中風的勝算仍是 2.5 倍。<Cite k="notch3" />
+
+**常見病的風險分數，還不夠準。** TPMI 替 105 種疾病做了風險模型，<Cite k="cna-tpmi" />用在漢人身上比歐洲的模型好。但以第二型糖尿病來說，準確度指標是 0.64；0.5 等於丟銅板，1 才是完全準確。<Cite k="tpmi-prs" />它適合用來研究，還不能單獨拿來判斷一個人。
+
+## 哪些已經走進醫院
+
+- **新生兒篩檢。** 2026 年 7 月起，公費項目增加到 22 項，納入脊髓性肌肉萎縮症。<Cite k="hpa-nbs" />
+- **癌症用藥檢測。** 健保從 2024 年 5 月起給付<Term id="ngs">次世代定序</Term>，採定額給付，差價由病人負擔。<Cite k="nhi-ngs-2024" />到 2026 年 2 月，5,700 人用過，涵蓋 10 種癌症、27 種癌藥。<Cite k="nhi-ngs-2026" />同年 9 月又增加部分乳癌和卵巢癌的項目，健保署估計約 5,100 人受惠。<Cite k="cna-ngs" />
+- **<Term id="gene-therapy">基因治療</Term>。** <Term id="nhi-taiwan">健保</Term>給付兩種，每劑約 4,900 萬元和 9,999 萬元。<Cite k="wantrich" />後者是 <DrugChip id="eladocagene-exuparvovec" />，治療 AADC 缺乏症，台大醫院從 2010 年起做了 34 名病人。<Cite k="nhi-aadc" />錢怎麼付，見<TopicLink id="gene-therapy-price" />。
+
+## 產業：檢測做得多，治療才起步
+
+台灣的公司多半做檢測、定序，或代理國外產品。<CompanyChip id="sofiva-genomics" />做產前、癌症和罕病檢測；<Cite k="sofiva-ar" /><CompanyChip id="genomics-bio" />做定序，也代理儀器；<Cite k="gmi-ar" /><CompanyChip id="welgene" />經銷美國的抽血癌症檢測；<Cite k="welgene-guardant" /><CompanyChip id="kim-forest" />代理自動化定序儀。<Cite k="kimforest" />台灣經濟研究院的報告說，2025 年台灣的體外診斷（驗血液、組織這類檢體）服務市場約 4.5 億美元，主要廠商營收年增 14.1%。<Cite k="tier-2026" />
+
+治療這一端的代表是 AADC 缺乏症。它由台大研發，後來技轉給美國藥廠。<Cite k="cna-aadc" />台大的說法是，當年沒有人看好，醫院也沒有能力和機制走進製藥業。<Cite k="ctee-aadc" />新的<Term id="regenerative-medicine-act">再生醫療法規</Term>能不能改變這件事，見<LearnLink id="taiwan-regenerative-policy" />。
+
+## 規則：三部法規各管一段
+
+| 管什麼 | 重點 |
+|---|---|
+| **檢測。**《特定醫療技術檢查檢驗醫療儀器施行或使用管理辦法》 | 醫院要做表列的<Term id="laboratory-developed-test">實驗室開發檢測</Term>，得先經衛福部核准；實驗室要通過認證，而且要有醫師的醫囑<Cite k="ldt-rule" /> |
+| **研究用的檢體。**《人體生物資料庫管理條例》 | 沒有許可不能設置；參與者隨時可以退出；檢體不能送出國，衍生物和資料要出國得先核准<Cite k="biobank-act" /> |
+| **健保資料。**《全民健康保險資料管理條例》，2026 年 8 月 10 日施行<Cite k="nhi-data-hist" /> | 不能用在商業營利；民眾可以申請停止研究利用；研究成果若在 15 年內帶來產業利益，要撥一部分回饋健保<Cite k="nhi-data-act" /> |
+
+## 還沒理清的事
+
+**資料該怎麼管。** TPMI 原本要收 100 萬人，2022 年底暫停收案。監察院 2024 年 12 月的調查報告沒有查到資料外洩，但指出計畫書上的主持人和協同主持人是 20 人，各醫院列出的卻有 710 人；計畫也缺乏穩定財源。這類計畫依《人體研究法》進行，而這部法沒有規定資料能不能傳到國外。衛福部提過修法草案，<Cite k="twreporter-tpmi" />但到 2026 年 12 月，《人體生物資料庫管理條例》仍是 2021 年的版本。<Cite k="biobank-act" />
+
+**報告誰來解釋。** TPMI 收案期間，有些醫院開放參與者查詢自己的結果，遺傳諮詢卻還沒準備好。<Cite k="twreporter-tpmi" />全台只有 86 位遺傳諮詢師，至今也沒有國家資格。民間團體希望立法，衛福部擔心限定由他們執行，反而會讓民眾排不到。<Cite k="udn-gc" />
+
+**誰沒有被算進去。** TPMI 團隊 2025 年的論文指出，臺灣人體生物資料庫的原住民族資料還沒有釋出和分析。<Cite k="tpmi" />少了這些資料，未來的檢測對他們可能就比較不準。
+
+想知道自費檢測的報告能信多少，見<TopicLink id="consumer-genetic-tests" />；基因資料的隱私與保險，見<TopicLink id="genetic-privacy" />。

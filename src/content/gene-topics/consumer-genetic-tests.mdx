@@ -1,0 +1,291 @@
+---
+title: 自費基因檢測：能看出什麼、不能看出什麼
+titleEn: Consumer genetic tests
+part: society
+order: 49
+tagline: 寄一管口水就有報告；關鍵是它看了幾個位置，又漏掉什麼
+description: 不經過醫師、自己上網買的基因檢測，從祖源、營養到癌症風險都有。這一頁說明它怎麼測、哪些結果有根據、哪些沒有、最常見的四種誤解，以及美國和台灣怎麼管、資料可能流到哪裡。
+keyFacts:
+  - { label: 原始資料中的變異，送正式實驗室後不成立的比例, value: 40%, asOf: "2018-03", src: false-pos, basis: study, note: "美國一家實驗室收到的 49 份送驗檢體" }
+  - { label: 美國授權的第一版自費 BRCA 檢測，只看幾個位置, value: 3 個, asOf: "2018-03-06", src: fda-dtc, basis: official, note: "主要出現在阿什肯納茲猶太人；其他位置沒有檢查" }
+  - { label: 賣營養基因檢測的公司, value: 104 家, asOf: "2026-08", src: nutri-2026, basis: study, note: "平均要價 234 美元；只有 54% 公開自己驗了哪些基因" }
+  - { label: 拿到重要結果後，有告訴醫療人員的比例, value: 46.1%, asOf: "2026", src: actions-2026, basis: study, note: "23andMe 使用者 1,076 人的問卷" }
+  - { label: 23andMe 破產後的售價, value: 3.05 億美元, asOf: "2025-06-13", src: ttam-deal, basis: company, note: "包含基因檢測、研究服務和遠距醫療業務" }
+milestones:
+  - { year: "2015-02", text: 美國 FDA 首次授權直接賣給民眾的基因檢測，只看一種罕見遺傳病的帶因。, src: [openfda-23, fda-dtc] }
+  - { year: "2018-03", text: 美國 FDA 授權第一個自費 BRCA 檢測，只看三個變異。, src: [openfda-23, fda-dtc] }
+  - { year: "2021-02", text: 台灣把醫療用的實驗室開發基因檢測納入管理，並給三年緩衝期。, src: [twreporter-rule] }
+  - { year: "2023-10", text: 23andMe 發生資安事件，後來成為破產案要處理的法律責任之一。, src: [ch11] }
+  - { year: "2025-03", text: 23andMe 聲請破產保護，準備出售公司。, src: [ch11] }
+  - { year: "2025-07-14", text: 創辦人成立的非營利機構買下 23andMe 的檢測與研究業務。, src: [ttam-close] }
+  - { year: "2026-12-07", text: 美國 FDA 准許 23andMe 新的癌症體質風險評估系統上市。, src: [openfda-23] }
+players:
+  - { name: 23andMe Research Institute, text: 美國主要的自費基因檢測機構，2025 年破產後轉成非營利。, src: [ttam-close, actionable-2026] }
+  - { name: 美國 FDA, text: 審查和疾病有關的自費檢測；祖源和一般健康類不審。, src: [fda-dtc] }
+  - { name: 衛生福利部, text: 管理醫療機構做的基因檢測；坊間的天賦、營養類檢測不在表列範圍。, src: [ldt-rule, twreporter-rule] }
+genes: [brca1, brca2, fto, hfe, apoe]
+drugs: []
+conditions: [breast-cancer, ovarian-cancer]
+related: [panel-exome-genome, quantitative-genetics, genetic-privacy, pharmacogenomics, medical-genetics, taiwan-genomics]
+plates: []
+glossary: [gene, dna, mutation, false-positive, sequencing, laboratory-developed-test, randomization]
+sources:
+  - key: fda-dtc
+    title: Direct-to-Consumer Tests
+    publisher: 美國 FDA
+    url: https://www.fda.gov/medical-devices/in-vitro-diagnostics/direct-consumer-tests
+    type: regulator
+    lang: en
+    published: "2019-12-20"
+    accessed: "2026-12-25"
+    note: 清單只列到 2018 年的授權；之後的核准看 openFDA
+  - key: openfda-23
+    title: openFDA：23andMe 的上市許可紀錄（510(k) 與 De Novo）
+    publisher: 美國 FDA
+    url: https://api.fda.gov/device/510k.json?search=applicant:23andme&limit=30
+    type: registry
+    lang: en
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: DEN140044、DEN170046、K223597、K263647 等
+  - key: nhgri-faq
+    title: Healthcare Provider Direct-to-Consumer Genetic Testing FAQ
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/For-Health-Professionals/Provider-Genomics-Education-Resources/Healthcare-Provider-Direct-to-Consumer-Genetic-Testing-FAQ
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlp-results
+    title: What do the results of direct-to-consumer genetic testing mean?
+    publisher: MedlinePlus（美國國家醫學圖書館）
+    url: https://medlineplus.gov/genetics/understanding/dtcgenetictesting/dtcresults/
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlp-ancestry
+    title: What is genetic ancestry testing?
+    publisher: MedlinePlus（美國國家醫學圖書館）
+    url: https://medlineplus.gov/genetics/understanding/dtcgenetictesting/ancestrytesting/
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlp-proscons
+    title: What are the pros and cons of direct-to-consumer genetic testing?
+    publisher: MedlinePlus（美國國家醫學圖書館）
+    url: https://medlineplus.gov/genetics/understanding/dtcgenetictesting/dtcrisksbenefits/
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: false-pos
+    title: False-positive results released by direct-to-consumer genetic tests highlight the importance of clinical confirmation testing for appropriate patient care
+    publisher: Genetics in Medicine
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6301953/
+    type: paper
+    lang: en
+    published: "2018-03-22"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文。作者任職於檢測公司 Ambry Genetics。
+  - key: actions-2026
+    title: Health actions after direct-to-consumer genetic testing for medically actionable conditions
+    publisher: Genetics in Medicine Open
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13207370/
+    type: paper
+    lang: en
+    published: "2026"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文。研究對象與資料來自 23andMe。
+  - key: actionable-2026
+    title: More Than 1 in 10 People Receive Medically Actionable Genetic Results Through 23andMe, Analysis of Nearly 6 Million Participants Finds
+    publisher: 23andMe Research Institute
+    url: https://www.23andme.org/media-center/press-releases/more-than-1-in-10-people-receive-medically-actionable-genetic-results-through-23andme-analysis-of-nearly-6-million-participants-finds/
+    type: press-release
+    lang: en
+    published: "2026-10-26"
+    accessed: "2026-12-25"
+  - key: nutri-2026
+    title: "A Scoping Review of Direct-to-Consumer Nutrigenetic Testing: Mapping Genes and Associated Nutrition Recommendations"
+    publisher: Advances in Nutrition
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13382032/
+    type: paper
+    lang: en
+    published: "2026-08"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文。
+  - key: dietfits
+    title: "Effect of Low-Fat vs Low-Carbohydrate Diet on 12-Month Weight Loss in Overweight Adults and the Association With Genotype Pattern or Insulin Secretion: The DIETFITS Randomized Clinical Trial"
+    publisher: JAMA（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/29466592/
+    type: paper
+    lang: en
+    published: "2018-02-20"
+    accessed: "2026-12-25"
+    note: 只讀到摘要。
+  - key: sport-2015
+    title: "Direct-to-consumer genetic testing for predicting sports performance and talent identification: Consensus statement"
+    publisher: British Journal of Sports Medicine
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4680136/
+    type: paper
+    lang: en
+    published: "2015-12"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文。
+  - key: tpmi-prs
+    title: Population-specific polygenic risk scores for people of Han Chinese ancestry
+    publisher: Nature
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12675292/
+    type: paper
+    lang: en
+    published: "2025-10"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文。
+  - key: ldt-rule
+    title: 特定醫療技術檢查檢驗醫療儀器施行或使用管理辦法（含附表四）
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020075
+    type: law
+    lang: zh-TW
+    published: "2025-12-31"
+    accessed: "2026-12-25"
+    note: 第 2、7、36、39 條
+  - key: medical-act
+    title: 醫療法
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020021
+    type: law
+    lang: zh-TW
+    accessed: "2026-12-25"
+    note: 第 84、87、104 條
+  - key: pdpa
+    title: 個人資料保護法
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021
+    type: law
+    lang: zh-TW
+    published: "2025-11-11"
+    accessed: "2026-12-25"
+    note: 第 3、6 條；2025 年修正的條文有一部分尚未施行
+  - key: twreporter-rule
+    title: 「特管法」納管基因檢測，審查大塞車、跟不上新技術，實驗室品質能把關嗎？
+    publisher: 報導者
+    url: https://www.twreporter.org/a/regulating-genetic-testing-regulations
+    type: news
+    lang: zh-TW
+    published: "2023-12-24"
+    accessed: "2026-12-25"
+  - key: twreporter-ethics
+    title: 從癌症檢測賣到月老配對、諮詢師卻無認證，如何不讓基因檢測淪科技算命？
+    publisher: 報導者
+    url: https://www.twreporter.org/a/regulating-genetic-testing-ethics
+    type: news
+    lang: zh-TW
+    published: "2023-12-24"
+    accessed: "2026-12-25"
+  - key: udn-gc
+    title: 全台僅86人…遺傳諮詢師盼身分制度化 衛福部憂：恐因此排不到諮詢師
+    publisher: 聯合報
+    url: https://udn.com/news/story/7266/9507075
+    type: news
+    lang: zh-TW
+    published: "2026-05-16"
+    accessed: "2026-12-25"
+  - key: ch11
+    title: 23andMe Initiates Voluntary Chapter 11 Process to Maximize Stakeholder Value Through Court-Supervised Sale Process
+    publisher: 23andMe
+    url: https://www.23andme.org/media-center/press-releases/23andme-initiates-voluntary-chapter-11-process-maximize/
+    type: press-release
+    lang: en
+    published: "2025-03-23"
+    accessed: "2026-12-25"
+  - key: ttam-deal
+    title: 23andMe Reaches Agreement for Sale of Business to TTAM Research Institute Following Final Round of Bidding in Court-Approved Sale Process
+    publisher: 23andMe
+    url: https://www.23andme.org/media-center/press-releases/23andme-reaches-agreement-sale-business-ttam-research-institute/
+    type: press-release
+    lang: en
+    published: "2025-06-13"
+    accessed: "2026-12-25"
+  - key: ttam-close
+    title: TTAM Research Institute, A Nonprofit Public Benefit Corporation, Completes The Acquisition of 23andMe Assets
+    publisher: TTAM Research Institute
+    url: https://www.23andme.org/media-center/press-releases/ttam-research-institute-nonprofit-public-benefit-corporation/
+    type: press-release
+    lang: en
+    published: "2025-07-14"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: gene-writer-10
+  checkedBy: gene-topic-checker-3
+  checkedOn: "2026-12-25"
+  notes: 逐一打開來源核對；修正 23andMe 出售範圍、醫療廣告違規的條件與個資法例外，補上飲食試驗兩組各自的結果和運動基因檢測共識的年份。
+---
+
+## 先說結論
+
+這裡說的是不經過醫師、自己上網買的基因檢測。它對「單一<Term id="gene">基因</Term>、影響很大」的問題有時有用。<Cite k="actions-2026" />對「會不會得糖尿病、適合什麼運動、該怎麼吃」這類問題，幫助很小，有的完全沒有根據。<Cite k="mlp-results" /><Cite k="sport-2015" />
+
+最容易出錯的地方是解讀。**結果是陰性，不代表沒有風險；結果是陽性，也不代表一定會生病。**<Cite k="fda-dtc" />它和醫院裡由醫師開立、用來診斷的檢測是兩回事，後者見<TopicLink id="panel-exome-genome" />。
+
+## 它到底驗了什麼
+
+<FlowSteps title="從一管口水到一份報告" steps={[{ title: "寄口水", detail: "在家採樣" }, { title: "基因晶片", detail: "只檢查事先挑好的位置" }, { title: "電腦比對", detail: "和資料庫裡的人比較" }, { title: "線上報告", detail: "多半沒有人當面解釋" }]} />
+
+大多數產品用的是基因晶片，不是把 <Term id="dna">DNA</Term> 從頭讀到尾的全基因體<Term id="sequencing">定序</Term>。<Cite k="nhgri-faq" />可以想成校對一本很厚的書，但只翻開事先指定的幾頁。那幾頁沒有錯字，不代表整本書沒有錯字。
+
+每家公司挑的位置不一樣，所以同一個人做兩家，可能得到不同答案。<Cite k="fda-dtc" />
+
+## 哪些結果有根據
+
+| 種類 | 有多少根據 | 要注意什麼 |
+|---|---|---|
+| 帶因篩檢 | 比較強。一個基因對應一種病 | 只驗常見的幾個<Term id="mutation">變異</Term>，沒驗到的還是可能有<Cite k="fda-dtc" /> |
+| 癌症體質（<GeneLink id="brca1" />、<GeneLink id="brca2" />） | 變異本身影響很大，但自費檢測只看其中一小部分<Cite k="fda-dtc" /> | 陽性要用正式檢測再確認<Cite k="nhgri-faq" /> |
+| 糖尿病、高血壓等常見病 | 弱。很多基因各影響一點點，還要加上環境和生活習慣<Cite k="mlp-proscons" /> | 漢人的第二型糖尿病模型，準確度指標是 0.64，丟銅板是 0.5<Cite k="tpmi-prs" /> |
+| 祖源 | 可以指出大致的地理來源 | 是和各公司的資料庫比較出來的，換一家可能不同<Cite k="mlp-ancestry" /> |
+| 營養、減重 | 很弱，基因和體重這類特徵的關係很複雜<Cite k="mlp-results" /> | 104 家公司裡，只有 54% 公開自己驗了哪些基因<Cite k="nutri-2026" /> |
+| 運動天賦、訓練方式 | 沒有。運動遺傳學者 2015 年的共識是派不上用場 | 對選才和安排訓練都沒有幫助<Cite k="sport-2015" /> |
+
+「照基因吃」有人認真試過。美國一項試驗把 609 名過重的成人<Term id="randomization">隨機分組</Term>，一組低脂、一組低醣，追蹤 12 個月，並檢查有沒有人的基因比較適合其中一種。結果低脂組平均瘦了 5.3 公斤，低醣組 6.0 公斤，統計上沒有差別；從基因型也看不出誰適合哪一種。<Cite k="dietfits" />
+
+## 四種常見的誤解
+
+1. **「陰性就安全。」** 美國授權的第一個自費 BRCA 檢測只看三個變異，主要出現在阿什肯納茲猶太人（祖先來自中歐和東歐的猶太人）身上，一般人會帶的變異大多不在裡面。<Cite k="fda-dtc" />2023 年的新版本，名稱裡仍寫著「選定的變異」。<Cite k="openfda-23" />
+2. **「陽性就會生病。」** 多數疾病還和環境、生活習慣有關。帶有變異只是機率比較高。<Cite k="fda-dtc" />
+3. **「風險高 8% 很可怕。」** 要看原本是多少。如果一般人的機率是萬分之一，高 8% 就是萬分之 1.08。<Cite k="twreporter-ethics" />
+4. **「原始檔案丟進別的網站，可以看到更多。」** 美國一家實驗室檢查了 49 份這樣送來的檢體，有 40% 的變異其實不存在，是<Term id="false-positive">偽陽性</Term>。<Cite k="false-pos" />這些檢體是有疑慮才送驗的，不能代表所有人，但足以說明原始資料不能直接當成診斷。
+
+## 有沒有人真的受惠
+
+有，但要看是哪一種結果。23andMe 在 2026 年公布近 600 萬名美國使用者的分析，10.6% 的人拿到一項「有辦法處理」的結果。拆開來看，最多的是容易形成血栓的體質，超過 43 萬筆；和遺傳性癌症有關的約 1.18 萬筆，不到全部使用者的 0.2%。<Cite k="actionable-2026" />
+
+另一份 2026 年的問卷，找了 1,076 位帶有重要變異的使用者。81.9% 的人以前沒有驗過這個變異。拿到結果後，46.1% 告訴了醫療人員；說了的人，86% 得到至少一項建議。<Cite k="actions-2026" />作者都是 23andMe 的現任或前任員工，符合條件的約 4 萬人裡也只有約 3% 作答。願意回覆的人可能本來就比較關心健康，結果可能偏樂觀。<Cite k="actions-2026" />
+
+換句話說，好處來自後面的確認和追蹤，不是報告本身。
+
+## 誰在管
+
+**美國**按風險分級。和疾病有關的要先送 FDA 審查；祖源不審，運動能力這類低風險的一般健康檢測通常也不審。<Cite k="fda-dtc" />2026 年 12 月，FDA 又准許 23andMe 一套新的癌症體質評估系統上市。<Cite k="openfda-23" />
+
+**台灣**管的是醫療行為：
+
+- 醫院要做表列的七類<Term id="laboratory-developed-test">實驗室開發檢測</Term>，包括癌症、產前與新生兒、罕病、藥物反應等，要先經衛福部核准。實驗室要通過認證，並依醫師的醫囑進行。<Cite k="ldt-rule" />
+- 天賦、營養、祖源這些不在表上。《報導者》2023 年底採訪時，衛福部的說法是不會禁止民眾去做，但業者如果做不實的醫療宣稱，就違反廣告規定。<Cite k="twreporter-rule" />依《醫療法》，非醫療機構不得刊登醫療廣告，罰 5 萬到 25 萬元。<Cite k="medical-act" />
+- 報告沒人解釋時，可以問遺傳諮詢師，但全台只有 86 人。<Cite k="udn-gc" />
+
+## 你的基因資料去了哪裡
+
+密碼外洩可以換，基因不能換，而且你的資料也透露了親戚的資訊。<Cite k="mlp-proscons" />
+
+23andMe 是最好的教材。它 2023 年發生資安事件，2025 年 3 月聲請破產保護，<Cite k="ch11" />手上的客戶資料也成了出售資產的一部分。先是藥廠再生元出價 2.56 億美元，最後由創辦人成立的非營利機構以 3.05 億美元買下，並承諾保留客戶刪除資料的權利。<Cite k="ttam-deal" />
+
+台灣的《個人資料保護法》把基因列為特別敏感的資料，原則上不能蒐集或利用，除非本人書面同意，或符合法律明定的例外。本人可以要求刪除，這項權利不能事先放棄。<Cite k="pdpa" />保險和工作上的問題，見<TopicLink id="genetic-privacy" />。
+
+## 看懂一份廣告的五個問題
+
+- 它驗的是哪幾個基因、哪幾個位置？有沒有公開？
+- 樣本在哪個國家的實驗室處理？那裡通過什麼認證？
+- 結果由誰解釋？另外收費嗎？
+- 資料會不會提供給別人？公司倒閉或被買走怎麼辦？
+- 如果結果不好，接下來有沒有能做的事？沒有的話，想不想知道？

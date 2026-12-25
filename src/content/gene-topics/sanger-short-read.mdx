@@ -1,0 +1,315 @@
+---
+title: 定序：桑格與短片段
+titleEn: Sanger and short-read sequencing
+part: tech
+order: 22
+tagline: 從一個月讀一個字母，到四小時讀完一個人
+description: 定序就是把 DNA 的字母讀出來。這頁說明桑格法和短片段定序各怎麼讀、為什麼成本二十年降了十幾萬倍、廠商說的每人 60 美元包括什麼，以及短片段到現在還讀不清楚的地方。
+keyFacts:
+  - label: 讀一個人的基因體要多少錢
+    value: 約 525 美元
+    asOf: 2022-05
+    src: nhgri-cost
+    basis: official
+    note: 2001 年 9 月約 9,526 萬美元。美國大型定序中心的成本，不含後續分析；資料只到 2022 年
+  - label: 廠商公布的最低價
+    value: 每人 60 美元
+    asOf: "2026-11-09"
+    src: ultima-60
+    basis: media
+    note: Ultima Genomics，平均每個位置讀 30 次。廠商的說法，實際檢測還有其他費用
+  - label: 從 DNA 到找出變異的最快紀錄
+    value: 3 小時 58 分 59 秒
+    asOf: "2025-09-15"
+    src: guinness
+    basis: media
+    note: 金氏世界紀錄；用羅氏的新技術讀標準樣本，不是病人的檢體
+  - label: 桑格法複驗，沒對上的 19 個變異裡，錯在桑格法的
+    value: 17 個
+    asOf: "2016-03-29"
+    src: nhgri-sanger-check
+    basis: study
+    note: 684 人、5,660 個短片段定序找到的變異
+milestones:
+  - year: "1973"
+    text: 吉爾伯特與馬克薩姆發表一段 24 個字母的序列，花了兩年，平均一個月一個。
+    src: [dna40]
+  - year: "1977"
+    text: 桑格（Frederick Sanger）發表「中斷法」，一個下午可以讀幾百個字母；1980 年獲諾貝爾化學獎。
+    src: [dna40, nobel-1980]
+  - year: "2003"
+    text: 人類基因體計畫用改良過的桑格法，完成約 92% 的人類序列。
+    src: [nhgri-hgp]
+  - year: "2005"
+    text: 第一台商業化的次世代定序儀上市，一次大量同時讀取。
+    src: [dna40]
+  - year: "2008"
+    text: 用 35 個字母的短片段，讀完一個人的基因體，找出約 400 萬個單一字母的差異。
+    src: [bentley-2008]
+  - year: 2025-09
+    text: 美國團隊在 4 小時內完成一個人的全基因體定序與分析。
+    src: [guinness]
+  - year: 2026-06
+    text: 羅氏推出定序儀 AXELIOS 1，限研究使用。
+    src: [roche-axelios]
+  - year: 2026-11
+    text: Ultima Genomics 宣布每人 60 美元的定序價格。
+    src: [ultima-60]
+players:
+  - company: illumina
+    name: 因美納（Illumina）
+    text: 短片段定序的主要廠商，2025 年全球約有 2.1 萬台儀器在使用。
+    src: [illumina-about]
+  - company: roche
+    name: 羅氏
+    text: 2026 年 6 月推出 AXELIOS 1，把 DNA 轉成放大的替代分子再讀，目前不能用於診斷。
+    src: [roche-axelios]
+  - company: thermo-fisher
+    name: 賽默飛
+    text: 桑格定序儀 Applied Biosystems 3730xl 就是它的產品，美國大型檢驗公司 Labcorp 2025 年的研究仍在用；也賣 Ion Torrent 短片段定序系統。
+    src: [labcorp-2025, genexus]
+  - name: Ultima Genomics
+    text: 美國公司，主打大量、低價，號稱單台一年最多可做 6 萬人。
+    src: [ultima-60]
+  - name: 華大智造（MGI Tech）
+    text: 中國公司，2025 年推出的 DNBSEQ-T7+ 號稱一天可讀 144 人。
+    src: [mgi]
+  - company: genomics-bio
+    name: 基龍米克斯
+    text: 台灣的定序服務公司，桑格、短片段和長片段三代技術都做。
+    src: [gbio]
+  - company: kim-forest
+    name: 金萬林
+    text: 2025 年底取得賽默飛 Genexus 定序系統的台灣代理權。
+    src: [genexus]
+genes: []
+conditions: []
+related: [long-read, pcr, panel-exome-genome, genomics, liquid-biopsy, gene-history]
+plates: [sequencing-generations, sequencing-flow]
+glossary: [dna, sequencing, ngs, enzyme, mutation, pcr]
+sources:
+  - key: dna40
+    title: "DNA sequencing at 40: past, present and future"
+    publisher: Nature（NHGRI 存檔）
+    url: https://www.genome.gov/sites/default/files/media/files/2024-10/DNA_sequencing_at_40_past_present_and_future.pdf
+    type: paper
+    lang: en
+    published: "2017-10-19"
+    accessed: "2026-12-25"
+  - key: nobel-1980
+    title: "Press release: The 1980 Nobel Prize in Chemistry"
+    publisher: 諾貝爾獎官網
+    url: https://www.nobelprize.org/prizes/chemistry/1980/press-release/
+    type: press-release
+    lang: en
+    published: "1980-10-14"
+    accessed: "2026-12-25"
+  - key: nhgri-hgp
+    title: Human Genome Project Fact Sheet
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhgri-how
+    title: The Cost of Sequencing a Human Genome
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/about-genomics/fact-sheets/Sequencing-Human-Genome-cost
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhgri-cost
+    title: "DNA Sequencing Costs: Data（含 2022 年 5 月資料表）"
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Costs-Data
+    type: dataset
+    lang: en
+    published: 2023-05
+    accessed: "2026-12-25"
+    note: 數字取自頁面上的試算表 Sequencing_Cost_Data_Table_May2022.xls
+  - key: bentley-2008
+    title: Accurate whole human genome sequencing using reversible terminator chemistry
+    publisher: Nature（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/18987734
+    type: paper
+    lang: en
+    published: 2008-11
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: illumina-sbs
+    title: Sequencing by synthesis technology
+    publisher: Illumina
+    url: https://www.illumina.com/science/technology/next-generation-sequencing/sequencing-technology.html
+    type: company-site
+    lang: en
+    accessed: "2026-12-25"
+  - key: illumina-200
+    title: Transition to High-Throughput with the NovaSeq X Series
+    publisher: Illumina
+    url: https://www.illumina.com/systems/sequencing-platforms/novaseq-x-plus/applications/transition.html
+    type: company-site
+    lang: en
+    accessed: "2026-12-25"
+  - key: illumina-about
+    title: About Us
+    publisher: Illumina
+    url: https://www.illumina.com/company/about-us.html
+    type: company-site
+    lang: en
+    accessed: "2026-12-25"
+  - key: ultima-60
+    title: Ultima Genomics Launches Sequencing Technology Enabling $60 Human Genome
+    publisher: Clinical Lab Products
+    url: https://clpmag.com/diagnostic-technologies/molecular-diagnostics/ultima-genomics-launches-paired-end-sequencing-solaris-20-max-60-dollar-genome/
+    type: news
+    lang: en
+    published: "2026-11-09"
+    accessed: "2026-12-25"
+  - key: guinness
+    title: Fastest DNA sequencing technique
+    publisher: Guinness World Records
+    url: https://www.guinnessworldrecords.com/world-records/675050-fastest-dna-sequencing-technique
+    type: other
+    lang: en
+    published: "2025-09-15"
+    accessed: "2026-12-25"
+  - key: roche-record
+    title: Roche presents major advances for its sequencing by expansion technology, including a new GUINNESS WORLD RECORD, at the ASHG conference 2025
+    publisher: Roche
+    url: https://www.roche.com/media/releases/med-cor-2025-10-16
+    type: press-release
+    lang: en
+    published: "2025-10-16"
+    accessed: "2026-12-25"
+  - key: roche-story
+    title: "Genomics, in a flash: A DNA sequencing world record"
+    publisher: Roche
+    url: https://www.roche.com/stories/ngs-sbx-sequencing-world-record
+    type: company-site
+    lang: en
+    published: "2025"
+    accessed: "2026-12-25"
+  - key: medl-seq
+    title: What are whole exome sequencing and whole genome sequencing?
+    publisher: 美國國家醫學圖書館 MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/understanding/testing/sequencing/
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhgri-sanger-check
+    title: New study challenges gold standard for validating DNA sequencing results
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/news/news-release/New-study-challenges-gold-standard-for-validating-DNA-sequencing-results
+    type: government
+    lang: en
+    published: "2016-03-29"
+    accessed: "2026-12-25"
+  - key: labcorp-2025
+    title: "Determination of high-confidence germline genetic variants in next-generation sequencing through machine learning models: an approach to reduce the burden of orthogonal confirmation"
+    publisher: BMC Genomics
+    url: https://europepmc.org/article/MED/40770305
+    type: paper
+    lang: en
+    published: "2025-08-06"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取全文
+  - key: lrs-review
+    title: The additional diagnostic yield of long-read sequencing in undiagnosed rare diseases
+    publisher: Genome Research
+    url: https://europepmc.org/article/MED/39900460
+    type: paper
+    lang: en
+    published: "2025-04-14"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取全文
+  - key: roche-axelios
+    title: Roche announces the launch of AXELIOS 1, a transformative next-generation sequencing platform
+    publisher: Roche
+    url: https://www.roche.com/media/releases/med-cor-2026-06-29
+    type: press-release
+    lang: en
+    published: "2026-06-29"
+    accessed: "2026-12-25"
+  - key: mgi
+    title: "MGI Tech Introduces DNBSEQ-T7+: A Next-Generation 'Data Mining Machine' for Genomics"
+    publisher: MGI Tech（PR Newswire）
+    url: https://www.prnewswire.com/apac/news-releases/mgi-tech-introduces-dnbseq-t7-a-next-generation-data-mining-machine-for-genomics-302555974.html
+    type: press-release
+    lang: en
+    published: "2025-09-15"
+    accessed: "2026-12-25"
+  - key: gbio
+    title: AI驅動全世代多體學！基米集團秀一站式生醫整合能量
+    publisher: 基龍米克斯
+    url: https://www.genomics.com.tw/tw/news/2026115%E6%96%B0%E8%81%9E%E7%A8%BF?cate=all
+    type: press-release
+    lang: zh-TW
+    published: "2026-11-25"
+    accessed: "2026-12-25"
+  - key: genexus
+    title: 瞄準精準醫療政策利多發酵 金萬林取得賽默飛Ion Torrent Genexus代理權
+    publisher: 旺得富理財網
+    url: https://wantrich.chinatimes.com/news/20251230900286-420101
+    type: news
+    lang: zh-TW
+    published: "2025-12-30"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: gene-writer-5
+  checkedBy: gene-topic-checker-4
+  checkedOn: "2026-12-25"
+  notes: 逐一核對 22 個來源並用官方試算表重算成本；桑格與短片段的讀長、重複次數改用 NHGRI 數字，與圖解一致；補桑格複驗結論的適用範圍，修正廠商描述
+---
+
+## 定序在回答什麼
+
+<Term id="dna">DNA</Term> 像一長串只有 A、T、C、G 四種字母的文字，人的一套約有 30 億個。<Term id="sequencing">定序</Term>就是照順序把字母讀出來。難的是分子太小、太長，沒辦法從頭一路讀到尾。所以要先切成讀得動的小段，讀完再拼回去。五十年來，各種方法比的是怎麼切、怎麼讀、怎麼拼。<Cite k="nhgri-how" />
+
+早期非常慢。1973 年，兩位科學家發表一段 24 個字母的序列，花了兩年才讀出來。<Cite k="dna40" />
+
+## 桑格法：故意停下來，再比長短
+
+1977 年，桑格想出一個聰明的辦法：讓<Term id="enzyme">酵素</Term>照著樣本抄寫 DNA，但在原料裡混入少量「接上就停」的特製字母。抄出來的片段會停在不同位置，長短都有。把它們按長短排好，看每一段最後停在哪個字母，順序就出來了。<Cite k="dna40" />
+
+一段平均能讀 500 到 600 個字母，<Cite k="nhgri-cost" />好的時候到 800 個，<Cite k="bentley-2008" />但一台機器同時最多讀 384 段。<Cite k="nhgri-sanger-check" />2003 年完成的人類基因體計畫用的就是改良過的桑格法。<Cite k="nhgri-hgp" />光是第一份草稿，就估計花了約 3 億美元。<Cite k="nhgri-how" />
+
+它現在還在用，適合只需要看一小段 DNA 的時候。<Cite k="medl-seq" />
+
+## 短片段定序：讀得短，但一次讀非常多段
+
+<Term id="ngs">次世代定序（NGS）</Term>換了一個想法：不求一段讀得長，只求同時讀得多。
+
+<FlowSteps title="短片段定序怎麼做" steps={[{ title: "剪碎", detail: "把 DNA 剪成短片段，兩端裝上接頭" }, { title: "固定並放大", detail: "黏在玻璃片上，每一段原地複製成一小叢" }, { title: "一次加一個", detail: "接上會發光的字母，拍照，去掉發光的部分，再接下一個" }, { title: "拼回去", detail: "電腦對照參考版本，找出每一段的位置" }]} />
+
+這種做法叫「邊合成邊定序」。<Cite k="illumina-sbs" />每一段多半只有 75 到 150 個字母，<Cite k="nhgri-cost" />最長約 300 個。<Cite k="lrs-review" />讀一次可能有錯，所以每個位置要重複讀，再取多數的答案。讀一個人的全基因體，通常平均每個位置讀 30 次。<Cite k="nhgri-cost" />
+
+<Callout type="analogy" title="把三十本一樣的書撕碎">
+像把 30 本同樣的書全撕成小紙條，找很多人同時讀，再對照一本完整的參考書，把每張紙條放回原位。每一頁都有大約 30 張紙條蓋到，某一張印糊了，看其他張就知道。
+</Callout>
+
+一次能讀這麼多片段，定序儀也就成了一台計數器。抽孕婦的血，數一數各條染色體的片段有沒有偏多或偏少，就能篩檢胎兒的染色體異常，<Cite k="dna40" />見<TopicLink id="prenatal-newborn-screening">產前與新生兒篩檢</TopicLink>。數 RNA 的片段，就知道細胞正在用哪些基因，見<TopicLink id="transcriptomics-single-cell">轉錄體學</TopicLink>。抽血找腫瘤的 DNA，也是同一種機器，見<TopicLink id="liquid-biopsy">液態切片</TopicLink>。
+
+## 便宜多少，要看算了什麼
+
+2007 年底，讀一個人的基因體約 715 萬美元；一年後剩約 34 萬美元。差別在於，美國的定序中心從 2008 年 1 月起改用次世代定序。到了 2022 年 5 月是約 525 美元，官方的統計停在這裡。<Cite k="nhgri-cost" />
+
+近幾年換成廠商喊價。Illumina 的網站寫每人 200 美元，<Cite k="illumina-200" />Ultima 在 2026 年 11 月喊出 60 美元。<Cite k="ultima-60" />看這種數字要小心：那是用大型機器、一次做很多人時的價格，不等於一份檢測的費用。美國的官方統計也特別註明，拼接序列、找出變異和解讀結果的成本都不在裡面。<Cite k="nhgri-cost" />
+
+速度也在比。2025 年 9 月，美國一個團隊用羅氏的新技術，從 DNA 樣本到列出變異，只花 3 小時 58 分 59 秒。<Cite k="guinness" /><Cite k="roche-record" />那是一份標準樣本，不是病人。研究者真正的目標是新生兒加護病房，希望基因報告能和一般檢驗一樣快。<Cite k="roche-story" />
+
+## 準不準？還要不要用桑格法再驗一次
+
+過去實驗室習慣把 NGS 找到的<Term id="mutation">變異</Term>用桑格法再驗一次。美國的研究發現，這一步不一定幫得上忙：5,660 個變異裡，有 19 個第一次用桑格法驗不到，重做之後，其中 17 個其實是桑格法錯了。研究者的結論是，單一字母的變化不必再用桑格法確認。<Cite k="nhgri-sanger-check" />
+
+許多實驗室仍然保留這個步驟，但也有人開始挑著做。美國檢驗公司 Labcorp 在 2025 年發表的方法，是用電腦模型挑出可信度高的變異直接放行，只把可疑的送去複驗。<Cite k="labcorp-2025" />
+
+## 讀不清楚的地方，和下一步
+
+人的基因體有很多重複、長得很像的段落。片段太短，電腦分不出它屬於哪一處，就會留下空白。2019 年有研究者數過，基因所在的範圍裡有 36,794 個這種「暗區」。同一小段字母重複很多次的變化、大段落的搬移，也常常看不出來。<Cite k="lrs-review" />要解決這些，得換一種讀法，見<TopicLink id="long-read">長片段定序</TopicLink>。
+
+下一步有兩件事。第一是競爭。Illumina 長期是最大的廠商，<Cite k="dna40" />現在同時面對羅氏、Ultima 和中國的華大智造。羅氏的做法不一樣：先把 DNA 換成一條拉長 50 倍的替代分子，讓它穿過奈米孔，訊號更清楚。<Cite k="roche-axelios" />
+
+第二是用在更多病人身上。讀取變便宜之後，問題換成「該讀多少、讀到了看不看得懂」，這是<TopicLink id="panel-exome-genome">基因檢測</TopicLink>那一頁的主題。

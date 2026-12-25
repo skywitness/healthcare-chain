@@ -1,0 +1,349 @@
+---
+title: PCR 與核酸放大
+titleEn: PCR
+part: tech
+order: 21
+tagline: 把一小段 DNA 複製十億份，原本看不見的就看得見了
+description: PCR 是分子生物學的影印機。這頁說明它怎麼用升溫降溫複製 DNA、四種常見的變化、台灣從 2025 年起怎麼用它驗結核病，以及為什麼它很靈敏卻也會出錯。
+keyFacts:
+  - label: 重複 30 到 40 輪之後
+    value: 超過 10 億份
+    asOf: "2020-08-17"
+    src: nhgri-pcr
+    basis: official
+    note: 同一段 DNA 的複本數
+  - label: 台灣結核病全面用分子檢測後，估計每年能提早診斷
+    value: 約 735 人
+    asOf: "2025-03-31"
+    src: twcdc-naat
+    basis: official
+    note: 指痰塗片陰性、後來培養出細菌的肺結核病人
+  - label: 居家新冠 PCR 和實驗室檢測結果一致的比例
+    value: 陽性 93.6%、陰性 99.0%
+    asOf: "2026-05-27"
+    src: visby
+    basis: official
+    note: 1,403 人，自己或由大人幫忙採樣；同一份檢測也驗流感。這是美國的許可
+  - label: 新一代可攜式結核病檢測
+    value: 不到 1 小時
+    asOf: "2026-03-24"
+    src: who-npoc
+    basis: official
+    note: 可以用電池供電；世界衛生組織的說法
+milestones:
+  - year: "1969"
+    text: 科學家發表從黃石公園溫泉分離出的水生棲熱菌，它的酵素後來成為 PCR 的關鍵。
+    src: [brock-1969]
+  - year: "1985"
+    text: PCR 首次公開發表，用在放大血紅素基因的一段，做鐮刀型貧血的產前檢測。
+    src: [saiki-1985, nobel-1993]
+  - year: "1988"
+    text: 改用耐熱酵素，不必每一輪重新加，放大得更準，產量也更多。
+    src: [saiki-1988, mullis-lecture]
+  - year: "1993"
+    text: 穆利斯（Kary Mullis）以 PCR 獲得諾貝爾化學獎；同年有人用攝影機即時記錄放大過程。
+    src: [nobel-1993, higuchi-1993]
+  - year: "1999"
+    text: 數位 PCR 發表，從大腸癌病人的糞便中找出突變的 ras 基因。
+    src: [dpcr-1999]
+  - year: "2000"
+    text: 恆溫放大法 LAMP 發表，不需要反覆升溫降溫。
+    src: [lamp-2000]
+  - year: 2020-01
+    text: 新冠病毒的 RT-PCR 檢測方法發表，當時研究者手上還沒有病毒樣本。
+    src: [corman-2020]
+  - year: 2026-03
+    text: 世界衛生組織發布新指引，建議用可攜式分子檢測和舌頭棉棒驗結核病。
+    src: [who-npoc]
+players:
+  - company: danaher
+    name: 丹納赫（Cepheid）
+    text: 旗下 Cepheid 做 GeneXpert：檢體放進去，機器自動做完 PCR、給出結果。公司說它是同類系統中裝機最多的。
+    src: [cepheid, danaher-fy2025]
+  - company: qiagen
+    name: QIAGEN
+    text: 做數位 PCR 儀 QIAcuity，到 2025 年底全球累計裝機超過 3,200 台。
+    src: [qiagen-2025]
+  - company: applied-biocode
+    name: 瑞磁生技
+    text: 台灣公司，腸胃道檢測一次能分辨 17 種病原體，在美國和台灣都有上市許可。
+    src: [biocode]
+  - name: Visby Medical
+    text: 美國公司，做用完即丟的居家 PCR，2026 年 5 月取得新冠加流感檢測的美國許可。
+    src: [visby]
+  - name: 榮研化學（Eiken Chemical）
+    text: 日本公司，做結核病的 LAMP 檢測，2016 年獲世界衛生組織建議使用。
+    src: [who-lamp]
+genes: [hbb]
+conditions: [tuberculosis, covid-19, influenza, sickle-cell-disease]
+related: [sanger-short-read, panel-exome-genome, liquid-biopsy, ancient-dna-forensics, dna-synthesis, microbiome-metagenomics]
+plates: []
+glossary: [pcr, dna, rna, enzyme, mutation, false-positive, sensitivity-specificity, sequencing]
+sources:
+  - key: nhgri-pcr
+    title: Polymerase Chain Reaction (PCR) Fact Sheet
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/about-genomics/fact-sheets/Polymerase-Chain-Reaction-Fact-Sheet
+    type: government
+    lang: en
+    published: "2020-08-17"
+    accessed: "2026-12-25"
+  - key: nhgri-glossary
+    title: "Talking Glossary: Polymerase Chain Reaction (PCR)"
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/genetics-glossary/Polymerase-Chain-Reaction-PCR
+    type: government
+    lang: en
+    published: "2026-12-10"
+    accessed: "2026-12-25"
+  - key: medl-pcr
+    title: PCR Tests
+    publisher: 美國國家醫學圖書館 MedlinePlus
+    url: https://medlineplus.gov/lab-tests/pcr-tests/
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: brock-1969
+    title: Thermus aquaticus gen. n. and sp. n., a nonsporulating extreme thermophile
+    publisher: Journal of Bacteriology（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/5781580
+    type: paper
+    lang: en
+    published: 1969-04
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: saiki-1985
+    title: Enzymatic amplification of beta-globin genomic sequences and restriction site analysis for diagnosis of sickle cell anemia
+    publisher: Science（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/2999980
+    type: paper
+    lang: en
+    published: 1985-12
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: saiki-1988
+    title: Primer-directed enzymatic amplification of DNA with a thermostable DNA polymerase
+    publisher: Science（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/2448875
+    type: paper
+    lang: en
+    published: 1988-01
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: mullis-lecture
+    title: "Kary B. Mullis: Nobel Lecture"
+    publisher: 諾貝爾獎官網
+    url: https://www.nobelprize.org/prizes/chemistry/1993/mullis/lecture/
+    type: other
+    lang: en
+    published: "1993-12-08"
+    accessed: "2026-12-25"
+  - key: nobel-1993
+    title: "Press release: The 1993 Nobel Prize in Chemistry"
+    publisher: 諾貝爾獎官網
+    url: https://www.nobelprize.org/prizes/chemistry/1993/press-release/
+    type: press-release
+    lang: en
+    published: "1993-10-13"
+    accessed: "2026-12-25"
+  - key: higuchi-1993
+    title: "Kinetic PCR analysis: real-time monitoring of DNA amplification reactions"
+    publisher: Bio/Technology（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/7764001
+    type: paper
+    lang: en
+    published: 1993-09
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: dpcr-1999
+    title: Digital PCR
+    publisher: Proceedings of the National Academy of Sciences（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/10430926
+    type: paper
+    lang: en
+    published: 1999-08
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: dpcr-review
+    title: "Digital PCR: A Reliable Tool for Analyzing and Monitoring Hematologic Malignancies"
+    publisher: International Journal of Molecular Sciences
+    url: https://europepmc.org/article/MED/32365599
+    type: paper
+    lang: en
+    published: "2020-04-29"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取全文
+  - key: lamp-2000
+    title: Loop-mediated isothermal amplification of DNA
+    publisher: Nucleic Acids Research（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/10871386
+    type: paper
+    lang: en
+    published: 2000-06
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: who-lamp
+    title: "The use of loop-mediated isothermal amplification (TB-LAMP) for the diagnosis of pulmonary tuberculosis: policy guidance"
+    publisher: 世界衛生組織（WHO）
+    url: https://www.who.int/publications/i/item/9789241511186
+    type: government
+    lang: en
+    published: "2016-08-10"
+    accessed: "2026-12-25"
+  - key: corman-2020
+    title: Detection of 2019 novel coronavirus (2019-nCoV) by real-time RT-PCR
+    publisher: Eurosurveillance（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/31992387
+    type: paper
+    lang: en
+    published: 2020-01
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: twcdc-naat
+    title: 疑似結核病病人全面導入快速分子檢測（NAAT）問與答
+    publisher: 衛生福利部疾病管制署
+    url: https://www.cdc.gov.tw/Category/QAPage/yRCkDobfUvmQB16C3aOBWQ
+    type: government
+    lang: zh-TW
+    published: "2025-03-31"
+    accessed: "2026-12-25"
+  - key: who-npoc
+    title: WHO recommends new diagnostic tools to help end TB
+    publisher: 世界衛生組織（WHO）
+    url: https://www.who.int/news/item/24-03-2026-who-recommends-new-diagnostic-tools-to-help-end-tb
+    type: government
+    lang: en
+    published: "2026-03-24"
+    accessed: "2026-12-25"
+  - key: minidock
+    title: "Diagnostic accuracy of a novel point-of-care tongue swab assay for pulmonary tuberculosis: a multicentre prospective study"
+    publisher: Clinical Microbiology and Infection（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/41248712
+    type: paper
+    lang: en
+    published: "2025-11-15"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: visby
+    title: "510(k) 許可文件 K253971：Visby Medical Flu and COVID-19 Test"
+    publisher: 美國 FDA
+    url: https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253971.pdf
+    type: regulator
+    lang: en
+    published: "2026-05-27"
+    accessed: "2026-12-25"
+  - key: false-pos
+    title: "SARS-CoV-2 detection by reverse transcriptase polymerase chain reaction testing: Analysis of false positive results and recommendations for quality control measures"
+    publisher: Pathology, Research and Practice
+    url: https://europepmc.org/article/MED/34385110
+    type: paper
+    lang: en
+    published: "2021-08-04"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取全文
+  - key: inhibitors
+    title: "PCR inhibitors – occurrence, properties and removal"
+    publisher: Journal of Applied Microbiology（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/22747964
+    type: paper
+    lang: en
+    published: "2012-07-24"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: lrs-review
+    title: The additional diagnostic yield of long-read sequencing in undiagnosed rare diseases
+    publisher: Genome Research
+    url: https://europepmc.org/article/MED/39900460
+    type: paper
+    lang: en
+    published: "2025-04-14"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取全文
+  - key: cepheid
+    title: GeneXpert Systems
+    publisher: Cepheid
+    url: https://www.cepheid.com/en-US/systems/genexpert-family-of-systems.html
+    type: company-site
+    lang: en
+    accessed: "2026-12-25"
+  - key: danaher-fy2025
+    title: Danaher Reports Fourth Quarter and Full Year 2025 Results
+    publisher: Danaher（PR Newswire）
+    url: https://www.prnewswire.com/news-releases/danaher-reports-fourth-quarter-and-full-year-2025-results-302671883.html
+    type: press-release
+    lang: en
+    published: "2026-01-28"
+    accessed: "2026-12-25"
+  - key: qiagen-2025
+    title: QIAGEN Q4 and FY 2025 Results Call Script
+    publisher: QIAGEN
+    url: https://s28.q4cdn.com/125951340/files/doc_financials/2025/q4/20260205_QIAGEN-Q4-FY-2025-RESULTS-TRANSCRIPT.pdf
+    type: ir-presentation
+    lang: en
+    published: "2026-02-05"
+    accessed: "2026-12-25"
+  - key: biocode
+    title: 瑞磁生技集團首頁（產品介紹）
+    publisher: Applied BioCode
+    url: https://www.apbiocode.com/tw/
+    type: company-site
+    lang: zh-TW
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: gene-writer-5
+  checkedBy: gene-topic-checker-4
+  checkedOn: "2026-12-25"
+  notes: 逐一核對 25 個來源；釐清居家檢測數字屬新冠及採樣者、偽陽性的四種原因、疾管署對培養結果不符的處置，修正「第一篇論文」與數位 PCR 的說法，改順文句
+---
+
+## 太少的東西，先複製再看
+
+一根棉棒沾到的 <Term id="dna">DNA</Term> 很少，直接去驗往往不夠用。聚合酶連鎖反應（<Term id="pcr">PCR</Term>）的做法是先把它變多：選定其中一小段，反覆複製 30 到 40 輪，得到超過 10 億份一模一樣的複本，全程由機器控制，幾個小時就能完成。<Cite k="nhgri-pcr" />
+
+<Callout type="analogy" title="每一輪都把手上的全部再印一次">
+影印機印一張，就多一張。PCR 不一樣，它每一輪都把現有的全部拿去再印：1 份變 2 份，2 份變 4 份，4 份變 8 份。理想狀況下，30 輪就超過 10 億份。所以一開始只有寥寥幾份，最後也看得到。
+</Callout>
+
+## 三個步驟，重複三十幾次
+
+<FlowSteps title="PCR 的一輪" steps={[{ title: "加熱", detail: "雙股的 DNA 分開，變成兩條單股" }, { title: "貼上引子", detail: "溫度降下來，人工合成的短 DNA 黏到目標的兩端" }, { title: "抄寫", detail: "酵素從引子開始往下抄，兩條單股各自補成雙股" }]} />
+
+這裡有兩個關鍵。第一個是**引子**，它決定要複製哪一段；沒有被選到的地方，不會被放大。<Cite k="nhgri-glossary" />第二個是負責抄寫的<Term id="enzyme">酵素</Term>。早期用的酵素一加熱就壞，每一輪都要重新加。<Cite k="mullis-lecture" />1988 年，研究者換成水生棲熱菌的酵素。<Cite k="saiki-1988" />這種細菌最早是從黃石公園的溫泉裡找到的，<Cite k="brock-1969" />本來就活在高溫裡，它的酵素自然也耐熱。從此不必每一輪停下來加酵素，整個流程可以交給機器。
+
+PCR 一開始就和疾病有關。1985 年的論文把 <GeneLink id="hbb">HBB</GeneLink> 基因的一段放大 22 萬倍，不到一天就能判斷胎兒有沒有<ConditionLink id="sickle-cell-disease">鐮刀型貧血</ConditionLink>的基因變化。<Cite k="saiki-1985" />
+
+## 四種常見的變化
+
+- **反轉錄 PCR（RT-PCR）**：新冠這類病毒的遺傳物質是 <Term id="rna">RNA</Term>，要先轉成 DNA 才能複製。<Cite k="medl-pcr" />
+- **即時定量 PCR（qPCR）**：邊複製邊看螢光。越早亮起來，表示一開始的量越多。<Cite k="higuchi-1993" />檢驗報告上的 Ct 值，就是亮起來時做到第幾輪，所以數字越小，量越多。例如美國一家醫院把新冠檢體的 Ct 值低於 20 當成病毒量很高。<Cite k="false-pos" />
+- **數位 PCR**：把樣本分進幾千個小水滴或小格子，每一格各做一次，再數有幾格是陽性。最好的情況下，十萬份裡只有一份帶<Term id="mutation">突變</Term>也找得到，適合追蹤血癌治療後還有沒有殘留的癌細胞。<Cite k="dpcr-review" />
+- **恆溫放大（LAMP）**：固定在一個溫度，不到一小時就能得到 10 億份，<Cite k="lamp-2000" />機器可以做得很簡單。
+
+## 從刑案現場到結核病門診
+
+PCR 的用途很廣：找細菌和病毒、診斷遺傳病、替現場留下的檢體做 DNA 比對，都要先靠它把量變多。人類基因體計畫當年的基因定位工作，大多也離不開它。<Cite k="nhgri-pcr" />
+
+台灣最近的例子是<ConditionLink id="tuberculosis">結核病</ConditionLink>。以前常先用顯微鏡看痰裡有沒有細菌，看到了，再用分子檢測確認是不是結核菌，才符合其中一項通報條件。疾病管制署從 2025 年 3 月 1 日起改了規則：快速分子檢測（NAAT，PCR 就是其中一種）驗出結核菌就要通報，不必等痰塗片也是陽性。疾管署估計，每年約有 735 名塗片陰性的病人能因此提早診斷和治療。這是給醫院的建議做法，不是強制規定，也不用在沒有結核病疑慮的例行檢查。<Cite k="twcdc-naat" />
+
+檢測也在離開大醫院。世界衛生組織 2026 年 3 月建議使用可攜式的分子檢測：能用電池，不到一小時出結果，費用不到許多現有分子檢測的一半。咳不出痰的成人和青少年，則建議用棉棒刮舌頭取樣。<Cite k="who-npoc" />
+
+方便是有代價的。中國廣東有一項 594 名疑似病人的研究，用同一套可攜式機器驗兩種樣本，再和一般的痰液分子檢測對照。對照檢測驗出結核菌的人裡，這套機器用痰能找出 98.2%，用舌頭棉棒只找出 80.0%。<Cite k="minidock" />
+
+居家檢測也走到這一步。美國的<ConditionLink id="covid-19">新冠</ConditionLink>加<ConditionLink id="influenza">流感</ConditionLink>的拋棄式居家 PCR 在 2026 年 5 月取得許可，約 30 分鐘出結果。<Cite k="visby" />這是美國的許可，不代表台灣可以用。
+
+## 做不到的事
+
+**只找得到你要它找的。** 引子沒有選到的病原體或突變，它不會告訴你。想知道「到底是什麼」，要用<TopicLink id="sanger-short-read">定序</TopicLink>。
+
+**很靈敏，也就容易被汙染騙過。** 明明沒有卻驗出有，叫做<Term id="false-positive">偽陽性</Term>。美國一家醫院重驗 288 件無症狀者的新冠陽性檢體，有 20 件（6.9%）變成陰性。原因有四種：操作時沾染或放錯位置、整盤放反、旁邊的檢體病毒量太高而沾染過來，以及電腦判讀錯誤。<Cite k="false-pos" />
+
+**檢體裡的雜質會干擾。** 檢體裡有些物質會讓反應做不下去，結果明明有卻驗不到。<Cite k="inhibitors" />
+
+**陽性還要配合臨床判斷。** 疾管署提醒，有些人分子檢測是陽性，後來培養的結果卻不是結核菌。這時醫師要看症狀和影像有沒有改善，再決定要不要治療結核病。<Cite k="twcdc-naat" />
+
+## 接下來
+
+前面的例子指出三個方向：一次驗更多種病原體、把量算得更準、把機器做得更小更便宜。PCR 和定序各有用處。PCR 回答的是「有沒有這個、有多少」，便宜又快；<Cite k="nhgri-pcr" />定序回答的是「裡面寫了什麼」。兩種也常一起用，例如短片段的外顯子體定序，會先用 PCR 放大，再上機去讀。<Cite k="lrs-review" />

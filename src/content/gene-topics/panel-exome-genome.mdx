@@ -1,0 +1,364 @@
+---
+title: 基因檢測：單基因、套組、外顯子體、全基因體
+titleEn: Gene panels, exome and genome testing
+part: tech
+order: 25
+tagline: 從驗一個字母到讀三十億個字母，不是越多越好
+description: 基因檢測可以只看一個基因，也可以讀完整套基因體。這頁說明四種範圍差在哪裡、讀得多為什麼不一定找得到答案、報告上的「意義不明」是什麼意思，以及台灣怎麼管理實驗室、健保付哪些錢。
+keyFacts:
+  - label: 重症新生兒與嬰兒做外顯子體或全基因體檢測，找到病因的比例
+    value: 都是 39.4%
+    asOf: "2026-06-09"
+    src: yang-2026
+    basis: study
+    note: 統合 48 組研究對象、約 4,300 人；兩種檢測做在不同的病人身上
+  - label: 外顯子體沒有答案，改做全基因體後多找到
+    value: 7.0%
+    asOf: "2025-06-16"
+    src: albuquerque-2025
+    basis: study
+    note: 11 項研究、1,684 名罕見疾病兒童
+  - label: ClinVar 裡分類為「意義不明」的變異
+    value: 約 52%
+    asOf: "2026-12-25"
+    src: clinvar
+    basis: official
+    note: 4,721,551 筆中的 2,435,973 筆，本站計算比例
+  - label: 台灣健保癌症次世代定序，累計受惠
+    value: 5,700 人
+    asOf: 2026-02
+    src: nhi-2026
+    basis: official
+    note: 2024 年 5 月開辦，申報醫院 62 家
+milestones:
+  - year: "2009"
+    text: 第一次用外顯子體定序找到罕見疾病的病因：米勒症候群的 DHODH 基因，只用了 4 名病人。
+    src: [ng-2009]
+  - year: "2015"
+    text: 美國兩個學會訂出五級分類，從「致病」到「無害」；台灣的醫院也採用。
+    src: [richards-2015, tw-newborn-wes]
+  - year: "2021"
+    text: 美國醫學遺傳學會建議，先天異常或發展遲緩的孩子可以在第一或第二線就做外顯子體或全基因體檢測。
+    src: [acmg-2021]
+  - year: 2021-11
+    text: 英國十萬基因體計畫的先導研究，替 25% 的罕見疾病病人找到基因上的原因。
+    src: [genomes-pilot]
+  - year: 2024-05
+    text: 台灣健保開始給付癌症的次世代定序檢測。
+    src: [nhi-2024]
+  - year: 2025-09
+    text: 美國 FDA 把實驗室自行開發的檢測納入醫材管理的規則被法院撤銷，條文正式改回原樣。
+    src: [fda-ldt]
+  - year: 2026-08
+    text: 丹麥哥本哈根的醫院重新分析 2,040 個沒有答案的全基因體資料，全部病人的診斷率從 17% 提高到 21%。
+    src: [madsen-2026]
+  - year: 2026-09
+    text: 台灣健保擴大癌症次世代定序的適用對象，增加部分乳癌與婦科癌。
+    src: [cna-2026]
+players:
+  - company: sofiva-genomics
+    name: 慧智基因
+    text: 簡報列出 42 項實驗室開發檢測；2026 年 7 月起和美國 Baylor Genetics 合作，引進外顯子體與全基因體檢測。
+    src: [sofiva-conf, sofiva-baylor]
+  - company: kim-forest
+    name: 金萬林
+    text: 做癌症用藥檢測，也做遺傳疾病的外顯子體檢測，公司說涵蓋 5,108 個基因。
+    src: [kimforest]
+  - company: illumina
+    name: 因美納（Illumina）
+    text: 賣定序儀和試劑，也做癌症基因套組：TruSight Oncology Comprehensive 檢查 500 多個基因，美國已核准。
+    src: [illumina-tso]
+  - name: 英國國民保健署（NHS）基因體醫學服務
+    text: 用一份全國統一的檢測目錄，規定哪種情況做單基因、哪種做全基因體。
+    src: [nhs-gms]
+genes: [brca1, brca2, ldlr]
+conditions: [epilepsy, breast-cancer, ovarian-cancer, familial-hypercholesterolemia]
+related: [sanger-short-read, long-read, medical-genetics, cancer-genomics, prenatal-newborn-screening, consumer-genetic-tests]
+plates: [sequencing-flow]
+glossary: [gene, dna, protein, ngs, laboratory-developed-test, targeted-therapy, informed-consent]
+sources:
+  - key: medl-types
+    title: What are the different types of genetic tests?
+    publisher: 美國國家醫學圖書館 MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/understanding/testing/types/
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: medl-seq
+    title: What are whole exome sequencing and whole genome sequencing?
+    publisher: 美國國家醫學圖書館 MedlinePlus Genetics
+    url: https://medlineplus.gov/genetics/understanding/testing/sequencing/
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: illumina-lane
+    title: Transition to High-Throughput with the NovaSeq X Series
+    publisher: Illumina
+    url: https://www.illumina.com/systems/sequencing-platforms/novaseq-x-plus/applications/transition.html
+    type: company-site
+    lang: en
+    accessed: "2026-12-25"
+  - key: ukb-wgs
+    title: Whole-genome sequencing of 490,640 UK Biobank participants
+    publisher: Nature
+    url: https://europepmc.org/article/MED/40770095
+    type: paper
+    lang: en
+    published: "2025-08-06"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取全文
+  - key: yang-2026
+    title: "Molecular diagnostic yield of exome sequencing and genome sequencing in critical ill neonates and infants: A systematic review and meta-analysis"
+    publisher: Genetics in Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/42267533
+    type: paper
+    lang: en
+    published: "2026-06-09"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: albuquerque-2025
+    title: "Diagnostic Yield of Genome Sequencing Versus Exome Sequencing in Pediatric Patients With Rare Phenotypes: A Systematic Review and Meta-Analysis"
+    publisher: American Journal of Medical Genetics Part A（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/40519120
+    type: paper
+    lang: en
+    published: "2025-06-16"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: malmgren-2025
+    title: Diagnostic yield of 1000 trio analyses with exome and genome sequencing in a clinical setting
+    publisher: Frontiers in Genetics（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/40620702
+    type: paper
+    lang: en
+    published: "2025-06-20"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: madsen-2026
+    title: Comprehensive reanalysis of 2,040 undiagnosed clinical whole-genome sequencing cases improves diagnostic yield
+    publisher: npj Genomic Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/43078849
+    type: paper
+    lang: en
+    published: "2026-08-11"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: genomes-pilot
+    title: 100,000 Genomes Pilot on Rare-Disease Diagnosis in Health Care — Preliminary Report
+    publisher: The New England Journal of Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/34758253
+    type: paper
+    lang: en
+    published: 2021-11
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: ng-2009
+    title: Exome sequencing identifies the cause of a mendelian disorder
+    publisher: Nature Genetics（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/19915526
+    type: paper
+    lang: en
+    published: "2009-11-13"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: acmg-2021
+    title: "Exome and genome sequencing for pediatric patients with congenital anomalies or intellectual disability: an evidence-based clinical guideline of the ACMG"
+    publisher: Genetics in Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/34211152
+    type: paper
+    lang: en
+    published: 2021-07
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: richards-2015
+    title: "Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the ACMG and AMP"
+    publisher: Genetics in Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/25741868
+    type: paper
+    lang: en
+    published: "2015-03-05"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: clinvar
+    title: ClinVar 查詢：所有變異，以及分類為「意義不明」的變異
+    publisher: 美國國家生物技術資訊中心（NCBI）
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=clinvar&retmax=0&term=%22clinsig+vus%22%5BProperties%5D
+    type: dataset
+    lang: en
+    published: "2026-12-25"
+    accessed: "2026-12-25"
+    note: 總數用同一支官方 API 的 all[filter] 查詢
+  - key: nci-genetic
+    title: Genetic Testing Fact Sheet
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/about-cancer/causes-prevention/genetics/genetic-testing-fact-sheet
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: acmg-sf33
+    title: "ACMG SF v3.3 list for reporting of secondary findings in clinical exome and genome sequencing: A policy statement of the ACMG"
+    publisher: Genetics in Medicine
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12318660/
+    type: paper
+    lang: en
+    published: "2025-06-23"
+    accessed: "2026-12-25"
+  - key: tw-newborn-wes
+    title: "Second-Tier Whole Exome Sequencing Following Abnormal Newborn Screening: Diagnostic Yield, Secondary Findings, and Carrier Burden in a Taiwanese Neonatal Cohort"
+    publisher: Children（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/42650317
+    type: paper
+    lang: en
+    published: "2026-07-23"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: ldt-law
+    title: 特定醫療技術檢查檢驗醫療儀器施行或使用管理辦法
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020075
+    type: law
+    lang: zh-TW
+    published: "2025-12-31"
+    accessed: "2026-12-25"
+  - key: ldt-annex
+    title: 特定醫療技術檢查檢驗醫療儀器施行或使用管理辦法附表四
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000286928&lan=C
+    type: law
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: rare-law
+    title: 罕見疾病防治及藥物法
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030003
+    type: law
+    lang: zh-TW
+    published: "2015-01-14"
+    accessed: "2026-12-25"
+  - key: nhi-2024
+    title: 健保5月1日起給付癌症精準醫療「實體癌/血癌次世代基因定序檢測(NGS)」2萬多名癌友受惠
+    publisher: 衛生福利部
+    url: https://www.mohw.gov.tw/cp-6652-78416-1.html
+    type: government
+    lang: zh-TW
+    published: "2024-04-19"
+    accessed: "2026-12-25"
+  - key: nhi-2026
+    title: 健保NGS資料收載機制銜接FHIR國際標準 精準醫療邁向數位新里程
+    publisher: 衛生福利部中央健康保險署
+    url: https://mohw.gov.tw/cp-2704-86349-1.html
+    type: government
+    lang: zh-TW
+    published: "2026-05-14"
+    accessed: "2026-12-25"
+  - key: cna-2026
+    title: 健保NGS擴大適用癌別9月上路 擬再增液態切片
+    publisher: 中央社
+    url: https://www.cna.com.tw/news/ahel/202609130190.aspx
+    type: news
+    lang: zh-TW
+    published: "2026-09-13"
+    accessed: "2026-12-25"
+  - key: fda-ldt
+    title: Laboratory Developed Tests
+    publisher: 美國 FDA
+    url: https://www.fda.gov/medical-devices/in-vitro-diagnostics/laboratory-developed-tests
+    type: regulator
+    lang: en
+    published: "2025-09-19"
+    accessed: "2026-12-25"
+  - key: nhs-gms
+    title: NHS Genomic Medicine Service
+    publisher: Genomics England
+    url: https://www.genomicsengland.co.uk/genomic-medicine/nhs-gms
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: sofiva-conf
+    title: 115 年 12 月 17 日法人說明會簡報
+    publisher: 慧智基因
+    url: https://www.sofiva.com.tw/Download/DownloadFile?no=DW2026120001&lang=zh-TW
+    type: ir-presentation
+    lang: zh-TW
+    published: "2026-12-17"
+    accessed: "2026-12-25"
+  - key: sofiva-baylor
+    title: 慧智基因攜手 Baylor Genetics 接軌全球精準醫療
+    publisher: 慧智基因
+    url: https://www.sofiva.com.tw/Article/ArticleDetail?articleNo=NW2026070001
+    type: press-release
+    lang: zh-TW
+    published: "2026-07-01"
+    accessed: "2026-12-25"
+  - key: kimforest
+    title: 數據技術與醫療落地整合，金萬林邁向精準生醫新局（基因線上報導，公司網站轉載）
+    publisher: 金萬林企業
+    url: https://www.kimforest.com/index.php?action=news_in&cid=2&nid=163
+    type: news
+    lang: zh-TW
+    published: "2026-06-17"
+    accessed: "2026-12-25"
+  - key: illumina-tso
+    title: Illumina Secures CMS Reimbursement for TruSight Oncology Comprehensive
+    publisher: Illumina（PR Newswire）
+    url: https://www.prnewswire.com/news-releases/illumina-secures-cms-reimbursement-for-trusight-oncology-comprehensive-expanding-access-to-precision-oncology-302665065.html
+    type: press-release
+    lang: en
+    published: "2026-01-20"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: gene-writer-5
+  checkedBy: gene-topic-checker-4
+  checkedOn: "2026-12-25"
+  notes: 逐一核對 25 個來源；補上統合分析的比較限制與重新分析的 14.2%、更正研究對象（含嬰兒、病人）、補五級分類的另一組譯名，並改順文句
+---
+
+## 先問想知道什麼，再決定讀多少
+
+基因檢測不是一種檢查，而是範圍不同的好幾種。範圍越大，看得越多，也越難解讀。
+
+| 範圍 | 看什麼 | 什麼時候用 |
+|---|---|---|
+| 單一位點 | 一個已知的字母變化 | 家裡已經有人找到變異，或只想確認某個特定的變化 |
+| 單基因 | 一個<Term id="gene">基因</Term>的全部 | 症狀已經指向某一種病 |
+| 基因套組 | 同時檢查好幾個相關的基因 | 很多基因都可能造成同一種症狀，例如<ConditionLink id="epilepsy">癲癇</ConditionLink>有幾百種遺傳原因 |
+| 外顯子體、全基因體 | 所有製造<Term id="protein">蛋白質</Term>的段落，或整套 <Term id="dna">DNA</Term> | 前面都找不到答案，或看不出該驗哪個基因 |
+
+這是美國國家醫學圖書館的分法。<Cite k="medl-types" />外顯子體是所有製造蛋白質的段落合起來的名稱。各家估計不同，約占整套基因體的 1% 到 3%，<Cite k="medl-seq" /><Cite k="ukb-wgs" />但大多數已知的致病變化都在這裡。<Cite k="medl-seq" />要讀的少，一次就能做更多人：同一片定序用的玻璃片，大約可以做 4 個人的全基因體，或 41 個人的外顯子體。<Cite k="illumina-lane" />
+
+<Callout type="analogy" title="找一本書裡的錯字">
+單基因檢測是只校對某一頁。套組是校對跟主題有關的幾章。外顯子體是校對所有內文，跳過註解和空白。全基因體是從封面讀到封底，連排版都檢查。最後一種最完整，但會找出很多不知道算不算錯的地方。
+</Callout>
+
+## 讀得多，不一定比較有答案
+
+全基因體看到的東西多得多：英國的大型研究裡，它找到的變異是外顯子體的 40 倍以上。<Cite k="ukb-wgs" />可是找到病因的機會，並沒有跟著變成 40 倍。
+
+2026 年有一項研究，把過去 48 組重症新生兒與嬰兒的結果合起來算：做外顯子體的，39.4% 找到病因；做全基因體的，也是 39.4%。兩邊是不同的病人，不是同一群人比兩次。<Cite k="yang-2026" />另一項研究看已經做過外顯子體、沒有答案的孩子：再做全基因體，可以多替 7.0% 的人找到原因。不過，光是把舊的外顯子體資料重新分析一次，也能替 14.2% 的人找到答案；作者認為，以目前的人數，還分不出這樣做和改做全基因體哪個比較好。<Cite k="albuquerque-2025" />
+
+這點很重要：**今天沒有答案，資料還在，以後可以再看。** 丹麥哥本哈根的醫院重新分析 2,040 個沒有答案的案例，2026 年發表結果：全部病人的診斷率從 17% 提高到 21%。<Cite k="madsen-2026" />
+
+另一個有效的做法是找父母一起驗。比對三個人，就知道哪個變異是孩子新發生的。瑞典的醫院十年間替 1,000 名病人做了親子三人的檢測，39% 找到原因；有些病人之前單獨驗過套組，沒有結果，和父母一起驗之後，30% 有了答案。<Cite k="malmgren-2025" />
+
+## 報告上最難懂的兩件事
+
+**意義不明的變異。** 實驗室會把找到的變異分成五級：致病、可能致病、意義不明、可能無害、無害。<Cite k="richards-2015" />（後三級也有人譯成意義未明、可能良性、良性，上面的圖就是這樣寫。）「意義不明」是說目前的資料不夠，判斷不出來，不是「可能有病」。公開資料庫 ClinVar 裡，超過一半都是這一級。<Cite k="clinvar" />以後有新證據，分類可能會改。以遺傳性癌症的檢測來說，改了之後多半是改成無害，所以通常不會拿它來決定怎麼治療。<Cite k="nci-genetic" />
+
+**順便看到的事。** 為了查一種病而讀了很多基因，可能意外看到另一種病的風險。美國醫學遺傳學暨基因體學會（ACMG）列了一份建議主動回報的基因名單，共同點是知道了就有辦法預防或治療；2025 年的版本加了 3 個。<Cite k="acmg-sf33" />台北榮總替 118 名新生兒篩檢異常的孩子做外顯子體檢測，42.4% 確診；有 4.2% 帶有這份名單上的致病或可能致病變異，例如 <GeneLink id="ldlr">LDLR</GeneLink>，和<ConditionLink id="familial-hypercholesterolemia">家族性高膽固醇血症</ConditionLink>有關。幾乎每個孩子（99.2%）都至少帶有一個隱性疾病的變異，<Cite k="tw-newborn-wes" />帶一份這種變異很普遍，通常不會因此生病。檢測之前先談好要不要知道這些結果，是<Term id="informed-consent">知情同意</Term>的一部分。
+
+## 驗天生的基因，和驗腫瘤的基因，是兩回事
+
+抽血驗 <GeneLink id="brca1">BRCA1</GeneLink>，問的是「我天生有沒有這個變異」，結果會牽涉到家人。拿切下來的腫瘤去驗，問的是「癌細胞後來長出什麼變化」，目的多半是選<Term id="targeted-therapy">標靶藥</Term>。腫瘤檢測有時候會看到天生的變異，但不能代替遺傳檢測。<Cite k="nci-genetic" />兩種都可以用<Term id="ngs">次世代定序</Term>來做，問題和後果卻不一樣。腫瘤這一塊見<TopicLink id="cancer-genomics">癌症基因體學</TopicLink>。
+
+## 台灣怎麼管，誰付錢
+
+**怎麼管。** 很多基因檢測不是買來的套組，而是實驗室自己建立的，稱為<Term id="laboratory-developed-test">實驗室開發檢測（LDTs）</Term>。依《特定醫療技術檢查檢驗醫療儀器施行或使用管理辦法》，醫療機構要先送施行計畫，經衛生福利部核准，並在地方衛生機關登記；做檢測的實驗室要通過認證，只能依醫師開立的醫囑做，報告要寫明檢測限制，紀錄至少保存七年。這部辦法最近一次修正是 2025 年 12 月 31 日。<Cite k="ldt-law" />附表列出七大類，包括癌症、產前與新生兒、藥物代謝、遺傳代謝與罕見疾病。<Cite k="ldt-annex" />
+
+美國走了另一條路。FDA 在 2024 年訂規則，要把這類檢測當醫療器材管理，2025 年 3 月被聯邦法院撤銷，9 月正式改回原來的條文。<Cite k="fda-ldt" />
+
+**誰付錢。** 健保從 2024 年 5 月起給付癌症的次世代定序，依範圍定額支付：BRCA 檢測 1 萬點，100 個基因以內 2 萬點，超過 100 個 3 萬點，差額由病人負擔，每人每種癌症終生一次。<Cite k="nhi-2024" />2026 年 9 月起，擴大到部分早期<ConditionLink id="breast-cancer">乳癌</ConditionLink>，以及更多晚期乳癌與<ConditionLink id="ovarian-cancer">卵巢癌</ConditionLink>的項目，抽血驗腫瘤 DNA 還在研擬。<Cite k="cna-2026" />罕見疾病方面，法律規定政府要編預算，補助健保不給付的診斷費用。<Cite k="rare-law" />
+
+還沒解決的是解讀。讀取越來越便宜，可是看懂變異、向家庭說明、定期回頭重新分析，都需要人。誰來做這些事，見<TopicLink id="medical-genetics">醫學遺傳學與遺傳諮詢</TopicLink>。

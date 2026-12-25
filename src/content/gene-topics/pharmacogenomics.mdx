@@ -1,0 +1,291 @@
+---
+title: 藥物基因體學
+titleEn: Pharmacogenomics
+part: field
+order: 10
+tagline: 同一種藥，為什麼有人沒效、有人過敏
+description: 基因會影響身體怎麼處理藥物。這一頁說明哪些基因和哪些藥有關、台灣怎麼用一個基因檢測避開嚴重藥物過敏、先驗基因再開藥的試驗結果，以及為什麼帶有變異的人多數並沒有出事。
+keyFacts:
+  - { label: "台灣參與者帶有至少一個用藥相關變異", value: "99.9%", asOf: "2025-07-09", src: tpmi-pgx, note: "486,956 人，檢查 19 個基因，平均每人 4.3 個", basis: study }
+  - { label: "先驗基因的病人出現明顯不良反應", value: "21.0% 比 27.7%", asOf: "2023-02", src: prepare, note: "PREPARE 試驗中帶有可調整用藥變異的 1,558 人，後者是照常開藥", basis: study }
+  - { label: "篩檢後發生的嚴重皮膚過敏", value: "0 例", asOf: "2011-03", src: hla-1502, note: "台灣 4,877 人，依過去發生率估計原本約 10 例", basis: study }
+  - { label: "台灣受試者帶有 HLA-B*58:01", value: "19.6%", asOf: "2015-09-23", src: hla-5801, note: "2,910 人，和降尿酸藥 allopurinol 的嚴重皮膚過敏有關", basis: study }
+  - { label: "CPIC 用藥指引", value: "29 份", asOf: "2026-12-25", src: cpic-api, note: "國際專家公開的基因與用藥對照指引", basis: official }
+milestones:
+  - { year: "1950 年代", text: "醫師發現有些藥物反應的差異會遺傳，藥物遺傳學開始成為一門學問。", src: [pgx-history] }
+  - { year: "2004", text: "台灣團隊發現 HLA-B*15:02 和 carbamazepine 引起的史蒂文生－強生症候群高度相關。", src: [sjs-2004] }
+  - { year: "2010", text: "台灣健保從 6 月 1 日起給付 HLA-B*15:02 檢測。", src: [mohw-1502] }
+  - { year: "2011", text: "台灣 23 家醫院的篩檢研究發表，陰性者用藥後沒有人發生這種嚴重過敏。", src: [hla-1502] }
+  - { year: "2020", text: "歐洲藥品管理局建議，使用 5-FU 類化療藥前先檢查 DPD 酵素。", src: [ema-dpd] }
+  - { year: "2023", text: "歐洲七國的 PREPARE 試驗發表，先驗 12 個基因再開藥，不良反應較少。", src: [prepare] }
+  - { year: "2026", text: "美國 FDA 說明新版仿單：capecitabine 與 5-FU 的加框警語加入 DPYD 檢測。", src: [fda-dpd] }
+players:
+  - { name: "台灣精準醫療計畫（TPMI）", text: "用近 49 萬人的基因與病歷，檢查用藥變異在真實世界造成多大的影響。", src: [tpmi-pgx] }
+  - { name: "世基生物醫學", text: "台灣公司，2009 年取得 HLA-B*15:02 檢測套組的許可證。", src: [tfda-device] }
+  - { name: "CPIC", text: "國際專家組織，把基因檢測結果轉成醫師看得懂的用藥指引。", src: [cpic-api, cpic-nudt15] }
+  - { name: "美國 FDA", text: "公開兩份對照表：仿單裡提到基因的藥，以及有科學根據的基因與藥物配對。", src: [fda-labels, fda-assoc] }
+  - { name: "英國 NHS England", text: "每年做 4 萬多次藥物基因檢測，2027 年初起要辦新的試辦計畫。", src: [pj-nhs] }
+genes: [cyp2c19, cyp2d6, dpyd, nudt15, tpmt, hla-b, vkorc1, g6pd]
+drugs: []
+conditions: []
+related: [immunogenetics, panel-exome-genome, population-genetics, taiwan-genomics, consumer-genetic-tests, genetic-privacy]
+plates: []
+glossary: [side-effect, enzyme, immune-system, boxed-warning, drug-label]
+sources:
+  - key: mlp-pgx
+    title: "What is pharmacogenomics?"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/understanding/genomicresearch/pharmacogenomics/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: fda-assoc
+    title: "Table of Pharmacogenetic Associations"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/medical-devices/precision-medicine/table-pharmacogenetic-associations"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlp-sjs
+    title: "Stevens-Johnson syndrome/toxic epidermal necrolysis"
+    publisher: "MedlinePlus Genetics"
+    url: "https://medlineplus.gov/genetics/condition/stevens-johnson-syndrome-toxic-epidermal-necrolysis/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: plavix
+    title: "openFDA：Plavix（clopidogrel）美國仿單，2025 年 5 月版"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22PLAVIX%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2025-05-30"
+    accessed: "2026-12-25"
+  - key: codeine
+    title: "openFDA：Codeine Sulfate Tablets 美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22CODEINE+SULFATE%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2025-12"
+    accessed: "2026-12-25"
+  - key: nudt15
+    title: "A common missense variant in NUDT15 confers susceptibility to thiopurine-induced leukopenia"
+    publisher: "Nature Genetics（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/25108385"
+    type: paper
+    lang: en
+    published: "2014-08-10"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: cpic-nudt15
+    title: "Clinical Functional Assignment of TPMT and NUDT15 Alleles by the Clinical Pharmacogenetics Implementation Consortium Pharmacogene Curation Expert Panel"
+    publisher: "Clinical Pharmacology and Therapeutics（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/42560154"
+    type: paper
+    lang: en
+    published: "2026-08-06"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: fda-dpd
+    title: "Safety Labeling Update for Capecitabine and Fluorouracil (5-FU) on Risks Associated with Dihydropyrimidine Dehydrogenase (DPD) Deficiency"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/cancer-approvals/safety-labeling-update-capecitabine-and-fluorouracil-5-fu-risks-associated-dihydropyrimidine"
+    type: regulator
+    lang: en
+    published: "2026-02-05"
+    accessed: "2026-12-25"
+  - key: hla-1502
+    title: "Carbamazepine-induced toxic effects and HLA-B*1502 screening in Taiwan"
+    publisher: "The New England Journal of Medicine（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/21428768"
+    type: paper
+    lang: en
+    published: "2011-03"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: hla-5801
+    title: "Use of HLA-B*58:01 genotyping to prevent allopurinol induced severe cutaneous adverse reactions in Taiwan: national prospective cohort study"
+    publisher: "BMJ（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/26399967"
+    type: paper
+    lang: en
+    published: "2015-09-23"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: sjs-2004
+    title: "Medical genetics: a marker for Stevens-Johnson syndrome"
+    publisher: "Nature（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/15057820"
+    type: paper
+    lang: en
+    published: "2004-04-01"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: mohw-1502
+    title: "含Carbamazepine成分藥品的臨床效益仍高於風險，高危險族群宜進行HLA-B*1502基因檢測"
+    publisher: "衛生福利部（原行政院衛生署）"
+    url: "https://mohw.gov.tw/cp-3161-26506-1.html"
+    type: government
+    lang: zh-TW
+    published: "2010-05-20"
+    accessed: "2026-12-25"
+  - key: prepare
+    title: "A 12-gene pharmacogenetic panel to prevent adverse drug reactions: an open-label, multicentre, controlled, cluster-randomised crossover implementation study"
+    publisher: "The Lancet（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/36739136"
+    type: paper
+    lang: en
+    published: "2023-02"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: tpmi-pgx
+    title: "Clinical impact of pharmacogenetic risk variants in a large chinese cohort"
+    publisher: "Nature Communications（Europe PMC 全文）"
+    url: "https://europepmc.org/article/MED/40634300"
+    type: paper
+    lang: en
+    published: "2025-07-09"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取全文"
+  - key: prime-care
+    title: "Effect of Pharmacogenomic Testing for Drug-Gene Interactions on Medication Selection and Remission of Symptoms in Major Depressive Disorder: The PRIME Care Randomized Clinical Trial"
+    publisher: "JAMA（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/35819423"
+    type: paper
+    lang: en
+    published: "2022-07"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: fda-labels
+    title: "Table of Pharmacogenomic Biomarkers in Drug Labeling"
+    publisher: "美國 FDA"
+    url: "https://www.fda.gov/drugs/science-and-research-drugs/table-pharmacogenomic-biomarkers-drug-labeling"
+    type: regulator
+    lang: en
+    published: "2026-08-12"
+    accessed: "2026-12-25"
+  - key: ema-dpd
+    title: "EMA recommendations on DPD testing prior to treatment with fluorouracil, capecitabine, tegafur and flucytosine"
+    publisher: "歐洲藥品管理局（EMA）"
+    url: "https://www.ema.europa.eu/en/news/ema-recommendations-dpd-testing-prior-treatment-fluorouracil-capecitabine-tegafur-and-flucytosine"
+    type: regulator
+    lang: en
+    published: "2020-04-30"
+    accessed: "2026-12-25"
+  - key: nice-rec
+    title: "CYP2C19 genotype testing to guide clopidogrel use (HTG724)：1 Recommendations"
+    publisher: "英國國家健康暨照顧卓越研究院（NICE）"
+    url: "https://www.nice.org.uk/guidance/htg724/chapter/1-Recommendations"
+    type: government
+    lang: en
+    published: "2024-07-31"
+    accessed: "2026-12-25"
+  - key: nice-2c19
+    title: "CYP2C19 genotype testing to guide clopidogrel use after ischaemic stroke or transient ischaemic attack (HTG724)"
+    publisher: "英國國家健康暨照顧卓越研究院（NICE）"
+    url: "https://www.nice.org.uk/guidance/htg724"
+    type: government
+    lang: en
+    published: "2024-07-31"
+    accessed: "2026-12-25"
+  - key: pj-nhs
+    title: "Genomic medicine pilot programmes to start from 'early 2027', says NHS England"
+    publisher: "The Pharmaceutical Journal"
+    url: "https://pharmaceutical-journal.com/article/news/genomic-medicine-pilot-programmes-to-start-from-early-2027-says-nhs-england"
+    type: news
+    lang: en
+    published: "2026-11"
+    accessed: "2026-12-25"
+  - key: wes-tw
+    title: "Pharmacogenomic Calling From Whole-Exome Sequencing in the Taiwanese Population-A Real-World Experience"
+    publisher: "Molecular Genetics & Genomic Medicine（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/41559003"
+    type: paper
+    lang: en
+    published: "2026-01"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: cpic-api
+    title: "CPIC guideline 資料表（官方 API）"
+    publisher: "CPIC（Clinical Pharmacogenetics Implementation Consortium）"
+    url: "https://api.cpicpgx.org/v1/guideline"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+    note: "2026-12-25 查詢，共 29 筆"
+  - key: pgx-history
+    title: "Pharmacogenetics - five decades of therapeutic lessons from genetic diversity"
+    publisher: "Nature Reviews Genetics（Europe PMC 摘要）"
+    url: "https://europepmc.org/article/MED/15372089"
+    type: paper
+    lang: en
+    published: "2004-09"
+    accessed: "2026-12-25"
+    note: "透過 Europe PMC 官方 API 讀取摘要"
+  - key: tfda-device
+    title: "醫療器材許可證資料集（衛署醫器製字第 002588 號，世基1502 檢測套組）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.fda.gov.tw/data/opendata/export/68/csv"
+    type: dataset
+    lang: zh-TW
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: gene-writer-2
+  checkedBy: gene-topic-checker-3
+  checkedOn: "2026-12-25"
+  notes: 逐一打開來源核對；刪掉兩張無關的器材許可證字號，補上 HLA-B 與 PREPARE 的追蹤期間、PRIME Care 的差距和 NICE 建議的適用病人。
+---
+
+## 同一種藥，不同的身體
+
+同一種藥、同樣的吃法，有人有效，有人沒效，也有人出現嚴重<Term id="side-effect">副作用</Term>。藥物基因體學研究的，就是基因怎麼影響一個人對藥的反應。<Cite k="mlp-pgx" />
+
+差別主要出在兩個地方。第一是處理藥物的<Term id="enzyme">酵素</Term>：有人的酵素動作慢，藥在體內的濃度就偏高；有人特別快，濃度可能不夠。<Cite k="fda-assoc" />第二是<Term id="immune-system">免疫系統</Term>：有些人的免疫型別，遇到特定的藥比較容易引起嚴重過敏。<Cite k="mlp-sjs" />下面是幾組研究較多的例子。
+
+| 基因 | 有關的藥 | 帶有變異時可能發生什麼 |
+| --- | --- | --- |
+| <GeneLink id="cyp2c19">CYP2C19</GeneLink> | 抗血小板藥 clopidogrel | 藥要靠這個酵素活化。兩份基因都失去功能的人，藥效會減弱，美國仿單列為<Term id="boxed-warning">加框警語</Term><Cite k="plavix" /> |
+| <GeneLink id="cyp2d6">CYP2D6</GeneLink> | 止痛藥可待因（codeine） | 代謝特別快的兒童曾發生呼吸抑制甚至死亡，美國仿單禁用於 12 歲以下<Cite k="codeine" /> |
+| <GeneLink id="nudt15">NUDT15</GeneLink>、<GeneLink id="tpmt">TPMT</GeneLink> | 治療癌症和自體免疫疾病的硫嘌呤類藥 | 藥的代謝變差，白血球容易掉太低。2014 年由韓國 978 名克隆氏症病人的研究找到 NUDT15 這個原因<Cite k="nudt15" /><Cite k="cpic-nudt15" /> |
+| <GeneLink id="dpyd">DPYD</GeneLink> | 化療藥 5-FU 與 capecitabine | 完全缺少 DPD 這種酵素的人，可能出現致命的毒性<Cite k="fda-dpd" /> |
+| <GeneLink id="hla-b">HLA-B</GeneLink> | carbamazepine、allopurinol | 特定型別的人，容易發生嚴重皮膚過敏<Cite k="hla-1502" /><Cite k="hla-5801" /> |
+
+## 台灣的故事：開藥前先驗一個基因
+
+史蒂文生－強生症候群是一種少見而嚴重的皮膚反應，多半由藥物引起，皮膚會起水泡、大片剝落。<Cite k="mlp-sjs" />癲癇和三叉神經痛用的 carbamazepine 就是其中一種藥。2004 年，長庚醫院等單位的研究者發現，漢人用這個藥發病，和 HLA-B\*15:02 這個型別高度相關。<Cite k="sjs-2004" />
+
+接下來的做法很直接。衛生署在 2007 年要求仿單加註，提醒亞洲病人用藥前考慮檢測；2010 年 6 月 1 日起，檢測納入健保。<Cite k="mohw-1502" />23 家醫院找來 4,877 名沒用過這個藥的人先驗基因，7.7% 是陽性，不用這個藥；陰性的人才用。追蹤兩個月，沒有人出現這種嚴重反應。照過去的發生率推算，原本大約會有 10 人。<Cite k="hla-1502" />
+
+降尿酸藥 allopurinol 也有類似的研究。2,910 人裡有 19.6% 帶有 HLA-B\*58:01，請他們避開這個藥；陰性的人用藥後，沒有人發生嚴重皮膚過敏，原本預期約 7 人。<Cite k="hla-5801" />
+
+這兩個研究都拿歷史數字當對照，不是隨機試驗。陽性也不等於一定會過敏：第一項研究裡有 7.7% 的人是陽性，過去的發生率卻只有 0.23%，可見多數帶有這個型別的人用了藥也不會發病。<Cite k="hla-1502" />
+
+## 乾脆一次驗完？
+
+既然一個人的基因不會變，能不能先驗好十幾個基因，以後開藥都能參考？2023 年的 PREPARE 試驗在歐洲七國試了這個做法，總共 6,944 人。只看基因型需要調整用藥的 1,558 人，12 週內，先驗基因的一組有 21.0% 出現明顯的不良反應，照常開藥的一組是 27.7%。醫師和病人都知道自己在哪一組，參加者也幾乎都是歐洲和中東血統。<Cite k="prepare" />
+
+台灣的資料則給了比較冷靜的答案。2025 年，台灣精準醫療計畫分析 486,956 人，99.9% 的人至少帶有一個和用藥有關的變異，平均每人 4.3 個。主要是因為 <GeneLink id="vkorc1">VKORC1</GeneLink> 的一個變異在漢人裡非常普遍。可是帶有變異的人，多數用藥後並沒有出事。以硫嘌呤類的 azathioprine 為例，NUDT15 功能較差的人有 21.4% 出現嚴重不良反應，功能正常的人也有 16.9%。<Cite k="tpmi-pgx" />
+
+<Callout type="info" title="為什麼差距沒有想像中大">
+美國 FDA 提醒，基因只是影響藥物濃度和反應的許多因素之一。它整理的基因與藥物配對裡，多數還沒有評估過「先做檢測」能不能讓病人的結果更好。<Cite k="fda-assoc" />
+</Callout>
+
+憂鬱症用藥也試過。美國退伍軍人的 PRIME Care 試驗有 1,944 人，醫師拿到基因報告後，確實比較少開有衝突的藥，但症狀緩解的比例只多了約 2.8 個百分點，到第 24 週已經看不出明顯差別。<Cite k="prime-care" />
+
+## 各國怎麼管
+
+**美國**把資訊寫進<Term id="drug-label">仿單</Term>。FDA 的對照表列出仿單提到基因的藥，2026 年 8 月更新過。<Cite k="fda-labels" />2026 年 2 月，FDA 說明 capecitabine 和 5-FU 的新警語：除非必須立刻治療，用藥前先驗 DPYD。<Cite k="fda-dpd" />**歐盟**在 2020 年就建議先檢查同一種酵素。<Cite k="ema-dpd" />
+
+**英國**的 NICE 建議，剛發生缺血性中風（腦血管堵住）或短暫性腦缺血的病人先驗 CYP2C19，再決定適不適合用 clopidogrel。<Cite k="nice-rec" />但 NHS England 說目前擠不出經常性的預算，還沒有全面提供。<Cite k="nice-2c19" />新的試辦計畫預定 2027 年初開始，內容包括藥物基因檢測。<Cite k="pj-nhs" />
+
+**台灣**在 2010 年就把 HLA-B\*15:02 檢測納入健保。<Cite k="mohw-1502" />2026 年一家醫學中心分析 3,562 人的外顯子體資料，每人平均帶有 2.4 項需要注意的結果，其中 HLA-B\*58:01（21%）和 <GeneLink id="g6pd">G6PD</GeneLink> 缺乏（2%）比其他東亞和歐洲族群多。<Cite k="wes-tw" />各國的頻率不同，所以不能直接照抄別國的檢測清單。
+
+## 還沒解決的問題
+
+有些重要的基因不好讀。台灣的大型研究用的是基因晶片，不容易讀準 CYP2D6，好幾組基因和藥物的配對因此沒辦法分析。<Cite k="tpmi-pgx" />新的變異也一直在重新歸類，2026 年 CPIC 才替 NUDT15 和 TPMT 加上「功能部分降低」這個等級。<Cite k="cpic-nudt15" />舊報告過幾年再看，結論可能不同。
+
+自己花錢做的藥物基因檢測，報告只說明傾向。要不要調整用藥，得由開藥的醫師和藥師看過整體狀況再判斷。<Cite k="fda-assoc" />
