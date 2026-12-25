@@ -1,0 +1,152 @@
+inn: tarlatamab
+nameZh: tarlatamab
+brands:
+  - name: Imdelltra
+    nameZh: 安泰適
+  - name: Imdylltra
+    note: 歐盟的商品名
+modality: antibody
+target: DLL3 與 CD3
+tagline: 把 T 細胞拉到小細胞肺癌旁邊的雙特異性抗體，用於化療後惡化的小細胞肺癌
+mechanism: 小細胞肺癌的細胞表面常有一種叫 DLL3 的蛋白質，正常組織很少表現。tarlatamab 一邊抓住 DLL3，另一邊抓住 T 細胞上的 CD3，把 T 細胞帶到癌細胞旁邊並啟動攻擊。這種做法先在血癌成功，用在實體腫瘤比較晚。T 細胞活化時會放出發炎物質，所以第一次用藥後的幾天要特別觀察。
+developers:
+  - company: amgen
+    name: 安進（Amgen）
+    role: 開發、生產與銷售
+  - company: beone
+    name: 百濟神州（BeOne）
+    role: 和安進共同負責中國的開發與銷售
+diseases:
+  - 擴散期小細胞肺癌
+diseasePages:
+  - cancer
+approvals:
+  - market: US
+    status: approved
+    date: '2024-05-16'
+    dateNote: 加速核准日
+    indication: 用於含鉑化療期間或之後惡化的擴散期小細胞肺癌。首次為加速核准，2025-11-19 轉為一般核准。
+    src: fda-news
+  - market: EU
+    status: approved
+    date: '2026-05-29'
+    indication: 用於第一線含鉑化療期間或之後惡化、需要全身性治療的擴散期小細胞肺癌。
+    src: ema
+  - market: JP
+    status: approved
+    date: '2024-12-27'
+    indication: 用於化學治療後惡化的小細胞肺癌。
+    src: pmda
+  - market: CN
+    status: approved
+    date: '2026-04-07'
+    indication: 首次屬附條件核准，用於至少兩種系統性治療失敗的擴散期小細胞肺癌；2026 年 5 月擴大到一種治療失敗後就能使用。
+    src: cn-news
+  - market: TW
+    status: approved
+    date: '2025-02-26'
+    indication: 含鉑化學治療期間或之後惡化的擴散期小細胞肺癌成人病人。
+    src: tfda
+trials:
+  - name: DeLLphi-304
+    nct: NCT05740566
+    phase: 三期
+    enrolled: 509
+    duration: 兩組共 263 人死亡時分析
+    population: 含鉑化療後惡化的小細胞肺癌病人
+    comparator: 醫師選擇的化學治療，沒有遮盲
+    result: 整體存活時間中位數：tarlatamab 組 13.6 個月，化療組 8.3 個月，死亡風險比為 0.60。病情沒有惡化的時間差距較小，為 4.2 對 3.2 個月。
+    src: label
+  - name: DeLLphi-301
+    nct: NCT05060016
+    phase: 二期
+    enrolled: 99
+    duration: 有反應的人，反應持續時間中位數 9.7 個月
+    population: 至少接受過兩線治療的小細胞肺癌病人
+    comparator: 沒有對照組
+    result: 40% 的人腫瘤明顯縮小。這是最早加速核准的依據，沒有對照組，只能和過去的治療結果比較。
+    src: label
+sideEffects:
+  common: 細胞激素釋放症候群（約 57%）、疲倦、食慾下降、味覺改變、發燒、便秘、肌肉骨骼疼痛和噁心。
+  serious: 美國仿單有加框警語：細胞激素釋放症候群和神經毒性，都可能危及生命或致命，多半發生在最初幾次用藥。DeLLphi-304 試驗中，8% 用藥的人發生致命的不良反應，原因包括肺炎、心肺停止和敗血症。
+  src: label
+reimbursement:
+  taiwan: 台灣已核准，但健保署 2026-11-23 版的抗癌藥給付規定沒有列出這個藥。之後的異動以健保署公告為準。
+  src: nhi-list
+chainNotes:
+  - 安進在中國和百濟神州合作開發與銷售，在美國、歐盟、日本和台灣則由自己的公司持有許可。
+  - 台灣許可證登載的製造廠都是安進自己的工廠，分別在美國本土、波多黎各和愛爾蘭，原料藥在羅德島生產。這和許多靠代工的抗體藥不同。
+  - 先用沒有對照組的二期試驗取得加速核准，再用三期試驗證明能延長存活，才轉成一般核准。前後約一年半。
+glossary:
+  - bispecific-antibody
+  - accelerated-approval
+  - boxed-warning
+  - overall-survival
+  - control-group
+  - hazard-ratio
+sources:
+  - key: label
+    title: openFDA：Imdelltra 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=set_id:%221e7b6163-5d83-42ea-82c9-cf7620cdc782%22&limit=1
+    type: regulator
+    lang: en
+    published: '2026-09-11'
+    accessed: '2026-12-25'
+    note: DLL3 在正常組織很少表現，見 https://pubmed.ncbi.nlm.nih.gov/33203642/
+  - key: fda-news
+    title: FDA grants traditional approval to tarlatamab-dlle for extensive stage small cell lung cancer
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-traditional-approval-tarlatamab-dlle-extensive-stage-small-cell-lung-cancer
+    type: regulator
+    lang: en
+    published: '2025-11-19'
+    accessed: '2026-12-25'
+    note: 加速核准日 2024-05-16 見核准函：https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/761344Orig1s000ltr.pdf
+  - key: ema
+    title: Imdylltra | European Medicines Agency
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/medicines/human/EPAR/imdylltra
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: pmda
+    title: List of Approved Drugs（2004 年 4 月至 2026 年 6 月）
+    publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+    url: https://www.pmda.go.jp/files/000283995.pdf
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: cn-news
+    title: 百济神州安泰适（注射用塔拉妥单抗）在中国获批扩展至小细胞肺癌二线及以上治疗
+    publisher: 新華網
+    url: https://www.xinhuanet.com/health/20260529/8f112ba1cc38490ab63d5532b9795c17/c.html
+    type: news
+    lang: zh-CN
+    published: '2026-05-29'
+    accessed: '2026-12-25'
+    note: 首次核准屬附條件核准，見人民政協網 2026-04-13 報導：https://www.rmzxw.com.cn/c/2026-04-13/3900255.shtml
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+  - key: nhi-list
+    title: 藥品給付規定第 9 節抗癌瘤藥物：條文目錄（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/ch/9
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 目錄列出 9.1 到 9.141 的全部藥名；只用來確認有沒有這個藥。
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: writer-drug-2
+  checkedBy: checker-drug-2
+  checkedOn: '2026-12-25'

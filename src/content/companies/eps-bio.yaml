@@ -1,0 +1,82 @@
+depth: brief
+name: "EPS Bio Technology Corp."
+nameZh: 福永生技
+aliases: ["福永", "4183", "EPS Bio", "EASYMAX", "宜瑪氏"]
+website: https://www.epsbio.com.tw
+hq: { cityZh: 新竹縣, country: TW }
+region: TW
+founded: 2002
+ownership: listed
+listings:
+  - { exchange: TPEx, ticker: "4183" }
+primarySegment: medical-devices
+segments: [medical-devices]
+role: "在竹科自製血糖機與拋棄式測試片，營收近七成來自用完就要再買的測試片"
+summary: "福永生技的本業是幫糖尿病友量血糖。它在新竹科學園區設計、生產血糖機和拋棄式測試片，用宜瑪氏（EASYMAX）品牌銷售，也接產品開發與生產的委託。生意像印表機和墨水：機器買一次，測試片要一直買；依券商整理，2025 年測試片占營收 68%，機器占 22%。採血筆和採血針多向中國、韓國和印度的工廠進貨。2026 年 10 月，新機型 EASYMAX Voice 通過美國 FDA 的 510(k) 審查。"
+products:
+  - name: "EASYMAX"
+    nameZh: "宜瑪氏血糖量測系統"
+    category: 血糖監測
+    description: "家用血糖機，部分機型用藍牙或 NFC 把數值傳到手機，由福永在台灣自製。"
+    src: intro
+  - name: "Blood glucose test strips"
+    nameZh: "血糖測試片"
+    category: 血糖監測
+    description: "滴上血液、插進血糖機判讀的拋棄式試片，是公司最大的營收來源。"
+    src: revenue-mix
+  - name: "Lancets and lancing devices"
+    nameZh: "採血針與採血筆"
+    category: 血糖監測
+    description: "搭配血糖機使用的耗材，許可證上的製造廠多在中國、韓國和印度。"
+    src: tfda-device
+  - name: "Breast pump system"
+    nameZh: "集乳器系統"
+    category: 婦幼用品
+    description: "2015 年起延伸的第二條產品線，賣給哺餵母乳的媽媽。"
+    src: product-page
+facts:
+  - { label: "血糖測試片占營收", value: "68.4%", asOf: "2025-12-31", src: "revenue-mix", basis: media, note: "富邦證券整理的 2025 年營收比重，血糖機占 21.9%" }
+  - { label: "通過美國 510(k) 的件數", value: "25 件", asOf: "2026-12-25", src: "fda-510k", basis: official }
+timeline:
+  - { date: "2026-01-29", title: "宜瑪氏巧能型血糖量測系統取得台灣許可證", kind: approval, src: "tfda-device" }
+  - { date: "2026-10-23", title: "EASYMAX Voice 血糖監測系統通過美國 FDA 510(k)", kind: approval, src: "fda-510k" }
+sources:
+  - key: intro
+    title: "公司簡介與沿革"
+    publisher: "福永生技"
+    url: "https://www.epsbio.com.tw/introduction"
+    type: company-site
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: product-page
+    title: "產品資訊"
+    publisher: "福永生技"
+    url: "https://www.epsbio.com.tw/product"
+    type: company-site
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: revenue-mix
+    title: "個股基本資料（4183）：2025 年營收比重"
+    publisher: "富邦證券"
+    url: "https://fubon-ebrokerdj.fbs.com.tw/z/zc/zca/zca_4183.djhtm"
+    type: other
+    lang: zh-TW
+    accessed: "2026-12-25"
+    note: "券商網站整理的公司基本資料，只引用營收比重一欄"
+  - key: tfda-device
+    title: "醫療器材許可證資料集"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.fda.gov.tw/data/opendata/export/68/csv"
+    type: dataset
+    lang: zh-TW
+    accessed: "2026-12-24"
+  - key: fda-510k
+    title: "510(k) Premarket Notification：EPS Bio Technology Corp."
+    publisher: "openFDA"
+    url: "https://api.fda.gov/device/510k.json?search=applicant:%22EPS+BIO%22&sort=decision_date:desc&limit=25"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: writer-tw-4, checkedBy: checker-tw-4, checkedOn: "2026-12-25" }

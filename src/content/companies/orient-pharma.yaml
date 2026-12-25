@@ -1,0 +1,152 @@
+depth: brief
+name: Orient Pharma Co., Ltd.
+nameZh: 友霖
+aliases:
+- 友霖生技
+- 友霖生技醫藥股份有限公司
+- 思有得
+- Methydur
+- '4166'
+website: https://www.oppharma.com/
+hq:
+  cityZh: 台北市北投區
+  country: TW
+region: TW
+founded: 2008
+ownership: listed
+listings:
+- exchange: TPEx
+  ticker: '4166'
+primarySegment: generics-biosimilars
+segments:
+- generics-biosimilars
+- cdmo
+role: 友華集團的製藥廠，專長是緩釋劑型，賣自家過動症藥「思有得」，也把學名藥賣到美國
+summary: 友霖的工廠在雲林虎尾，專長是讓藥在體內慢慢釋放的緩釋劑型。自家開發的「思有得」治療注意力不足過動症，在台灣有健保給付。學名藥則賣到美國：類風濕性關節炎藥 tofacitinib 緩釋錠在 2026 年 6 月取得美國 FDA 核准，授權 Cipla 在美國銷售；12 月同一申請案再核准第二個含量。公司說這是它第三件挑戰原廠專利的美國學名藥。它也替別家藥廠代工，2025 年 8 月上櫃。
+products:
+- name: Methydur (methylphenidate)
+  nameZh: 思有得持續性藥效膠囊
+  category: 專科製劑
+  description: 治療注意力不足過動症的緩釋膠囊，由友霖自行開發，2018 年取得台灣許可證。
+  src: tfda-drug
+- name: Tofacitinib extended-release tablets
+  nameZh: tofacitinib 緩釋錠
+  category: 學名藥
+  description: 台灣有兩張許可證：舒適捷用於類風濕性關節炎等，傑可普用於潰瘍性結腸炎。
+  drug: tofacitinib
+  src: tfda-drug
+- name: Tonvasca (pitavastatin / ezetimibe)
+  nameZh: 同抑脂膠囊
+  category: 專科製劑
+  description: 把兩種降血脂成分放進同一顆膠囊，2022 年取得台灣許可證。
+  src: tfda-drug
+- name: Contract manufacturing
+  nameZh: 口服藥代工
+  category: 代工
+  description: 利用閒置產線替其他藥廠代工，例如漢達的抗癌藥 Omcazio。
+  src: ct-2025-08
+facts:
+- label: 美國核准的學名藥申請案
+  value: 3 件
+  asOf: '2026-12-22'
+  src: openfda
+  basis: official
+  note: 以 Orient Pharma 為申請人：miglitol、ezetimibe、tofacitinib 緩釋錠
+- label: 雲林廠膠囊與錠劑年產量
+  value: 10 億顆以上
+  asOf: '2026-12-25'
+  src: plant
+  basis: company
+  note: 公司網站，未標更新日期；藥廠通過美國 FDA 和台灣食藥署稽查
+timeline:
+- date: '2025-08-21'
+  title: 股票在櫃買中心上櫃
+  kind: ipo
+  src: ct-2025-08
+- date: '2026-03-01'
+  title: 授權 Cipla 在美國銷售 tofacitinib 緩釋錠
+  detail: 合約含簽約金、核准與上市里程碑金，金額未公布。
+  kind: deal
+  src: ct-2026-03
+- date: '2026-06-09'
+  title: 美國 FDA 核准 tofacitinib 緩釋錠學名藥
+  detail: 案號 ANDA219830。
+  kind: approval
+  src: openfda
+- date: '2026-12-07'
+  title: 美國 FDA 核准同一學名藥的第二個含量
+  detail: 同為案號 ANDA219830。
+  kind: approval
+  src: openfda
+relationships:
+- company: orient-europharma
+  type: parent
+  note: 母公司友華
+  src: ctee-2025-08
+- company: handa-pharma
+  type: customer
+  note: 委託友霖生產抗癌藥 Omcazio
+  src: handa-2026-12
+sources:
+- key: handa-2026-12
+  title: 漢達生技宣布OMCAZIO™ 採美國自行銷售策略，並攜手友華生技布局東南亞及台灣市場
+  publisher: 漢達生技
+  url: https://handapharma.com.tw/%e6%bc%a2%e9%81%94%e7%94%9f%e6%8a%80%e5%ae%a3%e5%b8%83omcazio-%e6%8e%a1%e7%be%8e%e5%9c%8b%e8%87%aa%e8%a1%8c%e9%8a%b7%e5%94%ae%e7%ad%96%e7%95%a5%ef%bc%8c%e4%b8%a6%e6%94%9c%e6%89%8b%e5%8f%8b/
+  type: press-release
+  lang: zh-TW
+  published: '2026-12-22'
+  accessed: '2026-12-25'
+- key: tfda-drug
+  title: 藥品許可證資料集
+  publisher: 食品藥物管理署
+  url: https://data.fda.gov.tw/data/opendata/export/36/csv
+  type: dataset
+  lang: zh-TW
+  note: 申請商為友霖生技醫藥股份有限公司
+  accessed: '2026-12-24'
+- key: openfda
+  title: Drugs@FDA：ANDA219830 等 Orient Pharma 申請案
+  publisher: openFDA
+  url: https://api.fda.gov/drug/drugsfda.json?search=sponsor_name:%22ORIENT%20PHARMA%22&limit=20
+  type: regulator
+  lang: en
+  note: 資料庫更新至 2026-12-22
+  accessed: '2026-12-25'
+- key: ct-2026-03
+  title: 友霖攜手Cipla推Tofacitinib XR美國上市 長效控釋平台成成長引擎
+  publisher: 中時新聞網旺得富
+  url: https://wantrich.chinatimes.com/news/20260301900147-420101
+  type: news
+  lang: zh-TW
+  published: '2026-03-01'
+  accessed: '2026-12-25'
+- key: ct-2025-08
+  title: 友霖拚打國際局 ADHD新藥加速擴海外版圖
+  publisher: 中時新聞網旺得富
+  url: https://wantrich.chinatimes.com/news/20250821900661-420101
+  type: news
+  lang: zh-TW
+  published: '2025-08-21'
+  accessed: '2026-12-25'
+- key: ctee-2025-08
+  title: 生技股再添新兵 友霖、友華母子同歡
+  publisher: 工商時報
+  url: https://www.ctee.com.tw/news/20250821700596-430201
+  type: news
+  lang: zh-TW
+  published: '2025-08-21'
+  accessed: '2026-12-25'
+- key: plant
+  title: 雲林藥廠
+  publisher: 友霖生技
+  url: https://www.oppharma.com/zh-TW/blogs/about_oppharma/200289
+  type: company-site
+  lang: zh-TW
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: writer-tw-3
+  checkedBy: checker-tw-3
+  checkedOn: '2026-12-25'

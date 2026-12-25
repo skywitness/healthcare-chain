@@ -1,0 +1,97 @@
+depth: brief
+name: "AmCad BioMed Corporation"
+nameZh: 安克生醫
+aliases: ["安克", "4188", "AmCad", "AmCAD-UT", "AmCAD-UO"]
+website: https://www.amcadbiomed.com
+hq: { cityZh: 台北市, country: TW }
+region: TW
+founded: 2008
+ownership: listed
+listings:
+  - { exchange: TPEx, ticker: "4188" }
+primarySegment: digital-health
+segments: [digital-health, diagnostics-imaging]
+role: "做超音波影像判讀軟體，幫醫師看甲狀腺結節、評估睡眠呼吸中止症風險"
+summary: "安克生醫賣的是「看懂超音波的軟體」，主力有兩項。安克甲狀偵在甲狀腺影像上圈出結節、算出特徵，給醫師當參考；安克呼止偵掃描上呼吸道，約 10 分鐘估出睡眠呼吸中止症的風險，不必在醫院過夜。兩項都有台灣許可證，也通過美國 FDA 的 510(k)。公司 2025 年仍虧損。甲狀偵還在爭取健保的暫時性支付，2026 年 10 月公司說已有 30 多家醫療院所採用。"
+products:
+  - name: "AmCAD-UT"
+    nameZh: "安克甲狀偵"
+    category: 超音波輔助判讀軟體
+    description: "在甲狀腺超音波影像上標出結節並量化特徵，輔助醫師判讀，不取代診斷。"
+    src: ut-page
+  - name: "AmCAD-UO"
+    nameZh: "安克呼止偵"
+    category: 睡眠呼吸中止症風險評估
+    description: "用超音波掃描清醒受測者的上呼吸道，由 AI 估計風險；確診仍要做整夜睡眠檢查。"
+    src: ntuh-2026
+  - name: "AmCAD-US"
+    nameZh: "超音波組織成像平台"
+    category: 超音波影像分析
+    description: "把軟組織的超音波訊號轉成定量影像，2024 年 12 月取得台灣許可證。"
+    src: tfda-device
+facts:
+  - { label: "通過美國 510(k) 的件數", value: "5 件", asOf: "2026-12-25", src: "fda-510k", basis: official, note: "最近一件是 2021 年的 AmCAD-UT" }
+  - { label: "呼止偵判為高風險者的確診比例", value: "94.8%", asOf: "2026-07-25", src: "paper-2026", basis: study, note: "97 位高風險者做整夜睡眠檢查，輕度以上都算確診；只算中度以上是 87.6%。不是準確率" }
+timeline:
+  - { date: "2024-12-26", title: "超音波組織成像平台取得台灣醫療器材許可證", kind: approval, src: "tfda-device" }
+  - { date: "2026-02", title: "公布呼止偵與土耳其代理商簽下獨家合約", kind: deal, src: "placement-2026" }
+  - { date: "2026-08-20", title: "公布與台大醫院合作的 1,101 人呼止偵研究", detail: "一般健檢民眾中 323 人被判為高風險，其中 97 人再做整夜睡眠檢查，94.8% 確診。這個數字只算「被判高風險又做了檢查」的人；論文摘要沒有列出低風險者的檢查結果，看不出漏掉多少病人。", kind: trial, src: "ntuh-2026" }
+  - { date: "2026-10-21", title: "甲狀偵推進健保暫時性支付審查，公司預計第四季提出計畫", kind: other, src: "nhi-2026" }
+sources:
+  - key: ut-page
+    title: "AmCAD-UT 產品頁"
+    publisher: "安克生醫"
+    url: "https://www.amcadbiomed.com/amcad-ut"
+    type: company-site
+    lang: en
+    accessed: "2026-12-25"
+  - key: ntuh-2026
+    title: "安克攜台大醫院千人研究正式發表 瞄準 OSA 健檢市場"
+    publisher: "經濟日報"
+    url: "https://money.udn.com/money/story/5612/9703922"
+    type: news
+    lang: zh-TW
+    published: "2026-08-20"
+    accessed: "2026-12-25"
+  - key: placement-2026
+    title: "安克擬辦理私募普通股1,500萬股"
+    publisher: "旺得富理財網"
+    url: "https://wantrich.chinatimes.com/news/20260225900351-420101"
+    type: news
+    lang: zh-TW
+    published: "2026-02-25"
+    accessed: "2026-12-25"
+  - key: tfda-device
+    title: "醫療器材許可證資料集"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.fda.gov.tw/data/opendata/export/68/csv"
+    type: dataset
+    lang: zh-TW
+    accessed: "2026-12-24"
+  - key: fda-510k
+    title: "510(k) Premarket Notification：AmCad BioMed Corporation"
+    publisher: "openFDA"
+    url: "https://api.fda.gov/device/510k.json?search=applicant:%22AMCAD%22&sort=decision_date:desc&limit=25"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: paper-2026
+    title: "Efficacy of upper airway ultrasonography in detecting obstructive sleep apnea in the general population"
+    publisher: "Respiratory Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42501873/"
+    type: paper
+    lang: en
+    published: "2026-07-25"
+    accessed: "2026-12-25"
+    note: "用 NCBI E-utilities 讀取摘要"
+  - key: nhi-2026
+    title: "安克呼止偵獲美國Medicare支付 拓展睡眠醫療市場"
+    publisher: "旺得富理財網"
+    url: "https://wantrich.chinatimes.com/news/20261021900462-420101"
+    type: news
+    lang: zh-TW
+    published: "2026-10-21"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial: { status: fact-checked, author: writer-tw-4, checkedBy: checker-tw-4, checkedOn: "2026-12-25" }

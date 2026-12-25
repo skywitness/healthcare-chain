@@ -1,0 +1,145 @@
+inn: ciltacabtagene autoleucel
+nameZh: ciltacabtagene autoleucel
+brands:
+  - name: Carvykti
+modality: cell
+target: BCMA
+tagline: 用病人自己的 T 細胞改造成的 CAR-T，用於多發性骨髓瘤，台灣未核准
+mechanism: 多發性骨髓瘤細胞表面有 BCMA。做法是先取出病人的 T 細胞，用病毒載體放進一段基因，讓細胞長出能抓住 BCMA 的「偵測器」（CAR），再輸回同一位病人體內。它的偵測器有兩個抓取 BCMA 的部位，設計目的是抓得更牢。只輸注一次，但輸注前要等製造，中間通常要靠其他藥控制病情。
+developers:
+  - name: 傳奇生物（Legend Biotech）
+    role: 和嬌生共同銷售；中國的許可由南京傳奇持有
+  - company: johnson-johnson
+    name: 嬌生（Johnson & Johnson，旗下 Janssen）
+    role: 美國、歐盟與日本的許可持有人
+diseases:
+  - 多發性骨髓瘤
+diseasePages:
+  - cancer
+approvals:
+  - market: US
+    status: approved
+    date: '2022-02-28'
+    indication: 用於至少接受過一線治療、對 lenalidomide 無效的復發或難治型多發性骨髓瘤。首次核准時限於較後線的病人，2024-04-05 擴大。
+    src: fda-carvykti
+  - market: EU
+    status: approved
+    date: '2022-05-25'
+    indication: 首次取得有條件許可，2024-04-19 轉為一般許可。用於至少接受過一線治療、對 lenalidomide 無效的多發性骨髓瘤。
+    src: ema
+  - market: JP
+    status: approved
+    date: '2022-09-26'
+    indication: 首次核准用於至少接受過三線治療的復發或難治型多發性骨髓瘤，2026-07-17 擴大到至少接受過一線治療、對 lenalidomide 無效的病人。
+    src: pmda-regen
+  - market: CN
+    status: conditional
+    date: 2024-08
+    dateNote: 媒體於 2024-08-28 報導核准；國家藥監局英文網站在 2025-02-19 刊登
+    indication: 附條件核准，用於至少接受過三線治療後惡化的復發或難治型多發性骨髓瘤。
+    src: nmpa
+  - market: TW
+    status: not-approved
+    indication: 台灣未核准，沒有藥品許可證。
+    src: tfda
+trials:
+  - name: CARTITUDE-4
+    nct: NCT04181827
+    phase: 三期
+    enrolled: 419
+    duration: 整體存活追蹤時間中位數 33.6 個月
+    population: 接受過一到三線治療、對 lenalidomide 無效的多發性骨髓瘤病人
+    comparator: 兩種標準三合一療法，沒有遮盲
+    result: 惡化或死亡的風險比為 0.41，死亡風險比為 0.55。標準治療組病情沒有惡化的時間中位數為 12 個月，CAR-T 組還沒達到。但前 10 個月內死亡的比例，CAR-T 組略高（14% 對 12%），有些人在等待製造期間就惡化，有些人死於輸注後的感染。
+    src: label
+  - name: CARTITUDE-1
+    nct: NCT03548207
+    phase: 一／二期
+    enrolled: 113
+    duration: 追蹤時間中位數 28 個月
+    population: 至少接受過三線治療的復發或難治型多發性骨髓瘤病人
+    comparator: 沒有對照組
+    result: 抽取細胞的 113 人中，97 人完成輸注，另外 16 人因死亡、病情惡化或退出試驗沒有用到。輸注的人裡，97.9% 有反應，80.4% 達到嚴格定義的完全緩解。沒有對照組，只能和過去的治療結果比較。
+    src: label
+sideEffects:
+  common: 發燒、細胞激素釋放症候群、抗體不足、低血壓、肌肉骨骼疼痛、疲倦、感染、咳嗽、發冷、腹瀉、噁心、頭痛和血球減少。
+  serious: 美國仿單的加框警語列出多項可能致命的反應：細胞激素釋放症候群、神經毒性（包括類似帕金森氏症的動作障礙和格巴二氏症候群）、過度發炎的 HLH/MAS、長期血球低下、免疫性腸炎，以及繼發的血癌，包括 T 細胞癌症。
+  src: label
+reimbursement:
+  taiwan: 台灣未核准，也沒有健保給付。健保署 2026-11-23 版的抗癌藥給付規定沒有列出這個藥。
+  src: nhi-list
+chainNotes:
+  - 等待是最大的弱點。CARTITUDE-4 試驗中，從第一次抽取細胞到輸注，中位數是 79 天，其中工廠收到細胞到放行就要 44 天。
+  - 不是每一批都合格。CARTITUDE-1 輸注的 97 人中，有 17 人拿到的產品不符合放行規格，或資料不足以確認符合。
+  - 同一個靶點 BCMA，也有不必為每個人單獨製作的雙特異性抗體 teclistamab。兩種藥爭取的是同一群病人。
+glossary:
+  - cell-therapy
+  - car-t
+  - boxed-warning
+  - hazard-ratio
+  - control-group
+  - overall-survival
+sources:
+  - key: label
+    title: openFDA：Carvykti 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=set_id:%227d040b91-3fb8-41db-ba7f-60a36f06e2c2%22&limit=1
+    type: regulator
+    lang: en
+    published: '2025-10-16'
+    accessed: '2026-12-25'
+  - key: fda-carvykti
+    title: CARVYKTI（BLA 125746）：核准函與核准文件
+    publisher: 美國 FDA
+    url: https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/carvykti
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: ema
+    title: Carvykti | European Medicines Agency
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/medicines/human/EPAR/carvykti
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: pmda-regen
+    title: List of Approved Regenerative Medical Products（2015 年 4 月至 2026 年 7 月）
+    publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+    url: https://www.pmda.go.jp/files/000283257.pdf
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: nmpa
+    title: Ciltacabtagene Autoleucel Injection Approved for Marketing by China NMPA
+    publisher: 中國國家藥品監督管理局（NMPA）英文網站
+    url: https://english.nmpa.gov.cn/2025-02/19/c_1073591.htm
+    type: regulator
+    lang: en
+    published: '2025-02-19'
+    accessed: '2026-12-25'
+    note: 核准月份參考 CGTLive 2024-08-28 報導：https://cgtlive.com/view/legend-biotech-car-t-carvykti-approved-mm-indication-china
+  - key: tfda
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: 2026-12
+    accessed: '2026-12-25'
+    note: 2026-12 的資料集裡沒有 ciltacabtagene autoleucel 的許可證。
+  - key: nhi-list
+    title: 藥品給付規定第 9 節抗癌瘤藥物：條文目錄（健保署 2026-11-23 版）
+    publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+    url: https://nhi.hematology.tw/ch/9
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: 目錄列出 9.1 到 9.141 的全部藥名；只用來確認有沒有這個藥。
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: writer-drug-2
+  checkedBy: checker-drug-2
+  checkedOn: '2026-12-25'
