@@ -1,0 +1,158 @@
+inn: dulaglutide
+nameZh: dulaglutide
+brands:
+- name: Trulicity
+  nameZh: 易週糖
+  note: 用於第二型糖尿病
+modality: protein
+target: GLP-1 受體
+tagline: 把 GLP-1 類似物接上抗體尾段的蛋白質藥，用於第二型糖尿病
+mechanism: 它和其他 GLP-1 藥物一樣會啟動 GLP-1 受體：血糖高時讓胰島素增加、升糖素減少，胃也排空得慢一點。不同的是分子的做法。藥廠把兩段 GLP-1 類似物接在人類抗體 IgG4 的尾段（Fc）上，並改掉容易被酵素切斷的位置，讓它在體內停留得更久，半衰期約 5 天。它是用哺乳動物細胞培養出來的大型蛋白質，不是小小的胜肽。
+developers:
+- company: eli-lilly
+  name: 禮來
+  role: 開發、生產與銷售
+diseases:
+- 第二型糖尿病
+- 降低心血管事件風險
+diseasePages:
+- obesity-diabetes
+approvals:
+- market: US
+  status: approved
+  date: '2014-09-18'
+  indication: 首次核准為第二型糖尿病。現行仿單還包括 10 歲以上的兒少，以及降低有心血管疾病或多項風險因子的成人病人發生心血管事件的風險。
+  src: fda-approval
+- market: EU
+  status: approved
+  date: '2014-11-21'
+  indication: 10 歲以上、控制不佳的第二型糖尿病
+  src: ema
+- market: JP
+  status: approved
+  date: '2015-07-03'
+  indication: 第二型糖尿病
+  src: pmda-list
+- market: CN
+  status: approved
+  date: 2019-02
+  dateNote: 禮來中國在 2019-02-26 宣布，沒有查到主管機關的核准日
+  indication: 成人第二型糖尿病的血糖控制
+  src: ifeng
+- market: TW
+  status: approved
+  date: '2015-08-10'
+  indication: 10 歲以上第二型糖尿病；降低已有心血管疾病或多項風險因子的成人病人發生心血管事件的風險
+  src: tfda
+trials:
+- name: REWIND
+  nct: NCT01394952
+  phase: 三期
+  enrolled: 9901
+  duration: 中位數 5.4 年
+  population: 50 歲以上的第二型糖尿病人，已有心血管疾病或有多項風險因子
+  comparator: 安慰劑，雙盲
+  result: 心血管死亡、非致命心肌梗塞或非致命中風：用藥組 4,949 人中有 594 人（約 12.0%），安慰劑組 4,952 人中有 663 人（約 13.4%），風險比 0.88。全因死亡的差距沒有達到統計顯著。
+  src: nct01394952
+- name: AWARD-6
+  nct: NCT01624259
+  phase: 三期
+  enrolled: 599
+  duration: 26 週
+  population: 已在用 metformin、血糖仍控制不佳的第二型糖尿病人
+  comparator: liraglutide，開放式（雙方都知道用哪個藥）
+  result: 糖化血色素平均降幅：dulaglutide 組 1.42 個百分點，liraglutide 組 1.36 個百分點，達到「不比對照藥差」的標準，但不能說比較好。體重則是 liraglutide 組多減約 0.7 公斤。
+  src: nct01624259
+sideEffects:
+  common: 噁心、腹瀉、嘔吐、腹痛和食慾下降。
+  serious: 胰臟炎、膽囊疾病、嚴重腸胃疾病、嚴重過敏和急性腎損傷；和胰島素等藥併用時可能低血糖；原本就有視網膜病變的糖尿病人要留意惡化。仿單也列出少見視神經病變（NAION）的警語。另有加框警語：大鼠實驗中看到甲狀腺 C 細胞腫瘤，對人的影響還不清楚。
+  src: label
+reimbursement:
+  taiwan: 2026 年 1 月的健保品項表有易週糖，列在第二型糖尿病用藥。
+  src: nhi
+chainNotes:
+- 它帶有抗體的尾段，用中國倉鼠卵巢（CHO）細胞培養生產，走的是生物藥的產線。liraglutide 和司美格魯肽則是先做胜肽骨架，再接上脂肪酸。
+- 台灣許可證列出的製造廠，除了禮來在愛爾蘭、義大利和美國的工廠，還有德國的 Vetter。同一家廠也出現在 Alnylam 的 vutrisiran 許可證上，可見注射劑的製造常分給專門的代工廠。
+- 美國聯邦醫保已談定 2028 年起的價格：30 天用量 150 美元，比 2025 年聯邦醫保 30 天用量的總成本 965 美元低 84%。
+glossary:
+- glp-1
+- protein
+- non-inferiority
+- fill-finish
+sources:
+- key: label
+  title: openFDA：Trulicity 美國仿單（2026 年 11 月版）
+  publisher: 美國 FDA
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22TRULICITY%22+AND+openfda.manufacturer_name:%22Eli+Lilly%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-11-17'
+  accessed: '2026-12-25'
+- key: fda-approval
+  title: openFDA：Trulicity 核准紀錄（BLA125469）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22BLA125469%22
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+  note: 美國聯邦醫保談判價見 https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2028.pdf
+- key: ema
+  title: Trulicity | European Medicines Agency
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/trulicity
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: pmda-list
+  title: List of Approved Drugs, April 2004 to June 2026
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/files/000283995.pdf
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: ifeng
+  title: 2019上半年中国获批的16款重磅药，肿瘤和糖尿病领域有这些
+  publisher: 鳳凰網
+  url: https://finance.ifeng.com/c/7nxY5FZiNxE
+  type: news
+  lang: zh-CN
+  published: '2019'
+  accessed: '2026-12-25'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+- key: nhi
+  title: 全民健康保險藥物給付項目及支付標準（附件二品項表、附件六給付規定）
+  publisher: 全國法規資料庫
+  url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060035
+  type: law
+  lang: zh-TW
+  published: '2026-08-24'
+  accessed: '2026-12-25'
+  note: 附件二是 2026 年 1 月的公告內容
+- key: nct01394952
+  title: REWIND（NCT01394952）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT01394952
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: nct01624259
+  title: AWARD-6（NCT01624259）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT01624259
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: writer-drug-1
+  checkedBy: checker-drug-1
+  checkedOn: '2026-12-25'

@@ -1,0 +1,163 @@
+inn: insulin icodec
+nameZh: insulin icodec
+brands:
+- name: Awiqli
+  nameZh: 週胰保諾特筆
+  note: 用於糖尿病；美國的學名寫成 insulin icodec-abae
+- name: Kyinsu
+  note: 和司美格魯肽做成的複方；台灣沒有許可證
+modality: protein
+target: 胰島素受體
+tagline: 作用時間特別長的基礎胰島素，在體內的半衰期約一週
+mechanism: 胰島素會讓肌肉和脂肪吸收血糖，也叫肝臟少放糖。icodec 是改造過的人類胰島素：換掉幾個胺基酸，再接上一條側鏈，讓它能附在血液的白蛋白上。附著的部分像一個存放在血液裡的倉庫，會慢慢放出胰島素，所以半衰期約有一週。同一個特性也有代價：仿單提醒，發生低血糖時，恢復可能比使用較短效的胰島素慢。
+developers:
+- company: novo-nordisk
+  name: 諾和諾德
+  role: 開發、生產與銷售
+diseases:
+- 第二型糖尿病
+- 第一型糖尿病（部分地區）
+diseasePages:
+- obesity-diabetes
+approvals:
+- market: US
+  status: approved
+  date: '2026-03-26'
+  indication: 只核准用於第二型糖尿病：先是成人，2026-10-23 擴大到 10 歲以上。FDA 在 2024-07-10 的第一次審查沒有通過，公司補件後才核准。
+  src: fda-letter
+- market: EU
+  status: approved
+  date: '2024-05-17'
+  indication: 成人糖尿病
+  src: ema
+- market: JP
+  status: approved
+  date: '2024-06-24'
+  indication: 需要胰島素治療的糖尿病
+  src: pmda-list
+- market: CN
+  status: approved
+  date: '2024-06-18'
+  dateNote: 出自公司交給中國醫保局的申報資料
+  indication: 成人第二型糖尿病
+  src: nhsa
+- market: TW
+  status: approved
+  date: '2025-04-18'
+  indication: 成人糖尿病
+  src: tfda
+trials:
+- name: ONWARDS 1
+  nct: NCT04460885
+  phase: 三期
+  enrolled: 984
+  duration: 52 週
+  population: 沒有用過胰島素的第二型糖尿病成人
+  comparator: 甘精胰島素（insulin glargine），開放式（雙方都知道用哪個藥）
+  result: 糖化血色素平均降幅：icodec 組 1.55 個百分點，甘精胰島素組 1.35 個百分點，相差約 0.19 個百分點，達到統計顯著。低血糖也較多：52 週內，血糖低於 54 mg/dL 的低血糖共 143 次，甘精胰島素組 75 次。
+  src: nct04460885
+- name: ONWARDS 6
+  nct: NCT04848480
+  phase: 三期
+  enrolled: 582
+  duration: 主要評估在 26 週，追蹤到 57 週
+  population: 第一型糖尿病成人
+  comparator: insulin degludec，開放式，兩組都另外用餐前胰島素
+  result: 26 週時糖化血色素降幅相近（0.47 對 0.51 個百分點），達到「不比對照藥差」的標準。但低血糖較多：26 週內嚴重低血糖 47 次，對照組 17 次。美國沒有核准第一型糖尿病的用途。
+  src: nct04848480
+sideEffects:
+  common: 低血糖最常見；也有注射部位反應、皮疹、搔癢、水腫和體重增加。
+  serious: 嚴重低血糖、全身性過敏反應和低血鉀都可能危及生命；和 TZD 類降血糖藥併用時，可能體液滯留或心臟衰竭。這個藥濃度高，仿單特別提醒和別種胰島素拿錯會造成過量。
+  src: label
+reimbursement:
+  taiwan: 2026 年 1 月的健保品項表沒有週胰保，本站也沒有查到之後納入給付的公告。
+  src: nhi
+chainNotes:
+- 主成分用酵母菌發酵，再做化學修飾。FDA 核准函寫明，原料在丹麥 Kalundborg 生產，成品在丹麥 Hillerød 充填包裝。
+- 同一個成分加上司美格魯肽的複方 Kyinsu，已在歐盟（2025-11-24）、日本（2026-02-19）與中國（2026 年 3 月）核准，美國與台灣還沒有。
+- 各地核准範圍不一樣：歐盟、日本和台灣沒有把第一型糖尿病排除，美國和中國只核准第二型。看到「糖尿病新藥核准」時，要再看是哪一型。
+glossary:
+- insulin
+- hormone
+- non-inferiority
+- complete-response-letter
+sources:
+- key: label
+  title: Awiqli 美國仿單（2026 年 10 月版）
+  publisher: 美國 FDA
+  url: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761326s001lbl.pdf
+  type: regulator
+  lang: en
+  published: '2026-10-27'
+  accessed: '2026-12-25'
+- key: fda-letter
+  title: Awiqli 核准函（BLA 761326/Original 2）
+  publisher: 美國 FDA
+  url: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761326Orig2s000ltr.pdf
+  type: regulator
+  lang: en
+  published: '2026-03-31'
+  accessed: '2026-12-25'
+  note: 核准日與 10 月擴大適應症見 openFDA：https://api.fda.gov/drug/drugsfda.json?search=application_number:%22BLA761326%22
+- key: ema
+  title: Awiqli | European Medicines Agency
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/awiqli
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+  note: Kyinsu 的許可日期見 https://www.ema.europa.eu/en/medicines/human/EPAR/kyinsu
+- key: pmda-list
+  title: List of Approved Drugs, April 2004 to June 2026
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/files/000283995.pdf
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: nhsa
+  title: 2026年国家医保药品目录调整申报材料（公示版）：依柯胰岛素注射液
+  publisher: 中國國家醫療保障局
+  url: https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600265/YPSN202600265.pdf
+  type: government
+  lang: zh-CN
+  published: '2026-06-10'
+  accessed: '2026-12-25'
+  note: Kyinsu 在中國核准見界面新聞 https://m.jiemian.com/article/15377065.html
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+- key: nhi
+  title: 全民健康保險藥物給付項目及支付標準（附件二品項表、附件六給付規定）
+  publisher: 全國法規資料庫
+  url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060035
+  type: law
+  lang: zh-TW
+  published: '2026-08-24'
+  accessed: '2026-12-25'
+  note: 附件二是 2026 年 1 月的公告內容
+- key: nct04460885
+  title: ONWARDS 1（NCT04460885）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT04460885
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: nct04848480
+  title: ONWARDS 6（NCT04848480）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT04848480
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: writer-drug-1
+  checkedBy: checker-drug-1
+  checkedOn: '2026-12-25'

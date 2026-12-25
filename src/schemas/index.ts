@@ -213,9 +213,9 @@ export function makeSchemas(ref: Ref) {
       .max(4),
     sideEffects: z.strictObject({ common: z.string().min(10), serious: z.string().min(10), src: z.string() }),
     patent: z.strictObject({ text: z.string().min(10), src: z.string().optional() }).optional(),
-    reimbursement: z.strictObject({ taiwan: z.string().min(6), src: z.string().optional() }),
+    reimbursement: z.strictObject({ taiwan: z.string().min(6), src: z.union([z.string(), z.array(z.string()).min(1)]).optional() }),
     /** 產業鏈看點：原料、代工、給付… */
-    chainNotes: z.array(z.string().min(12)).min(1).max(4),
+    chainNotes: z.array(z.union([z.string().min(12), z.strictObject({ text: z.string().min(12), src: z.array(z.string()).min(1) })])).min(1).max(4),
     glossary: z.array(ref('glossary')).default([]),
     ...meta,
     sources: z.array(Source).min(3),

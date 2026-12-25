@@ -18,6 +18,10 @@ const { entry } = Astro.props;
 const d = entry.data;
 registerSources(Astro, d.sources);
 const tw = d.approvals.find((a) => a.market === 'TW')!;
+// links only to pages that exist
+const companyIds = new Set((await safeCollection('companies')).map((c) => c.id));
+const diseaseIds = new Set((await safeCollection('diseases')).map((x) => x.id));
+const pages = d.diseasePages.filter((x) => diseaseIds.has(x.id));
 const facts = [
   { label: '種類', value: MODALITY_LABELS[d.modality] },
   { label: '靶點', value: d.target },
@@ -98,15 +102,15 @@ const facts = [
 
   <section class="dg">
     <h2 id="chain">在產業鏈上</h2>
-    <ul class="dg__notes">{d.chainNotes.map((n) => <li>{n}</li>)}</ul>
+    <ul class="dg__notes">{d.chainNotes.map((n) => (typeof n === 'string' ? <li>{n}</li> : <li>{n.text}{n.src.map((k) => <Cite k={k} />)}</li>))}</ul>
     <dl class="dg__pair">
       <div>
         <dt>開發與銷售</dt>
-        <dd>{d.developers.map((x) => <p>{x.company ? <CompanyChip id={x.company.id} /> : x.name}：{x.role}</p>)}</dd>
+        <dd>{d.developers.map((x) => <p>{x.company && companyIds.has(x.company.id) ? <CompanyChip id={x.company.id} /> : x.name}：{x.role}</p>)}</dd>
       </div>
-      <div><dt>台灣健保給付</dt><dd>{d.reimbursement.taiwan}{d.reimbursement.src && <Cite k={d.reimbursement.src} />}</dd></div>
+      <div><dt>台灣健保給付</dt><dd>{d.reimbursement.taiwan}{[d.reimbursement.src ?? []].flat().map((k) => <Cite k={k} />)}</dd></div>
       {d.patent && <div><dt>專利</dt><dd>{d.patent.text}{d.patent.src && <Cite k={d.patent.src} />}</dd></div>}
-      {d.diseasePages.length > 0 && <div><dt>疾病專題</dt><dd>{d.diseasePages.map((x) => <DiseaseLink id={x.id} />)}</dd></div>}
+      {pages.length > 0 && <div><dt>疾病專題</dt><dd>{pages.map((x) => <DiseaseLink id={x.id} />)}</dd></div>}
     </dl>
   </section>
 </ProfileLayout>

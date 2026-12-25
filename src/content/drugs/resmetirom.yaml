@@ -1,0 +1,117 @@
+inn: resmetirom
+nameZh: resmetirom
+brands:
+- name: Rezdiffra
+modality: small-molecule
+target: 甲狀腺荷爾蒙受體 β（THR-β）
+tagline: 作用在肝臟的口服藥，用於有肝纖維化的脂肪性肝炎（MASH），台灣未核准
+mechanism: 甲狀腺荷爾蒙會透過兩種受體影響全身：肝臟主要是 β 型，心臟和骨頭主要是 α 型。resmetirom 模仿甲狀腺荷爾蒙，但比較偏向啟動 β 型，讓肝臟裡的三酸甘油脂減少，同時盡量少影響心臟和骨頭。脂肪性肝炎（MASH）是脂肪堆積引起的肝臟發炎，時間久了會纖維化，也就是肝臟結疤變硬。
+developers:
+- company: madrigal
+  name: Madrigal
+  role: 開發與銷售
+diseases:
+- 脂肪性肝炎（MASH）合併肝纖維化
+approvals:
+- market: US
+  status: conditional
+  date: '2024-03-14'
+  indication: 加速核准：搭配飲食與運動，用於有中度到重度肝纖維化（F2–F3）、還沒有肝硬化的 MASH 成人。依據是肝臟切片的改善，還要用後續試驗證明實際好處。
+  src: fda-approval
+- market: EU
+  status: conditional
+  date: '2025-08-18'
+  indication: 有條件許可：搭配飲食與運動，用於有中度到重度肝纖維化（F2–F3）、還沒有肝硬化的 MASH 成人。公司要再補長期資料。
+  src: ema
+- market: JP
+  status: not-approved
+  indication: PMDA 到 2026 年 6 月的核准清單中沒有這個成分，本站也沒有查到之後核准的消息。
+  src: pmda-list
+- market: CN
+  status: unknown
+  indication: 尚未查到可核對的官方資料。
+- market: TW
+  status: not-approved
+  indication: 台灣未核准，食藥署許可證資料中沒有這個成分。
+  src: tfda
+trials:
+- name: MAESTRO-NASH
+  nct: NCT03900429
+  phase: 三期
+  enrolled: 966
+  duration: 52 週時的主要分析（整個試驗收了 1,759 人，預計進行 54 個月）
+  population: 經切片確認有脂肪性肝炎和肝纖維化的成人
+  comparator: 安慰劑，雙盲
+  result: 脂肪性肝炎消退且纖維化沒有惡化：兩個劑量組 25.9% 與 29.9%，安慰劑組 9.7%。纖維化至少改善一級：24.2% 與 25.9%，安慰劑組 14.2%。這些是肝臟切片上的改善，屬於替代指標，還沒有證明能減少肝硬化或死亡。用藥組腹瀉和噁心較多，嚴重不良事件的比例相近。
+  src: maestro
+sideEffects:
+  common: 腹瀉、噁心、搔癢、嘔吐、便秘、腹痛和頭暈。
+  serious: 肝毒性，曾有一名病人出現類似自體免疫肝炎的嚴重肝功能異常；膽結石、急性膽囊炎和膽結石引起的胰臟炎也比安慰劑組多。和部分 statin 併用時，會讓血中的 statin 濃度升高。
+  src: label
+reimbursement:
+  taiwan: 台灣未核准，沒有健保給付。
+  src: tfda
+chainNotes:
+- 加速核准和有條件許可都要「先上市、後補證據」。同一項三期試驗還在追蹤，美國仿單寫明，許可能不能維持，要看後續試驗能不能證實實際好處。
+- Madrigal 公布，2026 年第三季 Rezdiffra 淨銷售額為 4.313 億美元，公司也首次單季獲利。
+- 治療 MASH 的藥不只這一個。台灣雖然還沒有核准 resmetirom，但司美格魯肽（週纖達）的適應症已經包括有肝纖維化的 MASH。
+glossary:
+- accelerated-approval
+- surrogate-endpoint
+- receptor
+- placebo
+sources:
+- key: label
+  title: openFDA：Rezdiffra 美國仿單（2026 年 7 月版）
+  publisher: 美國 FDA
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22REZDIFFRA%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-07-29'
+  accessed: '2026-12-25'
+- key: fda-approval
+  title: openFDA：Rezdiffra 核准紀錄（NDA217785）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA217785%22
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+  note: 公司營收見 Madrigal 2026 年第三季新聞稿 https://finviz.com/news/414056/madrigal-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-corporate-updates
+- key: ema
+  title: Rezdiffra | European Medicines Agency
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/rezdiffra
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: pmda-list
+  title: List of Approved Drugs, April 2004 to June 2026
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/files/000283995.pdf
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+- key: maestro
+  title: A Phase 3, Randomized, Controlled Trial of Resmetirom in NASH with Liver Fibrosis
+  publisher: New England Journal of Medicine
+  url: https://pubmed.ncbi.nlm.nih.gov/38324483/
+  type: paper
+  lang: en
+  published: '2024'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要（經 NCBI E-utilities）；總收案人數見 https://clinicaltrials.gov/study/NCT03900429
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: writer-drug-1
+  checkedBy: checker-drug-1
+  checkedOn: '2026-12-25'
