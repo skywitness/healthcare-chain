@@ -1,0 +1,198 @@
+kind: disease
+nameZh: 咬合不正
+nameEn: Malocclusion
+aliases: [齒列不整, 齒顎不整, 暴牙, 戽斗]
+group: mouth-teeth
+depth: short
+codes:
+  icd10: [M26.2-M26.4]
+spot: m-head-mouth
+picture: skull
+oneLiner: "牙齒排列不齊，或上下顎前後錯開，咬起來對不上"
+summary: "咬合不正包括牙齒擁擠、暴牙、戽斗和牙縫過大，原因多半是遺傳，加上乳牙太早掉等後天因素。不是每個人都需要治療，要看它對咀嚼、清潔和生活的影響。需要時可以用矯正器慢慢移動牙齒，顎骨差距大的人成年後可能需要手術。矯正一般要一年半到三年，有時更久，結束後還得戴維持器。健保一般不給付，外傷治療和唇顎裂等情況除外。"
+mechanism:
+  text: "牙床太小、牙齒太寬，牙齒就會擠在一起；上下顎骨長得一前一後，咬合就對不上。矯正器持續對牙齒施加輕微的力量，牙根周圍的骨頭會跟著重塑，牙齒就慢慢移到新的位置。"
+  src: [mohw-ortho, nhs]
+types:
+  - name: "齒列擁擠或有縫隙"
+    text: "空間不夠時牙齒歪斜重疊，虎牙是常見的樣子；牙縫過大則可能是牙齒太小、多長了牙，成人多半是牙周病造成。"
+    src: [mohw-ortho]
+  - name: "暴牙（第二類）"
+    text: "上排門牙明顯往前突，原因可能是上顎太前或下顎太後縮。門牙比較容易撞斷。"
+    src: [mohw-ortho, cochrane2]
+  - name: "戽斗（第三類）"
+    text: "下排門牙在上排前面，原因可能是下顎太長或上顎太短。"
+    src: [mohw-ortho, cochrane3]
+  - name: "深咬與開咬"
+    text: "深咬是上門牙蓋住整個下門牙，開咬是前牙完全碰不到。"
+    src: [mohw-ortho]
+causes:
+  - text: "多數來自遺傳，例如顎骨的形狀、天生缺牙或多長了牙。戽斗和許多基因有關，不是單一基因決定。"
+    src: [mohw-ortho, gene3]
+  - text: "後天因素包括乳牙太早掉、恆牙長歪或缺牙、不當的肌肉使用習慣，以及外傷。"
+    src: [mohw-ortho]
+signs:
+  - text: "牙齒不整齊、上下咬不起來，咀嚼或刷牙清潔不方便，有些人發音受影響。食物容易卡住，蛀牙和牙周病的機會也會增加。至於會不會引起顳顎關節障礙，各機關說法不同：衛福部手冊寫會，美國國家牙科與顱顏研究所說研究不支持。"
+    src: [mohw-ortho, nhs, nidcr-tmd]
+detection:
+  - text: "牙醫檢查牙齒和顎骨，照 X 光、拍照，再做牙齒模型或口腔掃描，評估難度和要不要拔牙、手術。"
+    src: [mohw-ortho, nhs]
+numbers:
+  - label: "全球恆牙咬合的類型分布"
+    value: "第二類 19.6%，第三類 5.9%"
+    asOf: "2016"
+    src: global
+    basis: study
+    note: "整合 53 項研究。其餘 74.7% 屬第一類，也就是上下牙的前後關係正常，但牙齒仍可能擁擠。各國差異很大"
+care:
+  - when: "兒童與青少年"
+    text: "通常等恆牙長齊後才矯正。考科藍 2018 年回顧發現，暴牙的孩子提早開始，門牙受傷的比例較低（19% 對 30%），但最後咬合結果和青春期才矯正差不多。戽斗的孩子早期戴面具式矯正器，短期改善；唯一追蹤到六年的小型研究裡，效果已看不出來，不過醫師評估他們將來較不需要動手術。"
+    src: [nhs, cochrane2, cochrane3]
+  - when: "成人"
+    text: "成人也可以矯正。顎骨差距太大，光移動牙齒不夠時，要加上正顎手術。有牙周病的人要先控制好。"
+    src: [mohw-ortho, nhs, efp4]
+treatments:
+  - kind: device
+    title: "固定式矯正器"
+    text: "把小方塊黏在每顆牙上，用金屬線串起來施力，能處理較大範圍的移動。剛裝上或調整後會痛幾天，也比較難清潔，沒刷乾淨容易蛀牙。"
+    src: [nhs, mohw-ortho]
+  - kind: device
+    title: "活動式與透明矯正器"
+    text: "可以自己拿下來，方便刷牙，但要配合戴足時間才有用。活動式多半用在輕微不整齊；哪一種適合，要看牙齒的情況。"
+    src: [mohw-ortho]
+  - kind: surgery
+    title: "正顎手術"
+    text: "用手術調整上顎或下顎的位置，用在骨骼性的暴牙、戽斗或臉歪，通常和矯正一起規劃。"
+    src: [mohw-ortho]
+  - kind: supportive
+    title: "維持器"
+    text: "拆掉矯正器後，牙齒會往原來的位置跑，下排門牙最明顯。戴維持器可以減少這種情形，要戴多久由矯正醫師決定。"
+    src: [mohw-ortho, nhs]
+taiwan:
+  - text: "全民健康保險法規定，非外傷的齒列矯正不給付。唇顎裂、小臉症等先天性顱顏畸形的人可以申請，由參加計畫的醫院先送健保署審查。"
+    src: [nhi-law, nhi-cleft]
+research:
+  - title: "透明矯正器比較不傷牙根嗎"
+    stage: clinical
+    text: "矯正時，牙根可能會變短一點。2026 年 11 月發表的試驗把 40 名牙齒嚴重擁擠的年輕成人隨機分組，兩組的牙根都輕微變短，固定式在部分牙齒多了約 0.4 到 0.8 毫米。研究者認為差距很小，仍在可接受範圍。人數少，也只看了一種咬合問題。"
+    src: [root]
+  - title: "遠距分級，減少排隊"
+    stage: clinical
+    text: "公立診所的矯正需求多，篩選很花時間。2026 年發表的試驗有 178 人完成，病人上傳口腔掃描和照片，由人工智慧輔助判斷要不要接受轉診，再和當面看診比較。整體準確度 98%，速度快 2.9 倍，但有 3 人被誤判為不需要，輕重介於中間的人也還分不準。"
+    src: [tele]
+trials:
+  cond: "Malocclusion"
+related: [tmd, cleft-lip-palate, tooth-decay, periodontitis]
+glossary: [randomization, nhi-taiwan, prior-authorization, side-effect]
+sources:
+- key: mohw-ortho
+  title: "齒顎矯正健康照護手冊（民眾版）"
+  publisher: "衛生福利部、臺北醫學大學口腔醫學院"
+  url: "https://www.mohw.gov.tw/dl-79605-bc9c8480-3d4a-417c-8645-6a25e5c37a7e.html"
+  type: government
+  lang: zh-TW
+  published: "2019-11"
+  accessed: "2026-12-25"
+  note: "PDF 檔。"
+- key: nhs
+  title: "Braces"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/tests-and-treatments/braces/"
+  type: government
+  lang: en
+  published: "2026-06-29"
+  accessed: "2026-12-25"
+- key: nidcr-tmd
+  title: "TMD (Temporomandibular Disorders)"
+  publisher: "美國國家牙科與顱顏研究所（NIDCR）"
+  url: "https://www.nidcr.nih.gov/health-info/tmd"
+  type: government
+  lang: en
+  published: "2026-09"
+  accessed: "2026-12-25"
+- key: cochrane2
+  title: "Orthodontic treatment for prominent upper front teeth (Class II malocclusion) in children and adolescents"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/29534303/"
+  type: paper
+  lang: en
+  published: "2018-03-13"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: cochrane3
+  title: "Orthodontic treatment for prominent lower front teeth (Class III malocclusion) in children"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38597341/"
+  type: paper
+  lang: en
+  published: "2024-04-10"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: gene3
+  title: "Genetic factors contributing to skeletal class III malocclusion: a systematic review and meta-analysis"
+  publisher: "Clinical Oral Investigations"
+  url: "https://pubmed.ncbi.nlm.nih.gov/33550467/"
+  type: paper
+  lang: en
+  published: "2021-02-07"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: global
+  title: "Global distribution of malocclusion traits: A systematic review"
+  publisher: "Dental Press Journal of Orthodontics"
+  url: "https://pubmed.ncbi.nlm.nih.gov/30672991/"
+  type: paper
+  lang: en
+  published: "2018-11"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。收錄研究到 2016 年 12 月。"
+- key: efp4
+  title: "Treatment of stage IV periodontitis: The EFP S3 level clinical practice guideline"
+  publisher: "Journal of Clinical Periodontology（歐洲牙周病聯盟）"
+  url: "https://pubmed.ncbi.nlm.nih.gov/35688447/"
+  type: paper
+  lang: en
+  published: "2022-06"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-law
+  title: "全民健康保險法第 51 條"
+  publisher: "全國法規資料庫"
+  url: "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0060001&flno=51"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: nhi-cleft
+  title: "115 年度全民健康保險牙醫門診總額特殊醫療服務計畫（2026 年 9 月 1 日生效版）"
+  publisher: "衛生福利部中央健康保險署"
+  url: "https://www.nhi.gov.tw/ch/dl-101788-0321abeafde148738cd50a6b9b82fed3-1.pdf"
+  type: government
+  lang: zh-TW
+  published: "2026-08-24"
+  accessed: "2026-12-25"
+- key: root
+  title: "Evaluation of apical root resorption in young adults following orthodontic treatment of Class I malocclusion with severe crowding using clear aligners versus conventional fixed appliances"
+  publisher: "Progress in Orthodontics"
+  url: "https://pubmed.ncbi.nlm.nih.gov/43037844/"
+  type: paper
+  lang: en
+  published: "2026-11-16"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tele
+  title: "The use of teleorthodontics and artificial intelligence for orthodontic triage and screening in a publicly funded healthcare system: A crossover randomized controlled trial"
+  publisher: "European Journal of Orthodontics"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42400943/"
+  type: paper
+  lang: en
+  published: "2026-06-02"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-29
+  checkedBy: disease-checker-dd
+  checkedOn: "2026-12-25"
+  notes: "補上咬合不正與顳顎關節障礙的說法分歧，寫明戽斗早期矯正的長期結果只來自一項小型研究，其餘與衛福部手冊、健保計畫、摘要相符"

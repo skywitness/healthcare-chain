@@ -1,0 +1,409 @@
+kind: disease
+nameZh: 蛀牙
+nameEn: Tooth decay (dental caries)
+aliases: [齲齒, 早發性兒童齲齒]
+group: mouth-teeth
+depth: full
+codes:
+  icd10: [K02]
+spot: m-head-mouth
+picture: mouth-throat
+oneLiner: "細菌把糖變成酸，牙齒的礦物質流失，最後破成一個洞"
+summary: "蛀牙是牙菌斑裡的細菌把糖分解成酸，慢慢溶掉牙齒。一開始不會痛，只看得到白斑，這時還可以靠氟和唾液修補回來；一旦破成洞，就只能請牙醫補。台灣 5 歲兒童約 46% 蛀過牙，比過去少了許多。學齡前兒童可以定期公費塗氟，國小學童可以公費做窩溝封填，健保也給付補牙和根管治療。"
+mechanism:
+  text: "牙齒表面整天在拔河。吃下糖和澱粉後，牙菌斑裡的細菌會產生酸，溶出琺瑯質的礦物質；唾液裡的鈣、磷和牙膏裡的氟，則把礦物質補回去。吃得太頻繁，溶掉的比補回的多，先出現白斑，再破成洞。往深處蛀到牙髓，也就是有神經的地方，就會發炎疼痛，甚至化膿。"
+  src: [nidcr-proc, nidcr, nhs-rct]
+types:
+- name: "窩溝蛀牙"
+  nameEn: Pit and fissure caries
+  text: "後牙咬東西的那一面有許多凹溝，食物和細菌容易卡在裡面，牙刷刷不到。窩溝封填就是先把凹溝蓋住。"
+  src: [nidcr-seal]
+- name: "早發性兒童齲齒"
+  nameEn: Early childhood caries
+  text: "發生在幼兒乳牙的蛀牙，也叫奶瓶齲齒，常從上排門牙開始，再往後面的牙齒擴大。睡前含著奶瓶或喝果汁的孩子風險高。"
+  src: [nidcr, mlp]
+- name: "牙根蛀牙"
+  nameEn: Root caries
+  text: "年長者牙齦萎縮，牙根露出來，細菌直接碰到牙根，就容易從那裡蛀起。"
+  src: [nidcr, mlp]
+causes:
+- text: "常吃含糖或澱粉的食物和飲料。台灣 2023 到 2024 年的兒童調查也發現，每天喝含糖飲料的孩子，蛀牙風險較高。"
+  src: [nidcr, tw-child]
+- text: "牙菌斑沒有清乾淨，或接觸到的氟不夠。"
+  src: [who, mlp]
+- text: "唾液太少。唾液能沖走食物、補充礦物質、壓住有害的細菌；某些藥物、疾病和癌症治療會讓嘴巴變乾，蛀牙就多了。"
+  src: [nidcr-dry, mlp]
+- text: "家庭環境。世界衛生組織指出，收入和教育程度較低的人口腔疾病較多，各國都一樣。台灣的調查中，父母教育程度較高的孩子，早發性齲齒的風險較低。"
+  src: [who, tw-child]
+- text: "體質也有影響。2019 年的大型分析找到 47 個和蛀牙有關的基因位置，其中一部分和吸菸、教育程度等特徵的遺傳影響重疊。"
+  src: [gwas]
+signs:
+- text: "早期通常沒有感覺，只在牙齒表面看到白斑。變嚴重後，牙齒出現褐色或黑色斑點，碰到冷、熱、甜的東西會敏感或刺痛，最後形成蛀洞。"
+  src: [nidcr, nhs]
+- text: "細菌感染到牙髓或牙齦，會形成膿腫，造成疼痛、臉腫和發燒。"
+  src: [nidcr, nhs]
+detection:
+- text: "多半在定期牙科檢查時發現。牙醫看牙齒顏色、檢查有沒有變軟或變黏的地方，需要時拍 X 光，看眼睛看不到的牙縫和深處。"
+  src: [nidcr]
+- text: "蛀牙早期不痛，等到痛才看牙，往往已經蛀得較深。英國國民保健署建議，沒有症狀的人也要定期檢查，間隔由牙醫依個人狀況決定。"
+  src: [nidcr, nhs]
+numbers:
+- label: "台灣 5 歲兒童蛀過牙的比例"
+  value: "46.3%"
+  asOf: "2024"
+  src: tw-child
+  basis: official
+  note: "2023–2024 年全國調查，0 到 6 歲共檢查 10,400 人。平均每人 2.07 顆（含已補好的），2006 年是 5.58 顆"
+- label: "台灣 12 歲學童恆牙蛀過的比例"
+  value: "59.6%"
+  asOf: "2020"
+  src: tw-teen
+  basis: official
+  note: "2019–2020 年全國調查，6 到 18 歲共檢查 10,670 人；平均每人 2.01 顆"
+- label: "台灣成人有恆牙蛀了還沒治療的比例"
+  value: "34.2%"
+  asOf: "2023"
+  src: tw-adult
+  basis: official
+  note: "2021–2023 年全國調查，18 歲以上 9,898 人，依人口加權。曾經蛀過、補過或因此缺牙的比例高達 98.7%"
+- label: "一年內因蛀牙看牙醫的人數"
+  value: "669 萬人"
+  asOf: "2025"
+  src: nhi-yearbook
+  basis: official
+  note: "健保統計，診斷碼 K02，實際為 6,692,295 人，同一人只算一次"
+care:
+- when: "只有白斑，還沒破洞"
+  text: "這時可以逆轉。做法是用含氟牙膏清潔、減少吃糖的次數，再由牙醫塗上高濃度的氟，不必鑽牙。"
+  src: [nidcr, nhs]
+- when: "已經有洞，牙髓還健康"
+  text: "清掉蛀壞的部分再補起來。過去會把蛀壞的牙質全部挖乾淨，現在美國牙醫學會的指引傾向保守，蛀得越深越是如此：靠近牙髓的地方刻意少挖一點，可以減少傷到牙髓等副作用。"
+  src: [nidcr-fill, ada, cochrane-remove]
+- when: "蛀到牙髓"
+  text: "常需要根管治療，也就是俗稱的抽神經：清除感染的牙髓，把內部清乾淨後填滿密封。受損嚴重的牙齒，之後可能要套牙冠。不治療的話，最後可能得拔牙。"
+  src: [nhs-rct]
+- when: "幼兒乳牙的蛀牙"
+  text: "乳牙蛀了也需要處理。除了補牙，也可以塗氟化二氨銀讓蛀洞停下來，或用預先成型的金屬牙套直接蓋住，減少鑽牙。"
+  src: [sdf-trial, cochrane-remove]
+treatments:
+- kind: other
+  title: "塗氟"
+  text: "牙醫把高濃度的氟漆塗在牙齒上，幫琺瑯質補回礦物質。考科藍 2013 年回顧 22 項至少追蹤一年的試驗、12,455 名兒童，和沒有塗或塗安慰劑相比，恆牙新增的蛀牙面數少 43%，乳牙少 37%。副作用的資料很少。"
+  src: [cochrane-varnish, nidcr-fluoride]
+- kind: device
+  title: "窩溝封填"
+  text: "把樹脂塗進後牙的凹溝，硬化後像一層保護膜。考科藍 2017 年的回顧估計，如果沒封填的牙面兩年內有 40% 會蛀，封填後約降到 6%。提到副作用的試驗很少，那幾項都沒有發生。"
+  src: [cochrane-seal, nidcr-seal]
+- kind: device
+  title: "氟化二氨銀（SDF）"
+  text: "一種直接塗在蛀洞上的藥水，銀可以抑制細菌，氟幫忙補礦物質，做法簡單、不必鑽牙。缺點是蛀掉的地方會變黑。台灣 2025 年 5 月核准一款濃度 38% 的產品，屬於醫療器材（窩洞塗料）。"
+  src: [sdf-review, tfda-device]
+- kind: surgery
+  title: "補牙與牙冠"
+  text: "清除蛀壞的部分，用牙色的複合樹脂或銀粉填補；牙齒破損太多時改套牙冠。填補物和牙冠都不是一輩子的，可能需要更換。"
+  src: [nidcr-fill]
+- kind: surgery
+  title: "根管治療"
+  text: "局部麻醉後，在牙齒上開孔，清除感染的牙髓，再把內部清潔、修形和密封，通常要看兩次以上。之後幾小時嘴巴會麻，牙齒周圍可能腫痛一兩週。"
+  src: [nhs-rct]
+taiwan:
+- text: "公費塗氟：從出生到上小學那年的 8 月底，每半年一次。未滿 12 歲的低收入戶、身心障礙，或設籍原住民族地區、偏遠與離島地區的兒童，每三個月一次。2025 年，未滿 6 歲的兒童有 82.5% 至少塗過一次。"
+  src: [mohw-prev, varnish-use]
+- text: "公費窩溝封填：國小學童滿 6 歲到 12 歲之間，可以封填四顆第一大臼齒，之後再檢查兩次，脫落可以補做。"
+  src: [mohw-prev]
+- text: "健保給付補牙和根管治療，不給付假牙和非外傷造成的齒列矯正。2026 年的高風險計畫，另外補助 65 歲以上、糖尿病、心血管疾病、洗腎、癌症等病人塗氟和較複雜的補牙，前者限蛀過牙的人，每 90 天最多一次。"
+  src: [nhi-quality, nhi-law, nhi-high]
+research:
+- title: "不鑽牙，讓蛀洞停下來"
+  stage: phase3
+  text: "美國的三期試驗找了 830 名 1 到 6 歲、嚴重蛀牙的兒童，結果 2026 年發表。塗一次氟化二氨銀，半年後有 54.0% 的蛀洞停止惡化，安慰劑組是 22.5%；兩組喊痛的情形和副作用差不多。約三成的孩子中途失聯，追蹤也只有 8 個月。作者認為，結果支持美國 FDA 考慮把它核准為藥品。"
+  src: [sdf-trial]
+- title: "牙髓發炎，能不能只抽掉一半神經"
+  stage: clinical
+  text: "牙髓發炎到無法恢復時，標準做法是把整條神經抽掉。PROVE 研究在 8 國把 410 名病人隨機分組，一組只移除牙冠裡的牙髓，保留牙根裡的。兩種做法在一週內都能止痛，但根管治療止得更快，四週內需要再處理的也較少（0.5% 對 5.2%）。2026 年發表的只是短期結果，長期還要追蹤。"
+  src: [prove]
+- title: "會長出琺瑯質的凝膠"
+  stage: lab
+  text: "琺瑯質壞了不會再生。2025 年 11 月，一個研究團隊發表一種仿照琺瑯質發育環境的蛋白質塗層，塗在受損的牙齒表面，可以引導礦物質重新排成原來的結構，硬度也恢復。目前還在實驗室階段，作者舉的用途是牙齒酸蝕和敏感，沒有提到修補已經蛀穿的洞。"
+  src: [enamel-gel]
+- title: "讓牙齒重新長出來的抗體"
+  stage: phase1
+  text: "USAG-1 是抑制牙齒發育的蛋白質，用抗體擋住它，小鼠和雪貂長出了新的牙齒。日本已進入第一期人體試驗，先看安全性。動物的證據主要來自天生缺牙，因為蛀牙或外傷掉牙的人能不能用，還缺乏證據。"
+  src: [usag1]
+- title: "用人工智慧看 X 光找蛀牙"
+  stage: clinical
+  text: "2026 年一篇統整 17 份系統性回顧的研究指出，人工智慧能抓出 76% 到 94% 的蛀牙（敏感度），也能把 85% 到 91% 沒蛀的牙判對（特異度）。但多數研究用的是過去的影像，很少在不同醫院驗證，作者認為目前只適合輔助牙醫，不能單獨用來診斷。"
+  src: [ai-umbrella]
+trials:
+  cond: "Dental Caries"
+related: [periodontitis, oral-ulcer, sjogrens-disease, malocclusion]
+glossary: [placebo, control-group, randomization, nhi-taiwan, sensitivity-specificity, animal-model]
+sources:
+- key: nidcr
+  title: "Tooth Decay"
+  publisher: "美國國家牙科與顱顏研究所（NIDCR）"
+  url: "https://www.nidcr.nih.gov/health-info/tooth-decay"
+  type: government
+  lang: en
+  published: "2025-09"
+  accessed: "2026-12-25"
+- key: nidcr-proc
+  title: "The Tooth Decay Process: How to Reverse It and Avoid a Cavity"
+  publisher: "美國國家牙科與顱顏研究所（NIDCR）"
+  url: "https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process"
+  type: government
+  lang: en
+  published: "2025-01"
+  accessed: "2026-12-25"
+- key: nidcr-seal
+  title: "Dental Sealants"
+  publisher: "美國國家牙科與顱顏研究所（NIDCR）"
+  url: "https://www.nidcr.nih.gov/health-info/dental-sealants"
+  type: government
+  lang: en
+  published: "2025-09"
+  accessed: "2026-12-25"
+- key: nidcr-fluoride
+  title: "Fluoride"
+  publisher: "美國國家牙科與顱顏研究所（NIDCR）"
+  url: "https://www.nidcr.nih.gov/health-info/fluoride"
+  type: government
+  lang: en
+  published: "2025-09"
+  accessed: "2026-12-25"
+- key: nidcr-fill
+  title: "Dental Fillings"
+  publisher: "美國國家牙科與顱顏研究所（NIDCR）"
+  url: "https://www.nidcr.nih.gov/health-info/dental-fillings"
+  type: government
+  lang: en
+  published: "2024-10"
+  accessed: "2026-12-25"
+- key: nidcr-dry
+  title: "Dry Mouth"
+  publisher: "美國國家牙科與顱顏研究所（NIDCR）"
+  url: "https://www.nidcr.nih.gov/health-info/dry-mouth"
+  type: government
+  lang: en
+  published: "2024-10"
+  accessed: "2026-12-25"
+- key: mlp
+  title: "Tooth Decay（Health Topics）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/toothdecay.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nhs
+  title: "Tooth decay"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/tooth-decay/"
+  type: government
+  lang: en
+  published: "2025-08-13"
+  accessed: "2026-12-25"
+- key: nhs-rct
+  title: "Root canal treatment"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/tests-and-treatments/root-canal-treatment/"
+  type: government
+  lang: en
+  published: "2025-10-03"
+  accessed: "2026-12-25"
+- key: who
+  title: "Oral health（Fact sheet）"
+  publisher: "世界衛生組織（WHO）"
+  url: "https://www.who.int/news-room/fact-sheets/detail/oral-health"
+  type: government
+  lang: en
+  published: "2025-03-17"
+  accessed: "2026-12-25"
+- key: tw-child
+  title: "112-113 年度「我國 6 歲以下兒童口腔健康調查計畫」全程計畫執行成果報告"
+  publisher: "衛生福利部口腔健康司"
+  url: "https://www.mohw.gov.tw/dl-93207-c67c4dbf-8086-474d-8ead-a2be699292af.html"
+  type: government
+  lang: zh-TW
+  published: "2024-12"
+  accessed: "2026-12-25"
+  note: "PDF 檔，數字見中文摘要；執行期間到 2024 年 12 月。"
+- key: tw-teen
+  title: "108-109 年度我國 6-18 歲兒童及青少年口腔健康調查計畫報告"
+  publisher: "衛生福利部口腔健康司"
+  url: "https://www.mohw.gov.tw/dl-78363-4cf76821-f84d-414c-8352-ce534c2d1361.html"
+  type: government
+  lang: zh-TW
+  accessed: "2026-12-25"
+  note: "PDF 檔，數字見中文摘要。"
+- key: tw-adult
+  title: "110-112 年度我國成年及老年人口腔健康調查計畫全程成果報告"
+  publisher: "衛生福利部口腔健康司"
+  url: "https://www.mohw.gov.tw/dl-87664-8aaa7936-8926-44a6-b5c5-2f9a5dfb96e2.html"
+  type: government
+  lang: zh-TW
+  published: "2024-01-05"
+  accessed: "2026-12-25"
+  note: "PDF 檔，數字見中文摘要。"
+- key: nhi-yearbook
+  title: "114 年度全民健康保險醫療統計年報"
+  publisher: "衛生福利部統計處"
+  url: "https://www.mohw.gov.tw/dl-104065-aac9899b-82c8-4867-aa00-b61e749c302f.html"
+  type: government
+  lang: zh-TW
+  published: "2026-12-18"
+  accessed: "2026-12-25"
+  note: "ZIP 檔。人數見「六、牙醫門診（包括急診）就診統計」表 4。"
+- key: mohw-prev
+  title: "醫事服務機構辦理口腔預防保健服務注意事項（115 年 9 月 1 日生效）"
+  publisher: "衛生福利部口腔健康司"
+  url: "https://www.mohw.gov.tw/dl-100678-173ec203-95e2-485c-aaa1-f4a421e83ef9.html"
+  type: law
+  lang: zh-TW
+  published: "2026-05-14"
+  accessed: "2026-12-25"
+  note: "2027 年 1 月 1 日生效的修正版，塗氟與封填的對象和次數相同。"
+- key: varnish-use
+  title: "民國 102-114 年未滿 6 歲兒童牙齒塗氟之利用情形"
+  publisher: "衛生福利部口腔健康司"
+  url: "https://www.mohw.gov.tw/dl-101394-19effef1-1601-42a7-926f-718f1e93175a.html"
+  type: government
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: nhi-quality
+  title: "牙醫門診總額醫療品質資訊（114 年第 4 季）"
+  publisher: "衛生福利部中央健康保險署"
+  url: "https://www.nhi.gov.tw/ch/dl-99170-c80b07d652fc413e932b11178e05425e-1.pdf"
+  type: government
+  lang: zh-TW
+  accessed: "2026-12-25"
+  note: "健保對補牙、根管治療的品質監測指標。"
+- key: nhi-law
+  title: "全民健康保險法第 51 條"
+  publisher: "全國法規資料庫"
+  url: "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0060001&flno=51"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: nhi-high
+  title: "115 年度全民健康保險牙醫門診總額高風險疾病口腔照護計畫"
+  publisher: "衛生福利部中央健康保險署"
+  url: "https://www.nhi.gov.tw/ch/dl-95532-58a73cc6d05c45b481b3d129da8a63d4-1.pdf"
+  type: law
+  lang: zh-TW
+  published: "2026-01-15"
+  accessed: "2026-12-25"
+- key: tfda-device
+  title: "醫療器材許可證資料集"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.fda.gov.tw/data/opendata/export/68/csv"
+  type: dataset
+  lang: zh-TW
+  accessed: "2026-12-25"
+  note: "衛部醫器輸字第 037987 號，分類分級 F.3260 窩洞塗料，2025-05-26 發證。"
+- key: gwas
+  title: "Genome-wide analysis of dental caries and periodontitis combining clinical and self-reported data"
+  publisher: "Nature Communications"
+  url: "https://pubmed.ncbi.nlm.nih.gov/31235808/"
+  type: paper
+  lang: en
+  published: "2019-06-24"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ada
+  title: "Evidence-based clinical practice guideline on restorative treatments for caries lesions: A report from the American Dental Association"
+  publisher: "Journal of the American Dental Association"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37380250/"
+  type: paper
+  lang: en
+  published: "2023-07"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: cochrane-remove
+  title: "Interventions for treating cavitated or dentine carious lesions"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/34280957/"
+  type: paper
+  lang: en
+  published: "2021-07-19"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: cochrane-varnish
+  title: "Fluoride varnishes for preventing dental caries in children and adolescents"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/23846772/"
+  type: paper
+  lang: en
+  published: "2013-07-11"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: cochrane-seal
+  title: "Pit and fissure sealants for preventing dental decay in permanent teeth"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/28759120/"
+  type: paper
+  lang: en
+  published: "2017-07-31"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: sdf-review
+  title: "Silver diamine fluoride therapy for dental care"
+  publisher: "Japanese Dental Science Review"
+  url: "https://pubmed.ncbi.nlm.nih.gov/36097560/"
+  type: paper
+  lang: en
+  published: "2022-09-07"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: sdf-trial
+  title: "Efficacy of Silver Diamine Fluoride on Young Children With Severe Early Childhood Caries: A Randomized Clinical Trial"
+  publisher: "JAMA Pediatrics"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42507437/"
+  type: paper
+  lang: en
+  published: "2026-09-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。試驗編號 NCT03649659。"
+- key: prove
+  title: "Short-Term Outcomes of Full Pulpotomy Compared With Root Canal Treatment for Irreversible Pulpitis: The PROVE Study"
+  publisher: "International Endodontic Journal"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42370524/"
+  type: paper
+  lang: en
+  published: "2026-06-29"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: enamel-gel
+  title: "Biomimetic supramolecular protein matrix restores structure and properties of human dental enamel"
+  publisher: "Nature Communications"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41188228/"
+  type: paper
+  lang: en
+  published: "2025-11-04"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: usag1
+  title: "Anti-USAG-1 therapy for teeth agenesis and biological tooth regeneration: review of current evidence and future directions"
+  publisher: "Gene"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42962738/"
+  type: paper
+  lang: en
+  published: "2026-10-30"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ai-umbrella
+  title: "Artificial intelligence for dental caries detection: An umbrella review"
+  publisher: "Journal of Dentistry"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42537896/"
+  type: paper
+  lang: en
+  published: "2026-07-31"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-29
+  checkedBy: disease-checker-dd
+  checkedOn: "2026-12-25"
+  notes: "改正遺傳影響的說法，深層蛀牙與根管治療的敘述照原文改寫，氟化二氨銀試驗的 FDA 說法改為作者看法"

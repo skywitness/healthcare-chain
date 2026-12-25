@@ -1,0 +1,174 @@
+kind: disease
+nameZh: 口腔潰瘍
+nameEn: Mouth ulcers (recurrent aphthous stomatitis)
+aliases: [嘴破, 復發性口瘡, 口瘡]
+group: mouth-teeth
+depth: short
+codes:
+  icd10: [K12]
+spot: m-head-mouth
+picture: mouth-throat
+oneLiner: "嘴裡破一個痛痛的小洞，多半兩週內自己好，但可能反覆發作"
+summary: "口腔潰瘍就是俗稱的嘴破。偶爾一次多半是咬到、燙到或被假牙磨到；反覆發作的叫復發性口瘡，和免疫反應有關，不會傳染。大多數兩週內會自己好，治療是為了少痛一點、好得快一點，現有的藥不太能防止它再發。破皮超過兩週還沒好，就要給醫師檢查，因為少數可能是口腔癌。"
+mechanism:
+  text: "口腔黏膜破了一個洞，吃東西、說話時碰到就痛。復發性口瘡的確切原因還不清楚，許多證據指向 T 細胞這種免疫細胞異常活化，黏膜因此發炎破損，留下中間黃白、外圍一圈紅的潰瘍。"
+  src: [mohw-pro, jfma]
+types:
+  - name: "創傷性潰瘍"
+    nameEn: Traumatic ulcer
+    text: "咬傷、燙傷，或被尖銳的牙齒、不合的假牙磨破。去掉原因後，通常兩週內會好。"
+    src: [mohw-pro, nhs]
+  - name: "復發性口瘡"
+    nameEn: Recurrent aphthous stomatitis
+    text: "反覆出現在嘴唇內側、臉頰和舌頭。小型的直徑 3 到 10 毫米，最常見；大型的超過 10 毫米，好得比較慢；疱疹型是一群小點，但和疱疹病毒無關。"
+    src: [mohw-pro, jfma, b12]
+causes:
+  - text: "壓力、疲累、荷爾蒙變化、食物過敏都可能誘發，有些家族特別容易發生。剛戒菸時或使用某些止痛藥、降血壓藥時也可能出現。"
+    src: [nhs, mlp]
+  - text: "有些人缺乏營養素。台灣一項研究比較 273 名病人和同樣人數的健康人，病人中 20.1% 缺鐵、4.8% 缺維生素 B12，都比健康人多。"
+    src: [b12]
+signs:
+  - text: "圓形的小洞，中間灰白或黃色，邊緣發紅，碰到會痛，可能同時有好幾個。有的人破之前會先覺得刺痛。"
+    src: [mlp, nhs, mohw-pro]
+detection:
+  - text: "醫師看外觀和位置通常就能判斷。常常復發的人，可以抽血檢查血球、鐵、葉酸和維生素 B12，也要想到貝西氏症、克隆氏症、乳糜瀉等全身性疾病。"
+    src: [mohw-pro, nhs]
+  - text: "黏膜破皮超過兩週沒有癒合，國健署提醒應儘速就醫，因為長期不好的潰瘍有時是口腔癌。如果身上其他地方也有潰瘍，或關節紅腫疼痛，也應該看醫師。"
+    src: [hpa-signs, mohw-public, nhs]
+care:
+  - when: "偶爾發生"
+    text: "多半不用治療。避開辛辣、太燙、酸或粗硬的食物，用軟毛牙刷，有尖銳的牙齒或不合的假牙就請牙醫處理。"
+    src: [nhs, mohw-pro]
+  - when: "常復發或很痛"
+    text: "先檢查有沒有缺乏營養素或其他疾病，再用外用類固醇。外用藥壓不住的少數人，醫師才會考慮全身性的藥。"
+    src: [jfma, umbrella]
+treatments:
+  - kind: drug
+    title: "外用類固醇口內膏"
+    text: "例如 triamcinolone，塗在傷口上抑制發炎。2026 年一篇統整 41 篇回顧的研究認為，外用類固醇能減輕疼痛、縮短癒合時間，但不太能防止復發。另一篇 2025 年的分析則發現，它和安慰劑相比，止痛和癒合時間沒有明顯差別，可見證據品質不一。台灣核准用於短期緩解口腔黏膜破損。"
+    src: [umbrella, tac, tfda]
+  - kind: supportive
+    title: "止痛噴劑與漱口水"
+    text: "benzydamine 等消炎止痛噴劑或漱口水，可以讓吃東西時比較不痛，台灣核准用於口腔潰瘍等引起的疼痛。它們減輕症狀，不能防止再發。"
+    src: [nhs, tfda]
+  - kind: drug
+    title: "秋水仙素等口服藥"
+    text: "只留給嚴重、反覆不好的人。秋水仙素和 thalidomide 對部分病人有幫助，但證據品質低，副作用也限制了使用；懷孕時用 thalidomide 會造成胎兒嚴重畸形。台灣兩種藥都有許可證，但核准的適應症不包括復發性口瘡。"
+    src: [umbrella, l-thal, tfda]
+research:
+  - title: "貝西氏症的藥，能不能用在嚴重口瘡"
+    stage: phase3
+    text: "apremilast 在台灣已核准用於貝西氏症的口腔潰瘍，但沒有核准用於一般的復發性口瘡。法國的三期試驗預計收 134 名嚴重、用秋水仙素無效或不能用的病人，比較它和安慰劑，看 12 週時潰瘍是否全部消失。主要資料預計 2026 年底收齊，還沒有公布結果。"
+    src: [apre, tfda]
+trials:
+  cond: "Stomatitis, Aphthous"
+related: [behcets-disease, oral-cancer, crohns-disease, oral-submucous-fibrosis, periodontitis]
+glossary: [immune-system, inflammation, placebo, indication, tfda]
+sources:
+- key: mohw-pro
+  title: "口腔黏膜異常患者之口腔保健指導手冊（專業版）"
+  publisher: "衛生福利部口腔健康司、中華民國牙醫師公會全國聯合會"
+  url: "https://www.mohw.gov.tw/dl-89843-81cc654c-4e61-46aa-ad95-6bc30a3790f3.html"
+  type: government
+  lang: zh-TW
+  accessed: "2026-12-25"
+  note: "PDF 檔，創傷性潰瘍在第 4 類第 3 節，復發性口瘡見第 67–68 頁。"
+- key: mohw-public
+  title: "口腔黏膜異常患者之口腔保健指導手冊（民眾版）"
+  publisher: "衛生福利部口腔健康司、中華民國牙醫師公會全國聯合會"
+  url: "https://www.mohw.gov.tw/dl-89842-0da7883a-d6ff-48e6-af62-22cb941cce79.html"
+  type: government
+  lang: zh-TW
+  accessed: "2026-12-25"
+  note: "PDF 檔，見復發性口瘡（第 44 頁）與第三章常見迷思。"
+- key: hpa-signs
+  title: "預防口腔癌 3重點 口腔癌友呼籲 賺錢也要顧健康"
+  publisher: "衛生福利部國民健康署"
+  url: "https://mohw.gov.tw/cp-16-74362-1.html"
+  type: government
+  lang: zh-TW
+  published: "2023-04-20"
+  accessed: "2026-12-25"
+- key: nhs
+  title: "Mouth ulcers"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/mouth-ulcers/"
+  type: government
+  lang: en
+  published: "2024-03-11"
+  accessed: "2026-12-25"
+- key: mlp
+  title: "Canker Sores（Health Topics）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/cankersores.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: jfma
+  title: "Recurrent aphthous stomatitis – Etiology, serum autoantibodies, anemia, hematinic deficiencies, and management"
+  publisher: "Journal of the Formosan Medical Association"
+  url: "https://pubmed.ncbi.nlm.nih.gov/30446298/"
+  type: paper
+  lang: en
+  published: "2018-11-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: b12
+  title: "Significant association of deficiencies of hemoglobin, iron, vitamin B12, and folic acid and high homocysteine level with recurrent aphthous stomatitis"
+  publisher: "Journal of Oral Pathology & Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/25048341/"
+  type: paper
+  lang: en
+  published: "2014-07-22"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: umbrella
+  title: "Evidence-based recommendations for the treatment of recurrent aphthous stomatitis: insights from an umbrella review"
+  publisher: "Journal of Dermatological Treatment"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41626665/"
+  type: paper
+  lang: en
+  published: "2026-02-02"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tac
+  title: "Effectiveness of 0.1% triamcinolone acetonide compared with those of other therapies for minor recurrent aphthous stomatitis: a systematic review and meta-analysis of randomized controlled trials"
+  publisher: "BMC Oral Health"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41408255/"
+  type: paper
+  lang: en
+  published: "2025-12-18"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: apre
+  title: "Randomized Double Blind Controlled Trial Comparing the Safety and Efficacy of Apremilast Versus Placebo in Severe Forms of Recurrent Aphthous Stomatitis（NCT04227314）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT04227314"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: l-thal
+  title: "Thalomid（thalidomide）美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22THALOMID%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-11-24"
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名與適應症查未註銷且未過期的許可證。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-29
+  checkedBy: disease-checker-dd
+  checkedOn: "2026-12-25"
+  notes: "逐句核對衛福部專業版與民眾版手冊、食藥署許可證與試驗登錄，改正「沒有藥能防止再發」的過度說法"
