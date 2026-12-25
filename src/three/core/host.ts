@@ -170,7 +170,7 @@ export class SceneHost {
       canvas.setAttribute('aria-hidden', 'true');
       this.view.prepend(canvas);
       this.canvas = canvas;
-      const renderer = createRenderer(canvas, this.quality);
+      const renderer = createRenderer(canvas, this.quality, this.meta.loop === 'demand');
       this.renderer = renderer;
       const { signal } = this.hostAc;
       canvas.addEventListener('webglcontextlost', (e) => this.onContextLost(e), { signal });
@@ -559,8 +559,11 @@ export class SceneHost {
     const wasPortrait = this.size.portrait;
     this.measure();
     this.renderer.setSize(this.size.width, this.size.height, false);
-    if (wasPortrait !== this.size.portrait && !this.interacted && this.meta.camera.portrait) this.applyCamera(this.meta);
-    else this.fitFov();
+    if (wasPortrait !== this.size.portrait && !this.interacted && this.meta.camera.portrait) {
+      this.applyCamera(this.meta);
+      const pose = this.s?.instance?.home?.();
+      if (pose) this.s?.tween.camera(pose, { duration: 0 });
+    } else this.fitFov();
     this.s?.instance?.onResize?.(this.size);
     this.invalidate();
   }
@@ -590,7 +593,7 @@ export class SceneHost {
   resetView(): void {
     this.interacted = false;
     this.s?.hotspots.clear();
-    this.s?.tween.camera(this.homePose());
+    this.s?.tween.camera(this.s.instance?.home?.() ?? this.homePose());
     this.announce('已重設視角');
   }
 

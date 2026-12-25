@@ -99,6 +99,7 @@ export function makeV3Schemas(ref: Ref) {
     story: Sourced,
     /** src/assets/molecules/<id>.webp */
     molecule: z.string().optional(),
+    scenes: z.array(z.enum(SCENE_IDS)).default([]),
     ...meta,
   });
 

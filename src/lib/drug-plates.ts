@@ -1,5 +1,5 @@
 /** 藥物頁的圖解：每個藥最多一張，step 是一開始停在哪一步（圖解的步驟見 src/components/plates/meta/<id>.json）。沒列出的藥就不放圖。 */
-import type { PlateId } from '../schemas/common';
+import type { PlateId, SceneId } from '../schemas/common';
 
 export interface DrugPlate {
   id: PlateId;
@@ -44,4 +44,15 @@ export const DRUG_PLATES: Record<string, DrugPlate> = {
   'cagrilintide-semaglutide': glp1,
   'lutetium-vipivotide-tetraxetan': { id: 'radioligand' },
   'lutetium-dotatate': { id: 'radioligand', caption: '圖中以認 PSMA 的藥為例；這款藥認的是體抑素受體，做法相同。' },
+};
+
+/** 藥物頁的 3D 場景（src/three/scenes/<id>/），寫法同上。step 不是 0 時，海報也要有那一步：posters.mjs <id>:<step>。 */
+export interface DrugScene {
+  id: SceneId;
+  step?: number;
+  caption?: string;
+}
+export const DRUG_SCENES: Record<string, DrugScene> = {
+  pembrolizumab: { id: 'antibody-pd1', step: 4 },
+  nivolumab: { id: 'antibody-pd1', step: 4, caption: '模型用的是 pembrolizumab。nivolumab 也是 IgG4 抗體，同樣抓住 PD-1、擋住 PD-L1，只是碰到 PD-1 的位置不完全相同。' },
 };

@@ -10,6 +10,7 @@ import { parse } from 'yaml';
 import { DrugLifeFile } from '../src/schemas/drug-life';
 import { makeSchemas, SEGMENT_IDS } from '../src/schemas/index';
 import { plateMeta } from '../src/schemas/plate';
+import { sceneMeta } from '../src/schemas/scene';
 import { TaiwanFile, TwCompaniesFile, TwRevenueFile } from '../src/schemas/taiwan';
 import { TrialSnapshotFile } from '../src/schemas/trials';
 import { ConditionTrialsFile } from '../src/schemas/condition-trials';
@@ -104,6 +105,7 @@ if (!only) {
   for (const f of readdirSync('src/data/trials')) data.push([`src/data/trials/${f}`, TrialSnapshotFile]);
   if (existsSync('src/data/condition-trials')) for (const f of readdirSync('src/data/condition-trials')) data.push([`src/data/condition-trials/${f}`, ConditionTrialsFile]);
   for (const f of readdirSync('src/components/plates/meta')) data.push([`src/components/plates/meta/${f}`, plateMeta]);
+  for (const id of readdirSync('src/three/scenes')) data.push([`src/three/scenes/${id}/meta.json`, sceneMeta]);
   for (const [f, s] of data) {
     if (!existsSync(f)) { warn(f, 'missing'); continue; }
     const p = s.safeParse(parse(readFileSync(f, 'utf8')));

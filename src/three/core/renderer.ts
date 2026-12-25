@@ -6,7 +6,8 @@ import { NeutralToneMapping, SRGBColorSpace, WebGLRenderer } from 'three';
 import type { Quality } from './types';
 import { TIERS } from './quality';
 
-export function createRenderer(canvas: HTMLCanvasElement, quality: Quality): WebGLRenderer {
+/** `still`: the scene draws only on demand, so even the low tier can afford a sharper picture. */
+export function createRenderer(canvas: HTMLCanvasElement, quality: Quality, still = false): WebGLRenderer {
   const tier = TIERS[quality];
   const renderer = new WebGLRenderer({
     canvas,
@@ -19,7 +20,7 @@ export function createRenderer(canvas: HTMLCanvasElement, quality: Quality): Web
     failIfMajorPerformanceCaveat: false,
   });
   renderer.setClearColor(0x000000, 0);
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, tier.dprCap));
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, still ? Math.max(1.5, tier.dprCap) : tier.dprCap));
   renderer.toneMapping = NeutralToneMapping;
   renderer.outputColorSpace = SRGBColorSpace;
   renderer.debug.checkShaderErrors = import.meta.env.DEV;

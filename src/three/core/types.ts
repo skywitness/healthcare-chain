@@ -84,6 +84,7 @@ export interface SceneJson {
   data: string;
   loop: string;
   budgetKB: number;
+  sources?: { label: string; url: string }[];
 }
 
 export interface CameraPose {
@@ -254,6 +255,13 @@ export interface LabelSpec {
   align?: 'center' | 'above' | 'below' | 'left' | 'right';
   /** Extra pixel offset [x, y] (y down). */
   offset?: readonly [number, number];
+  /** Second, smaller line. Left out on stages narrower than 480 px. */
+  sub?: string;
+  /**
+   * Draw a line from the anchor to the label, which then stands this far away: [x, y] in fractions of the stage's
+   * shorter side (y down). The label is kept inside the stage; `align` and `offset` are ignored.
+   */
+  leader?: readonly [number, number];
   /** Skip collision culling (still counts toward the visible budget). */
   always?: boolean;
   visible?: boolean;
@@ -463,6 +471,8 @@ export interface SceneInstance {
   /** Ambient motion turned on/off (reduced motion, 暫停／播放). */
   onMotion?(animate: boolean): void;
   onResize?(size: StageSize): void;
+  /** Pose of the current step, used by 重設視角 and when a phone is turned. Default: `ctx.homePose`. */
+  home?(): CameraPose;
   dispose?(): void;
 }
 

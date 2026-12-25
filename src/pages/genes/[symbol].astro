@@ -7,6 +7,8 @@ import Src from '../../components/condition/Src.astro';
 import DrugChip from '../../components/content/DrugChip.astro';
 import { registerSources } from '../../components/content/page-state';
 import { MOLECULES, molUrl, type MoleculeId } from '../../components/plates/library';
+import { hasScene } from '../../components/plates/registry';
+import Stage3D from '../../components/scene/Stage3D.astro';
 import { safeCollection } from '../../lib/collections';
 import { GENE_GROUPS } from '../../lib/conditions';
 import { conditionHref, sectionHref, topicHref } from '../../lib/paths';
@@ -54,7 +56,7 @@ const heads = [['does', '正常時做什麼'], ['changes', '改變了會怎樣']
     <MedicalNotice />
   </div>
   <div class="gp not-prose">
-    <section><h2 id="does">正常時做什麼</h2><p>{d.does.text}<Src k={d.does.src} /></p></section>
+    <section><h2 id="does">正常時做什麼</h2><p>{d.does.text}<Src k={d.does.src} /></p>{d.scenes.filter(hasScene).map((id) => <Stage3D id={id} />)}</section>
     <section><h2 id="changes">改變了會怎樣</h2><p>{d.changes.text}<Src k={d.changes.src} /></p></section>
     <section>
       <h2 id="conditions">和哪些病有關</h2>

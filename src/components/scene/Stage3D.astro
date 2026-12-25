@@ -76,10 +76,16 @@ const variants = meta?.variants ?? [];
 const activeVariant = variant && variants.includes(variant) ? variant : (meta?.defaultVariant ?? variant ?? '');
 if (variant && meta && !variants.includes(variant)) console.warn(`[Scene3D] scene "${id}" has no variant "${variant}"`);
 // one poster per variant (scripts/illustrations/posters.mjs); the default variant has no suffix
-const posterLight = findPoster(`${id}-${activeVariant}-light`) ?? findPoster(`${id}-light`);
-const posterDark = findPoster(`${id}-${activeVariant}-dark`) ?? findPoster(`${id}-dark`) ?? posterLight;
+// and one per step that a page starts on (posters.mjs <id>:<step>)
 const steps = meta?.steps ?? [];
 const startStep = Math.max(0, Math.min(step, Math.max(0, steps.length - 1)));
+const posterOf = (theme: string) => (startStep > 0 ? findPoster(`${id}-s${startStep}-${theme}`) : undefined) ?? findPoster(`${id}-${activeVariant}-${theme}`) ?? findPoster(`${id}-${theme}`);
+const posterLight = posterOf('light');
+const posterDark = posterOf('dark') ?? posterLight;
+// credits that a licence asks for (CC BY) stay in view; a long list folds away
+const sources = meta?.sources ?? [];
+const credits = sources.length > 6 ? sources.filter((s) => s.label.includes('CC BY')) : sources;
+const folded = sources.filter((s) => !credits.includes(s));
 
 const byId = new Map<string, SceneHotspotProp>();
 for (const h of meta?.hotspots ?? []) {
@@ -240,7 +246,7 @@ const curStep = steps[startStep];
           </svg>
           <span class="scene-btn-label">全螢幕互動</span>
         </button>
-        <button type="button" class="scene-btn" data-cmd="motion" disabled data-playing="true">
+        {meta?.loop !== 'demand' && <button type="button" class="scene-btn" data-cmd="motion" disabled data-playing="true">
           <svg class="scene-ico-pause" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
             <path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
           </svg>
@@ -248,7 +254,7 @@ const curStep = steps[startStep];
             <path d="M8 5.5v13l11-6.5z" fill="currentColor"></path>
           </svg>
           <span class="scene-btn-label">暫停動畫</span>
-        </button>
+        </button>}
       </div>
     </div>
 
@@ -300,7 +306,20 @@ const curStep = steps[startStep];
     {json && <script type="application/json" data-scene-data set:html={json} />}
   </ai-scene>
   <span class="scene-skip-target" id={`${uid}-end`} tabindex="-1"></span>
-  {caption && <figcaption class="scene-caption">{caption}</figcaption>}
+  {
+    (caption || sources.length > 0) && (
+      <figcaption class="scene-caption">
+        {caption}
+        {credits.length > 0 && <span class="scene-credits">{folded.length > 0 ? '圖像來源：' : '資料來源：'}{credits.map((s, i) => <>{i > 0 && '、'}<a href={s.url} rel="noopener noreferrer">{s.label}</a></>)}</span>}
+        {folded.length > 0 && (
+          <details class="scene-desc">
+            <summary>資料來源 {folded.length} 筆</summary>
+            <ul class="scene-sources">{folded.map((s) => <li><a href={s.url} rel="noopener noreferrer">{s.label}</a></li>)}</ul>
+          </details>
+        )}
+      </figcaption>
+    )
+  }
   {
     description && (
       <details class="scene-desc">
@@ -415,9 +434,10 @@ const curStep = steps[startStep];
         aspect-ratio: 16 / 10;
       }
     }
+    /* phones: slightly taller than wide, so that a scene uses its portrait camera and labels have room */
     @container scene (max-width: 40rem) {
       .scene-stage {
-        aspect-ratio: 4 / 3;
+        aspect-ratio: 10 / 11;
       }
       .scene--tall .scene-stage {
         aspect-ratio: 4 / 5;
@@ -676,6 +696,42 @@ const curStep = steps[startStep];
       border-color: var(--scene-highlight);
       box-shadow: 0 0 0 2px color-mix(in srgb, var(--scene-highlight) 35%, transparent);
       color: var(--scene-fg);
+    }
+    /* two lines: the name, then what it does */
+    .scene-label[data-two] {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      column-gap: 6px;
+      padding: 4px 11px 5px;
+      border-radius: 0.7em;
+    }
+    .scene-label[data-two]:not(:has(i)) {
+      grid-template-columns: 1fr;
+    }
+    .scene-label small {
+      grid-column: 1 / -1;
+      font-size: 0.86em;
+      font-weight: var(--fw-regular, 400);
+      color: color-mix(in srgb, var(--scene-fg) 78%, var(--scene-bg));
+    }
+    .scene-leader {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 0;
+      border-top: 1.5px solid color-mix(in srgb, var(--scene-fg) 62%, transparent);
+      transform-origin: 0 0;
+    }
+    .scene-leader::before {
+      content: '';
+      position: absolute;
+      left: -3.5px;
+      top: -4.5px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--scene-fg);
+      box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--scene-bg) 85%, transparent);
     }
     .scene-label-swatch {
       display: inline-block;
@@ -999,6 +1055,17 @@ const curStep = steps[startStep];
       .scene-desc dd {
         margin-block-end: var(--space-2);
       }
+    }
+    .scene-credits {
+      display: block;
+      margin-block-start: var(--space-1);
+      font-size: var(--fs-s);
+    }
+    .scene-sources {
+      margin: var(--space-2) 0 0;
+      padding-inline-start: 1.4em;
+      font-size: var(--fs-s);
+      line-height: 1.7;
     }
     .scene-desc-steps {
       padding-inline-start: 1.4em;

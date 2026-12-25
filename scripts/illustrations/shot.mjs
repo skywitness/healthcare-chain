@@ -1,5 +1,5 @@
 // Photograph a drawing on the bench (dev server must run: npm run dev -- --port 4400).
-//   node scripts/illustrations/shot.mjs plate glp1-action <outDir> [--steps 0,1,2] [--only d-light,m-dark] [--port 4400]
+//   node scripts/illustrations/shot.mjs plate glp1-action <outDir> [--steps 0,1,2] [--only d-light,m-dark] [--port 4400] [--quality high]
 // Writes <outDir>/<id>-<frame>-<step>.png and one contact sheet per frame: <id>-<frame>.png.
 import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
@@ -14,7 +14,7 @@ if (!kind || !id || !out) throw new Error('usage: shot.mjs plate|scene <id> <out
 mkdirSync(out, { recursive: true });
 const FRAMES = { 'd-light': [1120, 'light'], 'd-dark': [1120, 'dark'], 'm-light': [390, 'light'], 'm-dark': [390, 'dark'] };
 const frames = opt('only', Object.keys(FRAMES).join()).split(',');
-const url = `http://127.0.0.1:${opt('port', '4400')}/lab/${kind}/${id}/`;
+const url = `http://127.0.0.1:${opt('port', '4400')}/lab/${kind}/${id}/${kind === 'scene' ? `?quality=${opt('quality', 'high')}` : ''}`; // the software renderer here would pick the low tier
 await slot();
 const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 await Promise.all(frames.map(async (f) => {
@@ -30,7 +30,7 @@ await Promise.all(frames.map(async (f) => {
   for (const s of steps) {
     if (n > 1) await p.locator('[data-lab] :is(.plate__step, .scene-step)').nth(s).evaluate((x) => x.click());
     await p.waitForTimeout(kind === 'scene' ? 2500 : 1150);
-    const bad = await el.evaluate((root) => { const R = root.getBoundingClientRect(); const L = [...root.querySelectorAll('.stage__lab')].filter((x) => x.offsetParent && getComputedStyle(x).opacity > 0.5).map((x) => [x.textContent.slice(0, 14), x.getBoundingClientRect()]).filter(([, r]) => r.right > R.left && r.left < R.right && r.bottom > R.top && r.top < R.bottom); const cut = L.filter(([, r]) => r.left < R.left - 1 || r.right > R.right + 1 || r.top < R.top - 1 || r.bottom > R.bottom + 1).map(([t]) => t); const hit = []; L.forEach(([t, r], i) => L.slice(i + 1).forEach(([u, q]) => { if (Math.min(r.right, q.right) - Math.max(r.left, q.left) > 3 && Math.min(r.bottom, q.bottom) - Math.max(r.top, q.top) > 3) hit.push(`${t} × ${u}`); })); return { cut, hit }; });
+    const bad = await el.evaluate((root) => { const R = root.getBoundingClientRect(); const L = [...root.querySelectorAll('.stage__lab, .scene-label[data-on]')].filter((x) => x.offsetParent && getComputedStyle(x).opacity > 0.5).map((x) => [x.textContent.slice(0, 14), x.getBoundingClientRect()]).filter(([, r]) => r.right > R.left && r.left < R.right && r.bottom > R.top && r.top < R.bottom); const cut = L.filter(([, r]) => r.left < R.left - 1 || r.right > R.right + 1 || r.top < R.top - 1 || r.bottom > R.bottom + 1).map(([t]) => t); const hit = []; L.forEach(([t, r], i) => L.slice(i + 1).forEach(([u, q]) => { if (Math.min(r.right, q.right) - Math.max(r.left, q.left) > 3 && Math.min(r.bottom, q.bottom) - Math.max(r.top, q.top) > 3) hit.push(`${t} × ${u}`); })); return { cut, hit }; });
     if (bad.cut.length || bad.hit.length) console.log(`⚠ ${f} step ${s}: cut off [${bad.cut}] overlapping [${bad.hit}]`);
     const file = join(out, `${id}-${f}-${s}.png`); await el.screenshot({ path: file }); shots.push(file);
   }

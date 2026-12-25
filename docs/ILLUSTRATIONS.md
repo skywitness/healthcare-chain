@@ -35,7 +35,16 @@
 自評五題，每題要 4 分以上（滿分 5）才交件：一眼看懂、細節耐看、構圖飽滿、步驟有意義、手機好讀。
 
 ## 3D 場景
-`src/three/scenes/<id>/`（`index.ts`＋`meta.json`），引擎在 `src/three/core/`（搬自姊妹站）。先顯示靜態海報，讀者捲到附近才載入。範例：`body-atlas`。截圖用 `shot.mjs scene <id>`。
+`src/three/scenes/<id>/`（`index.ts`＋`meta.json`），引擎在 `src/three/core/`（搬自姊妹站）。先顯示靜態海報，讀者捲到附近才載入。範例：分子場景看 `antibody-pd1`，人體看 `body-atlas`。
+
+分子場景的做法：
+1. 模型：`scripts/illustrations/scenes/<id>.mjs` 從 PDB 座標（或 `sculpt.mjs` 雕的形狀）做出零件，用同一個座標系擺好，再用 `scene-kit.mjs` 減面（`lighten`）、烘進陰影與重點標記（`paint`）、壓縮（`pack`）成 `public/models/<id>.glb`，全部合計 700 KB 以內。鏈的編號、缺掉的殘基先查清楚；同一個分子在不同結構裡長得不一樣時，用對應那一步的結構。
+2. 外觀：`src/three/kit/clay.ts` 是共用的陶土材質、打光、背景、柔和陰影與遠處淡出，顏色寫成 `[淺色, 深色]`，和 2D 圖解同一種分子同一個色。`membrane.ts` 畫細胞膜，`cast.ts` 載入模型並負責移動、淡入淡出，`callouts.ts` 放名稱標籤（帶引線）與可點的卡片。
+3. 步驟：每一步都寫成完整的狀態（鏡頭、位置、亮著什麼、標籤），從哪一步跳過來畫面都一樣。鏡頭分寬螢幕 `wide` 與手機 `tall`。文字、熱點、來源、示意之處寫在 `meta.json`。
+4. 效能：`loop: 'demand'`，動畫播完就停。中等畫質三角形 20 萬、繪製 100 次以內；低畫質（`ctx.quality === 'low'`）三角形 8 萬以內，用簡化零件、少放背景。場景 JS 不超過 `budgetKB`。
+5. 檢查：`shot.mjs scene <id>` 拍四種畫面（名稱標籤被切掉或重疊會列出來），再看低畫質（網址加 `?quality=low`）、轉到背面和正上方、來回跳步驟、切換主題。
+6. 海報：`posters.mjs <id>`；頁面從別的步驟開始時再拍那一步，`posters.mjs <id>:4`。
+7. 放進頁面：疾病、癌症、基因、基因主題的 `scenes:` 欄位；藥物頁在 `src/lib/drug-plates.ts` 的 `DRUG_SCENES`。
 
 ## 舊元件
 `segment-art.ts`（14 張環節插畫，200 × 122）與 `draw.ts` 的人物、植物、建築仍可用在產業類圖解。`taiwan-map` 的家數讀 `src/data/tw-companies.json`；底圖由 `scripts/illustrations/shapes/taiwan.mjs` 產生，再用 `taiwan-shots.mjs --kb 128` 轉檔（先設 `TW_DATA`）。`hospital-devices` 的等級查自食藥署醫療器材許可證資料。

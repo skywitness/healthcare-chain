@@ -14,12 +14,15 @@ interface Item {
   spec: LabelSpec;
   local: Vector3;
   el: HTMLElement | null;
+  line: HTMLElement | null;
   shown: boolean;
   removed: boolean;
   release: number;
 }
 
 const CELL = 4;
+/** Below this stage width labels keep only their first line. */
+const NARROW = 480;
 const tmp = new Vector3();
 
 export class LabelLayerImpl implements LabelLayer {
@@ -34,6 +37,7 @@ export class LabelLayerImpl implements LabelLayer {
   private hot: string | null = null;
   private max: number;
   private override: number | null = null;
+  private narrow = false;
 
   constructor(
     private readonly container: HTMLElement,
@@ -79,6 +83,7 @@ export class LabelLayerImpl implements LabelLayer {
       spec: { ...spec },
       local: spec.position ? toVec3(spec.position) : new Vector3(),
       el: null,
+      line: null,
       shown: false,
       removed: false,
       release: 0,
@@ -92,7 +97,7 @@ export class LabelLayerImpl implements LabelLayer {
         const textChanged = patch.text !== undefined && patch.text !== it.spec.text;
         Object.assign(it.spec, patch);
         if (patch.position) toVec3(patch.position, it.local);
-        if (it.el && (textChanged || patch.swatch !== undefined || patch.kind !== undefined)) self.render(it, it.el);
+        if (it.el && (textChanged || patch.sub !== undefined || patch.swatch !== undefined || patch.kind !== undefined)) self.render(it, it.el);
         self.invalidate();
       },
       remove() {
@@ -117,7 +122,7 @@ export class LabelLayerImpl implements LabelLayer {
   }
 
   private key(spec: LabelSpec): string {
-    return `${spec.kind ?? 'default'}|${spec.swatch ? 1 : 0}|${spec.text}`;
+    return `${spec.kind ?? 'default'}|${spec.swatch ? 1 : 0}|${spec.text}|${this.narrow ? '' : (spec.sub ?? '')}`;
   }
 
   private size(spec: LabelSpec): [number, number] {
@@ -143,6 +148,12 @@ export class LabelLayerImpl implements LabelLayer {
       el.appendChild(i);
     }
     el.appendChild(document.createTextNode(s.text));
+    el.toggleAttribute('data-two', !!s.sub && !this.narrow);
+    if (s.sub && !this.narrow) {
+      const sub = document.createElement('small');
+      sub.textContent = s.sub;
+      el.appendChild(sub);
+    }
   }
 
   private acquire(it: Item): HTMLElement {
@@ -167,6 +178,8 @@ export class LabelLayerImpl implements LabelLayer {
     const el = it.el;
     if (!el) return;
     el.removeAttribute('data-on');
+    it.line?.remove();
+    it.line = null;
     if (it.release) clearTimeout(it.release);
     const done = () => {
       it.release = 0;
@@ -183,6 +196,10 @@ export class LabelLayerImpl implements LabelLayer {
   /** Layout pass; the host calls it after every rendered frame. */
   update(camera: PerspectiveCamera, width: number, height: number): void {
     if (!this.items.length || width <= 0 || height <= 0) return;
+    if (width < NARROW !== this.narrow) {
+      this.narrow = width < NARROW;
+      for (const it of this.items) if (it.el) this.render(it, it.el);
+    }
     const cols = Math.ceil(width / CELL);
     const rows = Math.ceil(height / CELL);
     if (cols !== this.cols || rows !== this.rows) {
@@ -246,6 +263,15 @@ export class LabelLayerImpl implements LabelLayer {
       }
       x = Math.round(x + ox);
       y = Math.round(y + oy);
+      if (s.leader) {
+        // the wanted side first, then mirrored, so that a turned model keeps its labels
+        const unit = Math.min(width, height);
+        for (const [sx, sy] of [[1, 1], [-1, 1], [1, -1], [-1, -1]] as const) {
+          x = Math.round(Math.max(6, Math.min(width - w - 6, c.x + sx * s.leader[0] * unit - w / 2)));
+          y = Math.round(Math.max(6, Math.min(height - h - 6, c.y + sy * s.leader[1] * unit - h / 2)));
+          if (!this.collides(x, y, w, h)) break;
+        }
+      }
       const inside = x >= -2 && y >= -2 && x + w <= width + 2 && y + h <= height + 2;
       const hot = !!this.hot && s.hotspot === this.hot;
       if (!inside || (placed >= budget && !hot) || (!s.always && !hot && this.collides(x, y, w, h))) {
@@ -256,11 +282,27 @@ export class LabelLayerImpl implements LabelLayer {
       placed++;
       const el = this.acquire(c.it);
       el.style.transform = `translate3d(${x}px,${y}px,0)`;
+      if (s.leader) this.draw(c.it, c.x, c.y, x, y, w, h);
       if (!c.it.shown) {
         c.it.shown = true;
         el.setAttribute('data-on', '');
       }
     }
+  }
+
+  /** Leader: from the anchor (a dot) to the nearest edge of the label box. */
+  private draw(it: Item, ax: number, ay: number, x: number, y: number, w: number, h: number): void {
+    if (!it.line) {
+      it.line = document.createElement('div');
+      it.line.className = 'scene-leader';
+      this.container.prepend(it.line);
+    }
+    const bx = Math.max(x + 8, Math.min(ax, x + w - 8));
+    const by = Math.max(y, Math.min(ay, y + h));
+    const len = Math.hypot(bx - ax, by - ay);
+    it.line.style.width = `${len.toFixed(1)}px`;
+    it.line.style.transform = `translate3d(${ax.toFixed(1)}px,${ay.toFixed(1)}px,0) rotate(${Math.atan2(by - ay, bx - ax).toFixed(4)}rad)`;
+    it.line.style.visibility = ax > x && ax < x + w && ay > y && ay < y + h ? 'hidden' : '';
   }
 
   private hide(it: Item): void {
