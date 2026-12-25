@@ -1,0 +1,208 @@
+kind: disease
+nameZh: 腎上腺腦白質失養症
+nameEn: X-linked adrenoleukodystrophy
+aliases: [ALD, X-ALD, 腎上腺腦白質退化症]
+group: genetic-rare
+depth: short
+codes:
+  icd10: [E71.52]
+  orpha: [43, 139396]
+spot: m-head-brain
+picture: brain-inside
+oneLiner: 特殊的脂肪酸堆在體內，傷害神經外層的保護膜和腎上腺
+summary: 這是 X 染色體上的基因病，男性的症狀通常比較重。身體分解不了一類很長的脂肪酸，腎上腺和包住神經的髓鞘因此受損。同一家人的表現可以差很多，有些男孩 4 到 8 歲腦部快速退化，有些人成年後才慢慢兩腿無力，也有人只有腎上腺功能不足。腦部病變要在很早期處理才有機會擋住，所以沒有症狀的男孩也要定期做腦部磁振造影。
+mechanism:
+  text: ABCD1 做出的蛋白質，負責把極長鏈脂肪酸送進細胞的分解站。少了它，脂肪酸就堆積起來。研究認為堆積會引起腦部發炎，髓鞘跟著瓦解，神經訊號傳不過去；腎上腺的外層也會受傷。
+  src: [mlg-ald]
+types:
+- name: 腦型
+  text: 多在 4 到 8 歲開始，少數在青少年或成年。學習和行為先改變，接著影響視力、吞嚥和走路，可能幾年內就失去自理能力。
+  src: [gr-ald, mlg-ald]
+- name: 腎上腺脊髓神經病變型（AMN）
+  text: 多在二、三十歲開始，兩腿慢慢變硬、無力，排尿排便也受影響。有一份變化的女性年紀大了也可能出現。
+  src: [gr-ald, mlg-ald]
+- name: 腎上腺功能不足
+  text: 身體缺少皮質醇，可能無力、體重下降、嘔吐。最常在 7 歲半以前出現，有時是最早的線索。
+  src: [gr-ald, mlg-ald]
+causes:
+- text: 媽媽帶有一份變化時，每個孩子有一半的機會得到。男孩只有一條 X 染色體，得到就會受影響。生病的爸爸會傳給所有女兒，不會傳給兒子。一個人確診後，家族裡的親戚也值得檢查。
+  src: [mlg-ald, gr-ald]
+signs:
+- text: 腦型的男孩先是學習和行為出問題，之後讀寫、聽懂別人說話都變得困難，視力和動作也會變差。
+  src: [mlg-ald]
+- text: 腎上腺功能不足的人嘔吐或腹瀉而吃不下藥、嚴重感染或受傷時，可能發生腎上腺危象，會危及生命，要立即到急診或撥 119。
+  src: [niddk-ai]
+detection:
+- text: 抽血看極長鏈脂肪酸是否偏高，再驗 ABCD1 基因確診。確診的男孩從 1 歲起定期追蹤腦部磁振造影，也要定期檢查腎上腺。
+  src: [mlg-ald, gr-ald]
+numbers:
+- label: 台灣新生兒篩檢找到的帶有變化者
+  value: 320,528 人中有 22 人
+  asOf: '2022'
+  src: tw-nbs-2022
+  basis: study
+  note: 男嬰 12 人、女嬰 10 人；帶有變化不代表一定會得到腦型
+- label: 台灣累計通報的病人
+  value: 106 人
+  asOf: 2026-10
+  src: hpa
+  basis: official
+  note: 國健署罕見疾病通報的歷年累計，其中已有 46 人過世（到 2026 年 6 月）
+care:
+- when: 還沒有腦部症狀的男孩
+  text: 定期做磁振造影和腎上腺檢查，一發現早期的腦部變化就評估治療。同時避開可能誘發腦部病變的情況，例如嚴重的頭部外傷。
+  src: [gr-ald]
+- when: 成年後的脊髓症狀
+  text: 以復健、控制肌肉僵硬和膀胱症狀等支持治療為主。
+  src: [gr-ald]
+treatments:
+- kind: transplant
+  title: 造血幹細胞移植
+  text: 用捐贈者的造血幹細胞治療早期腦型。它要在症狀出現前或還很輕時做，併發症的風險高，也不是每個地方都做得到。
+  src: [gr-ald, nexus-2025, tw-nbs-2022]
+- kind: gene
+  title: 基因治療 Skysona
+  text: 取出病人自己的造血幹細胞，用慢病毒送入正常的 ABCD1 再輸回去。它在美國是加速核准，療效只和過去沒治療的病人比較。到 2025 年 7 月，試驗的 67 人中有 10 人得到血癌或骨髓病變，也有人因此過世。美國 2025 年 8 月起只限 4 到 17 歲、早期腦型，而且找不到合適捐贈者的男孩。台灣未核准。
+  src: [skysona, tfda]
+- kind: hormone
+  title: 補充腎上腺荷爾蒙
+  text: 腎上腺功能不足的人要長期補充類固醇，生病或手術時需要調整。這是為了補回缺少的荷爾蒙、避免危象，腦部病變要另外治療。
+  src: [gr-ald, niddk-ai]
+taiwan:
+- text: 台灣已有新生兒篩檢中心加驗這個病，用來及早安排追蹤。它不在國健署公費的 22 項篩檢名單內。
+  src: [tw-nbs-2022, nbs-2019, nbs-2026]
+research:
+- title: 第一個口服藥 leriglitazone
+  stage: new
+  text: 歐盟 2026 年 9 月以特殊情況核准 Nezglyal，給 2 到 12 歲、磁振造影還沒有顯影發炎的早期腦型男孩。主要試驗 23 人，沒有對照組；20 位可評估的人中 7 人病情停住，自然情況估計約一成。常見副作用有體重增加、眼皮水腫和白血球減少。成人的安慰劑對照試驗還在進行。台灣未核准。
+  src: [ema-nezglyal, ct-calyx, tfda]
+- title: 用病毒把基因送進脊髓
+  stage: phase1
+  text: SBT101 想治療成人的脊髓型。試驗只有 8 人用藥，其中 1 人在追蹤期間過世，登錄的結果沒有寫死因。之後公司以經營考量為由終止開發，並表示沒有安全疑慮。台灣未核准。
+  src: [ct-sbt101]
+genes:
+- symbol: ABCD1
+  text: 做出運送極長鏈脂肪酸的蛋白質，位在 X 染色體上。
+  src: [mlg-ald]
+trials:
+  cond: Adrenoleukodystrophy
+related: [adrenal-insufficiency, multiple-sclerosis, myelodysplastic-syndrome]
+glossary: [gene, gene-therapy, accelerated-approval, boxed-warning, screening]
+plates: [inheritance]
+sources:
+- key: mlg-ald
+  title: X-linked adrenoleukodystrophy
+  publisher: 美國國家醫學圖書館（MedlinePlus Genetics）
+  url: https://medlineplus.gov/genetics/condition/x-linked-adrenoleukodystrophy/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: gr-ald
+  title: X-Linked Adrenoleukodystrophy（GeneReviews）
+  publisher: 華盛頓大學 GeneReviews，美國國家醫學圖書館收錄
+  url: https://europepmc.org/article/MED/20301491
+  type: paper
+  lang: en
+  published: '2023-04-06'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。
+- key: niddk-ai
+  title: Treatment for Adrenal Insufficiency & Addison's Disease
+  publisher: 美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）
+  url: https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease/treatment
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: tw-nbs-2022
+  title: High incidence of null variants identified from newborn screening of X-linked adrenoleukodystrophy in Taiwan
+  publisher: Molecular Genetics and Metabolism Reports
+  url: https://europepmc.org/article/MED/36046390
+  type: paper
+  lang: en
+  published: '2022-07-28'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: hpa
+  title: 115 年 10 月罕見疾病通報個案統計表
+  publisher: 衛生福利部國民健康署
+  url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531
+  type: government
+  lang: zh-TW
+  published: '2026-11-30'
+  accessed: '2026-12-25'
+  note: 個案數是 2000 年 2 月以來的累計，到 2026-10-31，沒有扣除死亡者；死亡數到 2026-06-30；數字在該頁的附件 PDF
+- key: nexus-2025
+  title: Safety and efficacy of leriglitazone in childhood cerebral adrenoleukodystrophy (NEXUS)
+  publisher: eClinicalMedicine
+  url: https://europepmc.org/article/MED/40510922
+  type: paper
+  lang: en
+  published: '2025-05-24'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: skysona
+  title: openFDA：Skysona（elivaldogene autotemcel）美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22SKYSONA%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-07-21'
+  accessed: '2026-12-25'
+  note: 血癌的人數統計到 2025 年 7 月；用途與加框警語在 2025 年 8 月修改。
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: 查 elivaldogene、leriglitazone 和「腎上腺腦白質」，沒有相關許可證。
+- key: nbs-2019
+  title: 21 項新生兒先天性代謝異常疾病篩檢項目（新聞稿附件 1）
+  publisher: 衛生福利部國民健康署
+  url: https://www.mohw.gov.tw/dl-56443-fae4021c-85ec-4a63-8b45-e7b127dfe165.html
+  type: government
+  lang: zh-TW
+  published: 2019-10
+  accessed: '2026-12-25'
+  note: PDF 的文字層是亂碼，要看圖。
+- key: nbs-2026
+  title: 從懷孕到出生升級守護！新生兒 SMA 篩檢納公費，產前遺傳診斷補助調升
+  publisher: 衛生福利部國民健康署
+  url: https://mohw.gov.tw/cp-2704-87007-1.html
+  type: government
+  lang: zh-TW
+  published: '2026-06-26'
+  accessed: '2026-12-25'
+  note: 2026 年 7 月起，21 項之外只增加脊髓性肌肉萎縮症。
+- key: ema-nezglyal
+  title: Nezglyal EPAR
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/nezglyal
+  type: regulator
+  lang: en
+  published: '2026-09-24'
+  accessed: '2026-12-25'
+- key: ct-calyx
+  title: ClinicalTrials.gov：leriglitazone 用於成人腦型 ALD（NCT05819866）
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT05819866
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: ct-sbt101
+  title: ClinicalTrials.gov：SBT101 用於 AMN（NCT05394064）
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT05394064
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-32
+  checkedBy: disease-checker-gg
+  checkedOn: '2026-12-25'
+  notes: "逐句核對美國仿單、歐盟審查頁與試驗登錄結果；SBT101 補上實際用藥 8 人與 1 人死亡，刪掉來源沒有的移植說法，急症句子和腎上腺頁一致"

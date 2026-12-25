@@ -1,0 +1,213 @@
+kind: disease
+nameZh: 遺傳性血管性水腫
+nameEn: Hereditary angioedema
+aliases: [HAE, 遺傳性血管水腫, C1 酯酶抑制劑缺乏症]
+group: genetic-rare
+depth: short
+codes:
+  icd10: [D84.1]
+  orpha: [91378, 528623, 528647]
+spot: m-head-throat
+picture: mouth-throat
+oneLiner: 皮膚、腸子或喉嚨反覆突然腫起來，和過敏無關，一般抗過敏藥無效
+summary: 這是遺傳性的血管滲漏問題。病人少了一種煞車蛋白，體內緩激肽太多，水分從血管滲進組織，手腳、臉、腸道或喉嚨就突然腫起來，一次約三到四天。喉嚨腫會堵住呼吸，要立刻撥 119。它看起來像過敏，但抗組織胺、類固醇和腎上腺素對它沒有用，需要專門的藥。分不清是不是過敏時，一樣先撥 119。台灣有急性發作和預防用的藥，符合條件可用健保。
+mechanism:
+  text: C1 抑制劑平常管住血液裡一連串的發炎反應。它太少或功能不好時，緩激肽會過量。緩激肽讓血管壁變得容易漏水，液體跑到皮下或黏膜，就腫起來。
+  src: [mlg-hae]
+types:
+- name: C1 抑制劑缺乏型
+  text: 占絕大多數。第一型是數量少，第二型是有蛋白但不能工作。兩型的處理方式相同。
+  src: [mlg-hae, wao-2025]
+- name: C1 抑制劑正常型
+  text: 比較少見，有些和 F12 等基因有關，也有一些還找不到原因。
+  src: [mlg-hae]
+causes:
+- text: 多數由 SERPING1 基因出錯引起。只要一份出錯就可能發病，父母有病時每個孩子有一半的機會得到。最多四分之一的病人是新發生的變化，家裡沒有別人生病。
+  src: [mlg-hae, wao-2025]
+- text: 受傷、壓力、感染、看牙或手術、含雌激素的藥、某些降血壓藥都可能引發，但多數發作找不到原因。
+  src: [mlg-hae, wao-2025]
+signs:
+- text: 多在兒童或青少年期開始。皮膚腫但不會像蕁麻疹那樣癢；腸道腫起來會劇烈腹痛和嘔吐，容易被當成別的腹部急症。
+  src: [mlg-hae, wao-2025]
+- text: 喉嚨、舌頭或嘴唇突然腫、喉嚨發緊、吞不下或呼吸困難時，要立刻撥 119。喉部發作占不到全部發作的 1%，但大約一半的病人一生會遇到至少一次，可能致命。
+  src: [nhs-angio, wao-2025]
+detection:
+- text: 反覆腫脹、沒有蕁麻疹、抗過敏藥無效，或家人也有同樣情況，就會抽血檢查 C1 抑制劑的功能。C4 這項補體偏低也是重要線索。
+  src: [wao-2025]
+numbers:
+- label: 台灣累計通報的病人
+  value: 53 人
+  asOf: 2026-10
+  src: hpa
+  basis: official
+  note: 國健署罕見疾病通報的歷年累計，死亡通報為 0 人（死亡數到 2026 年 6 月）
+- label: 全球估計
+  value: 約每 5 萬人 1 人
+  asOf: '2026'
+  src: mlg-hae
+  basis: estimate
+  note: 台灣通報的比例低很多，可能還有人沒有被診斷出來
+care:
+- when: 急性發作
+  text: 國際指引建議每位病人都要能拿到急性發作的藥，越早用越好。只要影響到喉嚨或呼吸道，用了藥也仍然要立刻去急診。
+  src: [wao-2025]
+- when: 長期預防
+  text: 指引建議每次回診都評估是否需要長期預防，由病人和醫師一起決定；同時避開含雌激素的避孕藥和 ACE 抑制劑這類降血壓藥。正在預防的人也要備有急性發作的藥。
+  src: [wao-2025]
+treatments:
+- kind: drug
+  title: 急性發作的藥
+  text: icatibant 擋住緩激肽的作用，C1 酯酶抑制劑則是補回缺少的蛋白質。兩種在台灣都有許可證，用於 C1 抑制劑缺乏的病人。
+  src: [tfda, wao-2025]
+- kind: drug
+  title: 長期預防
+  text: lanadelumab（得釋腫）是抗體藥，抑制產生緩激肽的酵素，台灣核准給 2 歲以上、發作達到一定次數或曾有生命危險的病人。美國另外核准口服的 berotralstat（2020 年），以及 garadacimab 和 donidalorsen（都在 2025 年），這三種在台灣沒有許可證。
+  src: [tfda, label-andembry, label-dawnzera, label-orladeyo]
+taiwan:
+- text: 健保給付的急性藥，icatibant 限 2 歲以上，C1 酯酶抑制劑限 6 歲以上。lanadelumab 限 12 歲以上、口服預防後仍常發作或曾有危及生命的發作等情況，要先通過事前審查，每次半年。病人都要先經主管機關認定為罕見疾病。
+  src: [nhi-434, nhi-437]
+research:
+- title: 一次性的體內基因編輯
+  stage: review
+  text: lonvo-z 用 CRISPR 在肝臟關掉製造緩激肽的一個環節。三期試驗 80 人，用藥後第 5 到 28 週，用藥組平均每月發作 0.26 次，安慰劑組 2.10 次。常見副作用是輸注反應、頭痛和疲倦，追蹤時間中位數只有 7.5 個月。美國預計 2027 年 3 月 10 日前決定是否核准，台灣未核准。
+  src: [haelo, lonvo-bla]
+- title: 口服的急性發作藥
+  stage: new
+  text: sebetralstat 讓病人在發作時吞藥，不必打針。美國 2025 年 7 月核准給 12 歲以上的人，試驗中最常見的副作用是頭痛；嚴重的喉部發作沒有納入試驗。台灣未核准。
+  src: [label-ekterly, tfda]
+- title: 打一次管很久的 siRNA
+  stage: phase3
+  text: ADX-324 用 siRNA 讓肝臟少做引發腫脹的蛋白質。三期試驗預計 90 人，和安慰劑比較，台灣也有試驗地點，已停止收案，主要結果預計 2027 年底才有。
+  src: [ct-adx]
+genes:
+- symbol: SERPING1
+  text: 做出 C1 抑制劑，它是發炎反應的煞車。
+  src: [mlg-hae]
+- symbol: F12
+  text: 做出第十二凝血因子。變得太容易活化時，會產生過多緩激肽。
+  src: [mlg-hae]
+trials:
+  cond: '"Hereditary Angioedema"'
+companies: [intellia, csl, ionis]
+related: [urticaria, anaphylaxis, drug-allergy, primary-immunodeficiency]
+glossary: [protein, gene, gene-editing, sirna, prior-authorization]
+sources:
+- key: mlg-hae
+  title: Hereditary angioedema
+  publisher: 美國國家醫學圖書館（MedlinePlus Genetics）
+  url: https://medlineplus.gov/genetics/condition/hereditary-angioedema/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: wao-2025
+  title: The 2025 WAO Guidelines for the classification, diagnosis, and treatment of hereditary angioedema
+  publisher: World Allergy Organization Journal（Europe PMC 全文）
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13184495/fullTextXML
+  type: paper
+  lang: en
+  published: '2026-03-19'
+  accessed: '2026-12-25'
+- key: nhs-angio
+  title: Angioedema
+  publisher: 英國國民保健署（NHS）
+  url: https://www.nhs.uk/conditions/angioedema/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+  note: 英國的急救電話是 999，內文改寫成台灣的 119。
+- key: hpa
+  title: 115 年 10 月罕見疾病通報個案統計表
+  publisher: 衛生福利部國民健康署
+  url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531
+  type: government
+  lang: zh-TW
+  published: '2026-11-30'
+  accessed: '2026-12-25'
+  note: 個案數是 2000 年 2 月以來的累計，到 2026-10-31，沒有扣除死亡者；死亡數到 2026-06-30；數字在該頁的附件 PDF
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: 依成分查有效許可證：icatibant（凡得適、益康倍）、C1 esterase inhibitor（貝瑞寧）、lanadelumab（得釋腫）；berotralstat、garadacimab、donidalorsen、sebetralstat 沒有資料。
+- key: nhi-434
+  title: 藥品給付規定 4.3.4 Icatibant、C1 esterase inhibitor（111/6/1）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/4.3.4
+  type: law
+  lang: zh-TW
+  published: '2022-06-01'
+  accessed: '2026-12-25'
+- key: nhi-437
+  title: 藥品給付規定 4.3.7 Lanadelumab（113/3/1）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/4.3.7
+  type: law
+  lang: zh-TW
+  published: '2024-03-01'
+  accessed: '2026-12-25'
+- key: label-dawnzera
+  title: openFDA：Dawnzera（donidalorsen）美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22DAWNZERA%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: label-andembry
+  title: openFDA：Andembry（garadacimab）美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ANDEMBRY%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: label-orladeyo
+  title: openFDA：Orladeyo（berotralstat）美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ORLADEYO%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: label-ekterly
+  title: openFDA：Ekterly（sebetralstat）美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22EKTERLY%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-12-15'
+  accessed: '2026-12-25'
+  note: 首次核准日 2025-07-03，見 openFDA drugsfda 資料。
+- key: haelo
+  title: Lonvoguran Ziclumeran — In Vivo CRISPR Gene Editing in Hereditary Angioedema
+  publisher: The New England Journal of Medicine（Europe PMC 摘要）
+  url: https://europepmc.org/article/MED/42294842
+  type: paper
+  lang: en
+  published: '2026-06-13'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: lonvo-bla
+  title: Lonvo-z BLA Accepted, Granted FDA Priority Review for HAE
+  publisher: HCPLive
+  url: https://www.hcplive.com/view/lonvo-z-bla-accepted-fda-priority-review-hae
+  type: news
+  lang: en
+  published: '2026-09-08'
+  accessed: '2026-12-25'
+- key: ct-adx
+  title: 'ClinicalTrials.gov：STOP-HAE，ADX-324 三期試驗（NCT06960213）'
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT06960213
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-32
+  checkedBy: disease-checker-gg
+  checkedOn: '2026-12-25'
+  notes: "逐句核對指引全文、許可證、健保條文與 openFDA 核准日；長期預防改成每次回診評估，「致命發作」改為危及生命，補上分不清過敏時也撥 119"

@@ -1,0 +1,232 @@
+kind: disease
+nameZh: 小胖威利症與天使症候群
+nameEn: Prader-Willi syndrome and Angelman syndrome
+aliases: [普瑞德威利氏症候群, Prader-Willi 氏症候群, PWS, Angelman 氏症候群, AS]
+group: genetic-rare
+depth: short
+codes:
+  icd10: [Q87.1, Q93.5]
+  orpha: [739, 72]
+spot: m-head-brain
+picture: brain-inside
+oneLiner: 同一段染色體，少了爸爸那份或媽媽那份，會變成兩種不同的病
+summary: 第 15 號染色體有一小段很特別，有些基因只讀爸爸給的那一份，有些在腦裡只讀媽媽給的那一份。爸爸那份失去作用，會是小胖威利症，嬰兒時全身軟、吸奶無力，長大後一直覺得餓。媽媽那份的 UBE3A 失去作用，則是天使症候群，很少說話、走路不穩、常笑，多半有癲癇。兩種多數是新發生的變化，家裡通常沒有別人生病。
+mechanism:
+  text: 有些基因帶著標記，記得自己來自爸爸還是媽媽，細胞只讀其中一份，這叫基因體印記。平常用的那一份缺少或被關掉時，另一份不會自動補上，於是出現症狀。
+  src: [mlg-pws, ml-ube3a]
+types:
+- name: 小胖威利症
+  text: 約七成是爸爸給的那一段缺失，約四分之一是兩條第 15 號染色體都來自媽媽。
+  src: [mlg-pws]
+- name: 天使症候群
+  text: 約七成是媽媽給的那一段缺失，約一成多是 UBE3A 基因本身出錯。大約一成的人表現典型，卻找不到原因。
+  src: [ml-ube3a, gr-as]
+causes:
+- text: 多數發生在卵子、精子形成或胚胎很早期，家裡沒有別人生病。下一胎再發生的機會通常很低，但少數類型會比較高，要先查出是哪一種變化才能估計。
+  src: [mlg-pws, gr-pws, gr-as]
+signs:
+- text: 小胖威利症的嬰兒全身無力、餵食困難；幼兒期以後食慾很強，若不控制飲食會嚴重肥胖。也常見個子矮、青春期發育不全、學習較慢，以及固執、發脾氣等行為特徵。
+  src: [gr-pws]
+- text: 天使症候群的孩子約 6 個月大開始看得出發展較慢，1 歲後特徵才明顯：幾乎不會說話、走路搖晃、容易興奮、睡得少，也常有癲癇。壽命接近一般人。
+  src: [gr-as, mlg-as]
+detection:
+- text: 抽血檢查第 15 號染色體的 DNA 甲基化，看標記是來自爸爸還是媽媽。小胖威利症可以靠它確診；天使症候群約八成能這樣找到，其餘再定序 UBE3A。
+  src: [gr-pws, gr-as]
+numbers:
+- label: 台灣累計通報的小胖威利症病人
+  value: 367 人
+  asOf: 2026-10
+  src: hpa
+  basis: official
+  note: 國健署罕見疾病通報的歷年累計，其中 49 人已過世（到 2026 年 6 月）
+- label: 台灣累計通報的天使症候群病人
+  value: 116 人
+  asOf: 2026-10
+  src: hpa
+  basis: official
+  note: 歷年累計，其中 5 人已過世（到 2026 年 6 月）
+care:
+- when: 小胖威利症
+  text: 嬰兒期用特殊奶嘴或鼻胃管確保營養。之後由家人和學校一起管理食物，配合運動，這是預防肥胖的基礎。強烈的飢餓感是病造成的。
+  src: [gr-pws, pws-review-2026]
+- when: 天使症候群
+  text: 控制癲癇、改善睡眠，做物理、職能和語言治療。圖卡、溝通板和手勢常能幫孩子表達。
+  src: [gr-as]
+treatments:
+- kind: hormone
+  title: 生長激素（小胖威利症）
+  text: 用來改善身高，也讓脂肪比例下降。台灣有核准給小胖威利症的產品。治療期間要追蹤血糖和睡眠呼吸。年幼的孩子有感冒等呼吸道問題時，不論有沒有用這種藥都要特別注意。
+  src: [gr-pws, tw-gh-2026, tfda, nhi-5412]
+- kind: drug
+  title: diazoxide choline（小胖威利症）
+  text: 美國 2025 年核准給 4 歲以上、有過度飢餓的病人。77 位已用藥數年的人隨機分成續用或改吃安慰劑，16 週後飢餓問卷分數續用組上升 2.6 分，安慰劑組上升 7.6 分，分數越高越嚴重。可能造成血糖過高（包括酮酸中毒）和嚴重水腫。台灣未核准。
+  src: [dccr-2026, label-vykat, tfda]
+- kind: supportive
+  title: 天使症候群的藥物
+  text: 還沒有針對病因的核准藥物，以抗癲癇藥為主。發作已控制、只是腦波仍異常時，醫師會避免用藥過量。
+  src: [aspire-2026, gr-as]
+taiwan:
+- text: 健保給付小胖威利症的生長激素，要由醫學中心或區域醫院的小兒遺傳或內分泌專科醫師確診，而且男孩骨齡不超過 16 歲、女孩不超過 14 歲。
+  src: [nhi-5412]
+research:
+- title: 叫醒爸爸那一份 UBE3A
+  stage: phase3
+  text: 天使症候群病人的爸爸那一份通常完好，只是被關掉。apazunersen 想把它叫醒，2026 年 9 月公布的三期試驗沒有達到主要目標。想法類似的 obudanersen 三期試驗已收滿 156 人，和安慰劑比較，主要結果預計 2027 年 8 月收齊。
+  src: [aspire-2026, ct-reveal, ml-ube3a]
+- title: 減輕過度飢餓的鼻噴劑失敗
+  stage: phase3
+  text: 鼻噴劑 carbetocin 的三期試驗收 175 人，12 週後飢餓分數和安慰劑沒有差別，延伸試驗也因此停止。早期較小的試驗曾看似有效，後來沒有得到證實。
+  src: [compass-2026, ct-carbetocin]
+genes:
+- symbol: UBE3A
+  text: 替用完的蛋白質貼上銷毀標籤，腦裡主要用媽媽那一份。
+  src: [ml-ube3a]
+- symbol: SNORD116
+  text: 一群只由爸爸那份製造的小型 RNA，缺少它可能是小胖威利症的主因之一。
+  src: [mlg-pws]
+trials:
+  cond: '"Prader-Willi Syndrome" OR "Angelman Syndrome"'
+companies: [ultragenyx, ionis]
+related: [obesity, growth-hormone-deficiency, epilepsy, autism, rett-syndrome, sleep-apnea]
+glossary: [gene, rna, hormone, placebo, antisense-oligonucleotide]
+plates: [epigenetics]
+sources:
+- key: mlg-pws
+  title: Prader-Willi syndrome
+  publisher: 美國國家醫學圖書館（MedlinePlus Genetics）
+  url: https://medlineplus.gov/genetics/condition/prader-willi-syndrome/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: mlg-as
+  title: Angelman syndrome
+  publisher: 美國國家醫學圖書館（MedlinePlus Genetics）
+  url: https://medlineplus.gov/genetics/condition/angelman-syndrome/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: ml-ube3a
+  title: UBE3A gene
+  publisher: 美國國家醫學圖書館（MedlinePlus Genetics）
+  url: https://medlineplus.gov/genetics/gene/ube3a/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: gr-pws
+  title: Prader-Willi Syndrome（GeneReviews）
+  publisher: 華盛頓大學 GeneReviews，美國國家醫學圖書館收錄
+  url: https://europepmc.org/article/MED/20301505
+  type: paper
+  lang: en
+  published: '2026-02-19'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。
+- key: gr-as
+  title: Angelman Syndrome（GeneReviews）
+  publisher: 華盛頓大學 GeneReviews，美國國家醫學圖書館收錄
+  url: https://europepmc.org/article/MED/20301323
+  type: paper
+  lang: en
+  published: '2025-05-01'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。
+- key: hpa
+  title: 115 年 10 月罕見疾病通報個案統計表
+  publisher: 衛生福利部國民健康署
+  url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531
+  type: government
+  lang: zh-TW
+  published: '2026-11-30'
+  accessed: '2026-12-25'
+  note: 個案數是 2000 年 2 月以來的累計，到 2026-10-31，沒有扣除死亡者；死亡數到 2026-06-30；數字在該頁的附件 PDF
+- key: pws-review-2026
+  title: Treatment of hyperphagia and obesity in Prader-Willi syndrome
+  publisher: Journal of Internal Medicine
+  url: https://europepmc.org/article/MED/42881496
+  type: paper
+  lang: en
+  published: '2026-10-15'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: tw-gh-2026
+  title: Cognitive development in children with Prader-Willi syndrome receiving early growth hormone therapy
+  publisher: Pediatrics and Neonatology
+  url: https://europepmc.org/article/MED/42701053
+  type: paper
+  lang: en
+  published: '2026-08-20'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: 查有效許可證的適應症：生長激素增若托平、歐密拓寫明 Prader-Willi syndrome；diazoxide 沒有有效許可證，適應症欄查「天使症」沒有結果。
+- key: nhi-5412
+  title: 藥品給付規定 5.4.1.2 生長激素用於普瑞德威利氏症候群（106/8/1）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/5.4.1.2
+  type: law
+  lang: zh-TW
+  published: '2017-08-01'
+  accessed: '2026-12-25'
+- key: dccr-2026
+  title: 'Diazoxide Choline Extended-release Tablets in Prader-Willi Syndrome: A Randomized, Double-blind, Withdrawal Period Study'
+  publisher: The Journal of Clinical Endocrinology and Metabolism
+  url: https://europepmc.org/article/MED/41482637
+  type: paper
+  lang: en
+  published: '2026-05-01'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: label-vykat
+  title: openFDA：Vykat XR（diazoxide choline）美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22VYKAT%22&limit=1
+  type: regulator
+  lang: en
+  published: '2025-03-26'
+  accessed: '2026-12-25'
+- key: aspire-2026
+  title: Ultragenyx Announces Phase 3 Aspire results in Angelman Syndrome
+  publisher: Ultragenyx（新聞稿，刊於 Finviz）
+  url: https://finviz.com/news/388245/ultragenyx-announces-phase-3-aspire-results-in-angelman-syndrome
+  type: press-release
+  lang: en
+  published: '2026-09-02'
+  accessed: '2026-12-25'
+- key: ct-reveal
+  title: ClinicalTrials.gov：REVEAL，obudanersen 用於天使症候群（NCT06914609）
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT06914609
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: compass-2026
+  title: 'Carbetocin Nasal Spray for the Treatment of Hyperphagia in Prader-Willi Syndrome: Results From the Randomized, Placebo-Controlled, Phase 3 COMPASS PWS Study'
+  publisher: Clinical Therapeutics
+  url: https://europepmc.org/article/MED/42486751
+  type: paper
+  lang: en
+  published: '2026-07-22'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: ct-carbetocin
+  title: ClinicalTrials.gov：carbetocin 延伸試驗（NCT06420297）
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT06420297
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-32
+  checkedBy: disease-checker-gg
+  checkedOn: '2026-12-25'
+  notes: "逐句核對章節摘要、隨機試驗、健保條文與 openFDA；diazoxide choline 補上酮酸中毒，呼吸道注意事項改成和條文一致，兩種病的通報數與原檔相符"

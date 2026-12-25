@@ -1,0 +1,187 @@
+kind: disease
+nameZh: 性聯遺傳型低磷酸鹽佝僂症
+nameEn: X-linked hypophosphatemia
+aliases: [XLH, 性聯遺傳型低磷酸鹽症, 遺傳性低磷酸鹽佝僂症, 維生素 D 抵抗性佝僂病]
+group: genetic-rare
+depth: short
+codes:
+  icd10: [E83.31]
+  orpha: [89936]
+spot: m-full-bones
+picture: knee
+oneLiner: 腎臟一直把磷漏掉，骨頭缺磷變軟，孩子的腿彎、長不高
+summary: 骨頭和牙齒要有磷才會硬。這個病讓身體做出太多 FGF23，它叫腎臟把磷排掉。原因不是曬太陽不夠或吃得不好，而是磷一直流失。孩子多在開始走路後腿變彎、長得慢；成人則會骨頭痛、關節僵硬、容易出現小骨折，牙齦也常長膿包。台灣有針對原因的抗體藥，健保給付生長板還沒閉合、符合條件的孩子。
+mechanism:
+  text: 出錯的是 X 染色體上的 PHEX。它壞了，FGF23 就變多。FGF23 讓腸子少吸收磷、腎臟少回收磷，血磷因此偏低，骨頭沒有足夠材料變硬。
+  src: [mlg-xlh]
+causes:
+- text: 和很多性聯遺傳病不同，男女都會生病，症狀也差不多。生病的媽媽，每個孩子有一半的機會得到；生病的爸爸會傳給所有女兒，不會傳給兒子。
+  src: [mlg-xlh]
+signs:
+- text: 多在兩歲以前、開始站和走時看到腿彎，也有人只是比較矮，長大才發現。同一家人的輕重可以差很多。
+  src: [gr-xlh, mlg-xlh]
+- text: 成人常見關節痛、疲倦、肌腱和韌帶鈣化、小骨折與活動受限。牙齒看起來沒有蛀，也可能長膿包；有些人聽力變差。
+  src: [gr-xlh, mlg-xlh]
+detection:
+- text: 抽血發現血磷偏低，X 光看到佝僂症的變化，再驗 PHEX 基因確診。台灣病人的訪談研究裡，腿彎和矮小常被當成營養或發育問題，因此晚確診。
+  src: [gr-xlh, tw-xlh-2026]
+numbers:
+- label: 台灣累計通報的遺傳性低磷酸鹽佝僂症病人
+  value: 166 人
+  asOf: 2026-10
+  src: hpa
+  basis: official
+  note: 國健署罕見疾病通報的歷年累計，包含其他基因引起的類型；其中 6 人已過世（到 2026 年 6 月）
+- label: 國際估計的發生率
+  value: 每 2 萬到 2 萬 5 千名新生兒 1 人
+  asOf: '2026'
+  src: mlg-xlh
+  basis: estimate
+  note: 不是台灣的數字
+care:
+- when: 成長中的孩子
+  text: 目標是讓骨頭長直、長高、少痛。每次回診量身高和看腿形，每半年檢查牙齒，也留意聽力和頭形。
+  src: [gr-xlh]
+- when: 成人
+  text: 這是一輩子的病，長大後仍要追蹤骨折、關節和牙齒，用復健、止痛和必要的手術維持活動。台灣受訪病人提到，從兒科轉到成人門診的銜接是一大困難。
+  src: [gr-xlh, tw-xlh-2026]
+treatments:
+- kind: drug
+  title: 口服磷和活性維生素 D
+  text: 傳統治療，兩種要一起使用。一天要吃好幾次，味道不好，也可能腸胃不適，很難長期維持。治療期間要追蹤腎臟有沒有鈣化、副甲狀腺有沒有過度活躍。
+  src: [gr-xlh, tw-xlh-2026]
+- kind: drug
+  title: burosumab（磷平）
+  text: 抗體藥，擋住多餘的 FGF23。61 位 1 到 12 歲的孩子比較 40 週，用它的人佝僂症改善比口服磷加維生素 D 多，但和治療有關的不良事件也較多（59% 對 22%）。孩子常見發燒、注射處反應、咳嗽和嘔吐。不能和口服磷、活性維生素 D 同時使用。台灣核准給 1 歲以上的兒童與青少年，以及合併骨骼疾病的成人。
+  src: [buro-child-2019, label-crysvita, tfda]
+- kind: surgery
+  title: 矯正手術
+  text: 腿彎得明顯、長期沒有改善時，可能需要手術。台灣 15 位受訪病人裡有 12 位做過，多在兒童和青少年期。
+  src: [gr-xlh, tw-xlh-2026]
+taiwan:
+- text: 健保從 2024 年 5 月起給付 burosumab，限 1 歲以上、生長板還沒閉合、X 光顯示明顯佝僂症並驗到 PHEX 變化的病人，要先通過事前審查。成人雖然有核准用途，但不在給付範圍。口服磷製劑也有給付。
+  src: [nhi33, tfda]
+research:
+- title: 長期使用的真實結果
+  stage: practice
+  text: 三期試驗以外的資料正在累積。2026 年一項 139 人、追蹤到第 3 年的研究，各年齡層開始用 burosumab 後血磷都持續上升。日本和韓國合作的研究預計追蹤 10 年，看骨頭、身高和生活品質。
+  src: [dmp-2026, sunflower-2026]
+- title: 下一代抗體
+  stage: phase1
+  text: KK8123 由協和麒麟開發，第一次用在人體的試驗預計收 39 位成人，2030 年才會有主要結果。台灣沒有試驗地點。
+  src: [ct-kk8123]
+genes:
+- symbol: PHEX
+  text: 位在 X 染色體上，壞了會讓 FGF23 變多。已知的 XLH 都由它引起。
+  src: [mlg-xlh]
+- symbol: FGF23
+  text: 調節血磷的蛋白質，也是抗體藥的靶點。
+  src: [mlg-xlh, buro-child-2019]
+trials:
+  cond: '"X-Linked Hypophosphatemia"'
+companies: [ultragenyx]
+related: [osteogenesis-imperfecta, achondroplasia, osteoporosis, hyperparathyroidism]
+glossary: [gene, hormone, monoclonal-antibody, prior-authorization]
+plates: [inheritance]
+sources:
+- key: mlg-xlh
+  title: X-linked hypophosphatemia
+  publisher: 美國國家醫學圖書館（MedlinePlus Genetics）
+  url: https://medlineplus.gov/genetics/condition/hereditary-hypophosphatemic-rickets/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: gr-xlh
+  title: X-Linked Hypophosphatemia（GeneReviews）
+  publisher: 華盛頓大學 GeneReviews，美國國家醫學圖書館收錄
+  url: https://europepmc.org/article/MED/22319799
+  type: paper
+  lang: en
+  published: '2023-12-14'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。
+- key: tw-xlh-2026
+  title: 'Disease trajectories and lived experiences of patients with X-linked hypophosphatemia in Taiwan: a qualitative study'
+  publisher: JBMR Plus
+  url: https://europepmc.org/article/MED/42927306
+  type: paper
+  lang: en
+  published: '2026-10-13'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: hpa
+  title: 115 年 10 月罕見疾病通報個案統計表
+  publisher: 衛生福利部國民健康署
+  url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531
+  type: government
+  lang: zh-TW
+  published: '2026-11-30'
+  accessed: '2026-12-25'
+  note: 個案數是 2000 年 2 月以來的累計，到 2026-10-31，沒有扣除死亡者；死亡數到 2026-06-30；數字在該頁的附件 PDF
+- key: buro-child-2019
+  title: 'Burosumab versus conventional therapy in children with X-linked hypophosphataemia: a randomised, active-controlled, open-label, phase 3 trial'
+  publisher: The Lancet
+  url: https://europepmc.org/article/MED/31104833
+  type: paper
+  lang: en
+  published: '2019-05-16'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: label-crysvita
+  title: openFDA：Crysvita（burosumab）美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22CRYSVITA%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-04-22'
+  accessed: '2026-12-25'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: burosumab（磷平）有效許可證的適應症。
+- key: nhi33
+  title: 藥品給付規定 3.3（含 3.3.27 口服磷製劑與 3.3.29 Burosumab，113/5/1）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/3.3
+  type: law
+  lang: zh-TW
+  published: '2024-05-01'
+  accessed: '2026-12-25'
+- key: dmp-2026
+  title: 'Real-world effectiveness of burosumab across age groups: X-linked hypophosphatemia (XLH) Disease Monitoring Program'
+  publisher: The Journal of Clinical Endocrinology and Metabolism
+  url: https://europepmc.org/article/MED/41934635
+  type: paper
+  lang: en
+  published: '2026-08-01'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: sunflower-2026
+  title: 'Burosumab improves alkaline phosphatase and rickets severity in X-linked hypophosphatemia: 3-year SUNFLOWER analysis'
+  publisher: Bone Reports
+  url: https://europepmc.org/article/MED/42756680
+  type: paper
+  lang: en
+  published: '2026-08-30'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: ct-kk8123
+  title: ClinicalTrials.gov：KK8123 用於成人 XLH（NCT06525636）
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT06525636
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-32
+  checkedBy: disease-checker-gg
+  checkedOn: '2026-12-25'
+  notes: "逐句核對仿單、健保條文 3.3.29、許可證與台灣 2026 年訪談研究；burosumab 補上不良事件比例，確認引用的論文都沒有被撤稿"

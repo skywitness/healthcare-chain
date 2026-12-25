@@ -1,0 +1,255 @@
+kind: disease
+nameZh: 有機酸血症與楓糖尿症
+nameEn: Organic acidemias and maple syrup urine disease
+aliases: [甲基丙二酸血症, 丙酸血症, 異戊酸血症, 戊二酸血症, 楓漿尿症, MMA, MSUD]
+group: genetic-rare
+depth: short
+codes:
+  icd10: [E71.0, E71.110, E71.120, E71.121, E72.3]
+  orpha: [289899, 511, 35, 27, 33, 25]
+spot: m-torso-liver
+oneLiner: 身體拆不完某些蛋白質成分，剩下的酸堆積起來會傷腦
+summary: 吃進的蛋白質會拆成胺基酸，再一步步分解。有機酸血症和楓糖尿症的病人缺少其中一個酵素，沒拆完的酸堆在血裡，嚴重時血氨升高、昏迷。寶寶出生時通常看起來正常，喝奶幾天後才變得想睡、不吃、嘔吐。台灣的新生兒篩檢涵蓋主要幾種。及早開始特殊飲食，並在生病時馬上處理，能大幅減少腦部傷害。
+mechanism:
+  text: 每一種病卡在不同的步驟。甲基丙二酸血症和丙酸血症卡在幾種胺基酸共同的後段；楓糖尿症拆不了白胺酸、異白胺酸和纈胺酸，尿液和耳垢會有楓糖漿般的甜味。
+  src: [gr-mma, gr-pa, gr-msud]
+types:
+- name: 甲基丙二酸血症（MMA）
+  text: 有些類型補充維生素 B12 有效。長期可能傷到腎臟。
+  src: [gr-mma]
+- name: 丙酸血症（PA）
+  text: 多在出生幾天內發病，也有人較晚才出現。長期要留意心臟、腎臟和胰臟。
+  src: [gr-pa]
+- name: 異戊酸血症與第一型戊二酸血症
+  text: 篩檢後早期治療，多數孩子能避免長期傷害。第一型戊二酸血症在 6 歲以前生病時，最要小心腦部受傷。
+  src: [gov-iva, gov-ga1]
+- name: 楓糖尿症（MSUD）
+  text: 典型的類型沒有治療時，約 4 到 6 天大就會嗜睡、呼吸暫停，7 到 10 天可能昏迷。
+  src: [gr-msud]
+causes:
+- text: 父母各給一份出錯的基因才會發病，每一胎有四分之一的機會。父母帶一份變化，通常沒有症狀。
+  src: [gr-msud, gov-iva]
+signs:
+- text: 發燒、嘔吐、手術或太久沒吃東西，都可能引發急性代謝危象，會危及生命。孩子叫不太醒、呼吸困難或抽搐時，要立刻撥 119 或到急診。變得嗜睡、全身軟，吃不下急性期的飲食，或情況越來越差時，也要馬上送醫，並帶著醫院給的急性期處理說明。
+  src: [nhs-child, gov-iva, gov-ga1, gr-pa]
+detection:
+- text: 新生兒篩檢用幾滴腳跟血找出異常，再用血液胺基酸、尿液有機酸和基因檢測確認。懷疑是急性的類型時，不等確診就會先開始治療。
+  src: [gov-msud, gr-pa, gr-mma]
+numbers:
+- label: 台灣甲基丙二酸血症（變位酶型）的發生率
+  value: 約每 12 萬名新生兒 1 人
+  asOf: '2016'
+  src: tw-mma-2019
+  basis: study
+  note: 2000 到 2016 年篩檢 3,155,263 名新生兒，找到 26 人；丙酸血症 4 人
+- label: 台灣累計通報的病人
+  value: 甲基丙二酸血症 80 人、楓糖尿症 43 人、丙酸血症 17 人
+  asOf: 2026-10
+  src: hpa
+  basis: official
+  note: 國健署罕見疾病通報的歷年累計，其中分別有 15、12、6 人已過世（到 2026 年 6 月）
+care:
+- when: 平時
+  text: 由代謝科醫師和營養師計算能吃多少天然蛋白質，其餘靠特殊奶粉補足。通常要持續一輩子，並定期抽血。
+  src: [gr-msud, gr-mma, hpa-2026]
+- when: 生病時
+  text: 家人會事先學好急性期的飲食，並及早通知醫療團隊。吃不下、一直吐或情況變差就要馬上送醫，醫院會用點滴補充熱量，不讓身體分解自己的蛋白質；血氨太高時可能要洗腎。
+  src: [gov-iva, gr-pa, gr-msud]
+treatments:
+- kind: lifestyle
+  title: 特殊飲食與奶粉
+  text: 治療的基礎。限制特定胺基酸，同時要有足夠的熱量，身體才不會分解自己的蛋白質。
+  src: [gr-mma, gr-msud]
+- kind: drug
+  title: 肉鹼、維生素 B12 與降血氨藥
+  text: 肉鹼幫助排出有機酸；維生素 B12 只對部分甲基丙二酸血症有效。carglumic acid 在血氨升高時使用，台灣核准用於甲基丙二酸、丙酸和異戊酸血症，健保有給付。
+  src: [gr-mma, gr-pa, tfda, nhi33]
+- kind: transplant
+  title: 肝臟移植
+  text: 用在反覆發作的人。台灣 11 位甲基丙二酸血症病童移植後平均追蹤約 8 年，血氨明顯下降，有 2 人過世。
+  src: [tw-lt-2022, gr-mma]
+taiwan:
+- text: 楓糖尿症、甲基丙二酸血症、異戊酸血症和第一型戊二酸血症從 2006 年 7 月起列入新生兒篩檢，丙酸血症 2019 年 10 月加入。確診並認定為罕見疾病後，政府全額補助特殊配方奶粉。
+  src: [nbs-2019, hpa-2026]
+research:
+- title: 丙酸血症的 mRNA 治療
+  stage: phase2
+  text: mRNA-3927 讓肝臟自己做出缺少的酵素，要反覆從靜脈給藥。早期 16 位受試者中，8 位過去一年發作過的人，治療後發作風險降低 70%；15 人出現不良事件，沒有對照組。用來申請上市的試驗已收滿，公司 11 月時預計 2026 年公布結果。台灣未核准。
+  src: [pa-2024, moderna-q3, ct-3927, tfda]
+- title: 甲基丙二酸血症的 mRNA 治療暫停
+  stage: phase1
+  text: 類似的 mRNA-3705 收了 18 人後提前結束試驗。公司說要等丙酸血症的關鍵試驗有結果，再決定要不要繼續做下一步試驗。台灣未核准。
+  src: [ct-3705, moderna-q3, tfda]
+genes:
+- symbol: MMUT
+  text: 甲基丙二酸血症最常見的基因，做出需要維生素 B12 幫忙的酵素。
+  src: [gr-mma]
+- symbol: PCCA
+  text: 和 PCCB 一起做出丙酸血症病人缺少的酵素。
+  src: [gr-pa]
+- symbol: BCKDHA
+  text: 楓糖尿症的三個基因之一，另外兩個是 BCKDHB 和 DBT。
+  src: [gr-msud]
+trials:
+  cond: '"Methylmalonic Acidemia" OR "Propionic Acidemia" OR "Maple Syrup Urine Disease"'
+companies: [moderna]
+related: [phenylketonuria, citrin-deficiency, vitamin-b12-deficiency, chronic-kidney-disease]
+glossary: [enzyme, protein, mrna, screening, gene]
+plates: [inheritance]
+sources:
+- key: gr-mma
+  title: Isolated Methylmalonic Acidemia（GeneReviews）
+  publisher: 華盛頓大學 GeneReviews，美國國家醫學圖書館收錄
+  url: https://europepmc.org/article/MED/20301409
+  type: paper
+  lang: en
+  published: '2022-09-08'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。
+- key: gr-pa
+  title: Propionic Acidemia（GeneReviews）
+  publisher: 華盛頓大學 GeneReviews，美國國家醫學圖書館收錄
+  url: https://europepmc.org/article/MED/22593918
+  type: paper
+  lang: en
+  published: '2024-09-26'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。
+- key: gr-msud
+  title: Maple Syrup Urine Disease（GeneReviews）
+  publisher: 華盛頓大學 GeneReviews，美國國家醫學圖書館收錄
+  url: https://europepmc.org/article/MED/20301495
+  type: paper
+  lang: en
+  published: '2020-04-23'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。
+- key: gov-msud
+  title: 'Maple syrup urine disease (MSUD): summary'
+  publisher: 英國 NHS England（GOV.UK）
+  url: https://www.gov.uk/government/publications/msud-suspected-description-in-brief/msud-suspected
+  type: government
+  lang: en
+  published: '2025-04-04'
+  accessed: '2026-12-25'
+- key: nhs-child
+  title: When to get urgent medical help for babies and children under 5
+  publisher: 英國國民保健署（NHS）
+  url: https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/
+  type: government
+  lang: en
+  published: '2026-08-06'
+  accessed: '2026-12-25'
+  note: 列出要打 999 或到急診的情況；英國的急救電話是 999，內文改寫成台灣的 119。
+- key: gov-iva
+  title: 'Isovaleric acidaemia (IVA): detailed information'
+  publisher: 英國 NHS England（GOV.UK）
+  url: https://www.gov.uk/government/publications/iva-is-suspected-description-in-brief/isovaleric-acidaemia-iva-detailed-information
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: gov-ga1
+  title: 'Glutaric aciduria type 1 (GA1): detailed information'
+  publisher: 英國 NHS England（GOV.UK）
+  url: https://www.gov.uk/government/publications/ga1-suspected-description-in-brief/glutaric-aciduria-type-1-ga1-detailed-information
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: hpa
+  title: 115 年 10 月罕見疾病通報個案統計表
+  publisher: 衛生福利部國民健康署
+  url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531
+  type: government
+  lang: zh-TW
+  published: '2026-11-30'
+  accessed: '2026-12-25'
+  note: 個案數是 2000 年 2 月以來的累計，到 2026-10-31，沒有扣除死亡者；死亡數到 2026-06-30；數字在該頁的附件 PDF
+- key: hpa-2026
+  title: 政府相挺　打造罕病家庭安心的依靠
+  publisher: 衛生福利部國民健康署
+  url: https://www.mohw.gov.tw/cp-2704-85658-1.html
+  type: government
+  lang: zh-TW
+  published: '2026-02-26'
+  accessed: '2026-12-25'
+- key: nbs-2019
+  title: 21 項新生兒先天性代謝異常疾病篩檢項目（新聞稿附件 1）
+  publisher: 衛生福利部國民健康署
+  url: https://www.mohw.gov.tw/dl-56443-fae4021c-85ec-4a63-8b45-e7b127dfe165.html
+  type: government
+  lang: zh-TW
+  published: 2019-10
+  accessed: '2026-12-25'
+  note: PDF 的文字層是亂碼，要看圖。表列各項目的實施日期。
+- key: tw-mma-2019
+  title: Methylmalonic acidemia/propionic acidemia - the biochemical presentation and comparing the outcome between liver transplantation versus non-liver transplantation groups
+  publisher: Orphanet Journal of Rare Diseases
+  url: https://europepmc.org/article/MED/30940196
+  type: paper
+  lang: en
+  published: '2019-04-02'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: tw-lt-2022
+  title: Safety and long-term outcomes of early liver transplantation for pediatric methylmalonic acidemia patients
+  publisher: Pediatric Transplantation
+  url: https://europepmc.org/article/MED/35037342
+  type: paper
+  lang: en
+  published: '2022-01-17'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: carglumic acid（卡顧安素）的適應症寫明三種有機酸血症；查不到 mRNA-3927。
+- key: nhi33
+  title: 藥品給付規定 3.3（含 3.3.14 Carglumic acid，106/7/1）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/3.3
+  type: law
+  lang: zh-TW
+  accessed: '2026-12-25'
+- key: pa-2024
+  title: Interim analyses of a first-in-human phase 1/2 mRNA trial for propionic acidaemia
+  publisher: Nature（PubMed 摘要）
+  url: https://pubmed.ncbi.nlm.nih.gov/38570682/
+  type: paper
+  lang: en
+  published: '2024-04-03'
+  accessed: '2026-12-25'
+- key: moderna-q3
+  title: Moderna Reports Third Quarter 2026 Financial Results and Provides Business Updates
+  publisher: Moderna（刊於 BioSpace）
+  url: https://www.biospace.com/press-releases/moderna-reports-third-quarter-2026-financial-results-and-provides-business-updates
+  type: press-release
+  lang: en
+  published: '2026-11-06'
+  accessed: '2026-12-25'
+- key: ct-3927
+  title: ClinicalTrials.gov：mRNA-3927 用於丙酸血症（NCT04159103）
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT04159103
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: ct-3705
+  title: ClinicalTrials.gov：mRNA-3705 用於甲基丙二酸血症（NCT04899310）
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT04899310
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-32
+  checkedBy: disease-checker-gg
+  checkedOn: '2026-12-25'
+  notes: "逐句核對英國篩檢衛教、台灣研究、許可證與試驗登錄；急症句子原來源沒有寫撥打急救電話，改引英國 NHS 兒童急症頁並改寫，篩檢年份與原圖相符"

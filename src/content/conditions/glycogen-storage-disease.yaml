@@ -1,0 +1,225 @@
+kind: disease
+nameZh: 肝醣儲積症
+nameEn: Glycogen storage disease
+aliases: [GSD, 肝醣貯積症, 糖原累積症]
+group: genetic-rare
+depth: short
+codes:
+  icd10: [E74.01, E74.03, E74.04, E74.09]
+  orpha: [79201, 364, 366, 368]
+spot: m-torso-liver
+picture: liver
+oneLiner: 身體存了糖卻領不出來，空腹容易低血糖，或一運動就沒力
+summary: 吃飽時，身體把多的葡萄糖串成肝醣，存在肝臟和肌肉，餓的時候再拆開來用。負責串接或拆開的酵素有缺陷，就是肝醣儲積症。缺的酵素不同，表現差很多。影響肝臟的類型容易低血糖、肝臟腫大；影響肌肉的類型容易痠痛、抽筋。第一型靠嚴格的飲食安排，多數人能活到成年。第二型是龐貝氏症，本站另有專頁。
+mechanism:
+  text: 肝臟的肝醣是全身的血糖存糧，肌肉的肝醣留給自己用。拆不開時，肝臟空有存糧，血糖卻一直掉；堆積的肝醣和脂肪還會傷害肝臟和腎臟。
+  src: [mlg-gsd1, gr-gsd5]
+types:
+- name: 第一型（Ia、Ib）
+  text: 最後一步放不出葡萄糖，低血糖最明顯。約八成是 Ia 型；Ib 型還會白血球不足，容易感染、嘴破和腸道發炎。
+  src: [mlg-gsd1, gr-gsd1]
+- name: 第三型
+  text: 肝醣只能拆一部分。小時候以肝臟問題為主，多數人後來心肌會變厚，也可能慢慢肌肉無力。
+  src: [gr-gsd3]
+- name: 第五型（麥卡德爾病）
+  text: 只影響肌肉。一運動就痠痛、抽筋，休息幾分鐘後常會好轉。約一半的人會反覆尿出肌紅蛋白，少數因此傷到腎臟。
+  src: [gr-gsd5]
+causes:
+- text: 上面幾型都要父母各給一份出錯的基因才會發病，每一胎有四分之一的機會。父母帶一份變化，通常沒有症狀。
+  src: [mlg-gsd1, gr-gsd3, gr-gsd5]
+signs:
+- text: 第一型多在 3 到 4 個月大、寶寶開始睡過夜時被發現：低血糖、抽搐、肚子因肝臟腫大而凸出、長得慢。長期可能有痛風、腎臟病和肝臟腺瘤。
+  src: [mlg-gsd1, gr-gsd1]
+- text: 低血糖嚴重到叫不醒、抽搐或反應不正常時，要立刻撥 119。昏迷的人不能餵食或餵水。
+  src: [nhs-hypo]
+detection:
+- text: 醫師會驗空腹血糖、乳酸、尿酸、血脂和肝功能，用超音波看肝腎大小，再做基因檢測確定類型。結果不明確時才驗酵素活性。
+  src: [gr-gsd1, gr-gsd3]
+numbers:
+- label: 台灣累計通報的病人（所有類型）
+  value: 285 人
+  asOf: 2026-10
+  src: hpa
+  basis: official
+  note: 國健署罕見疾病通報的歷年累計，包含第二型龐貝氏症；其中 58 人已過世（到 2026 年 6 月）
+- label: 第一型的發生率
+  value: 約每 10 萬人 1 人
+  asOf: '2026'
+  src: mlg-gsd1
+  basis: estimate
+  note: 國際估計，不是台灣的數字
+care:
+- when: 影響肝臟的類型
+  text: 少量多餐，加上生玉米澱粉。它能讓血糖維持比較久，份量由醫師和營養師計算。還要定期追蹤肝臟超音波、腎功能和血脂。
+  src: [gr-gsd1, gr-gsd3]
+- when: 影響肌肉的類型
+  text: 在專業指導下做中等強度的有氧運動，能提高耐力。要避免憋氣用力或衝刺這類劇烈運動。
+  src: [gr-gsd5]
+treatments:
+- kind: lifestyle
+  title: 飲食治療
+  text: 基本而且最重要。台大醫院讓 9 位 Ia 型病人把睡前的玉米澱粉換成緩慢釋放的產品，24 週後，空腹能撐的時間從平均 6.5 小時變成 7.6 小時，沒有對照組。
+  src: [gr-gsd1, tw-ercs-2023]
+- kind: gene
+  title: 基因治療 Genglycos（Ia 型）
+  text: 用病毒把正常基因送進肝臟，美國 2026 年 8 月加速核准給 8 歲以上。48 週時，21 位用藥的人每天吃的玉米澱粉少了 41%，25 位用安慰劑的人少了 10%；不過血糖偏低的時間沒有減少。嚴重副作用有過敏性休克、腎上腺功能不足、乳酸過高和低血糖，七成的人肝指數上升，也有理論上的致癌風險。台灣未核准。
+  src: [label-genglycos, fda-genglycos, tfda]
+- kind: transplant
+  title: 肝臟移植
+  text: 用在飲食控制不佳、肝硬化或出現肝癌的人。台灣研究 9 位第一型兒童接受活體肝移植，中位數追蹤 15 年，腎功能和其他肝移植兒童相近。
+  src: [gr-gsd1, gr-gsd3, tw-lt-2021]
+taiwan:
+- text: 它是台灣公告的罕見疾病。除了第二型的酵素補充治療，其他類型沒有專用藥的許可證。
+  src: [hpa, tfda]
+research:
+- title: 改正單一錯字的基因編輯
+  stage: phase1
+  text: BEAM-301 用鹼基編輯在肝臟修正 Ia 型常見的 R83C。2026 年 10 月公司公布第一批成人資料，較高劑量組 3 人中有 2 人空腹撐到試驗上限 15 小時。人數很少，也沒有對照組。台灣未核准。
+  src: [beam-q3, ct-beam301]
+- title: Ib 型改用糖尿病藥幫助白血球
+  stage: practice
+  text: empagliflozin 能改善白血球的功能。2026 年國外一項全國性回顧研究有 42 位病人，用它的兒童感染、住院和腸道發炎，都比只打白血球生長激素的少。這不是隨機試驗，台灣的許可證也沒有這個用途。
+  src: [empa-2026, tfda]
+genes:
+- symbol: G6PC1
+  text: Ia 型的基因，做出讓肝臟放出葡萄糖的酵素。
+  src: [mlg-gsd1, gr-gsd1]
+- symbol: AGL
+  text: 第三型的基因，做出拆開肝醣分支的酵素。
+  src: [gr-gsd3]
+- symbol: PYGM
+  text: 第五型的基因，做出肌肉裡拆肝醣的酵素。
+  src: [gr-gsd5]
+trials:
+  cond: '"Glycogen Storage Disease"'
+companies: [ultragenyx, beam-therapeutics]
+related: [pompe-disease, gout, fatty-liver-disease, liver-cancer, chronic-kidney-disease]
+glossary: [enzyme, gene-therapy, gene-editing, accelerated-approval, placebo]
+plates: [inheritance]
+sources:
+- key: mlg-gsd1
+  title: Glycogen storage disease type I
+  publisher: 美國國家醫學圖書館（MedlinePlus Genetics）
+  url: https://medlineplus.gov/genetics/condition/glycogen-storage-disease-type-i/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: gr-gsd1
+  title: Glycogen Storage Disease Type I（GeneReviews）
+  publisher: 華盛頓大學 GeneReviews，美國國家醫學圖書館收錄
+  url: https://europepmc.org/article/MED/20301489
+  type: paper
+  lang: en
+  published: '2021-10-14'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。
+- key: gr-gsd3
+  title: Glycogen Storage Disease Type III（GeneReviews）
+  publisher: 華盛頓大學 GeneReviews，美國國家醫學圖書館收錄
+  url: https://europepmc.org/article/MED/20301788
+  type: paper
+  lang: en
+  published: '2022-01-06'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。
+- key: gr-gsd5
+  title: Glycogen Storage Disease Type V（GeneReviews）
+  publisher: 華盛頓大學 GeneReviews，美國國家醫學圖書館收錄
+  url: https://europepmc.org/article/MED/20301518
+  type: paper
+  lang: en
+  published: '2019-06-20'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。
+- key: nhs-hypo
+  title: Low blood sugar (hypoglycaemia)
+  publisher: 英國國民保健署（NHS）
+  url: https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+  note: 英國的急救電話是 999，內文改寫成台灣的 119。
+- key: hpa
+  title: 115 年 10 月罕見疾病通報個案統計表
+  publisher: 衛生福利部國民健康署
+  url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531
+  type: government
+  lang: zh-TW
+  published: '2026-11-30'
+  accessed: '2026-12-25'
+  note: 個案數是 2000 年 2 月以來的累計，到 2026-10-31，沒有扣除死亡者；死亡數到 2026-06-30；數字在該頁的附件 PDF
+- key: tw-ercs-2023
+  title: Bedtime extended release cornstarch improves biochemical profile and sleep quality for patients with glycogen storage disease type Ia
+  publisher: Molecular Genetics & Genomic Medicine
+  url: https://europepmc.org/article/MED/37272773
+  type: paper
+  lang: en
+  published: '2023-06-05'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要；作者單位為台大醫院。
+- key: tw-lt-2021
+  title: 'Modifiable factors affecting renal preservation in type I glycogen storage disease after liver transplantation: a single-center propensity-match cohort study'
+  publisher: Orphanet Journal of Rare Diseases
+  url: https://europepmc.org/article/MED/34635148
+  type: paper
+  lang: en
+  published: '2021-10-11'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: label-genglycos
+  title: openFDA：Genglycos（pariglasgene brecaparvovec）美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22GENGLYCOS%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-11-24'
+  accessed: '2026-12-25'
+- key: fda-genglycos
+  title: FDA Approves First Therapy for Patients aged 8 years and older with Glycogen Storage Disease Type Ia
+  publisher: 美國 FDA
+  url: https://www.fda.gov/news-events/press-announcements/fda-approves-first-therapy-patients-aged-8-years-and-older-glycogen-storage-disease-type-ia
+  type: regulator
+  lang: en
+  published: '2026-08-19'
+  accessed: '2026-12-25'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: 查 pariglasgene 和適應症「肝醣儲積」，沒有第一、三、五型的專用藥，empagliflozin 的適應症也不包含它。
+- key: beam-q3
+  title: Beam Therapeutics Reports Third Quarter 2026 Financial Results and Highlights Clinical Progress Across Base Editing Portfolio
+  publisher: Beam Therapeutics（GlobeNewswire，刊於 Finviz）
+  url: https://finviz.com/news/414055/beam-therapeutics-reports-third-quarter-2026-financial-results-and-highlights-clinical-progress-across-base-editing-portfolio
+  type: press-release
+  lang: en
+  published: '2026-11-03'
+  accessed: '2026-12-25'
+- key: ct-beam301
+  title: ClinicalTrials.gov：BEAM-301 用於 Ia 型（NCT06735755）
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT06735755
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: empa-2026
+  title: 'Shifting Towards Empagliflozin First-Line Therapy in Glycogen Storage Disease Type Ib: A Nationwide Real-World Study'
+  publisher: Journal of Inherited Metabolic Disease
+  url: https://europepmc.org/article/MED/42070995
+  type: paper
+  lang: en
+  published: '2026-05-01'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-32
+  checkedBy: disease-checker-gg
+  checkedOn: '2026-12-25'
+  notes: "逐句核對美國仿單與 FDA 公告；Genglycos 補上低血糖時間沒有減少與乳酸過高，急症句子與英國 NHS 相符，通報數與原檔一致"

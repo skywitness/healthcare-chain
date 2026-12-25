@@ -1,0 +1,221 @@
+kind: disease
+nameZh: 遺傳性表皮分解性水疱症
+nameEn: Inherited epidermolysis bullosa
+aliases: [EB, 泡泡龍, 遺傳性表皮分解性水泡症, 先天性水疱症]
+group: genetic-rare
+depth: short
+codes:
+  icd10: [Q81.0, Q81.1, Q81.2]
+  orpha: [263676, 158665, 305, 303]
+spot: m-head-skin
+oneLiner: 固定皮膚的零件天生不牢，輕輕摩擦就起水疱和傷口
+summary: 皮膚有好幾層，靠許多蛋白質像鉚釘一樣扣在一起。這些蛋白質的基因出錯，輕微摩擦就會起水疱、破皮。它是遺傳病，不是傳染病。輕的只在手腳起水疱，不留疤；重的從出生就全身受傷，口腔和食道也會，長期可能手指黏連、營養不良，並且容易得皮膚癌。照顧以保護皮膚和換藥為主，近年國外核准了幾種幫助傷口癒合的治療，台灣還沒有。
+mechanism:
+  text: 角蛋白撐住表皮細胞，第七型膠原蛋白把表皮釘在下層的真皮上。哪一個零件壞了，皮膚就從那一層裂開，液體積在裡面成為水疱。裂得越深，越容易留疤。
+  src: [mlg-ebs, mlg-deb, gr-ebs]
+types:
+- name: 單純型（EBS）
+  text: 裂在表皮這一層裡面，通常不留疤。多數由 KRT5 或 KRT14 出錯引起，局限在手腳的最常見。
+  src: [mlg-ebs, gr-ebs]
+- name: 交界型（JEB）
+  text: 裂在表皮和真皮的交界。嚴重的從出生就有水疱，嘴巴、鼻子和呼吸道也可能受影響。
+  src: [gr-jeb]
+- name: 失養型（DEB）
+  text: COL7A1 出錯，裂得比較深，會留疤。隱性遺傳的通常較重，顯性遺傳的較輕，有些人只有指甲變形。
+  src: [mlg-deb, gr-deb]
+causes:
+- text: 不同類型的遺傳方式不同。顯性的只要一份基因出錯就會發病，隱性的要父母各給一份。先查清楚是哪個基因，才能估計下一胎的機會。
+  src: [gr-deb, mlg-ebs]
+signs:
+- text: 皮膚、口腔起水疱和破皮，指甲變形或脫落。嚴重的失養型，手指腳趾會因疤痕黏在一起，食道變窄而吞嚥困難，角膜受傷會影響視力。
+  src: [gr-deb]
+- text: 嚴重隱性失養型的病人，一生得到侵襲性鱗狀細胞皮膚癌的機會超過 90%。久久不好、會痛或結痂的傷口需要讓醫師檢查，從 10 歲起至少每年做一次。
+  src: [gr-deb]
+detection:
+- text: 醫師看水疱的樣子和家族史，再做基因檢測確定類型。基因檢測看不出來時，會取一小塊皮膚用特殊方法檢查裂在哪一層。
+  src: [gr-deb]
+numbers:
+- label: 台灣累計通報的病人
+  value: 155 人
+  asOf: 2026-10
+  src: hpa
+  basis: official
+  note: 國健署罕見疾病通報的歷年累計，其中 12 人已過世（到 2026 年 6 月）
+- label: 單純型的估計盛行率
+  value: 每 3 萬到 5 萬人 1 人
+  asOf: '2026'
+  src: mlg-ebs
+  basis: estimate
+  note: 國際估計，不是台灣的數字
+care:
+- when: 每天的皮膚照護
+  text: 穿寬鬆柔軟的衣服、墊好容易摩擦的地方。新的水疱由受過訓練的人用無菌方式放液，再蓋上不沾黏的敷料。
+  src: [gr-deb, nhs-eb]
+- when: 嚴重的類型
+  text: 需要多科一起處理感染、疼痛、搔癢、營養不良、貧血、食道狹窄和手指黏連，也要照顧心理。
+  src: [gr-deb]
+treatments:
+- kind: gene
+  title: 塗抹的基因治療 Vyjuvek
+  text: 用不能複製的疱疹病毒，把正常的 COL7A1 送進傷口，用於失養型。31 人各選兩處傷口比較，六個月時用藥的傷口 67% 完全癒合，安慰劑 22%。常見副作用是發冷和搔癢。美國和歐盟已核准，台灣未核准。
+  src: [ema-vyjuvek, label-vyjuvek, tfda]
+- kind: gene
+  title: 自體皮膚片 Zevaskyn
+  text: 取病人自己的皮膚細胞，補上 COL7A1 後養成薄片，再用手術貼回傷口。11 人、43 對傷口的試驗，六個月時癒合一半以上的有 81%，一般換藥 16%。常見副作用是手術疼痛和搔癢。因為用病毒改造細胞，仿單警告有致癌的可能，用過的人要終身追蹤。美國核准給隱性失養型，台灣未核准。
+  src: [label-zevaskyn, tfda]
+- kind: drug
+  title: 樺樹皮萃取凝膠
+  text: Filsuvez 用於失養型和交界型。223 人的試驗，45 天內指定傷口完全癒合的有 41.3%，安慰劑凝膠 28.9%；到 90 天差距縮小，已不明確。交界型只有 26 人，看不出好處。可能引起塗抹處過敏。美國和英國已使用，台灣未核准。
+  src: [label-filsuvez, nhs-eb, tfda]
+taiwan:
+- text: 它是台灣公告的罕見疾病。上面三種新治療在台灣都沒有許可證，國內有兩種外用藥的試驗。
+  src: [hpa, tfda, ct-f703eb, ct-ac203]
+research:
+- title: 台灣公司的外用藥
+  stage: phase2
+  text: 安成生技（TWi Biotechnology）的 AC-203（diacerein 藥膏）用於單純型，二／三期試驗預計 80 人，和不含藥的藥膏比較，台灣也有參加，2026 年 7 月的登錄顯示已停止收案。華安醫學的 ENERGI-F703EB 乳膏 2026 年 10 月開始二期試驗，預計在台灣收 24 位成人。兩者都還沒有核准。
+  src: [ct-ac203, ct-f703eb]
+- title: 皮膚癌切除後防止復發
+  stage: phase2
+  text: 研究隱性失養型病人切除皮膚癌後，塗 Vyjuvek 能不能減少復發。預計收 16 人，還沒有結果。
+  src: [ct-scc]
+genes:
+- symbol: COL7A1
+  text: 做出第七型膠原蛋白，像鉚釘把表皮固定在真皮上。
+  src: [mlg-deb]
+- symbol: KRT5
+  text: 和 KRT14 一起做出角蛋白，撐住表皮細胞。
+  src: [mlg-ebs]
+trials:
+  cond: '"Epidermolysis Bullosa"'
+companies: [krystal-biotech, energenesis]
+related: [squamous-cell-skin-cancer, pemphigus-pemphigoid, ehlers-danlos-syndrome]
+glossary: [gene-therapy, protein, placebo, mutation]
+plates: [gene-delivery]
+sources:
+- key: mlg-ebs
+  title: Epidermolysis bullosa simplex
+  publisher: 美國國家醫學圖書館（MedlinePlus Genetics）
+  url: https://medlineplus.gov/genetics/condition/epidermolysis-bullosa-simplex/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: mlg-deb
+  title: Dystrophic epidermolysis bullosa
+  publisher: 美國國家醫學圖書館（MedlinePlus Genetics）
+  url: https://medlineplus.gov/genetics/condition/dystrophic-epidermolysis-bullosa/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: gr-ebs
+  title: Epidermolysis Bullosa Simplex（GeneReviews）
+  publisher: 華盛頓大學 GeneReviews，美國國家醫學圖書館收錄
+  url: https://europepmc.org/article/MED/20301543
+  type: paper
+  lang: en
+  published: '2022-08-04'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。
+- key: gr-jeb
+  title: Junctional Epidermolysis Bullosa（GeneReviews）
+  publisher: 華盛頓大學 GeneReviews，美國國家醫學圖書館收錄
+  url: https://europepmc.org/article/MED/20301304
+  type: paper
+  lang: en
+  published: '2018-12-20'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。
+- key: gr-deb
+  title: Dystrophic Epidermolysis Bullosa（GeneReviews）
+  publisher: 華盛頓大學 GeneReviews，美國國家醫學圖書館收錄
+  url: https://europepmc.org/article/MED/20301481
+  type: paper
+  lang: en
+  published: '2026-08-18'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。
+- key: nhs-eb
+  title: Epidermolysis bullosa
+  publisher: 英國國民保健署（NHS）
+  url: https://www.nhs.uk/conditions/epidermolysis-bullosa/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: hpa
+  title: 115 年 10 月罕見疾病通報個案統計表
+  publisher: 衛生福利部國民健康署
+  url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531
+  type: government
+  lang: zh-TW
+  published: '2026-11-30'
+  accessed: '2026-12-25'
+  note: 個案數是 2000 年 2 月以來的累計，到 2026-10-31，沒有扣除死亡者；死亡數到 2026-06-30；數字在該頁的附件 PDF
+- key: ema-vyjuvek
+  title: Vyjuvek EPAR
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/vyjuvek
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: label-vyjuvek
+  title: openFDA：Vyjuvek（beremagene geperpavec）美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22VYJUVEK%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-10-21'
+  accessed: '2026-12-25'
+- key: label-zevaskyn
+  title: openFDA：Zevaskyn（prademagene zamikeracel）美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ZEVASKYN%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-03-19'
+  accessed: '2026-12-25'
+- key: label-filsuvez
+  title: openFDA：Filsuvez（樺樹皮三萜凝膠）美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22FILSUVEZ%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-07-24'
+  accessed: '2026-12-25'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: 查 beremagene、prademagene、birch 與適應症「水疱症」「水泡症」，沒有相關的有效許可證。
+- key: ct-ac203
+  title: ClinicalTrials.gov：diacerein 1% 藥膏用於單純型 EB（NCT06073132）
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT06073132
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: ct-f703eb
+  title: ClinicalTrials.gov：ENERGI-F703EB 乳膏用於 EB（NCT07858422）
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT07858422
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: ct-scc
+  title: ClinicalTrials.gov：COL7A1 基因治療與皮膚癌復發（NCT06731933）
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT06731933
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-32
+  checkedBy: disease-checker-gg
+  checkedOn: '2026-12-25'
+  notes: "逐句核對美歐仿單與試驗登錄；樺樹皮凝膠補上 90 天差距縮小與交界型看不出好處，Zevaskyn 改寫致癌警告與終身追蹤，更正單純型裂開的位置"

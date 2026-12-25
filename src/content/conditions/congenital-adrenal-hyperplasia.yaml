@@ -1,0 +1,222 @@
+kind: disease
+nameZh: 先天性腎上腺增生症
+nameEn: Congenital adrenal hyperplasia
+aliases: [CAH, 先天性腎上腺增殖症, 21-羥化酶缺乏症]
+group: genetic-rare
+depth: short
+codes:
+  icd10: [E25.0]
+  orpha: [418, 90794]
+spot: m-torso-adrenals
+picture: adrenals
+oneLiner: 腎上腺做不出足夠的皮質醇，卻做出太多雄性素
+summary: 腎上腺要靠幾個酵素接力做出荷爾蒙。其中一個天生不足時，皮質醇做不夠，有些人也留不住鹽分，原料則轉去做雄性素。嚴重的類型在出生後幾天到幾週就可能脫水、休克，所以台灣把它列入新生兒篩檢。每天補充缺少的荷爾蒙可以控制病情；生病或受傷時需要的量會增加，處理不及會發生腎上腺危象。
+mechanism:
+  text: 約 95% 的病人缺少 21-羥化酶。皮質醇和留住鹽分的醛固酮都要靠它。皮質醇不夠，腦下垂體就一直催腎上腺工作，腎上腺因此變大，多出來的原料變成雄性素。
+  src: [mlg-21oh, gr-21oh]
+types:
+- name: 典型失鹽型
+  text: 約占典型病人的四分之三。皮質醇和醛固酮都很少，嬰兒會從尿液流失大量鹽分。
+  src: [gr-21oh, mlg-21oh]
+- name: 典型單純型
+  text: 鹽分大致正常，主要是雄性素過多，孩子長得快、骨頭提早成熟，成年後可能比較矮。
+  src: [gr-21oh, mlg-21oh]
+- name: 非典型
+  text: 酵素只少一點，較晚才出現青春痘、多毛、月經不規則等表現，也有人完全沒有症狀。
+  src: [mlg-21oh]
+causes:
+- text: 父母各給一份出錯的 CYP21A2 才會發病，每一胎有四分之一的機會。帶一份變化的父母通常沒有症狀。
+  src: [gr-21oh]
+signs:
+- text: 失鹽型的寶寶在出生後幾天到幾週內吃不好、嘔吐、體重下降、脫水。出生前雄性素較多，典型女嬰的外生殖器外觀可能和多數女嬰不同，體內的卵巢和子宮則是一般的樣子；男嬰外觀通常沒有不同，沒有篩檢時容易漏掉。
+  src: [mlg-21oh, nichd-sx, tw-height-2022]
+- text: 發燒、嘔吐、受傷或手術時可能發生腎上腺危象，出現意識混亂、叫不太醒、心跳很快，會危及生命，要立即到急診或撥 119。
+  src: [nichd-sx, niddk-ai]
+detection:
+- text: 新生兒篩檢用腳跟血看 17-羥孕酮（17-OHP）是否偏高，再抽血確認荷爾蒙和鹽分，並驗 CYP21A2 基因。非典型的人要到兒童期或成年才會因症狀去檢查。
+  src: [gr-21oh, tw-cah-2017]
+numbers:
+- label: 典型 21-羥化酶缺乏症的發生率
+  value: 約每 1 萬 5 千名新生兒 1 人
+  asOf: '2026'
+  src: mlg-21oh
+  basis: estimate
+  note: 國際估計，各地不同
+- label: 林口長庚醫院追蹤的典型病人
+  value: 53 人，其中失鹽型 31 人
+  asOf: '2023'
+  src: tw-cah-2026
+  basis: study
+  note: 1987 到 2023 年的病人；失鹽型確診時年齡中位數 16 天，單純型 6.1 歲
+care:
+- when: 平時
+  text: 每天補充荷爾蒙，並定期看身高、骨齡和雄性素。藥太少，雄性素會升高；太多，則有類固醇的副作用，所以要一直微調。
+  src: [gr-21oh, crinecerfont-adult]
+- when: 生病、受傷或手術時
+  text: 身體需要更多皮質醇，醫療團隊會事先教家人怎麼應變，也會建議隨身帶著病名說明，讓急救人員知道。
+  src: [nichd-tx, nichd-sx]
+- when: 生殖器外觀的決定
+  text: 要不要手術、什麼時候做，由家人和有經驗的團隊討論，可以在嬰兒期，也可以等孩子大一點。心理師和社工能提供支持。如果影響到排尿，就有醫療上的需要。
+  src: [nichd-tx]
+treatments:
+- kind: hormone
+  title: 補充皮質醇
+  text: 孩子多半用 hydrocortisone，成人也可能用其他類固醇。它補足缺少的荷爾蒙，也讓腎上腺少做雄性素。
+  src: [nichd-tx, gr-21oh]
+- kind: hormone
+  title: 補充留鹽荷爾蒙
+  text: 失鹽型要加上 fludrocortisone，嬰兒常需要補鹽。台灣的 fludrocortisone 許可證，用途包含腎上腺增殖。
+  src: [gr-21oh, tfda]
+- kind: drug
+  title: crinecerfont
+  text: 口服藥，讓腦下垂體少催腎上腺，雄性素降下來，類固醇就能減量，但不能取代類固醇。182 位成人、24 週的試驗，類固醇用量減少 27.3%，安慰劑組 10.3%。常見疲倦、頭痛和頭暈；仿單警告，類固醇補得不夠時可能發生腎上腺危象。美國 2024 年 12 月核准，4 歲以上可用；台灣未核准。
+  src: [crinecerfont-adult, label-crenessity, fda-crenessity, tfda]
+taiwan:
+- text: 全國新生兒篩檢從 2006 年 7 月起包含這個病。台大醫院分析 2000 到 2015 年篩檢找到的 26 位新生兒，認為早期診斷減少了致命的腎上腺危象。篩檢仍可能漏掉少數人。
+  src: [nbs-2019, tw-cah-2017, tw-height-2022]
+research:
+- title: 直接擋住催促腎上腺的訊號
+  stage: phase3
+  text: atumelnant 是口服藥，擋在腎上腺接收催促訊號的地方。成人的三期試驗 2025 年 12 月開始，預計收 150 人，和安慰劑比較，還沒有結果。台灣沒有試驗地點。
+  src: [cah-review-2026, ct-atum-adult]
+genes:
+- symbol: CYP21A2
+  text: 做出 21-羥化酶，皮質醇和醛固酮都要靠它。
+  src: [mlg-21oh]
+trials:
+  cond: '"Congenital Adrenal Hyperplasia"'
+related: [adrenal-insufficiency, precocious-puberty, polycystic-ovary-syndrome, cushings-syndrome]
+glossary: [hormone, enzyme, screening, placebo]
+plates: [inheritance]
+sources:
+- key: mlg-21oh
+  title: 21-hydroxylase deficiency
+  publisher: 美國國家醫學圖書館（MedlinePlus Genetics）
+  url: https://medlineplus.gov/genetics/condition/21-hydroxylase-deficiency/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: gr-21oh
+  title: 21-Hydroxylase-Deficient Congenital Adrenal Hyperplasia（GeneReviews）
+  publisher: 華盛頓大學 GeneReviews，美國國家醫學圖書館收錄
+  url: https://europepmc.org/article/MED/20301350
+  type: paper
+  lang: en
+  published: '2016-02-04'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。
+- key: nichd-sx
+  title: What are the symptoms of congenital adrenal hyperplasia (CAH)?
+  publisher: 美國國家兒童健康與人類發展研究所（NICHD）
+  url: https://www.nichd.nih.gov/health/topics/cah/conditioninfo/symptoms
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: nichd-tx
+  title: What are the treatments for congenital adrenal hyperplasia (CAH)?
+  publisher: 美國國家兒童健康與人類發展研究所（NICHD）
+  url: https://www.nichd.nih.gov/health/topics/cah/conditioninfo/treatments
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: niddk-ai
+  title: Treatment for Adrenal Insufficiency & Addison's Disease
+  publisher: 美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）
+  url: https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease/treatment
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: tw-cah-2017
+  title: Clinical characteristics of Taiwanese children with congenital adrenal hyperplasia due to 21-hydroxylase deficiency detected by neonatal screening
+  publisher: Journal of the Formosan Medical Association
+  url: https://europepmc.org/article/MED/28392195
+  type: paper
+  lang: en
+  published: '2017-04-06'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: tw-cah-2026
+  title: Clinical and genetic spectrum of classic congenital adrenal hyperplasia due to CYP21A2 mutations in a Taiwanese cohort
+  publisher: Pediatrics and Neonatology
+  url: https://europepmc.org/article/MED/42680663
+  type: paper
+  lang: en
+  published: '2026-08-19'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: tw-height-2022
+  title: Adult height of children with congenital adrenal hyperplasia due to 21-hydroxylase deficiency
+  publisher: Journal of the Formosan Medical Association
+  url: https://europepmc.org/article/MED/36155706
+  type: paper
+  lang: en
+  published: '2022-09-22'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: nbs-2019
+  title: 21 項新生兒先天性代謝異常疾病篩檢項目（新聞稿附件 1）
+  publisher: 衛生福利部國民健康署
+  url: https://www.mohw.gov.tw/dl-56443-fae4021c-85ec-4a63-8b45-e7b127dfe165.html
+  type: government
+  lang: zh-TW
+  published: 2019-10
+  accessed: '2026-12-25'
+  note: PDF 的文字層是亂碼，要看圖。表列先天性腎上腺增生症自 95 年 7 月 1 日實施。
+- key: crinecerfont-adult
+  title: Phase 3 Trial of Crinecerfont in Adult Congenital Adrenal Hyperplasia
+  publisher: The New England Journal of Medicine
+  url: https://europepmc.org/article/MED/38828955
+  type: paper
+  lang: en
+  published: '2024-06-01'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: label-crenessity
+  title: Crenessity（crinecerfont）美國仿單
+  publisher: 美國國家醫學圖書館（DailyMed）
+  url: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd3a6fbd-9137-428a-ba46-df6606f07d28
+  type: regulator
+  lang: en
+  published: '2026-09-23'
+  accessed: '2026-12-25'
+- key: fda-crenessity
+  title: openFDA：Crenessity 核准紀錄（NDA218808）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:crinecerfont&limit=1
+  type: regulator
+  lang: en
+  published: '2024-12-13'
+  accessed: '2026-12-25'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: fludrocortisone（富能錠）適應症寫明「腎上腺增殖」；查不到 crinecerfont。
+- key: ct-atum-adult
+  title: ClinicalTrials.gov：atumelnant 成人三期試驗（NCT07144163）
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT07144163
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: cah-review-2026
+  title: The evolution of new approaches to the treatment of congenital adrenal hyperplasia
+  publisher: Endocrine Reviews
+  url: https://europepmc.org/article/MED/42639844
+  type: paper
+  lang: en
+  published: '2026-08-25'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-32
+  checkedBy: disease-checker-gg
+  checkedOn: '2026-12-25'
+  notes: "逐句核對 NICHD、NIDDK、台灣三篇研究、許可證與試驗登錄；外觀描述改成中性用語，急症句子和腎上腺功能不足頁一致，篩檢年份與原圖相符"

@@ -1,0 +1,224 @@
+kind: disease
+nameZh: 粒線體疾病
+nameEn: Primary mitochondrial disease
+aliases: [粒線體缺陷, 原發性粒線體疾病, MELAS 症候群, Leigh 氏症候群]
+group: genetic-rare
+depth: short
+codes:
+  icd10: [E88.40, E88.41, G31.82]
+  orpha: [98695, 550, 70474]
+spot: m-full-muscles
+picture: muscles
+oneLiner: 細胞的發電廠出錯，最耗電的腦、肌肉、心臟先受影響
+summary: 粒線體把食物變成細胞能用的能量。它的零件壞了，最耗能量的器官先撐不住，所以同一種病可能讓人肌肉無力、癲癇、聽不清楚、得糖尿病或心律不整。粒線體疾病是一大群病，有的嬰兒期就很嚴重，有的成年才慢慢出現。多數還沒有針對病因的藥，治療以控制症狀為主。少數類型近年有了第一個藥，例如影響視力的雷伯氏視神經病變，台灣 2025 年已核准口服藥。
+mechanism:
+  text: 每個細胞裡有很多粒線體，它們有自己的一小段 DNA。病人身上常常是好的和壞的混在一起，每個器官的比例不同，所以同一家人的症狀和輕重可以差很多。
+  src: [ninds-mito]
+types:
+- name: MELAS 症候群
+  text: 多在 2 到 40 歲開始，有反覆的中風樣發作、癲癇、頭痛、嘔吐、聽力變差和血中乳酸過高。約八成有 m.3243A>G 這個變化。
+  src: [gr-melas]
+- name: Leigh 氏症候群
+  text: 多在一歲以前開始，常在感染後突然退步，肌肉無力、吞嚥和呼吸困難。常常危及生命，但也有人較晚發病、進展較慢。
+  src: [mlg-leigh, gr-leigh]
+- name: 粒線體肌肉病變
+  text: 以眼皮下垂、眼球轉不動、手腳無力和一動就累為主。
+  src: [ninds-mito]
+causes:
+- text: 出錯的基因可能在粒線體自己的 DNA，也可能在細胞核。粒線體 DNA 只由媽媽傳給孩子；細胞核的基因則來自父母雙方。也有很多人家裡沒有別人生病，要做遺傳諮詢才能估計下一胎的機會。
+  src: [mlg-leigh, ninds-mito]
+signs:
+- text: 常見的有容易累、肌肉無力、眼皮下垂、癲癇、偏頭痛、走路不穩、聽力或視力變差、心律不整、糖尿病和長不高。好幾個看似無關的器官一起出問題，是重要線索。
+  src: [ninds-mito]
+- text: 突然臉歪、手腳無力、說話不清楚時，不要自己判斷是不是中風樣發作，要立刻撥 119。
+  src: [hpa-stroke, gr-melas]
+detection:
+- text: 醫師會抽血看乳酸、檢查受影響的器官，再驗粒線體 DNA 和細胞核的基因，有時需要取一小塊肌肉。基因檢測沒有找到變化，也不能完全排除。
+  src: [ninds-mito, gr-melas]
+numbers:
+- label: 台灣累計通報的粒線體缺陷病人
+  value: 452 人
+  asOf: 2026-10
+  src: hpa
+  basis: official
+  note: 國健署罕見疾病通報的歷年累計，其中 130 人已過世；MELAS 另計 152 人、Leigh 另計 36 人（死亡數到 2026 年 6 月）
+- label: 國際估計
+  value: 約每 4,000 人 1 人
+  asOf: '2026'
+  src: mlg-melas
+  basis: estimate
+  note: 所有粒線體疾病合計
+care:
+- when: 平時
+  text: 由神經、心臟、眼科、聽力、內分泌等科定期檢查，依症狀治療。在醫師指導下適度運動，可以維持體力。
+  src: [ninds-mito]
+- when: 生病或發作時
+  text: 發燒和感染可能讓病情突然變差，要及早處理。MELAS 的中風樣發作，醫院可能從靜脈給精胺酸。抗癲癇藥 valproic acid 要避開。
+  src: [gr-melas, gr-leigh]
+treatments:
+- kind: supportive
+  title: 症狀治療與輔具
+  text: 用抗癲癇藥、心臟藥和血糖控制，加上復健、助聽器或人工電子耳。輔酶 Q10、肉鹼等補充品對部分病人可能有幫助，證據不多。
+  src: [gr-melas, ninds-mito]
+- kind: drug
+  title: 兩種少見類型的第一個藥
+  text: Kygevvi 給 12 歲以前發病的 TK2 缺乏症，78 對病人和過去沒治療的人比，死亡風險少約 86%，常見腹瀉，肝指數也可能上升。elamipretide 給體重 30 公斤以上的巴氏症候群病人，美國是加速核准：12 人的試驗沒有達到主要目標，後來沒有對照組的追蹤才看到膝部力量增加，注射處常有反應。兩種都在 2025 年由美國核准，台灣未核准。
+  src: [label-kygevvi, label-forzinity, tfda]
+taiwan:
+- text: 雷伯氏視神經病變也是粒線體 DNA 出錯引起的。口服藥 idebenone 2025 年 6 月起在台灣有許可證和健保給付，限 12 歲以上，並要先通過事前審查。
+  src: [tfda, nhi-ide]
+- text: 粒線體缺陷、MELAS、Leigh 和巴氏症候群都在國健署的罕見疾病名單。高雄長庚醫院 2024 年發表了檢驗流程，先驗 8 個常見位置，再分析整段粒線體 DNA。
+  src: [hpa, tw-mito-2024]
+research:
+- title: 改善疲倦的口服藥 sonlicromanol
+  stage: phase3
+  text: 三期試驗 2026 年 4 月開始，預計收 220 位帶有 m.3243A>G 變化的病人，和安慰劑比較疲倦等症狀，主要結果預計 2029 年才有。台灣未核准，也沒有試驗地點。
+  src: [ct-khenerfin]
+- title: 避免把突變傳給孩子的粒線體捐贈
+  stage: clinical
+  text: 英國把媽媽受精卵的細胞核，移到捐贈者去掉細胞核的受精卵裡。2025 年發表時，22 位女性開始或完成療程，生下 8 個孩子，血中帶有突變的比例從驗不到到 16%。所有孩子發展正常，其中兩人曾有心律不整或癲癇，都已好轉。長期安全性還要追蹤。
+  src: [nejm-pnt, nejm-care]
+genes:
+- symbol: MT-TL1
+  text: 粒線體 DNA 上的基因，約八成 MELAS 病人的變化在這裡。
+  src: [gr-melas]
+- symbol: TK2
+  text: 細胞核裡的基因，和製造粒線體 DNA 的原料有關，壞了粒線體 DNA 會變少。
+  src: [label-kygevvi]
+trials:
+  cond: '"Mitochondrial Diseases"'
+related: [leber-optic-neuropathy, epilepsy, stroke, hearing-loss, type-2-diabetes]
+glossary: [dna, gene, mutation, accelerated-approval, placebo]
+plates: [inheritance]
+sources:
+- key: ninds-mito
+  title: Mitochondrial Disorders
+  publisher: 美國國家神經疾病與中風研究所（NINDS）
+  url: https://www.ninds.nih.gov/health-information/disorders/mitochondrial-myopathies
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: gr-melas
+  title: MELAS（GeneReviews）
+  publisher: 華盛頓大學 GeneReviews，美國國家醫學圖書館收錄
+  url: https://europepmc.org/article/MED/20301411
+  type: paper
+  lang: en
+  published: '2018-11-29'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。
+- key: gr-leigh
+  title: Mitochondrial DNA-Associated Leigh Syndrome Spectrum（GeneReviews）
+  publisher: 華盛頓大學 GeneReviews，美國國家醫學圖書館收錄
+  url: https://europepmc.org/article/MED/20301352
+  type: paper
+  lang: en
+  published: '2024-05-09'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。
+- key: mlg-melas
+  title: Mitochondrial encephalomyopathy, lactic acidosis, and stroke-like episodes
+  publisher: 美國國家醫學圖書館（MedlinePlus Genetics）
+  url: https://medlineplus.gov/genetics/condition/mitochondrial-encephalomyopathy-lactic-acidosis-and-stroke-like-episodes/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: mlg-leigh
+  title: Leigh syndrome
+  publisher: 美國國家醫學圖書館（MedlinePlus Genetics）
+  url: https://medlineplus.gov/genetics/condition/leigh-syndrome/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: hpa-stroke
+  title: 預防中風關鍵5招 辨識徵兆分秒必爭
+  publisher: 衛生福利部
+  url: https://www.mohw.gov.tw/cp-16-88307-1.html
+  type: government
+  lang: zh-TW
+  published: '2026-10-28'
+  accessed: '2026-12-25'
+- key: hpa
+  title: 115 年 10 月罕見疾病通報個案統計表
+  publisher: 衛生福利部國民健康署
+  url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531
+  type: government
+  lang: zh-TW
+  published: '2026-11-30'
+  accessed: '2026-12-25'
+  note: 個案數是 2000 年 2 月以來的累計，到 2026-10-31，沒有扣除死亡者；死亡數到 2026-06-30；數字在該頁的附件 PDF
+- key: tw-mito-2024
+  title: 'The establishment of a molecular diagnostic platform for mitochondrial diseases: From conventional to next-generation sequencing'
+  publisher: Biomedical Journal
+  url: https://europepmc.org/article/MED/39048080
+  type: paper
+  lang: en
+  published: '2024-07-22'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: label-kygevvi
+  title: openFDA：Kygevvi（doxecitine and doxribtimine）美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22KYGEVVI%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-10-16'
+  accessed: '2026-12-25'
+- key: label-forzinity
+  title: openFDA：Forzinity（elamipretide）美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22FORZINITY%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-11-06'
+  accessed: '2026-12-25'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: 查 elamipretide、doxecitine、doxribtimine，沒有許可證。
+- key: nhi-ide
+  title: 藥品給付規定 14.9.8 Idebenone（健保署 2026-11-23 版）
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: https://nhi.hematology.tw/d/14.9.8
+  type: law
+  lang: zh-TW
+  published: '2025-06-01'
+  accessed: '2026-12-25'
+- key: ct-khenerfin
+  title: ClinicalTrials.gov：KHENERFIN，sonlicromanol 三期試驗（NCT06451757）
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT06451757
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: nejm-pnt
+  title: Mitochondrial Donation and Preimplantation Genetic Testing for mtDNA Disease
+  publisher: The New England Journal of Medicine
+  url: https://europepmc.org/article/MED/40673696
+  type: paper
+  lang: en
+  published: '2025-07-16'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: nejm-care
+  title: Mitochondrial Donation in a Reproductive Care Pathway for mtDNA Disease
+  publisher: The New England Journal of Medicine
+  url: https://europepmc.org/article/MED/40689593
+  type: paper
+  lang: en
+  published: '2025-07-16'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-32
+  checkedBy: disease-checker-gg
+  checkedOn: '2026-12-25'
+  notes: "逐句核對仿單、期刊與罕病統計原檔；補上台灣已核准並給付的 idebenone（雷伯氏視神經病變），sonlicromanol 限 m.3243A>G，elamipretide 註明體重條件與追蹤沒有對照組"

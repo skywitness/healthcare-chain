@@ -1,0 +1,208 @@
+kind: disease
+nameZh: 希特林蛋白缺乏症
+nameEn: Citrin deficiency
+aliases: [希特林缺乏症, 第二型瓜胺酸血症, 新生兒肝內膽汁滯留症, NICCD, CTLN2]
+group: genetic-rare
+depth: short
+codes:
+  icd10: [E72.23]
+  orpha: [247582, 247585, 247598]
+spot: m-torso-liver
+picture: liver
+oneLiner: 肝細胞少了一扇運輸門，嬰兒會黃疸，少數人成年後血氨飆高
+summary: 希特林是肝細胞裡的運輸蛋白，和處理糖、排掉氨都有關。兩份基因都出錯時，寶寶可能黃疸不退、體重長得慢，多半在一歲前好轉。孩子長大後常偏愛蛋白質和油脂、不愛澱粉和甜食。少數人成年後會突然血氨過高、意識混亂，有生命危險。台灣已把它列入新生兒篩檢。
+mechanism:
+  text: 希特林在粒線體的膜上負責交換胺基酸。它送出來的天門冬胺酸有兩個用途，一是幫肝細胞使用和製造糖，二是把蛋白質代謝後的氨變成尿素排掉。門壞了，兩條路都不順。
+  src: [ml-slc25a13]
+types:
+- name: 新生兒期（NICCD）
+  text: 出生幾個月內黃疸、肝腫大、體重長得慢，可能低血糖。多數在一歲前改善，極少數會肝衰竭而需要換肝。
+  src: [gr-citrin]
+- name: 兒童期
+  text: 有些孩子長不好、容易累、低血糖或血脂偏高，並且明顯偏愛蛋白質和油脂。
+  src: [gr-citrin]
+- name: 成人型（CTLN2）
+  text: 多在 20 到 50 歲突然發作，血氨升高影響腦部。發作前不一定有嬰兒期的病史。
+  src: [gr-citrin]
+causes:
+- text: 父母各給一份出錯的 SLC25A13 才會發病。父母都是帶因者時，每一胎有四分之一的機會兩份都出錯。兄弟姊妹沒有症狀也值得檢查，可以提早調整飲食。
+  src: [gr-citrin]
+signs:
+- text: 成人發作時會躁動、行為怪異、手抖、記不住事、分不清時間地點，嚴重時抽搐或昏迷。喝酒、吃太多糖、某些藥物、感染或手術都可能引發。
+  src: [gr-citrin, mlc-citrullinemia]
+- text: 突然意識混亂是急症，要立刻到急診或撥 119，也要讓醫療人員知道病名，因為葡萄糖、果糖或甘油點滴可能造成腦水腫。
+  src: [nhs-confusion, gr-citrin]
+detection:
+- text: 新生兒篩檢看血中的瓜胺酸，但有些寶寶數值接近正常，會漏掉。台灣有篩檢中心從 2018 年起，再加驗 11 個常見的基因變化。確診要靠抽血，加上兩份基因都有致病變化。
+  src: [tw-nbs-2022, gr-citrin]
+numbers:
+- label: 台灣新生兒篩檢的發現率
+  value: 約每 1 萬 8 千人有 1 人
+  asOf: '2022'
+  src: tw-nbs-2022
+  basis: study
+  note: 一個篩檢中心加驗基因後，198,071 名新生兒找到 11 人
+- label: 台灣累計通報的瓜胺酸血症病人
+  value: 174 人
+  asOf: 2026-10
+  src: hpa
+  basis: official
+  note: 國健署罕見疾病通報的歷年累計，包含已過世的 4 人（死亡數到 2026 年 6 月）；沒有分開第一型和第二型
+care:
+- when: 嬰兒期
+  text: 改用不含乳糖、添加中鏈脂肪的配方奶，並補充脂溶性維生素。
+  src: [gr-citrin]
+- when: 兒童與成人
+  text: 飲食以高蛋白、高脂肪、低碳水化合物為主，不喝酒，並定期抽血看血氨和瓜胺酸。低蛋白、多澱粉的飲食不適合這個病。
+  src: [gr-citrin]
+treatments:
+- kind: lifestyle
+  title: 飲食治療
+  text: 目前最重要的治療。日本回顧 128 位成年病人，嬰兒期就發病並治療的人，長期狀況大多不錯；青少年或成年才發病的人，症狀常持續或變重。
+  src: [gr-citrin, japan-adult-2025]
+- kind: drug
+  title: 降低血氨的輔助治療
+  text: 精胺酸可以降低血氨，丙酮酸鈉和中鏈脂肪可能減少發作，延後換肝的時間。
+  src: [gr-citrin]
+- kind: transplant
+  title: 肝臟移植
+  text: 用在反覆發作的成人型。換肝後不再發生高血氨危象，代謝問題獲得矯正，飲食偏好也會消失。
+  src: [gr-citrin]
+taiwan:
+- text: 2019 年 10 月起，國健署把第二型瓜胺酸血症列入新生兒篩檢項目。兩項研究分別估計，台灣每 28 人或每 39 人有 1 人是帶因者，最常見的變化是 c.851_854del。
+  src: [nbs-2019, tw-hrm-2010, tw-wgs-2023]
+research:
+- title: 換一條路清除氨
+  stage: phase1
+  text: KRRO-121 用 RNA 編輯讓肝臟的另一個酵素更穩定，幫忙清除氨，不修補希特林本身。2026 年 10 月，公司宣布第一組健康受試者已用藥，病人預計 2027 年上半年加入，登錄的對象包含希特林缺乏。台灣未核准。
+  src: [korro-2026, ct-krro]
+- title: 找出能反映病情的指標
+  stage: clinical
+  text: 目前缺少能看出控制得好不好的血液指標。2026 年一項 29 名病童的研究發現，肝臟分泌的 FGF21 明顯偏高，而且和血脂、瓜胺酸有關；能不能用來追蹤治療，還要更長期的研究。
+  src: [fgf21-2026]
+genes:
+- symbol: SLC25A13
+  text: 做出希特林的基因，嬰兒、兒童和成人三種表現都來自它。
+  src: [ml-slc25a13]
+trials:
+  cond: '"Citrin Deficiency"'
+related: [neonatal-jaundice, fatty-liver-disease, cirrhosis, wilson-disease, phenylketonuria]
+glossary: [protein, gene, mutation, screening, rna]
+plates: [inheritance]
+sources:
+- key: ml-slc25a13
+  title: SLC25A13 gene
+  publisher: 美國國家醫學圖書館（MedlinePlus Genetics）
+  url: https://medlineplus.gov/genetics/gene/slc25a13/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: mlc-citrullinemia
+  title: Citrullinemia
+  publisher: 美國國家醫學圖書館（MedlinePlus Genetics）
+  url: https://medlineplus.gov/genetics/condition/citrullinemia/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: gr-citrin
+  title: Citrin Deficiency（GeneReviews）
+  publisher: 華盛頓大學 GeneReviews，美國國家醫學圖書館收錄
+  url: https://europepmc.org/article/MED/20301360
+  type: paper
+  lang: en
+  published: '2025-03-20'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取章節摘要；日期是章節最近的更新日。
+- key: japan-adult-2025
+  title: 'The status of adult patients with citrin deficiency in Japan: A report from the nation-wide study'
+  publisher: Molecular Genetics and Metabolism
+  url: https://europepmc.org/article/MED/40840052
+  type: paper
+  lang: en
+  published: '2025-08-14'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: nhs-confusion
+  title: Sudden confusion (delirium)
+  publisher: 英國國民保健署（NHS）
+  url: https://www.nhs.uk/symptoms/confusion/
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+  note: 英國的急救電話是 999，內文改寫成台灣的 119。
+- key: tw-nbs-2022
+  title: Improved diagnosis of citrin deficiency by newborn screening using a molecular second-tier test
+  publisher: Molecular Genetics and Metabolism
+  url: https://europepmc.org/article/MED/35798653
+  type: paper
+  lang: en
+  published: '2022-06-29'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: tw-hrm-2010
+  title: High resolution melting analysis for the detection of SLC25A13 gene mutations in Taiwan
+  publisher: Clinica Chimica Acta
+  url: https://europepmc.org/article/MED/21134364
+  type: paper
+  lang: en
+  published: '2010-12-03'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要。
+- key: tw-wgs-2023
+  title: Complete genomic profiles of 1496 Taiwanese reveal curated medical insights
+  publisher: Journal of Advanced Research（Europe PMC 全文）
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11675050/fullTextXML
+  type: paper
+  lang: en
+  published: '2023-12-29'
+  accessed: '2026-12-25'
+- key: nbs-2019
+  title: 21 項新生兒先天性代謝異常疾病篩檢項目（新聞稿附件 1）
+  publisher: 衛生福利部國民健康署
+  url: https://www.mohw.gov.tw/dl-56443-fae4021c-85ec-4a63-8b45-e7b127dfe165.html
+  type: government
+  lang: zh-TW
+  published: 2019-10
+  accessed: '2026-12-25'
+  note: PDF 的文字層是亂碼，要看圖。表列第二型瓜胺酸血症（CIT II）自 108 年 10 月 1 日實施。新聞稿：https://mohw.gov.tw/cp-2704-49488-1.html
+- key: hpa
+  title: 115 年 10 月罕見疾病通報個案統計表
+  publisher: 衛生福利部國民健康署
+  url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531
+  type: government
+  lang: zh-TW
+  published: '2026-11-30'
+  accessed: '2026-12-25'
+  note: 個案數是 2000 年 2 月以來的累計，到 2026-10-31，沒有扣除死亡者；死亡數到 2026-06-30；數字在該頁的附件 PDF
+- key: korro-2026
+  title: Korro Announces First Cohort Dosed in Phase 1/2 Clinical Trial (ANCHOR) for KRRO-121
+  publisher: Korro Bio（新聞稿，刊於 Finviz）
+  url: https://finviz.com/news/398871/korro-announces-first-cohort-dosed-in-phase-12-clinical-trial-anchor-for-krro-121
+  type: press-release
+  lang: en
+  published: '2026-10-05'
+  accessed: '2026-12-25'
+- key: ct-krro
+  title: ClinicalTrials.gov：KRRO-121 用於健康受試者與尿素循環障礙病人（NCT07773246）
+  publisher: 美國國家醫學圖書館（ClinicalTrials.gov）
+  url: https://clinicaltrials.gov/study/NCT07773246
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: fgf21-2026
+  title: FGF21 elevation is a biomarker of citrin deficiency and its metabolic dysregulation in pediatric patients
+  publisher: Molecular Genetics and Metabolism
+  url: https://europepmc.org/article/MED/42771915
+  type: paper
+  lang: en
+  published: '2026-09-18'
+  accessed: '2026-12-25'
+  note: 透過 Europe PMC 官方 API 讀取摘要；2026-10-05 有一則更正啟事。
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-32
+  checkedBy: disease-checker-gg
+  checkedOn: '2026-12-25'
+  notes: "逐句核對摘要、罕見疾病統計表原檔（174 人）與 21 項篩檢原圖；急症與點滴風險和來源相符，補上死亡數"
