@@ -1,71 +1,79 @@
 ---
 /**
- * 專利時間線: years counted from the patent application. The approval year (12) is an example; the legal periods come
- * from src/content/policy/patents.yaml. Bars are positioned with --a (start) and --z (end) in years.
+ * 一顆藥的專利一生: a landscape cut open at the front. Left to right is time, the height of the land behind the gate is the price.
+ * One 3D scene sculpted in scripts/illustrations/shapes/patent-land.mjs: one block in the rock = one year, the terraces behind the
+ * cliff stand at the price levels the FDA measured, one coin on the barge = 200 million US dollars of Humira sales.
+ * The SVG here marks the years of the current step.
  */
+import type { ImageMetadata } from 'astro';
+import Stage, { type StageLabel } from '../Stage.astro';
+
 interface Props {
   height?: 'normal' | 'hero' | undefined;
 }
-const END = 28, OK = 12;
-const rows = [
-  { on: '1 2', name: '研發與審查', bars: [{ a: 0, z: OK, hue: 'clinical-cro', text: '試驗與審查，還不能賣' }] },
-  { on: '1 3', name: '專利', bars: [{ a: 0, z: 20, hue: 'research-tools', text: '專利 20 年' }, { a: 20, z: 25, hue: 'research-tools', text: '延長，最多 5 年', short: '延長', dash: true }] },
-  { on: '4', name: '資料保護：台灣', bars: [{ a: OK, z: OK + 5, hue: 'cdmo', text: '5 年' }] },
-  { on: '4', name: '資料保護：美國化學藥', bars: [{ a: OK, z: OK + 5, hue: 'medical-devices', text: '5 年' }] },
-  { on: '4', name: '資料保護：美國生物藥', bars: [{ a: OK, z: OK + 12, hue: 'diagnostics-imaging', text: '12 年' }] },
-  { on: '5', name: '誰在賣', bars: [{ a: OK, z: 25, hue: 'pharma', text: '只有原廠' }, { a: 25, z: END, hue: 'generics-biosimilars', text: '學名藥', short: '別家' }] },
+const pics = import.meta.glob<{ default: ImageMetadata }>('../../../assets/anatomy/pt-*.avif', { eager: true });
+const photo = (id: string, [x, y, w, h]: readonly number[], cls = '') =>
+  (['light', 'dark'] as const).map((t) => `<image href="${pics[`../../../assets/anatomy/${id}-${t}.avif`]!.default.src}" x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="none" class="only-${t} ${cls}"/>`).join('');
+const tile = (n: number, id: string, r: readonly number[]) => photo(id, r, `pt__t pt__t${n}`);
+const X = (year: number) => 50 + 28.6 * year;
+const scene = photo('pt-whole', [0, -150, 1200, 1050]) + tile(1, 'pt-file', [0, 320, 350, 290]) + tile(2, 'pt-climb', [0, 215, 640, 440]) + tile(3, 'pt-extend', [470, 180, 660, 440]) + tile(4, 'pt-data', [355, 190, 510, 380]) + tile(5, 'pt-cliff', [655, 215, 545, 365]) + tile(6, 'pt-example', [875, 310, 325, 270]);
+const ring = (t0: number, n: number, y: number, show: string) => `<rect x="${X(t0) - 3}" y="${y - 16}" width="${n * 28.6 + 6}" height="36" rx="7" class="pt__ring" data-show="${show}"/>`;
+const marks = `
+<g data-show="2">${Array.from({ length: 12 }, (_, i) => `<path d="M${X(i) + 5} ${585}L${X(i) + 24} ${563}" class="pt__used"/>`).join('')}</g>
+${ring(0, 1, 572, '1')}${ring(12, 8, 572, '2')}${ring(20, 5, 572, '3')}${ring(12, 5, 392, '4')}${ring(12, 12, 436, '4')}
+<g data-show="3"><path d="M${X(20)} 336V556" class="pt__ghost"/><path d="M${X(20) + 8} 500H${X(25) - 12}" class="pt__go"/><path d="M${X(25) - 24} 491L${X(25) - 10} 500L${X(25) - 24} 509" class="pt__go"/></g>
+<path d="M${X(12)} 336V556" class="pt__ghost" data-show="4"/>`;
+const labels: StageLabel[] = [
+  { at: [96, 392], to: [80, 500], t: '申請專利', s: '時鐘開始走', side: 't', look: 'chip', show: '0', narrow: '0', atNarrow: [136, 330] },
+  { at: [330, 210], to: [416, 262], t: '核准上市', side: 't', look: 'chip', show: '0', narrow: '0', atNarrow: [330, 190] },
+  { at: [600, 176], to: [600, 250], t: '只有原廠能賣', side: 't', look: 'chip', show: '0', narrow: '' },
+  { at: [860, 176], to: [772, 330], t: '專利懸崖', side: 't', look: 'chip', show: '0', narrow: '0', atNarrow: [600, 130] },
+  { at: [1010, 300], to: [900, 440], t: '學名藥進場，藥價往下走', side: 't', look: 'chip', show: '0', w: 9, narrow: '0', atNarrow: [784, 250] },
+  { at: [X(0), 606], t: '第 0 年', side: 'b', show: '0 2', narrow: '0 2' },
+  { at: [X(12), 606], t: '第 12 年', side: 'b', show: '0 2', narrow: '0 2' },
+  { at: [X(20), 606], t: '第 20 年', side: 'b', show: '0 3', narrow: '0 3' },
+  { at: [X(25), 606], t: '第 25 年', side: 'b', show: '0 3', narrow: '3' },
+  { at: [196, 440], to: [102, 478], t: '專利局收件', s: '從這一天起算 20 年', side: 'c', look: 'chip', show: '1', w: 10, narrow: '1', atNarrow: [150, 398] },
+  { at: [226, 540], to: [82, 570], t: '一格是一年', side: 'c', look: 'chip', show: '1', narrow: '1', atNarrow: [190, 534] },
+  { at: [290, 470], to: [300, 424], t: '找分子、做試驗、送審', s: '這段時間還不能賣', side: 'b', look: 'chip', show: '2', w: 13, narrow: '2', atNarrow: [270, 470] },
+  { at: [150, 330], to: [250, 372], t: '一期、二期、三期試驗', side: 'c', look: 'chip', show: '2', w: 13, narrow: '' },
+  { at: [500, 520], to: [500, 556], t: '20 年只剩 8 年', side: 't', look: 'chip', show: '2', narrow: '' },
+  { at: [560, 440], to: [X(20), 480], t: '原本到這裡為止', side: 'c', look: 'chip', show: '3', narrow: '3', atNarrow: [596, 372] },
+  { at: [862, 540], to: [766, 572], t: '補回一部分時間', s: '最多 5 年', side: 'c', look: 'chip', show: '3', w: 10, narrow: '3', atNarrow: [838, 516] },
+  { at: [600, 392], to: [540, 393], t: '新成分化學藥：5 年', s: '台灣與美國', side: 'r', look: 'chip', show: '4', w: 12, narrow: '4', atNarrow: [548, 384] },
+  { at: [620, 474], to: [620, 453], t: '美國的生物藥：12 年', side: 'c', look: 'chip', show: '4', w: 13, narrow: '4', atNarrow: [560, 466] },
+  { at: [440, 316], to: [X(12), 344], t: '從核准那天起算', side: 'c', look: 'chip', show: '4', narrow: '4', atNarrow: [470, 330] },
+  { at: [726, 296], to: [760, 334], t: '原廠原本的價錢', s: '當成 100%', side: 't', look: 'chip', show: '5', narrow: '5', atNarrow: [752, 290] },
+  { at: [856, 372], to: [796, 412], t: '1 家：61%', side: 'r', look: 'chip', show: '5', narrow: '5', atNarrow: [842, 330] },
+  { at: [906, 408], to: [842, 436], t: '2 家：46%', side: 'r', look: 'chip', show: '5', narrow: '5', atNarrow: [884, 366] },
+  { at: [822, 470], to: [872, 484], t: '4 家：21%', side: 'l', look: 'chip', show: '5', narrow: '5', atNarrow: [822, 474] },
+  { at: [884, 536], to: [924, 508], t: '6 家以上：不到 5%', side: 'l', look: 'chip', show: '5', w: 14, narrow: '5', atNarrow: [884, 540] },
+  { at: [1040, 356], to: [1070, 376], t: '2022 年', s: '186 億美元', side: 'c', look: 'chip', show: '6', narrow: '6', atNarrow: [1030, 350] },
+  { at: [1118, 404], to: [1111, 412], t: '2023', s: '122 億', side: 't', look: 'chip', show: '6', narrow: '' },
+  { at: [1150, 446], to: [1142, 452], t: '2024', s: '71 億', side: 't', look: 'chip', show: '6', narrow: '' },
+  { at: [1174, 482], t: '2025', s: '31 億', side: 't', look: 'chip', show: '6', narrow: '6', atNarrow: [1172, 482] },
 ];
-const ticks = [0, 5, 10, 15, 20, 25];
 ---
 
-<div class="pt" style={`--end: ${END}`}>
-  <div class="pt__grid">
-    <p class="pt__mark" data-on="1 2 3 4 5" style={`--a: ${OK}`}><b>核准上市</b><span>假設在第 {OK} 年</span></p>
-    <dl class="pt__rows">
-      {
-        rows.map((x) => (
-          <div data-on={x.on}>
-            <dt>{x.name}</dt>
-            <dd>
-              {x.bars.map((b) => (
-                <span class:list={['pt__bar', { pt__dash: 'dash' in b && b.dash }]} style={`--a: ${b.a}; --z: ${b.z}; --k: var(--hue-${b.hue})`}><span class:list={['short' in b && b.short && 'pt__long']}>{b.text}</span>{'short' in b && b.short && <span class="pt__short" aria-hidden="true">{b.short}</span>}</span>
-              ))}
-            </dd>
-          </div>
-        ))
-      }
-    </dl>
-    <ol class="pt__axis" aria-hidden="true">
-      {ticks.map((t) => <li style={`--a: ${t}`}>{t === 0 ? '申請專利' : `${t} 年`}</li>)}
-    </ol>
-  </div>
-  <p class="pt__note">這是簡化的例子。每種藥花的時間不同，也常有好幾件專利；延長與資料保護都有條件。</p>
-</div>
+<Stage
+  id="patent-timeline"
+  cams={[[0, 0, 1200], [0, 412, 345], [6, 284, 612], [478, 264, 640], [362, 212, 495], [662, 246, 538], [862, 332, 338]]}
+  camsNarrow={[[0, -150, 850], [0, 330, 262], [0, 218, 432], [500, 206, 430], [366, 206, 350], [690, 228, 340], [944, 318, 252]]}
+  labels={labels}
+>
+  <Fragment set:html={scene + marks} />
+</Stage>
 
 <style is:inline>
-  .pt { padding: clamp(0.9rem, 2.6cqi, 2rem); }
-  .pt__grid { --w: 11.5rem; position: relative; padding-block-start: 3.4rem; }
-  .pt__mark { position: absolute; z-index: 1; inset-block: 0 2rem; inset-inline-start: calc(var(--w) + (100% - var(--w)) * var(--a) / var(--end)); margin: 0; padding-inline-start: 0.6rem; border-inline-start: 3px solid var(--art-glow); font-size: var(--fs-s); line-height: 1.45; pointer-events: none; }
-  .pt__mark span { display: block; color: var(--c-fg-muted); }
-  .pt__rows { display: grid; gap: 0.45rem; margin: 0; }
-  .pt__rows > div { display: grid; grid-template-columns: var(--w) minmax(0, 1fr); align-items: center; }
-  .pt__rows dt { padding-inline-end: 0.8rem; font-size: var(--fs-s); font-weight: var(--fw-semibold); line-height: 1.4; }
-  .pt__rows dd { position: relative; block-size: 2.7rem; margin: 0; }
-  .pt__bar { position: absolute; inset-block: 0; inset-inline-start: calc(100% * var(--a) / var(--end)); inline-size: calc(100% * (var(--z) - var(--a)) / var(--end)); display: flex; align-items: center; justify-content: center; overflow: hidden; padding-inline: 0.3rem; border-radius: 0.4rem; background: color-mix(in oklab, var(--k) 34%, var(--room-base)); font-size: var(--fs-s); line-height: 1.25; text-align: center; }
-  .pt__short { display: none; }
-  .pt__dash { border: 2px dashed color-mix(in oklab, var(--k) 70%, var(--art-ink)); background: color-mix(in oklab, var(--k) 12%, var(--room-base)); }
-  .pt__axis { position: relative; block-size: 2rem; margin: 0.6rem 0 0 var(--w); padding: 0; list-style: none; border-block-start: 3px solid var(--c-border-strong); }
-  .pt__axis li { position: absolute; inset-inline-start: calc(100% * var(--a) / var(--end)); padding-block-start: 0.35rem; translate: -50% 0; font-size: var(--fs-xs); color: var(--c-fg-muted); white-space: nowrap; }
-  .pt__axis li:first-child { translate: 0 0; }
-  .pt__note { margin: 0.8rem 0 0; font-size: var(--fs-s); color: var(--c-fg-muted); }
-  @container plate (max-width: 40rem) {
-    .pt__grid { --w: 0rem; }
-    .pt__rows > div { grid-template-columns: 1fr; }
-    .pt__rows dt { position: relative; z-index: 2; inline-size: fit-content; background: var(--plate-bg); }
-    .pt__bar { font-size: 0.8rem; }
-    .pt__axis li { font-size: 0.75rem; }
-    .pt__axis li:nth-child(2) { display: none; }
-    .pt__short { display: inline; }
-    .pt__long { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); }
+  .stage--patent-timeline { background: var(--plate-bg); }
+  .pt__t { opacity: 0; visibility: hidden; transition: opacity 0.5s ease, visibility 0.5s; }
+  bm-plate[data-step='1'] .pt__t1, bm-plate[data-step='2'] .pt__t2, bm-plate[data-step='3'] .pt__t3, bm-plate[data-step='4'] .pt__t4, bm-plate[data-step='5'] .pt__t5, bm-plate[data-step='6'] .pt__t6 { opacity: 1; visibility: visible; }
+  .pt__ring { fill: color-mix(in oklab, var(--art-glow) 12%, transparent); stroke: var(--art-glow); stroke-width: 3.5; }
+  .pt__used { fill: none; stroke: var(--c-bg); stroke-width: 3.5; stroke-linecap: round; opacity: 0.85; }
+  .pt__ghost { fill: none; stroke: var(--c-fg); stroke-width: 2; stroke-dasharray: 7 6; opacity: 0.8; }
+  .pt__go { fill: none; stroke: var(--art-glow); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+  @media (prefers-reduced-motion: no-preference) {
+    .pt__ring { animation: pt-ring 2.4s ease-in-out infinite; }
   }
+  @keyframes pt-ring { 50% { stroke-opacity: 0.45; } }
 </style>

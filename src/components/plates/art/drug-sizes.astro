@@ -1,83 +1,84 @@
 ---
 /**
- * 藥物種類大小比較: a ruler with a logarithmic scale from 0.1 nm to 100 µm. Every drug type stands at its typical size;
- * the drawings themselves are icons, not to scale (said in the caption).
+ * 藥有多大: medicines arriving at one cell surface, everything at the same scale of 7 drawing units per nanometre. The solid
+ * things are one 3D scene (scripts/illustrations/shapes/drugsizes.mjs, real coordinates for every protein), photographed as a
+ * whole and once more per step. The last step changes the scale to 56 units per micrometre: the whole first scene shrinks into
+ * the dot that the nanoparticle becomes next to a T cell.
  */
+import type { ImageMetadata } from 'astro';
+import Stage, { type StageLabel } from '../Stage.astro';
+
 interface Props {
   height?: 'normal' | 'hero' | undefined;
 }
-const items = [
-  { on: '1', name: '小分子', eg: '阿斯匹靈', size: '不到 1 奈米', nm: 0.7, hue: 'clinical-cro' },
-  { on: '1', name: '胜肽', eg: '司美格魯肽', size: '約 4–5 奈米', nm: 4.5, hue: 'api-materials' },
-  { on: '2', name: '抗體', eg: 'pembrolizumab', size: '約 10–15 奈米', nm: 12, hue: 'biotech' },
-  { on: '3', name: '病毒載體', eg: 'AAV 基因治療', size: '約 25 奈米', nm: 25, hue: 'medical-devices' },
-  { on: '3', name: '脂質奈米粒', eg: 'mRNA 疫苗', size: '約 80–100 奈米', nm: 90, hue: 'payers' },
-  { on: '4', name: '細胞', eg: 'CAR-T', size: '約 10 微米', nm: 10000, hue: 'pharma' },
+const pics = import.meta.glob<{ default: ImageMetadata }>('../../../assets/anatomy/ds-*.avif', { eager: true });
+/** a photograph of the scene on its own rectangle of the drawing */
+const photo = (id: string, [x, y, w, h]: readonly number[], cls = '') =>
+  (['light', 'dark'] as const).map((t) => `<image href="${pics[`../../../assets/anatomy/${id}-${t}.avif`]!.default.src}" x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="none" class="only-${t} ${cls}"/>`).join('');
+const K = 7; // drawing units per nm
+const rings = [[52, 470], [106, 470], [98, 500], [92, 410], [146, 388], [44, 326], [130, 326]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="9" class="ds__ring"/>`).join('');
+const ruler = `<g class="ds__ruler" data-show="0"><rect x="26" y="612" width="${20 * K + 28}" height="46" rx="10" class="ds__plate"/><path d="M40 646h${20 * K}M40 639v14M${40 + 10 * K} 642v8M${40 + 20 * K} 639v14"/></g>`;
+const cellRuler = `<g class="ds__ruler"><rect x="26" y="612" width="196" height="46" rx="10" class="ds__plate"/><path d="M40 646h168M40 639v14M${40 + 56} 642v8M${40 + 112} 642v8M208 639v14"/></g>`;
+const nano = `<g class="ds__nano"><path d="M0 -130H1200V770H0Z" class="ds__plasma"/><path d="M0 580H700C760 600 800 660 870 690C960 720 1060 716 1200 660V770H0Z" class="ds__cyt"/>
+${photo('ds-all', [0, -130, 1200, 900])}${photo('ds-small', [56, 404, 210, 160], 'ds__t ds__t1')}${photo('ds-antibody', [190, 325, 390, 235], 'ds__t ds__t2')}${photo('ds-carrier', [396, 0, 804, 675], 'ds__t ds__t3')}<g data-show="0">${rings}</g>${ruler}</g>`;
+const cell = `<g class="ds__cell"><rect width="1200" height="675" class="ds__blood"/>${photo('ds-cell', [0, 0, 1200, 675])}${cellRuler}<circle cx="962" cy="372" r="13" class="ds__ring ds__ring--big"/><circle cx="962" cy="372" r="13" class="ds__ring ds__ring--big pulse"/></g>`;
+const C = 'chip' as const;
+const labels: StageLabel[] = [
+  // overview
+  { at: [22, 548], to: [52, 479], t: '小分子', s: '阿斯匹靈，不到 1 奈米', side: 'r', look: C, show: '0', w: 14, narrow: '' },
+  { at: [236, 520], to: [168, 480], t: '胜肽', s: '司美格魯肽，4–5 奈米', side: 'r', look: C, show: '0', w: 14, atNarrow: [112, 600] },
+  { at: [250, 50], to: [318, 172], t: '抗體', s: '約 10–15 奈米', side: 'c', look: C, show: '0', w: 9, atNarrow: [262, -64] },
+  { at: [566, 520], to: [566, 440], t: '病毒載體', s: 'AAV，約 25 奈米', side: 'c', look: C, show: '0', w: 11, atNarrow: [700, 650] },
+  { at: [1010, 104], t: '脂質奈米粒', s: '約 80–100 奈米', side: 'c', look: C, show: '0', w: 9, atNarrow: [830, -64] },
+  { at: [110, 626], t: '20 奈米', side: 'c', show: '0', narrow: '' },
+  // small molecule and peptide
+  { at: [92, 519], to: [106, 475], t: '阿斯匹靈', s: '小分子，只有 21 個原子', side: 'r', look: C, show: '1', w: 14, atNarrow: [96, 538] },
+  { at: [160, 456], to: [168, 469], t: '司美格魯肽', s: '胜肽，31 個胺基酸', side: 'c', look: C, show: '1', w: 12, atNarrow: [142, 446] },
+  { at: [221, 456], to: [214, 476], t: 'GLP-1 受體', s: '抓住了一個', side: 'c', look: C, show: '1', w: 8, atNarrow: [192, 538] },
+  // antibody
+  { at: [462, 462], to: [386, 462], t: '抗體 pembrolizumab', s: '四條蛋白質鏈，上萬個原子', side: 'r', look: C, show: '2', w: 13, atNarrow: [362, 392] },
+  { at: [300, 512], to: [342, 506], t: 'PD-1', s: '它認的靶點', side: 'l', look: C, show: '2', w: 9, atNarrow: [330, 532] },
+  { at: [262, 420], to: [228, 432], t: '司美格魯肽', s: '同一個比例', side: 'r', look: C, show: '2', w: 8, narrow: '' },
+  // carriers
+  { at: [420, 330], to: [452, 262], t: 'AAV 病毒載體', s: '剖開來，裡面是單股 DNA', side: 'r', look: C, show: '3', w: 13, atNarrow: [424, 350] },
+  { at: [880, 74], to: [905, 118], t: 'mRNA', s: '藏在脂質圍成的水道裡', side: 'c', look: C, show: '3', w: 13, atNarrow: [900, 90] },
+  { at: [720, 452], to: [742, 402], t: '脂質', s: '保護 mRNA，幫它進到細胞裡', side: 'c', look: C, show: '3', w: 15, atNarrow: [730, 610] },
+  // T cell
+  { at: [560, 330], t: '一顆 T 細胞', s: '活化後約 10 微米', side: 'c', look: C, show: '4', w: 11 },
+  { at: [1010, 476], to: [966, 386], t: '剛才的脂質奈米粒', s: '只剩這一個小點', side: 'b', look: C, show: '4', w: 12, atNarrow: [862, 520] },
+  { at: [136, 110], t: '紅血球', side: 'c', look: C, show: '4', w: 5, narrow: '' },
+  { at: [124, 626], t: '3 微米', side: 'c', show: '4', narrow: '' },
 ];
-const LO = -1, HI = 5; // 0.1 nm … 100 µm
-const pos = (nm: number) => ((Math.log10(nm) - LO) / (HI - LO)) * 100;
-const ticks = [
-  [0.1, '0.1 奈米'], [1, '1 奈米'], [10, '10 奈米'], [100, '100 奈米'], [1000, '1 微米'], [10000, '10 微米'], [100000, '100 微米'],
-] as const;
-const ICON: Record<string, string> = {
-  小分子: '<path d="M30 12l14 8v16l-14 8l-14 -8v-16z" class="a"/><path d="M30 19l8 4.500v9l-8 4.500l-8 -4.500v-9z" class="p"/><path d="M44 36l9 5" class="sn"/><circle cx="54" cy="42" r="5" class="d"/>',
-  胜肽: Array.from({ length: 9 }, (_, i) => `<circle cx="${8 + i * 5.6}" cy="${(30 + Math.sin(i * 1.1) * 11).toFixed(1)}" r="5" class="${['a', 'b', 'd'][i % 3]}"/>`).join(''),
-  抗體: '<path d="M30 56v-24M30 32l-15 -20M30 32l15 -20" class="ab"/><path d="M8 20l11 -9M52 20l-11 -9" class="ab ab2"/>',
-  病毒載體: '<path d="M30 6l21 12v24l-21 12l-21 -12v-24z" class="a"/><path d="M30 6v48M9 18l42 24M51 18l-42 24" class="sp"/><path d="M23 24c5 4 9 -4 14 0s-9 8 -14 12s9 4 14 0" class="sg"/>',
-  脂質奈米粒: Array.from({ length: 18 }, (_, i) => { const t = (i / 18) * Math.PI * 2; return `<circle cx="${(30 + Math.cos(t) * 21).toFixed(1)}" cy="${(30 + Math.sin(t) * 21).toFixed(1)}" r="4" class="${i % 2 ? 'a' : 'b'}"/>`; }).join('') + '<path d="M18 26c4 -6 8 6 12 0s8 6 12 0M18 36c4 -6 8 6 12 0s8 6 12 0" class="sn"/>',
-  細胞: '<circle cx="30" cy="30" r="24" class="b"/><circle cx="33" cy="28" r="12" class="a"/><circle cx="36" cy="26" r="4" class="d"/><path d="M30 6v-5M47 13l4 -4M54 30h5M47 47l4 4M30 54v5M13 47l-4 4M6 30h-5M13 13l-4 -4" class="sa"/>',
-};
 ---
 
-<div class="ds">
-  <ol class="ds__items">
-    {
-      items.map((it) => (
-        <li data-on={it.on} style={`--k: var(--hue-${it.hue}); --x: ${pos(it.nm).toFixed(2)}`}>
-          <svg class="art" viewBox="0 0 60 60" aria-hidden="true" focusable="false" style={`--k: var(--hue-${it.hue})`} set:html={ICON[it.name]} />
-          <p>
-            <b>{it.name}</b>
-            <span>{it.eg}</span>
-            <span class="ds__size">{it.size}</span>
-          </p>
-          <i aria-hidden="true" />
-        </li>
-      ))
-    }
-  </ol>
-  <ol class="ds__scale" aria-hidden="true">
-    {ticks.map(([nm, label]) => <li style={`--x: ${pos(nm).toFixed(2)}`}>{label}</li>)}
-  </ol>
-  <p class="ds__note">尺標每一格放大 10 倍。胜肽量的是接上受體時的長度，其他是直徑或寬度。圖示只表示種類，沒有按比例畫。</p>
-</div>
+<Stage
+  id="drug-sizes"
+  cams={[[0, 0, 1200], [84, 446, 156], [206, 336, 360], [396, 32, 804], [0, 0, 1200]]}
+  camsNarrow={[[96, -128, 894], [92, 430, 126], [264, 366, 186], [412, 16, 650], [336, 6, 668]]}
+  labels={labels}
+>
+  <Fragment set:html={cell + nano} />
+</Stage>
 
 <style is:inline>
-  .ds { padding: clamp(0.9rem, 2.6cqi, 2rem); }
-  .ds__items, .ds__scale { margin: 0; padding: 0; list-style: none; }
-  .ds .ab { stroke: var(--ka); stroke-width: 8; fill: none; stroke-linecap: round; }
-  .ds .ab2 { stroke: var(--kd); stroke-width: 6; }
-  .ds__items { position: relative; block-size: 31rem; margin-inline: 2.5rem 4rem; }
-  .ds__items > li { position: absolute; inset-inline-start: calc(var(--x) * 1%); inset-block: 0; display: flex; flex-direction: column; align-items: center; inline-size: 8.4rem; margin-inline-start: -4.2rem; text-align: center; }
-  .ds__items > li:nth-child(3n + 2) { padding-block-start: 9.2rem; }
-  .ds__items > li:nth-child(3n) { padding-block-start: 18.4rem; }
-  .ds__items svg { inline-size: 4.4rem; block-size: 4.4rem; flex: none; }
-  .ds__items p { position: relative; z-index: 1; display: grid; margin: 0.35rem 0; padding-inline: 0.3rem; background: var(--plate-bg); line-height: 1.4; font-size: var(--fs-s); }
-  .ds__items b { font-size: var(--fs-m); }
-  .ds__items span { color: var(--c-fg-muted); }
-  .ds__items .ds__size { color: var(--c-fg); font-weight: var(--fw-semibold); }
-  .ds__items i { flex: 1; inline-size: 3px; border-radius: 2px; background: var(--k); }
-  .ds__scale { position: relative; block-size: 2.6rem; margin-inline: 2.5rem 4rem; border-block-start: 5px solid color-mix(in oklab, var(--art-ink) 80%, var(--art-paper)); }
-  .ds__scale li { position: absolute; inset-inline-start: calc(var(--x) * 1%); translate: -50% 0; padding-block-start: 0.45rem; font-size: var(--fs-xs); color: var(--c-fg-muted); white-space: nowrap; }
-  .ds__scale li::before { content: ''; position: absolute; inset-block-start: 0; inset-inline-start: calc(50% - 1px); inline-size: 2px; block-size: 0.4rem; background: var(--c-border-strong); }
-  .ds__note { margin: 0.6rem 0 0; font-size: var(--fs-s); color: var(--c-fg-muted); }
-  @container plate (max-width: 52rem) {
-    .ds__items { block-size: auto; margin: 0; display: grid; gap: 0.4rem; }
-    .ds__items > li:nth-child(n) { position: relative; inset: auto; inline-size: auto; margin: 0; padding: 0.4rem 0.5rem 0.9rem; flex-direction: row; gap: 0.8rem; text-align: start; border-radius: var(--radius-m); background: color-mix(in oklab, var(--k) 11%, var(--room-base)); }
-    .ds__items svg { inline-size: 3rem; block-size: 3rem; }
-    .ds__items p { flex: 1; background: none; grid-template-columns: 1fr auto; margin: 0; }
-    .ds__items p span:nth-child(2) { grid-row: 2; }
-    .ds__items p .ds__size { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
-    .ds__items i { position: absolute; flex: none; inset-block-end: 0.3rem; inset-inline-start: 0.5rem; block-size: 4px; inline-size: calc(var(--x) * 0.96%); }
-    .ds__scale { display: none; }
+  .stage--drug-sizes { background: var(--plate-bg); }
+  .ds__plasma { fill: color-mix(in oklab, var(--hue-payers) 5%, var(--plate-bg)); }
+  .ds__cyt { fill: color-mix(in oklab, var(--hue-pharma) 12%, var(--plate-bg)); }
+  .ds__blood { fill: color-mix(in oklab, var(--hue-pharma) 10%, var(--plate-bg)); }
+  .ds__t { opacity: 0; visibility: hidden; }
+  bm-plate[data-step='1'] .ds__t1, bm-plate[data-step='2'] .ds__t2, bm-plate[data-step='3'] .ds__t3 { opacity: 1; visibility: visible; }
+  /* 90 nm: 630 units in the first scene, 5.04 units in the second */
+  .ds__nano { transform: translate(0, 0) scale(1); transform-origin: 0 0; }
+  bm-plate[data-step='4'] .ds__nano { transform: translate(954.1px, 369.3px) scale(0.008); opacity: 0; visibility: hidden; }
+  .ds__cell { opacity: 0; visibility: hidden; }
+  bm-plate[data-step='4'] .ds__cell { opacity: 1; visibility: visible; }
+  .ds__ruler path { fill: none; stroke: var(--c-fg); stroke-width: 2.5; }
+  .ds__plate { fill: color-mix(in oklab, var(--room-base) 88%, transparent); }
+  .ds__ring { fill: color-mix(in oklab, var(--art-glow) 22%, transparent); stroke: var(--art-glow); stroke-width: 2; }
+  .ds__ring--big { fill: none; stroke-width: 3; }
+  @media (prefers-reduced-motion: no-preference) {
+    .ds__t { transition: opacity 0.4s ease 0.35s, visibility 0s 0.35s; }
+    .ds__nano { transition: transform 1.1s cubic-bezier(0.5, 0, 0.2, 1), opacity 0.35s ease 0.75s, visibility 0s 1.1s; }
+    .ds__cell { transition: opacity 0.7s ease 0.1s, visibility 0s; }
   }
 </style>

@@ -1,12 +1,93 @@
 {
   "id": "hospital-devices",
   "title": "醫院裡的醫材",
-  "description": "六個場景和裡面常見的醫療器材，標出台灣的風險等級。病房：電動病床與手動輪椅是第一等級，輸液幫浦是第二等級。手術室：手術燈、內視鏡、呼吸器是第二等級。影像室：電腦斷層、磁振造影、超音波是第二等級。檢驗科：生化分析儀是第一等級，採血管與血糖機是第二等級。身體裡：心臟支架與心律調節器是第三等級，人工髖關節是第二等級。回到家：電子體溫計、日戴隱形眼鏡與部分連續血糖監測器是第二等級，也有連續血糖監測器列在第三等級。",
+  "description": "一棟剖開的三層樓醫院，像娃娃屋一樣看得到每個房間，後面是城市。最上層有手術室、心導管室與加護病房；中間層有病房、洗腎室與檢驗科；一樓有電腦斷層、磁振造影、超音波門診與大廳，門口停著救護車。導覽依台灣的風險等級，把同一等級的器材上色，其他東西變成白色石膏模型。第一等級：電動病床、手動輪椅、點滴架、助行器、手術台、離心機與生化分析儀。第二等級：手術機器人、麻醉機、手術燈、X 光血管攝影系統、呼吸器、輸液幫浦、生理監視器、洗腎機、電腦斷層、磁振造影、超音波、採血管，以及多數人工髖關節。第三等級：冠狀動脈支架、植入式心律調節器、心臟電擊去顫器與大廳牆上的自動體外去顫器。兩張圓形放大圖用真實的人體模型，畫出髖關節與心臟裡的植入物。後三步走進手術室、影像檢查室與洗腎室，說明機器怎麼幫忙。房間大小、機器外觀與人員位置是示意，等級依同類產品多數許可證整理，個別產品以許可證為準。",
   "steps": [
-    { "id": "overview", "title": "總覽", "caption": "醫材從病床到心臟支架都算。台灣依風險分三個等級，等級愈高，上市前要交的證據愈多。" },
-    { "id": "class-1", "title": "第一等級", "caption": "出問題時傷害比較小的器材，例如病床和手動輪椅。" },
-    { "id": "class-2", "title": "第二等級", "caption": "圖上多數器材在這一級。體積大、價格高不等於等級高：電腦斷層和血糖機同樣是第二等級。" },
-    { "id": "class-3", "title": "第三等級", "caption": "多半是放進身體裡，或會直接影響治療決定、維持生命的器材，審查最嚴。" }
+    {
+      "id": "overview",
+      "title": "總覽",
+      "caption": "從病床、輪椅到心臟支架，都算醫療器材。台灣依風險分成三個等級，等級愈高，上市前要交的證據愈多。接下來幾步，會把同一等級的器材上色。"
+    },
+    {
+      "id": "class-1",
+      "title": "第一等級",
+      "caption": "出問題時傷害比較小的器材，例如病床、手動輪椅、點滴架和助行器。檢驗科的生化分析儀體積很大，也屬於這一級；分級看的是出事時的風險，不是大小。"
+    },
+    {
+      "id": "class-2",
+      "title": "第二等級",
+      "caption": "醫院裡大部分的機器都在這一級。體積大、價格高不等於等級高：電腦斷層、手術機器人和小小的血糖機，同樣是第二等級。放進身體的也不一定是最高級，多數人工髖關節就列在這裡。"
+    },
+    {
+      "id": "class-3",
+      "title": "第三等級",
+      "caption": "多半是放進心臟血管，或失靈時可能致命的器材，審查最嚴。醫師在心導管室從手或腿的血管，把支架送到心臟的冠狀動脈；心律調節器埋在鎖骨下方，用細導線連到心臟；去顫器則用電擊，讓亂掉的心跳有機會恢復。"
+    },
+    {
+      "id": "theatre",
+      "title": "手術室",
+      "caption": "手術機器人其實是遙控的：醫師坐在操控台前看放大的立體畫面，手怎麼動，機械手臂就跟著怎麼動，傷口可以比較小。旁邊的麻醉機送出麻醉氣體，也幫病人呼吸。"
+    },
+    {
+      "id": "imaging",
+      "title": "影像檢查",
+      "caption": "兩台機器都像甜甜圈，原理卻不同。電腦斷層讓 X 光管繞著身體轉，再由電腦拼成切面；磁振造影用強力磁場和無線電波，沒有游離輻射，但檢查比較久，身上也不能帶會被磁鐵吸走的東西。"
+    },
+    {
+      "id": "dialysis",
+      "title": "洗腎室",
+      "caption": "腎臟壞掉後，血裡的廢物和多餘水分排不出去。洗腎機把血液引出來，流過裝滿細小薄膜管的人工腎臟：廢物穿過薄膜離開，血球和大部分蛋白質留下，乾淨的血再送回身體。"
+    }
   ],
-  "sources": [{ "label": "食藥署醫療器材許可證開放資料", "url": "https://data.fda.gov.tw/data/opendata/export/68/csv" }]
+  "hotspots": [],
+  "sources": [
+    {
+      "label": "食藥署醫療器材許可證開放資料（等級）",
+      "url": "https://data.fda.gov.tw/data/opendata/export/68/csv"
+    },
+    {
+      "label": "美國 FDA：電腦輔助手術系統",
+      "url": "https://www.fda.gov/medical-devices/surgery-devices/computer-assisted-surgical-systems"
+    },
+    {
+      "label": "美國 NIBIB：電腦斷層",
+      "url": "https://www.nibib.nih.gov/science-education/science-topics/computed-tomography-ct"
+    },
+    {
+      "label": "美國 NIBIB：磁振造影",
+      "url": "https://www.nibib.nih.gov/science-education/science-topics/magnetic-resonance-imaging-mri"
+    },
+    {
+      "label": "美國 NIDDK：血液透析",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/hemodialysis"
+    },
+    {
+      "label": "美國 NHLBI：心律調節器",
+      "url": "https://www.nhlbi.nih.gov/health/pacemakers"
+    },
+    {
+      "label": "BodyParts3D，© 日本生命科學資料庫中心（CC BY 4.0）",
+      "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html"
+    },
+    {
+      "label": "美國 NHLBI：心律調節器怎麼運作",
+      "url": "https://www.nhlbi.nih.gov/health/pacemakers/how-it-works"
+    },
+    {
+      "label": "MedlinePlus：冠狀動脈支架",
+      "url": "https://medlineplus.gov/ency/article/007473.htm"
+    },
+    {
+      "label": "MedlinePlus：電腦斷層要多久",
+      "url": "https://medlineplus.gov/ency/article/003330.htm"
+    },
+    {
+      "label": "StatPearls：麻醉機（摘要）",
+      "url": "https://europepmc.org/article/MED/34283426"
+    },
+    {
+      "label": "洗腎機監測的項目（Diagnostics，2026）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13664399/"
+    }
+  ]
 }

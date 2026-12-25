@@ -33,6 +33,10 @@ const steps = meta.steps ?? [];
 const start = Math.max(0, Math.min(step, Math.max(0, steps.length - 1)));
 const hotspots = meta.hotspots ?? [];
 const sources = meta.sources ?? [];
+/** long lists fold away; credits that a picture licence asks for (CC BY) stay in view */
+const long = sources.length > 6;
+const shown = long ? sources.filter((s) => s.label.includes('CC BY')) : sources;
+const folded = long ? sources.filter((s) => !s.label.includes('CC BY')) : [];
 const uid = pageUid(Astro, `plate-${id}`);
 const hero = height === 'hero';
 ---
@@ -73,16 +77,26 @@ const hero = height === 'hero';
   {(caption || sources.length > 0) && (
     <figcaption class="plate__figcaption">
       {caption}
-      {sources.length > 0 && (
+      {shown.length > 0 && (
         <span class="plate__sources">
-          資料來源：
-          {sources.map((s, i) => (
+          {folded.length > 0 ? '圖像來源：' : '資料來源：'}
+          {shown.map((s, i) => (
             <>
               {i > 0 && '、'}
               <a href={s.url} rel="noopener noreferrer">{s.label}</a>
             </>
           ))}
         </span>
+      )}
+      {folded.length > 0 && (
+        <details class="plate__desc plate__more">
+          <summary>資料來源 {folded.length} 筆</summary>
+          <ul>
+            {folded.map((s) => (
+              <li><a href={s.url} rel="noopener noreferrer">{s.label}</a></li>
+            ))}
+          </ul>
+        </details>
       )}
     </figcaption>
   )}

@@ -1,0 +1,196 @@
+---
+/**
+ * 現在怎麼治療癌症: a glass patient on a treatment table above, the same tumour blown up below (sculpted in
+ * scripts/illustrations/shapes/treatments.mjs and treatment-props.mjs, photographed by tumour-shots.mjs; 1 sculpting unit =
+ * 0.5 µm = 3 drawing units). Every step has the same grammar: where the treatment acts, and in orange what it costs healthy
+ * tissue. In steps 3–9 the camera is down at the cells and the patient follows as a small map (PT, a CSS transform per step).
+ */
+import Stage, { type StageLabel } from '../Stage.astro';
+import { ci, times } from '../draw';
+import { mol, organ, seeded } from '../library';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+const f = (n: number) => +n.toFixed(1), rnd = seeded(2024);
+const PW = 1080, PH = (PW * 406) / 1560, PX = 60, PY = 8; // the patient picture
+const pt = (id: string, show: string) => `<g data-show="${show}">${organ(id, PX + PW / 2, PY + PH / 2, PW)}</g>`;
+const SX = 339, SY = 120; // the tumour in the lung
+/** stops on the crest of the hill: [x, middle of the cell, crest] for steps 3–9 */
+const STOP = { 3: [360, 429, 395], 4: [441, 411, 366], 5: [520, 404, 359], 6: [600, 405, 360], 7: [680, 401, 356], 8: [759, 404, 359], 9: [840, 440, 395] } as const;
+type S = keyof typeof STOP;
+const CELL = [3, 4, 5, 6, 7, 8, 9] as const, CW = 440, NW = 320;
+const cam = (s: S) => [STOP[s][0] - 220, STOP[s][2] - 160] as const;
+const K = 0.29;
+const mapCss = CELL.map((s) => { const [x, y] = cam(s); return `bm-plate[data-step='${s}'] .tx__pt{transform:translate(${f(x + 6 - PX * K)}px,${f(y + 4 - PY * K)}px) scale(${K})}`; }).join('');
+/** a point of the patient picture as seen in step s */
+const onMap = (s: S, x: number, y: number): [number, number] => { const [a, b] = cam(s); return [f(a + 6 + (x - PX) * K), f(b + 4 + (y - PY) * K)]; };
+
+/* ── the scene ── */
+const hill = `${organ('tx-far', 600, 525, 1200)}<rect x="0" y="540" width="1200" height="260" class="tx__wash"/>${(['a', 'b', 'c'] as const).map((k, i) => organ(`tx-hill-${k}`, 200 + i * 400, 525, 400.5)).join('')}`;
+const head = (a: number, cls = '') => `<g transform="rotate(${a} ${SX} ${SY})" class="${cls}">${organ('tx-linac', SX, SY - 158, 118)}</g>`;
+const ring = `<g data-show="0 2"><clipPath id="tx-r"><rect x="60" y="-160" width="560" height="446"/></clipPath><g clip-path="url(#tx-r)">${organ('tx-ring', SX, SY, 492)}</g></g>`;
+const cone = `<g data-show="0"><path d="M${SX} ${SY}L262 470 262 560H940V470Z" class="tx__cone"/><path d="M262 470L${SX} ${SY}L940 470" class="tx__edge"/></g>`;
+const TUBE = 'M811 118C806 190 742 150 706 96S664 44 640 52';
+const ON = { chemo: '3', hormone: '4', targeted: '5', adc: '6', immune: '7', cart: '8', radio: '9', beam: '2' };
+const drip = (x: number, y: number, w: number, attr = '') => organ('tx-drip', x, y, w, attr);
+const hair = times(30, (i) => { const a = (118 + i * 4.9) * (Math.PI / 180), x = 193 + Math.cos(a) * 53, y = 129 + Math.sin(a) * 52, l = 9 + 4 * Math.abs(Math.sin(i * 1.9)); return `<path d="M${f(x)} ${f(y)}l${f(Math.cos(a) * l)} ${f(Math.sin(a) * l + 2)}"/>`; });
+const patient = `<g class="tx__pt">${pt('tx-patient', '0 1')}${pt('tx-body', '2 3 4 5 6 7 8 9')}<g class="tx__price">${Object.entries(ON).map(([k, s]) => pt(`tx-on-${k}`, s)).join('')}<g data-show="3" class="tx__hair">${hair}</g></g>${pt('tx-at-lung', '2 3 5 6 7')}${pt('tx-at-prostate', '4 9')}${pt('tx-at-blood', '8')}<g data-show="0 3 6 7 8 9">${drip(812, 92, 92)}<path d="${TUBE}" class="tx__tube0"/><path d="${TUBE}" class="tx__tube"/><g data-show="3 6 7 8 9">${times(6, (i) => `<circle r="7" class="tx__run" style="offset-path:path('${TUBE}');--d:-${i}s"/>`)}</g></g></g>`;
+
+/* 0 · overview: the crowd on the hill */
+const tcell = (x: number, y: number, w = 58, attr = '') => organ('cell-t', x, y, w, attr);
+
+/* 1 · surgery */
+const one = `<g data-show="1"><ellipse cx="${SX + 2}" cy="${SY + 1}" rx="36" ry="29" class="tx__cut"/>
+<g transform="translate(${SX + 16} ${SY - 11}) rotate(30) translate(0 -92)">${organ('tx-grasper', 0, 0, 46)}</g>
+<g class="tx__knife"><g transform="translate(${SX - 24} ${SY - 19}) rotate(-36) translate(0 -92)">${organ('tx-scalpel', 0, 0, 37)}</g></g>
+<path d="M384 88C404 30 440 2 484 -8" class="tx__go"/><path d="M469 -14l16 6-9 14" class="tx__go tx__go--h"/>
+<g class="tx__lift">${organ('tx-piece', 566, -14, 140)}</g></g>`;
+
+/* 2 · radiotherapy: the head turns around the tumour; three beams cross */
+const beam = (a: number) => `<g transform="rotate(${a} ${SX} ${SY})"><path d="M${SX - 9} ${SY - 96}L${SX - 15} ${SY + 170}H${SX + 15}L${SX + 9} ${SY - 96}Z" class="tx__beam"/><path d="M${SX} ${SY - 96}V${SY + 150}" class="tx__ray"/></g>`;
+const two = `<g data-show="2">${beam(-46)}${beam(0)}${beam(44)}${ci(SX, SY, 22, 'tx__hit')}${head(-46, 'tx__ghost')}${head(44, 'tx__ghost')}</g><g data-show="0 2">${head(0)}</g>`;
+
+/* 3 · chemotherapy: into everything, but it is the dividing cells that die */
+const dots = (n: number, x0: number, y0: number, x1: number, y1: number, cls = 'tx__drug', r0 = 2) => times(n, () => ci(f(x0 + (x1 - x0) * rnd()), f(y0 + (y1 - y0) * rnd()), f(r0 + rnd() * 1.2), cls));
+const [X3, Y3] = STOP[3];
+const three = `<g data-show="3"><g class="tx__drift">${dots(54, 150, 330, 580, 500)}</g>${times(16, (i) => { const a = i * 2.4, q = 9 + 17 * rnd(); return ci(f(X3 + Math.cos(a) * q), f(Y3 + Math.sin(a) * q * 0.8), 2.6, 'tx__drug'); })}${ci(X3, Y3, 36, 'tx__halo')}<path d="M${X3 - 34} ${Y3 - 14}L246 372" class="tx__lead"/>${mol('tubulin-paclitaxel', 214, 366, 6.4)}</g>`;
+
+/* 4 · hormone therapy: the messenger comes from far away; the medicine takes its seat */
+const [X4, Y4, C4] = STOP[4], [HX, HY] = onMap(4, 622, 140);
+const H4 = `M${HX} ${HY}C${HX + 20} ${HY + 62} ${X4 + 78} ${C4 - 48} ${X4 + 34} ${C4 + 16}`;
+const four = `<g data-show="4"><path d="${H4}" class="tx__path"/>${times(7, (i) => `<circle r="3.600" class="tx__horm" style="offset-path:path('${H4}');--d:-${f(i * 0.9)}s"/>`)}<path d="M${X4 + 22} ${C4 + 9}l22 14" class="tx__stop"/>${ci(X4, Y4, 31, 'tx__halo')}<path d="M${X4 - 28} ${Y4 - 14}L${X4 - 74} ${Y4 - 38}" class="tx__lead"/>${mol('er-tamoxifen', X4 - 104, Y4 - 44, 10.5)}${dots(9, X4 - 130, Y4 - 88, X4 - 40, Y4 - 60)}</g>`;
+
+/* 5 · targeted medicine: the growth switch on the cell surface (real EGFR: two outer halves holding the signal, one inner half with the drug) */
+const [X5, Y5, C5] = STOP[5];
+const egfr = (x: number, y: number) => `<path d="M${x - 3} ${y - 4}V${y + 15}M${x + 3} ${y - 4}V${y + 15}" class="tx__ant0"/><path d="M${x - 3} ${y - 4}V${y + 15}M${x + 3} ${y - 4}V${y + 15}" class="tx__ant"/>${mol('egfr-outside', x - 2, y - 24, 3.7)}`;
+const five = `<g data-show="5">${egfr(X5 - 82, C5 + 4)}${egfr(X5 - 3, C5)}${egfr(X5 + 78, C5 - 2)}${mol('egfr-osimertinib', X5 - 3, C5 + 25, 5)}<path d="M${X5 + 14} ${C5 + 30}l13 5" class="tx__stop"/><path d="M${X5 - 82} ${C5 + 24}q-3 10 0 18" class="tx__sig"/><path d="M${X5 + 78} ${C5 + 18}q3 10 0 18" class="tx__sig"/>${times(8, (i) => ci(f(X5 - 34 + (i % 4) * 5), f(C5 + 18 + Math.floor(i / 4) * 7 + (i % 2) * 3), 2.4, 'tx__drug'))}</g>`;
+
+/* 6 · antibody-drug conjugate: dock, get swallowed, burst; a few leak next door */
+const [X6, Y6, C6] = STOP[6];
+const pay = (x: number, y: number) => ci(f(x), f(y), 2.7, 'tx__pay');
+const adc = (x: number, y: number, k: number, r: number) => `<g transform="translate(${x} ${y}) rotate(${r})">${mol('antibody', 0, 0, k)}${pay(-3.4 * k, -2.4 * k)}${pay(3.6 * k, -2.8 * k)}${pay(-0.8 * k, 4.6 * k)}${pay(1.2 * k, 1.6 * k)}</g>`;
+const six = `<g data-show="6"><g class="tx__float">${adc(X6 + 86, C6 - 34, 3, 40)}</g>${mol('her2-trastuzumab', X6 - 34, C6 - 14, 3.6, `transform="rotate(96 ${X6 - 34} ${C6 - 14})"`)}${pay(X6 - 45, C6 - 32)}${pay(X6 - 22, C6 - 38)}
+<path d="M${X6 - 30} ${C6 + 16}Q${X6 - 34} ${C6 + 26} ${X6 - 28} ${C6 + 32}" class="tx__go tx__go--s"/><circle cx="${X6 - 22}" cy="${C6 + 47}" r="13" class="tx__sac"/>${adc(X6 - 22, C6 + 47, 1.3, 20)}
+${times(13, (i) => { const a = -0.9 + i * 0.32; return `<circle cx="${f(X6 + 4)}" cy="${f(Y6 + 6)}" r="2.700" class="tx__pay tx__burst" style="--dx:${f(Math.cos(a) * (18 + 22 * rnd()))}px;--dy:${f(Math.sin(a) * (16 + 16 * rnd()))}px;--d:-${f(i * 0.24)}s"/>`; })}<path d="M${X6 + 34} ${Y6 + 6}h26" class="tx__go tx__go--s"/>${pay(X6 + 66, Y6 + 2)}${pay(X6 + 74, Y6 + 12)}${pay(X6 + 80, Y6 - 4)}</g>`;
+
+/* 7 · checkpoint antibody: the brake comes off */
+const [X7, , C7] = STOP[7];
+const killer = (x: number, y: number, tx: number, ty: number, n = 6) => times(n, (i) => `<circle cx="${x}" cy="${y}" r="2.600" class="tx__kill" style="--dx:${f(tx - x + (rnd() - 0.5) * 22)}px;--dy:${f(ty - y + (rnd() - 0.5) * 12)}px;--d:-${f(i * 0.42)}s"/>`);
+const seven = `<g data-show="7">${tcell(X7 - 84, C7 - 25, 62)}${tcell(X7 + 14, C7 - 30, 62)}${tcell(X7 + 98, C7 - 18, 60)}${killer(X7 + 14, C7 - 4, X7 + 6, C7 + 34, 8)}${mol('pd1-antibody', X7 - 40, C7 + 4, 4.6, `transform="rotate(118 ${X7 - 40} ${C7 + 4})"`)}</g>`;
+
+/* 8 · CAR-T: the patient's own T cells, fitted with a new sensor */
+const [X8, , C8] = STOP[8];
+const car = (x: number, y: number, r: number) => `${tcell(x, y, r * 2)}${times(16, (i) => { const a = (i / 16) * 6.283; return `<path d="M${f(x + Math.cos(a) * (r - 2))} ${f(y + Math.sin(a) * (r - 2))}L${f(x + Math.cos(a) * (r + 6))} ${f(y + Math.sin(a) * (r + 6))}" class="tx__car"/>${ci(f(x + Math.cos(a) * (r + 7.500)), f(y + Math.sin(a) * (r + 7.500)), 2.6, 'tx__carh')}`; })}`;
+const eight = `<g data-show="8">${car(X8 - 78, C8 - 34, 25)}${car(X8 + 4, C8 - 36, 26)}${car(X8 + 88, C8 - 22, 25)}${killer(X8 + 6, C8 - 6, X8, C8 + 36, 9)}${killer(X8 - 74, C8 - 4, X8 - 72, C8 + 34, 7)}</g>`;
+
+/* 9 · radioligand: a homing molecule carries a radioactive atom; the rays reach a few layers of cells */
+const [X9, Y9, C9] = STOP[9];
+const RX = X9 + 2, RY = C9 - 12;
+const nine = `<g data-show="9">${[34, 62, 92, 124].map((q, i) => `<circle cx="${RX}" cy="${RY}" r="${q}" class="tx__wave" style="--d:-${i * 0.9}s;opacity:${f(0.95 - i * 0.2)}"/>`).join('')}${mol('psma-617', RX, RY, 5)}${times(12, (i) => { const a = (i / 12) * 6.283 + 0.2, q = 60 + 50 * rnd(); return `<path d="M${f(RX + Math.cos(a) * 30)} ${f(RY + Math.sin(a) * 30)}L${f(RX + Math.cos(a) * q)} ${f(RY + Math.sin(a) * q)}" class="tx__beta"/>`; })}${ci(RX - 1, RY + 5, 5, 'tx__lu')}</g>`;
+void Y9; void Y5;
+
+const crowd = `<g data-show="0">${tcell(762, 322, 62)}${tcell(822, 338, 58)}${tcell(880, 372, 58)}${adc(560, 330, 2.6, 30)}${adc(486, 336, 2.6, -40)}${dots(26, 330, 330, 700, 400)}</g>`;
+const at = (s: S, dx: number, dy: number): [number, number] => [STOP[s][0] + dx, STOP[s][2] + dy]; // from the stop on the crest
+const price = (s: S, x: number, y: number, t: string, u: string, w = 14): StageLabel => ({ at: at(s, 160, -112), to: onMap(s, x, y), t, s: u, side: 'c', look: 'chip', show: `${s}`, w, atNarrow: at(s, 40, -94) });
+const labels: StageLabel[] = [
+  { at: [196, 40], to: [300, 24], t: '局部治療', s: '手術、放射治療', side: 'c', look: 'chip', show: '0', atNarrow: [150, 14] },
+  { at: [868, 236], to: [824, 98], t: '跑遍全身的藥', s: '化療、標靶藥、核藥等', side: 'r', look: 'chip', show: '0', w: 14, atNarrow: [530, 12] },
+  { at: [940, 330], to: [762, 322], t: '動員免疫系統', s: '免疫治療、細胞治療', side: 'r', look: 'chip', show: '0', atNarrow: [530, 256] },
+  { at: [600, 610], t: '把腫瘤放大來看', side: 'c', look: 'chip', show: '0', atNarrow: [560, 640] },
+  { at: [104, 460], to: [120, 524], t: '旁邊的正常細胞', s: '每種治療都可能波及', side: 'c', look: 'chip', show: '0', atNarrow: [160, 440] },
+  { at: at(3, -146, -58), t: '微管蛋白', s: '拉開染色體的纜線', side: 'c', look: 'chip', show: '3', w: 12 },
+  { at: at(4, 118, -50), to: at(4, 44, -28), t: '荷爾蒙', s: '叫癌細胞快長', side: 'c', look: 'chip', show: '4', atNarrow: at(4, 56, 104) },
+  { at: at(5, -160, -52), to: at(5, -104, -28), t: '沒擋住的開關', s: '一直喊：快長', side: 'c', look: 'chip', show: '5' },
+  { at: at(6, 130, 66), to: at(6, 74, 50), t: '也會漏到隔壁', side: 'c', look: 'chip', show: '6', atNarrow: at(6, 52, 112) },
+  { at: at(7, 120, 40), to: at(7, 18, 20), t: 'T 細胞打進毒素', side: 'c', look: 'chip', show: '7', atNarrow: at(7, 40, 112) },
+  { at: at(9, -150, 64), to: at(9, -84, 34), t: '射線走不遠', s: '平均 0.67 毫米', side: 'c', look: 'chip', show: '9' },
+  // what the treatment does (blue)
+  { at: [566, 74], to: [566, 40], t: '切掉腫瘤', s: '連外圍一圈也切掉', side: 'c', look: 'chip', show: '1', w: 12 },
+  { at: [560, -84], to: [448, -62], t: '從好幾個方向照', s: '交叉的地方劑量最高', side: 'r', look: 'chip', show: '2', w: 12, atNarrow: [394, -112] },
+  { at: at(3, -150, 62), to: at(3, -30, 46), t: '打正在分裂的細胞', s: '卡住，就分不成兩個', side: 'c', look: 'chip', show: '3', w: 13, atNarrow: at(3, -146, 90) },
+  { at: at(4, -150, 60), to: at(4, -122, 24), t: '藥搶走受體的位子', s: '荷爾蒙來了也沒用', side: 'c', look: 'chip', show: '4', w: 13, atNarrow: at(4, -146, 62) },
+  { at: at(5, 118, 62), to: at(5, 6, 30), t: '藥鑽進細胞裡', s: '卡住開關，訊號斷掉', side: 'c', look: 'chip', show: '5', w: 13, atNarrow: at(5, 36, 108) },
+  { at: at(6, -140, 70), to: at(6, -36, 46), t: '抗體帶路', s: '進了細胞才放藥', side: 'c', look: 'chip', show: '6', w: 12, atNarrow: at(6, -146, 84) },
+  { at: at(7, -140, 40), to: at(7, -44, 6), t: '抗體擋住 PD-1', s: 'T 細胞的煞車放開', side: 'c', look: 'chip', show: '7', w: 12, atNarrow: at(7, -146, 84) },
+  { at: at(8, -130, 56), to: at(8, -78, -10), t: 'CAR-T 細胞', s: 'T 細胞裝上感應器', side: 'c', look: 'chip', show: '8', w: 13, atNarrow: at(8, -130, 84) },
+  { at: at(9, 130, 46), to: at(9, 6, -8), t: '帶放射性的小分子', s: '黏在癌細胞上照射', side: 'c', look: 'chip', show: '9', w: 14, atNarrow: at(9, 38, 116) },
+  // what it costs (orange): the last nine labels
+  { at: [196, 190], to: [304, 134], t: '代價：傷口', s: '和一小塊健康的肺', side: 'c', look: 'chip', show: '1', atNarrow: [330, 214] },
+  { at: [560, 214], to: [408, 132], t: '代價：路過的組織', s: '皮膚、食道、肺', side: 'c', look: 'chip', show: '2', w: 13, atNarrow: [474, 240] },
+  price(3, 500, 90, '代價：掉髮、噁心', '骨髓和腸道也受傷'),
+  price(4, 700, 110, '代價：熱潮紅', '骨頭也可能變弱'),
+  price(5, 510, 90, '代價：腹瀉、皮疹', '腸道、皮膚也有開關'),
+  price(6, 380, 100, '代價：血球下降', '有些人的肺會發炎'),
+  price(7, 400, 100, '代價：器官發炎', '肺、肝、腸、甲狀腺'),
+  price(8, 190, 120, '代價：高燒', '也可能影響腦和神經'),
+  price(9, 470, 120, '代價：口乾', '唾液腺、骨髓、腎臟'),
+];
+---
+
+<Stage
+  id="cancer-treatments"
+  cams={[[0, 0, 1200], [116, -94, 560], [0, -124, 700], ...CELL.map((s) => [cam(s)[0], cam(s)[1], CW] as const)]}
+  camsNarrow={[[20, -20, 780], [250, -104, 400], [130, -134, 430], ...CELL.map((s) => [cam(s)[0] + 3, cam(s)[1], NW] as const)]}
+  labels={labels}
+>
+  <Fragment set:html={ring + cone + hill + crowd + three + four + five + six + seven + eight + nine + patient + one + two} />
+</Stage>
+
+<style is:inline set:html={mapCss} />
+<style is:inline>
+  .stage--cancer-treatments { background: var(--plate-bg); }
+  .tx__pt { transform-origin: 0 0; }
+  .tx__wash { fill: var(--plate-bg); opacity: 0.3; }
+  .tx__cone { fill: color-mix(in oklab, var(--hue-pharma) 12%, transparent); }
+  .tx__edge { fill: none; stroke: color-mix(in oklab, var(--hue-pharma) 60%, transparent); stroke-width: 1.6; stroke-dasharray: 3 5; }
+  .tx__hair path { fill: none; stroke: var(--art-hot); stroke-width: 3; stroke-linecap: round; }
+  .tx__run { fill: var(--run, var(--hue-api-materials)); stroke: var(--art-paper); stroke-width: 2; }
+  bm-plate:is([data-step='7'], [data-step='8']) .tx__run { --run: var(--hue-biotech); }
+  bm-plate[data-step='9'] .tx__run { --run: var(--art-glow); }
+  .stage--cancer-treatments .stage__lab:nth-last-of-type(-n + 18) { background: color-mix(in oklab, var(--hue-api-materials) 24%, var(--room-base)); }
+  .stage--cancer-treatments .stage__lab:nth-last-of-type(-n + 9) { background: color-mix(in oklab, var(--art-hot) 24%, var(--room-base)); }
+  .tx__tube0, .tx__tube { fill: none; stroke-linecap: round; }
+  .tx__tube0 { stroke: color-mix(in oklab, var(--hue-api-materials) 60%, var(--art-ink)); stroke-width: 5; }
+  .tx__tube { stroke: color-mix(in oklab, var(--hue-api-materials) 60%, var(--art-paper)); stroke-width: 3; }
+  .tx__cut { fill: none; stroke: var(--art-glow); stroke-width: 3; stroke-dasharray: 7 5; }
+  .tx__go { fill: none; stroke: var(--art-glow); stroke-width: 3.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 8 7; }
+  .tx__go--h { stroke-dasharray: none; }
+  .tx__go--s { stroke-width: 2.6; stroke-dasharray: 4 5; }
+  .tx__beam { fill: var(--art-glow); opacity: 0.3; }
+  .tx__ray { fill: none; stroke: var(--art-glow); stroke-width: 2; }
+  .tx__hit { fill: none; stroke: var(--hue-pharma); stroke-width: 3; }
+  .tx__ghost { opacity: 0.45; }
+  .tx__drug, .tx__pay { fill: var(--hue-api-materials); stroke: var(--art-paper); stroke-width: 0.8; }
+  .tx__halo { fill: none; stroke: var(--art-glow); stroke-width: 2.6; }
+  .tx__lead { fill: none; stroke: var(--c-fg); stroke-width: 1; }
+  .tx__path { fill: none; stroke: var(--art-glow); stroke-width: 1.4; stroke-dasharray: 2 5; stroke-linecap: round; }
+  .tx__horm { fill: var(--art-glow); stroke: color-mix(in oklab, var(--art-glow) 50%, var(--art-ink)); stroke-width: 1; }
+  .tx__stop { fill: none; stroke: var(--art-hot); stroke-width: 4; stroke-linecap: round; }
+  .tx__ant0, .tx__ant { fill: none; stroke-linecap: round; }
+  .tx__ant0 { stroke: var(--art-ink); stroke-width: 5.4; }
+  .tx__ant { stroke: #a9c6f5; stroke-width: 4; }
+  .tx__sig { fill: none; stroke: var(--art-glow); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 5 5; }
+  .tx__sac { fill: color-mix(in oklab, var(--art-paper) 70%, transparent); stroke: var(--art-ink); stroke-width: 1; }
+  .tx__kill { fill: var(--art-glow); stroke: color-mix(in oklab, var(--art-glow) 50%, var(--art-ink)); stroke-width: 0.8; }
+  .tx__car { fill: none; stroke: var(--art-ink); stroke-width: 1.6; }
+  .tx__carh { fill: var(--art-glow); stroke: var(--art-ink); stroke-width: 0.8; }
+  .tx__wave { fill: none; stroke: var(--art-glow); stroke-width: 2.4; stroke-dasharray: 5 6; }
+  .tx__beta { fill: none; stroke: var(--art-glow); stroke-width: 1.8; stroke-linecap: round; }
+  .tx__lu { fill: var(--art-glow); stroke: var(--art-ink); stroke-width: 1; }
+  @media (prefers-reduced-motion: no-preference) {
+    .tx__pt { transition: transform 0.9s cubic-bezier(0.65, 0, 0.35, 1); }
+    .tx__run { animation: tx-go 6s linear var(--d) infinite; }
+    .tx__horm { animation: tx-go 6.3s linear var(--d) infinite; }
+    .tx__drift { animation: tx-drift 7s ease-in-out infinite alternate; }
+    .tx__burst, .tx__kill { animation: tx-out 3.2s ease-out var(--d) infinite; }
+    .tx__float { animation: tx-drift 5s ease-in-out infinite alternate; }
+    .tx__wave { animation: tx-pulse 3.6s ease-in-out var(--d) infinite; }
+    .tx__lift { animation: tx-lift 4s ease-in-out infinite alternate; }
+  }
+  @keyframes tx-go { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+  @keyframes tx-drift { from { translate: 0 0; } to { translate: 4px 6px; } }
+  @keyframes tx-out { from { transform: none; opacity: 1; } 75% { opacity: 1; } to { transform: translate(var(--dx), var(--dy)); opacity: 0; } }
+  @keyframes tx-pulse { 50% { stroke-width: 4; } }
+  @keyframes tx-lift { from { translate: 0 0; } to { translate: 0 -5px; } }
+</style>

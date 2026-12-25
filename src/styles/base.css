@@ -309,20 +309,18 @@
 }
 
 /* Pictures that come in a light and a dark version */
-.only-dark {
-  display: none;
-}
-:root[data-theme='dark'] .only-dark {
-  display: revert;
-}
-:root[data-theme='dark'] .only-light {
+/* Only ever hide, never set another display: a drawing's step rules must stay able to hide the picture that is left. */
+:root[data-theme='dark'] .only-light,
+:root[data-theme='light'] .only-dark {
   display: none;
 }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) .only-dark {
-    display: revert;
-  }
   :root:not([data-theme='light']) .only-light {
+    display: none;
+  }
+}
+@media not all and (prefers-color-scheme: dark) {
+  :root:not([data-theme='dark']) .only-dark {
     display: none;
   }
 }

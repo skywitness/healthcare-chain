@@ -1,13 +1,96 @@
 {
   "id": "adc-structure",
-  "title": "抗體藥物複合體（ADC）的結構",
-  "description": "上半部是一個 Y 字形的抗體，兩側用連接子掛著 8 個化療藥分子。三個零件分別是：抗體負責認出癌細胞表面的靶點；連接子把藥綁在抗體上，在血液裡要牢、進到細胞裡要能斷開；藥物載荷是毒性很強的化療藥。下半部是四個步驟：抗體黏上癌細胞的靶點，細胞把它吞進去，連接子斷開放出藥物，細胞死亡；有些藥會漏到隔壁細胞。",
+  "title": "ADC：抗體帶著毒藥去找癌細胞",
+  "description": "一張連續的大圖，從血管一路畫到細胞核。左上角是放大的抗體藥物複合體（ADC）：紫色的 Y 形抗體，中間用黃色的連接子掛著 8 個藍色的藥物。後面是剖開的血管，紅血球和其他 ADC 在裡面流動。下方是一顆剖開的癌細胞，表面擠滿粉紅色的 HER2，有幾個 ADC 已經黏在 HER2 上。細胞膜往內凹，把 HER2 和 ADC 包成小泡；小泡走到綠色的溶酶體，裡面的酵素剪斷連接子，放出藥物。藥物進到細胞核，卡在負責解開 DNA 纏繞的酵素上，讓 DNA 斷掉。右邊是隔壁的細胞，表面幾乎沒有 HER2，但漏出來的藥也跑了進去，細胞膜開始冒泡、DNA 也斷了。最後一步畫面往下移到工廠：左邊的鋼槽養細胞做抗體，中間的密閉手套箱用化學合成做連接子和藥物，再到下一個手套箱把兩者接起來，最右邊裝瓶。抗體、HER2 和酵素由公開的原子座標畫成；分子相對於細胞放大很多，數量、顏色和位置是示意。",
   "steps": [
-    { "id": "overview", "title": "總覽", "caption": "ADC 把毒性很強的化療藥綁在抗體上，讓藥多送一點到癌細胞、少傷一點別的地方。" },
-    { "id": "antibody", "title": "抗體", "caption": "黃色的兩端會黏住特定的靶點。選靶點很關鍵：癌細胞上要多，正常細胞上要少。" },
-    { "id": "linker", "title": "連接子", "caption": "連接子太早斷，藥會在血液裡到處跑；斷不開，藥就到不了細胞裡。這是 ADC 最難設計的地方之一。" },
-    { "id": "payload", "title": "藥物載荷", "caption": "載荷的毒性比一般化療藥強得多，工廠要在密閉設備裡處理，能代工的廠商因此比較少。" },
-    { "id": "action", "title": "怎麼殺死癌細胞", "caption": "認出、吞進去、放出藥、細胞死亡。副作用的常見原因包括藥物提早脫落、正常細胞上也有同樣的靶點，或正常細胞自己把 ADC 吃進去。" }
+    {
+      "id": "overview",
+      "title": "總覽",
+      "caption": "ADC 是抗體身上掛著幾個毒藥分子。它跟著血液走，黏上癌細胞，被吞進去以後才放出藥。目的是讓藥多一點集中在腫瘤，少傷到別的地方。"
+    },
+    {
+      "id": "parts",
+      "title": "三個零件",
+      "caption": "紫色的抗體負責認路。黃色的連接子把藥扣住，太早鬆開，藥會在血液裡到處跑。藍色的藥毒性很強。圖上掛了 8 個，和 Enhertu 的平均數一樣，別的產品數量不同。"
+    },
+    {
+      "id": "dock",
+      "title": "認出癌細胞",
+      "caption": "這種癌細胞的表面擠滿 HER2。抗體的一隻手臂剛好卡進 HER2 靠近細胞膜的位置。選靶點很關鍵：癌細胞上要多，正常細胞上要少。"
+    },
+    {
+      "id": "swallow",
+      "title": "被吞進去",
+      "caption": "細胞膜往內凹，把 HER2 連同 ADC 一起包成小泡，再往細胞深處送。到這裡藥都還扣在抗體上，還沒開始作用。"
+    },
+    {
+      "id": "release",
+      "title": "放出藥",
+      "caption": "小泡走到溶酶體，那是細胞拆解東西的地方。裡面的酵素剪斷連接子，藥跑出來，鑽進細胞核，卡住一種負責解開 DNA 纏繞的酵素。DNA 因此斷掉，細胞就活不下去。"
+    },
+    {
+      "id": "bystander",
+      "title": "隔壁也中招",
+      "caption": "這種藥能穿過細胞膜，漏到隔壁。隔壁的癌細胞就算 HER2 很少，也可能被殺死，這叫旁觀者效應。但隔壁也可能是正常細胞，所以它也是副作用的來源之一。"
+    },
+    {
+      "id": "makers",
+      "title": "誰做哪一段",
+      "caption": "抗體要養活細胞來生產，連接子和藥物靠化學合成，兩條供應鏈最後才接在一起。接合這一步既怕細菌、又怕毒藥外洩，技術門檻和成本都高。圖上的公司是 Enhertu 在台灣許可證登記的製造廠。台灣的台耀也有 ADC 接合產線。"
+    }
   ],
-  "sources": [{ "label": "FDA 仿單：Enhertu", "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ENHERTU%22&limit=1" }]
+  "sources": [
+    {
+      "label": "FDA 仿單：Enhertu",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ENHERTU%22&limit=1"
+    },
+    {
+      "label": "ADC 的藥物分布與副作用（J Hematol Oncol，2026）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13875963/"
+    },
+    {
+      "label": "ADC 工程設計綜述（2026）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13601608/"
+    },
+    {
+      "label": "食藥署藥品許可證資料集（製造廠）",
+      "url": "https://data.gov.tw/dataset/9122"
+    },
+    {
+      "label": "台耀化學：ADC 廠房",
+      "url": "https://www.formosalab.com/adc-list"
+    },
+    {
+      "label": "HER2 與 trastuzumab（RCSB PDB：1N8Z）",
+      "url": "https://www.rcsb.org/structure/1N8Z"
+    },
+    {
+      "label": "完整的人類 IgG1 抗體（RCSB PDB：1HZH）",
+      "url": "https://www.rcsb.org/structure/1HZH"
+    },
+    {
+      "label": "HER2 在細胞內的部分（RCSB PDB：3PP0）",
+      "url": "https://www.rcsb.org/structure/3PP0"
+    },
+    {
+      "label": "卡在 DNA 上的拓樸異構酶 I（RCSB PDB：1K4T，圖中卡住它的是同類藥 topotecan）",
+      "url": "https://www.rcsb.org/structure/1K4T"
+    },
+    {
+      "label": "剪斷連接子的酵素之一 cathepsin B（RCSB PDB：3AI8）",
+      "url": "https://www.rcsb.org/structure/3AI8"
+    },
+    {
+      "label": "核孔與核小體（RCSB PDB：7R5K、1KX5）",
+      "url": "https://www.rcsb.org/structure/7R5K"
+    },
+    {
+      "label": "ADC 的製造難處（Molecular Cancer，2025）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12581584/"
+    },
+    {
+      "label": "連接子由 cathepsin 剪斷、藥能穿過細胞膜（Cell Reports Medicine，2026）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13198313/"
+    }
+  ]
 }

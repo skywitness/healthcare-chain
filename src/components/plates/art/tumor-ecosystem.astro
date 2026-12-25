@@ -1,0 +1,129 @@
+---
+/**
+ * 腫瘤裡不只有癌細胞: one whole tumour with a slice taken out, sculpted in scripts/illustrations/shapes/tumour.mjs and photographed
+ * by tumour-shots.mjs (960 sculpting units = 1200 drawing units; 1 sculpting unit = 0.5 µm). tumor-back lies behind, tumor-a…d
+ * are the four quarters in front, tumor-top and tumor-foot continue the scene for the square phone frame. Every step lights
+ * one group with a "veil": page colour with holes exactly where that group is visible. SVG adds oxygen, signals and medicines.
+ */
+import Stage, { type StageLabel } from '../Stage.astro';
+import { ci, times } from '../draw';
+import { mol, organ, seeded } from '../library';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+const f = (n: number) => +n.toFixed(1), rnd = seeded(61);
+const base = `${organ('tumor-back', 600, 337.5, 1200)}<rect x="0" y="-122" width="1200" height="920" class="te__wash"/>${organ('tumor-top', 600, -60, 900)}${organ('tumor-foot', 600, 735, 900)}${organ('tumor-a', 300, 168.75, 600.6)}${organ('tumor-b', 900, 168.75, 600.6)}${organ('tumor-c', 300, 506.25, 600.6)}${organ('tumor-d', 900, 506.25, 600.6)}`;
+// the fold between the two cut faces and the hollow core: soft shade, light from the upper left
+const shade = `<defs><linearGradient id="te-l"><stop offset="0" stop-color="var(--art-ink)" stop-opacity="0"/><stop offset="1" stop-color="var(--art-ink)" stop-opacity=".42"/></linearGradient><linearGradient id="te-r"><stop offset="0" stop-color="var(--art-ink)" stop-opacity=".3"/><stop offset="1" stop-color="var(--art-ink)" stop-opacity="0"/></linearGradient><clipPath id="te-c"><ellipse cx="606" cy="322" rx="372" ry="276"/></clipPath></defs><g clip-path="url(#te-c)"><rect x="452" y="30" width="185" height="600" fill="url(#te-l)"/><rect x="637" y="30" width="70" height="600" fill="url(#te-r)"/></g>`;
+const veil = (['cancer', 'vessel', 'starved', 'fibre', 't', 'mac'] as const).map((k, i) => `<g class="te__veil te__veil${i + 1}">${organ(`tumor-veil-${k}`, 600, 337.5, 1200)}</g>`).join('');
+
+/* 1 · cancer cells: two families, cells that divide, an ADC on the way in */
+const ring = (x: number, y: number, r: number) => `<g class="te__ring">${ci(x, y, r, 'te__r0')}${ci(x, y, r, 'te__r1')}</g>`;
+const payload = (x: number, y: number) => ci(x, y, 2.6, 'te__pay');
+const adc = (x: number, y: number, k: number, r: number) => `<g transform="translate(${x} ${y}) rotate(${r})">${mol('antibody', 0, 0, k)}${payload(-3.2 * k, -2.2 * k)}${payload(3.4 * k, -2.8 * k)}${payload(0.6 * k, 4.4 * k)}</g>`;
+const one = `<g data-show="1">${ring(768, 443, 19)}${ring(624, 468, 19)}${ring(701, 543, 19)}<g class="te__float">${adc(955, 428, 2.7, 62)}</g><g class="te__float te__float--b">${adc(946, 500, 2.7, 84)}</g></g>`;
+/* 2 · vessels: fluid leaks out, the starving cells call for more vessels, an antibody catches the call */
+const leak = (x: number, y: number, dx: number, dy: number, n: number) => times(n, (i) => `<circle cx="${x}" cy="${y}" r="${f(1.8 + rnd() * 1.6)}" class="te__leak" style="--dx:${f(dx * (0.7 + rnd() * 0.7) + (rnd() - 0.5) * 16)}px;--dy:${f(dy * (0.7 + rnd() * 0.7) + (rnd() - 0.5) * 16)}px;--d:-${f((i / n) * 4)}s"/>`);
+const CALL = 'M470 330C440 372 402 398 356 392S300 350 292 318';
+const two = `<g data-show="2">${leak(155, 330, -34, -8, 9)}${leak(200, 392, 34, 14, 9)}${leak(146, 420, 6, 34, 8)}<path d="${CALL}" class="te__path"/>${times(9, (i) => `<circle r="3" class="te__vegf" style="offset-path:path('${CALL}');--d:-${f(i * 0.78)}s"/>`)}<g class="te__float" transform="translate(396 430) rotate(-24)">${mol('antibody', 0, 0, 3)}${ci(-17, -15, 3.4, 'te__vegf0')}${ci(18, -17, 3.4, 'te__vegf0')}</g></g>`;
+/* 3 · oxygen thins out with the distance from the vessel */
+const FEED = [[430, 214, 190], [352, 250, 120], [312, 360, 90], [702, 134, 150], [536, 112, 150], [866, 276, 130], [386, 494, 110], [848, 497, 110], [577, 520, 130]] as const;
+const O2 = times(430, () => { const s = FEED[Math.floor(rnd() ** 1.5 * 9)]!, a = rnd() * 6.283, d = rnd() ** 1.25, x = s[0] + Math.cos(a) * (12 + d * s[2]), y = s[1] + Math.sin(a) * (12 + d * s[2]); return Math.hypot((x - 612) / 152, (y - 345) / 84) < 1.04 ? '' : `<circle cx="${f(x)}" cy="${f(y)}" r="${f(1.8 + rnd() * 1.1)}" opacity="${f(1.05 - d * 0.8)}"/>`; });
+const three = `<g data-show="3"><g class="te__o2">${O2}</g><path d="M448 226L540 296" class="te__reach"/><path d="M451.500 236.500L448 226l11 .5M536.500 285.500L540 296l-11-.5" class="te__reach te__reach--h"/></g>`;
+/* 4 · the fence: medicines from outside get stuck in the collagen */
+// [x, y] on the outer side, pushing towards the tumour (up and to the left) until the fibres stop them
+const TRY = [[1118, 498], [1090, 548], [1052, 590], [1006, 628], [950, 652], [1138, 444]] as const;
+const four = `<g data-show="4">${TRY.map(([x, y], i) => { const d = Math.hypot(x - 600, y - 330), ux = (600 - x) / d, uy = (330 - y) / d; return times(3, (k) => `<circle cx="${f(x - uy * (k * 8 - 8))}" cy="${f(y + ux * (k * 8 - 8))}" r="3.200" class="te__drug te__try" style="--dx:${f(ux * 26)}px;--dy:${f(uy * 26)}px;--d:-${f(i * 0.7 + k * 0.35)}s"/>`) + `<path d="M${f(x + ux * 33 - uy * 13)} ${f(y + uy * 33 + ux * 13)}L${f(x + ux * 33 + uy * 13)} ${f(y + uy * 33 - ux * 13)}" class="te__stop"/>`; }).join('')}</g>`;
+/* 5 · a T cell against a cancer cell; the lens shows the two proteins between them */
+const LX = 908, LR = 46, wave = (x: number, y: number, s: number) => `M${x} ${y - 60}${times(8, (i) => `q${i % 2 ? -5 : 5} 7.500 0 15`)}H${x + s * 80}V${y - 60}Z`;
+const lens = (y: number, inside: string, id: string) => `<clipPath id="${id}"><circle cx="${LX}" cy="${y}" r="${LR}"/></clipPath><circle cx="${LX}" cy="${y}" r="${LR}" class="te__lens"/><g clip-path="url(#${id})"><path d="${wave(LX - 31, y, -1)}" class="te__memc"/><path d="${wave(LX + 31, y, 1)}" class="te__memt"/>${inside}</g><circle cx="${LX}" cy="${y}" r="${LR}" class="te__rim"/>`;
+const five = `<g data-show="5"><path d="M991 388L951 312M994 402L948 420" class="te__cone"/>${ci(1000, 394, 13, 'te__spot')}${lens(296, mol('pd1-pdl1', LX, 296, 10, `transform="rotate(180 ${LX} 296)"`), 'te-l1')}${lens(396, mol('pd1-antibody', LX + 2, 396, 6.6, `transform="rotate(180 ${LX + 2} 396)"`), 'te-l2')}</g>`;
+/* 6 · macrophages: signals to the vessels and to the T cell */
+const S1 = 'M447 262C440 240 436 232 432 222', S2 = 'M474 456C400 470 352 440 318 420';
+const six = `<g data-show="6"><path d="${S1}" class="te__path"/><path d="${S2}" class="te__path te__path--t"/>${times(4, (i) => `<circle r="2.800" class="te__vegf" style="offset-path:path('${S1}');--d:-${i * 0.9}s;--l:3.6s"/>`)}${times(5, (i) => `<circle r="2.800" class="te__calm" style="offset-path:path('${S2}');--d:-${i}s;--l:5s"/>`)}<path d="M322 406l-10 26" class="te__stop"/></g>`;
+
+const labels: StageLabel[] = [
+  // 0 overview
+  { at: [560, 26], to: [548, 128], t: '癌細胞', side: 'c', look: 'chip', show: '0', atNarrow: [600, -70] },
+  { at: [128, 258], to: [172, 318], t: '血管', s: '彎來彎去，還會漏', side: 'c', look: 'chip', show: '0', w: 11, atNarrow: [300, 214] },
+  { at: [610, 424], to: [610, 344], t: '沒有氧氣的中心', side: 'c', look: 'chip', show: '0' },
+  { at: [620, 632], to: [560, 656], t: '纖維母細胞', side: 'r', look: 'chip', show: '0', atNarrow: [640, 700] },
+  { at: [1092, 214], to: [1066, 330], t: 'T 細胞', s: '多半被擋在外面', side: 'c', look: 'chip', show: '0', atNarrow: [900, 240] },
+  { at: [260, 640], to: [342, 650], t: '巨噬細胞', side: 'c', look: 'chip', show: '0', atNarrow: [510, 734] },
+  // 1 cancer cells
+  { at: [676, 402], to: [735, 487], t: '同一家，兩個分支', s: '基因已經不一樣', side: 'c', look: 'chip', show: '1', atNarrow: [734, 358] },
+  { at: [640, 524], to: [684, 540], t: '正在分裂', side: 'c', look: 'chip', show: '1', atNarrow: [726, 588] },
+  // 2 vessels
+  { at: [72, 296], to: [152, 328], t: '壁上有縫', s: '液體漏出來', side: 'c', look: 'chip', show: '2', atNarrow: [168, 268] },
+  { at: [432, 352], to: [444, 366], t: 'VEGF', s: '缺氧的細胞喊：快長血管', side: 'c', look: 'chip', show: '2', w: 15, atNarrow: [380, 338] },
+  // 3 no oxygen
+  { at: [470, 300], to: [492, 260], t: '100–200 微米', s: '氧氣走不到更遠', side: 'c', look: 'chip', show: '3', atNarrow: [498, 320] },
+  { at: [760, 214], to: [716, 268], t: '挨餓的細胞', s: '長得慢，也最難殺', side: 'c', look: 'chip', show: '3', atNarrow: [698, 206] },
+  { at: [620, 352], t: '已經死掉', side: 'c', look: 'chip', show: '3' },
+  // 4 fibroblasts
+  { at: [1106, 640], to: [1012, 548], t: '膠原纖維', s: '又硬又密的一圈', side: 'c', look: 'chip', show: '4', atNarrow: [1084, 640] },
+  { at: [1000, 446], to: [962, 560], t: '纖維母細胞', s: '不停織出膠原', side: 'c', look: 'chip', show: '4', atNarrow: [900, 400] },
+  // 5 T cells
+  { at: [1112, 262], to: [1046, 318], t: 'T 細胞', s: '擠在膠原外面', side: 'c', look: 'chip', show: '5', narrow: '' },
+  { at: [858, 296], t: '煞車踩下', s: 'PD-L1 按住 PD-1', side: 'l', look: 'chip', show: '5', atNarrow: [1100, 262] },
+  // 6 macrophages
+  { at: [560, 262], to: [474, 286], t: '巨噬細胞', s: '本來負責吃掉壞東西', side: 'r', look: 'chip', show: '6', w: 12, atNarrow: [482, 254] },
+  { at: [372, 236], to: [436, 232], t: '幫忙叫血管', side: 'c', look: 'chip', show: '6', atNarrow: [354, 246] },
+  { at: [380, 474], to: [388, 456], t: '叫 T 細胞停手', side: 'c', look: 'chip', show: '6' },
+  // medicines: the last six labels are tinted blue in the style below
+  { at: [958, 540], to: [946, 512], t: '藥：化療、標靶藥、ADC', s: '打分裂，或認表面的記號', side: 'c', look: 'chip', show: '1', w: 16, atNarrow: [896, 588] },
+  { at: [396, 462], to: [396, 440], t: '藥：抗血管新生藥', s: '先把 VEGF 抓住', side: 'c', look: 'chip', show: '2', w: 12, atNarrow: [376, 492] },
+  { at: [470, 412], to: [540, 384], t: '藥：很難送進來', s: '放射線也要靠氧氣幫忙', side: 'c', look: 'chip', show: '3', w: 12, atNarrow: [506, 424] },
+  { at: [826, 640], to: [946, 646], t: '藥：被擋在外面', s: '專打纖維母細胞的藥還在試驗', side: 'c', look: 'chip', show: '4', w: 17, atNarrow: [902, 634] },
+  { at: [858, 396], t: '藥：PD-1 抗體', s: '擋在中間，放開煞車', side: 'l', look: 'chip', show: '5', w: 11, atNarrow: [1100, 462] },
+  { at: [660, 452], to: [540, 470], t: '藥：多半還在試驗', s: '讓它離開，或叫它回頭幫忙', side: 'c', look: 'chip', show: '6', w: 16, atNarrow: [528, 398] },
+];
+---
+
+<Stage
+  id="tumor-ecosystem"
+  cams={[[0, 0, 1200], [600, 330, 420], [0, 212, 480], [392, 186, 452], [742, 414, 440], [772, 240, 400], [290, 222, 500]]}
+  camsNarrow={[[150, -112, 900], [670, 330, 300], [110, 240, 340], [430, 180, 330], [836, 372, 300], [838, 228, 268], [294, 226, 300]]}
+  labels={labels}
+>
+  <Fragment set:html={base + shade + veil + one + two + three + four + five + six} />
+</Stage>
+
+<style is:inline>
+  .stage--tumor-ecosystem { background: var(--plate-bg); }
+  .te__wash { fill: var(--plate-bg); opacity: 0.34; }
+  .te__veil { opacity: 0; transition: opacity 0.9s ease; }
+  bm-plate[data-step='1'] .te__veil1, bm-plate[data-step='2'] .te__veil2, bm-plate[data-step='3'] .te__veil3, bm-plate[data-step='4'] .te__veil4, bm-plate[data-step='5'] .te__veil5, bm-plate[data-step='6'] .te__veil6 { opacity: 1; }
+  .te__r0, .te__r1 { fill: none; stroke: var(--art-glow); stroke-width: 2.6; }
+  .te__pay, .te__drug { fill: var(--hue-api-materials); stroke: var(--art-paper); stroke-width: 0.8; }
+  .te__leak { fill: var(--hue-api-materials); opacity: 0.9; }
+  .te__path { fill: none; stroke: var(--art-glow); stroke-width: 1.4; stroke-dasharray: 2 5; stroke-linecap: round; opacity: 0.8; }
+  .te__path--t { stroke: var(--hue-biotech); }
+  .te__vegf, .te__vegf0 { fill: var(--art-glow); stroke: color-mix(in oklab, var(--art-glow) 55%, var(--art-ink)); stroke-width: 0.8; }
+  .te__calm { fill: var(--hue-biotech); stroke: var(--art-paper); stroke-width: 0.8; }
+  .te__o2 circle { fill: var(--art-cold); stroke: var(--art-paper); stroke-width: 0.6; }
+  .te__reach { fill: none; stroke: var(--art-glow); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 7 6; }
+  .te__reach--h { stroke-dasharray: none; stroke-linejoin: round; }
+  .te__up { fill: none; stroke: var(--hue-api-materials); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .te__stop { fill: none; stroke: var(--art-hot); stroke-width: 4; stroke-linecap: round; }
+  .te__cone { fill: none; stroke: var(--c-fg); stroke-width: 1; }
+  .te__spot { fill: none; stroke: var(--art-glow); stroke-width: 2.4; }
+  .te__lens { fill: var(--plate-bg); }
+  .te__rim { fill: none; stroke: var(--c-fg); stroke-width: 2; }
+  .te__memc { fill: color-mix(in oklab, var(--hue-pharma) 78%, var(--plate-bg)); }
+  .te__memt { fill: color-mix(in oklab, var(--hue-biotech) 78%, var(--plate-bg)); }
+  .stage--tumor-ecosystem .stage__lab:nth-last-of-type(-n + 6) { background: color-mix(in oklab, var(--hue-api-materials) 24%, var(--room-base)); }
+  @media (prefers-reduced-motion: no-preference) {
+    .te__leak { animation: te-leak 4s linear var(--d) infinite; }
+    .te__vegf, .te__calm { animation: te-go var(--l, 7s) linear var(--d) infinite; }
+    .te__try { animation: te-try 3s ease-in-out var(--d) infinite; }
+    .te__r0 { animation: plate-pulse 2.4s ease-in-out infinite; }
+    .te__float { animation: te-float 6s ease-in-out infinite alternate; }
+    .te__float--b { animation-delay: -3s; }
+  }
+  @keyframes te-leak { from { transform: none; opacity: 1; } 70% { opacity: 0.9; } to { transform: translate(var(--dx), var(--dy)); opacity: 0; } }
+  @keyframes te-go { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+  @keyframes te-try { 0%, 100% { transform: none; } 45%, 55% { transform: translate(var(--dx), var(--dy)); } }
+  @keyframes te-float { from { translate: 0 0; } to { translate: -5px 3px; } }
+</style>

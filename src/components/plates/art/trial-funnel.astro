@@ -1,79 +1,67 @@
 ---
 /**
- * 臨床試驗漏斗: 100 programs (one drug for one disease) enter phase 1. Each row = a stage: who takes part (left) and how many of the 100 dots are
- * still in play when it starts (right). 100 → 52 → 15 → 8.7 → 7.9 follow from the success rates in meta/trial-funnel.json.
+ * 一萬個候選，剩下一個: a river of candidates that narrows at five gates while the crowd on the bank and the coin stacks grow.
+ * One 3D landscape sculpted in scripts/illustrations/shapes/trial-land.mjs; everything in it is counted (10,000 molecules,
+ * 250, 13 → 7 → 2 → 1 → 1, 100 + 300 + 3,000 people, one coin per million US dollars, one lamp per year). It is photographed
+ * once as a whole and once per step with that step's survivors lit; the SVG here only adds the current.
  */
+import type { ImageMetadata } from 'astro';
+import Stage, { type StageLabel } from '../Stage.astro';
+
 interface Props {
   height?: 'normal' | 'hero' | undefined;
 }
-const rows = [
-  { on: '1', name: '一期', ask: '安全嗎？', who: '20–100 人', time: '數個月', left: 100, hue: 'research-tools' },
-  { on: '2', name: '二期', ask: '有沒有用？', who: '最多數百人', time: '數個月到 2 年', left: 52, hue: 'clinical-cro' },
-  { on: '3', name: '三期', ask: '比現有做法好嗎？', who: '300–3,000 人', time: '1 到 4 年', left: 15, hue: 'cdmo' },
-  { on: '4', name: '送審', ask: '利大於弊嗎？', who: '主管機關審查', time: '', left: 8.7, hue: 'payers' },
-  { on: '4', name: '核准', ask: '', who: '可以上市', time: '', left: 7.9, hue: 'pharma' },
+const pics = import.meta.glob<{ default: ImageMetadata }>('../../../assets/anatomy/tf-*.avif', { eager: true });
+const photo = (id: string, [x, y, w, h]: readonly number[], cls = '') =>
+  (['light', 'dark'] as const).map((t) => `<image href="${pics[`../../../assets/anatomy/${id}-${t}.avif`]!.default.src}" x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="none" class="only-${t} ${cls}"/>`).join('');
+const tile = (n: number, id: string, r: readonly number[]) => photo(id, r, `tf__t tf__t${n}`);
+const scene = photo('tf-whole', [0, -170, 1200, 1040]) + tile(1, 'tf-lake', [55, 135, 395, 250]) + tile(2, 'tf-animals', [315, 180, 440, 270]) + tile(3, 'tf-one', [475, 190, 410, 250]) + tile(4, 'tf-two', [585, 185, 510, 305]) + tile(5, 'tf-three', [590, 105, 610, 430]) + tile(6, 'tf-harbour', [835, 390, 365, 310]);
+const current = '<path d="M250 262C290 240 306 236 338 240S400 262 440 272S530 316 585 344S664 382 712 402S800 446 862 470S950 512 1000 536S1050 562 1078 578" class="tf__run"/>';
+const labels: StageLabel[] = [
+  { at: [150, 330], t: '一萬個候選分子', s: '湖裡每一個都畫出來了', side: 'c', look: 'chip', show: '0', w: 11, narrow: '0', atNarrow: [196, 340] },
+  { at: [440, 176], to: [440, 236], t: '動物試驗 250 個', side: 't', look: 'chip', show: '0', narrow: '' },
+  { at: [545, 520], to: [580, 352], t: '進入人體試驗約 13 個', side: 'b', look: 'chip', show: '0', w: 12, narrow: '0', atNarrow: [545, 560] },
+  { at: [1000, 126], to: [1000, 168], t: '三期試驗最多 3,000 人', s: '也是一個一個畫的', side: 't', look: 'chip', show: '0', w: 14, narrow: '0', atNarrow: [880, 120] },
+  { at: [840, 572], to: [990, 372], t: '一枚金幣是 100 萬美元', side: 'b', look: 'chip', show: '0', w: 13, narrow: '' },
+  { at: [1112, 662], to: [1104, 610], t: '最後核准 1 個', side: 'b', look: 'chip', show: '0', w: 10, narrow: '0', atNarrow: [985, 700] },
+  { at: [178, 178], to: [262, 214], t: '亮起來的 250 個', s: '初步測試有希望，可以往下走', side: 'c', look: 'chip', show: '1', w: 13, atNarrow: [215, 178] },
+  { at: [150, 316], t: '留在湖裡的 9,750 個', s: '沒有作用、太毒，或做不成藥', side: 'c', look: 'chip', show: '1', w: 13, narrow: '1', atNarrow: [215, 352] },
+  { at: [402, 160], to: [344, 204], t: '第一道閘門', s: '篩選與改良', side: 'c', look: 'chip', show: '1', narrow: '' },
+  { at: [660, 236], to: [530, 292], t: '250 個進來，約 13 個出去', s: '有毒、吸收不好的停在這裡', side: 'c', look: 'chip', show: '2', w: 13, narrow: '2', atNarrow: [470, 208] },
+  { at: [690, 392], to: [560, 440], t: '約 1,200 萬美元', s: '12 枚金幣', side: 'c', look: 'chip', show: '2', narrow: '2', atNarrow: [430, 452] },
+  { at: [368, 372], to: [406, 392], t: '實驗室', s: '細胞與動物', side: 'c', look: 'chip', show: '2', narrow: '' },
+  { at: [728, 236], to: [636, 276], t: '最多 100 人', s: '多半是健康的自願者', side: 'c', look: 'chip', show: '3', w: 11, narrow: '3', atNarrow: [646, 222] },
+  { at: [780, 372], to: [622, 352], t: '13 個進來，7 個過關', s: '灰色的停在這裡', side: 'c', look: 'chip', show: '3', w: 12, narrow: '3', atNarrow: [672, 418] },
+  { at: [522, 404], to: [592, 404], t: '約 700 萬美元', side: 'c', look: 'chip', show: '3', narrow: '3', atNarrow: [540, 416] },
+  { at: [890, 238], to: [762, 304], t: '最多數百人', s: '有這個病的人，圖上畫 300 人', side: 'c', look: 'chip', show: '4', w: 12, narrow: '4', atNarrow: [812, 226] },
+  { at: [900, 400], to: [742, 398], t: '7 個進來，2 個過關', s: '最難的一關', side: 'c', look: 'chip', show: '4', w: 12, narrow: '4', atNarrow: [812, 446] },
+  { at: [628, 450], to: [682, 462], t: '約 2,100 萬美元', side: 'c', look: 'chip', show: '4', narrow: '4', atNarrow: [656, 440] },
+  { at: [846, 158], t: '用新藥的一組', s: '1,500 人', side: 'c', look: 'chip', show: '5', narrow: '5', atNarrow: [866, 138] },
+  { at: [1100, 158], t: '對照組', s: '1,500 人，用安慰劑或現有治療', side: 'c', look: 'chip', show: '5', w: 9, narrow: '5', atNarrow: [1088, 142] },
+  { at: [1128, 436], to: [1016, 376], t: '約 8,900 萬美元', s: '89 枚金幣，最花錢的一關', side: 'c', look: 'chip', show: '5', w: 10, narrow: '5', atNarrow: [1100, 440] },
+  { at: [754, 470], to: [850, 466], t: '2 個進來，1 個送審', side: 'c', look: 'chip', show: '5', w: 11, narrow: '5', atNarrow: [870, 505] },
+  { at: [1146, 446], to: [1112, 462], t: '主管機關', side: 'c', look: 'chip', show: '6', narrow: '6', atNarrow: [1130, 420] },
+  { at: [930, 454], to: [1040, 508], t: '堆成小山的試驗資料', s: '安全、療效、製造都要看', side: 'c', look: 'chip', show: '6', w: 11, narrow: '6', atNarrow: [968, 440] },
+  { at: [1128, 658], to: [1106, 606], t: '核准的那一顆出海', side: 'b', look: 'chip', show: '6', w: 11, narrow: '6', atNarrow: [1090, 660] },
 ];
-const dots = Array.from({ length: 100 }, (_, i) => i);
-/** share of dot i that is filled when `left` of 100 remain */
-const fill = (i: number, left: number) => Math.max(0, Math.min(1, left - i));
 ---
 
-<div class="tf">
-  <ol class="tf__rows">
-    {
-      rows.map((r) => (
-        <li class="tf__row" data-on={r.on} style={`--k: var(--hue-${r.hue})`}>
-          <p class="tf__name">
-            <b>{r.name}</b>
-            {r.ask && <span>{r.ask}</span>}
-          </p>
-          <p class="tf__who">
-            {r.who}
-            {r.time && <span>{r.time}</span>}
-          </p>
-          <svg class="tf__dots" viewBox="0 0 500 44" aria-hidden="true" focusable="false">
-            {dots.map((i) => {
-              const x = 6 + Math.floor(i / 4) * 20;
-              const y = 6 + (i % 4) * 10.6;
-              const f = fill(i, r.left);
-              return (
-                <>
-                  <circle cx={x} cy={y} r="4.2" class="tf__off" />
-                  {f > 0 && <circle cx={x} cy={y} r={(4.2 * Math.sqrt(f)).toFixed(2)} class="tf__in" />}
-                </>
-              );
-            })}
-          </svg>
-          <p class="tf__left">
-            <b>{r.left}</b>
-          </p>
-        </li>
-      ))
-    }
-  </ol>
-  <p class="tf__note">圓點代表 100 個進入一期的開發案，實心的是走到這一站時還留下的。</p>
-</div>
+<Stage
+  id="trial-funnel"
+  cams={[[0, 0, 1200], [60, 140, 380], [312, 212, 470], [480, 198, 400], [590, 195, 500], [592, 132, 606], [838, 420, 360]]}
+  camsNarrow={[[70, -130, 1000], [120, 152, 230], [326, 200, 276], [500, 200, 232], [600, 198, 290], [782, 110, 418], [905, 398, 290]]}
+  labels={labels}
+>
+  <Fragment set:html={scene + current} />
+</Stage>
 
 <style is:inline>
-  .tf { padding: clamp(0.9rem, 2.6cqi, 2rem); }
-  .tf__rows { display: grid; gap: 0.5rem; margin: 0; padding: 0; list-style: none; }
-  .tf__row { display: grid; grid-template-columns: 9.5rem 8rem minmax(0, 1fr) 5rem; align-items: center; gap: 1rem; padding: 0.8rem 1.1rem; border-radius: var(--radius-m); background: color-mix(in oklab, var(--k) 13%, var(--room-base)); }
-  .tf__row p { margin: 0; line-height: 1.45; }
-  .tf__name { display: grid; }
-  .tf__name b { font-size: var(--fs-l); }
-  .tf__name span, .tf__who span { font-size: var(--fs-s); color: var(--c-fg-muted); }
-  .tf__who { display: grid; font-weight: var(--fw-semibold); font-size: var(--fs-s); }
-  .tf__who span { font-weight: var(--fw-regular); }
-  .tf__dots { inline-size: 100%; block-size: auto; }
-  .tf__off { fill: color-mix(in oklab, var(--k) 24%, var(--room-base)); }
-  .tf__in { fill: var(--k); }
-  .tf__left { text-align: end; white-space: nowrap; }
-  .tf__left b { font-size: var(--fs-2xl); font-variant-numeric: tabular-nums; line-height: 1; }
-  .tf__note { margin: 0.8rem 0 0; font-size: var(--fs-s); color: var(--c-fg-muted); }
-  @container plate (max-width: 44rem) {
-    .tf__row { grid-template-columns: minmax(0, 1fr) auto; gap: 0.4rem 0.8rem; padding: 0.7rem 0.8rem; }
-    .tf__dots { grid-column: 1 / -1; }
-    .tf__left { grid-column: 2; grid-row: 1; }
-    .tf__who { grid-column: 1 / -1; display: flex; gap: 0.7em; }
+  .stage--trial-funnel { background: var(--plate-bg); }
+  .tf__t { opacity: 0; visibility: hidden; transition: opacity 0.5s ease, visibility 0.5s; }
+  bm-plate[data-step='1'] .tf__t1, bm-plate[data-step='2'] .tf__t2, bm-plate[data-step='3'] .tf__t3, bm-plate[data-step='4'] .tf__t4, bm-plate[data-step='5'] .tf__t5, bm-plate[data-step='6'] .tf__t6 { opacity: 1; visibility: visible; }
+  .tf__run { fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-dasharray: 5 21; opacity: 0.6; }
+  @media (prefers-reduced-motion: no-preference) {
+    .tf__run { animation: tf-run 2.4s linear infinite; }
   }
+  @keyframes tf-run { to { stroke-dashoffset: -52; } }
 </style>

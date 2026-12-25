@@ -1,87 +1,87 @@
 ---
 /**
- * 誰付錢: the same medicine, two payment systems side by side. Boxes are the parties, amber arrows are money; the grey
- * dashed arrow in the US column is the rebate the maker pays the PBM. Text only; sources in meta/money-flow.json.
+ * 誰付錢給誰: Taiwan on the left shore, the United States on the right, the drug maker on the island between them.
+ * One 3D scene sculpted in scripts/illustrations/shapes/money-land.mjs (its ROADS are the routes below); the coin stacks are counted.
+ * The SVG here only moves: amber dots are money, blue dashes are medicine.
  */
+import type { ImageMetadata } from 'astro';
+import Stage, { type StageLabel } from '../Stage.astro';
+
 interface Props {
   height?: 'normal' | 'hero' | undefined;
 }
-type Node = { on: string; who: string; does: string; hue: string; via?: string };
-const tw: Node[] = [
-  { on: '1', who: '民眾、雇主、政府', does: '分攤保險費；民眾就醫時另付部分負擔', hue: 'providers', via: '保險費' },
-  { on: '1', who: '健保署', does: '唯一的健保保險人；和專家、被保險人、雇主、醫界等代表擬訂給付規定與支付價，衛福部核定', hue: 'payers', via: '依支付標準付款' },
-  { on: '1', who: '醫院、診所、藥局', does: '看診、開藥、調劑，再向健保署申報費用', hue: 'digital-health', via: '進貨價（市場交易價）' },
-  { on: '1', who: '藥廠與代理商', does: '供貨給醫院和藥局，並申報實際售價', hue: 'pharma' },
-];
-const us: Node[] = [
-  { on: '2 3', who: '雇主與員工', does: '一起繳保費；看病時另付部分負擔', hue: 'providers', via: '保險費' },
-  { on: '2 3', who: '保險公司，或自己承擔費用的雇主', does: '承擔醫療費和藥費，藥費委外管理', hue: 'payers', via: '付藥費，並委託管理' },
-  { on: '2 3', who: '藥品福利管理公司（PBM）', does: '擬訂藥品名單，和藥廠談回扣', hue: 'distribution-pharmacy', via: '付藥費' },
-  { on: '2', who: '藥局與批發商', does: '藥局向批發商進貨、調劑給病人；批發商向藥廠進貨', hue: 'digital-health', via: '進貨價' },
-  { on: '2 3', who: '藥廠', does: '自己訂牌價，再付回扣給 PBM', hue: 'pharma' },
-];
-const cols = [
-  { title: '台灣全民健保', sub: '單一保險人，支付價由官方核定', on: '1', nodes: tw },
-  { title: '美國商業保險', sub: '很多家各自談，牌價和實際付的不一樣', on: '2 3', nodes: us },
+const pics = import.meta.glob<{ default: ImageMetadata }>('../../../assets/anatomy/mf-*.avif', { eager: true });
+const photo = (id: string, [x, y, w, h]: readonly number[], cls = '') =>
+  (['light', 'dark'] as const).map((t) => `<image href="${pics[`../../../assets/anatomy/${id}-${t}.avif`]!.default.src}" x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="none" class="only-${t} ${cls}"/>`).join('');
+const tile = (n: number, id: string, r: readonly number[]) => photo(id, r, `mf__t mf__t${n}`);
+const scene = photo('mf-whole', [0, -170, 1200, 1040]) + tile(1, 'mf-premium', [0, 130, 610, 400]) + tile(2, 'mf-care', [180, 120, 680, 440]) + tile(3, 'mf-payers', [760, 40, 440, 310]) + tile(4, 'mf-chain', [455, 120, 745, 450]) + tile(5, 'mf-rebate', [590, 110, 500, 310]);
+type P = readonly [number, number];
+/** smooth line through points */
+const line = (p: readonly P[]) => p.slice(1).reduce((d, q, i) => { const a = p[Math.max(0, i - 1)]!, b = p[i]!, n = p[Math.min(p.length - 1, i + 2)]!, f = (v: number) => v.toFixed(0); return `${d}C${f(b[0] + (q[0] - a[0]) / 6)} ${f(b[1] + (q[1] - a[1]) / 6)} ${f(q[0] - (n[0] - b[0]) / 6)} ${f(q[1] - (n[1] - b[1]) / 6)} ${f(q[0])} ${f(q[1])}`; }, `M${p[0]![0]} ${p[0]![1]}`);
+const money = (show: string, ...p: P[]) => { const d = line(p); return `<g data-show="${show}"><path d="${d}" class="mf__m0"/><path d="${d}" class="mf__m"/></g>`; };
+const goods = (show: string, ...p: P[]) => { const d = line(p); return `<g data-show="${show}"><path d="${d}" class="mf__g0"/><path d="${d}" class="mf__g"/></g>`; };
+const flows = [
+  money('0 1', [142, 462], [190, 432], [238, 392]), money('0 1', [106, 330], [165, 352], [226, 362]), money('0 1', [238, 196], [196, 246], [196, 316], [232, 352]),
+  money('0 2', [330, 384], [372, 428], [420, 480]), money('0 2', [348, 362], [420, 344], [492, 322]), money('0 2', [290, 398], [306, 456], [338, 544]), money('2', [128, 500], [262, 510], [410, 494]),
+  money('0 2', [470, 484], [526, 436], [556, 384], [604, 306], [634, 234]), money('2', [506, 324], [540, 342], [562, 366]),
+  goods('0 2', [650, 236], [622, 308], [574, 390], [536, 448], [486, 494]),
+  money('0 3 4', [1128, 292], [1072, 318], [1012, 336]), money('0 3', [918, 172], [950, 226], [1046, 262], [1072, 372], [1034, 482]), money('0 3', [990, 344], [1000, 410], [1010, 482]),
+  money('0 4 5', [962, 344], [922, 362], [880, 372]), money('0 4', [846, 384], [836, 450], [868, 548]), money('0 4', [1072, 604], [980, 592], [898, 556]), money('0 4', [850, 554], [798, 510], [776, 452], [738, 340], [692, 236]),
+  goods('0 4', [676, 238], [716, 340], [758, 458], [788, 520], [842, 566]), goods('4', [900, 568], [980, 604], [1066, 616]),
+  money('5', [706, 226], [756, 306], [818, 372]), money('5', [882, 388], [928, 380], [972, 360]),
+].join('');
+const labels: StageLabel[] = [
+  { at: [286, 236], to: [286, 270], t: '台灣：一個健保署', s: '保險費都交到這裡', side: 't', look: 'chip', show: '0', w: 11, narrow: '0', atNarrow: [292, 214] },
+  { at: [966, 196], to: [966, 232], t: '美國：很多家各付各的', side: 't', look: 'chip', show: '0', w: 11, narrow: '0', atNarrow: [900, 232] },
+  { at: [646, 106], to: [646, 132], t: '同一家藥廠', side: 't', look: 'chip', show: '0', narrow: '0', atNarrow: [646, 100] },
+  { at: [650, 560], t: '金色的點是錢', s: '藍色的線是藥', side: 'c', look: 'chip', show: '0', narrow: '0', atNarrow: [650, 540] },
+  { at: [150, 478], to: [150, 428], t: '民眾 2,474 億', side: 'b', look: 'chip', show: '1', narrow: '1', atNarrow: [128, 474] },
+  { at: [92, 232], to: [132, 268], t: '民營雇主 2,314 億', side: 't', look: 'chip', show: '1', w: 12, narrow: '1', atNarrow: [104, 226] },
+  { at: [380, 170], to: [314, 176], t: '政府 1,802 億', side: 'r', look: 'chip', show: '1', narrow: '1', atNarrow: [286, 146] },
+  { at: [466, 416], to: [344, 330], t: '健保署', s: '一般保費共 6,590 億元，66 枚金幣', side: 'c', look: 'chip', show: '1', w: 11, narrow: '1', atNarrow: [330, 446] },
+  { at: [286, 236], to: [286, 270], t: '健保署付錢', side: 't', look: 'chip', show: '2', narrow: '' },
+  { at: [330, 486], to: [404, 456], t: '醫院、診所、藥局', s: '先看病給藥，再申請費用', side: 'c', look: 'chip', show: '2', w: 12, narrow: '2', atNarrow: [390, 520] },
+  { at: [572, 470], to: [532, 398], t: '2025 年藥費 2,662 億', s: '占健保醫療費用 28.8%', side: 'b', look: 'chip', show: '2', w: 12, narrow: '2', atNarrow: [566, 440] },
+  { at: [724, 246], to: [672, 200], t: '藥廠或代理商', s: '要申報實際賣價', side: 'b', look: 'chip', show: '2', w: 10, narrow: '2', atNarrow: [600, 260] },
+  { at: [1146, 262], to: [1090, 262], t: '私人保險 31%', s: '多半由雇主和員工出錢', side: 'c', look: 'chip', show: '3', w: 8, narrow: '3', atNarrow: [1130, 320] },
+  { at: [1006, 100], to: [980, 140], t: 'Medicare 21%', s: '年長者等', side: 't', look: 'chip', show: '3', narrow: '3', atNarrow: [900, 82] },
+  { at: [1110, 128], to: [1012, 158], t: 'Medicaid 18%', s: '低收入者', side: 't', look: 'chip', show: '3', narrow: '3', atNarrow: [1090, 128] },
+  { at: [864, 268], to: [920, 262], t: '保險公司', s: '不只一家', side: 'c', look: 'chip', show: '3', narrow: '3', atNarrow: [870, 288] },
+  { at: [800, 236], to: [842, 290], t: '藥品福利管理公司（PBM）', s: '替保險公司管藥品名單', side: 't', look: 'chip', show: '4', w: 12, narrow: '4', atNarrow: [812, 236] },
+  { at: [960, 508], to: [890, 520], t: '藥局', side: 'r', look: 'chip', show: '4', narrow: '4', atNarrow: [926, 500] },
+  { at: [700, 470], to: [778, 424], t: '批發商', side: 'c', look: 'chip', show: '4', narrow: '4', atNarrow: [712, 486] },
+  { at: [560, 180], to: [610, 190], t: '藥廠', side: 'l', look: 'chip', show: '4', narrow: '' },
+  { at: [1112, 556], to: [1062, 566], t: '病人自付一部分', side: 'c', look: 'chip', show: '4', w: 8, narrow: '' },
+  { at: [800, 180], to: [840, 292], t: '名單上的好位置', s: '最上層黃色那格', side: 't', look: 'chip', show: '5', w: 10, narrow: '5', atNarrow: [820, 214] },
+  { at: [690, 338], to: [748, 298], t: '藥廠付回扣給 PBM', side: 'c', look: 'chip', show: '5', w: 9, narrow: '5', atNarrow: [720, 372] },
+  { at: [994, 384], to: [928, 380], t: '再轉給保險公司和雇主', side: 'c', look: 'chip', show: '5', w: 11, narrow: '5', atNarrow: [932, 414] },
 ];
 ---
 
-<div class="mf">
-  {
-    cols.map((c) => (
-      <section class="mf__col" data-on={c.on}>
-        <h4 class="mf__title">
-          {c.title}
-          <span>{c.sub}</span>
-        </h4>
-        <ol class="mf__nodes">
-          {c.nodes.map((n) => (
-            <li data-on={n.on} style={`--k: var(--hue-${n.hue})`}>
-              <div class="mf__box">
-                <b>{n.who}</b>
-                <span>{n.does}</span>
-              </div>
-              {n.via && (
-                <p class="mf__via">
-                  <i aria-hidden="true" />
-                  {n.via}
-                </p>
-              )}
-            </li>
-          ))}
-        </ol>
-        {c.nodes === us && (
-          <p class="mf__rebate" data-on="3">
-            <span>回扣</span>
-          </p>
-        )}
-      </section>
-    ))
-  }
-</div>
+<Stage
+  id="money-flow"
+  cams={[[0, 0, 1200], [0, 148, 600], [188, 146, 664], [764, 74, 436], [458, 138, 742], [598, 124, 480]]}
+  camsNarrow={[[230, -10, 760], [10, 118, 400], [250, 142, 410], [806, 26, 394], [600, 136, 410], [636, 126, 370]]}
+  labels={labels}
+>
+  <Fragment set:html={scene + flows} />
+</Stage>
 
 <style is:inline>
-  .mf { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(0.9rem, 3cqi, 2.5rem); padding: clamp(0.9rem, 2.6cqi, 2rem); }
-  .mf__col { position: relative; display: flex; flex-direction: column; min-width: 0; }
-  .mf__title { margin: 0 0 0.9rem; font-size: var(--fs-l); line-height: 1.4; }
-  .mf__title span { display: block; font-size: var(--fs-s); font-weight: var(--fw-regular); color: var(--c-fg-muted); }
-  .mf__nodes { flex: 1; display: flex; flex-direction: column; justify-content: space-between; margin: 0; padding: 0; list-style: none; }
-  .mf__nodes > li { display: flex; flex-direction: column; }
-  .mf__nodes > li:not(:last-child) { flex: 1; }
-  .mf__box { display: grid; padding: 0.65rem 1rem; border-radius: var(--radius-m); background: color-mix(in oklab, var(--k) 20%, var(--room-base)); line-height: 1.5; }
-  .mf__box span { font-size: var(--fs-s); color: var(--c-fg-muted); }
-  .mf__via { flex: 1; display: flex; align-items: center; gap: 0.7rem; margin: 0; min-block-size: 2.9rem; padding-inline-start: 1.6rem; font-size: var(--fs-s); font-weight: var(--fw-semibold); }
-  .mf__via i { position: relative; align-self: stretch; inline-size: 0.4rem; margin-block-end: 0.5rem; background: repeating-linear-gradient(0deg, var(--art-glow) 0 9px, transparent 9px 16px); }
-  .mf__via i::after { content: ''; position: absolute; inset-block-end: -0.5rem; inset-inline-start: 50%; translate: -50% 0; border: 0.5rem solid transparent; border-block-start-color: var(--art-glow); border-block-end: 0; }
-  .mf__col:last-child { padding-inline-end: 2.6rem; }
-  .mf__rebate { position: absolute; inset-inline-end: 0; inset-block: 56% 2rem; inline-size: 2rem; margin: 0; border: 3px dashed var(--c-border-strong); border-inline-start: 0; border-radius: 0 0.8rem 0.8rem 0; }
-  .mf__rebate::before { content: ''; position: absolute; inset-block-start: -0.55rem; inset-inline-start: -0.3rem; border: 0.45rem solid transparent; border-inline-end-color: var(--c-border-strong); border-inline-start: 0; }
-  .mf__rebate span { position: absolute; word-break: break-all; inset-block-start: 50%; inset-inline-end: -0.95rem; translate: 0 -50%; inline-size: 1.7em; padding: 0.5rem 0; border-radius: var(--radius-pill); background: var(--room-base); font-size: 0.8rem; font-weight: var(--fw-bold); line-height: 1.3; text-align: center; }
+  .stage--money-flow { background: var(--plate-bg); }
+  .mf__t { opacity: 0; visibility: hidden; transition: opacity 0.5s ease, visibility 0.5s; }
+  bm-plate[data-step='1'] .mf__t1, bm-plate[data-step='2'] .mf__t2, bm-plate[data-step='3'] .mf__t3, bm-plate[data-step='4'] .mf__t4, bm-plate[data-step='5'] .mf__t5 { opacity: 1; visibility: visible; }
+  :is(.mf__m, .mf__m0, .mf__g, .mf__g0) { fill: none; stroke-linecap: round; }
+  :is(.mf__m, .mf__m0) { stroke-dasharray: 0.1 15.9; }
+  .mf__m0 { stroke: color-mix(in oklab, var(--art-glow) 45%, var(--art-ink)); stroke-width: 9; }
+  .mf__m { stroke: var(--art-glow); stroke-width: 6.4; }
+  :is(.mf__g, .mf__g0) { stroke-dasharray: 7 13; }
+  .mf__g0 { stroke: var(--art-ink); stroke-width: 6.6; opacity: 0.55; }
+  .mf__g { stroke: color-mix(in oklab, var(--hue-api-materials) 80%, var(--art-paper)); stroke-width: 4; }
   @media (prefers-reduced-motion: no-preference) {
-    .mf__via i { animation: mf-down 1.4s linear infinite; }
+    :is(.mf__m, .mf__m0) { animation: mf-m 1.1s linear infinite; }
+    :is(.mf__g, .mf__g0) { animation: mf-g 1.9s linear infinite; }
   }
-  @keyframes mf-down { to { background-position: 0 32px; } }
-  @container plate (max-width: 44rem) {
-    .mf { grid-template-columns: 1fr; gap: 1.8rem; }
-  }
+  @keyframes mf-m { to { stroke-dashoffset: -16; } }
+  @keyframes mf-g { to { stroke-dashoffset: -20; } }
 </style>

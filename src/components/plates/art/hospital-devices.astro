@@ -1,78 +1,112 @@
 ---
 /**
- * 醫院裡的醫材: six rooms and the Taiwanese risk class of the devices in them. Classes are looked up in TFDA's licence
- * dataset (meta/hospital-devices.json lists the source).
+ * 醫院裡的醫材: a hospital cut open like a doll's house, sculpted in scripts/illustrations/shapes/hospital.mjs (centimetres;
+ * same camera as the drawing units here). Every piece of equipment carries its Taiwanese risk class there, so the three class
+ * steps are photographs in which only that class is in colour. The round close-ups are the BodyParts3D body with a stent,
+ * a pacemaker and an artificial hip fitted to it (shapes/implants.mjs).
  */
-import { ci, pa, person, plant, r, times } from '../draw';
+import type { ImageMetadata } from 'astro';
+import Stage, { type StageLabel } from '../Stage.astro';
 
 interface Props {
   height?: 'normal' | 'hero' | undefined;
 }
-const bed = (x: number) => r(x, 88, 92, 6, 'm', 2) + r(x + 3, 94, 5, 26, 'n') + r(x + 84, 94, 5, 26, 'n') + r(x, 70, 5, 24, 'm', 1) + r(x + 6, 80, 20, 8, 'p', 3) + pa(`M${x + 10} 81c2 -10 14 -10 16 0z`, 'k2') + pa(`M${x + 26} 88c4 -15 44 -13 60 0z`, 'a');
-const rooms = [
-  { hue: 'providers', name: '病房', items: [['1', '電動病床'], ['1', '手動輪椅'], ['2', '輸液幫浦']],
-    svg: bed(14) + pa('M126 20v100M118 120h16M116 22h20', 'sm') + r(118, 24, 12, 18, 'c', 4) + r(120, 56, 16, 22, 'a', 2) + r(122, 59, 12, 7, 'night', 1) + pa('M124 42v14M120 70c-10 6 -16 8 -22 14', 'sa') + ci(168, 106, 13, 'n') + ci(168, 106, 9, 'c') + ci(190, 114, 5, 'n') + pa('M154 66v26h30v18M154 78h26', 'sm') },
-  { hue: 'medical-devices', name: '手術室', items: [['2', '手術燈'], ['2', '內視鏡'], ['2', '呼吸器']],
-    svg: pa('M100 0v14', 'sm') + pa('M70 26c8 -16 52 -16 60 0z', 'm') + ci(86, 26, 4, 'g') + ci(100, 26, 4, 'g') + ci(114, 26, 4, 'g') + pa('M78 30l-14 52h72l-14 -52z', 'halo') + r(48, 88, 104, 7, 'c', 3) + r(92, 95, 16, 20, 'm') + r(78, 114, 44, 6, 'n', 2) + pa('M62 88c4 -10 16 -10 20 0z', 'k1') + pa('M80 88c10 -14 52 -12 64 0z', 'b') + person(30, 120, { top: 'a', arm: 'out' }) + r(160, 42, 32, 24, 'n', 3) + r(163, 45, 26, 18, 'night', 2) + ci(176, 54, 6, 'hotc') + r(174, 66, 4, 54, 'm') + r(162, 86, 28, 20, 'a', 3) },
-  { hue: 'diagnostics-imaging', name: '影像室', items: [['2', '電腦斷層'], ['2', '磁振造影'], ['2', '超音波']],
-    svg: pa('M22 120v-48a40 40 0 0 1 80 0v48z', 'b') + ci(62, 72, 29, 'd') + ci(62, 72, 23, 'night') + `<g class="spin" style="transform-origin:62px 72px">${pa('M62 46v9M62 89v9M36 72h9M79 72h9', 'scan')}</g>` + r(52, 86, 92, 7, 'c', 3) + r(112, 93, 12, 27, 'm') + pa('M56 86c3 -9 14 -9 17 0z', 'k3') + pa('M72 86c12 -12 48 -10 60 0z', 'a') + r(158, 46, 34, 28, 'n', 3) + r(161, 49, 28, 22, 'night', 2) + pa('M175 54l10 14h-20z', 'c') + r(168, 74, 14, 46, 'a', 3) },
-  { hue: 'research-tools', name: '檢驗科', items: [['1', '生化分析儀'], ['2', '採血管'], ['2', '血糖機']],
-    svg: r(8, 88, 184, 6, 'd', 1) + r(16, 94, 4, 26, 'n') + r(180, 94, 4, 26, 'n') + r(18, 36, 80, 52, 'b', 6) + r(25, 43, 30, 20, 'night', 2) + times(4, (i) => r(28 + i * 6, 59 - (i * 5) % 13, 4, 2 + ((i * 5) % 13), 'g')) + r(62, 48, 28, 5, 'p', 1) + r(62, 57, 28, 5, 'p', 1) + r(25, 70, 66, 11, 'd', 2) + times(5, (i) => r(108 + i * 11, 62, 7, 26, 'p', 3) + r(108 + i * 11, 72, 7, 16, 'hotc', 3) + r(107 + i * 11, 58, 9, 6, i % 2 ? 'a' : 'g', 2)) + r(170, 66, 17, 22, 'n', 4) + r(173, 69, 11, 9, 'p', 1) },
-  { hue: 'pharma', name: '身體裡', items: [['3', '心臟支架'], ['3', '心律調節器'], ['2', '人工髖關節']],
-    svg: pa('M100 8c-11 0 -17 8 -17 18c0 8 3 13 7 17v6c-20 4 -36 8 -40 26c-2 14 -2 28 -2 47h104c0 -19 0 -33 -2 -47c-4 -18 -20 -22 -40 -26v-6c4 -4 7 -9 7 -17c0 -10 -6 -18 -17 -18z', 'c') + pa('M112 66c-8 -8 -18 0 -12 10c4 8 12 12 14 14c4 -4 14 -10 14 -20c0 -10 -12 -12 -16 -4z', 'a') + r(74, 58, 17, 13, 'm', 5) + pa('M90 68c8 6 14 6 20 8', 'sm') + `<g transform="translate(172 34)">${r(-22, -9, 44, 18, 'p', 8)}${times(5, (i) => pa(`M${-18 + i * 8} -7l5 7l-5 7M${-13 + i * 8} -7l-5 7l5 7`, 'sn'))}</g>` + pa('M150 40c-14 8 -20 18 -26 26', 'flow') + `<g transform="translate(24 84)">${ci(0, -16, 9, 'm')}${pa('M-4 -10l-6 34h9l6 -30z', 'm')}</g>` },
-  { hue: 'digital-health', name: '回到家', items: [['2', '電子體溫計'], ['2', '日戴隱形眼鏡'], ['2', '連續血糖監測（部分第三等級）']],
-    svg: pa('M8 58l64 -48l64 48z', 'd') + r(18, 58, 108, 62, 'c') + r(30, 70, 26, 22, 'p', 2) + pa('M43 70v22M30 81h26', 'sa') + person(88, 120, { top: 'a', skin: 2 }) + ci(95, 100, 3, 'g') + r(150, 44, 34, 60, 'n', 6) + r(154, 50, 26, 44, 'night', 2) + pa('M157 82c6 0 6 -16 11 -16s5 10 9 10', 'scan') + pa('M98 98c18 -8 30 -20 50 -24', 'flow') + plant(190, 120) },
+const W = 1200, H = 675;
+const pics = import.meta.glob<{ default: ImageMetadata }>('../../../assets/anatomy/hosp-*.avif', { eager: true });
+const url = (id: string, t: string) => pics[`../../../assets/anatomy/${id}-${t}.avif`]!.default.src;
+const LAYERS: [string, [number, number, number, number], string?][] = [
+  ['hosp-all', [-20, -130, 1240, 940], '0 2 4 5 6'],
+  ['hosp-c1', [20, 230, 1000, 580], '1'],
+  ['hosp-c2', [-20, -130, 1240, 940], '2'],
+  ['hosp-c3', [420, 80, 760, 490], '3'],
+  ['hosp-or', [35, 105, 440, 270], '4'],
+  ['hosp-img', [40, 410, 660, 385], '5'],
+  ['hosp-dia', [370, 300, 440, 262], '6'],
 ];
-const LABEL: Record<string, string> = { '1': '第一等級', '2': '第二等級', '3': '第三等級' };
+const shots = LAYERS.flatMap(([id, [x, y, w, h], show]) => (['light', 'dark'] as const).map((t) => ({ src: url(id, t), t, show, style: `left:${(x / W) * 100}%;top:${(y / H) * 100}%;width:${(w / W) * 100}%;height:${(h / H) * 100}%` })));
+
+const f = (n: number) => +n.toFixed(1);
+/** round close-up of the inside of the body, tied to the place it belongs to */
+const lens = (step: string, id: string, cx: number, cy: number, r: number, from: readonly [number, number, number], zoom = 1.04) => {
+  const [x, y, q] = from, d = Math.hypot(cx - x, cy - y), a = Math.atan2(cy - y, cx - x), o = Math.acos((r - q) / d), P = (X: number, Y: number, R: number, s: number) => `${f(X - R * Math.cos(a + s * o))} ${f(Y - R * Math.sin(a + s * o))}`, w = r * 2 * zoom;
+  const img = (['light', 'dark'] as const).map((t) => `<image href="${url(id, t)}" x="${f(cx - w / 2)}" y="${f(cy - w / 2)}" width="${f(w)}" height="${f(w)}" class="only-${t}"/>`).join('');
+  return `<g data-show="${step}"><path d="M${P(x, y, q, 1)}L${P(cx, cy, r, 1)}L${P(cx, cy, r, -1)}L${P(x, y, q, -1)}Z" class="hosp__cone"/><circle cx="${x}" cy="${y}" r="${q}" class="hosp__eye"/><clipPath id="hosp-l${step}"><circle cx="${cx}" cy="${cy}" r="${r}"/></clipPath><circle cx="${cx}" cy="${cy}" r="${r}" class="hosp__in"/><g clip-path="url(#hosp-l${step})">${img}</g><circle cx="${cx}" cy="${cy}" r="${r}" class="hosp__ring"/></g>`;
+};
+// dialysis: blood leaves the patient (red), is cleaned in the filter and comes back (blue); a dashed light runs along the tubes
+const tubes = ([[462, 396], [665.6, 408.9]] as const).map(([x, y]) => `<path d="M${x} ${y}c6 3 16 1 23.5 -10.5" class="hosp__flow flow"/>`).join('');
+
+const chip = { side: 'c', look: 'chip' } as const;
+const labels: StageLabel[] = [
+  { at: [222, 128], t: '手術室', ...chip, show: '0', atNarrow: [230, 120] },
+  { at: [566, 160], t: '心導管室', ...chip, show: '0', atNarrow: [570, 152] },
+  { at: [908, 192], t: '加護病房', ...chip, show: '0', atNarrow: [906, 186] },
+  { at: [226, 306], t: '病房', ...chip, show: '0', atNarrow: [226, 300] },
+  { at: [570, 332], t: '洗腎室', ...chip, show: '0', atNarrow: [572, 328] },
+  { at: [890, 352], t: '檢驗科', ...chip, show: '0', atNarrow: [900, 346] },
+  { at: [330, 455], t: '電腦斷層', ...chip, show: '0', atNarrow: [240, 446] },
+  { at: [600, 470], t: '磁振造影', ...chip, show: '0', atNarrow: [532, 466] },
+  { at: [840, 494], t: '門診與大廳', ...chip, show: '0', atNarrow: [850, 494] },
+
+  { at: [206, 460], to: [182, 402], t: '電動病床', s: '第一等級', side: 'b', look: 'chip', show: '1', atNarrow: [214, 470] },
+  { at: [88, 336], to: [88, 378], t: '手動輪椅', side: 't', look: 'chip', show: '1', narrow: '1', atNarrow: [118, 340] },
+  { at: [218, 300], to: [212, 338], t: '點滴架', side: 't', look: 'chip', show: '1', narrow: '1', atNarrow: [250, 330] },
+  { at: [338, 330], to: [313, 384], t: '助行器', side: 't', look: 'chip', show: '1', atNarrow: [372, 344] },
+  { at: [800, 352], to: [828, 392], t: '生化分析儀', s: '驗血的大機器也是第一等級', side: 't', look: 'chip', show: '1', w: 13, narrow: '' },
+
+  { at: [300, 122], to: [291, 168], t: '手術機器人', side: 't', look: 'chip', show: '2', narrow: '2', atNarrow: [270, 108] },
+  { at: [566, 148], to: [560, 200], t: 'X 光血管攝影', side: 't', look: 'chip', show: '2', narrow: '' },
+  { at: [742, 178], to: [788, 236], t: '呼吸器', side: 't', look: 'chip', show: '2', narrow: '2', atNarrow: [752, 150] },
+  { at: [960, 184], to: [912, 240], t: '輸液幫浦', side: 't', look: 'chip', show: '2', narrow: '' },
+  { at: [500, 318], to: [490, 356], t: '洗腎機', side: 't', look: 'chip', show: '2', narrow: '2', atNarrow: [500, 312] },
+  { at: [240, 618], to: [240, 540], t: '電腦斷層', side: 'b', look: 'chip', show: '2', narrow: '2', atNarrow: [240, 640] },
+  { at: [530, 636], to: [527, 566], t: '磁振造影', side: 'b', look: 'chip', show: '2', narrow: '2', atNarrow: [520, 660] },
+  { at: [1052, 462], t: '人工髖關節', s: '放進身體裡，但多數是第二等級', ...chip, show: '2', w: 8, atNarrow: [900, 672] },
+
+  { at: [846, 512], to: [776, 484], t: '冠狀動脈支架', s: '撐開心臟的血管', side: 'r', look: 'chip', show: '3', w: 8, atNarrow: [876, 508] },
+  { at: [846, 366], to: [796, 360], t: '心律調節器', s: '心跳太慢時送出微弱電流', side: 'r', look: 'chip', show: '3', w: 9, atNarrow: [862, 344] },
+  { at: [1064, 172], to: [1026, 256], t: '心臟電擊去顫器', side: 't', look: 'chip', show: '3', narrow: '3', atNarrow: [950, 186] },
+  { at: [566, 128], to: [562, 212], t: '心導管室', s: '醫師從血管把支架送到冠狀動脈', side: 'b', look: 'chip', show: '3', w: 9, narrow: '' },
+
+  { at: [118, 146], to: [123, 200], t: '醫師操控台', s: '看著放大的畫面動手', side: 'b', look: 'chip', show: '4', w: 8, narrow: '4', atNarrow: [166, 142] },
+  { at: [290, 134], to: [288, 164], t: '機械手臂', s: '照醫師的手移動，不會自己開刀', side: 't', look: 'chip', show: '4', w: 10, narrow: '4', atNarrow: [330, 158] },
+  { at: [190, 318], to: [225, 237], t: '麻醉機', s: '送麻醉氣體並幫忙呼吸', side: 'b', look: 'chip', show: '4', w: 8, narrow: '4', atNarrow: [200, 312] },
+  { at: [402, 286], to: [378, 240], t: '器械台', side: 'b', look: 'chip', show: '4', narrow: '' },
+
+  { at: [330, 456], to: [276, 474], t: '電腦斷層（CT）', s: 'X 光管繞著人轉，幾分鐘完成', side: 'r', look: 'chip', show: '5', w: 9, atNarrow: [330, 446] },
+  { at: [110, 474], to: [116, 510], t: '隔著鉛玻璃操作', side: 't', look: 'chip', show: '5', narrow: '' },
+  { at: [620, 478], to: [576, 500], t: '磁振造影（MRI）', s: '用磁場和無線電波，沒有 X 光', side: 'r', look: 'chip', show: '5', w: 6.5, atNarrow: [520, 706] },
+
+  { at: [424, 440], to: [462, 396], t: '血液出來', s: '從手臂的血管接出', side: 'b', look: 'chip', show: '6', w: 9, narrow: '6', atNarrow: [494, 452] },
+  { at: [536, 338], to: [500, 380], t: '人工腎臟', s: '廢物和多餘水分穿過薄膜離開', side: 't', look: 'chip', show: '6', w: 10, narrow: '6', atNarrow: [560, 356] },
+  { at: [668, 356], to: [598, 364], t: '洗腎機', s: '控制流速、溫度與脫水量', side: 'r', look: 'chip', show: '6', w: 9, narrow: '6', atNarrow: [640, 524] },
+];
 ---
 
-<div class="hd">
-  <ul class="hd__key" aria-hidden="true">
-    <li data-c="1">第一等級：低風險</li>
-    <li data-c="2">第二等級：中風險</li>
-    <li data-c="3">第三等級：高風險</li>
-  </ul>
-  <ul class="hd__rooms">
-    {
-      rooms.map((x) => (
-        <li style={`--k: var(--hue-${x.hue})`}>
-          <svg class="art" viewBox="0 0 200 122" aria-hidden="true" focusable="false" style={`--k: var(--hue-${x.hue})`} set:html={x.svg} />
-          <h4>{x.name}</h4>
-          <ul>
-            {x.items.map(([c, name]) => (
-              <li data-on={c} data-c={c}>
-                {name}
-                <span class="sr-only">，{LABEL[c!]}</span>
-              </li>
-            ))}
-          </ul>
-        </li>
-      ))
-    }
-  </ul>
+<div class="hosp">
+  <div class="stage stage--hospital-devices" aria-hidden="true">
+    <div class="stage__cam">
+      {shots.map((s) => <img src={s.src} alt="" loading="lazy" decoding="async" class:list={[`only-${s.t}`, 'hosp__pic']} data-show={s.show} style={s.style} />)}
+    </div>
+  </div>
+  <Stage
+    id="hospital-devices"
+    class="hosp__top"
+    narrowAspect={[1, 0.86]}
+    cams={[[0, 0, 1200], [40, 262, 910], [36, 60, 1092], [422, 98, 752], [48, 118, 412], [58, 424, 604], [388, 316, 420]]}
+    camsNarrow={[[54, -115, 1070], [60, 292, 480], [36, -70, 1022], [482, 86, 560], [104, 122, 290], [172, 430, 412], [438, 320, 278]]}
+    labels={labels}
+  >
+    <Fragment set:html={lens('2', 'hosp-hip', 1066, 372, 62, [1020, 452, 5]) + lens('3', 'hosp-heart', 738, 424, 92, [563, 232, 8]) + `<g data-show="6">${tubes}</g>`} />
+  </Stage>
 </div>
 
 <style is:inline>
-  .hd { padding: clamp(0.8rem, 2cqi, 1.4rem); }
-  .hd ul { margin: 0; padding: 0; list-style: none; }
-  .hd__key { display: flex; flex-wrap: wrap; gap: 0.3rem 1.4rem; margin-block-end: 0.9rem !important; font-size: var(--fs-s); }
-  .hd [data-c] { display: flex; align-items: center; gap: 0.5rem; }
-  .hd [data-c]::before { content: attr(data-c); flex: none; display: grid; place-items: center; inline-size: 1.4rem; block-size: 1.4rem; font-size: 0.8rem; font-weight: var(--fw-bold); }
-  .hd [data-c='1']::before { border-radius: 50%; background: color-mix(in oklab, var(--hue-medical-devices) 30%, var(--room-base)); }
-  .hd [data-c='2']::before { border-radius: 0.3rem; background: var(--art-glow); color: var(--art-ink); }
-  .hd [data-c='3']::before { border-radius: 0.3rem; background: color-mix(in oklab, var(--hue-pharma) 62%, var(--art-ink)); color: var(--art-paper); }
-  .hd__rooms { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.7rem; }
-  .hd__rooms > li { overflow: hidden; border-radius: var(--radius-m); background: color-mix(in oklab, var(--k) 13%, var(--room-base)); }
-  .hd__rooms svg { display: block; inline-size: 100%; block-size: auto; padding: 0.7rem 0.6rem 0; border-block-end: 4px solid color-mix(in oklab, var(--k) 55%, var(--art-ink)); }
-  .hd__rooms h4 { margin: 0; padding: 0.6rem 0.9rem 0.1rem; font-size: var(--fs-m); }
-  .hd__rooms ul { padding: 0.1rem 0.9rem 0.9rem; font-size: var(--fs-s); line-height: 1.9; }
-  .hd .hotc { fill: var(--art-hot); }
-  @container plate (max-width: 48rem) {
-    .hd__rooms { grid-template-columns: 1fr 1fr; }
-  }
-  @container plate (max-width: 30rem) {
-    .hd__rooms { grid-template-columns: 1fr; }
-    .hd__rooms > li { display: grid; grid-template-columns: 9rem minmax(0, 1fr); grid-template-rows: auto 1fr; }
-    .hd__rooms svg { grid-row: 1 / span 2; align-self: center; border: 0; padding: 0.5rem 0 0.5rem 0.6rem; }
-  }
+  .hosp { position: relative; background: var(--plate-bg); }
+  .hosp__top { position: absolute; inset: 0; }
+  .hosp__pic { position: absolute; max-width: none; }
+  .hosp__cone { fill: color-mix(in oklab, var(--art-glow) 30%, transparent); }
+  .hosp__eye { fill: none; stroke: var(--art-glow); stroke-width: 2; }
+  .hosp__in { fill: var(--plate-bg); }
+  .hosp__ring { fill: none; stroke: var(--art-glow); stroke-width: 3.4; }
+  .hosp__flow { stroke: #fff !important; stroke-width: 1.1 !important; stroke-dasharray: 2.5 4 !important; }
 </style>
