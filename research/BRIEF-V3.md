@@ -29,6 +29,7 @@
 - `care` 依情況寫（早期、局部晚期、轉移、復發，或輕度、重度），講清楚目前的標準做法。`treatments` 依治療種類寫：是什麼、怎麼作用、用在誰身上、代表藥物。
 - `research` 要具體：在研究什麼、為什麼、走到哪個階段（`stage`：lab 實驗室與動物、phase1、phase2、phase3、review 送審中、new 近兩年剛由主管機關核准、clinical 在病人身上的研究但沒有藥物分期（檢驗、手術、照護）、practice 已在使用或指引更新）、已知的結果或限制。至少一則引用 2025–2026 年的來源。失敗的方向也值得寫。
 - `spot`、`picture` 從 schema 的清單選最接近的器官；沒有合適的就省略。例：陰莖癌用 spot m-torso-prostate、不放 picture。
+- `plates` 最多放兩張，選最切題的；`inheritance`、`gene-delivery`、`rna-medicines`、`mutation-types` 都很大，任選其中兩張為上限，頁面才不會超過 60 KB。
 - `trials.cond` 填 ClinicalTrials.gov 的英文病名查詢字串，先用 API 試過，確定結果相符。
 - `related` 只填名冊裡有的病症 id。`glossary` 只填已登記的名詞 id。
 - `editorial: {status: researched, author: <你的代號>}`。
