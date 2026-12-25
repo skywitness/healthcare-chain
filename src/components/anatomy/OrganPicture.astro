@@ -1,0 +1,21 @@
+---
+/** <OrganPicture id="lungs" alt="肺" /> — close-up of an organ, one file per theme. See BodySpot for sources. */
+import type { ImageMetadata } from 'astro';
+import index from '../../assets/anatomy/index.json';
+interface Props {
+  id: string;
+  alt: string;
+  eager?: boolean | undefined;
+  class?: string | undefined;
+}
+const { id, alt, eager = false, class: className } = Astro.props;
+const files = import.meta.glob<{ default: ImageMetadata }>('../../assets/anatomy/*.webp', { eager: true });
+const m = (index as Record<string, { w: number; h: number }>)[id];
+if (!m) throw new Error(`OrganPicture: no picture "${id}"`);
+---
+
+<div class:list={['organ', className]}>
+  {['light', 'dark'].map((t) => (
+    <img class={`only-${t}`} src={files[`../../assets/anatomy/${id}-${t}.webp`]!.default.src} width={m.w} height={m.h} alt={t === 'light' ? alt : ''} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+  ))}
+</div>

@@ -1,0 +1,229 @@
+---
+/**
+ * 疾病怎麼在家族裡傳下去: one valley with a grove of the 23 chromosome pairs, four families and a crowd standing in a bell
+ * shape. People, chromosomes, egg and mitochondria are sculpted (scripts/illustrations/shapes/{family,karyotype,eggcell}.mjs).
+ * Plinths and jumpers follow pedigree notation: square = male, round = female, filled = affected, half = carrier.
+ * Chromosome lengths and bands are real (hg38); the four children are the four equally likely results.
+ */
+import Stage, { type StageLabel } from '../Stage.astro';
+import { times } from '../draw';
+import { organ, seeded } from '../library';
+import anatomy from '../../../assets/anatomy/index.json';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+const A = anatomy as unknown as Record<string, { w: number; h: number; mm: number }>;
+const n = (v: number) => +v.toFixed(1);
+// every library picture is defined once and placed with <use>
+const defs = new Map<string, string>();
+const put = (id: string, x: number, y: number, w: number, attr = '') => {
+  const m = A[id]!, h = (w * m.h) / m.w;
+  if (!defs.has(id)) defs.set(id, `<symbol id="inh-${id}" viewBox="0 0 ${m.w} ${m.h}">${organ(id, m.w / 2, m.h / 2, m.w)}</symbol>`);
+  return `<use href="#inh-${id}" x="${n(x - w / 2)}" y="${n(y - h)}" width="${n(w)}" height="${n(h)}"${attr ? ` ${attr}` : ''}/>`;
+};
+const shade = (x: number, y: number, rx: number, ry = rx * 0.3) => `<ellipse cx="${n(x)}" cy="${n(y)}" rx="${n(rx)}" ry="${n(ry)}" class="inh__sh"/>`;
+/** a person whose feet stand at y; s = units per centimetre */
+const fig = (who: string, x: number, y: number, s: number) => { const w = A[`fam-${who}`]!.mm * s; return shade(x + 5 * s, y + 5 * s, 40 * s, 11 * s) + put(`fam-${who}`, x, y + 11 * s, w); };
+/** a chromosome standing at y; s = units per million base pairs */
+const chr = (id: string, x: number, y: number, s: number) => shade(x + 2, y, 13 * s + 4, 4) + put(`chr${id}`, x, y + 2, 28 * s);
+const glow = (x: number, y: number, r = 17) => `<circle cx="${n(x)}" cy="${n(y)}" r="${r}" class="inh__halo"/>`;
+/** a copy travelling from a parent to a child */
+const run = (x0: number, y0: number, x1: number, y1: number, k: 'f' | 'm' | 'alt') => {
+  const d = `M${n(x0)} ${n(y0)}C${n(x0)} ${n(y0 + (y1 - y0) * 0.62)} ${n(x1)} ${n(y1 - (y1 - y0) * 0.62)} ${n(x1)} ${n(y1)}`;
+  return `<path d="${d}" class="inh__run inh__run--${k}"/><path d="${d}" class="inh__go inh__go--${k}"/>`;
+};
+
+type Copy = { id: string; alt: boolean };
+interface Family { cx: number; top: number; pa: string; ma: string; s: number; ks: number; len: { f: [number, number]; m: number }; tip: 'p' | 'q'; f: [Copy, Copy]; m: [Copy, Copy]; kids: string[]; on: string; extra?: string }
+/** parents behind, four children in front: every child is one of the four equally likely pairs */
+const family = (o: Family) => {
+  const { cx, top, s, ks } = o, py = top + 330, ky = top + 590;
+  const fx = [cx - 172, cx - 142], mx = [cx + 142, cx + 172], kx = [0, 1, 2, 3].map((i) => cx - 261 + i * 174);
+  const L = (side: 'f' | 'm', i: number) => (side === 'f' ? o.len.f[i]! : o.len.m);
+  const tipY = (base: number, len: number, k: number) => (o.tip === 'p' ? base - len * k + 5 * k : base - 7 * k);
+  const parents = (['f', 'm'] as const).map((side) => o[side].map((c, i) => { const x = (side === 'f' ? fx : mx)[i]!, y = tipY(py, L(side, i), s); return (c.alt ? glow(x, y) : '') + chr(c.id, x, py, s); }).join('')).join('');
+  const runs: string[] = [], pairs: string[] = [], people: string[] = [];
+  o.kids.forEach((who, i) => {
+    const a = i >> 1, b = i & 1, x = kx[i]!, F = o.f[a]!, M = o.m[b]!, px = [x + 40, x + 68];
+    runs.push(run(fx[a]!, py + 6, px[0]!, ky - L('f', a) * ks - 8, F.alt ? 'alt' : 'f'), run(mx[b]!, py + 6, px[1]!, ky - L('m', b) * ks - 8, M.alt ? 'alt' : 'm'));
+    pairs.push(...([[F, 0, L('f', a)], [M, 1, L('m', b)]] as const).map(([c, j, l]) => (c.alt ? glow(px[j]!, tipY(ky, l, ks), 14) : '') + chr(c.id, px[j]!, ky, ks)));
+    people.push(fig(who, x - 26, ky, 0.98));
+  });
+  return `<g data-on="${o.on}">${o.extra ?? ''}${fig(o.pa, cx - 252, py, 1.04)}${fig(o.ma, cx + 252, py, 1.04)}${parents}</g><g data-on="${o.on}" class="inh__runs inh__runs--${o.on}">${[...runs].sort((a, b) => +a.includes('--alt') - +b.includes('--alt')).join('')}</g><g data-on="${o.on}">${people.join('')}${pairs.join('')}</g>`;
+};
+const c = (id: string, alt = false): Copy => ({ id: id + (alt ? '-alt' : ''), alt });
+
+/* the land: ridges with short grass, a village on the far slopes */
+const rnd = seeded(41);
+const ridges = ([[176, 16, 0.0031, 0.6], [352, 14, 0.0042, 2.1], [500, 16, 0.0036, 4.4], [690, 20, 0.0029, 1.2], [868, 18, 0.0038, 3.3], [1050, 16, 0.0033, 5.2], [1210, 14, 0.0041, 0.3]] as const).map(([y, a, k, p]) => (x: number) => y + a * Math.sin(x * k + p) + a * 0.4 * Math.sin(x * k * 2.7 + p * 2));
+const land = ridges.map((f, i) => {
+  let d = `M-500 2200V${n(f(-500))}`, g = '';
+  for (let x = -450; x <= 2950; x += 50) d += `L${x} ${n(f(x))}`;
+  for (let x = -480; x < 2900; x += 9 + rnd() * 26) g += `M${n(x)} ${n(f(x) + 2)}l${n(rnd() * 5 - 2.5)} ${n(-5 - rnd() * (5 + i))}`;
+  return `<path d="${d}V2200Z" class="inh__land inh__land--${i}"/><path d="${g}" class="inh__grass"/>`;
+});
+const tuft = times(150, () => { const x = rnd() * 3200 - 400, y = 230 + rnd() * 1220; return `M${x.toFixed(0)} ${y.toFixed(0)}l-4 -7m6 7v-9m6 9l4 -7`; });
+const tuftPath = `<path d="${tuft}" class="inh__grass"/>`;
+const scenery = (list: ReadonlyArray<readonly [string, number, number, number]>) => list.map(([id, x, y, w]) => shade(x + w * 0.06, y - 2, w * 0.42, w * 0.07) + put(`village-${id}`, x, y, w)).join('');
+const far = scenery([['court', 430, 186, 240], ['tree-a', 596, 176, 92], ['bush', 562, 192, 44], ['tree-a', 1846, 176, 98], ['town', 1996, 184, 168], ['tree-b', 2092, 178, 54], ['bush', 1900, 188, 46], ['tree-b', 1774, 190, 56]]);
+const mid = scenery([['tree-b', -300, 520, 90], ['tree-a', 2790, 520, 130]]);
+const near = scenery([['tree-a', 292, 876, 100], ['tree-b', 366, 872, 66], ['bush', 330, 884, 60], ['tree-a', 480, 880, 88], ['bush', 700, 900, 60], ['tree-b', -330, 1290, 100], ['tree-a', 2770, 1290, 130], ['bush', 2700, 1300, 70]]);
+
+/** a round window: the organ the disease harms, joined to a person who has it */
+const lens = (x: number, y: number, r: number, id: string, inside: string, from: [number, number], on: string) => {
+  const a = Math.atan2(from[1] - y, from[0] - x);
+  return `<g data-show="${on}"><path d="M${from[0]} ${from[1]}L${n(x + r * Math.cos(a - 0.42))} ${n(y + r * Math.sin(a - 0.42))}A${r} ${r} 0 0 1 ${n(x + r * Math.cos(a + 0.42))} ${n(y + r * Math.sin(a + 0.42))}Z" class="inh__beam"/><clipPath id="inh-lens-${id}"><circle cx="${x}" cy="${y}" r="${r}"/></clipPath><circle cx="${x}" cy="${y}" r="${r}" class="inh__lens"/><g clip-path="url(#inh-lens-${id})">${inside}</g><circle cx="${x}" cy="${y}" r="${r}" class="inh__rim"/></g>`;
+};
+
+/* 1: the grove, father, mother and their daughter; sperm and egg carry one of every pair */
+const grove = `<g data-on="1">${scenery([['tree-b', 716, 452, 74], ['tree-b', 1690, 452, 76]])}${put('karyotype-grove', 1200, 470, 960)}${scenery([['bush', 742, 480, 60], ['bush', 1664, 480, 64], ['bush', 1090, 484, 44]])}</g>
+<g data-on="1" class="inh__runs inh__runs--1">${run(1004, 548, 1180, 632, 'f')}${run(1396, 548, 1220, 632, 'm')}</g>
+<g data-on="1">${fig('man-u', 946, 548, 1.04)}${fig('woman-u', 1454, 548, 1.04)}<g transform="rotate(24 1070 590)">${put('sperm', 1070, 598, 92)}</g>${put('egg-open', 1316, 622, 66)}${fig('girl-u', 1200, 640, 1.02)}</g>`;
+
+/* 2–4 */
+const dominant = family({ cx: 385, top: 20, on: '2', pa: 'man-a', ma: 'woman-u', s: 0.78, ks: 0.66, len: { f: [190, 190], m: 190 }, tip: 'p', f: [c('4-f', true), c('4-f')], m: [c('4-m'), c('4-m')], kids: ['girl-a', 'boy-a', 'girl-u', 'boy-u'],
+  extra: fig('grandma-a', 50, 184, 0.86) + run(102, 184, 213, 200, 'alt') + glow(102, 64, 13) + chr('4-f-alt', 102, 184, 0.62) });
+const recessive = family({ cx: 385, top: 722, on: '3', pa: 'man-c', ma: 'woman-c', s: 1.08, ks: 0.92, len: { f: [135, 135], m: 135 }, tip: 'p', f: [c('11-f', true), c('11-f')], m: [c('11-m', true), c('11-m')], kids: ['boy-a', 'girl-c', 'boy-c', 'girl-u'] });
+const xlinked = family({ cx: 2015, top: 20, on: '4', pa: 'man-u', ma: 'woman-c', s: 0.95, ks: 0.8, len: { f: [156, 57], m: 156 }, tip: 'q', f: [c('x-f'), c('y-f')], m: [c('x-m', true), c('x-m')], kids: ['girl-c', 'girl-u', 'boy-a', 'boy-u'],
+  extra: fig('grandpa-a', 2350, 184, 0.86) + run(2298, 184, 2157, 200, 'alt') + glow(2298, 178, 13) + chr('x-m-alt', 2298, 184, 0.74) });
+const O = (id: string, x: number, y: number, w: number) => put(id, x, y + (w * A[id]!.h) / A[id]!.w / 2, w);
+const cells = (x0: number, list: ReadonlyArray<readonly [number, number, number]>, id: string) => list.map(([x, y, w]) => O(id, x0 + x, 1010 + y, w)).join('');
+const smear = cells(-190, [[-96, -96, 78], [-38, -128, 78], [-52, -48, 80], [-124, -22, 78], [-70, 26, 80], [-122, 68, 76], [-46, 98, 80], [-92, 126, 74], [-20, 44, 74], [-26, -88, 60]], 'cell-red') + cells(-190, [[48, -118, 52], [106, -92, 44], [62, -56, 60], [126, -34, 50], [38, 0, 42], [92, 14, 56], [140, 34, 40], [58, 62, 50], [112, 82, 46], [52, 124, 44], [98, 134, 38], [24, -70, 34], [148, -8, 30]], 'cell-red-pale') + `<path d="M-190 830V1190" class="inh__split"/>`;
+const lenses = lens(-190, 318, 165, 'a', O('brain-striatum', -190, 330, 306), [102, 282], '2') + lens(-190, 1010, 165, 'b', smear, [78, 1226], '3') + lens(2590, 318, 165, 'c', O('knee-bleed', 2590, 318, 334), [2322, 108], '4') + lens(2590, 1010, 165, 'd', O('brain', 2560, 972, 218) + O('heart', 2650, 1084, 128), [2300, 1210], '5');
+
+/* 5: mitochondria come with the egg */
+const EX = 2015, EY = 892, ER = 160;
+const sperm = ([[2202, 822, 172, 1], [2216, 892, 184, 0.95], [2194, 962, 200, 1], [2258, 852, 168, 0.8], [2262, 940, 196, 0.8]] as const).map(([x, y, a, s]) => { const w = 90 * s, h = (w * 92) / 640; return `<g transform="translate(${x} ${y}) rotate(${a})">${put('sperm', 0, h / 2, w)}</g>`; });
+const kidsM = ([['girl-a', 5], ['boy-c', 2], ['girl-c', 3], ['boy-a', 4]] as const).map(([who, k], i) => {
+  const x = EX - 261 + i * 174, y = 1312;
+  const cl = ([[34, -108], [72, -110], [32, -78], [76, -78], [38, -48], [74, -46]] as const).map(([dx, dy], j) => `<g transform="translate(${x + dx} ${y + dy}) rotate(${[-20, 15, 40, -35, 10, -12][j]})">${put(j < k ? 'mito-alt' : 'mito-ok', 0, 9, 36)}</g>`);
+  return { run: run(EX - 48 + i * 32, EY + ER * 0.8, x + 53, y - 130, 'alt'), html: `<circle cx="${x + 53}" cy="${y - 78}" r="51" class="inh__cell"/>${cl.join('')}${fig(who, x - 34, y, 0.98)}` };
+});
+const mito = `<g data-on="5">${fig('woman-a', EX - 262, 1052, 1.04)}${fig('man-u', EX + 312, 1052, 1.04)}</g>
+<g data-on="5" class="inh__runs inh__runs--5">${kidsM.map((k) => k.run).join('')}</g>
+<g data-on="5">${put('egg-open', EX, EY + ER, ER * 2)}${sperm.join('')}</g><g data-on="5">${kidsM.map((k) => k.html).join('')}</g>`;
+
+/* 6: four gene places, eight copies: 1, 8, 28, 56, 70, 56, 28, 8, 1 people, stacked so that the outline follows the bell curve */
+const counts = [1, 8, 28, 56, 70, 56, 28, 8, 1], ill = [0, 0, 2, 7, 15, 20, 15, 6, 1], CX = 1200, BY = 1288, CW = 78, SL = 4, DY = 24;
+const bell = (t: number) => Math.exp(-((t - 4) ** 2) / 4.1);
+const heights = counts.map((m, k) => { if (m === 1) return [0, 1, 0, 0]; const w = times(SL, () => '').length, at = Array.from({ length: SL }, (_, j) => bell(k + (j - 1.5) / SL)), sum = at.reduce((a, b) => a + b, w), raw = at.map((v) => (v / sum) * m), h = raw.map(Math.floor); [...raw.keys()].sort((a, b) => raw[b]! - h[b]! - raw[a]! + h[a]!).slice(0, m - h.reduce((a, b) => a + b, 0)).forEach((j) => h[j]!++); return h; });
+const crowd: { y: number; html: string }[] = [];
+counts.forEach((m, k) => {
+  const sick = new Set<number>(); while (sick.size < ill[k]!) sick.add(Math.floor(rnd() * m));
+  let i = 0;
+  heights[k]!.forEach((h, j) => { for (let row = 0; row < h; row++, i++) { const x = CX + (k - 4) * CW + (m === 1 ? 0 : (j - 1.5) * 19.5) + (row % 2 ? 3.5 : -3.5) + (rnd() - 0.5) * 4, y = BY - row * DY - rnd() * 4; crowd.push({ y, html: put(`crowd-${['man', 'woman', 'grandma', 'grandpa'][Math.floor(rnd() * 4)]}-${sick.has(i) ? 'a' : 'u'}`, x, y, 30) }); } });
+});
+crowd.sort((a, b) => a.y - b.y);
+let hd = `M${CX - 470} ${BY + 8}`; for (let x = CX - 470; x <= CX + 470; x += 15) hd += `L${x} ${n(BY + 8 - 516 * bell((x - CX) / CW + 4))}`;
+const rods = counts.map((_, k) => times(8, (i) => `<rect x="${n(CX + (k - 4) * CW - 31 + i * 7 + (i >> 1) * 2)}" y="${BY + 12}" width="5.500" height="24" rx="2.700" class="${[0, 2, 4, 6, 1, 3, 5, 7].indexOf(i) < k ? 'inh__r1' : i % 2 ? 'inh__rm' : 'inh__rf'}"/>`)).join('');
+const poly = `<g data-on="6"><path d="${hd}Z" class="inh__hill"/>${crowd.map((p) => p.html).join('')}${rods}</g>
+<g data-show="6">${[['everyday-bowl', 912, 916, 124], ['everyday-shoe', 880, 1002, 114], ['everyday-clock', 972, 996, 60]].map(([id, x, y, w]) => shade(+x!, +y! - 3, +w! * 0.42, 7) + put(String(id), +x!, +y!, +w!)).join('')}</g>
+<g data-narrow="">${lens(1586, 962, 112, 'e', put('crowd-woman-u', 1528, 1042, 70) + ([['11-f-alt', '11-m'], ['4-f', '4-m-alt'], ['11-f-alt', '11-m-alt'], ['4-f', '4-m']] as const).map(([p, q], i) => { const x = 1590 + (i % 2) * 50, y = i < 2 ? 954 : 1038; return put(`chr${p}`, x - 8, y, p.startsWith('4') ? 11 : 15) + put(`chr${q}`, x + 8, y, q.startsWith('4') ? 11 : 15); }).join(''), [1226, 1100], '6')}</g>`;
+
+const bar = (x0: number, x1: number, y: number, k: string, on: string) => `<path d="M${x0} ${y - 6}v6H${x1}v-6" class="inh__bar inh__bar--${k}" data-show="${on}"/>`;
+const bars = bar(46, 376, 640, 'a', '2') + bar(394, 724, 640, 'u', '2') + bar(46, 202, 1342, 'a', '3') + bar(220, 550, 1342, 'c', '3') + bar(568, 724, 1342, 'u', '3') + bar(1676, 2006, 640, 'u', '4') + bar(2024, 2354, 640, 'u', '4');
+const scene = land.slice(0, 1).join('') + far + land.slice(1, 2).join('') + mid + land.slice(2, 5).join('') + near + land.slice(5).join('') + tuftPath + lenses + grove + dominant + xlinked + recessive + mito + poly + bars;
+const art = `<defs>${[...defs.values()].join('')}</defs>${scene}`;
+
+const labels: StageLabel[] = [
+  // overview
+  { at: [1200, 74], t: '每個人有 23 對染色體', side: 'c', look: 'chip', show: '0', w: 16, narrow: '0', atNarrow: [1200, 96] },
+  { at: [385, 372], t: '顯性', side: 'c', look: 'chip', show: '0', narrow: '' },
+  { at: [2015, 372], t: 'X 染色體', side: 'c', look: 'chip', show: '0', narrow: '' },
+  { at: [385, 1072], t: '隱性', side: 'c', look: 'chip', show: '0', narrow: '' },
+  { at: [2015, 1128], t: '粒線體', side: 'c', look: 'chip', show: '0', narrow: '' },
+  { at: [1200, 748], t: '很多基因一起影響', side: 'c', look: 'chip', show: '0', w: 12, narrow: '0' },
+  // 1
+  { at: [846, 580], t: '爸爸', side: 'c', look: 'chip', show: '1', narrow: '1', atNarrow: [946, 606] },
+  { at: [1554, 580], t: '媽媽', side: 'c', look: 'chip', show: '1', narrow: '1', atNarrow: [1454, 606] },
+  { at: [1060, 646], t: '精子帶 23 條', side: 'b', show: '1', w: 10, narrow: '1', atNarrow: [1030, 650] },
+  { at: [1344, 646], t: '卵子帶 23 條', side: 'b', show: '1', w: 10, narrow: '1', atNarrow: [1376, 650] },
+  { at: [1447, 232], to: [1447, 278], t: '決定性別的一對', s: '女生 XX，男生 XY', side: 't', show: '1', w: 12 },
+  // 2
+  { at: [-190, 492], t: '亨丁頓舞蹈症', s: '腦深處的紋狀體慢慢受損', side: 'b', show: '2', w: 13, narrow: '' },
+  { at: [160, 34], to: [110, 60], t: '奶奶傳下來的', side: 'r', show: '2', w: 9 },
+  { at: [385, 294], t: '只要一份有變化，就會發病', side: 'c', look: 'chip', show: '2', w: 8 },
+  { at: [211, 642], t: '一半拿到，會發病', side: 'b', show: '2', w: 12 },
+  { at: [559, 642], t: '一半沒拿到', side: 'b', show: '2', w: 12 },
+  // 3
+  { at: [-262, 1184], t: '正常紅血球', side: 'b', show: '3', w: 8, narrow: '' },
+  { at: [-112, 1184], t: '患者的又小又淡', side: 'b', show: '3', w: 8, narrow: '' },
+  { at: [385, 994], t: '爸媽各帶一份，自己通常沒事', side: 'c', look: 'chip', show: '3', w: 9 },
+  { at: [124, 1344], t: '1/4', s: '兩份都有變化', side: 'b', show: '3', w: 9 },
+  { at: [385, 1344], t: '2/4', s: '像爸媽一樣帶一份', side: 'b', show: '3', w: 10 },
+  { at: [646, 1344], t: '1/4', s: '兩份都正常', side: 'b', show: '3', w: 9 },
+  // 4
+  { at: [2590, 492], t: '血友病', s: '血不容易凝固，關節會出血腫脹', side: 'b', show: '4', w: 15, narrow: '' },
+  { at: [2240, 34], to: [2290, 74], t: '外公發病', side: 'l', show: '4', w: 9 },
+  { at: [2015, 294], t: 'Y 很短，沒有這個基因', side: 'c', look: 'chip', show: '4', w: 8 },
+  { at: [1841, 642], t: '女兒：一半帶因', side: 'b', show: '4', w: 12 },
+  { at: [2189, 642], t: '兒子：一半發病', side: 'b', show: '4', w: 12 },
+  // 5
+  { at: [2590, 1184], t: '粒線體疾病', s: '最耗能量的腦、心臟、肌肉常先受影響', side: 'b', show: '5', w: 18, narrow: '' },
+  { at: [1822, 764], to: [1896, 806], t: '卵子', s: '帶著粒線體', side: 'l', show: '5', w: 9, atNarrow: [1812, 740] },
+  { at: [2230, 756], to: [2172, 819], t: '精子的粒線體', s: '幾乎不會留下來', side: 'r', show: '5', w: 8, atNarrow: [2176, 734] },
+  { at: [2015, 1330], t: '人人都有，比例不同', side: 'b', show: '5', w: 16 },
+  // 6
+  { at: [916, 1008], t: '環境也有影響', s: '飲食、運動、年齡', side: 'b', show: '6', w: 9, atNarrow: [932, 1008] },
+  { at: [1586, 1076], t: '這個人 8 份裡帶到 4 份', side: 'b', show: '6', w: 14, narrow: '' },
+  { at: [1396, 812], to: [1272, 868], t: '大多數人在中間', side: 'r', show: '6', w: 9, atNarrow: [1336, 790] },
+  { at: [926, 1326], t: '風險變異少', side: 'b', show: '6', w: 9 },
+  { at: [1474, 1326], t: '風險變異多', side: 'b', show: '6', w: 9 },
+];
+---
+
+<Stage
+  id="inheritance"
+  w={2400}
+  h={1350}
+  cams={[[0, 0, 2400], [626, 52, 1148], [-400, 4, 1220], [-400, 724, 1220], [1580, 4, 1220], [1580, 700, 1220], [670, 742, 1110]]}
+  camsNarrow={[[525, 0, 1350], [815, -28, 770], [10, -14, 750], [10, 692, 750], [1640, -14, 750], [1640, 680, 750], [815, 706, 770]]}
+  labels={labels}
+>
+  <Fragment set:html={art} />
+</Stage>
+
+<style is:inline>
+  .stage--inheritance { background: color-mix(in oklab, var(--hue-clinical-cro) 8%, var(--plate-bg)); --dim: 0.42; }
+  .inh__land { fill: color-mix(in oklab, var(--art-leaf) var(--gp), var(--room-base)); stroke: color-mix(in oklab, var(--art-leaf) 45%, var(--room-base)); stroke-width: 1.5; }
+  .inh__land--0 { --gp: 12%; }
+  .inh__land--1 { --gp: 16%; }
+  .inh__land--2 { --gp: 20%; }
+  .inh__land--3 { --gp: 23%; }
+  .inh__land--4 { --gp: 27%; }
+  .inh__land--5 { --gp: 31%; }
+  .inh__land--6 { --gp: 35%; }
+  .inh__grass { fill: none; stroke: color-mix(in oklab, var(--art-leaf) 70%, var(--room-base)); stroke-width: 1.8; stroke-linecap: round; opacity: 0.65; }
+  .inh__lens { fill: color-mix(in oklab, var(--hue-api-materials) 6%, var(--room-base)); }
+  .inh__rim { fill: none; stroke: var(--art-metal); stroke-width: 7; }
+  .inh__beam { fill: var(--art-glow); opacity: 0.2; }
+  .inh__split { stroke: var(--art-metal); stroke-width: 2; }
+  .inh__sh { fill: var(--art-ink); opacity: 0.16; }
+  .inh__run { fill: none; stroke-width: 8; stroke-linecap: round; opacity: 0.32; }
+  .inh__run--f { stroke: #5b6fe0; }
+  .inh__run--m { stroke: #b99af0; }
+  .inh__run--alt { stroke: var(--hue-pharma); opacity: 0.5; }
+  .inh__go { fill: none; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 5 17; opacity: 0; }
+  .inh__go--f { stroke: #3b4cc6; }
+  .inh__go--m { stroke: #9a72e6; }
+  .inh__go--alt { stroke: var(--hue-pharma); }
+  .inh__halo { fill: var(--art-glow); opacity: 0.55; }
+  .inh__hill { fill: color-mix(in oklab, var(--hue-biotech) 20%, var(--plate-bg)); }
+  .inh__cell { fill: color-mix(in oklab, var(--hue-payers) 14%, var(--room-base)); stroke: color-mix(in oklab, var(--hue-pharma) 55%, var(--plate-bg)); stroke-width: 2.5; }
+  .inh__r1 { fill: var(--hue-pharma); }
+  .inh__rf { fill: #5b6fe0; }
+  .inh__rm { fill: #b99af0; }
+  .inh__bar { fill: none; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; stroke: var(--art-metal); }
+  .inh__bar--a { stroke: var(--hue-pharma); }
+  .inh__bar--c { stroke: color-mix(in oklab, var(--hue-pharma) 55%, var(--art-metal)); }
+  bm-plate[data-step='1'] .inh__runs--1 .inh__go,
+  bm-plate[data-step='2'] .inh__runs--2 .inh__go,
+  bm-plate[data-step='3'] .inh__runs--3 .inh__go,
+  bm-plate[data-step='4'] .inh__runs--4 .inh__go,
+  bm-plate[data-step='5'] .inh__runs--5 .inh__go { opacity: 1; }
+  @media (prefers-reduced-motion: no-preference) {
+    .inh__go { animation: plate-flow 1.6s linear infinite; }
+    .inh__halo { animation: plate-pulse 2.4s ease-in-out infinite; }
+  }
+</style>

@@ -1,61 +1,89 @@
 ---
+/** 疾病總覽：深度專題、可轉動的人體、全部疾病頁、總目錄入口。 */
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../../components/ui/PageHero.astro';
 import MedicalNotice from '../../components/shared/MedicalNotice.astro';
-import SegmentArt from '../../components/plates/SegmentArt.astro';
-import { byOrder, safeCollection } from '../../lib/collections';
-import { diseaseHref } from '../../lib/paths';
-
-const list = byOrder(await safeCollection('diseases'));
+import OrganPicture from '../../components/anatomy/OrganPicture.astro';
+import Stage3D from '../../components/scene/Stage3D.astro';
+import ConditionList from '../../components/condition/ConditionList.astro';
+import { atlasData } from '../../lib/atlas';
+import { byOrder, readData, safeCollection } from '../../lib/collections';
+import { DISEASE_GROUPS } from '../../lib/conditions';
+import { diseaseHref, sectionHref, withBase } from '../../lib/paths';
+const hubs = byOrder(await safeCollection('diseases'));
+const all = (await safeCollection('conditions')).filter((e) => e.data.kind === 'disease');
+const catalog = readData<{ total: number }>('disease-catalog-meta.json');
 ---
 
-<BaseLayout title="疾病專題" description="同一條產業鏈，換成從疾病看：疾病怎麼發生、藥怎麼作用、有哪些藥、誰在做、誰付錢。" breadcrumbs={[{ label: '疾病專題' }]}>
-  <PageHero title="疾病專題" lede="同一條產業鏈，換個方向看：疾病怎麼發生、藥怎麼作用、誰在做、誰付錢。" accent="var(--hue-api-materials)">
-    <SegmentArt slot="art" id="providers" />
+<BaseLayout title="疾病" description={`${all.length} 種疾病：是什麼、怎麼發現、現在怎麼治療、研究走到哪裡，加上 ${hubs.length} 個深度專題與收錄${catalog ? `約 ${Math.round(catalog.total / 1000)} 千種` : '上萬種'}疾病名稱的總目錄。`} breadcrumbs={[{ label: '疾病' }]} section="diseases">
+  <PageHero title="疾病" lede="從常見的高血壓到罕見的遺傳疾病：是什麼、怎麼發現、現在怎麼治療、研究走到哪裡。" accent="var(--hue-api-materials)">
+    <div slot="art" class="di-art"><OrganPicture id="chest" alt="" eager /></div>
   </PageHero>
   <div class="container">
     <MedicalNotice />
-    {list.map((e) => (
-      <a class="dz" href={diseaseHref(e.id)}>
-        <h2>{e.data.title}</h2>
-        <p>{e.data.description}</p>
-        <dl>{e.data.keyFacts.slice(0, 3).map((f) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}</dl>
+    <h2 id="topics">深度專題</h2>
+    <p class="di-note">同一條產業鏈，換個方向看：疾病怎麼發生、藥怎麼作用、誰在做、誰付錢。癌症另有<a href={sectionHref('cancers')}>癌症專區</a>。</p>
+    <ul class="di-hubs">{hubs.map((e) => <li><a href={diseaseHref(e.id)}><b>{e.data.title}</b><span>{e.data.tagline}</span></a></li>)}</ul>
+    {all.length > 0 && (
+      <>
+        <h2 id="body">從身體找</h2>
+        <Stage3D id="body-atlas" height="tall" data={atlasData(all)} caption="點選器官，會列出相關的疾病。不方便使用 3D 的話，下面的清單有全部連結。" />
+        <h2 id="all">全部疾病頁</h2>
+        <ConditionList entries={all} groups={DISEASE_GROUPS} unit="種" placeholder="搜尋疾病或英文名，例如：痛風、asthma" />
+      </>
+    )}
+    {catalog && (
+      <a class="di-cat" href={withBase('/diseases/catalog/')}>
+        <b>疾病總目錄</b>
+        <span>找不到想看的病？這裡收錄 {catalog.total.toLocaleString('zh-TW')} 個疾病名稱與國際編號，可以搜尋中文或英文。</span>
       </a>
-    ))}
+    )}
   </div>
 </BaseLayout>
 
 <style>
-  .dz {
+  .di-art {
+    inline-size: min(100%, 19rem);
+    margin-inline: auto;
+  }
+  h2 {
+    margin-block: var(--space-8) var(--space-3);
+  }
+  .di-note {
+    max-inline-size: 42em;
+    line-height: 1.8;
+  }
+  .di-hubs {
     display: grid;
-    margin-block-start: var(--space-5);
-    gap: var(--space-3);
-    padding: var(--space-6);
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+    gap: var(--space-4);
+    margin: var(--space-4) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .di-hubs a,
+  .di-cat {
+    display: grid;
+    gap: var(--space-2);
+    block-size: 100%;
+    align-content: start;
+    padding: var(--space-5);
     border-radius: var(--radius-l);
     background: color-mix(in oklab, var(--hue-api-materials) var(--room-tint), var(--room-base));
     color: var(--c-fg);
     text-decoration: none;
+    line-height: 1.7;
   }
-  .dz:hover h2 {
+  .di-hubs b,
+  .di-cat b {
+    font-size: var(--fs-l);
+    line-height: 1.5;
+  }
+  :is(.di-hubs a, .di-cat):hover b {
     text-decoration: underline;
     text-underline-offset: 0.2em;
   }
-  .dz p {
-    max-width: 44em;
-  }
-  .dz dl {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
-    gap: var(--space-4) var(--space-6);
-    margin: var(--space-3) 0 0;
-  }
-  .dz dt {
-    font-size: var(--fs-s);
-    color: var(--c-fg-muted);
-  }
-  .dz dd {
-    margin: 0;
-    font-size: var(--fs-l);
-    font-weight: var(--fw-bold);
+  .di-cat {
+    margin-block-start: var(--space-8);
   }
 </style>

@@ -1,0 +1,130 @@
+---
+/** 基因主題文章：學術領域、技術、社會與制度。 */
+import { render } from 'astro:content';
+import ArticleLayout from '../../../layouts/ArticleLayout.astro';
+import FactList from '../../../components/shared/FactList.astro';
+import MedicalNotice from '../../../components/shared/MedicalNotice.astro';
+import Src from '../../../components/condition/Src.astro';
+import CompanyChip from '../../../components/content/CompanyChip.astro';
+import DrugRows from '../../../components/drug/DrugRows.astro';
+import OrganPicture from '../../../components/anatomy/OrganPicture.astro';
+import Plate from '../../../components/plates/Plate.astro';
+import Stage3D from '../../../components/scene/Stage3D.astro';
+import { mdxComponents } from '../../../components/content/mdx-components';
+import { registerSources } from '../../../components/content/page-state';
+import { safeCollection, safeEntries } from '../../../lib/collections';
+import { TOPIC_PARTS } from '../../../lib/conditions';
+import { conditionHref, geneHref, sectionHref, topicHref } from '../../../lib/paths';
+export async function getStaticPaths() {
+  const all = (await safeCollection('gene-topics')).sort((a, b) => a.data.order - b.data.order);
+  return all.map((entry, i) => ({ params: { slug: entry.id }, props: { entry, prev: all[i - 1], next: all[i + 1] } }));
+}
+const { entry, prev, next } = Astro.props;
+const d = entry.data;
+registerSources(Astro, d.sources);
+const { Content, headings } = await render(entry);
+const genes = await safeEntries('genes', d.genes), drugs = await safeEntries('drugs', d.drugs), conditions = await safeEntries('conditions', d.conditions), related = await safeEntries('gene-topics', d.related);
+const extra = [...(d.milestones.length ? [{ depth: 2, slug: 'milestones', text: '重要的年份' }] : []), ...(d.players.length ? [{ depth: 2, slug: 'players', text: '誰在做' }] : []), ...(drugs.length ? [{ depth: 2, slug: 'drugs', text: '相關的藥' }] : [])];
+---
+
+<ArticleLayout
+  title={d.title}
+  kicker={TOPIC_PARTS[d.part]}
+  subtitle={d.tagline}
+  description={d.description}
+  accent="var(--hue-research-tools)"
+  headings={[...headings, ...extra]}
+  sources={d.sources}
+  lastVerified={d.lastVerified}
+  updated={d.asOf}
+  breadcrumbs={[{ label: '基因', href: sectionHref('genes') }, { label: d.title }]}
+  section="genes"
+  searchType="基因"
+>
+  <div slot="art" class="gt__art"><OrganPicture id="helix" alt="" /></div>
+  <div slot="hero"><MedicalNotice /><FactList facts={d.keyFacts} /></div>
+  {d.plates.map((id) => <Plate id={id} />)}
+  {d.scenes.map((id) => <Stage3D id={id} />)}
+  <Content components={mdxComponents} />
+  <Fragment slot="after">
+    <div class="gt not-prose">
+      {d.milestones.length > 0 && <section><h2 id="milestones">重要的年份</h2><ol class="gt__ms">{d.milestones.map((m) => <li><b>{m.year}</b><span>{m.text}<Src k={m.src} /></span></li>)}</ol></section>}
+      {d.players.length > 0 && <section><h2 id="players">誰在做</h2><dl>{d.players.map((p) => <div><dt>{p.company ? <CompanyChip id={p.company.id} /> : p.name}</dt><dd>{p.text}<Src k={p.src} /></dd></div>)}</dl></section>}
+      {drugs.length > 0 && <section><h2 id="drugs">相關的藥</h2><DrugRows drugs={drugs} /></section>}
+      {(genes.length > 0 || conditions.length > 0 || related.length > 0) && (
+        <section class="gt__rel">
+          {genes.length > 0 && <p><b>相關基因</b>{genes.map((g) => <a href={geneHref(g.id)}>{g.data.symbol}</a>)}</p>}
+          {conditions.length > 0 && <p><b>相關病症</b>{conditions.map((c) => <a href={conditionHref(c)}>{c.data.nameZh}</a>)}</p>}
+          {related.length > 0 && <p><b>延伸主題</b>{related.map((t) => <a href={topicHref(t.id)}>{t.data.title}</a>)}</p>}
+        </section>
+      )}
+      <nav class="gt__nav" aria-label="上一篇與下一篇">{prev && <a href={topicHref(prev.id)}><small>上一篇</small>{prev.data.title}</a>}{next && <a href={topicHref(next.id)}><small>下一篇</small>{next.data.title}</a>}</nav>
+    </div>
+  </Fragment>
+</ArticleLayout>
+
+<style>
+  .gt__art {
+    inline-size: min(100%, 34rem);
+    align-self: center;
+  }
+  .gt section {
+    margin-block-start: var(--space-8);
+  }
+  .gt h2 {
+    margin-block-end: var(--space-4);
+  }
+  .gt__ms,
+  .gt dl {
+    display: grid;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .gt__ms li,
+  .gt dl > div {
+    display: grid;
+    grid-template-columns: 6.5em 1fr;
+    gap: var(--space-4);
+    padding-block: var(--space-3);
+    border-block-start: 1px solid var(--c-border);
+    line-height: 1.8;
+  }
+  .gt dl > div {
+    grid-template-columns: minmax(7em, 13em) 1fr;
+  }
+  .gt dt {
+    font-weight: var(--fw-bold);
+  }
+  .gt dd {
+    margin: 0;
+  }
+  .gt__ms b {
+    font-size: var(--fs-l);
+    font-variant-numeric: tabular-nums;
+  }
+  .gt__rel p {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3em 1em;
+    line-height: 1.8;
+  }
+  .gt__nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: var(--space-4);
+    margin-block-start: var(--space-7);
+  }
+  .gt__nav a {
+    line-height: 1.6;
+  }
+  .gt__nav a:last-child:not(:first-child) {
+    text-align: end;
+  }
+  .gt__nav small {
+    display: block;
+    color: var(--c-fg-muted);
+  }
+</style>

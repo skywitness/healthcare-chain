@@ -3,7 +3,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { basename, extname } from 'node:path';
 import { parse } from 'yaml';
 
-export const COLLECTIONS = ['learn', 'segments', 'companies', 'drugs', 'diseases', 'glossary', 'policy'] as const;
+export const COLLECTIONS = ['learn', 'segments', 'companies', 'drugs', 'diseases', 'glossary', 'policy', 'conditions', 'genes', 'gene-topics'] as const;
 export type Coll = (typeof COLLECTIONS)[number];
 
 export function readEntry(path: string): { data: any; body: string } {

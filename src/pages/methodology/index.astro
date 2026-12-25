@@ -7,7 +7,7 @@ import { readData, safeCollection } from '../../lib/collections';
 
 interface SourceRow { name: string; use: string; licence: string; note?: string }
 const m = readData<{ sources: SourceRow[]; limits: string[] }>('methodology.yaml');
-const cols = ['companies', 'segments', 'drugs', 'diseases', 'learn', 'policy'] as const;
+const cols = ['companies', 'segments', 'drugs', 'diseases', 'learn', 'policy', 'conditions', 'genes', 'gene-topics'] as const;
 let total = 0;
 const hosts = new Map<string, number>();
 for (const c of cols)
@@ -29,7 +29,7 @@ const top = [...hosts].sort((a, b) => b[1] - a[1]).slice(0, 12);
       <li><strong>優先用原始來源。</strong>順序是主管機關與試驗登錄、公司財報與公告、期刊論文，最後才是媒體。</li>
       <li><strong>每個數字都標明是誰說的。</strong>公司公布、官方資料、研究論文、第三方估計與媒體報導分開標示。</li>
       <li><strong>查不到就不寫。</strong>不用推測補空格。</li>
-      <li><strong>程式檢查。</strong>每次更新都會檢查來源是否齊全、連結是否失效、有沒有宣傳療效或投資用語，以及每個藥物頁與疾病頁是否都有提示文字。</li>
+      <li><strong>程式檢查。</strong>每次更新都會檢查來源是否齊全、連結是否失效、有沒有宣傳療效或投資用語，以及每個藥物、癌症、疾病與基因頁是否都有提示文字。</li>
     </ol>
     <h2>閱讀時請注意</h2>
     <ul>

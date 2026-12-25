@@ -12,6 +12,7 @@ import { makeSchemas, SEGMENT_IDS } from '../src/schemas/index';
 import { plateMeta } from '../src/schemas/plate';
 import { TaiwanFile, TwCompaniesFile, TwRevenueFile } from '../src/schemas/taiwan';
 import { TrialSnapshotFile } from '../src/schemas/trials';
+import { ConditionTrialsFile } from '../src/schemas/condition-trials';
 import { UpdatesFile } from '../src/schemas/updates';
 import { collectionOf, idOf, listContentFiles, readEntry, type Coll } from './lib/registry';
 
@@ -27,7 +28,7 @@ const err = (f: string, m: string) => { errors++; console.log(`✗ ${f}: ${m}`);
 const warn = (f: string, m: string) => { warnings++; console.log(`⚠ ${f}: ${m}`); };
 
 const S = makeSchemas((c) => z.string().transform((id) => ({ collection: c, id })) as any);
-const schema: Record<Coll, z.ZodType<any, any>> = { learn: S.learn, segments: S.segment, companies: S.company, drugs: S.drug, diseases: S.disease, glossary: S.glossary, policy: S.policy };
+const schema: Record<Coll, z.ZodType<any, any>> = { learn: S.learn, segments: S.segment, companies: S.company, drugs: S.drug, diseases: S.disease, glossary: S.glossary, policy: S.policy, conditions: S.condition, genes: S.gene, 'gene-topics': S.geneTopic };
 const TODAY = new Date(Date.now() + 14 * 3600e3).toISOString().slice(0, 10);
 const PLACEHOLDER = /(TODO|TBD|待查|待補|XXX|lorem ipsum|placeholder|example\.(com|org))/i;
 
@@ -42,7 +43,7 @@ function walk(v: unknown, path: string, refs: { path: string; c: string; id: str
   }
 }
 const tag = (body: string, name: string, attr: string) => [...body.matchAll(new RegExp(`<${name}\\b[^>]*?\\b${attr}=["']([^"']+)["']`, 'g'))].map((m) => m[1]!);
-const TAGS: [string, string][] = [['Term', 'glossary'], ['CompanyChip', 'companies'], ['DrugChip', 'drugs'], ['DiseaseLink', 'diseases'], ['SegmentChip', 'segments'], ['LearnLink', 'learn']];
+const TAGS: [string, string][] = [['Term', 'glossary'], ['CompanyChip', 'companies'], ['DrugChip', 'drugs'], ['DiseaseLink', 'diseases'], ['SegmentChip', 'segments'], ['LearnLink', 'learn'], ['ConditionLink', 'conditions'], ['GeneLink', 'genes'], ['TopicLink', 'gene-topics']];
 
 for (const f of files) {
   const c = collectionOf(f);
@@ -98,6 +99,7 @@ if (!only) {
   }
   const data: [string, z.ZodType<any, any>][] = [['src/data/drug-life.yaml', DrugLifeFile], ['src/data/taiwan.yaml', TaiwanFile], ['src/data/updates.yaml', UpdatesFile], ['src/data/tw-revenue.json', TwRevenueFile], ['src/data/tw-companies.json', TwCompaniesFile]];
   for (const f of readdirSync('src/data/trials')) data.push([`src/data/trials/${f}`, TrialSnapshotFile]);
+  if (existsSync('src/data/condition-trials')) for (const f of readdirSync('src/data/condition-trials')) data.push([`src/data/condition-trials/${f}`, ConditionTrialsFile]);
   for (const f of readdirSync('src/components/plates/meta')) data.push([`src/components/plates/meta/${f}`, plateMeta]);
   for (const [f, s] of data) {
     if (!existsSync(f)) { warn(f, 'missing'); continue; }

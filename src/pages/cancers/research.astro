@@ -1,0 +1,64 @@
+---
+/** 癌症研究方向總覽：全部癌症頁的研究項目，依階段排列、可搜尋。 */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/ui/PageHero.astro';
+import MedicalNotice from '../../components/shared/MedicalNotice.astro';
+import FilterBar from '../../components/shared/FilterBar.astro';
+import { safeCollection } from '../../lib/collections';
+import { CANCER_GROUPS, STAGES } from '../../lib/conditions';
+import { conditionHref, sectionHref } from '../../lib/paths';
+const all = (await safeCollection('conditions')).filter((e) => e.data.kind === 'cancer');
+const rows = all.flatMap((e) => e.data.research.map((r) => ({ e, r })));
+const by = [...STAGES].reverse().map((s) => ({ s, list: rows.filter((x) => x.r.stage === s.id) })).filter((x) => x.list.length);
+const NOTE: Record<string, string> = { new: '近兩年剛在某些國家核准，不代表台灣已經能用。', review: '試驗做完，正在等主管機關決定。', phase3: '和現有治療正面比較，人數最多。這一關仍然有不少會失敗。', phase2: '看有沒有效的初步訊號。', phase1: '第一次用在人身上，主要看安不安全。', lab: '還在細胞和動物身上。' };
+---
+
+<BaseLayout title="癌症研究走到哪裡" description={`${rows.length} 個正在研究的癌症治療與檢測方向，依新核准、審查中、第三期、第二期、第一期、實驗室排列。`} breadcrumbs={[{ label: '癌症', href: sectionHref('cancers') }, { label: '研究走到哪裡' }]} section="cancers">
+  <PageHero title="癌症研究走到哪裡" lede={`${rows.length} 個研究方向，從最接近病人的排到最早期的。點癌症名稱看細節和來源。`} accent="var(--hue-biotech)" />
+  <div class="container">
+    <MedicalNotice />
+    <FilterBar unit="項" total={rows.length} placeholder="搜尋，例如：疫苗、CAR-T、肝癌" groups={[{ key: 'sys', label: '部位', options: Object.entries(CANCER_GROUPS).filter(([g]) => rows.some((x) => x.e.data.group === g)).map(([value, label]) => ({ value, label })) }]}>
+      {by.map(({ s, list }) => (
+        <section class="rs" data-group>
+          <h2>{s.label}<small>{NOTE[s.id]}</small></h2>
+          <ul>{list.map(({ e, r }) => <li data-item data-q={`${r.title} ${e.data.nameZh} ${e.data.nameEn} ${r.text}`.toLowerCase()} data-sys={e.data.group}><a href={`${conditionHref(e)}#research`}>{e.data.nameZh}</a><b>{r.title}</b></li>)}</ul>
+        </section>
+      ))}
+    </FilterBar>
+  </div>
+</BaseLayout>
+
+<style>
+  .rs {
+    margin-block-start: var(--space-7);
+  }
+  h2 small {
+    display: block;
+    margin-block-start: var(--space-1);
+    font-size: var(--fs-s);
+    font-weight: 400;
+    color: var(--c-fg-muted);
+  }
+  ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr));
+    gap: 0 var(--space-6);
+    margin: var(--space-3) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  li {
+    display: grid;
+    grid-template-columns: 8.5em 1fr;
+    gap: var(--space-3);
+    padding-block: var(--space-2);
+    border-block-start: 1px solid var(--c-border);
+    line-height: 1.6;
+  }
+  li b {
+    font-weight: var(--fw-semibold);
+  }
+  li a {
+    font-size: var(--fs-s);
+  }
+</style>

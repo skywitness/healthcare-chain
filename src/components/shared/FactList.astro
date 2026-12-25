@@ -17,7 +17,7 @@ const { facts, accent } = Astro.props;
       <div>
         <dt>{f.label}</dt>
         <dd>
-          <b>{f.value}</b>
+          <b class={f.value.length > 14 ? 'long' : undefined}>{f.value}</b>
           <Cite k={f.src} />
         </dd>
         <dd class="factl__meta">
@@ -48,6 +48,10 @@ const { facts, accent } = Astro.props;
     font-size: var(--fs-xl);
     line-height: 1.4;
     font-variant-numeric: tabular-nums;
+  }
+  .factl b.long {
+    font-size: var(--fs-m);
+    line-height: 1.7;
   }
   .factl__meta {
     font-size: var(--fs-xs);

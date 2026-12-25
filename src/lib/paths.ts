@@ -57,7 +57,9 @@ export const ROUTES = {
   home: '/',
   chain: '/chain/',
   learn: '/learn/',
+  cancers: '/cancers/',
   diseases: '/diseases/',
+  genes: '/genes/',
   drugs: '/drugs/',
   companies: '/companies/',
   policy: '/policy/',
@@ -80,6 +82,10 @@ export const companyHref = (id: IdLike): string => withBase(`/companies/${idOf(i
 export const segmentHref = (id: IdLike): string => withBase(`/chain/${idOf(id)}/`);
 export const drugHref = (id: IdLike): string => withBase(`/drugs/${idOf(id)}/`);
 export const diseaseHref = (id: IdLike): string => withBase(`/diseases/${idOf(id)}/`);
+/** Condition pages live under their kind: conditionHref(entry) → '/cancers/breast-cancer/' or '/diseases/asthma/' */
+export const conditionHref = (e: { id: string; data: { kind: 'cancer' | 'disease' } }): string => withBase(`/${e.data.kind === 'cancer' ? 'cancers' : 'diseases'}/${e.id}/`);
+export const geneHref = (id: IdLike): string => withBase(`/genes/${idOf(id)}/`);
+export const topicHref = (id: IdLike): string => withBase(`/genes/topics/${idOf(id)}/`);
 /** '/glossary/' or '/glossary/#biosimilar' */
 export const glossaryHref = (termId?: IdLike): string =>
   withBase(termId ? `/glossary/#${encodeURIComponent(idOf(termId))}` : '/glossary/');
@@ -92,12 +98,14 @@ export interface NavItem {
 }
 export const NAV_ITEMS: readonly NavItem[] = [
   { key: 'chain', label: '產業鏈', path: ROUTES.chain },
-  { key: 'learn', label: '學習路徑', path: ROUTES.learn },
-  { key: 'diseases', label: '疾病專題', path: ROUTES.diseases },
+  { key: 'cancers', label: '癌症', path: ROUTES.cancers },
+  { key: 'diseases', label: '疾病', path: ROUTES.diseases },
+  { key: 'genes', label: '基因', path: ROUTES.genes },
   { key: 'drugs', label: '藥物', path: ROUTES.drugs },
   { key: 'companies', label: '公司', path: ROUTES.companies },
   { key: 'policy', label: '審查與定價', path: ROUTES.policy },
   { key: 'taiwan', label: '台灣', path: ROUTES.taiwan },
+  { key: 'learn', label: '學習路徑', path: ROUTES.learn },
   { key: 'glossary', label: '名詞', path: ROUTES.glossary },
 ];
 

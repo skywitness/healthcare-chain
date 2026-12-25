@@ -172,7 +172,7 @@ export async function companyDisplay(id: string | { id: string }): Promise<Compa
   return { id: key, name: e.data.name, nameZh: e.data.nameZh, segment: isSegmentId(seg) ? seg : undefined, exists: true };
 }
 /** 疾病專題的固定順序 */
-const DISEASE_ORDER = ['obesity-diabetes', 'cancer', 'autoimmune', 'brain-nerve', 'rare-diseases'];
+const DISEASE_ORDER = ['obesity-diabetes', 'cancer', 'autoimmune', 'brain-nerve', 'rare-diseases', 'heart-stroke', 'kidney-dialysis', 'infections-vaccines', 'mental-health', 'lungs-breathing', 'liver-hepatitis', 'eyes-vision', 'womens-fertility', 'bones-ageing', 'skin-allergy'];
 export const byOrder = <T extends { id: string }>(list: readonly T[]): T[] => [...list].sort((a, b) => DISEASE_ORDER.indexOf(a.id) - DISEASE_ORDER.indexOf(b.id));
 export async function articles(): Promise<CollectionEntry<'learn'>[]> {
   return (await safeCollection('learn')).sort((a, b) => a.data.order - b.data.order);

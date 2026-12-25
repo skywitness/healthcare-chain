@@ -155,6 +155,108 @@
     display: none;
   }
 
+  /* ───────── Stage.astro: one scene with a camera ───────── */
+  .stage {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 1 / var(--a);
+  }
+  .stage__cam {
+    position: absolute;
+    inline-size: calc(100% * var(--W) / var(--vw));
+    inset-inline-start: calc(-100% * var(--vx) / var(--vw));
+    inset-block-start: calc(-100% * var(--vy) / (var(--vw) * var(--a)));
+    aspect-ratio: var(--W) / var(--H);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .stage__cam {
+      transition: inline-size 0.9s cubic-bezier(0.65, 0, 0.35, 1), inset-inline-start 0.9s cubic-bezier(0.65, 0, 0.35, 1), inset-block-start 0.9s cubic-bezier(0.65, 0, 0.35, 1);
+    }
+  }
+  .stage__art,
+  .stage__lines {
+    position: absolute;
+    inset: 0;
+    inline-size: 100%;
+    block-size: 100%;
+    overflow: visible;
+  }
+  .stage__lines {
+    pointer-events: none;
+  }
+  .stage__lines path {
+    fill: none;
+    stroke: var(--c-fg);
+    stroke-width: 1.6px;
+    vector-effect: non-scaling-stroke;
+  }
+  .stage__lines .stage__end {
+    stroke: var(--art-glow);
+    stroke-width: 9px;
+    stroke-linecap: round;
+  }
+  .stage__ln-n {
+    display: none;
+  }
+  .stage__lab {
+    position: absolute;
+    inset-inline-start: calc(100% * var(--x) / var(--W));
+    inset-block-start: calc(100% * var(--y) / var(--H));
+    inline-size: max-content;
+    max-inline-size: var(--lw, 13em);
+    margin: 0;
+    font-size: var(--fs-s);
+    line-height: 1.45;
+    color: var(--c-fg);
+  }
+  .stage__lab b {
+    display: block;
+    font-size: 1.12em;
+    line-height: 1.35;
+  }
+  .stage__lab span {
+    display: block;
+    color: color-mix(in oklab, var(--c-fg) 78%, var(--plate-bg));
+  }
+  .stage__lab--r { padding-inline-start: 0.5em; translate: 0 -0.85em; }
+  .stage__lab--l { padding-inline-end: 0.5em; translate: -100% -0.85em; text-align: end; }
+  .stage__lab--t { translate: -50% -100%; padding-block-end: 0.3em; text-align: center; }
+  .stage__lab--b { translate: -50% 0; padding-block-start: 0.3em; text-align: center; }
+  .stage__lab--c { translate: -50% -50%; text-align: center; }
+  .stage__lab--chip {
+    padding: 0.3em 0.7em;
+    border-radius: 0.6em;
+    background: color-mix(in oklab, var(--room-base) 92%, transparent);
+  }
+  .stage__lab--big b {
+    font-size: 1.45em;
+  }
+  @container plate (max-width: 44rem) {
+    .stage__lab {
+      inset-inline-start: calc(100% * var(--nx, var(--x)) / var(--W));
+      inset-block-start: calc(100% * var(--ny, var(--y)) / var(--H));
+      max-inline-size: min(var(--lw, 10em), 10em);
+      font-size: 0.82rem;
+    }
+    .stage__ln-n { display: inline; }
+    .stage__ln-w { display: none; }
+    bm-plate[data-step='0'] [data-narrow]:not([data-narrow~='0']),
+    bm-plate[data-step='1'] [data-narrow]:not([data-narrow~='1']),
+    bm-plate[data-step='2'] [data-narrow]:not([data-narrow~='2']),
+    bm-plate[data-step='3'] [data-narrow]:not([data-narrow~='3']),
+    bm-plate[data-step='4'] [data-narrow]:not([data-narrow~='4']),
+    bm-plate[data-step='5'] [data-narrow]:not([data-narrow~='5']),
+    bm-plate[data-step='6'] [data-narrow]:not([data-narrow~='6']),
+    bm-plate[data-step='7'] [data-narrow]:not([data-narrow~='7']),
+    bm-plate[data-step='8'] [data-narrow]:not([data-narrow~='8']),
+    bm-plate[data-step='9'] [data-narrow]:not([data-narrow~='9']),
+    bm-plate[data-step='10'] [data-narrow]:not([data-narrow~='10']),
+    bm-plate[data-step='11'] [data-narrow]:not([data-narrow~='11']),
+    bm-plate[data-step='12'] [data-narrow]:not([data-narrow~='12']) {
+      display: none;
+    }
+  }
+
   /* ───────── segment illustrations ───────── */
   .room-art {
     display: block;

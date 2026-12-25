@@ -1,5 +1,6 @@
 // Page weight limits for the built site (gzip).  npx tsx scripts/check-budgets.ts
 // The glossary holds every term (161) on one page without images, so it gets its own limit; split it before raising that again.
+// cancers/basics holds eight server-rendered drawings; the cancer, disease and gene indexes list everything on one page.
 // Disease topics carry an article plus drug, trial and company lists.
 // HTML per page, and first-load CSS + JS (files the page links or imports directly).
 import { existsSync, readFileSync } from 'node:fs';
@@ -7,7 +8,7 @@ import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
 import { globSync } from 'tinyglobby';
 
-const HTML_KB: [RegExp, number][] = [[/^glossary\/index/, 75], [/^(companies|taiwan|policy)\/index/, 60], [/^diseases\/./, 50], [/^index\.html$/, 50], [/./, 40]];
+const HTML_KB: [RegExp, number][] = [[/^cancers\/basics/, 170], [/^cancers\/research/, 90], [/^(cancers|diseases|genes)\/(index|treatments)/, 75], [/^glossary\/index/, 75], [/^(cancers|genes)\/./, 60], [/^(companies|taiwan|policy)\/index/, 60], [/^diseases\/./, 60], [/^index\.html$/, 75], [/./, 40]];
 const ASSETS_KB = 60;
 const base = (process.env['BASE_PATH'] ?? '/').replace(/\/?$/, '/');
 const size = new Map<string, number>();

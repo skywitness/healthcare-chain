@@ -14,17 +14,44 @@ def pdb(f,chains=None,het=False,biomt=False):
     for l in open(f):
         if l.startswith('REMARK 350   BIOMT'): n=int(l[19:23]); M.setdefault(n,[]).append([float(x) for x in l[23:].split()[:4]])
         if l.startswith('ENDMDL'): break
-        if l.startswith('ATOM') or (het and l.startswith('HETATM') and l[17:20]!='HOH'):
+        lig=het and l.startswith('HETATM') and l[17:20].strip() in het
+        if l.startswith('ATOM') or lig:
             if chains and l[21] not in chains: continue
             e=l[76:78].strip() or l[12:16].strip()[0]
             if e=='H': continue
-            P.append([float(l[30:38]),float(l[38:46]),float(l[46:54])]); C.append(l[21]); E.append(e)
+            P.append([float(l[30:38]),float(l[38:46]),float(l[46:54])]); C.append(l[17:20].strip() if lig else l[21]); E.append(e)
     P=np.array(P); C=np.array(C); E=np.array(E)
     if biomt and M:
         Q=[];K=[]
         for n,m in sorted(M.items()):
             m=np.array(m[:3]); Q.append(P@m[:,:3].T+m[:,3]); K.append(np.full(len(P),n))
         return np.concatenate(Q),np.concatenate(K).astype(str),np.tile(E,len(M))
+    return P,C,E
+def cif(f,chains=None,het=False,biomt=False):
+    """mmCIF atom table; chains are author chain ids (auth_asym_id). Assembly operations are read for biomt."""
+    P=[];C=[];E=[];K=None;keys=[];inloop=False;ops=[];ok=[]
+    for l in open(f):
+        if l.startswith('_atom_site.'): keys.append(l.strip().split('.')[1]); inloop=True; continue
+        if inloop and l[:4] in('ATOM','HETA'):
+            if K is None: K={k:i for i,k in enumerate(keys)}
+            v=l.split()
+            lig=v[0]=='HETATM'
+            if lig and (not het or v[K['label_comp_id']] not in het): continue
+            if v[K['pdbx_PDB_model_num']]!='1' or v[K['type_symbol']]=='H': continue
+            c=v[K['auth_asym_id']]
+            if chains and c not in chains: continue
+            P.append([float(v[K[k]]) for k in('Cartn_x','Cartn_y','Cartn_z')]); C.append(v[K['label_comp_id']] if lig else c); E.append(v[K['type_symbol']].capitalize())
+        elif inloop and P and l[0] in '#_l': inloop=False
+        if l.startswith('_pdbx_struct_oper_list.'): ok.append(l.split()[0].split('.')[1]); continue
+        if ok and not l.startswith(('_','#','loop_')) and len(l.split())>=len(ok): ops.append(dict(zip(ok,l.split()[:2]+l.split()[-(len(ok)-2):])))
+        elif ok and l.startswith('#'): ok=[]
+    P=np.array(P);C=np.array(C);E=np.array(E)
+    if biomt and len(ops)>1:
+        Q=[];N=[]
+        for n,o in enumerate(ops):
+            m=np.array([[float(o[f'matrix[{i}][{j}]']) for j in(1,2,3)] for i in(1,2,3)]); t=np.array([float(o[f'vector[{i}]']) for i in(1,2,3)])
+            Q.append(P@m.T+t); N.append(np.full(len(P),n+1))
+        return np.concatenate(Q),np.concatenate(N).astype(str),np.tile(E,len(ops))
     return P,C,E
 def sdf(f):
     L=open(f).read().split('\n'); n=int(L[3][:3]); A=[l.split() for l in L[4:4+n]]; A=[a for a in A if a[3]!='H']

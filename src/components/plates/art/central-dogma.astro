@@ -1,0 +1,49 @@
+---
+/**
+ * 基因怎麼變成蛋白質: one scene inside a cell, from the DNA in the nucleus (left) to finished hemoglobin (lower right).
+ * Every machine is sculpted from real coordinates (scripts/illustrations/shapes/central-dogma.mjs); polymerase, spliceosome
+ * and ribosomes share one scale, 10 drawing units per nanometre. The nuclear pore is drawn smaller, the proteins at the end larger.
+ */
+import Stage, { type StageLabel } from '../Stage.astro';
+import { organ, seeded } from '../library';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+// window of every picture in its own nanometres: [x0, y0, x1, y1]; `at` puts the point (0, 0) of that window on x, y
+const BOX: Record<string, readonly [number, number, number, number]> = {
+  'cd-polymerase': [-24, -13, 14, 32], 'cd-splice': [-18, -23, 22, 17], 'cd-ribosome': [-22, -28, 24, 18], 'cd-pore': [-92, -215, 145, 215], 'cd-pore-near': [-92, -78, 64, 78], 'cd-half': [-1.5, -3.6, 17.5, 6], 'cd-chromatin': [-62, -82, 62, 82],
+};
+const at = (id: string, x: number, y: number, k: number, attr = '', cls = '') => { const [a, b, c, d] = BOX[id]!; return organ(id, x + ((a + c) / 2) * k, y - ((b + d) / 2) * k, (c - a) * k, attr, cls); };
+const K = 10;
+const rnd = seeded(23);
+const nucleus = 'M-200 -260H470Q600 330 470 940H-200z';
+const room = `<rect x="-200" y="-260" width="1600" height="1200" class="cd__cyt"/><path d="${nucleus}" class="cd__nuc"/>`;
+// loose letters drifting towards the polymerase
+const letters = ([[82, 262, 'a', 20], [66, 300, 'g', 200], [110, 318, 'u', 80], [40, 250, 'c', 130], [150, 330, 'c', -40], [30, 330, 'u', 10], [92, 352, 'g', 300]] as const).map(([x, y, l, a], i) => `<g class="cd__drift" style="--i:${i}"><g transform="rotate(${a} ${x} ${y})">${organ(`cd-nt-${l}`, x, y, 21)}</g></g>`).join('');
+const trna = (x: number, y: number, a: number, w = 84, attr = '', cls = '') => `<g class="${cls}" ${attr}><g transform="rotate(${a} ${x} ${y})">${organ('cd-trna', x, y, w)}</g></g>`;
+const crowd = Array.from({ length: 26 }, () => { const x = 690 + rnd() * 520, y = -80 + rnd() * 860, w = 20 + rnd() * 26; return `<g transform="rotate(${(rnd() * 360).toFixed(0)} ${x.toFixed(0)} ${y.toFixed(0)})">${organ('cd-four', x, y, w)}</g>`; }).join('');
+const defs = `<defs><linearGradient id="cd-fade" gradientUnits="userSpaceOnUse" x1="650" x2="930" y1="0" y2="0"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity=".3"/></linearGradient><mask id="cd-m" maskUnits="userSpaceOnUse" x="380" y="-200" width="640" height="1100"><rect x="380" y="-200" width="640" height="1100" fill="url(#cd-fade)"/></mask></defs>`;
+const art = defs + room +
+  `<g class="cd__far">${at('cd-chromatin', 250, 330, 5.4)}</g>` +
+  `<g class="cd__crowd">${crowd}</g>` +
+  `<g mask="url(#cd-m)">${at('cd-pore', 628, 330, 2.2)}</g>` +
+  organ('cd-whole', 1138, 196, 236) +
+  at('cd-splice', 268, 452, K) + at('cd-polymerase', 176, 200, K) + letters +
+  organ('cd-cargo', 640, 330, 300) +
+  at('cd-ribosome', 905, 215, K) + trna(765, 470, 20) + trna(1060, 420, 200) +
+  at('cd-half', 655, 592, 12) + organ('cd-one', 965, 600, 96) + organ('cd-four', 1108, 580, 150);
+const labels: StageLabel[] = [];
+---
+
+<Stage id="central-dogma" cams={[[0, 0, 1200], [20, 60, 330], [90, 270, 430], [430, 200, 420], [700, 40, 440], [640, 440, 560]]} camsNarrow={[[120, -110, 900], [20, 40, 330], [90, 270, 400], [450, 160, 340], [730, 50, 360], [760, 420, 440]]} labels={labels}>
+  <Fragment set:html={art} />
+</Stage>
+
+<style is:inline>
+  .stage--central-dogma { background: var(--plate-bg); }
+  .cd__cyt { fill: color-mix(in oklab, var(--hue-pharma) 7%, var(--plate-bg)); }
+  .cd__nuc { fill: color-mix(in oklab, var(--hue-research-tools) 14%, var(--plate-bg)); }
+  .cd__far { opacity: 0.3; }
+  .cd__crowd { opacity: 0.22; }
+</style>

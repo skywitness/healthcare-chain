@@ -2,6 +2,7 @@
 /** 首頁：新藥的一生、環節總覽、入門文章、疾病專題與近期大事。 */
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Button from '../components/ui/Button.astro';
+import Hero from '../components/home/Hero.astro';
 import DrugLife from '../components/home/DrugLife.astro';
 import Plate from '../components/plates/Plate.astro';
 import SegmentArt from '../components/plates/SegmentArt.astro';
@@ -11,21 +12,27 @@ import { diseaseHref, learnHref, sectionHref } from '../lib/paths';
 import { SITE_DESCRIPTION, SITE_NAME, websiteJsonLd } from '../lib/seo';
 import { getRecentEvents, MAJOR_KINDS } from '../lib/updates';
 
-const [learn, companies, drugs, diseases, glossary] = await Promise.all([articles(), safeCollection('companies'), safeCollection('drugs'), safeCollection('diseases'), safeCollection('glossary')]);
+const [learn, companies, drugs, diseases, glossary, conditions, genes, topicsG] = await Promise.all([articles(), safeCollection('companies'), safeCollection('drugs'), safeCollection('diseases'), safeCollection('glossary'), safeCollection('conditions'), safeCollection('genes'), safeCollection('gene-topics')]);
+const nC = conditions.filter((e) => e.data.kind === 'cancer').length, nD = conditions.length - nC;
 const starters = learn.filter((a) => a.data.level === 1).slice(0, 6);
 const events = await getRecentEvents(120, 9, MAJOR_KINDS);
 const tw = companies.filter((c) => c.data.region === 'TW').length;
 const [topic, ...topics] = byOrder(diseases);
+const doors = [
+  { href: sectionHref('cancers'), title: '癌症', text: `${nC} 種癌症，現在怎麼治、研究走到哪`, organ: 'cell-cancer' },
+  { href: sectionHref('diseases'), title: '疾病', text: `${nD} 種疾病與可搜尋的總目錄`, organ: 'heart' },
+  { href: sectionHref('genes'), title: '基因', text: `${topicsG.length} 篇主題、${genes.length} 個重要基因`, organ: 'chromosome' },
+  { href: sectionHref('drugs'), title: '藥物', text: `${drugs.length} 種藥怎麼作用、哪裡核准`, mol: 'antibody' as const },
+  { href: sectionHref('chain'), title: '產業鏈', text: '14 個環節，誰做什麼、誰付錢', seg: 'cdmo' as const },
+  { href: sectionHref('companies'), title: '公司', text: `${companies.length} 家公司，其中 ${tw} 家在台灣`, seg: 'pharma' as const },
+];
 ---
 
 <BaseLayout title={SITE_NAME} description={SITE_DESCRIPTION} jsonLd={websiteJsonLd(Astro.site)} section="home">
-  <section class="hero container">
-    <h1>一顆藥、一台醫材，<br class="hero__br" />從想法走到病人身上</h1>
-    <p>中間經過誰、花多久、誰付錢。寫給沒有醫藥背景的人，從最基本的問題開始。</p>
-  </section>
+  <Hero title={['從一個基因、', '一顆藥，', '到一個病人']} lede="身體怎麼生病、現在怎麼治療、藥和醫材怎麼做出來、誰付錢。寫給沒有醫藥背景的人，從最基本的問題開始。" doors={doors} />
 
-  <section class="container" aria-labelledby="life">
-    <h2 id="life" class="sr-only">新藥的一生</h2>
+  <section class="container home-sec" aria-labelledby="life">
+    <h2 id="life">一顆新藥的一生</h2>
     <DrugLife />
   </section>
 
@@ -110,22 +117,6 @@ const [topic, ...topics] = byOrder(diseases);
 </BaseLayout>
 
 <style>
-  .hero {
-    display: grid;
-    gap: var(--space-4);
-    padding-block: var(--space-7) var(--space-6);
-  }
-  .hero h1 {
-    font-size: clamp(2.1rem, 1.3rem + 3.6vw, 4rem);
-    line-height: 1.22;
-    letter-spacing: 0;
-  }
-  .hero p {
-    max-width: 34em;
-    font-size: var(--fs-l);
-    line-height: 1.75;
-    color: var(--c-fg-muted);
-  }
   .home-sec {
     padding-block-start: var(--space-8);
   }

@@ -1,0 +1,15 @@
+---
+/** Dev bench only (/lab/library/all/): every picture in the library with its id. */
+import BodySpot from '../anatomy/BodySpot.astro';
+import OrganPicture from '../anatomy/OrganPicture.astro';
+import { MOLECULES, molUrl, type MoleculeId } from './library';
+import { BODY_SPOTS } from '../../schemas/v3';
+import anatomy from '../../assets/anatomy/index.json';
+const pictures = Object.keys(anatomy).filter((k) => !/^(on|body)-/.test(k));
+---
+
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(11rem,1fr));gap:1rem">
+  {(Object.keys(MOLECULES) as MoleculeId[]).map((id) => <figure><img src={molUrl(id)} alt="" loading="lazy" /><figcaption>mol {id}，{MOLECULES[id].w} 奈米</figcaption></figure>)}
+  {pictures.map((id) => <figure><OrganPicture id={id} alt="" /><figcaption>organ {id}</figcaption></figure>)}
+  {BODY_SPOTS.map((id) => <figure><BodySpot spot={id} label="" /><figcaption>spot {id}</figcaption></figure>)}
+</div>

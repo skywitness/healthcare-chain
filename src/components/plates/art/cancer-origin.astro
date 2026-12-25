@@ -1,0 +1,117 @@
+---
+/**
+ * 癌症是怎麼開始的: one block of tissue, sculpted in scripts/illustrations/shapes/tissue.mjs and photographed in layers
+ * (tissue-back, tissue-a, tissue-b, tissue-drifter; 1 sculpting unit = 0.5 µm = 2.5 drawing units). Left to right is time.
+ * SVG adds the blood flow, the zoomed DNA and proteins, the enzymes and the fog that keeps labels readable.
+ */
+import Stage, { type StageLabel } from '../Stage.astro';
+import { times } from '../draw';
+import { mol, organ, seeded } from '../library';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+const K = 2.5, X = (x: number) => (x - 10) * K, Y = (s: number) => (157 - s) * K; // sculpting units → drawing
+const layer = (id: string, x0: number, x1: number, s0: number, s1: number, cls = '', attr = '') => organ(id, X((x0 + x1) / 2), Y((s0 + s1) / 2), (x1 - x0) * K, attr, cls);
+const C = Math.cos((26 * Math.PI) / 180), S = Math.sin((26 * Math.PI) / 180);
+const ease = (a: number, b: number, v: number) => { const t = Math.max(0, Math.min(1, (v - a) / (b - a))); return t * t * (3 - 2 * t); };
+/** middle of the vessel on screen, same curve as VES() in tissue.mjs */
+const mid = (x: number) => (-84 + 9 * Math.sin(x * 0.0135 + 0.4) + 6 * ease(300, 420, x)) * C - (-44 + 45 * ease(120, 330, x)) * S;
+const rnd = seeded(11);
+const f = (n: number) => +n.toFixed(1);
+// blood cells: one group with a repeated pattern moves along the open part of the vessel
+const L = 620, x0 = 258, slope = (Y(mid(500)) - Y(mid(x0 + 12))) / (X(500) - X(x0 + 12));
+const kinds = ['rbc-a', 'rbc-b', 'rbc-c', 'rbc-d', 'rbc-b'];
+const blood = [0, -1].map((rep) => times(17, (i) => { const px = X(x0) + ((i + 0.7 * rnd() * 0 + ((i * 37) % 10) / 16) * L) / 17 + rep * L, lane = [-0.62, 0.28, -0.12, 0.66, 0.02][i % 5]!, sz = 40 + ((i * 7) % 5); return organ(kinds[(i * 3) % 5]!, f(px), f(Y(mid(x0 + 12)) + (px - X(x0 + 12)) * slope + lane * 36), sz); })).join('');
+const lumen = (() => { const up: string[] = [], dn: string[] = []; for (let x = 262; x <= 512; x += 10) { const w = 20.4 * Math.sqrt(Math.max(0, Math.min(1, (x - 258) / 26))); const m = mid(x) - 1.2; up.push(`${f(X(x))} ${f(Y(m + w * 0.93))}`); dn.unshift(`${f(X(x))} ${f(Y(m - w * 0.93))}`); } return `M${up.join('L')}L${dn.join('L')}Z`; })();
+const cell = [X(128), Y(16)] as const; // nucleus of the first changed cell
+const defs = `<defs>
+<linearGradient id="cx-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="cx__f1"/><stop offset=".5" class="cx__f1" stop-opacity=".78"/><stop offset="1" class="cx__f0"/></linearGradient>
+<linearGradient id="cx-low" x1="0" y1="1" x2="0" y2="0"><stop offset="0" class="cx__f1"/><stop offset="1" class="cx__f0"/></linearGradient>
+<linearGradient id="cx-cone" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="var(--art-glow)" stop-opacity=".62"/><stop offset="1" stop-color="var(--art-glow)" stop-opacity=".08"/></linearGradient>
+<clipPath id="cx-lumen"><path d="${lumen}"/></clipPath></defs>`;
+const back = layer('tissue-back', -20, 520, -175, 195, 'cx__back') + `<rect x="-90" y="-100" width="1400" height="400" fill="url(#cx-sky)"/><rect class="cx__veil" x="-90" y="-100" width="1400" height="420" fill="url(#cx-sky)"/>`;
+const front = layer('tissue-a', -10, 250, -145, 140) + layer('tissue-b', 250, 510, -145, 140);
+const flow = `<g clip-path="url(#cx-lumen)"><g class="cx__blood">${blood}</g></g><g clip-path="url(#cx-lumen)">${layer('tissue-intruder', 380, 420, -85, -50)}</g><g class="cx__drift">${layer('tissue-drifter', 432, 472, -105, -50)}</g>`;
+// step 2: the DNA letter and the switch protein
+const dnaX = 338, dnaY = 166, hit = dnaX + 21;
+const zoom2 = `<g data-show="2"><path d="M${cell[0] - 8} ${cell[1] - 14}L${hit - 60} ${dnaY + 26}H${hit + 60}L${cell[0] + 10} ${cell[1] - 14}Z" fill="url(#cx-cone)"/><circle cx="${cell[0]}" cy="${cell[1]}" r="19" class="cx__ring"/>
+${organ('helix', dnaX, dnaY, 330)}<circle cx="${hit}" cy="${dnaY}" r="29" class="cx__ring"/>
+<path d="M${dnaX - 172} ${dnaY - 2}q-34 0 -44 22" class="flow cx__arrow"/><path d="M${dnaX - 224} ${dnaY + 12}l7 10 9 -8" class="cx__head"/>
+${mol('kras-g12d', 116, 226, 21)}
+${[0, 1, 2].map((i) => `<path d="M${176 + i * 20} ${262 + i * 8}q8 -13 3 -30" class="cx__wave cx__w${i}"/>`).join('')}</g>`;
+// step 3: dividing
+const zoom3 = `<g data-show="3">${[[537, 319, 1]].map(([x, y, i]) => `<g class="cx__wave cx__w${i}"><path d="M${x! - 6} ${y}h-17m6 -6l-7 6 7 6M${x! + 6} ${y}h17m-6 -6l7 6 -7 6" class="cx__split"/></g>`).join('')}</g>`;
+// step 4: the brake protein
+const zoom4 = `<g data-show="4"><g class="cx__p53">${mol('p53-tetramer', 566, 128, 15.5)}</g><path d="M650 170Q676 196 690 224" class="cx__brake"/><path d="M678 230l24 -12" class="cx__brake cx__brake2"/><path d="M660 206l22 -20" class="cx__cut"/></g>`;
+// step 5: enzymes eat the membrane
+const dots = times(26, (i) => { const a = rnd() * 6.28, r = 6 + 24 * Math.sqrt(rnd()), side = i % 2 ? 1 : -1; return `<circle cx="${f(1027 + side * 36 + r * 0.6 * Math.cos(a))}" cy="${f(402 + r * 0.5 * Math.sin(a))}" r="${f(1.5 + rnd() * 1.4)}" class="cx__enz cx__w${i % 3}"/>`; });
+const zoom5 = `<g data-show="5">${dots}<path d="M1020 440C1014 470 1002 486 992 506" class="flow cx__arrow"/><path d="M984 498l7 12 8 -9" class="cx__head"/></g>`;
+const labels: StageLabel[] = [
+  { at: [110, 176], to: [110, 316], t: '正常的上皮', s: '一層細胞，排得整整齊齊', side: 't', show: '0', w: 9, narrow: '' },
+  { at: [295, 116], to: [295, 304], t: '一個細胞出錯', s: 'DNA 改了一個字母', side: 't', show: '0', w: 9, atNarrow: [318, 282] },
+  { at: [508, 150], to: [508, 262], t: '長成一群', s: '分裂得比旁邊快', side: 't', show: '0', w: 8, atNarrow: [500, 184] },
+  { at: [712, 74], to: [728, 176], t: '原位癌', s: '還關在基底膜上面', side: 't', show: '0', w: 9, atNarrow: [690, 92] },
+  { at: [1000, 62], to: [1024, 120], t: '侵犯', s: '穿破基底膜，碰到血管', side: 't', show: '0', w: 11, atNarrow: [962, -8] },
+
+  { at: [122, 290], to: [92, 316], t: '上皮細胞', s: '蓋在器官的表面', side: 'r', show: '1', look: 'chip', w: 10, atNarrow: [100, 256] },
+  { at: [352, 436], to: [326, 404], t: '基底膜', s: '一層薄墊，像地基', side: 'r', show: '1', look: 'chip', w: 10, atNarrow: [196, 424] },
+  { at: [186, 506], to: [146, 486], t: '小血管', s: '送來氧氣和養分', side: 'r', show: '1', look: 'chip', w: 9, atNarrow: [150, 510] },
+
+  { at: [hit + 44, 128], to: [hit + 14, 146], t: '一個字母換掉了', side: 'r', show: '2', w: 9 },
+  { at: [168, 212], t: 'KRAS 蛋白', s: '開關卡在「開」', side: 'r', show: '2', w: 8 },
+
+  { at: [508, 226], to: [508, 262], t: '同一個細胞的後代', s: '越分越多，開始擠在一起', side: 't', show: '3', w: 12 },
+  { at: [622, 424], to: [588, 402], t: '基底膜完好', side: 'r', show: '3', look: 'chip', narrow: '' },
+  { at: [448, 424], to: [533, 332], t: '正在分裂成兩個', side: 'r', show: '3', look: 'chip', w: 9, atNarrow: [420, 430] },
+
+  { at: [540, 210], t: 'p53 蛋白：煞車', s: '正常時抓住 DNA，叫出錯的細胞停下來', side: 'b', show: '4', w: 11, atNarrow: [560, 188] },
+  { at: [760, 124], to: [744, 168], t: '煞車壞了', s: '細胞大小不一，一層疊一層', side: 't', show: '4', w: 12, narrow: '' },
+  { at: [606, 420], to: [586, 404], t: '基底膜還沒破', side: 'r', show: '4', look: 'chip', w: 10, atNarrow: [606, 432] },
+
+  { at: [1106, 356], to: [1066, 398], t: '酵素切開基底膜', side: 'r', show: '5', look: 'chip', w: 6, atNarrow: [1068, 336] },
+  { at: [866, 500], to: [914, 466], t: '單獨爬出去的細胞', side: 'b', show: '5', look: 'chip', w: 6, atNarrow: [932, 524] },
+
+  { at: [870, 512], to: [976, 560], t: '擠進血管壁', side: 'l', show: '6', look: 'chip', w: 8, atNarrow: [962, 480] },
+  { at: [1090, 636], to: [1106, 590], t: '被血流帶走', s: '可能到別的器官落腳', side: 'b', show: '6', look: 'chip', w: 11, atNarrow: [1080, 672] },
+];
+---
+
+<Stage
+  id="cancer-origin"
+  cams={[[0, 0, 1200], [-44, 266, 490], [40, 100, 520], [318, 180, 470], [410, 50, 690], [800, 322, 440], [720, 396, 500]]}
+  camsNarrow={[[176, -100, 926], [0, 232, 330], [58, 92, 340], [368, 176, 286], [468, 30, 430], [884, 312, 280], [852, 420, 330]]}
+  labels={labels}
+>
+  <Fragment set:html={defs + back + front + flow + zoom2 + zoom3 + zoom4 + zoom5} />
+</Stage>
+
+<style is:inline>
+  .stage--cancer-origin { background: var(--plate-bg); }
+  .cx__f1 { stop-color: var(--plate-bg); }
+  .cx__f0 { stop-color: var(--plate-bg); stop-opacity: 0; }
+  .cx__back.only-dark { opacity: 0.5; }
+  .cx__veil { opacity: 0; transition: opacity 0.5s ease; }
+  bm-plate:is([data-step='2'], [data-step='4']) .cx__veil { opacity: 1; }
+  .cx__ring { fill: none; stroke: var(--art-glow); stroke-width: 3; }
+  .cx__head { fill: none; stroke: var(--art-glow); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .art .cx__arrow { stroke-width: 2.4; }
+  .cx__wave, .cx__split { fill: none; stroke: var(--hue-pharma); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  .cx__split { stroke: var(--art-glow); stroke-width: 3.4; }
+  .cx__brake { fill: none; stroke: var(--hue-medical-devices); stroke-width: 4; stroke-linecap: round; stroke-dasharray: 7 7; }
+  .cx__brake2 { stroke-dasharray: none; }
+  .cx__cut { fill: none; stroke: var(--hue-pharma); stroke-width: 4; stroke-linecap: round; }
+  .cx__enz { fill: var(--art-glow); stroke: var(--art-ink); stroke-width: 0.4; }
+  @media (prefers-reduced-motion: no-preference) {
+    .cx__blood { animation: cx-blood 26s linear infinite; }
+    .cx__drift { animation: cx-drift 13s ease-in-out infinite alternate; }
+    .cx__wave, .cx__enz { animation: plate-pulse 2.4s ease-in-out infinite; }
+    .cx__w1 { animation-delay: -0.8s; }
+    .cx__w2 { animation-delay: -1.6s; }
+    .cx__p53 { animation: cx-p53 6s ease-in-out infinite; }
+    bm-plate[data-paused] :is(.cx__blood, .cx__drift, .cx__wave, .cx__enz, .cx__p53) { animation-play-state: paused; }
+  }
+  @keyframes cx-blood { to { transform: translate(620px, var(--cx-dy, -20px)); } }
+  @keyframes cx-drift { from { transform: translate(-6px, 2px); } to { transform: translate(16px, -4px) rotate(0.001deg); } }
+  @keyframes cx-p53 { 0%, 45% { opacity: 1; } 65%, 85% { opacity: 0.35; } 100% { opacity: 1; } }
+</style>

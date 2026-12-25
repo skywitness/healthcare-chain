@@ -1,0 +1,87 @@
+---
+/**
+ * <Stage> — one continuous scene for a 2D plate, with a camera, labels inside the picture and a phone framing.
+ *
+ *   <Stage id="cell-to-gene" w={1200} h={675} view={{ narrow: [330, 0, 540, 675] }}
+ *     cams={[[0,0,1200], [420,150,480]]} camsNarrow={[[330,0,540], [430,120,360]]}
+ *     labels={[{ at: [610, 210], to: [560, 260], t: '細胞核', s: '放 DNA 的地方', on: '1 2', side: 'r', narrow: '1' }]}>
+ *     <Fragment set:html={art} />
+ *   </Stage>
+ *
+ * The slot is SVG drawn in a w × h coordinate system. cams[i] = [x, y, width] is what step i shows (the height follows the
+ * frame); step 0 is the overview. Everything is CSS: the camera layer is resized and moved, so labels keep their text
+ * size at every zoom and on phones. State changes inside the drawing: use data-show / data-on, or CSS keyed on
+ * `bm-plate[data-step='2'] .my-part`. Drawing rules: docs/ILLUSTRATIONS.md.
+ */
+export interface StageLabel {
+  /** where the text sits, in drawing units */
+  at: readonly [number, number];
+  /** end of the leader line (optional) */
+  to?: readonly [number, number] | undefined;
+  /** bold line, and one short plain sentence */
+  t: string;
+  s?: string | undefined;
+  /** the text extends to the right (r), left (l), above (t), below (b) of `at`, or is centred on it (c) */
+  side?: 'r' | 'l' | 't' | 'b' | 'c' | undefined;
+  /** steps in which it is lit; without it the label is always lit */
+  on?: string | undefined;
+  /** steps in which it exists at all (wide frame) */
+  show?: string | undefined;
+  /** steps in which it exists on phones: '' = never, undefined = same as wide */
+  narrow?: string | undefined;
+  /** another position for the phone framing */
+  atNarrow?: readonly [number, number] | undefined;
+  /** plain (default), chip (on a pale plate, for busy backgrounds), big (section names) */
+  look?: 'plain' | 'chip' | 'big' | undefined;
+  /** maximum width in em */
+  w?: number | undefined;
+}
+type Cam = readonly [x: number, y: number, width: number];
+interface Props {
+  id: string;
+  w?: number | undefined;
+  h?: number | undefined;
+  /** aspect of the phone frame, width : height */
+  narrowAspect?: readonly [number, number] | undefined;
+  cams: ReadonlyArray<Cam>;
+  camsNarrow?: ReadonlyArray<Cam> | undefined;
+  labels?: ReadonlyArray<StageLabel> | undefined;
+  /** background colour or gradient-free CSS value */
+  bg?: string | undefined;
+  class?: string | undefined;
+}
+const { id, w = 1200, h = 675, narrowAspect = [1, 1], cams, camsNarrow = cams, labels = [], bg, class: className } = Astro.props;
+const aw = h / w, an = narrowAspect[1] / narrowAspect[0];
+const vars = ([x, y, vw]: Cam) => `--vx:${x};--vy:${y};--vw:${vw}`;
+const sel = (i: number) => `bm-plate[data-step='${i}'] .stage--${id}`;
+const css = [
+  `.stage--${id}{--W:${w};--H:${h};--a:${aw};${vars(cams[0]!)}}`,
+  ...cams.slice(1).map((c, i) => `${sel(i + 1)}{${vars(c)}}`),
+  `@container plate (max-width:44rem){.stage--${id}{--a:${an};${vars(camsNarrow[0]!)}}${camsNarrow.slice(1).map((c, i) => `${sel(i + 1)}{${vars(c)}}`).join('')}}`,
+].join('');
+---
+
+<div class:list={['stage', `stage--${id}`, className]} style={bg ? `background:${bg}` : undefined}>
+  <div class="stage__cam">
+    <svg class="art stage__art" viewBox={`0 0 ${w} ${h}`} aria-hidden="true" focusable="false"><slot /></svg>
+    <svg class="stage__lines" viewBox={`0 0 ${w} ${h}`} aria-hidden="true" focusable="false">
+      {labels.filter((l) => l.to).map((l) => (
+        <g data-on={l.on} data-show={l.show} data-narrow={l.narrow}>
+          <path d={`M${(l.atNarrow ?? l.at)[0]} ${(l.atNarrow ?? l.at)[1]}L${l.to![0]} ${l.to![1]}`} class:list={[l.atNarrow && 'stage__ln-n']} />
+          {l.atNarrow && <path d={`M${l.at[0]} ${l.at[1]}L${l.to![0]} ${l.to![1]}`} class="stage__ln-w" />}
+          <path d={`M${l.to![0]} ${l.to![1]}h.01`} class="stage__end" />
+        </g>
+      ))}
+    </svg>
+    {labels.map((l) => (
+      <p
+        class:list={['stage__lab', `stage__lab--${l.side ?? 'r'}`, l.look && `stage__lab--${l.look}`]}
+        data-on={l.on}
+        data-show={l.show}
+        data-narrow={l.narrow}
+        style={`--x:${l.at[0]};--y:${l.at[1]}${l.atNarrow ? `;--nx:${l.atNarrow[0]};--ny:${l.atNarrow[1]}` : ''}${l.w ? `;--lw:${l.w}em` : ''}`}
+      ><b>{l.t}</b>{l.s && <span>{l.s}</span>}</p>
+    ))}
+  </div>
+</div>
+<style is:inline set:html={css} />

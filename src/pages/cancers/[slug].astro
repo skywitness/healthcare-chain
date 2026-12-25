@@ -1,0 +1,9 @@
+---
+import ConditionPage from '../../components/condition/ConditionPage.astro';
+import { safeCollection } from '../../lib/collections';
+export async function getStaticPaths() {
+  return (await safeCollection('conditions')).filter((e) => e.data.kind === 'cancer').map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+---
+
+<ConditionPage entry={Astro.props.entry} />
