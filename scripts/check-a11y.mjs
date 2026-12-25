@@ -19,7 +19,7 @@ const server = createServer((q, r) => {
 }).listen(0);
 const origin = `http://127.0.0.1:${server.address().port}${base}`;
 const args = process.argv.slice(2);
-const routes = args.length ? args : ['', 'chain/', 'chain/cdmo/', 'learn/', 'learn/drug-types/', 'learn/trial-phases/', 'diseases/', 'diseases/obesity-diabetes/', 'drugs/', 'drugs/semaglutide/', 'companies/', 'companies/bora/', 'policy/', 'taiwan/', 'glossary/', 'updates/', 'about/', 'methodology/', '404.html'];
+const routes = args.length ? args : ['', 'chain/', 'chain/cdmo/', 'learn/', 'learn/drug-types/', 'learn/trial-phases/', 'learn/glp-1-deep-dive/', 'learn/adc-deep-dive/', 'learn/biologics-manufacturing/', 'learn/screening-and-imaging/', 'learn/sequencing-precision-medicine/', 'learn/patents-and-cliff/', 'diseases/', 'diseases/obesity-diabetes/', 'diseases/cancer/', 'drugs/', 'drugs/semaglutide/', 'companies/', 'companies/bora/', 'companies/grape-king/', 'policy/', 'taiwan/', 'glossary/', 'updates/', 'about/', 'methodology/', '404.html'];
 const jobs = routes.flatMap((r) => [[1280, 'light'], [390, 'dark']].map((v) => [r, ...v]));
 const browser = await chromium.launch();
 let bad = 0;

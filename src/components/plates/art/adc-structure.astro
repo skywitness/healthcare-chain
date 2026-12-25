@@ -32,7 +32,8 @@ const parts = [
 
 <div class="ad">
   <svg class="art ad__fig" viewBox="0 0 260 240" aria-hidden="true" focusable="false" style="--k: var(--hue-biotech)" set:html={ab(130, 118, 1.05)} />
-  <dl class="ad__parts">
+  <div class="ad__parts">
+  <dl>
     {
       parts.map((p) => (
         <div data-on={p.on} style={`--k: var(--hue-${p.hue})`}>
@@ -41,8 +42,9 @@ const parts = [
         </div>
       ))
     }
-    <p>圖上畫了 8 個藥物。Enhertu 每個抗體平均約 8 個，其他產品數量不同。</p>
   </dl>
+    <p>圖上畫了 8 個藥物。Enhertu 每個抗體平均約 8 個，其他產品數量不同。</p>
+  </div>
   <ol class="ad__steps" data-on="4">
     {
       scenes.map((s, i) => (
@@ -69,8 +71,8 @@ const parts = [
   .ad__link { stroke: var(--hue-clinical-cro); stroke-width: 5; stroke-dasharray: 5 3; }
   .ad__steps .ad__ab { stroke: var(--hue-biotech); stroke-width: 16; }
   .ad__steps .a { fill: var(--hue-digital-health); }
-  .ad__parts { display: grid; gap: 0.7rem; margin: 0; }
-  .ad__parts > div { padding: 0.75rem 1rem; border-radius: var(--radius-m); background: color-mix(in oklab, var(--k) 17%, var(--room-base)); }
+  .ad__parts, .ad__parts dl { display: grid; gap: 0.7rem; margin: 0; }
+  .ad__parts dl > div { padding: 0.75rem 1rem; border-radius: var(--radius-m); background: color-mix(in oklab, var(--k) 17%, var(--room-base)); }
   .ad__parts dt { font-weight: var(--fw-bold); }
   .ad__parts dd { margin: 0; font-size: var(--fs-s); line-height: 1.65; }
   .ad__parts > p { margin: 0; font-size: var(--fs-s); color: var(--c-fg-muted); }
