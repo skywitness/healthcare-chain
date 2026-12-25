@@ -34,6 +34,8 @@ const worker = async () => {
     await page.goto(origin + route, { waitUntil: 'load' });
     await page.evaluate(axe);
     const { violations } = await page.evaluate(() => window.axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'] }));
+    const over = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+    if (over > 1) { bad++; console.log(`✗ /${route} ${width}px ${colorScheme}: the page is ${over}px wider than the screen`); }
     for (const v of violations) {
       bad++;
       console.log(`✗ /${route} ${width}px ${colorScheme}: ${v.id} ×${v.nodes.length} — ${v.help}\n    ${v.nodes[0].target.join(' ')}\n    ${v.nodes[0].failureSummary.split('\n')[1]?.trim() ?? ''}`);
