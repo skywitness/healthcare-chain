@@ -8,10 +8,11 @@ import { definedTermSetJsonLd } from '../../lib/seo';
 
 const terms = await safeCollection('glossary');
 const names = new Map(terms.map((t) => [t.id, t.data.term]));
+const written = new Set((await safeCollection('learn')).map((a) => a.id));
 const cats = Object.keys(GLOSSARY_LABELS).filter((c) => terms.some((t) => t.data.category === c));
 ---
 
-<BaseLayout title="名詞解釋" description="生技醫療新聞裡常見的名詞，用白話解釋：臨床試驗、學名藥、生物相似藥、CDMO、里程碑金、健保給付等。" breadcrumbs={[{ label: '名詞' }]} jsonLd={definedTermSetJsonLd(terms.map((t) => ({ id: t.id, name: t.data.term, alternateName: [t.data.zh, t.data.en], description: t.data.short, site: Astro.site })), Astro.site)}>
+<BaseLayout title="名詞解釋" description="生技醫療新聞裡常見的名詞，用白話解釋：臨床試驗、學名藥、生物相似藥、CDMO、里程碑金、健保給付等。" breadcrumbs={[{ label: '名詞' }]} jsonLd={definedTermSetJsonLd(terms.map((t) => ({ id: t.id, name: t.data.term, alternateName: [t.data.zh, t.data.en].filter((x) => x !== t.data.term), site: Astro.site })), Astro.site)}>
   <PageHero title="名詞解釋" lede="讀新聞卡住時來這裡查。每個名詞先給一句話，再多講一點。" accent="var(--hue-research-tools)" />
   <div class="container">
     <FilterBar unit="個" total={terms.length} placeholder="搜尋中文、英文或縮寫" groups={[{ key: 'cat', label: '分類', options: cats.map((c) => ({ value: c, label: GLOSSARY_LABELS[c]! })) }]}>
@@ -20,7 +21,7 @@ const cats = Object.keys(GLOSSARY_LABELS).filter((c) => terms.some((t) => t.data
           <h2 id={`c-${c}`}>{GLOSSARY_LABELS[c]}</h2>
           <dl>
             {terms.filter((t) => t.data.category === c).sort((a, b) => a.data.level - b.data.level).map((t) => (
-              <div id={t.id} data-item data-cat={c} data-q={[t.data.term, t.data.zh, t.data.en, ...t.data.aliases, t.data.short].join(' ')}>
+              <div id={t.id} data-item data-cat={c} data-text data-q={t.data.aliases.join(' ') || undefined}>
                 <dt>{t.data.term}<span>{[t.data.zh, t.data.en].filter((x) => x !== t.data.term).join('・')}</span></dt>
                 <dd>
                   <p><strong>{t.data.short}</strong></p>
@@ -29,7 +30,7 @@ const cats = Object.keys(GLOSSARY_LABELS).filter((c) => terms.some((t) => t.data
                   {(t.data.related.length > 0 || t.data.learnMore.length > 0) && (
                     <p class="gl__more">
                       {t.data.related.filter((r) => names.has(r.id)).map((r) => <a href={`#${r.id}`}>{names.get(r.id)}</a>)}
-                      {t.data.learnMore.map((l) => <LearnLink id={l.id} />)}
+                      {t.data.learnMore.filter((l) => written.has(l.id)).map((l) => <LearnLink id={l.id} />)}
                     </p>
                   )}
                 </dd>

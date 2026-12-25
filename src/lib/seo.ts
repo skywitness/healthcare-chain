@@ -227,7 +227,6 @@ export interface DefinedTermLdInput {
   id: string;
   name: string;
   alternateName?: string[] | undefined;
-  description: string;
   site: URL | string | undefined;
 }
 export function definedTermSetJsonLd(terms: readonly DefinedTermLdInput[], site: URL | string | undefined): JsonLd {
@@ -242,12 +241,8 @@ export function definedTermSetJsonLd(terms: readonly DefinedTermLdInput[], site:
     hasDefinedTerm: terms.map((t) => ({
       '@type': 'DefinedTerm',
       '@id': `${setUrl}#${t.id}`,
-      termCode: t.id,
       name: t.name,
       ...(t.alternateName?.length ? { alternateName: t.alternateName } : {}),
-      description: t.description,
-      inDefinedTermSet: setUrl,
-      url: `${setUrl}#${t.id}`,
     })),
   };
 }

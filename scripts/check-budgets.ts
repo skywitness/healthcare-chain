@@ -1,11 +1,12 @@
 // Page weight limits for the built site (gzip).  npx tsx scripts/check-budgets.ts
+// The glossary holds every term (161) on one page without images, so it gets its own limit; split it before raising that again.
 // HTML per page, and first-load CSS + JS (files the page links or imports directly).
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
 import { globSync } from 'tinyglobby';
 
-const HTML_KB: [RegExp, number][] = [[/^(glossary|companies|taiwan|policy)\/index/, 60], [/^index\.html$/, 50], [/./, 40]];
+const HTML_KB: [RegExp, number][] = [[/^glossary\/index/, 75], [/^(companies|taiwan|policy)\/index/, 60], [/^index\.html$/, 50], [/./, 40]];
 const ASSETS_KB = 60;
 const base = (process.env['BASE_PATH'] ?? '/').replace(/\/?$/, '/');
 const size = new Map<string, number>();

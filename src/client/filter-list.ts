@@ -9,7 +9,8 @@ document.querySelectorAll<HTMLElement>('[data-filter]').forEach((root) => {
   const count = root.querySelector<HTMLElement>('[data-count]')!;
   const empty = root.querySelector<HTMLElement>('[data-empty]')!;
   const unit = root.dataset['unit'] ?? '';
-  const text = items.map((el) => norm(el.dataset['q'] ?? ''));
+  // [data-text]: the item's own text is searched too, so data-q only needs what is not on the page (aliases)
+  const text = items.map((el) => norm(`${el.dataset['q'] ?? ''} ${el.hasAttribute('data-text') ? el.textContent : ''}`));
 
   new URLSearchParams(location.search).forEach((v, k) => {
     const el = form.elements.namedItem(k) as RadioNodeList | HTMLInputElement | null;
