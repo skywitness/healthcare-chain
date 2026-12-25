@@ -22,6 +22,8 @@
 - 試驗：clinicaltrials.gov/api/v2 ；FDA openFDA 。
 - 已在本站的藥（`src/content/drugs/`）已查證過，可以沿用裡面的核准資訊與來源，寫 `drugs: [id]` 會自動連結。沒有登記的藥只寫名字，不要填 id。
 
+- **不可使用 `medlineplus.gov/ency/`（醫學百科）**：版權屬 A.D.A.M.，聲明禁止自動工具存取、保存與擷取。不要用程式或代理打開它，也不要引用。改用 MedlinePlus 健康主題頁（`medlineplus.gov/<主題>.html`）、MedlinePlus Genetics、NIH 各研究所、英國 NHS、世界衛生組織、論文摘要。其他網站頁尾若有同樣聲明，一樣不用。
+
 ## 病症頁（conditions，YAML）
 - 格式：`src/schemas/v3.ts` 的 `condition`。`nameZh` 用名冊的名稱。`depth: full` 寫完整（mechanism、types、causes 3–5、signs 1–3、detection 2–4、numbers 3–5、care 3–5、treatments 4–8、taiwan 1–3、research 3–6、genes 3–8）；`short` 寫精簡（每項 1–3 則，research 1–3 則，總字數約 700–1,000 字）。
 - `care` 依情況寫（早期、局部晚期、轉移、復發，或輕度、重度），講清楚目前的標準做法。`treatments` 依治療種類寫：是什麼、怎麼作用、用在誰身上、代表藥物。

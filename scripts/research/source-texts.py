@@ -22,7 +22,11 @@ def flush():
     with L:
         open(R+'index.tsv','w',encoding='utf-8').write(''.join('\t'.join([k]+v)+'\n' for k,v in sorted(IDX.items())))
 strip=lambda s: re.sub(r'[ \t]*\n\s*','\n',re.sub(r'[ \t\r]+',' ',html.unescape(re.sub(r'<[^>]+>','\n',re.sub(r'<(script|style|noscript|svg)\b.*?</\1>',' ',s,flags=re.S|re.I))))).strip()
-todo=[u for u in U if IDX.get(u,['','' ])[1]!='ok']
+# pages whose terms forbid automated access are never fetched: MedlinePlus' medical encyclopedia belongs to A.D.A.M. (its health topics and genetics pages are free to use)
+FORBIDDEN=re.compile(r'medlineplus\.gov/(?:spanish/)?ency/')
+for u in U:
+    if FORBIDDEN.search(u): IDX[u]=['-','not saved: the page forbids automated access']
+todo=[u for u in U if not FORBIDDEN.search(u) and IDX.get(u,['',''])[1]!='ok']
 pm={}; ct={}; rest=[]
 for u in todo:
     m=re.search(r'pubmed\.ncbi\.nlm\.nih\.gov/(\d+)|europepmc\.org/(?:article|abstract)/MED/(\d+)',u,re.I); c=re.search(r'clinicaltrials\.gov/.*?(NCT\d{8})',u)
