@@ -1,0 +1,146 @@
+inn: sofosbuvir／velpatasvir
+nameZh: sofosbuvir／velpatasvir
+brands:
+- name: Epclusa
+  nameZh: 宜譜莎
+modality: small-molecule
+target: C 型肝炎病毒的 NS5B 與 NS5A
+tagline: 把兩種抗病毒成分合成一錠的 C 型肝炎口服藥，六種主要基因型都能用
+mechanism: C 型肝炎病毒要大量複製自己的遺傳物質，才能在肝臟裡擴散。sofosbuvir 會假裝成複製用的原料混進去，讓負責複製的聚合酶（NS5B）做到一半就停下來；velpatasvir 擋住另一個複製時需要的蛋白質（NS5A）。兩個不同的攻擊點一起用，病毒比較難靠突變躲過。
+developers:
+- company: gilead
+  name: 吉立亞（Gilead）
+  role: 開發與銷售
+diseases:
+- 慢性 C 型肝炎
+approvals:
+- market: US
+  status: approved
+  date: '2016-06-28'
+  indication: 成人與 3 歲以上兒童的慢性 C 型肝炎，基因型第 1 到 6 型。肝硬化已失代償的病人要和 ribavirin 併用。
+  src: fda-approval
+- market: EU
+  status: approved
+  date: '2016-07-06'
+  indication: 3 歲以上病人的慢性 C 型肝炎。
+  src: ema
+- market: JP
+  status: approved
+  date: '2019-01-08'
+  indication: 首次核准用於先前治療失敗或肝硬化已失代償的 C 型肝炎；2022-08-24 擴大到沒有治療過的病人。
+  src: pmda
+- market: CN
+  status: approved
+  date: 2018-05
+  dateNote: 吉立亞於 2018-05-30 公告
+  indication: 成人的慢性 C 型肝炎，基因型第 1 到 6 型。
+  src: gilead-cn
+- market: TW
+  status: approved
+  date: '2018-12-17'
+  indication: 12 歲以上且體重至少 30 公斤的兒童與成人，慢性 C 型肝炎基因型第 1 到 6 型
+  src: tfda
+trials:
+- name: ASTRAL-1
+  nct: NCT02201940
+  phase: 三期
+  enrolled: 740
+  duration: 治療期 12 週，結束後再過 12 週檢查病毒
+  population: 基因型第 1、2、4、5、6 型的慢性 C 型肝炎病人，沒有肝硬化或肝功能仍可代償
+  comparator: 安慰劑，雙盲（第 5 型病人全部用藥）
+  result: 治療結束 12 週後驗不到病毒的比例：用藥組 99%（624 人中 618 人），安慰劑組 0。
+  src: label
+- name: ASTRAL-3
+  nct: NCT02201953
+  phase: 三期
+  enrolled: 552
+  duration: 用藥組治療 12 週，對照組 24 週
+  population: 基因型第 3 型的慢性 C 型肝炎病人
+  comparator: sofosbuvir 加 ribavirin，沒有遮盲
+  result: 治療結束 12 週後驗不到病毒的比例：用藥組 95.3%，對照組 80.7%。
+  src: nct02201953
+sideEffects:
+  common: 頭痛和疲倦。和 ribavirin 併用時還常見貧血、噁心、失眠和腹瀉。
+  serious: 仿單有加框警語：同時感染 B 型肝炎的人，B 肝病毒可能重新活躍，曾有猛爆性肝炎、肝衰竭與死亡的案例，用藥前要先驗 B 肝。和心律不整藥 amiodarone 併用時，可能出現嚴重的心跳過慢。
+  src: label
+reimbursement:
+  taiwan: 健保從 2017 年起給付 C 型肝炎全口服抗病毒藥，2019 年起不限肝纖維化程度，也就是確認感染就可以申請。各藥品的條件以健保署公告為準。
+  src: mohw-hcv
+chainNotes:
+- C 型肝炎的療程有固定長度，多數病人治療後就驗不到病毒，不必長期用藥。病人愈治愈少，市場也跟著縮小，這和長期用藥的慢性病很不一樣。
+- 截至 2025 年 12 月，台灣 92.4% 的慢性 C 肝感染者已被診斷出來，其中 92.7% 接受了治療，超過世界衛生組織 2030 年的診斷率與治療率目標。做法是健保付藥費，再用全國篩檢把人找出來。
+- 六種主要基因型都能用同一顆藥，醫院和藥局不必為不同基因型各備一種藥。
+glossary:
+- small-molecule
+- rna
+- boxed-warning
+- nhi-taiwan
+- screening
+sources:
+- key: label
+  title: openFDA：Epclusa 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22EPCLUSA%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: fda-approval
+  title: openFDA：Epclusa 核准紀錄（NDA208341）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA208341%22
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: ema
+  title: Epclusa | European Medicines Agency
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/epclusa
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: pmda
+  title: List of Approved Drugs（2004 年 4 月至 2026 年 6 月）
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/files/000283995.pdf
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: gilead-cn
+  title: China Drug Administration Approves Epclusa (Sofosbuvir/Velpatasvir), Gilead’s Pan-Genotypic Treatment for Chronic Hepatitis C Virus Infection
+  publisher: 吉立亞（Gilead）
+  url: https://www.gilead.com/news/news-details/2018/china-drug-administration-approves-epclusa-sofosbuvirvelpatasvir-gileads-pan-genotypic-treatment-for-chronic-hepatitis-c-virus-infection
+  type: press-release
+  lang: en
+  published: '2018-05-30'
+  accessed: '2026-12-25'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+- key: nct02201953
+  title: ASTRAL-3（NCT02201953）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT02201953
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: mohw-hcv
+  title: 臺灣消除C肝之路 獲全球頂尖權威醫學期刊《The Lancet》刊登肯定
+  publisher: 衛生福利部
+  url: https://www.mohw.gov.tw/cp-16-88169-1.html
+  type: government
+  lang: zh-TW
+  published: '2026-10-09'
+  accessed: '2026-12-25'
+  note: 2019 年取消肝纖維化限制的說明：https://mohw.gov.tw/cp-16-45248-1.html
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: writer-drug-3
+  checkedBy: checker-drug-3
+  checkedOn: '2026-12-25'

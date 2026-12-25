@@ -1,0 +1,141 @@
+inn: ribociclib
+nameZh: ribociclib
+brands:
+- name: Kisqali
+  nameZh: 擊癌利
+modality: small-molecule
+target: CDK4 與 CDK6
+tagline: 讓乳癌細胞停在分裂前的口服標靶藥，要和荷爾蒙治療一起用
+mechanism: 細胞要分裂，得先通過一道「可以開始複製」的關卡，負責放行的是 CDK4 和 CDK6 這兩種激酶。ribociclib 是小分子，會抑制這兩種激酶，讓癌細胞停在分裂前的階段。它和荷爾蒙治療併用：一個減少生長訊號，一個擋住分裂。正常的白血球也要靠分裂補充，所以白血球減少是很常見的副作用。
+developers:
+- company: novartis
+  name: 諾華
+  role: 開發與銷售
+diseases:
+- 荷爾蒙受體陽性、HER2 陰性的乳癌
+diseasePages:
+- cancer
+approvals:
+- market: US
+  status: approved
+  date: '2017-03-13'
+  indication: 首次核准用於晚期或轉移性乳癌，2024-09-17 擴大到第二、三期且復發風險高的早期乳癌，都要和荷爾蒙治療併用。
+  src: fda-approval
+- market: EU
+  status: approved
+  date: '2017-08-22'
+  indication: 荷爾蒙受體陽性、HER2 陰性的晚期乳癌，以及復發風險高的早期乳癌手術後輔助治療。
+  src: ema
+- market: JP
+  status: not-approved
+  indication: 日本 PMDA 的核准清單（查到 2026 年 12 月）裡沒有這個成分。
+  src: pmda
+- market: CN
+  status: approved
+  date: '2023-01-19'
+  indication: 首次核准用於停經前或正要停經、荷爾蒙受體陽性且 HER2 陰性的晚期乳癌。
+  src: cde
+- market: TW
+  status: approved
+  date: '2017-11-22'
+  indication: 荷爾蒙受體陽性、HER2 陰性的晚期或轉移性乳癌，以及復發風險高的第二、三期早期乳癌手術後輔助治療
+  src: tfda
+trials:
+- name: MONALEESA-2
+  nct: NCT01958021
+  phase: 三期
+  enrolled: 668
+  duration: 持續到病情惡化
+  population: 停經後、第一次接受治療的荷爾蒙受體陽性晚期乳癌病人
+  comparator: 安慰劑加 letrozole（荷爾蒙治療），雙盲
+  result: 整體存活時間中位數：加上 ribociclib 的組 63.9 個月，對照組 51.4 個月，死亡風險比 0.77。
+  src: label
+- name: NATALEE
+  nct: NCT03701334
+  phase: 三期
+  enrolled: 5101
+  duration: ribociclib 最多用 36 個月，分析 3 年的結果，之後繼續追蹤
+  population: 第二、三期、復發風險高的荷爾蒙受體陽性早期乳癌病人
+  comparator: 只用荷爾蒙治療，沒有遮盲
+  result: 3 年時沒有復發或新癌症的比例：加上 ribociclib 的組 90.7%，只用荷爾蒙治療的組 87.6%，風險比 0.75。2026 年 10 月公布的 6 年存活率是 91.9% 與 89.7%，死亡風險比 0.81，屬於描述性分析。用藥組有 36.3% 的人提早停用 ribociclib，最常見的原因是副作用。
+  src: label
+sideEffects:
+  common: 白血球、淋巴球和血紅素減少，肝指數上升，感染、噁心、疲倦和頭痛。晚期病人也常見腹瀉、嘔吐、便秘、掉髮和皮疹。
+  serious: 間質性肺病或肺炎、嚴重皮膚反應、心律變化（QT 延長）、肝毒性和嚴重的嗜中性球減少。
+  src: label
+reimbursement:
+  taiwan: 有條件給付。轉移性乳癌已有給付，2026 年 12 月起放寬轉移性乳癌的療程限制，並新增復發風險高的早期乳癌手術後輔助治療。詳細條件以健保署公告為準。
+  src: mohw-2026
+chainNotes:
+- 用途從晚期往前移到手術後，用藥的人數和時間都會增加。NATALEE 收了 5,101 人，其中多數人即使只用荷爾蒙治療，3 年內也沒有復發，所以要很多人、很長時間才看得出差別，試驗的規模和費用也跟著變大。
+- 美國聯邦醫療保險把 Kisqali 選進 2028 年適用的藥價談判名單。2024 年 11 月到 2025 年 10 月，這項保險在它上面花了約 15.8 億美元，約 1.7 萬人使用。
+- NATALEE 在台灣有 9 個試驗點，MONALEESA-2 有 5 個。
+glossary:
+- kinase-inhibitor
+- targeted-therapy
+- small-molecule
+- overall-survival
+- medicare-medicaid
+sources:
+- key: label
+  title: openFDA：Kisqali 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22KISQALI%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+  note: NATALEE 的 6 年結果見 CancerNetwork 的 2026 年歐洲腫瘤學會年會報導：https://www.cancernetwork.com/view/adjuvant-ribociclib-improves-os-at-6-years-in-hr-her2--early-breast-cancer
+- key: fda-approval
+  title: openFDA：Kisqali 核准紀錄（NDA209092）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA209092%22
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+  note: 美國藥價談判名單與支出，見 CMS：https://www.cms.gov/files/document/factsheet-medicare-negotiation-selected-drug-list-ipay-2028.pdf
+- key: ema
+  title: Kisqali | European Medicines Agency
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/kisqali
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: pmda
+  title: List of Approved Drugs（2004 年 4 月至 2026 年 6 月）
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/files/000283995.pdf
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+  note: 2026 年 8 月到 12 月的核准見 PMDA 日文清單：https://www.pmda.go.jp/files/000283984.pdf
+- key: cde
+  title: 琥珀酸瑞波西利片（JXHS2101062）申請上市技術審評報告
+  publisher: 國家藥監局藥品審評中心（第三方網站轉存的 PDF）
+  url: https://spider.pharmcube.com/7b3ecf347ee3a4356a221b30b7c4be62.pdf
+  type: regulator
+  lang: zh-CN
+  published: 2023-09
+  accessed: '2026-12-25'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+- key: mohw-2026
+  title: 健保癌藥給付擴大乳癌肺癌接軌國際 落實健康台灣
+  publisher: 衛生福利部
+  url: https://www.mohw.gov.tw/cp-16-88683-1.html
+  type: government
+  lang: zh-TW
+  published: '2026-12-03'
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: writer-drug-3
+  checkedBy: checker-drug-3
+  checkedOn: '2026-12-25'

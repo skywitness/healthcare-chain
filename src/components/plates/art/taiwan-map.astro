@@ -65,7 +65,7 @@ const abroad = data.rows.filter((r) => !r.city).length;
       }
     </dl>
     <p class="tm__note">
-      證交所與櫃買中心生技醫療業共 {data.rows.length} 家，依公司登記地址統計，不是工廠位置。{abroad > 0 && `另有 ${abroad} 家登記在海外，沒有畫出來。`}抓取日 {data.fetched}。圓圈面積代表家數；未畫金門、馬祖。
+      證交所與櫃買中心生技醫療業共 {data.rows.length} 家，依公司登記地址統計，不是工廠位置。{abroad > 0 && `另有 ${abroad} 家只登記海外地址，沒有畫出來。`}抓取日 {data.fetched}。圓圈愈大家數愈多，家數很少的用最小尺寸；未畫金門、馬祖。
     </p>
   </div>
 </div>

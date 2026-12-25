@@ -1,0 +1,151 @@
+inn: nirmatrelvir／ritonavir
+nameZh: nirmatrelvir／ritonavir
+brands:
+- name: Paxlovid
+  nameZh: 倍拉維
+modality: small-molecule
+target: 新冠病毒的主要蛋白酶（Mpro）
+tagline: 新冠口服抗病毒藥，兩種成分搭配使用，會和很多藥互相影響
+mechanism: 新冠病毒會先做出一長串蛋白質，再用自己的「剪刀」（主要蛋白酶）剪成能用的零件。nirmatrelvir 會卡住這把剪刀，病毒就沒辦法完成複製。另一個成分 ritonavir 不對抗新冠病毒，它的作用是抑制肝臟分解藥物的酵素，讓 nirmatrelvir 在體內留久一點。也因為這樣，它會讓很多其他藥物的濃度跟著升高。
+developers:
+- company: pfizer
+  name: 輝瑞
+  role: 開發、生產與銷售
+diseases:
+- 有重症風險的輕度到中度 COVID-19
+approvals:
+- market: US
+  status: approved
+  date: '2023-05-25'
+  indication: 有重症風險的成人，治療輕度到中度 COVID-19。不能用來預防感染。
+  src: fda-approval
+- market: EU
+  status: approved
+  date: '2022-01-28'
+  dateNote: 先獲有條件許可，2023-02-24 轉為正式許可
+  indication: 不需要氧氣治療、有重症風險的成人，以及 6 歲以上且體重至少 20 公斤的兒童。
+  src: ema
+- market: JP
+  status: approved
+  date: '2022-02-10'
+  dateNote: 以緊急情況的特例制度核准
+  indication: 治療 COVID-19；2026-03-23 增加兒童劑量。
+  src: pmda
+- market: CN
+  status: conditional
+  date: '2022-02-11'
+  dateNote: 沒有找到後來轉為常規核准的公告
+  indication: 附條件核准，用於有重症風險的成人，治療輕度到中度 COVID-19。
+  src: jiemian
+- market: TW
+  status: approved
+  date: '2023-05-18'
+  indication: 12 歲以上、有重症風險因子的輕度到中度 COVID-19 病人
+  src: tfda
+trials:
+- name: EPIC-HR
+  nct: NCT04960202
+  phase: 二／三期
+  enrolled: 2113
+  duration: 看 28 天內的結果
+  population: 沒有打過疫苗、也沒有感染過、有重症風險的成人，發病 5 天以內
+  comparator: 安慰劑，雙盲
+  result: 28 天內因 COVID-19 住院或死亡的比例：用藥組 0.9%（977 人中 9 人），安慰劑組 6.5%（989 人中 64 人）。
+  src: label
+- name: EPIC-SR
+  nct: NCT05011513
+  phase: 二／三期
+  enrolled: 1296
+  duration: 看 28 天內的結果
+  population: 打過疫苗但有風險因子的成人，以及沒有風險因子、沒打疫苗或一年內沒打的成人
+  comparator: 安慰劑，雙盲
+  result: 沒有達到主要目標：症狀持續緩解的時間中位數，用藥組 12 天，安慰劑組 13 天。住院或死亡的比例是 0.8% 與 1.6%，差距沒有統計上的意義。因為住院或死亡的人太少，試驗提前停止收案。
+  src: epic-sr
+sideEffects:
+  common: 最常見的是味覺改變和腹瀉。
+  serious: 仿單有加框警語：和某些藥一起用，可能造成嚴重、危及生命甚至致命的藥物交互作用，用藥前要先核對所有正在使用的藥。另外也可能發生嚴重過敏和肝毒性。
+  src: label
+reimbursement:
+  taiwan: 由政府公費提供給有重症風險因子的病人，由醫師評估後開立；不符合公費條件的人，可由醫師評估後自費使用。疾管署在 2026 年 7 月表示，庫存還有 16.9 萬人份。
+  src: cdc-2026
+chainNotes:
+- 兩項試驗的結果差很多，收的病人不同是重要原因。第一項收的是沒打過疫苗、有風險因子的人，好處很明顯；第二項的人打過疫苗或風險較低，就看不出統計上的差別。
+- 需求跟著疫情走。輝瑞 2026 年第三季的 Paxlovid 營收比前一年少了 7.71 億美元，減幅 63%（扣除匯率影響），主要因為感染的人變少。
+- 因為藥物交互作用多，開藥和領藥時都要核對病人正在用的藥，醫院與藥局的用藥紀錄系統就派上用場。
+glossary:
+- small-molecule
+- enzyme
+- boxed-warning
+- endpoint
+- drug-label
+sources:
+- key: label
+  title: openFDA：Paxlovid 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22PAXLOVID%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+  note: Paxlovid 營收變化見輝瑞 2026 年第三季財報新聞稿：https://www.biospace.com/press-releases/pfizer-reports-strong-third-quarter-2026-results-and-raises-2026-guidance
+- key: fda-approval
+  title: openFDA：Paxlovid 核准紀錄（NDA217188）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA217188%22
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: ema
+  title: Paxlovid | European Medicines Agency
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/paxlovid
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: pmda
+  title: List of Approved Drugs（2004 年 4 月至 2026 年 6 月）
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/files/000283995.pdf
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: jiemian
+  title: 国家药监局附条件批准辉瑞新冠口服药，可降低89%住院/死亡风险
+  publisher: 界面新聞
+  url: https://m.jiemian.com/article/7095790.html
+  type: news
+  lang: zh-CN
+  published: '2022-02-12'
+  accessed: '2026-12-25'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+- key: epic-sr
+  title: Nirmatrelvir for Vaccinated or Unvaccinated Adult Outpatients with Covid-19
+  publisher: New England Journal of Medicine
+  url: https://pubmed.ncbi.nlm.nih.gov/38598573/
+  type: paper
+  lang: en
+  published: '2024-04-04'
+  accessed: '2026-12-25'
+  note: 以 NCBI E-utilities 讀取摘要；停止收案的原因見 ClinicalTrials.gov NCT05011513
+- key: cdc-2026
+  title: 新冠疫苗擴大全民接種延長至9月28日 尚有約44萬劑提供全民免費接種
+  publisher: 衛生福利部疾病管制署
+  url: https://www.mohw.gov.tw/cp-16-87261-1.html
+  type: government
+  lang: zh-TW
+  published: '2026-07-25'
+  accessed: '2026-12-25'
+  note: 自費使用的說明見疾管署新聞稿：https://mohw.gov.tw/cp-16-79185-1.html
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: writer-drug-3
+  checkedBy: checker-drug-3
+  checkedOn: '2026-12-25'

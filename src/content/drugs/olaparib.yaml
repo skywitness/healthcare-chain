@@ -1,0 +1,157 @@
+inn: olaparib
+nameZh: olaparib
+brands:
+- name: Lynparza
+  nameZh: 令癌莎
+modality: small-molecule
+target: PARP
+tagline: 利用癌細胞修不好 DNA 的弱點，多數用途要先做基因檢測
+mechanism: 細胞的 DNA 常會受損，要靠好幾套工具修補。PARP 是其中一套，BRCA 基因做出的蛋白質屬於另一套。BRCA 壞掉的癌細胞已經少了一套工具，olaparib 再把 PARP 擋住，DNA 的損傷愈積愈多，細胞就會死掉。正常細胞的 BRCA 還能用，受到的影響比較小，但造血細胞仍會受影響。
+developers:
+- company: astrazeneca
+  name: 阿斯特捷利康
+  role: 開發與銷售
+- company: merck-msd
+  name: 默沙東（MSD）
+  role: 共同開發與銷售
+diseases:
+- 卵巢癌
+- 帶有 BRCA 突變的乳癌
+- 攝護腺癌
+- 胰臟癌
+- 子宮內膜癌（美國未核准）
+diseasePages:
+- cancer
+approvals:
+- market: US
+  status: approved
+  date: '2014-12-19'
+  dateNote: 最早核准的膠囊；現行錠劑在 2017-08-17 核准
+  indication: 首次以加速核准用於多次化療後、帶有 BRCA 突變的晚期卵巢癌，這項用途後來由公司主動撤回。現在用於卵巢癌維持治療、乳癌、胰臟癌與攝護腺癌，都要先用核准的檢測確認 BRCA 或相關基因的變化。
+  src: fda-approval
+- market: EU
+  status: approved
+  date: '2014-12-16'
+  indication: 卵巢癌、乳癌、胰臟癌、攝護腺癌與子宮內膜癌的特定用途。
+  src: ema
+- market: JP
+  status: approved
+  date: '2018-01-19'
+  indication: 首次核准用於復發卵巢癌的維持治療，之後擴大到乳癌、攝護腺癌、胰臟癌與子宮內膜癌。
+  src: pmda
+- market: CN
+  status: approved
+  date: 2018-08
+  dateNote: BioCentury 於 2018-08-23 報導
+  indication: 首次核准用於對含鉑化療有反應的復發卵巢癌，作為維持治療。
+  src: biocentury
+- market: TW
+  status: approved
+  date: '2018-06-05'
+  indication: 卵巢癌、早期與轉移性乳癌、胰臟癌、攝護腺癌與子宮內膜癌的特定用途，其中不少限帶有 BRCA 突變的病人
+  src: tfda
+trials:
+- name: SOLO-1
+  nct: NCT01844986
+  phase: 三期
+  enrolled: 391
+  duration: 治療最多約 2 年，追蹤 7 年
+  population: 剛確診、帶有 BRCA 突變、對化療有反應的晚期卵巢癌病人
+  comparator: 安慰劑，雙盲
+  result: 7 年後仍存活的比例：用藥組 67.0%，安慰劑組 46.5%，死亡風險比 0.55。這個差距沒有達到試驗事先設定的統計門檻。
+  src: solo1
+- name: OlympiA
+  nct: NCT02032823
+  phase: 三期
+  enrolled: 1836
+  duration: 治療最多 1 年，分析 3 年的結果
+  population: 帶有遺傳性 BRCA 突變、HER2 陰性、已完成手術與化療的高風險早期乳癌病人
+  comparator: 安慰劑，雙盲
+  result: 3 年時沒有復發或新癌症的比例：用藥組 86%，安慰劑組 77%，風險比 0.58。3 年存活率為 93% 與 89%。
+  src: label
+sideEffects:
+  common: 噁心、疲倦、貧血、嘔吐、腹瀉、食慾下降、頭痛、味覺改變和咳嗽。
+  serious: 骨髓增生不良症候群或急性骨髓性白血病（約 1.2%，多數致命）、肺炎、靜脈血栓和肝毒性。
+  src: label
+reimbursement:
+  taiwan: 有條件給付。2025 年 6 月起擴大到 HRD 陽性的晚期卵巢癌維持治療（和 bevacizumab 併用）、帶有 BRCA 突變的高風險早期乳癌手術後治療，以及帶有 BRCA 突變的轉移性攝護腺癌第一線治療（和 abiraterone 併用）。
+  src: mohw-2025
+chainNotes:
+- 藥和檢測綁在一起賣。美國仿單的每一項用途都要求用核准的伴隨式檢測挑選病人，檢測公司因此跟著有生意。
+- 同一種弱點可以跨癌別使用：從卵巢癌開始，再到乳癌、胰臟癌和攝護腺癌。每多一個癌別，都要另外做試驗、另外送審。
+glossary:
+- companion-diagnostic
+- biomarker
+- mutation
+- targeted-therapy
+- small-molecule
+sources:
+- key: label
+  title: openFDA：Lynparza 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LYNPARZA%22&limit=1
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: fda-approval
+  title: openFDA：Lynparza 核准紀錄（NDA206162）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA206162%22
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+  note: 2014 年的加速核准見 FDA：https://www.fda.gov/drugs/resources-information-approved-drugs/verified-clinical-benefit-cancer-accelerated-approvals ；撤回最早的用途見美國聯邦公報：https://www.govinfo.gov/content/pkg/FR-2024-03-26/pdf/2024-06299.pdf
+- key: ema
+  title: Lynparza | European Medicines Agency
+  publisher: 歐洲藥品管理局（EMA）
+  url: https://www.ema.europa.eu/en/medicines/human/EPAR/lynparza
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: pmda
+  title: List of Approved Drugs（2004 年 4 月至 2026 年 6 月）
+  publisher: 日本醫藥品醫療機器綜合機構（PMDA）
+  url: https://www.pmda.go.jp/files/000283995.pdf
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: biocentury
+  title: China approves Lynparza in ovarian cancer
+  publisher: BioCentury
+  url: https://www.biocentury.com/article/297563/china-approves-lynparza-in-ovarian-cancer
+  type: news
+  lang: en
+  published: '2018-08-23'
+  accessed: '2026-12-25'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+- key: solo1
+  title: 'Overall Survival With Maintenance Olaparib at a 7-Year Follow-Up in Patients With Newly Diagnosed Advanced Ovarian Cancer and a BRCA Mutation: The SOLO1/GOG 3004 Trial'
+  publisher: Journal of Clinical Oncology
+  url: https://pubmed.ncbi.nlm.nih.gov/36082969/
+  type: paper
+  lang: en
+  published: '2023-01-20'
+  accessed: '2026-12-25'
+  note: 以 NCBI E-utilities 讀取摘要
+- key: mohw-2025
+  title: 健保擴增癌症標靶藥PARP抑制劑接軌國際治療指引
+  publisher: 衛生福利部
+  url: https://mohw.gov.tw/cp-16-82528-1.html
+  type: government
+  lang: zh-TW
+  published: '2025-05-19'
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: writer-drug-3
+  checkedBy: checker-drug-3
+  checkedOn: '2026-12-25'

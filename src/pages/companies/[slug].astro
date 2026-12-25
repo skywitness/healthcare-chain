@@ -96,7 +96,7 @@ const relTypes = [...new Set(rel.map((r) => r.type))];
         <div><dt>有效藥品許可證</dt><dd><b>{twRow.drugLicences.toLocaleString('zh-TW')} 張</b></dd></div>
         <div><dt>有效醫療器材許可證</dt><dd><b>{twRow.deviceLicences.toLocaleString('zh-TW')} 張</b></dd></div>
       </dl>
-      <p class="co__note">營收與毛利率取自{twRow.market === 'TWSE' ? '證交所' : '櫃買中心'}開放資料，許可證取自食藥署開放資料，抓取日 {twData!.fetched}。許可證只算公司本身的統一編號，不含子公司。單月營收受出貨時間影響。</p>
+      <p class="co__note">營收與毛利率取自{twRow.market === 'TWSE' ? '證交所' : '櫃買中心'}開放資料，許可證取自食藥署開放資料，抓取日 {twData!.fetched}。許可證只算公司本身的統一編號，不含子公司，也不含中藥許可證。單月營收受出貨時間影響。</p>
     </section>
   )}
 
