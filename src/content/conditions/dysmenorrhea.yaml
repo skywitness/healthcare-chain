@@ -1,0 +1,192 @@
+kind: disease
+nameZh: 經痛與經前症候群
+nameEn: Dysmenorrhea and premenstrual syndrome
+aliases: [生理痛, 痛經, PMS, 經前不悅症（嚴重時）]
+group: women
+depth: short
+codes:
+  icd10: [N94.3-N94.6, F32.81]
+spot: f-torso-uterus
+picture: uterus
+oneLiner: "經痛是子宮收縮的痛；經前症候群是月經前的身心不適，來了就好轉"
+summary: "經痛多半是子宮用力收縮造成，不代表身體有病。如果愈來愈痛、止痛藥壓不住，或 25 歲以後才第一次嚴重經痛，就要查是不是子宮內膜異位症或肌瘤。經前症候群則是月經前一兩週的情緒和身體變化，月經來了就退；少數人嚴重到影響生活，稱為經前不悅症，可以治療。"
+mechanism:
+  text: "月經來時，子宮會製造前列腺素，讓子宮肌肉收縮。前列腺素太多，收縮太強，就會痛。經前症候群的原因還不清楚，可能是有些人對週期中的荷爾蒙變化特別敏感。"
+  src: [mlp-pain, mlp-pms, nhs-pms]
+types:
+- name: "原發性經痛"
+  nameEn: Primary dysmenorrhea
+  text: "最常見，沒有其他疾病。多從年輕時開始，痛幾天就過去，隨年紀增加或生產後常會減輕。"
+  src: [mlp-pain]
+- name: "次發性經痛"
+  nameEn: Secondary dysmenorrhea
+  text: "由子宮內膜異位症、子宮肌瘤或骨盆腔發炎等疾病引起，常常愈來愈痛，月經結束後還在痛。"
+  src: [mlp-pain, nhs-pain]
+- name: "經前症候群與經前不悅症"
+  nameEn: PMS and PMDD
+  text: "多數女性都有過一些經前症狀。經前不悅症少見得多，情緒低落、焦慮或易怒的程度足以打亂工作和人際關係。"
+  src: [mlp-pms, nhs-pms]
+causes:
+- text: "原發性經痛的原因是前列腺素過多。剛裝子宮內避孕器的三到六個月也可能比較痛。"
+  src: [mlp-pain, nhs-pain]
+- text: "台灣一項大學新生調查發現，睡不好、喝酒較多、有心理困擾的人比較常有經前症候群，但不能證明誰造成誰。"
+  src: [tw-pms]
+signs:
+- text: "經痛是下腹一陣陣絞痛，可能延伸到腰和大腿，也可能噁心、腹瀉、頭痛，多半三天內緩解。"
+  src: [nhs-pain, mlp-pain]
+- text: "經前症候群常見情緒起伏、疲倦、睡不好、腹脹、乳房脹痛和頭痛，症狀每個人不同。"
+  src: [nhs-pms, mlp-pms]
+detection:
+- text: "突然變得更痛、經期以外也痛、痛時發燒、性交或排便時會痛、兩次月經之間出血，或止痛藥沒有用，都要請醫師檢查。醫師會做內診，必要時照超音波。"
+  src: [mlp-pain, nhs-pain]
+- text: "經前症候群沒有單一檢查，要靠記錄。症狀在月經前五天內出現、來後四天內結束，連續至少三個週期，而且影響日常活動，才符合診斷。"
+  src: [mlp-pms]
+numbers:
+- label: "台灣大學女性新生有經前症候群的比例"
+  value: "39.85%"
+  asOf: "2013"
+  src: tw-pms
+  basis: study
+  note: "1,699 人填問卷；年份是論文發表年"
+treatments:
+- kind: drug
+  title: "非類固醇消炎藥"
+  text: "例如 ibuprofen、naproxen、mefenamic acid，能減少前列腺素。考科藍回顧整理了 80 項試驗、5,820 人：服用安慰劑的人約 18% 明顯緩解，用藥的人約 45% 到 53%，但腸胃不適較多。有潰瘍、出血問題、肝病或對阿斯匹靈過敏的人不適合。"
+  src: [coc-nsaid, mlp-pain, nhs-pain]
+- kind: hormone
+  title: "口服避孕藥"
+  text: "讓內膜變薄、經血變少。考科藍 2023 年的回顧整理了 21 項試驗、3,723 人，發現它止痛的效果比安慰劑好，但經期外出血等副作用也較多。台灣有一種含 drospirenone 的避孕藥，核准給有避孕需求的女性治療中到重度經痛。"
+  src: [coc-pill, nhs-pain, tfda]
+- kind: drug
+  title: "抗憂鬱藥（經前不悅症）"
+  text: "血清素類的藥能減輕經前的情緒和身體症狀，考科藍回顧整理 34 項和安慰劑比較的試驗，認為很可能有效，常見副作用是噁心、失眠和性慾下降。台灣有些 sertraline 和 paroxetine 產品核准用於經前不悅症。"
+  src: [coc-ssri, tfda]
+- kind: lifestyle
+  title: "熱敷、運動與談話治療"
+  text: "熱敷、泡熱水澡、溫和運動可以緩解經痛。經前症候群可以從規律運動、睡飽、少喝酒做起，也可以做認知行為治療。"
+  src: [nhs-pain, nhs-pms]
+taiwan:
+- text: "性別平等工作法規定，女性受僱者因為月經工作有困難，每個月可以請一天生理假，薪資減半。一年沒有超過三天的部分，不算進病假。"
+  src: [law-ml]
+research:
+- title: "少女時的經痛，和成年後的慢性痛"
+  stage: clinical
+  text: "英國研究追蹤 1,157 人，15 歲時經痛嚴重的人，26 歲有慢性疼痛的比例是 33.5%，當年沒有經痛的是 17.3%。這不能證明經痛造成慢性痛，不過研究者認為，少女的經痛不該被忽略。"
+  src: [uk-pain]
+- title: "拉長吃藥週期，少來幾次月經"
+  stage: phase3
+  text: "日本的三期試驗讓 211 名經痛的人使用含 desogestrel 的避孕藥或安慰劑，由使用者彈性延長週期。三個月後，用藥組的經痛分數多降 1.67 分，常見副作用是經期外出血和噁心。台灣的同成分藥只核准避孕。"
+  src: [jp-freedom, tfda]
+trials:
+  cond: 'AREA[Condition](dysmenorrhea OR "premenstrual syndrome" OR "premenstrual dysphoric disorder")'
+related: [endometriosis, uterine-fibroids, pelvic-inflammatory-disease, depression, migraine, iron-deficiency-anemia]
+glossary: [hormone, placebo, side-effect, phase-3]
+sources:
+- key: mlp-pain
+  title: "Period Pain（Health Topics）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/periodpain.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp-pms
+  title: "Premenstrual Syndrome（Health Topics）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/premenstrualsyndrome.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nhs-pms
+  title: "PMS (premenstrual syndrome)"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/pre-menstrual-syndrome/"
+  type: government
+  lang: en
+  published: "2024-06-18"
+  accessed: "2026-12-25"
+- key: nhs-pain
+  title: "Period pain"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/symptoms/period-pain/"
+  type: government
+  lang: en
+  published: "2026-03-18"
+  accessed: "2026-12-25"
+- key: tw-pms
+  title: "Factors associated with premenstrual syndrome - a survey of new female university students"
+  publisher: "Kaohsiung Journal of Medical Sciences"
+  url: "https://pubmed.ncbi.nlm.nih.gov/23347812/"
+  type: paper
+  lang: en
+  published: "2013-01-03"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: coc-nsaid
+  title: "Nonsteroidal anti-inflammatory drugs for dysmenorrhoea"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/26224322/"
+  type: paper
+  lang: en
+  published: "2015-07-30"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: coc-pill
+  title: "Combined oral contraceptive pill for primary dysmenorrhoea"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37523477/"
+  type: paper
+  lang: en
+  published: "2023-07-31"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+- key: coc-ssri
+  title: "Selective serotonin reuptake inhibitors for premenstrual syndrome and premenstrual dysphoric disorder"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39140320/"
+  type: paper
+  lang: en
+  published: "2024-08-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: law-ml
+  title: "性別平等工作法第 14 條（生理假）"
+  publisher: "全國法規資料庫"
+  url: "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030014&flno=14"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: uk-pain
+  title: "Longitudinal association between dysmenorrhoea in adolescence and chronic pain in adulthood: a UK population-based study"
+  publisher: "The Lancet Child & Adolescent Health"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40902609/"
+  type: paper
+  lang: en
+  published: "2025-08-31"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: jp-freedom
+  title: "Efficacy and safety of desogestrel/ethinylestradiol 150/20 flexible extended regimen (FREEDOM 150/20) in dysmenorrhea: phase 3 study in Japan"
+  publisher: "F&S Reports"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42630793/"
+  type: paper
+  lang: en
+  published: "2026-06-17"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-27
+  checkedBy: disease-checker-bb
+  checkedOn: "2026-12-25"
+  notes: "逐條核對原文、法條與許可證；改正前列腺素的來源說法，補上考科藍回顧的試驗數、人數與對照"

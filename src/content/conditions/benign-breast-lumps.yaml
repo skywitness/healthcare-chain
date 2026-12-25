@@ -1,0 +1,173 @@
+kind: disease
+nameZh: 乳房良性腫塊
+nameEn: Benign breast lumps
+aliases: [乳房纖維腺瘤, 乳房水囊腫, 纖維囊腫變化, 良性乳房疾病]
+group: women
+depth: short
+codes:
+  icd10: [N60, N63, D24]
+spot: f-torso-breast
+picture: breast
+oneLiner: "乳房裡不是癌症的硬塊或水囊，很常見，但新出現的腫塊都要檢查"
+summary: "乳房的腫塊多數不是癌症，最常見的是纖維腺瘤、裝水的囊腫，和隨月經週期變化的纖維囊腫變化。不過良性和惡性光靠摸分不出來，新出現的腫塊都要給醫師看，用超音波、乳房攝影，必要時切片來確認。確定是良性以後，多半只要觀察，少數類型會讓日後得乳癌的風險略高。"
+mechanism:
+  text: "乳房由乳腺、乳管、纖維組織和脂肪組成，會隨女性荷爾蒙變化。纖維組織和腺體長成一團就是纖維腺瘤，液體積在裡面就是囊腫。所以有些腫塊在月經前比較脹痛；纖維腺瘤可能在懷孕時變大，停經後縮小。"
+  src: [nci-benign, mlp-breast]
+types:
+- name: "纖維腺瘤"
+  nameEn: Fibroadenoma
+  text: "實心的圓形硬塊，推了會滑動，通常不痛。30 歲以下女性最常見的良性乳房腫瘤。"
+  src: [nci-benign, mlp-breast]
+- name: "囊腫與纖維囊腫變化"
+  nameEn: Cysts and fibrocystic changes
+  text: "囊腫裡是液體，月經前可能會痛。纖維囊腫變化讓乳房摸起來有顆粒、脹痛，常在月經前出現，約一半的女性會注意到。"
+  src: [nci-benign, mlp-breast]
+- name: "乳管內乳突瘤"
+  nameEn: Intraductal papilloma
+  text: "長在乳管裡的疣狀小瘤，可能有腫塊、疼痛，或流出清澈、帶血的分泌物。"
+  src: [nci-benign]
+- name: "葉狀瘤"
+  nameEn: Phyllodes tumor
+  text: "少見，可能長得很快，有時會和纖維腺瘤搞混。多半是良性，但有些是惡性。"
+  src: [nci-benign]
+causes:
+- text: "多和荷爾蒙、年齡有關。外傷、手術或放射治療也可能留下血腫或脂肪壞死的硬塊；哺乳時乳管阻塞或感染，則會形成發炎的腫塊。"
+  src: [nci-benign, mlp-breast]
+signs:
+- text: "需要請醫師檢查的變化有：乳房或腋下摸到腫塊或變硬、大小或形狀改變、乳頭凹進去、流出不是乳汁的液體，尤其是帶血、皮膚凹陷、發紅或脫屑。就算最近的乳房攝影正常，出現這些變化還是要看醫師。多數變化不是癌症，但要檢查過才知道。"
+  src: [nhs-lump, nci-sym, mlp-breast]
+detection:
+- text: "醫師先觸診，再安排影像檢查。美國放射學會建議，30 歲以下先做超音波，40 歲以上先做乳房攝影，30 到 39 歲兩種都適合。"
+  src: [nhs-lump, acr-palp]
+- text: "影像看起來可疑時，用針取一點組織化驗，也就是切片。"
+  src: [nhs-lump, acr-palp]
+numbers:
+- label: "台灣一年因乳房良性腫瘤就醫的人數"
+  value: "149,076 人"
+  asOf: "2025"
+  src: nhi-yearbook
+  basis: official
+  note: "健保診斷碼 D24，女性 147,911 人；不包含囊腫和纖維囊腫變化"
+care:
+- when: "確定是良性"
+  text: "很多不用治療，有些會自己消失，有些要定期追蹤。"
+  src: [nhs-lump, mlp-breast]
+- when: "切片看到不典型增生"
+  text: "細胞變多而且長得不正常，日後得乳癌的風險較高，醫師可能安排更密集的檢查，或討論用藥降低風險。"
+  src: [nci-benign]
+treatments:
+- kind: watch
+  title: "觀察追蹤"
+  text: "切片確定是纖維腺瘤，不一定要開刀。美國一個醫療體系切除 201 個這樣的腫瘤，只有 2 個（1%）其實是葉狀瘤，一個良性、一個介於良性和惡性之間，而且從大小和生長速度看不出來。作者認為，光是大或有長大，不足以決定要開刀。"
+  src: [fa-excise]
+- kind: surgery
+  title: "切除"
+  text: "有些病變需要手術，要看切片結果。前面那項美國研究裡，拿掉纖維腺瘤最常見的原因是病人自己想拿掉。"
+  src: [mlp-breast, fa-excise]
+taiwan:
+- text: "國健署補助 40 到 74 歲女性每兩年做一次乳房攝影。這是給沒有症狀的人做的篩檢，已經摸到腫塊的人要直接看診，不必等篩檢時間。"
+  src: [hpa-screening, nhs-lump]
+research:
+- title: "把纖維腺瘤凍小"
+  stage: clinical
+  text: "用細針把腫瘤冷凍，不必開刀。2026 年發表的研究有 78 名女性，一年後腫瘤體積中位數縮小 92.9%，只有一次輕微不良事件。這是回溯性研究，沒有對照組，不知道和開刀或只觀察相比哪個好。"
+  src: [fa-cryo]
+- title: "哪些良性病變日後風險較高"
+  stage: clinical
+  text: "2025 年的研究比較 6,706 名乳癌病人和 8,488 名沒有乳癌的人，得過良性乳房疾病的人，乳癌的勝算（一種風險比較方式）是沒得過的人的 1.48 倍。再加上由 313 個常見基因變化算出的分數，分數最高的三分之一是 2.73 倍，最低的三分之一反而比對照的人低。這或許能幫忙分辨誰的風險較高，目前仍是研究。"
+  src: [bbd-prs]
+trials:
+  cond: 'AREA[Condition](fibroadenoma OR "benign breast disease" OR "fibrocystic breast")'
+related: [breast-cancer, dysmenorrhea, menopause]
+glossary: [hormone, control-group, adverse-event]
+sources:
+- key: nci-benign
+  title: "Benign and Precancerous Breast Lumps and Conditions"
+  publisher: "美國國家癌症研究所（NCI）"
+  url: "https://www.cancer.gov/types/breast/breast-changes"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp-breast
+  title: "Breast Diseases（Health Topics）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/breastdiseases.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nhs-lump
+  title: "Breast lumps"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/symptoms/breast-lump/"
+  type: government
+  lang: en
+  published: "2026-11-10"
+  accessed: "2026-12-25"
+- key: nci-sym
+  title: "Breast Cancer Signs and Symptoms"
+  publisher: "美國國家癌症研究所（NCI）"
+  url: "https://www.cancer.gov/types/breast/symptoms"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: acr-palp
+  title: "ACR Appropriateness Criteria® Palpable Breast Masses: 2022 Update"
+  publisher: "Journal of the American College of Radiology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37236740/"
+  type: paper
+  lang: en
+  published: "2023-05"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-yearbook
+  title: "114 年度全民健康保險醫療統計年報"
+  publisher: "衛生福利部統計處"
+  url: "https://www.mohw.gov.tw/dl-104065-aac9899b-82c8-4867-aa00-b61e749c302f.html"
+  type: government
+  lang: zh-TW
+  published: "2026-12-18"
+  accessed: "2026-12-25"
+  note: "ZIP 檔。門、住診合計人數見「一」表 4，住院人數見「十」表 4。"
+- key: fa-excise
+  title: "Trends, Outcomes, and Costs of Surgical Excisional Biopsy for Fibroadenoma of the Breast"
+  publisher: "World Journal of Surgery"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40059293/"
+  type: paper
+  lang: en
+  published: "2025-03-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: hpa-screening
+  title: "健康臺灣-114年起擴大癌症篩檢 您的健康政府來顧"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.mohw.gov.tw/cp-16-80948-1.html"
+  type: government
+  lang: zh-TW
+  published: "2024-12-24"
+  accessed: "2026-12-25"
+- key: fa-cryo
+  title: "Cryoablation for fibroadenoma with liquid nitrogen based system: A retrospective analysis of prospectively collected data"
+  publisher: "PLoS ONE"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41575965/"
+  type: paper
+  lang: en
+  published: "2026-01-23"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: bbd-prs
+  title: "Polygenic risk scores stratify breast cancer risk among women with benign breast disease"
+  publisher: "Journal of the National Cancer Institute"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39412492/"
+  type: paper
+  lang: en
+  published: "2025-03-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-27
+  checkedBy: disease-checker-bb
+  checkedOn: "2026-12-25"
+  notes: "逐條核對原文與健保年報；寫明哪些變化要看醫師、乳房攝影正常也要就醫，改正葉狀瘤與風險倍數的說法"

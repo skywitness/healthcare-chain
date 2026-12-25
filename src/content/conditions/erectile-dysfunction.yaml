@@ -1,0 +1,205 @@
+kind: disease
+nameZh: 勃起功能障礙
+nameEn: Erectile dysfunction
+aliases: [ED, 陽痿]
+group: men
+depth: short
+codes:
+  icd10: [N52, F52.2]
+spot: m-torso-prostate
+picture: male-pelvis
+oneLiner: "經常無法勃起或維持勃起，有時是血管、神經或荷爾蒙出問題的早期訊號"
+summary: "勃起功能障礙是經常無法勃起，或維持不到完成性行為。偶爾一次多半和疲倦、壓力或喝酒有關，不必擔心；如果反覆發生，可能是血管變窄、糖尿病、荷爾蒙異常或憂鬱的表現。研究發現它和日後的中風、心血管疾病有關，所以醫師除了處理症狀，也會留意血壓、血糖和心血管。年紀大了比較常見，但不是老化必然的結果。"
+mechanism:
+  text: "勃起要靠大腦、神經、荷爾蒙和血管配合：血液流進陰莖並留在裡面，才能維持。血管變窄、神經受傷、睪固酮不足，或心理壓力，任何一環出問題都會受影響。"
+  src: [niddk-ed-sym, niddk-ed-tx]
+causes:
+- text: "常見的身體原因有糖尿病、高血壓、動脈硬化、肥胖、慢性腎臟病、睪固酮過低，以及骨盆腔手術或脊髓受傷造成的神經損傷。抽菸和大量喝酒也會增加風險。"
+  src: [niddk-ed-sym, niddk-ed-def]
+- text: "有些藥會影響勃起，例如部分抗憂鬱藥、降血壓藥和利尿劑。不要自己停藥，可以和醫師討論要不要換。焦慮、憂鬱和壓力也可能是原因，或讓情況更糟。"
+  src: [niddk-ed-sym, niddk-ed-tx]
+signs:
+- text: "有時可以、有時不行，或勃起後很快消退，或一直無法勃起。依原因不同，有些人早上醒來時仍會勃起。"
+  src: [niddk-ed-sym, nhs-ed]
+detection:
+- text: "醫師會問病史、用藥、性生活和情緒，做身體檢查、量血壓，再抽血找荷爾蒙等原因。必要時用超音波看陰莖的血流，或檢查睡眠時有沒有勃起。"
+  src: [niddk-ed-dx, nhs-ed]
+numbers:
+- label: "台灣 40 歲以上男性有勃起功能障礙的比例"
+  value: "26.0%"
+  asOf: "2003"
+  src: tw-ed
+  basis: study
+  note: "2003 年 990 人的電話調查，用標準問卷判斷；自己說有的只有 13.1%，所以只問本人會低估。資料已經很舊，現況可能不同"
+care:
+- when: "所有人"
+  text: "先處理找得到的原因，例如控制血壓、血糖，戒菸、減重、多運動。和心理壓力有關時，可以做諮商。"
+  src: [niddk-ed-tx, nhs-ed]
+treatments:
+- kind: drug
+  title: "第五型磷酸二酯酶（PDE5）抑制劑"
+  text: "sildenafil、tadalafil、vardenafil 和 avanafil 讓陰莖的血流增加，台灣都有許可證，要由醫師開立。仿單的禁忌：只要在用任何一種硝酸鹽或亞硝酸鹽類藥物（例如治療心絞痛的硝化甘油），不管天天用還是偶爾用，都不能用，血壓可能突然降到危險的程度；正在用肺高壓藥 riociguat 的人也不能用。勃起超過 4 小時、突然看不見或聽不見，要立刻就醫。"
+  src: [niddk-ed-tx, label-viagra, label-cialis, tfda]
+- kind: hormone
+  title: "睪固酮"
+  text: "只有確定睪固酮過低的人，醫師才可能開這種藥，和 PDE5 抑制劑一起用。"
+  src: [niddk-ed-tx]
+- kind: device
+  title: "真空裝置、注射與植入物"
+  text: "口服藥無效或不能用時，可以用真空裝置把血液引進陰莖，或在陰莖注射讓血管擴張的藥。其他方法都沒有用時，才考慮手術植入人工裝置。"
+  src: [niddk-ed-tx, nhs-ed]
+taiwan:
+- text: "台灣的健保資料研究追蹤 1,501 名在 1997 到 2001 年因勃起功能障礙就醫的人，五年內 12.5% 發生中風，沒有這個診斷的人是 9.7%。調整收入、居住地和多種慢性病後，風險仍高 29%。"
+  src: [tw-ed-stroke]
+- text: "健保不給付用 alprostadil 治療勃起功能障礙；sildenafil 的給付條文只限肺動脈高壓（2026 年 11 月版）。"
+  src: [nhi-alprostadil, nhi-sildenafil]
+research:
+- title: "可能是心血管疾病的警訊"
+  stage: clinical
+  text: "美國研究追蹤 4,110 名男性，中位數 16.3 年。有勃起功能障礙的人，因心血管疾病死亡的風險高 57%，和糖尿病、高血壓的影響差不多。這是觀察研究，不代表治療勃起就能減少死亡，但提醒醫師要順便評估心血管。"
+  src: [ed-nhanes]
+- title: "低能量震波治療"
+  stage: clinical
+  text: "把低能量的震波打在陰莖上。2026 年整理 12 項隨機試驗的分析發現，和假治療或沒有治療相比，問卷分數有小幅進步，但勃起硬度、性行為成功率和血流檢查都沒有差別。作者認為，證據還不足以列為常規治療。台灣有一款震波儀器的許可證包含血管性勃起功能障礙。"
+  src: [ed-liswt, tfda-md]
+trials:
+  cond: "Erectile Dysfunction"
+related: [coronary-artery-disease, stroke, male-hypogonadism, type-2-diabetes, hypertension, depression, benign-prostatic-hyperplasia]
+glossary: [drug-label, hormone, side-effect]
+sources:
+- key: niddk-ed-sym
+  title: "Symptoms & Causes of Erectile Dysfunction"
+  publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+  url: "https://www.niddk.nih.gov/health-information/urologic-diseases/erectile-dysfunction/symptoms-causes"
+  type: government
+  lang: en
+  published: "2025-10-03"
+  accessed: "2026-12-25"
+- key: niddk-ed-tx
+  title: "Treatment for Erectile Dysfunction"
+  publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+  url: "https://www.niddk.nih.gov/health-information/urologic-diseases/erectile-dysfunction/treatment"
+  type: government
+  lang: en
+  published: "2026-03-18"
+  accessed: "2026-12-25"
+- key: niddk-ed-def
+  title: "Definition & Facts for Erectile Dysfunction"
+  publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+  url: "https://www.niddk.nih.gov/health-information/urologic-diseases/erectile-dysfunction/definition-facts"
+  type: government
+  lang: en
+  published: "2025-10-06"
+  accessed: "2026-12-25"
+- key: nhs-ed
+  title: "Erectile dysfunction (impotence)"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/erection-problems-erectile-dysfunction/"
+  type: government
+  lang: en
+  published: "2023-07-28"
+  accessed: "2026-12-25"
+- key: niddk-ed-dx
+  title: "Diagnosis of Erectile Dysfunction"
+  publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+  url: "https://www.niddk.nih.gov/health-information/urologic-diseases/erectile-dysfunction/diagnosis"
+  type: government
+  lang: en
+  published: "2026-05-08"
+  accessed: "2026-12-25"
+- key: tw-ed
+  title: "Comparison of prevalence between self-reported erectile dysfunction and erectile dysfunction as defined by five-item International Index of Erectile Function in Taiwanese men older than 40 years"
+  publisher: "Urology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/17445662/"
+  type: paper
+  lang: en
+  published: "2007-04"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: label-viagra
+  title: "openFDA：Viagra（sildenafil）美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22VIAGRA%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2017-12-15"
+  accessed: "2026-12-25"
+- key: label-cialis
+  title: "openFDA：Cialis（tadalafil）美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22CIALIS%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-06-03"
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+- key: tw-ed-stroke
+  title: "Increased risk of stroke among men with erectile dysfunction: a nationwide population-based study"
+  publisher: "The Journal of Sexual Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/20722781/"
+  type: paper
+  lang: en
+  published: "2010-08-16"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-alprostadil
+  title: "藥品給付規定 2.4.1 Alprostadil（健保署 2026-11-23 版）"
+  publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+  url: "https://nhi.hematology.tw/d/2.4.1"
+  type: law
+  lang: zh-TW
+  published: "1997-09-01"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: nhi-sildenafil
+  title: "藥品給付規定 2.8.2.2 Sildenafil（健保署 2026-11-23 版）"
+  publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+  url: "https://nhi.hematology.tw/d/2.8.2.2"
+  type: law
+  lang: zh-TW
+  published: "2013-08-01"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: ed-nhanes
+  title: "Association of erectile dysfunction with all-cause and cardiovascular mortality in US men: findings from NHANES 2001-2004 with 16-year follow-up"
+  publisher: "International Journal of Impotence Research"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41286407/"
+  type: paper
+  lang: en
+  published: "2025-11-24"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ed-liswt
+  title: "Effects of Low-Intensity Shock Wave Therapy on Erectile Function and Penile Vascular Parameters in Men with Erectile Dysfunction: A Systematic Review and Meta-Analysis of Randomized Controlled Studies"
+  publisher: "The World Journal of Men's Health"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41714896/"
+  type: paper
+  lang: en
+  published: "2026-02-13"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda-md
+  title: "醫療器材許可證資料集"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9576"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依產品英文名查有效許可證。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-27
+  checkedBy: disease-checker-bb
+  checkedOn: "2026-12-25"
+  notes: "逐條核對原文、仿單、給付條文與許可證；依仿單補全硝酸鹽與 riociguat 禁忌，台灣盛行率改標調查年份 2003"

@@ -1,0 +1,328 @@
+kind: disease
+nameZh: 攝護腺肥大
+nameEn: Benign prostatic hyperplasia
+aliases: [BPH, 良性攝護腺增生, 前列腺肥大]
+group: men
+depth: full
+codes:
+  icd10: [N40]
+spot: m-torso-prostate
+picture: prostate
+oneLiner: "攝護腺隨年紀變大，壓到尿道，造成尿流變弱、頻尿和夜尿，不是癌症"
+summary: "攝護腺在膀胱下方，包住尿道。多數男性中年以後它會慢慢長大，壓窄尿道，於是排尿要等、尿流變細、晚上一直起床。這是良性的變化，不是癌症，但症狀和攝護腺癌很像，所以要檢查清楚。症狀輕的可以先觀察；影響生活時用藥，藥效不夠或出現併發症再考慮手術。台灣 2025 年約有 90 萬名男性因此就醫。"
+mechanism:
+  text: "攝護腺從 25 歲左右開始會持續緩慢長大。長大的組織把穿過中間的尿道壓窄，膀胱得更用力才能把尿擠出去。時間久了，膀胱肌肉可能變弱，尿排不乾淨。症狀不完全看大小：有人很大卻沒感覺，有人只大一點就很困擾。"
+  src: [niddk-bph, nhs-bph]
+types:
+- name: "沒有困擾的肥大"
+  text: "攝護腺變大，但排尿沒有受到影響，或只有輕微變化，通常不需要治療。"
+  src: [niddk-bph, nhs-bph]
+- name: "以排尿困難為主"
+  text: "要等、要用力、尿流變細或斷斷續續、最後滴滴答答，和尿道被壓窄有關。"
+  src: [nhs-bph, niddk-bph]
+- name: "合併膀胱過動"
+  text: "突然很急、一直跑廁所、夜裡起床。這類症狀和膀胱有關，只治療攝護腺不一定會好。"
+  src: [nhs-bph, tfda]
+- name: "有併發症"
+  text: "尿不出來（尿滯留）、反覆泌尿道感染、血尿、膀胱結石或腎臟受損，通常要更積極處理。"
+  src: [niddk-bph]
+causes:
+- text: "確切原因還不清楚，最主要的因素是年紀，和老化時荷爾蒙的變化有關。40 歲以前很少有症狀。"
+  src: [niddk-bph]
+- text: "家人有攝護腺肥大的人，風險較高。台灣一項 12,474 名男性的研究用 1,712 個基因變化算出分數，分數最高的四分之一，得病的勝算（一種風險比較方式）是最低四分之一的 1.51 倍，之後也比較可能需要手術。"
+  src: [niddk-bph, tw-prs]
+- text: "肥胖、第二型糖尿病、心血管疾病、慢性腎臟病和缺少運動，也和攝護腺肥大有關。"
+  src: [niddk-bph]
+- text: "有些藥會讓症狀突然變差，例如感冒藥裡的鼻塞藥和抗組織胺，還有鎮靜劑、抗憂鬱藥和利尿劑。看診時要把正在用的藥告訴醫師。"
+  src: [niddk-bph]
+signs:
+- text: "常見的是排尿要等很久、尿流變弱、尿完還滴、總覺得沒尿乾淨，加上頻尿、急尿和夜尿。通常慢慢出現，隨年紀加重。"
+  src: [nhs-bph, niddk-bph]
+- text: "完全尿不出來、有血尿，或排尿疼痛又發燒發冷，要馬上就醫。"
+  src: [niddk-bph, nhs-bph]
+detection:
+- text: "醫師會問症狀和用藥，請病人記錄幾天的喝水量和排尿時間，再驗尿，排除感染。"
+  src: [nhs-bph, niddk-bph]
+- text: "肛門指診可以摸出攝護腺的大小和有沒有硬塊。抽血驗 PSA 是為了找出可能的癌症，但肥大和發炎也會讓它上升，數值高不等於癌症。"
+  src: [nhs-bph, nci-psa]
+- text: "需要時再做尿流速檢查、超音波、膀胱鏡或尿路動力學檢查，看阻塞有多嚴重，也幫忙選擇治療方式。"
+  src: [nhs-bph, niddk-bph]
+numbers:
+- label: "台灣一年因攝護腺肥大就醫的男性"
+  value: "897,832 人"
+  asOf: "2025"
+  src: nhi-yearbook
+  basis: official
+  note: "健保診斷碼 N40，門診、住診和急診合計；同年住院的有 73,499 人"
+- label: "台灣 40 歲以上男性有下泌尿道症狀的比例"
+  value: "60%"
+  asOf: "2018"
+  src: tw-luts
+  basis: study
+  note: "2,068 名男女的網路調查，男性有症狀的人只有 17% 看過醫師；症狀不全是攝護腺造成，年份是論文發表年"
+- label: "美國 65 歲以上男性有攝護腺肥大的比例"
+  value: "29% 到 33%"
+  asOf: "2025"
+  src: niddk-bph
+  basis: official
+  note: "40 到 64 歲是 5% 到 6%"
+care:
+- when: "症狀輕，生活不受影響"
+  text: "先觀察，可以每年回診檢查。睡前和出門前少喝水、少喝酒和咖啡、改善便秘、控制體重，尿完等一下再尿一次，都可能有幫助。"
+  src: [niddk-bph, nhs-bph]
+- when: "症狀影響生活"
+  text: "先用藥。α 阻斷劑放鬆肌肉，讓尿好出來；惡化風險高的人，會用讓攝護腺縮小的藥，兩種也可以合用。"
+  src: [nhs-bph, mtops]
+- when: "藥效不夠，或不想長期吃藥"
+  text: "可以做經尿道手術，或傷害較小的微創治療。美國泌尿科醫學會 2026 年 5 月更新指引，強調醫師和病人要一起衡量效果、能維持多久和副作用，並另外說明性功能和再治療的比例。"
+  src: [nhs-bph, aua-3]
+- when: "出現併發症"
+  text: "尿不出來時，先放導尿管把尿引流出來。藥物無效、症狀嚴重或有併發症時，可能需要手術拿掉部分攝護腺。"
+  src: [niddk-bph, nhs-bph]
+treatments:
+- kind: drug
+  title: "α 阻斷劑"
+  text: "放鬆膀胱出口和攝護腺的肌肉，讓尿比較好出來，例如 tamsulosin、silodosin、doxazosin、alfuzosin，台灣都有許可證。可能頭暈、站起來血壓下降、射精異常。要開白內障或青光眼的人，要先告訴眼科醫師，因為手術中虹膜可能鬆軟。"
+  src: [niddk-bph, label-tamsulosin, tfda]
+- kind: hormone
+  title: "5α 還原酶抑制劑"
+  text: "finasteride、dutasteride 減少作用在攝護腺的雄性素，讓它慢慢縮小。少數人性慾下降、勃起或射精出問題。它會讓 PSA 下降約一半，所以驗 PSA 時要讓醫師知道有在用藥。dutasteride 的美國仿單另外提醒，可能增加惡性度較高的攝護腺癌風險；懷孕的人不要碰觸這種藥，可能影響男胎發育。"
+  src: [niddk-bph, label-avodart]
+- kind: drug
+  title: "兩種藥一起用"
+  text: "MTOPS 試驗讓 3,047 名男性分別使用安慰劑、doxazosin、finasteride 或兩者合併，平均追蹤 4.5 年。和安慰劑相比，合併用藥讓惡化的風險降低 66%，單用 doxazosin 是 39%、單用 finasteride 是 34%；有用 finasteride 的兩組，尿滯留和手術也比較少。另一種組合 dutasteride 加 tamsulosin 的仿單寫明，射精異常比單用常見，11% 對 2% 和 4%。"
+  src: [mtops, label-avodart]
+- kind: drug
+  title: "tadalafil 與膀胱用藥"
+  text: "tadalafil 原本治療勃起功能障礙，台灣也核准用於攝護腺肥大的排尿症狀；只要在用任何一種硝酸鹽類藥物（常用於心絞痛），不管天天用還是偶爾用，都不能用它，血壓可能掉得太低。正在用攝護腺肥大的藥、仍有急尿和頻尿的人，還有放鬆膀胱的 vibegron，台灣 2025 年核准。"
+  src: [tfda, label-cialis]
+- kind: surgery
+  title: "經尿道刮除與雷射手術"
+  text: "從尿道伸入器械，用電刀或雷射拿掉中間的組織。考科藍 2026 年的回顧整理 52 項試驗，發現鈥雷射（HoLEP，把增生的組織整塊剝下來）和傳統電刀刮除相比，一年內改善的程度差不多，需要輸血的人較少。手術後可能暫時漏尿、血尿，也可能精液逆流到膀胱。約 10% 的人 20 年內要再手術。"
+  src: [niddk-bph, coc-holep]
+- kind: device
+  title: "微創治療"
+  text: "包括用水蒸氣讓組織萎縮、用植入物把尿道撐開、用水刀切除，以及堵住攝護腺的血管。考科藍 2021 年的回顧整理 27 項試驗（不包含水刀），認為短期的症狀改善和電刀手術差不多或較差，嚴重併發症可能較少，但長期資料有限，會不會更常需要再治療還不確定。"
+  src: [nhs-bph, coc-mist]
+taiwan:
+- text: "健保給付 finasteride 和 dutasteride，條件是有阻塞症狀，而且超音波量到攝護腺大於 30 毫升，或最大尿流速低於每秒 15 毫升。"
+  src: [nhi-5ari]
+- text: "水蒸氣（Rezum）、植入物拉開（UroLift）、暫時性支架（iTind）和水刀（AquaBeam）都取得台灣的醫療器材許可證。"
+  src: [tfda-md]
+research:
+- title: "水蒸氣和兩種藥一起吃，哪個好"
+  stage: clinical
+  text: "VAPEUR 試驗 2026 年 8 月發表，151 名性生活活躍的男性隨機分成水蒸氣治療或兩種藥合用。一年後，水蒸氣組的症狀分數多降 4.6 分，後來要手術處理的比較少，1.3% 對 9.2%；但後來又要用藥的較多，和治療有關的嚴重不良事件也較多，兩項剛好都是 12% 對 1.3%。研究原本想證明它更能保住性功能，沒有成功。"
+  src: [vapeur]
+- title: "可以取出的攝護腺支架"
+  stage: new
+  text: "Urocross 由益安生醫的子公司開發，用膀胱鏡把支架放進攝護腺的尿道，試驗裡是六個月後取出。美國 2026 年 3 月許可上市，台灣 10 月 28 日發證。和假手術比較的 EXPANDER-2 試驗預計收 240 人，登錄網站還沒有公布結果，所以效果有多大仍要等資料。台灣發證不等於健保有給付。"
+  src: [fda-urocross, tfda-md, ct-expander2, urocross-page]
+- title: "把兩種藥做成一顆"
+  stage: phase3
+  text: "一項三期試驗收了 667 人，比較 dutasteride 加 tadalafil 的複方和各自單用。48 週後症狀分數降 9.5 分，單用各降約 4 分，但尿流速沒有明顯差別，不良事件也較多（32.9% 對 21.2% 和 26.5%）。台灣沒有這個組合的許可證。"
+  src: [duta-tada, tfda]
+- title: "鋸棕櫚沒有比安慰劑好"
+  stage: practice
+  text: "鋸棕櫚是常見的攝護腺保健成分。考科藍 2023 年的回顧整理 27 項試驗、4,656 人，發現它對排尿症狀和生活品質幾乎沒有幫助，證據等級高。"
+  src: [coc-serenoa]
+trials:
+  cond: "Benign Prostatic Hyperplasia"
+companies: [medeon]
+related: [prostate-cancer, overactive-bladder, prostatitis, erectile-dysfunction, urinary-tract-infection, urinary-incontinence]
+glossary: [placebo, side-effect, drug-label, adverse-event, nhi-taiwan]
+sources:
+- key: niddk-bph
+  title: "Enlarged Prostate (Benign Prostatic Hyperplasia)"
+  publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+  url: "https://www.niddk.nih.gov/health-information/urologic-diseases/prostate-problems/enlarged-prostate-benign-prostatic-hyperplasia"
+  type: government
+  lang: en
+  published: "2025-10-03"
+  accessed: "2026-12-25"
+- key: nhs-bph
+  title: "Enlarged prostate"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/enlarged-prostate/"
+  type: government
+  lang: en
+  published: "2025-04-08"
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+- key: tw-prs
+  title: "Polygenic risk score predicting susceptibility and outcome of benign prostatic hyperplasia in the Han Chinese"
+  publisher: "Human Genomics"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38778357/"
+  type: paper
+  lang: en
+  published: "2024-05-22"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nci-psa
+  title: "Prostate-Specific Antigen (PSA) Test"
+  publisher: "美國國家癌症研究所（NCI）"
+  url: "https://www.cancer.gov/types/prostate/psa-fact-sheet"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nhi-yearbook
+  title: "114 年度全民健康保險醫療統計年報"
+  publisher: "衛生福利部統計處"
+  url: "https://www.mohw.gov.tw/dl-104065-aac9899b-82c8-4867-aa00-b61e749c302f.html"
+  type: government
+  lang: zh-TW
+  published: "2026-12-18"
+  accessed: "2026-12-25"
+  note: "ZIP 檔。門、住診合計人數見「一」表 4，住院人數見「十」表 4。"
+- key: tw-luts
+  title: "The prevalence and bother of lower urinary tract symptoms in men and women aged 40 years or over in Taiwan"
+  publisher: "Journal of the Formosan Medical Association"
+  url: "https://pubmed.ncbi.nlm.nih.gov/29655606/"
+  type: paper
+  lang: en
+  published: "2018-04-11"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mtops
+  title: "The long-term effect of doxazosin, finasteride, and combination therapy on the clinical progression of benign prostatic hyperplasia"
+  publisher: "New England Journal of Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/14681504/"
+  type: paper
+  lang: en
+  published: "2003-12-18"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: aua-3
+  title: "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline (2026) Part III: Procedural/Surgical Management"
+  publisher: "The Journal of Urology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42095468/"
+  type: paper
+  lang: en
+  published: "2026-05-07"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: label-tamsulosin
+  title: "openFDA：tamsulosin 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22TAMSULOSIN+HYDROCHLORIDE%22&limit=1"
+  type: regulator
+  lang: en
+  accessed: "2026-12-25"
+- key: label-avodart
+  title: "openFDA：Avodart（dutasteride）美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22AVODART%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2024-12-31"
+  accessed: "2026-12-25"
+- key: label-cialis
+  title: "openFDA：Cialis（tadalafil）美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22CIALIS%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-06-03"
+  accessed: "2026-12-25"
+- key: coc-holep
+  title: "Holmium laser enucleation of the prostate for the treatment of lower urinary tract symptoms in men with benign prostatic hyperplasia"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42713842/"
+  type: paper
+  lang: en
+  published: "2026-09-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: coc-mist
+  title: "Minimally invasive treatments for lower urinary tract symptoms in men with benign prostatic hyperplasia: a network meta-analysis"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/34693990/"
+  type: paper
+  lang: en
+  published: "2021-07-15"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-5ari
+  title: "藥品給付規定 5.2.2.1 Finasteride、dutasteride（健保署 2026-11-23 版）"
+  publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+  url: "https://nhi.hematology.tw/d/5.2.2.1"
+  type: law
+  lang: zh-TW
+  published: "2019-12-01"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: tfda-md
+  title: "醫療器材許可證資料集"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9576"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依產品英文名查有效許可證。"
+- key: vapeur
+  title: "Water Vapor Thermal Therapy with Rezūm Versus Combination Pharmacotherapy for Male Lower Urinary Tract Symptoms due to Benign Prostatic Obstruction: 1-Yr Results From a Prospective, Multicenter, Pragmatic Randomized Controlled Trial (VAPEUR-RCT)"
+  publisher: "European Urology Focus"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42608232/"
+  type: paper
+  lang: en
+  published: "2026-08-18"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: fda-urocross
+  title: "openFDA 510(k)：Urocross Expander System（K253525）"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/device/510k.json?search=device_name:urocross&limit=3"
+  type: regulator
+  lang: en
+  published: "2026-03-12"
+  accessed: "2026-12-25"
+- key: ct-expander2
+  title: "Expander-2 Trial: Randomized Study to Evaluate Safety & Efficacy of the Urocross® Expander System & Retrieval Sheath（NCT05400980）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT05400980"
+  type: registry
+  lang: en
+  published: "2026-09-24"
+  accessed: "2026-12-25"
+- key: urocross-page
+  title: "Urocross 產品頁"
+  publisher: "益安生醫"
+  url: "https://www.medeonbiodesign.com/urocross/?lang=zh"
+  type: company-site
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: duta-tada
+  title: "Combined therapy with dutasteride and tadalafil vs dutasteride or tadalafil monotherapy in benign prostatic hyperplasia: a randomised phase III trial"
+  publisher: "BJU International"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41667130/"
+  type: paper
+  lang: en
+  published: "2026-02-10"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: coc-serenoa
+  title: "Serenoa repens for the treatment of lower urinary tract symptoms due to benign prostatic enlargement"
+  publisher: "Cochrane Database of Systematic Reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37345871/"
+  type: paper
+  lang: en
+  published: "2023-06-22"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-27
+  checkedBy: disease-checker-bb
+  checkedOn: "2026-12-25"
+  notes: "逐條核對原文、健保年報、給付條文與許可證；改正 MTOPS 的尿滯留說法、VAPEUR 的不良事件與硝酸鹽禁忌，並補上試驗規模"

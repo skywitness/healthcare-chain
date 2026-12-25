@@ -1,0 +1,181 @@
+kind: disease
+nameZh: 骨盆腔發炎
+nameEn: Pelvic inflammatory disease
+aliases: [PID, 骨盆腔炎, 骨盆腔感染]
+group: women
+depth: short
+codes:
+  icd10: [N70-N74]
+spot: f-torso-uterus
+picture: female-pelvis
+oneLiner: "細菌從陰道往上跑，感染子宮、輸卵管和卵巢，拖久了可能影響懷孕"
+summary: "骨盆腔發炎是子宮、輸卵管和卵巢的感染，常見起因是披衣菌或淋病，但也有不少人驗不出性傳染病。症狀可能很輕，甚至沒有。早期用抗生素多半治得好，拖久了輸卵管會結疤，可能造成不孕、子宮外孕或長期骨盆腔痛，這些傷害抗生素救不回來。"
+mechanism:
+  text: "細菌從陰道或子宮頸往上移動，進到子宮、輸卵管和卵巢，引起發炎。輸卵管發炎後結疤，會擋住卵子，精卵碰不到，或讓受精卵卡在半路，變成子宮外孕。"
+  src: [owh-pid, nhs-pid]
+causes:
+- text: "淋病和披衣菌是最常見的原因，陰道裡原本就有的細菌也可能引起。荷蘭 2026 年發表的研究有 100 名骨盆腔發炎或膿瘍的病人，77% 驗不到披衣菌、淋病雙球菌和生殖道黴漿菌。"
+  src: [mlp-pid, nhs-pid, pid-nl]
+- text: "25 歲以下、有多位性伴侶、得過性傳染病或骨盆腔發炎的人，風險較高。灌洗陰道會把細菌往裡推。剛裝子宮內避孕器的頭幾週風險略高，之後就很少見。"
+  src: [owh-pid, mlp-pid]
+signs:
+- text: "最常見的是下腹痛，也可能發燒、分泌物有異味、性交疼痛、經期之間或性行為後出血。有些人完全沒有感覺。"
+  src: [owh-pid, nhs-pid]
+- text: "下腹突然劇痛或愈來愈痛、頭暈快昏倒、高燒、嘔吐，或痛的時候大量出血，屬於急症，要立刻去急診。"
+  src: [nhs-pid]
+detection:
+- text: "沒有單一檢查能確診。醫師會問病史、做內診，採分泌物驗性傳染病，再加上驗血、驗孕和超音波，排除懷孕和其他原因。"
+  src: [mlp-pid, nhs-pid]
+- text: "判斷並不容易。瑞典一項研究替 206 名疑似病人做腹腔鏡，確定是骨盆腔發炎的只有 54.8%。"
+  src: [pid-lap]
+numbers:
+- label: "台灣懷孕女性中，得過骨盆腔發炎的人子宮外孕的風險"
+  value: "約 2.1 倍"
+  asOf: "2010"
+  src: pid-tw
+  basis: study
+  note: "2000 到 2010 年健保資料，30,450 名得過和 91,350 名沒得過的懷孕女性比較，已校正年齡等因素；實際比例都很低，0.05% 對 0.04%"
+care:
+- when: "症狀輕到中度"
+  text: "用抗生素治療，開始用藥兩、三天後回診，確認有沒有改善。即使症狀消失，也要把藥用完。近期的性伴侶也要檢查和治療，兩人都治好以前先不要有性行為。"
+  src: [owh-pid, mlp-pid, nhs-pid]
+- when: "病重、懷孕或有膿瘍"
+  text: "住院打抗生素。輸卵管或卵巢積膿（膿瘍）沒有消失時，可能要引流或手術。"
+  src: [owh-pid, mlp-pid]
+treatments:
+- kind: drug
+  title: "合併使用幾種抗生素"
+  text: "因為可能同時有好幾種細菌，通常至少用兩種。一項 233 人的試驗，在 ceftriaxone 和 doxycycline 之外再加 metronidazole 或安慰劑，30 天後骨盆腔還有壓痛的人是 9% 和 20%，兩組副作用差不多。三種藥在台灣都有許可證。"
+  src: [owh-pid, pid-metro, tfda]
+- kind: surgery
+  title: "引流或手術"
+  text: "用在膿瘍，或用藥後沒有改善的人。可以從陰道把膿引流出來，或用腹腔鏡清除。"
+  src: [owh-pid, pid-toa]
+taiwan:
+- text: "東部一家醫學中心整理 96 名病人，子宮頸培養最常找到的是陰道和腸道的細菌。其中 31 人已滿 45 歲，不是只有年輕人會得。"
+  src: [pid-east]
+- text: "疾管署 2025 年 7 月起，請 14 家醫院提供性傳染病匿名諮詢，可以用電話、電子郵件或 LINE 詢問檢查和治療。"
+  src: [cdc-sti25]
+research:
+- title: "膿瘍用針抽，還是開刀"
+  stage: clinical
+  text: "2026 年 11 月發表的試驗，把 208 名輸卵管卵巢膿瘍的病人隨機分成陰道引流或腹腔鏡。六週後達到治療目標的是 72.5% 和 77.0%，沒能證明引流不比手術差。引流的人住院較短、疼痛退得較快，但要再處理一次的比較多，13.0% 對 3.3%。"
+  src: [pid-toa]
+- title: "披衣菌感染後，誰會變嚴重"
+  stage: clinical
+  text: "荷蘭的研究從 2008 年追蹤到 2022 年，得過披衣菌的女性，骨盆腔發炎的風險是沒得過的 1.62 倍。增加的風險集中在有症狀的人；沒有症狀的人看不出差別。該不該替沒有症狀的人大規模篩檢，因此還在討論。"
+  src: [pid-chla]
+trials:
+  cond: 'AREA[Condition]COVERAGE[FullMatch]"Pelvic Inflammatory Disease"'
+related: [gonorrhea-chlamydia, infertility, vaginitis, endometriosis, ovarian-cyst, appendicitis]
+glossary: [inflammation, placebo, non-inferiority]
+sources:
+- key: owh-pid
+  title: "Pelvic inflammatory disease"
+  publisher: "美國衛生及公共服務部婦女健康辦公室"
+  url: "https://www.womenshealth.gov/a-z-topics/pelvic-inflammatory-disease"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nhs-pid
+  title: "Pelvic inflammatory disease"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/pelvic-inflammatory-disease-pid/"
+  type: government
+  lang: en
+  published: "2025-12-17"
+  accessed: "2026-12-25"
+- key: mlp-pid
+  title: "Pelvic Inflammatory Disease（Health Topics）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/pelvicinflammatorydisease.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: pid-nl
+  title: "Limited Role of Mycoplasma genitalium, Chlamydia trachomatis, and Neisseria gonorrhoeae in Pelvic Inflammatory Disease and Tubo-Ovarian Abscess in the Netherlands: A Multicenter Prospective Cohort Study"
+  publisher: "Obstetrics and Gynecology International"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42732380/"
+  type: paper
+  lang: en
+  published: "2026-09-12"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: pid-lap
+  title: "Mycoplasma genitalium, Chlamydia trachomatis and Neisseria gonorrhoeae in Women With Pelvic Inflammatory Disease at Laparoscopy"
+  publisher: "APMIS"
+  url: "https://pubmed.ncbi.nlm.nih.gov/43219203/"
+  type: paper
+  lang: en
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: pid-tw
+  title: "Association of pelvic inflammatory disease (PID) with ectopic pregnancy and preterm labor in Taiwan: A nationwide population-based retrospective cohort study"
+  publisher: "PLoS ONE"
+  url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6692029/"
+  type: paper
+  lang: en
+  published: "2019-08-13"
+  accessed: "2026-12-25"
+- key: pid-metro
+  title: "A Randomized Controlled Trial of Ceftriaxone and Doxycycline, With or Without Metronidazole, for the Treatment of Acute Pelvic Inflammatory Disease"
+  publisher: "Clinical Infectious Diseases"
+  url: "https://pubmed.ncbi.nlm.nih.gov/32052831/"
+  type: paper
+  lang: en
+  published: "2021-04-08"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+- key: pid-toa
+  title: "Transvaginal Drainage vs Laparoscopy for Tubo-Ovarian Abscess: A Randomized Clinical Trial"
+  publisher: "JAMA Surgery"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42776546/"
+  type: paper
+  lang: en
+  published: "2026-11-01"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: pid-east
+  title: "Pelvic inflammatory disease and causative pathogens in older women in a medical center in eastern Taiwan: A retrospective cross-sectional study"
+  publisher: "PLoS ONE"
+  url: "https://pubmed.ncbi.nlm.nih.gov/34543349/"
+  type: paper
+  lang: en
+  published: "2021-09-20"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: cdc-sti25
+  title: "性病匿名聊聊及篩檢服務 陪您一起守護健康"
+  publisher: "衛生福利部疾病管制署"
+  url: "https://www.cdc.gov.tw/Bulletin/Detail/dY-gQcW6czX9RR5I2ey1og?typeid=9"
+  type: government
+  lang: zh-TW
+  published: "2025-12-30"
+  accessed: "2026-12-25"
+- key: pid-chla
+  title: "Reproductive tract complication risks following Chlamydia trachomatis infections: a long-term prospective cohort study from 2008 to 2022"
+  publisher: "The Lancet Regional Health - Europe"
+  url: "https://pubmed.ncbi.nlm.nih.gov/39247903/"
+  type: paper
+  lang: en
+  published: "2024-08-17"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-27
+  checkedBy: disease-checker-bb
+  checkedOn: "2026-12-25"
+  notes: "逐條核對原文與許可證；補上子宮外孕數字的對象是懷孕女性且經校正，並補足荷蘭研究與台灣培養結果的對象"

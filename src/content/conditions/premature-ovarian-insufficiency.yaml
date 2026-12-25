@@ -1,0 +1,176 @@
+kind: disease
+nameZh: 卵巢早衰
+nameEn: Premature ovarian insufficiency
+aliases: [POI, 原發性卵巢功能不全, 早發性卵巢衰竭]
+group: women
+depth: short
+codes:
+  icd10: [E28.3, E89.4]
+spot: f-torso-ovaries
+picture: ovaries
+oneLiner: "40 歲以前卵巢就失去正常功能，月經變亂或停止，雌激素不足"
+summary: "卵巢早衰是 40 歲以前，卵巢就不再正常排卵和製造雌激素，近年的估計約每 100 名女性有 3 到 4 人。它和更年期不完全一樣：有些人還會偶爾來月經，甚至自然懷孕。大多數找不到原因。治療重點是把缺少的荷爾蒙補到一般停經的年齡，保護骨頭和心血管；想懷孕的人，使用捐贈的卵子是目前確立的做法。"
+mechanism:
+  text: "卵巢裡的卵子裝在小小的濾泡裡，出生時約有 200 萬個，一路減少，通常用到 50 歲左右。卵巢早衰的人，濾泡太早用完，或是還有濾泡卻不正常運作，雌激素因此下降。"
+  src: [nichd-cause, mlp-poi]
+causes:
+- text: "約九成找不到確切原因。找得到的，包括透納氏症、X 染色體脆折症相關的基因變化，以及自體免疫疾病，其中以甲狀腺炎最常見。"
+  src: [mlp-poi, nichd-cause]
+- text: "化療、放射治療或切除卵巢會直接造成。抽菸，以及媽媽或姊妹也有同樣情況的人，風險較高。"
+  src: [nhs-early, mlp-poi]
+signs:
+- text: "最早的變化通常是月經不規律或好幾個月沒來，之後可能有熱潮紅、夜間盜汗、陰道乾澀、睡不好和情緒低落。也有人是因為一直沒懷孕才發現。"
+  src: [mlp-poi, nhs-early]
+detection:
+- text: "月經不規律或停止至少四個月，加上抽血的濾泡刺激素（FSH）超過 25 IU/L，就符合 2024 年國際指引的標準；不確定時，隔四到六週再驗。要先驗孕，也要確認不是避孕藥的影響。"
+  src: [gl-poi, nichd-dx]
+- text: "確診後，指引建議檢查染色體、FMR1 基因和腎上腺的自體抗體，找可能的原因。"
+  src: [gl-poi]
+numbers:
+- label: "全球女性有卵巢早衰的比例"
+  value: "約 3.5%"
+  asOf: "2024"
+  src: gl-poi
+  basis: study
+  note: "2024 年國際指引引用的較新估計，不含手術或治療造成的；較早的研究約 1%"
+care:
+- when: "沒有禁忌的人"
+  text: "指引建議，不管有沒有熱潮紅，都補充荷爾蒙到一般停經的年齡，因為長期缺乏雌激素會增加骨質疏鬆、心血管疾病和提早死亡的風險。"
+  src: [gl-poi, nhs-early]
+- when: "考慮懷孕或避孕"
+  text: "診斷後仍有 5% 到 10% 的人自然懷孕，所以不想懷孕的人還是要避孕，補充荷爾蒙並不能避孕。目前沒有方法證實能恢復卵巢功能、提高自然懷孕的機會。"
+  src: [nichd-tx, gl-poi]
+treatments:
+- kind: hormone
+  title: "荷爾蒙治療"
+  text: "補充雌激素，還有子宮的人要加黃體素。這是補回身體原本該有的量，和一般停經後才用荷爾蒙的情況不同。得過某些乳癌的人可能不能用。台灣有些雌激素產品的適應症包含原發性卵巢衰竭或功能障礙。"
+  src: [nichd-tx, nhs-early, tfda, poi-figo]
+- kind: other
+  title: "捐贈卵子的試管嬰兒"
+  text: "用別人捐贈的卵子受精，再放進自己的子宮。治療前先凍存的卵子也可以用。使用捐贈卵子的懷孕風險較高，要在合適的醫院照護。"
+  src: [gl-poi, nhs-early]
+taiwan:
+- text: "《人工生殖法》允許不孕的夫妻接受捐贈的卵子，條件是夫妻至少一方有健康的生殖細胞。捐贈必須無償，捐卵的人要滿 20 歲、未滿 40 歲。"
+  src: [art-act]
+- text: "台灣的健保資料研究發現，橋本氏甲狀腺炎的人，日後因卵巢衰竭而不孕的風險，是沒有這個病的人的 2.4 倍。不過估計範圍很寬（1.02 到 5.68 倍），而且只是比對病歷代碼，不能證明因果。"
+  src: [tw-thyroid]
+research:
+- title: "把缺荷爾蒙當成慢性病來治療"
+  stage: practice
+  text: "國際婦產科聯盟和國際更年期學會 2026 年 8 月發表聯合立場，認為不該把它當成「比較早的更年期」，而是慢性的內分泌疾病，荷爾蒙要及早開始、量要足夠、持續要夠久。他們指出，現在很多人的治療都太晚、斷斷續續。"
+  src: [poi-figo]
+- title: "在卵巢打自體血小板"
+  stage: clinical
+  text: "做法是把自己血液裡的血小板濃縮，打進卵巢，希望多得到卵子。美國和土耳其的隨機試驗找了 83 名未滿 38 歲、取卵數很少的人，打和不打的成熟卵子數沒有差別，2.8 顆對 3.1 顆。她們還不是卵巢早衰，但作者已不支持這樣用；國際指引也說，目前沒有可靠的方法能增加卵巢活性。"
+  src: [poi-prova, gl-poi]
+genes:
+- symbol: FMR1
+  text: "帶有「前突變」的女性，約 16% 到 20% 在 40 歲以前卵巢功能出問題。"
+  src: [mg-fmr1]
+trials:
+  cond: 'AREA[Condition]("premature ovarian insufficiency" OR "primary ovarian insufficiency" OR "premature ovarian failure")'
+related: [menopause, infertility, osteoporosis, turner-klinefelter, hypothyroidism]
+glossary: [hormone, mutation, randomization]
+sources:
+- key: nichd-cause
+  title: "What causes POI?"
+  publisher: "美國國家兒童健康與人類發展研究所（NICHD）"
+  url: "https://www.nichd.nih.gov/health/topics/poi/conditioninfo/causes"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mlp-poi
+  title: "Primary Ovarian Insufficiency（Health Topics）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/primaryovarianinsufficiency.html"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nhs-early
+  title: "Early menopause"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/early-menopause/"
+  type: government
+  lang: en
+  published: "2025-03-11"
+  accessed: "2026-12-25"
+- key: gl-poi
+  title: "Evidence-based guideline: premature ovarian insufficiency（ESHRE、ASRM、CRE-WHiRL、IMS）"
+  publisher: "Human Reproduction Open"
+  url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11631070/"
+  type: paper
+  lang: en
+  published: "2024-12-09"
+  accessed: "2026-12-25"
+- key: nichd-dx
+  title: "How do healthcare providers diagnose POI?"
+  publisher: "美國國家兒童健康與人類發展研究所（NICHD）"
+  url: "https://www.nichd.nih.gov/health/topics/poi/conditioninfo/diagnosed"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nichd-tx
+  title: "What are the treatments for POI?"
+  publisher: "美國國家兒童健康與人類發展研究所（NICHD）"
+  url: "https://www.nichd.nih.gov/health/topics/poi/conditioninfo/treatments"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+- key: poi-figo
+  title: "Hormone therapy (HT) in women with premature ovarian insufficiency or early menopause: Time to think of a new paradigm for healthy aging. A joint FIGO and IMS position paper"
+  publisher: "Climacteric"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42610218/"
+  type: paper
+  lang: en
+  published: "2026-08-18"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: art-act
+  title: "人工生殖法（2018 年 1 月 3 日修正）"
+  publisher: "全國法規資料庫"
+  url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070024"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: tw-thyroid
+  title: "Thyroid autoimmunity is associated with higher risk of premature ovarian insufficiency-a nationwide Health Insurance Research Database study"
+  publisher: "Human Reproduction"
+  url: "https://pubmed.ncbi.nlm.nih.gov/33569594/"
+  type: paper
+  lang: en
+  published: "2021-05-17"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: poi-prova
+  title: "Effect of intraovarian platelet-rich plasma injection on IVF outcomes in women with poor ovarian response: the PROVA randomized controlled trial"
+  publisher: "Human Reproduction"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38725194/"
+  type: paper
+  lang: en
+  published: "2024-05-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: mg-fmr1
+  title: "FMR1 gene: MedlinePlus Genetics"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/genetics/gene/fmr1/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-27
+  checkedBy: disease-checker-bb
+  checkedOn: "2026-12-25"
+  notes: "逐條核對國際指引、人工生殖法與許可證；補上荷爾蒙治療不能避孕，並寫明台灣研究的不確定範圍"

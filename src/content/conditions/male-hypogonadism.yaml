@@ -1,0 +1,174 @@
+kind: disease
+nameZh: 男性性腺功能低下
+nameEn: Male hypogonadism
+aliases: [睪固酮低下, 遲發性性腺功能低下, 男性更年期（俗稱）]
+group: men
+depth: short
+codes:
+  icd10: [E29.1, E23.0]
+spot: m-torso-testes
+picture: testes
+oneLiner: "睪丸做不出足夠的睪固酮，問題在睪丸本身，或在指揮它的腦下垂體"
+summary: "睪固酮是主要的男性荷爾蒙，影響性慾、肌肉、骨骼、造血和精子。它會隨年紀慢慢下降，這是正常的；要有症狀，而且抽血兩次都確認偏低，才算是病。疲倦、情緒低落、性慾下降很常見，多半是別的原因，所以不該只憑感覺就補充。治療用睪固酮，但會壓低精子數，想生小孩的人不適合。"
+mechanism:
+  text: "大腦底下的腦下垂體送出訊號，叫睪丸製造睪固酮和精子。睪丸受傷，或訊號不足，睪固酮就會太低。血液裡大部分的睪固酮和蛋白質結合在一起，只有少部分能直接被身體使用，所以判讀數值時要一起考慮。"
+  src: [label-androgel, mlp-ttest]
+types:
+- name: "原發性"
+  nameEn: Primary hypogonadism
+  text: "睪丸本身的問題，例如克氏症候群（男性多一條 X 染色體）、隱睪、睪丸發炎或扭轉、化療，或睪丸已切除。"
+  src: [label-androgel]
+- name: "次發性"
+  nameEn: Hypogonadotropic hypogonadism
+  text: "腦下垂體或下視丘的問題，例如腫瘤、外傷或放射治療，給睪丸的訊號不夠。"
+  src: [label-androgel]
+- name: "遲發性"
+  nameEn: Late-onset hypogonadism
+  text: "中年以後才出現，常見於肥胖或第二型糖尿病的人。這是少數人的狀況，不是老化必經的過程。"
+  src: [nhs-andro]
+causes:
+- text: "先天的染色體異常、睪丸或腦下垂體受傷、良性的腦下垂體腫瘤、慢性肝病和腎臟病、酒癮，都可能讓睪固酮降低。"
+  src: [mlp-ttest, label-androgel]
+- text: "台灣的健檢資料發現，腰圍粗又三酸甘油酯高的中青年男性，睪固酮偏低的機會接近兩倍。"
+  src: [tw-hypo]
+signs:
+- text: "常見的是性慾下降、勃起困難、不孕、肌肉減少、鬍鬚和體毛變少、乳房變大，也可能造成骨質疏鬆或貧血。先天的人會青春期延遲、睪丸偏小。"
+  src: [mlp-ttest, nhs-andro]
+detection:
+- text: "要在早上七點到十點之間抽血，至少在不同的兩天各驗一次，歐洲泌尿科醫學會 2026 年的建議是還要空腹。只有數值低、沒有症狀，不能下診斷。"
+  src: [mlp-ttest, eau-t, label-androgel]
+- text: "確認偏低後，再驗腦下垂體的荷爾蒙，分辨是睪丸還是腦下垂體的問題。壓力、憂鬱、睡眠不足和喝酒也會有類似症狀，要先排除。"
+  src: [label-androgel, nhs-andro]
+numbers:
+- label: "台灣健檢男性睪固酮偏低的比例"
+  value: "10.6%"
+  asOf: "2016"
+  src: tw-hypo
+  basis: study
+  note: "2007 到 2016 年一家健檢中心的 6,442 名男性，只看一次數值低於 300 ng/dL，沒有問症狀，不等於有病的比例"
+care:
+- when: "有明確病因"
+  text: "確認缺乏，又有睪丸或腦下垂體疾病的人，可以補充睪固酮，並定期抽血、驗 PSA。"
+  src: [label-androgel, nhs-andro]
+- when: "想生小孩"
+  text: "從外面補充睪固酮，會讓睪丸減少製造精子。如果問題出在腦下垂體訊號不足，台灣有些濾泡刺激素產品核准用來刺激製造精子。"
+  src: [label-androgel, tfda]
+treatments:
+- kind: hormone
+  title: "睪固酮補充"
+  text: "有注射、凝膠和鼻用凝膠，用來替代身體缺少的睪固酮。可能讓紅血球過多、血壓上升、攝護腺肥大加重，也可能加重睡眠呼吸中止症。塗凝膠的皮膚沒有洗淨或遮住時，小孩碰到可能出現男性化。"
+  src: [tfda, label-androgel]
+- kind: lifestyle
+  title: "處理背後的原因"
+  text: "和體重、酒精、睡眠或情緒有關時，先從這些著手，可能包括運動、減輕壓力或心理治療。"
+  src: [nhs-andro]
+taiwan:
+- text: "台灣的睪固酮凝膠許可證寫明，要「經臨床徵象及實驗室檢驗確認」缺乏才能使用。有些早年核准的針劑，適應症寫得比較寬，例如「性腺機能減退」或「更年期障礙」。"
+  src: [tfda]
+research:
+- title: "對心臟安全嗎"
+  stage: practice
+  text: "TRAVERSE 試驗讓 5,246 名睪固酮偏低、心血管風險高的男性用凝膠或安慰劑，平均追蹤 33 個月，重大心血管事件是 7.0% 和 7.3%，達到「不比安慰劑差」的標準。但用藥組的心房顫動、急性腎損傷和肺栓塞較多，骨折也沒有減少，反而是 3.5% 對 2.5%。"
+  src: [traverse, trav-frac]
+- title: "美國要求修改仿單，爭議還在"
+  stage: practice
+  text: "美國 FDA 在 2026 年 6 月要求藥廠刪除「老化引起的睪固酮低下，效果和安全性尚未確立」這段限制，但 11 月 24 日版的 AndroGel 仿單仍保留它。FDA 網頁也還寫著，沒有相關疾病、只是數值低的男性，不在核准範圍內。同年 7 月，一項觀察研究把 11 萬多對用藥的男性配對比較：沒有確認缺乏就用藥的人，十年內重大心血管事件比確認缺乏才用藥的人多，16.5% 對 11.8%。這不能證明是藥造成的，但提醒先確診很重要。"
+  src: [fda-testo, label-androgel, offlabel-t]
+trials:
+  cond: 'AREA[Condition]("male hypogonadism" OR "testosterone deficiency" OR "hypogonadotropic hypogonadism")'
+related: [erectile-dysfunction, infertility, pituitary-tumor, turner-klinefelter, obesity, osteoporosis, sleep-apnea, varicocele]
+glossary: [hormone, drug-label, placebo, real-world-evidence]
+sources:
+- key: label-androgel
+  title: "openFDA：AndroGel 1.62%（testosterone）美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ANDROGEL%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-11-24"
+  accessed: "2026-12-25"
+- key: mlp-ttest
+  title: "Testosterone Levels Test（Medical Tests）"
+  publisher: "MedlinePlus，美國國家醫學圖書館（NLM）"
+  url: "https://medlineplus.gov/lab-tests/testosterone-levels-test/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nhs-andro
+  title: "The 'male menopause'"
+  publisher: "英國國民保健署（NHS）"
+  url: "https://www.nhs.uk/conditions/male-menopause/"
+  type: government
+  lang: en
+  published: "2022-10-13"
+  accessed: "2026-12-25"
+- key: tw-hypo
+  title: "Association between hypertriglyceridemic waist phenotype and hypogonadism in Taiwanese adult men"
+  publisher: "PLoS ONE"
+  url: "https://pubmed.ncbi.nlm.nih.gov/35320301/"
+  type: paper
+  lang: en
+  published: "2022-03-23"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: eau-t
+  title: "EAU Guidelines on Sexual and Reproductive Health: A Summary of the 2026 Recommendations for Measurement and Biochemical Confirmation of Hypogonadism"
+  publisher: "European Urology Focus"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42177105/"
+  type: paper
+  lang: en
+  published: "2026-05-23"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查未註銷且未過期的許可證；查不到許可證的藥視為台灣未核准。"
+- key: traverse
+  title: "Cardiovascular Safety of Testosterone-Replacement Therapy"
+  publisher: "New England Journal of Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37326322/"
+  type: paper
+  lang: en
+  published: "2023-06-16"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: trav-frac
+  title: "Testosterone Treatment and Fractures in Men with Hypogonadism"
+  publisher: "New England Journal of Medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38231621/"
+  type: paper
+  lang: en
+  published: "2024-01-18"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: fda-testo
+  title: "Testosterone Information"
+  publisher: "美國 FDA"
+  url: "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/testosterone-information"
+  type: regulator
+  lang: en
+  published: "2026-06-23"
+  accessed: "2026-12-25"
+- key: offlabel-t
+  title: "Off-label testosterone therapy is associated with higher long-term cardiovascular risk in men"
+  publisher: "EBioMedicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42424704/"
+  type: paper
+  lang: en
+  published: "2026-07-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-27
+  checkedBy: disease-checker-bb
+  checkedOn: "2026-12-25"
+  notes: "逐條核對原文、FDA 網頁、仿單與許可證；寫明 FDA 只是要求刪除老化限制、現行仿單仍保留，並補上兩次檢驗與早年針劑適應症較寬"
