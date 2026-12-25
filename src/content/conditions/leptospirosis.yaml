@@ -1,0 +1,239 @@
+kind: disease
+nameZh: 鉤端螺旋體病
+nameEn: Leptospirosis
+aliases:
+- 韋爾氏症
+- 威爾氏病
+- 鉤體病
+group: infection
+depth: short
+codes:
+  icd10:
+  - A27
+oneLiner: 接觸被動物尿液汙染的水或泥土而感染，嚴重時傷害腎臟和肺
+summary: 鉤端螺旋體是一種細長彎曲的細菌，藏在老鼠、豬、狗等動物的腎臟，隨尿液排到水和泥土裡，從傷口或黏膜進入人體。多數人症狀像感冒，少數人會黃疸、腎衰竭或肺出血，可能致命。台灣近十年每年約 70 到 130 例，颱風和豪雨後清理家園時特別要留意。早期可以用抗生素治療。
+mechanism:
+  text: 細菌進入身體後隨血液跑到全身。頭一週左右會發高燒、肌肉痛。之後身體產生抗體，血液裡的細菌減少，但發炎反應可能傷到腦膜和眼睛。少數人的肝臟、腎臟和肺受到嚴重傷害，出現黃疸、腎衰竭或肺出血。
+  src:
+  - cdc-intro
+  - review2026
+types:
+- name: 非黃疸型
+  nameEn: Anicteric leptospirosis
+  text: 大多數病人屬於這一型，症狀像重感冒，病程從幾天到三週以上，完全恢復可能要幾個月。
+  src:
+  - cdc-intro
+- name: 黃疸型（韋爾氏症）
+  nameEn: Weil's disease
+  text: 占有症狀病人的 5% 到 10%，出現黃疸、腎衰竭，致死率 5% 到 15%。併發肺出血時，致死率可達 50% 到 70%。
+  src:
+  - cdc-intro
+causes:
+- text: 涉水、清理汙泥、游泳、泛舟，或處理動物時，細菌從皮膚傷口、眼睛、口鼻黏膜進入身體。農民、畜牧業、下水道工人和獸醫的風險較高。人傳人非常少見。
+  src:
+  - cdc-intro
+  - qa
+- text: 台灣 2007 到 2014 年的資料顯示，高屏和臺北地區的病例最多；和其他通報但沒確診的人相比，病人較常接觸過老鼠或豬，北部以老鼠為主，南部以豬為主。
+  src:
+  - lepto-tw
+signs:
+- text: 常見突然發燒、發冷、頭痛、肌肉痛（小腿和下背特別明顯）、噁心、腹瀉和眼睛發紅。皮膚變黃、尿量變少或出血，代表可能已經變嚴重。
+  src:
+  - cdc-intro
+  - case-def
+detection:
+- text: 早期很難和感冒、恙蟲病等發燒的病區分，所以要主動告訴醫師最近有沒有碰過汙水、汙泥或動物。確診要從血液、尿液或腦脊髓液培養出細菌，或抽血比較前後兩次的抗體，往往要等一段時間，而抗生素要儘早用才有效。
+  src:
+  - case-def
+  - south-tw
+  - qa
+  - aug24
+  - review2026
+numbers:
+- label: 台灣鉤端螺旋體病確定病例
+  value: 91 例
+  asOf: '2025'
+  src: nidss
+  basis: official
+  note: 2026 年截至 12 月 25 日是 84 例，其中 3 例境外移入
+- label: 全球一年的重症與死亡
+  value: 約 103 萬例、5.9 萬人死亡
+  asOf: '2015'
+  src: burden
+  basis: study
+  note: 2015 年發表的估計，誤差範圍很大
+treatments:
+- kind: drug
+  title: 抗生素
+  text: 輕症用口服藥，例如 doxycycline 或 amoxicillin；重症用靜脈注射的盤尼西林或第三代頭孢菌素。一般認為愈早用愈好，但 2024 年整理 9 項試驗、1,019 人後發現證據很薄弱，還不知道能不能減少死亡。用盤尼西林初期，病情可能因細菌大量死亡而短暫變差。
+  src:
+  - qa
+  - cochrane
+  - review2026
+- kind: supportive
+  title: 重症照護
+  text: 腎衰竭時洗腎，呼吸困難時給予呼吸治療，並控制體液、電解質和出血。有些人需要住進加護病房。
+  src:
+  - qa
+  - medline
+taiwan:
+- text: 鉤端螺旋體病是第四類法定傳染病。疾病管制署提醒，颱風和豪雨後清理環境要戴口罩、手套，穿長筒雨鞋，出現發燒等症狀要儘速就醫並告知接觸史。台灣沒有給人用的疫苗。
+  src:
+  - nidss
+  - aug24
+  - tfda
+research:
+- title: 更早驗出來的方法
+  stage: lab
+  text: 現行檢查在發病初期不容易確診。2026 年發表的研究改驗另一種抗體，它對付的是細菌分泌的毒性蛋白質。在斯里蘭卡 274 人的檢體中，最早第 2 天就測得到。它還是研究用的方法。
+  src:
+  - early-dx
+  - review2026
+- title: mRNA 疫苗只有部分保護
+  stage: lab
+  text: 這種細菌的血清型有約 300 種，得過一種，不保證不會再感染另一種。研究者用 Lig 蛋白質做成 mRNA 疫苗，小鼠產生了抗體，但倉鼠感染後存活率最高只有 25%，而打死菌疫苗的對照組全部存活，還要改良。
+  src:
+  - mrna-lepto
+  - cdc-intro
+trials:
+  cond: Leptospirosis
+related:
+- melioidosis
+- scrub-typhus
+- hantavirus
+- dengue
+- acute-kidney-injury
+glossary:
+- vaccine
+- mrna
+- antibody
+- animal-model
+sources:
+- key: cdc-intro
+  title: 疾病介紹（鉤端螺旋體病）
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Category/Page/buGa60D_tAGGbJj_VhlzBA
+  type: government
+  lang: zh-TW
+  published: '2025-06-12'
+  accessed: '2026-12-25'
+- key: review2026
+  title: 'Early diagnosis and treatment of leptospirosis: Optimizing clinical outcomes'
+  publisher: The Journal of Infection
+  url: https://pubmed.ncbi.nlm.nih.gov/41520794/
+  type: paper
+  lang: en
+  published: '2026-01-10'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: qa
+  title: Q&A（鉤端螺旋體病）
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Category/QAPage/A0Sdjc8wm-sfb7YLkoooQw
+  type: government
+  lang: zh-TW
+  published: '2019-06-03'
+  accessed: '2026-12-25'
+- key: lepto-tw
+  title: 'The epidemiology, characteristics and outbreaks of human leptospirosis and the association with animals in Taiwan, 2007-2014: A nationwide database study'
+  publisher: Zoonoses and Public Health
+  url: https://pubmed.ncbi.nlm.nih.gov/31916706/
+  type: paper
+  lang: en
+  published: '2020-01-09'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: case-def
+  title: 傳染病病例定義：鉤端螺旋體病
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/File/Get/vRJ84cWMW3Ri4bJMM_k0WA
+  type: government
+  lang: zh-TW
+  accessed: '2026-12-25'
+- key: south-tw
+  title: 'Differentiating leptospirosis from Rickettsial diseases and Q fever: A syndrome-based study in Southern Taiwan'
+  publisher: Tropical Doctor
+  url: https://pubmed.ncbi.nlm.nih.gov/42178686/
+  type: paper
+  lang: en
+  published: '2026-05-24'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: aug24
+  title: 近日豪大雨來襲，籲請民眾清理家園務必落實佩戴口罩等預防措施，如有類鼻疽或鉤端螺旋體病疑似症狀請儘速就醫
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Bulletin/Detail/M7P_YHo3UICIUSFJ0Hakcg?typeid=9
+  type: government
+  lang: zh-TW
+  published: '2026-08-24'
+  accessed: '2026-12-25'
+- key: nidss
+  title: 傳染病統計資料查詢系統：鉤端螺旋體病
+  publisher: 衛生福利部疾病管制署
+  url: https://nidss.cdc.gov.tw/nndss/disease?id=100
+  type: dataset
+  lang: zh-TW
+  published: '2026-12-25'
+  accessed: '2026-12-25'
+  note: 以「年」為單位查詢 2016 到 2026 年，2026 年資料截至 12 月 25 日。
+- key: burden
+  title: 'Global Morbidity and Mortality of Leptospirosis: A Systematic Review'
+  publisher: PLoS Neglected Tropical Diseases
+  url: https://pubmed.ncbi.nlm.nih.gov/26379143/
+  type: paper
+  lang: en
+  published: '2015-09-17'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: cochrane
+  title: Antibiotics for treatment of leptospirosis
+  publisher: The Cochrane Database of Systematic Reviews
+  url: https://pubmed.ncbi.nlm.nih.gov/38483092/
+  type: paper
+  lang: en
+  published: '2024-03-14'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: medline
+  title: Leptospirosis
+  publisher: MedlinePlus（美國國家醫學圖書館）
+  url: https://medlineplus.gov/ency/article/001376.htm
+  type: government
+  lang: en
+  published: '2024-08-29'
+  accessed: '2026-12-25'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: 查鉤端螺旋體疫苗，沒有許可證。
+- key: early-dx
+  title: Early Diagnosis of Human Leptospirosis by Detection of Antibodies to Leptospira-Secreted Virulence-Modifying Protein Exotoxins
+  publisher: The American Journal of Tropical Medicine and Hygiene
+  url: https://pubmed.ncbi.nlm.nih.gov/41197145/
+  type: paper
+  lang: en
+  published: '2025-11-06'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: mrna-lepto
+  title: mRNA vaccines targeting Leptospira immunoglobulin-like proteins confer partial protection in a hamster model of leptospirosis
+  publisher: Vaccine
+  url: https://pubmed.ncbi.nlm.nih.gov/41453244/
+  type: paper
+  lang: en
+  published: '2025-12-25'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-13
+  checkedBy: disease-checker-f
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、病例定義與疾管署統計系統；更正動物接觸的比較方式、抗生素證據與動物試驗的物種和對照組"

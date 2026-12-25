@@ -1,0 +1,462 @@
+kind: disease
+nameZh: 重症肌無力
+nameEn: Myasthenia gravis
+aliases: [MG, 肌無力症]
+group: brain-nerve
+depth: full
+codes:
+  icd10: [G70.0]
+  orpha: [589]
+spot: m-full-muscles
+picture: muscles
+oneLiner: 抗體擾亂神經給肌肉的訊號，越用越沒力，休息後會好一些
+summary: 重症肌無力是自體免疫病。免疫系統做出的抗體，攻擊神經和肌肉相接的地方，肌肉收不到完整的訊號，就越用越沒力。它最常從眼皮下垂、看東西有兩個影子開始。目前沒有藥能讓它完全消失，但多數病人的壽命和一般人差不多。新藥近年增加很快，光是 2026 年，台灣就核准了三種。
+mechanism:
+  text: 神經要叫肌肉收縮時，會放出一種叫乙醯膽鹼的物質，肌肉表面的受體接到後就收縮。病人的抗體會擋住、改變或破壞這些受體，還會帶動「補體」（血液裡一套攻擊用的蛋白質）傷害相接的地方。能用的受體變少，訊號就傳不完整。
+  src: [ninds-mg, mlg-mg]
+types:
+  - name: 眼肌型
+    nameEn: Ocular myasthenia
+    text: 無力只出現在眼睛周圍的肌肉，表現是眼皮下垂、視力模糊或看到兩個影子。
+    src: [mlg-mg]
+  - name: 全身型
+    nameEn: Generalized myasthenia gravis
+    text: 臉、喉嚨、脖子和手腳也受影響，有些人連呼吸的肌肉都會沒力。台灣 2019 年估計有 2,638 人。
+    src: [mlg-mg, tw-gmg]
+  - name: 依抗體分類
+    text: 多數人的抗體針對乙醯膽鹼受體（AChR），少數針對 MuSK 等其他蛋白質，也有人兩種都驗不到，稱為「血清陰性」。多數新藥只核准給特定抗體陽性的人；美國的 efgartigimod 仿單現在則沒有限定抗體種類。
+    src: [mlg-mg, ninds-mg, tfda, vyvgart]
+  - name: 新生兒暫時型
+    nameEn: Transient neonatal myasthenia
+    text: 病人生下的寶寶可能從母親得到抗體，出生後短暫無力，通常兩到三個月內消失。
+    src: [ninds-mg]
+  - name: 先天性肌無力症候群
+    nameEn: Congenital myasthenic syndrome
+    text: 名字相近，但不是自體免疫病，而是和神經肌肉接點有關的基因改變所造成。
+    src: [ninds-mg]
+causes:
+  - text: 免疫系統為什麼會攻擊自己，還不清楚。它不會傳染，多數也不是遺傳來的。大約 3%～5% 的病人，家裡有人得同一種病或其他自體免疫病。
+    src: [mlg-mg, ninds-mg]
+  - text: 胸骨後方的胸腺負責訓練免疫細胞。約 75% 的病人胸腺過大或過度活躍，有些人會長胸腺瘤。科學家推測它給了免疫細胞錯誤的指示，但詳細過程還不確定。
+    src: [mlg-mg, ninds-mg]
+  - text: 任何年齡都可能發生，最常見的是 40 歲以下的女性和 60 歲以上的男性。
+    src: [ninds-mg]
+  - text: 感染、壓力、手術或對某些藥物的反應，可能讓病情突然惡化。少數情況下，包括史他汀類降膽固醇藥在內的常用藥也會使無力加重，所以 NINDS 提醒，病人用其他藥之前要先和醫療人員討論。
+    src: [ninds-mg]
+signs:
+  - text: 常見的表現有眼皮下垂、視線模糊或重影、說話不清楚、咀嚼和吞嚥困難，以及脖子、手腳沒力。程度會起伏，活動後變差，休息後改善。
+    src: [mlg-mg, ninds-mg]
+  - text: 呼吸的肌肉太弱，需要呼吸器幫忙，叫做「肌無力危象」。約 15%～20% 的病人至少發生過一次。這是急症，呼吸困難時要立即撥 119 或到急診。
+    src: [ninds-mg]
+detection:
+  - text: 醫師會先檢查肌力、肌肉張力和神經反應，再抽血找 AChR 或 MuSK 抗體。驗不到抗體，不代表沒有這個病。
+    src: [ninds-mg]
+  - text: 神經電學檢查會反覆刺激神經，看肌肉的反應。其中「單纖維肌電圖」最靈敏，其他檢查都正常的輕症，也可能靠它找出來。
+    src: [ninds-mg]
+  - text: 還要做胸部影像檢查，看胸腺有沒有異常。
+    src: [mg-israel]
+numbers:
+  - label: 台灣的病人數
+    value: 5,752 人
+    asOf: "2019"
+    src: tw-mg
+    basis: study
+    note: 健保資料，包含眼肌型和全身型，約每 10 萬人 24 人；2013 年是 4,476 人。
+  - label: 台灣一年新確診的比例
+    value: 每 10 萬人約 2.3 人
+    asOf: "2019"
+    src: tw-mg
+    basis: study
+  - label: 台灣新病人在第一年內發生肌無力危象的比例
+    value: 4.7%
+    asOf: "2019"
+    src: tw-mg
+    basis: study
+    note: 2014–2019 年新確診的 2,813 人中有 133 人，絕大多數發生在確診後三個月內。
+care:
+  - when: 症狀較輕
+    text: 多半先用讓神經訊號停留久一點的 pyridostigmine。台灣的健保資料也是如此，剛開始只用一種藥的門診病人，88.5% 用的是這一類。
+    src: [tw-mg, ninds-mg]
+  - when: 全身型，症狀藥不夠
+    text: 加上類固醇或其他免疫抑制劑，減少身體製造抗體。英國神經科醫學會 2025 年的指引也強調，早一點切除胸腺有好處。
+    src: [ninds-mg, mg-abn]
+  - when: 傳統治療控制不好
+    text: 可以加上針對性的新藥：FcRn 阻斷劑、補體抑制劑，或減少 B 細胞的抗體藥。2026 年一項分析整理 27 項安慰劑對照試驗，三類藥的效果沒有看出有意義的差別；FcRn 阻斷劑引起的不良事件比安慰劑多。這是間接比較，不是讓病人直接兩兩對照。
+    src: [mg-nma, mg-abn]
+  - when: 急性惡化或肌無力危象
+    text: 住院照顧呼吸，並用血漿置換或靜脈注射免疫球蛋白，快速減少抗體的破壞。兩種做法的效果通常只維持幾週到幾個月，之後仍要靠長期治療。
+    src: [ninds-mg]
+treatments:
+  - kind: drug
+    title: 改善神經訊號的藥
+    text: pyridostigmine 減慢乙醯膽鹼的分解，只能減輕症狀。它雖然用得很普遍，嚴謹的隨機試驗直到 2026 年才發表：19 位長期用藥的病人輪流服用原本的藥和安慰劑，用藥期間的症狀評分比較好。
+    src: [pyrido, ninds-mg]
+  - kind: drug
+    title: 類固醇與免疫抑制劑
+    text: prednisone、azathioprine、mycophenolate 和 tacrolimus 壓低免疫反應，讓抗體變少。副作用可能不小，需要醫師持續追蹤。台灣的研究發現，全身型病人的 B 型肝炎再活化比例是 7.2%，用藥前後都要留意。
+    src: [ninds-mg, tw-gmg]
+  - kind: surgery
+    title: 切除胸腺
+    text: 一項試驗把 126 位沒有胸腺瘤的全身型病人隨機分組。三年下來，切除胸腺再加類固醇的人症狀較輕，類固醇也用得較少；因惡化住院的占 9%，只用類固醇的人是 37%。兩組的治療併發症沒有明顯差別。
+    src: [mgtx]
+  - kind: supportive
+    title: 血漿置換與免疫球蛋白
+    text: 血漿置換用機器濾掉血漿裡的抗體；免疫球蛋白是從許多捐血者收集來的抗體，能暫時調整免疫反應。兩者用在嚴重或急性惡化時。2025 年的考科藍回顧認為，免疫球蛋白的證據品質偏低，而且容易引起頭痛。
+    src: [ninds-mg, ivig-coch]
+  - kind: targeted
+    title: FcRn 阻斷劑
+    text: 擋住回收抗體的受體，讓致病的 IgG 抗體更快被分解。台灣在 2026 年 2 月核准 rozanolixizumab（肌挺力），給 AChR 或 MuSK 抗體陽性的全身型成人，常見副作用是頭痛、腹瀉和發燒。efgartigimod 和 nipocalimab 在美國已核准，台灣還沒有。
+    drugs: [efgartigimod]
+    src: [tfda, mycaring, vyvgart, fda-mg]
+  - kind: targeted
+    title: 補體 C5 抑制劑
+    text: 不讓補體破壞接點。台灣核准三種，都限 AChR 抗體陽性的全身型成人：ravulizumab（優力適），以及 2026 年新核准的 zilucoplan（力必士）和 gefurulimab（捷賦力）。這類藥會提高嚴重腦膜炎雙球菌感染的風險。
+    drugs: [ravulizumab]
+    src: [tfda, ultomiris]
+  - kind: targeted
+    title: 減少 B 細胞的抗體藥
+    text: inebilizumab 清除會製造抗體的 B 細胞。三期試驗收了 238 人，26 週後日常活動評分（0 到 24 分）改善 4.2 分，安慰劑組 2.2 分，常見頭痛、咳嗽和輸注反應。美國在 2025 年 12 月核准這個用途；台灣有這個藥，但只核准用於泛視神經脊髓炎。
+    src: [mint, uplizna, tfda]
+taiwan:
+  - text: 重症肌無力是健保公告的重大傷病，證明有效期三年，期間看這個病可以免部分負擔。
+    src: [nhi-cat]
+  - text: 有許可證不等於有健保。健保署 2026 年 11 月 23 日版的給付規定裡，ravulizumab 那一節只列出陣發性夜間血紅素尿症和非典型性尿毒溶血症候群，沒有重症肌無力。
+    src: [nhi-8210]
+research:
+  - title: 用 siRNA 減少補體 C5
+    stage: new
+    text: cemdisiran 是小分子干擾 RNA，讓身體少做補體 C5。NIMBLE 三期試驗在第 24 週比較日常活動評分，用藥的 64 人改善 4.5 分，安慰劑組 59 人改善 2.2 分，不良事件比例是 69% 和 77%。美國在 2026 年 11 月 18 日核准，限 AChR 抗體陽性的全身型成人，仿單仍有嚴重腦膜炎雙球菌感染的加框警語。台灣未核准。
+    src: [nimble, livsayis, livsayis-ap]
+  - title: CAR-T 細胞治療
+    stage: phase3
+    text: Descartes-08 用 mRNA 改造病人自己的 T 細胞，去清除製造抗體的漿細胞。二期試驗只有 26 人，三個月後症狀明顯改善的占 66.7%，安慰劑組 27.3%，但用藥組八成有輸注反應，安慰劑組是 56%。三期試驗 AURORA 已收滿 128 人，登錄資料預計 2026 年底完成主要評估。
+    src: [descartes, aurora]
+  - title: 兩種新藥直接比一比
+    stage: phase3
+    text: 過去的新藥幾乎都只和安慰劑比，看不出誰比較好。EPIC 試驗讓 nipocalimab 和 efgartigimod 正面比較，預計收 115 人，2027 年完成主要評估。要注意的是，它主要比的是血中抗體下降多少，不是症狀。
+    src: [epic, mg-nma]
+  - title: 眼肌型也能用新藥嗎
+    stage: phase3
+    text: 目前的新藥多半只核准給全身型。efgartigimod 用於眼肌型的試驗已收 141 人，rozanolixizumab 的試驗也正在收案，兩者都和安慰劑比較，結果都還沒有刊登在登錄網站。
+    src: [oculus, rozocular]
+  - title: 沒有成功的方向
+    stage: phase3
+    text: 擋住 IL-6 的 satralizumab 做了 188 人的三期試驗，24 週後只比安慰劑多改善約 1 分，藥廠停止開發這個用途。口服的補體藥 vemircopan 在 70 人的二期試驗裡，改善比例 57%，安慰劑組反而是 64%，試驗提前結束。
+    src: [lumin, vemir]
+genes:
+  - symbol: CHRNA1
+    text: 負責做乙醯膽鹼受體的一個零件。這個受體是多數病人抗體攻擊的對象。
+    src: [u-chrna1, ninds-mg]
+  - symbol: MUSK
+    text: 幫助神經和肌肉的接點形成並維持。少數病人的抗體針對它。
+    src: [u-musk, ninds-mg]
+  - symbol: LRP4
+    text: 和 MuSK 一起維持接點，也可能成為抗體攻擊的對象。
+    src: [u-lrp4, vivacity]
+  - symbol: FCGRT
+    text: 做出 FcRn 受體的主要部分，是 efgartigimod、rozanolixizumab 這類藥的靶點。
+    src: [u-fcgrt, vyvgart, mycaring]
+  - symbol: C5
+    text: 補體 C5。gefurulimab 擋住它的活化，cemdisiran 減少它的製造。
+    src: [prevail, nimble]
+trials:
+  cond: Myasthenia Gravis
+companies: [argenx, astrazeneca, johnson-johnson, amgen, regeneron]
+related: [thymoma, nmosd, guillain-barre-syndrome, lupus, hyperthyroidism, multiple-sclerosis]
+glossary: [antibody, receptor, immune-system, monoclonal-antibody, sirna, car-t, placebo, boxed-warning]
+plates: [immune-response, neuron-synapse]
+sources:
+  - key: ninds-mg
+    title: "Myasthenia Gravis"
+    publisher: "美國國家神經疾病與中風研究院（NINDS）"
+    url: "https://www.ninds.nih.gov/health-information/disorders/myasthenia-gravis"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: mlg-mg
+    title: "Myasthenia gravis"
+    publisher: "美國國家醫學圖書館（MedlinePlus Genetics）"
+    url: "https://medlineplus.gov/genetics/condition/myasthenia-gravis/"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: tw-gmg
+    title: "The growing burden of generalized myasthenia gravis: a population-based retrospective cohort study in Taiwan"
+    publisher: "Frontiers in Neurology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37426446/"
+    type: paper
+    lang: en
+    published: "2023-06-23"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: "依成分英文名查未註銷、未過期的許可證與適應症"
+  - key: mg-israel
+    title: "National guidelines for diagnosis, treatment, and management of myasthenia gravis in Israel"
+    publisher: "Therapeutic Advances in Neurological Disorders（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40766205/"
+    type: paper
+    lang: en
+    published: "2025-08-03"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: tw-mg
+    title: "Epidemiology, Patient Characteristics, and Treatment Patterns of Myasthenia Gravis in Taiwan: A Population-Based Study"
+    publisher: "Neurology and Therapy（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38678112/"
+    type: paper
+    lang: en
+    published: "2024-04-27"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: mg-abn
+    title: "Association of British Neurologists (ABN) autoimmune myasthenia gravis management guidelines (2025 update)"
+    publisher: "Practical Neurology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40940171/"
+    type: paper
+    lang: en
+    published: "2025-09-12"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: mg-nma
+    title: "Comparison of the Efficacy and Safety of Myasthenia Gravis Treatments: A Bayesian Network Meta-Analysis"
+    publisher: "Neurology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42467874/"
+    type: paper
+    lang: en
+    published: "2026-07-17"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: pyrido
+    title: "Efficacy of Pyridostigmine in Myasthenia Gravis: A Randomized, Double-Blind, Placebo-Controlled Crossover Trial"
+    publisher: "Neurology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41945881/"
+    type: paper
+    lang: en
+    published: "2026-04-07"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: mgtx
+    title: "Randomized Trial of Thymectomy in Myasthenia Gravis"
+    publisher: "New England Journal of Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27509100/"
+    type: paper
+    lang: en
+    published: "2016-08-11"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: ivig-coch
+    title: "Immunoglobulin for myasthenia gravis"
+    publisher: "Cochrane Database of Systematic Reviews（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41090479/"
+    type: paper
+    lang: en
+    published: "2025-10-15"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: mycaring
+    title: "Safety and efficacy of rozanolixizumab in patients with generalised myasthenia gravis (MycarinG)"
+    publisher: "The Lancet Neurology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37059507/"
+    type: paper
+    lang: en
+    published: "2023-05"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: vyvgart
+    title: "openFDA：Vyvgart（efgartigimod）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22VYVGART%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-11-17"
+    accessed: "2026-12-25"
+  - key: fda-mg
+    title: "openFDA：寫有全身型重症肌無力用途的美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=indications_and_usage:%22generalized+myasthenia+gravis%22&limit=100"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: ultomiris
+    title: "openFDA：Ultomiris（ravulizumab）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ULTOMIRIS%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-10-29"
+    accessed: "2026-12-25"
+  - key: mint
+    title: "A Phase 3 Trial of Inebilizumab in Generalized Myasthenia Gravis"
+    publisher: "New England Journal of Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40202593/"
+    type: paper
+    lang: en
+    published: "2025-04-08"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: uplizna
+    title: "openFDA：Uplizna（inebilizumab）核准紀錄"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22BLA761142%22"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhi-cat
+    title: "全民健康保險保險對象免自行負擔費用辦法 附表一：重大傷病項目及其證明有效期限"
+    publisher: "衛生福利部（全國法規資料庫）"
+    url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060015"
+    type: law
+    lang: zh-TW
+    published: "2024-09-16"
+    accessed: "2026-12-25"
+    note: "附表一 PDF 附在法規頁面"
+  - key: nhi-8210
+    title: "藥品給付規定 8.2.10 Eculizumab、ravulizumab、crovalimab（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: "https://nhi.hematology.tw/d/8.2.10"
+    type: law
+    lang: zh-TW
+    published: "2026-11-23"
+    accessed: "2026-12-25"
+    note: "只引用網頁逐字轉載的健保署條文"
+  - key: nimble
+    title: "Efficacy and safety of cemdisiran siRNA in myasthenia gravis (NIMBLE): a double-blind, randomised, placebo-controlled, phase 3 trial"
+    publisher: "The Lancet（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42030965/"
+    type: paper
+    lang: en
+    published: "2026-04-21"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: livsayis
+    title: "openFDA：Livsayis（cemdisiran）美國仿單"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LIVSAYIS%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-11-18"
+    accessed: "2026-12-25"
+  - key: livsayis-ap
+    title: "openFDA：Livsayis（cemdisiran）核准紀錄"
+    publisher: "美國 FDA（openFDA）"
+    url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA221251%22"
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: descartes
+    title: "BCMA-directed mRNA CAR T cell therapy for myasthenia gravis: a randomized, double-blind, placebo-controlled phase 2b trial"
+    publisher: "Nature Medicine（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41514038/"
+    type: paper
+    lang: en
+    published: "2026-01-09"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: aurora
+    title: "AURORA：Descartes-08 三期試驗（NCT06799247）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06799247"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: epic
+    title: "EPIC：nipocalimab 與 efgartigimod 的比較試驗（NCT07217587）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07217587"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: oculus
+    title: "ADAPT OCULUS：efgartigimod 用於眼肌型重症肌無力（NCT06558279）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06558279"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: rozocular
+    title: "rozanolixizumab 用於眼肌型重症肌無力的三期試驗（NCT07463521）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07463521"
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: lumin
+    title: "Safety and efficacy of satralizumab in patients with generalised myasthenia gravis (LUMINESCE)"
+    publisher: "The Lancet Neurology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39862880/"
+    type: paper
+    lang: en
+    published: "2025-02"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: vemir
+    title: "Efficacy and Safety of Vemircopan in Generalized Myasthenia Gravis: A Randomized Clinical Trial"
+    publisher: "JAMA Neurology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42043793/"
+    type: paper
+    lang: en
+    published: "2026-06-01"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: u-chrna1
+    title: "CHRNA1：乙醯膽鹼受體 alpha 次單元（P02708）"
+    publisher: "UniProt"
+    url: "https://www.uniprot.org/uniprotkb/P02708/entry"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+  - key: u-musk
+    title: "MUSK：肌肉特異性激酶（O15146）"
+    publisher: "UniProt"
+    url: "https://www.uniprot.org/uniprotkb/O15146/entry"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+  - key: u-lrp4
+    title: "LRP4：低密度脂蛋白受體相關蛋白 4（O75096）"
+    publisher: "UniProt"
+    url: "https://www.uniprot.org/uniprotkb/O75096/entry"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+  - key: vivacity
+    title: "Safety and efficacy of nipocalimab in adults with generalised myasthenia gravis (Vivacity-MG3)"
+    publisher: "The Lancet Neurology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39862879/"
+    type: paper
+    lang: en
+    published: "2025-02"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+  - key: u-fcgrt
+    title: "FCGRT：新生兒 Fc 受體（FcRn）大次單元（P55899）"
+    publisher: "UniProt"
+    url: "https://www.uniprot.org/uniprotkb/P55899/entry"
+    type: dataset
+    lang: en
+    accessed: "2026-12-25"
+  - key: prevail
+    title: "Efficacy and Safety of Gefurulimab in Generalized Myasthenia Gravis: The PREVAIL Phase 3 Randomized Clinical Trial"
+    publisher: "JAMA Neurology（PubMed 摘要）"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42507440/"
+    type: paper
+    lang: en
+    published: "2026-09-01"
+    accessed: "2026-12-25"
+    note: "讀取的是摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-11
+  checkedBy: disease-checker-e
+  checkedOn: '2026-12-25'
+  notes: 逐句核對來源、附表、仿單與許可證；補上危象的終生比例、FcRn 阻斷劑的不良事件與 efgartigimod 現行適應症，改正降膽固醇藥的說法

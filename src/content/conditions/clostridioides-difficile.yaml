@@ -1,0 +1,145 @@
+kind: disease
+nameZh: 困難梭狀桿菌感染
+nameEn: Clostridioides difficile infection (CDI)
+aliases: [困難梭菌, 偽膜性結腸炎, C. diff, CDI]
+group: infection
+depth: short
+codes:
+  icd10: [A04.7]
+spot: m-torso-large-intestine
+picture: colon
+oneLiner: 用抗生素打亂腸道菌相後，壞菌大量繁殖引起的嚴重腹瀉
+summary: 困難梭狀桿菌平常少量存在，腸道的好菌會壓住它。抗生素把好菌也殺掉後，它就可能大量繁殖，放出毒素傷害大腸，引起腹瀉和腸炎。住院或住在照護機構的人和長者風險較高。麻煩的是會復發，約每 6 人就有 1 人。把健康人的腸道菌移植到病人腸道，是對付復發的方法之一。
+mechanism:
+  text: 細菌放出毒素，讓大腸黏膜發炎、出血，嚴重時形成一片片的「偽膜」，甚至腸穿孔。抗生素對腸道好菌的影響可能持續好幾個月，這段期間都比較容易感染。
+  src: [ml-pmc, ml-cdiff]
+causes:
+  - text: 最主要是正在使用或剛用過抗生素。其他風險包括近期住院、年長、免疫力差、發炎性腸道疾病，以及以前得過。細菌隨糞便排出，經由手和物品表面傳播。
+    src: [ml-cdiff, ml-pmc]
+signs:
+  - text: 連續幾天水瀉或排便次數變多，可能合併發燒、腹痛、食慾差或噁心。用過抗生素後出現這些症狀，要告訴醫師用過哪些藥。
+    src: [ml-cdiff, ml-pmc]
+detection:
+  - text: 檢驗糞便裡有沒有這種菌的毒素或毒素基因。懷疑併發症時做電腦斷層。
+    src: [ml-pmc, ml-cdiff]
+numbers:
+  - label: 得過之後 2 到 8 週內再次感染的比例
+    value: 約每 6 人有 1 人
+    asOf: "2026-12"
+    src: ml-cdiff
+    basis: official
+    note: 美國國家醫學圖書館的衛教資料；可能是原來的感染復發，也可能是新的感染
+treatments:
+  - kind: drug
+    title: 換掉誘因，改用專門的抗生素
+    text: 醫師會評估停掉引起問題的抗生素，再用 fidaxomicin 或 vancomycin 治療；這兩種藥台灣都有核准。台灣四家醫學中心 2019–2021 年收集的 568 株細菌中，實驗室測試有 99.5% 對 vancomycin 敏感，也沒有發現對 metronidazole 抗藥的菌株。
+    src: [ml-pmc, tw-cdi-rt, tfda]
+  - kind: other
+    title: 微菌叢植入
+    text: 把健康捐贈者的腸道菌，經由內視鏡或其他方式放進病人腸道，重建好菌。台灣自 2018 年起開放，限用於反覆發作，或常規抗生素治療無效的人，要在符合資格的醫院進行。
+    src: [ml-cdiff, tw-fmt-law, tw-fmt]
+  - kind: surgery
+    title: 手術
+    text: 極少數腸道嚴重受損或藥物無效的人，需要切除部分大腸。
+    src: [ml-cdiff, ml-pmc]
+taiwan:
+  - text: 四家醫學中心 2019–2021 年的菌株中，078/126 型（14%）和 014/020 型（13%）最多，這兩型可能與動物有關；沒有驗出 027 型。
+    src: [tw-cdi-rt]
+research:
+  - title: 不等復發，第一次就用微菌叢植入
+    stage: phase3
+    text: 挪威一項 2025 年發表的試驗，收了 104 名一年內沒得過的患者。微菌叢植入組 66.7% 治好且 60 天內沒復發，vancomycin 組 61.2%，達到「不比較差」的標準，不良事件相近。限制是人數不多、容許的差距很寬（25 個百分點），而且受試者知道自己用哪一種。植入組有 11 人後來還是加用其他治療，vancomycin 組 4 人。
+    src: [fmt-first]
+  - title: 用八種細菌做成膠囊
+    stage: phase3
+    text: VE303 是固定配方的活菌。79 人的二期試驗中，高劑量組 8 週內有 13.8% 復發，安慰劑組 45.5%。三期試驗預計收 852 人，同樣比較 8 週內的復發比例，台灣也有試驗點，預計 2027 年 6 月完成主要資料收集。
+    src: [ve303, ve303-p2]
+trials:
+  cond: '"Clostridioides difficile infection"'
+companies: [merck-msd]
+related: [gastroenteritis, norovirus-rotavirus, ulcerative-colitis, crohns-disease, antibiotic-resistance]
+glossary: [non-inferiority, placebo, phase-3]
+sources:
+  - key: ml-pmc
+    title: "Pseudomembranous colitis"
+    publisher: "MedlinePlus（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/ency/article/000259.htm"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ml-cdiff
+    title: "C. diff Infections"
+    publisher: "MedlinePlus（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/cdiffinfections.html"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: tw-cdi-rt
+    title: "Ribotypes and antimicrobial susceptibility profiles of clinical Clostridioides difficile isolates: A multicenter, laboratory-based surveillance in Taiwan, 2019-2021"
+    publisher: "Journal of Microbiology, Immunology and Infection"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38135646/"
+    type: paper
+    lang: en
+    published: "2023-12-14"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: tw-fmt-law
+    title: "特定醫療技術檢查檢驗醫療儀器施行或使用管理辦法 附表一（微菌叢植入治療）"
+    publisher: "衛生福利部（全國法規資料庫）"
+    url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020075"
+    type: law
+    lang: zh-TW
+    published: "2025-12-31"
+    accessed: "2026-12-25"
+    note: "條文在附檔「附表一」"
+  - key: tw-fmt
+    title: "Fecal microbiota transplantation for Clostridium difficile infection in Taiwan: Establishment and implementation"
+    publisher: "Journal of Microbiology, Immunology and Infection"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31607571/"
+    type: paper
+    lang: en
+    published: "2019-09-30"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: fmt-first
+    title: "Fecal Microbiota Transplantation Versus Vancomycin for Primary Clostridioides difficile Infection: A Randomized Controlled Trial"
+    publisher: "Annals of Internal Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40523286/"
+    type: paper
+    lang: en
+    published: "2025-06-17"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ve303
+    title: "VE303 for Prevention of Recurrent Clostridioides Difficile Infection（RESTORATiVE303）（NCT06237452）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06237452"
+    type: registry
+    lang: en
+    published: "2026-12-22"
+    accessed: "2026-12-25"
+  - key: ve303-p2
+    title: "VE303, a Defined Bacterial Consortium, for Prevention of Recurrent Clostridioides difficile Infection: A Randomized Clinical Trial"
+    publisher: "JAMA"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37060545/"
+    type: paper
+    lang: en
+    published: "2023-04-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-12
+  checkedBy: disease-checker-f
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、管理辦法附表一與食藥署許可證；補上微菌叢植入試驗的容許差距與追加治療人數、VE303 二期結果"

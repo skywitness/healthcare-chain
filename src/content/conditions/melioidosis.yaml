@@ -1,0 +1,204 @@
+kind: disease
+nameZh: 類鼻疽
+nameEn: Melioidosis
+aliases:
+- 類鼻疽桿菌感染
+- 類鼻疽伯克氏菌感染
+group: infection
+depth: short
+codes:
+  icd10:
+  - A24
+oneLiner: 泥土和汙水裡的細菌造成的感染，糖尿病人容易變成敗血症
+summary: 類鼻疽桿菌住在泥土和水裡，從皮膚傷口、呼吸道或嘴巴進入人體。它的表現千變萬化，可以只是皮膚膿瘍，也可能是嚴重肺炎和敗血症。台灣的病例多在颱風或豪雨之後出現，集中在高雄，病人多半是 50 歲以上、有糖尿病等慢性病的人。它對好幾種抗生素天生有抗藥性，所以要及早驗出來，用對藥。
+mechanism:
+  text: 強風暴雨把泥土裡的細菌翻到地面，也讓細菌隨水氣飄散，人從傷口接觸或吸進肺裡就會感染。細菌能躲在細胞裡面，不容易清乾淨，會在肺、皮膚或脾臟等處形成膿瘍，治好後也可能復發。
+  src:
+  - jul22
+  - hotspot
+  - omv
+  - tx2026
+  - may12
+causes:
+- text: 主要途徑是皮膚傷口碰到有菌的泥水，也可能是吸入塵土或水霧、喝到受汙染的水。一般不會人傳人。
+  src:
+  - cdc-intro
+  - jul22
+- text: 糖尿病、肺病、肝病、腎病、癌症或免疫功能受損的人，感染後變成重症的機率較高。
+  src:
+  - may12
+signs:
+- text: 可能發燒、咳嗽、胸痛、喘、頭痛，或皮膚腫痛、潰爛化膿。潛伏期平均約 9 天，短的只有數小時，也有人拖了數月甚至數年才發病。
+  src:
+  - jul22
+  - cdc-intro
+detection:
+- text: 要從血液、痰或膿汁培養出細菌才能確診。快速檢測還不夠可靠：2025 年整合多項研究，驗細菌外層多醣的抗原快篩只抓得到約一半的病人。所以就醫時主動說出有沒有接觸泥水，對醫師的判斷很有幫助。
+  src:
+  - case-def
+  - dx-meta
+  - jul22
+numbers:
+- label: 台灣類鼻疽確定病例
+  value: 79 例
+  asOf: '2025'
+  src: nidss
+  basis: official
+  note: 2024 年有 123 例，是 2016 年以來最多；2026 年截至 12 月 25 日是 59 例，其中 1 例境外移入
+- label: 確診病人 28 天內死亡的比例
+  value: 25%
+  asOf: '2024'
+  src: outcome
+  basis: study
+  note: 跨國研究追蹤的 157 位確診病人，90 天內是 36%；不是台灣的數字
+treatments:
+- kind: drug
+  title: 第一階段：靜脈抗生素
+  text: 先住院用 ceftazidime、meropenem 或 imipenem 控制感染。目前的研究看不出哪一種藥救回的人比較多。
+  src:
+  - tx2026
+  - regimen
+- kind: drug
+  title: 第二階段：清除殘餘細菌
+  text: 住院治療之後，改用口服的 trimethoprim-sulfamethoxazole 一段較長的時間，目的是避免復發。有些做法會再加上 doxycycline，但隨機試驗顯示，只用一種不會比較差，不良反應還比較少。
+  src:
+  - tx2026
+  - regimen
+taiwan:
+- text: 類鼻疽是第四類法定傳染病。研究發現，台灣的疫情和雨量超過 200 毫米、陣風很強的颱風有關，發病多在之後兩週內增加，南部有一處明顯的熱點。疾病管制署提醒，清理家園要戴口罩和防水手套、穿長筒雨鞋，飲水要煮沸。
+  src:
+  - nidss
+  - hotspot
+  - may12
+research:
+- title: 疫苗還停在猴子試驗
+  stage: lab
+  text: 全球還沒有類鼻疽疫苗。2025 年底，研究者報告一種用細菌外膜小泡做成的疫苗，能防止恆河猴感染後的肺部病變；2026 年，另一種蛋白質結合疫苗在食蟹猴身上產生抗體和 T 細胞反應，三劑後沒有發現不良事件。兩種都還沒有在人身上試過。
+  src:
+  - omv
+  - subunit
+trials:
+  cond: Melioidosis
+related:
+- leptospirosis
+- pneumonia
+- sepsis
+- antibiotic-resistance
+- type-2-diabetes
+glossary:
+- vaccine
+- animal-model
+- sensitivity-specificity
+- immune-system
+sources:
+- key: jul22
+  title: 新增6例丹娜絲颱風後類鼻疽個案，風災後1個月內確診個案可能增加，提醒高風險族群如有相關症狀，請速就醫並告知相關暴露史
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Bulletin/Detail/xdGRxIaydhsUcMF55uMrVg?typeid=9
+  type: government
+  lang: zh-TW
+  published: '2025-07-22'
+  accessed: '2026-12-25'
+- key: hotspot
+  title: Geographical and climatic contributions to melioidosis hotspot formation in Southern Taiwan
+  publisher: PLoS Neglected Tropical Diseases
+  url: https://pubmed.ncbi.nlm.nih.gov/40208873/
+  type: paper
+  lang: en
+  published: '2025-04-10'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: omv
+  title: An outer membrane vesicle vaccine prevents lung pathology in a macaque model of pneumonic melioidosis
+  publisher: Nature Communications
+  url: https://pubmed.ncbi.nlm.nih.gov/41366245/
+  type: paper
+  lang: en
+  published: '2025-12-09'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: tx2026
+  title: Treatment of Melioidosis
+  publisher: Infectious Disease Clinics of North America
+  url: https://pubmed.ncbi.nlm.nih.gov/41571490/
+  type: paper
+  lang: en
+  published: '2026-01-21'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: may12
+  title: 國內新增1例類鼻疽確定病例，提醒民眾落實預防措施
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Bulletin/Detail/g3rOzJT8r9xC6oA4KjQxzQ?typeid=9
+  type: government
+  lang: zh-TW
+  published: '2026-05-12'
+  accessed: '2026-12-25'
+- key: cdc-intro
+  title: 疾病介紹（類鼻疽）
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Category/Page/FbjrSI1QyMnhNrSrixrKRA
+  type: government
+  lang: zh-TW
+  published: '2018-12-12'
+  accessed: '2026-12-25'
+- key: case-def
+  title: 傳染病病例定義：類鼻疽
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/File/Get/2PhRhYYk6tZYSP6flkZoxg
+  type: government
+  lang: zh-TW
+  accessed: '2026-12-25'
+- key: dx-meta
+  title: 'Diagnostic accuracy of non-culture methods for the diagnosis of melioidosis: a systematic review and meta-analysis'
+  publisher: BMC Infectious Diseases
+  url: https://pubmed.ncbi.nlm.nih.gov/40596932/
+  type: paper
+  lang: en
+  published: '2025-07-01'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: nidss
+  title: 傳染病統計資料查詢系統：類鼻疽
+  publisher: 衛生福利部疾病管制署
+  url: https://nidss.cdc.gov.tw/nndss/disease?id=025
+  type: dataset
+  lang: zh-TW
+  published: '2026-12-25'
+  accessed: '2026-12-25'
+  note: 以「年」為單位查詢 2016 到 2026 年，2026 年資料截至 12 月 25 日。
+- key: outcome
+  title: 'Outcomes of patients with suspected or confirmed melioidosis: A prospective multinational, multicenter, observational study'
+  publisher: PLoS Neglected Tropical Diseases
+  url: https://pubmed.ncbi.nlm.nih.gov/42709871/
+  type: paper
+  lang: en
+  published: '2026-09-08'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: regimen
+  title: 'Comparative effectiveness of antimicrobial regimens for melioidosis: a systematic review of published studies'
+  publisher: Le Infezioni in Medicina
+  url: https://pubmed.ncbi.nlm.nih.gov/43179089/
+  type: paper
+  lang: en
+  published: '2026-12-01'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: subunit
+  title: Safety and immunogenicity testing of a melioidosis subunit vaccine candidate in cynomolgus macaques
+  publisher: NPJ Vaccines
+  url: https://pubmed.ncbi.nlm.nih.gov/42448712/
+  type: paper
+  lang: en
+  published: '2026-07-14'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-13
+  checkedBy: disease-checker-f
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、病例定義與疾管署統計系統；修正抗藥性、第二階段用藥與快篩種類的說法"

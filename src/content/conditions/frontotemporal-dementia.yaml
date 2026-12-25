@@ -1,0 +1,153 @@
+kind: disease
+nameZh: 額顳葉失智症
+nameEn: Frontotemporal dementia (FTD)
+aliases: [額顳葉退化症, FTD, 匹克氏病]
+group: brain-nerve
+depth: short
+codes:
+  icd10: [G31.0]
+  orpha:
+  - 282
+spot: m-head-brain
+picture: brain
+oneLiner: "前額和太陽穴附近的大腦萎縮，先改變個性、行為或語言"
+summary: "大腦的額葉管判斷和自制，顳葉管語言和情緒。這兩個區域萎縮時，人會先變得衝動、冷漠，或漸漸說不出話，記憶反而保留得比較久。病人的年紀比其他失智症輕，約六成病人的年紀在 45 到 64 歲，有時會被誤認成憂鬱症。目前沒有藥能減慢它，治療以控制症狀和支持家人為主。"
+mechanism:
+  text: "神經細胞裡的 tau 或 TDP-43 蛋白質出現異常，細胞逐漸死亡，額葉和顳葉跟著縮小。哪一區先受損，就先出現哪一種症狀。"
+  src: [nia-ftd]
+types:
+- name: "行為型"
+  nameEn: Behavioral variant FTD
+  text: "最常見。變得衝動、不顧他人感受、失去興趣、重複同樣的動作，或不停地吃。"
+  src: [nia-ftd]
+- name: "原發性漸進性失語症"
+  nameEn: Primary progressive aphasia
+  text: "先從語言出問題：找不到字、說話不合文法，或不懂單字的意思。"
+  src: [nia-ftd]
+causes:
+- text: "多數人原因不明。約三分之一和遺傳有關，最常見的是 C9orf72、GRN 和 MAPT 基因的變化。"
+  src: [nia-ftd]
+signs:
+- text: "家人常先發現個性改變，例如說話失禮、理財出問題、對親人冷淡。病人自己通常沒有察覺，也無法控制，不是故意的。"
+  src: [nia-ftd]
+detection:
+- text: "醫師會問病史、做認知和語言測驗，並用磁振造影看額葉和顳葉有沒有萎縮；早期影像可能正常。有家族史的人可以考慮驗基因。"
+  src: [nia-ftd]
+numbers:
+- label: "全球額顳葉失智症盛行率"
+  value: "每 10 萬人約 9 人"
+  asOf: "2025"
+  src: ftdprev
+  basis: study
+  note: "整合 16 項盛行率研究的估計，各研究的結果差很多；沒有查到台灣的全國數字"
+care:
+- when: "日常照顧"
+  text: "可以調整環境來減少衝突，例如用其他活動轉移注意力、替一直找東西吃的人把冰箱上鎖。家人往往要接手新的責任，也需要專業團隊協助。"
+  src: [nia-ftd2]
+treatments:
+- kind: drug
+  title: "控制行為症狀"
+  text: "常用的是選擇性血清素回收抑制劑（一種抗憂鬱藥），可以減輕衝動和失控的行為。有攻擊行為或妄想的人，有時會用抗精神病藥。這些藥只緩解症狀，不能減慢疾病。"
+  src: [nia-ftd2]
+- kind: supportive
+  title: "語言與動作治療"
+  text: "語言治療師教病人用圖片、手勢或手機字卡溝通；物理治療處理動作和平衡問題。"
+  src: [nia-ftd2]
+taiwan:
+- text: "健保的失智症藥物限阿茲海默症和巴金森氏症失智症，不包括額顳葉失智症。"
+  src: [nhi-dem]
+research:
+- title: "補回前顆粒蛋白的抗體失敗"
+  stage: phase3
+  text: "帶有 GRN 變化的人缺少前顆粒蛋白。latozinemab 確實讓血液和腦脊髓液裡的蛋白回升，但 2026 年發表的三期試驗中，病人惡化的速度並沒有比安慰劑組慢。"
+  src: [lato]
+- title: "把正常基因送進大腦"
+  stage: phase1
+  text: "另一條路是用病毒載體把 GRN 基因直接送進腦部。AVB-101 和 LY3884963 還在早期試驗，分別預計收 18 人和 35 人，還沒有療效結論。同類的 PBFT02 試驗已經終止，公司說是資源分配的考量，和安全或療效無關。"
+  src: [t-avb, t-lil, t-pbft]
+genes:
+- symbol: C9orf72
+  text: "家族性額顳葉失智症最常見的基因變化，也會引起漸凍症，有些人兩種病都有。"
+  src: [nia-ftd]
+- symbol: GRN
+  text: "變化會讓前顆粒蛋白減少，再影響 TDP-43 蛋白質。"
+  src: [nia-ftd]
+- symbol: MAPT
+  text: "做出 tau 蛋白的基因。變化會讓 tau 在細胞裡糾結成團。"
+  src: [nia-ftd]
+trials:
+  cond: "Frontotemporal Dementia"
+related: [alzheimers-disease, als, lewy-body-dementia, vascular-dementia, depression]
+glossary: [gene, protein, aav-vector, gene-therapy, placebo, phase-3, nhi-taiwan]
+sources:
+- key: nia-ftd
+  title: "What Are Frontotemporal Disorders? Causes, Symptoms, and Treatment"
+  publisher: 美國國家老化研究所（NIA）
+  url: "https://www.nia.nih.gov/health/frontotemporal-disorders/what-are-frontotemporal-disorders-causes-symptoms-and-treatment"
+  type: government
+  lang: en
+  published: "2025-01-22"
+  accessed: "2026-12-25"
+- key: ftdprev
+  title: "Incidence and Prevalence of Frontotemporal Dementia: A Systematic Review and Meta-Analysis"
+  publisher: JAMA Neurology
+  url: "https://pubmed.ncbi.nlm.nih.gov/40920400/"
+  type: paper
+  lang: en
+  published: "2025"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nia-ftd2
+  title: "How Are Frontotemporal Disorders Treated and Managed?"
+  publisher: 美國國家老化研究所（NIA）
+  url: "https://www.nia.nih.gov/health/frontotemporal-disorders/how-are-frontotemporal-disorders-treated-and-managed"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nhi-dem
+  title: "藥品給付規定 1.3.3 失智症治療藥品（健保署 2026-11-23 版）"
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: "https://nhi.hematology.tw/d/1.3.3"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: lato
+  title: "Phase 3 randomized trial of latozinemab in frontotemporal dementia due to GRN mutations"
+  publisher: Alzheimer's & Dementia
+  url: "https://pubmed.ncbi.nlm.nih.gov/42934864/"
+  type: paper
+  lang: en
+  published: "2026"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: t-avb
+  title: "AVB-101 用於 GRN 變異的額顳葉失智症（NCT06064890）"
+  publisher: ClinicalTrials.gov
+  url: "https://clinicaltrials.gov/study/NCT06064890"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: t-lil
+  title: "LY3884963 用於 GRN 變異的額顳葉失智症（NCT04408625）"
+  publisher: ClinicalTrials.gov
+  url: "https://clinicaltrials.gov/study/NCT04408625"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: t-pbft
+  title: "PBFT02 用於 GRN 或 C9ORF72 變異的額顳葉失智症（NCT04747431）"
+  publisher: ClinicalTrials.gov
+  url: "https://clinicaltrials.gov/study/NCT04747431"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-8
+  checkedBy: disease-checker-h
+  checkedOn: "2026-12-25"
+  notes: "逐句比對來源；盛行率的研究數改成 16 項，PBFT02 終止的原因照登錄資料寫清楚，抗精神病藥不寫劑量並註明不能減慢疾病。"

@@ -1,0 +1,201 @@
+kind: disease
+nameZh: 泛視神經脊髓炎
+nameEn: Neuromyelitis optica spectrum disorder (NMOSD)
+aliases: [視神經脊髓炎, NMO, NMOSD]
+group: brain-nerve
+depth: short
+codes:
+  icd10: [G36.0]
+  orpha:
+  - 71211
+spot: m-torso-spine
+picture: spine
+oneLiner: "自己的抗體攻擊視神經和脊髓，可能失明或手腳癱軟"
+summary: "這是一種罕見的自體免疫疾病，女性比較多。大部分病人的血液裡有攻擊「水通道蛋白 4」的抗體，發作時傷到視神經或脊髓，每一次都可能留下永久的損傷，所以預防復發最重要。它和多發性硬化症很像，但用藥不同。近年有四種預防復發的新藥在台灣核准，其中兩種有健保給付。"
+mechanism:
+  text: "水通道蛋白 4 長在支持神經的膠細胞上。抗體認錯目標攻擊它，引來強烈的免疫反應，膠細胞受損後，神經失去保護，也跟著受損。"
+  src: [nin-nmo]
+types:
+- name: "復發型"
+  nameEn: Relapsing NMOSD
+  text: "大多數病人屬於這型。每次發作持續數天到數月，中間可能隔好幾個月或好幾年。"
+  src: [nin-nmo]
+- name: "單次型"
+  nameEn: Monophasic NMOSD
+  text: "只發作一次，症狀持續幾個月，之後不再出現。比較少見。"
+  src: [nin-nmo]
+causes:
+- text: "為什麼會產生這種抗體還不清楚，通常不會遺傳。有其他自體免疫疾病的人比較容易發生；台灣長庚醫院的病人中，約兩成同時有乾燥症。"
+  src: [nin-nmo, nmotw]
+signs:
+- text: "眼睛痛、視力快速變差、手腳無力或麻木、大小便失控，也可能一直打嗝或嚴重噁心嘔吐。"
+  src: [nin-nmo]
+detection:
+- text: "抽血驗水通道蛋白 4 抗體，加上磁振造影，和多發性硬化症區分。台灣的研究發現，超過一半的病人一開始被診斷成多發性硬化症，這些人較晚驗抗體，復發也較多。"
+  src: [nin-nmo, nmotw]
+numbers:
+- label: "台灣盛行率"
+  value: "每 10 萬人 8.0 人"
+  asOf: "2020"
+  src: nmotw
+  basis: study
+  note: "用健保資料估算，無法區分抗體陽性或陰性"
+- label: "台灣通報為罕見疾病的人數"
+  value: "466 人"
+  asOf: "2026-10"
+  src: hpa-rare
+  basis: official
+  note: "累計通報數，比健保資料的估算少，兩者的認定方式不同"
+care:
+- when: "急性發作"
+  text: "用類固醇快速壓住發炎，也可能做血漿置換，把血液裡的抗體濾掉。"
+  src: [nin-nmo]
+- when: "發作過後"
+  text: "長期用藥預防下一次發作，同時處理疼痛、僵硬和排尿問題，並做復健。"
+  src: [nin-nmo]
+treatments:
+- kind: drug
+  title: "減少 B 細胞"
+  text: "inebilizumab 清除會製造抗體的 B 細胞。二、三期合併的試驗收 230 人，有 12% 的人發作，安慰劑組 39%，不良事件比例相近。傳統上也用 rituximab，但台灣沒有核准它用在這種病。"
+  drugs: [rituximab]
+  src: [ineb, nemos, tfda]
+- kind: drug
+  title: "擋住補體"
+  text: "eculizumab 和 ravulizumab 阻止補體傷害神經。ravulizumab 的試驗中，58 名病人追蹤約 3 年沒有人復發，但比較對象是另一項試驗的安慰劑組。有 2 人發生腦膜炎雙球菌感染。"
+  drugs: [ravulizumab]
+  src: [champ, nemos]
+- kind: drug
+  title: "擋住 IL-6 訊號"
+  text: "satralizumab 是皮下注射的抗體，擋住 IL-6 受體，減少發炎。台灣核准用於 12 歲以上、抗體陽性的病人。"
+  src: [l-ens, tfda]
+taiwan:
+- text: "上面四種新藥在台灣都已核准，限抗體陽性的病人。健保給付 satralizumab 和 inebilizumab，但要先用過傳統免疫抑制藥仍復發，而且兩年內至少兩次發作到需要住院治療，事先審查通過才能用。eculizumab 和 ravulizumab 的給付條文沒有列入這種病。"
+  src: [tfda, nhi-nmo, nhi-ecu]
+research:
+- title: "更強的 B 細胞清除藥"
+  stage: phase3
+  text: "中國的三期試驗測試 obinutuzumab β，收 91 名抗體陽性的病人。52 週內復發的比例是 4.4%，安慰劑組 45.7%，較嚴重的治療相關不良事件，兩組都約 7%。結果在 2026 年 8 月發表，台灣未核准。"
+  src: [obin, tfda]
+- title: "CAR-T 細胞治療"
+  stage: phase1
+  text: "研究人員改造病人自己的 T 細胞去清除 B 細胞，希望少用長期藥物。目前只有小型早期試驗，還不知道效果能維持多久。"
+  src: [cart, nin-nmo]
+trials:
+  cond: "Neuromyelitis Optica"
+companies: [roche, astrazeneca, amgen]
+related: [multiple-sclerosis, sjogrens-disease, myasthenia-gravis, lupus]
+glossary: [antibody, immune-system, placebo, car-t, phase-3, nhi-taiwan, tfda]
+sources:
+- key: nin-nmo
+  title: "Neuromyelitis Optica Spectrum Disorder"
+  publisher: 美國國家神經疾病與中風研究所（NINDS）
+  url: "https://www.ninds.nih.gov/health-information/disorders/neuromyelitis-optica-spectrum-disorder"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nmotw
+  title: "Epidemiology and diagnostic challenges in neuromyelitis optica spectrum disorder in Taiwan: a hospital-based surveillance accompanied by a nationwide study"
+  publisher: Brain Communications
+  url: "https://pubmed.ncbi.nlm.nih.gov/40895228/"
+  type: paper
+  lang: en
+  published: "2025-08-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: hpa-rare
+  title: "115 年 10 月罕見疾病通報個案統計表"
+  publisher: 衛生福利部國民健康署
+  url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531"
+  type: government
+  lang: zh-TW
+  published: "2026-11-30"
+  accessed: "2026-12-25"
+  note: "個案數至 2026-10-31，死亡數至 2026-06-30。"
+- key: ineb
+  title: "Inebilizumab for the treatment of neuromyelitis optica spectrum disorder (N-MOmentum): a double-blind, randomised placebo-controlled phase 2/3 trial"
+  publisher: The Lancet
+  url: "https://pubmed.ncbi.nlm.nih.gov/31495497/"
+  type: paper
+  lang: en
+  published: "2019-09-05"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nemos
+  title: "Update on the diagnosis and treatment of neuromyelitis optica spectrum disorders (NMOSD) - revised recommendations of the Neuromyelitis Optica Study Group (NEMOS). Part II: Attack therapy and long-term management"
+  publisher: Journal of Neurology
+  url: "https://pubmed.ncbi.nlm.nih.gov/37676297/"
+  type: paper
+  lang: en
+  published: "2023-09-07"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: 衛生福利部食品藥物管理署
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證的適應症；查不到許可證的藥視為台灣未核准。"
+- key: champ
+  title: "Long-Term Ravulizumab Efficacy and Safety in AQP4 Antibody-Positive Neuromyelitis Optica Spectrum Disorder: Final CHAMPION-NMOSD Results"
+  publisher: 'Neurology: Neuroimmunology & Neuroinflammation'
+  url: "https://pubmed.ncbi.nlm.nih.gov/42441931/"
+  type: paper
+  lang: en
+  published: "2026-07-13"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: l-ens
+  title: "Enspryng（satralizumab）美國仿單"
+  publisher: 美國 FDA（openFDA）
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:ENSPRYNG"
+  type: regulator
+  lang: en
+  published: "2026-10-23"
+  accessed: "2026-12-25"
+- key: nhi-nmo
+  title: "藥品給付規定 8.2.14 Satralizumab、inebilizumab（健保署 2026-11-23 版）"
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: "https://nhi.hematology.tw/d/8.2.14"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: nhi-ecu
+  title: "藥品給付規定 8.2.10 Eculizumab、ravulizumab、crovalimab（健保署 2026-11-23 版）"
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: "https://nhi.hematology.tw/d/8.2.10"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: obin
+  title: "Obinutuzumab β for aquaporin-4-positive neuromyelitis optica spectrum disorder: a phase 3 randomized controlled trial"
+  publisher: Nature Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/42575985/"
+  type: paper
+  lang: en
+  published: "2026-08-10"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: cart
+  title: "CAR T cells as novel therapeutic strategy for multiple sclerosis and other neuroimmune disorders"
+  publisher: Journal of Neuroinflammation
+  url: "https://pubmed.ncbi.nlm.nih.gov/41470000/"
+  type: paper
+  lang: en
+  published: "2025-12-30"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-8
+  checkedBy: disease-checker-h
+  checkedOn: "2026-12-25"
+  notes: "逐句比對來源、許可證檔、健保條文與罕見疾病通報表；健保條件的「嚴重發作」改成條文寫的住院治療，rituximab 註明台灣沒有核准這個用途。"

@@ -1,0 +1,212 @@
+kind: disease
+nameZh: 伊波拉病毒感染
+nameEn: Ebola disease
+aliases:
+- 伊波拉出血熱
+- 伊波拉病毒病
+- 邦迪布焦病毒病
+group: infection
+depth: short
+codes:
+  icd10:
+  - A98.4
+oneLiner: 接觸病人血液或體液感染的嚴重病毒病，平均約一半的人死亡
+summary: 伊波拉是幾種近親病毒引起的急性重症，靠接觸病人或屍體的血液、體液傳染，過去各次疫情的致死率大多在 25% 到 90% 之間。2026 年剛果民主共和國爆發由邦迪布焦病毒引起的大疫情，世界衛生組織宣布為國際關注公共衛生緊急事件。現有的疫苗和抗體藥只核准用於另一種伊波拉病毒，對這次的病毒還在試驗。台灣至今沒有確定病例。
+mechanism:
+  text: 病毒進入身體後會影響很多器官。病人先是突然發高燒、全身無力，接著嘔吐、腹瀉，大量流失水分；肝臟和腎臟受損，血小板下降、凝血變差，嚴重時休克和多重器官衰竭。出血其實沒有一般想的那麼常見，多半在病程後期才出現。
+  src:
+  - cdc-intro
+  - who
+types:
+- name: 伊波拉病毒（薩伊型）
+  nameEn: Ebola virus
+  text: 過去最常造成大疫情的一種，2014 年起的西非疫情有 28,610 例。只有這一種有核准的疫苗和藥物。
+  src:
+  - cdc-intro
+  - who
+- name: 蘇丹病毒與邦迪布焦病毒
+  nameEn: Sudan virus and Bundibugyo virus
+  text: 也會造成大疫情，還沒有核准的疫苗或藥物。2026 年的疫情由邦迪布焦病毒引起。
+  src:
+  - cdc-intro
+  - who
+  - nov24
+causes:
+- text: 果蝠被認為是病毒的天然宿主。人接觸受感染的果蝠、猿猴等動物後得病，再經由血液、嘔吐物、糞便等體液傳給別人。照顧病人、處理遺體時最容易感染。
+  src:
+  - who
+  - cdc-intro
+- text: 病人出現症狀以前不會傳染，發病後傳染力會愈來愈強。康復者的精液中仍可能有病毒，也可能經由性行為傳染。
+  src:
+  - who
+  - cdc-intro
+signs:
+- text: 潛伏期 2 到 21 天。初期是突然發燒、疲倦、肌肉痛、頭痛、喉嚨痛，之後出現嘔吐、腹瀉、腹痛和皮疹。
+  src:
+  - who
+detection:
+- text: 早期很難和瘧疾、傷寒區分，要靠 RT-PCR 或抗原檢測確認。檢體的感染風險很高，要在高防護的實驗室處理。
+  src:
+  - who
+numbers:
+- label: 剛果民主共和國本次疫情確定病例
+  value: 11,613 例，5,678 人死亡
+  asOf: '2026-11-17'
+  src: nov24
+  basis: official
+  note: 致死率 48.9%。鄰近的烏干達累計 20 例，8 月 27 日宣布結束；肯亞 9 例、奈及利亞 1 例，都和境外移入有關
+- label: 台灣累計確定病例
+  value: 0 例
+  asOf: '2026-12-25'
+  src: nidss
+  basis: official
+treatments:
+- kind: supportive
+  title: 及早給予支持治療
+  text: 儘早補充水分、控制疼痛和其他症狀、治療合併的感染。不論哪一種伊波拉病毒，這都能提高存活機會。
+  src:
+  - who
+- kind: drug
+  title: 單株抗體
+  text: 只用於薩伊型。681 人的試驗中，28 天死亡率在 mAb114 組是 35.1%，REGN-EB3 組 33.5%，對照藥物 ZMapp 約 50%；全部只有 4 起嚴重不良事件可能和藥有關。兩種藥在台灣都查不到許可證。對邦迪布焦病毒，另一種抗體 MBP134 和抗病毒藥 remdesivir 正在剛果的試驗中評估。
+  src:
+  - palm
+  - who-nov
+  - tfda
+- kind: vaccine
+  title: 疫苗 Ervebo
+  text: 只核准預防薩伊型。幾內亞的試驗替病例周圍的人接種，立即接種的 2,119 人在 10 天後沒有人發病，延後接種的那組有 16 例；常見反應是頭痛、疲倦和肌肉痛，5,837 名接種者中有 2 起嚴重不良事件和疫苗有關，都已康復。世界衛生組織認為，它對邦迪布焦病毒有沒有用還不清楚，只能在研究中使用。台灣沒有這支疫苗的許可證。
+  src:
+  - guinea
+  - who-ervebo
+  - tfda
+taiwan:
+- text: 伊波拉病毒感染是第五類法定傳染病。因應這次疫情，台灣從 2026 年 6 月起管制疫區居民入境，對剛果民主共和國的措施延長到 2027 年 2 月 26 日。
+  src:
+  - nidss
+  - nov24
+  - may29
+research:
+- title: 專門對付邦迪布焦病毒的疫苗
+  stage: phase3
+  text: Tumaini 是二期接三期的試驗，在剛果民主共和國替病例的接觸者接種，看能不能預防發病，預計收 3,620 人。第一支測試的是 Ervebo；2026 年 11 月，專家建議再加入兩支專為這種病毒設計的疫苗，分別來自牛津大學（ChAdOx1）和莫德納（mRNA-1469）。世界衛生組織預計 2027 年初會有結果。
+  src:
+  - who-nov
+  - tumaini
+trials:
+  cond: Ebola OR Bundibugyo OR "Sudan virus"
+companies:
+- merck-msd
+- moderna
+related:
+- mpox
+- malaria
+- hantavirus
+- typhoid-cholera
+glossary:
+- vaccine
+- monoclonal-antibody
+- pcr
+- mrna
+- control-group
+sources:
+- key: cdc-intro
+  title: 疾病介紹（伊波拉病毒感染）
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Category/Page/xu0TsftFoC0jqv7jOA4jpw
+  type: government
+  lang: zh-TW
+  published: '2026-07-01'
+  accessed: '2026-12-25'
+- key: who
+  title: Ebola disease
+  publisher: 世界衛生組織（WHO）
+  url: https://www.who.int/news-room/fact-sheets/detail/ebola-disease
+  type: government
+  lang: en
+  published: '2025-04-24'
+  accessed: '2026-12-25'
+- key: nov24
+  title: 因應剛果民主共和國伊波拉疫情持續 再延長邊境暫行管制措施90天至116年2月26日
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Bulletin/Detail/OCxCVOizQZTsvryygPTnVw?typeid=9
+  type: government
+  lang: zh-TW
+  published: '2026-11-24'
+  accessed: '2026-12-25'
+- key: nidss
+  title: 傳染病統計資料查詢系統：伊波拉病毒感染
+  publisher: 衛生福利部疾病管制署
+  url: https://nidss.cdc.gov.tw/nndss/disease?id=0788
+  type: dataset
+  lang: zh-TW
+  published: '2026-12-25'
+  accessed: '2026-12-25'
+  note: 以「年」為單位查詢 2016 到 2026 年，2026 年資料截至 12 月 25 日。
+- key: palm
+  title: A Randomized, Controlled Trial of Ebola Virus Disease Therapeutics
+  publisher: The New England Journal of Medicine
+  url: https://pubmed.ncbi.nlm.nih.gov/31774950/
+  type: paper
+  lang: en
+  published: '2019-11-27'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: who-nov
+  title: Two new candidate vaccines to join Ebola trial as treatment research advances
+  publisher: 世界衛生組織（WHO）
+  url: https://www.who.int/news/item/04-11-2026-two-new-candidate-vaccines-to-join-ebola-trial-as-treatment-research-advances
+  type: government
+  lang: en
+  published: '2026-11-04'
+  accessed: '2026-12-25'
+- key: tfda
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: 查 ansuvimab、atoltivimab／maftivimab／odesivimab 與伊波拉疫苗，沒有許可證。
+- key: guinea
+  title: 'Efficacy and effectiveness of an rVSV-vectored vaccine in preventing Ebola virus disease: final results from the Guinea ring vaccination, open-label, cluster-randomised trial (Ebola Ça Suffit!)'
+  publisher: Lancet
+  url: https://pubmed.ncbi.nlm.nih.gov/28017403/
+  type: paper
+  lang: en
+  published: '2016-12-23'
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。
+- key: who-ervebo
+  title: WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreaks, 31 August 2026
+  publisher: 世界衛生組織（WHO）
+  url: https://www.who.int/publications/i/item/B09884
+  type: government
+  lang: en
+  published: '2026-09-01'
+  accessed: '2026-12-25'
+- key: may29
+  title: 因應伊波拉疫情持續升溫 自2026年6月2日零時起 除四類對象外 90天內暫停剛果民主共和國及烏干達居民入境
+  publisher: 衛生福利部疾病管制署
+  url: https://www.cdc.gov.tw/Bulletin/Detail/64WhLC3Lcr6B4QUo04UA6A?typeid=9
+  type: government
+  lang: zh-TW
+  published: '2026-05-29'
+  accessed: '2026-12-25'
+- key: tumaini
+  title: Study of Vaccines Against Bundibugyo Virus Disease in Contacts of Cases in the Democratic Republic of the Congo（NCT07842107）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT07842107
+  type: registry
+  lang: en
+  published: '2026-10-05'
+  accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-13
+  checkedBy: disease-checker-f
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、試驗登錄、食藥署許可證與疾管署統計系統；刪去來源沒有的傳播途徑說法，補上疫苗嚴重不良事件與試驗期別"

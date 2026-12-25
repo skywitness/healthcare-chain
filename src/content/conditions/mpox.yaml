@@ -1,0 +1,143 @@
+kind: disease
+nameZh: M 痘
+nameEn: Mpox
+aliases: [猴痘, Mpox, monkeypox]
+group: infection
+depth: short
+codes:
+  icd10: [B04]
+spot: m-head-skin
+oneLiner: 靠親密接觸傳播的病毒感染，會起疼痛的皮疹，有疫苗可預防
+summary: M 痘原名猴痘，和天花是同一類病毒，但通常較輕。主要靠皮膚接觸、性行為等親密接觸傳播，常見皮疹、發燒和淋巴結腫大，多數人 2 到 4 週會好。台灣 2026 年起，較容易在家庭內傳播的 Ib 型取代原本的 II 型成為主流。接種兩劑疫苗約有九成保護力。
+mechanism:
+  text: 病毒從皮膚傷口、黏膜或呼吸道進入身體，潛伏期最長 21 天。皮疹會從紅斑變成丘疹、水疱、膿疱，最後結痂脫落。出現症狀前 1 到 4 天就可能傳染給別人，直到所有痂皮脫落、長出新皮膚為止。
+  src: [who-mpox, cdc-mpox, cdc-mpox-dec]
+types:
+  - name: 第一分支（Ia、Ib）
+    nameEn: Clade I
+    text: 原本主要在中非流行。Ib 型是 2023 年底出現的新型別，比較容易在家庭內傳播，2025 年下半年起歐美和亞洲多國也出現本土病例。美國 CDC 2026 年估計，Ia 型致死率約 3%，Ib 型不到 0.5%。
+    src: [cdc-mpox, cdc-mpox-dec]
+  - name: 第二分支（IIa、IIb）
+    nameEn: Clade II
+    text: IIb 型造成 2022 年起的全球流行，美國 CDC 估計第二分支的致死率不到 0.1%。
+    src: [cdc-mpox]
+causes:
+  - text: 接觸病人的皮疹、體液或用過的衣物寢具，包括性行為、擁抱和親吻；也可能從動物傳給人，或由孕婦傳給胎兒。有多重性伴侶的人風險較高，但任何人密切接觸都可能感染。
+    src: [who-mpox, cdc-mpox]
+signs:
+  - text: 皮疹可能長在臉、手腳、生殖器或肛門周圍，常會痛，伴隨發燒、頭痛、肌肉痛和淋巴結腫大。兒童、孕婦和免疫力差的人容易變成重症。
+    src: [who-mpox, cdc-mpox]
+detection:
+  - text: 從皮疹採檢做 PCR。它容易和水痘、疱疹、梅毒混淆，也可能同時感染其他性傳染病，所以會一起檢查。
+    src: [who-mpox]
+numbers:
+  - label: 台灣 2026 年確定病例
+    value: 97 例
+    asOf: "2026-12-25"
+    src: nidss-mpox
+    basis: official
+    note: 本土 83 例、境外移入 14 例；2023 年最多，有 355 例，2025 年是 64 例
+  - label: 2026 年 5 月以後的病例中，屬於 Ib 型的比例
+    value: 89%
+    asOf: "2026-12-01"
+    src: cdc-mpox-dec
+    basis: official
+    note: 感染 Ib 型的病人近 8 成沒有打完兩劑疫苗
+treatments:
+  - kind: vaccine
+    title: 疫苗（JYNNEOS，MVA-BN）
+    text: 用減弱的痘苗病毒株製成，對兩個分支都有效。打完兩劑約有九成保護力，只打一劑約四到八成。
+    src: [cdc-mpox-dec, cdc-mpox]
+  - kind: supportive
+    title: 緩解症狀
+    text: 大多數人會在 2 到 4 週內好轉。照護重點是止痛、照顧皮膚、補充水分和營養，並預防傷口再被細菌感染。
+    src: [who-mpox, cdc-mpox]
+  - kind: drug
+    title: 抗病毒藥 tecovirimat
+    text: 台灣備有這種藥，給重症、嚴重免疫不全、幼童、孕婦和哺乳婦女等人使用。但兩項大型試驗都沒看到它讓病灶更快好（見下方研究），對嚴重免疫不全者的效果也還沒確定。
+    src: [cdc-mpox, stomp, palm007]
+taiwan:
+  - text: 第二類法定傳染病。公費疫苗對象包括近一年有風險性行為的人、曾得過性病的人，以及性接觸對象有這些情形的人。到 2026 年 11 月底，11.5 萬人打過至少一劑，其中 28% 還沒打第二劑。
+    src: [nidss-mpox, cdc-mpox-dec]
+research:
+  - title: tecovirimat 兩項試驗都沒有效果
+    stage: phase3
+    text: 剛果民主共和國的試驗有 597 人（第一分支），病灶癒合時間的中位數是 7 天，安慰劑組 8 天。2026 年發表的另一項試驗有 412 人（第二分支），第 29 天時痊癒的比例是 83%，安慰劑組 84%，疼痛也沒有比較輕。兩項試驗中，嚴重或重度不良事件的比例都和安慰劑組相近。
+    src: [palm007, stomp]
+  - title: mRNA 疫苗
+    stage: phase2
+    text: BioNTech 的 BNT166a 正在剛果民主共和國和南非做二期試驗，收 310 人，看安全性和抗體反應，預計 2027 年 6 月完成主要資料收集。
+    src: [bnt166]
+trials:
+  cond: 'mpox OR monkeypox'
+companies: [biontech]
+related: [syphilis, hiv, gonorrhea-chlamydia, chickenpox, herpes-simplex]
+glossary: [vaccine, placebo, pcr, mrna, phase-3]
+sources:
+  - key: who-mpox
+    title: "Mpox"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/mpox"
+    type: government
+    lang: en
+    published: "2024-08-26"
+    accessed: "2026-12-25"
+  - key: cdc-mpox
+    title: "M 痘：疾病介紹"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/1JrNfd_tlDgp64-m4BrcyA"
+    type: government
+    lang: zh-TW
+    published: "2026-05-18"
+    accessed: "2026-12-25"
+  - key: cdc-mpox-dec
+    title: "國內M痘Ib病毒株病例持續增加 11月新增確診19例 呼籲具不安全性行為者儘速完成接種2劑疫苗 保護自己和身邊的人"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/dmFV0XO6hWSZITOoWb_6uQ?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2026-12-02"
+    accessed: "2026-12-25"
+  - key: nidss-mpox
+    title: "傳染病統計資料查詢系統：M 痘確定病例"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://nidss.cdc.gov.tw/nndss/disease?id=MPXV"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-25"
+    accessed: "2026-12-25"
+    note: "查詢條件：全國、按年、2015–2026 年；當年數字會再更新"
+  - key: stomp
+    title: "Tecovirimat for the Treatment of Mpox"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41740032/"
+    type: paper
+    lang: en
+    published: "2026-02-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: palm007
+    title: "Tecovirimat for Clade I MPXV Infection in the Democratic Republic of Congo"
+    publisher: "New England Journal of Medicine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40239067/"
+    type: paper
+    lang: en
+    published: "2025-04-17"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: bnt166
+    title: "A Randomized Clinical Trial Investigating the Safety, Reactogenicity, and Immunogenicity After Immunization With an mRNA-based Mpox Vaccine Candidate in Africa（NCT07379580）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07379580"
+    type: registry
+    lang: en
+    published: "2026-08-11"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-12
+  checkedBy: disease-checker-f
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源與試驗登錄，並以疾管署統計系統核對病例數；更新 Ib 型的分布與致死率、補充抗病毒藥的限制"

@@ -1,0 +1,368 @@
+kind: disease
+nameZh: 肌萎縮性脊髓側索硬化症（漸凍症）
+nameEn: Amyotrophic lateral sclerosis (ALS)
+aliases: [漸凍症, 漸凍人症, 肌萎縮性側索硬化症, ALS, 運動神經元疾病]
+group: brain-nerve
+depth: full
+codes:
+  icd10: [G12.21]
+spot: m-full-nerves
+picture: spine
+oneLiner: "指揮肌肉的神經細胞逐漸死亡，全身肌肉一步步失去力量"
+summary: "漸凍症是控制肌肉的運動神經元慢慢死去的疾病。無力通常從一隻手、一隻腳或說話吞嚥開始，再擴散到全身，最後影響呼吸。多數病人的思考和感覺大致保留。目前沒有治癒的方法，藥物只能稍微延緩，呼吸、營養和溝通的照護同樣重要。帶有 SOD1 基因突變的少數病人，已經有針對病因的藥，2025 年底在台灣取得許可證。"
+mechanism:
+  text: "大腦要動一條肌肉，得靠兩段運動神經元接力：第一段從大腦到脊髓，第二段從脊髓到肌肉。漸凍症會讓這兩段都退化。肌肉收不到命令，就會無力、不自主跳動，然後萎縮。細胞為什麼死亡還不完全清楚，可能和蛋白質沒辦法正常回收、基因調控出錯，以及周圍的支持細胞和發炎有關。"
+  src: [ninds, jama]
+types:
+- name: 肢體先發型
+  nameEn: Limb onset
+  text: "約 65% 的病人從手或腳開始，例如手變笨、垂足或容易絆倒，通常不痛。"
+  src: [jama]
+- name: 延髓先發型
+  nameEn: Bulbar onset
+  text: "約 20% 到 25% 從說話含糊或吞嚥困難開始。"
+  src: [jama]
+- name: 家族性
+  nameEn: Familial ALS
+  text: "約 10% 到 15% 的病人有家族史，多半找得到基因原因。其餘沒有家族史的稱為散發性，但其中也有人帶有基因突變。"
+  src: [ninds, jama, tw-gene]
+causes:
+- text: "大多數病人找不到明確的原因。發病多在 55 到 75 歲，男性稍多。"
+  src: [ninds]
+- text: "已知 60 多個基因和漸凍症有關，多半只要父母一方傳來就可能發病，但帶有突變不一定會發病。"
+  src: [jama, tdp]
+- text: "台灣的基因分布和歐美不同。歐美最常見的是 C9orf72；台灣早期一項 161 人的研究中，約兩成找得到突變，最常見的是 SOD1，占 7.5%。"
+  src: [jama, tw-gene]
+signs:
+- text: "早期常見一隻手或腳無力、肌肉跳動或抽筋、說話帶鼻音、咀嚼吞嚥變困難。"
+  src: [ninds]
+- text: "之後無力擴散到全身，可能流口水、體重減輕、不自主地哭或笑，最後連呼吸也需要幫助。"
+  src: [ninds]
+- text: "部分病人會出現語言或判斷力的變化，少數同時有額顳葉失智症。"
+  src: [ninds]
+detection:
+- text: "沒有單一檢查能確診。神經科醫師會反覆評估肌力和反射，看無力有沒有擴散，同時排除其他可以治療的疾病。"
+  src: [ninds]
+- text: "肌電圖和神經傳導檢查能看出肌肉是不是失去神經支配。磁振造影、抽血和腦脊髓液檢查主要用來排除別的原因。"
+  src: [ninds]
+- text: "基因檢測現在會影響治療，因為 tofersen 只適合有 SOD1 突變的人。"
+  src: [tfda, tofrev]
+numbers:
+- label: "台灣累計通報的罕病個案"
+  value: "2,381 人"
+  asOf: "2026-10"
+  src: rare
+  basis: official
+  note: "國健署罕見疾病通報，其中 1,724 人已過世（統計到 2026 年 6 月）。"
+- label: "台灣每年新發生的比例"
+  value: "每 10 萬人 0.51 人"
+  asOf: "2006"
+  src: tw-epi
+  basis: study
+  note: "15 歲以上，健保資料庫。男性是女性的 1.67 倍。"
+- label: "台灣病人診斷後第一年的死亡比例"
+  value: "16%"
+  asOf: "2008"
+  src: tw-surv
+  basis: study
+  note: "1999 到 2008 年的 1,149 名病人。"
+- label: "診斷後的平均存活時間"
+  value: "3 到 5 年"
+  asOf: "2026"
+  src: jama
+  basis: study
+  note: "美國的回顧。約十分之一的人能活 10 年以上（NINDS）。"
+care:
+- when: 剛確診
+  text: "通常會用 riluzole，並考慮基因檢測。由神經科、復健、營養、呼吸治療和社工一起照顧的病人，存活時間比一般照護長約 4 到 7 個月，生活品質也較好。"
+  src: [jama, ninds]
+- when: 吃東西變困難
+  text: "先調整食物的質地和熱量，避免嗆咳與體重下降。無法安全進食時，可以討論放置胃造口。"
+  src: [ninds]
+- when: 呼吸變弱
+  text: "先在夜間戴面罩式的非侵入性呼吸器，之後時間可能越來越長，並用咳痰機幫忙清痰。病程再往下走，有些人會需要氣切和人工呼吸器。"
+  src: [ninds]
+- when: 說話變困難
+  text: "可以早一點錄下自己的聲音備用。之後能用眼睛控制的電腦打字、說話和上網。"
+  src: [ninds]
+treatments:
+- kind: drug
+  title: riluzole
+  text: "減少會過度刺激神經的麩胺酸。整合四項試驗、約 1,500 人的分析發現，活過一年的機會，用藥組為 58%，安慰劑組 49%，存活中位數約多兩到三個月。它不會讓肌力恢復，也可能讓肝指數上升。"
+  src: [ninds, riluzole]
+- kind: drug
+  title: edaravone
+  text: "清除自由基的藥，早期試驗在部分病人身上減慢了功能退化，美國因此核准。但 2026 年發表的 ADORE 試驗收了 302 名條件較寬的病人，用藥 48 週後，退步的分數和安慰劑沒有差別。台灣只有原料藥的許可證，沒有製劑。"
+  src: [ninds, adore, tfda]
+- kind: gene
+  title: tofersen
+  text: "打進脊椎腔的反義寡核苷酸，讓 SOD1 蛋白做得少，只用於有 SOD1 突變的成人。108 人的三期試驗中，28 週時的功能分數和安慰劑沒有顯著差別，但血液裡的神經損傷指標明顯下降，美國據此加速核准。少數人出現脊髓或神經根發炎，或顱內壓升高。"
+  drugs: [tofersen]
+  src: [label-tof, fda-tof]
+- kind: device
+  title: 呼吸與咳痰輔助
+  text: "面罩式呼吸器能減輕呼吸不順的不適，咳痰機幫忙清掉咳不出來的痰。台灣 1,149 名病人的研究中，使用氣切和 riluzole 的人存活較久，但這是觀察結果，不能證明因果。"
+  src: [ninds, tw-surv]
+- kind: supportive
+  title: 症狀與復健治療
+  text: "抽筋、僵硬、流口水、疼痛、情緒失控地哭笑，都有藥物可以處理。適度的伸展和低強度運動能維持關節活動，輔具能減少跌倒。"
+  src: [ninds]
+taiwan:
+- text: "漸凍症是公告的罕見疾病。健保給付 riluzole，要由兩位神經科專科醫師診斷，而且還沒有氣切或使用人工呼吸器；裝了鼻胃管或胃造口的人不給付錠劑，另有口服液劑型。"
+  src: [rare, nhi-ril]
+- text: "tofersen 在 2025 年 12 月取得台灣罕見疾病用藥許可證。2026 年 11 月版的健保給付規定還沒有列出這個藥。"
+  src: [tfda, nhi-ch1]
+research:
+- title: 在發病之前就開始治療
+  stage: phase3
+  text: "研究人員認為越早治療越有機會。ATLAS 試驗找帶有 SOD1 突變、但還沒有症狀的人，血液指標一上升就用 tofersen 或安慰劑，看能不能延後發病。158 人已經加入，預計 2028 年完成主要評估。"
+  src: [atlas, atlas-d]
+- title: 針對 FUS 突變的藥
+  stage: phase3
+  text: "FUS 突變的病人發病較早。ulefnersen 用類似 tofersen 的方法減少 FUS 蛋白，三期試驗收了 89 人，台灣也有試驗點，主要評估在 2026 年 6 月完成，登錄資料裡還沒有結果。台灣 650 名病人的研究發現，FUS 突變占 1.7%，平均 40 歲發病。"
+  src: [fusion, fus-tw]
+- title: 效果更持久的 RNA 藥
+  stage: phase1
+  text: "RAG-17 是另一種壓低 SOD1 的藥，用小干擾 RNA 製成。第一次人體試驗只有 6 人，腦脊髓液中的 SOD1 蛋白下降 56% 到 69%，沒有嚴重不良事件，但有 2 人出現肌肉顫抖。人數太少，也沒有對照組，還不能說病人因此受益。"
+  src: [rag17]
+- title: 用腦機介面說話
+  stage: phase1
+  text: "把電極植入大腦，讀出病人想說的話。2026 年的報告中，一名說話困難的漸凍症病人在家自己使用將近兩年、超過 3,800 小時，平均每分鐘 56 個字，並維持全職工作。這只是一個人的結果，仍要動腦部手術，還不是一般能用的醫療器材。"
+  src: [bci]
+- title: 近年失敗的試驗
+  stage: phase2
+  text: "HIMALAYA 試驗收了 305 人，想用 RIPK1 抑制劑減慢惡化，24 週後和安慰劑沒有差別，因副作用停藥的人反而較多，最常見的是肝指數上升。擋補體的 pegcetacoplan 也沒有效果。複方藥 Relyvrio 曾因小型試驗在美國核准，後來的大型試驗失敗，2024 年下架。"
+  src: [himalaya, meridian, ninds]
+genes:
+- symbol: SOD1
+  text: "突變會做出有毒的蛋白質。在台灣是最常見的致病基因之一，也已經有專屬的藥物。"
+  src: [tw-gene, tofrev]
+- symbol: C9orf72
+  text: "一小段 DNA 重複太多次造成。美國的回顧說，家族性病人約四成和它有關；它也會造成額顳葉失智症。"
+  src: [jama, ftd]
+- symbol: TARDBP
+  text: "做出 TDP-43 蛋白。台灣 650 名病人中有 17 人帶有突變，有些變化可能來自共同的祖先。"
+  src: [tdp]
+- symbol: FUS
+  text: "突變者發病年齡較輕，較常從說話和吞嚥開始。"
+  src: [fus-tw]
+trials:
+  cond: 'AREA[Condition]("amyotrophic lateral sclerosis" OR "motor neuron disease")'
+companies: [biogen, ionis]
+related: [frontotemporal-dementia, multiple-sclerosis, spinal-cord-injury, charcot-marie-tooth, myasthenia-gravis]
+glossary: [antisense-oligonucleotide, sirna, accelerated-approval, biomarker, placebo, mutation, orphan-drug, nhi-taiwan]
+sources:
+- key: ninds
+  title: "Amyotrophic Lateral Sclerosis (ALS)"
+  publisher: "美國國家神經疾病與中風研究所（NINDS）"
+  url: "https://www.ninds.nih.gov/health-information/disorders/amyotrophic-lateral-sclerosis-als"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: jama
+  title: "Amyotrophic Lateral Sclerosis: A Review"
+  publisher: "JAMA"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42113599/"
+  type: paper
+  lang: en
+  published: "2026"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-gene
+  title: "Extensive molecular genetic survey of Taiwanese patients with amyotrophic lateral sclerosis"
+  publisher: "Neurobiology of aging"
+  url: "https://pubmed.ncbi.nlm.nih.gov/24908169/"
+  type: paper
+  lang: en
+  published: "2014-05-11"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tdp
+  title: "TARDBP variants in Taiwanese ALS patients: Genetic spectrum, clinical features, and founder effects"
+  publisher: "Journal of the neurological sciences"
+  url: "https://pubmed.ncbi.nlm.nih.gov/40373480/"
+  type: paper
+  lang: en
+  published: "2025-05-10"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: fus-tw
+  title: "FUS-associated ALS in Taiwan: genetic spectrum, clinical features, and a founder haplotype of p.H517D"
+  publisher: "Journal of neurology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42268433/"
+  type: paper
+  lang: en
+  published: "2026-06-10"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: rare
+  title: "115 年 10 月罕見疾病通報個案統計表"
+  publisher: "衛生福利部國民健康署"
+  url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531"
+  type: government
+  lang: zh-TW
+  published: "2026-11-30"
+  accessed: "2026-12-25"
+  note: "個案數至 2026-10-31，死亡數至 2026-06-30。"
+- key: tw-epi
+  title: "Incidence, prevalence, and medical expenditures of classical amyotrophic lateral sclerosis in Taiwan, 1999-2008"
+  publisher: "Journal of the Formosan Medical Association = Taiwan yi zhi"
+  url: "https://pubmed.ncbi.nlm.nih.gov/26154753/"
+  type: paper
+  lang: en
+  published: "2013-03-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tw-surv
+  title: "Riluzole and prognostic factors in amyotrophic lateral sclerosis long-term and short-term survival: a population-based study of 1149 cases in Taiwan"
+  publisher: "Journal of epidemiology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/23117224/"
+  type: paper
+  lang: en
+  published: "2012-10-27"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: riluzole
+  title: "Riluzole for amyotrophic lateral sclerosis (ALS)/motor neuron disease (MND)"
+  publisher: "The Cochrane database of systematic reviews"
+  url: "https://pubmed.ncbi.nlm.nih.gov/22419278/"
+  type: paper
+  lang: en
+  published: "2012-03-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: adore
+  title: "Safety and efficacy of daily oral edaravone (FNP122) in patients with amyotrophic lateral sclerosis (ADORE): a multicentre, double-blind, phase 3, randomised controlled trial"
+  publisher: "The Lancet. Neurology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/43051186/"
+  type: paper
+  lang: en
+  published: "2026"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tofrev
+  title: "Tofersen in SOD1-associated amyotrophic lateral sclerosis: From molecular mechanisms to regulatory milestones"
+  publisher: "European journal of pharmaceutical sciences"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42173382/"
+  type: paper
+  lang: en
+  published: "2026-05-21"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: label-tof
+  title: "openFDA：Qalsody 美國仿單"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22QALSODY%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2026-10-23"
+  accessed: "2026-12-25"
+- key: fda-tof
+  title: "openFDA：Qalsody 核准紀錄（NDA215887）"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA215887%22&limit=1"
+  type: regulator
+  lang: en
+  published: "2023-04-25"
+  accessed: "2026-12-25"
+- key: nhi-ril
+  title: "藥品給付規定 1.6.1 Riluzole（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/1.6.1"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: nhi-ch1
+  title: "藥品給付規定第 1 節 神經系統藥物目錄（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/ch/1"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: atlas
+  title: "Study to Learn If Tofersen (BIIB067) Can Delay ALS Symptoms in Adults With a SOD1 Gene Mutation Who Have Not Yet Developed ALS Symptoms（NCT04856982）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT04856982"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: atlas-d
+  title: "Design of a Randomized, Placebo-Controlled, Phase 3 Trial of Tofersen Initiated in Clinically Presymptomatic SOD1 Variant Carriers: the ATLAS Study"
+  publisher: "Neurotherapeutics"
+  url: "https://pubmed.ncbi.nlm.nih.gov/35585374/"
+  type: paper
+  lang: en
+  published: "2022-05-18"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: fusion
+  title: "A Study of ION363 (Ulefnersen) in ALS Participants With Fused in Sarcoma Mutations (FUS-ALS)（NCT04768972）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT04768972"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: rag17
+  title: "Oligonucleotide-siRNA conjugate for SOD1 amyotrophic lateral sclerosis: a phase 1 trial"
+  publisher: "Nature medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42458007/"
+  type: paper
+  lang: en
+  published: "2026-07-15"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: bci
+  title: "Long-term independent use of an intracortical brain-computer interface for speech and cursor control"
+  publisher: "Nature medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42297978/"
+  type: paper
+  lang: en
+  published: "2026-06-15"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: himalaya
+  title: "Safety, tolerability, and efficacy of RIPK1 inhibitor, SAR443820, in amyotrophic lateral sclerosis (HIMALAYA): a multicentre, randomised, double-blind, placebo-controlled, phase 2 trial"
+  publisher: "The Lancet. Neurology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42716044/"
+  type: paper
+  lang: en
+  published: "2026"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: meridian
+  title: "Efficacy and safety of pegcetacoplan, a complement C3 inhibitor, in adults with amyotrophic lateral sclerosis (MERIDIAN): a randomised, double-blind, placebo-controlled phase 2 clinical trial"
+  publisher: "Amyotrophic lateral sclerosis & frontotemporal degeneration"
+  url: "https://pubmed.ncbi.nlm.nih.gov/43183117/"
+  type: paper
+  lang: en
+  published: "2026-12-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: ftd
+  title: "C9orf72 gene"
+  publisher: "MedlinePlus Genetics"
+  url: "https://medlineplus.gov/genetics/gene/c9orf72/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證與適應症；查不到有效許可證的藥視為台灣未核准。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-10
+  checkedBy: disease-checker-e
+  checkedOn: '2026-12-25'
+  notes: 逐句核對來源、國健署罕病統計表、試驗登錄與許可證；改正 riluzole 健保條件、HIMALAYA 停藥原因與 C9orf72 比例的說法

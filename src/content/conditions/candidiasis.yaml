@@ -1,0 +1,155 @@
+kind: disease
+nameZh: 念珠菌感染
+nameEn: Candidiasis
+aliases: [念珠菌症, 鵝口瘡, 陰道念珠菌感染]
+group: infection
+depth: short
+codes:
+  icd10: [B37]
+spot: m-head-mouth
+picture: mouth-throat
+oneLiner: 身上本來就有的酵母菌長太多，常見於口腔、陰道和皮膚皺摺
+summary: 念珠菌是一種酵母菌，平常少量住在口腔、腸道、陰道和皮膚上，不會造成問題。吃抗生素、血糖偏高或免疫力下降時，它可能長得太多，引起鵝口瘡、陰道搔癢或皮膚紅疹，這些多半不嚴重。真正危險的是住院重症病人的血液感染，近年又出現對多種藥有抗藥性的耳念珠菌。
+mechanism:
+  text: 身體的免疫力和其他好菌，平常會互相制衡，不讓念珠菌長太多。這個平衡被打破後，念珠菌大量繁殖，侵犯黏膜或皮膚表面。如果進入血液，可能擴散到全身器官。
+  src: [ml-vag, ml-thrush]
+types:
+  - name: 黏膜與皮膚感染
+    text: 包括口腔的鵝口瘡、陰道感染、尿布疹，以及腋下、鼠蹊、乳房下方的皮膚感染。健康的人也會得。
+    src: [cand-guide, ml-skin]
+  - name: 侵襲性感染
+    nameEn: Invasive candidiasis
+    text: 念珠菌進入血液或內臟，主要發生在免疫力很差或重症住院的病人，死亡率高。
+    src: [cand-guide, fosma-design]
+causes:
+  - text: 常見誘因是使用抗生素、類固醇（包括部分氣喘吸入劑）、化療或免疫抑制藥，以及糖尿病、肥胖和愛滋病毒感染。陰道念珠菌感染不是性傳染病。
+    src: [ml-thrush, ml-skin, ml-vag]
+signs:
+  - text: 鵝口瘡是口腔和舌頭上的白色斑塊；陰道感染會搔癢、灼熱，分泌物變多，可能像乳酪塊；皮膚感染則是皺摺處又紅又癢。
+    src: [ml-thrush, ml-vag, ml-skin]
+detection:
+  - text: 多半看外觀，再刮一點檢體在顯微鏡下確認。常復發時會檢查有沒有糖尿病等原因。
+    src: [ml-thrush, ml-vag, ml-skin]
+treatments:
+  - kind: drug
+    title: 外用或口服抗黴菌藥
+    text: 皮膚和陰道感染多用藥膏、陰道錠或口服 fluconazole，鵝口瘡可用含漱液或口服藥。同時控制血糖、保持皮膚乾爽，比較不容易復發。
+    src: [ml-vag, ml-thrush, ml-skin, tfda]
+  - kind: drug
+    title: 血液感染：棘白菌素類注射藥
+    text: 這類藥破壞黴菌的細胞壁。台灣核准 caspofungin、micafungin 和 anidulafungin。美國另外核准 rezafungin，限用在很少或沒有其他選擇的人；199 人的三期試驗中，30 天內死亡的比例和 caspofungin 相近（24% 對 21%），嚴重不良事件也相近（56% 對 53%）。台灣未核准 rezafungin。
+    src: [tfda, reza, l-rezzayo]
+taiwan:
+  - text: 台灣 2018 年首次從傷口驗出耳念珠菌，2022 年發表第一例血液感染，患者曾在越南住院兩個月。這兩株對三類常用抗黴菌藥都還敏感。
+    src: [tw-auris]
+  - text: 台灣果園的研究發現，環境中的 59 株熱帶念珠菌有 11 株（18.6%）對 fluconazole 抗藥，其中多數和造成人類血液感染的抗藥型別相同。研究者懷疑和農業使用同類殺菌劑有關。
+    src: [tw-orchard]
+research:
+  - title: 作用方式全新的 fosmanogepix
+    stage: phase3
+    text: 它阻斷黴菌製造細胞壁所需的一個步驟，對難治的菌株也有活性。三期試驗預計收 450 名念珠菌血液或內臟感染者，和 caspofungin 比較 30 天存活率，台灣也有試驗點，預計 2028 年初完成主要資料收集。
+    src: [fosma, fosma-design]
+trials:
+  cond: candidiasis
+companies: [merck-msd, pfizer]
+related: [vaginitis, sepsis, type-2-diabetes, hiv, tinea, antibiotic-resistance]
+glossary: [phase-3, side-effect]
+sources:
+  - key: ml-vag
+    title: "Vaginal yeast infection"
+    publisher: "MedlinePlus（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/ency/article/001511.htm"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ml-thrush
+    title: "Thrush - children and adults"
+    publisher: "MedlinePlus（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/ency/article/000626.htm"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: cand-guide
+    title: "Global guideline for the diagnosis and management of candidiasis: an initiative of the ECMM in cooperation with ISHAM and ASM"
+    publisher: "The Lancet Infectious Diseases"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39956121/"
+    type: paper
+    lang: en
+    published: "2025-02-13"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: ml-skin
+    title: "Candida infection of the skin"
+    publisher: "MedlinePlus（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/ency/article/000880.htm"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: fosma-design
+    title: "A phase 3 double-blind study evaluating the efficacy and safety of fosmanogepix versus caspofungin followed by fluconazole in patients with invasive candidiasis and candidemia"
+    publisher: "Medical Mycology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/43123010/"
+    type: paper
+    lang: en
+    published: "2026-11-26"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: reza
+    title: "Rezafungin versus caspofungin for treatment of candidaemia and invasive candidiasis (ReSTORE): a multicentre, double-blind, double-dummy, randomised phase 3 trial"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36442484/"
+    type: paper
+    lang: en
+    published: "2022-11-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: l-rezzayo
+    title: "REZZAYO（rezafungin）藥品標示"
+    publisher: "openFDA（美國 FDA 藥品標示）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22REZZAYO%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-07-01"
+    accessed: "2026-12-25"
+  - key: tw-auris
+    title: "The first invasive Candida auris infection in Taiwan"
+    publisher: "Emerging Microbes & Infections"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35811508/"
+    type: paper
+    lang: en
+    published: "2022-12"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tw-orchard
+    title: "Detection in Orchards of Predominant Azole-Resistant Candida tropicalis Genotype Causing Human Candidemia, Taiwan"
+    publisher: "Emerging Infectious Diseases"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39447155/"
+    type: paper
+    lang: en
+    published: "2024-11"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: fosma
+    title: "A Phase 3 Efficacy and Safety Study of Fosmanogepix for the Treatment of Adult Participants With Candidemia and/or Invasive Candidiasis（NCT05421858）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05421858"
+    type: registry
+    lang: en
+    published: "2026-11-19"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-12
+  checkedBy: disease-checker-f
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、食藥署許可證與試驗登錄；補上 rezafungin 的嚴重不良事件比例、果園研究的樣本數，修正抗藥菌株說法"

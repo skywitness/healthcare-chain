@@ -1,0 +1,416 @@
+kind: disease
+nameZh: 癲癇
+nameEn: Epilepsy
+aliases: [羊癲瘋, 癲癇症]
+group: brain-nerve
+depth: full
+codes:
+  icd10: [G40]
+spot: m-head-brain
+picture: brain
+oneLiner: "腦細胞突然一起放電，造成反覆發作的腦部疾病"
+summary: "癲癇是腦部神經細胞反覆異常放電的疾病，可能全身抽搐，也可能只是發呆幾秒。發作一次不等於癲癇，通常要有兩次以上沒有誘因的發作才會診斷。世界衛生組織估計，只要好好診斷和用藥，最多七成的人可以不再發作。剩下對藥物無效的人，可以評估手術、神經刺激器或特殊飲食；調節基因的藥和移植細胞的治療也進入後期試驗。"
+mechanism:
+  text: "腦細胞靠電訊號溝通，平常有些訊號負責興奮，有些負責煞車。癲癇發作時，煞車不夠或興奮過頭，一大群細胞同時放電。放電從哪裡開始，就先影響那裡管的動作、感覺或意識；如果傳到整個大腦，人就會失去意識、全身抽搐。離子通道基因的變化、腦部疤痕或腫瘤都可能造成這種失衡。"
+  src: [ninds]
+types:
+- name: 局部發作
+  nameEn: Focal seizures
+  text: "從大腦的一小塊開始，約六成病人屬於這類。可能是一隻手抽動、聞到怪味、似曾相識的感覺，或眼神呆滯、重複咂嘴。"
+  src: [ninds]
+- name: 全身發作
+  nameEn: Generalized seizures
+  text: "兩側大腦很快一起放電。最為人所知的是全身僵直、抽搐並失去意識；另一種叫失神發作，只是突然發呆。"
+  src: [ninds]
+- name: 兒童癲癇症候群
+  nameEn: Childhood epilepsy syndromes
+  text: "種類很多，有些到青春期會自己停止，有些會持續一輩子。最嚴重的一群會同時影響發展，例如 Dravet 症候群和 Lennox-Gastaut 症候群。"
+  src: [ninds]
+causes:
+- text: "約一半的病人找不到原因。"
+  src: [who, ninds]
+- text: "腦部受過傷是常見的原因：出生時缺氧、頭部外傷、中風、腦炎或腦膜炎，以及腦瘤。世界衛生組織估計，約四分之一的癲癇可以預防，例如減少跌倒和交通事故、控制血壓。"
+  src: [who]
+- text: "遺傳影響很大的一群人，可能是父母傳來，也可能是自己新出現的基因變化。父母有癲癇的孩子，一生得病的機會約 5%，一般人約 1%。"
+  src: [ninds]
+- text: "睡眠不足、壓力、喝酒或突然戒酒、沒吃飯、閃爍的光，會讓已經有癲癇的人更容易發作。它們是誘因，不是病因。"
+  src: [ninds]
+signs:
+- text: "發作的樣子每個人不同，但同一個人往往每次都差不多。常見的有突然發呆、叫不醒、手腳抽動、全身僵硬、跌倒，或短暫聞到、看到不存在的東西。"
+  src: [ninds, who]
+- text: "發作後可能疲倦、頭痛、混亂，少數人半邊身體暫時無力，30 分鐘到 36 小時內恢復。這種無力看起來很像中風，要立刻就醫分辨。"
+  src: [ninds]
+- text: "一次發作超過 5 分鐘，或兩次發作之間沒有完全清醒過來，叫癲癇重積狀態，可能危及生命，需要立即送醫。"
+  src: [ninds]
+detection:
+- text: "最重要的是發作經過。病人自己常不記得，目擊者的描述或手機影片很有幫助。醫師也要排除昏倒、心律不整、低血糖等看起來像癲癇的狀況。"
+  src: [ninds, mlp]
+- text: "腦波圖記錄大腦的電活動，必要時會住院一邊錄影一邊記錄。磁振造影用來找疤痕、腫瘤或發育異常。"
+  src: [ninds]
+- text: "考慮手術的人還會做正子攝影、腦磁圖，或在腦中放入細電極，找出放電的起點。幼兒期發病或有家族史的人，可能會做基因檢查。"
+  src: [ninds]
+numbers:
+- label: "台灣的癲癇盛行率"
+  value: "每千人 6.86 人"
+  asOf: "2015"
+  src: tw-epi
+  basis: study
+  note: "健保資料庫，經年齡和性別標準化。2007 年是 6.94 人。"
+- label: "台灣每年新診斷的比例"
+  value: "每千人 0.54 人"
+  asOf: "2015"
+  src: tw-epi
+  basis: study
+  note: "2007 年是 0.72 人，九年間下降；20 歲以下沒有明顯變化。"
+- label: "全球病人數"
+  value: "約 5,000 萬人"
+  asOf: "2024"
+  src: who
+  basis: official
+  note: "將近八成住在中低收入國家。"
+- label: "癲癇猝死（SUDEP）的風險"
+  value: "成人每年約千分之一"
+  asOf: "2017"
+  src: sudep
+  basis: study
+  note: "兒童每年約 4,500 分之一。最主要的風險因子是全身僵直抽搐發作，次數越多風險越高。"
+care:
+- when: 旁人看到大發作時
+  text: "讓他側躺，頭下墊軟的東西，移開附近的硬物，陪到清醒為止。不要壓住他，也不要把任何東西塞進嘴裡。第一次發作、超過 5 分鐘，或停止後叫不醒，就撥 119。"
+  src: [mlp, ninds]
+- when: 第一次發作
+  text: "先找有沒有可以處理的原因，例如血糖、鈉離子異常或感染。多數單次發作之後不會再發；如果腦部有病灶或再發的風險高，才會提早用藥。"
+  src: [ninds]
+- when: 確診之後
+  text: "先從一種抗癲癇藥開始，依發作類型、年齡、其他疾病和懷孕計畫挑選。台灣 2015 年最常用的第一線藥是 valproate。突然停藥可能引發重積狀態，要由醫師安排。"
+  src: [ninds, tw-epi]
+- when: 兩種藥都無效
+  text: "這時應評估手術。116 名藥物無效的兒童青少年隨機分組，一年後完全沒有發作的人，手術組有 77%，只用藥的有 7%。手術組約三分之一有嚴重不良事件，包括手術後預期會出現的半身無力。"
+  src: [ninds, peds-surg]
+- when: 準備懷孕
+  text: "多數病人可以順利懷孕，但有些藥會增加胎兒畸形或影響發展。美國神經學會 2024 年的指引建議懷孕前就檢討用藥，盡量避開 valproate，同時也要避免懷孕中大發作。"
+  src: [ninds, preg]
+treatments:
+- kind: drug
+  title: 抗癲癇藥
+  text: "超過 40 種，多半是讓神經細胞不容易放電，或加強煞車的訊號。多數人用一種就能控制。常見副作用是疲倦、頭暈。levetiracetam、lamotrigine、lacosamide、brivaracetam 等在台灣都有許可證；美國在 2019 年核准的 cenobamate 台灣還沒有。"
+  src: [ninds, tfda, fda-ceno]
+- kind: drug
+  title: 罕見兒童癲癇的專用藥
+  text: "大麻二酚口服液（Epidyolex）用於 Dravet 症候群和結節性硬化症，stiripentol 用於 Dravet 症候群，都是加在原本的藥上。fenfluramine 在 2026 年 5 月取得台灣許可證，用於兩歲以上的 Dravet 症候群。"
+  src: [tfda]
+- kind: surgery
+  title: 切除或燒灼病灶
+  text: "放電只來自一個地方、而且切掉不會影響重要功能時，可以手術，最常見的做法是切除放電起點的那塊腦組織。也有用雷射從小孔加熱病灶的做法。手術可能影響記憶、語言或行動，術後通常還要繼續用藥一段時間。"
+  src: [ninds]
+- kind: device
+  title: 迷走神經刺激器
+  text: "把刺激器放在胸前皮下，用導線連到脖子的迷走神經，定時送出微弱電流，目標是減少發作次數。台灣有許可證。"
+  src: [ninds, tfda-dev]
+- kind: device
+  title: 腦內刺激器
+  text: "反應式刺激器偵測到異常放電才出手，美國上市後研究的 324 人裝置三年後，發作次數的中位數減少 82%，但沒有對照組。深層腦部刺激則定時刺激視丘。台灣的許可證資料裡查不到反應式刺激器。"
+  src: [rns, neuromod, tfda-dev]
+- kind: lifestyle
+  title: 生酮飲食
+  text: "高脂肪、極低醣的飲食，讓身體改燒脂肪。對某些藥物無效的兒童癲癇有幫助，但很難長期維持，也可能造成腎結石或營養不足，要由醫師和營養師一起監測。"
+  src: [ninds]
+taiwan:
+- text: "第一次使用 carbamazepine 前要驗 HLA-B*1502 基因，健保從 2010 年起給付。約 7.7% 的台灣受檢者帶有它，用藥後容易發生傷害皮膚和黏膜的嚴重過敏（史蒂文斯－強生症候群）。4,877 人的研究裡，驗出沒有這個基因才用藥的人，沒有人發生這種反應；依過去的發生率估計，本來約有 10 人。"
+  src: [hla, hla-nhi, nhi-cbz]
+- text: "健保給付大麻二酚和 stiripentol，但要先經國健署認定為罕見疾病，而且用了其他藥仍控制不住。用滿一年後，大發作沒有減少一半以上就停止給付。"
+  src: [nhi-cbd, nhi-stp]
+- text: "依道路交通安全規則，有癲癇的人考駕照，要有醫師開立最近兩年以上沒有發作的診斷證明。"
+  src: [road]
+research:
+- title: 打開鉀離子通道的新藥
+  stage: phase3
+  text: "azetukalner 讓鉀離子通道更容易打開，幫過度興奮的細胞煞車。2026 年 11 月發表的三期試驗收了 374 名用藥仍常發作的成人，12 週後每月發作次數的中位數，高劑量組減少 53%，低劑量組減少 35%，安慰劑組減少 10%。另外兩項三期試驗還在收案，美國還沒有核准，台灣也沒有許可證。"
+  src: [xtole2, xtole3, fda-azet, tfda]
+- title: 替 Dravet 症候群補回鈉離子通道
+  stage: phase3
+  text: "多數 Dravet 病童只有一份正常的 SCN1A 基因，做出的通道不夠。zorevunersen 是打進脊髓腔的反義寡核苷酸，讓正常那份多做一些。81 人的早期試驗中，用過較高劑量的人抽搐次數減少約六到九成，但沒有對照組，試驗期間有 3 人死亡，其中 2 人是癲癇猝死、1 人是營養不良。和假處置比較的三期試驗已停止收人，登錄人數 170 人，預計 2027 年 3 月完成主要評估。"
+  src: [zore, emperor]
+- title: 移植會煞車的神經細胞
+  stage: phase3
+  text: "研究人員把實驗室培養的抑制性神經細胞，一次注射到顳葉的病灶，希望在不切除腦組織的情況下恢復平衡。這項試驗已進到三期，和假手術比較，總共預計收 88 人，主要結果估計要到 2029 年。長期安全性和細胞能不能一直發揮作用，都還不知道。"
+  src: [epic]
+- title: 罕見兒童癲癇的新藥
+  stage: phase3
+  text: "bexicaserin 作用在血清素受體，試驗把多種嚴重的發展性癲癇放在一起測試。52 人的早期試驗中，能計數的發作次數中位數減少約 60%，安慰劑組減少 17%，嗜睡是最常讓人退出的副作用。安慰劑組只有 9 人，還不能下定論；更大的三期試驗登錄 367 人，已停止收人，登錄資料裡還沒有結果。"
+  src: [bexi, eilat, deep3]
+genes:
+- symbol: SCN1A
+  text: "做出腦細胞的鈉離子通道。變化可能只造成發燒時抽搐，也可能造成嚴重的 Dravet 症候群。"
+  src: [scn1a, zore]
+- symbol: KCNQ2
+  text: "做出鉀離子通道，也就是細胞的煞車之一。變化會造成新生兒反覆抽搐，多半幾個月內停止。"
+  src: [kcnq2]
+- symbol: CDKL5
+  text: "變化會造成罕見的發展性癲癇，嬰兒期就開始發作，並嚴重影響發展。"
+  src: [cdkl5]
+- symbol: HLA-B
+  text: "免疫系統辨認外來物的基因。帶有 1502 型的人用 carbamazepine，容易發生嚴重的皮膚過敏。"
+  src: [hla]
+trials:
+  cond: 'AREA[Condition](epilepsy OR epileptic)'
+related: [stroke, traumatic-brain-injury, migraine, cerebral-palsy, autism, meningitis-encephalitis, depression]
+glossary: [placebo, control-group, antisense-oligonucleotide, cell-therapy, phase-3, fda, nhi-taiwan, receptor]
+sources:
+- key: ninds
+  title: "Epilepsy and Seizures"
+  publisher: "美國國家神經疾病與中風研究所（NINDS）"
+  url: "https://www.ninds.nih.gov/health-information/disorders/epilepsy-and-seizures"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: who
+  title: "Epilepsy"
+  publisher: "世界衛生組織（WHO）"
+  url: "https://www.who.int/news-room/fact-sheets/detail/epilepsy"
+  type: government
+  lang: en
+  published: "2024-02-07"
+  accessed: "2026-12-25"
+- key: mlp
+  title: "Seizures"
+  publisher: "MedlinePlus Medical Encyclopedia"
+  url: "https://medlineplus.gov/ency/article/003200.htm"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: tw-epi
+  title: "Secular Trends in the Incidence, Prevalence, and Medications for Epilepsy from 2007 to 2015 in Taiwan: A Nationwide Population-Based Study"
+  publisher: "Neuroepidemiology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/34781294/"
+  type: paper
+  lang: en
+  published: "2021-11-15"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: sudep
+  title: "Practice guideline summary: Sudden unexpected death in epilepsy incidence rates and risk factors: Report of the Guideline Development, Dissemination, and Implementation Subcommittee of the American Academy of Neurology and the American Epilepsy Society"
+  publisher: "Neurology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/28438841/"
+  type: paper
+  lang: en
+  published: "2017"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: peds-surg
+  title: "Surgery for Drug-Resistant Epilepsy in Children"
+  publisher: "The New England journal of medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/29069568/"
+  type: paper
+  lang: en
+  published: "2017"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: preg
+  title: "Teratogenesis, Perinatal, and Neurodevelopmental Outcomes After In Utero Exposure to Antiseizure Medication: Practice Guideline From the AAN, AES, and SMFM"
+  publisher: "Neurology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38748979/"
+  type: paper
+  lang: en
+  published: "2024-05-15"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: fda-ceno
+  title: "openFDA：Xcopri（cenobamate）核准紀錄（NDA212839）"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA212839%22"
+  type: regulator
+  lang: en
+  published: "2019-11-21"
+  accessed: "2026-12-25"
+- key: neuromod
+  title: "Responsive neurostimulation and anterior thalamic deep brain stimulation in focal drug-resistant epilepsy: A systematic review of long-term seizure, quality-of-life, and safety outcomes"
+  publisher: "Epileptic disorders"
+  url: "https://pubmed.ncbi.nlm.nih.gov/43109750/"
+  type: paper
+  lang: en
+  published: "2026-11-30"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: rns
+  title: "Postapproval Study for Brain-Responsive Neurostimulation for Drug-Resistant Focal Epilepsy: Three-Year Efficacy and Interim Safety Results"
+  publisher: "Neurology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42030518/"
+  type: paper
+  lang: en
+  published: "2026-04-24"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: hla
+  title: "Carbamazepine-induced toxic effects and HLA-B*1502 screening in Taiwan"
+  publisher: "The New England journal of medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/21428768/"
+  type: paper
+  lang: en
+  published: "2011"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: hla-nhi
+  title: "Impact on carbamazepine usage and cutaneous adverse reactions before and after the reimbursement of HLA-B*1502 genotyping in Taiwan, 2000-2017: A nationwide longitudinal study"
+  publisher: "Epilepsia"
+  url: "https://pubmed.ncbi.nlm.nih.gov/37506179/"
+  type: paper
+  lang: en
+  published: "2023-08-02"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-cbz
+  title: "藥品給付規定 1.3.2.6 Carbamazepine（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/1.3.2.6"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: nhi-cbd
+  title: "藥品給付規定 1.3.2.13 Cannabidiol（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/1.3.2.13"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: nhi-stp
+  title: "藥品給付規定 1.3.2.12 Stiripentol（健保署 2026-11-23 版）"
+  publisher: "衛生福利部中央健康保險署條文，成大醫院血液科網站轉載"
+  url: "https://nhi.hematology.tw/d/1.3.2.12"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: road
+  title: "道路交通安全規則第 64 條"
+  publisher: "全國法規資料庫"
+  url: "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040013&flno=64"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+- key: xtole2
+  title: "Azetukalner in Adults With Focal Seizures: The X-TOLE2 Phase 3 Randomized Clinical Trial"
+  publisher: "JAMA neurology"
+  url: "https://pubmed.ncbi.nlm.nih.gov/43002431/"
+  type: paper
+  lang: en
+  published: "2026-11-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: xtole3
+  title: "A Randomized Study of XEN1101 Versus Placebo in Focal-Onset Seizures (X-TOLE3)（NCT05716100）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT05716100"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+  note: "XEN1101 是 azetukalner 的代號。另一項收案中的三期試驗是 NCT05667142。"
+- key: fda-azet
+  title: "openFDA：以 azetukalner 查詢核准紀錄"
+  publisher: "美國 FDA（openFDA）"
+  url: "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22AZETUKALNER%22"
+  type: regulator
+  lang: en
+  accessed: "2026-12-25"
+  note: "2026-12-25 查詢，沒有核准紀錄。"
+- key: zore
+  title: "Zorevunersen in Children and Adolescents with Dravet Syndrome"
+  publisher: "The New England journal of medicine"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41780062/"
+  type: paper
+  lang: en
+  published: "2026"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: emperor
+  title: "A Double-blind Study Evaluating the Efficacy, Safety, and Tolerability of Zorevunersen in Patients With Dravet Syndrome（NCT06872125）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT06872125"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: epic
+  title: "Study of NRTX-1001 Neural Cell Therapy in Drug-Resistant Unilateral Mesial Temporal Lobe Epilepsy（NCT05135091）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT05135091"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: bexi
+  title: "Bexicaserin for the treatment of seizures in developmental and epileptic encephalopathies: A phase 1b/2a trial (PACIFIC)"
+  publisher: "Epilepsia"
+  url: "https://pubmed.ncbi.nlm.nih.gov/41133912/"
+  type: paper
+  lang: en
+  published: "2025-10-24"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: eilat
+  title: "Progress report on new epilepsy treatments: A summary of the Eighteenth Eilat Conference on New Antiepileptic Drugs and Devices (EILAT XVIII). II. Treatments in more advanced clinical development"
+  publisher: "Epilepsia"
+  url: "https://pubmed.ncbi.nlm.nih.gov/42470359/"
+  type: paper
+  lang: en
+  published: "2026-07-18"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: deep3
+  title: "A Study to Investigate LP352 in Children and Adults With Developmental and Epileptic Encephalopathies（NCT06719141）"
+  publisher: "ClinicalTrials.gov"
+  url: "https://clinicaltrials.gov/study/NCT06719141"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+  note: "LP352 是 bexicaserin 的代號。"
+- key: scn1a
+  title: "SCN1A gene"
+  publisher: "MedlinePlus Genetics"
+  url: "https://medlineplus.gov/genetics/gene/scn1a/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: kcnq2
+  title: "KCNQ2 gene"
+  publisher: "MedlinePlus Genetics"
+  url: "https://medlineplus.gov/genetics/gene/kcnq2/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: cdkl5
+  title: "CDKL5 gene"
+  publisher: "MedlinePlus Genetics"
+  url: "https://medlineplus.gov/genetics/gene/cdkl5/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證與適應症；查不到有效許可證的藥視為台灣未核准。"
+- key: tfda-dev
+  title: "醫療器材許可證資料集"
+  publisher: "衛生福利部食品藥物管理署"
+  url: "https://data.gov.tw/dataset/9576"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依產品英文名查有效許可證。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-10
+  checkedBy: disease-checker-e
+  checkedOn: '2026-12-25'
+  notes: 逐句核對來源、試驗登錄與許可證；更新 bexicaserin 已進三期、zorevunersen 三期已停止收人，並更正重積狀態的描述

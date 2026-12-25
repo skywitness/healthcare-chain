@@ -1,0 +1,393 @@
+kind: disease
+nameZh: 第 1 型糖尿病
+nameEn: Type 1 diabetes
+aliases: [T1D, 第一型糖尿病, 胰島素依賴型糖尿病, 幼年型糖尿病]
+group: metabolic-hormone
+depth: full
+codes:
+  icd10: [E10]
+spot: m-torso-pancreas
+picture: pancreas
+oneLiner: 免疫系統誤殺胰臟裡做胰島素的細胞，身體幾乎沒有胰島素，要終身補充
+summary: 第 1 型糖尿病是自體免疫疾病。免疫細胞把胰臟裡製造胰島素的 β 細胞當成敵人，等到口渴、多尿、變瘦出現時，身體多半已經做不出足夠的胰島素。它和體重過重造成的第 2 型糖尿病不同，常在兒童和年輕時發病，但任何年紀都可能發生。治療的核心是補充胰島素，加上持續看血糖。2026 年的進展有三個方向：延後發病的抗體藥、自動調整胰島素的機器，以及用幹細胞做出的胰島細胞。
+mechanism:
+  text: 胰島素像鑰匙，讓血液裡的葡萄糖進到細胞變成能量。第 1 型糖尿病人的免疫系統會攻擊胰臟的 β 細胞，胰島素愈來愈少，糖就留在血液裡。細胞拿不到糖，改燒脂肪，會產生酮體這種酸性廢物。酮體堆積太多，就是會致命的糖尿病酮酸中毒。血糖長年偏高，還會傷到眼睛、腎臟、神經和血管。
+  src: [niddk, mlg]
+types:
+  - name: 第一期與第二期（還沒有症狀）
+    nameEn: Stage 1 / Stage 2
+    text: 血液裡已經有兩種以上攻擊胰島的自體抗體，人卻沒有感覺。到了第二期，血糖開始不正常。這兩期只有驗血才會發現。
+    src: [consensus, fda-tepl]
+  - name: 第三期（一般說的發病）
+    nameEn: Stage 3
+    text: β 細胞損失到不夠用，症狀通常在這時出現，多數人從此需要胰島素。
+    src: [ema-teizeild]
+  - name: 成人隱匿遲發型
+    nameEn: LADA
+    text: 成年後才發病，也驗得到自體抗體，但胰臟壞得比較慢，確診後可能好幾個月還不需要胰島素。
+    src: [niddk]
+causes:
+  - text: 確切原因還不知道。HLA 基因的某些組合會提高風險，這些基因幫免疫系統分辨自己和外來物，約占遺傳風險的四成。但帶有這些變化的人，只有約 5% 會發病。
+    src: [mlg]
+  - text: 父母或兄弟姊妹有第 1 型糖尿病的人，風險比較高。不過遺傳方式不明確，不是父母有、孩子就一定有。
+    src: [niddk, mlg]
+  - text: 環境因素也有影響，但還沒有找到明確的兇手。研究團隊分析台灣健保資料中 3,146 名 35 歲以下的新病人，沒有發現天冷或日照短會讓發病增加，和其他國家冬天病例較多的觀察不同。
+    src: [mlg, tw-weather]
+  - text: 這是免疫問題，目前無法靠生活習慣預防。它和年長、體重過重的人較常見的第 2 型糖尿病是兩種病。
+    src: [nhs]
+signs:
+  - text: 常見的是頻尿（尤其晚上）、很口渴、疲倦和體重下降，也可能視力模糊、傷口好得慢、反覆感染。小孩可能重新開始尿床。
+    src: [nhs-sym, niddk]
+  - text: 症狀常在幾天到幾週內出現，比第 2 型糖尿病快。呼吸帶有水果味、噁心嘔吐、腹痛、呼吸急促，是酮酸中毒的表現，要立即就醫。
+    src: [nhs-sym, mlg]
+detection:
+  - text: 用血糖和糖化血色素確認有糖尿病。糖化血色素反映最近三個月的平均血糖。但這些檢查分不出是哪一型。
+    src: [niddk]
+  - text: 要分辨類型，會抽血驗攻擊胰島的自體抗體，或用 C-胜肽看胰臟還能做多少胰島素。北台灣三家醫院的 268 名病童中，合併四種抗體可以驗出約 86%，所以抗體陰性也不能完全排除。
+    src: [niddk, tw-znt8]
+  - text: 病人的家屬可以在沒有症狀時先驗抗體。早點知道，發病時酮酸中毒的機會較低，也才有機會用延後發病的藥。這種篩檢目前多半在研究計畫中進行。
+    src: [consensus, niddk]
+numbers:
+  - label: 台灣第 1 型糖尿病人數
+    value: 11,597 人
+    asOf: '2016'
+    src: tvbs-pump
+    note: 2000 年是 5,043 人。糖尿病衛教學會分析健保資料庫，媒體 2026 年 4 月引用。
+    basis: media
+  - label: 台灣 35 歲以下新發病人數
+    value: 8 年共 3,146 人
+    asOf: '2022'
+    src: tw-weather
+    note: 2015 到 2022 年，統計自健保資料。
+    basis: study
+  - label: 占全部糖尿病人的比例
+    value: 5% 到 10%
+    asOf: '2026'
+    src: mlg
+    note: 全球估計。亞洲的發生率比歐美低很多。
+    basis: official
+care:
+  - when: 剛確診
+    text: 開始用胰島素，病人和家屬要學會看血糖、估算食物裡的醣類、辨認低血糖。如果是以酮酸中毒發病，會危及生命，要先緊急處理。
+    src: [niddk, nhs-sym, mlg]
+  - when: 日常控制
+    text: 胰島素要配合吃的東西、活動量和當下的血糖調整。多數人會用不只一種胰島素：一種作用慢，負責整天的基本需要；一種作用快，負責吃飯。打太多或沒吃東西會低血糖，那是需要馬上處理的急症。
+    src: [niddk]
+  - when: 常常低血糖或血糖難控制
+    text: 可以考慮會自動調整的胰島素幫浦系統。仍反覆嚴重低血糖的少數人，國外有胰島細胞移植或胰臟移植，但移植後要長期吃抗排斥藥。
+    src: [niddk, fda-lantidra]
+  - when: 已有抗體、還沒發病
+    text: 定期追蹤血糖，並學會辨認發病的徵兆。美國和歐盟核准用 teplizumab 延後第二期的人發病，台灣沒有核准。
+    src: [consensus, fda-tepl, ema-teizeild, tfda]
+treatments:
+  - kind: drug
+    title: 胰島素
+    text: 補上身體做不出來的荷爾蒙，是保命的治療，依作用快慢分成很多種。作用可維持約一週的 insulin icodec 在台灣核准用於成人糖尿病，但試驗中第 1 型病人的嚴重低血糖較多，美國只核准用在第 2 型。
+    drugs: [insulin-glargine, insulin-icodec]
+    src: [niddk, tfda, icodec-t1, fda-icodec]
+  - kind: device
+    title: 連續血糖監測
+    text: 把感應針貼在皮膚下，不用一直扎手指，也能看到血糖往上或往下走。很多機型在血糖太低或太高時會發出警示。
+    src: [niddk]
+  - kind: device
+    title: 自動調整的胰島素幫浦
+    text: 又叫人工胰臟。血糖監測器把數字傳給程式，程式算出需要多少胰島素，再由幫浦送進身體。美國國家衛生研究院說明，它的血糖控制可能比其他方法好，晚上特別明顯。
+    src: [niddk]
+  - kind: immuno
+    title: 延後發病的 teplizumab
+    text: 它讓攻擊胰臟的 T 細胞安靜下來。76 名第二期病人的試驗中，用藥組發病的中位時間約 50 個月，安慰劑組約 25 個月。用藥組 73% 淋巴球下降、36% 出現皮疹，安慰劑組是 6% 和 0；少數人出現細胞激素釋放症候群。台灣沒有核准。
+    src: [fda-tepl, ema-teizeild, tfda]
+  - kind: transplant
+    title: 胰島細胞與胰臟移植
+    text: 把捐贈者的胰島細胞注入肝臟，或移植整個胰臟。美國 2023 年核准捐贈者胰島細胞產品 Lantidra：30 名受試者中有 21 人一年以上不必打胰島素，但試驗沒有對照組，而且要一直用抗排斥藥。
+    src: [fda-lantidra, niddk]
+taiwan:
+  - text: 第 1 型糖尿病人可以領有健保重大傷病證明，各廠牌的短效、中效、長效與速效胰島素都列在健保的糖尿病用藥裡。
+    src: [tvbs-cgm, nhi-51]
+  - text: 連續血糖監測從 2017 年起有條件給付，每人每年最多兩次；2023 年 11 月起兩次檢查的間隔從三個月縮短為一個月。這是短期檢查，不是長期配戴。衛福部長在 2025 年 11 月承諾研議放寬，本頁沒有查到定案的公告。
+    src: [mohw-cgm, tvbs-cgm]
+  - text: 胰島素幫浦搭配連續血糖監測，到 2026 年 4 月的報導仍是自費項目。teplizumab 在食藥署的許可證資料裡查不到。
+    src: [tvbs-pump, tfda]
+research:
+  - title: 幹細胞做的胰島細胞
+    stage: phase2
+    text: Vertex 的 zimislecel 用幹細胞養出胰島細胞，再注入肝臟。2025 年發表的 12 名足量受試者中，10 人一年後不用打胰島素，但沒有對照組，要用抗排斥藥，全部 14 人中有 2 人死亡，死因是感染和原有失智惡化。公司 2026 年 11 月宣布改為主攻不限血型的新版 VX-017，還在一／二期，預計 2027 年進入關鍵試驗。
+    src: [nejm-zimi, vertex-q3]
+  - title: 改造細胞，避免吃抗排斥藥
+    stage: phase1
+    text: 研究人員用基因編輯讓捐贈者的胰島細胞躲過免疫系統，植入一名病人的手臂肌肉。12 週時細胞還活著，也會隨血糖分泌胰島素，病人沒有用抗排斥藥。目前只有一個人的結果，要更多人、更久的追蹤才知道能不能取代胰島素。
+    src: [nejm-hypo, ct-hypo]
+  - title: 剛發病時保住剩下的 β 細胞
+    stage: phase3
+    text: 美國 2026 年 6 月以加速核准讓 teplizumab 用於剛發病的 8 到 17 歲病人，依據是 328 人試驗中胰島素分泌下降得比安慰劑組慢，還沒證明長期好處。確認試驗預計收 723 人，2028 年完成主要評估。口服免疫藥 baricitinib 在 91 人的二期試驗也看到類似效果，兩項三期正在收人。
+    src: [fda-tepl, fda-tepl-letter, ct-beta, nejm-bari, ct-bari]
+  - title: 減重針合併胰島素
+    stage: phase3
+    text: 很多病人也有過重問題。tirzepatide 用在第 1 型糖尿病合併肥胖或過重的三期試驗收了 905 人，預計 2026 年底完成主要資料收集。2026 年一篇整理 14 項研究的論文看到血糖和體重下降，但作者認為證據品質很低。這項用途還沒有核准。
+    src: [ct-tirz, meta-t1d]
+  - title: 保護腎臟的 finerenone
+    stage: new
+    text: FINE-ONE 三期試驗收了 242 名合併慢性腎臟病的第 1 型病人。六個月後，用藥組的尿液白蛋白比安慰劑組多降 25%；這是替代指標，還不是洗腎人數減少。血鉀過高較多，10.1% 對 3.3%。美國 2026 年 9 月核准這項用途，台灣只核准第 2 型糖尿病相關的腎臟病。
+    src: [nejm-fineone, fda-kerendia, tfda]
+genes:
+  - symbol: HLA-DQB1
+    text: 幫免疫系統辨認外來物。某些版本和其他 HLA 基因湊在一起時，發病風險最高；也有版本具保護作用。
+    src: [mlg-dqb1]
+  - symbol: HLA-DRB1
+    text: 和 HLA-DQB1 一起遺傳。同時帶有 DR3 與 DR4 兩種組合的人風險最高。
+    src: [mlg, mlg-dqb1]
+  - symbol: INS
+    text: 胰島素本身的基因。它的變化列在第 1 型糖尿病的相關基因中，也會造成新生兒糖尿病。
+    src: [mlg-ins]
+trials:
+  cond: Type 1 Diabetes
+related: [type-2-diabetes, diabetic-kidney-disease, diabetic-retinopathy, obesity, hyperthyroidism, celiac-disease]
+glossary: [insulin, cgm, immune-system, hormone, placebo, accelerated-approval, surrogate-endpoint, gene-editing, cell-therapy]
+sources:
+  - key: niddk
+    title: 'Type 1 Diabetes'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-1-diabetes'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mlg
+    title: 'Type 1 diabetes'
+    publisher: 'MedlinePlus Genetics（美國國家醫學圖書館）'
+    url: 'https://medlineplus.gov/genetics/condition/type-1-diabetes/'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mlg-dqb1
+    title: 'HLA-DQB1 gene'
+    publisher: 'MedlinePlus Genetics（美國國家醫學圖書館）'
+    url: 'https://medlineplus.gov/genetics/gene/hla-dqb1/'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mlg-ins
+    title: 'INS gene'
+    publisher: 'MedlinePlus Genetics（美國國家醫學圖書館）'
+    url: 'https://medlineplus.gov/genetics/gene/ins/'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nhs
+    title: 'What is type 1 diabetes?'
+    publisher: '英國國民保健署（NHS）'
+    url: 'https://www.nhs.uk/conditions/type-1-diabetes/what-is-type-1-diabetes/'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nhs-sym
+    title: 'Symptoms of type 1 diabetes and how it''s diagnosed'
+    publisher: '英國國民保健署（NHS）'
+    url: 'https://www.nhs.uk/conditions/type-1-diabetes/symptoms/'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: consensus
+    title: 'Consensus Guidance for Monitoring Individuals With Islet Autoantibody-Positive Pre-Stage 3 Type 1 Diabetes'
+    publisher: 'Diabetes Care'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/38912694/'
+    type: paper
+    lang: en
+    published: '2024-08-01'
+    accessed: '2026-12-25'
+  - key: ema-teizeild
+    title: 'Teizeild（teplizumab）'
+    publisher: '歐洲藥品管理局（EMA）'
+    url: 'https://www.ema.europa.eu/en/medicines/human/EPAR/teizeild'
+    type: regulator
+    lang: en
+    published: '2026-01-08'
+    accessed: '2026-12-25'
+  - key: fda-tepl
+    title: 'Tzield 美國仿單（2026 年 6 月版）'
+    publisher: '美國 FDA'
+    url: 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761183s010lbls014lbl.pdf'
+    type: regulator
+    lang: en
+    published: '2026-06-12'
+    accessed: '2026-12-25'
+  - key: fda-tepl-letter
+    title: 'Tzield 補充申請核准函（BLA 761183/S-010、S-014）'
+    publisher: '美國 FDA'
+    url: 'https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761183s010,014ltr.pdf'
+    type: regulator
+    lang: en
+    published: '2026-06-12'
+    accessed: '2026-12-25'
+  - key: fda-lantidra
+    title: 'FDA Approves First Cellular Therapy to Treat Patients with Type 1 Diabetes'
+    publisher: '美國 FDA'
+    url: 'https://www.fda.gov/news-events/press-announcements/fda-approves-first-cellular-therapy-treat-patients-type-1-diabetes'
+    type: regulator
+    lang: en
+    published: '2023-06-28'
+    accessed: '2026-12-25'
+  - key: icodec-t1
+    title: 'ONWARDS 6（NCT04848480）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT04848480'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: fda-icodec
+    title: 'Awiqli 美國仿單（2026 年 10 月版）'
+    publisher: '美國 FDA'
+    url: 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761326s001lbl.pdf'
+    type: regulator
+    lang: en
+    published: '2026-10-23'
+    accessed: '2026-12-25'
+  - key: fda-kerendia
+    title: 'Kerendia 美國仿單（2026 年 9 月版）'
+    publisher: '美國 FDA'
+    url: 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215341s011lbl.pdf'
+    type: regulator
+    lang: en
+    published: '2026-09-16'
+    accessed: '2026-12-25'
+  - key: nejm-fineone
+    title: 'Finerenone in Type 1 Diabetes and Chronic Kidney Disease（FINE-ONE）'
+    publisher: 'New England Journal of Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/41780000/'
+    type: paper
+    lang: en
+    published: '2026-03'
+    accessed: '2026-12-25'
+  - key: nejm-zimi
+    title: 'Stem Cell-Derived, Fully Differentiated Islets for Type 1 Diabetes'
+    publisher: 'New England Journal of Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/40544428/'
+    type: paper
+    lang: en
+    published: '2025-06-20'
+    accessed: '2026-12-25'
+  - key: vertex-q3
+    title: 'Vertex Reports Third Quarter 2026 Financial Results'
+    publisher: 'Vertex Pharmaceuticals（BioSpace 刊登）'
+    url: 'https://www.biospace.com/press-releases/vertex-reports-third-quarter-2026-financial-results'
+    type: press-release
+    lang: en
+    published: '2026-11-02'
+    accessed: '2026-12-25'
+  - key: nejm-hypo
+    title: 'Survival of Transplanted Allogeneic Beta Cells with No Immunosuppression'
+    publisher: 'New England Journal of Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/40757665/'
+    type: paper
+    lang: en
+    published: '2025-08-04'
+    accessed: '2026-12-25'
+  - key: ct-hypo
+    title: 'Hypoimmune Pancreatic Islet Transplantation in Adult Subjects With Type 1 Diabetes（NCT06239636）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT06239636'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: ct-beta
+    title: 'Teplizumab in Participants 1 to 25 Years of Age With Recently Diagnosed Stage 3 T1D（NCT07088068）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT07088068'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: nejm-bari
+    title: 'Baricitinib and β-Cell Function in Patients with New-Onset Type 1 Diabetes'
+    publisher: 'New England Journal of Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/38055252/'
+    type: paper
+    lang: en
+    published: '2023-12'
+    accessed: '2026-12-25'
+  - key: ct-bari
+    title: 'Baricitinib to Preserve Beta Cell Function in Type 1 Diabetes（NCT07222332）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT07222332'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+    note: '另一項延後發病的三期試驗是 NCT07222137'
+  - key: ct-tirz
+    title: 'Tirzepatide in Adults With Type 1 Diabetes and Obesity or Overweight（NCT06914895）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT06914895'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: meta-t1d
+    title: 'Semaglutide and Tirzepatide in Adults with Type 1 Diabetes: A Systematic Review and Single-Arm Meta-Analysis'
+    publisher: 'Diabetes Technology & Therapeutics'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/43181990/'
+    type: paper
+    lang: en
+    published: '2026-12-13'
+    accessed: '2026-12-25'
+  - key: tw-weather
+    title: 'Ambient temperature and sunshine hours are not associated with type 1 diabetes incidence in subtropical Taiwan'
+    publisher: 'Clinics（São Paulo）'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42418934/'
+    type: paper
+    lang: en
+    published: '2026'
+    accessed: '2026-12-25'
+  - key: tw-znt8
+    title: 'Prevalence, diagnostic utility, and clinical characteristics of ZnT8 antibody in children with type 1 diabetes in Northern Taiwan'
+    publisher: 'Pediatrics and Neonatology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/38267283/'
+    type: paper
+    lang: en
+    published: '2024-01-04'
+    accessed: '2026-12-25'
+  - key: tvbs-pump
+    title: '血糖失控恐10年內洗腎！不想天天挨針？醫師點名「四族群」最適合胰島素幫浦'
+    publisher: 'TVBS 健康 2.0'
+    url: 'https://health.tvbs.com.tw/medical/362362'
+    type: news
+    lang: zh-TW
+    published: '2026-04-16'
+    accessed: '2026-12-25'
+  - key: tvbs-cgm
+    title: '健保長期給付連續血糖監測有望！石崇良允年底前研議放寬給付限制'
+    publisher: 'TVBS 健康 2.0'
+    url: 'https://health.tvbs.com.tw/medical/358697'
+    type: news
+    lang: zh-TW
+    published: '2025-11-02'
+    accessed: '2026-12-25'
+  - key: mohw-cgm
+    title: '提升糖尿病照護品質　健保署 112 年 11 月 1 日起放寬「連續血糖監測」檢驗規定'
+    publisher: '衛生福利部'
+    url: 'https://www.mohw.gov.tw/cp-16-76481-1.html'
+    type: government
+    lang: zh-TW
+    published: '2023-11'
+    accessed: '2026-12-25'
+  - key: tfda
+    title: '全部藥品許可證資料集（資料集 9122）'
+    publisher: '衛生福利部食品藥物管理署'
+    url: 'https://data.gov.tw/dataset/9122'
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+  - key: nhi-51
+    title: '藥品給付規定 5.1 糖尿病用藥（健保署 2026-11-23 版）'
+    publisher: '健保署條文，成大醫院血液科網站逐字轉載'
+    url: 'https://nhi.hematology.tw/d/5.1'
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: '只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-7
+  checkedBy: disease-checker-g
+  checkedOn: '2026-12-25'
+  notes: '重新打開全部來源逐句比對；換掉沒有提到胰島素的健保法規來源，補上 teplizumab 與 finerenone 的對照數字'

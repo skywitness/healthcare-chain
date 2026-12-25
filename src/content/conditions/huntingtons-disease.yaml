@@ -1,0 +1,206 @@
+kind: disease
+nameZh: 亨丁頓舞蹈症
+nameEn: Huntington's disease
+aliases: [杭丁頓舞蹈症, 亨汀頓氏舞蹈症, HD]
+group: brain-nerve
+depth: short
+codes:
+  icd10: [G10]
+  orpha:
+  - 399
+spot: m-head-brain
+picture: brain-inside
+oneLiner: "單一基因變化造成的遺傳病，動作、思考和情緒慢慢失控"
+summary: "父母一方帶有致病的基因變化，每個孩子就有一半機會遺傳到。多數人到中年才發病，先是笨拙、情緒改變，之後手腳和臉出現像跳舞一樣的不自主動作，思考也慢慢退化。現有的藥只能減輕症狀，不能讓病停下來。一種基因治療正由美國 FDA 審查，減少致病蛋白的口服藥也在做大型試驗。"
+mechanism:
+  text: "HTT 基因裡有一段 CAG 字母會重複。重複太多次時，做出來的亨丁頓蛋白過長，會切成有毒的碎片，堆在神經細胞裡，讓大腦深處和皮質的細胞逐漸死亡。"
+  src: [mg-htt, nin-hd]
+types:
+- name: "成人型"
+  nameEn: Adult-onset
+  text: "最常見，中年前後發病，以不自主動作、情緒和思考改變為主。"
+  src: [nin-hd]
+- name: "幼年型"
+  nameEn: Juvenile HD
+  text: "兒童或青少年就發病，比較少見。重複次數愈多，通常愈早發病。"
+  src: [nin-hd, mg-htt]
+causes:
+- text: "體染色體顯性遺傳。CAG 重複 36 次以上可能發病，40 次以上幾乎都會發病；27 到 35 次的人自己通常不會發病，但可能傳給下一代更長的重複。"
+  src: [nin-hd, mg-htt]
+signs:
+- text: "早期常見的是動作笨拙、容易跌倒、注意力變差、易怒或憂鬱。後來會出現不自主的扭動、說話含糊、吞嚥困難和體重減輕。"
+  src: [nin-hd]
+detection:
+- text: "抽血計算 HTT 基因的重複次數就能確定。還沒有症狀的家人也可以驗，遺傳諮詢師可以協助想清楚要不要知道結果。"
+  src: [nin-hd]
+numbers:
+- label: "台灣通報為罕見疾病的人數"
+  value: "577 人"
+  asOf: "2026-10"
+  src: hpa-rare
+  basis: official
+  note: "累計通報數，其中 265 人已過世（死亡統計到 2026 年 6 月）"
+- label: "台灣盛行率"
+  value: "每 10 萬人 0.42 人"
+  asOf: "2007"
+  src: hdtw
+  basis: study
+  note: "健保資料；遠低於歐美白人"
+care:
+- when: "照顧重點"
+  text: "神經科、精神科、遺傳諮詢、語言治療等團隊一起照顧，處理動作、情緒、吞嚥和走路的問題。"
+  src: [nin-hd]
+treatments:
+- kind: drug
+  title: "減少不自主動作"
+  text: "tetrabenazine 調整控制動作的神經訊號，讓扭動減輕。同類的 deutetrabenazine 和 valbenazine 在美國也核准用於這種病；台灣沒有 deutetrabenazine 的許可證，valbenazine 核准的是遲發性運動障礙。可能的副作用有嗜睡、疲倦和坐立不安；美國仿單用最高等級的警語提醒，這類藥可能加重憂鬱、增加自殺念頭。"
+  src: [nin-hd, l-aus, l-ing, tfda]
+- kind: drug
+  title: "情緒與精神症狀"
+  text: "抗憂鬱藥、抗焦慮藥用來處理情緒；抗精神病藥能同時減輕扭動和易怒、幻覺，但有些會讓動作更差，要監測。"
+  src: [nin-hd]
+taiwan:
+- text: "tetrabenazine（止蹈錠）在台灣以罕見疾病藥物核准，2026 年 1 月版的健保藥品支付標準表列有這個藥。這種病列在國健署的罕見疾病通報統計裡。"
+  src: [tfda, nhi-items, hpa-rare]
+research:
+- title: "一次性基因治療 AMT-130"
+  stage: review
+  text: "開腦手術把基因送進大腦深處，讓細胞少做亨丁頓蛋白。一、二期試驗裡，高劑量組 12 人追蹤滿 3 年，綜合評分退步 0.38 分，配對的自然病程資料退步 1.52 分；比較的對象不是隨機分組，還不能證明是治療的功勞。高劑量組有 4 人因中樞神經發炎出現嚴重不良事件，後來都恢復。美國 FDA 預定 2027 年 5 月 1 日前決定是否核准，另一項預計收 192 人的三期試驗還沒開始收案。台灣未核准。"
+  src: [amt, uniqure, t-amt3, tfda]
+- title: "口服藥 votoplam"
+  stage: phase3
+  text: "它改變 HTT 的 RNA 剪接，讓細胞少做這個蛋白。三期試驗 2026 年 3 月開始，預計收 770 人，台灣有試驗點，2030 年才有主要結果。同類的 branaplam 已失敗：21 人中有 18 人出現周邊神經病變的跡象，試驗提前終止。"
+  src: [hdupd, t-voto, bran]
+genes:
+- symbol: HTT
+  text: "引起這種病的基因。CAG 重複愈多，通常愈早發病；父母傳給子女時，次數還可能增加。"
+  src: [mg-htt]
+trials:
+  cond: "Huntington Disease"
+companies: [novartis]
+related: [spinocerebellar-ataxia, parkinsons-disease, als, dystonia, depression]
+glossary: [gene, protein, gene-therapy, aav-vector, control-group, phase-3, tfda, nhi-taiwan]
+plates: [inheritance]
+sources:
+- key: mg-htt
+  title: "HTT gene: MedlinePlus Genetics"
+  publisher: 美國國家醫學圖書館（NLM）
+  url: "https://medlineplus.gov/genetics/gene/htt/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nin-hd
+  title: "Huntington's Disease"
+  publisher: 美國國家神經疾病與中風研究所（NINDS）
+  url: "https://www.ninds.nih.gov/health-information/disorders/huntingtons-disease"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: hpa-rare
+  title: "115 年 10 月罕見疾病通報個案統計表"
+  publisher: 衛生福利部國民健康署
+  url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531"
+  type: government
+  lang: zh-TW
+  published: "2026-11-30"
+  accessed: "2026-12-25"
+  note: "個案數至 2026-10-31，死亡數至 2026-06-30。"
+- key: hdtw
+  title: "Nationwide population-based epidemiologic study of Huntington's Disease in Taiwan"
+  publisher: Neuroepidemiology
+  url: "https://pubmed.ncbi.nlm.nih.gov/20881427/"
+  type: paper
+  lang: en
+  published: "2010-09-24"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: l-aus
+  title: "Austedo（deutetrabenazine）美國仿單"
+  publisher: 美國 FDA（openFDA）
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:AUSTEDO"
+  type: regulator
+  lang: en
+  published: "2025-02-28"
+  accessed: "2026-12-25"
+- key: l-ing
+  title: "Ingrezza（valbenazine）美國仿單"
+  publisher: 美國 FDA（openFDA）
+  url: "https://api.fda.gov/drug/label.json?search=openfda.brand_name:INGREZZA"
+  type: regulator
+  lang: en
+  published: "2026-04-17"
+  accessed: "2026-12-25"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: 衛生福利部食品藥物管理署
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證的適應症；查不到許可證的藥視為台灣未核准。"
+- key: nhi-items
+  title: "全民健康保險藥物給付項目及支付標準（附件二 藥品項目表、附件六 藥品給付規定）"
+  publisher: 全國法規資料庫
+  url: "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060035"
+  type: law
+  lang: zh-TW
+  accessed: "2026-12-25"
+  note: "下載附件二與附件六全文，用商品名與成分名查詢。"
+- key: amt
+  title: "Safety and efficacy of ifezuntirgene inilparvovec for Huntington's disease: a 3-year pooled analysis of two phase 1/2 trials versus external controls"
+  publisher: The Lancet Neurology
+  url: "https://pubmed.ncbi.nlm.nih.gov/43186682/"
+  type: paper
+  lang: en
+  published: "2026-12-14"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: t-amt3
+  title: "AMT-130 in Huntington's Disease（三期）（NCT08000239）"
+  publisher: ClinicalTrials.gov
+  url: "https://clinicaltrials.gov/study/NCT08000239"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: uniqure
+  title: "uniQure Announces FDA Acceptance and Priority Review of the BLA for ifezuntirgene inilparvovec"
+  publisher: uniQure（GlobeNewswire，刊於 Finviz）
+  url: "https://finviz.com/news/413042/uniqure-announces-fda-acceptance-and-priority-review-of-the-biologics-license-application-for-ifezuntirgene-inilparvovec-for-the-treatment-of-huntingtons-disease"
+  type: press-release
+  lang: en
+  published: "2026-11-02"
+  accessed: "2026-12-25"
+- key: hdupd
+  title: "Huntington's disease clinical trials update: August 2026"
+  publisher: Journal of Huntington's Disease
+  url: "https://pubmed.ncbi.nlm.nih.gov/42895253/"
+  type: paper
+  lang: en
+  published: "2026-10-19"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: t-voto
+  title: "Votoplam in Participants With Huntington's Disease（NCT07326709）"
+  publisher: ClinicalTrials.gov
+  url: "https://clinicaltrials.gov/study/NCT07326709"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: bran
+  title: "Oral splicing modulator branaplam in Huntington's disease: a phase 2 randomized controlled trial"
+  publisher: Nature Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/41491108/"
+  type: paper
+  lang: en
+  published: "2026-01-05"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-8
+  checkedBy: disease-checker-h
+  checkedOn: "2026-12-25"
+  notes: "逐句比對來源、許可證檔、健保支付標準表與罕見疾病通報表；AMT-130 改為美國審查中並補上目標日期，補上舞蹈症用藥的憂鬱與自殺警語。"

@@ -1,0 +1,167 @@
+kind: disease
+nameZh: 諾羅病毒與輪狀病毒感染
+nameEn: Norovirus and rotavirus infection
+aliases: [諾羅病毒, 輪狀病毒, 病毒性腸胃炎]
+group: infection
+depth: short
+codes:
+  icd10: [A08.0-A08.1]
+spot: m-torso-small-intestine
+picture: intestines
+oneLiner: 最常見的兩種病毒性腸胃炎，上吐下瀉，最怕幼兒和長者脫水
+summary: 諾羅病毒任何年齡都會得，傳染力很強，常在學校、餐廳和長照機構造成群聚。輪狀病毒主要影響 5 歲以下幼兒，可能嚴重到要住院。多數人幾天內會好，治療重點是補充水分。輪狀病毒有疫苗，台灣從 2027 年起納入幼兒公費接種；諾羅病毒還沒有疫苗。
+mechanism:
+  text: 病毒隨糞便和嘔吐物排出，再經由手、食物、水、物品表面或嘔吐時的飛沫進到嘴裡，在腸道引起急性發炎。諾羅病毒型別多又常變異，得過一次對其他型別沒有保護力，所以會一再感染。
+  src: [cdc-vge]
+types:
+  - name: 諾羅病毒
+    nameEn: Norovirus
+    text: 潛伏期約 10 到 50 小時，症狀通常持續 1 到 3 天。很少量的病毒就能致病。
+    src: [cdc-vge, cdc-noro]
+  - name: 輪狀病毒
+    nameEn: Rotavirus
+    text: 潛伏期約 1 到 3 天，症狀持續 3 到 8 天，是 5 歲以下兒童嚴重腸胃炎的主因。
+    src: [cdc-vge]
+causes:
+  - text: 吃到受汙染的食物或水（例如沒煮熟的蚵、貝類），或接觸病人的嘔吐物、糞便和摸過的東西。
+    src: [cdc-vge]
+signs:
+  - text: 主要是水瀉和嘔吐，也可能發燒、頭痛、腹部絞痛。嬰幼兒、長者和免疫力差的人容易脫水，嚴重時會抽搐甚至死亡。
+    src: [cdc-vge]
+detection:
+  - text: 多半看症狀就能判斷，輕微而短暫的通常不必檢驗。必要時採糞便檢查；疾管署調查腹瀉群聚時，也會檢驗是哪一種病原體。
+    src: [vge-dx, cdc-noro]
+numbers:
+  - label: 台灣驗出病原的腹瀉群聚中，屬於諾羅病毒的比例
+    value: 83.8%
+    asOf: "2026-02-21"
+    src: cdc-noro
+    basis: official
+    note: 2026 年第 4 到第 7 週，37 起中有 31 起
+  - label: 輪狀病毒疫苗預防台灣兒童住院的效果
+    value: 約 85%–96%
+    asOf: "2020"
+    src: tw-rota-ve
+    basis: study
+    note: 2014–2017 年 10 家醫院的病例對照研究，依疫苗廠牌和對照組不同；3 歲時降到 80% 以下
+treatments:
+  - kind: supportive
+    title: 補充水分和電解質
+    text: 抗生素對病毒無效，諾羅病毒也沒有抗病毒藥可用。重點是補充流失的水分和電解質，嚴重脫水的人可能要住院。
+    src: [vge-tx, ntz]
+  - kind: vaccine
+    title: 輪狀病毒疫苗（口服）
+    text: 台灣核准兩種廠牌，預防嚴重輪狀病毒腸胃炎的效果都在 90% 以上，不良反應比例和安慰劑組相近；極少數會發生腸套疊，約每 10 萬劑 1–2 例。要在嬰兒時期完成，超過 8 個月大就不再接種。
+    src: [cdc-rota, cdc-rota-qa, tfda]
+  - kind: other
+    title: 避免傳給別人
+    text: 用肥皂洗手，處理嘔吐物時戴手套和口罩，並用稀釋漂白水消毒。食品業者在症狀消失 48 小時後才能回去工作。
+    src: [cdc-vge, cdc-noro]
+taiwan:
+  - text: 2027 年 1 月 1 日起，2026 年 6 月 1 日以後出生的幼兒可公費接種輪狀病毒疫苗，兩種廠牌擇一。
+    src: [cdc-rota-qa]
+research:
+  - title: 諾羅病毒的 mRNA 疫苗
+    stage: phase3
+    text: 莫德納的 mRNA-1403 三期試驗收了 37,864 名成人，比較打一劑疫苗和打安慰劑的人，之後得到中度到重度諾羅腸胃炎的比例。主要資料預計 2027 年 2 月收完，目前還沒有療效結果。
+    src: [noro-mrna]
+  - title: 移植病人的諾羅感染，試藥沒有成功
+    stage: phase2
+    text: 免疫力受抑制的人，腹瀉可能拖很久。研究者試過口服藥 nitazoxanide，但 2026 年發表的安慰劑對照試驗只收到 31 名移植病人，症狀消失的時間沒有比較短（中位數 19 天，安慰劑組 11 天，差異未達統計標準）。
+    src: [ntz]
+trials:
+  cond: 'norovirus OR rotavirus'
+companies: [moderna, merck-msd, gsk]
+related: [gastroenteritis, food-poisoning, clostridioides-difficile, enterovirus]
+glossary: [vaccine, mrna, placebo, phase-3]
+sources:
+  - key: cdc-vge
+    title: "病毒性腸胃炎：疾病介紹"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/sndL3ibQOtZXgLelyyteHQ"
+    type: government
+    lang: zh-TW
+    published: "2025-04-18"
+    accessed: "2026-12-25"
+  - key: cdc-noro
+    title: "國內腹瀉疫情近期呈緩升趨勢 籲請民眾落實手部清潔及飲食衛生 共同防範諾羅病毒"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/GO_yogqgb36L3ygPCvR7Rw?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2026-02-24"
+    accessed: "2026-12-25"
+  - key: vge-dx
+    title: "Diagnosis of Viral Gastroenteritis"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/viral-gastroenteritis/diagnosis"
+    type: government
+    lang: en
+    published: "2018-05"
+    accessed: "2026-12-25"
+  - key: tw-rota-ve
+    title: "Long-term effectiveness of pentavalent and monovalent rotavirus vaccines against hospitalization in Taiwan children"
+    publisher: "Vaccine"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32768335/"
+    type: paper
+    lang: en
+    published: "2020-08-05"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: vge-tx
+    title: "Treatment of Viral Gastroenteritis"
+    publisher: "美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）"
+    url: "https://www.niddk.nih.gov/health-information/digestive-diseases/viral-gastroenteritis/treatment"
+    type: government
+    lang: en
+    published: "2018-05"
+    accessed: "2026-12-25"
+  - key: ntz
+    title: "A phase 2 multicenter, prospective, randomized, double-blind study to assess the clinical and antiviral efficacy and safety of nitazoxanide for the treatment of norovirus in hematopoietic stem cell and solid organ transplant recipients"
+    publisher: "American Journal of Transplantation"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42177030/"
+    type: paper
+    lang: en
+    published: "2026-05-22"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: cdc-rota
+    title: "輪狀病毒疫苗將於明(2027)年1月1日納入幼兒公費疫苗接種 併同提供2劑型及3劑型疫苗"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/AKJEJRXb3ze37t3ziTbrEQ?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2026-06-30"
+    accessed: "2026-12-25"
+  - key: cdc-rota-qa
+    title: "輪狀病毒疫苗 Q&A（116 年 1 月 1 日起實施）"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/QAPage/XRNsmjyRt6JVQJyVK4RRng"
+    type: government
+    lang: zh-TW
+    published: "2026-11-30"
+    accessed: "2026-12-25"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: noro-mrna
+    title: "A Study to Investigate the Safety and Efficacy of mRNA-1403 in Participants ≥18 Years of Age for the Prevention of Acute Gastroenteritis（Nova 301）（NCT06592794）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT06592794"
+    type: registry
+    lang: en
+    published: "2026-05-13"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-12
+  checkedBy: disease-checker-f
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源與食藥署許可證；補上輪狀疫苗的腸套疊風險與研究年份，改寫沒有來源支持的點滴與檢驗說法"

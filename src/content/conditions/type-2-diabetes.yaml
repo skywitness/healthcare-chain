@@ -1,0 +1,417 @@
+kind: disease
+nameZh: 第 2 型糖尿病
+nameEn: Type 2 diabetes mellitus
+aliases: [第二型糖尿病, 成人型糖尿病, T2D, T2DM]
+group: metabolic-hormone
+depth: full
+codes:
+  icd10: [E11]
+  orpha: []
+spot: m-torso-pancreas
+picture: pancreas
+oneLiner: 身體對胰島素變遲鈍，胰臟又補不上，血糖長期太高而傷到血管和神經
+summary: 第 2 型糖尿病占所有糖尿病的九成五以上。細胞對胰島素反應變差，胰臟努力多做，久了也跟不上，血糖就降不下來。2021–2025 年的調查中，台灣 19 歲以上男性有 14.2%、女性有 11.5% 有糖尿病。很多人初期沒有感覺，等到眼睛、腎臟或心臟出問題才發現。現在的治療不只看血糖，也看能不能保護心臟和腎臟、減輕體重。每週打一次的胰島素已在台灣核准，新的口服藥 orforglipron 則剛在美國核准用於糖尿病。
+mechanism:
+  text: 吃完飯後血糖上升，胰臟會分泌胰島素，讓細胞把糖收進去當能量。第 2 型糖尿病通常從「胰島素阻抗」開始，細胞反應變差，需要更多胰島素才能維持血糖。胰臟的 β 細胞撐了多年後漸漸做不動，血糖就升高。長期高血糖會傷害血管和神經，影響心臟、腦、眼睛、腎臟和腳。
+  src: [mg-t2d, who-dm]
+types:
+  - name: 糖尿病前期
+    nameEn: Prediabetes
+    text: 血糖比正常高，還沒到糖尿病的標準。台灣 19 歲以上男性約 41.9%、女性約 33.3% 在這個階段，不一定會變成糖尿病。
+    src: [nahsit, who-dm]
+  - name: 第 2 型糖尿病
+    nameEn: Type 2 diabetes
+    text: 多半在中年以後出現，進展慢。胰臟還能做一些胰島素，所以很多人先用口服藥就能控制。
+    src: [mg-t2d, niddk-dm-tx]
+  - name: 兒童與青少年的第 2 型
+    nameEn: Youth-onset type 2 diabetes
+    text: 以前幾乎只出現在成人，現在兒童也愈來愈常見。
+    src: [who-dm]
+  - name: 容易混淆的其他類型
+    text: 第 1 型是胰島素幾乎沒有，必須每天補充；妊娠糖尿病在懷孕時出現，產後雖可能恢復，但日後得第 2 型的風險較高。
+    src: [who-dm]
+causes:
+  - text: 體重過重、活動太少是主要的可改變因素。它們讓胰島素阻抗變嚴重，大幅增加發病機會。
+    src: [mg-t2d, who-dm]
+  - text: 遺傳有影響。已知至少 150 個 DNA 位置和風險有關，大多很常見，沒有糖尿病的人也有，要加在一起看。家人有糖尿病的人風險較高。
+    src: [mg-t2d, niddk-t2d]
+  - text: 45 歲以上、有高血壓、曾有糖尿病前期或妊娠糖尿病的人，也比較容易發病。
+    src: [niddk-t2d]
+  - text: 可以延緩或預防。美國糖尿病預防計畫找來 3,234 名血糖偏高的人，平均追蹤 2.8 年，飲食運動組發生糖尿病的比例比安慰劑組低 58%，用 metformin 的低 31%。
+    src: [dpp]
+signs:
+  - text: 常見的表現有容易口渴、頻尿、疲倦、視力模糊、傷口不易癒合、手腳麻或刺痛，以及體重減輕。
+    src: [mg-t2d]
+  - text: 症狀往往花好幾年慢慢出現，輕到不會注意。有些人是因為胸痛、視力受損或腳麻去看病，才發現血糖早就過高。
+    src: [niddk-dm-sym]
+detection:
+  - text: 靠抽血確診。糖化血色素反映最近幾個月的平均血糖，6.5% 以上算糖尿病，5.7–6.4% 是前期；空腹血糖則是 126 mg/dL 以上與 100–125 mg/dL。
+    src: [niddk-dm-dx, nahsit]
+  - text: 台灣的公費成人健檢包含血糖：30 到 39 歲每五年一次，40 到 64 歲每三年一次，65 歲以上每年一次。30 歲的門檻是 2025 年新增的。
+    src: [hpa-adult, hpa-adult-2]
+  - text: 確診後要定期檢查眼底、腎功能和腳，並控制血壓與膽固醇，才能提早發現併發症。
+    src: [who-dm, niddk-t2d]
+numbers:
+  - label: 台灣 19 歲以上的盛行率
+    value: 男性 14.2%、女性 11.5%
+    asOf: '2025'
+    src: nahsit
+    note: 2021–2025 年全國調查，用空腹血糖、糖化血色素或正在用降血糖藥判定，包含所有類型。75 歲以上超過三成
+    basis: official
+  - label: 台灣一年死於糖尿病的人數
+    value: 10,524 人
+    asOf: '2025'
+    src: deaths-2025
+    note: 十大死因第 5 名，比 2024 年少 1.3%。只計算主要死因是糖尿病的人
+    basis: official
+  - label: 全球糖尿病人數
+    value: 8.3 億人
+    asOf: '2022'
+    src: who-dm
+    note: 1990 年是 2 億人；超過 95% 是第 2 型
+    basis: official
+care:
+  - when: 剛確診
+    text: 飲食、運動和減重是基礎；需要用藥時，多數人從 metformin 開始。血壓、膽固醇和戒菸要一起處理，因為心血管併發症是主要威脅。
+    src: [niddk-dm-tx, niddk-t2d]
+  - when: 已有心臟病、心衰竭或腎臟病
+    text: 會優先考慮證實能保護這些器官的藥，例如 SGLT2 抑制劑和部分 GLP-1 類藥，而不是只看血糖降多少。
+    src: [empareg, surpass-cvot, tfda]
+  - when: 一種藥控制不好
+    text: 換成或加上作用方式不同的藥。健保的原則是先用 metformin；用到三種口服藥仍控制不好，就考慮打胰島素。
+    src: [nhi-51]
+  - when: 體重明顯過重
+    text: 減重幅度夠大時，血糖可能回到不用藥也正常的程度，稱為「緩解」。這不是永久痊癒，體重回升血糖通常也會回來，所以仍要追蹤。
+    src: [direct, armms]
+treatments:
+  - kind: lifestyle
+    title: 飲食、運動與減重
+    text: 英國 DiRECT 試驗有 298 人，用低熱量代餐減重再加長期支持的人，兩年時 36% 緩解。到第五年，持續接受支持的人剩 13% 還在緩解，當初的對照組是 5%。能不能維持體重是關鍵。
+    src: [direct]
+  - kind: drug
+    title: metformin
+    text: 多數病人的第一種口服藥，讓肝臟少釋放糖、身體更能利用胰島素，體重可能略減。常見副作用是腹瀉、噁心，腎功能很差的人有乳酸中毒風險。
+    drugs: [metformin]
+    src: [niddk-dm-tx, metformin-label]
+  - kind: drug
+    title: SGLT2 抑制劑
+    text: 讓腎臟把多餘的糖排到尿裡。EMPA-REG OUTCOME 有 7,020 名心血管高風險病人，中位追蹤 3.1 年，心血管死亡為 3.7%，安慰劑組 5.9%。要注意生殖器感染。台灣也核准 empagliflozin 用於心衰竭和慢性腎臟病。
+    drugs: [empagliflozin]
+    src: [empareg, tfda]
+  - kind: drug
+    title: GLP-1 類藥物
+    text: 模仿腸道荷爾蒙，在血糖高時促進胰島素，也降低食慾。SURPASS-CVOT 有 13,299 名合併心血管疾病的病人，tirzepatide 組 12.2% 發生心血管事件，dulaglutide 組 13.1%，證明不比較差，但沒有證明更好；腸胃不適較多。這兩種藥台灣都已核准。
+    drugs: [semaglutide, dulaglutide, liraglutide, tirzepatide]
+    src: [surpass-cvot, niddk-dm-tx, tfda]
+  - kind: hormone
+    title: 胰島素
+    text: 其他藥不夠，或懷孕、住院等特殊時期使用。長效型提供全天的基本量，餐前型處理飯後血糖。最需要留意的是低血糖。台灣已核准每週一次的 insulin icodec。
+    drugs: [insulin-glargine, insulin-icodec]
+    src: [niddk-dm-tx, niddk-t2d, tfda]
+  - kind: surgery
+    title: 減重代謝手術
+    text: 縮小胃或改變食物通過腸道的路線。四個美國隨機試驗合併 262 人，第 7 年時手術組糖化血色素降 1.6 個百分點，藥物與生活組降 0.2；緩解率 18.2% 對 6.2%。貧血、骨折和腸胃問題較多。
+    src: [armms]
+  - kind: device
+    title: 連續血糖監測
+    text: 貼在皮膚上的感測器，隨時看到血糖變化。283 名沒打胰島素的病人用 26 週後，糖化血色素從 8.8% 降到 7.2%，一般照護組從 8.7% 降到 8.0%。試驗由感測器廠商贊助。
+    src: [cgm-nejm]
+taiwan:
+  - text: 健保給付 metformin、各種胰島素和多數口服藥。SGLT2 與 DPP-4 抑制劑要先用過 metformin 仍控制不好才能用，而且兩類通常只能擇一。
+    src: [nhi-51]
+  - text: 健保的 GLP-1 類藥，要先用過 metformin 等藥，再併用另一種藥或胰島素滿 6 個月，糖化血色素仍高於 8.5%；發生過重大心血管事件的人條件較寬。2027 年 1 月 1 日起，胰妥讚（Ozempic）的門檻降到 8.0%。
+    src: [nhi-glp1]
+research:
+  - title: 口服 GLP-1 藥 orforglipron
+    stage: new
+    text: 口服但不是胜肽，和台灣已核准的口服司美格魯肽（瑞倍適）不同。ACHIEVE-4 有 2,749 名心血管高風險病人，中位追蹤兩年，心血管事件為 4.2%，甘精胰島素組 5.0%，證明不比較差；腸胃副作用 62.1% 對 14.2%，低血糖則較少。美國 2026 年 12 月增加糖尿病用途，台灣未核准。
+    src: [achieve-4, foundayo-label, tfda]
+  - title: 每週一次的胰島素 efsitora
+    stage: new
+    text: 把每天一針減成每週一針。三期試驗有 795 名沒用過胰島素的人，52 週時糖化血色素降 1.19 個百分點，每天打的甘精胰島素降 1.16，效果相當，低血糖較少。美國 2026 年 9 月核准給第 2 型成人，不建議第 1 型使用。台灣未核准。
+    src: [efsitora, onswik-label, tfda]
+  - title: 三重作用的 retatrutide
+    stage: phase3
+    text: 同時啟動 GIP、GLP-1 和升糖素三種受體。537 人的試驗中，40 週時糖化血色素降 1.7–1.9 個百分點，安慰劑組 0.8；體重減 11.5–15.3%，安慰劑組 2.6%。副作用以腸胃不適為主，2–5% 的人因不良反應停藥。這個藥還在研發，台灣未核准。
+    src: [retatrutide, tfda]
+  - title: 兩種荷爾蒙合用的 CagriSema
+    stage: phase3
+    text: 在司美格魯肽之外，再加上模仿胰澱素的 cagrilintide。REIMAGINE 2 試驗的 68 週結果，高劑量複方讓糖化血色素降 1.91 個百分點，單用司美格魯肽降 1.75，只多一點點；副作用較多。美國 2026 年核准的是減重用途，不是糖尿病。
+    src: [reimagine-2, glemway-fda]
+genes:
+  - symbol: TCF7L2
+    text: 歐洲和漢人族群的研究都確認，它的常見變化和第 2 型糖尿病有關。
+    src: [tw-t2d-genes]
+  - symbol: KCNQ1
+    text: 日本團隊在東亞人身上找到的風險基因，後來在新加坡和丹麥族群也得到驗證。
+    src: [kcnq1-t2d]
+  - symbol: CDKAL1
+    text: 台灣 3,040 人的研究發現它和糖尿病有關，但加上基因資料只讓預測準確度小幅提高。
+    src: [tw-t2d-genes]
+  - symbol: GCK
+    text: 感測血糖的酵素。單一基因變化會造成一種輕度的遺傳性糖尿病（MODY），通常沒有症狀，也很少有併發症。
+    src: [gene-gck]
+trials:
+  cond: type 2 diabetes
+companies: [novo-nordisk, eli-lilly, boehringer-ingelheim, dexcom, abbott, sanofi]
+related: [type-1-diabetes, obesity, metabolic-syndrome, gestational-diabetes, diabetic-kidney-disease, diabetic-retinopathy, fatty-liver-disease, coronary-artery-disease]
+glossary: [insulin, hormone, glp-1, receptor, cgm, non-inferiority, placebo, peptide, nhi-taiwan]
+plates: [glp1-action]
+scenes: [glp1-receptor]
+sources:
+  - key: mg-t2d
+    title: "Type 2 diabetes"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/condition/type-2-diabetes/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: who-dm
+    title: "Diabetes"
+    publisher: "世界衛生組織（WHO）"
+    url: https://www.who.int/news-room/fact-sheets/detail/diabetes
+    type: government
+    lang: en
+    published: '2026-11-11'
+    accessed: '2026-12-25'
+  - key: nahsit
+    title: "國民營養健康調查（民國 110–114 年第三波總報告）"
+    publisher: "衛生福利部國民健康署"
+    url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=3999&pid=20557
+    type: government
+    lang: zh-TW
+    published: '2026-12-02'
+    accessed: '2026-12-25'
+    note: "中央研究院、臺北醫學大學執行；數字見報告表 3.5.10"
+  - key: niddk-dm-tx
+    title: "Insulin, Medicines, & Other Diabetes Treatments"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: niddk-t2d
+    title: "Type 2 Diabetes"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: dpp
+    title: "Reduction in the incidence of type 2 diabetes with lifestyle intervention or metformin"
+    publisher: "New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/11832527/
+    type: paper
+    lang: en
+    published: '2002'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: niddk-dm-sym
+    title: "Symptoms & Causes of Diabetes"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: niddk-dm-dx
+    title: "Diabetes Tests & Diagnosis"
+    publisher: "美國國家糖尿病、消化與腎臟疾病研究所（NIDDK）"
+    url: https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: hpa-adult
+    title: "成人預防保健升級 30歲開啟健康檢查新里程"
+    publisher: "衛生福利部國民健康署"
+    url: https://www.mohw.gov.tw/cp-16-81240-1.html
+    type: government
+    lang: zh-TW
+    published: '2025-01-14'
+    accessed: '2026-12-25'
+  - key: hpa-adult-2
+    title: "成人預防保健服務下修至30歲 逾30萬青年受惠"
+    publisher: "衛生福利部國民健康署"
+    url: https://mohw.gov.tw/cp-16-84856-1.html
+    type: government
+    lang: zh-TW
+    published: '2025-12-18'
+    accessed: '2026-12-25'
+  - key: deaths-2025
+    title: "114 年死因統計結果分析"
+    publisher: "衛生福利部統計處"
+    url: https://www.mohw.gov.tw/dl-100916-73f4ce53-0d62-4d3e-86bf-0f0af23e9349.html
+    type: government
+    lang: zh-TW
+    published: '2026-06-22'
+    accessed: '2026-12-25'
+  - key: empareg
+    title: "Empagliflozin, Cardiovascular Outcomes, and Mortality in Type 2 Diabetes"
+    publisher: "New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/26378978/
+    type: paper
+    lang: en
+    published: '2015-09-17'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: surpass-cvot
+    title: "Cardiovascular Outcomes with Tirzepatide versus Dulaglutide in Type 2 Diabetes"
+    publisher: "New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/41406444/
+    type: paper
+    lang: en
+    published: '2025-12-18'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+  - key: nhi-51
+    title: "藥品給付規定 5.1 糖尿病用藥（健保署 2026-11-23 版）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: https://nhi.hematology.tw/d/5.1
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。"
+  - key: direct
+    title: "5-year follow-up of the randomised Diabetes Remission Clinical Trial (DiRECT)"
+    publisher: "The Lancet Diabetes & Endocrinology"
+    url: https://pubmed.ncbi.nlm.nih.gov/38423026/
+    type: paper
+    lang: en
+    published: '2024-02-26'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: armms
+    title: "Long-Term Outcomes of Medical Management vs Bariatric Surgery in Type 2 Diabetes"
+    publisher: "JAMA"
+    url: https://pubmed.ncbi.nlm.nih.gov/38411644/
+    type: paper
+    lang: en
+    published: '2024'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: metformin-label
+    title: "Glucophage 與 Glucophage XR 美國仿單（2018 年 5 月版）"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/020357s034,021202s018lbl.pdf
+    type: regulator
+    lang: en
+    published: '2018-05-31'
+    accessed: '2026-12-25'
+  - key: cgm-nejm
+    title: "Continuous Glucose Monitoring in Non-Insulin-Treated Type 2 Diabetes"
+    publisher: "New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/42878622/
+    type: paper
+    lang: en
+    published: '2026-10-14'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: nhi-glp1
+    title: "藥品給付規定 5.1.3.2 GLP-1 受體促效劑（健保署 2026-11-23 版，附 2027-01-01 生效的修訂）"
+    publisher: "健保署條文，成大醫院血液科網站逐字轉載"
+    url: https://nhi.hematology.tw/d/5.1.3.2
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: "只引用網頁逐字轉載的健保署條文，沒有引用該站自己整理的說明。"
+  - key: achieve-4
+    title: "Cardiovascular safety of orforglipron versus insulin glargine in adults with type 2 diabetes at increased cardiovascular risk (ACHIEVE-4)"
+    publisher: "The Lancet"
+    url: https://pubmed.ncbi.nlm.nih.gov/42815506/
+    type: paper
+    lang: en
+    published: '2026-09-30'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: foundayo-label
+    title: "Foundayo 美國仿單（2026 年 12 月版）"
+    publisher: "美國食品藥物管理局（FDA）"
+    url: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220934s002lbl.pdf
+    type: regulator
+    lang: en
+    published: '2026-12-11'
+    accessed: '2026-12-25'
+  - key: efsitora
+    title: "Weekly Fixed-Dose Insulin Efsitora in Type 2 Diabetes without Previous Insulin Therapy"
+    publisher: "New England Journal of Medicine"
+    url: https://pubmed.ncbi.nlm.nih.gov/40548694/
+    type: paper
+    lang: en
+    published: '2025-06-22'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: onswik-label
+    title: "openFDA：Onswik 美國仿單"
+    publisher: "美國食品藥物管理局（FDA）（openFDA）"
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ONSWIK%22&limit=1
+    type: regulator
+    lang: en
+    published: '2026-09-23'
+    accessed: '2026-12-25'
+  - key: retatrutide
+    title: "Efficacy and safety of retatrutide in people with type 2 diabetes (TRANSCEND-T2D-1)"
+    publisher: "The Lancet"
+    url: https://pubmed.ncbi.nlm.nih.gov/42250575/
+    type: paper
+    lang: en
+    published: '2026-06-06'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: reimagine-2
+    title: "Cagrilintide-semaglutide (CagriSema) versus semaglutide or cagrilintide in people with type 2 diabetes (REIMAGINE 2)"
+    publisher: "The Lancet Diabetes & Endocrinology"
+    url: https://pubmed.ncbi.nlm.nih.gov/42251859/
+    type: paper
+    lang: en
+    published: '2026-06-07'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: glemway-fda
+    title: "openFDA：Glemway 核准紀錄（NDA220573）"
+    publisher: "美國食品藥物管理局（FDA）（openFDA）"
+    url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA220573%22
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw-t2d-genes
+    title: "Validation of type 2 diabetes risk variants identified by genome-wide association studies in Han Chinese population"
+    publisher: "PLoS One"
+    url: https://pubmed.ncbi.nlm.nih.gov/24736664/
+    type: paper
+    lang: en
+    published: '2014-04-15'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: kcnq1-t2d
+    title: "SNPs in KCNQ1 are associated with susceptibility to type 2 diabetes in East Asian and European populations"
+    publisher: "Nature Genetics"
+    url: https://pubmed.ncbi.nlm.nih.gov/18711366/
+    type: paper
+    lang: en
+    published: '2008'
+    accessed: '2026-12-25'
+    note: "讀取的是 PubMed 摘要（經 NCBI E-utilities）"
+  - key: gene-gck
+    title: "GCK gene"
+    publisher: "MedlinePlus Genetics（美國國家醫學圖書館）"
+    url: https://medlineplus.gov/genetics/gene/gck/
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-6
+  checkedBy: disease-checker-g
+  checkedOn: '2026-12-25'
+  notes: "逐句比對摘要、美國仿單、健保條文與營養調查報告表 3.5.10；修正 GLP-1 給付條件與死亡人數的說明，補上判定方式與台灣核准狀態"

@@ -1,0 +1,183 @@
+kind: disease
+nameZh: 瘧疾
+nameEn: Malaria
+aliases: [惡性瘧, 間日瘧, 打擺子]
+group: infection
+depth: short
+codes:
+  icd10: [B50-B54]
+spot: m-full-vessels
+oneLiner: 瘧蚊叮咬傳播的寄生蟲病，會破壞紅血球，早期發現可以治好
+summary: 瘧疾由瘧原蟲引起，靠瘧蚊叮咬傳播，不會直接人傳人。早期像感冒，發燒、畏寒、頭痛，但惡性瘧可能在 24 小時內惡化致命。台灣 1965 年根除本土瘧疾，現在的病例都是在國外感染，2025 年有 24 例，比前幾年多。瘧疾可以預防也可以治好，關鍵是及早驗出來。
+mechanism:
+  text: 瘧蚊叮咬時，把瘧原蟲送進血液。它先躲進肝臟大量繁殖，再跑出來侵入紅血球，一批一批地增殖、撐破紅血球，所以會反覆發冷發燒。間日瘧和卵形瘧會在肝臟留下「休眠」的蟲，幾個月甚至幾年後可能再發作。
+  src: [cdc-mal]
+types:
+  - name: 惡性瘧
+    nameEn: Plasmodium falciparum
+    text: 最容易致命，非洲最多，也是台灣境外移入病例中最常見的一種。
+    src: [who-mal, cdc-mal-sep]
+  - name: 間日瘧
+    nameEn: Plasmodium vivax
+    text: 撒哈拉以南非洲以外，多數國家以這一種為主，會復發，治療時要另外清除肝臟裡的蟲。
+    src: [who-mal, cdc-mal-sep]
+  - name: 諾氏瘧
+    nameEn: Plasmodium knowlesi
+    text: 原本是東南亞獼猴的瘧疾，經蚊子傳給人，東南亞以馬來西亞最多。台灣 2026 年出現一例境外移入病例。
+    src: [cdc-mal-sep]
+causes:
+  - text: 被帶有瘧原蟲的雌性瘧蚊叮咬，少數經由輸血或共用針頭。嬰幼兒、孕婦、旅客和愛滋病毒感染者比較容易變成重症。
+    src: [who-mal]
+signs:
+  - text: 通常在叮咬後 10 到 15 天出現發燒、頭痛和畏寒。嚴重時會意識混亂、抽搐、呼吸困難、黃疸。離開流行地區後不明原因發燒，要儘快就醫，並告訴醫師旅遊史。
+    src: [who-mal, cdc-mal]
+detection:
+  - text: 抽血用顯微鏡找瘧原蟲，或用快速檢驗。有些瘧原蟲缺少快篩要抓的蛋白質，會驗不出來，已有 33 個國家通報這種變異。
+    src: [who-mal]
+numbers:
+  - label: 台灣確定病例
+    value: 24 例
+    asOf: "2025"
+    src: nidss-mal
+    basis: official
+    note: 全部是境外移入；2024 年 9 例，2026 年截至 12 月 25 日 8 例
+  - label: 全球病例與死亡
+    value: 2.87 億例、63.4 萬人死亡
+    asOf: "2025"
+    src: who-mal
+    basis: official
+    note: 95% 的死亡在世衛組織非洲區，其中約四分之三是 5 歲以下兒童
+treatments:
+  - kind: drug
+    title: 青蒿素複方藥物
+    text: 把青蒿素類和另一種抗瘧藥合在一起，是治療惡性瘧最主要的藥。東南亞和非洲數國已出現對青蒿素部分抗藥的瘧原蟲。重症可能需要住院打針。
+    src: [who-mal]
+  - kind: drug
+    title: 清除肝臟裡的蟲
+    text: 間日瘧和卵形瘧治好血液裡的蟲之後，還要服用 primaquine 才能避免復發。
+    src: [who-mal, cdc-mal-sep]
+  - kind: vaccine
+    title: 兒童疫苗
+    text: RTS,S 和 R21 兩種疫苗給流行地區的兒童使用，到 2025 年底有 24 國導入。2026 年的分析顯示有保護力，但會隨時間減弱。台灣沒有核准瘧疾疫苗。
+    src: [who-mal, mal-vax, tfda]
+taiwan:
+  - text: 第二類法定傳染病。前往流行地區前可到旅遊醫學門診，由醫師評估是否需要預防用藥。即使服藥仍可能感染，所以還要防蚊。
+    src: [nidss-mal, cdc-mal]
+research:
+  - title: 對付抗藥性的新藥 GanLum
+    stage: phase3
+    text: ganaplacide 是作用方式全新的抗瘧藥，和 lumefantrine 做成複方。非洲 12 國的三期試驗收 1,720 人，4 週後的治癒率（排除重新感染）是 97.4%，現行的 Coartem 是 94.0%。另一項兒童二期試驗中，嘔吐比較常見（29% 對 11%）。下一步是向各國申請核准。
+    src: [kaluma, mmv-gan, kalumi]
+  - title: 用長效抗體預防瘧疾
+    stage: phase2
+    text: 肯亞 324 名幼兒的試驗中，打兩次長效抗體 L9LS 的孩子，一年內有 66% 感染，安慰劑組是 83%，保護力約 43%，沒有相關的嚴重不良事件。研究者認為，在傳播嚴重的地區可能要提高劑量。
+    src: [l9ls]
+genes:
+  - symbol: G6PD
+    text: 這個基因缺損（蠶豆症）的人服用 primaquine 可能溶血，用藥前要先檢查。
+    src: [l-primaquine]
+trials:
+  cond: malaria
+companies: [novartis]
+related: [g6pd-deficiency, sickle-cell-disease, dengue, hemolytic-anemia]
+glossary: [vaccine, monoclonal-antibody, phase-3]
+sources:
+  - key: cdc-mal
+    title: "瘧疾：疾病介紹"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/Iqx3j9OdRDcMYoPT1bqDjg"
+    type: government
+    lang: zh-TW
+    published: "2026-01-09"
+    accessed: "2026-12-25"
+  - key: who-mal
+    title: "Malaria"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/malaria"
+    type: government
+    lang: en
+    published: "2026-12-09"
+    accessed: "2026-12-25"
+  - key: cdc-mal-sep
+    title: "國內新增1例境外移入諾氏瘧病例 民眾赴瘧疾流行地區前請至旅遊醫學門診諮詢並於當地做好防蚊措施"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/Hb-AhIWAncyiYLvJ0Lpadg?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2026-09-15"
+    accessed: "2026-12-25"
+  - key: nidss-mal
+    title: "傳染病統計資料查詢系統：瘧疾確定病例"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://nidss.cdc.gov.tw/nndss/disease?id=084"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-25"
+    accessed: "2026-12-25"
+    note: "查詢條件：全國、按年、2015–2026 年；當年數字會再更新"
+  - key: mal-vax
+    title: "Clinical efficacy, immunogenicity and safety of RTS,S/AS01, R21/Matrix-M and candidate malaria vaccines in children: A systematic review and meta-analysis"
+    publisher: "Journal of Infection and Public Health"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42715783/"
+    type: paper
+    lang: en
+    published: "2026-09-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: kaluma
+    title: "Efficacy, Safety and Tolerability of KLU156 in Adults and Children With Uncomplicated P. Falciparum Malaria（KALUMA）（NCT05842954）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT05842954"
+    type: registry
+    lang: en
+    published: "2026-11-04"
+    accessed: "2026-12-25"
+  - key: mmv-gan
+    title: "Ganaplacide-lumefantrine"
+    publisher: "Medicines for Malaria Venture（MMV）"
+    url: "https://www.mmv.org/mmv-pipeline-antimalarial-drugs/ganaplacide-lumefantrine"
+    type: association
+    lang: en
+    accessed: "2026-12-25"
+  - key: kalumi
+    title: "Ganaplacide plus lumefantrine solid dispersion formulation for children with uncomplicated Plasmodium falciparum malaria (KALUMI): an open-label, multicentre, randomised, controlled, adaptive, phase 2, non-inferiority trial"
+    publisher: "The Lancet Infectious Diseases"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42994442/"
+    type: paper
+    lang: en
+    published: "2026-11-06"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: l9ls
+    title: "Safety and efficacy of the monoclonal antibody L9LS for malaria prevention in children exposed to perennial malaria transmission in Kenya: a randomised, double-blind, placebo-controlled, phase 2 trial"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42035777/"
+    type: paper
+    lang: en
+    published: "2026-04-25"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: l-primaquine
+    title: "Primaquine phosphate 藥品標示"
+    publisher: "openFDA（美國 FDA 藥品標示）"
+    url: "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22primaquine+phosphate%22&limit=1"
+    type: regulator
+    lang: en
+    published: "2026-02-23"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-12
+  checkedBy: disease-checker-f
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源與三期試驗登錄結果，並以疾管署統計系統核對病例數；修正間日瘧的分布與重症治療說法"

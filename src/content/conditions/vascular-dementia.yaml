@@ -1,0 +1,178 @@
+kind: disease
+nameZh: 血管性失智症
+nameEn: Vascular dementia
+aliases: [血管型失智症, 中風後失智]
+group: brain-nerve
+depth: short
+codes:
+  icd10: [F01]
+spot: m-head-brain
+picture: brain
+oneLiner: "腦血管阻塞或出血傷到大腦，思考和記憶跟著變差"
+summary: "這是台灣第二常見的失智症，約占 23%，僅次於阿茲海默症。問題出在血管：中風或長年的小血管病變，讓部分大腦缺血受損。死掉的腦細胞救不回來，治療的重點是避免再次中風、減少新的傷害。"
+mechanism:
+  text: "大腦需要穩定的血流供應氧氣。血管堵住、破裂或變窄時，附近的神經細胞會死亡，連接各腦區的「白質」也會受損，訊息就傳不過去。受損的位置和範圍不同，症狀也不同。"
+  src: [nia-vad]
+types:
+- name: "中風後的失智"
+  nameEn: Post-stroke dementia
+  text: "一次大中風或多次小中風之後，認知功能變差。不是每個中風的人都會失智。"
+  src: [nia-vad]
+- name: "小血管病變"
+  nameEn: Cerebral small vessel disease
+  text: "腦部細小的血管慢慢受損，中風可能小到沒有感覺，磁振造影可以看到白質的變化。"
+  src: [nia-vad]
+causes:
+- text: "高血壓、糖尿病、高膽固醇和心律不整都會增加中風機會，也就提高血管性失智的風險。"
+  src: [nia-vad]
+- text: "少數人和遺傳有關。NOTCH3 基因的變化會引起體顯性腦動脈血管病變（CADASIL），讓腦部小血管受損。"
+  src: [nia-vad, mg-notch3]
+signs:
+- text: "常見的表現有做不來以前會做的事（例如繳帳單）、聽不懂指示、找不到字、迷路、忘東忘西，也可能情緒低落、易怒或失去興趣。症狀常和阿茲海默症很像，兩種病也可能同時存在。"
+  src: [nia-vad]
+detection:
+- text: "沒有單一的檢查可以確診。醫師會問病史、做認知測驗，再用磁振造影或電腦斷層看大腦有沒有中風和白質病變。"
+  src: [nhs-vad, nia-vad]
+numbers:
+- label: "台灣 65 歲以上失智者中，血管型的比例"
+  value: "22.9%"
+  asOf: "2023"
+  src: mohw-dementia
+  basis: official
+  note: "2020–2023 年全國社區調查；阿茲海默型占 56.9%"
+- label: "台灣 65 歲以上失智症人口"
+  value: "約 35 萬人"
+  asOf: "2024"
+  src: mohw-dementia
+  basis: estimate
+  note: "所有類型合計的推估值"
+care:
+- when: "確診之後"
+  text: "先處理造成血管受損的原因，例如血壓、血糖、膽固醇和心律不整，並用藥預防再次中風。這種病可能縮短壽命，但差別很大，許多人確診後還能生活好幾年。"
+  src: [nia-vad, nhs-vad]
+treatments:
+- kind: drug
+  title: "預防中風"
+  text: "用藥控制血壓、膽固醇、血糖和心律，並預防中風，減少大腦再受傷。"
+  src: [nia-vad]
+- kind: drug
+  title: "阿茲海默症的藥"
+  text: "整理 8 項試驗、4,373 人的回顧發現，donepezil 和 galantamine 能稍微提高認知測驗分數，但差距小到不太可能讓生活有感，較高劑量的副作用還比安慰劑多，例如噁心、腹瀉和頭暈。rivastigmine 的證據不足。"
+  src: [cochvad]
+- kind: lifestyle
+  title: "肌力訓練"
+  text: "2026 年發表的小型試驗中，91 名有小血管病變和輕度認知障礙的人，做一年漸進式肌力訓練，認知分數比做平衡與緊實肌肉運動的人略好；分開看時，只有女性看得出差別。"
+  src: [rt]
+taiwan:
+- text: "健保的失智症藥物限阿茲海默症和巴金森氏症失智症。給付規定寫明，臨床診斷為血管性失智症的人不建議使用這類藥。"
+  src: [nhi-dem]
+research:
+- title: "積極降血壓能不能預防失智"
+  stage: phase3
+  text: "中國農村的試驗把 326 個村隨機分組，共 33,995 名 40 歲以上、血壓沒控制好的人。和一般照護相比，積極降壓 4 年後，失智的風險低了 15%，嚴重不良事件也較少。這項研究看的是所有失智症，不只血管型。"
+  src: [bpdem]
+- title: "兩種老藥保護小血管"
+  stage: phase2
+  text: "英國的 LACI-2 試驗收了 363 名小洞梗塞中風的病人，測試心臟用藥 isosorbide mononitrate 和抗血小板藥 cilostazol。用一年後，兩種藥一起用的人較少出現認知障礙。這項試驗主要看可不可行，還需要大型三期試驗確認。"
+  src: [laci]
+genes:
+- symbol: NOTCH3
+  text: "台灣沒有中風和失智的人裡，約 0.9% 帶有 R544C 變化；小血管阻塞型中風的病人中則有 6.5%。研究也找到 3 名帶有變化的人，59 到 67 歲仍沒有症狀，但影像已看得到病變。"
+  src: [notch]
+trials:
+  cond: "Vascular Dementia"
+related: [stroke, alzheimers-disease, hypertension, atrial-fibrillation, lewy-body-dementia, type-2-diabetes]
+glossary: [ct-mri, control-group, clinical-trial, side-effect, nhi-taiwan]
+sources:
+- key: nia-vad
+  title: "Vascular Dementia: Causes, Symptoms, and Treatments"
+  publisher: 美國國家老化研究所（NIA）
+  url: "https://www.nia.nih.gov/health/vascular-dementia/vascular-dementia-causes-symptoms-and-treatments"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mg-notch3
+  title: "NOTCH3 gene: MedlinePlus Genetics"
+  publisher: 美國國家醫學圖書館（NLM）
+  url: "https://medlineplus.gov/genetics/gene/notch3/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: nhs-vad
+  title: "Vascular dementia"
+  publisher: 英國國民保健署（NHS）
+  url: "https://www.nhs.uk/conditions/vascular-dementia/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mohw-dementia
+  title: "衛生福利部公布最新臺灣社區失智症流行病學調查結果"
+  publisher: 衛生福利部
+  url: "https://www.mohw.gov.tw/cp-16-78102-1.html"
+  type: government
+  lang: zh-TW
+  published: "2024-03-21"
+  accessed: "2026-12-25"
+  note: "調查期間為 2020 至 2023 年。"
+- key: cochvad
+  title: "Cholinesterase inhibitors for vascular dementia and other vascular cognitive impairments: a network meta-analysis"
+  publisher: Cochrane Database of Systematic Reviews
+  url: "https://pubmed.ncbi.nlm.nih.gov/33704781/"
+  type: paper
+  lang: en
+  published: "2021-02-22"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: rt
+  title: "Resistance training and subcortical vascular cognitive impairment: A 12-month randomized trial"
+  publisher: Alzheimer's & Dementia
+  url: "https://pubmed.ncbi.nlm.nih.gov/41795685/"
+  type: paper
+  lang: en
+  published: "2026"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: nhi-dem
+  title: "藥品給付規定 1.3.3 失智症治療藥品（健保署 2026-11-23 版）"
+  publisher: 衛生福利部中央健康保險署條文，成大醫院血液科網站轉載
+  url: "https://nhi.hematology.tw/d/1.3.3"
+  type: law
+  lang: zh-TW
+  published: "2026-11-23"
+  accessed: "2026-12-25"
+  note: "只引用網頁逐字轉載的健保署條文。"
+- key: bpdem
+  title: "Blood pressure reduction and all-cause dementia in people with uncontrolled hypertension: an open-label, blinded-endpoint, cluster-randomized trial"
+  publisher: Nature Medicine
+  url: "https://pubmed.ncbi.nlm.nih.gov/40258956/"
+  type: paper
+  lang: en
+  published: "2025-04-21"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: laci
+  title: "Isosorbide Mononitrate and Cilostazol Treatment in Patients With Symptomatic Cerebral Small Vessel Disease: The Lacunar Intervention Trial-2 (LACI-2) Randomized Clinical Trial"
+  publisher: JAMA Neurology
+  url: "https://pubmed.ncbi.nlm.nih.gov/37222252/"
+  type: paper
+  lang: en
+  published: "2023"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: notch
+  title: "NOTCH3 cysteine-altering variant is an important risk factor for stroke in the Taiwanese population"
+  publisher: Neurology
+  url: "https://pubmed.ncbi.nlm.nih.gov/31792094/"
+  type: paper
+  lang: en
+  published: "2019-12-02"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-8
+  checkedBy: disease-checker-e
+  checkedOn: '2026-12-25'
+  notes: 逐句核對來源；改清楚膽鹼酯酶抑制劑的療效與副作用、肌力訓練與降壓試驗的對照組，以及 NOTCH3 比例的對象

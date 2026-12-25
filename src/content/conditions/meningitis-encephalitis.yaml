@@ -1,0 +1,184 @@
+kind: disease
+nameZh: 腦膜炎與腦炎
+nameEn: Meningitis and encephalitis
+aliases: [流行性腦脊髓膜炎, 流腦, 細菌性腦膜炎, 病毒性腦炎]
+group: infection
+depth: short
+codes:
+  icd10: [G00-G05, A39, A83-A87]
+spot: m-head-brain
+picture: brain
+oneLiner: 包住腦的膜或腦本身發炎，多由感染引起，細菌性的要分秒必爭
+summary: 腦膜炎是包住腦和脊髓的膜發炎，腦炎是腦組織本身發炎。病毒性腦膜炎通常較輕，很少危及性命；細菌性腦膜炎少見但很危險，大約每 6 人有 1 人死亡。發燒合併劇烈頭痛、脖子僵硬或意識改變時，必須立即就醫。好幾種細菌性腦膜炎可以用疫苗預防。
+mechanism:
+  text: 細菌平常就住在一些人的鼻子和喉嚨裡，大多無害，偶爾會進入血液，再跑到腦膜。細菌性腦膜炎患者約每 5 人有 1 人出現嚴重併發症，例如聽力受損、癲癇或肢體無力。腦炎多半是病毒侵入腦部，也可能是免疫系統誤傷自己的腦細胞，稱為自體免疫腦炎。
+  src: [who-men, ninds-men, ninds-enc]
+types:
+  - name: 細菌性腦膜炎
+    nameEn: Bacterial meningitis
+    text: 成人以肺炎鏈球菌和腦膜炎雙球菌為主，新生兒則是乙型鏈球菌。可能在幾小時內惡化。
+    src: [who-men, cdc-mening-may]
+  - name: 病毒性腦膜炎
+    nameEn: Viral meningitis
+    text: 多由腸病毒引起，很少危及性命，有些人會自己好。
+    src: [ninds-men]
+  - name: 腦炎
+    nameEn: Encephalitis
+    text: 單純疱疹病毒是重症腦炎的主要原因；台灣還有由蚊子傳播的日本腦炎。
+    src: [ml-enc, cdc-je]
+causes:
+  - text: 細菌多由咳嗽、親吻等密切接觸傳染。嬰幼兒、住宿舍或軍營的年輕人，以及脾臟或免疫功能不佳的人風險較高。
+    src: [cdc-mening, who-men]
+signs:
+  - text: 常見發燒、劇烈頭痛、脖子僵硬、怕光、嘔吐和意識混亂。腦炎還可能性格改變、抽搐或手腳無力。嬰兒可能只有發燒、嘔吐、活力差或囟門鼓起。
+    src: [who-men, ml-enc, cdc-mening-may]
+detection:
+  - text: 從腰部抽取少量腦脊髓液，找出病原。但只要懷疑是細菌性腦膜炎，就要先用抗生素，不等檢查結果。必要時加做腦部影像和腦波。
+    src: [who-men, ml-enc]
+numbers:
+  - label: 台灣流行性腦脊髓膜炎確定病例
+    value: 10 例
+    asOf: "2026-12-25"
+    src: nidss-men
+    basis: official
+    note: 只計腦膜炎雙球菌感染，2026 年截至查詢日；2025 年是 8 例
+  - label: 台灣腦炎發生率
+    value: 每 10 萬人 10.5 人
+    asOf: "2017"
+    src: tw-enc
+    basis: study
+    note: 健保資料，含各種原因。2003 年是 6.0 人；存活者約兩成在 5 年內出現癲癇
+treatments:
+  - kind: drug
+    title: 抗生素加類固醇
+    text: 懷疑細菌性腦膜炎時，會立刻給抗生素。不是大流行的情況下，會同時給類固醇，減少發炎和後遺症。和流腦患者密切接觸的人，會由衛生單位安排預防性抗生素。
+    src: [who-men, cdc-mening-may]
+  - kind: drug
+    title: 抗病毒藥與支持治療
+    text: 單純疱疹腦炎用 acyclovir 治療，不治療的話超過一半會死亡。其他病毒引起的以支持治療為主，例如補充水分、控制抽搐。
+    src: [dexenceph, ninds-enc, ml-enc]
+  - kind: vaccine
+    title: 疫苗
+    text: b 型嗜血桿菌、肺炎鏈球菌、腦膜炎雙球菌和日本腦炎都有疫苗，沒有一種疫苗能全部涵蓋。台灣核准的腦膜炎雙球菌疫苗有 A、C、W、Y 四價和 B 型兩類。
+    src: [who-men, cdc-je, tfda]
+taiwan:
+  - text: 流行性腦脊髓膜炎是第二類法定傳染病。疫苗以自費為主，鼓勵脾臟或補體缺損、愛滋病毒感染者，以及往返流行地區的人經醫師評估後接種。日本腦炎疫苗是幼兒公費常規疫苗。
+    src: [nidss-men, cdc-mening-may, cdc-je]
+research:
+  - title: 疱疹腦炎加類固醇，沒有幫助
+    stage: phase3
+    text: 英國一項 94 人的試驗，讓單純疱疹腦炎患者在抗病毒藥之外加上類固醇，或只用抗病毒藥。26 週後兩組的語言記憶分數沒有差別（71 對 69 分），不良事件也差不多。不過多數人住院約 7 天後才開始用類固醇，所以不能說明早一點給會不會有用。
+    src: [dexenceph]
+  - title: 給孕婦打的乙型鏈球菌疫苗
+    stage: phase3
+    text: 希望讓媽媽的抗體保護剛出生的寶寶。輝瑞的三期試驗 2025 年 8 月開始，預計收 6,000 名受試者，2028 年 11 月完成主要資料收集。目前還沒有這種疫苗上市。
+    src: [gbs-ph3, who-men]
+trials:
+  cond: 'meningitis OR encephalitis'
+companies: [pfizer]
+related: [pneumococcal-disease, japanese-encephalitis, herpes-simplex, enterovirus, sepsis, epilepsy]
+glossary: [vaccine, antibody, phase-3]
+sources:
+  - key: who-men
+    title: "Meningitis"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/meningitis"
+    type: government
+    lang: en
+    published: "2026-09-29"
+    accessed: "2026-12-25"
+  - key: ninds-men
+    title: "Meningitis"
+    publisher: "美國國家神經疾病與中風研究所（NINDS）"
+    url: "https://www.ninds.nih.gov/health-information/disorders/meningitis"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: ninds-enc
+    title: "Encephalitis"
+    publisher: "美國國家神經疾病與中風研究所（NINDS）"
+    url: "https://www.ninds.nih.gov/health-information/disorders/encephalitis"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: cdc-mening-may
+    title: "國內出現今年首例流行性腦脊髓膜炎死亡病例 籲請民眾注意呼吸道衛生"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/-xaFNs9WLCAPFqgUOMpwRg?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2026-05-26"
+    accessed: "2026-12-25"
+  - key: ml-enc
+    title: "Encephalitis"
+    publisher: "MedlinePlus（美國國家醫學圖書館）"
+    url: "https://medlineplus.gov/ency/article/001415.htm"
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: cdc-je
+    title: "日本腦炎疫苗（Japanese Encephalitis Vaccine）"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/G-grOKyRVHDV8yGC-8NJrw"
+    type: government
+    lang: zh-TW
+    accessed: "2026-12-25"
+  - key: cdc-mening
+    title: "流行性腦脊髓膜炎：疾病介紹"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/vbII4z_HYUKVvzQ_tkhAAQ"
+    type: government
+    lang: zh-TW
+    published: "2026-03-25"
+    accessed: "2026-12-25"
+  - key: nidss-men
+    title: "傳染病統計資料查詢系統：流行性腦脊髓膜炎確定病例"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://nidss.cdc.gov.tw/nndss/disease?id=0360"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-25"
+    accessed: "2026-12-25"
+    note: "查詢條件：全國、按年、2015–2026 年；當年數字會再更新"
+  - key: tw-enc
+    title: "Secular Trends in the Incidence of Encephalitis and Outcomes of Postencephalitic Epilepsy in Taiwan: A Nationwide Population-Based Study"
+    publisher: "Neuroepidemiology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39904321/"
+    type: paper
+    lang: en
+    published: "2025-02-04"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: dexenceph
+    title: "Safety and efficacy of adjunct dexamethasone in adults with herpes simplex virus encephalitis in the UK (DexEnceph): a multicentre, observer-blind, randomised, phase 3, controlled trial"
+    publisher: "The Lancet Neurology"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41579900/"
+    type: paper
+    lang: en
+    published: "2026-02"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: gbs-ph3
+    title: "BEATRIX: A Study to Learn About a Group B Streptococcus Vaccine in Healthy Pregnant Women and Their Babies（NCT07160244）"
+    publisher: "ClinicalTrials.gov"
+    url: "https://clinicaltrials.gov/study/NCT07160244"
+    type: registry
+    lang: en
+    published: "2026-12-08"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-12
+  checkedBy: disease-checker-f
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源並以疾管署統計系統核對病例數；更正後遺症比例的對象、類固醇的適用情況與疫苗試驗人數，刪去病毒性較常見的說法"

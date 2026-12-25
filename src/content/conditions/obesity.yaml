@@ -1,0 +1,438 @@
+kind: disease
+nameZh: 肥胖症
+nameEn: Obesity
+aliases: [肥胖, 過重, 體重過重, 代謝性肥胖]
+group: metabolic-hormone
+depth: full
+codes:
+  icd10: [E66]
+
+oneLiner: 脂肪多到傷害健康的慢性病，和食慾荷爾蒙、基因、環境都有關
+summary: 肥胖症是慢性病，不是意志力不夠。大腦、腸胃和脂肪細胞用荷爾蒙互相傳話，決定人多餓、多飽，而且體重降下來後很容易回升。台灣以身體質量指數（BMI）27 以上為肥胖，成年男性約三分之一、女性五分之一達到標準。治療從調整飲食與活動開始，必要時加上藥物或手術。2026 年美國多了口服錠和雙成分針劑，台灣還沒有核准；停藥後復胖仍是最難解的問題。
+mechanism:
+  text: 脂肪組織會分泌瘦素，告訴大腦能量夠了；腸道在吃飯後分泌 GLP-1 等荷爾蒙，讓人覺得飽。這套調節失衡、又長期吃進比消耗多的熱量時，多的能量就存成脂肪。脂肪堆在內臟和肝臟，會影響血糖、血壓和血脂，體重本身也會壓迫關節和呼吸道。
+  src: [gene-lep, niddk-factors, niddk-risk, label-wegovy]
+types:
+  - name: 體重過重
+    nameEn: Overweight
+    text: 台灣成人 BMI 24 以上、未滿 27。世界衛生組織的門檻是 25，所以不同來源的比例不能直接相比。
+    src: [survey, who]
+  - name: 肥胖
+    nameEn: Obesity
+    text: 台灣成人 BMI 27 以上；世界衛生組織與多數國外試驗用 30 以上。
+    src: [survey, who]
+  - name: 腹部肥胖
+    nameEn: Abdominal obesity
+    text: 看腰圍，男性 90 公分以上、女性 80 公分以上算過大。2021 到 2025 年的調查中，成年男女都超過一半腰圍過大。
+    src: [survey]
+  - name: 遺傳或下視丘受損造成的肥胖
+    nameEn: Monogenic / hypothalamic obesity
+    text: 少數人因為單一基因變化，或腦部控制食慾的下視丘受傷，從小或受傷後極度飢餓、快速變胖。
+    src: [mlg-lepr, fda-imcivree]
+causes:
+  - text: 吃進的熱量長期比用掉的多。高油、高糖的食物和含糖飲料、久坐，都會讓人比較容易變胖。
+    src: [niddk-factors]
+  - text: 環境的影響很大。買不買得到健康又負擔得起的食物、工作要不要一直坐著、附近有沒有地方走路，都會左右體重。世界衛生組織因此把肥胖看成社會問題，不只是個人選擇。
+    src: [niddk-factors, who]
+  - text: 基因影響食慾、脂肪存多少和存在哪裡。父母有過重或肥胖的人，機會比較高。
+    src: [niddk-factors]
+  - text: 睡眠不足會讓人比較餓、吃得比較多。有些藥物和健康問題也會讓體重增加。
+    src: [niddk-factors]
+signs:
+  - text: 肥胖常常沒有明顯不適，很多人是量體重、做健康檢查才知道。它的影響多半以其他疾病出現：第 2 型糖尿病、高血壓、心臟病、脂肪肝、痛風、膽囊疾病和部分癌症的風險都會提高。
+    src: [niddk-risk]
+  - text: 比較直接的表現包括膝蓋等關節疼痛，以及睡覺打呼、呼吸中斷。
+    src: [niddk-risk]
+detection:
+  - text: 先算 BMI：體重（公斤）除以身高（公尺）的平方。它方便，但分不出脂肪和肌肉，也看不出脂肪長在哪裡，所以要搭配腰圍。
+    src: [survey, lancet-commission]
+  - text: 2025 年一個國際專家委員會主張把肥胖分成兩類：已經影響器官功能或日常活動的「臨床肥胖症」，和還沒有影響的「臨床前肥胖」。目的是讓真的生病的人優先得到治療。這是專家的共識建議，各國不一定採用。
+    src: [lancet-commission]
+  - text: 同時檢查血壓、血糖和血脂，看有沒有已經出現的共病。很小就嚴重肥胖、餓到停不下來的孩子，可能需要驗基因。
+    src: [niddk-risk, fda-imcivree]
+numbers:
+  - label: 台灣 19 歲以上肥胖比例（BMI 27 以上）
+    value: 男性 32.4%、女性 20.0%
+    asOf: '2025'
+    src: survey
+    note: 2021 到 2025 年國民營養健康調查。
+    basis: official
+  - label: 台灣 19 歲以上過重加肥胖（BMI 24 以上）
+    value: 男性 61.5%、女性 41.0%
+    asOf: '2025'
+    src: survey
+    note: 同一項調查。腰圍過大的比例是男性 50.7%、女性 54.3%。
+    basis: official
+  - label: 全球因體重過高而死亡的估計人數
+    value: 370 萬人
+    asOf: '2023'
+    src: who
+    note: 主要是心血管疾病、糖尿病和癌症等。
+    basis: official
+care:
+  - when: 剛開始處理
+    text: 先調整飲食、活動和睡眠，設定做得到的目標。美國的建議是把半年內減掉原本體重的 5% 當成第一步，這樣就可能改善血壓、血糖。
+    src: [niddk-tx]
+  - when: 飲食與運動效果不夠
+    text: 可以加上減重藥。台灣核准的 GLP-1 類藥物，限 BMI 30 以上，或 27 以上並有高血壓、糖尿病等共病的成人，而且要搭配飲食與運動。這些都是處方藥，不適合每個人。
+    src: [tfda, mohw-glp1]
+  - when: 嚴重肥胖或合併重大共病
+    text: 可以評估減重手術。美國國家衛生研究院的說明是 BMI 35 以上；有第 2 型糖尿病或睡眠呼吸中止的人，門檻可以更低。手術後仍要長期追蹤營養。
+    src: [niddk-tx, niddk-surg-se]
+  - when: 體重降下來以後
+    text: 維持比減重難。2026 年一篇整理多項研究的分析發現，停用減重藥後體重平均每月回升 0.4 公斤，推估約 1.7 年回到治療前；停止飲食運動計畫的人則約 3.9 年。所以治療要用慢性病的方式規劃。
+    src: [bmj-regain]
+treatments:
+  - kind: lifestyle
+    title: 飲食、活動與行為支持
+    text: 所有治療的基礎。效果較好的計畫會有專業人員定期陪伴、記錄飲食和體重，並逐步增加活動量。減重不容易做到，也不容易維持，但有高血壓或糖尿病的人，減一些體重就可能有幫助。
+    src: [niddk-tx]
+  - kind: drug
+    title: 司美格魯肽（Wegovy）
+    text: 模仿腸道荷爾蒙 GLP-1，讓人比較不餓。STEP 1 試驗 1,961 人用了 68 週，體重平均減少 14.9%，安慰劑組 2.4%；約 44% 的人噁心，安慰劑組 17%。台灣核准用於成人和部分 12 歲以上青少年的體重控制。
+    drugs: [semaglutide]
+    src: [step1-paper, step1, tfda]
+  - kind: drug
+    title: tirzepatide（猛健樂）
+    text: 同時啟動 GLP-1 和 GIP 兩種腸道荷爾蒙的受體。和司美格魯肽直接比較的試驗有 751 人、72 週，體重平均減少 20.2% 對 13.7%；兩組都有約 44% 噁心。試驗由藥廠贊助，雙方都知道用哪種藥。台灣核准用於成人體重控制。
+    drugs: [tirzepatide]
+    src: [surmount5, tfda]
+  - kind: drug
+    title: 較早的減重藥
+    text: orlistat 讓腸道少吸收一部分脂肪。康纖芙是 naltrexone 和 bupropion 的複方，可能讓人比較不餓或較快覺得飽。liraglutide（善纖達）也是 GLP-1 類，3,731 人的試驗中 56 週平均減 8.4 公斤，安慰劑組 2.8 公斤；嚴重不良事件是 6.2% 對 5.0%。三種在台灣都有許可證。
+    drugs: [liraglutide]
+    src: [tfda, niddk-rx, scale]
+  - kind: surgery
+    title: 減重手術
+    text: 袖狀胃切除把胃切成香蕉狀；胃繞道把食物直接接到後段小腸，吃得少也吸收得少。術後約三分之一的人在五年內需要再次處置或住院，而且要長期補充維生素與礦物質。
+    src: [niddk-surg, niddk-surg-se]
+  - kind: targeted
+    title: 罕見遺傳型肥胖的 setmelanotide
+    text: 直接啟動大腦控制飽足感的 MC4 受體，用在 POMC、PCSK1、LEPR 基因缺陷或巴德－畢德氏症候群造成的肥胖。美國 2026 年 3 月再增加腦部下視丘受損造成的肥胖。台灣只有原料藥的許可證，沒有成品藥核准。
+    src: [fda-imcivree, fda-imcivree-letter, tfda]
+taiwan:
+  - text: 健保的 GLP-1 類藥物給付條文，只寫了控制不佳的第 2 型糖尿病，沒有減重這一項，所以用來減重要自費。
+    src: [nhi-glp1]
+  - text: 食藥署提醒，減重針是處方藥，要由醫師評估後使用，不要上網買。2023 到 2025 年共收到 21 件疑似不良反應通報。
+    src: [mohw-glp1]
+  - text: 截至 2026 年 12 月，口服的 orforglipron 和雙成分針劑 Glemway 在台灣都沒有許可證。另有 25 項和肥胖有關的三期試驗在台灣設點，正在收人或進行中。
+    src: [tfda, ct-tw]
+research:
+  - title: 剛核准的口服藥與雙成分針
+    stage: new
+    text: 美國 2026 年 4 月核准小分子口服藥 orforglipron。72 週試驗中，體重平均減少 7.8% 到 12.4%，安慰劑組 0.9%，副作用也以腸胃不適為主。12 月又核准司美格魯肽加 cagrilintide 的 Glemway，68 週平均減少 20.4%，安慰劑組 2.8%，55% 的人噁心。直接比較時，它沒有達到「不輸 tirzepatide」的目標。
+    src: [attain1, fda-foundayo, foundayo-label, label-glemway, redefine4]
+  - title: 三種荷爾蒙合一的 retatrutide
+    stage: phase3
+    text: 同時作用在 GLP-1、GIP 和升糖素三種受體。2026 年 9 月發表的三期試驗有 2,339 名沒有糖尿病的肥胖成人，80 週後體重平均減少 17.6% 到 25.0%，安慰劑組 3.9%。同類藥常見的腸胃不適也會出現。它和 tirzepatide 直接比較、以及能否減少心臟腎臟事件的試驗還沒有結果，目前沒有核准。
+    src: [nejm-reta, lancet-reta, ct-reta-tirz, ct-reta-cv]
+  - title: 換成口服藥能不能維持體重
+    stage: phase3
+    text: 376 名用針劑減重後的人，改吃 orforglipron 或安慰劑一年。原本用 tirzepatide 的人保住約 75% 的減重成果，安慰劑組約 49%；原本用司美格魯肽的是 79% 和 38%。這代表換藥可以減少復胖，但還是要持續用藥。
+    src: [attain-maintain]
+  - title: 減脂肪、留肌肉
+    stage: phase2
+    text: 抗體藥 bimagrumab 阻擋會抑制肌肉生長的訊號，希望減掉脂肪、保住肌肉。507 人的二期試驗中，它加司美格魯肽 48 週平均減 17.8 公斤，單用司美格魯肽 14.2 公斤，安慰劑 3.3 公斤。常見副作用有肌肉抽筋、腹瀉和青春痘。
+    src: [believe]
+genes:
+  - symbol: LEP
+    text: 做出瘦素，由脂肪細胞分泌，告訴大腦能量夠了。這個基因的缺陷會造成嚴重肥胖。
+    src: [gene-lep]
+  - symbol: LEPR
+    text: 瘦素的受體。壞掉時大腦收不到瘦素的訊號，會一直很餓。
+    src: [mlg-lepr]
+  - symbol: MC4R
+    text: 大腦裡管飽足感的受體。它的缺陷會造成顯性遺傳的肥胖。
+    src: [gene-mc4r]
+  - symbol: FTO
+    text: 常見變化和 BMI、肥胖風險有很強的關聯，但確切功能還沒有完全弄清楚。
+    src: [gene-fto]
+trials:
+  cond: Obesity
+related: [type-2-diabetes, metabolic-syndrome, fatty-liver-disease, sleep-apnea, hypertension, hyperlipidemia, gout, prader-willi-angelman]
+glossary: [glp-1, hormone, receptor, peptide, small-molecule, placebo, phase-3, monoclonal-antibody]
+plates: [glp1-action]
+scenes: [glp1-receptor]
+sources:
+  - key: survey
+    title: '國民營養健康調查（民國 110–114 年第三波總報告）'
+    publisher: '衛生福利部國民健康署'
+    url: 'https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=3999&pid=20557'
+    type: government
+    lang: zh-TW
+    published: '2026-12-02'
+    accessed: '2026-12-25'
+    note: '報告註明內容不代表國民健康署立場'
+  - key: who
+    title: 'Obesity and overweight'
+    publisher: '世界衛生組織（WHO）'
+    url: 'https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: niddk-factors
+    title: 'Factors Affecting Weight & Health'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/weight-management/adult-overweight-obesity/factors-affecting-weight-health'
+    type: government
+    lang: en
+    published: '2023-05'
+    accessed: '2026-12-25'
+  - key: niddk-risk
+    title: 'Health Risks of Overweight & Obesity'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/weight-management/adult-overweight-obesity/health-risks'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: niddk-tx
+    title: 'Treatment for Overweight & Obesity'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/weight-management/adult-overweight-obesity/treatment'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: niddk-surg
+    title: 'Types of Weight-loss Surgery'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/weight-management/bariatric-surgery/types'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: niddk-surg-se
+    title: 'Weight-loss Surgery Side Effects'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/weight-management/bariatric-surgery/side-effects'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: niddk-rx
+    title: 'Prescription Medications to Treat Overweight & Obesity'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/weight-management/prescription-medications-treat-overweight-obesity'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: lancet-commission
+    title: 'Definition and diagnostic criteria of clinical obesity'
+    publisher: 'The Lancet Diabetes & Endocrinology'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/39824205/'
+    type: paper
+    lang: en
+    published: '2025-01-14'
+    accessed: '2026-12-25'
+  - key: label-wegovy
+    title: 'Wegovy 美國仿單（2026 年 12 月版，含注射劑與口服錠）'
+    publisher: '美國 FDA'
+    url: 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s051lbl.pdf'
+    type: regulator
+    lang: en
+    published: '2026-12-18'
+    accessed: '2026-12-25'
+  - key: step1
+    title: 'STEP 1（NCT03548935）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT03548935'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: step1-paper
+    title: 'Once-Weekly Semaglutide in Adults with Overweight or Obesity（STEP 1）'
+    publisher: 'New England Journal of Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/33567185/'
+    type: paper
+    lang: en
+    published: '2021-02-10'
+    accessed: '2026-12-25'
+    note: '讀取的是 PubMed 摘要'
+  - key: surmount5
+    title: 'SURMOUNT-5（NCT05822830）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT05822830'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: scale
+    title: 'A Randomized, Controlled Trial of 3.0 mg of Liraglutide in Weight Management（SCALE）'
+    publisher: 'New England Journal of Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/26132939/'
+    type: paper
+    lang: en
+    published: '2015-07'
+    accessed: '2026-12-25'
+  - key: attain1
+    title: 'ATTAIN-1（NCT05869903）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT05869903'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: fda-foundayo
+    title: 'openFDA：Foundayo 核准紀錄（NDA220934）'
+    publisher: '美國 FDA（openFDA）'
+    url: 'https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA220934%22'
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: foundayo-label
+    title: 'Foundayo 美國仿單（2026 年 12 月版）'
+    publisher: '美國食品藥物管理局（FDA）'
+    url: 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220934s002lbl.pdf'
+    type: regulator
+    lang: en
+    published: '2026-12-11'
+    accessed: '2026-12-25'
+  - key: label-glemway
+    title: 'Glemway 美國仿單（2026 年 12 月版）'
+    publisher: '美國 FDA'
+    url: 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf'
+    type: regulator
+    lang: en
+    published: '2026-12-17'
+    accessed: '2026-12-25'
+  - key: redefine4
+    title: 'REDEFINE 4 主要結果'
+    publisher: 'Novo Nordisk'
+    url: 'https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=916501'
+    type: press-release
+    lang: en
+    accessed: '2026-12-25'
+  - key: bmj-regain
+    title: 'Weight regain after cessation of medication for weight management: systematic review and meta-analysis'
+    publisher: 'BMJ'
+    url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12776922/'
+    type: paper
+    lang: en
+    published: '2026-01-07'
+    accessed: '2026-12-25'
+  - key: attain-maintain
+    title: 'Orforglipron for maintenance of body weight reduction: the phase 3b ATTAIN-MAINTAIN trial'
+    publisher: 'Nature Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42120723/'
+    type: paper
+    lang: en
+    published: '2026-05-13'
+    accessed: '2026-12-25'
+  - key: nejm-reta
+    title: 'Retatrutide, a Triple Hormone Receptor Agonist, for Treatment of Obesity（TRIUMPH-1）'
+    publisher: 'New England Journal of Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42814954/'
+    type: paper
+    lang: en
+    published: '2026-09-29'
+    accessed: '2026-12-25'
+  - key: lancet-reta
+    title: 'Retatrutide in adults with obesity and type 2 diabetes（TRIUMPH-2）'
+    publisher: 'The Lancet'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42810372/'
+    type: paper
+    lang: en
+    published: '2026-09-29'
+    accessed: '2026-12-25'
+  - key: ct-reta-tirz
+    title: 'Retatrutide Compared to Tirzepatide in Adults Who Have Obesity（NCT06662383）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT06662383'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: ct-reta-cv
+    title: 'Retatrutide on Cardiovascular and Kidney Outcomes（NCT06383390）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT06383390'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: believe
+    title: 'Bimagrumab plus semaglutide alone or in combination for the treatment of obesity: a randomized phase 2 trial'
+    publisher: 'Nature Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/41772149/'
+    type: paper
+    lang: en
+    published: '2026-03-02'
+    accessed: '2026-12-25'
+  - key: fda-imcivree
+    title: 'Imcivree 美國仿單（2026 年 3 月版）'
+    publisher: '美國 FDA'
+    url: 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213793s009lbl.pdf'
+    type: regulator
+    lang: en
+    published: '2026-03-19'
+    accessed: '2026-12-25'
+  - key: fda-imcivree-letter
+    title: 'Imcivree 補充申請核准函（NDA 213793/S-009）'
+    publisher: '美國 FDA'
+    url: 'https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213793Orig1s009ltr.pdf'
+    type: regulator
+    lang: en
+    published: '2026-03-19'
+    accessed: '2026-12-25'
+  - key: gene-lep
+    title: 'LEP leptin（Gene ID 3952）'
+    publisher: 'NCBI Gene'
+    url: 'https://www.ncbi.nlm.nih.gov/gene/3952'
+    type: dataset
+    lang: en
+    accessed: '2026-12-25'
+  - key: gene-mc4r
+    title: 'MC4R melanocortin 4 receptor（Gene ID 4160）'
+    publisher: 'NCBI Gene'
+    url: 'https://www.ncbi.nlm.nih.gov/gene/4160'
+    type: dataset
+    lang: en
+    accessed: '2026-12-25'
+  - key: gene-fto
+    title: 'FTO alpha-ketoglutarate dependent dioxygenase（Gene ID 79068）'
+    publisher: 'NCBI Gene'
+    url: 'https://www.ncbi.nlm.nih.gov/gene/79068'
+    type: dataset
+    lang: en
+    accessed: '2026-12-25'
+  - key: mlg-lepr
+    title: 'Leptin receptor deficiency'
+    publisher: 'MedlinePlus Genetics（美國國家醫學圖書館）'
+    url: 'https://medlineplus.gov/genetics/condition/leptin-receptor-deficiency/'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mohw-glp1
+    title: '誤用瘦瘦針恐傷身！食藥署提醒：勿網購、須醫師開立並留意不良反應'
+    publisher: '衛生福利部'
+    url: 'https://www.mohw.gov.tw/cp-16-85380-1.html'
+    type: government
+    lang: zh-TW
+    published: '2026-02-07'
+    accessed: '2026-12-25'
+  - key: ct-tw
+    title: 'ClinicalTrials.gov API：台灣有試驗點、進行中的肥胖三期試驗'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/api/v2/studies?query.cond=obesity&query.term=AREA%5BPhase%5DPHASE3+AND+AREA%5BLocationCountry%5DTaiwan&countTotal=true'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+    note: '查詢時有 25 項招募中或進行中'
+  - key: tfda
+    title: '全部藥品許可證資料集（資料集 9122）'
+    publisher: '衛生福利部食品藥物管理署'
+    url: 'https://data.gov.tw/dataset/9122'
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+  - key: nhi-glp1
+    title: '藥品給付規定 5.1.3.2 GLP-1 受體促效劑（健保署 2026-11-23 版，附 2027-01-01 生效的修訂）'
+    publisher: '健保署條文，成大醫院血液科網站逐字轉載'
+    url: 'https://nhi.hematology.tw/d/5.1.3.2'
+    type: law
+    lang: zh-TW
+    published: '2026-11-23'
+    accessed: '2026-12-25'
+    note: '只引用網頁逐字轉載的健保署條文。'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-7
+  checkedBy: disease-checker-g
+  checkedOn: '2026-12-25'
+  notes: '重新打開全部來源逐句比對；STEP 1 減重幅度改用論文主要結果 14.9% 對 2.4%，刪掉查不到依據的健保品項說法，復胖年數改引全文'

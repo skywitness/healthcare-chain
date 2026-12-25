@@ -1,0 +1,187 @@
+kind: disease
+nameZh: 脊髓小腦共濟失調（小腦萎縮症）
+nameEn: Spinocerebellar ataxia (SCA)
+aliases: [小腦萎縮症, 脊髓小腦退化性動作協調障礙, SCA]
+group: brain-nerve
+depth: short
+codes:
+  icd10: [G11.1, G11.2, G11.8]
+  orpha:
+  - 99
+spot: m-head-brain
+picture: brain-inside
+oneLiner: "小腦慢慢退化的遺傳病，走路搖晃、說話和動作不協調"
+summary: "這不是單一疾病，而是 40 多種遺傳病的合稱。小腦負責平衡和協調，退化之後走路不穩、說話含糊、手腳不靈活。目前沒有藥能停止退化；有隨機試驗發現，復健能改善動作協調；針對致病基因的藥還在早期試驗。"
+mechanism:
+  text: "很多類型是基因裡一段 DNA 重複太多次，有些會讓蛋白質形狀錯誤、結成團塊，小腦的細胞因此死亡；也有些類型是別種基因變化。退化也可能波及大腦和神經系統的其他部位。"
+  src: [nin-sca, mg-atxn3]
+types:
+- name: "第 3 型（馬查多－約瑟夫病）"
+  nameEn: SCA3 / Machado-Joseph disease
+  text: "全球最常見，多在 20 到 50 歲發病。除了走路不穩，還可能肌肉僵硬、扭曲或睡不好。"
+  src: [nin-sca]
+- name: "第 1、2、6 型"
+  nameEn: SCA1, SCA2, SCA6
+  text: "也比較常見。第 2 型常影響視力和眼球動作，第 6 型多在 40 到 60 歲才發病，惡化較慢。"
+  src: [nin-sca, scahist]
+causes:
+- text: "體染色體顯性遺傳，父母一方有病，每個孩子有一半機會遺傳到。重複次數在傳給下一代時可能變多，因此孩子可能比父母更早發病、症狀更重。"
+  src: [nin-sca]
+signs:
+- text: "走路不穩、手腳不靈活、說話變慢或含糊、眼球動作異常，伸手拿東西時會抖。後期可能吞嚥困難、容易嗆到。"
+  src: [nin-sca]
+detection:
+- text: "醫師先看症狀和家族史，用磁振造影看腦部有沒有萎縮，再靠基因檢測確定是哪一型。沒有症狀的家人要不要驗，是個人選擇，可以先和遺傳諮詢師討論。"
+  src: [nin-sca]
+numbers:
+- label: "台灣通報為罕見疾病的人數"
+  value: "1,746 人"
+  asOf: "2026-10"
+  src: hpa-rare
+  basis: official
+  note: "累計通報數，其中 677 人已過世（死亡統計到 2026 年 6 月）"
+care:
+- when: "照顧重點"
+  text: "用復健維持走路和日常活動，用拐杖、助行器或輪椅避免跌倒，並注意吞嚥安全。藥物用來減輕僵硬、抽筋、白天嗜睡或排尿問題。"
+  src: [nin-sca]
+treatments:
+- kind: supportive
+  title: "復健"
+  text: "澳洲的試驗把 76 名遺傳性小腦共濟失調的人隨機分組。接受物理治療並持續做居家運動的人，到第 30 週共濟失調的評分仍比維持原本生活的人好 1.5 分，但日常功能的評分已看不出明顯差別。疲倦、疼痛和跌倒在兩組都常見。"
+  src: [scareh]
+- kind: drug
+  title: "減輕症狀的藥"
+  text: "巴金森氏症的藥有時能減輕顫抖和動作問題，但效果通常有限。肌肉鬆弛劑和肉毒桿菌素可以減輕僵硬，可能引起嗜睡或吞嚥困難。"
+  src: [nin-sca]
+taiwan:
+- text: "台灣做過基因調查，第 1、2、3、6、7、17 型都看得到，第 12 和 31 型則很少或沒有。食藥署的許可證裡查不到用來治療這種病的藥。"
+  src: [scatw, tfda]
+research:
+- title: "troriluzole 申請受挫"
+  stage: phase3
+  text: "這個藥的隨機試驗沒有達到主要和次要指標。公司改用三年用藥資料和自然病程比較，向美國申請上市。FDA 在 2025 年 11 月回覆，認為兩群人條件不同，不能證明有效，因此沒有核准。歐盟的申請也在 2025 年 3 月撤回。"
+  src: [crl-tro, ema-daz]
+- title: "針對致病基因與幹細胞"
+  stage: phase1
+  text: "ARO-ATXN2 針對第 2 型的 ATXN2 基因，一期試驗收了 39 人。VO659 針對第 1、3 型和亨丁頓舞蹈症，一、二期試驗預計收 68 人。台灣公司的間質幹細胞 Stemchymal 在 2021 年完成 56 人的二期試驗，登錄網站上還沒有公布結果。"
+  src: [t-aro, t-vo, t-stem]
+genes:
+- symbol: ATXN3
+  text: "CAG 重複超過 50 次會引起第 3 型，做出來的 ataxin-3 蛋白形狀錯誤。"
+  src: [mg-atxn3]
+- symbol: ATXN2
+  text: "CAG 重複過多會引起第 2 型，是 ARO-ATXN2 試驗藥的目標。"
+  src: [nin-sca, t-aro]
+- symbol: CACNA1A
+  text: "CAG 重複過多會引起第 6 型。"
+  src: [nin-sca]
+trials:
+  cond: "Spinocerebellar Ataxia"
+related: [huntingtons-disease, essential-tremor, parkinsons-disease, als, dystonia]
+glossary: [gene, dna, randomization, complete-response-letter, phase-1, phase-3, tfda]
+plates: [inheritance]
+sources:
+- key: nin-sca
+  title: "Spinocerebellar Ataxias"
+  publisher: 美國國家神經疾病與中風研究所（NINDS）
+  url: "https://www.ninds.nih.gov/health-information/disorders/spinocerebellar-ataxias"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: mg-atxn3
+  title: "ATXN3 gene: MedlinePlus Genetics"
+  publisher: 美國國家醫學圖書館（NLM）
+  url: "https://medlineplus.gov/genetics/gene/atxn3/"
+  type: government
+  lang: en
+  accessed: "2026-12-25"
+- key: scahist
+  title: "Natural history of most common spinocerebellar ataxia: a systematic review and meta-analysis"
+  publisher: Journal of Neurology
+  url: "https://pubmed.ncbi.nlm.nih.gov/32266540/"
+  type: paper
+  lang: en
+  published: "2020-04-07"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: hpa-rare
+  title: "115 年 10 月罕見疾病通報個案統計表"
+  publisher: 衛生福利部國民健康署
+  url: "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5032&pid=20531"
+  type: government
+  lang: zh-TW
+  published: "2026-11-30"
+  accessed: "2026-12-25"
+  note: "個案數至 2026-10-31，死亡數至 2026-06-30。"
+- key: scareh
+  title: "Goal-Directed Rehabilitation Versus Standard Care for Individuals with Hereditary Cerebellar Ataxia: A Multicenter, Single-Blind, Randomized Controlled Superiority Trial"
+  publisher: Annals of Neurology
+  url: "https://pubmed.ncbi.nlm.nih.gov/39520242/"
+  type: paper
+  lang: en
+  published: "2024-11-09"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: scatw
+  title: "A Review of Spinocerebellar Ataxias in Taiwan"
+  publisher: Acta Neurologica Taiwanica
+  url: "https://pubmed.ncbi.nlm.nih.gov/40471914/"
+  type: paper
+  lang: en
+  published: "2025-06-05"
+  accessed: "2026-12-25"
+  note: "讀取的是 PubMed 摘要。"
+- key: tfda
+  title: "全部藥品許可證資料集（資料集 9122）"
+  publisher: 衛生福利部食品藥物管理署
+  url: "https://data.gov.tw/dataset/9122"
+  type: dataset
+  lang: zh-TW
+  published: "2026-12"
+  accessed: "2026-12-25"
+  note: "依成分英文名查有效許可證的適應症；查不到許可證的藥視為台灣未核准。"
+- key: crl-tro
+  title: "Complete Response Letter：NDA 210862（troriluzole）"
+  publisher: 美國 FDA（openFDA）
+  url: "https://api.fda.gov/transparency/crl.json?search=text:troriluzole"
+  type: regulator
+  lang: en
+  published: "2025-11-04"
+  accessed: "2026-12-25"
+- key: ema-daz
+  title: "Dazluma（troriluzole）：Application withdrawn"
+  publisher: 歐洲藥品管理局（EMA）
+  url: "https://www.ema.europa.eu/en/medicines/human/EPAR/dazluma"
+  type: regulator
+  lang: en
+  accessed: "2026-12-25"
+  note: "公司在 2025-03-24 撤回申請。"
+- key: t-aro
+  title: "ARO-ATXN2 in Spinocerebellar Ataxia Type 2（NCT06672445）"
+  publisher: ClinicalTrials.gov
+  url: "https://clinicaltrials.gov/study/NCT06672445"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: t-vo
+  title: "VO659 in SCA1, SCA3 and HD（NCT05822908）"
+  publisher: ClinicalTrials.gov
+  url: "https://clinicaltrials.gov/study/NCT05822908"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+- key: t-stem
+  title: "Stemchymal® in Polyglutamine Spinocerebellar Ataxia（NCT02540655）"
+  publisher: ClinicalTrials.gov
+  url: "https://clinicaltrials.gov/study/NCT02540655"
+  type: registry
+  lang: en
+  accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-8
+  checkedBy: disease-checker-h
+  checkedOn: "2026-12-25"
+  notes: "逐句比對來源、試驗登錄與許可證檔；刪掉沒有來源的病友暱稱，補上不是每一型都由重複造成，以及復健試驗第 30 週日常功能沒有明顯差別。"

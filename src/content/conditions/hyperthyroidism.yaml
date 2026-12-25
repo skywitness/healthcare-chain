@@ -1,0 +1,291 @@
+kind: disease
+nameZh: 甲狀腺功能亢進
+nameEn: Hyperthyroidism
+aliases: [甲亢, 甲狀腺機能亢進, 葛瑞夫茲氏病, 突眼性甲狀腺腫]
+group: metabolic-hormone
+depth: full
+codes:
+  icd10: [E05]
+spot: m-head-thyroid
+picture: thyroid
+oneLiner: 甲狀腺素太多，全身像被踩了油門，心跳變快、人變瘦又怕熱
+summary: 甲狀腺素控制身體用能量的速度，太多時，心跳、代謝、腸胃都會變快。最常見的原因是葛瑞夫茲氏病，一種免疫系統不斷刺激甲狀腺的自體免疫疾病。治療有三條路：吃藥、放射性碘、手術。台灣絕大多數人選擇吃藥，但停藥後可能復發。研究正在從源頭下手，用藥物清掉刺激甲狀腺的抗體。
+mechanism:
+  text: 平常腦下垂體會分泌促甲狀腺素，告訴甲狀腺該做多少荷爾蒙。葛瑞夫茲氏病人的免疫系統做出一種抗體，會冒充促甲狀腺素，一直按著同一個開關（TSH 受體）不放，甲狀腺就不停製造荷爾蒙。同樣的抗體也和眼睛凸出、眼窩發炎有關。
+  src: [mlg, niddk]
+types:
+  - name: 葛瑞夫茲氏病
+    nameEn: Graves’ disease
+    text: 最常見。美國約五分之四的甲狀腺功能亢進由它造成。女性較多，常有家族史，也可能合併眼睛問題。
+    src: [niddk-graves, mlg]
+  - name: 會自己分泌荷爾蒙的結節
+    nameEn: Toxic nodules
+    text: 甲狀腺裡一個或多個結節不聽指揮，自己製造太多荷爾蒙，多半發生在年長者，通常不是癌症。
+    src: [niddk]
+  - name: 甲狀腺炎
+    nameEn: Thyroiditis
+    text: 甲狀腺發炎，存在裡面的荷爾蒙漏出來。可能發生在生產後，也可能脖子疼痛。多半是暫時的，之後反而可能變成功能低下。
+    src: [niddk, niddk-hypo]
+causes:
+  - text: 自體免疫是主因，由多個基因和環境因素共同造成，每個基因的影響都不大。自己有第 1 型糖尿病等自體免疫疾病，或近親有甲狀腺疾病的人，機會較高。
+    src: [mlg, niddk-graves]
+  - text: 女性和 60 歲以上的人較常見，生產後半年內也是容易發生的時期。
+    src: [niddk]
+  - text: 碘太多。大量吃海帶等海藻或含碘的補充品，或使用含碘的藥物，可能讓某些人的甲狀腺過度製造荷爾蒙。
+    src: [niddk]
+  - text: 抽菸會提高葛瑞夫茲氏病人出現眼睛病變的風險，而且往往比較嚴重。
+    src: [mlg]
+signs:
+  - text: 常見表現有吃得多卻變瘦、心跳快或不規則、手抖、怕熱多汗、緊張失眠、大便次數增加，脖子可能變粗。
+    src: [niddk]
+  - text: 年長者不一定這樣，可能只是沒胃口、不想與人來往，容易被當成憂鬱或失智。
+    src: [niddk]
+  - text: 少數人會突然惡化成甲狀腺風暴，症狀急速加重，有生命危險，必須立即就醫。
+    src: [nhs]
+detection:
+  - text: 抽血驗甲狀腺素和促甲狀腺素。症狀和很多疾病相似，不能只憑感覺判斷。
+    src: [niddk]
+  - text: 確定亢進後要找原因。驗 TSH 受體抗體可以確認葛瑞夫茲氏病；如果沒有抗體，再用放射性同位素掃描等方式，分辨是結節還是發炎。
+    src: [nice]
+numbers:
+  - label: 台灣健保研究收錄的新診斷病人
+    value: 114,062 人
+    asOf: '2020'
+    src: tw-mace
+    note: 2011 到 2020 年、20 歲以上、診斷後有接受治療的人。女性占 73.2%，平均 44 歲。
+    basis: study
+  - label: 台灣病人只用藥物治療的比例
+    value: 93.9%
+    asOf: '2020'
+    src: tw-mace
+    note: 同一份資料。手術 5.1%，放射性碘 1.1%。
+    basis: study
+  - label: 葛瑞夫茲氏病的盛行率
+    value: 約每 200 人 1 人
+    asOf: '2026'
+    src: mlg
+    note: 美國國家醫學圖書館的估計。
+    basis: official
+care:
+  - when: 剛確診，心悸手抖明顯
+    text: 先用乙型阻斷劑壓住心跳和手抖，幾小時內就會舒服一些。但它不會減少甲狀腺素，還要靠其他治療。
+    src: [niddk]
+  - when: 葛瑞夫茲氏病
+    text: 英國指引把放射性碘列為多數成人的首選；如果病情較輕、藥物有機會讓病情緩解，也可以先選抗甲狀腺藥。台灣的習慣不同，健保研究中九成以上的甲狀腺功能亢進病人只用藥物。藥物不能保證痊癒，停藥後要繼續追蹤。
+    src: [nice, tw-mace, niddk]
+  - when: 藥物無效或反覆復發
+    text: 可以考慮放射性碘或手術。脖子腫大壓迫到呼吸或吞嚥、或懷疑有惡性腫瘤時，以手術為主。兩種方法之後多半會變成功能低下，要補充甲狀腺素。
+    src: [nice, niddk]
+  - when: 自主結節
+    text: 多發結節造成的亢進，英國指引以放射性碘為成人首選；不適合的人可以手術切除，或長期吃抗甲狀腺藥。
+    src: [nice]
+  - when: 懷孕或準備懷孕
+    text: 要先把病情控制好再懷孕。放射性碘不能用在懷孕和哺乳的人。懷孕前三個月，醫師常改用 propylthiouracil，因為 methimazole 少數情況會影響胎兒。
+    src: [niddk]
+treatments:
+  - kind: drug
+    title: 抗甲狀腺藥
+    text: methimazole 和 propylthiouracil 讓甲狀腺少做荷爾蒙，台灣都有許可證。常見副作用是皮疹和癢；少數人會白血球大幅減少或肝臟受損。用藥期間發燒、喉嚨痛或皮膚眼睛變黃，要馬上聯絡醫師。
+    src: [niddk, tfda]
+  - kind: drug
+    title: 乙型阻斷劑
+    text: 擋住腎上腺素的作用，減輕心悸、手抖和緊張，是等待其他治療生效時的輔助。
+    src: [niddk]
+  - kind: radiation
+    title: 放射性碘
+    text: 甲狀腺會主動吸收碘。吃下帶有放射性的碘-131 後，它集中在甲狀腺，慢慢破壞製造荷爾蒙的細胞。幾乎所有人之後都會變成功能低下，需要長期補充甲狀腺素。
+    src: [niddk, tfda]
+  - kind: surgery
+    title: 甲狀腺切除
+    text: 切掉部分或全部甲狀腺。台灣一項 11 萬多人的健保研究發現，手術的人之後發生心血管事件和死亡的比例低於只吃藥的人。這是觀察研究，適合開刀的人本來可能就比較健康，不能直接說是手術的功勞。
+    src: [niddk, tw-mace]
+  - kind: immuno
+    title: 甲狀腺眼病的標靶抗體
+    text: teprotumumab 和美國 2026 年 6 月核准的 veligrotug 都阻擋眼窩組織上的 IGF-1 受體，讓凸出的眼睛退回去，但可能影響聽力、讓血糖升高。它們治的是眼睛，不是甲狀腺。台灣在 2025 年 8 月核准 teprotumumab，veligrotug 還沒有。
+    src: [fda-lumvoa, fda-tepezza, tfda]
+taiwan:
+  - text: 台大醫院等團隊的研究找到兩個和嚴重副作用有關的免疫基因型。帶有 HLA-B*38:02 或 HLA-DRB1*08:03 的人，使用抗甲狀腺藥後發生顆粒性白血球缺乏的勝算比約為 21 倍與 6 倍；兩個都有約 48 倍。這種副作用整體仍然少見。
+    src: [chen-hla, japan-hla]
+  - text: 抗甲狀腺藥和放射性碘在台灣都有許可證。能從源頭清除抗體的 FcRn 抑制劑，台灣還沒有任何一種核准用於甲狀腺功能亢進。
+    src: [tfda]
+research:
+  - title: 清除致病抗體的 FcRn 抑制劑
+    stage: phase3
+    text: 這類藥讓身體加速分解抗體，包括刺激甲狀腺的那一種。batoclimab 的小型二期試驗沒有對照組，25 人都是吃藥仍控制不好；12 週時有 19 人甲狀腺素降到正常上限以下，其中 14 人已停掉抗甲狀腺藥。efgartigimod 和 BHV-1300 已進入三期，預計 2028 年有主要結果。
+    src: [batoclimab, ct-efg, ct-bhv]
+  - title: 停藥後能維持多久
+    stage: phase2
+    text: 2026 年一篇個案報告描述，一名病人用 batoclimab 後停掉所有藥物，23 個月後甲狀腺功能仍正常。這只是一個人。後續藥物 IMVT-1402 的二期試驗預計收 210 人，主要指標是有多少人能停掉抗甲狀腺藥，而甲狀腺功能仍正常。
+    src: [case-fcrn, ct-imvt]
+  - title: 對付製造抗體的細胞
+    stage: phase2
+    text: felzartamab 瞄準分泌抗體的漿細胞，希望從更上游減少抗體。對照安慰劑的二期試驗預計收 60 人，還在收案，沒有結果。
+    src: [ct-felza]
+genes:
+  - symbol: TSHR
+    text: 做出促甲狀腺素受體，也就是抗體一直按著的開關。台灣人的全基因體分析也找到它。
+    src: [mlg, tw-gwas]
+  - symbol: HLA-B
+    text: 免疫辨識基因。在台灣和發病風險有關，其中 38:02 型和抗甲狀腺藥的嚴重副作用有關。
+    src: [tw-gwas, chen-hla]
+  - symbol: CTLA4
+    text: 免疫細胞的煞車。它的變化和發病風險有關，在台灣的研究中也出現。
+    src: [mlg, tw-gwas]
+trials:
+  cond: Graves Disease
+related: [hypothyroidism, thyroid-eye-disease, thyroid-nodule, atrial-fibrillation, osteoporosis, type-1-diabetes]
+glossary: [hormone, antibody, receptor, immune-system, radiopharmaceutical, phase-2, phase-3, monoclonal-antibody]
+sources:
+  - key: niddk
+    title: 'Hyperthyroidism (Overactive Thyroid)'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/endocrine-diseases/hyperthyroidism'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: niddk-graves
+    title: 'Graves’ Disease'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/endocrine-diseases/graves-disease'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: niddk-hypo
+    title: 'Hypothyroidism (Underactive Thyroid)'
+    publisher: '美國國家糖尿病、消化及腎臟疾病研究所（NIDDK）'
+    url: 'https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: mlg
+    title: 'Graves’ disease'
+    publisher: 'MedlinePlus Genetics（美國國家醫學圖書館）'
+    url: 'https://medlineplus.gov/genetics/condition/graves-disease/'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: nhs
+    title: 'Overactive thyroid (hyperthyroidism)'
+    publisher: '英國國民保健署（NHS）'
+    url: 'https://www.nhs.uk/conditions/overactive-thyroid-hyperthyroidism/'
+    type: government
+    lang: en
+    published: '2023-04-11'
+    accessed: '2026-12-25'
+  - key: nice
+    title: 'Thyroid disease: assessment and management（NG145）'
+    publisher: '英國國家健康與照顧卓越研究院（NICE）'
+    url: 'https://www.nice.org.uk/guidance/ng145/chapter/Recommendations'
+    type: government
+    lang: en
+    accessed: '2026-12-25'
+  - key: tw-mace
+    title: 'MACE and Hyperthyroidism Treated With Medication, Radioactive Iodine, or Thyroidectomy'
+    publisher: 'JAMA Network Open'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/38436957/'
+    type: paper
+    lang: en
+    published: '2024-03-04'
+    accessed: '2026-12-25'
+  - key: chen-hla
+    title: 'Genetic determinants of antithyroid drug-induced agranulocytosis by HLA genotyping and genome-wide association study'
+    publisher: 'Nature Communications'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/26151496/'
+    type: paper
+    lang: en
+    published: '2015-07-07'
+    accessed: '2026-12-25'
+  - key: japan-hla
+    title: 'HLA-B*39:01:01 is a novel risk factor for antithyroid drug-induced agranulocytosis in Japanese population'
+    publisher: 'The Pharmacogenomics Journal'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/32963330/'
+    type: paper
+    lang: en
+    published: '2020-09-22'
+    accessed: '2026-12-25'
+    note: '文中說明使用抗甲狀腺藥的病人約 0.1% 到 0.5% 會發生'
+  - key: tw-gwas
+    title: 'Genome-wide association study of hyperthyroidism based on electronic medical record from Taiwan'
+    publisher: 'Frontiers in Medicine'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/35991636/'
+    type: paper
+    lang: en
+    published: '2022-07-27'
+    accessed: '2026-12-25'
+  - key: fda-lumvoa
+    title: 'Lumvoa（veligrotug）美國仿單（2026 年 12 月版）'
+    publisher: '美國 FDA'
+    url: 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761530s002lbl.pdf'
+    type: regulator
+    lang: en
+    published: '2026-12-08'
+    accessed: '2026-12-25'
+    note: '首次核准日 2026-06-26 見 openFDA 的 BLA761530 紀錄'
+  - key: fda-tepezza
+    title: 'openFDA：Tepezza（teprotumumab）美國仿單'
+    publisher: '美國 FDA（openFDA）'
+    url: 'https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22TEPEZZA%22&limit=1'
+    type: regulator
+    lang: en
+    accessed: '2026-12-25'
+  - key: batoclimab
+    title: 'The FcRn Inhibitor Batoclimab Rapidly Normalizes Thyroid Function and Improves Clinical Outcomes in Graves’ Disease'
+    publisher: 'Journal of the Endocrine Society（ENDO 2025 摘要）'
+    url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12544134/'
+    type: paper
+    lang: en
+    published: '2025'
+    accessed: '2026-12-25'
+  - key: case-fcrn
+    title: 'Euthyroidism and Long-Term Remission of Graves’ Hyperthyroidism Following Treatment With an FcRn Blocker: A Case Report'
+    publisher: 'Thyroid'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/41684304/'
+    type: paper
+    lang: en
+    published: '2026-02-13'
+    accessed: '2026-12-25'
+  - key: ct-efg
+    title: 'Efgartigimod PH20 SC in Graves’ Disease（NCT07596849）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT07596849'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+    note: '另一項設計相近的三期試驗是 NCT07570316'
+  - key: ct-bhv
+    title: 'BHV-1300 in the Treatment of Adults With Graves’ Disease（NCT07661056）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT07661056'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: ct-imvt
+    title: 'IMVT-1402 for Adult Patients With Graves’ Disease（NCT07018323）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT07018323'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: ct-felza
+    title: 'Felzartamab in Adult Participants With Graves’ Disease（NCT07722546）'
+    publisher: 'ClinicalTrials.gov'
+    url: 'https://clinicaltrials.gov/study/NCT07722546'
+    type: registry
+    lang: en
+    accessed: '2026-12-25'
+  - key: tfda
+    title: '全部藥品許可證資料集（資料集 9122）'
+    publisher: '衛生福利部食品藥物管理署'
+    url: 'https://data.gov.tw/dataset/9122'
+    type: dataset
+    lang: zh-TW
+    published: '2026-12'
+    accessed: '2026-12-25'
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: disease-writer-7
+  checkedBy: disease-checker-g
+  checkedOn: '2026-12-25'
+  notes: '重新打開全部來源逐句比對；改正台灣用藥比例的對象與 IMVT-1402 試驗的主要指標'

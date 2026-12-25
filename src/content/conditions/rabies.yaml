@@ -1,0 +1,151 @@
+kind: disease
+nameZh: 狂犬病
+nameEn: Rabies
+aliases: [恐水症, 瘋狗病]
+group: infection
+depth: short
+codes:
+  icd10: [A82]
+spot: m-head-brain
+picture: brain
+oneLiner: 被帶病毒的動物抓咬而感染，發病幾乎必死，但及時處理可以預防
+summary: 狂犬病病毒經由動物的唾液，從抓咬的傷口進入人體，再沿著神經跑到大腦。一旦發病，致死率接近 100%。不過病毒跑到大腦需要時間，被抓咬後立刻沖洗傷口、儘速就醫並接種疫苗，就能預防發病。台灣的病毒目前只在鼬獾等野生動物之間流行，1959 年以後沒有人的本土病例。
+mechanism:
+  text: 病毒先在傷口附近，再往中樞神經移動，引起腦和脊髓發炎。潛伏期通常 1 到 3 個月，短則不到一週，長則一年以上；傷口愈深、離頭部愈近，通常愈快。疫苗和抗體的作用，就是在病毒進入中樞神經之前攔住它。
+  src: [who-rab, cdc-rab]
+types:
+  - name: 狂躁型
+    nameEn: Furious rabies
+    text: 激動、幻覺、怕水、怕風，幾天內因心肺衰竭死亡。
+    src: [who-rab]
+  - name: 麻痺型
+    nameEn: Paralytic rabies
+    text: 約占兩成，從傷口附近開始慢慢癱瘓，最後昏迷，容易被誤診。
+    src: [who-rab]
+causes:
+  - text: 全球 99% 的人類病例來自狗的抓咬。台灣的主要宿主是鼬獾。動物的唾液碰到傷口或黏膜也可能感染；人傳人只在理論上可能。
+    src: [who-rab, cdc-rab-feb]
+signs:
+  - text: 初期像感冒，發燒、喉嚨痛、疲倦，被咬的地方刺痛、發麻或有異樣感。之後出現躁動、吞嚥困難、怕水、抽搐和癱瘓。
+    src: [cdc-rab, who-rab]
+detection:
+  - text: 發病前還沒有世界衛生組織認可的檢驗能知道是否感染，所以要靠醫師依照接觸動物的經過和傷口判斷風險。
+    src: [who-rab]
+numbers:
+  - label: 台灣 2002 年以來的人類病例
+    value: 3 例
+    asOf: "2026-02-10"
+    src: cdc-rab-feb
+    basis: official
+    note: 2002、2012、2013 年各 1 例，都是在國外感染，全部死亡
+  - label: 台灣野生動物監測的陽性數
+    value: 137 件
+    asOf: "2026-01"
+    src: cdc-rab-feb
+    basis: official
+    note: 2023 年到 2026 年 1 月共監測 2,597 件，鼬獾 136 件、白鼻心 1 件
+treatments:
+  - kind: supportive
+    title: 被抓咬後立即處理
+    text: 疾管署的做法是：立刻用肥皂和大量流動清水沖洗傷口至少 15 分鐘，再用優碘或 70% 酒精消毒，並儘速到「人用狂犬病疫苗接種服務醫院」就醫。
+    src: [cdc-rab-feb]
+  - kind: vaccine
+    title: 暴露後疫苗與免疫球蛋白
+    text: 醫師評估有風險時，會注射能立刻中和病毒的免疫球蛋白，並安排一系列疫苗，讓身體自己產生抗體。工作上常接觸動物的人，可以事先接種疫苗。
+    src: [cdc-rab-feb, cdc-rab, who-rab]
+  - kind: supportive
+    title: 發病後
+    text: 一旦出現症狀，幾乎必然死亡，照顧以減輕痛苦、陪伴病人與家屬為主。所以重點是在發病前處理。
+    src: [who-rab]
+taiwan:
+  - text: 第一類法定傳染病。被動物抓咬後需要的疫苗和免疫球蛋白，2014 年起由健保給付，各縣市都有指定的接種醫院。
+    src: [nidss-rab, cdc-rab]
+  - text: 病毒原本只在大安溪以南的鼬獾之間流行，2023 年首度在溪北的苗栗縣發現。家犬家貓要定期打疫苗，不要碰觸或飼養野生動物。
+    src: [rab-badger, cdc-rab-feb]
+research:
+  - title: 用單株抗體取代免疫球蛋白
+    stage: phase3
+    text: 免疫球蛋白取自人或馬的血液，許多地方不易取得或太貴。印度一項 3,994 人的四期試驗，拿單株抗體和馬的免疫球蛋白比較；2026 年發表的三期試驗有 1,200 人，拿雙特異性抗體 silevimig 和人的免疫球蛋白比較。所有人都同時打疫苗，追蹤一年都沒有人發病。silevimig 組第 7 天的抗體量達到「不比較差」的標準，不良事件多為輕度到中度。台灣還沒有核准這類產品。
+    src: [who-rab, rmab-india, silevimig, tfda]
+trials:
+  cond: rabies
+companies: [sanofi]
+related: [meningitis-encephalitis, tetanus, japanese-encephalitis]
+glossary: [vaccine, monoclonal-antibody, bispecific-antibody, non-inferiority]
+sources:
+  - key: who-rab
+    title: "Rabies"
+    publisher: "世界衛生組織（WHO）"
+    url: "https://www.who.int/news-room/fact-sheets/detail/rabies"
+    type: government
+    lang: en
+    published: "2026-09-17"
+    accessed: "2026-12-25"
+  - key: cdc-rab
+    title: "狂犬病：疾病介紹"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Category/Page/iHUOIaLSAbQowJjnNGH2uQ"
+    type: government
+    lang: zh-TW
+    published: "2021-04-01"
+    accessed: "2026-12-25"
+  - key: cdc-rab-feb
+    title: "戶外活動勿觸碰或逗弄野生動物 遠離狂犬病威脅"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://www.cdc.gov.tw/Bulletin/Detail/EIzPUZsJx4y2Ana1D4soeg?typeid=9"
+    type: government
+    lang: zh-TW
+    published: "2026-02-10"
+    accessed: "2026-12-25"
+  - key: nidss-rab
+    title: "傳染病統計資料查詢系統：狂犬病確定病例"
+    publisher: "衛生福利部疾病管制署"
+    url: "https://nidss.cdc.gov.tw/nndss/disease?id=071"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12-25"
+    accessed: "2026-12-25"
+    note: "查詢條件：全國、按年、2015–2026 年；當年數字會再更新"
+  - key: rab-badger
+    title: "Possible Factors Concerning the Crossing of Formosan Ferret-Badger Rabies over the Daan River in Miaoli County, Taiwan"
+    publisher: "Animals"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39943089/"
+    type: paper
+    lang: en
+    published: "2025-01-23"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: rmab-india
+    title: "Post-exposure prophylaxis regimen of rabies monoclonal antibody and vaccine in category 3 potential exposure patients: a phase 4, open-label, randomised, active-controlled trial"
+    publisher: "The Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40783290/"
+    type: paper
+    lang: en
+    published: "2025-08-09"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: silevimig
+    title: "Comparison of Silevimig, a Novel Bispecific Anti-Rabies Monoclonal Antibody, with Human Rabies Immunoglobulin for Post-Exposure Prophylaxis: A Phase III, Randomized, Double-Blind, Non-Inferiority Trial"
+    publisher: "Clinical Infectious Diseases"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42764163/"
+    type: paper
+    lang: en
+    published: "2026-09-21"
+    accessed: "2026-12-25"
+    note: "讀取的是 PubMed 摘要。"
+  - key: tfda
+    title: "全部藥品許可證資料集（資料集 9122）"
+    publisher: "衛生福利部食品藥物管理署"
+    url: "https://data.gov.tw/dataset/9122"
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: disease-writer-12
+  checkedBy: disease-checker-f
+  checkedOn: "2026-12-25"
+  notes: "逐條核對來源、食藥署許可證與疾管署統計系統；刪去來源沒有的存活者說法，寫清楚兩項抗體試驗的期別與對照"
