@@ -31,7 +31,7 @@ const work = async () => {
   const p = await b.newPage(); p.on('pageerror', (e) => console.log('✗', e.message)); p.on('console', (m) => m.type() === 'error' && console.log('✗', m.text().slice(0, 300)));
   await p.goto(`http://127.0.0.1:${port}/`); await p.waitForFunction(() => window.studioReady); const names = new Set(await p.evaluate((u) => window.load(u), urls));
   for (let j; (j = queue.shift());) {
-    const { v, theme } = j; const parts = v.parts.map((q) => ({ ...q, color: HUE[q.color] ?? q.color, cutColor: HUE[q.cutColor] ?? q.cutColor }));
+    const { v, theme } = j; const parts = v.parts.map((q) => ({ ...q, color: (theme === 'dark' && q.dark) || (HUE[q.color] ?? q.color), cutColor: HUE[q.cutColor] ?? q.cutColor }));
     const lost = parts.filter((q) => !names.has(q.id)).map((q) => q.id); if (lost.length) console.log(`✗ ${v.id}: no part ${lost}`);
     const { url, mm } = await p.evaluate((x) => window.shoot(x), { w: 1000, h: 1000, ...v, parts, theme });
     let im = sharp(Buffer.from(url.split(',')[1], 'base64')), at;

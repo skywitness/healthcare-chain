@@ -4,6 +4,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 const alive = (pid) => { try { process.kill(pid, 0); return true; } catch { return false; } };
 export async function slot(max = 3) {
+  if (process.env['SLOT'] === 'now') return () => {}; // one quick picture that somebody is waiting for
   for (let told = false; ; ) {
     for (let i = 0; i < max; i++) {
       const d = join(tmpdir(), `healthcare-chain-slot-${i}`), f = join(d, 'pid');

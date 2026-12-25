@@ -20,10 +20,10 @@ const events = await getRecentEvents(120, 9, MAJOR_KINDS);
 const tw = companies.filter((c) => c.data.region === 'TW').length;
 const [topic, ...topics] = byOrder(diseases);
 const doors = [
-  { href: sectionHref('cancers'), title: '癌症', text: `${nC} 種癌症，現在怎麼治、研究走到哪`, organ: 'cell-cancer' },
-  { href: sectionHref('diseases'), title: '疾病', text: nD ? `${nD} 種疾病與可搜尋的總目錄` : '深度專題與 2 萬多種疾病的總目錄', organ: 'heart' },
-  LIVE.genes ? { href: sectionHref('genes'), title: '基因', text: `${topicsG.length} 篇主題、${genes.length} 個重要基因`, organ: 'chromosome' } : { href: sectionHref('learn'), title: '學習路徑', text: `${learn.length} 篇由淺入深的文章`, organ: 'helix' },
-  { href: sectionHref('drugs'), title: '藥物', text: `${drugs.length} 種藥怎麼作用、哪裡核准`, mol: 'antibody' as const },
+  { href: sectionHref('cancers'), title: '癌症', text: `${nC} 種癌症的治療與研究`, organ: 'door-cancer' },
+  { href: sectionHref('diseases'), title: '疾病', text: nD ? `${nD} 種疾病與可搜尋的總目錄` : '深度專題與 2 萬多種疾病的總目錄', organ: 'door-heart' },
+  LIVE.genes ? { href: sectionHref('genes'), title: '基因', text: `${topicsG.length} 篇主題、${genes.length} 個重要基因`, organ: 'door-chromosome' } : { href: sectionHref('learn'), title: '學習路徑', text: `${learn.length} 篇由淺入深的文章`, organ: 'hero-helix' },
+  { href: sectionHref('drugs'), title: '藥物', text: `${drugs.length} 種藥怎麼作用、哪裡核准`, pills: true },
   { href: sectionHref('chain'), title: '產業鏈', text: '14 個環節，誰做什麼、誰付錢', seg: 'cdmo' as const },
   { href: sectionHref('companies'), title: '公司', text: `${companies.length} 家公司，其中 ${tw} 家在台灣`, seg: 'pharma' as const },
 ];

@@ -1,9 +1,13 @@
 ---
-/** 首頁主視覺：透明的人體，周圍是本站會講到的東西（抗體、DNA、T 細胞、病毒載體…），加上六個入口。 */
+/**
+ * 首頁主視覺：扁平插畫的人體，五個圓形小圖排在同一個環上，各用一條線連到身體裡起作用的地方，加上六個入口。
+ * 人體與細胞由 scripts/illustrations/anatomy/views/hero.json 算圖（flat 畫法），藥、抗體與心律調節器是這裡的 SVG。
+ */
 import OrganPicture from '../anatomy/OrganPicture.astro';
 import SegmentArt from '../plates/SegmentArt.astro';
 import type { SegmentId } from '../../lib/collections';
-import { molUrl, MOLECULES, type MoleculeId } from '../plates/library';
+import type { ImageMetadata } from 'astro';
+import { molUrl, type MoleculeId } from '../plates/library';
 interface Door {
   href: string;
   title: string;
@@ -12,6 +16,7 @@ interface Door {
   organ?: string;
   mol?: MoleculeId;
   seg?: SegmentId;
+  pills?: boolean;
 }
 interface Props {
   /** the title in phrases: a line only breaks between them */
@@ -20,15 +25,28 @@ interface Props {
   doors: readonly Door[];
 }
 const { title, lede, doors } = Astro.props;
-const things: { mol?: MoleculeId; organ?: string; x: number; y: number; w: number; r: number; d: number }[] = [
-  { organ: 'helix', x: 78, y: 12, w: 62, r: -68, d: 0 },
-  { mol: 'antibody', x: 8, y: 13, w: 21, r: 12, d: 1.2 },
-  { organ: 'cell-t', x: 3, y: 58, w: 25, r: 0, d: 2.1 },
-  { mol: 'aav', x: 88, y: 55, w: 19, r: 0, d: 0.6 },
-  { mol: 'glp1-receptor', x: 91, y: 82, w: 13, r: 18, d: 1.7 },
-  { organ: 'cell-red', x: 14, y: 88, w: 15, r: -14, d: 2.8 },
-  { mol: 'hemoglobin', x: 20, y: 36, w: 9, r: 0, d: 3.1 },
-  { organ: 'virus', x: 74, y: 93, w: 12, r: 0, d: 1.4 },
+const files = import.meta.glob<{ default: ImageMetadata }>('../../assets/anatomy/hero-*.webp', { eager: true });
+const pic = (id: string, t: 'light' | 'dark') => files[`../../assets/anatomy/${id}-${t}.webp`]!.default.src;
+const PILLS = `<g transform="translate(-12 -8) rotate(-38)"><rect x="-30" y="-12" width="60" height="24" rx="12" class="f1"/><path d="M0 -12h18a12 12 0 0 1 0 24h-18z" class="f3"/><path d="M-19 -5.500h12" class="sh"/></g><g transform="translate(16 20)"><circle r="15" class="f2"/><path d="M-10.500 0h21" class="ln"/></g><g transform="translate(24 -20) rotate(20)"><circle r="9" class="f1"/></g>`;
+const arm = (s: number) => `<g transform="scale(${s} 1) translate(9 -4) rotate(42)"><rect x="-6" y="-36" width="11" height="36" rx="5.500" class="f1"/><rect x="7" y="-36" width="11" height="27" rx="5.500" class="f2"/></g>`;
+const ANTIBODY = `<g transform="translate(0 4)">${arm(1)}${arm(-1)}<rect x="-12" y="0" width="11" height="36" rx="5.500" class="f1"/><rect x="1" y="0" width="11" height="36" rx="5.500" class="f1"/><path d="M-6.500 -1v-5M6.500 -1v-5" class="ln"/></g>`;
+const PACEMAKER = `<g transform="translate(4 2)"><path d="M-24 -12c0 -12 10 -18 24 -18s24 7 24 20 -8 32 -24 32 -24 -20 -24 -34z" class="f2"/><path d="M-20 -14c2 -10 9 -12 20 -12s18 3 20 12z" class="f1"/><path d="M-12 8h6l4 -9 6 16 4 -7h6" class="ln"/><circle cx="-12" cy="-19" r="2.600" class="f3"/></g>`;
+// The drawing: 680 × 640. The body picture covers 690 × 905 mm; X and Y turn millimetres in the body into drawing units.
+const BW = 430, S = BW / 690, X = (mm: number) => +(350 + mm * S).toFixed(1), Y = (mm: number) => +(36 + (1667 - mm) * S).toFixed(1);
+const discs = [
+  { id: 'gene', t: '基因', x: 116, y: 142, k: 'research-tools', d: 0 },
+  { id: 'cell', t: '細胞', x: 74, y: 320, k: 'pharma', d: 1.4 },
+  { id: 'drug', t: '藥', x: 116, y: 498, k: 'api-materials', d: 2.6 },
+  { id: 'antibody', t: '抗體', x: 584, y: 160, k: 'biotech', d: 0.8 },
+  { id: 'device', t: '醫材', x: 612, y: 352, k: 'medical-devices', d: 2 },
+];
+/** each line ends where the thing works: cell → liver, medicine → stomach, antibody → lung, pacemaker lead → heart */
+const lines = [
+  { d: `M92 268C88 240 92 222 100 196`, k: 'research-tools' },
+  { d: `M128 322C200 326 240 ${Y(1125)} ${X(-48)} ${Y(1118)}`, k: 'pharma', at: [X(-48), Y(1118)] },
+  { d: `M168 488C250 470 330 ${Y(1010)} ${X(52)} ${Y(1090)}`, k: 'api-materials', at: [X(52), Y(1090)] },
+  { d: `M534 180C480 200 440 236 ${X(74)} ${Y(1262)}`, k: 'biotech', at: [X(74), Y(1262)] },
+  { d: `M560 340C500 320 440 340 ${X(26)} ${Y(1222)}`, k: 'medical-devices', at: [X(26), Y(1222)] },
 ];
 ---
 
@@ -42,7 +60,7 @@ const things: { mol?: MoleculeId; organ?: string; x: number; y: number; w: numbe
           {doors.map((d) => (
             <li>
               <a href={d.href}>
-                <i aria-hidden="true">{d.organ ? <OrganPicture id={d.organ} alt="" eager /> : d.mol ? <img src={molUrl(d.mol)} alt="" /> : <SegmentArt id={d.seg!} />}</i>
+                <i aria-hidden="true">{d.pills ? <svg viewBox="-46 -40 92 80" class="hh__pills" style="--k: var(--hue-api-materials)"><Fragment set:html={PILLS} /></svg> : d.organ ? <OrganPicture id={d.organ} alt="" eager /> : d.mol ? <img src={molUrl(d.mol)} alt="" /> : <SegmentArt id={d.seg!} />}</i>
                 <span><b>{d.title}</b><small>{d.text}</small></span>
               </a>
             </li>
@@ -51,12 +69,37 @@ const things: { mol?: MoleculeId; organ?: string; x: number; y: number; w: numbe
       </nav>
     </div>
     <div class="hh__art" aria-hidden="true">
-      <div class="hh__body"><OrganPicture id="hero-body" alt="" eager /></div>
-      {things.map((t) => (
-        <div class="hh__x" style={`left:${t.x}%;top:${t.y}%;width:${t.w}%;--r:${t.r}deg;--d:${-t.d}s`}>
-          {t.mol ? <img src={molUrl(t.mol)} width={Math.round(MOLECULES[t.mol].w * 30)} height={Math.round(MOLECULES[t.mol].h * 30)} alt="" decoding="async" /> : <OrganPicture id={t.organ!} alt="" eager />}
-        </div>
-      ))}
+      <svg viewBox="0 0 680 640">
+        <defs>
+          <linearGradient id="hh-fade" x2="0" y2="1"><stop offset=".74" stop-color="#fff" /><stop offset=".97" stop-color="#000" /></linearGradient>
+          <mask id="hh-body"><rect x="120" y="0" width="460" height="640" fill="url(#hh-fade)" /></mask>
+          <clipPath id="hh-disc"><circle r="50" /></clipPath>
+        </defs>
+        <circle cx="350" cy="320" r="282" class="hh__ground" />
+        <g mask="url(#hh-body)">
+          {(['light', 'dark'] as const).map((t) => <g class={`only-${t}`}><image href={pic('hero-skin', t)} x={350 - BW / 2} y="36" width={BW} height={(BW * 1180) / 900} /><image href={pic('hero-organs', t)} x={350 - BW / 2} y="36" width={BW} height={(BW * 1180) / 900} /></g>)}
+        </g>
+        {lines.map((l) => (
+          <g style={`--k: var(--hue-${l.k})`}>
+            <path d={l.d} class="hh__halo" /><path d={l.d} class="hh__line" />
+            {l.at && <circle cx={l.at[0]} cy={l.at[1]} r="6" class="hh__end" />}
+          </g>
+        ))}
+        {discs.map((d) => (
+          <g transform={`translate(${d.x} ${d.y})`} style={`--k: var(--hue-${d.k})`}>
+            <g class="hh__disc" style={`--d: ${-d.d}s`}>
+              <circle r="54" class="hh__plate" />
+              <g clip-path="url(#hh-disc)">
+                {(d.id === 'gene' || d.id === 'cell') && (['light', 'dark'] as const).map((t) => <image class={`only-${t} ${d.id === 'gene' ? 'hh__sway' : ''}`} href={pic(d.id === 'gene' ? 'hero-helix' : 'hero-cell', t)} x={d.id === 'gene' ? -39 : -46} y={d.id === 'gene' ? -44.5 : -46} width={d.id === 'gene' ? 78 : 92} height={d.id === 'gene' ? 89 : 92} />)}
+                {d.id === 'drug' && <Fragment set:html={PILLS} />}
+                {d.id === 'antibody' && <Fragment set:html={ANTIBODY} />}
+                {d.id === 'device' && <Fragment set:html={PACEMAKER} />}
+              </g>
+            </g>
+            <text y="84" text-anchor="middle">{d.t}</text>
+          </g>
+        ))}
+      </svg>
     </div>
   </div>
 </section>
@@ -133,36 +176,81 @@ const things: { mol?: MoleculeId; organ?: string; x: number; y: number; w: numbe
     display: inline-block;
   }
   .hh__art {
-    position: relative;
-    inline-size: min(100%, 36rem);
+    inline-size: min(100%, 40rem);
     margin-inline: auto;
-    aspect-ratio: 1 / 1.08;
+    padding-block-end: var(--space-5);
   }
-  .hh__body {
-    position: absolute;
-    inset: 0 14% auto;
-  }
-  .hh__x {
-    position: absolute;
-    translate: -50% -50%;
-    rotate: var(--r);
-  }
-  .hh__x img {
+  .hh__art svg {
+    display: block;
     inline-size: 100%;
     block-size: auto;
+    overflow: visible;
+  }
+  .hh__ground {
+    fill: color-mix(in oklab, var(--hue-biotech) 8%, var(--plate-bg));
+    stroke: color-mix(in oklab, var(--hue-biotech) 26%, var(--plate-bg));
+    stroke-width: 2;
+  }
+  .hh__line,
+  .hh__halo {
+    fill: none;
+    stroke-linecap: round;
+  }
+  .hh__halo {
+    stroke: color-mix(in oklab, var(--room-base) 60%, transparent);
+    stroke-width: 5;
+  }
+  .hh__line {
+    stroke: var(--k);
+    stroke-width: 2.6;
+    stroke-dasharray: 1 8;
+  }
+  .hh__end {
+    fill: var(--k);
+    stroke: var(--room-base);
+    stroke-width: 3;
+  }
+  .hh__plate {
+    fill: var(--room-base);
+    stroke: color-mix(in oklab, var(--k) 45%, var(--room-base));
+    stroke-width: 3;
+  }
+  .hh__art text {
+    font-size: 21px;
+    font-weight: 700;
+    fill: var(--c-fg);
+  }
+  :is(.hh__art, .hh__pills) :global(.f1) { fill: color-mix(in oklab, var(--k) 72%, var(--art-paper)); }
+  :is(.hh__art, .hh__pills) :global(.f2) { fill: color-mix(in oklab, var(--k) 38%, var(--art-paper)); }
+  :is(.hh__art, .hh__pills) :global(.f3) { fill: var(--art-paper); }
+  :is(.hh__art, .hh__pills) :global(.ln) { fill: none; stroke: color-mix(in oklab, var(--k) 80%, var(--art-ink)); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+  :is(.hh__art, .hh__pills) :global(.sh) { fill: none; stroke: var(--art-paper); stroke-width: 3; stroke-linecap: round; opacity: 0.7; }
+  @media (max-width: 40rem) {
+    .hh__art text {
+      font-size: 27px;
+    }
   }
   @media (prefers-reduced-motion: no-preference) {
-    .hh__x {
-      animation: hh-float 9s ease-in-out var(--d) infinite alternate;
+    .hh__disc {
+      animation: hh-float 7s ease-in-out var(--d) infinite alternate;
+    }
+    .hh__sway {
+      animation: hh-sway 6s ease-in-out infinite alternate;
+    }
+    .hh__line {
+      animation: hh-flow 2.4s linear infinite;
     }
   }
   @keyframes hh-float {
-    from {
-      transform: translateY(-1.5%) rotate(-2deg);
-    }
-    to {
-      transform: translateY(5%) rotate(3deg);
-    }
+    from { transform: translateY(-3px); }
+    to { transform: translateY(4px); }
+  }
+  @keyframes hh-sway {
+    from { transform: rotate(-7deg); }
+    to { transform: rotate(7deg); }
+  }
+  @keyframes hh-flow {
+    to { stroke-dashoffset: -18; }
   }
   @media (min-width: 62rem) {
     .hh__in {
