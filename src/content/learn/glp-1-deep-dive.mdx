@@ -1,0 +1,276 @@
+---
+title: GLP-1 減重藥深入：分子怎麼設計，下一代在比什麼
+subtitle: 從一個兩分鐘就少一半的荷爾蒙，到同時按三個開關的藥
+description: 說明藥廠怎麼把很快消失的 GLP-1 改成能撐一週的藥，為什麼加上第二、第三種荷爾蒙訊號，做成口服難在哪裡，減掉的是脂肪還是肌肉，以及哪些期待已經被試驗否定。
+level: 3
+order: 19
+track: drug
+minutes: 11
+prerequisites:
+  - drug-types
+  - read-trial-data
+next:
+  - patents-and-cliff
+  - adc-deep-dive
+  - biologics-manufacturing
+segments:
+  - pharma
+  - api-materials
+  - generics-biosimilars
+glossary:
+  - glp-1
+  - hormone
+  - receptor
+  - enzyme
+  - peptide
+  - small-molecule
+  - pharmacokinetics
+  - accelerated-approval
+  - generic-drug
+  - api
+plates:
+  - glp1-action
+keyTakeaways:
+  - 人體自己的 GLP-1 在血液裡約 1–2 分鐘就少一半，司美格魯肽經過改造，延長到約一週。
+  - 下一代的方向是多按幾個開關，但不能只數開關：Glemway 減得比司美格魯肽多，卻沒能證明不輸 tirzepatide。
+  - 司美格魯肽做成藥錠，只有約 1–2% 進到血液；打針約 89%。
+  - 一項子研究裡，減掉的體重約四分之三是脂肪，四分之一是瘦體組織。
+  - 不是每種病都有用：兩項阿茲海默症大型試驗都沒有效果。
+sources:
+  - key: pk-review
+    title: Comparative review of the pharmacokinetics and pharmacodynamics of GLP-1 receptor agonists
+    publisher: European Journal of Clinical Pharmacology
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13840485/
+    type: paper
+    lang: en
+    published: "2026-12-05"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文。
+  - key: label-wegovy
+    title: Wegovy 美國仿單（2026 年 12 月版，含注射劑與口服錠）
+    publisher: 美國 FDA
+    url: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s051lbl.pdf
+    type: regulator
+    lang: en
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+  - key: label-glemway
+    title: Glemway（semaglutide 與 cagrilintide）美國仿單
+    publisher: 美國 FDA
+    url: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573s000lbl.pdf
+    type: regulator
+    lang: en
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: fda-glemway
+    title: openFDA：Glemway 核准紀錄（NDA220573）
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA220573%22
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+  - key: triumph5-lilly
+    title: Lilly's retatrutide is the first therapy to deliver superior weight loss vs. Zepbound (tirzepatide) in head-to-head Phase 3 trial
+    publisher: 禮來（Eli Lilly，PR Newswire）
+    url: https://www.prnewswire.com/news-releases/lillys-retatrutide-is-the-first-therapy-to-deliver-superior-weight-loss-vs-zepbound-tirzepatide-in-head-to-head-phase-3-trial-302958333.html
+    type: press-release
+    lang: en
+    published: "2026-12-07"
+    accessed: "2026-12-25"
+  - key: triumph5-healio
+    title: Retatrutide bests Zepbound for weight loss
+    publisher: Healio
+    url: https://www.healio.com/news/endocrinology/20261207/retatrutide-bests-zepbound-for-weight-loss
+    type: news
+    lang: en
+    published: "2026-12-07"
+    accessed: "2026-12-25"
+  - key: triumph5-ctgov
+    title: TRIUMPH-5（NCT06662383）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06662383
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: redefine4
+    title: CagriSema demonstrated 23% weight loss in an open-label head-to-head REDEFINE 4 trial in people with obesity, the primary endpoint was not achieved
+    publisher: 諾和諾德（Novo Nordisk）
+    url: https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=916501
+    type: press-release
+    lang: en
+    published: "2026-02-23"
+    accessed: "2026-12-25"
+  - key: surmount5
+    title: SURMOUNT-5（NCT05822830）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT05822830
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: oral-review
+    title: "Oral small-molecule GLP-1 receptor agonists: a new Frontier in cardiometabolic medicine"
+    publisher: Frontiers in Pharmacology
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13562903/
+    type: paper
+    lang: en
+    published: "2026"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文。
+  - key: surmount1-dxa
+    title: Body composition changes during weight reduction with tirzepatide in the SURMOUNT-1 study of adults with obesity or overweight
+    publisher: "Diabetes, Obesity and Metabolism"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11965027/
+    type: paper
+    lang: en
+    published: "2025-05"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文。
+  - key: evoke-lancet
+    title: "Efficacy and safety of oral semaglutide 14 mg (flexible dose) in early-stage symptomatic Alzheimer's disease (evoke and evoke+): two phase 3, randomised, placebo-controlled trials"
+    publisher: The Lancet（PubMed 摘要）
+    url: https://pubmed.ncbi.nlm.nih.gov/41865758/
+    type: paper
+    lang: en
+    published: "2026-05-30"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取摘要。
+  - key: tfda-licences
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: 直接下載 https://data.fda.gov.tw/data/opendata/export/36/csv 查詢；只算未註銷的許可證，製造廠分工取自「製程」欄
+  - key: fda-liraglutide
+    title: openFDA：liraglutide 所有核准紀錄
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22LIRAGLUTIDE%22&limit=50
+    type: regulator
+    lang: en
+    accessed: "2026-12-24"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: writer-art-3
+  checkedBy: checker-art-3
+  checkedOn: "2026-12-25"
+---
+
+## 一句話解釋
+
+GLP-1 減重藥是改造過的腸道<Term id="hormone">荷爾蒙</Term>。它發出的訊號，和你吃飽飯後身體自己發出的一樣，差別在於能撐很久。藥廠現在比的是三件事：訊號撐多久、一次按幾個開關、能不能做成吃的。
+
+這一篇談分子和研發。疾病怎麼發生、主要減重試驗的結果、副作用和給付，寫在<DiseaseLink id="obesity-diabetes" />那一頁。
+
+<Plate id="glp1-action" />
+
+<Callout type="analogy" title="會卡住的門鈴">
+身體自己的 GLP-1 像按一下門鈴，響一聲就停。藥物像把按鈕設計成按下去會卡住，鈴聲持續好幾天。屋裡有三個人聽得到：胰臟、胃和大腦，各自做出反應。下一代的藥，則是同時按兩三戶的門鈴。
+</Callout>
+
+## 為什麼不能直接用人體的 GLP-1
+
+因為它太快不見。血液裡有一種叫 DPP-4 的<Term id="enzyme">酵素</Term>，會把 <Term id="glp-1">GLP-1</Term> 剪斷。人體自己的 GLP-1，半衰期大約只有 1–2 分鐘，<Cite k="pk-review" />也就是每過 1–2 分鐘，血液裡的量就少一半。
+
+藥廠做了兩個改動。以<DrugChip id="semaglutide" />為例：<Cite k="pk-review" />
+
+- **換掉會被剪的地方。** 把第 8 個胺基酸換成另一種，DPP-4 就不容易剪開。
+- **接上一段脂肪酸。** 脂肪酸會抓住血液裡的白蛋白。約 99% 的藥搭在白蛋白上，只有約 1% 是自由的，真正在作用的是這一小部分。搭在上面的藥慢慢放開，像一個隨身倉庫。
+
+改完之後，半衰期變成約一週。<Cite k="label-wegovy" />這件事有兩面。好處是訊號穩定。另一面是藥退得慢，美國仿單說，最後一次用藥後，血液裡還會留有藥物約 5 到 7 週。<Cite k="label-wegovy" />這種「藥在身體裡怎麼進、怎麼出」的研究，叫<Term id="pharmacokinetics">藥物動力學</Term>。
+
+## 一個訊號，三個地方有反應
+
+細胞表面接收訊號的零件叫<Term id="receptor">受體</Term>。GLP-1 的受體分布在好幾個地方，其中三個和減重、血糖最有關：<Cite k="pk-review" />
+
+- **胰臟**：血糖高的時候，讓胰島素增加。
+- **胃**：讓食物排空得比較慢。
+- **大腦**：增加飽足感，降低食慾。
+
+這裡有一個問題。大腦外面有一道屏障，會擋掉大部分的大分子，而這類藥又幾乎都黏在白蛋白上，怎麼進得去？一篇 2026 年的綜述整理出目前的解釋：腦幹裡有兩小塊和食慾有關的區域，本來就在屏障外面，或屏障比較弱，藥不必穿過屏障就能影響它們。<Cite k="pk-review" />
+
+## 從一個開關到三個開關
+
+有綜述認為，只按 GLP-1 這個開關，減重效果會碰到上限。<Cite k="pk-review" />所以藥廠開始加上第二、第三種荷爾蒙的訊號。
+
+| 藥 | 按哪些開關 | 美國 | 台灣<Cite k="tfda-licences" /> |
+|---|---|---|---|
+| 司美格魯肽 | GLP-1 | 已核准 | 已核准 |
+| tirzepatide | GLP-1、GIP | 已核准 | 已核准 |
+| Glemway（司美格魯肽加 cagrilintide） | GLP-1、類澱粉素 | 2026 年 12 月 17 日核准<Cite k="fda-glemway" /> | 未核准 |
+| retatrutide | GLP-1、GIP、升糖素 | 未核准，仍在試驗中<Cite k="triumph5-healio" /> | 未核准 |
+
+GIP 也是腸道荷爾蒙，<DrugChip id="tirzepatide" />用一個分子同時按 GLP-1 和 GIP。類澱粉素是身體調節食慾的另一種荷爾蒙，受體也分布在腦中和食慾有關的區域。<Cite k="label-glemway" />升糖素比較特別，這種荷爾蒙平常會讓血糖上升，加進來是因為它可能讓身體多消耗一些能量。<Cite k="pk-review" />
+
+多按開關有沒有用，要看直接比較的試驗。下面三項都拿新藥和已經上市的減重藥比：
+
+| 試驗 | 比較對象 | 人數與時間 | 體重平均變化 | 副作用 |
+|---|---|---|---|---|
+| Glemway 試驗 1（NCT05567796）<Cite k="label-glemway" /> | 司美格魯肽、cagrilintide、安慰劑 | 3,417 人，68 週 | Glemway −20.4%，司美格魯肽 −14.9%，cagrilintide −11.3%，安慰劑 −2.8% | 噁心：Glemway 55%，司美格魯肽 44%，安慰劑 13% |
+| REDEFINE 4 <Cite k="redefine4" /> | tirzepatide | 809 人，84 週 | Glemway −20.2%，tirzepatide −23.6% | 以腸胃問題最常見，公告沒有列出兩組的比例 |
+| TRIUMPH-5 <Cite k="triumph5-lilly" /> | tirzepatide | 863 人，80 週 | retatrutide −25.7%，tirzepatide −20.3% | 噁心：34.2% 比 31.8%；因副作用停藥：7.9% 比 3.9%；皮膚感覺異常：9.1% 比 2.6% |
+
+三項的結果不同方向。<DrugChip id="cagrilintide-semaglutide" />（Glemway）按兩個開關，減得比只按一個的司美格魯肽多；碰到同樣按兩個開關的 tirzepatide，卻沒有達到「不比對手差」的目標。<Cite k="redefine4" />所以不能只數開關有幾個，按哪幾個、分子怎麼設計，都會影響結果。
+
+減得多，副作用不一定跟著變多。第一列和第三列裡，減得多的那一組，表中列的副作用也比較多。但在另一項試驗 SURMOUNT-5，tirzepatide 減得比司美格魯肽多，兩組噁心的人都是 44%。<Cite k="surmount5" />
+
+讀後兩列要多留心，因為數字都是藥廠自己先公布的。REDEFINE 4 是諾和諾德在 2026 年 2 月公布，受試者和醫師都知道用的是哪一種藥。<Cite k="redefine4" />TRIUMPH-5 是雙盲，<Cite k="triumph5-ctgov" />結果出自禮來 2026 年 12 月 7 日的新聞稿，還沒有在醫學期刊發表，比較的兩種藥也都是禮來的產品。<Cite k="triumph5-lilly" />
+
+三列的數字也不能互比。TRIUMPH-5 的受試者 BMI 都在 35 以上，約一半有第二型糖尿病，而且計算時假設每個人都一直用藥；<Cite k="triumph5-lilly" />前兩列不收糖尿病人，表中的數字把中途停藥的人也算進去。<Cite k="label-glemway" /><Cite k="redefine4" />
+
+<DeepDive title="同一項試驗，為什麼會有兩個減重數字？">
+
+因為「效果」有兩種問法。
+
+第一種問：如果大家都照計畫用藥，會減多少？這樣算會排除停藥或改用其他減重藥之後的影響，數字通常比較大。禮來公布 TRIUMPH-5 時，只給了這一種。<Cite k="triumph5-lilly" />
+
+第二種問：開始用這個藥的人，不管後來有沒有停藥，平均減多少？這樣算比較接近實際使用的情況。Glemway 仿單的表格用的是第二種，註腳寫明，不管受試者有沒有停藥、有沒有改用其他減重藥或做減重手術，資料都算進去。<Cite k="label-glemway" />
+
+REDEFINE 4 兩種都有公布：照第一種算，Glemway 和 tirzepatide 是減少 23.0% 和 25.5%；照第二種算，是 20.2% 和 23.6%。<Cite k="redefine4" />所以看到兩篇報導對同一項試驗寫了不同的數字，不一定有人寫錯。先找它回答的是哪一種問題，再拿來比較。
+
+</DeepDive>
+
+## 做成吃的，難在哪裡
+
+難在吸收。這類藥多半是<Term id="peptide">胜肽</Term>，吞下去會被當成食物消化。司美格魯肽的藥錠加了一種叫 SNAC 的成分，幫它在胃裡吸收。即使這樣，也只有約 1–2% 進到血液裡，注射則是約 89%。<Cite k="label-wegovy" />換句話說，一顆藥錠裡的有效成分，絕大部分沒有派上用場，但這些原料一樣要先做出來。
+
+<DrugChip id="orforglipron" />走另一條路。它是用化學合成的<Term id="small-molecule">小分子</Term>，不會被當成蛋白質消化。一項在健康成人做的一期試驗量到，吞下去的藥約有 79% 進到血液。<Cite k="pk-review" />台灣還沒有核准這個藥。<Cite k="tfda-licences" />
+
+小分子也不是沒有風險。輝瑞也做過小分子的 GLP-1 藥，叫 lotiglipron，2023 年因為早期試驗裡有人肝指數上升而停止開發。<Cite k="oral-review" />同一個靶點，不同分子的副作用可以不一樣，每一個都要重新證明自己安全。
+
+## 減掉的是脂肪，還是肌肉？
+
+兩個都有。SURMOUNT-1 有 160 人在試驗前後各做了一次身體組成掃描，其中 124 人用 tirzepatide，36 人用安慰劑，追蹤 72 週。<Cite k="surmount1-dxa" />
+
+| 平均變化 | tirzepatide | 安慰劑 |
+|---|---|---|
+| 體重 | −21.3% | −5.3% |
+| 脂肪 | −33.9% | −8.2% |
+| 瘦體組織 | −10.9% | −2.6% |
+
+減掉的體重裡，約 75% 是脂肪，25% 是瘦體組織，兩組的比例差不多。研究者指出，許多飲食控制的研究也看到類似的比例。<Cite k="surmount1-dxa" />瘦體組織是扣掉脂肪和骨礦物質以後的部分，包含肌肉，但不等於肌肉。
+
+這份資料由藥廠贊助，人數不多，也沒有測試體能或肌力。整項 SURMOUNT-1 裡，用藥的人在問卷上說自己的體能變好，但研究者也說，還需要直接的體能測試。<Cite k="surmount1-dxa" />比例相近也不代表影響相同：減掉的總量愈多，瘦體組織少掉的量也愈多。
+
+## 不是每種病都有用
+
+這類藥的用途一直在增加。以美國的 Wegovy 為例，除了體重，仿單也列出降低心血管事件，以及有肝纖維化的脂肪性肝炎；後者屬於<Term id="accelerated-approval">加速核准</Term>，還要補做試驗確認。<Cite k="label-wegovy" />用途愈列愈長，很容易讓人以為它什麼病都能治。
+
+阿茲海默症是一個反例。先前的動物實驗，以及糖尿病人和肥胖者的用藥紀錄都暗示，用過 GLP-1 藥的人失智風險比較低。<Cite k="evoke-lancet" />諾和諾德因此贊助了兩項大型試驗，3,808 位早期病人隨機分到口服司美格魯肽或安慰劑，看兩年的變化。結果兩組退化的速度差不多：評估量表的平均惡化，第一項都是 2.3 分，第二項是 2.2 分和 2.1 分，差距沒有統計意義。用藥組有 91.2% 的人出現不良事件，安慰劑組是 84.8%。兩項試驗因此提前結束。<Cite k="evoke-lancet" />
+
+「用過這個藥的人比較少得某種病」和「這個藥能治那種病」是兩句話。前一句可能有別的原因，例如會去用新藥的人本來就比較常看醫生。要靠隨機分組的試驗，才能把這些原因排除。之後看到 GLP-1 又能治什麼的新聞，先找有沒有隨機試驗。
+
+## 和產業鏈的關係
+
+分子怎麼設計，會決定錢流到哪一段。
+
+**原料。** 胜肽藥需要大量<Term id="api">原料藥</Term>，口服胜肽因為吸收率低，需要的更多，生意落在<SegmentChip id="api-materials" />，例如瑞士的<CompanyChip id="bachem" />。小分子藥錠則走一般化學合成的路。哪一種口服藥用得多，會改變誰需要擴廠。
+
+**競爭。** <CompanyChip id="novo-nordisk" />選擇加上類澱粉素，<CompanyChip id="eli-lilly" />選擇加上 GIP 和升糖素。上面三項試驗的對照組都包含已經上市的減重藥，新藥要回答的問題，已經從「有沒有用」變成「有沒有比現有的好」。
+
+**老藥。** 比較早的 GLP-1 藥已經有<Term id="generic-drug">學名藥</Term>。美國在 2024 年 12 月 23 日核准了<DrugChip id="liraglutide" />的一款學名藥。<Cite k="fda-liraglutide" />台灣的<CompanyChip id="scinopharm" />也在 2026 年 1 月 20 日取得 liraglutide 原料藥的台灣許可證，<Cite k="tfda-licences" />可以看出台灣廠商切入的位置在原料這一段。新藥和學名藥的時間差由專利決定，請看<LearnLink id="patents-and-cliff">專利與專利懸崖</LearnLink>。
+
+下次看到「史上最強減重藥」的標題，可以先問：和誰比、數字怎麼算出來的、有多少人因為副作用停下來。

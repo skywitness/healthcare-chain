@@ -1,0 +1,264 @@
+---
+title: 生物藥怎麼生產：從一小管細胞到一瓶針劑
+subtitle: 養細胞、抓蛋白質、去病毒、裝瓶，每一關都可能讓整批報廢
+description: 跟著一批抗體藥走完細胞庫、生物反應器、純化、去除病毒到無菌充填，說明工廠為什麼貴、大槽和一次性小槽怎麼選，並用病毒汙染和充填廠查廠的真實案例看風險。
+level: 3
+order: 23
+track: drug
+minutes: 12
+prerequisites:
+  - how-drugs-are-made
+next:
+  - adc-deep-dive
+  - generics-and-biosimilars
+  - how-regulators-review
+segments:
+  - cdmo
+  - api-materials
+  - research-tools
+  - generics-biosimilars
+glossary:
+  - biologic
+  - monoclonal-antibody
+  - cell-line
+  - bioreactor
+  - upstream-downstream
+  - purification
+  - fill-finish
+  - single-use-system
+  - gmp
+  - cdmo
+  - biosimilar
+  - complete-response-letter
+  - tech-transfer
+plates:
+  - biologics-plant
+keyTakeaways:
+  - 生物藥分上游和下游：上游養細胞讓它分泌蛋白質，下游把蛋白質抓出來並洗乾淨。
+  - 傳統做法一批要養 12–15 天，再花 3–5 天純化。
+  - 工廠和設備約占抗體原料藥成本的六成，所以廠房一定要盡量填滿。
+  - 審查沒有挑出藥本身的問題，充填廠不合格也會擋住核准，apitegromab 就因此晚了將近一年。
+  - 台灣已有從抗體原料到裝瓶都在國內完成的生物相似藥。
+sources:
+  - key: cost-supply
+    title: Cost and supply considerations for antibody therapeutics
+    publisher: mAbs
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12952249/
+    type: paper
+    lang: en
+    published: "2025"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文。
+  - key: mab-process
+    title: "Optimization strategies for monoclonal antibody production: advances in simulation and artificial intelligence in bioprocessing"
+    publisher: mAbs
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13418483/
+    type: paper
+    lang: en
+    published: "2026"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文。
+  - key: ich-q5a
+    title: "ICH Q5A(R2) Guideline on viral safety evaluation of biotechnology products derived from cell lines of human or animal origin"
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/system/files/documents/scientific-guideline/ich-q5ar2-guideline-viral-safety-evaluation_step-5_en.pdf
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: ich-q5e
+    title: "ICH Q5E: Comparability of Biotechnological/Biological Products"
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q-5-e-comparability-biotechnologicalbiological-products-step-5_en.pdf
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: fda-biologics
+    title: What Are "Biologics" Questions and Answers
+    publisher: 美國 FDA
+    url: https://www.fda.gov/about-fda/center-biologics-evaluation-and-research-cber/what-are-biologics-questions-and-answers
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: label-keytruda
+    title: openFDA：Keytruda（pembrolizumab）美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.application_number:%22BLA125514%22&limit=2
+    type: regulator
+    lang: en
+    published: "2026-10-16"
+    accessed: "2026-12-25"
+  - key: ema-genzyme
+    title: Supply shortages of Cerezyme and Fabrazyme - priority access for patients most in need of treatment recommended
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/news/supply-shortages-cerezyme-fabrazyme-priority-access-patients-most-need-treatment-recommended
+    type: regulator
+    lang: en
+    published: "2009-06-25"
+    accessed: "2026-12-25"
+  - key: fda-catalent
+    title: "Warning Letter：Catalent Indiana, LLC（MARCS-CMS 718189）"
+    publisher: 美國 FDA
+    url: https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/catalent-indiana-llc-718189-11202025
+    type: regulator
+    lang: en
+    published: "2025-11-20"
+    accessed: "2026-12-25"
+  - key: srrk-crl
+    title: Scholar Rock Receives CRL from FDA for Spinal Muscular Atrophy Treatment Apitegromab
+    publisher: PharmExec
+    url: https://www.pharmexec.com/view/scholar-rock-crl-fda-spinal-muscular-atrophy-treatment-apitegromab
+    type: news
+    lang: en
+    published: "2025-09-23"
+    accessed: "2026-12-25"
+  - key: outsourced-pharma
+    title: "Catalent Says It's Not Our Facility; It Belongs To Novo Nordisk"
+    publisher: Outsourced Pharma
+    url: https://www.outsourcedpharma.com/doc/catalent-says-it-s-no-our-facility-it-belong-to-novo-nordisk-0001
+    type: news
+    lang: en
+    published: "2026-09-03"
+    accessed: "2026-12-25"
+  - key: fda-isembyld
+    title: openFDA：Isembyld（apitegromab）核准紀錄
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22APITEGROMAB%22&limit=1
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: lonza-vacaville
+    title: Lonza’s Vacaville site emerges as crown jewel in CDMO’s biologics growth strategy
+    publisher: Pharma Manufacturing
+    url: https://www.pharmamanufacturing.com/sector/contract-manufacturing/article/55412029/lonzas-vacaville-site-emerges-as-crown-jewel-in-cdmos-biologics-growth-strategy
+    type: news
+    lang: en
+    published: "2026-10-15"
+    accessed: "2026-12-25"
+  - key: samsung-rockville
+    title: Samsung Biologics completes acquisition of GSK's manufacturing facility in Rockville, Maryland
+    publisher: 三星生物製劑（PR Newswire）
+    url: https://www.prnewswire.com/news-releases/samsung-biologics-completes-acquisition-of-gsks-manufacturing-facility-in-rockville-maryland-302729835.html
+    type: press-release
+    lang: en
+    published: "2026-03-31"
+    accessed: "2026-12-25"
+  - key: samsung-q3
+    title: Samsung Biologics Reports Third Quarter 2026 Financial Results
+    publisher: 三星生物製劑（PR Newswire）
+    url: https://www.prnewswire.com/news-releases/samsung-biologics-reports-third-quarter-2026-financial-results-302915131.html
+    type: press-release
+    lang: en
+    published: "2026-10-21"
+    accessed: "2026-12-25"
+  - key: sartorius-bpm
+    title: Biopharmaceutical Manufacturing
+    publisher: Sartorius
+    url: https://www.sartorius.com/en/applications/biopharmaceutical-manufacturing
+    type: company-site
+    lang: en
+    accessed: "2026-12-25"
+  - key: tfda-licences
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: 直接下載 https://data.fda.gov.tw/data/opendata/export/36/csv 查詢；製造廠分工取自「製程」欄
+  - key: eirgenix-microbial
+    title: 亞洲生技大會台康生物藥開發平台吸睛，劉理成談 CDMO 該往何方
+    publisher: 科技新報
+    url: https://technews.tw/2026/09/11/eirgenix-cdmo/
+    type: news
+    lang: zh-TW
+    published: "2026-09-11"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: writer-art-3
+  checkedBy: checker-art-3
+  checkedOn: "2026-12-25"
+---
+
+## 一句話解釋
+
+<Term id="biologic">生物藥</Term>多半是活細胞做出來的蛋白質。工廠的工作分三段：先養出一大槽細胞，讓它們把蛋白質分泌出來；再把蛋白質從那一鍋湯裡抓出來、洗乾淨；最後在無菌環境裡裝進瓶子或針筒。
+
+<Plate id="biologics-plant" />
+
+<Callout type="analogy" title="像一座專門擠奶的牧場">
+細胞像乳牛，藥像牛奶。你要的不是牛，是牛奶。所以牧場要先養出一群品質一致的牛，給牠們吃好、控制溫度；擠出來的奶要過濾、殺菌，去掉毛髮和細菌；最後裝瓶，全程不能被汙染。牛一生病，整座牧場就得停下來。
+</Callout>
+
+為什麼不用化學合成就好？<LearnLink id="how-drugs-are-made" />那一篇說過，抗體太大也太複雜。這一篇把工廠裡面的步驟拆開來看。
+
+## 第一關：一管冷凍的細胞
+
+一切從<Term id="cell-line">細胞株</Term>開始。科學家把製造抗體的基因放進細胞，挑出又穩定、產量又高的那一株，大量複製後分裝冷凍，叫細胞庫。之後每一批藥，都從細胞庫拿出一小管解凍開始做。這樣十年後生產的藥，用的還是同一群細胞的後代。
+
+很多<Term id="monoclonal-antibody">單株抗體</Term>藥用的是倉鼠卵巢細胞，簡稱 CHO 細胞，<DrugChip id="pembrolizumab" />就是。<Cite k="label-keytruda" />細胞庫要先檢查有沒有帶病毒，因為源頭有問題，後面每一批都有問題。<Cite k="ich-q5a" />
+
+## 上游：把細胞養多
+
+生產流程習慣分成<Term id="upstream-downstream">上游和下游</Term>。上游就是養細胞。
+
+解凍的那一小管細胞太少，不能直接倒進大槽。要先在小瓶子裡養，再換到愈來愈大的槽，最後才進入正式的<Term id="bioreactor">生物反應器</Term>。<Cite k="mab-process" />大型廠的槽可以超過 12,000 公升，一批要養 12–15 天。<Cite k="cost-supply" />這段期間要持續控制溫度、養分和酸鹼度。
+
+一槽能做出多少藥？論文整理的常見範圍，是每公升培養液含 3–15 公克抗體。<Cite k="mab-process" />用低標的 3 公克來算，12,000 公升大約有 36 公斤，後面純化還會損失一些。聽起來不多，但帕博利珠單抗一瓶只裝 100 毫克，<Cite k="label-keytruda" />36 公斤換算起來是 36 萬瓶的量。
+
+## 下游：把蛋白質抓出來、洗乾淨
+
+細胞養好之後，先去掉細胞，剩下的液體裡有抗體，也有細胞碎片、其他蛋白質，還可能有病毒。<Term id="purification">純化</Term>就是把抗體以外的東西一層一層去掉，大約要 3–5 天。<Cite k="cost-supply" />
+
+<FlowSteps title="一批抗體的純化" steps={[{ title: "去細胞", detail: "離心或過濾，只留液體" }, { title: "抓抗體", detail: "通過 Protein A 管柱，抗體被抓住，其他流走" }, { title: "殺病毒", detail: "用酸讓病毒失去活性" }, { title: "再洗乾淨", detail: "去掉剩下的雜質" }, { title: "濾病毒", detail: "用孔徑極小的濾膜擋掉病毒" }]} caption="依 mAbs 期刊綜述與 ICH Q5A(R2) 整理，各廠順序與步驟會不同" />
+
+國際指引建議，可行的話，去病毒要有兩種作用方式不同、可以互補的步驟，其中一種要能對付沒有外膜的病毒。加酸對有外膜的病毒很有用，沒有外膜的小病毒則要靠濾膜擋下來。一個有效的步驟，通常要能把病毒減少到萬分之一或更低。<Cite k="ich-q5a" />
+
+## 最後一關：裝瓶
+
+抗體做好以後還是一大桶濃縮液，叫原料藥。接下來要調成可以注射的濃度，在無菌環境裡一瓶一瓶裝好，叫<Term id="fill-finish">充填</Term>。生物藥怕熱，不適合裝好之後再加熱殺菌，所以從最前面的步驟就要維持無菌。<Cite k="fda-biologics" />
+
+這一關看起來最簡單，出了問題一樣會讓藥停下來。2025 年 11 月，美國食藥署對印第安納州的一座充填廠發出警告信。這座廠原本屬於代工廠 Catalent，2024 年底由<CompanyChip id="novo-nordisk" />買下。信裡說，從 2023 年 8 月起，工廠有超過 20 筆紀錄，是在瓶塞附近發現哺乳類動物的毛髮，有些直接碰到藥；工廠後來判斷可能來自瓶塞供應商，但調查不及時，挑掉有問題的瓶子後，仍然把同一批出貨，違反了<Term id="gmp">優良製造規範（GMP）</Term>。<Cite k="fda-catalent" />
+
+受影響的是委託它的公司。業界媒體統計，至少有三家公司的上市申請因此被退。<Cite k="outsourced-pharma" />Scholar Rock 是其中一家，它的抗體藥 apitegromab 用於脊髓性肌肉萎縮症，委託這座廠充填。2025 年 9 月，食藥署發出<Term id="complete-response-letter">完整回覆函</Term>，表示不能核准，理由是這座廠的查廠結果，不是藥的療效或安全。<Cite k="srrk-crl" />公司後來把美國市場的充填移出這座廠，<Cite k="outsourced-pharma" />2026 年 9 月 11 日才拿到核准，<Cite k="fda-isembyld" />前後差了將近一年。這座廠自己的問題還沒結束：2026 年 4 月再次查廠後，食藥署仍然把它列為需要採取管制行動的等級。<Cite k="outsourced-pharma" />
+
+## 一次感染，兩種藥缺貨
+
+2009 年 6 月，美國生技公司 Genzyme 在 Allston 的工廠發現生物反應器感染了一種病毒。就目前所知，這種病毒不會讓人生病，但可能讓細胞做出來的藥變少。公司只好關廠消毒。問題是，治療高雪氏症的 Cerezyme 和治療法布瑞氏症的 Fabrazyme 都在同一座廠生產，沒有新藥可以補。歐洲主管機關因此建議，庫存先留給最需要的人。以 Cerezyme 來說，是嬰兒、兒童、青少年，以及病情正在惡化的成人。<Cite k="ema-genzyme" />
+
+這件事有兩個教訓。一座廠可以同時供應好幾種藥，也就會同時斷掉好幾種藥。還有，細胞是活的，它會生病，這是化學工廠沒有的風險。
+
+## 大鋼槽，還是一次性的袋子
+
+蓋廠時要先選路線。
+
+<Compare left={{ title: "大型不鏽鋼槽", items: ["單槽可超過 12,000 公升", "產量大時，分攤下來每公克便宜", "蓋廠久、投資大", "每批之間要清洗、滅菌"] }} right={{ title: "一次性袋式系統", items: ["常見約 2,000 公升，最大約 6,000 公升", "用完就丟，換產品快，少了清洗", "投資較小，適合用量少的藥", "袋子、濾膜等耗材要一直買"] }} caption="依 mAbs 期刊 2025 年綜述整理" />
+
+<Term id="single-use-system">一次性系統</Term>想增加產量，做法是多放幾個同樣大小的槽，不是換成更大的槽。如果一種藥的用量很大，這樣做的總投資，反而可能比蓋大鋼槽還高。<Cite k="cost-supply" />
+
+錢花在哪裡？同一篇綜述引用的研究估計，用傳統做法生產抗體原料藥，廠房和設備約占成本 59%，原料和耗材 18%，人力 15%，品質管制 8%。<Cite k="cost-supply" />近六成是蓋好就得付的錢，所以產線空著最傷，代工廠才會這麼在意「滿載」。
+
+那藥價貴，是因為難做嗎？不全然是。各家估計差很多，從藥價的 1% 到 19% 都有；<Term id="biosimilar">生物相似藥</Term>價格低，製造成本占的比例就高一些，中位數約 25%。<Cite k="cost-supply" />剩下的還有研發、行銷和利潤。
+
+<DeepDive title="為什麼不能隨便換一個步驟？">
+
+因為生物藥沒有辦法只靠檢驗成品，就證明新舊兩種做法完全一樣。換一種培養基、換一座工廠，甚至換一個更大的槽，蛋白質上的細節都可能改變。
+
+國際指引的要求是「可比性」：不必證明一模一樣，但要證明改變前後高度相似，而且剩下的差異不會影響療效和安全。如果用分析方法就能說清楚，不必重做臨床試驗；如果看得出差異，又不知道有沒有影響，就可能要補做動物或人體試驗。<Cite k="ich-q5e" />
+
+把製程從一座廠搬到另一座廠，叫<Term id="tech-transfer">技術移轉</Term>。上面 Scholar Rock 的例子可以看出，沒有第二座工廠備援，一次查廠就能讓整個產品停下來。
+
+</DeepDive>
+
+## 和產業鏈的關係
+
+**代工。** 廠房貴、又怕閒置，所以不少公司把生產交給 <Term id="cdmo">CDMO</Term>，也就是<SegmentChip id="cdmo" />這一環。大型代工廠常用總容量說明規模：<CompanyChip id="samsung-biologics" />在 2026 年 3 月達到 84.5 萬公升，<Cite k="samsung-rockville" />第三季時一到四廠都滿載。<Cite k="samsung-q3" /><CompanyChip id="lonza" />光是加州的瓦卡維爾廠就有 33.2 萬公升，用的是 12,000 和 25,000 公升的鋼槽。<Cite k="lonza-vacaville" />
+
+**設備和耗材。** 反應器、濾膜、一次性袋子和純化材料來自<SegmentChip id="research-tools" />的公司，例如<CompanyChip id="sartorius" />就提供從培養、純化到充填的整套設備。<Cite k="sartorius-bpm" />瓶塞和針筒屬於<SegmentChip id="api-materials" />，上面的毛髮事件說明，這種小零件一樣能讓整批藥出問題。
+
+**台灣。** 台灣有一個從頭到尾都在國內完成的例子。<CompanyChip id="eirgenix" />的 trastuzumab 生物相似藥「益康平」，許可證登記抗體原料藥在台康的竹北廠生產，成品在<CompanyChip id="formosa-labs" />的蘆竹廠製造和包裝，其中一種規格附的溶劑由友杏的中科廠製造。<Cite k="tfda-licences" />台康另外在竹北蓋了用微生物生產蛋白質的新廠，產能約 1,500 公升，原本汐止廠約 150 公升。<Cite k="eirgenix-microbial" />和國際大廠相比，規模仍然小很多。
+
+看到「某某藥廠擴建生物藥工廠」的新聞，可以先問：是養細胞的產能，還是裝瓶的產能？槽有多大，準備做誰的藥？通過查廠了沒有？

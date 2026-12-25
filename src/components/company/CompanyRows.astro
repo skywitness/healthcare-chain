@@ -7,8 +7,10 @@ import { companyHref } from '../../lib/paths';
 interface Props {
   companies: ReadonlyArray<CollectionEntry<'companies'>>;
   showSegment?: boolean | undefined;
+  /** inside <FilterBar>: adds the search text and filter values */
+  filter?: boolean | undefined;
 }
-const { companies, showSegment = false } = Astro.props;
+const { companies, showSegment = false, filter = false } = Astro.props;
 ---
 
 <ul class="crow" role="list">
@@ -17,11 +19,7 @@ const { companies, showSegment = false } = Astro.props;
       const s = segmentMeta(d.primarySegment)!;
       return (
         <li
-          data-item
-          data-layer={s.layer}
-          data-region={d.region}
-          data-depth={d.depth}
-          data-q={[d.nameZh, d.name, ...d.aliases, d.role, s.title, ...d.listings.map((l) => l.ticker)].join(' ')}
+          {...(filter ? { 'data-item': '', 'data-layer': s.layer, 'data-region': d.region, 'data-depth': d.depth, 'data-q': [d.nameZh, d.name, ...d.aliases, d.role, s.title, ...d.listings.map((l) => l.ticker)].join(' ') } : {})}
           style={`--k: var(--hue-${s.id})`}
         >
           <a href={companyHref(id)}>

@@ -1,0 +1,666 @@
+---
+title: 癌症（標靶、免疫、ADC、細胞治療）
+titleEn: Cancer (Targeted, Immunotherapy, ADC & Cell Therapy)
+tagline: 從殺掉長得快的細胞，走向鎖定癌細胞，或讓免疫系統自己動手
+description: 癌症是基因改變讓細胞失控生長。這一頁說明標靶藥、免疫藥、抗體藥物複合體和 CAR-T 怎麼作用，試驗裡的存活數字怎麼讀，台灣健保付了什麼，以及代工、檢測和生物相似藥受到的影響。
+keyFacts:
+- label: 台灣一年新診斷的癌症人數
+  value: 13 萬 8,051 人
+  asOf: '2023'
+  src: hpa-registry
+  basis: official
+  note: 比 2022 年多 7,758 人。前三名是肺癌、大腸癌和女性乳癌，診斷年齡的中位數是 65 歲。這是 2026 年 12 月時最新的年度報告。
+- label: 台灣一年死於癌症的人數
+  value: 5 萬 4,838 人
+  asOf: '2025'
+  src: mohw-death
+  basis: official
+  note: 占全部死亡約 27%。扣掉年齡結構影響後，死亡率是每 10 萬人 111.5 人，比 2024 年的 113.3 人低。
+- label: 台灣健保的癌症藥費
+  value: 668 億點
+  asOf: '2025'
+  src: udn-cost
+  basis: media
+  note: 健保署統計，聯合報報導。2023 年是 554.8 億點。點是健保的計價單位，實際換到的金額會浮動。
+- label: 台灣有藥品許可證的 ADC
+  value: 13 種
+  asOf: '2026-12'
+  src: tfda-licences
+  basis: official
+  note: 本站依食藥署資料集的有效許可證，用成分名計算，同一種藥的不同劑量只算一次。
+- label: 進行中的 ADC、雙特異性抗體與 CAR-T 三期試驗
+  value: 313 項
+  asOf: '2026-12-24'
+  src: ctgov-cancer
+  basis: official
+  note: 其中 115 項在台灣有試驗點。只算這幾類藥，不是全部的癌症試驗。
+drugs:
+- imatinib
+- trastuzumab
+- rituximab
+- bevacizumab
+- osimertinib
+- sotorasib
+- amivantamab
+- zanubrutinib
+- ribociclib
+- olaparib
+- enzalutamide
+- lenalidomide
+- pembrolizumab
+- nivolumab
+- ivonescimab
+- trastuzumab-deruxtecan
+- datopotamab-deruxtecan
+- sacituzumab-govitecan
+- enfortumab-vedotin
+- teclistamab
+- tarlatamab
+- tisagenlecleucel
+- axicabtagene-ciloleucel
+- ciltacabtagene-autoleucel
+- lutetium-vipivotide-tetraxetan
+- lutetium-dotatate
+companies:
+- merck-msd
+- bristol-myers-squibb
+- roche
+- astrazeneca
+- daiichi-sankyo
+- novartis
+- gilead
+- johnson-johnson
+- amgen
+- pfizer
+- astellas
+- beone
+- akeso
+- lonza
+- eirgenix
+- formosa-labs
+- lotus
+- synmosa
+- orient-europharma
+segments:
+- pharma
+- cdmo
+- diagnostics-imaging
+- biotech
+- generics-biosimilars
+- payers
+trialSnapshot: cancer
+glossary:
+- accelerated-approval
+- adc
+- biosimilar
+- bispecific-antibody
+- car-t
+- checkpoint-inhibitor
+- chemotherapy
+- confidence-interval
+- global-budget
+- hazard-ratio
+- immunotherapy
+- milestone-payment
+- mutation
+- ngs
+- overall-survival
+- progression-free-survival
+- small-molecule
+- targeted-therapy
+- upfront-payment
+asOf: '2026-12-25'
+lastVerified: '2026-12-25'
+editorial:
+  status: fact-checked
+  author: writer-dis-1
+  checkedBy: checker-dis-1
+  checkedOn: '2026-12-25'
+sources:
+- key: nci-what
+  title: What Is Cancer?
+  publisher: 美國國家癌症研究所（NCI）
+  url: https://www.cancer.gov/about-cancer/understanding/what-is-cancer
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: nci-targeted
+  title: Targeted Therapy for Cancer
+  publisher: 美國國家癌症研究所（NCI）
+  url: https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: nci-checkpoint
+  title: Immune Checkpoint Inhibitors
+  publisher: 美國國家癌症研究所（NCI）
+  url: https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/checkpoint-inhibitors
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: nci-cart
+  title: 'CAR T Cells: Engineering Patients’ Immune Cells to Treat Their Cancers'
+  publisher: 美國國家癌症研究所（NCI）
+  url: https://www.cancer.gov/about-cancer/treatment/research/car-t-cells
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: hpa-registry
+  title: 公布112年國人癌症登記資料分析結果 守護健康未來 從癌症篩檢開始
+  publisher: 衛生福利部國民健康署
+  url: https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=19734
+  type: government
+  lang: zh-TW
+  published: '2025-12-30'
+  accessed: '2026-12-25'
+- key: mohw-death
+  title: 國人死亡人數連續3年下降 十大死因中6項死因人數、死亡率都減少
+  publisher: 衛生福利部
+  url: https://www.mohw.gov.tw/cp-16-86970-1.html
+  type: government
+  lang: zh-TW
+  published: '2026-06-22'
+  accessed: '2026-12-25'
+- key: mohw-death-slides
+  title: 114年國人死因統計結果（簡報）
+  publisher: 衛生福利部統計處
+  url: https://www.mohw.gov.tw/dl-100916-73f4ce53-0d62-4d3e-86bf-0f0af23e9349.html
+  type: government
+  lang: zh-TW
+  published: 2026-06
+  accessed: '2026-12-25'
+- key: udn-cost
+  title: 健保署公布去年十大癌症藥費支出 「這癌症」藥費暴增令人驚訝
+  publisher: 聯合新聞網
+  url: https://udn.com/news/story/7266/9408850
+  type: news
+  lang: zh-TW
+  published: '2026-03-28'
+  accessed: '2026-12-25'
+- key: tfda-licences
+  title: 全部藥品許可證資料集（資料集 9122）
+  publisher: 衛生福利部食品藥物管理署
+  url: https://data.gov.tw/dataset/9122
+  type: dataset
+  lang: zh-TW
+  published: 2026-12
+  accessed: '2026-12-25'
+  note: 下載檔 https://data.fda.gov.tw/data/opendata/export/36/csv，每張許可證都列出製造廠與製程
+- key: ctgov-cancer
+  title: ClinicalTrials.gov API：進行中的 ADC、雙特異性抗體與 CAR-T 三期試驗
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/api/v2/studies
+  type: registry
+  lang: en
+  accessed: '2026-12-24'
+- key: fda-gleevec
+  title: openFDA：Gleevec 核准紀錄（NDA021335）
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA021335%22
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: mohw-egfr
+  title: 接軌國際治療指引 健保10月起擴大給付 第三代標靶藥osimertinib成分藥品
+  publisher: 衛生福利部
+  url: https://www.mohw.gov.tw/cp-16-80274-1.html
+  type: government
+  lang: zh-TW
+  published: '2024-10-17'
+  accessed: '2026-12-25'
+- key: label-herceptin
+  title: openFDA：Herceptin 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22HERCEPTIN%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-11-13'
+  accessed: '2026-12-25'
+- key: label-avastin
+  title: openFDA：Avastin 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22AVASTIN%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-10-06'
+  accessed: '2026-12-25'
+- key: label-keytruda
+  title: openFDA：Keytruda Qlex 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22KEYTRUDA%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-10-16'
+  accessed: '2026-12-25'
+- key: label-opdivo
+  title: openFDA：Opdivo Qvantig 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22OPDIVO%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-05-12'
+  accessed: '2026-12-25'
+- key: label-enhertu
+  title: openFDA：Enhertu 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ENHERTU%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-05-15'
+  accessed: '2026-12-25'
+- key: label-trodelvy
+  title: openFDA：Trodelvy 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22TRODELVY%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-12-09'
+  accessed: '2026-12-25'
+- key: label-datroway
+  title: openFDA：Datroway 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22DATROWAY%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-12-18'
+  accessed: '2026-12-25'
+- key: label-padcev
+  title: openFDA：Padcev 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22PADCEV%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-08-04'
+  accessed: '2026-12-25'
+- key: label-tecvayli
+  title: openFDA：Tecvayli 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22TECVAYLI%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-12-14'
+  accessed: '2026-12-25'
+- key: label-imdelltra
+  title: openFDA：Imdelltra 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22IMDELLTRA%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-09-11'
+  accessed: '2026-12-25'
+- key: label-yescarta
+  title: openFDA：Yescarta 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22YESCARTA%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-08-06'
+  accessed: '2026-12-25'
+- key: label-carvykti
+  title: openFDA：Carvykti 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22CARVYKTI%22&limit=1
+  type: regulator
+  lang: en
+  published: '2025-10-16'
+  accessed: '2026-12-25'
+- key: label-pluvicto
+  title: openFDA：Pluvicto 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22PLUVICTO%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-08-12'
+  accessed: '2026-12-25'
+- key: label-lutathera
+  title: openFDA：Lutathera 美國仿單
+  publisher: 美國 FDA（openFDA）
+  url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LUTATHERA%22&limit=1
+  type: regulator
+  lang: en
+  published: '2026-01-15'
+  accessed: '2026-12-25'
+- key: flaura
+  title: FLAURA（NCT02296125）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT02296125
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: keynote-024
+  title: KEYNOTE-024（NCT02142738）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT02142738
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: db04
+  title: DESTINY-Breast04（NCT03734029）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT03734029
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: zuma-7
+  title: ZUMA-7（NCT03391466）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT03391466
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: harmoni-paper
+  title: 'Ivonescimab plus chemotherapy versus placebo plus chemotherapy in patients with advanced EGFR-mutated non-small-cell lung cancer after disease progression on EGFR tyrosine kinase inhibitor therapy (HARMONi)'
+  publisher: The Lancet Oncology
+  url: https://pubmed.ncbi.nlm.nih.gov/42636833/
+  type: paper
+  lang: en
+  published: 2026-09
+  accessed: '2026-12-25'
+  note: 讀取的是 PubMed 摘要。隨機分派 438 人；登錄頁 NCT06396065 的實際收案數寫 420 人，本站採用論文的數字
+- key: akeso-2024
+  title: Ivonescimab in Combination with Chemotherapy Approved in China by NMPA for 2L+ EGFRm NSCLC based on HARMONi-A Clinical Trial
+  publisher: 康方生物（Akeso）
+  url: https://www.akesobio.com/en/media/akeso-news/240531/
+  type: press-release
+  lang: en
+  published: '2024-05-31'
+  accessed: '2026-12-25'
+- key: summit-crl
+  title: Summit Therapeutics Provides Update Regarding Ivonescimab Biologics License Application
+  publisher: Summit Therapeutics
+  url: https://s206.q4cdn.com/652410165/files/doc_news/Summit-Therapeutics-Provides-Update-Regarding-Ivonescimab-Biologics-License-Application-2026.pdf
+  type: press-release
+  lang: en
+  published: '2026-11-15'
+  accessed: '2026-12-25'
+- key: harmoni-2
+  title: Ivonescimab Significantly Improves Overall Survival vs Pembrolizumab in PD-L1–Positive Advanced NSCLC
+  publisher: The ASCO Post
+  url: https://ascopost.com/articles/2026/09-september/ivonescimab-significantly-improves-overall-survival-vs-pembrolizumab-in-pd-l1-positive-advanced-nsclc/
+  type: news
+  lang: en
+  published: 2026-09
+  accessed: '2026-12-25'
+- key: harmoni-3
+  title: Clinical Study of Ivonescimab for First-line Treatment of Metastatic NSCLC Patients（NCT05899608）
+  publisher: ClinicalTrials.gov
+  url: https://clinicaltrials.gov/study/NCT05899608
+  type: registry
+  lang: en
+  accessed: '2026-12-25'
+- key: harmoni-3-pr
+  title: Ivonescimab Plus Chemo Demonstrates Statistically Significant & Clinically Meaningful PFS Improvement Compared to Pembrolizumab Plus Chemo in 1L Squamous NSCLC
+  publisher: Summit Therapeutics
+  url: https://s206.q4cdn.com/652410165/files/doc_news/Ivonescimab-Plus-Chemo-Demonstrates-Statistically-Significant--Clinically-Meaningful-PFS-Improvement-Compared-to-Pembrolizumab-Plus-C-EKLVE.pdf
+  type: press-release
+  lang: en
+  published: '2026-11-30'
+  accessed: '2026-12-25'
+- key: fda-onc
+  title: Oncology (Cancer)/Hematologic Malignancies Approval Notifications
+  publisher: 美國 FDA
+  url: https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications
+  type: regulator
+  lang: en
+  published: '2026-12-21'
+  accessed: '2026-12-25'
+- key: fda-accelerated
+  title: Accelerated Approval Program
+  publisher: 美國 FDA
+  url: https://www.fda.gov/drugs/nda-and-bla-approvals/accelerated-approval-program
+  type: regulator
+  lang: en
+  accessed: '2026-12-25'
+- key: carsgen
+  title: CARsgen Announces Approval of Satri-cel, the World’s First CAR T-Cell Therapy Product for Solid Tumors
+  publisher: CARsgen Therapeutics（PRNewswire，刊於 AAP）
+  url: https://www.aap.com.au/aapreleases/cision20260622ae88699/
+  type: press-release
+  lang: en
+  published: '2026-06-22'
+  accessed: '2026-12-25'
+- key: mohw-fund
+  title: 癌症新藥兩年已投入百億預算 未來支持癌症新藥朝專款機制法制化
+  publisher: 衛生福利部
+  url: https://www.mohw.gov.tw/cp-16-88775-1.html
+  type: government
+  lang: zh-TW
+  published: '2026-12-16'
+  accessed: '2026-12-25'
+- key: cna-fund
+  title: 癌症新藥基金入法？卓榮泰：朝此大方向努力
+  publisher: 中央社
+  url: https://www.cna.com.tw/news/aipl/202612220188.aspx
+  type: news
+  lang: zh-TW
+  published: '2026-12-22'
+  accessed: '2026-12-25'
+- key: mohw-dec
+  title: 健保癌藥給付擴大乳癌肺癌接軌國際 落實健康台灣
+  publisher: 衛生福利部
+  url: https://www.mohw.gov.tw/cp-16-88683-1.html
+  type: government
+  lang: zh-TW
+  published: '2026-12-03'
+  accessed: '2026-12-25'
+- key: mohw-oct
+  title: 癌症治療接軌國際再向前 健保同步擴大罕病用藥照護
+  publisher: 衛生福利部
+  url: https://www.mohw.gov.tw/cp-2704-88129-1.html
+  type: government
+  lang: zh-TW
+  published: '2026-10-02'
+  accessed: '2026-12-25'
+- key: udn-cart
+  title: 健保擴大給付7項藥品 癌藥挹注近20億元、心血管逾1.2萬人受惠
+  publisher: 聯合報（元氣網）
+  url: https://health.udn.com/health/story/5999/9791312
+  type: news
+  lang: zh-TW
+  published: '2026-10-02'
+  accessed: '2026-12-25'
+- key: cna-cart
+  title: 新一代CAR-T治療最快今年納健保 有望提前至二線
+  publisher: 中央社
+  url: https://www.cna.com.tw/news/ahel/202602040256.aspx
+  type: news
+  lang: zh-TW
+  published: '2026-02-04'
+  accessed: '2026-12-25'
+- key: nhi-rules
+  title: 全民健康保險藥物給付項目及支付標準附件六：藥品給付規定（收錄 2026 年 1 月公告內容）
+  publisher: 衛生福利部（全國法規資料庫）
+  url: https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000423552&lan=C
+  type: law
+  lang: zh-TW
+  published: '2026-08-24'
+  accessed: '2026-12-25'
+- key: mohw-ngs
+  title: 健保5月1日起給付癌症精準醫療「實體癌/血癌次世代基因定序檢測(NGS)」2萬多名癌友受惠
+  publisher: 衛生福利部
+  url: https://www.mohw.gov.tw/cp-16-78416-1.html
+  type: government
+  lang: zh-TW
+  published: '2024-04-19'
+  accessed: '2026-12-25'
+- key: mohw-ngs-2026
+  title: 健保NGS資料收載機制銜接FHIR國際標準 精準醫療邁向數位新里程
+  publisher: 衛生福利部
+  url: https://www.mohw.gov.tw/cp-16-86349-1.html
+  type: government
+  lang: zh-TW
+  published: '2026-05-14'
+  accessed: '2026-12-25'
+- key: cms-2027
+  title: 'Medicare Drug Price Negotiation Program: Negotiated Prices for Initial Price Applicability Year 2027'
+  publisher: 美國 CMS
+  url: https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2027.pdf
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: cms-2028
+  title: 'Medicare Drug Price Negotiation Program: Negotiated Prices for Initial Price Applicability Year 2028'
+  publisher: 美國 CMS
+  url: https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2028.pdf
+  type: government
+  lang: en
+  accessed: '2026-12-25'
+- key: lonza-adc
+  title: Lonza Further Expands Bioconjugation Manufacturing To Support Growing ADC Demand
+  publisher: Lonza（刊於 Pharmaceutical Online）
+  url: https://www.pharmaceuticalonline.com/doc/lonza-further-expands-bioconjugation-manufacturing-to-support-growing-adc-demand-0001
+  type: press-release
+  lang: en
+  published: '2026-10-29'
+  accessed: '2026-12-25'
+- key: merck-fy2025
+  title: Merck Announces Fourth-Quarter and Full-Year 2025 Financial Results
+  publisher: Merck & Co.
+  url: https://www.merck.com/news/merck-highlights-progress-advancing-broad-diverse-pipeline/
+  type: press-release
+  lang: en
+  published: 2026-02
+  accessed: '2026-12-25'
+- key: merck-10k
+  title: Form 10-K for the fiscal year ended December 31 2025
+  publisher: Merck & Co.
+  url: https://www.merck.com/wp-content/uploads/sites/124/2026/02/MRK-12.31.2025-10K-FINAL.pdf
+  type: annual-report
+  lang: en
+  published: 2026-02
+  accessed: '2026-12-25'
+- key: roche-hansoh
+  title: Hansoh Pharma, Roche Sign $15 Billion Collaboration and License Agreement
+  publisher: Pharmaceutical Executive
+  url: https://www.pharmexec.com/view/hansoh-pharma-15-billion-collaboration-license-agreement-roche
+  type: news
+  lang: en
+  published: '2026-10-19'
+  accessed: '2026-12-25'
+---
+
+## 疾病怎麼發生
+
+細胞平常照規矩分裂，老了、壞了就死掉，讓新的接手。癌症是基因出現<Term id="mutation">突變</Term>等改變，讓一群細胞不聽指揮、一直長，還可能跑到別的器官，也就是轉移。這些改變有的是細胞分裂時抄錯，有的來自菸草、紫外線等對 DNA 的傷害，也可能遺傳自父母。身體本來會清掉受損的細胞，但這個能力隨年紀下降，這是年紀大了風險變高的原因之一。<Cite k="nci-what" />
+
+有一點對後面很重要：每個人的腫瘤，基因改變的組合都不同；同一顆腫瘤裡，不同細胞也可能不一樣。<Cite k="nci-what" />所以「肺癌」不是一種病，同樣是肺癌的兩個人，適合的藥可能完全不同。
+
+台灣 2023 年有 13 萬 8,051 人新診斷癌症，前三名是肺癌、大腸癌和女性乳癌。<Cite k="hpa-registry" />2025 年有 5 萬 4,838 人死於癌症，這是癌症連續第 44 年排在死因第一位。<Cite k="mohw-death-slides" />要看風險有沒有變，得先扣掉人口老化的影響。扣掉之後，新發生率還在上升，2023 年是每 10 萬人 331.3 人，比前一年多 8 人；<Cite k="hpa-registry" />死亡率則在下降，從 2024 年的每 10 萬人 113.3 人，降到 2025 年的 111.5 人。<Cite k="mohw-death" />
+
+## 藥怎麼作用
+
+傳統的<Term id="chemotherapy">化學治療</Term>攻擊長得快的細胞，往往連長得快的正常細胞也一起殺掉。<Cite k="nci-targeted" />這一頁談的四類新藥想做得更準：有的鎖定癌細胞的特徵，有的幫免疫系統認出它、攻擊它。
+
+### 標靶藥：關掉生長訊號
+
+<Term id="targeted-therapy">標靶藥</Term>作用在幫助癌細胞生長的蛋白質上。它有兩種形式：<Term id="small-molecule">小分子</Term>能鑽進細胞裡，抗體則在細胞外面抓住目標。<Cite k="nci-targeted" />
+
+- <DrugChip id="imatinib" />：口服小分子，用於慢性骨髓性白血病等癌症，2001 年在美國核准。<Cite k="fda-gleevec" />
+- <DrugChip id="osimertinib" />：關掉突變的 EGFR，用於肺癌。台灣的肺腺癌約 50% 到 60% 帶有 EGFR 突變。<Cite k="mohw-egfr" />
+- <DrugChip id="trastuzumab" />：抗體，抓住某些乳癌細胞表面過多的 HER2。<Cite k="label-herceptin" />
+- <DrugChip id="bevacizumab" />：抗體，擋住腫瘤用來長出新血管的訊號 VEGF。<Cite k="label-avastin" />
+
+標靶藥有兩個限制。第一，多數時候要先檢測腫瘤，確認有對應的靶點才能用。第二，癌細胞會產生抗藥性：靶點自己改變，或另外找到一條生長的路。<Cite k="nci-targeted" />
+
+### 免疫藥：放開煞車
+
+<Term id="immunotherapy">免疫治療</Term>不直接殺癌細胞，而是幫免疫系統動手。免疫細胞本來有能力攻擊癌細胞，但身體也設了「檢查點」，避免免疫反應過頭。有些癌細胞會踩住這個煞車。<Term id="checkpoint-inhibitor">免疫檢查點抑制劑</Term>把煞車蓋住，讓 T 細胞重新動起來。<Cite k="nci-checkpoint" />
+
+<DrugChip id="pembrolizumab" /> 和 <DrugChip id="nivolumab" /> 都是這類藥，擋住的是同一個檢查點 PD-1。<Cite k="label-keytruda" /><Cite k="label-opdivo" />煞車放開後，免疫系統也可能攻擊自己的肺、腸、肝或內分泌器官，嚴重時會致命。<Cite k="label-keytruda" />
+
+### ADC：把化療藥送到癌細胞裡
+
+<Term id="adc">抗體藥物複合體</Term>（ADC）把抗體和化療藥接在一起。
+
+<Callout type="analogy" title="一個指定收件人的包裹">
+
+抗體是收件地址，負責找到帶有特定標記的細胞。連接子是封箱膠帶，進到細胞裡才拆開。化療藥是箱子裡的東西。地址寫得準，藥就比較集中在癌細胞；但有些正常細胞也有同樣的標記，所以還是會有副作用。
+
+</Callout>
+
+<DrugChip id="trastuzumab-deruxtecan" /> 的抗體找的是 HER2，每個抗體大約帶 8 個藥物分子。藥物放出來後能穿過細胞膜。<Cite k="label-enhertu" />換一個地址，就是另一個產品：<DrugChip id="datopotamab-deruxtecan" /> 和 <DrugChip id="sacituzumab-govitecan" /> 找 TROP2，<Cite k="label-datroway" /><Cite k="label-trodelvy" /><DrugChip id="enfortumab-vedotin" /> 找 Nectin-4。<Cite k="label-padcev" />細節見 <LearnLink id="adc-deep-dive" />。
+
+箱子裡也可以換成放射性物質。<DrugChip id="lutetium-vipivotide-tetraxetan" /> 用這個方法治療攝護腺癌，<Cite k="label-pluvicto" /><DrugChip id="lutetium-dotatate" /> 用於部分神經內分泌腫瘤，<Cite k="label-lutathera" />見 <LearnLink id="rna-and-radio" />。
+
+### 雙特異性抗體與細胞治療：帶免疫細胞到現場
+
+<Term id="bispecific-antibody">雙特異性抗體</Term>一個分子能抓兩樣東西。<DrugChip id="teclistamab" /> 一手抓 T 細胞，一手抓骨髓瘤細胞上的 BCMA；<Cite k="label-tecvayli" /><DrugChip id="tarlatamab" /> 抓的是 DLL3，用於小細胞肺癌。<Cite k="label-imdelltra" /><DrugChip id="ivonescimab" /> 則同時擋住 PD-1 和 VEGF，等於把免疫藥和抗血管新生藥合在一個分子裡。<Cite k="summit-crl" />
+
+<Term id="car-t">CAR-T</Term> 走得更遠。它把病人自己的 T 細胞取出來，在工廠裝上能辨認癌細胞的「偵測器」，養到數億個，再輸回同一個人體內，整個過程大約 3 到 5 週。<Cite k="nci-cart" /><DrugChip id="tisagenlecleucel" /> 和 <DrugChip id="axicabtagene-ciloleucel" /> 認的是血癌細胞上的 CD19，<Cite k="nhi-rules" /><Cite k="label-yescarta" /><DrugChip id="ciltacabtagene-autoleucel" /> 認的是 BCMA。<Cite k="label-carvykti" />更多說明見 <LearnLink id="cell-gene-therapy" />。
+
+## 看懂試驗結果
+
+癌症新聞裡的「有效」，要先問是哪一種有效。
+
+- **反應率**：多少人的腫瘤縮小或消失。看得快，但腫瘤縮小不等於活得更久。
+- **<Term id="progression-free-survival">無惡化存活期</Term>**：從分組開始，到腫瘤惡化或死亡的時間。
+- **<Term id="overall-survival">整體存活期</Term>**：到死亡為止的時間。最難反駁，也要等最久。
+
+下面四項三期試驗，各代表一類藥。表中的<Term id="hazard-ratio">風險比</Term>小於 1，代表試驗組發生壞結果的速度比較慢；0.46 就是比對照組低 54%，不是「54% 的人治好了」。
+
+| 試驗 | 藥物與病人 | 對照組 | 人數與時間 | 主要結果 | 副作用 |
+|---|---|---|---|---|---|
+| FLAURA <Cite k="flaura" /> | osimertinib；EGFR 突變、第一次治療的晚期肺癌 | 較早的 EGFR 標靶藥 | 556 人，分析到 2017 年 6 月 | 無惡化存活期中位數 18.9 個月，對照組 10.2 個月，風險比 0.46 | 腹瀉，兩組都約六成 |
+| KEYNOTE-024 <Cite k="keynote-024" /> | pembrolizumab；PD-L1 表現量高的轉移性肺癌 | 含鉑化療 | 305 人，看第 12 個月 | 還活著的比例 70.3%，對照組 54.8%，死亡風險比 0.63 | 甲狀腺功能低下約 10%，對照組 2%；噁心約 21%，對照組 45% |
+| DESTINY-Breast04 <Cite k="db04" /> | trastuzumab deruxtecan；HER2 低表現的轉移性乳癌 | 醫師選擇的化療 | 557 人，追蹤最長約 3 年 | 整體存活期中位數 23.4 個月，對照組 16.8 個月，死亡風險比 0.64 <Cite k="label-enhertu" /> | 噁心約 76%，對照組約 30% |
+| ZUMA-7 <Cite k="zuma-7" /> | axicabtagene ciloleucel；第一線治療失敗的大 B 細胞淋巴瘤 | 標準治療 | 359 人，追蹤中位數 24.9 個月 | 沒有惡化、換藥或死亡的時間中位數 8.3 個月，對照組 2.0 個月，風險比 0.40 | 發燒約 88%，對照組約 24% |
+
+FLAURA 的 556 人是全球組。登錄頁的收案總數是 674 人，多出來的是後來在中國加收、分開分析的病人。四項試驗都由藥廠贊助，而且只有 FLAURA 是雙盲，另外三項的病人和醫師都知道用的是哪種藥。病人和癌別不同，不能把四列數字拿來排名。
+
+**表裡放不下的嚴重副作用。** trastuzumab deruxtecan 的美國仿單有加框警語：治療乳癌、肺癌等腫瘤的彙整資料裡，約 12% 的人出現間質性肺病，0.9% 因此死亡。<Cite k="label-enhertu" />axicabtagene ciloleucel 也有加框警語。用在大 B 細胞淋巴瘤時，93% 的人出現「細胞激素釋放症候群」，也就是免疫系統大量放出發炎訊號，造成高燒和低血壓，9% 屬於嚴重程度。它還可能影響神經，治療後也有人出現新的 T 細胞癌症。<Cite k="label-yescarta" />
+
+**同一個藥，兩個答案。** ivonescimab 在 2026 年的遭遇是很好的例子。
+
+- HARMONi 試驗把 438 位用過標靶藥又惡化的 EGFR 突變肺癌病人隨機分成兩組，雙盲，比較「化療加 ivonescimab」和「化療加安慰劑」。無惡化存活期的中位數是 6.8 個月對 4.4 個月，風險比 0.52，這項分析用了其中 345 人。整體存活期看全部 438 人，是 16.8 個月對 14.0 個月，風險比 0.79，<Term id="confidence-interval">信賴區間</Term>是 0.62 到 1.01。區間包含 1，表示差距可能只是運氣。和治療有關的嚴重不良事件是 28% 對 15%。<Cite k="harmoni-paper" />公司在 2026 年 11 月 15 日宣布，FDA 認為只有無惡化存活期變長、整體存活期沒有顯著改善，不足以證明療效，申請以目前的內容無法核准。<Cite k="summit-crl" />中國則在 2024 年 5 月就核准了這個藥，依據的是另一項只在中國做的試驗 HARMONi-A。<Cite k="akeso-2024" />
+- HARMONi-2 試驗在中國收了 398 位第一次治療、PD-L1 陽性的肺癌病人，直接和 pembrolizumab 比。2026 年 9 月公布的期中分析，整體存活期中位數是 ivonescimab 30.8 個月、pembrolizumab 22.6 個月，風險比 0.73，信賴區間 0.57 到 0.95。和治療有關的嚴重不良事件是 29.9% 對 21.6%。<Cite k="harmoni-2" />
+
+兩項試驗的病人、對照組和用藥時機都不同，結果不互相矛盾。它們說明的是：同一個藥要一種情況、一種情況地證明，一地核准也不代表別處會跟進。
+
+**<Term id="accelerated-approval">加速核准</Term>要看後續。** 2026 年 12 月 21 日，FDA 以加速核准放行另一款多發性骨髓瘤的 CAR-T，成分名 anitocabtagene autoleucel。<Cite k="fda-onc" />這種核准先看替代指標，例如腫瘤影像或檢驗數值，公司之後還要做試驗確認病人真的受益，做不到就可能下架。<Cite k="fda-accelerated" />
+
+<Callout type="info" title="台灣的核准狀態">
+
+表中的四種藥在台灣都有許可證，其中 axicabtagene ciloleucel（悅卡達）在 2026 年 4 月 2 日發證。截至 2026 年 12 月，許可證資料裡的 CAR-T 只有兩項，另一項是 tisagenlecleucel（祈萊亞）。ivonescimab、ciltacabtagene autoleucel 和 anitocabtagene autoleucel 都沒有許可證，屬於台灣未核准。<Cite k="tfda-licences" />
+
+</Callout>
+
+## 誰付錢
+
+**台灣**主要靠健保。聯合報引用健保署的統計：2025 年有 97 萬人因癌症就醫，健保的癌症藥費從 2023 年的 554.8 億<Term id="global-budget">點</Term>增加到 668 億點，肺癌花最多，約 156 億元。<Cite k="udn-cost" />
+
+有許可證不等於有給付。新藥要先談好條件和價格，許多癌症藥用藥前還要通過事前審查。以免疫檢查點抑制劑為例，2026 年 1 月的規定逐一列出能用的癌別，有些還要看腫瘤的 PD-L1 表現或基因型。<Cite k="nhi-rules" />
+
+2025 年起，政府另外撥公務預算設「癌症新藥暫時性支付專款」，兩年投入 100 億元，到 2026 年 12 月累計新增或擴大 20 項給付，約 1 萬 5,000 人受惠。2027 年規劃再投入 60 億元。<Cite k="mohw-fund" />政府想把財源寫進《癌症防治法》，但修法還沒完成：立法院委員會在 12 月 9 日初審，該設基金還是編專款沒有共識，條文保留協商。<Cite k="cna-fund" />
+
+最近的方向有兩個。
+
+- **往早期移。** 2026 年 12 月起，osimertinib 可用於早期肺癌手術後，ribociclib 可用於復發風險高的早期乳癌，健保署估計每年約 5,950 人受惠。<Cite k="mohw-dec" />
+- **納入更貴的治療，但條件很嚴。** 第一個 CAR-T 在 2023 年 11 月納入健保。中央社報導，到 2026 年 2 月初給付逾 90 例、近 7.3 億元。<Cite k="cna-cart" />2026 年 10 月再加入 axicabtagene ciloleucel，用於部分淋巴瘤病人。<Cite k="mohw-oct" />聯合報報導，每人藥費 819 萬元，終身給付一次。<Cite k="udn-cart" />
+
+檢測也要有人付錢。<Term id="ngs">次世代基因定序</Term>（NGS）從 2024 年 5 月起納入健保，依檢測範圍定額給付 1 萬到 3 萬點，差額由病人負擔。<Cite k="mohw-ngs" />到 2026 年 2 月累計 5,700 人受惠。<Cite k="mohw-ngs-2026" />
+
+**美國**的 Medicare 開始直接議價。攝護腺癌藥 enzalutamide（Xtandi）30 天用量的牌價在 2024 年是 13,480 美元，2027 年起談定價是 7,004 美元。<Cite k="cms-2027" />乳癌藥 ribociclib（Kisqali）從 2028 年起是 8,650 美元，2025 年同樣份量的 Medicare 支出是 15,120 美元，還沒扣掉折扣。<Cite k="cms-2028" />
+
+## 對產業鏈的影響
+
+**ADC 讓代工廠變重要。** ADC 的抗體用細胞生產，藥物和連接子用化學合成，最後再接起來。<Cite k="label-enhertu" />一個產品要經過好幾種工廠。以優赫得（trastuzumab deruxtecan）的台灣許可證為例，上面登載了四家：<Cite k="tfda-licences" />
+
+<FlowSteps title="優赫得許可證上的工廠" steps={[{ title: "做抗體", detail: "百靈佳殷格翰，美國" }, { title: "接上藥物", detail: "龍沙（Lonza），瑞士" }, { title: "製成成品", detail: "Simtra，德國" }, { title: "包裝", detail: "第一三共，德國" }]} caption="依食藥署許可證資料整理。許可證列的是核准的工廠，不代表每一批都走同樣的路。" />
+
+台灣有許可證的 13 種 ADC，有 6 種登載了 <CompanyChip id="lonza" /> 的工廠，6 種登載了義大利 BSP Pharmaceuticals 的工廠，其中 2 種兩家都有。<Cite k="tfda-licences" />Lonza 正在瑞士擴建三條把藥接上抗體的大型產線，預計 2028 年開始商業生產。<Cite k="lonza-adc" />相關環節是 <SegmentChip id="cdmo" />。
+
+**CAR-T 的工廠在國外。** 台灣兩張 CAR-T 許可證登載的製造廠，一個在瑞士，一個在美國。<Cite k="tfda-licences" />每一批只做給一個人，運送、追蹤和醫院端的能力都是成本。健保也規定，執行醫院要有血液病與造血幹細胞移植的訓練資格和專責團隊。<Cite k="nhi-rules" />
+
+**檢測和藥綁在一起。** 標靶藥要先驗靶點。健保規定也一樣，例如肺癌標靶藥 erlotinib 用於第一線治療時，要附 EGFR 基因檢測報告。<Cite k="nhi-rules" /><SegmentChip id="diagnostics-imaging" /> 的需求因此和藥的給付連動。
+
+**專利到期，換生物相似藥上場。** 較早的抗體藥已有<Term id="biosimilar">生物相似藥</Term>。trastuzumab 的台灣許可證裡，<CompanyChip id="eirgenix" /> 的益康平由竹北廠生產原料藥，再由 <CompanyChip id="formosa-labs" /> 蘆竹廠製成成品，兩步都在台灣完成。<CompanyChip id="lotus" /> 則持有一項 bevacizumab 生物相似藥的許可證，產品由西班牙的工廠製造。<Cite k="tfda-licences" />下一個大目標是 Keytruda：<CompanyChip id="merck-msd" /> 的這個產品（含皮下注射劑型）2025 年賣了 317 億美元，<Cite k="merck-fy2025" />公司在年報裡說，美國的生物相似藥可能從 2028 年 12 月開始競爭。<Cite k="merck-10k" />
+
+**大藥廠向中國公司買 ADC。** 羅氏在 2026 年 10 月和翰森製藥簽下第二份 ADC 合作，<Term id="upfront-payment">頭期款</Term> 4 億美元，滿一年再付 1.1 億美元；<Term id="milestone-payment">里程碑金</Term>上限超過 150 億美元，要開發、核准和銷售都達標才拿得到。<Cite k="roche-hansoh" />
+
+**台灣醫院是試驗現場。** 這一頁的試驗清單來自 ClinicalTrials.gov，2026 年 12 月 24 日抓取。查詢條件是癌症，加上 ADC、雙特異性抗體和 CAR-T 這幾類藥名，三期（含二／三期），狀態是尚未招募、招募中，或停止招募但還在進行。只用化療或一般標靶藥的試驗不在裡面；因為是比對文字，對照組用到這類藥的試驗可能會算進來。共 313 項，115 項在台灣有試驗點，<Cite k="ctgov-cancer" />下面只列收案人數最多的 20 項。台灣公司也引進藥品：<CompanyChip id="synmosa" /> 在 2026 年 11 月取得 ADC 緹樂的許可證，<CompanyChip id="orient-europharma" /> 持有另一種 ADC 杏瘤泰的許可證。<Cite k="tfda-licences" />
+
+## 還不知道的事
+
+- **CAR-T 能不能用在實體腫瘤？** 目前進展比血癌慢，原因之一是很難找到只長在癌細胞上的標記。<Cite k="nci-cart" />中國在 2026 年 6 月核准 satri-cel 用於部分晚期胃癌，開發公司說這是全球第一個用於實體腫瘤的 CAR-T。<Cite k="carsgen" />台灣未核准。
+- **ivonescimab 在中國以外行不行？** 跨國試驗 HARMONi-3 收了約 1,600 人，雙盲，比較「化療加 ivonescimab」和「化療加 pembrolizumab」。鱗狀肺癌組的 603 人已經有結果。公司在 2026 年 11 月 30 日公布的初步數字是：惡化或死亡的風險比 0.70，無惡化存活期中位數多 4.0 個月。整體存活期只說趨勢有利，沒有給數字。和藥物有關的嚴重不良事件是 30.6%，pembrolizumab 組是 23.1%；和藥物有關的死亡是 5.1% 對 4.1%。<Cite k="harmoni-3-pr" />非鱗狀組約 1,000 人的結果還沒公布。登錄頁顯示試驗已停止收案、仍在進行，預計 2028 年 12 月完成主要結果的收集。<Cite k="harmoni-3" />
+- **專款能撐多久？** 癌症新藥專款靠每年的公務預算，用藥往早期移，符合條件的人也會變多。行政院長在 2026 年 12 月 22 日說，設基金要有長期穩定的新財源。<Cite k="cna-fund" />錢從哪裡來，還要觀察。

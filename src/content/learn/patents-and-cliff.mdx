@@ -1,0 +1,324 @@
+---
+title: 專利、資料專屬與專利懸崖
+subtitle: 用一顆抗凝血藥的真實時間軸，看獨賣期怎麼算
+description: 專利從申請日開始倒數，資料專屬從核准日開始。用 apixaban 在台灣和美國的時間軸、Humira 三年的營收，看懂獨賣期怎麼來、怎麼結束。
+level: 2
+order: 13
+track: system
+minutes: 11
+prerequisites:
+  - generics-and-biosimilars
+  - how-regulators-review
+next:
+  - drug-pricing
+  - biotech-funding
+segments:
+  - pharma
+  - generics-biosimilars
+  - api-materials
+plates:
+  - patent-timeline
+glossary:
+  - patent
+  - data-exclusivity
+  - patent-linkage
+  - patent-cliff
+  - generic-drug
+  - biosimilar
+  - biologic
+  - formulation
+keyTakeaways:
+  - 專利從申請那天算 20 年，資料專屬從核准那天開始算，兩種期限都過了，學名藥才容易進場。
+  - 藥在上市前就用掉一大段專利。apixaban 在美國從開始人體試驗到核准，花了 10 年。
+  - 一種藥常有好幾個專利，實際開放的日子也可能是和解談出來的。
+  - 獨賣期結束後，營收可能快速下滑。Humira 在美國的銷售，三年少了 84%。
+sources:
+  - key: tw-patent-act
+    title: 專利法
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070007
+    type: law
+    lang: zh-TW
+    published: "2022-05-04"
+    accessed: "2026-12-25"
+    note: 第 52、53、56 條
+  - key: tw-pharma-act
+    title: 藥事法
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030001
+    type: law
+    lang: zh-TW
+    published: "2026-03-04"
+    accessed: "2026-12-25"
+    note: 第 40-2 條、第 48-3 至 48-17 條
+  - key: tw-linkage-rule
+    title: 西藥專利連結施行辦法
+    publisher: 全國法規資料庫
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030103
+    type: law
+    lang: zh-TW
+    accessed: "2026-12-25"
+    note: 第 3 條
+  - key: tw-judgment
+    title: 智慧財產及商業法院 111 年度民專訴字第 60 號民事判決
+    publisher: 智慧財產及商業法院（經濟部智慧財產局刊載）
+    url: https://www.tipo.gov.tw/wSite/public/Attachment/0/f1744870471433.pdf
+    type: law
+    lang: zh-TW
+    published: "2023-12-29"
+    accessed: "2026-12-25"
+    note: 兩造不爭執事項載明專利期間與延長後的到期日
+  - key: tfda-licences
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: 只計算未註銷的許可證
+  - key: fr-eliquis
+    title: "Determination of Regulatory Review Period for Purposes of Patent Extension; ELIQUIS"
+    publisher: 美國聯邦公報（FDA）
+    url: https://www.govinfo.gov/content/pkg/FR-2015-12-10/html/2015-31096.htm
+    type: regulator
+    lang: en
+    published: "2015-12-10"
+    accessed: "2026-12-25"
+  - key: orange-book
+    title: "Orange Book：Eliquis（N202155）專利與獨占期"
+    publisher: 美國 FDA
+    url: https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=202155&Appl_type=N
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: fda-apixaban
+    title: openFDA：apixaban 所有核准紀錄
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22APIXABAN%22&limit=60
+    type: regulator
+    lang: en
+    published: "2026-12-22"
+    accessed: "2026-12-25"
+  - key: bms-10k
+    title: Bristol-Myers Squibb Form 10-K（2025 會計年度）
+    publisher: Bristol Myers Squibb（Fortune 網站存檔）
+    url: https://fortune.com/company-assets/1719/quartr/annual-report-10-k-49a8e-2026-02-11-04-32-36.pdf
+    type: annual-report
+    lang: en
+    published: "2026-02-11"
+    accessed: "2026-12-25"
+    note: 市場獨占期表格附註 (e)
+  - key: merck-10k
+    title: Merck & Co. Form 10-K（2025 會計年度）
+    publisher: Merck & Co.
+    url: https://www.merck.com/wp-content/uploads/sites/124/2026/02/MRK-12.31.2025-10K-FINAL.pdf
+    type: annual-report
+    lang: en
+    published: "2026-02"
+    accessed: "2026-12-25"
+  - key: merck-q3
+    title: Merck Announces Third-Quarter 2026 Financial Results
+    publisher: Merck & Co.
+    url: https://www.merck.com/news/merck-co-inc-rahway-n-j-usa-announces-third-quarter-2026-financial-results-highlights-multiple-milestones-advancing-broad-diverse-pipeline/
+    type: press-release
+    lang: en
+    published: "2026-10-29"
+    accessed: "2026-12-25"
+  - key: ca7-humira
+    title: Mayor and City Council of Baltimore v. AbbVie Inc.（美國第七巡迴上訴法院 No. 20-2402）
+    publisher: 史丹佛法學院（刊載判決全文）
+    url: https://conferences.law.stanford.edu/ip-law-and-the-biosciences-conference/wp-content/uploads/sites/120/2022/09/Mayor-and-City-Council-of-Baltimore-v-AbbVie-Inc.pdf
+    type: law
+    lang: en
+    published: "2022-08-01"
+    accessed: "2026-12-25"
+  - key: amgen-amjevita
+    title: AMJEVITA (adalimumab-atto), First Biosimilar to Humira, Now Available in the United States
+    publisher: Amgen
+    url: https://www.amgen.com/newsroom/press-releases/2023/01/amjevita-adalimumabatto-first-biosimilar-to-humira-now-available-in-the-united-states
+    type: press-release
+    lang: en
+    published: "2023-01-31"
+    accessed: "2026-12-25"
+  - key: openfda-amjevita
+    title: openFDA：Amjevita 藥品目錄（NDC）資料
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/ndc.json?search=brand_name:Amjevita&limit=20
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: abbvie-2022
+    title: AbbVie Reports Full-Year and Fourth-Quarter 2022 Financial Results
+    publisher: AbbVie（BioSpace 刊載新聞稿）
+    url: https://www.biospace.com/abbvie-reports-full-year-and-fourth-quarter-2022-financial-results
+    type: press-release
+    lang: en
+    published: "2023-02-09"
+    accessed: "2026-12-25"
+  - key: abbvie-2023
+    title: AbbVie Reports Full-Year and Fourth-Quarter 2023 Financial Results
+    publisher: AbbVie（BioSpace 刊載新聞稿）
+    url: https://www.biospace.com/abbvie-reports-full-year-and-fourth-quarter-2023-financial-results
+    type: press-release
+    lang: en
+    published: "2024-02-02"
+    accessed: "2026-12-25"
+  - key: abbvie-2024
+    title: AbbVie Reports Full-Year and Fourth-Quarter 2024 Financial Results
+    publisher: AbbVie（BioSpace 刊載新聞稿）
+    url: https://www.biospace.com/press-releases/abbvie-reports-full-year-and-fourth-quarter-2024-financial-results
+    type: press-release
+    lang: en
+    published: "2025-01-31"
+    accessed: "2026-12-25"
+  - key: abbvie-2025
+    title: AbbVie Reports Full-Year and Fourth-Quarter 2025 Financial Results
+    publisher: AbbVie（BioSpace 刊載新聞稿）
+    url: https://www.biospace.com/press-releases/abbvie-reports-full-year-and-fourth-quarter-2025-financial-results
+    type: press-release
+    lang: en
+    published: "2026-02-04"
+    accessed: "2026-12-25"
+  - key: fda-exclusivity
+    title: Frequently Asked Questions on Patents and Exclusivity
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/development-approval-process-drugs/frequently-asked-questions-patents-and-exclusivity
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: us-bpcia
+    title: "42 U.S. Code § 262 - Regulation of biological products"
+    publisher: Cornell Legal Information Institute
+    url: https://www.law.cornell.edu/uscode/text/42/262
+    type: law
+    lang: en
+    accessed: "2026-12-25"
+    note: (k)(7) 項
+  - key: fda-term
+    title: "Small Business Assistance: Frequently Asked Questions on the Patent Term Restoration Program"
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/small-business-assistance-frequently-asked-questions-patent-term-restoration-program
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: fda-paragraph-iv
+    title: Patent Certifications and Suitability Petitions
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/abbreviated-new-drug-application-anda/patent-certifications-and-suitability-petitions
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: writer-art-1
+  checkedBy: checker-art-1
+  checkedOn: "2026-12-25"
+---
+
+## 一句話解釋
+
+藥廠能獨賣，靠的是兩道鎖。專利從申請那天開始倒數，資料專屬從核准那天開始倒數。兩道鎖都打開，學名藥才容易進場；進場之後，原廠營收可能快速下滑，這就是專利懸崖。
+
+<Plate id="patent-timeline" />
+
+圖裡是假設的例子。後面會用一顆真的藥，把同一條時間軸走一遍。
+
+<Callout type="analogy" title="像租一間要裝潢十年的店面">
+你租下店面，租約 20 年，從簽約那天算起。可是裝潢、申請執照花了 10 年，真正開門營業只剩 10 年。這是專利。另外，政府規定你開張後的五年內，別人不能拿你的檢驗報告去申請開一樣的店。這是資料專屬。兩個期限各算各的，哪一個比較晚結束，要一家一家看。
+</Callout>
+
+## 兩道鎖，從不同的日子開始算
+
+<Compare left={{ title: "專利", items: ["保護：一項發明", "從申請日起算 20 年", "可以延長，台灣最多 5 年、一次為限", "別人可以主張專利無效，或自己沒有侵權"] }} right={{ title: "資料專屬", items: ["保護：原廠的試驗資料", "從核准日起算", "台灣的新成分新藥：前 3 年別家不能引用資料，滿 5 年才發學名藥許可證", "和專利有沒有效無關"] }} caption="台灣依《專利法》第 52、53 條與《藥事法》第 40-2 條" />
+
+<Term id="patent">專利</Term>期間和延長規定寫在《專利法》，<Cite k="tw-patent-act" /><Term id="data-exclusivity">資料專屬</Term>寫在《藥事法》。<Cite k="tw-pharma-act" />台灣的資料專屬有個前提：藥在國外上市後，三年內就要來台灣申請。
+
+各國的年數不同。美國的新成分化學藥有 5 年獨占期，<Cite k="fda-exclusivity" /><Term id="biologic">生物藥</Term>是 12 年。<Cite k="us-bpcia" />歐盟的做法和新舊制的差別，請看<LearnLink id="generics-and-biosimilars">學名藥和生物相似藥</LearnLink>。
+
+## 一顆藥的真實時間軸
+
+<DrugChip id="apixaban" />是預防血栓的口服藥，原廠品牌叫艾必克凝（Eliquis）。它在台灣的日期剛好能說明這兩道鎖。
+
+| 日期 | 發生什麼事 | 專利用掉多少（本站計算） |
+|---|---|---|
+| 2002 年 9 月 | 申請專利，20 年開始倒數（本站由到期日推算） | 0 年 |
+| 2010 年 2 月 1 日 | 專利公告，開始有效力<Cite k="tw-judgment" /> | 7 年多 |
+| 2013 年 8 月 14 日 | 拿到台灣藥品許可證<Cite k="tfda-licences" /> | 將近 11 年 |
+| 2022 年 9 月 9 日 | 原本的專利期滿，但已獲准延長<Cite k="tw-judgment" /> | 20 年 |
+| 2026 年 5 月 23 日 | 延長後的專利期滿<Cite k="tw-judgment" /> | 23 年 8 個月 |
+| 2026 年 5 月 27 日 | 4 天後，一批學名藥開始拿到許可證<Cite k="tfda-licences" /> | |
+
+延長的部分不是全面保護，只涵蓋許可證上的成分和用途。<Cite k="tw-patent-act" />
+
+從 5 月 27 日到 6 月 18 日，食藥署發出 15 張 apixaban <Term id="generic-drug">學名藥</Term>許可證，來自 9 家公司。<Cite k="tfda-licences" />在目前有效的許可證裡，更早拿到的只有兩家。日期這麼集中，和制度的設計相符：學名藥可以先送審，聲明「等專利消滅後再發證」，審完就等那一天。<Cite k="tw-pharma-act" />
+
+從許可證日期算五年，資料專屬最晚在 2018 年 8 月就結束了（本站計算）。所以在這個例子裡，專利才是比較久的那道鎖。
+
+## 同一個藥，在美國要等更久
+
+美國的故事比較複雜。這個藥在 2002 年 11 月開始人體試驗，2012 年 12 月 28 日核准，試驗加審查一共 3,685 天，大約 10 年。<Cite k="fr-eliquis" />
+
+FDA 的專利名冊（橘皮書）列了兩個專利：保護成分的到 2026 年 11 月 21 日，保護<Term id="formulation">製劑</Term>配方的到 2031 年 2 月 24 日。兩個都因為做過兒童試驗，再加六個月，所以前一個實際上到 2027 年 5 月 21 日。<Cite k="orange-book" />
+
+從 2019 年 12 月起，FDA 已經正式核准至少 13 家的學名藥。<Cite k="fda-apixaban" />它們卻還不能開賣，因為原廠提告後，雙方和解或判決原廠勝訴。依和解內容，有和解的公司可以在 2028 年上市，中間還可能有變化。<Cite k="bms-10k" />
+
+所以「專利什麼時候到期」常常沒有單一答案。要問的是：哪一個國家、哪一個專利、有沒有和解。
+
+## 提早挑戰的規則
+
+學名藥廠不一定要等到最後一天。它可以主張專利無效，或自己的做法沒有侵權。為了讓爭議在上市前先吵完，審查和專利會綁在一起，叫<Term id="patent-linkage">專利連結</Term>。
+
+| | 台灣<Cite k="tw-pharma-act" /> | 美國<Cite k="fda-paragraph-iv" /> |
+|---|---|---|
+| 原廠多久內要提告 | 45 天 | 45 天 |
+| 提告後暫停發證 | 12 個月 | 通常 30 個月 |
+| 第一個挑戰者的獎勵 | 12 個月銷售專屬期 | 180 天獨占期 |
+
+台灣能登記的只有三種：物質、組合物或配方、醫藥用途。製程和包裝的專利不算。<Cite k="tw-linkage-rule" />
+
+官司常以和解收場。默沙東的糖尿病藥 Januvia 就是例子。主要的成分專利在 2023 年 1 月已經結束，但另一個保護特定鹽類的專利還在。公司和二十多家學名藥廠和解，讓它們在 2026 年 5 月上市。<Cite k="merck-10k" />多出來的三年多，是靠後面那個專利爭取來的。
+
+## 懸崖有多陡
+
+<DrugChip id="adalimumab" />（Humira）在 2022 年占艾伯維（AbbVie）營收的三分之一以上。<Cite k="abbvie-2022" />2023 年 1 月 31 日，美國第一個<Term id="biosimilar">生物相似藥</Term> Amjevita 開賣。<Cite k="amgen-amjevita" /><Cite k="openfda-amjevita" />
+
+| 年度 | 美國銷售 | 其他地區 | 合計 |
+|---|---|---|---|
+| 2022<Cite k="abbvie-2022" /> | 186.2 億美元 | 26.2 億 | 212.4 億 |
+| 2023<Cite k="abbvie-2023" /> | 121.6 億美元 | 22.4 億 | 144.0 億 |
+| 2024<Cite k="abbvie-2024" /> | 71.4 億美元 | 18.5 億 | 89.9 億 |
+| 2025<Cite k="abbvie-2025" /> | 30.6 億美元 | 14.8 億 | 45.4 億 |
+
+三年內，美國的銷售少了 84%，這就是<Term id="patent-cliff">專利懸崖</Term>。
+
+但是<CompanyChip id="abbvie" />整家公司沒有跟著掉下去。它提早準備的兩個免疫藥 Skyrizi 和 Rinvoq，合計從 2022 年的 76.9 億美元<Cite k="abbvie-2022" />長到 2025 年的 258.7 億。<Cite k="abbvie-2025" />全公司營收從 580.5 億變成 611.6 億美元。同一個懸崖，有沒有準備，結果差很多。
+
+小分子藥也有同樣的情形。Januvia 的學名藥 2026 年 5 月在美國上市，第三季全球銷售比前一年少了 51%。<Cite k="merck-q3" />這個數字不能全算在學名藥頭上，因為美國政府談定的低價也在 2026 年 1 月生效。<Cite k="merck-10k" />
+
+下一個受注意的是 <DrugChip id="pembrolizumab" />。<CompanyChip id="merck-msd" />在年報裡寫明，美國的生物相似藥最早可能在 2028 年 12 月出現。<Cite k="merck-10k" />
+
+<DeepDive title="專利很多，就是壞事嗎">
+
+Humira 在美國最基本的專利 2016 年底就到期了，但艾伯維另外拿到 132 個相關專利，內容像是製造和給藥的細節，最後一個到 2034 年。<Cite k="ca7-humira" />批評者稱它為「專利叢林」，認為數量多到讓對手不敢進場。美國的生物相似藥到 2023 年才開賣。
+
+巴爾的摩市等替人付藥費的單位為此提告。美國第七巡迴上訴法院在 2022 年判艾伯維勝訴。法官的理由是，專利法沒有規定一個人最多能有幾個專利，原告也沒有打算證明那些專利全部無效。<Cite k="ca7-humira" />
+
+兩邊都有道理。後續的改良可能真的有用，例如更穩定的配方；同樣的制度也可能被用來拖延競爭。判斷時可以看兩件事：新專利帶來的改變對病人有沒有差別，以及它讓便宜的版本晚了多久。
+
+延長專利也有同樣的平衡。各國願意補時間，是因為試驗和審查用掉太多，但是補多少有上限。在美國最多補 5 年，而且核准後剩下的專利期合計不能超過 14 年。<Cite k="fda-term" />
+
+</DeepDive>
+
+## 和產業鏈的關係
+
+獨賣期決定了誰在什麼時候有生意。
+
+- <SegmentChip id="pharma" />要在懸崖之前補上新藥，常見的做法是向生技公司買，這是<LearnLink id="biotech-funding">生技公司</LearnLink>重要的收入。
+- <SegmentChip id="generics-biosimilars" />要提早好幾年準備，許可證才能在專利到期後幾天就發下來。
+- <SegmentChip id="api-materials" />會更早收到訂單，因為學名藥送審前就需要原料。
+- <SegmentChip id="payers" />等著藥價下降，怎麼調整請看<LearnLink id="drug-pricing" />。
+
+看到「某藥專利到期」的新聞，先問三件事：是哪一國？是成分專利還是別的專利？有沒有和解日期？

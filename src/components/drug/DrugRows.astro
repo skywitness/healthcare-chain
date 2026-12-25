@@ -6,14 +6,16 @@ import { drugHref } from '../../lib/paths';
 
 interface Props {
   drugs: ReadonlyArray<CollectionEntry<'drugs'>>;
+  /** inside <FilterBar>: adds the search text and filter values */
+  filter?: boolean | undefined;
 }
-const { drugs } = Astro.props;
+const { drugs, filter = false } = Astro.props;
 ---
 
 <ul class="drow" role="list">
   {
     drugs.map(({ id, data: d }) => (
-      <li data-item data-modality={d.modality} data-tw={d.approvals.find((a) => a.market === 'TW')?.status} data-q={[d.nameZh, d.inn, ...d.brands.flatMap((b) => [b.name, b.nameZh]), d.target, d.tagline, ...d.diseases, ...d.developers.map((x) => x.name)].join(' ')}>
+      <li {...(filter ? { 'data-item': '', 'data-modality': d.modality, 'data-tw': d.approvals.find((a) => a.market === 'TW')?.status, 'data-q': [d.nameZh, d.inn, ...d.brands.flatMap((b) => [b.name, b.nameZh]), d.target, d.tagline, ...d.diseases, ...d.developers.map((x) => x.name)].join(' ') } : {})}>
         <a href={drugHref(id)}>
           <span class="drow__kind">{MODALITY_LABELS[d.modality]}</span>
           <span class="drow__name">

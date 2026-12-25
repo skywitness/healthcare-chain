@@ -24,7 +24,7 @@ const regions = Object.keys(REGION_LABELS).filter(n).sort((a, b) => n(b) - n(a))
         groups.map(({ s, list }) => (
           <section class="cg" data-group aria-labelledby={`g-${s.id}`}>
             <h2 id={`g-${s.id}`}><a href={segmentHref(s.id)}>{s.title}</a></h2>
-            <CompanyRows companies={list} />
+            <CompanyRows companies={list} filter />
           </section>
         ))
       }

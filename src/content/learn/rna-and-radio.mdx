@@ -1,0 +1,335 @@
+---
+title: RNA 藥物與放射性藥物：真正難的是送到哪裡
+subtitle: 一種送指令，一種送輻射，卡關的地方卻很像
+description: 比較 mRNA、siRNA 和反義寡核苷酸三種 RNA 藥，說明放射性藥物怎麼找到腫瘤，用 2026 年的成功與失敗案例看「送達」為什麼是關鍵，以及原料與供應的限制。
+level: 3
+order: 22
+track: drug
+minutes: 12
+prerequisites:
+  - drug-types
+  - read-trial-data
+next:
+  - cell-gene-therapy
+  - screening-and-imaging
+  - biologics-manufacturing
+segments:
+  - biotech
+  - pharma
+  - api-materials
+  - diagnostics-imaging
+glossary:
+  - rna-drug
+  - rna
+  - mrna
+  - sirna
+  - antisense-oligonucleotide
+  - radiopharmaceutical
+  - vaccine
+  - endpoint
+  - overall-survival
+  - complete-response-letter
+keyTakeaways:
+  - RNA 藥改的是製造蛋白質的指令：mRNA 叫細胞多做，siRNA 叫細胞少做，反義寡核苷酸可以改變指令怎麼讀。
+  - RNA 藥最容易送到肝臟；想用抗體帶到肌肉的 del-desiran，公司說 2026 年三期試驗沒有達標。
+  - 放射性藥物由「找目標的分子」加「放射性元素」組成，射程只有幾毫米或更短。
+  - 鎦-177 藥物從標定時間起只能放 5 天，工廠、運輸和醫院要對準同一個時間。
+  - 台灣已核准五種 siRNA、四種反義寡核苷酸，最新一種在 2026 年 11 月，用於慢性 B 型肝炎。
+sources:
+  - key: medline-mrna
+    title: What are mRNA vaccines and how do they work?
+    publisher: MedlinePlus（美國國家醫學圖書館）
+    url: https://medlineplus.gov/genetics/understanding/therapy/mrnavaccines/
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: label-leqvio
+    title: openFDA：Leqvio（inclisiran）美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LEQVIO%22&limit=1
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: label-amvuttra
+    title: openFDA：Amvuttra（vutrisiran）美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22AMVUTTRA%22&limit=1
+    type: regulator
+    lang: en
+    published: "2025-11-06"
+    accessed: "2026-12-25"
+  - key: label-spinraza
+    title: openFDA：Spinraza（nusinersen）美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22SPINRAZA%22&limit=1
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: oligo-review
+    title: The efficacy of oligonucleotide-based gene therapeutics in gene silencing
+    publisher: Theranostics
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12674890/
+    type: paper
+    lang: en
+    published: "2026"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文。
+  - key: label-hibsago
+    title: Hibsago（bepirovirsen）美國仿單
+    publisher: 美國 FDA
+    url: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221276Orig1s000lbl.pdf
+    type: regulator
+    lang: en
+    published: "2026-10"
+    accessed: "2026-12-25"
+  - key: bepirovirsen
+    title: Bepirovirsen Achieves Clinically Meaningful Functional Cure Rates in Chronic Hepatitis B
+    publisher: AJMC
+    url: https://www.ajmc.com/view/bepirovirsen-achieves-clinically-meaningful-functional-cure-rates-in-chronic-hepatitis-b
+    type: news
+    lang: en
+    published: "2026-05-28"
+    accessed: "2026-12-25"
+  - key: avidity-harbor
+    title: Novartis faces $1.9B hit from Avidity fail but maintains confidence in $12B buy
+    publisher: BioSpace
+    url: https://biospace.com/business/novartis-faces-1-9b-hit-from-avidity-fail-but-maintains-confidence-in-12b-buy
+    type: news
+    lang: en
+    published: "2026-10-27"
+    accessed: "2026-12-25"
+  - key: avidity-feb
+    title: Novartis gets win for another Avidity muscular dystrophy AOC
+    publisher: pharmaphorum
+    url: https://pharmaphorum.com/news/novartis-gets-win-another-avidity-muscular-dystrophy-aoc
+    type: news
+    lang: en
+    published: "2026"
+    accessed: "2026-12-25"
+  - key: hhs-barda
+    title: RFK Jr. halts $500 million for mRNA vaccine research
+    publisher: CBS News
+    url: https://www.cbsnews.com/news/rfk-jr-halts-500-million-for-mrna-vaccine-research
+    type: news
+    lang: en
+    published: "2025-08"
+    accessed: "2026-12-25"
+  - key: mflusiva-goodwin
+    title: FDA Approves Moderna’s mFLUSIVA (mRNA-1010) Seasonal Influenza Vaccine
+    publisher: Goodwin（Big Molecule Watch）
+    url: https://www.goodwinlaw.com/en/insights/blogs/2026/08/fda-approves-modernas-mflusiva-mrna1010-seasonal-influenza-vaccine
+    type: news
+    lang: en
+    published: "2026-08"
+    accessed: "2026-12-25"
+  - key: mflusiva-ajmc
+    title: FDA Approves Moderna’s mRNA Flu Vaccine After Phase 3 Success
+    publisher: AJMC
+    url: https://www.ajmc.com/view/fda-approves-moderna-s-mrna-flu-vaccine-after-phase-3-success
+    type: news
+    lang: en
+    published: "2026-08"
+    accessed: "2026-12-25"
+  - key: mflusiva-hcplive
+    title: mFLUSIVA Receives FDA Approval for Influenza in Adults 50 and Older
+    publisher: HCPLive
+    url: https://www.hcplive.com/view/mflusiva-fda-approval-influenza-adults-50-older
+    type: news
+    lang: en
+    published: "2026-08-06"
+    accessed: "2026-12-25"
+  - key: intismeran-merck
+    title: Merck and Moderna Receive U.S. FDA Priority Review for Intismeran Autogene Plus KEYTRUDA (pembrolizumab) as Adjuvant Therapy for Completely Resected Stage IIB-IV Melanoma
+    publisher: 默沙東（Merck & Co.）
+    url: https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/
+    type: press-release
+    lang: en
+    published: "2026-12-22"
+    accessed: "2026-12-25"
+  - key: intismeran-onclive
+    title: Adjuvant Intismeran Autogene Plus Pembrolizumab Improves RFS and DMFS in Melanoma
+    publisher: OncLive
+    url: https://www.onclive.com/view/adjuvant-intismeran-autogene-plus-pembrolizumab-improves-rfs-and-dmfs-in-melanoma
+    type: news
+    lang: en
+    published: "2026-10-24"
+    accessed: "2026-12-25"
+  - key: intismeran-healio
+    title: Personalized mRNA vaccine reduced melanoma recurrence risk 42% after surgery
+    publisher: Healio
+    url: https://www.healio.com/news/hematology-oncology/20261023/personalized-mrna-vaccine-reduced-melanoma-recurrence-risk-42-after-surgery
+    type: news
+    lang: en
+    published: "2026-10-23"
+    accessed: "2026-12-25"
+  - key: label-pluvicto
+    title: openFDA：Pluvicto 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22PLUVICTO%22&limit=1
+    type: regulator
+    lang: en
+    published: "2026-08-12"
+    accessed: "2026-12-25"
+  - key: alpha-review
+    title: "Targeted alpha therapy for solid tumors: biological rationale, clinical advances, and future perspectives"
+    publisher: Frontiers in Oncology
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13771695/
+    type: paper
+    lang: en
+    published: "2026"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文。
+  - key: ac225-supply
+    title: Radiopharma Sector Races To Secure Actinium-225 Supply as Pipelines Expand
+    publisher: BioSpace
+    url: https://www.biospace.com/business/radiopharma-sector-races-to-secure-actinium-225-supply-as-pipelines-expand
+    type: news
+    lang: en
+    published: "2026-02-17"
+    accessed: "2026-12-25"
+  - key: itm-crl
+    title: FDA Issues CRL to 177Lu-Edotreotide for GEP-NETs
+    publisher: OncLive
+    url: https://www.onclive.com/view/fda-issues-crl-to-177lu-edotreotide-for-gep-nets
+    type: news
+    lang: en
+    published: "2026-08-10"
+    accessed: "2026-12-25"
+  - key: wuxi-2025
+    title: WuXi AppTec Beat Full-Year Guidance and Achieved Record Performance in 2025
+    publisher: 藥明康德（PR Newswire）
+    url: https://www.prnewswire.com/news-releases/wuxi-apptec-beat-full-year-guidance-and-achieved-record-performance-in-2025-302721920.html
+    type: press-release
+    lang: en
+    published: "2026"
+    accessed: "2026-12-25"
+  - key: bachem-oligo
+    title: Bachem expands capacity to meet peptide, oligonucleotide demand
+    publisher: Pharma Manufacturing
+    url: https://www.pharmamanufacturing.com/sector/contract-manufacturing/article/55394858/bachem-expands-capacity-to-meet-peptide-oligonucleotide-demand
+    type: news
+    lang: en
+    published: "2026"
+    accessed: "2026-12-25"
+  - key: tfda-licences
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: 直接下載 https://data.fda.gov.tw/data/opendata/export/36/csv 查詢；只算未註銷的許可證，製造廠分工取自「製程」欄
+  - key: nusc-cyclotron
+    title: 核能安全委員會游離輻射安全諮詢會第一屆第四次會議紀錄
+    publisher: 核能安全委員會
+    url: https://www.nusc.gov.tw/share/file/about/BAAhlrHRXc2D1H2pHDA8IA__.pdf
+    type: government
+    lang: zh-TW
+    published: "2025-05-02"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: writer-art-3
+  checkedBy: checker-art-3
+  checkedOn: "2026-12-25"
+---
+
+## 一句話解釋
+
+RNA 藥物送進細胞的是一段指令，改變它要做多少某種蛋白質。放射性藥物送到細胞旁邊的是輻射，直接破壞它。兩者看起來很不一樣，但卡關的地方很像：東西做得出來，難的是送到對的地方。
+
+<Callout type="analogy" title="寄食譜，和寄一顆會倒數的燈泡">
+RNA 藥像寄一張食譜給餐廳：有的叫廚房多做一道菜，有的把某道菜的食譜撕掉。食譜很容易破，要裝在信封裡，還要寫對地址。放射性藥物像寄一顆從出廠就開始變暗的燈泡，也要寫對地址，但還得趕時間，太晚到就不亮了。
+</Callout>
+
+## RNA 藥有三種做法
+
+細胞做蛋白質時，會先把基因抄成一份 <Term id="rna">RNA</Term>，再照著它做。<Term id="rna-drug">RNA 藥物</Term>就是在這份「抄本」上動手腳。
+
+| | mRNA | siRNA | 反義寡核苷酸（ASO） |
+|---|---|---|---|
+| 做什麼 | 多送一份抄本，叫細胞做 | 讓細胞分解某份抄本，叫細胞少做 | 貼在抄本上，改變怎麼讀，或讓它被分解 |
+| 例子 | mRNA 疫苗 | <DrugChip id="inclisiran" />、<DrugChip id="vutrisiran" /> | <DrugChip id="nusinersen" />、<DrugChip id="tofersen" /> |
+| 怎麼送 | 疫苗是包在油脂小球裡 | 例如接上一種糖，讓肝細胞吸進去<Cite k="label-leqvio" /> | 有些直接打進脊椎的腦脊髓液<Cite k="label-spinraza" /> |
+
+它們都不會改變人的 DNA。以 <Term id="mrna">mRNA</Term> 為例，細胞用完之後就會把它分解掉。<Cite k="medline-mrna" />這和<LearnLink id="cell-gene-therapy">基因治療</LearnLink>不同，好處是出了問題可以停，代價是效果會退，通常要重複用藥。
+
+## 為什麼很多 RNA 藥都和肝臟有關
+
+因為肝臟最容易送到。RNA 直接進到血液，很快會被酵素分解，要靠化學修飾或包裝保護。打進血管之後，它又常常自然集中在肝臟，不容易到別的組織。<Cite k="oligo-review" />
+
+研究者乾脆順著這個特性走。<Term id="sirna">siRNA</Term> 藥 inclisiran 接上了一種叫 GalNAc 的糖，肝細胞會主動把它吸進去，再把製造 PCSK9 的抄本分解掉，降低壞膽固醇。<Cite k="label-leqvio" />只要病因是「肝臟做太多某種蛋白質」，就有機會用同一套方法。
+
+vutrisiran 是一個例子。它讓肝臟少做 TTR 這種蛋白質，因為 TTR 會沉積在心臟，造成一種心肌病變。HELIOS-B 試驗有 654 位病人，隨機用 vutrisiran 或安慰劑，最長 36 個月。用藥組的死亡和反覆心血管事件，合計風險比安慰劑組低 28%；約四成病人一開始就在用另一種治療同一疾病的藥。原本維生素 A 正常的用藥者，有 80% 後來變得偏低，所以要補充。<Cite k="label-amvuttra" />台灣在 2026 年 8 月 24 日發給這種心肌病變用途的許可證。<Cite k="tfda-licences" />
+
+不經過血液，也可以繞開這個問題。nusinersen 是一種<Term id="antisense-oligonucleotide">反義寡核苷酸</Term>，直接打進脊椎的腦脊髓液，用來治療脊髓性肌肉萎縮症。一項試驗用假的注射動作當對照，期中分析的 82 位嬰兒裡，用藥組有 40% 的動作發展進步，對照組是 0%。常見副作用是下呼吸道感染和便秘。<Cite k="label-spinraza" />
+
+## 把 siRNA 送到肌肉：第一次大考沒過
+
+下一個目標是肌肉。做法是把 siRNA 接在抗體上，讓抗體帶路，概念和<LearnLink id="adc-deep-dive">抗體藥物複合體</LearnLink>一樣，只是把毒藥換成 RNA。<CompanyChip id="novartis" />在 2026 年 2 月完成收購 Avidity，總價約 120 億美元，<Cite k="avidity-feb" />買的就是這項技術。
+
+結果並不順利。del-desiran 用於一種遺傳性肌肉疾病，三期試驗 HARBOR 收了 159 人，公司在 2026 年 9 月公布初步結果：和安慰劑相比，手部功能沒有明顯改善。諾華因此認列 19 億美元減損。公司說次要指標有看到一些作用，打算再做一項試驗。同樣靠抗體帶路、但接的是另一種寡核苷酸的 del-zota，用於部分裘馨氏肌肉失養症病人，截至 10 月底正在接受美國食藥署的優先審查。<Cite k="avidity-harbor" />
+
+這個案例可以用來練習讀新聞。就算藥送到了、抄本變少了，也不等於病人的手會變得靈活。前者是機制，後者才是病人在意的<Term id="endpoint">終點指標</Term>。
+
+## mRNA：技術往前，美國政策往後
+
+**流感疫苗過關。** <CompanyChip id="moderna" />的 mFLUSIVA 在 2026 年 8 月 5 日獲美國核准，用於 50 歲以上成人。<Cite k="mflusiva-goodwin" />它是美國第一個核准的 mRNA 流感<Term id="vaccine">疫苗</Term>。50 到 64 歲是完整核准；65 歲以上屬於加速核准，依據的是抗體反應，公司還要再做試驗確認。<Cite k="mflusiva-hcplive" />台灣沒有它的許可證。<Cite k="tfda-licences" />
+
+主要試驗有 40,805 人，對照組打的是標準劑量的傳統疫苗，後來確診流感的比例是 2.0% 和 2.8%。相對降低約 27%，絕對差距不到 1 個百分點。打完後的不適反應，mRNA 這組比較多。<Cite k="mflusiva-ajmc" />
+
+**個人化癌症疫苗的三期試驗達標。** 莫德納和<CompanyChip id="merck-msd" />的 intismeran，會依每位病人腫瘤的突變訂做，一劑最多放進 34 種標記。<Cite k="intismeran-healio" />試驗找了 1,137 位已經開刀切除的黑色素瘤病人，兩組都用免疫藥物 pembrolizumab，一組再加上這個疫苗，另一組加安慰劑。兩年後仍存活、而且沒有復發的比例，是 82.2% 和 70.0%。<Term id="overall-survival">整體存活</Term>還看不出明確差別。加了疫苗的人有 52.2% 發燒，另一組是 8.2%；因不良反應停掉任一種藥的人，是 16.6% 和 9.5%。<Cite k="intismeran-onclive" />它還沒有核准：美國食藥署在 2026 年 12 月給予優先審查，預定 2027 年 6 月 28 日前決定；<Cite k="intismeran-merck" />台灣也沒有許可證。<Cite k="tfda-licences" />它的目的不是預防癌症，是幫已經開完刀的病人降低復發。
+
+**政府不一定支持。** 美國衛生部在 2025 年 8 月停掉 22 項 mRNA 疫苗的研發計畫，金額約 5 億美元。<Cite k="hhs-barda" />2026 年 2 月，美國食藥署一開始拒絕受理 mFLUSIVA 的申請，後來才改變決定。<Cite k="mflusiva-ajmc" />技術有沒有用是一回事，政府願不願意出錢是另一回事，兩者都會影響這個產業。
+
+## 放射性藥物：會找路的輻射
+
+<Term id="radiopharmaceutical">放射性藥物</Term>由兩個零件組成：一個會黏上目標的分子，加上一個放射性元素。<DrugChip id="lutetium-vipivotide-tetraxetan" />（Pluvicto）認的是攝護腺癌細胞表面的 PSMA，帶的是鎦-177。它黏上去以後放出輻射，破壞癌細胞的 DNA，周圍的細胞也會受到影響。<Cite k="label-pluvicto" />
+
+換上不同的元素，威力和射程就不同。
+
+| | 鎦-177（β 射線） | 錒-225（α 射線） |
+|---|---|---|
+| 在組織裡能走多遠 | 平均約 0.67 毫米，最遠約 2 毫米<Cite k="label-pluvicto" /> | 約 0.05–0.1 毫米<Cite k="alpha-review" /> |
+| 過多久剩一半 | 約 6.6 天<Cite k="label-pluvicto" /> | 約 9.9 天<Cite k="alpha-review" /> |
+| 特性 | 能照顧到旁邊靶點較少的癌細胞，但也會照到正常組織<Cite k="alpha-review" /> | 能量集中在幾個細胞的範圍，DNA 傷得更難修復<Cite k="alpha-review" /> |
+| 狀態 | 已有核准產品 | 仍在試驗中（同樣放出 α 射線的鐳-223 已核准<Cite k="alpha-review" />） |
+
+它還有一個特別的地方：診斷和治療可以成對。先把會發出訊號、能被儀器拍到的元素接上同一類分子，照出腫瘤有沒有 PSMA；確定有，再用帶著治療元素的版本。美國仿單要求先用這種影像檢查挑選病人。<Cite k="label-pluvicto" />
+
+VISION 試驗有 831 位已經接受過多種治療的病人，加上 Pluvicto 的那組，整體存活時間中位數是 15.3 個月，只用標準照護的是 11.3 個月，雙方都知道用的是哪一種。三項試驗合計 1,320 位用藥者，最常見的副作用是淋巴球減少（86%）、血紅素下降（68%）、疲倦（51%）和口乾（46%）。<Cite k="label-pluvicto" />唾液腺也是吸收輻射最多的器官之一，<Cite k="label-pluvicto" />可以看出地址寫得再準，也會有一部分送錯地方。
+
+<DeepDive title="為什麼放射性藥物不能囤貨？">
+
+放射性元素從做好的那一刻就開始變少。Pluvicto 從標定時間起，保存期限只有 5 天。<Cite k="label-pluvicto" />一般的藥可以先做好放在倉庫，這種藥要照病人的日期倒推：哪一天用藥，就要在前幾天生產，再趕著送到醫院。路上延誤太久，藥就過期了。
+
+元素本身也不容易取得。錒-225 近 30 年來主要靠美國橡樹嶺國家實驗室供應，來源是早年核子計畫留下的釷-229，慢慢衰變才能取得。2024 年，必治妥施貴寶旗下的 RayzeBio 就因為缺錒-225，暫停過一項三期試驗。現在有好幾家公司改用加速器來做。<Cite k="ac225-supply" />
+
+</DeepDive>
+
+製造也會卡住核准。德國公司 ITM 的鎦-177 藥物，三期試驗的主要目標達成，美國食藥署仍在 2026 年 8 月發出<Term id="complete-response-letter">完整回覆函</Term>，表示現階段不能核准。理由是製程、品管和外部商業工廠的問題，沒有提到療效或安全疑慮。<Cite k="itm-crl" />
+
+## 台灣的狀況
+
+台灣的有效許可證裡，這類藥已經不少：<Cite k="tfda-licences" />
+
+- **siRNA 有五種**，包括 inclisiran（樂脂益，2024 年）和 vutrisiran。
+- **反義寡核苷酸有四種**，包括 nusinersen（脊瑞拉，2019 年）、tofersen（克索脊，2025 年 12 月，用於帶有 SOD1 基因突變的漸凍症），以及 2026 年 11 月 24 日剛發證的 bepirovirsen（賀舒肝）。
+- **放射性治療**有 Pluvicto（鎦必妥，2025 年）、<DrugChip id="lutetium-dotatate" />（鎦癌平，2021 年）、鐳-223，以及好幾種治療甲狀腺疾病的碘-131。
+
+bepirovirsen 對台灣特別值得留意，因為它治療的是慢性 B 型肝炎。它貼在病毒的 RNA 上，讓細胞把這些 RNA 分解，病毒蛋白和病毒量跟著減少。<Cite k="label-hibsago" />兩項三期試驗都用安慰劑對照，合計超過 1,800 人，做完一段固定療程、停掉所有 B 肝藥物之後，約有 20% 和 19% 的人達到「功能性治癒」，也就是血液裡測不到表面抗原，病毒量也低到測不出；安慰劑組是 0%。試驗只收沒有肝硬化、而且表面抗原濃度不高的病人。換個角度看，有八成的人沒有達到。副作用包括注射部位發紅（31%，安慰劑組 2%）和肝指數上升（23%，安慰劑組 4%）。<Cite k="bepirovirsen" />美國仿單有加框警語：治療期間肝炎可能突然惡化，血小板也可能突然降到有危險的程度。<Cite k="label-hibsago" />
+
+放射性藥物的本地產能有限。國內有兩家廠商生產碘-131 治療藥，鎦-177 的藥則由義大利或西班牙的工廠供應。<Cite k="tfda-licences" />在核能安全委員會 2025 年 5 月的會議上，有委員指出，除了國家原子能科技研究院生產的部分，核醫藥物大多靠進口；院裡 30 MeV 的迴旋加速器又比較老舊，要停機保養。新的 70 MeV 加速器當時還在施工，預估再兩年左右完成。<Cite k="nusc-cyclotron" />
+
+## 和產業鏈的關係
+
+這兩類藥都很依賴少數公司或機構供應的原料。
+
+**RNA 的原料**是一節一節接起來的核酸，有些胜肽廠也做這一塊。<CompanyChip id="wuxi-apptec" />把兩者合成一個事業，2025 年營收 113.7 億人民幣，比前一年多 96%。<Cite k="wuxi-2025" /><CompanyChip id="bachem" />也在為胜肽和寡核苷酸擴廠。<Cite k="bachem-oligo" />它們屬於<SegmentChip id="api-materials" />。前面提到的 vutrisiran，則是美國 RNA 藥物公司<CompanyChip id="alnylam" />的產品。<Cite k="label-amvuttra" />
+
+**放射性藥物的原料**是放射性元素，能生產的地方不多。保存期限又短，工廠、運輸和醫院的核子醫學科要一起排時間，所以它同時牽動<SegmentChip id="diagnostics-imaging" />和醫院。諾華有兩個鎦-177 產品，2025 年合計賣出 28 億美元。<Cite k="ac225-supply" />
+
+看到這兩類藥的新聞，先問同一個問題：它怎麼送到病灶？再問：送到之後，病人的狀況有沒有變好，還是只有檢驗數字變好？

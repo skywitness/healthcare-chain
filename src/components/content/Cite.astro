@@ -19,7 +19,7 @@ const state = pageState(Astro);
 const src = state.sources.get(k);
 const firstAnchor = !state.citeAnchors.has(k);
 if (firstAnchor) state.citeAnchors.add(k);
-const label = `來源 ${n}${src ? `：${src.publisher}〈${src.title}〉` : ''}${note ? `，${note}` : ''}`;
+const label = `來源 ${n}${src ? `：${src.publisher}` : ''}${note ? `，${note}` : ''}`;
 ---
 
 <sup class="cite"><a

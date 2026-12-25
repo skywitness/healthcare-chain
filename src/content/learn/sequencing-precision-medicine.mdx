@@ -1,0 +1,220 @@
+---
+title: 基因定序與精準醫療
+subtitle: 讀出 DNA 的字母很快，看懂它的意思比較難
+description: 基因定序怎麼把 DNA 讀出來，為什麼變便宜了，現在用在癌症選藥、罕見疾病和用藥安全的哪些地方？也看台灣健保給付、台灣人的基因資料庫，以及讀得出來卻看不懂的部分。
+level: 2
+order: 18
+track: device
+minutes: 8
+prerequisites:
+  - drug-types
+next:
+  - target-to-candidate
+  - cell-gene-therapy
+segments:
+  - research-tools
+  - diagnostics-imaging
+  - payers
+glossary:
+  - sequencing
+  - dna
+  - mutation
+  - ngs
+  - companion-diagnostic
+  - liquid-biopsy
+plates:
+  - sequencing-flow
+keyTakeaways:
+  - 定序是把 DNA 打碎、大量同時讀取，再用電腦和參考版本比對。
+  - 讀一個人的基因體，2001 年約 9,500 萬美元，2022 年約 525 美元，但不包括解讀。
+  - 在癌症，定序的用途是找出能對應到標靶藥的基因變化。
+  - 健保從 2024 年 5 月給付癌症次世代定序，2026 年 9 月再擴大到更多乳癌與婦科癌病人。
+  - 很多基因變化目前還看不懂，報告會寫「意義不明」。
+sources:
+  - key: nhgri-how
+    title: "The Cost of Sequencing a Human Genome"
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/about-genomics/fact-sheets/Sequencing-Human-Genome-cost
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhgri-cost
+    title: "DNA Sequencing Costs: Data（含 2022 年 5 月資料表）"
+    publisher: 美國國家人類基因體研究所（NHGRI）
+    url: https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Costs-Data
+    type: dataset
+    lang: en
+    published: "2023"
+    accessed: "2026-12-25"
+    note: 資料表第一筆是 2001 年 9 月 95,263,072 美元，最後一筆是 2022 年 5 月 525 美元
+  - key: fda-cdx
+    title: List of FDA-Authorized Companion Diagnostic Devices (In Vitro and Imaging Tools)
+    publisher: 美國 FDA
+    url: https://www.fda.gov/medical-devices/in-vitro-diagnostics/list-fda-authorized-companion-diagnostic-devices-in-vitro-and-imaging-tools
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: nci-liquid
+    title: FDA Approves Blood Tests That Can Help Guide Cancer Treatment
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/news-events/cancer-currents-blog/2020/fda-guardant-360-foundation-one-cancer-liquid-biopsy
+    type: government
+    lang: en
+    published: "2020"
+    accessed: "2026-12-25"
+  - key: genomes-pilot
+    title: 100,000 Genomes Pilot on Rare-Disease Diagnosis in Health Care — Preliminary Report
+    publisher: The New England Journal of Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/34758253
+    type: paper
+    lang: en
+    published: "2021"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: nci-genetic
+    title: Genetic Testing Fact Sheet
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/about-cancer/causes-prevention/genetics/genetic-testing-fact-sheet
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nhi-ngs-2024
+    title: 健保5月1日起給付癌症精準醫療「實體癌/血癌次世代基因定序檢測(NGS)」2萬多名癌友受惠
+    publisher: 衛生福利部
+    url: https://www.mohw.gov.tw/cp-6652-78416-1.html
+    type: government
+    lang: zh-TW
+    published: "2024-04-19"
+    accessed: "2026-12-25"
+  - key: nhi-ngs-2026
+    title: 健保NGS資料收載機制銜接FHIR國際標準 精準醫療邁向數位新里程
+    publisher: 衛生福利部中央健康保險署
+    url: https://mohw.gov.tw/cp-2704-86349-1.html
+    type: government
+    lang: zh-TW
+    published: "2026-05-14"
+    accessed: "2026-12-25"
+  - key: cna-ngs-2026
+    title: 健保NGS擴大適用癌別9月上路 擬再增液態切片
+    publisher: 中央社
+    url: https://www.cna.com.tw/news/ahel/202609130190.aspx
+    type: news
+    lang: zh-TW
+    published: "2026-09-13"
+    accessed: "2026-12-25"
+  - key: tmo-lifetech
+    title: Thermo Fisher Scientific Completes Acquisition of Life Technologies Corporation
+    publisher: Thermo Fisher Scientific
+    url: https://www.thermofisher.cn/cn/en/home/about-us/news-gallery/press-releases/2014/thermo-fisher-scientific-completes-acquisition-of-life-technologies-corporation.html
+    type: press-release
+    lang: en
+    published: "2014-02-03"
+    accessed: "2026-12-25"
+  - key: hla-taiwan
+    title: Carbamazepine-induced toxic effects and HLA-B*1502 screening in Taiwan
+    publisher: The New England Journal of Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/21428768
+    type: paper
+    lang: en
+    published: "2011"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: tpmi-cohort
+    title: The Taiwan Precision Medicine Initiative provides a cohort for large-scale studies
+    publisher: Nature
+    url: https://doi.org/10.1038/s41586-025-09680-x
+    type: paper
+    lang: en
+    published: "2025-10-15"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: writer-art-2
+  checkedBy: checker-art-2
+  checkedOn: "2026-12-25"
+---
+
+## 一句話解釋
+
+基因定序是把 DNA 上的字母順序讀出來。精準醫療則是拿這些資訊來判斷：這個人得的是哪一種病，哪一種藥對他比較可能有用，哪一種藥他最好避開。
+
+<Callout type="analogy" title="像把很多本同樣的書撕碎再拼回去">
+一本書太厚，沒辦法從頭讀到尾。於是把幾十本一樣的書全部撕成小紙條，大家同時讀，再對照一本完整的參考書，把每張紙條放回原來的位置。放好以後，看看哪幾頁的字和參考書不一樣。那些不一樣的地方，就是醫師想知道的。
+</Callout>
+
+## 從一管血到一份報告
+
+人的<Term id="dna">DNA</Term> 參考序列約有 30 億個字母，目前的技術沒辦法一次從頭讀到尾，要先切成小段，分別讀取，再用電腦拼起來。<Cite k="nhgri-how" />能同時讀大量小片段的做法，叫<Term id="ngs">次世代定序（NGS）</Term>。
+
+<Plate id="sequencing-flow" />
+
+<FlowSteps title="一次定序檢測的過程" steps={[{ title: "取樣", detail: "血液、唾液，或開刀、切片取下的腫瘤" }, { title: "切碎加標記", detail: "把 DNA 切成小段，接上辨識用的標籤" }, { title: "上機讀取", detail: "儀器同時讀出大量小片段" }, { title: "比對", detail: "電腦對照參考版本，找出不同的地方" }, { title: "判讀", detail: "判斷這個差異有沒有醫療上的意義" }]} />
+
+檢測不一定要讀全部。可以只看一組和疾病有關的基因，少則幾十個，多則幾百個，這叫基因套組；也可以讀所有製造蛋白質的段落，或整個基因體。<Cite k="nhgri-how" />讀得越多，要解讀的東西也越多。
+
+## 為什麼現在才普及：變便宜了
+
+美國國家人類基因體研究所長期追蹤自己資助的定序中心花多少錢。2001 年 9 月，定序一個人的基因體約要 9,500 萬美元；2022 年 5 月，約 525 美元。<Cite k="nhgri-cost" />這份資料只更新到 2022 年。
+
+看這個數字要小心一件事：它算的是「讀出來」的成本，不包括後面找出變異和解讀的工作。<Cite k="nhgri-cost" />所以變便宜的是讀取，不是整份檢測。
+
+## 用在哪裡
+
+### 癌症：找出能對應到藥的突變
+
+癌細胞的基因會改變，有些<Term id="mutation">突變</Term>正好是標靶藥能下手的地方。<DrugChip id="osimertinib" /> 就是例子：它針對帶有特定 EGFR 突變的肺癌，用藥前要先驗基因。這種和特定藥物綁在一起的檢測叫<Term id="companion-diagnostic">伴隨式診斷</Term>，意思是少了它提供的資訊，就沒辦法安全有效地用這個藥。FDA 有一份公開清單，列出哪個檢測對應哪個藥。<Cite k="fda-cdx" />
+
+NGS 的好處是一次可以驗幾十到幾百個基因，不必一種突變驗一次。如果腫瘤的位置不好取，或病人的狀況不適合切片，也可以抽血，找腫瘤釋放到血液裡的 DNA，這叫<Term id="liquid-biopsy">液態切片</Term>。它的限制是有些腫瘤很少釋放 DNA，抽血沒看到，不代表腫瘤沒有這個突變。<Cite k="nci-liquid" />
+
+抽血的技術也被拿去找還沒發現的癌症，那是另一個問題，請看<LearnLink id="screening-and-imaging" />。
+
+### 罕見疾病：找到病名
+
+有些罕見疾病的病人，照一般流程檢查過，還是找不到原因。英國的十萬基因體計畫先對 4,660 人試做，裡面有這樣的病人，也有他們的家屬。結果有 25% 的病人找到基因上的答案，而這些答案裡，每四個有一個馬上影響了病人或家屬的醫療決定。<Cite k="genomes-pilot" />
+
+反過來說，仍有四分之三的人沒有找到答案。定序有用，但不是一定有結果。
+
+### 用藥安全：先驗基因，避開嚴重副作用
+
+有些人的基因會讓某種藥變得危險，研究這件事的學問叫藥物基因體學。台灣有一個很有名的例子。carbamazepine 是治療癲癇等疾病的藥，少數人用了會出現嚴重的皮膚反應，和 HLA-B*15:02 這個基因型有很強的關聯。
+
+台灣 23 家醫院的研究找了 4,877 名還沒用過這個藥的人，先驗基因：7.7% 帶有這個基因型，研究人員建議他們不要用；其他人照常使用，再追蹤兩個月。結果，沒有帶這個基因型的人都沒有出現這種嚴重反應。如果照過去的發生率推算，應該會有大約 10 個人。<Cite k="hla-taiwan" />這是和過去的發生率比較，不是隨機分組的試驗。
+
+這個題目我們另外做了一個網站，從 DNA 講到用藥，可以邊看邊操作：[藥物基因體學互動導覽](https://skywitness.github.io/pharmacogenomics/)。
+
+## 讀得出來，不等於看得懂
+
+每個人的 DNA 都有和參考版本不同的地方。難的是分辨哪些和疾病有關。
+
+報告上有一種結果叫「意義不明的變異」：找到一個變化，但目前的資料不夠，不知道它會不會提高罹病風險。美國國家癌症研究所的說明是，這種結果通常不拿來做醫療決定，以後有更多資料，可能會重新分類，而且多半是改列為無害。<Cite k="nci-genetic" />
+
+<Callout type="info" title="另一個限制：資料庫裡的人像不像你">
+要判斷一個變化常不常見，得和很多人比。漢人占全球人口將近五分之一，在基因研究裡的比例卻偏低。中央研究院和 16 個醫學中心合作的台灣精準醫療計畫，招募了 565,390 人，就是要補這一塊。<Cite k="tpmi-cohort" />它用的是基因晶片，只檢查事先選好的位置，和把整個基因體讀出來不一樣。
+</Callout>
+
+## 台灣健保怎麼付
+
+健保從 2024 年 5 月開始給付癌症的次世代定序。做法是固定金額：BRCA 基因檢測 1 萬點，100 個基因以內的套組 2 萬點，超過 100 個基因 3 萬點，不足的部分由病人補差額。每人每種癌症一生給付一次，而且限定區域級以上或通過癌症診療品質認證的醫院，醫院還要自己成立、或和別家合組跨科別的分子腫瘤委員會。<Cite k="nhi-ngs-2024" />
+
+開辦時，健保署預估每年約有 2 萬多名病人受惠。<Cite k="nhi-ngs-2024" />實際上到 2026 年 2 月，將近兩年累計 5,700 人，申報的醫院有 62 家，對應 27 種癌藥、10 種癌症。<Cite k="nhi-ngs-2026" />
+
+落差從哪裡來，我們沒有查到官方說明。從制度看，給付的病種和醫院都有限制，病人也可能要自己補一部分錢。
+
+2026 年 9 月 1 日起，給付範圍再擴大：一部分早期乳癌病人可以驗 BRCA1／2；局部晚期或已經轉移的病人，增加 PIK3CA、AKT1、PTEN 三個基因；卵巢癌、輸卵管癌和原發性腹膜癌，增加一項看 DNA 修復能力有沒有缺損的檢測（HRD）。健保署預估約 5,100 人受惠，抽血驗腫瘤 DNA 的給付還在研擬擴大。<Cite k="cna-ngs-2026" />
+
+## 和產業鏈的關係
+
+定序把三個環節串在一起。
+
+最前面是<SegmentChip id="research-tools" />。<CompanyChip id="illumina" />賣定序儀和試劑，機器裝得越多，每次檢測用掉的試劑就越多。<CompanyChip id="thermo-fisher" />在 2014 年買下 Life Technologies，<Cite k="tmo-lifetech" />後者的定序檢測 Oncomine Dx 列在 FDA 的伴隨式診斷清單上。<Cite k="fda-cdx" />
+
+中間是<SegmentChip id="diagnostics-imaging" />。<CompanyChip id="sofiva-genomics" />這類檢測公司採購儀器和試劑，把檢體變成醫師看得懂的報告。價值不只在讀，也在判讀和資料庫。
+
+後面是<SegmentChip id="pharma" />。藥廠開發標靶藥時，要同時想好用什麼檢測挑出適合的病人。試驗如果只收帶有特定突變的人，上市後能用這個藥的病人範圍也會跟著縮小。
+
+最後還是要回到<SegmentChip id="payers" />：檢測有沒有給付，會決定標靶藥有多少人用得到。藥有給付、檢測沒有給付，病人還是卡在第一關。
+
+基因資料還有另一個用途，是一開始就用來找新藥的靶點，請看<LearnLink id="target-to-candidate" />。

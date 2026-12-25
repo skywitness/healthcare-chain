@@ -1,0 +1,293 @@
+---
+title: 抗體藥物複合體（ADC）深入：把化療裝進有地址的包裹
+subtitle: 三個零件怎麼搭、為什麼還是有副作用、產能為什麼會訂過頭
+description: 拆解 ADC 的抗體、連接子和藥物，用幾個已上市產品比較設計差異，說明試驗結果與肺部副作用怎麼一起看，以及 2026 年第一三共為什麼要賠償代工廠。
+level: 3
+order: 20
+track: drug
+minutes: 11
+prerequisites:
+  - drug-types
+  - read-trial-data
+next:
+  - biologics-manufacturing
+  - rna-and-radio
+  - sequencing-precision-medicine
+segments:
+  - biotech
+  - cdmo
+  - api-materials
+glossary:
+  - adc
+  - antibody
+  - monoclonal-antibody
+  - chemotherapy
+  - target
+  - overall-survival
+  - hazard-ratio
+  - boxed-warning
+  - companion-diagnostic
+  - accelerated-approval
+  - biosimilar
+  - cdmo
+plates:
+  - adc-structure
+keyTakeaways:
+  - ADC 有三個零件：找目標的抗體、扣住藥物的連接子，以及毒性很強的藥物。
+  - 只有一部分藥會到達腫瘤，所以藥物要夠毒，副作用也不會消失。
+  - Enhertu 在 HER2 低表現乳癌延長了存活，但約 12% 的用藥者出現間質性肺病，0.9% 因此死亡。
+  - 第一三共 2026 年 5 月宣布提列 757 億日圓，準備補償代工廠，因為簽下的產能比需要的多。
+  - 台灣有 13 種 ADC 的有效許可證，其中 10 種用到瑞士 Lonza 或義大利 BSP 的工廠。
+sources:
+  - key: label-enhertu
+    title: openFDA：Enhertu（trastuzumab deruxtecan）美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ENHERTU%22&limit=1
+    type: regulator
+    lang: en
+    published: "2026-05-15"
+    accessed: "2026-12-25"
+  - key: label-kadcyla
+    title: openFDA：Kadcyla（ado-trastuzumab emtansine）美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22KADCYLA%22&limit=1
+    type: regulator
+    lang: en
+    published: "2026-10-15"
+    accessed: "2026-12-25"
+  - key: label-padcev
+    title: openFDA：Padcev（enfortumab vedotin）美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22PADCEV%22&limit=1
+    type: regulator
+    lang: en
+    published: "2026-08-04"
+    accessed: "2026-12-25"
+  - key: label-trodelvy
+    title: openFDA：Trodelvy（sacituzumab govitecan）美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22TRODELVY%22&limit=1
+    type: regulator
+    lang: en
+    published: "2026-12-09"
+    accessed: "2026-12-25"
+  - key: adc-engineering
+    title: "Antibody-drug conjugate engineering: from design to efficacy and safety"
+    publisher: Signal Transduction and Targeted Therapy
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13601608/
+    type: paper
+    lang: en
+    published: "2026-09-23"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文。
+  - key: adc-payload
+    title: "Antibody-drug conjugates: payload disposition and organ-specific toxicities"
+    publisher: Journal of Hematology & Oncology
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13875963/
+    type: paper
+    lang: en
+    published: "2026-12-16"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文。
+  - key: adc-ild
+    title: "Unraveling the molecular basis of ADC-related interstitial lung disease: from structural determinants to pathogenic pathways and mitigation strategies"
+    publisher: Frontiers in Pharmacology
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13774978/
+    type: paper
+    lang: en
+    published: "2026"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取全文。
+  - key: mylotarg-fda
+    title: "FDA Approval Summary: Mylotarg for Treatment of Patients with Relapsed or Refractory CD33-Positive Acute Myeloid Leukemia"
+    publisher: The Oncologist
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6192608/
+    type: paper
+    lang: en
+    published: "2018-09"
+    accessed: "2026-12-25"
+    note: 以 NCBI 官方 API（E-utilities）讀取摘要。
+  - key: fda-enhertu-2026
+    title: FDA approves two separate indications for fam-trastuzumab deruxtecan-nxki for HER2-positive early-stage breast cancer
+    publisher: 美國 FDA
+    url: https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-two-separate-indications-fam-trastuzumab-deruxtecan-nxki-her2-positive-early-stage
+    type: regulator
+    lang: en
+    published: "2026-05-15"
+    accessed: "2026-12-25"
+  - key: gsk-pause
+    title: GSK Pauses Enrollment in Mo-Rez Phase 3 Trials in Ovarian and Endometrial Cancers
+    publisher: CancerNetwork
+    url: https://www.cancernetwork.com/view/gsk-pauses-enrollment-in-mo-rez-phase-3-trials-in-ovarian-and-endometrial-cancers
+    type: news
+    lang: en
+    published: "2026-12-22"
+    accessed: "2026-12-25"
+  - key: gsk-biospace
+    title: GSK halts enrollment for 5 ADC trials amid safety review
+    publisher: BioSpace
+    url: https://www.biospace.com/drug-development/gsk-halts-enrollment-for-5-adc-trials-amid-safety-review
+    type: news
+    lang: en
+    published: "2026-12-21"
+    accessed: "2026-12-25"
+  - key: daiichi-loss
+    title: Daiichi Sankyo Announces Occurrence of Losses Related to Review of Product Supply Plans and Revision of Consolidated Financial Forecast
+    publisher: 第一三共（Daiichi Sankyo）
+    url: https://www.daiichisankyo.com/files/news/pressrelease/pdf/202605/20260508_E.pdf
+    type: press-release
+    lang: en
+    published: "2026-05-08"
+    accessed: "2026-12-25"
+  - key: mc-containment
+    title: "ADC manufacturing: tackling containment challenges across pharma production"
+    publisher: Manufacturing Chemist
+    url: https://manufacturingchemist.com/adc-manufacturing-tackling-containment-challenges-across-pharma-production
+    type: news
+    lang: en
+    accessed: "2026-12-25"
+    note: 內容由隔離設備廠商 FPS Pharma 提供
+  - key: lonza-geminimab
+    title: Lonza strengthens its ADC offering with the acquisition of Syndivia’s GeminiMab platform
+    publisher: BioAlps
+    url: https://bioalps.org/lonza-strengthens-its-adc-offering-with-the-acquisition-of-syndivias-geminimab-platform/
+    type: association
+    lang: en
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: tfda-licences
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: 直接下載 https://data.fda.gov.tw/data/opendata/export/36/csv 查詢；只算未註銷的許可證，製造廠分工取自「製程」欄
+  - key: tsy110
+    title: Formosa Pharmaceuticals Files EU Application for Trastuzumab Emtansine Biosimilar TSY-110
+    publisher: BioPharm International
+    url: https://www.biopharminternational.com/view/formosa-pharmaceuticals-eu-trastuzumab-emtansine-biosimilar-tsy-110
+    type: news
+    lang: en
+    published: "2026-08-28"
+    accessed: "2026-12-25"
+  - key: obi-902
+    title: A Study Evaluating OBI-902 in Participants With Advanced Solid Tumors（NCT07124117）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT07124117
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: mycenax-adc
+    title: 不只是 CDMO！永昕生醫攜手國際夥伴，加速次世代 ADC 邁向商業化
+    publisher: 基因線上（GeneOnline News）
+    url: https://geneonline.news/mycenax-emerging-biologics-summit-asia-adc-034/
+    type: news
+    lang: zh-TW
+    published: "2026-08-21"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: writer-art-3
+  checkedBy: checker-art-3
+  checkedOn: "2026-12-25"
+---
+
+## 一句話解釋
+
+抗體藥物複合體（ADC）是把毒性很強的藥，用一段化學鏈接在抗體上，讓抗體把它帶到癌細胞。目的是讓藥多一點集中在腫瘤，少一點傷到別的地方。它做到了一部分，沒有完全做到。
+
+<Plate id="adc-structure" />
+
+<Callout type="analogy" title="一個有地址、有鎖的包裹">
+<Term id="antibody">抗體</Term>是包裹上的地址，決定送到哪一戶。藥物是裡面的內容物。連接子是那道鎖：路上要鎖緊，進了門要打得開。地址寫得不夠準、鎖在半路鬆開，或收件人住的那棟樓裡還有別人，都會有人意外拿到包裹。ADC 的副作用，有很大一部分可以這樣理解。
+</Callout>
+
+## 為什麼要接在一起
+
+<Term id="chemotherapy">化學治療</Term>的藥會殺死快速分裂的細胞，但分不清楚是癌細胞還是頭髮、腸胃的細胞。<Term id="monoclonal-antibody">單株抗體</Term>剛好相反，它認得特定的<Term id="target">靶點</Term>，但不一定有足夠的力道殺死細胞。<Term id="adc">ADC</Term> 想把兩者的長處接在一起。
+
+接上去的藥，要比一般化療更毒才行。原因是打進身體的 ADC，只有一部分會到達腫瘤，藥物必須在很低的濃度就能作用。<Cite k="adc-engineering" />這也代表，跑到別處的那一部分同樣很毒。
+
+## 三個零件，每家搭法不同
+
+下面四個產品都已經在美國和台灣核准。<Cite k="tfda-licences" />「平均帶幾個」是指一個抗體上接了幾個藥物分子。
+
+| 產品 | 抗體認的目標 | 藥物怎麼殺細胞 | 平均帶幾個 |
+|---|---|---|---|
+| Kadcyla（賀癌寧）<Cite k="label-kadcyla" /> | HER2 | 破壞細胞骨架 | 3.5 |
+| Enhertu（優赫得）<Cite k="label-enhertu" /> | HER2 | 破壞 DNA | 約 8 |
+| Padcev（備思復）<Cite k="label-padcev" /> | Nectin-4 | 破壞細胞骨架 | 約 3.8 |
+| Trodelvy（拓達維）<Cite k="label-trodelvy" /> | Trop-2 | 破壞 DNA | 7–8 |
+
+帶得多不一定比較好。沒帶到藥的抗體，會搶走靶點卻殺不了細胞；帶太多的，又可能變得比較不親水，比較快被身體清掉，也比較容易跑進肝臟。<Cite k="adc-payload" />而且傳統做法接出來的是一鍋混合物，有的帶 0 個，有的帶 8 個，<Cite k="adc-payload" />所以表裡寫的都是平均值。
+
+連接子也有差別。Kadcyla 的連接子很穩定，要等整個抗體在細胞裡被分解，藥才放出來。<Cite k="label-kadcyla" /><DrugChip id="trastuzumab-deruxtecan" />的連接子會被細胞裡的酵素切開。<Cite k="label-enhertu" />
+
+## 進到細胞之後
+
+<FlowSteps title="一個 ADC 怎麼作用" steps={[{ title: "找到", detail: "抗體黏上癌細胞表面的靶點" }, { title: "吞進去", detail: "細胞把整個 ADC 包起來帶進內部" }, { title: "切開", detail: "連接子斷掉，放出藥物" }, { title: "殺死", detail: "藥物破壞 DNA 或細胞骨架" }, { title: "擴散", detail: "有些藥還能穿出去，影響旁邊的細胞" }]} caption="依 Enhertu 與 Kadcyla 美國仿單整理。最後一步只有部分 ADC 做得到。" />
+
+最後一步叫旁觀者效應。腫瘤裡的細胞並不一致，有的靶點多，有的很少。藥能穿過細胞膜，就有機會連旁邊靶點少的癌細胞一起處理。它是優點，也是風險，因為旁邊也可能是正常細胞。
+
+## 試驗結果要連副作用一起看
+
+Kadcyla 的用途限定在 HER2 陽性，也就是癌細胞表面 HER2 很多的乳癌。<Cite k="label-kadcyla" />Enhertu 的 DESTINY-Breast04 試驗找的是另一群人：HER2 只有一點點，叫 HER2 低表現。
+
+這項試驗有 557 位已經做過化療、無法切除或已轉移的乳癌病人，拿 Enhertu 和醫師選擇的化療比較，雙方都知道用的是哪一種。<Term id="overall-survival">整體存活</Term>時間的中位數是 23.4 個月和 16.8 個月，死亡的<Term id="hazard-ratio">風險比</Term>是 0.64。<Cite k="label-enhertu" />同一項試驗裡，用 Enhertu 的人有 28% 出現嚴重不良反應，4.0% 因不良反應死亡。<Cite k="label-enhertu" />台灣的許可證也包含 HER2 低表現乳癌，中文寫作「弱陽性」。<Cite k="tfda-licences" />
+
+兩個 ADC 也直接比過。DESTINY-Breast05 找了 1,635 位早期 HER2 陽性乳癌病人，他們在手術前治療後還有殘存的癌細胞，隨機用 Enhertu 或 Kadcyla，同樣沒有遮盲。三年後仍存活、而且沒有侵襲性乳癌的比例，是 92.4% 和 83.7%。美國在 2026 年 5 月 15 日據此核准新用途，同時核准了兩項用來判斷 HER2 的檢測。<Cite k="fda-enhertu-2026" />台灣的許可證也已經列入這個用途。<Cite k="tfda-licences" />這種和藥配成一組的檢測，叫<Term id="companion-diagnostic">伴隨式診斷</Term>。
+
+療效之外，也要看代價。Enhertu 最需要注意的是肺。仿單有<Term id="boxed-warning">加框警語</Term>：在單獨用藥的合併資料裡，12% 的人出現間質性肺病，0.9% 因此死亡。<Cite k="label-enhertu" />
+
+## 為什麼還是有副作用
+
+照包裹的比喻，可以分成四種情況。
+
+- **地址寫得不夠準。** 正常細胞上也可能有同一個靶點。Padcev 認的 Nectin-4 在正常皮膚也有，<Cite k="adc-payload" />它的加框警語就是嚴重的皮膚反應。<Cite k="label-padcev" />
+- **鎖在半路鬆開。** 藥物提早脫落，還沒到腫瘤就碰到其他組織。<Cite k="adc-payload" />
+- **同一棟樓有別人。** 藥在腫瘤裡放出來後，流到旁邊的正常細胞。<Cite k="adc-payload" />
+- **包裹被巡邏的人收走。** Enhertu 的肺部問題，很難用靶點解釋，因為肺泡細胞上幾乎沒有 HER2。一篇 2026 年的綜述認為，比較可能的原因是肺裡負責清理的巨噬細胞把整個 ADC 吞進去，再放出藥物，傷到周圍組織。這個說法目前主要來自小鼠和細胞實驗，還沒有在人體證實。<Cite k="adc-ild" />
+
+副作用也會讓開發停下來。GSK 在 2026 年 12 月暫停了 Mo-Rez 所有試驗的收案，包括五項三期試驗。這是一個研究用於卵巢癌和子宮內膜癌的 ADC。公司說，看過累積的安全資料和主管機關的意見後，要重新評估給藥方式；已經在用藥的人，和試驗醫師討論後可以繼續。<Cite k="gsk-pause" />
+
+是哪些安全問題，公司沒有說明。美國媒體 Fierce Biotech 報導和敗血症有關，其中有人死亡，但人數不明；<Cite k="gsk-pause" />另一家媒體 BioSpace 指出，這則報導沒有交代消息來源，向 GSK 詢問也沒有得到答覆。<Cite k="gsk-biospace" />在公司或主管機關公布之前，死亡的原因和人數都只能當作未證實。
+
+<DeepDive title="有一個 ADC 退出市場，七年後又回來">
+
+輝瑞的 Mylotarg 用於一種急性白血病。它在 2000 年拿到美國的<Term id="accelerated-approval">加速核准</Term>，但後來的確認試驗沒有看到臨床好處，和化療合用的那一組在治療初期死亡的人還比較多。藥在 2010 年撤出市場。<Cite k="mylotarg-fda" />
+
+研究者重新分析後，改了給藥方式，2017 年 9 月再次獲得核准。<Cite k="mylotarg-fda" />
+
+這段歷史說明兩件事。第一，加速核准不是終點，後續試驗沒有證實好處，藥就可能退場。第二，問題有時候不在分子本身，而在怎麼用。GSK 現在要重新評估的也是給藥方式，但情況不同，結果如何還不知道。
+
+</DeepDive>
+
+## 產能訂太多的一課
+
+ADC 很紅，產能卻可能太多。<CompanyChip id="daiichi-sankyo" />是 Enhertu 的原開發公司。當初需求比計畫高很多，自己的工廠不夠，會做 ADC 的代工廠又少，它就照最高的需求預估簽下長約，沒有替風險打折，還承諾最低採購量，並包下專用產線。<Cite k="daiichi-loss" />
+
+後來有些試驗的結果讓適用病人變少，有些產品上市延後，實際需要的量低於簽約的量。2026 年 5 月，公司宣布提列 757 億日圓，準備補償代工廠；另外停掉日本小田原廠的 ADC 設備投資，再認列 193 億日圓。這只包含短期的差額，更長期的部分還估不出來，所以沒有算進去。<Cite k="daiichi-loss" />
+
+新藥的需求很難估，產能卻要提早決定。產能不足會讓病人等藥，產能太多就變成補償金。
+
+## 和產業鏈的關係
+
+ADC 把兩條平常分開的供應鏈綁在一起。抗體用倉鼠卵巢細胞等活細胞生產，連接子和藥物用化學合成，最後再接起來。<Cite k="label-enhertu" />前者像<LearnLink id="biologics-manufacturing">生物藥工廠</LearnLink>，後者屬於<SegmentChip id="api-materials" />。
+
+接起來的那一步最麻煩。抗體怕汙染，要在無菌環境操作；藥物又毒到極少量就可能致命，要靠密閉的隔離設備保護員工。<Cite k="mc-containment" />能做 ADC 的代工廠不多，<Cite k="daiichi-loss" />這也讓少數幾家<SegmentChip id="cdmo" />公司變得很關鍵。
+
+台灣的許可證可以看到這條接力路線。以 Enhertu 為例，抗體在<CompanyChip id="boehringer-ingelheim" />的美國廠生產，原料藥在瑞士的<CompanyChip id="lonza" />製造，另外登記了德國的 Simtra，最後在第一三共的德國廠包裝。Trodelvy 則由<CompanyChip id="samsung-biologics" />製造中間體，再到義大利的 BSP 做成成品。<Cite k="tfda-licences" />
+
+這種分工很集中。本站統計，台灣目前有 13 種 ADC 的有效許可證，其中 10 種用到 Lonza 或 BSP 的工廠。<Cite k="tfda-licences" />集中的風險是，一家工廠出問題，會同時影響好幾種藥。Lonza 還在擴充，2026 年 12 月 15 日宣布買下一項把藥固定接在抗體特定位置的技術。<Cite k="lonza-geminimab" />
+
+台灣公司有三種切入方式，以下三個例子都還在開發或代工階段：
+
+- **仿製老產品。** <CompanyChip id="formosa-pharma" />和<CompanyChip id="eirgenix" />合作開發 Kadcyla 的<Term id="biosimilar">生物相似藥</Term>，2026 年 8 月向歐洲遞交臨床試驗申請，試驗還沒開始。<Cite k="tsy110" />
+- **開發新藥。** <CompanyChip id="obi-pharma" />的 OBI-902 正在做一／二期試驗，預計收 147 人。<Cite k="obi-902" />
+- **替人代工。** <CompanyChip id="mycenax" />建立了連接藥物的技術平台，想做一站式的 ADC <Term id="cdmo">代工</Term>。<Cite k="mycenax-adc" />
+
+看到 ADC 的新聞，可以先問三個問題：抗體認的靶點在正常細胞上多不多？對照組是舊化療，還是另一個 ADC？藥是誰做的，產能是自己的還是包下來的？

@@ -9,7 +9,7 @@ export const SITE_TAGLINE = '從想法走到病人身上';
 export const SITE_DESCRIPTION =
   '一顆藥、一台醫材，從想法走到病人身上，中間經過誰、花多久、誰付錢。寫給沒有醫藥背景的讀者，由淺入深認識生技醫療產業鏈。';
 /** 資料基準日 (data snapshot date) shown in the footer and used as the default `dateModified`. */
-export const DATA_DATE = '2026-12-24';
+export const DATA_DATE = '2026-12-25';
 export const DISCLAIMER = '本站內容供認識產業與科學，不是醫療建議，也不是投資建議';
 export const LOCALE = 'zh_TW';
 export const LANG = 'zh-TW';

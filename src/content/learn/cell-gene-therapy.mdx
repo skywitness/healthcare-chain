@@ -1,0 +1,419 @@
+---
+title: 細胞與基因治療：一次治療的希望，和還沒算清楚的風險
+subtitle: 三種做法、2026 年的安全事件，以及為什麼有公司退出
+description: 分清楚 CAR-T、基因補充和基因編輯三種做法，說明試驗人數很少時怎麼讀結果，整理 2026 年的死亡與腫瘤事件、公司退出的原因，以及台灣已核准的產品。
+level: 3
+order: 21
+track: drug
+minutes: 13
+prerequisites:
+  - drug-types
+  - how-drugs-are-made
+next:
+  - taiwan-regenerative-policy
+  - rna-and-radio
+  - biotech-funding
+segments:
+  - biotech
+  - cdmo
+  - providers
+  - payers
+glossary:
+  - cell-therapy
+  - gene-therapy
+  - car-t
+  - aav-vector
+  - gene-editing
+  - gene
+  - dna
+  - boxed-warning
+  - accelerated-approval
+  - control-group
+keyTakeaways:
+  - 細胞治療把改造過的活細胞當藥；基因治療把基因送進身體；基因編輯則是直接改寫 DNA。
+  - 這類試驗常常沒有對照組，人數也少，要看從收案到真正用藥之間少了多少人。
+  - 2026 年，諾華有三位 CAR-T 受試者死亡；中國兩起前一年的兒童死亡曝光；FDA 也證實 Zolgensma 的病毒載體曾插進致癌基因旁。
+  - 本文列出的六家退出公司，公開理由是策略、資金、用的人太少和找不到買家，沒有一家說是安全事件。
+  - 錢沒有全部離開，有一部分轉向在體內直接製造 CAR-T 的新做法。
+sources:
+  - key: nci-cart
+    title: "CAR T Cells: Engineering Patients’ Immune Cells to Treat Their Cancers"
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/about-cancer/treatment/research/car-t-cells
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: kymriah-pi
+    title: Kymriah 歐盟產品資訊（SmPC）
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/documents/product-information/kymriah-epar-product-information_en.pdf
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: zolgensma-pi
+    title: Zolgensma 歐盟產品資訊（SmPC）
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/documents/product-information/zolgensma-epar-product-information_en.pdf
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: casgevy-label
+    title: Casgevy 美國仿單
+    publisher: 美國 FDA
+    url: https://www.fda.gov/media/174615/download
+    type: regulator
+    lang: en
+    published: "2026-07"
+    accessed: "2026-12-25"
+  - key: rapcel-pharmaphorum
+    title: Novartis halts CAR-T trials after patient deaths
+    publisher: pharmaphorum
+    url: https://pharmaphorum.com/news/novartis-halts-car-t-trials-after-patient-deaths
+    type: news
+    lang: en
+    published: "2026-09"
+    accessed: "2026-12-25"
+  - key: rapcel-healio
+    title: Three deaths halt Novartis CAR T-cell trials in autoimmune diseases
+    publisher: Healio
+    url: https://www.healio.com/news/rheumatology/20260902/three-deaths-halt-novartis-car-tcell-trials-in-autoimmune-diseases
+    type: news
+    lang: en
+    published: "2026-09-03"
+    accessed: "2026-12-25"
+  - key: rapcel-ctgov
+    title: ClinicalTrials.gov API：rapcabtagene autoleucel 的所有試驗
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/api/v2/studies?query.intr=rapcabtagene&pageSize=50
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: rapcel-update
+    title: Novartis faces $1.9B hit from Avidity fail but maintains confidence in $12B buy
+    publisher: BioSpace
+    url: https://biospace.com/business/novartis-faces-1-9b-hit-from-avidity-fail-but-maintains-confidence-in-12b-buy
+    type: news
+    lang: en
+    published: "2026-10-27"
+    accessed: "2026-12-25"
+  - key: chd3-ctgov
+    title: Clinical Trial of the Dual Vector Base Editor for the Treatment of the CHD3-R1025W Mutation（NCT06860672）
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/study/NCT06860672
+    type: registry
+    lang: en
+    published: "2026-07-30"
+    accessed: "2026-12-25"
+  - key: hg302-cmn
+    title: Single-AAV CRISPR Edits Duchenne Muscle but Exposes Fatal Toxicity
+    publisher: CRISPR Medicine News
+    url: https://crisprmedicinenews.com/news/single-aav-crispr-edits-duchenne-muscle-but-exposes-fatal-toxicity/
+    type: news
+    lang: en
+    published: "2026-10-28"
+    accessed: "2026-12-25"
+  - key: hg302-standard
+    title: Second child dies in gene editing trial in China within months
+    publisher: The Standard（香港）
+    url: https://www.thestandard.com.hk/china/article/339285/Second-child-dies-in-gene-editing-trial-in-China-within-months
+    type: news
+    lang: en
+    published: "2026-08-07"
+    accessed: "2026-12-25"
+  - key: china-sanction
+    title: Shanghai Sacks Two Scientists Over Child’s Death in Gene Trial
+    publisher: Sixth Tone
+    url: https://www.sixthtone.com/news/1019274/shanghai-sacks-two-scientists-over-child%E2%80%99s-death-in-gene-trial
+    type: news
+    lang: en
+    published: "2026-11"
+    accessed: "2026-12-25"
+  - key: rgx111
+    title: FDA puts REGENXBIO gene therapy trials on hold after brain tumour
+    publisher: Clinical Trials Arena
+    url: https://www.clinicaltrialsarena.com/newsletters/fda-puts-regenxbio-gene-therapy-trials-on-hold-after-brain-tumour
+    type: news
+    lang: en
+    published: "2026-01-28"
+    accessed: "2026-12-25"
+  - key: rgx121
+    title: FDA Places RGX-121 Gene Therapy for MPS II on Clinical Hold
+    publisher: NeurologyLive
+    url: https://www.neurologylive.com/view/fda-places-rgx-121-gene-therapy-for-mps-ii-on-clinical-hold
+    type: news
+    lang: en
+    published: "2026-08-25"
+    accessed: "2026-12-25"
+  - key: fda-zolgensma
+    title: FDA Investigating Serious Risk of Malignancy Linked to Zolgensma Gene Therapy
+    publisher: 美國 FDA
+    url: https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-investigating-serious-risk-malignancy-linked-zolgensma-gene-therapy
+    type: regulator
+    lang: en
+    published: "2026-11-06"
+    accessed: "2026-12-25"
+  - key: fda-tcell
+    title: FDA Requires Boxed Warning for T cell Malignancies Following Treatment with BCMA-Directed or CD19-Directed Autologous CAR T cell Immunotherapies
+    publisher: 美國 FDA
+    url: https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-requires-boxed-warning-t-cell-malignancies-following-treatment-bcma-directed-or-cd19-directed
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: fda-elevidys
+    title: FDA Approves New Safety Warning and Revised Indication that Limits Use for Elevidys Following Reports of Fatal Liver Injury
+    publisher: 美國 FDA
+    url: https://www.fda.gov/news-events/press-announcements/fda-approves-new-safety-warning-and-revised-indication-limits-use-elevidys-following-reports-fatal
+    type: regulator
+    lang: en
+    published: "2025-11-14"
+    accessed: "2026-12-25"
+  - key: takeda-exit
+    title: Takeda Provides Update on Cell Therapy Research
+    publisher: 武田（Takeda）
+    url: https://www.takeda.com/newsroom/statements/2025/takeda-provides-update-on-cell-therapy-research/
+    type: press-release
+    lang: en
+    published: "2025-10-01"
+    accessed: "2026-12-25"
+  - key: novo-exit
+    title: Novo Retreats From Cell Therapy, Axes Hundreds as Restructuring Rolls On
+    publisher: BioSpace
+    url: https://www.biospace.com/business/novo-retreats-from-cell-therapy-axes-hundreds-as-restructuring-rolls-on
+    type: news
+    lang: en
+    published: "2025-10"
+    accessed: "2026-12-25"
+  - key: galapagos-exit
+    title: Galapagos to Wind Down Cell Therapy Business After Search for a Buyer Comes Up Empty
+    publisher: MedCity News
+    url: https://medcitynews.com/2025/10/galapagos-cell-therapy-wind-down-cancer-glpg/
+    type: news
+    lang: en
+    published: "2025-10-21"
+    accessed: "2026-12-25"
+  - key: pfizer-beqvez
+    title: Pfizer Drops Approved Hemophilia B Gene Therapy
+    publisher: HCPLive
+    url: https://www.hcplive.com/view/pfizer-drops-approved-hemophilia-b-gene-therapy
+    type: news
+    lang: en
+    published: "2025-02-28"
+    accessed: "2026-12-25"
+  - key: biomarin-roctavian
+    title: BioMarin Voluntarily Withdraws ROCTAVIAN from the Market
+    publisher: BioMarin
+    url: https://www.biomarin.com/?p=10145
+    type: press-release
+    lang: en
+    published: "2026-02-23"
+    accessed: "2026-12-25"
+  - key: insights-oct
+    title: "Industry Insights: Optogenetics pioneers win the Nobel Prize as Caribou halts allogeneic CAR-T programs"
+    publisher: Cell & Gene Therapy Insights
+    url: https://www.insights.bio/cell-and-gene-therapy-insights/journal/article/4007/industry-insights-optogenetics-pioneers-win-the-nobel-prize-as-caribou-halts-allogeneic-cart-programs
+    type: news
+    lang: en
+    published: "2026-10-20"
+    accessed: "2026-12-25"
+  - key: insights-sep
+    title: "Industry Insights: A CAR-T safety halt for Novartis and a first gene therapy approval for Ultragenyx"
+    publisher: Cell & Gene Therapy Insights
+    url: https://www.insights.bio/cell-and-gene-therapy-insights/journal/article/3949/industry-insights-a-cart-safety-halt-for-novartis-and-a-first-gene-therapy-approval-for-ultragenyx
+    type: news
+    lang: en
+    published: "2026-09-03"
+    accessed: "2026-12-25"
+  - key: gilead-arcellx
+    title: Gilead Sciences Completes Acquisition of Arcellx Ahead of Potential Commercial Launch of Anito-cel
+    publisher: Gilead Sciences
+    url: https://www.gilead.com/news/news-details/2026/gilead-sciences-completes-acquisition-of-arcellx-ahead-of-potential-commercial-launch-of-anito-cel
+    type: press-release
+    lang: en
+    published: "2026-04-28"
+    accessed: "2026-12-25"
+  - key: zenddmya
+    title: Gilead Gets FDA Nod for Multiple Myeloma Cell Therapy From $7.8B Arcellx Acquisition
+    publisher: MedCity News
+    url: https://medcitynews.com/2026/12/gilead-sciences-multiple-myeloma-car-t-cell-therapy-fda-approval-anito-cel-zenddmya-bcma-gild/
+    type: news
+    lang: en
+    published: "2026-12-22"
+    accessed: "2026-12-25"
+  - key: zenddmya-label
+    title: FDA Approves ZENDDMYA (anitocabtagene autoleucel) for Relapsed or Refractory Multiple Myeloma（新聞稿所附的仿單安全資訊）
+    publisher: Gilead Sciences（Business Wire，刊於 Finviz）
+    url: https://finviz.com/news/435851/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma
+    type: press-release
+    lang: en
+    published: "2026-12-22"
+    accessed: "2026-12-25"
+  - key: pivot-bpi
+    title: "After the Pivot: What In Vivo Cell Therapy Offers, and What It Still Has to Prove"
+    publisher: BioPharm International
+    url: https://www.biopharminternational.com/view/after-the-pivot-what-in-vivo-cell-therapy-offers-and-what-it-still-has-to-prove
+    type: news
+    lang: en
+    published: "2026-10-14"
+    accessed: "2026-12-25"
+  - key: orna-yahoo
+    title: Lilly to buy Orna Therapeutics for up to $2.4 billion
+    publisher: Reuters（Yahoo Finance 轉載）
+    url: https://finance.yahoo.com/news/lilly-buy-orna-therapeutics-2-120647594.html
+    type: news
+    lang: en
+    published: "2026-02-09"
+    accessed: "2026-12-25"
+  - key: invivo-biospace
+    title: Lilly, AbbVie climb aboard in vivo CAR T train—but safety remains a hurdle
+    publisher: BioSpace
+    url: https://biospace.com/drug-development/lilly-abbvie-climb-aboard-in-vivo-car-t-train-but-safety-remains-a-hurdle
+    type: news
+    lang: en
+    published: "2026-07-27"
+    accessed: "2026-12-25"
+  - key: tfda-licences
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: 直接下載 https://data.fda.gov.tw/data/opendata/export/36/csv 查詢；只算未註銷的許可證，製造廠分工取自「製程」欄
+  - key: cna-aadc
+    title: 罕病「AADC」治療藥一劑1億元納健保 單價刷新紀錄
+    publisher: 中央社
+    url: https://www.cna.com.tw/news/ahel/202511280192.aspx
+    type: news
+    lang: zh-TW
+    published: "2025-11-28"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: writer-art-3
+  checkedBy: checker-art-3
+  checkedOn: "2026-12-25"
+---
+
+## 一句話解釋
+
+一般的藥送進去的是「成品」，用完就排掉。細胞與基因治療送進去的是活的細胞，或一份基因，希望用一次就能維持很久。這也是它最難的地方：出了問題，沒有辦法把藥停掉或收回來。
+
+<Callout type="analogy" title="吃外送，和在家裡裝一個廚房">
+一般的藥像叫外送，肚子餓就再叫，不合胃口下次換一家。細胞與基因治療像請人來家裡裝一個廚房。裝得好，以後自己就能煮。但廚房裝在誰家的牆上、水管有沒有接對，要過好幾年才知道。真的漏水了，也不能退貨。
+</Callout>
+
+## 三種做法，不要混在一起
+
+| | 細胞治療（CAR-T） | 基因補充 | 基因編輯 |
+|---|---|---|---|
+| 送進身體的是 | 改造過的免疫細胞 | 一份可用的基因 | 改寫過的造血幹細胞 |
+| 在哪裡改造 | 工廠 | 病人體內 | Casgevy 是在工廠 |
+| 例子 | <DrugChip id="tisagenlecleucel" /> | <DrugChip id="onasemnogene-abeparvovec" /> | <DrugChip id="exagamglogene-autotemcel" /> |
+| 主要用在 | 血癌 | 遺傳疾病 | 遺傳性的血液疾病 |
+
+**CAR-T。** <Term id="car-t">CAR-T</Term> 是大家最常聽到的<Term id="cell-therapy">細胞治療</Term>。做法是抽病人的血，取出 T 細胞，送到工廠裝上能認出癌細胞的「偵測器」，養大之後輸回同一個人。從抽血到輸回，大約要 3 到 5 週。<Cite k="nci-cart" />
+
+**基因補充。** 有些病是因為某個<Term id="gene">基因</Term>壞掉。<Term id="gene-therapy">基因治療</Term>把一份可用的基因裝進改造過的病毒，送進細胞。常用的一種病毒叫 <Term id="aav-vector">AAV</Term>。送進去的基因大多飄在細胞核裡，不會接到病人自己的 <Term id="dna">DNA</Term> 上，但偶爾會隨機插進去。<Cite k="zolgensma-pi" />這句話先記著，後面會用到。
+
+**基因編輯。** <Term id="gene-editing">基因編輯</Term>直接在 DNA 上動刀。Casgevy 是先取出病人的造血幹細胞，在工廠改寫後輸回去，用於兩種遺傳性血液疾病。<Cite k="casgevy-label" />台灣沒有它的許可證。<Cite k="tfda-licences" />
+
+## 結果很亮眼，要先看分母
+
+下面兩項試驗的人數都不多，也都沒有<Term id="control-group">對照組</Term>。讀這種結果時，最容易漏掉的是「有多少人沒等到」。
+
+- **Kymriah（ELIANA 試驗）。** 實際輸注的 79 位兒童和年輕病人，有 82.3% 在三個月內達到緩解。但一開始收了 97 人，從 97 人算起是 67.0%。副作用不輕：三項兒童與年輕病人試驗合計 212 人，75% 出現細胞激素釋放症候群，也就是免疫細胞引發的全身發炎，37% 屬於嚴重程度，一人死亡。<Cite k="kymriah-pi" />
+- **Casgevy（鐮刀型血球貧血症）。** 可以評估的 31 人裡，有 29 人至少連續一年沒有發生嚴重的血管阻塞危機，這種危機常常是劇烈疼痛。但一開始收了 63 人，只有 44 人接受了治療；沒能治療的人裡，有 6 人是因為收集到的細胞不夠。治療前還要先用化療藥清空骨髓，嚴重副作用包括口腔黏膜發炎，以及白血球過低時發燒。<Cite k="casgevy-label" />
+
+兩個百分比都沒有錯，只是回答的問題不同。小的分母說的是「做成了會怎樣」，大的分母說的是「決定要做這個治療的人會怎樣」。後面這個，才是病人在做決定時面對的情況。
+
+## 2026 年的安全事件
+
+這一年的壞消息比較集中，來自三個不同的方向。
+
+| 時間 | 發生什麼事 | 後來怎麼處理 |
+|---|---|---|
+| 1 月 | 一名 5 歲病童在接受 RGX-111 治療四年後長出腦瘤，腫瘤裡找到插入的載體 DNA<Cite k="rgx111" /><Cite k="fda-zolgensma" /> | FDA 暫停 RGX-111 和同公司的 RGX-121 |
+| 7–8 月 | 中國兩起兒童死亡曝光，都發生在 2025 年：一名 6 歲女童接受腦部基因編輯，<Cite k="chd3-ctgov" />一名裘馨氏肌肉失養症男童接受 HG302<Cite k="hg302-standard" /> | 女童案：上海當局 11 月公布調查，開除兩名研究者並處分醫院；<Cite k="china-sanction" />HG302 停止收案<Cite k="hg302-cmn" /> |
+| 8 月 | 諾華的 rap-cel 有三人死於嚴重發炎反應<Cite k="rapcel-pharmaphorum" /> | 諾華暫停八項試驗；必治妥施貴寶沒有死亡案例，也先暫停類似產品的收案 |
+| 8 月 | RGX-121 的五位受試者，治療 3 到 6 年後在脊椎影像上看到小結節或囊狀腫塊<Cite k="rgx121" /> | FDA 再次暫停試驗；公司說，放射科醫師判斷多半是良性，原因還不清楚 |
+| 11 月 | FDA 公布 Zolgensma 用藥者出現腫瘤的通報<Cite k="fda-zolgensma" /> | FDA 調查中，正在評估仿單和長期追蹤夠不夠 |
+
+**第一個方向：細胞長得太猛。** rap-cel 是諾華新一代的 CAR-T，改良過製程，做得更快，用來試驗紅斑性狼瘡、多發性硬化症等自體免疫疾病。三位死者都出現同一種併發症：改造過的細胞迅速增加，引發大範圍發炎，傷到多個器官。<Cite k="rapcel-pharmaphorum" />有專家懷疑和快速製程有關，因為保留更多活力的細胞在體內長得更快，但這還是假設。<Cite k="rapcel-healio" />諾華 10 月底說，沒有再出現新的安全事件，但原因還沒找到，美國和歐洲的試驗仍然暫停。<Cite k="rapcel-update" />12 月 25 日查詢試驗登錄，這些自體免疫試驗都顯示沒有在招募病人；用在血癌的試驗則繼續進行。<Cite k="rapcel-ctgov" />
+
+這件事讓人特別在意，是因為病人不一樣。使用 CAR-T 的血癌病人，往往已經面臨生命危險；自體免疫疾病的病人比較年輕，不是馬上有生命危險，也有愈來愈多其他藥可用。<Cite k="rapcel-healio" />
+
+**第二個方向：基因插錯位置。** 還記得前面說 AAV 偶爾會插進 DNA 嗎？美國仿單一直把它寫成「理論上的風險」。2026 年 11 月 6 日，FDA 說收到用藥後長出腫瘤的通報，其中三例和一個叫 GLI1 的致癌基因有關，三例之中又有兩例，證實載體的 DNA 就插在這個基因旁邊或裡面。FDA 同時表示，在核准的用途上，好處仍然大於風險。<Cite k="fda-zolgensma" />
+
+**第三個方向：身體對病毒載體的反應太激烈。** 中國的兩起死亡屬於這一類。HG302 用病毒把基因編輯工具送到全身，四名男童裡，用量較高的一人免疫反應失控，治療後三天多死於急性呼吸窘迫症候群。<Cite k="hg302-cmn" />女童死於微小血管裡的血栓，試驗登錄寫明，這起死亡被判定確定和試驗藥物有關。<Cite k="chd3-ctgov" />調查發現，團隊沒有及時交出動物實驗的安全警訊，死亡也沒有寫進後來發表的論文。<Cite k="china-sanction" />
+
+類似的風險以前也出現過。2024 年 1 月，FDA 要求已上市的 CAR-T 在加框警語裡加上 T 細胞癌症的風險，因為有病人治療後得到這種癌症。<Cite k="fda-tcell" />2025 年 11 月，裘馨氏肌肉失養症的基因治療 Elevidys 在兩名病童死於急性肝衰竭後，被加上<Term id="boxed-warning">加框警語</Term>，用途也縮小到還能走路的病人。<Cite k="fda-elevidys" />
+
+這些事件說明，為什麼這類治療要追蹤很多年。Casgevy 的受試者就可以加入一項總共追蹤 15 年的後續研究。<Cite k="casgevy-label" />
+
+## 為什麼有公司離開
+
+從 2025 年起，退出的消息一個接一個。先看公司自己說的理由。
+
+| 公司 | 做了什麼 | 公開的理由 |
+|---|---|---|
+| 輝瑞 | 2025 年 2 月停止開發與銷售 B 型血友病基因治療 Beqvez | 市場對血友病基因治療的興趣有限；上市後沒有病人使用<Cite k="pfizer-beqvez" /> |
+| 武田 | 2025 年 10 月停止細胞治療，預計認列約 580 億日圓減損 | 重新排定研發順序，把錢放到能更快、更大規模推進的項目<Cite k="takeda-exit" /> |
+| 諾和諾德 | 2025 年 10 月停止細胞治療，約 250 人受影響 | 公司正在精簡組織，新執行長先前說要把重心放回糖尿病與肥胖；細胞治療改找夥伴接手<Cite k="novo-exit" /> |
+| Galapagos | 2025 年 10 月宣布收掉細胞治療部門 | 找不到條件合適的買家<Cite k="galapagos-exit" /> |
+| BioMarin | 2026 年 2 月撤回 A 型血友病基因治療 Roctavian | 找不到買家；公司說和療效、安全無關<Cite k="biomarin-roctavian" /> |
+| Caribou | 2026 年 10 月停止兩項用捐贈者細胞做的 CAR-T | 目前的募資環境<Cite k="insights-oct" /> |
+
+把理由歸納起來，有三件事。
+
+**第一，一人一批，很難放大。** 每位病人的細胞都要單獨走完整個流程，又花時間又貴，能做的醫院也有限。<Cite k="invivo-biospace" />自動化還沒解決問題：<CompanyChip id="bristol-myers-squibb" />在 2026 年 8 月終止和自動化設備公司 Cellares 的合約，理由是機器做不出商業規模的 Breyanzi，Cellares 則不同意這個說法。<Cite k="insights-sep" /><Cite k="pivot-bpi" />
+
+**第二，核准不等於有人用。** 血友病已經有其他治療，基因治療只能做一次，效果能撐多久又還不確定，病人和醫師會猶豫。Beqvez 定價 350 萬美元，核准後十個月，還沒有病人在試驗以外使用。<Cite k="pfizer-beqvez" />
+
+**第三，資金不等人。** 小公司要靠募資撐過好幾年的試驗。除了 Caribou，TScan 也在 2026 年 9 月暫停一項三期試驗的收案，並裁掉約四分之三的員工，理由是錢不夠把試驗做完。<Cite k="pivot-bpi" />
+
+這裡要小心一個誤會。表裡的公司，沒有一家把安全事件列為退出的理由，而且其中四家在 2025 年就決定離開，早於上面那些 2026 年的事件。所以不能簡單說成「出事所以大家都跑了」。不過這些都是公司自己公布的說法，外人看不到內部怎麼討論。
+
+## 錢去了哪裡
+
+也有公司選擇留下來。<CompanyChip id="gilead" />在 2026 年 4 月以約 78 億美元買下 Arcellx，<Cite k="gilead-arcellx" />12 月拿到多發性骨髓瘤 CAR-T 新藥 Zenddmya 的美國<Term id="accelerated-approval">加速核准</Term>。依據是一項 113 人、沒有對照組的二期試驗，95% 的人有反應。<Cite k="zenddmya" />仿單的安全資料有 124 人：86% 出現細胞激素釋放症候群，嚴重的約 1%；五人出現和諾華事件同一種的發炎併發症，其中兩人在這個併發症還沒消退時就過世了。<Cite k="zenddmya-label" />台灣沒有它的許可證。<Cite k="tfda-licences" />
+
+另一批錢押在新做法上：把改造的工具直接打進體內，讓身體自己做出 CAR-T，不必抽血送工廠。<CompanyChip id="eli-lilly" />在 2026 年 2 月宣布以最高 24 億美元買下 Orna，<Cite k="orna-yahoo" />4 月又宣布以最高 70 億美元收購 Kelonia；<CompanyChip id="abbvie" />和<CompanyChip id="astrazeneca" />也都買了相關公司。<Cite k="invivo-biospace" />
+
+這個做法如果成功，藥就能像一般針劑一樣事先做好。但它也把最難控制的步驟移進病人體內，工廠裡能檢查的東西，在身體裡檢查不到。目前只有早期資料：阿斯特捷利康的 ESO-T01 試驗只有五位骨髓瘤病人，三人的癌細胞消失；另有一人死亡，死前出現過輕度的神經副作用。<Cite k="invivo-biospace" />
+
+<DeepDive title="「治好」的定義，為什麼和付錢有關？">
+
+一次性治療的帳很難算。費用集中在第一天，好處要分好多年才看得到。付款人會問：如果五年後效果退了，錢能不能退？
+
+於是出現「看結果付錢」的合約，療效沒有達到約定，藥廠要退一部分款項。BioMarin 撤回 Roctavian 時，就特別說明會繼續履行和付款人簽的這類合約，也會繼續追蹤已經用藥的病人。<Cite k="biomarin-roctavian" />
+
+這也帶出另一個問題：公司退出市場以後，已經治療的病人誰來追蹤？產品可以停賣，送進身體裡的基因不會跟著下架。
+
+</DeepDive>
+
+## 台灣已經有哪些
+
+截至 2026 年 12 月，台灣的有效許可證裡，這類產品包括：<Cite k="tfda-licences" />
+
+- 兩款 CAR-T：Kymriah（祈萊亞，2021 年）與<DrugChip id="axicabtagene-ciloleucel" />（悅卡達，2026 年 4 月 2 日）。
+- 四款基因治療：Zolgensma（諾健生，2020 年）、治療遺傳性視網膜疾病的 Luxturna（樂適達、樂喜達，2022 年）、<DrugChip id="eladocagene-exuparvovec" />（展世達，2024 年），以及治療 B 型血友病的 Hemgenix（恆傑凝，2024 年）。
+
+兩款 CAR-T 登記的製造廠，一家在瑞士，一家在美國。<Cite k="tfda-licences" />也就是說，台灣病人的細胞要先飛到國外改造，再飛回來。
+
+展世達和台灣的關係很深。它治療一種叫 AADC 缺乏症的罕見疾病，台大醫院團隊從 2007 年開始研發，臨床試驗在台灣做，後來技轉給美國藥廠。2025 年 12 月起，健保以「暫予支付」納入，一劑新台幣 1 億元，預估第一年 13 人使用。<Cite k="cna-aadc" />
+
+台灣另外有一套管理再生醫療的法律，規範醫院和生技公司能做什麼，請看<LearnLink id="taiwan-regenerative-policy" />。
+
+## 和產業鏈的關係
+
+這一類藥把平常分開的環節綁在一起。
+
+- <SegmentChip id="biotech" />負責設計，但能不能放大生產，常常決定一個產品活不活得下去。
+- <SegmentChip id="cdmo" />替人生產病毒載體和細胞。客戶退出，這一塊的訂單就跟著減少。
+- <SegmentChip id="providers" />不只是用藥的地方。醫院要抽細胞、保存、輸注、急救，等於是生產線的起點和終點。
+- <SegmentChip id="payers" />要決定一次付一大筆錢值不值得。
+
+看到「一次治癒」的新聞，可以先問四件事：收了多少人，真正治療的有幾個？追蹤了多久？有沒有對照組？這家公司的錢，夠不夠它把病人追蹤完？

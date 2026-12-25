@@ -1,0 +1,305 @@
+---
+title: FDA、EMA 與 TFDA 怎麼審查
+subtitle: 問的問題一樣，三個機關可能得到不同的答案
+description: 比較美國 FDA、歐盟 EMA 和台灣食藥署的審查流程、時間與快速通道，用阿茲海默症藥 lecanemab 說明為什麼同一份試驗資料會有不同結論，以及沒通過時會發生什麼事。
+level: 2
+order: 12
+track: system
+minutes: 10
+prerequisites:
+  - trial-phases
+  - read-drug-news
+next:
+  - patents-and-cliff
+  - who-pays
+segments:
+  - pharma
+  - biotech
+  - clinical-cro
+glossary:
+  - fda
+  - ema
+  - tfda
+  - cde-taiwan
+  - nda-bla
+  - drug-label
+  - boxed-warning
+  - advisory-committee
+  - complete-response-letter
+  - accelerated-approval
+  - surrogate-endpoint
+  - bridging-study
+  - placebo
+  - gmp
+keyTakeaways:
+  - 三個機關問的問題一樣：安全嗎、有效嗎、每一批品質穩不穩。差別在誰決定、怎麼計時、怎麼看待風險。
+  - 美國由 FDA 自己決定；歐盟是 EMA 先提意見、執委會再核准；台灣由查驗中心評估、食藥署發證。
+  - 台灣 2025 年核准 69 件新成分新藥，一般案件的審查時間中位數是 345 天。
+  - 沒通過不一定是藥沒效。美國公開的退件信裡，很多問題出在工廠和品質。
+sources:
+  - key: fda-step4
+    title: "Step 4: FDA Drug Review"
+    publisher: 美國 FDA
+    url: https://www.fda.gov/patients/drug-development-process/step-4-fda-drug-review
+    type: regulator
+    lang: en
+    published: "2018-01-04"
+    accessed: "2026-12-25"
+  - key: fda-pdufa
+    title: "PDUFA Reauthorization Performance Goals and Procedures, Fiscal Years 2023 Through 2027"
+    publisher: 美國 FDA
+    url: https://www.fda.gov/media/151712/download
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: fda-fees
+    title: Prescription Drug User Fee Amendments（2027 會計年度費率）
+    publisher: 美國 FDA
+    url: https://www.fda.gov/industry/fda-user-fee-programs/prescription-drug-user-fee-amendments
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: fda-2025
+    title: "Advancing Health Through Innovation: New Drug Therapy Approvals 2025"
+    publisher: 美國 FDA
+    url: https://www.fda.gov/media/190705/download
+    type: regulator
+    lang: en
+    published: "2026-01"
+    accessed: "2026-12-25"
+  - key: ema-steps
+    title: "The evaluation of medicines, step-by-step"
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/human-regulatory-overview/marketing-authorisation/evaluation-medicines-step-step
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: ema-authorisation
+    title: Authorisation of medicines
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/about-us/what-we-do/authorisation-medicines
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: ema-new-law
+    title: New EU pharmaceutical legislation
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/human-regulatory-overview/new-eu-pharmaceutical-legislation
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: eu-regulation
+    title: Regulation (EU) 2026/2648
+    publisher: 歐盟官方公報（EUR-Lex）
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602648
+    type: law
+    lang: en
+    published: "2026-12-03"
+    accessed: "2026-12-25"
+    note: 第 6 條（180 天）、第 186 條（過渡規定）、第 187 條（適用日期）
+  - key: ema-2025
+    title: Human medicines in 2025
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/news/human-medicines-2025
+    type: regulator
+    lang: en
+    published: "2026-01-15"
+    accessed: "2026-12-25"
+  - key: tw-period
+    title: 衛生福利部食品藥物管理署人民申請案件處理期限表（115 年 8 月 17 日修正）
+    publisher: 行政院公報（植根法律網轉載）
+    url: https://www.rootlaw.com.tw/Attach/S-Doc/01611508170004-001.pdf
+    type: law
+    lang: zh-TW
+    published: "2026-08-17"
+    accessed: "2026-12-25"
+  - key: tw-cde
+    title: 新藥查驗登記
+    publisher: 財團法人醫藥品查驗中心（CDE）
+    url: https://www.cde.org.tw/drug/1372/2556/18859/18861/18868/normalPost
+    type: regulator
+    lang: zh-TW
+    published: "2025-02-08"
+    accessed: "2026-12-25"
+  - key: tw-cde-role
+    title: 公告藥品查驗登記及臨床試驗案件相關申請及審查事宜，並自 107 年 4 月 30 日起施行
+    publisher: 衛生福利部食品藥物管理署
+    url: https://www.fda.gov.tw/TC/newsContent.aspx?cid=3&id=23968
+    type: regulator
+    lang: zh-TW
+    published: "2018-04-25"
+    accessed: "2026-12-25"
+  - key: mohw-cde
+    title: 我國藥品查驗登記審查制度重大變革
+    publisher: 衛生福利部
+    url: https://www.mohw.gov.tw/cp-16-24375-1.html
+    type: government
+    lang: zh-TW
+    published: "2012-05"
+    accessed: "2026-12-25"
+  - key: tfda-2025
+    title: 114 年度新藥審查成果回顧
+    publisher: 衛生福利部食品藥物管理署
+    url: https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639075241054213803&type=
+    type: regulator
+    lang: zh-TW
+    published: "2026"
+    accessed: "2026-12-25"
+  - key: leqembi-label
+    title: openFDA：Leqembi 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LEQEMBI%22&limit=1
+    type: regulator
+    lang: en
+    published: "2026-07-21"
+    accessed: "2026-12-25"
+  - key: fda-leqembi
+    title: openFDA：lecanemab 所有核准紀錄
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22LECANEMAB-IRMB%22&limit=50
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: ema-leqembi-2024
+    title: Leqembi recommended for treatment of early Alzheimer’s disease
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/news/leqembi-recommended-treatment-early-alzheimers-disease
+    type: regulator
+    lang: en
+    published: "2024-11-14"
+    accessed: "2026-12-25"
+  - key: ema-leqembi
+    title: Leqembi | European Medicines Agency
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/medicines/human/EPAR/leqembi
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: tfda-licences
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: crl-db
+    title: openFDA：Complete Response Letters 資料庫
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/transparency/crl.json?count=approval_status
+    type: regulator
+    lang: en
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+  - key: crl-fda
+    title: FDA Embraces Radical Transparency by Publishing Complete Response Letters
+    publisher: 美國 FDA
+    url: https://www.fda.gov/news-events/press-announcements/fda-embraces-radical-transparency-publishing-complete-response-letters
+    type: regulator
+    lang: en
+    published: "2025-07-10"
+    accessed: "2026-12-25"
+  - key: crl-seal
+    title: "Manufacturing issues still outpacing clinical concerns in FDA rejections: Report"
+    publisher: BioSpace
+    url: https://www.biospace.com/fda/manufacturing-issues-still-outpacing-clinical-concerns-in-fda-rejections-report
+    type: news
+    lang: en
+    published: "2026-12-21"
+    accessed: "2026-12-25"
+    note: 分析由法規軟體公司 Seal 完成
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: writer-art-1
+  checkedBy: checker-art-1
+  checkedOn: "2026-12-25"
+---
+
+## 一句話解釋
+
+三個機關問的是同一組問題：安全嗎？有效嗎？每一批做出來都一樣嗎？差別在由誰決定、時間怎麼算，以及同樣的風險，願意接受到什麼程度。
+
+<Callout type="analogy" title="像三個城市審同一張大樓藍圖">
+同一張藍圖送到三個城市。第一個城市自己審、自己蓋章。第二個城市先由專家委員會寫意見，再送市政府蓋章。第三個城市會參考前兩個城市的檢查報告，但要另外確認：我們這裡地震比較多，同樣的設計撐得住嗎？三邊用的力學是同一套，最後的要求卻不一定相同。
+</Callout>
+
+## 審查員在看什麼
+
+公司送出<Term id="nda-bla">上市申請</Term>，裡面有從動物研究到三期試驗的全部資料。以 <Term id="fda">FDA</Term> 為例，審查團隊各看各的部分：醫師和統計人員看臨床資料，藥理專家看動物研究，稽查員到試驗地點查有沒有造假或隱瞞。最後由專案經理把意見收齊，資深主管做決定。<Cite k="fda-step4" />
+
+核准也不只是「可以」兩個字。雙方要逐句談定<Term id="drug-label">仿單</Term>：哪些人可以用、有哪些風險、要不要加<Term id="boxed-warning">加框警語</Term>。遇到難題，FDA 可以召開<Term id="advisory-committee">諮詢委員會</Term>，請外部專家和病人代表公開討論。<Cite k="fda-step4" />
+
+審查要收費。需要臨床資料的新藥，2027 會計年度向 FDA 申請一件要付 460 萬美元。<Cite k="fda-fees" />
+
+## 三種流程放在一起看
+
+| | 美國 FDA | 歐盟 EMA | 台灣食藥署 |
+|---|---|---|---|
+| 誰決定 | FDA 自己 | EMA 的委員會提意見，歐盟執委會核准 | 食藥署發許可證，查驗中心做技術評估 |
+| 一般時間 | 新成分藥，受理後 10 個月<Cite k="fda-pdufa" /> | 210 個審查日<Cite k="ema-steps" /> | 360 個日曆天<Cite k="tw-period" /> |
+| 比較快的路 | 優先審查 6 個月<Cite k="fda-pdufa" /> | 加速評估 150 個審查日<Cite k="ema-steps" /> | 優先審查 240 天；精簡審查 180 或 120 天<Cite k="tw-cde" /> |
+| 要注意 | 送件到受理還要約 2 個月 | 等公司回答時停錶，實際約一年 | 可以引用美、歐、日的審查結果 |
+
+這些是目標或處理期限，實際可能更久。
+
+**歐盟：兩組人各看一遍。** <Term id="ema">EMA</Term> 的委員會指定兩位主審，兩組人各自寫報告，再合成一份問題清單，第 120 天送給公司。這時停錶，公司通常有三個月準備答案。第 180 天前後還可能有第二輪問題。委員意見不同時，用多數決，反對意見和姓名會一起公開。<Cite k="ema-steps" />之後由歐盟執委會在 67 天內核准。<Cite k="ema-authorisation" />
+
+新的歐盟藥品法規在 2026 年 12 月 23 日生效，會把評估時間從 210 天縮短到 180 天。<Cite k="ema-new-law" />不過生效不等於馬上照做。包括 180 天在內，多數條文要到 2028 年 12 月 24 日才適用，在那之前送件的藥照現在的制度審。有些規定先上路，例如監理沙盒和部分防缺藥措施。<Cite k="eu-regulation" />
+
+**台灣：別人審過的，可以少審一點。** 技術資料由<Term id="cde-taiwan">醫藥品查驗中心</Term>評估，<Cite k="mohw-cde" />要補資料也由它發文通知；<Cite k="tw-cde-role" />許可證由<Term id="tfda">食藥署</Term>核發。美國、歐盟、日本裡有兩地核准的新成分新藥，可以申請 180 天的精簡審查；三地都核准、製造資料也相同，是 120 天。前提是確認沒有族群差異，不需要再做<Term id="bridging-study">銜接性試驗</Term>。<Cite k="tw-cde" />
+
+## 實際上審了多久
+
+食藥署公布的 2025 年成績單有幾個數字值得看。<Cite k="tfda-2025" />
+
+<StatGrid title="台灣 2025 年新藥審查" items={[{ label: "新成分新藥核准", value: "69 件", note: "2024 年是 48 件" }, { label: "一般案件審查時間", value: "345 天", note: "中位數，不含廠商補件" }, { label: "核准率", value: "79%", note: "核准件數除以結案件數" }, { label: "資料不全直接退回", value: "7.6%", note: "占全部收案" }]} caption="核准率和退回率的範圍還包括新劑型、新使用劑量等案件" />
+
+同一份簡報也比較了四個地區。2024 年新成分新藥的審查時間中位數，台灣 318 天，日本 290 天，美國 356 天，歐盟 430 天。<Cite k="tfda-2025" />不過台灣的數字沒有算進廠商補件的時間，也不包括走快速通道的案件，所以不能直接拿來排名。
+
+其他兩地 2025 年的情形：FDA 的藥品中心核准 46 個新藥，其中 39 個一次就過，11 個走加速核准；<Cite k="fda-2025" />EMA 建議核准的藥裡，有 38 個是歐盟第一次出現的新成分。<Cite k="ema-2025" />
+
+## 同一份資料，不同的答案
+
+<DrugChip id="lecanemab" />是用於早期阿茲海默症的抗體。它的主要證據是一個三期試驗：1,795 位病人，和<Term id="placebo">安慰劑</Term>比較 18 個月。<Cite k="ema-leqembi-2024" />它讓惡化變慢一些，代價是腦部可能水腫或出血，多數沒有症狀，少數嚴重甚至致命。帶有兩個 ApoE4 基因的人，風險特別高。<Cite k="leqembi-label" />
+
+| 日期 | 機關 | 決定 |
+|---|---|---|
+| 2023 年 1 月 6 日 | 美國 | 加速核准，同年 7 月轉為完全核准<Cite k="fda-leqembi" /> |
+| 2024 年 7 月 | 歐盟 | 委員會不建議核准<Cite k="ema-leqembi-2024" /> |
+| 2024 年 11 月 14 日 | 歐盟 | 重新審查後改為建議核准，限沒有或只有一個 ApoE4 基因的人<Cite k="ema-leqembi-2024" /> |
+| 2025 年 2 月 17 日 | 台灣 | 核准，同樣排除有兩個 ApoE4 基因的人<Cite k="tfda-licences" /> |
+| 2025 年 4 月 15 日 | 歐盟 | 執委會正式核准<Cite k="ema-leqembi" /> |
+
+歐盟重審時，只看風險較低的 1,521 人。18 個月後，用 0 到 18 分的失智量表來看，用藥組惡化 1.22 分，安慰劑組惡化 1.75 分。腦水腫的影像變化，用藥組 8.9%，安慰劑組 1.3%；微小出血分別是 12.9% 和 6.8%。委員會認為，在這群人身上，好處大於風險。<Cite k="ema-leqembi-2024" />
+
+美國沒有排除高風險的人，而是用加框警語說明，並要醫師在用藥前先和病人談基因檢測。<Cite k="leqembi-label" />一邊用「限制誰能用」管風險，一邊用「講清楚再決定」管風險。沒有哪一邊看錯資料，是取捨不同。
+
+## 沒有通過的時候
+
+FDA 不核准時，會寄出一封<Term id="complete-response-letter">完整回覆信函</Term>，列出要補什麼。還沒核准的案子，FDA 以前不公開這些信，外界只能聽公司自己說。FDA 的研究人員在 2015 年比對過，公司對外宣布時，漏掉了 85% 的安全和療效疑慮。<Cite k="crl-fda" />
+
+2025 年 7 月起，FDA 開始公布這些信。到 2026 年 12 月 18 日，資料庫裡有 471 封，其中 312 封所屬的申請後來拿到核准。<Cite k="crl-db" />這是信的數量，不是藥的數量：同一件申請可能收到好幾封，471 封來自不到 350 件申請（本站依申請號計算）。收到信不等於藥沒希望。不過最早公布的那批都是後來核准的藥，<Cite k="crl-fda" />所以 312 比 471 不能當成翻身的機率。
+
+被退的原因也常常不是藥效。一家軟體公司分析到 11 月底的 467 封信，74% 提到製造、品質或無菌問題，<Cite k="crl-seal" />也就是 <Term id="gmp">GMP</Term> 這一類。這是「有提到」的比例，一封信可以同時列出好幾種問題。半數的信只提這些問題，沒有列出臨床或動物資料的缺失。另一家機構 5 月分析 270 多封，和製造有關的是 51%，<Cite k="crl-seal" />可見分類方式會影響數字。
+
+歐盟的公司可以在 15 天內要求重審，會換一組主審，但不能補新資料。<Cite k="ema-steps" />lecanemab 就是這樣翻案的。
+
+<DeepDive title="加速核准是一種什麼交換">
+
+重病又沒有好藥可用時，要等好幾年才看得到「活得比較久」這種結果。所以主管機關願意先看<Term id="surrogate-endpoint">替代指標</Term>，例如腫瘤有沒有縮小，條件是公司之後要補做試驗。
+
+這就是<Term id="accelerated-approval">加速核准</Term>。美國 2025 年核准的 46 個新藥裡，有 11 個走這條路。補做的試驗如果沒有證實好處，核准可能被撤回。<Cite k="fda-2025" />
+
+台灣也有類似的制度，審查天數是 240 天。公司申請時就要交出確認性試驗的設計，以及預計什麼時候做完。<Cite k="tw-cde" />
+
+讀新聞時看到「加速核准」，意思是證據還在補，不是審查比較鬆，也不是藥比較好。
+
+</DeepDive>
+
+## 和產業鏈的關係
+
+審查會把前面每一段的品質翻出來檢查。試驗資料整理得亂，問題在<SegmentChip id="clinical-cro" />；工廠查出缺失，問題可能在<SegmentChip id="cdmo" />。對只有一個產品的<SegmentChip id="biotech" />來說，多等一年，就要多準備一年的錢，這一點請看<LearnLink id="biotech-funding">生技公司怎麼活下去</LearnLink>。
+
+核准以後，還有兩個問題會決定藥能賣多久、誰付得起。獨賣期怎麼算，看<LearnLink id="patents-and-cliff">專利、資料專屬與專利懸崖</LearnLink>；健保和保險付不付，看<LearnLink id="who-pays">誰在付錢</LearnLink>。

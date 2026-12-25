@@ -1,0 +1,300 @@
+---
+title: 從靶點到候選藥物
+subtitle: 先猜對要打哪裡，再把勉強有用的分子一步步改成藥
+description: 新藥怎麼找到要打的靶點、怎麼篩出第一批分子、怎麼改良成候選藥物。用 PCSK9 降膽固醇藥、失敗的阿茲海默症藥和 Paxlovid 三個例子說明。
+level: 2
+order: 9
+track: drug
+minutes: 10
+prerequisites:
+  - idea-to-patient
+  - drug-types
+next:
+  - ai-finds-drugs
+  - how-drugs-are-made
+segments:
+  - research-tools
+  - drug-discovery
+  - biotech
+glossary:
+  - target
+  - protein
+  - gene
+  - enzyme
+  - screening
+  - hit-compound
+  - lead-optimization
+  - pharmacokinetics
+  - toxicology
+  - animal-model
+  - preclinical
+  - candidate
+  - sirna
+keyTakeaways:
+  - 這段路要回答兩題：打哪裡（靶點），用什麼打（分子）。第一題答錯，第二題做得再好也沒用。
+  - 人的基因提供的線索很有價值：有遺傳證據支持的藥物機轉，成功機率約是沒有的 2.6 倍。
+  - 打中靶點和病情變好是兩件事，verubecestat 就是打中了卻沒有幫助的例子。
+  - 篩出來的分子只是起點，還要改到吸收得進去、留得夠久、毒性夠低、做得出來。
+sources:
+  - key: santos-2017
+    title: A comprehensive map of molecular drug targets
+    publisher: Nature Reviews Drug Discovery／Europe PMC
+    url: https://europepmc.org/article/MED/27910877
+    type: paper
+    lang: en
+    published: "2016-12-02"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: minikel-2024
+    title: Refining the impact of genetic evidence on clinical success
+    publisher: Nature／PubMed Central
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11096124/
+    type: paper
+    lang: en
+    published: "2024-04-17"
+    accessed: "2026-12-25"
+    note: 全文以 NCBI 官方 API（E-utilities）讀取
+  - key: pcsk9-2003
+    title: Mutations in PCSK9 cause autosomal dominant hypercholesterolemia
+    publisher: Nature Genetics／Europe PMC
+    url: https://europepmc.org/article/MED/12730697
+    type: paper
+    lang: en
+    published: "2003-06"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: pcsk9-2006
+    title: Sequence variations in PCSK9, low LDL, and protection against coronary heart disease
+    publisher: New England Journal of Medicine／Europe PMC
+    url: https://europepmc.org/article/MED/16554528
+    type: paper
+    lang: en
+    published: "2006-03"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: fda-repatha
+    title: openFDA：Repatha 核准紀錄（BLA125522）
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22BLA125522%22
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: label-leqvio
+    title: openFDA：Leqvio 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LEQVIO%22&limit=1
+    type: regulator
+    lang: en
+    published: "2026-08-19"
+    accessed: "2026-12-25"
+  - key: fda-lipfendra
+    title: openFDA：Lipfendra 核准紀錄（NDA220848）
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=products.brand_name:%22LIPFENDRA%22&limit=5
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: verubecestat-2018
+    title: Randomized Trial of Verubecestat for Mild-to-Moderate Alzheimer's Disease
+    publisher: New England Journal of Medicine／Europe PMC
+    url: https://europepmc.org/article/MED/29719179
+    type: paper
+    lang: en
+    published: "2018-05"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: verubecestat-2019
+    title: Randomized Trial of Verubecestat for Prodromal Alzheimer's Disease
+    publisher: New England Journal of Medicine／Europe PMC
+    url: https://europepmc.org/article/MED/30970186
+    type: paper
+    lang: en
+    published: "2019-04"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: rpcb-2021
+    title: Investigating the replicability of preclinical cancer biology
+    publisher: eLife／PubMed
+    url: https://pubmed.ncbi.nlm.nih.gov/34874005/
+    type: paper
+    lang: en
+    published: "2021-12-07"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: ptp1b-2002
+    title: Molecular docking and high-throughput screening for novel inhibitors of protein tyrosine phosphatase-1B
+    publisher: Journal of Medicinal Chemistry／Europe PMC
+    url: https://europepmc.org/article/MED/12014959
+    type: paper
+    lang: en
+    published: "2002-05"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: label-humira
+    title: openFDA：Humira 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22HUMIRA%22&limit=1
+    type: regulator
+    lang: en
+    published: "2025-12-23"
+    accessed: "2026-12-25"
+  - key: nobel-2018
+    title: "Press release: The Nobel Prize in Chemistry 2018"
+    publisher: The Royal Swedish Academy of Sciences
+    url: https://www.nobelprize.org/prizes/chemistry/2018/press-release/
+    type: press-release
+    lang: en
+    published: "2018-10-03"
+    accessed: "2026-12-25"
+  - key: paxlovid-path
+    title: The Path to Paxlovid
+    publisher: ACS Central Science／C&EN
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9052793/
+    type: news
+    lang: en
+    published: "2022-04"
+    accessed: "2026-12-25"
+    note: 由專業記者採訪計畫主持人，全文以 Europe PMC 官方 API 讀取
+  - key: fda-paxlovid
+    title: openFDA：Paxlovid 核准紀錄（NDA217188）
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA217188%22
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: tfda-licences
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: fda-step2
+    title: "Step 2: Preclinical Research"
+    publisher: 美國 FDA
+    url: https://www.fda.gov/patients/drug-development-process/step-2-preclinical-research
+    type: regulator
+    lang: en
+    published: "2018-01-04"
+    accessed: "2026-12-25"
+  - key: fda-animal
+    title: FDA Achieves Year 1 Goals in Reducing Animal Testing in Drug Development
+    publisher: 美國 FDA
+    url: https://www.fda.gov/news-events/press-announcements/fda-achieves-year-1-goals-reducing-animal-testing-drug-development
+    type: regulator
+    lang: en
+    published: "2026-04-20"
+    accessed: "2026-12-25"
+  - key: az-5r
+    title: Impact of a five-dimensional framework on R&D productivity at AstraZeneca
+    publisher: Nature Reviews Drug Discovery／Europe PMC
+    url: https://europepmc.org/article/MED/29348681
+    type: paper
+    lang: en
+    published: "2018-01-19"
+    accessed: "2026-12-25"
+    note: 讀取摘要，作者是公司員工
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: writer-art-1
+  checkedBy: checker-art-1
+  checkedOn: "2026-12-25"
+---
+
+## 一句話解釋
+
+這一段路要回答兩個問題：打哪裡，用什麼打。第一題是找靶點，第二題是把一個勉強有用的分子，一次一次改成安全、吸收得進去、也做得出來的候選藥物。第一題答錯，第二題做得再好也沒用。
+
+<FlowSteps title="從靶點到候選藥物" steps={[{ title: "找靶點", detail: "哪個分子和病有關" }, { title: "篩選", detail: "哪些東西碰得到它" }, { title: "改良", detail: "一次改一點，一次測很多項" }, { title: "臨床前", detail: "確認會不會造成傷害" }, { title: "候選藥物", detail: "申請在人身上試" }]} />
+
+<Callout type="analogy" title="像抓漏">
+天花板滲水，水電師傅要先找出是哪一根管子在漏。找錯管子，再好的扳手也止不了水。找對以後，扳手還要合那個閥門、伸得進牆縫，又不能碰壞旁邊的瓦斯管。找靶點是判斷哪一根管子，改良分子則是把扳手磨到剛好能用。
+</Callout>
+
+## 第一題：打哪裡
+
+<Term id="target">靶點</Term>多半是<Term id="protein">蛋白質</Term>。一份 2016 年的清點發現，1,578 種美國核准的藥，作用在 893 種分子上，其中 667 種是人體自己的蛋白質。<Cite k="santos-2017" />人類大約有 1.9 萬個製造蛋白質的基因，<Cite k="minikel-2024" />用過的只是一小部分。剩下的，有些很難用藥抓住，有些還不知道打了會怎樣。
+
+一個好線索來自天生就不一樣的人。2003 年，研究團隊在代代都有高膽固醇的家族裡，找到 PCSK9 這個<Term id="gene">基因</Term>的變異。<Cite k="pcsk9-2003" />三年後，另一組人看到相反的情形。他們追蹤 3,363 位黑人受試者，有 2.6% 的人帶著讓 PCSK9 失去作用的變異。這些人的壞膽固醇平均低 28%，15 年內發生冠心病的風險低 88%。<Cite k="pcsk9-2006" />
+
+換算起來，帶有變異的人不到 90 位，所以 88% 這個數字估得很粗，真正的範圍很寬。但是方向很清楚：這種蛋白質一輩子都少一點，心臟的麻煩也少一點。等於大自然已經先做了一次實驗。
+
+<DrugChip id="evolocumab" />在 2015 年 8 月獲美國核准，<Cite k="fda-repatha" />用抗體擋住 PCSK9。後來的<DrugChip id="inclisiran" />是 <Term id="sirna">siRNA</Term>，讓肝細胞少做這種蛋白質。<Cite k="label-leqvio" />2026 年 7 月，美國又核准了口服的 enlicitide。<Cite k="fda-lipfendra" />靶點選對了，後面的人可以用不同的工具去打。
+
+這不是單一個案。一項 2024 年的分析比對近 3 萬組「靶點配疾病」的開發紀錄，有人類遺傳證據支持的，從臨床試驗走到核准的機率是沒有的 2.6 倍。<Cite k="minikel-2024" />
+
+## 打中了，病卻沒有好
+
+反過來的例子也有。阿茲海默症病人的腦中會堆積類澱粉蛋白。默沙東開發的 verubecestat 會擋住製造它的<Term id="enzyme">酵素</Term>，病人腦脊髓液裡的類澱粉蛋白也確實下降。
+
+一項大型試驗（二、三期合併）找了 1,958 位輕度到中度的病人，和安慰劑比較 78 週。三組的認知分數退步得差不多，用藥的人反而有更多疹子、跌倒、睡眠問題、自殺意念和體重減輕，試驗因為看不到希望而提早結束。<Cite k="verubecestat-2018" />另一個試驗換成更早期的 1,454 人，高劑量組在主要量表上的表現還比安慰劑組差。<Cite k="verubecestat-2019" />
+
+藥做到了它該做的事，錯的是「擋住這個酵素，病就會變慢」這個想法。這種錯誤很貴：在這個例子裡，要到將近兩千人的試驗才看清楚。
+
+論文上的好消息也不能照單全收。一個大型計畫重做了 23 篇癌症研究論文裡的 50 個實驗，原本有效果的那些，重做之後效果的中位數小了 85%。<Cite k="rpcb-2021" />重做不出來，不一定代表原本的研究是錯的，但它提醒大家，投入大錢以前，值得先重做一次。
+
+## 第二題：先找到碰得到的東西
+
+選定靶點以後，要找能和它作用的分子，這叫<Term id="screening">篩選</Term>。找到的第一批叫<Term id="hit-compound">命中化合物</Term>。
+
+有一個老實驗把兩種做法放在一起比，靶點是和第二型糖尿病有關的 PTP1B。<Cite k="ptp1b-2002" />
+
+| 做法 | 測了多少 | 有作用的 | 比例 |
+|---|---|---|---|
+| 用機器把公司收藏的化合物全部測一遍 | 約 400,000 個 | 85 個 | 0.021% |
+| 先用電腦比對約 235,000 個化合物的形狀，只測分數高的 | 365 個 | 127 個 | 34.8% |
+
+電腦先挑過，命中率高很多。不過兩邊用的化合物來源不同，不能當成嚴格的比賽。兩邊找到的分子也長得很不一樣，所以研究者認為兩種方法應該互補。這也是 AI 製藥的起點，可以看<LearnLink id="ai-finds-drugs">AI 怎麼幫忙找藥</LearnLink>。
+
+抗體走另一條路。例如<DrugChip id="adalimumab" />是用噬菌體展示技術做出來的。<Cite k="label-humira" />這種方法借用感染細菌的病毒，一輪一輪挑出更會抓靶點的抗體，得過 2018 年諾貝爾化學獎。<Cite k="nobel-2018" />
+
+## 從勉強有用到能當藥：Paxlovid 的例子
+
+命中化合物通常離藥還很遠。把它改好的過程叫<Term id="lead-optimization">先導化合物最佳化</Term>。<DrugChip id="nirmatrelvir-ritonavir" />的故事把這件事說得很清楚。<Cite k="paxlovid-path" />
+
+2003 年 SARS 流行時，輝瑞做出一個能擋住病毒蛋白酶的分子。疫情先結束了，這個分子就放著。2020 年新冠病毒出現，兩種病毒的那個位置一模一樣，分子還是有效。問題是它容易卡在腸道，只能靜脈注射，得到醫院才能用。
+
+團隊的任務不是找新靶點，而是把它改成吞得下去、又吸收得了的藥。
+
+| 要顧的事 | 遇到的問題 | 怎麼處理 |
+|---|---|---|
+| 吸收 | 分子上有五個地方會讓它留在腸道裡 | 逐一檢查，拿掉不影響藥效的 |
+| 藥效 | 改了一處，抓住靶點的力量變弱 | 換別的零件，把接觸點補回來 |
+| 停留時間 | 在體內很快被分解 | 和 ritonavir 一起用，減慢分解 |
+| 製造 | 兩個版本都不錯 | 選比較好溶、比較容易大量做的 |
+
+2020 年 7 月 22 日，團隊第一次做出後來的 nirmatrelvir。它只是那個星期做的 20 個分子之一，當時沒有人知道就是它。9 月 1 日大鼠的<Term id="pharmacokinetics">藥物動力學</Term>結果出來，才確認口服可行。11 月初已經做出 1.4 公斤，供毒性研究使用。<Cite k="paxlovid-path" />
+
+美國先在 2021 年 12 月給了緊急使用授權，<Cite k="paxlovid-path" />2023 年 5 月 25 日才正式核准。<Cite k="fda-paxlovid" />台灣的許可證（倍拉維）在同月 18 日發出。<Cite k="tfda-licences" />
+
+從想法到第一個人用藥只花 12 個月，速度很少見。<Cite k="paxlovid-path" />它有幾個有利的條件：擋住病毒蛋白酶這一招，在愛滋病和 C 型肝炎已經成功過；手上又有 17 年前的分子可以改。從全新靶點開始的案子，不能拿這個時間表來比。
+
+## 進入人體之前的最後一關
+
+<Term id="preclinical">臨床前研究</Term>要回答的是：這個東西會不會造成嚴重傷害。研究分成在試管裡做和在活體裡做兩種，要遵守優良實驗室規範，並且交代清楚用量和<Term id="toxicology">毒性</Term>。研究人員看完結果，才決定能不能在人身上試。<Cite k="fda-step2" />
+
+做法正在改變。FDA 從 2025 年起推動減少<Term id="animal-model">動物試驗</Term>，改用細胞模型和電腦模擬等方法，並在 2026 年 4 月公布第一年的進度。<Cite k="fda-animal" />
+
+走完這一關，留下來的那個分子才叫<Term id="candidate">候選藥物</Term>。它離成功還很遠。阿斯特捷利康回顧自己的紀錄，2005 到 2010 年選出的候選藥物，只有 4% 走完三期試驗。公司後來要求每個案子先回答靶點對不對、藥到不到得了目標組織、安不安全、病人選對沒有、有沒有市場，2012 到 2016 年提高到 19%。<Cite k="az-5r" />這是公司自己算的，但它指出一件事：多問幾個問題，最好趁還花不了多少錢的時候。
+
+<DeepDive title="看到「發現新靶點」的新聞，可以問什麼">
+
+這類新聞很常見，離藥也最遠。可以用四個問題判斷證據有多厚。
+
+1. **有沒有人的證據？** 只在細胞或小鼠身上看到，和像 PCSK9 那樣在人群裡看到，份量差很多。
+2. **有沒有別的團隊重做出來？** 單一實驗室的一篇論文，只能算線索。
+3. **有沒有藥已經打中過它？** 如果有，結果如何？前人失敗過，要問這次哪裡不同。
+4. **打中它會不會傷到別的地方？** 同一個蛋白質常常在好幾個器官工作，擋住它可能帶來副作用。
+
+四題都答得出來的靶點，也只代表值得做下去，不代表會變成藥。
+
+</DeepDive>
+
+## 和產業鏈的關係
+
+這段路用到的儀器、試劑和基因資料，來自<SegmentChip id="research-tools" />。篩選與設計由<SegmentChip id="drug-discovery" />負責，靶點和想法則常在<SegmentChip id="biotech" />裡長大。毒性研究可能就要用到公斤級的原料，所以藥還沒進入人體，<SegmentChip id="cdmo" />就可能有生意。
+
+新聞說一家公司「有好幾個候選藥物」時，可以先問兩件事：它們打的是有人證明過的靶點，還是全新的？改良做到哪一步？接下來要在人身上試，請看<LearnLink id="trial-phases">臨床試驗一、二、三期在做什麼</LearnLink>。

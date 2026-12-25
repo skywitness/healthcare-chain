@@ -1,0 +1,292 @@
+---
+title: AI 怎麼幫忙找藥
+subtitle: 到 2026 年 12 月，哪些事已經看得到，哪些還沒有答案
+description: AI 在找藥的哪幾步幫得上忙、進到人體試驗後成績如何、哪些說法還沒有證據。用已核准的 lirafugratinib、停止開發的 REC-994 和四份統計來看。
+level: 2
+order: 10
+track: drug
+minutes: 10
+prerequisites:
+  - target-to-candidate
+next:
+  - trial-phases
+  - biotech-funding
+segments:
+  - drug-discovery
+  - biotech
+glossary:
+  - ai-drug-discovery
+  - structure-prediction
+  - protein
+  - target
+  - phase-1
+  - phase-2
+  - control-group
+  - placebo
+  - confidence-interval
+  - fda
+  - ema
+keyTakeaways:
+  - AI 目前主要幫在前段：看蛋白質形狀、設計分子、替舊藥找新用途。
+  - 四份統計裡，AI 找的分子一期過關的比例都在七成以上；二期從不到 20% 到 45% 都有，還沒有一致的答案。
+  - 美國在 2026 年 9 月核准了用電腦模擬設計的 lirafugratinib，但它打的是別的藥已經證明過的靶點。
+  - 看到「AI 藥物」，先問 AI 做的是哪一步、靶點是新是舊、有沒有對照組。
+sources:
+  - key: af-docking
+    title: How accurately can one predict drug binding modes using AlphaFold models?
+    publisher: eLife／Europe PMC
+    url: https://europepmc.org/article/MED/38131311
+    type: paper
+    lang: en
+    published: "2023-12-22"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: alphafold3
+    title: Accurate structure prediction of biomolecular interactions with AlphaFold 3
+    publisher: Nature／Europe PMC
+    url: https://europepmc.org/article/MED/38718835
+    type: paper
+    lang: en
+    published: "2024-05-08"
+    accessed: "2026-12-25"
+    note: 讀取摘要，作者是開發者自己
+  - key: antibiotic-2025
+    title: A generative deep learning approach to de novo antibiotic design
+    publisher: Cell／Europe PMC
+    url: https://europepmc.org/article/MED/40816267
+    type: paper
+    lang: en
+    published: "2025-08-14"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: baricitinib-2020
+    title: Baricitinib as potential treatment for 2019-nCoV acute respiratory disease
+    publisher: The Lancet／PubMed Central
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7137985/
+    type: paper
+    lang: en
+    published: "2020-02-04"
+    accessed: "2026-12-25"
+    note: 全文以 NCBI 官方 API（E-utilities）讀取
+  - key: actt2
+    title: Baricitinib plus Remdesivir for Hospitalized Adults with Covid-19
+    publisher: New England Journal of Medicine／PubMed
+    url: https://pubmed.ncbi.nlm.nih.gov/33306283/
+    type: paper
+    lang: en
+    published: "2020-12-11"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: fda-olumiant
+    title: openFDA：Olumiant 核准紀錄（NDA207924）
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA207924%22&limit=1
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+    note: 第 6 次補充申請，2022-05-10
+  - key: tfda-licences
+    title: 全部藥品許可證資料集（資料集 9122）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9122
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+  - key: rec994
+    title: Statement from Recursion regarding REC-994 Trial
+    publisher: Alliance to Cure Cavernous Malformation
+    url: https://www.alliancetocure.org/?p=61845
+    type: association
+    lang: en
+    published: "2025-05-05"
+    accessed: "2026-12-25"
+    note: 病友組織轉載公司給病人的信
+  - key: rec994-transfer
+    title: REC-994 Assets Transferred
+    publisher: Alliance to Cure Cavernous Malformation
+    url: https://www.alliancetocure.org/?p=63315
+    type: association
+    lang: en
+    published: "2026-05-12"
+    accessed: "2026-12-25"
+  - key: ct-rec994
+    title: NCT05085561：REC-994 用於腦部海綿狀血管畸形的二期試驗
+    publisher: ClinicalTrials.gov
+    url: https://clinicaltrials.gov/api/v2/studies/NCT05085561
+    type: registry
+    lang: en
+    accessed: "2026-12-25"
+  - key: bcg-2024
+    title: How successful are AI-discovered drugs in clinical trials? A first analysis and emerging lessons
+    publisher: Drug Discovery Today／PubMed
+    url: https://pubmed.ncbi.nlm.nih.gov/38692505/
+    type: paper
+    lang: en
+    published: "2024-04-30"
+    accessed: "2026-12-25"
+    note: 讀取摘要，作者任職於波士頓顧問公司
+  - key: ow-2026
+    title: Biopharma's AI investment brings results and new challenges
+    publisher: Oliver Wyman
+    url: https://www.oliverwyman.com/our-expertise/perspectives/health/2026/oct/biopharma-ai-drug-development-challenges.html
+    type: analyst
+    lang: en
+    published: "2026-10-28"
+    accessed: "2026-12-25"
+  - key: haque-2026
+    title: "Artificial intelligence-enabled drug discovery: A growing but largely early-stage clinical pipeline"
+    publisher: Cancer Treatment Reviews／Europe PMC
+    url: https://europepmc.org/article/MED/42874241
+    type: paper
+    lang: en
+    published: "2026-10-08"
+    accessed: "2026-12-25"
+    note: 讀取摘要，統計 2026 年 3 月 1 日以前進入人體試驗的 129 個案子
+  - key: audit-2026
+    title: "What “AI-Discovered” Means in the Clinic: An Audit of 107 AI-Derived Drug Candidates"
+    publisher: AI Chemistry（MDPI）
+    url: https://www.mdpi.com/3042-6723/1/4/23
+    type: paper
+    lang: en
+    published: "2026-12-18"
+    accessed: "2026-12-25"
+    note: 同儕審查期刊的第一卷，單一作者；作者說明用大型語言模型協助查資料、整理紀錄、寫程式和草擬文字，再對照原始來源
+  - key: lira-design
+    title: Discovery of lirafugratinib (RLY-4008), a highly selective irreversible small-molecule inhibitor of FGFR2
+    publisher: PNAS／Europe PMC
+    url: https://europepmc.org/article/MED/38300868
+    type: paper
+    lang: en
+    published: "2024-02"
+    accessed: "2026-12-25"
+    note: 讀取摘要
+  - key: fda-lira
+    title: openFDA：Lyrfigtu 核准紀錄（NDA220425）
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA220425%22
+    type: regulator
+    lang: en
+    accessed: "2026-12-25"
+  - key: label-lira
+    title: openFDA：Lyrfigtu 美國仿單
+    publisher: 美國 FDA（openFDA）
+    url: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22LYRFIGTU%22&limit=1
+    type: regulator
+    lang: en
+    published: "2026-09-29"
+    accessed: "2026-12-25"
+  - key: ema-fda-ai
+    title: EMA and FDA set common principles for AI in medicine development
+    publisher: 歐洲藥品管理局（EMA）
+    url: https://www.ema.europa.eu/en/news/ema-fda-set-common-principles-ai-medicine-development-0
+    type: regulator
+    lang: en
+    published: "2026-01-14"
+    accessed: "2026-12-25"
+  - key: fda-ai-draft
+    title: Considerations for the Use of Artificial Intelligence To Support Regulatory Decision-Making for Drug and Biological Products（指引草案）
+    publisher: 美國 FDA
+    url: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considerations-use-artificial-intelligence-support-regulatory-decision-making-drug-and-biological
+    type: regulator
+    lang: en
+    published: "2025-01"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: writer-art-1
+  checkedBy: checker-art-1
+  checkedOn: "2026-12-25"
+---
+
+## 一句話解釋
+
+AI 現在幫得上忙的，主要是找藥的前段：預測蛋白質的形狀、設計新分子、替舊藥找新用途。它能不能讓藥在人身上更容易成功，到 2026 年 12 月還沒有定論。
+
+<Callout type="analogy" title="像導航軟體">
+導航可以在幾秒內算出比較可能不塞車的路，省下很多摸索。但它不能讓紅燈變短，也不一定知道前面那座橋昨天斷了。最後還是要有人把車開過去。AI 找藥也一樣：路線可以算得更快，人體試驗的時間和身體裡還沒人知道的事，算不掉。
+</Callout>
+
+<Compare title="到 2026 年 12 月" left={{ title: "已經看得到的", items: ["蛋白質形狀預測得很準", "設計出來的分子有一部分真的有作用", "指出一種舊藥可以用在新的病，後來由上千人的對照試驗證實", "有用電腦模擬設計的新分子在美國核准"] }} right={{ title: "還沒有答案的", items: ["二期成功率有沒有比較高", "生成式 AI 設計的藥能不能走到核准", "遇到沒人打過的靶點，AI 是不是一樣有用", "整體開發時間有沒有縮短"] }} />
+
+## AI 做的是哪一步
+
+<Term id="ai-drug-discovery">AI 製藥</Term>不是一種技術，而是好幾種工具的總稱。從靶點到候選藥物的每一步，請先看<LearnLink id="target-to-candidate">從靶點到候選藥物</LearnLink>。
+
+**看形狀。** 藥要貼住<Term id="protein">蛋白質</Term>，先知道形狀很有幫助，這就是<Term id="structure-prediction">結構預測</Term>。有研究拿 GPCR 這一大類藥物靶點檢查 AlphaFold 2 的預測，發現藥物口袋的形狀幾乎和實驗測出來的一樣準。可是用這個形狀去推算「藥會怎麼貼上去」，準確度沒有明顯勝過舊方法，也遠不如用實驗測到的結構。<Cite k="af-docking" />2024 年的 AlphaFold 3 改成直接預測蛋白質和小分子貼在一起的樣子，開發者說比傳統軟體準得多。<Cite k="alphafold3" />
+
+**設計分子。** 美國的研究團隊用生成式 AI 設計沒人做過的抗生素。電腦先篩過一千萬個以上的分子碎片，最後真的合成 24 個，其中 7 個能選擇性地殺菌，2 個在小鼠身上減少了細菌。<Cite k="antibiotic-2025" />24 個中 7 個，以從零設計來說很有意思，但離人體試驗還有一段路。
+
+**替舊藥找新用途。** 2020 年 2 月，英國公司 BenevolentAI 用 AI 整理的文獻資料庫找新冠肺炎的藥。團隊從 378 個相關分子裡，找出 47 個已經核准的，再縮到 6 個，最後提出原本治類風濕性關節炎的 baricitinib。<Cite k="baricitinib-2020" />
+
+後來美國國家過敏和傳染病研究院出資的隨機雙盲試驗找了 1,033 位住院病人，大家都用瑞德西韋，一半再加 baricitinib，一半加<Term id="placebo">安慰劑</Term>。恢復時間的中位數是 7 天和 8 天。28 天內死亡的比例是 5.1% 和 7.8%，這項差距還不能排除是巧合。嚴重不良事件是 16.0% 和 21.0%。<Cite k="actt2" />美國在 2022 年 5 月 10 日核准這項用途，<Cite k="fda-olumiant" />台灣的許可證也列了要用氧氣的住院成人。<Cite k="tfda-licences" />
+
+這是 AI 提出、試驗證實的清楚例子。不過這個藥早就存在，AI 做的是把它挑出來。
+
+## 進到人體以後，成績怎麼樣
+
+四份分析都算過「AI 找到的藥」過關的比例，結果差很多。
+
+| 分析 | <Term id="phase-1">一期</Term>過關 | <Term id="phase-2">二期</Term>過關 | 誰做的 |
+|---|---|---|---|
+| 2024 年 4 月發表 | 80–90% | 約 40% | 波士頓顧問公司<Cite k="bcg-2024" /> |
+| 2026 年 10 月發表 | 77.8% | 19.5% | 芝加哥大學等機構的研究者<Cite k="haque-2026" /> |
+| 2026 年 10 月發表 | 74% | 45% | 奧緯顧問公司<Cite k="ow-2026" /> |
+| 2026 年 12 月發表 | 71%（49 個中 35 個） | 28%（25 個中 7 個） | 瑞士一位獨立研究者<Cite k="audit-2026" /> |
+
+一期的數字比較一致，都在七成以上。二期就對不起來：波士頓顧問公司認為和過去的平均差不多，<Cite k="bcg-2024" />奧緯認為比業界的 29% 高，<Cite k="ow-2026" />芝加哥大學的團隊只算出 19.5%。<Cite k="haque-2026" />四份收的案子和計算方式都不同，做完二期的也都只有二十幾個或更少。
+
+最後一份公開了資料和計算過程，能看出數字怎麼來的，所以下面多講一點。但它有明顯的限制：作者只有一位，用 AI 工具幫忙查資料、分類、寫程式和草擬文字，再自己對照原始來源，沒有第二個人獨立重做一次。這份研究只能當線索，不能單獨拿來下結論。
+
+它把 107 個分子追到 2026 年 11 月，用來比較的業界中位數是一期 54%、二期 32%。一期看起來好一些，但做了更嚴格的統計修正後，這個差距不再顯著。二期看不出優勢：25 個裡有 7 個過關，<Term id="confidence-interval">信賴區間</Term>是 14% 到 48%，也就是真正的比例可能比業界低，也可能高很多。<Cite k="audit-2026" />
+
+作者還看到，一期多出來的優勢集中在<Term id="target">靶點</Term>早就有別的藥核准過、而且不是癌症的案子。一種可能的解釋是公司挑了比較容易的題目，但作者也說，這些資料證明不了原因。時間上同樣沒有看到變快：有紀錄可查的 20 個分子，從一期開始到下一期開始，中位數是 2.0 年。<Cite k="audit-2026" />
+
+## 走到核准的，和停在半路的
+
+**走到核准：lirafugratinib。** 美國在 2026 年 9 月 23 日核准，<Cite k="fda-lira" />用在一種帶有 FGFR2 基因變化、而且治療過的膽管癌。FGFR2 有幾個長得很像的兄弟，舊藥分不清楚，會一起擋住而帶來副作用。研究者用長時間的電腦模擬，看它和 FGFR1 怎麼晃動，發現有一段的動作不一樣，再照著這個差別設計分子。<Cite k="lira-design" />
+
+它的證據是 116 位病人的單組試驗，沒有<Term id="control-group">對照組</Term>。46% 的人腫瘤明顯縮小，效果維持的中位數是 11.8 個月。32% 的人發生嚴重不良反應，有一人因出血死亡；常見的有指甲病變、手腳紅腫脫皮和口腔發炎，仿單也警告可能傷害眼睛。<Cite k="label-lira" />台灣沒有它的許可證。<Cite k="tfda-licences" />
+
+這算不算「AI 藥物」，要看定義。它靠的是物理模擬，不是會自己生成分子的 AI。上面那份 107 個分子的調查把它列為名單裡第一個上市的新設計分子，也註明 FGFR2 早就有別的核准藥。<Cite k="audit-2026" />
+
+**停在半路：REC-994。** 這是美國的<CompanyChip id="recursion" />第一個用 AI 探索的疾病：腦部海綿狀血管畸形，也就是腦裡的血管長成一團。二期試驗收了 62 人。<Cite k="ct-rec994" />用藥一年時看到一些好轉的跡象，延長觀察後卻消失了，結果和沒有治療差不多。公司在 2025 年 5 月停止開發，<Cite k="rec994" />一年後把藥和試驗資料交給病友組織繼續研究。<Cite k="rec994-transfer" />
+
+**還在路上：生成式 AI。** 依那份調查的分類，107 個分子裡有 15 個屬於這一類，其中 11 個 2024 年以後才進人體。做完二期的只有英矽智能的 rentosertib 一個。<Cite k="audit-2026" />它的試驗結果寫在<SegmentChip id="drug-discovery" />。所以現在說它成功或失敗，都太早。
+
+<Callout type="tip" title="看到「AI 藥物」的新聞，先問四件事">
+
+1. AI 做的是哪一步？找靶點、設計分子，還是挑舊藥？
+2. 靶點是新的，還是別人已經證明過的？
+3. 第幾期？有沒有對照組？多少人？
+4. 誰說 AI 有貢獻？那份調查在 107 個分子裡，只找到 6 個有經過審查的設計論文，而且都是開發公司自己寫的。<Cite k="audit-2026" />
+
+</Callout>
+
+## 主管機關怎麼看
+
+審查的標準沒有變：不管分子是誰設計的，都要拿出安全和有效的資料。變的是怎麼處理「AI 產生的證據」。<Term id="ema">EMA</Term> 和 <Term id="fda">FDA</Term> 在 2026 年 1 月共同提出十項原則，涵蓋從早期研究到上市後監測。<Cite k="ema-fda-ai" />FDA 在 2025 年 1 月提出的指引，要求依用途和風險說明模型為什麼可信，到 2026 年 12 月仍是草案。<Cite k="fda-ai-draft" />
+
+<DeepDive title="同一批藥，成功率為什麼可以差這麼多">
+
+那份 107 個分子的調查做了一個實驗：資料不變，只換計算方式。結果一期的成功率可以從 69% 變到 90%。<Cite k="audit-2026" />
+
+差別來自幾個選擇。
+
+- **公司說「策略考量」而停掉的，算不算失敗？** 27 個宣布停止的案子裡，有 14 個沒有給科學上的理由。全部算失敗，一期是 71%；不算，就變成 90%。
+- **二期「過關」是什麼意思？** 只要結果是正面的就算，比例是 48% 到 67%；要真的進到三期或核准才算，只剩 28%。
+- **舊藥算不算？** 把替舊藥找新用途的案子也算進來，二期的成績會比較好看。
+
+所以引用成功率時，要連同「怎麼算」一起說。這個道理不只適用於 AI，<LearnLink id="trial-phases">臨床試驗一、二、三期在做什麼</LearnLink>也提到同樣的問題。
+
+</DeepDive>
+
+## 和產業鏈的關係
+
+AI 目前影響最大的是<SegmentChip id="drug-discovery" />。<CompanyChip id="schrodinger" />賣模擬軟體，<CompanyChip id="insilico" />和<CompanyChip id="recursion" />自己做藥，<CompanyChip id="xtalpi" />替藥廠做運算和實驗。
+
+假如前段真的變快，壓力會移到後面。更多分子要做實驗、要做毒性研究、要找病人，這些工作在<SegmentChip id="research-tools" />、<SegmentChip id="cdmo" />和<SegmentChip id="clinical-cro" />，速度不會因為電腦變快就跟著變快。
+
+等到有更多二期和三期的結果，答案才會清楚。在那之前，這類公司怎麼撐下去，可以看<LearnLink id="biotech-funding">生技公司怎麼活下去</LearnLink>。

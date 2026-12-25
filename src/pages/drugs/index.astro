@@ -19,7 +19,7 @@ const kinds = MODALITIES.filter((m) => drugs.some((d) => d.data.modality === m))
   <div class="container">
     <MedicalNotice />
     <FilterBar unit="種" total={drugs.length} placeholder="搜尋學名、商品名、靶點或疾病" groups={[{ key: 'modality', label: '種類', options: kinds }]}>
-      <DrugRows drugs={drugs} />
+      <DrugRows drugs={drugs} filter />
     </FilterBar>
   </div>
 </BaseLayout>

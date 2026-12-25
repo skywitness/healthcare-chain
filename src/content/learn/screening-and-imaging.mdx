@@ -1,0 +1,307 @@
+---
+title: 檢驗、影像與癌症早篩
+subtitle: 陽性不等於有病，陰性也不等於沒事
+description: 抽血、驗便、CT 和 MRI 各看什麼？用一萬人做糞便潛血檢查的例子，看懂敏感度、特異度和偽陽性，再看台灣的公費癌篩，以及 2026 年剛在美國核准的多癌血液檢測。
+level: 2
+order: 17
+track: device
+minutes: 9
+prerequisites:
+  - device-classes
+next:
+  - sequencing-precision-medicine
+  - read-trial-data
+segments:
+  - diagnostics-imaging
+  - providers
+  - payers
+glossary:
+  - ivd
+  - ct-mri
+  - sensitivity-specificity
+  - false-positive
+  - contrast-agent
+plates:
+  - hospital-devices
+keyTakeaways:
+  - 敏感度看「有病的人抓到幾成」，特異度看「沒病的人有幾成正確放行」。
+  - 篩檢的對象多半沒有病，所以就算檢查很準，陽性的人裡還是可能多數沒有癌症。
+  - 篩檢陽性的意思是「需要再查」，不是診斷。
+  - 早期發現的好處要用死亡率來證明，而且要扣掉虛驚和過度診斷的代價。
+sources:
+  - key: nibib-ct
+    title: Computed Tomography (CT)
+    publisher: 美國國家生物醫學影像暨生物工程研究所（NIBIB）
+    url: https://www.nibib.nih.gov/science-education/science-topics/computed-tomography-ct
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nibib-mri
+    title: Magnetic Resonance Imaging (MRI)
+    publisher: 美國國家生物醫學影像暨生物工程研究所（NIBIB）
+    url: https://www.nibib.nih.gov/science-education/science-topics/magnetic-resonance-imaging-mri
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nibib-us
+    title: Ultrasound
+    publisher: 美國國家生物醫學影像暨生物工程研究所（NIBIB）
+    url: https://www.nibib.nih.gov/science-education/science-topics/ultrasound
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: nci-screening
+    title: Cancer Screening Overview (PDQ) – Patient Version
+    publisher: 美國國家癌症研究所（NCI）
+    url: https://www.cancer.gov/about-cancer/screening/patient-screening-overview-pdq
+    type: government
+    lang: en
+    accessed: "2026-12-25"
+  - key: bluec
+    title: Next-Generation Multitarget Stool DNA Test for Colorectal Cancer Screening（BLUE-C）
+    publisher: The New England Journal of Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/38477986
+    type: paper
+    lang: en
+    published: "2024"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: tw-fit-2011
+    title: 每30位50歲以上成人就有一人有大腸息肉 每20個陽性個案就有一人是大腸癌
+    publisher: 衛生福利部（原行政院衛生署國民健康局）
+    url: https://www.mohw.gov.tw/cp-3160-24874-1.html
+    type: government
+    lang: zh-TW
+    published: "2011-12-11"
+    accessed: "2026-12-25"
+  - key: tw-fit-2025
+    title: 中秋「腸」健人安康 定期篩檢可降40%死亡率
+    publisher: 衛生福利部國民健康署
+    url: https://mohw.gov.tw/cp-2704-84205-1.html
+    type: government
+    lang: zh-TW
+    published: "2025-10-14"
+    accessed: "2026-12-25"
+  - key: tw-five
+    title: 擴大癌症篩檢 善用資源共創健康
+    publisher: 衛生福利部國民健康署
+    url: https://mohw.gov.tw/cp-2704-82810-1.html
+    type: government
+    lang: zh-TW
+    published: "2025-06-19"
+    accessed: "2026-12-25"
+  - key: tw-hp
+    title: 預防胃癌再升級 115年起全面推動公費「胃幽門螺旋桿菌」檢測
+    publisher: 衛生福利部
+    url: https://mohw.gov.tw/cp-2704-85266-1.html
+    type: government
+    lang: zh-TW
+    published: "2026-01-27"
+    accessed: "2026-12-25"
+  - key: tw-ldct
+    title: 新春不忘排肺篩 掌握先機不「肺」力
+    publisher: 衛生福利部國民健康署
+    url: https://mohw.gov.tw/cp-2704-85289-1.html
+    type: government
+    lang: zh-TW
+    published: "2026-01-29"
+    accessed: "2026-12-25"
+  - key: tw-ldct-debate
+    title: 肺癌篩檢挨批過度切肺…健保署指近3年手術量平穩 92%確診肺癌
+    publisher: 聯合新聞網
+    url: https://udn.com/news/story/7266/9388044
+    type: news
+    lang: zh-TW
+    published: "2026-03-18"
+    accessed: "2026-12-25"
+  - key: nlst
+    title: Reduced lung-cancer mortality with low-dose computed tomographic screening（NLST）
+    publisher: The New England Journal of Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/21714641
+    type: paper
+    lang: en
+    published: "2011"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要
+  - key: fda-galleri
+    title: First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older
+    publisher: 美國 FDA
+    url: https://content.govdelivery.com/accounts/USFDA/bulletins/436739f
+    type: regulator
+    lang: en
+    published: "2026-12-15"
+    accessed: "2026-12-25"
+  - key: healio-galleri
+    title: FDA approves Galleri multicancer blood test for adults over 50
+    publisher: Healio
+    url: https://www.healio.com/news/hematology-oncology/20261215/galleri-wins-landmark-fda-approval-as-first-multicancer-blood-test-for-adults-over-50
+    type: news
+    lang: en
+    published: "2026-12-15"
+    accessed: "2026-12-25"
+  - key: ajmc-galleri
+    title: FDA Approves Galleri as First Multi-Cancer Detection Blood Test
+    publisher: AJMC
+    url: https://www.ajmc.com/view/fda-approves-galleri-as-first-multi-cancer-detection-blood-test
+    type: news
+    lang: en
+    published: "2026-12-16"
+    accessed: "2026-12-25"
+  - key: mhe-galleri
+    title: Galleri becomes first FDA-approved blood test to screen for multiple cancers
+    publisher: Managed Healthcare Executive
+    url: https://www.managedhealthcareexecutive.com/view/galleri-first-fda-approved-blood-test-screen-multiple-cancers
+    type: news
+    lang: en
+    published: "2026-12-15"
+    accessed: "2026-12-25"
+  - key: eclipse
+    title: A Cell-free DNA Blood-Based Test for Colorectal Cancer Screening（ECLIPSE）
+    publisher: The New England Journal of Medicine（Europe PMC 摘要）
+    url: https://europepmc.org/article/MED/38477985
+    type: paper
+    lang: en
+    published: "2024"
+    accessed: "2026-12-25"
+    note: 透過 Europe PMC 官方 API 讀取摘要；研究由 Guardant Health 出資
+  - key: tfda-devices
+    title: 醫療器材許可證資料集（資料集 9576）
+    publisher: 衛生福利部食品藥物管理署
+    url: https://data.gov.tw/dataset/9576
+    type: dataset
+    lang: zh-TW
+    published: "2026-12"
+    accessed: "2026-12-25"
+    note: 下載檔 https://data.fda.gov.tw/data/opendata/export/68/csv；以 GRAIL、Galleri 搜尋所有欄位，沒有符合的許可證
+  - key: abbott-exact
+    title: Abbott completes acquisition of Exact Sciences
+    publisher: 亞培（Abbott，PR Newswire）
+    url: https://www.prnewswire.com/news-releases/abbott-completes-acquisition-of-exact-sciences-302722046.html
+    type: press-release
+    lang: en
+    published: "2026-03-23"
+    accessed: "2026-12-25"
+asOf: "2026-12-25"
+lastVerified: "2026-12-25"
+editorial:
+  status: fact-checked
+  author: writer-art-2
+  checkedBy: checker-art-2
+  checkedOn: "2026-12-25"
+---
+
+## 一句話解釋
+
+檢驗和影像幫醫師找出問題，但沒有一種檢查百分之百準。讀結果時要分清楚兩件事：有病的人會不會漏掉，沒病的人會不會被誤抓。
+
+<Callout type="analogy" title="像廚房的煙霧警報器">
+調得很靈敏，烤焦吐司也會響，這是虛驚。調得很遲鈍，不會亂響，可是真的起火時可能太晚才叫。警報響了，正確的反應是去廚房看一眼，不是馬上認定房子燒了。癌症篩檢也一樣：陽性代表「要再看一眼」。
+</Callout>
+
+這篇教你怎麼讀檢查的數字，不是建議誰該做哪一種檢查。
+
+## 醫院裡的機器，各看什麼
+
+檢查大致分兩類。一類把血液、尿液、糞便或組織拿到體外化驗，叫<Term id="ivd">體外診斷</Term>。另一類是影像，直接看身體裡面的樣子。
+
+<Plate id="hospital-devices" />
+
+常見的影像檢查，差別在用什麼東西「照」。
+
+| 檢查 | 靠什麼成像 | 特點 |
+|---|---|---|
+| X 光、CT | X 光 | CT 可以找出出血、血栓這類急症，但有游離輻射，做的次數越多，風險越高<Cite k="nibib-ct" /> |
+| MRI | 強力磁場和無線電波 | 腦、脊髓、肌肉、韌帶看得比 CT 清楚，沒有游離輻射，但比較貴<Cite k="nibib-mri" /> |
+| 超音波 | 聲波的回音 | 沒有游離輻射<Cite k="nibib-us" /> |
+
+做<Term id="ct-mri">CT 或 MRI</Term> 時，有時會先打<Term id="contrast-agent">造影劑</Term>，讓某些部位在影像上更明顯。<Cite k="nibib-mri" />
+
+## 篩檢和診斷，是兩回事
+
+**診斷**的對象是已經有症狀、或前一項檢查有異常的人，目的是找出答案。**篩檢**的對象是沒有症狀的人，目的是從一大群人裡，挑出少數需要再查的人。篩檢通常不能直接確診癌症。<Cite k="nci-screening" />
+
+所以篩檢常分成兩關：第一關用簡單、不太打擾人的方法，第二關才用比較完整的檢查確認。糞便潛血陽性之後做大腸鏡，就是這種設計。<Cite k="tw-fit-2025" />
+
+## 兩個數字：抓得到嗎？會誤抓嗎？
+
+看一項檢查準不準，要看<Term id="sensitivity-specificity">敏感度和特異度</Term>兩個數字。
+
+- **敏感度**：真的有病的人裡，檢查出陽性的比例。數字越低，漏掉的人越多。
+- **特異度**：沒有病的人裡，檢查出陰性的比例。數字越低，虛驚的人越多，也就是<Term id="false-positive">偽陽性</Term>。
+
+新聞常只寫「準確率九成」。這句話沒有說是哪一種準，也沒有說陽性的人裡有幾個真的有病。後面這個問題，要算了才知道。
+
+## 算一次：一萬個人做糞便潛血檢查
+
+美國一項 2 萬多人的研究，讓每個人都做大腸鏡，再回頭看糞便潛血檢查（FIT）抓到多少。FIT 對大腸癌的敏感度是 67.3%，對較嚴重的癌前病變是 23.3%；兩種都沒有的人，有 94.8% 正確得到陰性。<Cite k="bluec" />
+
+把研究裡的比例換成一萬人，會變成這樣：
+
+| 一萬人裡 | 人數 | 陽性 | 陰性 |
+|---|---|---|---|
+| 有大腸癌 | 49 | 33 | 16 |
+| 有較嚴重的癌前病變 | 1,063 | 248 | 815 |
+| 兩種都沒有 | 8,888 | 462 | 8,426 |
+| 合計 | 10,000 | 743 | 9,257 |
+
+*本站依研究公布的人數與比例換算：20,176 人裡，98 人有大腸癌，2,144 人有較嚴重的癌前病變。四捨五入到整數，「兩種都沒有」取合計 10,000 的差額。*
+
+這張表可以讀出三件事。
+
+第一，743 個陽性裡，33 個人有大腸癌，大約每 23 個人有 1 個。有 462 個人兩種都沒有，是虛驚（其中有些人有比較小的息肉）。特異度明明高達 94.8%，虛驚的人卻占陽性的六成，原因是沒有病的人本來就多得多：8,888 人的 5.2%，已經比 49 人的 67% 多很多。
+
+第二，陽性不是白忙一場。248 個人有較嚴重的癌前病變，在變成癌症以前先被找到。
+
+第三，有 16 個癌症病人拿到陰性結果。所以篩檢要定期做，也因此出現症狀時，不能拿上次的陰性結果來安心。
+
+台灣的實際經驗很接近。2010 年 1 月到 2011 年 10 月，約 167 萬名 50 到 69 歲的人接受檢查，7% 是陽性。照後來做了大腸鏡的人推算，每 20 個陽性的人裡，約 10 人有息肉，1 人有大腸癌。<Cite k="tw-fit-2011" />國民健康署引用的研究顯示，定期篩檢可以讓晚期大腸癌減少 34%，死亡率降低 40%。<Cite k="tw-fit-2025" />
+
+<Callout type="info" title="同一個檢查，換一群人，結果就不同">
+如果只檢查已經有症狀的人，有病的比例會高很多，陽性的可信度也跟著提高。反過來，把檢查推給風險很低的人，虛驚的比例會上升。所以「給誰做」和「用什麼檢查」一樣重要。
+</Callout>
+
+## 早期發現，也有代價
+
+篩檢的好處不能只看「多找到幾個」。有些腫瘤一輩子都不會造成症狀，如果沒做篩檢，根本不會被發現，這叫過度診斷。它會讓存活率看起來變好，但那些人本來就不會死於癌症。<Cite k="nci-screening" />所以判斷篩檢有沒有用，要看死於這種癌症的人有沒有變少。
+
+肺癌的低劑量 CT 有這樣的證據。美國的試驗把 53,454 名高風險的人隨機分組，每年做一次、共三次：做低劑量 CT 的人，肺癌死亡率比做胸部 X 光檢查的人低 20%。代價是 CT 組有 24.2% 的檢查呈陽性，其中 96.4% 後來證實不是肺癌。<Cite k="nlst" />
+
+台灣從 2022 年 7 月開始公費肺癌篩檢，對象是有肺癌家族史的人和重度吸菸者。<Cite k="tw-ldct-debate" />到 2025 年底做了約 27.7 萬人次，找出 3,139 名肺癌，約八成是早期。<Cite k="tw-ldct" />也有學者質疑，這會讓一些人切掉不必切的肺。健保署 2026 年 3 月回應，近三年肺部切除手術的人數大致平穩，2025 年開刀的人有 92% 領有肺癌的重大傷病卡。<Cite k="tw-ldct-debate" />不過，切下來確定是癌症，並不能回答「不切會不會有事」。過度診斷難判斷，就難在這裡。
+
+## 一管血驗很多種癌症？
+
+2026 年 12 月 15 日，美國 FDA 核准第一個多癌血液檢測 Galleri，給 50 歲以上、沒有在檢查疑似癌症的人用。癌細胞會把 DNA 碎片釋放到血液裡，這個檢測用基因定序找出帶有癌症特徵的碎片，再推測來自哪個器官。<Cite k="fda-galleri" />
+
+用剛學會的兩個數字來讀它：
+
+<StatGrid title="Galleri 在兩項大型研究的表現" items={[{ label: "敏感度（PATHFINDER 2）", value: "35%", note: "一年內確診的癌症，抓到約三分之一" }, { label: "敏感度（NHS-Galleri）", value: "31.6%", note: "越早期的癌症，越不容易抓到" }, { label: "偽陽性率", value: "0.15%、0.26%", note: "兩項研究依序的數字，虛驚很少" }]} caption="資料來源：FDA 核准公告，2026-12-15" />
+
+它和糞便潛血檢查剛好相反：很少虛驚，但會漏掉大約三分之二的癌症。在 PATHFINDER 2 裡，陽性的人約 77% 確認有癌症，比上面的糞便潛血檢查高得多。FDA 提醒，陰性結果可能讓人過度放心而延誤診斷。<Cite k="fda-galleri" />
+
+更重要的問題是，提早知道有沒有用。英國的 NHS-Galleri 試驗有 14 萬多人參加，<Cite k="fda-galleri" />主要目標是減少第三、四期癌症的診斷，結果沒有達到；次要分析則顯示第四期減少。<Cite k="healio-galleri" />FDA 的專家委員會在 9 月投票，對安全性一致同意，對有效性是 6 比 4，整體上以 7 比 2（1 票棄權）認為好處大於風險；有委員認為，提早發現能不能改善病人的結果，長期證據還不夠。<Cite k="ajmc-galleri" />
+
+我們在 2026 年 12 月 25 日查了食藥署的醫材許可證資料，沒有 Galleri 的許可證，所以它目前在台灣未核准。<Cite k="tfda-devices" />
+
+## 台灣的公費癌症篩檢
+
+| 項目 | 主要對象 | 方法 |
+|---|---|---|
+| 大腸癌 | 45 至 74 歲；40 至 44 歲有家族史 | 糞便潛血檢查 |
+| 乳癌 | 40 至 74 歲女性 | 乳房 X 光攝影 |
+| 子宮頸癌 | 25 歲以上女性 | 抹片；35、45、65 歲另有 HPV 檢測 |
+| 口腔癌 | 30 歲以上嚼檳榔（含已戒）或吸菸的人 | 口腔黏膜檢查 |
+| 肺癌 | 有肺癌家族史（男性 45、女性 40 至 74 歲），或 50 至 74 歲重度吸菸者 | 低劑量 CT |
+
+以上是國民健康署 2025 年公布的五種篩檢，<Cite k="tw-five" />2026 年起又增加 45 至 74 歲終身一次的胃幽門螺旋桿菌糞便檢測。<Cite k="tw-hp" />表格是簡化的版本，資格細節以國民健康署的公告為準。
+
+## 和產業鏈的關係
+
+<SegmentChip id="diagnostics-imaging" />同時有兩種生意：影像設備單價高、一台用很多年；檢驗試劑靠的是大量又固定的使用。篩檢屬於後者，而且對象是健康的人，人數比病人多得多。
+
+大公司也往這裡走。2026 年 3 月，<CompanyChip id="abbott" />完成併購做大腸癌糞便檢測的 Exact Sciences。<Cite k="abbott-exact" />抽血篩檢大腸癌則有<CompanyChip id="guardant-health" />，它出資的研究裡，對大腸癌的敏感度是 83.1%，特異度是 89.6%，但對較嚴重的癌前病變只抓到 13.2%。<Cite k="eclipse" />這類抽血檢測背後的基因定序怎麼做，下一篇<LearnLink id="sequencing-precision-medicine" />會說明。
+
+對<SegmentChip id="payers" />來說，篩檢是先花錢的事：檢查費只是開頭，後面還有虛驚帶來的複查。核准上市也不等於有人付錢：美國 2026 年通過的法律，讓聯邦醫療保險從 2028 年起可以給付 FDA 核准的多癌檢測，條件還要另外訂。<Cite k="mhe-galleri" />
+
+對<SegmentChip id="providers" />來說，篩檢之後能不能接得上，才是效果的關鍵。上面提到的台灣大腸癌篩檢，當年有四成陽性的人沒有再做大腸鏡。<Cite k="tw-fit-2011" />檢查做了、後面沒有接，前面的錢就白花了。
+
+下次看到「準確率 95%」的檢測，先問三件事：是抓到病人的準，還是放過健康人的準？用在哪一群人？陽性的人裡，幾個真的有病？
