@@ -1,0 +1,201 @@
+---
+/**
+ * CAR-T：把自己的細胞改造成藥. One place seen from above (shapes/cart-land.mjs): hospital in front, cell factory behind the road, virus
+ * plant on the right. ct-all is the whole place; ct-out, -truck, -grow, -test, -in are the same camera closer up and lie exactly on it.
+ * Two dives: into the bag in the second factory room (ct-gene, ct-receptor) and into the patient's bed (ct-attack, ct-risk), models
+ * in shapes/car-t-cells.mjs. Lenses show what is too small for the place: ct-spin, ct-cell.
+ */
+import type { ImageMetadata } from 'astro';
+import Stage, { type StageLabel } from '../Stage.astro';
+import { organ, seeded } from '../library';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+const pics = import.meta.glob<{ default: ImageMetadata }>('../../../assets/anatomy/ct-*.avif', { eager: true });
+type Pt = [number, number];
+type Cam = readonly [number, number, number];
+const f = (n: number) => +n.toFixed(2);
+const photo = (id: string, x: number, y: number, w: number, h: number, cls = '') =>
+  (['light', 'dark'] as const).map((t) => `<image href="${pics[`../../../assets/anatomy/ct-${id}-${t}.avif`]!.default.src}" x="${f(x)}" y="${f(y)}" width="${f(w)}" height="${f(h)}" preserveAspectRatio="none" class="only-${t} ${cls}"/>`).join('');
+
+/* ── cameras: x, y, width ── */
+const G = [305, 179.25, 0.1] as const, C = [435, 179.25, 0.1] as const, A = [375, 489.25, 0.1] as const, B = [315, 455.5, 0.2] as const; // where the close-ups lie: x, y, scale of a 1200 × 675 picture
+const CAMS: Cam[] = [[0, 0, 1200], [100, 452, 345], [110, 288, 360], [G[0], G[1], 120], [C[0], C[1], 120], [430, 83, 315], [588, 34, 472], [345, 403, 400], [A[0], A[1], 120], [B[0], B[1], 240]];
+const NARROW: Cam[] = [[50, -122, 920], [152, 458, 200], [165, 272, 245], [G[0] + 33, G[1], 67.5], [C[0] + 16, C[1], 67.5], [560, 92, 165], [690, 34, 325], [356, 438, 250], [A[0] + 25, A[1], 67.5], [B[0] + 12, B[1], 135]];
+const c = (i: number, x: number, y: number): Pt => { const [a, b, s] = CAMS[i]!; return [f(a + (s * x) / 100), f(b + (s * 0.5625 * y) / 100)]; };
+const m = (i: number, x: number, y: number): Pt => { const [a, b, s] = NARROW[i]!; return [f(a + (s * x) / 100), f(b + (s * y) / 100)]; };
+const inn = ([x, y, s]: readonly [number, number, number], a: number, b: number): Pt => [f(x + a * s), f(y + b * s)];
+/** place on the ground plan (cm, as in cart-land.mjs) → drawing */
+const [az, el] = [-24, 31].map((v) => (v * Math.PI) / 180) as [number, number], cam3 = (x: number, y: number, z: number): Pt => [x * Math.cos(az) - z * Math.sin(az), -x * Math.sin(az) * Math.sin(el) + y * Math.cos(el) - z * Math.cos(az) * Math.sin(el)], o3 = cam3(325, 0, -392);
+const at = (x: number, y: number, z: number): Pt => { const [X, Y] = cam3(x, y, z); return [f(600 + (X - o3[0]) * 0.274), f(337.5 - (Y - o3[1]) * 0.274)]; };
+
+/* ── movement: a smooth dashed line with an arrow head ── */
+const go = (p: Pt[], cls = '', head = 6) => {
+  const b = p.at(-1)!, a = p.at(-2)!, d = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, [u, v] = [(b[0] - a[0]) / d, (b[1] - a[1]) / d], q = (s: number) => `${f(b[0] - head * (u - s * v * 0.62))} ${f(b[1] - head * (v + s * u * 0.62))}`;
+  const path = p.slice(1).map((z, i) => { const o = p[i - 1] ?? p[i]!, s = p[i]!, t = p[i + 2] ?? z; return `C${f(s[0] + (z[0] - o[0]) / 6)} ${f(s[1] + (z[1] - o[1]) / 6)} ${f(z[0] - (t[0] - s[0]) / 6)} ${f(z[1] - (t[1] - s[1]) / 6)} ${z.join(' ')}`; }).join(''), line = `M${p[0]!.join(' ')}${path}`, tip = `M${q(1)}L${b.join(' ')}L${q(-1)}`;
+  return `<g class="ct__move ${cls}"><path d="${line}${tip}" class="ct__case"/><path d="${line}" class="flow ct__go"/><path d="${tip}" class="ct__tip"/></g>`;
+};
+
+/* ── the place ── */
+const tile = (id: string, step: number, [x, y, w, h]: readonly number[]) => `<g class="ct__t ct__s${step}">${photo(id, x!, y!, w!, h!)}</g>`;
+const plane = (x: number, y: number, w: number, cls: string, shade = false) => `<g class="ct__plane ${cls}">${shade ? photo('plane', x - w * 0.52, y + w * 0.1, w * 0.86, w * 0.55, 'ct__shade') : ''}${photo('plane', x - w / 2, y - w * 0.32, w, w * 0.64)}</g>`;
+const land = `<g class="ct__t ct__land">${photo('all', -60, -170, 1320, 1015)}
+${tile('out', 1, [95, 445, 355, 205])}${tile('truck', 2, [105, 283, 370, 214])}${tile('grow', 5, [425, 80, 325, 186])}${tile('test', 6, [585, 30, 480, 275])}${tile('in', 7, [340, 400, 410, 236])}
+<g data-show="0">${go([at(-1800, 4, 930), at(-2080, 60, 700), at(-2010, 60, 140), at(-1500, 30, -380), at(-850, 6, -650)], 'ct__big', 15)}${go([at(-700, 4, -790), at(100, 4, -790), at(1000, 4, -790), at(1790, 4, -790)], 'ct__big', 15)}${go([at(1925, 4, -650), at(1330, 60, -240), at(700, 10, -170), at(40, 60, -60), at(-440, 210, 150), at(-640, 60, 520)], 'ct__big', 15)}${plane(1008, 556, 180, 'ct__parked', true)}</g>
+<g data-show="2">${plane(386, 336, 118, 'ct__fly')}</g>
+<g data-show="6">${go([at(1835, 104, -872), at(1900, 190, -720), at(1850, 250, -520), at(1690, 215, -330)], 'ct__mid', 6)}</g></g>`;
+
+/* ── lenses: drawn round 0, 0; one place and size for the wide frame, one for phones ── */
+let n = 0;
+const lens = (step: number, r: number, wide: Pt, phone: Pt, ps: number, from: Pt, body: string, bg = 'ct__fluid') => {
+  const id = `ct-lens${n++}`, cone = (q: Pt, k: number, cls: string) => { const dx = q[0] - from[0], dy = q[1] - from[1], d = Math.hypot(dx, dy), R = r * k * 0.96, [nx, ny] = [(-dy / d) * R, (dx / d) * R]; return `<path d="M${from.join(' ')}L${f(q[0] + nx)} ${f(q[1] + ny)}L${f(q[0] - nx)} ${f(q[1] - ny)}Z" class="ct__cone ${cls}"/>`; };
+  return `<g data-show="${step}">${cone(wide, 1, 'ct__wide')}${cone(phone, ps, 'ct__slim')}<g class="ct__lens" style="--x:${wide[0]}px;--y:${wide[1]}px;--nx:${phone[0]}px;--ny:${phone[1]}px;--s:${ps}"><clipPath id="${id}"><circle r="${r}"/></clipPath><circle r="${r + 0.8}" class="ct__rim"/><g clip-path="url(#${id})"><circle r="${r}" class="${bg}"/>${body}</g></g></g>`;
+};
+const cart = (x: number, y: number, w: number, cls = '') => photo('cell', x - w / 2, y - w / 2, w, w, cls);
+const q = seeded(8), near = (p: Pt[], x: number, y: number, d: number) => p.some(([a, b]) => Math.hypot(a - x, b - y) < d);
+const scatter = (count: number, R: number, d: number, start: Pt[] = []) => { const p = [...start]; for (let i = 0; i < 4000 && p.length < count + start.length; i++) { const a = q() * 6.283, s = Math.sqrt(q()) * R, x = f(Math.cos(a) * s), y = f(Math.sin(a) * s); if (!near(p, x, y, d)) p.push([x, y]); } return p.slice(start.length); };
+const spin = lens(1, 48, [362, 509], [299, 505], 0.95, at(-1520, 58, 672), photo('spin', -48.5, -48.5, 97, 97));
+// growing: one cell, two, four, many
+const GROW: Pt[][] = [[[0, 2]], [[13, -5]], [[-12, -9], [3, 16]], [[16, 11], [-11, 12], [1, -19], [-24, 2]], [[27, -8], [-25, 20], [-20, -23], [18, -26], [17, 28], [-8, 30], [30, 6], [-36, -10], [5, 40], [32, 22], [-1, -36]]];
+const grow = lens(5, 44, [696, 142], [682, 138], 0.8, at(770, 84, -980), GROW.map((s, i) => `<g class="ct__g${i}">${s.map(([x, y]) => cart(x, y, 17.5)).join('')}</g>`).join(''));
+// making room: a vein full of the patient's own lymphocytes; then few of them left, and the new cells come in
+const full = scatter(21, 42, 15), few: Pt[] = [[-30, -18], [26, 29], [-22, 28]], news = scatter(9, 35, 19.5, few), arm = at(-932, 92, 664);
+const old = ([x, y]: Pt, i: number) => organ(i % 3 ? 'cell-t' : 'cell-b', x, y, 17, '', 'ct__old');
+const room = lens(7, 47, [690, 459], [418, 616], 0.76, arm, full.map(old).join(''), 'ct__plasma') + lens(7, 47, [690, 571], [543, 616], 0.76, arm, few.map(old).join('') + news.map(([x, y], i) => `<g class="ct__in" style="--d:${f(i * 0.35)}s">${cart(x, y, 22)}</g>`).join(''), 'ct__plasma');
+
+/* ── the dives ── */
+const dive = (steps: string, [x, y, s]: readonly [number, number, number], body: string) => `<g class="ct__t ${steps}"><g transform="translate(${x} ${y}) scale(${s})">${body}</g></g>`;
+const bg = (cls: string, x = -900, w = 3000) => `<rect x="${x}" y="-900" width="${w}" height="2500" class="${cls}"/>`;
+const gene = dive('ct__s3', G, `${bg('ct__fluid')}<g class="ct__far">${([[250, 250, 210], [60, 420, 190], [1120, 90, 230], [1130, 590, 260], [330, 640, 150], [420, 40, 140]] as const).map(([x, y, w]) => organ('cell-t', x, y, w)).join('')}</g>${photo('gene', 0, 0, 1200, 675)}
+${go([[252, 306], [310, 322], [366, 328]], 'ct__in10', 13)}${go([[628, 408], [652, 396], [668, 372], [690, 344]], 'ct__in10', 13)}${go([[896, 520], [946, 494], [972, 452]], 'ct__in10', 13)}`);
+const receptor = dive('ct__s4', C, `${bg('ct__tside')}${bg('ct__cside', 700)}${photo('receptor', 0, 0, 1200, 675)}${go([[520, 196], [440, 204], [382, 226], [300, 200]], 'ct__in10', 13)}${go([[528, 440], [450, 470], [380, 492], [268, 496]], 'ct__in10', 13)}<circle cx="712" cy="193" r="66" class="ct__ring"/><circle cx="702" cy="432" r="66" class="ct__ring"/>`);
+const attack = dive('ct__s8', A, photo('attack', 0, 0, 1200, 675));
+const dots = (L: Pt[]) => L.map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="${4 + (i % 3) * 0.8}" class="ct__cyto" style="--d:${f((i * 0.37) % 2.4)}s"/>`).join('');
+const storm = `<g transform="scale(.46)">${photo('attack', -400, -290, 1200, 675)}</g>${dots(scatter(30, 104, 21))}`;
+const sick = `${[[-52, -20], [44, -44], [58, 26], [-30, 46]].map(([x, y]) => cart(x!, y!, 58)).join('')}${organ('cell-cancer', 4, 0, 78)}`;
+const inset = (id: string, x: number, y: number, r: number, from: string, body: string) => `<path d="${from}" class="ct__cone"/><circle cx="${x}" cy="${y}" r="${r + 2}" class="ct__rim"/><clipPath id="${id}"><circle cx="${x}" cy="${y}" r="${r}"/></clipPath><g clip-path="url(#${id})"><circle cx="${x}" cy="${y}" r="${r}" class="ct__plasma"/><g transform="translate(${x} ${y})">${body}</g></g>`;
+const risk = dive('ct__s9', B, `<rect x="-900" y="-900" width="3000" height="1300" class="ct__wall"/><rect x="-900" y="400" width="3000" height="1400" class="ct__floor"/>${photo('risk', 0, 0, 1200, 675)}<circle cx="206" cy="318" r="94" class="ct__ring"/>${inset('ct-storm', 470, 116, 108, 'M620 266L390 194L566 66Z', storm)}${inset('ct-sick', 470, 548, 84, 'M640 330L396 508L552 560Z', sick)}`);
+
+/** labels: wide place, what it points at, phone place ('' = not on phones) */
+const lab = (on: number, t: string, s: string, place: Pt, to?: Pt, phone?: Pt | '', w?: number): StageLabel => ({ t, ...(s && { s }), at: c(on, ...place), ...(to && { to }), ...(phone ? { atNarrow: m(on, ...phone) } : phone === '' ? { narrow: '' } : {}), side: 'c', look: 'chip', show: `${on}`, ...(w && { w }) });
+/** a short label for phones only: on the wide frame it stands far outside the picture */
+const phone = (on: number, t: string, place: Pt): StageLabel => ({ t, at: [-3000, -3000], atNarrow: m(on, ...place), side: 'c', look: 'chip', show: `${on}` });
+const labels: StageLabel[] = [
+  lab(0, '醫院', '抽出、輸回細胞', [40, 93.5], undefined, [30, 92]),
+  lab(0, '細胞工廠', '改造、養大、檢驗', [38, 8], undefined, [44, 10]),
+  lab(0, '冷藏車與飛機', '全程保冷', [85, 94], undefined, [80, 93]),
+  lab(0, '病毒載體工廠', '', [80, 45], undefined, ''),
+  lab(0, '從抽血到輸回', '大約 3 到 5 週', [8, 49], undefined, [18, 45]),
+
+  lab(1, '醫院', '一邊抽，一邊還', [11, 11], undefined, [18, 8]),
+  lab(1, '血液分離機', '旋轉後分成三層', [40, 91], at(-1505, 70, 676), [46, 93]),
+  lab(1, '血漿', '最輕', [94, 18], undefined, ''),
+  lab(1, '白血球', 'T 細胞在這層', [93, 34], undefined, ''),
+  lab(1, '紅血球', '最重，在外圈', [93, 50], undefined, ''),
+  phone(1, '血漿', [90, 19]),
+  phone(1, '白血球', [88, 27.5]),
+  phone(1, '紅血球', [88, 36]),
+
+  lab(2, '病人的細胞', '兩旁是保冷劑', [13, 62], at(-1078, 78, -66), [22, 90]),
+  lab(2, '別的病人', '每人一個顏色', [15, 35], at(-1200, 160, -215), [20, 40]),
+  lab(2, '溫度計', '一路記錄', [60, 94], at(-1010, 50, -45), [72, 92]),
+  lab(2, '飛機', '工廠常在國外', [90, 9], undefined, [80, 7]),
+
+  lab(3, '慢病毒', '裡面裝著新基因', [14.7, 65], inn(G, 176, 350), ''),
+  lab(3, '病毒貼上細胞', '把內容物放進去', [36, 88], inn(G, 424, 350), [20, 90]),
+  lab(3, '新基因插進 DNA', '綠色這一段', [62, 7], inn(G, 744, 336), [52, 7]),
+  lab(3, '照著做出蛋白質', '', [82, 94], inn(G, 846, 534), [72, 93]),
+  lab(3, 'CAR 長到表面', '', [92, 50], inn(G, 950, 352), [86, 38]),
+
+  lab(4, 'T 細胞這邊', '', [24, 7], undefined, [18, 7]),
+  lab(4, '癌細胞這邊', '', [88, 7], undefined, [84, 7]),
+  lab(4, 'CAR', '抓住目標的一端', [49, 51], inn(C, 664, 206), [48, 50]),
+  lab(4, 'CD19', '癌細胞上的標記', [70, 51], inn(C, 760, 200), [82, 50]),
+  lab(4, '訊號零件', '下令開始攻擊', [26, 52], inn(C, 330, 246), [16, 50]),
+
+  lab(5, '培養袋', '邊搖晃邊長大', [40, 92], at(690, 136, -1385), [18, 90]),
+  lab(5, '反應器', '紫色小點是細胞', [68, 92], at(770, 62, -970), [56, 92]),
+  lab(5, '分裂再分裂', '養到好幾億個', [84, 65], undefined, [80, 58]),
+
+  lab(6, '檢驗', '每一批都單獨驗', [14, 90], at(1160, 96, -970), [22, 93]),
+  lab(6, '冷凍', '用液態氮降溫', [64, 7], at(1740, 150, -1410), [48, 8]),
+  lab(6, '運回醫院', '零下 120 度以下', [91, 50], at(1722, 112, -262), [78, 93]),
+
+  lab(7, '解凍的細胞', '從靜脈輸進去', [11, 10], at(-1003, 226, 584), [22, 7]),
+  lab(7, '化療前', '擠滿自己的淋巴球', [66, 9], undefined, [25, 94.5]),
+  lab(7, '化療後', 'CAR-T 有空間進去', [66, 91], undefined, [75, 94.5]),
+
+  lab(8, 'CAR-T', '貼住癌細胞', [10, 17], inn(A, 286, 230), [16, 14]),
+  lab(8, '癌細胞', '正在瓦解', [44, 92], inn(A, 588, 440), [50, 92]),
+  lab(8, '打洞的蛋白質', '黃色小點', [50, 8], inn(A, 712, 254), [46, 8]),
+
+  lab(9, '細胞激素釋放症候群', '高燒、血壓驟降', [62, 11], undefined, ''),
+  phone(9, '細胞激素太多', [66, 34.5]),
+  lab(9, '影響神經', '混亂、說話困難', [13, 12], inn(B, 206, 224), [19, 12]),
+  lab(9, '容易感染', '正常 B 細胞也被清掉', [85, 46], inn(B, 735, 237), ''),
+  lab(9, '續發癌症', '少見，要終身追蹤', [56, 90], undefined, [23, 92]),
+];
+---
+
+<Stage id="car-t-journey" cams={CAMS} camsNarrow={NARROW} labels={labels}>
+  <Fragment set:html={land + spin + grow + room + gene + receptor + attack + risk} />
+</Stage>
+
+<style is:inline>
+  .stage--car-t-journey { background: var(--plate-bg); }
+  .ct__t { opacity: 0; visibility: hidden; }
+  bm-plate:is([data-step='0'], [data-step='1'], [data-step='2'], [data-step='5'], [data-step='6'], [data-step='7'], :not([data-step])) .ct__land,
+  bm-plate[data-step='1'] .ct__s1, bm-plate[data-step='2'] .ct__s2, bm-plate[data-step='3'] .ct__s3, bm-plate[data-step='4'] .ct__s4, bm-plate[data-step='5'] .ct__s5, bm-plate[data-step='6'] .ct__s6, bm-plate[data-step='7'] .ct__s7, bm-plate[data-step='8'] .ct__s8, bm-plate[data-step='9'] .ct__s9 { opacity: 1; visibility: visible; }
+  .art .ct__go, .ct__tip, .ct__case { fill: none; stroke: var(--art-glow); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+  .art .ct__go { stroke-dasharray: 4 3.4; }
+  .ct__case { stroke: var(--plate-bg); stroke-width: 3; opacity: 0.75; }
+  .art .ct__big .ct__go, .ct__big .ct__tip { stroke-width: 6; }
+  .art .ct__big .ct__go { stroke-dasharray: 15 12; }
+  .ct__big .ct__case { stroke-width: 11; }
+  .art .ct__in10 .ct__go, .ct__in10 .ct__tip { stroke-width: 5; }
+  .art .ct__in10 .ct__go { stroke-dasharray: 12 10; }
+  .ct__in10 .ct__case { stroke-width: 10; opacity: 0.6; }
+  .ct__shade { filter: brightness(0); opacity: 0.13; }
+  .ct__cone { fill: color-mix(in oklab, var(--art-glow) 26%, transparent); }
+  bm-plate[data-step='7'] .ct__cone { opacity: 0.5; }
+  .ct__slim { display: none; }
+  .ct__rim { fill: var(--plate-bg); stroke: var(--art-glow); stroke-width: 4; vector-effect: non-scaling-stroke; }
+  .ct__ring { fill: none; stroke: var(--art-glow); stroke-width: 4; vector-effect: non-scaling-stroke; }
+  .ct__lens { transform: translate(var(--x), var(--y)); }
+  .ct__fluid { fill: color-mix(in oklab, var(--hue-generics-biosimilars) 11%, var(--plate-bg)); }
+  .ct__plasma { fill: color-mix(in oklab, var(--hue-generics-biosimilars) 22%, var(--plate-bg)); }
+  .ct__tside { fill: color-mix(in oklab, var(--hue-biotech) 14%, var(--plate-bg)); }
+  .ct__cside { fill: color-mix(in oklab, var(--hue-pharma) 12%, var(--plate-bg)); }
+  .ct__wall { fill: color-mix(in oklab, var(--hue-cdmo) 9%, var(--plate-bg)); }
+  .ct__floor { fill: color-mix(in oklab, var(--hue-biotech) 12%, var(--plate-bg)); }
+  .ct__far { opacity: 0.2; }
+  .ct__cyto { fill: var(--hue-payers); stroke: var(--plate-bg); stroke-width: 1.3; }
+  .ct__old { filter: saturate(0.4) brightness(1.12); }
+  @container plate (max-width: 44rem) {
+    .ct__lens { transform: translate(var(--nx), var(--ny)) scale(var(--s)); }
+    .ct__wide { display: none; }
+    .ct__slim { display: inline; }
+    .ct__parked { transform: translate(-150px, 44px); }
+    .ct__fly { transform: translate(-26px, -4px); }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .ct__t { transition: opacity 0.7s ease 0.15s, visibility 0s linear 0.15s; }
+    .ct__ring { animation: plate-pulse 1.8s ease-in-out infinite; }
+    bm-plate[data-step='2'] .ct__fly { animation: ct-land 1.6s cubic-bezier(0.2, 0.7, 0.3, 1) backwards; }
+    bm-plate[data-step='5'] :is(.ct__g1, .ct__g2, .ct__g3, .ct__g4) { animation: ct-grow 8s ease-out infinite; }
+    bm-plate[data-step='5'] .ct__g2 { animation-name: ct-grow2; }
+    bm-plate[data-step='5'] .ct__g3 { animation-name: ct-grow3; }
+    bm-plate[data-step='5'] .ct__g4 { animation-name: ct-grow4; }
+    bm-plate[data-step='7'] .ct__in { animation: ct-in 1.1s ease-out var(--d) backwards; }
+    bm-plate[data-step='9'] .ct__cyto { animation: ct-out 2.4s ease-in-out var(--d) infinite; }
+    bm-plate[data-paused] :is(.ct__fly, .ct__g1, .ct__g2, .ct__g3, .ct__g4, .ct__in, .ct__cyto, .ct__ring) { animation-play-state: paused; }
+  }
+  @keyframes ct-land { from { opacity: 0; translate: 70px -22px; } }
+  @keyframes ct-grow { 0% { opacity: 0; } 5%, 100% { opacity: 1; } }
+  @keyframes ct-grow2 { 0%, 10% { opacity: 0; } 15%, 100% { opacity: 1; } }
+  @keyframes ct-grow3 { 0%, 21% { opacity: 0; } 26%, 100% { opacity: 1; } }
+  @keyframes ct-grow4 { 0%, 33% { opacity: 0; } 39%, 100% { opacity: 1; } }
+  @keyframes ct-in { from { opacity: 0; translate: -60px 0; } }
+  @keyframes ct-out { 50% { transform: scale(1.12); opacity: 0.55; } }
+</style>

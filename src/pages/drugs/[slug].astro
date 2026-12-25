@@ -6,9 +6,11 @@ import Cite from '../../components/content/Cite.astro';
 import CompanyChip from '../../components/content/CompanyChip.astro';
 import DiseaseLink from '../../components/content/DiseaseLink.astro';
 import Term from '../../components/content/Term.astro';
+import PlateIfReady from '../../components/plates/PlateIfReady.astro';
 import MedicalNotice from '../../components/shared/MedicalNotice.astro';
 import { registerSources } from '../../components/content/page-state';
 import { APPROVAL_LABELS, MARKET_AGENCY, MARKET_LABELS, MODALITY_LABELS, safeCollection } from '../../lib/collections';
+import { DRUG_PLATES } from '../../lib/drug-plates';
 import { sectionHref } from '../../lib/paths';
 
 export async function getStaticPaths() {
@@ -22,6 +24,7 @@ const tw = d.approvals.find((a) => a.market === 'TW')!;
 const companyIds = new Set((await safeCollection('companies')).map((c) => c.id));
 const diseaseIds = new Set((await safeCollection('diseases')).map((x) => x.id));
 const pages = d.diseasePages.filter((x) => diseaseIds.has(x.id));
+const plate = DRUG_PLATES[entry.id];
 const facts = [
   { label: '種類', value: MODALITY_LABELS[d.modality] },
   { label: '靶點', value: d.target },
@@ -53,6 +56,7 @@ const facts = [
     <h2 id="mechanism">怎麼作用</h2>
     <p class="dg__lead">{d.mechanism}</p>
     {d.glossary.length > 0 && <p class="dg__terms">相關名詞：{d.glossary.map((g, i) => <>{i > 0 && '、'}<Term id={g.id} /></>)}</p>}
+    {plate && <PlateIfReady {...plate} />}
   </section>
 
   <section class="dg">
