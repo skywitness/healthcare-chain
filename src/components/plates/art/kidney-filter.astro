@@ -1,0 +1,177 @@
+---
+/**
+ * 腎臟怎麼過濾血液: the body and a kidney cut open (shapes/kidney-cut.mjs), then a block of its tissue with one nephron (nephron.mjs). Every
+ * close-up of the nephron is photographed by the block's own camera and lies exactly on top of it: the glomerulus (kf-tuft, kf-scar),
+ * the open tubule (kf-tubule). The filter wall (kidney-wall.mjs) opens inside the glomerulus. The last step moves on to dialysis
+ * (kidney-dialysis.mjs). Cameras, colours and sizes: shapes/kidney-views.mjs → views/kidney-filter.json.
+ */
+import type { ImageMetadata } from 'astro';
+import Stage, { type StageLabel } from '../Stage.astro';
+import { mol, seeded } from '../library';
+
+interface Props {
+  height?: 'normal' | 'hero' | undefined;
+}
+const pics = import.meta.glob<{ default: ImageMetadata }>('../../../assets/anatomy/kf-*.avif', { eager: true });
+type Rect = readonly [x0: number, y0: number, x1: number, y1: number];
+type Pt = [number, number];
+const f = (n: number) => +n.toFixed(1);
+const photo = (id: string, x: number, y: number, w: number, h: number, cls = '') =>
+  (['light', 'dark'] as const).map((t) => `<image href="${pics[`../../../assets/anatomy/kf-${id}-${t}.avif`]!.default.src}" x="${f(x)}" y="${f(y)}" width="${f(w)}" height="${f(h)}" preserveAspectRatio="none" class="only-${t} ${cls}"/>`).join('');
+/** a studio camera and where its picture plane lies in the drawing: at(world point), tile(picture, its rect in the plane) */
+const plane = (az: number, el: number, ox: number, oy: number, k: number) => {
+  const a = (az * Math.PI) / 180, e = (el * Math.PI) / 180, [ca, sa, ce, se] = [Math.cos(a), Math.sin(a), Math.cos(e), Math.sin(e)];
+  const to = (sx: number, sy: number): Pt => [f(ox + k * sx), f(oy - k * sy)];
+  return { to, at: (x: number, y: number, z = 0): Pt => to(x * ca - z * sa, y * ce - x * sa * se - z * ca * se), tile: (id: string, [x0, y0, x1, y1]: Rect, cls = '') => photo(id, ...to(x0, y1), (x1 - x0) * k, (y1 - y0) * k, cls) };
+};
+type Cam = readonly [number, number, number];
+const CAMS: Cam[] = [[0, 0, 1200], [-20, 74, 890], [240, 87, 988], [720, 166, 332], [756, 199, 228], [785, 247.5, 113.5], [922, 261, 187], [768, 161, 340], [1560, 0, 1200]];
+const NARROW: Cam[] = [[300, 0, 900], [215, 70, 520], [690, 90, 520], [768, 161, 198], [818, 198.5, 129], [800, 245.2, 73.6], [940, 258, 117], [775, 165, 238], [2065, 0, 675]];
+/** a place in the frame of step i, in per cent: c wide, m phone */
+const c = (i: number, x: number, y: number): Pt => { const [a, b, s] = CAMS[i]!; return [f(a + (s * x) / 100), f(b + (s * 0.5625 * y) / 100)]; }, m = (i: number, x: number, y: number): Pt => { const [a, b, s] = NARROW[i]!; return [f(a + (s * x) / 100), f(b + (s * y) / 100)]; };
+const N = plane(-20, 16, 718, 92, 0.8), n = (x: number, y: number, z = 10) => N.at(x, -y, z); // the nephron; y goes down, as in nephron.mjs
+const R = plane(28, 8, 468, 330, 0.88), r = (x: number, y: number, z = 4) => R.at(x * 5.1, y * 5.1, z); // the kidney, in millimetres
+const W = plane(-20, 30, 870, 264.8, 0.18), w = W.at; // the filter wall, 1 unit = 2 nm
+
+/* ── movement ── */
+const go = (p: Pt[], show: string, cls = '', head = 1) => {
+  const [a, b] = [p.at(-2)!, p.at(-1)!], d = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, [u, v] = [(b[0] - a[0]) / d, (b[1] - a[1]) / d], q = (s: number) => `${f(b[0] - head * (u - s * v * 0.62))} ${f(b[1] - head * (v + s * u * 0.62))}`;
+  const path = p.length === 2 ? `L${b.join(' ')}` : p.slice(1).map((z, i) => { const o = p[i - 1] ?? p[i]!, s = p[i]!, t = p[i + 2] ?? z; return `C${f(s[0] + (z[0] - o[0]) / 6)} ${f(s[1] + (z[1] - o[1]) / 6)} ${f(z[0] - (t[0] - s[0]) / 6)} ${f(z[1] - (t[1] - s[1]) / 6)} ${z.join(' ')}`; }).join('');
+  return `<g data-show="${show}" class="kf__move ${cls}"><path d="M${p[0]!.join(' ')}${path}" class="flow kf__go"/><path d="M${q(1)}L${b.join(' ')}L${q(-1)}" class="kf__tip"/></g>`;
+};
+
+/* ── body and kidney ── */
+const spot = r(30, 12), cone = (d: string, cls: string, show = '0') => `<path d="${d}" class="kf__cone ${cls}" data-show="${show}"/>`;
+const body = `<g class="kf__body"><g mask="url(#kf-fade)">${photo('body', -40, 40, 300, 600)}</g><circle cx="171" cy="374" r="52" class="kf__ring" data-show="0"/></g>`;
+const kidney = `<g class="kf__kidney"><g mask="url(#kf-side)">${R.tile('kidney', [-330, -330, 230, 330])}</g>
+${go([r(-50, 15, 14), r(-38, 13, 24), r(-27, 11, 26)], '1', 'kf__blood', 12)}${go([r(-26, 3, 38), r(-38, 6, 34), r(-52, 9, 24)], '1', 'kf__back', 12)}${go([r(-32, -15, 14), r(-37.5, -27, 14), r(-38.5, -46, 14)], '1', '', 12)}
+<circle cx="${spot[0]}" cy="${spot[1]}" r="15" class="kf__ring" data-show="0"/></g>`;
+
+/* ── the nephron and what is laid on top of it ── */
+const TUBE: Pt[] = ([[262, 300], [350, 336], [450, 335], [505, 268, 40], [444, 224, 60], [356, 224, 54], [346, 158, 44], [424, 164, 58], [502, 160, 54], [554, 230, 50], [545, 370, 50], [504, 412, 54], [412, 404, 56], [362, 452, 46], [354, 540, 30], [348, 630, 22], [326, 660, 22], [306, 630, 22], [297, 540, 34], [277, 462, 46], [200, 376, 48], [82, 318, 48], [68, 254, 50], [110, 136, 48], [196, 105, 46], [274, 108, 44], [340, 62, 46], [414, 102, 50], [480, 58, 44], [548, 104, 34], [602, 150, 34], [602, 420, 36], [600, 690, 38]] as [number, number, number?][]).map(([x, y, z]) => n(x, y, z ?? 24));
+const nephron = `<g class="kf__t kf__s0 kf__s3 kf__s6 kf__s7 kf__n2">${N.tile('block', [-120, -1010, 640, 115])}</g><g class="kf__t kf__w2">${N.tile('wide', [-600, -690, 640, 7.5])}</g>
+<g class="kf__t kf__s3 kf__s7">${N.tile('tuft', [0, -335, 420, -85])}</g><g class="kf__t kf__s7">${N.tile('scar', [70, -330, 312, -98])}</g><g class="kf__t kf__s6">${N.tile('tubule', [253.8, -354.9, 489.8, -206.9])}</g>
+${go(TUBE, '2', 'kf__long', 11)}
+${go([n(46, 326, 30), n(64, 268, 71), n(74, 202, 73), n(102, 154, 67), n(140, 130, 53), n(176, 142, 24)], '3', 'kf__blood kf__fine', 6)}${go([n(206, 158, 30), n(226, 138, 30), n(262, 146, 30), n(298, 133, 30)], '3', 'kf__blood kf__fine', 6)}${go([n(258, 268, 40), n(284, 304, 30), n(322, 328, 24), n(372, 338, 24)], '3', 'kf__fine', 6)}
+${go([n(306, 322, 14), n(352, 336, 14), n(404, 340, 14), n(460, 333, 14)], '6', 'kf__fine', 5)}${[[330, 0], [372, 1], [414, 1], [452, -3]].map(([x, d]) => go([n(x!, 328 + d!, 20), n(x! + 1, 314 + d!, 20), n(x! + 2, 299 + d!, 20)], '6', 'kf__fine kf__save', 4)).join('')}`;
+
+/* ── the filter wall, inside the glomerulus ── */
+const g = seeded(23), alb = (x: number, y: number, z: number) => { const [a, b] = w(x, y, z); return mol('albumin', a, b, 0.36, `transform="rotate(${Math.round(g() * 360)} ${a} ${b})"`); };
+const floor = [w(-900, -235, 0), w(1000, -235, 0)];
+const wall = `<g class="kf__t kf__s4 kf__s5"><rect x="600" y="100" width="640" height="340" class="kf__plasma"/><path d="M${floor[0]!.join(' ')}L${floor[1]!.join(' ')}V500H600Z" class="kf__urine"/>${W.tile('wall', [-640, -350, 640, 370])}</g><g class="kf__t kf__s5">${W.tile('pass', [-480, -300, 160, 110])}</g>
+<g class="kf__t kf__s4 kf__s5">${[[-640, 90, -40], [-560, 64, -210], [-512, 130, -60], [-450, 58, -30], [-418, 84, -300], [-372, 150, -120], [-330, 62, -190], [-292, 96, -20], [-238, 56, -90], [-196, 124, -200], [-168, 60, -330], [-120, 90, -40], [-700, 150, -330], [-590, 190, -420], [-470, 200, -380], [-300, 190, -430], [-250, 48, -400], [-20, 18, -60], [40, 17, -240], [128, 17, -120], [190, 17, -330], [-90, 16, -14], [-404, 58, -120], [-350, 52, -52], [-262, 60, -150], [-150, 58, -30], [-206, 50, -20], [-60, 24, -110], [88, 16, -60], [70, 16, -190], [-310, -14, 8], [-176, -10, 8], [-28, -16, 8]].map(([x, y, z]) => alb(x!, y!, z!)).join('')}</g>
+${[-255, -110, 45].map((x, i) => go([W.to(x - 24 + i * 6, 66), W.to(x - 10, -40), W.to(x + 2, -200 + 14 * i), W.to(x + 2, -244 + 4 * i)], '5', 'kf__tiny', 2.6)).join('')}`;
+
+/* ── the sick wall in a lens ── */
+const L = { x: 1030, y: 257, r: 74 }, S = plane(-14, 22, L.x, L.y - 110 * 0.2275, 0.2275), leak = ([[-250, 92, 0], [-150, 70, -60], [-20, 80, -20], [90, 66, -90], [210, 84, 0], [-60, -40, 14], [40, -110, 14], [-120, -150, 14], [10, -210, 14], [50, -266, 14], [-6, -318, 20], [44, -372, 20], [-30, -412, 20], [96, -424, 20]] as const).map(([x, y, z]) => { const [a, b] = S.at(x, y, z); return mol('albumin', a, b, 0.5, `transform="rotate(${Math.round(g() * 360)} ${a} ${b})"`); }).join('');
+const lens = `<g class="kf__lens" data-show="7"><path d="M${n(268, 236, 40).join(' ')}L${L.x - 30} ${L.y - 66}V${L.y + 66}Z" class="kf__cone"/><circle cx="${L.x}" cy="${L.y}" r="${L.r + 2}" class="kf__rim"/><g clip-path="url(#kf-lens)"><rect x="${L.x - 80}" y="${L.y - 80}" width="160" height="160" class="kf__plasma"/><rect x="${L.x - 80}" y="${L.y + 26}" width="160" height="80" class="kf__urine"/>${S.tile('sick', [-330, -440, 330, 220])}${leak}${go([S.at(-10, 60, 14), S.at(4, -140, 14), S.at(20, -300, 20), S.at(24, -400, 20)], '7', 'kf__fine kf__loss', 6)}</g></g>`;
+
+/* ── dialysis ── */
+const X = 1560, D = { x: X + 962, y: 336, r: 208 }, dx = (a: number, b: number): Pt => [X + a, b];
+const dialysis = `${photo('dialysis', X, 0, 1200, 675)}<g data-show="8">${go([dx(604, 14), dx(603, 60), dx(603, 104)], '8', 'kf__blood', 14)}
+<path d="M${X + 690} 300L${D.x - 90} ${D.y - 190}V${D.y + 190}L${X + 690} 372Z" class="kf__cone"/><circle cx="${D.x}" cy="${D.y}" r="${D.r + 5}" class="kf__rim"/><g clip-path="url(#kf-lens2)"><rect x="${D.x - 210}" y="${D.y - 210}" width="420" height="420" class="kf__bath"/>${photo('fibre', D.x - D.r, D.y - D.r, D.r * 2, D.r * 2)}</g>
+${go([[D.x - 104, D.y - 150], [D.x - 104, D.y - 60]], '8', 'kf__loss', 14)}${go([[D.x + 8, D.y + 150], [D.x + 8, D.y + 40]], '8', 'kf__bathgo', 14)}${go([[D.x - 60, D.y + 36], [D.x - 8, D.y + 24]], '8', '', 12)}</g>`;
+
+const grad = (id: string, stops: string, more = '') => `<linearGradient id="${id}"${more}>${stops}</linearGradient>`;
+const defs = `<defs><clipPath id="kf-lens"><circle cx="${L.x}" cy="${L.y}" r="${L.r}"/></clipPath><clipPath id="kf-lens2"><circle cx="${D.x}" cy="${D.y}" r="${D.r}"/></clipPath><radialGradient id="kf-haze"><stop offset=".62" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>${grad('kf-edge', '<stop offset=".02" stop-color="#000"/><stop offset=".2" stop-color="#fff"/>')}
+<mask id="kf-fade" maskUnits="userSpaceOnUse" x="-60" y="20" width="340" height="640"><ellipse cx="110" cy="345" rx="172" ry="330" fill="url(#kf-haze)"/></mask><mask id="kf-side" maskUnits="userSpaceOnUse" x="170" y="30" width="520" height="600"><rect x="178" y="30" width="500" height="600" fill="url(#kf-edge)"/></mask></defs>`;
+const cones = cone('M171 322L330 128V560L171 426Z', 'kf__wide') + cone(`M${spot[0] + 4} ${spot[1] - 14}L632 66V675H640L${spot[0] + 4} ${spot[1] + 14}Z`, 'kf__wide') + '<g data-show="0">' + cone('M472 252L336 500L590 540L543 252Z', 'kf__slim') + cone(`M${f(spot[0] * 0.85 + 60)} ${f(spot[1] * 0.85 + 366)}L632 66V900L${f(spot[0] * 0.85 + 60)} ${f(spot[1] * 0.85 + 390)}Z`, 'kf__slim') + '</g>';
+
+/** labels: wide place, what it points at, phone place and target (the kidney and the lens stand elsewhere on phones) */
+const lab = (on: number, t: string, s: string, at: Pt, to: Pt | undefined, atNarrow?: Pt | '', w?: number): StageLabel => ({ t, ...(s && { s }), at: c(on, ...at), ...(to && { to }), ...(atNarrow ? { atNarrow: m(on, ...atNarrow) } : atNarrow === '' ? { narrow: '' } : {}), side: 'c', look: 'chip', show: `${on}`, ...(w && { w }) });
+const labels: StageLabel[] = [
+  lab(0, '兩顆腎臟', '在脊椎兩側', [6, 90], undefined, [18, 45]),
+  lab(0, '剖開的腎臟', '', [37, 93], undefined, [17, 97]),
+  lab(0, '腎絲球', '過濾血液的血管球', [84, 6], n(204, 170, 40), [66, 5]),
+  lab(0, '腎小管', '把有用的收回來', [91, 69], n(420, 410, 60), [84, 60]),
+
+  lab(1, '皮質', '過濾的地方', [90, 24], r(25, 16), [87, 15]),
+  lab(1, '髓質', '一束束的細管', [90, 52], r(20, 4), [87, 66]),
+  lab(1, '腎盂', '收集尿液', [29, 62], r(-21, -9, 6), [14, 62]),
+  lab(1, '腎動脈', '血液進來', [30, 16], r(-34, 13, 24), [14, 20]),
+  lab(1, '輸尿管', '尿液往下到膀胱', [27, 88], r(-38, -32, 10), [44, 93]),
+
+  lab(2, '腎絲球', '', [64, 5], n(190, 180, 60), [18, 8]),
+  lab(2, '腎小管', '先彎來彎去', [81, 62], n(456, 404, 60), [70, 72]),
+  lab(2, '鑽進髓質再折返', '', [60, 88], n(310, 642, 22), [22, 92]),
+  lab(2, '集尿管', '收集許多腎元的尿', [84, 80], n(602, 540, 34), [70, 90]),
+  lab(2, '旁邊的另一個腎元', '', [22, 93], undefined, ''),
+
+  lab(3, '血液進來', '', [8, 30], n(74, 202, 73), [14, 8]),
+  lab(3, '血液離開', '', [78, 26], n(262, 146, 20), [82, 6]),
+  lab(3, '微血管球', '外面包著足細胞', [13, 88], n(166, 250, 70), [26, 92]),
+  lab(3, '鮑氏囊', '接住濾出來的液體', [82, 54], n(300, 250, 20), [78, 92]),
+
+  lab(4, '紅血球', '太大，只露出一角', [24, 6], undefined, ''),
+  lab(4, '內皮', '布滿小孔', [17, 44], w(-160, 34, -160), [14, 52]),
+  lab(4, '基底膜', '細密的纖維網', [61, 6], w(150, 6, -330), [42, 8]),
+  lab(4, '足細胞的腳', '', [87, 6], w(520, -164, -330), [82, 22]),
+  lab(4, '裂縫', '上面還有一層細網', [81, 88], W.to(300, -120), [70, 90]),
+
+  lab(5, '白蛋白', '被擋在上面', [84, 22], w(-60, 24, -110), [82, 34]),
+  lab(5, '水、鹽、糖、尿素', '穿過三層，漏下去', [73, 93], W.to(-106, -222), [70, 92]),
+  lab(5, '血液這邊', '紅血球進不了小孔', [18, 9], undefined, [24, 8]),
+
+  lab(6, '微血管', '把水和養分帶回去', [13, 16], n(340, 306, 14), [30, 8]),
+  lab(6, '腎小管的細胞', '', [72, 93], n(436, 352, 14), [76, 92]),
+  lab(6, '濾出來的液體', '越往後越少', [22, 90], n(326, 330, 14), [26, 92]),
+
+  lab(7, '結疤', '血流不過去', [8, 12], n(224, 214, 70), [12, 10]),
+  lab(7, '漏出來的白蛋白', '', [51, 9], n(284, 204, 34), [77, 9]),
+  lab(7, '基底膜變厚', '', [77, 8], S.at(60, -20, 0), ''),
+  lab(7, '足細胞鬆脫', '露出缺口', [87, 92], S.at(20, -300, 0), ''),
+
+  lab(8, '病人的血', '流到機器，再流回身體', [16, 92], undefined, ''),
+  lab(8, '人工腎臟', '', [50.3, 96.5], undefined, [15, 96]),
+  lab(8, '血液', '血球留在管子裡', [71, 9], dx(858, 170), [44, 8]),
+  lab(8, '透析液', '反方向流', [91, 14], dx(970, 210), [84, 14]),
+  lab(8, '尿素穿過管壁', '', [84, 89], dx(955, 360), [70, 89]),
+];
+---
+
+<Stage
+  id="kidney-filter"
+  cams={CAMS}
+  camsNarrow={NARROW}
+  labels={labels}
+>
+  <Fragment set:html={defs + `<g class="kf__first">${body}${cones}${kidney}</g>` + nephron + wall + lens + dialysis} />
+</Stage>
+
+<style is:inline>
+  .stage--kidney-filter { background: var(--plate-bg); }
+  .kf__t, .kf__first { opacity: 0; visibility: hidden; }
+  bm-plate[data-step='0'] :is(.kf__s0, .kf__first), bm-plate[data-step='1'] .kf__first, bm-plate[data-step='2'] .kf__w2, bm-plate[data-step='3'] .kf__s3, bm-plate[data-step='4'] .kf__s4, bm-plate[data-step='5'] .kf__s5, bm-plate[data-step='6'] .kf__s6, bm-plate[data-step='7'] .kf__s7 { opacity: 1; visibility: visible; }
+  .kf__ring { fill: none; stroke: var(--art-glow); stroke-width: 4; }
+  .kf__cone { fill: color-mix(in oklab, var(--art-glow) 26%, transparent); }
+  .kf__slim { display: none; }
+  .kf__rim { fill: var(--plate-bg); stroke: var(--art-glow); stroke-width: 4; vector-effect: non-scaling-stroke; }
+  .art .kf__go { stroke: var(--art-glow); stroke-width: 5; stroke-dasharray: 13 11; stroke-linecap: round; fill: none; }
+  .kf__tip { fill: none; stroke: var(--art-glow); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+  .art .kf__long .kf__go { stroke: var(--art-lamp); }
+  .kf__long .kf__tip { stroke: var(--art-lamp); }
+  .art .kf__blood .kf__go, .kf__blood .kf__tip { stroke: var(--art-lamp); }
+  .art .kf__fine .kf__go, .kf__fine .kf__tip { stroke-width: 1.6; }
+  .art .kf__fine .kf__go { stroke-dasharray: 4 3.4; }
+  .art .kf__tiny .kf__go, .kf__tiny .kf__tip { stroke-width: 0.7; }
+  .art .kf__tiny .kf__go { stroke-dasharray: 1.9 1.6; }
+  .art .kf__save .kf__go, .kf__save .kf__tip { stroke: var(--art-lamp); }
+  .art .kf__loss .kf__go, .kf__loss .kf__tip { stroke: var(--art-hot); }
+  .kf__plasma { fill: color-mix(in oklab, var(--hue-generics-biosimilars) 12%, var(--plate-bg)); }
+  .kf__urine { fill: color-mix(in oklab, var(--art-glow) 24%, var(--plate-bg)); }
+  .kf__bath { fill: color-mix(in oklab, var(--hue-api-materials) 26%, var(--plate-bg)); }
+  @container plate (max-width: 44rem) {
+    bm-plate[data-step='2'] .kf__w2 { opacity: 0; visibility: hidden; }
+    bm-plate[data-step='2'] .kf__n2 { opacity: 1; visibility: visible; }
+    bm-plate[data-step='0'] .kf__body { transform: translate(381px, -37px) scale(0.74); }
+    bm-plate[data-step='0'] .kf__kidney { transform: translate(57px, 378px) scale(0.85); }
+    .kf__lens { transform: translate(103px, 131px) scale(0.82); }
+    .kf__wide { display: none; }
+    .kf__slim { display: inline; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .kf__t, .kf__first { transition: opacity 0.7s ease 0.15s, visibility 0s linear 0.15s; }
+    .kf__body, .kf__kidney { transition: transform 0.9s cubic-bezier(0.65, 0, 0.35, 1); }
+    .kf__ring { animation: plate-pulse 1.8s ease-in-out infinite; }
+  }
+</style>
