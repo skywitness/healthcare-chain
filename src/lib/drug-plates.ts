@@ -59,4 +59,5 @@ export const DRUG_SCENES: Record<string, DrugScene> = {
   liraglutide: { id: 'glp1-receptor', step: 2, caption: '模型用的是司美格魯肽。liraglutide 接的是同一個受體，也帶著一條脂肪酸，但胺基酸只換了第 34 位，第 8 位沒有換。' },
   tirzepatide: { id: 'glp1-receptor', step: 6 },
   orforglipron: { id: 'glp1-receptor', step: 6 },
+  'exagamglogene-autotemcel': { id: 'crispr-cut', step: 7 },
 };

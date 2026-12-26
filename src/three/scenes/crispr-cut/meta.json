@@ -1,0 +1,245 @@
+{
+  "id": "crispr-cut",
+  "title": "CRISPR 怎麼找到並剪開 DNA",
+  "description": "可以轉動、放大的分子模型，導覽分成八步。第一步先看全景：一條 DNA 從左邊橫到右邊，兩股是紫色和藍色，中間一格一格的短棒是字母；左右兩端的 DNA 繞在橘色和粉紅色的蛋白上。淡紫色的 Cas9 帶著橘色的嚮導 RNA 停在 DNA 上方。接著只看 Cas9，把擋住視線的部分畫成透明，露出夾在溝裡的 RNA，負責找位置的 20 個字是黃色。然後靠近入口記號：兩個相連的 G 是黃色，Cas9 的兩個胺基酸（紫色，尖端是藍色）貼在上面。再來 Cas9 整個變透明，DNA 從入口記號旁邊開始分開，紫色那股和 RNA 配成雙股，藍色那股被推到旁邊，右邊的 DNA 跟著往上翹。下一步，HNH 轉到紫色那股旁邊，RuvC 靠著藍色那股，兩處刀口是桃紅色，兩股都斷開。之後換成兩截斷掉的 DNA，各套著一個土黃色的 Ku，靠攏以後由藍綠色的連接酶黏起來，接縫旁的幾個字是黃色。下一步是找錯地方的例子，三個對不上的字是桃紅色。最後退到骨頭裡：粉紅色透明的造血幹細胞，細胞核裡一個黃點標出剪的位置，旁邊是紅血球，和一個放大的胎兒型血紅素（桃紅色和黃色）。分子的形狀和大小由公開的原子座標算出，除了最後一步，彼此比例相同。DNA 打開的過程，是把九個實驗結構依配對的字數排好，中間補成連續動作，實際的快慢不是這樣；HNH 的位置取自剪之前和剪之後的兩個結構，沒有誇大，轉過去的路線是示意。DNA 上的字母，照 Casgevy 剪的那一段人類 DNA 排列，嚮導 RNA 的 20 個字也相同；找錯地方那一步用的是另一個基因的實驗序列；繞在蛋白上的 DNA 和修補那一步的 DNA，字母沒有特別意義。其他示意的地方：顏色；DNA 往兩旁延伸和彎曲的樣子；被推開的那股中段、嚮導 RNA 還沒配對的前端，因為實驗看不清楚而補畫；斷口之間的縫稍微拉開，方便看見；藍色那股實際的切口可能再遠幾個字；Cas9 其實會在斷掉的 DNA 上停留一陣子，圖中沒有畫它離開；修補時還有別的蛋白參與，圖中沒有畫；細胞的大小、數量和骨頭的樣子。",
+  "variants": [
+    "main"
+  ],
+  "defaultVariant": "main",
+  "steps": [
+    {
+      "id": "overview",
+      "title": "總覽",
+      "caption": "一條長長的 DNA，兩端繞在蛋白上。淡紫色的 Cas9 帶著橘色的嚮導 RNA 靠過來。Cas9 負責剪，要剪哪裡由 RNA 決定，換一段就能換地方。"
+    },
+    {
+      "id": "guide",
+      "title": "Cas9 與嚮導 RNA",
+      "caption": "Cas9 一半負責辨識，一半負責剪，中間夾出一道溝。嚮導 RNA 最前面的 20 個字（黃色）用來找位置，後面摺成小圈的部分（橘色）讓 Cas9 抓著。"
+    },
+    {
+      "id": "pam",
+      "title": "入口記號",
+      "caption": "Cas9 先找兩個相連的 G（黃色），這叫 PAM。它有兩個胺基酸伸進去貼住 G。沒有這個記號，後面的字全對也不剪。貼住以後，DNA 被折彎，開始鬆開。"
+    },
+    {
+      "id": "open",
+      "title": "掀開、逐字配對",
+      "caption": "DNA 從入口記號旁邊開始，一個字一個字分開。紫色那股改和 RNA 配對，藍色那股被推到旁邊。要配到接近 20 個字，Cas9 才會轉成能剪的樣子。"
+    },
+    {
+      "id": "cut",
+      "title": "兩把剪刀",
+      "caption": "HNH 轉過來，把刀口（桃紅色）靠上和 RNA 配對的那股；RuvC 剪另一股。切口離入口記號大約 3 個字。兩股都斷，DNA 就成了兩截。"
+    },
+    {
+      "id": "repair",
+      "title": "細胞自己修",
+      "caption": "Ku（土黃色）套住兩個斷口，連接酶把它們黏回去。這種修法容易出錯，常多幾個字或少幾個字，基因讀不通就失去作用。有時還會少掉一大段。"
+    },
+    {
+      "id": "off-target",
+      "title": "找錯地方",
+      "caption": "人的 DNA 約有 30 億個字，總有幾處很像目標。這裡 20 個字有 3 個對不上（桃紅色），Cas9 還是抓住，也可能剪下去。上人體前要先找出來檢查。"
+    },
+    {
+      "id": "patients",
+      "title": "用在病人身上",
+      "caption": "Casgevy 取出病人的造血幹細胞，剪壞 BCL11A 的紅血球開關，讓胎兒型血紅素重新做出來，再輸回去。輸回前要用化療清空骨髓，血球會降得很低。台灣未核准。"
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "cas9",
+      "label": "Cas9",
+      "detail": "細菌用來對付病毒的蛋白，會照著 RNA 的指示剪 DNA。主題頁說明它怎麼變成工具、哪些病人用得到。",
+      "href": "/genes/topics/crispr-cas/"
+    },
+    {
+      "id": "guide",
+      "label": "嚮導 RNA",
+      "detail": "約 100 個字的 RNA。前 20 個字和目標配對，其餘的讓 Cas9 抓住。圖中這 20 個字，和 Casgevy 臨床試驗用的相同。"
+    },
+    {
+      "id": "pam",
+      "label": "入口記號（PAM）",
+      "detail": "目標旁邊的三個字，後兩個一定要是 G。它在 DNA 上，不在嚮導 RNA 裡；附近沒有這個記號，這種 Cas9 就用不上。"
+    },
+    {
+      "id": "nucleosome",
+      "label": "核小體",
+      "detail": "細胞裡的 DNA 平常繞在一顆顆蛋白上收好，每顆繞大約 147 個字。"
+    },
+    {
+      "id": "blades",
+      "label": "HNH 與 RuvC",
+      "detail": "Cas9 上兩個會剪的部分，各剪一股。把其中一個弄壞，就只會劃開一股，後來的鹼基編輯就用上這個做法。",
+      "href": "/genes/topics/base-prime-editing/"
+    },
+    {
+      "id": "ku",
+      "label": "Ku",
+      "detail": "由兩個蛋白組成的環，會套住 DNA 斷口，再找其他修補蛋白過來。"
+    },
+    {
+      "id": "ligase",
+      "label": "DNA 連接酶",
+      "detail": "把兩截 DNA 黏起來的酵素。旁邊灰白色的是幫它把兩端拉近的蛋白。"
+    },
+    {
+      "id": "off-target",
+      "label": "對不上的字",
+      "detail": "這是研究裡確認過的錯誤位置。從入口記號數過去，第 8、12、20 個字和嚮導 RNA 對不上。"
+    },
+    {
+      "id": "stem",
+      "label": "造血幹細胞",
+      "detail": "住在骨髓裡，會長出各種血球。Casgevy 改的是病人自己的這種細胞；藥物頁有試驗結果、副作用和各地核准狀態。",
+      "href": "/drugs/exagamglogene-autotemcel/"
+    },
+    {
+      "id": "bcl11a",
+      "label": "BCL11A 的開關",
+      "detail": "BCL11A 會在出生後關掉胎兒型血紅素。剪的是它只在紅血球起作用的一段開關，不是基因本身。",
+      "href": "/genes/bcl11a/"
+    },
+    {
+      "id": "hbf",
+      "label": "胎兒型血紅素",
+      "detail": "胎兒時期運送氧氣的血紅素。黃色的兩條叫 γ 鏈，成人血紅素用的是 β 鏈；鐮刀型貧血和乙型海洋性貧血，出問題的都是 β 鏈。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cas9 與嚮導 RNA，還沒碰到 DNA（RCSB PDB：4ZT0）",
+      "url": "https://www.rcsb.org/structure/4ZT0"
+    },
+    {
+      "label": "4ZT0 的論文（Science 2015，摘要）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26113724/"
+    },
+    {
+      "label": "Cas9 貼上入口記號、DNA 折彎（RCSB PDB：7S36、7S38）",
+      "url": "https://www.rcsb.org/structure/7S36"
+    },
+    {
+      "label": "7S36、7S38 的論文（Nature Structural & Molecular Biology 2022，摘要）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35422516/"
+    },
+    {
+      "label": "配對 6 到 18 個字、剪之前與剪的時候（RCSB PDB：7Z4C、7Z4E、7Z4K、7Z4G、7Z4H、7Z4L、7Z4J）",
+      "url": "https://www.rcsb.org/structure/7Z4J"
+    },
+    {
+      "label": "7Z4C 到 7Z4L 的論文（Nature 2022，摘要）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36002571/"
+    },
+    {
+      "label": "被推開的那股 DNA（RCSB PDB：5F9R）",
+      "url": "https://www.rcsb.org/structure/5F9R"
+    },
+    {
+      "label": "5F9R 的論文（Science 2016，摘要）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26841432/"
+    },
+    {
+      "label": "剪完以後的 DNA、HNH 的大幅移動（RCSB PDB：6O0Y）",
+      "url": "https://www.rcsb.org/structure/6O0Y"
+    },
+    {
+      "label": "6O0Y 的論文（Nature Structural & Molecular Biology 2019，摘要）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31285607/"
+    },
+    {
+      "label": "兩個胺基酸碰到兩個 G（RCSB PDB：4UN3）",
+      "url": "https://www.rcsb.org/structure/4UN3"
+    },
+    {
+      "label": "4UN3 的論文（Nature 2014，摘要）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25079318/"
+    },
+    {
+      "label": "Cas9 的兩半與中間的溝（Cell 2014，摘要）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24529477/"
+    },
+    {
+      "label": "HNH 與 RuvC 各剪一股（Science 2012，摘要）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22745249/"
+    },
+    {
+      "label": "切口位置與兩種修補（綜論，2020，PMC7171402）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7171402/"
+    },
+    {
+      "label": "Ku 套住 DNA（RCSB PDB：1JEY）",
+      "url": "https://www.rcsb.org/structure/1JEY"
+    },
+    {
+      "label": "1JEY 的論文（Nature 2001，摘要）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11493912/"
+    },
+    {
+      "label": "Ku 與連接酶把兩端拉近（RCSB PDB：7LSY）",
+      "url": "https://www.rcsb.org/structure/7LSY"
+    },
+    {
+      "label": "7LSY 的論文（Nature 2021，摘要）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33854234/"
+    },
+    {
+      "label": "剪斷後少掉一大段（Nature Biotechnology 2018，摘要）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30010673/"
+    },
+    {
+      "label": "Cas9 抓住錯誤位置（RCSB PDB：7QQX）",
+      "url": "https://www.rcsb.org/structure/7QQX"
+    },
+    {
+      "label": "7QQX 的論文（Cell 2022，摘要）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36306733/"
+    },
+    {
+      "label": "人類 DNA 的長度（美國國家人類基因體研究所）",
+      "url": "https://www.genome.gov/genetics-glossary/Base-Pair"
+    },
+    {
+      "label": "上人體前要找出並檢查可能剪錯的地方（美國 FDA 指引，2024，PDF）",
+      "url": "https://www.fda.gov/media/156894/download"
+    },
+    {
+      "label": "嚮導 RNA 的 20 個字（Nature Genetics 2023，PMC10272994）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10272994/"
+    },
+    {
+      "label": "BCL11A 開關那一段 DNA 的序列（Ensembl，GRCh38 第 2 號染色體）",
+      "url": "https://rest.ensembl.org/sequence/region/human/2:60494900..60495600:1?content-type=text/plain"
+    },
+    {
+      "label": "Casgevy 美國仿單：做法、化療、副作用、剪錯的風險（美國 FDA，2026 年 7 月版，PDF）",
+      "url": "https://www.fda.gov/media/174615/download"
+    },
+    {
+      "label": "BCL11A 的紅血球開關（Science 2013，摘要）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24115442/"
+    },
+    {
+      "label": "BCL11A 壓住胎兒型血紅素；剪同一個開關（New England Journal of Medicine 2021，摘要）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33283989/"
+    },
+    {
+      "label": "台灣的核准狀態（食藥署藥品許可證資料集，2026 年 12 月）",
+      "url": "https://data.gov.tw/dataset/9122"
+    },
+    {
+      "label": "核小體（RCSB PDB：1KX5）",
+      "url": "https://www.rcsb.org/structure/1KX5"
+    },
+    {
+      "label": "胎兒型血紅素（RCSB PDB：4MQJ）",
+      "url": "https://www.rcsb.org/structure/4MQJ"
+    }
+  ],
+  "data": "none",
+  "loop": "demand",
+  "budgetKB": 20
+}
