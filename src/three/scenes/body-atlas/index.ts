@@ -29,7 +29,7 @@ const COLOR: Record<string, string> = {
 };
 const FEMALE = ['uterus', 'ovaries', 'fallopian-tubes'];
 const MALE = ['prostate', 'testes'];
-const CORE = ['brain', 'lungs', 'heart', 'aorta', 'trachea', 'larynx', 'thyroid', 'thymus', 'liver', 'gallbladder', 'stomach', 'esophagus', 'pancreas', 'spleen', 'duodenum', 'small-intestine', 'large-intestine', 'kidneys', 'adrenals', 'ureters', 'bladder', 'eyes', ...MALE];
+const CORE = ['brain', 'lungs', 'heart', 'aorta', 'trachea', 'larynx', 'thyroid', 'thymus', 'liver', 'gallbladder', 'stomach', 'esophagus', 'pancreas', 'spleen', 'duodenum', 'small-intestine', 'large-intestine', 'kidneys', 'adrenals', 'ureters', 'bladder', 'eyes', 'prostate'];
 /** organs lit in each step; everything else fades or leaves */
 const LIT: string[][] = [
   CORE,
@@ -70,16 +70,17 @@ export default defineScene<AtlasData>({
       const m = new ShaderMaterial({
         transparent: true, depthWrite: !skin, side: skin ? FrontSide : DoubleSide,
         uniforms: { c: { value: new Color(COLOR[id] ?? '#c9b6d6') }, dark, a: { value: 1 }, hot: { value: 0 }, skin: { value: skin ? 1 : 0 } },
-        vertexShader: 'varying vec3 n; varying vec3 v; void main(){ vec4 p = modelViewMatrix*vec4(position,1.); n = normalize(normalMatrix*normal); v = normalize(-p.xyz); gl_Position = projectionMatrix*p; }',
+        vertexShader: 'varying vec3 n; varying vec3 v; varying vec3 w; void main(){ w = (modelMatrix*vec4(position,1.)).xyz; vec4 p = modelViewMatrix*vec4(position,1.); n = normalize(normalMatrix*normal); v = normalize(-p.xyz); gl_Position = projectionMatrix*p; }',
+        // the skin fades out at the groin, so that no outline shows there
         // a: 0 = gone, 1 = solid; in between the organ turns into a glass outline
-        fragmentShader: `uniform vec3 c; uniform float dark,a,hot,skin; varying vec3 n; varying vec3 v;
+        fragmentShader: `uniform vec3 c; uniform float dark,a,hot,skin; varying vec3 n; varying vec3 v; varying vec3 w;
           void main(){ vec3 N = normalize(n); float f = dot(N, normalize(v)); if(f<0.){ N=-N; f=-f; }
             float key = pow(dot(N, normalize(vec3(-.45,.75,.62)))*.5+.5, 1.7), rim = pow(1.-f, 2.6);
             vec3 h = normalize(normalize(vec3(-.45,.75,.62))+vec3(0.,0.,1.)); float spec = pow(max(dot(N,h),0.),34.)*.3;
             vec3 lit = mix(c*vec3(.52,.44,.62), c, key)*1.06 + spec; vec3 glow = c*(.32+.62*key) + c*rim*1.3 + spec*.6;
             vec3 col = mix(lit, glow, dark) + hot*(.16+.35*rim);
             float e = pow(1.-f, mix(1.8, 1.4, dark)); float ghost = (.03+.75*e);
-            if(skin>.5){ gl_FragColor = vec4(mix(c*.78, c*1.2, dark), a*(.02+.62*pow(1.-f,2.1))); }
+            if(skin>.5){ gl_FragColor = vec4(mix(c*.78, c*1.2, dark), a*(.02+.62*pow(1.-f,2.1))*smoothstep(.75, 1.2, length((w-vec3(0.,7.2,1.7))/vec3(.62,.8,.75)))); }
             else { float k = smoothstep(.35, 1., a); gl_FragColor = vec4(mix(c*mix(.75,1.15,dark), col, k), mix(ghost*min(a*2.2,1.), 1., k)); }
             #include <colorspace_fragment>
           }`,
