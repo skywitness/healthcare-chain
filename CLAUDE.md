@@ -1,6 +1,6 @@
 # 生技醫療產業鏈全景
 
-繁體中文（台灣用語）的生技醫療產業鏈教學網站。Astro 7 靜態輸出，2D 圖解，無 3D。和 [AI 產業鏈全景](https://github.com/skywitness/ai-chain) 是姊妹站，骨架取自該站 `4d93ad8`。
+繁體中文（台灣用語）的生技醫療產業鏈教學網站。Astro 7 靜態輸出，35 張 2D 圖解、6 個 3D 場景。和 [AI 產業鏈全景](https://github.com/skywitness/ai-chain) 是姊妹站，骨架取自該站 `4d93ad8`。
 
 - 進度、範圍與待辦：`PROGRESS.md`。原始規劃檔由使用者保管，不放進公開 repo。
 - 上線：push 到 `main` 會由 `.github/workflows/deploy.yml` 自動部署到 <https://skywitness.github.io/healthcare-chain/>。使用者已同意直接在 `main` 上工作、完成後直接上線。
