@@ -2,8 +2,8 @@
 /**
  * <Plate id="trial-funnel" /> — a 2D interactive illustration.
  *
- * Everything is server-rendered: the drawing, the 導覽 steps and the text description work without JavaScript.
- * <bm-plate> (plate-element.ts, ~1 KB) adds step switching and the pause button.
+ * The drawing, the 導覽 steps and the text description are server-rendered. <bm-plate> (plate-element.ts) adds step switching,
+ * the pause button and the pictures: they are fetched when the plate comes near, for the current theme and step only.
  *
  * Art components (art/<id>.astro) mark parts with (docs/ILLUSTRATIONS.md)
  *   data-on="1 3"      highlighted in steps 1 and 3, dimmed in the other steps (step 0 shows everything)
@@ -45,6 +45,7 @@ const hero = height === 'hero';
   <bm-plate id={uid} data-id={id} data-step={String(start)} data-state="ready" data-pagefind-ignore>
     <div class="plate__stage">
       <Art height={height} />
+      <noscript><p class="plate__nojs">圖片要開啟 JavaScript 才會顯示。內容寫在下方的「圖解文字說明」。</p></noscript>
     </div>
     {
       !hero && steps.length > 1 && (

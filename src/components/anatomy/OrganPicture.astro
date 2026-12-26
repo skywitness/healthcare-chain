@@ -16,6 +16,6 @@ if (!m) throw new Error(`OrganPicture: no picture "${id}"`);
 
 <div class:list={['organ', className]}>
   {['light', 'dark'].map((t) => (
-    <img class={`only-${t}`} src={files[`../../assets/anatomy/${id}-${t}.webp`]!.default.src} width={m.w} height={m.h} alt={t === 'light' ? alt : ''} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+    <img class={`only-${t}`} src={files[`../../assets/anatomy/${id}-${t}.webp`]!.default.src} width={m.w} height={m.h} alt={t === 'light' ? alt : ''} loading="lazy" fetchpriority={eager ? 'high' : undefined} decoding="async" />
   ))}
 </div>

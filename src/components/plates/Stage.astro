@@ -59,11 +59,14 @@ const css = [
   ...cams.slice(1).map((c, i) => `${sel(i + 1)}{${vars(c)}}`),
   `@container plate (max-width:44rem){.stage--${id}{--a:${an};${vars(camsNarrow[0]!)}}${camsNarrow.slice(1).map((c, i) => `${sel(i + 1)}{${vars(c)}}`).join('')}}`,
 ].join('');
+// pictures wait in data-src: plate-element.ts fetches them when the plate comes near, only for the current theme and step
+const art = ((await Astro.slots.render('default')) ?? '').replaceAll('<image href=', '<image data-src=');
+if (/<image(?! data-src=)/.test(art)) throw new Error(`${id}: write href as the first attribute of <image>, so that it can load lazily`);
 ---
 
 <div class:list={['stage', `stage--${id}`, className]} style={bg ? `background:${bg}` : undefined}>
   <div class="stage__cam">
-    <svg class="art stage__art" viewBox={`0 0 ${w} ${h}`} aria-hidden="true" focusable="false"><slot /></svg>
+    <svg class="art stage__art" viewBox={`0 0 ${w} ${h}`} aria-hidden="true" focusable="false"><Fragment set:html={art} /></svg>
     <svg class="stage__lines" viewBox={`0 0 ${w} ${h}`} aria-hidden="true" focusable="false">
       {labels.filter((l) => l.to).map((l) => (
         <g data-on={l.on} data-show={l.show} data-narrow={l.narrow}>

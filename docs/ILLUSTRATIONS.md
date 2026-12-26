@@ -25,6 +25,7 @@
 - 狀態變化：`data-show="2 3"` 出現或消失，`data-on="2"` 亮或淡，或用 `bm-plate[data-step='2'] .x { … }` 移動、變形。會動的東西用 CSS 動畫並放在 `@media (prefers-reduced-motion: no-preference)` 裡；暫停鈕會自動處理 `.flow`、`.scan` 等 class，自訂動畫也要在 `bm-plate[data-paused]` 時停住（看 `plates.css`）。
 - 第 0 步是總覽，之後 3–6 步由淺到深。說明文字講「發生什麼事、為什麼重要」，不要只描述畫面。
 - 示意的地方要在說明裡講清楚（大小、數量、位置哪些是示意）。圖裡的數字都要有來源。
+- 圖片捲到附近才下載，而且先只抓目前主題、目前步驟看得到的；讀者碰過圖或換步驟後才抓其他步驟（`Stage.astro` 把 `href` 換成 `data-src`，`plate-element.ts` 負責載入）。所以 `<image>` 的第一個屬性一定要是 `href`。
 - 樣式寫 `<style is:inline>`，class 用自己的前綴。隨機形狀用 `seeded()`，每次建置要一樣。SVG 字串保持在 60 KB 以內；大量重複圖形用 `<symbol>`／`<use>`。
 - 分子、細胞、比例、解剖位置要正確。拿不準就查來源，不要編。
 - 紅十字是受保護的標誌，醫院用「H」。不畫血腥畫面，不畫裸露的真人。

@@ -1,6 +1,15 @@
 // <bm-plate>: progressive enhancement for the 2D plates (Plate.astro). Dispatches scene:step / scene:variant / scene:hotspot and accepts scene:command {type: 'step' | 'variant' | 'focus' | 'select' | 'reset' | 'play' | 'pause'}.
+const night = matchMedia('(prefers-color-scheme: dark)');
+const near = new IntersectionObserver((entries) => entries.forEach((e) => e.isIntersecting && (e.target as BmPlate).start()), { rootMargin: '900px 0px' });
+const started = new Set<BmPlate>();
+const refresh = () => started.forEach((p) => p.fetchPictures());
+new MutationObserver(refresh).observe(document.documentElement, { attributeFilter: ['data-theme'] });
+night.addEventListener('change', refresh);
+addEventListener('beforeprint', () => document.querySelectorAll<BmPlate>('bm-plate').forEach((p) => p.start()));
+
 class BmPlate extends HTMLElement {
   private ready = false;
+  private touched = false;
 
   connectedCallback() {
     if (this.ready) return;
@@ -12,8 +21,11 @@ class BmPlate extends HTMLElement {
       else if (t.dataset['cmd'] === 'motion') this.setPaused(!this.hasAttribute('data-paused'));
       else this.emit('scene:hotspot', { id: t.dataset['hotspot'], action: 'select', source: 'plate' });
     });
+    near.observe(this);
+    // the first touch fetches the other steps too, so that moving through them does not wait
+    for (const type of ['pointerenter', 'focusin', 'click']) this.addEventListener(type, () => { this.touched = true; this.start(); }, { once: true });
     const stage = this.querySelector('.stage');
-    if (stage) new ResizeObserver(() => this.fitLabels()).observe(stage);
+    if (stage) new ResizeObserver(() => (this.fitLabels(), this.fetchPictures())).observe(stage);
     const hover = (e: Event, action: 'hover' | 'leave') => {
       const t = (e.target as Element).closest?.<HTMLElement>('[data-hotspot]');
       if (t && this.contains(t)) this.emit('scene:hotspot', { id: t.dataset['hotspot'], action, source: 'plate' });
@@ -29,6 +41,35 @@ class BmPlate extends HTMLElement {
       else if (c.type === 'play' || c.type === 'pause') this.setPaused(c.type === 'pause');
       else if ((c.type === 'focus' || c.type === 'select') && c.id) this.focusHotspot(c.id);
     });
+  }
+
+  start() {
+    near.unobserve(this);
+    started.add(this);
+    this.fetchPictures();
+  }
+
+  /** Pictures wait in data-src (Stage.astro). Takes those on view now; after the first touch or change of step, all of the current theme. */
+  fetchPictures() {
+    if (!started.has(this)) return;
+    const set = document.documentElement.dataset['theme'];
+    const other = set === 'dark' || (set !== 'light' && night.matches) ? '.only-light' : '.only-dark';
+    const known = new Map<Element, boolean>([[this, true]]);
+    const onView = (x: Element): boolean => {
+      let v = known.get(x);
+      if (v === undefined) {
+        const s = getComputedStyle(x);
+        // a part that is fading in still counts
+        v = s.display !== 'none' && (s.opacity !== '0' || x.getAnimations().length > 0) && (!x.parentElement || onView(x.parentElement));
+        known.set(x, v);
+      }
+      return v;
+    };
+    for (const im of this.querySelectorAll<SVGImageElement>('image[data-src]')) {
+      if (this.touched ? im.closest(other) : !onView(im)) continue;
+      im.setAttribute('href', im.dataset['src']!);
+      im.removeAttribute('data-src');
+    }
   }
 
   /** Moves labels that the camera would cut off back inside the frame. Works from the target camera of the step, not from the moving picture. */
@@ -89,6 +130,8 @@ class BmPlate extends HTMLElement {
     const b = buttons[index];
     if (!b) return;
     this.dataset['step'] = String(index);
+    this.touched = true;
+    this.fetchPictures();
     this.fitLabels();
     for (const x of buttons) x === b ? x.setAttribute('aria-current', 'step') : x.removeAttribute('aria-current');
     const cap = this.querySelector('.plate__caption');

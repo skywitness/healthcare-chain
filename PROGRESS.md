@@ -43,7 +43,7 @@
 - 健保署、美國 SEC 主站、公開資訊觀測站與部分公司網站會拒絕自動讀取，改用法規資料庫、衛福部新聞稿、開放資料或具名媒體。
 - 拜耳只有營收，沒有毛利率與研發費用。
 
-## 第三版（分批進行）
+## 第三版（2026-12-26 完成）
 計畫在 `docs/PLAN-V3.md`，寫法在 `research/BRIEF-V3.md`，圖解規範在 `docs/ILLUSTRATIONS.md`。使用者 2026-12-26 要求：完成的先上線，剩下的分批做，避免額度耗光。
 
 | 項目 | 已上線 | 還沒完成 |
@@ -63,6 +63,8 @@
 - 還沒查核的草稿放在 `research/staging/`（不進版本庫）。名冊在 `research/roster-*.txt`，尚未發布的名稱在 `src/data/names.json`，頁面會先顯示成純文字。
 - 頁面引用到還沒畫好的圖會自動略過（`src/components/plates/registry.ts`），畫好放進來就會出現。
 - 2027-01-01 起要重查：免疫檢查點抑制劑（條文 9.69）、ponatinib、Pola-R-CHP、tolvaptan 的健保條文版本。
+- 其他有日期的重查：英國 NICE 子宮內膜異位症唾液檢測（2027-01-21）、AMT-130（2027-05-01）、mRNA-3927 關鍵試驗結果、ST-920 向美國 FDA 送件、Zolgensma 腫瘤風險調查（美國 FDA 2026-11-06 公告）。
+- 頁面速度：圖解的圖片捲到附近才下載，只抓目前主題與步驟。癌症基礎頁剛打開時的下載量從 13.4 MB 降到 0.6 MB。
 
 ## 怎麼更新
 1. 新 id 先登記在 `src/data/ids.yaml`，內容寫在 `research/staging/content/`。給代理的說明在 `research/BRIEF*.md`。
