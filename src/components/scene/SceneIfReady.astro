@@ -1,0 +1,13 @@
+---
+/** <Scene> for article bodies: leaves out a 3D scene that is not finished yet. A step other than 0 needs its own poster (posters.mjs <id>:<step>). */
+import Stage3D from './Stage3D.astro';
+import { hasScene } from '../plates/registry';
+import type { SceneId } from '../../schemas/common';
+interface Props {
+  id: SceneId;
+  caption?: string | undefined;
+  step?: number | undefined;
+}
+---
+
+{hasScene(Astro.props.id) && <Stage3D {...Astro.props} />}

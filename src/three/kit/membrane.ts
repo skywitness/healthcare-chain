@@ -42,6 +42,9 @@ const GATE = /* glsl */ `
   float gate(vec2 p) { float k = 1.; for (int i = 0; i < 3; i++) { vec2 d = p - uGate[i].xy; if (length(vec2(d.x, min(d.y, 0.))) < uGate[i].z) k *= 1. - uGate[i].w; } return k; }`;
 const HEADS = /* glsl */ `
   attribute vec4 ball; attribute float dim; uniform float uGrow, uReach;
+  #ifdef TINTED
+    attribute float tint; varying float vM;
+  #endif
   #ifdef CURVED
     attribute vec3 up;
     #define uUp up
@@ -52,24 +55,39 @@ const HEADS = /* glsl */ `
   ${CLAY_VERTEX}${GATE}
   void main() {
     float r = ball.w * smoothstep(0., 1., uGrow * 1.6 - .6 * length(ball.xz) / uReach) * peel(ball.xyz) * gate(ball.xz); vQ = position.xy * 2.; vR = r; vD = dim;
+    #ifdef TINTED
+      vM = tint;
+    #endif
     vec4 e = viewMatrix * vec4(ball.xyz, 1.); vS = soften(ball.xyz, uUp, vec2(0.)); vU = normalize(mat3(viewMatrix) * uUp);
     e.xy += position.xy * 2. * r; vE = e.xyz; gl_Position = projectionMatrix * e;
   }`;
 const HEADS_F = /* glsl */ `
   uniform vec3 uC; varying vec2 vQ; varying vec3 vE, vU; varying float vR, vD; varying vec2 vS;
+  #ifdef TINTED
+    uniform vec3 uT; varying float vM;
+    #define BASE mix(uC, uT, vM)
+  #else
+    #define BASE uC
+  #endif
   ${CLAY_FRAGMENT}
   void main() {
     float d = dot(vQ, vQ), w = fwidth(d), a = 1. - smoothstep(1. - w, 1., d); if (a < .02 || vR < .01) discard;
     vec3 n = vec3(vQ, sqrt(max(1. - d, 0.)));
     float open = smoothstep(-.75, .7, dot(n, vU));                                // lower halves sit between their neighbours
-    gl_FragColor = vec4(haze(clay(uC, n, normalize(-vE), open * vD, vS), length(vE)), a);
+    gl_FragColor = vec4(haze(clay(BASE, n, normalize(-vE), open * vD, vS), length(vE)), a);
   }`;
 const TAILS = /* glsl */ `
   attribute vec4 root; attribute vec2 bend; uniform float uGrow, uReach, uLen; varying float vX, vT; varying vec3 vE;
+  #ifdef CURVED
+    attribute vec3 up;
+    #define AXIS up
+  #else
+    #define AXIS vec3(0., root.w, 0.)
+  #endif
   ${CLAY_VERTEX}${GATE}
   void main() {
-    float t = position.y + .5; vec3 p = root.xyz + vec3(sin(t * 4.2 + bend.x * 6.3) * .14, uLen * t * root.w, cos(t * 3.6 + bend.y * 6.3) * .1);
-    vec4 e = viewMatrix * vec4(p, 1.); float g = smoothstep(0., 1., uGrow * 1.6 - .6 * length(root.xz) / uReach) * peel(root.xyz) * gate(root.xz); vec3 ax = normalize(mat3(viewMatrix) * vec3(0., 1., 0.));
+    float t = position.y + .5; vec3 p = root.xyz + AXIS * uLen * t + vec3(sin(t * 4.2 + bend.x * 6.3) * .14, 0., cos(t * 3.6 + bend.y * 6.3) * .1);
+    vec4 e = viewMatrix * vec4(p, 1.); float g = smoothstep(0., 1., uGrow * 1.6 - .6 * length(root.xz) / uReach) * peel(root.xyz) * gate(root.xz); vec3 ax = normalize(mat3(viewMatrix) * AXIS);
     e.xyz += normalize(cross(ax, normalize(e.xyz))) * position.x * .3 * g; vX = position.x * 2.; vT = t; vE = e.xyz; gl_Position = projectionMatrix * e;
   }`;
 const TAILS_F = /* glsl */ `
@@ -120,18 +138,29 @@ export class Membrane {
   set grow(v: number) { this.uGrow.value = v; this.group.visible = v > 0.01; }
 }
 /**
- * Lipid heads on any curved wall (a vesicle, the envelope of the nucleus): balls = x y z radius, ups = the way each head looks. The same cheap
- * balls as above, in world space. Fades like any other part: `grow` 0…1.
+ * Lipid heads on any curved wall (a vesicle, the envelope of the nucleus), or any other crowd of small balls: balls = x y z radius, ups = the way
+ * each one looks (away from what shades it). The same cheap balls as above, in world space. `second` = [colour, how much of it 0…1 per ball].
+ * Fades like any other part: `grow` 0…1.
  */
 export class Heads {
   readonly mesh: Mesh;
   private readonly uGrow = { value: 1 };
-  constructor(clay: Clay, balls: number[], ups: number[], pair: Pair) {
-    const g = strip(clay.own(new InstancedBufferGeometry()), 1), n = balls.length / 4;
-    g.setAttribute('ball', new InstancedBufferAttribute(new Float32Array(balls), 4)); g.setAttribute('up', new InstancedBufferAttribute(new Float32Array(ups), 3)); g.setAttribute('dim', new InstancedBufferAttribute(new Float32Array(n).fill(1), 1)); g.instanceCount = n;
-    const m = clay.own(new ShaderMaterial({ defines: { CURVED: 1 }, vertexShader: HEADS, fragmentShader: HEADS_F, side: DoubleSide, alphaToCoverage: true, blending: CustomBlending, blendSrc: OneFactor, blendDst: ZeroFactor, blendSrcAlpha: OneFactor, blendDstAlpha: OneFactor, uniforms: { ...clay.shared, uC: { value: clay.bind(new Color(), pair) }, uGrow: this.uGrow, uReach: { value: 1e6 }, uGate: { value: [0, 1, 2].map(() => new Vector4()) } } }));
-    this.mesh = new Mesh(g, m); this.mesh.frustumCulled = false; this.mesh.raycast = () => {};
+  constructor(clay: Clay, balls: number[], ups: number[], pair: Pair, second?: readonly [Pair, number[]]) {
+    const n = balls.length / 4;
+    this.mesh = curved(clay, n, 1, { ball: [balls, 4], up: [ups, 3], dim: [new Array(n).fill(1), 1], ...(second && { tint: [second[1], 1] }) }, HEADS, HEADS_F, pair, this.uGrow, second ? { uT: { value: clay.bind(new Color(), second[0]) } } : {}, !!second);
   }
   get grow(): number { return this.uGrow.value; }
   set grow(v: number) { this.uGrow.value = v; this.mesh.visible = v > 0.01; }
+}
+/** the oily tails where a curved wall is cut open: roots = x y z of the head they hang on, ups = the way they run, `long` = how far */
+export class Tails {
+  readonly mesh: Mesh;
+  constructor(clay: Clay, roots: number[], ups: number[], pair: Pair, long: number, rows = 4) {
+    const n = roots.length / 3; this.mesh = curved(clay, n, rows, { root: [Array.from({ length: n * 4 }, (_, i) => (i % 4 < 3 ? roots[(i >> 2) * 3 + (i % 4)]! : 1)), 4], up: [ups, 3], bend: [Array.from({ length: n * 2 }, (_, i) => Math.abs(Math.sin(i * 127.1) * 43758.5) % 1), 2] }, TAILS, TAILS_F, pair, { value: 1 }, { uLen: { value: long } });
+  }
+}
+function curved(clay: Clay, n: number, rows: number, data: Record<string, [number[], number]>, vertexShader: string, fragmentShader: string, pair: Pair, uGrow: { value: number }, uniforms: Record<string, { value: unknown }>, tinted = false): Mesh {
+  const g = strip(clay.own(new InstancedBufferGeometry()), rows); for (const k in data) g.setAttribute(k, new InstancedBufferAttribute(new Float32Array(data[k]![0]), data[k]![1])); g.instanceCount = n;
+  const m = clay.own(new ShaderMaterial({ defines: { CURVED: 1, ...(tinted && { TINTED: 1 }) }, vertexShader, fragmentShader, side: DoubleSide, alphaToCoverage: 'ball' in data, blending: CustomBlending, blendSrc: OneFactor, blendDst: ZeroFactor, blendSrcAlpha: OneFactor, blendDstAlpha: OneFactor, uniforms: { ...clay.shared, uC: { value: clay.bind(new Color(), pair) }, uGrow, uReach: { value: 1e6 }, uGate: { value: [0, 1, 2].map(() => new Vector4()) }, ...uniforms } }));
+  const mesh = new Mesh(g, m); mesh.frustumCulled = false; mesh.raycast = () => {}; return mesh;
 }

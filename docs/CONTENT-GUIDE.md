@@ -67,6 +67,6 @@ sources:
 
 ## 5. MDX 元件（不用 import）
 
-`<Term id>`（id 要列在 frontmatter `glossary`）、`<Cite k>`、`<CompanyChip id>`、`<DrugChip id>`、`<DiseaseLink id>`、`<SegmentChip id>`、`<LearnLink id>`、`<ConditionLink id>`、`<GeneLink id>`、`<TopicLink id>`、`<Callout type="info|tip|warn|analogy|data" title>`、`<DeepDive title>`、`<LevelSection level title>`、`<FlowSteps steps={[…]}>`、`<Compare left={{title,items}} right={{title,items}}>`、`<StatGrid items={[{label,value,note}]}>`、`<Plate id="chain-panorama|trial-funnel|drug-sizes|money-flow">`。
+`<Term id>`（id 要列在 frontmatter `glossary`）、`<Cite k>`、`<CompanyChip id>`、`<DrugChip id>`、`<DiseaseLink id>`、`<SegmentChip id>`、`<LearnLink id>`、`<ConditionLink id>`、`<GeneLink id>`、`<TopicLink id>`、`<Callout type="info|tip|warn|analogy|data" title>`、`<DeepDive title>`、`<LevelSection level title>`、`<FlowSteps steps={[…]}>`、`<Compare left={{title,items}} right={{title,items}}>`、`<StatGrid items={[{label,value,note}]}>`、`<Plate id="chain-panorama|trial-funnel|drug-sizes|money-flow">`、`<Scene id="cell-cutaway" step={8}>`（3D 場景，`step` 與 `caption` 可省略）。
 
 站內連結一律用元件，不寫 `](/…)`。內文從 `##` 開始。不用 emoji。

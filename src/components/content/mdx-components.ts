@@ -16,7 +16,8 @@ import ConditionLink from './ConditionLink.astro';
 import GeneLink from './GeneLink.astro';
 import TopicLink from './TopicLink.astro';
 import Plate from '../plates/PlateIfReady.astro';
+import Scene from '../scene/SceneIfReady.astro';
 
 export const mdxComponents = {
-  Term, Cite, CompanyChip, DrugChip, DiseaseLink, SegmentChip, LearnLink, Callout, DeepDive, LevelSection, FlowSteps, Compare, StatGrid, Plate, ConditionLink, GeneLink, TopicLink,
+  Term, Cite, CompanyChip, DrugChip, DiseaseLink, SegmentChip, LearnLink, Callout, DeepDive, LevelSection, FlowSteps, Compare, StatGrid, Plate, Scene, ConditionLink, GeneLink, TopicLink,
 } as const;
