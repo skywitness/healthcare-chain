@@ -71,16 +71,19 @@ export interface SkinSpec {
   opacity?: number;
 }
 const VERTEX = /* glsl */ `
-  attribute vec4 color; attribute vec3 _shift, _turn; uniform vec2 uOwn; uniform vec3 uMorph; varying vec3 vN, vV; varying vec4 vC; varying vec2 vS;
+  attribute vec4 color; attribute vec3 _shift, _turn; uniform vec2 uOwn; uniform vec3 uMorph; uniform float uStay; varying vec3 vN, vV; varying vec4 vC; varying vec2 vS;
   ${CLAY_VERTEX}
   void main() {
-    vec4 p = vec4(position, 1.); vec3 n = normal;
+    vec4 p = vec4(position, 1.); vec3 n = normal; vC = color;
     #ifdef USE_INSTANCING
-      p.xyz *= peel(instanceMatrix[3].xyz); p = instanceMatrix * p; n = mat3(instanceMatrix) * n;
+      p.xyz *= max(uStay, peel((modelMatrix * instanceMatrix[3]).xyz)); p = instanceMatrix * p; n = mat3(instanceMatrix) * n;
+      #ifdef USE_INSTANCING_COLOR
+        vC.b += instanceColor.r; vC.g *= instanceColor.g; // a little more or less of the second colour, so that neighbours can be told apart; g = 0: this copy hides its marks
+      #endif
     #else
       float k = mix(uMorph.y, uMorph.x, smoothstep(-.8, .8, (modelMatrix * p).y)); p.xyz += _shift * k * uMorph.z / length(modelMatrix[0].xyz); n = mix(n, _turn, k);
     #endif
-    vec4 w = modelMatrix * p, e = viewMatrix * w; vN = normalize(normalMatrix * n); vV = -e.xyz; vC = color;
+    vec4 w = modelMatrix * p, e = viewMatrix * w; vN = normalize(normalMatrix * n); vV = -e.xyz;
     vS = soften(w.xyz, normalize(mat3(modelMatrix) * n), uOwn); gl_Position = projectionMatrix * e;
   }`;
 const FRAGMENT = /* glsl */ `
@@ -106,7 +109,7 @@ export class Skin extends ShaderMaterial {
   own = new Vector2();
   constructor(shared: Record<string, { value: unknown }>, opacity = 1) {
     super({ vertexShader: VERTEX, fragmentShader: FRAGMENT, transparent: true });
-    this.uniforms = { ...shared, uC: { value: new Color() }, uT: { value: new Color() }, uSpot: { value: new Color() }, uMark: { value: this.mark }, uMorph: { value: this.morph }, uOwn: { value: this.own }, uA: { value: opacity }, uGlass: { value: 0 }, uHot: { value: 0 } };
+    this.uniforms = { ...shared, uC: { value: new Color() }, uT: { value: new Color() }, uSpot: { value: new Color() }, uMark: { value: this.mark }, uMorph: { value: this.morph }, uOwn: { value: this.own }, uA: { value: opacity }, uGlass: { value: 0 }, uHot: { value: 0 }, uStay: { value: 0 } };
     this.opacity = opacity; this.sync();
   }
   private get(k: string): number { return this.uniforms[k]!.value as number; }
@@ -115,6 +118,8 @@ export class Skin extends ShaderMaterial {
   get glass(): number { return this.get('uGlass'); }
   set glass(v: number) { this.uniforms['uGlass']!.value = v; this.sync(); }
   set hot(v: number) { this.uniforms['uHot']!.value = v; }
+  /** 1 = copies of a part never step aside: they are the subject, not scenery */
+  set stay(v: number) { this.uniforms['uStay']!.value = v; }
   private sync(): void { this.transparent = this.fade < 1 || this.glass > 0; this.depthWrite = this.glass < 0.5; }
 }
 
@@ -124,6 +129,8 @@ export class Clay {
     uDark: { value: 0 }, uFog: { value: new Vector2(60, 120) }, uRes: { value: new Vector2(1, 1) }, uKey: { value: KEY.clone() }, uPeel: { value: new Vector4(0, 0, 1, 1e4) },
     uLow: { value: new Color() }, uMid: { value: new Color() }, uHigh: { value: new Color() }, uBall: { value: Array.from({ length: MAX }, () => new Vector4()) },
   };
+  /** scenery steps aside when it stands nearer than 14 units (from above 4.5) times this to the reader's side of the subject */
+  room = 1;
   /** the studio wall; add it to the scene */
   readonly backdrop: Mesh;
   private theme: ThemeName = 'light';
@@ -170,7 +177,7 @@ export class Clay {
     renderer.getDrawingBufferSize(this.shared.uRes.value);
     if (controls) { // seen from the side everything up to 14 units in front of the subject may stay, seen from above or below only 4.5
       const n = this.p.copy(camera.position).sub(controls.target).normalize(), k = Math.min(1, Math.max(0, (Math.abs(n.y) - 0.25) / 0.45));
-      this.shared.uPeel.value.set(n.x, n.y, n.z, n.dot(controls.target) + 14 - 9.5 * k * k * (3 - 2 * k));
+      this.shared.uPeel.value.set(n.x, n.y, n.z, n.dot(controls.target) + (14 - 9.5 * k * k * (3 - 2 * k)) * this.room);
     }
     this.shared.uKey.value.copy(KEY).transformDirection(camera.matrixWorld);
     const out = this.shared.uBall.value; let i = 0;

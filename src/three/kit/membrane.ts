@@ -28,6 +28,8 @@ export interface MembraneSpec {
   /** nm between lipids and between the two layers */
   gap?: number;
   thick?: number;
+  /** the layer inside the cell is complete only this far from the cut; behind it, where only its underside shows, it is made of fewer, larger balls */
+  lining?: number;
   /** no lipids here: a protein stands in this spot for good */
   taken?(x: number, z: number): boolean;
   /** up to 3 round holes [x, z, radius] with a way out to the cut; see gate() */
@@ -39,7 +41,14 @@ const GATE = /* glsl */ `
   uniform vec4 uGate[3];
   float gate(vec2 p) { float k = 1.; for (int i = 0; i < 3; i++) { vec2 d = p - uGate[i].xy; if (length(vec2(d.x, min(d.y, 0.))) < uGate[i].z) k *= 1. - uGate[i].w; } return k; }`;
 const HEADS = /* glsl */ `
-  attribute vec4 ball; attribute float dim; uniform vec3 uUp; uniform float uGrow, uReach; varying vec2 vQ; varying vec3 vE, vU; varying float vR, vD; varying vec2 vS;
+  attribute vec4 ball; attribute float dim; uniform float uGrow, uReach;
+  #ifdef CURVED
+    attribute vec3 up;
+    #define uUp up
+  #else
+    uniform vec3 uUp;
+  #endif
+  varying vec2 vQ; varying vec3 vE, vU; varying float vR, vD; varying vec2 vS;
   ${CLAY_VERTEX}${GATE}
   void main() {
     float r = ball.w * smoothstep(0., 1., uGrow * 1.6 - .6 * length(ball.xz) / uReach) * peel(ball.xyz) * gate(ball.xz); vQ = position.xy * 2.; vR = r; vD = dim;
@@ -90,7 +99,7 @@ export class Membrane {
       const X = x + (rnd() - 0.5) * gap * 0.4, Z = z + (rnd() - 0.5) * gap * 0.4, f = s.front(X), out = Math.hypot(X / RX, Z / RZ); if (out > 1 || Z > f || s.taken?.(X, Z)) continue;
       const y = s.height(X, Z), edge = f - Z < gap * 1.9 || out > 1 - gap / RX || near(X, Z), k = s.shade?.(X, Z) ?? 1, up = (rnd() - 0.5) * 0.34;
       outer.push(X, y + s.down * (r0 + 0.17 + up), Z, r0 * (0.86 + 0.28 * rnd())); dO.push(k);
-      inner.push(X, y + s.down * (thick - r0 - up), Z, r0 * (0.86 + 0.28 * rnd())); dI.push(1);
+      const k2 = f - Z < (s.lining ?? 1e9) ? 1 : (row % 2 || Math.round((x + RX) / gap) % 2) ? 0 : 1.75; if (k2) { inner.push(X, y + s.down * (thick - r0 * (1.5 - k2 / 2) - up), Z, r0 * k2 * (0.86 + 0.28 * rnd())); dI.push(1); }
       if (edge) for (const [y0, dir] of [[y + s.down * r0 * 2.1, s.down], [y + s.down * (thick - r0 * 2.1), -s.down]] as const) for (const o of [-0.2, 0.2]) { tails.push(X + o, y0, Z + (rnd() - 0.5) * 0.2, dir); bend.push(rnd(), rnd()); }
     }
     const shared = { ...clay.shared, uGrow: this.uGrow, uGate: { value: this.gates }, uReach: { value: RX } };
@@ -109,4 +118,20 @@ export class Membrane {
   gate(i: number): Vector4 { return this.gates[i]!; }
   get grow(): number { return this.uGrow.value; }
   set grow(v: number) { this.uGrow.value = v; this.group.visible = v > 0.01; }
+}
+/**
+ * Lipid heads on any curved wall (a vesicle, the envelope of the nucleus): balls = x y z radius, ups = the way each head looks. The same cheap
+ * balls as above, in world space. Fades like any other part: `grow` 0…1.
+ */
+export class Heads {
+  readonly mesh: Mesh;
+  private readonly uGrow = { value: 1 };
+  constructor(clay: Clay, balls: number[], ups: number[], pair: Pair) {
+    const g = strip(clay.own(new InstancedBufferGeometry()), 1), n = balls.length / 4;
+    g.setAttribute('ball', new InstancedBufferAttribute(new Float32Array(balls), 4)); g.setAttribute('up', new InstancedBufferAttribute(new Float32Array(ups), 3)); g.setAttribute('dim', new InstancedBufferAttribute(new Float32Array(n).fill(1), 1)); g.instanceCount = n;
+    const m = clay.own(new ShaderMaterial({ defines: { CURVED: 1 }, vertexShader: HEADS, fragmentShader: HEADS_F, side: DoubleSide, alphaToCoverage: true, blending: CustomBlending, blendSrc: OneFactor, blendDst: ZeroFactor, blendSrcAlpha: OneFactor, blendDstAlpha: OneFactor, uniforms: { ...clay.shared, uC: { value: clay.bind(new Color(), pair) }, uGrow: this.uGrow, uReach: { value: 1e6 }, uGate: { value: [0, 1, 2].map(() => new Vector4()) } } }));
+    this.mesh = new Mesh(g, m); this.mesh.frustumCulled = false; this.mesh.raycast = () => {};
+  }
+  get grow(): number { return this.uGrow.value; }
+  set grow(v: number) { this.uGrow.value = v; this.mesh.visible = v > 0.01; }
 }

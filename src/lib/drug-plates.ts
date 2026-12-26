@@ -60,4 +60,6 @@ export const DRUG_SCENES: Record<string, DrugScene> = {
   tirzepatide: { id: 'glp1-receptor', step: 6 },
   orforglipron: { id: 'glp1-receptor', step: 6 },
   'exagamglogene-autotemcel': { id: 'crispr-cut', step: 7 },
+  'onasemnogene-abeparvovec': { id: 'aav-capsid', step: 7, caption: '單獨拆開來看的外殼是 AAV2。Zolgensma 用的是 AAV9，見「認門」和這一步的黃綠色外殼；它裝的 DNA 會自己對摺成雙股，和圖中的單股不同。' },
+  'eladocagene-exuparvovec': { id: 'aav-capsid', step: 2 },
 };

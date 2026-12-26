@@ -16,9 +16,9 @@ export interface Tag {
   /** the part it points at; `at` is then measured inside it */
   on?: Object3D;
   at: Vector3;
-  /** where the chip stands, seen from the point: fractions of the stage's shorter side (y down); `tall` = on phones */
+  /** where the chip stands, seen from the point: fractions of the stage's shorter side (y down); `tall` = on phones, false = left out there */
   go: Away;
-  tall?: Away;
+  tall?: Away | false;
   /** hotspot that this name belongs to */
   id?: string;
   color?: Pair;
@@ -48,7 +48,7 @@ export class Callouts {
   /** swap to the names of a step, once things have nearly arrived */
   show(step: number, delay: number): void {
     this.ctx.card.hide(); for (const [, h] of this.tags) h.set({ visible: false });
-    this.ctx.tween.run((k) => { if (k === 1) for (const [t, h] of this.tags) if (t.step === step) h.set({ visible: true, leader: (this.ctx.size.portrait && t.tall) || t.go }); }, { delay, duration: delay ? 1 : 0, fade: true });
+    this.ctx.tween.run((k) => { if (k === 1) for (const [t, h] of this.tags) if (t.step === step && !(t.tall === false && this.ctx.size.portrait)) h.set({ visible: true, leader: (this.ctx.size.portrait && t.tall) || t.go }); }, { delay, duration: delay ? 1 : 0, fade: true });
   }
   apply(theme: ThemeName): void { for (const [t, h] of this.tags) h.set(swatch(t.color, theme)); }
 }
