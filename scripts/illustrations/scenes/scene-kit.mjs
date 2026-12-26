@@ -8,11 +8,13 @@
  * Vertex colour as the browser reads it (src/three/kit/clay.ts): r = open sky (1 = nothing nearby, 0 = deep in a groove),
  * g = mark (the spot a step wants to light up), b = tint (0 = first colour, 1 = second colour), a = second mark.
  * `balls` travel in the node's extras: a few spheres that stand for the part when it throws a soft shadow on its neighbours.
+ * A part that has two real shapes carries the second one as m.S (way to it, nm) and m.T (normal there): twin() for threads, bend() for
+ * surfaces. The browser moves between them with `skin.morph`.
  */
 import { mkdirSync, statSync } from 'node:fs';
 import { Document, NodeIO } from '@gltf-transform/core';
-import { ALL_EXTENSIONS } from '@gltf-transform/extensions';
-import { meshopt } from '@gltf-transform/functions';
+import { ALL_EXTENSIONS, EXTMeshoptCompression, KHRMeshQuantization } from '@gltf-transform/extensions';
+import { reorder } from '@gltf-transform/functions';
 import { MeshoptEncoder, MeshoptSimplifier } from 'meshoptimizer';
 import { directions } from '../shapes/sculpt.mjs';
 await MeshoptEncoder.ready; await MeshoptSimplifier.ready;
@@ -33,6 +35,29 @@ export function lighten(m, triangles, error = 0.02) {
   const [J] = MeshoptSimplifier.simplifyWithAttributes(I, P, 3, N, 3, [0.4, 0.4, 0.4], null, triangles * 3, error, []);
   const M = new Map(), p = [], n = []; const K = J.map((v) => { let k = M.get(v); if (k === undefined) { M.set(v, (k = M.size)); for (let q = 0; q < 3; q++) { p.push(P[v * 3 + q]); n.push(N[v * 3 + q]); } } return k; });
   return { P: new Float32Array(p), N: new Float32Array(n), I: K };
+}
+
+const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]], unit = (v) => { const l = Math.hypot(...v) || 1; return v.map((q) => q / l); };
+/** one thread, two shapes: a tube through a (points [x, y, z, radius]) that can move to b, point by point and without twisting */
+export function twin(a, b, seg = 8, sub = 3) {
+  const cr = (L, i, k, u) => { const p = (j) => L[Math.max(0, Math.min(L.length - 1, j))][k], [q, r, s, t] = [p(i - 1), p(i), p(i + 1), p(i + 2)]; return 0.5 * (2 * r + (s - q) * u + (2 * q - 5 * r + 4 * s - t) * u * u + (3 * r - q - 3 * s + t) * u ** 3); };
+  const line = (L) => { const R = []; for (let i = 0; i < L.length - 1; i++) for (let s = 0; s < sub; s++) R.push([0, 1, 2, 3].map((k) => cr(L, i, k, s / sub))); R.push(L.at(-1)); return R; }, A = line(a), B = line(b);
+  const tan = (R, i) => unit([0, 1, 2].map((k) => R[Math.min(R.length - 1, i + 1)][k] - R[Math.max(0, i - 1)][k])), o = { P: [], N: [], I: [], S: [], T: [] }; let U = null;
+  A.forEach((p, i) => {
+    const t = tan(A, i), q = B[i], w = tan(B, i); U ??= Math.abs(t[1]) < 0.9 ? [0, 1, 0] : [1, 0, 0]; const d = U[0] * t[0] + U[1] * t[1] + U[2] * t[2]; U = unit(U.map((x, k) => x - t[k] * d)); const V = cross(t, U);
+    const x = cross(t, w), s = Math.hypot(...x), c = t[0] * w[0] + t[1] * w[1] + t[2] * w[2], e = s > 1e-6 ? x.map((y) => y / s) : [1, 0, 0], spin = (v) => { const f = (e[0] * v[0] + e[1] * v[1] + e[2] * v[2]) * (1 - c), g = cross(e, v); return v.map((y, k) => y * c + g[k] * s + e[k] * f); }; // the smallest turn from t to w
+    for (let k = 0; k < seg; k++) { const h = (k / seg) * 2 * Math.PI, n = U.map((y, j) => y * Math.cos(h) + V[j] * Math.sin(h)), m = spin(n); for (let j = 0; j < 3; j++) { const P = p[j] + n[j] * p[3]; o.P.push(P); o.N.push(n[j]); o.S.push(q[j] + m[j] * q[3] - P); o.T.push(m[j]); } }
+    if (i) for (let k = 0; k < seg; k++) { const g = (i - 1) * seg + k, h = (i - 1) * seg + ((k + 1) % seg); o.I.push(g, h, h + seg, g, h + seg, g + seg); }
+  });
+  return o;
+}
+/** a surface with a second shape: way(x, y, z) → how far that spot moves; the normals follow */
+export function bend(m, way) {
+  const n = m.P.length, S = new Float32Array(n), Q = new Float32Array(n), T = new Float32Array(n);
+  for (let i = 0; i < n; i += 3) { const d = way(m.P[i], m.P[i + 1], m.P[i + 2]); for (let k = 0; k < 3; k++) { S[i + k] = d[k]; Q[i + k] = m.P[i + k] + d[k]; } }
+  for (let i = 0; i < m.I.length; i += 3) { const [a, b, c] = [0, 1, 2].map((k) => m.I[i + k] * 3), v = (p, q) => [0, 1, 2].map((k) => Q[q + k] - Q[p + k]), f = cross(v(a, b), v(a, c)); for (const p of [a, b, c]) for (let k = 0; k < 3; k++) T[p + k] += f[k]; }
+  for (let i = 0; i < n; i += 3) T.set(unit([T[i], T[i + 1], T[i + 2]]), i);
+  return Object.assign(m, { S, T });
 }
 
 const SKY = directions(72);
@@ -56,15 +81,18 @@ export function balls(A, k) {
   let G; for (let t = 0; t < 30; t++) { G = C.map(() => []); for (const p of P) { let b = 0, bd = 1e9; C.forEach((c, i) => { const d = Math.hypot(p[0] - c[0], p[1] - c[1], p[2] - c[2]); if (d < bd) { bd = d; b = i; } }); G[b].push(p); } G.forEach((g, i) => { if (g.length) C[i] = [0, 1, 2].map((q) => g.reduce((s, p) => s + p[q], 0) / g.length); }); }
   return C.map((c, i) => [...c, 1.2 * Math.sqrt(G[i].reduce((s, p) => s + Math.hypot(p[0] - c[0], p[1] - c[1], p[2] - c[2]) ** 2, 0) / G[i].length)].map((v) => +v.toFixed(2)));
 }
-/** { name: { mesh, ...extras } } → public/models/<file>.glb */
-export async function pack(file, parts, extras = {}) {
+/** { name: { mesh, ...extras } } → public/models/<file>.glb; bits: a part is 2^bits steps long (11 are 0.004 nm for a protein). Whole small numbers pack far better than gltf-transform's own rounding. */
+export async function pack(file, parts, extras = {}, bits = 12) {
   const doc = new Document(), buf = doc.createBuffer(), scene = doc.createScene().setExtras(extras); let total = 0;
   for (const [name, { mesh: m, ...rest }] of Object.entries(parts)) {
     const acc = (a, t, norm = false) => doc.createAccessor().setArray(a).setType(t).setNormalized(norm).setBuffer(buf), n = m.I.length / 3; total += n;
-    const prim = doc.createPrimitive().setAttribute('POSITION', acc(new Float32Array(m.P), 'VEC3')).setAttribute('NORMAL', acc(new Float32Array(m.N), 'VEC3')).setIndices(acc(m.P.length / 3 < 65535 ? new Uint16Array(m.I) : new Uint32Array(m.I), 'SCALAR')); if (m.C) prim.setAttribute('COLOR_0', acc(m.C, 'VEC4', true));
-    scene.addChild(doc.createNode(name).setExtras(rest).setMesh(doc.createMesh(name).addPrimitive(prim))); console.log(name.padEnd(12), n, 'triangles');
+    const lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9]; m.P.forEach((q, i) => { lo[i % 3] = Math.min(lo[i % 3], q); hi[i % 3] = Math.max(hi[i % 3], q); });
+    const mid = lo.map((q, i) => (q + hi[i]) / 2), unit1 = Math.max(...hi.map((q, i) => q - lo[i])) / 2 ** bits, prim = doc.createPrimitive().setAttribute('POSITION', acc(Int16Array.from(m.P, (q, i) => Math.round((q - mid[i % 3]) / unit1)), 'VEC3')).setAttribute('NORMAL', acc(new Float32Array(m.N), 'VEC3')).setIndices(acc(m.P.length / 3 < 65535 ? new Uint16Array(m.I) : new Uint32Array(m.I), 'SCALAR')); if (m.C) prim.setAttribute('COLOR_0', acc(m.C, 'VEC4', true));
+    if (m.S) { let far = 0; for (const s of m.S) far = Math.max(far, Math.abs(s)); rest.shift = far / 500; prim.setAttribute('_SHIFT', acc(Int16Array.from(m.S, (s) => Math.round((s / far) * 500)), 'VEC3')).setAttribute('_TURN', acc(Int8Array.from(m.T, (t) => Math.round(t * 127)), 'VEC3', true)); }
+    scene.addChild(doc.createNode(name).setTranslation(mid).setScale([unit1, unit1, unit1]).setExtras(rest).setMesh(doc.createMesh(name).addPrimitive(prim))); console.log(name.padEnd(12), n, 'triangles');
   }
-  await doc.transform(meshopt({ encoder: MeshoptEncoder, level: 'high', quantizePosition: 12, quantizeNormal: 8, quantizeColor: 8 }));
+  await doc.transform(reorder({ encoder: MeshoptEncoder, target: 'size' })); doc.createExtension(KHRMeshQuantization).setRequired(true);
+  doc.createExtension(EXTMeshoptCompression).setRequired(true).setEncoderOptions({ method: EXTMeshoptCompression.EncoderMethod.FILTER }); // normals become 8-bit here
   mkdirSync('public/models', { recursive: true }); const f = `public/models/${file}.glb`; await new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({ 'meshopt.encoder': MeshoptEncoder }).write(f, doc);
   console.log(`${f}: ${Math.round(total)} triangles, ${Math.round(statSync(f).size / 1024)} KB`);
 }

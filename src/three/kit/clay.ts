@@ -71,12 +71,14 @@ export interface SkinSpec {
   opacity?: number;
 }
 const VERTEX = /* glsl */ `
-  attribute vec4 color; uniform vec2 uOwn; varying vec3 vN, vV; varying vec4 vC; varying vec2 vS;
+  attribute vec4 color; attribute vec3 _shift, _turn; uniform vec2 uOwn; uniform vec3 uMorph; varying vec3 vN, vV; varying vec4 vC; varying vec2 vS;
   ${CLAY_VERTEX}
   void main() {
     vec4 p = vec4(position, 1.); vec3 n = normal;
     #ifdef USE_INSTANCING
       p.xyz *= peel(instanceMatrix[3].xyz); p = instanceMatrix * p; n = mat3(instanceMatrix) * n;
+    #else
+      float k = mix(uMorph.y, uMorph.x, smoothstep(-.8, .8, (modelMatrix * p).y)); p.xyz += _shift * k * uMorph.z / length(modelMatrix[0].xyz); n = mix(n, _turn, k);
     #endif
     vec4 w = modelMatrix * p, e = viewMatrix * w; vN = normalize(normalMatrix * n); vV = -e.xyz; vC = color;
     vS = soften(w.xyz, normalize(mat3(modelMatrix) * n), uOwn); gl_Position = projectionMatrix * e;
@@ -99,10 +101,12 @@ const FRAGMENT = /* glsl */ `
 export class Skin extends ShaderMaterial {
   /** baked marks g and a, 0…1 */
   readonly mark = new Vector2();
+  /** for parts with a second shape (scene-kit: twin, bend): how far they have moved there, 0…1, above and below y = 0; z = `shift` of the part */
+  readonly morph = new Vector3();
   own = new Vector2();
   constructor(shared: Record<string, { value: unknown }>, opacity = 1) {
     super({ vertexShader: VERTEX, fragmentShader: FRAGMENT, transparent: true });
-    this.uniforms = { ...shared, uC: { value: new Color() }, uT: { value: new Color() }, uSpot: { value: new Color() }, uMark: { value: this.mark }, uOwn: { value: this.own }, uA: { value: opacity }, uGlass: { value: 0 }, uHot: { value: 0 } };
+    this.uniforms = { ...shared, uC: { value: new Color() }, uT: { value: new Color() }, uSpot: { value: new Color() }, uMark: { value: this.mark }, uMorph: { value: this.morph }, uOwn: { value: this.own }, uA: { value: opacity }, uGlass: { value: 0 }, uHot: { value: 0 } };
     this.opacity = opacity; this.sync();
   }
   private get(k: string): number { return this.uniforms[k]!.value as number; }

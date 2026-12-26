@@ -35,7 +35,7 @@ export class Cast {
 
   /** parts that share one skin and move together; glass parts are drawn as one clean shell unless `veil` is false */
   actor(skin: Skin, names: readonly string[], veil = true): Group {
-    const g = new Group();
+    const g = new Group(); g.name = names.join();
     for (const n of names) { const m = this.node(n).clone(); m.material = skin; g.add(m); if (skin.glass && veil) g.add(this.clay.veil(m)); }
     return this.add(g, skin);
   }

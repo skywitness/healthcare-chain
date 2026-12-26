@@ -55,4 +55,8 @@ export interface DrugScene {
 export const DRUG_SCENES: Record<string, DrugScene> = {
   pembrolizumab: { id: 'antibody-pd1', step: 4 },
   nivolumab: { id: 'antibody-pd1', step: 4, caption: '模型用的是 pembrolizumab。nivolumab 也是 IgG4 抗體，同樣抓住 PD-1、擋住 PD-L1，只是碰到 PD-1 的位置不完全相同。' },
+  semaglutide: { id: 'glp1-receptor', step: 2 },
+  liraglutide: { id: 'glp1-receptor', step: 2, caption: '模型用的是司美格魯肽。liraglutide 接的是同一個受體，也帶著一條脂肪酸，但胺基酸只換了第 34 位，第 8 位沒有換。' },
+  tirzepatide: { id: 'glp1-receptor', step: 6 },
+  orforglipron: { id: 'glp1-receptor', step: 6 },
 };

@@ -562,7 +562,7 @@ export class SceneHost {
     if (wasPortrait !== this.size.portrait && !this.interacted && this.meta.camera.portrait) {
       this.applyCamera(this.meta);
       const pose = this.s?.instance?.home?.();
-      if (pose) this.s?.tween.camera(pose, { duration: 0 });
+      if (pose) this.s?.tween.camera(this.fitPose(pose), { duration: 0 });
     } else this.fitFov();
     this.s?.instance?.onResize?.(this.size);
     this.invalidate();
@@ -593,7 +593,8 @@ export class SceneHost {
   resetView(): void {
     this.interacted = false;
     this.s?.hotspots.clear();
-    this.s?.tween.camera(this.s.instance?.home?.() ?? this.homePose());
+    const home = this.s?.instance?.home?.();
+    this.s?.tween.camera(home ? this.fitPose(home) : this.homePose());
     this.announce('已重設視角');
   }
 

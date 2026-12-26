@@ -4,8 +4,10 @@
  *
  *   const m = new Membrane(clay, { height: (x, z) => 0, down: -1, size: [40, 40], front: (x) => 3, heads: […], inner: […], tails: […], shade });
  *   scene.add(m.group);   m.grow = 0…1 lets the lipids shrink away from the middle outwards
+ *
+ * `gates` are places for proteins that come and go: a round hole that opens towards the cut. m.gate(i).w = 1 opens it, 0 closes it.
  */
-import { BufferAttribute, Color, CustomBlending, DoubleSide, Group, InstancedBufferAttribute, InstancedBufferGeometry, Mesh, OneFactor, ShaderMaterial, Sphere, Vector3, ZeroFactor } from 'three';
+import { BufferAttribute, Color, CustomBlending, DoubleSide, Group, InstancedBufferAttribute, InstancedBufferGeometry, Mesh, OneFactor, ShaderMaterial, Sphere, Vector3, Vector4, ZeroFactor } from 'three';
 import { CLAY_FRAGMENT, CLAY_VERTEX, type Clay, type Pair } from './clay';
 import { seeded } from './shared';
 
@@ -26,14 +28,21 @@ export interface MembraneSpec {
   /** nm between lipids and between the two layers */
   gap?: number;
   thick?: number;
+  /** no lipids here: a protein stands in this spot for good */
+  taken?(x: number, z: number): boolean;
+  /** up to 3 round holes [x, z, radius] with a way out to the cut; see gate() */
+  gates?: readonly (readonly [x: number, z: number, r: number])[];
   seed?: number;
 }
 
+const GATE = /* glsl */ `
+  uniform vec4 uGate[3];
+  float gate(vec2 p) { float k = 1.; for (int i = 0; i < 3; i++) { vec2 d = p - uGate[i].xy; if (length(vec2(d.x, min(d.y, 0.))) < uGate[i].z) k *= 1. - uGate[i].w; } return k; }`;
 const HEADS = /* glsl */ `
   attribute vec4 ball; attribute float dim; uniform vec3 uUp; uniform float uGrow, uReach; varying vec2 vQ; varying vec3 vE, vU; varying float vR, vD; varying vec2 vS;
-  ${CLAY_VERTEX}
+  ${CLAY_VERTEX}${GATE}
   void main() {
-    float r = ball.w * smoothstep(0., 1., uGrow * 1.6 - .6 * length(ball.xz) / uReach) * peel(ball.xyz); vQ = position.xy * 2.; vR = r; vD = dim;
+    float r = ball.w * smoothstep(0., 1., uGrow * 1.6 - .6 * length(ball.xz) / uReach) * peel(ball.xyz) * gate(ball.xz); vQ = position.xy * 2.; vR = r; vD = dim;
     vec4 e = viewMatrix * vec4(ball.xyz, 1.); vS = soften(ball.xyz, uUp, vec2(0.)); vU = normalize(mat3(viewMatrix) * uUp);
     e.xy += position.xy * 2. * r; vE = e.xyz; gl_Position = projectionMatrix * e;
   }`;
@@ -48,10 +57,10 @@ const HEADS_F = /* glsl */ `
   }`;
 const TAILS = /* glsl */ `
   attribute vec4 root; attribute vec2 bend; uniform float uGrow, uReach, uLen; varying float vX, vT; varying vec3 vE;
-  ${CLAY_VERTEX}
+  ${CLAY_VERTEX}${GATE}
   void main() {
     float t = position.y + .5; vec3 p = root.xyz + vec3(sin(t * 4.2 + bend.x * 6.3) * .14, uLen * t * root.w, cos(t * 3.6 + bend.y * 6.3) * .1);
-    vec4 e = viewMatrix * vec4(p, 1.); float g = smoothstep(0., 1., uGrow * 1.6 - .6 * length(root.xz) / uReach) * peel(root.xyz); vec3 ax = normalize(mat3(viewMatrix) * vec3(0., 1., 0.));
+    vec4 e = viewMatrix * vec4(p, 1.); float g = smoothstep(0., 1., uGrow * 1.6 - .6 * length(root.xz) / uReach) * peel(root.xyz) * gate(root.xz); vec3 ax = normalize(mat3(viewMatrix) * vec3(0., 1., 0.));
     e.xyz += normalize(cross(ax, normalize(e.xyz))) * position.x * .3 * g; vX = position.x * 2.; vT = t; vE = e.xyz; gl_Position = projectionMatrix * e;
   }`;
 const TAILS_F = /* glsl */ `
@@ -70,18 +79,21 @@ function strip(g: InstancedBufferGeometry, rows: number): InstancedBufferGeometr
 export class Membrane {
   readonly group = new Group();
   private readonly uGrow = { value: 1 };
+  private readonly gates = [0, 1, 2].map(() => new Vector4(0, 0, 0, 0));
 
   constructor(clay: Clay, s: MembraneSpec) {
     const gap = s.gap ?? 0.9, thick = s.thick ?? 4, rnd = seeded(s.seed ?? 1), outer: number[] = [], inner: number[] = [], dO: number[] = [], dI: number[] = [], tails: number[] = [], bend: number[] = [], [RX, RZ] = s.size, r0 = gap * 0.535;
+    s.gates?.forEach(([x, z, r], i) => this.gates[i]!.set(x, z, r, 1));
+    const near = (x: number, z: number) => this.gates.some((g) => { const d = Math.hypot(x - g.x, Math.min(z - g.y, 0)) - g.z; return g.z > 0 && d > -0.2 && d < gap * 1.2; });
     let row = 0;
     for (let z = -RZ; z < RZ; z += gap * 0.866, row++) for (let x = -RX + (row % 2 ? gap / 2 : 0); x < RX; x += gap) {
-      const X = x + (rnd() - 0.5) * gap * 0.4, Z = z + (rnd() - 0.5) * gap * 0.4, f = s.front(X), out = Math.hypot(X / RX, Z / RZ); if (out > 1 || Z > f) continue;
-      const y = s.height(X, Z), edge = f - Z < gap * 1.9 || out > 1 - gap / RX, k = s.shade?.(X, Z) ?? 1, up = (rnd() - 0.5) * 0.34;
+      const X = x + (rnd() - 0.5) * gap * 0.4, Z = z + (rnd() - 0.5) * gap * 0.4, f = s.front(X), out = Math.hypot(X / RX, Z / RZ); if (out > 1 || Z > f || s.taken?.(X, Z)) continue;
+      const y = s.height(X, Z), edge = f - Z < gap * 1.9 || out > 1 - gap / RX || near(X, Z), k = s.shade?.(X, Z) ?? 1, up = (rnd() - 0.5) * 0.34;
       outer.push(X, y + s.down * (r0 + 0.17 + up), Z, r0 * (0.86 + 0.28 * rnd())); dO.push(k);
       inner.push(X, y + s.down * (thick - r0 - up), Z, r0 * (0.86 + 0.28 * rnd())); dI.push(1);
       if (edge) for (const [y0, dir] of [[y + s.down * r0 * 2.1, s.down], [y + s.down * (thick - r0 * 2.1), -s.down]] as const) for (const o of [-0.2, 0.2]) { tails.push(X + o, y0, Z + (rnd() - 0.5) * 0.2, dir); bend.push(rnd(), rnd()); }
     }
-    const shared = { ...clay.shared, uGrow: this.uGrow, uReach: { value: RX } };
+    const shared = { ...clay.shared, uGrow: this.uGrow, uGate: { value: this.gates }, uReach: { value: RX } };
     const add = (verts: number[], extra: number[], n: 1 | 2, names: [string, string], vertexShader: string, fragmentShader: string, pair: Pair, uniforms: Record<string, { value: unknown }>, rows = 1) => {
       const g = strip(clay.own(new InstancedBufferGeometry()), rows);
       g.setAttribute(names[0], new InstancedBufferAttribute(new Float32Array(verts), 4)); g.setAttribute(names[1], new InstancedBufferAttribute(new Float32Array(extra), n)); g.instanceCount = verts.length / 4; g.boundingSphere = new Sphere(new Vector3(), RX * 1.3);
@@ -93,6 +105,8 @@ export class Membrane {
     add(inner, dI, 1, ['ball', 'dim'], HEADS, HEADS_F, s.inner, { uUp: { value: new Vector3(0, s.down, 0) } });
     add(tails, bend, 2, ['root', 'bend'], TAILS, TAILS_F, s.tails, { uLen: { value: thick / 2 - r0 * 2 } }, 6);
   }
+  /** [x, z, radius, open 0…1] of a hole */
+  gate(i: number): Vector4 { return this.gates[i]!; }
   get grow(): number { return this.uGrow.value; }
   set grow(v: number) { this.uGrow.value = v; this.group.visible = v > 0.01; }
 }
